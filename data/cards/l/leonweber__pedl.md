@@ -1,6 +1,6 @@
 # leonweber/pedl
 
-⭐ 11 · Python · 推送 2026-12-01 · [GitHub](https://github.com/leonweber/pedl) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **科研人员从生物医学文献中抽取蛋白质与药物关联的命令行工具**
 

@@ -1,6 +1,6 @@
 # flatkey-ai/flatkey-cli
 
-⭐ 783 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/flatkey-ai/flatkey-cli) · [官网](https://flatkey.ai/?utm_source=github&utm_medium=repo_homepage&utm_campaign=flatkey_cli) · 组织维护 · 中文 README
+⭐ 783 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/flatkey-ai/flatkey-cli) · [官网](https://flatkey.ai/?utm_source=github&utm_medium=repo_homepage&utm_campaign=flatkey_cli) · 组织维护 · 中文 README
 
 **面向媒体团队与 AI agent 的终端多媒体生成 CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "flatkey-ai/flatkey-cli 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-25", "2026-12-30"]
     y-axis "stars" 775 --> 874
     line [866, 800, 799, 784, 783, 783]
 ```
 
-2026-11-30 866 → 2026-12-29 783（-83）
+2026-12-01 866 → 2026-12-30 783（-83）
 
 
 ---

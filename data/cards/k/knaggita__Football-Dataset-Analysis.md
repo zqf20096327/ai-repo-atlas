@@ -1,6 +1,6 @@
 # knaggita/Football-Dataset-Analysis
 
-⭐ 43 · Jupyter Notebook · 推送 2026-03-21 · [GitHub](https://github.com/knaggita/Football-Dataset-Analysis) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **分析 Kaggle 足球数据集的小组项目：提取球队优劣势并做预测**
 

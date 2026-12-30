@@ -1,6 +1,6 @@
 # NVIDIA/cosmos-framework
 
-⭐ 711 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/NVIDIA/cosmos-framework) · [官网](https://nvidia.github.io/cosmos-framework/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Physical AI 开发者的世界模型训练与服务框架**
 
@@ -11,7 +11,7 @@ Cosmos-Framework 是训练与部署世界模型（含 Cosmos3 模型家族）的
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-24g` | |

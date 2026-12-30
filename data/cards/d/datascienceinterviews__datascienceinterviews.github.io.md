@@ -1,6 +1,6 @@
 # datascienceinterviews/datascienceinterviews.github.io
 
-⭐ 26 · HTML · AGPL-3.0 · 推送 2026-10-03 · [GitHub](https://github.com/datascienceinterviews/datascienceinterviews.github.io) · [官网](https://dsprep.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **数据科学面试题解开源清单与学习资源平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

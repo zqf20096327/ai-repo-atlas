@@ -1,6 +1,6 @@
 # modelgo/dsh-modelgo-provider
 
-⭐ 1,340 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/modelgo/dsh-modelgo-provider) · [官网](https://modelgo.ai/?utm_source=dsh-market&utm_medium=sponsorship&utm_content=market_first_plugin&campaign_id=dsh-market&ad_group_id=market_first_plugin) · 组织维护 · 中文 README
+⭐ 1,474 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/modelgo/dsh-modelgo-provider) · [官网](https://modelgo.ai/?utm_source=dsh-market&utm_medium=sponsorship&utm_content=market_first_plugin&campaign_id=dsh-market&ad_group_id=market_first_plugin) · 组织维护 · 中文 README
 
 **给 DSH 用户一个 Key 接入 ModelGo 多模型的插件**
 
@@ -47,12 +47,12 @@ DeepSeek Harness（DSH）的模型插件：填入一个 ModelGo API Key 后，DS
 ```mermaid
 xychart-beta
     title "modelgo/dsh-modelgo-provider 星数(近 10 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 0 --> 1473
-    line [5, 425, 616, 754, 787, 930, 1077, 1212, 1340, 1340]
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 0 --> 1620
+    line [5, 425, 616, 754, 787, 930, 1077, 1212, 1340, 1474]
 ```
 
-2026-12-18 5 → 2026-12-29 1,340（+1,335）
+2026-12-18 5 → 2026-12-30 1,474（+1,469）
 
 
 ---

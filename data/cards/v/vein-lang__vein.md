@@ -1,6 +1,6 @@
 # vein-lang/vein
 
-⭐ 73 · C# · NOASSERTION · 推送 2026-10-01 · [GitHub](https://github.com/vein-lang/vein) · [官网](https://vein-lang.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向量子计算与通用开发的高层次强类型编程语言**
 
@@ -11,7 +11,7 @@ Vein 是一门开源高层次强类型编程语言，定位为量子计算与通
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

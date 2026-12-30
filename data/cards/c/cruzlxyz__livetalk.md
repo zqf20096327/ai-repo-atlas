@@ -1,6 +1,6 @@
 # cruzlxyz/livetalk
 
-⭐ 10 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/cruzlxyz/livetalk) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Hermes agent 提供实时全双工语音对话的插件**
 
@@ -11,7 +11,7 @@ Hermes 桌面应用的 composer 迷你条插件，在单个弹窗中提供全双
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

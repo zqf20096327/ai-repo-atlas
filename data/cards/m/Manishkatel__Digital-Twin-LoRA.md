@@ -1,6 +1,6 @@
 # Manishkatel/Digital-Twin-LoRA
 
-⭐ 16 · Python · 推送 2026-12-23 · [GitHub](https://github.com/Manishkatel/Digital-Twin-LoRA) · 个人维护
+⭐ 16 · Python · 推送 2026-12-29 · [GitHub](https://github.com/Manishkatel/Digital-Twin-LoRA) · [官网](https://digital-twin-lora.vercel.app) · 个人维护
 
 **把真人文本变成带本人语音说话视频的人物 LoRA 与训练配方**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Manishkatel/Digital-Twin-LoRA 星数(近 8 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-30"]
     y-axis "stars" 3 --> 17
     line [4, 6, 11, 12, 14, 15, 16, 16]
 ```
 
-2026-12-16 4 → 2026-12-29 16（+12）
+2026-12-16 4 → 2026-12-30 16（+12）
 
 
 ---

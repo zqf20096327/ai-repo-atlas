@@ -1,6 +1,6 @@
 # UdaraJay/tiny-router
 
-⭐ 66 · Python · MIT · 推送 2026-03-23 · [GitHub](https://github.com/UdaraJay/tiny-router) · [官网](https://huggingface.co/tgupj/tiny-router) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **开发者用的多_HEAD文本路由分类器，预测四类信号供下游自动化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

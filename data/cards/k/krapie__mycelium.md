@@ -1,6 +1,6 @@
 # krapie/mycelium
 
-⭐ 42 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/krapie/mycelium) · [官网](https://tiny.kevinprk.com/mycelium-npm) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **整理 AI 会话并把知识传递给下一次会话的开发者工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

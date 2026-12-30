@@ -1,6 +1,6 @@
 # aaronchong888/DeepFake-Detect
 
-⭐ 165 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aaronchong888/DeepFake-Detect) · [官网](https://deepfake-detect.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **检测照片人脸伪造痕迹的网页工具与研究训练管线**
 
@@ -11,7 +11,7 @@ DFDetect 提供面向静态照片的换脸痕迹检测：网页端支持图片�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

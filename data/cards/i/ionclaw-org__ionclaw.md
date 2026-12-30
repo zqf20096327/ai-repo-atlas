@@ -1,6 +1,6 @@
 # ionclaw-org/ionclaw
 
-⭐ 94 · C++ · MIT · 推送 2026-08-05 · [GitHub](https://github.com/ionclaw-org/ionclaw) · [官网](https://ionclaw.com) · 个人维护
+⭐ 95 · C++ · MIT · 推送 2026-08-05 · [GitHub](https://github.com/ionclaw-org/ionclaw) · [官网](https://ionclaw.com) · 个人维护
 
 **C++ 编写的跨平台多智能体编排器，手机/服务器均可原生运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ionclaw-org/ionclaw 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 92 --> 95
-    line [93, 94, 94]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 92 --> 96
+    line [93, 94, 95]
 ```
 
-2026-11-30 93 → 2026-12-29 94（+1）
+2026-12-01 93 → 2026-12-30 95（+2）
 
 
 ---

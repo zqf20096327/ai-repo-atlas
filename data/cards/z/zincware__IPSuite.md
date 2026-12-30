@@ -1,6 +1,6 @@
 # zincware/IPSuite
 
-⭐ 25 · Python · EPL-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/zincware/IPSuite) · [官网](https://ipsuite.readthedocs.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **生成机器学习原子间势的工具套件，面向分子模拟**
 
@@ -11,7 +11,7 @@ IPSuite 提供生成 Machine Learned Interatomic Potentials（机器学习原子
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | EPL-2.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

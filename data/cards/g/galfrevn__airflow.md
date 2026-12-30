@@ -1,6 +1,6 @@
 # galfrevn/airflow
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/galfrevn/airflow) · [官网](airflow.computer) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/galfrevn/airflow) · [官网](airflow.computer) · 个人维护
 
 **语音驱动的 macOS 操控代理：边说边执行电脑操作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "galfrevn/airflow 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 26 --> 31
-    line [27, 30, 30]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 26 --> 32
+    line [27, 30, 31]
 ```
 
-2026-12-25 27 → 2026-12-29 30（+3）
+2026-12-25 27 → 2026-12-30 31（+4）
 
 
 ---

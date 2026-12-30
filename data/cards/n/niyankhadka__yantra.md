@@ -1,6 +1,6 @@
 # niyankhadka/yantra
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/niyankhadka/yantra) · [官网](https://yantra.nbk.com.np/) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/niyankhadka/yantra) · [官网](https://yantra.nbk.com.np/) · 个人维护
 
 **把描述或 agent 生成的 JSON 转成可分步讲解的交互式图表**
 
@@ -46,12 +46,12 @@ Yantra 提供 CLI、MCP 服务器、playground 与 Python SDK：用户或编码 
 ```mermaid
 xychart-beta
     title "niyankhadka/yantra 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-25", "2026-12-30"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-30 10 → 2026-12-29 12（+2）
+2026-12-01 10 → 2026-12-30 12（+2）
 
 
 ---

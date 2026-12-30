@@ -1,6 +1,6 @@
 # cmusatyalab/openface
 
-⭐ 15,459 · Lua · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/cmusatyalab/openface) · [官网](http://cmusatyalab.github.io/openface/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于深度神经网络的开源人脸识别库（CMU）**
 
@@ -11,7 +11,7 @@ Carnegie Mellon University 发布的开源人脸识别研究项目，以深度�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

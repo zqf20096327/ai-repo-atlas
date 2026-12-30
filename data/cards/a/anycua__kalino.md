@@ -1,6 +1,6 @@
 # anycua/kalino
 
-⭐ 174 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/anycua/kalino) · [官网](https://heykalino.com) · 组织维护 · 中文 README
+⭐ 311 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/anycua/kalino) · [官网](https://heykalino.com) · 组织维护 · 中文 README
 
 **面向桌面用户的全双工语音 agent：说话即操作电脑**
 
@@ -45,12 +45,12 @@ macOS/Linux/Windows 上的开源语音 agent，用户以语音下达指令，程
 ```mermaid
 xychart-beta
     title "anycua/kalino 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 51 --> 185
-    line [62, 139, 174, 174]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 38 --> 335
+    line [62, 139, 174, 311]
 ```
 
-2026-12-26 62 → 2026-12-29 174（+112）
+2026-12-26 62 → 2026-12-30 311（+249）
 
 
 ---

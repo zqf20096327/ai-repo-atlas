@@ -1,6 +1,6 @@
 # eltatata/Nextjs-langchain-retrievalQA
 
-⭐ 10 · TypeScript · 推送 2026-01-23 · [GitHub](https://github.com/eltatata/Nextjs-langchain-retrievalQA) · [官网](https://nextjs-langchain-retrieval-qa.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 PDF 语料的数据结构问答聊天机器人**
 

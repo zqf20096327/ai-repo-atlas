@@ -1,6 +1,6 @@
 # wretcher207/reaper-daemon
 
-⭐ 59 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/wretcher207/reaper-daemon) · [官网](https://www.deadpixeldesign.com/workflows/reaper-daemon/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 AI agent 通过 MCP/文件桥驱动 REAPER 混音的 Lua+Python 工具**
 
@@ -11,7 +11,7 @@ REAPER 的 MCP server 与文件桥：agent 在文件夹中写入 JSON 命令文�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

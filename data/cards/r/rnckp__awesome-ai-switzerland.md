@@ -1,6 +1,6 @@
 # rnckp/awesome-ai-switzerland
 
-⭐ 19 · Python · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/rnckp/awesome-ai-switzerland) · [官网](https://rnckp.github.io/awesome-ai-switzerland/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **瑞士 Apertus 开源模型生态的资源编目清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

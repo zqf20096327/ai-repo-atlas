@@ -1,6 +1,6 @@
 # yjoonjang/rebuttal-skills
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-07-30 · [GitHub](https://github.com/yjoonjang/rebuttal-skills) · [官网](https://yjoonjang-reviewsearch.hf.space) · 个人维护
+⭐ 41 · Python · NOASSERTION · 推送 2026-07-30 · [GitHub](https://github.com/yjoonjang/rebuttal-skills) · [官网](https://yjoonjang-reviewsearch.hf.space) · 个人维护
 
 **论文评审回复技能包：检索真实评审先例并代跑实验起草 rebuttal**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yjoonjang/rebuttal-skills 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 18 --> 43
+    line [20, 41]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 41（+21）
 
 
 ---

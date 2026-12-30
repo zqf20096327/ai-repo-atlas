@@ -1,6 +1,6 @@
 # jolibrain/joliGEN
 
-⭐ 292 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/jolibrain/joliGEN) · [官网](https://www.joligen.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向真实应用的图像到图像生成模型训练框架（GAN/扩散/一致性模型）**
 
@@ -11,7 +11,7 @@ Jolibrain 维护的生成式 AI 图像与视频工具集：集成 GAN、Diffusio
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

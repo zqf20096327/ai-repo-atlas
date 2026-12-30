@@ -1,6 +1,6 @@
 # bitfoundation/bitfabric
 
-⭐ 9 · C# · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/bitfoundation/bitfabric) · [官网](https://bitfabric.co) · 组织维护
+⭐ 9 · C# · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/bitfoundation/bitfabric) · [官网](https://bitfabric.co) · 组织维护
 
 **为 .NET 开发者提供的 bit Fabric 平台、CLI 与项目模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bitfoundation/bitfabric 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-28", "2026-12-30"]
     y-axis "stars" 2 --> 10
     line [3, 5, 7, 9, 9]
 ```
 
-2026-11-30 3 → 2026-12-29 9（+6）
+2026-12-01 3 → 2026-12-30 9（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # TorchSpatiotemporal/tsl
 
-⭐ 396 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/TorchSpatiotemporal/tsl) · [官网](https://torch-spatiotemporal.readthedocs.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向研究的 PyTorch 时空（图神经网络）预测库**
 
@@ -11,7 +11,7 @@ Torch Spatiotemporal（tsl）是基于 PyTorch、PyG 与 PyTorch Lightning 构�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

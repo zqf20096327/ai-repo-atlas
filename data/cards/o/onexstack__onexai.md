@@ -1,6 +1,6 @@
 # onexstack/onexai
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/onexstack/onexai) · [官网](https://onex.feizaonet.com/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **企业智能体平台：将 Agent 能力与飞书机器人接入企业**
 
@@ -11,7 +11,7 @@ OneX 智能体平台是一个面向企业的智能体平台，包含智能对话
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

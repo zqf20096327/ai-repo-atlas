@@ -1,6 +1,6 @@
 # lucidrains/contrastive-rl
 
-⭐ 75 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lucidrains/contrastive-rl) · 个人维护
+⭐ 75 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/lucidrains/contrastive-rl) · 个人维护
 
 **面向研究者的对比强化学习 PyTorch 实现**
 
@@ -47,12 +47,12 @@ lucidrains 对 Eysenbach 等人 2022 年起的对比强化学习（CRL）研究�
 ```mermaid
 xychart-beta
     title "lucidrains/contrastive-rl 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-30"]
     y-axis "stars" 73 --> 76
     line [74, 75, 75]
 ```
 
-2026-11-30 74 → 2026-12-29 75（+1）
+2026-12-01 74 → 2026-12-30 75（+1）
 
 
 ---

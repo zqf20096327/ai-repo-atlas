@@ -1,6 +1,6 @@
 # NVIDIA/TensorRT-Model-Connect
 
-⭐ 319 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/NVIDIA/TensorRT-Model-Connect) · [官网](https://nvidia.github.io/TensorRT-Model-Connect/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **将 Hugging Face PyTorch 模型两命令部署为 TensorRT 推理**
 
@@ -11,7 +11,7 @@ NVIDIA 出品的 C++ TensorRT 模型参考实现集合：从支持的 Hugging Fa
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

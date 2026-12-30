@@ -1,6 +1,6 @@
 # OpenNMT/CTranslate2
 
-⭐ 4,814 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/OpenNMT/CTranslate2) · [官网](https://opennmt.net/CTranslate2) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Transformer 模型的 C++/Python 高效推理引擎**
 
@@ -11,7 +11,7 @@ C++ 与 Python 库，为 Transformer 模型提供 CPU 和 GPU 上的推理运行
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

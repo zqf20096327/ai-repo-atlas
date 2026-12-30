@@ -1,6 +1,6 @@
 # manavgup/context-analyzer
 
-⭐ 22 · HTML · MIT · 推送 2026-07-21 · [GitHub](https://github.com/manavgup/context-analyzer) · 个人维护
+⭐ 21 · HTML · MIT · 推送 2026-07-21 · [GitHub](https://github.com/manavgup/context-analyzer) · 个人维护
 
 **面向 Claude Code/Codex 的 token 成本取证与可视化工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "manavgup/context-analyzer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
     y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    line [21, 22, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 22（+1）
+2026-12-01 21 → 2026-12-30 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # NVIDIA/Personal-AI-Router
 
-⭐ 1,866 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/NVIDIA/Personal-AI-Router) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把局域网内多台电脑的本地推理虚拟汇聚并按负载路由**
 
@@ -11,7 +11,7 @@ PAIR 是面向同一网络内多台兼容计算机的本地推理路由器：发
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

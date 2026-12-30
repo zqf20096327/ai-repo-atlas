@@ -1,6 +1,6 @@
 # Galileo-Galilei/kedro-mlflow-tutorial
 
-⭐ 41 · Python · 推送 2026-12-19 · [GitHub](https://github.com/Galileo-Galilei/kedro-mlflow-tutorial) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **教开发者用 kedro-mlflow 插件同步训练与推理并部署的教程**
 

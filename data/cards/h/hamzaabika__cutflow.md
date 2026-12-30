@@ -1,6 +1,6 @@
 # hamzaabika/cutflow
 
-⭐ 12 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/hamzaabika/cutflow) · [官网](https://getcutflow.pages.dev/) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/hamzaabika/cutflow) · [官网](https://getcutflow.pages.dev/) · 个人维护
 
 **免费开源的跨平台桌面视频编辑器，含 AI 助手与自动字幕**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hamzaabika/cutflow 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-15", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 6 --> 13
-    line [7, 10, 11, 12, 12]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-15", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 6 --> 14
+    line [7, 10, 11, 12, 13]
 ```
 
-2026-11-30 7 → 2026-12-29 12（+5）
+2026-12-01 7 → 2026-12-30 13（+6）
 
 
 ---

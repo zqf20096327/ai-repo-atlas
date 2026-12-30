@@ -1,6 +1,6 @@
 # openai/openai-quickstart-python
 
-⭐ 1,839 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/openai/openai-quickstart-python) · [官网](https://platform.openai.com/docs/quickstart?context=python) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **OpenAI API Python 快速入门示例教程应用**
 
@@ -11,7 +11,7 @@ OpenAI API 快速入门教程的 Python 示例仓库：通过 OpenAI Python SDK 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

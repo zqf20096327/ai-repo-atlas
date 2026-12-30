@@ -1,6 +1,6 @@
 # chqmoon/EDock
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/chqmoon/EDock) · [官网](https://hub.docker.com/r/stark324/edock) · 个人维护 · 中文 README
+⭐ 41 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/chqmoon/EDock) · [官网](https://hub.docker.com/r/stark324/edock) · 个人维护 · 中文 README
 
 **自托管 Docker 应用商店：AI 检索验证后一键安装容器应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "chqmoon/EDock 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 17 --> 34
-    line [18, 30, 33, 33]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 16 --> 43
+    line [18, 30, 33, 41]
 ```
 
-2026-12-26 18 → 2026-12-29 33（+15）
+2026-12-26 18 → 2026-12-30 41（+23）
 
 
 ---

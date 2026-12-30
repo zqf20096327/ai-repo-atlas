@@ -1,6 +1,6 @@
 # scottblydotcom/hermia
 
-⭐ 14 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/scottblydotcom/hermia) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **对本地 LLM 推理栈做结构化安全行为评测的工具**
 
@@ -11,7 +11,7 @@ Hermia 对本地 Ollama 模型运行结构化行为评测，覆盖安全、推�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

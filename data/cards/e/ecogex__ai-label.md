@@ -1,6 +1,6 @@
 # ecogex/ai-label
 
-⭐ 34 · HTML · 推送 2026-10-26 · [GitHub](https://github.com/ecogex/ai-label) · [官网](https://ai-label.org) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **标注内容是否由 AI 生成的图形标签包**
 

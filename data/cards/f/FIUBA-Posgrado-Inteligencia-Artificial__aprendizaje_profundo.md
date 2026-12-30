@@ -1,6 +1,6 @@
 # FIUBA-Posgrado-Inteligencia-Artificial/aprendizaje_profundo
 
-⭐ 32 · Jupyter Notebook · 推送 2026-11-26 · [GitHub](https://github.com/FIUBA-Posgrado-Inteligencia-Artificial/aprendizaje_profundo) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **FIUBA 深度学习研究生课程的课件与练习仓库**
 

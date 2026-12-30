@@ -1,6 +1,6 @@
 # chavansrikar/vibe-coding-tools
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/chavansrikar/vibe-coding-tools) · 个人维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/chavansrikar/vibe-coding-tools) · 个人维护
 
 **面向编程初学者的 155 个 vibe coding 免费 AI 工具目录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chavansrikar/vibe-coding-tools 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-15", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7, 7]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-15", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 3 --> 9
+    line [4, 5, 6, 7, 8]
 ```
 
-2026-11-30 4 → 2026-12-29 7（+3）
+2026-12-01 4 → 2026-12-30 8（+4）
 
 
 ---

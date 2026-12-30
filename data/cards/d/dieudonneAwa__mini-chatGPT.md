@@ -1,6 +1,6 @@
 # dieudonneAwa/mini-chatGPT
 
-⭐ 12 · TypeScript · 推送 2026-08-13 · [GitHub](https://github.com/dieudonneAwa/mini-chatGPT) · [官网](https://my-chatbot-five.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Next.js + OpenAI GPT-3 API 构建的示例聊天机器人**
 

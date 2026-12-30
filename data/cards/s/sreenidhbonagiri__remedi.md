@@ -1,6 +1,6 @@
 # sreenidhbonagiri/remedi
 
-⭐ 75 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/sreenidhbonagiri/remedi) · [官网](https://remedi-copilot.onrender.com) · 个人维护
+⭐ 76 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/sreenidhbonagiri/remedi) · [官网](https://remedi-copilot.onrender.com) · 个人维护
 
 **帮助患者查找平价仿制药与药企援助项目的 Web 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sreenidhbonagiri/remedi 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-29"]
-    y-axis "stars" 70 --> 76
-    line [72, 71, 72, 74, 75, 75]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-30"]
+    y-axis "stars" 70 --> 77
+    line [72, 71, 72, 74, 75, 76]
 ```
 
-2026-11-30 72 → 2026-12-29 75（+3）
+2026-12-01 72 → 2026-12-30 76（+4）
 
 
 ---

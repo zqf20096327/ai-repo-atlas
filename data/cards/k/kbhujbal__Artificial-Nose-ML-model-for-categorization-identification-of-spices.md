@@ -1,6 +1,6 @@
 # kbhujbal/Artificial-Nose-ML-model-for-categorization-identification-of-spices
 
-⭐ 23 · Python · 推送 2026-04-19 · [GitHub](https://github.com/kbhujbal/Artificial-Nose-ML-model-for-categorization-identification-of-spices) · [官网](https://ieeexplore.ieee.org/abstract/document/10141407) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **8 通道气体传感器阵列 + 随机森林的香料识别电子鼻**
 

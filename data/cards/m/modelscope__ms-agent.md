@@ -1,6 +1,6 @@
 # modelscope/ms-agent
 
-⭐ 4,450 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/modelscope/ms-agent) · [官网](https://ms-agent-en.readthedocs.io) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向开发者的模块化 agent 框架，用于构建长时复杂任务执行**
 
@@ -11,7 +11,7 @@ MS-Agent 是 ModelScope 团队维护的开源 agent 框架，通过可定制 har
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

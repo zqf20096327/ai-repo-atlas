@@ -1,6 +1,6 @@
 # delphisecurity/xaidr
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/delphisecurity/xaidr) · [官网](delphisecurity.ai/xaidr) · 组织维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/delphisecurity/xaidr) · [官网](delphisecurity.ai/xaidr) · 组织维护
 
 **给 AI agent 提供进程内运行时安全检测库**
 
@@ -46,12 +46,12 @@ xaidr 是嵌入 agent 进程内部的安全传感器，在用户输入、工具�
 ```mermaid
 xychart-beta
     title "delphisecurity/xaidr 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-30 30（+1）
 
 
 ---

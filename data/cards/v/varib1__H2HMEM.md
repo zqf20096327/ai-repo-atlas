@@ -1,6 +1,6 @@
 # varib1/H2HMEM
 
-⭐ 11 · Python · 推送 2026-06-21 · [GitHub](https://github.com/varib1/H2HMEM) · [官网](https://h2hmemprojectpage.vercel.app/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **评测人人对话中多模态 LLM 记忆能力的基准（25 对话/2236 QA）**
 

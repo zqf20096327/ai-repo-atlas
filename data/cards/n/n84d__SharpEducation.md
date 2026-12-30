@@ -1,6 +1,6 @@
 # n84d/SharpEducation
 
-⭐ 54 · Jupyter Notebook · 推送 2026-10-20 · [GitHub](https://github.com/n84d/SharpEducation) · [官网](https://sharpresearch.ai/education) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Python 交易策略教学笔记本集，配合 YouTube 频道使用**
 

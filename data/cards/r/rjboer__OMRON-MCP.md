@@ -1,6 +1,6 @@
 # rjboer/OMRON-MCP
 
-⭐ 22 · Go · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/rjboer/OMRON-MCP) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 AI 工具读写 OMRON PLC 项目的 MCP 服务器**
 
@@ -11,7 +11,7 @@ Go 编写的 Model Context Protocol 服务器与 Windows workbench，面向 OMRO
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

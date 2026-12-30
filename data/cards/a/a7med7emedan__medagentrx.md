@@ -1,6 +1,6 @@
 # a7med7emedan/medagentrx
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/a7med7emedan/medagentrx) · [官网](https://a7med7emedan.github.io/medagentrx/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给临床 AI 模型更新做变更控制审查的 Python 门禁工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

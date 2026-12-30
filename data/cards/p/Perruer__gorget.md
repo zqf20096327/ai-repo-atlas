@@ -1,6 +1,6 @@
 # Perruer/gorget
 
-⭐ 16 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/Perruer/gorget) · [官网](https://perruer.github.io/gorget/) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/Perruer/gorget) · [官网](https://perruer.github.io/gorget/) · 个人维护
 
 **面向 LLM 应用的提示与响应安全扫描库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Perruer/gorget 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-11-06", "2026-12-10", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 6 --> 17
-    line [8, 7, 10, 11, 13, 16, 16]
+    x-axis ["2026-10-27", "2026-11-06", "2026-12-10", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 6 --> 22
+    line [8, 7, 10, 11, 13, 16, 21]
 ```
 
-2026-10-26 8 → 2026-12-29 16（+8）
+2026-10-27 8 → 2026-12-30 21（+13）
 
 
 ---

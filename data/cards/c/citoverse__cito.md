@@ -1,6 +1,6 @@
 # citoverse/cito
 
-⭐ 55 · HTML · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/citoverse/cito) · [官网](https://citoverse.github.io/cito/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 用户的 DNN 训练与解释接口包**
 
@@ -11,7 +11,7 @@ cito 是一个 R 包，基于公式语法训练和解释深度神经网络，内
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

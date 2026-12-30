@@ -1,6 +1,6 @@
 # zhanglove2003/job-hunter-shield
 
-⭐ 4 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/zhanglove2003/job-hunter-shield) · 个人维护 · 中文 README
+⭐ 7 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/zhanglove2003/job-hunter-shield) · 个人维护 · 中文 README
 
 **给求职者的 Agent Skill：改简历、翻译 JD、避雷筛岗**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zhanglove2003/job-hunter-shield 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 7]
 ```
 
-2026-12-26 3 → 2026-12-29 4（+1）
+2026-12-26 3 → 2026-12-30 7（+4）
 
 
 ---

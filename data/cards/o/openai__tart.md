@@ -1,6 +1,6 @@
 # openai/tart
 
-⭐ 8,470 · Swift · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/openai/tart) · [官网](https://tart.run) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Apple Silicon 上构建、运行和管理 macOS/Linux 虚拟机的工具集**
 
@@ -11,7 +11,7 @@ Tart 是面向 Apple Silicon 设备的虚拟化工具集，基于 Apple 自带�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

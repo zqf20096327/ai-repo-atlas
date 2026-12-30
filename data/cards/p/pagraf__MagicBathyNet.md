@@ -1,6 +1,6 @@
 # pagraf/MagicBathyNet
 
-⭐ 54 · Jupyter Notebook · NOASSERTION · 推送 2026-03-02 · [GitHub](https://github.com/pagraf/MagicBathyNet) · [官网](https://www.magicbathy.eu) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **浅水区多模态遥感基准数据集及水深预测与底质分类代码**
 
@@ -11,7 +11,7 @@ MagicBathyNet 是由 MagicBathy 项目（欧盟 HORIZON Europe 资助）发布�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

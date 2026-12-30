@@ -1,6 +1,6 @@
 # eli-labz/Cognitive-Core-Skills
 
-⭐ 130 · Python · MIT · 推送 2026-07-05 · [GitHub](https://github.com/eli-labz/Cognitive-Core-Skills) · 个人维护
+⭐ 131 · Python · MIT · 推送 2026-07-05 · [GitHub](https://github.com/eli-labz/Cognitive-Core-Skills) · 个人维护
 
 **面向 LLM/Agent 的认知核心技能分类体系（159 张技能卡）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "eli-labz/Cognitive-Core-Skills 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 129 --> 131
-    line [130, 130]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 129 --> 132
+    line [130, 131]
 ```
 
-2026-11-30 130 → 2026-12-29 130（+0）
+2026-12-01 130 → 2026-12-30 131（+1）
 
 
 ---

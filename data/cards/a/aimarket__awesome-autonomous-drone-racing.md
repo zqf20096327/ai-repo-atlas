@@ -1,6 +1,6 @@
 # aimarket/awesome-autonomous-drone-racing
 
-⭐ 126 · CC0-1.0 · 推送 2026-06-19 · [GitHub](https://github.com/aimarket/awesome-autonomous-drone-racing) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自主无人机竞速资源策展清单：赛事、仿真器、框架与论文**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # dalroot/agentic-seo
 
-⭐ 31 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/dalroot/agentic-seo) · [官网](https://dalroot.github.io/agentic-seo/) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/dalroot/agentic-seo) · [官网](https://dalroot.github.io/agentic-seo/) · 个人维护
 
 **AI 编码助手的 SEO 技能包：确定性审计网站 SEO 与 GEO**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dalroot/agentic-seo 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-21", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-21", "2026-12-28", "2026-12-30"]
     y-axis "stars" 27 --> 32
     line [28, 29, 30, 31, 31]
 ```
 
-2026-11-30 28 → 2026-12-29 31（+3）
+2026-12-01 28 → 2026-12-30 31（+3）
 
 
 ---

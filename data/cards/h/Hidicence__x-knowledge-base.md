@@ -1,6 +1,6 @@
 # Hidicence/x-knowledge-base
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-10-07 · [GitHub](https://github.com/Hidicence/x-knowledge-base) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自托管 AI agent 记忆库：把卡片、wiki 与历史对话召回进对话**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

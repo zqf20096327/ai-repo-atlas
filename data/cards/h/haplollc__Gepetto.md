@@ -1,6 +1,6 @@
 # haplollc/Gepetto
 
-⭐ 46 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/haplollc/Gepetto) · 个人维护
+⭐ 47 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/haplollc/Gepetto) · 个人维护
 
 **iOS/macOS 上的浏览器 Agent 库：模型操作网页、人可随时接管**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "haplollc/Gepetto 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 43 --> 47
-    line [44, 45, 46, 46]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 43 --> 48
+    line [44, 45, 46, 47]
 ```
 
-2026-11-30 44 → 2026-12-29 46（+2）
+2026-12-01 44 → 2026-12-30 47（+3）
 
 
 ---

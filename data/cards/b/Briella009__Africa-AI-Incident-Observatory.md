@@ -1,6 +1,6 @@
 # Briella009/Africa-AI-Incident-Observatory
 
-⭐ 17 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Briella009/Africa-AI-Incident-Observatory) · [官网](https://aaio-africa.streamlit.app/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Briella009/Africa-AI-Incident-Observatory) · [官网](https://aaio-africa.streamlit.app/) · 个人维护
 
 **面向治理与安全研究者的非洲 AI 事件开源数据集**
 
@@ -46,12 +46,12 @@ AAIO 是一个记录影响非洲人群与机构的 AI 事件的开源研究数�
 ```mermaid
 xychart-beta
     title "Briella009/Africa-AI-Incident-Observatory 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-30 17（+0）
 
 
 ---

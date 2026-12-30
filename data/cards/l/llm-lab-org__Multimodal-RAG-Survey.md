@@ -1,6 +1,6 @@
 # llm-lab-org/Multimodal-RAG-Survey
 
-⭐ 544 · 推送 2026-12-20 · [GitHub](https://github.com/llm-lab-org/Multimodal-RAG-Survey) · [官网](https://arxiv.org/abs/2502.08826) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为科研人员收集并归类多模态 RAG 论文与数据集的清单**
 

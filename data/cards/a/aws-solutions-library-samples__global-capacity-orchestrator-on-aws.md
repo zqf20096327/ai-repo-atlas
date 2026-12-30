@@ -1,6 +1,6 @@
 # aws-solutions-library-samples/global-capacity-orchestrator-on-aws
 
-⭐ 59 · Python · MIT-0 · 推送 2026-12-27 · [GitHub](https://github.com/aws-solutions-library-samples/global-capacity-orchestrator-on-aws) · [官网](https://aws-solutions-library-samples.github.io/global-capacity-orchestrator-on-aws/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在自选 AWS 区域运行 AI/HPC GPU 工作负载的开源编排平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT-0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

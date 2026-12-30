@@ -1,6 +1,6 @@
 # LingyiChen-AI/beetle
 
-⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/LingyiChen-AI/beetle) · 个人维护 · 中文 README
+⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/LingyiChen-AI/beetle) · 个人维护 · 中文 README
 
 **把飞书群里 @ 机器人的问题交给本机 Claude Code/Codex 处理的托盘客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LingyiChen-AI/beetle 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-30 4 → 2026-12-29 4（+0）
+2026-12-01 4 → 2026-12-30 4（+0）
 
 
 ---

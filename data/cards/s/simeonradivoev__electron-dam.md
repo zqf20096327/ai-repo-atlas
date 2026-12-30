@@ -1,6 +1,6 @@
 # simeonradivoev/electron-dam
 
-⭐ 17 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/simeonradivoev/electron-dam) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **游戏资源的数字资产管理器：语义检索、音频听感搜索与本地 AI 打标**
 

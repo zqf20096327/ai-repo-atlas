@@ -1,6 +1,6 @@
 # bilalnaseer/wsp-wordpress-mcp
 
-⭐ 82 · PHP · GPL-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/bilalnaseer/wsp-wordpress-mcp) · [官网](https://wspmcp.com) · 组织维护
+⭐ 82 · PHP · GPL-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/bilalnaseer/wsp-wordpress-mcp) · [官网](https://wspmcp.com) · 组织维护
 
 **面向 WordPress 站长的免费 MCP 插件：用聊天管理站点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bilalnaseer/wsp-wordpress-mcp 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-30"]
     y-axis "stars" 77 --> 83
     line [78, 79, 80, 81, 82, 82]
 ```
 
-2026-11-30 78 → 2026-12-29 82（+4）
+2026-12-01 78 → 2026-12-30 82（+4）
 
 
 ---

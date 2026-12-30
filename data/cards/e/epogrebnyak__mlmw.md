@@ -1,6 +1,6 @@
 # epogrebnyak/mlmw
 
-⭐ 12 · Python · 推送 2026-05-22 · [GitHub](https://github.com/epogrebnyak/mlmw) · [官网](https://trics.me) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **概率统计与机器学习自学指南（trics.me 站点源码）**
 

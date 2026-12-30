@@ -1,6 +1,6 @@
 # intel/openvino-plugins-ai-audacity
 
-⭐ 2,192 · C++ · GPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/intel/openvino-plugins-ai-audacity) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 Audacity 用户的本地 AI 音频效果、生成与分析插件集**
 
@@ -11,7 +11,7 @@ Intel 维护的 Audacity 插件集，提供六类 AI 音频功能：音轨分离
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

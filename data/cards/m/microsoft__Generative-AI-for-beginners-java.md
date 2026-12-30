@@ -1,6 +1,6 @@
 # microsoft/Generative-AI-for-beginners-java
 
-⭐ 613 · Java · MIT · 推送 2026-12-20 · [GitHub](https://github.com/microsoft/Generative-AI-for-beginners-java) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Java 开发者的生成式 AI 入门课程（5 章，微软维护）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

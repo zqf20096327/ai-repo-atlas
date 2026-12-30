@@ -1,6 +1,6 @@
 # techfreaque/next-vibe
 
-⭐ 21 · TypeScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/techfreaque/next-vibe) · [官网](https://unbottled.ai) · 个人维护
+⭐ 20 · TypeScript · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/techfreaque/next-vibe) · [官网](https://unbottled.ai) · 个人维护
 
 **端点复用为 Web/CLI/MCP/AI 工具的自托管 TypeScript 框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "techfreaque/next-vibe 星数(近 6 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-27", "2026-12-30"]
     y-axis "stars" 11 --> 22
-    line [12, 13, 17, 20, 21, 21]
+    line [12, 13, 17, 20, 21, 20]
 ```
 
-2026-12-20 12 → 2026-12-29 21（+9）
+2026-12-20 12 → 2026-12-30 20（+8）
 
 
 ---

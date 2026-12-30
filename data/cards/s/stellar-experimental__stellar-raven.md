@@ -1,6 +1,6 @@
 # stellar-experimental/stellar-raven
 
-⭐ 17 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/stellar-experimental/stellar-raven) · [官网](https://raven.stellar.org) · 组织维护
+⭐ 17 · JavaScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/stellar-experimental/stellar-raven) · [官网](https://raven.stellar.org) · 组织维护
 
 **为 AI agent 提供 Stellar 生态文档与数据的远程 MCP 网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stellar-experimental/stellar-raven 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-30 17（+0）
 
 
 ---

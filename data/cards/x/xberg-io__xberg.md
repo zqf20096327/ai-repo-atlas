@@ -1,6 +1,6 @@
 # xberg-io/xberg
 
-⭐ 9,746 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/xberg-io/xberg) · [官网](https://docs.xberg.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给开发者用的多格式文档提取引擎：文本/表格/元数据+OCR/转录**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

@@ -1,6 +1,6 @@
 # ginkida/rustyhand
 
-⭐ 22 · Rust · MIT · 推送 2026-09-08 · [GitHub](https://github.com/ginkida/rustyhand) · 个人维护
+⭐ 23 · Rust · MIT · 推送 2026-09-08 · [GitHub](https://github.com/ginkida/rustyhand) · 个人维护
 
 **Rust 单二进制的自主 Agent 操作系统，Telegram 优先**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ginkida/rustyhand 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 19 --> 23
-    line [20, 21, 22, 22]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 19 --> 24
+    line [20, 21, 22, 23]
 ```
 
-2026-11-30 20 → 2026-12-29 22（+2）
+2026-12-01 20 → 2026-12-30 23（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # stephanecharette/DarkMark
 
-⭐ 234 · C++ · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/stephanecharette/DarkMark) · [官网](https://www.ccoderun.ca/darkmark/Summary.html) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Darknet/YOLO 标注图像的 C++ 桌面工具**
 
@@ -11,7 +11,7 @@ C++ GUI 图像标注工具，面向使用 Darknet 神经网络框架的用户：
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

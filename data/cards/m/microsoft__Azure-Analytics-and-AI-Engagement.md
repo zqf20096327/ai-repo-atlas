@@ -1,6 +1,6 @@
 # microsoft/Azure-Analytics-and-AI-Engagement
 
-⭐ 179 · Jupyter Notebook · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/Azure-Analytics-and-AI-Engagement) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **微软面向合作伙伴的行业场景 Data & AI 演示加速器（DPoC）索引**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # CornellNLP/ConvoKit
 
-⭐ 659 · Jupyter Notebook · MIT · 推送 2026-10-16 · [GitHub](https://github.com/CornellNLP/ConvoKit) · [官网](https://convokit.cornell.edu/documentation/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **对话分析工具包：为研究者和开发者提取对话特征与社会现象**
 
@@ -11,7 +11,7 @@ Cornell NLP 组维护的 Python 工具包，提供统一接口（与 scikit-lear
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

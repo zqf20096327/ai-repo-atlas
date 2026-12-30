@@ -1,6 +1,6 @@
 # arassadin/image-compression-benchmarking
 
-⭐ 42 · Python · WTFPL · 推送 2026-08-13 · [GitHub](https://github.com/arassadin/image-compression-benchmarking) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **RNN 图像压缩方法与传统编解码器的质量基准对比工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | WTFPL |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

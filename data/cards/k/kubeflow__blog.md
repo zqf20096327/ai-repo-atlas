@@ -1,6 +1,6 @@
 # kubeflow/blog
 
-⭐ 32 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/kubeflow/blog) · [官网](https://blog.kubeflow.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Kubeflow 官方博客：基于 fastpages 的社区博客仓库**
 
@@ -11,7 +11,7 @@ Kubeflow 社区的官方博客站点（blog.kubeflow.org）内容仓库，基于
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ravitemer/mcp-hub
 
-⭐ 533 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ravitemer/mcp-hub) · [官网](https://www.npmjs.com/package/mcp-hub) · 个人维护
+⭐ 534 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ravitemer/mcp-hub) · [官网](https://www.npmjs.com/package/mcp-hub) · 个人维护
 
 **MCP 服务器集中管理器：统一启停、监控与接入**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ravitemer/mcp-hub 星数(近 7 点)"
-    x-axis ["2026-10-18", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-25", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 520 --> 534
-    line [521, 531, 530, 531, 532, 533, 533]
+    x-axis ["2026-10-18", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-25", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 520 --> 535
+    line [521, 531, 530, 531, 532, 533, 534]
 ```
 
-2026-10-18 521 → 2026-12-29 533（+12）
+2026-10-18 521 → 2026-12-30 534（+13）
 
 
 ---

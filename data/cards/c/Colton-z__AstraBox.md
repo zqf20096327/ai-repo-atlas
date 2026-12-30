@@ -1,6 +1,6 @@
 # Colton-z/AstraBox
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Colton-z/AstraBox) · [官网](https://www.astrabox.ai) · 个人维护 · 中文 README
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Colton-z/AstraBox) · [官网](https://www.astrabox.ai) · 个人维护 · 中文 README
 
 **自托管平台：在自己基础设施上以托管方式运行 Claude Code 等 Agent 程序**
 
@@ -47,12 +47,12 @@ AstraBox 是一个开源、自托管的 Agent 运行平台：将用户已使用�
 ```mermaid
 xychart-beta
     title "Colton-z/AstraBox 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-20", "2026-12-30"]
     y-axis "stars" 16 --> 19
     line [17, 18, 17, 18, 18]
 ```
 
-2026-11-30 17 → 2026-12-29 18（+1）
+2026-12-01 17 → 2026-12-30 18（+1）
 
 
 ---

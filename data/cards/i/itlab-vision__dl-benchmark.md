@@ -1,6 +1,6 @@
 # itlab-vision/dl-benchmark
 
-⭐ 37 · HTML · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/itlab-vision/dl-benchmark) · [官网](http://hpc-education.unn.ru/dli) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多框架深度学习推理性能基准测试工具**
 
@@ -11,7 +11,7 @@ DLI 测量多种深度学习模型在不同推理框架与硬件上的推理性�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

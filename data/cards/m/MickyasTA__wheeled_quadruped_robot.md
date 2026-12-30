@@ -1,6 +1,6 @@
 # MickyasTA/wheeled_quadruped_robot
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-07-19 · [GitHub](https://github.com/MickyasTA/wheeled_quadruped_robot) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Isaac Lab+PPO 训练自平衡轮式四足机器人的 RL 项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

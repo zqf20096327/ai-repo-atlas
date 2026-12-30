@@ -1,6 +1,6 @@
 # gremlord/gremlord
 
-⭐ 15 · Go · MIT · 推送 2026-09-28 · [GitHub](https://github.com/gremlord/gremlord) · [官网](https://runagentic.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发者的 Claude Code 本地多模型路由器：带预算与花费追踪**
 
@@ -11,7 +11,7 @@ gremlord 是一个用 Go 编写的本地路由器，包裹未修改的 Claude Co
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

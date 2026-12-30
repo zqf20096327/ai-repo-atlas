@@ -1,6 +1,6 @@
 # rsdouglas/janee
 
-⭐ 30 · TypeScript · MIT · 推送 2026-03-17 · [GitHub](https://github.com/rsdouglas/janee) · [官网](https://janee.io) · 个人维护
+⭐ 29 · TypeScript · MIT · 推送 2026-03-17 · [GitHub](https://github.com/rsdouglas/janee) · [官网](https://janee.io) · 个人维护
 
 **面向 AI agent 的 MCP 密钥管理服务器：注入凭据、不暴露明文密钥**
 
@@ -46,12 +46,12 @@ Janee 是一个 MCP 服务器，用于为 AI agent 管理 API 密钥：密钥加
 ```mermaid
 xychart-beta
     title "rsdouglas/janee 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 28 --> 31
+    line [30, 29]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-30 29（-1）
 
 
 ---

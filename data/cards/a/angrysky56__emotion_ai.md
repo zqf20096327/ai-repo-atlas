@@ -1,6 +1,6 @@
 # angrysky56/emotion_ai
 
-⭐ 13 · Python · 推送 2026-09-15 · [GitHub](https://github.com/angrysky56/emotion_ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地单用户 AI 伴侣后端：带情绪模拟与向量记忆**
 

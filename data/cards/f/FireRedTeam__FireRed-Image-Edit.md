@@ -1,6 +1,6 @@
 # FireRedTeam/FireRed-Image-Edit
 
-⭐ 1,392 · Python · Apache-2.0 · 推送 2026-04-03 · [GitHub](https://github.com/FireRedTeam/FireRed-Image-Edit) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **开源图像编辑基础模型：按指令高保真编辑与多元素融合**
 
@@ -11,7 +11,7 @@ FireRedTeam 发布的通用图像编辑扩散模型（1.0/1.1/蒸馏版），基
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-24g` | |

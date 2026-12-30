@@ -1,6 +1,6 @@
 # friedrichor/WebTestBench
 
-⭐ 13 · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/friedrichor/WebTestBench) · [官网](https://friedrichor.github.io/WebTestBench/) · 个人维护
+⭐ 14 · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/friedrichor/WebTestBench) · [官网](https://friedrichor.github.io/WebTestBench/) · 个人维护
 
 **评测 LLM agent 能否端到端做 Web 测试的基准**
 
@@ -46,12 +46,12 @@ WebTestBench 是一个 Web 测试评测基准：以 100 个 Web 应用、7 个�
 ```mermaid
 xychart-beta
     title "friedrichor/WebTestBench 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-27", "2026-12-30"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-27 13 → 2026-12-29 13（+0）
+2026-12-27 13 → 2026-12-30 14（+1）
 
 
 ---

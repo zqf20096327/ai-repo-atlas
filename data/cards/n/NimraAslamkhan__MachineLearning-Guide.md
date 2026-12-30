@@ -1,6 +1,6 @@
 # NimraAslamkhan/MachineLearning-Guide
 
-⭐ 15 · Jupyter Notebook · 推送 2026-04-08 · [GitHub](https://github.com/NimraAslamkhan/MachineLearning-Guide) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于《Hands-On ML》一书的机器学习学习笔记仓库**
 

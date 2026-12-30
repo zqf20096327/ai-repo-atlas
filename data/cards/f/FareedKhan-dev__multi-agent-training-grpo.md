@@ -1,6 +1,6 @@
 # FareedKhan-dev/multi-agent-training-grpo
 
-⭐ 67 · Jupyter Notebook · MIT · 推送 2026-02-09 · [GitHub](https://github.com/FareedKhan-dev/multi-agent-training-grpo) · [官网](https://medium.com/@fareedkhandev/building-modern-ai-agentic-systemagentic-system-optimization-for-effective-planning-and-tool-f698e831d730) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **GRPO 训练多智能体系统的教程：数据预处理到强化学习实践**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

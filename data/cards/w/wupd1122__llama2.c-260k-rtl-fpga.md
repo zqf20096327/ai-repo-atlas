@@ -1,6 +1,6 @@
 # wupd1122/llama2.c-260k-rtl-fpga
 
-⭐ 27 · Verilog · 推送 2026-05-30 · [GitHub](https://github.com/wupd1122/llama2.c-260k-rtl-fpga) · 个人维护
+⭐ 28 · Verilog · 推送 2026-05-30 · [GitHub](https://github.com/wupd1122/llama2.c-260k-rtl-fpga) · 个人维护
 
 **在 FPGA 上用 Verilog RTL 实现 llama2.c stories260K 前向推理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wupd1122/llama2.c-260k-rtl-fpga 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 25 --> 29
+    line [26, 27, 28]
 ```
 
-2026-11-30 26 → 2026-12-29 27（+1）
+2026-12-01 26 → 2026-12-30 28（+2）
 
 
 ---

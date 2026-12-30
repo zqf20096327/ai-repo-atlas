@@ -1,6 +1,6 @@
 # tensorgi/TPA
 
-⭐ 466 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tensorgi/TPA) · [官网](https://tensorgi.github.io/TPA) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Tensor Product Attention Transformer (T6) 官方预训练代码**
 
@@ -11,7 +11,7 @@ NeurIPS 2025 Spotlight 论文 "Tensor Product Attention Is All You Need" 的官�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |

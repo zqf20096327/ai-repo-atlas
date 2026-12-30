@@ -1,6 +1,6 @@
 # nidioganteng/ai-support-platform
 
-⭐ 17 · TypeScript · 推送 2026-08-05 · [GitHub](https://github.com/nidioganteng/ai-support-platform) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多租户 AI 客服平台：企业上传文档即得 RAG 应答助手**
 

@@ -1,6 +1,6 @@
 # WestFox-AwA/dsh-wish-specializer
 
-⭐ 153 · JavaScript · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/WestFox-AwA/dsh-wish-specializer) · 个人维护 · 中文 README
+⭐ 154 · JavaScript · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/WestFox-AwA/dsh-wish-specializer) · 个人维护 · 中文 README
 
 **DSH 插件：发送前把一句话愿望补全为可执行要求**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "WestFox-AwA/dsh-wish-specializer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
-    y-axis "stars" 151 --> 154
-    line [152, 153, 153]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
+    y-axis "stars" 151 --> 155
+    line [152, 153, 154]
 ```
 
-2026-11-30 152 → 2026-12-29 153（+1）
+2026-12-01 152 → 2026-12-30 154（+2）
 
 
 ---

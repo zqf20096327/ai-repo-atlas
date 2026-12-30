@@ -1,6 +1,6 @@
 # microsoft/mcsmcp
 
-⭐ 342 · 推送 2026-03-08 · [GitHub](https://github.com/microsoft/mcsmcp) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **创建 MCP Server 并在 Copilot Studio 使用的实验教程（已迁移）**
 

@@ -1,6 +1,6 @@
 # itshamzabendelladj/AIGuardSIEM
 
-⭐ 103 · C++ · 推送 2026-07-23 · [GitHub](https://github.com/itshamzabendelladj/AIGuardSIEM) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向企业 SOC 的高吞吐 SIEM/XDR 平台，含 ML 实时检测**
 

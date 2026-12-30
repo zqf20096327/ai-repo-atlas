@@ -1,6 +1,6 @@
 # LeoYeAI/talewell
 
-⭐ 547 · JavaScript · MIT · 推送 2026-10-01 · [GitHub](https://github.com/LeoYeAI/talewell) · [官网](https://myclaw.ai) · 组织维护 · 中文 README
+⭐ 548 · JavaScript · MIT · 推送 2026-10-01 · [GitHub](https://github.com/LeoYeAI/talewell) · [官网](https://myclaw.ai) · 组织维护 · 中文 README
 
 **面向各类 agent 平台的插件式长期记忆层，AMP 协议参考实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LeoYeAI/talewell 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-06", "2026-12-14", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-06", "2026-12-14", "2026-12-24", "2026-12-30"]
     y-axis "stars" 546 --> 550
-    line [549, 548, 547, 548, 547, 547]
+    line [549, 548, 547, 548, 547, 548]
 ```
 
-2026-11-30 549 → 2026-12-29 547（-2）
+2026-12-01 549 → 2026-12-30 548（-1）
 
 
 ---

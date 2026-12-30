@@ -1,6 +1,6 @@
 # qdrant/video-anomaly-edge
 
-⭐ 17 · TypeScript · 推送 2026-10-28 · [GitHub](https://github.com/qdrant/video-anomaly-edge) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **边缘到云的实时视频异常检测参考架构（Qdrant）**
 

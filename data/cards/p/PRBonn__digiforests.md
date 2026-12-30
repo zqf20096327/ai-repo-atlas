@@ -1,6 +1,6 @@
 # PRBonn/digiforests
 
-⭐ 34 · Python · MIT · 推送 2026-04-28 · [GitHub](https://github.com/PRBonn/digiforests) · [官网](https://www.ipb.uni-bonn.de/data/digiforest-dataset/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **森林 LiDAR 数据集开发套件：数据处理与全景分割训练工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

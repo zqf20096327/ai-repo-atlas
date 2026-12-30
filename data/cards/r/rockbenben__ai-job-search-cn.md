@@ -1,6 +1,6 @@
 # rockbenben/ai-job-search-cn
 
-⭐ 60 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rockbenben/ai-job-search-cn) · [官网](https://github.com/rockbenben/ai-job-search-cn/blob/main/SETUP.md) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AI 工具驱动的国内求职助手：搜岗筛选并备好投递材料**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

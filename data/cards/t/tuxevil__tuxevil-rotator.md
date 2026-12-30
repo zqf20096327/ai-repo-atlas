@@ -1,6 +1,6 @@
 # tuxevil/tuxevil-rotator
 
-⭐ 88 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/tuxevil/tuxevil-rotator) · 个人维护
+⭐ 89 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/tuxevil/tuxevil-rotator) · 个人维护
 
 **多提供商多账号 AI 代理轮换网关：配额路由与成本审计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tuxevil/tuxevil-rotator 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07", "2026-12-16", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-16", "2026-12-24", "2026-12-30"]
     y-axis "stars" 85 --> 90
-    line [86, 87, 88, 89, 88, 88]
+    line [86, 87, 88, 89, 88, 89]
 ```
 
-2026-11-30 86 → 2026-12-29 88（+2）
+2026-12-01 86 → 2026-12-30 89（+3）
 
 
 ---

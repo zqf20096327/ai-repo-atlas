@@ -1,6 +1,6 @@
 # openai/openai-imagegen-demo
 
-⭐ 102 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/openai/openai-imagegen-demo) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **拍照生成多风格人像图的 Next.js 演示应用，调用 OpenAI Image API**
 
@@ -11,7 +11,7 @@ OpenAI 官方提供的 Next.js 照相亭示例应用：用户拍摄或上传人�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # skydost-team/skydost
 
-⭐ 6 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/skydost-team/skydost) · [官网](https://skydost-team.github.io/skydost/) · 组织维护
+⭐ 7 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/skydost-team/skydost) · [官网](https://skydost-team.github.io/skydost/) · 组织维护
 
 **给 Windows 用户的隐私优先语音桌面代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "skydost-team/skydost 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 7
-    line [3, 6, 6]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 8
+    line [3, 6, 7]
 ```
 
-2026-12-27 3 → 2026-12-29 6（+3）
+2026-12-27 3 → 2026-12-30 7（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # NVIDIA/Broadcast-Skills
 
-⭐ 23 · Standard ML · NOASSERTION · 推送 2026-10-02 · [GitHub](https://github.com/NVIDIA/Broadcast-Skills) · [官网](https://www.nvidia.com/broadcast-app/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 AI Agent 通过 MCP 驱动 NVIDIA Broadcast 应用音视频 AI 特效**
 
@@ -11,7 +11,7 @@ NVIDIA 维护的 agent 技能包：通过 NVIDIA Broadcast 2.3+ 在本地回环�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

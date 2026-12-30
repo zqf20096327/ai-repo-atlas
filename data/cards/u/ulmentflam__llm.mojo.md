@@ -1,6 +1,6 @@
 # ulmentflam/llm.mojo
 
-⭐ 34 · Mojo · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/ulmentflam/llm.mojo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Mojo 手写 CUDA/Metal GPU 内核训练 GPT-2 的实现**
 
@@ -11,7 +11,7 @@ Andrej Karpathy llm.c 的 Mojo 移植，扩展了 @dorjeduck 的 llm.🔥 GPU �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

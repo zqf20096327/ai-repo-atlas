@@ -45,12 +45,12 @@ DBUSVN Memory 让编程 Agent 把决策、规则、偏好、已完成任务与�
 ```mermaid
 xychart-beta
     title "quangapit/dbusvn-memory 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-29 3（+0）
+2026-12-24 3 → 2026-12-30 3（+0）
 
 
 ---

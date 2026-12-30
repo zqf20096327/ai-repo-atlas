@@ -1,6 +1,6 @@
 # WeizhenLiuBioinform/HALVS-Hierarchical-Vein-Segment
 
-⭐ 18 · Python · 推送 2026-01-29 · [GitHub](https://github.com/WeizhenLiuBioinform/HALVS-Hierarchical-Vein-Segment) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **叶脉层级分割数据集与半监督分割方法（IJCAI2024 论文）**
 

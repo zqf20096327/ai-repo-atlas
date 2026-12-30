@@ -1,6 +1,6 @@
 # roscibely/neural_networks
 
-⭐ 22 · Python · GPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/roscibely/neural_networks) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **神经网络课程的讲义资源仓库（UFERSA 本科）**
 
@@ -11,7 +11,7 @@ UFERSA 计算机工程专业的神经网络课程（PEX0023）配套 GitHub 仓�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ahmedfgad/KivyAndroidClassification
 
-⭐ 26 · Python · 推送 2026-10-17 · [GitHub](https://github.com/ahmedfgad/KivyAndroidClassification) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Android 上用 NumPy ANN 做图像分类的 Kivy 应用示例项目**
 

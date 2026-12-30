@@ -1,6 +1,6 @@
 # wink-run/tokenbank
 
-⭐ 112 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/wink-run/tokenbank) · [官网](https://tokenbank.wink.run) · 组织维护 · 中文 README
+⭐ 112 · JavaScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/wink-run/tokenbank) · [官网](https://tokenbank.wink.run) · 组织维护 · 中文 README
 
 **本地 LLM 网关：统一管理 agents 与模型的请求、路由与用量**
 
@@ -47,12 +47,12 @@ Token Bank 是一个部署在本机的 AI 网关：为模型请求与 agent 任�
 ```mermaid
 xychart-beta
     title "wink-run/tokenbank 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-24", "2026-12-30"]
     y-axis "stars" 110 --> 113
     line [111, 112, 111, 112, 112]
 ```
 
-2026-11-30 111 → 2026-12-29 112（+1）
+2026-12-01 111 → 2026-12-30 112（+1）
 
 
 ---

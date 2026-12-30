@@ -1,6 +1,6 @@
 # Parithosh-Varma/puter-pool
 
-⭐ 51 · TypeScript · EPL-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/Parithosh-Varma/puter-pool) · [官网](https://puterpool.pages.dev/) · 个人维护
+⭐ 52 · TypeScript · EPL-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/Parithosh-Varma/puter-pool) · [官网](https://puterpool.pages.dev/) · 个人维护
 
 **汇聚多个 Puter 免费账户额度的本地 AI API 代理池**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Parithosh-Varma/puter-pool 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 48 --> 52
-    line [49, 50, 51, 51]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 48 --> 53
+    line [49, 50, 51, 52]
 ```
 
-2026-11-30 49 → 2026-12-29 51（+2）
+2026-12-01 49 → 2026-12-30 52（+3）
 
 
 ---

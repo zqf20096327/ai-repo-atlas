@@ -1,6 +1,6 @@
 # InternLM/SpatialASM
 
-⭐ 32 · Python · 推送 2026-10-17 · [GitHub](https://github.com/InternLM/SpatialASM) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向 LVLM 的空间推理训练框架与配套模型/数据集**
 

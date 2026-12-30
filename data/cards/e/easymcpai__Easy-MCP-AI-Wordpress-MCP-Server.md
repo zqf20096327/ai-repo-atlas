@@ -1,6 +1,6 @@
 # easymcpai/Easy-MCP-AI-Wordpress-MCP-Server
 
-⭐ 17 · GPL-2.0 · 推送 2026-06-01 · [GitHub](https://github.com/easymcpai/Easy-MCP-AI-Wordpress-MCP-Server) · [官网](https://easymcpai.com/) · 组织维护
+⭐ 16 · GPL-2.0 · 推送 2026-06-01 · [GitHub](https://github.com/easymcpai/Easy-MCP-AI-Wordpress-MCP-Server) · [官网](https://easymcpai.com/) · 组织维护
 
 **把 WordPress 站点暴露为远程 MCP 服务器的插件（214 工具）**
 
@@ -45,12 +45,12 @@ WordPress 插件，将站点以远程 MCP 服务器形式通过 HTTPS 暴露，�
 ```mermaid
 xychart-beta
     title "easymcpai/Easy-MCP-AI-Wordpress-MCP-Server 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-13", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-13", "2026-12-17", "2026-12-30"]
     y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17, 17]
+    line [14, 15, 16, 17, 16]
 ```
 
-2026-11-30 14 → 2026-12-29 17（+3）
+2026-12-01 14 → 2026-12-30 16（+2）
 
 
 ---

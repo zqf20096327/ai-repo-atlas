@@ -1,6 +1,6 @@
 # erectbranch/MIT-Efficient-AI
 
-⭐ 60 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/erectbranch/MIT-Efficient-AI) · [官网](https://erectbranch.github.io/#/MIT-Efficient-AI/notes/) · 组织维护
+⭐ 61 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/erectbranch/MIT-Efficient-AI) · [官网](https://erectbranch.github.io/#/MIT-Efficient-AI/notes/) · 组织维护
 
 **MIT 6.S965/6.5940 高效 AI 计算课程讲义集合**
 
@@ -46,12 +46,12 @@ MIT Song Han 团队课程 TinyML and Efficient AI Computing 的讲义仓库，�
 ```mermaid
 xychart-beta
     title "erectbranch/MIT-Efficient-AI 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 57 --> 61
-    line [58, 59, 60, 60]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-30"]
+    y-axis "stars" 57 --> 62
+    line [58, 59, 60, 61]
 ```
 
-2026-11-30 58 → 2026-12-29 60（+2）
+2026-12-01 58 → 2026-12-30 61（+3）
 
 
 ---

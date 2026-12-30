@@ -1,6 +1,6 @@
 # IvenKooLab/comfy-agent
 
-⭐ 38 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/IvenKooLab/comfy-agent) · [官网](https://github.com/IvenKooLab/comfy-agent/releases/latest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向短剧创作者的 ComfyUI 创作台：提示词、工作流、任务与成片一站式操作**
 
@@ -11,7 +11,7 @@ ComfyAgent 是一个连接 ComfyUI 的创作台，提供浏览器版与 Windows 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

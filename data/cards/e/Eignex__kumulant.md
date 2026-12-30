@@ -1,6 +1,6 @@
 # Eignex/kumulant
 
-⭐ 14 · Kotlin · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Eignex/kumulant) · [官网](https://eignex.com/docs/kumulant) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Kotlin/KMP 流式机器学习库：在线回归、bandit、sketch 与统计**
 
@@ -11,7 +11,7 @@ Kotlin 多平台流式机器学习库，所有模型在线运行：数据边到�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

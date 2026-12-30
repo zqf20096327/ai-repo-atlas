@@ -1,6 +1,6 @@
 # allcolor/PawFlow-Agents
 
-⭐ 27 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/allcolor/PawFlow-Agents) · [官网](https://pawflow.allcolor.org/) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/allcolor/PawFlow-Agents) · [官网](https://pawflow.allcolor.org/) · 个人维护
 
 **自托管 agent 运行时：在自己的机器与工具上持久运行 AI 工作流**
 
@@ -47,12 +47,12 @@ PawFlow 是位于聊天 agent、本地工具与生产工作流之间的运行时
 ```mermaid
 xychart-beta
     title "allcolor/PawFlow-Agents 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-30 27（+0）
 
 
 ---

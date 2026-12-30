@@ -1,6 +1,6 @@
 # chenin0931/OpenWorkbuddy
 
-⭐ 11 · TypeScript · MIT · 推送 2026-07-14 · [GitHub](https://github.com/chenin0931/OpenWorkbuddy) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 本地优先桌面 Agent：BYOK 接模型，带审批与审计的自动化工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

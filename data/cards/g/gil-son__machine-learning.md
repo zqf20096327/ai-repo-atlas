@@ -1,6 +1,6 @@
 # gil-son/machine-learning
 
-⭐ 17 · Jupyter Notebook · 推送 2026-11-02 · [GitHub](https://github.com/gil-son/machine-learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习理论与实践的入门教学指南仓库**
 

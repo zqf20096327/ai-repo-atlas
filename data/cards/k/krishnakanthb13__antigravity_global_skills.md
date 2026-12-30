@@ -1,6 +1,6 @@
 # krishnakanthb13/antigravity_global_skills
 
-⭐ 79 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/krishnakanthb13/antigravity_global_skills) · [官网](https://antigravity.google/docs/skills) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Antigravity IDE 提供 22+ 个自动化开发工作流的技能集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

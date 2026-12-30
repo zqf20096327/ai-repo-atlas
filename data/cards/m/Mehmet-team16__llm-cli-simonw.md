@@ -1,6 +1,6 @@
 # Mehmet-team16/llm-cli-simonw
 
-⭐ 438 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Mehmet-team16/llm-cli-simonw) · [官网](https://mehmet-team16.github.io/llm-cli-simonw/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给脚本开发者的 LLM 命令行工具：发提示、流式回复、打印 token 用量**
 
@@ -11,7 +11,7 @@ Windows 10/11 下的命令行工具，面向在定时任务和 CI 步骤中调�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

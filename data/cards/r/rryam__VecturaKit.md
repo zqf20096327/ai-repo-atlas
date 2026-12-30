@@ -1,6 +1,6 @@
 # rryam/VecturaKit
 
-⭐ 329 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rryam/VecturaKit) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为端上 RAG 应用提供的 Swift 本地向量数据库**
 
@@ -11,7 +11,7 @@ Swift 编写的向量数据库框架，提供本地向量存储、索引与混�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

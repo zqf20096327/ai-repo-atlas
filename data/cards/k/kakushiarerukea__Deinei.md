@@ -1,6 +1,6 @@
 # kakushiarerukea/Deinei
 
-⭐ 23 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/kakushiarerukea/Deinei) · [官网](https://x.com/DeineiDev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 AI 伴侣应用：长期记忆 RAG + Live2D/VRM 3D 形象 + 实时语音**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

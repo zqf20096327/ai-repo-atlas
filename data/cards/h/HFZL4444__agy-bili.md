@@ -1,6 +1,6 @@
 # HFZL4444/agy-bili
 
-⭐ 21 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/HFZL4444/agy-bili) · 个人维护 · 中文 README
+⭐ 91 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/HFZL4444/agy-bili) · [官网](https://glama.ai/mcp/servers/HFZL4444/agy-bili) · 个人维护 · 中文 README
 
 **给 AI 编码代理读取 B 站视频字幕/评论的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "HFZL4444/agy-bili 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 14 --> 98
+    line [21, 91]
 ```
 
-2026-12-28 21 → 2026-12-29 21（+0）
+2026-12-28 21 → 2026-12-30 91（+70）
 
 
 ---

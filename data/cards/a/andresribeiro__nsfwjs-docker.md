@@ -1,6 +1,6 @@
 # andresribeiro/nsfwjs-docker
 
-⭐ 99 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/andresribeiro/nsfwjs-docker) · [官网](https://hub.docker.com/r/andresribeiroo/nsfwjs) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 NSFW 图像检测 API，Docker 一键部署**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

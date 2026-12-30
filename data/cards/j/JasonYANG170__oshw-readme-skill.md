@@ -1,6 +1,6 @@
 # JasonYANG170/oshw-readme-skill
 
-⭐ 23 · 推送 2026-10-02 · [GitHub](https://github.com/JasonYANG170/oshw-readme-skill) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为立创开源硬件项目生成产品级展示页面的 AI Skill**
 

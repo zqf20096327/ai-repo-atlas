@@ -1,6 +1,6 @@
 # objeck/objeck-lang
 
-⭐ 168 · C++ · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 个人维护
+⭐ 168 · C++ · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 个人维护
 
 **内置 MCP 与本地模型库的通用编程语言和 JIT 运行时**
 
@@ -47,12 +47,12 @@ Objeck 是自带编译器与运行时的通用编程语言：`.obs` 源码经 `o
 ```mermaid
 xychart-beta
     title "objeck/objeck-lang 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
     y-axis "stars" 166 --> 169
     line [167, 168, 168]
 ```
 
-2026-11-30 167 → 2026-12-29 168（+1）
+2026-12-01 167 → 2026-12-30 168（+1）
 
 
 ---

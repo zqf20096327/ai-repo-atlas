@@ -1,6 +1,6 @@
 # optuna/optunahub-web
 
-⭐ 11 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/optuna/optunahub-web) · [官网](https://hub.optuna.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **OptunaHub 黑盒优化包注册平台的前端网站**
 
@@ -11,7 +11,7 @@ OptunaHub Registry 的前端仓库：提供 OptunaHub 网站的 Web 界面，Opt
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # whyiyhw/seek
 
-⭐ 24 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/whyiyhw/seek) · [官网](https://seek.whyiyhw.com) · 个人维护 · 中文 README
+⭐ 24 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/whyiyhw/seek) · [官网](https://seek.whyiyhw.com) · 个人维护 · 中文 README
 
 **给开发者的本地编码 agent 引擎：单二进制、脚本可驱动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "whyiyhw/seek 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-30 24（+0）
 
 
 ---

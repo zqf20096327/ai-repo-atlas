@@ -46,12 +46,12 @@ reef 是一个 CLI 工具，用于在自有服务器上的 microsandbox microVM 
 ```mermaid
 xychart-beta
     title "skalenetwork/microsandbox-reef 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-30 26 → 2026-12-29 27（+1）
+2026-12-01 26 → 2026-12-30 27（+1）
 
 
 ---

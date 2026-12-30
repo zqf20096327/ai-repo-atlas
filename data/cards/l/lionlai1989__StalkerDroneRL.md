@@ -1,6 +1,6 @@
 # lionlai1989/StalkerDroneRL
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/lionlai1989/StalkerDroneRL) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ROS2+Gazebo 全容器化的无人机 RL 追踪目标仿真项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

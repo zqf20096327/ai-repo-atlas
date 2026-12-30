@@ -1,6 +1,6 @@
 # yeuxuan/fde-teach
 
-⭐ 11 · CSS · NOASSERTION · 推送 2026-08-27 · [GitHub](https://github.com/yeuxuan/fde-teach) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向零基础学习者的前沿部署工程师中文实战课程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

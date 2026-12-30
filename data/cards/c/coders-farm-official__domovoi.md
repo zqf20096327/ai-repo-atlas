@@ -1,6 +1,6 @@
 # coders-farm-official/domovoi
 
-⭐ 13 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/coders-farm-official/domovoi) · [官网](https://codersfarm.org/domovoi) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管家庭服务器：本地语音助手、媒体与文件，全部留在家里**
 
@@ -11,7 +11,7 @@ Domovoi 把一台常开的电脑变成家庭自托管系统：集中管理音乐
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

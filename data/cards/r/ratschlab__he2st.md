@@ -1,6 +1,6 @@
 # ratschlab/he2st
 
-⭐ 15 · Jupyter Notebook · MIT · 推送 2026-05-12 · [GitHub](https://github.com/ratschlab/he2st) · [官网](https://www.medrxiv.org/content/10.1101/2025.02.09.25321567v1) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从 H&E 病理图像预测空间转录组的论文代码（DeepSpot）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

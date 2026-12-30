@@ -1,6 +1,6 @@
 # gr8monk3ys/blog-ai
 
-⭐ 58 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/gr8monk3ys/blog-ai) · [官网](https://blog-ai.vivancedata.com) · 个人维护
+⭐ 58 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/gr8monk3ys/blog-ai) · [官网](https://blog-ai.vivancedata.com) · 个人维护
 
 **为内容创作者训练品牌口吻生成博客与书籍并发布的工具**
 
@@ -46,12 +46,12 @@ Next.js Web 应用加 FastAPI 后端加浏览器扩展，生成训练过品牌�
 ```mermaid
 xychart-beta
     title "gr8monk3ys/blog-ai 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-30"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-12-10 58 → 2026-12-29 58（+0）
+2026-12-10 58 → 2026-12-30 58（+0）
 
 
 ---

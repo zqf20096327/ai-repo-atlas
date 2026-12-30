@@ -1,6 +1,6 @@
 # Ayanami0730/paper-read-skill
 
-⭐ 20 · 推送 2026-07-02 · [GitHub](https://github.com/Ayanami0730/paper-read-skill) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **供 AI Agent 深度阅读论文与博客的 prompt 技能集**
 

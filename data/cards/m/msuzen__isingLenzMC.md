@@ -1,6 +1,6 @@
 # msuzen/isingLenzMC
 
-⭐ 53 · Jupyter Notebook · NOASSERTION · 推送 2026-05-12 · [GitHub](https://github.com/msuzen/isingLenzMC) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **一维 Ising 模型蒙特卡洛模拟的 R 包（含 C 核心）**
 
@@ -11,7 +11,7 @@ R 语言科学计算包，提供 Metropolis 与 Glauber 单自旋翻转动力学
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

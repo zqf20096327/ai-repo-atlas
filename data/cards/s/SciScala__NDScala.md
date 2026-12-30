@@ -1,6 +1,6 @@
 # SciScala/NDScala
 
-⭐ 48 · Scala · AGPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/SciScala/NDScala) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Scala 3 的形状/类型安全 N 维数组（张量）库**
 
@@ -11,7 +11,7 @@ NDScala 是 Scala 3 下的 N 维/多维数组（张量）库，定位类似 NumP
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

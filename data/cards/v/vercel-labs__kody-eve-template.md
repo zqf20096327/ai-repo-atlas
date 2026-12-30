@@ -45,12 +45,12 @@ Kody 是构建在 eve agent 框架上的 GitHub 维护 agent 模板，面向自�
 ```mermaid
 xychart-beta
     title "vercel-labs/kody-eve-template 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 20（+0）
 
 
 ---

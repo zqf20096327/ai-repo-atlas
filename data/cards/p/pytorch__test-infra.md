@@ -1,6 +1,6 @@
 # pytorch/test-infra
 
-⭐ 127 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/pytorch/test-infra) · [官网](https://hud.pytorch.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **支撑 PyTorch CI/CD 系统的测试基础设施代码集合**
 
@@ -11,7 +11,7 @@ PyTorch 组织的测试基础设施仓库：包含追踪禁用测试与慢测试
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

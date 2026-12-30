@@ -1,6 +1,6 @@
 # Agentic-Systems-Lab/Agentic-AutoRAG
 
-⭐ 19 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/Agentic-Systems-Lab/Agentic-AutoRAG) · [官网](https://arxiv.org/abs/2610.08452) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LLM agent 驱动的 RAG 流水线配置优化器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # l1997i/Rapid_Seg
 
-⭐ 53 · Python · MIT · 推送 2026-07-01 · [GitHub](https://github.com/l1997i/Rapid_Seg) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **3D LiDAR 语义分割网络 RAPiD-Seg 的 PyTorch 实现（ECCV 2024 Oral）**
 
@@ -11,7 +11,7 @@ RAPiD-Seg 论文（ECCV 2024 Oral）的官方 PyTorch 实现：提供 RAPiD（Ra
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

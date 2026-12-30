@@ -45,12 +45,12 @@ grim 是面向 AI 编码 agent 配置的包管理 CLI：一次性声明 skill、
 ```mermaid
 xychart-beta
     title "grimoire-rs/grimoire 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-30 17（+0）
 
 
 ---

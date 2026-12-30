@@ -1,6 +1,6 @@
 # Vbj1808/Dokis
 
-⭐ 36 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Vbj1808/Dokis) · [官网](https://pypi.org/project/dokis/) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Vbj1808/Dokis) · [官网](https://pypi.org/project/dokis/) · 个人维护
 
 **RAG 回答的运行时来源审计库：核验每条回答是否有出处**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Vbj1808/Dokis 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 35 --> 37
-    line [36, 36]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 35 --> 38
+    line [36, 37]
 ```
 
-2026-11-30 36 → 2026-12-29 36（+0）
+2026-12-01 36 → 2026-12-30 37（+1）
 
 
 ---

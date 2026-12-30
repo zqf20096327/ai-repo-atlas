@@ -1,6 +1,6 @@
 # DePasqualeOrg/swift-tokenizers
 
-⭐ 10 · Swift · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/DePasqualeOrg/swift-tokenizers) · 组织维护
+⭐ 10 · Swift · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/DePasqualeOrg/swift-tokenizers) · 组织维护
 
 **为 Swift 开发者封装 Hugging Face Rust tokenizer 的分词库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DePasqualeOrg/swift-tokenizers 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-29 10（+0）
+2026-12-10 10 → 2026-12-30 10（+0）
 
 
 ---

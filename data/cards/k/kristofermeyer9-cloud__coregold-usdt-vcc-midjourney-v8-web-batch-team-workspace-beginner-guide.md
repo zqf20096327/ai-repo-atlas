@@ -1,6 +1,6 @@
 # kristofermeyer9-cloud/coregold-usdt-vcc-midjourney-v8-web-batch-team-workspace-beginner-guide
 
-⭐ 38 · 推送 2026-12-18 · [GitHub](https://github.com/kristofermeyer9-cloud/coregold-usdt-vcc-midjourney-v8-web-batch-team-workspace-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 46 · 推送 2026-12-18 · [GitHub](https://github.com/kristofermeyer9-cloud/coregold-usdt-vcc-midjourney-v8-web-batch-team-workspace-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **用 CoreGold 虚拟卡订阅 Midjourney 的分步教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kristofermeyer9-cloud/coregold-usdt-vcc-midjourney-v8-web-batch-team-workspace-beginner-guide 星数(近 6 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 2 --> 41
-    line [5, 16, 21, 37, 38, 38]
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 1 --> 50
+    line [5, 16, 21, 37, 38, 46]
 ```
 
-2026-12-19 5 → 2026-12-29 38（+33）
+2026-12-19 5 → 2026-12-30 46（+41）
 
 
 ---

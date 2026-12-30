@@ -1,6 +1,6 @@
 # DeltaLogicLabs/Mantis
 
-⭐ 25 · TypeScript · MIT · 推送 2026-06-22 · [GitHub](https://github.com/DeltaLogicLabs/Mantis) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自动管理 Meteora DLMM 流动性的 Claude 驱动代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

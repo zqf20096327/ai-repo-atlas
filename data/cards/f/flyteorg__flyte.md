@@ -1,6 +1,6 @@
 # flyteorg/flyte
 
-⭐ 7,815 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/flyteorg/flyte) · [官网](https://flyte.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 Kubernetes 上编排 ML 流水线、模型与 Agent 的 Python 框架**
 
@@ -11,7 +11,7 @@ Flyte 2 提供基于类型安全 Python（async/await）的分布式编排能力
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

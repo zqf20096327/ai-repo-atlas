@@ -1,6 +1,6 @@
 # El-12stu/RelaMind
 
-⭐ 214 · Java · MIT · 推送 2026-12-26 · [GitHub](https://github.com/El-12stu/RelaMind) · 个人维护 · 中文 README
+⭐ 214 · Java · MIT · 推送 2026-12-29 · [GitHub](https://github.com/El-12stu/RelaMind) · 个人维护 · 中文 README
 
 **单用户 AI 日记与反思助手：记录生活并生成可溯源回顾**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "El-12stu/RelaMind 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-19", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-11-14", "2026-11-19", "2026-12-03", "2026-12-30"]
     y-axis "stars" 211 --> 215
     line [212, 213, 214, 214]
 ```
 
-2026-11-13 212 → 2026-12-29 214（+2）
+2026-11-14 212 → 2026-12-30 214（+2）
 
 
 ---

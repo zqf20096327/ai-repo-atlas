@@ -1,6 +1,6 @@
 # xai-org/grok-build
 
-⭐ 28,431 · Rust · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/xai-org/grok-build) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给开发者的终端 AI 编码 Agent（全屏 TUI）**
 
@@ -11,7 +11,7 @@ SpaceXAI 的终端 AI 编码 Agent，以 Rust 编写、全屏 TUI 形式运行�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

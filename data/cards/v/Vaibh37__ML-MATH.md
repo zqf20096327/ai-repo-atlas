@@ -1,6 +1,6 @@
 # Vaibh37/ML-MATH
 
-⭐ 17 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/Vaibh37/ML-MATH) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习数学学习笔记仓库：线代/微积分与 NumPy 实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # gaaiyun/joinquant-skill
 
-⭐ 95 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/gaaiyun/joinquant-skill) · 个人维护 · 中文 README
+⭐ 95 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/gaaiyun/joinquant-skill) · 个人维护 · 中文 README
 
 **给 Coding Agent 用的聚宽量化策略 API 知识库与代码检查工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gaaiyun/joinquant-skill 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-30"]
     y-axis "stars" 92 --> 96
     line [93, 94, 95, 95]
 ```
 
-2026-11-30 93 → 2026-12-29 95（+2）
+2026-12-01 93 → 2026-12-30 95（+2）
 
 
 ---

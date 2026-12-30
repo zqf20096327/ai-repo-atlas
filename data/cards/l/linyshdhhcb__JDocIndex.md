@@ -1,6 +1,6 @@
 # linyshdhhcb/JDocIndex
 
-⭐ 3 · Java · MIT · 推送 2026-12-15 · [GitHub](https://github.com/linyshdhhcb/JDocIndex) · 组织维护 · 中文 README
+⭐ 3 · Java · MIT · 推送 2026-12-29 · [GitHub](https://github.com/linyshdhhcb/JDocIndex) · 组织维护 · 中文 README
 
 **面向 RAG 的 Java 文档离线索引与混合检索库**
 
@@ -47,12 +47,12 @@ JDocIndex 把 PDF、Word、Excel、PowerPoint 解析、分块并生成带原文�
 ```mermaid
 xychart-beta
     title "linyshdhhcb/JDocIndex 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-29 3（+0）
+2026-12-16 3 → 2026-12-30 3（+0）
 
 
 ---

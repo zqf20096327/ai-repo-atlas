@@ -1,6 +1,6 @@
 # tanrikuluozlem/burn
 
-⭐ 122 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/tanrikuluozlem/burn) · 个人维护
+⭐ 122 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/tanrikuluozlem/burn) · 个人维护
 
 **Kubernetes 成本分析与账单核对的 CLI 工具**
 
@@ -46,12 +46,12 @@ Go 编写的 Kubernetes 成本工具：读取集群 API 与 Prometheus 用量数
 ```mermaid
 xychart-beta
     title "tanrikuluozlem/burn 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-14", "2026-12-15", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-14", "2026-12-15", "2026-12-26", "2026-12-30"]
     y-axis "stars" 117 --> 123
     line [118, 119, 121, 122, 121, 122, 122]
 ```
 
-2026-11-30 118 → 2026-12-29 122（+4）
+2026-12-01 118 → 2026-12-30 122（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # YashjitPal/BetterGravity
 
-⭐ 262 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/YashjitPal/BetterGravity) · [官网](https://github.com/YashjitPal/BetterGravity/releases) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Google Antigravity 的开源社区改造平台：主题、插件与增强功能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

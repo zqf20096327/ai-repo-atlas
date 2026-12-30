@@ -1,6 +1,6 @@
 # microsoft/deepRAG
 
-⭐ 105 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/deepRAG) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **扩展经典向量检索 RAG 的实验性检索增强项目**
 
@@ -11,7 +11,7 @@ deepRAG 项目在经典基于向量数据库的检索之外，引入其他搜索
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

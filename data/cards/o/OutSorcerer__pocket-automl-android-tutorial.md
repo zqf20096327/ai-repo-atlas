@@ -1,6 +1,6 @@
 # OutSorcerer/pocket-automl-android-tutorial
 
-⭐ 28 · Kotlin · Apache-2.0 · 推送 2026-07-03 · [GitHub](https://github.com/OutSorcerer/pocket-automl-android-tutorial) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **教程：用 Pocket AutoML 训练图像分类模型并构建 Android 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

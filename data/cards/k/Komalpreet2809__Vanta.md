@@ -1,6 +1,6 @@
 # Komalpreet2809/Vanta
 
-⭐ 10 · Python · 推送 2026-09-05 · [GitHub](https://github.com/Komalpreet2809/Vanta) · [官网](https://vanta.komalpreet.me/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从嘈杂录音中按参考片段提取目标说话人语音**
 

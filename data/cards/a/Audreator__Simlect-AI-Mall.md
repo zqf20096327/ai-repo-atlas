@@ -1,6 +1,6 @@
 # Audreator/Simlect-AI-Mall
 
-⭐ 74 · Java · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Audreator/Simlect-AI-Mall) · [官网](https://www.simlect.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为开发者提供融入对话导购与智能客服的电商微服务系统**
 
@@ -11,7 +11,7 @@ B2C 单商家电商平台的完整实现：Java 侧按商品、订单、支付�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

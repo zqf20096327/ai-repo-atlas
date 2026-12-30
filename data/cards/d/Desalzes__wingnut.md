@@ -1,6 +1,6 @@
 # Desalzes/wingnut
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Desalzes/wingnut) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Desalzes/wingnut) · 个人维护
 
 **开源硬件基准：用 AI agent 探索低成本计算架构**
 
@@ -45,12 +45,12 @@ Wingnut 是一个开源硬件研究项目，将三方向（可重构 LUT/DSP 结
 ```mermaid
 xychart-beta
     title "Desalzes/wingnut 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-25 4 → 2026-12-29 4（+0）
+2026-12-25 4 → 2026-12-30 4（+0）
 
 
 ---

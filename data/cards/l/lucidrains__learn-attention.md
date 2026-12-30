@@ -1,6 +1,6 @@
 # lucidrains/learn-attention
 
-⭐ 63 · HTML · MIT · 推送 2026-12-13 · [GitHub](https://github.com/lucidrains/learn-attention) · [官网](https://lucidrains.github.io/learn-attention/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学生讲解注意力机制的教程仓库**
 
@@ -11,7 +11,7 @@ lucidrains 维护的教学性仓库，目的在于向学生和希望理解 trans
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

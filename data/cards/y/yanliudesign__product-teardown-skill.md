@@ -1,6 +1,6 @@
 # yanliudesign/product-teardown-skill
 
-⭐ 152 · Python · 推送 2026-07-23 · [GitHub](https://github.com/yanliudesign/product-teardown-skill) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向产品经理的产品拆解提示词技能：生成双语 HTML 拆解报告**
 

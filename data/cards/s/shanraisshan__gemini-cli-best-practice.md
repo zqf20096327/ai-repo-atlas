@@ -1,6 +1,6 @@
 # shanraisshan/gemini-cli-best-practice
 
-⭐ 91 · Python · MIT · 推送 2026-05-26 · [GitHub](https://github.com/shanraisshan/gemini-cli-best-practice) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
+⭐ 92 · Python · MIT · 推送 2026-05-26 · [GitHub](https://github.com/shanraisshan/gemini-cli-best-practice) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
 
 **Gemini CLI 最佳实践与技巧策展仓库：概念表、工作流与 29+ 条提示**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shanraisshan/gemini-cli-best-practice 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-27", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-27", "2026-12-28", "2026-12-30"]
     y-axis "stars" 83 --> 93
-    line [84, 87, 88, 89, 90, 91, 92, 91, 91]
+    line [84, 87, 88, 89, 90, 91, 92, 91, 92]
 ```
 
-2026-11-30 84 → 2026-12-29 91（+7）
+2026-12-01 84 → 2026-12-30 92（+8）
 
 
 ---

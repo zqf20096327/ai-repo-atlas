@@ -1,6 +1,6 @@
 # AyingAI/flywhere
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/AyingAI/flywhere) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/AyingAI/flywhere) · 个人维护 · 中文 README
 
 **帮旅行者按票价探索国内外低价机票目的地的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AyingAI/flywhere 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

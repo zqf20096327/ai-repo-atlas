@@ -1,6 +1,6 @@
 # dataflowr/website
 
-⭐ 65 · CSS · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/dataflowr/website) · [官网](https://dataflowr.github.io/website/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **深度学习 DIY 教程模块集合的网站代码**
 
@@ -11,7 +11,7 @@ Deep Learning Do It Yourself 教学站点的源码仓库：以模块形式组织
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

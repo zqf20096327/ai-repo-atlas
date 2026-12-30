@@ -1,6 +1,6 @@
 # watchmesink/berlin_ai_startups
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/watchmesink/berlin_ai_startups) · [官网](https://watchmesink.github.io/berlin_ai_startups/) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/watchmesink/berlin_ai_startups) · [官网](https://watchmesink.github.io/berlin_ai_startups/) · 个人维护
 
 **柏林及欧洲 AI 产品岗位与招聘公司目录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "watchmesink/berlin_ai_startups 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-30 13 → 2026-12-29 14（+1）
+2026-12-01 13 → 2026-12-30 14（+1）
 
 
 ---

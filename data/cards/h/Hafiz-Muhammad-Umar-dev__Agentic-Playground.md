@@ -1,6 +1,6 @@
 # Hafiz-Muhammad-Umar-dev/Agentic-Playground
 
-⭐ 18 · Python · 推送 2026-08-02 · [GitHub](https://github.com/Hafiz-Muhammad-Umar-dev/Agentic-Playground) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人 Agentic AI 项目合集：多智能体、RAG 与自动化实验**
 

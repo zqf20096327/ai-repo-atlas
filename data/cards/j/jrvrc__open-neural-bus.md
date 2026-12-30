@@ -1,6 +1,6 @@
 # jrvrc/open-neural-bus
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/jrvrc/open-neural-bus) · [官网](https://jrvrc.github.io/open-neural-bus/) · 个人维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/jrvrc/open-neural-bus) · [官网](https://jrvrc.github.io/open-neural-bus/) · 个人维护
 
 **给冻结 Transformer 骨干挂载可热插拔 .nmod 专家卡匣的开放 ABI**
 
@@ -45,12 +45,12 @@ ONB 定义一套开放二进制接口规范（ONB-0.1）与运行时：保持骨
 ```mermaid
 xychart-beta
     title "jrvrc/open-neural-bus 星数(近 5 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 11 --> 25
-    line [12, 18, 21, 24, 24]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 11 --> 27
+    line [12, 18, 21, 24, 26]
 ```
 
-2026-12-24 12 → 2026-12-29 24（+12）
+2026-12-24 12 → 2026-12-30 26（+14）
 
 
 ---

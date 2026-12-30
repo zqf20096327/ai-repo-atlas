@@ -45,12 +45,12 @@ LatentPort 论文的配套代码与证据仓库：研究在 Qwen3.5 4B→9B 同�
 ```mermaid
 xychart-beta
     title "mmprotest/latentport-paper 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-30 13（+0）
 
 
 ---

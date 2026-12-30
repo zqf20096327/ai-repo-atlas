@@ -1,6 +1,6 @@
 # openai/chatkit-python
 
-⭐ 399 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/openai/chatkit-python) · [官网](https://openai.github.io/chatkit-python/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **OpenAI 的 Python 聊天界面工具包（README 仅含许可证信息）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

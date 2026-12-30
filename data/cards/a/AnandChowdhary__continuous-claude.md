@@ -1,6 +1,6 @@
 # AnandChowdhary/continuous-claude
 
-⭐ 1,384 · Shell · MIT · 推送 2026-10-29 · [GitHub](https://github.com/AnandChowdhary/continuous-claude) · [官网](https://anandchowdhary.com/open-source/2025/continuous-claude) · 个人维护
+⭐ 1,383 · Shell · MIT · 推送 2026-10-29 · [GitHub](https://github.com/AnandChowdhary/continuous-claude) · [官网](https://anandchowdhary.com/open-source/2025/continuous-claude) · 个人维护
 
 **让 Claude Code 持续循环自主建 PR、等检查并合并的 CLI**
 
@@ -46,12 +46,12 @@ Bash/PowerShell 编排脚本，将 Claude Code 或 Codex CLI 置于循环中：�
 ```mermaid
 xychart-beta
     title "AnandChowdhary/continuous-claude 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 1383 --> 1390
-    line [1389, 1388, 1387, 1386, 1385, 1386, 1387, 1386, 1385, 1384, 1384]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 1382 --> 1390
+    line [1389, 1388, 1387, 1386, 1385, 1386, 1387, 1386, 1385, 1384, 1383]
 ```
 
-2026-11-30 1,389 → 2026-12-29 1,384（-5）
+2026-12-01 1,389 → 2026-12-30 1,383（-6）
 
 
 ---

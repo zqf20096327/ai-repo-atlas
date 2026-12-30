@@ -1,6 +1,6 @@
 # JonasJoe233/rake-mac
 
-⭐ 19 · Swift · MIT · 推送 2026-12-01 · [GitHub](https://github.com/JonasJoe233/rake-mac) · [官网](https://jonasjoe233.github.io/rake-mac/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **macOS 磁盘可视化清理工具：看清空间去向再确认删除**
 
@@ -11,7 +11,7 @@ Rake 将整块磁盘绘制成一张可视化地图，展示空间被谁占用，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

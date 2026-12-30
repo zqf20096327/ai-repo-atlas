@@ -1,6 +1,6 @@
 # georgygospodinov/speech_course
 
-⭐ 117 · Jupyter Notebook · 推送 2026-12-04 · [GitHub](https://github.com/georgygospodinov/speech_course) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MIPT 2025 秋季语音深度学习课程大纲仓库**
 

@@ -1,6 +1,6 @@
 # hengzhe-zhang/EvolutionaryForest
 
-⭐ 169 · Python · LGPL-3.0 · 推送 2026-06-10 · [GitHub](https://github.com/hengzhe-zhang/EvolutionaryForest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于遗传编程的自动特征工程 Python 库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | LGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

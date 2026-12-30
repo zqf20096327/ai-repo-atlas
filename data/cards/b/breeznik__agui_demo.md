@@ -1,6 +1,6 @@
 # breeznik/agui_demo
 
-⭐ 19 · JavaScript · 推送 2026-08-19 · [GitHub](https://github.com/breeznik/agui_demo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **无框架前端的 AG-UI + LangGraph agent 接线参考实现**
 

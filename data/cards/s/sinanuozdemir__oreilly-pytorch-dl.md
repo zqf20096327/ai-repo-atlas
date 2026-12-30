@@ -1,6 +1,6 @@
 # sinanuozdemir/oreilly-pytorch-dl
 
-⭐ 52 · Jupyter Notebook · 推送 2026-04-23 · [GitHub](https://github.com/sinanuozdemir/oreilly-pytorch-dl) · [官网](https://learning.oreilly.com/live-events/deep-learning-for-modern-ai/0642572005084/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **O'Reilly 深度学习培训课程配套代码与 notebook 集合**
 

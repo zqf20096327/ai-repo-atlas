@@ -1,6 +1,6 @@
 # google/adk-docs
 
-⭐ 1,574 · Shell · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/google/adk-docs) · [官网](https://adk.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **构建、评估与部署 AI agent 的代码优先多语言框架**
 
@@ -11,7 +11,7 @@ Agent Development Kit (ADK) 是 google 维护的开源代码优先 AI agent 开�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

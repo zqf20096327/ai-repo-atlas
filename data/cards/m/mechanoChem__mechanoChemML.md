@@ -1,6 +1,6 @@
 # mechanoChem/mechanoChemML
 
-⭐ 17 · Python · BSD-4-Clause · 推送 2026-01-16 · [GitHub](https://github.com/mechanoChem/mechanoChemML) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **计算材料物理的科学机器学习库：连接 ML 平台与偏微分方程求解器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | BSD-4-Clause |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

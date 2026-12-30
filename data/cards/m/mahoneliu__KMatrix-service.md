@@ -1,6 +1,6 @@
 # mahoneliu/KMatrix-service
 
-⭐ 26 · Java · NOASSERTION · 推送 2026-05-20 · [GitHub](https://github.com/mahoneliu/KMatrix-service) · [官网](http://kmatrix.kykms.cn) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向企业的 RAG 知识库与 LLM 工作流平台，可搭建问答助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

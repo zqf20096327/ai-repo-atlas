@@ -1,6 +1,6 @@
 # pengrambo3-tech/ZeusHammer
 
-⭐ 67 · Python · 推送 2026-04-25 · [GitHub](https://github.com/pengrambo3-tech/ZeusHammer) · [官网](https://github.com/pengrambo3-tech/ZeusHammer) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地优先的 AI 超级代理：本地意图路由+三层记忆+语音交互**
 

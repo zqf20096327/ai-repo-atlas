@@ -1,6 +1,6 @@
 # sniklaus/pytorch-liteflownet
 
-⭐ 432 · Python · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/sniklaus/pytorch-liteflownet) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发者用的 LiteFlowNet 光流估计 PyTorch 复现**
 
@@ -11,7 +11,7 @@ LiteFlowNet 光流估计网络的个人 PyTorch 复现，目标与官方 Caffe �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

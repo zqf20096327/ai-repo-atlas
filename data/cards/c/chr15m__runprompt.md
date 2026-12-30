@@ -1,6 +1,6 @@
 # chr15m/runprompt
 
-⭐ 445 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/chr15m/runprompt) · 个人维护
+⭐ 446 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/chr15m/runprompt) · 个人维护
 
 **在 shell 中运行 .prompt 文件获得 LLM 结构化响应的单文件 Python 脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chr15m/runprompt 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 443 --> 446
-    line [444, 445, 445]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 443 --> 447
+    line [444, 445, 446]
 ```
 
-2026-11-30 444 → 2026-12-29 445（+1）
+2026-12-01 444 → 2026-12-30 446（+2）
 
 
 ---

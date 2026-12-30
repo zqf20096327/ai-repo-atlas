@@ -1,6 +1,6 @@
 # ShadowHorn-Project/ShadowHorn
 
-⭐ 15 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ShadowHorn-Project/ShadowHorn) · [官网](https://shadowhorn-project.github.io/) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ShadowHorn-Project/ShadowHorn) · [官网](https://shadowhorn-project.github.io/) · 组织维护
 
 **开源 OSINT 与网络威胁情报平台：聚合侦察、图谱与 AI 分析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ShadowHorn-Project/ShadowHorn 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-12-28 15 → 2026-12-29 15（+0）
+2026-12-28 15 → 2026-12-30 16（+1）
 
 
 ---

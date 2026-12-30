@@ -1,6 +1,6 @@
 # Ooxygen7/SnowAPI
 
-⭐ 38 · Go · AGPL-3.0 · 推送 2026-10-02 · [GitHub](https://github.com/Ooxygen7/SnowAPI) · 个人维护 · 中文 README
+⭐ 39 · Go · AGPL-3.0 · 推送 2026-10-02 · [GitHub](https://github.com/Ooxygen7/SnowAPI) · 个人维护 · 中文 README
 
 **多模型统一 API 网关：聚合上游、计费订阅与运营控制台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ooxygen7/SnowAPI 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-20", "2026-12-30"]
     y-axis "stars" 37 --> 40
-    line [38, 39, 38, 38]
+    line [38, 39, 38, 39]
 ```
 
-2026-11-30 38 → 2026-12-29 38（+0）
+2026-12-01 38 → 2026-12-30 39（+1）
 
 
 ---

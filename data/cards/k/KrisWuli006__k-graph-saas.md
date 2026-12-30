@@ -1,6 +1,6 @@
 # KrisWuli006/k-graph-saas
 
-⭐ 948 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/KrisWuli006/k-graph-saas) · 个人维护 · 中文 README
+⭐ 1,938 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/KrisWuli006/k-graph-saas) · 个人维护 · 中文 README
 
 **面向企业的 GraphRAG 知识库与知识图谱平台，支持私有化部署**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KrisWuli006/k-graph-saas 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 945 --> 949
-    line [946, 948, 948]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 847 --> 2037
+    line [946, 948, 1938]
 ```
 
-2026-12-27 946 → 2026-12-29 948（+2）
+2026-12-27 946 → 2026-12-30 1,938（+992）
 
 
 ---

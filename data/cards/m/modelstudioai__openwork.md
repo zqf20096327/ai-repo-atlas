@@ -1,6 +1,6 @@
 # modelstudioai/openwork
 
-⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/modelstudioai/openwork) · [官网](https://modelstudioai.github.io/openwork/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **本地优先的 AI agent 工作流桌面应用**
 
@@ -11,7 +11,7 @@ ModelStudio 推出的桌面应用，供用户在本地与 AI agent 协作：多�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

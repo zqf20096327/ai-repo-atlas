@@ -1,6 +1,6 @@
 # cnvipstar/codex-model-switch
 
-⭐ 14 · Shell · MIT · 推送 2026-06-18 · [GitHub](https://github.com/cnvipstar/codex-model-switch) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **OpenAI Codex 本地/云端模型切换脚本，免手改 config.toml**
 
@@ -11,7 +11,7 @@ Bash 脚本，用于在 OpenAI Codex CLI/App 的本地模型（Ollama 或任意 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

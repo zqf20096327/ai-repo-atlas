@@ -1,6 +1,6 @@
 # TGYD-helige/pi
 
-⭐ 100 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/TGYD-helige/pi) · 组织维护
+⭐ 100 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/TGYD-helige/pi) · 组织维护
 
 **Pi agent 运行时的可插拔 MCP 工具扩展包集合**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TGYD-helige/pi 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-18", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-18", "2026-12-22", "2026-12-30"]
     y-axis "stars" 96 --> 101
     line [97, 98, 99, 100, 100]
 ```
 
-2026-11-30 97 → 2026-12-29 100（+3）
+2026-12-01 97 → 2026-12-30 100（+3）
 
 
 ---

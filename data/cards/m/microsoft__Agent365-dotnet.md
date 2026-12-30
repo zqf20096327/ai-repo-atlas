@@ -1,6 +1,6 @@
 # microsoft/Agent365-dotnet
 
-⭐ 29 · C# · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/Agent365-dotnet) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为企业开发者扩展 Microsoft 365 Agents SDK 构建生产级 agent 的 SDK**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

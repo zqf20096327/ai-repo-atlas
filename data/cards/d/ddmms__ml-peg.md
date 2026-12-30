@@ -1,6 +1,6 @@
 # ddmms/ml-peg
 
-⭐ 74 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ddmms/ml-peg) · [官网](https://ddmms.github.io/ml-peg/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **机器学习原子间势（MLIP）性能与外推能力的基准测试套件**
 
@@ -11,7 +11,7 @@ ML-PEG 提供 MLIP 基准测试工具链：通过 `ml_peg` CLI 运行 calc（计
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # microsoft/cowork-investment-assessment
 
-⭐ 12 · HTML · MIT · 推送 2026-10-08 · [GitHub](https://github.com/microsoft/cowork-investment-assessment) · [官网](https://aka.ms/CoworkInvestmentAdvisor) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **评估 M365 Copilot Cowork 投资回报的评估工具包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

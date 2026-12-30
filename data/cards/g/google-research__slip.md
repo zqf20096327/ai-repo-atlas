@@ -1,6 +1,6 @@
 # google-research/slip
 
-⭐ 20 · Python · 推送 2026-10-29 · [GitHub](https://github.com/google-research/slip) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向科研的蛋白质序列合成适应度工程沙盒环境**
 

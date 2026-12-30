@@ -1,6 +1,6 @@
 # themains/rdomains
 
-⭐ 59 · R · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/themains/rdomains) · [官网](https://themains.github.io/rdomains/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给研究者用的 R 包：对域名/网站内容做类别分类与清单查询**
 
@@ -11,7 +11,7 @@ R 包，提供多来源的域名分类：抓取页面静态 HTML 或存档快照
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # sooyeon-go/eye_for_an_eye
 
-⭐ 35 · Jupyter Notebook · 推送 2026-03-09 · [GitHub](https://github.com/sooyeon-go/eye_for_an_eye) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **论文官方实现：扩散模型中按语义对应做外观迁移**
 

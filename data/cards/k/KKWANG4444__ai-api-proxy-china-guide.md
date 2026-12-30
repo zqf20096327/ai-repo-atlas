@@ -1,6 +1,6 @@
 # KKWANG4444/ai-api-proxy-china-guide
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/KKWANG4444/ai-api-proxy-china-guide) · [官网](https://docs.aifast.hk/start/?utm_source=github&utm_medium=repository&utm_campaign=developer_acquisition&utm_content=repo-about-guide) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **国内开发者接入 AI API 中转站的配置与排错指南**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

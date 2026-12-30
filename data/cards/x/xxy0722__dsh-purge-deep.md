@@ -1,6 +1,6 @@
 # xxy0722/dsh-purge-deep
 
-⭐ 31 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/xxy0722/dsh-purge-deep) · 个人维护 · 中文 README
+⭐ 32 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/xxy0722/dsh-purge-deep) · 个人维护 · 中文 README
 
 **适配 dsh 桌面版的 DeepSeek Harness 破甲插件深度分支**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xxy0722/dsh-purge-deep 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 26 --> 32
-    line [27, 28, 29, 30, 31, 31]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 26 --> 33
+    line [27, 28, 29, 30, 31, 32]
 ```
 
-2026-11-30 27 → 2026-12-29 31（+4）
+2026-12-01 27 → 2026-12-30 32（+5）
 
 
 ---

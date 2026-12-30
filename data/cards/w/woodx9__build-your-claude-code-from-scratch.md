@@ -1,6 +1,6 @@
 # woodx9/build-your-claude-code-from-scratch
 
-⭐ 191 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/woodx9/build-your-claude-code-from-scratch) · [官网](https://deepwiki.com/woodx9/build-your-claude-code-from-scratch) · 个人维护 · 中文 README
+⭐ 192 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/woodx9/build-your-claude-code-from-scratch) · [官网](https://deepwiki.com/woodx9/build-your-claude-code-from-scratch) · 个人维护 · 中文 README
 
 **从零构建类 Claude Code 编程 agent 的渐进式教程项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "woodx9/build-your-claude-code-from-scratch 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-30"]
     y-axis "stars" 190 --> 193
-    line [192, 191, 191]
+    line [192, 191, 192]
 ```
 
-2026-11-30 192 → 2026-12-29 191（-1）
+2026-12-01 192 → 2026-12-30 192（+0）
 
 
 ---

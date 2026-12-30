@@ -1,6 +1,6 @@
 # adil-adysh/llama-cpp-android-node
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Kotlin · 推送 2026-10-14 · [GitHub](https://github.com/adil-adysh/llama-cpp-android-node) · 个人维护
 
 **把 Android 手机变成 llama.cpp 分布式推理 RPC 节点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "adil-adysh/llama-cpp-android-node 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 5, 6, 7, 7]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-19", "2026-11-25", "2026-11-27", "2026-12-30"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 5, 6, 7, 10]
 ```
 
-2026-11-08 3 → 2026-11-28 7（+4）
+2026-11-08 3 → 2026-12-30 10（+7）
 
 
 ---

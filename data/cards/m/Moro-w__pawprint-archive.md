@@ -1,6 +1,6 @@
 # Moro-w/pawprint-archive
 
-⭐ 10 · Python · 推送 2026-09-07 · [GitHub](https://github.com/Moro-w/pawprint-archive) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给宠物主人的记忆档案与对话 Web App 原型**
 

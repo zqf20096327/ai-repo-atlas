@@ -1,6 +1,6 @@
 # EmilHvitfeldt/feature-engineering-az
 
-⭐ 179 · HTML · 推送 2026-12-03 · [GitHub](https://github.com/EmilHvitfeldt/feature-engineering-az) · [官网](https://feaz-book.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **《Feature Engineering A-Z》图书源码仓库，附 AI 技能**
 

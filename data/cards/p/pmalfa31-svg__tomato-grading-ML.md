@@ -1,6 +1,6 @@
 # pmalfa31-svg/tomato-grading-ML
 
-⭐ 18 · C · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pmalfa31-svg/tomato-grading-ML) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用多光谱线扫描读数做番茄成熟度五级分级的研究与嵌入式实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

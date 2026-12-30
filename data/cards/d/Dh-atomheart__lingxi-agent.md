@@ -1,6 +1,6 @@
 # Dh-atomheart/lingxi-agent
 
-⭐ 52 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Dh-atomheart/lingxi-agent) · 个人维护 · 中文 README
+⭐ 66 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Dh-atomheart/lingxi-agent) · 个人维护 · 中文 README
 
 **本地优先的个人 AI 助手：记忆存 SQLite，本地运行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Dh-atomheart/lingxi-agent 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 12 --> 55
-    line [15, 30, 32, 52, 52]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 10 --> 71
+    line [15, 30, 32, 52, 66]
 ```
 
-2026-12-25 15 → 2026-12-29 52（+37）
+2026-12-25 15 → 2026-12-30 66（+51）
 
 
 ---

@@ -1,6 +1,6 @@
 # matteobertoli194/pmclone
 
-⭐ 3 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/matteobertoli194/pmclone) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/matteobertoli194/pmclone) · 个人维护
 
 **从链上数据复原并回测 Polymarket BTC 5 分钟市场交易者策略**
 
@@ -45,12 +45,12 @@ pmclone 从公开链上数据重建 Polymarket BTC 5 分钟 Up/Down 市场中每
 ```mermaid
 xychart-beta
     title "matteobertoli194/pmclone 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-23", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-23 3 → 2026-12-29 3（+0）
+2026-12-23 3 → 2026-12-30 4（+1）
 
 
 ---

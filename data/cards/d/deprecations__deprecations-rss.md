@@ -1,6 +1,6 @@
 # deprecations/deprecations-rss
 
-⭐ 21 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/deprecations/deprecations-rss) · [官网](http://deprecations.info/) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/deprecations/deprecations-rss) · [官网](http://deprecations.info/) · 个人维护
 
 **汇总主流 AI 提供商模型弃用公告的 RSS/JSON 数据源**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "deprecations/deprecations-rss 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-18", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21, 21]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-18", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 20, 21, 22]
 ```
 
-2026-11-30 18 → 2026-12-29 21（+3）
+2026-12-01 18 → 2026-12-30 22（+4）
 
 
 ---

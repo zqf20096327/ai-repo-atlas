@@ -1,6 +1,6 @@
 # southernspark-nfxh/aliexpress-auto-listing-skill
 
-⭐ 53 · Python · NOASSERTION · 推送 2026-08-07 · [GitHub](https://github.com/southernspark-nfxh/aliexpress-auto-listing-skill) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **速卖通自动上架 AI 技能包：1688采集→店小秘→一键上架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

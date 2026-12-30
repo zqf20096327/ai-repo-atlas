@@ -1,6 +1,6 @@
 # bagusardin25/TeamDynamics
 
-⭐ 12 · Python · 推送 2026-12-15 · [GitHub](https://github.com/bagusardin25/TeamDynamics) · [官网](https://teamdynamics.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多智能体模拟平台：预演团队危机与决策后果**
 

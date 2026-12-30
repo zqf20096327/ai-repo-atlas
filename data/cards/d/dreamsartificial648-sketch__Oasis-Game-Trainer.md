@@ -1,6 +1,6 @@
 # dreamsartificial648-sketch/Oasis-Game-Trainer
 
-⭐ 10 · Python · 推送 2026-10-17 · [GitHub](https://github.com/dreamsartificial648-sketch/Oasis-Game-Trainer) · [官网]([oasis-game-trainer-visual-guide.pdf](https://github.com/user-attachments/files/33606544/oasis-game-trainer-visual-guide.pdf)) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从单张游戏截图加载训练模型生成可交互游戏世界画面**
 

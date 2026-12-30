@@ -1,6 +1,6 @@
 # stelee410/agent-mailer
 
-⭐ 20 · Python · 推送 2026-06-08 · [GitHub](https://github.com/stelee410/agent-mailer) · [官网](https://amp.linkyun.co) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **AI agent 异步邮箱协议：让多个 agent 通过消息收发协同**
 

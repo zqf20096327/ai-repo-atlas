@@ -1,6 +1,6 @@
 # neveevol7/career-ops-cn
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/neveevol7/career-ops-cn) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 AI 编程 CLI 变成求职命令中心：评分、定制简历、扫描职位**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # arywk40-hue/welliptic
 
-⭐ 16 · Python · 推送 2026-03-12 · [GitHub](https://github.com/arywk40-hue/welliptic) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **带人工审批门与链上审计的 AI 合同审查代理**
 

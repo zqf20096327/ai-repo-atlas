@@ -1,6 +1,6 @@
 # u14app/deep-research
 
-⭐ 4,698 · JavaScript · MIT · 推送 2026-06-18 · [GitHub](https://github.com/u14app/deep-research) · [官网](https://research.u14.app) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **多模型深度研究工具：数分钟生成带引用的研究报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

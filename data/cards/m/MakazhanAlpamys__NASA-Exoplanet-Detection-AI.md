@@ -1,6 +1,6 @@
 # MakazhanAlpamys/NASA-Exoplanet-Detection-AI
 
-⭐ 10 · Python · 推送 2026-12-24 · [GitHub](https://github.com/MakazhanAlpamys/NASA-Exoplanet-Detection-AI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从 NASA 开普勒/K2/TESS 数据中检测系外行星候选的 ML 系统**
 

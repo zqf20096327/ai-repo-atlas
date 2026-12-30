@@ -1,6 +1,6 @@
 # KyungsuKim42/tokensynth
 
-⭐ 101 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/KyungsuKim42/tokensynth) · [官网](https://tinyurl.com/tokensynth-demo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从 MIDI 与音色嵌入生成乐器音频的神经合成器（ICASSP 2025）**
 
@@ -11,7 +11,7 @@ TokenSynth 官方实现（ICASSP 2025 论文）：基于 decoder-only transforme
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

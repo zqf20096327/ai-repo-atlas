@@ -1,6 +1,6 @@
 # CotaAI/cota
 
-⭐ 34 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/CotaAI/cota) · [官网](https://cotaai.github.io/cota/) · 组织维护 · 中文 README
+⭐ 34 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/CotaAI/cota) · [官网](https://cotaai.github.io/cota/) · 组织维护 · 中文 README
 
 **面向开发者的 Bot 开发部署平台：用标注对话示例构建智能体**
 
@@ -47,12 +47,12 @@ Cota 是一个 Bot 开发与部署平台，用 Skill 描述能力、Policy 以 Y
 ```mermaid
 xychart-beta
     title "CotaAI/cota 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
     y-axis "stars" 31 --> 35
     line [32, 34, 34]
 ```
 
-2026-11-30 32 → 2026-12-29 34（+2）
+2026-12-01 32 → 2026-12-30 34（+2）
 
 
 ---

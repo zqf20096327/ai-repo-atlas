@@ -1,6 +1,6 @@
 # PhonePe/arnold
 
-⭐ 49 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/PhonePe/arnold) · [官网](https://phonepe.github.io/arnold/) · 组织维护
+⭐ 50 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/PhonePe/arnold) · [官网](https://phonepe.github.io/arnold/) · 组织维护
 
 **自托管代码评审平台：为 GitLab/GitHub 提供工作区与 AI 评审工作流**
 
@@ -46,12 +46,12 @@ PhonePe 开源的自托管代码评审平台，面向 GitLab 与 GitHub 的 MR/P
 ```mermaid
 xychart-beta
     title "PhonePe/arnold 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 48 --> 50
-    line [49, 49]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 48 --> 51
+    line [49, 50]
 ```
 
-2026-11-30 49 → 2026-12-29 49（+0）
+2026-12-01 49 → 2026-12-30 50（+1）
 
 
 ---

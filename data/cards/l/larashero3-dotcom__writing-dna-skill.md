@@ -1,6 +1,6 @@
 # larashero3-dotcom/writing-dna-skill
 
-⭐ 3,628 · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/larashero3-dotcom/writing-dna-skill) · [官网](https://lieflat.work/skills/writing-dna/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给内容创作者：蒸馏复刻任意作者写作风格的 agent skill**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

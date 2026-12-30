@@ -1,6 +1,6 @@
 # zhang17173/Event-Extraction
 
-⭐ 609 · Python · 推送 2026-03-07 · [GitHub](https://github.com/zhang17173/Event-Extraction) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **交通肇事裁判文书的事件要素抽取与判决结果预测项目**
 

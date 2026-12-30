@@ -1,6 +1,6 @@
 # unslothai/unsloth-zoo
 
-⭐ 380 · Python · LGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/unslothai/unsloth-zoo) · [官网](https://unsloth.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Unsloth 微调库的工具函数集合**
 
@@ -11,7 +11,7 @@ unsloth-zoo 是 Unsloth 微调框架的配套工具库（Utils for Unsloth）。
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | LGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

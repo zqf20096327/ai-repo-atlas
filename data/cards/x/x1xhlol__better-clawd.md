@@ -1,6 +1,6 @@
 # x1xhlol/better-clawd
 
-⭐ 439 · TypeScript · 推送 2026-07-01 · [GitHub](https://github.com/x1xhlol/better-clawd) · [官网](https://better-clawd.dev) · 个人维护
+⭐ 440 · TypeScript · 推送 2026-07-01 · [GitHub](https://github.com/x1xhlol/better-clawd) · [官网](https://better-clawd.dev) · 个人维护
 
 **Claude Code 的社区分支：多提供商接入、去遥测的编码 CLI**
 
@@ -44,12 +44,12 @@ Claude Code 的独立非官方 fork，保留原有 CLI 交互体验，移除遥�
 ```mermaid
 xychart-beta
     title "x1xhlol/better-clawd 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-15", "2026-12-18", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 435 --> 440
-    line [438, 436, 437, 438, 439, 439]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-15", "2026-12-18", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 435 --> 441
+    line [438, 436, 437, 438, 439, 440]
 ```
 
-2026-11-30 438 → 2026-12-29 439（+1）
+2026-12-01 438 → 2026-12-30 440（+2）
 
 
 ---

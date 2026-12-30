@@ -1,6 +1,6 @@
 # 51bodila/multi-model-cheat-codes
 
-⭐ 116 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/51bodila/multi-model-cheat-codes) · 个人维护
+⭐ 118 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/51bodila/multi-model-cheat-codes) · 个人维护
 
 **为编码 agent 配置强模型+廉价模型协作的提示与配置合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "51bodila/multi-model-cheat-codes 星数(近 7 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 81 --> 119
-    line [84, 111, 113, 114, 115, 116, 116]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 81 --> 121
+    line [84, 111, 113, 114, 115, 116, 118]
 ```
 
-2026-12-20 84 → 2026-12-29 116（+32）
+2026-12-20 84 → 2026-12-30 118（+34）
 
 
 ---

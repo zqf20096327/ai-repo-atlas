@@ -1,6 +1,6 @@
 # chuckwu0/larkway
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/chuckwu0/larkway) · [官网](https://larkway.dev) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/chuckwu0/larkway) · [官网](https://larkway.dev) · 个人维护 · 中文 README
 
 **把本地 Claude Code/Codex 订阅接入飞书的团队 @ 机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chuckwu0/larkway 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-30"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-30 17 → 2026-12-29 18（+1）
+2026-12-01 17 → 2026-12-30 18（+1）
 
 
 ---

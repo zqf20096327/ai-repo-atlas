@@ -1,6 +1,6 @@
 # Amarprojunior125/airwatch
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Amarprojunior125/airwatch) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Amarprojunior125/airwatch) · 个人维护
 
 **树莓派被动 Wi-Fi+BLE 攻击监测器，带离线 AI 控制器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Amarprojunior125/airwatch 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 5 --> 13
-    line [6, 9, 12, 12]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 5 --> 15
+    line [6, 9, 12, 14]
 ```
 
-2026-12-24 6 → 2026-12-29 12（+6）
+2026-12-24 6 → 2026-12-30 14（+8）
 
 
 ---

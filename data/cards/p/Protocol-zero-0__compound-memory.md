@@ -1,6 +1,6 @@
 # Protocol-zero-0/compound-memory
 
-⭐ 338 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Protocol-zero-0/compound-memory) · 个人维护 · 中文 README
+⭐ 339 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Protocol-zero-0/compound-memory) · 个人维护 · 中文 README
 
 **为 Claude Code/Codex 等编码 agent 提供跨会话跨机器长期记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Protocol-zero-0/compound-memory 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-30"]
     y-axis "stars" 337 --> 349
-    line [348, 343, 342, 338, 338]
+    line [348, 343, 342, 338, 339]
 ```
 
-2026-11-30 348 → 2026-12-29 338（-10）
+2026-12-01 348 → 2026-12-30 339（-9）
 
 
 ---

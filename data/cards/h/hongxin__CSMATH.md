@@ -1,6 +1,6 @@
 # hongxin/CSMATH
 
-⭐ 25 · 推送 2026-03-17 · [GitHub](https://github.com/hongxin/CSMATH) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向计算机博士新生的数学课程仓库（统计学习/优化/偏微分方程/泛函）**
 

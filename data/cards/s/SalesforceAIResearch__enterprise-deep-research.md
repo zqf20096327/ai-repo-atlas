@@ -1,6 +1,6 @@
 # SalesforceAIResearch/enterprise-deep-research
 
-⭐ 1,228 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/SalesforceAIResearch/enterprise-deep-research) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **企业级多智能体深度研究系统：自动生成研究报告**
 
@@ -11,7 +11,7 @@ Salesforce AI Research 推出的多智能体深度研究系统 EDR：主规划 A
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

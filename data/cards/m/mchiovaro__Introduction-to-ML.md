@@ -1,6 +1,6 @@
 # mchiovaro/Introduction-to-ML
 
-⭐ 13 · Jupyter Notebook · 推送 2026-04-08 · [GitHub](https://github.com/mchiovaro/Introduction-to-ML) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向工程师的机器学习入门课程 notebooks（10 讲）**
 

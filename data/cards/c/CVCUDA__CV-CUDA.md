@@ -1,6 +1,6 @@
 # CVCUDA/CV-CUDA
 
-⭐ 2,740 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/CVCUDA/CV-CUDA) · [官网](https://cvcuda.github.io) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **GPU 加速的云规模图像处理库，服务 AI 视觉管线**
 
@@ -11,7 +11,7 @@ NVIDIA 与字节跳动合作起源的开源 GPU 加速计算机视觉算法库�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

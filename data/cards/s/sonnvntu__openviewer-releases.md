@@ -1,6 +1,6 @@
 # sonnvntu/openviewer-releases
 
-⭐ 44 · 推送 2026-09-14 · [GitHub](https://github.com/sonnvntu/openviewer-releases) · [官网](https://aiopenviewer.com/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **带 AI 视觉检测的跨平台远程桌面与摄像头监控工具**
 

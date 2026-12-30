@@ -1,6 +1,6 @@
 # radiukpavlo/intelligent-data-analysis
 
-⭐ 13 · Jupyter Notebook · 推送 2026-12-22 · [GitHub](https://github.com/radiukpavlo/intelligent-data-analysis) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **计算机科学专业本科智能数据分析课程资料**
 

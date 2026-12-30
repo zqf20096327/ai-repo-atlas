@@ -1,6 +1,6 @@
 # timmzak/ReText
 
-⭐ 21 · Python · 推送 2026-10-28 · [GitHub](https://github.com/timmzak/ReText) · [官网](https://arxiv.org/abs/2602.05785) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向科研人员的跨域行人重识别训练方法与发布资源**
 

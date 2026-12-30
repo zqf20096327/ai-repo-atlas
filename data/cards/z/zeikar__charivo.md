@@ -1,6 +1,6 @@
 # zeikar/charivo
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/zeikar/charivo) · [官网](https://charivo.vercel.app) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/zeikar/charivo) · [官网](https://charivo.vercel.app) · 个人维护
 
 **TypeScript 框架：为 AI VTuber/伴侣构建 Live2D 形象与语音**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zeikar/charivo 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-09", "2026-12-16", "2026-12-24", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-09", "2026-12-16", "2026-12-24", "2026-12-25", "2026-12-30"]
     y-axis "stars" 28 --> 36
     line [29, 30, 31, 32, 34, 35, 35]
 ```
 
-2026-11-30 29 → 2026-12-29 35（+6）
+2026-12-01 29 → 2026-12-30 35（+6）
 
 
 ---

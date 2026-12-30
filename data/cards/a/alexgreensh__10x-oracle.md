@@ -1,6 +1,6 @@
 # alexgreensh/10x-oracle
 
-⭐ 11 · Python · 推送 2026-12-21 · [GitHub](https://github.com/alexgreensh/10x-oracle) · [官网](the10xcompany.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 AI 智能体检索 10x Marketers 社区 WhatsApp 历史并带引用作答**
 

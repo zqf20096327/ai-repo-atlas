@@ -1,6 +1,6 @@
 # provos/planai
 
-⭐ 55 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/provos/planai) · 个人维护
+⭐ 56 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/provos/planai) · 个人维护
 
 **给开发者提供的图式任务自动化框架，融合传统计算与 LLM**
 
@@ -47,12 +47,12 @@ PlanAI 是一个基于图架构的任务自动化框架：以 TaskWorker 为节�
 ```mermaid
 xychart-beta
     title "provos/planai 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
-    y-axis "stars" 53 --> 56
-    line [54, 55, 55]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
+    y-axis "stars" 53 --> 57
+    line [54, 55, 56]
 ```
 
-2026-11-30 54 → 2026-12-29 55（+1）
+2026-12-01 54 → 2026-12-30 56（+2）
 
 
 ---

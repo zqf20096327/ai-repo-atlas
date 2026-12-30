@@ -1,6 +1,6 @@
 # timharris707/skills
 
-⭐ 47 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/timharris707/skills) · [官网](https://timharris707.github.io/skills/) · 个人维护
+⭐ 46 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/timharris707/skills) · [官网](https://timharris707.github.io/skills/) · 个人维护
 
 **给非工程师的 23 个 agent 技能包：以编排会话带团队交付**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "timharris707/skills 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 45 --> 48
+    line [47, 46]
 ```
 
-2026-11-30 47 → 2026-12-29 47（+0）
+2026-12-01 47 → 2026-12-30 46（-1）
 
 
 ---

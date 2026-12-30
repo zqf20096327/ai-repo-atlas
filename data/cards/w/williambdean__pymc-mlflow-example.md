@@ -1,6 +1,6 @@
 # williambdean/pymc-mlflow-example
 
-⭐ 14 · Python · 推送 2026-08-14 · [GitHub](https://github.com/williambdean/pymc-mlflow-example) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **PyMC 贝叶斯建模接入 MLflow 实验追踪的示例集合**
 

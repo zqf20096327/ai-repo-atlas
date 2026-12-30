@@ -1,6 +1,6 @@
 # open-webui/computer
 
-⭐ 775 · Python · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/open-webui/computer) · [官网](https://openwebui.com/computer) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在浏览器中远程操作自己机器的文件与终端工作区**
 
@@ -11,7 +11,7 @@ Open WebUI Computer（命令名 cptr）以 pip 包形式提供，在本地机器
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

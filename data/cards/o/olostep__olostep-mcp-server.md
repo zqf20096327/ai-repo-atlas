@@ -1,6 +1,6 @@
 # olostep/olostep-mcp-server
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/olostep/olostep-mcp-server) · [官网](https://www.olostep.com/integrations/mcp-server) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/olostep/olostep-mcp-server) · [官网](https://www.olostep.com/integrations/mcp-server) · 组织维护
 
 **面向 MCP 兼容 AI agent 的网页抓取/搜索服务器**
 
@@ -46,12 +46,12 @@ Olostep 官方的 Model Context Protocol 服务器，为 MCP 兼容的 AI agent 
 ```mermaid
 xychart-beta
     title "olostep/olostep-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-30 25（+0）
 
 
 ---

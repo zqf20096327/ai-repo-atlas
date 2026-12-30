@@ -1,6 +1,6 @@
 # 0xWhiteMage/local-ai-system-optimiser
 
-⭐ 80 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/0xWhiteMage/local-ai-system-optimiser) · [官网](https://kearugalabs.com) · 个人维护
+⭐ 80 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/0xWhiteMage/local-ai-system-optimiser) · [官网](https://kearugalabs.com) · 个人维护
 
 **为本地 AI 主机的操作系统与硬件做可回滚调优的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "0xWhiteMage/local-ai-system-optimiser 星数(近 5 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-24", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-24", "2026-12-28", "2026-12-30"]
     y-axis "stars" 75 --> 81
     line [76, 77, 79, 80, 80]
 ```
 
-2026-12-20 76 → 2026-12-29 80（+4）
+2026-12-20 76 → 2026-12-30 80（+4）
 
 
 ---

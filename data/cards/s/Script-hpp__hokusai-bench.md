@@ -1,6 +1,6 @@
 # Script-hpp/hokusai-bench
 
-⭐ 5 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Script-hpp/hokusai-bench) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Script-hpp/hokusai-bench) · 个人维护
 
 **面向个人用户的本地 LLM 基准测试与使用桌面应用**
 
@@ -46,12 +46,12 @@ Windows/macOS/Linux 桌面应用，在本机以 llama.cpp 运行 GGUF 模型，�
 ```mermaid
 xychart-beta
     title "Script-hpp/hokusai-bench 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-26 5 → 2026-12-29 5（+0）
+2026-12-26 5 → 2026-12-30 5（+0）
 
 
 ---

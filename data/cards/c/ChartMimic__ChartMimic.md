@@ -1,6 +1,6 @@
 # ChartMimic/ChartMimic
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 136 · Python · 推送 2026-12-29 · [GitHub](https://github.com/ChartMimic/ChartMimic) · [官网](https://chartmimic.github.io/) · 组织维护
 
 **ICLR 2025 基准：评估多模态模型由图表生成代码的跨模态推理能力**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ChartMimic/ChartMimic 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-12", "2026-12-15"]
+    x-axis ["2026-11-17", "2026-12-12", "2026-12-30"]
     y-axis "stars" 134 --> 137
     line [135, 136, 136]
 ```
 
-2026-11-16 135 → 2026-12-15 136（+1）
+2026-11-17 135 → 2026-12-30 136（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # qingpingwang/remote-claude-code
 
-⭐ 34 · Python · 推送 2026-01-28 · [GitHub](https://github.com/qingpingwang/remote-claude-code) · [官网](https://wangqingping.top/blog/post/remoteClaudeCode) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **将 Claude Code 接入飞书的本地电脑操作机器人**
 

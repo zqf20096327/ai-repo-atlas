@@ -1,6 +1,6 @@
 # SouthpawIN/turbofit
 
-⭐ 141 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SouthpawIN/turbofit) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Hermes Agent 提供本地推理的自适应模型供给插件**
 
@@ -11,7 +11,7 @@ TurboFit 是 Hermes Agent 的本地推理 provider：扫描本机硬件，按"�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

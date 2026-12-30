@@ -1,6 +1,6 @@
 # Virgile-fr/ShrinkComfy
 
-⭐ 21 · Python · 推送 2026-05-02 · [GitHub](https://github.com/Virgile-fr/ShrinkComfy) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 小工具：把 ComfyUI PNG 压缩为 WEBP/JPG 并保留工作流元数据**
 

@@ -1,6 +1,6 @@
 # jiazhao97/INSPIRE
 
-⭐ 23 · Python · 推送 2026-05-28 · [GitHub](https://github.com/jiazhao97/INSPIRE) · [官网](https://inspire-tutorial.readthedocs.io/en/latest/index.html#) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多来源空间转录组数据整合与解读的深度学习方法**
 

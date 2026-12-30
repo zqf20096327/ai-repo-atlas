@@ -1,6 +1,6 @@
 # aryan0078/qwen4-coding-lab
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/aryan0078/qwen4-coding-lab) · [官网](https://aryan0078.github.io/qwen4-coding-lab/) · 个人维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/aryan0078/qwen4-coding-lab) · [官网](https://aryan0078.github.io/qwen4-coding-lab/) · 个人维护
 
 **Qwen4 编码能力实验框架：在消费级硬件上做验证式修复与评测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aryan0078/qwen4-coding-lab 星数(近 4 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 2 --> 8
-    line [3, 6, 7, 7]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 2 --> 9
+    line [3, 6, 7, 8]
 ```
 
-2026-12-23 3 → 2026-12-29 7（+4）
+2026-12-23 3 → 2026-12-30 8（+5）
 
 
 ---

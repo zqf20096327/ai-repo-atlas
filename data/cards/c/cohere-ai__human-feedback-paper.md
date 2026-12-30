@@ -1,6 +1,6 @@
 # cohere-ai/human-feedback-paper
 
-⭐ 22 · Jupyter Notebook · 推送 2026-08-09 · [GitHub](https://github.com/cohere-ai/human-feedback-paper) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **论文《Human Feedback is not Gold Standard》代码与标注数据仓库**
 

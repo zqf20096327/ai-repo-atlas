@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hy4.1-flash
 
-⭐ 112 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Tencent-Hunyuan/Hy4.1-flash) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **腾讯开源多模态大模型：文本/图像输入、文本生成的本地与 API 推理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

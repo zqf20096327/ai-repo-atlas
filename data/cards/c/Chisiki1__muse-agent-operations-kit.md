@@ -1,6 +1,6 @@
 # Chisiki1/muse-agent-operations-kit
 
-⭐ 494 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Chisiki1/muse-agent-operations-kit) · [官网](https://muse.ai/s/personal-ai-agent-operations-design-xqc6hixvuxi9xbxi/X9Yz-ImxkQGoYhnuc6ZGBe_Y5sm5qOfKzEvOJtmCw4U) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人 AI Agent 长期运营的机制套件：自改进循环与机械门禁**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

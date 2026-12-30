@@ -1,6 +1,6 @@
 # Dream-of-July/dafeiyu
 
-⭐ 4 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Dream-of-July/dafeiyu) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Dream-of-July/dafeiyu) · 个人维护 · 中文 README
 
 **在 QQ 群里像真人一样聊天的自托管 AI 群友**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Dream-of-July/dafeiyu 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-24", "2026-12-30"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-24 4 → 2026-12-29 4（+0）
+2026-12-24 4 → 2026-12-30 5（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # allenai/dnw
 
-⭐ 139 · Python · NOASSERTION · 推送 2026-03-05 · [GitHub](https://github.com/allenai/dnw) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **论文官方代码：训练中同时学习网络结构与参数（DNW）**
 
@@ -11,7 +11,7 @@ Discovering Neural Wirings 的官方实现：放宽传统层结构，允许通�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

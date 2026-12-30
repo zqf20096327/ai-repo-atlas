@@ -1,6 +1,6 @@
 # thubZ09/vision-language-model-research
 
-⭐ 66 · MIT · 推送 2026-03-24 · [GitHub](https://github.com/thubZ09/vision-language-model-research) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **视觉-语言模型研究资源清单：模型、数据集、基准与工具聚合**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

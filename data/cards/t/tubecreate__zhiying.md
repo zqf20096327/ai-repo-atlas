@@ -1,6 +1,6 @@
 # tubecreate/zhiying
 
-⭐ 71 · JavaScript · 推送 2026-04-02 · [GitHub](https://github.com/tubecreate/zhiying) · [官网](https://tubecreate.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **开源多智能体协同系统：浏览器控制、工作流编排与 3D 可视化**
 

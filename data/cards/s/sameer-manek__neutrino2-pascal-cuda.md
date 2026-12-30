@@ -1,6 +1,6 @@
 # sameer-manek/neutrino2-pascal-cuda
 
-⭐ 6 · Cuda · MIT · 推送 2026-12-26 · [GitHub](https://github.com/sameer-manek/neutrino2-pascal-cuda) · 个人维护
+⭐ 8 · Cuda · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sameer-manek/neutrino2-pascal-cuda) · 个人维护
 
 **在 Pascal 老卡（GTX 1080 Ti）上用 CUDA 内核运行 Neutrino-2 的本地推理服务**
 
@@ -46,12 +46,12 @@ llama.cpp v1.1.1 加六个补丁与自写 CUDA 内核的组合，在 llama.cpp �
 ```mermaid
 xychart-beta
     title "sameer-manek/neutrino2-pascal-cuda 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 2 --> 7
-    line [3, 6, 6]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 2 --> 9
+    line [3, 6, 8]
 ```
 
-2026-12-26 3 → 2026-12-29 6（+3）
+2026-12-26 3 → 2026-12-30 8（+5）
 
 
 ---

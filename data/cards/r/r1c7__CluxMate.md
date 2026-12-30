@@ -1,6 +1,6 @@
 # r1c7/CluxMate
 
-⭐ 98 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/r1c7/CluxMate) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给开发者的 AI 编码代理：一个 Python 核心，三种前端**
 
@@ -11,7 +11,7 @@ CluxMate 是一个读取代码库、规划变更、编辑文件、执行命令�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # blatterjils-sketch/coregold-usdt-vcc-google-gemini-helium-1-dollar-charge-explained
 
-⭐ 25 · 推送 2026-12-22 · [GitHub](https://github.com/blatterjils-sketch/coregold-usdt-vcc-google-gemini-helium-1-dollar-charge-explained) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 36 · 推送 2026-12-22 · [GitHub](https://github.com/blatterjils-sketch/coregold-usdt-vcc-google-gemini-helium-1-dollar-charge-explained) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向新手的 Gemini API 虚拟卡绑卡 $1 预授权说明教程**
 
@@ -43,12 +43,12 @@ README 内容为一篇图文教程：解释 2026-12-18 发布的 Gemini Helium �
 ```mermaid
 xychart-beta
     title "blatterjils-sketch/coregold-usdt-vcc-google-gemini-helium-1-dollar-charge-explained 星数(近 4 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 8 --> 26
-    line [9, 24, 25, 25]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 7 --> 38
+    line [9, 24, 25, 36]
 ```
 
-2026-12-23 9 → 2026-12-29 25（+16）
+2026-12-23 9 → 2026-12-30 36（+27）
 
 
 ---

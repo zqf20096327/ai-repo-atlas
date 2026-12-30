@@ -1,6 +1,6 @@
 # badai147/dsh-global-rules
 
-⭐ 18 · JavaScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/badai147/dsh-global-rules) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在 DeepSeek Harness Web 面板中编辑全局规则文件的插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

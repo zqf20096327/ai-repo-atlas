@@ -1,6 +1,6 @@
 # dogukanerguner/vithree
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/dogukanerguner/vithree) · [官网](https://dogukanerguner.github.io/vithree/) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/dogukanerguner/vithree) · [官网](https://dogukanerguner.github.io/vithree/) · 个人维护 · 中文 README
 
 **用 three.js 代码逐帧渲染成 mp4 的 3D 视频工具**
 
@@ -46,12 +46,12 @@ vithree 把 three.js 场景作为视频合成单元，从 WebGL 帧序列渲染�
 ```mermaid
 xychart-beta
     title "dogukanerguner/vithree 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 6 --> 16
-    line [7, 10, 13, 14, 15, 15]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 6 --> 18
+    line [7, 10, 13, 14, 15, 17]
 ```
 
-2026-12-24 7 → 2026-12-29 15（+8）
+2026-12-24 7 → 2026-12-30 17（+10）
 
 
 ---

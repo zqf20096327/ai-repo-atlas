@@ -1,6 +1,6 @@
 # geraldtrure-create/coregold-usdt-vcc-beginner-guide-safe-ai-agents-budget-controls
 
-⭐ 63 · 推送 2026-12-16 · [GitHub](https://github.com/geraldtrure-create/coregold-usdt-vcc-beginner-guide-safe-ai-agents-budget-controls) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 72 · 推送 2026-12-16 · [GitHub](https://github.com/geraldtrure-create/coregold-usdt-vcc-beginner-guide-safe-ai-agents-budget-controls) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向 AI 新手的 USDT 充值虚拟卡使用教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "geraldtrure-create/coregold-usdt-vcc-beginner-guide-safe-ai-agents-budget-controls 星数(近 6 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 21 --> 66
-    line [24, 30, 39, 46, 63, 63]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 20 --> 76
+    line [24, 30, 39, 46, 63, 72]
 ```
 
-2026-12-18 24 → 2026-12-29 63（+39）
+2026-12-18 24 → 2026-12-30 72（+48）
 
 
 ---

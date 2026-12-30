@@ -1,6 +1,6 @@
 # MushroomRL/mushroom-rl
 
-⭐ 948 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/MushroomRL/mushroom-rl) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 RL 研究者的 Python 强化学习实验库**
 
@@ -11,7 +11,7 @@ MushroomRL 是模块化设计的 Python 强化学习库，用于搭建与运行 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

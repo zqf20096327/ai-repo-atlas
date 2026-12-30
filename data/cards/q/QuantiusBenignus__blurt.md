@@ -1,6 +1,6 @@
 # QuantiusBenignus/blurt
 
-⭐ 112 · JavaScript · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/QuantiusBenignus/blurt) · [官网](https://extensions.gnome.org/extension/6742/blurt/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Linux GNOME 离线语音转文字输入扩展，基于 whisper.cpp**
 
@@ -11,7 +11,7 @@ GNOME Shell 扩展，通过快捷键或顶栏图标触发录音，用 whisper.cp
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

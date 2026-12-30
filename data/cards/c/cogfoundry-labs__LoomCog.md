@@ -1,6 +1,6 @@
 # cogfoundry-labs/LoomCog
 
-⭐ 18 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/cogfoundry-labs/LoomCog) · 组织维护 · 中文 README
+⭐ 18 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/cogfoundry-labs/LoomCog) · 组织维护 · 中文 README
 
 **AI workflow 编译器与运行时：把提示词/技能编译为可版本化流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cogfoundry-labs/LoomCog 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-30"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-16 18 → 2026-12-29 18（+0）
+2026-12-16 18 → 2026-12-30 18（+0）
 
 
 ---

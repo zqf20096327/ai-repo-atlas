@@ -1,6 +1,6 @@
 # fkiene/llmtrim
 
-⭐ 282 · Rust · MPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/fkiene/llmtrim) · [官网](https://www.npmjs.com/package/@llmtrim/cli) · 个人维护
+⭐ 283 · Rust · MPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/fkiene/llmtrim) · [官网](https://www.npmjs.com/package/@llmtrim/cli) · 个人维护
 
 **本地代理压缩 LLM API 请求，降低 token 费用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fkiene/llmtrim 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-17", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-17", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-30"]
     y-axis "stars" 276 --> 284
-    line [277, 279, 280, 281, 282, 283, 282, 282]
+    line [277, 279, 280, 281, 282, 283, 282, 283]
 ```
 
-2026-11-30 277 → 2026-12-29 282（+5）
+2026-12-01 277 → 2026-12-30 283（+6）
 
 
 ---

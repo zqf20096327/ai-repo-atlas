@@ -1,6 +1,6 @@
 # woldann/exoproc
 
-⭐ 104 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/woldann/exoproc) · 个人维护
+⭐ 104 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/woldann/exoproc) · 个人维护
 
 **把 AI agent 连接到 Windows x64 进程的 MCP 逆向工具箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "woldann/exoproc 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-11-30 104 → 2026-12-29 104（+0）
+2026-12-01 104 → 2026-12-30 104（+0）
 
 
 ---

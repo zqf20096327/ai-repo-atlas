@@ -1,6 +1,6 @@
 # shivatmax/hey-mint
 
-⭐ 13 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/shivatmax/hey-mint) · [官网](https://hey-mint.pages.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Mac 刘海 AI 语音助手：说句话即代你点击、打字、浏览**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

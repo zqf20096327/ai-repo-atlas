@@ -1,6 +1,6 @@
 # explosion/spacy-models
 
-⭐ 1,926 · Python · 推送 2026-03-20 · [GitHub](https://github.com/explosion/spacy-models) · [官网](https://spacy.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **spaCy NLP 库的官方模型发布仓库**
 

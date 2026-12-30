@@ -1,6 +1,6 @@
 # MT25MB/Weightless
 
-⭐ 5 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/MT25MB/Weightless) · [官网](https://mt25mb.github.io/Weightless/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/MT25MB/Weightless) · [官网](https://mt25mb.github.io/Weightless/) · 个人维护
 
 **面向受限硬件蒸馏的轻量 LLM 及其数据流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MT25MB/Weightless 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-30"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-25 5 → 2026-12-29 5（+0）
+2026-12-25 5 → 2026-12-30 5（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # taruma/SceneFlow
 
-⭐ 416 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/taruma/SceneFlow) · [官网](https://sceneflow.taruma.my.id) · 个人维护
+⭐ 418 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/taruma/SceneFlow) · [官网](https://sceneflow.taruma.my.id) · 个人维护
 
 **为 AI 影视创作者同步剧本与视频并评估生成画面**
 
@@ -46,12 +46,12 @@ SceneFlow 是一个将剧本/分镜与视频内容按时间轴同步的工具，
 ```mermaid
 xychart-beta
     title "taruma/SceneFlow 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 412 --> 418
-    line [413, 415, 416, 417, 415, 416, 416]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 412 --> 419
+    line [413, 415, 416, 417, 415, 416, 418]
 ```
 
-2026-11-30 413 → 2026-12-29 416（+3）
+2026-12-01 413 → 2026-12-30 418（+5）
 
 
 ---

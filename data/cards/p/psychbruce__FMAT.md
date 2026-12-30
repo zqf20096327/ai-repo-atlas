@@ -1,6 +1,6 @@
 # psychbruce/FMAT
 
-⭐ 16 · R · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/psychbruce/FMAT) · [官网](https://psychbruce.github.io/FMAT/) · 个人维护 · 中文 README
+⭐ 16 · R · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/psychbruce/FMAT) · [官网](http://fmat.baohws.com/) · 个人维护 · 中文 README
 
 **用 BERT 掩码填空测量概念联系的社会计算 R 方法包**
 
@@ -46,12 +46,12 @@ FMAT 是基于概率的社交计算方法与 R 包，通过 BERT 系列掩码语
 ```mermaid
 xychart-beta
     title "psychbruce/FMAT 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 16（+0）
 
 
 ---

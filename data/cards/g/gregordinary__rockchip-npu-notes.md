@@ -1,6 +1,6 @@
 # gregordinary/rockchip-npu-notes
 
-⭐ 35 · Shell · CC-BY-4.0 · 推送 2026-12-01 · [GitHub](https://github.com/gregordinary/rockchip-npu-notes) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向直接编程 RK3588 NPU 的开发者的硬件与 regcmd 参考笔记**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

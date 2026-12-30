@@ -1,6 +1,6 @@
 # apple-aiml-research/ml-semantic-regex
 
-⭐ 21 · Jupyter Notebook · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/apple-aiml-research/ml-semantic-regex) · [官网](https://apple.github.io/ml-semantic-regex/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **研究代码：用结构化语言自动生成 LLM 特征描述**
 
@@ -11,7 +11,7 @@ Apple AIML Research 的语义正则（semantic regexes）方法配套仓库：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # dlab-berkeley/R-Deep-Learning
 
-⭐ 125 · R · 推送 2026-06-02 · [GitHub](https://github.com/dlab-berkeley/R-Deep-Learning) · [官网](https://dlab-berkeley.github.io/Deep-Learning-in-R/slides.html) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 R 用户的深度学习入门工作坊教程（6 小时）**
 

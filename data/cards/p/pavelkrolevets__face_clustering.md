@@ -1,6 +1,6 @@
 # pavelkrolevets/face_clustering
 
-⭐ 26 · Python · 推送 2026-11-20 · [GitHub](https://github.com/pavelkrolevets/face_clustering) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **人像照片按相似人脸聚类的三脚本流水线**
 

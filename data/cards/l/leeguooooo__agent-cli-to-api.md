@@ -1,6 +1,6 @@
 # leeguooooo/agent-cli-to-api
 
-⭐ 86 · Python · 推送 2026-12-23 · [GitHub](https://github.com/leeguooooo/agent-cli-to-api) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地网关：把 Codex/Cursor/Claude/Gemini 等 CLI 暴露为 OpenAI 兼容 API**
 

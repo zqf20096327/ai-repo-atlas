@@ -1,6 +1,6 @@
 # Cygnux-Labs/Tracekit
 
-⭐ 1,006 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Cygnux-Labs/Tracekit) · [官网](https://cygnuxlabs.com/tracekit) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 AI agent 的工具调用加签名审计与审批门的安全工具**
 
@@ -11,7 +11,7 @@ Tracekit 位于 agent 的工具调用路径上：每次工具调用先经策略�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

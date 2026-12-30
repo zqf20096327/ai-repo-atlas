@@ -1,6 +1,6 @@
 # olivierzach/tricentis-lead-scoring
 
-⭐ 49 · Python · 推送 2026-09-26 · [GitHub](https://github.com/olivierzach/tricentis-lead-scoring) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向营销销售线索的 ML 打分系统：预测转化概率并过滤线索**
 

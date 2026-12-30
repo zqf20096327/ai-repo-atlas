@@ -1,6 +1,6 @@
 # maxsitt/insect-detect-docs
 
-⭐ 35 · CC-BY-SA-4.0 · 推送 2026-04-16 · [GitHub](https://github.com/maxsitt/insect-detect-docs) · [官网](https://maxsitt.github.io/insect-detect-docs/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **DIY 昆虫监测相机陷阱的文档网站源码：搭建、训练与部署指南**
 
@@ -11,7 +11,7 @@ Insect Detect 项目的文档仓库：存放基于 Material for MkDocs 的文档
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-SA-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

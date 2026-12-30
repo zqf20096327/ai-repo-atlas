@@ -1,6 +1,6 @@
 # pgen0x/azimuth
 
-⭐ 19 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pgen0x/azimuth) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI 交易代理筛池子的 Solana/Robinhood 链流动性信号守护进程**
 
@@ -11,7 +11,7 @@ Go 编写的守护进程，持续轮询 Meteora 池发现 API 与 GeckoTerminal/
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

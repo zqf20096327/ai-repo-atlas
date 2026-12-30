@@ -1,6 +1,6 @@
 # heyshantanugupta/autosmm
 
-⭐ 3 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/heyshantanugupta/autosmm) · 个人维护
+⭐ 4 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/heyshantanugupta/autosmm) · 个人维护
 
 **给开发者和小团队：把产品简介变成社媒策略与 30 天帖子草稿**
 
@@ -46,12 +46,12 @@ AutoSMM 是一款桌面应用（Windows/Mac 安装包与便携版），将一段
 ```mermaid
 xychart-beta
     title "heyshantanugupta/autosmm 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-12", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-12 3 → 2026-12-29 3（+0）
+2026-12-12 3 → 2026-12-30 4（+1）
 
 
 ---

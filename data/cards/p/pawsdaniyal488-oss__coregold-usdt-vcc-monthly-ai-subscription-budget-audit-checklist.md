@@ -1,6 +1,6 @@
 # pawsdaniyal488-oss/coregold-usdt-vcc-monthly-ai-subscription-budget-audit-checklist
 
-⭐ 19 · 推送 2026-12-22 · [GitHub](https://github.com/pawsdaniyal488-oss/coregold-usdt-vcc-monthly-ai-subscription-budget-audit-checklist) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 32 · 推送 2026-12-22 · [GitHub](https://github.com/pawsdaniyal488-oss/coregold-usdt-vcc-monthly-ai-subscription-budget-audit-checklist) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 AI 工具订阅用户的月度预算管理教程与开卡流程清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "pawsdaniyal488-oss/coregold-usdt-vcc-monthly-ai-subscription-budget-audit-checklist 星数(近 4 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 6 --> 20
-    line [7, 18, 19, 19]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 5 --> 34
+    line [7, 18, 19, 32]
 ```
 
-2026-12-23 7 → 2026-12-29 19（+12）
+2026-12-23 7 → 2026-12-30 32（+25）
 
 
 ---

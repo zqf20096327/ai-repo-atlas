@@ -1,6 +1,6 @@
 # rmsander/spatial_LDA
 
-⭐ 15 · Python · 推送 2026-11-14 · [GitHub](https://github.com/rmsander/spatial_LDA) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **无监督图像聚类研究代码：LDA+SIFT+CNN 特征自动归类图片**
 

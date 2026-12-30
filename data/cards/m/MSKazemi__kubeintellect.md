@@ -1,6 +1,6 @@
 # MSKazemi/kubeintellect
 
-⭐ 42 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/MSKazemi/kubeintellect) · [官网](https://kubeintellect.com) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/MSKazemi/kubeintellect) · [官网](https://kubeintellect.com) · 个人维护
 
 **Kubernetes 集群的对话式 AI SRE：诊断根因并审批后执行修复**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MSKazemi/kubeintellect 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-30"]
     y-axis "stars" 39 --> 43
-    line [40, 41, 42, 42]
+    line [40, 41, 42, 41]
 ```
 
-2026-11-30 40 → 2026-12-29 42（+2）
+2026-12-01 40 → 2026-12-30 41（+1）
 
 
 ---

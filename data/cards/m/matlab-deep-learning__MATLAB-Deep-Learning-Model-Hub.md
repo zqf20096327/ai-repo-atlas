@@ -1,6 +1,6 @@
 # matlab-deep-learning/MATLAB-Deep-Learning-Model-Hub
 
-⭐ 567 · MATLAB · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/matlab-deep-learning/MATLAB-Deep-Learning-Model-Hub) · [官网](https://www.mathworks.com/solutions/deep-learning.html) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MATLAB 预训练深度学习模型目录：按任务分类的模型清单**
 
@@ -11,7 +11,7 @@ MathWorks 维护的 MATLAB 预训练模型索引（Model Hub）：按计算机�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

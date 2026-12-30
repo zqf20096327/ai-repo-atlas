@@ -1,6 +1,6 @@
 # gacherubini/revy-agents
 
-⭐ 8 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/gacherubini/revy-agents) · [官网](https://revyapp.com.br/en) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gacherubini/revy-agents) · [官网](https://revyapp.com.br/en) · 个人维护 · 中文 README
 
 **自托管公司 AI agent 团队：个人助理加从需求到 PR 的软件工厂**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gacherubini/revy-agents 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 9
-    line [4, 6, 8, 8]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 14
+    line [4, 6, 8, 13]
 ```
 
-2026-12-26 4 → 2026-12-29 8（+4）
+2026-12-26 4 → 2026-12-30 13（+9）
 
 
 ---

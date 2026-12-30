@@ -1,6 +1,6 @@
 # qdrant/goods_categorization_demo
 
-⭐ 32 · Jupyter Notebook · 推送 2026-09-07 · [GitHub](https://github.com/qdrant/goods_categorization_demo) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **电商商品名称分类演示：文本编码+向量检索归类**
 

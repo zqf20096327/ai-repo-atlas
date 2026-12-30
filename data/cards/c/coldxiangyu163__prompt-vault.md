@@ -1,6 +1,6 @@
 # coldxiangyu163/prompt-vault
 
-⭐ 13 · Python · 推送 2026-04-09 · [GitHub](https://github.com/coldxiangyu163/prompt-vault) · [官网](https://coldxiangyu163.github.io/prompt-vault) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AI 生图提示词视觉图库：2500+ 提示词配预览图供搜索复用**
 

@@ -1,6 +1,6 @@
 # SFDW-Cloud/x-intel
 
-⭐ 4 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SFDW-Cloud/x-intel) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SFDW-Cloud/x-intel) · 个人维护 · 中文 README
 
 **面向 AI 客户端的 X.com 情报采集与增长分析 MCP 引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SFDW-Cloud/x-intel 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-27", "2026-12-30"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
 ```
 
-2026-12-27 4 → 2026-12-29 4（+0）
+2026-12-27 4 → 2026-12-30 6（+2）
 
 
 ---

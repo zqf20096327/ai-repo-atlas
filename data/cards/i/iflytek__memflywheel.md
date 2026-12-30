@@ -1,6 +1,6 @@
 # iflytek/memflywheel
 
-⭐ 42 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/iflytek/memflywheel) · [官网](https://iflytek.github.io/memflywheel/) · 组织维护 · 中文 README
+⭐ 43 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/iflytek/memflywheel) · [官网](https://iflytek.github.io/memflywheel/) · 组织维护 · 中文 README
 
 **给 Agent Harness 加文件原生长期记忆与技能飞轮的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iflytek/memflywheel 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 41 --> 43
-    line [42, 42]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 41 --> 44
+    line [42, 43]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-30 43（+1）
 
 
 ---

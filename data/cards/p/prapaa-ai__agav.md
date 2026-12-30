@@ -1,6 +1,6 @@
 # prapaa-ai/agav
 
-⭐ 211 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/prapaa-ai/agav) · [官网](https://agav.dev) · 组织维护
+⭐ 211 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/prapaa-ai/agav) · [官网](https://agav.dev) · 组织维护
 
 **终端本地运行的 AI 编码助手，可跨多家模型供应商切换**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "prapaa-ai/agav 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-21", "2026-12-30"]
     y-axis "stars" 204 --> 212
     line [205, 207, 208, 210, 211, 211]
 ```
 
-2026-11-30 205 → 2026-12-29 211（+6）
+2026-12-01 205 → 2026-12-30 211（+6）
 
 
 ---

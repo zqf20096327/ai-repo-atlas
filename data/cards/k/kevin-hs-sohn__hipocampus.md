@@ -1,6 +1,6 @@
 # kevin-hs-sohn/hipocampus
 
-⭐ 213 · JavaScript · MIT · 推送 2026-06-08 · [GitHub](https://github.com/kevin-hs-sohn/hipocampus) · 个人维护
+⭐ 214 · JavaScript · MIT · 推送 2026-06-08 · [GitHub](https://github.com/kevin-hs-sohn/hipocampus) · 个人维护
 
 **AI agent 的持久记忆挂载件：三层记忆+压缩树+混合检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kevin-hs-sohn/hipocampus 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 210 --> 214
-    line [211, 212, 213, 213]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-16", "2026-12-30"]
+    y-axis "stars" 210 --> 215
+    line [211, 212, 213, 214]
 ```
 
-2026-11-30 211 → 2026-12-29 213（+2）
+2026-12-01 211 → 2026-12-30 214（+3）
 
 
 ---

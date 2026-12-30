@@ -1,6 +1,6 @@
 # caido-community/shift
 
-⭐ 60 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/caido-community/shift) · [官网](https://shiftplugin.com/)
+⭐ 61 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/caido-community/shift) · [官网](https://shiftplugin.com/)
 
 **将 LLM 集成进 Caido 的 AI 插件：自然语言操控 HTTP 测试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "caido-community/shift 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
-    y-axis "stars" 58 --> 61
-    line [59, 60, 60]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
+    y-axis "stars" 58 --> 62
+    line [59, 60, 61]
 ```
 
-2026-11-30 59 → 2026-12-29 60（+1）
+2026-12-01 59 → 2026-12-30 61（+2）
 
 
 ---

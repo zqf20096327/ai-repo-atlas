@@ -1,6 +1,6 @@
 # MLEveryday/practicalAI-cn
 
-⭐ 6,924 · Jupyter Notebook · MIT · 推送 2026-04-02 · [GitHub](https://github.com/MLEveryday/practicalAI-cn) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **机器学习/深度学习教程的中文翻译 notebooks 合集**
 
@@ -11,7 +11,7 @@ practicalAI 的中文版项目：以 Jupyter/Google Colab notebook 形式组织�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

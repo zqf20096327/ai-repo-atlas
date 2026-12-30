@@ -1,6 +1,6 @@
 # Lyz103/LLM-Agent-Paper-daily
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Lyz103/LLM-Agent-Paper-daily) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Lyz103/LLM-Agent-Paper-daily) · 个人维护
 
 **每日自动收录 LLM Agent 相关 arXiv 论文的清单仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Lyz103/LLM-Agent-Paper-daily 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 20（+0）
 
 
 ---

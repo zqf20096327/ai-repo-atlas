@@ -1,6 +1,6 @@
 # modelscope/AgentJet
 
-⭐ 248 · Python · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/modelscope/AgentJet) · [官网](https://modelscope.github.io/AgentJet/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向 LLM agent 的强化学习微调训练框架，支持分布式 Swarm 训练**
 
@@ -11,7 +11,7 @@ AgentJet 是一个 agent RL 训练框架：用户提交可训练工作流（继�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # LucianaiB2004/ai-village-intelligence
 
-⭐ 13 · JavaScript · MIT · 推送 2026-08-23 · [GitHub](https://github.com/LucianaiB2004/ai-village-intelligence) · [官网](https://lucianaib.feishu.cn/wiki/HbOawBgMai2tI5kvSQIc7odlnbg) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **个人 AI 情报日报与截止日期提醒系统，基于飞书**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

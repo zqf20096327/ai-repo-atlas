@@ -1,6 +1,6 @@
 # shannonbay/Quarterdeck
 
-⭐ 46 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/shannonbay/Quarterdeck) · 个人维护
+⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/shannonbay/Quarterdeck) · 个人维护
 
 **把 Claude Code 变成按计划后台运行的个人助理插件**
 
@@ -46,12 +46,12 @@ Quarterdeck 是一个 Claude Code 插件（MCP server 形式）：用户用 /goa
 ```mermaid
 xychart-beta
     title "shannonbay/Quarterdeck 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 45 --> 48
-    line [47, 46, 46]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 44 --> 48
+    line [47, 46, 45]
 ```
 
-2026-11-30 47 → 2026-12-29 46（-1）
+2026-12-01 47 → 2026-12-30 45（-2）
 
 
 ---

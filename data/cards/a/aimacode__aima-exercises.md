@@ -1,6 +1,6 @@
 # aimacode/aima-exercises
 
-⭐ 1,113 · TeX · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/aimacode/aima-exercises) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 1,113 · TeX · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/aimacode/aima-exercises) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **AIMA 教材习题在线站点：按章节组织并收录社区答案**
 
@@ -45,12 +45,12 @@ Russell 与 Norvig《人工智能：一种现代方法》习题的在线站点�
 ```mermaid
 xychart-beta
     title "aimacode/aima-exercises 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-16", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-16", "2026-12-19", "2026-12-30"]
     y-axis "stars" 1110 --> 1114
     line [1112, 1111, 1112, 1113, 1113]
 ```
 
-2026-11-30 1,112 → 2026-12-29 1,113（+1）
+2026-12-01 1,112 → 2026-12-30 1,113（+1）
 
 
 ---

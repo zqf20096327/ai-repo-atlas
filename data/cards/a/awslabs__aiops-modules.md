@@ -1,6 +1,6 @@
 # awslabs/aiops-modules
 
-⭐ 105 · Python · Apache-2.0 · 推送 2026-05-11 · [GitHub](https://github.com/awslabs/aiops-modules) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AWS 上 ML/LLM/GenAI 开发运维的可复用 IaC 模块集**
 
@@ -11,7 +11,7 @@ awslabs 维护的基础设施即代码模块集合，配合 SeedFarmer CLI 使�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

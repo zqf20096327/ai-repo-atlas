@@ -1,6 +1,6 @@
 # Ashutosh0x/QuantHedgeFund
 
-⭐ 32 · Python · 推送 2026-03-16 · [GitHub](https://github.com/Ashutosh0x/QuantHedgeFund) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Python 全流程量化交易系统：数据、回测、执行与监控一体化**
 

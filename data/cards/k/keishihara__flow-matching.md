@@ -1,6 +1,6 @@
 # keishihara/flow-matching
 
-⭐ 132 · Python · NOASSERTION · 推送 2026-01-18 · [GitHub](https://github.com/keishihara/flow-matching) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Flow Matching 论文的 PyTorch 实现，含 CFM 与 Reflow 训练**
 
@@ -11,7 +11,7 @@ PyTorch 实现 Flow Matching for Generative Modeling 论文的方法：支持 Co
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

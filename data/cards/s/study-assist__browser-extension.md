@@ -1,6 +1,6 @@
 # study-assist/browser-extension
 
-⭐ 19 · JavaScript · GPL-3.0 · 推送 2026-02-03 · [GitHub](https://github.com/study-assist/browser-extension) · [官网](https://study-assist-vincentreynaud.study-assist-webext.now.sh/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **浏览器扩展：用 NLP 分析网页并建议书签标签与文件夹**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

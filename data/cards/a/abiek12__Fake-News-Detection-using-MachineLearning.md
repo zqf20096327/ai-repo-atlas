@@ -1,6 +1,6 @@
 # abiek12/Fake-News-Detection-using-MachineLearning
 
-⭐ 47 · Jupyter Notebook · 推送 2026-08-05 · [GitHub](https://github.com/abiek12/Fake-News-Detection-using-MachineLearning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于机器学习的假新闻检测项目，含 Flask 实时预测 Web 应用**
 

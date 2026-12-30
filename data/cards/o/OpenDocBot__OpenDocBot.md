@@ -1,6 +1,6 @@
 # OpenDocBot/OpenDocBot
 
-⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/OpenDocBot/OpenDocBot) · [官网](https://opendocbot.com/) · 组织维护 · 中文 README
+⭐ 19 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/OpenDocBot/OpenDocBot) · [官网](https://opendocbot.com/) · 组织维护 · 中文 README
 
 **M365 内运行的客户端 Office AI agent 插件，可自选模型提供商**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OpenDocBot/OpenDocBot 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 12 --> 19
-    line [13, 14, 15, 16, 17, 18, 18]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 12 --> 20
+    line [13, 14, 15, 16, 17, 18, 19]
 ```
 
-2026-11-30 13 → 2026-12-29 18（+5）
+2026-12-01 13 → 2026-12-30 19（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # atte500/TeDDy
 
-⭐ 36 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/atte500/TeDDy) · [官网](https://pypi.org/project/teddy-cli) · 个人维护
+⭐ 36 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/atte500/TeDDy) · [官网](https://pypi.org/project/teddy-cli) · 个人维护
 
 **面向开发者的本地优先软件工程 harness，规范化 AI 编码流程**
 
@@ -46,12 +46,12 @@ TeDDy 是一个 Python 编写的本地优先编码 agent harness，将 TDD、六
 ```mermaid
 xychart-beta
     title "atte500/TeDDy 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-12", "2026-12-15", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-12", "2026-12-15", "2026-12-21", "2026-12-30"]
     y-axis "stars" 30 --> 37
     line [31, 32, 33, 34, 35, 36, 36]
 ```
 
-2026-11-30 31 → 2026-12-29 36（+5）
+2026-12-01 31 → 2026-12-30 36（+5）
 
 
 ---

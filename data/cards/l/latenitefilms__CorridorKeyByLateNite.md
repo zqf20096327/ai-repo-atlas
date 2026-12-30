@@ -1,6 +1,6 @@
 # latenitefilms/CorridorKeyByLateNite
 
-⭐ 11 · Swift · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/latenitefilms/CorridorKeyByLateNite) · [官网](https://corridorkeybylatenite.fcp.cafe) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把 CorridorKey v2 绿幕抠像模型带入 Final Cut Pro 的 Mac 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # rotalogic/cyborg-mini
 
-⭐ 4 · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/rotalogic/cyborg-mini) · 个人维护
+⭐ 5 · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/rotalogic/cyborg-mini) · 个人维护
 
 **单文件 AI 技能：为个人提供结构化思考与目标管理工作流**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rotalogic/cyborg-mini 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-30 4 → 2026-12-29 4（+0）
+2026-12-01 4 → 2026-12-30 5（+1）
 
 
 ---

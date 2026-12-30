@@ -1,6 +1,6 @@
 # langchain-ai/langchain-datastax
 
-⭐ 34 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langchain-ai/langchain-datastax) · [官网](https://python.langchain.com/docs/integrations/providers/astradb) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **DataStax Astra DB 与 LangChain 的集成包**
 
@@ -11,7 +11,7 @@ langchain-ai 组织下的集成仓库，包含 1 个包：langchain-astradb，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

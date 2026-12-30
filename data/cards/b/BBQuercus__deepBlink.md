@@ -1,6 +1,6 @@
 # BBQuercus/deepBlink
 
-⭐ 40 · Python · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/BBQuercus/deepBlink) · [官网](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkab546/6312733) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **显微镜衍射极限光点的深度学习检测与定位工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

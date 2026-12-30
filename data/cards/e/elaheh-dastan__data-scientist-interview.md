@@ -1,6 +1,6 @@
 # elaheh-dastan/data-scientist-interview
 
-⭐ 28 · Python · 推送 2026-08-28 · [GitHub](https://github.com/elaheh-dastan/data-scientist-interview) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **数据科学家面试自学笔记：真实面试题与自写答案整理**
 

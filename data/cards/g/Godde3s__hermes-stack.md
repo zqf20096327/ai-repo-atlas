@@ -1,6 +1,6 @@
 # Godde3s/hermes-stack
 
-⭐ 40 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/Godde3s/hermes-stack) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **一键把免费 HF Space 部署为个人 AI 服务器栈**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

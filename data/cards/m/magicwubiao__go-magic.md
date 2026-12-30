@@ -1,6 +1,6 @@
 # magicwubiao/go-magic
 
-⭐ 37 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/magicwubiao/go-magic) · [官网](https://magictech.cc/) · 个人维护 · 中文 README
+⭐ 37 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/magicwubiao/go-magic) · [官网](https://magictech.cc/) · 个人维护 · 中文 README
 
 **给开发者的 Go 语言 AI Agent 框架，含 TUI 与 Web 面板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "magicwubiao/go-magic 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-11-30 36 → 2026-12-29 37（+1）
+2026-12-01 36 → 2026-12-30 37（+1）
 
 
 ---

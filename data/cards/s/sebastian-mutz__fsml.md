@@ -1,6 +1,6 @@
 # sebastian-mutz/fsml
 
-⭐ 27 · Fortran · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sebastian-mutz/fsml) · [官网](https://fsml.mutz.science) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向研究者的 Fortran 统计与机器学习程序库**
 
@@ -11,7 +11,7 @@ FSML 是一个 Fortran 2008 科学计算工具包，收录常用统计与机器�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

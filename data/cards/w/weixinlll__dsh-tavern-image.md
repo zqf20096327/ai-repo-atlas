@@ -1,6 +1,6 @@
 # weixinlll/dsh-tavern-image
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/weixinlll/dsh-tavern-image) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 DSH Tavern 配剧情插图的插件，接本地与在线生图服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

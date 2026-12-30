@@ -1,6 +1,6 @@
 # lachhebo/pyclustertend
 
-⭐ 51 · Python · BSD-3-Clause · 推送 2026-12-20 · [GitHub](https://github.com/lachhebo/pyclustertend) · [官网](https://pyclustertend.readthedocs.io/en/master/index.html) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **评估数据集聚类倾向的 Python 统计库**
 
@@ -11,7 +11,7 @@ pyclustertend 是专注聚类倾向评估的 Python 包：判断对给定数据�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

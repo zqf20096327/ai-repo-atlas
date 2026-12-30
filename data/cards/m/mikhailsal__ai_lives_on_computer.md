@@ -1,6 +1,6 @@
 # mikhailsal/ai_lives_on_computer
 
-⭐ 44 · Shell · 推送 2026-03-10 · [GitHub](https://github.com/mikhailsal/ai_lives_on_computer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让自主 AI 代理驻留服务器的实验框架**
 

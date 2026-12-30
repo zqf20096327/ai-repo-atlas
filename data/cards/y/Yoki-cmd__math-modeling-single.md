@@ -1,6 +1,6 @@
 # Yoki-cmd/math-modeling-single
 
-⭐ 17 · Python · 推送 2026-06-23 · [GitHub](https://github.com/Yoki-cmd/math-modeling-single) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Claude Code 技能：给一道数模竞赛题，端到端生成可编译 LaTeX 论文**
 

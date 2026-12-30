@@ -1,6 +1,6 @@
 # romiluz13/Hybrid-Search-RAG
 
-⭐ 68 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/romiluz13/Hybrid-Search-RAG) · 个人维护
+⭐ 68 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/romiluz13/Hybrid-Search-RAG) · 个人维护
 
 **基于 MongoDB 的混合检索 RAG Python 包：文本/向量/图/记忆一库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "romiluz13/Hybrid-Search-RAG 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-12-26 68 → 2026-12-29 68（+0）
+2026-12-26 68 → 2026-12-30 68（+0）
 
 
 ---

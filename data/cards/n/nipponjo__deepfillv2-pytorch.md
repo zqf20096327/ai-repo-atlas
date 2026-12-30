@@ -1,6 +1,6 @@
 # nipponjo/deepfillv2-pytorch
 
-⭐ 220 · Python · 推送 2026-06-14 · [GitHub](https://github.com/nipponjo/deepfillv2-pytorch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **DeepFill v2 图像修复的 PyTorch 复现实现**
 

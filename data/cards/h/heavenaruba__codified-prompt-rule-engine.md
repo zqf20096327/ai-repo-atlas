@@ -1,6 +1,6 @@
 # heavenaruba/codified-prompt-rule-engine
 
-⭐ 123 · HTML · 推送 2026-12-27 · [GitHub](https://github.com/heavenaruba/codified-prompt-rule-engine) · 个人维护
+⭐ 123 · HTML · 推送 2026-12-29 · [GitHub](https://github.com/heavenaruba/codified-prompt-rule-engine) · 个人维护
 
 **将原始指令转换为结构化提示词的元提示编排系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "heavenaruba/codified-prompt-rule-engine 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-30"]
     y-axis "stars" 121 --> 124
     line [122, 123, 123]
 ```
 
-2026-11-30 122 → 2026-12-29 123（+1）
+2026-12-01 122 → 2026-12-30 123（+1）
 
 
 ---

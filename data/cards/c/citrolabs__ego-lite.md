@@ -1,6 +1,6 @@
 # citrolabs/ego-lite
 
-⭐ 30,010 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/citrolabs/ego-lite) · [官网](https://lite.ego.app) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **供 AI agent 并行运行浏览器自动化、共享登录态的浏览器**
 
@@ -11,7 +11,7 @@ ego lite 是一款为 AI agent 与用户共用设计的桌面浏览器：每个 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

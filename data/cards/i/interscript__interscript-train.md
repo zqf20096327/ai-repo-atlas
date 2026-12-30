@@ -1,6 +1,6 @@
 # interscript/interscript-train
 
-⭐ 14 · Python · 推送 2026-12-21 · [GitHub](https://github.com/interscript/interscript-train) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **阿拉伯语与希伯来语自动加音符（元音标注）的神经网络库**
 

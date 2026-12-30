@@ -1,6 +1,6 @@
 # Taehooie/CGChoiceModel
 
-⭐ 13 · Python · 推送 2026-03-17 · [GitHub](https://github.com/Taehooie/CGChoiceModel) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于计算图与自动微分的离散选择模型实现框架**
 

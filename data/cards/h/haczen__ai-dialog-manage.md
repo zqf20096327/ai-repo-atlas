@@ -1,6 +1,6 @@
 # haczen/ai-dialog-manage
 
-⭐ 59 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/haczen/ai-dialog-manage) · 个人维护 · 中文 README
+⭐ 58 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/haczen/ai-dialog-manage) · 个人维护 · 中文 README
 
 **统一管理 10 种 AI 编程工具会话的桌面工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "haczen/ai-dialog-manage 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-14", "2026-12-20", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-14", "2026-12-20", "2026-12-23", "2026-12-30"]
     y-axis "stars" 56 --> 60
-    line [57, 58, 59, 58, 59, 59]
+    line [57, 58, 59, 58, 59, 58]
 ```
 
-2026-11-30 57 → 2026-12-29 59（+2）
+2026-12-01 57 → 2026-12-30 58（+1）
 
 
 ---

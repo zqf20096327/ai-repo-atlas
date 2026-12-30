@@ -1,6 +1,6 @@
 # Abdelrhman-Ellithy/Ellithium
 
-⭐ 38 · Java · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Abdelrhman-Ellithy/Ellithium) · [官网](https://abdelrhman-ellithy.github.io/ellithium.github.io/) · 个人维护
+⭐ 38 · Java · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Abdelrhman-Ellithy/Ellithium) · [官网](https://abdelrhman-ellithy.github.io/ellithium.github.io/) · 个人维护
 
 **AI 加持的 Java 统一测试自动化框架：Web/移动/API/数据库测试**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Abdelrhman-Ellithy/Ellithium 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-30"]
     y-axis "stars" 32 --> 39
     line [33, 36, 37, 38, 38]
 ```
 
-2026-11-30 33 → 2026-12-29 38（+5）
+2026-12-01 33 → 2026-12-30 38（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # RCGAI/SimplyRetrieve
 
-⭐ 217 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/RCGAI/SimplyRetrieve) · 组织维护
+⭐ 218 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/RCGAI/SimplyRetrieve) · 组织维护
 
 **本地化私有检索中心生成（RCG）聊天平台，GUI+API**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "RCGAI/SimplyRetrieve 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 216 --> 218
-    line [217, 217]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 216 --> 219
+    line [217, 218]
 ```
 
-2026-11-30 217 → 2026-12-29 217（+0）
+2026-12-01 217 → 2026-12-30 218（+1）
 
 
 ---

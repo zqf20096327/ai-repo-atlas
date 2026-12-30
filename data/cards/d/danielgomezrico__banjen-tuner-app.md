@@ -1,6 +1,6 @@
 # danielgomezrico/banjen-tuner-app
 
-⭐ 11 · Kotlin · MIT · 推送 2026-12-25 · [GitHub](https://github.com/danielgomezrico/banjen-tuner-app) · [官网](https://play.google.com/store/apps/details?id=com.makingiants.android.banjotuner) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/danielgomezrico/banjen-tuner-app) · [官网](https://play.google.com/store/apps/details?id=com.makingiants.android.banjotuner) · 个人维护
 
 **帮助为 4 弦班卓琴调音的 Android 应用**
 
@@ -41,12 +41,12 @@
 ```mermaid
 xychart-beta
     title "danielgomezrico/banjen-tuner-app 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 11（+0）
 
 
 ---

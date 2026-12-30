@@ -1,6 +1,6 @@
 # jpoindexter/ableton-mcp
 
-⭐ 67 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/jpoindexter/ableton-mcp) · [官网](https://github.com/jpoindexter/ableton-mcp) · 个人维护
+⭐ 68 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/jpoindexter/ableton-mcp) · [官网](https://github.com/jpoindexter/ableton-mcp) · 个人维护
 
 **让 AI 客户端通过 MCP 控制 Ableton Live 的集成服务器**
 
@@ -46,12 +46,12 @@ AbletonMCP 将 Codex、Claude Desktop 等 MCP 客户端接入 Ableton Live，提
 ```mermaid
 xychart-beta
     title "jpoindexter/ableton-mcp 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 59 --> 68
-    line [60, 61, 62, 63, 64, 65, 66, 67, 67]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 59 --> 69
+    line [60, 61, 62, 63, 64, 65, 66, 67, 68]
 ```
 
-2026-11-30 60 → 2026-12-29 67（+7）
+2026-12-01 60 → 2026-12-30 68（+8）
 
 
 ---

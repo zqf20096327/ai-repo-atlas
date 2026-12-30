@@ -1,6 +1,6 @@
 # Praveenkottari/BD3-Dataset
 
-⭐ 41 · Jupyter Notebook · 推送 2026-10-25 · [GitHub](https://github.com/Praveenkottari/BD3-Dataset) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 CV 研究者提供建筑缺陷检测标注数据集**
 

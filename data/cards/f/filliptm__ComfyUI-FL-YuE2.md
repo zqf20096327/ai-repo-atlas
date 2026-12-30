@@ -1,6 +1,6 @@
 # filliptm/ComfyUI-FL-YuE2
 
-⭐ 243 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/filliptm/ComfyUI-FL-YuE2) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 的 YuE2 音乐生成节点包，带可编辑钢琴卷帘**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点集合，封装 YuE2-3B 模型的推理与训练：从歌
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

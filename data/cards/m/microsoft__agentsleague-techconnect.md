@@ -1,6 +1,6 @@
 # microsoft/agentsleague-techconnect
 
-⭐ 22 · Python · MIT · 推送 2026-02-16 · [GitHub](https://github.com/microsoft/agentsleague-techconnect) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **微软员工内部 AI agent 黑客松活动的赛事仓库**
 
@@ -11,7 +11,7 @@ Agents League @ TechConnect 是微软面向内部员工举办的 2 小时线下 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

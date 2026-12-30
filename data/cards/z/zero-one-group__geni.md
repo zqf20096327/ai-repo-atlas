@@ -1,6 +1,6 @@
 # zero-one-group/geni
 
-⭐ 300 · Clojure · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/zero-one-group/geni) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Clojure 数据帧库：在 Apache Spark 上做数据处理与 ML**
 
@@ -11,7 +11,7 @@ Geni 是运行于 Apache Spark 之上的 Clojure 数据帧库，用 Clojure 的 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

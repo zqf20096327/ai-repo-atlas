@@ -1,6 +1,6 @@
 # EXistenz-78/dt-hub
 
-⭐ 26 · Swift · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/EXistenz-78/dt-hub) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Draw Things 的 macOS 伴侣应用：管理图像生成输入、iPad 画布与本地 LLM 提示词**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | GPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

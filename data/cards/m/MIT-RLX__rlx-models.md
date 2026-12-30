@@ -1,6 +1,6 @@
 # MIT-RLX/rlx-models
 
-⭐ 41 · Rust · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/MIT-RLX/rlx-models) · [官网](https://crates.io/crates/rlx-models) · 组织维护
+⭐ 40 · Rust · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/MIT-RLX/rlx-models) · [官网](https://crates.io/crates/rlx-models) · 组织维护
 
 **为 RLX 编译器+运行时提供 244 个模型族的可移植实现**
 
@@ -46,12 +46,12 @@ Cargo 工作区仓库，为 RLX 多后端编译器与运行时提供模型图构
 ```mermaid
 xychart-beta
     title "MIT-RLX/rlx-models 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-30"]
     y-axis "stars" 39 --> 42
-    line [40, 41, 41]
+    line [40, 41, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 41（+1）
+2026-12-01 40 → 2026-12-30 40（+0）
 
 
 ---

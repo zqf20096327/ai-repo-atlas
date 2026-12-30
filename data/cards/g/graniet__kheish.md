@@ -1,6 +1,6 @@
 # graniet/kheish
 
-⭐ 210 · Rust · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/graniet/kheish) · [官网](https://kheish.ai) · 个人维护
+⭐ 211 · Rust · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/graniet/kheish) · [官网](https://kheish.ai) · 个人维护
 
 **长时运行工具型 AI agent 的守护进程式控制平面**
 
@@ -45,12 +45,12 @@ Rust 实现的持久化 agent 运行时与控制平面：调用方（CLI/Slack/w
 ```mermaid
 xychart-beta
     title "graniet/kheish 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
-    y-axis "stars" 208 --> 211
-    line [209, 210, 210]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-30"]
+    y-axis "stars" 208 --> 212
+    line [209, 210, 211]
 ```
 
-2026-11-30 209 → 2026-12-29 210（+1）
+2026-12-01 209 → 2026-12-30 211（+2）
 
 
 ---

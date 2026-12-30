@@ -1,6 +1,6 @@
 # sintel-dev/Orion
 
-⭐ 1,375 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/sintel-dev/Orion) · [官网](https://sintel.dev/Orion/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MIT 实验库：无监督时间序列异常检测**
 
@@ -11,7 +11,7 @@ Data to AI Lab at MIT 开发的 Python 机器学习库，面向无监督时间�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

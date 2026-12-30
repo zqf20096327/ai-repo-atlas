@@ -1,6 +1,6 @@
 # LCY-666lll/CI_Failure_Intelligence
 
-⭐ 128 · Python · 推送 2026-11-15 · [GitHub](https://github.com/LCY-666lll/CI_Failure_Intelligence) · [官网](https://cifailure.xyz) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给研发团队：CI 失败证据检索与 AI 诊断工作台**
 

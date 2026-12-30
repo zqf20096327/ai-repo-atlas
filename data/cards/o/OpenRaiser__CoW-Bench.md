@@ -1,6 +1,6 @@
 # OpenRaiser/CoW-Bench
 
-⭐ 10 · HTML · 推送 2026-03-26 · [GitHub](https://github.com/OpenRaiser/CoW-Bench) · [官网](https://openraiser.github.io/CoW-Bench/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **通用世界模型一致性评测基准：提示集与各模型输出展示**
 

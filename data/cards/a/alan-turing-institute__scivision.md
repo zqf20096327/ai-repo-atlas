@@ -1,6 +1,6 @@
 # alan-turing-institute/scivision
 
-⭐ 110 · JavaScript · BSD-3-Clause · 推送 2026-12-27 · [GitHub](https://github.com/alan-turing-institute/scivision) · [官网](https://alan-turing-institute.github.io/scivision/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **科研图像计算机视觉模型与数据集目录及 Python 加载框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

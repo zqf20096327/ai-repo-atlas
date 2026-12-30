@@ -1,6 +1,6 @@
 # bytedance/Sa2VA
 
-⭐ 1,714 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/bytedance/Sa2VA) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **像素级多模态大模型研究代码库，供视觉理解开发者使用**
 
@@ -11,7 +11,7 @@ Pixel LLMs 项目家族的官方代码库，核心模型 Sa2VA 将 SAM-2 与多�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

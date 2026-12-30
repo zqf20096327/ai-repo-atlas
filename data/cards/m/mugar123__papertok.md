@@ -1,6 +1,6 @@
 # mugar123/papertok
 
-⭐ 147 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mugar123/papertok) · [官网](https://papertok.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向研究者的个性化论文发现流：刷feed式读论文**
 
@@ -11,7 +11,7 @@ PaperTok 是一个可滚动浏览的个性化科学论文feed应用：用户选�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

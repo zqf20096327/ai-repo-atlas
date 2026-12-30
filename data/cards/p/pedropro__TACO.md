@@ -1,6 +1,6 @@
 # pedropro/TACO
 
-⭐ 785 · Jupyter Notebook · MIT · 推送 2026-10-20 · [GitHub](https://github.com/pedropro/TACO) · [官网](http://tacodataset.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **野外垃圾图像数据集与工具包：训练评估垃圾检测算法**
 
@@ -11,7 +11,7 @@ TACO（Trash Annotations in Context）是持续扩充的野外垃圾图像数据
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

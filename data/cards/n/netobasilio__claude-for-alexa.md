@@ -1,6 +1,6 @@
 # netobasilio/claude-for-alexa
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/netobasilio/claude-for-alexa) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/netobasilio/claude-for-alexa) · 个人维护
 
 **用已有 Claude 订阅在 Amazon Echo 上对话 Claude 的自托管 Alexa Skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "netobasilio/claude-for-alexa 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-25", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-25 3 → 2026-12-29 3（+0）
+2026-12-25 3 → 2026-12-30 4（+1）
 
 
 ---

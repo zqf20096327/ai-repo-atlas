@@ -1,6 +1,6 @@
 # rafa-rod/pytrendseries
 
-⭐ 170 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/rafa-rod/pytrendseries) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **时间序列趋势检测库：识别涨跌趋势并计算回撤指标**
 
@@ -11,7 +11,7 @@ pytrendseries 是一个 Python 库，读取 pandas.DataFrame 格式的时间序�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

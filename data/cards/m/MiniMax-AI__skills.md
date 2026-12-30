@@ -1,6 +1,6 @@
 # MiniMax-AI/skills
 
-⭐ 14,033 · C# · MIT · 推送 2026-11-10 · [GitHub](https://github.com/MiniMax-AI/skills) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **为 AI 编程 agent 提供前端/全栈/移动端开发技能包**
 
@@ -11,7 +11,7 @@ MiniMax 维护的 AI 编程 agent 技能集合，提供 16 个技能，覆盖前
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

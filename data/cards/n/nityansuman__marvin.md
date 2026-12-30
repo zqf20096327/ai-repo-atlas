@@ -1,6 +1,6 @@
 # nityansuman/marvin
 
-⭐ 121 · CSS · GPL-3.0 · 推送 2026-09-01 · [GitHub](https://github.com/nityansuman/marvin) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Flask Web 考试系统：用 NLP 自动生成题目并评分**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

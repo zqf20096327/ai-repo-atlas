@@ -1,6 +1,6 @@
 # hiDaDeng/cntext
 
-⭐ 475 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/hiDaDeng/cntext) · [官网](https://textdata.cn/) · 个人维护 · 中文 README
+⭐ 476 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/hiDaDeng/cntext) · [官网](https://textdata.cn/) · 个人维护 · 中文 README
 
 **面向计算社会科学研究者的中文文本分析 Python 库**
 
@@ -46,12 +46,12 @@ cntext 是为处理文本数据的计算社会科学研究者提供的 Python �
 ```mermaid
 xychart-beta
     title "hiDaDeng/cntext 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 472 --> 476
-    line [473, 474, 475, 475]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 472 --> 477
+    line [473, 474, 475, 476]
 ```
 
-2026-11-30 473 → 2026-12-29 475（+2）
+2026-12-01 473 → 2026-12-30 476（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # loubbrad/aria-midi
 
-⭐ 103 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/loubbrad/aria-midi) · [官网](https://huggingface.co/datasets/loubb/aria-midi) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **118万条钢琴独奏录音转录的 MIDI 数据集**
 
@@ -11,7 +11,7 @@ Aria-MIDI 数据集收录 1,186,253 个 MIDI 文件，约 100,629 小时由公�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # mukul975/claude-team-dashboard
 
-⭐ 84 · JavaScript · MIT · 推送 2026-05-25 · [GitHub](https://github.com/mukul975/claude-team-dashboard) · [官网](https://www.npmjs.com/package/claude-team-dashboard) · 个人维护
+⭐ 85 · JavaScript · MIT · 推送 2026-05-25 · [GitHub](https://github.com/mukul975/claude-team-dashboard) · [官网](https://www.npmjs.com/package/claude-team-dashboard) · 个人维护
 
 **Claude Code 多 agent 团队的实时监控仪表盘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mukul975/claude-team-dashboard 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 81 --> 85
-    line [82, 83, 84, 84]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 81 --> 86
+    line [82, 83, 84, 85]
 ```
 
-2026-11-30 82 → 2026-12-29 84（+2）
+2026-12-01 82 → 2026-12-30 85（+3）
 
 
 ---

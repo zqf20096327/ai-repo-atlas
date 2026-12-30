@@ -1,6 +1,6 @@
 # lucidrains/ema-pytorch
 
-⭐ 662 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lucidrains/ema-pytorch) · 个人维护
+⭐ 663 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lucidrains/ema-pytorch) · 个人维护
 
 **PyTorch 模型指数移动平均（EMA）追踪库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/ema-pytorch 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 660 --> 663
-    line [661, 662, 662]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 660 --> 664
+    line [661, 662, 663]
 ```
 
-2026-11-30 661 → 2026-12-29 662（+1）
+2026-12-01 661 → 2026-12-30 663（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # GrunCrow/BIRDeep_BirdSongDetector_NeuralNetworks
 
-⭐ 15 · Jupyter Notebook · MIT · 推送 2026-06-22 · [GitHub](https://github.com/GrunCrow/BIRDeep_BirdSongDetector_NeuralNetworks) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多尼亚纳公园鸟鸣检测与物种分类深度学习研究代码库**
 
@@ -11,7 +11,7 @@ BIRDeep 项目的研究代码仓库：提供基于 YOLOv8 的鸟鸣检测器（�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

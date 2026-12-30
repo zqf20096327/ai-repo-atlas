@@ -1,6 +1,6 @@
 # IsaacCheng9/machine-learning-in-chess
 
-⭐ 10 · Jupyter Notebook · 推送 2026-10-07 · [GitHub](https://github.com/IsaacCheng9/machine-learning-in-chess) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用机器学习分析数百万国际象棋对局模式的学生研究项目**
 

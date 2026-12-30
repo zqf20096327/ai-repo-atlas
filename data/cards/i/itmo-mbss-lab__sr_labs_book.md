@@ -1,6 +1,6 @@
 # itmo-mbss-lab/sr_labs_book
 
-⭐ 16 · Jupyter Notebook · 推送 2026-11-20 · [GitHub](https://github.com/itmo-mbss-lab/sr_labs_book) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ITMO 免费说话人识别在线课程：视频讲座与 7 个实验**
 

@@ -1,6 +1,6 @@
 # GiulioDER/RE-call
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/GiulioDER/RE-call) · [官网](https://re-call.dev/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 Claude Code/Codex 等 AI 编码代理提供本地持久记忆的 MCP 服务器**
 
@@ -11,7 +11,7 @@ RE-call 是面向 AI 编码代理的开源持久化记忆 MCP 服务器，支持
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

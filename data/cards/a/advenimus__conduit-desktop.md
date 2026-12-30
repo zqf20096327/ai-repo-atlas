@@ -1,6 +1,6 @@
 # advenimus/conduit-desktop
 
-⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/advenimus/conduit-desktop) · [官网](https://conduitdesktop.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给运维/开发者的跨平台远程连接管理器，内置 MCP 供 agent 操作基础设施**
 
@@ -11,7 +11,7 @@ Conduit 是一个桌面端连接管理器，将 SSH、RDP、VNC 和 web 会话�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

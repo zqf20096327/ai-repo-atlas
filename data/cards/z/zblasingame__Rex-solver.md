@@ -1,6 +1,6 @@
 # zblasingame/Rex-solver
 
-⭐ 14 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/zblasingame/Rex-solver) · [官网](https://rex-solver.github.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **扩散模型的可逆指数 Runge-Kutta 求解器参考实现**
 
@@ -11,7 +11,7 @@ ICML 2026 Oral 论文的官方实现：Rex 通过对显式（随机）Runge–Ku
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

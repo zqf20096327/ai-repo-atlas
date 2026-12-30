@@ -1,6 +1,6 @@
 # Icbears/minimax-h3-v100-patch
 
-⭐ 42 · Python · GPL-3.0 · 推送 2026-09-06 · [GitHub](https://github.com/Icbears/minimax-h3-v100-patch) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在 NVIDIA V100 上加速 MiniMax H3 推理的 ComfyUI 混合精度补丁节点**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点（ZIP 解压至 custom_nodes），为 MiniMax H3 在 CUD
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

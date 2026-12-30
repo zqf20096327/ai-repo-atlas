@@ -1,6 +1,6 @@
 # langfuse/langfuse-k8s
 
-⭐ 291 · Go Template · MIT · 推送 2026-12-27 · [GitHub](https://github.com/langfuse/langfuse-k8s) · [官网](https://langfuse.com/self-hosting/deployment/kubernetes-helm) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **社区维护的 Langfuse Kubernetes 部署配置与 Helm chart**
 
@@ -11,7 +11,7 @@ langfuse 官方仓库之外的社区维护仓库，提供在 Kubernetes 上部�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

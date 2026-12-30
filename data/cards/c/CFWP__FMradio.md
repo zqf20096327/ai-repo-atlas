@@ -1,6 +1,6 @@
 # CFWP/FMradio
 
-⭐ 12 · R · 推送 2026-09-25 · [GitHub](https://github.com/CFWP/FMradio) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 包：通过因子分析建模实现影像组学数据的稳定预测与分类**
 

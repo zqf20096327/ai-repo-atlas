@@ -1,6 +1,6 @@
 # ramajoballester/UC3M-LP
 
-⭐ 28 · Python · ODbL-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/ramajoballester/UC3M-LP) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **西班牙车牌检测与识别标注数据集（UC3M-LP）**
 
@@ -11,7 +11,7 @@ UC3M-LP 是面向欧洲（西班牙）车牌检测与识别任务的开放标注
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | ODbL-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

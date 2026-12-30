@@ -1,6 +1,6 @@
 # yegor256/jinka
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/yegor256/jinka) · [官网](https://www.npmjs.com/package/@yegor256/jinka) · 个人维护
+⭐ 23 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/yegor256/jinka) · [官网](https://www.npmjs.com/package/@yegor256/jinka) · 个人维护
 
 **命令行 agent 编排器：以愿望文件驱动 Claude Code 执行**
 
@@ -43,12 +43,12 @@ jinka 是一个 npm 全局安装的命令行工具，用于编排 agent 完成�
 ```mermaid
 xychart-beta
     title "yegor256/jinka 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-18", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-18", "2026-12-25", "2026-12-30"]
     y-axis "stars" 19 --> 24
     line [20, 21, 22, 23, 23]
 ```
 
-2026-11-30 20 → 2026-12-29 23（+3）
+2026-12-01 20 → 2026-12-30 23（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # TsLu1s/atlantic
 
-⭐ 34 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/TsLu1s/atlantic) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向监督学习表格数据的自动化预处理框架**
 
@@ -11,7 +11,7 @@ Atlantic 以 Python 库形式提供表格数据预处理自动化：推断任务
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

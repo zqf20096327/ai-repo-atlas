@@ -1,6 +1,6 @@
 # Pretend-to/mio-chat-backend
 
-⭐ 38 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Pretend-to/mio-chat-backend) · [官网](https://ai.krumio.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给开发者的自托管 Agent 运行时：多渠道接入与插件化智能体管理**
 
@@ -11,7 +11,7 @@ MioChat 是一个 Node.js 后端形式的 Agent 运行时，提供 Agent/Session
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

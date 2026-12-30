@@ -1,6 +1,6 @@
 # lululu811/perspective-skills
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/lululu811/perspective-skills) · 个人维护 · 中文 README
+⭐ 4 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/lululu811/perspective-skills) · 个人维护 · 中文 README
 
 **把人物思维框架蒸馏成 AI 可切换视角的 Skill 合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lululu811/perspective-skills 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-25", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-25 3 → 2026-12-29 3（+0）
+2026-12-25 3 → 2026-12-30 4（+1）
 
 
 ---

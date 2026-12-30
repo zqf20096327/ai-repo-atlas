@@ -1,6 +1,6 @@
 # deancourse/agent-skill-lecture-builder
 
-⭐ 75 · HTML · 推送 2026-04-12 · [GitHub](https://github.com/deancourse/agent-skill-lecture-builder) · [官网](https://youtu.be/0pZri5f_tfk) · 个人维护 · 中文 README
+⭐ 76 · HTML · 推送 2026-04-12 · [GitHub](https://github.com/deancourse/agent-skill-lecture-builder) · [官网](https://youtu.be/0pZri5f_tfk) · 个人维护 · 中文 README
 
 **講者/教師用的 Agent Skill：把主題或 Markdown 講稿生成單一 HTML 課程頁面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "deancourse/agent-skill-lecture-builder 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 74 --> 76
-    line [75, 75]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 74 --> 77
+    line [75, 76]
 ```
 
-2026-11-30 75 → 2026-12-29 75（+0）
+2026-12-01 75 → 2026-12-30 76（+1）
 
 
 ---

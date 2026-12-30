@@ -1,6 +1,6 @@
 # github/codespaces-jupyter
 
-⭐ 948 · Jupyter Notebook · MIT · 推送 2026-08-11 · [GitHub](https://github.com/github/codespaces-jupyter) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **GitHub Codespaces 的 Jupyter 笔记本起步模板**
 
@@ -11,7 +11,7 @@ GitHub 官方提供的 Codespaces 起步模板仓库，预配置 Python 与 Jupy
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

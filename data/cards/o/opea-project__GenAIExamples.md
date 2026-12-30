@@ -1,6 +1,6 @@
 # opea-project/GenAIExamples
 
-⭐ 739 · Shell · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/opea-project/GenAIExamples) · [官网](https://opea.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的企业级 GenAI 应用示例集，展示 OPEA 流水线部署**
 
@@ -11,7 +11,7 @@ OPEA 项目旗下的生成式 AI 示例合集，收录 ChatQnA（RAG 问答）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |

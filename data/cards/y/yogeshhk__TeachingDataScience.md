@@ -1,6 +1,6 @@
 # yogeshhk/TeachingDataScience
 
-⭐ 308 · Jupyter Notebook · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yogeshhk/TeachingDataScience) · 个人维护
+⭐ 308 · Jupyter Notebook · MIT · 推送 2026-12-29 · [GitHub](https://github.com/yogeshhk/TeachingDataScience) · 个人维护
 
 **面向教与学的 AI/数据科学 LaTeX 课程讲义与代码合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yogeshhk/TeachingDataScience 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-30"]
     y-axis "stars" 305 --> 309
     line [306, 307, 308, 308]
 ```
 
-2026-11-30 306 → 2026-12-29 308（+2）
+2026-12-01 306 → 2026-12-30 308（+2）
 
 
 ---

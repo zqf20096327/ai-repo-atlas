@@ -1,6 +1,6 @@
 # MoonshotAI/Kimi-K2
 
-⭐ 11,123 · NOASSERTION · 推送 2026-01-21 · [GitHub](https://github.com/MoonshotAI/Kimi-K2) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Moonshot AI 的开源 1T 参数 MoE 大语言模型（激活 32B）**
 
@@ -11,7 +11,7 @@ Kimi K2 是月之暗面团队发布的混合专家（MoE）大语言模型系列
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

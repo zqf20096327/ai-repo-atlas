@@ -1,6 +1,6 @@
 # TulipFarm/huntsman
 
-⭐ 19 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/TulipFarm/huntsman) · [官网](https://huntsman.tulipfarm.ai) · 组织维护
+⭐ 19 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/TulipFarm/huntsman) · [官网](https://huntsman.tulipfarm.ai) · 组织维护
 
 **自托管网页抓取器：将网页转为干净 Markdown 供 LLM/agent 使用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TulipFarm/huntsman 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-25", "2026-12-30"]
     y-axis "stars" 14 --> 20
     line [16, 15, 16, 17, 19, 19]
 ```
 
-2026-11-30 16 → 2026-12-29 19（+3）
+2026-12-01 16 → 2026-12-30 19（+3）
 
 
 ---

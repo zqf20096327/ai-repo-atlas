@@ -1,6 +1,6 @@
 # gruquilla/FinAPy
 
-⭐ 31 · Jupyter Notebook · 推送 2026-09-21 · [GitHub](https://github.com/gruquilla/FinAPy) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地化单只股票基本面与价格分析笔记本（LSTM+Ollama）**
 

@@ -1,6 +1,6 @@
 # cybertronai/SutroYaro
 
-⭐ 17 · Python · Unlicense · 推送 2026-05-29 · [GitHub](https://github.com/cybertronai/SutroYaro) · [官网](https://cybertronai.github.io/SutroYaro/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **能源高效 AI 训练研究工作区：编码 agent 实验调度与评测环境**
 
@@ -11,7 +11,7 @@ Sutro Group 的研究工作区仓库，定位为实验室记忆与调度中心�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Unlicense |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

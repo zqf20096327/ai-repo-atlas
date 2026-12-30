@@ -1,6 +1,6 @@
 # yangjian102621/geekai
 
-⭐ 4,729 · Vue · Apache-2.0 · 推送 2026-09-13 · [GitHub](https://github.com/yangjian102621/geekai) · [官网](https://chat.geekai.me) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向创作者与企业的多模态 AI 内容创作平台，含运营后台**
 
@@ -11,7 +11,7 @@ Go + Vue3 + Element Plus 实现的 AI 内容创作与运营平台：集成多款
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

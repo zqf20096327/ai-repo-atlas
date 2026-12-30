@@ -1,6 +1,6 @@
 # huggingface/hugs-docs
 
-⭐ 15 · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/hugs-docs) · [官网](https://huggingface.co/docs/hugs) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **HUGS（Hugging Face 生成式 AI 服务）官方文档仓库，已弃用**
 

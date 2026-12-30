@@ -1,6 +1,6 @@
 # ScrapeGraphAI/langchain-scrapegraph
 
-⭐ 17 · Python · MIT · 推送 2026-04-18 · [GitHub](https://github.com/ScrapeGraphAI/langchain-scrapegraph) · [官网](https://scrapegraphai.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 LangChain agent 提供 ScrapeGraph AI 网页抓取工具的集成库**
 
@@ -11,7 +11,7 @@ Python 包 langchain-scrapegraph，将 ScrapeGraph AI 的能力封装为 LangCha
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

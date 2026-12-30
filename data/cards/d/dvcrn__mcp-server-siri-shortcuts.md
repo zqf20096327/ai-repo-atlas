@@ -1,6 +1,6 @@
 # dvcrn/mcp-server-siri-shortcuts
 
-⭐ 200 · TypeScript · GPL-3.0 · 推送 2026-11-01 · [GitHub](https://github.com/dvcrn/mcp-server-siri-shortcuts) · 个人维护
+⭐ 201 · TypeScript · GPL-3.0 · 推送 2026-11-01 · [GitHub](https://github.com/dvcrn/mcp-server-siri-shortcuts) · 个人维护
 
 **让 LLM 通过 MCP 调用 macOS Siri 快捷指令的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dvcrn/mcp-server-siri-shortcuts 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-15", "2026-12-20", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 195 --> 201
-    line [197, 196, 197, 198, 199, 200, 200]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-15", "2026-12-20", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 195 --> 202
+    line [197, 196, 197, 198, 199, 200, 201]
 ```
 
-2026-11-30 197 → 2026-12-29 200（+3）
+2026-12-01 197 → 2026-12-30 201（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # kieranklaassen/leva
 
-⭐ 148 · Ruby · MIT · 推送 2026-09-13 · [GitHub](https://github.com/kieranklaassen/leva) · 个人维护
+⭐ 149 · Ruby · MIT · 推送 2026-09-13 · [GitHub](https://github.com/kieranklaassen/leva) · 个人维护
 
 **Rails 应用中基于生产数据评估 LLM 的框架**
 
@@ -45,12 +45,12 @@ Ruby on Rails 引擎形式的 LLM 评测框架：以 ActiveRecord 记录构建�
 ```mermaid
 xychart-beta
     title "kieranklaassen/leva 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 147 --> 149
-    line [148, 148]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 147 --> 150
+    line [148, 149]
 ```
 
-2026-11-30 148 → 2026-12-29 148（+0）
+2026-12-01 148 → 2026-12-30 149（+1）
 
 
 ---

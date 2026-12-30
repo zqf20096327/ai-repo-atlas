@@ -1,6 +1,6 @@
 # rahadbhuiya/cnsl
 
-⭐ 14 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/rahadbhuiya/cnsl) · [官网](https://pypi.org/project/cnsl) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Linux 服务器的多源日志关联分析与自动 IP 封禁工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

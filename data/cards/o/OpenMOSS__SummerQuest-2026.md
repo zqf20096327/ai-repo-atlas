@@ -1,6 +1,6 @@
 # OpenMOSS/SummerQuest-2026
 
-⭐ 10 · Python · 推送 2026-09-18 · [GitHub](https://github.com/OpenMOSS/SummerQuest-2026) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **OpenMOSS 暑期集训的公开作业发布与学生提交仓库**
 

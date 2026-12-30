@@ -46,12 +46,12 @@ Chat SDK 的 iMessage 社区适配器，基于 Photon 的统一消息 SDK spectr
 ```mermaid
 xychart-beta
     title "photon-hq/vercel-chat-adapter-imessage 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-30 13（+0）
 
 
 ---

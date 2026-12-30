@@ -1,6 +1,6 @@
 # tony-sha/holm
 
-⭐ 4 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tony-sha/holm) · [官网](https://tony-sha.github.io/holm/) · 个人维护 · 中文 README
+⭐ 5 · Swift · MIT · 推送 2026-12-28 · [GitHub](https://github.com/tony-sha/holm) · [官网](https://tony-sha.github.io/holm/) · 个人维护 · 中文 README
 
 **面向 Claude Code/Codex 的本地原生 MCP UI 外壳**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tony-sha/holm 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-28 4 → 2026-12-29 4（+0）
+2026-12-28 4 → 2026-12-30 5（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # GNEHUY/Awesome-AgenticRAG_DeepResearch
 
-⭐ 36 · JavaScript · 推送 2026-07-23 · [GitHub](https://github.com/GNEHUY/Awesome-AgenticRAG_DeepResearch) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Agentic RAG 与 DeepResearch 论文策展清单（2025 年起）**
 

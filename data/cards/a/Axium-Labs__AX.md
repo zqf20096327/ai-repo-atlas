@@ -1,6 +1,6 @@
 # Axium-Labs/AX
 
-⭐ 423 · Rust · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/Axium-Labs/AX) · [官网](https://axium.ax-labs.workers.dev/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Rust 编写的本地优先终端 AI 代理，支持多提供商模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

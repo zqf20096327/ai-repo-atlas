@@ -1,6 +1,6 @@
 # kaito-project/aikit
 
-⭐ 544 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kaito-project/aikit) · [官网](https://kaito-project.github.io/aikit/) · 组织维护
+⭐ 544 · Go · MIT · 推送 2026-12-28 · [GitHub](https://github.com/kaito-project/aikit) · [官网](https://kaito-project.github.io/aikit/) · 组织维护
 
 **用容器镜像托管、构建、微调和部署开源 LLM 的平台**
 
@@ -48,12 +48,12 @@ AIKit 围绕 Docker/Podman 提供三项能力：推理（内嵌 LocalAI，暴露
 ```mermaid
 xychart-beta
     title "kaito-project/aikit 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-18", "2026-12-30"]
     y-axis "stars" 542 --> 545
     line [544, 543, 544, 544]
 ```
 
-2026-11-30 544 → 2026-12-29 544（+0）
+2026-12-01 544 → 2026-12-30 544（+0）
 
 
 ---

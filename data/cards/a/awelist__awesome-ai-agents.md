@@ -1,6 +1,6 @@
 # awelist/awesome-ai-agents
 
-⭐ 19 · Python · 推送 2026-12-21 · [GitHub](https://github.com/awelist/awesome-ai-agents) · [官网](https://lnktr.net/awesome) · 个人维护
+⭐ 21 · Python · 推送 2026-12-29 · [GitHub](https://github.com/awelist/awesome-ai-agents) · [官网](https://lnktr.net/awesome) · 个人维护
 
 **构建 AI Agent 的框架、平台与资源精选清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "awelist/awesome-ai-agents 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 19, 19]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-15", "2026-12-30"]
+    y-axis "stars" 16 --> 22
+    line [17, 18, 19, 21]
 ```
 
-2026-11-30 17 → 2026-12-29 19（+2）
+2026-12-01 17 → 2026-12-30 21（+4）
 
 
 ---

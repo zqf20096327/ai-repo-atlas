@@ -1,6 +1,6 @@
 # VladoIvankovic/Codeep
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/VladoIvankovic/Codeep) · [官网](https://codeep.dev) · 个人维护
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/VladoIvankovic/Codeep) · [官网](https://codeep.dev) · 个人维护
 
 **终端里的自主编程 agent：读项目、跑命令、写代码并验证**
 
@@ -47,12 +47,12 @@ Codeep 是一个运行在终端（TUI）与 macOS 原生应用中的自主 AI �
 ```mermaid
 xychart-beta
     title "VladoIvankovic/Codeep 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 20 --> 23
-    line [22, 21, 21]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    y-axis "stars" 19 --> 23
+    line [22, 21, 20]
 ```
 
-2026-11-30 22 → 2026-12-29 21（-1）
+2026-12-01 22 → 2026-12-30 20（-2）
 
 
 ---

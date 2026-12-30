@@ -1,6 +1,6 @@
 # instavm/coderunner
 
-⭐ 906 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/instavm/coderunner) · [官网](https://instavm.io) · 组织维护
+⭐ 906 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/instavm/coderunner) · [官网](https://instavm.io) · 组织维护
 
 **本地运行的个人 AI 助手，自带沙盒虚拟机执行任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "instavm/coderunner 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-16", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-16", "2026-12-22", "2026-12-30"]
     y-axis "stars" 902 --> 907
     line [903, 904, 905, 906, 906]
 ```
 
-2026-11-30 903 → 2026-12-29 906（+3）
+2026-12-01 903 → 2026-12-30 906（+3）
 
 
 ---

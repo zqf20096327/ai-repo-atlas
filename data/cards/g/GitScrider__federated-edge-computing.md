@@ -1,6 +1,6 @@
 # GitScrider/federated-edge-computing
 
-⭐ 11 · C · 推送 2026-10-12 · [GitHub](https://github.com/GitScrider/federated-edge-computing) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 ESP32 等 IoT 设备的联邦学习框架**
 

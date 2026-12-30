@@ -1,6 +1,6 @@
 # fredarts/gamedev_ai
 
-⭐ 51 · GDScript · MIT · 推送 2026-10-04 · [GitHub](https://github.com/fredarts/gamedev_ai) · [官网](https://fredarts.github.io/gamedev_ai/) · 个人维护
+⭐ 52 · GDScript · MIT · 推送 2026-10-04 · [GitHub](https://github.com/fredarts/gamedev_ai) · [官网](https://fredarts.github.io/gamedev_ai/) · 个人维护
 
 **Godot 4.7+ 编辑器 AI 编程助手插件，辅助游戏开发**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "fredarts/gamedev_ai 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-14", "2026-12-23", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 46 --> 52
-    line [47, 48, 49, 50, 51, 51]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-14", "2026-12-23", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 46 --> 53
+    line [47, 48, 49, 50, 51, 52]
 ```
 
-2026-11-30 47 → 2026-12-29 51（+4）
+2026-12-01 47 → 2026-12-30 52（+5）
 
 
 ---

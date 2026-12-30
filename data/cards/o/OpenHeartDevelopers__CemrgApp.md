@@ -1,6 +1,6 @@
 # OpenHeartDevelopers/CemrgApp
 
-⭐ 26 · C++ · BSD-3-Clause · 推送 2026-09-07 · [GitHub](https://github.com/OpenHeartDevelopers/CemrgApp) · [官网](http://www.cemrgapp.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **心血管研究用交互式医学影像应用（MITK 基础）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

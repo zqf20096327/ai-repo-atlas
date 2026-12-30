@@ -1,6 +1,6 @@
 # felixsim/bonsai-memory
 
-⭐ 32 · Shell · MIT · 推送 2026-03-15 · [GitHub](https://github.com/felixsim/bonsai-memory) · 个人维护
+⭐ 33 · Shell · MIT · 推送 2026-03-15 · [GitHub](https://github.com/felixsim/bonsai-memory) · 个人维护
 
 **AI agent 持久记忆重构工具：把扁平 MEMORY.md 改为分层树以降低 token**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "felixsim/bonsai-memory 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33]
 ```
 
-2026-11-30 31 → 2026-12-29 32（+1）
+2026-12-01 31 → 2026-12-30 33（+2）
 
 
 ---

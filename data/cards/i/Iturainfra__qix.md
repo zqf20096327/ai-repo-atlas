@@ -1,6 +1,6 @@
 # Iturainfra/qix
 
-⭐ 117 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Iturainfra/qix) · [官网](https://iturainfra.github.io/qix/) · 组织维护
+⭐ 117 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Iturainfra/qix) · [官网](https://iturainfra.github.io/qix/) · 组织维护
 
 **面向 GPU 服务器的 LLM 推理引擎：一条命令按 GPU 逐层自动选优**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Iturainfra/qix 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-30"]
     y-axis "stars" 116 --> 118
     line [117, 117]
 ```
 
-2026-12-24 117 → 2026-12-29 117（+0）
+2026-12-24 117 → 2026-12-30 117（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # skforecast/skforecast-ai
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/skforecast/skforecast-ai) · [官网](https://ai.skforecast.org) · 组织维护 · 中文 README
+⭐ 52 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/skforecast/skforecast-ai) · [官网](https://ai.skforecast.org) · 组织维护 · 中文 README
 
 **基于 skforecast 的时序预测助手：确定性决策+可解释脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "skforecast/skforecast-ai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-30 52 → 2026-12-29 52（+0）
+2026-12-01 52 → 2026-12-30 52（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # okdalto/Conv-Visualizer
 
-⭐ 493 · Processing · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/okdalto/Conv-Visualizer) · [官网](https://okdalto.github.io/en/neural-network-visualization/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **逐层 3D 动画演示 CNN 识别手写数字的教育可视化工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

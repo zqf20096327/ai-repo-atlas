@@ -1,6 +1,6 @@
 # adongwanai/adong-media-desk
 
-⭐ 36 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/adongwanai/adong-media-desk) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给自媒体创作者的本地个人 IP 内容生产工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

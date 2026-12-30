@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-calendar
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/STARDUSTLC666/dsh-calendar) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DeepSeek Harness 的原生日历工作台插件：排期找空档并安全写入 CalDAV**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

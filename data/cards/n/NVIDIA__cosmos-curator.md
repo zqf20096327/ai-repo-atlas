@@ -1,6 +1,6 @@
 # NVIDIA/cosmos-curator
 
-⭐ 340 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/cosmos-curator) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **物理 AI 训练数据治理工具包：视频切分、标注、过滤、去重**
 
@@ -11,7 +11,7 @@ NVIDIA 维护的物理 AI 训练数据治理工具包，面向构建数据流水
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

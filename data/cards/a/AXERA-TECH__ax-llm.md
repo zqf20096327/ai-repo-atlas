@@ -1,6 +1,6 @@
 # AXERA-TECH/ax-llm
 
-⭐ 175 · C++ · BSD-3-Clause · 推送 2026-11-03 · [GitHub](https://github.com/AXERA-TECH/ax-llm) · 组织维护 · 中文 README
+⭐ 175 · C++ · BSD-3-Clause · 推送 2026-12-28 · [GitHub](https://github.com/AXERA-TECH/ax-llm) · 组织维护 · 中文 README
 
 **爱芯元智芯片上的 LLM/VLM 推理运行时，提供 OpenAI 兼容 API**
 
@@ -45,12 +45,12 @@ AX-LLM 由爱芯元智开发，用于探索 LLM/VLM 在 AXera AI 芯片（AX650A
 ```mermaid
 xychart-beta
     title "AXERA-TECH/ax-llm 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-26", "2026-12-30"]
     y-axis "stars" 172 --> 176
     line [173, 174, 175, 175]
 ```
 
-2026-11-30 173 → 2026-12-29 175（+2）
+2026-12-01 173 → 2026-12-30 175（+2）
 
 
 ---

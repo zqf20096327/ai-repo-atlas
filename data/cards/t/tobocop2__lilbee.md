@@ -1,6 +1,6 @@
 # tobocop2/lilbee
 
-⭐ 74 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tobocop2/lilbee) · [官网](https://lilbee.sh) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **单可执行文件的本地模型引擎，对自有文件做带引用的检索问答**
 
@@ -11,7 +11,7 @@ lilbee 将模型运行、混合检索、文档读取、网页爬虫、MCP 服务
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

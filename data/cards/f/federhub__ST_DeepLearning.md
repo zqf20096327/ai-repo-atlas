@@ -1,6 +1,6 @@
 # federhub/ST_DeepLearning
 
-⭐ 33 · Jupyter Notebook · 推送 2026-06-24 · [GitHub](https://github.com/federhub/ST_DeepLearning) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **环境数据时空预测框架：EOF 分解+深度网络重建时间序列**
 

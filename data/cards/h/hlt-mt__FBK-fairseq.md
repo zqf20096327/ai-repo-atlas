@@ -1,6 +1,6 @@
 # hlt-mt/FBK-fairseq
 
-⭐ 60 · Python · NOASSERTION · 推送 2026-03-19 · [GitHub](https://github.com/hlt-mt/FBK-fairseq) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **FBK 机器翻译组的论文开源代码集合，基于 fairseq**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

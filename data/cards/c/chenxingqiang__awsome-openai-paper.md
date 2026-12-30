@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chenxingqiang/awsome-openai-paper 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-09", "2026-12-30"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-09 20 → 2026-12-29 20（+0）
+2026-12-09 20 → 2026-12-30 20（+0）
 
 
 ---

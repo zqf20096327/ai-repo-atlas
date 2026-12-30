@@ -1,6 +1,6 @@
 # superlinear-ai/conformal-tights
 
-⭐ 120 · Python · MIT · 推送 2026-05-01 · [GitHub](https://github.com/superlinear-ai/conformal-tights) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 sklearn 回归器与 Darts 预测器提供保形分位数与区间预测的 Python 包**
 
@@ -11,7 +11,7 @@ Conformal Tights 是一个 Python 包，导出两个组件：scikit-learn 元估
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

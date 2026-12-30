@@ -1,6 +1,6 @@
 # maelstrom-co/maelstrom
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/maelstrom-co/maelstrom) · [官网](https://maelstrom-ai.co) · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/maelstrom-co/maelstrom) · [官网](https://maelstrom-ai.co) · 组织维护
 
 **意图驱动应用的 React 框架：语音/文本意图编排 UI 组件**
 
@@ -46,12 +46,12 @@ Maelstrom 是用于构建意图驱动应用的开源框架：用户通过语音�
 ```mermaid
 xychart-beta
     title "maelstrom-co/maelstrom 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-30"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-30 16 → 2026-12-29 17（+1）
+2026-12-01 16 → 2026-12-30 17（+1）
 
 
 ---

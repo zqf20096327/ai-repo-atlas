@@ -1,6 +1,6 @@
 # dPeluChe/trs
 
-⭐ 18 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dPeluChe/trs) · [官网](https://usetrs.dev) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/dPeluChe/trs) · [官网](https://usetrs.dev) · 个人维护
 
 **压缩终端命令输出以降低 AI coding agent token 消耗的 CLI**
 
@@ -46,12 +46,12 @@ trs 是一个 Rust 编写的命令行工具：在任何命令前加 `trs` 前缀
 ```mermaid
 xychart-beta
     title "dPeluChe/trs 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-30"]
     y-axis "stars" 14 --> 19
     line [15, 16, 18, 18]
 ```
 
-2026-11-30 15 → 2026-12-29 18（+3）
+2026-12-01 15 → 2026-12-30 18（+3）
 
 
 ---

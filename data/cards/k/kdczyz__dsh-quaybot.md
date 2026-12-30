@@ -1,6 +1,6 @@
 # kdczyz/dsh-quaybot
 
-⭐ 17 · Kotlin · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kdczyz/dsh-quaybot) · 个人维护 · 中文 README
+⭐ 17 · Kotlin · MIT · 推送 2026-12-28 · [GitHub](https://github.com/kdczyz/dsh-quaybot) · 个人维护 · 中文 README
 
 **Android+桌面端远程控制与聚合多 AI Agent 节点的客户端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kdczyz/dsh-quaybot 星数(近 4 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-30"]
     y-axis "stars" 9 --> 18
     line [10, 13, 17, 17]
 ```
 
-2026-12-20 10 → 2026-12-29 17（+7）
+2026-12-20 10 → 2026-12-30 17（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # devanmolsharma/Faster-and-More-efficient-hybrid-layers
 
-⭐ 13 · Python · 推送 2026-10-14 · [GitHub](https://github.com/devanmolsharma/Faster-and-More-efficient-hybrid-layers) · [官网](https://devanmolsharma.github.io/mind_your_own_kernel/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **PyTorch 动态卷积层实现：按图像 patch 预测卷积核**
 

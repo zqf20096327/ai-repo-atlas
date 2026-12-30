@@ -1,6 +1,6 @@
 # srimallya/subgrapher
 
-⭐ 26 · JavaScript · AGPL-3.0 · 推送 2026-05-05 · [GitHub](https://github.com/srimallya/subgrapher) · [官网](https://thetrustcommons.com/apps) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地优先的语义化知识浏览工作台，集成 AI 代理与混合 RAG**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

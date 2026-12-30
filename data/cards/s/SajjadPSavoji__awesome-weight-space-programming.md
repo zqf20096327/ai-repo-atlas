@@ -1,6 +1,6 @@
 # SajjadPSavoji/awesome-weight-space-programming
 
-⭐ 16 · Python · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/SajjadPSavoji/awesome-weight-space-programming) · [官网](https://rikiyat.github.io/blog/weight-space-programming/) · 个人维护
+⭐ 16 · Python · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/SajjadPSavoji/awesome-weight-space-programming) · [官网](https://rikiyat.github.io/blog/weight-space-programming/) · 个人维护
 
 **weight-space programming 论文与代码的策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SajjadPSavoji/awesome-weight-space-programming 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-20", "2026-12-22", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-20", "2026-12-22", "2026-12-28", "2026-12-30"]
     y-axis "stars" 7 --> 17
     line [8, 9, 10, 11, 13, 14, 15, 16, 16]
 ```
 
-2026-11-30 8 → 2026-12-29 16（+8）
+2026-12-01 8 → 2026-12-30 16（+8）
 
 
 ---

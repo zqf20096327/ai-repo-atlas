@@ -1,6 +1,6 @@
 # jtgsystems/The-Ultimate-Bat-File
 
-⭐ 16 · Batchfile · 推送 2026-12-17 · [GitHub](https://github.com/jtgsystems/The-Ultimate-Bat-File) · [官网](https://jtgsystems.com) · 组织维护
+⭐ 16 · Batchfile · 推送 2026-12-29 · [GitHub](https://github.com/jtgsystems/The-Ultimate-Bat-File) · [官网](https://jtgsystems.com) · 组织维护
 
 **Windows 系统管理批处理脚本合集（200+ 工具，菜单式）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jtgsystems/The-Ultimate-Bat-File 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-30"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 16（+1）
+2026-12-01 15 → 2026-12-30 16（+1）
 
 
 ---

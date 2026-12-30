@@ -1,6 +1,6 @@
 # langchain-ai/terraform
 
-⭐ 25 · HCL · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/langchain-ai/terraform) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 AWS/Azure/GCP/OpenShift 部署 LangSmith 自托管的 Terraform 模块**
 
@@ -11,7 +11,7 @@ langchain-ai 官方仓库，将 LangSmith（LangChain 的可观测性、评估�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # taoeffect/dez
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/taoeffect/dez) · 个人维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/taoeffect/dez) · 个人维护
 
 **明文 AI 多媒体创作工作室：文档对话中生成图像音视频**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "taoeffect/dez 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-30"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-12-16 12 → 2026-12-29 13（+1）
+2026-12-16 12 → 2026-12-30 13（+1）
 
 
 ---

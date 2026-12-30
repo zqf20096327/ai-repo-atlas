@@ -1,6 +1,6 @@
 # zuowen7/ai_news_automation_github
 
-⭐ 12 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/zuowen7/ai_news_automation_github) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **多线程抓取全球 AI 新闻并用本地大模型分析摘要、邮件推送的 Python 系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

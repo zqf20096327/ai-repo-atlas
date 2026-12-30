@@ -1,6 +1,6 @@
 # parallax-labs/context-harness
 
-⭐ 45 · Rust · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/parallax-labs/context-harness) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地优先的知识摄取与检索运行时，服务 Cursor/Claude 等 AI 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

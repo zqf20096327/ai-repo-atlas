@@ -1,6 +1,6 @@
 # feixh/GeoSup
 
-⭐ 30 · Python · 推送 2026-07-17 · [GitHub](https://github.com/feixh/GeoSup) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ICRA 2019 论文官方代码：几何监督的单目深度预测**
 

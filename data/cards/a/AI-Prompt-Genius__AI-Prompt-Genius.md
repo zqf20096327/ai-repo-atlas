@@ -1,6 +1,6 @@
 # AI-Prompt-Genius/AI-Prompt-Genius
 
-⭐ 1,309 · TypeScript · 推送 2026-10-01 · [GitHub](https://github.com/AI-Prompt-Genius/AI-Prompt-Genius) · [官网](https://aipromptgenius.app/) · 个人维护
+⭐ 1,311 · TypeScript · 推送 2026-10-01 · [GitHub](https://github.com/AI-Prompt-Genius/AI-Prompt-Genius) · [官网](https://aipromptgenius.app/) · 个人维护
 
 **管理个人 AI 提示词库的 Chrome 扩展**
 
@@ -42,12 +42,12 @@ Chrome 浏览器扩展，用于整理个人 AI 提示词库，用户可收藏、
 ```mermaid
 xychart-beta
     title "AI-Prompt-Genius/AI-Prompt-Genius 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-27", "2026-12-30"]
     y-axis "stars" 1307 --> 1313
-    line [1312, 1311, 1310, 1309, 1308, 1309, 1310, 1309, 1309]
+    line [1312, 1311, 1310, 1309, 1308, 1309, 1310, 1309, 1311]
 ```
 
-2026-11-30 1,312 → 2026-12-29 1,309（-3）
+2026-12-01 1,312 → 2026-12-30 1,311（-1）
 
 
 ---

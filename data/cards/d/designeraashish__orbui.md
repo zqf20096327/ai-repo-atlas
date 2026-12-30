@@ -1,6 +1,6 @@
 # designeraashish/orbui
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/designeraashish/orbui) · [官网](https://orbui.dev) · 个人维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/designeraashish/orbui) · [官网](https://orbui.dev) · 个人维护
 
 **面向 AI 界面的 25 个免费动画 React 组件库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "designeraashish/orbui 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 10
+    line [3, 4, 9]
 ```
 
-2026-12-27 3 → 2026-12-29 4（+1）
+2026-12-27 3 → 2026-12-30 9（+6）
 
 
 ---

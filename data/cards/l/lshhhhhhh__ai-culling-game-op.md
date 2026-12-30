@@ -1,6 +1,6 @@
 # lshhhhhhh/ai-culling-game-op
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-10-03 · [GitHub](https://github.com/lshhhhhhh/ai-culling-game-op) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **公开 AI 重制《咒术回战》OP 的做法、代码与提示词**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

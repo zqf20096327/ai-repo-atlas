@@ -1,6 +1,6 @@
 # PINA-org/PINA
 
-⭐ 807 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/PINA-org/PINA) · [官网](https://pina-org.github.io/PINA/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向科研人员的科学机器学习 Python 库：解微分方程与物理建模**
 
@@ -11,7 +11,7 @@ PINA 是一个开源 Python 库，用于简化科学机器学习（SciML）方�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

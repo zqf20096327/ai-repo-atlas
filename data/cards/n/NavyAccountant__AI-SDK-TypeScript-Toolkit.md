@@ -1,6 +1,6 @@
 # NavyAccountant/AI-SDK-TypeScript-Toolkit
 
-⭐ 74 · 推送 2026-12-22 · [GitHub](https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit) · 组织维护
+⭐ 72 · 推送 2026-12-22 · [GitHub](https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit) · 组织维护
 
 **面向 TypeScript 开发者的多供应商 AI 应用与 Agent 构建工具包**
 
@@ -47,12 +47,12 @@ provider-agnostic 的 TypeScript 工具包，提供统一 API 调用 OpenAI、An
 ```mermaid
 xychart-beta
     title "NavyAccountant/AI-SDK-TypeScript-Toolkit 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 68 --> 146
-    line [116, 140, 76, 74, 74]
+    x-axis ["2026-12-10", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 66 --> 146
+    line [116, 140, 76, 74, 72]
 ```
 
-2026-12-10 116 → 2026-12-29 74（-42）
+2026-12-10 116 → 2026-12-30 72（-44）
 
 
 ---

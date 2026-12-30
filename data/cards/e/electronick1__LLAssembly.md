@@ -1,6 +1,6 @@
 # electronick1/LLAssembly
 
-⭐ 17 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/electronick1/LLAssembly) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/electronick1/LLAssembly) · 个人维护
 
 **LLM agent 工具编排库：用汇编式计划一次生成执行全流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "electronick1/LLAssembly 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 15 --> 18
+    line [17, 16]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-30 16（-1）
 
 
 ---

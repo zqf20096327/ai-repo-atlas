@@ -1,6 +1,6 @@
 # mediaworkbench/steuermann-ai
 
-⭐ 10 · Python · 推送 2026-10-26 · [GitHub](https://github.com/mediaworkbench/steuermann-ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的多智能体 AI 系统运行时，以 profile 配置适配多领域**
 

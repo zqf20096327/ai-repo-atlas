@@ -1,6 +1,6 @@
 # clearml/clearml-session
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/clearml/clearml-session) · [官网](https://clear.ml) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在远程机器上启动 JupyterLab/VSCode/SSH 开发会话的 CLI**
 
@@ -11,7 +11,7 @@ ClearML 生态的远程交互式开发会话工具：在本地运行 clearml-ses
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

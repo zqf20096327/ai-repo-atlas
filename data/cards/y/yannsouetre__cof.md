@@ -1,6 +1,6 @@
 # yannsouetre/cof
 
-⭐ 11 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/yannsouetre/cof) · [官网](https://yannsouetre.github.io/cof/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 AI 角色的形象、语音、记忆、心理与权利打包为单一 .cof 开放文件格式**
 
@@ -11,7 +11,7 @@ COF 是一个开放文件格式规范及配套工具集：.cof 为 ZIP 容器，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

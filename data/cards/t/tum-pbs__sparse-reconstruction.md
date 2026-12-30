@@ -1,6 +1,6 @@
 # tum-pbs/sparse-reconstruction
 
-⭐ 22 · Jupyter Notebook · 推送 2026-01-20 · [GitHub](https://github.com/tum-pbs/sparse-reconstruction) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用引导扩散模型从稀疏数据重建流场的论文参考实现**
 

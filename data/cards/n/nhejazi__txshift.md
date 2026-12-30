@@ -1,6 +1,6 @@
 # nhejazi/txshift
 
-⭐ 14 · R · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/nhejazi/txshift) · [官网](https://codex.nimahejazi.org/txshift) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 包：估计随机干预下反事实均值的因果效应**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

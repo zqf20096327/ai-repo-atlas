@@ -1,6 +1,6 @@
 # xiaokaige1130-maker/grok-desktop
 
-⭐ 23 · JavaScript · 推送 2026-07-24 · [GitHub](https://github.com/xiaokaige1130-maker/grok-desktop) · [官网](https://github.com/xiaokaige1130-maker/grok-desktop/releases/latest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **官方 Grok CLI 的跨平台桌面工作区客户端**
 

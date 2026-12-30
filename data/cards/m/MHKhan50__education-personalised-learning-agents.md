@@ -1,6 +1,6 @@
 # MHKhan50/education-personalised-learning-agents
 
-⭐ 8 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/education-personalised-learning-agents) · 个人维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/MHKhan50/education-personalised-learning-agents) · 个人维护
 
 **基于学习者答题历史做个性化练习预测的研究代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MHKhan50/education-personalised-learning-agents 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-30"]
     y-axis "stars" 5 --> 9
     line [6, 8, 8]
 ```
 
-2026-12-26 6 → 2026-12-29 8（+2）
+2026-12-26 6 → 2026-12-30 8（+2）
 
 
 ---

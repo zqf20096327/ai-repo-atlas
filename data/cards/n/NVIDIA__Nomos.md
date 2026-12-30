@@ -1,6 +1,6 @@
 # NVIDIA/Nomos
 
-⭐ 40 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/NVIDIA/Nomos) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 AI agent 的操作审批门：按上下文拦截越权动作**
 
@@ -11,7 +11,7 @@ Nomos 位于 agent 与工具执行之间：agent 提出动作时附带身份、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

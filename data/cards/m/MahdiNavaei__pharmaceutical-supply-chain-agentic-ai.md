@@ -1,6 +1,6 @@
 # MahdiNavaei/pharmaceutical-supply-chain-agentic-ai
 
-⭐ 11 · Python · 推送 2026-01-02 · [GitHub](https://github.com/MahdiNavaei/pharmaceutical-supply-chain-agentic-ai) · [官网](https://mahdinavaei.github.io/resume-site/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **制药供应链管理 AI 系统：四智能体做预测/路径/库存/告警**
 

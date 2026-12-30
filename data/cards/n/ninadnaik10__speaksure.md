@@ -1,6 +1,6 @@
 # ninadnaik10/speaksure
 
-⭐ 23 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/ninadnaik10/speaksure) · [官网](https://speaksure.ninadnaik.me) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给招聘者的 AI 行为面试系统：实时分析语音自信度并生成反馈**
 

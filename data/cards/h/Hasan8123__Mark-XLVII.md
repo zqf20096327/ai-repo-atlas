@@ -1,6 +1,6 @@
 # Hasan8123/Mark-XLVII
 
-⭐ 10 · Python · 推送 2026-07-10 · [GitHub](https://github.com/Hasan8123/Mark-XLVII) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **跨平台实时语音 AI 助手：听、看并控制你的电脑**
 

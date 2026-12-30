@@ -1,6 +1,6 @@
 # hentablihamza/practical-cheminformatics-course
 
-⭐ 13 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hentablihamza/practical-cheminformatics-course) · 个人维护
+⭐ 14 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hentablihamza/practical-cheminformatics-course) · 个人维护
 
 **面向计算药物发现初学者的 12 节化学信息学实操教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hentablihamza/practical-cheminformatics-course 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-09", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 2 --> 14
-    line [3, 4, 13, 13]
+    x-axis ["2026-12-06", "2026-12-09", "2026-12-10", "2026-12-30"]
+    y-axis "stars" 2 --> 15
+    line [3, 4, 13, 14]
 ```
 
-2026-12-06 3 → 2026-12-29 13（+10）
+2026-12-06 3 → 2026-12-30 14（+11）
 
 
 ---

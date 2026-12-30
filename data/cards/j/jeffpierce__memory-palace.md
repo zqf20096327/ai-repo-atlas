@@ -1,6 +1,6 @@
 # jeffpierce/memory-palace
 
-⭐ 50 · Python · MIT · 推送 2026-02-15 · [GitHub](https://github.com/jeffpierce/memory-palace) · [官网](https://github.com/sponsors/jeffpierce/) · 个人维护
+⭐ 49 · Python · MIT · 推送 2026-02-15 · [GitHub](https://github.com/jeffpierce/memory-palace) · [官网](https://github.com/sponsors/jeffpierce/) · 个人维护
 
 **给 AI agent 的持久语义记忆层：MCP 记忆存取与知识图谱**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jeffpierce/memory-palace 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 49 --> 51
-    line [50, 50]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 48 --> 51
+    line [50, 49]
 ```
 
-2026-11-30 50 → 2026-12-29 50（+0）
+2026-12-01 50 → 2026-12-30 49（-1）
 
 
 ---

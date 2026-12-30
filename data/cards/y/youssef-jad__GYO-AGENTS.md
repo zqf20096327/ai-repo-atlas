@@ -1,6 +1,6 @@
 # youssef-jad/GYO-AGENTS
 
-⭐ 72 · TypeScript · 推送 2026-11-26 · [GitHub](https://github.com/youssef-jad/GYO-AGENTS) · [官网](https://github.com/youssef-jad/GYO-AGENTS#readme) · 个人维护
+⭐ 71 · TypeScript · 推送 2026-11-26 · [GitHub](https://github.com/youssef-jad/GYO-AGENTS) · [官网](https://github.com/youssef-jad/GYO-AGENTS#readme) · 个人维护
 
 **为 AI 编码 agent 生成 AGENTS.md 并提供共享持久记忆的 MCP server**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "youssef-jad/GYO-AGENTS 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-20", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-20", "2026-12-25", "2026-12-30"]
     y-axis "stars" 57 --> 73
-    line [58, 59, 60, 62, 63, 64, 66, 69, 71, 72, 72]
+    line [58, 59, 60, 62, 63, 64, 66, 69, 71, 72, 71]
 ```
 
-2026-11-30 58 → 2026-12-29 72（+14）
+2026-12-01 58 → 2026-12-30 71（+13）
 
 
 ---

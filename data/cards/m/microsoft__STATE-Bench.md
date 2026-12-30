@@ -1,6 +1,6 @@
 # microsoft/STATE-Bench
 
-⭐ 117 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/STATE-Bench) · [官网](https://microsoft.github.io/STATE-Bench/leaderboard/) · 组织维护
+⭐ 118 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/STATE-Bench) · [官网](https://microsoft.github.io/STATE-Bench/leaderboard/) · 组织维护
 
 **评测 AI agent 在企业多步工作流任务上的基准（450 任务）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/STATE-Bench 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 111 --> 118
-    line [112, 114, 115, 116, 117, 117]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 111 --> 119
+    line [112, 114, 115, 116, 117, 118]
 ```
 
-2026-11-30 112 → 2026-12-29 117（+5）
+2026-12-01 112 → 2026-12-30 118（+6）
 
 
 ---

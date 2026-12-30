@@ -1,6 +1,6 @@
 # luqni/akal-starter
 
-⭐ 13 · C · MIT · 推送 2026-12-27 · [GitHub](https://github.com/luqni/akal-starter) · [官网](https://huggingface.co/akal-lm) · 个人维护
+⭐ 19 · C · MIT · 推送 2026-12-28 · [GitHub](https://github.com/luqni/akal-starter) · [官网](https://huggingface.co/akal-lm) · 个人维护
 
 **离线运行 Akal 印尼语轻量模型生态的入门安装包与指南**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "luqni/akal-starter 星数(近 4 点)"
-    x-axis ["2026-12-25", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 14
-    line [4, 5, 13, 13]
+    x-axis ["2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 20
+    line [4, 5, 13, 19]
 ```
 
-2026-12-25 4 → 2026-12-29 13（+9）
+2026-12-25 4 → 2026-12-30 19（+15）
 
 
 ---

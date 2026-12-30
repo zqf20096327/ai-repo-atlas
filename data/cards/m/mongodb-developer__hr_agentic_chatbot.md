@@ -1,6 +1,6 @@
 # mongodb-developer/hr_agentic_chatbot
 
-⭐ 14 · Python · 推送 2026-05-27 · [GitHub](https://github.com/mongodb-developer/hr_agentic_chatbot) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **HR 智能问答聊天机器人：查人事信息并操作 Google 服务**
 

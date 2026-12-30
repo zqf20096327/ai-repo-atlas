@@ -1,6 +1,6 @@
 # alvinxx1123/sspOffer-interview-assistant
 
-⭐ 105 · Java · MIT · 推送 2026-12-20 · [GitHub](https://github.com/alvinxx1123/sspOffer-interview-assistant) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **互联网面试准备一站式平台：AI 面试模拟与面经整合**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

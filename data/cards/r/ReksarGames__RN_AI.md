@@ -1,6 +1,6 @@
 # ReksarGames/RN_AI
 
-⭐ 51 · Python · 推送 2026-02-24 · [GitHub](https://github.com/ReksarGames/RN_AI) · 组织维护
+⭐ 52 · Python · 推送 2026-02-24 · [GitHub](https://github.com/ReksarGames/RN_AI) · 组织维护
 
 **基于 YOLO 的 FPS/TPS 游戏自瞄助手（Python/GUI）**
 
@@ -46,12 +46,12 @@ Python 实现的 YOLO 目标检测自瞄工具，面向 FPS/TPS 游戏玩家：�
 ```mermaid
 xychart-beta
     title "ReksarGames/RN_AI 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 50 --> 52
-    line [51, 51]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 50 --> 53
+    line [51, 52]
 ```
 
-2026-11-30 51 → 2026-12-29 51（+0）
+2026-12-01 51 → 2026-12-30 52（+1）
 
 
 ---

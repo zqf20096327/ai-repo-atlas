@@ -1,6 +1,6 @@
 # shilp26/hermes-go
 
-⭐ 50 · HTML · MIT · 推送 2026-12-26 · [GitHub](https://github.com/shilp26/hermes-go) · [官网](https://shilp26.github.io/hermes-go/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 Hermes Agent 的原生 Android 移动客户端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

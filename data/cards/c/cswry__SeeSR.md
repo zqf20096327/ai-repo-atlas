@@ -1,6 +1,6 @@
 # cswry/SeeSR
 
-⭐ 659 · Python · Apache-2.0 · 推送 2026-04-09 · [GitHub](https://github.com/cswry/SeeSR) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给研究者/开发者：真实世界图像语义感知超分辨率模型**
 
@@ -11,7 +11,7 @@ CVPR2024 论文 SeeSR 的官方实现：基于 Stable Diffusion 2-base 的真实
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

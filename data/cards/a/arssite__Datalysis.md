@@ -1,6 +1,6 @@
 # arssite/Datalysis
 
-⭐ 10 · Jupyter Notebook · 推送 2026-01-17 · [GitHub](https://github.com/arssite/Datalysis) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **深度学习算法内容与代码合集仓库**
 

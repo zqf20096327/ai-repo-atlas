@@ -1,6 +1,6 @@
 # Skobyn/mousekeeper
 
-⭐ 3 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Skobyn/mousekeeper) · 个人维护
+⭐ 3 · Swift · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Skobyn/mousekeeper) · 个人维护
 
 **给 Mac 用户的菜单栏 AI 代理：看屏幕后用鼠标键盘完成任务**
 
@@ -46,12 +46,12 @@ macOS 菜单栏应用，用户输入文字或语音请求后，由 AI 模型查�
 ```mermaid
 xychart-beta
     title "Skobyn/mousekeeper 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2026-12-29 3（+0）
+2026-12-28 3 → 2026-12-30 3（+0）
 
 
 ---

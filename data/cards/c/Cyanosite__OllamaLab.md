@@ -1,6 +1,6 @@
 # Cyanosite/OllamaLab
 
-⭐ 33 · Swift · 推送 2026-07-18 · [GitHub](https://github.com/Cyanosite/OllamaLab) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 本地 AI 聊天助手，基于 Ollama 运行模型**
 

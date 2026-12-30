@@ -1,6 +1,6 @@
 # jespb/Python-M3GP
 
-⭐ 12 · Python · 推送 2026-06-02 · [GitHub](https://github.com/jespb/Python-M3GP) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **M3GP 遗传规划多分类算法的 scikit-learn 风格 Python 实现**
 

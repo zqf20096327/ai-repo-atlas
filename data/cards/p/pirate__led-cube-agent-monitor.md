@@ -1,6 +1,6 @@
 # pirate/led-cube-agent-monitor
 
-⭐ 22 · Python · 推送 2026-07-15 · [GitHub](https://github.com/pirate/led-cube-agent-monitor) · [官网](https://www.amazon.com/dp/B0CGCH393Z) · 个人维护
+⭐ 23 · Python · 推送 2026-07-15 · [GitHub](https://github.com/pirate/led-cube-agent-monitor) · [官网](https://www.amazon.com/dp/B0CGCH393Z) · 个人维护
 
 **在 5×5×5 WLED LED 立方体上实时显示 Codex/Claude 会话状态的 macOS 守护进程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pirate/led-cube-agent-monitor 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-30 23（+1）
 
 
 ---

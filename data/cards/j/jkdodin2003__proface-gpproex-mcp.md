@@ -1,6 +1,6 @@
 # jkdodin2003/proface-gpproex-mcp
 
-⭐ 15 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jkdodin2003/proface-gpproex-mcp) · 个人维护 · 中文 README
+⭐ 17 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jkdodin2003/proface-gpproex-mcp) · 个人维护 · 中文 README
 
 **让 AI 通过 MCP 无界面读写 GP-Pro EX 触摸屏工程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jkdodin2003/proface-gpproex-mcp 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-27", "2026-12-30"]
+    y-axis "stars" 14 --> 18
+    line [15, 17]
 ```
 
-2026-12-27 15 → 2026-12-29 15（+0）
+2026-12-27 15 → 2026-12-30 17（+2）
 
 
 ---

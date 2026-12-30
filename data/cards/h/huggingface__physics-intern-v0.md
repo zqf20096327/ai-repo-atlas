@@ -1,6 +1,6 @@
 # huggingface/physics-intern-v0
 
-⭐ 50 · Python · 推送 2026-10-14 · [GitHub](https://github.com/huggingface/physics-intern-v0) · [官网](https://huggingface.co/spaces/huggingface/physics-intern) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多智能体框架：自主求解数学与理论物理研究问题**
 

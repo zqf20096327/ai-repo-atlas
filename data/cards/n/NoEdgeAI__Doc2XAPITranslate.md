@@ -1,6 +1,6 @@
 # NoEdgeAI/Doc2XAPITranslate
 
-⭐ 137 · Python · 推送 2026-12-22 · [GitHub](https://github.com/NoEdgeAI/Doc2XAPITranslate) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **将英文 PDF/Markdown 文档翻译为中文 Markdown/Word 的桌面翻译工具**
 

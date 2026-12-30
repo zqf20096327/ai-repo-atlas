@@ -1,6 +1,6 @@
 # LingJingMaster/CS329Z_CN
 
-⭐ 21 · HTML · 推送 2026-12-27 · [GitHub](https://github.com/LingJingMaster/CS329Z_CN) · [官网](https://cs329z.hacktheworld.cn) · 个人维护 · 中文 README
+⭐ 69 · HTML · 推送 2026-12-28 · [GitHub](https://github.com/LingJingMaster/CS329Z_CN) · [官网](https://cs329z.hacktheworld.cn) · 个人维护 · 中文 README
 
 **斯坦福 CS329Z AI Agent 课程的中文学习资料**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LingJingMaster/CS329Z_CN 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 17 --> 73
+    line [21, 69]
 ```
 
-2026-12-28 21 → 2026-12-29 21（+0）
+2026-12-28 21 → 2026-12-30 69（+48）
 
 
 ---

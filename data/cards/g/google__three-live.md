@@ -1,6 +1,6 @@
 # google/three-live
 
-⭐ 658 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/google/three-live) · [官网](https://google.github.io/three-live/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 AI 与移动端提供沙箱化 Three.js 执行与原生编译工具链**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

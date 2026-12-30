@@ -1,6 +1,6 @@
 # walidboulanouar/maestro
 
-⭐ 72 · TypeScript · MIT · 推送 2026-07-04 · [GitHub](https://github.com/walidboulanouar/maestro) · [官网](https://maestro.ayautomate.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **开源 LLM 路由编排层：便宜优先、验证后升级的路由网关**
 
@@ -11,7 +11,7 @@ Maestro 是一个自托管的 LLM 路由/编排服务，自称 Sakana Fugu 的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

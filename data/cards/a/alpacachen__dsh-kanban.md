@@ -1,6 +1,6 @@
 # alpacachen/dsh-kanban
 
-⭐ 27 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/alpacachen/dsh-kanban) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 用户与 AI Agent 共用的看板与工作流插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）的插件，提供两种协作模式：Kanban 模式由
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

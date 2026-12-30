@@ -1,6 +1,6 @@
 # nobodywho-ooo/NobodyWho-Chat
 
-⭐ 12 · TypeScript · EUPL-1.2 · 推送 2026-12-17 · [GitHub](https://github.com/nobodywho-ooo/NobodyWho-Chat) · [官网](https://github.com/nobodywho-ooo/nobodywho) · 组织维护
+⭐ 12 · TypeScript · EUPL-1.2 · 推送 2026-12-29 · [GitHub](https://github.com/nobodywho-ooo/NobodyWho-Chat) · [官网](https://github.com/nobodywho-ooo/nobodywho) · 组织维护
 
 **手机上完全离线运行的本地 LLM 聊天助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nobodywho-ooo/NobodyWho-Chat 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

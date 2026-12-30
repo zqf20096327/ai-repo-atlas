@@ -1,6 +1,6 @@
 # ztxtech/cep_ts
 
-⭐ 13 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/ztxtech/cep_ts) · [官网](https://ztxtech.github.io/cep_ts/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **应对重复概念漂移的在线时间序列预测方法 CEP 官方 PyTorch 实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

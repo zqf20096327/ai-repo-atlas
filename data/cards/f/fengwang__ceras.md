@@ -1,6 +1,6 @@
 # fengwang/ceras
 
-⭐ 128 · C++ · 推送 2026-10-03 · [GitHub](https://github.com/fengwang/ceras) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **C++20 header-only 深度学习引擎：以类 Keras 语法构建训练神经网络**
 

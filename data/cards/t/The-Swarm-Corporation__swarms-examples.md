@@ -45,12 +45,12 @@ The-Swarm-Corporation 维护的 swarms 框架示例仓库：以表格索引形�
 ```mermaid
 xychart-beta
     title "The-Swarm-Corporation/swarms-examples 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-30"]
     y-axis "stars" 83 --> 86
     line [84, 85, 85]
 ```
 
-2026-11-30 84 → 2026-12-29 85（+1）
+2026-12-01 84 → 2026-12-30 85（+1）
 
 
 ---

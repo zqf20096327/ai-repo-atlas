@@ -1,6 +1,6 @@
 # AbyvargheseMandapathel/kochukunj
 
-⭐ 8 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/AbyvargheseMandapathel/kochukunj) · [官网](https://kochukunj.com) · 个人维护
+⭐ 8 · Rust · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/AbyvargheseMandapathel/kochukunj) · [官网](https://kochukunj.com) · 个人维护
 
 **在本地一个窗口集中运行多个 AI 编码代理的桌面客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AbyvargheseMandapathel/kochukunj 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-30"]
     y-axis "stars" 6 --> 9
     line [7, 8, 8]
 ```
 
-2026-12-26 7 → 2026-12-29 8（+1）
+2026-12-26 7 → 2026-12-30 8（+1）
 
 
 ---

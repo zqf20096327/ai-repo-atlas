@@ -1,6 +1,6 @@
 # yonetomo113/musedoctor
 
-⭐ 5 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/yonetomo113/musedoctor) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/yonetomo113/musedoctor) · 个人维护 · 中文 README
 
 **维护文件式 AI agent 记忆库的 Python CLI：预算检查与溢出搬迁**
 
@@ -47,12 +47,12 @@ musedoctor 是一个仅依赖 Python 3 标准库的 CLI 工具，用于检查、
 ```mermaid
 xychart-beta
     title "yonetomo113/musedoctor 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-21", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-21 3 → 2026-12-29 5（+2）
+2026-12-21 3 → 2026-12-30 6（+3）
 
 
 ---

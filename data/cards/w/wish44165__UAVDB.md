@@ -1,6 +1,6 @@
 # wish44165/UAVDB
 
-⭐ 25 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/wish44165/UAVDB) · [官网](https://icpr2026.org/acceptedPapersTrack.html) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **UAV 检测与分割基准数据集（含 PIC 标注生成方法）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

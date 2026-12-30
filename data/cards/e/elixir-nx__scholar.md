@@ -1,6 +1,6 @@
 # elixir-nx/scholar
 
-⭐ 502 · Elixir · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/elixir-nx/scholar) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 Elixir 开发者的传统机器学习算法库**
 
@@ -11,7 +11,7 @@ Scholar 是构建在 Nx 之上的 Elixir 传统机器学习库，实现分类、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

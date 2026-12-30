@@ -1,6 +1,6 @@
 # rbarriaultjr/flock-detection
 
-⭐ 10 · C++ · 推送 2026-10-12 · [GitHub](https://github.com/rbarriaultjr/flock-detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 ESP32-S3 上检测周边监控设备的固件，GPS 记录供隐私审计**
 

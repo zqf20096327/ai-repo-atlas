@@ -1,6 +1,6 @@
 # ag2ai/Agents_Failure_Attribution
 
-⭐ 397 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/ag2ai/Agents_Failure_Attribution) · [官网](https://ag2ai.github.io/Agents_Failure_Attribution/) · 组织维护 · 中文 README
+⭐ 399 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/ag2ai/Agents_Failure_Attribution) · [官网](https://ag2ai.github.io/Agents_Failure_Attribution/) · 组织维护 · 中文 README
 
 **多智能体系统失败归因的评测基准（ICML 2025）**
 
@@ -46,12 +46,12 @@ ICML 2025 Spotlight 论文《Which Agent Causes Task Failures and When?》的实
 ```mermaid
 xychart-beta
     title "ag2ai/Agents_Failure_Attribution 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-30"]
     y-axis "stars" 395 --> 400
-    line [396, 397, 398, 399, 397, 397]
+    line [396, 397, 398, 399, 397, 399]
 ```
 
-2026-11-30 396 → 2026-12-29 397（+1）
+2026-12-01 396 → 2026-12-30 399（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # PratikWani8/MarineGuard
 
-⭐ 17 · JavaScript · 推送 2026-11-09 · [GitHub](https://github.com/PratikWani8/MarineGuard) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向海洋勘测清理团队的声呐图像水下垃圾与异常检测平台**
 

@@ -1,6 +1,6 @@
 # vicentereig/whatsapp-cli
 
-⭐ 215 · Go · 推送 2026-12-23 · [GitHub](https://github.com/vicentereig/whatsapp-cli) · [官网](https://oss.vicente.services/whatsapp-cli/) · 个人维护
+⭐ 215 · Go · 推送 2026-12-29 · [GitHub](https://github.com/vicentereig/whatsapp-cli) · [官网](https://oss.vicente.services/whatsapp-cli/) · 个人维护
 
 **把 WhatsApp 消息收发接入 codex/claude 等 AI 编码工具的 CLI**
 
@@ -45,12 +45,12 @@ Go 编写的独立命令行工具，基于 WhatsApp Web 多设备协议接入 Wh
 ```mermaid
 xychart-beta
     title "vicentereig/whatsapp-cli 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-30"]
     y-axis "stars" 210 --> 216
     line [211, 212, 214, 213, 214, 215, 215]
 ```
 
-2026-11-30 211 → 2026-12-29 215（+4）
+2026-12-01 211 → 2026-12-30 215（+4）
 
 
 ---

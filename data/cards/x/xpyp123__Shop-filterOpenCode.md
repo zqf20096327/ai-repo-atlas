@@ -1,6 +1,6 @@
 # xpyp123/Shop-filterOpenCode
 
-⭐ 15 · C++ · 推送 2026-05-01 · [GitHub](https://github.com/xpyp123/Shop-filterOpenCode) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Qt6/C++17 电商商品多平台聚合与加权排序选品桌面应用**
 

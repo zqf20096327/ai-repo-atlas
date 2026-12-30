@@ -1,6 +1,6 @@
 # rishabhmisra/News-Headlines-Dataset-For-Sarcasm-Detection
 
-⭐ 96 · 推送 2026-12-27 · [GitHub](https://github.com/rishabhmisra/News-Headlines-Dataset-For-Sarcasm-Detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向讽刺检测任务的三万条新闻标题标注数据集**
 

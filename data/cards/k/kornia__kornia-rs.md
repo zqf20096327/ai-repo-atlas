@@ -1,6 +1,6 @@
 # kornia/kornia-rs
 
-⭐ 785 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/kornia/kornia-rs) · [官网](https://docs.rs/kornia) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 Rust/Python 开发者的低层 Rust 计算机视觉与图像 I/O 库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

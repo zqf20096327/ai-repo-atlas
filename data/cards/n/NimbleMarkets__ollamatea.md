@@ -1,6 +1,6 @@
 # NimbleMarkets/ollamatea
 
-⭐ 24 · Go · MIT · 推送 2026-04-20 · [GitHub](https://github.com/NimbleMarkets/ollamatea) · [官网](https://github.com/NimbleMarkets/ollamatea) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Go/BubbleTea 终端 UI 组件库：在 TUI 中接入 Ollama LLM 服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

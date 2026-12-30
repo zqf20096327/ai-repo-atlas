@@ -1,6 +1,6 @@
 # bgdnvk/clanker
 
-⭐ 381 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/bgdnvk/clanker) · [官网](https://clankercloud.ai/) · 个人维护
+⭐ 382 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/bgdnvk/clanker) · [官网](https://clankercloud.ai/) · 个人维护
 
 **面向云环境的 CLI 基础设施巡检/管理 agent 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bgdnvk/clanker 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 379 --> 382
-    line [380, 381, 381]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 379 --> 383
+    line [380, 381, 382]
 ```
 
-2026-11-30 380 → 2026-12-29 381（+1）
+2026-12-01 380 → 2026-12-30 382（+2）
 
 
 ---

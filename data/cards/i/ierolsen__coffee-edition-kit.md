@@ -1,6 +1,6 @@
 # ierolsen/coffee-edition-kit
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/ierolsen/coffee-edition-kit) · [官网](https://erolsen.dev/writing/coffee-edition) · 个人维护
 
 **每晚由 Claude 从你的笔记写报纸并由树莓派 Pico 自动打印**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ierolsen/coffee-edition-kit 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 5, 7, 7]
+    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-08", "2026-12-30"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 5, 7, 10]
 ```
 
-2026-10-29 3 → 2026-12-01 7（+4）
+2026-10-29 3 → 2026-12-30 10（+7）
 
 
 ---

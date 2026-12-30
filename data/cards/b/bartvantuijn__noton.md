@@ -1,6 +1,6 @@
 # bartvantuijn/noton
 
-⭐ 206 · PHP · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/bartvantuijn/noton) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管文档平台，集成 Ollama/OpenClaw 提供私有 AI 功能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

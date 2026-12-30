@@ -1,6 +1,6 @@
 # marcin-titkin/lutcore
 
-⭐ 14 · C++ · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/marcin-titkin/lutcore) · [官网](https://lutcore.titkin.com) · 个人维护
+⭐ 20 · C++ · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/marcin-titkin/lutcore) · [官网](https://lutcore.titkin.com) · 个人维护
 
 **在低功耗 CPU 上运行 20B–30B 三值 MoE 模型的 C++ 推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "marcin-titkin/lutcore 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 7 --> 15
-    line [8, 12, 14, 14]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 7 --> 21
+    line [8, 12, 14, 20]
 ```
 
-2026-12-26 8 → 2026-12-29 14（+6）
+2026-12-26 8 → 2026-12-30 20（+12）
 
 
 ---

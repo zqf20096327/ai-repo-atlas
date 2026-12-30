@@ -1,6 +1,6 @@
 # MarineBioAcousticsRC/Triton
 
-⭐ 64 · MATLAB · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/MarineBioAcousticsRC/Triton) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **海洋声学长期时间序列评估软件包（Matlab/独立版）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

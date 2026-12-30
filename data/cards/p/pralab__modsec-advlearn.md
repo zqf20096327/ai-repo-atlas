@@ -1,6 +1,6 @@
 # pralab/modsec-advlearn
 
-⭐ 12 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/pralab/modsec-advlearn) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **论文配套实验代码：用鲁棒 ML 对抗 SQL 注入攻击 WAF 场景**
 
@@ -11,7 +11,7 @@ IEEE TIFS 论文 ModSec-AdvLearn 的实验复现代码：围绕 ModSecurity v3.0
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

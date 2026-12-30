@@ -1,6 +1,6 @@
 # hueyexe/opencode-auto-permissions
 
-⭐ 53 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/hueyexe/opencode-auto-permissions) · 个人维护
+⭐ 54 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/hueyexe/opencode-auto-permissions) · 个人维护
 
 **OpenCode 插件：模型自动审查 agent 权限请求**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hueyexe/opencode-auto-permissions 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-29"]
-    y-axis "stars" 46 --> 54
-    line [47, 48, 49, 50, 52, 53, 53]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-30"]
+    y-axis "stars" 46 --> 55
+    line [47, 48, 49, 50, 52, 53, 54]
 ```
 
-2026-11-30 47 → 2026-12-29 53（+6）
+2026-12-01 47 → 2026-12-30 54（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # feyninc/chonkiejs
 
-⭐ 369 · TypeScript · MIT · 推送 2026-10-03 · [GitHub](https://github.com/feyninc/chonkiejs) · [官网](https://chonkie.ai) · 组织维护
+⭐ 370 · TypeScript · MIT · 推送 2026-10-03 · [GitHub](https://github.com/feyninc/chonkiejs) · [官网](https://chonkie.ai) · 组织维护
 
 **TypeScript 文本分块库：为 RAG 应用提供轻量分块能力**
 
@@ -46,12 +46,12 @@ Python 库 chonkie 的 TypeScript 移植（非 binding），面向开发 TypeScr
 ```mermaid
 xychart-beta
     title "feyninc/chonkiejs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 368 --> 370
-    line [369, 369]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 368 --> 371
+    line [369, 370]
 ```
 
-2026-11-30 369 → 2026-12-29 369（+0）
+2026-12-01 369 → 2026-12-30 370（+1）
 
 
 ---

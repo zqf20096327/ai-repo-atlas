@@ -1,6 +1,6 @@
 # monolexai/ox-runtime
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/monolexai/ox-runtime) · [官网](https://docs.monolex.ai/guides/ox-machines) · 组织维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/monolexai/ox-runtime) · [官网](https://docs.monolex.ai/guides/ox-machines) · 组织维护
 
 **跨机器运行 AI agent 并持久保存对话的 Rust 引擎服务**
 
@@ -46,12 +46,12 @@ ox-runtime 是 OX 的持久化 Rust 服务：在一台计算机上维持多个�
 ```mermaid
 xychart-beta
     title "monolexai/ox-runtime 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-26 3 → 2026-12-29 3（+0）
+2026-12-26 3 → 2026-12-30 3（+0）
 
 
 ---

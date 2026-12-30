@@ -1,6 +1,6 @@
 # sengseng123/aix-drama-factory
 
-⭐ 14 · Python · AGPL-3.0 · 推送 2026-09-15 · [GitHub](https://github.com/sengseng123/aix-drama-factory) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地 AI 短剧生产 Web 工作台，串联剧本到成片全流程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

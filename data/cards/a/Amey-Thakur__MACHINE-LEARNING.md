@@ -1,6 +1,6 @@
 # Amey-Thakur/MACHINE-LEARNING
 
-⭐ 16 · Rich Text Format · CC-BY-4.0 · 推送 2026-09-05 · [GitHub](https://github.com/Amey-Thakur/MACHINE-LEARNING) · [官网](https://github.com/Amey-Thakur/COMPUTER-ENGINEERING) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **孟买大学机器学习课程的学习资料归档库**
 
@@ -11,7 +11,7 @@ Amey Thakur 维护的 University of Mumbai 计算机工程第六学期机器学�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

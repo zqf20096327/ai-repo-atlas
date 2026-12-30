@@ -1,6 +1,6 @@
 # rtrelease/Jetson-Symbolics-Neuromorphics
 
-⭐ 16 · 推送 2026-12-26 · [GitHub](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics) · 个人维护
+⭐ 16 · 推送 2026-12-28 · [GitHub](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics) · 个人维护
 
 **Jetson 边缘实验室的符号 AI 与神经形态建模实验笔记合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rtrelease/Jetson-Symbolics-Neuromorphics 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 16（+0）
 
 
 ---

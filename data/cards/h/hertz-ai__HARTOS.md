@@ -1,6 +1,6 @@
 # hertz-ai/HARTOS
 
-⭐ 53 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/hertz-ai/HARTOS) · [官网](https://docs.hevolve.ai/) · 组织维护
+⭐ 53 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/hertz-ai/HARTOS) · [官网](https://docs.hevolve.ai/) · 组织维护
 
 **面向开发者与终端用户的本地优先 AI 原生运行时/OS**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hertz-ai/HARTOS 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
     y-axis "stars" 51 --> 54
     line [52, 53, 53]
 ```
 
-2026-11-30 52 → 2026-12-29 53（+1）
+2026-12-01 52 → 2026-12-30 53（+1）
 
 
 ---

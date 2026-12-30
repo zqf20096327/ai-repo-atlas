@@ -1,6 +1,6 @@
 # xN1ckuz/Crosswalks-Detection-using-YOLO
 
-⭐ 46 · Jupyter Notebook · GPL-3.0 · 推送 2026-02-08 · [GitHub](https://github.com/xN1ckuz/Crosswalks-Detection-using-YOLO) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **YOLO 人行横道检测项目（巴西利卡塔大学课程）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

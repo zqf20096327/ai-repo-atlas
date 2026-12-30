@@ -1,6 +1,6 @@
 # Arvin385/plasma-dynamic-island
 
-⭐ 13 · QML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Arvin385/plasma-dynamic-island) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **KDE Plasma 6 面板的灵动岛式状态组件，可显示本地 LLM 等活动**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

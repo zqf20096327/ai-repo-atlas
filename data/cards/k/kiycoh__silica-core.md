@@ -1,6 +1,6 @@
 # kiycoh/silica-core
 
-⭐ 72 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/kiycoh/silica-core) · [官网](silica-agent.dev) · 个人维护
+⭐ 73 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/kiycoh/silica-core) · [官网](silica-agent.dev) · 个人维护
 
 **为编码 agent 提供本地检索的 MCP 工具集，无模型参与**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kiycoh/silica-core 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 69 --> 73
-    line [70, 71, 72, 72]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 69 --> 74
+    line [70, 71, 72, 73]
 ```
 
-2026-11-30 70 → 2026-12-29 72（+2）
+2026-12-01 70 → 2026-12-30 73（+3）
 
 
 ---

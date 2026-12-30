@@ -1,6 +1,6 @@
 # peonist-ai/halogen-server
 
-⭐ 180 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/peonist-ai/halogen-server) · [官网](https://huggingface.co/peonist-ai/halogen-qwen3.8-27b) · 组织维护
+⭐ 181 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/peonist-ai/halogen-server) · [官网](https://huggingface.co/peonist-ai/halogen-qwen3.8-27b) · 组织维护
 
 **在 AMD Strix Halo GPU 上本地服务 Qwen3.8-27B 的推理服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "peonist-ai/halogen-server 星数(近 12 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-23", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 168 --> 181
-    line [169, 170, 171, 172, 173, 175, 176, 177, 178, 179, 180, 180]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-23", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 168 --> 182
+    line [169, 170, 171, 172, 173, 175, 176, 177, 178, 179, 180, 181]
 ```
 
-2026-11-30 169 → 2026-12-29 180（+11）
+2026-12-01 169 → 2026-12-30 181（+12）
 
 
 ---

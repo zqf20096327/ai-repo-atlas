@@ -1,6 +1,6 @@
 # Md-Emon-Hasan/FraudChurn-Nexus
 
-⭐ 11 · Jupyter Notebook · 推送 2026-08-05 · [GitHub](https://github.com/Md-Emon-Hasan/FraudChurn-Nexus) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为电商与电信风控团队提供统一 API 的欺诈与流失预测平台**
 

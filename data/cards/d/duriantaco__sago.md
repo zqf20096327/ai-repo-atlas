@@ -1,6 +1,6 @@
 # duriantaco/sago
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/duriantaco/sago) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/duriantaco/sago) · 个人维护
 
 **给 AI 编码代理做项目规划与进度管控的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "duriantaco/sago 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-30 15（+1）
 
 
 ---

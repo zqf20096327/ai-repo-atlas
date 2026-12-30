@@ -1,6 +1,6 @@
 # 10xshivam/Cenra
 
-⭐ 37 · TypeScript · MIT · 推送 2026-04-22 · [GitHub](https://github.com/10xshivam/Cenra) · [官网](https://cenra.10xshivam.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 SaaS 的可嵌入 AI 客服代理，训练于自有文档**
 
@@ -11,7 +11,7 @@ Cenra 是面向现代 SaaS 公司的 AI 支持代理：通过 Firecrawl 与 Jina
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

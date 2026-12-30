@@ -1,6 +1,6 @@
 # carlosmachel/examen
 
-⭐ 18 · C# · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/carlosmachel/examen) · [官网](https://carlosmachel.github.io/examen/) · 个人维护
+⭐ 22 · C# · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/carlosmachel/examen) · [官网](https://carlosmachel.github.io/examen/) · 个人维护
 
 **.NET 编写的 AI 编码 Agent 确定性执行框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "carlosmachel/examen 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-19", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 15 --> 20
-    line [16, 18, 19, 18, 18]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-19", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 15 --> 23
+    line [16, 18, 19, 18, 22]
 ```
 
-2026-12-16 16 → 2026-12-29 18（+2）
+2026-12-16 16 → 2026-12-30 22（+6）
 
 
 ---

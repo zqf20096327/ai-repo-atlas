@@ -1,6 +1,6 @@
 # noyce6983981-max/ocr-vlm-local-retrieval
 
-⭐ 41 · Python · MIT · 推送 2026-08-13 · [GitHub](https://github.com/noyce6983981-max/ocr-vlm-local-retrieval) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地多模态个人资料库检索原型：OCR+视觉语言向量检索图片与文档**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # mvanhorn/clawdbot-skill-manus
 
-⭐ 27 · Shell · 推送 2026-03-16 · [GitHub](https://github.com/mvanhorn/clawdbot-skill-manus) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **OpenClaw 技能：将复杂任务委托给 Manus AI 自主代理**
 

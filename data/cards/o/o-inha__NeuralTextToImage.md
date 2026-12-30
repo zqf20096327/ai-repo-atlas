@@ -1,6 +1,6 @@
 # o-inha/NeuralTextToImage
 
-⭐ 17 · Jupyter Notebook · 推送 2026-09-25 · [GitHub](https://github.com/o-inha/NeuralTextToImage) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多种文生图模型的 Colab notebook 合集，提示词驱动图像生成**
 

@@ -1,6 +1,6 @@
 # tommy0103/obelisk
 
-⭐ 1,048 · JavaScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/tommy0103/obelisk) · [官网](https://obelisk.antinomie.org) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 coding agent 提供可查询历史会话的本地上下文引擎**
 
@@ -11,7 +11,7 @@ Obelisk 将本地多种 coding agent（Claude Code、Codex、Devin 等 16 个来
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

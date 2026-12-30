@@ -1,6 +1,6 @@
 # SugarMGP/MumuBot
 
-⭐ 29 · Go · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/SugarMGP/MumuBot) · 组织维护 · 中文 README
+⭐ 30 · Go · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/SugarMGP/MumuBot) · 组织维护 · 中文 README
 
 **跑在 QQ 群里的数字生命聊天机器人，带记忆与情绪**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SugarMGP/MumuBot 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-16", "2026-12-30"]
     y-axis "stars" 28 --> 31
-    line [29, 30, 29, 29]
+    line [29, 30, 29, 30]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-30 30（+1）
 
 
 ---

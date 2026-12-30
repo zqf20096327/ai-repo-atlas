@@ -1,6 +1,6 @@
 # kevinmm44z/esp32-s3-offline-llm-spanish
 
-⭐ 5 · C++ · 推送 2026-12-24 · [GitHub](https://github.com/kevinmm44z/esp32-s3-offline-llm-spanish) · 个人维护
+⭐ 6 · C++ · 推送 2026-12-24 · [GitHub](https://github.com/kevinmm44z/esp32-s3-offline-llm-spanish) · 个人维护
 
 **在 ESP32-S3 上 100% 离线运行西班牙语微型 LLM**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kevinmm44z/esp32-s3-offline-llm-spanish 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-26 3 → 2026-12-29 5（+2）
+2026-12-26 3 → 2026-12-30 6（+3）
 
 
 ---

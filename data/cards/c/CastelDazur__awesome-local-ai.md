@@ -1,6 +1,6 @@
 # CastelDazur/awesome-local-ai
 
-⭐ 28 · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/CastelDazur/awesome-local-ai) · 个人维护
+⭐ 29 · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/CastelDazur/awesome-local-ai) · 个人维护
 
 **本地运行 AI 的工具与资源策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CastelDazur/awesome-local-ai 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-07", "2026-12-18", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-07", "2026-12-18", "2026-12-24", "2026-12-30"]
     y-axis "stars" 26 --> 30
-    line [27, 28, 29, 27, 28, 28]
+    line [27, 28, 29, 27, 28, 29]
 ```
 
-2026-11-30 27 → 2026-12-29 28（+1）
+2026-12-01 27 → 2026-12-30 29（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # woz-u/DS-Student-Resources
 
-⭐ 81 · Jupyter Notebook · 推送 2026-03-12 · [GitHub](https://github.com/woz-u/DS-Student-Resources) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **数据科学教学配套的 Jupyter 笔记本与数据集集合**
 

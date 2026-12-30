@@ -1,6 +1,6 @@
 # victoralcazardev/rx7900xtx-local-llm
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/victoralcazardev/rx7900xtx-local-llm) · [官网](https://victoralcazar.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **RX 7900 XTX 单卡跑 360K 上下文本地 LLM 的配置与启动器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

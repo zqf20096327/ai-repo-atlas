@@ -1,6 +1,6 @@
 # jia1217/vigenflow
 
-⭐ 40 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/jia1217/vigenflow) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 AMD Ryzen AI NPU 上本地运行图像/视频扩散模型**
 
@@ -11,7 +11,7 @@ VigenFlow 是一个本地推理程序：在 AMD Ryzen AI 300 系列的 XDNA 2 NP
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

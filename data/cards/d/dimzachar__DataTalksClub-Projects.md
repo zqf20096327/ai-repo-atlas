@@ -1,6 +1,6 @@
 # dimzachar/DataTalksClub-Projects
 
-⭐ 27 · Python · MIT · 推送 2026-05-05 · [GitHub](https://github.com/dimzachar/DataTalksClub-Projects) · [官网](https://datatalksclub-projects.streamlit.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **抓取并分析 DataTalksClub 课程项目提交的 Streamlit 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

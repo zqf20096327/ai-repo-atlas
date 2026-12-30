@@ -1,6 +1,6 @@
 # Govcraft/emergent
 
-⭐ 27 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Govcraft/emergent) · [官网](https://www.rodriguez.today/articles/how-do-you-know-your-ai-agent-did-the-right-thing) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 AI agent 提供事件驱动编排与 Cedar 策略权限控制的 Rust 引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # huggingface/cookbook
 
-⭐ 2,800 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/cookbook) · [官网](https://huggingface.co/learn/cookbook) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **社区共建的开源 AI 实践教程集合（Jupyter notebook 配方）**
 
@@ -11,7 +11,7 @@ Hugging Face 组织维护的社区驱动开源 AI 食谱仓库：以 Jupyter not
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

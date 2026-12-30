@@ -1,6 +1,6 @@
 # robot-agent-exploration/skills-lib
 
-⭐ 27 · Python · 推送 2026-10-19 · [GitHub](https://github.com/robot-agent-exploration/skills-lib) · [官网](https://robot-agent-exploration.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **机器人 agent 在真机上习得的任务技能库，按机器人本体分库**
 

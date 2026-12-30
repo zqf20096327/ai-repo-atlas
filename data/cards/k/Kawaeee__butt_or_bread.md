@@ -1,6 +1,6 @@
 # Kawaeee/butt_or_bread
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-06-11 · [GitHub](https://github.com/Kawaeee/butt_or_bread) · [官网](https://bob-or-bread.streamlit.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **柯基屁股 vs 面包辨别的图像分类项目（PyTorch+Streamlit）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

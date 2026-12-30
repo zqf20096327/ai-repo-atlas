@@ -1,6 +1,6 @@
 # Unstructured-IO/unstructured-ingest
 
-⭐ 113 · HTML · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Unstructured-IO/unstructured-ingest) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **文档摄取工具：将多种来源数据转入 Unstructured 处理管线**
 
@@ -11,7 +11,7 @@ Unstructured-IO 维护的摄取（ingest）工具，用于从各类数据源读�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

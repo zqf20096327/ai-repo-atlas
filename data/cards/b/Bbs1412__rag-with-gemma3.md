@@ -1,6 +1,6 @@
 # Bbs1412/rag-with-gemma3
 
-⭐ 13 · Python · GPL-3.0 · 推送 2026-05-22 · [GitHub](https://github.com/Bbs1412/rag-with-gemma3) · [官网](https://huggingface.co/spaces/bhushan-songire/rag-with-gemma3) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Gemma 3 + Ollama 本地推理的模块化 RAG 文档问答系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

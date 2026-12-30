@@ -1,6 +1,6 @@
 # mobcat40/ComfyUI-PromptChain
 
-⭐ 38 · Python · AGPL-3.0 · 推送 2026-06-30 · [GitHub](https://github.com/mobcat40/ComfyUI-PromptChain) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 可视化提示词工程与图像迭代节点套件**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点包，把提示词框变为结构化工作流：节点内
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

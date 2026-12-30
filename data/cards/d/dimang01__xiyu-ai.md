@@ -1,6 +1,6 @@
 # dimang01/xiyu-ai
 
-⭐ 45 · JavaScript · MIT · 推送 2026-06-14 · [GitHub](https://github.com/dimang01/xiyu-ai) · [官网](https://xiyuai.cc) · 个人维护 · 中文 README
+⭐ 44 · JavaScript · MIT · 推送 2026-06-14 · [GitHub](https://github.com/dimang01/xiyu-ai) · [官网](https://xiyuai.cc) · 个人维护 · 中文 README
 
 **自托管的 AI 女友陪伴框架：微信聊天、记忆与主动消息**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dimang01/xiyu-ai 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-18", "2026-12-30"]
     y-axis "stars" 42 --> 46
-    line [43, 44, 45, 45]
+    line [43, 44, 45, 44]
 ```
 
-2026-11-30 43 → 2026-12-29 45（+2）
+2026-12-01 43 → 2026-12-30 44（+1）
 
 
 ---

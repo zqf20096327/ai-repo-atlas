@@ -1,6 +1,6 @@
 # AryamanSi17/synthetic-consumer-research
 
-⭐ 18 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/AryamanSi17/synthetic-consumer-research) · [官网](https://synthetic.aryaman.club) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AryamanSi17/synthetic-consumer-research) · [官网](https://synthetic.aryaman.club) · 个人维护
 
 **让 Agent 用 LLM 人设模拟消费者问卷并给出 SSR 购买意愿评分**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AryamanSi17/synthetic-consumer-research 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
     y-axis "stars" 6 --> 19
     line [7, 8, 12, 14, 15, 16, 17, 18, 17, 18, 18]
 ```
 
-2026-11-30 7 → 2026-12-29 18（+11）
+2026-12-01 7 → 2026-12-30 18（+11）
 
 
 ---

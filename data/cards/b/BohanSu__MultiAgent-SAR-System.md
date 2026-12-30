@@ -1,6 +1,6 @@
 # BohanSu/MultiAgent-SAR-System
 
-⭐ 10 · Python · 推送 2026-01-02 · [GitHub](https://github.com/BohanSu/MultiAgent-SAR-System) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向科研的无人机集群协作搜救多智能体仿真平台**
 

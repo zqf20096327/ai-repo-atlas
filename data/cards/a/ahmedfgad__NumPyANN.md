@@ -1,6 +1,6 @@
 # ahmedfgad/NumPyANN
 
-⭐ 106 · Python · 推送 2026-10-17 · [GitHub](https://github.com/ahmedfgad/NumPyANN) · [官网](https://pygad.readthedocs.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 NumPy 从零实现神经网络的 Python 库（PyGAD 的 pygad.nn 模块源码）**
 

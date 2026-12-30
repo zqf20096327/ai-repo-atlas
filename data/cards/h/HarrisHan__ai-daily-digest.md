@@ -1,6 +1,6 @@
 # HarrisHan/ai-daily-digest
 
-⭐ 13 · JavaScript · 推送 2026-02-25 · [GitHub](https://github.com/HarrisHan/ai-daily-digest) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **OpenClaw 技能：抓取 92 个博客 RSS 生成 AI 每日摘要**
 

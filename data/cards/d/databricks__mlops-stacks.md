@@ -1,6 +1,6 @@
 # databricks/mlops-stacks
 
-⭐ 729 · Go Template · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/databricks/mlops-stacks) · [官网](https://docs.databricks.com/en/dev-tools/bundles/mlops-stacks.html) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Databricks 上的 MLOps 项目模板栈：快速生成带 CI/CD 的 ML 工程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ModuRL/ModuRL
 
-⭐ 34 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ModuRL/ModuRL) · [官网](https://modurl.dev) · 个人维护
+⭐ 34 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ModuRL/ModuRL) · [官网](https://modurl.dev) · 个人维护
 
 **Rust 深度强化学习框架：训练算法与环境集成库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ModuRL/ModuRL 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-30 34（+0）
 
 
 ---

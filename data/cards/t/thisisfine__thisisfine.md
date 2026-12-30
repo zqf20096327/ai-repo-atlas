@@ -1,6 +1,6 @@
 # thisisfine/thisisfine
 
-⭐ 22 · JavaScript · 推送 2026-12-22 · [GitHub](https://github.com/thisisfine/thisisfine) · [官网](https://thisisfine.us) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **仅含两行占位文字的仓库，无可验证功能**
 

@@ -1,6 +1,6 @@
 # ProjectDMX/BigRabbit
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ProjectDMX/BigRabbit) · [官网](https://projectdmx.github.io/) · 组织维护
+⭐ 40 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ProjectDMX/BigRabbit) · [官网](https://projectdmx.github.io/) · 组织维护
 
 **单消费级 GPU 上并行运行多个 AI Agent 的白盒推理引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ProjectDMX/BigRabbit 星数(近 6 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 19 --> 39
-    line [20, 32, 33, 35, 38, 38]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 18 --> 42
+    line [20, 32, 33, 35, 38, 40]
 ```
 
-2026-12-21 20 → 2026-12-29 38（+18）
+2026-12-21 20 → 2026-12-30 40（+20）
 
 
 ---

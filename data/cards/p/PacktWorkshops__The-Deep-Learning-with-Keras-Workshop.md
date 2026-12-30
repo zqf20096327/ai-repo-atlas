@@ -1,6 +1,6 @@
 # PacktWorkshops/The-Deep-Learning-with-Keras-Workshop
 
-⭐ 51 · Jupyter Notebook · MIT · 推送 2026-03-02 · [GitHub](https://github.com/PacktWorkshops/The-Deep-Learning-with-Keras-Workshop) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Keras 深度学习课程的配套实践代码仓库**
 
@@ -11,7 +11,7 @@ Packt 出版的《The Deep Learning with Keras Workshop》一书配套仓库，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

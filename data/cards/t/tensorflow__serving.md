@@ -1,6 +1,6 @@
 # tensorflow/serving
 
-⭐ 6,369 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/tensorflow/serving) · [官网](https://www.tensorflow.org/serving) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向生产环境的机器学习模型推理服务系统**
 
@@ -11,7 +11,7 @@ TensorFlow 官方维护的模型 serving 系统：在模型训练完成后接管
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # olonok69/LLM_Notebooks
 
-⭐ 139 · Jupyter Notebook · 推送 2026-10-18 · [GitHub](https://github.com/olonok69/LLM_Notebooks) · [官网](https://www.youtube.com/channel/UCqAi1lTsd2wj7p05-Oos4ug) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **生成式 AI/LLM/MLOps 教学 notebook 集合，配套 YouTube 频道视频**
 

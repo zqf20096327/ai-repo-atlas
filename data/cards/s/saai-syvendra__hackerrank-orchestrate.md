@@ -1,6 +1,6 @@
 # saai-syvendra/hackerrank-orchestrate
 
-⭐ 17 · Python · 推送 2026-05-25 · [GitHub](https://github.com/saai-syvendra/hackerrank-orchestrate) · [官网](https://saai.syvendra.com/myspace/hackerrank-orchestrate) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **HackerRank Orchestrate 冠军客服工单分诊 agent：检索作答或转人工**
 

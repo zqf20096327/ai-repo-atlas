@@ -1,6 +1,6 @@
 # regaan/ollama-security-research
 
-⭐ 11 · Python · 推送 2026-06-27 · [GitHub](https://github.com/regaan/ollama-security-research) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Ollama 漏洞安全研究与 PoC 复现材料集**
 

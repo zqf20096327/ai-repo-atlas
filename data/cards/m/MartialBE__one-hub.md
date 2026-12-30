@@ -1,6 +1,6 @@
 # MartialBE/one-hub
 
-⭐ 2,895 · Go · Apache-2.0 · 推送 2026-02-19 · [GitHub](https://github.com/MartialBE/one-hub) · [官网](https://one-hub.xiao5.info/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **OpenAI 接口管理与分发系统：多供应商聚合、计费统计**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

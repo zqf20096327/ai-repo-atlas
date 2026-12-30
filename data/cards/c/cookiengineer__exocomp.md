@@ -1,6 +1,6 @@
 # cookiengineer/exocomp
 
-⭐ 29 · Go · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/cookiengineer/exocomp) · [官网](https://cookie.engineer/projects/agentic-research/exocomp.html) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管多 Agent 沙箱环境，用于 Go 开发与授权渗透测试**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

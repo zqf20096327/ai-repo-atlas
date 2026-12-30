@@ -1,6 +1,6 @@
 # Manohar20006/siphon.cpp
 
-⭐ 11 · C++ · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Manohar20006/siphon.cpp) · [官网](https://manohar20006.github.io/siphon.cpp/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 6 GB 显存笔记本上本地运行 Qwen3.6 35B MoE 的推理引擎**
 
@@ -11,7 +11,7 @@ llama.cpp 的 CUDA 定制分支，目标是让 MoE 大模型在低显存硬件�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

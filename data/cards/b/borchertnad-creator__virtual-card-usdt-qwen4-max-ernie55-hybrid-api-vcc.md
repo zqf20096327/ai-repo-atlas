@@ -1,6 +1,6 @@
 # borchertnad-creator/virtual-card-usdt-qwen4-max-ernie55-hybrid-api-vcc
 
-⭐ 104 · 推送 2026-11-16 · [GitHub](https://github.com/borchertnad-creator/virtual-card-usdt-qwen4-max-ernie55-hybrid-api-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 105 · 推送 2026-11-16 · [GitHub](https://github.com/borchertnad-creator/virtual-card-usdt-qwen4-max-ernie55-hybrid-api-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向出海 AI 开发者的虚拟卡（VCC）支付服务推广文**
 
@@ -45,12 +45,12 @@ README 以混合路由网关（国产开源模型为主力、ChatGPT/Claude 兜�
 ```mermaid
 xychart-beta
     title "borchertnad-creator/virtual-card-usdt-qwen4-max-ernie55-hybrid-api-vcc 星数(近 13 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-30"]
     y-axis "stars" 103 --> 124
-    line [106, 108, 111, 112, 118, 123, 121, 119, 117, 116, 105, 104, 104]
+    line [106, 108, 111, 112, 118, 123, 121, 119, 117, 116, 105, 104, 105]
 ```
 
-2026-11-30 106 → 2026-12-29 104（-2）
+2026-12-01 106 → 2026-12-30 105（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # sethyuan/orca-imboss
 
-⭐ 27 · TypeScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/sethyuan/orca-imboss) · [官网](https://orca-studio.com/imboss/) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/sethyuan/orca-imboss) · [官网](https://orca-studio.com/imboss/) · 个人维护 · 中文 README
 
 **通过聊天窗口管理 AI 员工团队的单人公司桌面应用**
 
@@ -46,12 +46,12 @@ imboss 是一款桌面应用：用户与内置的 AI Assistant（参谋长角色
 ```mermaid
 xychart-beta
     title "sethyuan/orca-imboss 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-19", "2026-12-30"]
     y-axis "stars" 23 --> 28
     line [24, 25, 27, 27]
 ```
 
-2026-11-30 24 → 2026-12-29 27（+3）
+2026-12-01 24 → 2026-12-30 27（+3）
 
 
 ---

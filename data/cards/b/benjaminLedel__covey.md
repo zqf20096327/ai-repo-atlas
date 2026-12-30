@@ -1,6 +1,6 @@
 # benjaminLedel/covey
 
-⭐ 13 · Go · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/benjaminLedel/covey) · [官网](https://covey.work) · 个人维护
+⭐ 13 · Go · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/benjaminLedel/covey) · [官网](https://covey.work) · 个人维护
 
 **给企业自托管运行 AI agent 的平台：身份、沙箱与护栏**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "benjaminLedel/covey 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-25", "2026-12-30"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-11-30 10 → 2026-12-29 13（+3）
+2026-12-01 10 → 2026-12-30 13（+3）
 
 
 ---

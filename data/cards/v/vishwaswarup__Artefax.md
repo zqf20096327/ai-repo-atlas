@@ -1,6 +1,6 @@
 # vishwaswarup/Artefax
 
-⭐ 12 · TypeScript · 推送 2026-09-15 · [GitHub](https://github.com/vishwaswarup/Artefax) · [官网](https://artefax.onrender.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **解析一份文档后按受众生成多种格式内容的 AI 平台**
 

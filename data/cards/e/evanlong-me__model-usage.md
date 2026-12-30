@@ -1,6 +1,6 @@
 # evanlong-me/model-usage
 
-⭐ 21 · TypeScript · MIT · 推送 2026-09-16 · [GitHub](https://github.com/evanlong-me/model-usage) · [官网](https://www.npmjs.com/package/model-usage) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/evanlong-me/model-usage) · [官网](https://www.npmjs.com/package/model-usage) · 个人维护
 
 **零配置 CLI：汇总本地各 AI 编码工具的用量与成本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "evanlong-me/model-usage 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-30 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Notanormaldev/ZErio-Ai
 
-⭐ 11 · JavaScript · MIT · 推送 2026-05-23 · [GitHub](https://github.com/Notanormaldev/ZErio-Ai) · [官网](https://zerio-ai.onrender.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多模型 AI 聊天平台：集成 RAG、联网搜索与图片理解**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

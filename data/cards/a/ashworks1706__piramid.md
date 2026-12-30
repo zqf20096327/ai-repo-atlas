@@ -1,6 +1,6 @@
 # ashworks1706/piramid
 
-⭐ 16 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/ashworks1706/piramid) · [官网](https://piramiddb.com) · 个人维护
+⭐ 16 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/ashworks1706/piramid) · [官网](https://piramiddb.com) · 个人维护
 
 **Rust 编写的 LLM 推理运行时与向量数据库组合库**
 
@@ -45,12 +45,12 @@ Piramid 将 LLM 推理运行时与向量数据库合并：运行时执行支持�
 ```mermaid
 xychart-beta
     title "ashworks1706/piramid 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 16（+0）
 
 
 ---

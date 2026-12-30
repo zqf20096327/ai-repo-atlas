@@ -1,6 +1,6 @@
 # brianh014/inkandthread
 
-⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/brianh014/inkandthread) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **单玩家 AI 视觉小说游戏：边玩边生成剧情与插画**
 
@@ -11,7 +11,7 @@ Ink & Thread 是一个在本地运行的单人故事游戏，玩法类似选择�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | AGPL-3.0 |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

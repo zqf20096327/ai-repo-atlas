@@ -1,6 +1,6 @@
 # tonydzi/clawrush
 
-⭐ 17 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tonydzi/clawrush) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tonydzi/clawrush) · 个人维护 · 中文 README
 
 **人机协作 CRM 构建过程的公开开发日志与可复用工件集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tonydzi/clawrush 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-11-29", "2026-12-26", "2026-12-30"]
     y-axis "stars" 16 --> 19
-    line [18, 17, 17]
+    line [18, 17, 18]
 ```
 
-2026-11-28 18 → 2026-12-29 17（-1）
+2026-11-29 18 → 2026-12-30 18（+0）
 
 
 ---

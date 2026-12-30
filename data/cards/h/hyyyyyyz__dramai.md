@@ -1,6 +1,6 @@
 # hyyyyyyz/dramai
 
-⭐ 50 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/hyyyyyyz/dramai) · [官网](https://hyyyyyyz.github.io/dramai/) · 个人维护 · 中文 README
+⭐ 51 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/hyyyyyyz/dramai) · [官网](https://hyyyyyyz.github.io/dramai/) · 个人维护 · 中文 README
 
 **本地运行的 AI 短剧工作室：从小说/剧本生成带旁白字幕的成片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hyyyyyyz/dramai 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-18", "2026-12-22", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 45 --> 51
-    line [46, 47, 48, 49, 50, 50]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-18", "2026-12-22", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 45 --> 52
+    line [46, 47, 48, 49, 50, 51]
 ```
 
-2026-11-30 46 → 2026-12-29 50（+4）
+2026-12-01 46 → 2026-12-30 51（+5）
 
 
 ---

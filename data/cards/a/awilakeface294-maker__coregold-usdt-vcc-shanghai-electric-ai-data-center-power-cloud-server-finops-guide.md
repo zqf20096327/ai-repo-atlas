@@ -1,6 +1,6 @@
 # awilakeface294-maker/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide
 
-⭐ 76 · 推送 2026-12-14 · [GitHub](https://github.com/awilakeface294-maker/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 78 · 推送 2026-12-14 · [GitHub](https://github.com/awilakeface294-maker/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向云构建者的 CoreGold 虚拟卡开卡与 USDT 充值教程**
 
@@ -45,12 +45,12 @@ README 以上海电气 AI 数据中心电力方案的新闻作为引子，主体
 ```mermaid
 xychart-beta
     title "awilakeface294-maker/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide 星数(近 9 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 9 --> 82
-    line [15, 18, 47, 53, 61, 69, 75, 76, 76]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 9 --> 84
+    line [15, 18, 47, 53, 61, 69, 75, 76, 78]
 ```
 
-2026-12-16 15 → 2026-12-29 76（+61）
+2026-12-16 15 → 2026-12-30 78（+63）
 
 
 ---

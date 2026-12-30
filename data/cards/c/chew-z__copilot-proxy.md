@@ -1,6 +1,6 @@
 # chew-z/copilot-proxy
 
-⭐ 12 · Go · 推送 2026-01-29 · [GitHub](https://github.com/chew-z/copilot-proxy) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **单二进制代理：把 Ollama 兼容工具接入 Z.AI GLM 模型**
 

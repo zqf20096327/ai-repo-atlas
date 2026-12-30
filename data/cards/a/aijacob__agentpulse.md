@@ -1,6 +1,6 @@
 # aijacob/agentpulse
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/aijacob/agentpulse) · [官网](https://www.athuliyjujacob.com) · 个人维护
 
 **自托管的 AI agent 与 LLM 应用可观测性平台：追踪调用、令牌与成本**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aijacob/agentpulse 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-20", "2026-12-26"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-12", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 6]
 ```
 
-2026-12-12 3 → 2026-12-26 4（+1）
+2026-12-12 3 → 2026-12-30 6（+3）
 
 
 ---

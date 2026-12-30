@@ -1,6 +1,6 @@
 # blkdmr/pixagon
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/blkdmr/pixagon) · [官网](https://blkdmr.github.io/pixagon/) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/blkdmr/pixagon) · [官网](https://blkdmr.github.io/pixagon/) · 个人维护
 
 **Aseprite 像素画 AI 助手：本地或云端生成、编辑、补绘 sprite**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "blkdmr/pixagon 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-18", "2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 3 --> 16
-    line [4, 5, 6, 9, 15, 15]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-18", "2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 3 --> 17
+    line [4, 5, 6, 9, 15, 16]
 ```
 
-2026-11-30 4 → 2026-12-29 15（+11）
+2026-12-01 4 → 2026-12-30 16（+12）
 
 
 ---

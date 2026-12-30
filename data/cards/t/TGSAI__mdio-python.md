@@ -1,6 +1,6 @@
 # TGSAI/mdio-python
 
-⭐ 43 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/TGSAI/mdio-python) · [官网](https://mdio.dev/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向多维能源数据的云原生分块存储引擎（Python 库）**
 
@@ -11,7 +11,7 @@ MDIO 是处理大型多维能源数据集的 Python 库，服务于资源评估�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

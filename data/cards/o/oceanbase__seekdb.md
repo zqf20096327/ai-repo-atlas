@@ -1,6 +1,6 @@
 # oceanbase/seekdb
 
-⭐ 3,287 · C++ · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/oceanbase/seekdb) · [官网](https://seekdb.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Agent 的 AI 原生搜索数据库，统一向量/全文/结构化检索**
 
@@ -11,7 +11,7 @@ OceanBase 团队开发的搜索数据库，将向量、全文、结构化与半�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Elflare/elbot
 
-⭐ 13 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Elflare/elbot) · [官网](https://elfreese.github.io/elbot-landing/) · 个人维护 · 中文 README
+⭐ 13 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Elflare/elbot) · [官网](https://elfreese.github.io/elbot-landing/) · 个人维护 · 中文 README
 
 **给开发者的 Go 轻量 Agent/Chatbot 框架，省 token 且事件驱动**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Elflare/elbot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-30 13（+0）
 
 
 ---

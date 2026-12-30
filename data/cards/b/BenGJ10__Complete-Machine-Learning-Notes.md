@@ -1,6 +1,6 @@
 # BenGJ10/Complete-Machine-Learning-Notes
 
-⭐ 64 · 推送 2026-04-19 · [GitHub](https://github.com/BenGJ10/Complete-Machine-Learning-Notes) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习/深度学习/LLM 学习笔记合集（手写笔记+资源）**
 

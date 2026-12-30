@@ -1,6 +1,6 @@
 # Phoenix0531-sudo/TablePilot
 
-⭐ 10 · C++ · MIT · 推送 2026-11-08 · [GitHub](https://github.com/Phoenix0531-sudo/TablePilot) · [官网](https://phoenix0531-sudo.github.io/TablePilot/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地优先的脏表格分析工作台：画像、清洗、报告不出本地**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

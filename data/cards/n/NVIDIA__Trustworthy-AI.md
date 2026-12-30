@@ -1,6 +1,6 @@
 # NVIDIA/Trustworthy-AI
 
-⭐ 75 · Python · CC0-1.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/Trustworthy-AI) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **NVIDIA 可信 AI 治理文档模板与社区工具集合**
 
@@ -11,7 +11,7 @@ NVIDIA 汇总可信 AI 相关资源的仓库：提供模型透明度文档模板
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

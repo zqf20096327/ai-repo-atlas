@@ -1,6 +1,6 @@
 # Tushargupta9800/hinterview
 
-⭐ 20 · TypeScript · 推送 2026-04-06 · [GitHub](https://github.com/Tushargupta9800/hinterview) · 个人维护
+⭐ 21 · TypeScript · 推送 2026-04-06 · [GitHub](https://github.com/Tushargupta9800/hinterview) · 个人维护
 
 **练习 HLD/LLD 系统设计面试的应用：AI 提示与打分**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Tushargupta9800/hinterview 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-27", "2026-12-30"]
     y-axis "stars" 16 --> 22
-    line [17, 18, 19, 20, 21, 20, 20]
+    line [17, 18, 19, 20, 21, 20, 21]
 ```
 
-2026-11-30 17 → 2026-12-29 20（+3）
+2026-12-01 17 → 2026-12-30 21（+4）
 
 
 ---

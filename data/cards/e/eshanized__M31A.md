@@ -1,6 +1,6 @@
 # eshanized/M31A
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/eshanized/M31A) · [官网](https://m31a.tonmoyinfrastructure.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **终端内的开源 AI 编码 agent，理解代码库并执行修改**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

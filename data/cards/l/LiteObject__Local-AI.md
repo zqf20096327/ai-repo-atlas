@@ -1,6 +1,6 @@
 # LiteObject/Local-AI
 
-⭐ 69 · 推送 2026-08-01 · [GitHub](https://github.com/LiteObject/Local-AI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地运行 LLM 的入门教程：选工具、查硬件、装模型**
 

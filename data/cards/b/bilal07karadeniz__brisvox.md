@@ -1,6 +1,6 @@
 # bilal07karadeniz/brisvox
 
-⭐ 62 · Rust · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/bilal07karadeniz/brisvox) · [官网](https://brisvox.com) · 个人维护
+⭐ 63 · Rust · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/bilal07karadeniz/brisvox) · [官网](https://brisvox.com) · 个人维护
 
 **Rust 实时语音代理引擎：电话/浏览器通话中接入 LLM 语音应答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bilal07karadeniz/brisvox 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 55 --> 63
-    line [56, 57, 58, 59, 61, 62, 62]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 55 --> 64
+    line [56, 57, 58, 59, 61, 62, 63]
 ```
 
-2026-11-30 56 → 2026-12-29 62（+6）
+2026-12-01 56 → 2026-12-30 63（+7）
 
 
 ---

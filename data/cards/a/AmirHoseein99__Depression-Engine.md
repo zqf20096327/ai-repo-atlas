@@ -1,6 +1,6 @@
 # AmirHoseein99/Depression-Engine
 
-⭐ 20 · Python · 推送 2026-11-08 · [GitHub](https://github.com/AmirHoseein99/Depression-Engine) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于语音活动与频谱图的抑郁症检测 Python 包（DAIC-WOZ）**
 

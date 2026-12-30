@@ -1,6 +1,6 @@
 # veeicwgy/ip-publisher
 
-⭐ 29 · Python · MIT · 推送 2026-04-23 · [GitHub](https://github.com/veeicwgy/ip-publisher) · [官网](https://ippublisher-lwukxvsq.manus.space/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **知识库驱动的多平台内容生成与审核工作流（中文 7 平台）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

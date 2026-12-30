@@ -1,6 +1,6 @@
 # adops-tool/awesome-lead-generation
 
-⭐ 30 · Python · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/adops-tool/awesome-lead-generation) · [官网](https://adops-tool.github.io/awesome-lead-generation/) · 组织维护
+⭐ 33 · Python · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/adops-tool/awesome-lead-generation) · [官网](https://adops-tool.github.io/awesome-lead-generation/) · 组织维护
 
 **面向销售/增长的获客工具策展清单：线索挖掘、数据增强与外联**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "adops-tool/awesome-lead-generation 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 14 --> 31
-    line [15, 17, 18, 20, 21, 22, 23, 24, 27, 30, 30]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 14 --> 34
+    line [15, 17, 18, 20, 21, 22, 23, 24, 27, 30, 33]
 ```
 
-2026-11-30 15 → 2026-12-29 30（+15）
+2026-12-01 15 → 2026-12-30 33（+18）
 
 
 ---

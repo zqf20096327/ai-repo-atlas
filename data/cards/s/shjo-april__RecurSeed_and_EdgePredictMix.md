@@ -1,6 +1,6 @@
 # shjo-april/RecurSeed_and_EdgePredictMix
 
-⭐ 44 · Python · 推送 2026-11-24 · [GitHub](https://github.com/shjo-april/RecurSeed_and_EdgePredictMix) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **弱监督语义分割论文 RecurSeed/EPM 的官方实现**
 

@@ -1,6 +1,6 @@
 # OKTW-Network/Better-Diffusion-UI
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/OKTW-Network/Better-Diffusion-UI) · 组织维护 · 中文 README
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/OKTW-Network/Better-Diffusion-UI) · 组织维护 · 中文 README
 
 **本機執行擴散生圖模型的網頁介面，電腦與手機皆可操作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OKTW-Network/Better-Diffusion-UI 星数(近 6 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 2 --> 9
-    line [3, 4, 6, 7, 8, 8]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 2 --> 10
+    line [3, 4, 6, 7, 8, 9]
 ```
 
-2026-12-14 3 → 2026-12-29 8（+5）
+2026-12-14 3 → 2026-12-30 9（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # shebe-oss/shebe
 
-⭐ 36 · Rust · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/shebe-oss/shebe) · [官网](https://gitlab.com/rhobimd-oss/shebe) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 AI 编码代理的本地 BM25 代码全文搜索工具**
 
@@ -11,7 +11,7 @@ Rust 实现的本地代码搜索工具，基于 BM25 对本地克隆的仓库建
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

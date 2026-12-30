@@ -1,6 +1,6 @@
 # luwill/Machine_Learning_Code_Implementation
 
-⭐ 1,551 · Jupyter Notebook · 推送 2026-04-29 · [GitHub](https://github.com/luwill/Machine_Learning_Code_Implementation) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **《机器学习 公式推导与代码实现》一书配套算法代码库**
 

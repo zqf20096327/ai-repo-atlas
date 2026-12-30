@@ -1,6 +1,6 @@
 # Vincentqyw/image-matching-webui
 
-⭐ 1,317 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Vincentqyw/image-matching-webui) · [官网](https://huggingface.co/spaces/Realcat/image-matching-webui) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **集成 40+ 图像匹配算法的 Gradio 工作台与 API**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

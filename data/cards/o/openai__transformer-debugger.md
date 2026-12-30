@@ -1,6 +1,6 @@
 # openai/transformer-debugger
 
-⭐ 4,124 · Python · MIT · 推送 2026-04-15 · [GitHub](https://github.com/openai/transformer-debugger) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **OpenAI 出品的小语言模型行为调查工具（可解释性）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

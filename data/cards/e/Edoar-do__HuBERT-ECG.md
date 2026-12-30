@@ -1,6 +1,6 @@
 # Edoar-do/HuBERT-ECG
 
-⭐ 85 · Shell · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Edoar-do/HuBERT-ECG) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自监督 ECG 基础模型：面向心脏应用的预训练与微调代码及权重**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

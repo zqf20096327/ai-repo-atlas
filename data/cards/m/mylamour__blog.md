@@ -1,6 +1,6 @@
 # mylamour/blog
 
-⭐ 65 · JavaScript · 推送 2026-12-01 · [GitHub](https://github.com/mylamour/blog) · [官网](https://fz.cool) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **个人双语技术博客（Hexo 静态站，安全/机器学习主题）**
 

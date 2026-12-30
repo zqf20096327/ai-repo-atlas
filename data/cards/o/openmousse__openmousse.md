@@ -1,6 +1,6 @@
 # openmousse/openmousse
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/openmousse/openmousse) · [官网](https://openmousse.ai) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **自托管的个人 AI 代理工作区，支持与其他人的代理跨服务器协作**
 
@@ -11,7 +11,7 @@ OpenMousse 是一个可部署在自己机器或云服务器的开源个人 AI �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

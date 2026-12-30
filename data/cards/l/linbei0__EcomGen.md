@@ -1,6 +1,6 @@
 # linbei0/EcomGen
 
-⭐ 291 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/linbei0/EcomGen) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **个人卖家的本地电商 AI 套图生成工作台**
 
@@ -11,7 +11,7 @@ EcomGen 是本地优先的自托管电商视觉工作台：将商品事实、真
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

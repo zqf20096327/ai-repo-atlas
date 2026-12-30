@@ -1,6 +1,6 @@
 # norviq-dev/norviq
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/norviq-dev/norviq) · [官网](https://norviq.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Kubernetes 上 LLM Agent 工具调用的运行时策略执行平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

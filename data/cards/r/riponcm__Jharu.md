@@ -1,6 +1,6 @@
 # riponcm/Jharu
 
-⭐ 97 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/riponcm/Jharu) · [官网](https://jharu.matily.org) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的开源磁盘清理与存储分析工具，覆盖 macOS/Windows**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

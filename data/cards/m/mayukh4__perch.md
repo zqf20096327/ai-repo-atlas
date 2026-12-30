@@ -1,6 +1,6 @@
 # mayukh4/perch
 
-⭐ 11 · TypeScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/mayukh4/perch) · [官网](https://perchondesk.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **树莓派桌面仪表盘：小组件、触摸屏与可接任意 AI 的语音按钮**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

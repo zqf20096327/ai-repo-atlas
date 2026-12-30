@@ -1,6 +1,6 @@
 # onnx/tensorflow-onnx
 
-⭐ 2,564 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/onnx/tensorflow-onnx) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把 TensorFlow/Keras/tfjs/tflite 模型转换为 ONNX 格式的工具**
 
@@ -11,7 +11,7 @@ tf2onnx 通过命令行或 Python API 将 TensorFlow 2.x、Keras、TensorFlow.js
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

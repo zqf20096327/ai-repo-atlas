@@ -1,6 +1,6 @@
 # nMaroulis/sibyl
 
-⭐ 80 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/nMaroulis/sibyl) · [官网](https://nmaroulis.github.io/sibyl/) · 个人维护
+⭐ 80 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/nMaroulis/sibyl) · [官网](https://nmaroulis.github.io/sibyl/) · 个人维护
 
 **本地运行的加密资产工作区：账户、研究、交易与 AI 代理团队**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nMaroulis/sibyl 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
     y-axis "stars" 78 --> 81
     line [79, 80, 80]
 ```
 
-2026-11-30 79 → 2026-12-29 80（+1）
+2026-12-01 79 → 2026-12-30 80（+1）
 
 
 ---

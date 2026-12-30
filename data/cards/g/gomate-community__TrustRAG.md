@@ -1,6 +1,6 @@
 # gomate-community/TrustRAG
 
-⭐ 1,287 · Python · 推送 2026-12-07 · [GitHub](https://github.com/gomate-community/TrustRAG) · [官网](https://gomate-community.github.io/TrustRAG) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **模块化可配置的 RAG 框架，供开发者构建检索问答应用**
 

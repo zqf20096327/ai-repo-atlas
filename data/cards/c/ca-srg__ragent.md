@@ -1,6 +1,6 @@
 # ca-srg/ragent
 
-⭐ 13 · Go · NOASSERTION · 推送 2026-07-15 · [GitHub](https://github.com/ca-srg/ragent) · [官网](https://ca-srg.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 CLI 从 Markdown/CSV/PDF 构建 RAG 系统的工具**
 
@@ -11,7 +11,7 @@ Go 编写的 CLI 工具，将本地目录、S3、GitHub 仓库中的 Markdown/CS
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

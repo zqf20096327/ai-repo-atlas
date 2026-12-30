@@ -1,6 +1,6 @@
 # Devinterview-io/xgboost-interview-questions
 
-⭐ 28 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/xgboost-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向求职者的 XGBoost 面试问答集（36 题）**
 

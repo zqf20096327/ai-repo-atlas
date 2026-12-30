@@ -1,6 +1,6 @@
 # d3d0n/better-lavka-mcp
 
-⭐ 51 · Python · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/d3d0n/better-lavka-mcp) · [官网](https://pypi.org/project/better-lavka-mcp/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 AI 助手代用户下单 Yandex Lavka（乌兹别克斯坦）生鲜的 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ravsau/ai-tutorials
 
-⭐ 43 · HTML · 推送 2026-11-21 · [GitHub](https://github.com/ravsau/ai-tutorials) · [官网](https://www.youtube.com/@CloudYeti) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 CloudYeti AI 教程读者提供配套代码与配置的教程集**
 

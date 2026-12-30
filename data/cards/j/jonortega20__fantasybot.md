@@ -1,6 +1,6 @@
 # jonortega20/fantasybot
 
-⭐ 31 · Python · 推送 2026-12-12 · [GitHub](https://github.com/jonortega20/fantasybot) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LALIGA Fantasy 自主代理：读盘、决策并自动操作阵容与出价**
 

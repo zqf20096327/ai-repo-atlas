@@ -1,6 +1,6 @@
 # xmindflow/cenet
 
-⭐ 41 · Python · 推送 2026-11-11 · [GitHub](https://github.com/xmindflow/cenet) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **医学图像分割模型 CENet 的 PyTorch 实现，供科研使用**
 

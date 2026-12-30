@@ -1,6 +1,6 @@
 # youssefKadaouiAbbassi/ember
 
-⭐ 4 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/youssefKadaouiAbbassi/ember) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/youssefKadaouiAbbassi/ember) · 个人维护
 
 **本地 GPU 运行 LLM 的桌面应用，供 OpenAI 兼容客户端调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "youssefKadaouiAbbassi/ember 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-26 4 → 2026-12-29 4（+0）
+2026-12-26 4 → 2026-12-30 4（+0）
 
 
 ---

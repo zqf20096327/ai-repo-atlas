@@ -1,6 +1,6 @@
 # eulogik/pico-type
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-09-26 · [GitHub](https://github.com/eulogik/pico-type) · [官网](https://eulogik.github.io/pico-type/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **对开发者：从原始字节分类内容类型、语言与敏感信息的轻量模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

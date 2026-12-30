@@ -1,6 +1,6 @@
 # GifariKemal/xaubot-ai
 
-⭐ 134 · Python · MIT · 推送 2026-02-11 · [GitHub](https://github.com/GifariKemal/xaubot-ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 MetaTrader 5 的 XAUUSD 黄金 AI 交易机器人**
 
@@ -11,7 +11,7 @@ Python 编写的 XAUUSD（黄金）自动交易机器人，运行于 MetaTrader 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # andresgilvicente/padel-ai-system
 
-⭐ 14 · Jupyter Notebook · 推送 2026-10-29 · [GitHub](https://github.com/andresgilvicente/padel-ai-system) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用手机摄像头的板式网球自动主裁与几何图案门禁系统**
 

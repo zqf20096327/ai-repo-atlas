@@ -1,6 +1,6 @@
 # kvsankar/agent-history
 
-⭐ 15 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/kvsankar/agent-history) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/kvsankar/agent-history) · 个人维护
 
 **浏览与导出多种 AI 编程助手对话历史的 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kvsankar/agent-history 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-30 16（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # DotWang/FullyContNet
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/DotWang/FullyContNet) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **高光谱图像分类论文 FullyContNet 的官方 PyTorch 实现**
 
@@ -11,7 +11,7 @@ TGRS 2021 论文 Fully Contextual Network 的官方实现，面向图像级高�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

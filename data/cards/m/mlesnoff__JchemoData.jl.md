@@ -1,6 +1,6 @@
 # mlesnoff/JchemoData.jl
 
-⭐ 12 · Julia · 推送 2026-11-26 · [GitHub](https://github.com/mlesnoff/JchemoData.jl) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **化学计量学数据集仓库：JLD2/CSV 格式的 NIR 光谱等数据**
 

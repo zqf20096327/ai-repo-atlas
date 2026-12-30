@@ -1,6 +1,6 @@
 # grpcer/tokpet
 
-⭐ 103 · C · Apache-2.0 · 推送 2026-06-30 · [GitHub](https://github.com/grpcer/tokpet) · [官网](https://www.npmjs.com/package/tokpet) · 组织维护 · 中文 README
+⭐ 104 · C · Apache-2.0 · 推送 2026-06-30 · [GitHub](https://github.com/grpcer/tokpet) · [官网](https://www.npmjs.com/package/tokpet) · 组织维护 · 中文 README
 
 **把各 AI 服务用量/余额聚合成一个本地桌面宠物显示**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "grpcer/tokpet 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
     y-axis "stars" 102 --> 107
-    line [106, 103, 103]
+    line [106, 103, 104]
 ```
 
-2026-11-30 106 → 2026-12-29 103（-3）
+2026-12-01 106 → 2026-12-30 104（-2）
 
 
 ---

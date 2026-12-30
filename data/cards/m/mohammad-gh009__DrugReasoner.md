@@ -1,6 +1,6 @@
 # mohammad-gh009/DrugReasoner
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-07-02 · [GitHub](https://github.com/mohammad-gh009/DrugReasoner) · [官网](https://huggingface.co/Moreza009/Llama-DrugReasoner) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向药物研发者的可解释药物审批预测系统（推理增强 LLM）**
 
@@ -11,7 +11,7 @@ DrugReasoner 是一个药物审批结果预测系统：使用微调的 Llama-3.1
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

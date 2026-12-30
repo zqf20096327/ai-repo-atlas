@@ -1,6 +1,6 @@
 # okdalto/ComfyUI-WithAnyone
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/okdalto/ComfyUI-WithAnyone) · [官网](https://registry.comfy.org/publishers/seonghyeon/nodes/ComfyUI-WithAnyone) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 节点包：多人物一致身份的 FLUX.1-dev 图像生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

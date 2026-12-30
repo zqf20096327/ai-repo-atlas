@@ -1,6 +1,6 @@
 # Qengineering/PaddleOCR-Lite-Document
 
-⭐ 31 · C++ · BSD-3-Clause · 推送 2026-03-15 · [GitHub](https://github.com/Qengineering/PaddleOCR-Lite-Document) · [官网](https://qengineering.eu/install-paddle-lite-on-raspberry-pi-4.html) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **树莓派上本地运行的 PaddleOCR 文档扫描 C++ 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

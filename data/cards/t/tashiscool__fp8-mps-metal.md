@@ -1,6 +1,6 @@
 # tashiscool/fp8-mps-metal
 
-⭐ 25 · Python · 推送 2026-02-08 · [GitHub](https://github.com/tashiscool/fp8-mps-metal) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Apple Silicon MPS 上的 FP8 Metal 计算内核，让 FLUX/SD3.5 可跑**
 

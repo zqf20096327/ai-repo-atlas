@@ -1,6 +1,6 @@
 # wanxinhang/ACMMM2022-CMVC
 
-⭐ 10 · MATLAB · 推送 2026-01-31 · [GitHub](https://github.com/wanxinhang/ACMMM2022-CMVC) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **ACM MM 2022 论文 CMVC（持续多视图聚类）配套代码仓库**
 

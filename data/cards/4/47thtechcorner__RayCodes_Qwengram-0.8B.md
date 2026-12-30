@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_Qwengram-0.8B
 
-⭐ 12 · Python · 推送 2026-09-26 · [GitHub](https://github.com/47thtechcorner/RayCodes_Qwengram-0.8B) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **0.8B 本地 LLM 运行引擎：Qwengram N-gram 记忆迁移模型**
 

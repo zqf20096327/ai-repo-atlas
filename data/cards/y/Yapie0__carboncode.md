@@ -1,6 +1,6 @@
 # Yapie0/carboncode
 
-⭐ 201 · TypeScript · MIT · 推送 2026-08-10 · [GitHub](https://github.com/Yapie0/carboncode) · [官网](https://yapie0.github.io/carboncode/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于 DeepSeek 的命令行编码智能体，代码修改与任务自动执行**
 
@@ -11,7 +11,7 @@ TypeScript 编写的终端编码智能体（CLI/TUI）：在项目目录启动�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

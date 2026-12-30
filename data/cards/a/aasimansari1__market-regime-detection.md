@@ -1,6 +1,6 @@
 # aasimansari1/market-regime-detection
 
-⭐ 72 · Python · 推送 2026-12-27 · [GitHub](https://github.com/aasimansari1/market-regime-detection) · [官网](https://aasimansari1.github.io/market-regime-detection/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 NumPy 手写 HMM 检测 Nifty 50 市场波动状态的量化研究项目**
 

@@ -1,6 +1,6 @@
 # supriya46788/Research-Paper-Organizer
 
-⭐ 68 · HTML · MIT · 推送 2026-05-18 · [GitHub](https://github.com/supriya46788/Research-Paper-Organizer) · [官网](https://supriya46788.github.io/Research-Paper-Organizer/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **静态网页版研究论文管理工具：添加、分类、检索文献卡片**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

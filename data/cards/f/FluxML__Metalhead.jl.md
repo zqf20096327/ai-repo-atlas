@@ -1,6 +1,6 @@
 # FluxML/Metalhead.jl
 
-⭐ 356 · Julia · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/FluxML/Metalhead.jl) · [官网](https://fluxml.ai/Metalhead.jl) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Julia 语言的预训练模型库：经 Flux.jl 直接做视觉/文本/图像任务**
 
@@ -11,7 +11,7 @@ Metalhead.jl 将 Hugging Face Hub 上的预训练模型移植到 Flux.jl，覆�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

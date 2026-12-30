@@ -1,6 +1,6 @@
 # JS-banana/anychat
 
-⭐ 46 · TypeScript · MIT · 推送 2026-04-27 · [GitHub](https://github.com/JS-banana/anychat) · 个人维护 · 中文 README
+⭐ 46 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/JS-banana/anychat) · 个人维护 · 中文 README
 
 **多 AI 聊天服务聚合的桌面客户端，统一入口切换使用**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "JS-banana/anychat 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
     y-axis "stars" 44 --> 47
     line [45, 46, 46]
 ```
 
-2026-11-30 45 → 2026-12-29 46（+1）
+2026-12-01 45 → 2026-12-30 46（+1）
 
 
 ---

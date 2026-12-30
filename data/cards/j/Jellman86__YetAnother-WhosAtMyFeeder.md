@@ -1,6 +1,6 @@
 # Jellman86/YetAnother-WhosAtMyFeeder
 
-⭐ 77 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Jellman86/YetAnother-WhosAtMyFeeder) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Frigate NVR 摄像头喂鸟器提供本地鸟类识别与访问记录看板**
 
@@ -11,7 +11,7 @@ YA-WAMF 从 Frigate NVR 事件中识别鸟类：使用本地模型（默认捆�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

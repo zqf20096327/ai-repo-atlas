@@ -1,6 +1,6 @@
 # deshmukhsheng74/koboldcpp
 
-⭐ 438 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/deshmukhsheng74/koboldcpp) · [官网](https://deshmukhsheng74.github.io/koboldcpp/) · 个人维护
+⭐ 493 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/deshmukhsheng74/koboldcpp) · [官网](https://deshmukhsheng74.github.io/koboldcpp/) · 个人维护
 
 **面向 Windows/Linux 本地用户与开发者的单文件 GGUF LLM 推理引擎**
 
@@ -45,12 +45,12 @@ Koboldcpp 是一个单文件形式的 GGUF 本地推理引擎，支持量化模�
 ```mermaid
 xychart-beta
     title "deshmukhsheng74/koboldcpp 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 11 --> 476
-    line [49, 183, 263, 370, 438, 438]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 5 --> 537
+    line [49, 183, 263, 370, 438, 493]
 ```
 
-2026-12-24 49 → 2026-12-29 438（+389）
+2026-12-24 49 → 2026-12-30 493（+444）
 
 
 ---

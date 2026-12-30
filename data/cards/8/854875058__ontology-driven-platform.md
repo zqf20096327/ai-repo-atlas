@@ -1,6 +1,6 @@
 # 854875058/ontology-driven-platform
 
-⭐ 26 · Vue · 推送 2026-06-08 · [GitHub](https://github.com/854875058/ontology-driven-platform) · [官网](https://github.com/854875058/ontology-driven-platform) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **企业级本体智能平台：数据治理、本体建模到智能体编排**
 

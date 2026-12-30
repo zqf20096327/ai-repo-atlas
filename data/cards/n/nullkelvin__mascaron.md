@@ -1,6 +1,6 @@
 # nullkelvin/mascaron
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/nullkelvin/mascaron) · [官网](https://mascaron.dev) · 个人维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/nullkelvin/mascaron) · [官网](https://mascaron.dev) · 个人维护
 
 **将人像照片转为可说话 3D 点云头像，供 AI agent 与应用使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nullkelvin/mascaron 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 7 --> 18
+    line [8, 17]
 ```
 
-2026-12-28 8 → 2026-12-29 8（+0）
+2026-12-28 8 → 2026-12-30 17（+9）
 
 
 ---

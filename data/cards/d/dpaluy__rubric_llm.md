@@ -1,6 +1,6 @@
 # dpaluy/rubric_llm
 
-⭐ 30 · Ruby · MIT · 推送 2026-10-14 · [GitHub](https://github.com/dpaluy/rubric_llm) · [官网](https://majesticlabs.dev/open-source) · 个人维护
+⭐ 30 · Ruby · MIT · 推送 2026-12-27 · [GitHub](https://github.com/dpaluy/rubric_llm) · [官网](https://majesticlabs.dev/open-source) · 个人维护
 
 **面向 Ruby 的轻量 LLM 评测框架，含 LLM-as-Judge 指标与统计 A/B 对比**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dpaluy/rubric_llm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-30 30（+0）
 
 
 ---

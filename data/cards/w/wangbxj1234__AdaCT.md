@@ -1,6 +1,6 @@
 # wangbxj1234/AdaCT
 
-⭐ 12 · Python · MIT · 推送 2026-05-12 · [GitHub](https://github.com/wangbxj1234/AdaCT) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将 EEG 转为图像/文本以微调预训练 Transformer 的 AdaCE 实现**
 
@@ -11,7 +11,7 @@ AdaCE 的 PyTorch 官方实现：设计即插即用适配器，把脑电（EEG�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

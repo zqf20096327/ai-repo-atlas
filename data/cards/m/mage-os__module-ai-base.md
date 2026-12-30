@@ -1,6 +1,6 @@
 # mage-os/module-ai-base
 
-⭐ 10 · PHP · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/mage-os/module-ai-base) · 组织维护
+⭐ 10 · PHP · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/mage-os/module-ai-base) · 组织维护
 
 **Magento 统一配置与管理 AI 供应商及用量的基础模块**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mage-os/module-ai-base 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-30 10（+0）
 
 
 ---

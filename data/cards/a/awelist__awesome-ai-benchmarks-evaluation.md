@@ -1,6 +1,6 @@
 # awelist/awesome-ai-benchmarks-evaluation
 
-⭐ 14 · Python · 推送 2026-12-26 · [GitHub](https://github.com/awelist/awesome-ai-benchmarks-evaluation) · [官网](https://lnktr.net/awesome) · 个人维护
+⭐ 14 · Python · 推送 2026-12-29 · [GitHub](https://github.com/awelist/awesome-ai-benchmarks-evaluation) · [官网](https://lnktr.net/awesome) · 个人维护
 
 **AI 模型评测基准与工具的策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "awelist/awesome-ai-benchmarks-evaluation 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-30 14（+0）
 
 
 ---

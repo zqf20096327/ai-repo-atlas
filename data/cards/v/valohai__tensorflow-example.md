@@ -1,6 +1,6 @@
 # valohai/tensorflow-example
 
-⭐ 20 · Python · 推送 2026-12-01 · [GitHub](https://github.com/valohai/tensorflow-example) · [官网](https://valohai.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Valohai MLOps 平台的 TensorFlow 手写数字识别示例**
 

@@ -1,6 +1,6 @@
 # singgel/AI_LINE
 
-⭐ 178 · 推送 2026-04-07 · [GitHub](https://github.com/singgel/AI_LINE) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **机器学习与深度学习书籍资料链接的个人收藏清单**
 

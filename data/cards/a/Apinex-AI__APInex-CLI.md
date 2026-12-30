@@ -1,6 +1,6 @@
 # Apinex-AI/APInex-CLI
 
-⭐ 48 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Apinex-AI/APInex-CLI) · [官网](https://apinex.bond/cli) · 组织维护
+⭐ 50 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Apinex-AI/APInex-CLI) · [官网](https://apinex.bond/cli) · 组织维护
 
 **终端里的 AI 编程 agent：检查代码、编辑文件、运行测试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Apinex-AI/APInex-CLI 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 41 --> 49
-    line [42, 43, 45, 46, 47, 48, 48]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 41 --> 51
+    line [42, 43, 45, 46, 47, 48, 50]
 ```
 
-2026-11-30 42 → 2026-12-29 48（+6）
+2026-12-01 42 → 2026-12-30 50（+8）
 
 
 ---

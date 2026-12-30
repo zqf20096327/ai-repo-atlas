@@ -1,6 +1,6 @@
 # computablefacts/cywise
 
-⭐ 20 · PHP · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/computablefacts/cywise) · [官网](https://cywise.io) · 组织维护
+⭐ 20 · PHP · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/computablefacts/cywise) · [官网](https://cywise.io) · 组织维护
 
 **面向中小企业与 TPE/PME 的自托管网络安全扫描与监控平台**
 
@@ -47,12 +47,12 @@ Cywise 提供自托管与 SaaS 两种形态的网络安全平台：持续扫描�
 ```mermaid
 xychart-beta
     title "computablefacts/cywise 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 20（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Luckycat133/lucky-skydive
 
-⭐ 4 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Luckycat133/lucky-skydive) · 个人维护 · 中文 README
+⭐ 4 · Swift · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Luckycat133/lucky-skydive) · [官网](https://luckycat133.github.io/lucky-skydive/) · 个人维护 · 中文 README
 
 **macOS 本地优先的语音/视觉/屏幕操作桌面 Agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Luckycat133/lucky-skydive 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-23 4 → 2026-12-29 4（+0）
+2026-12-23 4 → 2026-12-30 4（+0）
 
 
 ---

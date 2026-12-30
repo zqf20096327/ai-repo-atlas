@@ -1,6 +1,6 @@
 # aibtcdev/aibtc-mcp-server
 
-⭐ 13 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/aibtcdev/aibtc-mcp-server) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 AI agent 提供 Bitcoin/Stacks 钱包与 DeFi 操作的 MCP 服务器**
 

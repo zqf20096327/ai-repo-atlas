@@ -1,6 +1,6 @@
 # lee-fuhr/claude-session-index
 
-⭐ 31 · Python · MIT · 推送 2026-03-21 · [GitHub](https://github.com/lee-fuhr/claude-session-index) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-03-21 · [GitHub](https://github.com/lee-fuhr/claude-session-index) · 个人维护
 
 **为 Claude Code 会话建立全文索引与搜索分析的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lee-fuhr/claude-session-index 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 30 --> 33
+    line [31, 32]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-30 32（+1）
 
 
 ---

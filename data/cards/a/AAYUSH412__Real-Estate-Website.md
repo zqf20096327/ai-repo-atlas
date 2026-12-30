@@ -1,6 +1,6 @@
 # AAYUSH412/Real-Estate-Website
 
-⭐ 151 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/AAYUSH412/Real-Estate-Website) · [官网](https://buildestate.vercel.app) · 个人维护
+⭐ 153 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/AAYUSH412/Real-Estate-Website) · [官网](https://buildestate.vercel.app) · 个人维护
 
 **面向印度市场的房产网站+管理面板，附带 AI 房源搜索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AAYUSH412/Real-Estate-Website 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 144 --> 152
-    line [145, 146, 147, 148, 149, 150, 151, 151]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-30"]
+    y-axis "stars" 144 --> 154
+    line [145, 146, 147, 148, 149, 150, 151, 153]
 ```
 
-2026-11-30 145 → 2026-12-29 151（+6）
+2026-12-01 145 → 2026-12-30 153（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # MrRezaeiUofT/AMG-RAG
 
-⭐ 46 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/MrRezaeiUofT/AMG-RAG) · [官网](https://arxiv.org/abs/2502.13010) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为医学问答自动构建并更新医学知识图谱的 Agentic Graph-RAG 框架**
 
@@ -11,7 +11,7 @@ AMG-RAG 是一个医学问答框架：从医学文献中做实体抽取（带 1-
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

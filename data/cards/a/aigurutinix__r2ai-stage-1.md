@@ -1,6 +1,6 @@
 # aigurutinix/r2ai-stage-1
 
-⭐ 41 · HTML · 推送 2026-07-14 · [GitHub](https://github.com/aigurutinix/r2ai-stage-1) · [官网](https://r2ai.aiguru.com.vn/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **越南法律 AI 助手竞赛（R2AI Stage 1）赛题与获奖代码合集**
 

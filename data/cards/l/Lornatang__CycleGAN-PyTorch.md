@@ -1,6 +1,6 @@
 # Lornatang/CycleGAN-PyTorch
 
-⭐ 167 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Lornatang/CycleGAN-PyTorch) · [官网](https://arxiv.org/abs/1703.10593) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **研究者的 CycleGAN 非成对图像翻译 PyTorch 复现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

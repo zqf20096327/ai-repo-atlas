@@ -1,6 +1,6 @@
 # noahgift/real_estate_ml
 
-⭐ 88 · Jupyter Notebook · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/real_estate_ml) · [官网](https://www.coursera.org/learn/ai-debugging?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=real_estate_ml) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **房地产数据的机器学习教学 notebooks（Jupyter/Plotly/Zillow）**
 

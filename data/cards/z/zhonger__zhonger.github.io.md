@@ -1,6 +1,6 @@
 # zhonger/zhonger.github.io
 
-⭐ 10 · Ruby · CC-BY-SA-4.0 · 推送 2026-09-09 · [GitHub](https://github.com/zhonger/zhonger.github.io) · [官网](https://lisz.me) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **个人技术博客源码仓库：多节点托管的前端/后端/机器学习文章**
 
@@ -11,7 +11,7 @@ zhonger 的个人博客站点源码，基于 Jekyll 及 jekyll-theme-H2O-ac 主�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-SA-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

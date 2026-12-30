@@ -1,6 +1,6 @@
 # M1chlCZ/nsfw_sherlock
 
-⭐ 32 · Go · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/M1chlCZ/nsfw_sherlock) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的 NSFW 图片审核 API：在自己服务器上本地检测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

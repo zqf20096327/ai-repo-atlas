@@ -1,6 +1,6 @@
 # data3oil/factory-ontology
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/data3oil/factory-ontology) · 组织维护 · 中文 README
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/data3oil/factory-ontology) · 组织维护 · 中文 README
 
 **帮中小企业把台账数据变成可自然语言问答的知识图谱**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "data3oil/factory-ontology 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-12", "2026-12-22", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-12", "2026-12-22", "2026-12-26", "2026-12-30"]
     y-axis "stars" 23 --> 27
     line [24, 25, 26, 25, 26, 26]
 ```
 
-2026-11-30 24 → 2026-12-29 26（+2）
+2026-12-01 24 → 2026-12-30 26（+2）
 
 
 ---

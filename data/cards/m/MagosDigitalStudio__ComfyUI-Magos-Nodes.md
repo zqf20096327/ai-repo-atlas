@@ -46,12 +46,12 @@ Magos Digital Studio 开发的 ComfyUI 自定义节点包，面向需要精细�
 ```mermaid
 xychart-beta
     title "MagosDigitalStudio/ComfyUI-Magos-Nodes 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-15", "2026-12-30"]
     y-axis "stars" 21 --> 25
     line [22, 23, 24, 24]
 ```
 
-2026-11-30 22 → 2026-12-29 24（+2）
+2026-12-01 22 → 2026-12-30 24（+2）
 
 
 ---

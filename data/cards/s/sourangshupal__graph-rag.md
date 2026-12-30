@@ -1,6 +1,6 @@
 # sourangshupal/graph-rag
 
-⭐ 12 · Jupyter Notebook · 推送 2026-12-13 · [GitHub](https://github.com/sourangshupal/graph-rag) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 LangChain/LlamaIndex 的 GraphRAG 教学课程**
 

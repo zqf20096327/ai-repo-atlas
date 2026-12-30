@@ -1,6 +1,6 @@
 # Das-rebel/a3m-router
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Das-rebel/a3m-router) · [官网](https://das-rebel.github.io/a3m-router/) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Das-rebel/a3m-router) · [官网](https://das-rebel.github.io/a3m-router/) · 个人维护
 
 **自托管 LLM 网关：为开发者在多个模型提供方间路由请求**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Das-rebel/a3m-router 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-30"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-30 18 → 2026-12-29 19（+1）
+2026-12-01 18 → 2026-12-30 19（+1）
 
 
 ---

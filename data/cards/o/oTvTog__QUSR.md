@@ -1,6 +1,6 @@
 # oTvTog/QUSR
 
-⭐ 18 · Python · 推送 2026-03-10 · [GitHub](https://github.com/oTvTog/QUSR) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向真实世界超分的质量感知不确定性引导扩散模型（ICASSP 2026）**
 

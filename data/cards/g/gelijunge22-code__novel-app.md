@@ -1,6 +1,6 @@
 # gelijunge22-code/novel-app
 
-⭐ 15 · Python · AGPL-3.0 · 推送 2026-09-22 · [GitHub](https://github.com/gelijunge22-code/novel-app) · 个人维护 · 中文 README
+⭐ 14 · Python · AGPL-3.0 · 推送 2026-09-22 · [GitHub](https://github.com/gelijunge22-code/novel-app) · 个人维护 · 中文 README
 
 **自托管的长篇小说 AI 写作台：多 Agent 分工写作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gelijunge22-code/novel-app 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 13 --> 16
+    line [15, 14]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-30 14（-1）
 
 
 ---

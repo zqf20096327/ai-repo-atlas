@@ -1,6 +1,6 @@
 # YerevaNN/yerevann.github.io
 
-⭐ 15 · SCSS · NOASSERTION · 推送 2026-02-26 · [GitHub](https://github.com/YerevaNN/yerevann.github.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 Jekyll/Poole 主题的机器学习研究博客站点**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

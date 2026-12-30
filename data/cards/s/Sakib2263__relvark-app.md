@@ -1,6 +1,6 @@
 # Sakib2263/relvark-app
 
-⭐ 5 · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Sakib2263/relvark-app) · [官网](https://thesakibhasan.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **一个桌面应用把多个 AI 编码模型组成团队分工跑任务**
 
@@ -11,7 +11,7 @@ Relvark 是一个桌面编排应用（前身为 Hivemind）：一个主模型把
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

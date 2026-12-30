@@ -1,6 +1,6 @@
 # instant-dev/vectors
 
-⭐ 10 · JavaScript · 推送 2026-03-12 · [GitHub](https://github.com/instant-dev/vectors) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **OpenAI 向量批量生成的 Node 工具库**
 

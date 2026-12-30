@@ -1,6 +1,6 @@
 # sturlese/numerai-signals-pipeline
 
-⭐ 27 · Python · 推送 2026-07-09 · [GitHub](https://github.com/sturlese/numerai-signals-pipeline) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **量化竞赛管道：从 Yahoo 数据造特征、训练 XGBoost 并提交 Numerai**
 

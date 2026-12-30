@@ -1,6 +1,6 @@
 # elzeerx/kunnash
 
-⭐ 14 · JavaScript · MIT · 推送 2026-08-18 · [GitHub](https://github.com/elzeerx/kunnash) · [官网](https://kunnash.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 个人 AI 工作台：在自选文件夹内运行自定义技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

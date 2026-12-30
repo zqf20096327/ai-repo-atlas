@@ -1,6 +1,6 @@
 # rse/ase
 
-⭐ 81 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/rse/ase) · [官网](https://ase.tools) · 个人维护
+⭐ 81 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/rse/ase) · [官网](https://ase.tools) · 个人维护
 
 **为 Claude Code 用户提供软件工程全生命周期的 Agentic 技能工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rse/ase 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-26", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-26", "2026-12-28", "2026-12-30"]
     y-axis "stars" 77 --> 82
     line [78, 79, 80, 81, 81]
 ```
 
-2026-11-30 78 → 2026-12-29 81（+3）
+2026-12-01 78 → 2026-12-30 81（+3）
 
 
 ---

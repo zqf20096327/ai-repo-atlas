@@ -1,6 +1,6 @@
 # qdrant/qdrant-spark
 
-⭐ 50 · Java · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/qdrant/qdrant-spark) · [官网](https://qdrant.tech/documentation/frameworks/spark/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **将 Spark DataFrame 批量写入 Qdrant 向量库的连接器**
 
@@ -11,7 +11,7 @@ Qdrant 官方维护的 Apache Spark 连接器，以 Spark 数据源（JAR 包）
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

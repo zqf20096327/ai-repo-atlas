@@ -1,6 +1,6 @@
 # OliBomby/Mapperatorinator
 
-⭐ 685 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/OliBomby/Mapperatorinator) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从歌曲频谱图自动生成 osu! 谱面并辅助检查谱面的 AI 框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

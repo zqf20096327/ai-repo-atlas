@@ -1,6 +1,6 @@
 # MiniMax-AI/vercel-minimax-ai-provider
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/MiniMax-AI/vercel-minimax-ai-provider) · [官网](https://platform.minimax.io/docs/guides/models-intro) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **为 Vercel AI SDK 接入 MiniMax 平台模型的社区 Provider**
 
@@ -11,7 +11,7 @@ MiniMax AI Provider 是 Vercel AI SDK 的社区 provider 包，以 npm 库形式
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

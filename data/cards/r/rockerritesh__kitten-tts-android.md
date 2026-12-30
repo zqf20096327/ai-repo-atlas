@@ -1,6 +1,6 @@
 # rockerritesh/kitten-tts-android
 
-⭐ 11 · Kotlin · 推送 2026-05-29 · [GitHub](https://github.com/rockerritesh/kitten-tts-android) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向雅思学习者的离线端侧朗读/口语训练 Android 应用**
 

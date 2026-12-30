@@ -1,6 +1,6 @@
 # zhiyuanjiang04/demystify-agent-skills
 
-⭐ 10 · Python · 推送 2026-08-19 · [GitHub](https://github.com/zhiyuanjiang04/demystify-agent-skills) · [官网](https://zhiyuanjiang04.github.io/demystify-agent-skills/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **研究 agent 技能何时有效、为何有效、何处失效的论文代码库**
 

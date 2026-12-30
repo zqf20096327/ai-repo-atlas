@@ -1,6 +1,6 @@
 # ogubuikeAlex/orra-rag-agent
 
-⭐ 10 · Python · 推送 2026-05-19 · [GitHub](https://github.com/ogubuikeAlex/orra-rag-agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **查询 ORRA 文档与 FAQ 的企业 RAG API 服务**
 

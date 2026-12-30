@@ -1,6 +1,6 @@
 # nguyenphuminh/catniff
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-09-18 · [GitHub](https://github.com/nguyenphuminh/catniff) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/nguyenphuminh/catniff) · 个人维护
 
 **JavaScript 的类 Torch 深度学习框架：张量、自动微分与神经网络**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nguyenphuminh/catniff 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # devswarm-ai/devswarm
 
-⭐ 147 · NOASSERTION · 推送 2026-09-24 · [GitHub](https://github.com/devswarm-ai/devswarm) · [官网](https://devswarm.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **桌面端并行运行多个 AI 编码助手的 AI 开发环境（ADE）**
 
@@ -11,7 +11,7 @@ DevSwarm 是一个 macOS/Windows 桌面应用：以 Git worktree 为每个工作
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

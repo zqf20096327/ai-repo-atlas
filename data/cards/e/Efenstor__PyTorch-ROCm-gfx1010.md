@@ -1,6 +1,6 @@
 # Efenstor/PyTorch-ROCm-gfx1010
 
-⭐ 27 · 推送 2026-05-10 · [GitHub](https://github.com/Efenstor/PyTorch-ROCm-gfx1010) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Debian 12 上为 AMD gfx1010 显卡编译 PyTorch 2.8 的指令与补丁集**
 

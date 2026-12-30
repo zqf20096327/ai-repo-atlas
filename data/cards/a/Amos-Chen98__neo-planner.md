@@ -1,6 +1,6 @@
 # Amos-Chen98/neo-planner
 
-⭐ 36 · Python · GPL-3.0 · 推送 2026-01-08 · [GitHub](https://github.com/Amos-Chen98/neo-planner) · [官网](https://yichengchen.com/publication/neo-planner) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **IROS'25 无人机导航规划器：学习初始化轨迹优化**
 
@@ -11,7 +11,7 @@ IROS'25 论文 Learning to Initialize Trajectory Optimization 的官方代码库
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

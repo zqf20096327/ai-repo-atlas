@@ -1,6 +1,6 @@
 # huggingface/discord-bots
 
-⭐ 54 · Python · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/discord-bots) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Hugging Face 官方 Discord 机器人代码集，用 Gradio Space 做 ML 后端**
 

@@ -1,6 +1,6 @@
 # YeeZTech/YeeZ-Privacy-Computing
 
-⭐ 1,059 · C++ · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/YeeZTech/YeeZ-Privacy-Computing) · [官网](http://yeez.tech) · 组织维护 · 中文 README
+⭐ 1,059 · C++ · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/YeeZTech/YeeZ-Privacy-Computing) · [官网](http://yeez.tech) · 组织维护 · 中文 README
 
 **基于可信执行环境的数据协作隐私保护中间件**
 
@@ -45,12 +45,12 @@ Fidelius 是一款围绕"数据可用不可见"理念的隐私计算中间件，
 ```mermaid
 xychart-beta
     title "YeeZTech/YeeZ-Privacy-Computing 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 1058 --> 1060
     line [1059, 1059]
 ```
 
-2026-11-30 1,059 → 2026-12-29 1,059（+0）
+2026-12-01 1,059 → 2026-12-30 1,059（+0）
 
 
 ---

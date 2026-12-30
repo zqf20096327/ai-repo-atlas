@@ -1,6 +1,6 @@
 # brian-j-smith/MachineShop
 
-⭐ 61 · R · 推送 2026-04-08 · [GitHub](https://github.com/brian-j-smith/MachineShop) · [官网](https://brian-j-smith.github.io/MachineShop/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 语言机器学习元包：统一接口做模型拟合与预测**
 

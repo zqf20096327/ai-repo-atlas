@@ -1,6 +1,6 @@
 # ANative-Lab/OPTHarness
 
-⭐ 30 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ANative-Lab/OPTHarness) · 组织维护
+⭐ 31 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ANative-Lab/OPTHarness) · 组织维护
 
 **构建、评测与优化任务专用 LLM agent harness 的模块化框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ANative-Lab/OPTHarness 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 15 --> 31
-    line [16, 21, 27, 30, 30]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 15 --> 32
+    line [16, 21, 27, 30, 31]
 ```
 
-2026-12-25 16 → 2026-12-29 30（+14）
+2026-12-25 16 → 2026-12-30 31（+15）
 
 
 ---

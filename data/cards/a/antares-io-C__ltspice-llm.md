@@ -1,6 +1,6 @@
 # antares-io-C/ltspice-llm
 
-⭐ 33 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/antares-io-C/ltspice-llm) · [官网](https://pypi.org/project/ltspice-llm/) · 个人维护
+⭐ 34 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/antares-io-C/ltspice-llm) · [官网](https://pypi.org/project/ltspice-llm/) · 个人维护
 
 **让 LLM/Python 以 JSON 摘要方式驱动 LTspice 电路仿真**
 
@@ -48,12 +48,12 @@ Python 库，以无头方式运行 LTspice，读取 .meas 测量值、工作点�
 ```mermaid
 xychart-beta
     title "antares-io-C/ltspice-llm 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-21", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-21", "2026-12-24", "2026-12-30"]
     y-axis "stars" 17 --> 35
-    line [18, 25, 27, 28, 30, 29, 33, 34, 33, 33]
+    line [18, 25, 27, 28, 30, 29, 33, 34, 33, 34]
 ```
 
-2026-11-30 18 → 2026-12-29 33（+15）
+2026-12-01 18 → 2026-12-30 34（+16）
 
 
 ---

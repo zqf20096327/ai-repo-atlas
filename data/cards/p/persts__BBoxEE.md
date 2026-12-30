@@ -1,6 +1,6 @@
 # persts/BBoxEE
 
-⭐ 22 · Python · GPL-3.0 · 推送 2026-03-17 · [GitHub](https://github.com/persts/BBoxEE) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **边界框标注与导出工具，面向目标检测训练数据制作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

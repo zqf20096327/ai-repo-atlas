@@ -1,6 +1,6 @@
 # KwanWaiPang/Awesome-3DGS-SLAM
 
-⭐ 303 · 推送 2026-02-18 · [GitHub](https://github.com/KwanWaiPang/Awesome-3DGS-SLAM) · [官网](https://kwanwaipang.github.io/3DGS-SLAM/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **3DGS SLAM 论文与资源策展清单（图像/事件/激光雷达）**
 

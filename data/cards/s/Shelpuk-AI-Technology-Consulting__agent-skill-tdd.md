@@ -1,6 +1,6 @@
 # Shelpuk-AI-Technology-Consulting/agent-skill-tdd
 
-⭐ 33 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/Shelpuk-AI-Technology-Consulting/agent-skill-tdd) · [官网](https://www.shelpuk.com) · 组织维护
+⭐ 34 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/Shelpuk-AI-Technology-Consulting/agent-skill-tdd) · [官网](https://www.shelpuk.com) · 组织维护
 
 **面向 AI 编程代理的 TDD 与需求纪律技能（SKILL.md）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Shelpuk-AI-Technology-Consulting/agent-skill-tdd 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34]
 ```
 
-2026-11-30 32 → 2026-12-29 33（+1）
+2026-12-01 32 → 2026-12-30 34（+2）
 
 
 ---

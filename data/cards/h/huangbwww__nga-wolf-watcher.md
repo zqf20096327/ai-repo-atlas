@@ -1,6 +1,6 @@
 # huangbwww/nga-wolf-watcher
 
-⭐ 64 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/huangbwww/nga-wolf-watcher) · [官网](https://github.com/huangbwww/nga-wolf-watcher/releases/latest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **NGA 回复监听推送工具，附股票看板与可选本地 AI Agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # SoDevLog/PyTrading
 
-⭐ 14 · Python · 推送 2026-12-17 · [GitHub](https://github.com/SoDevLog/PyTrading) · [官网](https://www.trading-et-data-analyses.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给交易者的 Python 技术分析与量化交易平台**
 

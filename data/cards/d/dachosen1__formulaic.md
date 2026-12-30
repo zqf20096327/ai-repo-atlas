@@ -1,6 +1,6 @@
 # dachosen1/formulaic
 
-⭐ 10 · R · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/dachosen1/formulaic) · [官网](https://dachosen1.github.io/formulaic/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 用户动态生成公式对象并做质量检查的 R 包**
 
@@ -11,7 +11,7 @@ formulaic 是一个发布于 CRAN 的 R 包，用于以编程方式动态生成�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

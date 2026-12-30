@@ -1,6 +1,6 @@
 # ismavetedessbessel746-web/coregold-usdt-vcc-anthropic-claude-conjectures-frozen-card-refunds
 
-⭐ 22 · 推送 2026-12-22 · [GitHub](https://github.com/ismavetedessbessel746-web/coregold-usdt-vcc-anthropic-claude-conjectures-frozen-card-refunds) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 31 · 推送 2026-12-22 · [GitHub](https://github.com/ismavetedessbessel746-web/coregold-usdt-vcc-anthropic-claude-conjectures-frozen-card-refunds) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向新手的 CoreGold 虚拟卡订阅支付与退款教程**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ismavetedessbessel746-web/coregold-usdt-vcc-anthropic-claude-conjectures-frozen-card-refunds 星数(近 4 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 3 --> 23
-    line [4, 20, 22, 22]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 2 --> 33
+    line [4, 20, 22, 31]
 ```
 
-2026-12-23 4 → 2026-12-29 22（+18）
+2026-12-23 4 → 2026-12-30 31（+27）
 
 
 ---

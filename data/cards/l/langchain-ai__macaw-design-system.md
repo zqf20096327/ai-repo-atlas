@@ -1,6 +1,6 @@
 # langchain-ai/macaw-design-system
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/langchain-ai/macaw-design-system) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LangChain 产品套件的共享 UI 设计系统，含组件与 agent 脚手架 CLI**
 
@@ -11,7 +11,7 @@ LangChain 官方的共享设计系统，包含 React 组件库（@langchain/maca
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

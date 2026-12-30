@@ -1,6 +1,6 @@
 # alexshtf/torchcurves
 
-⭐ 76 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/alexshtf/torchcurves) · [官网](https://torchcurves.readthedocs.io/en/stable/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 PyTorch 开发者的可微参数曲线库（B样条/勒让德）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Time-MoE/Time-MoE
 
-⭐ 1,017 · Python · Apache-2.0 · 推送 2026-03-21 · [GitHub](https://github.com/Time-MoE/Time-MoE) · [官网](https://arxiv.org/abs/2409.16040) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **十亿参数级时序基础模型（MoE 架构）官方实现，用于时序预测**
 
@@ -11,7 +11,7 @@ ICLR 2025 Spotlight 论文 Time-MoE 的官方代码：提供 decoder-only、混�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

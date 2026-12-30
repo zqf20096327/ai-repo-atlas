@@ -1,6 +1,6 @@
 # ultralytics/wave
 
-⭐ 97 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/wave) · [官网](https://ultralytics.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **粒子物理探测器的深度学习波形信号读出与重建库**
 
@@ -11,7 +11,7 @@ Ultralytics WAVE（Waveform Vector Exploitation）为全波形飞行时间粒子
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

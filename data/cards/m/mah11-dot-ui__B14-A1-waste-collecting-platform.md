@@ -1,6 +1,6 @@
 # mah11-dot-ui/B14-A1-waste-collecting-platform
 
-⭐ 34 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/mah11-dot-ui/B14-A1-waste-collecting-platform) · [官网](https://waste-collecting-platform-client.vercel.app) · 个人维护
+⭐ 38 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/mah11-dot-ui/B14-A1-waste-collecting-platform) · [官网](https://waste-collecting-platform-client.vercel.app) · 个人维护
 
 **面向家庭/企业的垃圾分类回收预约与运营管理平台**
 
@@ -46,12 +46,12 @@ Next.js + Express + MongoDB 的全栈垃圾回收平台，按客户、操作员�
 ```mermaid
 xychart-beta
     title "mah11-dot-ui/B14-A1-waste-collecting-platform 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 11 --> 36
-    line [13, 30, 34, 34]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 11 --> 40
+    line [13, 30, 34, 38]
 ```
 
-2026-12-26 13 → 2026-12-29 34（+21）
+2026-12-26 13 → 2026-12-30 38（+25）
 
 
 ---

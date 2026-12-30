@@ -1,6 +1,6 @@
 # Azure-Samples/aisearch-openai-rag-audio
 
-⭐ 567 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Azure-Samples/aisearch-openai-rag-audio) · [官网](https://azure.microsoft.com/products/search) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **语音 RAG 应用示例：GPT-4o Realtime 语音问答结合 Azure AI Search**
 
@@ -11,7 +11,7 @@ Azure-Samples 维护的 VoiceRAG 模式示例应用：浏览器采集语音输�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

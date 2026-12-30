@@ -1,6 +1,6 @@
 # NguyenTriBaoThang/SafeHome3DAI
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/NguyenTriBaoThang/SafeHome3DAI) · [官网](https://nguyentribaothang.github.io/SafeHome3DAI/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向老年人居家跌倒风险评估的 AI 视觉与 3D 数字孪生平台**
 
@@ -11,7 +11,7 @@ Next.js 15 + Three.js 构建的 Web 应用，将居家跌倒风险管理组织�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

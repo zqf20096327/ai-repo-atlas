@@ -1,6 +1,6 @@
 # SamarthY06/OpenValet
 
-⭐ 17 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SamarthY06/OpenValet) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用自己的 Claude 登录在 Mac 上运行的语音/WhatsApp 智能助手**
 
@@ -11,7 +11,7 @@ OpenValet 是一个开源的 macOS 语音助手：唤醒词、语音识别、结
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # condense-chat/dense
 
-⭐ 16 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/condense-chat/dense) · [官网](https://condense.chat) · 组织维护
+⭐ 16 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/condense-chat/dense) · [官网](https://condense.chat) · 组织维护
 
 **给 Claude Code/Codex 等 coding agent 压缩上下文、省 token 的 CLI 代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "condense-chat/dense 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # cobusgreyling/recollect
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-06-13 · [GitHub](https://github.com/cobusgreyling/recollect) · [官网](https://cobusgreyling.github.io/recollect/) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-06-13 · [GitHub](https://github.com/cobusgreyling/recollect) · [官网](https://cobusgreyling.github.io/recollect/) · 个人维护
 
 **为 AI agent 提供自托管长期记忆层的 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cobusgreyling/recollect 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-30 11（+1）
 
 
 ---

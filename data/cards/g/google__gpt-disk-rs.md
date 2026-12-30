@@ -1,6 +1,6 @@
 # google/gpt-disk-rs
 
-⭐ 75 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/google/gpt-disk-rs) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **解析与读写 GPT（GUID 分区表）磁盘数据的 Rust no_std 库**
 
@@ -11,7 +11,7 @@ Google 名下个人维护性质仓库（非官方 Google 项目），包含三�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Bhushan2318/sih-main
 
-⭐ 10 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Bhushan2318/sih-main) · [官网](https://sanket-a0dd.onrender.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向印度 666 个区县的中期天气预报失误概率预测系统**
 
@@ -11,7 +11,7 @@ SIH 2026 赛题（MoES）的参赛项目：对 NOAA GEFS 预报，逐区县、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

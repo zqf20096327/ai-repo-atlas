@@ -1,6 +1,6 @@
 # joyzhang14-14/STBLarge
 
-⭐ 174 · Cuda · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/joyzhang14-14/STBLarge) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在小内存机器上运行大模型的 SSD 流式推理引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

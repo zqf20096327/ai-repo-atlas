@@ -1,6 +1,6 @@
 # qdrant/qdrant-markdown-indexer
 
-⭐ 10 · Python · 推送 2026-06-10 · [GitHub](https://github.com/qdrant/qdrant-markdown-indexer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 Markdown 文档经 OpenAI 嵌入索引到 Qdrant 的管道**
 

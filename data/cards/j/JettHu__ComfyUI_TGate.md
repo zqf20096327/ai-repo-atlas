@@ -1,6 +1,6 @@
 # JettHu/ComfyUI_TGate
 
-⭐ 100 · Python · GPL-3.0 · 推送 2026-01-06 · [GitHub](https://github.com/JettHu/ComfyUI_TGate) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 ComfyUI 用户的 T-GATE 加速插件：为扩散模型生成提速 10%-50%**
 
@@ -11,7 +11,7 @@ T-GATE 算法在 ComfyUI 中的节点化实现：通过缓存 cross-attention �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

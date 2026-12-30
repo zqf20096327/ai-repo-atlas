@@ -1,6 +1,6 @@
 # rhysdg/vision-at-a-clip
 
-⭐ 51 · Jupyter Notebook · 推送 2026-05-20 · [GitHub](https://github.com/rhysdg/vision-at-a-clip) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 ONNX/TensorRT 版 CLIP/SigLIP/GroundingDINO/SAM 推理工具集**
 

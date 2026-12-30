@@ -1,6 +1,6 @@
 # NoobBandi/Prism
 
-⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/NoobBandi/Prism) · 个人维护 · 中文 README
+⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/NoobBandi/Prism) · 个人维护 · 中文 README
 
 **桌面 AI 编程 agent：Rust 引擎+Tauri 2，接入自选模型读写运行代码**
 
@@ -46,12 +46,12 @@ Prism 是一个桌面 agentic 开发环境（ADE），以 Rust agent 引擎嵌�
 ```mermaid
 xychart-beta
     title "NoobBandi/Prism 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-26", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-26 3 → 2026-12-29 3（+0）
+2026-12-26 3 → 2026-12-30 4（+1）
 
 
 ---

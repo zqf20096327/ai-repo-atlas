@@ -1,6 +1,6 @@
 # AEON-7/Qwen3.6-35B-A3B-heretic-NVFP4-DFlash
 
-⭐ 155 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/AEON-7/Qwen3.6-35B-A3B-heretic-NVFP4-DFlash) · [官网](https://huggingface.co/AEON-7/Qwen3.6-35B-A3B-heretic-NVFP4) · 个人维护
+⭐ 156 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/AEON-7/Qwen3.6-35B-A3B-heretic-NVFP4-DFlash) · [官网](https://huggingface.co/AEON-7/Qwen3.6-35B-A3B-heretic-NVFP4) · 个人维护
 
 **在 DGX Spark 上部署 Qwen3.6-35B NVFP4 模型的 vLLM 镜像与指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AEON-7/Qwen3.6-35B-A3B-heretic-NVFP4-DFlash 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 151 --> 156
-    line [153, 152, 153, 154, 155, 155]
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 151 --> 157
+    line [153, 152, 153, 154, 155, 156]
 ```
 
-2026-12-16 153 → 2026-12-29 155（+2）
+2026-12-16 153 → 2026-12-30 156（+3）
 
 
 ---

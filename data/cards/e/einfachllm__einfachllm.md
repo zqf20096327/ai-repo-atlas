@@ -1,6 +1,6 @@
 # einfachllm/einfachllm
 
-⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/einfachllm/einfachllm) · [官网](https://einfachllm.github.io/einfachllm/) · 组织维护
+⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/einfachllm/einfachllm) · [官网](https://einfachllm.github.io/einfachllm/) · 组织维护
 
 **给企业团队提供 AI 流量统一入口的自托管网关**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "einfachllm/einfachllm 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-25 4 → 2026-12-29 4（+0）
+2026-12-25 4 → 2026-12-30 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # llm-d/llm-d-kv-cache
 
-⭐ 201 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/llm-d/llm-d-kv-cache) · [官网](https://www.llm-d.ai) · 组织维护
+⭐ 201 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/llm-d/llm-d-kv-cache) · [官网](https://www.llm-d.ai) · 组织维护
 
 **vLLM 平台的分布式 KV 缓存调度与卸载库**
 
@@ -45,12 +45,12 @@ llm-d 项目下的可插拔库集合，面向基于 vLLM 的推理服务平台�
 ```mermaid
 xychart-beta
     title "llm-d/llm-d-kv-cache 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-30"]
     y-axis "stars" 199 --> 202
     line [200, 201, 201]
 ```
 
-2026-11-30 200 → 2026-12-29 201（+1）
+2026-12-01 200 → 2026-12-30 201（+1）
 
 
 ---

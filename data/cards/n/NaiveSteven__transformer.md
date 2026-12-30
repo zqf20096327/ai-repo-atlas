@@ -1,6 +1,6 @@
 # NaiveSteven/transformer
 
-⭐ 14 · TypeScript · 推送 2026-04-10 · [GitHub](https://github.com/NaiveSteven/transformer) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地 AI 实时对话翻译桌面应用：离线语音转写与互译**
 

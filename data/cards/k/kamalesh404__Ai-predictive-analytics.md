@@ -1,6 +1,6 @@
 # kamalesh404/Ai-predictive-analytics
 
-⭐ 16 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/kamalesh404/Ai-predictive-analytics) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **表格数据预测分析平台：训练模型并通过 CLI/API/网页提供预测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

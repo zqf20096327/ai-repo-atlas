@@ -1,6 +1,6 @@
 # rvandewater/YAIB
 
-⭐ 117 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rvandewater/YAIB) · [官网](http://www.rpvandewater.com/YAIB/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向研究者的 ICU 临床预测实验标准化基准框架**
 
@@ -11,7 +11,7 @@ YAIB 是一个在 ICU 及其他 EHR 数据上开展临床机器学习实验的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

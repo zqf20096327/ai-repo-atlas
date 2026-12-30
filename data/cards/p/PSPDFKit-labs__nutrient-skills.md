@@ -1,6 +1,6 @@
 # PSPDFKit-labs/nutrient-skills
 
-⭐ 18 · Python · 推送 2026-12-24 · [GitHub](https://github.com/PSPDFKit-labs/nutrient-skills) · [官网](https://www.nutrient.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 AI agent 使用 Nutrient 文档 API/SDK 的技能包**
 

@@ -1,6 +1,6 @@
 # vultur/comfyui-workflow
 
-⭐ 11 · 推送 2026-05-16 · [GitHub](https://github.com/vultur/comfyui-workflow) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 ComfyUI 用户整理的图像生成工作流模板与安装教程集**
 

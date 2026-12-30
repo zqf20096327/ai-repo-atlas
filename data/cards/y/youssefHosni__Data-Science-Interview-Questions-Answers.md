@@ -1,6 +1,6 @@
 # youssefHosni/Data-Science-Interview-Questions-Answers
 
-⭐ 5,923 · 推送 2026-12-25 · [GitHub](https://github.com/youssefHosni/Data-Science-Interview-Questions-Answers) · [官网](https://todatabeyond.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **数据科学求职者：面试问答清单按六大类整理**
 

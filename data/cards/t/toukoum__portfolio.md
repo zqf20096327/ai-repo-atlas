@@ -1,6 +1,6 @@
 # toukoum/portfolio
 
-⭐ 286 · TypeScript · 推送 2026-11-09 · [GitHub](https://github.com/toukoum/portfolio) · [官网](https://toukoum.fr) · 个人维护
+⭐ 285 · TypeScript · 推送 2026-11-09 · [GitHub](https://github.com/toukoum/portfolio) · [官网](https://toukoum.fr) · 个人维护
 
 **对话式 AI 个人作品集：访客提问，AI 头像即时回答**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "toukoum/portfolio 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 285 --> 287
-    line [286, 286]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 284 --> 287
+    line [286, 285]
 ```
 
-2026-11-30 286 → 2026-12-29 286（+0）
+2026-12-01 286 → 2026-12-30 285（-1）
 
 
 ---

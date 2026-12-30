@@ -1,6 +1,6 @@
 # epfml/llm-optimizer-benchmark
 
-⭐ 63 · Python · Apache-2.0 · 推送 2026-05-03 · [GitHub](https://github.com/epfml/llm-optimizer-benchmark) · [官网](https://arxiv.org/abs/2509.01440) · 组织维护
+⭐ 64 · Python · Apache-2.0 · 推送 2026-05-03 · [GitHub](https://github.com/epfml/llm-optimizer-benchmark) · [官网](https://arxiv.org/abs/2509.01440) · 组织维护
 
 **LLM 预训练优化器基准评测代码库（附论文）**
 
@@ -46,12 +46,12 @@ EPFL 团队发布的 LLM 预训练优化器评测代码库，基于 nanoGPT 扩�
 ```mermaid
 xychart-beta
     title "epfml/llm-optimizer-benchmark 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 62 --> 64
-    line [63, 63]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 62 --> 65
+    line [63, 64]
 ```
 
-2026-11-30 63 → 2026-12-29 63（+0）
+2026-12-01 63 → 2026-12-30 64（+1）
 
 
 ---

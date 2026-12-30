@@ -1,6 +1,6 @@
 # yuhp/opencode-models-discovery
 
-⭐ 251 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yuhp/opencode-models-discovery) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 OpenCode 动态发现 OpenAI 兼容服务商模型的插件**
 
@@ -11,7 +11,7 @@ OpenCode 插件：查询服务商的 /v1/models 端点，应用可选过滤器�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

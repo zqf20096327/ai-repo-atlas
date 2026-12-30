@@ -1,6 +1,6 @@
 # hassanrrraza/crowd-analysis-yolo
 
-⭐ 20 · Jupyter Notebook · 推送 2026-05-14 · [GitHub](https://github.com/hassanrrraza/crowd-analysis-yolo) · [官网](https://ieeexplore.ieee.org/document/11204071) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 YOLOv8 的公交站人群检测计数系统，附论文**
 

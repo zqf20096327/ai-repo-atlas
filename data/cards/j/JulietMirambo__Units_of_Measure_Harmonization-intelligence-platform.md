@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JulietMirambo/Units_of_Measure_Harmonization-intelligence-platform 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 731 --> 733
     line [732, 732]
 ```
 
-2026-11-30 732 → 2026-12-29 732（+0）
+2026-12-01 732 → 2026-12-30 732（+0）
 
 
 ---

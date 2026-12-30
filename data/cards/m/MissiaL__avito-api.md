@@ -1,6 +1,6 @@
 # MissiaL/avito-api
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-10-18 · [GitHub](https://github.com/MissiaL/avito-api) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 AI agent 操作 Avito Business API 的技能包（SKILL.md+OpenAPI 快照）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

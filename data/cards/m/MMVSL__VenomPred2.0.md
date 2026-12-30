@@ -1,6 +1,6 @@
 # MMVSL/VenomPred2.0
 
-⭐ 11 · 推送 2026-07-07 · [GitHub](https://github.com/MMVSL/VenomPred2.0) · [官网](http://www.mmvsl.it/wp/venompred2/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **小分子毒理学性质的机器学习预测平台**
 

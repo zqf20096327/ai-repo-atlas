@@ -1,6 +1,6 @@
 # williamkgmartin/ruskinfer
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/williamkgmartin/ruskinfer) · [官网](https://pypi.org/project/ruskinfer/) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/williamkgmartin/ruskinfer) · [官网](https://pypi.org/project/ruskinfer/) · 个人维护
 
 **低显存 MoE 推理引擎：在 6-8GB 显卡上服务 GGUF LoRA 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "williamkgmartin/ruskinfer 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-25 4 → 2026-12-29 4（+0）
+2026-12-25 4 → 2026-12-30 4（+0）
 
 
 ---

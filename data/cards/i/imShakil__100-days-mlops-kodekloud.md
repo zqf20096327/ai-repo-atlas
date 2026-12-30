@@ -1,6 +1,6 @@
 # imShakil/100-days-mlops-kodekloud
 
-⭐ 16 · Python · GPL-3.0 · 推送 2026-08-11 · [GitHub](https://github.com/imShakil/100-days-mlops-kodekloud) · [官网](http://mhosen.com/100-days-mlops-kodekloud/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **KodeKloud 100 天 MLOps 挑战的代码与解答仓库**
 
@@ -11,7 +11,7 @@ KodeKloud 100 Days of MLOps 课程的配套仓库，收录 100 个按天递进�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

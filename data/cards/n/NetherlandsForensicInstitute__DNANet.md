@@ -1,6 +1,6 @@
 # NetherlandsForensicInstitute/DNANet
 
-⭐ 13 · Python · EUPL-1.2 · 推送 2026-11-29 · [GitHub](https://github.com/NetherlandsForensicInstitute/DNANet) · [官网](https://dnanet.readthedocs.io/en/latest/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **法医 DNA 图谱深度学习分析工具包：解析 EPG 并调用等位基因**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | EUPL-1.2 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

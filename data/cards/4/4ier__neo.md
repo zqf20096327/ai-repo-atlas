@@ -1,6 +1,6 @@
 # 4ier/neo
 
-⭐ 757 · JavaScript · 推送 2026-04-28 · [GitHub](https://github.com/4ier/neo) · [官网](https://github.com/4ier/neo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把任意网页应用变成 API：Chrome 扩展捕获请求供 AI 重放**
 

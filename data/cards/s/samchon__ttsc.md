@@ -1,6 +1,6 @@
 # samchon/ttsc
 
-⭐ 371 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/samchon/ttsc) · [官网](https://ttsc.dev/) · 个人维护
+⭐ 373 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/samchon/ttsc) · [官网](https://ttsc.dev/) · 个人维护
 
 **TypeScript 工具链：tsc 替代品，含类型检查执行、lint、证据图与 MCP 代码图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "samchon/ttsc 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-29"]
-    y-axis "stars" 367 --> 373
-    line [368, 370, 371, 372, 371, 371]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-30"]
+    y-axis "stars" 367 --> 374
+    line [368, 370, 371, 372, 371, 373]
 ```
 
-2026-11-30 368 → 2026-12-29 371（+3）
+2026-12-01 368 → 2026-12-30 373（+5）
 
 
 ---

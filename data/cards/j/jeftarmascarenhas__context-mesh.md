@@ -1,6 +1,6 @@
 # jeftarmascarenhas/context-mesh
 
-⭐ 40 · MIT · 推送 2026-01-27 · [GitHub](https://github.com/jeftarmascarenhas/context-mesh) · [官网](https://context-mesh.org) · 个人维护
+⭐ 41 · MIT · 推送 2026-01-27 · [GitHub](https://github.com/jeftarmascarenhas/context-mesh) · [官网](https://context-mesh.org) · 个人维护
 
 **AI 辅助开发的三步上下文管理框架：Intent→Build→Learn**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jeftarmascarenhas/context-mesh 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 39 --> 42
+    line [40, 41]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-30 41（+1）
 
 
 ---

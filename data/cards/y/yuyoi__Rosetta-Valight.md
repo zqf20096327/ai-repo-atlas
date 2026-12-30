@@ -1,6 +1,6 @@
 # yuyoi/Rosetta-Valight
 
-⭐ 7 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yuyoi/Rosetta-Valight) · [官网](https://yuyoi.github.io/Rosetta-Valight/) · 个人维护
+⭐ 8 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yuyoi/Rosetta-Valight) · [官网](https://yuyoi.github.io/Rosetta-Valight/) · 个人维护
 
 **为 AMD RX470/580 矿卡加速 llama.cpp 推理的 Vulkan 内核补丁**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yuyoi/Rosetta-Valight 星数(近 6 点)"
-    x-axis ["2026-12-10", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 5, 6, 7, 7]
+    x-axis ["2026-12-10", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 5, 6, 7, 8]
 ```
 
-2026-12-10 3 → 2026-12-29 7（+4）
+2026-12-10 3 → 2026-12-30 8（+5）
 
 
 ---

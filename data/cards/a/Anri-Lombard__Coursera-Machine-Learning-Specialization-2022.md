@@ -1,6 +1,6 @@
 # Anri-Lombard/Coursera-Machine-Learning-Specialization-2022
 
-⭐ 55 · Jupyter Notebook · 推送 2026-12-04 · [GitHub](https://github.com/Anri-Lombard/Coursera-Machine-Learning-Specialization-2022) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学习者的吴恩达 2022 机器学习专项课程笔记**
 

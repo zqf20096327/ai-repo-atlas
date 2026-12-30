@@ -1,6 +1,6 @@
 # yaxan/Naruto_Handsign_Classification
 
-⭐ 39 · Python · 推送 2026-10-13 · [GitHub](https://github.com/yaxan/Naruto_Handsign_Classification) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **识别火影忍者结印手势的迁移学习图像分类项目**
 

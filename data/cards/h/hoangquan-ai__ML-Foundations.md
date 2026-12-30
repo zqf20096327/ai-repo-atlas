@@ -1,6 +1,6 @@
 # hoangquan-ai/ML-Foundations
 
-⭐ 7 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hoangquan-ai/ML-Foundations) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hoangquan-ai/ML-Foundations) · 个人维护
 
 **用 Python/NumPy 从零实现 ML 算法的学习仓库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "hoangquan-ai/ML-Foundations 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 5 --> 8
-    line [6, 7, 7]
+    x-axis ["2026-12-21", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 8]
 ```
 
-2026-12-21 6 → 2026-12-29 7（+1）
+2026-12-21 6 → 2026-12-30 8（+2）
 
 
 ---

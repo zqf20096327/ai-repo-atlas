@@ -1,6 +1,6 @@
 # enthropy7/YSCV
 
-⭐ 64 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/enthropy7/YSCV) · 个人维护
+⭐ 64 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/enthropy7/YSCV) · 个人维护
 
 **面向边缘设备的 Rust ONNX 计算机视觉推理框架**
 
@@ -46,12 +46,12 @@ YSCV 是一组 Rust crate 工作区，直接在 Rust 中运行 ONNX 模型，CPU
 ```mermaid
 xychart-beta
     title "enthropy7/YSCV 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
     y-axis "stars" 62 --> 65
     line [63, 64, 64]
 ```
 
-2026-11-30 63 → 2026-12-29 64（+1）
+2026-12-01 63 → 2026-12-30 64（+1）
 
 
 ---

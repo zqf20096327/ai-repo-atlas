@@ -1,6 +1,6 @@
 # romiluz13/agent_with_memory
 
-⭐ 19 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/romiluz13/agent_with_memory) · [官网](https://romiluz13.github.io/agent_with_memory/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/romiluz13/agent_with_memory) · [官网](https://romiluz13.github.io/agent_with_memory/) · 个人维护
 
 **给 LangChain agent 加可查看、更正、删除的用户记忆库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "romiluz13/agent_with_memory 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-12-28 19 → 2026-12-29 19（+0）
+2026-12-28 19 → 2026-12-30 20（+1）
 
 
 ---

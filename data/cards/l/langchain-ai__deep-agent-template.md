@@ -1,6 +1,6 @@
 # langchain-ai/deep-agent-template
 
-⭐ 22 · Python · 推送 2026-12-22 · [GitHub](https://github.com/langchain-ai/deep-agent-template) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **开发者部署 deep agent 的 LangGraph 项目模板**
 

@@ -1,6 +1,6 @@
 # data-infra/cube-studio
 
-⭐ 2,671 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/data-infra/cube-studio) · [官网](https://cubestudio.vip) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向企业私有化部署的一站式云原生 AI/MLOps/MaaS 平台**
 
@@ -11,7 +11,7 @@ CubeStudio 是基于 Kubernetes 的开源 AI 平台，覆盖从数据管理、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

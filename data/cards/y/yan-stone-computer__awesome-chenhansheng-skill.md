@@ -1,6 +1,6 @@
 # yan-stone-computer/awesome-chenhansheng-skill
 
-⭐ 24 · CSS · MIT · 推送 2026-12-27 · [GitHub](https://github.com/yan-stone-computer/awesome-chenhansheng-skill) · [官网](https://yan-stone-computer.github.io/awesome-chenhansheng-skill/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把小说角色提炼成 45 维技能包，供 AI 智能体加载并附体对话**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

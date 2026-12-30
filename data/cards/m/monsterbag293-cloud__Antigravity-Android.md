@@ -1,6 +1,6 @@
 # monsterbag293-cloud/Antigravity-Android
 
-⭐ 44 · Kotlin · 推送 2026-12-27 · [GitHub](https://github.com/monsterbag293-cloud/Antigravity-Android) · [官网](https://github.com/monsterbag293-cloud/Antigravity-Android/releases) · 个人维护
+⭐ 43 · Kotlin · 推送 2026-12-27 · [GitHub](https://github.com/monsterbag293-cloud/Antigravity-Android) · [官网](https://github.com/monsterbag293-cloud/Antigravity-Android/releases) · 个人维护
 
 **在 Android 本地运行 Google Antigravity 智能体工作区的非官方移植**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "monsterbag293-cloud/Antigravity-Android 星数(近 17 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-30"]
     y-axis "stars" 14 --> 47
-    line [16, 17, 24, 25, 27, 29, 30, 31, 33, 36, 37, 40, 43, 44, 45, 44, 44]
+    line [16, 17, 24, 25, 27, 29, 30, 31, 33, 36, 37, 40, 43, 44, 45, 44, 43]
 ```
 
-2026-11-30 16 → 2026-12-29 44（+28）
+2026-12-01 16 → 2026-12-30 43（+27）
 
 
 ---

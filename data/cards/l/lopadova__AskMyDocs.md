@@ -1,6 +1,6 @@
 # lopadova/AskMyDocs
 
-⭐ 10 · PHP · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lopadova/AskMyDocs) · [官网](https://askmydocs.padosoft.com) · 组织维护
+⭐ 10 · PHP · MIT · 推送 2026-12-28 · [GitHub](https://github.com/lopadova/AskMyDocs) · [官网](https://askmydocs.padosoft.com) · 组织维护
 
 **可自托管的企业知识 AI hub：RAG+知识图谱问答**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lopadova/AskMyDocs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-30 10（+0）
 
 
 ---

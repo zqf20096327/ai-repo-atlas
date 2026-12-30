@@ -1,6 +1,6 @@
 # GiacomoSaccaggi/Recycling-bin
 
-⭐ 10 · HTML · 推送 2026-05-21 · [GitHub](https://github.com/GiacomoSaccaggi/Recycling-bin) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 ML/DL 自动垃圾分类的研究项目，含机器人与实体分类桶**
 

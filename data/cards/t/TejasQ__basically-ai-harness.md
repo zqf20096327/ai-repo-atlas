@@ -1,6 +1,6 @@
 # TejasQ/basically-ai-harness
 
-⭐ 214 · TypeScript · MIT · 推送 2026-09-15 · [GitHub](https://github.com/TejasQ/basically-ai-harness) · [官网](https://tej.as/blog/what-is-an-agent-harness) · 个人维护
+⭐ 216 · TypeScript · MIT · 推送 2026-09-15 · [GitHub](https://github.com/TejasQ/basically-ai-harness) · [官网](https://tej.as/blog/what-is-an-agent-harness) · 个人维护
 
 **教学用 TypeScript 最小实现：评测 harness 与 agent harness 各一套**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TejasQ/basically-ai-harness 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 204 --> 215
-    line [205, 206, 207, 208, 210, 211, 212, 213, 214, 214]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 204 --> 217
+    line [205, 206, 207, 208, 210, 211, 212, 213, 214, 216]
 ```
 
-2026-11-30 205 → 2026-12-29 214（+9）
+2026-12-01 205 → 2026-12-30 216（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # raullenchai/rapid-mlx-dsh-provider
 
-⭐ 67 · JavaScript · Apache-2.0 · 推送 2026-08-19 · [GitHub](https://github.com/raullenchai/rapid-mlx-dsh-provider) · [官网](https://github.com/raullenchai/Rapid-MLX) · 个人维护
+⭐ 66 · JavaScript · Apache-2.0 · 推送 2026-08-19 · [GitHub](https://github.com/raullenchai/rapid-mlx-dsh-provider) · [官网](https://github.com/raullenchai/Rapid-MLX) · 个人维护
 
 **DeepSeek Harness 的 Rapid-MLX 原生 provider 插件**
 
@@ -46,12 +46,12 @@ npm 发布的 dsh 插件，为 DeepSeek Harness 注册原生 rapid-mlx provider�
 ```mermaid
 xychart-beta
     title "raullenchai/rapid-mlx-dsh-provider 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 66 --> 68
-    line [67, 67]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 65 --> 68
+    line [67, 66]
 ```
 
-2026-11-30 67 → 2026-12-29 67（+0）
+2026-12-01 67 → 2026-12-30 66（-1）
 
 
 ---

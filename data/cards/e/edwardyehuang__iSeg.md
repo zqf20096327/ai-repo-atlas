@@ -1,6 +1,6 @@
 # edwardyehuang/iSeg
 
-⭐ 18 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/edwardyehuang/iSeg) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Keras 3 + JAX 的语义分割模型库**
 
@@ -11,7 +11,7 @@ iSeg 提供语义分割模型的训练与推理实现，支持 Modern ResNet、S
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

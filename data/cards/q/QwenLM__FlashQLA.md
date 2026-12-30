@@ -1,6 +1,6 @@
 # QwenLM/FlashQLA
 
-⭐ 802 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/QwenLM/FlashQLA) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **基于 TileLang 的线性注意力 GPU 算子库，加速 GDN 训练与推理**
 
@@ -11,7 +11,7 @@ FlashQLA 是基于 TileLang 构建的线性注意力 kernel 库，针对 GDN Chu
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

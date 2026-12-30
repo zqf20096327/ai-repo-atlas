@@ -1,6 +1,6 @@
 # Hearmeman24/comfyui-minimax
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Hearmeman24/comfyui-minimax) · [官网](https://hearmemanai.com/runpod-templates/minimax-h3/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **RunPod 模板：在 ComfyUI 中运行 MiniMax H3 视频+音频一体化生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

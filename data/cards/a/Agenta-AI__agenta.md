@@ -1,6 +1,6 @@
 # Agenta-AI/agenta
 
-⭐ 5,020 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Agenta-AI/agenta) · [官网](http://www.agenta.ai) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **团队协作构建与运行 AI agent 的开源工作区**
 
@@ -11,7 +11,7 @@ Agenta 是一个开源工作区，用户通过对话构建可自动执行工作�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

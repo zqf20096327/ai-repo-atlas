@@ -1,6 +1,6 @@
 # AgentTeam-TaichuAI/ScienceClaw
 
-⭐ 693 · Python · 推送 2026-05-09 · [GitHub](https://github.com/AgentTeam-TaichuAI/ScienceClaw) · [官网](https://scienceclaw.zidongtaichu.com/) · 组织维护 · 中文 README
+⭐ 694 · Python · 推送 2026-05-09 · [GitHub](https://github.com/AgentTeam-TaichuAI/ScienceClaw) · [官网](https://scienceclaw.zidongtaichu.com/) · 组织维护 · 中文 README
 
 **本地运行的科研 Agent 助手：Docker 沙箱内调用 1900+ 科学工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AgentTeam-TaichuAI/ScienceClaw 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-21", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 687 --> 694
-    line [688, 689, 690, 691, 692, 693, 692, 693, 693]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-21", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 687 --> 695
+    line [688, 689, 690, 691, 692, 693, 692, 693, 694]
 ```
 
-2026-11-30 688 → 2026-12-29 693（+5）
+2026-12-01 688 → 2026-12-30 694（+6）
 
 
 ---

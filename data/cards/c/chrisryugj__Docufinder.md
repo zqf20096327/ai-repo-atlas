@@ -1,6 +1,6 @@
 # chrisryugj/Docufinder
 
-⭐ 696 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/chrisryugj/Docufinder) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向韩文用户的本地文档全文搜索工具，按内容查找 HWP/PDF/Office 文件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

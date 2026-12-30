@@ -1,6 +1,6 @@
 # jazzenchen/VibeAround
 
-⭐ 542 · Rust · MIT · 推送 2026-09-05 · [GitHub](https://github.com/jazzenchen/VibeAround) · [官网](https://vibearound.ai/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AI 编码代理统一启动与远程接入中枢：多代理、API 桥接、跨端续会**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

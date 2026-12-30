@@ -1,6 +1,6 @@
 # Charlie-BU/Digital-Immortality
 
-⭐ 10 · Python · 推送 2026-06-04 · [GitHub](https://github.com/Charlie-BU/Digital-Immortality) · [官网](https://pypi.org/project/Digital-Immortality/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于结构化记忆与向量检索的数字分身 agent CLI**
 

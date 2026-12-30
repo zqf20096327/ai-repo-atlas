@@ -1,6 +1,6 @@
 # GiovanniPasq/chunky
 
-⭐ 238 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/GiovanniPasq/chunky) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地开源的 RAG 文档准备可视化工作台**
 
@@ -11,7 +11,7 @@ Chunky 是一个本地运行的文档审阅工作台：在文档进入向量库�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

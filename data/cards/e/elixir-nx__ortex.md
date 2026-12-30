@@ -1,6 +1,6 @@
 # elixir-nx/ortex
 
-⭐ 217 · Elixir · MIT · 推送 2026-11-09 · [GitHub](https://github.com/elixir-nx/ortex) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Elixir 的 ONNX Runtime 绑定：在 BEAM 应用中加载并运行 ONNX 推理**
 
@@ -11,7 +11,7 @@ Ortex 是 ONNX Runtime 的 Elixir 封装，基于 ort 实现绑定，提供模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # jimhoggey/ForzaSelfDriving-Code
 
-⭐ 13 · Python · 推送 2026-09-12 · [GitHub](https://github.com/jimhoggey/ForzaSelfDriving-Code) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Forza Horizon 3 录像上做自动驾驶感知实验的个人项目代码**
 

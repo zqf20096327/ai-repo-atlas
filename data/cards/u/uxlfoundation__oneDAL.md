@@ -1,6 +1,6 @@
 # uxlfoundation/oneDAL
 
-⭐ 656 · C++ · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/uxlfoundation/oneDAL) · [官网](http://uxlfoundation.github.io/oneDAL/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **C++/DPC++ 机器学习库：为表格数据提供 CPU/GPU 加速算法**
 
@@ -11,7 +11,7 @@ UXL Foundation 治理的 oneAPI 规范实现，提供面向表格数据的机器
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

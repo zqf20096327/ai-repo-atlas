@@ -1,6 +1,6 @@
 # browser-use/stress-tests
 
-⭐ 30 · HTML · 推送 2026-05-15 · [GitHub](https://github.com/browser-use/stress-tests) · [官网](https://browser-use.github.io/stress-tests/challenge.html) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用于评测 browser-use 的困难 Web 表单测试场景集合**
 

@@ -1,6 +1,6 @@
 # PreferredAI/tutorials
 
-⭐ 184 · Jupyter Notebook · 推送 2026-06-06 · [GitHub](https://github.com/PreferredAI/tutorials) · [官网](https://preferred.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Preferred.AI 的深度学习与推荐系统教程合集**
 

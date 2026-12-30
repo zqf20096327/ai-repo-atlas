@@ -1,6 +1,6 @@
 # icicle-lang/icicle
 
-⭐ 30 · Haskell · BSD-3-Clause · 推送 2026-01-20 · [GitHub](https://github.com/icicle-lang/icicle) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向数据科学家的流式特征工程查询语言**
 
@@ -11,7 +11,7 @@ Icicle 是一种用于特征工程与商业智能的流式查询语言（DSL）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

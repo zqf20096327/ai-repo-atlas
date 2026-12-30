@@ -1,6 +1,6 @@
 # darkzOGx/youtube-automation-agent
 
-⭐ 5,860 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/darkzOGx/youtube-automation-agent) · [官网](https://github.com/darkzOGx/youtube-automation-agent#readme) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 AI 视频生成器：从主题/文章生成带配音的 YouTube 视频**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

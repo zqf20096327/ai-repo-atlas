@@ -1,6 +1,6 @@
 # shkzhang/dsh-latex-workshop
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/shkzhang/dsh-latex-workshop) · [官网](https://shkzhang.github.io/dsh-latex-workshop/) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/shkzhang/dsh-latex-workshop) · [官网](https://shkzhang.github.io/dsh-latex-workshop/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：多文件 LaTeX 论文写作工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shkzhang/dsh-latex-workshop 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-14", "2026-12-24", "2026-12-30"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-14 3 → 2026-12-29 4（+1）
+2026-12-14 3 → 2026-12-30 4（+1）
 
 
 ---

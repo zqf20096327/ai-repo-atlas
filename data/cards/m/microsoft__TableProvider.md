@@ -1,6 +1,6 @@
 # microsoft/TableProvider
 
-⭐ 12 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/microsoft/TableProvider) · [官网](https://www.microsoft.com/en-us/research/publication/table-meets-llm-can-large-language-models-understand-structured-table-data-a-benchmark-and-empirical-study/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 LLM 的表格数据预处理与评测工具集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

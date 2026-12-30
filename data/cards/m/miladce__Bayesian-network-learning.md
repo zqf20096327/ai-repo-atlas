@@ -1,6 +1,6 @@
 # miladce/Bayesian-network-learning
 
-⭐ 10 · Jupyter Notebook · 推送 2026-05-13 · [GitHub](https://github.com/miladce/Bayesian-network-learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **学习贝叶斯网络结构的 Python 实验项目**
 

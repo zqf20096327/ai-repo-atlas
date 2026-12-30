@@ -1,6 +1,6 @@
 # greyhatguy007/greyhatguy007
 
-⭐ 11 · 推送 2026-11-22 · [GitHub](https://github.com/greyhatguy007/greyhatguy007) · [官网](https://greyhatguy007.github.io/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人 GitHub 主页的 README 配置文件**
 

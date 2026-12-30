@@ -1,6 +1,6 @@
 # alenisaw/awesome-kaz-models
 
-⭐ 40 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/alenisaw/awesome-kaz-models) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/alenisaw/awesome-kaz-models) · 个人维护
 
 **支持哈萨克语的开源 AI 模型研究级目录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alenisaw/awesome-kaz-models 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 39 --> 42
+    line [40, 41]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-30 41（+1）
 
 
 ---

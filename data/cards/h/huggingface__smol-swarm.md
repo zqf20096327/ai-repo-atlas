@@ -1,6 +1,6 @@
 # huggingface/smol-swarm
 
-⭐ 57 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/huggingface/smol-swarm) · [官网](https://huggingface.co/HuggingFaceSwarms) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 Hugging Face 上训练与评估多智能体 swarm 的配方**
 
@@ -11,7 +11,7 @@ SmolSwarm 提供一套三阶段流程：用 Legion 在 HF Sandboxes 中以基座
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

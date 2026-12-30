@@ -1,6 +1,6 @@
 # moyangzhan/langchain4j-aideepin
 
-⭐ 1,415 · Java · MIT · 推送 2026-12-25 · [GitHub](https://github.com/moyangzhan/langchain4j-aideepin) · [官网](http://www.aideepin.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向企业快速搭建智能助手的 AI 应用平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

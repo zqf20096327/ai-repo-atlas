@@ -1,6 +1,6 @@
 # lovnishverma/Slidespptspdfs
 
-⭐ 24 · Unlicense · 推送 2026-11-30 · [GitHub](https://github.com/lovnishverma/Slidespptspdfs) · [官网](https://github.com/lovnishverma/Slidespptspdfs) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **计算机与数据科学教学用幻灯片/PDF 资源合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Unlicense |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

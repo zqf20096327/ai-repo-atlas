@@ -1,6 +1,6 @@
 # rsvbitrix/openclaw-bitrix24
 
-⭐ 12 · TypeScript · 推送 2026-03-08 · [GitHub](https://github.com/rsvbitrix/openclaw-bitrix24) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把 OpenClaw AI 代理接入 Bitrix24 的渠道插件与技能**
 

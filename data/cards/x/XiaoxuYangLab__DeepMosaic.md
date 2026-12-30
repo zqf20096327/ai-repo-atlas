@@ -1,6 +1,6 @@
 # XiaoxuYangLab/DeepMosaic
 
-⭐ 60 · Python · NOASSERTION · 推送 2026-05-21 · [GitHub](https://github.com/XiaoxuYangLab/DeepMosaic) · [官网](https://www.nature.com/articles/s41587-022-01559-w) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **深度学习嵌合 SNV 分类工具：无需配对对照即可判读体细胞/生殖系嵌合变异**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

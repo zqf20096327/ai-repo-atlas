@@ -1,6 +1,6 @@
 # vLX42/movie-remake
 
-⭐ 11 · TypeScript · 推送 2026-02-23 · [GitHub](https://github.com/vLX42/movie-remake) · [官网](https://movie-remake.vlx.dk/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 ChatGPT-4 与 Stable Diffusion 生成好莱坞电影翻拍创意的 Web 演示**
 

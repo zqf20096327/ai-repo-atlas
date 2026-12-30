@@ -1,6 +1,6 @@
 # raunakpatil/smart-glasses-ai-agent
 
-⭐ 21 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/raunakpatil/smart-glasses-ai-agent) · [官网](https://raunakpatil.com/) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/raunakpatil/smart-glasses-ai-agent) · [官网](https://raunakpatil.com/) · 个人维护
 
 **Ray-Ban Meta 眼镜的开源语音 AI agent，控制电视与笔记本**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "raunakpatil/smart-glasses-ai-agent 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 12 --> 22
-    line [13, 14, 15, 16, 17, 18, 20, 21, 21]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 12 --> 23
+    line [13, 14, 15, 16, 17, 18, 20, 21, 22]
 ```
 
-2026-11-30 13 → 2026-12-29 21（+8）
+2026-12-01 13 → 2026-12-30 22（+9）
 
 
 ---

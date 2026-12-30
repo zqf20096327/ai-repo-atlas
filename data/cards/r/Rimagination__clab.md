@@ -1,6 +1,6 @@
 # Rimagination/clab
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Rimagination/clab) · [官网](https://www.clab.work/) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Rimagination/clab) · [官网](https://www.clab.work/) · 个人维护 · 中文 README
 
 **本地多 Agent 协作桌面应用：一个通讯录管理多个编码 Agent 并拉群协作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rimagination/clab 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-07", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 9
-    line [3, 4, 7, 8, 8]
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 13
+    line [3, 4, 7, 8, 12]
 ```
 
-2026-12-03 3 → 2026-12-29 8（+5）
+2026-12-03 3 → 2026-12-30 12（+9）
 
 
 ---

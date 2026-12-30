@@ -1,6 +1,6 @@
 # ClementPla/Didascalie
 
-⭐ 10 · TypeScript · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/ClementPla/Didascalie) · [官网](https://didascalie.readthedocs.io/en/latest/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给临床与科研人员的本地医学图像标注桌面工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # plainerman/DiffDock-Pocket
 
-⭐ 47 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/plainerman/DiffDock-Pocket) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **口袋级全原子分子对接扩散模型，支持侧链柔性**
 
@@ -11,7 +11,7 @@ DiffDock-Pocket 是在口袋（pocket）级别运行的全原子分子对接模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

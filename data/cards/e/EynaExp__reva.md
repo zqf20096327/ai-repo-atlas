@@ -1,6 +1,6 @@
 # EynaExp/reva
 
-⭐ 191 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/EynaExp/reva) · [官网](https://github.com/EynaExp/reva#readme) · 个人维护
+⭐ 234 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/EynaExp/reva) · [官网](https://github.com/EynaExp/reva#readme) · 个人维护
 
 **自托管逆向工程工作台：AI 分析师驱动沙箱内二进制分析**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "EynaExp/reva 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 32 --> 205
-    line [46, 72, 191, 191]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 28 --> 252
+    line [46, 72, 191, 234]
 ```
 
-2026-12-26 46 → 2026-12-29 191（+145）
+2026-12-26 46 → 2026-12-30 234（+188）
 
 
 ---

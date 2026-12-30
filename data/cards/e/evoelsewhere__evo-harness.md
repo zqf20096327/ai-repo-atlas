@@ -1,6 +1,6 @@
 # evoelsewhere/evo-harness
 
-⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/evoelsewhere/evo-harness) · [官网](https://evoelsewhere.asia) · 组织维护
+⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/evoelsewhere/evo-harness) · [官网](https://evoelsewhere.asia) · 组织维护
 
 **本地优先的 AI agent 桌面工作台：agent 写码、研究与自动化**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "evoelsewhere/evo-harness 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-30 16 → 2026-12-29 17（+1）
+2026-12-01 16 → 2026-12-30 18（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # amckenna41/pySAR
 
-⭐ 10 · Python · MIT · 推送 2026-07-25 · [GitHub](https://github.com/amckenna41/pySAR) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为蛋白质工程研究者预测蛋白序列活性值的机器学习库**
 
@@ -11,7 +11,7 @@ pySAR 是分析蛋白质序列的序列-活性关系（SAR）与序列-功能关
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # boost-R/FDboost
 
-⭐ 21 · R · 推送 2026-04-12 · [GitHub](https://github.com/boost-R/FDboost) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 包：用梯度提升拟合函数数据回归模型**
 

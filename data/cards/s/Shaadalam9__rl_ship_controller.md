@@ -1,6 +1,6 @@
 # Shaadalam9/rl_ship_controller
 
-⭐ 14 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Shaadalam9/rl_ship_controller) · [官网](https://doi.org/10.1016/j.oceaneng.2023.113937) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 DQN 训练 ASV 船舶舵角控制器实现航迹跟踪**
 
@@ -11,7 +11,7 @@ IIT Madras 海洋工程系 MAV 实验室发布的科研代码：以 KRISO 集装
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

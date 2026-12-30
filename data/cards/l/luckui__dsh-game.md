@@ -1,6 +1,6 @@
 # luckui/dsh-game
 
-⭐ 20 · TypeScript · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/luckui/dsh-game) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 AI agent 自动玩狼人杀、Minecraft 等游戏的 DSH 插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）的插件，安装后 DSH 的 agent 以「大肥鱼」�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

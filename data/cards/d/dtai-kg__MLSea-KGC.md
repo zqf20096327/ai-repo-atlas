@@ -1,6 +1,6 @@
 # dtai-kg/MLSea-KGC
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-03-18 · [GitHub](https://github.com/dtai-kg/MLSea-KGC) · [官网](http://w3id.org/mlsea) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **构建机器学习知识图谱 MLSea-KG 的资源代码与 RML 映射**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

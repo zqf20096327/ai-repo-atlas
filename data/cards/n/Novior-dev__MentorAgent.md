@@ -46,12 +46,12 @@ MentorAgent 是一个开源 .NET 库，将应用中的 C# 方法注册为 AI age
 ```mermaid
 xychart-beta
     title "Novior-dev/MentorAgent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 16（+0）
 
 
 ---

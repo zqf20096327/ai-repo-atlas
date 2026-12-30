@@ -1,6 +1,6 @@
 # AltimateAI/claude-consensus
 
-⭐ 35 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AltimateAI/claude-consensus) · [官网](https://altimate.ai/) · 组织维护
+⭐ 36 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AltimateAI/claude-consensus) · [官网](https://altimate.ai/) · 组织维护
 
 **为 Claude Code/Codex 用户提供多模型共识代码评审插件**
 
@@ -46,12 +46,12 @@ Claude Code 与 Codex 的插件，让多个 AI 模型独立评审代码、实施
 ```mermaid
 xychart-beta
     title "AltimateAI/claude-consensus 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-30 36（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # het8802/OpenNolan
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-08-19 · [GitHub](https://github.com/het8802/OpenNolan) · [官网](https://www.opennolan.com) · 个人维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-08-19 · [GitHub](https://github.com/het8802/OpenNolan) · [官网](https://www.opennolan.com) · 个人维护
 
 **开源短视频自动剪辑引擎：AI agent 生成竖版 Reels/TikTok 成片**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "het8802/OpenNolan 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-30"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21]
 ```
 
-2026-11-30 18 → 2026-12-29 20（+2）
+2026-12-01 18 → 2026-12-30 21（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # codingjoe/esupgrade
 
-⭐ 15 · JavaScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/codingjoe/esupgrade) · 个人维护
+⭐ 15 · JavaScript · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/codingjoe/esupgrade) · 个人维护
 
 **自动升级 JavaScript/TypeScript 语法以匹配 Baseline 兼容性**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "codingjoe/esupgrade 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-30 15（+0）
 
 
 ---

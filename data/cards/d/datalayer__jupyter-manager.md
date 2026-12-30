@@ -1,6 +1,6 @@
 # datalayer/jupyter-manager
 
-⭐ 17 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/datalayer/jupyter-manager) · [官网](https://jupyter-manager.datalayer.tech) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Jupyter 平台的可视化管理用户界面**
 
@@ -11,7 +11,7 @@ Datalayer 维护的 Jupyter 平台管理界面：以可视化方式替代 shell 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

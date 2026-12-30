@@ -1,6 +1,6 @@
 # RapidAI/RapidRAG
 
-⭐ 250 · Python · Apache-2.0 · 推送 2026-01-16 · [GitHub](https://github.com/RapidAI/RapidRAG) · [官网](https://rapidai.github.io/RapidRAG/) · 组织维护 · 中文 README
+⭐ 249 · Python · Apache-2.0 · 推送 2026-01-16 · [GitHub](https://github.com/RapidAI/RapidRAG) · [官网](https://rapidai.github.io/RapidRAG/) · 组织维护 · 中文 README
 
 **基于本地知识库与 LLM 的模块化问答系统**
 
@@ -45,12 +45,12 @@ RapidAI 开源的本地知识库问答项目：用 LLM 对本地文档做问答�
 ```mermaid
 xychart-beta
     title "RapidAI/RapidRAG 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 249 --> 251
-    line [250, 250]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 248 --> 251
+    line [250, 249]
 ```
 
-2026-11-30 250 → 2026-12-29 250（+0）
+2026-12-01 250 → 2026-12-30 249（-1）
 
 
 ---

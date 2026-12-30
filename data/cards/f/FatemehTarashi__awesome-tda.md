@@ -1,6 +1,6 @@
 # FatemehTarashi/awesome-tda
 
-⭐ 233 · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/FatemehTarashi/awesome-tda) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **拓扑数据分析(TDA)资源精选清单：工具库/论文/教程导航**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

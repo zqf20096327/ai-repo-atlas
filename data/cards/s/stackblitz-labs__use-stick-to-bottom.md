@@ -1,6 +1,6 @@
 # stackblitz-labs/use-stick-to-bottom
 
-⭐ 796 · TypeScript · MIT · 推送 2026-06-04 · [GitHub](https://github.com/stackblitz-labs/use-stick-to-bottom) · [官网](https://use-stick-to-bottom.samdenty.io/) · 个人维护
+⭐ 797 · TypeScript · MIT · 推送 2026-06-04 · [GitHub](https://github.com/stackblitz-labs/use-stick-to-bottom) · [官网](https://use-stick-to-bottom.samdenty.io/) · 个人维护
 
 **面向 AI 聊天界面的 React 吸底滚动 Hook**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stackblitz-labs/use-stick-to-bottom 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 786 --> 797
-    line [787, 789, 790, 791, 792, 793, 794, 795, 796, 796]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 786 --> 798
+    line [787, 789, 790, 791, 792, 793, 794, 795, 796, 797]
 ```
 
-2026-11-30 787 → 2026-12-29 796（+9）
+2026-12-01 787 → 2026-12-30 797（+10）
 
 
 ---

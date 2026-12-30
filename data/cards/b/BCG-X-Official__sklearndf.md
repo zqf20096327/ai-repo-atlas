@@ -1,6 +1,6 @@
 # BCG-X-Official/sklearndf
 
-⭐ 63 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/BCG-X-Official/sklearndf) · [官网](https://bcg-x-official.github.io/sklearndf/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 scikit-learn 估计器保持 DataFrame 结构与特征名溯源的库**
 
@@ -11,7 +11,7 @@ sklearndf 是 BCG（BCG GAMMA）维护的开源 Python 库，封装 scikit-learn
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

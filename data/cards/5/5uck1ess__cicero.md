@@ -1,6 +1,6 @@
 # 5uck1ess/cicero
 
-⭐ 74 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/5uck1ess/cicero) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管语音前端：用语音对话驱动编码 agent 干活**
 
@@ -11,7 +11,7 @@ Cicero 是部署在本地/局域网的语音界面，用户从浏览器、PWA �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

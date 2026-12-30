@@ -1,6 +1,6 @@
 # Under-Research-Labs/CONTINUUM
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Under-Research-Labs/CONTINUUM) · [官网](https://continuum-nu-six.vercel.app) · 个人维护 · 中文 README
+⭐ 34 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Under-Research-Labs/CONTINUUM) · [官网](https://continuum-nu-six.vercel.app) · 个人维护 · 中文 README
 
 **为长时运行 AI agent 提供可验证语义检查点与崩溃恢复的库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Under-Research-Labs/CONTINUUM 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-30"]
     y-axis "stars" 25 --> 35
     line [26, 27, 28, 31, 33, 34, 34]
 ```
 
-2026-11-30 26 → 2026-12-29 34（+8）
+2026-12-01 26 → 2026-12-30 34（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # brainlife/ezbids
 
-⭐ 32 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/brainlife/ezbids) · [官网](https://brainlife.io/ezbids) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **神经科学数据半自动转换为 BIDS 标准，含本地 AI 导入器**
 
@@ -11,7 +11,7 @@ ezBIDS 将神经生理（EEG/MEG/iEEG/NIRS/EMG）、神经影像（MRI/PET）与
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

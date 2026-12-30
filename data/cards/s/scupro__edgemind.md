@@ -1,6 +1,6 @@
 # scupro/edgemind
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/scupro/edgemind) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/scupro/edgemind) · 个人维护 · 中文 README
 
 **单用户自托管 serverless AI agent 工作区网页应用**
 
@@ -46,12 +46,12 @@ EdgeMind 是部署在 Netlify/Cloudflare Pages/Vercel 或 Node/Docker 上的单�
 ```mermaid
 xychart-beta
     title "scupro/edgemind 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-26", "2026-12-30"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-20 11 → 2026-12-29 12（+1）
+2026-12-20 11 → 2026-12-30 12（+1）
 
 
 ---

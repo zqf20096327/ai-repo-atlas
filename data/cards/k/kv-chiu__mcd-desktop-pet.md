@@ -1,6 +1,6 @@
 # kv-chiu/mcd-desktop-pet
 
-⭐ 51 · Go · MIT · 推送 2026-10-24 · [GitHub](https://github.com/kv-chiu/mcd-desktop-pet) · [官网](https://www.bilibili.com/video/BV1DuJR6WE17) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **麦当劳 MCP 桌面宠物「薯条小宝」：领券、营养查询与午休提醒**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

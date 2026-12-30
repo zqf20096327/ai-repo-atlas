@@ -1,6 +1,6 @@
 # gravewhisper/yomikae
 
-⭐ 13 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/gravewhisper/yomikae) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给日漫读者的浏览器内原位漫画翻译管线**
 
@@ -11,7 +11,7 @@ Chrome MV3 扩展+本地 Python 服务器：读取页面图片，经 comic-text-
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

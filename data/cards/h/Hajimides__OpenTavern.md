@@ -1,6 +1,6 @@
 # Hajimides/OpenTavern
 
-⭐ 14 · HTML · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Hajimides/OpenTavern) · [官网](https://opentavern.pages.dev) · 个人维护 · 中文 README
+⭐ 15 · HTML · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Hajimides/OpenTavern) · [官网](https://opentavern.pages.dev) · 个人维护 · 中文 README
 
 **单文件浏览器角色扮演聊天应用，兼容 SillyTavern 角色卡**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Hajimides/OpenTavern 星数(近 5 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 9 --> 15
-    line [10, 12, 13, 14, 14]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 9 --> 16
+    line [10, 12, 13, 14, 15]
 ```
 
-2026-12-23 10 → 2026-12-29 14（+4）
+2026-12-23 10 → 2026-12-30 15（+5）
 
 
 ---

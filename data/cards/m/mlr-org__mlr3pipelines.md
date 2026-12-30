@@ -1,6 +1,6 @@
 # mlr-org/mlr3pipelines
 
-⭐ 149 · R · LGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/mlr-org/mlr3pipelines) · [官网](https://mlr3pipelines.mlr-org.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 语言机器学习数据流（流水线）构建工具包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | LGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

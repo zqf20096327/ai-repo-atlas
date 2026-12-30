@@ -1,6 +1,6 @@
 # jhare96/reinforcement-learning
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-05-09 · [GitHub](https://github.com/jhare96/reinforcement-learning) · [官网](https://jhare96.github.io/reinforcement-learning/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向科研的 PyTorch 强化学习算法库，聚焦稀疏奖励**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

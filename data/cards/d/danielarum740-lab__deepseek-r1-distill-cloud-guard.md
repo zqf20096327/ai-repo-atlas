@@ -1,6 +1,6 @@
 # danielarum740-lab/deepseek-r1-distill-cloud-guard
 
-⭐ 107 · 推送 2026-11-06 · [GitHub](https://github.com/danielarum740-lab/deepseek-r1-distill-cloud-guard) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 108 · 推送 2026-11-06 · [GitHub](https://github.com/danielarum740-lab/deepseek-r1-distill-cloud-guard) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **海外 GPU 租用扣费熔断方案：CoreGold 商用卡限额止损**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "danielarum740-lab/deepseek-r1-distill-cloud-guard 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-30"]
     y-axis "stars" 105 --> 133
-    line [118, 119, 126, 131, 128, 126, 121, 120, 107, 107]
+    line [118, 119, 126, 131, 128, 126, 121, 120, 107, 108]
 ```
 
-2026-11-30 118 → 2026-12-29 107（-11）
+2026-12-01 118 → 2026-12-30 108（-10）
 
 
 ---

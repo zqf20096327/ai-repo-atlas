@@ -1,6 +1,6 @@
 # antsanchez/prompto
 
-⭐ 17 · HTML · 推送 2026-11-03 · [GitHub](https://github.com/antsanchez/prompto) · [官网](https://prompto.asanchez.dev/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器中与多家 LLM 对话的开源 Angular 聊天界面**
 

@@ -1,6 +1,6 @@
 # microsoft/PyRIT
 
-⭐ 5,461 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/microsoft/PyRIT) · [官网](https://microsoft.github.io/PyRIT/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **微软开源的生成式 AI 红队测试工具包**
 
@@ -11,7 +11,7 @@ PyRIT（Python Risk Identification Tool for generative AI）用于以自动化�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

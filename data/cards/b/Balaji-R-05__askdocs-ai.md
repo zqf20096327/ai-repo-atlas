@@ -1,6 +1,6 @@
 # Balaji-R-05/askdocs-ai
 
-⭐ 42 · Python · 推送 2026-04-12 · [GitHub](https://github.com/Balaji-R-05/askdocs-ai) · [官网](https://askdocs-ai.streamlit.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于混合 RAG 的 PDF 问答聊天机器人**
 

@@ -1,6 +1,6 @@
 # osiriszjq/Rethinking-positional-encoding
 
-⭐ 88 · Jupyter Notebook · 推送 2026-12-12 · [GitHub](https://github.com/osiriszjq/Rethinking-positional-encoding) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **2021 年位置编码预印论文的配套代码仓库**
 

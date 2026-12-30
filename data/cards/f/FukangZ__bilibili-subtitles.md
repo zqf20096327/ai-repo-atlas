@@ -1,6 +1,6 @@
 # FukangZ/bilibili-subtitles
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/FukangZ/bilibili-subtitles) · 个人维护 · 中文 README
+⭐ 24 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/FukangZ/bilibili-subtitles) · 个人维护 · 中文 README
 
 **给 AI Agent 的 B 站字幕下载与润色工具，输出可读 Markdown 全文**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "FukangZ/bilibili-subtitles 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-30"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-12-21 24 → 2026-12-29 24（+0）
+2026-12-21 24 → 2026-12-30 24（+0）
 
 
 ---

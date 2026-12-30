@@ -1,6 +1,6 @@
 # pg-cuvs/pg_cuvs
 
-⭐ 11 · C · PostgreSQL · 推送 2026-12-21 · [GitHub](https://github.com/pg-cuvs/pg_cuvs) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **PostgreSQL 的 GPU 向量检索扩展：由 NVIDIA cuVS 加速候选生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | PostgreSQL |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

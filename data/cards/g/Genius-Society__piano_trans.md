@@ -1,6 +1,6 @@
 # Genius-Society/piano_trans
 
-⭐ 26 · Python · LGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Genius-Society/piano_trans) · [官网](https://genius-society-piano-trans.ms.show) · 个人维护 · 中文 README
+⭐ 26 · Python · LGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Genius-Society/piano_trans) · [官网](https://genius-society-piano-trans.ms.show) · 个人维护 · 中文 README
 
 **将钢琴音频上传后自动转录为乐谱的在线 WebUI**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Genius-Society/piano_trans 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-30 26（+0）
 
 
 ---

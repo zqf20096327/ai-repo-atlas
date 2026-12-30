@@ -1,6 +1,6 @@
 # Spike8086/CloverPal
 
-⭐ 26 · HTML · AGPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/Spike8086/CloverPal) · 个人维护 · 中文 README
+⭐ 27 · HTML · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Spike8086/CloverPal) · 个人维护 · 中文 README
 
 **Android 离线 LLM 客户端，支持多角色群聊扮演**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Spike8086/CloverPal 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 23 --> 27
-    line [24, 25, 26, 26]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-30"]
+    y-axis "stars" 23 --> 28
+    line [24, 25, 26, 27]
 ```
 
-2026-11-30 24 → 2026-12-29 26（+2）
+2026-12-01 24 → 2026-12-30 27（+3）
 
 
 ---

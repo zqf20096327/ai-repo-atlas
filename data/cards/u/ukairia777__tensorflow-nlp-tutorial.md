@@ -1,6 +1,6 @@
 # ukairia777/tensorflow-nlp-tutorial
 
-⭐ 580 · Jupyter Notebook · 推送 2026-06-05 · [GitHub](https://github.com/ukairia777/tensorflow-nlp-tutorial) · 个人维护 · 中文 README
+⭐ 579 · Jupyter Notebook · 推送 2026-06-05 · [GitHub](https://github.com/ukairia777/tensorflow-nlp-tutorial) · 个人维护 · 中文 README
 
 **TensorFlow 2.0 NLP 教程仓库：预处理到 BERT/GPT/LLM 微调**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ukairia777/tensorflow-nlp-tutorial 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 579 --> 581
-    line [580, 580]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 578 --> 581
+    line [580, 579]
 ```
 
-2026-11-30 580 → 2026-12-29 580（+0）
+2026-12-01 580 → 2026-12-30 579（-1）
 
 
 ---

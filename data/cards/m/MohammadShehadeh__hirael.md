@@ -1,6 +1,6 @@
 # MohammadShehadeh/hirael
 
-⭐ 48 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/MohammadShehadeh/hirael) · [官网](https://hirael.com) · 个人维护
+⭐ 48 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/MohammadShehadeh/hirael) · [官网](https://hirael.com) · 个人维护
 
 **为 shadcn/ui 项目补充 80+ 组件、区块与整页模板的组件库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MohammadShehadeh/hirael 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-14", "2026-12-30"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-12-14 48 → 2026-12-29 48（+0）
+2026-12-14 48 → 2026-12-30 48（+0）
 
 
 ---

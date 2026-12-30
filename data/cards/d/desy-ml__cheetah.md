@@ -1,6 +1,6 @@
 # desy-ml/cheetah
 
-⭐ 76 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/desy-ml/cheetah) · [官网](https://cheetah-accelerator.readthedocs.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为加速器 ML 应用提供的可微粒子加速器光学仿真库**
 
@@ -11,7 +11,7 @@ Cheetah 是一个面向粒子加速器机器学习应用的高速可微束动力
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

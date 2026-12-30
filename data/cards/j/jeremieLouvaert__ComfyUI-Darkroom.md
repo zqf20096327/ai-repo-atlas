@@ -1,6 +1,6 @@
 # jeremieLouvaert/ComfyUI-Darkroom
 
-⭐ 146 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jeremieLouvaert/ComfyUI-Darkroom) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 的胶片模拟与调色节点套件，面向摄影师/调色师**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点集，提供 59 个节点：161 种胶片模拟（含来�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

@@ -1,6 +1,6 @@
 # itAlex240/rack-architect-mcp
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/itAlex240/rack-architect-mcp) · [官网](https://mcp.rackarchitect.dev/) · 个人维护 · 中文 README
+⭐ 37 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/itAlex240/rack-architect-mcp) · [官网](https://mcp.rackarchitect.dev/) · 个人维护 · 中文 README
 
 **供 AI agent 规划 10/19 英寸机架并生成 3D 打印件的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "itAlex240/rack-architect-mcp 星数(近 7 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-28", "2026-12-30"]
     y-axis "stars" 10 --> 39
     line [12, 26, 34, 35, 36, 37, 37]
 ```
 
-2026-12-19 12 → 2026-12-29 37（+25）
+2026-12-19 12 → 2026-12-30 37（+25）
 
 
 ---

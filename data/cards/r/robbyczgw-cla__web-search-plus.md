@@ -1,6 +1,6 @@
 # robbyczgw-cla/web-search-plus
 
-⭐ 26 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/robbyczgw-cla/web-search-plus) · [官网](https://websearchplus.xyz) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 OpenClaw agent 的多源网页搜索与 URL 抽取 CLI 技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

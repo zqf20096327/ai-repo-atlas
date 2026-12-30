@@ -1,6 +1,6 @@
 # fmenat/multiviewRS-models
 
-⭐ 17 · 推送 2026-05-05 · [GitHub](https://github.com/fmenat/multiviewRS-models) · [官网](https://doi.org/10.1109/JSTARS.2024.3361556) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **遥感多视图融合深度学习模型清单（含缺失视图鲁棒模型）**
 

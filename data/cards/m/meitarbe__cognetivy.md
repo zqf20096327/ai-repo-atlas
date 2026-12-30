@@ -1,6 +1,6 @@
 # meitarbe/cognetivy
 
-⭐ 787 · TypeScript · MIT · 推送 2026-05-09 · [GitHub](https://github.com/meitarbe/cognetivy) · [官网](https://cognetivy.com) · 个人维护
+⭐ 788 · TypeScript · MIT · 推送 2026-05-09 · [GitHub](https://github.com/meitarbe/cognetivy) · [官网](https://cognetivy.com) · 个人维护
 
 **给 AI 编程 agent 的本地状态层：把会话变成可追踪工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "meitarbe/cognetivy 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-21", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 785 --> 788
-    line [786, 787, 786, 787, 787]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-21", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 785 --> 789
+    line [786, 787, 786, 787, 788]
 ```
 
-2026-11-30 786 → 2026-12-29 787（+1）
+2026-12-01 786 → 2026-12-30 788（+2）
 
 
 ---

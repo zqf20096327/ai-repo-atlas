@@ -1,6 +1,6 @@
 # spaceml-org/STARCOP
 
-⭐ 74 · Jupyter Notebook · GPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/spaceml-org/STARCOP) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **遥感甲烷羽流分割模型：高光谱/多光谱数据语义分割检测甲烷泄漏**
 
@@ -11,7 +11,7 @@ STARCOP 是用于高光谱（AVIRIS-NG、EMIT）与多光谱（WorldView-3 模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # YanCheng-go/my-focal-ai
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/YanCheng-go/my-focal-ai) · [官网](https://myfocalai.vercel.app) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/YanCheng-go/my-focal-ai) · [官网](https://myfocalai.vercel.app) · 个人维护
 
 **个人 AI 资讯聚合系统：多源采集、LLM 评分、自托管看板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YanCheng-go/my-focal-ai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-30 13（+0）
 
 
 ---

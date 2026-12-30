@@ -1,6 +1,6 @@
 # HErkanuzun/AssetForge
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/HErkanuzun/AssetForge) · [官网](https://github.com/HErkanuzun/AssetForge/releases/latest) · 个人维护
+⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/HErkanuzun/AssetForge) · [官网](https://github.com/HErkanuzun/AssetForge/releases/latest) · 个人维护
 
 **给独立游戏开发者的 AI 游戏资产生产工作室，产出直接导入 UE5**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HErkanuzun/AssetForge 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-09", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 6 --> 14
-    line [7, 8, 12, 13, 13]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 6 --> 15
+    line [7, 8, 12, 13, 14]
 ```
 
-2026-11-30 7 → 2026-12-29 13（+6）
+2026-12-01 7 → 2026-12-30 14（+7）
 
 
 ---

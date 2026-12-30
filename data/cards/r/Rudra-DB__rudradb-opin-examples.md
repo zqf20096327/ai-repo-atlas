@@ -1,6 +1,6 @@
 # Rudra-DB/rudradb-opin-examples
 
-⭐ 30 · 推送 2026-03-03 · [GitHub](https://github.com/Rudra-DB/rudradb-opin-examples) · [官网](https://rudradb.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **关系感知向量数据库 RudraDB-Opin 免费版的示例代码仓库**
 

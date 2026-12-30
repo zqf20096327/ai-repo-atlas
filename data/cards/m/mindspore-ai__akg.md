@@ -1,6 +1,6 @@
 # mindspore-ai/akg
 
-⭐ 271 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/mindspore-ai/akg) · [官网](https://gitee.com/mindspore/akg) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **深度学习算子自动生成与融合的编译器，面向 MindSpore 生态**
 
@@ -11,7 +11,7 @@ AKG 是深度学习编译器，对神经网络算子进行优化并提供特定�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_LangExtract
 
-⭐ 17 · Python · 推送 2026-08-11 · [GitHub](https://github.com/47thtechcorner/RayCodes_LangExtract) · [官网](https://youtu.be/edwCp-cSfOc) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 Ollama 模型驱动的文档结构化信息抽取工具，带字符级溯源**
 

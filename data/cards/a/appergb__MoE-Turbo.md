@@ -1,6 +1,6 @@
 # appergb/MoE-Turbo
 
-⭐ 106 · C++ · 推送 2026-12-26 · [GitHub](https://github.com/appergb/MoE-Turbo) · [官网](https://github.com/appergb/MoE-Turbo) · 个人维护 · 中文 README
+⭐ 108 · C++ · 推送 2026-12-26 · [GitHub](https://github.com/appergb/MoE-Turbo) · [官网](https://github.com/appergb/MoE-Turbo) · 个人维护 · 中文 README
 
 **Windows 8GB 显卡本地运行 35B MoE 模型的推理引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "appergb/MoE-Turbo 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 102 --> 107
-    line [103, 105, 106, 106]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 102 --> 109
+    line [103, 105, 106, 108]
 ```
 
-2026-12-26 103 → 2026-12-29 106（+3）
+2026-12-26 103 → 2026-12-30 108（+5）
 
 
 ---

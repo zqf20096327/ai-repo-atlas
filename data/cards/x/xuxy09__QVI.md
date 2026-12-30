@@ -1,6 +1,6 @@
 # xuxy09/QVI
 
-⭐ 45 · Python · 推送 2026-07-29 · [GitHub](https://github.com/xuxy09/QVI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **NeurIPS 2019 论文 QVI 的二次视频插帧官方实现**
 

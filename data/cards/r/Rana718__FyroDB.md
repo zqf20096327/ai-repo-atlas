@@ -1,6 +1,6 @@
 # Rana718/FyroDB
 
-⭐ 231 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Rana718/FyroDB) · [官网](https://fyrodb.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Redis 协议兼容的内存 KV 数据库与 PostgreSQL 缓存代理**
 
@@ -11,7 +11,7 @@ Rust 编写的内存多模型数据库与查询加速缓存层：讲 Redis RESP2
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

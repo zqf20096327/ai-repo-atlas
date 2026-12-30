@@ -1,6 +1,6 @@
 # jmarianodaa-ctrl/coregold-usdt-vcc-google-nano-banana-3-ai-image-design-studio-billing-guide
 
-⭐ 93 · 推送 2026-12-09 · [GitHub](https://github.com/jmarianodaa-ctrl/coregold-usdt-vcc-google-nano-banana-3-ai-image-design-studio-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 98 · 推送 2026-12-09 · [GitHub](https://github.com/jmarianodaa-ctrl/coregold-usdt-vcc-google-nano-banana-3-ai-image-design-studio-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **创作者用 CoreGold 虚拟卡管理海外 AI 生图订阅与算力账单的指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jmarianodaa-ctrl/coregold-usdt-vcc-google-nano-banana-3-ai-image-design-studio-billing-guide 星数(近 11 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 4 --> 101
-    line [12, 28, 50, 58, 78, 77, 79, 87, 92, 93, 93]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 4 --> 106
+    line [12, 28, 50, 58, 78, 77, 79, 87, 92, 93, 98]
 ```
 
-2026-12-10 12 → 2026-12-29 93（+81）
+2026-12-10 12 → 2026-12-30 98（+86）
 
 
 ---

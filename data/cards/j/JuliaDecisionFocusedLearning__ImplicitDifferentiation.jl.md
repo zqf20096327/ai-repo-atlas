@@ -1,6 +1,6 @@
 # JuliaDecisionFocusedLearning/ImplicitDifferentiation.jl
 
-⭐ 150 · Julia · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JuliaDecisionFocusedLearning/ImplicitDifferentiation.jl) · [官网](https://juliadecisionfocusedlearning.github.io/ImplicitDifferentiation.jl/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Julia 库：对隐函数定义的映射做自动微分**
 
@@ -11,7 +11,7 @@ Julia 包，为隐式定义的前向映射 y(x)（由条件 c(x,y(x))=0 确定�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

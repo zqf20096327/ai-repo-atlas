@@ -1,6 +1,6 @@
 # ZJU-OmniAI/Scene-Designer
 
-⭐ 29 · Python · 推送 2026-12-08 · [GitHub](https://github.com/ZJU-OmniAI/Scene-Designer) · [官网](https://zju-omniai.github.io/Scene-Designer/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向研究者的 agentic 3D 场景生成模型训练与推理框架**
 

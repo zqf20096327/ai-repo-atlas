@@ -1,6 +1,6 @@
 # JIGGAI/ClawKitchen
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/JIGGAI/ClawKitchen) · [官网](https://clawkitchen.ai) · 组织维护
+⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/JIGGAI/ClawKitchen) · [官网](https://clawkitchen.ai) · 组织维护
 
 **OpenClaw 多 agent 管理控制台插件（Web 仪表盘）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JIGGAI/ClawKitchen 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-30 19（+0）
 
 
 ---

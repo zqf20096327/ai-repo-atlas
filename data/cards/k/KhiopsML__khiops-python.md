@@ -1,6 +1,6 @@
 # KhiopsML/khiops-python
 
-⭐ 19 · Python · BSD-3-Clause-Clear · 推送 2026-12-16 · [GitHub](https://github.com/KhiopsML/khiops-python) · [官网](https://khiops.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向数据科学者的 Khiops AutoML 套件 Python 接口**
 
@@ -11,7 +11,7 @@ Khiops AutoML 套件的官方 Python 库，用于以 Python 方式构建监督�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | BSD-3-Clause-Clear |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

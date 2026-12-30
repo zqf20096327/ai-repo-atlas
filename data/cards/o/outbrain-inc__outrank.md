@@ -1,6 +1,6 @@
 # outbrain-inc/outrank
 
-⭐ 24 · Python · BSD-3-Clause · 推送 2026-03-03 · [GitHub](https://github.com/outbrain-inc/outrank) · [官网](https://dl.acm.org/doi/10.1145/3604915.3610636) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **稀疏分类数据的特征排序与数据质量异常检测 Python 库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

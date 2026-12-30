@@ -1,6 +1,6 @@
 # PRINCE-lki/Free-Fire-free-APIS
 
-⭐ 21 · HTML · NOASSERTION · 推送 2026-04-11 · [GitHub](https://github.com/PRINCE-lki/Free-Fire-free-APIS) · 组织维护
+⭐ 22 · HTML · NOASSERTION · 推送 2026-04-11 · [GitHub](https://github.com/PRINCE-lki/Free-Fire-free-APIS) · 组织维护
 
 **非官方 Free Fire 玩家信息与战绩查询 API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PRINCE-lki/Free-Fire-free-APIS 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22]
 ```
 
-2026-11-30 20 → 2026-12-29 21（+1）
+2026-12-01 20 → 2026-12-30 22（+2）
 
 
 ---

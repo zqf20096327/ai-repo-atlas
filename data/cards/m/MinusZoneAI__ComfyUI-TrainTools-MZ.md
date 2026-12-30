@@ -1,6 +1,6 @@
 # MinusZoneAI/ComfyUI-TrainTools-MZ
 
-⭐ 66 · Python · 推送 2026-04-08 · [GitHub](https://github.com/MinusZoneAI/ComfyUI-TrainTools-MZ) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在 ComfyUI 中进行 LoRA 微调的自定义节点集**
 

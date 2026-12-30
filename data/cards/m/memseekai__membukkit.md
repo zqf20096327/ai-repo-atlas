@@ -1,6 +1,6 @@
 # memseekai/membukkit
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/memseekai/membukkit) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/memseekai/membukkit) · 组织维护
 
 **为 LLM 应用提供带收据与时效查询的长期记忆库**
 
@@ -46,12 +46,12 @@ Python 库 + CLI + 本地 GUI + HTTP + MCP 的长期记忆层：写入时用 LLM
 ```mermaid
 xychart-beta
     title "memseekai/membukkit 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 21 --> 25
-    line [22, 24, 24]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    y-axis "stars" 21 --> 26
+    line [22, 24, 25]
 ```
 
-2026-11-30 22 → 2026-12-29 24（+2）
+2026-12-01 22 → 2026-12-30 25（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # aidatatools/ollama-benchmark
 
-⭐ 400 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/aidatatools/ollama-benchmark) · [官网](https://llm.aidatatools.com/) · 个人维护
+⭐ 401 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/aidatatools/ollama-benchmark) · [官网](https://llm.aidatatools.com/) · 个人维护
 
 **面向本地 LLM 用户的 Ollama 吞吐量基准测试 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aidatatools/ollama-benchmark 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-06", "2026-12-16", "2026-12-22", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 396 --> 401
-    line [397, 398, 397, 398, 399, 400, 400]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-16", "2026-12-22", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 396 --> 402
+    line [397, 398, 397, 398, 399, 400, 401]
 ```
 
-2026-11-30 397 → 2026-12-29 400（+3）
+2026-12-01 397 → 2026-12-30 401（+4）
 
 
 ---

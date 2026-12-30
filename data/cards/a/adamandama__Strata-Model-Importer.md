@@ -1,6 +1,6 @@
 # adamandama/Strata-Model-Importer
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/adamandama/Strata-Model-Importer) · 个人维护 · 中文 README
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/adamandama/Strata-Model-Importer) · 个人维护 · 中文 README
 
 **Windows 用户一键把 GGUF 模型接入 Strata 推理引擎的 GUI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "adamandama/Strata-Model-Importer 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-20", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 3 --> 13
-    line [4, 5, 6, 7, 9, 10, 11, 12, 12]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-20", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 3 --> 14
+    line [4, 5, 6, 7, 9, 10, 11, 12, 13]
 ```
 
-2026-11-30 4 → 2026-12-29 12（+8）
+2026-12-01 4 → 2026-12-30 13（+9）
 
 
 ---

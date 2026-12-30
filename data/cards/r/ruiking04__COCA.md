@@ -1,6 +1,6 @@
 # ruiking04/COCA
 
-⭐ 38 · Python · 推送 2026-06-25 · [GitHub](https://github.com/ruiking04/COCA) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **COCA：基于对比学习与单类分类的时间序列异常检测方法实现**
 

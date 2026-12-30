@@ -1,6 +1,6 @@
 # BelalC/sign2text
 
-⭐ 164 · Jupyter Notebook · 推送 2026-07-06 · [GitHub](https://github.com/BelalC/sign2text) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **实时识别 ASL 手语字母（A-Z）并转成文本的视觉模型项目**
 

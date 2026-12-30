@@ -1,6 +1,6 @@
 # bluesky-social/diderot
 
-⭐ 72 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/bluesky-social/diderot) · [官网](https://diderot.dev) · 组织维护
+⭐ 73 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/bluesky-social/diderot) · [官网](https://diderot.dev) · 组织维护
 
 **自托管企业知识搜索问答：接入 Slack 与 agent 会话带引用回答**
 
@@ -46,12 +46,12 @@ Diderot 将 Slack、Discord、coding-agent 会话、Notion、Linear、Zendesk �
 ```mermaid
 xychart-beta
     title "bluesky-social/diderot 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 59 --> 73
-    line [60, 62, 63, 64, 65, 66, 68, 70, 71, 72, 72]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 59 --> 74
+    line [60, 62, 63, 64, 65, 66, 68, 70, 71, 72, 73]
 ```
 
-2026-11-30 60 → 2026-12-29 72（+12）
+2026-12-01 60 → 2026-12-30 73（+13）
 
 
 ---

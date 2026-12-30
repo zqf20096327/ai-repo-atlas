@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-ppt
 
-⭐ 98 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/STARDUSTLC666/dsh-ppt) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DSH 插件：从大纲或旧稿生成可编辑 PPTX 与离线放映稿**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）的演示文稿插件，需 DSH >=0.2.2-rc.3。将 Mark
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

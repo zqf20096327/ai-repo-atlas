@@ -1,6 +1,6 @@
 # ArkAung/interactive-turboquant
 
-⭐ 10 · HTML · 推送 2026-05-02 · [GitHub](https://github.com/ArkAung/interactive-turboquant) · [官网](https://arkaung.github.io/interactive-turboquant/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **TurboQuant 量化算法的交互式单文件讲解页面**
 

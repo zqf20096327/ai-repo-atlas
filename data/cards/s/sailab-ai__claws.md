@@ -1,6 +1,6 @@
 # sailab-ai/claws
 
-⭐ 4 · Python · GPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/sailab-ai/claws) · [官网](https://sailab.ai/cloning-atari-worlds/) · 组织维护
+⭐ 5 · Python · GPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/sailab-ai/claws) · [官网](https://sailab.ai/cloning-atari-worlds/) · 组织维护
 
 **用神经网络克隆 16 款 Atari 游戏的世界模型库**
 
@@ -46,12 +46,12 @@ Claws 提供 16 款 Atari 游戏的学习型世界模型：Transformer 逐帧读
 ```mermaid
 xychart-beta
     title "sailab-ai/claws 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-25 3 → 2026-12-29 4（+1）
+2026-12-25 3 → 2026-12-30 5（+2）
 
 
 ---

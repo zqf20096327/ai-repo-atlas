@@ -1,6 +1,6 @@
 # trayders/trayd-mcp
 
-⭐ 42 · 推送 2026-06-26 · [GitHub](https://github.com/trayders/trayd-mcp) · 组织维护
+⭐ 44 · 推送 2026-06-26 · [GitHub](https://github.com/trayders/trayd-mcp) · 组织维护
 
 **通过 Claude 交易 Robinhood 的远程 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "trayders/trayd-mcp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 41 --> 43
-    line [42, 42]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 41 --> 45
+    line [42, 44]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-30 44（+2）
 
 
 ---

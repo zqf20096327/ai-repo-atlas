@@ -1,6 +1,6 @@
 # sanbuphy/nanoAgent
 
-⭐ 799 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/sanbuphy/nanoAgent) · 个人维护 · 中文 README
+⭐ 801 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/sanbuphy/nanoAgent) · 个人维护 · 中文 README
 
 **约百行 Python 的极简 AI agent 参考实现，供学习 agent 原理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sanbuphy/nanoAgent 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-16", "2026-12-19", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 789 --> 800
-    line [790, 793, 795, 797, 798, 799, 799]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-16", "2026-12-19", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 789 --> 802
+    line [790, 793, 795, 797, 798, 799, 801]
 ```
 
-2026-11-30 790 → 2026-12-29 799（+9）
+2026-12-01 790 → 2026-12-30 801（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # KenjiIra5580/coregold-chatgpt-plus-pro-step-by-step-card-opening-tutorial
 
-⭐ 4 · 推送 2026-12-26 · [GitHub](https://github.com/KenjiIra5580/coregold-chatgpt-plus-pro-step-by-step-card-opening-tutorial) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 21 · 推送 2026-12-26 · [GitHub](https://github.com/KenjiIra5580/coregold-chatgpt-plus-pro-step-by-step-card-opening-tutorial) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教程文档：教无海外信用卡的用户自开 ChatGPT Plus/Pro 会员**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KenjiIra5580/coregold-chatgpt-plus-pro-step-by-step-card-opening-tutorial 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-27", "2026-12-30"]
+    y-axis "stars" 3 --> 22
+    line [4, 21]
 ```
 
-2026-12-27 4 → 2026-12-29 4（+0）
+2026-12-27 4 → 2026-12-30 21（+17）
 
 
 ---

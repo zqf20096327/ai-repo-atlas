@@ -1,6 +1,6 @@
 # sanchorelaxo/openclaw-raspberry-installer
 
-⭐ 14 · Shell · 推送 2026-03-11 · [GitHub](https://github.com/sanchorelaxo/openclaw-raspberry-installer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **树莓派 5 + Hailo-10H 上自动安装本地 AI 助手栈的脚本**
 

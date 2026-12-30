@@ -1,6 +1,6 @@
 # richarvey/OmniMem
 
-⭐ 112 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/richarvey/OmniMem) · [官网](https://omnimem.org) · 个人维护
+⭐ 113 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/richarvey/OmniMem) · [官网](https://omnimem.org) · 个人维护
 
 **为 AI agent 提供跨会话持久语义记忆的自托管 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "richarvey/OmniMem 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-14", "2026-12-18", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 104 --> 113
-    line [105, 108, 109, 110, 111, 112, 112]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-14", "2026-12-18", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 104 --> 114
+    line [105, 108, 109, 110, 111, 112, 113]
 ```
 
-2026-11-30 105 → 2026-12-29 112（+7）
+2026-12-01 105 → 2026-12-30 113（+8）
 
 
 ---

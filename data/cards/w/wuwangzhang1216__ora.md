@@ -1,6 +1,6 @@
 # wuwangzhang1216/ora
 
-⭐ 69 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/wuwangzhang1216/ora) · [官网](https://main.d1cdtuylr567og.amplifyapp.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 macOS 用户的菜单栏实时语音翻译应用**
 
@@ -11,7 +11,7 @@ Ora 是运行于 Apple Silicon Mac 的菜单栏应用，对会议、视频与对
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

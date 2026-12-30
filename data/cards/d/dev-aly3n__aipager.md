@@ -1,6 +1,6 @@
 # dev-aly3n/aipager
 
-⭐ 25 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/dev-aly3n/aipager) · [官网](https://aipager.run) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在手机 Telegram 上远程控制本机 Claude Code 会话的工具**
 
@@ -11,7 +11,7 @@ aipager 是一个运行在用户自己电脑上的 Python 守护进程，把 Cla
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

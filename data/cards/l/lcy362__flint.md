@@ -1,6 +1,6 @@
 # lcy362/flint
 
-⭐ 55 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/lcy362/flint) · [官网](https://flint.lichuanyang.top) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地优先的个人 AI skills 资产管理器：集中管理并部署到各 agent**
 
@@ -11,7 +11,7 @@ Flint 将分散在各 agent 与项目中的 skills 集中到本地磁盘的普�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

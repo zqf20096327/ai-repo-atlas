@@ -1,6 +1,6 @@
 # rmodi6/Email-Classification
 
-⭐ 26 · Python · 推送 2026-09-02 · [GitHub](https://github.com/rmodi6/Email-Classification) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将邮件分类到用户自定义标签的机器学习实验项目**
 

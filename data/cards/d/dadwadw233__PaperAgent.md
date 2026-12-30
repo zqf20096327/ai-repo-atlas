@@ -1,6 +1,6 @@
 # dadwadw233/PaperAgent
 
-⭐ 16 · Python · 推送 2026-03-16 · [GitHub](https://github.com/dadwadw233/PaperAgent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地论文库管理与 AI 辅助阅读工具，支持 RAG 聊天检索**
 

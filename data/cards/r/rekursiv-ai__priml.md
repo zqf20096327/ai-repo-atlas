@@ -1,6 +1,6 @@
 # rekursiv-ai/priml
 
-⭐ 56 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/rekursiv-ai/priml) · [官网](https://rekursiv.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 ML 研究实验提供强类型可配置训练组件的 Python 库**
 
@@ -11,7 +11,7 @@ priml 提供用于训练实验的可组合构建块，涵盖模型定义、优�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # felimet/mathtype-for-word
 
-⭐ 34 · HTML · MIT · 推送 2026-12-21 · [GitHub](https://github.com/felimet/mathtype-for-word) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 AI Agent 在 Word/PPT 中创建可编辑 MathType 公式的技能与 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

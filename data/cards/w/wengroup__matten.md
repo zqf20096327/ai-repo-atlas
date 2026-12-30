@@ -1,6 +1,6 @@
 # wengroup/matten
 
-⭐ 46 · Python · 推送 2026-05-28 · [GitHub](https://github.com/wengroup/matten) · [官网](https://doi.org/10.1039/D3DD00233K) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **等变图神经网络模型，预测晶体的弹性张量等张量性质**
 

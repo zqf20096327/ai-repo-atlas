@@ -1,6 +1,6 @@
 # Crush0416/MS-CVNets-a-novel-complex-valued-neural-networks-for-SAR-ATR
 
-⭐ 49 · Python · 推送 2026-09-05 · [GitHub](https://github.com/Crush0416/MS-CVNets-a-novel-complex-valued-neural-networks-for-SAR-ATR) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **SAR 自动目标识别研究代码：多流复值神经网络方法**
 

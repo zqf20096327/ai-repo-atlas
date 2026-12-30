@@ -1,6 +1,6 @@
 # ToolBrain/ToolBrain
 
-⭐ 207 · Python · 推送 2026-04-08 · [GitHub](https://github.com/ToolBrain/ToolBrain) · [官网](https://toolbrain.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **训练 agent 工具使用能力的强化学习框架（GRPO/DPO）**
 

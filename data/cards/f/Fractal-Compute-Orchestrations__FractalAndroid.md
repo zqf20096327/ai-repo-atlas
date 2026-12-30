@@ -1,6 +1,6 @@
 # Fractal-Compute-Orchestrations/FractalAndroid
 
-⭐ 4,788 · Kotlin · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/Fractal-Compute-Orchestrations/FractalAndroid) · [官网](https://play.google.com/store/apps/details?id=org.fractal.app&hl=en) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Android 联邦学习边缘计算客户端节点**
 
@@ -11,7 +11,7 @@ Fractal 去中心化框架的分布式计算客户端与边缘执行运行时，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

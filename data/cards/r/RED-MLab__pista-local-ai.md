@@ -1,6 +1,6 @@
 # RED-MLab/pista-local-ai
 
-⭐ 10 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/RED-MLab/pista-local-ai) · 组织维护
+⭐ 10 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/RED-MLab/pista-local-ai) · 组织维护
 
 **Windows/Linux 本地 AI 模型桌面聊天应用，离线私密**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "RED-MLab/pista-local-ai 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
     y-axis "stars" 6 --> 11
     line [7, 10, 10]
 ```
 
-2026-12-26 7 → 2026-12-29 10（+3）
+2026-12-26 7 → 2026-12-30 10（+3）
 
 
 ---

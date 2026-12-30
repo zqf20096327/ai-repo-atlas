@@ -1,6 +1,6 @@
 # rasatpetabit/masterplan
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rasatpetabit/masterplan) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Claude Code/Codex 插件：头脑风暴→计划→执行的开发工作流编排**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

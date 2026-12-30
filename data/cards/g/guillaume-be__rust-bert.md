@@ -1,6 +1,6 @@
 # guillaume-be/rust-bert
 
-⭐ 3,090 · Rust · Apache-2.0 · 推送 2026-01-13 · [GitHub](https://github.com/guillaume-be/rust-bert) · [官网](https://docs.rs/crate/rust-bert) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Rust 原生 NLP 模型与即用管线库：问答/翻译/摘要/生成等**
 
@@ -11,7 +11,7 @@ Hugging Face Transformers 的 Rust 移植库，通过 tch-rs（Libtorch 绑定�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

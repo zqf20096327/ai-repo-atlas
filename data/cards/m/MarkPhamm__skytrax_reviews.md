@@ -1,6 +1,6 @@
 # MarkPhamm/skytrax_reviews
 
-⭐ 14 · HTML · MIT · 推送 2026-11-22 · [GitHub](https://github.com/MarkPhamm/skytrax_reviews) · [官网](https://markphamm.github.io/skytrax_reviews/#1) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向数据分析场景的 Skytrax 航空评论 ELT 数据平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

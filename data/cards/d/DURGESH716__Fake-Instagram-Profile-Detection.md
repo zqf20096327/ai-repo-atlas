@@ -1,6 +1,6 @@
 # DURGESH716/Fake-Instagram-Profile-Detection
 
-⭐ 52 · Python · 推送 2026-10-23 · [GitHub](https://github.com/DURGESH716/Fake-Instagram-Profile-Detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 11 项档案元数据分类 Instagram 账号真假的神经网络**
 

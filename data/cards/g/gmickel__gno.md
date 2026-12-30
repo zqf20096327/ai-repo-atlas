@@ -1,6 +1,6 @@
 # gmickel/gno
 
-⭐ 118 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/gmickel/gno) · [官网](https://www.gno.sh) · 个人维护
+⭐ 120 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/gmickel/gno) · [官网](https://www.gno.sh) · 个人维护
 
 **本地知识引擎：混合检索+带引用回答+MCP，服务个人笔记与 AI 客户端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gmickel/gno 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 116 --> 119
-    line [117, 118, 118]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 116 --> 121
+    line [117, 118, 120]
 ```
 
-2026-11-30 117 → 2026-12-29 118（+1）
+2026-12-01 117 → 2026-12-30 120（+3）
 
 
 ---

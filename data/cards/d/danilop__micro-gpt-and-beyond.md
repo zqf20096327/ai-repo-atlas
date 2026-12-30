@@ -1,6 +1,6 @@
 # danilop/micro-gpt-and-beyond
 
-⭐ 49 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/danilop/micro-gpt-and-beyond) · [官网](https://karpathy.ai/microgpt.html) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学习者的 GPT 从零构建渐进式实验课程（24 个 lab，8 章）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

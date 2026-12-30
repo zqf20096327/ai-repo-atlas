@@ -1,6 +1,6 @@
 # hu-haibin/ComfyUI-ModelFinder
 
-⭐ 46 · Python · 推送 2026-07-19 · [GitHub](https://github.com/hu-haibin/ComfyUI-ModelFinder) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **扫描 ComfyUI 工作流查找缺失模型的旧版 Python 工具**
 

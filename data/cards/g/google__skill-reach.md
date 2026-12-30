@@ -1,6 +1,6 @@
 # google/skill-reach
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/google/skill-reach) · [官网](https://google.github.io/skill-reach/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI agent 技能触发与碰撞的评测套件：测路由是否命中**
 
@@ -11,7 +11,7 @@ Google 维护的 Python 评测工具，度量 agent 技能的发现与选择阶�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

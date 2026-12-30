@@ -1,6 +1,6 @@
 # DenisovAV/litetune
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/DenisovAV/litetune) · [官网](https://litetune.dev) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/DenisovAV/litetune) · [官网](https://litetune.dev) · 个人维护
 
 **小模型端侧微调 CLI：转换并核验可在设备上运行的模型文件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DenisovAV/litetune 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-26", "2026-12-30"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-18 11 → 2026-12-29 12（+1）
+2026-12-18 11 → 2026-12-30 12（+1）
 
 
 ---

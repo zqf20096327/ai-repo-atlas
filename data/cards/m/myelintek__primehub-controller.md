@@ -1,6 +1,6 @@
 # myelintek/primehub-controller
 
-⭐ 11 · Go · NOASSERTION · 推送 2026-07-03 · [GitHub](https://github.com/myelintek/primehub-controller) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PrimeHub 平台的 Kubernetes 控制器：管理用户自定义镜像构建**
 
@@ -11,7 +11,7 @@ PrimeHub 机器学习平台的 Kubernetes 控制器组件，提供自定义镜�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

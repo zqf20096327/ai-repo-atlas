@@ -1,6 +1,6 @@
 # UCSB-VRL/bisqueUCSB
 
-⭐ 42 · JavaScript · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/UCSB-VRL/bisqueUCSB) · [官网](https://bisque2.ece.ucsb.edu) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向科研人员的 5D 生物图像存储、分析与可视化 Web 平台**
 
@@ -11,7 +11,7 @@ BisQue 是 UCSB 视觉研究实验室开发的 Web 平台，为研究者提供�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

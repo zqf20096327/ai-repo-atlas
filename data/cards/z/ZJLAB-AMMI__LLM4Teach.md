@@ -1,6 +1,6 @@
 # ZJLAB-AMMI/LLM4Teach
 
-⭐ 58 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ZJLAB-AMMI/LLM4Teach) · [官网](https://arxiv.org/abs/2311.13373) · 组织维护 · 中文 README
+⭐ 59 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ZJLAB-AMMI/LLM4Teach) · [官网](https://arxiv.org/abs/2311.13373) · 组织维护 · 中文 README
 
 **LLM 蒸馏指导 RL 智能体训练的研究代码库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZJLAB-AMMI/LLM4Teach 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-14", "2026-12-29"]
-    y-axis "stars" 56 --> 59
-    line [57, 58, 58]
+    x-axis ["2026-12-03", "2026-12-14", "2026-12-30"]
+    y-axis "stars" 56 --> 60
+    line [57, 58, 59]
 ```
 
-2026-12-03 57 → 2026-12-29 58（+1）
+2026-12-03 57 → 2026-12-30 59（+2）
 
 
 ---

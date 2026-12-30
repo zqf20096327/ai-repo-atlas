@@ -1,6 +1,6 @@
 # autoreg-ai/autoreg
 
-⭐ 13 · MDX · 推送 2026-11-07 · [GitHub](https://github.com/autoreg-ai/autoreg) · [官网](https://autoreg.sh) · 组织维护
+⭐ 13 · MDX · 推送 2026-12-29 · [GitHub](https://github.com/autoreg-ai/autoreg) · [官网](https://autoreg.sh) · 组织维护
 
 **AI 测试自动化桌面应用：据规格自动生成并维护端到端测试**
 
@@ -46,12 +46,12 @@ AutoReg 是一款测试自动化桌面应用：读取用自然语言描述的应
 ```mermaid
 xychart-beta
     title "autoreg-ai/autoreg 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-30 13（+0）
 
 
 ---

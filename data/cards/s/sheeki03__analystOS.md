@@ -1,6 +1,6 @@
 # sheeki03/analystOS
 
-⭐ 27 · Python · 推送 2026-07-07 · [GitHub](https://github.com/sheeki03/analystOS) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向股票与加密货币的 AI 研究平台，含 Web UI 与 Notion 自动化**
 

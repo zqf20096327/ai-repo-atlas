@@ -1,6 +1,6 @@
 # richie-rk/rag-app-azure
 
-⭐ 13 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/richie-rk/rag-app-azure) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向企业的 Azure 文档问答 RAG 应用，答案带页码引用**
 
@@ -11,7 +11,7 @@ DocChat 是一个部署在 Azure 上的检索增强生成（RAG）Web 应用：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

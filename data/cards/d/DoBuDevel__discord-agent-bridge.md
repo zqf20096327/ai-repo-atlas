@@ -1,6 +1,6 @@
 # DoBuDevel/discord-agent-bridge
 
-⭐ 31 · TypeScript · MIT · 推送 2026-02-09 · [GitHub](https://github.com/DoBuDevel/discord-agent-bridge) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 AI 编程 agent CLI 桥接到 Discord 远程监控的工具**
 
@@ -11,7 +11,7 @@ TypeScript 编写的 CLI 桥接工具：将 Claude Code、OpenCode 等 AI 编程
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

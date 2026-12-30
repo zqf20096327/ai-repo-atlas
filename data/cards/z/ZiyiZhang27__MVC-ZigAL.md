@@ -1,6 +1,6 @@
 # ZiyiZhang27/MVC-ZigAL
 
-⭐ 10 · Python · 推送 2026-02-25 · [GitHub](https://github.com/ZiyiZhang27/MVC-ZigAL) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **少步文本到多视角扩散模型的 RL 微调研究代码（CVPR 2026）**
 

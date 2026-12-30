@@ -1,6 +1,6 @@
 # erduo1998-cell/video-script-builder
 
-⭐ 15 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/erduo1998-cell/video-script-builder) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把中文视频逐字稿转为程序化视频分镜规格的 Agent Skill**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

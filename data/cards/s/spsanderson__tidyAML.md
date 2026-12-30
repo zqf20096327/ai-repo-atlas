@@ -1,6 +1,6 @@
 # spsanderson/tidyAML
 
-⭐ 69 · R · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/spsanderson/tidyAML) · [官网](http://www.spsanderson.com/tidyAML/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 语言的 AutoML 包：批量生成、训练并比较 tidymodels 模型**
 
@@ -11,7 +11,7 @@ tidyAML 是构建在 tidymodels 生态之上的 R 包，面向使用 tidyverse �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # lowcort1sol/ida-x64dbg-mcp
 
-⭐ 16 · Python · MIT · 推送 2026-05-21 · [GitHub](https://github.com/lowcort1sol/ida-x64dbg-mcp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **连接 Codex 等 AI agent 与 IDA Pro/x64dbg 的本地 MCP 逆向工程平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

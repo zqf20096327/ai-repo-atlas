@@ -1,6 +1,6 @@
 # shouzhuoshouzhuo/FloatTrip
 
-⭐ 85 · Python · 推送 2026-12-16 · [GitHub](https://github.com/shouzhuoshouzhuo/FloatTrip) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **对话式旅行规划 Agent：生成可继续修改的逐日行程**
 

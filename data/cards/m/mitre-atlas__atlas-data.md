@@ -1,6 +1,6 @@
 # mitre-atlas/atlas-data
 
-⭐ 224 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/mitre-atlas/atlas-data) · [官网](https://atlas.mitre.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI 系统对抗 TTP 知识库 MITRE ATLAS 的数据分发与工具库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

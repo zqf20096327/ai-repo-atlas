@@ -1,6 +1,6 @@
 # KuzuLabz/WaifuTagger
 
-⭐ 20 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/KuzuLabz/WaifuTagger) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/KuzuLabz/WaifuTagger) · 个人维护 · 中文 README
 
 **离线给图片打 danbooru 标签的 Android/桌面应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KuzuLabz/WaifuTagger 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-23", "2026-12-30"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-30 18 → 2026-12-29 20（+2）
+2026-12-01 18 → 2026-12-30 20（+2）
 
 
 ---

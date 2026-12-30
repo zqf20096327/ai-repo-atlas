@@ -1,6 +1,6 @@
 # yyexee/nautilus-trader
 
-⭐ 515 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/yyexee/nautilus-trader) · [官网](https://yyexee.github.io/nautilus-trader/) · 个人维护
+⭐ 513 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/yyexee/nautilus-trader) · [官网](https://yyexee.github.io/nautilus-trader/) · 个人维护
 
 **面向量化开发者的事件驱动回测与实盘交易引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yyexee/nautilus-trader 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 514 --> 519
-    line [518, 515, 515]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 512 --> 519
+    line [518, 515, 513]
 ```
 
-2026-12-26 518 → 2026-12-29 515（-3）
+2026-12-26 518 → 2026-12-30 513（-5）
 
 
 ---

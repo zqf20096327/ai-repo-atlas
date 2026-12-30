@@ -1,6 +1,6 @@
 # leehack/llamadart
 
-⭐ 99 · Dart · MIT · 推送 2026-12-27 · [GitHub](https://github.com/leehack/llamadart) · [官网](https://llamadart.leehack.com) · 个人维护
+⭐ 100 · Dart · MIT · 推送 2026-12-29 · [GitHub](https://github.com/leehack/llamadart) · [官网](https://llamadart.leehack.com) · 个人维护
 
 **Flutter/Dart 开发者在设备端本地运行 GGUF 与 LiteRT-LM 模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "leehack/llamadart 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-24", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 92 --> 100
-    line [93, 94, 95, 97, 98, 99, 99]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-24", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 92 --> 101
+    line [93, 94, 95, 97, 98, 99, 100]
 ```
 
-2026-11-30 93 → 2026-12-29 99（+6）
+2026-12-01 93 → 2026-12-30 100（+7）
 
 
 ---

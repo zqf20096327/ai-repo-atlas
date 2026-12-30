@@ -1,6 +1,6 @@
 # arplaboratory/satellite-thermal-geo-localization
 
-⭐ 104 · Python · MIT · 推送 2026-05-16 · [GitHub](https://github.com/arplaboratory/satellite-thermal-geo-localization) · [官网](https://xjh19971.github.io/STGL/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **无人机热成像与卫星图像跨模态地理定位研究代码（IROS 2023）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

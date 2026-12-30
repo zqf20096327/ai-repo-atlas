@@ -1,6 +1,6 @@
 # BovineOverlord/Loyal-Bear---The-SynthID-Scrambler
 
-⭐ 27 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/BovineOverlord/Loyal-Bear---The-SynthID-Scrambler) · 个人维护
+⭐ 28 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/BovineOverlord/Loyal-Bear---The-SynthID-Scrambler) · 个人维护
 
 **去除 AI 生成图像中 SynthID 水印的桌面工具**
 
@@ -45,12 +45,12 @@ Loyal Bear – The SynthID Scrambler 是一个去除图像内嵌 SynthID 隐形�
 ```mermaid
 xychart-beta
     title "BovineOverlord/Loyal-Bear---The-SynthID-Scrambler 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 27]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 24 --> 29
+    line [25, 26, 27, 28]
 ```
 
-2026-11-30 25 → 2026-12-29 27（+2）
+2026-12-01 25 → 2026-12-30 28（+3）
 
 
 ---

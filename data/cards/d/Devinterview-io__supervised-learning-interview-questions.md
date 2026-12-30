@@ -1,6 +1,6 @@
 # Devinterview-io/supervised-learning-interview-questions
 
-⭐ 26 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/supervised-learning-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **监督学习面试题库：70 道题与答案助你准备 ML 面试**
 

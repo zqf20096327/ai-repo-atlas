@@ -1,6 +1,6 @@
 # yangyixxxx/sunzi-strategy-advisor
 
-⭐ 12 · MIT · 推送 2026-07-28 · [GitHub](https://github.com/yangyixxxx/sunzi-strategy-advisor) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把《孙子兵法》执行为决策纪律的 AI Skill，输出战略诊断**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

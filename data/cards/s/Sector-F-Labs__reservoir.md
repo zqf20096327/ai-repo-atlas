@@ -1,6 +1,6 @@
 # Sector-F-Labs/reservoir
 
-⭐ 14 · Rust · BSD-3-Clause · 推送 2026-10-29 · [GitHub](https://github.com/Sector-F-Labs/reservoir) · [官网](http://sectorflabs.com/reservoir/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 LLM 对话的 CLI 记忆存储：Neo4j 图库与语义检索**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

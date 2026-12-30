@@ -1,6 +1,6 @@
 # aadityansha06/vecdb
 
-⭐ 17 · C · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/aadityansha06/vecdb) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **C 语言从零实现的磁盘存储 ANN 向量数据库**
 
@@ -11,7 +11,7 @@ OriginDB 是一个用 C 编写的磁盘存储近似最近邻向量数据库。�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

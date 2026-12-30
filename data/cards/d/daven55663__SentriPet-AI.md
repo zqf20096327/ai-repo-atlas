@@ -1,6 +1,6 @@
 # daven55663/SentriPet-AI
 
-⭐ 16 · C# · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/daven55663/SentriPet-AI) · [官网](https://daven55663.github.io/SentriPet-AI/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **桌面宠物：显示 Claude/Codex/Copilot 等订阅额度余量并提醒用掉**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

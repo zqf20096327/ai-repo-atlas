@@ -1,6 +1,6 @@
 # KPST-LAB/Qml-engine
 
-⭐ 15 · C++ · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/KPST-LAB/Qml-engine) · [官网](https://kpst-lab.github.io/Qml-engine/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向企业长会话与多租户负载的有状态多模态模型推理服务引擎**
 
@@ -11,7 +11,7 @@ C++17 与 CUDA 实现的有状态推理服务引擎，通过 OpenAI 兼容 HTTP 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

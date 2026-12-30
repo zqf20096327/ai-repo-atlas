@@ -1,6 +1,6 @@
 # dmarchevsky/lettuce
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/dmarchevsky/lettuce) · 个人维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/dmarchevsky/lettuce) · 个人维护
 
 **自托管个人 AI 助手：带持久记忆、定时任务与工具的手机端 agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dmarchevsky/lettuce 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-28 10 → 2026-12-29 10（+0）
+2026-12-28 10 → 2026-12-30 10（+0）
 
 
 ---

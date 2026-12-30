@@ -1,6 +1,6 @@
 # NeoJubao/dsh-fde
 
-⭐ 46 · JavaScript · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/NeoJubao/dsh-fde) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 FDE/售前的客户阶段看板，AI 按阶段方法准备材料**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

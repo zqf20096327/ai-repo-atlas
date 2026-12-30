@@ -1,6 +1,6 @@
 # irtazahashmi/ironpet
 
-⭐ 16 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/irtazahashmi/ironpet) · [官网](https://ironpet.ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Mac/iPhone/Watch 上监控与审批编码 agent 的桌面伴侣应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

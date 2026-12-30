@@ -1,6 +1,6 @@
 # teamROBI/DA-Fusion
 
-⭐ 10 · Python · MIT · 推送 2026-09-09 · [GitHub](https://github.com/teamROBI/DA-Fusion) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向机器人操作的 RGB-D 未见物体实例分割模型代码库**
 
@@ -11,7 +11,7 @@ ICRA 2025 论文的代码发布：用双 Swin Transformer 分支分别提取 RGB
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # tommasocerruti/detllm
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/tommasocerruti/detllm) · 个人维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/tommasocerruti/detllm) · 个人维护
 
 **LLM 推理确定性检验工具：测方差、定位差异原因**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tommasocerruti/detllm 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24]
 ```
 
-2026-11-30 22 → 2026-12-29 23（+1）
+2026-12-01 22 → 2026-12-30 24（+2）
 
 
 ---

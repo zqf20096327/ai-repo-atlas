@@ -1,6 +1,6 @@
 # MuhammadSadiyev/zllm
 
-⭐ 31 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/MuhammadSadiyev/zllm) · 个人维护
+⭐ 43 · C · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/MuhammadSadiyev/zllm) · [官网](https://huggingface.co/xabarquti) · 个人维护
 
 **本地 LLM 推理引擎：SSD 文档记忆加速本地问答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MuhammadSadiyev/zllm 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 30 --> 44
+    line [31, 43]
 ```
 
-2026-12-28 31 → 2026-12-29 31（+0）
+2026-12-28 31 → 2026-12-30 43（+12）
 
 
 ---

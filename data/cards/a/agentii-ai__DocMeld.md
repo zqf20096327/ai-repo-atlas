@@ -1,6 +1,6 @@
 # agentii-ai/DocMeld
 
-⭐ 101 · Python · 推送 2026-09-15 · [GitHub](https://github.com/agentii-ai/DocMeld) · [官网](https://www.agentii.ai) · 组织维护
+⭐ 102 · Python · 推送 2026-09-15 · [GitHub](https://github.com/agentii-ai/DocMeld) · [官网](https://www.agentii.ai) · 组织维护
 
 **面向 AI agent 的 PDF/Word/PPT 结构化知识流水线**
 
@@ -46,12 +46,12 @@ Python 库与 CLI，将 PDF、Word、PowerPoint 文档经 Bronze→Silver→Gold
 ```mermaid
 xychart-beta
     title "agentii-ai/DocMeld 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 100 --> 102
-    line [101, 101]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 100 --> 103
+    line [101, 102]
 ```
 
-2026-11-30 101 → 2026-12-29 101（+0）
+2026-12-01 101 → 2026-12-30 102（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Boom-Vitt/panyaforge
 
-⭐ 20 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Boom-Vitt/panyaforge) · 个人维护
+⭐ 28 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Boom-Vitt/panyaforge) · 个人维护
 
 **本地 AI 记忆库+GraphRAG+MCP 中心：多 AI 工具共享的第二大脑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Boom-Vitt/panyaforge 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 19 --> 29
+    line [20, 28]
 ```
 
-2026-12-28 20 → 2026-12-29 20（+0）
+2026-12-28 20 → 2026-12-30 28（+8）
 
 
 ---

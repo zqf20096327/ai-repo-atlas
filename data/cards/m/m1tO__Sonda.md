@@ -1,6 +1,6 @@
 # m1tO/Sonda
 
-⭐ 5 · C · MIT · 推送 2026-12-25 · [GitHub](https://github.com/m1tO/Sonda) · [官网](https://mithole.com/blog/sonda-un-giocattolo-per-curiosare-dentro-un-llm) · 个人维护
+⭐ 5 · C · MIT · 推送 2026-12-28 · [GitHub](https://github.com/m1tO/Sonda) · [官网](https://mithole.com/blog/sonda-un-giocattolo-per-curiosare-dentro-un-llm) · 个人维护
 
 **在本地探索 Qwen3 模型内部 SAE 特征的 Windows 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "m1tO/Sonda 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-17", "2026-12-30"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-17 5 → 2026-12-29 5（+0）
+2026-12-17 5 → 2026-12-30 5（+0）
 
 
 ---

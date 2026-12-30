@@ -1,6 +1,6 @@
 # laozuzhen/xianyu-openclaw-channel
 
-⭐ 97 · Python · 推送 2026-03-08 · [GitHub](https://github.com/laozuzhen/xianyu-openclaw-channel) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **将闲鱼消息接入 OpenClaw AI Agent 的频道插件**
 

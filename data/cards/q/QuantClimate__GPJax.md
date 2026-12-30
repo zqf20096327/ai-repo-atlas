@@ -1,6 +1,6 @@
 # QuantClimate/GPJax
 
-⭐ 681 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/QuantClimate/GPJax) · [官网](https://gpjax.quantclimate.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为研究者提供 JAX 生态中的高斯过程建模库**
 
@@ -11,7 +11,7 @@ GPJax 是构建在 JAX 与 Equinox 之上的高斯过程（GP）建模库，接�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

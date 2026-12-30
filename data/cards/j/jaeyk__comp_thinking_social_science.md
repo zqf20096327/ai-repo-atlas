@@ -1,6 +1,6 @@
 # jaeyk/comp_thinking_social_science
 
-⭐ 73 · TeX · CC0-1.0 · 推送 2026-02-01 · [GitHub](https://github.com/jaeyk/comp_thinking_social_science) · [官网](https://jaeyk.github.io/comp_thinking_social_science/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向社会科学家的计算思维开源教材项目**
 
@@ -11,7 +11,7 @@ Jekyll 静态站点形式的在线书籍仓库，帮助社会科学家建立计�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

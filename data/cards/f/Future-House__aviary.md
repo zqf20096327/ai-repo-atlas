@@ -1,6 +1,6 @@
 # Future-House/aviary
 
-⭐ 293 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Future-House/aviary) · [官网](https://futurehouse.gitbook.io/futurehouse-cookbook/aviary) · 组织维护
+⭐ 292 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Future-House/aviary) · [官网](https://futurehouse.gitbook.io/futurehouse-cookbook/aviary) · 组织维护
 
 **语言智能体强化学习环境库：科学任务的 gymnasium**
 
@@ -46,12 +46,12 @@ Future-House 维护的 Python 库，为语言智能体提供 gymnasium 式的自
 ```mermaid
 xychart-beta
     title "Future-House/aviary 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-22", "2026-12-30"]
     y-axis "stars" 290 --> 294
-    line [291, 292, 293, 293]
+    line [291, 292, 293, 292]
 ```
 
-2026-11-30 291 → 2026-12-29 293（+2）
+2026-12-01 291 → 2026-12-30 292（+1）
 
 
 ---

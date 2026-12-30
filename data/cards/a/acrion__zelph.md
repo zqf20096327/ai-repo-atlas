@@ -1,6 +1,6 @@
 # acrion/zelph
 
-⭐ 23 · C++ · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/acrion/zelph) · [官网](https://zelph.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **C++ 语义网络与推理引擎：规则、事实与数均为图中节点**
 
@@ -11,7 +11,7 @@ zelph 是以 C++ 编写、内嵌 Janet 脚本层的语义网络系统与推理�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # AdilShamim8/Production-grade-RAG
 
-⭐ 15 · Python · 推送 2026-04-05 · [GitHub](https://github.com/AdilShamim8/Production-grade-RAG) · [官网](https://grade-rag.streamlit.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的生产级 RAG 系统：PDF 摄入与有据问答**
 

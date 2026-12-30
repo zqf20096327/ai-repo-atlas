@@ -1,6 +1,6 @@
 # rraghavkaushik/NLP-Reading-List
 
-⭐ 10 · 推送 2026-04-28 · [GitHub](https://github.com/rraghavkaushik/NLP-Reading-List) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **跟踪 NLP 与 LLM 前沿进展的论文博客学习清单**
 

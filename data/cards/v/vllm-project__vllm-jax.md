@@ -1,6 +1,6 @@
 # vllm-project/vllm-jax
 
-⭐ 10 · 推送 2026-10-19 · [GitHub](https://github.com/vllm-project/vllm-jax) · [官网](https://docs.vllm.ai/projects/tpu) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **vLLM 的 TPU 硬件插件：在 TPU 上运行 JAX 模型服务**
 

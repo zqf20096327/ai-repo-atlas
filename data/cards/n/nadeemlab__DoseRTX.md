@@ -1,6 +1,6 @@
 # nadeemlab/DoseRTX
 
-⭐ 52 · Python · 推送 2026-11-14 · [GitHub](https://github.com/nadeemlab/DoseRTX) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向放疗的 3D 剂量预测：基于矩损失函数的深度学习模型**
 

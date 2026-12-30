@@ -1,6 +1,6 @@
 # Snehil-Shah/LibreSprite-MCP
 
-⭐ 53 · JavaScript · GPL-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/Snehil-Shah/LibreSprite-MCP) · [官网](https://pypi.org/project/libresprite-mcp) · 个人维护
+⭐ 54 · JavaScript · GPL-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/Snehil-Shah/LibreSprite-MCP) · [官网](https://pypi.org/project/libresprite-mcp) · 个人维护
 
 **让 LLM 通过 MCP 远程操作 LibreSprite 的服务器**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Snehil-Shah/LibreSprite-MCP 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 51 --> 54
-    line [52, 53, 53]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 51 --> 55
+    line [52, 53, 54]
 ```
 
-2026-11-30 52 → 2026-12-29 53（+1）
+2026-12-01 52 → 2026-12-30 54（+2）
 
 
 ---

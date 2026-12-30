@@ -1,6 +1,6 @@
 # quangkhai5122/ASL_Pytorch
 
-⭐ 11 · Python · 推送 2026-06-02 · [GitHub](https://github.com/quangkhai5122/ASL_Pytorch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Kaggle GISLR 数据集的 ASL 手语词识别 PyTorch 基线**
 

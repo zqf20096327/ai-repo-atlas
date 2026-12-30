@@ -1,6 +1,6 @@
 # qiantongtech/qKnow
 
-⭐ 304 · Java · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/qiantongtech/qKnow) · [官网](https://community.qknow.ai/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向企业的知识增强 AI agent 平台：知识库+知识图谱+可视化编排**
 
@@ -11,7 +11,7 @@ qKnow 是一个以知识增强为核心的开源 AI agent 平台，将文档与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

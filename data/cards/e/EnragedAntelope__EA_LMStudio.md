@@ -1,6 +1,6 @@
 # EnragedAntelope/EA_LMStudio
 
-⭐ 28 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/EnragedAntelope/EA_LMStudio) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/EnragedAntelope/EA_LMStudio) · 个人维护
 
 **ComfyUI 节点：经 LM Studio 接入本地 LLM/VLM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EnragedAntelope/EA_LMStudio 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 25 --> 29
-    line [26, 27, 28, 28]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 25 --> 30
+    line [26, 27, 28, 29]
 ```
 
-2026-11-30 26 → 2026-12-29 28（+2）
+2026-12-01 26 → 2026-12-30 29（+3）
 
 
 ---

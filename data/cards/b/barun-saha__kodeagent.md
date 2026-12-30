@@ -1,6 +1,6 @@
 # barun-saha/kodeagent
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/barun-saha/kodeagent) · [官网](https://kodeagent.readthedocs.io/en/latest/) · 个人维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/barun-saha/kodeagent) · [官网](https://kodeagent.readthedocs.io/en/latest/) · 个人维护
 
 **给开发者的极简 Python AI agent 引擎/构建框架**
 
@@ -46,12 +46,12 @@ KodeAgent 是一个基于 Python 3.10+ 的无框架式 AI agent 构建库，定�
 ```mermaid
 xychart-beta
     title "barun-saha/kodeagent 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-30"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-11-30 46 → 2026-12-29 47（+1）
+2026-12-01 46 → 2026-12-30 47（+1）
 
 
 ---

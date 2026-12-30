@@ -1,6 +1,6 @@
 # fleixweb/superwiki
 
-⭐ 4 · 推送 2026-12-25 · [GitHub](https://github.com/fleixweb/superwiki) · [官网](https://github.com/fleixweb/superwiki) · 个人维护 · 中文 README
+⭐ 6 · 推送 2026-12-29 · [GitHub](https://github.com/fleixweb/superwiki) · [官网](https://github.com/fleixweb/superwiki) · 个人维护 · 中文 README
 
 **外贸人员的本地 AI 产品知识库，供多个 AI 客户端查询**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fleixweb/superwiki 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-26", "2026-12-30"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
 ```
 
-2026-12-26 4 → 2026-12-29 4（+0）
+2026-12-26 4 → 2026-12-30 6（+2）
 
 
 ---

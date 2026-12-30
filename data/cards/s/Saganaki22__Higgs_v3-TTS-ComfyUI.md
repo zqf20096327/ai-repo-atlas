@@ -1,6 +1,6 @@
 # Saganaki22/Higgs_v3-TTS-ComfyUI
 
-⭐ 77 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Saganaki22/Higgs_v3-TTS-ComfyUI) · [官网](https://huggingface.co/bosonai/higgs-audio-v3-tts-4b) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在 ComfyUI 中运行 Higgs Audio v3 多语种 TTS 的节点包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

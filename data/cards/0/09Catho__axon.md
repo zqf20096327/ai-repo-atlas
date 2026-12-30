@@ -1,6 +1,6 @@
 # 09Catho/axon
 
-⭐ 19 · JavaScript · 推送 2026-05-19 · [GitHub](https://github.com/09Catho/axon) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **GPT-2 生成过程的实时 3D 可视化：逐 token 呈现 SAE 特征激活**
 

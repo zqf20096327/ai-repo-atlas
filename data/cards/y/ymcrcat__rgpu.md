@@ -1,6 +1,6 @@
 # ymcrcat/rgpu
 
-⭐ 84 · C++ · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/ymcrcat/rgpu) · [官网](https://rgpu.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **远程 GPU 运行时：本机 Python/PyTorch 程序在远端 NVIDIA GPU 上执行**
 
@@ -11,7 +11,7 @@ rGPU 让客户端程序（如在无 CUDA 的 Mac 上）将 GPU 计算卸载到�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

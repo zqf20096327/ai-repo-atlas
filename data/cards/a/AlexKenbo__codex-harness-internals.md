@@ -1,6 +1,6 @@
 # AlexKenbo/codex-harness-internals
 
-⭐ 14 · 推送 2026-04-20 · [GitHub](https://github.com/AlexKenbo/codex-harness-internals) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **逆向整理的 OpenAI Codex CLI harness 内部机制规格知识库**
 

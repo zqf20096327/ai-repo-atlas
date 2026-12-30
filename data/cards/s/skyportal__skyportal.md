@@ -1,6 +1,6 @@
 # skyportal/skyportal
 
-⭐ 136 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/skyportal/skyportal) · [官网](https://skyportal.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向天文研究团队的时域天文数据协作平台**
 
@@ -11,7 +11,7 @@ SkyPortal 是一个天文数据平台，为时域天文学研究提供协作功�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # caomanhhaipt/Extractive-Multi-document-Summarization
 
-⭐ 12 · Perl · 推送 2026-04-18 · [GitHub](https://github.com/caomanhhaipt/Extractive-Multi-document-Summarization) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多文档抽取式摘要研究代码：K-means+质心+MMR+句位置**
 

@@ -1,6 +1,6 @@
 # manu14357/zskills
 
-⭐ 16 · Python · MIT · 推送 2026-07-24 · [GitHub](https://github.com/manu14357/zskills) · [官网](https://zskills.vercel.app) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-07-24 · [GitHub](https://github.com/manu14357/zskills) · [官网](https://zskills.vercel.app) · 个人维护
 
 **面向 AI agent 的 SKILL.md 技能注册表：发现、安装、贡献技能**
 
@@ -45,12 +45,12 @@ GitHub 原生的 agent 技能注册平台：技能以 SKILL.md 文件存于仓�
 ```mermaid
 xychart-beta
     title "manu14357/zskills 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 17（+1）
 
 
 ---

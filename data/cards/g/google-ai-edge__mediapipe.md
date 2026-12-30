@@ -1,6 +1,6 @@
 # google-ai-edge/mediapipe
 
-⭐ 38,386 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/google-ai-edge/mediapipe) · [官网](https://ai.google.dev/edge/mediapipe) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **端侧实时流媒体 ML 解决方案库：移动/桌面/IoT 部署**
 
@@ -11,7 +11,7 @@ Google 开源的端侧机器学习方案集，面向希望为应用添加 ML 功
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

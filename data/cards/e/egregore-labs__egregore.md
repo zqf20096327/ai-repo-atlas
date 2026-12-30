@@ -1,6 +1,6 @@
 # egregore-labs/egregore
 
-⭐ 291 · Shell · MIT · 推送 2026-11-07 · [GitHub](https://github.com/egregore-labs/egregore) · [官网](https://egregore.xyz/) · 组织维护
+⭐ 292 · Shell · MIT · 推送 2026-11-07 · [GitHub](https://github.com/egregore-labs/egregore) · [官网](https://egregore.xyz/) · 组织维护
 
 **给团队与其 AI 编码 agent 的共享组织记忆层**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "egregore-labs/egregore 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-07", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-24", "2026-12-30"]
     y-axis "stars" 290 --> 295
-    line [294, 293, 292, 291, 291]
+    line [294, 293, 292, 291, 292]
 ```
 
-2026-11-30 294 → 2026-12-29 291（-3）
+2026-12-01 294 → 2026-12-30 292（-2）
 
 
 ---

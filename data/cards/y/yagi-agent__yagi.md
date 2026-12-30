@@ -1,6 +1,6 @@
 # yagi-agent/yagi
 
-⭐ 45 · Go · 推送 2026-09-01 · [GitHub](https://github.com/yagi-agent/yagi) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多 LLM 供应商的 CLI 聊天客户端，支持运行时 Go 插件**
 

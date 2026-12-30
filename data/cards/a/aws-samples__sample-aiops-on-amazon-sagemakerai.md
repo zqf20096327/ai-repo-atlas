@@ -1,6 +1,6 @@
 # aws-samples/sample-aiops-on-amazon-sagemakerai
 
-⭐ 14 · Jupyter Notebook · MIT-0 · 推送 2026-09-15 · [GitHub](https://github.com/aws-samples/sample-aiops-on-amazon-sagemakerai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AWS 官方 GenAI/ML 运维（ModelOps）示例与研讨会集合**
 
@@ -11,7 +11,7 @@ aws-samples 维护的示例仓库，围绕 Amazon SageMakerAI 展开 GenAIOps/ML
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT-0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

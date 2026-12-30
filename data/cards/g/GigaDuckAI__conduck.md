@@ -1,6 +1,6 @@
 # GigaDuckAI/conduck
 
-⭐ 41 · Swift · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/GigaDuckAI/conduck) · [官网](https://conduck.com) · 个人维护
+⭐ 41 · Swift · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/GigaDuckAI/conduck) · [官网](https://conduck.com) · 个人维护
 
 **连接自选 AI 的原生 Apple 多设备开源客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GigaDuckAI/conduck 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-30"]
     y-axis "stars" 39 --> 42
     line [40, 41, 41]
 ```
 
-2026-11-30 40 → 2026-12-29 41（+1）
+2026-12-01 40 → 2026-12-30 41（+1）
 
 
 ---

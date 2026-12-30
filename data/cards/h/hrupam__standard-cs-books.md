@@ -1,6 +1,6 @@
 # hrupam/standard-cs-books
 
-⭐ 18 · 推送 2026-12-23 · [GitHub](https://github.com/hrupam/standard-cs-books) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **按学科分类的 CS 标准教科书 PDF 合集（39 本/13 类）**
 

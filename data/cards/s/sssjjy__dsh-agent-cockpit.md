@@ -1,6 +1,6 @@
 # sssjjy/dsh-agent-cockpit
 
-⭐ 7 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/sssjjy/dsh-agent-cockpit) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/sssjjy/dsh-agent-cockpit) · 个人维护 · 中文 README
 
 **面向 DeepSeek Harness 的多智能体贾维斯控制工作台插件**
 
@@ -46,12 +46,12 @@ DSH（DeepSeek Harness）宿主的插件包，将中枢任务调度（SQLite 任
 ```mermaid
 xychart-beta
     title "sssjjy/dsh-agent-cockpit 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 8
-    line [4, 5, 7, 7]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 13
+    line [4, 5, 7, 12]
 ```
 
-2026-12-26 4 → 2026-12-29 7（+3）
+2026-12-26 4 → 2026-12-30 12（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # nebari-dev/nebari-docs
 
-⭐ 22 · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/nebari-dev/nebari-docs) · [官网](https://www.nebari.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **团队数据科学与 MLOps 平台的文档仓库：Nebari 使用与部署说明**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

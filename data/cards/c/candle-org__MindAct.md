@@ -1,6 +1,6 @@
 # candle-org/MindAct
 
-⭐ 922 · Python · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/candle-org/MindAct) · [官网](http://mindnlp.readthedocs.io/) · 组织维护
+⭐ 921 · Python · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/candle-org/MindAct) · [官网](http://mindnlp.readthedocs.io/) · 组织维护
 
 **桌面操作任务模仿学习策略的可复现训练评测框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "candle-org/MindAct 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-30"]
     y-axis "stars" 920 --> 923
-    line [921, 922, 922]
+    line [921, 922, 921]
 ```
 
-2026-11-30 921 → 2026-12-29 922（+1）
+2026-12-01 921 → 2026-12-30 921（+0）
 
 
 ---

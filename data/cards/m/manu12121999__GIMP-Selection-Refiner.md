@@ -1,6 +1,6 @@
 # manu12121999/GIMP-Selection-Refiner
 
-⭐ 32 · Python · 推送 2026-02-01 · [GitHub](https://github.com/manu12121999/GIMP-Selection-Refiner) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **GIMP 插件：用 SAM2 神经网络细化粗略选区**
 

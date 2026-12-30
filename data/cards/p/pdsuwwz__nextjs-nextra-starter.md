@@ -1,6 +1,6 @@
 # pdsuwwz/nextjs-nextra-starter
 
-⭐ 321 · TypeScript · MIT · 推送 2026-09-17 · [GitHub](https://github.com/pdsuwwz/nextjs-nextra-starter) · [官网](https://nextra.likemashang.com/zh) · 个人维护 · 中文 README
+⭐ 322 · TypeScript · MIT · 推送 2026-09-17 · [GitHub](https://github.com/pdsuwwz/nextjs-nextra-starter) · [官网](https://nextra.likemashang.com/zh) · 个人维护 · 中文 README
 
 **面向独立开发者与小团队的 Next.js 博客/文档/AI SaaS 落地页模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pdsuwwz/nextjs-nextra-starter 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-13", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 318 --> 322
-    line [320, 319, 320, 321, 321]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-13", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 318 --> 323
+    line [320, 319, 320, 321, 322]
 ```
 
-2026-11-30 320 → 2026-12-29 321（+1）
+2026-12-01 320 → 2026-12-30 322（+2）
 
 
 ---

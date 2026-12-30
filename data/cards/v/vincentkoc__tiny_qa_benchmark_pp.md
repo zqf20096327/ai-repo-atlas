@@ -1,6 +1,6 @@
 # vincentkoc/tiny_qa_benchmark_pp
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-04-30 · [GitHub](https://github.com/vincentkoc/tiny_qa_benchmark_pp) · 个人维护 · 中文 README
+⭐ 19 · Python · Apache-2.0 · 推送 2026-04-30 · [GitHub](https://github.com/vincentkoc/tiny_qa_benchmark_pp) · 个人维护 · 中文 README
 
 **52 题微型 QA 基准与多语言合成生成器，用于 LLM 快速回归测试**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vincentkoc/tiny_qa_benchmark_pp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-30 19（+1）
 
 
 ---

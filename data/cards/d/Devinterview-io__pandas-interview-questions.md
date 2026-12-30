@@ -1,6 +1,6 @@
 # Devinterview-io/pandas-interview-questions
 
-⭐ 75 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/pandas-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Pandas 面试题库：45 题含答案，备面试**
 

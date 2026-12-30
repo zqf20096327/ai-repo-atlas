@@ -1,6 +1,6 @@
 # PascalAI2024/JarvisNano
 
-⭐ 12 · C · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/PascalAI2024/JarvisNano) · [官网](https://pascalai2024.github.io/JarvisNano/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Waveshare ESP32-S3 AMOLED 开发板的语音优先桌面 AI 伴侣固件**
 
@@ -11,7 +11,7 @@ JarvisNano 将 Waveshare ESP32-S3-Touch-AMOLED-1.75C 开发板固化为独立运
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

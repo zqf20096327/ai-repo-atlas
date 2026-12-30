@@ -1,6 +1,6 @@
 # open-metadata/ai-sdk
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/open-metadata/ai-sdk) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为数据团队提供通过 MCP 工具与 Collate AI 助手访问元数据的 SDK**
 
@@ -11,7 +11,7 @@ OpenMetadata 与 Collate 的 AI SDK，提供两条路径：将元数据平台暴
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

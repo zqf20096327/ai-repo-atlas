@@ -1,6 +1,6 @@
 # striderZA/tern-wingman
 
-⭐ 4 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/striderZA/tern-wingman) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/striderZA/tern-wingman) · 个人维护
 
 **Tern 内的 omp agent 任务看板：隔离执行、审查后再合并**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "striderZA/tern-wingman 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-27 4 → 2026-12-29 4（+0）
+2026-12-27 4 → 2026-12-30 4（+0）
 
 
 ---

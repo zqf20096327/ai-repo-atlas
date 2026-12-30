@@ -1,6 +1,6 @@
 # huggingface/AIFS-single-2.0-on-all-GPUs
 
-⭐ 14 · Jupyter Notebook · 推送 2026-07-24 · [GitHub](https://github.com/huggingface/AIFS-single-2.0-on-all-GPUs) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 AIFS 气象预报模型在任意 GPU/CPU 上本地运行的补丁与教程**
 

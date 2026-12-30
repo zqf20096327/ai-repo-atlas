@@ -1,6 +1,6 @@
 # ArchAngelAries/TagScribeR
 
-⭐ 38 · Python · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/ArchAngelAries/TagScribeR) · 个人维护
+⭐ 38 · Python · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/ArchAngelAries/TagScribeR) · 个人维护
 
 **本地 GPU 数据集标注工作室：图像打标、清洗与 LoRA 训练一体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ArchAngelAries/TagScribeR 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-30 38 → 2026-12-29 38（+0）
+2026-12-01 38 → 2026-12-30 38（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # kbhujbal/BRATS_brain_tumor_detection_and_segmentation_twopathwayCNN
 
-⭐ 24 · Python · MIT · 推送 2026-04-12 · [GitHub](https://github.com/kbhujbal/BRATS_brain_tumor_detection_and_segmentation_twopathwayCNN) · [官网](https://thegrenze.com/index.php?display=page&view=journalabstract&absid=1701&id=8) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **PyTorch 复现双通路 CNN 脑肿瘤 MRI 分割（BraTS 2020）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

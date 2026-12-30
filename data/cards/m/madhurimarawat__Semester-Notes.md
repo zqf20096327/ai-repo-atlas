@@ -1,6 +1,6 @@
 # madhurimarawat/Semester-Notes
 
-⭐ 76 · HTML · MIT · 推送 2026-11-24 · [GitHub](https://github.com/madhurimarawat/Semester-Notes) · [官网](https://madhurimarawat.github.io/Semester-Notes/) · 个人维护
+⭐ 77 · HTML · MIT · 推送 2026-11-24 · [GitHub](https://github.com/madhurimarawat/Semester-Notes) · [官网](https://madhurimarawat.github.io/Semester-Notes/) · 个人维护
 
 **面向 CSE 本科生的 AI 与数据科学学期课程笔记与资料集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "madhurimarawat/Semester-Notes 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
-    y-axis "stars" 74 --> 77
-    line [75, 76, 76]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
+    y-axis "stars" 74 --> 78
+    line [75, 76, 77]
 ```
 
-2026-11-30 75 → 2026-12-29 76（+1）
+2026-12-01 75 → 2026-12-30 77（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Eipgen/Atomistic-Machine-Learning-for-Computational-Chemistry
 
-⭐ 211 · MIT · 推送 2026-10-23 · [GitHub](https://github.com/Eipgen/Atomistic-Machine-Learning-for-Computational-Chemistry) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **计算化学原子级机器学习模型策展清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

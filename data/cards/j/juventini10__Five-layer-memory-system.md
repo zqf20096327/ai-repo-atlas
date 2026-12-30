@@ -1,6 +1,6 @@
 # juventini10/Five-layer-memory-system
 
-⭐ 29 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/juventini10/Five-layer-memory-system) · [官网](https://github.com/juventini10/Five-layer-memory-system) · 个人维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/juventini10/Five-layer-memory-system) · [官网](https://github.com/juventini10/Five-layer-memory-system) · 个人维护 · 中文 README
 
 **为 13 端 AI 助手建立五层个人记忆的 Markdown 系统与 hooks 包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "juventini10/Five-layer-memory-system 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-18", "2026-12-25", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 24 --> 30
-    line [25, 26, 27, 28, 29, 29]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-18", "2026-12-25", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 24 --> 33
+    line [25, 26, 27, 28, 29, 32]
 ```
 
-2026-11-30 25 → 2026-12-29 29（+4）
+2026-12-01 25 → 2026-12-30 32（+7）
 
 
 ---

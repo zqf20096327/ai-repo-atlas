@@ -1,6 +1,6 @@
 # ModelOriented/DALEX
 
-⭐ 1,494 · Python · GPL-3.0 · 推送 2026-07-15 · [GitHub](https://github.com/ModelOriented/DALEX) · [官网](https://dalex.drwhy.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **模型无关的机器学习模型解释与探索工具包（R/Python）**
 
@@ -11,7 +11,7 @@ DALEX 提供模型不可知的解释框架：核心函数 explain() 包装任意
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

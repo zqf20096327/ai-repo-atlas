@@ -1,6 +1,6 @@
 # SciML/HighDimPDE.jl
 
-⭐ 90 · Julia · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/SciML/HighDimPDE.jl) · [官网](https://docs.sciml.ai/HighDimPDE/stable/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用深度学习方法求解高维非线性 PDE 的 Julia 包**
 
@@ -11,7 +11,7 @@ HighDimPDE.jl 是一个 Julia 包，用于求解高维非局部、非线性偏�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

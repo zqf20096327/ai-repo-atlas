@@ -1,6 +1,6 @@
 # jengzang/dialects-backend
 
-⭐ 11 · Python · 推送 2026-11-11 · [GitHub](https://github.com/jengzang/dialects-backend) · [官网](https://dialects.yzup.top) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **汉语方言地理语言学研究后端：提供读音查询、音系分析、声学与聚类 API**
 

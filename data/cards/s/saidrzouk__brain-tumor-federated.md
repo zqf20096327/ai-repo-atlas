@@ -1,6 +1,6 @@
 # saidrzouk/brain-tumor-federated
 
-⭐ 11 · Python · 推送 2026-12-13 · [GitHub](https://github.com/saidrzouk/brain-tumor-federated) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **联邦学习脑肿瘤 MRI 四分类研究原型**
 

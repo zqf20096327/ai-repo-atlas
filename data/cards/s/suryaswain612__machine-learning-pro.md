@@ -1,6 +1,6 @@
 # suryaswain612/machine-learning-pro
 
-⭐ 15 · Python · 推送 2026-08-24 · [GitHub](https://github.com/suryaswain612/machine-learning-pro) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习结构化学习路径仓库：从基础到进阶的笔记与代码**
 

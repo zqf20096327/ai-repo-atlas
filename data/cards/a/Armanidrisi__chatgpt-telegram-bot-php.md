@@ -1,6 +1,6 @@
 # Armanidrisi/chatgpt-telegram-bot-php
 
-⭐ 18 · PHP · 推送 2026-06-29 · [GitHub](https://github.com/Armanidrisi/chatgpt-telegram-bot-php) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **PHP 编写的 Telegram ChatGPT 对话机器人，通过 OpenAI API 回复**
 

@@ -1,6 +1,6 @@
 # SocAIty/APIPod
 
-⭐ 30 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/SocAIty/APIPod) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 AI 服务的 FastAPI 风格框架：本地开发到 GPU 云部署**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

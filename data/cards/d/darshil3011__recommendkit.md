@@ -1,6 +1,6 @@
 # darshil3011/recommendkit
 
-⭐ 15 · Python · 推送 2026-04-10 · [GitHub](https://github.com/darshil3011/recommendkit) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **双塔推荐系统框架：JSON 配置即用的训练与推理库**
 

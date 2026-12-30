@@ -1,6 +1,6 @@
 # InseeFrLab/torchTextClassifiers
 
-⭐ 23 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/InseeFrLab/torchTextClassifiers) · [官网](https://inseefrlab.github.io/torchTextClassifiers/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 PyTorch 的文本分类框架，支持类别变量混合输入**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

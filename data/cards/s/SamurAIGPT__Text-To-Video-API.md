@@ -1,6 +1,6 @@
 # SamurAIGPT/Text-To-Video-API
 
-⭐ 31 · MIT · 推送 2026-08-02 · [GitHub](https://github.com/SamurAIGPT/Text-To-Video-API) · [官网](https://docs.vadoo.tv) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **文本生成短视频的 API 文档仓库：调用生成 TikTok/Shorts 风格视频**
 
@@ -11,7 +11,7 @@ Vadoo Text-to-Video API 的使用文档仓库：通过一个 POST 端点，传�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # apideck-libraries/mcp
 
-⭐ 20 · Dockerfile · MIT · 推送 2026-12-20 · [GitHub](https://github.com/apideck-libraries/mcp) · [官网](https://mcp.apideck.dev/mcp) · 组织维护
+⭐ 20 · Dockerfile · MIT · 推送 2026-12-29 · [GitHub](https://github.com/apideck-libraries/mcp) · [官网](https://mcp.apideck.dev/mcp) · 组织维护
 
 **让 MCP agent 通过 Apideck 统一 API 访问 200+ 连接器**
 
@@ -45,12 +45,12 @@ Apideck Unified API 的 Model Context Protocol 服务器，支持会计、CRM、
 ```mermaid
 xychart-beta
     title "apideck-libraries/mcp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 20（+0）
 
 
 ---

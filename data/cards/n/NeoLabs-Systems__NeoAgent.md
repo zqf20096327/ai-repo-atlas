@@ -1,6 +1,6 @@
 # NeoLabs-Systems/NeoAgent
 
-⭐ 28 · Dart · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/NeoLabs-Systems/NeoAgent) · [官网](https://neolabs-systems.github.io/NeoAgent/) · 个人维护
+⭐ 28 · Dart · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/NeoLabs-Systems/NeoAgent) · [官网](https://neolabs-systems.github.io/NeoAgent/) · 个人维护
 
 **自托管的个人 AI agent：自动化、消息通道与设备控制**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "NeoLabs-Systems/NeoAgent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-30 28（+0）
 
 
 ---

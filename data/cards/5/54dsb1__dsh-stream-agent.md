@@ -1,6 +1,6 @@
 # 54dsb1/dsh-stream-agent
 
-⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/54dsb1/dsh-stream-agent) · [官网](https://www.npmjs.com/package/@hugesb/dsh-stream-agent) · 个人维护 · 中文 README
+⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/54dsb1/dsh-stream-agent) · [官网](https://www.npmjs.com/package/@hugesb/dsh-stream-agent) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 提供单流 agent 协议的插件**
 
@@ -46,12 +46,12 @@ DeepSeek Harness 的 Cordis 插件，将宿主的回合制工具调用改为单�
 ```mermaid
 xychart-beta
     title "54dsb1/dsh-stream-agent 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-24", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-24", "2026-12-28", "2026-12-30"]
     y-axis "stars" 2 --> 10
     line [3, 5, 6, 7, 8, 9, 9]
 ```
 
-2026-12-02 3 → 2026-12-29 9（+6）
+2026-12-02 3 → 2026-12-30 9（+6）
 
 
 ---

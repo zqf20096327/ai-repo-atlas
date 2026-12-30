@@ -1,6 +1,6 @@
 # spyrae/kronos-agent-os
 
-⭐ 66 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/spyrae/kronos-agent-os) · [官网](https://github.com/spyrae/kronos-agent-os/tree/main/docs) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的持久化 AI agent 运行时：内存、技能、MCP 工具与调度**
 
@@ -11,7 +11,7 @@ KAOS 是一个 agent 操作层/运行时，将持久化 agent 所需的子系统
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

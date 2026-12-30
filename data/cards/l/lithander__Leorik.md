@@ -1,6 +1,6 @@
 # lithander/Leorik
 
-⭐ 43 · C# · MIT · 推送 2026-05-15 · [GitHub](https://github.com/lithander/Leorik) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **C# 编写的开源 UCI 国际象棋引擎，支持标准棋与Chess960**
 
@@ -11,7 +11,7 @@ UCI 协议国际象棋引擎，用 C# / .NET 编写，运行于外部棋类 GUI�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

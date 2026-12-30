@@ -1,6 +1,6 @@
 # jagreehal/ai-sdk-ollama
 
-⭐ 135 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/jagreehal/ai-sdk-ollama) · [官网](https://www.npmjs.com/package/ai-sdk-ollama) · 个人维护
+⭐ 135 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/jagreehal/ai-sdk-ollama) · [官网](https://www.npmjs.com/package/ai-sdk-ollama) · 个人维护
 
 **让 Vercel AI SDK 接入 Ollama 的 provider 库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jagreehal/ai-sdk-ollama 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
     y-axis "stars" 133 --> 136
     line [134, 135, 135]
 ```
 
-2026-11-30 134 → 2026-12-29 135（+1）
+2026-12-01 134 → 2026-12-30 135（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ArdaGen/STEM-Automated-Nanoparticle-Analysis-YOLOv8-SAM
 
-⭐ 39 · Python · MIT · 推送 2026-04-13 · [GitHub](https://github.com/ArdaGen/STEM-Automated-Nanoparticle-Analysis-YOLOv8-SAM) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **S/TEM 电镜图像纳米颗粒自动检测分割与粒径分析工作流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

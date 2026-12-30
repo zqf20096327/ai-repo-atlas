@@ -1,6 +1,6 @@
 # YanpengQi7/ai-reliability-copilot
 
-⭐ 74 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/YanpengQi7/ai-reliability-copilot) · [官网](https://ai-reliability-copilot.vercel.app) · 个人维护 · 中文 README
+⭐ 74 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/YanpengQi7/ai-reliability-copilot) · [官网](https://ai-reliability-copilot.vercel.app) · 个人维护 · 中文 README
 
 **给 on-call 工程师：粘贴告警，生成带证据引用的事故诊断**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YanpengQi7/ai-reliability-copilot 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-16", "2026-12-30"]
     y-axis "stars" 73 --> 83
     line [81, 82, 74, 74]
 ```
 
-2026-11-30 81 → 2026-12-29 74（-7）
+2026-12-01 81 → 2026-12-30 74（-7）
 
 
 ---

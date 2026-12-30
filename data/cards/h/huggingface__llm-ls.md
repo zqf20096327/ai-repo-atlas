@@ -1,6 +1,6 @@
 # huggingface/llm-ls
 
-⭐ 890 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/huggingface/llm-ls) · 组织维护
+⭐ 891 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/huggingface/llm-ls) · 组织维护
 
 **利用 LLM 做代码补全的 LSP 服务器，供 IDE 扩展接入**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/llm-ls 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 887 --> 891
-    line [888, 889, 890, 890]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 887 --> 892
+    line [888, 889, 890, 891]
 ```
 
-2026-11-30 888 → 2026-12-29 890（+2）
+2026-12-01 888 → 2026-12-30 891（+3）
 
 
 ---

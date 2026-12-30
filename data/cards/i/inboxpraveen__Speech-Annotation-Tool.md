@@ -1,6 +1,6 @@
 # inboxpraveen/Speech-Annotation-Tool
 
-⭐ 11 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/inboxpraveen/Speech-Annotation-Tool) · [官网](https://inboxpraveen.github.io/projects/project-4.html) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把音频文件夹转为审核后语音数据集的自托管工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

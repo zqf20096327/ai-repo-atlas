@@ -1,6 +1,6 @@
 # chroy66/pgvector
 
-⭐ 439 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/chroy66/pgvector) · [官网](https://chroy66.github.io/pgvector/) · 个人维护
+⭐ 496 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/chroy66/pgvector) · [官网](https://chroy66.github.io/pgvector/) · 个人维护
 
 **面向 Windows 用户的 pgvector 向量检索参考文档页**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chroy66/pgvector 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 8 --> 478
-    line [47, 183, 257, 370, 439, 439]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 540
+    line [47, 183, 257, 370, 439, 496]
 ```
 
-2026-12-24 47 → 2026-12-29 439（+392）
+2026-12-24 47 → 2026-12-30 496（+449）
 
 
 ---

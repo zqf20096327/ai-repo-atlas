@@ -1,6 +1,6 @@
 # HussainAther/machinelearning
 
-⭐ 10 · Jupyter Notebook · 推送 2026-10-13 · [GitHub](https://github.com/HussainAther/machinelearning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习课程的作业、笔记与示例代码目录**
 

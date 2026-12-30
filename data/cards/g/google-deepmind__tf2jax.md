@@ -1,6 +1,6 @@
 # google-deepmind/tf2jax
 
-⭐ 125 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/google-deepmind/tf2jax) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **将 TensorFlow 函数/图转换为 JAX 函数的实验性转换库**
 
@@ -11,7 +11,7 @@ Google DeepMind 维护的转换库：通过追踪 tf.function 生成 GraphDef，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

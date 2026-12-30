@@ -1,6 +1,6 @@
 # Azure-Samples/AI-Gateway
 
-⭐ 1,019 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Azure-Samples/AI-Gateway) · [官网](https://aka.ms/ai-gateway/labs) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 Azure API Management 的企业级 AI 网关实验室合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

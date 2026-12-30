@@ -1,6 +1,6 @@
 # flyingdoog/awesome-graph-explainability-papers
 
-⭐ 823 · 推送 2026-11-12 · [GitHub](https://github.com/flyingdoog/awesome-graph-explainability-papers) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **GNN 可解释性研究论文策展清单（987 篇）**
 

@@ -1,6 +1,6 @@
 # tensorflow/text
 
-⭐ 1,297 · C++ · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/tensorflow/text) · [官网](https://www.tensorflow.org/beta/tutorials/tensorflow_text/intro) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **TensorFlow 官方文本预处理算子库，供 TF2 文本模型使用**
 
@@ -11,7 +11,7 @@ TensorFlow 团队维护的 Python 库，提供在 TensorFlow 图内执行的文�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

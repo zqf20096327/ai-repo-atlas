@@ -1,6 +1,6 @@
 # kkakkkka/ETRIS
 
-⭐ 153 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/kkakkkka/ETRIS) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ICCV 2023 论文 ETRIS 官方实现：指代图像分割的参数高效微调**
 
@@ -11,7 +11,7 @@ Bridging Vision and Language Encoders 一文（ICCV 2023）的官方 PyTorch 代
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

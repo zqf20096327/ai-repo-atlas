@@ -1,6 +1,6 @@
 # yyexee/xerj
 
-⭐ 276 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/yyexee/xerj) · [官网](https://yyexee.github.io/xerj/) · 个人维护
+⭐ 276 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/yyexee/xerj) · [官网](https://yyexee.github.io/xerj/) · 个人维护
 
 **给 LLM agent 提供语义检索与 MCP 服务的工具**
 
@@ -43,12 +43,12 @@ xerj 定位为面向 agent 的 AI 搜索引擎与 MCP 服务器，打包为独�
 ```mermaid
 xychart-beta
     title "yyexee/xerj 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
     y-axis "stars" 275 --> 279
     line [278, 276, 276]
 ```
 
-2026-12-26 278 → 2026-12-29 276（-2）
+2026-12-26 278 → 2026-12-30 276（-2）
 
 
 ---

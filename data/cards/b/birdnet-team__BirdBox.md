@@ -1,6 +1,6 @@
 # birdnet-team/BirdBox
 
-⭐ 52 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/birdnet-team/BirdBox) · [官网](https://birdnet-team.github.io/BirdBox/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **研究者用深度学习检测音频录音中鸟类的鸣叫**
 
@@ -11,7 +11,7 @@ BirdBox 提供在音频录音中检测与评估鸟鸣的深度学习系统：将
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

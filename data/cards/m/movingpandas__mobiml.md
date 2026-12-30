@@ -1,6 +1,6 @@
 # movingpandas/mobiml
 
-⭐ 12 · Python · BSD-3-Clause · 推送 2026-10-15 · [GitHub](https://github.com/movingpandas/mobiml) · [官网](https://movingpandas.github.io/mobiml/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **轨迹数据的机器学习框架：预处理、采样、建模一站式工具**
 
@@ -11,7 +11,7 @@ MovingPandas 团队维护的 Python 机器学习框架，面向移动/轨迹数�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

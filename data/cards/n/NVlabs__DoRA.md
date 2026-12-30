@@ -1,6 +1,6 @@
 # NVlabs/DoRA
 
-⭐ 1,010 · Python · NOASSERTION · 推送 2026-03-24 · [GitHub](https://github.com/NVlabs/DoRA) · [官网](https://nbasyl.github.io/DoRA-project-page/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **将预训练权重分解为幅度与方向进行微调的参数高效微调方法官方实现**
 
@@ -11,7 +11,7 @@ NVIDIA 研究团队发布的 DoRA（ICML 2024 Oral）官方 PyTorch 实现：将
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # PBarnaghi/ML4NS
 
-⭐ 35 · Jupyter Notebook · 推送 2026-02-02 · [GitHub](https://github.com/PBarnaghi/ML4NS) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **帝国理工神经科学机器学习课程的讲义与实验笔记合集**
 

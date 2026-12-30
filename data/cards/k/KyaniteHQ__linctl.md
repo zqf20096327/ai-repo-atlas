@@ -1,6 +1,6 @@
 # KyaniteHQ/linctl
 
-⭐ 12 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/KyaniteHQ/linctl) · [官网](https://github.com/KyaniteHQ/linctl) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 AI agent 用的 Linear CLI：写入仅限仓库内钉定的团队**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

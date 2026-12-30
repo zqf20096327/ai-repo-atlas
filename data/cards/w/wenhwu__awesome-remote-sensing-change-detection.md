@@ -1,6 +1,6 @@
 # wenhwu/awesome-remote-sensing-change-detection
 
-⭐ 2,389 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/wenhwu/awesome-remote-sensing-change-detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **遥感变化检测数据集、工具与方法的论文/数据集编目清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

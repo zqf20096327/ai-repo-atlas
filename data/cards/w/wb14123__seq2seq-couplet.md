@@ -1,6 +1,6 @@
 # wb14123/seq2seq-couplet
 
-⭐ 5,471 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/wb14123/seq2seq-couplet) · [官网](https://ai.binwang.me/couplet) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **用 seq2seq 深度学习模型生成对联的模型与演示项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

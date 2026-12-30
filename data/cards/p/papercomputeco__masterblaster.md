@@ -47,12 +47,12 @@ Masterblaster（mb）是一个 CLI 工具，用于启动基于 NixOS 的 stereOS
 ```mermaid
 xychart-beta
     title "papercomputeco/masterblaster 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
     y-axis "stars" 76 --> 79
     line [77, 78, 78]
 ```
 
-2026-11-30 77 → 2026-12-29 78（+1）
+2026-12-01 77 → 2026-12-30 78（+1）
 
 
 ---

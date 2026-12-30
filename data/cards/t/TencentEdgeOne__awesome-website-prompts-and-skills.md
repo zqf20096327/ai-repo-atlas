@@ -1,6 +1,6 @@
 # TencentEdgeOne/awesome-website-prompts-and-skills
 
-⭐ 213 · HTML · MIT · 推送 2026-06-04 · [GitHub](https://github.com/TencentEdgeOne/awesome-website-prompts-and-skills) · [官网](https://edgeone.ai/awesome-website-prompts-and-skills?from=github) · 组织维护 · 中文 README
+⭐ 214 · HTML · MIT · 推送 2026-06-04 · [GitHub](https://github.com/TencentEdgeOne/awesome-website-prompts-and-skills) · [官网](https://edgeone.ai/awesome-website-prompts-and-skills?from=github) · 组织维护 · 中文 README
 
 **腾讯 EdgeOne 维护的 AI 建站 Prompt 与 Skill 作品合集**
 
@@ -46,12 +46,12 @@ Tencent EdgeOne 维护的网站资源合集，同时作为「WorkBuddy × Tencen
 ```mermaid
 xychart-beta
     title "TencentEdgeOne/awesome-website-prompts-and-skills 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 204 --> 214
-    line [205, 206, 208, 209, 210, 211, 212, 213, 213]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 204 --> 215
+    line [205, 206, 208, 209, 210, 211, 212, 213, 214]
 ```
 
-2026-11-30 205 → 2026-12-29 213（+8）
+2026-12-01 205 → 2026-12-30 214（+9）
 
 
 ---

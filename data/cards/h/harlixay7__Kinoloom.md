@@ -1,6 +1,6 @@
 # harlixay7/Kinoloom
 
-⭐ 28 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/harlixay7/Kinoloom) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **单卡 8GB Windows PC 上的本地 AI 电影工作室，生成短片并无缝接长镜头**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

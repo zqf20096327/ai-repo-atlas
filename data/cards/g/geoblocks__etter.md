@@ -1,6 +1,6 @@
 # geoblocks/etter
 
-⭐ 19 · Python · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/geoblocks/etter) · [官网](https://geoblocks.github.io/etter/) · 组织维护
+⭐ 19 · Python · BSD-3-Clause · 推送 2026-12-29 · [GitHub](https://github.com/geoblocks/etter) · [官网](https://geoblocks.github.io/etter/) · 组织维护
 
 **用 LLM 把自然语言地理查询解析为结构化空间过滤器的库**
 
@@ -46,12 +46,12 @@ etter 是 Camptocamp 赞助开发的 Python 库，职责单一：从多语言查
 ```mermaid
 xychart-beta
     title "geoblocks/etter 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-30 19（+0）
 
 
 ---

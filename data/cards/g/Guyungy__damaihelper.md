@@ -1,6 +1,6 @@
 # Guyungy/damaihelper
 
-⭐ 6,344 · HTML · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Guyungy/damaihelper) · [官网](https://guyungy.github.io/damaihelper/) · 个人维护 · 中文 README
+⭐ 6,392 · HTML · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Guyungy/damaihelper) · [官网](https://guyungy.github.io/damaihelper/) · 个人维护 · 中文 README
 
 **抢票助工具：AI 识别偏好并定时自动选票档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Guyungy/damaihelper 星数(近 8 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 6275 --> 6350
-    line [6281, 6287, 6325, 6332, 6338, 6340, 6344, 6344]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 6270 --> 6403
+    line [6281, 6287, 6325, 6332, 6338, 6340, 6344, 6392]
 ```
 
-2026-12-21 6,281 → 2026-12-29 6,344（+63）
+2026-12-21 6,281 → 2026-12-30 6,392（+111）
 
 
 ---

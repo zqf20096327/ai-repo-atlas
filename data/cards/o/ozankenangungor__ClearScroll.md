@@ -1,6 +1,6 @@
 # ozankenangungor/ClearScroll
 
-⭐ 170 · TypeScript · ISC · 推送 2026-12-07 · [GitHub](https://github.com/ozankenangungor/ClearScroll) · [官网](https://chromewebstore.google.com/detail/clearscroll/imngnmadkcegefgdncacgogpipgbadaj) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器扩展：在本地按语义过滤网页文本，隐私优先**
 
@@ -11,7 +11,7 @@ Chrome 扩展（Manifest V3），让用户配置不希望看到的主题（如 c
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | ISC |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

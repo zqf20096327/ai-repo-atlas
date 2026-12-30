@@ -1,6 +1,6 @@
 # NicoGenti/opencode-orchestrator-kit
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/NicoGenti/opencode-orchestrator-kit) · [官网](https://nicogenti.github.io/opencode-orchestrator-kit/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/NicoGenti/opencode-orchestrator-kit) · [官网](https://nicogenti.github.io/opencode-orchestrator-kit/) · 个人维护
 
 **面向 OpenCode CLI 的多 Agent 任务编排插件套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NicoGenti/opencode-orchestrator-kit 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-15", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-15", "2026-12-20", "2026-12-30"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-12-04 10 → 2026-12-29 13（+3）
+2026-12-04 10 → 2026-12-30 13（+3）
 
 
 ---

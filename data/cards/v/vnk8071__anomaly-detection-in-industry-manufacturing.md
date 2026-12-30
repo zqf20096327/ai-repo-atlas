@@ -1,6 +1,6 @@
 # vnk8071/anomaly-detection-in-industry-manufacturing
 
-⭐ 113 · Python · 推送 2026-04-09 · [GitHub](https://github.com/vnk8071/anomaly-detection-in-industry-manufacturing) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Anomalib 的工业异常检测训练与推理管线，含 UI**
 

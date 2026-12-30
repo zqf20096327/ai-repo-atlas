@@ -1,6 +1,6 @@
 # langchain-ai/memory-agent
 
-⭐ 486 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/langchain-ai/memory-agent) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LangGraph ReAct 记忆代理示例：带记忆保存工具的对话 agent**
 
@@ -11,7 +11,7 @@ langchain-ai 官方提供的 ReAct 风格 agent 示例工程：agent 通过 stor
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

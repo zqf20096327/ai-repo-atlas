@@ -1,6 +1,6 @@
 # blackcoffee2/codetree
 
-⭐ 15 · TypeScript · MIT · 推送 2026-07-17 · [GitHub](https://github.com/blackcoffee2/codetree) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-07-17 · [GitHub](https://github.com/blackcoffee2/codetree) · 个人维护
 
 **CLI 工具：用 Tree-sitter 将代码库生成为 LLM 用的结构化快照**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "blackcoffee2/codetree 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 13 --> 16
+    line [15, 14]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-30 14（-1）
 
 
 ---

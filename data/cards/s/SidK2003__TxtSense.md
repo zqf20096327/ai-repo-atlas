@@ -1,6 +1,6 @@
 # SidK2003/TxtSense
 
-⭐ 26 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SidK2003/TxtSense) · [官网](https://sidk2003.github.io/TxtSense/) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/SidK2003/TxtSense) · [官网](https://sidk2003.github.io/TxtSense/) · 个人维护
 
 **Windows 划词即得解释的桌面工具，支持本地 AI 与离线词典**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SidK2003/TxtSense 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-12-26 26 → 2026-12-29 26（+0）
+2026-12-26 26 → 2026-12-30 26（+0）
 
 
 ---

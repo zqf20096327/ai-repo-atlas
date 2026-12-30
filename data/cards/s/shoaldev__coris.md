@@ -1,6 +1,6 @@
 # shoaldev/coris
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/shoaldev/coris) · 个人维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/shoaldev/coris) · 个人维护
 
 **并行运行与审查 AI 编码 agent 的桌面开发环境**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shoaldev/coris 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-24", "2026-12-30"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-24 5 → 2026-12-29 5（+0）
+2026-12-24 5 → 2026-12-30 6（+1）
 
 
 ---

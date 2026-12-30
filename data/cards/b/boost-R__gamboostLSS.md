@@ -1,6 +1,6 @@
 # boost-R/gamboostLSS
 
-⭐ 28 · R · 推送 2026-09-17 · [GitHub](https://github.com/boost-R/gamboostLSS) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 包：用梯度提升拟合 GAMLSS 分布回归模型**
 

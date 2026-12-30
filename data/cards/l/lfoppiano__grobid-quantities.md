@@ -1,6 +1,6 @@
 # lfoppiano/grobid-quantities
 
-⭐ 86 · JavaScript · Apache-2.0 · 推送 2026-09-13 · [GitHub](https://github.com/lfoppiano/grobid-quantities) · [官网](https://grobid-quantities.readthedocs.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **GROBID 扩展：从科技文献中识别并归一化物理量测量表达**
 
@@ -11,7 +11,7 @@ GROBID 的扩展模块，面向技术与科学文献和专利（支持文本、X
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

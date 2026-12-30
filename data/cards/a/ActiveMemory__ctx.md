@@ -1,6 +1,6 @@
 # ActiveMemory/ctx
 
-⭐ 81 · HTML · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/ActiveMemory/ctx) · [官网](https://ctx.ist) · 组织维护
+⭐ 81 · HTML · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/ActiveMemory/ctx) · [官网](https://ctx.ist) · 组织维护
 
 **为开发者跨会话持久化项目上下文的单二进制本地系统**
 
@@ -46,12 +46,12 @@ ctx 是一个基于文件、单二进制、本地优先的上下文管理系统�
 ```mermaid
 xychart-beta
     title "ActiveMemory/ctx 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-30"]
     y-axis "stars" 78 --> 82
     line [79, 80, 79, 80, 81, 81]
 ```
 
-2026-11-30 79 → 2026-12-29 81（+2）
+2026-12-01 79 → 2026-12-30 81（+2）
 
 
 ---

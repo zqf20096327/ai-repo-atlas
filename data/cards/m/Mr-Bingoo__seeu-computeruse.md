@@ -1,6 +1,6 @@
 # Mr-Bingoo/seeu-computeruse
 
-⭐ 20 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Mr-Bingoo/seeu-computeruse) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 AI 客户端在 Mac/Win/Linux 后台操作电脑的 MCP 工具**
 
@@ -11,7 +11,7 @@ SeeU 通过代理光标与后台窗口读写，让 Claude、Codex、Cursor 等 A
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

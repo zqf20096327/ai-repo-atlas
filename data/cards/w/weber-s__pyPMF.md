@@ -1,6 +1,6 @@
 # weber-s/pyPMF
 
-⭐ 18 · Python · 推送 2026-03-06 · [GitHub](https://github.com/weber-s/pyPMF) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **读取 EPA PMF5 输出并做后处理与绘图的 Python 库**
 

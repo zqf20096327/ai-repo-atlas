@@ -1,6 +1,6 @@
 # AEmotionStudio/ComfyUI-FFMPEGA
 
-⭐ 21 · Python · GPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/AEmotionStudio/ComfyUI-FFMPEGA) · [官网](https://aemotionstudio.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ComfyUI 自然语言视频编辑节点套件：AI 生成 FFmpeg 流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `dual` | GPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

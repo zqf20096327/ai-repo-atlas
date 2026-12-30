@@ -1,6 +1,6 @@
 # tensorflow/mlir-hlo
 
-⭐ 423 · MLIR · 推送 2026-02-24 · [GitHub](https://github.com/tensorflow/mlir-hlo) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 MLIR 的 HLO 编译器项目（已弃用，迁移至 openxla/xla）**
 

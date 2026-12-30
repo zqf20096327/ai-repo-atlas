@@ -1,6 +1,6 @@
 # zly258/CADAI
 
-⭐ 3 · C# · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/zly258/CADAI) · 个人维护 · 中文 README
+⭐ 3 · C# · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/zly258/CADAI) · 个人维护 · 中文 README
 
 **嵌入 AutoCAD 的 AI 对话助手，用自然语言改图与查图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zly258/CADAI 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-29 3（+0）
+2026-12-27 3 → 2026-12-30 3（+0）
 
 
 ---

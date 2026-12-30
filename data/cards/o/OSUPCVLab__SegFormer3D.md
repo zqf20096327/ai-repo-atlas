@@ -1,6 +1,6 @@
 # OSUPCVLab/SegFormer3D
 
-⭐ 223 · Python · GPL-3.0 · 推送 2026-03-21 · [GitHub](https://github.com/OSUPCVLab/SegFormer3D) · [官网](https://osupcvlab.github.io/SegFormer3D/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **CVPR 2024 论文官方实现：3D 医学图像分割 Transformer 架构**
 
@@ -11,7 +11,7 @@ SegFormer3D 的官方 PyTorch 实现，发表于 CVPR 2024 DEF-AI-MIA workshop�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

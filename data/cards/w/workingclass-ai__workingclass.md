@@ -1,6 +1,6 @@
 # workingclass-ai/workingclass
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-10-19 · [GitHub](https://github.com/workingclass-ai/workingclass) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向劳动者的职场话术与劳动法 AI agent 技能集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

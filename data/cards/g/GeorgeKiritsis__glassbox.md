@@ -1,6 +1,6 @@
 # GeorgeKiritsis/glassbox
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/GeorgeKiritsis/glassbox) · [官网](https://georgekiritsis.github.io/glassbox/) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/GeorgeKiritsis/glassbox) · [官网](https://georgekiritsis.github.io/glassbox/) · 个人维护
 
 **Claude Code 技能：以真实计算逐步演示算法/ML/体系结构**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GeorgeKiritsis/glassbox 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-23", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-23 3 → 2026-12-29 3（+0）
+2026-12-23 3 → 2026-12-30 4（+1）
 
 
 ---

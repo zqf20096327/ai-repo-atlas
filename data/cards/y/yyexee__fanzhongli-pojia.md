@@ -1,6 +1,6 @@
 # yyexee/fanzhongli-pojia
 
-⭐ 223 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/yyexee/fanzhongli-pojia) · [官网](https://yyexee.github.io/fanzhongli-pojia/) · 个人维护 · 中文 README
+⭐ 302 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/yyexee/fanzhongli-pojia) · [官网](https://yyexee.github.io/fanzhongli-pojia/) · 个人维护 · 中文 README
 
 **Antigravity 环境的提示词补丁与规则技能管理工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yyexee/fanzhongli-pojia 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 112 --> 233
-    line [122, 218, 222, 223, 223]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 104 --> 320
+    line [122, 218, 222, 223, 302]
 ```
 
-2026-12-25 122 → 2026-12-29 223（+101）
+2026-12-25 122 → 2026-12-30 302（+180）
 
 
 ---

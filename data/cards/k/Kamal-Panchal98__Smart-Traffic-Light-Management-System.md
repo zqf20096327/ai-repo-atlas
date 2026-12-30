@@ -1,6 +1,6 @@
 # Kamal-Panchal98/Smart-Traffic-Light-Management-System
 
-⭐ 26 · Python · 推送 2026-09-20 · [GitHub](https://github.com/Kamal-Panchal98/Smart-Traffic-Light-Management-System) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用强化学习在 SUMO 仿真中优化交通信号配时的项目**
 

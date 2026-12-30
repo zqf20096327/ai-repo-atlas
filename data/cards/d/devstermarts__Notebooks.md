@@ -1,6 +1,6 @@
 # devstermarts/Notebooks
 
-⭐ 40 · Jupyter Notebook · 推送 2026-11-16 · [GitHub](https://github.com/devstermarts/Notebooks) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Kaggle 上训练神经音频与潜扩散模型的笔记本集**
 

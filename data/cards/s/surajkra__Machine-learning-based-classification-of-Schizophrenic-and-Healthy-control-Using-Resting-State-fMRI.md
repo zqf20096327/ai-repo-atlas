@@ -1,6 +1,6 @@
 # surajkra/Machine-learning-based-classification-of-Schizophrenic-and-Healthy-control-Using-Resting-State-fMRI
 
-⭐ 15 · Python · 推送 2026-05-11 · [GitHub](https://github.com/surajkra/Machine-learning-based-classification-of-Schizophrenic-and-Healthy-control-Using-Resting-State-fMRI) · [官网](https://sites.google.com/site/surajkiran1996raman/projects-1/automatic-classification-of-schizophrenic-healthy-controls-using-resting-state-network-fmri) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本科毕业论文：用机器学习分析静息态fMRI自动分类精神分裂症**
 

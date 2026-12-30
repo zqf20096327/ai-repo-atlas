@@ -1,6 +1,6 @@
 # frantic0/sema-engine
 
-⭐ 32 · JavaScript · MIT · 推送 2026-04-28 · [GitHub](https://github.com/frantic0/sema-engine) · [官网](https://frantic0.github.io/sema-engine/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向实时编程的浏览器端 JS 音频信号引擎，带 ML 集成钩子**
 
@@ -11,7 +11,7 @@ JavaScript 音频信号引擎，为实时编程、交互音乐、机器聆听与
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

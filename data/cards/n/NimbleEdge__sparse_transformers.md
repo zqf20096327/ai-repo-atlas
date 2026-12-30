@@ -1,6 +1,6 @@
 # NimbleEdge/sparse_transformers
 
-⭐ 222 · Python · Apache-2.0 · 推送 2026-03-25 · [GitHub](https://github.com/NimbleEdge/sparse_transformers) · 组织维护
+⭐ 221 · Python · Apache-2.0 · 推送 2026-03-25 · [GitHub](https://github.com/NimbleEdge/sparse_transformers) · 组织维护
 
 **面向 LLM 推理的稀疏化 C++ 内核：加速 MLP 层计算**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NimbleEdge/sparse_transformers 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 221 --> 224
-    line [223, 222, 222]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 220 --> 224
+    line [223, 222, 221]
 ```
 
-2026-11-30 223 → 2026-12-29 222（-1）
+2026-12-01 223 → 2026-12-30 221（-2）
 
 
 ---

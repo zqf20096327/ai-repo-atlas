@@ -1,6 +1,6 @@
 # MartinsMessias/rasgapdf
 
-⭐ 21 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/MartinsMessias/rasgapdf) · [官网](https://martinsmessias.github.io/rasgapdf/) · 个人维护
+⭐ 21 · Rust · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/MartinsMessias/rasgapdf) · [官网](https://martinsmessias.github.io/rasgapdf/) · 个人维护
 
 **纯 Rust 实现的 2D 空间 PDF 解析库，输出精确坐标与结构化文档**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MartinsMessias/rasgapdf 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-30 21（+0）
 
 
 ---

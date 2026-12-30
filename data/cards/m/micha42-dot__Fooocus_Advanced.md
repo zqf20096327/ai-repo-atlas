@@ -1,6 +1,6 @@
 # micha42-dot/Fooocus_Advanced
 
-⭐ 17 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/micha42-dot/Fooocus_Advanced) · 个人维护
+⭐ 18 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/micha42-dot/Fooocus_Advanced) · 个人维护
 
 **Fooocus 的延续分支：专注提示词的 SDXL 文生图工具**
 
@@ -47,12 +47,12 @@ Fooocus（mashb1t 1-Up Edition）的继续维护分支，定位为文生图与�
 ```mermaid
 xychart-beta
     title "micha42-dot/Fooocus_Advanced 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-29"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-17", "2026-12-30"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-12-17 17 → 2026-12-29 17（+0）
+2026-12-17 17 → 2026-12-30 18（+1）
 
 
 ---

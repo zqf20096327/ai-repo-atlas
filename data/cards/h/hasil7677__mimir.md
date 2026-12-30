@@ -1,6 +1,6 @@
 # hasil7677/mimir
 
-⭐ 11 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/hasil7677/mimir) · [官网](https://hasil7677.github.io/mimir/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/hasil7677/mimir) · [官网](https://hasil7677.github.io/mimir/) · 个人维护
 
 **AI agent 本地记忆引擎：记忆即 Obsidian markdown 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hasil7677/mimir 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-24", "2026-12-30"]
     y-axis "stars" 10 --> 13
-    line [11, 12, 11, 11]
+    line [11, 12, 11, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

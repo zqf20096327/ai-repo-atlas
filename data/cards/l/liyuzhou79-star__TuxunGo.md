@@ -1,6 +1,6 @@
 # liyuzhou79-star/TuxunGo
 
-⭐ 3 · Kotlin · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/liyuzhou79-star/TuxunGo) · 个人维护 · 中文 README
+⭐ 4 · Kotlin · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/liyuzhou79-star/TuxunGo) · 个人维护 · 中文 README
 
 **内置 KataGo 引擎的免费离线 Android 围棋对弈与分析应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liyuzhou79-star/TuxunGo 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-23", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-23 3 → 2026-12-29 3（+0）
+2026-12-23 3 → 2026-12-30 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ID-Robots/clawbox
 
-⭐ 297 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/ID-Robots/clawbox) · [官网](https://clawbox.com) · 组织维护
+⭐ 296 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/ID-Robots/clawbox) · [官网](https://clawbox.com) · 组织维护
 
 **跑在 NVIDIA Jetson 上的私有 AI 助手整机系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ID-Robots/clawbox 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-21", "2026-12-27", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-21", "2026-12-27", "2026-12-28", "2026-12-30"]
     y-axis "stars" 11 --> 323
-    line [37, 38, 39, 194, 297, 297]
+    line [37, 38, 39, 194, 297, 296]
 ```
 
-2026-11-30 37 → 2026-12-29 297（+260）
+2026-12-01 37 → 2026-12-30 296（+259）
 
 
 ---

@@ -1,6 +1,6 @@
 # noahgift/aws-ml-guide
 
-⭐ 123 · Jupyter Notebook · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/aws-ml-guide) · [官网](https://noahgift.github.io/aws-ml-guide/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AWS 机器学习专业认证视频课程的 Jupyter/Colab 配套学习材料**
 

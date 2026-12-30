@@ -1,6 +1,6 @@
 # leestott/local-rag
 
-⭐ 16 · HTML · MIT · 推送 2026-03-13 · [GitHub](https://github.com/leestott/local-rag) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **气田工程师的离线 RAG 技术支持问答代理示例应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

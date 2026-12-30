@@ -1,6 +1,6 @@
 # ZhishanQ/QuCo-RAG
 
-⭐ 47 · Python · MIT · 推送 2026-07-05 · [GitHub](https://github.com/ZhishanQ/QuCo-RAG) · [官网](https://arxiv.org/abs/2512.19134) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **论文官方实现：基于预训练语料统计的动态 RAG 检索触发方法**
 
@@ -11,7 +11,7 @@ ACL 2026 Findings 论文 QuCo-RAG 的官方代码实现：不依赖模型内部�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-24g` | |

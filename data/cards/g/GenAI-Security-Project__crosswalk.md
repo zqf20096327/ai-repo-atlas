@@ -1,6 +1,6 @@
 # GenAI-Security-Project/crosswalk
 
-⭐ 44 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/GenAI-Security-Project/crosswalk) · [官网](https://genai-security-project.github.io/crosswalk/) · 组织维护
+⭐ 45 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/GenAI-Security-Project/crosswalk) · [官网](https://genai-security-project.github.io/crosswalk/) · 组织维护
 
 **面向安全合规人员：OWASP GenAI 风险到 26 个行业框架控制项的映射库**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "GenAI-Security-Project/crosswalk 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 38 --> 45
-    line [39, 40, 41, 42, 44, 44]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 38 --> 46
+    line [39, 40, 41, 42, 44, 45]
 ```
 
-2026-11-30 39 → 2026-12-29 44（+5）
+2026-12-01 39 → 2026-12-30 45（+6）
 
 
 ---

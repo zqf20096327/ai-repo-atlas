@@ -1,6 +1,6 @@
 # aadium/wheat-disease-detection
 
-⭐ 14 · 推送 2026-12-14 · [GitHub](https://github.com/aadium/wheat-disease-detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 CNN 从小麦图像识别 4 类健康/病害状态的 Python 脚本**
 

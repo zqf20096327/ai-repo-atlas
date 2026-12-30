@@ -1,6 +1,6 @@
 # Nexuist/seeV
 
-⭐ 35 · Swift · 推送 2026-08-12 · [GitHub](https://github.com/Nexuist/seeV) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 命令行工具：在 shell 中调用 Apple Vision 做图像/视频识别**
 

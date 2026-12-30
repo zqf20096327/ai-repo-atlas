@@ -1,6 +1,6 @@
 # Arunprakash-A/DL-Pytorch-Workshop
 
-⭐ 43 · 推送 2026-04-07 · [GitHub](https://github.com/Arunprakash-A/DL-Pytorch-Workshop) · [官网](https://arunprakash-a.github.io/DL-Pytorch-Workshop/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **PyTorch 与 Hugging Face 深度学习教程仓库（幻灯片+Colab 笔记本）**
 

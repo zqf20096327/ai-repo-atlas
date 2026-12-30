@@ -1,6 +1,6 @@
 # open-data-science/pycourse
 
-⭐ 40 · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/open-data-science/pycourse) · [官网](https://open-data-science.github.io/pycourse/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ODS 社区的 Python 入门课程（俄语）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

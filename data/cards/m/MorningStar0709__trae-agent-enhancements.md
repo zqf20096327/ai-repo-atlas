@@ -1,6 +1,6 @@
 # MorningStar0709/trae-agent-enhancements
 
-⭐ 17 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/MorningStar0709/trae-agent-enhancements) · [官网](https://github.com/MorningStar0709/trae-agent-enhancements) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 Trae IDE 用户提供 Agent 规则/技能/记忆增强包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # pandev-metriks/pandev-cli
 
-⭐ 24 · Shell · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/pandev-metriks/pandev-cli) · [官网](https://pandev-metrics.com/cli) · 组织维护
+⭐ 24 · Shell · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/pandev-metriks/pandev-cli) · [官网](https://pandev-metrics.com/cli) · 组织维护
 
 **本地分析 AI 编程代理开销的 CLI：按任务/分支/模型/文件拆分成本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pandev-metriks/pandev-cli 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-30 24（+0）
 
 
 ---

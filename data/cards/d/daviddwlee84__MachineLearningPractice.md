@@ -1,6 +1,6 @@
 # daviddwlee84/MachineLearningPractice
 
-⭐ 48 · Python · 推送 2026-11-23 · [GitHub](https://github.com/daviddwlee84/MachineLearningPractice) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **统计机器学习实践笔记：从零实现算法并配套资源清单**
 

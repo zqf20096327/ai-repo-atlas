@@ -1,6 +1,6 @@
 # Wahl-lab/EXPLORE
 
-⭐ 10 · Python · 推送 2026-06-05 · [GitHub](https://github.com/Wahl-lab/EXPLORE) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为神经科学研究者自动分析啮齿类物体识别实验视频的探索行为**
 

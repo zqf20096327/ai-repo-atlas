@@ -1,6 +1,6 @@
 # xiaoranlingfeng/ppt-master-zit
 
-⭐ 194 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xiaoranlingfeng/ppt-master-zit) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **ppt-master 分支：本地 ComfyUI 为 PPT 配图，无需 API Key**
 
@@ -11,7 +11,7 @@ ppt-master (v8.0.1, MIT) 的个人机分支，可编辑 PPTX 生成流程与上�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

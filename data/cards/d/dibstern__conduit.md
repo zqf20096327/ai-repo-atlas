@@ -1,6 +1,6 @@
 # dibstern/conduit
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dibstern/conduit) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在手机/桌面浏览器中运行与控制编码 agent 的 Web UI**
 
@@ -11,7 +11,7 @@ Conduit 是一个本地运行的 Node 服务端加 Web UI（PWA），用于在�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

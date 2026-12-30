@@ -1,6 +1,6 @@
 # sam70361/aora-bot
 
-⭐ 731 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/sam70361/aora-bot) · [官网](https://aora-bot.vercel.app) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **前端开发者的代码绘制网页角色/表情引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

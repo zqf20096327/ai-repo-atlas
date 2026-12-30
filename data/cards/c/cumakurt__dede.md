@@ -1,6 +1,6 @@
 # cumakurt/dede
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-09-13 · [GitHub](https://github.com/cumakurt/dede) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **离线优先的多语言静态应用安全测试（SAST）工具，可选本地 Ollama 增强**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

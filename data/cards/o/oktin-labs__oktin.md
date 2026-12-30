@@ -1,6 +1,6 @@
 # oktin-labs/oktin
 
-⭐ 89 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/oktin-labs/oktin) · [官网](https://oktin-labs.github.io/) · 组织维护
+⭐ 109 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/oktin-labs/oktin) · [官网](https://oktin-labs.github.io/) · 组织维护
 
 **本地无头 LLM 推理引擎：直接读取 SafeTensors 生成文本**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oktin-labs/oktin 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 0 --> 97
-    line [3, 4, 18, 63, 89, 89]
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 0 --> 119
+    line [3, 4, 18, 63, 89, 109]
 ```
 
-2026-12-23 3 → 2026-12-29 89（+86）
+2026-12-23 3 → 2026-12-30 109（+106）
 
 
 ---

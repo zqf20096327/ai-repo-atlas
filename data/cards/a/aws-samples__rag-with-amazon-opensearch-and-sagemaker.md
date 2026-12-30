@@ -1,6 +1,6 @@
 # aws-samples/rag-with-amazon-opensearch-and-sagemaker
 
-⭐ 31 · Python · MIT-0 · 推送 2026-03-26 · [GitHub](https://github.com/aws-samples/rag-with-amazon-opensearch-and-sagemaker) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 SageMaker 与 OpenSearch 的 RAG 问答应用示例**
 
@@ -11,7 +11,7 @@ AWS 官方示例项目：以 Amazon OpenSearch Service 作向量知识库存储 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT-0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

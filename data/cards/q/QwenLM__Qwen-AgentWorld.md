@@ -1,6 +1,6 @@
 # QwenLM/Qwen-AgentWorld
 
-⭐ 1,063 · Python · Apache-2.0 · 推送 2026-07-20 · [GitHub](https://github.com/QwenLM/Qwen-AgentWorld) · [官网](https://arxiv.org/abs/2606.24597) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向通用 Agent 的语言世界模型（模拟环境）与配套评测基准**
 
@@ -11,7 +11,7 @@ Qwen 团队开源的语言世界模型权重（Qwen-AgentWorld-35B-A3B，MoE，3
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

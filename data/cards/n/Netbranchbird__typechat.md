@@ -1,6 +1,6 @@
 # Netbranchbird/typechat
 
-⭐ 432 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Netbranchbird/typechat) · [官网](https://netbranchbird.github.io/typechat/) · 个人维护
+⭐ 504 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Netbranchbird/typechat) · [官网](https://netbranchbird.github.io/typechat/) · 个人维护
 
 **面向 Windows 团队的线程化实时聊天桌面客户端**
 
@@ -45,12 +45,12 @@ Typechat 是一个面向 Windows 10/11 的桌面团队聊天客户端，提供�
 ```mermaid
 xychart-beta
     title "Netbranchbird/typechat 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 9 --> 470
-    line [47, 190, 266, 372, 432, 432]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 549
+    line [47, 190, 266, 372, 432, 504]
 ```
 
-2026-12-24 47 → 2026-12-29 432（+385）
+2026-12-24 47 → 2026-12-30 504（+457）
 
 
 ---

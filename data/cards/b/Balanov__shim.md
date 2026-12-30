@@ -1,6 +1,6 @@
 # Balanov/shim
 
-⭐ 86 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Balanov/shim) · [官网](https://balanov.pro/shim/) · 个人维护
+⭐ 87 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Balanov/shim) · [官网](https://balanov.pro/shim/) · 个人维护
 
 **给终端用户的本地优先 AI harness：统一接入任意模型、MCP 与技能**
 
@@ -46,12 +46,12 @@ Shim 是一个本地优先的 CLI harness：把模型 API、MCP 服务器和 Age
 ```mermaid
 xychart-beta
     title "Balanov/shim 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-18", "2026-12-30"]
     y-axis "stars" 84 --> 88
-    line [85, 87, 86, 86]
+    line [85, 87, 86, 87]
 ```
 
-2026-11-30 85 → 2026-12-29 86（+1）
+2026-12-01 85 → 2026-12-30 87（+2）
 
 
 ---

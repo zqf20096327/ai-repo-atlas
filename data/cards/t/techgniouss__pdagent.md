@@ -1,6 +1,6 @@
 # techgniouss/pdagent
 
-⭐ 15 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/techgniouss/pdagent) · [官网](https://pypi.org/project/pocket-desk-agent/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自托管 Telegram bot：手机远程控制 Windows PC 与其上的编码 agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

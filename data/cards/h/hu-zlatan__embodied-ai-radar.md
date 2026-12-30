@@ -1,6 +1,6 @@
 # hu-zlatan/embodied-ai-radar
 
-⭐ 18 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hu-zlatan/embodied-ai-radar) · [官网](https://embodied-ai-radar.com/) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/hu-zlatan/embodied-ai-radar) · [官网](https://embodied-ai-radar.com/) · 个人维护 · 中文 README
 
 **具身智能与机器人学习的中英双语每日更新论文/资源地图**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hu-zlatan/embodied-ai-radar 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-06", "2026-12-20", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-06", "2026-12-20", "2026-12-24", "2026-12-30"]
     y-axis "stars" 12 --> 19
     line [13, 14, 15, 16, 18, 18]
 ```
 
-2026-11-30 13 → 2026-12-29 18（+5）
+2026-12-01 13 → 2026-12-30 18（+5）
 
 
 ---

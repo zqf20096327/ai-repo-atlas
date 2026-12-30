@@ -1,6 +1,6 @@
 # pzivich/publications-code
 
-⭐ 20 · Python · 推送 2026-12-14 · [GitHub](https://github.com/pzivich/publications-code) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为流行病学与统计研究者提供论文配套代码的存档仓库**
 

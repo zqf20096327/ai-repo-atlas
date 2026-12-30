@@ -1,6 +1,6 @@
 # nitroz3us/GPThreatIntel-Summarizer
 
-⭐ 21 · HTML · 推送 2026-10-31 · [GitHub](https://github.com/nitroz3us/GPThreatIntel-Summarizer) · [官网](https://gp-threat-intel-summarizer.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 OpenAI GPT 自动摘要网络威胁情报（CTI）报告的工具**
 

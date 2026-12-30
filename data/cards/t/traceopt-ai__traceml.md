@@ -1,6 +1,6 @@
 # traceopt-ai/traceml
 
-⭐ 191 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/traceopt-ai/traceml) · [官网](https://traceopt.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **诊断 PyTorch 训练瓶颈、对比运行并拦截性能回退的工具**
 
@@ -11,7 +11,7 @@ TraceML 对训练步骤耗时做分解，识别输入受限、传输受限、算
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

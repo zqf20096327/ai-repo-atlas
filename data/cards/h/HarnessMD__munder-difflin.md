@@ -1,6 +1,6 @@
 # HarnessMD/munder-difflin
 
-⭐ 10,766 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/HarnessMD/munder-difflin) · [官网](https://munderdiffl.in) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在本地桌面编排一支可观看的 AI agent 办公室**
 
@@ -11,7 +11,7 @@ Munder Difflin 是一个桌面应用，把多个 AI agent 作为一支团队运�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

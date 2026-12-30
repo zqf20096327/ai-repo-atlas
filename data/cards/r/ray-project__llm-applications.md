@@ -1,6 +1,6 @@
 # ray-project/llm-applications
 
-⭐ 1,872 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-08-15 · [GitHub](https://github.com/ray-project/llm-applications) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向生产的 RAG LLM 应用开发指南（教程与笔记本）**
 
@@ -11,7 +11,7 @@ Ray 项目维护的教学仓库：通过交互式 notebook（rag.ipynb）从零�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

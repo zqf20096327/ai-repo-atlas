@@ -1,6 +1,6 @@
 # chatboxai/chatbox
 
-⭐ 42,875 · TypeScript · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/chatboxai/chatbox) · [官网](https://chatboxai.app?utm_medium=github) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向个人用户的桌面 LLM 聊天客户端，接入多家模型**
 
@@ -11,7 +11,7 @@ Chatbox 社区版（GPLv3）是一款跨平台桌面 AI 聊天客户端，支持
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

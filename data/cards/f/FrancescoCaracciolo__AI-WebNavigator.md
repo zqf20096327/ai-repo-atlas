@@ -1,6 +1,6 @@
 # FrancescoCaracciolo/AI-WebNavigator
 
-⭐ 60 · Python · GPL-3.0 · 推送 2026-01-28 · [GitHub](https://github.com/FrancescoCaracciolo/AI-WebNavigator) · 个人维护
+⭐ 61 · Python · GPL-3.0 · 推送 2026-01-28 · [GitHub](https://github.com/FrancescoCaracciolo/AI-WebNavigator) · 个人维护
 
 **让 Newelle 的 AI 浏览网页并检索信息的浏览器扩展**
 
@@ -45,12 +45,12 @@ Newelle（GNOME 平台的本地 AI 助手）的扩展：LLM 可打开 Newelle �
 ```mermaid
 xychart-beta
     title "FrancescoCaracciolo/AI-WebNavigator 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 59 --> 61
-    line [60, 60]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 59 --> 62
+    line [60, 61]
 ```
 
-2026-11-30 60 → 2026-12-29 60（+0）
+2026-12-01 60 → 2026-12-30 61（+1）
 
 
 ---

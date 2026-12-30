@@ -1,6 +1,6 @@
 # Jairob4/SylFish-Deep-Learning
 
-⭐ 4 · Jupyter Notebook · 推送 2026-11-24 · [GitHub](https://github.com/Jairob4/SylFish-Deep-Learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **鱼类图像分类与分割系统：识别鱼种并生成轮廓掩码**
 

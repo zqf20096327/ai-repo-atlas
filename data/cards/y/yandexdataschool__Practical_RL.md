@@ -1,6 +1,6 @@
 # yandexdataschool/Practical_RL
 
-⭐ 6,640 · Jupyter Notebook · Unlicense · 推送 2026-10-20 · [GitHub](https://github.com/yandexdataschool/Practical_RL) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向在线学生的强化学习实战开放课程**
 
@@ -11,7 +11,7 @@ Yandex Data School 与 HSE 在校内讲授、并面向在线学生维护的强�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Unlicense |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

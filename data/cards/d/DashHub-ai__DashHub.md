@@ -1,6 +1,6 @@
 # DashHub-ai/DashHub
 
-⭐ 49 · TypeScript · Apache-2.0 · 推送 2026-05-06 · [GitHub](https://github.com/DashHub-ai/DashHub) · [官网](https://dashhub.ai) · 组织维护
+⭐ 51 · TypeScript · Apache-2.0 · 推送 2026-05-06 · [GitHub](https://github.com/DashHub-ai/DashHub) · [官网](https://dashhub.ai) · 组织维护
 
 **团队自托管的 AI 工作台：统一接入多模型共享协作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DashHub-ai/DashHub 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 45 --> 50
-    line [46, 47, 49, 49]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 45 --> 52
+    line [46, 47, 49, 51]
 ```
 
-2026-11-30 46 → 2026-12-29 49（+3）
+2026-12-01 46 → 2026-12-30 51（+5）
 
 
 ---

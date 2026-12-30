@@ -46,12 +46,12 @@ Blyth Arcade 所依赖的工具包：包含 Play Kernel（HTML5 游戏内核，�
 ```mermaid
 xychart-beta
     title "blyth-ai/playable-kit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-30 5 → 2026-12-29 5（+0）
+2026-12-01 5 → 2026-12-30 5（+0）
 
 
 ---

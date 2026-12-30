@@ -1,6 +1,6 @@
 # huggingface/oppi
 
-⭐ 364 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/huggingface/oppi) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 Hugging Face 排行榜结论优化的 Pi agent 变体**
 
@@ -11,7 +11,7 @@ oppi 在 Pi 1.2.0 之上添加一个扩展（extension/oppi.ts），替换 Pi �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

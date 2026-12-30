@@ -1,6 +1,6 @@
 # raudhatulirfandta-droid/claude-code-billing-setup
 
-⭐ 107 · 推送 2026-11-03 · [GitHub](https://github.com/raudhatulirfandta-droid/claude-code-billing-setup) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 108 · 推送 2026-11-03 · [GitHub](https://github.com/raudhatulirfandta-droid/claude-code-billing-setup) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教程/推广：用 CoreGold 虚拟商业卡为 Claude Code 与 Anthropic 绑卡**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "raudhatulirfandta-droid/claude-code-billing-setup 星数(近 13 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-30"]
     y-axis "stars" 105 --> 134
-    line [114, 115, 116, 118, 126, 132, 129, 127, 122, 121, 108, 107, 107]
+    line [114, 115, 116, 118, 126, 132, 129, 127, 122, 121, 108, 107, 108]
 ```
 
-2026-11-30 114 → 2026-12-29 107（-7）
+2026-12-01 114 → 2026-12-30 108（-6）
 
 
 ---

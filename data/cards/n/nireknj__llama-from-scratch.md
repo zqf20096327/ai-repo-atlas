@@ -1,6 +1,6 @@
 # nireknj/llama-from-scratch
 
-⭐ 5 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/nireknj/llama-from-scratch) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/nireknj/llama-from-scratch) · 个人维护
 
 **用原始 PyTorch 算子从零实现 LLaMA 风格 Transformer 的教学库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nireknj/llama-from-scratch 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-29"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-16", "2026-12-30"]
+    y-axis "stars" 3 --> 6
+    line [5, 4]
 ```
 
-2026-12-16 5 → 2026-12-29 5（+0）
+2026-12-16 5 → 2026-12-30 4（-1）
 
 
 ---

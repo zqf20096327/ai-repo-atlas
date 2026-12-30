@@ -1,6 +1,6 @@
 # array2d/deepx
 
-⭐ 53 · C++ · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/array2d/deepx) · [官网](https://deepx.array2d.com/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **分布式深度学习训练/推理统一框架，存算控解耦架构**
 
@@ -11,7 +11,7 @@ deepx 是以'统一存算面'为底座的深度学习计算框架，面向算法
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

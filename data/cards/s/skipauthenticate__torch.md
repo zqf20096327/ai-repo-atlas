@@ -1,6 +1,6 @@
 # skipauthenticate/torch
 
-⭐ 9 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/skipauthenticate/torch) · 个人维护
+⭐ 9 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/skipauthenticate/torch) · 个人维护
 
 **在 Jetson AGX Orin 上本地运行 MoE LLM 的推理引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "skipauthenticate/torch 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-28", "2026-12-30"]
     y-axis "stars" 2 --> 10
     line [3, 5, 8, 9, 9]
 ```
 
-2026-12-10 3 → 2026-12-29 9（+6）
+2026-12-10 3 → 2026-12-30 9（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # InternLM/ResOPD
 
-⭐ 58 · Python · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/InternLM/ResOPD) · [官网](https://arxiv.org/abs/2610.04882) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **稀疏在线策略蒸馏的尾部残差化训练方法实现**
 
@@ -11,7 +11,7 @@ ResOPD 是一种在线策略蒸馏（OPD）梯度估计方法的研究实现，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

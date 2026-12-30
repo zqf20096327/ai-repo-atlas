@@ -1,6 +1,6 @@
 # deepmodeling/DeePTB
 
-⭐ 127 · Python · LGPL-3.0 · 推送 2026-10-12 · [GitHub](https://github.com/deepmodeling/DeePTB) · [官网](https://deepmodeling.github.io/DeePTB/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **深度学习预测紧束缚哈密顿量的第一性原理精度模拟包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | LGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

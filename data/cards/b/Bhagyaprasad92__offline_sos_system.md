@@ -1,6 +1,6 @@
 # Bhagyaprasad92/offline_sos_system
 
-⭐ 16 · Dart · MIT · 推送 2026-10-20 · [GitHub](https://github.com/Bhagyaprasad92/offline_sos_system) · [官网](https://pub.dev/packages/offline_sos_system/example) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **离线端侧碰撞检测引擎：Flutter 应用集成的无 UI 安全包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

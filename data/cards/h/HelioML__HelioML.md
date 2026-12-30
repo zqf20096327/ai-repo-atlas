@@ -1,6 +1,6 @@
 # HelioML/HelioML
 
-⭐ 81 · Jupyter Notebook · BSD-3-Clause · 推送 2026-03-26 · [GitHub](https://github.com/HelioML/HelioML) · [官网](http://helioml.org) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **日球物理领域的机器学习与数据挖掘教程书（Jupyter 笔记本）**
 
@@ -11,7 +11,7 @@ HelioML 是一本关于机器学习、统计学与数据挖掘在日球物理学
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

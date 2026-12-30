@@ -1,6 +1,6 @@
 # mohoel/home-assistant-voice-display
 
-⭐ 34 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mohoel/home-assistant-voice-display) · [官网](https://mohoel.github.io/home-assistant-voice-display/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Home Assistant 语音卫星固件：ESP32 圆形 AMOLED 屏显示语音状态**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

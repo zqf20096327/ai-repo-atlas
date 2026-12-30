@@ -1,6 +1,6 @@
 # szelor/practical-machine-learning
 
-⭐ 10 · R · 推送 2026-02-23 · [GitHub](https://github.com/szelor/practical-machine-learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **波兰语机器学习书籍的配套数据与示例代码仓库**
 

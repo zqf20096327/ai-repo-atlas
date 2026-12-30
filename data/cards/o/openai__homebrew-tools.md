@@ -1,6 +1,6 @@
 # openai/homebrew-tools
 
-⭐ 39 · Ruby · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/openai/homebrew-tools) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **OpenAI 官方 Homebrew tap，分发 OpenAI CLI 及 Tart 相关命令行工具**
 
@@ -11,7 +11,7 @@ OpenAI 维护的 Homebrew tap 仓库，发布 openai cask（OpenAI CLI 的 Homeb
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Burgstall-labs/ComfyUI-SpEdE
 
-⭐ 47 · Python · AGPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/Burgstall-labs/ComfyUI-SpEdE) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **高斯泼溅场景物体编辑引擎：点击后移除/替换/提取 3D 对象**
 
@@ -11,7 +11,7 @@ ComfyUI 节点包加本地 Web Studio：在 3D 高斯泼溅（3DGS）场景中�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |

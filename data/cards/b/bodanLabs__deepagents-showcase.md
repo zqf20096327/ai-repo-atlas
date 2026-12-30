@@ -1,6 +1,6 @@
 # bodanLabs/deepagents-showcase
 
-⭐ 10 · Python · 推送 2026-02-05 · [GitHub](https://github.com/bodanLabs/deepagents-showcase) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **演示如何用 LangChain Deep Agents 构建分层多步 AI 系统的全栈示例**
 

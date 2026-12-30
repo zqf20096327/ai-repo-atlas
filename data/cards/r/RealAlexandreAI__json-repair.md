@@ -1,6 +1,6 @@
 # RealAlexandreAI/json-repair
 
-⭐ 385 · Go · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/RealAlexandreAI/json-repair) · [官网](https://pkg.go.dev/github.com/RealAlexandreAI/json-repair) · 个人维护 · 中文 README
+⭐ 384 · Go · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/RealAlexandreAI/json-repair) · [官网](https://pkg.go.dev/github.com/RealAlexandreAI/json-repair) · 个人维护 · 中文 README
 
 **Go 库与 CLI：修复 LLM 输出的异常 JSON**
 
@@ -45,12 +45,12 @@ json-repair 是一个 Go 库和命令行工具，用于修复 LLM 输出中的 J
 ```mermaid
 xychart-beta
     title "RealAlexandreAI/json-repair 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-30"]
     y-axis "stars" 382 --> 386
-    line [383, 384, 385, 385]
+    line [383, 384, 385, 384]
 ```
 
-2026-11-30 383 → 2026-12-29 385（+2）
+2026-12-01 383 → 2026-12-30 384（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # BBVA/mercury-robust
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-06-18 · [GitHub](https://github.com/BBVA/mercury-robust) · [官网](https://bbva.github.io/mercury-robust/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向数据科学家的 ML 模型与数据集健壮性测试框架**
 
@@ -11,7 +11,7 @@ BBVA 开源的 Python 库，用于对机器学习模型和数据集执行健壮�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

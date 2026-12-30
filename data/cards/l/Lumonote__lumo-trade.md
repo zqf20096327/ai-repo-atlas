@@ -1,6 +1,6 @@
 # Lumonote/lumo-trade
 
-⭐ 61 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Lumonote/lumo-trade) · 个人维护 · 中文 README
+⭐ 68 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/Lumonote/lumo-trade) · 个人维护 · 中文 README
 
 **面向 A 股投资者的本地优先智能投研工作站**
 
@@ -11,7 +11,7 @@ Tauri 2 + Python(Robyn) + SQLite 构建的桌面/本地 Web 应用，覆盖行�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Tauri 2 + Python(Robyn) + SQLite 构建的桌面/本地 Web 应用，覆盖行�
 ```mermaid
 xychart-beta
     title "Lumonote/lumo-trade 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 44 --> 62
-    line [45, 46, 52, 54, 55, 61, 61]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 43 --> 70
+    line [45, 46, 52, 54, 55, 61, 68]
 ```
 
-2026-11-30 45 → 2026-12-29 61（+16）
+2026-12-01 45 → 2026-12-30 68（+23）
 
 
 ---

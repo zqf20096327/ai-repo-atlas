@@ -1,6 +1,6 @@
 # Biohub/VisCy
 
-⭐ 110 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/Biohub/VisCy) · [官网](https://biohub.github.io/VisCy/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **单细胞表型分析显微镜图像的深度学习视觉模型管线**
 
@@ -11,7 +11,7 @@ VisCy 是用于训练与部署计算机视觉模型的深度学习管线，面�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

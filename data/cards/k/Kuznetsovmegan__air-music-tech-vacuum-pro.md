@@ -1,6 +1,6 @@
 # Kuznetsovmegan/air-music-tech-vacuum-pro
 
-⭐ 440 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Kuznetsovmegan/air-music-tech-vacuum-pro) · [官网](https://kuznetsovmegan.github.io/air-music-tech-vacuum-pro/) · 个人维护
+⭐ 493 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Kuznetsovmegan/air-music-tech-vacuum-pro) · [官网](https://kuznetsovmegan.github.io/air-music-tech-vacuum-pro/) · 个人维护
 
 **真空管合成器插件 Vacuum Pro 的 Windows 参考文档页**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kuznetsovmegan/air-music-tech-vacuum-pro 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 479
-    line [42, 181, 258, 371, 440, 440]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 0 --> 538
+    line [42, 181, 258, 371, 440, 493]
 ```
 
-2026-12-24 42 → 2026-12-29 440（+398）
+2026-12-24 42 → 2026-12-30 493（+451）
 
 
 ---

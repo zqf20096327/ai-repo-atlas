@@ -1,6 +1,6 @@
 # matlab-deep-learning/Text-Detection-using-Deep-Learning
 
-⭐ 15 · NOASSERTION · 推送 2026-03-26 · [GitHub](https://github.com/matlab-deep-learning/Text-Detection-using-Deep-Learning) · [官网](https://www.mathworks.com/products/deep-learning.html) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MATLAB 预训练 CRAFT 模型：检测图像中的自然场景文本**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

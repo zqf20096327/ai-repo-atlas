@@ -1,6 +1,6 @@
 # Hearmeman24/runpod-diffusion_pipe
 
-⭐ 15 · Shell · AGPL-3.0 · 推送 2026-06-16 · [GitHub](https://github.com/Hearmeman24/runpod-diffusion_pipe) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **RunPod 一键部署模板：交互式跑 Flux/Wan 等 LoRA 训练**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

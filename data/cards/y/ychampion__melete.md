@@ -1,6 +1,6 @@
 # ychampion/melete
 
-⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/ychampion/melete) · [官网](https://melete.si) · 个人维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/ychampion/melete) · [官网](https://melete.si) · 个人维护
 
 **自托管的全天候个人 agent，接管你的账户事务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ychampion/melete 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-13", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-13", "2026-12-15", "2026-12-30"]
     y-axis "stars" 18 --> 22
-    line [19, 20, 21, 20, 20]
+    line [19, 20, 21, 20, 21]
 ```
 
-2026-11-30 19 → 2026-12-29 20（+1）
+2026-12-01 19 → 2026-12-30 21（+2）
 
 
 ---

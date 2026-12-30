@@ -1,6 +1,6 @@
 # Blackman99/deskfolk
 
-⭐ 110 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Blackman99/deskfolk) · [官网](https://blackman99.github.io/deskfolk/) · 个人维护 · 中文 README
+⭐ 110 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Blackman99/deskfolk) · [官网](https://blackman99.github.io/deskfolk/) · 个人维护 · 中文 README
 
 **开源多 Agent 桌面应用：托管 Codex/Claude 等完成长任务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Blackman99/deskfolk 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-25", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-25", "2026-12-27", "2026-12-30"]
     y-axis "stars" 103 --> 112
     line [104, 105, 106, 105, 106, 108, 109, 110, 111, 110, 110]
 ```
 
-2026-11-30 104 → 2026-12-29 110（+6）
+2026-12-01 104 → 2026-12-30 110（+6）
 
 
 ---

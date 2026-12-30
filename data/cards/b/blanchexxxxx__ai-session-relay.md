@@ -1,6 +1,6 @@
 # blanchexxxxx/ai-session-relay
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/blanchexxxxx/ai-session-relay) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地 HTTP 中继：为 Claude Code 与 Codex 保持会话并跨引擎切换**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

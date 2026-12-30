@@ -1,6 +1,6 @@
 # googleapis/mcp-toolbox-sdk-go
 
-⭐ 62 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/googleapis/mcp-toolbox-sdk-go) · [官网](https://mcp-toolbox.dev/documentation/introduction/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Go SDK：让 Go 应用加载并调用 MCP Toolbox 管理的工具**
 
@@ -11,7 +11,7 @@ googleapis 维护的 MCP Toolbox 官方 Go SDK 集合，作为 MCP Toolbox 服�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

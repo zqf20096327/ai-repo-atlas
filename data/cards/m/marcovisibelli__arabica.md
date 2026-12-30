@@ -46,12 +46,12 @@ macOS 菜单栏应用，通过 ScreenCaptureKit 捕获系统音频（无需虚�
 ```mermaid
 xychart-beta
     title "marcovisibelli/arabica 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-03", "2026-12-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2026-12-29 4（+0）
+2026-12-03 4 → 2026-12-30 4（+0）
 
 
 ---

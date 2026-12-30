@@ -1,6 +1,6 @@
 # supabase/supabase-py
 
-⭐ 2,648 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/supabase/supabase-py) · [官网](https://supabase.com/docs/reference/python) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Python 开发者的 Supabase SDK：从 Python 查询 Postgres 与鉴权**
 
@@ -11,7 +11,7 @@ Supabase 官方 Python 库的 monorepo，包含 supabase、realtime、supabase_f
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

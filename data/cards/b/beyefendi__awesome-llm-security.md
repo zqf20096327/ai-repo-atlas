@@ -1,6 +1,6 @@
 # beyefendi/awesome-llm-security
 
-⭐ 52 · 推送 2026-12-25 · [GitHub](https://github.com/beyefendi/awesome-llm-security) · 个人维护
+⭐ 54 · 推送 2026-12-25 · [GitHub](https://github.com/beyefendi/awesome-llm-security) · 个人维护
 
 **LLM 安全工具与研究资料聚合清单（扫描器/红队/渗透）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "beyefendi/awesome-llm-security 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 50 --> 53
-    line [51, 52, 52]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 50 --> 55
+    line [51, 52, 54]
 ```
 
-2026-11-30 51 → 2026-12-29 52（+1）
+2026-12-01 51 → 2026-12-30 54（+3）
 
 
 ---

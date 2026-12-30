@@ -1,6 +1,6 @@
 # kahramankostas/CNN-based-IoT-Device-Identification
 
-⭐ 10 · Jupyter Notebook · 推送 2026-09-02 · [GitHub](https://github.com/kahramankostas/CNN-based-IoT-Device-Identification) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **用 CNN 从流量指纹识别 IoT 设备的论文代码实现**
 

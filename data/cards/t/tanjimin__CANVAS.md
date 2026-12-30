@@ -1,6 +1,6 @@
 # tanjimin/CANVAS
 
-⭐ 16 · Python · 推送 2026-07-17 · [GitHub](https://github.com/tanjimin/CANVAS) · [官网](https://www.nature.com/articles/s41551-025-01348-1) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多重成像肿瘤异质性分析：无分割表征学习流水线**
 

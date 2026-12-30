@@ -1,6 +1,6 @@
 # Haohao-end/Ctrip-Style-AI-Travel-Assistant
 
-⭐ 59 · Python · 推送 2026-01-10 · [GitHub](https://github.com/Haohao-end/Ctrip-Style-AI-Travel-Assistant) · 个人维护
+⭐ 60 · Python · 推送 2026-01-10 · [GitHub](https://github.com/Haohao-end/Ctrip-Style-AI-Travel-Assistant) · 个人维护
 
 **基于 LangGraph 的多 Agent 旅行服务系统，含人工确认机制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Haohao-end/Ctrip-Style-AI-Travel-Assistant 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 58 --> 60
-    line [59, 59]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 58 --> 61
+    line [59, 60]
 ```
 
-2026-11-30 59 → 2026-12-29 59（+0）
+2026-12-01 59 → 2026-12-30 60（+1）
 
 
 ---

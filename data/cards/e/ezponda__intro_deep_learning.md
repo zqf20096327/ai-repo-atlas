@@ -1,6 +1,6 @@
 # ezponda/intro_deep_learning
 
-⭐ 71 · Jupyter Notebook · 推送 2026-07-05 · [GitHub](https://github.com/ezponda/intro_deep_learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **深度学习实战课程仓库：四模块 Jupyter 教学笔记本**
 

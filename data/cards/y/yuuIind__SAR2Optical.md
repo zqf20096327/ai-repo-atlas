@@ -1,6 +1,6 @@
 # yuuIind/SAR2Optical
 
-⭐ 37 · Jupyter Notebook · MIT · 推送 2026-04-05 · [GitHub](https://github.com/yuuIind/SAR2Optical) · [官网](https://huggingface.co/spaces/yuulind/sar2rgb) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Pix2Pix CGAN 实现：SAR 雷达图像转光学 RGB 图像**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

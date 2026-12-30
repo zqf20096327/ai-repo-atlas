@@ -1,6 +1,6 @@
 # Gald3r-Labs/gald3r
 
-⭐ 31 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Gald3r-Labs/gald3r) · [官网](https://www.gald3r.ai/) · 组织维护
+⭐ 31 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Gald3r-Labs/gald3r) · [官网](https://www.gald3r.ai/) · 组织维护
 
 **给多个 AI 编码工具共享同一任务与约束看板的 CLI 套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Gald3r-Labs/gald3r 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-23", "2026-12-30"]
     y-axis "stars" 27 --> 32
     line [28, 29, 30, 31, 31]
 ```
 
-2026-11-30 28 → 2026-12-29 31（+3）
+2026-12-01 28 → 2026-12-30 31（+3）
 
 
 ---

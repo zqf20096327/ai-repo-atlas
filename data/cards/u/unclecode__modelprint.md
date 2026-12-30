@@ -1,6 +1,6 @@
 # unclecode/modelprint
 
-⭐ 141 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/unclecode/modelprint) · 个人维护
+⭐ 142 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/unclecode/modelprint) · 个人维护
 
 **在浏览器中对 OpenAI 兼容端点做指纹探测，核验 API 背后模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "unclecode/modelprint 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-19", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 138 --> 142
-    line [140, 139, 140, 141, 141]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-19", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 138 --> 143
+    line [140, 139, 140, 141, 142]
 ```
 
-2026-11-30 140 → 2026-12-29 141（+1）
+2026-12-01 140 → 2026-12-30 142（+2）
 
 
 ---

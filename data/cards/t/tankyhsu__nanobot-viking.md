@@ -1,6 +1,6 @@
 # tankyhsu/nanobot-viking
 
-⭐ 10 · Python · 推送 2026-04-05 · [GitHub](https://github.com/tankyhsu/nanobot-viking) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 nanobot 接入 OpenViking 知识库的 RAG 集成服务**
 

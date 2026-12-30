@@ -1,6 +1,6 @@
 # jfirma1/ComfyUI-DreamScene360
 
-⭐ 17 · Python · 推送 2026-07-23 · [GitHub](https://github.com/jfirma1/ComfyUI-DreamScene360) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将 360° 全景图转为 3D Gaussian Splat 点云的 ComfyUI 节点**
 

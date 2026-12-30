@@ -1,6 +1,6 @@
 # MoonshotAI/WorldVQA
 
-⭐ 124 · Python · 推送 2026-02-04 · [GitHub](https://github.com/MoonshotAI/WorldVQA) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **评测多模态大模型视觉世界知识的 VQA 基准（3,500 题）**
 

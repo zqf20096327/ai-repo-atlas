@@ -1,6 +1,6 @@
 # christopherohit/CarInspectionDamage
 
-⭐ 24 · Python · 推送 2026-12-14 · [GitHub](https://github.com/christopherohit/CarInspectionDamage) · [官网](https://christopherohit.github.io/CarInspectionDamage/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 YOLO/Detectron2 的车辆损伤检测与定损流水线**
 

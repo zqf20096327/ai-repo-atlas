@@ -1,6 +1,6 @@
 # domrockt/dsv41-sm80-hostkv
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/domrockt/dsv41-sm80-hostkv) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/domrockt/dsv41-sm80-hostkv) · 个人维护
 
 **在 4×80GB SM80 GPU 上以主机内存 KV 池运行 DeepSeek-V4.1-Flash 的 vLLM 补丁集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "domrockt/dsv41-sm80-hostkv 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-21", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-21 3 → 2026-12-29 5（+2）
+2026-12-21 3 → 2026-12-30 6（+3）
 
 
 ---

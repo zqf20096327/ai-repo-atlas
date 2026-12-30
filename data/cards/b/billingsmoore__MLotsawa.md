@@ -1,6 +1,6 @@
 # billingsmoore/MLotsawa
 
-⭐ 15 · Jupyter Notebook · 推送 2026-07-18 · [GitHub](https://github.com/billingsmoore/MLotsawa) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **文学藏文译英文的边缘设备神经翻译项目**
 

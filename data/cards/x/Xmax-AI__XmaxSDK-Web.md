@@ -1,6 +1,6 @@
 # Xmax-AI/XmaxSDK-Web
 
-⭐ 75 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-Web) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
+⭐ 76 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-Web) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
 
 **给开发者的实时交互式视频生成 JavaScript SDK**
 
@@ -47,12 +47,12 @@ XmaxSDK 是面向 Web 端的 JavaScript SDK，通过 Xmax 模型实现实时交�
 ```mermaid
 xychart-beta
     title "Xmax-AI/XmaxSDK-Web 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 70 --> 76
-    line [71, 72, 73, 72, 73, 72, 73, 75, 75]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 70 --> 77
+    line [71, 72, 73, 72, 73, 72, 73, 75, 76]
 ```
 
-2026-11-30 71 → 2026-12-29 75（+4）
+2026-12-01 71 → 2026-12-30 76（+5）
 
 
 ---

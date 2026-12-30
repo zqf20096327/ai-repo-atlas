@@ -1,6 +1,6 @@
 # jorgepb96/nodus-for-zotero
 
-⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/jorgepb96/nodus-for-zotero) · [官网](https://nodusresearch.com/zotero-plugin/) · 个人维护
+⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/jorgepb96/nodus-for-zotero) · [官网](https://nodusresearch.com/zotero-plugin/) · 个人维护
 
 **Zotero 插件：文献阅读、本地离线朗读、引文问答与翻译**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jorgepb96/nodus-for-zotero 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-29 3（+0）
+2026-12-27 3 → 2026-12-30 3（+0）
 
 
 ---

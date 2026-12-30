@@ -1,6 +1,6 @@
 # microsoft/ParrotServe
 
-⭐ 232 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/microsoft/ParrotServe) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向 LLM 应用的多租户分布式 serving 系统（OSDI'24 原型）**
 
@@ -11,7 +11,7 @@ Parrot 是微软开源的 LLM 应用 serving 系统研究原型，通过 Semanti
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

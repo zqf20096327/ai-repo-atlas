@@ -1,6 +1,6 @@
 # adamp87/pigeon
 
-⭐ 31 · Python · 推送 2026-09-08 · [GitHub](https://github.com/adamp87/pigeon) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **边缘端实时鸽子检测与驱赶的计算机视觉系统**
 

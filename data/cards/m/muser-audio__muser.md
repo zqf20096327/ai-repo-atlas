@@ -1,6 +1,6 @@
 # muser-audio/muser
 
-⭐ 44 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/muser-audio/muser) · 个人维护 · 中文 README
+⭐ 45 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/muser-audio/muser) · 个人维护 · 中文 README
 
 **面向 AI agent 的无界面编曲引擎：写 JSON 即出音频**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "muser-audio/muser 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
-    y-axis "stars" 43 --> 45
-    line [44, 44]
+    x-axis ["2026-12-25", "2026-12-30"]
+    y-axis "stars" 43 --> 46
+    line [44, 45]
 ```
 
-2026-12-25 44 → 2026-12-29 44（+0）
+2026-12-25 44 → 2026-12-30 45（+1）
 
 
 ---

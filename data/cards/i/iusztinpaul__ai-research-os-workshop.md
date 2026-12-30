@@ -1,6 +1,6 @@
 # iusztinpaul/ai-research-os-workshop
 
-⭐ 191 · Python · MIT · 推送 2026-06-27 · [GitHub](https://github.com/iusztinpaul/ai-research-os-workshop) · [官网](https://academy.towardsai.net/courses/agent-engineering?utm_source=github&utm_medium=aieng&utm_campaign=2026_aieng_sf_online) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给研究者的 Claude Code/Codex 技能包：把第二大脑变成可复用研究记忆**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

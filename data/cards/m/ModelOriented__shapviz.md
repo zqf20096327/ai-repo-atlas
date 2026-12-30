@@ -1,6 +1,6 @@
 # ModelOriented/shapviz
 
-⭐ 126 · R · GPL-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/ModelOriented/shapviz) · [官网](https://modeloriented.github.io/shapviz/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 包：把 SHAP 值可视化成多种解释图形**
 
@@ -11,7 +11,7 @@ R 语言的可解释性可视化包，围绕 'shapviz' 对象提供 SHAP 图形�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-2.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

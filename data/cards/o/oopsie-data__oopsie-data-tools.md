@@ -1,6 +1,6 @@
 # oopsie-data/oopsie-data-tools
 
-⭐ 26 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/oopsie-data/oopsie-data-tools) · [官网](https://oopsie-data.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **机器人操作数据集的录制、标注与提交工具包**
 
@@ -11,7 +11,7 @@ OopsieData Tools 服务于 Oopsie Data 计划：该计划收集实验室真实�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

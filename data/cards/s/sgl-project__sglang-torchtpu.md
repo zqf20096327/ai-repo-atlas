@@ -1,6 +1,6 @@
 # sgl-project/sglang-torchtpu
 
-⭐ 103 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/sgl-project/sglang-torchtpu) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 Google TPU 上运行 SGLang 推理服务的后端插件**
 
@@ -11,7 +11,7 @@ SGLang 的 TPU 插件，通过 torch_tpu 与 Pallas 内核将 SGLang 推理引�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

@@ -1,6 +1,6 @@
 # ma-pony/ssq-predictor
 
-⭐ 17 · Python · 推送 2026-02-07 · [GitHub](https://github.com/ma-pony/ssq-predictor) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **双色球彩票预测 Agent Skill：统计/物理/易经多维选号分析**
 

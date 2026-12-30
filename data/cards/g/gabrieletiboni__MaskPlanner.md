@@ -1,6 +1,6 @@
 # gabrieletiboni/MaskPlanner
 
-⭐ 33 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/gabrieletiboni/MaskPlanner) · [官网](https://gabrieletiboni.github.io/MaskPlanner/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从 3D 点云生成多条长程路径的深度学习模型（喷涂等机器人任务）**
 

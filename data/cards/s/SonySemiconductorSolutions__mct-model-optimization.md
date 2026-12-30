@@ -1,6 +1,6 @@
 # SonySemiconductorSolutions/mct-model-optimization
 
-⭐ 452 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/SonySemiconductorSolutions/mct-model-optimization) · [官网](https://sonysemiconductorsolutions.github.io/mct-model-optimization/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的神经网络量化压缩工具库**
 
@@ -11,7 +11,7 @@ Sony 半导体开源的模型压缩工具库（Python 包），对预训练浮�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # shd-git/fast-asdlc
 
-⭐ 29 · MIT · 推送 2026-07-01 · [GitHub](https://github.com/shd-git/fast-asdlc) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 原生的 Agentic SDLC 框架：用本地 LLM 代理自动化软件开发生命周期**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

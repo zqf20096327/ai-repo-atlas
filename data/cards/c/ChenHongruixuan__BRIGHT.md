@@ -1,6 +1,6 @@
 # ChenHongruixuan/BRIGHT
 
-⭐ 271 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ChenHongruixuan/BRIGHT) · [官网](https://essd.copernicus.org/articles/17/6217/2025/essd-17-6217-2025.html) · 组织维护
+⭐ 272 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ChenHongruixuan/BRIGHT) · [官网](https://essd.copernicus.org/articles/17/6217/2025/essd-17-6217-2025.html) · 组织维护
 
 **全球分布多模态 VHR 灾害响应数据集与基准代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChenHongruixuan/BRIGHT 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 263 --> 272
-    line [264, 265, 266, 268, 269, 270, 271, 271]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 263 --> 273
+    line [264, 265, 266, 268, 269, 270, 271, 272]
 ```
 
-2026-11-30 264 → 2026-12-29 271（+7）
+2026-12-01 264 → 2026-12-30 272（+8）
 
 
 ---

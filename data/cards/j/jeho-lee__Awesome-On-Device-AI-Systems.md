@@ -1,6 +1,6 @@
 # jeho-lee/Awesome-On-Device-AI-Systems
 
-⭐ 196 · 推送 2026-11-29 · [GitHub](https://github.com/jeho-lee/Awesome-On-Device-AI-Systems) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向移动/边缘设备端侧 AI 系统的资源清单**
 

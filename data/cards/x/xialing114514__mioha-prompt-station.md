@@ -1,6 +1,6 @@
 # xialing114514/mioha-prompt-station
 
-⭐ 37 · 推送 2026-12-25 · [GitHub](https://github.com/xialing114514/mioha-prompt-station) · [官网](https://github.com/xialing114514/mioha-prompt-station/releases/latest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Windows 本地绘图提示词工作台：AI 选词、模型与 LoRA 管理、多引擎生图**
 

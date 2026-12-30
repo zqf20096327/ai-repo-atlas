@@ -1,6 +1,6 @@
 # mihail911/fake-news
 
-⭐ 172 · Jupyter Notebook · AGPL-3.0 · 推送 2026-02-15 · [GitHub](https://github.com/mihail911/fake-news) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **端到端假新闻检测项目：从数据分析到模型训练与部署**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

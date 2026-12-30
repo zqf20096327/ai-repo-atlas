@@ -45,12 +45,12 @@ ST 官方发布的 STM32Cube 扩展软件包：在 STM32N6570-DK 或 NUCLEO-N657
 ```mermaid
 xychart-beta
     title "STMicroelectronics/x-cube-n6-camera-capture 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-30 17 → 2026-12-29 18（+1）
+2026-12-01 17 → 2026-12-30 18（+1）
 
 
 ---

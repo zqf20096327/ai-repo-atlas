@@ -1,6 +1,6 @@
 # splunk/splunk-3D-graph-network-topology-viz
 
-⭐ 28 · JavaScript · 推送 2026-11-02 · [GitHub](https://github.com/splunk/splunk-3D-graph-network-topology-viz) · [官网](https://splunkbase.splunk.com/app/4611/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Splunk 的三维力导向图网络拓扑可视化应用**
 

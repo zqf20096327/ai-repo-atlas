@@ -1,6 +1,6 @@
 # AgentForEach/AgentForEach
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/AgentForEach/AgentForEach) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/AgentForEach/AgentForEach) · 组织维护
 
 **为每个用户运行一个 AI agent 的多租户运行时平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AgentForEach/AgentForEach 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Nikelroid/multimodal-sentiment-classification
 
-⭐ 10 · Jupyter Notebook · 推送 2026-08-17 · [GitHub](https://github.com/Nikelroid/multimodal-sentiment-classification) · [官网](https://kelidari.com/multimodal-sentiment-classification/#playground) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多模态情感分类：融合文本/图像/语音的端到端训练与服务仓库**
 

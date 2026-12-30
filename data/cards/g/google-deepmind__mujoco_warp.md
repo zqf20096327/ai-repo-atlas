@@ -1,6 +1,6 @@
 # google-deepmind/mujoco_warp
 
-⭐ 1,756 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/google-deepmind/mujoco_warp) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 NVIDIA GPU 的 MuJoCo 物理仿真加速版，服务机器人研究**
 
@@ -11,7 +11,7 @@ MuJoCo 物理仿真器的 GPU 加速实现，由 Google DeepMind 与 NVIDIA 在 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

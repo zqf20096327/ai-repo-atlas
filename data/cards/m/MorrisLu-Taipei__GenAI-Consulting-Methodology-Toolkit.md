@@ -1,6 +1,6 @@
 # MorrisLu-Taipei/GenAI-Consulting-Methodology-Toolkit
 
-⭐ 17 · HTML · Apache-2.0 · 推送 2026-06-21 · [GitHub](https://github.com/MorrisLu-Taipei/GenAI-Consulting-Methodology-Toolkit) · [官网](https://github.com/MorrisLu-Taipei/GenAI-Consulting-Methodology-Toolkit) · 个人维护 · 中文 README
+⭐ 18 · HTML · Apache-2.0 · 推送 2026-06-21 · [GitHub](https://github.com/MorrisLu-Taipei/GenAI-Consulting-Methodology-Toolkit) · [官网](https://github.com/MorrisLu-Taipei/GenAI-Consulting-Methodology-Toolkit) · 个人维护 · 中文 README
 
 **企业 GenAI 转型成熟度诊断与导入方法论工具包（L1-L5）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MorrisLu-Taipei/GenAI-Consulting-Methodology-Toolkit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-30 18（+1）
 
 
 ---

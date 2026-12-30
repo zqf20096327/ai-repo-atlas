@@ -1,6 +1,6 @@
 # Azure-Samples/azure-sql-db-vector-search
 
-⭐ 100 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Azure-Samples/azure-sql-db-vector-search) · [官网](https://learn.microsoft.com/en-us/sql/sql-server/artificial-intelligence-intelligent-applications) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Azure SQL/SQL Server 原生向量搜索的官方示例集合**
 
@@ -11,7 +11,7 @@ Azure-Samples 官方仓库，演示 Azure SQL DB 与 SQL Server 2025 的原生�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

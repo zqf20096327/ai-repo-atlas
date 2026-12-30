@@ -1,6 +1,6 @@
 # geoelements/gns
 
-⭐ 247 · Python · NOASSERTION · 推送 2026-03-27 · [GitHub](https://github.com/geoelements/gns) · [官网](https://www.geoelements.org/gns/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **GNN 代理模拟器：模拟颗粒与流体系统替代数值方法**
 
@@ -11,7 +11,7 @@ UT Austin 团队维护的基于图神经网络（GNN）的机器学习代理模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

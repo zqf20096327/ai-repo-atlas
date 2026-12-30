@@ -1,6 +1,6 @@
 # motionscript-dev/motionscript
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/motionscript-dev/motionscript) · [官网](https://motionscript.dev/) · 组织维护
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/motionscript-dev/motionscript) · [官网](https://motionscript.dev/) · 组织维护
 
 **面向开发者和教育者的 2D/3D 动效图形渲染引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "motionscript-dev/motionscript 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 9 --> 17
-    line [10, 16, 16]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 9 --> 19
+    line [10, 16, 18]
 ```
 
-2026-12-21 10 → 2026-12-29 16（+6）
+2026-12-21 10 → 2026-12-30 18（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # relari-ai/continuous-eval
 
-⭐ 520 · Python · Apache-2.0 · 推送 2026-08-10 · [GitHub](https://github.com/relari-ai/continuous-eval) · [官网](https://continuous-eval.docs.relari.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 LLM 应用的数据驱动评测框架（含 RAG/Agent/代码生成指标库）**
 
@@ -11,7 +11,7 @@ continuous-eval 是用于 LLM 应用数据驱动评测的 Python 包：提供模
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

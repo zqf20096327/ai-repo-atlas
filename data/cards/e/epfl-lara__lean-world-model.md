@@ -1,6 +1,6 @@
 # epfl-lara/lean-world-model
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/epfl-lara/lean-world-model) · [官网](https://huggingface.co/collections/EPFL-LARA/formal-theorem-proving-with-lean-world-models) · 组织维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/epfl-lara/lean-world-model) · [官网](https://huggingface.co/collections/EPFL-LARA/formal-theorem-proving-with-lean-world-models) · 组织维护
 
 **预测证明状态并修复失败证明的 Lean 4 神经证明器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "epfl-lara/lean-world-model 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-25 3 → 2026-12-29 4（+1）
+2026-12-25 3 → 2026-12-30 5（+2）
 
 
 ---

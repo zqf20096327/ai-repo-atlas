@@ -1,6 +1,6 @@
 # openops-cloud/openops
 
-⭐ 1,089 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/openops-cloud/openops) · [官网](https://www.openops.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **无代码 FinOps 自动化平台：帮组织降低云成本并自动化财务运营流程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # nyosegawa/asist
 
-⭐ 39 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nyosegawa/asist) · [官网](https://asist-agent.com) · 个人维护 · 中文 README
+⭐ 41 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nyosegawa/asist) · [官网](https://asist-agent.com) · 个人维护 · 中文 README
 
 **Mac/Windows 实时语音助手：对话、日程邮件卡片与代理任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nyosegawa/asist 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-15", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 34 --> 40
-    line [35, 36, 38, 39, 39]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-15", "2026-12-16", "2026-12-30"]
+    y-axis "stars" 34 --> 42
+    line [35, 36, 38, 39, 41]
 ```
 
-2026-11-30 35 → 2026-12-29 39（+4）
+2026-12-01 35 → 2026-12-30 41（+6）
 
 
 ---

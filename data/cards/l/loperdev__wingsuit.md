@@ -1,6 +1,6 @@
 # loperdev/wingsuit
 
-⭐ 583 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/loperdev/wingsuit) · [官网](https://www.fyltre.ai) · 组织维护
+⭐ 585 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/loperdev/wingsuit) · [官网](https://www.fyltre.ai) · 组织维护
 
 **Mac 语音控制 AI agent，开源替代 OpenAI Skydive**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "loperdev/wingsuit 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 561 --> 585
-    line [563, 571, 577, 582, 583, 583]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 561 --> 587
+    line [563, 571, 577, 582, 583, 585]
 ```
 
-2026-12-23 563 → 2026-12-29 583（+20）
+2026-12-23 563 → 2026-12-30 585（+22）
 
 
 ---

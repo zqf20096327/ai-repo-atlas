@@ -1,6 +1,6 @@
 # ultralytics/mnist
 
-⭐ 81 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/ultralytics/mnist) · [官网](https://ultralytics.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 MNIST 上试验 CNN、ResNet 等架构的 PyTorch 沙盒**
 
@@ -11,7 +11,7 @@ Ultralytics 维护的 MNIST 实验沙盒仓库，提供在 MNIST 数字数据集
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

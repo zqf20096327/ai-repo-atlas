@@ -1,6 +1,6 @@
 # realmyang/MLView
 
-⭐ 402 · JavaScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/realmyang/MLView) · [官网](https://github.com/realmyang/MLView#readme) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **编程助手生成 ML 工作流交互图并在 VS Code 中查看的工具**
 
@@ -11,7 +11,7 @@ MLView 由三部分组成：面向 GitHub Copilot、Codex 和 Claude Code 的 ag
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

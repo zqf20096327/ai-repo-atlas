@@ -1,6 +1,6 @@
 # ZW471/ml-with-rattle
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ZW471/ml-with-rattle) · [官网](https://zw471.github.io/ml-with-rattle/) · 组织维护
+⭐ 9 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/ZW471/ml-with-rattle) · [官网](https://zw471.github.io/ml-with-rattle/) · 组织维护
 
 **用 Rattle 验证语言构建的机器学习库：张量/自动微分/CUDA**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZW471/ml-with-rattle 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 2 --> 9
-    line [3, 8, 8]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 2 --> 10
+    line [3, 8, 9]
 ```
 
-2026-12-21 3 → 2026-12-29 8（+5）
+2026-12-21 3 → 2026-12-30 9（+6）
 
 
 ---

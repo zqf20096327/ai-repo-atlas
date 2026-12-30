@@ -1,6 +1,6 @@
 # zhao62/Deep-Residual-Shrinkage-Networks
 
-⭐ 506 · Python · 推送 2026-12-08 · [GitHub](https://github.com/zhao62/Deep-Residual-Shrinkage-Networks) · [官网](https://zhao62.github.io/Deep-Residual-Shrinkage-Networks/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向故障诊断的噪声鲁棒残差收缩网络（DRSN）论文与实现**
 

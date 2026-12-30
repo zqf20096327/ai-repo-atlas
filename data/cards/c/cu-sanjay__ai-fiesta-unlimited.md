@@ -1,6 +1,6 @@
 # cu-sanjay/ai-fiesta-unlimited
 
-⭐ 40 · JavaScript · 推送 2026-02-02 · [GitHub](https://github.com/cu-sanjay/ai-fiesta-unlimited) · [官网](https://aifiesta.ai/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **绕过 AI Fiesta.ai 免费用量限制的浏览器扩展**
 

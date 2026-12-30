@@ -1,6 +1,6 @@
 # langchain-ai/langchainjs
 
-⭐ 18,410 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/langchain-ai/langchainjs) · [官网](https://docs.langchain.com/langchain/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **JavaScript 开发者构建 LLM 应用的组件化框架**
 
@@ -11,7 +11,7 @@ LangChain.js 是 TypeScript 编写的框架，用于构建由 LLM 驱动的应�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

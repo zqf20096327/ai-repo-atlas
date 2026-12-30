@@ -1,6 +1,6 @@
 # by321/safetensors_util
 
-⭐ 102 · Python · 推送 2026-12-14 · [GitHub](https://github.com/by321/safetensors_util) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **读取/校验/压缩 safetensors 模型文件元数据的 CLI 工具**
 

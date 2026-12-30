@@ -1,6 +1,6 @@
 # HKU-BAL/Clair3-RNA
 
-⭐ 44 · Python · BSD-3-Clause · 推送 2026-04-16 · [GitHub](https://github.com/HKU-BAL/Clair3-RNA) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向长读长 RNA 测序数据的深度学习小变异检测工具**
 
@@ -11,7 +11,7 @@ HKU-BAL 团队开发的 RNA 测序小变异（SNV/Indel）检测工具：读取�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

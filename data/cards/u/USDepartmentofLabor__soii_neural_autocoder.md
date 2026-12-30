@@ -1,6 +1,6 @@
 # USDepartmentofLabor/soii_neural_autocoder
 
-⭐ 23 · Python · 推送 2026-11-18 · [GitHub](https://github.com/USDepartmentofLabor/soii_neural_autocoder) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **职业伤病调查文本的职业/伤病代码神经网络自动编码器**
 

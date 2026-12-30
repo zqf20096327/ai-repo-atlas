@@ -1,6 +1,6 @@
 # bjcoombs/ai-native-toolkit
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/bjcoombs/ai-native-toolkit) · 个人维护
+⭐ 38 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/bjcoombs/ai-native-toolkit) · 个人维护
 
 **为 AI 参与开发的仓库提供就绪度评估与技能集的 Claude Code 插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bjcoombs/ai-native-toolkit 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 35 --> 38
-    line [37, 36, 37, 37]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 35 --> 39
+    line [37, 36, 37, 38]
 ```
 
-2026-11-30 37 → 2026-12-29 37（+0）
+2026-12-01 37 → 2026-12-30 38（+1）
 
 
 ---

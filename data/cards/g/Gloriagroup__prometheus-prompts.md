@@ -1,6 +1,6 @@
 # Gloriagroup/prometheus-prompts
 
-⭐ 440 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Gloriagroup/prometheus-prompts) · [官网](https://gloriagroup.github.io/prometheus-prompts/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向后端工程师与提示词工程师的结构化提示词模板库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

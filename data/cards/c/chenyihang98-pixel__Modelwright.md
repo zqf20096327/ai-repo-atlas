@@ -1,6 +1,6 @@
 # chenyihang98-pixel/Modelwright
 
-⭐ 29 · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/chenyihang98-pixel/Modelwright) · [官网](https://chenyihang98-pixel.github.io/Modelwright/) · 个人维护 · 中文 README
+⭐ 29 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/chenyihang98-pixel/Modelwright) · [官网](https://chenyihang98-pixel.github.io/Modelwright/) · 个人维护 · 中文 README
 
 **给独立游戏开发者：图/文生成3D模型并一键进Unity**
 
@@ -11,7 +11,7 @@ Windows 桌面应用，把 AI 3D 生成的云服务接成一条流水线：图�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Windows 桌面应用，把 AI 3D 生成的云服务接成一条流水线：图�
 ```mermaid
 xychart-beta
     title "chenyihang98-pixel/Modelwright 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-30 29（+0）
 
 
 ---

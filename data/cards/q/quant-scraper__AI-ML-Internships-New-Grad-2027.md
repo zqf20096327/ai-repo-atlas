@@ -1,6 +1,6 @@
 # quant-scraper/AI-ML-Internships-New-Grad-2027
 
-⭐ 13 · 推送 2026-12-27 · [GitHub](https://github.com/quant-scraper/AI-ML-Internships-New-Grad-2027) · [官网](https://quant-scraper.com/ai?for=students) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向求职学生的 2027 AI/ML 实习与应届岗位清单**
 

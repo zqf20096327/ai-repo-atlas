@@ -1,6 +1,6 @@
 # najmuzzaman-mohammad/gawkbot
 
-⭐ 1,619 · Go · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/najmuzzaman-mohammad/gawkbot) · [官网](https://gawk.bot) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地运行的 AI bot 管理平台：编排已有 agent CLI 并生成微应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

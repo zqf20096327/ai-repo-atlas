@@ -1,6 +1,6 @@
 # OLDBAI213/src-research
 
-⭐ 36 · NOASSERTION · 推送 2026-08-10 · [GitHub](https://github.com/OLDBAI213/src-research) · [官网](https://github.com/OLDBAI213/src-research) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AI Agent 学习 SRC 漏洞挖掘的全过程研究记录与知识库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

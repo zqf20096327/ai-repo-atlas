@@ -1,6 +1,6 @@
 # ccq1/cn-financial-mcp
 
-⭐ 48 · Python · Apache-2.0 · 推送 2026-03-15 · [GitHub](https://github.com/ccq1/cn-financial-mcp) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 MCP AI Agent 的中国 A 股金融数据工具服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

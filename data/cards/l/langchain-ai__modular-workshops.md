@@ -1,6 +1,6 @@
 # langchain-ai/modular-workshops
 
-⭐ 19 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/langchain-ai/modular-workshops) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LangChain/LangGraph/Deep Agents 动手式培训教程集**
 

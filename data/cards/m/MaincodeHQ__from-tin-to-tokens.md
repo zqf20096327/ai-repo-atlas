@@ -1,6 +1,6 @@
 # MaincodeHQ/from-tin-to-tokens
 
-⭐ 38 · CC-BY-4.0 · 推送 2026-08-13 · [GitHub](https://github.com/MaincodeHQ/from-tin-to-tokens) · 组织维护
+⭐ 41 · CC-BY-4.0 · 推送 2026-08-13 · [GitHub](https://github.com/MaincodeHQ/from-tin-to-tokens) · 组织维护
 
 **用 Rust 从零构建 LLM 推理栈的免费教材**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MaincodeHQ/from-tin-to-tokens 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 30 --> 39
-    line [31, 32, 34, 38, 38]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 30 --> 42
+    line [31, 32, 34, 38, 41]
 ```
 
-2026-11-30 31 → 2026-12-29 38（+7）
+2026-12-01 31 → 2026-12-30 41（+10）
 
 
 ---

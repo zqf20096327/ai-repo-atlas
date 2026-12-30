@@ -1,6 +1,6 @@
 # DharminJoshi/Final-Year-Project-Ideas-2025
 
-⭐ 389 · NOASSERTION · 推送 2026-01-17 · [GitHub](https://github.com/DharminJoshi/Final-Year-Project-Ideas-2025) · 个人维护
+⭐ 390 · NOASSERTION · 推送 2026-01-17 · [GitHub](https://github.com/DharminJoshi/Final-Year-Project-Ideas-2025) · 个人维护
 
 **面向毕业生的 100 个毕业设计项目创意清单**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "DharminJoshi/Final-Year-Project-Ideas-2025 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-09", "2026-12-14", "2026-12-15", "2026-12-19", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 382 --> 390
-    line [383, 384, 385, 386, 387, 388, 389, 389]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-09", "2026-12-14", "2026-12-15", "2026-12-19", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 382 --> 391
+    line [383, 384, 385, 386, 387, 388, 389, 390]
 ```
 
-2026-11-30 383 → 2026-12-29 389（+6）
+2026-12-01 383 → 2026-12-30 390（+7）
 
 
 ---

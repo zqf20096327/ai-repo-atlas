@@ -1,6 +1,6 @@
 # HsienW/ai-agent-coding-solution-kit
 
-⭐ 52 · Vim Snippet · MIT · 推送 2026-11-13 · [GitHub](https://github.com/HsienW/ai-agent-coding-solution-kit) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AI Agent 编码的文档/模板/Prompt 工程实践知识库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

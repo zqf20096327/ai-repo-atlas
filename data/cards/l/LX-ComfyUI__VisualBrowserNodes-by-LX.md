@@ -1,6 +1,6 @@
 # LX-ComfyUI/VisualBrowserNodes-by-LX
 
-⭐ 11 · JavaScript · 推送 2026-08-16 · [GitHub](https://github.com/LX-ComfyUI/VisualBrowserNodes-by-LX) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 可视化浏览器节点：网格浏览与加载本地模型和 LoRA**
 

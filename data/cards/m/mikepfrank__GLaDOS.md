@@ -1,6 +1,6 @@
 # mikepfrank/GLaDOS
 
-⭐ 19 · 推送 2026-09-04 · [GitHub](https://github.com/mikepfrank/GLaDOS) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向文本 AI 人格的运行环境/操作系统框架**
 

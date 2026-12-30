@@ -1,6 +1,6 @@
 # DillonZChen/wlplan
 
-⭐ 16 · C++ · MIT · 推送 2026-03-27 · [GitHub](https://github.com/DillonZChen/wlplan) · [官网](https://dillonzchen.github.io/wlplan/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 PDDL 规划问题生成图表示与 WL 特征嵌入的机器学习库**
 
@@ -11,7 +11,7 @@ WLPlan 提供 Python 与 C++ 接口，将经典与数值规划问题和状态转
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

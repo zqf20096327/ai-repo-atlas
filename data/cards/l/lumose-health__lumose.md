@@ -1,6 +1,6 @@
 # lumose-health/lumose
 
-⭐ 147 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/lumose-health/lumose) · [官网](https://lumose.org) · 个人维护
+⭐ 147 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/lumose-health/lumose) · [官网](https://lumose.org) · 个人维护
 
 **为糖尿病患者提供 AI 分析的自托管糖尿病管理平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lumose-health/lumose 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-21", "2026-12-30"]
     y-axis "stars" 144 --> 148
     line [145, 146, 147, 147]
 ```
 
-2026-11-30 145 → 2026-12-29 147（+2）
+2026-12-01 145 → 2026-12-30 147（+2）
 
 
 ---

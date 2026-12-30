@@ -1,6 +1,6 @@
 # firebolt-db/firebolt-core
 
-⭐ 260 · Shell · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/firebolt-db/firebolt-core) · [官网](https://firebolt.io/core) · 组织维护
+⭐ 260 · Shell · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/firebolt-db/firebolt-core) · [官网](https://firebolt.io/core) · 组织维护
 
 **给数据分析团队的自托管分布式查询引擎**
 
@@ -46,12 +46,12 @@ Firebolt 托管云数仓的自托管免费版本，以单个 Docker 镜像分发
 ```mermaid
 xychart-beta
     title "firebolt-db/firebolt-core 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-26", "2026-12-30"]
     y-axis "stars" 259 --> 262
     line [260, 261, 260, 260]
 ```
 
-2026-11-30 260 → 2026-12-29 260（+0）
+2026-12-01 260 → 2026-12-30 260（+0）
 
 
 ---

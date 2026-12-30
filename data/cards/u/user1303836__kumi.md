@@ -1,6 +1,6 @@
 # user1303836/kumi
 
-⭐ 57 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/user1303836/kumi) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在 DAW 中协作的通用 AI agent，读取并修改音乐项目**
 
@@ -11,7 +11,7 @@ Kumi 是运行在终端中的通用 AI agent，通过扩展连接 Ableton Live�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

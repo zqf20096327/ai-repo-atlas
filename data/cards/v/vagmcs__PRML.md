@@ -1,6 +1,6 @@
 # vagmcs/PRML
 
-⭐ 46 · Jupyter Notebook · GPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/vagmcs/PRML) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Bishop《PRML》一书的笔记、证明与算法 Python 实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # yangfeng20/beacon
 
-⭐ 21 · 推送 2026-11-19 · [GitHub](https://github.com/yangfeng20/beacon) · 个人维护 · 中文 README
+⭐ 22 · 推送 2026-11-19 · [GitHub](https://github.com/yangfeng20/beacon) · 个人维护 · 中文 README
 
 **Windows 桌面 AI 面试助手：记录、复盘、模拟面试**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yangfeng20/beacon 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 17 --> 22
-    line [18, 20, 21, 21]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 17 --> 23
+    line [18, 20, 21, 22]
 ```
 
-2026-11-30 18 → 2026-12-29 21（+3）
+2026-12-01 18 → 2026-12-30 22（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Srijan-D/pdf.ai
 
-⭐ 31 · TypeScript · 推送 2026-04-28 · [GitHub](https://github.com/Srijan-D/pdf.ai) · [官网](https://srijan-pdf-ai.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **与 PDF 对话问答的 AI 助手 Web 应用**
 

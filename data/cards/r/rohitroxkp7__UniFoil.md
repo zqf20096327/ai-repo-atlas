@@ -1,6 +1,6 @@
 # rohitroxkp7/UniFoil
 
-⭐ 17 · Python · CC-BY-SA-4.0 · 推送 2026-04-07 · [GitHub](https://github.com/rohitroxkp7/UniFoil) · [官网](https://doi.org/10.7910/DVN/VQGWC4) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **50 万条翼型流场仿真数据集及存取接口**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-SA-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

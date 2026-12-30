@@ -1,6 +1,6 @@
 # rafaeljabbour/echo-direct
 
-⭐ 4 · C · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rafaeljabbour/echo-direct) · 个人维护
+⭐ 5 · C · MIT · 推送 2026-12-28 · [GitHub](https://github.com/rafaeljabbour/echo-direct) · 个人维护
 
 **让旧 Amazon Echo 绕过 Alexa 直连自选 AI 的语音助手固件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rafaeljabbour/echo-direct 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-27 3 → 2026-12-29 4（+1）
+2026-12-27 3 → 2026-12-30 5（+2）
 
 
 ---

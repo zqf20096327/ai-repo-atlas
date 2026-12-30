@@ -1,6 +1,6 @@
 # nikkorn/mistreevous
 
-⭐ 150 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/nikkorn/mistreevous) · 个人维护
+⭐ 151 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/nikkorn/mistreevous) · 个人维护
 
 **JavaScript/TypeScript 行为树构建与执行库，面向游戏 AI 开发者**
 
@@ -45,12 +45,12 @@ TypeScript 编写的行为树库，可在 Node 与浏览器中运行。支持用
 ```mermaid
 xychart-beta
     title "nikkorn/mistreevous 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 147 --> 151
-    line [148, 149, 150, 150]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 147 --> 152
+    line [148, 149, 150, 151]
 ```
 
-2026-11-30 148 → 2026-12-29 150（+2）
+2026-12-01 148 → 2026-12-30 151（+3）
 
 
 ---

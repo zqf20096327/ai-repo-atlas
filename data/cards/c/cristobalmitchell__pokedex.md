@@ -1,6 +1,6 @@
 # cristobalmitchell/pokedex
 
-⭐ 20 · Jupyter Notebook · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/cristobalmitchell/pokedex) · [官网](https://www.kaggle.com/cristobalmitchell/pokedex) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **覆盖全部 1,025 只宝可梦的结构化数据集与可复现构建管线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

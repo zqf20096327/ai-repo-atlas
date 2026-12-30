@@ -1,6 +1,6 @@
 # VowpalWabbit/vowpal_wabbit
 
-⭐ 8,758 · C++ · NOASSERTION · 推送 2026-10-15 · [GitHub](https://github.com/VowpalWabbit/vowpal_wabbit) · [官网](https://vowpalwabbit.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **快速在线机器学习系统，供开发者训练预测模型**
 
@@ -11,7 +11,7 @@ C++ 实现的在线机器学习系统，面向算法开发者与研究员：支�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

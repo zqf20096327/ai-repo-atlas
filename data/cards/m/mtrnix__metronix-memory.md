@@ -1,6 +1,6 @@
 # mtrnix/metronix-memory
 
-⭐ 108 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/mtrnix/metronix-memory) · [官网](https://mtrnix.com) · 个人维护
+⭐ 109 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/mtrnix/metronix-memory) · [官网](https://mtrnix.com) · 个人维护
 
 **自托管的 AI agent 记忆服务器：为 agent 提供持久记忆与混合检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mtrnix/metronix-memory 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 106 --> 109
-    line [107, 108, 108]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-30"]
+    y-axis "stars" 106 --> 110
+    line [107, 108, 109]
 ```
 
-2026-11-30 107 → 2026-12-29 108（+1）
+2026-12-01 107 → 2026-12-30 109（+2）
 
 
 ---

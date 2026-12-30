@@ -1,6 +1,6 @@
 # ariannamethod/ariannamethod.ai
 
-⭐ 20 · C · LGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/ariannamethod/ariannamethod.ai) · [官网](https://ariannamethod.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用纯 C 定义、训练和运行 transformer 的编程语言**
 
@@ -11,7 +11,7 @@ AML 是一种以纯 C 实现的机器学习语言，命令映射到具体 C 操�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | LGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

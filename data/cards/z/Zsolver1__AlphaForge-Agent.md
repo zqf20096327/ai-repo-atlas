@@ -1,6 +1,6 @@
 # Zsolver1/AlphaForge-Agent
 
-⭐ 13 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Zsolver1/AlphaForge-Agent) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Zsolver1/AlphaForge-Agent) · 个人维护 · 中文 README
 
 **面向 A 股量化研究者的因子回测与选股上线 Agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Zsolver1/AlphaForge-Agent 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 14
-    line [4, 13, 13]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 23
+    line [4, 13, 22]
 ```
 
-2026-12-27 4 → 2026-12-29 13（+9）
+2026-12-27 4 → 2026-12-30 22（+18）
 
 
 ---

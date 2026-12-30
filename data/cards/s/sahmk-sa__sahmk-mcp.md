@@ -1,6 +1,6 @@
 # sahmk-sa/sahmk-mcp
 
-⭐ 16 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sahmk-sa/sahmk-mcp) · [官网](https://sahmk.sa/developers) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sahmk-sa/sahmk-mcp) · [官网](https://sahmk.sa/developers) · 组织维护
 
 **为 Claude/Cursor 等 AI 代理提供沙特股市数据与投资组合的 MCP 服务器**
 
@@ -46,12 +46,12 @@ SAHMK 官方的 MCP 服务器，向 Claude、Cursor 等 AI 代理提供沙特市
 ```mermaid
 xychart-beta
     title "sahmk-sa/sahmk-mcp 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-30"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 16（+1）
+2026-12-01 15 → 2026-12-30 16（+1）
 
 
 ---

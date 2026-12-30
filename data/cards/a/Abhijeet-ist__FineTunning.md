@@ -1,6 +1,6 @@
 # Abhijeet-ist/FineTunning
 
-⭐ 10 · Jupyter Notebook · 推送 2026-02-24 · [GitHub](https://github.com/Abhijeet-ist/FineTunning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Kaggle 免费 GPU 上用 LoRA 微调开源 LLM 的教程笔记本**
 

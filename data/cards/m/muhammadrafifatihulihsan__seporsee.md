@@ -46,12 +46,12 @@ seporsee 是一款印尼语（id-ID）Android/Web 应用，通过相机识别食
 ```mermaid
 xychart-beta
     title "muhammadrafifatihulihsan/seporsee 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-14", "2026-12-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-14 4 → 2026-12-29 4（+0）
+2026-12-14 4 → 2026-12-30 4（+0）
 
 
 ---

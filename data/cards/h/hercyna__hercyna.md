@@ -1,6 +1,6 @@
 # hercyna/hercyna
 
-⭐ 59 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/hercyna/hercyna) · [官网](https://hercyna.org) · 个人维护
+⭐ 60 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/hercyna/hercyna) · [官网](https://hercyna.org) · 个人维护
 
 **以代理行动结果为依据的 agent 记忆产品评测基准**
 
@@ -46,12 +46,12 @@ Hercyna 是一个实验性研究基准：给定带日期的历史与一条请求
 ```mermaid
 xychart-beta
     title "hercyna/hercyna 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 49 --> 60
-    line [51, 50, 55, 59, 59]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 49 --> 61
+    line [51, 50, 55, 59, 60]
 ```
 
-2026-12-25 51 → 2026-12-29 59（+8）
+2026-12-25 51 → 2026-12-30 60（+9）
 
 
 ---

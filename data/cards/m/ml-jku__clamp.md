@@ -1,6 +1,6 @@
 # ml-jku/clamp
 
-⭐ 121 · Python · NOASSERTION · 推送 2026-02-26 · [GitHub](https://github.com/ml-jku/clamp) · [官网](https://arxiv.org/abs/2303.03363) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **药物发现中的生物活性预测模型，用自然语言指令零样本筛选分子**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

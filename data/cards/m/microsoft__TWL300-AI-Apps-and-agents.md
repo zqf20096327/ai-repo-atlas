@@ -1,6 +1,6 @@
 # microsoft/TWL300-AI-Apps-and-agents
 
-⭐ 48 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/microsoft/TWL300-AI-Apps-and-agents) · [官网](https://microsoft.github.io/TWL300-AI-Apps-and-agents/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **微软教学实验：用 Microsoft Foundry 构建与测试 AI 应用和 agent**
 
@@ -11,7 +11,7 @@ Microsoft 维护的动手实验（lab）仓库，教授如何基于 Microsoft Fo
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

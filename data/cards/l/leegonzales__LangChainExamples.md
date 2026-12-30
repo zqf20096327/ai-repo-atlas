@@ -1,6 +1,6 @@
 # leegonzales/LangChainExamples
 
-⭐ 44 · Jupyter Notebook · 推送 2026-07-03 · [GitHub](https://github.com/leegonzales/LangChainExamples) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LangChain 示例集合，主要为 Google Colab 笔记本**
 

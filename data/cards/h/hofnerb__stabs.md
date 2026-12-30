@@ -1,6 +1,6 @@
 # hofnerb/stabs
 
-⭐ 27 · R · 推送 2026-01-30 · [GitHub](https://github.com/hofnerb/stabs) · [官网](https://cran.r-project.org/package=stabs) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **带有限样本误差控制的高维变量选择稳定性评估 R 包**
 

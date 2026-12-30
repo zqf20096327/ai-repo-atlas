@@ -1,6 +1,6 @@
 # MachSMT/MachSMT
 
-⭐ 28 · Python · 推送 2026-08-28 · [GitHub](https://github.com/MachSMT/MachSMT) · [官网](https://machsmt.github.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **SMT 求解器的机器学习算法选择工具**
 

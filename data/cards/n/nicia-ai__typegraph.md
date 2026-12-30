@@ -1,6 +1,6 @@
 # nicia-ai/typegraph
 
-⭐ 108 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nicia-ai/typegraph) · [官网](https://typegraph.dev) · 组织维护
+⭐ 110 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nicia-ai/typegraph) · [官网](https://typegraph.dev) · 组织维护
 
 **嵌入 SQLite/PostgreSQL 的 TypeScript 知识图谱库**
 
@@ -46,12 +46,12 @@ TypeGraph 是一个 TypeScript 优先的内嵌知识图谱库，在既有 SQLite
 ```mermaid
 xychart-beta
     title "nicia-ai/typegraph 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 94 --> 109
-    line [95, 97, 98, 101, 102, 104, 105, 107, 108, 108]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 94 --> 111
+    line [95, 97, 98, 101, 102, 104, 105, 107, 108, 110]
 ```
 
-2026-11-30 95 → 2026-12-29 108（+13）
+2026-12-01 95 → 2026-12-30 110（+15）
 
 
 ---

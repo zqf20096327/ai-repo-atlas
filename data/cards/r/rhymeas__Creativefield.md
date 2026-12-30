@@ -1,6 +1,6 @@
 # rhymeas/Creativefield
 
-⭐ 95 · TypeScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/rhymeas/Creativefield) · [官网](https://www.creativefield.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 GPU 上的开源图像/视频/3D 生成工作室，基于 ComfyUI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

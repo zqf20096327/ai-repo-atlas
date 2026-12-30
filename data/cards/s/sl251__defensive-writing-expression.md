@@ -1,6 +1,6 @@
 # sl251/defensive-writing-expression
 
-⭐ 4 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/sl251/defensive-writing-expression) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给中文用户制造 GPT 式过度防御性表达的 Agent Skill**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

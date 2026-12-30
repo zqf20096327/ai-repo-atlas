@@ -1,6 +1,6 @@
 # jgkwak95/AU-GAN
 
-⭐ 81 · Python · 推送 2026-07-28 · [GitHub](https://github.com/jgkwak95/AU-GAN) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **恶劣天气图像翻译 GAN 的官方 TensorFlow 实现（BMVC2021）**
 

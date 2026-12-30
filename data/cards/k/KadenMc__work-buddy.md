@@ -1,6 +1,6 @@
 # KadenMc/work-buddy
 
-⭐ 61 · Python · GPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/KadenMc/work-buddy) · [官网](http://work-buddy.ai/) · 个人维护
+⭐ 62 · Python · GPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/KadenMc/work-buddy) · [官网](http://work-buddy.ai/) · 个人维护
 
 **知识工作者的本地个人 agent 运行时（基于 Claude Code）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KadenMc/work-buddy 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 59 --> 62
-    line [60, 61, 61]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 59 --> 63
+    line [60, 61, 62]
 ```
 
-2026-11-30 60 → 2026-12-29 61（+1）
+2026-12-01 60 → 2026-12-30 62（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # nambean/Pygg
 
-⭐ 13 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nambean/Pygg) · [官网](http://inviv.vn) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地网关：编码代理触达用量上限时自动切换已接入模型**
 
@@ -11,7 +11,7 @@ Pygg 是运行在本机的 LLM 网关，监听 127.0.0.1:8741，面向 Claude Co
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

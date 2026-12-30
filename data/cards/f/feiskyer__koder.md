@@ -1,6 +1,6 @@
 # feiskyer/koder
 
-⭐ 99 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/feiskyer/koder) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的终端 AI 编码助手（Python TUI 运行时）**
 
@@ -11,7 +11,7 @@ Koder 是一个实验性的开源终端 AI 编码助手：提供流式 TUI、SQL
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # grant-m-s/AstronomicAL
 
-⭐ 92 · Python · GPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/grant-m-s/AstronomicAL) · [官网](https://astronomical.readthedocs.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地人机协同科研数据工作台：探索、标注、建模一体化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

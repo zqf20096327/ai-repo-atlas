@@ -1,6 +1,6 @@
 # kozlov-monica-10/vespa-ai
 
-⭐ 434 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/kozlov-monica-10/vespa-ai) · [官网](https://kozlov-monica-10.github.io/vespa-ai/) · 个人维护
+⭐ 501 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/kozlov-monica-10/vespa-ai) · [官网](https://kozlov-monica-10.github.io/vespa-ai/) · 个人维护
 
 **给招聘人员的简历筛选与候选人排名工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kozlov-monica-10/vespa-ai 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 7 --> 472
-    line [45, 180, 265, 373, 434, 434]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 0 --> 546
+    line [45, 180, 265, 373, 434, 501]
 ```
 
-2026-12-24 45 → 2026-12-29 434（+389）
+2026-12-24 45 → 2026-12-30 501（+456）
 
 
 ---

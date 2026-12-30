@@ -1,6 +1,6 @@
 # supabase-community/nextjs-openai-doc-search
 
-⭐ 1,724 · TypeScript · Apache-2.0 · 推送 2026-05-12 · [GitHub](https://github.com/supabase-community/nextjs-openai-doc-search) · [官网](https://supabase.com/blog/chatgpt-supabase-docs) · 组织维护
+⭐ 1,725 · TypeScript · Apache-2.0 · 推送 2026-05-12 · [GitHub](https://github.com/supabase-community/nextjs-openai-doc-search) · [官网](https://supabase.com/blog/chatgpt-supabase-docs) · 组织维护
 
 **基于 Next.js+OpenAI+Supabase 的文档问答搜索模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "supabase-community/nextjs-openai-doc-search 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-12", "2026-12-17", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-17", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-30"]
     y-axis "stars" 1723 --> 1728
-    line [1724, 1725, 1726, 1727, 1726, 1725, 1724, 1724]
+    line [1724, 1725, 1726, 1727, 1726, 1725, 1724, 1725]
 ```
 
-2026-11-30 1,724 → 2026-12-29 1,724（+0）
+2026-12-01 1,724 → 2026-12-30 1,725（+1）
 
 
 ---

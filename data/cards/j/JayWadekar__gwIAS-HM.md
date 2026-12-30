@@ -1,6 +1,6 @@
 # JayWadekar/gwIAS-HM
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-02-19 · [GitHub](https://github.com/JayWadekar/gwIAS-HM) · [官网](https://jaywadekar.github.io/gwIAS-HM/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **含高阶谐波的引力波搜索流水线（科研代码）**
 
@@ -11,7 +11,7 @@ IAS 引力波研究组开发的搜索流水线，将高阶模式（HM）谐波�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

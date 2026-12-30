@@ -1,6 +1,6 @@
 # opus-arc/bBpiano
 
-⭐ 21 · C++ · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/opus-arc/bBpiano) · [官网](https://opus-arc.github.io/bBpiano/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向音乐人的物理建模钢琴合成器（研发阶段）**
 
@@ -11,7 +11,7 @@ bBpiano 是一个物理建模钢琴合成项目，核心为物理建模钢琴引
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

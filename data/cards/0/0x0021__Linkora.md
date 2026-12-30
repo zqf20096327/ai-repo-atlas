@@ -1,6 +1,6 @@
 # 0x0021/Linkora
 
-⭐ 16 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/0x0021/Linkora) · [官网](https://0x0021.github.io/Linkora/) · 个人维护 · 中文 README
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/0x0021/Linkora) · [官网](https://0x0021.github.io/Linkora/) · 个人维护 · 中文 README
 
 **把企业 AI 助手接入钉钉/飞书/企微的 IM 连接中枢**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "0x0021/Linkora 星数(近 5 点)"
-    x-axis ["2026-12-09", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 11 --> 17
-    line [12, 13, 14, 16, 16]
+    x-axis ["2026-12-09", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 11 --> 18
+    line [12, 13, 14, 16, 17]
 ```
 
-2026-12-09 12 → 2026-12-29 16（+4）
+2026-12-09 12 → 2026-12-30 17（+5）
 
 
 ---

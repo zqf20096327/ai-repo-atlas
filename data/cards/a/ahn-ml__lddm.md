@@ -1,6 +1,6 @@
 # ahn-ml/lddm
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-08-10 · [GitHub](https://github.com/ahn-ml/lddm) · [官网](https://sites.google.com/view/lddms/home) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **离散扩散语言模型 LDDM 的官方 PyTorch 实现**
 
@@ -11,7 +11,7 @@ ICLR 2026 论文《Loopholing Discrete Diffusion》的官方 PyTorch 代码库�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # PLA-yi/mochi-local
 
-⭐ 24 · 推送 2026-12-21 · [GitHub](https://github.com/PLA-yi/mochi-local) · [官网](https://github.com/PLA-yi/mochi-local/releases/latest) · 个人维护 · 中文 README
+⭐ 25 · 推送 2026-12-29 · [GitHub](https://github.com/PLA-yi/mochi-local) · [官网](https://github.com/PLA-yi/mochi-local/releases/latest) · 个人维护 · 中文 README
 
 **Mac 本地 AI 自媒体创作平台：查出处、写稿、做图文和短片**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "PLA-yi/mochi-local 星数(近 6 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 6 --> 25
-    line [7, 20, 22, 23, 24, 24]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 6 --> 26
+    line [7, 20, 22, 23, 24, 25]
 ```
 
-2026-12-21 7 → 2026-12-29 24（+17）
+2026-12-21 7 → 2026-12-30 25（+18）
 
 
 ---

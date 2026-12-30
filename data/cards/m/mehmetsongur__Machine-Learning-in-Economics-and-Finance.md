@@ -1,6 +1,6 @@
 # mehmetsongur/Machine-Learning-in-Economics-and-Finance
 
-⭐ 34 · Jupyter Notebook · 推送 2026-12-19 · [GitHub](https://github.com/mehmetsongur/Machine-Learning-in-Economics-and-Finance) · [官网](https://www.songurmehmet.com/dersler/ekonomi-ve-finansta-makine-ogrenmesi.html) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **迪克利大学经济学与金融机器学习课程材料（14 周）**
 

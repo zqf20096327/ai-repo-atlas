@@ -1,6 +1,6 @@
 # KaiFelixBennett/hermes-claude-code-local
 
-⭐ 33 · Shell · 推送 2026-10-05 · [GitHub](https://github.com/KaiFelixBennett/hermes-claude-code-local) · [官网](https://hermes-agent.nousresearch.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在本地 llama.cpp 上运行 Hermes Agent 与 Claude Code 的接线和脚本套件**
 

@@ -1,6 +1,6 @@
 # zhuxian518/mcd-1024-skill
 
-⭐ 457 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/zhuxian518/mcd-1024-skill) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给麦当劳常客的 MCP 点餐 Skill：一句话只回一个推荐**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

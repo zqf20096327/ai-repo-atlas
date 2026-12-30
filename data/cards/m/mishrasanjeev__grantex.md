@@ -1,6 +1,6 @@
 # mishrasanjeev/grantex
 
-⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/mishrasanjeev/grantex) · [官网](https://grantex.dev) · 组织维护
+⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/mishrasanjeev/grantex) · [官网](https://grantex.dev) · 组织维护
 
 **给 AI 代理提供身份、授权与审计的委托授权协议**
 
@@ -47,12 +47,12 @@ Grantex 是面向 AI 代理的委托授权协议及参考实现：为每个代�
 ```mermaid
 xychart-beta
     title "mishrasanjeev/grantex 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-30 34（+0）
 
 
 ---

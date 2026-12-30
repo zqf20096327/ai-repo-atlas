@@ -1,6 +1,6 @@
 # axoviq-ai/synthadoc
 
-⭐ 2,194 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/axoviq-ai/synthadoc) · [官网](https://axoviq.com/resources/synthadoc) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管知识编译器：把文档编成可溯源、可维护的 LLM wiki**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

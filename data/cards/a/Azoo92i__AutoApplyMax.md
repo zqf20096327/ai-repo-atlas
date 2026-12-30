@@ -1,6 +1,6 @@
 # Azoo92i/AutoApplyMax
 
-⭐ 68 · JavaScript · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/Azoo92i/AutoApplyMax) · [官网](https://www.autoapplymax.com) · 个人维护
+⭐ 70 · JavaScript · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/Azoo92i/AutoApplyMax) · [官网](https://www.autoapplymax.com) · 个人维护
 
 **求职者用的 AI 自动投递 Chrome 扩展与求职仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Azoo92i/AutoApplyMax 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 64 --> 70
-    line [65, 66, 67, 69, 68, 67, 68, 68]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 64 --> 71
+    line [65, 66, 67, 69, 68, 67, 68, 70]
 ```
 
-2026-11-30 65 → 2026-12-29 68（+3）
+2026-12-01 65 → 2026-12-30 70（+5）
 
 
 ---

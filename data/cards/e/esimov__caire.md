@@ -1,6 +1,6 @@
 # esimov/caire
 
-⭐ 10,936 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/esimov/caire) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 seam carving 的内容感知图像缩放 CLI 工具与库**
 
@@ -11,7 +11,7 @@ Go 编写的内容感知图像缩放库，实现 Seam Carving 论文算法：通
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

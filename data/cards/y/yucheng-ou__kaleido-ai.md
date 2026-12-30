@@ -1,6 +1,6 @@
 # yucheng-ou/kaleido-ai
 
-⭐ 69 · Java · MIT · 推送 2026-03-02 · [GitHub](https://github.com/yucheng-ou/kaleido-ai) · 个人维护 · 中文 README
+⭐ 68 · Java · MIT · 推送 2026-03-02 · [GitHub](https://github.com/yucheng-ou/kaleido-ai) · 个人维护 · 中文 README
 
 **微服务架构的 AI 智能衣柜：衣物管理与 AI 穿搭推荐系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yucheng-ou/kaleido-ai 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-25", "2026-12-30"]
     y-axis "stars" 66 --> 70
-    line [67, 68, 69, 69]
+    line [67, 68, 69, 68]
 ```
 
-2026-11-30 67 → 2026-12-29 69（+2）
+2026-12-01 67 → 2026-12-30 68（+1）
 
 
 ---

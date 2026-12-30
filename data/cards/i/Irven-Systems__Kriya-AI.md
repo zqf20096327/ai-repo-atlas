@@ -1,6 +1,6 @@
 # Irven-Systems/Kriya-AI
 
-⭐ 21 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Irven-Systems/Kriya-AI) · [官网](http://irven-systems.github.io/Kriya-AI/) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Irven-Systems/Kriya-AI) · [官网](http://irven-systems.github.io/Kriya-AI/) · 组织维护
 
 **本地优先的模型训练前检查与训练/推理/评测 CLI 平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Irven-Systems/Kriya-AI 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-12-28 21 → 2026-12-29 21（+0）
+2026-12-28 21 → 2026-12-30 21（+0）
 
 
 ---

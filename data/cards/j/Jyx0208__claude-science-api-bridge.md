@@ -1,6 +1,6 @@
 # Jyx0208/claude-science-api-bridge
 
-⭐ 55 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/Jyx0208/claude-science-api-bridge) · [官网](https://github.com/Jyx0208/claude-science-api-bridge/releases/latest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 Claude Science 使用第三方 OpenAI 兼容 API 的 macOS 本地代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # gladia-research-group/perseus
 
-⭐ 44 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/gladia-research-group/perseus) · [官网](https://arxiv.org/pdf/2611.04488) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向研究者的全同态加密模型推理框架，支持单/多 GPU**
 
@@ -11,7 +11,7 @@ Perseus 在全同态加密（CKKS）下于 GPU 上运行 transformer 推理，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

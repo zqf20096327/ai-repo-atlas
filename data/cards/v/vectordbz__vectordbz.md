@@ -1,6 +1,6 @@
 # vectordbz/vectordbz
 
-⭐ 277 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vectordbz/vectordbz) · [官网](http://vectordbz.com/) · 组织维护
+⭐ 278 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vectordbz/vectordbz) · [官网](http://vectordbz.com/) · 组织维护
 
 **向量数据库开源桌面客户端：连接、检索与嵌入可视化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vectordbz/vectordbz 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 274 --> 278
-    line [275, 276, 277, 277]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-16", "2026-12-30"]
+    y-axis "stars" 274 --> 279
+    line [275, 276, 277, 278]
 ```
 
-2026-11-30 275 → 2026-12-29 277（+2）
+2026-12-01 275 → 2026-12-30 278（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # KorroAi/mue-x
 
-⭐ 322 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/KorroAi/mue-x) · [官网](https://korrocorp.com) · 组织维护
+⭐ 323 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/KorroAi/mue-x) · [官网](https://korrocorp.com) · 组织维护
 
 **自我改写源码的自进化 AI agent，跨平台 CLI 运行**
 
@@ -46,12 +46,12 @@ MUE-X 是一个在运行中持续改写自身 Python 源码的 agent：扫描自
 ```mermaid
 xychart-beta
     title "KorroAi/mue-x 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 321 --> 323
-    line [322, 322]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 321 --> 324
+    line [322, 323]
 ```
 
-2026-11-30 322 → 2026-12-29 322（+0）
+2026-12-01 322 → 2026-12-30 323（+1）
 
 
 ---

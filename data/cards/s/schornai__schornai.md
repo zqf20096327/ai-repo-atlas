@@ -1,6 +1,6 @@
 # schornai/schornai
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/schornai/schornai) · [官网](https://schorn.ai) · 组织维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/schornai/schornai) · [官网](https://schorn.ai) · 组织维护
 
 **团队自托管 AI 工作区：构建 agent、文档搜索与音频转录**
 
@@ -46,12 +46,12 @@ schorn.ai 将 AI agent、文档搜索和音视频转录整合到一个自托管�
 ```mermaid
 xychart-beta
     title "schornai/schornai 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-16", "2026-12-30"]
     y-axis "stars" 9 --> 14
     line [10, 12, 13, 13]
 ```
 
-2026-11-30 10 → 2026-12-29 13（+3）
+2026-12-01 10 → 2026-12-30 13（+3）
 
 
 ---

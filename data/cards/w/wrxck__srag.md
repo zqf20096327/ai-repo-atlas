@@ -1,6 +1,6 @@
 # wrxck/srag
 
-⭐ 22 · Rust · GPL-3.0 · 推送 2026-10-23 · [GitHub](https://github.com/wrxck/srag) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 AI 编码助手的跨项目语义代码检索与 RAG 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Lam810/visual-document-rag
 
-⭐ 14 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Lam810/visual-document-rag) · [官网](https://u273179-9099-b42eb921.nmb1.seetacloud.com:8443) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向视觉富文档（PDF 版式/公式/表格）的 RAG 问答系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

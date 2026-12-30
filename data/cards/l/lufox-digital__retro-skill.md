@@ -1,6 +1,6 @@
 # lufox-digital/retro-skill
 
-⭐ 37 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/lufox-digital/retro-skill) · [官网](https://github.com/netresearch/retro-skill) · 组织维护
+⭐ 37 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/lufox-digital/retro-skill) · [官网](https://github.com/lufox-digital/retro-skill) · 组织维护
 
 **给 AI 编码 agent 做会话复盘的 Claude Code 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/retro-skill 星数(近 6 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-30"]
     y-axis "stars" 32 --> 38
     line [33, 34, 35, 36, 37, 37]
 ```
 
-2026-12-05 33 → 2026-12-29 37（+4）
+2026-12-05 33 → 2026-12-30 37（+4）
 
 
 ---

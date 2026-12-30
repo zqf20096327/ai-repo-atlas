@@ -1,6 +1,6 @@
 # romantech/syntax-analyzer
 
-⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/romantech/syntax-analyzer) · [官网](https://syntax-analyzer.romantech.net) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向英语学习者的 AI 英语句法分析与编辑 Web 应用**
 
@@ -11,7 +11,7 @@ Web 应用，自动分析英文句子的句法结构（主语、动词、宾语�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

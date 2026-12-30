@@ -1,6 +1,6 @@
 # brendanhasz/probflow
 
-⭐ 176 · Jupyter Notebook · MIT · 推送 2026-12-20 · [GitHub](https://github.com/brendanhasz/probflow) · [官网](http://probflow.readthedocs.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **构建贝叶斯概率模型的 Python 库，支持 TF/PyTorch/JAX 后端**
 
@@ -11,7 +11,7 @@ Python 概率建模库：提供参数与概率分布等底层构件和贝叶斯�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

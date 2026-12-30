@@ -1,6 +1,6 @@
 # Jathurshan0330/Cross-Modal-Transformer
 
-⭐ 76 · Jupyter Notebook · 推送 2026-02-12 · [GitHub](https://github.com/Jathurshan0330/Cross-Modal-Transformer) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **科研用：跨模态 Transformer 睡眠分期分类与可解释性实现**
 

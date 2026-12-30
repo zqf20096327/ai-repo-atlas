@@ -1,6 +1,6 @@
 # snap-stanford/stark
 
-⭐ 340 · Python · MIT · 推送 2026-02-06 · [GitHub](https://github.com/snap-stanford/stark) · [官网](https://stark.stanford.edu/) · 组织维护 · 中文 README
+⭐ 341 · Python · MIT · 推送 2026-02-06 · [GitHub](https://github.com/snap-stanford/stark) · [官网](https://stark.stanford.edu/) · 组织维护 · 中文 README
 
 **评测 LLM 检索系统的半结构化知识库基准（NeurIPS 2024）**
 
@@ -45,12 +45,12 @@ Stanford snap 组维护的大规模半结构化检索基准：覆盖 Amazon 产�
 ```mermaid
 xychart-beta
     title "snap-stanford/stark 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 338 --> 341
-    line [339, 340, 340]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 338 --> 342
+    line [339, 340, 341]
 ```
 
-2026-11-30 339 → 2026-12-29 340（+1）
+2026-12-01 339 → 2026-12-30 341（+2）
 
 
 ---

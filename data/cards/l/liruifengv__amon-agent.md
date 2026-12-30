@@ -1,6 +1,6 @@
 # liruifengv/amon-agent
 
-⭐ 184 · TypeScript · AGPL-3.0 · 推送 2026-04-25 · [GitHub](https://github.com/liruifengv/amon-agent) · 个人维护 · 中文 README
+⭐ 183 · TypeScript · AGPL-3.0 · 推送 2026-04-25 · [GitHub](https://github.com/liruifengv/amon-agent) · 个人维护 · 中文 README
 
 **运行在桌面上的 AI 协作助手，帮你写代码执行命令**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liruifengv/amon-agent 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
     y-axis "stars" 182 --> 185
-    line [183, 184, 184]
+    line [183, 184, 183]
 ```
 
-2026-11-30 183 → 2026-12-29 184（+1）
+2026-12-01 183 → 2026-12-30 183（+0）
 
 
 ---

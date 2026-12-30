@@ -1,6 +1,6 @@
 # deepseek-ai/clangd-ascend
 
-⭐ 45 · C++ · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/deepseek-ai/clangd-ascend) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **为 AscendC 算子开发定制的 clangd 语言服务器**
 
@@ -11,7 +11,7 @@ deepseek-ai 维护的 clangd 定制版本，面向华为昇腾 AscendC 算子（
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # youcongress/youcongress
 
-⭐ 20 · Elixir · MIT · 推送 2026-12-24 · [GitHub](https://github.com/youcongress/youcongress) · [官网](https://youcongress.org) · 个人维护
+⭐ 20 · Elixir · MIT · 推送 2026-12-29 · [GitHub](https://github.com/youcongress/youcongress) · [官网](https://youcongress.org) · 个人维护
 
 **开源 AI 治理引言数据库，带委托投票参与层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "youcongress/youcongress 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-28", "2026-12-30"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-30 18 → 2026-12-29 20（+2）
+2026-12-01 18 → 2026-12-30 20（+2）
 
 
 ---

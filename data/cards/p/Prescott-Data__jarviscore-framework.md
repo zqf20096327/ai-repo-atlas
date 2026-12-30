@@ -1,6 +1,6 @@
 # Prescott-Data/jarviscore-framework
 
-⭐ 126 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Prescott-Data/jarviscore-framework) · [官网](https://jarviscore.developers.prescottdata.io/) · 组织维护
+⭐ 127 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Prescott-Data/jarviscore-framework) · [官网](https://jarviscore.developers.prescottdata.io/) · 组织维护
 
 **多 AI agent 对等网格运行时，供开发者构建协作代理**
 
@@ -47,12 +47,12 @@ JarvisCore 是一个 AI agent 运行时，让多个代理以对等节点组成�
 ```mermaid
 xychart-beta
     title "Prescott-Data/jarviscore-framework 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-27", "2026-12-30"]
     y-axis "stars" 125 --> 130
-    line [129, 128, 127, 126, 127, 129, 127, 126, 126]
+    line [129, 128, 127, 126, 127, 129, 127, 126, 127]
 ```
 
-2026-11-30 129 → 2026-12-29 126（-3）
+2026-12-01 129 → 2026-12-30 127（-2）
 
 
 ---

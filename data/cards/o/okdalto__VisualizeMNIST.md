@@ -1,6 +1,6 @@
 # okdalto/VisualizeMNIST
 
-⭐ 599 · Processing · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/okdalto/VisualizeMNIST) · [官网](https://okdalto.github.io/VisualizeMNIST_web/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **手写数字实时识别的 3D 神经网络可视化教学程序**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

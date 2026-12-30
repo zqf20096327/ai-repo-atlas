@@ -1,6 +1,6 @@
 # marc2332/term
 
-⭐ 21 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/marc2332/term) · [官网](https://term.mespin.me/) · 个人维护
+⭐ 21 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/marc2332/term) · [官网](https://term.mespin.me/) · 个人维护
 
 **用 Rust 与 Freya 构建的个人向终端模拟器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "marc2332/term 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-30 21（+0）
 
 
 ---

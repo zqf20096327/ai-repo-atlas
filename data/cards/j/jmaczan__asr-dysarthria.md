@@ -1,6 +1,6 @@
 # jmaczan/asr-dysarthria
 
-⭐ 20 · Jupyter Notebook · 推送 2026-11-15 · [GitHub](https://github.com/jmaczan/asr-dysarthria) · [官网](https://huggingface.co/jmaczan/wav2vec2-large-xls-r-300m-dysarthria) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **针对构音障碍语音的 wav2vec2 语音识别研究与训练代码**
 

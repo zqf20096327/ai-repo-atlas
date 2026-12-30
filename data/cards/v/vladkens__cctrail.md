@@ -1,6 +1,6 @@
 # vladkens/cctrail
 
-⭐ 12 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vladkens/cctrail) · [官网](https://crates.io/crates/cctrail) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/vladkens/cctrail) · [官网](https://crates.io/crates/cctrail) · 个人维护
 
 **读取本地 AI 编码会话历史，按项目统计时间、token 与成本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vladkens/cctrail 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 13（+1）
 
 
 ---

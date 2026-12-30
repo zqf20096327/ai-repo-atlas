@@ -1,6 +1,6 @@
 # paritybit-ai/XFL
 
-⭐ 44 · Python · Apache-2.0 · 推送 2026-03-17 · [GitHub](https://github.com/paritybit-ai/XFL) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **横向/纵向联邦学习训练框架，面向数据协作场景**
 
@@ -11,7 +11,7 @@ XFL 是一个联邦学习框架，支持横向与纵向联邦场景下的两方/
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

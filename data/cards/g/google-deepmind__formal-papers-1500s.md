@@ -1,6 +1,6 @@
 # google-deepmind/formal-papers-1500s
 
-⭐ 13 · Lean · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/google-deepmind/formal-papers-1500s) · [官网](https://google-deepmind.github.io/formal-papers/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **1500年代数学与计算机科学著作的 Lean 4 形式化库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

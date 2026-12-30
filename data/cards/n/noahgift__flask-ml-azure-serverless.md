@@ -1,6 +1,6 @@
 # noahgift/flask-ml-azure-serverless
 
-⭐ 123 · Python · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/flask-ml-azure-serverless) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=flask-ml-azure-serverless) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Azure App Services 上部署 Flask 机器学习应用的教程项目**
 

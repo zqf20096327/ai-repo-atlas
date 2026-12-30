@@ -1,6 +1,6 @@
 # DIMFLIX/OmniView
 
-⭐ 32 · Python · GPL-3.0 · 推送 2026-06-17 · [GitHub](https://github.com/DIMFLIX/OmniView) · [官网](https://pypi.org/project/omniview/) · 个人维护 · 中文 README
+⭐ 32 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/DIMFLIX/OmniView) · [官网](https://pypi.org/project/omniview/) · 个人维护 · 中文 README
 
 **多摄像头视频流采集与多路显示库，供计算机视觉接入**
 
@@ -45,12 +45,12 @@ Python 库，用于同时接收和处理多路 USB 与 IP（RTSP）摄像头视�
 ```mermaid
 xychart-beta
     title "DIMFLIX/OmniView 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-11-30 31 → 2026-12-29 32（+1）
+2026-12-01 31 → 2026-12-30 32（+1）
 
 
 ---

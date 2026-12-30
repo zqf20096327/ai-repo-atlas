@@ -1,6 +1,6 @@
 # prefrontal-systems/cortexgraph
 
-⭐ 40 · HTML · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/prefrontal-systems/cortexgraph) · 组织维护
+⭐ 41 · HTML · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/prefrontal-systems/cortexgraph) · 组织维护
 
 **为 AI 助手提供类人遗忘曲线的时序记忆 MCP 服务器**
 
@@ -45,12 +45,12 @@ Model Context Protocol (MCP) 服务器，为 Claude 等 AI 助手提供短期/�
 ```mermaid
 xychart-beta
     title "prefrontal-systems/cortexgraph 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
+    y-axis "stars" 38 --> 42
+    line [39, 40, 41]
 ```
 
-2026-11-30 39 → 2026-12-29 40（+1）
+2026-12-01 39 → 2026-12-30 41（+2）
 
 
 ---

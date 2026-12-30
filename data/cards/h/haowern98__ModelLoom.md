@@ -1,6 +1,6 @@
 # haowern98/ModelLoom
 
-⭐ 12 · TypeScript · 推送 2026-11-28 · [GitHub](https://github.com/haowern98/ModelLoom) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地多机多 GPU 分发运行 GGUF 模型的 Windows 桌面应用**
 

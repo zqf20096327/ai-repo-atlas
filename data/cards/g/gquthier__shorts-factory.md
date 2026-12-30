@@ -1,6 +1,6 @@
 # gquthier/shorts-factory
 
-⭐ 14 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/gquthier/shorts-factory) · [官网](https://gquthier.github.io/shorts-factory/) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/gquthier/shorts-factory) · [官网](https://gquthier.github.io/shorts-factory/) · 个人维护 · 中文 README
 
 **把自有长视频转为竖版短视频并完成发布复盘的 Mac 工作室**
 
@@ -46,12 +46,12 @@ Electron 桌面应用，将自有长视频经导入、转录、选段、剪辑�
 ```mermaid
 xychart-beta
     title "gquthier/shorts-factory 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-19", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-19", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 13, 14, 15]
 ```
 
-2026-11-30 11 → 2026-12-29 14（+3）
+2026-12-01 11 → 2026-12-30 15（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # ken-fs/awesome-ai-micro-drama
 
-⭐ 28 · 推送 2026-12-21 · [GitHub](https://github.com/ken-fs/awesome-ai-micro-drama) · [官网](https://openmicrodrama.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **制作 AI 微短剧的开源工具、agent 技能与提示词清单**
 

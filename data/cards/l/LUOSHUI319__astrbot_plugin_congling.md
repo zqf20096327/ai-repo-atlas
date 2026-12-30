@@ -1,6 +1,6 @@
 # LUOSHUI319/astrbot_plugin_congling
 
-⭐ 15 · Python · 推送 2026-12-15 · [GitHub](https://github.com/LUOSHUI319/astrbot_plugin_congling) · [官网](https://github.com/LUOSHUI319/astrbot_plugin_congling) · 个人维护 · 中文 README
+⭐ 16 · Python · 推送 2026-12-28 · [GitHub](https://github.com/LUOSHUI319/astrbot_plugin_congling) · [官网](https://github.com/LUOSHUI319/astrbot_plugin_congling) · 个人维护 · 中文 README
 
 **给 AstrBot 机器人加拟人聊天、记忆与睡眠机制的插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LUOSHUI319/astrbot_plugin_congling 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-06", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 12 --> 16
-    line [14, 13, 14, 15, 15]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-06", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 12 --> 17
+    line [14, 13, 14, 15, 16]
 ```
 
-2026-11-30 14 → 2026-12-29 15（+1）
+2026-12-01 14 → 2026-12-30 16（+2）
 
 
 ---

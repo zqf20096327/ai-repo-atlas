@@ -1,6 +1,6 @@
 # scikit-activeml/scikit-activeml
 
-⭐ 211 · Python · BSD-3-Clause · 推送 2026-12-26 · [GitHub](https://github.com/scikit-activeml/scikit-activeml) · [官网](https://scikit-activeml.github.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给研究者的 Python 主动学习库：用更少标注达到高性能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

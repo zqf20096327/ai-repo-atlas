@@ -1,6 +1,6 @@
 # rasidi3112/AgriVision-NTB
 
-⭐ 14 · Dart · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rasidi3112/AgriVision-NTB) · 个人维护
+⭐ 14 · Dart · MIT · 推送 2026-12-29 · [GitHub](https://github.com/rasidi3112/AgriVision-NTB) · 个人维护
 
 **面向印尼西努沙登加拉农民的植物病害识别与农场记录应用**
 
@@ -45,12 +45,12 @@ Flutter + FastAPI 构建的移动应用，为西努沙登加拉（NTB）农民�
 ```mermaid
 xychart-beta
     title "rasidi3112/AgriVision-NTB 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-26 13 → 2026-12-29 14（+1）
+2026-12-26 13 → 2026-12-30 14（+1）
 
 
 ---

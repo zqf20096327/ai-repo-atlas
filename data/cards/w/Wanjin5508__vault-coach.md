@@ -1,6 +1,6 @@
 # Wanjin5508/vault-coach
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/Wanjin5508/vault-coach) · [官网](https://community.obsidian.md/plugins/vault-coach) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Obsidian 笔记的引用式问答与学习训练插件**
 
@@ -11,7 +11,7 @@ Obsidian 插件，把用户已有的 Markdown 笔记与文本 PDF 变成学习�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

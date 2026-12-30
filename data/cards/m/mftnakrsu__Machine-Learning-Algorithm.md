@@ -1,6 +1,6 @@
 # mftnakrsu/Machine-Learning-Algorithm
 
-⭐ 15 · Jupyter Notebook · 推送 2026-11-18 · [GitHub](https://github.com/mftnakrsu/Machine-Learning-Algorithm) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **回归与分类算法的机器学习代码集**
 

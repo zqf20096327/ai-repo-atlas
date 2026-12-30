@@ -1,6 +1,6 @@
 # hec-ovi/vllm-qwen
 
-⭐ 19 · Python · Unlicense · 推送 2026-04-26 · [GitHub](https://github.com/hec-ovi/vllm-qwen) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AMD Strix Halo 上用 vLLM 提供 Qwen3.6-27B BF16 推理服务的 Docker 方案**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Unlicense |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

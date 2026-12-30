@@ -1,6 +1,6 @@
 # syyynth/hyperskill
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-02-11 · [GitHub](https://github.com/syyynth/hyperskill) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人维护的 Hyperskill 教育平台项目题解集合**
 
@@ -11,7 +11,7 @@ Hyperskill（JetBrains 旗下教育平台）Python 项目解题代码的个人�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

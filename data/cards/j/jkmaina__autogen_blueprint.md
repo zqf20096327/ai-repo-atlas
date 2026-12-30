@@ -1,6 +1,6 @@
 # jkmaina/autogen_blueprint
 
-⭐ 17 · Python · 推送 2026-01-10 · [GitHub](https://github.com/jkmaina/autogen_blueprint) · [官网](https://www.amazon.com/Complete-AutoGen-Agent-Blueprint-Developers-ebook/dp/B0FFLJT82T) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AutoGen 多智能体开发书籍的配套代码示例仓库**
 

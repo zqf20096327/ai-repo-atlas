@@ -1,6 +1,6 @@
 # aigem/ComfyUI_KuAi_Power
 
-⭐ 62 · Python · 推送 2026-05-28 · [GitHub](https://github.com/aigem/ComfyUI_KuAi_Power) · [官网](https://www.bilibili.com/video/BV1umCjBqEpt/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **ComfyUI 节点扩展：通过 API 调用 Sora2/Veo/Nano Banana 等模型**
 

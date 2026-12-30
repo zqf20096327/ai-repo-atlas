@@ -1,6 +1,6 @@
 # ravixpanchal/prime-batch-apna-college
 
-⭐ 69 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ravixpanchal/prime-batch-apna-college) · [官网](https://tech-wallah.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学生的 AI/ML 学习笔记与代码仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

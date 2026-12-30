@@ -1,6 +1,6 @@
 # geekjourneyx/md2wechat-skill
 
-⭐ 3,873 · Go · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/geekjourneyx/md2wechat-skill) · [官网](https://md2wechat.cn) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 AI Agent 用的公众号创作发布 CLI：排版配图草稿**
 
@@ -11,7 +11,7 @@ Go 编写的命令行工具，把公众号发布流程拆成可验证命令：Ma
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

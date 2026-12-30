@@ -1,6 +1,6 @@
 # Guljaca/RPG-AI-Assistant
 
-⭐ 20 · Python · 推送 2026-05-02 · [GitHub](https://github.com/Guljaca/RPG-AI-Assistant) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用本地 LLM（LM Studio）玩文字 RPG 的 Python 程序**
 

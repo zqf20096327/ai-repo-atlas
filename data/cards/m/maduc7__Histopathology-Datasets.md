@@ -1,6 +1,6 @@
 # maduc7/Histopathology-Datasets
 
-⭐ 582 · 推送 2026-03-06 · [GitHub](https://github.com/maduc7/Histopathology-Datasets) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **公开组织病理学数据集清单，供分类/分割/配准任务检索**
 

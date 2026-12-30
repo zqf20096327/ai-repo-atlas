@@ -1,6 +1,6 @@
 # 88899/gitmen-lottery
 
-⭐ 12 · Python · 推送 2026-01-29 · [GitHub](https://github.com/88899/gitmen-lottery) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **双色球等四种彩票的数据爬取与统计预测系统**
 

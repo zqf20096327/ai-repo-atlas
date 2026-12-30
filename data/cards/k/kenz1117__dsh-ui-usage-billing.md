@@ -1,6 +1,6 @@
 # kenz1117/dsh-ui-usage-billing
 
-⭐ 118 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kenz1117/dsh-ui-usage-billing) · [官网](https://www.npmjs.com/package/@kenz1117/dsh-ui-usage-billing) · 个人维护 · 中文 README
+⭐ 120 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kenz1117/dsh-ui-usage-billing) · [官网](https://www.npmjs.com/package/@kenz1117/dsh-ui-usage-billing) · 个人维护 · 中文 README
 
 **给 DSH 宿主提供 LLM 用量计费仪表盘的插件**
 
@@ -47,12 +47,12 @@ DeepSeek Harness（DSH）的用量计费插件，由服务端与浏览器端组�
 ```mermaid
 xychart-beta
     title "kenz1117/dsh-ui-usage-billing 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 109 --> 119
-    line [110, 111, 112, 111, 114, 115, 116, 117, 118, 118]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 109 --> 121
+    line [110, 111, 112, 111, 114, 115, 116, 117, 118, 120]
 ```
 
-2026-11-30 110 → 2026-12-29 118（+8）
+2026-12-01 110 → 2026-12-30 120（+10）
 
 
 ---

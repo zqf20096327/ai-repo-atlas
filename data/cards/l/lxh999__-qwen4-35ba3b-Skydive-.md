@@ -1,6 +1,6 @@
 # lxh999/-qwen4-35ba3b-Skydive-
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/lxh999/-qwen4-35ba3b-Skydive-) · 个人维护 · 中文 README
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/lxh999/-qwen4-35ba3b-Skydive-) · 个人维护 · 中文 README
 
 **基于 Qwen4-35B 的全本地桌面助手：看屏、对话、操作电脑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lxh999/-qwen4-35ba3b-Skydive- 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-12-26 4 → 2026-12-29 5（+1）
+2026-12-26 4 → 2026-12-30 6（+2）
 
 
 ---

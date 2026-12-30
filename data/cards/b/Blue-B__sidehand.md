@@ -1,6 +1,6 @@
 # Blue-B/sidehand
 
-⭐ 13 · C# · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Blue-B/sidehand) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 AI agent 通过 MCP 操作 Windows 应用而不占用键鼠的 MCP server 与 CLI**
 
@@ -11,7 +11,7 @@ Sidehand 以 MCP server 和 CLI 形式提供，使 Claude、Codex、Cursor 等 M
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

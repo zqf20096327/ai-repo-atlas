@@ -1,6 +1,6 @@
 # metaspartan/cybara
 
-⭐ 45 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/metaspartan/cybara) · [官网](https://cybara.ai) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/metaspartan/cybara) · [官网](https://cybara.ai) · 个人维护
 
 **自托管的 agent 运行时与工作台：统一管理编码/研究/自动化智能体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "metaspartan/cybara 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-30"]
     y-axis "stars" 40 --> 46
     line [41, 42, 43, 44, 45, 45]
 ```
 
-2026-11-30 41 → 2026-12-29 45（+4）
+2026-12-01 41 → 2026-12-30 45（+4）
 
 
 ---

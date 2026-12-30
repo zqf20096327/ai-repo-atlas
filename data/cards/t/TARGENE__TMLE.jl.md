@@ -1,6 +1,6 @@
 # TARGENE/TMLE.jl
 
-⭐ 26 · Julia · MIT · 推送 2026-09-26 · [GitHub](https://github.com/TARGENE/TMLE.jl) · [官网](https://targene.github.io/TMLE.jl/stable/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Julia 因果推断估计库：双稳健的 TMLE 因果效应估计**
 
@@ -11,7 +11,7 @@ Julia 实现的目标最大似然估计（TMLE）统计包：结合机器学习�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

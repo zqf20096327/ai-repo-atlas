@@ -1,6 +1,6 @@
 # iml1111/friday
 
-⭐ 15 · Python · 推送 2026-10-04 · [GitHub](https://github.com/iml1111/friday) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **构建服务端 AI agent 的领域无关 agent 循环 SDK**
 

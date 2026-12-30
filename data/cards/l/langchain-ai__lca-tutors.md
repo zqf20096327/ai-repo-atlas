@@ -1,6 +1,6 @@
 # langchain-ai/lca-tutors
 
-⭐ 22 · 推送 2026-11-24 · [GitHub](https://github.com/langchain-ai/lca-tutors) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LangChain Academy 课程的 Claude Code 辅导技能合集**
 

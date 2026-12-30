@@ -1,6 +1,6 @@
 # jankleininfo/jankleininfo.github.io
 
-⭐ 3 · HTML · 推送 2026-12-17 · [GitHub](https://github.com/jankleininfo/jankleininfo.github.io) · [官网](jankleininfo.github.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向个人的离线优先本地数字计划本应用**
 

@@ -1,6 +1,6 @@
 # frameIQ/pygaeb
 
-⭐ 29 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/frameIQ/pygaeb) · [官网](https://pygaeb.readthedocs.io/) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/frameIQ/pygaeb) · [官网](https://pygaeb.readthedocs.io/) · 个人维护
 
 **给建筑行业用户解析/校验/转换 GAEB XML 工程量清单的 Python 库**
 
@@ -47,12 +47,12 @@ pyGAEB 是处理德国 GAEB DA XML（2.0–3.3）文件的 Python 库，覆盖�
 ```mermaid
 xychart-beta
     title "frameIQ/pygaeb 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-20", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-20", "2026-12-28", "2026-12-30"]
     y-axis "stars" 25 --> 30
     line [26, 27, 28, 29, 29]
 ```
 
-2026-11-30 26 → 2026-12-29 29（+3）
+2026-12-01 26 → 2026-12-30 29（+3）
 
 
 ---

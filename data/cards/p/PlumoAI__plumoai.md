@@ -1,6 +1,6 @@
 # PlumoAI/plumoai
 
-⭐ 87 · Python · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/PlumoAI/plumoai) · [官网](https://plumoai.com) · 组织维护
+⭐ 88 · Python · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/PlumoAI/plumoai) · [官网](https://plumoai.com) · 组织维护
 
 **自托管自主 AI 员工平台：创建并运行承担业务职责的 AI 雇员**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PlumoAI/plumoai 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 84 --> 88
-    line [85, 86, 87, 87]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 84 --> 89
+    line [85, 86, 87, 88]
 ```
 
-2026-11-30 85 → 2026-12-29 87（+2）
+2026-12-01 85 → 2026-12-30 88（+3）
 
 
 ---

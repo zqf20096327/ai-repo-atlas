@@ -1,6 +1,6 @@
 # telunyang/python_machine_learning
 
-⭐ 14 · Jupyter Notebook · 推送 2026-06-11 · [GitHub](https://github.com/telunyang/python_machine_learning) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **機器學習教學範例庫：配合 TQC+ 認證課程的 Python 實作教材**
 

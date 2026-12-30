@@ -1,6 +1,6 @@
 # dsolobalani-bot/coregold-usdt-vcc-nvidia-ai-chip-shipment-shift-cloud-api-access-guide
 
-⭐ 64 · 推送 2026-12-16 · [GitHub](https://github.com/dsolobalani-bot/coregold-usdt-vcc-nvidia-ai-chip-shipment-shift-cloud-api-access-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 74 · 推送 2026-12-16 · [GitHub](https://github.com/dsolobalani-bot/coregold-usdt-vcc-nvidia-ai-chip-shipment-shift-cloud-api-access-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向 AI 开发者的 USDT 充值美区虚拟卡开卡流程指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dsolobalani-bot/coregold-usdt-vcc-nvidia-ai-chip-shipment-shift-cloud-api-access-guide 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 23 --> 67
-    line [26, 33, 42, 49, 63, 64, 64]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 22 --> 78
+    line [26, 33, 42, 49, 63, 64, 74]
 ```
 
-2026-12-18 26 → 2026-12-29 64（+38）
+2026-12-18 26 → 2026-12-30 74（+48）
 
 
 ---

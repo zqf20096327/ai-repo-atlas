@@ -1,6 +1,6 @@
 # prutxvi/cybersentry
 
-⭐ 114 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/prutxvi/cybersentry) · 个人维护
+⭐ 115 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/prutxvi/cybersentry) · 个人维护
 
 **自主 AI 网站安全审计 agent，协调 8 种扫描工具生成报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "prutxvi/cybersentry 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 108 --> 115
-    line [109, 111, 114, 114]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 108 --> 116
+    line [109, 111, 114, 115]
 ```
 
-2026-11-30 109 → 2026-12-29 114（+5）
+2026-12-01 109 → 2026-12-30 115（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # deepmodeling/deepmd-kit
 
-⭐ 2,113 · Python · LGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/deepmodeling/deepmd-kit) · [官网](https://docs.deepmodeling.com/projects/deepmd/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向分子动力学的深度势能模型训练与部署工具包**
 
@@ -11,7 +11,7 @@ DeePMD-kit 将量子力学参考数据转化为快速可扩展的原子间相互
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | LGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # CrayLabs/SmartSim
 
-⭐ 278 · Python · BSD-2-Clause · 推送 2026-10-26 · [GitHub](https://github.com/CrayLabs/SmartSim) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 HPC 系统上启动 ML 与仿真工作流的基础设施库**
 
@@ -11,7 +11,7 @@ SmartSim 是一个 Python 工作流库，用于在 HPC 系统上创建、配置�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-2-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # eth-siplab/EgoPoser
 
-⭐ 65 · Python · 推送 2026-12-20 · [GitHub](https://github.com/eth-siplab/EgoPoser) · [官网](https://siplab.org/projects/EgoPoser) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从头/手稀疏观测估计全身姿态的研究代码（ECCV 2024）**
 

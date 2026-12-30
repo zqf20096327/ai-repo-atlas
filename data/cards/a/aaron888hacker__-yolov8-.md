@@ -1,6 +1,6 @@
 # aaron888hacker/-yolov8-
 
-⭐ 100 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/aaron888hacker/-yolov8-) · [官网](https://aaron888hacker.github.io/-yolov8-/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给需要坐姿监测的用户：摄像头实时检测低头/驼背等姿态**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

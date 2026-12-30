@@ -1,6 +1,6 @@
 # akudo7/kudosflow
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-03-21 · [GitHub](https://github.com/akudo7/kudosflow) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **VSCode 内的可视化 AI agent 工作流编辑器与执行器**
 
@@ -11,7 +11,7 @@ Kudosflow 是一个 VSCode 扩展：以拖拽节点的方式设计并执行基�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

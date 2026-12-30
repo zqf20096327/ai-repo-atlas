@@ -1,6 +1,6 @@
 # allenai/ScienceWorld
 
-⭐ 416 · Scala · Apache-2.0 · 推送 2026-08-20 · [GitHub](https://github.com/allenai/ScienceWorld) · [官网](https://sciworld.apps.allenai.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向小学科学课程任务的文本虚拟环境，供智能体研究与评测**
 
@@ -11,7 +11,7 @@ ScienceWorld 是围绕标准化小学科学课程任务构建的文本交互虚�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

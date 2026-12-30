@@ -1,6 +1,6 @@
 # radxa/radxa-som-projects
 
-⭐ 100 · Python · 推送 2026-09-04 · [GitHub](https://github.com/radxa/radxa-som-projects) · [官网](https://docs.radxa.com/en/som) · 组织维护
+⭐ 101 · Python · 推送 2026-09-04 · [GitHub](https://github.com/radxa/radxa-som-projects) · [官网](https://docs.radxa.com/en/som) · 组织维护
 
 **Radxa SoM 载板设计文件库+面向 LLM/Agent 的结构化硬件数据库**
 
@@ -46,12 +46,12 @@ Radxa 官方仓库，收录 CM/NX 系列计算机模组的载板设计文件（P
 ```mermaid
 xychart-beta
     title "radxa/radxa-som-projects 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 97 --> 101
-    line [98, 99, 100, 100]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 97 --> 102
+    line [98, 99, 100, 101]
 ```
 
-2026-11-30 98 → 2026-12-29 100（+2）
+2026-12-01 98 → 2026-12-30 101（+3）
 
 
 ---

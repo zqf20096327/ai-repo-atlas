@@ -1,6 +1,6 @@
 # renefichtmueller/claude-sync
 
-⭐ 29 · TypeScript · MIT · 推送 2026-10-04 · [GitHub](https://github.com/renefichtmueller/claude-sync) · [官网](https://claude-sync-demo.pages.dev) · 个人维护
+⭐ 30 · TypeScript · MIT · 推送 2026-10-04 · [GitHub](https://github.com/renefichtmueller/claude-sync) · [官网](https://claude-sync-demo.pages.dev) · 个人维护
 
 **跨设备同步 Claude Code 记忆、技能与设置的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "renefichtmueller/claude-sync 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-30 30（+1）
 
 
 ---

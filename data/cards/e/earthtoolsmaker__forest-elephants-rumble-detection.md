@@ -1,6 +1,6 @@
 # earthtoolsmaker/forest-elephants-rumble-detection
 
-⭐ 14 · Python · 推送 2026-12-05 · [GitHub](https://github.com/earthtoolsmaker/forest-elephants-rumble-detection) · [官网](https://www.earthtoolsmaker.org/projects/elephants_passive_acoustic_monitoring/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **检测森林大象低频鸣叫的被动声学监测工具集**
 

@@ -1,6 +1,6 @@
 # MicTx/spec-harness
 
-⭐ 320 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/MicTx/spec-harness) · 个人维护 · 中文 README
+⭐ 320 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/MicTx/spec-harness) · 个人维护 · 中文 README
 
 **给 AI 编程智能体的两相任务包工作流工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MicTx/spec-harness 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-30"]
     y-axis "stars" 316 --> 321
     line [317, 318, 320, 320]
 ```
 
-2026-11-30 317 → 2026-12-29 320（+3）
+2026-12-01 317 → 2026-12-30 320（+3）
 
 
 ---

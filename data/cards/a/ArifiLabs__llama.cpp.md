@@ -1,6 +1,6 @@
 # ArifiLabs/llama.cpp
 
-⭐ 12 · C++ · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/ArifiLabs/llama.cpp) · [官网](https://arifilabs.com/llama-cpp/) · 组织维护
+⭐ 14 · C++ · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/ArifiLabs/llama.cpp) · [官网](https://arifilabs.com/llama-cpp/) · 组织维护
 
 **面向 iGPU 小主机/笔记本的本地 LLM 推理引擎**
 
@@ -45,12 +45,12 @@ llama.cpp 的便携 Vulkan 发行版，面向无独立显卡的消费级迷你�
 ```mermaid
 xychart-beta
     title "ArifiLabs/llama.cpp 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 14]
 ```
 
-2026-12-21 11 → 2026-12-29 12（+1）
+2026-12-21 11 → 2026-12-30 14（+3）
 
 
 ---

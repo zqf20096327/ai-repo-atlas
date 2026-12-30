@@ -1,6 +1,6 @@
 # DrHB/2nd-place-contrails
 
-⭐ 11 · Python · 推送 2026-01-28 · [GitHub](https://github.com/DrHB/2nd-place-contrails) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **卫星图像尾迹检测的多编码器分割模型实现**
 

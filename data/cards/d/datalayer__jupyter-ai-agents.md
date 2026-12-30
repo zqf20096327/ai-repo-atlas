@@ -1,6 +1,6 @@
 # datalayer/jupyter-ai-agents
 
-⭐ 163 · TypeScript · BSD-3-Clause · 推送 2026-12-27 · [GitHub](https://github.com/datalayer/jupyter-ai-agents) · [官网](https://jupyter-ai-agents.datalayer.tech) · 组织维护
+⭐ 163 · TypeScript · BSD-3-Clause · 推送 2026-12-28 · [GitHub](https://github.com/datalayer/jupyter-ai-agents) · [官网](https://jupyter-ai-agents.datalayer.tech) · 组织维护
 
 **JupyterLab 的 AI 聊天代理：对话操作 Notebook 并执行代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "datalayer/jupyter-ai-agents 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 162 --> 164
     line [163, 163]
 ```
 
-2026-11-30 163 → 2026-12-29 163（+0）
+2026-12-01 163 → 2026-12-30 163（+0）
 
 
 ---

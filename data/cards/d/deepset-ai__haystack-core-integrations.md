@@ -1,6 +1,6 @@
 # deepset-ai/haystack-core-integrations
 
-⭐ 218 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/deepset-ai/haystack-core-integrations) · [官网](https://haystack.deepset.ai) · 组织维护
+⭐ 220 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/deepset-ai/haystack-core-integrations) · [官网](https://haystack.deepset.ai) · 组织维护
 
 **deepset 维护的 Haystack 集成包集合：扩展文档存储、生成器等组件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "deepset-ai/haystack-core-integrations 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-15", "2026-12-17", "2026-12-20", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 212 --> 219
-    line [213, 214, 215, 216, 217, 218, 218]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-15", "2026-12-17", "2026-12-20", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 212 --> 221
+    line [213, 214, 215, 216, 217, 218, 220]
 ```
 
-2026-11-30 213 → 2026-12-29 218（+5）
+2026-12-01 213 → 2026-12-30 220（+7）
 
 
 ---

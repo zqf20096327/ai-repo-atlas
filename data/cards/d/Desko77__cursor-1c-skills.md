@@ -1,6 +1,6 @@
 # Desko77/cursor-1c-skills
 
-⭐ 80 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Desko77/cursor-1c-skills) · 个人维护
+⭐ 80 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Desko77/cursor-1c-skills) · 个人维护
 
 **为 Cursor IDE 提供 121 个 1C:Enterprise 开发技能与规则的工具集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Desko77/cursor-1c-skills 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-19", "2026-12-30"]
     y-axis "stars" 77 --> 81
     line [78, 79, 80, 80]
 ```
 
-2026-11-30 78 → 2026-12-29 80（+2）
+2026-12-01 78 → 2026-12-30 80（+2）
 
 
 ---

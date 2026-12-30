@@ -1,6 +1,6 @@
 # KonstantinosBarmpas/NeuroRVQ
 
-⭐ 66 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/KonstantinosBarmpas/NeuroRVQ) · [官网](https://neurorvq.github.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **生物信号分词器与基础模型实现，面向 BCI 科研**
 
@@ -11,7 +11,7 @@ NeurIPS 2026 论文 NeuroRVQ 的官方实现：一套模态自适应的生物信
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

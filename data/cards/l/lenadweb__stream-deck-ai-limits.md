@@ -1,6 +1,6 @@
 # lenadweb/stream-deck-ai-limits
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lenadweb/stream-deck-ai-limits) · [官网](https://marketplace.elgato.com/product/ai-usage-limits-b78ef6c4-0165-4bf2-8ba8-889f723e915f) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Stream Deck 键/旋钮上监控 9 家 AI 编码服务的用量与重置时间**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

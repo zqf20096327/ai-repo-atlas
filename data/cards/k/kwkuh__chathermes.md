@@ -1,6 +1,6 @@
 # kwkuh/chathermes
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/kwkuh/chathermes) · [官网](https://chathermes.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管多租户 Agent SaaS 模板：基于 Hermes Agent 构建平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

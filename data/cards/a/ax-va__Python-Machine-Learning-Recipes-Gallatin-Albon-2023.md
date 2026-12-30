@@ -1,6 +1,6 @@
 # ax-va/Python-Machine-Learning-Recipes-Gallatin-Albon-2023
 
-⭐ 26 · Python · 推送 2026-08-21 · [GitHub](https://github.com/ax-va/Python-Machine-Learning-Recipes-Gallatin-Albon-2023) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **《Machine Learning with Python Cookbook》第二版代码配方集**
 

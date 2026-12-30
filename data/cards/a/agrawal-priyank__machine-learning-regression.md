@@ -1,6 +1,6 @@
 # agrawal-priyank/machine-learning-regression
 
-⭐ 96 · Jupyter Notebook · 推送 2026-08-18 · [GitHub](https://github.com/agrawal-priyank/machine-learning-regression) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用多种回归算法预测西雅图房价的学习项目代码集**
 

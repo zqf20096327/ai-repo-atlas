@@ -1,6 +1,6 @@
 # Abdulrahman-khyry/saaluk
 
-⭐ 7 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Abdulrahman-khyry/saaluk) · [官网](https://saaluk.streamlit.app/) · 个人维护
+⭐ 8 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Abdulrahman-khyry/saaluk) · [官网](https://saaluk.streamlit.app/) · 个人维护
 
 **127.4M 参数从零训练的阿拉伯古典诗歌生成模型及工具包**
 
@@ -47,12 +47,12 @@ Sa'luk v2.5 是一个从零训练的 127.4M 参数 Llama 风格解码器语言�
 ```mermaid
 xychart-beta
     title "Abdulrahman-khyry/saaluk 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 4 --> 8
-    line [5, 7, 7]
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 4 --> 9
+    line [5, 7, 8]
 ```
 
-2026-12-26 5 → 2026-12-29 7（+2）
+2026-12-26 5 → 2026-12-30 8（+3）
 
 
 ---

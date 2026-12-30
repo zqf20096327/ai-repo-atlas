@@ -1,6 +1,6 @@
 # rashakil-ds/Roadmap-Docs
 
-⭐ 1,164 · 推送 2026-10-21 · [GitHub](https://github.com/rashakil-ds/Roadmap-Docs) · [官网](https://www.youtube.com/@StudyMart) · 个人维护
+⭐ 1,165 · 推送 2026-10-21 · [GitHub](https://github.com/rashakil-ds/Roadmap-Docs) · [官网](https://www.youtube.com/@StudyMart) · 个人维护
 
 **数据科学与 AI 职业学习路线图文档合集（11 类岗位）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rashakil-ds/Roadmap-Docs 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-07", "2026-12-14", "2026-12-18", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-14", "2026-12-18", "2026-12-26", "2026-12-30"]
     y-axis "stars" 1160 --> 1166
-    line [1161, 1162, 1163, 1164, 1165, 1164, 1164]
+    line [1161, 1162, 1163, 1164, 1165, 1164, 1165]
 ```
 
-2026-11-30 1,161 → 2026-12-29 1,164（+3）
+2026-12-01 1,161 → 2026-12-30 1,165（+4）
 
 
 ---

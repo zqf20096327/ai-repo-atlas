@@ -1,6 +1,6 @@
 # yaojingang/AIChat
 
-⭐ 257 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yaojingang/AIChat) · [官网](https://www.liekan.com) · 个人维护 · 中文 README
+⭐ 259 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yaojingang/AIChat) · [官网](https://www.liekan.com) · 个人维护 · 中文 README
 
 **自托管企业多站点 AI 智能客服与营销留资系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yaojingang/AIChat 星数(近 8 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 196 --> 262
-    line [201, 244, 248, 253, 255, 256, 257, 257]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 196 --> 264
+    line [201, 244, 248, 253, 255, 256, 257, 259]
 ```
 
-2026-12-21 201 → 2026-12-29 257（+56）
+2026-12-21 201 → 2026-12-30 259（+58）
 
 
 ---

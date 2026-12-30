@@ -1,6 +1,6 @@
 # woodti/whisk
 
-⭐ 16 · Swift · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/woodti/whisk) · [官网](https://woodui.com/whisk/) · 个人维护 · 中文 README
+⭐ 17 · Swift · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/woodti/whisk) · [官网](https://woodui.com/whisk/) · 个人维护 · 中文 README
 
 **Mac 磁盘清理工具：扫描垃圾文件并给出清理建议**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "woodti/whisk 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-23", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16, 16]
+    x-axis ["2026-12-18", "2026-12-23", "2026-12-26", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 12 --> 18
+    line [13, 14, 15, 16, 17]
 ```
 
-2026-12-18 13 → 2026-12-29 16（+3）
+2026-12-18 13 → 2026-12-30 17（+4）
 
 
 ---

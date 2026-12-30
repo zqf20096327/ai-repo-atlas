@@ -1,6 +1,6 @@
 # getml/getml-demo
 
-⭐ 19 · Jupyter Notebook · 推送 2026-01-20 · [GitHub](https://github.com/getml/getml-demo) · [官网](https://github.com/getml/getml-community) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **getML 关系数据机器学习工具的演示 Notebook 集合（17 个项目）**
 

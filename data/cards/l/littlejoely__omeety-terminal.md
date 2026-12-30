@@ -1,6 +1,6 @@
 # littlejoely/omeety-terminal
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/littlejoely/omeety-terminal) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把真实本地终端放进浏览器侧栏，为 CLI Agent 提供 41 个浏览器 MCP 工具**
 
@@ -11,7 +11,7 @@ Chrome/Edge 扩展加本地 Host：在浏览器侧栏运行真实 PTY 终端，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

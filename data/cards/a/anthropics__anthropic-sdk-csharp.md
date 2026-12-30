@@ -1,6 +1,6 @@
 # anthropics/anthropic-sdk-csharp
 
-⭐ 354 · C# · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/anthropic-sdk-csharp) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **C# 官方 SDK，接入 Claude 语言模型 API**
 
@@ -11,7 +11,7 @@ Anthropic 官方 C# SDK，供 .NET 应用调用 Claude API。通过 NuGet 包 An
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

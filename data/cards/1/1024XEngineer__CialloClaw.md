@@ -1,6 +1,6 @@
 # 1024XEngineer/CialloClaw
 
-⭐ 22 · Go · 推送 2026-05-14 · [GitHub](https://github.com/1024XEngineer/CialloClaw) · 组织维护 · 中文 README
+⭐ 21 · Go · 推送 2026-05-14 · [GitHub](https://github.com/1024XEngineer/CialloClaw) · 组织维护 · 中文 README
 
 **本地桌面 AI 助手：悬浮球入口接住内容并跟进任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "1024XEngineer/CialloClaw 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 20 --> 23
+    line [22, 21]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-30 21（-1）
 
 
 ---

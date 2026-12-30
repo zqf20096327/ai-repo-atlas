@@ -1,6 +1,6 @@
 # ray-project/raydp
 
-⭐ 383 · Scala · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/ray-project/raydp) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 Ray 上运行 Spark 并衔接 AI 训练库的 Python API**
 
@@ -11,7 +11,7 @@ RayDP 提供 API 将 Spark 运行于 Ray 之上（Ray 作为 Spark 资源管理�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

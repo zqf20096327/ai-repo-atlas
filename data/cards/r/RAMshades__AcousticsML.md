@@ -1,6 +1,6 @@
 # RAMshades/AcousticsML
 
-⭐ 146 · Jupyter Notebook · 推送 2026-04-17 · [GitHub](https://github.com/RAMshades/AcousticsML) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **声学机器学习教程仓库：覆盖信号处理到深度学习的示例 notebooks**
 

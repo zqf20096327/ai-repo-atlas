@@ -1,6 +1,6 @@
 # huridocs/uwazi
 
-⭐ 334 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/huridocs/uwazi) · [官网](http://www.uwazi.io) · 组织维护
+⭐ 333 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/huridocs/uwazi) · [官网](http://www.uwazi.io) · 组织维护
 
 **面向人权组织的文档收藏管理与共享的 Web 数据库应用**
 
@@ -46,12 +46,12 @@ Uwazi 是由 HURIDOCS 发起的 Web 端开源数据库应用，用于采集、�
 ```mermaid
 xychart-beta
     title "huridocs/uwazi 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-30"]
     y-axis "stars" 330 --> 335
-    line [331, 332, 333, 334, 334]
+    line [331, 332, 333, 334, 333]
 ```
 
-2026-11-30 331 → 2026-12-29 334（+3）
+2026-12-01 331 → 2026-12-30 333（+2）
 
 
 ---

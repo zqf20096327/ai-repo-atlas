@@ -1,6 +1,6 @@
 # taovietducofficial/Neural-Channel-Estimator-5G
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/taovietducofficial/Neural-Channel-Estimator-5G) · [官网](https://www.facebook.com/CODE4LIFEOFFICIAL) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于 Sionna 的 5G NR 神经信道估计器：CNN/Transformer 模型加 ONNX 推理服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # reisen7/rabbit-panel
 
-⭐ 14 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/reisen7/rabbit-panel) · [官网](https://reisen7.github.io/rabbit-panel/) · 个人维护 · 中文 README
+⭐ 14 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/reisen7/rabbit-panel) · [官网](https://reisen7.github.io/rabbit-panel/) · 个人维护 · 中文 README
 
 **面向运维者的轻量级 AI 容器管理面板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "reisen7/rabbit-panel 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-30 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # sys-dissect/meta-muse-sandbox-architecture
 
-⭐ 11 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sys-dissect/meta-muse-sandbox-architecture) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **对 Meta Muse agent 沙箱运行时的黑盒实测研究集合**
 
@@ -11,7 +11,7 @@ sys-dissect 系列研究之一：对 Meta 公布的 Muse Secure VM 架构（htch
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Aedelon/mlx-mast3r
 
-⭐ 13 · Python · 推送 2026-01-22 · [GitHub](https://github.com/Aedelon/mlx-mast3r) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Apple Silicon 上以 MLX 运行 MASt3R/DuneMASt3R 的 3D 重建库**
 

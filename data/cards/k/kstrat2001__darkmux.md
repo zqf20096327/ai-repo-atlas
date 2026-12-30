@@ -1,6 +1,6 @@
 # kstrat2001/darkmux
 
-⭐ 13 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kstrat2001/darkmux) · [官网](https://darkmux.com) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kstrat2001/darkmux) · [官网](https://darkmux.com) · 个人维护
 
 **面向 Apple Silicon 的本地模型编排运行时：Mac 机群任务调度**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kstrat2001/darkmux 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-30 13（+1）
 
 
 ---

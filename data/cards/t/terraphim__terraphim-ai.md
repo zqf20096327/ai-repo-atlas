@@ -1,6 +1,6 @@
 # terraphim/terraphim-ai
 
-⭐ 91 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/terraphim/terraphim-ai) · [官网](https://terraphim.ai) · 组织维护
+⭐ 91 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/terraphim/terraphim-ai) · [官网](https://terraphim.ai) · 组织维护
 
 **本地运行的隐私优先 AI 助手：跨个人/团队/公开知识源做确定性搜索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "terraphim/terraphim-ai 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-27", "2026-12-30"]
     y-axis "stars" 89 --> 92
     line [90, 91, 90, 91, 91]
 ```
 
-2026-11-30 90 → 2026-12-29 91（+1）
+2026-12-01 90 → 2026-12-30 91（+1）
 
 
 ---

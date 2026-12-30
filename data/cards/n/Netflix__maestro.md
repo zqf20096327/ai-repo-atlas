@@ -1,6 +1,6 @@
 # Netflix/maestro
 
-⭐ 3,870 · Java · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Netflix/maestro) · [官网](https://maestro-doc.github.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Netflix 开源的通用工作流编排器，管理数据/ML 流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

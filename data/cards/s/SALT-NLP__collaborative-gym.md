@@ -1,6 +1,6 @@
 # SALT-NLP/collaborative-gym
 
-⭐ 174 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/SALT-NLP/collaborative-gym) · [官网](https://cogym.saltlab.stanford.edu/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **人机协作 agent 的构建与评测框架（Co-Gym）**
 
@@ -11,7 +11,7 @@ SALT-NLP 维护的 Python 框架，用于构建和评测能与人类协作的 LL
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # koaks-ai/koaks
 
-⭐ 13 · Kotlin · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/koaks-ai/koaks) · 组织维护 · 中文 README
+⭐ 13 · Kotlin · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/koaks-ai/koaks) · 组织维护 · 中文 README
 
 **面向 Kotlin Multiplatform 的声明式 Agent 开发框架**
 
@@ -47,12 +47,12 @@ Koaks 是用 Kotlin Multiplatform 编写的 Agentic AI 框架，以 `agent { }` 
 ```mermaid
 xychart-beta
     title "koaks-ai/koaks 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-30 13（+0）
 
 
 ---

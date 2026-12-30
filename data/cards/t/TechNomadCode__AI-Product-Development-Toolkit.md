@@ -1,6 +1,6 @@
 # TechNomadCode/AI-Product-Development-Toolkit
 
-⭐ 1,078 · MIT · 推送 2026-10-17 · [GitHub](https://github.com/TechNomadCode/AI-Product-Development-Toolkit) · [官网](https://promptquick.ai) · 个人维护
+⭐ 1,079 · MIT · 推送 2026-10-17 · [GitHub](https://github.com/TechNomadCode/AI-Product-Development-Toolkit) · [官网](https://promptquick.ai) · 个人维护
 
 **面向 AI 编程代理的产品开发提示词与技能工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TechNomadCode/AI-Product-Development-Toolkit 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-30"]
     y-axis "stars" 1067 --> 1080
-    line [1068, 1071, 1072, 1073, 1074, 1075, 1077, 1079, 1078, 1078]
+    line [1068, 1071, 1072, 1073, 1074, 1075, 1077, 1079, 1078, 1079]
 ```
 
-2026-11-30 1,068 → 2026-12-29 1,078（+10）
+2026-12-01 1,068 → 2026-12-30 1,079（+11）
 
 
 ---

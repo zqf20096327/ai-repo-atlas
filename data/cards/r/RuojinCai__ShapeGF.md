@@ -1,6 +1,6 @@
 # RuojinCai/ShapeGF
 
-⭐ 205 · Python · MIT · 推送 2026-04-04 · [GitHub](https://github.com/RuojinCai/ShapeGF) · [官网](http://www.cs.cornell.edu/~ruojin/ShapeGF/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **论文实现：学习梯度场从点云生成三维形状**
 
@@ -11,7 +11,7 @@ ECCV 2020 论文 Learning Gradient Fields for Shape Generation 的 PyTorch 官�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

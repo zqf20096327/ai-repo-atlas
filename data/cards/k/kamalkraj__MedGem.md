@@ -1,6 +1,6 @@
 # kamalkraj/MedGem
 
-⭐ 13 · Kotlin · MIT · 推送 2026-02-24 · [GitHub](https://github.com/kamalkraj/MedGem) · [官网](https://www.kaggle.com/competitions/med-gemma-impact-challenge/writeups/MedGem) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Android 设备上离线运行医学多模态大模型的应用**
 
@@ -11,7 +11,7 @@ Kotlin Jetpack Compose 构建的 Android 应用，在本地离线运行 MedGemma
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

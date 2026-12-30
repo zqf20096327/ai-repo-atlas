@@ -1,6 +1,6 @@
 # RhythrosaLabs/DuoGPT
 
-⭐ 20 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/RhythrosaLabs/DuoGPT) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/RhythrosaLabs/DuoGPT) · 组织维护
 
 **接入 OpenAI GPT 与 DALL-E 的双 Agent 桌面对话应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RhythrosaLabs/DuoGPT 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 19 --> 25
+    line [20, 24]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 24（+4）
 
 
 ---

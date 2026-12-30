@@ -1,6 +1,6 @@
 # RobertoFalconi/MinimalAPIsTemplate
 
-⭐ 38 · C# · 推送 2026-08-05 · [GitHub](https://github.com/RobertoFalconi/MinimalAPIsTemplate) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 .NET 10 的 Clean Architecture Minimal API 项目模板**
 

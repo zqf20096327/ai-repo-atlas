@@ -1,6 +1,6 @@
 # srclight/srclight
 
-⭐ 62 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/srclight/srclight) · [官网](https://srclight.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 AI 编码代理提供本地代码库索引与查询的 MCP 服务器**
 
@@ -11,7 +11,7 @@ Srclight 用 SQLite FTS5、tree-sitter 与嵌入向量构建代码库索引，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

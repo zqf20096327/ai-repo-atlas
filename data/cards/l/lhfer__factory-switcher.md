@@ -1,6 +1,6 @@
 # lhfer/factory-switcher
 
-⭐ 25 · Swift · MIT · 推送 2026-11-20 · [GitHub](https://github.com/lhfer/factory-switcher) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **macOS 菜单栏应用：一键切换 Factory (Droid) 多账号并查看额度**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

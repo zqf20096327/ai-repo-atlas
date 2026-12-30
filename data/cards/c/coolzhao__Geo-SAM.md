@@ -1,6 +1,6 @@
 # coolzhao/Geo-SAM
 
-⭐ 435 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/coolzhao/Geo-SAM) · [官网](https://geo-sam.readthedocs.io/en/latest/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **QGIS 插件：用 SAM 加速遥感影像中地貌的交互式分割标注**
 
@@ -11,7 +11,7 @@ QGIS 插件，基于 Segment Anything Model（支持 SAM、SAM 2、SAM 2.1、SAM
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

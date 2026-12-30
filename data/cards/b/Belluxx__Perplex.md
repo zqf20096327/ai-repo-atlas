@@ -1,6 +1,6 @@
 # Belluxx/Perplex
 
-⭐ 19 · Rust · 推送 2026-08-03 · [GitHub](https://github.com/Belluxx/Perplex) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **离线查看 LLM 对文本的 logprobs 与困惑度的桌面工具**
 

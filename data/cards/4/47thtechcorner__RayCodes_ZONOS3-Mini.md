@@ -47,12 +47,12 @@ ZONOS3-Mini 是一个基于混合 Gated DeltaNet + Attention MoE 架构的文本
 ```mermaid
 xychart-beta
     title "47thtechcorner/RayCodes_ZONOS3-Mini 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-30"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-30 3 → 2026-12-29 4（+1）
+2026-12-01 3 → 2026-12-30 4（+1）
 
 
 ---

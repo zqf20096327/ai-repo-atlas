@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "moshafieeha/UT-ECE-Student-Resources 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 74 --> 76
     line [75, 75]
 ```
 
-2026-11-30 75 → 2026-12-29 75（+0）
+2026-12-01 75 → 2026-12-30 75（+0）
 
 
 ---

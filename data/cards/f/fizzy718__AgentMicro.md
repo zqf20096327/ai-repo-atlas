@@ -1,6 +1,6 @@
 # fizzy718/AgentMicro
 
-⭐ 14 · Swift · MIT · 推送 2026-08-19 · [GitHub](https://github.com/fizzy718/AgentMicro) · [官网](https://agentmicro.cc) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **macOS 菜单栏监控多个 Codex 任务状态的本地工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

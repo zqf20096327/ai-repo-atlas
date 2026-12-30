@@ -1,6 +1,6 @@
 # drissiOmar98/Tennis-Vision-AI-Tracking
 
-⭐ 11 · Jupyter Notebook · 推送 2026-01-17 · [GitHub](https://github.com/drissiOmar98/Tennis-Vision-AI-Tracking) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **网球视频分析系统：检测追踪球员与球并输出指标**
 

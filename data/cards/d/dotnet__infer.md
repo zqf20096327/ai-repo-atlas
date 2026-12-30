@@ -1,6 +1,6 @@
 # dotnet/infer
 
-⭐ 1,612 · C# · MIT · 推送 2026-07-14 · [GitHub](https://github.com/dotnet/infer) · [官网](https://dotnet.github.io/infer/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在图模型上运行贝叶斯推断的 .NET 概率编程框架**
 
@@ -11,7 +11,7 @@ Infer.NET 是用于在图模型上运行贝叶斯推断、并可做概率编程�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

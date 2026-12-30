@@ -1,6 +1,6 @@
 # iamyounglee/remote-workspace-mcp
 
-⭐ 12 · Go · MIT · 推送 2026-09-05 · [GitHub](https://github.com/iamyounglee/remote-workspace-mcp) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **部署在远端机器的 MCP 服务，让编码 Agent 远程操作工作区**
 
@@ -11,7 +11,7 @@ Go 编写的 MCP 服务（remote-workspace-mcpd），通过 Streamable HTTP 向�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

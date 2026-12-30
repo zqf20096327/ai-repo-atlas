@@ -1,6 +1,6 @@
 # MntDew1031/fusion
 
-⭐ 7 · Swift · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/MntDew1031/fusion) · [官网](https://getfusionstack.com) · 个人维护
+⭐ 8 · Swift · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/MntDew1031/fusion) · [官网](https://getfusionstack.com) · 个人维护
 
 **面向本地模型的本地优先 AI 代理桌面/网页应用**
 
@@ -46,12 +46,12 @@ Fusion 是一个本地优先的代理客户端，连接用户自有的模型服�
 ```mermaid
 xychart-beta
     title "MntDew1031/fusion 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-16", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 4 --> 8
-    line [5, 6, 7, 7]
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 4 --> 9
+    line [5, 6, 7, 8]
 ```
 
-2026-12-13 5 → 2026-12-29 7（+2）
+2026-12-13 5 → 2026-12-30 8（+3）
 
 
 ---

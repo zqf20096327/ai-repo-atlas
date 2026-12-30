@@ -1,6 +1,6 @@
 # iii-experimental/agentos
 
-⭐ 165 · Rust · Apache-2.0 · 推送 2026-05-07 · [GitHub](https://github.com/iii-experimental/agentos) · [官网](https://agentsos.sh) · 组织维护
+⭐ 166 · Rust · Apache-2.0 · 推送 2026-05-07 · [GitHub](https://github.com/iii-experimental/agentos) · [官网](https://agentsos.sh) · 组织维护
 
 **基于 iii 引擎的多 worker 自进化 agent 运行时（Rust）**
 
@@ -46,12 +46,12 @@ AgentOS 是运行在 iii 引擎之上的 agent 系统：65 个窄域 worker（64
 ```mermaid
 xychart-beta
     title "iii-experimental/agentos 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 164 --> 166
-    line [165, 165]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 164 --> 167
+    line [165, 166]
 ```
 
-2026-11-30 165 → 2026-12-29 165（+0）
+2026-12-01 165 → 2026-12-30 166（+1）
 
 
 ---

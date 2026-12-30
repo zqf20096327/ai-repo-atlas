@@ -1,6 +1,6 @@
 # HMetcalfeW/drydock
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/HMetcalfeW/drydock) · 个人维护
+⭐ 4 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/HMetcalfeW/drydock) · 个人维护
 
 **本地 Kubernetes 沙箱一键搭建安全云原生 AI agent 栈**
 
@@ -46,12 +46,12 @@ drydock 用 OpenTofu 创建本地 kind 集群，运行 kagent 与 Agent Substrat
 ```mermaid
 xychart-beta
     title "HMetcalfeW/drydock 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-30"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-23 3 → 2026-12-29 4（+1）
+2026-12-23 3 → 2026-12-30 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ravitemer/codecompanion-history.nvim
 
-⭐ 192 · Lua · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ravitemer/codecompanion-history.nvim) · 个人维护
+⭐ 193 · Lua · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ravitemer/codecompanion-history.nvim) · 个人维护
 
 **Neovim 开发者的 codecompanion.nvim 聊天历史保存/浏览/恢复扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ravitemer/codecompanion-history.nvim 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-30"]
     y-axis "stars" 191 --> 196
-    line [195, 194, 193, 192, 192]
+    line [195, 194, 193, 192, 193]
 ```
 
-2026-11-30 195 → 2026-12-29 192（-3）
+2026-12-01 195 → 2026-12-30 193（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # sacredbanana/AmigaGPT
 
-⭐ 82 · C · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/sacredbanana/AmigaGPT) · 个人维护
+⭐ 82 · C · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/sacredbanana/AmigaGPT) · 个人维护
 
 **AmigaOS/MorphOS 上的多供应商 AI 客户端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sacredbanana/AmigaGPT 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-17", "2026-12-30"]
     y-axis "stars" 79 --> 83
     line [80, 81, 82, 82]
 ```
 
-2026-11-30 80 → 2026-12-29 82（+2）
+2026-12-01 80 → 2026-12-30 82（+2）
 
 
 ---

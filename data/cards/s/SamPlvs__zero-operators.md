@@ -1,6 +1,6 @@
 # SamPlvs/zero-operators
 
-⭐ 16 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/SamPlvs/zero-operators) · [官网](https://zerooperators.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自主 AI 研究工程团队：按计划派生 agent 完成训练到交付**
 
@@ -11,7 +11,7 @@ Zero Operators 是一个基于 Claude Code 的自主 AI 研究与工程团队编
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

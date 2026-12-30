@@ -1,6 +1,6 @@
 # hawerjamon/ai-character
 
-⭐ 274 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/hawerjamon/ai-character) · [官网](https://hawerjamon.github.io/ai-character/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 角色卡构建 CLI：生成名字、性格、语音、场景并导出角色扮演提示词**
 
@@ -11,7 +11,7 @@ CLI 工具集：定义 AI 角色卡（名称、特质、语音、场景）并导
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # huggingface/smolagents
 
-⭐ 31,009 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/huggingface/smolagents) · [官网](https://huggingface.co/docs/smolagents) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 agent 用代码思考的最简 agent 构建库**
 
@@ -11,7 +11,7 @@ Hugging Face 出品的极简 agent 库，核心逻辑约 1,000 行代码（agent
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

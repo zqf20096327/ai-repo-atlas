@@ -1,6 +1,6 @@
 # ChinaYouShen/ai-short-drama
 
-⭐ 11 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/ChinaYouShen/ai-short-drama) · [官网](https://www.fzgcwl.com) · 个人维护 · 中文 README
+⭐ 11 · Python · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/ChinaYouShen/ai-short-drama) · [官网](https://www.fzgcwl.com) · 个人维护 · 中文 README
 
 **给 AI 用的中文短剧创作技能包：从选题到分镜提示词**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ChinaYouShen/ai-short-drama 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-30"]
     y-axis "stars" 6 --> 12
     line [7, 8, 9, 8, 9, 10, 11, 11]
 ```
 
-2026-11-30 7 → 2026-12-29 11（+4）
+2026-12-01 7 → 2026-12-30 11（+4）
 
 
 ---

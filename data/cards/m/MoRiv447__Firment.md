@@ -1,6 +1,6 @@
 # MoRiv447/Firment
 
-⭐ 11 · Rust · MIT · 推送 2026-11-21 · [GitHub](https://github.com/MoRiv447/Firment) · [官网](https://firment-web.vercel.app) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给嵌入式工程师的 AI 固件编码 Agent：写码、烧录、调试一体**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

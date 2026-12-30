@@ -1,6 +1,6 @@
 # FutureAtoms/karpathy-ladder
 
-⭐ 10 · Python · MIT · 推送 2026-10-04 · [GitHub](https://github.com/FutureAtoms/karpathy-ladder) · [官网](https://github.com/FutureAtoms/karpathy-ladder) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-10-04 · [GitHub](https://github.com/FutureAtoms/karpathy-ladder) · [官网](https://github.com/FutureAtoms/karpathy-ladder) · 组织维护
 
 **让 Claude Code 按阶梯格式输出易懂解释的技能插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FutureAtoms/karpathy-ladder 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-12-14", "2026-12-29"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    x-axis ["2026-11-02", "2026-12-14", "2026-12-30"]
+    y-axis "stars" 8 --> 12
+    line [9, 10, 11]
 ```
 
-2026-11-01 9 → 2026-12-29 10（+1）
+2026-11-02 9 → 2026-12-30 11（+2）
 
 
 ---

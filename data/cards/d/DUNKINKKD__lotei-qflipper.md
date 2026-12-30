@@ -1,6 +1,6 @@
 # DUNKINKKD/lotei-qflipper
 
-⭐ 71 · C++ · GPL-3.0 · 推送 2026-07-18 · [GitHub](https://github.com/DUNKINKKD/lotei-qflipper) · [官网](https://github.com/DUNKINKKD/lotei-qflipper/releases/latest) · 个人维护
+⭐ 72 · C++ · GPL-3.0 · 推送 2026-07-18 · [GitHub](https://github.com/DUNKINKKD/lotei-qflipper) · [官网](https://github.com/DUNKINKKD/lotei-qflipper/releases/latest) · 个人维护
 
 **qFlipper 非官方分支：内置 Ollama 本地 AI 海豚助手与粉红主题**
 
@@ -45,12 +45,12 @@ Flipper Zero 桌面应用 qFlipper 的非官方分支：在上游固件管理与
 ```mermaid
 xychart-beta
     title "DUNKINKKD/lotei-qflipper 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 67 --> 72
-    line [68, 69, 68, 69, 70, 71, 71]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 67 --> 73
+    line [68, 69, 68, 69, 70, 71, 72]
 ```
 
-2026-11-30 68 → 2026-12-29 71（+3）
+2026-12-01 68 → 2026-12-30 72（+4）
 
 
 ---

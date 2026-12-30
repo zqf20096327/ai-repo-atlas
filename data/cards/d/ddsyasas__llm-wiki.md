@@ -1,6 +1,6 @@
 # ddsyasas/llm-wiki
 
-⭐ 78 · TypeScript · MIT · 推送 2026-06-04 · [GitHub](https://github.com/ddsyasas/llm-wiki) · [官网](https://llmwiki.cc) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **由 LLM agent 维护的个人维基知识库：投喂资料自动生成互链笔记**
 
@@ -11,7 +11,7 @@ Karpathy LLM Wiki 模式的从零实现：用户投喂文章、论文、PDF、UR
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

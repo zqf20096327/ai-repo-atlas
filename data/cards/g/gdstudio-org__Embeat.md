@@ -1,6 +1,6 @@
 # gdstudio-org/Embeat
 
-⭐ 653 · Python · NOASSERTION · 推送 2026-09-24 · [GitHub](https://github.com/gdstudio-org/Embeat) · [官网](https://music.gdstudio.xyz) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **基于声学特征的歌曲相似推荐系统（Spotify 曲库）**
 
@@ -11,7 +11,7 @@ Embeat 是 item-to-item 音乐推荐系统：自研 EmbeatMLP 将 Spotify 音频
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

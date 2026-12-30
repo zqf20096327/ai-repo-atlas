@@ -1,6 +1,6 @@
 # JuliaTrustworthyAI/CounterfactualExplanations.jl
 
-⭐ 131 · Julia · MIT · 推送 2026-08-12 · [GitHub](https://github.com/JuliaTrustworthyAI/CounterfactualExplanations.jl) · [官网](https://www.taija.org/CounterfactualExplanations.jl/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Julia 反事实解释与算法追索库：解释黑盒模型决策**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

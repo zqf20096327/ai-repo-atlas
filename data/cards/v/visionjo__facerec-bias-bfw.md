@@ -1,6 +1,6 @@
 # visionjo/facerec-bias-bfw
 
-⭐ 53 · Jupyter Notebook · BSD-3-Clause · 推送 2026-06-09 · [GitHub](https://github.com/visionjo/facerec-bias-bfw) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **人脸识别偏见研究数据集与实验复现代码（BFW）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

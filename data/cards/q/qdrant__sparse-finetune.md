@@ -1,6 +1,6 @@
 # qdrant/sparse-finetune
 
-⭐ 12 · Python · 推送 2026-10-06 · [GitHub](https://github.com/qdrant/sparse-finetune) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **微调 SPLADE 稀疏嵌入模型的工具包，面向商品目录检索**
 

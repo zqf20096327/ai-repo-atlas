@@ -1,6 +1,6 @@
 # lshwylyyd2006-coder/coregold-usdt-vcc-gpt-6-3-astra-benchmark-evaluation-api-budget-guide
 
-⭐ 74 · 推送 2026-12-14 · [GitHub](https://github.com/lshwylyyd2006-coder/coregold-usdt-vcc-gpt-6-3-astra-benchmark-evaluation-api-budget-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 79 · 推送 2026-12-14 · [GitHub](https://github.com/lshwylyyd2006-coder/coregold-usdt-vcc-gpt-6-3-astra-benchmark-evaluation-api-budget-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 AI 测评者的 CoreGold 虚拟卡充值与预算管理指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lshwylyyd2006-coder/coregold-usdt-vcc-gpt-6-3-astra-benchmark-evaluation-api-budget-guide 星数(近 8 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 16 --> 79
-    line [21, 24, 51, 57, 66, 70, 74, 74]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 16 --> 84
+    line [21, 24, 51, 57, 66, 70, 74, 79]
 ```
 
-2026-12-16 21 → 2026-12-29 74（+53）
+2026-12-16 21 → 2026-12-30 79（+58）
 
 
 ---

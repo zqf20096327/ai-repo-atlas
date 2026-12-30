@@ -1,6 +1,6 @@
 # spaceml-org/karman
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-01-19 · [GitHub](https://github.com/spaceml-org/karman) · [官网](https://spaceml-org.github.io/karman/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **机器学习热层密度现报/预报建模与基准测试 Python 包**
 
@@ -11,7 +11,7 @@ NASA 太阳物理部门与 Trillium Technologies 合作的 Python 包，面向�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

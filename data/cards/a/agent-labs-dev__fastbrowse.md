@@ -1,6 +1,6 @@
 # agent-labs-dev/fastbrowse
 
-⭐ 240 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · [官网](fastbrowse.ai) · 组织维护
+⭐ 240 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · [官网](fastbrowse.ai) · 组织维护
 
 **浏览器代理：LLM 按页面控件执行任务，回答逐条引用页面**
 
@@ -46,12 +46,12 @@ fastbrowse 是 MIT 许可的开源浏览器代理：把页面索引为控件清�
 ```mermaid
 xychart-beta
     title "agent-labs-dev/fastbrowse 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-19", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-19", "2026-12-23", "2026-12-30"]
     y-axis "stars" 233 --> 241
     line [234, 235, 236, 237, 238, 239, 240, 240]
 ```
 
-2026-11-30 234 → 2026-12-29 240（+6）
+2026-12-01 234 → 2026-12-30 240（+6）
 
 
 ---

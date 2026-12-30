@@ -1,6 +1,6 @@
 # jkmaina/LangGraphProjects
 
-⭐ 226 · Python · NOASSERTION · 推送 2026-01-10 · [GitHub](https://github.com/jkmaina/LangGraphProjects) · [官网](https://www.amazon.com/Complete-LangGraph-Blueprint-Business-Success-ebook/dp/B0DP69QV7K) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LangGraph 图书配套代码库：50+ AI agent 分章示例与教程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

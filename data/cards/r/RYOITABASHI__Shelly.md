@@ -1,6 +1,6 @@
 # RYOITABASHI/Shelly
 
-⭐ 81 · TypeScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/RYOITABASHI/Shelly) · [官网](https://ryoitabashi.github.io/) · 个人维护
+⭐ 81 · TypeScript · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/RYOITABASHI/Shelly) · [官网](https://ryoitabashi.github.io/) · 个人维护
 
 **让 AI agent 安全使用 Android 手机的本地运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RYOITABASHI/Shelly 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-22", "2026-12-25", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-22", "2026-12-25", "2026-12-28", "2026-12-30"]
     y-axis "stars" 76 --> 82
     line [77, 78, 79, 80, 81, 81]
 ```
 
-2026-11-30 77 → 2026-12-29 81（+4）
+2026-12-01 77 → 2026-12-30 81（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # eduardzamfir/RTI
 
-⭐ 16 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/eduardzamfir/RTI) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **像素空间扩散 Transformer 的弹性 token 压缩方法官方代码（RTI）**
 
@@ -11,7 +11,7 @@ arXiv 论文 "Elastic Token Compression for Pixel-Space Diffusion Transformers" 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

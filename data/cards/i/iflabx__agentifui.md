@@ -1,6 +1,6 @@
 # iflabx/agentifui
 
-⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/iflabx/agentifui) · [官网](https://www.agentifui.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向企业的 Dify/LangChain 应用统一 Web UI**
 
@@ -11,7 +11,7 @@ AgentifUI 是一个面向企业场景的开源 Agent 前端 UI，服务于已有
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

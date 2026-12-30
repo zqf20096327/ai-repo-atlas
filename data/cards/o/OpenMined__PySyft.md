@@ -1,6 +1,6 @@
 # OpenMined/PySyft
 
-⭐ 10,073 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/OpenMined/PySyft) · [官网](https://www.openmined.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **隐私保护远程数据科学库：在他人服务器上的私有数据上运行计算**
 
@@ -11,7 +11,7 @@ PySyft 让数据科学家提交作业，由数据所有者审核后在私有数�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

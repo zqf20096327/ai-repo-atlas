@@ -1,6 +1,6 @@
 # feyninc/pulpie
 
-⭐ 84 · HTML · Apache-2.0 · 推送 2026-07-01 · [GitHub](https://github.com/feyninc/pulpie) · [官网](https://usefeyn.com/blog/pulpie-pareto-optimal-models-for-cleaning-the-web/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **编码器模型从 HTML 中抽取正文内容并输出 HTML/Markdown**
 
@@ -11,7 +11,7 @@ Python 库，内置基于 EuroBERT 的三个编码器模型（210M/610M/2.1B，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

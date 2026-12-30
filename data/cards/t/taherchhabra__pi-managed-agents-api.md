@@ -1,6 +1,6 @@
 # taherchhabra/pi-managed-agents-api
 
-⭐ 4 · TypeScript · 推送 2026-11-15 · [GitHub](https://github.com/taherchhabra/pi-managed-agents-api) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管托管 agent API：给自己的应用提供可持久会话的 agent 运行时**
 

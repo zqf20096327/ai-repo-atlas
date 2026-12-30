@@ -1,6 +1,6 @@
 # A-coder8/MultipleLinearRegression-HomePrice
 
-⭐ 10 · Python · 推送 2026-09-18 · [GitHub](https://github.com/A-coder8/MultipleLinearRegression-HomePrice) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **初学者练习项目：用多元线性回归预测房价**
 

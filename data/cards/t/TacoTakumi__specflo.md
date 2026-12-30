@@ -1,6 +1,6 @@
 # TacoTakumi/specflo
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/TacoTakumi/specflo) · [官网](https://tacotakumi.github.io/specflo/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI 编码 agent 加规格驱动流程的 Python CLI**
 
@@ -11,7 +11,7 @@ specflo 是一个 Python CLI，附带 skills 与 hooks，为 AI 编码 agent 提
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | NOASSERTION |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Scofy0123/Destiny-job-scout
 
-⭐ 11 · Python · 推送 2026-04-08 · [GitHub](https://github.com/Scofy0123/Destiny-job-scout) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向求职者的 AI 岗位筛选推送工具，对接 Boss直聘与飞书**
 

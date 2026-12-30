@@ -1,6 +1,6 @@
 # Aditya-raghuvanshi19/SpringBoot-0-to-100-Cohort4.0-AI-DevOps
 
-⭐ 35 · Java · 推送 2026-01-25 · [GitHub](https://github.com/Aditya-raghuvanshi19/SpringBoot-0-to-100-Cohort4.0-AI-DevOps) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Spring Boot 后端学习课程仓库：从基础到微服务、DevOps 与 AI 集成**
 

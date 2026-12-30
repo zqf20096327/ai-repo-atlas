@@ -1,6 +1,6 @@
 # jax-ml/jax-tpu-embedding
 
-⭐ 42 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/jax-ml/jax-tpu-embedding) · [官网](https://jax-tpu-embedding.readthedocs.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 JAX 提供 TPU SparseCore 大规模 embedding 加速的库**
 
@@ -11,7 +11,7 @@ JAX SparseCore（jax-tpu-embedding）使 JAX 用户能调用 TPU v5p 及之后�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # lixilinx/psgd_torch
 
-⭐ 209 · Python · 推送 2026-12-04 · [GitHub](https://github.com/lixilinx/psgd_torch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **PSGD 二阶优化器的 PyTorch 实现，供深度学习训练使用**
 

@@ -1,6 +1,6 @@
 # pyg-team/pytorch_geometric
 
-⭐ 24,200 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/pyg-team/pytorch_geometric) · [官网](https://pyg.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给研究者和开发者的 PyTorch 图神经网络训练库**
 
@@ -11,7 +11,7 @@ PyG 是构建在 PyTorch 之上的库，用于编写和训练面向结构化数�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

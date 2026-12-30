@@ -46,12 +46,12 @@ skill-trainer 是一个以 agent 驱动的爬山优化循环：编辑 agent 对 
 ```mermaid
 xychart-beta
     title "shahshrey/skill-trainer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 11（+0）
 
 
 ---

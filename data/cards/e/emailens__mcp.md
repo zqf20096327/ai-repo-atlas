@@ -1,6 +1,6 @@
 # emailens/mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/emailens/mcp) · [官网](https://emailens.dev/mcp) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/emailens/mcp) · [官网](https://emailens.dev/mcp) · 组织维护
 
 **让 AI 编码助手检查邮件兼容性的 MCP server**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "emailens/mcp 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-05", "2026-12-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-05 10 → 2026-12-29 10（+0）
+2026-12-05 10 → 2026-12-30 11（+1）
 
 
 ---

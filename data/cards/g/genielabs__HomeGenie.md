@@ -1,6 +1,6 @@
 # genielabs/HomeGenie
 
-⭐ 462 · JavaScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/genielabs/HomeGenie) · [官网](https://homegenie.it) · 组织维护
+⭐ 462 · JavaScript · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/genielabs/HomeGenie) · [官网](https://homegenie.it) · 组织维护
 
 **本地优先的开源智能家居自动化平台，内置本地 Agentic AI**
 
@@ -47,12 +47,12 @@ HomeGenie 是一个云无关、本地优先的智能家居自动化生态系统�
 ```mermaid
 xychart-beta
     title "genielabs/HomeGenie 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-14", "2026-12-20", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-14", "2026-12-20", "2026-12-22", "2026-12-30"]
     y-axis "stars" 459 --> 464
     line [461, 460, 461, 462, 463, 462, 462]
 ```
 
-2026-11-30 461 → 2026-12-29 462（+1）
+2026-12-01 461 → 2026-12-30 462（+1）
 
 
 ---

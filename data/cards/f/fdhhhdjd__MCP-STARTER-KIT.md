@@ -1,6 +1,6 @@
 # fdhhhdjd/MCP-STARTER-KIT
 
-⭐ 20 · TypeScript · 推送 2026-12-26 · [GitHub](https://github.com/fdhhhdjd/MCP-STARTER-KIT) · [官网](https://codewebkhongkho.com) · 个人维护
+⭐ 20 · TypeScript · 推送 2026-12-28 · [GitHub](https://github.com/fdhhhdjd/MCP-STARTER-KIT) · [官网](https://codewebkhongkho.com) · 个人维护
 
 **为任意项目搭建安全 MCP 服务器的 TypeScript 脚手架**
 
@@ -46,12 +46,12 @@ MCP Starter Kit 是一个项目无关的脚手架，用于为任意后端 API �
 ```mermaid
 xychart-beta
     title "fdhhhdjd/MCP-STARTER-KIT 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-30"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-30 18 → 2026-12-29 20（+2）
+2026-12-01 18 → 2026-12-30 20（+2）
 
 
 ---

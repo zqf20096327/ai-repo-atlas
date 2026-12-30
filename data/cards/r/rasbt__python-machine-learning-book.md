@@ -1,6 +1,6 @@
 # rasbt/python-machine-learning-book
 
-⭐ 12,688 · Jupyter Notebook · MIT · 推送 2026-07-18 · [GitHub](https://github.com/rasbt/python-machine-learning-book) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **《Python Machine Learning》(第1版)一书的配套代码与资料仓库**
 
@@ -11,7 +11,7 @@ Sebastian Raschka 所著《Python Machine Learning》第1版（Packt，2015年9�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

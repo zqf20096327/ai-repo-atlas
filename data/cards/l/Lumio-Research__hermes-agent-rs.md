@@ -1,6 +1,6 @@
 # Lumio-Research/hermes-agent-rs
 
-⭐ 115 · Rust · MIT · 推送 2026-07-08 · [GitHub](https://github.com/Lumio-Research/hermes-agent-rs) · [官网](https://github.com/Lumio-Research/hermes-agent-rust#readme) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Rust 单二进制自进化 AI agent，接 10 家 LLM、30+ 工具**
 
@@ -11,7 +11,7 @@ Nous Research Hermes Agent 的 Rust 重写版：以单一静态二进制（约 1
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

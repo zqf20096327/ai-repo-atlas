@@ -1,6 +1,6 @@
 # rnikitin/QuantNavigator
 
-⭐ 240 · MIT · 推送 2026-11-14 · [GitHub](https://github.com/rnikitin/QuantNavigator) · 个人维护
+⭐ 241 · MIT · 推送 2026-11-14 · [GitHub](https://github.com/rnikitin/QuantNavigator) · 个人维护
 
 **规划中的量化研究工作台：用编码 agent 做可回溯的实验**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rnikitin/QuantNavigator 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 239 --> 241
-    line [240, 240]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 239 --> 242
+    line [240, 241]
 ```
 
-2026-11-30 240 → 2026-12-29 240（+0）
+2026-12-01 240 → 2026-12-30 241（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # tetsuo-ai/agenc-core
 
-⭐ 150 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tetsuo-ai/agenc-core) · [官网](https://get.agenc.ag) · 组织维护
+⭐ 149 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tetsuo-ai/agenc-core) · [官网](https://get.agenc.ag) · 组织维护
 
 **终端编码 agent CLI：接任意模型做规划、工具调用与自查**
 
@@ -46,12 +46,12 @@ TypeScript 编写的终端编码 agent，实现 `agenc` CLI：launcher 启动本
 ```mermaid
 xychart-beta
     title "tetsuo-ai/agenc-core 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-21", "2026-12-30"]
     y-axis "stars" 146 --> 151
-    line [147, 148, 147, 148, 149, 150, 150]
+    line [147, 148, 147, 148, 149, 150, 149]
 ```
 
-2026-11-30 147 → 2026-12-29 150（+3）
+2026-12-01 147 → 2026-12-30 149（+2）
 
 
 ---

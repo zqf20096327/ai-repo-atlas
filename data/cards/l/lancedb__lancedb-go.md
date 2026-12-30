@@ -1,6 +1,6 @@
 # lancedb/lancedb-go
 
-⭐ 64 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/lancedb/lancedb-go) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LanceDB 的纯 Go 绑定 SDK，供 Go 开发者接入向量数据库**
 
@@ -11,7 +11,7 @@ LanceDB 的纯 Go 语言的 SDK 绑定：运行时加载已发布的 lancedb-c �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

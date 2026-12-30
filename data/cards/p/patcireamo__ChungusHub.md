@@ -1,6 +1,6 @@
 # patcireamo/ChungusHub
 
-⭐ 43 · TypeScript · AGPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/patcireamo/ChungusHub) · [官网](https://chungushub.mintlify.app/) · 个人维护
+⭐ 44 · TypeScript · AGPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/patcireamo/ChungusHub) · [官网](https://chungushub.mintlify.app/) · 个人维护
 
 **本地优先的 SillyTavern 格式角色扮演 LLM 前端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "patcireamo/ChungusHub 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 41 --> 44
-    line [42, 43, 43]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-30"]
+    y-axis "stars" 41 --> 45
+    line [42, 43, 44]
 ```
 
-2026-11-30 42 → 2026-12-29 43（+1）
+2026-12-01 42 → 2026-12-30 44（+2）
 
 
 ---

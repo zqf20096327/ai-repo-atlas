@@ -1,6 +1,6 @@
 # mrrrrrrrrp/quill-inkling
 
-⭐ 7 · C++ · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/mrrrrrrrrp/quill-inkling) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Windows+NVIDIA 的 Inkling 2 Mini 本地推理引擎与安装器**
 
@@ -11,7 +11,7 @@ quill 是一个用 C++/CUDA 编写的推理引擎，专门服务于单一模型 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

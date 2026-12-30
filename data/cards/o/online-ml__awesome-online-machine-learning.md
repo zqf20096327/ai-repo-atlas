@@ -1,6 +1,6 @@
 # online-ml/awesome-online-machine-learning
 
-⭐ 637 · CC0-1.0 · 推送 2026-09-26 · [GitHub](https://github.com/online-ml/awesome-online-machine-learning) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在线机器学习资源策展清单：课程/软件/论文聚合**
 
@@ -11,7 +11,7 @@ Awesome 系列的在线机器学习（online machine learning）资源清单：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

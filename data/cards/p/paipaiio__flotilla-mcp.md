@@ -1,6 +1,6 @@
 # paipaiio/flotilla-mcp
 
-⭐ 25 · TypeScript · AGPL-3.0 · 推送 2026-10-16 · [GitHub](https://github.com/paipaiio/flotilla-mcp) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **MCP 服务器：让 AI agent 批量安全管理多台 SSH 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

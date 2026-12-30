@@ -1,6 +1,6 @@
 # LdDl/gan-go
 
-⭐ 87 · Go · 推送 2026-08-19 · [GitHub](https://github.com/LdDl/gan-go) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Go 语言 GAN 示例库：用 Gorgonia 构建生成对抗网络**
 

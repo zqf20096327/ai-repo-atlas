@@ -1,6 +1,6 @@
 # MAz-Codes/Fragmenta
 
-⭐ 79 · JavaScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/MAz-Codes/Fragmenta) · [官网](https://misaghazimi.com/fragmenta) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给音乐人的桌面端文本到音频扩散模型工作台**
 
@@ -11,7 +11,7 @@ Fragmenta 是面向音乐人的开源桌面应用，覆盖文本到音频生成�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

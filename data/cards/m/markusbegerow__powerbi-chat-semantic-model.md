@@ -45,12 +45,12 @@ Electron 桌面应用，作为 Power BI External Tool 集成：通过 XMLA 端�
 ```mermaid
 xychart-beta
     title "markusbegerow/powerbi-chat-semantic-model 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-30 21（+0）
 
 
 ---

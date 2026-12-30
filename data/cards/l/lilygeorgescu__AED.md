@@ -1,6 +1,6 @@
 # lilygeorgescu/AED
 
-⭐ 34 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/lilygeorgescu/AED) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **视频异常事件检测论文的官方代码申请仓库**
 
@@ -11,7 +11,7 @@ TPAMI 2022 论文《A Background-Agnostic Framework with Adversarial Training fo
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

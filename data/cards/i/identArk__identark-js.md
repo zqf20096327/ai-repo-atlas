@@ -1,6 +1,6 @@
 # identArk/identark-js
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/identArk/identark-js) · [官网](https://identark.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **零密钥 Agent 执行的 TypeScript SDK：经网关路由 LLM 调用**
 
@@ -11,7 +11,7 @@ TypeScript SDK，定义 AgentGateway 接口用于构建不持有密钥与状态�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

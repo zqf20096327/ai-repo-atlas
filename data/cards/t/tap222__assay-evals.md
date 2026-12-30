@@ -1,6 +1,6 @@
 # tap222/assay-evals
 
-⭐ 23 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/tap222/assay-evals) · [官网](https://docai-eval.vercel.app) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/tap222/assay-evals) · [官网](https://docai-eval.vercel.app) · 个人维护
 
 **AI 应用与 agent 的行为回归测试工具库**
 
@@ -47,12 +47,12 @@ Assay 提供 AI 应用与 agent 的行为回归测试：Python 侧为 pytest 插
 ```mermaid
 xychart-beta
     title "tap222/assay-evals 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 21 --> 24
+    line [23, 22]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-30 22（-1）
 
 
 ---

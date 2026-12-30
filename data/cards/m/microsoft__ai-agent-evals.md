@@ -1,6 +1,6 @@
 # microsoft/ai-agent-evals
 
-⭐ 110 · Python · MIT · 推送 2026-05-20 · [GitHub](https://github.com/microsoft/ai-agent-evals) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 CI/CD 中离线评测 Microsoft Foundry AI Agent 的 GitHub Action**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

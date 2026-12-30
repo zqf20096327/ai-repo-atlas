@@ -1,6 +1,6 @@
 # GeneploreAI/gibberifier
 
-⭐ 125 · HTML · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/GeneploreAI/gibberifier) · [官网](https://gibberifier.com) · 个人维护
+⭐ 123 · HTML · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/GeneploreAI/gibberifier) · [官网](https://gibberifier.com) · 个人维护
 
 **用零宽 Unicode 字符使文本干扰 LLM 处理的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GeneploreAI/gibberifier 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 123 --> 126
-    line [124, 125, 125]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-30"]
+    y-axis "stars" 122 --> 126
+    line [124, 125, 123]
 ```
 
-2026-11-30 124 → 2026-12-29 125（+1）
+2026-12-01 124 → 2026-12-30 123（-1）
 
 
 ---

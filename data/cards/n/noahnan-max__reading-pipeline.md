@@ -1,6 +1,6 @@
 # noahnan-max/reading-pipeline
 
-⭐ 11 · MIT · 推送 2026-05-14 · [GitHub](https://github.com/noahnan-max/reading-pipeline) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **供 AI agent 使用的五层书籍蒸馏技能：把书沉淀为可复用知识库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

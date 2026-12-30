@@ -1,6 +1,6 @@
 # cjerzak/LinkOrgs-software
 
-⭐ 17 · R · MIT · 推送 2026-07-13 · [GitHub](https://github.com/cjerzak/LinkOrgs-software) · [官网](https://doi.org/10.1017/psrm.2024.55) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 语言组织名记录链接包：用 5 亿条 LinkedIn 开放协作记录做匹配**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

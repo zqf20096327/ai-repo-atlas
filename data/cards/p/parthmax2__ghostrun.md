@@ -1,6 +1,6 @@
 # parthmax2/ghostrun
 
-⭐ 27 · Python · MIT · 推送 2026-08-29 · [GitHub](https://github.com/parthmax2/ghostrun) · [官网](https://ghostrun.parthmax.tech) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/parthmax2/ghostrun) · [官网](https://ghostrun.parthmax.tech) · 个人维护
 
 **面向 AI 应用的 pytest 测试与提示优化工具，离线免费**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "parthmax2/ghostrun 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-30 27（+0）
 
 
 ---

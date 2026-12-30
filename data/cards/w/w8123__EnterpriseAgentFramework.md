@@ -1,6 +1,6 @@
 # w8123/EnterpriseAgentFramework
 
-⭐ 1,137 · Java · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/w8123/EnterpriseAgentFramework) · [官网](https://reachai.w8123.com:9443/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **让企业业务系统快速接入 AI 智能体的开发底座**
 
@@ -11,7 +11,7 @@ ReachAI 是面向 ERP、CRM、OA、eHR 等已有业务系统的企业级智能�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

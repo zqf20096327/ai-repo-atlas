@@ -1,6 +1,6 @@
 # Viy1204/recruiting-copilot
 
-⭐ 156 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Viy1204/recruiting-copilot) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 HR 和猎头的 AI 招聘工作流：寻源、初筛到台账**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

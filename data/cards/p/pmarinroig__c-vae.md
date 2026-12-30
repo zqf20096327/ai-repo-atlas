@@ -1,6 +1,6 @@
 # pmarinroig/c-vae
 
-⭐ 24 · C · 推送 2026-01-19 · [GitHub](https://github.com/pmarinroig/c-vae) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **纯 C 实现的卷积 VAE，用 Minecraft 贴图训练并生成图像**
 

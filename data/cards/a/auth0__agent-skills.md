@@ -1,6 +1,6 @@
 # auth0/agent-skills
 
-⭐ 62 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/auth0/agent-skills) · 组织维护
+⭐ 63 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/auth0/agent-skills) · 组织维护
 
 **给 AI 编码助手装上 Auth0 认证实现技能包**
 
@@ -46,12 +46,12 @@ Auth0 官方发布的 Agent Skills 技能包，供 Claude Code、Cursor、Codex�
 ```mermaid
 xychart-beta
     title "auth0/agent-skills 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-20", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 58 --> 63
-    line [59, 60, 61, 62, 62]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-20", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 58 --> 64
+    line [59, 60, 61, 62, 63]
 ```
 
-2026-11-30 59 → 2026-12-29 62（+3）
+2026-12-01 59 → 2026-12-30 63（+4）
 
 
 ---

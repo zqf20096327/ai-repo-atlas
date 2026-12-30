@@ -1,6 +1,6 @@
 # ray-project/enhancements
 
-⭐ 68 · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ray-project/enhancements) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Ray 项目的功能提案（REP）流程与决策跟踪仓库**
 
@@ -11,7 +11,7 @@ Ray 项目的治理类仓库，跟踪 Ray Enhancement Proposals（REP）：提�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # nubiia-dev/mcp-pipedrive
 
-⭐ 12 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/nubiia-dev/mcp-pipedrive) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/nubiia-dev/mcp-pipedrive) · 组织维护
 
 **面向 Claude 的 Pipedrive CRM MCP 服务器：307 个工具覆盖全 API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nubiia-dev/mcp-pipedrive 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # uncomplicate/deep-diamond
 
-⭐ 467 · Clojure · EPL-1.0 · 推送 2026-08-19 · [GitHub](https://github.com/uncomplicate/deep-diamond) · [官网](https://aiprobook.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Clojure 张量与神经网络计算库，支持 CPU/GPU**
 
@@ -11,7 +11,7 @@ Deep Diamond 是基于 Clojure 的张量与神经网络计算库，底层调用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | EPL-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

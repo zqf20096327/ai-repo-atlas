@@ -1,6 +1,6 @@
 # xmindflow/Awesome_Mamba
 
-⭐ 271 · MIT · 推送 2026-11-21 · [GitHub](https://github.com/xmindflow/Awesome_Mamba) · 组织维护
+⭐ 272 · MIT · 推送 2026-11-21 · [GitHub](https://github.com/xmindflow/Awesome_Mamba) · 组织维护
 
 **医学图像分析领域的 Mamba 状态空间模型论文集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xmindflow/Awesome_Mamba 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 270 --> 272
-    line [271, 271]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 270 --> 273
+    line [271, 272]
 ```
 
-2026-11-30 271 → 2026-12-29 271（+0）
+2026-12-01 271 → 2026-12-30 272（+1）
 
 
 ---

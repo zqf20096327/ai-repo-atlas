@@ -1,6 +1,6 @@
 # huggingface/wikirace-llms
 
-⭐ 27 · TypeScript · 推送 2026-10-22 · [GitHub](https://github.com/huggingface/wikirace-llms) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **与 LLM 竞速 Wikirace 的 Hugging Face Space 演示**
 

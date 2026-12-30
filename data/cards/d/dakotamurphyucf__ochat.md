@@ -46,12 +46,12 @@ Ochat 让用户以文本文件（ChatMD 格式）定义 AI agent——包含指�
 ```mermaid
 xychart-beta
     title "dakotamurphyucf/ochat 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-30 31（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ItsSNOWMOBILE/aftertake
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ItsSNOWMOBILE/aftertake) · [官网](https://itssnowmobile.github.io/aftertake/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在本地 GPU 上生成、重铸与剪辑视频的开源 AI 视频工作室**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

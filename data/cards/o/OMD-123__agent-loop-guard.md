@@ -1,6 +1,6 @@
 # OMD-123/agent-loop-guard
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/OMD-123/agent-loop-guard) · [官网](https://github.com/OMD-123/agent-loop-guard#readme) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/OMD-123/agent-loop-guard) · [官网](https://github.com/OMD-123/agent-loop-guard#readme) · 个人维护
 
 **给 AI agent 的零依赖防护栏库：拦截死循环、注入与幻觉**
 
@@ -46,12 +46,12 @@ TypeScript 编写的确定性安全代理层，插在 agent 与工具之间：�
 ```mermaid
 xychart-beta
     title "OMD-123/agent-loop-guard 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 14 --> 18
+    line [15, 17]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-30 17（+2）
 
 
 ---

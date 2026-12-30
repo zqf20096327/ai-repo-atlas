@@ -1,6 +1,6 @@
 # nadeemlab/ImPartial
 
-⭐ 48 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/nadeemlab/ImPartial) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **病理图像细胞分割框架：稀疏涂鸦标注下交互式深度学习分割**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

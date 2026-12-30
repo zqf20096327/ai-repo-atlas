@@ -1,6 +1,6 @@
 # MickyasTA/DRL_robot_navigation_ros2
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-07-12 · [GitHub](https://github.com/MickyasTA/DRL_robot_navigation_ros2) · [官网](https://www.youtube.com/watch?v=IRASuKMiOvw&t=5s) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ROS 2 机器人自主导航避障项目：TD3 强化学习驱动移动机器人**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

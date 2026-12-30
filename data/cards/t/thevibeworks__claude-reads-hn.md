@@ -1,6 +1,6 @@
 # thevibeworks/claude-reads-hn
 
-⭐ 18 · HTML · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/thevibeworks/claude-reads-hn) · [官网](https://thevibeworks.github.io/claude-reads-hn) · 组织维护
+⭐ 18 · HTML · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/thevibeworks/claude-reads-hn) · [官网](https://thevibeworks.github.io/claude-reads-hn) · 组织维护
 
 **用 Claude 每日 4 次读 Hacker News 并生成辣评摘要**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thevibeworks/claude-reads-hn 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-30 18（+0）
 
 
 ---

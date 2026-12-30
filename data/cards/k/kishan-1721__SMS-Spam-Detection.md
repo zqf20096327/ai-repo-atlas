@@ -1,6 +1,6 @@
 # kishan-1721/SMS-Spam-Detection
 
-⭐ 11 · Jupyter Notebook · 推送 2026-10-22 · [GitHub](https://github.com/kishan-1721/SMS-Spam-Detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **SMS 垃圾短信分类项目：TF-IDF+监督学习判别 spam/ham**
 

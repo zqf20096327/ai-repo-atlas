@@ -1,6 +1,6 @@
 # DHT-AI-Studio/RAPTOR
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/DHT-AI-Studio/RAPTOR) · 组织维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/DHT-AI-Studio/RAPTOR) · 组织维护
 
 **面向开发者的多模态 Agent 应用运行时框架**
 
@@ -47,12 +47,12 @@ RAPTOR（代号 Aigle）是由 DHT Solutions 团队开发的开源多模态 AI �
 ```mermaid
 xychart-beta
     title "DHT-AI-Studio/RAPTOR 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-13", "2026-12-30"]
     y-axis "stars" 22 --> 25
     line [23, 24, 23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-30 23（+0）
 
 
 ---

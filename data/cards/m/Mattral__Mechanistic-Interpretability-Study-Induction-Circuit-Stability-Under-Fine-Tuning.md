@@ -1,6 +1,6 @@
 # Mattral/Mechanistic-Interpretability-Study-Induction-Circuit-Stability-Under-Fine-Tuning
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-07-15 · [GitHub](https://github.com/Mattral/Mechanistic-Interpretability-Study-Induction-Circuit-Stability-Under-Fine-Tuning) · [官网](https://huggingface.co/spaces/Mattral/induction-circuit-stability) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **研究论文仓库：追踪微调下归纳头电路的稳定性变化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

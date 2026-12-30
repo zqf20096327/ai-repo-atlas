@@ -1,6 +1,6 @@
 # microsoft/markitdown
 
-⭐ 204,820 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/microsoft/markitdown) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **将各类文件与 Office 文档转换为 Markdown 的 Python 工具**
 
@@ -11,7 +11,7 @@ MarkItDown 是微软出品的轻量 Python 工具，将 PDF、PowerPoint、Word�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

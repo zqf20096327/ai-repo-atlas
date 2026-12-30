@@ -1,6 +1,6 @@
 # arefbhrn/IRDebitCardScanner
 
-⭐ 20 · Kotlin · 推送 2026-02-23 · [GitHub](https://github.com/arefbhrn/IRDebitCardScanner) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Android 库：实时扫描伊朗借记卡卡号并校验**
 

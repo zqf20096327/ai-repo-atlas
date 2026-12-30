@@ -1,6 +1,6 @@
 # maosika-ai/reshot
 
-⭐ 152 · Python · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/maosika-ai/reshot) · [官网](https://www.maosika.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **把参考视频转成深度图/骨架/边缘线控制视频，供AI视频模型复刻运镜动作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

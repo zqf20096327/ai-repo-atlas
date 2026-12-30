@@ -1,6 +1,6 @@
 # danielkov/agentkit
 
-⭐ 12 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/danielkov/agentkit) · [官网](https://danielkov.github.io/agentkit/) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/danielkov/agentkit) · [官网](https://danielkov.github.io/agentkit/) · 个人维护
 
 **Rust 的 LLM agent 应用构建工具包：编码代理、CLI 助手、多代理工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "danielkov/agentkit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 12（+0）
 
 
 ---

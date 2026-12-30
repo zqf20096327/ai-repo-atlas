@@ -1,6 +1,6 @@
 # OpenCoworkAI/open-cowork
 
-⭐ 2,326 · TypeScript · MIT · 推送 2026-10-20 · [GitHub](https://github.com/OpenCoworkAI/open-cowork) · [官网](https://github.com/OpenCoworkAI/open-cowork) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **普通用户可一键安装的 AI agent 桌面应用（Win/macOS）**
 
@@ -11,7 +11,7 @@ Electron 桌面应用，将 Claude、OpenAI 兼容 API、GLM 等模型封装进�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

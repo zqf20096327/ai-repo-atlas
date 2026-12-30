@@ -1,6 +1,6 @@
 # hawerjamon/graphify
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/hawerjamon/graphify) · [官网](https://hawerjamon.github.io/graphify/) · 个人维护
+⭐ 209 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/hawerjamon/graphify) · [官网](https://hawerjamon.github.io/graphify/) · 个人维护
 
 **把代码库与文档转成可查询知识图谱的工具**
 
@@ -45,12 +45,12 @@ graphify 读取代码、PDF、markdown、截图、图表甚至白板照片，将
 ```mermaid
 xychart-beta
     title "hawerjamon/graphify 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 0 --> 228
+    line [13, 209]
 ```
 
-2026-12-28 13 → 2026-12-29 13（+0）
+2026-12-28 13 → 2026-12-30 209（+196）
 
 
 ---

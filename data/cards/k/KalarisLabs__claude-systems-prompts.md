@@ -1,6 +1,6 @@
 # KalarisLabs/claude-systems-prompts
 
-⭐ 246 · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/KalarisLabs/claude-systems-prompts) · 个人维护
+⭐ 247 · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/KalarisLabs/claude-systems-prompts) · 个人维护
 
 **Anthropic 官方 Claude 系统提示词存档库（23 个模型）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "KalarisLabs/claude-systems-prompts 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 239 --> 247
-    line [240, 242, 243, 244, 245, 244, 245, 246, 246]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 239 --> 248
+    line [240, 242, 243, 244, 245, 244, 245, 246, 247]
 ```
 
-2026-11-30 240 → 2026-12-29 246（+6）
+2026-12-01 240 → 2026-12-30 247（+7）
 
 
 ---

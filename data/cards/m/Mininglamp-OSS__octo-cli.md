@@ -1,6 +1,6 @@
 # Mininglamp-OSS/octo-cli
 
-⭐ 924 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Mininglamp-OSS/octo-cli) · [官网](https://pkg.go.dev/github.com/Mininglamp-OSS/octo-cli) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **供 AI Agent 通过 exec 调用的元数据驱动 REST CLI 客户端**
 
@@ -11,7 +11,7 @@ Octo 生态的命令行客户端，面向 AI Agent 运行时（OpenClaw、Claude
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

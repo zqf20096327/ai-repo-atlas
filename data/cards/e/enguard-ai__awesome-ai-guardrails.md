@@ -1,6 +1,6 @@
 # enguard-ai/awesome-ai-guardrails
 
-⭐ 122 · Python · Apache-2.0 · 推送 2026-07-30 · [GitHub](https://github.com/enguard-ai/awesome-ai-guardrails) · [官网](https://huggingface.co/collections/enguard/) · 组织维护
+⭐ 123 · Python · Apache-2.0 · 推送 2026-07-30 · [GitHub](https://github.com/enguard-ai/awesome-ai-guardrails) · [官网](https://huggingface.co/collections/enguard/) · 组织维护
 
 **AI 防护栏资源策展清单：分类收录模型、工具与数据集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "enguard-ai/awesome-ai-guardrails 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-25", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-25", "2026-12-28", "2026-12-30"]
     y-axis "stars" 120 --> 124
-    line [121, 122, 123, 122, 122]
+    line [121, 122, 123, 122, 123]
 ```
 
-2026-11-30 121 → 2026-12-29 122（+1）
+2026-12-01 121 → 2026-12-30 123（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ccao-data/model-res-avm
 
-⭐ 74 · R · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ccao-data/model-res-avm) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **库克县住宅房产批量评估模型：用 ML 生成估定价值**
 
@@ -11,7 +11,7 @@ Cook County 评估官办公室的住宅再评估模型（AVM）仓库：基于�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # rishabhmisra/Product-Catalog-Size-Recommendation-Framework
 
-⭐ 25 · Jupyter Notebook · 推送 2026-12-27 · [GitHub](https://github.com/rishabhmisra/Product-Catalog-Size-Recommendation-Framework) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向电商顾客的服装尺码推荐框架**
 

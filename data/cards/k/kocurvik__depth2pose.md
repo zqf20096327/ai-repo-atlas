@@ -1,6 +1,6 @@
 # kocurvik/depth2pose
 
-⭐ 11 · Python · 推送 2026-11-18 · [GitHub](https://github.com/kocurvik/depth2pose) · [官网](https://kocurvik.github.io/depth2pose/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **科研评测基准：无需深度真值即可评估单目深度估计模型**
 

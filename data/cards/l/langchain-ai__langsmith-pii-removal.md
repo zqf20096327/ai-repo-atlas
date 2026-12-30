@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-pii-removal
 
-⭐ 15 · Jupyter Notebook · 推送 2026-04-21 · [GitHub](https://github.com/langchain-ai/langsmith-pii-removal) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LangSmith 追踪中脱敏 PII 的示例演示仓库**
 

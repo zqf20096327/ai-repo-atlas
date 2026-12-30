@@ -1,6 +1,6 @@
 # hashedgrey/Sparrow-x
 
-⭐ 12 · Java · MIT · 推送 2026-11-25 · [GitHub](https://github.com/hashedgrey/Sparrow-x) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向工程组织的内部知识问答与 agent 调查平台**
 
@@ -11,7 +11,7 @@ SparrowX 是面向工程组织的内部知识与 agent 调查平台，从公司�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # b-data/jupyterlab-python-docker-stack
 
-⭐ 41 · Dockerfile · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/b-data/jupyterlab-python-docker-stack) · [官网](https://gitlab.com/b-data/jupyterlab/python/docker-stack) · 组织维护
+⭐ 41 · Dockerfile · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/b-data/jupyterlab-python-docker-stack) · [官网](https://gitlab.com/b-data/jupyterlab/python/docker-stack) · 组织维护
 
 **多架构 JupyterLab Python Docker 镜像：开箱即用的数据科学环境**
 
@@ -47,12 +47,12 @@ b-data 维护的多架构（linux/amd64、linux/arm64/v8）JupyterLab Python Doc
 ```mermaid
 xychart-beta
     title "b-data/jupyterlab-python-docker-stack 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-30 41（+0）
 
 
 ---

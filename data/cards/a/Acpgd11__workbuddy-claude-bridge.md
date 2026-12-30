@@ -1,6 +1,6 @@
 # Acpgd11/workbuddy-claude-bridge
 
-⭐ 10 · TypeScript · MIT · 推送 2026-09-28 · [GitHub](https://github.com/Acpgd11/workbuddy-claude-bridge) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-09-28 · [GitHub](https://github.com/Acpgd11/workbuddy-claude-bridge) · 个人维护 · 中文 README
 
 **把 WorkBuddy 账号额度接入 Claude Code/桌面端的本地反代网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Acpgd11/workbuddy-claude-bridge 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 3 --> 11
-    line [4, 10, 10]
+    x-axis ["2026-10-28", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 3 --> 12
+    line [4, 10, 11]
 ```
 
-2026-10-28 4 → 2026-12-29 10（+6）
+2026-10-28 4 → 2026-12-30 11（+7）
 
 
 ---

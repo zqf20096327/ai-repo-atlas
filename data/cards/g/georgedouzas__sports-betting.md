@@ -1,6 +1,6 @@
 # georgedouzas/sports-betting
 
-⭐ 881 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/georgedouzas/sports-betting) · [官网](https://georgedouzas.github.io/sports-betting) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **体育博彩建模工具库：构建、回测与执行投注策略**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

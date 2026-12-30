@@ -1,6 +1,6 @@
 # NiobiumInc/niobium-skills
 
-⭐ 14 · C++ · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/NiobiumInc/niobium-skills) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **引导 AI 编码代理构建 FHE 隐私计算应用的技能包**
 
@@ -11,7 +11,7 @@ Niobium 发布的 Agent Skills 格式（SKILL.md）技能集合，核心技能 f
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

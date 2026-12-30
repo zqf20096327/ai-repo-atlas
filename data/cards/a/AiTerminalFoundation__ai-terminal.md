@@ -1,6 +1,6 @@
 # AiTerminalFoundation/ai-terminal
 
-⭐ 151 · Rust · 推送 2026-05-09 · [GitHub](https://github.com/AiTerminalFoundation/ai-terminal) · [官网](https://ai-terminal.dev/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **集成 AI 助手的跨平台终端应用（Tauri+Angular）**
 

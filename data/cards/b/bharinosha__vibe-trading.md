@@ -1,6 +1,6 @@
 # bharinosha/vibe-trading
 
-⭐ 157 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/bharinosha/vibe-trading) · [官网](https://bharinosha.github.io/vibe-trading/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为独立投资者提供多角色 AI 交易研究工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

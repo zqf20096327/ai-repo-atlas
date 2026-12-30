@@ -1,6 +1,6 @@
 # john-rocky/hf-to-litertlm
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/john-rocky/hf-to-litertlm) · [官网](https://john-rocky.github.io/) · 个人维护
+⭐ 33 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/john-rocky/hf-to-litertlm) · [官网](https://john-rocky.github.io/) · 个人维护
 
 **把 Hugging Face 开源 LLM/VLM 转换为端侧 LiteRT-LM 文件的转换器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "john-rocky/hf-to-litertlm 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-30"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-11-30 32 → 2026-12-29 33（+1）
+2026-12-01 32 → 2026-12-30 33（+1）
 
 
 ---

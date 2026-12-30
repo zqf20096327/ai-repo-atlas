@@ -1,6 +1,6 @@
 # zoli333/Center-Loss
 
-⭐ 14 · Python · 推送 2026-12-09 · [GitHub](https://github.com/zoli333/Center-Loss) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **复现 Center Loss 论文的 PyTorch 实现**
 

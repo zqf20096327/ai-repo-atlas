@@ -1,6 +1,6 @@
 # PCDCK/ozon-mcp
 
-⭐ 29 · Python · MIT · 推送 2026-04-17 · [GitHub](https://github.com/PCDCK/ozon-mcp) · [官网](https://github.com/PCDCK/ozon-mcp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **连接 AI 代理与 Ozon 卖家后台的 MCP 服务器（15 个工具）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

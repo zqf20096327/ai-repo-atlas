@@ -1,6 +1,6 @@
 # NVIDIA/auto-ontology-eval
 
-⭐ 271 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/NVIDIA/auto-ontology-eval) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **衡量 Auto-Ontology 本体对 text-to-SQL 准确率提升的评测工具包**
 
@@ -11,7 +11,7 @@ NVIDIA 发布的 text-to-SQL 评测工具包，围绕 Auto-Ontology 本体做对
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

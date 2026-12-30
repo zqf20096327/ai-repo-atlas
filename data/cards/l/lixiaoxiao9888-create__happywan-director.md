@@ -1,6 +1,6 @@
 # lixiaoxiao9888-create/happywan-director
 
-⭐ 16 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lixiaoxiao9888-create/happywan-director) · 个人维护 · 中文 README
+⭐ 30 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lixiaoxiao9888-create/happywan-director) · 个人维护 · 中文 README
 
 **面向阿里 HappyWan 的纯分镜与视频提示词导演 Agent Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lixiaoxiao9888-create/happywan-director 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 5 --> 17
-    line [6, 9, 16, 16]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 4 --> 32
+    line [6, 9, 16, 30]
 ```
 
-2026-12-26 6 → 2026-12-29 16（+10）
+2026-12-26 6 → 2026-12-30 30（+24）
 
 
 ---

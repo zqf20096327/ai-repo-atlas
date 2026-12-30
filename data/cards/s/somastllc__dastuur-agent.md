@@ -1,6 +1,6 @@
 # somastllc/dastuur-agent
 
-⭐ 24 · TypeScript · 推送 2026-02-06 · [GitHub](https://github.com/somastllc/dastuur-agent) · [官网](https://dastuur.omartood.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **索马里临时宪法问答助手：用索马里语自然语言查询宪法条文**
 

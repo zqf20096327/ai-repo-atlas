@@ -1,6 +1,6 @@
 # YashBhadange2006/TinyAI
 
-⭐ 56 · Kotlin · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/YashBhadange2006/TinyAI) · 个人维护
+⭐ 57 · Kotlin · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/YashBhadange2006/TinyAI) · 个人维护
 
 **Android 端完全离线运行本地 LLM 的聊天应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YashBhadange2006/TinyAI 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-19", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 52 --> 57
-    line [53, 54, 55, 56, 56]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-19", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 52 --> 58
+    line [53, 54, 55, 56, 57]
 ```
 
-2026-11-30 53 → 2026-12-29 56（+3）
+2026-12-01 53 → 2026-12-30 57（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Meet-Miyani/compose-skill
 
-⭐ 312 · Shell · MIT · 推送 2026-11-08 · [GitHub](https://github.com/Meet-Miyani/compose-skill) · [官网](https://compose.avinya.dev) · 个人维护
+⭐ 313 · Shell · MIT · 推送 2026-11-08 · [GitHub](https://github.com/Meet-Miyani/compose-skill) · [官网](https://compose.avinya.dev) · 个人维护
 
 **给 AI 编码代理的 Jetpack Compose 技能包，统一代码风格**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Meet-Miyani/compose-skill 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-10", "2026-12-20", "2026-12-22", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 305 --> 313
-    line [306, 307, 308, 309, 310, 312, 312]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-10", "2026-12-20", "2026-12-22", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 305 --> 314
+    line [306, 307, 308, 309, 310, 312, 313]
 ```
 
-2026-11-30 306 → 2026-12-29 312（+6）
+2026-12-01 306 → 2026-12-30 313（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hyr1sky/TheGrandQuiz
 
-⭐ 58 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/Hyr1sky/TheGrandQuiz) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **考核驱动的本地个人学习 Agent：材料入库、对话、逐题考核与薄弱点复考**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

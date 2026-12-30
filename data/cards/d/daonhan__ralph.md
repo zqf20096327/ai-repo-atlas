@@ -1,6 +1,6 @@
 # daonhan/ralph
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/daonhan/ralph) · [官网](https://www.npmjs.com/package/@daonhan/ralph) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/daonhan/ralph) · [官网](https://www.npmjs.com/package/@daonhan/ralph) · 个人维护
 
 **在 Docker 沙箱中循环运行 Claude Code/Codex 直至计划或 issue 完成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "daonhan/ralph 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-30 23（+0）
 
 
 ---

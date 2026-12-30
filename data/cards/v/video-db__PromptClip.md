@@ -1,6 +1,6 @@
 # video-db/PromptClip
 
-⭐ 183 · Jupyter Notebook · MIT · 推送 2026-12-23 · [GitHub](https://github.com/video-db/PromptClip) · [官网](https://docs.videodb.io/build-with-videodb-35) · 组织维护
+⭐ 183 · Jupyter Notebook · MIT · 推送 2026-12-29 · [GitHub](https://github.com/video-db/PromptClip) · [官网](https://docs.videodb.io/build-with-videodb-35) · 组织维护
 
 **让开发者用自然语言提示从视频中生成剪辑片段**
 
@@ -46,12 +46,12 @@ PromptClip 是一个 Python 参考实现：上传本地文件、YouTube、S3 等
 ```mermaid
 xychart-beta
     title "video-db/PromptClip 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-05", "2026-12-24", "2026-12-30"]
     y-axis "stars" 181 --> 184
     line [182, 183, 183]
 ```
 
-2026-12-05 182 → 2026-12-29 183（+1）
+2026-12-05 182 → 2026-12-30 183（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # NEDONION/rag-agent-platform
 
-⭐ 89 · Java · MIT · 推送 2026-08-18 · [GitHub](https://github.com/NEDONION/rag-agent-platform) · [官网](http://39.97.58.27/explore) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自托管 RAG 智能体平台：知识库、Agent 与 MCP 工具统一工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

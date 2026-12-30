@@ -1,6 +1,6 @@
 # zoompilot/jetlink
 
-⭐ 77 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/zoompilot/jetlink) · [官网](https://zoompilot.ai/jetlink) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在外接计算机上运行 openpilot 大驾驶模型的推理引擎**
 
@@ -11,7 +11,7 @@ Jetlink 通过 USB3 将一台计算机连接到 comma 3X/4，在其上运行 ope
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

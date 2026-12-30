@@ -1,6 +1,6 @@
 # alibaba/TinyNeuralNetwork
 
-⭐ 885 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/alibaba/TinyNeuralNetwork) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **深度学习模型压缩框架：剪枝、量化、TFLite 转换，面向边缘部署**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

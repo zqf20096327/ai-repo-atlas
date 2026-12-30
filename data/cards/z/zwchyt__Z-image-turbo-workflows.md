@@ -1,6 +1,6 @@
 # zwchyt/Z-image-turbo-workflows
 
-⭐ 15 · 推送 2026-01-14 · [GitHub](https://github.com/zwchyt/Z-image-turbo-workflows) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Z-Image-Turbo 文生图 ComfyUI 工作流配置与安装指南**
 

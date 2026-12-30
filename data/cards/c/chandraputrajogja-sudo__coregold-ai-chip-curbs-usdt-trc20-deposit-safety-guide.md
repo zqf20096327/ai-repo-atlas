@@ -1,6 +1,6 @@
 # chandraputrajogja-sudo/coregold-ai-chip-curbs-usdt-trc20-deposit-safety-guide
 
-⭐ 4 · 推送 2026-12-23 · [GitHub](https://github.com/chandraputrajogja-sudo/coregold-ai-chip-curbs-usdt-trc20-deposit-safety-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 24 · 推送 2026-12-23 · [GitHub](https://github.com/chandraputrajogja-sudo/coregold-ai-chip-curbs-usdt-trc20-deposit-safety-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向无美银行账户开发者的 CoreGold 虚拟卡 USDT 充值教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chandraputrajogja-sudo/coregold-ai-chip-curbs-usdt-trc20-deposit-safety-guide 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-27", "2026-12-30"]
+    y-axis "stars" 2 --> 26
+    line [4, 24]
 ```
 
-2026-12-27 4 → 2026-12-29 4（+0）
+2026-12-27 4 → 2026-12-30 24（+20）
 
 
 ---

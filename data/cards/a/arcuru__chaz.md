@@ -1,6 +1,6 @@
 # arcuru/chaz
 
-⭐ 69 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/arcuru/chaz) · [官网](https://chaz.is) · 个人维护
+⭐ 69 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/arcuru/chaz) · [官网](https://chaz.is) · 个人维护
 
 **实验性 AI Agent 编排器：终端/脚本/Matrix/Discord 中运行代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "arcuru/chaz 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
     y-axis "stars" 67 --> 70
     line [68, 69, 69]
 ```
 
-2026-11-30 68 → 2026-12-29 69（+1）
+2026-12-01 68 → 2026-12-30 69（+1）
 
 
 ---

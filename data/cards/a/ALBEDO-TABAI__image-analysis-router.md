@@ -1,6 +1,6 @@
 # ALBEDO-TABAI/image-analysis-router
 
-⭐ 15 · Python · 推送 2026-05-15 · [GitHub](https://github.com/ALBEDO-TABAI/image-analysis-router) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **为 OpenAI/Claude 类 agent 提供图像分析分流的本地 Skill**
 

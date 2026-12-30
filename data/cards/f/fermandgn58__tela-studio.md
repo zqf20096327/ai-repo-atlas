@@ -1,6 +1,6 @@
 # fermandgn58/tela-studio
 
-⭐ 3 · HTML · MIT · 推送 2026-12-10 · [GitHub](https://github.com/fermandgn58/tela-studio) · 个人维护
+⭐ 4 · HTML · MIT · 推送 2026-12-10 · [GitHub](https://github.com/fermandgn58/tela-studio) · 个人维护
 
 **为 tela / MiniMax H3 视频生成提供零额外显存占用的 Web 工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fermandgn58/tela-studio 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-24", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-24 3 → 2026-12-29 3（+0）
+2026-12-24 3 → 2026-12-30 4（+1）
 
 
 ---

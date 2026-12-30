@@ -1,6 +1,6 @@
 # sukralia/claude-photo-sorter
 
-⭐ 13 · JavaScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/sukralia/claude-photo-sorter) · [官网](https://github.com/sukralia/claude-photo-sorter) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/sukralia/claude-photo-sorter) · [官网](https://github.com/sukralia/claude-photo-sorter) · 个人维护
 
 **让 Claude 读取本地照片文件夹并自动分类与去重的桌面工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sukralia/claude-photo-sorter 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-14", "2026-12-20", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 7 --> 14
-    line [8, 9, 11, 12, 13, 13]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-14", "2026-12-20", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 7 --> 15
+    line [8, 9, 11, 12, 13, 14]
 ```
 
-2026-11-30 8 → 2026-12-29 13（+5）
+2026-12-01 8 → 2026-12-30 14（+6）
 
 
 ---

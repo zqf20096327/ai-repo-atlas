@@ -1,6 +1,6 @@
 # 8treenet/deeptrade
 
-⭐ 63 · Go · 推送 2026-08-16 · [GitHub](https://github.com/8treenet/deeptrade) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 ETH 期货的 LLM 量化交易系统（Go）**
 

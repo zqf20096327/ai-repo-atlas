@@ -1,6 +1,6 @@
 # NkAntony777/baiduwangpan-cli
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/NkAntony777/baiduwangpan-cli) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 AI Agent 的百度网盘命令行工具，全盘读写免下载**
 
@@ -11,7 +11,7 @@ Node.js 编写的百度网盘 CLI（npm 包 baiduwangpan-cli），提供全盘�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

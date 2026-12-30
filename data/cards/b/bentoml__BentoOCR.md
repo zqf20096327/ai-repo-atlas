@@ -1,6 +1,6 @@
 # bentoml/BentoOCR
 
-⭐ 60 · Python · 推送 2026-12-10 · [GitHub](https://github.com/bentoml/BentoOCR) · [官网](https://bentoml.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **示例项目：把 OCR 模型部署为在线推理 API 端点**
 

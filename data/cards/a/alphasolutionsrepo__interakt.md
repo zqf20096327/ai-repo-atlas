@@ -1,6 +1,6 @@
 # alphasolutionsrepo/interakt
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/alphasolutionsrepo/interakt) · [官网](https://interakt.app) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **网站自托管的 AI 搜索与数据问答系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # 0x4ymn/PROJECT-VATES
 
-⭐ 7 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/0x4ymn/PROJECT-VATES) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/0x4ymn/PROJECT-VATES) · 个人维护
 
 **给漏洞赏金猎人的可复现狩猎装备：知识库+工具+技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0x4ymn/PROJECT-VATES 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-28 7 → 2026-12-29 7（+0）
+2026-12-28 7 → 2026-12-30 7（+0）
 
 
 ---

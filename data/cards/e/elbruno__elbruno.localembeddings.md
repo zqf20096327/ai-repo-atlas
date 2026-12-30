@@ -1,6 +1,6 @@
 # elbruno/elbruno.localembeddings
 
-⭐ 47 · C# · MIT · 推送 2026-11-18 · [GitHub](https://github.com/elbruno/elbruno.localembeddings) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 .NET 开发者的本地 ONNX 文本嵌入生成库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

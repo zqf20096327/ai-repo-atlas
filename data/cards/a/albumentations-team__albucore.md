@@ -1,6 +1,6 @@
 # albumentations-team/albucore
 
-⭐ 121 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/albumentations-team/albucore) · 组织维护
+⭐ 121 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/albumentations-team/albucore) · 组织维护
 
 **为 Albumentations 提供优化图像处理原子函数的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "albumentations-team/albucore 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-30"]
     y-axis "stars" 120 --> 123
     line [122, 121, 121]
 ```
 
-2026-11-30 122 → 2026-12-29 121（-1）
+2026-12-01 122 → 2026-12-30 121（-1）
 
 
 ---

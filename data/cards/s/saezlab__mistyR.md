@@ -1,6 +1,6 @@
 # saezlab/mistyR
 
-⭐ 76 · R · GPL-3.0 · 推送 2026-01-15 · [GitHub](https://github.com/saezlab/mistyR) · [官网](https://saezlab.github.io/mistyR/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **分析空间组学数据的可解释多视角机器学习框架（R 包）**
 
@@ -11,7 +11,7 @@ mistyR 是实现 MISTy 框架的 R/Bioconductor 包，面向单细胞高多重�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

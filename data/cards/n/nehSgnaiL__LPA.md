@@ -1,6 +1,6 @@
 # nehSgnaiL/LPA
 
-⭐ 13 · Python · 推送 2026-06-09 · [GitHub](https://github.com/nehSgnaiL/LPA) · [官网](https://nehsgnail.github.io/research/2025-IJDE-LPA/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **科研者：用推断活动语义增强下一位置预测的 LSTM 模型代码**
 

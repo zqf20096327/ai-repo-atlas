@@ -1,6 +1,6 @@
 # zlatko-minev/notebook
 
-⭐ 117 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/zlatko-minev/notebook) · [官网](https://www.zlatko-minev.com/notebook/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **量子计算研究者的演讲/讲义/技术笔记个人归档（2011 至今）**
 
@@ -11,7 +11,7 @@ Zlatko Minev 的公开研究演讲、教学讲义与技术笔记策展归档，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

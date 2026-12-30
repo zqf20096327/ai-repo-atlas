@@ -1,6 +1,6 @@
 # ran4erep/Stable-Colab
 
-⭐ 10 · Jupyter Notebook · 推送 2026-01-29 · [GitHub](https://github.com/ran4erep/Stable-Colab) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Google Colab 免费 GPU 上运行 Stable Diffusion 生成图像的脚本**
 

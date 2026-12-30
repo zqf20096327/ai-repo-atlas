@@ -1,6 +1,6 @@
 # WYSTAF/polaris-comfyui-zluda
 
-⭐ 10 · Python · 推送 2026-10-10 · [GitHub](https://github.com/WYSTAF/polaris-comfyui-zluda) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Windows 老款 AMD GPU（Polaris/Vega）上运行 ComfyUI**
 

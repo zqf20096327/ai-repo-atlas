@@ -1,6 +1,6 @@
 # caoshuo594/LSTM-Quantitative-Trading-Educational-Project
 
-⭐ 16 · Python · MIT · 推送 2026-06-05 · [GitHub](https://github.com/caoshuo594/LSTM-Quantitative-Trading-Educational-Project) · [官网](https://github.com/caoshuo594/LSTM) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **教学项目：用 LSTM 训练 EURUSD 预测模型并经 ONNX 部署到 MT5**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

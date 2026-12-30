@@ -1,6 +1,6 @@
 # qdrant/n8n-nodes-qdrant
 
-⭐ 78 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/qdrant/n8n-nodes-qdrant) · [官网](https://qdrant.tech) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 n8n 工作流中操作 Qdrant 向量数据库的官方节点**
 
@@ -11,7 +11,7 @@ Qdrant 官方发布的 n8n 社区节点，用于在工作流中通过 REST API �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

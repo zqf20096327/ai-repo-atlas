@@ -1,6 +1,6 @@
 # CScorza/OSINT-IA
 
-⭐ 102 · 推送 2026-11-14 · [GitHub](https://github.com/CScorza/OSINT-IA) · [官网](https://cscorza.github.io/CScorza/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 OSINT 分析师的 AI 工具清单**
 

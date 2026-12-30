@@ -1,6 +1,6 @@
 # outsourc-e/bench-loop
 
-⭐ 45 · Python · MIT · 推送 2026-08-16 · [GitHub](https://github.com/outsourc-e/bench-loop) · [官网](https://bench-loop.com) · 个人维护
+⭐ 44 · Python · MIT · 推送 2026-08-16 · [GitHub](https://github.com/outsourc-e/bench-loop) · [官网](https://bench-loop.com) · 个人维护
 
 **本地优先的 LLM 基准测试 CLI：质量/速度/可靠性打分**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "outsourc-e/bench-loop 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 44 --> 46
-    line [45, 45]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 43 --> 46
+    line [45, 44]
 ```
 
-2026-11-30 45 → 2026-12-29 45（+0）
+2026-12-01 45 → 2026-12-30 44（-1）
 
 
 ---

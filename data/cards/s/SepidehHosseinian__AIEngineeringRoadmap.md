@@ -1,6 +1,6 @@
 # SepidehHosseinian/AIEngineeringRoadmap
 
-⭐ 10 · Python · 推送 2026-05-12 · [GitHub](https://github.com/SepidehHosseinian/AIEngineeringRoadmap) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向工程师的 AI 工程（GenAI/RAG/Agent）学习路线图**
 

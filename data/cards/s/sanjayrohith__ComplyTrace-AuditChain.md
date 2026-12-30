@@ -1,6 +1,6 @@
 # sanjayrohith/ComplyTrace-AuditChain
 
-⭐ 11 · TypeScript · 推送 2026-07-26 · [GitHub](https://github.com/sanjayrohith/ComplyTrace-AuditChain) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向企业的 AI 法规合规平台：RAG 匹配州法并生成披露文件与审计链**
 

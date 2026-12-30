@@ -1,6 +1,6 @@
 # Yannis100/vita-port-skill
 
-⭐ 28 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Yannis100/vita-port-skill) · [官网](https://skills.sh/Yannis100/vita-port-skill) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Yannis100/vita-port-skill) · [官网](https://skills.sh/Yannis100/vita-port-skill) · 个人维护
 
 **面向 agent 的 PS Vita 游戏移植技能包（VitaSDK/vitaGL 等）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Yannis100/vita-port-skill 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 24 --> 29
-    line [25, 26, 27, 28, 28]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-30"]
+    y-axis "stars" 24 --> 31
+    line [25, 26, 27, 28, 30]
 ```
 
-2026-11-30 25 → 2026-12-29 28（+3）
+2026-12-01 25 → 2026-12-30 30（+5）
 
 
 ---

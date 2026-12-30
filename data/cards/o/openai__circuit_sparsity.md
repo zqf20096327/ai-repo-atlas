@@ -1,6 +1,6 @@
 # openai/circuit_sparsity
 
-⭐ 540 · Python · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/openai/circuit_sparsity) · [官网](https://openai.com/index/understanding-neural-networks-through-sparse-circuits/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **稀疏电路模型的可视化与推理工具：Gao et al. 2025 论文配套**
 
@@ -11,7 +11,7 @@ OpenAI 发布的 Gao et al. 2025 论文配套代码：提供轻量 GPT 实现（
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

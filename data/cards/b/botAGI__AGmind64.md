@@ -1,6 +1,6 @@
 # botAGI/AGmind64
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/botAGI/AGmind64) · [官网](https://agmind.dev/agmind64/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **单机自托管 LLM/RAG 平台：一条命令部署全套私有 AI 栈**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

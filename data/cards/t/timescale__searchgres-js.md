@@ -1,6 +1,6 @@
 # timescale/searchgres-js
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/timescale/searchgres-js) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在自有 PostgreSQL 中提供 BM25+向量+RRF 混合检索的 TS 库**
 
@@ -11,7 +11,7 @@ searchgres.js 是 TypeScript 库，在用户自有的 PostgreSQL 中组合 BM25 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

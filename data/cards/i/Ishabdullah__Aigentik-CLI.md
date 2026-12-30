@@ -1,6 +1,6 @@
 # Ishabdullah/Aigentik-CLI
 
-⭐ 17 · JavaScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/Ishabdullah/Aigentik-CLI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **跑在手机/迷你主机上的本地邮件 AI 助理，自动回复 Gmail**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

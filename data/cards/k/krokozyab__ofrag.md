@@ -1,6 +1,6 @@
 # krokozyab/ofrag
 
-⭐ 19 · 推送 2026-12-26 · [GitHub](https://github.com/krokozyab/ofrag) · [官网](https://oraclefusionsql.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 AI 助手接入 Oracle Fusion 的 MCP 服务器：查表、跑 SQL、排障**
 

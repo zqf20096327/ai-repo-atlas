@@ -1,6 +1,6 @@
 # bsobkowicz1096/Football-xG-Predictor
 
-⭐ 22 · Jupyter Notebook · 推送 2026-07-19 · [GitHub](https://github.com/bsobkowicz1096/Football-xG-Predictor) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 StatsBomb 数据的足球 xG 概率预测模型**
 

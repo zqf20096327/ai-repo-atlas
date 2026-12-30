@@ -1,6 +1,6 @@
 # WeihongLi-ac/Awesome-Multi-Task-Learning
 
-⭐ 379 · 推送 2026-12-03 · [GitHub](https://github.com/WeihongLi-ac/Awesome-Multi-Task-Learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多任务学习研究论文与基准清单：按年份收录相关成果**
 

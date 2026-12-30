@@ -1,6 +1,6 @@
 # MackDing/CodexClaw
 
-⭐ 35 · TypeScript · MIT · 推送 2026-08-06 · [GitHub](https://github.com/MackDing/CodexClaw) · [官网](https://opc.ren) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **通过 Telegram 远程操控 Codex 的 bot，带 MCP 路由与多代理编排**
 
@@ -11,7 +11,7 @@ Node.js 实现的 Telegram bot，把 Telegram 消息接入 OpenAI Codex（SDK �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

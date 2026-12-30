@@ -1,6 +1,6 @@
 # NannyML/The-Little-Book-of-ML-Metrics
 
-⭐ 1,014 · Jupyter Notebook · 推送 2026-11-28 · [GitHub](https://github.com/NannyML/The-Little-Book-of-ML-Metrics) · [官网](https://www.nannyml.com/metrics) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **数据科学家桌面速查手册：机器学习指标解析**
 

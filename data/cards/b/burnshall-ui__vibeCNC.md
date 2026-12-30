@@ -1,6 +1,6 @@
 # burnshall-ui/vibeCNC
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/burnshall-ui/vibeCNC) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/burnshall-ui/vibeCNC) · 个人维护
 
 **FANUC 车床 G 代码程序的桌面模拟与编辑器，带规则检查和可选 AI 审阅/生成**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "burnshall-ui/vibeCNC 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 17（+1）
 
 
 ---

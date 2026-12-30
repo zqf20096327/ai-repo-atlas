@@ -1,6 +1,6 @@
 # ShelbyJenkins/llm_client
 
-⭐ 254 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ShelbyJenkins/llm_client) · 个人维护
+⭐ 254 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ShelbyJenkins/llm_client) · 个人维护
 
 **Rust 开发者管理并调用本地 llama.cpp 服务的类型化接口库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ShelbyJenkins/llm_client 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-30"]
     y-axis "stars" 253 --> 255
     line [254, 254]
 ```
 
-2026-12-27 254 → 2026-12-29 254（+0）
+2026-12-27 254 → 2026-12-30 254（+0）
 
 
 ---

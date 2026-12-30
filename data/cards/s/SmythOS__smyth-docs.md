@@ -1,6 +1,6 @@
 # SmythOS/smyth-docs
 
-⭐ 21 · TypeScript · NOASSERTION · 推送 2026-04-03 · [GitHub](https://github.com/SmythOS/smyth-docs) · [官网](https://smythos.com/docs/) · 组织维护
+⭐ 22 · TypeScript · NOASSERTION · 推送 2026-04-03 · [GitHub](https://github.com/SmythOS/smyth-docs) · [官网](https://smythos.com/docs/) · 组织维护
 
 **SmythOS 官方开源文档仓库：代理构建/部署/协作文档**
 
@@ -44,12 +44,12 @@ SmythOS 的开源文档仓库，内容以 Markdown/MDX 编写并用 Docusaurus �
 ```mermaid
 xychart-beta
     title "SmythOS/smyth-docs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-30 22（+1）
 
 
 ---

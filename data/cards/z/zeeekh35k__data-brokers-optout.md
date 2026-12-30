@@ -1,6 +1,6 @@
 # zeeekh35k/data-brokers-optout
 
-⭐ 278 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/zeeekh35k/data-brokers-optout) · [官网](https://zeeekh35k.github.io/data-brokers-optout/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **向数据经纪人自动提交个人信息删除请求的 CLI 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

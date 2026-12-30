@@ -1,6 +1,6 @@
 # EvoLinkAI/awesome-happywan-video-use-cases
 
-⭐ 12 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/EvoLinkAI/awesome-happywan-video-use-cases) · [官网](https://evolink.ai/happy-wan) · 组织维护
+⭐ 13 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/EvoLinkAI/awesome-happywan-video-use-cases) · [官网](https://evolink.ai/happy-wan) · 组织维护
 
 **HappyWan 视频生成模型的创作者用例合集（101 例）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EvoLinkAI/awesome-happywan-video-use-cases 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-12-10", "2026-12-15", "2026-12-30"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-12-10 11 → 2026-12-29 12（+1）
+2026-12-10 11 → 2026-12-30 13（+2）
 
 
 ---

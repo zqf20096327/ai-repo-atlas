@@ -1,6 +1,6 @@
 # NJUxlj/Chinese-MedQA-Qwen2
 
-⭐ 90 · Python · 推送 2026-04-29 · [GitHub](https://github.com/NJUxlj/Chinese-MedQA-Qwen2) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Qwen2 后训练全流水线的医疗问答系统，含 RAG 与多 Agent 会诊**
 

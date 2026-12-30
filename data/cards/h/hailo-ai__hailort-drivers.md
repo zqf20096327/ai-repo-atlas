@@ -1,6 +1,6 @@
 # hailo-ai/hailort-drivers
 
-⭐ 102 · C · GPL-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/hailo-ai/hailort-drivers) · [官网](https://hailo.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **供开发者通过 PCIe 接口与 Hailo AI 加速设备通信的内核驱动**
 
@@ -11,7 +11,7 @@ Hailo 官方维护的 Linux PCIe 驱动，负责管理 Hailo 设备、将 HailoR
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-2.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

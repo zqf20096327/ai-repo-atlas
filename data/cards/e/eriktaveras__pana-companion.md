@@ -1,6 +1,6 @@
 # eriktaveras/pana-companion
 
-⭐ 30 · C · MIT · 推送 2026-10-31 · [GitHub](https://github.com/eriktaveras/pana-companion) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Waveshare 圆屏上给你的 AI 代理一张脸和一副嗓子**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Song-Nhat/CRM-Knowledge-and-Policy-Assistant
 
-⭐ 10 · Python · 推送 2026-12-26 · [GitHub](https://github.com/Song-Nhat/CRM-Knowledge-and-Policy-Assistant) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向企业内部员工的 CRM 知识与政策检索问答系统**
 

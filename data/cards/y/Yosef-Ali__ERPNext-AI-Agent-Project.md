@@ -1,6 +1,6 @@
 # Yosef-Ali/ERPNext-AI-Agent-Project
 
-⭐ 22 · Python · 推送 2026-05-05 · [GitHub](https://github.com/Yosef-Ali/ERPNext-AI-Agent-Project) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 ERPNext 的多智能体 AI 助手：语义检索与文档处理**
 

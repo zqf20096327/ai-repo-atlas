@@ -1,6 +1,6 @@
 # TONresistor/teleton-agent
 
-⭐ 101 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/TONresistor/teleton-agent) · 个人维护
+⭐ 101 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/TONresistor/teleton-agent) · 个人维护
 
 **面向 Telegram 用户的自主 AI Agent 平台，集成 TON 区块链操作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TONresistor/teleton-agent 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-22", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-22", "2026-12-23", "2026-12-30"]
     y-axis "stars" 96 --> 103
     line [97, 98, 99, 100, 102, 101, 101]
 ```
 
-2026-11-30 97 → 2026-12-29 101（+4）
+2026-12-01 97 → 2026-12-30 101（+4）
 
 
 ---

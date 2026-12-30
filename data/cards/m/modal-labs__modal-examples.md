@@ -1,6 +1,6 @@
 # modal-labs/modal-examples
 
-⭐ 1,305 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/modal-labs/modal-examples) · [官网](https://modal.com/docs) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Modal 平台官方示例集：学写云上分布式 Python 应用**
 
@@ -11,7 +11,7 @@ modal-labs 维护的示例代码合集，帮助用户学习 Modal 平台并构�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

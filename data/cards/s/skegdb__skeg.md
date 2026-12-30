@@ -1,6 +1,6 @@
 # skegdb/skeg
 
-⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/skegdb/skeg) · [官网](https://skegdb.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向多租户 RAG 场景的内存高效向量数据库**
 
@@ -11,7 +11,7 @@ Skeg 是单进程运行的开源向量数据库兼键值存储：用户存入向
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

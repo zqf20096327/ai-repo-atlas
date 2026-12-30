@@ -1,6 +1,6 @@
 # fstandhartinger/jevbench
 
-⭐ 371 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/fstandhartinger/jevbench) · [官网](https://benchmarkheaven.com/jev-models) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI 决策模型评测基准与排行榜：测准确率、校准、延迟、成本**
 
@@ -11,7 +11,7 @@ Benchmark Heaven 维护的 AI 决策模型基准，评测 Jev（TypeSafe AI 的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

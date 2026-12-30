@@ -1,6 +1,6 @@
 # callousedtank/digital-payment-fraud-detection
 
-⭐ 38 · Python · 推送 2026-09-22 · [GitHub](https://github.com/callousedtank/digital-payment-fraud-detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **支付欺诈检测的端到端 ML 系统：训练+推理 API+容器化部署**
 

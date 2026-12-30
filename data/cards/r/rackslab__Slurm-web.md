@@ -1,6 +1,6 @@
 # rackslab/Slurm-web
 
-⭐ 627 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rackslab/Slurm-web) · [官网](https://slurm-web.com) · 组织维护
+⭐ 627 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/rackslab/Slurm-web) · [官网](https://slurm-web.com) · 组织维护
 
 **为基于 Slurm 的 HPC/AI 集群提供 Web 监控仪表盘**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rackslab/Slurm-web 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-21", "2026-12-30"]
     y-axis "stars" 619 --> 628
     line [620, 621, 622, 625, 626, 627, 627]
 ```
 
-2026-11-30 620 → 2026-12-29 627（+7）
+2026-12-01 620 → 2026-12-30 627（+7）
 
 
 ---

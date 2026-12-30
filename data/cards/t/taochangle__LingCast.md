@@ -1,6 +1,6 @@
 # taochangle/LingCast
 
-⭐ 23 · TypeScript · 推送 2026-11-07 · [GitHub](https://github.com/taochangle/LingCast) · [官网](https://taochangle.github.io/LingCast/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **数字人直播系统：克隆语音+口型同步+自动主持**
 

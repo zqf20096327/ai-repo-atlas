@@ -1,6 +1,6 @@
 # FurkanGozukara/Stable-Diffusion
 
-⭐ 2,800 · Jupyter Notebook · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/FurkanGozukara/Stable-Diffusion) · [官网](https://www.youtube.com/SECourses) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **生成式 AI 图像/视频教程集合：面向学习者的教学与指南**
 
@@ -11,7 +11,7 @@ SECourses 频道的教程索引仓库，覆盖 ComfyUI、SwarmUI、FLUX、Stable
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

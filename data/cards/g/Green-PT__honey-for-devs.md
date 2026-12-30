@@ -1,6 +1,6 @@
 # Green-PT/honey-for-devs
 
-⭐ 374 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Green-PT/honey-for-devs) · [官网](https://github.com/Green-PT/honey-for-devs) · 组织维护
+⭐ 374 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Green-PT/honey-for-devs) · [官网](https://github.com/Green-PT/honey-for-devs) · 组织维护
 
 **给 AI 编码代理降 token 用量与 API 成本的技能+CLI**
 
@@ -46,12 +46,12 @@ GreenPT 出的跨工具编码技能，由三部分组成：一个让代理写更
 ```mermaid
 xychart-beta
     title "Green-PT/honey-for-devs 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-21", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-21", "2026-12-23", "2026-12-30"]
     y-axis "stars" 366 --> 375
     line [368, 367, 368, 369, 370, 372, 373, 374, 373, 374, 374]
 ```
 
-2026-11-30 368 → 2026-12-29 374（+6）
+2026-12-01 368 → 2026-12-30 374（+6）
 
 
 ---

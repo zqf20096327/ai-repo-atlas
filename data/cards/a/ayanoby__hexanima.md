@@ -1,6 +1,6 @@
 # ayanoby/hexanima
 
-⭐ 48 · C++ · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/ayanoby/hexanima) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在骁龙 8 Gen 1 NPU 上离线生成动漫图的 Android 应用**
 
@@ -11,7 +11,7 @@ Android 应用，将 Anima 扩散模型及其微调版运行在骁龙 8 Gen 1 / 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

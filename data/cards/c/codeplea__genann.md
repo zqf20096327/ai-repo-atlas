@@ -1,6 +1,6 @@
 # codeplea/genann
 
-⭐ 2,309 · C · Zlib · 推送 2026-08-08 · [GitHub](https://github.com/codeplea/genann) · [官网](https://codeplea.com/genann) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 C 开发者的单文件前馈神经网络库**
 
@@ -11,7 +11,7 @@ Genann 是用 C99 编写的极简前馈人工神经网络库，全部代码仅�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | Zlib |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

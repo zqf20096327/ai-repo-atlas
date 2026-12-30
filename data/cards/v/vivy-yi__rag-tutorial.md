@@ -1,6 +1,6 @@
 # vivy-yi/rag-tutorial
 
-⭐ 129 · Jupyter Notebook · MIT · 推送 2026-02-11 · [GitHub](https://github.com/vivy-yi/rag-tutorial) · [官网](https://vivy-yi.github.io/rag-tutorial/) · 个人维护 · 中文 README
+⭐ 130 · Jupyter Notebook · MIT · 推送 2026-02-11 · [GitHub](https://github.com/vivy-yi/rag-tutorial) · [官网](https://vivy-yi.github.io/rag-tutorial/) · 个人维护 · 中文 README
 
 **面向中文学习者的 RAG 技术系统化教程（4模块/20章/17 Notebook）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vivy-yi/rag-tutorial 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-19", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 124 --> 130
-    line [125, 126, 127, 128, 127, 128, 129, 129]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-19", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 124 --> 131
+    line [125, 126, 127, 128, 127, 128, 129, 130]
 ```
 
-2026-11-30 125 → 2026-12-29 129（+4）
+2026-12-01 125 → 2026-12-30 130（+5）
 
 
 ---

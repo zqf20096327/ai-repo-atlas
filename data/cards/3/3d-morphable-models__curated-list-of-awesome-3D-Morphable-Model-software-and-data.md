@@ -1,6 +1,6 @@
 # 3d-morphable-models/curated-list-of-awesome-3D-Morphable-Model-software-and-data
 
-⭐ 980 · 推送 2026-12-23 · [GitHub](https://github.com/3d-morphable-models/curated-list-of-awesome-3D-Morphable-Model-software-and-data) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为3D形变模型研究者收集模型、数据与算法的清单**
 

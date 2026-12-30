@@ -1,6 +1,6 @@
 # simpleclub/startup_teens_machine_learning
 
-⭐ 24 · Jupyter Notebook · 推送 2026-06-02 · [GitHub](https://github.com/simpleclub/startup_teens_machine_learning) · [官网](https://www.startupteens.de) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向青少年的 Python 与机器学习视频课程配套代码集**
 

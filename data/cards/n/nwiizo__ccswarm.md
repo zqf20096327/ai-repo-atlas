@@ -1,6 +1,6 @@
 # nwiizo/ccswarm
 
-⭐ 158 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/nwiizo/ccswarm) · [官网](https://crates.io/crates/ccswarm) · 个人维护
+⭐ 159 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/nwiizo/ccswarm) · [官网](https://crates.io/crates/ccswarm) · 个人维护
 
 **为 Claude Code/Codex 编排可复现多阶段编码工作流的 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nwiizo/ccswarm 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 155 --> 159
-    line [157, 156, 157, 158, 158]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 155 --> 160
+    line [157, 156, 157, 158, 159]
 ```
 
-2026-11-30 157 → 2026-12-29 158（+1）
+2026-12-01 157 → 2026-12-30 159（+2）
 
 
 ---

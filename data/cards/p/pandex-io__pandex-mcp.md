@@ -1,6 +1,6 @@
 # pandex-io/pandex-mcp
 
-⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/pandex-io/pandex-mcp) · [官网](https://docs.pandex.io) · 组织维护
+⭐ 4 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/pandex-io/pandex-mcp) · [官网](https://docs.pandex.io) · 组织维护
 
 **为 AI agent 提供官方法律文本与判例的 MCP 服务**
 
@@ -46,12 +46,12 @@ Pandex MCP 是一个只读远程 MCP 服务器（六个工具），将 25 个国
 ```mermaid
 xychart-beta
     title "pandex-io/pandex-mcp 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-06", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-06 3 → 2026-12-29 3（+0）
+2026-12-06 3 → 2026-12-30 4（+1）
 
 
 ---

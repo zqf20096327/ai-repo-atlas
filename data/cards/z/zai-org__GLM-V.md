@@ -1,6 +1,6 @@
 # zai-org/GLM-V
 
-⭐ 2,414 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/zai-org/GLM-V) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **智谱开源的 GLM-V 系列视觉语言模型（图像/视频理解与推理）**
 
@@ -11,7 +11,7 @@ zai-org（智谱）开源的视觉语言模型仓库，收录 GLM-4.6V（106B/Fl
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

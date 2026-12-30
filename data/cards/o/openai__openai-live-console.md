@@ -1,6 +1,6 @@
 # openai/openai-live-console
 
-⭐ 48 · TypeScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/openai/openai-live-console) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 gpt-live-1 的本地语音控制台示例，含只读工具与后端委托**
 
@@ -11,7 +11,7 @@ OpenAI 官方提供的本地语音控制台教学示例：用户通过浏览器�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

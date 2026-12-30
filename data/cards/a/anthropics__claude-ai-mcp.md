@@ -1,6 +1,6 @@
 # anthropics/claude-ai-mcp
 
-⭐ 670 · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/anthropics/claude-ai-mcp) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Claude.ai MCP 集成的问题反馈与公告沟通中心**
 
@@ -11,7 +11,7 @@ Anthropic 维护的仓库，作为 Claude.ai 中 MCP（Model Context Protocol）
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

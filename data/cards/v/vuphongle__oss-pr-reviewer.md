@@ -1,6 +1,6 @@
 # vuphongle/oss-pr-reviewer
 
-⭐ 110 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/vuphongle/oss-pr-reviewer) · 个人维护
+⭐ 111 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/vuphongle/oss-pr-reviewer) · 个人维护
 
 **给开源维护者的 AI PR 审查 CLI 与 GitHub Action**
 
@@ -45,12 +45,12 @@ TypeScript 编写的命令行工具与 GitHub Action，读取 GitHub PR 的元�
 ```mermaid
 xychart-beta
     title "vuphongle/oss-pr-reviewer 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-21", "2026-12-30"]
     y-axis "stars" 109 --> 113
-    line [112, 111, 110, 110]
+    line [112, 111, 110, 111]
 ```
 
-2026-11-30 112 → 2026-12-29 110（-2）
+2026-12-01 112 → 2026-12-30 111（-1）
 
 
 ---

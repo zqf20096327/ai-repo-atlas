@@ -1,6 +1,6 @@
 # PaddlePaddle/GraphNet
 
-⭐ 100 · Python · MIT · 推送 2026-05-22 · [GitHub](https://github.com/PaddlePaddle/GraphNet) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向张量编译器研究的大规模计算图基准数据集（2.7K+ 图）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

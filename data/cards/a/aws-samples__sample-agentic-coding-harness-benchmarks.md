@@ -1,6 +1,6 @@
 # aws-samples/sample-agentic-coding-harness-benchmarks
 
-⭐ 27 · Python · MIT-0 · 推送 2026-12-21 · [GitHub](https://github.com/aws-samples/sample-agentic-coding-harness-benchmarks) · [官网](https://aws.amazon.com/blogs/aws-cloud-financial-management/tokenomics-for-coding-agents-benchmark-cost-and-quality-on-your-own-code/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **编码 agent 跨模型基准工具与 swe-router 模型选型技能**
 
@@ -11,7 +11,7 @@ AWS samples 出品的样例仓库，包含两部分：基准测试 harness 驱�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT-0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

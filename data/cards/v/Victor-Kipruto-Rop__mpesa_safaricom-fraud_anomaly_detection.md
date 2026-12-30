@@ -1,6 +1,6 @@
 # Victor-Kipruto-Rop/mpesa_safaricom-fraud_anomaly_detection
 
-⭐ 34 · Python · 推送 2026-08-12 · [GitHub](https://github.com/Victor-Kipruto-Rop/mpesa_safaricom-fraud_anomaly_detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **M-Pesa 移动支付交易的实时欺诈检测引擎**
 

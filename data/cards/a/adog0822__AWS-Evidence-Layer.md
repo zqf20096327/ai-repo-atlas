@@ -1,6 +1,6 @@
 # adog0822/AWS-Evidence-Layer
 
-⭐ 13 · TypeScript · MIT · 推送 2026-09-06 · [GitHub](https://github.com/adog0822/AWS-Evidence-Layer) · [官网](https://app.loxe.app/beta) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 AWS 团队的 SOC 2 合规审计扫描器，输出可验证证据报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

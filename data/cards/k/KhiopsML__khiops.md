@@ -1,6 +1,6 @@
 # KhiopsML/khiops
 
-⭐ 81 · C++ · BSD-3-Clause-Clear · 推送 2026-12-20 · [GitHub](https://github.com/KhiopsML/khiops) · [官网](https://khiops.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向数据科学的监督/无监督 AutoML 工具套件**
 
@@ -11,7 +11,7 @@ Khiops 是一个 AutoML 套件，覆盖监督学习与无监督学习任务，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | BSD-3-Clause-Clear |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

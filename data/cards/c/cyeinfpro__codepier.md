@@ -1,6 +1,6 @@
 # cyeinfpro/codepier
 
-⭐ 24 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/cyeinfpro/codepier) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自托管工作台：让 MCP 客户端与 AI CLI 安全操作本地项目与服务器**
 
@@ -11,7 +11,7 @@ CodePier 是自托管的 AI 开发与远程运维工作台，由 Hub（连接、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

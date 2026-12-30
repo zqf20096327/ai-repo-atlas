@@ -1,6 +1,6 @@
 # vunokfertoas/medusa
 
-⭐ 163 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/vunokfertoas/medusa) · [官网](https://vunokfertoas.github.io/medusa/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者与 agent 的无头电商平台**
 
@@ -11,7 +11,7 @@ README 称其为灵活的无头商务平台：以 API-first 方式提供多区�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

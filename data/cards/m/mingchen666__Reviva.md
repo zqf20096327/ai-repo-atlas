@@ -1,6 +1,6 @@
 # mingchen666/Reviva
 
-⭐ 382 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/mingchen666/Reviva) · [官网](https://www.reviva.cn) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地优先 AI 学习工作台：围绕个人资料完成问答、笔记、复习与创作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | NOASSERTION |
+| 许可风险 | `dual` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

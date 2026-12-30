@@ -1,6 +1,6 @@
 # yao23/Machine_Learning_Playground
 
-⭐ 10 · Python · 推送 2026-02-22 · [GitHub](https://github.com/yao23/Machine_Learning_Playground) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习练习与课程作业的代码试验场**
 

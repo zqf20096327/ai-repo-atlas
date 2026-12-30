@@ -1,6 +1,6 @@
 # gen-x-coder/QuietWriter
 
-⭐ 15 · Python · GPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/gen-x-coder/QuietWriter) · [官网](https://www.dutchscrum.nl/quietwriter/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向小说作者的本地离线写作应用，含可选 AI 阅读反馈助手**
 
@@ -11,7 +11,7 @@ QuietWriter 是一个运行于本地、无需账号的图书与长文写作桌�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

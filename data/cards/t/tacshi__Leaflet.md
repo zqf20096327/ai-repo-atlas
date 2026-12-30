@@ -1,6 +1,6 @@
 # tacshi/Leaflet
 
-⭐ 13 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/tacshi/Leaflet) · [官网](https://leaflet.capyvibe.app) · 个人维护 · 中文 README
+⭐ 13 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tacshi/Leaflet) · [官网](https://leaflet.capyvibe.app) · 个人维护 · 中文 README
 
 **人与 AI agent 共写文档的原生跨平台笔记应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tacshi/Leaflet 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-09", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-21", "2026-12-30"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-11-30 10 → 2026-12-29 13（+3）
+2026-12-01 10 → 2026-12-30 13（+3）
 
 
 ---

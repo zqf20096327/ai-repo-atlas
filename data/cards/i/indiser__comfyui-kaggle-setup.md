@@ -1,6 +1,6 @@
 # indiser/comfyui-kaggle-setup
 
-⭐ 3 · Jupyter Notebook · 推送 2026-11-14 · [GitHub](https://github.com/indiser/comfyui-kaggle-setup) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Kaggle 免费 T4 GPU 上运行 ComfyUI 生成图像/视频的笔记本集**
 

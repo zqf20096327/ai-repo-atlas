@@ -1,6 +1,6 @@
 # rlabarca/purlin
 
-⭐ 11 · HTML · MIT · 推送 2026-12-09 · [GitHub](https://github.com/rlabarca/purlin) · 个人维护
+⭐ 11 · HTML · MIT · 推送 2026-12-29 · [GitHub](https://github.com/rlabarca/purlin) · 个人维护
 
 **Claude Code 插件：逐条规则核验 AI 代码是否满足需求**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rlabarca/purlin 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-30"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-30 11（+1）
 
 
 ---

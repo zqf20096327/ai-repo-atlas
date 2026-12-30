@@ -1,6 +1,6 @@
 # tensorflow/tfjs-wechat
 
-⭐ 577 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/tensorflow/tfjs-wechat) · [官网](https://tensorflow.org/js) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **微信小程序调用 TensorFlow.js 的插件封装**
 

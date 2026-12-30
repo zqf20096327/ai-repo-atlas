@@ -1,6 +1,6 @@
 # MADEVAL/Pre-Mortem-Skill
 
-⭐ 68 · GPL-3.0 · 推送 2026-06-30 · [GitHub](https://github.com/MADEVAL/Pre-Mortem-Skill) · [官网](https://github.com/MADEVAL/Pre-Mortem-Skill) · 个人维护
+⭐ 69 · GPL-3.0 · 推送 2026-06-30 · [GitHub](https://github.com/MADEVAL/Pre-Mortem-Skill) · [官网](https://github.com/MADEVAL/Pre-Mortem-Skill) · 个人维护
 
 **假设计划已失败并倒推失败原因的 agent 技能（premortem）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MADEVAL/Pre-Mortem-Skill 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 58 --> 69
-    line [59, 60, 61, 62, 63, 64, 66, 68, 68]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 58 --> 70
+    line [59, 60, 61, 62, 63, 64, 66, 68, 69]
 ```
 
-2026-11-30 59 → 2026-12-29 68（+9）
+2026-12-01 59 → 2026-12-30 69（+10）
 
 
 ---

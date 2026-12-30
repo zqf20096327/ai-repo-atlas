@@ -1,6 +1,6 @@
 # AwalTerminal/Awal-terminal
 
-⭐ 37 · Swift · MIT · 推送 2026-10-21 · [GitHub](https://github.com/AwalTerminal/Awal-terminal) · [官网](https://awalterminal.github.io/Awal-terminal/) · 组织维护
+⭐ 38 · Swift · MIT · 推送 2026-10-21 · [GitHub](https://github.com/AwalTerminal/Awal-terminal) · [官网](https://awalterminal.github.io/Awal-terminal/) · 组织维护
 
 **面向 AI 编码代理的 macOS 原生终端模拟器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AwalTerminal/Awal-terminal 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-30 37 → 2026-12-29 37（+0）
+2026-12-01 37 → 2026-12-30 38（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # amorehead/awesome-generative-flows
 
-⭐ 53 · 推送 2026-10-20 · [GitHub](https://github.com/amorehead/awesome-generative-flows) · [官网](https://rdcu.be/ffgfF) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **生成式流匹配（flow matching）论文清单：方法与生物信息学应用**
 

@@ -1,6 +1,6 @@
 # shibing624/memhub
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/shibing624/memhub) · [官网](https://shibing624.github.io/memhub/) · 个人维护 · 中文 README
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/shibing624/memhub) · [官网](https://shibing624.github.io/memhub/) · 个人维护 · 中文 README
 
 **跨 18 种 AI 工具共享本地长期记忆的中枢与 Python SDK**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shibing624/memhub 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-19", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 14 --> 19
-    line [15, 16, 17, 18, 18]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-19", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 14 --> 21
+    line [15, 16, 17, 18, 20]
 ```
 
-2026-11-30 15 → 2026-12-29 18（+3）
+2026-12-01 15 → 2026-12-30 20（+5）
 
 
 ---

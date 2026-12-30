@@ -1,6 +1,6 @@
 # martindoffsotta/DC-NN-MPC
 
-⭐ 12 · Python · 推送 2026-09-08 · [GitHub](https://github.com/martindoffsotta/DC-NN-MPC) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 DC 神经网络的鲁棒 tube MPC 研究代码，用于 PVTOL 飞行器控制**
 

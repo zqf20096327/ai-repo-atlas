@@ -1,6 +1,6 @@
 # niklases/PyPEF
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/niklases/PyPEF) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于序列的蛋白质工程适配度预测命令行框架**
 
@@ -11,7 +11,7 @@ PyPEF 是 Python 3 编写的蛋白质工程框架，从蛋白序列（及结构�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

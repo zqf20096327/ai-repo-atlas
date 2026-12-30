@@ -1,6 +1,6 @@
 # stefanoviana/deepalpha
 
-⭐ 61 · Python · MIT · 推送 2026-05-12 · [GitHub](https://github.com/stefanoviana/deepalpha) · [官网](https://deepalphabot.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **开源 ML 加密货币交易机器人：预测价格方向并自动交易**
 
@@ -11,7 +11,7 @@ Python 编写的加密货币量化交易系统，通过 ccxt 接入 Bybit、Bina
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Backboard-io/Backboard-Desktop
 
-⭐ 26 · TypeScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Backboard-io/Backboard-Desktop) · 组织维护
+⭐ 27 · TypeScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Backboard-io/Backboard-Desktop) · 组织维护
 
 **基于 Code - OSS 的桌面 AI 编码 agent IDE，聚合多家模型**
 
@@ -47,12 +47,12 @@ MIT 许可的桌面 AI agent 工作台，构建于 Code - OSS（VS Code 开源�
 ```mermaid
 xychart-beta
     title "Backboard-io/Backboard-Desktop 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-30"]
     y-axis "stars" 25 --> 28
-    line [26, 27, 26, 26]
+    line [26, 27, 26, 27]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-30 27（+1）
 
 
 ---

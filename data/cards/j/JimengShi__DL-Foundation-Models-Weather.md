@@ -1,6 +1,6 @@
 # JimengShi/DL-Foundation-Models-Weather
 
-⭐ 92 · 推送 2026-05-01 · [GitHub](https://github.com/JimengShi/DL-Foundation-Models-Weather) · [官网](https://arxiv.org/abs/2501.06907) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **天气预测深度学习与基础模型综述论文的配套论文清单**
 

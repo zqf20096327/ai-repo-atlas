@@ -1,6 +1,6 @@
 # xboot/libonnx
 
-⭐ 659 · C · MIT · 推送 2026-07-07 · [GitHub](https://github.com/xboot/libonnx) · 组织维护 · 中文 README
+⭐ 660 · C · MIT · 推送 2026-07-07 · [GitHub](https://github.com/xboot/libonnx) · 组织维护 · 中文 README
 
 **面向嵌入式设备的纯 C99 ONNX 推理引擎库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xboot/libonnx 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 656 --> 660
-    line [657, 658, 659, 659]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 656 --> 661
+    line [657, 658, 659, 660]
 ```
 
-2026-11-30 657 → 2026-12-29 659（+2）
+2026-12-01 657 → 2026-12-30 660（+3）
 
 
 ---

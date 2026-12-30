@@ -1,6 +1,6 @@
 # JKHeadley/instar
 
-⭐ 87 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/JKHeadley/instar) · [官网](https://instar.sh) · 个人维护
+⭐ 88 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/JKHeadley/instar) · [官网](https://instar.sh) · 个人维护
 
 **为个人运行持久化 Claude Code agent 的管理运行时**
 
@@ -46,12 +46,12 @@ Instar 把用户已有的 Claude Code/Codex/Gemini CLI 订阅变成可长期协�
 ```mermaid
 xychart-beta
     title "JKHeadley/instar 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 85 --> 88
-    line [86, 87, 87]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 85 --> 89
+    line [86, 87, 88]
 ```
 
-2026-11-30 86 → 2026-12-29 87（+1）
+2026-12-01 86 → 2026-12-30 88（+2）
 
 
 ---

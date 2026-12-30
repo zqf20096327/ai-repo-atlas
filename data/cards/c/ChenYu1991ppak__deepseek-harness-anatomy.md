@@ -1,6 +1,6 @@
 # ChenYu1991ppak/deepseek-harness-anatomy
 
-⭐ 13 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/ChenYu1991ppak/deepseek-harness-anatomy) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DeepSeek Harness (dsh) 源码研读教程：18 章逐机制拆解**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

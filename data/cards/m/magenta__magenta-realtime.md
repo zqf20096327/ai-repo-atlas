@@ -1,6 +1,6 @@
 # magenta/magenta-realtime
 
-⭐ 2,287 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/magenta/magenta-realtime) · [官网](https://magenta.withgoogle.com/magenta-realtime-3) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向音乐人的开源权重实时音乐生成模型与推理库**
 
@@ -11,7 +11,7 @@ Magenta RealTime 是一组开源权重的实时音乐生成模型（MRT2 由文�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

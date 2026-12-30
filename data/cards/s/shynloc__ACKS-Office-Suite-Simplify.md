@@ -1,6 +1,6 @@
 # shynloc/ACKS-Office-Suite-Simplify
 
-⭐ 13 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/shynloc/ACKS-Office-Suite-Simplify) · [官网](https://pypi.org/project/acks-office/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向 AI Agent 与 Python 的四格式办公文档引擎（生成/读取/转换）**
 
@@ -11,7 +11,7 @@ ACKS Studio 出品的 Python 库（安装名 acks-office），按主题生成 Wo
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

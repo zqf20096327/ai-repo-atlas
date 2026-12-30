@@ -1,6 +1,6 @@
 # delta6189/Anime-Sketch-Colorizer
 
-⭐ 67 · Jupyter Notebook · 推送 2026-06-28 · [GitHub](https://github.com/delta6189/Anime-Sketch-Colorizer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发者的动漫线稿自动上色 PyTorch 实现（参考图引导）**
 

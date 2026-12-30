@@ -1,6 +1,6 @@
 # Hiberius/whatsapp-receptionist
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Hiberius/whatsapp-receptionist) · [官网](https://generationl.agency/?utm_source=github&utm_campaign=whatsapp-receptionist) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给预约型商户的 WhatsApp AI 前台：自动应答、订预约、必要时转人工**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

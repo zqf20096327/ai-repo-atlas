@@ -1,6 +1,6 @@
 # harish303118/MLOps-Engineering-with-Roadmap-and-Free-Learning-Resources
 
-⭐ 69 · 推送 2026-01-02 · [GitHub](https://github.com/harish303118/MLOps-Engineering-with-Roadmap-and-Free-Learning-Resources) · [官网](https://codersnote.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **MLOps 工程师学习路线与免费教程资源清单**
 

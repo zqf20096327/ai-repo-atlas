@@ -1,6 +1,6 @@
 # idlab-discover/RustiFlow
 
-⭐ 29 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/idlab-discover/RustiFlow) · [官网](https://idlab-discover.github.io/RustiFlow) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **网络流量特征提取工具：从 pcap 或实时接口生成 ML 数据集**
 
@@ -11,7 +11,7 @@ Rust 编写、使用 eBPF 的双向网络流特征提取工具，可离线读取
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

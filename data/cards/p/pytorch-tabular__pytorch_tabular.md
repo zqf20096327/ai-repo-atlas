@@ -1,6 +1,6 @@
 # pytorch-tabular/pytorch_tabular
 
-⭐ 1,699 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/pytorch-tabular/pytorch_tabular) · [官网](https://pytorch-tabular.readthedocs.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **表格数据深度学习的统一框架，基于 PyTorch Lightning**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

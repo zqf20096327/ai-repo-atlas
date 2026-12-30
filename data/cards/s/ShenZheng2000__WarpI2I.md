@@ -1,6 +1,6 @@
 # ShenZheng2000/WarpI2I
 
-⭐ 33 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/ShenZheng2000/WarpI2I) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **CMU 论文项目：图像扭曲改善图到图翻译的细节保留**
 
@@ -11,7 +11,7 @@ ECCV 2026 论文（Shen Zheng 等，卡内基梅隆大学）的官方代码：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

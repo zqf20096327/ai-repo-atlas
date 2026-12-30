@@ -1,6 +1,6 @@
 # bassrehab/ISO8583-Simulator
 
-⭐ 60 · Python · AGPL-3.0 · 推送 2026-10-03 · [GitHub](https://github.com/bassrehab/ISO8583-Simulator) · [官网](https://iso8583sim.com/) · 个人维护
+⭐ 59 · Python · AGPL-3.0 · 推送 2026-10-03 · [GitHub](https://github.com/bassrehab/ISO8583-Simulator) · [官网](https://iso8583sim.com/) · 个人维护
 
 **给支付开发者的 ISO 8583 报文解析/构建/校验与发卡行模拟工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bassrehab/ISO8583-Simulator 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 59 --> 61
-    line [60, 60]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 58 --> 61
+    line [60, 59]
 ```
 
-2026-11-30 60 → 2026-12-29 60（+0）
+2026-12-01 60 → 2026-12-30 59（-1）
 
 
 ---

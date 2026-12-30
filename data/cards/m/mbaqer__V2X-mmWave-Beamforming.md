@@ -1,6 +1,6 @@
 # mbaqer/V2X-mmWave-Beamforming
 
-⭐ 10 · Jupyter Notebook · GPL-3.0 · 推送 2026-01-14 · [GitHub](https://github.com/mbaqer/V2X-mmWave-Beamforming) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **车联网 60GHz 毫米波波束成形的多模态深度学习实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

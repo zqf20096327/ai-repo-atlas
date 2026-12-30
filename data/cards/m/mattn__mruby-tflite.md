@@ -1,6 +1,6 @@
 # mattn/mruby-tflite
 
-⭐ 15 · C · 推送 2026-09-28 · [GitHub](https://github.com/mattn/mruby-tflite) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 mruby 中加载运行 TensorFlow Lite 模型的绑定库**
 

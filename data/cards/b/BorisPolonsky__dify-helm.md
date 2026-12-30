@@ -1,6 +1,6 @@
 # BorisPolonsky/dify-helm
 
-⭐ 679 · Go Template · MIT · 推送 2026-12-24 · [GitHub](https://github.com/BorisPolonsky/dify-helm) · 个人维护
+⭐ 680 · Go Template · MIT · 推送 2026-12-29 · [GitHub](https://github.com/BorisPolonsky/dify-helm) · 个人维护
 
 **在 Kubernetes 上以 Helm 部署 Dify LLM 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BorisPolonsky/dify-helm 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-30"]
     y-axis "stars" 678 --> 681
-    line [680, 679, 679]
+    line [680, 679, 680]
 ```
 
-2026-11-30 680 → 2026-12-29 679（-1）
+2026-12-01 680 → 2026-12-30 680（+0）
 
 
 ---

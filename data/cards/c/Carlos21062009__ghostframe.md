@@ -1,6 +1,6 @@
 # Carlos21062009/ghostframe
 
-⭐ 9 · PowerShell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Carlos21062009/ghostframe) · 个人维护
+⭐ 13 · PowerShell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Carlos21062009/ghostframe) · 个人维护
 
 **Windows 桌面 AI 代理：目标驱动的多步任务自动化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Carlos21062009/ghostframe 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 8 --> 10
-    line [9, 9]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 8 --> 14
+    line [9, 13]
 ```
 
-2026-12-28 9 → 2026-12-29 9（+0）
+2026-12-28 9 → 2026-12-30 13（+4）
 
 
 ---

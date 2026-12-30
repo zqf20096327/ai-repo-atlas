@@ -1,6 +1,6 @@
 # eddiearc/larkin
 
-⭐ 101 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/eddiearc/larkin) · [官网](https://idanlin.cc/work/larkin/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把本地 Coding Agent 运行时接入飞书的本地宿主与仪表盘**
 
@@ -11,7 +11,7 @@ Larkin 是运行在本机的 Runtime Host：将 Codex、Claude Code、Pi、Curso
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

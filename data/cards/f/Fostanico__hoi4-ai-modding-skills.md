@@ -1,6 +1,6 @@
 # Fostanico/hoi4-ai-modding-skills
 
-⭐ 13 · Python · CC-BY-SA-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/Fostanico/hoi4-ai-modding-skills) · [官网](https://www.npmjs.com/package/hoi4-ai-modding-skills) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 HOI4 模组开发者的 AI Agent 技能与本地 MCP 服务器套件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | CC-BY-SA-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

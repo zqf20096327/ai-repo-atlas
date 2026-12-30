@@ -1,6 +1,6 @@
 # alecs5am/ralphy
 
-⭐ 146 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/alecs5am/ralphy) · [官网](https://alecs5am.com/ralphy) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给编码 Agent 加短视频制作与发布能力的插件**
 
@@ -11,7 +11,7 @@ Ralphy 以插件形式接入 Claude Code、Codex 或任何读取 skills 的 Agen
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

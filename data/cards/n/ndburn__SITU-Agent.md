@@ -1,6 +1,6 @@
 # ndburn/SITU-Agent
 
-⭐ 12 · Shell · MIT · 推送 2026-06-22 · [GitHub](https://github.com/ndburn/SITU-Agent) · [官网](https://situagent.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **网络隔离的本地 AI 编程 agent，运行于 Podman 容器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

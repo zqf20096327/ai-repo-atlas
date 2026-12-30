@@ -1,6 +1,6 @@
 # PhytechGit/react-native-markdown
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/PhytechGit/react-native-markdown) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/PhytechGit/react-native-markdown) · 组织维护
 
 **为 React Native 与 Web 开发者提供支持 AI 流式输出的纯 JS Markdown 渲染库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "PhytechGit/react-native-markdown 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-29 3（+0）
+2026-12-24 3 → 2026-12-30 3（+0）
 
 
 ---

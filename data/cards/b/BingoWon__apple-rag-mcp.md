@@ -1,6 +1,6 @@
 # BingoWon/apple-rag-mcp
 
-⭐ 117 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/BingoWon/apple-rag-mcp) · [官网](https://apple-rag.com) · 个人维护 · 中文 README
+⭐ 117 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/BingoWon/apple-rag-mcp) · [官网](https://apple-rag.com) · 个人维护 · 中文 README
 
 **为 AI agent 提供 Apple 开发者文档检索的 MCP 服务与 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BingoWon/apple-rag-mcp 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-16", "2026-12-30"]
     y-axis "stars" 116 --> 119
     line [117, 118, 117, 117]
 ```
 
-2026-11-30 117 → 2026-12-29 117（+0）
+2026-12-01 117 → 2026-12-30 117（+0）
 
 
 ---

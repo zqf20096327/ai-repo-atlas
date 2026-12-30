@@ -1,6 +1,6 @@
 # Guest400123064/ezgatr
 
-⭐ 24 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/Guest400123064/ezgatr) · [官网](https://guest400123064.github.io/ezgatr/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **构建 3D 几何代数 Transformer 的轻量 PyTorch 库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

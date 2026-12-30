@@ -1,6 +1,6 @@
 # wuwangzhang1216/openDB
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-06-18 · [GitHub](https://github.com/wuwangzhang1216/openDB) · [官网](https://opendb-ai.com/) · 个人维护
 
 **面向 AI agent 的本地数据库：文件读取、检索与长期记忆**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wuwangzhang1216/openDB 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-15"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-17", "2026-12-30"]
+    y-axis "stars" 9 --> 16
+    line [15, 10]
 ```
 
-2026-11-16 15 → 2026-12-15 15（+0）
+2026-11-17 15 → 2026-12-30 10（-5）
 
 
 ---

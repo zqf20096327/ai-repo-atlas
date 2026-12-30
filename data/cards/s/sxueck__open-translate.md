@@ -1,6 +1,6 @@
 # sxueck/open-translate
 
-⭐ 26 · JavaScript · 推送 2026-04-10 · [GitHub](https://github.com/sxueck/open-translate) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **调用 OpenAI 兼容 API 做网页翻译的 Chrome 扩展**
 

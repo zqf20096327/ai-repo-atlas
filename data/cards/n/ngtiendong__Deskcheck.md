@@ -1,6 +1,6 @@
 # ngtiendong/Deskcheck
 
-⭐ 10 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ngtiendong/Deskcheck) · [官网](https://ngtiendong.github.io/Deskcheck/) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ngtiendong/Deskcheck) · [官网](https://ngtiendong.github.io/Deskcheck/) · 个人维护 · 中文 README
 
 **投稿前 LaTeX 论文桌拒问题检查的命令行工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ngtiendong/Deskcheck 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-30"]
     y-axis "stars" 6 --> 11
     line [7, 10, 10]
 ```
 
-2026-12-25 7 → 2026-12-29 10（+3）
+2026-12-25 7 → 2026-12-30 10（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # polyaxon/charts
 
-⭐ 34 · Go Template · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/polyaxon/charts) · [官网](https://charts.polyaxon.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 Kubernetes 上部署 Polyaxon 及训练算子的 Helm charts 集合**
 
@@ -11,7 +11,7 @@ Polyaxon 官方维护的 Helm charts 仓库，提供三类 chart：自托管 Pol
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

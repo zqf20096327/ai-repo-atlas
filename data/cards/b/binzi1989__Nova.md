@@ -1,6 +1,6 @@
 # binzi1989/Nova
 
-⭐ 15 · C# · 推送 2026-08-13 · [GitHub](https://github.com/binzi1989/Nova) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地优先的桌面 AgentOS：把目标转化为文件、测试与证据**
 

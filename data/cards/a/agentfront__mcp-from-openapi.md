@@ -1,6 +1,6 @@
 # agentfront/mcp-from-openapi
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/agentfront/mcp-from-openapi) · [官网](https://www.npmjs.com/package/mcp-from-openapi) · 组织维护
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/agentfront/mcp-from-openapi) · [官网](https://www.npmjs.com/package/mcp-from-openapi) · 组织维护
 
 **面向开发者的 OpenAPI 规格转 MCP 工具定义库**
 
@@ -45,12 +45,12 @@ TypeScript 库，将 Swagger 2.0 与 OpenAPI 3.0/3.1/3.2 规格转换为 MCP（M
 ```mermaid
 xychart-beta
     title "agentfront/mcp-from-openapi 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-25", "2026-12-30"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-11-30 12 → 2026-12-29 14（+2）
+2026-12-01 12 → 2026-12-30 14（+2）
 
 
 ---

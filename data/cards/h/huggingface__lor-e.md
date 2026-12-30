@@ -1,6 +1,6 @@
 # huggingface/lor-e
 
-⭐ 14 · Rust · 推送 2026-09-29 · [GitHub](https://github.com/huggingface/lor-e) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **帮助 transformers 贡献者查找相关 issue 的机器人**
 

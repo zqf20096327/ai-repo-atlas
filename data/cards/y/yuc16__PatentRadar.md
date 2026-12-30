@@ -1,6 +1,6 @@
 # yuc16/PatentRadar
 
-⭐ 70 · Python · 推送 2026-08-29 · [GitHub](https://github.com/yuc16/PatentRadar) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **输入专利公开号，自动产出竞品侵权分析报告的工具**
 

@@ -1,6 +1,6 @@
 # Mladery/pojia-ce
 
-⭐ 33 · 推送 2026-11-07 · [GitHub](https://github.com/Mladery/pojia-ce) · [官网](https://github.com/Mladery/pojia-modifier) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **已停用仓库：仅保留跳转到新项目的转移说明**
 

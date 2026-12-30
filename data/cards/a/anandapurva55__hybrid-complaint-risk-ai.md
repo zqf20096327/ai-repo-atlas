@@ -1,6 +1,6 @@
 # anandapurva55/hybrid-complaint-risk-ai
 
-⭐ 10 · Python · 推送 2026-12-01 · [GitHub](https://github.com/anandapurva55/hybrid-complaint-risk-ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **客户反馈不满度分诊系统：模型输出风险层级与人工处理建议**
 

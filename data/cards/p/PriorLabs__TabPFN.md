@@ -1,6 +1,6 @@
 # PriorLabs/TabPFN
 
-⭐ 8,676 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PriorLabs/TabPFN) · [官网](http://priorlabs.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **表格数据基础模型库：单次前向传播完成分类与回归预测**
 
@@ -11,7 +11,7 @@ TabPFN 是基于 PyTorch 的表格数据基础模型实现，在合成数据上�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

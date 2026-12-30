@@ -1,6 +1,6 @@
 # JustVugg/agentmw
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-05-19 · [GitHub](https://github.com/JustVugg/agentmw) · 个人维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-05-19 · [GitHub](https://github.com/JustVugg/agentmw) · 个人维护
 
 **AI agent 中间件：运行中故障检测、上下文压缩与推理记忆库**
 
@@ -46,12 +46,12 @@ Python 库形式的 agent 中间件，包一层 LLM 客户端（wrap/wrap_async�
 ```mermaid
 xychart-beta
     title "JustVugg/agentmw 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-13", "2026-12-29"]
-    y-axis "stars" 25 --> 29
-    line [26, 27, 28, 28]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-13", "2026-12-30"]
+    y-axis "stars" 25 --> 30
+    line [26, 27, 28, 29]
 ```
 
-2026-11-30 26 → 2026-12-29 28（+2）
+2026-12-01 26 → 2026-12-30 29（+3）
 
 
 ---

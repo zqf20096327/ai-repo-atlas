@@ -1,6 +1,6 @@
 # haru/redmine_ai_helper
 
-⭐ 114 · Ruby · MIT · 推送 2026-12-26 · [GitHub](https://github.com/haru/redmine_ai_helper) · [官网](https://www.redmine.org/plugins/redmine_ai_helper) · 个人维护
+⭐ 115 · Ruby · MIT · 推送 2026-12-29 · [GitHub](https://github.com/haru/redmine_ai_helper) · [官网](https://www.redmine.org/plugins/redmine_ai_helper) · 个人维护
 
 **为 Redmine 添加 AI 聊天、智能补全与向量搜索的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "haru/redmine_ai_helper 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-18", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 110 --> 115
-    line [111, 112, 113, 114, 114]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-18", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 110 --> 116
+    line [111, 112, 113, 114, 115]
 ```
 
-2026-11-30 111 → 2026-12-29 114（+3）
+2026-12-01 111 → 2026-12-30 115（+4）
 
 
 ---

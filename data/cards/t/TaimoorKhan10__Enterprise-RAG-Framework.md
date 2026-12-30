@@ -1,6 +1,6 @@
 # TaimoorKhan10/Enterprise-RAG-Framework
 
-⭐ 19 · Python · 推送 2026-12-25 · [GitHub](https://github.com/TaimoorKhan10/Enterprise-RAG-Framework) · [官网](https://runspan.publicmug1.chatgpt.site/rankshift.html) · 个人维护
+⭐ 19 · Python · 推送 2026-12-29 · [GitHub](https://github.com/TaimoorKhan10/Enterprise-RAG-Framework) · [官网](https://runspan.publicmug1.chatgpt.site/rankshift.html) · 个人维护
 
 **RAG 检索变更的回归比对工具：在 CI 中抓取被均值掩盖的查询退化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TaimoorKhan10/Enterprise-RAG-Framework 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-26 19 → 2026-12-29 19（+0）
+2026-12-26 19 → 2026-12-30 19（+0）
 
 
 ---

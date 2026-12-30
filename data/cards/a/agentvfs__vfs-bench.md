@@ -1,6 +1,6 @@
 # agentvfs/vfs-bench
 
-⭐ 26 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/agentvfs/vfs-bench) · [官网](https://agentvfs.org/benchmark) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/agentvfs/vfs-bench) · [官网](https://agentvfs.org/benchmark) · 组织维护
 
 **在模拟终端中以虚拟文件系统运行 AI Agent 基准测试**
 
@@ -45,12 +45,12 @@ VFS-Bench 在模拟终端环境中运行 Agent 基准测试，每个任务保留
 ```mermaid
 xychart-beta
     title "agentvfs/vfs-bench 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-24", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-24", "2026-12-25", "2026-12-30"]
     y-axis "stars" 20 --> 27
     line [21, 24, 25, 26, 26]
 ```
 
-2026-11-30 21 → 2026-12-29 26（+5）
+2026-12-01 21 → 2026-12-30 26（+5）
 
 
 ---

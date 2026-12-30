@@ -1,6 +1,6 @@
 # MerlinStacks/socaliseit
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/MerlinStacks/socaliseit) · 组织维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/MerlinStacks/socaliseit) · 组织维护
 
 **面向品牌与代理机构的自托管社交媒体运营平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MerlinStacks/socaliseit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-30 33 → 2026-12-29 33（+0）
+2026-12-01 33 → 2026-12-30 33（+0）
 
 
 ---

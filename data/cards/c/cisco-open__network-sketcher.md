@@ -1,6 +1,6 @@
 # cisco-open/network-sketcher
 
-⭐ 436 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/cisco-open/network-sketcher) · [官网](https://github.com/cisco-open/network-sketcher) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给网络工程师的 AI 驱动网络设计工具，生成拓扑图与配置表**
 
@@ -11,7 +11,7 @@ Network Sketcher 提供三个版本：Local MCP 版将引擎封装为 MCP 服务
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

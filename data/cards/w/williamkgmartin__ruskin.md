@@ -1,6 +1,6 @@
 # williamkgmartin/ruskin
 
-⭐ 20 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/williamkgmartin/ruskin) · [官网](https://pypi.org/project/ruskin/) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/williamkgmartin/ruskin) · [官网](https://pypi.org/project/ruskin/) · 个人维护
 
 **在 8GB GPU 上直接从 GGUF 微调 35B–397B MoE 大模型的 QLoRA 训练器**
 
@@ -46,12 +46,12 @@ Ruskin 是一个直接读取 GGUF 的 QLoRA 训练工具，冻结基座保持原
 ```mermaid
 xychart-beta
     title "williamkgmartin/ruskin 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 21
-    line [3, 15, 16, 18, 20, 20]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 22
+    line [3, 15, 16, 18, 20, 21]
 ```
 
-2026-12-24 3 → 2026-12-29 20（+17）
+2026-12-24 3 → 2026-12-30 21（+18）
 
 
 ---

@@ -1,6 +1,6 @@
 # mjasnikovs/pi-task
 
-⭐ 151 · TypeScript · AGPL-3.0 · 推送 2026-10-24 · [GitHub](https://github.com/mjasnikovs/pi-task) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向本地模型的确定性规格编排 pi 扩展：固定流水线产出实现规格**
 
@@ -11,7 +11,7 @@ pi 编码代理的扩展（要求 pi ≥ 0.87），将用户请求驱动经过 r
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

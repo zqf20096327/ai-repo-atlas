@@ -1,6 +1,6 @@
 # Correia-jpv/fucking-awesome-aws
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/Correia-jpv/fucking-awesome-aws) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AWS 开发者的资源清单：收录库、SDK、指南与博客**
 
@@ -11,7 +11,7 @@ AWS 资源聚合清单，收录开源库、各语言 SDK 与示例、命令行�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # m-clark/models-by-example
 
-⭐ 76 · R · 推送 2026-09-01 · [GitHub](https://github.com/m-clark/models-by-example) · [官网](https://m-clark.github.io/models-by-example/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **统计模型与算法的手写代码演示集，供学习对照**
 

@@ -1,6 +1,6 @@
 # mongodb-developer/mongodb-vector-search-rag
 
-⭐ 32 · Python · 推送 2026-04-24 · [GitHub](https://github.com/mongodb-developer/mongodb-vector-search-rag) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 MongoDB Vector Search + RAG 构建问答应用的 Python 脚本集**
 

@@ -1,6 +1,6 @@
 # awizemann/scarf
 
-⭐ 952 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/awizemann/scarf) · [官网](https://awizemann.github.io/scarf/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 Hermes AI agent 提供的原生 macOS/iOS 图形客户端**
 
@@ -11,7 +11,7 @@ Scarf 是连接 Hermes AI agent 的原生 Swift/SwiftUI 应用，提供多窗口
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

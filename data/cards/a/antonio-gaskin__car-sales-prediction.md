@@ -1,6 +1,6 @@
 # antonio-gaskin/car-sales-prediction
 
-⭐ 10 · Jupyter Notebook · 推送 2026-08-06 · [GitHub](https://github.com/antonio-gaskin/car-sales-prediction) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于客户特征预测购车预算并推荐车型的 Flask 应用**
 

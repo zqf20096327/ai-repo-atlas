@@ -1,6 +1,6 @@
 # Emmimal/memory-decay-engine
 
-⭐ 12 · Python · MIT · 推送 2026-07-25 · [GitHub](https://github.com/Emmimal/memory-decay-engine) · [官网](https://towardsdatascience.com/author/emmimalp-alexander/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-07-25 · [GitHub](https://github.com/Emmimal/memory-decay-engine) · [官网](https://towardsdatascience.com/author/emmimalp-alexander/) · 个人维护
 
 **为 AI agent 上下文提供艾宾浩斯遗忘曲线记忆衰减引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Emmimal/memory-decay-engine 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 13（+1）
 
 
 ---

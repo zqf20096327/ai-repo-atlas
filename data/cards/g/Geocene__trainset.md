@@ -1,6 +1,6 @@
 # Geocene/trainset
 
-⭐ 182 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/Geocene/trainset) · [官网](https://trainset.geocene.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给机器学习开发者的时间序列数据标注 Web 应用**
 
@@ -11,7 +11,7 @@ TRAINSET 是一个用于标注时间序列数据的图形化 Web 应用：上传
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

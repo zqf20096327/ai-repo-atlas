@@ -1,6 +1,6 @@
 # Li-Evan/manju-first-principles
 
-⭐ 8 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Li-Evan/manju-first-principles) · [官网](https://li-evan.github.io/manju-first-principles/) · 个人维护 · 中文 README
+⭐ 9 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Li-Evan/manju-first-principles) · [官网](https://li-evan.github.io/manju-first-principles/) · 个人维护 · 中文 README
 
 **给 AI 漫剧创作者的第一性原理提示词知识库与 Agent 技能**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Li-Evan/manju-first-principles 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 4 --> 9
-    line [5, 8, 8]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 4 --> 10
+    line [5, 8, 9]
 ```
 
-2026-12-23 5 → 2026-12-29 8（+3）
+2026-12-23 5 → 2026-12-30 9（+4）
 
 
 ---

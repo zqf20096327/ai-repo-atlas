@@ -1,6 +1,6 @@
 # ROCm/MIVisionX
 
-⭐ 219 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ROCm/MIVisionX) · [官网](https://rocm.docs.amd.com/projects/MIVisionX/en/latest/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AMD 计算机视觉工具包：OpenVX 引擎、RPP 扩展与 RunVX 执行器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

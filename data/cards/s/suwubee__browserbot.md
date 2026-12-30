@@ -1,6 +1,6 @@
 # suwubee/browserbot
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/suwubee/browserbot) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/suwubee/browserbot) · 个人维护 · 中文 README
 
 **Chrome/Edge 浏览器自动化插件：录制回放、AI 流程与 MCP 服务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "suwubee/browserbot 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-25", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-25 3 → 2026-12-29 3（+0）
+2026-12-25 3 → 2026-12-30 4（+1）
 
 
 ---

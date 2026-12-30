@@ -1,6 +1,6 @@
 # google-deepmind/gemini-robotics-sdk
 
-⭐ 656 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/google-deepmind/gemini-robotics-sdk) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Gemini Robotics 模型全生命周期 SDK：访问/服务/评测/微调**
 
@@ -11,7 +11,7 @@ Google DeepMind 发布的 Python SDK，为 Gemini Robotics 系列模型提供访
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

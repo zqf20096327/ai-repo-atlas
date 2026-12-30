@@ -1,6 +1,6 @@
 # KyaniteLabs/SandRunes
 
-⭐ 8 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/KyaniteLabs/SandRunes) · 组织维护
+⭐ 12 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/KyaniteLabs/SandRunes) · [官网](https://sandrunes.dev) · 组织维护
 
 **跨厂商 Vulkan/裸机加速的本地 GGUF 模型推理引擎**
 
@@ -45,12 +45,12 @@ llama.cpp 的分支，保留上游工具（llama-cli、llama-bench、llama-serve
 ```mermaid
 xychart-beta
     title "KyaniteLabs/SandRunes 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 7 --> 13
+    line [8, 12]
 ```
 
-2026-12-28 8 → 2026-12-29 8（+0）
+2026-12-28 8 → 2026-12-30 12（+4）
 
 
 ---

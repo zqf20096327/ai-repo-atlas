@@ -1,6 +1,6 @@
 # tuanx18/data-engineer-portfolio
 
-⭐ 159 · 推送 2026-04-14 · [GitHub](https://github.com/tuanx18/data-engineer-portfolio) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人数据工程作品集：展示技能、项目与职业进展**
 

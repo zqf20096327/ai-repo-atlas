@@ -1,6 +1,6 @@
 # dimssrmdn01/crypto-prophet-dashboard
 
-⭐ 10 · HTML · 推送 2026-08-07 · [GitHub](https://github.com/dimssrmdn01/crypto-prophet-dashboard) · [官网](https://dimssrmdn01.github.io/crypto-prophet-dashboard/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向加密货币/黄金/外汇的实时价格预测仪表盘**
 

@@ -1,6 +1,6 @@
 # sandst1/remind
 
-⭐ 85 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/sandst1/remind) · [官网](https://sandst1.github.io/remind/) · 个人维护
+⭐ 86 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/sandst1/remind) · [官网](https://sandst1.github.io/remind/) · 个人维护
 
 **面向 AI Agent 的本地长期记忆层（MCP/CLI）**
 
@@ -45,12 +45,12 @@ Remind 是给 LLM/Agent 用的确定性记忆基底：以 episode（原始经历
 ```mermaid
 xychart-beta
     title "sandst1/remind 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 83 --> 86
-    line [84, 85, 85]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
+    y-axis "stars" 83 --> 87
+    line [84, 85, 86]
 ```
 
-2026-11-30 84 → 2026-12-29 85（+1）
+2026-12-01 84 → 2026-12-30 86（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # allinherog-star/ai-skills
 
-⭐ 57 · Python · 推送 2026-11-06 · [GitHub](https://github.com/allinherog-star/ai-skills) · [官网](https://ai-skills.ai) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向职业与行业场景的 AI 技能库目录（245 个技能）**
 

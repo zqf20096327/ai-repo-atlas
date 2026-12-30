@@ -1,6 +1,6 @@
 # jenkinsci/ai-agent-plugin
 
-⭐ 21 · Java · MIT · 推送 2026-12-14 · [GitHub](https://github.com/jenkinsci/ai-agent-plugin) · [官网](https://plugins.jenkins.io/ai-agent/) · 组织维护
+⭐ 21 · Java · MIT · 推送 2026-12-28 · [GitHub](https://github.com/jenkinsci/ai-agent-plugin) · [官网](https://plugins.jenkins.io/ai-agent/) · 组织维护
 
 **Jenkins 插件：在 CI 流水线中运行多种 AI 编码 Agent 的构建步骤**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jenkinsci/ai-agent-plugin 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-30 20 → 2026-12-29 21（+1）
+2026-12-01 20 → 2026-12-30 21（+1）
 
 
 ---

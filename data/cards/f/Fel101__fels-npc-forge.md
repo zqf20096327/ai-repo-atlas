@@ -1,6 +1,6 @@
 # Fel101/fels-npc-forge
 
-⭐ 4 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Fel101/fels-npc-forge) · [官网](https://fel101.github.io/#npc-forge) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Fel101/fels-npc-forge) · [官网](https://fel101.github.io/#npc-forge) · 个人维护
 
 **本地游戏 NPC 角色生成器：从一句话到立绘、行走图、3D 模型与语音**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Fel101/fels-npc-forge 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-25 4 → 2026-12-29 4（+0）
+2026-12-25 4 → 2026-12-30 4（+0）
 
 
 ---

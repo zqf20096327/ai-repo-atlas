@@ -1,6 +1,6 @@
 # iamarxs/AnyWorld
 
-⭐ 46 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/iamarxs/AnyWorld) · 个人维护
+⭐ 47 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/iamarxs/AnyWorld) · 个人维护
 
 **多人浏览器文字冒险游戏，AI 担任地下城主生成剧情**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iamarxs/AnyWorld 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 43 --> 47
-    line [44, 45, 46, 46]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 43 --> 48
+    line [44, 45, 46, 47]
 ```
 
-2026-11-30 44 → 2026-12-29 46（+2）
+2026-12-01 44 → 2026-12-30 47（+3）
 
 
 ---

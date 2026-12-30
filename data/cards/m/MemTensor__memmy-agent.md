@@ -1,6 +1,6 @@
 # MemTensor/memmy-agent
 
-⭐ 2,424 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/MemTensor/memmy-agent) · [官网](https://memmy.bot) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **为各类 AI Agent 提供共享本地记忆与持久上下文的工具**
 
@@ -11,7 +11,7 @@ Memmy 将用户与各 AI 工具的本地协作历史转化为结构化记忆，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

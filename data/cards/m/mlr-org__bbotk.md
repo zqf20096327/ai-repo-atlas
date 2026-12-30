@@ -1,6 +1,6 @@
 # mlr-org/bbotk
 
-⭐ 26 · R · LGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/mlr-org/bbotk) · [官网](https://bbotk.mlr-org.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 语言黑盒优化框架：优化任意用户目标函数**
 
@@ -11,7 +11,7 @@ mlr-org 维护的 R 黑盒优化基础包：通过 paradox 包定义搜索空间
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | LGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Cap-of-tea/GDD
 
-⭐ 13 · C# · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/Cap-of-tea/GDD) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发者的 AI 浏览器农场：39 个 MCP 工具驱动多 Chromium 实例**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

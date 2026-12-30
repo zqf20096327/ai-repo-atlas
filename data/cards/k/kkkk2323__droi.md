@@ -1,6 +1,6 @@
 # kkkk2323/droi
 
-⭐ 15 · Go · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/kkkk2323/droi) · [官网](https://github.com/kkkk2323/droi/releases/latest) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Factory Droid 编码 agent 提供的原生桌面与 iPhone 客户端**
 
@@ -11,7 +11,7 @@ Droi 是 Factory Droid 编码 agent 的原生客户端，本身不含 agent 运�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

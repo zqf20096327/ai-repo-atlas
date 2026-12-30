@@ -1,6 +1,6 @@
 # Fei2411/TokenView
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Fei2411/TokenView) · 个人维护 · 中文 README
+⭐ 29 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Fei2411/TokenView) · 个人维护 · 中文 README
 
 **为编码 Agent 读取本地日志的令牌用量与缓存效率仪表盘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Fei2411/TokenView 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 13 --> 30
+    line [14, 29]
 ```
 
-2026-12-28 14 → 2026-12-29 14（+0）
+2026-12-28 14 → 2026-12-30 29（+15）
 
 
 ---

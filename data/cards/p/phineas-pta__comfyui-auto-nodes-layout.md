@@ -1,6 +1,6 @@
 # phineas-pta/comfyui-auto-nodes-layout
 
-⭐ 75 · JavaScript · Unlicense · 推送 2026-05-19 · [GitHub](https://github.com/phineas-pta/comfyui-auto-nodes-layout) · [官网](https://registry.comfy.org/nodes/comfyui-auto-nodes-layout) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 工作流节点自动布局扩展，改善可视化连线**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点扩展：针对工作流（有向无环图）应用分层
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Unlicense |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

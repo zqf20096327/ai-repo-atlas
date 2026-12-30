@@ -1,6 +1,6 @@
 # anthropics/claude-agent-sdk-python
 
-⭐ 8,882 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/anthropics/claude-agent-sdk-python) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 Python 开发者的 Claude Agent SDK，接入 Claude Code 构建智能体**
 
@@ -11,7 +11,7 @@ Anthropic 官方的 Python SDK，封装对 Claude Code 的调用：query() 异�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

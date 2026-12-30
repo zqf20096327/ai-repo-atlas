@@ -1,6 +1,6 @@
 # Rikorose/DeepFilterNet
 
-⭐ 5,300 · Python · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/Rikorose/DeepFilterNet) · [官网](https://huggingface.co/spaces/hshr/DeepFilterNet2) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **全频带音频（48kHz）实时语音降噪框架，基于深度滤波**
 
@@ -11,7 +11,7 @@ DeepFilterNet 是面向全频带音频（48kHz）的低复杂度语音增强框�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

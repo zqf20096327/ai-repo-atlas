@@ -1,6 +1,6 @@
 # abiroland/AI-MRG-Framework
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/abiroland/AI-MRG-Framework) · [官网](https://pypi.org/project/ai-mrg/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **美国银行业 AI/模型风险治理工具包：登记、分级、验证并生成监管证据**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

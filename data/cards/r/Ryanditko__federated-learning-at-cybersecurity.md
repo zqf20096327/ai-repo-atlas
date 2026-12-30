@@ -1,6 +1,6 @@
 # Ryanditko/federated-learning-at-cybersecurity
 
-⭐ 31 · Python · 推送 2026-05-04 · [GitHub](https://github.com/Ryanditko/federated-learning-at-cybersecurity) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **科研项目：检测并缓解联邦学习中的投毒攻击**
 

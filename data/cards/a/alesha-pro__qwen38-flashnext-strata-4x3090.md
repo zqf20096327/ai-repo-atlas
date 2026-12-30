@@ -1,6 +1,6 @@
 # alesha-pro/qwen38-flashnext-strata-4x3090
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/alesha-pro/qwen38-flashnext-strata-4x3090) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/alesha-pro/qwen38-flashnext-strata-4x3090) · 个人维护
 
 **在双 RTX 3090 上运行 Qwen3.8-Flash-Next 的完整复现配方**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alesha-pro/qwen38-flashnext-strata-4x3090 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-21", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-21", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-11-30 10 → 2026-12-29 13（+3）
+2026-12-01 10 → 2026-12-30 14（+4）
 
 
 ---

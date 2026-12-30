@@ -1,6 +1,6 @@
 # Skull-boy/scyvera
 
-⭐ 25 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Skull-boy/scyvera) · [官网](https://skull-boy.github.io/scyvera/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 AI agent 声明并运行时强制执行权限边界的治理层**
 
@@ -11,7 +11,7 @@ Scyvera 为 AI agent 提供运行时治理：以 contract.yaml 契约文件声�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

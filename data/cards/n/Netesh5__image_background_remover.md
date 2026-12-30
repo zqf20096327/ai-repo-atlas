@@ -1,6 +1,6 @@
 # Netesh5/image_background_remover
 
-⭐ 30 · Shell · BSD-3-Clause · 推送 2026-09-13 · [GitHub](https://github.com/Netesh5/image_background_remover) · [官网](https://pub.dev/packages/image_background_remover) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Flutter 图像抠图包：内置 ONNX 模型离线去除图片背景**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

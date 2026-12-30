@@ -1,6 +1,6 @@
 # ElyMeteor/JKLinenet
 
-⭐ 7 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ElyMeteor/JKLinenet) · 个人维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ElyMeteor/JKLinenet) · 个人维护 · 中文 README
 
 **面向动漫创作者与开发者的轻量级线稿提取模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ElyMeteor/JKLinenet 星数(近 7 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 2 --> 9
-    line [3, 4, 5, 6, 8, 7, 7]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 2 --> 10
+    line [3, 4, 5, 6, 8, 7, 9]
 ```
 
-2026-12-12 3 → 2026-12-29 7（+4）
+2026-12-12 3 → 2026-12-30 9（+6）
 
 
 ---

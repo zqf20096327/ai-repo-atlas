@@ -1,6 +1,6 @@
 # ESA-PhiLab/iris
 
-⭐ 175 · JavaScript · GPL-3.0 · 推送 2026-10-09 · [GitHub](https://github.com/ESA-PhiLab/iris) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **卫星图像人工标注工具：AI 辅助加速地学训练集制作**
 
@@ -11,7 +11,7 @@ ESA PhiLab 维护的半自动图像分割标注工具，面向地球观测机器
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

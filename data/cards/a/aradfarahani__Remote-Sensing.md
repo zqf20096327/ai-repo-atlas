@@ -1,6 +1,6 @@
 # aradfarahani/Remote-Sensing
 
-⭐ 39 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aradfarahani/Remote-Sensing) · [官网](https://FEZtool.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Python 遥感技术学习项目：15 个主题文件夹覆盖从影像导入到 CNN 分类**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

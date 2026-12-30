@@ -1,6 +1,6 @@
 # Yalbedt/StarAnswer-Chaoxing
 
-⭐ 9 · JavaScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Yalbedt/StarAnswer-Chaoxing) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Yalbedt/StarAnswer-Chaoxing) · 个人维护 · 中文 README
 
 **超星学习通多端 AI 答题助手，题面识别后生成作答供人工核对**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Yalbedt/StarAnswer-Chaoxing 星数(近 7 点)"
-    x-axis ["2026-12-10", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-25", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 10
-    line [3, 4, 5, 6, 8, 9, 9]
+    x-axis ["2026-12-10", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-25", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 5, 6, 8, 9, 10]
 ```
 
-2026-12-10 3 → 2026-12-29 9（+6）
+2026-12-10 3 → 2026-12-30 10（+7）
 
 
 ---

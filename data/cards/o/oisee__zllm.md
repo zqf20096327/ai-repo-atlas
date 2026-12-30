@@ -1,6 +1,6 @@
 # oisee/zllm
 
-⭐ 72 · ABAP · MIT · 推送 2026-01-01 · [GitHub](https://github.com/oisee/zllm) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **纯 ABAP 实现的企业 LLM 编排框架，供 SAP 开发者构建 AI 工作流**
 
@@ -11,7 +11,7 @@ ZLLM 是运行于 SAP/ABAP 系统内的 LLM 编排框架，功能包括顺序/�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # KaiFelixBennett/gemma4-turboquant-rdna4
 
-⭐ 13 · Python · MIT · 推送 2026-10-05 · [GitHub](https://github.com/KaiFelixBennett/gemma4-turboquant-rdna4) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 32GB AMD RDNA4 GPU 上跑满 Gemma-4-31B 256K 上下文的补丁与实测报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

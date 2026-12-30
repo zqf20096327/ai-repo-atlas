@@ -1,6 +1,6 @@
 # PIXEL-API/PixelAPI
 
-⭐ 70 · Go · LGPL-3.0 · 推送 2026-09-18 · [GitHub](https://github.com/PIXEL-API/PixelAPI) · [官网](https://ai-pixel.online) · 组织维护 · 中文 README
+⭐ 71 · Go · LGPL-3.0 · 推送 2026-09-18 · [GitHub](https://github.com/PIXEL-API/PixelAPI) · [官网](https://ai-pixel.online) · 组织维护 · 中文 README
 
 **账号共享型 AI API 网关：多平台接入、调度与 Token 级分账**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PIXEL-API/PixelAPI 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-16", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 66 --> 71
-    line [67, 68, 69, 70, 70]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-16", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 66 --> 72
+    line [67, 68, 69, 70, 71]
 ```
 
-2026-11-30 67 → 2026-12-29 70（+3）
+2026-12-01 67 → 2026-12-30 71（+4）
 
 
 ---

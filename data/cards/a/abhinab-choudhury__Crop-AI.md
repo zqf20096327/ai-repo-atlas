@@ -1,6 +1,6 @@
 # abhinab-choudhury/Crop-AI
 
-⭐ 12 · Jupyter Notebook · 推送 2026-11-22 · [GitHub](https://github.com/abhinab-choudhury/Crop-AI) · [官网](https://deepwiki.com/abhinab-choudhury/Crop-AI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向农民的作物病害诊断与多语言离线 AI 助手应用**
 

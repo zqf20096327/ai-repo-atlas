@@ -1,6 +1,6 @@
 # vjintageboy/moodiki
 
-⭐ 11 · Dart · 推送 2026-11-18 · [GitHub](https://github.com/vjintageboy/moodiki) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向有心理健康记录需求的用户的 AI 心情日志与冥想应用**
 

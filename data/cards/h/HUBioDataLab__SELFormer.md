@@ -1,6 +1,6 @@
 # HUBioDataLab/SELFormer
 
-⭐ 117 · Python · 推送 2026-12-21 · [GitHub](https://github.com/HUBioDataLab/SELFormer) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 SELFIES 的化学语言模型，用于分子表示学习与性质预测**
 

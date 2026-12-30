@@ -1,6 +1,6 @@
 # pytorch/ignite
 
-⭐ 4,818 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/pytorch/ignite) · [官网](https://pytorch-ignite.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PyTorch 高层库：简化神经网络训练与评估流程**
 
@@ -11,7 +11,7 @@ PyTorch 官方生态中的高层训练库，通过 Engine 与 Events/Handlers �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

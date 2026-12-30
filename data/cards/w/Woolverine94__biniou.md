@@ -1,6 +1,6 @@
 # Woolverine94/biniou
 
-⭐ 1,158 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Woolverine94/biniou) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的本地生成式 AI WebUI：文/图/音/视频/3D 多模块生成**
 
@@ -11,7 +11,7 @@ biniou 是一个自托管的生成式 AI WebUI，通过模块化界面在本地�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

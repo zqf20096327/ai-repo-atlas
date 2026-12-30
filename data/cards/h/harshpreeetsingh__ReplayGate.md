@@ -1,6 +1,6 @@
 # harshpreeetsingh/ReplayGate
 
-⭐ 4 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/harshpreeetsingh/ReplayGate) · [官网](https://replaygate-ai.kindly-snowboard.workers.dev/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/harshpreeetsingh/ReplayGate) · [官网](https://replaygate-ai.kindly-snowboard.workers.dev/) · 个人维护
 
 **在标注工单上对比 LLM 提示词、拦截发布前回归的评测工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "harshpreeetsingh/ReplayGate 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-24 4 → 2026-12-29 4（+0）
+2026-12-24 4 → 2026-12-30 4（+0）
 
 
 ---

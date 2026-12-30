@@ -1,6 +1,6 @@
 # quanbao2603/prompt2aws
 
-⭐ 16 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/quanbao2603/prompt2aws) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/quanbao2603/prompt2aws) · 个人维护
 
 **本地优先的 AWS 架构语义工作台：设计、评审、仿真与导出**
 
@@ -47,12 +47,12 @@ Rust 编写的本地优先、面向 AWS 的语义架构工作台，提供 Local 
 ```mermaid
 xychart-beta
     title "quanbao2603/prompt2aws 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 6 --> 17
-    line [7, 13, 16, 16]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 6 --> 19
+    line [7, 13, 16, 18]
 ```
 
-2026-12-26 7 → 2026-12-29 16（+9）
+2026-12-26 7 → 2026-12-30 18（+11）
 
 
 ---

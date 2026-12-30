@@ -1,6 +1,6 @@
 # NingyuSUN/bioai-evidence-validator
 
-⭐ 148 · HTML · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/NingyuSUN/bioai-evidence-validator) · [官网](https://ningyusun.github.io/bioai-evidence-validator/) · 个人维护
+⭐ 149 · HTML · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/NingyuSUN/bioai-evidence-validator) · [官网](https://ningyusun.github.io/bioai-evidence-validator/) · 个人维护
 
 **审计 AI 生成的生物医学声明并按用途决定是否收录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NingyuSUN/bioai-evidence-validator 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30"]
     y-axis "stars" 136 --> 152
-    line [151, 150, 137, 139, 140, 138, 146, 147, 148, 148]
+    line [151, 150, 137, 139, 140, 138, 146, 147, 148, 149]
 ```
 
-2026-11-30 151 → 2026-12-29 148（-3）
+2026-12-01 151 → 2026-12-30 149（-2）
 
 
 ---

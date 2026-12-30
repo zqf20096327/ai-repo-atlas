@@ -1,6 +1,6 @@
 # r-muresan/screen.vision
 
-⭐ 308 · TypeScript · MIT · 推送 2026-02-20 · [GitHub](https://github.com/r-muresan/screen.vision) · [官网](https://screen.vision) · 个人维护
+⭐ 307 · TypeScript · MIT · 推送 2026-02-20 · [GitHub](https://github.com/r-muresan/screen.vision) · [官网](https://screen.vision) · 个人维护
 
 **屏幕实时指导应用：描述目标后逐步获得 AI 操作指引**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "r-muresan/screen.vision 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 307 --> 310
-    line [309, 308, 308]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 306 --> 310
+    line [309, 308, 307]
 ```
 
-2026-11-30 309 → 2026-12-29 308（-1）
+2026-12-01 309 → 2026-12-30 307（-2）
 
 
 ---

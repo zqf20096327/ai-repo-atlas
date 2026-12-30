@@ -1,6 +1,6 @@
 # chandshy/mailpouch
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/chandshy/mailpouch) · [官网](https://www.npmjs.com/package/mailpouch) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/chandshy/mailpouch) · [官网](https://www.npmjs.com/package/mailpouch) · 个人维护
 
 **MCP 服务器：让 AI 客户端在权限管控下访问 Proton Mail**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chandshy/mailpouch 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-19", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-19", "2026-12-20", "2026-12-30"]
     y-axis "stars" 16 --> 21
     line [17, 18, 19, 20, 20]
 ```
 
-2026-11-30 17 → 2026-12-29 20（+3）
+2026-12-01 17 → 2026-12-30 20（+3）
 
 
 ---

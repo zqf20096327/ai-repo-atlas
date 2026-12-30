@@ -1,6 +1,6 @@
 # jaurakunal/isitsecure
 
-⭐ 48 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/jaurakunal/isitsecure) · [官网](https://jaurakunal.github.io/isitsecure/) · 个人维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/jaurakunal/isitsecure) · [官网](https://jaurakunal.github.io/isitsecure/) · 个人维护
 
 **给非安全背景开发者的 Web 应用安全扫描器：一条命令跑 SAST+DAST+AI 审查**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "jaurakunal/isitsecure 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-15", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-15", "2026-12-16", "2026-12-30"]
     y-axis "stars" 43 --> 49
-    line [44, 46, 47, 48, 48]
+    line [44, 46, 47, 48, 47]
 ```
 
-2026-11-30 44 → 2026-12-29 48（+4）
+2026-12-01 44 → 2026-12-30 47（+3）
 
 
 ---

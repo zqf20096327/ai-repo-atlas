@@ -1,6 +1,6 @@
 # open-mmlab/mmpose
 
-⭐ 8,158 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/open-mmlab/mmpose) · [官网](https://mmpose.readthedocs.io/en/latest/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **基于 PyTorch 的开源姿态估计工具箱与基准**
 
@@ -11,7 +11,7 @@ MMPose 是 OpenMMLab 项目下的姿态估计开源工具箱，基于 PyTorch（
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

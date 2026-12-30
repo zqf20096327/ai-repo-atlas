@@ -1,6 +1,6 @@
 # noxred-research/browserx
 
-⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/noxred-research/browserx) · [官网](https://browserx.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向授权安全研究的 Rust 浏览器池与会话托管服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

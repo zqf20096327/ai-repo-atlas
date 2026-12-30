@@ -1,6 +1,6 @@
 # youssefHosni/Data-Science-Handbook
 
-⭐ 569 · 推送 2026-12-25 · [GitHub](https://github.com/youssefHosni/Data-Science-Handbook) · [官网](https://todatabeyond.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **数据科学学习者的一站式课程/书籍资源清单**
 

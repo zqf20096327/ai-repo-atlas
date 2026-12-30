@@ -1,6 +1,6 @@
 # google-deepmind/game_arena
 
-⭐ 119 · Python · Apache-2.0 · 推送 2026-02-02 · [GitHub](https://github.com/google-deepmind/game_arena) · [官网](https://kaggle.com/game-arena) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Google DeepMind 开发的 LLM 博弈对战评测框架**
 
@@ -11,7 +11,7 @@ Game Arena（Kaggle 平台）所用的 harness，开源于此仓库：编排游�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

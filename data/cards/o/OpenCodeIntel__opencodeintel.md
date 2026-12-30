@@ -1,6 +1,6 @@
 # OpenCodeIntel/opencodeintel
 
-⭐ 11 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/OpenCodeIntel/opencodeintel) · [官网](https://opencodeintel.com) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/OpenCodeIntel/opencodeintel) · 个人维护
 
 **为开发者与 AI 编码代理提供语义代码搜索的平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OpenCodeIntel/opencodeintel 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 11（+0）
 
 
 ---

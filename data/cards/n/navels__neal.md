@@ -1,6 +1,6 @@
 # navels/neal
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/navels/neal) · 个人维护
+⭐ 30 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/navels/neal) · 个人维护
 
 **多角色协作的计划驱动编码 agent 循环 CLI**
 
@@ -45,12 +45,12 @@ neal 是一个本地命令行工具，将用户撰写的计划文档通过 plann
 ```mermaid
 xychart-beta
     title "navels/neal 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-30 30（+0）
 
 
 ---

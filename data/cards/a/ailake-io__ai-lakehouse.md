@@ -1,6 +1,6 @@
 # ailake-io/ai-lakehouse
 
-⭐ 46 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ailake-io/ai-lakehouse) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **向量原生 Lakehouse 文件格式：单文件统一表格数据、嵌入与向量检索**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

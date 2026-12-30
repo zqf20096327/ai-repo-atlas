@@ -1,6 +1,6 @@
 # Prismer-AI/signet
 
-⭐ 40 · Rust · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/Prismer-AI/signet) · [官网](https://signet-auth.vercel.app/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **为 AI agent 工具调用提供密码学签名与授权凭证的信任层**
 
@@ -11,7 +11,7 @@ Signet 为 AI agent 的每次工具调用生成 Ed25519 签名凭证，写入 SH
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

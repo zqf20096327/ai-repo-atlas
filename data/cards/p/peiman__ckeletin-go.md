@@ -1,6 +1,6 @@
 # peiman/ckeletin-go
 
-⭐ 12 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/peiman/ckeletin-go) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI-first Go CLI 脚手架框架：让 AI 编码代理产出结构正确的代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

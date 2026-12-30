@@ -1,6 +1,6 @@
 # emptymalei/deep-learning
 
-⭐ 28 · Python · 推送 2026-11-16 · [GitHub](https://github.com/emptymalei/deep-learning) · [官网](https://emptymalei.github.io/deep-learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人深度学习学习笔记站点：以叙事式条目整理时序预测等知识**
 

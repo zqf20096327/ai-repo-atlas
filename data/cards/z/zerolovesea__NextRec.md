@@ -1,6 +1,6 @@
 # zerolovesea/NextRec
 
-⭐ 144 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/zerolovesea/NextRec) · [官网](http://zerolovesea.github.io/NextRec/zh/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于 PyTorch 的统一推荐系统框架，供研究与工程团队建模训练**
 
@@ -11,7 +11,7 @@ NextRec 是基于 PyTorch 的推荐系统框架，面向研究工程团队与推
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

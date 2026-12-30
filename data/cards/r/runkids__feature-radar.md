@@ -1,6 +1,6 @@
 # runkids/feature-radar
 
-⭐ 17 · Shell · MIT · 推送 2026-09-28 · [GitHub](https://github.com/runkids/feature-radar) · 个人维护
+⭐ 18 · Shell · MIT · 推送 2026-12-28 · [GitHub](https://github.com/runkids/feature-radar) · 个人维护
 
 **给编程 Agent 的功能规划技能：跨会话积累产品决策记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "runkids/feature-radar 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-30 18（+1）
 
 
 ---

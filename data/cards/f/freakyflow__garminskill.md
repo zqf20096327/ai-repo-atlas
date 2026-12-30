@@ -1,6 +1,6 @@
 # freakyflow/garminskill
 
-⭐ 19 · Python · 推送 2026-02-11 · [GitHub](https://github.com/freakyflow/garminskill) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将 Garmin Connect 健康数据同步为 markdown 的 OpenClaw 技能**
 

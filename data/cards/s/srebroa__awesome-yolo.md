@@ -1,6 +1,6 @@
 # srebroa/awesome-yolo
 
-⭐ 111 · 推送 2026-02-14 · [GitHub](https://github.com/srebroa/awesome-yolo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **YOLO 系列目标检测算法的策展清单与基准对比**
 

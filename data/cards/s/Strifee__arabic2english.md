@@ -1,6 +1,6 @@
 # Strifee/arabic2english
 
-⭐ 30 · Jupyter Notebook · 推送 2026-04-01 · [GitHub](https://github.com/Strifee/arabic2english) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从零训练的阿拉伯语→英语 Transformer 神经机器翻译实现**
 

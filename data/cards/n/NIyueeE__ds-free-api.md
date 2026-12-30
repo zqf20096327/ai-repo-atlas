@@ -1,6 +1,6 @@
 # NIyueeE/ds-free-api
 
-⭐ 891 · Rust · GPL-3.0 · 推送 2026-10-08 · [GitHub](https://github.com/NIyueeE/ds-free-api) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把 DeepSeek 免费网页端反代为 OpenAI/Anthropic 兼容 API 的 Rust 代理**
 
@@ -11,7 +11,7 @@ Rust 实现的单二进制 API 代理服务：将 DeepSeek 网页端对话反代
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

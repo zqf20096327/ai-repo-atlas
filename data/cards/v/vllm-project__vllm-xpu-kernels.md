@@ -1,6 +1,6 @@
 # vllm-project/vllm-xpu-kernels
 
-⭐ 92 · C++ · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/vllm-project/vllm-xpu-kernels) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **vLLM 的 Intel GPU(XPU) 自定义内核组件**
 
@@ -11,7 +11,7 @@ vLLM 项目的 XPU 后端组件，为 Intel GPU 提供 SYCL/DPC++ 编写、基�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

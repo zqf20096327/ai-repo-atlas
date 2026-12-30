@@ -1,6 +1,6 @@
 # healsdata/ai-training-opt-out
 
-⭐ 160 · HTML · Unlicense · 推送 2026-11-29 · [GitHub](https://github.com/healsdata/ai-training-opt-out) · 个人维护
+⭐ 159 · HTML · Unlicense · 推送 2026-12-27 · [GitHub](https://github.com/healsdata/ai-training-opt-out) · 个人维护
 
 **汇总各平台拒绝内容被用于 AI 训练的设置与标签**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "healsdata/ai-training-opt-out 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 159 --> 161
-    line [160, 160]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 158 --> 161
+    line [160, 159]
 ```
 
-2026-11-30 160 → 2026-12-29 160（+0）
+2026-12-01 160 → 2026-12-30 159（-1）
 
 
 ---

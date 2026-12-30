@@ -1,6 +1,6 @@
 # wanshuiyin/Anti-Autoresearch
 
-⭐ 188 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/wanshuiyin/Anti-Autoresearch) · 个人维护 · 中文 README
+⭐ 188 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/wanshuiyin/Anti-Autoresearch) · 个人维护 · 中文 README
 
 **审稿人侧的论文诚信取证工具：审计自洽性与编造并出确定性裁决**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wanshuiyin/Anti-Autoresearch 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-28", "2026-12-30"]
     y-axis "stars" 182 --> 189
     line [183, 184, 185, 186, 187, 188, 188]
 ```
 
-2026-11-30 183 → 2026-12-29 188（+5）
+2026-12-01 183 → 2026-12-30 188（+5）
 
 
 ---

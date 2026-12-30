@@ -1,6 +1,6 @@
 # minpeter/pi-eni
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/minpeter/pi-eni) · [官网](https://www.npmjs.com/package/pi-eni) · 个人维护
+⭐ 34 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/minpeter/pi-eni) · [官网](https://www.npmjs.com/package/pi-eni) · 个人维护
 
 **pi/omo 的模型感知 spell 路由扩展：按模型版本注入提示词**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "minpeter/pi-eni 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 0 --> 36
-    line [3, 29, 33, 33]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-30"]
+    y-axis "stars" 0 --> 37
+    line [3, 29, 33, 34]
 ```
 
-2026-12-07 3 → 2026-12-29 33（+30）
+2026-12-07 3 → 2026-12-30 34（+31）
 
 
 ---

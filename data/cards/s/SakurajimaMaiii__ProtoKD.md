@@ -1,6 +1,6 @@
 # SakurajimaMaiii/ProtoKD
 
-⭐ 62 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/SakurajimaMaiii/ProtoKD) · [官网](https://arxiv.org/abs/2303.09830) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ICASSP 2023 论文 ProtoKD 官方实现：模态缺失下的医学图像分割**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

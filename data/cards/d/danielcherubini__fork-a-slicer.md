@@ -1,6 +1,6 @@
 # danielcherubini/fork-a-slicer
 
-⭐ 31 · 推送 2026-05-13 · [GitHub](https://github.com/danielcherubini/fork-a-slicer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI agent 使用的分步文档：指导 Fork OrcaSlicer 并接入 Bambu 打印机**
 

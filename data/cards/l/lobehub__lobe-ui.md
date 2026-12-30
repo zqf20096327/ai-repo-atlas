@@ -1,6 +1,6 @@
 # lobehub/lobe-ui
 
-⭐ 2,333 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lobehub/lobe-ui) · [官网](https://ui.lobehub.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为开发者提供构建 AI 聊天与 AIGC Web 应用的 React 组件库**
 
@@ -11,7 +11,7 @@ LobeHub 的开源 React 组件库，用于构建 AI 聊天与 AIGC Web 应用。
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

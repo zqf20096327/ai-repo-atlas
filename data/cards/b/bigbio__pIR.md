@@ -1,6 +1,6 @@
 # bigbio/pIR
 
-⭐ 10 · R · 推送 2026-04-15 · [GitHub](https://github.com/bigbio/pIR) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 SVM 的肽/蛋白质等电点估算 R 包**
 

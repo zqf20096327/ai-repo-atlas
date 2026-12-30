@@ -1,6 +1,6 @@
 # yzfly/Awesome-AGI-Agents
 
-⭐ 577 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/yzfly/Awesome-AGI-Agents) · [官网](https://agents.art) · 个人维护 · 中文 README
+⭐ 578 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/yzfly/Awesome-AGI-Agents) · [官网](https://agents.art) · 个人维护 · 中文 README
 
 **AI Agent 领域的精选资源清单，持续更新**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yzfly/Awesome-AGI-Agents 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-14", "2026-12-15", "2026-12-21", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-14", "2026-12-15", "2026-12-21", "2026-12-25", "2026-12-30"]
     y-axis "stars" 573 --> 580
-    line [574, 575, 576, 577, 578, 579, 578, 577, 577]
+    line [574, 575, 576, 577, 578, 579, 578, 577, 578]
 ```
 
-2026-11-30 574 → 2026-12-29 577（+3）
+2026-12-01 574 → 2026-12-30 578（+4）
 
 
 ---

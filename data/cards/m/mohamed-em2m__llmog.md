@@ -1,6 +1,6 @@
 # mohamed-em2m/llmog
 
-⭐ 25 · HTML · 推送 2026-12-26 · [GitHub](https://github.com/mohamed-em2m/llmog) · 个人维护
+⭐ 25 · HTML · 推送 2026-12-29 · [GitHub](https://github.com/mohamed-em2m/llmog) · 个人维护
 
 **用 VLM 做零训练目标检测与 YOLO 数据集重标注的库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mohamed-em2m/llmog 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-30 25（+0）
 
 
 ---

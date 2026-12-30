@@ -1,6 +1,6 @@
 # Sidhilynx/fenna
 
-⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/Sidhilynx/fenna) · [官网](https://fenna.sidhilynx.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地运行的常驻 AI bot 工作组，用已有 AI 订阅干活**
 
@@ -11,7 +11,7 @@ Electron 桌面应用（v0.9），将多个常驻 bot 部署在用户本机：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

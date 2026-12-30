@@ -1,6 +1,6 @@
 # olwal/scope-ai-language
 
-⭐ 10 · Python · 推送 2026-06-30 · [GitHub](https://github.com/olwal/scope-ai-language) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Daydream Scope 提供实时视频推理/生成的 AI 插件集**
 

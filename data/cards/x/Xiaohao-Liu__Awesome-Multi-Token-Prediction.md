@@ -1,6 +1,6 @@
 # Xiaohao-Liu/Awesome-Multi-Token-Prediction
 
-⭐ 225 · 推送 2026-10-30 · [GitHub](https://github.com/Xiaohao-Liu/Awesome-Multi-Token-Prediction) · 个人维护
+⭐ 226 · 推送 2026-10-30 · [GitHub](https://github.com/Xiaohao-Liu/Awesome-Multi-Token-Prediction) · 个人维护
 
 **面向研究者的多 Token 预测（MTP）论文与资源清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Xiaohao-Liu/Awesome-Multi-Token-Prediction 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-20", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 218 --> 226
-    line [219, 220, 221, 222, 223, 224, 225, 225]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-20", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 218 --> 227
+    line [219, 220, 221, 222, 223, 224, 225, 226]
 ```
 
-2026-11-30 219 → 2026-12-29 225（+6）
+2026-12-01 219 → 2026-12-30 226（+7）
 
 
 ---

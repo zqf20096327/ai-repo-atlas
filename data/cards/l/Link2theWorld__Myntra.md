@@ -1,6 +1,6 @@
 # Link2theWorld/Myntra
 
-⭐ 333 · Dart · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Link2theWorld/Myntra) · [官网](https://link2theworld.github.io/Myntra/) · 组织维护 · 中文 README
+⭐ 346 · Dart · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Link2theWorld/Myntra) · [官网](https://link2theworld.github.io/Myntra/) · 组织维护 · 中文 README
 
 **防止 AI 编程代理泄露真实 IP 的开源桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Link2theWorld/Myntra 星数(近 9 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 56 --> 358
-    line [81, 125, 160, 277, 308, 319, 329, 333, 333]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 55 --> 372
+    line [81, 125, 160, 277, 308, 319, 329, 333, 346]
 ```
 
-2026-12-21 81 → 2026-12-29 333（+252）
+2026-12-21 81 → 2026-12-30 346（+265）
 
 
 ---

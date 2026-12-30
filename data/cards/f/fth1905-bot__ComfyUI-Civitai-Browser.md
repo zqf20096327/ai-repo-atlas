@@ -1,6 +1,6 @@
 # fth1905-bot/ComfyUI-Civitai-Browser
 
-⭐ 31 · JavaScript · MIT · 推送 2026-10-03 · [GitHub](https://github.com/fth1905-bot/ComfyUI-Civitai-Browser) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 内浏览 Civitai 工作流与模型并一键配齐的扩展**
 
@@ -11,7 +11,7 @@ ComfyUI 前端+API 扩展，在侧栏增加 Civitai 浏览页：可按类别搜�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

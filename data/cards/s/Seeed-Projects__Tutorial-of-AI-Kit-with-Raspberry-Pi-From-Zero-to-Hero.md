@@ -1,6 +1,6 @@
 # Seeed-Projects/Tutorial-of-AI-Kit-with-Raspberry-Pi-From-Zero-to-Hero
 
-⭐ 318 · Jupyter Notebook · MIT · 推送 2026-01-21 · [GitHub](https://github.com/Seeed-Projects/Tutorial-of-AI-Kit-with-Raspberry-Pi-From-Zero-to-Hero) · [官网](https://seeed-projects.github.io/Tutorial-of-AI-Kit-with-Raspberry-Pi-From-Zero-to-Hero/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **树莓派 AI Kit 从入门到进阶的计算机视觉/LLM 教程课程**
 
@@ -11,7 +11,7 @@ Seeed Projects 维护的分章教程仓库：教授在 Raspberry Pi 上利用 AI
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # cleanlab/cleanlab
 
-⭐ 11,798 · Python · Apache-2.0 · 推送 2026-01-13 · [GitHub](https://github.com/cleanlab/cleanlab) · [官网](https://cleanlab.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的数据质量与标签错误检测库（data-centric AI）**
 
@@ -11,7 +11,7 @@ Python 库，用用户已有的 ML 模型输出的特征嵌入与预测概率，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

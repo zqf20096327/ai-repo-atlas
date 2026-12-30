@@ -1,6 +1,6 @@
 # youssefHosni/Practical-Machine-Learning
 
-⭐ 945 · Jupyter Notebook · 推送 2026-12-25 · [GitHub](https://github.com/youssefHosni/Practical-Machine-Learning) · [官网](https://todatabeyond.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **覆盖机器学习全生命周期的教程与文章集**
 

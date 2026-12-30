@@ -1,6 +1,6 @@
 # FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP
 
-⭐ 4 · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP) · [官网](https://huggingface.co/collections/FangZhangTNS/qwen4-35b-a3b-pruned-writing-and-rp-16g-24g-32g8g-6b1de9b398d9f84219c4c726) · 个人维护 · 中文 README
+⭐ 6 · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP) · [官网](https://huggingface.co/collections/FangZhangTNS/qwen4-35b-a3b-pruned-writing-and-rp-16g-24g-32g8g-6b1de9b398d9f84219c4c726) · 个人维护 · 中文 README
 
 **面向 16–32G 内存+8G 显存家用主机的中文写作/角色扮演剪枝模型权重**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-21", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 6]
 ```
 
-2026-12-21 3 → 2026-12-29 4（+1）
+2026-12-21 3 → 2026-12-30 6（+3）
 
 
 ---

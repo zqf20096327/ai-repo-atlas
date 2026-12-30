@@ -1,6 +1,6 @@
 # n0connect/Yummi
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/n0connect/Yummi) · 个人维护
+⭐ 14 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/n0connect/Yummi) · 个人维护
 
 **给红队/渗透测试人员：自然语言驱动的自主渗透测试平台**
 
@@ -46,12 +46,12 @@ Yummi 将自然语言目标转化为带工具取证记录的安全工作流，�
 ```mermaid
 xychart-beta
     title "n0connect/Yummi 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-30"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-30 13 → 2026-12-29 14（+1）
+2026-12-01 13 → 2026-12-30 14（+1）
 
 
 ---

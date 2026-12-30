@@ -1,6 +1,6 @@
 # rokbenko/ai-playground
 
-⭐ 317 · Python · MIT · 推送 2026-04-23 · [GitHub](https://github.com/rokbenko/ai-playground) · [官网](https://www.youtube.com/@rokbenko?sub_confirmation=1) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **YouTube AI 编程教程配套代码合集（LLM/Agent/向量库等）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # AI-sandbox/ADAMIXTURE
 
-⭐ 47 · Python · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/AI-sandbox/ADAMIXTURE) · [官网](https://ai-sandbox.github.io/adamixture-showcase/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给生物银行做大规模遗传群体聚类（ADMIXTURE 兼容）的工具**
 
@@ -11,7 +11,7 @@ ADAMIXTURE 是 ADMIXTURE 方法的 CPU/GPU 快速实现，用于生物银行规�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

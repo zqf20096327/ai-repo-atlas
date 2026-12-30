@@ -1,6 +1,6 @@
 # MoJIeAIGC/comfyui-MJAPI-party
 
-⭐ 54 · Python · Apache-2.0 · 推送 2026-09-05 · [GitHub](https://github.com/MoJIeAIGC/comfyui-MJAPI-party) · [官网](http://www.mojieaigc.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给 ComfyUI 用户的聚合 API 节点包：一个 key 调用多家模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

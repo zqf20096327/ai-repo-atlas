@@ -1,6 +1,6 @@
 # brainlid/langchain_demo
 
-⭐ 155 · Elixir · NOASSERTION · 推送 2026-04-04 · [GitHub](https://github.com/brainlid/langchain_demo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Elixir LangChain 的 Phoenix 演示应用：对话与健身 Agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Zh1yuShen/HopWeaver
 
-⭐ 30 · Python · MIT · 推送 2026-04-07 · [GitHub](https://github.com/Zh1yuShen/HopWeaver) · 组织维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-04-07 · [GitHub](https://github.com/Zh1yuShen/HopWeaver) · 组织维护 · 中文 README
 
 **从无结构语料自动合成跨文档多跳问答数据的框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Zh1yuShen/HopWeaver 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-30 31（+1）
 
 
 ---

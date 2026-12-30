@@ -1,6 +1,6 @@
 # k48561276-a11y/Perk-Radar
 
-⭐ 17 · JavaScript · GPL-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/k48561276-a11y/Perk-Radar) · [官网](https://k48561276-a11y.github.io/Perk-Radar/) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · GPL-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/k48561276-a11y/Perk-Radar) · [官网](https://k48561276-a11y.github.io/Perk-Radar/) · 个人维护 · 中文 README
 
 **面向开发者与学生的 AI 免费额度与优惠追踪看板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "k48561276-a11y/Perk-Radar 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-23", "2026-12-30"]
     y-axis "stars" 16 --> 25
     line [24, 17, 17]
 ```
 
-2026-12-20 24 → 2026-12-29 17（-7）
+2026-12-20 24 → 2026-12-30 17（-7）
 
 
 ---

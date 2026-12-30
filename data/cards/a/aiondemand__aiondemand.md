@@ -1,6 +1,6 @@
 # aiondemand/aiondemand
 
-⭐ 38 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/aiondemand/aiondemand) · [官网](https://aiondemand.github.io/aiondemand/) · 组织维护
+⭐ 41 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/aiondemand/aiondemand) · [官网](https://aiondemand.github.io/aiondemand/) · 组织维护
 
 **AIoD 平台 Python SDK：从字符串 ID 实例化模型并检索 AI 资源**
 
@@ -45,12 +45,12 @@ aiondemand 是 AI-on-Demand（AIoD）平台的 Python SDK：通过 `aiod.get(id)
 ```mermaid
 xychart-beta
     title "aiondemand/aiondemand 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 37 --> 42
+    line [38, 41]
 ```
 
-2026-11-30 38 → 2026-12-29 38（+0）
+2026-12-01 38 → 2026-12-30 41（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # hecatehq/hecate
 
-⭐ 25 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hecatehq/hecate) · [官网](https://hecate.sh) · 组织维护
+⭐ 25 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/hecatehq/hecate) · [官网](https://hecate.sh) · 组织维护
 
 **个人 agent 工作的本地控制台：网关路由、审批与监督**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hecatehq/hecate 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-30"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-30 24 → 2026-12-29 25（+1）
+2026-12-01 24 → 2026-12-30 25（+1）
 
 
 ---

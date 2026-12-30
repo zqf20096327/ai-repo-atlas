@@ -1,6 +1,6 @@
 # harshtikuu/Abnormal_Event_Detection
 
-⭐ 183 · Python · 推送 2026-12-16 · [GitHub](https://github.com/harshtikuu/Abnormal_Event_Detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **对监控视频做异常事件检测的时空自编码器实现**
 

@@ -1,6 +1,6 @@
 # AmirMansurian/AICSD
 
-⭐ 29 · Python · 推送 2026-06-08 · [GitHub](https://github.com/AmirMansurian/AICSD) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **语义分割的知识蒸馏方法 AICSD 官方实现（MTAP 2025）**
 

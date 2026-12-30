@@ -1,6 +1,6 @@
 # northgraindata/dsui
 
-⭐ 72 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/northgraindata/dsui) · [官网](https://dsui.northgraindata.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **数据栈的统一控制面板：一处连接并运维多个数据工具**
 
@@ -11,7 +11,7 @@ DSUI 通过适配器把 Apache Airflow、dbt、PostgreSQL、ClickHouse、S3/MinI
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

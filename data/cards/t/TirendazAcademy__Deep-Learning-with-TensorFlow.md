@@ -1,6 +1,6 @@
 # TirendazAcademy/Deep-Learning-with-TensorFlow
 
-⭐ 34 · Jupyter Notebook · 推送 2026-01-09 · [GitHub](https://github.com/TirendazAcademy/Deep-Learning-with-TensorFlow) · [官网](https://tirendazacademy.medium.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学习者的 Keras/TensorFlow 深度学习教程仓库**
 

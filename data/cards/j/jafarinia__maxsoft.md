@@ -1,6 +1,6 @@
 # jafarinia/maxsoft
 
-⭐ 25 · Python · MIT · 推送 2026-02-09 · [GitHub](https://github.com/jafarinia/maxsoft) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **全切片图像分类论文官方实现：MaxSoft 灵活池化 MIL**
 
@@ -11,7 +11,7 @@ NeurIPS 2025 论文 Navigating the MIL Trade-Off: Flexible Pooling for Whole Sli
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

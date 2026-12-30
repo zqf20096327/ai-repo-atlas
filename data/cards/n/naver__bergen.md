@@ -1,6 +1,6 @@
 # naver/bergen
 
-⭐ 286 · Jupyter Notebook · NOASSERTION · 推送 2026-07-14 · [GitHub](https://github.com/naver/bergen) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **RAG 系统评测基准库：统一评测检索与生成各组件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

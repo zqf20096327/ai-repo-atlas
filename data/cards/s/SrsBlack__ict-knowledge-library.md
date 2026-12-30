@@ -1,6 +1,6 @@
 # SrsBlack/ict-knowledge-library
 
-⭐ 108 · Python · 推送 2026-11-09 · [GitHub](https://github.com/SrsBlack/ict-knowledge-library) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ICT 交易概念的 LLM 可维护知识库（226 个概念文件）**
 

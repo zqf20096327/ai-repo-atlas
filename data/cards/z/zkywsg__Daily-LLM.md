@@ -1,6 +1,6 @@
 # zkywsg/Daily-LLM
 
-⭐ 875 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/zkywsg/Daily-LLM) · [官网](https://zkywsg.github.io/Daily-LLM/) · 个人维护 · 中文 README
+⭐ 876 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/zkywsg/Daily-LLM) · [官网](https://zkywsg.github.io/Daily-LLM/) · 个人维护 · 中文 README
 
 **交互式 AI 演进图鉴：时间线+迷你GPT实验学习 Transformer**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zkywsg/Daily-LLM 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-16", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 873 --> 876
-    line [874, 875, 874, 875, 875]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-16", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 873 --> 877
+    line [874, 875, 874, 875, 876]
 ```
 
-2026-11-30 874 → 2026-12-29 875（+1）
+2026-12-01 874 → 2026-12-30 876（+2）
 
 
 ---

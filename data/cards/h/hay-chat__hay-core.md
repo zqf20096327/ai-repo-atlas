@@ -1,6 +1,6 @@
 # hay-chat/hay-core
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/hay-chat/hay-core) · [官网](https://hay.chat/) · 组织维护
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/hay-chat/hay-core) · [官网](https://hay.chat/) · 组织维护
 
 **自托管电商 AI 客服系统：可执行查单、退款等操作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hay-chat/hay-core 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-06", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-06 10 → 2026-12-29 11（+1）
+2026-12-06 10 → 2026-12-30 12（+2）
 
 
 ---

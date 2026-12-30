@@ -1,6 +1,6 @@
 # saravananbass12-tech/AstraMind_AI_Full_Project
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 3 · Python · 推送 2026-12-24 · [GitHub](https://github.com/saravananbass12-tech/AstraMind_AI_Full_Project) · [官网](https://astramindaifullproject-4yxzs2ofddwsw4hgzqlape.streamlit.app/) · 个人维护
 
 **给研究人员用的 Gemini 驱动文档问答与论文探索助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "saravananbass12-tech/AstraMind_AI_Full_Project 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
+    x-axis ["2026-12-25", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-25 3 → 2026-12-26 3（+0）
+2026-12-25 3 → 2026-12-30 3（+0）
 
 
 ---

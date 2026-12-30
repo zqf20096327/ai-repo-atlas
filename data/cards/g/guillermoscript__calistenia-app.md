@@ -1,6 +1,6 @@
 # guillermoscript/calistenia-app
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/guillermoscript/calistenia-app) · [官网](https://gym.guille.tech) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/guillermoscript/calistenia-app) · [官网](https://gym.guille.tech) · 个人维护
 
 **自托管 AI 教练健身应用：训练、营养与进度一站式记录**
 
@@ -46,12 +46,12 @@ React Native（Expo）+ Web PWA 的街健健身应用，核心功能含 15 套�
 ```mermaid
 xychart-beta
     title "guillermoscript/calistenia-app 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-21", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 16 --> 26
-    line [17, 18, 19, 20, 21, 22, 23, 24, 25, 25]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-21", "2026-12-26", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 16 --> 28
+    line [17, 18, 19, 20, 21, 22, 23, 24, 25, 27]
 ```
 
-2026-11-30 17 → 2026-12-29 25（+8）
+2026-12-01 17 → 2026-12-30 27（+10）
 
 
 ---

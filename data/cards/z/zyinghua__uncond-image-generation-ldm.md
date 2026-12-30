@@ -1,6 +1,6 @@
 # zyinghua/uncond-image-generation-ldm
 
-⭐ 16 · Python · 推送 2026-10-06 · [GitHub](https://github.com/zyinghua/uncond-image-generation-ldm) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **训练无条件潜在扩散模型的项目脚本，基于 diffusers 改写**
 

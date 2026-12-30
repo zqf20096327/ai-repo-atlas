@@ -1,6 +1,6 @@
 # qdrant/ann-filtering-benchmark-datasets
 
-⭐ 65 · Python · 推送 2026-08-08 · [GitHub](https://github.com/qdrant/ann-filtering-benchmark-datasets) · [官网](https://qdrant.tech/benchmarks/#filtered-search-benchmark) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **带过滤条件的向量相似检索基准数据集集合**
 

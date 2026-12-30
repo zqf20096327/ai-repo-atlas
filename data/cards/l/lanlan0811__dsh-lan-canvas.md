@@ -1,6 +1,6 @@
 # lanlan0811/dsh-lan-canvas
 
-⭐ 7 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/lanlan0811/dsh-lan-canvas) · [官网](https://lanlan0811.github.io/dsh-lan-canvas) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/lanlan0811/dsh-lan-canvas) · [官网](https://lanlan0811.github.io/dsh-lan-canvas) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：AI 生成 HTML 原型的无限画布工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lanlan0811/dsh-lan-canvas 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-30"]
     y-axis "stars" 2 --> 8
     line [3, 4, 5, 7, 7]
 ```
 
-2026-12-03 3 → 2026-12-29 7（+4）
+2026-12-03 3 → 2026-12-30 7（+4）
 
 
 ---

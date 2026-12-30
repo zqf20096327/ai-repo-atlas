@@ -1,6 +1,6 @@
 # QwenLM/BabelArena
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/QwenLM/BabelArena) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **覆盖 23 种语言的大规模 LLM Agent 多语言评测基准**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ktol1/RedTeam-Agent
 
-⭐ 85 · C · 推送 2026-04-24 · [GitHub](https://github.com/ktol1/RedTeam-Agent) · [官网](https://github.com/ktol1/RedTeam-MCP) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AI 驱动的自动化红队/内网渗透框架，经 MCP 与技能文件编排 15+ 渗透工具**
 

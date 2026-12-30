@@ -1,6 +1,6 @@
 # VQLite/VQLite
 
-⭐ 92 · Go · 推送 2026-12-21 · [GitHub](https://github.com/VQLite/VQLite) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给开发者的轻量向量相似度搜索引擎，文档级管理向量**
 

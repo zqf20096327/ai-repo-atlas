@@ -1,6 +1,6 @@
 # lukassteinwender/avatair
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-06-12 · [GitHub](https://github.com/lukassteinwender/avatair) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Stable Diffusion 与贝叶斯优化生成用户偏好写实头像的流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

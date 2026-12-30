@@ -1,6 +1,6 @@
 # captainzero93/sd-webui-forge-classic-neo-extensions
 
-⭐ 20 · Python · 推送 2026-06-05 · [GitHub](https://github.com/captainzero93/sd-webui-forge-classic-neo-extensions) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Forge Neo 更新的缺失 SD WebUI 扩展集合（FreeU/PAG/SAG 等）**
 

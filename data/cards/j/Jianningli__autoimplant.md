@@ -1,6 +1,6 @@
 # Jianningli/autoimplant
 
-⭐ 28 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/Jianningli/autoimplant) · [官网](https://autoimplant.grand-challenge.org/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自动颅骨植入体设计的深度学习基线方法（MICCAI 2020 挑战赛）**
 
@@ -11,7 +11,7 @@ MICCAI 2020 AutoImplant 颅内植入体设计挑战赛的基线方法代码库�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

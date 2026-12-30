@@ -1,6 +1,6 @@
 # robert80203/EgoPER_official
 
-⭐ 46 · Python · 推送 2026-10-07 · [GitHub](https://github.com/robert80203/EgoPER_official) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自我中心程序性任务视频的错误检测官方实现（CVPR）**
 

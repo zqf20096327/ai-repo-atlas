@@ -1,6 +1,6 @@
 # ccperdst-lab/openclaw-monitor
 
-⭐ 12 · JavaScript · 推送 2026-04-11 · [GitHub](https://github.com/ccperdst-lab/openclaw-monitor) · [官网](https://github.com/ccperdst-lab/openclaw-monitor) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **OpenClaw AI agent 的实时 3D 可视化监控面板**
 

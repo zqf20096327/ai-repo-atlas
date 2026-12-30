@@ -1,6 +1,6 @@
 # damingishere-coder/Ai-Clip-Workflow
 
-⭐ 11 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/damingishere-coder/Ai-Clip-Workflow) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给内容创作者的本地 AI 长视频切片工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

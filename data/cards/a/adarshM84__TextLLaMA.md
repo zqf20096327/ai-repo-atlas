@@ -1,6 +1,6 @@
 # adarshM84/TextLLaMA
 
-⭐ 18 · HTML · 推送 2026-01-14 · [GitHub](https://github.com/adarshM84/TextLLaMA) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器写作辅助扩展：本地 Ollama 驱动的语法纠正与翻译**
 

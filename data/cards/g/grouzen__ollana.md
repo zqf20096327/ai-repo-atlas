@@ -1,6 +1,6 @@
 # grouzen/ollana
 
-⭐ 12 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/grouzen/ollana) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/grouzen/ollana) · 个人维护
 
 **局域网自动发现 Ollama 服务器的 Rust 代理工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "grouzen/ollana 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 12（+0）
 
 
 ---

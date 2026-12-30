@@ -1,6 +1,6 @@
 # lotar/dunno-engine
 
-⭐ 95 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/lotar/dunno-engine) · 个人维护
+⭐ 96 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/lotar/dunno-engine) · 个人维护
 
 **在单卡 Blackwell 与 Apple Silicon 上本地推理 LLM 的引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lotar/dunno-engine 星数(近 7 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 76 --> 96
-    line [77, 89, 91, 93, 94, 95, 95]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 76 --> 97
+    line [77, 89, 91, 93, 94, 95, 96]
 ```
 
-2026-12-13 77 → 2026-12-29 95（+18）
+2026-12-13 77 → 2026-12-30 96（+19）
 
 
 ---

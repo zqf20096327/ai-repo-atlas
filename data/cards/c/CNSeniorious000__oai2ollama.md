@@ -1,6 +1,6 @@
 # CNSeniorious000/oai2ollama
 
-⭐ 80 · Python · 推送 2026-10-14 · [GitHub](https://github.com/CNSeniorious000/oai2ollama) · [官网](https://oai2ollama.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 OpenAI 兼容 API 包装成 Ollama 兼容 API 的 CLI 服务**
 

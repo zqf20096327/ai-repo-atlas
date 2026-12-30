@@ -1,6 +1,6 @@
 # GiacomoSaccaggi/scoresforecasting
 
-⭐ 11 · HTML · 推送 2026-08-25 · [GitHub](https://github.com/GiacomoSaccaggi/scoresforecasting) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用统计与机器学习模型预测体育比赛比分**
 

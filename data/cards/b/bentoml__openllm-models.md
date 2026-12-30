@@ -1,6 +1,6 @@
 # bentoml/openllm-models
 
-⭐ 68 · Python · 推送 2026-12-10 · [GitHub](https://github.com/bentoml/openllm-models) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **openllm 默认模型仓库：提供可运行模型定义集合**
 

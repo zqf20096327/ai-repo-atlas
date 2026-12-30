@@ -1,6 +1,6 @@
 # bennybuoy/hermes-herald
 
-⭐ 18 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/bennybuoy/hermes-herald) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/bennybuoy/hermes-herald) · 个人维护
 
 **让多个 Hermes Agent 配置相互派发任务与调用模型的插件**
 
@@ -47,12 +47,12 @@ Hermes Agent 的跨配置多智能体派发插件，提供三类能力：向具�
 ```mermaid
 xychart-beta
     title "bennybuoy/hermes-herald 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-12", "2026-12-29"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-12", "2026-12-30"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-11-30 16 → 2026-12-29 18（+2）
+2026-12-01 16 → 2026-12-30 19（+3）
 
 
 ---

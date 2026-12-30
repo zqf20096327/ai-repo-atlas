@@ -1,6 +1,6 @@
 # Serin-srk/adaptive-chunking-lab
 
-⭐ 6 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Serin-srk/adaptive-chunking-lab) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Serin-srk/adaptive-chunking-lab) · 个人维护 · 中文 README
 
 **面向 RAG 的文档结构感知切块工具：按文件类型与内容块选切法并检索证据**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Serin-srk/adaptive-chunking-lab 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-29"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-16", "2026-12-30"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-12-16 6 → 2026-12-29 6（+0）
+2026-12-16 6 → 2026-12-30 7（+1）
 
 
 ---

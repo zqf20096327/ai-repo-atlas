@@ -1,6 +1,6 @@
 # realMatthewhsu/folkbench-mcp
 
-⭐ 398 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/realMatthewhsu/folkbench-mcp) · [官网](https://folkbench.com) · 组织维护 · 中文 README
+⭐ 767 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/realMatthewhsu/folkbench-mcp) · [官网](https://folkbench.com) · 组织维护 · 中文 README
 
 **MCP 服务器：让 AI 编程助手查询中转站实测评测与价格数据**
 
@@ -47,12 +47,12 @@ Folkbench MCP 是一个零依赖的本地 Model Context Protocol 服务器，内
 ```mermaid
 xychart-beta
     title "realMatthewhsu/folkbench-mcp 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 82 --> 426
-    line [110, 240, 398, 398]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 45 --> 832
+    line [110, 240, 398, 767]
 ```
 
-2026-12-26 110 → 2026-12-29 398（+288）
+2026-12-26 110 → 2026-12-30 767（+657）
 
 
 ---

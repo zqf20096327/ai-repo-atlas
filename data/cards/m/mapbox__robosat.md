@@ -1,6 +1,6 @@
 # mapbox/robosat
 
-⭐ 2,069 · Python · MIT · 推送 2026-06-29 · [GitHub](https://github.com/mapbox/robosat) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **遥感影像语义分割管线：从航拍/卫星图提取建筑、道路等要素**
 
@@ -11,7 +11,7 @@ Python 3 编写的端到端管线，从航拍与卫星影像中做语义分割�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

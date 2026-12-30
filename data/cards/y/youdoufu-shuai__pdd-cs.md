@@ -1,6 +1,6 @@
 # youdoufu-shuai/pdd-cs
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/youdoufu-shuai/pdd-cs) · 个人维护 · 中文 README
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/youdoufu-shuai/pdd-cs) · 个人维护 · 中文 README
 
 **拼多多多店铺自动客服：规则+可选AI自动接待**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "youdoufu-shuai/pdd-cs 星数(近 6 点)"
-    x-axis ["2026-11-20", "2026-11-23", "2026-11-26", "2026-12-13", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-12-13", "2026-12-28", "2026-12-30"]
     y-axis "stars" 4 --> 12
     line [5, 6, 7, 10, 11, 11]
 ```
 
-2026-11-20 5 → 2026-12-29 11（+6）
+2026-11-21 5 → 2026-12-30 11（+6）
 
 
 ---

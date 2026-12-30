@@ -1,6 +1,6 @@
 # decisionintelligence/TFB
 
-⭐ 1,775 · Shell · MIT · 推送 2026-10-08 · [GitHub](https://github.com/decisionintelligence/TFB) · [官网](https://www.vldb.org/pvldb/vol17/p2363-hu.pdf) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向研究者的时间序列预测方法端到端评测基准库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

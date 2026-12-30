@@ -1,6 +1,6 @@
 # kyegomez/swarms-pytorch
 
-⭐ 155 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kyegomez/swarms-pytorch) · [官网](https://swarmstorch.readthedocs.io/en/latest/) · 组织维护
+⭐ 156 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/kyegomez/swarms-pytorch) · [官网](https://swarmstorch.readthedocs.io/en/latest/) · 组织维护
 
 **PyTorch 群体智能算法与模型架构库，供开发者与研究使用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kyegomez/swarms-pytorch 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
     y-axis "stars" 154 --> 157
-    line [156, 155, 155]
+    line [156, 155, 156]
 ```
 
-2026-11-30 156 → 2026-12-29 155（-1）
+2026-12-01 156 → 2026-12-30 156（+0）
 
 
 ---

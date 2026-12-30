@@ -1,6 +1,6 @@
 # naiersaidane/claude-mastery
 
-⭐ 71 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/naiersaidane/claude-mastery) · 组织维护
+⭐ 72 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/naiersaidane/claude-mastery) · 组织维护
 
 **为 Claude Code 用户提供 9 个覆盖从想法到交付流程的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "naiersaidane/claude-mastery 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-30"]
     y-axis "stars" 69 --> 73
-    line [70, 72, 71, 72, 71, 71]
+    line [70, 72, 71, 72, 71, 72]
 ```
 
-2026-11-30 70 → 2026-12-29 71（+1）
+2026-12-01 70 → 2026-12-30 72（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # NVIDIA/knavigator
 
-⭐ 93 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/NVIDIA/knavigator) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的 Kubernetes 上 AI/ML 调度系统测试与优化工具包**
 
@@ -11,7 +11,7 @@ Knavigator 通过 Kubernetes API 与集群交互，对 AI/ML 工作负载的调�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

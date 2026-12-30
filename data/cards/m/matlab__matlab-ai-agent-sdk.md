@@ -1,6 +1,6 @@
 # matlab/matlab-ai-agent-sdk
 
-⭐ 65 · MATLAB · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/matlab/matlab-ai-agent-sdk) · [官网](https://www.mathworks.com/matlabcentral/discussions/ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 MATLAB 中构建并运行 AI agent 的 SDK**
 
@@ -11,7 +11,7 @@ MATLAB AI Agent SDK 提供在 MATLAB 环境中创建与运行 AI agent 的函数
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

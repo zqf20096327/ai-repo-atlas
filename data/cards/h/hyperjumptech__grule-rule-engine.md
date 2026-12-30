@@ -1,6 +1,6 @@
 # hyperjumptech/grule-rule-engine
 
-⭐ 2,542 · Go · NOASSERTION · 推送 2026-02-10 · [GitHub](https://github.com/hyperjumptech/grule-rule-engine) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Go 语言的规则引擎库：以 DSL 声明业务规则并执行推理**
 
@@ -11,7 +11,7 @@ Grule 是用 Go 编写的规则引擎库，受 JBOSS Drools 启发但更简化�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

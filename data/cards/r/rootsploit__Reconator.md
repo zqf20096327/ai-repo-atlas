@@ -1,6 +1,6 @@
 # rootsploit/Reconator
 
-⭐ 25 · Go · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/rootsploit/Reconator) · 组织维护
+⭐ 26 · Go · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/rootsploit/Reconator) · 组织维护
 
 **面向赏金与安全测试的 AI 辅助侦察框架（Go 单二进制）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rootsploit/Reconator 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-30 26（+1）
 
 
 ---

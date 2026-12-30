@@ -1,6 +1,6 @@
 # mechanical-turk/deep-learning-all-the-way-down
 
-⭐ 13 · C++ · 推送 2026-11-16 · [GitHub](https://github.com/mechanical-turk/deep-learning-all-the-way-down) · [官网](https://www.youtube.com/playlist?list=PLZSg76FHvdTw) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用现代 C++ 从零构建深度学习基础的教学系列**
 

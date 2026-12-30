@@ -1,6 +1,6 @@
 # wonseokjung/connect-ai-blender
 
-⭐ 3 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wonseokjung/connect-ai-blender) · [官网](https://wonseokjung.github.io/connect-ai-blender/) · 组织维护
+⭐ 4 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wonseokjung/connect-ai-blender) · [官网](https://wonseokjung.github.io/connect-ai-blender/) · 组织维护
 
 **AI agent 从一句话生成 Blender 渲染视频的工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wonseokjung/connect-ai-blender 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-06", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-06 3 → 2026-12-29 3（+0）
+2026-12-06 3 → 2026-12-30 4（+1）
 
 
 ---

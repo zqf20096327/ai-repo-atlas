@@ -1,6 +1,6 @@
 # google/rag-playground
 
-⭐ 54 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/google/rag-playground) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在自有数据上对比实验 RAG 检索方法与 LLM 的平台**
 
@@ -11,7 +11,7 @@ GoogleCloudPlatform 维护的 RAG 实验/评测框架：通过统一界面配置
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

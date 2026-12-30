@@ -1,6 +1,6 @@
 # mouadb0101/License_Plates_of_Algeria_Dataset
 
-⭐ 20 · 推送 2026-11-29 · [GitHub](https://github.com/mouadb0101/License_Plates_of_Algeria_Dataset) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **阿尔及利亚车牌检测与识别数据集（含引用）**
 

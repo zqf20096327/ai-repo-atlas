@@ -1,6 +1,6 @@
 # tapilot-ai/tapilot
 
-⭐ 149 · HTML · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tapilot-ai/tapilot) · [官网](https://tapilot.lifeos.md) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **用自然语言操控 Android 手机屏幕的 AI agent 应用**
 
@@ -11,7 +11,7 @@ Tapilot 是一个 Android 应用，用户以自然语言下达任务，由 Midsc
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

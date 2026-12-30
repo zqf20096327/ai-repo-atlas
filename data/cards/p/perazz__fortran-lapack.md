@@ -1,6 +1,6 @@
 # perazz/fortran-lapack
 
-⭐ 43 · Fortran · BSD-3-Clause · 推送 2026-11-08 · [GitHub](https://github.com/perazz/fortran-lapack) · [官网](https://perazz.github.io/fortran-lapack/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Fortran 开发者的高层线性代数库，API 类 NumPy/SciPy**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -47,12 +47,12 @@ GLiNER2 框架的 Swift/MLX 移植，将 Python 版信息抽取能力带到 Appl
 ```mermaid
 xychart-beta
     title "MacPaw/Gliner2Swift 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-30 43 → 2026-12-29 43（+0）
+2026-12-01 43 → 2026-12-30 43（+0）
 
 
 ---

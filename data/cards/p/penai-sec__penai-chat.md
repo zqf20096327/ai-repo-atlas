@@ -47,12 +47,12 @@ PenAI Chat 是 PenAI 自动化渗透测试系统的开源操作端：React 18 SP
 ```mermaid
 xychart-beta
     title "penai-sec/penai-chat 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-26 7 → 2026-12-29 7（+0）
+2026-12-26 7 → 2026-12-30 7（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # sahinmola5-rgb/coregold-usdt-vcc-silos-browser-claude-code-parallel-agents-billing-guide
 
-⭐ 88 · 推送 2026-12-10 · [GitHub](https://github.com/sahinmola5-rgb/coregold-usdt-vcc-silos-browser-claude-code-parallel-agents-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 89 · 推送 2026-12-10 · [GitHub](https://github.com/sahinmola5-rgb/coregold-usdt-vcc-silos-browser-claude-code-parallel-agents-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向 AI 开发者的 USDT 虚拟卡开卡与绑卡操作指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sahinmola5-rgb/coregold-usdt-vcc-silos-browser-claude-code-parallel-agents-billing-guide 星数(近 11 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 5 --> 95
-    line [12, 32, 40, 59, 61, 68, 77, 83, 87, 88, 88]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 5 --> 96
+    line [12, 32, 40, 59, 61, 68, 77, 83, 87, 88, 89]
 ```
 
-2026-12-12 12 → 2026-12-29 88（+76）
+2026-12-12 12 → 2026-12-30 89（+77）
 
 
 ---

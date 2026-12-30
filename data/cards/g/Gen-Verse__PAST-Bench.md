@@ -1,6 +1,6 @@
 # Gen-Verse/PAST-Bench
 
-⭐ 42 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Gen-Verse/PAST-Bench) · [官网](https://arxiv.org/abs/2608.04003) · 组织维护
+⭐ 43 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Gen-Verse/PAST-Bench) · [官网](https://arxiv.org/abs/2608.04003) · 组织维护
 
 **评测持久型个人 Agent 跨会话自我改进能力的基准**
 
@@ -46,12 +46,12 @@ PAST-Bench 是一个面向持久型 Agent 的评测基准：以有序任务族�
 ```mermaid
 xychart-beta
     title "Gen-Verse/PAST-Bench 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 39 --> 43
-    line [40, 41, 42, 42]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 39 --> 44
+    line [40, 41, 42, 43]
 ```
 
-2026-11-30 40 → 2026-12-29 42（+2）
+2026-12-01 40 → 2026-12-30 43（+3）
 
 
 ---

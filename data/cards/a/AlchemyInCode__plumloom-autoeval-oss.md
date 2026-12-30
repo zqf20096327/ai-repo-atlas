@@ -1,6 +1,6 @@
 # AlchemyInCode/plumloom-autoeval-oss
 
-⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/AlchemyInCode/plumloom-autoeval-oss) · 组织维护
+⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/AlchemyInCode/plumloom-autoeval-oss) · 组织维护
 
 **评估 LLM 与 agent 行为的 CLI/MCP 工具，用于 CI 发布门禁**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AlchemyInCode/plumloom-autoeval-oss 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-12-28 33 → 2026-12-29 33（+0）
+2026-12-28 33 → 2026-12-30 33（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ankurCES/Mahout
 
-⭐ 17 · Kotlin · 推送 2026-09-27 · [GitHub](https://github.com/ankurCES/Mahout) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Android 本地工作流自动化应用，节点化编排设备能力**
 

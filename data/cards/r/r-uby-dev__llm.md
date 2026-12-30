@@ -1,6 +1,6 @@
 # r-uby-dev/llm
 
-⭐ 142 · Ruby · MIT · 推送 2026-12-26 · [GitHub](https://github.com/r-uby-dev/llm) · 个人维护
+⭐ 142 · Ruby · MIT · 推送 2026-12-29 · [GitHub](https://github.com/r-uby-dev/llm) · 个人维护
 
 **面向系统程序员的 Ruby agentic 运行时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "r-uby-dev/llm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 141 --> 143
     line [142, 142]
 ```
 
-2026-11-30 142 → 2026-12-29 142（+0）
+2026-12-01 142 → 2026-12-30 142（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # targed/Awesome-Plugins
 
-⭐ 154 · JSON · MIT · 推送 2026-12-27 · [GitHub](https://github.com/targed/Awesome-Plugins) · 个人维护
+⭐ 154 · JSON · MIT · 推送 2026-12-29 · [GitHub](https://github.com/targed/Awesome-Plugins) · 个人维护
 
 **ChatGPT 插件清单仓库，附带 Upptime 在线状态监控页**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "targed/Awesome-Plugins 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 153 --> 155
     line [154, 154]
 ```
 
-2026-11-30 154 → 2026-12-29 154（+0）
+2026-12-01 154 → 2026-12-30 154（+0）
 
 
 ---

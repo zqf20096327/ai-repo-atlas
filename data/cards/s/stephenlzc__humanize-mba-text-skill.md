@@ -1,6 +1,6 @@
 # stephenlzc/humanize-mba-text-skill
 
-⭐ 65 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/stephenlzc/humanize-mba-text-skill) · 个人维护 · 中文 README
+⭐ 65 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/stephenlzc/humanize-mba-text-skill) · 个人维护 · 中文 README
 
 **给中文 MBA 论文去除 AI 模板腔的表达优化工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "stephenlzc/humanize-mba-text-skill 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
     y-axis "stars" 63 --> 66
     line [64, 65, 65]
 ```
 
-2026-11-30 64 → 2026-12-29 65（+1）
+2026-12-01 64 → 2026-12-30 65（+1）
 
 
 ---

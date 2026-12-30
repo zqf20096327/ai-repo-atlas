@@ -1,6 +1,6 @@
 # Ramcharan747/cursor-trajectory
 
-⭐ 10 · Python · MIT · 推送 2026-06-04 · [GitHub](https://github.com/Ramcharan747/cursor-trajectory) · [官网](https://github.com/Ramcharan747/UltraSearch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **生成拟人鼠标轨迹的深度学习引擎，用于绕过行为反机器人检测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

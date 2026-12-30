@@ -1,6 +1,6 @@
 # deepseek-ai/DeepJIT
 
-⭐ 509 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/deepseek-ai/DeepJIT) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **为 C++/Python 扩展作者提供 xPU 内核 JIT 编译的轻量运行时**
 
@@ -11,7 +11,7 @@ header-only 的 C++20 JIT 运行时，面向 C++/Python 扩展作者，在运行
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

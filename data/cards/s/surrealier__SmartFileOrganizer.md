@@ -1,6 +1,6 @@
 # surrealier/SmartFileOrganizer
 
-⭐ 13 · Shell · 推送 2026-10-19 · [GitHub](https://github.com/surrealier/SmartFileOrganizer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 AI agent 按文件内容重命名并整理文档的技能**
 

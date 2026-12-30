@@ -1,6 +1,6 @@
 # Stability-AI/stable-audio-3
 
-⭐ 966 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Stability-AI/stable-audio-3) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的文本生成音频/音乐推理与微调平台**
 
@@ -11,7 +11,7 @@ Stable Audio 3 提供音频生成模型的推理与 LoRA 微调能力，包含 t
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

@@ -1,6 +1,6 @@
 # Physical-AI-Safety-Institute/mechanistic-steering-vlas
 
-⭐ 22 · Python · 推送 2026-01-30 · [GitHub](https://github.com/Physical-AI-Safety-Institute/mechanistic-steering-vlas) · [官网](https://vla-mech-interp.github.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **VLA 机器人策略的机制可解释性与激活层转向研究工具**
 

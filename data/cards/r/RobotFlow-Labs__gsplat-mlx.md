@@ -1,6 +1,6 @@
 # RobotFlow-Labs/gsplat-mlx
 
-⭐ 24 · Python · 推送 2026-03-15 · [GitHub](https://github.com/RobotFlow-Labs/gsplat-mlx) · [官网](https://robotflowlabs.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **gsplat 的 MLX 移植：在 Apple Silicon 上原生运行 3DGS**
 

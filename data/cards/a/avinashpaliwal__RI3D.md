@@ -1,6 +1,6 @@
 # avinashpaliwal/RI3D
 
-⭐ 82 · Python · 推送 2026-04-23 · [GitHub](https://github.com/avinashpaliwal/RI3D) · [官网](https://people.engr.tamu.edu/nimak/Papers/RI3D) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **稀疏视角新视图重建方法：3DGS 结合修复/补全扩散先验**
 

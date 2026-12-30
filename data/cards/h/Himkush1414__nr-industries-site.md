@@ -1,6 +1,6 @@
 # Himkush1414/nr-industries-site
 
-⭐ 12 · TypeScript · 推送 2026-09-27 · [GitHub](https://github.com/Himkush1414/nr-industries-site) · [官网](https://nrpower.in) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **变压器制造商 N R Industries 的企业官网源码（React+Supabase）**
 

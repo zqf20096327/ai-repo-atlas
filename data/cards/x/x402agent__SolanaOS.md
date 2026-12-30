@@ -1,6 +1,6 @@
 # x402agent/SolanaOS
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/x402agent/SolanaOS) · [官网](https://solanaos.net) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向交易者/运营者/开发者的 Solana 本地自治代理运行时**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

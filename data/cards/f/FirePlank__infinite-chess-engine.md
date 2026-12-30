@@ -1,6 +1,6 @@
 # FirePlank/infinite-chess-engine
 
-⭐ 31 · Rust · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/FirePlank/infinite-chess-engine) · 个人维护
+⭐ 31 · Rust · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/FirePlank/infinite-chess-engine) · 个人维护
 
 **为 Infinite Chess 网站编写的无限棋盘 Rust 国际象棋引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FirePlank/infinite-chess-engine 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-23", "2026-12-30"]
     y-axis "stars" 28 --> 32
     line [29, 30, 31, 31]
 ```
 
-2026-11-30 29 → 2026-12-29 31（+2）
+2026-12-01 29 → 2026-12-30 31（+2）
 
 
 ---

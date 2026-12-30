@@ -1,6 +1,6 @@
 # symfony/ai-bundle
 
-⭐ 34 · PHP · MIT · 推送 2026-12-27 · [GitHub](https://github.com/symfony/ai-bundle) · [官网](https://symfony.com/packages/ai-bundle) · 组织维护
+⭐ 34 · PHP · MIT · 推送 2026-12-29 · [GitHub](https://github.com/symfony/ai-bundle) · [官网](https://symfony.com/packages/ai-bundle) · 组织维护
 
 **Symfony AI 组件的集成 Bundle，接入 Symfony 生态**
 
@@ -43,12 +43,12 @@ Symfony 官方组织的集成 Bundle，用于将 Symfony AI 组件接入 Symfony
 ```mermaid
 xychart-beta
     title "symfony/ai-bundle 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-30 34（+0）
 
 
 ---

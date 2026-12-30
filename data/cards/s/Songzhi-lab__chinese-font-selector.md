@@ -1,6 +1,6 @@
 # Songzhi-lab/chinese-font-selector
 
-⭐ 86 · MIT · 推送 2026-08-18 · [GitHub](https://github.com/Songzhi-lab/chinese-font-selector) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 AI Agent 的中文字体选配知识包：授权分级+选字矩阵+混排规则**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

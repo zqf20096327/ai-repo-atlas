@@ -1,6 +1,6 @@
 # Yeachan-Heo/My-Jogyo
 
-⭐ 243 · TypeScript · 推送 2026-02-21 · [GitHub](https://github.com/Yeachan-Heo/My-Jogyo) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **OpenCode/Claude Code 的科研自动化插件：多 agent 协作生成可复现 notebook**
 

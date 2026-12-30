@@ -1,6 +1,6 @@
 # cuevhv/mamma
 
-⭐ 942 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/cuevhv/mamma) · [官网](https://mamma.is.tue.mpg.de/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多视角多人无标记动作捕捉研究代码（CVPR 2026）**
 
@@ -11,7 +11,7 @@ CVPR 2026 论文 MAMMA 的官方代码，提供推理与训练两部分：从多
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # QwenLM/Qwen-Drive-1.0
 
-⭐ 601 · Python · Apache-2.0 · 推送 2026-09-03 · [GitHub](https://github.com/QwenLM/Qwen-Drive-1.0) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向自动驾驶的视觉-语言基础模型：3D 感知、驾驶问答与轨迹规划**
 
@@ -11,7 +11,7 @@ Qwen 团队与华中科技大学发布的自动驾驶视觉-语言基础模型�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # GiacomoSaccaggi/Mithril
 
-⭐ 13 · Rust · MIT · 推送 2026-11-11 · [GitHub](https://github.com/GiacomoSaccaggi/Mithril) · [官网](https://giacomosaccaggi.github.io/Mithril/) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2026-11-11 · [GitHub](https://github.com/GiacomoSaccaggi/Mithril) · [官网](https://giacomosaccaggi.github.io/Mithril/) · 个人维护
 
 **把多家 LLM 供应方编排为一个 Ollama 兼容 API 的后端引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "GiacomoSaccaggi/Mithril 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-30 14（+1）
 
 
 ---

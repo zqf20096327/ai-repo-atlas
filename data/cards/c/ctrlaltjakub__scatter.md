@@ -1,6 +1,6 @@
 # ctrlaltjakub/scatter
 
-⭐ 27 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/ctrlaltjakub/scatter) · [官网](https://scatter.study) · 个人维护
+⭐ 28 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/ctrlaltjakub/scatter) · [官网](https://scatter.study) · 个人维护
 
 **面向学习者的 AI 交互式思维导图知识探索画布**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ctrlaltjakub/scatter 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-29"]
-    y-axis "stars" 21 --> 28
-    line [22, 24, 25, 26, 27, 27]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-30"]
+    y-axis "stars" 21 --> 29
+    line [22, 24, 25, 26, 27, 28]
 ```
 
-2026-11-30 22 → 2026-12-29 27（+5）
+2026-12-01 22 → 2026-12-30 28（+6）
 
 
 ---

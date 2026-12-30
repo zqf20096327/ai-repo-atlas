@@ -1,6 +1,6 @@
 # msveshnikov/allchat
 
-⭐ 257 · JavaScript · 推送 2026-10-11 · [GitHub](https://github.com/msveshnikov/allchat) · [官网](https://allchat.online) · 个人维护
+⭐ 256 · JavaScript · 推送 2026-10-11 · [GitHub](https://github.com/msveshnikov/allchat) · [官网](https://allchat.online) · 个人维护
 
 **聚合多家大模型的 AI 聊天客户端应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "msveshnikov/allchat 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
     y-axis "stars" 255 --> 258
-    line [256, 257, 257]
+    line [256, 257, 256]
 ```
 
-2026-11-30 256 → 2026-12-29 257（+1）
+2026-12-01 256 → 2026-12-30 256（+0）
 
 
 ---

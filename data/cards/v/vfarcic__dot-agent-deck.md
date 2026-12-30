@@ -1,6 +1,6 @@
 # vfarcic/dot-agent-deck
 
-⭐ 147 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/vfarcic/dot-agent-deck) · [官网](https://deck.devopstoolkit.ai) · 个人维护
+⭐ 146 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/vfarcic/dot-agent-deck) · [官网](https://deck.devopstoolkit.ai) · 个人维护
 
 **并行运行并调度多个 AI 编码 agent 的桌面与终端工具**
 
@@ -46,12 +46,12 @@ DOT Deck 提供桌面应用与终端 UI/CLI 两种客户端，共用同一后台
 ```mermaid
 xychart-beta
     title "vfarcic/dot-agent-deck 星数(近 7 点)"
-    x-axis ["2026-12-07", "2026-12-12", "2026-12-14", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-07", "2026-12-12", "2026-12-14", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-30"]
     y-axis "stars" 140 --> 148
-    line [141, 142, 143, 144, 145, 147, 147]
+    line [141, 142, 143, 144, 145, 147, 146]
 ```
 
-2026-12-07 141 → 2026-12-29 147（+6）
+2026-12-07 141 → 2026-12-30 146（+5）
 
 
 ---

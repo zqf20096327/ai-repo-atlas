@@ -1,6 +1,6 @@
 # SMTG-Bham/AmorphGen
 
-⭐ 21 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SMTG-Bham/AmorphGen) · [官网](https://smtg-bham.github.io/AmorphGen/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为材料科研人员生成非晶结构的 Python 包：熔淬 MD 与随机放置**
 
@@ -11,7 +11,7 @@ AmorphGen 提供三条工作流：仅凭成分的随机生成、从晶体输入�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

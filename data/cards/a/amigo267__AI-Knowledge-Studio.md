@@ -1,6 +1,6 @@
 # amigo267/AI-Knowledge-Studio
 
-⭐ 26 · 推送 2026-12-16 · [GitHub](https://github.com/amigo267/AI-Knowledge-Studio) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向重度笔记用户的免配置本地私有知识库问答桌面工具**
 

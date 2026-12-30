@@ -1,6 +1,6 @@
 # BerriAI/example_openai_endpoint
 
-⭐ 14 · Python · 推送 2026-09-26 · [GitHub](https://github.com/BerriAI/example_openai_endpoint) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **OpenAI /chat/completions 端点的示例实现**
 

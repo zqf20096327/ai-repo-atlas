@@ -1,6 +1,6 @@
 # RoyiAvital/StackExchangeCodes
 
-⭐ 123 · MATLAB · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/RoyiAvital/StackExchangeCodes) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **StackExchange 答案的 MATLAB/Julia 代码合集，供学习者使用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

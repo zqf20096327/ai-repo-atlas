@@ -1,6 +1,6 @@
 # jmagly/kintsugi-usb
 
-⭐ 20 · Shell · NOASSERTION · 推送 2026-07-31 · [GitHub](https://github.com/jmagly/kintsugi-usb) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给家用实验室/小机队运维者的 AI 辅助救援启动 U 盘**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

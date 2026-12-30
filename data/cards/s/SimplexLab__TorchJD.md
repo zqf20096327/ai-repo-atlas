@@ -1,6 +1,6 @@
 # SimplexLab/TorchJD
 
-⭐ 411 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/SimplexLab/TorchJD) · [官网](https://torchjd.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PyTorch 多损失训练库：用 Jacobian descent 与标量化优化神经网络**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

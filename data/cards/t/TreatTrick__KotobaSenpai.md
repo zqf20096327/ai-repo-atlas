@@ -1,6 +1,6 @@
 # TreatTrick/KotobaSenpai
 
-⭐ 14 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/TreatTrick/KotobaSenpai) · [官网](https://treattrick.github.io/KotobaSenpai/) · 个人维护 · 中文 README
+⭐ 15 · C# · MIT · 推送 2026-12-29 · [GitHub](https://github.com/TreatTrick/KotobaSenpai) · [官网](https://treattrick.github.io/KotobaSenpai/) · 个人维护 · 中文 README
 
 **给日语视觉小说读者的 AI 伴读浮层：注音/声调/释义/翻译**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TreatTrick/KotobaSenpai 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-13", "2026-12-16", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 13, 14, 14]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-13", "2026-12-16", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 12, 13, 14, 15]
 ```
 
-2026-11-30 10 → 2026-12-29 14（+4）
+2026-12-01 10 → 2026-12-30 15（+5）
 
 
 ---

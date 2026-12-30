@@ -1,6 +1,6 @@
 # geospaitial-lab/adois
 
-⭐ 25 · Python · GPL-3.0 · 推送 2026-05-28 · [GitHub](https://github.com/geospaitial-lab/adois) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从 RGB/NIR 正射影像自动生成不透水面地图的工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

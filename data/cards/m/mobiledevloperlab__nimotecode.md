@@ -1,6 +1,6 @@
 # mobiledevloperlab/nimotecode
 
-⭐ 25 · JavaScript · 推送 2026-12-27 · [GitHub](https://github.com/mobiledevloperlab/nimotecode) · [官网](https://nimotecode.com/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向 Android/iOS 的移动 IDE：SSH、编辑器、终端、Git 与 AI Agent**
 

@@ -1,6 +1,6 @@
 # AIVResearch/MSANet
 
-⭐ 69 · Python · 推送 2026-06-09 · [GitHub](https://github.com/AIVResearch/MSANet) · [官网](https://arxiv.org/abs/2206.09667v1) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **少样本图像分割模型 MSANet 的官方 PyTorch 实现**
 

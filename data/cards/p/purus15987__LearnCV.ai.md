@@ -1,6 +1,6 @@
 # purus15987/LearnCV.ai
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-10-12 · [GitHub](https://github.com/purus15987/LearnCV.ai) · [官网](https://purus15987.github.io/LearnCV.ai/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向本科生的计算机视觉课程主页：理论、实验与项目**
 
@@ -11,7 +11,7 @@ JBIET 学院 M. Purushotham 讲授的 Computer Vision（2025）官方课程主�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

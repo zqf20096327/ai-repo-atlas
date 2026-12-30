@@ -1,6 +1,6 @@
 # adapter-hub/adapters
 
-⭐ 2,835 · Python · Apache-2.0 · 推送 2026-04-26 · [GitHub](https://github.com/adapter-hub/adapters) · [官网](https://docs.adapterhub.ml) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 NLP 研究者提供的参数高效微调统一库（适配器/LoRA 等）**
 
@@ -11,7 +11,7 @@ HuggingFace Transformers 的附加库，将 10+ 种参数高效微调方法（Bo
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

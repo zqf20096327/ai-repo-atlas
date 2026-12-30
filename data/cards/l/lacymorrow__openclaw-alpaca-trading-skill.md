@@ -1,6 +1,6 @@
 # lacymorrow/openclaw-alpaca-trading-skill
 
-⭐ 13 · 推送 2026-02-24 · [GitHub](https://github.com/lacymorrow/openclaw-alpaca-trading-skill) · [官网](https://clawhub.ai/lacymorrow/alpaca-trading) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **OpenClaw 技能：通过 apcacli CLI 用 Alpaca API 交易股票与加密资产**
 

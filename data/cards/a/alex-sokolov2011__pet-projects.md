@@ -1,6 +1,6 @@
 # alex-sokolov2011/pet-projects
 
-⭐ 110 · Jupyter Notebook · 推送 2026-03-01 · [GitHub](https://github.com/alex-sokolov2011/pet-projects) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人 Data Science 项目集：竞赛与 MLOps 作品集**
 

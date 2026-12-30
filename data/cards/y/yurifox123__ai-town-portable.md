@@ -1,6 +1,6 @@
 # yurifox123/ai-town-portable
 
-⭐ 15 · JavaScript · 推送 2026-10-26 · [GitHub](https://github.com/yurifox123/ai-town-portable) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · 推送 2026-10-26 · [GitHub](https://github.com/yurifox123/ai-town-portable) · 个人维护 · 中文 README
 
 **浏览器中运行的多智能体生存模拟小镇（生成式智能体）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yurifox123/ai-town-portable 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-30"]
     y-axis "stars" 14 --> 17
-    line [16, 15, 15]
+    line [16, 15, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 15（-1）
+2026-12-01 16 → 2026-12-30 16（+0）
 
 
 ---

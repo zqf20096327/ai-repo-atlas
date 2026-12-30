@@ -1,6 +1,6 @@
 # langchain-ai/async-deep-agents
 
-⭐ 49 · Python · 推送 2026-10-19 · [GitHub](https://github.com/langchain-ai/async-deep-agents) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LangSmith 上异步子代理编排的参考架构：监督者后台启动子代理**
 

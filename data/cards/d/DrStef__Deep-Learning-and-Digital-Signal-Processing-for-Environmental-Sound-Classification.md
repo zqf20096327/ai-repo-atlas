@@ -1,6 +1,6 @@
 # DrStef/Deep-Learning-and-Digital-Signal-Processing-for-Environmental-Sound-Classification
 
-⭐ 13 · Jupyter Notebook · MIT · 推送 2026-04-06 · [GitHub](https://github.com/DrStef/Deep-Learning-and-Digital-Signal-Processing-for-Environmental-Sound-Classification) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **环境声分类研究项目：小波变换+梅尔频谱融合 CNN**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

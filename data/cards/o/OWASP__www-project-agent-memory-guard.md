@@ -1,6 +1,6 @@
 # OWASP/www-project-agent-memory-guard
 
-⭐ 222 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/OWASP/www-project-agent-memory-guard) · [官网](https://owasp.org/projects/agent-memory-guard) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI agent 记忆投毒的运行时防护库（OWASP ASI06）**
 
@@ -11,7 +11,7 @@ OWASP 官方 Lab 项目，针对 ASI06 记忆与上下文投毒的运行时防�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

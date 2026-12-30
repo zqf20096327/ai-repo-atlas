@@ -1,6 +1,6 @@
 # character-ai/prompt-poet
 
-⭐ 1,161 · Python · MIT · 推送 2026-02-12 · [GitHub](https://github.com/character-ai/prompt-poet) · [官网](https://pypi.org/project/prompt-poet/) · 组织维护
+⭐ 1,160 · Python · MIT · 推送 2026-02-12 · [GitHub](https://github.com/character-ai/prompt-poet) · [官网](https://pypi.org/project/prompt-poet/) · 组织维护
 
 **低代码 prompt 模板库：用 YAML+Jinja2 动态构建 LLM 提示词**
 
@@ -45,12 +45,12 @@ Character.AI 开源的 Python 提示词模板库，面向开发者与非技术�
 ```mermaid
 xychart-beta
     title "character-ai/prompt-poet 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-27", "2026-12-30"]
     y-axis "stars" 1159 --> 1164
-    line [1160, 1161, 1162, 1163, 1162, 1161, 1161]
+    line [1160, 1161, 1162, 1163, 1162, 1161, 1160]
 ```
 
-2026-11-30 1,160 → 2026-12-29 1,161（+1）
+2026-12-01 1,160 → 2026-12-30 1,160（+0）
 
 
 ---

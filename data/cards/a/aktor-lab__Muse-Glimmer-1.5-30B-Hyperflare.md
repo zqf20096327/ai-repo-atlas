@@ -1,6 +1,6 @@
 # aktor-lab/Muse-Glimmer-1.5-30B-Hyperflare
 
-⭐ 14 · Shell · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/aktor-lab/Muse-Glimmer-1.5-30B-Hyperflare) · [官网](https://aktorlab.com) · 组织维护
+⭐ 16 · Shell · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/aktor-lab/Muse-Glimmer-1.5-30B-Hyperflare) · [官网](https://aktorlab.com) · 组织维护
 
 **在 NVIDIA Blackwell GPU 本地部署 Muse-Glimmer-30B 的量化运行配方**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aktor-lab/Muse-Glimmer-1.5-30B-Hyperflare 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 13 --> 16
-    line [15, 14, 14]
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 13 --> 17
+    line [15, 14, 16]
 ```
 
-2026-12-24 15 → 2026-12-29 14（-1）
+2026-12-24 15 → 2026-12-30 16（+1）
 
 
 ---

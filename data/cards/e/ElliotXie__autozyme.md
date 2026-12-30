@@ -1,6 +1,6 @@
 # ElliotXie/autozyme
 
-⭐ 83 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ElliotXie/autozyme) · [官网](https://www.autozyme.com) · 个人维护
+⭐ 83 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ElliotXie/autozyme) · [官网](https://www.autozyme.com) · 个人维护
 
 **多智能体框架：为科学计算软件生成保持结果的 CPU 加速补丁**
 
@@ -46,12 +46,12 @@ AutoZyme 是一个自主多智能体框架，用于优化科学软件在普通 C
 ```mermaid
 xychart-beta
     title "ElliotXie/autozyme 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-21", "2026-12-30"]
     y-axis "stars" 80 --> 84
     line [81, 82, 83, 83]
 ```
 
-2026-11-30 81 → 2026-12-29 83（+2）
+2026-12-01 81 → 2026-12-30 83（+2）
 
 
 ---

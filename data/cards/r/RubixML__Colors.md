@@ -1,6 +1,6 @@
 # RubixML/Colors
 
-⭐ 18 · PHP · MIT · 推送 2026-10-08 · [GitHub](https://github.com/RubixML/Colors) · [官网](https://rubixml.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PHP K Means 聚类教学项目：合成颜色数据演示聚类**
 
@@ -11,7 +11,7 @@ Rubix ML 官方教程示例工程：用数据集生成器合成 10 种颜色（R
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

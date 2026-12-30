@@ -1,6 +1,6 @@
 # video-db/StreamRAG
 
-⭐ 507 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/video-db/StreamRAG) · 组织维护
+⭐ 507 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/video-db/StreamRAG) · 组织维护
 
 **给开发者的视频库搜索/播放 Agent 接入方案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "video-db/StreamRAG 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
     y-axis "stars" 505 --> 508
     line [506, 507, 507]
 ```
 
-2026-11-30 506 → 2026-12-29 507（+1）
+2026-12-01 506 → 2026-12-30 507（+1）
 
 
 ---

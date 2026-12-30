@@ -1,6 +1,6 @@
 # godelcomplete9/spin-rag
 
-⭐ 11 · Python · 推送 2026-08-14 · [GitHub](https://github.com/godelcomplete9/spin-rag) · [官网](https://ai.studio/apps/278d6780-100d-48d3-8b0b-72e206adf6fd?fullscreenApplet=true) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把损坏业务记录修复为自演化知识图谱的 RAG 库**
 

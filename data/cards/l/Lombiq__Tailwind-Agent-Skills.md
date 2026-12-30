@@ -1,6 +1,6 @@
 # Lombiq/Tailwind-Agent-Skills
 
-⭐ 80 · Python · BSD-3-Clause · 推送 2026-04-09 · [GitHub](https://github.com/Lombiq/Tailwind-Agent-Skills) · 组织维护
+⭐ 79 · Python · BSD-3-Clause · 推送 2026-04-09 · [GitHub](https://github.com/Lombiq/Tailwind-Agent-Skills) · 组织维护
 
 **Tailwind CSS v4 的 agent 技能包：本地文档快照与索引**
 
@@ -45,12 +45,12 @@ Lombiq 维护的 Tailwind v4 开发 agent 技能仓库，含 tailwind-4-docs 技
 ```mermaid
 xychart-beta
     title "Lombiq/Tailwind-Agent-Skills 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-27", "2026-12-30"]
     y-axis "stars" 76 --> 81
-    line [79, 78, 77, 78, 79, 80, 80]
+    line [79, 78, 77, 78, 79, 80, 79]
 ```
 
-2026-11-30 79 → 2026-12-29 80（+1）
+2026-12-01 79 → 2026-12-30 79（+0）
 
 
 ---

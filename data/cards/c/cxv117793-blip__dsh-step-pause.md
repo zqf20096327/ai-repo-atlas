@@ -1,6 +1,6 @@
 # cxv117793-blip/dsh-step-pause
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/cxv117793-blip/dsh-step-pause) · [官网](https://github.com/cxv117793-blip/dsh-step-pause/releases/latest) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/cxv117793-blip/dsh-step-pause) · [官网](https://github.com/cxv117793-blip/dsh-step-pause/releases/latest) · 个人维护 · 中文 README
 
 **给 DSH 用户的长任务分步进度汇报插件**
 
@@ -45,12 +45,12 @@ DeepSeek Harness（DSH）插件：挂在 agent/pre-step 步骤边界上，每满
 ```mermaid
 xychart-beta
     title "cxv117793-blip/dsh-step-pause 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-28", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-11-17", "2026-11-21", "2026-11-28", "2026-12-03", "2026-12-30"]
     y-axis "stars" 8 --> 12
-    line [9, 10, 11, 10, 10]
+    line [9, 10, 11, 10, 11]
 ```
 
-2026-11-16 9 → 2026-12-29 10（+1）
+2026-11-17 9 → 2026-12-30 11（+2）
 
 
 ---

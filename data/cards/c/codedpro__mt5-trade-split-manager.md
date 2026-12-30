@@ -1,6 +1,6 @@
 # codedpro/mt5-trade-split-manager
 
-⭐ 98 · MQL5 · NOASSERTION · 推送 2026-07-06 · [GitHub](https://github.com/codedpro/mt5-trade-split-manager) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MT5 智能下单 EA：拆分订单+移动止损，配 REST API 与 MCP 供 AI Agent 调用**
 
@@ -11,7 +11,7 @@ MetaTrader 5 Expert Advisor，将单笔订单拆分为 1-10 个仓位（默认 5
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

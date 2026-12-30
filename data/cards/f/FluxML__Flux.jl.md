@@ -1,6 +1,6 @@
 # FluxML/Flux.jl
 
-⭐ 4,756 · Julia · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/FluxML/Flux.jl) · [官网](https://fluxml.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Julia 语言机器学习库：构建与训练神经网络**
 
@@ -11,7 +11,7 @@ Flux 是一个纯 Julia 实现的机器学习库，基于 Julia 原生的 GPU �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # PKU-DAIR/AutoSci
 
-⭐ 1,757 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/PKU-DAIR/AutoSci) · [官网](https://autosci.pkudair.site) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **科研人员的持久化研究 Agent：文献、实验到论文一站管理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

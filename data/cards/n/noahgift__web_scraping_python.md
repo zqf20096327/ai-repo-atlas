@@ -1,6 +1,6 @@
 # noahgift/web_scraping_python
 
-⭐ 27 · Jupyter Notebook · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/web_scraping_python) · [官网](https://www.amazon.com/Pragmatic-AI-Introduction-Cloud-based-Learning/dp/0134863860) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Python 网页抓取教程：含 AWS Lambda/Step Functions 无服务器编排**
 

@@ -1,6 +1,6 @@
 # timbmg/Structured-Self-Attentive-Sentence-Embedding
 
-⭐ 24 · Python · 推送 2026-06-10 · [GitHub](https://github.com/timbmg/Structured-Self-Attentive-Sentence-Embedding) · [官网](https://arxiv.org/pdf/1703.03130.pdf) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Lin et al. 2017 自注意力句子嵌入论文的 PyTorch 复现**
 

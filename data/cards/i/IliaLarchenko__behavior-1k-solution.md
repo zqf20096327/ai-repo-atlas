@@ -1,6 +1,6 @@
 # IliaLarchenko/behavior-1k-solution
 
-⭐ 352 · Python · Apache-2.0 · 推送 2026-01-24 · [GitHub](https://github.com/IliaLarchenko/behavior-1k-solution) · [官网](https://robot-learning-collective.github.io/winning-behavior-1k-challenge) · 组织维护
+⭐ 353 · Python · Apache-2.0 · 推送 2026-01-24 · [GitHub](https://github.com/IliaLarchenko/behavior-1k-solution) · [官网](https://robot-learning-collective.github.io/winning-behavior-1k-challenge) · 组织维护
 
 **2025 BEHAVIOR 挑战赛冠军方案：基于 Pi0.5 的机器人操作策略训练与评测代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IliaLarchenko/behavior-1k-solution 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-27", "2026-12-30"]
     y-axis "stars" 349 --> 354
-    line [351, 350, 351, 352, 353, 352, 352]
+    line [351, 350, 351, 352, 353, 352, 353]
 ```
 
-2026-11-30 351 → 2026-12-29 352（+1）
+2026-12-01 351 → 2026-12-30 353（+2）
 
 
 ---

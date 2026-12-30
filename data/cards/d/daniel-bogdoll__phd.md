@@ -1,6 +1,6 @@
 # daniel-bogdoll/phd
 
-⭐ 45 · 推送 2026-09-17 · [GitHub](https://github.com/daniel-bogdoll/phd) · [官网](https://publikationen.bibliothek.kit.edu/1000189348) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自动驾驶异常检测博士论文的论著/专利汇总仓库**
 

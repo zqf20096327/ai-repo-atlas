@@ -1,6 +1,6 @@
 # CodeinScrubs/BidiLens
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/CodeinScrubs/BidiLens) · [官网](https://codeinscrubs.github.io/BidiLens/) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/CodeinScrubs/BidiLens) · [官网](https://codeinscrubs.github.io/BidiLens/) · 个人维护
 
 **为 AI 聊天等混排文本场景提供正确双向文字渲染的工具库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "CodeinScrubs/BidiLens 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-13", "2026-12-30"]
     y-axis "stars" 12 --> 18
     line [13, 16, 17, 17]
 ```
 
-2026-11-30 13 → 2026-12-29 17（+4）
+2026-12-01 13 → 2026-12-30 17（+4）
 
 
 ---

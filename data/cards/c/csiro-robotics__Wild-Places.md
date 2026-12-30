@@ -1,6 +1,6 @@
 # csiro-robotics/Wild-Places
 
-⭐ 103 · Python · NOASSERTION · 推送 2026-03-04 · [GitHub](https://github.com/csiro-robotics/Wild-Places) · [官网](https://csiro-robotics.github.io/Wild-Places/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **非结构化自然环境激光雷达地点识别大规模数据集**
 
@@ -11,7 +11,7 @@ CSIRO 机器人团队发布的 Wild-Places 数据集及配套代码：面向非�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

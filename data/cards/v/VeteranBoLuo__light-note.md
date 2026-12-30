@@ -1,6 +1,6 @@
 # VeteranBoLuo/light-note
 
-⭐ 120 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/VeteranBoLuo/light-note) · [官网](https://boluo66.top) · 个人维护 · 中文 README
+⭐ 120 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/VeteranBoLuo/light-note) · [官网](https://boluo66.top) · 个人维护 · 中文 README
 
 **面向个人用户的书签/笔记/云文件管理平台，内置 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VeteranBoLuo/light-note 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-19", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-19", "2026-12-25", "2026-12-30"]
     y-axis "stars" 112 --> 121
     line [113, 114, 115, 116, 117, 118, 119, 120, 120]
 ```
 
-2026-11-30 113 → 2026-12-29 120（+7）
+2026-12-01 113 → 2026-12-30 120（+7）
 
 
 ---

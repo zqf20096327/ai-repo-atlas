@@ -1,6 +1,6 @@
 # mrgoonie/zuey-pi-setup
 
-⭐ 53 · Shell · 推送 2026-09-20 · [GitHub](https://github.com/mrgoonie/zuey-pi-setup) · [官网](https://zuey.me) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **pi 编码 agent 配置的可移植快照与备份/恢复工具**
 

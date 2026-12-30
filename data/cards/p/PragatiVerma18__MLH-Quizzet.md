@@ -1,6 +1,6 @@
 # PragatiVerma18/MLH-Quizzet
 
-⭐ 97 · Python · MIT · 推送 2026-02-20 · [GitHub](https://github.com/PragatiVerma18/MLH-Quizzet) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从上传文本/PDF 自动生成测验的 Web 应用（NLP 出题）**
 
@@ -11,7 +11,7 @@ MLH Fellowship 2020 黑客松项目：Flask + HTML/CSS/JS 的 Web 应用，读�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

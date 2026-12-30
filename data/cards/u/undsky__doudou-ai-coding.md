@@ -1,6 +1,6 @@
 # undsky/doudou-ai-coding
 
-⭐ 212 · Vue · NOASSERTION · 推送 2026-09-17 · [GitHub](https://github.com/undsky/doudou-ai-coding) · [官网](https://www.undsky.com) · 个人维护 · 中文 README
+⭐ 213 · Vue · NOASSERTION · 推送 2026-09-17 · [GitHub](https://github.com/undsky/doudou-ai-coding) · [官网](https://www.undsky.com) · 个人维护 · 中文 README
 
 **面向编程小白与中小企业的 AI 全流程开发平台**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "undsky/doudou-ai-coding 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
-    y-axis "stars" 210 --> 213
-    line [211, 212, 212]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
+    y-axis "stars" 210 --> 214
+    line [211, 212, 213]
 ```
 
-2026-11-30 211 → 2026-12-29 212（+1）
+2026-12-01 211 → 2026-12-30 213（+2）
 
 
 ---

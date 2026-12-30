@@ -1,6 +1,6 @@
 # 122-syf-wcy/PhysicsOS
 
-⭐ 301 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/122-syf-wcy/PhysicsOS) · [官网](https://physics.dongsiwei.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向初高中物理教学的开源可视化实验与学习平台**
 
@@ -11,7 +11,7 @@ PhysicsOS 提供 Web 端（React/TypeScript/Vite）的助教、实验室、教�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

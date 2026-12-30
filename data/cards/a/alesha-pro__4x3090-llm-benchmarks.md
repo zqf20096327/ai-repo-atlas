@@ -1,6 +1,6 @@
 # alesha-pro/4x3090-llm-benchmarks
 
-⭐ 22 · Python · 推送 2026-08-15 · [GitHub](https://github.com/alesha-pro/4x3090-llm-benchmarks) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **4x3090 家庭主机上的本地 LLM 推理基准数据集（1064 条测量）**
 

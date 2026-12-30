@@ -1,6 +1,6 @@
 # ggml-org/Llama-macOS
 
-⭐ 2,016 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ggml-org/Llama-macOS) · [官网](https://llama.app) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **macOS 菜单栏应用：本地运行与管理 LLM**
 
@@ -11,7 +11,7 @@ ggml-org 出品的 macOS 菜单栏应用，在本地运行 LLM。启动后在 lo
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

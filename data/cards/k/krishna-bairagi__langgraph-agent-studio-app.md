@@ -1,6 +1,6 @@
 # krishna-bairagi/langgraph-agent-studio-app
 
-⭐ 19 · Python · 推送 2026-12-19 · [GitHub](https://github.com/krishna-bairagi/langgraph-agent-studio-app) · [官网](https://langgraph-agent-studio-app.vercel.app) · 个人维护
+⭐ 18 · Python · 推送 2026-12-19 · [GitHub](https://github.com/krishna-bairagi/langgraph-agent-studio-app) · [官网](https://langgraph-agent-studio-app.vercel.app) · 个人维护
 
 **面向开发者的多智能体工作流调试器：检查点回溯与护栏评测**
 
@@ -46,12 +46,12 @@ GraphFlow AI 是一个全栈交互式调试器，针对按 LangGraph StateGraph 
 ```mermaid
 xychart-beta
     title "krishna-bairagi/langgraph-agent-studio-app 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-30"]
     y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    line [18, 19, 18]
 ```
 
-2026-12-21 18 → 2026-12-29 19（+1）
+2026-12-21 18 → 2026-12-30 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # olivertazuecobaraza-olipite/vera
 
-⭐ 3 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/olivertazuecobaraza-olipite/vera) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用自然语言描述任务，本地 LLM 生成终端命令的 CLI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ikarus1211/VISAPP_ToothCraft
 
-⭐ 22 · Python · AGPL-3.0 · 推送 2026-10-13 · [GitHub](https://github.com/ikarus1211/VISAPP_ToothCraft) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于扩散模型的 3D 牙冠补全方法（科研代码）**
 
@@ -11,7 +11,7 @@ ToothCraft 是基于符号距离函数（SDF）扩散模型的学习型 3D 牙�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

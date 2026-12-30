@@ -1,6 +1,6 @@
 # geezerrrr/motive
 
-⭐ 121 · Swift · MIT · 推送 2026-10-10 · [GitHub](https://github.com/geezerrrr/motive) · [官网](https://motivework.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 菜单栏后台运行 AI agent 并在需要时弹窗找你的应用**
 
@@ -11,7 +11,7 @@ Swift/SwiftUI 编写的 macOS 菜单栏应用，以 OpenCode 作为 agent 引擎
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ymgw55/WSMD
 
-⭐ 10 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/ymgw55/WSMD) · [官网](https://aclanthology.org/2023.findings-emnlp.746/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **论文配套代码：用自注意力矩阵改进词移动距离的句子相似度计算**
 
@@ -11,7 +11,7 @@ EMNLP 2023 Findings 论文的官方代码仓库。提出 WSMD 方法：在 Word 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

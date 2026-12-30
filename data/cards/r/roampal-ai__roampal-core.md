@@ -1,6 +1,6 @@
 # roampal-ai/roampal-core
 
-⭐ 53 · Python · Apache-2.0 · 推送 2026-09-26 · [GitHub](https://github.com/roampal-ai/roampal-core) · [官网](https://roampal.ai) · 个人维护
+⭐ 54 · Python · Apache-2.0 · 推送 2026-09-26 · [GitHub](https://github.com/roampal-ai/roampal-core) · [官网](https://roampal.ai) · 个人维护
 
 **为 AI 编程助手提供基于结果评分的持久记忆 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "roampal-ai/roampal-core 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 52 --> 54
-    line [53, 53]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 52 --> 55
+    line [53, 54]
 ```
 
-2026-11-30 53 → 2026-12-29 53（+0）
+2026-12-01 53 → 2026-12-30 54（+1）
 
 
 ---

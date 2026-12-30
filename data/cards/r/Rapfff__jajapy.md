@@ -1,6 +1,6 @@
 # Rapfff/jajapy
 
-⭐ 24 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/Rapfff/jajapy) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **对多类马尔可夫模型实现 Baum-Welch 学习算法的 Python 库**
 
@@ -11,7 +11,7 @@ Python 库，在 MC、MDP、CTMC、PCTMC、HMM、GoHMM 等多类马尔可夫模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

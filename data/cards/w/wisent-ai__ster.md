@@ -1,6 +1,6 @@
 # wisent-ai/ster
 
-⭐ 348 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/wisent-ai/ster) · [官网](https://ster.wisent.com) · 组织维护
+⭐ 349 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/wisent-ai/ster) · [官网](https://ster.wisent.com) · 组织维护
 
 **对开源权重 LLM 做表征读取与激活转向的 Rust 工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wisent-ai/ster 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-24", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 344 --> 349
-    line [345, 346, 347, 348, 348]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-24", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 344 --> 350
+    line [345, 346, 347, 348, 349]
 ```
 
-2026-11-30 345 → 2026-12-29 348（+3）
+2026-12-01 345 → 2026-12-30 349（+4）
 
 
 ---

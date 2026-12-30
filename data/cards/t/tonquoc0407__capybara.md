@@ -1,6 +1,6 @@
 # tonquoc0407/capybara
 
-⭐ 12 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tonquoc0407/capybara) · [官网](https://getcapybara.tonquoc1412.workers.dev/) · 个人维护
+⭐ 12 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tonquoc0407/capybara) · [官网](https://getcapybara.tonquoc1412.workers.dev/) · 个人维护
 
 **AI agent 的终端 trace 调试器：记录并检视失败、工具调用与成本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tonquoc0407/capybara 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 12（+0）
 
 
 ---

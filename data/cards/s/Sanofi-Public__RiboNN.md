@@ -1,6 +1,6 @@
 # Sanofi-Public/RiboNN
 
-⭐ 71 · Python · NOASSERTION · 推送 2026-09-30 · [GitHub](https://github.com/Sanofi-Public/RiboNN) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **深度学习模型：从 mRNA 序列预测翻译效率**
 
@@ -11,7 +11,7 @@ Sanofi 公开的深度学习模型代码，读取 mRNA 序列（5'UTR/CDS/3'UTR 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # privacy-tech-lab/privacy-pioneer-machine-learning
 
-⭐ 10 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/privacy-tech-lab/privacy-pioneer-machine-learning) · [官网](https://www.privacytechlab.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 Privacy Pioneer 浏览器扩展提供机器学习数据集与模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # raphaelvallat/antropy
 
-⭐ 389 · Python · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/raphaelvallat/antropy) · [官网](https://raphaelvallat.com/antropy/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **计算时间序列熵与分形维度的 Python 特征提取库**
 
@@ -11,7 +11,7 @@ AntroPy 是面向时间序列的熵与复杂度度量 Python 库：提供排列�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

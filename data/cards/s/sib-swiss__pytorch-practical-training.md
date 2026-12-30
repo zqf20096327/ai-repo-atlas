@@ -1,6 +1,6 @@
 # sib-swiss/pytorch-practical-training
 
-⭐ 40 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-12-04 · [GitHub](https://github.com/sib-swiss/pytorch-practical-training) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向生命科学家的 PyTorch 深度学习实操课程（复现生物学论文模型）**
 
@@ -11,7 +11,7 @@ SIB（瑞士生物信息学研究所）的 PyTorch 短期实操课程仓库：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

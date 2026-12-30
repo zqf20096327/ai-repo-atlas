@@ -1,6 +1,6 @@
 # Jen-Hung-Ho/ros2_jetbot_voice
 
-⭐ 15 · Python · 推送 2026-04-07 · [GitHub](https://github.com/Jen-Hung-Ho/ros2_jetbot_voice) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ROS2 Jetbot 语音控制节点集：语音识别驱动机器人动作**
 

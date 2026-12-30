@@ -1,6 +1,6 @@
 # gossageangrej-eng/coregold-usdt-vcc-chatgpt-web-vs-apple-app-store-subscription
 
-⭐ 27 · 推送 2026-12-21 · [GitHub](https://github.com/gossageangrej-eng/coregold-usdt-vcc-chatgpt-web-vs-apple-app-store-subscription) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 38 · 推送 2026-12-21 · [GitHub](https://github.com/gossageangrej-eng/coregold-usdt-vcc-chatgpt-web-vs-apple-app-store-subscription) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **ChatGPT Plus 订阅付款方式对比与虚拟卡开卡教程**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "gossageangrej-eng/coregold-usdt-vcc-chatgpt-web-vs-apple-app-store-subscription 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 3 --> 29
-    line [5, 11, 26, 27, 27]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 2 --> 41
+    line [5, 11, 26, 27, 38]
 ```
 
-2026-12-21 5 → 2026-12-29 27（+22）
+2026-12-21 5 → 2026-12-30 38（+33）
 
 
 ---

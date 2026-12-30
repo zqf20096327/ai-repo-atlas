@@ -1,6 +1,6 @@
 # mizorewww/laya-mlx
 
-⭐ 7,166 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/mizorewww/laya-mlx) · [官网](https://pypi.org/project/laya-mlx/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Laya 类型化决策模型的原生 MLX 运行时，苹果芯片毫秒级决策**
 
@@ -11,7 +11,7 @@ Laya 模型的独立 MLX 移植版：用单次双向前向传播输出校准概�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

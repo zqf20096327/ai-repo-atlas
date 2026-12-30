@@ -1,6 +1,6 @@
 # tripolskypetr/agent-swarm-kit
 
-⭐ 40 · TypeScript · MIT · 推送 2026-07-18 · [GitHub](https://github.com/tripolskypetr/agent-swarm-kit) · [官网](https://agent-swarm.github.io/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **构建多智能体编排系统的 TypeScript 库，面向开发者**
 
@@ -11,7 +11,7 @@ TypeScript 多智能体编排库，不绑定特定框架：通过 addAgent/addSw
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

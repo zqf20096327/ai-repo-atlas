@@ -1,6 +1,6 @@
 # zizifamily/zizi
 
-⭐ 4 · HTML · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/zizifamily/zizi) · [官网](https://zizifamily.com) · 组织维护
+⭐ 4 · HTML · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/zizifamily/zizi) · [官网](https://zizifamily.com) · 组织维护
 
 **Mac 上离线运行的免费家庭助理，数据不出本地**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zizifamily/zizi 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-23 4 → 2026-12-29 4（+0）
+2026-12-23 4 → 2026-12-30 4（+0）
 
 
 ---

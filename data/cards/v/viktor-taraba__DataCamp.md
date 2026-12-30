@@ -1,6 +1,6 @@
 # viktor-taraba/DataCamp
 
-⭐ 24 · Jupyter Notebook · 推送 2026-09-12 · [GitHub](https://github.com/viktor-taraba/DataCamp) · [官网](https://app.datacamp.com/learn) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人在 DataCamp 完成的课程练习与项目代码存档**
 

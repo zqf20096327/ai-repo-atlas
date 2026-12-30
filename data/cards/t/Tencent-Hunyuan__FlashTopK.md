@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/FlashTopK
 
-⭐ 74 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Tencent-Hunyuan/FlashTopK) · [官网](https://arxiv.org/abs/2610.32057) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向学习型稀疏注意力的快速精确融合 top-k 选择 CUDA 内核库**
 
@@ -11,7 +11,7 @@ Tencent Hy 与爱丁堡大学 HyScale 团队发布的 PyTorch/CUDA 内核库，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

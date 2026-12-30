@@ -1,6 +1,6 @@
 # huggingface/doc-builder
 
-⭐ 147 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/huggingface/doc-builder) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Hugging Face 文档站构建工具：将 markdown/MDX 构建为文档页面**
 
@@ -11,7 +11,7 @@ Hugging Face 用于构建其各仓库文档的 Python 包。提供 preview 本�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # intel/ros2_openvino_toolkit
 
-⭐ 192 · C++ · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/intel/ros2_openvino_toolkit) · [官网](https://developer.robotics.intel.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **机器人开发者：在 ROS 2 中用 OpenVINO 在 Intel 硬件上部署视觉推理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

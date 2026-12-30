@@ -1,6 +1,6 @@
 # maxjb-xyz/blackbox
 
-⭐ 75 · Go · AGPL-3.0 · 推送 2026-08-09 · [GitHub](https://github.com/maxjb-xyz/blackbox) · [官网](https://blackboxd.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向家庭实验室的自托管事件时间线与故障取证平台**
 
@@ -11,7 +11,7 @@ Go 编写的自托管事件关联平台：从 Docker 事件、配置文件变更
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

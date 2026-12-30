@@ -1,6 +1,6 @@
 # Anon4You/Laudacode
 
-⭐ 13 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Anon4You/Laudacode) · [官网](https://termuxvoid.github.io/tool.html?name=laudacode) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Anon4You/Laudacode) · [官网](https://termuxvoid.github.io/tool.html?name=laudacode) · 个人维护
 
 **为 Android Termux 打造的轻量终端 AI 编码代理**
 
@@ -46,12 +46,12 @@ Rust 编写的终端原生 AI 编码代理，Android 优先，单个约 7 MB 二
 ```mermaid
 xychart-beta
     title "Anon4You/Laudacode 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-27", "2026-12-30"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-12-07 11 → 2026-12-29 13（+2）
+2026-12-07 11 → 2026-12-30 13（+2）
 
 
 ---

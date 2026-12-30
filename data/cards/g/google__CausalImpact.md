@@ -1,6 +1,6 @@
 # google/CausalImpact
 
-⭐ 1,870 · R · Apache-2.0 · 推送 2026-03-31 · [GitHub](https://github.com/google/CausalImpact) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用贝叶斯结构时序模型估计干预因果效应的 R 包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

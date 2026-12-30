@@ -1,6 +1,6 @@
 # cottman99/AI_RFIC_workflow
 
-⭐ 26 · Python · NOASSERTION · 推送 2026-03-10 · [GitHub](https://github.com/cottman99/AI_RFIC_workflow) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Keysight ADS/RFPro 的 RFIC 版图自动化与 CNN 代理建模研究工作流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

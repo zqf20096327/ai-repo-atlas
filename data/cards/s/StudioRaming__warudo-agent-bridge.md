@@ -1,6 +1,6 @@
 # StudioRaming/warudo-agent-bridge
 
-⭐ 10 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/StudioRaming/warudo-agent-bridge) · [官网](https://www.npmjs.com/package/@studioraming/warudo-agent-bridge) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 AI 通过 MCP 驱动 WARUDO 的 86 工具桥接器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

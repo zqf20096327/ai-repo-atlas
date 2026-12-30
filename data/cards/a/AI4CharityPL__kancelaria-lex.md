@@ -1,6 +1,6 @@
 # AI4CharityPL/kancelaria-lex
 
-⭐ 61 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/AI4CharityPL/kancelaria-lex) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **波兰律师的全本地法律案卷问答系统：回答逐句精确引用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

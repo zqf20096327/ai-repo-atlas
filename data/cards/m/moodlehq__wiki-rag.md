@@ -1,6 +1,6 @@
 # moodlehq/wiki-rag
 
-⭐ 56 · Python · BSD-3-Clause · 推送 2026-06-15 · [GitHub](https://github.com/moodlehq/wiki-rag) · 组织维护
+⭐ 57 · Python · BSD-3-Clause · 推送 2026-06-15 · [GitHub](https://github.com/moodlehq/wiki-rag) · 组织维护
 
 **把 MediaWiki 站点变成 RAG 问答服务的实验性系统**
 
@@ -46,12 +46,12 @@ Moodle Research 发起的实验项目：通过 MediaWiki API（非爬虫）抓�
 ```mermaid
 xychart-beta
     title "moodlehq/wiki-rag 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 53 --> 57
-    line [54, 55, 56, 56]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-15", "2026-12-30"]
+    y-axis "stars" 53 --> 58
+    line [54, 55, 56, 57]
 ```
 
-2026-11-30 54 → 2026-12-29 56（+2）
+2026-12-01 54 → 2026-12-30 57（+3）
 
 
 ---

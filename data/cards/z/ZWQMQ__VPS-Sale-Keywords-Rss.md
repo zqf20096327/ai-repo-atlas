@@ -1,6 +1,6 @@
 # ZWQMQ/VPS-Sale-Keywords-Rss
 
-⭐ 3 · Python · 推送 2026-12-27 · [GitHub](https://github.com/ZWQMQ/VPS-Sale-Keywords-Rss) · 个人维护 · 中文 README
+⭐ 3 · Python · 推送 2026-12-29 · [GitHub](https://github.com/ZWQMQ/VPS-Sale-Keywords-Rss) · 个人维护 · 中文 README
 
 **监控 VPS 交易帖 RSS，命中关键词推送 Telegram 并附 AI 行情分析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZWQMQ/VPS-Sale-Keywords-Rss 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-29 3（+0）
+2026-12-23 3 → 2026-12-30 3（+0）
 
 
 ---

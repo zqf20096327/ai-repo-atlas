@@ -1,6 +1,6 @@
 # Yangyi-Chen/Multimodal-AND-Large-Language-Models
 
-⭐ 765 · 推送 2026-05-21 · [GitHub](https://github.com/Yangyi-Chen/Multimodal-AND-Large-Language-Models) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人维护的多模态与大语言模型论文阅读清单**
 

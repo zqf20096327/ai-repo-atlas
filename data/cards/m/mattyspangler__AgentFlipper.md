@@ -1,6 +1,6 @@
 # mattyspangler/AgentFlipper
 
-⭐ 59 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/mattyspangler/AgentFlipper) · 个人维护
+⭐ 59 · Python · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/mattyspangler/AgentFlipper) · 个人维护
 
 **让 AI agent 通过 MCP 控制与了解 Flipper Zero 的服务器**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "mattyspangler/AgentFlipper 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
     y-axis "stars" 57 --> 60
     line [58, 59, 59]
 ```
 
-2026-12-26 58 → 2026-12-29 59（+1）
+2026-12-26 58 → 2026-12-30 59（+1）
 
 
 ---

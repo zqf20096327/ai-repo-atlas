@@ -1,6 +1,6 @@
 # huggingface/optimum-amd
 
-⭐ 102 · Jupyter Notebook · MIT · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/optimum-amd) · [官网](https://huggingface.co/docs/optimum/amd/index) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AMD 硬件上的 Transformers 模型优化扩展库（ROCm GPU/Ryzen AI NPU）**
 
@@ -11,7 +11,7 @@ Hugging Face Optimum 的 AMD 扩展：为 AMD GPU（ROCm）与 Ryzen AI NPU 提�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

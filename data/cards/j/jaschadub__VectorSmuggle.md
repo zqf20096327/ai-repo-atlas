@@ -1,6 +1,6 @@
 # jaschadub/VectorSmuggle
 
-⭐ 74 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/jaschadub/VectorSmuggle) · [官网](https://vectorsmuggle.org) · 个人维护
+⭐ 74 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/jaschadub/VectorSmuggle) · [官网](https://vectorsmuggle.org) · 个人维护
 
 **量化嵌入隐写数据渗出与统计检测失效的研究框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jaschadub/VectorSmuggle 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-11-30 74 → 2026-12-29 74（+0）
+2026-12-01 74 → 2026-12-30 74（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # SonarSource/sonarqube-agent-plugins
 
-⭐ 123 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/SonarSource/sonarqube-agent-plugins) · 组织维护
+⭐ 124 · JavaScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/SonarSource/sonarqube-agent-plugins) · 组织维护
 
 **给 AI 编码 agent 接入 SonarQube 代码质量与安全检测的插件集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SonarSource/sonarqube-agent-plugins 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-18", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 117 --> 124
-    line [118, 119, 120, 121, 122, 123, 123]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-18", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 117 --> 125
+    line [118, 119, 120, 121, 122, 123, 124]
 ```
 
-2026-11-30 118 → 2026-12-29 123（+5）
+2026-12-01 118 → 2026-12-30 124（+6）
 
 
 ---

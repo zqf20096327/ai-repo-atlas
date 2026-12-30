@@ -1,6 +1,6 @@
 # whthomas/china-laws
 
-⭐ 26 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/whthomas/china-laws) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 Agent/RAG 提供每日同步的中国法律法规全文数据集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

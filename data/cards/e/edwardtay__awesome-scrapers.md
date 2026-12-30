@@ -1,6 +1,6 @@
 # edwardtay/awesome-scrapers
 
-⭐ 27 · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/edwardtay/awesome-scrapers) · 个人维护
+⭐ 27 · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/edwardtay/awesome-scrapers) · 个人维护
 
 **按任务分类的网页抓取工具清单，含 AI 抽取与 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "edwardtay/awesome-scrapers 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
     y-axis "stars" 24 --> 28
     line [25, 27, 27]
 ```
 
-2026-11-30 25 → 2026-12-29 27（+2）
+2026-12-01 25 → 2026-12-30 27（+2）
 
 
 ---

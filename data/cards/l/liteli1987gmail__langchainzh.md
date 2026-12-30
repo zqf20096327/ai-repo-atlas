@@ -1,6 +1,6 @@
 # liteli1987gmail/langchainzh
 
-⭐ 185 · HTML · MIT · 推送 2026-06-28 · [GitHub](https://github.com/liteli1987gmail/langchainzh) · [官网](http://langchain.com.cn) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **LangChain 官方文档的中文翻译镜像站**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Amet13/paperlock
 
-⭐ 58 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Amet13/paperlock) · [官网](https://amet13.github.io/paperlock/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 LaTeX 论文作者把论文数字与实验结果文件绑定核对的 CLI**
 
@@ -11,7 +11,7 @@ Rust 编写的命令行工具，将论文 .tex 中来自实验的数字（通过
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

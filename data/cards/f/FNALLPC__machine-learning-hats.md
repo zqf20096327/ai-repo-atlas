@@ -1,6 +1,6 @@
 # FNALLPC/machine-learning-hats
 
-⭐ 18 · Jupyter Notebook · MIT · 推送 2026-12-08 · [GitHub](https://github.com/FNALLPC/machine-learning-hats) · [官网](https://fnallpc.github.io/machine-learning-hats/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **CMS 机器学习教程集：用 Python 构建 HEP 分析中的 ML 模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

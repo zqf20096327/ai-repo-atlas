@@ -1,6 +1,6 @@
 # intel/intel-accel-for-llm
 
-⭐ 21 · C · 推送 2026-12-18 · [GitHub](https://github.com/intel/intel-accel-for-llm) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **用 Intel 硬件加速器提升 LLM 推理性能的 KV 缓存加速库**
 

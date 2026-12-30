@@ -1,6 +1,6 @@
 # smortezah/napr
 
-⭐ 11 · Jupyter Notebook · MIT · 推送 2026-06-04 · [GitHub](https://github.com/smortezah/napr) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用机器学习导航天然产物化学空间的 Python 库**
 
@@ -11,7 +11,7 @@ Napr 是一个 Python 库，面向天然产物化学空间的数据分析与机�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # BerriAI/liteLLM-proxy
 
-⭐ 292 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/BerriAI/liteLLM-proxy) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **统一代理服务：用 OpenAI 格式调用 50+ 个 LLM 模型接口**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

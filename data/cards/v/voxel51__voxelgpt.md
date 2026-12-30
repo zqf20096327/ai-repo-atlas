@@ -1,6 +1,6 @@
 # voxel51/voxelgpt
 
-⭐ 255 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/voxel51/voxelgpt) · [官网](https://gpt.fiftyone.ai) · 组织维护
+⭐ 256 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/voxel51/voxelgpt) · [官网](https://gpt.fiftyone.ai) · 组织维护
 
 **用自然语言查询视觉数据集与 FiftyOne 文档的 AI 助手插件**
 
@@ -46,12 +46,12 @@ Voxel51 团队开发的 FiftyOne 插件，结合 LLM/LMM 与 FiftyOne 计算机�
 ```mermaid
 xychart-beta
     title "voxel51/voxelgpt 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 254 --> 256
-    line [255, 255]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 254 --> 257
+    line [255, 256]
 ```
 
-2026-11-30 255 → 2026-12-29 255（+0）
+2026-12-01 255 → 2026-12-30 256（+1）
 
 
 ---

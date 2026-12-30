@@ -1,6 +1,6 @@
 # bethel-mark/ecom-listing-pro
 
-⭐ 13 · 推送 2026-12-05 · [GitHub](https://github.com/bethel-mark/ecom-listing-pro) · [官网](https://github.com/bethel-mark/ecom-listing-pro) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **跨境电商卖家的 AI 图片与标题优化 Codex Skill**
 

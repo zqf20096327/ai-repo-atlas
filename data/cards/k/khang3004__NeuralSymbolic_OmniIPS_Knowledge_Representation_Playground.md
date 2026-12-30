@@ -1,6 +1,6 @@
 # khang3004/NeuralSymbolic_OmniIPS_Knowledge_Representation_Playground
 
-⭐ 10 · Python · 推送 2026-08-24 · [GitHub](https://github.com/khang3004/NeuralSymbolic_OmniIPS_Knowledge_Representation_Playground) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **欧氏几何定理证明的神经符号推理系统，供科研与教学使用**
 

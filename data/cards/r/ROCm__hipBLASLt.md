@@ -1,6 +1,6 @@
 # ROCm/hipBLASLt
 
-⭐ 116 · Assembly · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ROCm/hipBLASLt) · [官网](https://github.com/ROCm/rocm-libraries) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AMD GPU 上的 GEMM 矩阵运算库（HIP 后端），已弃用迁库**
 
@@ -11,7 +11,7 @@ hipBLASLt 是 AMD ROCm 生态下提供通用矩阵-矩阵运算（GEMM）的库�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

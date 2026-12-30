@@ -1,6 +1,6 @@
 # remcostoeten/dora
 
-⭐ 20 · TypeScript · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/remcostoeten/dora) · [官网](https://doradb.app) · 个人维护
+⭐ 20 · TypeScript · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/remcostoeten/dora) · [官网](https://doradb.app) · 个人维护
 
 **开源桌面数据库客户端，支持多引擎浏览、SQL 与 AI 生成**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "remcostoeten/dora 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-16", "2026-12-30"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-30 18 → 2026-12-29 20（+2）
+2026-12-01 18 → 2026-12-30 20（+2）
 
 
 ---

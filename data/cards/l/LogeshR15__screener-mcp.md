@@ -1,6 +1,6 @@
 # LogeshR15/screener-mcp
 
-⭐ 40 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/LogeshR15/screener-mcp) · [官网](https://logeshr15.github.io/screener-mcp/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将 Claude 接入印度股票数据的 MCP 服务器，供个人研究**
 
@@ -11,7 +11,7 @@ screener-mcp 是一个 MCP 服务器，将 Claude（Claude Code、Claude Desktop
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

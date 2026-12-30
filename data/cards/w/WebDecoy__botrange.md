@@ -1,6 +1,6 @@
 # WebDecoy/botrange
 
-⭐ 8 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/WebDecoy/botrange) · [官网](https://webdecoy.com) · 组织维护
+⭐ 8 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/WebDecoy/botrange) · [官网](https://webdecoy.com) · 组织维护
 
 **测试网站机器人防护对五种自动化访客放行/拦截的 CLI**
 
@@ -46,12 +46,12 @@ BotRange 是一个 Go 编写的 CLI 工具，向目标站点发送五类自动�
 ```mermaid
 xychart-beta
     title "WebDecoy/botrange 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-24", "2026-12-30"]
     y-axis "stars" 2 --> 9
     line [3, 6, 8, 8]
 ```
 
-2026-12-18 3 → 2026-12-29 8（+5）
+2026-12-18 3 → 2026-12-30 8（+5）
 
 
 ---

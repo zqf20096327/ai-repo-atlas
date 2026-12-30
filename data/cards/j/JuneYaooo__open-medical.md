@@ -1,6 +1,6 @@
 # JuneYaooo/open-medical
 
-⭐ 22 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/JuneYaooo/open-medical) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向医生的本地优先开源桌面 Agent：患者、知识与文书一体化**
 
@@ -11,7 +11,7 @@ Electron 桌面应用，运行于 macOS/Windows，通过自然语言把患者管
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # stanford-oval/WikiChat
 
-⭐ 1,638 · Python · Apache-2.0 · 推送 2026-01-31 · [GitHub](https://github.com/stanford-oval/WikiChat) · [官网](https://wikichat.genie.stanford.edu) · 组织维护
+⭐ 1,639 · Python · Apache-2.0 · 推送 2026-01-31 · [GitHub](https://github.com/stanford-oval/WikiChat) · [官网](https://wikichat.genie.stanford.edu) · 组织维护
 
 **基于 Wikipedia 检索的减少 LLM 幻觉对话系统**
 
@@ -45,12 +45,12 @@ Stanford Oval 开发的 RAG 聊天机器人：通过 7 阶段流水线（检索�
 ```mermaid
 xychart-beta
     title "stanford-oval/WikiChat 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-18", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 1631 --> 1639
-    line [1632, 1634, 1635, 1636, 1637, 1638, 1638]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-18", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 1631 --> 1640
+    line [1632, 1634, 1635, 1636, 1637, 1638, 1639]
 ```
 
-2026-11-30 1,632 → 2026-12-29 1,638（+6）
+2026-12-01 1,632 → 2026-12-30 1,639（+7）
 
 
 ---

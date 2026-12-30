@@ -1,6 +1,6 @@
 # TienNHM/TienNHM
 
-⭐ 13 · JavaScript · 推送 2026-12-16 · [GitHub](https://github.com/TienNHM/TienNHM) · [官网](http://tiennhm.io.vn/TienNHM/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **越南后端开发者的 GitHub 个人主页 README**
 

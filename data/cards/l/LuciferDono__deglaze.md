@@ -1,6 +1,6 @@
 # LuciferDono/deglaze
 
-⭐ 12 · MIT · 推送 2026-08-15 · [GitHub](https://github.com/LuciferDono/deglaze) · 个人维护
+⭐ 13 · MIT · 推送 2026-08-15 · [GitHub](https://github.com/LuciferDono/deglaze) · 个人维护
 
 **让 AI 编码代理承认交付缺口的提示词审计技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LuciferDono/deglaze 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 13（+1）
 
 
 ---

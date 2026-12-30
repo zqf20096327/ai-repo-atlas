@@ -1,6 +1,6 @@
 # M-kadi/AgnosticRag-Q
 
-⭐ 35 · 推送 2026-12-10 · [GitHub](https://github.com/M-kadi/AgnosticRag-Q) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向企业的可配置多模态 RAG 与 Agentic 工作流平台**
 

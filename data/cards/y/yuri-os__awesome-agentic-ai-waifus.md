@@ -1,6 +1,6 @@
 # yuri-os/awesome-agentic-ai-waifus
 
-⭐ 12 · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/yuri-os/awesome-agentic-ai-waifus) · [官网](https://yurios.org/resources.html) · 个人维护
+⭐ 13 · CC0-1.0 · 推送 2026-12-10 · [GitHub](https://github.com/yuri-os/awesome-agentic-ai-waifus) · [官网](https://yurios.org/resources.html) · 个人维护
 
 **开源 AI 伴侣（AI waifu）项目策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yuri-os/awesome-agentic-ai-waifus 星数(近 4 点)"
-    x-axis ["2026-12-14", "2026-12-18", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-12-14", "2026-12-18", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-12-14 10 → 2026-12-29 12（+2）
+2026-12-14 10 → 2026-12-30 13（+3）
 
 
 ---

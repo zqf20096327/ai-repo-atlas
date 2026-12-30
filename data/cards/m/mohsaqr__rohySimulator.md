@@ -1,6 +1,6 @@
 # mohsaqr/rohySimulator
 
-⭐ 14 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/mohsaqr/rohySimulator) · [官网](https://saqr.me/rohy/) · 个人维护
+⭐ 14 · JavaScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/mohsaqr/rohySimulator) · [官网](https://saqr.me/rohy/) · 个人维护
 
 **医学教育的 LLM 虚拟病人模拟器，供临床问诊训练**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mohsaqr/rohySimulator 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-30"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-19 13 → 2026-12-29 14（+1）
+2026-12-19 13 → 2026-12-30 14（+1）
 
 
 ---

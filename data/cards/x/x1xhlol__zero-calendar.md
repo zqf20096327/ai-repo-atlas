@@ -1,6 +1,6 @@
 # x1xhlol/zero-calendar
 
-⭐ 367 · TypeScript · MIT · 推送 2026-04-26 · [GitHub](https://github.com/x1xhlol/zero-calendar) · 个人维护
+⭐ 368 · TypeScript · MIT · 推送 2026-04-26 · [GitHub](https://github.com/x1xhlol/zero-calendar) · 个人维护
 
 **开源自托管日历应用，用自然语言管理日程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "x1xhlol/zero-calendar 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-20", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-20", "2026-12-25", "2026-12-30"]
     y-axis "stars" 365 --> 369
-    line [366, 367, 368, 367, 367]
+    line [366, 367, 368, 367, 368]
 ```
 
-2026-11-30 366 → 2026-12-29 367（+1）
+2026-12-01 366 → 2026-12-30 368（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # guishiw/filament-lab
 
-⭐ 20 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/guishiw/filament-lab) · [官网](https://guishiw.github.io/filament-lab/) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/guishiw/filament-lab) · [官网](https://guishiw.github.io/filament-lab/) · 个人维护 · 中文 README
 
 **网页端 3D 织物物理实验室，带多模型 AI 造型师**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "guishiw/filament-lab 星数(近 11 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 21
-    line [3, 4, 6, 9, 10, 13, 15, 17, 19, 20, 20]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 1 --> 27
+    line [3, 4, 6, 9, 10, 13, 15, 17, 19, 20, 25]
 ```
 
-2026-12-13 3 → 2026-12-29 20（+17）
+2026-12-13 3 → 2026-12-30 25（+22）
 
 
 ---

@@ -1,6 +1,6 @@
 # shyhirt/AutoDub
 
-⭐ 32 · Python · 推送 2026-05-04 · [GitHub](https://github.com/shyhirt/AutoDub) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给视频创作者的自动转录、翻译与配音命令行工具**
 

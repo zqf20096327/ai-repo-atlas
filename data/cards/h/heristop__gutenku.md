@@ -1,6 +1,6 @@
 # heristop/gutenku
 
-⭐ 11 · TypeScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/heristop/gutenku) · [官网](https://gutenku.xyz) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从古腾堡公版书生成俳句诗歌的 Web 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

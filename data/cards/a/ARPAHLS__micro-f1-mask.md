@@ -1,6 +1,6 @@
 # ARPAHLS/micro-f1-mask
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-04-06 · [GitHub](https://github.com/ARPAHLS/micro-f1-mask) · [官网](https://huggingface.co/arpacorp/micro-f1-mask) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **拦截 LLM 出站提示词并检测/标记化 PII 的隐私中间件**
 
@@ -11,7 +11,7 @@ ARPA Micro Series F1 Mask 是面向企业云端合规的 PII 清洗中间件：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

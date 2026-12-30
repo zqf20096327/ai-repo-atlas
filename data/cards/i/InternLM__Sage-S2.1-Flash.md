@@ -1,6 +1,6 @@
 # InternLM/Sage-S2.1-Flash
 
-⭐ 46 · 推送 2026-11-17 · [GitHub](https://github.com/InternLM/Sage-S2.1-Flash) · [官网](https://internlm.github.io/Sage-S2.1-Flash/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **科研多模态大模型：理解十余类科学数据并执行分析任务**
 

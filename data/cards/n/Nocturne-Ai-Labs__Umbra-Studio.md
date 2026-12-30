@@ -1,6 +1,6 @@
 # Nocturne-Ai-Labs/Umbra-Studio
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Nocturne-Ai-Labs/Umbra-Studio) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **便携式 AI 图像/视频创作工作台，统一管理 ComfyUI 生成工具链**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

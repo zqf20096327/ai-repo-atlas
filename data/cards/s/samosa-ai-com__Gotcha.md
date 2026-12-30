@@ -1,6 +1,6 @@
 # samosa-ai-com/Gotcha
 
-⭐ 34 · Kotlin · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/samosa-ai-com/Gotcha) · [官网](https://samosa-ai.com/gotcha) · 组织维护
+⭐ 35 · Kotlin · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/samosa-ai-com/Gotcha) · [官网](https://samosa-ai.com/gotcha) · 组织维护
 
 **Android 全离端 AI 副驾驶：自然语言转为真实设备操作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "samosa-ai-com/Gotcha 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-10", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 27 --> 35
-    line [28, 30, 31, 32, 33, 34, 34]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-10", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 27 --> 36
+    line [28, 30, 31, 32, 33, 34, 35]
 ```
 
-2026-11-30 28 → 2026-12-29 34（+6）
+2026-12-01 28 → 2026-12-30 35（+7）
 
 
 ---

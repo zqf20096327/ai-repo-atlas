@@ -1,6 +1,6 @@
 # ApatheticMioz/glimmer-forge
 
-⭐ 21 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ApatheticMioz/glimmer-forge) · 个人维护
+⭐ 29 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ApatheticMioz/glimmer-forge) · 个人维护
 
 **单卡 RTX 3090 上运行 Muse Glimmer 1.5 30B 的 Rust CUDA 推理引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ApatheticMioz/glimmer-forge 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 10 --> 22
-    line [11, 17, 21, 21]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 10 --> 30
+    line [11, 17, 21, 29]
 ```
 
-2026-12-26 11 → 2026-12-29 21（+10）
+2026-12-26 11 → 2026-12-30 29（+18）
 
 
 ---

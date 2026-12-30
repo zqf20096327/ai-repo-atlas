@@ -1,6 +1,6 @@
 # BoumedineBillal/esp32-p4-jit
 
-⭐ 57 · Assembly · MIT · 推送 2026-01-01 · [GitHub](https://github.com/BoumedineBillal/esp32-p4-jit) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ESP32-P4 动态代码加载系统：PC 编译、设备原生执行，免刷固件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

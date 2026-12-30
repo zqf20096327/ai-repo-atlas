@@ -1,6 +1,6 @@
 # Canon-73/crescent-grove
 
-⭐ 21 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/Canon-73/crescent-grove) · [官网](https://www.crescent-grove.net) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Canon-73/crescent-grove) · [官网](https://www.crescent-grove.net) · 个人维护
 
 **让 AI 以连续时间与记忆长期生活的本地 Agent 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Canon-73/crescent-grove 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22]
 ```
 
-2026-11-30 20 → 2026-12-29 21（+1）
+2026-12-01 20 → 2026-12-30 22（+2）
 
 
 ---

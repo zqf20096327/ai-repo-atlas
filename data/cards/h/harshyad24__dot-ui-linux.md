@@ -1,6 +1,6 @@
 # harshyad24/dot-ui-linux
 
-⭐ 12 · CSS · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/harshyad24/dot-ui-linux) · 个人维护
+⭐ 13 · CSS · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/harshyad24/dot-ui-linux) · 个人维护
 
 **Nothing OS 风格的 GNOME 桌面定制套件，含可选本地 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "harshyad24/dot-ui-linux 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-24", "2026-12-30"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-12-24 12 → 2026-12-29 12（+0）
+2026-12-24 12 → 2026-12-30 13（+1）
 
 
 ---

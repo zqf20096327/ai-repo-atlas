@@ -1,6 +1,6 @@
 # yaoleifly/monk-pi
 
-⭐ 11 · TypeScript · 推送 2026-11-28 · [GitHub](https://github.com/yaoleifly/monk-pi) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · 推送 2026-12-28 · [GitHub](https://github.com/yaoleifly/monk-pi) · 个人维护 · 中文 README
 
 **零配置接入 Monk API 运行 Pi 终端编码代理的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yaoleifly/monk-pi 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-28", "2026-12-30"]
     y-axis "stars" 10 --> 13
     line [11, 12, 11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 11（+0）
 
 
 ---

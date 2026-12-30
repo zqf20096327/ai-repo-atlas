@@ -1,6 +1,6 @@
 # bopalvelut-prog/autoresearch
 
-⭐ 20 · Python · 推送 2026-03-26 · [GitHub](https://github.com/bopalvelut-prog/autoresearch) · 组织维护
+⭐ 21 · Python · 推送 2026-03-26 · [GitHub](https://github.com/bopalvelut-prog/autoresearch) · 组织维护
 
 **CPU 上运行的自主 AI 研究循环：本地 LLM 自动调参训练**
 
@@ -46,12 +46,12 @@ karpathy/autoresearch 的分支，面向无 GPU 环境：由小型本地 LLM（Q
 ```mermaid
 xychart-beta
     title "bopalvelut-prog/autoresearch 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-30 19 → 2026-12-29 20（+1）
+2026-12-01 19 → 2026-12-30 21（+2）
 
 
 ---

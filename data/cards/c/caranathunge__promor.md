@@ -1,6 +1,6 @@
 # caranathunge/promor
 
-⭐ 16 · R · LGPL-2.1 · 推送 2026-05-07 · [GitHub](https://github.com/caranathunge/promor) · [官网](https://caranathunge.github.io/promor/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **蛋白质组学数据分析与机器学习建模的 R 语言包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | LGPL-2.1 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

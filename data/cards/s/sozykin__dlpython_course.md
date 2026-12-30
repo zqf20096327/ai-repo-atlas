@@ -1,6 +1,6 @@
 # sozykin/dlpython_course
 
-⭐ 321 · Jupyter Notebook · 推送 2026-05-21 · [GitHub](https://github.com/sozykin/dlpython_course) · [官网](https://asozykin.ru/courses/nnpython) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **深度学习课程配套代码示例集（Keras/PyTorch）**
 

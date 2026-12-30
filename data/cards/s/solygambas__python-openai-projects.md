@@ -1,6 +1,6 @@
 # solygambas/python-openai-projects
 
-⭐ 55 · Jupyter Notebook · 推送 2026-04-05 · [GitHub](https://github.com/solygambas/python-openai-projects) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **13 个基于 OpenAI API 的 Python 示例项目合集**
 

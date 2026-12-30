@@ -1,6 +1,6 @@
 # google-deepmind/synthid-text
 
-⭐ 1,284 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/google-deepmind/synthid-text) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LLM 输出文本的水印嵌入与检测参考实现库**
 
@@ -11,7 +11,7 @@ SynthID Text 的参考实现，对应发表于 Nature 的论文，提供文本�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

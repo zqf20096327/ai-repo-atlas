@@ -1,6 +1,6 @@
 # DevLoops-ai/unified-brain
 
-⭐ 42 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/DevLoops-ai/unified-brain) · [官网](https://www.devloops.ai) · 组织维护
+⭐ 43 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/DevLoops-ai/unified-brain) · [官网](https://www.devloops.ai) · 组织维护
 
 **给开发者的免 ReAct 循环 coding harness：一步证据、固定守卫**
 
@@ -46,12 +46,12 @@ unified-brain 是 DevLoops 发布的 coding harness，以一次性证据收集�
 ```mermaid
 xychart-beta
     title "DevLoops-ai/unified-brain 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 37 --> 43
-    line [38, 39, 42, 42]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 37 --> 44
+    line [38, 39, 42, 43]
 ```
 
-2026-11-30 38 → 2026-12-29 42（+4）
+2026-12-01 38 → 2026-12-30 43（+5）
 
 
 ---

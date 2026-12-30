@@ -1,6 +1,6 @@
 # vladmandic/sdnext
 
-⭐ 7,419 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/vladmandic/sdnext) · [官网](https://vladmandic.github.io/sdnext/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多后端扩散模型的图像视频生成 WebUI**
 
@@ -11,7 +11,7 @@ SD.Next 是用于扩散模型图像与视频生成、编辑和处理的一体化
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

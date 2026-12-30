@@ -1,6 +1,6 @@
 # tahrirchi/uzlib
 
-⭐ 35 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/tahrirchi/uzlib) · 组织维护
+⭐ 35 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/tahrirchi/uzlib) · 组织维护
 
 **乌兹别克语语言学基准：评测 LLM 的乌语能力**
 
@@ -46,12 +46,12 @@ UzLiB 是面向大语言模型的多项选择题基准，用于评测模型对�
 ```mermaid
 xychart-beta
     title "tahrirchi/uzlib 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-30 34 → 2026-12-29 35（+1）
+2026-12-01 34 → 2026-12-30 35（+1）
 
 
 ---

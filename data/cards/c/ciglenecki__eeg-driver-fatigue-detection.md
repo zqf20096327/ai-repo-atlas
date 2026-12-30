@@ -1,6 +1,6 @@
 # ciglenecki/eeg-driver-fatigue-detection
 
-⭐ 26 · Python · 推送 2026-02-21 · [GitHub](https://github.com/ciglenecki/eeg-driver-fatigue-detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **复现论文的 EEG 司机疲劳检测系统：多熵融合特征+SVM 等分类**
 

@@ -1,6 +1,6 @@
 # GaryLee1210/GaryLee1210
 
-⭐ 12 · 推送 2026-11-22 · [GitHub](https://github.com/GaryLee1210/GaryLee1210) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **个人研究者主页：AI/具身智能/机器人导航知识图谱与论文清单**
 

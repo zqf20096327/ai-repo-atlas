@@ -1,6 +1,6 @@
 # zhanghang1989/PyTorch-Encoding
 
-⭐ 2,042 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/zhanghang1989/PyTorch-Encoding) · [官网](https://hangzhang.org/PyTorch-Encoding/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **PyTorch 计算机视觉工具包：论文模型与同步 BatchNorm 等层**
 
@@ -11,7 +11,7 @@ Hang Zhang 维护的 PyTorch 扩展工具包，收录其系列论文的实现：
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

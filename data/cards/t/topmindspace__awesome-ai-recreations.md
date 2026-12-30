@@ -1,6 +1,6 @@
 # topmindspace/awesome-ai-recreations
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 10 · HTML · MIT · 推送 2026-11-14 · [GitHub](https://github.com/topmindspace/awesome-ai-recreations) · [官网](https://topmindspace.github.io/awesome-ai-recreations/) · 组织维护 · 中文 README
 
 **把真实机械做成可拆解 3D 互动页的 AI 复刻案例集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "topmindspace/awesome-ai-recreations 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-18"]
-    y-axis "stars" 8 --> 10
-    line [9, 9]
+    x-axis ["2026-11-20", "2026-12-30"]
+    y-axis "stars" 8 --> 11
+    line [9, 10]
 ```
 
-2026-11-19 9 → 2026-12-18 9（+0）
+2026-11-20 9 → 2026-12-30 10（+1）
 
 
 ---

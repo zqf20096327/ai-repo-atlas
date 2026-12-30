@@ -1,6 +1,6 @@
 # NeuromatchAcademy/course-content-dl
 
-⭐ 823 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-11-15 · [GitHub](https://github.com/NeuromatchAcademy/course-content-dl) · [官网](https://deeplearning.neuromatch.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Neuromatch Academy 深度学习课程内容库：代码优先的教学大纲与教程**
 
@@ -11,7 +11,7 @@ Neuromatch Academy（NMA-DL）深度学习课程的公开内容仓库，覆盖�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

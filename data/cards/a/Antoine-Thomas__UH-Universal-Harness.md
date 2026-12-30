@@ -1,6 +1,6 @@
 # Antoine-Thomas/UH-Universal-Harness
 
-⭐ 23 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Antoine-Thomas/UH-Universal-Harness) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Antoine-Thomas/UH-Universal-Harness) · 个人维护
 
 **本地优先的桌面 agent harness：带工具循环、记忆与驾驶舱界面**
 
@@ -46,12 +46,12 @@ UH 是本地运行的 agent harness，包含 agent 循环（run_turn 执行模�
 ```mermaid
 xychart-beta
     title "Antoine-Thomas/UH-Universal-Harness 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-30"]
     y-axis "stars" 20 --> 24
     line [21, 23, 23]
 ```
 
-2026-11-30 21 → 2026-12-29 23（+2）
+2026-12-01 21 → 2026-12-30 23（+2）
 
 
 ---

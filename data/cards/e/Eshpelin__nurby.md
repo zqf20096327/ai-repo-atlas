@@ -1,6 +1,6 @@
 # Eshpelin/nurby
 
-⭐ 14 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Eshpelin/nurby) · [官网](https://nurby.ai/) · 个人维护
+⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Eshpelin/nurby) · [官网](https://nurby.ai/) · 个人维护
 
 **自托管 NVR：将 IP 摄像头接入视觉模型，支持自然语言查询**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Eshpelin/nurby 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 12, 13, 14, 14]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 12, 13, 14, 15]
 ```
 
-2026-11-30 12 → 2026-12-29 14（+2）
+2026-12-01 12 → 2026-12-30 15（+3）
 
 
 ---

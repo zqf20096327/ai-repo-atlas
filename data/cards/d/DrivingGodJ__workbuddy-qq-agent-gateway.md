@@ -1,6 +1,6 @@
 # DrivingGodJ/workbuddy-qq-agent-gateway
 
-⭐ 27 · JavaScript · 推送 2026-12-22 · [GitHub](https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **桌面网关：让 WorkBuddy Agent 在 QQ 群聊/私聊接话与处理任务**
 

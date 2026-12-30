@@ -1,6 +1,6 @@
 # anthropics/anthropic-sdk-ruby
 
-⭐ 384 · Ruby · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/anthropic-sdk-ruby) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Ruby 开发者接入 Claude API 的官方 SDK**
 
@@ -11,7 +11,7 @@ Anthropic 官方 Ruby SDK，让 Ruby 应用通过 SDK 访问 Claude API。通过
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

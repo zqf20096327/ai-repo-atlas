@@ -1,6 +1,6 @@
 # MobileReality/mdma
 
-⭐ 77 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MobileReality/mdma) · 组织维护
+⭐ 77 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/MobileReality/mdma) · 组织维护
 
 **让 LLM 输出可交互组件的 Markdown 扩展规范与工具链**
 
@@ -46,12 +46,12 @@ MDMA（Markdown Document with Mounted Applications）用 fenced mdma 代码块�
 ```mermaid
 xychart-beta
     title "MobileReality/mdma 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 76 --> 78
     line [77, 77]
 ```
 
-2026-11-30 77 → 2026-12-29 77（+0）
+2026-12-01 77 → 2026-12-30 77（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # PlawIO/veto
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/PlawIO/veto) · [官网](https://veto.so) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/PlawIO/veto) · [官网](https://veto.so) · 组织维护
 
 **AI agent 工具调用的授权策略内核：拦截、放行或升级审批**
 
@@ -45,12 +45,12 @@ Veto 位于 agent 与其可执行工具之间，对工具名与参数做确定�
 ```mermaid
 xychart-beta
     title "PlawIO/veto 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-30 15（+1）
 
 
 ---

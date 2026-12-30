@@ -1,6 +1,6 @@
 # theopfr/cycle-gan-pytorch
 
-⭐ 12 · Python · 推送 2026-07-21 · [GitHub](https://github.com/theopfr/cycle-gan-pytorch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **PyTorch 实现的 Cycle-GAN：训练模型做图像风格迁移**
 

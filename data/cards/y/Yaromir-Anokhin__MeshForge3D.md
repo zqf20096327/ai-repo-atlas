@@ -1,6 +1,6 @@
 # Yaromir-Anokhin/MeshForge3D
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-08-23 · [GitHub](https://github.com/Yaromir-Anokhin/MeshForge3D) · [官网](https://github.com/Yaromir-Anokhin/MeshForge3D#readme) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **离线照片/文本生成 3D 网格模型（GLB/OBJ/STL）的桌面工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

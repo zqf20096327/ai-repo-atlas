@@ -1,6 +1,6 @@
 # r00tb3/RAG-Poisoning-Lab
 
-⭐ 10 · Python · 推送 2026-11-22 · [GitHub](https://github.com/r00tb3/RAG-Poisoning-Lab) · [官网](https://r00tb3.github.io/breakpoint/rag-poisoning/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学生与安全从业者的 RAG 数据投毒攻防教学实验环境**
 

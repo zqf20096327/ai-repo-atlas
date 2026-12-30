@@ -1,6 +1,6 @@
 # Beledarian/mcp-local-memory
 
-⭐ 62 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Beledarian/mcp-local-memory) · 个人维护
+⭐ 63 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Beledarian/mcp-local-memory) · 个人维护
 
 **为 AI agent 提供本地持久化记忆的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Beledarian/mcp-local-memory 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 61 --> 63
-    line [62, 62]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 61 --> 64
+    line [62, 63]
 ```
 
-2026-11-30 62 → 2026-12-29 62（+0）
+2026-12-01 62 → 2026-12-30 63（+1）
 
 
 ---

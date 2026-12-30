@@ -1,6 +1,6 @@
 # MariaZork/my-machine-learning-tutorials
 
-⭐ 10 · Jupyter Notebook · 推送 2026-04-06 · [GitHub](https://github.com/MariaZork/my-machine-learning-tutorials) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学习者的机器学习应用 Jupyter notebook 教程集**
 

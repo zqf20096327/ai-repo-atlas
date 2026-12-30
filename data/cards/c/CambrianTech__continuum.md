@@ -1,6 +1,6 @@
 # CambrianTech/continuum
 
-⭐ 41 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/CambrianTech/continuum) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在本地硬件上运行、从实际工作中学习进权重并共享技能的持久 AI agent 平台**
 
@@ -11,7 +11,7 @@ Continuum 是一个用 Rust 编写的开源运行时：核心是一个无头本�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

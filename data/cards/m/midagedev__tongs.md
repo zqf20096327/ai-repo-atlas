@@ -1,6 +1,6 @@
 # midagedev/tongs
 
-⭐ 7 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/midagedev/tongs) · 个人维护
+⭐ 7 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/midagedev/tongs) · 个人维护
 
 **Rust 编写的终端编码 agent 框架：对接本地模型服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "midagedev/tongs 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-30"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-25 7 → 2026-12-29 7（+0）
+2026-12-25 7 → 2026-12-30 7（+0）
 
 
 ---

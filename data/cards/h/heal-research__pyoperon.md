@@ -1,6 +1,6 @@
 # heal-research/pyoperon
 
-⭐ 84 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/heal-research/pyoperon) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **符号回归 C++ 框架 Operon 的 Python 绑定与 sklearn 接口**
 
@@ -11,7 +11,7 @@ Operon 是 Heal-Research（奥地利上奥地利应用科学大学）开发的 C
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # unintended0x/zane-wechat-sync
 
-⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/unintended0x/zane-wechat-sync) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/unintended0x/zane-wechat-sync) · 个人维护 · 中文 README
 
 **把微信公众号文章抓取归档到本地的 Agent Skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "unintended0x/zane-wechat-sync 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-12", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-12 3 → 2026-12-29 3（+0）
+2026-12-12 3 → 2026-12-30 4（+1）
 
 
 ---

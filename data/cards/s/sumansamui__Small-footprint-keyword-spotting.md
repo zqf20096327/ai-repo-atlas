@@ -1,6 +1,6 @@
 # sumansamui/Small-footprint-keyword-spotting
 
-⭐ 10 · C++ · 推送 2026-05-26 · [GitHub](https://github.com/sumansamui/Small-footprint-keyword-spotting) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **TinyML 小足迹关键词检测综述论文的代码与补充材料库**
 

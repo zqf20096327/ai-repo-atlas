@@ -1,6 +1,6 @@
 # Safe-DS/Library
 
-⭐ 20 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/Safe-DS/Library) · [官网](https://library.safeds.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向初学者的易用 Python 数据科学库**
 
@@ -11,7 +11,7 @@ Safe-DS Python 库的目标是通过简单、直观、一致的 API 让数据科
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

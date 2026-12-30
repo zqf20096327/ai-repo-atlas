@@ -1,6 +1,6 @@
 # kr-colab/diploSHIC
 
-⭐ 60 · Python · MIT · 推送 2026-03-31 · [GitHub](https://github.com/kr-colab/diploSHIC) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **深度学习识别群体基因组中选择性扫描的 CNN 工具**
 
@@ -11,7 +11,7 @@ Kern and Schrider (2018) 论文的 diploS/HIC 实现：用深度卷积神经网�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

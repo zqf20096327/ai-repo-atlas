@@ -1,6 +1,6 @@
 # JeevaVenkidu/awesome-open-ai-alternatives
 
-⭐ 17 · NOASSERTION · 推送 2026-09-01 · [GitHub](https://github.com/JeevaVenkidu/awesome-open-ai-alternatives) · 个人维护
+⭐ 18 · NOASSERTION · 推送 2026-09-01 · [GitHub](https://github.com/JeevaVenkidu/awesome-open-ai-alternatives) · 个人维护
 
 **开源 AI 工具替代方案策展清单：LLM、Agent、RAG、本地部署**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JeevaVenkidu/awesome-open-ai-alternatives 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-14", "2026-12-29"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-14", "2026-12-30"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-11-30 15 → 2026-12-29 17（+2）
+2026-12-01 15 → 2026-12-30 18（+3）
 
 
 ---

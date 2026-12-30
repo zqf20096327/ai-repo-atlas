@@ -1,6 +1,6 @@
 # workflow-builder/rek
 
-⭐ 31 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/workflow-builder/rek) · 个人维护
+⭐ 31 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/workflow-builder/rek) · 个人维护
 
 **授权安全研究的本地 Agent 控制台：测绘、检测并收集证据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "workflow-builder/rek 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
     y-axis "stars" 28 --> 32
     line [29, 31, 31]
 ```
 
-2026-12-26 29 → 2026-12-29 31（+2）
+2026-12-26 29 → 2026-12-30 31（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # zjp1997720/grok-build-bluebook
 
-⭐ 12 · NOASSERTION · 推送 2026-08-15 · [GitHub](https://github.com/zjp1997720/grok-build-bluebook) · [官网](https://zjp1997720.github.io/grok-build-bluebook/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向零基础与 Claude Code/Codex 用户的 Grok Build 中文实战指南**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

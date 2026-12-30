@@ -1,6 +1,6 @@
 # getbloodfrost/bloodfrost
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/getbloodfrost/bloodfrost) · 组织维护
+⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/getbloodfrost/bloodfrost) · [官网](https://www.bloodfrost.ai) · 组织维护
 
 **单二进制 OpenAI 兼容 LLM 网关：代理、鉴权与用量治理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "getbloodfrost/bloodfrost 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 8
+    line [3, 7]
 ```
 
-2026-12-28 3 → 2026-12-29 3（+0）
+2026-12-28 3 → 2026-12-30 7（+4）
 
 
 ---

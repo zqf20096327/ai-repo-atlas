@@ -1,6 +1,6 @@
 # albertwujj/agent-term
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/albertwujj/agent-term) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/albertwujj/agent-term) · 个人维护
 
 **为 CLI 编码 agent 设计的终端与桌面应用，macOS/Windows WSL 运行**
 
@@ -46,12 +46,12 @@ AgentTerm 是一个同时具备终端与桌面应用形态的工具，用于承�
 ```mermaid
 xychart-beta
     title "albertwujj/agent-term 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-18", "2026-12-30"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-11-30 12 → 2026-12-29 14（+2）
+2026-12-01 12 → 2026-12-30 14（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # fastn-ai/fastn-mcp
 
-⭐ 23 · MIT · 推送 2026-11-03 · [GitHub](https://github.com/fastn-ai/fastn-mcp) · [官网](https://fastn.ai) · 组织维护
+⭐ 23 · MIT · 推送 2026-12-28 · [GitHub](https://github.com/fastn-ai/fastn-mcp) · [官网](https://fastn.ai) · 组织维护
 
 **托管 MCP 网关：为 AI agent 提供受治理的工具接入端点**
 
@@ -46,12 +46,12 @@ Fastn Connect 的托管 MCP 网关：将多个 MCP server、应用连接器与�
 ```mermaid
 xychart-beta
     title "fastn-ai/fastn-mcp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-30 23（+0）
 
 
 ---

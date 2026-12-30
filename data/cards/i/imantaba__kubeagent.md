@@ -1,6 +1,6 @@
 # imantaba/kubeagent
 
-⭐ 32 · Go · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/imantaba/kubeagent) · [官网](https://k8sproject.top) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **只读 Kubernetes 故障诊断 CLI：解释 Pod 为什么坏及根因**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

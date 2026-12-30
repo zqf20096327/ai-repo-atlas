@@ -1,6 +1,6 @@
 # galyarderlabs/galyarder-agent
 
-⭐ 10 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/galyarderlabs/galyarder-agent) · [官网](https://galyarderlabs.github.io/galyarder-agent/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 agent 运行时：持久记忆+多渠道接入**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

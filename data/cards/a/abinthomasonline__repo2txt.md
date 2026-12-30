@@ -1,6 +1,6 @@
 # abinthomasonline/repo2txt
 
-⭐ 1,849 · TypeScript · 推送 2026-10-22 · [GitHub](https://github.com/abinthomasonline/repo2txt) · [官网](https://abinthomas.in/repo2txt/) · 个人维护
+⭐ 1,850 · TypeScript · 推送 2026-10-22 · [GitHub](https://github.com/abinthomasonline/repo2txt) · [官网](https://abinthomas.in/repo2txt/) · 个人维护
 
 **浏览器端把 GitHub/本地代码仓库转成单一文本供 LLM 使用的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "abinthomasonline/repo2txt 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 1842 --> 1850
-    line [1843, 1844, 1845, 1846, 1847, 1848, 1849, 1849]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 1842 --> 1851
+    line [1843, 1844, 1845, 1846, 1847, 1848, 1849, 1850]
 ```
 
-2026-11-30 1,843 → 2026-12-29 1,849（+6）
+2026-12-01 1,843 → 2026-12-30 1,850（+7）
 
 
 ---

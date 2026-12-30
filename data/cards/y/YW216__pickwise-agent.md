@@ -1,6 +1,6 @@
 # YW216/pickwise-agent
 
-⭐ 31 · Python · 推送 2026-11-10 · [GitHub](https://github.com/YW216/pickwise-agent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 3C 选购场景的多 Agent 推荐助手**
 

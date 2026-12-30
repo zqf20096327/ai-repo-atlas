@@ -1,6 +1,6 @@
 # Burakkylmz/Encoder-Only-Transformer
 
-⭐ 17 · Python · 推送 2026-05-10 · [GitHub](https://github.com/Burakkylmz/Encoder-Only-Transformer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从零构建的 Encoder-only Transformer 教学实现，含训练与测试**
 

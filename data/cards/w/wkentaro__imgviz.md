@@ -1,6 +1,6 @@
 # wkentaro/imgviz
 
-⭐ 270 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/wkentaro/imgviz) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **轻量图像可视化库：为深度学习/视觉任务提供低依赖绘图**
 
@@ -11,7 +11,7 @@ Python 图像可视化工具库，最小依赖仅 cmap/numpy/Pillow（不依赖 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

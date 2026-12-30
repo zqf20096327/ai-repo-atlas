@@ -1,6 +1,6 @@
 # rawatriya7514-lab/freellmapi-android
 
-⭐ 4 · Java · MIT · 推送 2026-12-14 · [GitHub](https://github.com/rawatriya7514-lab/freellmapi-android) · [官网](https://rawatriya7514-lab.github.io/freellmapi-android/) · 个人维护
+⭐ 5 · Java · MIT · 推送 2026-12-14 · [GitHub](https://github.com/rawatriya7514-lab/freellmapi-android) · [官网](https://rawatriya7514-lab.github.io/freellmapi-android/) · 个人维护
 
 **把 FreeLLMAPI 网关打包成 Android APK，手机本地跑 OpenAI 兼容 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rawatriya7514-lab/freellmapi-android 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-25", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-25 3 → 2026-12-29 4（+1）
+2026-12-25 3 → 2026-12-30 5（+2）
 
 
 ---

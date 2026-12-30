@@ -1,6 +1,6 @@
 # tingfeng347/windseek
 
-⭐ 27 · Python · 推送 2026-11-29 · [GitHub](https://github.com/tingfeng347/windseek) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向企业内部资料问答的 FastAPI+Vue3 RAG 平台**
 

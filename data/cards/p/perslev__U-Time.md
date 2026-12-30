@@ -1,6 +1,6 @@
 # perslev/U-Time
 
-⭐ 324 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/perslev/U-Time) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **时间序列分割/睡眠分期的全卷积神经网络训练与评估工具**
 
@@ -11,7 +11,7 @@ U-Time/U-Sleep 模型的官方实现：提供用于时间序列分割与自动�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

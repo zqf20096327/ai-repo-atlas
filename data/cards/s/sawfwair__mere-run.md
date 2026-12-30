@@ -1,6 +1,6 @@
 # sawfwair/mere-run
 
-⭐ 102 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sawfwair/mere-run) · [官网](https://mere.run) · 组织维护
+⭐ 103 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sawfwair/mere-run) · [官网](https://mere.run) · 组织维护
 
 **在 Mac 本地运行文本/图像/语音/视频/音乐 AI 模型的 CLI 与 Studio**
 
@@ -47,12 +47,12 @@ mere.run 提供 CLI 与 Studio 两个入口，在 Apple Silicon Mac 上本地运
 ```mermaid
 xychart-beta
     title "sawfwair/mere-run 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 98 --> 103
-    line [99, 100, 101, 102, 102]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-30"]
+    y-axis "stars" 98 --> 104
+    line [99, 100, 101, 102, 103]
 ```
 
-2026-11-30 99 → 2026-12-29 102（+3）
+2026-12-01 99 → 2026-12-30 103（+4）
 
 
 ---

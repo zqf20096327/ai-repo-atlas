@@ -1,6 +1,6 @@
 # stereolabs/zed-sdk
 
-⭐ 1,254 · C++ · MIT · 推送 2026-11-23 · [GitHub](https://github.com/stereolabs/zed-sdk) · [官网](https://stereolabs.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 ZED 相户开发空间感知应用的跨平台 SDK**
 
@@ -11,7 +11,7 @@ Stereolabs 官方的跨平台空间感知库，配合 ZED 系列相机使用，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

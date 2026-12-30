@@ -1,6 +1,6 @@
 # treylom/prompt-engineering-skills
 
-⭐ 195 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/treylom/prompt-engineering-skills) · 个人维护
+⭐ 196 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/treylom/prompt-engineering-skills) · 个人维护
 
 **面向 Claude/GPT/Gemini 用户的按模型分策略提示词工程技能库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "treylom/prompt-engineering-skills 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 194 --> 196
-    line [195, 195]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 194 --> 197
+    line [195, 196]
 ```
 
-2026-11-30 195 → 2026-12-29 195（+0）
+2026-12-01 195 → 2026-12-30 196（+1）
 
 
 ---

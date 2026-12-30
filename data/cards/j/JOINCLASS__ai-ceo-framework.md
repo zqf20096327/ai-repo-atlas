@@ -1,6 +1,6 @@
 # JOINCLASS/ai-ceo-framework
 
-⭐ 67 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/JOINCLASS/ai-ceo-framework) · [官网](https://joinclass.co.jp/?utm_source=github&utm_medium=repo&utm_campaign=dx-cta-2026-11) · 个人维护
+⭐ 68 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/JOINCLASS/ai-ceo-framework) · [官网](https://joinclass.co.jp/?utm_source=github&utm_medium=repo&utm_campaign=dx-cta-2026-11) · 个人维护
 
 **一人公司运营的多 agent 框架，基于 Claude Code**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JOINCLASS/ai-ceo-framework 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 61 --> 68
-    line [62, 63, 64, 65, 66, 67, 67]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 61 --> 69
+    line [62, 63, 64, 65, 66, 67, 68]
 ```
 
-2026-11-30 62 → 2026-12-29 67（+5）
+2026-12-01 62 → 2026-12-30 68（+6）
 
 
 ---

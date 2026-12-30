@@ -1,6 +1,6 @@
 # Phoenix-dev11/Virtual_Try_Off
 
-⭐ 25 · Python · NOASSERTION · 推送 2026-08-19 · [GitHub](https://github.com/Phoenix-dev11/Virtual_Try_Off) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **虚拟试穿/试脱工具包：从图像生成试穿图与服装分割标注**
 
@@ -11,7 +11,7 @@ TEMU-VTOFF 是面向时尚图像的虚拟试穿（Try-On）与理解工具包，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

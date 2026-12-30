@@ -1,6 +1,6 @@
 # kiran94/bookworm
 
-⭐ 32 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/kiran94/bookworm) · [官网](https://pypi.org/project/bookworm_genai/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用自然语言搜索本地浏览器书签的 LLM 工具**
 
@@ -11,7 +11,7 @@ bookworm 是一个 CLI 工具，读取本地浏览器的书签数据，通过 Op
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

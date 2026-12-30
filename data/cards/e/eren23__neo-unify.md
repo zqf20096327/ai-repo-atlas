@@ -1,6 +1,6 @@
 # eren23/neo-unify
 
-⭐ 52 · Python · 推送 2026-03-08 · [GitHub](https://github.com/eren23/neo-unify) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **玩具级统一多模态模型实验：MLX 上复现 Neo-Unify 架构**
 

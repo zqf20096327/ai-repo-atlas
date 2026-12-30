@@ -1,6 +1,6 @@
 # aorwall/moatless-tools
 
-⭐ 648 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/aorwall/moatless-tools) · 个人维护
+⭐ 649 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/aorwall/moatless-tools) · 个人维护
 
 **在大型代码库中用 LLM 编辑代码的实验工具库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aorwall/moatless-tools 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-19", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 644 --> 649
-    line [645, 646, 647, 648, 648]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-19", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 644 --> 650
+    line [645, 646, 647, 648, 649]
 ```
 
-2026-11-30 645 → 2026-12-29 648（+3）
+2026-12-01 645 → 2026-12-30 649（+4）
 
 
 ---

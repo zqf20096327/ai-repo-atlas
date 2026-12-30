@@ -1,6 +1,6 @@
 # yreidev/workbuddy2api-panel
 
-⭐ 402 · Go · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/yreidev/workbuddy2api-panel) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把腾讯 WorkBuddy 账号变为 OpenAI 兼容 API 的自托管网关与面板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

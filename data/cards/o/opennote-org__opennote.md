@@ -1,6 +1,6 @@
 # opennote-org/opennote
 
-⭐ 28 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/opennote-org/opennote) · 个人维护
+⭐ 29 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/opennote-org/opennote) · 个人维护
 
 **本地优先的 AI 笔记应用：语义搜索与 MCP 接入 AI 客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "opennote-org/opennote 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 24 --> 29
-    line [25, 26, 27, 28, 28]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 24 --> 30
+    line [25, 26, 27, 28, 29]
 ```
 
-2026-11-30 25 → 2026-12-29 28（+3）
+2026-12-01 25 → 2026-12-30 29（+4）
 
 
 ---

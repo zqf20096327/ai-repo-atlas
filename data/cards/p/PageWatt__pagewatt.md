@@ -1,6 +1,6 @@
 # PageWatt/pagewatt
 
-⭐ 3 · HTML · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/PageWatt/pagewatt) · [官网](https://pagewatt.com) · 组织维护
+⭐ 3 · HTML · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/PageWatt/pagewatt) · [官网](https://pagewatt.com) · 组织维护
 
 **让浏览器用户自愿出借 GPU 运行 AI 任务的开放协议**
 
@@ -46,12 +46,12 @@ PageWatt 是一个开放协议与配套软件，在征得访客同意后，将�
 ```mermaid
 xychart-beta
     title "PageWatt/pagewatt 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-25 3 → 2026-12-29 3（+0）
+2026-12-25 3 → 2026-12-30 3（+0）
 
 
 ---

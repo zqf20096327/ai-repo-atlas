@@ -1,6 +1,6 @@
 # IPL-sharif/KD_Survey
 
-⭐ 85 · 推送 2026-06-08 · [GitHub](https://github.com/IPL-sharif/KD_Survey) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **知识蒸馏综述论文的配套资源仓库**
 

@@ -1,6 +1,6 @@
 # coq-tactician/coq-tactician
 
-⭐ 88 · OCaml · MIT · 推送 2026-11-07 · [GitHub](https://github.com/coq-tactician/coq-tactician) · [官网](https://coq-tactician.github.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Coq 定理证明器的战术学习与证明合成插件**
 
@@ -11,7 +11,7 @@ Coq 证明助手的插件，通过机器学习从既有 tactic 脚本中学习�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

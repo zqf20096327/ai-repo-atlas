@@ -1,6 +1,6 @@
 # g3org3yo/seppia-suite
 
-⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/g3org3yo/seppia-suite) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/g3org3yo/seppia-suite) · 个人维护
 
 **本地 seppia 引擎的启动器与实时遥测面板：tok/s、TTFT、VRAM 逐请求监控**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "g3org3yo/seppia-suite 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-27", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-27 3 → 2026-12-29 3（+0）
+2026-12-27 3 → 2026-12-30 4（+1）
 
 
 ---

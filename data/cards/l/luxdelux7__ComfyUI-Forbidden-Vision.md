@@ -1,6 +1,6 @@
 # luxdelux7/ComfyUI-Forbidden-Vision
 
-⭐ 107 · Python · AGPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/luxdelux7/ComfyUI-Forbidden-Vision) · [官网](https://ko-fi.com/luxdelux) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 人脸检测/分割/修复自定义节点套件**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点集，含 Fixer（人脸检测、修复与上下文感知
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

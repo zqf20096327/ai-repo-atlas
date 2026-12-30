@@ -1,6 +1,6 @@
 # BountyForge-xyz/pwn-skill
 
-⭐ 56 · MIT · 推送 2026-11-06 · [GitHub](https://github.com/BountyForge-xyz/pwn-skill) · 个人维护
+⭐ 57 · MIT · 推送 2026-11-06 · [GitHub](https://github.com/BountyForge-xyz/pwn-skill) · 个人维护
 
 **给 AI agent 的二进制漏洞利用技能（CTF pwn 全流程）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BountyForge-xyz/pwn-skill 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-23", "2026-12-30"]
     y-axis "stars" 55 --> 58
-    line [56, 57, 56, 56]
+    line [56, 57, 56, 57]
 ```
 
-2026-11-30 56 → 2026-12-29 56（+0）
+2026-12-01 56 → 2026-12-30 57（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # dnbaker/bioseq
 
-⭐ 24 · C++ · 推送 2026-11-16 · [GitHub](https://github.com/dnbaker/bioseq) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **生物序列（DNA/蛋白质）快速分词与 one-hot 编码库**
 

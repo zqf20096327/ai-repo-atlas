@@ -1,6 +1,6 @@
 # Air000000/Enterprise-Support-AI-Copilot-API
 
-⭐ 34 · Python · 推送 2026-11-25 · [GitHub](https://github.com/Air000000/Enterprise-Support-AI-Copilot-API) · 个人维护 · 中文 README
+⭐ 35 · Python · 推送 2026-11-25 · [GitHub](https://github.com/Air000000/Enterprise-Support-AI-Copilot-API) · 个人维护 · 中文 README
 
 **企业技术支持场景的 RAG 问答与受控工单 Agent 后端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Air000000/Enterprise-Support-AI-Copilot-API 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 25 --> 35
-    line [26, 27, 28, 29, 31, 32, 33, 34, 34]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 25 --> 36
+    line [26, 27, 28, 29, 31, 32, 33, 34, 35]
 ```
 
-2026-11-30 26 → 2026-12-29 34（+8）
+2026-12-01 26 → 2026-12-30 35（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # m31527/OpenTeddy
 
-⭐ 24 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/m31527/OpenTeddy) · [官网](https://openteddy.net/) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/m31527/OpenTeddy) · [官网](https://openteddy.net/) · 个人维护 · 中文 README
 
 **本地优先的开源桌面自动化 AI agent，经 Ollama 运行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "m31527/OpenTeddy 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-30"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-12-18 24 → 2026-12-29 24（+0）
+2026-12-18 24 → 2026-12-30 24（+0）
 
 
 ---

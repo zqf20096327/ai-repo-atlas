@@ -1,6 +1,6 @@
 # summitsingh/ai-instagram-organizer
 
-⭐ 78 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/summitsingh/ai-instagram-organizer) · 个人维护
+⭐ 79 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/summitsingh/ai-instagram-organizer) · 个人维护
 
 **把照片库自动整理成 Instagram 帖子并生成文案与话题标签的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "summitsingh/ai-instagram-organizer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 77 --> 79
-    line [78, 78]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 77 --> 80
+    line [78, 79]
 ```
 
-2026-11-30 78 → 2026-12-29 78（+0）
+2026-12-01 78 → 2026-12-30 79（+1）
 
 
 ---

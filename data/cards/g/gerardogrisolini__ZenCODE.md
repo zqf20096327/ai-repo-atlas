@@ -1,6 +1,6 @@
 # gerardogrisolini/ZenCODE
 
-⭐ 18 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/gerardogrisolini/ZenCODE) · [官网](https://github.com/gerardogrisolini/ZenCODE/blob/main/Docs/why-zen.md) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **终端与 ACP 客户端的原生 Swift 编码 agent，单二进制运行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

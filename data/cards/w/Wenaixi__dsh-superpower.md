@@ -1,6 +1,6 @@
 # Wenaixi/dsh-superpower
 
-⭐ 37 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Wenaixi/dsh-superpower) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-superpower) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DSH 插件：15 个工程纪律技能，双语描述与逐项开关**
 
@@ -11,7 +11,7 @@ obra/superpowers 的 DSH 移植版：将 15 个工程方法论技能注入 DSH �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

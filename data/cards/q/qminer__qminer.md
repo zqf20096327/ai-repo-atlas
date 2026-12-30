@@ -1,6 +1,6 @@
 # qminer/qminer
 
-⭐ 213 · C++ · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/qminer/qminer) · [官网](http://qminer.ijs.si/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向大规模实时数据流的分析平台，支持结构化与非结构化数据**
 
@@ -11,7 +11,7 @@ QMiner 是一个用 C++ 实现并通过 npm 分发的 Node.js 数据分析平台
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

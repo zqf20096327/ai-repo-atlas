@@ -1,6 +1,6 @@
 # tilework-tech/nori-skillsets
 
-⭐ 171 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/tilework-tech/nori-skillsets) · [官网](https://www.npmjs.com/package/nori-skillsets) · 组织维护
+⭐ 171 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/tilework-tech/nori-skillsets) · [官网](https://www.npmjs.com/package/nori-skillsets) · 组织维护
 
 **把编码 agent 技能统一 Git 管理并编译到各 agent 的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tilework-tech/nori-skillsets 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 170 --> 172
     line [171, 171]
 ```
 
-2026-11-30 171 → 2026-12-29 171（+0）
+2026-12-01 171 → 2026-12-30 171（+0）
 
 
 ---

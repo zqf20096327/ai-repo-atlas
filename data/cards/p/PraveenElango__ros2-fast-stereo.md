@@ -1,6 +1,6 @@
 # PraveenElango/ros2-fast-stereo
 
-⭐ 33 · C++ · 推送 2026-07-27 · [GitHub](https://github.com/PraveenElango/ros2-fast-stereo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给机器人开发者的 ROS2 实时双目深度估计工作空间**
 

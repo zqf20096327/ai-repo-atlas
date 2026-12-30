@@ -1,6 +1,6 @@
 # langchain-ai/lca-engine
 
-⭐ 22 · Python · 推送 2026-11-24 · [GitHub](https://github.com/langchain-ai/lca-engine) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **招聘 agent 课程工程：配 LangSmith 评测与 CI 工作流**
 

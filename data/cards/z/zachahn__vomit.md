@@ -1,6 +1,6 @@
 # zachahn/vomit
 
-⭐ 209 · Go · GPL-3.0 · 推送 2026-09-09 · [GitHub](https://github.com/zachahn/vomit) · 个人维护
+⭐ 210 · Go · GPL-3.0 · 推送 2026-09-09 · [GitHub](https://github.com/zachahn/vomit) · 个人维护
 
 **把 Claude Code 的 token 输出经本地 LLM 改写为可读英文**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "zachahn/vomit 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 206 --> 210
-    line [207, 208, 209, 209]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 206 --> 211
+    line [207, 208, 209, 210]
 ```
 
-2026-11-30 207 → 2026-12-29 209（+2）
+2026-12-01 207 → 2026-12-30 210（+3）
 
 
 ---

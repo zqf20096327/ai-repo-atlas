@@ -1,6 +1,6 @@
 # ArisuLoveASMR/ArisuLoveASMR
 
-⭐ 32 · Jupyter Notebook · GPL-3.0 · 推送 2026-08-11 · [GitHub](https://github.com/ArisuLoveASMR/ArisuLoveASMR) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Colab 笔记本：为 ASMR 音视频自动生成字幕并翻译成任意语言**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

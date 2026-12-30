@@ -1,6 +1,6 @@
 # gwenlake/gwenflow
 
-⭐ 19 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/gwenlake/gwenflow) · [官网](https://gwenlake.com) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/gwenlake/gwenflow) · [官网](https://gwenlake.com) · 组织维护
 
 **面向开发者的自主 AI Agent 与 LLM 应用编排框架**
 
@@ -47,12 +47,12 @@ Gwenflow 由 Gwenlake 开发，是用于构建基于 Agent 与 LLM 的生产级�
 ```mermaid
 xychart-beta
     title "gwenlake/gwenflow 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-30 19（+0）
 
 
 ---

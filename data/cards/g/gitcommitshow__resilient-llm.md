@@ -1,6 +1,6 @@
 # gitcommitshow/resilient-llm
 
-⭐ 50 · TypeScript · MIT · 推送 2026-10-11 · [GitHub](https://github.com/gitcommitshow/resilient-llm) · [官网](https://www.npmjs.com/package/resilient-llm) · 个人维护
+⭐ 51 · TypeScript · MIT · 推送 2026-10-11 · [GitHub](https://github.com/gitcommitshow/resilient-llm) · [官网](https://www.npmjs.com/package/resilient-llm) · 个人维护
 
 **多 LLM 接入层：统一 chat API 加内置重试/限流/熔断**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gitcommitshow/resilient-llm 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-30"]
     y-axis "stars" 49 --> 52
-    line [51, 50, 50]
+    line [51, 50, 51]
 ```
 
-2026-11-30 51 → 2026-12-29 50（-1）
+2026-12-01 51 → 2026-12-30 51（+0）
 
 
 ---

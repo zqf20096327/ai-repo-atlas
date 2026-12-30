@@ -1,6 +1,6 @@
 # apple-aiml-research/ml-mdm
 
-⭐ 517 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/apple-aiml-research/ml-mdm) · [官网](https://machinelearning.apple.com/research/matryoshka-diffusion-models) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **训练高分辨率文生图扩散模型的研究框架（Matryoshka）**
 
@@ -11,7 +11,7 @@ Apple 研究团队随论文《Matryoshka Diffusion Models》发布的 Python 训
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

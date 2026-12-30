@@ -1,6 +1,6 @@
 # visserle/AnkiOps
 
-⭐ 26 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/visserle/AnkiOps) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/visserle/AnkiOps) · 个人维护
 
 **将 Anki 卡组镜像为 Markdown 文件并双向同步的工具**
 
@@ -47,12 +47,12 @@ AnkiOps 在 Anki 与文件系统之间建立双向桥接：每个卡组对应一
 ```mermaid
 xychart-beta
     title "visserle/AnkiOps 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-21", "2026-12-30"]
     y-axis "stars" 23 --> 27
     line [24, 25, 26, 26]
 ```
 
-2026-11-30 24 → 2026-12-29 26（+2）
+2026-12-01 24 → 2026-12-30 26（+2）
 
 
 ---

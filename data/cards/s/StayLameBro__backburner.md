@@ -1,6 +1,6 @@
 # StayLameBro/backburner
 
-⭐ 1,229 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/StayLameBro/backburner) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **iPhone 经 USB-C 协助 Mac 本地跑 27B 模型：更快预填充与更长上下文**
 
@@ -11,7 +11,7 @@ llama.cpp 的分支推理引擎：将 iPhone/iPad 经 10 Gb/s USB-C 接入 Mac�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # SeanLee97/AnglE
 
-⭐ 578 · Python · MIT · 推送 2026-03-22 · [GitHub](https://github.com/SeanLee97/AnglE) · [官网](https://arxiv.org/abs/2309.12871) · 个人维护 · 中文 README
+⭐ 577 · Python · MIT · 推送 2026-03-22 · [GitHub](https://github.com/SeanLee97/AnglE) · [官网](https://arxiv.org/abs/2309.12871) · 个人维护 · 中文 README
 
 **面向开发者的句子嵌入训练与推理库（BERT/LLM 主干）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SeanLee97/AnglE 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-22", "2026-12-30"]
     y-axis "stars" 575 --> 579
-    line [576, 577, 578, 578]
+    line [576, 577, 578, 577]
 ```
 
-2026-11-30 576 → 2026-12-29 578（+2）
+2026-12-01 576 → 2026-12-30 577（+1）
 
 
 ---

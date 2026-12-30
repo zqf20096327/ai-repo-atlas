@@ -1,6 +1,6 @@
 # wilhelm-lab/dlomix
 
-⭐ 46 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wilhelm-lab/dlomix) · [官网](https://dlomix.readthedocs.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **蛋白质组学深度学习框架：肽段性质预测的模型库**
 
@@ -11,7 +11,7 @@ DLOmix 是面向蛋白质组学研究的 Python 深度学习框架，提供 Tens
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

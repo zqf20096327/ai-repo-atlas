@@ -1,6 +1,6 @@
 # acoder-ai-infra/agenui-studio
 
-⭐ 79 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/acoder-ai-infra/agenui-studio) · 组织维护 · 中文 README
+⭐ 79 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/acoder-ai-infra/agenui-studio) · 组织维护 · 中文 README
 
 **自托管工作台：用 AI agent 生成可执行的数据绑定界面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "acoder-ai-infra/agenui-studio 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-13", "2026-12-30"]
     y-axis "stars" 78 --> 82
     line [81, 80, 79, 79]
 ```
 
-2026-11-30 81 → 2026-12-29 79（-2）
+2026-12-01 81 → 2026-12-30 79（-2）
 
 
 ---

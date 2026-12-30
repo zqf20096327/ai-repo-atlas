@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_Qwen3.8
 
-⭐ 10 · Python · 推送 2026-08-10 · [GitHub](https://github.com/47thtechcorner/RayCodes_Qwen3.8) · [官网](https://youtu.be/XDGWObkZN0o) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地运行的提示词优化引擎：把简单提示重构为结构化系统提示**
 

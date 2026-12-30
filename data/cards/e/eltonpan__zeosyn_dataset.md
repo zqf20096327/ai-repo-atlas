@@ -1,6 +1,6 @@
 # eltonpan/zeosyn_dataset
 
-⭐ 40 · Jupyter Notebook · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/eltonpan/zeosyn_dataset) · [官网](https://doi.org/10.1021/acscentsci.3c01615) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向科研人员的沸石合成数据集，支持机器学习分析水热参数**
 
@@ -11,7 +11,7 @@ ACS Central Science 2024 论文的官方仓库，发布包含 23,961 条沸石�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

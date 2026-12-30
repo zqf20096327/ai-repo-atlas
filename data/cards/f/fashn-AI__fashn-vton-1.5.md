@@ -1,6 +1,6 @@
 # fashn-AI/fashn-vton-1.5
 
-⭐ 438 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/fashn-AI/fashn-vton-1.5) · [官网](https://fashn.ai/research/vton-1-5) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给电商/时尚开发者的免遮罩像素级虚拟试穿模型与推理代码**
 
@@ -11,7 +11,7 @@ FASHN AI 发布的虚拟试穿（virtual try-on）模型 v1.5，输入人物图�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

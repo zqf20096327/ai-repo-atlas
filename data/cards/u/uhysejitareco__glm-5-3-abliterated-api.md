@@ -1,6 +1,6 @@
 # uhysejitareco/glm-5-3-abliterated-api
 
-⭐ 52 · 推送 2026-12-26 · [GitHub](https://github.com/uhysejitareco/glm-5-3-abliterated-api) · [官网](https://nano-gpt.com/r/jJTHbNpp) · 个人维护
+⭐ 53 · 推送 2026-12-26 · [GitHub](https://github.com/uhysejitareco/glm-5-3-abliterated-api) · [官网](https://nano-gpt.com/r/jJTHbNpp) · 个人维护
 
 **面向开发者的 GLM 5.3 Abliterated 模型 API 调用示例与定价文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "uhysejitareco/glm-5-3-abliterated-api 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 51 --> 53
-    line [52, 52]
+    x-axis ["2026-12-27", "2026-12-30"]
+    y-axis "stars" 51 --> 54
+    line [52, 53]
 ```
 
-2026-12-27 52 → 2026-12-29 52（+0）
+2026-12-27 52 → 2026-12-30 53（+1）
 
 
 ---

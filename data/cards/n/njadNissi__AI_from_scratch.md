@@ -1,6 +1,6 @@
 # njadNissi/AI_from_scratch
 
-⭐ 109 · Python · 推送 2026-04-29 · [GitHub](https://github.com/njadNissi/AI_from_scratch) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **从零实现 AI 模型并讲解边缘部署与 TinyML 的教学仓库**
 

@@ -1,6 +1,6 @@
 # lonecatone23/ComfyUI_LC_MaskMaker_nodes
 
-⭐ 32 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lonecatone23/ComfyUI_LC_MaskMaker_nodes) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 ComfyUI 提供遮罩、抠像与细化处理的 34 个自定义节点**
 
@@ -11,7 +11,7 @@ lonecatone23 发布的 ComfyUI 自定义节点包（v0.30.5，34 个 Python 节�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # komarov-brian52/helicone
 
-⭐ 436 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/komarov-brian52/helicone) · [官网](https://komarov-brian52.github.io/helicone/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给工程团队的 LLM 应用可观测层：请求日志与提示词追踪**
 
@@ -11,7 +11,7 @@ README 将 Helicone 描述为面向 LLM 应用的可观测性层，提供请求�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

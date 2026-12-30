@@ -1,6 +1,6 @@
 # zynordev/mihenk
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/zynordev/mihenk) · [官网](https://mihenkai.com.tr) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/zynordev/mihenk) · [官网](https://mihenkai.com.tr) · 组织维护
 
 **面向土耳其语用户的 AI 助手：iPhone/Android/Web 三端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zynordev/mihenk 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2026-12-29 3（+0）
+2026-12-28 3 → 2026-12-30 3（+0）
 
 
 ---

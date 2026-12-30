@@ -1,6 +1,6 @@
 # lilhammerfun/swartz
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/lilhammerfun/swartz) · [官网](https://openswartz.dev/) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/lilhammerfun/swartz) · [官网](https://openswartz.dev/) · 个人维护 · 中文 README
 
 **面向学习者的 AI 学习平台：分支对话与私有教科书**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lilhammerfun/swartz 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-27", "2026-12-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-27 10 → 2026-12-29 10（+0）
+2026-12-27 10 → 2026-12-30 11（+1）
 
 
 ---

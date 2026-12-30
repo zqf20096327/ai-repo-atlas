@@ -1,6 +1,6 @@
 # Hatamleh/ship-app
 
-⭐ 13 · TypeScript · 推送 2026-08-07 · [GitHub](https://github.com/Hatamleh/ship-app) · [官网](https://qacart.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **教学软件测试用的发货管理应用，内置 AI 助手**
 

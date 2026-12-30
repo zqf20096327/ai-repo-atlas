@@ -1,6 +1,6 @@
 # wahidur028/Legal-Query-RAG
 
-⭐ 15 · Python · 推送 2026-09-01 · [GitHub](https://github.com/wahidur028/Legal-Query-RAG) · [官网](https://doi.org/10.1109/ACCESS.2025.3542125) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **法律问答 RAG 研究代码：混合检索加评测引导的迭代精炼**
 

@@ -1,6 +1,6 @@
 # pyRiemann/pyRiemann-qiskit
 
-⭐ 30 · Python · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/pyRiemann/pyRiemann-qiskit) · [官网](https://pyriemann-qiskit.readthedocs.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 BCI/EEG 的量子机器学习分类库（基于 Qiskit 与 pyRiemann）**
 
@@ -11,7 +11,7 @@ Python 库，将 Qiskit 的量子分类算法与 pyRiemann 的黎曼几何结合
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

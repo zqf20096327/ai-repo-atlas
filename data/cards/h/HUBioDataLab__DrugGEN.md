@@ -1,6 +1,6 @@
 # HUBioDataLab/DrugGEN
 
-⭐ 109 · Python · GPL-3.0 · 推送 2026-08-11 · [GitHub](https://github.com/HUBioDataLab/DrugGEN) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向特定靶蛋白的药物分子从头生成系统（图Transformer GAN）**
 
@@ -11,7 +11,7 @@ DrugGEN 是端到端生成式模型：将分子表示为图，用含图 Transfor
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

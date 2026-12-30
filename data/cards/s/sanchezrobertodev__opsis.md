@@ -1,6 +1,6 @@
 # sanchezrobertodev/opsis
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/sanchezrobertodev/opsis) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 AI 视频工作室：ComfyUI 工作流变成简单表单**
 
@@ -11,7 +11,7 @@ Opsis 是一个自托管的视频生成工作室，把 ComfyUI 工作流封装�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

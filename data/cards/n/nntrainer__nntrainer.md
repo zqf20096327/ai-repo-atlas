@@ -1,6 +1,6 @@
 # nntrainer/nntrainer
 
-⭐ 216 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/nntrainer/nntrainer) · 组织维护
+⭐ 217 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/nntrainer/nntrainer) · 组织维护
 
 **面向边缘设备的神经网络训练与 LLM 推理框架**
 
@@ -47,12 +47,12 @@ C/C++ 神经网络框架，支持在手机、Tizen、Android、Linux、Windows �
 ```mermaid
 xychart-beta
     title "nntrainer/nntrainer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 214 --> 217
-    line [215, 216, 216]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    y-axis "stars" 214 --> 218
+    line [215, 216, 217]
 ```
 
-2026-11-30 215 → 2026-12-29 216（+1）
+2026-12-01 215 → 2026-12-30 217（+2）
 
 
 ---

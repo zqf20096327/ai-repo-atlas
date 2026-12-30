@@ -1,6 +1,6 @@
 # linhut/document-ai-assistant
 
-⭐ 132 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/linhut/document-ai-assistant) · [官网](https://doc.linhut.cn) · 个人维护 · 中文 README
+⭐ 134 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/linhut/document-ai-assistant) · [官网](https://doc.linhut.cn) · 个人维护 · 中文 README
 
 **按 GB/T 9704 标准检测并优化中文公文格式的桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "linhut/document-ai-assistant 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 128 --> 133
-    line [129, 130, 131, 132, 132]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-30"]
+    y-axis "stars" 128 --> 135
+    line [129, 130, 131, 132, 134]
 ```
 
-2026-11-30 129 → 2026-12-29 132（+3）
+2026-12-01 129 → 2026-12-30 134（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # healthonrails/annolid
 
-⭐ 65 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/healthonrails/annolid) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多动物行为标注与追踪的桌面/CLI 平台，供行为研究者使用**
 
@@ -11,7 +11,7 @@ Annolid 提供桌面标注 GUI（annolid）与组合式 CLI（annolid-run），�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

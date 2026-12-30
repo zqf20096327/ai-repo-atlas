@@ -1,6 +1,6 @@
 # matomatical/hijax
 
-⭐ 25 · Python · MIT · 推送 2026-03-02 · [GitHub](https://github.com/matomatical/hijax) · [官网](https://www.youtube.com/playlist?list=PLjl5MxRQg5xrQagVEKk9J5eWWZf6AmYSr) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向深度学习研究者的 JAX 入门课程（12 讲+配套代码）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

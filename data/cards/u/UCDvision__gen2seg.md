@@ -1,6 +1,6 @@
 # UCDvision/gen2seg
 
-⭐ 80 · Python · 推送 2026-02-09 · [GitHub](https://github.com/UCDvision/gen2seg) · [官网](https://reachomk.github.io/gen2seg/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于生成模型的通用实例分割方法（ICLR 2026 代码）**
 

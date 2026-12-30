@@ -1,6 +1,6 @@
 # jsdhwfmax/EvalForge
 
-⭐ 172 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jsdhwfmax/EvalForge) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **RAG 应用发布前的离线评估证据与质量门禁工具**
 
@@ -11,7 +11,7 @@ EvalForge 把 AI 评估结果转换为可审查的发布证据：导入 promptfo
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # microsoft/SafeAgents
 
-⭐ 25 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/microsoft/SafeAgents) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **构建与评测安全多智能体系统的统一框架**
 
@@ -11,7 +11,7 @@ SafeAgents（又称 SafeAgentEval）提供框架无关的 API 用于创建多智
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

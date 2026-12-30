@@ -1,6 +1,6 @@
 # AstrionDev/dev-copilot
 
-⭐ 14 · Python · 推送 2026-01-21 · [GitHub](https://github.com/AstrionDev/dev-copilot) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的技术问答 agent，检索网页与文档后给出带来源回答**
 

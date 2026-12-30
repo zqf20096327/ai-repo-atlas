@@ -1,6 +1,6 @@
 # LindaHaviv/second-brain
 
-⭐ 17 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/LindaHaviv/second-brain) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把个人内容存入 Oracle 数据库、供 AI 语义检索的第二大脑教程工程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

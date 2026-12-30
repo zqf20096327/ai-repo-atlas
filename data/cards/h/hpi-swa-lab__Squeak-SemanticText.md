@@ -1,6 +1,6 @@
 # hpi-swa-lab/Squeak-SemanticText
 
-⭐ 19 · Smalltalk · 推送 2026-06-30 · [GitHub](https://github.com/hpi-swa-lab/Squeak-SemanticText) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 Squeak/Smalltalk 提供 OpenAI 客户端、语义搜索与 RAG 的工具包**
 

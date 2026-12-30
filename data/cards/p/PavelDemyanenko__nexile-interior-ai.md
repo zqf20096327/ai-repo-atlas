@@ -1,6 +1,6 @@
 # PavelDemyanenko/nexile-interior-ai
 
-⭐ 17 · Java · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/PavelDemyanenko/nexile-interior-ai) · 个人维护
+⭐ 16 · Java · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/PavelDemyanenko/nexile-interior-ai) · 个人维护
 
 **自托管 AI 室内设计应用：重绘房间照片并返回可购买商品**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PavelDemyanenko/nexile-interior-ai 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
     y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    line [16, 17, 16]
 ```
 
-2026-12-26 16 → 2026-12-29 17（+1）
+2026-12-26 16 → 2026-12-30 16（+0）
 
 
 ---

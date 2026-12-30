@@ -1,6 +1,6 @@
 # cyqlelabs/factor
 
-⭐ 13 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/cyqlelabs/factor) · [官网](https://fctr.app) · 组织维护
+⭐ 14 · Go · MIT · 推送 2026-12-28 · [GitHub](https://github.com/cyqlelabs/factor) · [官网](https://fctr.app) · 组织维护
 
 **驻留本机、可接电话的持久记忆 AI agent（Go 单二进制）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cyqlelabs/factor 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-26", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-26", "2026-12-28", "2026-12-30"]
     y-axis "stars" 11 --> 17
-    line [16, 13, 12, 13, 13]
+    line [16, 13, 12, 13, 14]
 ```
 
-2026-11-30 16 → 2026-12-29 13（-3）
+2026-12-01 16 → 2026-12-30 14（-2）
 
 
 ---

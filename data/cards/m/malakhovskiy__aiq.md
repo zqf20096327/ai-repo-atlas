@@ -1,6 +1,6 @@
 # malakhovskiy/aiq
 
-⭐ 6 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/malakhovskiy/aiq) · [官网](https://github.com/malakhovskiy/aiq#readme) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/malakhovskiy/aiq) · [官网](https://github.com/malakhovskiy/aiq#readme) · 个人维护
 
 **终端一行命令询问 AI 模型的零依赖 CLI 工具**
 
@@ -47,12 +47,12 @@ aiq 是一个单一用途的命令行工具：把问题发送到任意 OpenAI �
 ```mermaid
 xychart-beta
     title "malakhovskiy/aiq 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-30"]
     y-axis "stars" 3 --> 7
     line [4, 6, 6]
 ```
 
-2026-12-18 4 → 2026-12-29 6（+2）
+2026-12-18 4 → 2026-12-30 6（+2）
 
 
 ---

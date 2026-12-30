@@ -1,6 +1,6 @@
 # henrysky/Galaxy10
 
-⭐ 51 · Python · MIT · 推送 2026-07-21 · [GitHub](https://github.com/henrysky/Galaxy10) · [官网](https://astronn.readthedocs.io/en/stable/galaxy10.html) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **星系图像分类数据集：17,736 张 10 类星系图像供深度学习**
 
@@ -11,7 +11,7 @@ Galaxy10 DECaLS 是 CIFAR-10 风格的天文图像数据集，包含 17,736 张 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

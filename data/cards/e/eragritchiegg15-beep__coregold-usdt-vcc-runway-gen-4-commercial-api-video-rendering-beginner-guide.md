@@ -1,6 +1,6 @@
 # eragritchiegg15-beep/coregold-usdt-vcc-runway-gen-4-commercial-api-video-rendering-beginner-guide
 
-⭐ 45 · 推送 2026-12-17 · [GitHub](https://github.com/eragritchiegg15-beep/coregold-usdt-vcc-runway-gen-4-commercial-api-video-rendering-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 57 · 推送 2026-12-17 · [GitHub](https://github.com/eragritchiegg15-beep/coregold-usdt-vcc-runway-gen-4-commercial-api-video-rendering-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向视频创作者的教程：用 USDT 虚拟卡支付 Runway Gen-4 API 并限额**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eragritchiegg15-beep/coregold-usdt-vcc-runway-gen-4-commercial-api-video-rendering-beginner-guide 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 0 --> 49
-    line [3, 11, 20, 28, 43, 45, 45]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 0 --> 62
+    line [3, 11, 20, 28, 43, 45, 57]
 ```
 
-2026-12-18 3 → 2026-12-29 45（+42）
+2026-12-18 3 → 2026-12-30 57（+54）
 
 
 ---

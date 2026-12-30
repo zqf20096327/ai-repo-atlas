@@ -1,6 +1,6 @@
 # SpatiaOS/Procedura
 
-⭐ 514 · TypeScript · MIT · 推送 2026-10-20 · [GitHub](https://github.com/SpatiaOS/Procedura) · [官网](https://spatiaos.github.io/projects/procedura/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **文本/图像生成可编辑参数化 3D 模型的 MCP 工具**
 
@@ -11,7 +11,7 @@ Procedura 将文本描述或参考图转换为可编辑的 3D 模型：逐部件
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

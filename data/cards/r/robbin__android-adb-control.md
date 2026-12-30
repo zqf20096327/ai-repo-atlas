@@ -1,6 +1,6 @@
 # robbin/android-adb-control
 
-⭐ 105 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/robbin/android-adb-control) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让编码 Agent 经 ADB 观察、操作并验证 Android 手机的技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

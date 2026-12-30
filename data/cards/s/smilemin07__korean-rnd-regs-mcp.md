@@ -1,6 +1,6 @@
 # smilemin07/korean-rnd-regs-mcp
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/smilemin07/korean-rnd-regs-mcp) · [官网](https://pypi.org/project/korean-rnd-regs-mcp/) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/smilemin07/korean-rnd-regs-mcp) · [官网](https://pypi.org/project/korean-rnd-regs-mcp/) · 个人维护
 
 **面向韩国 R&D 从业者的法规检索 MCP 服务器：AI 辅助法规检索与审查**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "smilemin07/korean-rnd-regs-mcp 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 16（+1）
+2026-12-01 15 → 2026-12-30 16（+1）
 
 
 ---

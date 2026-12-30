@@ -1,6 +1,6 @@
 # aziis98/xellm
 
-⭐ 6 · C · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/aziis98/xellm) · 个人维护
+⭐ 7 · C · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/aziis98/xellm) · 个人维护
 
 **C 语言编写的独立 LLM 推理引擎，支持 CPU+Intel Arc iGPU 共享执行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aziis98/xellm 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-12-27 5 → 2026-12-29 6（+1）
+2026-12-27 5 → 2026-12-30 7（+2）
 
 
 ---

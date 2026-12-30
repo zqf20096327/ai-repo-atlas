@@ -1,6 +1,6 @@
 # naftiko/ikanos
 
-⭐ 39 · Java · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/naftiko/ikanos) · [官网](https://ikanos.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 AI Agent 提供治理化能力引擎：用 YAML 声明并运行集成**
 
@@ -11,7 +11,7 @@ Ikanos 是一个面向 AI Agent 的集成引擎：用户以 YAML 声明"能力"�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

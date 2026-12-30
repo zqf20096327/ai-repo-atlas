@@ -1,6 +1,6 @@
 # roshancyriacmathew/Twitter-sentiment-analysis-using-Python-Machine-Learning-Project-8
 
-⭐ 70 · Jupyter Notebook · 推送 2026-07-26 · [GitHub](https://github.com/roshancyriacmathew/Twitter-sentiment-analysis-using-Python-Machine-Learning-Project-8) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Python 对辉瑞疫苗推文做情感分析的教学项目**
 

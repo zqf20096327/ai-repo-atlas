@@ -1,6 +1,6 @@
 # aduermael/herm
 
-⭐ 234 · Go · MIT · 推送 2026-08-12 · [GitHub](https://github.com/aduermael/herm) · [官网](https://hermagent.com) · 个人维护
+⭐ 235 · Go · MIT · 推送 2026-08-12 · [GitHub](https://github.com/aduermael/herm) · [官网](https://hermagent.com) · 个人维护
 
 **终端 AI 编码代理，默认容器化隔离运行**
 
@@ -46,12 +46,12 @@ Herm 是模型无关的通用 AI 代理，以 CLI 与 iOS/macOS 应用两种形�
 ```mermaid
 xychart-beta
     title "aduermael/herm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 233 --> 235
-    line [234, 234]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 233 --> 236
+    line [234, 235]
 ```
 
-2026-11-30 234 → 2026-12-29 234（+0）
+2026-12-01 234 → 2026-12-30 235（+1）
 
 
 ---

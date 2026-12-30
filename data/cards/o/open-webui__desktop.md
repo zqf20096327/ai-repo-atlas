@@ -1,6 +1,6 @@
 # open-webui/desktop
 
-⭐ 3,479 · Svelte · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/open-webui/desktop) · [官网](https://openwebui.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把 Open WebUI 一键安装到桌面的安装器应用**
 
@@ -11,7 +11,7 @@ Open WebUI 的桌面端发行：以桌面安装包形式把 Open WebUI 安装到
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # zombieyang/sd-ppp
 
-⭐ 2,234 · JavaScript · BSD-3-Clause · 推送 2026-11-22 · [GitHub](https://github.com/zombieyang/sd-ppp) · [官网](https://sdppp.zombee.tech/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Photoshop 非官方 AI 插件：在 PS 内调用 ComfyUI 等生成图像**
 
@@ -11,7 +11,7 @@ Adobe Photoshop 的非官方 AI 插件：在 Photoshop 内选取图像/图层/�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

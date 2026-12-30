@@ -1,6 +1,6 @@
 # 4pixeltechBR/VibeDev
 
-⭐ 17 · MIT · 推送 2026-10-21 · [GitHub](https://github.com/4pixeltechBR/VibeDev) · [官网](https://github.com/4pixeltechBR/VibeDev/blob/main/SKILL.md) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI 辅助开发（Vibe Coding）的治理框架与安全审计技能集**
 
@@ -11,7 +11,7 @@ VibeDev 是面向 AI 驱动软件开发的治理框架，以 SKILL.md 技能与 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

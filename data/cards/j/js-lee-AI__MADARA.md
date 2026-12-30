@@ -1,6 +1,6 @@
 # js-lee-AI/MADARA
 
-⭐ 17 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/js-lee-AI/MADARA) · [官网](https://js-lee-ai.github.io/MADARA/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **免训练的多智能体 RAG 文档评估路由框架，降低推理成本**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

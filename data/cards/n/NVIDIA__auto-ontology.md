@@ -1,6 +1,6 @@
 # NVIDIA/auto-ontology
 
-⭐ 21,056 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/NVIDIA/auto-ontology) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从已有数据自动起草本体，供 agent 通过 MCP/API 查询**
 
@@ -11,7 +11,7 @@ NVIDIA 开源的 Python 库：从 schema、元数据、查询历史中起草语�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

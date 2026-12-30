@@ -1,6 +1,6 @@
 # huggingface/open-tts-leaderboard
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/huggingface/open-tts-leaderboard) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **TTS 模型评测脚本集：驱动 Open TTS Leaderboard 的可复现评测流程**
 
@@ -11,7 +11,7 @@ Hugging Face Open TTS Leaderboard 的评测代码仓库：通过 HF Jobs 在服�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

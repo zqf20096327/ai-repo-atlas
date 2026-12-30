@@ -1,6 +1,6 @@
 # phd-benel/VPMBGI
 
-⭐ 10 · 推送 2026-12-16 · [GitHub](https://github.com/phd-benel/VPMBGI) · [官网](https://link.springer.com/chapter/10.1007/978-3-031-54318-0_27) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给输电线路巡检研究者提供越南公开破损玻璃绝缘子检测数据集**
 

@@ -1,6 +1,6 @@
 # bentoml/BentoLangGraph
 
-⭐ 13 · Python · 推送 2026-12-10 · [GitHub](https://github.com/bentoml/BentoLangGraph) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 BentoML 将 LangGraph Agent 部署为 REST API 的参考实现**
 

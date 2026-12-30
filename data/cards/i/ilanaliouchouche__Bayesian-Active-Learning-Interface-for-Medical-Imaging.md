@@ -1,6 +1,6 @@
 # ilanaliouchouche/Bayesian-Active-Learning-Interface-for-Medical-Imaging
 
-⭐ 10 · JavaScript · 推送 2026-01-23 · [GitHub](https://github.com/ilanaliouchouche/Bayesian-Active-Learning-Interface-for-Medical-Imaging) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向医学专业人员的教学式主动学习界面，结合 BNN 与领域知识**
 

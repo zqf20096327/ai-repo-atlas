@@ -1,6 +1,6 @@
 # gaopengbin/geod-global
 
-⭐ 67 · Rust · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/gaopengbin/geod-global) · [官网](https://geod-global.laogao.xyz) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 GIS 用户的遥感与地理空间数据聚合下载桌面工具**
 
@@ -11,7 +11,7 @@ Windows 桌面工作区，聚合 17 类共 133 条数据源（含光学/SAR 影�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

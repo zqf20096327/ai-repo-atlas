@@ -1,6 +1,6 @@
 # BobRandomNumber/ComfyUI-TLBVFI
 
-⭐ 23 · Python · 推送 2026-02-18 · [GitHub](https://github.com/BobRandomNumber/ComfyUI-TLBVFI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 的 TLB-VFI 视频帧插值节点包**
 

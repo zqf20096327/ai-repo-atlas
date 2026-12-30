@@ -1,6 +1,6 @@
 # xiaoyuhenguai/rangers
 
-⭐ 3 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/xiaoyuhenguai/rangers) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/xiaoyuhenguai/rangers) · 个人维护 · 中文 README
 
 **证据驱动的自主渗透测试 Agent，配桌面工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiaoyuhenguai/rangers 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-29 3（+0）
+2026-12-14 3 → 2026-12-30 4（+1）
 
 
 ---

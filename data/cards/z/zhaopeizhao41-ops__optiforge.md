@@ -1,6 +1,6 @@
 # zhaopeizhao41-ops/optiforge
 
-⭐ 11 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/zhaopeizhao41-ops/optiforge) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **光学工程师的 AI 原生光学设计工作室与 Zemax MCP 工具服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

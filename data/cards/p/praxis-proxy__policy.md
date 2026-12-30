@@ -1,6 +1,6 @@
 # praxis-proxy/policy
 
-⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/praxis-proxy/policy) · 组织维护
+⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/praxis-proxy/policy) · 组织维护
 
 **面向 agent 流量的策略执行引擎：决定谁能调用什么**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "praxis-proxy/policy 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-16", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-16", "2026-12-28", "2026-12-30"]
     y-axis "stars" 24 --> 29
     line [25, 26, 27, 28, 28]
 ```
 
-2026-11-30 25 → 2026-12-29 28（+3）
+2026-12-01 25 → 2026-12-30 28（+3）
 
 
 ---

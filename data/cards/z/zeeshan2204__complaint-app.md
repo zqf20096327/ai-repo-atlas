@@ -1,6 +1,6 @@
 # zeeshan2204/complaint-app
 
-⭐ 16 · Jupyter Notebook · MIT · 推送 2026-04-21 · [GitHub](https://github.com/zeeshan2204/complaint-app) · [官网](https://complaint-app-y95q.onrender.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **市政投诉分类门户：TF-IDF+逻辑回归自动归类投诉**
 
@@ -11,7 +11,7 @@ Flask 编写的市政投诉 Web 应用，用户提交投诉文本后经 TF-IDF�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

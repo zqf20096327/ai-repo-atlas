@@ -1,6 +1,6 @@
 # Ghost-9/pi-tern
 
-⭐ 18 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Ghost-9/pi-tern) · [官网](https://www.npmjs.com/package/pi-tern) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 pi 编码 agent 提供 Tern 终端集成的扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

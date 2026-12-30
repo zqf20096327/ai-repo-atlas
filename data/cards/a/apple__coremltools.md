@@ -1,6 +1,6 @@
 # apple/coremltools
 
-⭐ 5,476 · Python · BSD-3-Clause · 推送 2026-09-30 · [GitHub](https://github.com/apple/coremltools) · [官网](https://coremltools.readme.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Apple 官方模型转换工具：把训练框架模型转为 Core ML 格式**
 
@@ -11,7 +11,7 @@ Apple 维护的 Python 包 coremltools，用于将第三方训练库的机器学
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

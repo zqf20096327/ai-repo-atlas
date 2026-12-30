@@ -1,1 +1,84 @@
-{"fn": "jedld/natural_20.py", "sha": "e1f96463a7e1", "source": "readme", "identity": {"one_liner": "D&D 5e 规则引擎与 Gymnasium 环境，用于 AI 研究，含网页 VTT 与 LLM DM/NPC", "review": "面向 AI 研究的 D&D 5e 模拟引擎：提供完整规则模拟（地图渲染、视线、掩体、回合制战斗、12 个职业与种族/法术系统）、Gymnasium 强化学习环境，以及带实时多人、角色构建器、DM 控制台的 Flask 网页虚拟桌面与 Three.js 3D 客户端。LLM 集成支持多提供商，用于 DM 对话、NPC 交互与战斗决策；含种子骰子撤销回放、蒙特卡洛遭遇模拟与 TTS 语音。仓库使用 git 子模块分离引擎与 VTT/战役内容，仅含 SRD 内容。", "highlights": ["Gymnasium 兼容强化学习环境与 DQN/LLM 对战示例脚本", "多提供商 LLM 集成（OpenAI、Anthropic、Ollama、llama.cpp 等）用于 DM/NPC 对话与战斗决策", "完整 SRD 规则模拟：视线、掩体、地形高差、回合制战斗、传奇动作与反应窗口", "带实时多人物的网页 VTT 与 Three.js 3D 客户端，含 AI 设置面板"], "use_cases": ["用 Gymnasium 环境训练 RL 智能体对抗规则 AI", "运行 LLM vs LLM 或 LLM vs 规则 AI 的 D&D 对战实验", "跑团时使用带 LLM NPC 的网页虚拟桌面", "对固定队伍与怪物做种子化蒙特卡洛遭遇模拟"]}, "filters": {"ai_role": "ai-native", "license_risk": "permissive", "deploy": "self-host", "model_dep": "local-ok", "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "科研", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["游戏引擎", "强化学习环境", "LLM集成", "虚拟桌面(VTT)", "AI研究"], "domain": "游戏/AI 研究平台", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": ["ollama", "vllm", "anthropic", "llama.cpp"]}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "mid", "evidence": ["L3: A Dungeons and Dragons 5th edition game engine that can be used for AI-related research.", "L5: This project provides a complete Gymnasium compatible environment for performing AI research on the Dungeons and Dragons", "L16: - **AI research**: Gymnasium-compatible environments for reinforcement learning and LLM agents"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-29", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "jedld/natural_20.py",
+ "sha": "e1f96463a7e1",
+ "source": "readme",
+ "identity": {
+  "one_liner": "D&D 5e 规则引擎与 Gymnasium 环境，用于 AI 研究，含网页 VTT 与 LLM DM/NPC",
+  "review": "面向 AI 研究的 D&D 5e 模拟引擎：提供完整规则模拟（地图渲染、视线、掩体、回合制战斗、12 个职业与种族/法术系统）、Gymnasium 强化学习环境，以及带实时多人、角色构建器、DM 控制台的 Flask 网页虚拟桌面与 Three.js 3D 客户端。LLM 集成支持多提供商，用于 DM 对话、NPC 交互与战斗决策；含种子骰子撤销回放、蒙特卡洛遭遇模拟与 TTS 语音。仓库使用 git 子模块分离引擎与 VTT/战役内容，仅含 SRD 内容。",
+  "highlights": [
+   "Gymnasium 兼容强化学习环境与 DQN/LLM 对战示例脚本",
+   "多提供商 LLM 集成（OpenAI、Anthropic、Ollama、llama.cpp 等）用于 DM/NPC 对话与战斗决策",
+   "完整 SRD 规则模拟：视线、掩体、地形高差、回合制战斗、传奇动作与反应窗口",
+   "带实时多人物的网页 VTT 与 Three.js 3D 客户端，含 AI 设置面板"
+  ],
+  "use_cases": [
+   "用 Gymnasium 环境训练 RL 智能体对抗规则 AI",
+   "运行 LLM vs LLM 或 LLM vs 规则 AI 的 D&D 对战实验",
+   "跑团时使用带 LLM NPC 的网页虚拟桌面",
+   "对固定队伍与怪物做种子化蒙特卡洛遭遇模拟"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-native",
+  "license_risk": "permissive",
+  "deploy": "self-host",
+  "model_dep": "local-ok",
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "科研",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "游戏引擎",
+   "强化学习环境",
+   "LLM集成",
+   "虚拟桌面(VTT)",
+   "AI研究"
+  ],
+  "domain": "训练与推理",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "ollama",
+   "vllm",
+   "anthropic",
+   "llama.cpp"
+  ],
+  "scenario_tags_v2": [
+   "reinforcement-learning"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "mid",
+  "evidence": [
+   "L3: A Dungeons and Dragons 5th edition game engine that can be used for AI-related research.",
+   "L5: This project provides a complete Gymnasium compatible environment for performing AI research on the Dungeons and Dragons",
+   "L16: - **AI research**: Gymnasium-compatible environments for reinforcement learning and LLM agents"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-29",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

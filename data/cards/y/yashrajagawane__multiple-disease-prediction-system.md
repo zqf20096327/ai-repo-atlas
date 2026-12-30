@@ -1,6 +1,6 @@
 # yashrajagawane/multiple-disease-prediction-system
 
-⭐ 15 · Python · 推送 2026-07-28 · [GitHub](https://github.com/yashrajagawane/multiple-disease-prediction-system) · [官网](https://medical-risk-analyzer-yash.streamlit.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **预测 5 种疾病风险的 Streamlit 医疗 Web 应用**
 

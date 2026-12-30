@@ -1,6 +1,6 @@
 # openai/openai-codemod
 
-⭐ 129 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/openai/openai-codemod) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 Codex 按可审计流程执行技术迁移的技能插件**
 
@@ -11,7 +11,7 @@ CodeMod 是一个 skills-only 的 Codex 插件，用于规划并执行迁移到�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # pytorch/tutorials
 
-⭐ 9,492 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/pytorch/tutorials) · [官网](https://pytorch.org/tutorials/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PyTorch 官方教程仓库：以 Sphinx 文档形式呈现的深度学习教程集**
 
@@ -11,7 +11,7 @@ PyTorch 官方维护的教程仓库，所有教程以 Sphinx 风格文档发布�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

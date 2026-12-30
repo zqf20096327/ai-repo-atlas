@@ -1,6 +1,6 @@
 # bernoussama/lazyshell
 
-⭐ 45 · TypeScript · MIT · 推送 2026-09-13 · [GitHub](https://github.com/bernoussama/lazyshell) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-09-13 · [GitHub](https://github.com/bernoussama/lazyshell) · 个人维护
 
 **自然语言生成并执行 shell 命令的 AI CLI 助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bernoussama/lazyshell 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 44 --> 46
-    line [45, 45]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 44 --> 47
+    line [45, 46]
 ```
 
-2026-11-30 45 → 2026-12-29 45（+0）
+2026-12-01 45 → 2026-12-30 46（+1）
 
 
 ---

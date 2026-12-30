@@ -1,6 +1,6 @@
 # Zrn59/ComfyUI-GGUF-Next
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Zrn59/ComfyUI-GGUF-Next) · [官网](https://zrn59.me) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Zrn59/ComfyUI-GGUF-Next) · [官网](https://zrn59.me) · 个人维护
 
 **ComfyUI 的 GGUF 量化模型加载节点：低显存跑扩散模型**
 
@@ -46,12 +46,12 @@ city96/ComfyUI-GGUF 的 fork，为 ComfyUI 提供六个 GGUF 加载节点，支�
 ```mermaid
 xychart-beta
     title "Zrn59/ComfyUI-GGUF-Next 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 9 --> 18
-    line [10, 12, 13, 15, 17, 17]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-15", "2026-12-30"]
+    y-axis "stars" 9 --> 21
+    line [10, 12, 13, 15, 17, 20]
 ```
 
-2026-11-30 10 → 2026-12-29 17（+7）
+2026-12-01 10 → 2026-12-30 20（+10）
 
 
 ---

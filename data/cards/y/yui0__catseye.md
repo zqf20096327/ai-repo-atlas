@@ -1,6 +1,6 @@
 # yui0/catseye
 
-⭐ 33 · C · 推送 2026-12-23 · [GitHub](https://github.com/yui0/catseye) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **C 语言单头文件神经网络库，直接训练与推理**
 

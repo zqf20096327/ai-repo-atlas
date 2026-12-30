@@ -1,6 +1,6 @@
 # dariubs/goAI
 
-⭐ 40 · Go · 推送 2026-01-05 · [GitHub](https://github.com/dariubs/goAI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Go 开发者的多 LLM 提供商统一调用库**
 

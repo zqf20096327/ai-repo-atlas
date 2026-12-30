@@ -1,6 +1,6 @@
 # holo-q/comfy-api-liberation
 
-⭐ 59 · Python · MIT · 推送 2026-04-05 · [GitHub](https://github.com/holo-q/comfy-api-liberation) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 扩展：绕过 comfy.org 代理，用自己的 API key 直连厂商**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

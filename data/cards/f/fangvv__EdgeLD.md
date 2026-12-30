@@ -1,6 +1,6 @@
 # fangvv/EdgeLD
 
-⭐ 17 · Python · 推送 2026-12-08 · [GitHub](https://github.com/fangvv/EdgeLD) · [官网](https://fangvv.github.io/EdgeLD/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在边缘设备集群上分布式执行 DNN 推理的研究框架代码**
 

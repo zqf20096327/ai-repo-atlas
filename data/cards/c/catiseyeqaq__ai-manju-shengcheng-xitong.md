@@ -1,6 +1,6 @@
 # catiseyeqaq/ai-manju-shengcheng-xitong
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-09-14 · [GitHub](https://github.com/catiseyeqaq/ai-manju-shengcheng-xitong) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **写实 AI 电影/短剧本地生成流水线部署工程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

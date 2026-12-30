@@ -1,6 +1,6 @@
 # chinefed/convolutional-set-transformer
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-05-29 · [GitHub](https://github.com/chinefed/convolutional-set-transformer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **卷积集合变换器的官方实现：图像集合分类与异常检测**
 
@@ -11,7 +11,7 @@ Chinello & Boracchi (2025) 论文的官方实现，以 cstmodels Python 包提�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

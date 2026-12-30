@@ -1,6 +1,6 @@
 # mi50-lab/mistral-5-nano-mi50
 
-⭐ 7 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mi50-lab/mistral-5-nano-mi50) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/mi50-lab/mistral-5-nano-mi50) · 个人维护
 
 **在双 AMD MI50 上本地运行 Mistral 5 Nano 的引擎补丁与教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mi50-lab/mistral-5-nano-mi50 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 8
-    line [4, 7, 7]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 13
+    line [4, 7, 12]
 ```
 
-2026-12-27 4 → 2026-12-29 7（+3）
+2026-12-27 4 → 2026-12-30 12（+8）
 
 
 ---

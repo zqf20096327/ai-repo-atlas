@@ -1,6 +1,6 @@
 # tianchenji/PAAD
 
-⭐ 20 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/tianchenji/PAAD) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **机器人导航前瞻性异常检测网络的多传感器融合实现**
 
@@ -11,7 +11,7 @@ RA-L 2022 论文 PAAD 的 PyTorch 实现仓库：融合相机图像、LiDAR 扫�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

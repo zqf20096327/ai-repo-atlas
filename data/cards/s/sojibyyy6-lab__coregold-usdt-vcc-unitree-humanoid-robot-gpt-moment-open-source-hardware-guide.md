@@ -1,6 +1,6 @@
 # sojibyyy6-lab/coregold-usdt-vcc-unitree-humanoid-robot-gpt-moment-open-source-hardware-guide
 
-⭐ 85 · 推送 2026-12-11 · [GitHub](https://github.com/sojibyyy6-lab/coregold-usdt-vcc-unitree-humanoid-robot-gpt-moment-open-source-hardware-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 92 · 推送 2026-12-11 · [GitHub](https://github.com/sojibyyy6-lab/coregold-usdt-vcc-unitree-humanoid-robot-gpt-moment-open-source-hardware-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向机器人创客与开发者的海外订阅支付虚拟卡（CoreGold）使用指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sojibyyy6-lab/coregold-usdt-vcc-unitree-humanoid-robot-gpt-moment-open-source-hardware-guide 星数(近 10 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 11 --> 91
-    line [17, 25, 47, 48, 72, 75, 81, 84, 85, 85]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 10 --> 99
+    line [17, 25, 47, 48, 72, 75, 81, 84, 85, 92]
 ```
 
-2026-12-13 17 → 2026-12-29 85（+68）
+2026-12-13 17 → 2026-12-30 92（+75）
 
 
 ---

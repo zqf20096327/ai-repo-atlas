@@ -1,6 +1,6 @@
 # l0ud-fox03/mastra-ai
 
-⭐ 434 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/l0ud-fox03/mastra-ai) · [官网](https://l0ud-fox03.github.io/mastra-ai/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **TypeScript 框架：开发者构建 AI agent、工作流与 RAG**
 
@@ -11,7 +11,7 @@ Mastra AI 是一个开源 TypeScript 框架，用于构建 AI agent、编排工�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Megla123/Scream-P100
 
-⭐ 196 · Cuda · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Megla123/Scream-P100) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在两块退役 Tesla P100 上运行九个大模型的推理引擎集**
 
@@ -11,7 +11,7 @@ Scream P100 在两块 Tesla P100 16 GB 上提供七个推理引擎（六个从�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

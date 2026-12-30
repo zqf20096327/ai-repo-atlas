@@ -1,6 +1,6 @@
 # lobehub/lobehub-gateway
 
-⭐ 28 · Go · 推送 2026-12-14 · [GitHub](https://github.com/lobehub/lobehub-gateway) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给自托管 LobeHub 的 Go 版网关：替代 Cloudflare 依赖**
 

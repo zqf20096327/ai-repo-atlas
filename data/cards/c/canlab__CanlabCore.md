@@ -1,6 +1,6 @@
 # canlab/CanlabCore
 
-⭐ 173 · MATLAB · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/canlab/CanlabCore) · [官网](https://canlab.github.io/CanlabCore/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MATLAB 神经影像（fMRI/PET）分析核心工具箱**
 
@@ -11,7 +11,7 @@ Canlab 认知与情感神经科学实验室（Tor Wager 组）维护的 MATLAB �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

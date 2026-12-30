@@ -1,6 +1,6 @@
 # paiml/minimal-python
 
-⭐ 73 · Jupyter Notebook · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/paiml/minimal-python) · [官网](https://www.coursera.org/learn/ai-debugging?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=minimal-python) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Minimal Python 图书配套源码：Python 入门到数据/AI 工程教程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

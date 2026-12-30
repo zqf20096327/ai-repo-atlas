@@ -1,6 +1,6 @@
 # induction-labs/frontier-ml
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/induction-labs/frontier-ml) · [官网](https://www.frontierml.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **评测 coding agent 用有限算力预算训练 ML 模型能力的基准**
 
@@ -11,7 +11,7 @@ FrontierML 由 Induction Labs 发布，包含 21 个端到端机器学习任务�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

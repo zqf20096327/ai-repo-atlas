@@ -1,6 +1,6 @@
 # aiandautomations/fusterai
 
-⭐ 26 · PHP · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aiandautomations/fusterai) · [官网](https://fusterai.com/) · 组织维护
+⭐ 27 · PHP · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aiandautomations/fusterai) · [官网](https://fusterai.com/) · 组织维护
 
 **自托管 AI 客服工单系统：共享收件箱+AI 回复草稿**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aiandautomations/fusterai 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 22 --> 27
-    line [23, 24, 26, 26]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 22 --> 28
+    line [23, 24, 26, 27]
 ```
 
-2026-11-30 23 → 2026-12-29 26（+3）
+2026-12-01 23 → 2026-12-30 27（+4）
 
 
 ---

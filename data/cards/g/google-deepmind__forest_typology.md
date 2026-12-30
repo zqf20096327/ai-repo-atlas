@@ -1,6 +1,6 @@
 # google-deepmind/forest_typology
 
-⭐ 121 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/google-deepmind/forest_typology) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **森林类型与栖息地制图的基准数据集与地图层集合**
 
@@ -11,7 +11,7 @@ Google DeepMind 联合世界资源研究所等伙伴发布的森林研究资源�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

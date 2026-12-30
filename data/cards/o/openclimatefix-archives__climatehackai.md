@@ -1,6 +1,6 @@
 # openclimatefix-archives/climatehackai
 
-⭐ 10 · Python · 推送 2026-01-19 · [GitHub](https://github.com/openclimatefix-archives/climatehackai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **2022 Climate Hack AI 竞赛模型的统一仓库（基于 Lightning-Hydra 模板）**
 

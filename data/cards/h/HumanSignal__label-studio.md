@@ -1,6 +1,6 @@
 # HumanSignal/label-studio
 
-⭐ 28,930 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/HumanSignal/label-studio) · [官网](https://labelstud.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **开源多类型数据标注工具：为 ML 训练标注音视频文本图像**
 
@@ -11,7 +11,7 @@ Label Studio 是一个开源数据标注工具，支持音频、文本、图像�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

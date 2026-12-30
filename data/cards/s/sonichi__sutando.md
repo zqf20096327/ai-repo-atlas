@@ -1,6 +1,6 @@
 # sonichi/sutando
 
-⭐ 413 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/sonichi/sutando) · [官网](https://sutando.ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人自托管 AI 助手：语音会议通话自动化与自改进**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

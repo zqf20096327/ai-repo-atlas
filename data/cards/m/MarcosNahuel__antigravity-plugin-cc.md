@@ -1,6 +1,6 @@
 # MarcosNahuel/antigravity-plugin-cc
 
-⭐ 34 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/MarcosNahuel/antigravity-plugin-cc) · [官网](https://traidagency.com/labs/antigravity) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Claude Code 插件：经 agy 调用 Gemini 做文档综合、转录与深度研究**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

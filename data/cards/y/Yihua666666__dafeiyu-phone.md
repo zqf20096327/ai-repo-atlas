@@ -1,6 +1,6 @@
 # Yihua666666/dafeiyu-phone
 
-⭐ 91 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Yihua666666/dafeiyu-phone) · [官网](https://github.com/Yihua666666/dafeiyu-phone/releases/tag/v1.0.0) · 个人维护 · 中文 README
+⭐ 90 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Yihua666666/dafeiyu-phone) · [官网](https://github.com/Yihua666666/dafeiyu-phone/releases/tag/v1.0.0) · 个人维护 · 中文 README
 
 **把闲置 Android 手机变成会自主生活、可远程聊天的鲸鱼娘陪伴 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Yihua666666/dafeiyu-phone 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-30"]
     y-axis "stars" 86 --> 92
-    line [87, 88, 90, 91, 91]
+    line [87, 88, 90, 91, 90]
 ```
 
-2026-11-30 87 → 2026-12-29 91（+4）
+2026-12-01 87 → 2026-12-30 90（+3）
 
 
 ---

@@ -47,12 +47,12 @@ Sakura 是一个可组合、可嵌入的 TypeScript 编码 agent harness：提�
 ```mermaid
 xychart-beta
     title "Vist233/Sakura 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-30 23（+0）
 
 
 ---

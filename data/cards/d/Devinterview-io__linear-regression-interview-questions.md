@@ -1,6 +1,6 @@
 # Devinterview-io/linear-regression-interview-questions
 
-⭐ 53 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/linear-regression-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **线性回归面试题问答集（70 题），面向机器学习面试备考**
 

@@ -1,6 +1,6 @@
 # NattoCB/dsh-plugin-memory
 
-⭐ 16 · JavaScript · MIT · 推送 2026-08-21 · [GitHub](https://github.com/NattoCB/dsh-plugin-memory) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 DSH agent 加持久化五层记忆的插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness (DSH) 的记忆插件：以用户画像、项目索引+主题�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

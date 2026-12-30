@@ -1,6 +1,6 @@
 # OmJavia/Doc_Query_Genie
 
-⭐ 20 · Python · 推送 2026-11-21 · [GitHub](https://github.com/OmJavia/Doc_Query_Genie) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 RAG 问答服务：对自有 PDF 提问并返回带引用的答案**
 

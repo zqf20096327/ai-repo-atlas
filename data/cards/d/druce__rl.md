@@ -1,6 +1,6 @@
 # druce/rl
 
-⭐ 110 · Jupyter Notebook · 推送 2026-08-19 · [GitHub](https://github.com/druce/rl) · [官网](https://alphaarchitect.com/2020/02/26/reinforcement-learning-for-trading/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **强化学习交易教学笔记本集：从DQN到RL交易算法**
 

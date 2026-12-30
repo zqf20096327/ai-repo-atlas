@@ -45,12 +45,12 @@ AI Crop Doctor 是一个 Flask 全栈 Web 应用，服务农民、园艺爱好�
 ```mermaid
 xychart-beta
     title "aayush-1709/ai-crop-disease-detection-agent 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-30"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-30 16 → 2026-12-29 17（+1）
+2026-12-01 16 → 2026-12-30 17（+1）
 
 
 ---

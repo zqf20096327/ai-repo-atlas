@@ -1,6 +1,6 @@
 # yogeshhk/FrugalAI
 
-⭐ 14 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yogeshhk/FrugalAI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在旧笔记本与树莓派上运行的低成本本地 AI 应用与配方集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

@@ -1,6 +1,6 @@
 # BerriAI/litellm-pgvector
 
-⭐ 94 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/BerriAI/litellm-pgvector) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 PGVector 的 OpenAI 兼容向量存储 API 服务，供开发者自建向量库**
 
@@ -11,7 +11,7 @@ FastAPI 应用，提供 OpenAI Vector Stores 兼容的 HTTP 端点：创建/列�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

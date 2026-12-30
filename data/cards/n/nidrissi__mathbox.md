@@ -1,6 +1,6 @@
 # nidrissi/mathbox
 
-⭐ 22 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/nidrissi/mathbox) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nidrissi/mathbox) · 个人维护
 
 **面向数学研究者的 AI agent 技能与审稿工具集**
 
@@ -46,12 +46,12 @@ Mathbox 提供两个可独立安装的工具：一是为 Claude Code、Codex、A
 ```mermaid
 xychart-beta
     title "nidrissi/mathbox 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    x-axis ["2026-12-18", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 20 --> 25
+    line [21, 22, 24]
 ```
 
-2026-12-18 21 → 2026-12-29 22（+1）
+2026-12-18 21 → 2026-12-30 24（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # varunkashyapks/Books
 
-⭐ 474 · 推送 2026-08-06 · [GitHub](https://github.com/varunkashyapks/Books) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI/ML/数据科学相关书籍与课程的学习资源清单**
 

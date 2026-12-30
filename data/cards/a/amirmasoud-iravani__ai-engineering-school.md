@@ -1,6 +1,6 @@
 # amirmasoud-iravani/ai-engineering-school
 
-⭐ 12 · Jupyter Notebook · 推送 2026-08-12 · [GitHub](https://github.com/amirmasoud-iravani/ai-engineering-school) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 工程入门教程仓库：从 Python 基础到 MLOps 的分阶段学习路径**
 

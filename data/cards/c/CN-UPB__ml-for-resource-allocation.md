@@ -1,6 +1,6 @@
 # CN-UPB/ml-for-resource-allocation
 
-⭐ 59 · Jupyter Notebook · 推送 2026-12-22 · [GitHub](https://github.com/CN-UPB/ml-for-resource-allocation) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用机器学习回归预测 NFV 虚拟网络功能资源需求的研究代码与数据集**
 

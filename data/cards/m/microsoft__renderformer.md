@@ -1,6 +1,6 @@
 # microsoft/renderformer
 
-⭐ 993 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/microsoft/renderformer) · [官网](https://microsoft.github.io/renderformer/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从三角网格直接生成含全局光照渲染图像的神经渲染管线**
 
@@ -11,7 +11,7 @@ SIGGRAPH 2025 论文的官方代码（微软）：RenderFormer 将渲染表述�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

@@ -1,6 +1,6 @@
 # Phoeky/dsh-llm-detector
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Phoeky/dsh-llm-detector) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Phoeky/dsh-llm-detector) · 个人维护 · 中文 README
 
 **DSH 插件：用随机整数指纹识别渠道背后的模型**
 
@@ -46,12 +46,12 @@ DeepSeek Harness 的插件，让注册模型生成约 300 个 1–355 的整数�
 ```mermaid
 xychart-beta
     title "Phoeky/dsh-llm-detector 星数(近 9 点)"
-    x-axis ["2026-12-13", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 15
-    line [3, 5, 6, 7, 8, 11, 12, 14, 14]
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 19
+    line [3, 5, 6, 7, 8, 11, 12, 14, 18]
 ```
 
-2026-12-13 3 → 2026-12-29 14（+11）
+2026-12-13 3 → 2026-12-30 18（+15）
 
 
 ---

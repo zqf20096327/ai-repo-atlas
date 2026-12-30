@@ -1,6 +1,6 @@
 # anthropics/crypto-notes
 
-⭐ 2,701 · Lean · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/crypto-notes) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Anthropic 发布的密码学研究笔记与工作想法仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

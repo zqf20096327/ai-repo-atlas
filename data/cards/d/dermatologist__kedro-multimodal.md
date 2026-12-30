@@ -1,6 +1,6 @@
 # dermatologist/kedro-multimodal
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-04-03 · [GitHub](https://github.com/dermatologist/kedro-multimodal) · [官网](https://nuchange.ca) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **医疗多模态机器学习 Kedro 项目模板：融合报告/表格/图像**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

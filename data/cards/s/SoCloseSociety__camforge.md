@@ -1,6 +1,6 @@
 # SoCloseSociety/camforge
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-07-07 · [GitHub](https://github.com/SoCloseSociety/camforge) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管公共摄像头地图平台，本地 AI 视觉分析画面**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

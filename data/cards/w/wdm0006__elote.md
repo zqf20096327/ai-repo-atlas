@@ -1,6 +1,6 @@
 # wdm0006/elote
 
-⭐ 40 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wdm0006/elote) · [官网](https://wdm0006.github.io/elote/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **统一接口下对比多种评分算法的 Python 库**
 
@@ -11,7 +11,7 @@ Elote 将成对的胜负平记录转换为期望得分与排行榜，提供 Elo�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -47,12 +47,12 @@ Hugging Face diffusers 的 Unity 移植，基于 Unity Inference Engine 在设�
 ```mermaid
 xychart-beta
     title "julienkay/tools.doji.diffusers 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-30"]
     y-axis "stars" 65 --> 68
     line [66, 67, 67]
 ```
 
-2026-11-30 66 → 2026-12-29 67（+1）
+2026-12-01 66 → 2026-12-30 67（+1）
 
 
 ---

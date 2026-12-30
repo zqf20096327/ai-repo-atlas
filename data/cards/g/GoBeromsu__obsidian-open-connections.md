@@ -1,6 +1,6 @@
 # GoBeromsu/obsidian-open-connections
 
-⭐ 23 · TypeScript · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/GoBeromsu/obsidian-open-connections) · 个人维护
+⭐ 24 · TypeScript · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/GoBeromsu/obsidian-open-connections) · 个人维护
 
 **Obsidian 插件：本地或 API 嵌入的语义关联笔记与语义搜索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GoBeromsu/obsidian-open-connections 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-30 24（+1）
 
 
 ---

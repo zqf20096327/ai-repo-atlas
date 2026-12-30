@@ -1,6 +1,6 @@
 # QwQ2000/TheWebConf24-LTGNN-PyTorch
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-05-22 · [GitHub](https://github.com/QwQ2000/TheWebConf24-LTGNN-PyTorch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LTGNN 论文官方 PyTorch 实现：线性时间 GNN 做可扩展推荐**
 
@@ -11,7 +11,7 @@ TheWebConf'24 论文 Linear-Time Graph Neural Networks for Scalable Recommendati
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

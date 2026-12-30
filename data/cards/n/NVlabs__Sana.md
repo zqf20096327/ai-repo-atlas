@@ -1,6 +1,6 @@
 # NVlabs/Sana
 
-⭐ 10,091 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/NVlabs/Sana) · [官网](https://nvlabs.github.io/Sana/docs/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向研究者的高效图像/视频生成模型与训练推理代码库**
 
@@ -11,7 +11,7 @@ NVIDIA Labs 维护的生成模型代码库，包含 SANA 系列（图像生成�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

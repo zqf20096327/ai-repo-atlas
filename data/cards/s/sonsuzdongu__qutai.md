@@ -1,6 +1,6 @@
 # sonsuzdongu/qutai
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/sonsuzdongu/qutai) · [官网](https://qutai.sonsuzdongu.com) · 个人维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/sonsuzdongu/qutai) · [官网](https://qutai.sonsuzdongu.com) · 个人维护
 
 **面向手机用户的代理型 AI 浏览器：代填表、购物、预订与调研**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sonsuzdongu/qutai 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-30"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-14 3 → 2026-12-29 4（+1）
+2026-12-14 3 → 2026-12-30 4（+1）
 
 
 ---

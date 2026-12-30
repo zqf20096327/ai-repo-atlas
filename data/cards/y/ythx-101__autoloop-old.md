@@ -1,6 +1,6 @@
 # ythx-101/autoloop-old
 
-⭐ 11 · Shell · 推送 2026-11-12 · [GitHub](https://github.com/ythx-101/autoloop-old) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **运维自修复管线：cron 轮询 issue 让 Claude Code 修复并验证**
 

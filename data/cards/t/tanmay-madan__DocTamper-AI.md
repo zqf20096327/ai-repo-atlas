@@ -1,6 +1,6 @@
 # tanmay-madan/DocTamper-AI
 
-⭐ 6 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tanmay-madan/DocTamper-AI) · [官网](https://github.com/tanmay-madan/DocTamper-AI/releases/tag/v1.0) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/tanmay-madan/DocTamper-AI) · [官网](https://github.com/tanmay-madan/DocTamper-AI/releases/tag/v1.0) · 个人维护
 
 **文档伪造检测工具：上传扫描件或 PDF，输出篡改判定与像素级定位图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tanmay-madan/DocTamper-AI 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-15", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 4 --> 7
-    line [6, 5, 6, 6]
+    x-axis ["2026-12-10", "2026-12-15", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 4 --> 21
+    line [6, 5, 6, 20]
 ```
 
-2026-12-10 6 → 2026-12-29 6（+0）
+2026-12-10 6 → 2026-12-30 20（+14）
 
 
 ---

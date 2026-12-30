@@ -1,6 +1,6 @@
 # nicedreamzapp/nemotron-omni-mlx
 
-⭐ 14 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nicedreamzapp/nemotron-omni-mlx) · [官网](https://nicedreamzwholesale.com/2026/07/16/nvidia-nemotron-omni-mlx-apple-silicon-vision-audio-runtime/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Apple Silicon Mac 本地运行 NVIDIA 三模态 Nemotron Omni 的纯 MLX 运行时**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

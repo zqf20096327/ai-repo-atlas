@@ -1,6 +1,6 @@
 # decisionintelligence/Aurora
 
-⭐ 87 · Python · 推送 2026-12-24 · [GitHub](https://github.com/decisionintelligence/Aurora) · [官网](https://arxiv.org/pdf/2509.22295) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **科研人员的时间序列基础模型：零样本生成式概率预测**
 

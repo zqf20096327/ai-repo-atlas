@@ -1,6 +1,6 @@
 # veyralabsgroup/webcloner
 
-⭐ 10 · JavaScript · 推送 2026-06-08 · [GitHub](https://github.com/veyralabsgroup/webcloner) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 Claude Code 等 AI 编码 agent 用的网页视觉克隆技能**
 

@@ -1,6 +1,6 @@
 # h9-tec/arabic-ai-atlas
 
-⭐ 57 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/h9-tec/arabic-ai-atlas) · 组织维护
+⭐ 57 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/h9-tec/arabic-ai-atlas) · 组织维护
 
 **阿拉伯语 AI 生态地图与清单，可装进 agent 的技能库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "h9-tec/arabic-ai-atlas 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-18", "2026-12-25", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-18", "2026-12-25", "2026-12-26", "2026-12-30"]
     y-axis "stars" 51 --> 58
     line [52, 53, 54, 55, 57, 57]
 ```
 
-2026-11-30 52 → 2026-12-29 57（+5）
+2026-12-01 52 → 2026-12-30 57（+5）
 
 
 ---

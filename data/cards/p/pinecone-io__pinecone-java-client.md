@@ -1,6 +1,6 @@
 # pinecone-io/pinecone-java-client
 
-⭐ 51 · Java · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/pinecone-io/pinecone-java-client) · [官网](https://www.pinecone.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Pinecone 向量数据库的官方 Java SDK：JVM 应用接入向量索引**
 
@@ -11,7 +11,7 @@ Pinecone 官方提供的 Java 客户端，让 JVM 应用与 Pinecone 服务交�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # mozophe/ComfyUI-Qwen-Image-2.1-PromptEnhancer-MTP
 
-⭐ 33 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/mozophe/ComfyUI-Qwen-Image-2.1-PromptEnhancer-MTP) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 节点：Qwen-Image 2.1 官方提示词增强器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

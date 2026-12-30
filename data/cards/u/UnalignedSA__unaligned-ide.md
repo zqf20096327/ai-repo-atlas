@@ -1,6 +1,6 @@
 # UnalignedSA/unaligned-ide
 
-⭐ 3 · Rust · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/UnalignedSA/unaligned-ide) · [官网](https://unaligned.pw/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 AI 编程的开源代码编辑器，可接任意模型**
 
@@ -11,7 +11,7 @@ Zed 编辑器的分支，用 Rust 编写、GPU 渲染，采用 VS Code 风格布
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

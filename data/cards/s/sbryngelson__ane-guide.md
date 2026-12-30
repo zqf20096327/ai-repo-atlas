@@ -1,6 +1,6 @@
 # sbryngelson/ane-guide
 
-⭐ 23 · Shell · 推送 2026-12-25 · [GitHub](https://github.com/sbryngelson/ane-guide) · [官网](https://ane-guide.readthedocs.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Apple 神经引擎（ANE）架构与编程的逆向工程参考手册**
 

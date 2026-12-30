@@ -1,6 +1,6 @@
 # jo32/DeepDeck
 
-⭐ 26 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/jo32/DeepDeck) · [官网](https://deepdeck.getmegaportal.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 桌面端 DeepSeek Harness 工作台：构建复用网站 WebMCP 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

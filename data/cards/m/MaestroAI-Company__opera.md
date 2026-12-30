@@ -1,6 +1,6 @@
 # MaestroAI-Company/opera
 
-⭐ 66 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/MaestroAI-Company/opera) · [官网](https://maestroai.company/opera/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **隐私优先的多端本地 AI 助手，模型跑在自有设备上**
 
@@ -11,7 +11,7 @@ Maestro Opera 是一款覆盖 Android、iOS、Windows、macOS、Linux 和 Web �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

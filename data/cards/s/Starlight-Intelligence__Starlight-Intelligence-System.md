@@ -46,12 +46,12 @@ SIS 是一个跨工具共享的 AI 代理记忆与治理基底，分两层：SIP
 ```mermaid
 xychart-beta
     title "Starlight-Intelligence/Starlight-Intelligence-System 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-30"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-30 13（+1）
 
 
 ---

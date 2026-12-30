@@ -1,6 +1,6 @@
 # langchain-ai/langchain-academy
 
-⭐ 3,164 · Jupyter Notebook · MIT · 推送 2026-11-24 · [GitHub](https://github.com/langchain-ai/langchain-academy) · [官网](https://academy.langchain.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的 LangGraph 基础概念课程配套 notebook 仓库**
 
@@ -11,7 +11,7 @@ LangChain 官方学院推出的「Introduction to LangGraph」课程配套代码
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

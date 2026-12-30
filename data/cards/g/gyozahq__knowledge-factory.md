@@ -1,6 +1,6 @@
 # gyozahq/knowledge-factory
 
-⭐ 6 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/gyozahq/knowledge-factory) · 组织维护
+⭐ 6 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/gyozahq/knowledge-factory) · 组织维护
 
 **让企业 agent 从纠错中沉淀知识与记忆的学习工厂**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gyozahq/knowledge-factory 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-30"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-25 6 → 2026-12-29 6（+0）
+2026-12-25 6 → 2026-12-30 6（+0）
 
 
 ---

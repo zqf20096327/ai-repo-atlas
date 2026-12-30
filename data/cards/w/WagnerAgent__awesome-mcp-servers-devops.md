@@ -1,6 +1,6 @@
 # WagnerAgent/awesome-mcp-servers-devops
 
-⭐ 102 · CC0-1.0 · 推送 2026-11-12 · [GitHub](https://github.com/WagnerAgent/awesome-mcp-servers-devops) · [官网](https://trywagner.dev) · 组织维护
+⭐ 102 · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/WagnerAgent/awesome-mcp-servers-devops) · [官网](https://trywagner.dev) · 组织维护
 
 **面向 DevOps 工作流的 MCP 服务器策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "WagnerAgent/awesome-mcp-servers-devops 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-20", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-20", "2026-12-27", "2026-12-30"]
     y-axis "stars" 99 --> 104
     line [100, 102, 103, 102, 102]
 ```
 
-2026-11-30 100 → 2026-12-29 102（+2）
+2026-12-01 100 → 2026-12-30 102（+2）
 
 
 ---

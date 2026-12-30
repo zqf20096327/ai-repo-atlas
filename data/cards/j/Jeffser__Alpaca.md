@@ -1,6 +1,6 @@
 # Jeffser/Alpaca
 
-⭐ 1,679 · Python · GPL-3.0 · 推送 2026-10-02 · [GitHub](https://github.com/Jeffser/Alpaca) · [官网](https://jeffser.com/alpaca) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **GNOME 桌面的 Ollama 客户端：本地/云端模型聊天界面**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

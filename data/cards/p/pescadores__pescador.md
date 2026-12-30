@@ -1,6 +1,6 @@
 # pescadores/pescador
 
-⭐ 80 · Python · ISC · 推送 2026-12-01 · [GitHub](https://github.com/pescadores/pescador) · [官网](https://pescador.readthedocs.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **机器学习场景的数值数据流式采样库**
 
@@ -11,7 +11,7 @@ Pescador 是一个 Python 流式数值数据处理库，面向机器学习应用
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | ISC |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

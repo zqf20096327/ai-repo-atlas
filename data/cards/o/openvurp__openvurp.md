@@ -1,6 +1,6 @@
 # openvurp/openvurp
 
-⭐ 39 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/openvurp/openvurp) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/openvurp/openvurp) · 个人维护
 
 **本地优先的多 AI agent 管家：自建 agent 各司其职并互相请教**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openvurp/openvurp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 38 --> 41
+    line [39, 40]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-30 40（+1）
 
 
 ---

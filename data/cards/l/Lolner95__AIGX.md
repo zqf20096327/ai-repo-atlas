@@ -1,6 +1,6 @@
 # Lolner95/AIGX
 
-⭐ 115 · Python · NOASSERTION · 推送 2026-09-21 · [GitHub](https://github.com/Lolner95/AIGX) · [官网](https://github.com/Lolner95/AIGX#readme) · 个人维护
+⭐ 116 · Python · NOASSERTION · 推送 2026-09-21 · [GitHub](https://github.com/Lolner95/AIGX) · [官网](https://github.com/Lolner95/AIGX#readme) · 个人维护
 
 **面向 AI 编码代理的开放上下文格式：集中规则+按文件边界索引**
 
@@ -46,12 +46,12 @@ AIGX 定义一种开放格式（Spec v1.1，含 ABNF 语法与 JSON schema），
 ```mermaid
 xychart-beta
     title "Lolner95/AIGX 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
-    y-axis "stars" 113 --> 116
-    line [114, 115, 115]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-30"]
+    y-axis "stars" 113 --> 117
+    line [114, 115, 116]
 ```
 
-2026-11-30 114 → 2026-12-29 115（+1）
+2026-12-01 114 → 2026-12-30 116（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # sl251/astrbot_plugin_antigravity_acp
 
-⭐ 38 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sl251/astrbot_plugin_antigravity_acp) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 AstrBot 通过 ACP 协议接入 Antigravity Gemini 模型的插件**
 
@@ -11,7 +11,7 @@ AstrBot 插件，通过本机 Google 官方 agy CLI 以 stdio/ACP 协议将 Anti
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Enock02333/student-behavior-detection
 
-⭐ 23 · Python · 推送 2026-04-17 · [GitHub](https://github.com/Enock02333/student-behavior-detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 YOLO 检测课堂学生行为的计算机视觉项目**
 

@@ -1,6 +1,6 @@
 # zhijiewong/openharness
 
-⭐ 101 · TypeScript · MIT · 推送 2026-05-12 · [GitHub](https://github.com/zhijiewong/openharness) · [官网](https://www.npmjs.com/package/@zhijiewang/openharness) · 个人维护 · 中文 README
+⭐ 102 · TypeScript · MIT · 推送 2026-05-12 · [GitHub](https://github.com/zhijiewong/openharness) · [官网](https://www.npmjs.com/package/@zhijiewang/openharness) · 个人维护 · 中文 README
 
 **终端 AI 编程 agent：接入任意 LLM 辅助写代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhijiewong/openharness 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-29"]
-    y-axis "stars" 99 --> 102
-    line [101, 100, 101, 101]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-30"]
+    y-axis "stars" 99 --> 103
+    line [101, 100, 101, 102]
 ```
 
-2026-11-30 101 → 2026-12-29 101（+0）
+2026-12-01 101 → 2026-12-30 102（+1）
 
 
 ---

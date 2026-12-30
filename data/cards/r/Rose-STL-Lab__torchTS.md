@@ -1,6 +1,6 @@
 # Rose-STL-Lab/torchTS
 
-⭐ 85 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Rose-STL-Lab/torchTS) · [官网](https://rose-stl-lab.github.io/torchTS/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 PyTorch 的时间序列预测深度学习库，面向科研社区**
 
@@ -11,7 +11,7 @@ TorchTS 是基于 PyTorch 与 PyTorch Lightning 构建的时间序列建模库�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

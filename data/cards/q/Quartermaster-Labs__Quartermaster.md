@@ -1,6 +1,6 @@
 # Quartermaster-Labs/Quartermaster
 
-⭐ 66 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Quartermaster-Labs/Quartermaster) · [官网](https://quartermaster-labs.github.io/Quartermaster/) · 组织维护
+⭐ 84 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Quartermaster-Labs/Quartermaster) · [官网](https://quartermaster-labs.github.io/Quartermaster/) · 组织维护
 
 **本地 GPU 多模型推理管理器：自动算参数并按需热切换**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Quartermaster-Labs/Quartermaster 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-13", "2026-12-16", "2026-12-21", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 32 --> 69
-    line [35, 36, 37, 38, 39, 40, 44, 60, 66, 66]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-13", "2026-12-16", "2026-12-21", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 31 --> 88
+    line [35, 36, 37, 38, 39, 40, 44, 60, 66, 84]
 ```
 
-2026-11-30 35 → 2026-12-29 66（+31）
+2026-12-01 35 → 2026-12-30 84（+49）
 
 
 ---

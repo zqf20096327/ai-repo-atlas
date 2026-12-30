@@ -1,6 +1,6 @@
 # neurominer-git/NeuroMiner
 
-⭐ 10 · MATLAB · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/neurominer-git/NeuroMiner) · [官网](https://neurominer-git.github.io/NeuroMiner/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向临床研究者的 MATLAB 机器学习分析软件**
 
@@ -11,7 +11,7 @@ NeuroMiner 是由 LMU 慕尼黑与伦敦国王学院团队自 2009 年起持续�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

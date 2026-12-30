@@ -1,6 +1,6 @@
 # Siddhant-K-code/distill
 
-⭐ 202 · Go · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Siddhant-K-code/distill) · [官网](https://distill.siddhantkhare.com) · 个人维护
+⭐ 203 · Go · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Siddhant-K-code/distill) · [官网](https://distill.siddhantkhare.com) · 个人维护
 
 **给 LLM agent 的持久记忆与上下文去重压缩层**
 
@@ -47,12 +47,12 @@ Go 编写的上下文处理服务，为 LLM agent 提供跨会话持久记忆：
 ```mermaid
 xychart-beta
     title "Siddhant-K-code/distill 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 197 --> 203
-    line [198, 199, 200, 201, 202, 202]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 197 --> 204
+    line [198, 199, 200, 201, 202, 203]
 ```
 
-2026-11-30 198 → 2026-12-29 202（+4）
+2026-12-01 198 → 2026-12-30 203（+5）
 
 
 ---

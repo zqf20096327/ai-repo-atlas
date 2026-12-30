@@ -1,6 +1,6 @@
 # jxoesneon/mempalace-rs
 
-⭐ 39 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jxoesneon/mempalace-rs) · [官网](https://crates.io/crates/mempalace-rs) · 个人维护
+⭐ 40 · HTML · MIT · 推送 2026-12-29 · [GitHub](https://github.com/jxoesneon/mempalace-rs) · [官网](https://crates.io/crates/mempalace-rs) · 个人维护
 
 **Rust 编写的本地离线 AI 记忆系统，为 agent 提供长期记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jxoesneon/mempalace-rs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 38 --> 41
+    line [39, 40]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-30 40（+1）
 
 
 ---

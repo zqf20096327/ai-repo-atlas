@@ -1,6 +1,6 @@
 # TXXZ777/chat-soul
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/TXXZ777/chat-soul) · 个人维护 · 中文 README
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/TXXZ777/chat-soul) · 个人维护 · 中文 README
 
 **可自部署的 AI 陪伴引擎：有作息与记忆、自主决定是否回复**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TXXZ777/chat-soul 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 5 --> 8
-    line [6, 7, 7]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 8]
 ```
 
-2026-12-16 6 → 2026-12-29 7（+1）
+2026-12-16 6 → 2026-12-30 8（+2）
 
 
 ---

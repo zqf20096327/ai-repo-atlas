@@ -1,6 +1,6 @@
 # syuchua/erebus
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/syuchua/erebus) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/syuchua/erebus) · 个人维护
 
 **运行在 Cloudflare 边缘的零 VPS 个人 Agent**
 
@@ -46,12 +46,12 @@ Erebus 是部署在 Cloudflare Workers 与 SQLite Durable Objects 上的自主�
 ```mermaid
 xychart-beta
     title "syuchua/erebus 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-23 3 → 2026-12-29 4（+1）
+2026-12-23 3 → 2026-12-30 5（+2）
 
 
 ---

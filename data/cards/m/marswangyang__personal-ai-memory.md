@@ -1,6 +1,6 @@
 # marswangyang/personal-ai-memory
 
-⭐ 73 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/marswangyang/personal-ai-memory) · [官网](https://ai-memory-beta.vercel.app/) · 个人维护 · 中文 README
+⭐ 74 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/marswangyang/personal-ai-memory) · [官网](https://ai-memory-beta.vercel.app/) · 个人维护 · 中文 README
 
 **本地保存 ChatGPT/Claude 等 AI 对话并支持语义检索的 Chrome 扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "marswangyang/personal-ai-memory 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 72 --> 74
-    line [73, 73]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 72 --> 75
+    line [73, 74]
 ```
 
-2026-11-30 73 → 2026-12-29 73（+0）
+2026-12-01 73 → 2026-12-30 74（+1）
 
 
 ---

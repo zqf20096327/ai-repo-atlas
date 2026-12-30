@@ -1,6 +1,6 @@
 # circuitlab-app/circuitlab
 
-⭐ 12 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/circuitlab-app/circuitlab) · [官网](https://circuitlab.app/) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/circuitlab-app/circuitlab) · [官网](https://circuitlab.app/) · 组织维护
 
 **儿童浏览器 3D 电路模拟器，AI 板可用自然语言控制电路**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "circuitlab-app/circuitlab 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-30"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-30 10 → 2026-12-29 12（+2）
+2026-12-01 10 → 2026-12-30 13（+3）
 
 
 ---

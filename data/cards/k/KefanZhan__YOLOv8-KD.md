@@ -1,6 +1,6 @@
 # KefanZhan/YOLOv8-KD
 
-⭐ 34 · Python · 推送 2026-05-14 · [GitHub](https://github.com/KefanZhan/YOLOv8-KD) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 YOLOv8 上实现多种知识蒸馏与混合量化方法的训练代码库**
 

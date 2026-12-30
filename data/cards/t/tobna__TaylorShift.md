@@ -1,6 +1,6 @@
 # tobna/TaylorShift
 
-⭐ 15 · Python · MIT · 推送 2026-02-25 · [GitHub](https://github.com/tobna/TaylorShift) · [官网](https://tobias.nauen-it.de/publication/taylor-shift/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **TaylorShift 论文代码：将自注意力复杂度由平方降至线性的注意力机制**
 
@@ -11,7 +11,7 @@ ICPR 2024 论文《TaylorShift》的代码附录，基于 PyTorch 的 Timm 包�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

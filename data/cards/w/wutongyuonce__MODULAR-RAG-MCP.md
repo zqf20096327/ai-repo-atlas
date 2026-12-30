@@ -1,6 +1,6 @@
 # wutongyuonce/MODULAR-RAG-MCP
 
-⭐ 13 · Python · 推送 2026-08-07 · [GitHub](https://github.com/wutongyuonce/MODULAR-RAG-MCP) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向大模型岗位学习与求职的模块化 RAG MCP 服务框架**
 

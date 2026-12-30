@@ -1,6 +1,6 @@
 # pasrom/meeting-transcriber
 
-⭐ 301 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/pasrom/meeting-transcriber) · [官网](https://meetingtranscriber.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 本地会议转录工具：自动录制 Teams/Zoom/Webex 并离线转写分人**
 
@@ -11,7 +11,7 @@ macOS 菜单栏应用：检测并自动录制 Teams/Zoom/Webex 通话，在本�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

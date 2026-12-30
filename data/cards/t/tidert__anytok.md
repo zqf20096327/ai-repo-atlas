@@ -1,6 +1,6 @@
 # tidert/anytok
 
-⭐ 3 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/tidert/anytok) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tidert/anytok) · 个人维护
 
 **给 LLM/RAG 开发者的本地预检 token 计数器与上下文成本分析工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tidert/anytok 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-29 3（+0）
+2026-12-21 3 → 2026-12-30 3（+0）
 
 
 ---

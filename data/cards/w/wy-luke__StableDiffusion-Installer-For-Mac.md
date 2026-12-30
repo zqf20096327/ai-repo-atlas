@@ -1,6 +1,6 @@
 # wy-luke/StableDiffusion-Installer-For-Mac
 
-⭐ 48 · Shell · 推送 2026-09-25 · [GitHub](https://github.com/wy-luke/StableDiffusion-Installer-For-Mac) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **一条命令在 Mac 上安装 Stable Diffusion WebUI 的脚本**
 

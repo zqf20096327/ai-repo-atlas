@@ -1,6 +1,6 @@
 # fabriziosalmi/brutal-coding-tool
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/fabriziosalmi/brutal-coding-tool) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/fabriziosalmi/brutal-coding-tool) · 个人维护
 
 **浏览器端工具：粘贴 GitHub 仓库 URL，用 Gemini 生成代码质量审计报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fabriziosalmi/brutal-coding-tool 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-30 27（+0）
 
 
 ---

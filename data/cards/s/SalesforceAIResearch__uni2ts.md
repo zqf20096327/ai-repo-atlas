@@ -1,6 +1,6 @@
 # SalesforceAIResearch/uni2ts
 
-⭐ 1,644 · Jupyter Notebook · Apache-2.0 · 推送 2026-06-02 · [GitHub](https://github.com/SalesforceAIResearch/uni2ts) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **时序预测基础模型库：统一预训练、微调与评估 Moirai**
 
@@ -11,7 +11,7 @@ Salesforce AI Research 维护的 PyTorch 时序预测库，为通用时序 Trans
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

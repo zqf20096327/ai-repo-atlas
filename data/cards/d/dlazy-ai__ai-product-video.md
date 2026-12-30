@@ -1,6 +1,6 @@
 # dlazy-ai/ai-product-video
 
-⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/dlazy-ai/ai-product-video) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向 Claude Code/Codex 的产品宣传片制作技能库（152 镜头卡）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

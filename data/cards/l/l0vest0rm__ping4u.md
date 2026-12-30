@@ -1,6 +1,6 @@
 # l0vest0rm/ping4u
 
-⭐ 19 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/l0vest0rm/ping4u) · [官网](https://ping4u.cc) · 个人维护 · 中文 README
+⭐ 19 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/l0vest0rm/ping4u) · [官网](https://ping4u.cc) · 个人维护 · 中文 README
 
 **给开发者用的 AI 订阅比价、中转倍率监测与防封体检工具箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "l0vest0rm/ping4u 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-30"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-24 19 → 2026-12-29 19（+0）
+2026-12-24 19 → 2026-12-30 19（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # isatimur/de-slop
 
-⭐ 10 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/isatimur/de-slop) · [官网](https://de-slop-ai.vercel.app/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/isatimur/de-slop) · [官网](https://de-slop-ai.vercel.app/) · 个人维护
 
 **给 AI 工具用户的去 AI 腔写作技能：检测并改写 AI 味文本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "isatimur/de-slop 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-21", "2026-12-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-21 10 → 2026-12-29 10（+0）
+2026-12-21 10 → 2026-12-30 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # huggingface/candle
 
-⭐ 21,606 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/huggingface/candle) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Rust 开发者的极简机器学习框架，支持 GPU 与浏览器推理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

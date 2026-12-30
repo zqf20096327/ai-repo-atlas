@@ -1,6 +1,6 @@
 # NickPittas/DirectorsConsole
 
-⭐ 379 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/NickPittas/DirectorsConsole) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向影像创作者的 ComfyUI 提示词设计与并行生成工作台**
 
@@ -11,7 +11,7 @@ Web 应用，将电影感提示词工程（CPE）、Storyboard 无限画布与 G
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

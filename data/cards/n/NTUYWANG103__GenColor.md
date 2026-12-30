@@ -1,6 +1,6 @@
 # NTUYWANG103/GenColor
 
-⭐ 11 · Jupyter Notebook · 推送 2026-01-23 · [GitHub](https://github.com/NTUYWANG103/GenColor) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **图像颜色增强模型的 PyTorch 官方实现（NeurIPS 2025）**
 

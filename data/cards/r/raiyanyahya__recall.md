@@ -1,6 +1,6 @@
 # raiyanyahya/recall
 
-⭐ 777 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/raiyanyahya/recall) · [官网](https://recallplugin.dev) · 个人维护
+⭐ 779 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/raiyanyahya/recall) · [官网](https://recallplugin.dev) · 个人维护
 
 **给 Claude Code/OpenCode 的本地会话记忆插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raiyanyahya/recall 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 769 --> 778
-    line [772, 770, 771, 772, 775, 777, 777]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-30"]
+    y-axis "stars" 769 --> 780
+    line [772, 770, 771, 772, 775, 777, 779]
 ```
 
-2026-11-30 772 → 2026-12-29 777（+5）
+2026-12-01 772 → 2026-12-30 779（+7）
 
 
 ---

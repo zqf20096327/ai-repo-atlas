@@ -1,6 +1,6 @@
 # zcweah1981/awesome-hermes-agent-zh
 
-⭐ 57 · Python · 推送 2026-12-27 · [GitHub](https://github.com/zcweah1981/awesome-hermes-agent-zh) · [官网](http://www.hermes-zh.com) · 个人维护 · 中文 README
+⭐ 57 · Python · 推送 2026-12-29 · [GitHub](https://github.com/zcweah1981/awesome-hermes-agent-zh) · [官网](http://www.hermes-zh.com) · 个人维护 · 中文 README
 
 **Hermes Agent 的中文实战文档站：上手、国内落地与迁移排障入口**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zcweah1981/awesome-hermes-agent-zh 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
     y-axis "stars" 55 --> 58
     line [56, 57, 57]
 ```
 
-2026-11-30 56 → 2026-12-29 57（+1）
+2026-12-01 56 → 2026-12-30 57（+1）
 
 
 ---

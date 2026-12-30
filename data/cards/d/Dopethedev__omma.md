@@ -1,6 +1,6 @@
 # Dopethedev/omma
 
-⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Dopethedev/omma) · 个人维护
+⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Dopethedev/omma) · 个人维护
 
 **为 AI agent 提供图像结构化分析的 CLI 与 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Dopethedev/omma 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-13", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 15 --> 20
-    line [16, 17, 18, 19, 19]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-13", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 15 --> 21
+    line [16, 17, 18, 19, 20]
 ```
 
-2026-11-30 16 → 2026-12-29 19（+3）
+2026-12-01 16 → 2026-12-30 20（+4）
 
 
 ---

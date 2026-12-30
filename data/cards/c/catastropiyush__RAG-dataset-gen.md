@@ -1,6 +1,6 @@
 # catastropiyush/RAG-dataset-gen
 
-⭐ 14 · Jupyter Notebook · 推送 2026-06-04 · [GitHub](https://github.com/catastropiyush/RAG-dataset-gen) · [官网](https://iopscience.iop.org/article/10.1088/2515-7639/ade1fa) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 RAG/LLM 从文献摘要提取储氢材料数据集的科研 notebook 集合**
 

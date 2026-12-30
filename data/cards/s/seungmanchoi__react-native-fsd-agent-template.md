@@ -1,6 +1,6 @@
 # seungmanchoi/react-native-fsd-agent-template
 
-⭐ 52 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/seungmanchoi/react-native-fsd-agent-template) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 React Native FSD 模板，内置 Claude Code agent 团队全流程开发**
 

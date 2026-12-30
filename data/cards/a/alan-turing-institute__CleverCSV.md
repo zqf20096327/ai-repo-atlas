@@ -1,6 +1,6 @@
 # alan-turing-institute/CleverCSV
 
-⭐ 1,350 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/alan-turing-institute/CleverCSV) · [官网](https://clevercsv.readthedocs.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为开发者处理混乱 CSV 文件的 Python 库：自动检测文件方言**
 
@@ -11,7 +11,7 @@ Python 包，提供内置 csv 模块的直接替换品，核心是基于行模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

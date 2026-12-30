@@ -1,6 +1,6 @@
 # SAP-samples/llm-agents-eval-tutorial
 
-⭐ 22 · Jupyter Notebook · Apache-2.0 · 推送 2026-06-12 · [GitHub](https://github.com/SAP-samples/llm-agents-eval-tutorial) · 组织维护
+⭐ 22 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/SAP-samples/llm-agents-eval-tutorial) · 组织维护
 
 **KDD 2025 LLM Agent 评测综述教程材料（SAP）**
 
@@ -45,12 +45,12 @@ SAP Labs 四位研究者发表的 KDD 2025 教程“Evaluation & Benchmarking of
 ```mermaid
 xychart-beta
     title "SAP-samples/llm-agents-eval-tutorial 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-30 22（+0）
 
 
 ---

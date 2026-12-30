@@ -1,6 +1,6 @@
 # albumentations-team/AlbumentationsX
 
-⭐ 614 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/albumentations-team/AlbumentationsX) · [官网](https://albumentations.ai/pricing) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向计算机视觉的 Python 图像增强库**
 
@@ -11,7 +11,7 @@ AlbumentationsX 是一个用于图像增强的 Python 库，从已有数据生�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

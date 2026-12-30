@@ -1,6 +1,6 @@
 # detektor777/colab_list_image
 
-⭐ 24 · Jupyter Notebook · 推送 2026-09-26 · [GitHub](https://github.com/detektor777/colab_list_image) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 图像处理与生成的 Google Colab 笔记本合集**
 

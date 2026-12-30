@@ -1,6 +1,6 @@
 # JasonSloan/DeepFusion
 
-⭐ 60 · C++ · 推送 2026-08-10 · [GitHub](https://github.com/JasonSloan/DeepFusion) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **深度学习与强化学习算法代码、笔记与推理优化集合**
 

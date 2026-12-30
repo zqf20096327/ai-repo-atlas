@@ -1,6 +1,6 @@
 # moghimi/phishdetector
 
-⭐ 11 · JavaScript · MIT · 推送 2026-09-03 · [GitHub](https://github.com/moghimi/phishdetector) · [官网](https://chrome.google.com/webstore/detail/kgecldbalfgmgelepbblodfoogmjdgmj) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **检测网银钓鱼页面的 Chrome 扩展（规则分析）**
 
@@ -11,7 +11,7 @@ Google Chrome 浏览器扩展，面向网银用户：用户点击扩展图标打
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # kajisho5/video-production-agent
 
-⭐ 11 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kajisho5/video-production-agent) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kajisho5/video-production-agent) · 个人维护
 
 **AI 视频制作编排器：计划、审核并经 ffmpeg-skill 渲染视频**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kajisho5/video-production-agent 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-27", "2026-12-30"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-21 10 → 2026-12-29 11（+1）
+2026-12-21 10 → 2026-12-30 11（+1）
 
 
 ---

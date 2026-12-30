@@ -1,6 +1,6 @@
 # WM6116/tia-simaticml-plc-templates
 
-⭐ 3 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/WM6116/tia-simaticml-plc-templates) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/WM6116/tia-simaticml-plc-templates) · 个人维护 · 中文 README
 
 **AI 生成西门子 TIA Portal 梯形图与 HMI 的模板与工作流仓库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "WM6116/tia-simaticml-plc-templates 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-29 3（+0）
+2026-12-21 3 → 2026-12-30 4（+1）
 
 
 ---

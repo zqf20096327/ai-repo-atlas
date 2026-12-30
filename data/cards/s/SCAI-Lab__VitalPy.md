@@ -1,6 +1,6 @@
 # SCAI-Lab/VitalPy
 
-⭐ 23 · Python · GPL-3.0 · 推送 2026-09-16 · [GitHub](https://github.com/SCAI-Lab/VitalPy) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PPG 生命体征信号分析与特征提取库（400+ 特征）**
 
@@ -11,7 +11,7 @@ Python 3.9+ 编写的生命体征信号分析包，当前支持 PPG 信号预处
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

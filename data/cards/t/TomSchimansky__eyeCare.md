@@ -1,6 +1,6 @@
 # TomSchimansky/eyeCare
 
-⭐ 18 · Python · 推送 2026-02-08 · [GitHub](https://github.com/TomSchimansky/eyeCare) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用摄像头检测眨眼并提醒休息的护眼概念程序**
 

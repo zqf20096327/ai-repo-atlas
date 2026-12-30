@@ -1,6 +1,6 @@
 # keikoproj/active-monitor
 
-⭐ 187 · Go · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/keikoproj/active-monitor) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给运维：基于 Argo 工作流的 Kubernetes 集群深度监控与自愈控制器**
 
@@ -11,7 +11,7 @@ Active-Monitor 是一个 Kubernetes 自定义资源控制器，以 HealthCheck C
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

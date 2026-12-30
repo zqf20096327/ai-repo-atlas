@@ -1,6 +1,6 @@
 # ochotzas/promptkit-core
 
-⭐ 11 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/ochotzas/promptkit-core) · [官网](http://promptkit-core.ochotzas.com/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/ochotzas/promptkit-core) · [官网](http://promptkit-core.ochotzas.com/) · 个人维护
 
 **LLM 提示词的 lint 与测试 CLI/库：上线前查错与估算成本**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "ochotzas/promptkit-core 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

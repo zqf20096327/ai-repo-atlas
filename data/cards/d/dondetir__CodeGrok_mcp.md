@@ -1,6 +1,6 @@
 # dondetir/CodeGrok_mcp
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-03-15 · [GitHub](https://github.com/dondetir/CodeGrok_mcp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 AI 助手语义检索代码库的 MCP 服务器**
 
@@ -11,7 +11,7 @@ CodeGrok MCP 是一个 Model Context Protocol 服务器，供 Claude、Cursor、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

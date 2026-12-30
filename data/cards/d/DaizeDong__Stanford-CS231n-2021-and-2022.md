@@ -1,6 +1,6 @@
 # DaizeDong/Stanford-CS231n-2021-and-2022
 
-⭐ 26 · 推送 2026-08-29 · [GitHub](https://github.com/DaizeDong/Stanford-CS231n-2021-and-2022) · [官网](https://daizedong.github.io/projects/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **斯坦福 CS231n 2021/2022 英文课程笔记合并整理版**
 

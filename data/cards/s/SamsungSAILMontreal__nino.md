@@ -1,6 +1,6 @@
 # SamsungSAILMontreal/nino
 
-⭐ 32 · Python · MIT · 推送 2026-02-20 · [GitHub](https://github.com/SamsungSAILMontreal/nino) · [官网](https://arxiv.org/abs/2409.04434) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用图神经网络预测未来参数以加速模型训练的研究代码（ICLR 2025）**
 
@@ -11,7 +11,7 @@ ICLR 2025 论文《Accelerating Training with Neuron Interaction and Nowcasting 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

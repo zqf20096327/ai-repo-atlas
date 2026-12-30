@@ -1,6 +1,6 @@
 # anshajk/python-frameworks
 
-⭐ 15 · Jupyter Notebook · 推送 2026-12-09 · [GitHub](https://github.com/anshajk/python-frameworks) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Python 框架分类清单：覆盖后端/ML/深度学习/数据工程等**
 

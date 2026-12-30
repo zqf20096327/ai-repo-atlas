@@ -1,6 +1,6 @@
 # crewAIInc/template_deep_research
 
-⭐ 21 · Python · 推送 2026-03-19 · [GitHub](https://github.com/crewAIInc/template_deep_research) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **开发者：CrewAI Flow 构建的对话式深度研究模板**
 

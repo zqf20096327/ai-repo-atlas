@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/asl-ml-immersion
 
-⭐ 2,626 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/GoogleCloudPlatform/asl-ml-immersion) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Google Cloud 上的机器学习与生成式 AI 训练课程资源库**
 
@@ -11,7 +11,7 @@ Google Cloud Advanced Solutions Lab (ASL) 团队维护的教学仓库，包含�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

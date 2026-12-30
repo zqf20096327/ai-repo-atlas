@@ -1,6 +1,6 @@
 # LAiSER-Software/extract-module
 
-⭐ 12 · Python · BSD-3-Clause · 推送 2026-11-08 · [GitHub](https://github.com/LAiSER-Software/extract-module) · [官网](laiser-software.github.io/extract-module/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从职位与课程文本抽取结构化技能并对齐标准分类库**
 
@@ -11,7 +11,7 @@ LAiSER 是一个 Python 包，将职位描述、课程大纲等非结构化文�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

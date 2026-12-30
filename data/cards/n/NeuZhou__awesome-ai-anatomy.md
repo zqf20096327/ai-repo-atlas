@@ -1,6 +1,6 @@
 # NeuZhou/awesome-ai-anatomy
 
-⭐ 312 · D2 · MIT · 推送 2026-04-13 · [GitHub](https://github.com/NeuZhou/awesome-ai-anatomy) · [官网](https://neuzhou.github.io/awesome-ai-anatomy) · 个人维护 · 中文 README
+⭐ 313 · D2 · MIT · 推送 2026-04-13 · [GitHub](https://github.com/NeuZhou/awesome-ai-anatomy) · [官网](https://neuzhou.github.io/awesome-ai-anatomy) · 个人维护 · 中文 README
 
 **15+ 个 AI 编程 agent 的源码解剖清单与知识库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NeuZhou/awesome-ai-anatomy 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-25", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 307 --> 313
-    line [308, 309, 310, 311, 310, 311, 312, 311, 312, 312]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-25", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 307 --> 314
+    line [308, 309, 310, 311, 310, 311, 312, 311, 312, 313]
 ```
 
-2026-11-30 308 → 2026-12-29 312（+4）
+2026-12-01 308 → 2026-12-30 313（+5）
 
 
 ---

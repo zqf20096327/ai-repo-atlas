@@ -1,6 +1,6 @@
 # lamoirex/gigacowork-logist-agent
 
-⭐ 3 · Python · 推送 2026-11-19 · [GitHub](https://github.com/lamoirex/gigacowork-logist-agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **GigaCowork 上按 1С 导出为物流员分配订单的 AI 技能**
 

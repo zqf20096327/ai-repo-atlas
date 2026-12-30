@@ -1,6 +1,6 @@
 # nesl/auritus
 
-⭐ 24 · C++ · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/nesl/auritus) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向研究者的耳戴式设备运动模型训练与优化工具包**
 
@@ -11,7 +11,7 @@ UCLA 发布的开源优化工具包，用于耳戴式设备（earables）人体�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

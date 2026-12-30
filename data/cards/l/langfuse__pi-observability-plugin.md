@@ -1,6 +1,6 @@
 # langfuse/pi-observability-plugin
 
-⭐ 38 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/langfuse/pi-observability-plugin) · [官网](https://langfuse.com/integrations/developer-tools/pi-agent) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **将 pi 编码 agent 会话追踪上报 Langfuse 的观测插件**
 
@@ -11,7 +11,7 @@ Langfuse 官方为 pi 编码 agent 提供的可观测性扩展：监听 Pi 生�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

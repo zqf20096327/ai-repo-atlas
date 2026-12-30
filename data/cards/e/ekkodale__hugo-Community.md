@@ -1,6 +1,6 @@
 # ekkodale/hugo-Community
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/ekkodale/hugo-Community) · [官网](https://hugo.ekkodale.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管企业知识库 AI 助手，带引用回答文档问题**
 
@@ -11,7 +11,7 @@ hugo Community 是运行在自有基础设施上的企业知识 AI 助手部署�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

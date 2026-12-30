@@ -1,6 +1,6 @@
 # vita-epfl/social-transmotion
 
-⭐ 65 · Python · AGPL-3.0 · 推送 2026-11-02 · [GitHub](https://github.com/vita-epfl/social-transmotion) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ICLR 2024 行人轨迹预测模型的官方 PyTorch 实现**
 
@@ -11,7 +11,7 @@ Social-Transmotion 是 ICLR 2024 论文的官方实现：基于 Transformer 的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

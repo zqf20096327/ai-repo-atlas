@@ -1,6 +1,6 @@
 # ray-zrh/whiteboard_ml_notes
 
-⭐ 12 · Python · 推送 2026-02-25 · [GitHub](https://github.com/ray-zrh/whiteboard_ml_notes) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **机器学习数学推导的学习笔记仓库（33章）**
 

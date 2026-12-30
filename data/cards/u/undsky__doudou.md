@@ -1,6 +1,6 @@
 # undsky/doudou
 
-⭐ 15 · JavaScript · 推送 2026-09-28 · [GitHub](https://github.com/undsky/doudou) · [官网](https://www.undsky.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **集成 AI 智能体与画布等功能的 Chrome 日常工具箱扩展**
 

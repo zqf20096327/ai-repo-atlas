@@ -1,6 +1,6 @@
 # dixi-labs/dixi
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/dixi-labs/dixi) · [官网](https://usedixi.com) · 个人维护
+⭐ 19 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/dixi-labs/dixi) · [官网](https://usedixi.com) · 个人维护
 
 **自托管发布层：发布 AI 生成的 HTML 报告并按行控权**
 
@@ -47,12 +47,12 @@ Dixi 是开源自托管的数据报告发布层：用户描述报表需求、由
 ```mermaid
 xychart-beta
     title "dixi-labs/dixi 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-27", "2026-12-30"]
+    y-axis "stars" 3 --> 20
+    line [4, 19]
 ```
 
-2026-12-27 4 → 2026-12-29 4（+0）
+2026-12-27 4 → 2026-12-30 19（+15）
 
 
 ---

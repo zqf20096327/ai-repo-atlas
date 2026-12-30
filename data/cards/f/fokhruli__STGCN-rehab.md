@@ -1,6 +1,6 @@
 # fokhruli/STGCN-rehab
 
-⭐ 48 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fokhruli/STGCN-rehab) · [官网](https://fokhruli.github.io/STGCN-rehab/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向论文的康复动作评分模型：STGCN 训练与评估代码**
 
@@ -11,7 +11,7 @@ IEEE TNSRE 2022 论文官方实现，提供基于时空图卷积网络（STGCN�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

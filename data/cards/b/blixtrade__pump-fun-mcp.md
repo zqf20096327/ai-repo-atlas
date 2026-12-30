@@ -1,6 +1,6 @@
 # blixtrade/pump-fun-mcp
 
-⭐ 28 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/blixtrade/pump-fun-mcp) · [官网](https://blixtrade.github.io/pump-fun-mcp/) · 组织维护
+⭐ 31 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/blixtrade/pump-fun-mcp) · [官网](https://blixtrade.github.io/pump-fun-mcp/) · 组织维护
 
 **为 AI 助手提供 Solana memecoin/pump.fun 研究工具的 MCP server**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "blixtrade/pump-fun-mcp 星数(近 10 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 1 --> 30
-    line [3, 4, 3, 5, 6, 7, 11, 17, 28, 28]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 1 --> 33
+    line [3, 4, 3, 5, 6, 7, 11, 17, 28, 31]
 ```
 
-2026-12-17 3 → 2026-12-29 28（+25）
+2026-12-17 3 → 2026-12-30 31（+28）
 
 
 ---

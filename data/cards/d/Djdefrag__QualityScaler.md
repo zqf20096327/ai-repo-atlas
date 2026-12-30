@@ -1,6 +1,6 @@
 # Djdefrag/QualityScaler
 
-⭐ 3,280 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Djdefrag/QualityScaler) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 图像/视频 AI 放大与降噪桌面应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

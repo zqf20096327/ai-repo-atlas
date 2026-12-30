@@ -1,6 +1,6 @@
 # michael-borck/study-buddy
 
-⭐ 23 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/michael-borck/study-buddy) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/michael-borck/study-buddy) · 个人维护
 
 **学生用的本地离线 AI 私人家教应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "michael-borck/study-buddy 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-30 24（+1）
 
 
 ---

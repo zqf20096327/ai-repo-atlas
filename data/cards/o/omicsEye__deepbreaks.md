@@ -1,6 +1,6 @@
 # omicsEye/deepbreaks
 
-⭐ 12 · Jupyter Notebook · 推送 2026-08-12 · [GitHub](https://github.com/omicsEye/deepbreaks) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从多序列比对数据识别与表型关联的基因组位点工具**
 

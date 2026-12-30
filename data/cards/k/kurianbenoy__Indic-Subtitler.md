@@ -1,6 +1,6 @@
 # kurianbenoy/Indic-Subtitler
 
-⭐ 97 · Jupyter Notebook · MIT · 推送 2026-10-25 · [GitHub](https://github.com/kurianbenoy/Indic-Subtitler) · [官网](https://indicsubtitler.in/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **印度语言视频/音频转写与字幕翻译的开源平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

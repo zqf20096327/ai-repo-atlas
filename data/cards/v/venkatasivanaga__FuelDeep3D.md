@@ -1,6 +1,6 @@
 # venkatasivanaga/FuelDeep3D
 
-⭐ 22 · R · NOASSERTION · 推送 2026-03-04 · [GitHub](https://github.com/venkatasivanaga/FuelDeep3D) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 包：TLS 激光雷达点云深度学习推理的森林可燃物制图**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

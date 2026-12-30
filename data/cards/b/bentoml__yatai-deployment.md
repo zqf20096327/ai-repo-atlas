@@ -1,6 +1,6 @@
 # bentoml/yatai-deployment
 
-⭐ 17 · Go · 推送 2026-12-10 · [GitHub](https://github.com/bentoml/yatai-deployment) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 Kubernetes 上部署 Bento 的 operator 组件**
 

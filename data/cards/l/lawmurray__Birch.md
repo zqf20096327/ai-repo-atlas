@@ -1,6 +1,6 @@
 # lawmurray/Birch
 
-⭐ 127 · C++ · Apache-2.0 · 推送 2026-09-26 · [GitHub](https://github.com/lawmurray/Birch) · [官网](https://birch-lang.org) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向贝叶斯推断的概率编程语言，转译为 C++**
 
@@ -11,7 +11,7 @@ Birch 是一门概率编程语言，提供自动边缘化、自动条件化与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

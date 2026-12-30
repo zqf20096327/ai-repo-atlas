@@ -1,6 +1,6 @@
 # pytorch/pytorch
 
-⭐ 106,466 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/pytorch/pytorch) · [官网](https://pytorch.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Python 张量计算与动态神经网络库，支持 GPU 加速**
 
@@ -11,7 +11,7 @@ PyTorch 是一个 Python 包，提供带 GPU 加速的张量计算（类似 NumP
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

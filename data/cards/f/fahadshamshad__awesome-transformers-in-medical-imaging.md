@@ -1,6 +1,6 @@
 # fahadshamshad/awesome-transformers-in-medical-imaging
 
-⭐ 1,301 · 推送 2026-11-26 · [GitHub](https://github.com/fahadshamshad/awesome-transformers-in-medical-imaging) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **医学影像 Transformer 论文策展清单：按任务分类供检索**
 

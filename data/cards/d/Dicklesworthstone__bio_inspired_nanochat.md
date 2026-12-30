@@ -1,6 +1,6 @@
 # Dicklesworthstone/bio_inspired_nanochat
 
-⭐ 62 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Dicklesworthstone/bio_inspired_nanochat) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向研究者的仿生结构改造版 Nanochat 训练/生成项目**
 
@@ -11,7 +11,7 @@ Nanochat 的研究分支，在 Transformer 注意力中引入仿生状态机制�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

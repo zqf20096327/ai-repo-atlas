@@ -1,6 +1,6 @@
 # openai/model_spec_dataset
 
-⭐ 19 · CC0-1.0 · 推送 2026-03-24 · [GitHub](https://github.com/openai/model_spec_dataset) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **评估 OpenAI Model Spec 合规性的公开提示词数据集**
 
@@ -11,7 +11,7 @@ OpenAI 发布的公有领域数据集，包含 596 条提示词与场景，用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

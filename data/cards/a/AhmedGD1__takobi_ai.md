@@ -1,6 +1,6 @@
 # AhmedGD1/takobi_ai
 
-⭐ 19 · C# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/AhmedGD1/takobi_ai) · 个人维护
+⭐ 20 · C# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/AhmedGD1/takobi_ai) · 个人维护
 
 **Godot 4 C# 行为树与状态机游戏 AI 框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AhmedGD1/takobi_ai 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-29"]
-    y-axis "stars" 11 --> 20
-    line [12, 17, 18, 19, 19]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-30"]
+    y-axis "stars" 11 --> 21
+    line [12, 17, 18, 19, 20]
 ```
 
-2026-11-30 12 → 2026-12-29 19（+7）
+2026-12-01 12 → 2026-12-30 20（+8）
 
 
 ---

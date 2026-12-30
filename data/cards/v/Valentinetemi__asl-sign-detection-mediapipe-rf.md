@@ -1,6 +1,6 @@
 # Valentinetemi/asl-sign-detection-mediapipe-rf
 
-⭐ 20 · Jupyter Notebook · 推送 2026-03-27 · [GitHub](https://github.com/Valentinetemi/asl-sign-detection-mediapipe-rf) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向尼日利亚聋人群体的 ASL 字母手语实时检测系统**
 

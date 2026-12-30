@@ -1,6 +1,6 @@
 # jannatul-fredaues/CropLens-AI
 
-⭐ 20 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/jannatul-fredaues/CropLens-AI) · [官网](https://croplens-ai.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **三分类花卉图像的 CNN 分类与数据集构建端到端项目**
 

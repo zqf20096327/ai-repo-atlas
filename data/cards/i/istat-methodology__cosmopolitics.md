@@ -1,6 +1,6 @@
 # istat-methodology/cosmopolitics
 
-⭐ 15 · Python · 推送 2026-01-15 · [GitHub](https://github.com/istat-methodology/cosmopolitics) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **国际贸易分析仪表盘：疫情冲击与流动性政策的可视化与预测**
 

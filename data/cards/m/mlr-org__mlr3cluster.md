@@ -1,6 +1,6 @@
 # mlr-org/mlr3cluster
 
-⭐ 27 · R · LGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/mlr-org/mlr3cluster) · [官网](https://mlr3cluster.mlr-org.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 的 mlr3 生态聚类分析扩展包：39 种聚类学习器**
 
@@ -11,7 +11,7 @@ mlr-org 维护的 mlr3 生态扩展包，为 mlr3 机器学习框架提供聚类
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | LGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

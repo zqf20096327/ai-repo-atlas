@@ -1,6 +1,6 @@
 # Mlilion/CodataAdmin
 
-⭐ 30 · Python · GPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/Mlilion/CodataAdmin) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 AI Agent 的语义治理与可信取数平台，经 MCP 提供口径背书的取数**
 
@@ -11,7 +11,7 @@ Codata 项目的语义模型配套仓库：把物理数仓建模为 L1–L6 分�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

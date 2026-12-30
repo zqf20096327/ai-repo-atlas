@@ -1,6 +1,6 @@
 # Vinodkumar-yerraballi/Pesonal-Projects
 
-⭐ 24 · Jupyter Notebook · 推送 2026-07-28 · [GitHub](https://github.com/Vinodkumar-yerraballi/Pesonal-Projects) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人数据科学与机器学习项目作品集（Jupyter 笔记本合集）**
 

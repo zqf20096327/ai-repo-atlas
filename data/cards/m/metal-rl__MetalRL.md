@@ -1,6 +1,6 @@
 # metal-rl/MetalRL
 
-⭐ 25 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/metal-rl/MetalRL) · 组织维护 · 中文 README
+⭐ 26 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/metal-rl/MetalRL) · 组织维护 · 中文 README
 
 **在 Apple Silicon 上做全参数 RLVR 后训练的框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "metal-rl/MetalRL 星数(近 6 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 12 --> 26
-    line [13, 20, 22, 24, 25, 25]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 12 --> 27
+    line [13, 20, 22, 24, 25, 26]
 ```
 
-2026-12-06 13 → 2026-12-29 25（+12）
+2026-12-06 13 → 2026-12-30 26（+13）
 
 
 ---

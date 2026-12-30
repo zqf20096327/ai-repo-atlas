@@ -1,6 +1,6 @@
 # CloudOpsBench/CloudOpsBench
 
-⭐ 100 · Shell · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/CloudOpsBench/CloudOpsBench) · [官网](https://cloudopsbench.ai) · 组织维护
+⭐ 101 · Shell · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/CloudOpsBench/CloudOpsBench) · [官网](https://cloudopsbench.ai) · 组织维护
 
 **评测 AI agent 云运维能力的 45 个 AWS 任务基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CloudOpsBench/CloudOpsBench 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-14", "2026-12-23", "2026-12-24", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 89 --> 101
-    line [90, 91, 92, 93, 97, 98, 99, 100, 100]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-14", "2026-12-23", "2026-12-24", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 89 --> 102
+    line [90, 91, 92, 93, 97, 98, 99, 100, 101]
 ```
 
-2026-11-30 90 → 2026-12-29 100（+10）
+2026-12-01 90 → 2026-12-30 101（+11）
 
 
 ---

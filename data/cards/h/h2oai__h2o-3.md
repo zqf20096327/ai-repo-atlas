@@ -1,6 +1,6 @@
 # h2oai/h2o-3
 
-⭐ 7,544 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/h2oai/h2o-3) · [官网](http://h2o.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **分布式内存机器学习平台，供数据科学家用多语言接口建模**
 
@@ -11,7 +11,7 @@ H2O-3 是内存型分布式机器学习平台，提供 GLM、GBM（含 XGBoost�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

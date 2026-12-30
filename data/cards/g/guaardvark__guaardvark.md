@@ -1,6 +1,6 @@
 # guaardvark/guaardvark
 
-⭐ 437 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/guaardvark/guaardvark) · [官网](https://guaardvark.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管本地 GPU 的 AI 工作室：文件问答、agent 与媒体生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

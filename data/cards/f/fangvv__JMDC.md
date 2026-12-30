@@ -1,6 +1,6 @@
 # fangvv/JMDC
 
-⭐ 26 · Python · 推送 2026-12-08 · [GitHub](https://github.com/fangvv/JMDC) · [官网](https://fangvv.github.io/JMDC/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **论文源码：边缘-云协同的 DNN 模型与数据联合压缩推理系统**
 

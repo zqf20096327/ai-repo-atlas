@@ -1,6 +1,6 @@
 # gAI-ventures/pilotfish-ai
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/gAI-ventures/pilotfish-ai) · [官网](https://pilotfish.gai.ventures/docs/open) · 组织维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gAI-ventures/pilotfish-ai) · [官网](https://pilotfish.gai.ventures/docs/open) · 组织维护
 
 **给 MCP agent 提供本机真实 Chrome 的浏览器自动化 MCP 服务器**
 
@@ -46,12 +46,12 @@ pilotfish 是浏览器自动化 MCP 服务器与 SDK 集合：本地版在本机
 ```mermaid
 xychart-beta
     title "gAI-ventures/pilotfish-ai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
 ```
 
-2026-11-30 7 → 2026-12-29 7（+0）
+2026-12-01 7 → 2026-12-30 8（+1）
 
 
 ---

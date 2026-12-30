@@ -1,6 +1,6 @@
 # MuscleMap/MuscleMap
 
-⭐ 158 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/MuscleMap/MuscleMap) · [官网](https://musclemap.github.io/MuscleMap/) · 组织维护
+⭐ 159 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/MuscleMap/MuscleMap) · [官网](https://musclemap.github.io/MuscleMap/) · 组织维护
 
 **面向科研人员的全身肌肉 MRI/CT 自动分割与指标提取工具箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MuscleMap/MuscleMap 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 151 --> 159
-    line [152, 153, 154, 155, 156, 157, 158, 158]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 151 --> 160
+    line [152, 153, 154, 155, 156, 157, 158, 159]
 ```
 
-2026-11-30 152 → 2026-12-29 158（+6）
+2026-12-01 152 → 2026-12-30 159（+7）
 
 
 ---

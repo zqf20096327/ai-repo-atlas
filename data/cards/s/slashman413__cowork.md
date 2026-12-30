@@ -1,6 +1,6 @@
 # slashman413/cowork
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/slashman413/cowork) · [官网](https://slashmantools.us/) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/slashman413/cowork) · [官网](https://slashmantools.us/) · 个人维护
 
 **自托管多 agent 任务队列与 MCP 控制平面，统一分发编码 agent 任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "slashman413/cowork 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-13", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-03", "2026-12-13", "2026-12-14", "2026-12-30"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-12-03 10 → 2026-12-29 12（+2）
+2026-12-03 10 → 2026-12-30 12（+2）
 
 
 ---

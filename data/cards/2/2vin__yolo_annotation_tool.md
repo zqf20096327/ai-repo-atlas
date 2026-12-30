@@ -1,6 +1,6 @@
 # 2vin/yolo_annotation_tool
 
-⭐ 56 · C++ · GPL-3.0 · 推送 2026-04-12 · [GitHub](https://github.com/2vin/yolo_annotation_tool) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **供研究者快速标注 YOLO 数据集的 OpenCV C++ 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

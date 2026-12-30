@@ -1,6 +1,6 @@
 # raudhatulirfandta-droid/coregold-usdt-vcc-anthropic-dario-amodei-biology-ai-science-lab-billing-guide
 
-⭐ 48 · 推送 2026-12-17 · [GitHub](https://github.com/raudhatulirfandta-droid/coregold-usdt-vcc-anthropic-dario-amodei-biology-ai-science-lab-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 62 · 推送 2026-12-17 · [GitHub](https://github.com/raudhatulirfandta-droid/coregold-usdt-vcc-anthropic-dario-amodei-biology-ai-science-lab-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向科研人员讲解用 CoreGold 虚拟卡支付海外科研工具的指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raudhatulirfandta-droid/coregold-usdt-vcc-anthropic-dario-amodei-biology-ai-science-lab-billing-guide 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 4 --> 52
-    line [8, 14, 25, 31, 47, 48, 48]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 3 --> 67
+    line [8, 14, 25, 31, 47, 48, 62]
 ```
 
-2026-12-18 8 → 2026-12-29 48（+40）
+2026-12-18 8 → 2026-12-30 62（+54）
 
 
 ---

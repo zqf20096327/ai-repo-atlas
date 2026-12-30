@@ -1,6 +1,6 @@
 # ishandutta2007/Velocity
 
-⭐ 576 · TypeScript · GPL-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/ishandutta2007/Velocity) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **开源 web 原生 agent-first AI 编程 IDE 与通用 LLM 网关**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-2.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

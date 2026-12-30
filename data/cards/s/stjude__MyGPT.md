@@ -1,6 +1,6 @@
 # stjude/MyGPT
 
-⭐ 16 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/stjude/MyGPT) · [官网](https://mydatamygpt.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管的隐私优先 RAG 问答平台，带来源引用与置信度指标**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

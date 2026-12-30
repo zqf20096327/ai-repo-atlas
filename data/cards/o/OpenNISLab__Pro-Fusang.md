@@ -1,6 +1,6 @@
 # OpenNISLab/Pro-Fusang
 
-⭐ 20 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/OpenNISLab/Pro-Fusang) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **论文复现代码：单台毫米波雷达的物体识别系统 Fusang**
 
@@ -11,7 +11,7 @@ Mobisys 2023 论文 Fusang 的开源实现：使用一台商用毫米波雷达�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

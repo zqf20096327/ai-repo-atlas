@@ -1,6 +1,6 @@
 # JChover/HOML_Scikit-Learn-and-PyTorch
 
-⭐ 12 · Jupyter Notebook · 推送 2026-06-20 · [GitHub](https://github.com/JChover/HOML_Scikit-Learn-and-PyTorch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **《Hands-On Machine Learning》学习笔记与习题解答仓库**
 

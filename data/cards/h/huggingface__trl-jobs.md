@@ -1,6 +1,6 @@
 # huggingface/trl-jobs
 
-⭐ 73 · Python · 推送 2026-10-17 · [GitHub](https://github.com/huggingface/trl-jobs) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 Hugging Face 基础设施上运行 TRL 微调任务的封装工具**
 

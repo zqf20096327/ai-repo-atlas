@@ -1,6 +1,6 @@
 # vinzenzu/localRAG
 
-⭐ 14 · Python · 推送 2026-06-17 · [GitHub](https://github.com/vinzenzu/localRAG) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地离线 RAG 问答：用 Mistral 7B 对自有文档提问**
 

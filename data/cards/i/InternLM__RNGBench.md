@@ -1,6 +1,6 @@
 # InternLM/RNGBench
 
-⭐ 42 · Python · 推送 2026-10-26 · [GitHub](https://github.com/InternLM/RNGBench) · [官网](https://internlm.github.io/RNGBench/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向研究者的多模态大模型 Non-Markov 游戏评测基准**
 

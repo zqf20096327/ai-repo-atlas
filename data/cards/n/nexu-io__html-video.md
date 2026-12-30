@@ -1,6 +1,6 @@
 # nexu-io/html-video
 
-⭐ 5,078 · HTML · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/nexu-io/html-video) · [官网](https://open-design.ai/html-video) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **让编码 agent 把 HTML/CSS/数据在本地渲染成 MP4 视频的工具**
 
@@ -11,7 +11,7 @@ html-video 是一个本地运行的 HTML→视频渲染工具：通过 content-g
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

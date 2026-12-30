@@ -1,6 +1,6 @@
 # folke/zaly
 
-⭐ 288 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/folke/zaly) · [官网](https://zaly.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为开发者提供可扩展的终端编程 agent**
 
@@ -11,7 +11,7 @@ zaly 是一个运行在终端的编码 agent 应用，采用原生 TUI，支持�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

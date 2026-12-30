@@ -1,6 +1,6 @@
 # lioisme/hermes-core
 
-⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/lioisme/hermes-core) · [官网](https://hermesrouter.org) · 个人维护
+⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/lioisme/hermes-core) · [官网](https://hermesrouter.org) · 个人维护
 
 **为 AI 网关开发者提供 Rust 可复用基础设施库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lioisme/hermes-core 星数(近 4 点)"
-    x-axis ["2026-12-20", "2026-12-25", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-25", "2026-12-26", "2026-12-30"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-12-20 3 → 2026-12-29 5（+2）
+2026-12-20 3 → 2026-12-30 5（+2）
 
 
 ---

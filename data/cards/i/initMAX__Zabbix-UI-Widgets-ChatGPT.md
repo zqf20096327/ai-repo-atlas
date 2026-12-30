@@ -1,6 +1,6 @@
 # initMAX/Zabbix-UI-Widgets-ChatGPT
 
-⭐ 13 · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/initMAX/Zabbix-UI-Widgets-ChatGPT) · [官网](https://www.initmax.com/product/chatgpt/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Zabbix 仪表盘 AI 聊天小组件：在监控面板内直接向 LLM 提问**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # zrnge/LogLens
 
-⭐ 13 · HTML · MIT · 推送 2026-04-11 · [GitHub](https://github.com/zrnge/LogLens) · [官网](https://zrnge.github.io/LogLens/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器内运行的本地日志探索器，配 Ollama AI 分析**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

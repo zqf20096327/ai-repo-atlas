@@ -1,6 +1,6 @@
 # bharinosha/gnm
 
-⭐ 570 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/bharinosha/gnm) · [官网](https://bharinosha.github.io/gnm/) · 个人维护
+⭐ 568 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/bharinosha/gnm) · [官网](https://bharinosha.github.io/gnm/) · 个人维护
 
 **面向数字人与具身机器人的三维人体重建研究框架**
 
@@ -46,12 +46,12 @@ README 自述 gnm 为研究框架，围绕参数化人体模型与感知管线�
 ```mermaid
 xychart-beta
     title "bharinosha/gnm 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 569 --> 574
-    line [573, 571, 570, 570]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 567 --> 574
+    line [573, 571, 570, 568]
 ```
 
-2026-12-26 573 → 2026-12-29 570（-3）
+2026-12-26 573 → 2026-12-30 568（-5）
 
 
 ---

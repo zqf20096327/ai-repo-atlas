@@ -1,6 +1,6 @@
 # MetrixJaxon/EMG
 
-⭐ 11 · Python · 推送 2026-05-09 · [GitHub](https://github.com/MetrixJaxon/EMG) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向无线信号调制识别研究者，提供 EMG 层与 EMGNet 的论文复现代码**
 

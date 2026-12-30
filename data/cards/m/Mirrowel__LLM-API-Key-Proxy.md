@@ -1,6 +1,6 @@
 # Mirrowel/LLM-API-Key-Proxy
 
-⭐ 570 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Mirrowel/LLM-API-Key-Proxy) · 个人维护
+⭐ 569 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/Mirrowel/LLM-API-Key-Proxy) · 个人维护
 
 **自托管通用 LLM 代理：统一 OpenAI/Anthropic 兼容端点与密钥轮换**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mirrowel/LLM-API-Key-Proxy 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-23", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-23", "2026-12-24", "2026-12-30"]
     y-axis "stars" 564 --> 571
-    line [565, 567, 566, 567, 569, 570, 570]
+    line [565, 567, 566, 567, 569, 570, 569]
 ```
 
-2026-11-30 565 → 2026-12-29 570（+5）
+2026-12-01 565 → 2026-12-30 569（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # repodebughub84/pydantic-ai
 
-⭐ 438 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/repodebughub84/pydantic-ai) · [官网](https://repodebughub84.github.io/pydantic-ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为开发者构建类型安全结构化输出的 Python agent 框架**
 
@@ -11,7 +11,7 @@ Pydantic AI 是一个 Python agent 框架，用于构建由 LLM 驱动的应用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

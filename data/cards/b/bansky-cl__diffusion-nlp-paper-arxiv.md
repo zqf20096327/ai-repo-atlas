@@ -1,6 +1,6 @@
 # bansky-cl/diffusion-nlp-paper-arxiv
 
-⭐ 320 · Python · 推送 2026-12-27 · [GitHub](https://github.com/bansky-cl/diffusion-nlp-paper-arxiv) · [官网](https://github.com/bansky-cl/Diffusion-LM-Papers) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自动汇总 arXiv 扩散语言模型论文的清单仓库**
 

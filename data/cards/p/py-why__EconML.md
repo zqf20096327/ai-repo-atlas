@@ -1,6 +1,6 @@
 # py-why/EconML
 
-⭐ 4,893 · Jupyter Notebook · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/py-why/EconML) · [官网](https://www.microsoft.com/en-us/research/project/alice/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从观测数据估计异质性处理效应的 Python 因果推断库**
 
@@ -11,7 +11,7 @@ Microsoft Research ALICE 项目下的 Python 包，用于结合机器学习与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

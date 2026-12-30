@@ -1,6 +1,6 @@
 # RicardoRB/ward-ai
 
-⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/RicardoRB/ward-ai) · [官网](https://ricardorb.github.io/ward-ai/) · 个人维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/RicardoRB/ward-ai) · [官网](https://ricardorb.github.io/ward-ai/) · 个人维护
 
 **为 AI 编码代理提供编辑质量门禁的 CLI：不合规即打回修复**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RicardoRB/ward-ai 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-23", "2026-12-30"]
     y-axis "stars" 9 --> 18
     line [10, 13, 14, 15, 16, 17, 17]
 ```
 
-2026-11-30 10 → 2026-12-29 17（+7）
+2026-12-01 10 → 2026-12-30 17（+7）
 
 
 ---

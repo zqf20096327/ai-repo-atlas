@@ -1,6 +1,6 @@
 # kyaukyuai/gpt-all-star
 
-⭐ 239 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kyaukyuai/gpt-all-star) · [官网](https://kyaukyuai.github.io/gpt-all-star/) · 个人维护
+⭐ 239 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/kyaukyuai/gpt-all-star) · [官网](https://kyaukyuai.github.io/gpt-all-star/) · 个人维护
 
 **多 AI agent 协作从零生成 Web 应用的代码生成工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kyaukyuai/gpt-all-star 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
     y-axis "stars" 237 --> 240
     line [238, 239, 239]
 ```
 
-2026-11-30 238 → 2026-12-29 239（+1）
+2026-12-01 238 → 2026-12-30 239（+1）
 
 
 ---

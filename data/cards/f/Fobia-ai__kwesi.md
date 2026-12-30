@@ -1,6 +1,6 @@
 # Fobia-ai/kwesi
 
-⭐ 16 · TypeScript · 推送 2026-10-07 · [GitHub](https://github.com/Fobia-ai/kwesi) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地运行开源 AI 模型生成与训练音乐的桌面应用**
 

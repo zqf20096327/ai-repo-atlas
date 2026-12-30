@@ -1,6 +1,6 @@
 # GetCassis/ontology-skills
 
-⭐ 39 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/GetCassis/ontology-skills) · [官网](https://blog.getcassis.com/a-blank-beats-a-guess/) · 组织维护
+⭐ 40 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/GetCassis/ontology-skills) · [官网](https://blog.getcassis.com/a-blank-beats-a-guess/) · 组织维护
 
 **为分析型 agent 构建与扩展本体定义的技能包**
 
@@ -47,12 +47,12 @@ Cassis 提供 ontology-bootstrap 与 ontology-expansion 两个编码 agent 技�
 ```mermaid
 xychart-beta
     title "GetCassis/ontology-skills 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 32 --> 40
-    line [33, 34, 35, 36, 38, 39, 39]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 32 --> 41
+    line [33, 34, 35, 36, 38, 39, 40]
 ```
 
-2026-11-30 33 → 2026-12-29 39（+6）
+2026-12-01 33 → 2026-12-30 40（+7）
 
 
 ---

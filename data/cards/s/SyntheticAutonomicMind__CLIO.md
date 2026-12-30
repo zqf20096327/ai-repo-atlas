@@ -1,6 +1,6 @@
 # SyntheticAutonomicMind/CLIO
 
-⭐ 235 · Perl · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/SyntheticAutonomicMind/CLIO) · 个人维护
+⭐ 235 · Perl · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/SyntheticAutonomicMind/CLIO) · 个人维护
 
 **终端里的纯 Perl AI 编程 agent：接多模型完成任务闭环**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SyntheticAutonomicMind/CLIO 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-30"]
     y-axis "stars" 233 --> 236
     line [234, 235, 235]
 ```
 
-2026-11-30 234 → 2026-12-29 235（+1）
+2026-12-01 234 → 2026-12-30 235（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # iitian-vibes/India-Tech-Internships
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/iitian-vibes/India-Tech-Internships) · [官网](https://iitianvibes.com/blog/deadline-desk/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向印度学生的实习/校招/黑客松信息清单，每日更新**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

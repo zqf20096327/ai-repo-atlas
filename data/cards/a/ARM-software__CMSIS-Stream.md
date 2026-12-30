@@ -1,6 +1,6 @@
 # ARM-software/CMSIS-Stream
 
-⭐ 41 · C++ · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/ARM-software/CMSIS-Stream) · [官网](https://arm-software.github.io/CMSIS-Stream/main/) · 组织维护
+⭐ 42 · C++ · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/ARM-software/CMSIS-Stream) · [官网](https://arm-software.github.io/CMSIS-Stream/main/) · 组织维护
 
 **面向嵌入式与富 OS 的低开销 AI/多媒体数据流框架**
 
@@ -45,12 +45,12 @@ ARM 维护的 CMSIS-Stream 框架，将视频、音频、DSP 与 AI 组件统一
 ```mermaid
 xychart-beta
     title "ARM-software/CMSIS-Stream 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 40 --> 43
+    line [41, 42]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-30 42（+1）
 
 
 ---

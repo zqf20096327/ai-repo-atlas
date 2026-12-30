@@ -1,6 +1,6 @@
 # NVIDIA/aerial-cuda-accelerated-ran
 
-⭐ 920 · C++ · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/NVIDIA/aerial-cuda-accelerated-ran) · [官网](https://docs.nvidia.com/aerial/cuda-accelerated-ran/latest/index.html) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 NVIDIA GPU 平台构建 5G/6G gNB 软件的 SDK**
 
@@ -11,7 +11,7 @@ NVIDIA Aerial CUDA-Accelerated RAN 是构建符合 3GPP 与 O-RAN 规范的 5G/6
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # aws/sagemaker-training-toolkit
 
-⭐ 531 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/aws/sagemaker-training-toolkit) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让任意 Docker 容器接入 SageMaker 训练的 Python 工具库**
 
@@ -11,7 +11,7 @@ AWS 官方库，可将训练脚本与依赖封装进 Docker 容器并使其兼�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

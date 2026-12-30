@@ -1,6 +1,6 @@
 # VeryMath/VeryMath-textbook-copilot
 
-⭐ 21 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/VeryMath/VeryMath-textbook-copilot) · 组织维护 · 中文 README
+⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/VeryMath/VeryMath-textbook-copilot) · 组织维护 · 中文 README
 
 **个人部署的教材学习工作台，与 Copilot 对话生成讲解与课件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "VeryMath/VeryMath-textbook-copilot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-30 22（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Coff0xc/catchclaw
 
-⭐ 35 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Coff0xc/catchclaw) · [官网](https://github.com/Coff0xc/catchclaw) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **企业 AI agent 风险核查工作台：审计暴露面、授权与修复**
 
@@ -11,7 +11,7 @@ Go 编写的本地工作台，围绕 AI 部署建立案例（case）：核查运
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

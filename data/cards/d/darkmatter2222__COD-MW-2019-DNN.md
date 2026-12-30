@@ -1,6 +1,6 @@
 # darkmatter2222/COD-MW-2019-DNN
 
-⭐ 82 · Python · GPL-3.0 · 推送 2026-09-13 · [GitHub](https://github.com/darkmatter2222/COD-MW-2019-DNN) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **检测 COD 屏幕中敌人的神经网络模型与训练脚本集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

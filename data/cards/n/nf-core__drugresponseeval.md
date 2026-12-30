@@ -1,6 +1,6 @@
 # nf-core/drugresponseeval
 
-⭐ 32 · Nextflow · MIT · 推送 2026-12-07 · [GitHub](https://github.com/nf-core/drugresponseeval) · [官网](https://nf-co.re/drugresponseeval) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为研究者提供药物响应预测模型的标准化评估流程**
 
@@ -11,7 +11,7 @@ DrEval 由 drevalpy PyPI 包与 Nextflow 流水线两部分组成，用于以统
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

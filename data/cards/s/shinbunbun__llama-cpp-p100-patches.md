@@ -1,6 +1,6 @@
 # shinbunbun/llama-cpp-p100-patches
 
-⭐ 74 · Nix · MIT · 推送 2026-12-27 · [GitHub](https://github.com/shinbunbun/llama-cpp-p100-patches) · 个人维护
+⭐ 74 · Nix · MIT · 推送 2026-12-29 · [GitHub](https://github.com/shinbunbun/llama-cpp-p100-patches) · 个人维护
 
 **面向 Tesla P100 的 llama.cpp CUDA 性能补丁集（63 个）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shinbunbun/llama-cpp-p100-patches 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-30"]
     y-axis "stars" 67 --> 75
     line [69, 68, 69, 70, 71, 72, 73, 74, 74]
 ```
 
-2026-11-30 69 → 2026-12-29 74（+5）
+2026-12-01 69 → 2026-12-30 74（+5）
 
 
 ---

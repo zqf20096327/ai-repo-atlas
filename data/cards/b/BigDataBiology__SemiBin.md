@@ -1,6 +1,6 @@
 # BigDataBiology/SemiBin
 
-⭐ 178 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/BigDataBiology/SemiBin) · [官网](https://semibin.rtfd.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给微生物组科研者做宏基因组 binning 的深度学习命令行工具**
 
@@ -11,7 +11,7 @@ SemiBin 是用于宏基因组 binning 的命令行工具，基于自监督深度
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

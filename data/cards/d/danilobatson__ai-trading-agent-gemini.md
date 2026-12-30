@@ -1,6 +1,6 @@
 # danilobatson/ai-trading-agent-gemini
 
-⭐ 544 · TypeScript · 推送 2026-01-05 · [GitHub](https://github.com/danilobatson/ai-trading-agent-gemini) · [官网](https://ai-trading-agent-gemini.vercel.app/) · 个人维护
+⭐ 545 · TypeScript · 推送 2026-01-05 · [GitHub](https://github.com/danilobatson/ai-trading-agent-gemini) · [官网](https://ai-trading-agent-gemini.vercel.app/) · 个人维护
 
 **将社交媒体情绪转为加密货币交易信号的 AI Agent 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "danilobatson/ai-trading-agent-gemini 星数(近 12 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 524 --> 545
-    line [526, 525, 526, 530, 533, 538, 539, 540, 541, 543, 544, 544]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 523 --> 547
+    line [526, 525, 526, 530, 533, 538, 539, 540, 541, 543, 544, 545]
 ```
 
-2026-11-30 526 → 2026-12-29 544（+18）
+2026-12-01 526 → 2026-12-30 545（+19）
 
 
 ---

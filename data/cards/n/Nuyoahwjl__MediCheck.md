@@ -1,6 +1,6 @@
 # Nuyoahwjl/MediCheck
 
-⭐ 36 · Python · 推送 2026-05-26 · [GitHub](https://github.com/Nuyoahwjl/MediCheck) · [官网](https://medicheck01.streamlit.app) · 个人维护
+⭐ 37 · Python · 推送 2026-05-26 · [GitHub](https://github.com/Nuyoahwjl/MediCheck) · [官网](https://medicheck01.streamlit.app) · 个人维护
 
 **面向用户的多 Agent RAG 体检套餐推荐系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nuyoahwjl/MediCheck 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
     y-axis "stars" 35 --> 38
-    line [37, 36, 36]
+    line [37, 36, 37]
 ```
 
-2026-11-30 37 → 2026-12-29 36（-1）
+2026-12-01 37 → 2026-12-30 37（+0）
 
 
 ---

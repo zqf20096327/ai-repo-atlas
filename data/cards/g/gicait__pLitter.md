@@ -1,6 +1,6 @@
 # gicait/pLitter
 
-⭐ 48 · Jupyter Notebook · 推送 2026-04-07 · [GitHub](https://github.com/gicait/pLitter) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向街面与河流塑料垃圾检测的数据集与预训练模型项目**
 

@@ -1,6 +1,6 @@
 # MaraniMatias/codereview.nvim
 
-⭐ 10 · Lua · MIT · 推送 2026-09-13 · [GitHub](https://github.com/MaraniMatias/codereview.nvim) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Neovim 内对 git diff 做行内代码评审并导出 Markdown**
 
@@ -11,7 +11,7 @@ Neovim 插件，在编辑器内以双栏（资源管理器+diff）形式查看�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

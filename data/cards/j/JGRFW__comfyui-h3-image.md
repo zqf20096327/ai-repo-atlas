@@ -1,6 +1,6 @@
 # JGRFW/comfyui-h3-image
 
-⭐ 10 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/JGRFW/comfyui-h3-image) · [官网](https://huggingface.co/PrunaAI/p-h3-image-comfy) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **ComfyUI 用户封装 MiniMax H3 文生图/图片编辑工作流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

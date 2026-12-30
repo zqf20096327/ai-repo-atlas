@@ -1,6 +1,6 @@
 # boromat/polanon
 
-⭐ 45 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/boromat/polanon) · [官网](https://boromat.pl/polanon/) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/boromat/polanon) · [官网](https://boromat.pl/polanon/) · 个人维护
 
 **波兰语优先的 LLM 调用可逆 PII 掩码库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "boromat/polanon 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-09", "2026-12-17", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-09", "2026-12-17", "2026-12-25", "2026-12-30"]
     y-axis "stars" 42 --> 46
     line [43, 44, 43, 44, 45, 45]
 ```
 
-2026-11-30 43 → 2026-12-29 45（+2）
+2026-12-01 43 → 2026-12-30 45（+2）
 
 
 ---

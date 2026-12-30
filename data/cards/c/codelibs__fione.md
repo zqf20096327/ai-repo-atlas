@@ -1,6 +1,6 @@
 # codelibs/fione
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/codelibs/fione) · [官网](https://fione.codelibs.org/) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/codelibs/fione) · [官网](https://fione.codelibs.org/) · 组织维护
 
 **自托管 AutoML 服务器：从表格/文档/图像训练模型供 AI 工具预测**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "codelibs/fione 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-30 17（+0）
 
 
 ---

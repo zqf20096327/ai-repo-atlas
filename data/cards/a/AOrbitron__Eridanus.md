@@ -1,6 +1,6 @@
 # AOrbitron/Eridanus
 
-⭐ 226 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/AOrbitron/Eridanus) · [官网](https://eridanus-doc.vercel.app) · 个人维护 · 中文 README
+⭐ 226 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/AOrbitron/Eridanus) · [官网](https://eridanus-doc.vercel.app) · 个人维护 · 中文 README
 
 **面向QQ等平台的OneBot协议多功能bot框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AOrbitron/Eridanus 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-19", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-19", "2026-12-26", "2026-12-30"]
     y-axis "stars" 218 --> 227
     line [219, 220, 225, 226, 225, 226, 226]
 ```
 
-2026-11-30 219 → 2026-12-29 226（+7）
+2026-12-01 219 → 2026-12-30 226（+7）
 
 
 ---

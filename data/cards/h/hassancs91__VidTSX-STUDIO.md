@@ -1,6 +1,6 @@
 # hassancs91/VidTSX-STUDIO
 
-⭐ 23 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/hassancs91/VidTSX-STUDIO) · [官网](https://vidtsx.com) · 个人维护
+⭐ 26 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/hassancs91/VidTSX-STUDIO) · [官网](https://vidtsx.com) · 个人维护
 
 **Windows 本地优先 AI 视频工作室：AI 助手剪辑口播视频并生成动效**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hassancs91/VidTSX-STUDIO 星数(近 8 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 10 --> 24
-    line [11, 12, 15, 16, 20, 22, 23, 23]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 10 --> 27
+    line [11, 12, 15, 16, 20, 22, 23, 26]
 ```
 
-2026-12-17 11 → 2026-12-29 23（+12）
+2026-12-17 11 → 2026-12-30 26（+15）
 
 
 ---

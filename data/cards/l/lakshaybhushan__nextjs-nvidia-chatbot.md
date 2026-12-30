@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lakshaybhushan/nextjs-nvidia-chatbot 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-12", "2026-12-30"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-12 14 → 2026-12-29 14（+0）
+2026-12-12 14 → 2026-12-30 14（+0）
 
 
 ---

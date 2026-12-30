@@ -1,6 +1,6 @@
 # JeffFessler/book-la-demo
 
-⭐ 84 · HTML · NOASSERTION · 推送 2026-10-29 · [GitHub](https://github.com/JeffFessler/book-la-demo) · [官网](https://jefffessler.github.io/book-la-demo/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **《线性代数》教材配套 Julia 演示代码库**
 
@@ -11,7 +11,7 @@ Jeff Fessler 与 Raj Nadakuditi（密歇根大学）所著《Linear Algebra for 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

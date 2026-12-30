@@ -1,6 +1,6 @@
 # AnnaVi11arrea1/job_seeker
 
-⭐ 80 · JavaScript · 推送 2026-07-12 · [GitHub](https://github.com/AnnaVi11arrea1/job_seeker) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 AI 帮求职者跟踪与按简历匹配排序职位的 Chrome 扩展**
 

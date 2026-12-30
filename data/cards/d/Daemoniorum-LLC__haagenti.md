@@ -1,6 +1,6 @@
 # Daemoniorum-LLC/haagenti
 
-⭐ 24 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Daemoniorum-LLC/haagenti) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让消费级 GPU 运行 70B 模型推理的 Rust 压缩库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |

@@ -1,6 +1,6 @@
 # rlcode/reinforcement-learning
 
-⭐ 3,680 · Python · MIT · 推送 2026-06-12 · [GitHub](https://github.com/rlcode/reinforcement-learning) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **极简强化学习算法示例集：一算法一文件，从基础到深度 RL**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

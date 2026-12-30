@@ -1,6 +1,6 @@
 # genular/pandora
 
-⭐ 141 · Vue · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/genular/pandora) · [官网](https://atomic-lab.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **生物医学研究人员的机器学习数据分析平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

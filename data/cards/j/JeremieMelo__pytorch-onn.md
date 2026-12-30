@@ -1,6 +1,6 @@
 # JeremieMelo/pytorch-onn
 
-⭐ 338 · Python · MIT · 推送 2026-01-13 · [GitHub](https://github.com/JeremieMelo/pytorch-onn) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **光子神经网络仿真与协同设计的 PyTorch 库，面向光子 AI 研究者**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

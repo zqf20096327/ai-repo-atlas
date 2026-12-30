@@ -1,6 +1,6 @@
 # qdrant/workshop-improving-r-in-rag
 
-⭐ 11 · Jupyter Notebook · 推送 2026-06-23 · [GitHub](https://github.com/qdrant/workshop-improving-r-in-rag) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Qdrant 检索增强实操工坊：用 HackerNews 数据优化 RAG 的检索环节**
 

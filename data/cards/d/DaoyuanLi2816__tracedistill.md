@@ -1,6 +1,6 @@
 # DaoyuanLi2816/tracedistill
 
-⭐ 85 · Python · MIT · 推送 2026-07-27 · [GitHub](https://github.com/DaoyuanLi2816/tracedistill) · 个人维护
+⭐ 85 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/DaoyuanLi2816/tracedistill) · 个人维护
 
 **把教师思维链蒸馏成 LoRA 适配器的两阶段训练库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DaoyuanLi2816/tracedistill 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 84 --> 86
     line [85, 85]
 ```
 
-2026-11-30 85 → 2026-12-29 85（+0）
+2026-12-01 85 → 2026-12-30 85（+0）
 
 
 ---

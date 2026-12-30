@@ -1,6 +1,6 @@
 # Blackman99/agent-feishu-channel
 
-⭐ 44 · TypeScript · MIT · 推送 2026-09-13 · [GitHub](https://github.com/Blackman99/agent-feishu-channel) · [官网](https://blackman99.github.io/agent-feishu-channel/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把 Claude/Codex 编码代理会话接入飞书群聊的桥接服务**
 
@@ -11,7 +11,7 @@ Node.js/TypeScript 编写的桥接程序：通过 WebSocket 连接飞书机器�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

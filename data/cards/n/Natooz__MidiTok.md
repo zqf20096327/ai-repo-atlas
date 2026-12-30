@@ -1,6 +1,6 @@
 # Natooz/MidiTok
 
-⭐ 915 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Natooz/MidiTok) · [官网](https://miditok.readthedocs.io/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向深度学习的 MIDI/符号音乐分词 Python 库**
 
@@ -11,7 +11,7 @@ Python 库，将 MIDI 与 abc 文件转换为可输入 Transformer 等模型的 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

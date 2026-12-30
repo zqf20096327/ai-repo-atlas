@@ -1,6 +1,6 @@
 # Vidhi1290/Medical-Image-Segmentation-Deep-Learning-Project
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Vidhi1290/Medical-Image-Segmentation-Deep-Learning-Project) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Unet++ 的结肠镜息肉图像分割学习项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

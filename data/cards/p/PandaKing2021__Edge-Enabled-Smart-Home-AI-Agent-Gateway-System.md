@@ -1,6 +1,6 @@
 # PandaKing2021/Edge-Enabled-Smart-Home-AI-Agent-Gateway-System
 
-⭐ 16 · Python · MIT · 推送 2026-04-19 · [GitHub](https://github.com/PandaKing2021/Edge-Enabled-Smart-Home-AI-Agent-Gateway-System) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **边缘计算智能家居网关：对话式 AI Agent 编排控制设备**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

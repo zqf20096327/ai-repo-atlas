@@ -1,6 +1,6 @@
 # harshildarji/Machine-Learning
 
-⭐ 17 · Jupyter Notebook · 推送 2026-11-14 · [GitHub](https://github.com/harshildarji/Machine-Learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习练习集：Jupyter notebook 实现的分类/识别/预测教程合集**
 

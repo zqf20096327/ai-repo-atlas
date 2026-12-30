@@ -1,6 +1,6 @@
 # pulseaiclub/phi
 
-⭐ 1,075 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pulseaiclub/phi) · [官网](https://usephiagent.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **终端里的轻量 AI 编程 agent，含子 agent 与 MCP**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

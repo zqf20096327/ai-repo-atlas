@@ -1,6 +1,6 @@
 # alexturkey/ozel-uzak-masaustu
 
-⭐ 57 · PowerShell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/alexturkey/ozel-uzak-masaustu) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向非开发者的 AI agent 引导 Windows 远程桌面搭建教程与脚本**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # AvanishSalunke/JARVIS
 
-⭐ 13 · Python · 推送 2026-08-03 · [GitHub](https://github.com/AvanishSalunke/JARVIS) · [官网](https://jarvis-byte-me.vercel.app/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多模态 AI 桌面助手：语音/图像交互并本地操控系统**
 

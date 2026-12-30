@@ -1,6 +1,6 @@
 # botAGI/AGmind-macos
 
-⭐ 17 · Shell · Apache-2.0 · 推送 2026-03-24 · [GitHub](https://github.com/botAGI/AGmind-macos) · [官网](https://agmind.dev/macos/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 一键安装本地 AI/RAG 全栈的安装器**
 
@@ -11,7 +11,7 @@ Bash 编写的 macOS 一键安装脚本：通过 9 个阶段部署 Dify、Open W
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # AbdullahShiraz/AYUCARE
 
-⭐ 18 · Jupyter Notebook · 推送 2026-12-24 · [GitHub](https://github.com/AbdullahShiraz/AYUCARE) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **症状预测疾病并推荐阿育吠陀药物的 Flask Web 应用**
 

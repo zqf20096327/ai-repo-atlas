@@ -1,6 +1,6 @@
 # p-svacha/ProceduralTextGeneration
 
-⭐ 14 · ASP.NET · 推送 2026-11-26 · [GitHub](https://github.com/p-svacha/ProceduralTextGeneration) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Unity 程序化词名生成工具：用 Markov 链/CNN 生成虚构词汇**
 

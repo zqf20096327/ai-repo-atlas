@@ -1,6 +1,6 @@
 # cxingyue/adaptive-rag-commerce
 
-⭐ 3 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/cxingyue/adaptive-rag-commerce) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/cxingyue/adaptive-rag-commerce) · 个人维护 · 中文 README
 
 **按问题复杂度路由检索策略的多智能体 RAG 电商客服系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cxingyue/adaptive-rag-commerce 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-29 3（+0）
+2026-12-27 3 → 2026-12-30 3（+0）
 
 
 ---

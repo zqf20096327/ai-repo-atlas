@@ -1,6 +1,6 @@
 # asavinov/machine-learning-and-data-processing
 
-⭐ 33 · 推送 2026-10-02 · [GitHub](https://github.com/asavinov/machine-learning-and-data-processing) · [官网](https://linkedin.com/in/alexandrsavinov/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习与数据处理的资源链接清单**
 

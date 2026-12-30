@@ -1,6 +1,6 @@
 # lirenhao1997/ToolRM
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-01-14 · [GitHub](https://github.com/lirenhao1997/ToolRM) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向 agent 工具调用的奖励模型族及配套数据与基准**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

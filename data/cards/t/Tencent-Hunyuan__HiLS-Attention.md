@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HiLS-Attention
 
-⭐ 155 · Python · 推送 2026-12-04 · [GitHub](https://github.com/Tencent-Hunyuan/HiLS-Attention) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向长上下文建模的分层稀疏注意力官方论文代码**
 

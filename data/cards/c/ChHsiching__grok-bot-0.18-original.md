@@ -1,6 +1,6 @@
 # ChHsiching/grok-bot-0.18-original
 
-⭐ 56 · JavaScript · 推送 2026-08-30 · [GitHub](https://github.com/ChHsiching/grok-bot-0.18-original) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Grok Bot 0.18.0 运行时代码的非官方归档与逐模块切分**
 

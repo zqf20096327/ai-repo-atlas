@@ -1,6 +1,6 @@
 # nengo/nengo-dl
 
-⭐ 95 · Python · NOASSERTION · 推送 2026-08-02 · [GitHub](https://github.com/nengo/nengo-dl) · [官网](https://www.nengo.ai/nengo-dl) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 TensorFlow 的 Nengo 脉冲神经网络模拟器与训练工具**
 
@@ -11,7 +11,7 @@ NengoDL 是 Nengo 神经网络模型的模拟器，底层使用 TensorFlow 执�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

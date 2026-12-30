@@ -1,6 +1,6 @@
 # ftooling/vertical-template
 
-⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ftooling/vertical-template) · [官网](https://ftooling.dev/) · 组织维护
+⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/ftooling/vertical-template) · [官网](https://ftooling.dev/) · 组织维护
 
 **为 fcode 生成声明式 v2 vertical pack 与 MCP 服务的模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ftooling/vertical-template 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-26 11 → 2026-12-29 11（+0）
+2026-12-26 11 → 2026-12-30 11（+0）
 
 
 ---

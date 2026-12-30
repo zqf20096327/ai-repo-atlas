@@ -1,6 +1,6 @@
 # ersilia-os/zaira-chem-v1
 
-⭐ 47 · Python · GPL-3.0 · 推送 2026-07-07 · [GitHub](https://github.com/ersilia-os/zaira-chem-v1) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **化学结构的自动机器学习 (Q)SAR 建模库（已归档版本）**
 
@@ -11,7 +11,7 @@ Ersilia 系列工具中面向生物医学问题的自动化机器学习库，本
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # arizqi/cpubrrr
 
-⭐ 57 · Rust · Apache-2.0 · 推送 2026-08-11 · [GitHub](https://github.com/arizqi/cpubrrr) · 个人维护
+⭐ 58 · Rust · Apache-2.0 · 推送 2026-08-11 · [GitHub](https://github.com/arizqi/cpubrrr) · 个人维护
 
 **Apple 芯片 CPU 上的 MoE 模型推理研究运行时（Rust）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arizqi/cpubrrr 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 56 --> 58
-    line [57, 57]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 56 --> 59
+    line [57, 58]
 ```
 
-2026-11-30 57 → 2026-12-29 57（+0）
+2026-12-01 57 → 2026-12-30 58（+1）
 
 
 ---

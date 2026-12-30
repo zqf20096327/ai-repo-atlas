@@ -1,6 +1,6 @@
 # PaddlePaddle/PassNet
 
-⭐ 16 · 推送 2026-06-01 · [GitHub](https://github.com/PaddlePaddle/PassNet) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **LLM Agent 自动生成 GPU 编译优化 Pass 的系统与评测基准**
 

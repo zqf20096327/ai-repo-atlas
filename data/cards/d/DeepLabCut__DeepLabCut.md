@@ -1,6 +1,6 @@
 # DeepLabCut/DeepLabCut
 
-⭐ 5,888 · Python · LGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/DeepLabCut/DeepLabCut) · [官网](http://deeplabcut.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向动物行为学研究的无标记姿态估计工具箱**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | LGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

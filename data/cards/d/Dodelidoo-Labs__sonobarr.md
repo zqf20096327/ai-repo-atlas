@@ -1,6 +1,6 @@
 # Dodelidoo-Labs/sonobarr
 
-⭐ 382 · Python · MIT · 推送 2026-09-09 · [GitHub](https://github.com/Dodelidoo-Labs/sonobarr) · 组织维护
+⭐ 383 · Python · MIT · 推送 2026-09-09 · [GitHub](https://github.com/Dodelidoo-Labs/sonobarr) · 组织维护
 
 **面向 Lidarr 用户的音乐发现自托管 Web 应用**
 
@@ -45,12 +45,12 @@ Flask + Socket.IO 自托管应用：读取 Lidarr 曲库中的艺人，调用 La
 ```mermaid
 xychart-beta
     title "Dodelidoo-Labs/sonobarr 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 379 --> 383
-    line [381, 380, 381, 382, 382]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 379 --> 384
+    line [381, 380, 381, 382, 383]
 ```
 
-2026-11-30 381 → 2026-12-29 382（+1）
+2026-12-01 381 → 2026-12-30 383（+2）
 
 
 ---

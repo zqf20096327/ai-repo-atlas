@@ -1,6 +1,6 @@
 # yuanzui0728/Enclave
 
-⭐ 200 · TypeScript · MIT · 推送 2026-06-26 · [GitHub](https://github.com/yuanzui0728/Enclave) · [官网](http://enclaveai.top/) · 个人维护 · 中文 README
+⭐ 201 · TypeScript · MIT · 推送 2026-06-26 · [GitHub](https://github.com/yuanzui0728/Enclave) · [官网](http://enclaveai.top/) · 个人维护 · 中文 README
 
 **自部署的 AI 私人助手世界：AI 角色社交+知识库+代办**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yuanzui0728/Enclave 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 198 --> 201
-    line [199, 200, 200]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    y-axis "stars" 198 --> 202
+    line [199, 200, 201]
 ```
 
-2026-11-30 199 → 2026-12-29 200（+1）
+2026-12-01 199 → 2026-12-30 201（+2）
 
 
 ---

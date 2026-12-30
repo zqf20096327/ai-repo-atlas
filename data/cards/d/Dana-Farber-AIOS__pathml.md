@@ -1,6 +1,6 @@
 # Dana-Farber-AIOS/pathml
 
-⭐ 470 · Python · GPL-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/Dana-Farber-AIOS/pathml) · [官网](https://pathml.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向研究者的计算病理学工具包：全切片图像分析与建模**
 
@@ -11,7 +11,7 @@ Dana-Farber 维护的开源 Python 研究工具包，目标是降低数字病理
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | GPL-2.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

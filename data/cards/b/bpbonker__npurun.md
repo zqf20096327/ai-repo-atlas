@@ -1,6 +1,6 @@
 # bpbonker/npurun
 
-⭐ 38 · Rust · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/bpbonker/npurun) · [官网](https://github.com/bpbonker/hexrun) · 个人维护
+⭐ 39 · Rust · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/bpbonker/npurun) · [官网](https://github.com/bpbonker/hexrun) · 个人维护
 
 **面向骁龙 X 系列 Windows-on-ARM 笔记本的 NPU 本地 LLM 运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bpbonker/npurun 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 36 --> 39
-    line [37, 38, 38]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 36 --> 40
+    line [37, 38, 39]
 ```
 
-2026-11-30 37 → 2026-12-29 38（+1）
+2026-12-01 37 → 2026-12-30 39（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # liushuangls/go-anthropic
 
-⭐ 176 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/liushuangls/go-anthropic) · 个人维护
+⭐ 176 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/liushuangls/go-anthropic) · 个人维护
 
 **非官方 Anthropic Claude API 的 Go 语言 SDK 封装库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liushuangls/go-anthropic 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-30"]
     y-axis "stars" 175 --> 178
     line [177, 176, 176]
 ```
 
-2026-11-30 177 → 2026-12-29 176（-1）
+2026-12-01 177 → 2026-12-30 176（-1）
 
 
 ---

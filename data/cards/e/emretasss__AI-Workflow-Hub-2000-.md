@@ -1,6 +1,6 @@
 # emretasss/AI-Workflow-Hub-2000-
 
-⭐ 328 · 推送 2026-07-17 · [GitHub](https://github.com/emretasss/AI-Workflow-Hub-2000-) · [官网](https://ai-workflow-hub-flax.vercel.app/) · 个人维护
+⭐ 329 · 推送 2026-07-17 · [GitHub](https://github.com/emretasss/AI-Workflow-Hub-2000-) · [官网](https://ai-workflow-hub-flax.vercel.app/) · 个人维护
 
 **2000+ 免费 N8N AI 自动化工作流模板合集，可复制导入使用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "emretasss/AI-Workflow-Hub-2000- 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-13", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 323 --> 329
-    line [324, 326, 327, 328, 328]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-13", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 323 --> 330
+    line [324, 326, 327, 328, 329]
 ```
 
-2026-11-30 324 → 2026-12-29 328（+4）
+2026-12-01 324 → 2026-12-30 329（+5）
 
 
 ---

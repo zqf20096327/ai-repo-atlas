@@ -1,6 +1,6 @@
 # zeekk0/OpenAmika
 
-⭐ 934 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/zeekk0/OpenAmika) · [官网](https://www.mekahime.com/openamika) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **开源 AI 伴侣 Amika：Live2D 形象+实时语音+长期记忆，供个人本地运行**
 
@@ -11,7 +11,7 @@ MekaHime 的 AI 伴侣 Amika 的开源版本：提供 Live2D 虚拟形象、实�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

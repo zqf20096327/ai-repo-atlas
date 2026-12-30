@@ -1,6 +1,6 @@
 # RGU-Computing/clood
 
-⭐ 17 · Python · 推送 2026-05-01 · [GitHub](https://github.com/RGU-Computing/clood) · [官网](http://cloodcbr.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的微服务化案例推理（CBR）系统框架**
 

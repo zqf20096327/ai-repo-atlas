@@ -1,6 +1,6 @@
 # MerkyorLynn/Lynn
 
-⭐ 72 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/MerkyorLynn/Lynn) · [官网](https://download.merkyorlynn.com/download.html) · 个人维护 · 中文 README
+⭐ 73 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/MerkyorLynn/Lynn) · [官网](https://download.merkyorlynn.com/download.html) · 个人维护 · 中文 README
 
 **开源桌面 AI Agent 与 CLI：对话完成任务并留长期记忆**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MerkyorLynn/Lynn 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-30"]
     y-axis "stars" 71 --> 74
-    line [73, 72, 72]
+    line [73, 72, 73]
 ```
 
-2026-11-30 73 → 2026-12-29 72（-1）
+2026-12-01 73 → 2026-12-30 73（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # gd-vae/gd-vae
 
-⭐ 37 · TeX · GPL-2.0 · 推送 2026-04-25 · [GitHub](https://github.com/gd-vae/gd-vae) · [官网](https://web.atzberger.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **学习非线性动力学嵌入的几何动态变分自编码器库**
 
@@ -11,7 +11,7 @@ GD-VAEs（Geometric Dynamic Variational Autoencoders）是一套面向非线性�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-2.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Devinterview-io/explainable-ai-interview-questions
 
-⭐ 11 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/explainable-ai-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **可解释 AI（XAI）面试问答集，面向 ML/数据科学求职者**
 

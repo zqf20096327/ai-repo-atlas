@@ -1,6 +1,6 @@
 # stepfun-ai/gelab-zero
 
-⭐ 2,307 · Python · MIT · 推送 2026-05-11 · [GitHub](https://github.com/stepfun-ai/gelab-zero) · [官网](https://opengelab.github.io/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **开源 GUI Agent：4B 手机操作模型加本地推理工程设施**
 
@@ -11,7 +11,7 @@ StepFun GELab 团队开源的 GUI Agent 方案，包含可在消费级硬件本�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

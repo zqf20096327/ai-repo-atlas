@@ -1,6 +1,6 @@
 # pritampanda15/PandaDock
 
-⭐ 107 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/pritampanda15/PandaDock) · [官网](https://www.biorxiv.org/content/10.64898/2026.08.19.745667v1) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向药物研究者的分子对接工具套件，带 GNN 亲和力打分**
 
@@ -11,7 +11,7 @@ PandaDock 是一个分子对接套件，将柔性配体构象搜索（逐键采�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

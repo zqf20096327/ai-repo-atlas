@@ -1,6 +1,6 @@
 # arplaboratory/STHN
 
-⭐ 88 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/arplaboratory/STHN) · [官网](https://xjh19971.github.io/STHN/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **无人机热红外与卫星影像单应性估计的研究实现库**
 
@@ -11,7 +11,7 @@ RA-L 2024 论文 STHN 的官方代码库，提供深度单应性估计模型的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # christinevall/ds-base-ui
 
-⭐ 24 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/christinevall/ds-base-ui) · [官网](https://christinevall.github.io/ds-base-ui/) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/christinevall/ds-base-ui) · [官网](https://christinevall.github.io/ds-base-ui/) · 个人维护
 
 **供设计师学习 AI 设计系统工作流的教学型设计系统仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "christinevall/ds-base-ui 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-18", "2026-12-30"]
     y-axis "stars" 21 --> 25
     line [22, 23, 24, 24]
 ```
 
-2026-11-30 22 → 2026-12-29 24（+2）
+2026-12-01 22 → 2026-12-30 24（+2）
 
 
 ---

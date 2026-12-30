@@ -1,6 +1,6 @@
 # debnsuma/ray-for-developers
 
-⭐ 32 · Jupyter Notebook · 推送 2026-02-12 · [GitHub](https://github.com/debnsuma/ray-for-developers) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Ray 分布式 AI 开发的实践教程仓库（训练/数据/推理/RL）**
 

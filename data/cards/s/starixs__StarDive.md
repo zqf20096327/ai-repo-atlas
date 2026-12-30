@@ -1,6 +1,6 @@
 # starixs/StarDive
 
-⭐ 1,031 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/starixs/StarDive) · [官网](https://starixs.github.io/StarDive/) · 组织维护 · 中文 README
+⭐ 1,416 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/starixs/StarDive) · [官网](https://starixs.github.io/StarDive/) · 组织维护 · 中文 README
 
 **给 macOS/Windows 用户的中中文语音桌面控制 Agent，可用自有密钥或本地模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "starixs/StarDive 星数(近 9 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 0 --> 1129
-    line [49, 87, 283, 539, 708, 810, 922, 1031, 1031]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 0 --> 1552
+    line [49, 87, 283, 539, 708, 810, 922, 1031, 1416]
 ```
 
-2026-12-21 49 → 2026-12-29 1,031（+982）
+2026-12-21 49 → 2026-12-30 1,416（+1,367）
 
 
 ---

@@ -1,6 +1,6 @@
 # ngageoint/hootenanny
 
-⭐ 399 · JavaScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ngageoint/hootenanny) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **将多源地图合并为单一无缝地图的地理数据融合工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

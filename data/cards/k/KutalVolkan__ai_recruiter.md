@@ -1,6 +1,6 @@
 # KutalVolkan/ai_recruiter
 
-⭐ 12 · Python · 推送 2026-06-16 · [GitHub](https://github.com/KutalVolkan/ai_recruiter) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **演示 RAG 简历匹配系统 XPIA 漏洞的测试管线**
 

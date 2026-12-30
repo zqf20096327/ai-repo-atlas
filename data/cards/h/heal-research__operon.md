@@ -1,6 +1,6 @@
 # heal-research/operon
 
-⭐ 231 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/heal-research/operon) · [官网](https://operongp.readthedocs.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **C++ 符号回归框架：用遗传编程搜索数学表达式模型**
 
@@ -11,7 +11,7 @@ Operon 是一个 C++ 符号回归框架，以遗传编程演化表达式树种�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # brunocampos01/allstate-claims-severity
 
-⭐ 10 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/brunocampos01/allstate-claims-severity) · [官网](https://www.kaggle.com/c/allstate-claims-severity) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Udacity 机器学习纳米学位毕业项目的保险索赔严重度预测提案**
 
@@ -11,7 +11,7 @@ Udacity Machine Learning Engineer Nanodegree 课程的毕业项目（capstone pr
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

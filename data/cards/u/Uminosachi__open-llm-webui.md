@@ -1,6 +1,6 @@
 # Uminosachi/open-llm-webui
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Uminosachi/open-llm-webui) · 个人维护
+⭐ 48 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Uminosachi/open-llm-webui) · 个人维护
 
 **在浏览器本地运行紧凑型开源 LLM 与多模态模型的 WebUI**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "Uminosachi/open-llm-webui 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 46 --> 49
+    line [47, 48]
 ```
 
-2026-11-30 47 → 2026-12-29 47（+0）
+2026-12-01 47 → 2026-12-30 48（+1）
 
 
 ---

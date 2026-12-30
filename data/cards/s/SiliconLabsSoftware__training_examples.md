@@ -1,6 +1,6 @@
 # SiliconLabsSoftware/training_examples
 
-⭐ 31 · C · 推送 2026-05-12 · [GitHub](https://github.com/SiliconLabsSoftware/training_examples) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 IoT 开发者的 Silicon Labs 官方培训实验集**
 

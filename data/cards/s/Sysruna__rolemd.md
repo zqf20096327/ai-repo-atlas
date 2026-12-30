@@ -1,6 +1,6 @@
 # Sysruna/rolemd
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Sysruna/rolemd) · [官网](https://www.sysruna.com) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Sysruna/rolemd) · [官网](https://www.sysruna.com/oss/rolemd) · 组织维护
 
 **为 AI agent 提供可编译的角色定义与管辖护栏规范**
 
@@ -45,12 +45,12 @@ rolemd 定义 ROLE.md 开放规范：基于 ISCO-08 职业分类与 ISIC Rev.5 �
 ```mermaid
 xychart-beta
     title "Sysruna/rolemd 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-29 3（+0）
+2026-12-24 3 → 2026-12-30 3（+0）
 
 
 ---

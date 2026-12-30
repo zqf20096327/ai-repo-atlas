@@ -1,6 +1,6 @@
 # liuyao12/ConvNets-PDE-perspective
 
-⭐ 20 · Jupyter Notebook · MIT · 推送 2026-11-13 · [GitHub](https://github.com/liuyao12/ConvNets-PDE-perspective) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **研究者协作项目：从偏微分方程视角解释并改进卷积网络**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

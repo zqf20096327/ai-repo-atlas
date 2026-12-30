@@ -1,6 +1,6 @@
 # sangfor-aibuilder/aibuilder-json
 
-⭐ 28 · Python · NOASSERTION · 推送 2026-09-03 · [GitHub](https://github.com/sangfor-aibuilder/aibuilder-json) · [官网]( https://ecnrz718f2z4.feishu.cn/wiki/NE91w0DFfiqgaAkNwQUczefinje?from=from_copylink) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **将自然语言业务需求转换为 FastGPT 工作流 JSON 的技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

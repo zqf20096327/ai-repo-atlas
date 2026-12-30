@@ -1,6 +1,6 @@
 # aliyun/alibabacloud-dataworks-mcp-server
 
-⭐ 62 · TypeScript · Apache-2.0 · 推送 2026-06-16 · [GitHub](https://github.com/aliyun/alibabacloud-dataworks-mcp-server) · [官网](https://www.aliyun.com/product/bigdata/ide) · 组织维护 · 中文 README
+⭐ 63 · TypeScript · Apache-2.0 · 推送 2026-06-16 · [GitHub](https://github.com/aliyun/alibabacloud-dataworks-mcp-server) · [官网](https://www.aliyun.com/product/bigdata/ide) · 组织维护 · 中文 README
 
 **让 AI agent 通过 MCP 操作阿里云 DataWorks 的服务器**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "aliyun/alibabacloud-dataworks-mcp-server 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 59 --> 63
-    line [60, 61, 62, 62]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 59 --> 64
+    line [60, 61, 62, 63]
 ```
 
-2026-11-30 60 → 2026-12-29 62（+2）
+2026-12-01 60 → 2026-12-30 63（+3）
 
 
 ---

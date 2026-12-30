@@ -1,6 +1,6 @@
 # EthanChan050430/Saki-AI
 
-⭐ 11 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/EthanChan050430/Saki-AI) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/EthanChan050430/Saki-AI) · 个人维护 · 中文 README
 
 **开源本地优先的 AI Agent 个人工作区：代码/文件/研究一体 GUI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "EthanChan050430/Saki-AI 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # OSGeo/grass
 
-⭐ 1,217 · C · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/OSGeo/grass) · [官网](https://grass.osgeo.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **开源地理空间处理引擎：栅格/矢量分析与GIS桌面及地理处理**
 
@@ -11,7 +11,7 @@ GRASS（Geographic Resources Analysis Support System）是 OSGeo 托管、GPL �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

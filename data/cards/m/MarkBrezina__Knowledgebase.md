@@ -1,6 +1,6 @@
 # MarkBrezina/Knowledgebase
 
-⭐ 18 · R · 推送 2026-11-07 · [GitHub](https://github.com/MarkBrezina/Knowledgebase) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向量化金融学习者的跨学科资源笔记合集**
 

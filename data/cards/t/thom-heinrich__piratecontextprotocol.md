@@ -1,6 +1,6 @@
 # thom-heinrich/piratecontextprotocol
 
-⭐ 1,161 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/thom-heinrich/piratecontextprotocol) · [官网](https://pcp.cx/) · 个人维护
+⭐ 1,932 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/thom-heinrich/piratecontextprotocol) · [官网](https://pcp.cx/) · 个人维护
 
 **让用户用 HTTPS 链接向 AI agent 分享应用访问的开放协议**
 
@@ -47,12 +47,12 @@ PCP 是一个开放协议与参考服务器实现：应用所有者生成带权�
 ```mermaid
 xychart-beta
     title "thom-heinrich/piratecontextprotocol 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 398 --> 1230
-    line [467, 753, 887, 1050, 1161, 1161]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 321 --> 2078
+    line [467, 753, 887, 1050, 1161, 1932]
 ```
 
-2026-12-24 467 → 2026-12-29 1,161（+694）
+2026-12-24 467 → 2026-12-30 1,932（+1,465）
 
 
 ---

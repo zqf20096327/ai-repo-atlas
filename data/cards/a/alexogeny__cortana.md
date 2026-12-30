@@ -1,6 +1,6 @@
 # alexogeny/cortana
 
-⭐ 54 · Python · 推送 2026-06-22 · [GitHub](https://github.com/alexogeny/cortana) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给个人用户的 Python 语音 AI 助手库：Whisper 转写+GPT 对话+TTS 回答**
 

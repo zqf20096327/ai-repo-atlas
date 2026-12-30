@@ -1,6 +1,6 @@
 # noeira/noeira
 
-⭐ 14 · Mojo · MIT · 推送 2026-12-27 · [GitHub](https://github.com/noeira/noeira) · [官网](https://noeira.ai) · 组织维护
+⭐ 14 · Mojo · MIT · 推送 2026-12-29 · [GitHub](https://github.com/noeira/noeira) · [官网](https://noeira.ai) · 组织维护
 
 **纯 Mojo 实现的端到端物理 AI 全栈：仿真、学习到机器人部署**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "noeira/noeira 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-30 13 → 2026-12-29 14（+1）
+2026-12-01 13 → 2026-12-30 14（+1）
 
 
 ---

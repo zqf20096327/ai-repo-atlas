@@ -1,6 +1,6 @@
 # QuantGeekDev/mcp-framework
 
-⭐ 1,010 · TypeScript · MIT · 推送 2026-04-16 · [GitHub](https://github.com/QuantGeekDev/mcp-framework) · [官网](https://mcp-framework.com/) · 个人维护
+⭐ 1,011 · TypeScript · MIT · 推送 2026-04-16 · [GitHub](https://github.com/QuantGeekDev/mcp-framework) · [官网](https://mcp-framework.com/) · 个人维护
 
 **用 TypeScript 构建 MCP 服务器的开发框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "QuantGeekDev/mcp-framework 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-25", "2026-12-30"]
     y-axis "stars" 1006 --> 1012
-    line [1011, 1010, 1009, 1007, 1008, 1009, 1010, 1010]
+    line [1011, 1010, 1009, 1007, 1008, 1009, 1010, 1011]
 ```
 
-2026-11-30 1,011 → 2026-12-29 1,010（-1）
+2026-12-01 1,011 → 2026-12-30 1,011（+0）
 
 
 ---

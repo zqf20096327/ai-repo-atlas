@@ -1,6 +1,6 @@
 # rayanrsr/ml-project-template
 
-⭐ 10 · Python · 推送 2026-09-23 · [GitHub](https://github.com/rayanrsr/ml-project-template) · [官网](https://rayanramoul.github.io/ml-project-template/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 ML/DL 开发者的 PyTorch Lightning+Hydra 项目脚手架模板**
 

@@ -1,6 +1,6 @@
 # lkytal/PepNet
 
-⭐ 41 · Python · 推送 2026-06-10 · [GitHub](https://github.com/lkytal/PepNet) · [官网](https://denovo.predfull.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于全卷积神经网络的串联质谱从头肽测序模型**
 

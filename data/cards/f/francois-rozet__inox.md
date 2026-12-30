@@ -1,6 +1,6 @@
 # francois-rozet/inox
 
-⭐ 37 · Python · MIT · 推送 2026-06-13 · [GitHub](https://github.com/francois-rozet/inox) · [官网](https://inox.readthedocs.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **极简 JAX 神经网络库：PyTree 模块与提升变换**
 
@@ -11,7 +11,7 @@ Inox 是一个基于 JAX 的极简神经网络库，提供类 PyTorch 语法的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

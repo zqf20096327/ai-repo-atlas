@@ -1,6 +1,6 @@
 # Hermit-Ai-Labs/hermit-training
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Hermit-Ai-Labs/hermit-training) · [官网](https://hermit.my) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Hermit 钱包端上模型的训练数据、生成器与评测配方**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

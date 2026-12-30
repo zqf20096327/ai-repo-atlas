@@ -1,6 +1,6 @@
 # mkosir/typescript-style-guide
 
-⭐ 792 · TypeScript · MIT · 推送 2026-09-03 · [GitHub](https://github.com/mkosir/typescript-style-guide) · [官网](https://mkosir.github.io/typescript-style-guide/) · 个人维护
+⭐ 793 · TypeScript · MIT · 推送 2026-09-03 · [GitHub](https://github.com/mkosir/typescript-style-guide) · [官网](https://mkosir.github.io/typescript-style-guide/) · 个人维护
 
 **TypeScript 编码规范与可安装的 Agent Skill 集合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mkosir/typescript-style-guide 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-13", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 787 --> 793
-    line [788, 789, 790, 792, 792]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-13", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 787 --> 794
+    line [788, 789, 790, 792, 793]
 ```
 
-2026-11-30 788 → 2026-12-29 792（+4）
+2026-12-01 788 → 2026-12-30 793（+5）
 
 
 ---

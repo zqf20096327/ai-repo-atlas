@@ -1,6 +1,6 @@
 # mamawai/wtfibought
 
-⭐ 154 · Java · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/mamawai/wtfibought) · [官网](https://intro.wtfibought.com) · 个人维护 · 中文 README
+⭐ 156 · Java · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/mamawai/wtfibought) · [官网](https://intro.wtfibought.com) · 个人维护 · 中文 README
 
 **让 LLM 代理用虚拟资金交易真实行情、推理全程公开的竞技场**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mamawai/wtfibought 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-18", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 150 --> 155
-    line [151, 152, 153, 154, 154]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-18", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 150 --> 157
+    line [151, 152, 153, 154, 156]
 ```
 
-2026-11-30 151 → 2026-12-29 154（+3）
+2026-12-01 151 → 2026-12-30 156（+5）
 
 
 ---

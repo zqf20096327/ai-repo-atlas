@@ -1,6 +1,6 @@
 # ghimiredhikura/Complex-YOLOv3
 
-⭐ 200 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/ghimiredhikura/Complex-YOLOv3) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给研究者用 PyTorch 复现 Complex-YOLO 做 3D 点云目标检测**
 
@@ -11,7 +11,7 @@ Complex-YOLO 的非官方 PyTorch 实现：以 YOLOv3 为骨干、结合 LiDAR �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

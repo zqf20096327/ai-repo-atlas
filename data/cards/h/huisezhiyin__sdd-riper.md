@@ -1,6 +1,6 @@
 # huisezhiyin/sdd-riper
 
-⭐ 342 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/huisezhiyin/sdd-riper) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 agentic coding 提供检查点、审批与验证的控制平面**
 
@@ -11,7 +11,7 @@ SDD-RIPER 是一个仓库原生的 AI 编码代理 harness，由四个 skill 组
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # qingshui59/dsh-drama-board
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/qingshui59/dsh-drama-board) · [官网](https://qingshui59.github.io/dsh-drama-board/) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/qingshui59/dsh-drama-board) · [官网](https://qingshui59.github.io/dsh-drama-board/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的 AI 短剧制作插件：梗概到竖屏成片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qingshui59/dsh-drama-board 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-20 3 → 2026-12-29 3（+0）
+2026-12-20 3 → 2026-12-30 3（+0）
 
 
 ---

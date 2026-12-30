@@ -1,6 +1,6 @@
 # dluci8441-a11y/Klear
 
-⭐ 8 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/dluci8441-a11y/Klear) · [官网](https://dluci8441-a11y.github.io/Klear/) · 个人维护 · 中文 README
+⭐ 9 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/dluci8441-a11y/Klear) · [官网](https://dluci8441-a11y.github.io/Klear/) · 个人维护 · 中文 README
 
 **macOS 隐私优先清理工具：零永久删除、零 sudo、零后台进程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dluci8441-a11y/Klear 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8, 8]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 4 --> 10
+    line [5, 6, 7, 8, 9]
 ```
 
-2026-12-19 5 → 2026-12-29 8（+3）
+2026-12-19 5 → 2026-12-30 9（+4）
 
 
 ---

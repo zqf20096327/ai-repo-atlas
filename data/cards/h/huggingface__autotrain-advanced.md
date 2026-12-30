@@ -1,6 +1,6 @@
 # huggingface/autotrain-advanced
 
-⭐ 4,623 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/huggingface/autotrain-advanced) · [官网](https://huggingface.co/autotrain) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **无代码训练部署机器学习模型的工具，已停止维护**
 
@@ -11,7 +11,7 @@ HuggingFace 维护的无代码（no-code）模型训练工具：通过 UI 或 CL
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

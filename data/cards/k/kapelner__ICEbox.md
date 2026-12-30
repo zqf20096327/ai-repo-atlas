@@ -1,6 +1,6 @@
 # kapelner/ICEbox
 
-⭐ 36 · R · NOASSERTION · 推送 2026-09-03 · [GitHub](https://github.com/kapelner/ICEbox) · [官网](https://kapelner.github.io/ICEbox/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 包：为任意监督学习模型绘制 ICE 曲线与偏依赖图，做可解释性诊断**
 
@@ -11,7 +11,7 @@ R 语言模型解释工具包，针对任意监督学习算法拟合的模型，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | NOASSERTION |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Vivixiao980/ai-receipt
 
-⭐ 10 · HTML · 推送 2026-07-13 · [GitHub](https://github.com/Vivixiao980/ai-receipt) · [官网](https://today-not-wasted.vercel.app/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 AI 协作任务生成老板视角复盘小票的 Codex Skill**
 

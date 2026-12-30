@@ -1,6 +1,6 @@
 # pyg-team/pyg-lib
 
-⭐ 244 · C++ · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/pyg-team/pyg-lib) · [官网](https://pyg-lib.readthedocs.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PyG 的底层图神经网络算子库，供 PyTorch 用户构建 GNN**
 
@@ -11,7 +11,7 @@ pyg-lib 是 PyG（PyTorch Geometric）体系的底层图神经网络算子库，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

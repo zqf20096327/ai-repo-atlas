@@ -1,6 +1,6 @@
 # huggingface/trending-deploy
 
-⭐ 12 · Python · 推送 2026-12-23 · [GitHub](https://github.com/huggingface/trending-deploy) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在预算内挑选最优模型子集部署的 0/1 背包优化工具**
 

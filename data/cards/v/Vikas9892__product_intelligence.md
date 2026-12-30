@@ -1,6 +1,6 @@
 # Vikas9892/product_intelligence
 
-⭐ 10 · Python · 推送 2026-10-08 · [GitHub](https://github.com/Vikas9892/product_intelligence) · [官网](https://youtu.be/VIphj8Worjw) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多模态商品编目平台：图+文嵌入入库、查重、检索与可解释定价**
 

@@ -46,12 +46,12 @@ Chronicle 是 SwiftUI 编写的 macOS 原生桌面应用，直接读取 Claude C
 ```mermaid
 xychart-beta
     title "josephyaduvanshi/claude-history-manager 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-30 48 → 2026-12-29 48（+0）
+2026-12-01 48 → 2026-12-30 48（+0）
 
 
 ---

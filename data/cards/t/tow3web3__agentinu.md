@@ -1,6 +1,6 @@
 # tow3web3/agentinu
 
-⭐ 11 · HTML · 推送 2026-02-25 · [GitHub](https://github.com/tow3web3/agentinu) · [官网](https://www.agentinu.dog/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Solana 上的 memecoin 自动交易 agent，向代币持有者分配利润**
 

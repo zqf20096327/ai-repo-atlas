@@ -1,6 +1,6 @@
 # Continuum-AI-Corp/OrcaRouter-Lite
 
-⭐ 4,385 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Continuum-AI-Corp/OrcaRouter-Lite) · [官网](https://www.orcarouter.ai) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给开发者和团队自托管的 LLM 路由网关：按 agent 计费与预算控制**
 
@@ -11,7 +11,7 @@ OrcaRouter 的开源版本，以 OpenAI/Anthropic/Gemini 兼容 API 的形式在
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

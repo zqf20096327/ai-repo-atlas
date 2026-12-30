@@ -1,6 +1,6 @@
 # ribesstefano/PROTAC-Splitter
 
-⭐ 32 · Jupyter Notebook · MIT · 推送 2026-11-02 · [GitHub](https://github.com/ribesstefano/PROTAC-Splitter) · [官网](https://huggingface.co/spaces/ailab-bio/PROTAC-Splitter-App) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **将 PROTAC 分子自动拆分为 E3 配体/连接子/POI 弹头的 ML 框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

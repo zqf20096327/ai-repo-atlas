@@ -1,6 +1,6 @@
 # OnlyTerp/TerpPilot
 
-⭐ 652 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/OnlyTerp/TerpPilot) · 个人维护
+⭐ 684 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/OnlyTerp/TerpPilot) · [官网](https://onlyterp.github.io/TerpPilot/) · 个人维护
 
 **面向 Windows 用户的开源语音助手，用语音操控本机应用**
 
@@ -45,12 +45,12 @@ TerpPilot 是面向 Windows 的开源语音助手：用户说出指令，它在�
 ```mermaid
 xychart-beta
     title "OnlyTerp/TerpPilot 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 118 --> 700
-    line [166, 299, 370, 545, 652, 652]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 115 --> 735
+    line [166, 299, 370, 545, 652, 684]
 ```
 
-2026-12-24 166 → 2026-12-29 652（+486）
+2026-12-24 166 → 2026-12-30 684（+518）
 
 
 ---

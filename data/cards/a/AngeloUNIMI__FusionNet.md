@@ -1,6 +1,6 @@
 # AngeloUNIMI/FusionNet
 
-⭐ 18 · MATLAB · GPL-3.0 · 推送 2026-05-31 · [GitHub](https://github.com/AngeloUNIMI/FusionNet) · [官网](http://iebil.di.unimi.it/fusionnet/index.htm) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **非接触掌纹与指内侧纹理识别的深度特征融合代码（MATLAB）**
 
@@ -11,7 +11,7 @@ IEEE CIVEMSA 2019 论文的 MATLAB 源码：从单次非接触手掌图像中提
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

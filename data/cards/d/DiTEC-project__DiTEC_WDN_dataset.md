@@ -1,6 +1,6 @@
 # DiTEC-project/DiTEC_WDN_dataset
 
-⭐ 13 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/DiTEC-project/DiTEC_WDN_dataset) · [官网](https://huggingface.co/datasets/rugds/ditec-wdn) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **供水管网水力场景数据集的生成与仿真代码库**
 
@@ -11,7 +11,7 @@ DiTEC-WDN 论文的官方代码仓库，提供针对多个供水管网（WDN）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

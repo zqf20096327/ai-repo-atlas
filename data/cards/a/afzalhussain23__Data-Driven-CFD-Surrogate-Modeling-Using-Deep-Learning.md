@@ -1,6 +1,6 @@
 # afzalhussain23/Data-Driven-CFD-Surrogate-Modeling-Using-Deep-Learning
 
-⭐ 38 · Python · MIT · 推送 2026-07-04 · [GitHub](https://github.com/afzalhussain23/Data-Driven-CFD-Surrogate-Modeling-Using-Deep-Learning) · [官网](https://afzalhussain23.github.io/Data-Driven-CFD-Surrogate-Modeling-Using-Deep-Learning/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本科生研究项目：用 ConvLSTM 深度学习预测 CFD 流场仿真结果**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

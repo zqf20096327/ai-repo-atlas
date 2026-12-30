@@ -1,6 +1,6 @@
 # kaptinlin/jsonrepair
 
-⭐ 127 · Go · MIT · 推送 2026-10-25 · [GitHub](https://github.com/kaptinlin/jsonrepair) · 个人维护
+⭐ 128 · Go · MIT · 推送 2026-10-25 · [GitHub](https://github.com/kaptinlin/jsonrepair) · 个人维护
 
 **修复畸形 JSON 文本的 Go 库，适配 LLM 输出场景**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kaptinlin/jsonrepair 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 126 --> 128
-    line [127, 127]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 126 --> 129
+    line [127, 128]
 ```
 
-2026-11-30 127 → 2026-12-29 127（+0）
+2026-12-01 127 → 2026-12-30 128（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mukul975/mysql-mcp-server
 
-⭐ 22 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mukul975/mysql-mcp-server) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/mukul975/mysql-mcp-server) · 个人维护
 
 **面向 AI 客户端的 MySQL MCP 服务器，提供查询与运维工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mukul975/mysql-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-30 22（+0）
 
 
 ---

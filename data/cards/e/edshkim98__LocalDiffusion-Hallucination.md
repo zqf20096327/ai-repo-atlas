@@ -1,6 +1,6 @@
 # edshkim98/LocalDiffusion-Hallucination
 
-⭐ 28 · Python · 推送 2026-07-03 · [GitHub](https://github.com/edshkim98/LocalDiffusion-Hallucination) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **科研代码：免训练的局部扩散框架，降低图像翻译中的结构幻觉**
 

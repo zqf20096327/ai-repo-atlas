@@ -1,6 +1,6 @@
 # DanTup/spark-evals
 
-⭐ 51 · Shell · 推送 2026-08-23 · [GitHub](https://github.com/DanTup/spark-evals) · 个人维护
+⭐ 50 · Shell · 推送 2026-08-23 · [GitHub](https://github.com/DanTup/spark-evals) · 个人维护
 
 **DGX Spark 单机可容纳小模型与量化版本的评测结果集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "DanTup/spark-evals 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 50 --> 52
-    line [51, 51]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 49 --> 52
+    line [51, 50]
 ```
 
-2026-11-30 51 → 2026-12-29 51（+0）
+2026-12-01 51 → 2026-12-30 50（-1）
 
 
 ---

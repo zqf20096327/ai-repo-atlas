@@ -1,6 +1,6 @@
 # YanZhiwei/spawn-join
 
-⭐ 24 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/YanZhiwei/spawn-join) · 个人维护 · 中文 README
+⭐ 24 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/YanZhiwei/spawn-join) · 个人维护 · 中文 README
 
 **面向 LLM 应用开发者的可组合 Python 基础设施 monorepo**
 
@@ -45,12 +45,12 @@ SpawnJoin 将 LLM 应用开发中的公共能力整合为一个包含多个独�
 ```mermaid
 xychart-beta
     title "YanZhiwei/spawn-join 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-05", "2026-12-10", "2026-12-30"]
     y-axis "stars" 10 --> 25
     line [11, 24, 24]
 ```
 
-2026-12-05 11 → 2026-12-29 24（+13）
+2026-12-05 11 → 2026-12-30 24（+13）
 
 
 ---

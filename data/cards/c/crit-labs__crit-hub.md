@@ -1,6 +1,6 @@
 # crit-labs/crit-hub
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/crit-labs/crit-hub) · [官网](https://crit-hub.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **定制推理引擎的注册表：按 GPU 和模型查找现成引擎**
 
@@ -11,7 +11,7 @@ crit-hub 是一个推理引擎注册表，收录来自个人仓库、fork 与论
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

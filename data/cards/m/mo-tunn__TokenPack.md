@@ -1,6 +1,6 @@
 # mo-tunn/TokenPack
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/mo-tunn/TokenPack) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/mo-tunn/TokenPack) · 个人维护
 
 **把长文档/代码库按 token 预算压缩成证据密集的 LLM 上下文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mo-tunn/TokenPack 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-30 15（+1）
 
 
 ---

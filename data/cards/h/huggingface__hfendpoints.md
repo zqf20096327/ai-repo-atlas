@@ -1,6 +1,6 @@
 # huggingface/hfendpoints
 
-⭐ 13 · Rust · 推送 2026-10-27 · [GitHub](https://github.com/huggingface/hfendpoints) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **创建 Hugging Face Inference Endpoints 部署的 SDK**
 

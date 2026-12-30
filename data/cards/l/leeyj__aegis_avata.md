@@ -1,6 +1,6 @@
 # leeyj/aegis_avata
 
-⭐ 12 · Python · 推送 2026-03-16 · [GitHub](https://github.com/leeyj/aegis_avata) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **带 Live2D 虚拟形象的 Gemini 个人 AI 助手仪表盘**
 

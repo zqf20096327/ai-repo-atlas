@@ -1,6 +1,6 @@
 # starlinghq/starling
 
-⭐ 12 · C# · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/starlinghq/starling) · [官网](https://starling.rocks) · 个人维护
+⭐ 12 · C# · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/starlinghq/starling) · [官网](https://starling.rocks) · 个人维护
 
 **.NET 开发者的本地 AI 推理 NuGet 库：无需 Python 与 API key**
 
@@ -47,12 +47,12 @@ Starling 将开源模型封装为 NuGet 库，覆盖文本嵌入、零样本实�
 ```mermaid
 xychart-beta
     title "starlinghq/starling 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-27", "2026-12-30"]
     y-axis "stars" 0 --> 181
     line [166, 165, 98, 88, 31, 29, 25, 13, 12, 12]
 ```
 
-2026-11-30 166 → 2026-12-29 12（-154）
+2026-12-01 166 → 2026-12-30 12（-154）
 
 
 ---

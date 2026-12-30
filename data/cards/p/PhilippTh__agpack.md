@@ -1,6 +1,6 @@
 # PhilippTh/agpack
 
-⭐ 14 · Python · GPL-3.0 · 推送 2026-07-16 · [GitHub](https://github.com/PhilippTh/agpack) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **跨 AI 编码工具的资产包管理器：一份 YAML 同步技能/MCP/命令**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

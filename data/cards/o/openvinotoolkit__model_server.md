@@ -1,6 +1,6 @@
 # openvinotoolkit/model_server
 
-⭐ 985 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/openvinotoolkit/model_server) · [官网](https://docs.openvino.ai/2026/model-server/ovms_what_is_openvino_model_server.html) · 组织维护
+⭐ 986 · C++ · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/openvinotoolkit/model_server) · [官网](https://docs.openvino.ai/2026/model-server/ovms_what_is_openvino_model_server.html) · 组织维护
 
 **面向开发者托管推理 OpenVINO 优化模型的服务器**
 
@@ -46,12 +46,12 @@ OVMS 是一个 C++ 实现的模型推理服务器，通过网络 API 提供经 O
 ```mermaid
 xychart-beta
     title "openvinotoolkit/model_server 星数(近 14 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-27", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-27", "2026-12-28", "2026-12-30"]
     y-axis "stars" 970 --> 987
-    line [971, 972, 974, 975, 976, 977, 978, 979, 981, 983, 984, 986, 985, 985]
+    line [971, 972, 974, 975, 976, 977, 978, 979, 981, 983, 984, 986, 985, 986]
 ```
 
-2026-11-30 971 → 2026-12-29 985（+14）
+2026-12-01 971 → 2026-12-30 986（+15）
 
 
 ---

@@ -1,6 +1,6 @@
 # bigcan/sharpen
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/bigcan/sharpen) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/bigcan/sharpen) · 个人维护
 
 **AI agent 驱动的量化策略构建工具：从想法到可部署系统**
 
@@ -46,12 +46,12 @@ Sharpen 是一个量化策略构建工具，设计为由 Claude Code、Codex 等
 ```mermaid
 xychart-beta
     title "bigcan/sharpen 星数(近 4 点)"
-    x-axis ["2026-10-18", "2026-10-19", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 5 --> 11
-    line [6, 8, 10, 10]
+    x-axis ["2026-10-18", "2026-10-19", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 5 --> 12
+    line [6, 8, 10, 11]
 ```
 
-2026-10-18 6 → 2026-12-29 10（+4）
+2026-10-18 6 → 2026-12-30 11（+5）
 
 
 ---

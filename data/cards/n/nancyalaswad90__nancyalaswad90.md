@@ -1,6 +1,6 @@
 # nancyalaswad90/nancyalaswad90
 
-⭐ 13 · 推送 2026-10-30 · [GitHub](https://github.com/nancyalaswad90/nancyalaswad90) · [官网](https://drive.google.com/file/d/1LTMtY7__7Qco90weyHFY4nEvWWF6cWLW/view) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人 GitHub 主页：会计/数据科学背景的学习与认证档案**
 

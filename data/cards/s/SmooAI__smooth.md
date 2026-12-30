@@ -1,6 +1,6 @@
 # SmooAI/smooth
 
-⭐ 11 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/SmooAI/smooth) · [官网](https://smoo.ai) · 组织维护
+⭐ 21 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/SmooAI/smooth) · [官网](https://smoo.ai) · 组织维护
 
 **单机编排多个编码 AI Agent 的 CLI：统一任务列表、消息与构建队列**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SmooAI/smooth 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 10 --> 22
+    line [11, 21]
 ```
 
-2026-12-28 11 → 2026-12-29 11（+0）
+2026-12-28 11 → 2026-12-30 21（+10）
 
 
 ---

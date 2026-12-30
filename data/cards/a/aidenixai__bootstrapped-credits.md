@@ -1,6 +1,6 @@
 # aidenixai/bootstrapped-credits
 
-⭐ 49 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/aidenixai/bootstrapped-credits) · [官网](https://aidenix.com) · 个人维护
+⭐ 70 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/aidenixai/bootstrapped-credits) · [官网](https://aidenix.com) · 个人维护
 
 **无需 VC 即可申请的初创云与 AI 免费额度清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aidenixai/bootstrapped-credits 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 41 --> 50
-    line [42, 43, 44, 45, 47, 48, 49, 49]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 40 --> 72
+    line [42, 43, 44, 45, 47, 48, 49, 70]
 ```
 
-2026-11-30 42 → 2026-12-29 49（+7）
+2026-12-01 42 → 2026-12-30 70（+28）
 
 
 ---

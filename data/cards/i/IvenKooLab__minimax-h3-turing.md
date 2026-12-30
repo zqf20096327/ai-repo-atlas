@@ -1,6 +1,6 @@
 # IvenKooLab/minimax-h3-turing
 
-⭐ 35 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/IvenKooLab/minimax-h3-turing) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在 2080Ti 22G 上本地运行 MiniMax H3 视频生成的实测手册**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

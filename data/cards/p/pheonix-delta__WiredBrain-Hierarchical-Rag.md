@@ -1,6 +1,6 @@
 # pheonix-delta/WiredBrain-Hierarchical-Rag
 
-⭐ 41 · Python · NOASSERTION · 推送 2026-02-11 · [GitHub](https://github.com/pheonix-delta/WiredBrain-Hierarchical-Rag) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向低显存消费级硬件的分层 RAG 架构研究原型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

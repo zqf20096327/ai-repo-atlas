@@ -1,6 +1,6 @@
 # DiTingAI/obsidian-aiditing
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/DiTingAI/obsidian-aiditing) · [官网](https://aiditing.cn/?from=github&c=20261216-github-obsidian) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Obsidian 插件：音视频转带时间戳可跳转的 Markdown 笔记**
 
@@ -11,7 +11,7 @@ Obsidian 桌面版插件，把 Vault 内音视频文件或 B站/抖音/小红书
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

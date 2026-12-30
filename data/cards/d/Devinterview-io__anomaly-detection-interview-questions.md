@@ -1,6 +1,6 @@
 # Devinterview-io/anomaly-detection-interview-questions
 
-⭐ 10 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/anomaly-detection-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **机器学习求职者备考异常检测面试题库**
 

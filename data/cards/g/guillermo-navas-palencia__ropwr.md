@@ -1,6 +1,6 @@
 # guillermo-navas-palencia/ropwr
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-01-23 · [GitHub](https://github.com/guillermo-navas-palencia/ropwr) · [官网](http://gnpalencia.org/ropwr/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Python 分段多项式回归库：给定分割点求最优拟合**
 
@@ -11,7 +11,7 @@ RoPWR 是一个 Python 库，实现多种数学规划形式化方法，在给定
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # yandifei/ArisuQQChatAI
 
-⭐ 19 · Python · LGPL-2.1 · 推送 2026-01-01 · [GitHub](https://github.com/yandifei/ArisuQQChatAI) · [官网](https://github.com/yandifei/ArisuQQChatAI) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **接入 DeepSeek API 的 QQ 群自动回复 AI 机器人**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | LGPL-2.1 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

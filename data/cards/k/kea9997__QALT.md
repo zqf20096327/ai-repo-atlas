@@ -1,6 +1,6 @@
 # kea9997/QALT
 
-⭐ 9 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kea9997/QALT) · [官网](https://kea9997.github.io/QALT/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kea9997/QALT) · [官网](https://kea9997.github.io/QALT/) · 个人维护
 
 **在 24GB 单卡/双 3090 上运行 223GB MoE 大模型的本地推理引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kea9997/QALT 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-19", "2026-12-24", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 5 --> 10
-    line [6, 7, 8, 9, 9]
+    x-axis ["2026-12-17", "2026-12-19", "2026-12-24", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 5 --> 11
+    line [6, 7, 8, 9, 10]
 ```
 
-2026-12-17 6 → 2026-12-29 9（+3）
+2026-12-17 6 → 2026-12-30 10（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # chavaliadi/knowledge-hub
 
-⭐ 22 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/chavaliadi/knowledge-hub) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的个人知识库：笔记/书签混合检索与 RAG 问答**
 

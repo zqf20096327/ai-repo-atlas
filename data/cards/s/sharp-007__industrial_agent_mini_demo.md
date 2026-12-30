@@ -1,6 +1,6 @@
 # sharp-007/industrial_agent_mini_demo
 
-⭐ 10 · Python · 推送 2026-07-19 · [GitHub](https://github.com/sharp-007/industrial_agent_mini_demo) · [官网](https://github.com/sharp-007/industrial_agent_mini_demo) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于私有 PDF 文档做 RAG 问答的工业维护知识库演示**
 

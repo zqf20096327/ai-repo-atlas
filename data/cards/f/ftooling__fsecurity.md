@@ -1,6 +1,6 @@
 # ftooling/fsecurity
 
-⭐ 9 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ftooling/fsecurity) · [官网](https://ftooling.dev/) · 个人维护
+⭐ 8 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/ftooling/fsecurity) · [官网](https://ftooling.dev/) · 个人维护
 
 **为 fcode 提供授权安全审计与渗透测试的垂直包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ftooling/fsecurity 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 8 --> 11
-    line [10, 9, 9]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 7 --> 11
+    line [10, 9, 8]
 ```
 
-2026-12-26 10 → 2026-12-29 9（-1）
+2026-12-26 10 → 2026-12-30 8（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Bioinformatics-UM6P/MLOSSRF
 
-⭐ 38 · Jupyter Notebook · 推送 2026-03-17 · [GitHub](https://github.com/Bioinformatics-UM6P/MLOSSRF) · [官网](https://doi.org/10.1016/j.atech.2026.101823) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **论文伴生代码：ML 优化摩洛哥麦田氮磷钾施肥推荐**
 

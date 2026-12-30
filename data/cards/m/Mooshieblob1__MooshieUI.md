@@ -1,6 +1,6 @@
 # Mooshieblob1/MooshieUI
 
-⭐ 237 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Mooshieblob1/MooshieUI) · [官网](https://mooshieui.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向新手的 ComfyUI 图形界面：生成图像/视频/音乐/3D**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

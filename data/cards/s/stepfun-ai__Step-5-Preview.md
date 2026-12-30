@@ -1,6 +1,6 @@
 # stepfun-ai/Step-5-Preview
 
-⭐ 109 · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/stepfun-ai/Step-5-Preview) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **StepFun 面向 agentic 任务的旗舰大模型（600B MoE）**
 
@@ -11,7 +11,7 @@ StepFun 发布的 Step 5 Preview 预览版模型权重仓库：稀疏 MoE 架构
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

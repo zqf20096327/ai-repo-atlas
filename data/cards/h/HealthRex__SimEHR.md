@@ -1,6 +1,6 @@
 # HealthRex/SimEHR
 
-⭐ 77 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/HealthRex/SimEHR) · [官网](https://healthrex.github.io/SimEHR/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为计算机操作 agent 提供高保真电子病历模拟评测环境**
 
@@ -11,7 +11,7 @@ SimEHR 构建一个模拟医生日常使用的电子病历（EHR）交互界面�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

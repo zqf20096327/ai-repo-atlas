@@ -1,6 +1,6 @@
 # Tongjilibo/bert4torch
 
-⭐ 1,323 · Python · MIT · 推送 2026-05-16 · [GitHub](https://github.com/Tongjilibo/bert4torch) · [官网](https://bert4torch.readthedocs.io/) · 个人维护 · 中文 README
+⭐ 1,324 · Python · MIT · 推送 2026-05-16 · [GitHub](https://github.com/Tongjilibo/bert4torch) · [官网](https://bert4torch.readthedocs.io/) · 个人维护 · 中文 README
 
 **PyTorch 版 transformers 训练框架：加载预训练权重微调与部署 LLM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tongjilibo/bert4torch 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-19", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 1321 --> 1324
-    line [1323, 1322, 1323, 1322, 1323, 1323]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-19", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 1321 --> 1325
+    line [1323, 1322, 1323, 1322, 1323, 1324]
 ```
 
-2026-11-30 1,323 → 2026-12-29 1,323（+0）
+2026-12-01 1,323 → 2026-12-30 1,324（+1）
 
 
 ---

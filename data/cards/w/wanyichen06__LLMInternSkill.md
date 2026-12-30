@@ -1,6 +1,6 @@
 # wanyichen06/LLMInternSkill
 
-⭐ 361 · Markdown · MIT · 推送 2026-08-04 · [GitHub](https://github.com/wanyichen06/LLMInternSkill) · [官网](https://wanyichen06.github.io/LLMInternSkill/) · 个人维护 · 中文 README
+⭐ 362 · Markdown · MIT · 推送 2026-08-04 · [GitHub](https://github.com/wanyichen06/LLMInternSkill) · [官网](https://wanyichen06.github.io/LLMInternSkill/) · 个人维护 · 中文 README
 
 **面向大模型实习求职的 Codex Skill 简历工具箱**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wanyichen06/LLMInternSkill 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 356 --> 362
-    line [357, 359, 358, 360, 361, 359, 361, 361]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 356 --> 363
+    line [357, 359, 358, 360, 361, 359, 361, 362]
 ```
 
-2026-11-30 357 → 2026-12-29 361（+4）
+2026-12-01 357 → 2026-12-30 362（+5）
 
 
 ---

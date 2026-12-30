@@ -1,6 +1,6 @@
 # xiaoran7/Osmat
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/xiaoran7/Osmat) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/xiaoran7/Osmat) · 个人维护 · 中文 README
 
 **在自有安卓/Windows/Web 设备上自托管运行的 AI agent 工作区**
 
@@ -47,12 +47,12 @@ Osmat 是一个自托管的开源 AI agent 平台，提供原生 Android 应用�
 ```mermaid
 xychart-beta
     title "xiaoran7/Osmat 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-26 4 → 2026-12-29 4（+0）
+2026-12-26 4 → 2026-12-30 4（+0）
 
 
 ---

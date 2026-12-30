@@ -1,6 +1,6 @@
 # pain2hustle/AMH-Cloudflare-Ops-MCP-by-WT
 
-⭐ 10 · HTML · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/pain2hustle/AMH-Cloudflare-Ops-MCP-by-WT) · [官网](https://mcp.artificialmindhive.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 AI 在审批门控下安全操作你的 Cloudflare 站点的 MCP 工具集**
 
@@ -11,7 +11,7 @@ WT 是一套面向 AI agent 的 Cloudflare/GitHub 工具集（MCP server），�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

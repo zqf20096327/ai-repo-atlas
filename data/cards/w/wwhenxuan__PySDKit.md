@@ -1,6 +1,6 @@
 # wwhenxuan/PySDKit
 
-⭐ 229 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/wwhenxuan/PySDKit) · [官网](https://pysdkit.readthedocs.io/en/stable/index.html) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向信号分解算法的 Python 库：一维/多维信号与图像分解**
 
@@ -11,7 +11,7 @@ Python 信号分解算法库，收录 EMD、VMD、MVMD、SSA、EWT 等 30 余种
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

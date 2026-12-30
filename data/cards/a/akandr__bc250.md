@@ -1,6 +1,6 @@
 # akandr/bc250
 
-⭐ 461 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/akandr/bc250) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 AMD BC-250 APU 上用 Vulkan 跑本地 LLM 的完整搭建指南**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

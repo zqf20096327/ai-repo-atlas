@@ -1,6 +1,6 @@
 # wizstar-ai/d2c
 
-⭐ 15 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/wizstar-ai/d2c) · [官网](https://d2c.baidu.com/) · 组织维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/wizstar-ai/d2c) · [官网](https://d2c.baidu.com/) · 组织维护 · 中文 README
 
 **让 AI 编程助手把 Figma 设计稿写成可维护前端代码的 Skill**
 
@@ -46,12 +46,12 @@ D2C 是一个安装到 AI 编程助手（支持 SKILL.md）的开源 Skill。它
 ```mermaid
 xychart-beta
     title "wizstar-ai/d2c 星数(近 4 点)"
-    x-axis ["2026-12-23", "2026-12-25", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 4 --> 16
-    line [5, 9, 15, 15]
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 3 --> 28
+    line [5, 9, 15, 26]
 ```
 
-2026-12-23 5 → 2026-12-29 15（+10）
+2026-12-23 5 → 2026-12-30 26（+21）
 
 
 ---

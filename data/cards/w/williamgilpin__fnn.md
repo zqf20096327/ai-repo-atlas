@@ -1,6 +1,6 @@
 # williamgilpin/fnn
 
-⭐ 139 · Jupyter Notebook · 推送 2026-11-23 · [GitHub](https://github.com/williamgilpin/fnn) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为科研人员提供基于 FNN 正则化的时间序列相空间嵌入工具**
 

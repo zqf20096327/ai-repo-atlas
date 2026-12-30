@@ -1,6 +1,6 @@
 # elliothux/trunktail
 
-⭐ 21 · TypeScript · 推送 2026-02-03 · [GitHub](https://github.com/elliothux/trunktail) · [官网](https://trunktail.pages.dev/commands/) · 个人维护
+⭐ 22 · TypeScript · 推送 2026-02-03 · [GitHub](https://github.com/elliothux/trunktail) · [官网](https://trunktail.pages.dev/commands/) · 个人维护
 
 **macOS 上管理 Apple Container 容器的桌面客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "elliothux/trunktail 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-30 22（+1）
 
 
 ---

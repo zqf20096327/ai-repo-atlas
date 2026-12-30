@@ -1,6 +1,6 @@
 # iterative/studio-support
 
-⭐ 16 · 推送 2026-03-17 · [GitHub](https://github.com/iterative/studio-support) · [官网](https://studio.iterative.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **DVC Studio 的问题反馈与讨论收集仓库**
 

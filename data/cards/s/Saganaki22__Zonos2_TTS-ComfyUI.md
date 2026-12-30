@@ -1,6 +1,6 @@
 # Saganaki22/Zonos2_TTS-ComfyUI
 
-⭐ 13 · Python · MIT · 推送 2026-06-14 · [GitHub](https://github.com/Saganaki22/Zonos2_TTS-ComfyUI) · [官网](https://huggingface.co/drbaph/ZONOS2-BF16) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在 ComfyUI 中运行 Zyphra ZONOS2 的 TTS 与零样本声音克隆节点包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

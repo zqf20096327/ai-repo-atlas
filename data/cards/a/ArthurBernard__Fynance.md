@@ -1,6 +1,6 @@
 # ArthurBernard/Fynance
 
-⭐ 27 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/ArthurBernard/Fynance) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向金融回测的机器学习/计量经济学 Python 工具库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

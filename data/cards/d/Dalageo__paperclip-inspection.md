@@ -1,6 +1,6 @@
 # Dalageo/paperclip-inspection
 
-⭐ 18 · Jupyter Notebook · AGPL-3.0 · 推送 2026-04-23 · [GitHub](https://github.com/Dalageo/paperclip-inspection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **深度学习+计算机视觉的回形针缺陷检测与测量项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # galinabell/world-machine
 
-⭐ 616 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/galinabell/world-machine) · [官网](https://galinabell.github.io/world-machine/) · 个人维护
+⭐ 696 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/galinabell/world-machine) · [官网](https://galinabell.github.io/world-machine/) · 个人维护
 
 **给环境美术与游戏工作室的地形生成工具参考页**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "galinabell/world-machine 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 147 --> 658
-    line [189, 233, 338, 399, 490, 616, 616]
+    x-axis ["2026-12-18", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 139 --> 746
+    line [189, 233, 338, 399, 490, 616, 696]
 ```
 
-2026-12-18 189 → 2026-12-29 616（+427）
+2026-12-18 189 → 2026-12-30 696（+507）
 
 
 ---

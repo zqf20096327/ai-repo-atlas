@@ -1,6 +1,6 @@
 # GEMISIS/leviath
 
-⭐ 16 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/GEMISIS/leviath) · [官网](https://leviath.dev) · 个人维护
+⭐ 16 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/GEMISIS/leviath) · [官网](https://leviath.dev) · 个人维护
 
 **Rust 单二进制的结构化 AI agent 运行时，供开发者运行编排 agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GEMISIS/leviath 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 16（+1）
+2026-12-01 15 → 2026-12-30 16（+1）
 
 
 ---

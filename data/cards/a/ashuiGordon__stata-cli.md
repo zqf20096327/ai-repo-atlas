@@ -1,6 +1,6 @@
 # ashuiGordon/stata-cli
 
-⭐ 60 · Python · 推送 2026-10-28 · [GitHub](https://github.com/ashuiGordon/stata-cli) · [官网](https://ashuigordon.github.io/stata-cli/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 AI 编码代理运行 Stata 并返回 JSON 结果的 CLI**
 

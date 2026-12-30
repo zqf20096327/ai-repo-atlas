@@ -1,6 +1,6 @@
 # velane-sh/velane
 
-⭐ 39 · Go · NOASSERTION · 推送 2026-08-27 · [GitHub](https://github.com/velane-sh/velane) · [官网](https://velane.sh) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 agent 与小型应用的云部署平台：沙箱执行+800+集成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

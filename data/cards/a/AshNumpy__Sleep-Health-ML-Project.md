@@ -1,6 +1,6 @@
 # AshNumpy/Sleep-Health-ML-Project
 
-⭐ 15 · Jupyter Notebook · 推送 2026-03-14 · [GitHub](https://github.com/AshNumpy/Sleep-Health-ML-Project) · [官网](https://sleep-health-ml-project.streamlit.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **睡眠健康数据分析与压力等级预测的 Streamlit 应用项目**
 

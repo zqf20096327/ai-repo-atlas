@@ -1,6 +1,6 @@
 # sairajk/asia
 
-⭐ 27 · 推送 2026-02-14 · [GitHub](https://github.com/sairajk/asia) · [官网](https://sairajk.github.io/asia/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **少样本图像标注驱动的自适应 3D 网格分割框架（SIGGRAPH Asia 2025 论文）**
 

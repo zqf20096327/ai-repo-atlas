@@ -1,6 +1,6 @@
 # vincenzo-afk/NOVA-exe
 
-⭐ 23 · TypeScript · MIT · 推送 2026-10-03 · [GitHub](https://github.com/vincenzo-afk/NOVA-exe) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地优先的桌面 AI agent 平台：带权限审批的自动化执行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

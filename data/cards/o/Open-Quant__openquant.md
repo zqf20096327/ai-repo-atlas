@@ -1,6 +1,6 @@
 # Open-Quant/openquant
 
-⭐ 59 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Open-Quant/openquant) · [官网](https://open-quant.github.io/openquant/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **金融机器学习方法 AFML 的 Rust 实现，带 Python 绑定**
 
@@ -11,7 +11,7 @@ OpenQuant 以 Rust 实现《Advances in Financial Machine Learning》书中的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

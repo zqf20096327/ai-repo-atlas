@@ -1,6 +1,6 @@
 # Samopal88/nextlevel
 
-⭐ 28 · Python · 推送 2026-09-20 · [GitHub](https://github.com/Samopal88/nextlevel) · [官网](https://t.me/nextlvlgm) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的 Telegram 游戏动漫 RSS 自动发布器，可选 LLM 改写**
 

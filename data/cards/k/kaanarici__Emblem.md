@@ -1,6 +1,6 @@
 # kaanarici/Emblem
 
-⭐ 32 · Swift · AGPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/kaanarici/Emblem) · 个人维护
+⭐ 34 · Swift · AGPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/kaanarici/Emblem) · 个人维护
 
 **开源 iPhone AI 助手：回答以原生页面而非文字段落呈现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kaanarici/Emblem 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 31 --> 35
+    line [32, 34]
 ```
 
-2026-11-30 32 → 2026-12-29 32（+0）
+2026-12-01 32 → 2026-12-30 34（+2）
 
 
 ---

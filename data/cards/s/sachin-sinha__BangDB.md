@@ -1,6 +1,6 @@
 # sachin-sinha/BangDB
 
-⭐ 59 · Shell · 推送 2026-11-28 · [GitHub](https://github.com/sachin-sinha/BangDB) · [官网](http://bangdb.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者/企业的融合 NoSQL 数据库，含流处理与机器学习**
 

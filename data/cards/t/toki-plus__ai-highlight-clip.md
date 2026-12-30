@@ -1,6 +1,6 @@
 # toki-plus/ai-highlight-clip
 
-⭐ 110 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/toki-plus/ai-highlight-clip) · 个人维护 · 中文 README
+⭐ 111 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/toki-plus/ai-highlight-clip) · 个人维护 · 中文 README
 
 **给内容团队把长视频转成带字幕高光候选短片的桌面工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "toki-plus/ai-highlight-clip 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 107 --> 111
-    line [108, 109, 110, 110]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-30"]
+    y-axis "stars" 107 --> 112
+    line [108, 109, 110, 111]
 ```
 
-2026-11-30 108 → 2026-12-29 110（+2）
+2026-12-01 108 → 2026-12-30 111（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # KazKozDev/book-translator
 
-⭐ 148 · Python · AGPL-3.0 · 推送 2026-10-11 · [GitHub](https://github.com/KazKozDev/book-translator) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地整书 AI 翻译应用：用 Ollama 把 EPUB/PDF/DOCX 译成完整书**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

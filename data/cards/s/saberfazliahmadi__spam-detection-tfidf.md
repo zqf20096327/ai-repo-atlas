@@ -1,6 +1,6 @@
 # saberfazliahmadi/spam-detection-tfidf
 
-⭐ 10 · Jupyter Notebook · 推送 2026-11-22 · [GitHub](https://github.com/saberfazliahmadi/spam-detection-tfidf) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 TF-IDF 与决策树做短信垃圾信息分类的实验项目**
 

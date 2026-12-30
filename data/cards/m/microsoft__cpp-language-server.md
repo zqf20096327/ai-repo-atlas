@@ -1,6 +1,6 @@
 # microsoft/cpp-language-server
 
-⭐ 67 · MIT · 推送 2026-11-05 · [GitHub](https://github.com/microsoft/cpp-language-server) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 GitHub Copilot CLI 提供 C++ 代码智能的语言服务器插件**
 
@@ -11,7 +11,7 @@ Microsoft 出品的 C++ 语言服务器，将 Visual Studio 与 VS Code 使用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

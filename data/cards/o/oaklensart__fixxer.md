@@ -1,6 +1,6 @@
 # oaklensart/fixxer
 
-⭐ 71 · Python · 推送 2026-07-05 · [GitHub](https://github.com/oaklensart/fixxer) · [官网](https://www.oaklens.art/dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **摄影师后期工作流自动化工具：AI 命名、筛选与整理照片**
 

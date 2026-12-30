@@ -1,6 +1,6 @@
 # wsshow/feikong-teams
 
-⭐ 156 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wsshow/feikong-teams) · [官网](https://fkteams.wsshow.top) · 个人维护 · 中文 README
+⭐ 155 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wsshow/feikong-teams) · [官网](https://fkteams.wsshow.top) · 个人维护 · 中文 README
 
 **给开发者/运维的本地多智能体协作助手，完成编程与系统任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wsshow/feikong-teams 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 155 --> 158
-    line [157, 156, 156]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 154 --> 158
+    line [157, 156, 155]
 ```
 
-2026-11-30 157 → 2026-12-29 156（-1）
+2026-12-01 157 → 2026-12-30 155（-2）
 
 
 ---

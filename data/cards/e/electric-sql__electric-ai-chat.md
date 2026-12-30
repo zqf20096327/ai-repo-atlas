@@ -1,6 +1,6 @@
 # electric-sql/electric-ai-chat
 
-⭐ 74 · TypeScript · Apache-2.0 · 推送 2026-08-26 · [GitHub](https://github.com/electric-sql/electric-ai-chat) · [官网](https://electric-sql.com/blog/2025/04/09/building-ai-apps-on-sync) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 Electric 同步引擎的多用户多 Agent 协作 AI 聊天演示应用**
 
@@ -11,7 +11,7 @@ ElectricSQL 团队发布的演示应用：展示如何在 Postgres 同步引擎 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

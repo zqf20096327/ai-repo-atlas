@@ -1,6 +1,6 @@
 # Mahbub0001/antigravity-latex-studio
 
-⭐ 4 · Python · 推送 2026-12-27 · [GitHub](https://github.com/Mahbub0001/antigravity-latex-studio) · [官网](https://github.com/Mahbub0001/antigravity-latex-studio) · 个人维护
+⭐ 7 · HTML · 推送 2026-12-29 · [GitHub](https://github.com/Mahbub0001/antigravity-latex-studio) · [官网](https://github.com/Mahbub0001/antigravity-latex-studio) · 个人维护
 
 **为 Google Antigravity 提供本地 LaTeX 编辑与实时 PDF 编译预览**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Mahbub0001/antigravity-latex-studio 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 8
+    line [4, 7]
 ```
 
-2026-12-28 4 → 2026-12-29 4（+0）
+2026-12-28 4 → 2026-12-30 7（+3）
 
 
 ---

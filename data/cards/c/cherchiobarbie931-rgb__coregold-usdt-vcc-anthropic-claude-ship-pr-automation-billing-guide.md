@@ -1,6 +1,6 @@
 # cherchiobarbie931-rgb/coregold-usdt-vcc-anthropic-claude-ship-pr-automation-billing-guide
 
-⭐ 105 · 推送 2026-11-25 · [GitHub](https://github.com/cherchiobarbie931-rgb/coregold-usdt-vcc-anthropic-claude-ship-pr-automation-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 109 · 推送 2026-11-25 · [GitHub](https://github.com/cherchiobarbie931-rgb/coregold-usdt-vcc-anthropic-claude-ship-pr-automation-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **用 CoreGold USDT 虚拟卡为 AI 开发订阅与 API 消费设预算上限的教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cherchiobarbie931-rgb/coregold-usdt-vcc-anthropic-claude-ship-pr-automation-billing-guide 星数(近 15 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30"]
     y-axis "stars" 46 --> 130
-    line [53, 69, 97, 107, 114, 119, 122, 123, 121, 118, 117, 118, 106, 105, 105]
+    line [53, 69, 97, 107, 114, 119, 122, 123, 121, 118, 117, 118, 106, 105, 109]
 ```
 
-2026-11-30 53 → 2026-12-29 105（+52）
+2026-12-01 53 → 2026-12-30 109（+56）
 
 
 ---

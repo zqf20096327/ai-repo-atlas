@@ -1,6 +1,6 @@
 # zhangzhaorui/sayflow
 
-⭐ 11 · Swift · GPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/zhangzhaorui/sayflow) · [官网](https://github.com/zhangzhaorui/sayflow) · 个人维护 · 中文 README
+⭐ 12 · Swift · GPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/zhangzhaorui/sayflow) · [官网](https://github.com/zhangzhaorui/sayflow) · 个人维护 · 中文 README
 
 **macOS 输入法：离线 Rime 打字+可选语音与AI改写**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhangzhaorui/sayflow 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

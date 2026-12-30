@@ -1,6 +1,6 @@
 # light-and-ray/sd-webui-replacer
 
-⭐ 241 · Python · 推送 2026-01-08 · [GitHub](https://github.com/light-and-ray/sd-webui-replacer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **sd-webui 扩展：按检测提示词自动遮罩并替换图片/视频中的物体**
 

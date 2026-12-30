@@ -1,6 +1,6 @@
 # diegopacheco/ai-playground
 
-⭐ 22 · HTML · Unlicense · 推送 2026-12-22 · [GitHub](https://github.com/diegopacheco/ai-playground) · 个人维护
+⭐ 22 · HTML · Unlicense · 推送 2026-12-29 · [GitHub](https://github.com/diegopacheco/ai-playground) · 个人维护
 
 **个人 AI 实验集：600+ 个 ML/LLM/Agent/MCP POC 合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "diegopacheco/ai-playground 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-30 21 → 2026-12-29 22（+1）
+2026-12-01 21 → 2026-12-30 22（+1）
 
 
 ---

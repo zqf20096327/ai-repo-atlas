@@ -1,6 +1,6 @@
 # nugroho-jose/mcp-hub
 
-⭐ 440 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/nugroho-jose/mcp-hub) · [官网](https://nugroho-jose.github.io/mcp-hub/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI 客户端用户集中管理本地 MCP 服务器与工具权限的桌面应用**
 
@@ -11,7 +11,7 @@ Mcp Hub 是一款 Windows 10/11 本地桌面应用，用于管理 Model Context 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

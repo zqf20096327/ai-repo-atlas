@@ -1,6 +1,6 @@
 # johncrash64/radio-dj
 
-⭐ 66 · Go · MIT · 推送 2026-08-12 · [GitHub](https://github.com/johncrash64/radio-dj) · 个人维护
+⭐ 67 · Go · MIT · 推送 2026-08-12 · [GitHub](https://github.com/johncrash64/radio-dj) · 个人维护
 
 **单个 Go 二进制运行 24/7 AI DJ 网络电台**
 
@@ -45,12 +45,12 @@ radio-dj 是一个约 9 MB 的 Go 单二进制程序，指向本地音乐文件�
 ```mermaid
 xychart-beta
     title "johncrash64/radio-dj 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 62 --> 67
-    line [63, 64, 66, 66]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 62 --> 68
+    line [63, 64, 66, 67]
 ```
 
-2026-11-30 63 → 2026-12-29 66（+3）
+2026-12-01 63 → 2026-12-30 67（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # matt-lourens/hierarqcal
 
-⭐ 54 · Python · BSD-3-Clause · 推送 2026-09-29 · [GitHub](https://github.com/matt-lourens/hierarqcal) · [官网](https://matt-lourens.github.io/hierarqcal/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **量子电路构建器：为神经架构搜索生成层次化量子电路**
 
@@ -11,7 +11,7 @@ HierarQcal 是一个开源、框架无关的量子电路构建 Python 包，提�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

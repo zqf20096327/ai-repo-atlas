@@ -1,6 +1,6 @@
 # ultralytics/yolov5
 
-⭐ 58,399 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/ultralytics/yolov5) · [官网](https://docs.ultralytics.com/yolov5/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向视觉任务开发者的目标检测/分割/分类 PyTorch 模型库**
 
@@ -11,7 +11,7 @@ Ultralytics 基于 PyTorch 的 YOLOv5 模型实现，覆盖目标检测、实例
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

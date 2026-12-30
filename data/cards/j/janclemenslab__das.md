@@ -1,6 +1,6 @@
 # janclemenslab/das
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/janclemenslab/das) · [官网](http://janclemenslab.org/das/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用深度神经网络自动标注动物发声的音频分割工具**
 
@@ -11,7 +11,7 @@ DAS 通过深度神经网络对原始音频录音中的动物发声进行自动�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

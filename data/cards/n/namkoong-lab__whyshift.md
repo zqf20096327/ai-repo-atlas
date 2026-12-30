@@ -1,6 +1,6 @@
 # namkoong-lab/whyshift
 
-⭐ 62 · Jupyter Notebook · NOASSERTION · 推送 2026-07-23 · [GitHub](https://github.com/namkoong-lab/whyshift) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **表格数据分布偏移基准包：提供指定偏移模式的测试床**
 
@@ -11,7 +11,7 @@ Python 包 WhyShift，基于真实表格数据（ACS Income/PubCov/Mobility、Ta
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

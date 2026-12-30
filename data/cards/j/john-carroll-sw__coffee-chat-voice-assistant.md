@@ -1,6 +1,6 @@
 # john-carroll-sw/coffee-chat-voice-assistant
 
-⭐ 32 · Jupyter Notebook · MIT · 推送 2026-06-22 · [GitHub](https://github.com/john-carroll-sw/coffee-chat-voice-assistant) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **模拟咖啡馆点单的语音助手：GPT-4o 实时 API 驱动对话点单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-Coding-Plan-MCP
 
-⭐ 104 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Coding-Plan-MCP) · [官网](https://www.minimax.io/platform) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向编码用户的 MiniMax MCP 服务器：网页搜索与图像理解工具**
 
@@ -11,7 +11,7 @@ MiniMax 官方维护的专用 Model Context Protocol (MCP) 服务器，面向 co
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

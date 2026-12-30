@@ -1,6 +1,6 @@
 # FIND-Lab/AgentWard
 
-⭐ 66 · TypeScript · Apache-2.0 · 推送 2026-06-04 · [GitHub](https://github.com/FIND-Lab/AgentWard) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向 AI Agent 全生命周期的五层纵深防御安全操作系统**
 
@@ -11,7 +11,7 @@ AgentWard（玄甲）是面向 AI agent 部署的全栈安全系统，以插件�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

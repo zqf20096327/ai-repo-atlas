@@ -1,6 +1,6 @@
 # datenlabor-bmz/easy-redact
 
-⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-08-05 · [GitHub](https://github.com/datenlabor-bmz/easy-redact) · [官网](https://easyredact.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为德国联邦部委提供的 AI 辅助 PDF/DOCX 敏感信息涂黑工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

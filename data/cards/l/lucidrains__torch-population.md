@@ -1,6 +1,6 @@
 # lucidrains/torch-population
 
-⭐ 4 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lucidrains/torch-population) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 torch 用户提供群体/遗传算法方法的封装库**
 
@@ -11,7 +11,7 @@ torch-population（wip 状态）是围绕 torch 的封装库，用于支持基�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # thmsgo18/Shazam
 
-⭐ 12 · Python · 推送 2026-05-26 · [GitHub](https://github.com/thmsgo18/Shazam) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Shazam 式音乐识别系统：FAISS 向量检索+频谱指纹**
 

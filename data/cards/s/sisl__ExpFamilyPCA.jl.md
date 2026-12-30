@@ -1,6 +1,6 @@
 # sisl/ExpFamilyPCA.jl
 
-⭐ 11 · Julia · MIT · 推送 2026-03-09 · [GitHub](https://github.com/sisl/ExpFamilyPCA.jl) · [官网](https://sisl.github.io/ExpFamilyPCA.jl/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Julia 用户的指数族 PCA 降维与压缩库**
 
@@ -11,7 +11,7 @@ Julia 包，实现指数族主成分分析（EPCA），将 PCA 推广到非高�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

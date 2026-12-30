@@ -1,6 +1,6 @@
 # Zyrexnn/Cybermes
 
-⭐ 1,127 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Zyrexnn/Cybermes) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 AI agent 的授权渗透测试与漏洞赏金自动化框架**
 
@@ -11,7 +11,7 @@ Cybermes 是一个进攻性安全自动化框架，面向授权的漏洞赏金�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

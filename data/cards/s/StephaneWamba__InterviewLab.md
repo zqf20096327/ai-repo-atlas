@@ -1,6 +1,6 @@
 # StephaneWamba/InterviewLab
 
-⭐ 10 · Python · 推送 2026-01-21 · [GitHub](https://github.com/StephaneWamba/InterviewLab) · [官网](https://lab-interview.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向求职者的 AI 语音模拟技术面试练习平台**
 

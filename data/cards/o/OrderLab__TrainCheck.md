@@ -1,6 +1,6 @@
 # OrderLab/TrainCheck
 
-⭐ 76 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/OrderLab/TrainCheck) · [官网](http://orderlab.io/TrainCheck/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI 训练的观测框架：学习健康运行的不变量以捕获静默训练错误**
 
@@ -11,7 +11,7 @@ TrainCheck 通过追踪 PyTorch API 调用与模型状态变化，先从一次�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

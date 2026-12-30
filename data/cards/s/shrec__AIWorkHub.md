@@ -1,6 +1,6 @@
 # shrec/AIWorkHub
 
-⭐ 12 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/shrec/AIWorkHub) · [官网](https://shrec.github.io/AIWorkHub/) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/shrec/AIWorkHub) · [官网](https://shrec.github.io/AIWorkHub/) · 组织维护
 
 **VS Code/MCP 控制平面：以任务卡与评审闭环管理多模型编程 agent**
 
@@ -46,12 +46,12 @@ AIWorkHub 是 VS Code 扩展与 stdio MCP 服务器，将大型项目拆分为�
 ```mermaid
 xychart-beta
     title "shrec/AIWorkHub 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 12（+0）
 
 
 ---

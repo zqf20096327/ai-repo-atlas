@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/document-ai-samples
 
-⭐ 331 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/GoogleCloudPlatform/document-ai-samples) · [官网](https://cloud.google.com/document-ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Google Cloud Document AI 的示例代码与演示集**
 
@@ -11,7 +11,7 @@ GoogleCloudPlatform 维护的 Document AI 示例仓库，收录 15 个官方示�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # j0hanz/filesystem-mcp
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/j0hanz/filesystem-mcp) · [官网](https://github.com/j0hanz/filesystem-mcp#readme) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/j0hanz/filesystem-mcp) · [官网](https://github.com/j0hanz/filesystem-mcp#readme) · 个人维护
 
 **让 AI 助手安全读写本地文件的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "j0hanz/filesystem-mcp 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-16", "2026-12-30"]
     y-axis "stars" 35 --> 38
     line [36, 37, 36, 36]
 ```
 
-2026-11-30 36 → 2026-12-29 36（+0）
+2026-12-01 36 → 2026-12-30 36（+0）
 
 
 ---

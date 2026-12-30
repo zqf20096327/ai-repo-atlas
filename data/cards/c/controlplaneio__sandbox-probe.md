@@ -1,6 +1,6 @@
 # controlplaneio/sandbox-probe
 
-⭐ 30 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/controlplaneio/sandbox-probe) · [官网](https://control-plane.io) · 组织维护
+⭐ 31 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/controlplaneio/sandbox-probe) · [官网](https://control-plane.io) · 组织维护
 
 **探测 AI 编码代理沙箱边界的 Go 静态二进制安全审计工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "controlplaneio/sandbox-probe 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 27 --> 31
-    line [28, 29, 30, 30]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 27 --> 32
+    line [28, 29, 30, 31]
 ```
 
-2026-11-30 28 → 2026-12-29 30（+2）
+2026-12-01 28 → 2026-12-30 31（+3）
 
 
 ---

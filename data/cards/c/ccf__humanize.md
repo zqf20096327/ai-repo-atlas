@@ -1,6 +1,6 @@
 # ccf/humanize
 
-⭐ 10 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/ccf/humanize) · [官网](https://github.com/ccf/humanize) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/ccf/humanize) · [官网](https://github.com/ccf/humanize) · 个人维护
 
 **审计并改写文本中 AI 写作痕迹的 agent 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ccf/humanize 星数(近 3 点)"
-    x-axis ["2026-10-23", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 2 --> 11
-    line [3, 10, 10]
+    x-axis ["2026-10-23", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 2 --> 12
+    line [3, 10, 11]
 ```
 
-2026-10-23 3 → 2026-12-29 10（+7）
+2026-10-23 3 → 2026-12-30 11（+8）
 
 
 ---

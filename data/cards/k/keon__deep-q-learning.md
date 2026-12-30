@@ -1,6 +1,6 @@
 # keon/deep-q-learning
 
-⭐ 1,334 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/keon/deep-q-learning) · [官网](https://keon.kim/writing/deep-q-learning/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Keras 实现的极简 DQN/DDQN 深度强化学习示例代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

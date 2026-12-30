@@ -1,6 +1,6 @@
 # woXrooX/x
 
-⭐ 17 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/woXrooX/x) · [官网](https://www.woXrooX.com/developer/tools/x) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **加速 Web 应用创建初始阶段的开发工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # hailo-ai/tappas
 
-⭐ 205 · C++ · LGPL-2.1 · 推送 2026-12-08 · [GitHub](https://github.com/hailo-ai/tappas) · [官网](http://hailo.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为使用 Hailo 硬件的系统提供视频 AI 流水线构建基础设施**
 
@@ -11,7 +11,7 @@ TAPPAS 是 Hailo 面向视频处理的流水线基础设施，提供 GStreamer �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | LGPL-2.1 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

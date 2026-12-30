@@ -1,6 +1,6 @@
 # langchain-ai/text-to-sql-agent
 
-⭐ 47 · Jupyter Notebook · 推送 2026-11-07 · [GitHub](https://github.com/langchain-ai/text-to-sql-agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自然语言查询数据库的 Text-to-SQL Agent 示例工程**
 

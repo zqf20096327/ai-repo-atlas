@@ -1,6 +1,6 @@
 # OpenRaiser/OmniOpt
 
-⭐ 39 · Python · 推送 2026-07-07 · [GitHub](https://github.com/OpenRaiser/OmniOpt) · [官网](https://openraiser.github.io/OmniOpt/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向 LLM 预训练的现代优化器两阶段评测基准**
 

@@ -1,6 +1,6 @@
 # lora-studio/lora-studio
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lora-studio/lora-studio) · [官网](https://github.com/lora-studio/lora-studio/releases) · 组织维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lora-studio/lora-studio) · [官网](https://github.com/lora-studio/lora-studio/releases) · 组织维护
 
 **本地优先桌面工作台：准备图像数据集并配置 LoRA 训练**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lora-studio/lora-studio 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-26 5 → 2026-12-29 5（+0）
+2026-12-26 5 → 2026-12-30 5（+0）
 
 
 ---

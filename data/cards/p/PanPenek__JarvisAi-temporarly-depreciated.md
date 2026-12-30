@@ -1,6 +1,6 @@
 # PanPenek/JarvisAi-temporarly-depreciated
 
-⭐ 27 · Python · 推送 2026-11-21 · [GitHub](https://github.com/PanPenek/JarvisAi-temporarly-depreciated) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **全本地离线 AI 语音助手，含唤醒词与屏幕视觉**
 

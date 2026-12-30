@@ -45,12 +45,12 @@ CyberLoop 是用 TypeScript 编写的 agent 中间件框架：将任意 agent �
 ```mermaid
 xychart-beta
     title "roackb2/cyberloop 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 16（+0）
 
 
 ---

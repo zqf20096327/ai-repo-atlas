@@ -1,6 +1,6 @@
 # data-privacy-stack/presidio-research
 
-⭐ 325 · Jupyter Notebook · MIT · 推送 2026-12-23 · [GitHub](https://github.com/data-privacy-stack/presidio-research) · [官网](https://data-privacy-stack.github.io/presidio-research/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PII 检测模型的评测与合成数据生成工具包**
 
@@ -11,7 +11,7 @@ Presidio 生态的数据科学配套包（PyPI 包名 presidio-evaluator）：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

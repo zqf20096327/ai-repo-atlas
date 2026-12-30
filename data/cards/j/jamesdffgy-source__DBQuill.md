@@ -1,6 +1,6 @@
 # jamesdffgy-source/DBQuill
 
-⭐ 29 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/jamesdffgy-source/DBQuill) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地优先的 Windows AI 数据库代理：自然语言查询与安全写入 SQLite/MySQL/PostgreSQL**
 
@@ -11,7 +11,7 @@ Windows 桌面 AI 数据库代理，将自然语言请求转换为经过审查�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

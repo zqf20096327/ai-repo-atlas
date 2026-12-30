@@ -1,6 +1,6 @@
 # LiveXY/elearning
 
-⭐ 134 · HTML · NOASSERTION · 推送 2026-07-07 · [GitHub](https://github.com/LiveXY/elearning) · 个人维护 · 中文 README
+⭐ 135 · HTML · NOASSERTION · 推送 2026-07-07 · [GitHub](https://github.com/LiveXY/elearning) · 个人维护 · 中文 README
 
 **个人技术学习笔记集合：Linux/数据库/服务器等命令与文档**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "LiveXY/elearning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 133 --> 135
-    line [134, 134]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 133 --> 136
+    line [134, 135]
 ```
 
-2026-11-30 134 → 2026-12-29 134（+0）
+2026-12-01 134 → 2026-12-30 135（+1）
 
 
 ---

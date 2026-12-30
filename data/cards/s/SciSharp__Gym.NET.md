@@ -1,6 +1,6 @@
 # SciSharp/Gym.NET
 
-⭐ 142 · C# · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/SciSharp/Gym.NET) · [官网](https://scisharp.github.io/Gym.NET/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **.NET 开发者的强化学习环境库：Gymnasium 环境的纯 C# 移植**
 
@@ -11,7 +11,7 @@ Gymnasium 1.4.0 环境与 API 在 .NET 上的移植，全部以托管 C# 实现�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

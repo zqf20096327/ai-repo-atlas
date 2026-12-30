@@ -1,6 +1,6 @@
 # Sakaax/ux-pilot
 
-⭐ 22 · TypeScript · MIT · 推送 2026-04-02 · [GitHub](https://github.com/Sakaax/ux-pilot) · [官网](https://ux-pilot.sakaax.com/) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-04-02 · [GitHub](https://github.com/Sakaax/ux-pilot) · [官网](https://ux-pilot.sakaax.com/) · 个人维护
 
 **Claude Code 的 UX 设计插件：376 条规则驱动从需求到验证流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sakaax/ux-pilot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-30 23（+1）
 
 
 ---

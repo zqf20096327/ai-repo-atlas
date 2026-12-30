@@ -1,6 +1,6 @@
 # cc6pzupa/cc-deal-hunter
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/cc6pzupa/cc-deal-hunter) · [官网](https://wool.eshop.us.ci) · 个人维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/cc6pzupa/cc-deal-hunter) · [官网](https://wool.eshop.us.ci) · 个人维护 · 中文 README
 
 **给 AI agent 装的薅羊毛技能：发现、核对、去重并自动领优惠**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cc6pzupa/cc-deal-hunter 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-11-30 3 → 2026-12-29 3（+0）
+2026-12-01 3 → 2026-12-30 5（+2）
 
 
 ---

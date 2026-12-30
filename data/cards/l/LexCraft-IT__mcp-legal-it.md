@@ -1,6 +1,6 @@
 # LexCraft-IT/mcp-legal-it
 
-⭐ 37 · Python · MPL-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/LexCraft-IT/mcp-legal-it) · [官网](https://lexcraft-it.github.io/mcp-legal-it/) · 组织维护
+⭐ 37 · Python · MPL-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/LexCraft-IT/mcp-legal-it) · [官网](https://lexcraft-it.github.io/mcp-legal-it/) · 组织维护
 
 **面向意大利法律场景的 MCP 服务器与 Claude 插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LexCraft-IT/mcp-legal-it 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-12", "2026-12-19", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-12", "2026-12-19", "2026-12-21", "2026-12-30"]
     y-axis "stars" 32 --> 38
     line [33, 34, 35, 36, 37, 37]
 ```
 
-2026-11-23 33 → 2026-12-29 37（+4）
+2026-11-23 33 → 2026-12-30 37（+4）
 
 
 ---

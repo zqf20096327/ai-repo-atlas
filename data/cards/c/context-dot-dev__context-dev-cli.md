@@ -1,6 +1,6 @@
 # context-dot-dev/context-dev-cli
 
-⭐ 14 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/context-dot-dev/context-dev-cli) · [官网](https://context.dev) · 组织维护
+⭐ 15 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/context-dot-dev/context-dev-cli) · [官网](https://context.dev) · 组织维护
 
 **面向终端与编码 agent 的网页抓取/搜索/截图 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "context-dot-dev/context-dev-cli 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 13, 14, 14]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 12, 13, 14, 15]
 ```
 
-2026-11-30 10 → 2026-12-29 14（+4）
+2026-12-01 10 → 2026-12-30 15（+5）
 
 
 ---

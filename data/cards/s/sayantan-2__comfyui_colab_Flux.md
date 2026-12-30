@@ -1,6 +1,6 @@
 # sayantan-2/comfyui_colab_Flux
 
-⭐ 16 · Jupyter Notebook · 推送 2026-01-04 · [GitHub](https://github.com/sayantan-2/comfyui_colab_Flux) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Google Colab 免费版上运行 ComfyUI/Flux 出图的笔记本**
 

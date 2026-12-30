@@ -1,6 +1,6 @@
 # PaddlePaddle/benchmark
 
-⭐ 81 · Python · 推送 2026-04-07 · [GitHub](https://github.com/PaddlePaddle/benchmark) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **PaddlePaddle v1.5.0 训练性能与显存占用基准测试报告**
 

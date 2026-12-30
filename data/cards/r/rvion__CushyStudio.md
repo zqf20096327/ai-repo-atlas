@@ -1,6 +1,6 @@
 # rvion/CushyStudio
 
-⭐ 815 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/rvion/CushyStudio) · [官网](https://docs.cushystudio.com/) · 个人维护
+⭐ 816 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/rvion/CushyStudio) · [官网](https://docs.cushystudio.com/) · 个人维护
 
 **面向创作者的生成式 AI 平台：制作图像、视频与 3D**
 
@@ -46,12 +46,12 @@ CushyStudio 是一个生成式 AI 平台，面向不同水平的创作者，提�
 ```mermaid
 xychart-beta
     title "rvion/CushyStudio 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-30"]
     y-axis "stars" 814 --> 817
-    line [815, 816, 815, 815]
+    line [815, 816, 815, 816]
 ```
 
-2026-11-30 815 → 2026-12-29 815（+0）
+2026-12-01 815 → 2026-12-30 816（+1）
 
 
 ---

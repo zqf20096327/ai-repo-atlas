@@ -1,6 +1,6 @@
 # martinpercu/Odoo-AI-Agent
 
-⭐ 12 · TypeScript · 推送 2026-12-27 · [GitHub](https://github.com/martinpercu/Odoo-AI-Agent) · [官网](https://theodooagent.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用自然语言查询和管理 Odoo ERP 的 AI 对话前端**
 

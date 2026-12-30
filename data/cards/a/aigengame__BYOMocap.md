@@ -1,6 +1,6 @@
 # aigengame/BYOMocap
 
-⭐ 26 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/aigengame/BYOMocap) · [官网](https://aigengame.xyz/byomocap/) · 组织维护 · 中文 README
+⭐ 35 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/aigengame/BYOMocap) · [官网](https://aigengame.xyz/byomocap/) · 组织维护 · 中文 README
 
 **游戏开发者的本地 AI 视频转 3D 动作捕捉管线**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aigengame/BYOMocap 星数(近 10 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 7 --> 27
-    line [8, 10, 12, 16, 19, 21, 22, 24, 26, 26]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 6 --> 37
+    line [8, 10, 12, 16, 19, 21, 22, 24, 26, 35]
 ```
 
-2026-12-10 8 → 2026-12-29 26（+18）
+2026-12-10 8 → 2026-12-30 35（+27）
 
 
 ---

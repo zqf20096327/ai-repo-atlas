@@ -1,6 +1,6 @@
 # devwithmohit/ai-agent-architecture-patterns
 
-⭐ 13 · MIT · 推送 2026-01-31 · [GitHub](https://github.com/devwithmohit/ai-agent-architecture-patterns) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向工程师的 AI Agent 架构模式与生产实践参考指南**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

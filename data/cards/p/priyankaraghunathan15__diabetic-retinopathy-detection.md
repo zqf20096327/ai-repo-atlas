@@ -1,6 +1,6 @@
 # priyankaraghunathan15/diabetic-retinopathy-detection
 
-⭐ 12 · Jupyter Notebook · 推送 2026-04-07 · [GitHub](https://github.com/priyankaraghunathan15/diabetic-retinopathy-detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 EfficientNet 的糖尿病视网膜病变五级分类模型**
 

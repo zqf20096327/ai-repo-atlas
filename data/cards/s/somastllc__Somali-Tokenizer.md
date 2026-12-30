@@ -1,6 +1,6 @@
 # somastllc/Somali-Tokenizer
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/somastllc/Somali-Tokenizer) · [官网](https://huggingface.co/somast/somali-tokenizer) · 组织维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/somastllc/Somali-Tokenizer) · [官网](https://huggingface.co/somast/somali-tokenizer) · 组织维护
 
 **面向索马里语的 48k ByteLevel BPE 子词分词器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "somastllc/Somali-Tokenizer 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-29"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14, 14]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-30"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-30 12 → 2026-12-29 14（+2）
+2026-12-01 12 → 2026-12-30 15（+3）
 
 
 ---

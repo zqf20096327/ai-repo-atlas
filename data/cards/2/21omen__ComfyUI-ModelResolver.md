@@ -1,6 +1,6 @@
 # 21omen/ComfyUI-ModelResolver
 
-⭐ 13 · Python · MIT · 推送 2026-08-02 · [GitHub](https://github.com/21omen/ComfyUI-ModelResolver) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 自定义节点：检测并补齐工作流缺失模型**
 
@@ -11,7 +11,7 @@ ComfyUI 扩展，分析活动工作流图（忽略静音/旁路/未连接节点�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

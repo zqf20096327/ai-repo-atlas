@@ -1,6 +1,6 @@
 # shaqmughal/seekstone
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/shaqmughal/seekstone) · [官网](https://seekstone.dev) · 个人维护
+⭐ 42 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/shaqmughal/seekstone) · [官网](https://seekstone.dev) · 个人维护
 
 **面向 MCP 客户端的 Obsidian 库直读检索服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shaqmughal/seekstone 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
     y-axis "stars" 40 --> 43
     line [41, 42, 42]
 ```
 
-2026-11-30 41 → 2026-12-29 42（+1）
+2026-12-01 41 → 2026-12-30 42（+1）
 
 
 ---

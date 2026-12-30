@@ -1,6 +1,6 @@
 # SandeshYaar/antigravity-animated-shorts
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/SandeshYaar/antigravity-animated-shorts) · [官网](https://www.sandeshagrawal.tech/links) · 个人维护
+⭐ 44 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/SandeshYaar/antigravity-animated-shorts) · [官网](https://www.sandeshagrawal.tech/links) · 个人维护
 
 **为 Google Antigravity 提供的 2D-in-3D 竖屏动画短片制作技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SandeshYaar/antigravity-animated-shorts 星数(近 7 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 30 --> 42
-    line [31, 32, 34, 35, 37, 41, 41]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 30 --> 45
+    line [31, 32, 34, 35, 37, 41, 44]
 ```
 
-2026-12-23 31 → 2026-12-29 41（+10）
+2026-12-23 31 → 2026-12-30 44（+13）
 
 
 ---

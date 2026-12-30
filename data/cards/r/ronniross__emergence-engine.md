@@ -1,6 +1,6 @@
 # ronniross/emergence-engine
 
-⭐ 11 · MIT · 推送 2026-07-21 · [GitHub](https://github.com/ronniross/emergence-engine) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **关于意识与涌现现象的机器学习数据集与研究模块**
 
@@ -11,7 +11,7 @@ README 仅两行，声明本仓库是一个机器学习数据集与研究模块�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

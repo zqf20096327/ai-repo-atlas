@@ -1,6 +1,6 @@
 # PYU224/tagdb-updater
 
-⭐ 10 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/PYU224/tagdb-updater) · [官网](https://pyu224.github.io/tagdb-updater/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **供 NovelAI/Stable Diffusion 用户的 Danbooru 日文标签数据集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

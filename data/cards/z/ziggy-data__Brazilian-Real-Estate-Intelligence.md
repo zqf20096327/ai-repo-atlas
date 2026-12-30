@@ -1,6 +1,6 @@
 # ziggy-data/Brazilian-Real-Estate-Intelligence
 
-⭐ 42 · Python · 推送 2026-04-19 · [GitHub](https://github.com/ziggy-data/Brazilian-Real-Estate-Intelligence) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **巴西 Zap 房产网站爬取、ETL 与房价线性回归分析项目**
 

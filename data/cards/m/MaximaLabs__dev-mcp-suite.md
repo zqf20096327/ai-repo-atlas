@@ -1,6 +1,6 @@
 # MaximaLabs/dev-mcp-suite
 
-⭐ 97 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/MaximaLabs/dev-mcp-suite) · [官网](https://maximalabs.tech) · 个人维护
+⭐ 97 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/MaximaLabs/dev-mcp-suite) · [官网](https://maximalabs.tech) · 个人维护
 
 **为 AI 编码代理提供本地持久记忆与会话交接的 MCP 服务器套件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MaximaLabs/dev-mcp-suite 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-11-29", "2026-12-25", "2026-12-30"]
     y-axis "stars" 95 --> 98
     line [96, 97, 97]
 ```
 
-2026-11-28 96 → 2026-12-29 97（+1）
+2026-11-29 96 → 2026-12-30 97（+1）
 
 
 ---

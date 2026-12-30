@@ -1,6 +1,6 @@
 # microsoft/vattention
 
-⭐ 534 · C · MIT · 推送 2026-08-24 · [GitHub](https://github.com/microsoft/vattention) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LLM 推理服务的 KV-cache 动态内存管理器，替代 PagedAttention**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # steveyeow/Feynman
 
-⭐ 164 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/steveyeow/Feynman) · [官网](https://feynman.wiki) · 个人维护
+⭐ 165 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/steveyeow/Feynman) · [官网](https://feynman.wiki) · 个人维护
 
 **与书籍和名家智能体对话的知识网络应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "steveyeow/Feynman 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 163 --> 165
-    line [164, 164]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 163 --> 166
+    line [164, 165]
 ```
 
-2026-11-30 164 → 2026-12-29 164（+0）
+2026-12-01 164 → 2026-12-30 165（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # andreagemelli/doc2graph
 
-⭐ 144 · Jupyter Notebook · MIT · 推送 2026-11-22 · [GitHub](https://github.com/andreagemelli/doc2graph) · [官网](https://deepwiki.com/andreagemelli/doc2graph/1-overview) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将文档转成图并用 GNN 做任务无关理解的 PyTorch 库**
 
@@ -11,7 +11,7 @@ ECCV 2022 TiE 论文的官方实现：把文档（表单、业务文档等）表
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

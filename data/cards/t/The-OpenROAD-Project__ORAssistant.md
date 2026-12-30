@@ -1,6 +1,6 @@
 # The-OpenROAD-Project/ORAssistant
 
-⭐ 53 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/The-OpenROAD-Project/ORAssistant) · 组织维护
+⭐ 53 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/The-OpenROAD-Project/ORAssistant) · 组织维护
 
 **为 OpenROAD 用户提供文档问答的 RAG 聊天助手**
 
@@ -47,12 +47,12 @@ ORAssistant 是 OpenROAD 及其 OpenROAD-flow-scripts 的聊天助手，对官�
 ```mermaid
 xychart-beta
     title "The-OpenROAD-Project/ORAssistant 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-14", "2026-12-30"]
     y-axis "stars" 50 --> 54
     line [51, 52, 53, 53]
 ```
 
-2026-11-30 51 → 2026-12-29 53（+2）
+2026-12-01 51 → 2026-12-30 53（+2）
 
 
 ---

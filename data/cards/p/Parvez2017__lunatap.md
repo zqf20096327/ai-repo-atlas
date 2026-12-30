@@ -1,6 +1,6 @@
 # Parvez2017/lunatap
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Parvez2017/lunatap) · [官网](https://parvez2017.github.io/lunatap/) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Parvez2017/lunatap) · [官网](https://parvez2017.github.io/lunatap/) · 组织维护
 
 **让 AI 编码代理在模拟器/真机上构建并测试 iOS 应用的 MCP 服务器**
 
@@ -46,12 +46,12 @@ Lunatap 是一个开源 MCP 服务器，接入 Claude Code、Cursor 等编码代
 ```mermaid
 xychart-beta
     title "Parvez2017/lunatap 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-03", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-03 3 → 2026-12-29 3（+0）
+2026-12-03 3 → 2026-12-30 4（+1）
 
 
 ---

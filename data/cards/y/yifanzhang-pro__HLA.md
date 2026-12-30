@@ -1,6 +1,6 @@
 # yifanzhang-pro/HLA
 
-⭐ 104 · HTML · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/yifanzhang-pro/HLA) · [官网](https://yifanzhang-pro.github.io/HLA) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **论文项目页：高阶线性注意力机制的论文介绍**
 
@@ -11,7 +11,7 @@ HLA（Higher-order Linear Attention）的研究项目页面，介绍一种因果
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

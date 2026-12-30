@@ -1,6 +1,6 @@
 # ucbrise/flor
 
-⭐ 161 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/ucbrise/flor) · [官网](https://rlnsanz.github.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 ML 训练与评估的实验追踪与复盘日志库**
 
@@ -11,7 +11,7 @@ FlorDB 是 Python 实验追踪库：在训练脚本中 import flordb 即可捕�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

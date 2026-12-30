@@ -1,6 +1,6 @@
 # JeongSoonMin/herdr-plugin-llmon
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/JeongSoonMin/herdr-plugin-llmon) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/JeongSoonMin/herdr-plugin-llmon) · 个人维护
 
 **Herdr 插件：监控本地 LLM 服务并卸载已加载模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JeongSoonMin/herdr-plugin-llmon 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-26 3 → 2026-12-29 3（+0）
+2026-12-26 3 → 2026-12-30 3（+0）
 
 
 ---

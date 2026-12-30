@@ -1,6 +1,6 @@
 # BrokkAi/bifrost
 
-⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/BrokkAi/bifrost) · [官网](http://bifrost.slopcop.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 AI 编码代理与编辑器提供多语言静态代码分析的工具箱**
 
@@ -11,7 +11,7 @@ Brokk 用 Rust 编写的静态分析工具箱，为 13 种语言（C/C++/C#/Go/J
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

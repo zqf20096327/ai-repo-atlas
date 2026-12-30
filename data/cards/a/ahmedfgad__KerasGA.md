@@ -1,6 +1,6 @@
 # ahmedfgad/KerasGA
 
-⭐ 38 · Jupyter Notebook · 推送 2026-10-17 · [GitHub](https://github.com/ahmedfgad/KerasGA) · [官网](https://pygad.readthedocs.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **PyGAD 子模块：用遗传算法训练 Keras 模型**
 

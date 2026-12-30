@@ -1,6 +1,6 @@
 # lawrence3699/jev-style
 
-⭐ 130 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/lawrence3699/jev-style) · [官网](https://jevstyle.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本机运行的小型决策模型工具包：分类/路由/打分并输出概率**
 
@@ -11,7 +11,7 @@ Jev-Style 包含 0.8B 与 2B（基于 Qwen3.5 微调）两个决策模型及配�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

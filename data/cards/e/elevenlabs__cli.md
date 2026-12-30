@@ -1,6 +1,6 @@
 # elevenlabs/cli
 
-⭐ 117 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/elevenlabs/cli) · [官网](https://www.elevenlabs.io) · 组织维护
+⭐ 118 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/elevenlabs/cli) · [官网](https://www.elevenlabs.io) · 组织维护
 
 **给开发者的 ElevenLabs 平台命令行工具：全 API 接入与 Agent 配置管理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "elevenlabs/cli 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-10", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 113 --> 118
-    line [114, 115, 116, 117, 117]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-10", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 113 --> 119
+    line [114, 115, 116, 117, 118]
 ```
 
-2026-11-30 114 → 2026-12-29 117（+3）
+2026-12-01 114 → 2026-12-30 118（+4）
 
 
 ---

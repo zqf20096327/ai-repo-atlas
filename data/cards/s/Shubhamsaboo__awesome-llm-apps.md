@@ -1,6 +1,6 @@
 # Shubhamsaboo/awesome-llm-apps
 
-⭐ 149,625 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps) · [官网](https://x.com/Saboo_Shubham_) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI Agent、技能与 RAG 应用开源模板合集，供开发者克隆使用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ArtCog/chatmonteur
 
-⭐ 10 · HTML · MIT · 推送 2026-08-21 · [GitHub](https://github.com/ArtCog/chatmonteur) · 个人维护 · 中文 README
+⭐ 11 · HTML · MIT · 推送 2026-08-21 · [GitHub](https://github.com/ArtCog/chatmonteur) · 个人维护 · 中文 README
 
 **给 talking-head 视频创作者的 agent 编排剪辑工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ArtCog/chatmonteur 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-30 11（+1）
 
 
 ---

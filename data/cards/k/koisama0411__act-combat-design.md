@@ -1,6 +1,6 @@
 # koisama0411/act-combat-design
 
-⭐ 100 · HTML · NOASSERTION · 推送 2026-07-14 · [GitHub](https://github.com/koisama0411/act-combat-design) · 个人维护 · 中文 README
+⭐ 101 · HTML · NOASSERTION · 推送 2026-07-14 · [GitHub](https://github.com/koisama0411/act-combat-design) · 个人维护 · 中文 README
 
 **动作游戏战斗设计方法论知识库，供任意 AI agent 加载使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "koisama0411/act-combat-design 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-10", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 96 --> 101
-    line [97, 98, 99, 100, 100]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-10", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 96 --> 102
+    line [97, 98, 99, 100, 101]
 ```
 
-2026-11-30 97 → 2026-12-29 100（+3）
+2026-12-01 97 → 2026-12-30 101（+4）
 
 
 ---

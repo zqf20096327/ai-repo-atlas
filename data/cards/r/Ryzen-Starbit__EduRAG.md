@@ -1,6 +1,6 @@
 # Ryzen-Starbit/EduRAG
 
-⭐ 11 · Python · 推送 2026-11-09 · [GitHub](https://github.com/Ryzen-Starbit/EduRAG) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向印度学生的多语言 NCERT 课本问答 RAG 系统**
 

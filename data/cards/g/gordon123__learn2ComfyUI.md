@@ -1,6 +1,6 @@
 # gordon123/learn2ComfyUI
 
-⭐ 12 · Jupyter Notebook · 推送 2026-12-06 · [GitHub](https://github.com/gordon123/learn2ComfyUI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向新手的 ComfyUI 学习资源与自定义节点策展清单**
 

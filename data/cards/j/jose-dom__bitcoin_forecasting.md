@@ -1,6 +1,6 @@
 # jose-dom/bitcoin_forecasting
 
-⭐ 12 · Jupyter Notebook · 推送 2026-02-22 · [GitHub](https://github.com/jose-dom/bitcoin_forecasting) · [官网](https://jose-dom.com/post/67/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 VAR/XGBoost/Prophet 预测比特币价格的 Jupyter 笔记本项目**
 

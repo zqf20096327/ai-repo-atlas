@@ -1,6 +1,6 @@
 # mlr-org/mlr3db
 
-⭐ 23 · R · LGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/mlr-org/mlr3db) · [官网](https://mlr3db.mlr-org.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 包：让 mlr3 透明对接数据库的数据后端扩展**
 
@@ -11,7 +11,7 @@ mlr3 生态的 R 扩展包，为 mlr3 机器学习框架提供三种 DataBackend
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | LGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

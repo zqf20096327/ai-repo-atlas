@@ -1,6 +1,6 @@
 # Snseam/awesome-agent-memory
 
-⭐ 24 · Ruby · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Snseam/awesome-agent-memory) · 个人维护 · 中文 README
+⭐ 25 · Ruby · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Snseam/awesome-agent-memory) · 个人维护 · 中文 README
 
 **LLM 智能体长期记忆领域的论文、产品与基准清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Snseam/awesome-agent-memory 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-11-30 23 → 2026-12-29 24（+1）
+2026-12-01 23 → 2026-12-30 25（+2）
 
 
 ---

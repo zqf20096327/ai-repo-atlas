@@ -1,6 +1,6 @@
 # Sunil56224972/-Face-Recognition-based-Smart-Attendance-System-using-IoT.Sunil
 
-⭐ 10 · C · 推送 2026-05-09 · [GitHub](https://github.com/Sunil56224972/-Face-Recognition-based-Smart-Attendance-System-using-IoT.Sunil) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ESP32-CAM+OpenCV 实时人脸识别考勤系统**
 

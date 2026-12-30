@@ -1,6 +1,6 @@
 # JulianCodespoti/omp-pulse
 
-⭐ 22 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/JulianCodespoti/omp-pulse) · [官网](https://juliancodespoti.github.io/omp-pulse/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在手机上远程查看与操控 omp 编码 agent 的移动应用**
 
@@ -11,7 +11,7 @@ OMP Pulse 是 Oh My Pi (omp) AI 编码 agent 的移动客户端与 PWA，支持�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

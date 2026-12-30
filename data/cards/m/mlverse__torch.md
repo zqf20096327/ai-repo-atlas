@@ -1,6 +1,6 @@
 # mlverse/torch
 
-⭐ 568 · C++ · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/mlverse/torch) · [官网](https://torch.mlverse.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 语言的 Torch 深度学习接口：张量运算与自动微分**
 
@@ -11,7 +11,7 @@ mlverse 维护的 R 包，封装 libtorch 提供 R 语言版本的张量创建�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

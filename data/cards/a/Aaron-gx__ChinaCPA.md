@@ -1,6 +1,6 @@
 # Aaron-gx/ChinaCPA
 
-⭐ 17 · Go · 推送 2026-12-05 · [GitHub](https://github.com/Aaron-gx/ChinaCPA) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **纳管六大国产 AI 平台账号的多协议反代网关**
 

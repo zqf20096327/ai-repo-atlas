@@ -1,6 +1,6 @@
 # dunetrace/dunetrace
 
-⭐ 75 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/dunetrace/dunetrace) · [官网](https://dunetrace.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI agent 运行时可靠性层：实时捕获并阻断故障**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

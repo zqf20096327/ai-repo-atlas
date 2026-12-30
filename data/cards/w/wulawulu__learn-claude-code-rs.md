@@ -1,6 +1,6 @@
 # wulawulu/learn-claude-code-rs
 
-⭐ 160 · Rust · MIT · 推送 2026-10-19 · [GitHub](https://github.com/wulawulu/learn-claude-code-rs) · 个人维护 · 中文 README
+⭐ 162 · Rust · MIT · 推送 2026-10-19 · [GitHub](https://github.com/wulawulu/learn-claude-code-rs) · 个人维护 · 中文 README
 
 **Rust 编写的渐进式 AI Agent Harness 教程（21 章 + 完整版）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wulawulu/learn-claude-code-rs 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 158 --> 161
-    line [159, 160, 159, 160, 160]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 158 --> 163
+    line [159, 160, 159, 160, 162]
 ```
 
-2026-11-30 159 → 2026-12-29 160（+1）
+2026-12-01 159 → 2026-12-30 162（+3）
 
 
 ---

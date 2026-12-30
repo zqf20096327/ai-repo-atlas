@@ -1,6 +1,6 @@
 # tamanitomo/tamanitomo
 
-⭐ 47 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/tamanitomo/tamanitomo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 AI 陪伴应用：本地运行、持久记忆、自主日程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

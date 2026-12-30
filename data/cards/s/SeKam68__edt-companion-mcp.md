@@ -1,6 +1,6 @@
 # SeKam68/edt-companion-mcp
 
-⭐ 10 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/SeKam68/edt-companion-mcp) · [官网](https://sekam68.github.io/edt-companion-mcp/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **1C:EDT 内置 MCP 服务器，让 AI 代理读取和编辑 EDT 项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # CCOSTAN/Home-AssistantConfig
 
-⭐ 5,352 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/CCOSTAN/Home-AssistantConfig) · [官网](https://www.vcloudinfo.com/) · 个人维护
+⭐ 5,355 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/CCOSTAN/Home-AssistantConfig) · [官网](https://www.vcloudinfo.com/) · 个人维护
 
 **个人智能家居 Home Assistant 配置展示，供浏览借鉴自动化思路**
 
@@ -46,12 +46,12 @@ Bear Stone Smart Home 的实时 Home Assistant 配置仓库，公开真实的自
 ```mermaid
 xychart-beta
     title "CCOSTAN/Home-AssistantConfig 星数(近 12 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 5336 --> 5353
-    line [5337, 5339, 5340, 5347, 5348, 5349, 5348, 5347, 5349, 5350, 5352, 5352]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 5336 --> 5356
+    line [5337, 5339, 5340, 5347, 5348, 5349, 5348, 5347, 5349, 5350, 5352, 5355]
 ```
 
-2026-11-30 5,337 → 2026-12-29 5,352（+15）
+2026-12-01 5,337 → 2026-12-30 5,355（+18）
 
 
 ---

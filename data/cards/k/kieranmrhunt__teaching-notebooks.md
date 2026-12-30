@@ -1,6 +1,6 @@
 # kieranmrhunt/teaching-notebooks
 
-⭐ 21 · Jupyter Notebook · 推送 2026-11-24 · [GitHub](https://github.com/kieranmrhunt/teaching-notebooks) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **气象学与机器学习教学的可运行 Jupyter 笔记本集**
 

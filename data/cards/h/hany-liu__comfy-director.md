@@ -1,6 +1,6 @@
 # hany-liu/comfy-director
 
-⭐ 11 · JavaScript · 推送 2026-09-02 · [GitHub](https://github.com/hany-liu/comfy-director) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给本地 ComfyUI 用户的浏览器长视频导演台：故事拆段生成拼接成片**
 

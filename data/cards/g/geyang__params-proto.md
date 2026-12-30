@@ -1,6 +1,6 @@
 # geyang/params-proto
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-02-05 · [GitHub](https://github.com/geyang/params-proto) · [官网](https://params-proto.readthedocs.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **声明式定义参数并自动生成 CLI 的 Python 装饰器库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

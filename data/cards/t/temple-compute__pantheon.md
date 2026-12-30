@@ -1,6 +1,6 @@
 # temple-compute/pantheon
 
-⭐ 12 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/temple-compute/pantheon) · [官网](https://templecompute.com) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/temple-compute/pantheon) · [官网](https://templecompute.com) · 组织维护
 
 **面向科研用户的 Horus Runtime 科学计算工作流集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "temple-compute/pantheon 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-30"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

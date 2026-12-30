@@ -1,6 +1,6 @@
 # microsoft/RAS
 
-⭐ 157 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/microsoft/RAS) · [官网](https://aka.ms/ras-dit) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **扩散 Transformer 的区域自适应采样库：加速推理**
 
@@ -11,7 +11,7 @@ CVPR 2026 论文 Region-Adaptive Sampling 的开源实现。它不再对图像�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

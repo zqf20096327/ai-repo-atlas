@@ -1,6 +1,6 @@
 # mansoor-mamnoon/codeglance
 
-⭐ 73 · TypeScript · MIT · 推送 2026-06-03 · [GitHub](https://github.com/mansoor-mamnoon/codeglance) · [官网](https://www.npmjs.com/package/codeglance) · 个人维护
+⭐ 74 · TypeScript · MIT · 推送 2026-06-03 · [GitHub](https://github.com/mansoor-mamnoon/codeglance) · [官网](https://www.npmjs.com/package/codeglance) · 个人维护
 
 **一条命令生成代码仓库导览与 LLM 上下文简报的 CLI 工具**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mansoor-mamnoon/codeglance 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 72 --> 74
-    line [73, 73]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 72 --> 75
+    line [73, 74]
 ```
 
-2026-11-30 73 → 2026-12-29 73（+0）
+2026-12-01 73 → 2026-12-30 74（+1）
 
 
 ---

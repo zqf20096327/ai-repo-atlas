@@ -1,6 +1,6 @@
 # lynbyte/muse-gateway
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lynbyte/muse-gateway) · [官网](https://www.npmjs.com/package/muse-gateway) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lynbyte/muse-gateway) · [官网](https://www.npmjs.com/package/muse-gateway) · 个人维护
 
 **把 muse.ai 账号转成 OpenAI 兼容 API 的本地网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lynbyte/muse-gateway 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-26", "2026-12-30"]
     y-axis "stars" 2 --> 13
-    line [7, 8, 11, 12, 3, 3]
+    line [7, 8, 11, 12, 3, 4]
 ```
 
-2026-11-26 7 → 2026-12-29 3（-4）
+2026-11-26 7 → 2026-12-30 4（-3）
 
 
 ---

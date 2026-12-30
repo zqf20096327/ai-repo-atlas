@@ -1,6 +1,6 @@
 # Luis000923/foker
 
-⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Luis000923/foker) · [官网](https://foker.pdsx.org/) · 个人维护
+⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Luis000923/foker) · [官网](https://foker.pdsx.org/) · 个人维护
 
 **为 AI 编码代理提供项目地图、上下文包与校验门的基础设施**
 
@@ -47,12 +47,12 @@ Foker 是安装到代码仓库中的 CLI 与 MCP 服务器，面向在 TypeScrip
 ```mermaid
 xychart-beta
     title "Luis000923/foker 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-27", "2026-12-30"]
     y-axis "stars" 13 --> 19
     line [14, 16, 17, 18, 18]
 ```
 
-2026-12-14 14 → 2026-12-29 18（+4）
+2026-12-14 14 → 2026-12-30 18（+4）
 
 
 ---

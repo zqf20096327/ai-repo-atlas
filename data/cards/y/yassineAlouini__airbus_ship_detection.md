@@ -1,6 +1,6 @@
 # yassineAlouini/airbus_ship_detection
 
-⭐ 15 · Python · 推送 2026-10-04 · [GitHub](https://github.com/yassineAlouini/airbus_ship_detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Kaggle Airbus 船只检测竞赛的个人解决方案代码**
 

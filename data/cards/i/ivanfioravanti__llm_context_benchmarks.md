@@ -1,6 +1,6 @@
 # ivanfioravanti/llm_context_benchmarks
 
-⭐ 112 · Python · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/ivanfioravanti/llm_context_benchmarks) · 个人维护
+⭐ 113 · Python · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/ivanfioravanti/llm_context_benchmarks) · 个人维护
 
 **面向多种推理引擎的 LLM 长上下文吞吐基准测试工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ivanfioravanti/llm_context_benchmarks 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-18", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 107 --> 113
-    line [108, 109, 111, 112, 112]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-18", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 107 --> 114
+    line [108, 109, 111, 112, 113]
 ```
 
-2026-11-30 108 → 2026-12-29 112（+4）
+2026-12-01 108 → 2026-12-30 113（+5）
 
 
 ---

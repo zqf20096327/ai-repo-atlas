@@ -1,6 +1,6 @@
 # sebasmos/QuantumVE
 
-⭐ 11 · Jupyter Notebook · MIT · 推送 2026-08-05 · [GitHub](https://github.com/sebasmos/QuantumVE) · [官网](https://sebasmos.github.io/embedding-aware-quantum/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 ViT 嵌入驱动的可扩展量子 SVM 研究代码与实验框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

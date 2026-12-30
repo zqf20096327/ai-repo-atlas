@@ -1,6 +1,6 @@
 # tianji-qingtian/AI-Native
 
-⭐ 46 · 推送 2026-05-07 · [GitHub](https://github.com/tianji-qingtian/AI-Native) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **创建领域特定 AI-native 工作流 skill 的方法论元框架**
 

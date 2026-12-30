@@ -1,6 +1,6 @@
 # Isaza-Labs/flow-weaver
 
-⭐ 12 · C# · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Isaza-Labs/flow-weaver) · [官网](https://networkingdev.com/flowweaver-1?utm_source=github&utm_medium=repo&utm_campaign=fw-q4) · 组织维护
+⭐ 12 · C# · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Isaza-Labs/flow-weaver) · [官网](https://networkingdev.com/flowweaver-1?utm_source=github&utm_medium=repo&utm_campaign=fw-q4) · 组织维护
 
 **网络自动化自托管平台：自然语言生成可审批工作流**
 
@@ -45,12 +45,12 @@ FlowWeaver 是一个开源、自托管的网络自动化平台：用户通过 AI
 ```mermaid
 xychart-beta
     title "Isaza-Labs/flow-weaver 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-25", "2026-12-30"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-16 11 → 2026-12-29 12（+1）
+2026-12-16 11 → 2026-12-30 12（+1）
 
 
 ---

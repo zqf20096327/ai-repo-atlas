@@ -1,6 +1,6 @@
 # ultralytics/yolo26
 
-⭐ 224 · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/yolo26) · [官网](https://platform.ultralytics.com/ultralytics/yolo26) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为开发者提供 YOLO26 视觉模型的检测、分割、跟踪等任务入口**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # caraml-dev/mlp
 
-⭐ 49 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/caraml-dev/mlp) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发与运维人员的机器学习全生命周期管理平台**
 
@@ -11,7 +11,7 @@ MLP 是一组面向机器学习生命周期各阶段的系统与服务集合，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

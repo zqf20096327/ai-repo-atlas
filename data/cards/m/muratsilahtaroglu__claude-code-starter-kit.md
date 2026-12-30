@@ -1,6 +1,6 @@
 # muratsilahtaroglu/claude-code-starter-kit
 
-⭐ 10 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/muratsilahtaroglu/claude-code-starter-kit) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/muratsilahtaroglu/claude-code-starter-kit) · 个人维护
 
 **让 Claude Code 会话不跑偏的纪律与安全项目模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "muratsilahtaroglu/claude-code-starter-kit 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-27 10 → 2026-12-29 10（+0）
+2026-12-27 10 → 2026-12-30 10（+0）
 
 
 ---

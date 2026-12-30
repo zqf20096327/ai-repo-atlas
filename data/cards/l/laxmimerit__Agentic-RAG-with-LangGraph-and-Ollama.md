@@ -1,6 +1,6 @@
 # laxmimerit/Agentic-RAG-with-LangGraph-and-Ollama
 
-⭐ 47 · Jupyter Notebook · 推送 2026-06-18 · [GitHub](https://github.com/laxmimerit/Agentic-RAG-with-LangGraph-and-Ollama) · [官网](https://www.udemy.com/course/agentic-ai-private-agentic-rag-with-langgraph-and-ollama/?referralCode=CF5DEFA2F51FC6A3CAFE) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI/ML 付费课程合集页：RAG、Agent、深度学习等方向**
 

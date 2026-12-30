@@ -1,6 +1,6 @@
 # purinzan/gx3-cli-mcp
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/purinzan/gx3-cli-mcp) · [官网](https://zenn.dev/purinzan/articles/gx-works3-ladder-cli-mcp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **不开 GX Works3 即可分析三菱 PLC 梯形图的只读 CLI + MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # rpaszekdev/opendive
 
-⭐ 4 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rpaszekdev/opendive) · [官网](https://opendive.sh) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rpaszekdev/opendive) · [官网](https://opendive.sh) · 个人维护
 
 **macOS 语音+屏幕 AI 代理：看屏代操作或示范**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rpaszekdev/opendive 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-24", "2026-12-30"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-18 3 → 2026-12-29 4（+1）
+2026-12-18 3 → 2026-12-30 4（+1）
 
 
 ---

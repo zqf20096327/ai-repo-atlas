@@ -1,6 +1,6 @@
 # Arvincreator/project-golem
 
-⭐ 643 · JavaScript · NOASSERTION · 推送 2026-06-22 · [GitHub](https://github.com/Arvincreator/project-golem) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向个人的 OS 级自主 AI 代理系统：可对话、行动、长期记忆**
 
@@ -11,7 +11,7 @@ Node.js 实现的 AI 工作系统，将语言模型与操作能力整合在同�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

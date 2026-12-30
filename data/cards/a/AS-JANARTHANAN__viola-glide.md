@@ -1,6 +1,6 @@
 # AS-JANARTHANAN/viola-glide
 
-⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AS-JANARTHANAN/viola-glide) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AS-JANARTHANAN/viola-glide) · 个人维护
 
 **用语音/文本操控 Windows 与 Android 应用的开源 computer-use agent**
 
@@ -45,12 +45,12 @@ Viola Glide 是一个开源 computer-use agent：用户说或输入一次任务�
 ```mermaid
 xychart-beta
     title "AS-JANARTHANAN/viola-glide 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-25", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-25 3 → 2026-12-29 3（+0）
+2026-12-25 3 → 2026-12-30 4（+1）
 
 
 ---

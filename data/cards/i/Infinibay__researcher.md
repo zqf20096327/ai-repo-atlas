@@ -1,6 +1,6 @@
 # Infinibay/researcher
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Infinibay/researcher) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向消费级硬件的多智能体协作研究/开发原型系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

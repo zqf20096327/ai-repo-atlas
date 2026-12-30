@@ -1,6 +1,6 @@
 # ClawCall-Dev/ClawCall
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ClawCall-Dev/ClawCall) · [官网](https://clawcall.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 AI agent 通过 MCP 拨打真实电话的远程服务**
 
@@ -11,7 +11,7 @@ ClawCall 提供一个远程 MCP 服务器端点，AI 客户端添加该 URL 并�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

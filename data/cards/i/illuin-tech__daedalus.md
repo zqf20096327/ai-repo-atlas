@@ -1,6 +1,6 @@
 # illuin-tech/daedalus
 
-⭐ 13 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/illuin-tech/daedalus) · [官网](https://illuin-tech.github.io/daedalus/) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/illuin-tech/daedalus) · [官网](https://illuin-tech.github.io/daedalus/) · 组织维护
 
 **为 LLM Agent 自动构建可复用记忆的论文配套代码库**
 
@@ -46,12 +46,12 @@ DAEDALUS 是一篇关于 Agent 记忆的论文的代码、数据与博客配套�
 ```mermaid
 xychart-beta
     title "illuin-tech/daedalus 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-30 14（+1）
 
 
 ---

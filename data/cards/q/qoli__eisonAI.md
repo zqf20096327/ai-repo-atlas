@@ -1,6 +1,6 @@
 # qoli/eisonAI
 
-⭐ 97 · Swift · NOASSERTION · 推送 2026-09-30 · [GitHub](https://github.com/qoli/eisonAI) · 个人维护 · 中文 README
+⭐ 96 · Swift · NOASSERTION · 推送 2026-09-30 · [GitHub](https://github.com/qoli/eisonAI) · 个人维护 · 中文 README
 
 **iOS Safari 扩展+原生应用：结构先行的阅读与笔记助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qoli/eisonAI 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
     y-axis "stars" 95 --> 98
-    line [96, 97, 97]
+    line [96, 97, 96]
 ```
 
-2026-11-30 96 → 2026-12-29 97（+1）
+2026-12-01 96 → 2026-12-30 96（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # vivoCameraResearch/AdaRefSR
 
-⭐ 75 · Python · 推送 2026-05-19 · [GitHub](https://github.com/vivoCameraResearch/AdaRefSR) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **基于参考图的单步扩散超分辨率研究框架（ICLR 2026）**
 

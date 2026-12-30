@@ -1,6 +1,6 @@
 # setu4993/convert-labse-tf-pt
 
-⭐ 15 · Python · MIT · 推送 2026-01-15 · [GitHub](https://github.com/setu4993/convert-labse-tf-pt) · [官网](https://huggingface.co/setu4993/LaBSE) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将 LaBSE 等模型从 TensorFlow 转换为 PyTorch 的转换工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

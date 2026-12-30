@@ -1,6 +1,6 @@
 # mindsdb/type_infer
 
-⭐ 27 · Python · GPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/mindsdb/type_infer) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 ML 流水线的表格数据列类型自动推断库**
 
@@ -11,7 +11,7 @@ MindsDB 维护的 Python 库，针对表格数据为每列推断适合机器学�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

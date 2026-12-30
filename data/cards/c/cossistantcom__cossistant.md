@@ -1,6 +1,6 @@
 # cossistantcom/cossistant
 
-⭐ 749 · TypeScript · AGPL-3.0 · 推送 2026-09-18 · [GitHub](https://github.com/cossistantcom/cossistant) · [官网](https://cossistant.com) · 组织维护
+⭐ 751 · TypeScript · AGPL-3.0 · 推送 2026-09-18 · [GitHub](https://github.com/cossistantcom/cossistant) · [官网](https://cossistant.com) · 组织维护
 
 **开源 React 客服聊天组件：可定制 AI 客服 agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cossistantcom/cossistant 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 743 --> 750
-    line [744, 745, 746, 747, 749, 749]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 743 --> 752
+    line [744, 745, 746, 747, 749, 751]
 ```
 
-2026-11-30 744 → 2026-12-29 749（+5）
+2026-12-01 744 → 2026-12-30 751（+7）
 
 
 ---

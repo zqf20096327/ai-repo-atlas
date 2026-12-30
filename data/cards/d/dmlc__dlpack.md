@@ -1,6 +1,6 @@
 # dmlc/dlpack
 
-⭐ 1,271 · C++ · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/dmlc/dlpack) · [官网](https://dmlc.github.io/dlpack/latest) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **跨深度学习框架共享张量的开放内存张量结构规范**
 
@@ -11,7 +11,7 @@ DLPack 是一个开放的内存张量数据结构规范，用于在不同深度�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

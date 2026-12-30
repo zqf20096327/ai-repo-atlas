@@ -1,6 +1,6 @@
 # AlexAnys/opencrew
 
-⭐ 501 · Shell · MIT · 推送 2026-04-05 · [GitHub](https://github.com/AlexAnys/opencrew) · 个人维护 · 中文 README
+⭐ 502 · Shell · MIT · 推送 2026-04-05 · [GitHub](https://github.com/AlexAnys/opencrew) · 个人维护 · 中文 README
 
 **把 OpenClaw 组织成多 Agent 团队的配置与协作系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AlexAnys/opencrew 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 497 --> 502
-    line [498, 499, 501, 501]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 497 --> 503
+    line [498, 499, 501, 502]
 ```
 
-2026-11-30 498 → 2026-12-29 501（+3）
+2026-12-01 498 → 2026-12-30 502（+4）
 
 
 ---

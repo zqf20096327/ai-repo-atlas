@@ -1,6 +1,6 @@
 # darrylmorley/ollmlx
 
-⭐ 14 · Swift · 推送 2026-05-20 · [GitHub](https://github.com/darrylmorley/ollmlx) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Apple Silicon 上通过 mlx-lm 运行本地 LLM 的菜单栏应用与 CLI**
 

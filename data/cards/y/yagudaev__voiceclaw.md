@@ -1,6 +1,6 @@
 # yagudaev/voiceclaw
 
-⭐ 26 · TypeScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/yagudaev/voiceclaw) · [官网](https://getvoiceclaw.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给已有 AI agent 加实时语音的客户端：手机/桌面对话**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

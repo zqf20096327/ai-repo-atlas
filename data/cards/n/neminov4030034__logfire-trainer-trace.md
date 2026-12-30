@@ -1,6 +1,6 @@
 # neminov4030034/logfire-trainer-trace
 
-⭐ 55 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/neminov4030034/logfire-trainer-trace) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Hugging Face 训练管道的可观测性中继：捕获并转发训练事件**
 

@@ -1,6 +1,6 @@
 # Engineering4AI/nanoclaw
 
-⭐ 12 · TypeScript · 推送 2026-06-02 · [GitHub](https://github.com/Engineering4AI/nanoclaw) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **极简个人 AI 助手：约 2000 行 TS 的聊天平台 agent 网关**
 

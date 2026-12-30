@@ -1,6 +1,6 @@
 # aaalll12322/ComfyUI-MiniMaxH3-SolAttn-V100
 
-⭐ 38 · C++ · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/aaalll12322/ComfyUI-MiniMaxH3-SolAttn-V100) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在 V100 上稀疏加速 MiniMax H3 的 ComfyUI 节点**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点，针对 MiniMax H3 模型在 V100（sm_70）上的两�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

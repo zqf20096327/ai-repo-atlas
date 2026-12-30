@@ -1,6 +1,6 @@
 # Clara-Vale-Studio/roblox-animation
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Clara-Vale-Studio/roblox-animation) · [官网](https://claravale.studio/skills/roblox-animation) · 组织维护
+⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Clara-Vale-Studio/roblox-animation) · [官网](https://claravale.studio/skills/roblox-animation) · 组织维护
 
 **指导 AI Agent 用代码生成 Roblox 风格竖版 3D 短片的技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Clara-Vale-Studio/roblox-animation 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 20
-    line [4, 17, 18, 19, 19]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 0 --> 52
+    line [4, 17, 18, 19, 48]
 ```
 
-2026-12-25 4 → 2026-12-29 19（+15）
+2026-12-25 4 → 2026-12-30 48（+44）
 
 
 ---

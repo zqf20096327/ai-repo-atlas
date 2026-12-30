@@ -1,6 +1,6 @@
 # EL4CTEO/roblox-devforum-mcp
 
-⭐ 16 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/EL4CTEO/roblox-devforum-mcp) · [官网](https://www.npmjs.com/package/@el4cteo/roblox-devforum-mcp) · 个人维护
+⭐ 16 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/EL4CTEO/roblox-devforum-mcp) · [官网](https://www.npmjs.com/package/@el4cteo/roblox-devforum-mcp) · 个人维护
 
 **给 AI 编码代理接入 Roblox 开发者论坛与官方文档的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EL4CTEO/roblox-devforum-mcp 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-19", "2026-12-30"]
     y-axis "stars" 12 --> 17
     line [13, 15, 16, 16]
 ```
 
-2026-11-30 13 → 2026-12-29 16（+3）
+2026-12-01 13 → 2026-12-30 16（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/amplifier-agent
 
-⭐ 12 · HTML · MIT · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/amplifier-agent) · [官网](https://microsoft.github.io/amplifier-agent/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **可嵌入应用的 agent 库：替产品承担 agentic 工程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # guess-js/guess
 
-⭐ 7,118 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/guess-js/guess) · [官网](https://guess-js.github.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 Web 开发者提供数据/ML 驱动的预测性预取工具库**
 
@@ -11,7 +11,7 @@ Guess.js 提供一组库与工具，用于在 Web 站点中实现预测性数据
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

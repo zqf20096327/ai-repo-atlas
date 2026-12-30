@@ -1,6 +1,6 @@
 # swedishembedded/sven
 
-⭐ 35 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/swedishembedded/sven) · [官网](https://agentsven.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给终端用户的键盘驱动 AI 编码 Agent，可交互或 CI 无头运行**
 
@@ -11,7 +11,7 @@ Rust 编写的终端 AI Agent：用自然语言下达任务后读取代码、运
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

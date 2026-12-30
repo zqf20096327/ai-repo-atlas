@@ -1,6 +1,6 @@
 # patforna/auto-task
 
-⭐ 12 · Shell · MIT · 推送 2026-09-08 · [GitHub](https://github.com/patforna/auto-task) · [官网](https://github.com/patforna/writing) · 个人维护
+⭐ 13 · Shell · MIT · 推送 2026-09-08 · [GitHub](https://github.com/patforna/auto-task) · [官网](https://github.com/patforna/writing) · 个人维护
 
 **面向资深工程师的 Claude Code 自主编码工作流插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "patforna/auto-task 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-30 13（+2）
 
 
 ---

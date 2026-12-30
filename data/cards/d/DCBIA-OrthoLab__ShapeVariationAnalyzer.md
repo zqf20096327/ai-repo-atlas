@@ -1,6 +1,6 @@
 # DCBIA-OrthoLab/ShapeVariationAnalyzer
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-08-04 · [GitHub](https://github.com/DCBIA-OrthoLab/ShapeVariationAnalyzer) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **3D Slicer 扩展：按形态特征分类 3D 模型**
 
@@ -11,7 +11,7 @@ Shape Variation Analyzer 是一个 3D Slicer 扩展模块，基于深度学习�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

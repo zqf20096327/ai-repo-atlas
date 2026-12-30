@@ -1,6 +1,6 @@
 # deepfakes/faceswap
 
-⭐ 57,664 · Python · GPL-3.0 · 推送 2026-08-05 · [GitHub](https://github.com/deepfakes/faceswap) · [官网](https://www.faceswap.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给研究/创作者用深度学习换脸图片与视频的工具**
 
@@ -11,7 +11,7 @@ FaceSwap 是一个用深度学习识别并替换图片和视频中人脸的 Pyth
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

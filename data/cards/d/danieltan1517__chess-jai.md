@@ -1,6 +1,6 @@
 # danieltan1517/chess-jai
 
-⭐ 52 · Jai · 推送 2026-06-19 · [GitHub](https://github.com/danieltan1517/chess-jai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Jai 语言编写的国际象棋引擎与图形界面（含 NNUE 评估）**
 

@@ -1,6 +1,6 @@
 # 17hwliao/zebot
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/17hwliao/zebot) · [官网](https://github.com/17hwliao/zebot/releases/latest) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/17hwliao/zebot) · [官网](https://github.com/17hwliao/zebot/releases/latest) · 个人维护 · 中文 README
 
 **Windows 单机 AI 桌宠：漫画分镜聊天与国产模型接入**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "17hwliao/zebot 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2026-12-29 3（+0）
+2026-12-28 3 → 2026-12-30 3（+0）
 
 
 ---

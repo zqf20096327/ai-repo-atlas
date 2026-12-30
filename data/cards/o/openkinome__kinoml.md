@@ -1,6 +1,6 @@
 # openkinome/kinoml
 
-⭐ 61 · Jupyter Notebook · MIT · 推送 2026-10-26 · [GitHub](https://github.com/openkinome/kinoml) · [官网](https://openkinome.org/kinoml/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向激酶的药物发现机器学习框架，覆盖数据到模型全流程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

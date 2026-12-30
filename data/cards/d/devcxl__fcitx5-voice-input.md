@@ -1,6 +1,6 @@
 # devcxl/fcitx5-voice-input
 
-⭐ 16 · C++ · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/devcxl/fcitx5-voice-input) · [官网](https://devcxl.github.io/fcitx5-voice-input/) · 个人维护 · 中文 README
+⭐ 16 · C++ · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/devcxl/fcitx5-voice-input) · [官网](https://devcxl.github.io/fcitx5-voice-input/) · 个人维护 · 中文 README
 
 **Linux Fcitx5 语音输入插件：说话即上屏的听写**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "devcxl/fcitx5-voice-input 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-26", "2026-12-30"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-30 14 → 2026-12-29 16（+2）
+2026-12-01 14 → 2026-12-30 16（+2）
 
 
 ---

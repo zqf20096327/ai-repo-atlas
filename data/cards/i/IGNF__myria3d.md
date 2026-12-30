@@ -1,6 +1,6 @@
 # IGNF/myria3d
 
-⭐ 302 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/IGNF/myria3d) · [官网](https://ignf.github.io/myria3d/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向航空激光雷达点云的深度学习语义分割库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

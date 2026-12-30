@@ -1,6 +1,6 @@
 # guwidoe/pi-prompt-suggester
 
-⭐ 54 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/guwidoe/pi-prompt-suggester) · [官网](https://www.npmjs.com/package/@guwidoe/pi-prompt-suggester) · 个人维护
+⭐ 55 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/guwidoe/pi-prompt-suggester) · [官网](https://www.npmjs.com/package/@guwidoe/pi-prompt-suggester) · 个人维护
 
 **pi 编码 agent 扩展：在每次回答后建议用户下一个 prompt**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "guwidoe/pi-prompt-suggester 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 53 --> 55
-    line [54, 54]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 53 --> 56
+    line [54, 55]
 ```
 
-2026-11-30 54 → 2026-12-29 54（+0）
+2026-12-01 54 → 2026-12-30 55（+1）
 
 
 ---

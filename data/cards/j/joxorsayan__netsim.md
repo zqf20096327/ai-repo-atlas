@@ -1,6 +1,6 @@
 # joxorsayan/netsim
 
-⭐ 14 · Python · MIT · 推送 2026-06-21 · [GitHub](https://github.com/joxorsayan/netsim) · [官网](https://netsim-lab.osc-fr1.scalingo.io) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-06-21 · [GitHub](https://github.com/joxorsayan/netsim) · [官网](https://netsim-lab.osc-fr1.scalingo.io) · 个人维护
 
 **浏览器内 CCNA 网络模拟器，带 Cisco 风格 CLI 与设备端 AI 导师**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "joxorsayan/netsim 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-30 13 → 2026-12-29 14（+1）
+2026-12-01 13 → 2026-12-30 15（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # DeepNeuron/open-recursion
 
-⭐ 320 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/DeepNeuron/open-recursion) · 组织维护
+⭐ 323 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/DeepNeuron/open-recursion) · 组织维护
 
 **递归智能与 AI 治理的开源研究计划：可复现实验与声明审计**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DeepNeuron/open-recursion 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 315 --> 321
-    line [316, 319, 320, 320]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 315 --> 324
+    line [316, 319, 320, 323]
 ```
 
-2026-12-26 316 → 2026-12-29 320（+4）
+2026-12-26 316 → 2026-12-30 323（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # KarthikChilumula685/resume-screening-ml
 
-⭐ 19 · Python · 推送 2026-03-08 · [GitHub](https://github.com/KarthikChilumula685/resume-screening-ml) · [官网](https://resume-screening-ml-rkwj.onrender.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **上传简历 PDF 预测最适配岗位的 ML 网页应用**
 

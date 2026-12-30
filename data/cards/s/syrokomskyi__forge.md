@@ -1,6 +1,6 @@
 # syrokomskyi/forge
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/syrokomskyi/forge) · [官网](https://warpgogol.com) · 个人维护
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/syrokomskyi/forge) · [官网](https://warpgogol.com) · 个人维护
 
 **面向 AI 辅助开发项目的可移植治理层：规则随仓库走**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "syrokomskyi/forge 星数(近 5 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-30"]
     y-axis "stars" 12 --> 17
-    line [13, 15, 16, 15, 15]
+    line [13, 15, 16, 15, 14]
 ```
 
-2026-12-23 13 → 2026-12-29 15（+2）
+2026-12-23 13 → 2026-12-30 14（+1）
 
 
 ---

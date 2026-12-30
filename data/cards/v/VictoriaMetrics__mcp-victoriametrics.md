@@ -1,6 +1,6 @@
 # VictoriaMetrics/mcp-victoriametrics
 
-⭐ 253 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/VictoriaMetrics/mcp-victoriametrics) · [官网](https://victoriametrics.com/) · 组织维护
+⭐ 254 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/VictoriaMetrics/mcp-victoriametrics) · [官网](https://victoriametrics.com/) · 组织维护
 
 **为 MCP 客户端接入 VictoriaMetrics 实例的 MCP 服务器**
 
@@ -47,12 +47,12 @@ VictoriaMetrics 官方的 Model Context Protocol 服务器实现，让 MCP 客�
 ```mermaid
 xychart-beta
     title "VictoriaMetrics/mcp-victoriametrics 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 247 --> 254
-    line [248, 250, 251, 252, 253, 253]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 247 --> 255
+    line [248, 250, 251, 252, 253, 254]
 ```
 
-2026-11-30 248 → 2026-12-29 253（+5）
+2026-12-01 248 → 2026-12-30 254（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # MorpheusAIs/Morpheus-Lumerin-Node
 
-⭐ 25 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/MorpheusAIs/Morpheus-Lumerin-Node) · [官网](https://mor.org) · 组织维护
+⭐ 25 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/MorpheusAIs/Morpheus-Lumerin-Node) · [官网](https://mor.org) · 组织维护
 
 **通过桌面聊天访问 Morpheus 去中心化 LLM 网络的节点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MorpheusAIs/Morpheus-Lumerin-Node 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-30"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-30 24 → 2026-12-29 25（+1）
+2026-12-01 24 → 2026-12-30 25（+1）
 
 
 ---

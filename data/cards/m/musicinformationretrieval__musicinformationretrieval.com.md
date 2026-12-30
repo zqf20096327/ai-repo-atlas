@@ -1,6 +1,6 @@
 # musicinformationretrieval/musicinformationretrieval.com
 
-⭐ 1,313 · Jupyter Notebook · MIT · 推送 2026-05-19 · [GitHub](https://github.com/musicinformationretrieval/musicinformationretrieval.com) · [官网](http://musicinformationretrieval.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **音乐信息检索（MIR）教学笔记本合集网站**
 
@@ -11,7 +11,7 @@ musicinformationretrieval.com 的源码仓库，收录 Jupyter 教学笔记本�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

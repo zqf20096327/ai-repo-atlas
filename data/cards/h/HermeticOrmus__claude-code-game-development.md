@@ -1,6 +1,6 @@
 # HermeticOrmus/claude-code-game-development
 
-⭐ 93 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/HermeticOrmus/claude-code-game-development) · [官网](https://ormus.solutions) · 个人维护
+⭐ 94 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/HermeticOrmus/claude-code-game-development) · [官网](https://ormus.solutions) · 个人维护
 
 **面向游戏开发者的 Claude Code 插件市场与教程集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HermeticOrmus/claude-code-game-development 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 80 --> 94
-    line [81, 83, 84, 85, 88, 89, 90, 91, 92, 93, 93]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 80 --> 95
+    line [81, 83, 84, 85, 88, 89, 90, 91, 92, 93, 94]
 ```
 
-2026-11-30 81 → 2026-12-29 93（+12）
+2026-12-01 81 → 2026-12-30 94（+13）
 
 
 ---

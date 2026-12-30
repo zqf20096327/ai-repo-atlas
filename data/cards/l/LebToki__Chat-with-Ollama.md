@@ -1,6 +1,6 @@
 # LebToki/Chat-with-Ollama
 
-⭐ 13 · PHP · 推送 2026-12-23 · [GitHub](https://github.com/LebToki/Chat-with-Ollama) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **对接 Ollama 本地模型的 PHP RAG 聊天应用，可上传文档问答**
 

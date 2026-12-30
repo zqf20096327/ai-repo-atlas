@@ -1,6 +1,6 @@
 # autoboat-vt/autoboat_vt
 
-⭐ 11 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/autoboat-vt/autoboat_vt) · [官网](https://autoboat-vt.github.io/documentation) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **弗吉尼亚理工 AutoBoat 自主水面艇软件主仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

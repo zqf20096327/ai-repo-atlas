@@ -1,6 +1,6 @@
 # ML4GLand/SeqPro
 
-⭐ 15 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/ML4GLand/SeqPro) · [官网](https://ml4gland.github.io/SeqPro/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **DNA/RNA/蛋白质序列预处理 Python 库**
 
@@ -11,7 +11,7 @@ SeqPro 是一个用于处理 DNA/RNA 序列（支持蛋白质序列）的 Python
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

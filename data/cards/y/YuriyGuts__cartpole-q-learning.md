@@ -1,6 +1,6 @@
 # YuriyGuts/cartpole-q-learning
 
-⭐ 15 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/YuriyGuts/cartpole-q-learning) · [官网](https://gym.openai.com/evaluations/eval_K41KvF0Re6BJW593cq2Tg) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Q-Learning 训练的倒立摆平衡 agent 示例项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

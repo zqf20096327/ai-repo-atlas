@@ -1,6 +1,6 @@
 # ClayPulse/ClawScale
 
-⭐ 10 · TypeScript · 推送 2026-04-10 · [GitHub](https://github.com/ClayPulse/ClawScale) · [官网](https://clawscale.org) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多租户 IM 网关：让 AI 机器人跨 14+ 聊天平台规模化服务**
 

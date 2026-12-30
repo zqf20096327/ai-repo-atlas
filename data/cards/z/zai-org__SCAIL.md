@@ -1,6 +1,6 @@
 # zai-org/SCAIL
 
-⭐ 1,072 · Python · Apache-2.0 · 推送 2026-05-06 · [GitHub](https://github.com/zai-org/SCAIL) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **14B DiT 角色动画视频生成模型：参考图+驱动视频生成动画**
 
@@ -11,7 +11,7 @@ CVPR 2026 Findings 论文 SCAIL 的官方推理实现：基于 14B DiT 的角色
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

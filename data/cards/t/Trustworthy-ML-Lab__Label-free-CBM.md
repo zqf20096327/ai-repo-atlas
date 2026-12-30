@@ -1,6 +1,6 @@
 # Trustworthy-ML-Lab/Label-free-CBM
 
-⭐ 147 · Jupyter Notebook · 推送 2026-04-07 · [GitHub](https://github.com/Trustworthy-ML-Lab/Label-free-CBM) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **无需概念标注即可将神经网络转为可解释概念瓶颈模型的框架**
 

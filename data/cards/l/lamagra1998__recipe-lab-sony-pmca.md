@@ -1,6 +1,6 @@
 # lamagra1998/recipe-lab-sony-pmca
 
-⭐ 12 · 推送 2026-10-12 · [GitHub](https://github.com/lamagra1998/recipe-lab-sony-pmca) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给索尼 A6000 相机写入 77 种胶片模拟配方的安卓应用**
 

@@ -1,6 +1,6 @@
 # Davidpazn/agentic-finance-distributional-shield
 
-⭐ 21 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Davidpazn/agentic-finance-distributional-shield) · [官网](https://www.wiley.com/en-gb/agentic-finance-mathematics-architecture-and-governance-for-ai-agents-in-finance-p-9781394380879) · 组织维护
+⭐ 22 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Davidpazn/agentic-finance-distributional-shield) · [官网](https://www.wiley.com/en-gb/agentic-finance-mathematics-architecture-and-governance-for-ai-agents-in-finance-p-9781394380879) · 组织维护
 
 **Wiley《Agentic Finance》配套代码：140 例与 AI 代理分布风险护栏库**
 
@@ -47,12 +47,12 @@ Wiley 图书《Agentic Finance》的官方配套代码库：包含 15 章 140 �
 ```mermaid
 xychart-beta
     title "Davidpazn/agentic-finance-distributional-shield 星数(近 9 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 9 --> 22
-    line [10, 13, 14, 16, 17, 19, 20, 21, 21]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 9 --> 23
+    line [10, 13, 14, 16, 17, 19, 20, 21, 22]
 ```
 
-2026-12-06 10 → 2026-12-29 21（+11）
+2026-12-06 10 → 2026-12-30 22（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # ashishallu/jpmc-intelligence
 
-⭐ 10 · Python · 推送 2026-07-07 · [GitHub](https://github.com/ashishallu/jpmc-intelligence) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **针对摩根大通文档的 RAG 金融问答助手**
 

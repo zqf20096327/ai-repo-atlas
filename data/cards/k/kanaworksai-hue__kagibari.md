@@ -1,6 +1,6 @@
 # kanaworksai-hue/kagibari
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/kanaworksai-hue/kagibari) · [官网](https://x.com/KanaWorks_AI) · 组织维护
+⭐ 3 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/kanaworksai-hue/kagibari) · [官网](https://x.com/KanaWorks_AI) · 组织维护
 
 **Blender 插件：任意网格一键转为钩织玩偶或毛绒玩具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kanaworksai-hue/kagibari 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-29 3（+0）
+2026-12-16 3 → 2026-12-30 3（+0）
 
 
 ---

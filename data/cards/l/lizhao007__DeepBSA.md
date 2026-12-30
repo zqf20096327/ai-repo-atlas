@@ -1,6 +1,6 @@
 # lizhao007/DeepBSA
 
-⭐ 24 · 推送 2026-05-15 · [GitHub](https://github.com/lizhao007/DeepBSA) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **混池分离分析（BSA）软件：用深度学习等7种算法定位复杂性状QTL**
 

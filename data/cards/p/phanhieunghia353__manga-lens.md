@@ -1,6 +1,6 @@
 # phanhieunghia353/manga-lens
 
-⭐ 48 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/phanhieunghia353/manga-lens) · 个人维护
+⭐ 58 · Rust · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/phanhieunghia353/manga-lens) · 个人维护
 
 **在浏览器内读生肉漫画并在本机完成翻译的桌面应用+扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "phanhieunghia353/manga-lens 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 47 --> 49
-    line [48, 48]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 47 --> 59
+    line [48, 58]
 ```
 
-2026-12-28 48 → 2026-12-29 48（+0）
+2026-12-28 48 → 2026-12-30 58（+10）
 
 
 ---

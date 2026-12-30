@@ -1,6 +1,6 @@
 # AQ-MedAI/RagQALeaderboard
 
-⭐ 29 · Python · NOASSERTION · 推送 2026-01-27 · [GitHub](https://github.com/AQ-MedAI/RagQALeaderboard) · [官网](https://huggingface.co/datasets/AQ-MedAI/RAG-QA-Leaderboard) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **RAG 问答系统的评测基准与排行榜框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

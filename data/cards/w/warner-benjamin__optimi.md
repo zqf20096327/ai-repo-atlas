@@ -1,6 +1,6 @@
 # warner-benjamin/optimi
 
-⭐ 131 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/warner-benjamin/optimi) · [官网](https://optimi.benjaminwarner.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 PyTorch 用户的低精度训练优化器库**
 
@@ -11,7 +11,7 @@ optimi 提供 9 种现代优化器的 PyTorch 实现（AdamW、Lion、StableAdam
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

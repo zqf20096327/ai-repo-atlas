@@ -1,6 +1,6 @@
 # IUCNN/IUCNN
 
-⭐ 30 · R · 推送 2026-07-08 · [GitHub](https://github.com/IUCNN/IUCNN) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 包：用神经网络预测物种 IUCN 红色名录受威胁等级**
 

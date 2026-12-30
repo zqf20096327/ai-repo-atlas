@@ -1,6 +1,6 @@
 # wwj-code/OAVC
 
-⭐ 11 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/wwj-code/OAVC) · [官网](https://arxiv.org/abs/2609.06288) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **免训练的图像/视频编辑方法：只改目标物体，背景保持不变**
 
@@ -11,7 +11,7 @@ OAVC 是论文的官方实现，一种无需训练的文本引导图像与视频
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

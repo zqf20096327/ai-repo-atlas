@@ -1,6 +1,6 @@
 # redrouter/tenet
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/redrouter/tenet) · 组织维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/redrouter/tenet) · 组织维护
 
 **为开源模型构建运行时转向文件的提取、评估与服务工具**
 
@@ -46,12 +46,12 @@ Tenet 将模型行为封装为 safetensors 格式的转向文件，在推理时�
 ```mermaid
 xychart-beta
     title "redrouter/tenet 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-24", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-24 3 → 2026-12-29 3（+0）
+2026-12-24 3 → 2026-12-30 5（+2）
 
 
 ---

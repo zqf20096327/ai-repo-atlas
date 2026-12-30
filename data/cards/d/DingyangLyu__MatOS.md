@@ -1,6 +1,6 @@
 # DingyangLyu/MatOS
 
-⭐ 51 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/DingyangLyu/MatOS) · [官网](https://github.com/bjzgcai) · 组织维护 · 中文 README
+⭐ 52 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/DingyangLyu/MatOS) · [官网](https://github.com/bjzgcai) · 组织维护 · 中文 README
 
 **材料科研的 agent 操作系统：组合科学资产执行可核查研究工作流**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DingyangLyu/MatOS 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 41 --> 52
-    line [42, 43, 44, 45, 48, 49, 50, 51, 51]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 41 --> 53
+    line [42, 43, 44, 45, 48, 49, 50, 51, 52]
 ```
 
-2026-11-30 42 → 2026-12-29 51（+9）
+2026-12-01 42 → 2026-12-30 52（+10）
 
 
 ---

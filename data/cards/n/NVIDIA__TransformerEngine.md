@@ -1,6 +1,6 @@
 # NVIDIA/TransformerEngine
 
-⭐ 3,642 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/NVIDIA/TransformerEngine) · [官网](https://docs.nvidia.com/deeplearning/transformer-engine/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **NVIDIA GPU 上加速 Transformer 训练的 FP8/FP4 混合精度库**
 
@@ -11,7 +11,7 @@ NVIDIA 维护的 Transformer 模型加速库：为 PyTorch 与 JAX 提供自动�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

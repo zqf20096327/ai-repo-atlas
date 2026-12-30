@@ -1,6 +1,6 @@
 # duowaveai/duowave
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/duowaveai/duowave) · [官网](https://duowave.ai) · 组织维护 · 中文 README
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/duowaveai/duowave) · [官网](https://duowave.ai) · 组织维护 · 中文 README
 
 **自托管个人语音 AI agent：在自己电脑上干活并接入编码 agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "duowaveai/duowave 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 5 --> 14
-    line [6, 7, 9, 10, 11, 12, 13, 13]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 5 --> 16
+    line [6, 7, 9, 10, 11, 12, 13, 15]
 ```
 
-2026-11-30 6 → 2026-12-29 13（+7）
+2026-12-01 6 → 2026-12-30 15（+9）
 
 
 ---

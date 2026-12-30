@@ -1,6 +1,6 @@
 # dwnmf/KOMPAS-3D-MCP-bin
 
-⭐ 53 · Python · 推送 2026-11-25 · [GitHub](https://github.com/dwnmf/KOMPAS-3D-MCP-bin) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **通过 MCP 将 KOMPAS-3D 接入 AI 客户端的 Windows 工具**
 

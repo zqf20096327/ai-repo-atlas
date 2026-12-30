@@ -1,6 +1,6 @@
 # techascent/tech.ml.dataset
 
-⭐ 764 · Clojure · EPL-1.0 · 推送 2026-10-02 · [GitHub](https://github.com/techascent/tech.ml.dataset) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Clojure 表格数据处理库：JVM 上的列式数据集与 ETL**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | EPL-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

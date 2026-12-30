@@ -1,6 +1,6 @@
 # AnushLak/fpp-ml-bench
 
-⭐ 12 · Python · MIT · 推送 2026-02-03 · [GitHub](https://github.com/AnushLak/fpp-ml-bench) · [官网](https://arxiv.org/abs/2601.08900) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **条纹投影轮廓术单帧深度估计的深度学习基准评测框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

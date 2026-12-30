@@ -1,6 +1,6 @@
 # ultralytics/iSky
 
-⭐ 88 · Swift · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/iSky) · [官网](https://apps.apple.com/us/app/isky/id1445737240) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **iOS 实时风格迁移相机应用，将摄像头画面转为名画风格**
 
@@ -11,7 +11,7 @@ Ultralytics 出品的 iOS 应用，读取 iPhone/iPad 实时摄像头画面，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # thomasfermi/Algorithms-for-Automated-Driving
 
-⭐ 505 · Jupyter Notebook · NOASSERTION · 推送 2026-02-08 · [GitHub](https://github.com/thomasfermi/Algorithms-for-Automated-Driving) · [官网](https://thomasfermi.github.io/Algorithms-for-Automated-Driving/Introduction/intro.html) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自动驾驶算法迷你书：带读者实现车道检测与控制等模块**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

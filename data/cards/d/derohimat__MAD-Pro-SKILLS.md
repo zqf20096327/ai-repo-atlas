@@ -1,6 +1,6 @@
 # derohimat/MAD-Pro-SKILLS
 
-⭐ 13 · JavaScript · 推送 2026-07-16 · [GitHub](https://github.com/derohimat/MAD-Pro-SKILLS) · [官网](https://derohimat.github.io/MAD-Pro-SKILLS/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI agent 注入安卓开发模式技能库的 CLI 工具**
 

@@ -1,6 +1,6 @@
 # hellonico/origami
 
-⭐ 130 · Clojure · EPL-1.0 · 推送 2026-02-19 · [GitHub](https://github.com/hellonico/origami) · [官网](https://hellonico.github.io/origami-docs/#/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **JVM 上使用 OpenCV 与神经网络的 Clojure/Java 绑定库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | EPL-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

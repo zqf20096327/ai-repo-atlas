@@ -1,6 +1,6 @@
 # myths-labs/muse
 
-⭐ 48 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/myths-labs/muse) · [官网](https://github.com/myths-labs/muse) · 组织维护 · 中文 README
+⭐ 51 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/myths-labs/muse) · [官网](https://github.com/myths-labs/muse) · 组织维护 · 中文 README
 
 **为 AI 结对编程提供 Markdown 角色与记忆治理系统**
 
@@ -45,12 +45,12 @@ MUSE 是一套基于纯 Markdown 的 AI 结对编程治理系统，附带 Python
 ```mermaid
 xychart-beta
     title "myths-labs/muse 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 38 --> 49
-    line [39, 40, 41, 42, 44, 45, 48, 48]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 38 --> 52
+    line [39, 40, 41, 42, 44, 45, 48, 51]
 ```
 
-2026-11-30 39 → 2026-12-29 48（+9）
+2026-12-01 39 → 2026-12-30 51（+12）
 
 
 ---

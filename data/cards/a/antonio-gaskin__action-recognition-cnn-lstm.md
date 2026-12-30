@@ -1,6 +1,6 @@
 # antonio-gaskin/action-recognition-cnn-lstm
 
-⭐ 10 · Jupyter Notebook · 推送 2026-08-06 · [GitHub](https://github.com/antonio-gaskin/action-recognition-cnn-lstm) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **融合 ConvLSTM 与 LSTM 的骨架动作识别模型实现**
 

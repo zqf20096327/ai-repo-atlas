@@ -1,6 +1,6 @@
 # ognistik/alfred-superwhisper
 
-⭐ 136 · JavaScript · 推送 2026-01-01 · [GitHub](https://github.com/ognistik/alfred-superwhisper) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Alfred 控制 Superwhisper 语音转文字的 macOS 工作流**
 

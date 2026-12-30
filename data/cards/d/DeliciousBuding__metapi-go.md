@@ -1,6 +1,6 @@
 # DeliciousBuding/metapi-go
 
-⭐ 28 · Go · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/DeliciousBuding/metapi-go) · 个人维护 · 中文 README
+⭐ 28 · Go · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/DeliciousBuding/metapi-go) · 个人维护 · 中文 README
 
 **AI API 聚合站的元聚合网关：多站点统一为一个 API 入口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DeliciousBuding/metapi-go 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-30 28（+0）
 
 
 ---

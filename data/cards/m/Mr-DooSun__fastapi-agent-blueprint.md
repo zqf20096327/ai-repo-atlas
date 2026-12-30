@@ -1,6 +1,6 @@
 # Mr-DooSun/fastapi-agent-blueprint
 
-⭐ 31 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Mr-DooSun/fastapi-agent-blueprint) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Mr-DooSun/fastapi-agent-blueprint) · 个人维护
 
 **给 AI coding agent 团队用的 FastAPI 后端蓝图与协作规范**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mr-DooSun/fastapi-agent-blueprint 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 31, 31]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 30 --> 35
+    line [31, 32, 31, 34]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-30 34（+3）
 
 
 ---

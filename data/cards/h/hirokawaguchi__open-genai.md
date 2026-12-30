@@ -1,6 +1,6 @@
 # hirokawaguchi/open-genai
 
-⭐ 142 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hirokawaguchi/open-genai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地化运行日本数字厅源内(GENAI)的开源替代后端项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

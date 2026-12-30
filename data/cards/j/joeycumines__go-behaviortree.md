@@ -45,12 +45,12 @@ Go 语言行为树（behavior tree）实现库：提供核心三类型与 Sequen
 ```mermaid
 xychart-beta
     title "joeycumines/go-behaviortree 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-11-30 81 → 2026-12-29 81（+0）
+2026-12-01 81 → 2026-12-30 81（+0）
 
 
 ---

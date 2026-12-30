@@ -1,6 +1,6 @@
 # dohocanis673-source/coregold-usdt-vcc-hugging-face-serverless-inference-beginner-guide
 
-⭐ 41 · 推送 2026-12-17 · [GitHub](https://github.com/dohocanis673-source/coregold-usdt-vcc-hugging-face-serverless-inference-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 50 · 推送 2026-12-17 · [GitHub](https://github.com/dohocanis673-source/coregold-usdt-vcc-hugging-face-serverless-inference-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **新手教程：用 USDT 虚拟卡开通 Hugging Face 按量推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dohocanis673-source/coregold-usdt-vcc-hugging-face-serverless-inference-beginner-guide 星数(近 6 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 5 --> 44
-    line [8, 18, 25, 40, 41, 41]
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 4 --> 54
+    line [8, 18, 25, 40, 41, 50]
 ```
 
-2026-12-19 8 → 2026-12-29 41（+33）
+2026-12-19 8 → 2026-12-30 50（+42）
 
 
 ---

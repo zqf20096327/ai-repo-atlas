@@ -46,12 +46,12 @@ Harvard Art Museums 提供的 Python 脚本与服务，将图像依次交给第�
 ```mermaid
 xychart-beta
     title "harvardartmuseums/data-grinder 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-30 17（+0）
 
 
 ---

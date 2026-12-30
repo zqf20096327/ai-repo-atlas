@@ -1,6 +1,6 @@
 # izzatum/laplace-hypopinn
 
-⭐ 18 · Jupyter Notebook · MIT · 推送 2026-10-18 · [GitHub](https://github.com/izzatum/laplace-hypopinn) · [官网](https://izzatum.github.io/laplace-hypopinn/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 PINN 与 Laplace 近似的地震震源定位研究库**
 
@@ -11,7 +11,7 @@ Python/PyTorch 科研软件包：给定速度模型与接收走时，训练受 E
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

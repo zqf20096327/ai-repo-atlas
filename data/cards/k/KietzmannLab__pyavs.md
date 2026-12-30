@@ -1,6 +1,6 @@
 # KietzmannLab/pyavs
 
-⭐ 14 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/KietzmannLab/pyavs) · [官网](https://www.kietzmannlab.uni-osnabrueck.de/avs/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **神经科学数据集 AVS 的配套 Python 访问与处理库**
 
@@ -11,7 +11,7 @@ pyAVS 是 Active Visual Semantics (AVS) 数据集的配套 Python 包。AVS 数�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

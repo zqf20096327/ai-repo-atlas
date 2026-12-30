@@ -1,6 +1,6 @@
 # xiuqhou/DAPE
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-01-16 · [GitHub](https://github.com/xiuqhou/DAPE) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **检测与全任务分割的视觉预测模型实现（论文官方代码）**
 
@@ -11,7 +11,7 @@ AAAI2026 论文 DAPE 的官方实现，提供目标检测、实例分割、语�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

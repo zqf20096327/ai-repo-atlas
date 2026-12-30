@@ -1,6 +1,6 @@
 # eyalshub/CommonsAI
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/eyalshub/CommonsAI) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/eyalshub/CommonsAI) · 个人维护
 
 **给 LLM 应用提供本地网关：记忆、记录、计价与路由每次调用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "eyalshub/CommonsAI 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-21 4 → 2026-12-29 4（+0）
+2026-12-21 4 → 2026-12-30 4（+0）
 
 
 ---

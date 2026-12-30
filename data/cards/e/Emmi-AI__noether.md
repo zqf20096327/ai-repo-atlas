@@ -1,6 +1,6 @@
 # Emmi-AI/noether
 
-⭐ 261 · Python · NOASSERTION · 推送 2026-10-07 · [GitHub](https://github.com/Emmi-AI/noether) · [官网](https://emmi.ai/noether-framework) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向工程仿真的 Transformer 深度学习框架：构建、训练与运行工业仿真模型**
 
@@ -11,7 +11,7 @@ Emmi AI 开源的 PyTorch 框架，基于面向物理系统优化的 Transformer
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hunyuan3D-2.1
 
-⭐ 4,932 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) · [官网](https://3d.hunyuan.tencent.com/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **腾讯开源的图像生成 3D 资产模型，产出带 PBR 材质的网格**
 
@@ -11,7 +11,7 @@ Hunyuan3D-2.1 是腾讯混元团队发布的图像到 3D 资产生成系统，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

@@ -1,6 +1,6 @@
 # CliMA/ClimaLand.jl
 
-⭐ 75 · Julia · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/CliMA/ClimaLand.jl) · [官网](https://clima.github.io/ClimaLand.jl/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向科研的可模块化、GPU 兼容的陆面过程模拟模型**
 
@@ -11,7 +11,7 @@ CliMA 地球系统模型的陆面分量代码库，以 Julia 编写，可单独�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

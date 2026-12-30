@@ -1,6 +1,6 @@
 # codehuang0717/OpenAlfred
 
-⭐ 25 · Python · 推送 2026-11-18 · [GitHub](https://github.com/codehuang0717/OpenAlfred) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向学生与自学者的自托管 AI 学习助手：笔记问答、主动提醒与长期记忆**
 

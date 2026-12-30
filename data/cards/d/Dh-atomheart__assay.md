@@ -1,6 +1,6 @@
 # Dh-atomheart/assay
 
-⭐ 51 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Dh-atomheart/assay) · [官网](https://dh-atomheart.github.io/assay/) · 个人维护 · 中文 README
+⭐ 90 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Dh-atomheart/assay) · [官网](https://dh-atomheart.github.io/assay/) · 个人维护 · 中文 README
 
 **面向开发者的终端编码 agent：12 个工具读写执行代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Dh-atomheart/assay 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 9 --> 54
-    line [12, 29, 51, 51]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 5 --> 97
+    line [12, 29, 51, 90]
 ```
 
-2026-12-26 12 → 2026-12-29 51（+39）
+2026-12-26 12 → 2026-12-30 90（+78）
 
 
 ---

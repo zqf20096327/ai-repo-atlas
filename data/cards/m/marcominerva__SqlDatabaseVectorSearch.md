@@ -1,6 +1,6 @@
 # marcominerva/SqlDatabaseVectorSearch
 
-⭐ 147 · C# · MIT · 推送 2026-10-07 · [GitHub](https://github.com/marcominerva/SqlDatabaseVectorSearch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Azure SQL VECTOR 类型的 RAG 与向量搜索示例应用**
 
@@ -11,7 +11,7 @@ Blazor Web App 与 Minimal API 示例：加载 PDF/DOCX/TXT/MD 文档，生成�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

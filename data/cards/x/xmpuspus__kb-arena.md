@@ -1,6 +1,6 @@
 # xmpuspus/kb-arena
 
-⭐ 14 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/xmpuspus/kb-arena) · [官网](https://pypi.org/project/kb-arena/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/xmpuspus/kb-arena) · [官网](https://pypi.org/project/kb-arena/) · 个人维护
 
 **在自有文档上对比 19 种检索架构的评测工具**
 
@@ -47,12 +47,12 @@ KB Arena 将同一语料与问题集跑过 19 种内置检索策略（词法、�
 ```mermaid
 xychart-beta
     title "xmpuspus/kb-arena 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14, 14]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-16", "2026-12-30"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-30 12 → 2026-12-29 14（+2）
+2026-12-01 12 → 2026-12-30 15（+3）
 
 
 ---

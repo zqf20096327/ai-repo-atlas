@@ -1,6 +1,6 @@
 # aallan/vera-bench
 
-⭐ 15 · Python · MIT · 推送 2026-09-22 · [GitHub](https://github.com/aallan/vera-bench) · [官网](https://veralang.dev) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/aallan/vera-bench) · [官网](https://veralang.dev) · 个人维护
 
 **评测 LLM 在 Vera 语言中代码生成能力的基准套件**
 
@@ -45,12 +45,12 @@ VeraBench 用 60 道题、五个难度层级评测 LLM 在 Vera（一种为 LLM 
 ```mermaid
 xychart-beta
     title "aallan/vera-bench 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-30 15（+0）
 
 
 ---

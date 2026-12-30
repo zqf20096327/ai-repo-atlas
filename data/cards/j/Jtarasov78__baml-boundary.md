@@ -1,6 +1,6 @@
 # Jtarasov78/baml-boundary
 
-⭐ 440 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Jtarasov78/baml-boundary) · [官网](https://jtarasov78.github.io/baml-boundary/) · 个人维护
+⭐ 505 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Jtarasov78/baml-boundary) · [官网](https://jtarasov78.github.io/baml-boundary/) · 个人维护
 
 **面向合规团队的 Windows 许可边界映射与权益审计工具**
 
@@ -46,12 +46,12 @@ README 以访谈形式描述一款 Windows 10/11 桌面工具的功能：Boundar
 ```mermaid
 xychart-beta
     title "Jtarasov78/baml-boundary 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 8 --> 479
-    line [47, 188, 263, 377, 440, 440]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 550
+    line [47, 188, 263, 377, 440, 505]
 ```
 
-2026-12-24 47 → 2026-12-29 440（+393）
+2026-12-24 47 → 2026-12-30 505（+458）
 
 
 ---

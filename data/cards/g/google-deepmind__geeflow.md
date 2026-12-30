@@ -1,6 +1,6 @@
 # google-deepmind/geeflow
 
-⭐ 142 · Python · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/google-deepmind/geeflow) · [官网](https://google-deepmind.github.io/geeflow/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向地理空间 AI 研究的大规模数据集生成库（基于 Google Earth Engine）**
 
@@ -11,7 +11,7 @@ GeeFlow 是 Python 库，使用 Google Earth Engine 读取卫星与遥感数据�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

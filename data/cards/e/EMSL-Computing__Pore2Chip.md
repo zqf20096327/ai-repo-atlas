@@ -1,6 +1,6 @@
 # EMSL-Computing/Pore2Chip
 
-⭐ 15 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/EMSL-Computing/Pore2Chip) · [官网](https://www.emsl.pnnl.gov/science/instruments-resources/terraforms-pore2chip) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **土壤 XCT 图像分析并生成微流控芯片设计的 Python 库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

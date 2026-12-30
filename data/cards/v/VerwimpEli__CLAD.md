@@ -1,6 +1,6 @@
 # VerwimpEli/CLAD
 
-⭐ 35 · Python · 推送 2026-05-27 · [GitHub](https://github.com/VerwimpEli/CLAD) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自动驾驶持续学习基准：分类与检测两条评测赛道**
 

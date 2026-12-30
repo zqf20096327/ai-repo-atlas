@@ -1,6 +1,6 @@
 # roboflow/sports
 
-⭐ 5,564 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/roboflow/sports) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **体育场景计算机视觉工具库与数据集集合**
 
@@ -11,7 +11,7 @@ Roboflow 维护的体育计算机视觉仓库：将目标检测、图像分割�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

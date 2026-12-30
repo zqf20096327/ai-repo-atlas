@@ -1,6 +1,6 @@
 # amandamode/mcd-solo-meal
 
-⭐ 11 · Python · 推送 2026-11-11 · [GitHub](https://github.com/amandamode/mcd-solo-meal) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给独居人群的麦当劳一人食点餐决策与陪伴 Skill**
 

@@ -1,6 +1,6 @@
 # Correr-Zhou/OmniShow
 
-⭐ 478 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Correr-Zhou/OmniShow) · [官网](https://correr-zhou.github.io/OmniShow/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **人-物交互视频生成模型：统一文本/参考图/音频/姿态多模态条件**
 
@@ -11,7 +11,7 @@ OmniShow 是 ICML 2026 论文的官方代码库，面向人-物交互视频生�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # trendinafrica/TReND-CaMinA
 
-⭐ 36 · Jupyter Notebook · MIT · 推送 2026-07-06 · [GitHub](https://github.com/trendinafrica/TReND-CaMinA) · [官网](https://trendinafrica.org/trend-camina/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向非洲学生的计算神经科学与机器学习课程代码练习库**
 
@@ -11,7 +11,7 @@ TReND-CaMinA 入门级密集课程的配套仓库，存放课程编码练习；�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

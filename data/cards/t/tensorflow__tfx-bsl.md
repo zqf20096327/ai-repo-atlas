@@ -1,6 +1,6 @@
 # tensorflow/tfx-bsl
 
-⭐ 65 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/tensorflow/tfx-bsl) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **TFX 组件共享的基础库，供 TFX 用户与流水线作者使用**
 
@@ -11,7 +11,7 @@ TFX Basic Shared Libraries（tfx_bsl）是多个 TensorFlow Extended (TFX) 组�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

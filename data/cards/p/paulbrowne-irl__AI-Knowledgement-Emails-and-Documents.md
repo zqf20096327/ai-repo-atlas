@@ -1,6 +1,6 @@
 # paulbrowne-irl/AI-Knowledgement-Emails-and-Documents
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-06-07 · [GitHub](https://github.com/paulbrowne-irl/AI-Knowledgement-Emails-and-Documents) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/paulbrowne-irl/AI-Knowledgement-Emails-and-Documents) · 个人维护
 
 **面向企业内部知识问答的 RAG 聊天机器人与邮件自动应答原型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "paulbrowne-irl/AI-Knowledgement-Emails-and-Documents 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-30"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-30 13（+1）
 
 
 ---

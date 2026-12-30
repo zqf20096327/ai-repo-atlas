@@ -1,6 +1,6 @@
 # Intradyne/AnyLoom-AnythingLLM-Local-AI-agentic-DyTopo-swarm
 
-⭐ 12 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/Intradyne/AnyLoom-AnythingLLM-Local-AI-agentic-DyTopo-swarm) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **单 GPU 全本地运行的多 agent AI 助手栈：隐私问答与文档 RAG**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-24g` | |

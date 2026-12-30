@@ -1,6 +1,6 @@
 # haplollc/Mirage
 
-⭐ 23 · Swift · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/haplollc/Mirage) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **iOS/macOS 端侧扩散图像生成 Swift 引擎库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

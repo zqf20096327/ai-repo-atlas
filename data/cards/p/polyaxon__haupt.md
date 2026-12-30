@@ -1,6 +1,6 @@
 # polyaxon/haupt
 
-⭐ 451 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/polyaxon/haupt) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Polyaxon 的元数据与制品服务：谱系 API、制品流、沙箱与工作区**
 
@@ -11,7 +11,7 @@ Polyaxon 平台的组成服务 Haupt，提供谱系元数据 API、artifacts/met
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # siromermer/Dynamic-Chess-Board-Piece-Extraction
 
-⭐ 65 · Jupyter Notebook · 推送 2026-05-05 · [GitHub](https://github.com/siromermer/Dynamic-Chess-Board-Piece-Extraction) · [官网](https://visionbrick.com/how-to-extract-chess-positions-from-any-photo/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从照片/实时视频提取棋盘局面并转为 FEN 的视觉管线**
 

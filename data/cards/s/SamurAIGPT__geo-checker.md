@@ -1,6 +1,6 @@
 # SamurAIGPT/geo-checker
 
-⭐ 19 · JavaScript · 推送 2026-08-02 · [GitHub](https://github.com/SamurAIGPT/geo-checker) · 组织维护
+⭐ 20 · JavaScript · 推送 2026-08-02 · [GitHub](https://github.com/SamurAIGPT/geo-checker) · 组织维护
 
 **自托管 GEO 审计 SaaS：检测落地页被 AI 搜索引擎引用的情况**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SamurAIGPT/geo-checker 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-30 20（+1）
 
 
 ---

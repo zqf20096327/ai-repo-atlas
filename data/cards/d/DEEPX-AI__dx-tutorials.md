@@ -1,6 +1,6 @@
 # DEEPX-AI/dx-tutorials
 
-⭐ 33 · Jupyter Notebook · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/DEEPX-AI/dx-tutorials) · [官网](https://developer.deepx.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **DEEPX NPU 上的 SDK 上手教程集：装 SDK、编译 ONNX、跑推理与边缘 AI 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

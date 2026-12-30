@@ -1,6 +1,6 @@
 # bandr-ai/vektori
 
-⭐ 139 · Python · Apache-2.0 · 推送 2026-06-18 · [GitHub](https://github.com/bandr-ai/vektori) · [官网](https://vektori.cloud) · 组织维护
+⭐ 140 · Python · Apache-2.0 · 推送 2026-06-18 · [GitHub](https://github.com/bandr-ai/vektori) · [官网](https://vektori.cloud) · 组织维护
 
 **给 AI agent 的三层记忆库：事实/情节/原句一层图存储**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bandr-ai/vektori 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 137 --> 140
-    line [138, 139, 139]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 137 --> 141
+    line [138, 139, 140]
 ```
 
-2026-11-30 138 → 2026-12-29 139（+1）
+2026-12-01 138 → 2026-12-30 140（+2）
 
 
 ---

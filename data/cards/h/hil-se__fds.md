@@ -1,6 +1,6 @@
 # hil-se/fds
 
-⭐ 29 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/hil-se/fds) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **RIT 数据科学基础课程的课件与作业仓库**
 
@@ -11,7 +11,7 @@ RIT 课程 DSCI-633（Foundations of Data Science）的教学资料仓库，存�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

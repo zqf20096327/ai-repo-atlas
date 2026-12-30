@@ -1,6 +1,6 @@
 # Tsai1030/Full-multi-agent
 
-⭐ 25 · Python · 推送 2026-06-10 · [GitHub](https://github.com/Tsai1030/Full-multi-agent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **紫微斗數 AI 算命 SaaS：真實排盤+LangGraph 多代理解盤**
 

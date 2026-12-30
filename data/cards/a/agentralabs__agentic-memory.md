@@ -1,6 +1,6 @@
 # agentralabs/agentic-memory
 
-⭐ 37 · Rust · MIT · 推送 2026-10-02 · [GitHub](https://github.com/agentralabs/agentic-memory) · [官网](https://crates.io/crates/agentic-memory) · 组织维护
+⭐ 39 · Rust · MIT · 推送 2026-10-02 · [GitHub](https://github.com/agentralabs/agentic-memory) · [官网](https://crates.io/crates/agentic-memory) · 组织维护
 
 **给 AI agent 的持久认知图记忆：单文件存储事实/决策/推理链**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "agentralabs/agentic-memory 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 33 --> 38
-    line [34, 35, 36, 37, 37]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-30"]
+    y-axis "stars" 33 --> 40
+    line [34, 35, 36, 37, 39]
 ```
 
-2026-11-30 34 → 2026-12-29 37（+3）
+2026-12-01 34 → 2026-12-30 39（+5）
 
 
 ---

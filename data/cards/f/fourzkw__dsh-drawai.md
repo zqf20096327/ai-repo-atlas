@@ -1,6 +1,6 @@
 # fourzkw/dsh-drawai
 
-⭐ 1,250 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/fourzkw/dsh-drawai) · [官网](https://fourzkw.github.io/dsh-drawai/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：AI 生成可编辑画布/动画/剪辑工程**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）的视觉创作插件：用户与 AI 在同一份 .draw
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

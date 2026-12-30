@@ -1,6 +1,6 @@
 # Y-Xiang-hub/Bitcoin-Address-Behavior-Analysis
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-03-03 · [GitHub](https://github.com/Y-Xiang-hub/Bitcoin-Address-Behavior-Analysis) · [官网](https://doi.org/10.1109/TIFS.2023.3347894) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **比特币地址行为数据集 BABD-13 的构建与分析代码**
 
@@ -11,7 +11,7 @@ IEEE TIFS 论文 BABD 的配套源码：从 BTC.com 采集比特币账本数据�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # alberto-rota/UnReflectAnything
 
-⭐ 46 · Jupyter Notebook · 推送 2026-12-09 · [GitHub](https://github.com/alberto-rota/UnReflectAnything) · [官网](https://alberto-rota.github.io/UnReflectAnything/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **研究者与开发者：移除 RGB 图像高光的模型库**
 

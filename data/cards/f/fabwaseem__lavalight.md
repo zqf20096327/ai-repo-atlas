@@ -1,6 +1,6 @@
 # fabwaseem/lavalight
 
-⭐ 3 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/fabwaseem/lavalight) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/fabwaseem/lavalight) · 个人维护
 
 **在 NVIDIA Blackwell GPU 上安装运行调优 Basalt 推理引擎的桌面应用与 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fabwaseem/lavalight 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-29 3（+0）
+2026-12-21 3 → 2026-12-30 4（+1）
 
 
 ---

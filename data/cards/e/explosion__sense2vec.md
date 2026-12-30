@@ -1,6 +1,6 @@
 # explosion/sense2vec
 
-⭐ 1,678 · Python · MIT · 推送 2026-03-27 · [GitHub](https://github.com/explosion/sense2vec) · [官网](https://explosion.ai/blog/sense2vec-reloaded) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **上下文键控词向量库：加载、查询与训练 sense2vec 模型**
 
@@ -11,7 +11,7 @@ sense2vec（Trask et al., 2015）的 Python 实现，提供按词性标签与实
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

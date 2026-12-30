@@ -1,6 +1,6 @@
 # whitefoxx/localmd
 
-⭐ 17 · TypeScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/whitefoxx/localmd) · [官网](https://localmd.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器内本地优先的 AI 知识库：agent 在你的文件夹里读写并生成带引用的 wiki**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # giusmarci/openwhisp
 
-⭐ 153 · TypeScript · 推送 2026-04-11 · [GitHub](https://github.com/giusmarci/openwhisp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 本地语音转文字听写工具：按住 Fn 说话即转写润色粘贴**
 

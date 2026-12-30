@@ -1,6 +1,6 @@
 # tt-11-dd/tether-ai
 
-⭐ 95 · TypeScript · MIT · 推送 2026-10-09 · [GitHub](https://github.com/tt-11-dd/tether-ai) · [官网](https://tether-code.xyz) · 个人维护 · 中文 README
+⭐ 96 · TypeScript · MIT · 推送 2026-10-09 · [GitHub](https://github.com/tt-11-dd/tether-ai) · [官网](https://tether-code.xyz) · 个人维护 · 中文 README
 
 **本地优先的 AI 编程工作台，让模型安全地检视和修改代码库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tt-11-dd/tether-ai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 94 --> 96
-    line [95, 95]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 94 --> 97
+    line [95, 96]
 ```
 
-2026-11-30 95 → 2026-12-29 95（+0）
+2026-12-01 95 → 2026-12-30 96（+1）
 
 
 ---

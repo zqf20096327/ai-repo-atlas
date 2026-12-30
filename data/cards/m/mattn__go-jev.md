@@ -1,6 +1,6 @@
 # mattn/go-jev
 
-⭐ 47 · Go · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mattn/go-jev) · 个人维护
+⭐ 48 · Go · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mattn/go-jev) · 个人维护
 
 **给 Go 开发者的 TypeSafe Jev SDK 与 CLI：获取类型化决策结果**
 
@@ -46,12 +46,12 @@ Go SDK 封装 TypeSafe Jev API：发送 yes/no、choice、score 三类问题，�
 ```mermaid
 xychart-beta
     title "mattn/go-jev 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 45 --> 48
-    line [46, 47, 47]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    y-axis "stars" 45 --> 49
+    line [46, 47, 48]
 ```
 
-2026-11-30 46 → 2026-12-29 47（+1）
+2026-12-01 46 → 2026-12-30 48（+2）
 
 
 ---

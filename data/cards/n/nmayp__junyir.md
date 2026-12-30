@@ -1,6 +1,6 @@
 # nmayp/junyir
 
-⭐ 8 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nmayp/junyir) · [官网](https://nmayp.vercel.app/docs) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nmayp/junyir) · [官网](https://nmayp.vercel.app/docs) · 个人维护
 
 **为 Claude Code 用户降低 LLM 调用 token 成本的开源工具包**
 
@@ -46,12 +46,12 @@ Junyir 以 Claude Code 插件形式提供：裁剪新会话从不使用的工具
 ```mermaid
 xychart-beta
     title "nmayp/junyir 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-12-28 8 → 2026-12-29 8（+0）
+2026-12-28 8 → 2026-12-30 8（+0）
 
 
 ---

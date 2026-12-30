@@ -1,6 +1,6 @@
 # Merserk/Caption-Creator
 
-⭐ 35 · JavaScript · MIT · 推送 2026-08-20 · [GitHub](https://github.com/Merserk/Caption-Creator) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 桌面应用：本地生成图像打标与描述，用于数据集制作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

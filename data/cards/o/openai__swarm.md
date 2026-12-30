@@ -1,6 +1,6 @@
 # openai/swarm
 
-⭐ 22,387 · Python · MIT · 推送 2026-04-15 · [GitHub](https://github.com/openai/swarm) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的轻量多 Agent 编排教学框架**
 
@@ -11,7 +11,7 @@ OpenAI 团队维护的实验性教育框架，用于探索多 Agent 编排模式
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # flaw0-security/mythosharness
 
-⭐ 19 · TypeScript · 推送 2026-05-25 · [GitHub](https://github.com/flaw0-security/mythosharness) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让任意强编码模型执行长期自主漏洞挖掘的自进化 harness**
 

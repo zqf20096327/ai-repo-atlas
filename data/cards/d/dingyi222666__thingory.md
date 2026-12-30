@@ -1,6 +1,6 @@
 # dingyi222666/thingory
 
-⭐ 3 · Kotlin · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/dingyi222666/thingory) · 个人维护 · 中文 README
+⭐ 3 · Kotlin · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/dingyi222666/thingory) · 个人维护 · 中文 README
 
 **本地优先的个人物品账本，支持 AI 自动整理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dingyi222666/thingory 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-29 3（+0）
+2026-12-27 3 → 2026-12-30 3（+0）
 
 
 ---

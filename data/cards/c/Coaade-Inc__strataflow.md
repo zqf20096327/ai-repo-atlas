@@ -1,6 +1,6 @@
 # Coaade-Inc/strataflow
 
-⭐ 10 · C++ · NOASSERTION · 推送 2026-10-16 · [GitHub](https://github.com/Coaade-Inc/strataflow) · [官网](https://www.coaade.com/products/strataflow) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地推理引擎：跨 VRAM/RAM/SSD 流式运行超大 MoE 模型**
 
@@ -11,7 +11,7 @@ Coaade Inc. 开发的本地推理引擎，目标是让千亿至万亿参数级 M
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

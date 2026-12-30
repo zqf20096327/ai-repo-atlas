@@ -1,6 +1,6 @@
 # yiamcb/TAFN
 
-⭐ 16 · Jupyter Notebook · 推送 2026-03-18 · [GitHub](https://github.com/yiamcb/TAFN) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **EEG-fNIRS 分类的时序注意力融合网络模型代码**
 

@@ -1,6 +1,6 @@
 # asyncdargen/claude-proxy
 
-⭐ 15 · Kotlin · MIT · 推送 2026-12-17 · [GitHub](https://github.com/asyncdargen/claude-proxy) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管多账号轮换代理：为 Claude Code 和 Anthropic API 池化账号额度**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

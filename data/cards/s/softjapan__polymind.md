@@ -1,6 +1,6 @@
 # softjapan/polymind
 
-⭐ 53 · Dart · 推送 2026-09-10 · [GitHub](https://github.com/softjapan/polymind) · [官网](https://softjapan.github.io/polymind/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **多提供商 AI 聊天客户端：一个界面切换 OpenAI/Gemini/Claude/Ollama**
 

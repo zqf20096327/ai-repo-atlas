@@ -1,6 +1,6 @@
 # zongmin-yu/semantic-scholar-fastmcp-mcp-server
 
-⭐ 167 · Python · MIT · 推送 2026-03-20 · [GitHub](https://github.com/zongmin-yu/semantic-scholar-fastmcp-mcp-server) · 个人维护
+⭐ 168 · Python · MIT · 推送 2026-03-20 · [GitHub](https://github.com/zongmin-yu/semantic-scholar-fastmcp-mcp-server) · 个人维护
 
 **为 MCP 客户端接入 Semantic Scholar 学术数据的 FastMCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zongmin-yu/semantic-scholar-fastmcp-mcp-server 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 165 --> 168
-    line [166, 167, 167]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 165 --> 169
+    line [166, 167, 168]
 ```
 
-2026-11-30 166 → 2026-12-29 167（+1）
+2026-12-01 166 → 2026-12-30 168（+2）
 
 
 ---

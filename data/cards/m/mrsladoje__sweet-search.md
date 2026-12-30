@@ -1,6 +1,6 @@
 # mrsladoje/sweet-search
 
-⭐ 128 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mrsladoje/sweet-search) · [官网](https://www.npmjs.com/package/sweet-search) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 AI 编码 agent 提供本地代码检索的 CLI/MCP 工具集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

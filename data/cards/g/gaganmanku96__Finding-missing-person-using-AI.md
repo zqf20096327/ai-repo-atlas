@@ -1,6 +1,6 @@
 # gaganmanku96/Finding-missing-person-using-AI
 
-⭐ 664 · Python · 推送 2026-03-13 · [GitHub](https://github.com/gaganmanku96/Finding-missing-person-using-AI) · 个人维护
+⭐ 666 · Python · 推送 2026-03-13 · [GitHub](https://github.com/gaganmanku96/Finding-missing-person-using-AI) · 个人维护
 
 **面向失踪人口报案与目击比对人脸识别 Web 系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gaganmanku96/Finding-missing-person-using-AI 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-17", "2026-12-22", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 661 --> 665
-    line [662, 663, 664, 662, 663, 664, 664]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-17", "2026-12-22", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 661 --> 667
+    line [662, 663, 664, 662, 663, 664, 666]
 ```
 
-2026-11-30 662 → 2026-12-29 664（+2）
+2026-12-01 662 → 2026-12-30 666（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # mlr-org/mcboost
 
-⭐ 33 · R · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/mlr-org/mcboost) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 包：对 ML 模型预测做多校准 Boosting 后处理**
 
@@ -11,7 +11,7 @@ mcboost 是 mlr-org 生态中的 R 包，实现 Multi-Calibration Boosting（Heb
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # spiffy-oss/artguard
 
-⭐ 32 · MIT · 推送 2026-03-05 · [GitHub](https://github.com/spiffy-oss/artguard) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **扫描 agent 技能、MCP 配置与 IDE 规则文件的安全检测 CLI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

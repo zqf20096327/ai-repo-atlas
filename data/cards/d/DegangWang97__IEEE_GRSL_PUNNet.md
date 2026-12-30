@@ -1,6 +1,6 @@
 # DegangWang97/IEEE_GRSL_PUNNet
 
-⭐ 10 · Python · GPL-2.0 · 推送 2026-07-14 · [GitHub](https://github.com/DegangWang97/IEEE_GRSL_PUNNet) · [官网](https://ieeexplore.ieee.org/document/10648847) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向科研的高光谱异常检测盲点网络官方代码库**
 
@@ -11,7 +11,7 @@ IEEE GRSL 2024 论文 PUNNet 的官方实现：将 patch-shuffle 下采样与带
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-2.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

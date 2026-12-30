@@ -1,6 +1,6 @@
 # hdmotionpersonal/REDsMiniMaxOutpaint
 
-⭐ 16 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/hdmotionpersonal/REDsMiniMaxOutpaint) · 个人维护
+⭐ 17 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/hdmotionpersonal/REDsMiniMaxOutpaint) · 个人维护
 
 **ComfyUI 视频外扩节点：用 MiniMax H3 扩展视频画幅**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hdmotionpersonal/REDsMiniMaxOutpaint 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 3 --> 17
-    line [4, 14, 15, 16, 16]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 3 --> 18
+    line [4, 14, 15, 16, 17]
 ```
 
-2026-12-21 4 → 2026-12-29 16（+12）
+2026-12-21 4 → 2026-12-30 17（+13）
 
 
 ---

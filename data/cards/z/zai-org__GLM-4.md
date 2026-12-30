@@ -1,6 +1,6 @@
 # zai-org/GLM-4
 
-⭐ 7,080 · Python · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/zai-org/GLM-4) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **智谱开源的 GLM-4 系列多语言多模态对话模型**
 
@@ -11,7 +11,7 @@ Z.ai（智谱）发布的开源大模型系列仓库，涵盖 GLM-4-9B/32B-0414 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

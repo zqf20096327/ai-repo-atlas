@@ -1,6 +1,6 @@
 # microsoft/gpt-review
 
-⭐ 308 · Python · MIT · 推送 2026-04-29 · [GitHub](https://github.com/microsoft/gpt-review) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 OpenAI/Azure OpenAI 审查 PR、问答与生成提交信息的 CLI**
 
@@ -11,7 +11,7 @@ Microsoft 维护的 Python CLI 与 GitHub Action，调用 OpenAI 或 Azure OpenA
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

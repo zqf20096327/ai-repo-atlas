@@ -1,6 +1,6 @@
 # mangopy/Deep-Research-Survey
 
-⭐ 323 · 推送 2026-01-01 · [GitHub](https://github.com/mangopy/Deep-Research-Survey) · [官网](https://deep-research-survey.github.io/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Deep Research 方向的系统性综述与论文阅读清单**
 

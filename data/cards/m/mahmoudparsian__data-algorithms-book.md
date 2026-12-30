@@ -1,6 +1,6 @@
 # mahmoudparsian/data-algorithms-book
 
-⭐ 1,080 · Java · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/mahmoudparsian/data-algorithms-book) · [官网](http://mapreduce4hackers.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **《Data Algorithms》图书源码：Spark 与 MapReduce 算法示例集**
 
@@ -11,7 +11,7 @@ O'Reilly 图书《Data Algorithms》的配套源码仓库，覆盖 31 章加 14 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

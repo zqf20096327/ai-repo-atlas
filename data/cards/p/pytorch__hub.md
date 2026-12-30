@@ -1,6 +1,6 @@
 # pytorch/hub
 
-⭐ 1,446 · Python · 推送 2026-10-03 · [GitHub](https://github.com/pytorch/hub) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PyTorch Hub 模型收录仓库：通过 PR 提交模型条目上官网**
 

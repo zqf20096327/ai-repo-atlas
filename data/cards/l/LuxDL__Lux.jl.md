@@ -1,6 +1,6 @@
 # LuxDL/Lux.jl
 
-⭐ 748 · Julia · MIT · 推送 2026-12-26 · [GitHub](https://github.com/LuxDL/Lux.jl) · [官网](https://lux.csail.mit.edu/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Julia 深度学习库：构建与训练神经网络，经 XLA 编译运行**
 
@@ -11,7 +11,7 @@ Lux 是 Julia 语言下的深度学习库，提供显式参数化的神经网络
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

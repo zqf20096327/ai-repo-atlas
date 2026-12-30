@@ -1,6 +1,6 @@
 # venkatasaichadalavada/asku-pilot
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/venkatasaichadalavada/asku-pilot) · [官网](https://www.rentuku.com/asku-pilot) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/venkatasaichadalavada/asku-pilot) · [官网](https://www.rentuku.com/asku-pilot) · 个人维护
 
 **macOS/Windows 桌面电脑使用助手：说话或打字，AI 代你操作电脑**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "venkatasaichadalavada/asku-pilot 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 15 --> 28
-    line [16, 23, 26, 27, 27]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 15 --> 34
+    line [16, 23, 26, 27, 33]
 ```
 
-2026-12-25 16 → 2026-12-29 27（+11）
+2026-12-25 16 → 2026-12-30 33（+17）
 
 
 ---

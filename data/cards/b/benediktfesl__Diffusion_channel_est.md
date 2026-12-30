@@ -1,6 +1,6 @@
 # benediktfesl/Diffusion_channel_est
 
-⭐ 89 · Python · BSD-3-Clause · 推送 2026-06-17 · [GitHub](https://github.com/benediktfesl/Diffusion_channel_est) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **扩散模型做低复杂度 MIMO 信道估计的论文源码**
 
@@ -11,7 +11,7 @@ IEEE Wireless Communications Letters 2024 论文 'Diffusion-Based Generative Pri
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

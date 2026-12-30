@@ -1,6 +1,6 @@
 # qingchencloud/openclaw-standalone
 
-⭐ 37 · Shell · NOASSERTION · 推送 2026-07-14 · [GitHub](https://github.com/qingchencloud/openclaw-standalone) · [官网](https://github.com/qingchencloud/openclaw-standalone/releases) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **OpenClaw 零依赖跨平台预编译安装包分发器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | NOASSERTION |
+| 许可风险 | `dual` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

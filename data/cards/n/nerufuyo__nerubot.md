@@ -1,6 +1,6 @@
 # nerufuyo/nerubot
 
-⭐ 37 · Rust · 推送 2026-12-25 · [GitHub](https://github.com/nerufuyo/nerubot) · 个人维护
+⭐ 36 · Rust · 推送 2026-12-25 · [GitHub](https://github.com/nerufuyo/nerubot) · 个人维护
 
 **Rust 编写的 Discord 机器人：DeepSeek 聊天、管理与印尼语吐槽**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nerufuyo/nerubot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 35 --> 38
+    line [37, 36]
 ```
 
-2026-11-30 37 → 2026-12-29 37（+0）
+2026-12-01 37 → 2026-12-30 36（-1）
 
 
 ---

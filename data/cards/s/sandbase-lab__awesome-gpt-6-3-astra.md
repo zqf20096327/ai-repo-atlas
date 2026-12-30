@@ -1,6 +1,6 @@
 # sandbase-lab/awesome-gpt-6-3-astra
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/sandbase-lab/awesome-gpt-6-3-astra) · [官网](https://www.sandbase.ai/lab/ai-videos/gpt-6-3-astra) · 组织维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/sandbase-lab/awesome-gpt-6-3-astra) · [官网](https://www.sandbase.ai/lab/ai-videos/gpt-6-3-astra) · 组织维护
 
 **面向创作者的 GPT-6.3 Astra 生成视频、提示词与教程清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sandbase-lab/awesome-gpt-6-3-astra 星数(近 6 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 11
-    line [3, 6, 8, 9, 10, 10]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 12
+    line [3, 6, 8, 9, 10, 11]
 ```
 
-2026-12-17 3 → 2026-12-29 10（+7）
+2026-12-17 3 → 2026-12-30 11（+8）
 
 
 ---

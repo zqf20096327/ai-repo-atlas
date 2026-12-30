@@ -1,6 +1,6 @@
 # suvoooo/Learn-TensorFlow
 
-⭐ 56 · Jupyter Notebook · 推送 2026-10-14 · [GitHub](https://github.com/suvoooo/Learn-TensorFlow) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **TensorFlow 深度学习实践教程库：从基础到 ViT 与贝叶斯网络**
 

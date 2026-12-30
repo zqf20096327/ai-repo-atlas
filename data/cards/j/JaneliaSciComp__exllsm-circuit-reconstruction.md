@@ -1,6 +1,6 @@
 # JaneliaSciComp/exllsm-circuit-reconstruction
 
-⭐ 14 · Nextflow · BSD-3-Clause · 推送 2026-11-05 · [GitHub](https://github.com/JaneliaSciComp/exllsm-circuit-reconstruction) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ExLLSM 显微成像分析 Nextflow 流水线：拼接、分割与突触预测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

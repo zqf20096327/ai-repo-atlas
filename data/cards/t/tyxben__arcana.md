@@ -1,6 +1,6 @@
 # tyxben/arcana
 
-⭐ 233 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tyxben/arcana) · [官网](https://tyxben.github.io/arcana/) · 个人维护
+⭐ 233 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/tyxben/arcana) · [官网](https://tyxben.github.io/arcana/) · 个人维护
 
 **LLM agent 的生产级 Python 运行时：预算控制与检查点恢复**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tyxben/arcana 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
     y-axis "stars" 231 --> 234
     line [232, 233, 233]
 ```
 
-2026-12-26 232 → 2026-12-29 233（+1）
+2026-12-26 232 → 2026-12-30 233（+1）
 
 
 ---

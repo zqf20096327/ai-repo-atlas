@@ -1,6 +1,6 @@
 # ModelCloud/GPTQModel
 
-⭐ 1,323 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/ModelCloud/GPTQModel) · [官网](https://x.com/Qubitium) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的 LLM 量化压缩工具包，支持多硬件加速**
 
@@ -11,7 +11,7 @@ GPTQModel 是一个可扩展的 LLM 量化平台，提供模型压缩、评估�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # guigulaoshi/catbox
 
-⭐ 103 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/guigulaoshi/catbox) · 个人维护 · 中文 README
+⭐ 120 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/guigulaoshi/catbox) · 个人维护 · 中文 README
 
 **本地优先的 AI 工作台：同一对话中随时切换多个编码 agent**
 
@@ -47,12 +47,12 @@ CatBox 是一个本地运行的桌面 AI 工作台，把 Antigravity、Claude Co
 ```mermaid
 xychart-beta
     title "guigulaoshi/catbox 星数(近 7 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 18 --> 110
-    line [25, 59, 68, 77, 94, 103, 103]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 16 --> 129
+    line [25, 59, 68, 77, 94, 103, 120]
 ```
 
-2026-12-23 25 → 2026-12-29 103（+78）
+2026-12-23 25 → 2026-12-30 120（+95）
 
 
 ---

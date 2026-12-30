@@ -1,6 +1,6 @@
 # mir-group/pair_nequip_allegro
 
-⭐ 67 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mir-group/pair_nequip_allegro) · [官网](https://arxiv.org/pdf/2504.16068) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 LAMMPS 分子模拟中运行 NequIP/Allegro 机器学习势的 pair style**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

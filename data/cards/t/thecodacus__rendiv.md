@@ -1,6 +1,6 @@
 # thecodacus/rendiv
 
-⭐ 171 · TypeScript · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/thecodacus/rendiv) · [官网](https://thecodacus.github.io/rendiv/) · 个人维护
+⭐ 172 · TypeScript · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/thecodacus/rendiv) · [官网](https://thecodacus.github.io/rendiv/) · 个人维护
 
 **面向 AI agent 的代码式视频创作框架：React+TS 写视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thecodacus/rendiv 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-16", "2026-12-19", "2026-12-24", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 167 --> 172
-    line [170, 169, 168, 169, 170, 171, 171]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-16", "2026-12-19", "2026-12-24", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 167 --> 173
+    line [170, 169, 168, 169, 170, 171, 172]
 ```
 
-2026-11-30 170 → 2026-12-29 171（+1）
+2026-12-01 170 → 2026-12-30 172（+2）
 
 
 ---

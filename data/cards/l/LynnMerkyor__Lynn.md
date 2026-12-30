@@ -1,6 +1,6 @@
 # LynnMerkyor/Lynn
 
-⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/LynnMerkyor/Lynn) · [官网](https://github.com/MerkyorLynn/Lynn) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **开源桌面 AI 助手与 CLI Agent：对话、语音、本地模型与无头 worker**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

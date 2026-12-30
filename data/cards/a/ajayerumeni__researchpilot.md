@@ -1,6 +1,6 @@
 # ajayerumeni/researchpilot
 
-⭐ 14 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/ajayerumeni/researchpilot) · [官网](https://researchpilot-gamma.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向研究者的 AI 深度研究 agent：输入问题输出带引用报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

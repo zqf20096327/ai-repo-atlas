@@ -1,6 +1,6 @@
 # wll8/ai-proxy
 
-⭐ 65 · HTML · 推送 2026-01-14 · [GitHub](https://github.com/wll8/ai-proxy) · [官网](https://wll8.github.io/ai-proxy/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AI API 公益/收费中转站收集清单**
 

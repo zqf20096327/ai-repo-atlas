@@ -1,6 +1,6 @@
 # WeizhenLiuBioinform/Fish-Phenotype-Detect
 
-⭐ 14 · Python · 推送 2026-01-29 · [GitHub](https://github.com/WeizhenLiuBioinform/Fish-Phenotype-Detect) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **鱼类表型关键点检测基准：23,331 张图像数据集与评测代码**
 

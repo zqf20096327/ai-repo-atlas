@@ -1,6 +1,6 @@
 # olaflaitinen/citysense
 
-⭐ 12 · Python · EUPL-1.2 · 推送 2026-08-01 · [GitHub](https://github.com/olaflaitinen/citysense) · [官网](https://pypi.org/project/citysense) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向城市分析的开源地理空间 RAG 与 MCP 工具库**
 
@@ -11,7 +11,7 @@ Python 库，将地理空间城市数据接入 LLM 工具链：提供自然语�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | EUPL-1.2 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

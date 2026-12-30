@@ -1,6 +1,6 @@
 # devyanshyadav/librenote-ai
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/devyanshyadav/librenote-ai) · [官网](https://librenote-ai.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的 NotebookLM 开源替代：上传资料、引文问答、生成学习产出**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

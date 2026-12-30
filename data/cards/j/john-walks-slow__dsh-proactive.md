@@ -1,6 +1,6 @@
 # john-walks-slow/dsh-proactive
 
-⭐ 18 · TypeScript · 推送 2026-10-26 · [GitHub](https://github.com/john-walks-slow/dsh-proactive) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DSH 插件：让 AI 模型自设宿主级定时闹钟唤醒冷会话**
 

@@ -1,6 +1,6 @@
 # ke4nec/CodexSwitch
 
-⭐ 12 · Go · 推送 2026-04-02 · [GitHub](https://github.com/ke4nec/CodexSwitch) · [官网](https://github.com/ke4nec/CodexSwitch/releases) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **跨平台桌面工具：管理并一键切换 Codex 账号与 OpenAI API 配置**
 

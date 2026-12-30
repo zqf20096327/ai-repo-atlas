@@ -1,6 +1,6 @@
 # williamgilpin/convoca
 
-⭐ 89 · Python · 推送 2026-11-26 · [GitHub](https://github.com/williamgilpin/convoca) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用卷积神经网络预测与分析元胞自动机规则**
 

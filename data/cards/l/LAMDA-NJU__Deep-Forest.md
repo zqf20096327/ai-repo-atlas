@@ -1,6 +1,6 @@
 # LAMDA-NJU/Deep-Forest
 
-⭐ 962 · Python · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/LAMDA-NJU/Deep-Forest) · [官网](https://deep-forest.readthedocs.io) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Deep Forest 2021.2.1 的 Python 框架实现，面向表格数据建模**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

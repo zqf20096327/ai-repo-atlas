@@ -1,6 +1,6 @@
 # alibaba/UnifiedModel
 
-⭐ 492 · Go · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/alibaba/UnifiedModel) · [官网](https://alibaba.github.io/UnifiedModel/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向企业 AI agent 的语义层运行时：统一建模并查询对象图**
 
@@ -11,7 +11,7 @@ UModel 是阿里巴巴开源的厂商中立语义运行时，将企业分散的 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

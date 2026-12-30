@@ -1,6 +1,6 @@
 # ymdfker/Hyperthymesia
 
-⭐ 3 · Python · 推送 2026-11-24 · [GitHub](https://github.com/ymdfker/Hyperthymesia) · 个人维护 · 中文 README
+⭐ 4 · Python · 推送 2026-11-24 · [GitHub](https://github.com/ymdfker/Hyperthymesia) · 个人维护 · 中文 README
 
 **给 AI agent 的跨会话长期记忆工具（MCP+钩子）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ymdfker/Hyperthymesia 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-30 3 → 2026-12-29 3（+0）
+2026-12-01 3 → 2026-12-30 4（+1）
 
 
 ---

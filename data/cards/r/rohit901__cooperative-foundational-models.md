@@ -1,6 +1,6 @@
 # rohit901/cooperative-foundational-models
 
-⭐ 84 · Python · MIT · 推送 2026-01-02 · [GitHub](https://github.com/rohit901/cooperative-foundational-models) · [官网](https://rohit901.github.io/coop-foundation-models/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **科研论文官方代码：用 CLIP/SAM 将闭集检测器变为开集检测**
 
@@ -11,7 +11,7 @@ WACV 2025 论文 "Enhancing Novel Object Detection via Cooperative Foundational 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

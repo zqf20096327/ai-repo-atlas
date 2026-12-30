@@ -1,6 +1,6 @@
 # blazejba/NuCaliby
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/blazejba/NuCaliby) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **蛋白质骨架到核酸序列的设计模型：联合生成编码序列并优化 tRNA/ motif/稳定性**
 
@@ -11,7 +11,7 @@ NuCaliby 是结构条件下的核苷酸序列设计模型：给定蛋白质骨�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

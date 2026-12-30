@@ -45,12 +45,12 @@ NVIDIA Isaac ROS 的一组 ROS 2 包，用于在机器人应用中执行 DNN 推
 ```mermaid
 xychart-beta
     title "NVIDIA-ISAAC-ROS/isaac_ros_dnn_inference 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
     y-axis "stars" 142 --> 145
     line [143, 144, 144]
 ```
 
-2026-11-30 143 → 2026-12-29 144（+1）
+2026-12-01 143 → 2026-12-30 144（+1）
 
 
 ---

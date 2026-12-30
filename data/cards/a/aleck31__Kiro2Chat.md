@@ -1,6 +1,6 @@
 # aleck31/Kiro2Chat
 
-⭐ 10 · Python · 推送 2026-06-23 · [GitHub](https://github.com/aleck31/Kiro2Chat) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把 kiro-cli 接入 Telegram/飞书/Discord/Web 的聊天桥接器**
 

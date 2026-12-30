@@ -1,6 +1,6 @@
 # matlab-deep-learning/CSINet-Channel-Compression-in-MATLAB-Using-Keras
 
-⭐ 18 · MATLAB · NOASSERTION · 推送 2026-09-16 · [GitHub](https://github.com/matlab-deep-learning/CSINet-Channel-Compression-in-MATLAB-Using-Keras) · [官网](https://www.mathworks.com/products/communications.html) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MATLAB+Keras 联合执行示例：CSINet 信道压缩对 MIMO 预编码的影响仿真**
 
@@ -11,7 +11,7 @@ MathWorks 官方示例，演示 MATLAB 与 Python 共同执行的工作流：用
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

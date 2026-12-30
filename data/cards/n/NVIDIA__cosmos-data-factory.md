@@ -1,6 +1,6 @@
 # NVIDIA/cosmos-data-factory
 
-⭐ 110 · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/NVIDIA/cosmos-data-factory) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Physical AI 的合成数据生成工作流蓝图与技能集**
 
@@ -11,7 +11,7 @@ NVIDIA 推出的 Cosmos Data Factory（CDF），由 agent 驱动的蓝图与可�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

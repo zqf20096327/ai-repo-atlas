@@ -1,6 +1,6 @@
 # kartikm7/llocal
 
-⭐ 172 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kartikm7/llocal) · [官网](https://www.llocal.in) · 个人维护
+⭐ 173 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kartikm7/llocal) · [官网](https://www.llocal.in) · 个人维护
 
 **基于 Ollama 的本地隐私聊天桌面客户端（Windows/Mac/Linux）**
 
@@ -46,12 +46,12 @@ LLocal 是一个 Electron + React + TypeScript 桌面应用，通过 Ollama 在�
 ```mermaid
 xychart-beta
     title "kartikm7/llocal 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
-    y-axis "stars" 171 --> 173
-    line [172, 172]
+    x-axis ["2026-12-26", "2026-12-30"]
+    y-axis "stars" 171 --> 174
+    line [172, 173]
 ```
 
-2026-12-26 172 → 2026-12-29 172（+0）
+2026-12-26 172 → 2026-12-30 173（+1）
 
 
 ---

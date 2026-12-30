@@ -1,6 +1,6 @@
 # fansunqi/IntentLoc
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/fansunqi/IntentLoc) · [官网](https://intentloc.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **GUI 截图定位检测模型：把意图指令定位到点击坐标**
 
@@ -11,7 +11,7 @@ ICLR'27 论文 IntentLoc 的官方实现：将 GUI grounding 从坐标生成重�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # croma-labs/ventanilla
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/croma-labs/ventanilla) · [官网](https://gov.usecroma.com) · 组织维护
+⭐ 34 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/croma-labs/ventanilla) · [官网](https://gov.usecroma.com) · 组织维护
 
 **面向哥伦比亚等国用户：从官方来源回答政府服务问题**
 
@@ -45,12 +45,12 @@ Ventanilla 是一个基于 Astro 构建的问答站点，用户提问政府服�
 ```mermaid
 xychart-beta
     title "croma-labs/ventanilla 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-28", "2026-12-30"]
     y-axis "stars" 29 --> 35
     line [30, 33, 34, 34]
 ```
 
-2026-11-30 30 → 2026-12-29 34（+4）
+2026-12-01 30 → 2026-12-30 34（+4）
 
 
 ---

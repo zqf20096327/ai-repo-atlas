@@ -1,6 +1,6 @@
 # AdilShamim8/Agentic-RAG-Platform
 
-⭐ 10 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AdilShamim8/Agentic-RAG-Platform) · [官网](https://adilshamim8.github.io/Agentic-RAG-Platform/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AdilShamim8/Agentic-RAG-Platform) · [官网](https://adilshamim8.github.io/Agentic-RAG-Platform/) · 个人维护
 
 **面向组织知识管理的可部署 Agentic RAG 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AdilShamim8/Agentic-RAG-Platform 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-24 10 → 2026-12-29 10（+0）
+2026-12-24 10 → 2026-12-30 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # 3diglab/geomfum
 
-⭐ 70 · Python · MIT · 推送 2026-06-26 · [GitHub](https://github.com/3diglab/geomfum) · [官网](https://3diglab.github.io/geomfum.github.io/index.html) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向科研的函数映射几何处理与机器学习 Python 库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

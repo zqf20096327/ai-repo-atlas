@@ -1,6 +1,6 @@
 # AdityaxDeore/brain-tumor-detection
 
-⭐ 31 · Jupyter Notebook · 推送 2026-06-23 · [GitHub](https://github.com/AdityaxDeore/brain-tumor-detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **教程：用 sklearn 传统 ML 做脑肿瘤影像检测分类**
 

@@ -1,6 +1,6 @@
 # microsoft/hve-squad
 
-⭐ 35 · PowerShell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/microsoft/hve-squad) · [官网](https://microsoft.github.io/hve-squad/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 HVE 方法协调 GitHub Copilot 多智能体工作的插件框架**
 
@@ -11,7 +11,7 @@ hve-squad 是一个独立框架插件，按 HVE 方法论协调角色、工作�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

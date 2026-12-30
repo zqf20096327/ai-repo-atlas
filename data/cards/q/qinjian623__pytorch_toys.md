@@ -1,6 +1,6 @@
 # qinjian623/pytorch_toys
 
-⭐ 68 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/qinjian623/pytorch_toys) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人 PyTorch 实验脚本集：聚类、量化、蒸馏等小实验**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

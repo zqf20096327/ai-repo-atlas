@@ -1,6 +1,6 @@
 # oficcejo/alphapilot
 
-⭐ 15 · Python · 推送 2026-12-03 · [GitHub](https://github.com/oficcejo/alphapilot) · [官网](https://discord.gg/jk4mnW53gK) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 OKX 交易所的 AI 量化交易研究平台：自动挖掘因子并支持实盘**
 

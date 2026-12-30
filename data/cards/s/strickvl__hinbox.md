@@ -1,6 +1,6 @@
 # strickvl/hinbox
 
-⭐ 18 · Python · 推送 2026-12-25 · [GitHub](https://github.com/strickvl/hinbox) · 个人维护
+⭐ 18 · Python · 推送 2026-12-29 · [GitHub](https://github.com/strickvl/hinbox) · 个人维护
 
 **面向历史与科研人员的可配置实体抽取系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "strickvl/hinbox 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-30 18（+0）
 
 
 ---

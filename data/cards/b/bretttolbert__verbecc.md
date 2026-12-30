@@ -1,6 +1,6 @@
 # bretttolbert/verbecc
 
-⭐ 109 · Python · LGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/bretttolbert/verbecc) · [官网](http://verbe.cc) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **六种罗曼语动词变位 Python 库，支持未知动词的 ML 预测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | LGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

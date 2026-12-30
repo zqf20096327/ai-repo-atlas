@@ -1,6 +1,6 @@
 # clandolt/mlcysec_notebooks
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-01-16 · [GitHub](https://github.com/clandolt/mlcysec_notebooks) · [官网](https://christophlandolt.com/mlcysec_notebooks/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **萨尔大学机器学习与网络安全课程的 Jupyter 教程仓库**
 
@@ -11,7 +11,7 @@ CISPA/萨尔兰大学 2025/26 冬季学期《Machine Learning in Cybersecurity�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

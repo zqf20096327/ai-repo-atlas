@@ -1,6 +1,6 @@
 # microsoft/work-iq
 
-⭐ 1,091 · PowerShell · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/work-iq) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **连接 AI 助手与 Microsoft 365 数据的 MCP Server 与 CLI**
 
@@ -11,7 +11,7 @@ Microsoft Work IQ 的官方插件集合与工具集：提供托管 MCP 端点插
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

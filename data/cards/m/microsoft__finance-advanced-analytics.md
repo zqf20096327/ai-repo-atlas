@@ -1,6 +1,6 @@
 # microsoft/finance-advanced-analytics
 
-⭐ 17 · TeX · 推送 2026-09-15 · [GitHub](https://github.com/microsoft/finance-advanced-analytics) · [官网](https://microsoft.github.io/finance-advanced-analytics/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **微软财务高级分析团队的解决方案示例与学习内容仓库**
 

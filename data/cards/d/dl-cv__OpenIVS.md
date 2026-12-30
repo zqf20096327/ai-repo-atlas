@@ -1,6 +1,6 @@
 # dl-cv/OpenIVS
 
-⭐ 291 · C# · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/dl-cv/OpenIVS) · [官网](https://dlcv.com.cn) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给工业自动化开发者的视觉检测软件框架**
 
@@ -11,7 +11,7 @@ OpenIVS 是基于 .NET 平台的开源工业视觉软件框架，提供相机连
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

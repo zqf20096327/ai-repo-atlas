@@ -1,6 +1,6 @@
 # shy3130/devreaper
 
-⭐ 15 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/shy3130/devreaper) · 个人维护 · 中文 README
+⭐ 15 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/shy3130/devreaper) · 个人维护 · 中文 README
 
 **给开发者和 AI Agent 用的本地磁盘清理与归档工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shy3130/devreaper 星数(近 5 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-30"]
     y-axis "stars" 4 --> 16
     line [5, 11, 14, 15, 15]
 ```
 
-2026-12-23 5 → 2026-12-29 15（+10）
+2026-12-23 5 → 2026-12-30 15（+10）
 
 
 ---

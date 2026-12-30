@@ -1,6 +1,6 @@
 # evilstar2016/skill-doctor
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/evilstar2016/skill-doctor) · [官网](https://www.npmjs.com/package/@evilstar2025/skill-doctor) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给编码 agent 用户做技能配置健康检查的本地 CLI**
 
@@ -11,7 +11,7 @@ skill-doctor 是运行在本地的诊断 CLI：扫描编码 agent 的技能、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

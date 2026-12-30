@@ -1,6 +1,6 @@
 # huggingface/transformers-to-mlx
 
-⭐ 52 · Python · 推送 2026-06-16 · [GitHub](https://github.com/huggingface/transformers-to-mlx) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **将 transformers LLM 架构转换为 MLX 的 Agent Skill**
 

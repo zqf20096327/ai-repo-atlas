@@ -1,6 +1,6 @@
 # vuetifyjs/mcp
 
-⭐ 116 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/vuetifyjs/mcp) · 组织维护
+⭐ 116 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/vuetifyjs/mcp) · 组织维护
 
 **向 AI 编程客户端提供 Vuetify 组件文档与 API 的 MCP 服务器**
 
@@ -45,12 +45,12 @@ Vuetify 官方维护的 Model Context Protocol 服务器，把 Vuetify 组件库
 ```mermaid
 xychart-beta
     title "vuetifyjs/mcp 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
     y-axis "stars" 114 --> 117
     line [115, 116, 116]
 ```
 
-2026-11-30 115 → 2026-12-29 116（+1）
+2026-12-01 115 → 2026-12-30 116（+1）
 
 
 ---

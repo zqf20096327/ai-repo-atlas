@@ -1,6 +1,6 @@
 # Lincb522/GitGatto
 
-⭐ 321 · Swift · MIT · 推送 2026-09-16 · [GitHub](https://github.com/Lincb522/GitGatto) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **macOS 原生 Git/GitHub 客户端：Agent 参与仓库管理与交付保护**
 
@@ -11,7 +11,7 @@ Swift/SwiftUI 编写的 macOS 桌面应用，覆盖 Git 与 GitHub 日常操作�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

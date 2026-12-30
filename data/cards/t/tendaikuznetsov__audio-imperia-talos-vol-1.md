@@ -1,6 +1,6 @@
 # tendaikuznetsov/audio-imperia-talos-vol-1
 
-⭐ 386 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/tendaikuznetsov/audio-imperia-talos-vol-1) · [官网](https://tendaikuznetsov.github.io/audio-imperia-talos-vol-1/) · 个人维护
+⭐ 449 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/tendaikuznetsov/audio-imperia-talos-vol-1) · [官网](https://tendaikuznetsov.github.io/audio-imperia-talos-vol-1/) · 个人维护
 
 **面向预告片/电影配乐用户的铜管采样库 Windows 参考文档**
 
@@ -46,12 +46,12 @@ Audio Imperia Talos Vol 1 的 Windows 参考页面：记录电影铜管采样库
 ```mermaid
 xychart-beta
     title "tendaikuznetsov/audio-imperia-talos-vol-1 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 69 --> 414
-    line [97, 230, 358, 386, 386]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 62 --> 484
+    line [97, 230, 358, 386, 449]
 ```
 
-2026-12-18 97 → 2026-12-29 386（+289）
+2026-12-18 97 → 2026-12-30 449（+352）
 
 
 ---

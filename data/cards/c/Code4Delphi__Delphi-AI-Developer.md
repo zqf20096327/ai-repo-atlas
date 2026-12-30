@@ -1,6 +1,6 @@
 # Code4Delphi/Delphi-AI-Developer
 
-⭐ 319 · Pascal · MIT · 推送 2026-07-14 · [GitHub](https://github.com/Code4Delphi/Delphi-AI-Developer) · [官网](https://code4delphi.com.br/blog/) · 个人维护
+⭐ 320 · Pascal · MIT · 推送 2026-07-14 · [GitHub](https://github.com/Code4Delphi/Delphi-AI-Developer) · [官网](https://code4delphi.com.br/blog/) · 个人维护
 
 **给 Delphi 开发者的 IDE AI 编程助手插件**
 
@@ -46,12 +46,12 @@ Delphi IDE 插件，接入 OpenAI、Gemini、Mistral、Groq API，并支持通�
 ```mermaid
 xychart-beta
     title "Code4Delphi/Delphi-AI-Developer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 318 --> 320
-    line [319, 319]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 318 --> 321
+    line [319, 320]
 ```
 
-2026-11-30 319 → 2026-12-29 319（+0）
+2026-12-01 319 → 2026-12-30 320（+1）
 
 
 ---

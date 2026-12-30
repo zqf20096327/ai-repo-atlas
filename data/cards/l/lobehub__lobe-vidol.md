@@ -1,6 +1,6 @@
 # lobehub/lobe-vidol
 
-⭐ 1,005 · TypeScript · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/lobehub/lobe-vidol) · [官网](https://vidol.lobehub.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向用户的虚拟偶像创作与对话平台**
 
@@ -11,7 +11,7 @@ LobeHub 团队开发的 Web 应用：用户可创建虚拟偶像角色、上传 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

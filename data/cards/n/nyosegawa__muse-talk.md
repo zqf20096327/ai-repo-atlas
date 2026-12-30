@@ -1,6 +1,6 @@
 # nyosegawa/muse-talk
 
-⭐ 433 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/nyosegawa/muse-talk) · [官网](https://nyosegawa.com/en/posts/muse-talk/) · 个人维护
+⭐ 470 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/nyosegawa/muse-talk) · [官网](https://nyosegawa.com/en/posts/muse-talk/) · 个人维护
 
 **让 Muse agent 搭建可与自创角色语音对话的空间模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nyosegawa/muse-talk 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 173 --> 456
-    line [196, 309, 362, 405, 433, 433]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 169 --> 497
+    line [196, 309, 362, 405, 433, 470]
 ```
 
-2026-12-24 196 → 2026-12-29 433（+237）
+2026-12-24 196 → 2026-12-30 470（+274）
 
 
 ---

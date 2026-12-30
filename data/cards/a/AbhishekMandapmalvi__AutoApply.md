@@ -1,6 +1,6 @@
 # AbhishekMandapmalvi/AutoApply
 
-⭐ 23 · Python · MIT · 推送 2026-04-13 · [GitHub](https://github.com/AbhishekMandapmalvi/AutoApply) · [官网](https://github.com/AbhishekMandapmalvi/AutoApply/wiki) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AbhishekMandapmalvi/AutoApply) · [官网](https://github.com/AbhishekMandapmalvi/AutoApply/wiki) · 个人维护
 
 **本地运行的求职自动化桌面应用：搜索评分并代投职位**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AbhishekMandapmalvi/AutoApply 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-30 23（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # waleedgeo/FSM-PK
 
-⭐ 15 · Jupyter Notebook · NOASSERTION · 推送 2026-07-15 · [GitHub](https://github.com/waleedgeo/FSM-PK) · [官网](https://doi.org/10.1016/j.ijdrr.2025.105442) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **巴基斯坦全国 30 米洪水易感性制图数据集（附论文与 notebooks）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

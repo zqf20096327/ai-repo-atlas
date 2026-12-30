@@ -1,6 +1,6 @@
 # microsoft/DocAtlas-Harness
 
-⭐ 44 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/DocAtlas-Harness) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向开发者的长文档多模态问答 Agent 运行框架**
 
@@ -11,7 +11,7 @@ DocAtlas 是微软开源的 model-agnostic agent harness，将 PDF 集合转为�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

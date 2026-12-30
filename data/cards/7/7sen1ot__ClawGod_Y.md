@@ -1,6 +1,6 @@
 # 7sen1ot/ClawGod_Y
 
-⭐ 166 · JavaScript · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/7sen1ot/ClawGod_Y) · [官网](https://github.com/7sen1ot/ClawGod_Y) · 个人维护 · 中文 README
+⭐ 167 · JavaScript · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/7sen1ot/ClawGod_Y) · [官网](https://github.com/7sen1ot/ClawGod_Y) · 个人维护 · 中文 README
 
 **给安全测试者提供 Claude Code 补丁运行时的启动器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "7sen1ot/ClawGod_Y 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 161 --> 167
-    line [162, 163, 164, 165, 164, 165, 166, 166]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 161 --> 168
+    line [162, 163, 164, 165, 164, 165, 166, 167]
 ```
 
-2026-11-30 162 → 2026-12-29 166（+4）
+2026-12-01 162 → 2026-12-30 167（+5）
 
 
 ---

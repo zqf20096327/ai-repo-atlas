@@ -1,6 +1,6 @@
 # microsoft/MICO
 
-⭐ 34 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/microsoft/MICO) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **微软举办的成员推理攻击竞赛，评估差分隐私训练的抵御效果**
 
@@ -11,7 +11,7 @@ Microsoft Membership Inference Competition（与 IEEE SaTML 2023 共同举办）
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

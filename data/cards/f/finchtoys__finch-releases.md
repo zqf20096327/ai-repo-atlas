@@ -1,6 +1,6 @@
 # finchtoys/finch-releases
 
-⭐ 89 · TypeScript · 推送 2026-12-26 · [GitHub](https://github.com/finchtoys/finch-releases) · [官网](https://www.finchwork.app) · 组织维护 · 中文 README
+⭐ 89 · TypeScript · 推送 2026-12-29 · [GitHub](https://github.com/finchtoys/finch-releases) · [官网](https://www.finchwork.app) · 组织维护 · 中文 README
 
 **Finch 桌面 AI Agent 的发布与扩展社区中心**
 
@@ -45,12 +45,12 @@ finchtoys/finch-releases 是 Finch Agent 的公开发布仓库，托管桌面应
 ```mermaid
 xychart-beta
     title "finchtoys/finch-releases 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-18", "2026-12-19", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-18", "2026-12-19", "2026-12-27", "2026-12-30"]
     y-axis "stars" 85 --> 90
     line [86, 87, 86, 87, 89, 89]
 ```
 
-2026-11-30 86 → 2026-12-29 89（+3）
+2026-12-01 86 → 2026-12-30 89（+3）
 
 
 ---

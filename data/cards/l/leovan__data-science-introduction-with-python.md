@@ -1,6 +1,6 @@
 # leovan/data-science-introduction-with-python
 
-⭐ 76 · TeX · NOASSERTION · 推送 2026-01-01 · [GitHub](https://github.com/leovan/data-science-introduction-with-python) · [官网](https://ds-python.leovan.tech) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **以 Python 为基础的数据科学入门中文教程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

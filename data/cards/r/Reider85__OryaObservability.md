@@ -1,6 +1,6 @@
 # Reider85/OryaObservability
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Reider85/OryaObservability) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Reider85/OryaObservability) · 个人维护
 
 **为 LLM Agent 提供追踪与成本可观测的 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Reider85/OryaObservability 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 11 --> 19
-    line [12, 18, 18]
+    x-axis ["2026-12-23", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 11 --> 20
+    line [12, 18, 19]
 ```
 
-2026-12-23 12 → 2026-12-29 18（+6）
+2026-12-23 12 → 2026-12-30 19（+7）
 
 
 ---

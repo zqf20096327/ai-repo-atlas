@@ -1,6 +1,6 @@
 # tuirk/Kompl
 
-⭐ 100 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/tuirk/Kompl) · [官网](https://kompl.wiki) · 个人维护
+⭐ 101 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/tuirk/Kompl) · [官网](https://kompl.wiki) · 个人维护
 
 **自托管 LLM-wiki：把保存的内容编译成带引用的 wiki 并经 MCP 供 agent 查询**
 
@@ -46,12 +46,12 @@ Kompl 是一个自维护的个人知识库：保存链接、PDF、推文线程�
 ```mermaid
 xychart-beta
     title "tuirk/Kompl 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 92 --> 101
-    line [93, 94, 95, 97, 100, 100]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-30"]
+    y-axis "stars" 92 --> 102
+    line [93, 94, 95, 97, 100, 101]
 ```
 
-2026-11-30 93 → 2026-12-29 100（+7）
+2026-12-01 93 → 2026-12-30 101（+8）
 
 
 ---

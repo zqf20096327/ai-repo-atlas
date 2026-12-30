@@ -1,6 +1,6 @@
 # XieResearchGroup/Physics-aware-Multiplex-GNN
 
-⭐ 74 · Python · NOASSERTION · 推送 2026-10-08 · [GitHub](https://github.com/XieResearchGroup/Physics-aware-Multiplex-GNN) · [官网](https://www.nature.com/articles/s41598-023-46382-8) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **分子系统几何深度学习框架 PAMNet 的官方实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

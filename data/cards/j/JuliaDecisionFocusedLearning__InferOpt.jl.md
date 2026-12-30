@@ -1,6 +1,6 @@
 # JuliaDecisionFocusedLearning/InferOpt.jl
 
-⭐ 136 · Julia · MIT · 推送 2026-11-16 · [GitHub](https://github.com/JuliaDecisionFocusedLearning/InferOpt.jl) · [官网](https://juliadecisionfocusedlearning.github.io/InferOpt.jl/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Julia 工具箱：将组合优化算法封装为可微分层接入 ML 流水线**
 
@@ -11,7 +11,7 @@ InferOpt.jl 是 Julia 语言工具箱，用于在机器学习流水线中使用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

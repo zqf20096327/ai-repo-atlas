@@ -1,6 +1,6 @@
 # antonio-gaskin/avocado-price-prediction
 
-⭐ 12 · Jupyter Notebook · 推送 2026-08-06 · [GitHub](https://github.com/antonio-gaskin/avocado-price-prediction) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 FbProphet 预测牛油果零售价格的数据分析项目**
 

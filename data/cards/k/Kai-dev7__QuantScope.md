@@ -1,6 +1,6 @@
 # Kai-dev7/QuantScope
 
-⭐ 125 · Python · NOASSERTION · 推送 2026-07-09 · [GitHub](https://github.com/Kai-dev7/QuantScope) · [官网](http://150.158.144.155:3000) · 个人维护 · 中文 README
+⭐ 126 · Python · NOASSERTION · 推送 2026-07-09 · [GitHub](https://github.com/Kai-dev7/QuantScope) · [官网](http://150.158.144.155:3000) · 个人维护 · 中文 README
 
 **面向中文用户的 AI 股票研究分析平台**
 
@@ -47,12 +47,12 @@ AI 股票研究与分析平台，覆盖数据同步、研究流程编排、多�
 ```mermaid
 xychart-beta
     title "Kai-dev7/QuantScope 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 124 --> 126
-    line [125, 125]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 124 --> 127
+    line [125, 126]
 ```
 
-2026-11-30 125 → 2026-12-29 125（+0）
+2026-12-01 125 → 2026-12-30 126（+1）
 
 
 ---

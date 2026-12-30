@@ -1,6 +1,6 @@
 # neggles/animatediff-cli
 
-⭐ 273 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/neggles/animatediff-cli) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AnimateDiff 视频/动画生成的命令行工具，降低显存占用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

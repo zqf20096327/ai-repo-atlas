@@ -1,6 +1,6 @@
 # Seelam-Mohith/ScholarChat-AI
 
-⭐ 14 · Python · 推送 2026-09-25 · [GitHub](https://github.com/Seelam-Mohith/ScholarChat-AI) · [官网](https://scholarchat-ai.streamlit.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **学生上传课程大纲 PDF，用文字或语音提问获得基于文档的回答**
 

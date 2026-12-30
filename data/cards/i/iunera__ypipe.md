@@ -1,6 +1,6 @@
 # iunera/ypipe
 
-⭐ 16 · HTML · 推送 2026-12-21 · [GitHub](https://github.com/iunera/ypipe) · [官网](https://ypipe.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给企业与开发者的本地一体化 AI 平台：捆绑推理引擎、模型与 MCP 运行时**
 

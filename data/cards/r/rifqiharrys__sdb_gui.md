@@ -1,6 +1,6 @@
 # rifqiharrys/sdb_gui
 
-⭐ 53 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/rifqiharrys/sdb_gui) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **卫星测深 GUI：用卫星影像与深度样本预测水深**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

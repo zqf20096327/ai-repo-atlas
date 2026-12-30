@@ -1,6 +1,6 @@
 # vercel-labs/knowledge-agent-template
 
-⭐ 1,094 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/vercel-labs/knowledge-agent-template) · [官网](https://chatsdk-knowledge-agent.vercel.app) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **文件系统检索式知识库 AI agent 模板，可部署为聊天/机器人应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

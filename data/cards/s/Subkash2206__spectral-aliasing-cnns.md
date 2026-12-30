@@ -1,6 +1,6 @@
 # Subkash2206/spectral-aliasing-cnns
 
-⭐ 11 · Python · 推送 2026-05-11 · [GitHub](https://github.com/Subkash2206/spectral-aliasing-cnns) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向研究者量化 CNN 步进卷积频谱混叠的分析框架**
 

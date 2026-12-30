@@ -1,6 +1,6 @@
 # anthonystaiger8-bit/memory-model
 
-⭐ 10 · Python · 推送 2026-11-24 · [GitHub](https://github.com/anthonystaiger8-bit/memory-model) · [官网](https://anthonystaiger8-bit.github.io/memory-model-demo/) · 个人维护
+⭐ 11 · Python · 推送 2026-11-24 · [GitHub](https://github.com/anthonystaiger8-bit/memory-model) · [官网](https://anthonystaiger8-bit.github.io/memory-model-demo/) · 个人维护
 
 **为 AI 助手设计的分层记忆架构：压缩保存要点、按时遗忘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anthonystaiger8-bit/memory-model 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-24", "2026-12-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-24 10 → 2026-12-29 10（+0）
+2026-12-24 10 → 2026-12-30 11（+1）
 
 
 ---

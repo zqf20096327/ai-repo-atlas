@@ -1,6 +1,6 @@
 # CAREamics/MicroSplit-reproducibility
 
-⭐ 10 · Python · BSD-3-Clause · 推送 2026-05-12 · [GitHub](https://github.com/CAREamics/MicroSplit-reproducibility) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **复现 MicroSplit 论文结果的笔记本与工具仓库**
 
@@ -11,7 +11,7 @@ CAREamics 团队为复现 MicroSplit 论文（Nature Methods，荧光显微数�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

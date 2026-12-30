@@ -1,6 +1,6 @@
 # nanoapi-io/napi
 
-⭐ 322 · TypeScript · NOASSERTION · 推送 2026-04-12 · [GitHub](https://github.com/nanoapi-io/napi) · [官网](https://nanoapi.io) · 组织维护
+⭐ 323 · TypeScript · NOASSERTION · 推送 2026-04-12 · [GitHub](https://github.com/nanoapi-io/napi) · [官网](https://nanoapi.io) · 组织维护
 
 **离线代码架构分析 CLI：生成依赖清单并本地可视化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nanoapi-io/napi 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 321 --> 323
-    line [322, 322]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 321 --> 324
+    line [322, 323]
 ```
 
-2026-11-30 322 → 2026-12-29 322（+0）
+2026-12-01 322 → 2026-12-30 323（+1）
 
 
 ---

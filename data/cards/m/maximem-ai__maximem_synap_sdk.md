@@ -1,6 +1,6 @@
 # maximem-ai/maximem_synap_sdk
 
-⭐ 83 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/maximem-ai/maximem_synap_sdk) · [官网](https://www.maximem.ai/synap) · 组织维护
+⭐ 84 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/maximem-ai/maximem_synap_sdk) · [官网](https://www.maximem.ai/synap) · 组织维护
 
 **为生产级 AI agent 提供跨会话记忆与上下文管理的 SDK**
 
@@ -47,12 +47,12 @@ Synap 是面向 AI agent 的记忆与上下文管理层，提供 Python 与 JS S
 ```mermaid
 xychart-beta
     title "maximem-ai/maximem_synap_sdk 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 82 --> 84
-    line [83, 83]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 82 --> 85
+    line [83, 84]
 ```
 
-2026-11-30 83 → 2026-12-29 83（+0）
+2026-12-01 83 → 2026-12-30 84（+1）
 
 
 ---

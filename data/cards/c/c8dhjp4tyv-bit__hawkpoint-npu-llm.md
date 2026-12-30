@@ -1,6 +1,6 @@
 # c8dhjp4tyv-bit/hawkpoint-npu-llm
 
-⭐ 35 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/c8dhjp4tyv-bit/hawkpoint-npu-llm) · 个人维护
+⭐ 36 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/c8dhjp4tyv-bit/hawkpoint-npu-llm) · 个人维护
 
 **在 AMD XDNA1 NPU 上运行小型 LLM 的推理运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "c8dhjp4tyv-bit/hawkpoint-npu-llm 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-15", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 31 --> 36
-    line [32, 33, 34, 35, 35]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-15", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 31 --> 37
+    line [32, 33, 34, 35, 36]
 ```
 
-2026-11-30 32 → 2026-12-29 35（+3）
+2026-12-01 32 → 2026-12-30 36（+4）
 
 
 ---

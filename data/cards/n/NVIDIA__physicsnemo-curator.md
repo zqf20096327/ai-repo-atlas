@@ -1,6 +1,6 @@
 # NVIDIA/physicsnemo-curator
 
-⭐ 69 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/NVIDIA/physicsnemo-curator) · [官网](https://nvidia.github.io/physicsnemo-curator/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **构建科学工程领域 AI 就绪数据集的加速 ETL 工具包**
 
@@ -11,7 +11,7 @@ NVIDIA 维护的 Python ETL 工具包，用于在 CAE、气象/气候、分子�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

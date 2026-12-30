@@ -1,6 +1,6 @@
 # lsszz2100/Nuri
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lsszz2100/Nuri) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Windows 桌面 AI 浏览器：Agent 代你操作网页与 Windows 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

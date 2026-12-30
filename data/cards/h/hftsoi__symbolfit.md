@@ -1,6 +1,6 @@
 # hftsoi/symbolfit
 
-⭐ 76 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hftsoi/symbolfit) · [官网](https://hftsoi.github.io/symbolfit/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为数据分析者自动搜索闭式拟合函数的符号回归库**
 
@@ -11,7 +11,7 @@ SymbolFit 是一个 Python 库，为 1D/2D 及更高维数据自动搜索闭式�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

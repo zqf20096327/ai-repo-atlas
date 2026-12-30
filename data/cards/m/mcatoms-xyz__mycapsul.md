@@ -1,6 +1,6 @@
 # mcatoms-xyz/mycapsul
 
-⭐ 10 · HTML · 推送 2026-09-04 · [GitHub](https://github.com/mcatoms-xyz/mycapsul) · [官网](https://mycapsul.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 Claude Desktop 用户的个人生活仪表盘插件**
 

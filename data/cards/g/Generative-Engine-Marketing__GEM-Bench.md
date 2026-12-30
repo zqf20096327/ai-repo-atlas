@@ -1,6 +1,6 @@
 # Generative-Engine-Marketing/GEM-Bench
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-07-04 · [GitHub](https://github.com/Generative-Engine-Marketing/GEM-Bench) · [官网](https://gem-bench.org) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-07-04 · [GitHub](https://github.com/Generative-Engine-Marketing/GEM-Bench) · [官网](https://gem-bench.org) · 组织维护
 
 **生成式引擎营销（GEM）的广告注入回答生成与评测基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Generative-Engine-Marketing/GEM-Bench 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-30"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-11-30 23 → 2026-12-29 24（+1）
+2026-12-01 23 → 2026-12-30 25（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # continuousintelligence/ci
 
-⭐ 104 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/continuousintelligence/ci) · [官网](https://www.continuousintelligence.co.uk) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的时间序列基础模型，零配置生成概率预测**
 
@@ -11,7 +11,7 @@ ci-proto 是一个时间序列预测基础模型，以 PyPI 包形式提供，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # AI-sandbox/gnomix
 
-⭐ 137 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/AI-sandbox/gnomix) · [官网](https://www.nature.com/articles/s41467-026-75391-0) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基因组本地血统推断工具：推断 DNA 片段的人群来源**
 
@@ -11,7 +11,7 @@ Gnomix 是一个本地血统推断（local ancestry inference）的 Python 实�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

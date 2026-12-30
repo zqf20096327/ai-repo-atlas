@@ -1,6 +1,6 @@
 # npatta01/pytorch-serving-workshop
 
-⭐ 25 · Jupyter Notebook · 推送 2026-08-21 · [GitHub](https://github.com/npatta01/pytorch-serving-workshop) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **PyTorch/TorchServe 生产部署 BERT 模型的工作坊教程**
 

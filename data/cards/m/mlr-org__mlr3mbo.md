@@ -1,6 +1,6 @@
 # mlr-org/mlr3mbo
 
-⭐ 28 · R · 推送 2026-12-14 · [GitHub](https://github.com/mlr-org/mlr3mbo) · [官网](https://mlr3mbo.mlr-org.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 语言单/多目标贝叶斯优化模块化实现**
 

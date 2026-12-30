@@ -1,6 +1,6 @@
 # manti-by/demetra
 
-⭐ 28 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/manti-by/demetra) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的多 AI Agent 软件工厂运行时，覆盖从工单到 PR 流程**
 
@@ -11,7 +11,7 @@ Demetra 定位为 agent 的『bureaucracy』——覆盖在 harness 之上的上
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

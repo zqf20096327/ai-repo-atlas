@@ -1,6 +1,6 @@
 # kellyvv/BotBod
 
-⭐ 12 · C · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/kellyvv/BotBod) · [官网](https://kellyvv.github.io/BotBod/) · 个人维护 · 中文 README
+⭐ 13 · C · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/kellyvv/BotBod) · [官网](https://kellyvv.github.io/BotBod/) · 个人维护 · 中文 README
 
 **开源个人 AI 硬件身体：一块开放外壳，接入任意 AI agent**
 
@@ -46,12 +46,12 @@ ESP32-S3 屏幕硬件+固件项目，为个人 AI agent 提供桌面实体载体
 ```mermaid
 xychart-beta
     title "kellyvv/BotBod 星数(近 5 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 4 --> 13
-    line [5, 8, 10, 12, 12]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-30"]
+    y-axis "stars" 4 --> 14
+    line [5, 8, 10, 12, 13]
 ```
 
-2026-12-12 5 → 2026-12-29 12（+7）
+2026-12-12 5 → 2026-12-30 13（+8）
 
 
 ---

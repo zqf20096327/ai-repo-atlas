@@ -1,6 +1,6 @@
 # Work-Fisher/ComfyUI-Fisher-Pose
 
-⭐ 373 · JavaScript · NOASSERTION · 推送 2026-10-10 · [GitHub](https://github.com/Work-Fisher/ComfyUI-Fisher-Pose) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **ComfyUI 姿势与机位编辑插件，配合 Qwen Image 生成**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点，面向使用 Qwen Image 2.1 生图的创作者：提�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

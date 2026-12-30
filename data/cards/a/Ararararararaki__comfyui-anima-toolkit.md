@@ -1,6 +1,6 @@
 # Ararararararaki/comfyui-anima-toolkit
 
-⭐ 46 · JavaScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Ararararararaki/comfyui-anima-toolkit) · [官网](https://ararararararaki.github.io/comfyui-anima-toolkit/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **ComfyUI 的 Anima/SD 一体化工具包：LoRA 管理与出图辅助**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点包加内置网页面板，覆盖五类日常操作：批
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

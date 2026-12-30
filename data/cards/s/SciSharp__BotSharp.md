@@ -1,6 +1,6 @@
 # SciSharp/BotSharp
 
-⭐ 3,125 · C# · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/SciSharp/BotSharp) · [官网](https://botsharp.readthedocs.io) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **.NET 多智能体 AI 应用开发框架，面向企业业务系统集成**
 
@@ -11,7 +11,7 @@ BotSharp 是基于 C#/.NET Core 的开源 AI Agent 应用框架，提供多智�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

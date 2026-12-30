@@ -1,6 +1,6 @@
 # runmyai/tokenwing
 
-⭐ 123 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/runmyai/tokenwing) · [官网](https://runmyai.org/tokenwing) · 组织维护
+⭐ 124 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/runmyai/tokenwing) · [官网](https://runmyai.org/tokenwing) · 组织维护
 
 **在本地 PC 上以 NVMe 流式加载超大 MoE 模型的推理引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "runmyai/tokenwing 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
     y-axis "stars" 122 --> 125
-    line [123, 124, 123, 123]
+    line [123, 124, 123, 124]
 ```
 
-2026-12-26 123 → 2026-12-29 123（+0）
+2026-12-26 123 → 2026-12-30 124（+1）
 
 
 ---

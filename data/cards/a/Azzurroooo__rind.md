@@ -1,6 +1,6 @@
 # Azzurroooo/rind
 
-⭐ 18 · JavaScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Azzurroooo/rind) · [官网](https://rindai.dev) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把文件夹变 agent 的轻量多智能体协作 CLI 与多端客户端**
 
@@ -11,7 +11,7 @@ Rind 是一个自托管的编码 agent 运行时与多 agent 协作系统：每�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

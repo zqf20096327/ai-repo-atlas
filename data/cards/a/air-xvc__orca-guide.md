@@ -1,6 +1,6 @@
 # air-xvc/orca-guide
 
-⭐ 126 · CSS · MIT · 推送 2026-07-26 · [GitHub](https://github.com/air-xvc/orca-guide) · [官网](https://guide.rtxk.us) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **社区编写的 Orca 中文使用指南：讲如何用 Orca 并行指挥 AI 编程 Agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

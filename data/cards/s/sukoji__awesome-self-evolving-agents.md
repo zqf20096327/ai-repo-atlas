@@ -1,6 +1,6 @@
 # sukoji/awesome-self-evolving-agents
 
-⭐ 11 · Python · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/sukoji/awesome-self-evolving-agents) · [官网](https://github.com/sukoji/awesome-self-evolving-agents#readme) · 个人维护
+⭐ 11 · Python · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/sukoji/awesome-self-evolving-agents) · [官网](https://sukoji.github.io/awesome-self-evolving-agents/) · 个人维护
 
 **自演化 LLM agent 研究论文策展地图（315+ 篇，18 主题）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sukoji/awesome-self-evolving-agents 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-30"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-30 11（+1）
 
 
 ---

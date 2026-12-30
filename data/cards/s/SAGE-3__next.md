@@ -1,6 +1,6 @@
 # SAGE-3/next
 
-⭐ 20 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/SAGE-3/next) · [官网](https://sage3.sagecommons.org) · 组织维护
+⭐ 21 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/SAGE-3/next) · [官网](https://sage3.sagecommons.org) · 组织维护
 
 **科研团队在高分辨率显示墙上协同分析数据的协作平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SAGE-3/next 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 21（+1）
 
 
 ---

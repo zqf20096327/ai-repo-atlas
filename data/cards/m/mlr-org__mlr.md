@@ -1,6 +1,6 @@
 # mlr-org/mlr
 
-⭐ 1,684 · R · NOASSERTION · 推送 2026-10-11 · [GitHub](https://github.com/mlr-org/mlr) · [官网](https://mlr.mlr-org.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 语言机器学习实验框架（已退役），统一接口调用与评测算法**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

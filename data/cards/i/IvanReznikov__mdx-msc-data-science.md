@@ -1,6 +1,6 @@
 # IvanReznikov/mdx-msc-data-science
 
-⭐ 85 · 推送 2026-11-12 · [GitHub](https://github.com/IvanReznikov/mdx-msc-data-science) · [官网](https://www.mdx.ac.ae/courses/course-list/course-detail/msc-data-science) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **迪拜密德萨斯大学数据科学硕士课程资料库**
 

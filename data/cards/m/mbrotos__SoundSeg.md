@@ -1,6 +1,6 @@
 # mbrotos/SoundSeg
 
-⭐ 14 · Jupyter Notebook · 推送 2026-02-18 · [GitHub](https://github.com/mbrotos/SoundSeg) · [官网](https://soundseg.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **U-Net 人声分离：从歌曲中分割提取演唱人声**
 

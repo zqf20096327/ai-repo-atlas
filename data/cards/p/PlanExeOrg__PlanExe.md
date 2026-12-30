@@ -1,6 +1,6 @@
 # PlanExeOrg/PlanExe
 
-⭐ 406 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/PlanExeOrg/PlanExe) · [官网](https://planexe.org) · 组织维护
+⭐ 407 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/PlanExeOrg/PlanExe) · [官网](https://planexe.org) · 组织维护
 
 **把项目简述转化为可编辑项目计划基线的本地规划工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PlanExeOrg/PlanExe 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-22", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 403 --> 407
-    line [405, 404, 405, 406, 406]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-22", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 403 --> 408
+    line [405, 404, 405, 406, 407]
 ```
 
-2026-11-30 405 → 2026-12-29 406（+1）
+2026-12-01 405 → 2026-12-30 407（+2）
 
 
 ---

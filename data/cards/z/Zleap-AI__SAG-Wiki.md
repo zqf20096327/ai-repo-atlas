@@ -1,6 +1,6 @@
 # Zleap-AI/SAG-Wiki
 
-⭐ 2,279 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Zleap-AI/SAG-Wiki) · [官网](https://sag.wiki) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **本地优先的个人知识库，为人和 agent 提供快速索引与检索**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # online-ml/river
 
-⭐ 6,155 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/online-ml/river) · [官网](https://riverml.xyz) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Python 在线机器学习库：流式数据上逐样本训练与预测**
 
@@ -11,7 +11,7 @@ River 是用于在线机器学习的 Python 库，由 creme 与 scikit-multiflow
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

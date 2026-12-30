@@ -1,6 +1,6 @@
 # ArtJack/second-brain
 
-⭐ 117 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ArtJack/second-brain) · [官网](https://artjeck.com) · 个人维护
+⭐ 118 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ArtJack/second-brain) · [官网](https://artjeck.com) · 个人维护
 
 **本地优先的个人 RAG 问答助手，答案强制引用自有文档**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ArtJack/second-brain 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 32 --> 124
-    line [39, 41, 42, 41, 116, 117, 117]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 32 --> 125
+    line [39, 41, 42, 41, 116, 117, 118]
 ```
 
-2026-11-30 39 → 2026-12-29 117（+78）
+2026-12-01 39 → 2026-12-30 118（+79）
 
 
 ---

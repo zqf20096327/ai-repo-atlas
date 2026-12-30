@@ -1,6 +1,6 @@
 # ultralytics/magellan
 
-⭐ 78 · MATLAB · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/magellan) · [官网](https://ultralytics.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MATLAB 机器学习地球观测与中子制图工具集**
 
@@ -11,7 +11,7 @@ Ultralytics 维护的 MATLAB 开源仓库，将机器学习用于地球观测与
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

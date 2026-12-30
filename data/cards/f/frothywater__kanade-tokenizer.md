@@ -1,6 +1,6 @@
 # frothywater/kanade-tokenizer
 
-⭐ 122 · Python · 推送 2026-07-18 · [GitHub](https://github.com/frothywater/kanade-tokenizer) · [官网](https://frothywater.github.io/kanade-tokenizer/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向语音建模的解耦语音 tokenizer，提取紧凑离散 token**
 

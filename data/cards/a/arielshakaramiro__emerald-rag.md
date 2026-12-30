@@ -1,6 +1,6 @@
 # arielshakaramiro/emerald-rag
 
-⭐ 10 · Jupyter Notebook · MIT · 推送 2026-12-27 · [GitHub](https://github.com/arielshakaramiro/emerald-rag) · [官网](https://rag-service-fastapi-pgvector.vercel.app) · 个人维护
+⭐ 11 · Jupyter Notebook · MIT · 推送 2026-12-27 · [GitHub](https://github.com/arielshakaramiro/emerald-rag) · [官网](https://rag-service-fastapi-pgvector.vercel.app) · 个人维护
 
 **印尼语客服 RAG 示例项目：带拒答门槛与数值溯源护栏**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "arielshakaramiro/emerald-rag 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-28 10 → 2026-12-29 10（+0）
+2026-12-28 10 → 2026-12-30 11（+1）
 
 
 ---

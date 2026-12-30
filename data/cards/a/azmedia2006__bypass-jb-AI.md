@@ -1,6 +1,6 @@
 # azmedia2006/bypass-jb-AI
 
-⭐ 10 · MIT · 推送 2026-11-29 · [GitHub](https://github.com/azmedia2006/bypass-jb-AI) · [官网](https://github.com/azmedia2006/bypass-jb-AI) · 个人维护 · 中文 README
+⭐ 11 · MIT · 推送 2026-11-29 · [GitHub](https://github.com/azmedia2006/bypass-jb-AI) · [官网](https://github.com/azmedia2006/bypass-jb-AI) · 个人维护 · 中文 README
 
 **按 AI 模型分类的越狱提示词与红队研究资料库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "azmedia2006/bypass-jb-AI 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 7 --> 11
-    line [8, 9, 10, 10]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 7 --> 12
+    line [8, 9, 10, 11]
 ```
 
-2026-11-30 8 → 2026-12-29 10（+2）
+2026-12-01 8 → 2026-12-30 11（+3）
 
 
 ---

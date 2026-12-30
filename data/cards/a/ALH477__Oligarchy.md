@@ -1,6 +1,6 @@
 # ALH477/Oligarchy
 
-⭐ 53 · Nix · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/ALH477/Oligarchy) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **作者自用的可复现 NixOS 计算平台，集成实时音频、开发、游戏与本地 AI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # jaehyunnn/DeepAerialMatching_pytorch
 
-⭐ 92 · Python · 推送 2026-01-13 · [GitHub](https://github.com/jaehyunnn/DeepAerialMatching_pytorch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **航拍图像匹配的 PyTorch 官方实现：两流对称网络**
 

@@ -1,6 +1,6 @@
 # jfrog/boost
 
-⭐ 562 · Shell · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/jfrog/boost) · [官网](https://boost.jfrog.com/) · 组织维护
+⭐ 564 · Shell · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/jfrog/boost) · [官网](https://boost.jfrog.com/) · 组织维护
 
 **给编码 agent 瘦身上下文的本地 CLI/桌面工具，减少 token 消耗**
 
@@ -45,12 +45,12 @@ JFrog 出品的本地优先工具，置于编码 agent（Claude Code、Cursor、
 ```mermaid
 xychart-beta
     title "jfrog/boost 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-29"]
-    y-axis "stars" 553 --> 563
-    line [554, 557, 558, 559, 561, 562, 562]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-30"]
+    y-axis "stars" 553 --> 565
+    line [554, 557, 558, 559, 561, 562, 564]
 ```
 
-2026-11-30 554 → 2026-12-29 562（+8）
+2026-12-01 554 → 2026-12-30 564（+10）
 
 
 ---

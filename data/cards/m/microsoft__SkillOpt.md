@@ -1,6 +1,6 @@
 # microsoft/SkillOpt
 
-⭐ 20,349 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/microsoft/SkillOpt) · [官网](https://aka.ms/skillopt) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **为冻结 LLM agent 训练可复用自然语言技能的文本空间优化器**
 
@@ -11,7 +11,7 @@ SkillOpt 将技能文档视为冻结 agent 的可训练状态，用独立的优�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

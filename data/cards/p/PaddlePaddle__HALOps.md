@@ -1,6 +1,6 @@
 # PaddlePaddle/HALOps
 
-⭐ 28 · Cuda · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/PaddlePaddle/HALOps) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向开发者的 LLM 推理高性能算子库**
 
@@ -11,7 +11,7 @@ ERNIE 团队开发的 LLM 推理算子库，基于 CUTLASS/CuTe 面向 SM100 架
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Tuteliq/swift
 
-⭐ 18 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Tuteliq/swift) · [官网](https://tuteliq.ai) · 组织维护
+⭐ 18 · Swift · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Tuteliq/swift) · [官网](https://tuteliq.ai) · 组织维护
 
 **为 Apple 平台开发者提供儿童安全 AI 检测 API 的 Swift SDK**
 
@@ -47,12 +47,12 @@ Tuteliq API 的官方 Swift 原生客户端，覆盖 iOS/macOS/tvOS/watchOS/visi
 ```mermaid
 xychart-beta
     title "Tuteliq/swift 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-30 18（+0）
 
 
 ---

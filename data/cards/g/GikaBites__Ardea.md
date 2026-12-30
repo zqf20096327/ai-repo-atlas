@@ -1,6 +1,6 @@
 # GikaBites/Ardea
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/GikaBites/Ardea) · [官网](https://ardeasecurity.com) · 组织维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/GikaBites/Ardea) · [官网](https://ardeasecurity.com) · 组织维护
 
 **自托管 AI 分诊 Elastic Security 告警的本地安全工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GikaBites/Ardea 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-29 3（+0）
+2026-12-23 3 → 2026-12-30 3（+0）
 
 
 ---

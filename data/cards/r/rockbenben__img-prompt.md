@@ -1,6 +1,6 @@
 # rockbenben/img-prompt
 
-⭐ 380 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/rockbenben/img-prompt) · [官网](https://prompt.newzone.top) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给非英语用户的 AI 绘图/视频提示词标签编辑器**
 
@@ -11,7 +11,7 @@ IMGPrompt 是面向 AI 图像与视频生成的提示词编辑器，针对不习
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

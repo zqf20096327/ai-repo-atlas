@@ -1,6 +1,6 @@
 # asgard-ai-platform/skills
 
-⭐ 253 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/asgard-ai-platform/skills) · [官网](https://vault.asgard-ai.com/skills/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **301 個開源 coding agent skills 知識庫，覆蓋 22 個領域方法論**
 
@@ -11,7 +11,7 @@ Asgard AI Platform 的技能原料庫：收錄 301 個獨立 SKILL.md 格式的 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

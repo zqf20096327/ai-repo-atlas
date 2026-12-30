@@ -1,6 +1,6 @@
 # domdoss/Warden
 
-⭐ 176 · HTML · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/domdoss/Warden) · [官网](https://aionsystems.ca) · 个人维护
+⭐ 177 · HTML · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/domdoss/Warden) · [官网](https://aionsystems.ca) · 个人维护
 
 **本地优先的桌面个人 AI 助手，可直接操作电脑**
 
@@ -46,12 +46,12 @@ Warden 是一个运行在本机的个人 AI 助手（dockbox.dev 的 fork），�
 ```mermaid
 xychart-beta
     title "domdoss/Warden 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-17", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 170 --> 177
-    line [171, 174, 175, 176, 176]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-17", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 170 --> 178
+    line [171, 174, 175, 176, 177]
 ```
 
-2026-11-30 171 → 2026-12-29 176（+5）
+2026-12-01 171 → 2026-12-30 177（+6）
 
 
 ---

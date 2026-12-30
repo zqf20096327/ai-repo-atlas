@@ -1,6 +1,6 @@
 # nicolasfmelo/masa-framework
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-03-27 · [GitHub](https://github.com/nicolasfmelo/masa-framework) · [官网](https://www.masa-framework.org) · 个人维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-03-27 · [GitHub](https://github.com/nicolasfmelo/masa-framework) · [官网](https://www.masa-framework.org) · 个人维护
 
 **面向 AI 编码代理的代码架构规范：让 agent 更易理解与安全修改代码**
 
@@ -45,12 +45,12 @@ MASA（Modular Agentic Semantic Architecture）是一套架构规范框架，目
 ```mermaid
 xychart-beta
     title "nicolasfmelo/masa-framework 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

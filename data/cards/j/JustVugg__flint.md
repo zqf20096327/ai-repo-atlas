@@ -1,6 +1,6 @@
 # JustVugg/flint
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/JustVugg/flint) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/JustVugg/flint) · 个人维护
 
 **给 AI agent 的上下文压缩与持久记忆工具层**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JustVugg/flint 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-14", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 15 --> 20
-    line [16, 17, 18, 19, 19]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-14", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 15 --> 21
+    line [16, 17, 18, 19, 20]
 ```
 
-2026-11-30 16 → 2026-12-29 19（+3）
+2026-12-01 16 → 2026-12-30 20（+4）
 
 
 ---

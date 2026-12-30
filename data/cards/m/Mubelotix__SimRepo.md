@@ -1,6 +1,6 @@
 # Mubelotix/SimRepo
 
-⭐ 503 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Mubelotix/SimRepo) · [官网](https://simrepo.dera.page) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为开发者提供 GitHub 星标历史图表与相似仓库发现**
 
@@ -11,7 +11,7 @@ SimRepo 是一个 GitHub 仓库可视化与发现工具：生成星标历史图�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

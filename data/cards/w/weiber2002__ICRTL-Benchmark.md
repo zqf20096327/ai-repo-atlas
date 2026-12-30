@@ -1,6 +1,6 @@
 # weiber2002/ICRTL-Benchmark
 
-⭐ 35 · SystemVerilog · 推送 2026-07-03 · [GitHub](https://github.com/weiber2002/ICRTL-Benchmark) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给EDA/LLM研究者的工业级Verilog RTL基准测试集（10题）**
 

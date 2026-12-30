@@ -1,6 +1,6 @@
 # Dappit-io/birdsnest
 
-⭐ 19 · Python · MIT · 推送 2026-03-06 · [GitHub](https://github.com/Dappit-io/birdsnest) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Mac 的非 Transformer 本地 AI 聊天与生成工具集**
 
@@ -11,7 +11,7 @@ macOS 本地 AI 应用：以浏览器界面（localhost:7861）运行 RWKV、Mam
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

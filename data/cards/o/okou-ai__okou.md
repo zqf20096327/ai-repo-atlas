@@ -1,6 +1,6 @@
 # okou-ai/okou
 
-⭐ 1,172 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/okou-ai/okou) · [官网](https://www.okou.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向团队执行多步骤工作的 AI 协作助手**
 
@@ -11,7 +11,7 @@ Okou 接入团队已有的工具与数据，按自然语言下达的任务自动
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # shinigami6669/LyricEcho-AI
 
-⭐ 3 · Kotlin · MIT · 推送 2026-11-14 · [GitHub](https://github.com/shinigami6669/LyricEcho-AI) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Android/Windows 双语歌词同步悬浮窗播放伴侣，AI 逐行翻译**
 
@@ -11,7 +11,7 @@ LyricEcho AI 是 Android 与 Windows 平台的音乐伴侣应用：检测受支�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # JesperDramsch/data-science-gui.de
 
-⭐ 42 · Jupyter Notebook · 推送 2026-12-05 · [GitHub](https://github.com/JesperDramsch/data-science-gui.de) · [官网](https://data-science-gui.de) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Skillshare Python 数据科学与商业分析课程的配套 Notebook 集合**
 

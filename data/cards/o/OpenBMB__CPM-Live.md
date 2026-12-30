@@ -1,6 +1,6 @@
 # OpenBMB/CPM-Live
 
-⭐ 503 · Python · 推送 2026-07-07 · [GitHub](https://github.com/OpenBMB/CPM-Live) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **开源大模型直播训练社区项目：实时展示并发布训练中的模型**
 

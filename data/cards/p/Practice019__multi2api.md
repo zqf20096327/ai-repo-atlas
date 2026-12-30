@@ -1,6 +1,6 @@
 # Practice019/multi2api
 
-⭐ 40 · Go · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Practice019/multi2api) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把 15 个 AI 上游聚合为 OpenAI 兼容 API 的多账号网关**
 
@@ -11,7 +11,7 @@ Go 编写的反向代理网关，将多个上游账号聚合成一个 OpenAI 兼
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

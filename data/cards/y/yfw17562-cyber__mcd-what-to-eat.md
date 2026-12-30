@@ -1,6 +1,6 @@
 # yfw17562-cyber/mcd-what-to-eat
 
-⭐ 25 · Python · 推送 2026-10-14 · [GitHub](https://github.com/yfw17562-cyber/mcd-what-to-eat) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **抽运势签并搭配麦当劳套餐的 MCP Skill（黑客松作品）**
 

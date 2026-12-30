@@ -1,6 +1,6 @@
 # cheanus/SRSA
 
-⭐ 22 · Python · MIT · 推送 2026-03-24 · [GitHub](https://github.com/cheanus/SRSA) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-03-24 · [GitHub](https://github.com/cheanus/SRSA) · 个人维护 · 中文 README
 
 **给 AI agent 的记忆自改进层：用间隔重复复习记忆卡片**
 
@@ -46,12 +46,12 @@ SRSA 是叠加在任意 agent 记忆系统之上的记忆自改进层：将 agen
 ```mermaid
 xychart-beta
     title "cheanus/SRSA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-30 23（+1）
 
 
 ---

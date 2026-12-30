@@ -1,6 +1,6 @@
 # Snailclimb/interview-guide
 
-⭐ 3,630 · Java · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Snailclimb/interview-guide) · [官网](https://javaguide.cn/zhuanlan/interview-guide.html) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为求职者与 HR 提供简历分析、模拟面试与 RAG 知识库的 AI 平台**
 
@@ -11,7 +11,7 @@ InterviewGuide 是基于 Spring Boot 4.1、Java 25、Spring AI 2.0、React、Pos
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

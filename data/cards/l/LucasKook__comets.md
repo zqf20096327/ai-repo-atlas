@@ -1,6 +1,6 @@
 # LucasKook/comets
 
-⭐ 10 · R · 推送 2026-11-13 · [GitHub](https://github.com/LucasKook/comets) · [官网](https://doi.org/10.1093/bib/bbae475) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多模态监督学习显著性检验的 R 包（GCM/PCM 等检验）**
 

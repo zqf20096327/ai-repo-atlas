@@ -1,6 +1,6 @@
 # maximilien/weave-cli
 
-⭐ 35 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/maximilien/weave-cli) · [官网](https://github.com/maximilien/weave-cli) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **统一管理 11 种向量数据库集合与文档的 Go CLI，含 AI Agent 模式**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

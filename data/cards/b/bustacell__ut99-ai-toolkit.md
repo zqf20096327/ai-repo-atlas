@@ -1,6 +1,6 @@
 # bustacell/ut99-ai-toolkit
 
-⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bustacell/ut99-ai-toolkit) · [官网](https://bustacell.github.io) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/bustacell/ut99-ai-toolkit) · [官网](https://bustacell.github.io) · 个人维护
 
 **让 Claude Code 为 UT99 制作 frag 电影、渲染 Blender 场景并从代码生成地图的工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bustacell/ut99-ai-toolkit 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-28 3 → 2026-12-29 3（+0）
+2026-12-28 3 → 2026-12-30 4（+1）
 
 
 ---

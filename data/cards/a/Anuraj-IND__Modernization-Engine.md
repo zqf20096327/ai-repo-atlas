@@ -1,6 +1,6 @@
 # Anuraj-IND/Modernization-Engine
 
-⭐ 11 · Python · 推送 2026-05-02 · [GitHub](https://github.com/Anuraj-IND/Modernization-Engine) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 Java 遗留代码现代化转换引擎，升级到 Java 21 或转 Python**
 

@@ -1,6 +1,6 @@
 # gqy20/Aura
 
-⭐ 11 · Kotlin · 推送 2026-10-19 · [GitHub](https://github.com/gqy20/Aura) · [官网](https://aura.gqy20.top/) · 个人维护 · 中文 README
+⭐ 12 · Kotlin · 推送 2026-10-19 · [GitHub](https://github.com/gqy20/Aura) · [官网](https://aura.gqy20.top/) · 个人维护 · 中文 README
 
 **Android 情绪感知 + 长期记忆的 AI 陪伴 App**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gqy20/Aura 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-18", "2026-12-30"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-18 11 → 2026-12-29 11（+0）
+2026-12-18 11 → 2026-12-30 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mlr-org/mlr3torch
 
-⭐ 57 · R · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/mlr-org/mlr3torch) · [官网](https://mlr3torch.mlr-org.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 用户在 mlr3 生态中构建训练深度学习模型的框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # fnnx-ai/falcon
 
-⭐ 164 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/fnnx-ai/falcon) · [官网](https://fnnx.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **轻量级 Python AutoML 库：一行代码训练生产级模型**
 
@@ -11,7 +11,7 @@ Falcon 是 Python AutoML 库，面向需要快速构建机器学习管线的开�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

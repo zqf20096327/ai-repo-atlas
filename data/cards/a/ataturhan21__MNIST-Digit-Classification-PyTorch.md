@@ -1,6 +1,6 @@
 # ataturhan21/MNIST-Digit-Classification-PyTorch
 
-⭐ 23 · Jupyter Notebook · 推送 2026-12-22 · [GitHub](https://github.com/ataturhan21/MNIST-Digit-Classification-PyTorch) · [官网](https://ataturhan21.github.io/MNIST-Digit-Classification-PyTorch/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Kaggle 手写数字识别教程 notebook：训练全连接 PyTorch 分类器**
 

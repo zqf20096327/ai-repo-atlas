@@ -1,6 +1,6 @@
 # Akshayredekar07/Multimodal-Deepfake-Detection
 
-⭐ 24 · Jupyter Notebook · MIT · 推送 2026-08-14 · [GitHub](https://github.com/Akshayredekar07/Multimodal-Deepfake-Detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **检测图像与音频深伪的 Web 应用（EfficientNetV2+Wav2Vec2）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # BlackRichGuy/Deriv-Trading-Bot
 
-⭐ 30 · 推送 2026-09-17 · [GitHub](https://github.com/BlackRichGuy/Deriv-Trading-Bot) · [官网](https://t.me/DerivBinaryAlpha) · 个人维护
+⭐ 31 · 推送 2026-09-17 · [GitHub](https://github.com/BlackRichGuy/Deriv-Trading-Bot) · [官网](https://t.me/DerivBinaryAlpha) · 个人维护
 
 **Deriv/DBot 平台免费交易机器人 XML 策略集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BlackRichGuy/Deriv-Trading-Bot 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 27 --> 31
-    line [28, 29, 30, 30]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 27 --> 32
+    line [28, 29, 30, 31]
 ```
 
-2026-11-30 28 → 2026-12-29 30（+2）
+2026-12-01 28 → 2026-12-30 31（+3）
 
 
 ---

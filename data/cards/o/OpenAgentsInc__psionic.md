@@ -1,6 +1,6 @@
 # OpenAgentsInc/psionic
 
-⭐ 21 · Jai · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/OpenAgentsInc/psionic) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **纯 Coax 编写的 ML 推理与训练引擎（Metal 4/CUDA/CPU）**
 
@@ -11,7 +11,7 @@ Psionic 是用 Coax 语言实现的 ML 推理与训练引擎，支持 Metal 4、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

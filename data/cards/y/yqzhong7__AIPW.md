@@ -1,6 +1,6 @@
 # yqzhong7/AIPW
 
-⭐ 28 · R · GPL-3.0 · 推送 2026-04-11 · [GitHub](https://github.com/yqzhong7/AIPW) · [官网](https://yqzhong7.github.io/AIPW/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 包：双重稳健的 AIPW 方法估计平均因果效应**
 
@@ -11,7 +11,7 @@ R 统计包，实现增广逆概率加权（AIPW）双重稳健估计器，用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

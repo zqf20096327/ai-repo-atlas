@@ -1,6 +1,6 @@
 # stefmolin/Hands-On-Data-Analysis-with-Pandas
 
-⭐ 428 · Jupyter Notebook · MIT · 推送 2026-04-11 · [GitHub](https://github.com/stefmolin/Hands-On-Data-Analysis-with-Pandas) · [官网](https://www.amazon.com/Hands-Data-Analysis-Pandas-visualization/dp/1789615321/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **《Hands-On Data Analysis with Pandas》第一版配套代码仓库**
 
@@ -11,7 +11,7 @@ Packt 出版图书《Hands-On Data Analysis with Pandas》（2019年7月26日第
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

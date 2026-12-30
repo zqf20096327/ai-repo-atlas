@@ -1,6 +1,6 @@
 # tanveer-arch/promptdrift
 
-⭐ 15 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tanveer-arch/promptdrift) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tanveer-arch/promptdrift) · 个人维护
 
 **为 LLM 提示词做 CI 回归测试与漂移监测的 CLI**
 
@@ -47,12 +47,12 @@ Git 原生的 CLI 与 GitHub Action，定时对未变更的提示词重复探测
 ```mermaid
 xychart-beta
     title "tanveer-arch/promptdrift 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 9 --> 16
-    line [10, 11, 12, 13, 15, 15]
+    x-axis ["2026-12-16", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 9 --> 18
+    line [10, 11, 12, 13, 15, 17]
 ```
 
-2026-12-16 10 → 2026-12-29 15（+5）
+2026-12-16 10 → 2026-12-30 17（+7）
 
 
 ---

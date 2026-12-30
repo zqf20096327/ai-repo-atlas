@@ -42,12 +42,12 @@ FaceFusion Labs 是一个人脸操纵（face manipulation）平台，为人脸�
 ```mermaid
 xychart-beta
     title "facefusion/facefusion-labs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 152 --> 154
     line [153, 153]
 ```
 
-2026-11-30 153 → 2026-12-29 153（+0）
+2026-12-01 153 → 2026-12-30 153（+0）
 
 
 ---

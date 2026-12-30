@@ -1,6 +1,6 @@
 # enthouan/komodo-mcp
 
-⭐ 10 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/enthouan/komodo-mcp) · [官网](https://komodo-mcp.com) · 个人维护
+⭐ 10 · Rust · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/enthouan/komodo-mcp) · [官网](https://komodo-mcp.com) · 个人维护
 
 **给 LLM 客户端提供 Komodo 基础设施读写工具的 Rust MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "enthouan/komodo-mcp 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-18", "2026-12-30"]
     y-axis "stars" 7 --> 11
     line [8, 9, 10, 10]
 ```
 
-2026-11-30 8 → 2026-12-29 10（+2）
+2026-12-01 8 → 2026-12-30 10（+2）
 
 
 ---

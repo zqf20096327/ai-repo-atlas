@@ -1,6 +1,6 @@
 # wlsdzyzl/flemme
 
-⭐ 29 · Python · 推送 2026-05-11 · [GitHub](https://github.com/wlsdzyzl/flemme) · [官网](https://flemme-docs.readthedocs.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **医学影像模块化深度学习平台：免代码构建分割/重建/生成模型**
 

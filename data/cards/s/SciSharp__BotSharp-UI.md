@@ -1,6 +1,6 @@
 # SciSharp/BotSharp-UI
 
-⭐ 160 · Svelte · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/SciSharp/BotSharp-UI) · 组织维护 · 中文 README
+⭐ 160 · Svelte · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/SciSharp/BotSharp-UI) · 组织维护 · 中文 README
 
 **BotSharp 的 Agent 管理与对话 Web 前端**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "SciSharp/BotSharp-UI 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 159 --> 161
     line [160, 160]
 ```
 
-2026-11-30 160 → 2026-12-29 160（+0）
+2026-12-01 160 → 2026-12-30 160（+0）
 
 
 ---

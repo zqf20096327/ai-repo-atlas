@@ -1,6 +1,6 @@
 # sdv-dev/Copulas
 
-⭐ 662 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/sdv-dev/Copulas) · [官网](https://sdv.dev/Copulas/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 copula 函数建模多变量分布并采样合成表格数据**
 
@@ -11,7 +11,7 @@ Python 库，读取数值表格数据，用 copula 函数（含 Gaussian、Vine�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

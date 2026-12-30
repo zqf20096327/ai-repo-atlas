@@ -1,6 +1,6 @@
 # eliahuhorwitz/ProbeX
 
-⭐ 17 · Python · 推送 2026-02-11 · [GitHub](https://github.com/eliahuhorwitz/ProbeX) · [官网](https://horwitz.ai/probex) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **CVPR 2025 论文官方实现：从模型权重预测训练类别**
 

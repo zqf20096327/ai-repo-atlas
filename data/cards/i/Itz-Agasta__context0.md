@@ -1,6 +1,6 @@
 # Itz-Agasta/context0
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Itz-Agasta/context0) · [官网](https://context0-liard.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **去中心化 AI agent 记忆共享协议：记忆存 Arweave 区块链**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

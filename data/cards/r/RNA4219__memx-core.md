@@ -1,6 +1,6 @@
 # RNA4219/memx-core
 
-⭐ 23 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/RNA4219/memx-core) · 个人维护
+⭐ 24 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/RNA4219/memx-core) · 个人维护
 
 **本地优先的个人记忆/知识存储，供 LLM agent 使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RNA4219/memx-core 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-30 24（+1）
 
 
 ---

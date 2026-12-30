@@ -1,6 +1,6 @@
 # oskarnatan/RGBDVS-fusion
 
-⭐ 10 · Python · MIT · 推送 2026-04-12 · [GitHub](https://github.com/oskarnatan/RGBDVS-fusion) · [官网](https://oskarnatan.staff.ugm.ac.id/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **论文代码：RGB 与事件相机融合的分割与深度估计**
 
@@ -11,7 +11,7 @@ ACPR 2021 论文的实现代码，任务是在多视角驾驶感知场景中，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

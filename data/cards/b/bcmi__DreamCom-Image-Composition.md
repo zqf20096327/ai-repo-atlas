@@ -1,6 +1,6 @@
 # bcmi/DreamCom-Image-Composition
 
-⭐ 23 · Python · 推送 2026-11-10 · [GitHub](https://github.com/bcmi/DreamCom-Image-Composition) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **研究基线：微调文本引导修复模型实现主体插入合成**
 

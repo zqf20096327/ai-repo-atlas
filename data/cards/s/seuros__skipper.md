@@ -1,6 +1,6 @@
 # seuros/skipper
 
-⭐ 26 · Rust · BSD-2-Clause · 推送 2026-12-26 · [GitHub](https://github.com/seuros/skipper) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI agent 用的 git/代码托管 MCP server，统一 20 个工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-2-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

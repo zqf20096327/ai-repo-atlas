@@ -1,6 +1,6 @@
 # SimpleAI2026/SimpleExcalidraw
 
-⭐ 36 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/SimpleAI2026/SimpleExcalidraw) · [官网](https://excalidraw-phi-woad.vercel.app) · 个人维护 · 中文 README
+⭐ 36 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/SimpleAI2026/SimpleExcalidraw) · [官网](https://excalidraw-phi-woad.vercel.app) · 个人维护 · 中文 README
 
 **面向中文用户的 Excalidraw 定制版，加 AI 生成与动画回放**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SimpleAI2026/SimpleExcalidraw 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-30 36 → 2026-12-29 36（+0）
+2026-12-01 36 → 2026-12-30 36（+0）
 
 
 ---

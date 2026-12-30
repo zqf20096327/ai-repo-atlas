@@ -1,6 +1,6 @@
 # CPJKU/madmom
 
-⭐ 1,755 · Python · NOASSERTION · 推送 2026-03-20 · [GitHub](https://github.com/CPJKU/madmom) · [官网](https://madmom.readthedocs.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向音乐信息检索的 Python 音频信号处理库**
 
@@ -11,7 +11,7 @@ Python 编写的音频信号处理库，聚焦音乐信息检索（MIR）任务�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

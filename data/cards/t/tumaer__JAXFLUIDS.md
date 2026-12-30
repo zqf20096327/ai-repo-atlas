@@ -1,6 +1,6 @@
 # tumaer/JAXFLUIDS
 
-⭐ 692 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/tumaer/JAXFLUIDS) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **可微分 CFD 求解器：用 JAX 做 3D 可压缩流仿真与端到端优化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

@@ -1,6 +1,6 @@
 # Chleba/breadgin
 
-⭐ 9 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Chleba/breadgin) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Chleba/breadgin) · 个人维护
 
 **Rust+CUDA 推理引擎，在 Ampere/Blackwell GPU 上服务三个模型家族**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Chleba/breadgin 星数(近 4 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 6 --> 10
-    line [7, 8, 9, 9]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 6 --> 12
+    line [7, 8, 9, 11]
 ```
 
-2026-12-25 7 → 2026-12-29 9（+2）
+2026-12-25 7 → 2026-12-30 11（+4）
 
 
 ---

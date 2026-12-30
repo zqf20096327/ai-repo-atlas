@@ -1,6 +1,6 @@
 # AdsPower/adspower-browser
 
-⭐ 174 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/AdsPower/adspower-browser) · [官网](https://www.adspower.com/) · 组织维护 · 中文 README
+⭐ 175 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AdsPower/adspower-browser) · [官网](https://www.adspower.com/) · 组织维护 · 中文 README
 
 **让 AI agent 通过 Skill/MCP/CLI 操作 AdsPower Local API**
 
@@ -47,12 +47,12 @@ AdsPower 官方提供的 Skill、MCP 服务器与 CLI 三种接入形式，用�
 ```mermaid
 xychart-beta
     title "AdsPower/adspower-browser 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 161 --> 175
-    line [162, 163, 164, 166, 168, 170, 171, 174, 174]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 161 --> 176
+    line [162, 163, 164, 166, 168, 170, 171, 174, 175]
 ```
 
-2026-11-30 162 → 2026-12-29 174（+12）
+2026-12-01 162 → 2026-12-30 175（+13）
 
 
 ---

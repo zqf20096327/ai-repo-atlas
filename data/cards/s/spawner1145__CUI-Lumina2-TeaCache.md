@@ -1,6 +1,6 @@
 # spawner1145/CUI-Lumina2-TeaCache
 
-⭐ 20 · Python · GPL-3.0 · 推送 2026-02-02 · [GitHub](https://github.com/spawner1145/CUI-Lumina2-TeaCache) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 节点：为 Lumina-Image-2.0 移植 TeaCache 推理加速**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

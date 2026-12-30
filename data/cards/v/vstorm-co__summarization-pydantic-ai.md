@@ -1,6 +1,6 @@
 # vstorm-co/summarization-pydantic-ai
 
-⭐ 73 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/vstorm-co/summarization-pydantic-ai) · [官网](https://vstorm-co.github.io/summarization-pydantic-ai/) · 组织维护
+⭐ 73 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/vstorm-co/summarization-pydantic-ai) · [官网](https://vstorm-co.github.io/summarization-pydantic-ai/) · 组织维护
 
 **Pydantic AI 代理的上下文管理库：自动摘要或滑窗防溢出**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vstorm-co/summarization-pydantic-ai 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-24", "2026-12-30"]
     y-axis "stars" 70 --> 74
     line [71, 72, 73, 73]
 ```
 
-2026-11-30 71 → 2026-12-29 73（+2）
+2026-12-01 71 → 2026-12-30 73（+2）
 
 
 ---

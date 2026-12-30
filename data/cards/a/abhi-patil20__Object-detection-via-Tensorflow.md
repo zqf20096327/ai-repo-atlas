@@ -1,6 +1,6 @@
 # abhi-patil20/Object-detection-via-Tensorflow
 
-⭐ 11 · Python · 推送 2026-02-15 · [GitHub](https://github.com/abhi-patil20/Object-detection-via-Tensorflow) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 TensorFlow 2 下安装运行目标检测 API 的指引**
 

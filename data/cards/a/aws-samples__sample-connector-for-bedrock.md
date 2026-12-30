@@ -1,6 +1,6 @@
 # aws-samples/sample-connector-for-bedrock
 
-⭐ 104 · TypeScript · MIT-0 · 推送 2026-12-23 · [GitHub](https://github.com/aws-samples/sample-connector-for-bedrock) · [官网](https://aws-samples.github.io/sample-connector-for-bedrock/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 AWS 用户的 Bedrock API 转发与虚拟密钥管理工具**
 
@@ -11,7 +11,7 @@ AWS 示例仓库提供的 API 转发工具，将请求转发到 Amazon Bedrock �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT-0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

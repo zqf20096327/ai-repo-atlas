@@ -1,6 +1,6 @@
 # Capricornus-joe/jianying-local-mcp
 
-⭐ 24 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Capricornus-joe/jianying-local-mcp) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Capricornus-joe/jianying-local-mcp) · 个人维护 · 中文 README
 
 **让 AI 通过 MCP 驱动 Mac 剪映自动生成草稿的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Capricornus-joe/jianying-local-mcp 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-18", "2026-12-22", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 15 --> 25
-    line [16, 17, 19, 20, 22, 23, 24, 24]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-18", "2026-12-22", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 15 --> 26
+    line [16, 17, 19, 20, 22, 23, 24, 25]
 ```
 
-2026-11-30 16 → 2026-12-29 24（+8）
+2026-12-01 16 → 2026-12-30 25（+9）
 
 
 ---

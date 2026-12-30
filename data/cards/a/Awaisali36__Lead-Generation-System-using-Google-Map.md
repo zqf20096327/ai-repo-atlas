@@ -1,6 +1,6 @@
 # Awaisali36/Lead-Generation-System-using-Google-Map
 
-⭐ 20 · MIT · 推送 2026-04-23 · [GitHub](https://github.com/Awaisali36/Lead-Generation-System-using-Google-Map) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **对话式 AI agent：从 Google Maps 抓取并富集商业销售线索**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

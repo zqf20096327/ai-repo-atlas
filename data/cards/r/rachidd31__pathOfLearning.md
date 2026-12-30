@@ -1,6 +1,6 @@
 # rachidd31/pathOfLearning
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rachidd31/pathOfLearning) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rachidd31/pathOfLearning) · 个人维护
 
 **面向学习者的本地自托管 AI 导师，以可视化方式讲解概念**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rachidd31/pathOfLearning 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 6]
 ```
 
-2026-12-24 3 → 2026-12-29 4（+1）
+2026-12-24 3 → 2026-12-30 6（+3）
 
 
 ---

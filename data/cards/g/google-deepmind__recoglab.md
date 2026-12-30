@@ -1,6 +1,6 @@
 # google-deepmind/recoglab
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-05-19 · [GitHub](https://github.com/google-deepmind/recoglab) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **生成关系推理文字题以测试 LLM 认知能力的研究框架**
 
@@ -11,7 +11,7 @@ DeepMind 随 ICLR 2025 论文发布的代码库：面向认知科学与 NLP 研�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

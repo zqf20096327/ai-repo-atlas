@@ -1,6 +1,6 @@
 # Abdulrahman-S-Asiri/Data_Science_Basics
 
-⭐ 55 · Jupyter Notebook · 推送 2026-02-24 · [GitHub](https://github.com/Abdulrahman-S-Asiri/Data_Science_Basics) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **阿英双语数据科学入门 Jupyter 笔记本教程**
 

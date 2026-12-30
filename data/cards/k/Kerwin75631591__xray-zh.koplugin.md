@@ -1,6 +1,6 @@
 # Kerwin75631591/xray-zh.koplugin
 
-⭐ 10 · Lua · MIT · 推送 2026-08-13 · [GitHub](https://github.com/Kerwin75631591/xray-zh.koplugin) · [官网](https://github.com/Kerwin75631591/xray-zh.koplugin/releases) · 个人维护 · 中文 README
+⭐ 10 · Lua · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Kerwin75631591/xray-zh.koplugin) · [官网](https://github.com/Kerwin75631591/xray-zh.koplugin/releases) · 个人维护 · 中文 README
 
 **KOReader 中文 X-Ray 插件：AI 分析书中人物/时间线/主题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kerwin75631591/xray-zh.koplugin 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-16 10 → 2026-12-29 10（+0）
+2026-12-16 10 → 2026-12-30 10（+0）
 
 
 ---

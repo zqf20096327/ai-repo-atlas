@@ -1,6 +1,6 @@
 # unarbos/arbos
 
-⭐ 33 · Rust · 推送 2026-12-03 · [GitHub](https://github.com/unarbos/arbos) · [官网](https://arbos.life) · 个人维护
+⭐ 34 · Rust · 推送 2026-12-03 · [GitHub](https://github.com/unarbos/arbos) · [官网](https://arbos.life) · 个人维护
 
 **自托管的多 agent 协作信使：一个项目一个 agent，聊天即干活**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "unarbos/arbos 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 31 --> 34
-    line [33, 32, 33, 33]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 31 --> 35
+    line [33, 32, 33, 34]
 ```
 
-2026-11-30 33 → 2026-12-29 33（+0）
+2026-12-01 33 → 2026-12-30 34（+1）
 
 
 ---

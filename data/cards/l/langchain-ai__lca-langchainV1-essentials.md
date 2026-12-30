@@ -1,6 +1,6 @@
 # langchain-ai/lca-langchainV1-essentials
 
-⭐ 79 · Jupyter Notebook · MIT · 推送 2026-11-24 · [GitHub](https://github.com/langchain-ai/lca-langchainV1-essentials) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LangChain V1 课程示例仓库：配置模型访问并运行教程练习**
 
@@ -11,7 +11,7 @@ langchain-ai 组织下的 LangChain V1 基础课程配套仓库，包含 python�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

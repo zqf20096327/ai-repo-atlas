@@ -1,6 +1,6 @@
 # zhangyyy-ai-rs/GazeEarth
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/zhangyyy-ai-rs/GazeEarth) · [官网](https://zhangyyy-ai-rs.github.io/GazeEarth/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **训练-free 的超高分辨率遥感影像理解框架，服务科研评测**
 
@@ -11,7 +11,7 @@ GazeEarth 是一个免训练的遥感影像理解框架：冻结的多模态大�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

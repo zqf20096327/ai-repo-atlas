@@ -1,6 +1,6 @@
 # biswasnirmalya48-lgtm/NutriDoc
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/biswasnirmalya48-lgtm/NutriDoc) · [官网](https://nutridoc-nu.vercel.app) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/biswasnirmalya48-lgtm/NutriDoc) · [官网](https://nutridoc-nu.vercel.app) · 个人维护
 
 **面向普通用户的食品评分与医疗报告解读网页应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "biswasnirmalya48-lgtm/NutriDoc 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
     y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    line [10, 11, 10]
 ```
 
-2026-12-26 10 → 2026-12-29 11（+1）
+2026-12-26 10 → 2026-12-30 10（+0）
 
 
 ---

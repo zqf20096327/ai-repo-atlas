@@ -1,6 +1,6 @@
 # c362305404-dot/wechat-group-ai
 
-⭐ 8 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/c362305404-dot/wechat-group-ai) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/c362305404-dot/wechat-group-ai) · 个人维护 · 中文 README
 
 **给 Windows 微信群用户：后台只读监听群消息并生成台账的本地 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "c362305404-dot/wechat-group-ai 星数(近 4 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 9
-    line [4, 7, 8, 8]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 11
+    line [4, 7, 8, 10]
 ```
 
-2026-12-25 4 → 2026-12-29 8（+4）
+2026-12-25 4 → 2026-12-30 10（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # EgeSoysal/awesome-ml-roadmap
 
-⭐ 7 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/EgeSoysal/awesome-ml-roadmap) · 个人维护
+⭐ 8 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/EgeSoysal/awesome-ml-roadmap) · 个人维护
 
 **从零学习 AI/ML/DL/LLM 的分阶段资源路线图清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EgeSoysal/awesome-ml-roadmap 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-29"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-03", "2026-12-30"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
 ```
 
-2026-12-03 7 → 2026-12-29 7（+0）
+2026-12-03 7 → 2026-12-30 8（+1）
 
 
 ---

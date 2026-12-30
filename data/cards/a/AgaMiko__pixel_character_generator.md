@@ -1,6 +1,6 @@
 # AgaMiko/pixel_character_generator
 
-⭐ 154 · Jupyter Notebook · 推送 2026-11-03 · [GitHub](https://github.com/AgaMiko/pixel_character_generator) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 GAN 与自编码器生成 64×64 复古像素游戏角色，含 TinyHero 数据集**
 

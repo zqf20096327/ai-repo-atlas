@@ -1,6 +1,6 @@
 # alFrame/ComfyUI-AF-Find-Nodes
 
-⭐ 28 · JavaScript · GPL-3.0 · 推送 2026-09-01 · [GitHub](https://github.com/alFrame/ComfyUI-AF-Find-Nodes) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 工作流节点查找与统计扩展**
 
@@ -11,7 +11,7 @@ ComfyUI 前端扩展（纯 JavaScript 实现，无其他扩展依赖），提供
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

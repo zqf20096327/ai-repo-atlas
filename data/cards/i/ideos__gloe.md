@@ -1,6 +1,6 @@
 # ideos/gloe
 
-⭐ 114 · Python · Apache-2.0 · 推送 2026-09-05 · [GitHub](https://github.com/ideos/gloe) · [官网](https://gloe.ideos.com.br) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **将 Python 代码表达为类型安全数据流（DAG）的通用库**
 
@@ -11,7 +11,7 @@ Gloe 是一个通用 Python 库，引导开发者把代码表达为 flow：即�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

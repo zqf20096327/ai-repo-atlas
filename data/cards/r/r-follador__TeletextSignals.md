@@ -1,6 +1,6 @@
 # r-follador/TeletextSignals
 
-⭐ 11 · Jupyter Notebook · 推送 2026-04-25 · [GitHub](https://github.com/r-follador/TeletextSignals) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **全本地 RAG 实现示例：查询 25 年瑞士电视图文新闻**
 

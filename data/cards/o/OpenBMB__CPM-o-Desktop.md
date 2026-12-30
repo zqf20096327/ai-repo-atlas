@@ -1,6 +1,6 @@
 # OpenBMB/CPM-o-Desktop
 
-⭐ 97 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/OpenBMB/CPM-o-Desktop) · [官网](https://openbmb.cn/en/application/cpm-o-desktop) · 组织维护 · 中文 README
+⭐ 128 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/OpenBMB/CPM-o-Desktop) · [官网](https://openbmb.cn/en/application/cpm-o-desktop) · 组织维护 · 中文 README
 
 **面向 MiniCPM-o 5.5 等全双工多模态模型的桌面 Agent 运行框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OpenBMB/CPM-o-Desktop 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 9 --> 105
-    line [17, 42, 81, 90, 97, 97]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 6 --> 139
+    line [17, 42, 81, 90, 97, 128]
 ```
 
-2026-12-24 17 → 2026-12-29 97（+80）
+2026-12-24 17 → 2026-12-30 128（+111）
 
 
 ---

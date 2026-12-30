@@ -1,6 +1,6 @@
 # kermitt2/entity-fishing
 
-⭐ 272 · Java · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/kermitt2/entity-fishing) · [官网](http://nerd.readthedocs.io/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 15 种语言的实体识别与消歧工具（基于 Wikidata）**
 
@@ -11,7 +11,7 @@ entity-fishing 是基于机器学习的实体识别与消歧服务：对原始�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

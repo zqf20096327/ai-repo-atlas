@@ -1,6 +1,6 @@
 # Seismic-Data-imaging-the-Earth/PmPWorld
 
-⭐ 10 · HTML · 推送 2026-03-05 · [GitHub](https://github.com/Seismic-Data-imaging-the-Earth/PmPWorld) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **地震学 PmP 震相数据库与自动识别方法的资料站**
 

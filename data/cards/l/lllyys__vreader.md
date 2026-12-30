@@ -1,6 +1,6 @@
 # lllyys/vreader
 
-⭐ 53 · Swift · 推送 2026-08-06 · [GitHub](https://github.com/lllyys/vreader) · 个人维护 · 中文 README
+⭐ 54 · Swift · 推送 2026-08-06 · [GitHub](https://github.com/lllyys/vreader) · 个人维护 · 中文 README
 
 **iOS 阅读 App：多格式电子书阅读，附带 AI 助手与标注**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lllyys/vreader 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 49 --> 54
-    line [50, 52, 53, 53]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 49 --> 55
+    line [50, 52, 53, 54]
 ```
 
-2026-11-30 50 → 2026-12-29 53（+3）
+2026-12-01 50 → 2026-12-30 54（+4）
 
 
 ---

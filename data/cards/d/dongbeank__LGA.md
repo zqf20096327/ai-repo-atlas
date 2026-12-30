@@ -1,6 +1,6 @@
 # dongbeank/LGA
 
-⭐ 15 · Python · 推送 2026-02-24 · [GitHub](https://github.com/dongbeank/LGA) · [官网](https://openreview.net/forum?id=NCQPCxN7ds) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **论文官方实现：面向现实噪声的时间序列局部几何注意力模型**
 

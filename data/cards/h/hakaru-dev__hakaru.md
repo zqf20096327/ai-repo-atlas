@@ -1,6 +1,6 @@
 # hakaru-dev/hakaru
 
-⭐ 321 · Haskell · BSD-3-Clause · 推送 2026-03-31 · [GitHub](https://github.com/hakaru-dev/hakaru) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **简单类型概率编程语言，用于指定概率模型与推断算法**
 
@@ -11,7 +11,7 @@ Hakaru 是一门简单类型的概率编程语言，面向概率模型与推断�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

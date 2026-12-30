@@ -1,6 +1,6 @@
 # jkdodin2003/xinje-automation-mcp
 
-⭐ 23 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jkdodin2003/xinje-automation-mcp) · 个人维护 · 中文 README
+⭐ 25 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jkdodin2003/xinje-automation-mcp) · 个人维护 · 中文 README
 
 **为 AI Agent 提供信捷 PLC/HMI 工程无头生成与编译的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jkdodin2003/xinje-automation-mcp 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-12-27", "2026-12-30"]
+    y-axis "stars" 22 --> 26
+    line [23, 25]
 ```
 
-2026-12-27 23 → 2026-12-29 23（+0）
+2026-12-27 23 → 2026-12-30 25（+2）
 
 
 ---

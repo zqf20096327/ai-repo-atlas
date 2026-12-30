@@ -1,6 +1,6 @@
 # knoxsbyte/argos
 
-⭐ 49 · Python · 推送 2026-05-27 · [GitHub](https://github.com/knoxsbyte/argos) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多台 Unitree G1 人形机器人协同自主清扫房间的端到端框架**
 

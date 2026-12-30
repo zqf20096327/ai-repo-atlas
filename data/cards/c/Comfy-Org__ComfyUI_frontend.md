@@ -1,6 +1,6 @@
 # Comfy-Org/ComfyUI_frontend
 
-⭐ 2,178 · TypeScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Comfy-Org/ComfyUI_frontend) · [官网](https://www.comfy.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ComfyUI 官方前端：生成式 AI 节点工作流界面**
 
@@ -11,7 +11,7 @@ ComfyUI 的官方前端实现，以节点画布（Litegraph）方式组织生成
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

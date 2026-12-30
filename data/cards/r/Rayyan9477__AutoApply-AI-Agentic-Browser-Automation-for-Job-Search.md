@@ -1,6 +1,6 @@
 # Rayyan9477/AutoApply-AI-Agentic-Browser-Automation-for-Job-Search
 
-⭐ 85 · Python · 推送 2026-12-27 · [GitHub](https://github.com/Rayyan9477/AutoApply-AI-Agentic-Browser-Automation-for-Job-Search) · 个人维护
+⭐ 85 · Python · 推送 2026-12-29 · [GitHub](https://github.com/Rayyan9477/AutoApply-AI-Agentic-Browser-Automation-for-Job-Search) · 个人维护
 
 **AI 求职助手：发现职位、ATS 打分并定制简历与求职信**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rayyan9477/AutoApply-AI-Agentic-Browser-Automation-for-Job-Search 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-30"]
     y-axis "stars" 81 --> 86
     line [82, 84, 85, 84, 85, 85]
 ```
 
-2026-11-30 82 → 2026-12-29 85（+3）
+2026-12-01 82 → 2026-12-30 85（+3）
 
 
 ---

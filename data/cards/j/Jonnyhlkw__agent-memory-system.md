@@ -1,6 +1,6 @@
 # Jonnyhlkw/agent-memory-system
 
-⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Jonnyhlkw/agent-memory-system) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Jonnyhlkw/agent-memory-system) · 个人维护 · 中文 README
 
 **给 AI 助手用的纯文件分仓式长期记忆方法论与工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jonnyhlkw/agent-memory-system 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-29 3（+0）
+2026-12-21 3 → 2026-12-30 4（+1）
 
 
 ---

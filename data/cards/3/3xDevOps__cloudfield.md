@@ -1,6 +1,6 @@
 # 3xDevOps/cloudfield
 
-⭐ 19 · Go · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/3xDevOps/cloudfield) · [官网](https://cloudfield.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管云端运行时：团队共享运行与管理编码 agent**
 
@@ -11,7 +11,7 @@ Cloudfield 是一个可自托管的开发环境与控制器，用于在自有 Li
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

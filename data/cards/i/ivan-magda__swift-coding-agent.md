@@ -1,6 +1,6 @@
 # ivan-magda/swift-coding-agent
 
-⭐ 188 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ivan-magda/swift-coding-agent) · [官网](https://swift-coding-agent.ivanmagda.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Swift 逐阶段重写的 Claude Code 风格编码 Agent CLI，用于学习架构**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # mdasharaf07/agentic-helpdesk
 
-⭐ 10 · Python · 推送 2026-01-08 · [GitHub](https://github.com/mdasharaf07/agentic-helpdesk) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多 Agent 自主处理工单分诊、解决与升级的客服平台**
 

@@ -1,6 +1,6 @@
 # tonone-ai/tonone
 
-⭐ 87 · Go Template · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tonone-ai/tonone) · [官网](https://second.tonone.ai) · 组织维护
+⭐ 87 · Go Template · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tonone-ai/tonone) · [官网](https://second.tonone.ai) · 组织维护
 
 **为 Claude Code 等编码 CLI 提供 140 个专项 agent 与 576 个技能的插件**
 
@@ -46,12 +46,12 @@ Tonone 是可安装到 Claude Code 的开源 agent 团队插件：140 个专项 
 ```mermaid
 xychart-beta
     title "tonone-ai/tonone 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-13", "2026-12-30"]
     y-axis "stars" 83 --> 88
     line [84, 85, 86, 87, 87]
 ```
 
-2026-11-30 84 → 2026-12-29 87（+3）
+2026-12-01 84 → 2026-12-30 87（+3）
 
 
 ---

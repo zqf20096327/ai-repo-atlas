@@ -1,6 +1,6 @@
 # matrixmapai/OpenABCode
 
-⭐ 493 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/matrixmapai/OpenABCode) · [官网](https://openabcode.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **终端编码 Agent：按任务类型自动路由到合适的模型**
 
@@ -11,7 +11,7 @@ OpenABCode 是运行于终端的开源编码 Agent，核心机制是 Route 路�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

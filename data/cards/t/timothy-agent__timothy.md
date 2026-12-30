@@ -1,6 +1,6 @@
 # timothy-agent/timothy
 
-⭐ 62 · Go · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/timothy-agent/timothy) · [官网](https://timothy-agent.github.io/docs/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管个人 AI 代理控制平面：在自己的基础设施上运行私人代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

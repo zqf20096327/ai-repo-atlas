@@ -1,6 +1,6 @@
 # JetroExtension/Jetro
 
-⭐ 39 · TypeScript · MIT · 推送 2026-04-16 · [GitHub](https://github.com/JetroExtension/Jetro) · [官网](https://jetro.ai) · 组织维护
+⭐ 38 · TypeScript · MIT · 推送 2026-04-16 · [GitHub](https://github.com/JetroExtension/Jetro) · [官网](https://jetro.ai) · 组织维护
 
 **给 AI 编程 Agent 提供无限可视化画布的 VS Code 扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JetroExtension/Jetro 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-30"]
     y-axis "stars" 37 --> 40
-    line [38, 39, 39]
+    line [38, 39, 38]
 ```
 
-2026-11-30 38 → 2026-12-29 39（+1）
+2026-12-01 38 → 2026-12-30 38（+0）
 
 
 ---

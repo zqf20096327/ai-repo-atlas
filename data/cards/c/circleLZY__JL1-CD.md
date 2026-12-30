@@ -1,6 +1,6 @@
 # circleLZY/JL1-CD
 
-⭐ 133 · Python · 推送 2026-07-04 · [GitHub](https://github.com/circleLZY/JL1-CD) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **遥感变化检测基准数据集与多教师知识蒸馏框架官方实现**
 

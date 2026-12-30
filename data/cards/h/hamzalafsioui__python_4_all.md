@@ -1,6 +1,6 @@
 # hamzalafsioui/python_4_all
 
-⭐ 23 · Jupyter Notebook · 推送 2026-11-19 · [GitHub](https://github.com/hamzalafsioui/python_4_all) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从 Python 基础到 AI 工程数学的动手学习课程库**
 

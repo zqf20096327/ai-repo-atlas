@@ -1,6 +1,6 @@
 # taylorsatula/TeaLeaves
 
-⭐ 46 · Python · 推送 2026-07-16 · [GitHub](https://github.com/taylorsatula/TeaLeaves) · 个人维护
+⭐ 47 · Python · 推送 2026-07-16 · [GitHub](https://github.com/taylorsatula/TeaLeaves) · 个人维护
 
 **给开发者的提示词注意力可视化与机制可解释性流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "taylorsatula/TeaLeaves 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
 ```
 
-2026-11-30 46 → 2026-12-29 46（+0）
+2026-12-01 46 → 2026-12-30 47（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # openai/openai-quickstart-node
 
-⭐ 2,647 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/openai/openai-quickstart-node) · [官网](https://platform.openai.com/docs/quickstart?context=node) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **OpenAI API Node.js 快速入门示例集：跑通 Responses API 等调用**
 
@@ -11,7 +11,7 @@ OpenAI 官方 Node.js 快速入门教程仓库，每个示例为独立 JavaScrip
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

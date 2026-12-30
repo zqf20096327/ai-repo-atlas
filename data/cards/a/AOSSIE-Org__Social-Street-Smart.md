@@ -1,6 +1,6 @@
 # AOSSIE-Org/Social-Street-Smart
 
-⭐ 55 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/AOSSIE-Org/Social-Street-Smart) · [官网](https://chromewebstore.google.com/detail/social-street-smart/ddjcjpfkmcgpgpjhlmdenmionhbnpagm?hl=ml) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **检测标题党/仇恨言论/假新闻的 Chrome 扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

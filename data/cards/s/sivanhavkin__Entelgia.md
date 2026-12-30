@@ -1,6 +1,6 @@
 # sivanhavkin/Entelgia
 
-⭐ 12 · Python · MIT · 推送 2026-07-30 · [GitHub](https://github.com/sivanhavkin/Entelgia) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-07-30 · [GitHub](https://github.com/sivanhavkin/Entelgia) · 个人维护
 
 **实验性对话治理多智能体认知架构：让 agent 随时间演化内在身份**
 
@@ -46,12 +46,12 @@ Entelgia 是一个实验性多智能体 AI 架构，研究持久身份、内部�
 ```mermaid
 xychart-beta
     title "sivanhavkin/Entelgia 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 13（+1）
 
 
 ---

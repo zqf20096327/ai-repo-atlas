@@ -1,6 +1,6 @@
 # phankieuphu/RunFoundry
 
-⭐ 14 · Go · 推送 2026-12-24 · [GitHub](https://github.com/phankieuphu/RunFoundry) · 个人维护
+⭐ 14 · Go · 推送 2026-12-28 · [GitHub](https://github.com/phankieuphu/RunFoundry) · 个人维护
 
 **自托管工作流编排器：串接本地已登录的 AI CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "phankieuphu/RunFoundry 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-30"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-18 14 → 2026-12-29 14（+0）
+2026-12-18 14 → 2026-12-30 14（+0）
 
 
 ---

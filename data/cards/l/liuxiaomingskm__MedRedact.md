@@ -1,6 +1,6 @@
 # liuxiaomingskm/MedRedact
 
-⭐ 242 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/liuxiaomingskm/MedRedact) · 个人维护
+⭐ 241 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/liuxiaomingskm/MedRedact) · 个人维护
 
 **给临床笔记在浏览器内做 HIPAA Safe Harbor 脱敏再一键还原**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liuxiaomingskm/MedRedact 星数(近 6 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-24", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 241 --> 246
-    line [245, 243, 242, 243, 242, 242]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-24", "2026-12-26", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 240 --> 246
+    line [245, 243, 242, 243, 242, 241]
 ```
 
-2026-12-21 245 → 2026-12-29 242（-3）
+2026-12-21 245 → 2026-12-30 241（-4）
 
 
 ---

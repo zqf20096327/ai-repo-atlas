@@ -1,6 +1,6 @@
 # CederGroupHub/chgnet
 
-⭐ 416 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/CederGroupHub/chgnet) · [官网](https://doi.org/10.1038/s42256-023-00716-3) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **带电荷推断的通用神经网络势，用于原子级材料模拟**
 
@@ -11,7 +11,7 @@ CHGNet 是在 Materials Project 超过 150 万结构（146k 化合物）的 GGA/
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

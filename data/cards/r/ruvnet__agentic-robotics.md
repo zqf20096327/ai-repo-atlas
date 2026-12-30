@@ -1,6 +1,6 @@
 # ruvnet/agentic-robotics
 
-⭐ 44 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ruvnet/agentic-robotics) · [官网](https://ruv.io) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ruvnet/agentic-robotics) · [官网](https://ruv.io) · 个人维护
 
 **面向机器人开发者的 Agentic 框架：Rust 核心+LLM/MCP 集成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ruvnet/agentic-robotics 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 43 --> 45
-    line [44, 44]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 43 --> 46
+    line [44, 45]
 ```
 
-2026-11-30 44 → 2026-12-29 44（+0）
+2026-12-01 44 → 2026-12-30 45（+1）
 
 
 ---

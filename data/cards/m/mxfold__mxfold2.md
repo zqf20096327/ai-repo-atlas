@@ -1,6 +1,6 @@
 # mxfold/mxfold2
 
-⭐ 165 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mxfold/mxfold2) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为科研人员从 RNA 序列预测二级结构的深度学习工具**
 
@@ -11,7 +11,7 @@ MXfold2 是一个 RNA 二级结构预测命令行工具：将神经网络评分�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

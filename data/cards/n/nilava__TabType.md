@@ -1,6 +1,6 @@
 # nilava/TabType
 
-⭐ 67 · Swift · MIT · 推送 2026-10-09 · [GitHub](https://github.com/nilava/TabType) · [官网](https://github.com/nilava/TabType/releases) · 个人维护
+⭐ 68 · Swift · MIT · 推送 2026-10-09 · [GitHub](https://github.com/nilava/TabType) · [官网](https://github.com/nilava/TabType/releases) · 个人维护
 
 **macOS 全局 AI 文本补全：本地 LLM 逐词 ghost-text 预测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nilava/TabType 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 62 --> 68
-    line [63, 64, 65, 66, 67, 67]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 62 --> 69
+    line [63, 64, 65, 66, 67, 68]
 ```
 
-2026-11-30 63 → 2026-12-29 67（+4）
+2026-12-01 63 → 2026-12-30 68（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # gaurjin/omna-plugin
 
-⭐ 10 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/gaurjin/omna-plugin) · [官网](https://omna.dev) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gaurjin/omna-plugin) · [官网](https://omna.dev) · 个人维护
 
 **本地隐私代理：提示词发给 AI 前遮蔽密钥与个人数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gaurjin/omna-plugin 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 9 --> 14
+    line [10, 13]
 ```
 
-2026-12-28 10 → 2026-12-29 10（+0）
+2026-12-28 10 → 2026-12-30 13（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # mikkel/ComfyUI-text-overlay
 
-⭐ 67 · Python · 推送 2026-11-19 · [GitHub](https://github.com/mikkel/ComfyUI-text-overlay) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 图像文字叠加插件：自定义字体/对齐/位置**
 

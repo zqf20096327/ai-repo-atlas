@@ -1,6 +1,6 @@
 # AdesholaAfolabi/slik_python_package
 
-⭐ 63 · Jupyter Notebook · 推送 2026-05-18 · [GitHub](https://github.com/AdesholaAfolabi/slik_python_package) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **数据科学家用的数据清洗预处理与建模流水线 Python 库**
 

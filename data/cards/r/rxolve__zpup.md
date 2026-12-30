@@ -47,12 +47,12 @@ TypeScript 库：将小型 3D 场景（由 dot/ellipsoid/box/cylinder/cone/pyram
 ```mermaid
 xychart-beta
     title "rxolve/zpup 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-30 25 → 2026-12-29 26（+1）
+2026-12-01 25 → 2026-12-30 26（+1）
 
 
 ---

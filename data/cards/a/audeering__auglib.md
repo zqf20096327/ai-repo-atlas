@@ -1,6 +1,6 @@
 # audeering/auglib
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-10-10 · [GitHub](https://github.com/audeering/auglib) · [官网](https://audeering.github.io/auglib/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **音频数据增强库：提供变换修改音频信号与文件**
 
@@ -11,7 +11,7 @@ audeering 维护的 Python 音频增强库，提供 transforms 对音频信号�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

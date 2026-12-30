@@ -1,6 +1,6 @@
 # helloxz/zacp
 
-⭐ 124 · Go · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/helloxz/zacp) · [官网](https://note.xiaoz.top/doc/zacp) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于 ACP 协议的多 Agent Web 网关，浏览器使用 CLI Agent**
 
@@ -11,7 +11,7 @@ Zacp 是用 Go（Gin + acp-go-sdk + SQLite）与 Vue 3 构建的 Web 网关，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

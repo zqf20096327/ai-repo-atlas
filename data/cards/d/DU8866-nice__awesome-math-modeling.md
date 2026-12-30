@@ -1,6 +1,6 @@
 # DU8866-nice/awesome-math-modeling
 
-⭐ 18 · Python · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/DU8866-nice/awesome-math-modeling) · 个人维护 · 中文 README
+⭐ 18 · Python · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/DU8866-nice/awesome-math-modeling) · 个人维护 · 中文 README
 
 **数模竞赛参赛者的 AI 工具与资源精选清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DU8866-nice/awesome-math-modeling 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-06", "2026-12-22", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-22", "2026-12-25", "2026-12-30"]
     y-axis "stars" 13 --> 19
     line [14, 15, 16, 17, 18, 18]
 ```
 
-2026-11-30 14 → 2026-12-29 18（+4）
+2026-12-01 14 → 2026-12-30 18（+4）
 
 
 ---

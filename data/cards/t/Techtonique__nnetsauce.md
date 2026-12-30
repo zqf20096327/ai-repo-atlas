@@ -1,6 +1,6 @@
 # Techtonique/nnetsauce
 
-⭐ 21 · Jupyter Notebook · BSD-3-Clause-Clear · 推送 2026-09-26 · [GitHub](https://github.com/Techtonique/nnetsauce) · [官网](https://techtonique.github.io/nnetsauce/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **随机化/拟随机化神经网络统计机器学习库（Python & R）**
 
@@ -11,7 +11,7 @@ nnetsauce 提供基于随机化与拟随机化（神经）网络的统计/机器
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | BSD-3-Clause-Clear |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

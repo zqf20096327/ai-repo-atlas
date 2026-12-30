@@ -1,6 +1,6 @@
 # chemprop/chemprop
 
-⭐ 2,552 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/chemprop/chemprop) · [官网](https://chemprop.csail.mit.edu) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向化学/药物研究者的分子性质预测图神经网络库**
 
@@ -11,7 +11,7 @@ Chemprop 是一个基于消息传递神经网络的分子性质预测机器学�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

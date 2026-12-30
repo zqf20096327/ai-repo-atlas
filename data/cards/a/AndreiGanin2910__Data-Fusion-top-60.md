@@ -1,6 +1,6 @@
 # AndreiGanin2910/Data-Fusion-top-60
 
-⭐ 11 · Python · 推送 2026-04-07 · [GitHub](https://github.com/AndreiGanin2910/Data-Fusion-top-60) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Data Fusion 2026 竞赛多标签银行产品预测方案（Top-60）**
 

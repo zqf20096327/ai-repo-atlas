@@ -46,12 +46,12 @@ ViralCutterWeb 是一个网页应用，上传视频或提供 URL 后，用 AI �
 ```mermaid
 xychart-beta
     title "marcoaureliojf/viralcutterweb 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ShreyasDasari/churnguard-ai
 
-⭐ 10 · Jupyter Notebook · 推送 2026-06-19 · [GitHub](https://github.com/ShreyasDasari/churnguard-ai) · [官网](https://www.churnguard-ai.xyz/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 SaaS 提供开源客户流失预测与预警**
 

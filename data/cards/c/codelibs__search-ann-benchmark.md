@@ -1,6 +1,6 @@
 # codelibs/search-ann-benchmark
 
-⭐ 10 · Python · 推送 2026-12-23 · [GitHub](https://github.com/codelibs/search-ann-benchmark) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **对多平台 ANN 搜索算法做性能评测比较的 Python CLI 基准套件**
 

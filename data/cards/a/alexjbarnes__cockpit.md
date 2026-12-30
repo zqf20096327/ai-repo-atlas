@@ -1,6 +1,6 @@
 # alexjbarnes/cockpit
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/alexjbarnes/cockpit) · 个人维护
+⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/alexjbarnes/cockpit) · 个人维护
 
 **Claude Code 的网页 UI：多设备并行会话与定时任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "alexjbarnes/cockpit 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-30 18 → 2026-12-29 19（+1）
+2026-12-01 18 → 2026-12-30 19（+1）
 
 
 ---

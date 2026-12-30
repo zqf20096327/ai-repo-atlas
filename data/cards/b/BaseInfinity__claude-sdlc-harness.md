@@ -1,6 +1,6 @@
 # BaseInfinity/claude-sdlc-harness
 
-⭐ 55 · Shell · 推送 2026-11-17 · [GitHub](https://github.com/BaseInfinity/claude-sdlc-harness) · [官网](https://www.npmjs.com/package/agentic-sdlc-wizard) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 Claude Code 加装 SDLC 纪律的钩子/技能工具包**
 

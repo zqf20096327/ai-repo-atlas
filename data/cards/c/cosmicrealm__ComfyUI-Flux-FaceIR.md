@@ -1,6 +1,6 @@
 # cosmicrealm/ComfyUI-Flux-FaceIR
 
-⭐ 65 · Python · Apache-2.0 · 推送 2026-08-23 · [GitHub](https://github.com/cosmicrealm/ComfyUI-Flux-FaceIR) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ComfyUI 人脸修复扩展：FLUX.2 + LoRA 做盲修复与参考引导修复**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点扩展，封装 FLUX FaceIR 人脸修复流程：支持�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

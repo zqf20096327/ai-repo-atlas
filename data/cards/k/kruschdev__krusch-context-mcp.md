@@ -1,6 +1,6 @@
 # kruschdev/krusch-context-mcp
 
-⭐ 83 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kruschdev/krusch-context-mcp) · [官网](https://krusch.dev) · 个人维护
+⭐ 83 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/kruschdev/krusch-context-mcp) · [官网](https://krusch.dev) · 个人维护
 
 **为 AI 编程代理提供跨会话持久记忆的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kruschdev/krusch-context-mcp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 82 --> 84
     line [83, 83]
 ```
 
-2026-11-30 83 → 2026-12-29 83（+0）
+2026-12-01 83 → 2026-12-30 83（+0）
 
 
 ---

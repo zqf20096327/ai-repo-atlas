@@ -1,6 +1,6 @@
 # rushigulumkar/v-frames
 
-⭐ 7 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rushigulumkar/v-frames) · [官网](https://rushigulumkar.pages.dev/work/v-frames/) · 个人维护
+⭐ 8 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rushigulumkar/v-frames) · [官网](https://rushigulumkar.pages.dev/work/v-frames/) · 个人维护
 
 **给视频创作者用自然语言驱动本地时间线剪辑的开源 AI 视频编辑器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rushigulumkar/v-frames 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 5 --> 8
-    line [6, 7, 7]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 8]
 ```
 
-2026-12-27 6 → 2026-12-29 7（+1）
+2026-12-27 6 → 2026-12-30 8（+2）
 
 
 ---

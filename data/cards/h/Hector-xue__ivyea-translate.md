@@ -1,6 +1,6 @@
 # Hector-xue/ivyea-translate
 
-⭐ 14 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Hector-xue/ivyea-translate) · [官网](https://translate.ivyea.com) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Hector-xue/ivyea-translate) · [官网](https://translate.ivyea.com) · 个人维护 · 中文 README
 
 **Windows/macOS 桌面 AI 翻译与外语写作工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Hector-xue/ivyea-translate 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-20", "2026-12-30"]
     y-axis "stars" 12 --> 15
     line [14, 13, 14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-30 14（+0）
 
 
 ---

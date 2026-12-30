@@ -45,12 +45,12 @@ Tryll for Unreal Engine 提供一组 UE5 插件，把语言模型、语音识别
 ```mermaid
 xychart-beta
     title "TryllEngine/tryll-unreal-plugin 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-30 13（+1）
 
 
 ---

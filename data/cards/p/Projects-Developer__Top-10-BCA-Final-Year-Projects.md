@@ -1,6 +1,6 @@
 # Projects-Developer/Top-10-BCA-Final-Year-Projects
 
-⭐ 22 · 推送 2026-01-22 · [GitHub](https://github.com/Projects-Developer/Top-10-BCA-Final-Year-Projects) · [官网](https://www.finalproject.in/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 BCA 毕业生的 10+ 个毕业设计项目合集（含代码/文档/视频）**
 

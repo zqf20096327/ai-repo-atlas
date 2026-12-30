@@ -1,6 +1,6 @@
 # hihumanzone/Gemini-Discord-Bot
 
-⭐ 107 · JavaScript · MIT · 推送 2026-09-14 · [GitHub](https://github.com/hihumanzone/Gemini-Discord-Bot) · 个人维护
+⭐ 108 · JavaScript · MIT · 推送 2026-09-14 · [GitHub](https://github.com/hihumanzone/Gemini-Discord-Bot) · 个人维护
 
 **基于 Google Gemini 的多模态 AI Discord 机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hihumanzone/Gemini-Discord-Bot 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 105 --> 108
-    line [106, 107, 107]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
+    y-axis "stars" 105 --> 109
+    line [106, 107, 108]
 ```
 
-2026-11-30 106 → 2026-12-29 107（+1）
+2026-12-01 106 → 2026-12-30 108（+2）
 
 
 ---

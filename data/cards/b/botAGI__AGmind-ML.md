@@ -1,6 +1,6 @@
 # botAGI/AGmind-ML
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/botAGI/AGmind-ML) · [官网](https://agmind.dev/models/) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/botAGI/AGmind-ML) · [官网](https://agmind.dev/models/) · 组织维护
 
 **为自托管 RAG 提供俄语等本地微调小模型**
 
@@ -46,12 +46,12 @@ AGmind 自托管 RAG 技术栈的配套模型仓库，提供文档切分器、�
 ```mermaid
 xychart-beta
     title "botAGI/AGmind-ML 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-30 25（+0）
 
 
 ---

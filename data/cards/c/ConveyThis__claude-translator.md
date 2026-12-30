@@ -1,6 +1,6 @@
 # ConveyThis/claude-translator
 
-⭐ 14 · JavaScript · AGPL-3.0 · 推送 2026-08-30 · [GitHub](https://github.com/ConveyThis/claude-translator) · [官网](https://www.conveythis.com/open-source/claude-translator?utm_source=github&utm_medium=repo-homepage&utm_campaign=claude-translator) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **静态站点多语言本地化管线：AI 翻译已构建的 HTML**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

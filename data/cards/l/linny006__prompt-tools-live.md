@@ -1,6 +1,6 @@
 # linny006/prompt-tools-live
 
-⭐ 13 · Python · 推送 2026-11-02 · [GitHub](https://github.com/linny006/prompt-tools-live) · [官网](https://github.com/linny006?utm_source=github&utm_medium=about&utm_campaign=prompt-tools-live) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **每15分钟自动更新的提示词工程工具与库追踪清单**
 

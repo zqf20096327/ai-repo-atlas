@@ -1,6 +1,6 @@
 # manushi4/Screenhand
 
-⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-04-02 · [GitHub](https://github.com/manushi4/Screenhand) · [官网](https://screenhand.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 AI 客户端直接控制桌面与浏览器的开源 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

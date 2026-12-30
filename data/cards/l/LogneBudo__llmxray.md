@@ -1,6 +1,6 @@
 # LogneBudo/llmxray
 
-⭐ 30 · Vue · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/LogneBudo/llmxray) · [官网](https://lognebudo.github.io/llmxray/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 LLM 观测代理：透视 Ollama 每次调用的缓存与耗时**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # oso95/domain-suite-mcp
 
-⭐ 25 · TypeScript · MIT · 推送 2026-03-12 · [GitHub](https://github.com/oso95/domain-suite-mcp) · [官网](https://www.npmjs.com/package/domain-suite-mcp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 AI agent 自主管理域名与 DNS 的 MCP 服务器**
 
@@ -11,7 +11,7 @@ TypeScript 编写的开源 MCP 服务器，作为统一抽象层对接 Porkbun�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

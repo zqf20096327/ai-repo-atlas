@@ -1,6 +1,6 @@
 # liangyufan22/dafeiyu
 
-⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/liangyufan22/dafeiyu) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/liangyufan22/dafeiyu) · 个人维护 · 中文 README
 
 **给个人 QQ 用户：一个带人格、记忆与主动社交的聊天机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liangyufan22/dafeiyu 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-27", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-27 3 → 2026-12-29 3（+0）
+2026-12-27 3 → 2026-12-30 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # hackingmaterials/matminer
 
-⭐ 637 · HTML · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/hackingmaterials/matminer) · [官网](https://hackingmaterials.github.io/matminer/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **材料科学领域的数据挖掘 Python 工具库**
 
@@ -11,7 +11,7 @@ matminer 是一个用于材料科学领域数据挖掘的 Python 库，支持 Py
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

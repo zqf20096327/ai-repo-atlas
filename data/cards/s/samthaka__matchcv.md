@@ -46,12 +46,12 @@ npm workspaces 单仓项目，含 React 前端与 Express API。核心功能：�
 ```mermaid
 xychart-beta
     title "samthaka/matchcv 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-05", "2026-12-30"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-05 15 → 2026-12-29 15（+0）
+2026-12-05 15 → 2026-12-30 15（+0）
 
 
 ---

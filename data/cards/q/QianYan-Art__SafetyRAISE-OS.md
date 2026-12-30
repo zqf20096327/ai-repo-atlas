@@ -1,6 +1,6 @@
 # QianYan-Art/SafetyRAISE-OS
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/QianYan-Art/SafetyRAISE-OS) · [官网](https://safetyraise.cn) · 组织维护 · 中文 README
+⭐ 41 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/QianYan-Art/SafetyRAISE-OS) · [官网](https://safetyraise.cn) · 组织维护 · 中文 README
 
 **为交管等用户从图片视频生成交通事故分析报告**
 
@@ -46,12 +46,12 @@ FastAPI + React 的道路交通事故分析报告生成系统：上传事故图�
 ```mermaid
 xychart-beta
     title "QianYan-Art/SafetyRAISE-OS 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-16", "2026-12-30"]
     y-axis "stars" 40 --> 44
     line [42, 43, 41, 41]
 ```
 
-2026-11-30 42 → 2026-12-29 41（-1）
+2026-12-01 42 → 2026-12-30 41（-1）
 
 
 ---

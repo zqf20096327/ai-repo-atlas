@@ -1,6 +1,6 @@
 # botminter/botminter
 
-⭐ 19 · Rust · Apache-2.0 · 推送 2026-06-19 · [GitHub](https://github.com/botminter/botminter) · [官网](https://www.botminter.ai) · 个人维护
+⭐ 20 · Rust · Apache-2.0 · 推送 2026-06-19 · [GitHub](https://github.com/botminter/botminter) · [官网](https://www.botminter.ai) · 个人维护
 
 **管理多编码 agent 团队的 CLI：统一约定、知识与约束**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "botminter/botminter 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-30 18 → 2026-12-29 19（+1）
+2026-12-01 18 → 2026-12-30 20（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # mahmoudsegni/delivery-agent
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/mahmoudsegni/delivery-agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 on-prem 团队的 AI 交付经理：人审批的冲刺/站会/风险代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

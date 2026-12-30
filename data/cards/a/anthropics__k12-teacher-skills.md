@@ -1,6 +1,6 @@
 # anthropics/k12-teacher-skills
 
-⭐ 715 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/anthropics/k12-teacher-skills) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 K-12 教师的四个 Claude 代理技能与配套评测框架**
 
@@ -11,7 +11,7 @@ Anthropic 与 Learning Commons 共同开发的教师用 agent 技能源码仓库
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

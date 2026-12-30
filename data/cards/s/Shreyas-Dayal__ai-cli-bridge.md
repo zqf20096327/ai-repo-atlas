@@ -1,6 +1,6 @@
 # Shreyas-Dayal/ai-cli-bridge
 
-⭐ 15 · TypeScript · MIT · 推送 2026-05-03 · [GitHub](https://github.com/Shreyas-Dayal/ai-cli-bridge) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-05-03 · [GitHub](https://github.com/Shreyas-Dayal/ai-cli-bridge) · 个人维护
 
 **将 Claude Code / Codex CLI 订阅封装为带鉴权的 HTTP API 桥接服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Shreyas-Dayal/ai-cli-bridge 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-30 14 → 2026-12-29 15（+1）
+2026-12-01 14 → 2026-12-30 16（+2）
 
 
 ---

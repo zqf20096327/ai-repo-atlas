@@ -1,6 +1,6 @@
 # Blackwellboy/DeepSeek-V4.1-Flash-1017-BLACKFOLD-TP2
 
-⭐ 66 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Blackwellboy/DeepSeek-V4.1-Flash-1017-BLACKFOLD-TP2) · [官网](https://huggingface.co/BlackwellBoy/DeepSeek-V4.1-Flash-1017-BLACKFOLD-EXL3-2.9bpw-TP2) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在两台 DGX Spark 上本地部署 DeepSeek-V4.1-Flash 的配方**
 
@@ -11,7 +11,7 @@ BLACKFOLD 是一个 TP2 部署配方：在两台 GB10 节点上以张量并行�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

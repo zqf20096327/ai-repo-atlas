@@ -1,6 +1,6 @@
 # prateekralhan/Streamlit-ChatGPT-DALLE-2
 
-⭐ 23 · Python · MIT · 推送 2026-08-09 · [GitHub](https://github.com/prateekralhan/Streamlit-ChatGPT-DALLE-2) · [官网](https://streamlit-chatgpt-dalle2.onrender.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Streamlit 的 ChatGPT/DALLE-2 网页应用：文本与图像生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

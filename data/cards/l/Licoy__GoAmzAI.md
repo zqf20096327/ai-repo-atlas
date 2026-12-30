@@ -1,6 +1,6 @@
 # Licoy/GoAmzAI
 
-⭐ 487 · 推送 2026-07-14 · [GitHub](https://github.com/Licoy/GoAmzAI) · [官网](https://d.goamzai.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **私有化部署的多用户 AIGC 平台：AI 对话/绘画/视频/音乐/PPT**
 

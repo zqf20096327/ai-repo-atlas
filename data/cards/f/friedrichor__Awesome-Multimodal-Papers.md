@@ -1,6 +1,6 @@
 # friedrichor/Awesome-Multimodal-Papers
 
-⭐ 350 · MIT · 推送 2026-11-18 · [GitHub](https://github.com/friedrichor/Awesome-Multimodal-Papers) · [官网](https://friedrichor.github.io/Awesome-Multimodal-Papers/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多模态研究论文策展清单：供研究者追踪文献**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

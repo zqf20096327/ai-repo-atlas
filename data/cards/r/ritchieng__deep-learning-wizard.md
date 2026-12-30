@@ -1,6 +1,6 @@
 # ritchieng/deep-learning-wizard
 
-⭐ 882 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/ritchieng/deep-learning-wizard) · [官网](https://www.deeplearningwizard.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **深度学习教程仓库：PyTorch/RAG/HPC 容器等课程笔记与代码**
 
@@ -11,7 +11,7 @@ Deep Learning Wizard 网站的开源教程材料仓库，收录 notebooks 与 mk
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

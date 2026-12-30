@@ -1,6 +1,6 @@
 # imoonkey/closepaw
 
-⭐ 76 · Kotlin · Apache-2.0 · 推送 2026-06-05 · [GitHub](https://github.com/imoonkey/closepaw) · 个人维护
+⭐ 77 · Kotlin · Apache-2.0 · 推送 2026-06-05 · [GitHub](https://github.com/imoonkey/closepaw) · 个人维护
 
 **开源 Android 手机使用 agent：用自然语言让手机自动执行任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "imoonkey/closepaw 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 70 --> 77
-    line [71, 72, 73, 74, 76, 76]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 70 --> 78
+    line [71, 72, 73, 74, 76, 77]
 ```
 
-2026-11-30 71 → 2026-12-29 76（+5）
+2026-12-01 71 → 2026-12-30 77（+6）
 
 
 ---

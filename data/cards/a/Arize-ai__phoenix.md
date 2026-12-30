@@ -1,6 +1,6 @@
 # Arize-ai/phoenix
 
-⭐ 12,830 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Arize-ai/phoenix) · [官网](https://arize.com/docs/phoenix) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给 AI agent 开发者做追踪、评估与改进的开源平台**
 
@@ -11,7 +11,7 @@ Phoenix 是一个开源平台，用于追踪、评估和改进 AI agent：记录
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

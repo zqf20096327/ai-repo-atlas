@@ -1,6 +1,6 @@
 # marc-ing/langgraph-advanced-rag
 
-⭐ 18 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/marc-ing/langgraph-advanced-rag) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向终端用户的 HR 政策问答 RAG 应用，含范围拒答**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

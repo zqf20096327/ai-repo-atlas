@@ -1,6 +1,6 @@
 # ddkeeper/easy-llm
 
-⭐ 50 · Jupyter Notebook · 推送 2026-11-05 · [GitHub](https://github.com/ddkeeper/easy-llm) · [官网](https://www.bilibili.com/video/BV1NV8t6AE4T/?vd_source=0034741cbe350a95fe85ffdab1bdc34a) · 个人维护 · 中文 README
+⭐ 52 · Jupyter Notebook · 推送 2026-11-05 · [GitHub](https://github.com/ddkeeper/easy-llm) · [官网](https://www.bilibili.com/video/BV1NV8t6AE4T/?vd_source=0034741cbe350a95fe85ffdab1bdc34a) · 个人维护 · 中文 README
 
 **斯坦福 CS 336 零基础手搓大模型教程配套代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ddkeeper/easy-llm 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 40 --> 51
-    line [41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 50]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 40 --> 53
+    line [41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 52]
 ```
 
-2026-11-30 41 → 2026-12-29 50（+9）
+2026-12-01 41 → 2026-12-30 52（+11）
 
 
 ---

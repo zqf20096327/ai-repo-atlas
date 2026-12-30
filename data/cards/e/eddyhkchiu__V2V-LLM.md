@@ -1,6 +1,6 @@
 # eddyhkchiu/V2V-LLM
 
-⭐ 20 · 推送 2026-03-03 · [GitHub](https://github.com/eddyhkchiu/V2V-LLM) · [官网](https://arxiv.org/abs/2502.09980) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向车联网协同驾驶的多模态大语言模型基线与问答数据集**
 

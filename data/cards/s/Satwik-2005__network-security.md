@@ -1,6 +1,6 @@
 # Satwik-2005/network-security
 
-⭐ 12 · Python · 推送 2026-06-29 · [GitHub](https://github.com/Satwik-2005/network-security) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 ML 的钓鱼网站检测系统，含完整 MLOps 流程**
 

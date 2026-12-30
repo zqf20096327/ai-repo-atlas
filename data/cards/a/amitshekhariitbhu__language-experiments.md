@@ -1,6 +1,6 @@
 # amitshekhariitbhu/language-experiments
 
-⭐ 12 · C++ · MIT · 推送 2026-03-10 · [GitHub](https://github.com/amitshekhariitbhu/language-experiments) · [官网](https://outcomeschool.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **编程语言实验知识库：10 种语言 100 个揭示反直觉行为的脚本**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

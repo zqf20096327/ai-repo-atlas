@@ -1,6 +1,6 @@
 # prabal-rje/latentscore
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/prabal-rje/latentscore) · [官网](https://latentscore.com) · 个人维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/prabal-rje/latentscore) · [官网](https://latentscore.com) · 个人维护
 
 **本地无 GPU 从文本生成环境音乐的跨语言 SDK**
 
@@ -46,12 +46,12 @@ LatentScore 提供从文本提示生成平静环境音乐的开源程序化音�
 ```mermaid
 xychart-beta
     title "prabal-rje/latentscore 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
-    y-axis "stars" 44 --> 47
-    line [45, 46, 46]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-30"]
+    y-axis "stars" 44 --> 48
+    line [45, 46, 47]
 ```
 
-2026-11-30 45 → 2026-12-29 46（+1）
+2026-12-01 45 → 2026-12-30 47（+2）
 
 
 ---

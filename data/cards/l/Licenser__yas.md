@@ -1,6 +1,6 @@
 # Licenser/yas
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Licenser/yas) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Licenser/yas) · 个人维护
 
 **自调优 Rust 推理引擎：跨 VRAM/RAM 运行 MoE 大模型**
 
@@ -46,12 +46,12 @@ YAS 是 Rust 编写的自调优 LLM 推理引擎，面向想在单机 VRAM 与�
 ```mermaid
 xychart-beta
     title "Licenser/yas 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2026-12-29 3（+0）
+2026-12-28 3 → 2026-12-30 3（+0）
 
 
 ---

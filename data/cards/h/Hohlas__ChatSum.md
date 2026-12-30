@@ -1,6 +1,6 @@
 # Hohlas/ChatSum
 
-⭐ 14 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Hohlas/ChatSum) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Hohlas/ChatSum) · 个人维护
 
 **Telegram 机器人：聊天摘要与带引用的归档 RAG 问答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Hohlas/ChatSum 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-26 14 → 2026-12-29 14（+0）
+2026-12-26 14 → 2026-12-30 14（+0）
 
 
 ---

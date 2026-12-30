@@ -1,6 +1,6 @@
 # zayedrais/DocumentSearchEngine
 
-⭐ 56 · Jupyter Notebook · 推送 2026-11-03 · [GitHub](https://github.com/zayedrais/DocumentSearchEngine) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 TF-IDF 与 Google USE 的语义文档搜索引擎示例项目**
 

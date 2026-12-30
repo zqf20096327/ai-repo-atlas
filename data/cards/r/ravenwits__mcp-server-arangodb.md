@@ -1,6 +1,6 @@
 # ravenwits/mcp-server-arangodb
 
-⭐ 46 · TypeScript · MIT · 推送 2026-06-01 · [GitHub](https://github.com/ravenwits/mcp-server-arangodb) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ravenwits/mcp-server-arangodb) · 个人维护
 
 **让 AI 客户端通过 MCP 操作 ArangoDB 的 TypeScript 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ravenwits/mcp-server-arangodb 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-30 46 → 2026-12-29 46（+0）
+2026-12-01 46 → 2026-12-30 46（+0）
 
 
 ---

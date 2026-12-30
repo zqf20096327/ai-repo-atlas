@@ -1,6 +1,6 @@
 # jesdga95/basalt-desktop
 
-⭐ 36 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jesdga95/basalt-desktop) · [官网](https://basaltllm.com) · 个人维护
+⭐ 51 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/jesdga95/basalt-desktop) · [官网](https://basaltllm.com) · 个人维护
 
 **安装、配置并运行 Basalt 引擎的桌面客户端**
 
@@ -45,12 +45,12 @@ Rust/GPUI 编写的桌面应用，用于在本机或远程 GPU 机器上安装�
 ```mermaid
 xychart-beta
     title "jesdga95/basalt-desktop 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 11 --> 38
-    line [13, 26, 28, 36, 36]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 10 --> 54
+    line [13, 26, 28, 36, 51]
 ```
 
-2026-12-25 13 → 2026-12-29 36（+23）
+2026-12-25 13 → 2026-12-30 51（+38）
 
 
 ---

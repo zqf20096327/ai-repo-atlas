@@ -1,6 +1,6 @@
 # terrytangyuan/distributed-ml-patterns
 
-⭐ 547 · Python · Apache-2.0 · 推送 2026-01-06 · [GitHub](https://github.com/terrytangyuan/distributed-ml-patterns) · [官网](https://bit.ly/2RKv8Zo) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **分布式机器学习模式：Manning 出版书籍的参考与代码仓库**
 
@@ -11,7 +11,7 @@ Yuan Tang 所著 Manning 出版书籍《Distributed Machine Learning Patterns》
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

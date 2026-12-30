@@ -1,6 +1,6 @@
 # 4rtemi5/halo
 
-⭐ 52 · Python · 推送 2026-04-06 · [GitHub](https://github.com/4rtemi5/halo) · [官网](https://pisoni.ai/posts/halo/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **替换交叉熵的 PyTorch 损失函数：改进 OOD 检测与校准**
 

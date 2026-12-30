@@ -1,6 +1,6 @@
 # rekursiv-ai/sic
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-04-01 · [GitHub](https://github.com/rekursiv-ai/sic) · [官网](https://rekursiv.ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **研究论文配套实验代码：时间即置信度训练 TRM 解数独**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

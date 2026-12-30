@@ -1,6 +1,6 @@
 # meshackbahati/plagiarism-detection
 
-⭐ 30 · Python · 推送 2026-11-27 · [GitHub](https://github.com/meshackbahati/plagiarism-detection) · [官网](https://cheataidetector.vercel.app) · 个人维护
+⭐ 31 · Python · 推送 2026-11-27 · [GitHub](https://github.com/meshackbahati/plagiarism-detection) · [官网](https://cheataidetector.vercel.app) · 个人维护
 
 **本地部署的抄袭与 AI 生成内容检测工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "meshackbahati/plagiarism-detection 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-18", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 26 --> 31
-    line [27, 28, 29, 30, 30]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-18", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 26 --> 32
+    line [27, 28, 29, 30, 31]
 ```
 
-2026-11-30 27 → 2026-12-29 30（+3）
+2026-12-01 27 → 2026-12-30 31（+4）
 
 
 ---

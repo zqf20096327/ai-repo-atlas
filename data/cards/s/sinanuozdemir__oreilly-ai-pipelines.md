@@ -1,6 +1,6 @@
 # sinanuozdemir/oreilly-ai-pipelines
 
-⭐ 44 · Jupyter Notebook · 推送 2026-06-26 · [GitHub](https://github.com/sinanuozdemir/oreilly-ai-pipelines) · [官网](https://learning.oreilly.com/live-events/designing-and-deploying-llm-pipelines/0642572014796) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **O'Reilly LLM 流水线课程配套代码：原型到生产的训练材料**
 

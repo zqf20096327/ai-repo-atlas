@@ -1,6 +1,6 @@
 # wochenlong/lora-scripts-next
 
-⭐ 305 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/wochenlong/lora-scripts-next) · [官网](https://wochenlong.github.io/lora-scripts-next/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Windows 中文 LoRA 训练 GUI：本地显卡训练角色/画风 LoRA**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

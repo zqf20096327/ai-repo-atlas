@@ -1,6 +1,6 @@
 # jolibrain/deepdetect
 
-⭐ 2,547 · C++ · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/jolibrain/deepdetect) · [官网](https://www.deepdetect.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **深度学习训练与推理服务器及 CLI 运行时**
 
@@ -11,7 +11,7 @@ DeepDetect 提供深度学习运行时、命令行工具与 REST 服务器，覆
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

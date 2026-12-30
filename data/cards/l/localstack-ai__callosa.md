@@ -1,6 +1,6 @@
 # localstack-ai/callosa
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/localstack-ai/callosa) · 个人维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/localstack-ai/callosa) · 个人维护
 
 **给本地 LLM 提供实时内心独白与记忆注入的 CPU 代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "localstack-ai/callosa 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
     y-axis "stars" 5 --> 13
     line [6, 10, 11, 12, 12]
 ```
 
-2026-12-21 6 → 2026-12-29 12（+6）
+2026-12-21 6 → 2026-12-30 12（+6）
 
 
 ---

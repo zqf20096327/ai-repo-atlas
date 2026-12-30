@@ -1,6 +1,6 @@
 # php-programmist/PiWright
 
-⭐ 15 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/php-programmist/PiWright) · [官网](https://github.com/php-programmist/PiWright/releases/latest) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/php-programmist/PiWright) · [官网](https://github.com/php-programmist/PiWright/releases/latest) · 个人维护
 
 **面向 pi 编码 agent 的开源桌面 GUI 工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "php-programmist/PiWright 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-26", "2026-12-30"]
     y-axis "stars" 10 --> 16
     line [11, 12, 14, 15, 15]
 ```
 
-2026-11-30 11 → 2026-12-29 15（+4）
+2026-12-01 11 → 2026-12-30 15（+4）
 
 
 ---

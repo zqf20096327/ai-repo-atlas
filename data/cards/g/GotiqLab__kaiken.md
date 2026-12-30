@@ -1,6 +1,6 @@
 # GotiqLab/kaiken
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/GotiqLab/kaiken) · [官网](https://gotiq.co) · 组织维护 · 中文 README
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/GotiqLab/kaiken) · [官网](https://gotiq.co) · 组织维护 · 中文 README
 
 **给 AI 编码代理做授权渗透测试的安全测试框架**
 
@@ -47,12 +47,12 @@ Kaiken 是开源自主安全测试代理框架，面向渗透测试与漏洞赏�
 ```mermaid
 xychart-beta
     title "GotiqLab/kaiken 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 8 --> 12
+    line [9, 10, 11]
 ```
 
-2026-12-27 9 → 2026-12-29 10（+1）
+2026-12-27 9 → 2026-12-30 11（+2）
 
 
 ---

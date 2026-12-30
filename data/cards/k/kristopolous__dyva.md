@@ -1,6 +1,6 @@
 # kristopolous/dyva
 
-⭐ 36 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kristopolous/dyva) · [官网](https://9ol.es/11434) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **路由到公网开放 AI 服务器的动态代理，统一接口调用**
 
@@ -11,7 +11,7 @@ Dyva 是一个动态代理，将通过安全搜索引擎发现的 LLM 服务器�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

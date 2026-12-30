@@ -1,6 +1,6 @@
 # snamper/our-skydive
 
-⭐ 3 · PowerShell · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/snamper/our-skydive) · 个人维护 · 中文 README
+⭐ 3 · PowerShell · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/snamper/our-skydive) · 个人维护 · 中文 README
 
 **面向 AI Agent 的跨平台无头桌面控制执行网关，HTTP/WS/gRPC/MCP 直连**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "snamper/our-skydive 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-29 3（+0）
+2026-12-21 3 → 2026-12-30 3（+0）
 
 
 ---

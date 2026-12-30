@@ -1,6 +1,6 @@
 # Pomilon/MC-CIV
 
-⭐ 10 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/Pomilon/MC-CIV) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/Pomilon/MC-CIV) · 个人维护
 
 **把 Minecraft 服务器变成多智能体自主叙事舞台的框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Pomilon/MC-CIV 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-03", "2026-12-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-03 10 → 2026-12-29 10（+0）
+2026-12-03 10 → 2026-12-30 11（+1）
 
 
 ---

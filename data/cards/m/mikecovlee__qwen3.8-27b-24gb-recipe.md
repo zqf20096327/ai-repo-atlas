@@ -1,6 +1,6 @@
 # mikecovlee/qwen3.8-27b-24gb-recipe
 
-⭐ 13 · PowerShell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mikecovlee/qwen3.8-27b-24gb-recipe) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在 24GB NVIDIA GPU 上本地运行 Qwen3.8-27B 的 llama.cpp 部署配方**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

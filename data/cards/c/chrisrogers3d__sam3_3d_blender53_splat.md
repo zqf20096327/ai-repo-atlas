@@ -1,6 +1,6 @@
 # chrisrogers3d/sam3_3d_blender53_splat
 
-⭐ 5 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/chrisrogers3d/sam3_3d_blender53_splat) · [官网](chrisrogers3d.graphics) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/chrisrogers3d/sam3_3d_blender53_splat) · [官网](chrisrogers3d.graphics) · 个人维护
 
 **Blender 插件：通过 ComfyUI 调 SAM3 对高斯 splat 做文本/点选分割**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chrisrogers3d/sam3_3d_blender53_splat 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 4 --> 9
+    line [5, 8]
 ```
 
-2026-12-28 5 → 2026-12-29 5（+0）
+2026-12-28 5 → 2026-12-30 8（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # lucidrains/poly-attention
 
-⭐ 55 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/lucidrains/poly-attention) · 个人维护
+⭐ 55 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/lucidrains/poly-attention) · 个人维护
 
 **高阶自注意力 Poly-Attention 的 PyTorch 实现库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/poly-attention 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-30 55 → 2026-12-29 55（+0）
+2026-12-01 55 → 2026-12-30 55（+0）
 
 
 ---

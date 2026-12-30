@@ -1,6 +1,6 @@
 # bulutarkan/mac-mcp
 
-⭐ 106 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/bulutarkan/mac-mcp) · [官网](https://bulutarkan.github.io/mac-mcp/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 AI 应用操作 Mac 的本地 MCP 服务器与菜单栏应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

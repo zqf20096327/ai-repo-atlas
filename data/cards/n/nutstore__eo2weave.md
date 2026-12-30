@@ -1,6 +1,6 @@
 # nutstore/eo2weave
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/nutstore/eo2weave) · [官网](https://weave.eo2suite.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **浏览器端本地优先 AI 工作区：多智能体创作与知识管理**
 
@@ -11,7 +11,7 @@ EO2Weave 是浏览器原生的本地优先 AI 创作平台，整合文件工作�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

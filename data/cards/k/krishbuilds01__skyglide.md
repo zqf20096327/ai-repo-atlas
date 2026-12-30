@@ -1,6 +1,6 @@
 # krishbuilds01/skyglide
 
-⭐ 36 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/krishbuilds01/skyglide) · 个人维护
+⭐ 37 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/krishbuilds01/skyglide) · 个人维护
 
 **面向 Mac 用户的语音电脑控制助手，替代付费方案**
 
@@ -45,12 +45,12 @@ macOS 桌面应用，通过 Gemini Live 免费层驱动：用户说唤醒词后�
 ```mermaid
 xychart-beta
     title "krishbuilds01/skyglide 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 18 --> 37
-    line [19, 27, 35, 36, 36]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 18 --> 38
+    line [19, 27, 35, 36, 37]
 ```
 
-2026-12-25 19 → 2026-12-29 36（+17）
+2026-12-25 19 → 2026-12-30 37（+18）
 
 
 ---

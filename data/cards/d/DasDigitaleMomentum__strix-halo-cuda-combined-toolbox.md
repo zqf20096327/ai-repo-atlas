@@ -1,6 +1,6 @@
 # DasDigitaleMomentum/strix-halo-cuda-combined-toolbox
 
-⭐ 22 · Shell · MIT · 推送 2026-10-16 · [GitHub](https://github.com/DasDigitaleMomentum/strix-halo-cuda-combined-toolbox) · [官网](https://www.das-digitale-momentum.de/en/open-source/#strix-halo-cuda-combined-toolbox) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在单容器中同时编译 ROCm 与 CUDA 后端运行 llama.cpp 的双 GPU 推理工具箱**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

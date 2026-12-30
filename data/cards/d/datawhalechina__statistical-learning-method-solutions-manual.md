@@ -1,6 +1,6 @@
 # datawhalechina/statistical-learning-method-solutions-manual
 
-⭐ 2,088 · Jupyter Notebook · NOASSERTION · 推送 2026-05-08 · [GitHub](https://github.com/datawhalechina/statistical-learning-method-solutions-manual) · [官网](https://datawhalechina.github.io/statistical-learning-method-solutions-manual) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **李航《机器学习方法》全书习题解答与 Python 实现教程**
 
@@ -11,7 +11,7 @@ Datawhale 组织维护的习题解答开源教程：针对李航《机器学习�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

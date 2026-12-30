@@ -1,6 +1,6 @@
 # huggingface/leaderboards
 
-⭐ 26 · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/leaderboards) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Hugging Face leaderboards 文档仓库：构建与预览文档**
 

@@ -1,6 +1,6 @@
 # FahadiF/Edge-Voice-Assistant
 
-⭐ 76 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/FahadiF/Edge-Voice-Assistant) · [官网](https://github.com/FahadiF/Edge-Voice-Assistant/releases) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地离线运行的语音对话助手，语音与模型不出本机**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

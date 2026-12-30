@@ -1,6 +1,6 @@
 # Black-Bee-Drones/nectar-sdk
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Black-Bee-Drones/nectar-sdk) · [官网](https://black-bee-drones.github.io/nectar-sdk/) · 组织维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Black-Bee-Drones/nectar-sdk) · [官网](https://black-bee-drones.github.io/nectar-sdk/) · 组织维护
 
 **面向无人机自主系统的 ROS2 SDK：统一飞控、视觉与 AI 接口**
 
@@ -45,12 +45,12 @@ ROS 2 软件开发套件，为自主飞行系统提供统一接口：ArduPilot �
 ```mermaid
 xychart-beta
     title "Black-Bee-Drones/nectar-sdk 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-30 39（+0）
 
 
 ---

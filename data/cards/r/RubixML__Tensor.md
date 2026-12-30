@@ -1,6 +1,6 @@
 # RubixML/Tensor
 
-⭐ 280 · PHP · MIT · 推送 2026-10-07 · [GitHub](https://github.com/RubixML/Tensor) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PHP 科学计算库：提供矩阵与张量运算对象**
 
@@ -11,7 +11,7 @@ RubixML 维护的 PHP 科学计算库，以对象形式提供矩阵、向量等�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

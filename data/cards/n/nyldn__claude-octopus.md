@@ -1,6 +1,6 @@
 # nyldn/claude-octopus
 
-⭐ 4,619 · Shell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nyldn/claude-octopus) · [官网](https://reddit.com/r/ClaudeOctopus/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多模型共识门插件：给开发者的代码审查/交付加多 LLM 交叉验证**
 
@@ -11,7 +11,7 @@ Claude Code 插件与跨宿主 CLI：将同一任务分发到多个模型家族�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

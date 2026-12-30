@@ -1,6 +1,6 @@
 # msmathcomp/hyperbolic-tsne
 
-⭐ 19 · Python · MIT · 推送 2026-07-29 · [GitHub](https://github.com/msmathcomp/hyperbolic-tsne) · [官网](https://www.computer.org/csdl/journal/tg/5555/01/10432970/1UtXJHM5TZC) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **论文代码：加速双曲空间 t-SNE 降维嵌入方法**
 
@@ -11,7 +11,7 @@ IEEE TVCG 2024 论文《Accelerating hyperbolic t-SNE》的官方代码仓库，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # MerlinCN/kinoko7danmaku
 
-⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/MerlinCN/kinoko7danmaku) · 个人维护 · 中文 README
+⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/MerlinCN/kinoko7danmaku) · 个人维护 · 中文 README
 
 **给B站主播用的弹幕礼物TTS实时语音播报工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MerlinCN/kinoko7danmaku 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-30 25（+0）
 
 
 ---

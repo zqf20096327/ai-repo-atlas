@@ -1,6 +1,6 @@
 # fastly/fastly-agent-toolkit
 
-⭐ 42 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fastly/fastly-agent-toolkit) · 组织维护
+⭐ 43 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fastly/fastly-agent-toolkit) · 组织维护
 
 **面向 AI 编码 agent 的 Fastly 平台技能插件集**
 
@@ -46,12 +46,12 @@ Fastly 官方发布的 Agent Skills 集合，以可移植 Agent Plugin 形式打
 ```mermaid
 xychart-beta
     title "fastly/fastly-agent-toolkit 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 36 --> 43
-    line [37, 38, 39, 40, 42, 42]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 36 --> 44
+    line [37, 38, 39, 40, 42, 43]
 ```
 
-2026-11-30 37 → 2026-12-29 42（+5）
+2026-12-01 37 → 2026-12-30 43（+6）
 
 
 ---

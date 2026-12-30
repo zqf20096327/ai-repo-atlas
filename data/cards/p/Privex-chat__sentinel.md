@@ -1,6 +1,6 @@
 # Privex-chat/sentinel
 
-⭐ 10 · NOASSERTION · 推送 2026-06-14 · [GitHub](https://github.com/Privex-chat/sentinel) · [官网](https://sentinel-panel.vercel.app) · 个人维护
+⭐ 11 · NOASSERTION · 推送 2026-06-14 · [GitHub](https://github.com/Privex-chat/sentinel) · [官网](https://sentinel-panel.vercel.app) · 个人维护
 
 **自托管 Discord 行为追踪与 AI 分析系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Privex-chat/sentinel 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-30 11（+1）
 
 
 ---

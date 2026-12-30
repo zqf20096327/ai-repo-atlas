@@ -1,6 +1,6 @@
 # liromanov2002/agent-e
 
-⭐ 436 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/liromanov2002/agent-e) · [官网](https://liromanov2002.github.io/agent-e/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 桌面自动化工具：任务调度、脚本工作流与应用控制**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

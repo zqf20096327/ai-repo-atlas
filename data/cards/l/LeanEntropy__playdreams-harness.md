@@ -1,6 +1,6 @@
 # LeanEntropy/playdreams-harness
 
-⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/LeanEntropy/playdreams-harness) · [官网](https://playdreams.dev) · 个人维护
+⭐ 9 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/LeanEntropy/playdreams-harness) · [官网](https://playdreams.dev) · 个人维护
 
 **面向小游戏团队的 Claude Code 游戏开发工具层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LeanEntropy/playdreams-harness 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 10
+    line [3, 5, 9]
 ```
 
-2026-12-27 3 → 2026-12-29 5（+2）
+2026-12-27 3 → 2026-12-30 9（+6）
 
 
 ---

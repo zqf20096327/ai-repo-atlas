@@ -1,6 +1,6 @@
 # maklachur/DD-CMD
 
-⭐ 11 · Python · 推送 2026-08-13 · [GitHub](https://github.com/maklachur/DD-CMD) · [官网](https://arxiv.org/abs/2608.11335) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **临床文本引导的医学图像分割模型实现**
 

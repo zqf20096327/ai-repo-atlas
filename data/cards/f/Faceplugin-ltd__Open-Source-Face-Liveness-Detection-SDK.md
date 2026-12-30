@@ -1,6 +1,6 @@
 # Faceplugin-ltd/Open-Source-Face-Liveness-Detection-SDK
 
-⭐ 4 · Python · MIT-0 · 推送 2026-11-12 · [GitHub](https://github.com/Faceplugin-ltd/Open-Source-Face-Liveness-Detection-SDK) · [官网](https://faceplugin.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地 CPU 活体检测 SDK：区分真脸与打印/翻拍/屏幕攻击**
 
@@ -11,7 +11,7 @@ Faceplugin 开源的 Python 活体检测模型，基于 MobileNetV2 骨干加轻
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT-0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

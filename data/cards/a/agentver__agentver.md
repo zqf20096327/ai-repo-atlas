@@ -1,6 +1,6 @@
 # agentver/agentver
 
-⭐ 19 · TypeScript · AGPL-3.0 · 推送 2026-06-23 · [GitHub](https://github.com/agentver/agentver) · [官网](https://agentver.com) · 组织维护
+⭐ 20 · TypeScript · AGPL-3.0 · 推送 2026-06-23 · [GitHub](https://github.com/agentver/agentver) · [官网](https://agentver.com) · 组织维护
 
 **面向团队的 AI agent 技能管理平台：跨 43+ 助手版本化分发**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agentver/agentver 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-30 18 → 2026-12-29 19（+1）
+2026-12-01 18 → 2026-12-30 20（+2）
 
 
 ---

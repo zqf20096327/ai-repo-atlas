@@ -1,6 +1,6 @@
 # Vinay0905/Fish-Detection-YOLOv8
 
-⭐ 63 · Python · 推送 2026-03-31 · [GitHub](https://github.com/Vinay0905/Fish-Detection-YOLOv8) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 YOLOv8 的鱼类目标检测项目，面向海洋生物研究**
 

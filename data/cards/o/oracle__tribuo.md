@@ -1,6 +1,6 @@
 # oracle/tribuo
 
-⭐ 1,424 · Java · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/oracle/tribuo) · [官网](https://tribuo.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Java 机器学习库：分类/回归/聚类等预测任务统一框架**
 
@@ -11,7 +11,7 @@ Oracle Labs 主导开发的纯 Java 机器学习库，覆盖多分类、多标�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

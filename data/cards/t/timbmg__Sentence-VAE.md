@@ -1,6 +1,6 @@
 # timbmg/Sentence-VAE
 
-⭐ 594 · Python · 推送 2026-06-10 · [GitHub](https://github.com/timbmg/Sentence-VAE) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Bowman 等 2015 句子 VAE 论文的 PyTorch 复现实现**
 

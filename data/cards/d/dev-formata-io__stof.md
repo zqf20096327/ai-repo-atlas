@@ -1,6 +1,6 @@
 # dev-formata-io/stof
 
-⭐ 69 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/dev-formata-io/stof) · [官网](https://stof.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发者一个数据与逻辑同文档的沙箱 DSL，AI 按需补全函数体**
 
@@ -11,7 +11,7 @@ Stof 是一种数据与逻辑共存于单一文档的 DSL 及其多语言运行�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

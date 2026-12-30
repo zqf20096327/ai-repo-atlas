@@ -1,6 +1,6 @@
 # scrapfly/scrapfly-mcp
 
-⭐ 16 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/scrapfly/scrapfly-mcp) · [官网](https://scrapfly.io/mcp-cloud) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 AI 助手提供实时网页抓取与数据提取的 MCP 服务器**
 
@@ -11,7 +11,7 @@ Scrapfly 官方的 MCP 服务器，通过 Model Context Protocol 让 Claude、Cu
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # balisujohn/localwriter
 
-⭐ 189 · Python · 推送 2026-02-22 · [GitHub](https://github.com/balisujohn/localwriter) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 LibreOffice Writer 添加本地推理生成式编辑的扩展**
 

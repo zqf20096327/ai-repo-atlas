@@ -1,6 +1,6 @@
 # nduckmink/arkon
 
-⭐ 1,546 · Python · NOASSERTION · 推送 2026-06-03 · [GitHub](https://github.com/nduckmink/arkon) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向团队的自托管企业知识库与 MCP 服务器，向 LLM 供给受控上下文**
 
@@ -11,7 +11,7 @@ Arkon 是自托管的企业知识管理层：把 SOP、政策与内部文档经 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

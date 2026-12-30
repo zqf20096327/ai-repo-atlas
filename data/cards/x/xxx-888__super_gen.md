@@ -1,6 +1,6 @@
 # xxx-888/super_gen
 
-⭐ 25 · Python · 推送 2026-11-18 · [GitHub](https://github.com/xxx-888/super_gen) · [官网](https://ai.sdprcq.cc:8443) · 组织维护 · 中文 README
+⭐ 25 · Python · 推送 2026-12-28 · [GitHub](https://github.com/xxx-888/super_gen) · [官网](https://ai.sdprcq.cc:8443) · 组织维护 · 中文 README
 
 **面向短剧创作团队的 AI 短剧生成平台：剧本到成片全流程**
 
@@ -46,12 +46,12 @@ SceneGen 是一套 Web 端 AI 短剧生产平台，覆盖 LLM 剧本解析拆分
 ```mermaid
 xychart-beta
     title "xxx-888/super_gen 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-30"]
     y-axis "stars" 22 --> 26
     line [23, 24, 25, 25]
 ```
 
-2026-11-30 23 → 2026-12-29 25（+2）
+2026-12-01 23 → 2026-12-30 25（+2）
 
 
 ---

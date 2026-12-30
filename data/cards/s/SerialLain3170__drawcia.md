@@ -1,6 +1,6 @@
 # SerialLain3170/drawcia
 
-⭐ 16 · Go · 推送 2026-07-24 · [GitHub](https://github.com/SerialLain3170/drawcia) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **动漫图像/视频深度学习任务实现集与 GUI 应用**
 

@@ -1,6 +1,6 @@
 # huggingface/Math-Verify
 
-⭐ 1,221 · Python · Apache-2.0 · 推送 2026-01-10 · [GitHub](https://github.com/huggingface/Math-Verify) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 LLM 数学任务的答案评测校验库，判定输出与标准答案等价**
 
@@ -11,7 +11,7 @@ HuggingFace 维护的数学表达式评测系统，用于评估大模型在数�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

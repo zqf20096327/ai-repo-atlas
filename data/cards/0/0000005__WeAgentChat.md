@@ -1,6 +1,6 @@
 # 0000005/WeAgentChat
 
-⭐ 65 · Python · 推送 2026-07-27 · [GitHub](https://github.com/0000005/WeAgentChat) · [官网](https://weagentchat.pages.dev/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **本地优先的 AI 陪伴聊天应用，AI 好友带长期记忆**
 

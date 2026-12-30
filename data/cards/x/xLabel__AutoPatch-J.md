@@ -1,6 +1,6 @@
 # xLabel/AutoPatch-J
 
-⭐ 21 · Python · 推送 2026-11-15 · [GitHub](https://github.com/xLabel/AutoPatch-J) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向企业 Java 仓库的 AI coding agent，交付可审核补丁**
 

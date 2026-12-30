@@ -1,6 +1,6 @@
 # DrHB/rna-stanford
 
-⭐ 11 · Jupyter Notebook · 推送 2026-01-28 · [GitHub](https://github.com/DrHB/rna-stanford) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向生物信息科研者的 RNA 反应性预测模型代码**
 

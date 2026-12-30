@@ -1,6 +1,6 @@
 # Hamna-Munir/MoodGuard_2.0
 
-⭐ 24 · Python · 推送 2026-06-24 · [GitHub](https://github.com/Hamna-Munir/MoodGuard_2.0) · [官网](https://moodguard-v-2.streamlit.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **实时情绪检测与专注度追踪的 AI 心理状态分析平台**
 

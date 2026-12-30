@@ -1,6 +1,6 @@
 # linjunsu/token-lite
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/linjunsu/token-lite) · 个人维护 · 中文 README
+⭐ 3 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/linjunsu/token-lite) · 个人维护 · 中文 README
 
 **给多 AI 工具重度用户的本地 token 用量与额度桌面监控**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "linjunsu/token-lite 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-29 3（+0）
+2026-12-23 3 → 2026-12-30 3（+0）
 
 
 ---

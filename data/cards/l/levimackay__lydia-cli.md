@@ -1,6 +1,6 @@
 # levimackay/lydia-cli
 
-⭐ 39 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/levimackay/lydia-cli) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **终端本地 AI 编程代理：用本地 Ollama 读写代码、跑命令、驱动 git**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

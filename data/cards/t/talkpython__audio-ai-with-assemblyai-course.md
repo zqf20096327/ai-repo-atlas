@@ -1,6 +1,6 @@
 # talkpython/audio-ai-with-assemblyai-course
 
-⭐ 53 · JavaScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/talkpython/audio-ai-with-assemblyai-course) · [官网](https://training.talkpython.fm/courses/build-an-audio-ai-app-with-python-and-assemblyai) · 组织维护
+⭐ 54 · JavaScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/talkpython/audio-ai-with-assemblyai-course) · [官网](https://training.talkpython.fm/courses/build-an-audio-ai-app-with-python-and-assemblyai) · 组织维护
 
 **用 Python 与 AssemblyAI 构建音频 AI 应用的课程**
 
@@ -44,12 +44,12 @@ Talk Python 训练营课程项目仓库：面向处理音频/视频内容的开�
 ```mermaid
 xychart-beta
     title "talkpython/audio-ai-with-assemblyai-course 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 52 --> 54
-    line [53, 53]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 52 --> 55
+    line [53, 54]
 ```
 
-2026-11-30 53 → 2026-12-29 53（+0）
+2026-12-01 53 → 2026-12-30 54（+1）
 
 
 ---

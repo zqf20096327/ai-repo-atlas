@@ -1,6 +1,6 @@
 # DevNullInc/RenegadeCMM
 
-⭐ 24 · TypeScript · NOASSERTION · 推送 2026-10-22 · [GitHub](https://github.com/DevNullInc/RenegadeCMM) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **管理 ComfyUI 模型文件的桌面应用：浏览下载、自动归类、版本管理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

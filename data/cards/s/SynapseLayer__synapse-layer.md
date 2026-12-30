@@ -1,6 +1,6 @@
 # SynapseLayer/synapse-layer
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/SynapseLayer/synapse-layer) · [官网](https://synapselayer.org) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/SynapseLayer/synapse-layer) · [官网](https://synapselayer.org) · 组织维护
 
 **为 AI agent 提供加密持久化记忆的 MCP 基础设施**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SynapseLayer/synapse-layer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-30 14 → 2026-12-29 15（+1）
+2026-12-01 14 → 2026-12-30 16（+2）
 
 
 ---

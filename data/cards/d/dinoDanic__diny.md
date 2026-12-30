@@ -1,6 +1,6 @@
 # dinoDanic/diny
 
-⭐ 134 · Go · MIT · 推送 2026-05-12 · [GitHub](https://github.com/dinoDanic/diny) · [官网](https://diny.run) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从暂存 diff 生成 git 提交信息的 CLI，无需 API key**
 
@@ -11,7 +11,7 @@ Go 编写的开源终端工具：读取 `git diff` 暂存变更，过滤 lockfil
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

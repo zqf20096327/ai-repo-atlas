@@ -1,6 +1,6 @@
 # atxp-dev/atxp
 
-⭐ 49 · TypeScript · MIT · 推送 2026-03-03 · [GitHub](https://github.com/atxp-dev/atxp) · [官网](https://atxp.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 AI agent 提供钱包/邮箱/电话与付费 MCP 工具的支付基础设施**
 
@@ -11,7 +11,7 @@ ATXP（Agent Transaction Protocol）以标准 MCP 服务器形式运行，让 AI
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

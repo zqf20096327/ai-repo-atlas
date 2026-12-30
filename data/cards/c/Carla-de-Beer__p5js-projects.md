@@ -1,6 +1,6 @@
 # Carla-de-Beer/p5js-projects
 
-⭐ 19 · JavaScript · 推送 2026-01-21 · [GitHub](https://github.com/Carla-de-Beer/p5js-projects) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **P5.js 创意编程草图集合：算法演示与简单神经网络示例**
 

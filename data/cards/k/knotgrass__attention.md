@@ -1,6 +1,6 @@
 # knotgrass/attention
 
-⭐ 56 · Python · 推送 2026-01-02 · [GitHub](https://github.com/knotgrass/attention) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **学习用 PyTorch 注意力模块集合：MHA/MQA/GQA/Linformer**
 

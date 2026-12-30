@@ -1,6 +1,6 @@
 # raffaelefarinaro/ciaobot
 
-⭐ 13 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/raffaelefarinaro/ciaobot) · [官网](https://www.raffaelefarinaro.com/ciaobot/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/raffaelefarinaro/ciaobot) · [官网](https://www.raffaelefarinaro.com/ciaobot/) · 个人维护
 
 **为 Claude Code/OpenCode 等 agent 提供持久工作区的个人助手**
 
@@ -47,12 +47,12 @@ Ciaobot 是围绕已有 agent CLI（Claude Code、Codex、Antigravity CLI、Open
 ```mermaid
 xychart-beta
     title "raffaelefarinaro/ciaobot 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-28", "2026-12-30"]
     y-axis "stars" 10 --> 14
     line [11, 12, 11, 12, 13, 13]
 ```
 
-2026-11-30 11 → 2026-12-29 13（+2）
+2026-12-01 11 → 2026-12-30 13（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # iap/hermes-guide
 
-⭐ 41 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/iap/hermes-guide) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Hermes Agent 的社区自诊断与健康检查插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

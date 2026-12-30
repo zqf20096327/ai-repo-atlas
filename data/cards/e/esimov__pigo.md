@@ -1,6 +1,6 @@
 # esimov/pigo
 
-⭐ 4,755 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/esimov/pigo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Go 原生视觉库：人脸/瞳孔/关键点检测与目标识别**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

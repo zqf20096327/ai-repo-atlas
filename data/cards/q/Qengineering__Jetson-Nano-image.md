@@ -1,6 +1,6 @@
 # Qengineering/Jetson-Nano-image
 
-⭐ 157 · BSD-3-Clause · 推送 2026-07-23 · [GitHub](https://github.com/Qengineering/Jetson-Nano-image) · [官网](https://qengineering.eu/install-tensorflow-2.4.0-on-jetson-nano.html) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Jetson Nano 预装深度学习框架的 SD 卡系统镜像**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

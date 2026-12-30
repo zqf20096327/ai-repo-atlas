@@ -1,6 +1,6 @@
 # spring-petclinic/spring-petclinic-langchain4j
 
-⭐ 27 · Java · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/spring-petclinic/spring-petclinic-langchain4j) · 组织维护
+⭐ 27 · Java · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/spring-petclinic/spring-petclinic-langchain4j) · 组织维护
 
 **演示如何在 Java 应用中接入 LLM 的 Spring Boot 示例**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "spring-petclinic/spring-petclinic-langchain4j 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-30 26 → 2026-12-29 27（+1）
+2026-12-01 26 → 2026-12-30 27（+1）
 
 
 ---

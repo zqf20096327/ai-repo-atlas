@@ -1,6 +1,6 @@
 # AaronComo/LuminaNet
 
-⭐ 16 · HTML · NOASSERTION · 推送 2026-01-26 · [GitHub](https://github.com/AaronComo/LuminaNet) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **论文官方仓库：类脑神经网络 LuminaNet 的模型实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

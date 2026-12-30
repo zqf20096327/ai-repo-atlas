@@ -1,6 +1,6 @@
 # RudraKsh0091/voice-cloning-system
 
-⭐ 10 · Python · 推送 2026-06-30 · [GitHub](https://github.com/RudraKsh0091/voice-cloning-system) · [官网](https://huggingface.co/spaces/RudraKsh-00/voice-cloning-system) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **零样本语音克隆工具：4-10秒样本生成目标音色语音**
 

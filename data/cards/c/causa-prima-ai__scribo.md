@@ -1,6 +1,6 @@
 # causa-prima-ai/scribo
 
-⭐ 18 · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/causa-prima-ai/scribo) · [官网](https://scribo.causaprima.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **对话式生成 EN 16931 合规电子发票，面向企业财务**
 
@@ -11,7 +11,7 @@ Scribo 是一个电子发票生成工具：用户用自然语言描述发票内�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

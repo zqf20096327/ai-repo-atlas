@@ -45,12 +45,12 @@ Pluto 在标准 Salesforce 许可证内运行 AI agent，核心包 Pluto Core �
 ```mermaid
 xychart-beta
     title "iamsonal/pluto 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-30 92 → 2026-12-29 92（+0）
+2026-12-01 92 → 2026-12-30 92（+0）
 
 
 ---

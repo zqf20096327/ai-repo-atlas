@@ -1,6 +1,6 @@
 # sauradip/In-2-4D
 
-⭐ 17 · Python · 推送 2026-11-01 · [GitHub](https://github.com/sauradip/In-2-4D) · [官网](https://in-2-4d.github.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从两张单视图图像生成 4D 运动的 PyTorch 研究实现**
 

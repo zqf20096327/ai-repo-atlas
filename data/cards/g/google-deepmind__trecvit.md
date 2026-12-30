@@ -1,6 +1,6 @@
 # google-deepmind/trecvit
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-01-10 · [GitHub](https://github.com/google-deepmind/trecvit) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **高效视频建模的循环 Transformer 架构：LRU 时序混合+空间自注意力**
 
@@ -11,7 +11,7 @@ Google DeepMind 发布的视频模型架构 TRecViT：用门控线性循环单�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

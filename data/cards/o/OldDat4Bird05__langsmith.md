@@ -1,6 +1,6 @@
 # OldDat4Bird05/langsmith
 
-⭐ 438 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/OldDat4Bird05/langsmith) · [官网](https://olddat4bird05.github.io/langsmith/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向平台工程师的 Langsmith 追踪与评测参考文档页**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

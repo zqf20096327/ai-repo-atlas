@@ -1,6 +1,6 @@
 # YichuXu/DSFormer
 
-⭐ 105 · Python · MIT · 推送 2026-03-22 · [GitHub](https://github.com/YichuXu/DSFormer) · [官网](https://www.sciencedirect.com/science/article/pii/S089360802500190X?dgcid=author1) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **高光谱图像分类的双选择性融合 Transformer 网络（论文代码）**
 
@@ -11,7 +11,7 @@ Neural Networks 2025 论文 DSFormer 的官方 PyTorch 实现：一种用于高�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

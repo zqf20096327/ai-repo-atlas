@@ -1,6 +1,6 @@
 # hkfrank996/mao-zedong-perspective
 
-⭐ 13 · MIT · 推送 2026-04-14 · [GitHub](https://github.com/hkfrank996/mao-zedong-perspective) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **供 Agent 调用的毛泽东战略视角分析 skill**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # alesha-pro/Tundra
 
-⭐ 77 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/alesha-pro/Tundra) · 个人维护
+⭐ 380 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/alesha-pro/Tundra) · 个人维护
 
 **面向 Ampere GPU 的本地 LLM 推理引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "alesha-pro/Tundra 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 76 --> 78
-    line [77, 77]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 47 --> 410
+    line [77, 380]
 ```
 
-2026-12-28 77 → 2026-12-29 77（+0）
+2026-12-28 77 → 2026-12-30 380（+303）
 
 
 ---

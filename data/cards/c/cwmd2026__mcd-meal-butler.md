@@ -1,6 +1,6 @@
 # cwmd2026/mcd-meal-butler
 
-⭐ 47 · Python · NOASSERTION · 推送 2026-10-10 · [GitHub](https://github.com/cwmd2026/mcd-meal-butler) · [官网](https://github.com/cwmd2026/mcd-meal-butler#readme) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **麦当劳拼单 Agent Skill：一句话点单、算最优价、AA 分账、出海报**
 
@@ -11,7 +11,7 @@ WorkBuddy Skill 形态的麦当劳拼单助手：由 Agent 读取 SKILL.md 指�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # theCosmicCrafter/ComfyUI-Poser3D
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/theCosmicCrafter/ComfyUI-Poser3D) · 个人维护
+⭐ 24 · JavaScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/theCosmicCrafter/ComfyUI-Poser3D) · 个人维护
 
 **ComfyUI 内嵌多角色 3D 摆姿编辑器，生成对齐姿态控制图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "theCosmicCrafter/ComfyUI-Poser3D 星数(近 7 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 11 --> 24
-    line [12, 19, 20, 21, 22, 23, 23]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 11 --> 25
+    line [12, 19, 20, 21, 22, 23, 24]
 ```
 
-2026-12-20 12 → 2026-12-29 23（+11）
+2026-12-20 12 → 2026-12-30 24（+12）
 
 
 ---

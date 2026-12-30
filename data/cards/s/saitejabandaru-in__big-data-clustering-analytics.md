@@ -1,6 +1,6 @@
 # saitejabandaru-in/big-data-clustering-analytics
 
-⭐ 12 · Python · MIT · 推送 2026-07-16 · [GitHub](https://github.com/saitejabandaru-in/big-data-clustering-analytics) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向大数据的可扩展聚类框架，应用于出租车出行与欺诈检测**
 
@@ -11,7 +11,7 @@ Python 实现的聚类算法集合，覆盖划分式（Mini-Batch KMeans++、CLA
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

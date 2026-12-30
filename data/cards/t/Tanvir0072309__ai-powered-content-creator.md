@@ -1,6 +1,6 @@
 # Tanvir0072309/ai-powered-content-creator
 
-⭐ 13 · HTML · MIT · 推送 2026-07-18 · [GitHub](https://github.com/Tanvir0072309/ai-powered-content-creator) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **输入 URL 自动生成印地语/乌尔都语心理学短视频的本地 Web 应用**
 
@@ -11,7 +11,7 @@ PsychClips 是面向印地语/乌尔都语内容创作者的本地 Flask Web 应
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

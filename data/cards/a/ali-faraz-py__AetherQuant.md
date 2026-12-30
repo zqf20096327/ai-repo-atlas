@@ -1,6 +1,6 @@
 # ali-faraz-py/AetherQuant
 
-⭐ 12 · JavaScript · 推送 2026-09-16 · [GitHub](https://github.com/ali-faraz-py/AetherQuant) · [官网](https://aether-quant-blush.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 XGBoost 的加密货币趋势预测仪表盘**
 

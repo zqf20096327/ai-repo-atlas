@@ -1,6 +1,6 @@
 # 4kanksh/routewise
 
-⭐ 3 · Python · 推送 2026-12-27 · [GitHub](https://github.com/4kanksh/routewise) · 个人维护
+⭐ 3 · Python · 推送 2026-12-28 · [GitHub](https://github.com/4kanksh/routewise) · 个人维护
 
 **多智能体研究助手：小型微调路由器编排搜索/阅读/写作/核查**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "4kanksh/routewise 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2026-12-29 3（+0）
+2026-12-28 3 → 2026-12-30 3（+0）
 
 
 ---

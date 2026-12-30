@@ -1,6 +1,6 @@
 # lkopf/prism
 
-⭐ 14 · Jupyter Notebook · 推送 2026-06-26 · [GitHub](https://github.com/lkopf/prism) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多概念特征描述框架：识别并评分神经网络多义特征**
 

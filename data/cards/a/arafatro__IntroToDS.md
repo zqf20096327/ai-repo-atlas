@@ -1,6 +1,6 @@
 # arafatro/IntroToDS
 
-⭐ 19 · Jupyter Notebook · 推送 2026-10-22 · [GitHub](https://github.com/arafatro/IntroToDS) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **数据科学导论课程资源：Python 环境到建模全流程大纲**
 

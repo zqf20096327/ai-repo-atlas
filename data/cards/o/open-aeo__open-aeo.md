@@ -1,6 +1,6 @@
 # open-aeo/open-aeo
 
-⭐ 13 · TypeScript · NOASSERTION · 推送 2026-09-28 · [GitHub](https://github.com/open-aeo/open-aeo) · [官网](https://open-aeo-dashboard.pages.dev/) · 组织维护
+⭐ 14 · TypeScript · NOASSERTION · 推送 2026-09-28 · [GitHub](https://github.com/open-aeo/open-aeo) · [官网](https://open-aeo-dashboard.pages.dev/) · 组织维护
 
 **自托管的 AI 引用监测 MCP 服务器：追踪域名是否被 Perplexity 引用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "open-aeo/open-aeo 星数(近 5 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-23", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-23", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-12-20 10 → 2026-12-29 13（+3）
+2026-12-20 10 → 2026-12-30 14（+4）
 
 
 ---

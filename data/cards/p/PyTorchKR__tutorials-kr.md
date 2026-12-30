@@ -1,6 +1,6 @@
 # PyTorchKR/tutorials-kr
 
-⭐ 377 · Jupyter Notebook · BSD-3-Clause · 推送 2026-07-28 · [GitHub](https://github.com/PyTorchKR/tutorials-kr) · [官网](http://tutorials.pytorch.kr) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PyTorch 官方教程的韩语翻译仓库**
 
@@ -11,7 +11,7 @@ PyTorchKR 维护的社区仓库，将 PyTorch 官方教程（基于 pytorch/tuto
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

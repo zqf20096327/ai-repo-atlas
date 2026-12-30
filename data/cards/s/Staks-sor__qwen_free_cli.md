@@ -1,6 +1,6 @@
 # Staks-sor/qwen_free_cli
 
-⭐ 32 · Python · 推送 2026-07-20 · [GitHub](https://github.com/Staks-sor/qwen_free_cli) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在项目内运行 Qwen Code CLI 编码代理的启动模板**
 

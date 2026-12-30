@@ -1,1 +1,77 @@
-{"fn": "paulgmiller/careme", "sha": "d2177fdf678d", "source": "readme", "identity": {"one_liner": "根据本地超市库存用 LLM 生成每周食谱与购物清单的应用", "review": "Careme 以位置为入口选择用户偏好的杂货店，读取门店生鲜肉类与当季农产品库存，据此生成覆盖多种菜系与烹饪风格的每周膳食计划，并提供食谱聊天与邮件发送。商店接入按 locations→staples→ordering 三层接口扩展（Kroger、Albertsons、Instacart 等），配方生成依赖 OpenAI API key，支持 mock 模式在无外部凭证下本地测试。源码以 Go 实现，许可为 BUSL-1.1，README 面向开发者给出开发、测试与部署配置说明。", "highlights": ["读取门店库存后由 LLM 生成每周膳食计划与食谱", "Kroger/Instacart 等购物清单转移与购物车对接", "三层 provider 接口（locations/staples/ordering）支持扩展新商店", "mock 模式与 Playwright 浏览器测试支持本地开发"], "use_cases": ["根据附近超市的现有食材生成一周菜谱", "把生成的食谱清单转移到 Instacart/Kroger 购物车", "接入新的本地商店或配送服务作为数据源"]}, "filters": {"ai_role": "ai-native", "license_risk": "none", "deploy": null, "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "消费者", "paper_url": null, "demo_url": "https://careme.cooking", "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["食谱生成", "LLM应用", "购物清单", "生活服务"], "domain": "生活服务/烹饪", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": ["openrouter"]}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L1: Careme is your personal chef and sommilier. It will", "L3: 1. Take your favorite grocery store based on location", "L5: 3. Generate a weekly meal plan from a variety of cuisines and cooking styles."], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-29", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "paulgmiller/careme",
+ "sha": "d2177fdf678d",
+ "source": "readme",
+ "identity": {
+  "one_liner": "根据本地超市库存用 LLM 生成每周食谱与购物清单的应用",
+  "review": "Careme 以位置为入口选择用户偏好的杂货店，读取门店生鲜肉类与当季农产品库存，据此生成覆盖多种菜系与烹饪风格的每周膳食计划，并提供食谱聊天与邮件发送。商店接入按 locations→staples→ordering 三层接口扩展（Kroger、Albertsons、Instacart 等），配方生成依赖 OpenAI API key，支持 mock 模式在无外部凭证下本地测试。源码以 Go 实现，许可为 BUSL-1.1，README 面向开发者给出开发、测试与部署配置说明。",
+  "highlights": [
+   "读取门店库存后由 LLM 生成每周膳食计划与食谱",
+   "Kroger/Instacart 等购物清单转移与购物车对接",
+   "三层 provider 接口（locations/staples/ordering）支持扩展新商店",
+   "mock 模式与 Playwright 浏览器测试支持本地开发"
+  ],
+  "use_cases": [
+   "根据附近超市的现有食材生成一周菜谱",
+   "把生成的食谱清单转移到 Instacart/Kroger 购物车",
+   "接入新的本地商店或配送服务作为数据源"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-native",
+  "license_risk": "none",
+  "deploy": null,
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "消费者",
+  "paper_url": null,
+  "demo_url": "https://careme.cooking",
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "食谱生成",
+   "LLM应用",
+   "购物清单",
+   "生活服务"
+  ],
+  "domain": "生活服务/烹饪",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "openrouter"
+  ],
+  "scenario_tags_v2": []
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L1: Careme is your personal chef and sommilier. It will",
+   "L3: 1. Take your favorite grocery store based on location",
+   "L5: 3. Generate a weekly meal plan from a variety of cuisines and cooking styles."
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-29",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

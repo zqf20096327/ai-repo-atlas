@@ -1,6 +1,6 @@
 # NeuromatchAcademy/course-content
 
-⭐ 3,182 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-11-12 · [GitHub](https://github.com/NeuromatchAcademy/course-content) · [官网](https://compneuro.neuromatch.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **计算神经科学课程的教学内容仓库（含教程代码）**
 
@@ -11,7 +11,7 @@ Neuromatch Academy 计算神经科学课程的教学材料仓库，主要内容�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

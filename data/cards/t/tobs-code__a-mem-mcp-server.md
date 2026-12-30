@@ -1,6 +1,6 @@
 # tobs-code/a-mem-mcp-server
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-02-03 · [GitHub](https://github.com/tobs-code/a-mem-mcp-server) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 IDE 的 LLM Agent 记忆系统 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

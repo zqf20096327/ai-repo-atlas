@@ -1,6 +1,6 @@
 # chagmgang/dinov2-remote-sensing
 
-⭐ 43 · Jupyter Notebook · 推送 2026-12-23 · [GitHub](https://github.com/chagmgang/dinov2-remote-sensing) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **遥感领域 DINOv2 自监督模型训练与评估复现库**
 

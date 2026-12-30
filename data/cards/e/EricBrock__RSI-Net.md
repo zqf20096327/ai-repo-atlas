@@ -1,6 +1,6 @@
 # EricBrock/RSI-Net
 
-⭐ 18 · Python · 推送 2026-10-08 · [GitHub](https://github.com/EricBrock/RSI-Net) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **遥感图像超分与着色的多任务卷积神经网络（TGRS 2022 官方代码）**
 

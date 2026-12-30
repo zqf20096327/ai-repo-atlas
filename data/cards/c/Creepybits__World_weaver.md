@@ -1,6 +1,6 @@
 # Creepybits/World_weaver
 
-⭐ 34 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/Creepybits/World_weaver) · [官网](https://zanno.se/creating-consistent-ai-characters-without-loras-or-reactor/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 一致性角色生成系统：文本 DNA 跨场景保持角色形象**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

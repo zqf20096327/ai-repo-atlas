@@ -1,6 +1,6 @@
 # CarnegieBin/GlobalRAG
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-05-03 · [GitHub](https://github.com/CarnegieBin/GlobalRAG) · [官网](https://arxiv.org/pdf/2510.20548v1) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **强化学习框架：训练多跳问答的规划式检索推理模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

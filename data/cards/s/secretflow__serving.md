@@ -1,6 +1,6 @@
 # secretflow/serving
 
-⭐ 18 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/secretflow/serving) · [官网](https://www.secretflow.org.cn/en/docs/serving) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向隐私计算机器学习模型的隐私保护推理服务系统**
 
@@ -11,7 +11,7 @@ SecretFlow 生态的模型服务系统，用于部署和提供隐私保护机器
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

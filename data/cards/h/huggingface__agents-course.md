@@ -1,6 +1,6 @@
 # huggingface/agents-course
 
-⭐ 37,260 · MDX · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/huggingface/agents-course) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向学习者的免费 AI Agent 入门课程（4 单元+认证）**
 
@@ -11,7 +11,7 @@ Hugging Face 官方的 Agents 课程仓库，内容分为 4 个单元：从 agen
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

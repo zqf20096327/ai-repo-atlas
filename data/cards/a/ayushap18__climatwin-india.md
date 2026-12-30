@@ -1,6 +1,6 @@
 # ayushap18/climatwin-india
 
-⭐ 14 · TypeScript · 推送 2026-06-30 · [GitHub](https://github.com/ayushap18/climatwin-india) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Delhi-NCR 气候数字孪生：同化观测并用神经集合模拟 1-14 天**
 

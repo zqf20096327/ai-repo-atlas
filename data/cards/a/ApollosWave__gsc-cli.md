@@ -1,6 +1,6 @@
 # ApollosWave/gsc-cli
 
-⭐ 11 · Ruby · MIT · 推送 2026-09-23 · [GitHub](https://github.com/ApollosWave/gsc-cli) · [官网](https://rubygems.org/gems/gsc-cli) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者与技术 SEO 的 Google Search Console 命令行工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

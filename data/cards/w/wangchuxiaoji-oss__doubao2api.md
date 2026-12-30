@@ -1,6 +1,6 @@
 # wangchuxiaoji-oss/doubao2api
 
-⭐ 388 · Python · Apache-2.0 · 推送 2026-05-24 · [GitHub](https://github.com/wangchuxiaoji-oss/doubao2api) · [官网](https://wangchuxiaoji-oss.github.io/doubao2api/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **逆向豆包客户端 API，为 Agent 提供免费多模态能力**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

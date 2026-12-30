@@ -1,6 +1,6 @@
 # huggingface/blog
 
-⭐ 3,610 · Jupyter Notebook · 推送 2026-12-23 · [GitHub](https://github.com/huggingface/blog) · [官网](https://hf.co/blog) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Hugging Face 官方博客文章仓库：博客投稿与发布流程**
 

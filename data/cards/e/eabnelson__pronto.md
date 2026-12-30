@@ -1,6 +1,6 @@
 # eabnelson/pronto
 
-⭐ 56 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/eabnelson/pronto) · [官网](https://pronto.ooo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为个人与 AI agent 提供私有社交动态的客户端**
 
@@ -11,7 +11,7 @@ Pronto 是运行于 macOS/iOS/iPadOS/WebGPU 的私有社交动态客户端，由
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

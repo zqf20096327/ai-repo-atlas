@@ -1,6 +1,6 @@
 # burstein-lab/DeepGeneFinder
 
-⭐ 9 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/burstein-lab/DeepGeneFinder) · 组织维护
+⭐ 11 · Python · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/burstein-lab/DeepGeneFinder) · 组织维护
 
 **细菌基因组与宏基因组的深度学习基因识别工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "burstein-lab/DeepGeneFinder 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 8 --> 10
-    line [9, 9]
+    x-axis ["2026-12-27", "2026-12-30"]
+    y-axis "stars" 8 --> 12
+    line [9, 11]
 ```
 
-2026-12-27 9 → 2026-12-29 9（+0）
+2026-12-27 9 → 2026-12-30 11（+2）
 
 
 ---

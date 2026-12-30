@@ -1,6 +1,6 @@
 # voyager67/freefall-windows
 
-⭐ 31 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/voyager67/freefall-windows) · [官网](https://voyager67.github.io/freefall-windows/) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/voyager67/freefall-windows) · [官网](https://voyager67.github.io/freefall-windows/) · 个人维护
 
 **Windows 语音+屏幕 AI 桌面代理：说话即可操作电脑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "voyager67/freefall-windows 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
     y-axis "stars" 8 --> 33
-    line [10, 17, 28, 29, 31, 31]
+    line [10, 17, 28, 29, 31, 30]
 ```
 
-2026-12-24 10 → 2026-12-29 31（+21）
+2026-12-24 10 → 2026-12-30 30（+20）
 
 
 ---

@@ -1,6 +1,6 @@
 # 2233admin/qqcli-rs
 
-⭐ 14 · Rust · MIT · 推送 2026-10-22 · [GitHub](https://github.com/2233admin/qqcli-rs) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为用户与 AI Agent 提供 QQ NT 聊天记录本地搜索、导出与备份的 CLI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

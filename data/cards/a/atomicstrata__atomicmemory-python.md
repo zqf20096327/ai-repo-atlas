@@ -1,6 +1,6 @@
 # atomicstrata/atomicmemory-python
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/atomicstrata/atomicmemory-python) · [官网](https://docs.atomicstrata.ai) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/atomicstrata/atomicmemory-python) · [官网](https://docs.atomicstrata.ai) · 组织维护
 
 **面向 Python 服务与 agent 的 AtomicMemory 记忆存储客户端 SDK**
 
@@ -46,12 +46,12 @@ AtomicMemory 记忆与 artifact 存储的 Python 客户端 SDK，是 TypeScript 
 ```mermaid
 xychart-beta
     title "atomicstrata/atomicmemory-python 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

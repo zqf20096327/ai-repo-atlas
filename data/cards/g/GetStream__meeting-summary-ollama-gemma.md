@@ -1,6 +1,6 @@
 # GetStream/meeting-summary-ollama-gemma
 
-⭐ 27 · Python · 推送 2026-05-20 · [GitHub](https://github.com/GetStream/meeting-summary-ollama-gemma) · [官网](https://youtu.be/d3Y9kwufJp0) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 Python+Ollama+Gemma 生成会议转录摘要的示例工具**
 

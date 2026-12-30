@@ -1,6 +1,6 @@
 # ahtx/kindi
 
-⭐ 262 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/ahtx/kindi) · [官网](https://amirhusain.com/software/kindi/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向低端 GPU 的本地 LLM 软件推理引擎，提供 OpenAI 兼容 API**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

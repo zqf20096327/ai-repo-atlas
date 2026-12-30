@@ -1,6 +1,6 @@
 # hassanaziz0012/phantom-editor
 
-⭐ 16 · Python · 推送 2026-12-26 · [GitHub](https://github.com/hassanaziz0012/phantom-editor) · [官网](https://www.hassandev.me/work/phantom-editor) · 个人维护
+⭐ 16 · Python · 推送 2026-12-29 · [GitHub](https://github.com/hassanaziz0012/phantom-editor) · [官网](https://www.hassandev.me/work/phantom-editor) · 个人维护
 
 **面向自媒体内容创作的 Python/ffmpeg 自动化脚本合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hassanaziz0012/phantom-editor 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 16（+0）
 
 
 ---

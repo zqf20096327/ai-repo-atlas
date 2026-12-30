@@ -1,6 +1,6 @@
 # tjaensch/streamlit_openai_chat_with_docs
 
-⭐ 13 · Python · 推送 2026-04-11 · [GitHub](https://github.com/tjaensch/streamlit_openai_chat_with_docs) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **已弃用的 Streamlit 文档问答 POC：上传文本与 OpenAI 模型对话**
 

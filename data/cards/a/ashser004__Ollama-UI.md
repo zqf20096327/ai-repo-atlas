@@ -1,6 +1,6 @@
 # ashser004/Ollama-UI
 
-⭐ 11 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/ashser004/Ollama-UI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向个人用户的离线 Ollama 模型图形界面与管理工作区**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

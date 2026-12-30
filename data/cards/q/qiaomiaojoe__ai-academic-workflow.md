@@ -1,6 +1,6 @@
 # qiaomiaojoe/ai-academic-workflow
 
-⭐ 15 · JavaScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/qiaomiaojoe/ai-academic-workflow) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向学术作者的 Claude Code/Codex skills 库，覆盖论文写作全流程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

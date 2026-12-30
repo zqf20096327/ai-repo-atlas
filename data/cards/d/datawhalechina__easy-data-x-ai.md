@@ -1,6 +1,6 @@
 # datawhalechina/easy-data-x-ai
 
-⭐ 235 · Python · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/datawhalechina/easy-data-x-ai) · [官网](https://datawhalechina.github.io/easy-data-x-ai/) · 组织维护 · 中文 README
+⭐ 236 · Python · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/datawhalechina/easy-data-x-ai) · [官网](https://datawhalechina.github.io/easy-data-x-ai/) · 组织维护 · 中文 README
 
 **面向 AI 爱好者的数据与 AI 基础入门教程**
 
@@ -46,12 +46,12 @@ Datawhale 出品的中文开源课程，从数据驱动视角学习构建 AI Age
 ```mermaid
 xychart-beta
     title "datawhalechina/easy-data-x-ai 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 225 --> 236
-    line [226, 227, 226, 227, 229, 231, 232, 233, 235, 235]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 225 --> 237
+    line [226, 227, 226, 227, 229, 231, 232, 233, 235, 236]
 ```
 
-2026-11-30 226 → 2026-12-29 235（+9）
+2026-12-01 226 → 2026-12-30 236（+10）
 
 
 ---

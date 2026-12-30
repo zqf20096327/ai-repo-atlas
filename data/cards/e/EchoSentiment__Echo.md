@@ -1,6 +1,6 @@
 # EchoSentiment/Echo
 
-⭐ 25 · TypeScript · 推送 2026-06-22 · [GitHub](https://github.com/EchoSentiment/Echo) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **扫描 Crypto Twitter、按叙事持久度打分的 Solana 交易信号工具**
 

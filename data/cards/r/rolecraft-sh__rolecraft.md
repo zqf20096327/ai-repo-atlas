@@ -1,6 +1,6 @@
 # rolecraft-sh/rolecraft
 
-⭐ 98 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rolecraft-sh/rolecraft) · [官网](https://rolecraft-sh.github.io/rolecraft/) · 组织维护
+⭐ 98 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/rolecraft-sh/rolecraft) · [官网](https://rolecraft-sh.github.io/rolecraft/) · 组织维护
 
 **面向 AI agent 的技能/MCP 管理器，安装前做静态安全扫描**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rolecraft-sh/rolecraft 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-30"]
     y-axis "stars" 97 --> 100
     line [99, 98, 98]
 ```
 
-2026-11-30 99 → 2026-12-29 98（-1）
+2026-12-01 99 → 2026-12-30 98（-1）
 
 
 ---

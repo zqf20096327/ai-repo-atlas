@@ -1,6 +1,6 @@
 # armatrix/claude-agent-sdk-go
 
-⭐ 10 · Go · 推送 2026-02-08 · [GitHub](https://github.com/armatrix/claude-agent-sdk-go) · [官网](https://pkg.go.dev/github.com/armatrix/claude-agent-sdk-go) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Go 语言 Claude Agent SDK：单/多智能体编排**
 

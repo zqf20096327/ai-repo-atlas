@@ -1,6 +1,6 @@
 # roboflow/inference
 
-⭐ 2,528 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/roboflow/inference) · [官网](https://inference.roboflow.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管计算机视觉推理服务器：让相机与边缘设备运行模型**
 
@@ -11,7 +11,7 @@ Roboflow 维护的自托管 CV 推理服务器：通过 Docker 容器在本地�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

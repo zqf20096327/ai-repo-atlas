@@ -1,6 +1,6 @@
 # AbnerTeng/Quant-Finance
 
-⭐ 15 · Python · 推送 2026-07-31 · [GitHub](https://github.com/AbnerTeng/Quant-Finance) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **CTA 策略回测系统与机器学习资产定价研究合集**
 

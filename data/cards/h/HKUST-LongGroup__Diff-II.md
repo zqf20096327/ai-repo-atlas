@@ -1,6 +1,6 @@
 # HKUST-LongGroup/Diff-II
 
-⭐ 31 · Python · 推送 2026-08-22 · [GitHub](https://github.com/HKUST-LongGroup/Diff-II) · [官网](https://arxiv.org/pdf/2408.16266) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **CVPR 2025 扩散模型图像增广方法的 PyTorch 实现**
 

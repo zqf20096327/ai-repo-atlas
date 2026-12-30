@@ -1,6 +1,6 @@
 # mi4uu/brain.md
 
-⭐ 41 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/mi4uu/brain.md) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向个人与 AI agent 的本地优先 Markdown 笔记库，内置 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

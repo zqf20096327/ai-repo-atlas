@@ -1,6 +1,6 @@
 # Unity-Technologies/ml-agents
 
-⭐ 19,982 · C# · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Unity-Technologies/ml-agents) · [官网](https://unity.com/products/machine-learning-agents) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 Unity 游戏与仿真成为强化学习智能体训练环境的工具包**
 
@@ -11,7 +11,7 @@ Unity 官方开源的机器学习智能体工具包：将游戏与仿真场景�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

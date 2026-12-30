@@ -1,6 +1,6 @@
 # Zubair-eng-web/Faceless-Video-Youtube-AI-Automation-
 
-⭐ 7 · Python · 推送 2026-12-18 · [GitHub](https://github.com/Zubair-eng-web/Faceless-Video-Youtube-AI-Automation-) · 个人维护 · 中文 README
+⭐ 8 · Python · 推送 2026-12-18 · [GitHub](https://github.com/Zubair-eng-web/Faceless-Video-Youtube-AI-Automation-) · 个人维护 · 中文 README
 
 **面向 YouTube 创作者的主题生成无脸视频自动化平台**
 
@@ -48,12 +48,12 @@ Python + FastAPI + Streamlit 构建的视频生产流水线：输入主题或利
 ```mermaid
 xychart-beta
     title "Zubair-eng-web/Faceless-Video-Youtube-AI-Automation- 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-29"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-20", "2026-12-30"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
 ```
 
-2026-12-20 7 → 2026-12-29 7（+0）
+2026-12-20 7 → 2026-12-30 8（+1）
 
 
 ---

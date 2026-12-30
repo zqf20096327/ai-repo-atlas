@@ -1,6 +1,6 @@
 # Kame696/kame-api-rotation-for-agent-zero
 
-⭐ 34 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Kame696/kame-api-rotation-for-agent-zero) · [官网](https://github.com/Kame696/kame-api-rotation-for-agent-zero) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Kame696/kame-api-rotation-for-agent-zero) · [官网](https://github.com/Kame696/kame-api-rotation-for-agent-zero) · 个人维护
 
 **Agent Zero 插件：多 API 密钥与模型自动轮换**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kame696/kame-api-rotation-for-agent-zero 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-12", "2026-12-14", "2026-12-17", "2026-12-27", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-12", "2026-12-14", "2026-12-17", "2026-12-27", "2026-12-28", "2026-12-30"]
     y-axis "stars" 26 --> 35
-    line [27, 28, 29, 30, 31, 32, 34, 34]
+    line [27, 28, 29, 30, 31, 32, 34, 33]
 ```
 
-2026-11-30 27 → 2026-12-29 34（+7）
+2026-12-01 27 → 2026-12-30 33（+6）
 
 
 ---

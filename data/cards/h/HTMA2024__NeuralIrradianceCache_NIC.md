@@ -1,6 +1,6 @@
 # HTMA2024/NeuralIrradianceCache_NIC
 
-⭐ 10 · C# · 推送 2026-03-07 · [GitHub](https://github.com/HTMA2024/NeuralIrradianceCache_NIC) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Unity URP 提供基于神经网络缓存的实时全局光照**
 

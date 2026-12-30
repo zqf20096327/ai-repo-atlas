@@ -1,6 +1,6 @@
 # kanaworksai-hue/mochitoon
 
-⭐ 15 · Python · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/kanaworksai-hue/mochitoon) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **让 AI 代理一键安装的 Blender 卡通渲染插件**
 
@@ -11,7 +11,7 @@ MochiToon 是一款面向 Blender 4.2+（EEVEE 渲染器）的免费开源插件
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

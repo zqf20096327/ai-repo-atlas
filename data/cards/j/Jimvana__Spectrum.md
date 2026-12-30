@@ -1,6 +1,6 @@
 # Jimvana/Spectrum
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-05-20 · [GitHub](https://github.com/Jimvana/Spectrum) · [官网](https://bytespectrum.cc/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把代码库打包为无损可检索 .specpack 的本地 CLI 存储/检索层**
 
@@ -11,7 +11,7 @@ Spectrum 以 npm 安装的 CLI（spectrumstore@0.1.0-preview.5）提供：将代
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

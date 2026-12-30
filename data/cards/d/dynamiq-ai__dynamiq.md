@@ -1,6 +1,6 @@
 # dynamiq-ai/dynamiq
 
-⭐ 1,074 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/dynamiq-ai/dynamiq) · [官网](https://getdynamiq.ai) · 组织维护
+⭐ 1,074 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/dynamiq-ai/dynamiq) · [官网](https://getdynamiq.ai) · 组织维护
 
 **给开发者的 agentic AI 与 LLM 应用编排框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dynamiq-ai/dynamiq 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-28", "2026-12-30"]
     y-axis "stars" 1071 --> 1075
     line [1072, 1073, 1074, 1074]
 ```
 
-2026-11-30 1,072 → 2026-12-29 1,074（+2）
+2026-12-01 1,072 → 2026-12-30 1,074（+2）
 
 
 ---

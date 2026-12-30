@@ -1,6 +1,6 @@
 # HelloRuru/claude-memory-engine
 
-⭐ 134 · JavaScript · MIT · 推送 2026-05-11 · [GitHub](https://github.com/HelloRuru/claude-memory-engine) · 个人维护 · 中文 README
+⭐ 135 · JavaScript · MIT · 推送 2026-05-11 · [GitHub](https://github.com/HelloRuru/claude-memory-engine) · 个人维护 · 中文 README
 
 **Claude Code 的长期记忆与学习系统（hooks + markdown，零依赖）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HelloRuru/claude-memory-engine 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-12", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 131 --> 135
-    line [133, 132, 133, 134, 134]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 131 --> 136
+    line [133, 132, 133, 134, 135]
 ```
 
-2026-11-30 133 → 2026-12-29 134（+1）
+2026-12-01 133 → 2026-12-30 135（+2）
 
 
 ---

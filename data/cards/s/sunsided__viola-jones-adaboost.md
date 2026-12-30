@@ -1,6 +1,6 @@
 # sunsided/viola-jones-adaboost
 
-⭐ 57 · Jupyter Notebook · 推送 2026-05-16 · [GitHub](https://github.com/sunsided/viola-jones-adaboost) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 AdaBoost 训练 Viola-Jones 人脸检测级联的 Jupyter 实现**
 

@@ -1,6 +1,6 @@
 # google-deepmind/perception_test
 
-⭐ 265 · Jupyter Notebook · Apache-2.0 · 推送 2026-06-19 · [GitHub](https://github.com/google-deepmind/perception_test) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多模态视频模型感知能力的诊断评测基准数据集**
 
@@ -11,7 +11,7 @@ DeepMind 维护的 Perception Test 基准仓库：提供真实世界视频数据
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

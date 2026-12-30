@@ -1,6 +1,6 @@
 # SciML/DeepEquilibriumNetworks.jl
 
-⭐ 59 · Julia · MIT · 推送 2026-12-27 · [GitHub](https://github.com/SciML/DeepEquilibriumNetworks.jl) · [官网](https://docs.sciml.ai/DeepEquilibriumNetworks/stable/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Julia 深度平衡网络库：高效训练与推理无限深神经网络**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

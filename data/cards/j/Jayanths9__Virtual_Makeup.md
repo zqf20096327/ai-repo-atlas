@@ -1,6 +1,6 @@
 # Jayanths9/Virtual_Makeup
 
-⭐ 66 · Python · 推送 2026-09-14 · [GitHub](https://github.com/Jayanths9/Virtual_Makeup) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给人脸图像/摄像头实时添加虚拟彩妆的桌面应用与脚本**
 

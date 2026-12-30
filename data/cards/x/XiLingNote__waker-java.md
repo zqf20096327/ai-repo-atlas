@@ -1,6 +1,6 @@
 # XiLingNote/waker-java
 
-⭐ 7 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/XiLingNote/waker-java) · 组织维护 · 中文 README
+⭐ 16 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/XiLingNote/waker-java) · 组织维护 · 中文 README
 
 **面向企业的主动式数字员工平台：值守、审批与协同**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "XiLingNote/waker-java 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 6 --> 17
+    line [7, 16]
 ```
 
-2026-12-28 7 → 2026-12-29 7（+0）
+2026-12-28 7 → 2026-12-30 16（+9）
 
 
 ---

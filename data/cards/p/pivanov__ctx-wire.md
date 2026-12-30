@@ -1,6 +1,6 @@
 # pivanov/ctx-wire
 
-⭐ 96 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/pivanov/ctx-wire) · [官网](https://www.ctx-wire.dev/) · 组织维护
+⭐ 95 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/pivanov/ctx-wire) · [官网](https://www.ctx-wire.dev/) · 组织维护
 
 **为 AI coding agent 压缩命令输出的 CLI 过滤器工具**
 
@@ -45,12 +45,12 @@ ctx-wire 作为 agent 与 shell 之间的中间层运行：用声明式 TOML 过
 ```mermaid
 xychart-beta
     title "pivanov/ctx-wire 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
     y-axis "stars" 94 --> 97
-    line [95, 96, 96]
+    line [95, 96, 95]
 ```
 
-2026-11-30 95 → 2026-12-29 96（+1）
+2026-12-01 95 → 2026-12-30 95（+0）
 
 
 ---

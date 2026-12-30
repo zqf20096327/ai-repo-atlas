@@ -1,6 +1,6 @@
 # GenseeAI/gensee-crate
 
-⭐ 125 · Rust · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/GenseeAI/gensee-crate) · [官网](https://crate-docs.gensee.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自主 AI agent 的安全与控制层：策略约束、审查与恢复**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

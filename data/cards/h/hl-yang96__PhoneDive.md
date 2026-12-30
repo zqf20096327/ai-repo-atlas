@@ -1,6 +1,6 @@
 # hl-yang96/PhoneDive
 
-⭐ 4 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hl-yang96/PhoneDive) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hl-yang96/PhoneDive) · 个人维护 · 中文 README
 
 **从 Mac 以流式语音与视觉控制 Android 手机的 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hl-yang96/PhoneDive 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 7]
 ```
 
-2026-12-26 3 → 2026-12-29 4（+1）
+2026-12-26 3 → 2026-12-30 7（+4）
 
 
 ---

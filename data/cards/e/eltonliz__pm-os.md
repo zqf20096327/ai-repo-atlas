@@ -1,6 +1,6 @@
 # eltonliz/pm-os
 
-⭐ 6 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/eltonliz/pm-os) · [官网](https://eltonliz.github.io/pm-os/) · 个人维护 · 中文 README
+⭐ 7 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/eltonliz/pm-os) · [官网](https://eltonliz.github.io/pm-os/) · 个人维护 · 中文 README
 
 **给产品经理的 Spec-IR 驱动 AI 工作流插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eltonliz/pm-os 星数(近 5 点)"
-    x-axis ["2026-12-23", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 6, 7]
 ```
 
-2026-12-23 3 → 2026-12-29 6（+3）
+2026-12-23 3 → 2026-12-30 7（+4）
 
 
 ---

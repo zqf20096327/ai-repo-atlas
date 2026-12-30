@@ -1,6 +1,6 @@
 # amzn/pecos
 
-⭐ 560 · Python · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/amzn/pecos) · [官网](https://libpecos.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **大规模输出空间的机器学习框架：极端多标签分类/排序与 ANN 检索**
 
@@ -11,7 +11,7 @@ Amazon 开源的模块化机器学习框架，面向巨大输出空间问题：X
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

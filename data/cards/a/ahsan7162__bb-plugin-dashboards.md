@@ -1,6 +1,6 @@
 # ahsan7162/bb-plugin-dashboards
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ahsan7162/bb-plugin-dashboards) · [官网](https://muhammad-ahsan-dev.vercel.app/products/bb-dashboards) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ahsan7162/bb-plugin-dashboards) · [官网](https://muhammad-ahsan-dev.vercel.app/products/bb-dashboards) · 个人维护
 
 **bb 插件：让 agent 按提示生成可保留、可交互的面板**
 
@@ -46,12 +46,12 @@ bb 的一个插件，用户在任意线程中用提示词请求面板、报告�
 ```mermaid
 xychart-beta
     title "ahsan7162/bb-plugin-dashboards 星数(近 7 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-23", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 4 --> 11
-    line [5, 6, 7, 8, 9, 10, 10]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-23", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 4 --> 12
+    line [5, 6, 7, 8, 9, 10, 11]
 ```
 
-2026-12-09 5 → 2026-12-29 10（+5）
+2026-12-09 5 → 2026-12-30 11（+6）
 
 
 ---

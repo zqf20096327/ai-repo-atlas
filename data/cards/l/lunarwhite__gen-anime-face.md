@@ -1,6 +1,6 @@
 # lunarwhite/gen-anime-face
 
-⭐ 11 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/lunarwhite/gen-anime-face) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于 GAN 的二次元人脸生成训练项目（Keras/TensorFlow）**
 
@@ -11,7 +11,7 @@ NTU MLDS 课程的 GAN 实践项目：使用李宏毅老师提供的二次元人
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

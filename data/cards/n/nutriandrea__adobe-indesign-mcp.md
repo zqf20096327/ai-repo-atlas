@@ -1,6 +1,6 @@
 # nutriandrea/adobe-indesign-mcp
 
-⭐ 75 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/nutriandrea/adobe-indesign-mcp) · [官网](https://github.com/nutriandrea/adobe-indesign-mcp) · 个人维护
+⭐ 76 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/nutriandrea/adobe-indesign-mcp) · [官网](https://github.com/nutriandrea/adobe-indesign-mcp) · 个人维护
 
 **让 AI agent 通过 MCP 控制 Adobe InDesign 排版文档**
 
@@ -46,12 +46,12 @@ Node.js 编写的 MCP 服务器，将 InDesign 操作封装为 199 个工具、3
 ```mermaid
 xychart-beta
     title "nutriandrea/adobe-indesign-mcp 星数(近 14 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 52 --> 77
-    line [54, 57, 59, 62, 63, 65, 66, 68, 69, 72, 73, 74, 75, 75]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 52 --> 78
+    line [54, 57, 59, 62, 63, 65, 66, 68, 69, 72, 73, 74, 75, 76]
 ```
 
-2026-11-30 54 → 2026-12-29 75（+21）
+2026-12-01 54 → 2026-12-30 76（+22）
 
 
 ---

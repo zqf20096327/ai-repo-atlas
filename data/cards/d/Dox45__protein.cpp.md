@@ -1,6 +1,6 @@
 # Dox45/protein.cpp
 
-⭐ 10 · C · 推送 2026-06-11 · [GitHub](https://github.com/Dox45/protein.cpp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ESMC 蛋白质语言模型的 C++ 本地推理引擎**
 

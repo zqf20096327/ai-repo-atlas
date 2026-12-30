@@ -1,6 +1,6 @@
 # Azure-Samples/mcp-agent-langchainjs
 
-⭐ 210 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Azure-Samples/mcp-agent-langchainjs) · 组织维护
+⭐ 210 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Azure-Samples/mcp-agent-langchainjs) · 组织维护
 
 **用 LangChain.js 和 MCP 构建汉堡点餐 AI agent 的 Azure 示例工程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Azure-Samples/mcp-agent-langchainjs 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-10", "2026-12-20", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-20", "2026-12-25", "2026-12-30"]
     y-axis "stars" 204 --> 211
     line [205, 207, 208, 209, 210, 210]
 ```
 
-2026-11-30 205 → 2026-12-29 210（+5）
+2026-12-01 205 → 2026-12-30 210（+5）
 
 
 ---

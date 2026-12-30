@@ -1,6 +1,6 @@
 # taf-society/caretForecast
 
-⭐ 30 · R · GPL-3.0 · 推送 2026-01-31 · [GitHub](https://github.com/taf-society/caretForecast) · [官网](https://taf-society.github.io/caretForecast) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 包：用 caret 机器学习模型做时间序列预测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # google-deepmind/bagz
 
-⭐ 72 · C++ · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/google-deepmind/bagz) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者：存储序列化记录序列的 Bagz 文件格式与 Python 读写库**
 
@@ -11,7 +11,7 @@ Bagz 是一种存储字节记录（通常为序列化 protocol buffer）序列�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

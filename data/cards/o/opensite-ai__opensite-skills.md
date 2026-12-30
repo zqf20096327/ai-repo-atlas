@@ -1,6 +1,6 @@
 # opensite-ai/opensite-skills
 
-⭐ 15 · Python · 推送 2026-12-03 · [GitHub](https://github.com/opensite-ai/opensite-skills) · [官网](https://opensite.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为多平台 AI 编程 agent 提供同步技能库与持久记忆**
 

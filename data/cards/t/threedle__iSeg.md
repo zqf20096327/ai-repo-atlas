@@ -1,6 +1,6 @@
 # threedle/iSeg
 
-⭐ 39 · Jupyter Notebook · MIT · 推送 2026-05-28 · [GitHub](https://github.com/threedle/iSeg) · [官网](https://threedle.github.io/iSeg/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向研究者：基于用户点击的交互式 3D 形状分割方法**
 
@@ -11,7 +11,7 @@ SIGGRAPH 论文配套的 3D 分割研究代码：用户直接在形状表面点�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

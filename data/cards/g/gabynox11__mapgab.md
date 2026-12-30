@@ -1,6 +1,6 @@
 # gabynox11/mapgab
 
-⭐ 6 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/gabynox11/mapgab) · 个人维护
+⭐ 6 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/gabynox11/mapgab) · 个人维护
 
 **面向 ECU 调校人员的本地 AI 发动机地图分析工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gabynox11/mapgab 星数(近 5 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-21", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-21", "2026-12-25", "2026-12-30"]
     y-axis "stars" 2 --> 7
     line [3, 4, 5, 6, 6]
 ```
 
-2026-12-09 3 → 2026-12-29 6（+3）
+2026-12-09 3 → 2026-12-30 6（+3）
 
 
 ---

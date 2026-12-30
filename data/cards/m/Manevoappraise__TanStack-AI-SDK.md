@@ -1,6 +1,6 @@
 # Manevoappraise/TanStack-AI-SDK
 
-⭐ 75 · 推送 2026-12-22 · [GitHub](https://github.com/Manevoappraise/TanStack-AI-SDK) · 组织维护
+⭐ 73 · 推送 2026-12-22 · [GitHub](https://github.com/Manevoappraise/TanStack-AI-SDK) · 组织维护
 
 **给 TypeScript 开发者的类型安全、可切换供应商的流式 AI 应用 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Manevoappraise/TanStack-AI-SDK 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 71 --> 120
-    line [116, 75, 75]
+    x-axis ["2026-12-10", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 69 --> 120
+    line [116, 75, 73]
 ```
 
-2026-12-10 116 → 2026-12-29 75（-41）
+2026-12-10 116 → 2026-12-30 73（-43）
 
 
 ---

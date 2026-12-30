@@ -1,6 +1,6 @@
 # microsoft/thinkingbox
 
-⭐ 126 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/microsoft/thinkingbox) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **微软的 MCP 工具 agent 评测框架，用于离线训练数据生成与 RL 训练**
 
@@ -11,7 +11,7 @@ ThinkingBox 是微软开源的框架，将工具定义为 MCP 服务器（含 mo
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

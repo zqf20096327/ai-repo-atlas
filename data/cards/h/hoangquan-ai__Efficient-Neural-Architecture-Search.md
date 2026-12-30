@@ -1,6 +1,6 @@
 # hoangquan-ai/Efficient-Neural-Architecture-Search
 
-⭐ 4 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/hoangquan-ai/Efficient-Neural-Architecture-Search) · [官网](https://arxiv.org/abs/1802.03268) · 个人维护 · 中文 README
+⭐ 5 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/hoangquan-ai/Efficient-Neural-Architecture-Search) · [官网](https://arxiv.org/abs/1802.03268) · 个人维护 · 中文 README
 
 **ENAS 论文的 PyTorch 复现实现与 10 讲教学笔记本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hoangquan-ai/Efficient-Neural-Architecture-Search 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-25", "2026-12-30"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-25 4 → 2026-12-29 4（+0）
+2026-12-25 4 → 2026-12-30 5（+1）
 
 
 ---

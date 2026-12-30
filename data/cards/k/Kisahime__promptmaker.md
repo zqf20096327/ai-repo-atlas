@@ -1,6 +1,6 @@
 # Kisahime/promptmaker
 
-⭐ 14 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Kisahime/promptmaker) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地桌面提示词工作室：生成适配各图像模型的 prompt 并直接出图/出视频**
 
@@ -11,7 +11,7 @@ Windows 桌面应用，用户用自然语言描述想法或从约 800 个预设�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # render-examples/fastai-v3
 
-⭐ 222 · Python · 推送 2026-12-21 · [GitHub](https://github.com/render-examples/fastai-v3) · [官网](https://render.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 Render 上部署 fast.ai 模型的起始模板应用**
 

@@ -1,6 +1,6 @@
 # CCP-NC/soprano
 
-⭐ 13 · Python · LGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/CCP-NC/soprano) · [官网](https://ccp-nc.github.io/soprano/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **供晶体学科研人员批量生成、处理和分析晶体结构数据的 Python 库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | LGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

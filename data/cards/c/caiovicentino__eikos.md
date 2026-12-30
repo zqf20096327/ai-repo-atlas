@@ -1,6 +1,6 @@
 # caiovicentino/eikos
 
-⭐ 45 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/caiovicentino/eikos) · [官网](https://huggingface.co/caiovicentino1) · 个人维护
+⭐ 46 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/caiovicentino/eikos) · [官网](https://huggingface.co/caiovicentino1) · 个人维护
 
 **面向金融与交易的校准单次类型化决策开源模型（4B/27B）**
 
@@ -47,12 +47,12 @@ Eikos 是 MIT 许可的开放类型化决策模型家族，含 4B 与 27B 两档
 ```mermaid
 xychart-beta
     title "caiovicentino/eikos 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
-    y-axis "stars" 43 --> 46
-    line [44, 45, 45]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
+    y-axis "stars" 43 --> 47
+    line [44, 45, 46]
 ```
 
-2026-11-30 44 → 2026-12-29 45（+1）
+2026-12-01 44 → 2026-12-30 46（+2）
 
 
 ---

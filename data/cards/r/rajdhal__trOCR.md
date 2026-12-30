@@ -1,6 +1,6 @@
 # rajdhal/trOCR
 
-⭐ 14 · Python · 推送 2026-02-01 · [GitHub](https://github.com/rajdhal/trOCR) · [官网](https://ai.rajand.xyz/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **温莎大学签到表姓名识别：trOCR+YOLO 的手写文本识别应用**
 

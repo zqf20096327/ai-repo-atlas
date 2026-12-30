@@ -1,6 +1,6 @@
 # MaherNedjmou/phD-AI-guide
 
-⭐ 7 · 推送 2026-12-22 · [GitHub](https://github.com/MaherNedjmou/phD-AI-guide) · 个人维护
+⭐ 8 · 推送 2026-12-22 · [GitHub](https://github.com/MaherNedjmou/phD-AI-guide) · 个人维护
 
 **阿尔及利亚人工智能博士入学考试的复习指南：算法 + 机器学习 + 深度学习**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MaherNedjmou/phD-AI-guide 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 2 --> 8
-    line [3, 5, 7, 7]
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 2 --> 9
+    line [3, 5, 7, 8]
 ```
 
-2026-12-21 3 → 2026-12-29 7（+4）
+2026-12-21 3 → 2026-12-30 8（+5）
 
 
 ---

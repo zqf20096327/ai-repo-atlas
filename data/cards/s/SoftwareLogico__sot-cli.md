@@ -47,12 +47,12 @@ Python 编写的终端 AI 助手/agent 工具，围绕 Source of Truth（SoT）�
 ```mermaid
 xychart-beta
     title "SoftwareLogico/sot-cli 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-30 40（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # AllanLotta/earpiece
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/AllanLotta/earpiece) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AllanLotta/earpiece) · 个人维护
 
 **给 Mac 通话用户的实时转录与答案提示工具**
 
@@ -45,12 +45,12 @@ macOS 菜单栏应用：监听麦克风与系统音频，在设备端完成语�
 ```mermaid
 xychart-beta
     title "AllanLotta/earpiece 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-29 3（+0）
+2026-12-01 3 → 2026-12-30 3（+0）
 
 
 ---

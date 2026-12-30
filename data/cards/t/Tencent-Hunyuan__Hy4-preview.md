@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hy4-preview
 
-⭐ 463 · Python · NOASSERTION · 推送 2026-08-28 · [GitHub](https://github.com/Tencent-Hunyuan/Hy4-preview) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **腾讯混元团队的 770B MoE 旗舰大模型（49B 激活）**
 
@@ -11,7 +11,7 @@ Hy4 preview 是腾讯混元团队开源的 Mixture-of-Experts 大语言模型：
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # TfTHacker/obsidian-ai-templater
 
-⭐ 83 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/TfTHacker/obsidian-ai-templater) · [官网](https://tfthacker.com/AIT) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Obsidian Templater 模板添加 LLM 对话命令的插件**
 
@@ -11,7 +11,7 @@ Obsidian 插件，扩展 Templater 使模板内可调用大语言模型：通过
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

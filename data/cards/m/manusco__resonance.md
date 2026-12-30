@@ -1,6 +1,6 @@
 # manusco/resonance
 
-⭐ 39 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/manusco/resonance) · 组织维护
+⭐ 39 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/manusco/resonance) · 组织维护
 
 **面向编码 Agent 的跨工具技能库与斜杠命令系统**
 
@@ -45,12 +45,12 @@ Resonance 是一套可放入任意项目的 AI agent 技能库，将通用编码
 ```mermaid
 xychart-beta
     title "manusco/resonance 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-30"]
     y-axis "stars" 38 --> 41
     line [40, 39, 39]
 ```
 
-2026-11-30 40 → 2026-12-29 39（-1）
+2026-12-01 40 → 2026-12-30 39（-1）
 
 
 ---

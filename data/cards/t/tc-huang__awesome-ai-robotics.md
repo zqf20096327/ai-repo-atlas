@@ -1,6 +1,6 @@
 # tc-huang/awesome-ai-robotics
 
-⭐ 15 · 推送 2026-11-06 · [GitHub](https://github.com/tc-huang/awesome-ai-robotics) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 机器人学习资源清单：论文、库与教程策展**
 

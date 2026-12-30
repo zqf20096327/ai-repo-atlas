@@ -1,6 +1,6 @@
 # ayse1847/cherry-audio-six-voice-poly
 
-⭐ 433 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ayse1847/cherry-audio-six-voice-poly) · [官网](https://ayse1847.github.io/cherry-audio-six-voice-poly/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Windows 音乐人的模拟复音合成器插件参考页**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

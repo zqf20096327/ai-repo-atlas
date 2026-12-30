@@ -1,6 +1,6 @@
 # NVIDIA/TensorRT
 
-⭐ 13,556 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/NVIDIA/TensorRT) · [官网](https://developer.nvidia.com/tensorrt) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **NVIDIA GPU 上的深度学习推理加速 SDK 开源组件**
 
@@ -11,7 +11,7 @@ NVIDIA TensorRT 的开源仓库，包含 TensorRT 的 OSS 组件：插件源码�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

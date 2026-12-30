@@ -1,6 +1,6 @@
 # JulesBelveze/bert-squeeze
 
-⭐ 85 · Python · 推送 2026-11-25 · [GitHub](https://github.com/JulesBelveze/bert-squeeze) · [官网](https://julesbelveze.github.io/bert-squeeze/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 NLP 开发者的 Transformer 压缩工具库：蒸馏/剪枝/量化/早退**
 

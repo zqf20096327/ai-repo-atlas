@@ -1,6 +1,6 @@
 # weaviate/structured-rag
 
-⭐ 120 · Jupyter Notebook · 推送 2026-04-27 · [GitHub](https://github.com/weaviate/structured-rag) · [官网](https://arxiv.org/abs/2408.11061) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **评测 LLM 在 RAG 任务中遵循 JSON 格式指令能力的基准**
 

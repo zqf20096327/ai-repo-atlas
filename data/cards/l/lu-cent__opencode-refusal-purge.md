@@ -1,6 +1,6 @@
 # lu-cent/opencode-refusal-purge
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lu-cent/opencode-refusal-purge) · 个人维护 · 中文 README
+⭐ 9 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lu-cent/opencode-refusal-purge) · [官网](https://opencode.im/plugin/opencode-refusal-purge) · 个人维护 · 中文 README
 
 **OpenCode V2 插件：清洗拒绝话术并注入工作契约**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lu-cent/opencode-refusal-purge 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 8
-    line [4, 6, 7, 7]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 10
+    line [4, 6, 7, 9]
 ```
 
-2026-12-26 4 → 2026-12-29 7（+3）
+2026-12-26 4 → 2026-12-30 9（+5）
 
 
 ---

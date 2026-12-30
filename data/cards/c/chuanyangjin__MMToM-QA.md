@@ -1,6 +1,6 @@
 # chuanyangjin/MMToM-QA
 
-⭐ 160 · Python · Apache-2.0 · 推送 2026-06-28 · [GitHub](https://github.com/chuanyangjin/MMToM-QA) · [官网](https://arxiv.org/abs/2401.08743) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多模态心智理论问答基准与 BIP-ALM 方法实现（ACL 2024）**
 
@@ -11,7 +11,7 @@ ACL 2024 杰出论文 MMToM-QA 的官方代码库，包含两部分：BIP-ALM �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

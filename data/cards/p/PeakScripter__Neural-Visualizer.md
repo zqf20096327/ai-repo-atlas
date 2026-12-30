@@ -1,6 +1,6 @@
 # PeakScripter/Neural-Visualizer
 
-⭐ 17 · TypeScript · GPL-3.0 · 推送 2026-04-26 · [GitHub](https://github.com/PeakScripter/Neural-Visualizer) · [官网](https://neural-visualizer-ruby.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在浏览器中构建、训练并可视化神经网络的教学 Web 应用**
 
@@ -11,7 +11,7 @@ React + FastAPI 架构的交互式深度学习可视化 Web 应用：支持搭�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # deeppavlov/AutoIntent
 
-⭐ 55 · Python · Apache-2.0 · 推送 2026-09-18 · [GitHub](https://github.com/deeppavlov/AutoIntent) · [官网](https://deeppavlov.github.io/AutoIntent/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **意图分类的 AutoML 库：自动配置文本分类流水线**
 
@@ -11,7 +11,7 @@ DeepPavlov 团队维护的开源工具，面向任务型对话系统中的意图
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

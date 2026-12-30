@@ -1,6 +1,6 @@
 # pion/mediadevices
 
-⭐ 652 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/pion/mediadevices) · [官网](https://pion.ly/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Go 的 MediaDevices API 实现：访问摄像头/麦克风/屏幕并编码**
 
@@ -11,7 +11,7 @@ Pion 生态的 Go 库，实现浏览器 MediaDevices API，提供对摄像头、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

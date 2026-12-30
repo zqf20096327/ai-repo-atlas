@@ -1,6 +1,6 @@
 # omaroubari/payloadcms-visual-editor
 
-⭐ 23 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/omaroubari/payloadcms-visual-editor) · 个人维护
+⭐ 24 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/omaroubari/payloadcms-visual-editor) · 个人维护
 
 **让内容编辑者在页面原位编辑 Payload CMS 内容并标注反馈的插件**
 
@@ -46,12 +46,12 @@ Payload CMS 插件，消除前端与后台面板之间的往返：编辑者在�
 ```mermaid
 xychart-beta
     title "omaroubari/payloadcms-visual-editor 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 17 --> 24
-    line [18, 19, 20, 21, 22, 23, 23]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 17 --> 25
+    line [18, 19, 20, 21, 22, 23, 24]
 ```
 
-2026-11-30 18 → 2026-12-29 23（+5）
+2026-12-01 18 → 2026-12-30 24（+6）
 
 
 ---

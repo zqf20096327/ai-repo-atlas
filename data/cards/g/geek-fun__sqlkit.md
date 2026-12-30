@@ -1,6 +1,6 @@
 # geek-fun/sqlkit
 
-⭐ 220 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/geek-fun/sqlkit) · [官网](https://www.geekfun.club/products/sqlkit/) · 组织维护 · 中文 README
+⭐ 221 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/geek-fun/sqlkit) · [官网](https://www.geekfun.club/products/sqlkit/) · 组织维护 · 中文 README
 
 **支持 70+ 数据库的桌面 SQL 客户端，内置 AI 助手与 MCP**
 
@@ -47,12 +47,12 @@ GEEKFUN 开源的跨平台桌面 SQL 客户端，基于 Rust 与 Tauri v2，提�
 ```mermaid
 xychart-beta
     title "geek-fun/sqlkit 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-30"]
     y-axis "stars" 211 --> 326
-    line [311, 312, 314, 315, 317, 258, 257, 224, 220, 220]
+    line [311, 312, 314, 315, 317, 258, 257, 224, 220, 221]
 ```
 
-2026-11-30 311 → 2026-12-29 220（-91）
+2026-12-01 311 → 2026-12-30 221（-90）
 
 
 ---

@@ -1,6 +1,6 @@
 # Inozem/llm_api_adapter
 
-⭐ 26 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Inozem/llm_api_adapter) · [官网](https://llm-api-adapter.dev/) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Inozem/llm_api_adapter) · [官网](https://llm-api-adapter.dev/) · 个人维护
 
 **面向开发者的多 LLM 提供商统一 Python SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Inozem/llm_api_adapter 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-12-23", "2026-12-30"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-12-23 26 → 2026-12-29 26（+0）
+2026-12-23 26 → 2026-12-30 27（+1）
 
 
 ---

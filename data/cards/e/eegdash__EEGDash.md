@@ -1,6 +1,6 @@
 # eegdash/EEGDash
 
-⭐ 99 · Python · BSD-3-Clause · 推送 2026-12-26 · [GitHub](https://github.com/eegdash/EEGDash) · [官网](http://eegdash.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向脑电研究者的 950+ 数据集目录与 PyTorch 加载库**
 
@@ -11,7 +11,7 @@ EEG-Dash 是一个数据共享档案与 Python 库：索引来自 OpenNeuro、NE
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

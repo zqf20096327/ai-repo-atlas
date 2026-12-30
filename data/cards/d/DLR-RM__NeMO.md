@@ -1,6 +1,6 @@
 # DLR-RM/NeMO
 
-⭐ 45 · Python · MIT · 推送 2026-07-21 · [GitHub](https://github.com/DLR-RM/NeMO) · [官网](https://sebastian-jung.github.io/nemo/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **少样本感知研究库：从图像生成神经记忆对象做分割/检测/6DoF位姿估计**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

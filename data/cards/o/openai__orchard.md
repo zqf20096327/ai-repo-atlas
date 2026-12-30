@@ -1,6 +1,6 @@
 # openai/orchard
 
-⭐ 661 · Go · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/openai/orchard) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Apple Silicon 集群上编排 Tart 虚拟机的系统**
 
@@ -11,7 +11,7 @@ OpenAI 维护的 Tart 虚拟机编排系统：将多台裸机 Apple Silicon 机�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

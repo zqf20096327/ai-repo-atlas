@@ -1,6 +1,6 @@
 # dimitris1pana/nlp_lab_unipi
 
-⭐ 11 · Jupyter Notebook · 推送 2026-05-22 · [GitHub](https://github.com/dimitris1pana/nlp_lab_unipi) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **皮雷埃夫斯大学 NLP 课程的教学代码仓库**
 

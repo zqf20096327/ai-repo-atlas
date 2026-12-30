@@ -1,6 +1,6 @@
 # neurons-me/this.DOM
 
-⭐ 59 · HTML · MIT · 推送 2026-04-17 · [GitHub](https://github.com/neurons-me/this.DOM) · [官网](https://neurons-me.github.io/this.DOM/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **网页 DOM 标准化处理库，为 neurons.me 生态输出结构化数据**
 
@@ -11,7 +11,7 @@ this.DOM 是 neurons.me 生态中的数据格式化工具：读取完整网页�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

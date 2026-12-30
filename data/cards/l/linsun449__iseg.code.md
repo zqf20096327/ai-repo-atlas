@@ -1,6 +1,6 @@
 # linsun449/iseg.code
 
-⭐ 42 · Python · 推送 2026-05-25 · [GitHub](https://github.com/linsun449/iseg.code) · [官网](https://linsun449.github.io/iSeg/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于 Stable Diffusion 自注意力的免训练图像分割框架**
 

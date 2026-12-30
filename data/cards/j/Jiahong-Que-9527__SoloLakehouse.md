@@ -1,6 +1,6 @@
 # Jiahong-Que-9527/SoloLakehouse
 
-⭐ 70 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Jiahong-Que-9527/SoloLakehouse) · [官网](https://github.com/Jiahong-Que-9527) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人数据与 AI 平台参考实现：六个从采集到交付的项目组合**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

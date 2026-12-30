@@ -1,6 +1,6 @@
 # MunzirH/Applications-of-Physics-Informed-Machine-Learning
 
-⭐ 12 · Python · 推送 2026-04-29 · [GitHub](https://github.com/MunzirH/Applications-of-Physics-Informed-Machine-Learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **SINDy 稀疏识别非线性动力学方程的 Python 实现：从数据恢复控制方程**
 

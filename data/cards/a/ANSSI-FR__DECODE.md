@@ -1,6 +1,6 @@
 # ANSSI-FR/DECODE
 
-⭐ 19 · Python · BSD-3-Clause · 推送 2026-03-07 · [GitHub](https://github.com/ANSSI-FR/DECODE) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 DFIR-ORC 数据检测 Windows PE 文件异常的取证工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

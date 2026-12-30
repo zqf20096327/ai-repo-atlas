@@ -1,6 +1,6 @@
 # rtemis-org/rtemis
 
-⭐ 150 · R · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/rtemis-org/rtemis) · [官网](https://docs.rtemis.org/r/ml) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 语言机器学习与可视化工具包，Schema 驱动建模流程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

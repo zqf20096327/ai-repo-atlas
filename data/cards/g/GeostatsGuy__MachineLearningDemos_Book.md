@@ -1,6 +1,6 @@
 # GeostatsGuy/MachineLearningDemos_Book
 
-⭐ 46 · Jupyter Notebook · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/GeostatsGuy/MachineLearningDemos_Book) · [官网](https://geostatsguy.github.io/MachineLearningDemos_Book) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **免费在线电子书：Python 应用机器学习实战指南（含代码）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

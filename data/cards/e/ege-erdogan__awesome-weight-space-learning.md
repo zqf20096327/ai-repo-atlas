@@ -1,6 +1,6 @@
 # ege-erdogan/awesome-weight-space-learning
 
-⭐ 44 · 推送 2026-01-16 · [GitHub](https://github.com/ege-erdogan/awesome-weight-space-learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **权重空间学习论文清单：面向ML研究者汇集领域文献**
 

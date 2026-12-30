@@ -1,6 +1,6 @@
 # omnirexflora-labs/omnicoreagent
 
-⭐ 256 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/omnirexflora-labs/omnicoreagent) · [官网](https://docs-omnicoreagent.omnirexfloralabs.com/) · 组织维护
+⭐ 256 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/omnirexflora-labs/omnicoreagent) · [官网](https://docs-omnicoreagent.omnirexfloralabs.com/) · 组织维护
 
 **面向无人值守 agent 的 Python 运行时：策略检查+断点恢复**
 
@@ -47,12 +47,12 @@ OmniCoreAgent 是一个 Python agent 运行时，为无人值守运行的 agent 
 ```mermaid
 xychart-beta
     title "omnirexflora-labs/omnicoreagent 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-26", "2026-12-30"]
     y-axis "stars" 253 --> 257
     line [254, 255, 256, 256]
 ```
 
-2026-11-30 254 → 2026-12-29 256（+2）
+2026-12-01 254 → 2026-12-30 256（+2）
 
 
 ---

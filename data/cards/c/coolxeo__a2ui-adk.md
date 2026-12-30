@@ -1,6 +1,6 @@
 # coolxeo/a2ui-adk
 
-⭐ 11 · 推送 2026-03-07 · [GitHub](https://github.com/coolxeo/a2ui-adk) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 AI 编码代理的技能：构建带 A2UI 声明式 UI 的 Google ADK agent**
 

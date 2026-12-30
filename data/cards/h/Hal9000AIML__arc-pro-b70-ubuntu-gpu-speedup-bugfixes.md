@@ -1,6 +1,6 @@
 # Hal9000AIML/arc-pro-b70-ubuntu-gpu-speedup-bugfixes
 
-⭐ 28 · Python · Unlicense · 推送 2026-05-10 · [GitHub](https://github.com/Hal9000AIML/arc-pro-b70-ubuntu-gpu-speedup-bugfixes) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Intel Arc Pro B70 上 llama.cpp 本地 LLM 推理的调优补丁与配置套件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Unlicense |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

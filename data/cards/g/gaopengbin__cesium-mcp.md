@@ -1,6 +1,6 @@
 # gaopengbin/cesium-mcp
 
-⭐ 157 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/gaopengbin/cesium-mcp) · [官网](https://gaopengbin.github.io/cesium-mcp/) · 个人维护 · 中文 README
+⭐ 158 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gaopengbin/cesium-mcp) · [官网](https://gaopengbin.github.io/cesium-mcp/) · 个人维护 · 中文 README
 
 **让 AI 通过 MCP/WebMCP/函数调用控制 CesiumJS 三维地图的运行时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gaopengbin/cesium-mcp 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-09", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 153 --> 158
-    line [154, 155, 156, 157, 157]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-09", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 153 --> 159
+    line [154, 155, 156, 157, 158]
 ```
 
-2026-11-30 154 → 2026-12-29 157（+3）
+2026-12-01 154 → 2026-12-30 158（+4）
 
 
 ---

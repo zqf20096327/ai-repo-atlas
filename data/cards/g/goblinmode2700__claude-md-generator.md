@@ -1,6 +1,6 @@
 # goblinmode2700/claude-md-generator
 
-⭐ 10 · 推送 2026-03-12 · [GitHub](https://github.com/goblinmode2700/claude-md-generator) · [官网](https://necessitaslabs.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **GitHub Action：为 Claude Code 项目自动生成 CLAUDE.md 治理文件**
 

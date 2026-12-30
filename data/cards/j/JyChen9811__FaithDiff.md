@@ -1,6 +1,6 @@
 # JyChen9811/FaithDiff
 
-⭐ 276 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/JyChen9811/FaithDiff) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向老照片/胶片等真实退化的扩散模型图像超分与修复库**
 
@@ -11,7 +11,7 @@ CVPR 2025 论文 FaithDiff 的官方实现，利用扩散先验做忠实图像�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

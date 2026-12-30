@@ -1,6 +1,6 @@
 # awwaiid/ghostwriter
 
-⭐ 576 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/awwaiid/ghostwriter) · 个人维护
+⭐ 577 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/awwaiid/ghostwriter) · 个人维护
 
 **把 reMarkable2 电纸书变成视觉大模型的书写交互界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "awwaiid/ghostwriter 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-09", "2026-12-15", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 572 --> 577
-    line [573, 574, 576, 575, 576, 576]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-15", "2026-12-16", "2026-12-30"]
+    y-axis "stars" 572 --> 578
+    line [573, 574, 576, 575, 576, 577]
 ```
 
-2026-11-30 573 → 2026-12-29 576（+3）
+2026-12-01 573 → 2026-12-30 577（+4）
 
 
 ---

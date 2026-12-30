@@ -1,6 +1,6 @@
 # alephpi/Texo-web
 
-⭐ 68 · Vue · AGPL-3.0 · 推送 2026-09-18 · [GitHub](https://github.com/alephpi/Texo-web) · [官网](https://texocr.netlify.app) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在浏览器中运行 20M 参数 LaTeX OCR 模型的 Web 应用**
 
@@ -11,7 +11,7 @@ Texo-web 是 Texo LaTeX 公式识别模型的前端 Web 应用，基于 Nuxt 与
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

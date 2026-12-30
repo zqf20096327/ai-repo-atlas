@@ -1,6 +1,6 @@
 # senara-solutions/mika
 
-⭐ 17 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/senara-solutions/mika) · [官网](https://getmika.ai) · 组织维护
+⭐ 17 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/senara-solutions/mika) · [官网](https://getmika.ai) · 组织维护
 
 **自托管 AI 执行助理：记住承诺、主动跟进并编排 agent 团队**
 
@@ -45,12 +45,12 @@ Rust 编写的对话式 AI 助理，本地优先：记录用户告知的信息�
 ```mermaid
 xychart-beta
     title "senara-solutions/mika 星数(近 8 点)"
-    x-axis ["2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-30"]
     y-axis "stars" 9 --> 18
     line [10, 11, 12, 13, 14, 15, 17, 17]
 ```
 
-2026-12-18 10 → 2026-12-29 17（+7）
+2026-12-18 10 → 2026-12-30 17（+7）
 
 
 ---

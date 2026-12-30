@@ -1,6 +1,6 @@
 # 1mckw/Comfyui-Gelbooru
 
-⭐ 11 · Python · 推送 2026-06-28 · [GitHub](https://github.com/1mckw/Comfyui-Gelbooru) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 自定义节点：从 Gelbooru/Rule34 按标签抓取随机图片**
 

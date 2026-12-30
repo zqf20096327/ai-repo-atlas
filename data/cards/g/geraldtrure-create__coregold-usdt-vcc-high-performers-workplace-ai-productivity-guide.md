@@ -1,6 +1,6 @@
 # geraldtrure-create/coregold-usdt-vcc-high-performers-workplace-ai-productivity-guide
 
-⭐ 96 · 推送 2026-12-02 · [GitHub](https://github.com/geraldtrure-create/coregold-usdt-vcc-high-performers-workplace-ai-productivity-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 100 · 推送 2026-12-02 · [GitHub](https://github.com/geraldtrure-create/coregold-usdt-vcc-high-performers-workplace-ai-productivity-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向职场人的海外 AI 软件订阅虚拟卡支付指南**
 
@@ -45,12 +45,12 @@ README 是一篇中文推广性质的说明文章，主题为海外办公、写�
 ```mermaid
 xychart-beta
     title "geraldtrure-create/coregold-usdt-vcc-high-performers-workplace-ai-productivity-guide 星数(近 16 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 4 --> 105
-    line [12, 28, 35, 42, 41, 56, 76, 84, 82, 81, 82, 83, 92, 97, 96, 96]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 4 --> 108
+    line [12, 28, 35, 42, 41, 56, 76, 84, 82, 81, 82, 83, 92, 97, 96, 100]
 ```
 
-2026-12-03 12 → 2026-12-29 96（+84）
+2026-12-03 12 → 2026-12-30 100（+88）
 
 
 ---

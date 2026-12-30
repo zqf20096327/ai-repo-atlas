@@ -1,6 +1,6 @@
 # PritK99/ML-Toolbox
 
-⭐ 11 · Jupyter Notebook · 推送 2026-12-20 · [GitHub](https://github.com/PritK99/ML-Toolbox) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习算法学习仓库：从零实现经典算法与深度模型**
 

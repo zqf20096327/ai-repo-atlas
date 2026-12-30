@@ -1,6 +1,6 @@
 # ginuim/skill-base
 
-⭐ 122 · JavaScript · 推送 2026-11-23 · [GitHub](https://github.com/ginuim/skill-base) · [官网](https://skillbase.reaidea.com/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 AI 编码 agent 的私有 Skill 分发平台：发布/安装/更新/回滚**
 

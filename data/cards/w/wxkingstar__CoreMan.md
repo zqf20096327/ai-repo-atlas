@@ -1,6 +1,6 @@
 # wxkingstar/CoreMan
 
-⭐ 20 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/wxkingstar/CoreMan) · [官网](https://www.bilibili.com/video/BV1VcSYzxE7a/) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wxkingstar/CoreMan) · [官网](https://www.bilibili.com/video/BV1VcSYzxE7a/) · 个人维护 · 中文 README
 
 **把 AI 编码助手接入飞书/企微的自托管团队多 Agent 协作平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wxkingstar/CoreMan 星数(近 9 点)"
-    x-axis ["2026-10-18", "2026-10-24", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-10-18", "2026-10-24", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-27", "2026-12-30"]
     y-axis "stars" 2 --> 21
     line [3, 4, 13, 15, 16, 17, 19, 20, 20]
 ```
 
-2026-10-18 3 → 2026-12-29 20（+17）
+2026-10-18 3 → 2026-12-30 20（+17）
 
 
 ---

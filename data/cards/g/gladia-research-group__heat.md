@@ -1,6 +1,6 @@
 # gladia-research-group/heat
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-10-01 · [GitHub](https://github.com/gladia-research-group/heat) · [官网](https://arxiv.org/pdf/2609.01730) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **研究代码库：对加密 GPT-2/ViT/BERT 做同态加密感知微调训练**
 
@@ -11,7 +11,7 @@ HEAT 是论文《Faster Fully Homomorphic Inference via Approximations-Weights C
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

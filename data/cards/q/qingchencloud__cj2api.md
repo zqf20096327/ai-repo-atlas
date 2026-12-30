@@ -1,6 +1,6 @@
 # qingchencloud/cj2api
 
-⭐ 69 · TypeScript · MIT · 推送 2026-05-09 · [GitHub](https://github.com/qingchencloud/cj2api) · [官网](https://cj2api.qt.cool/) · 个人维护 · 中文 README
+⭐ 70 · TypeScript · MIT · 推送 2026-05-09 · [GitHub](https://github.com/qingchencloud/cj2api) · [官网](https://cj2api.qt.cool/) · 个人维护 · 中文 README
 
 **将 ChatJimmy 转为 OpenAI 兼容 API 的代理 Worker**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qingchencloud/cj2api 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 68 --> 70
-    line [69, 69]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 68 --> 71
+    line [69, 70]
 ```
 
-2026-11-30 69 → 2026-12-29 69（+0）
+2026-12-01 69 → 2026-12-30 70（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ritik5Prasad/agentic-ai
 
-⭐ 13 · Python · 推送 2026-06-20 · [GitHub](https://github.com/Ritik5Prasad/agentic-ai) · [官网](https://youtu.be/6lr2UNYNtlY) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多智能体协作的文档问答聊天系统（含课程式从零构建）**
 

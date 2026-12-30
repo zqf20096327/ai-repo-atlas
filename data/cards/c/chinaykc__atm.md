@@ -1,6 +1,6 @@
 # chinaykc/atm
 
-⭐ 12 · Go · MIT · 推送 2026-06-10 · [GitHub](https://github.com/chinaykc/atm) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **用 Markdown 运行手册组织多个 coding agent 工作流的 CLI**
 
@@ -11,7 +11,7 @@ ATM（Agent Task Markdown）定义一种 Markdown 运行手册格式与配套 Go
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

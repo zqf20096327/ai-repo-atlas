@@ -1,6 +1,6 @@
 # Picovoice/picollm
 
-⭐ 320 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Picovoice/picollm) · [官网](https://picovoice.ai/) · 组织维护
+⭐ 320 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Picovoice/picollm) · [官网](https://picovoice.ai/) · 组织维护
 
 **面向开发者的跨平台本地 LLM 推理 SDK（100% 离线生成）**
 
@@ -46,12 +46,12 @@ Picovoice 出品的本地 LLM 推理引擎 SDK，使用自研 picoLLM Compressio
 ```mermaid
 xychart-beta
     title "Picovoice/picollm 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-30"]
     y-axis "stars" 318 --> 322
     line [319, 320, 321, 320, 320]
 ```
 
-2026-11-30 319 → 2026-12-29 320（+1）
+2026-12-01 319 → 2026-12-30 320（+1）
 
 
 ---

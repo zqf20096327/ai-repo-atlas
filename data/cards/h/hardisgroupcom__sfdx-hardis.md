@@ -1,6 +1,6 @@
 # hardisgroupcom/sfdx-hardis
 
-⭐ 449 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/hardisgroupcom/sfdx-hardis) · [官网](https://sfdx-hardis.cloudity.com) · 组织维护
+⭐ 450 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/hardisgroupcom/sfdx-hardis) · [官网](https://sfdx-hardis.cloudity.com) · 组织维护
 
 **Salesforce DevOps 工具箱：CI/CD、备份监控与 AI 文档生成**
 
@@ -47,12 +47,12 @@ Cloudity 出品的 Salesforce CLI 插件与 VS Code 扩展套件，围绕 Salesf
 ```mermaid
 xychart-beta
     title "hardisgroupcom/sfdx-hardis 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 440 --> 450
-    line [441, 442, 445, 446, 447, 448, 449, 449]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 440 --> 451
+    line [441, 442, 445, 446, 447, 448, 449, 450]
 ```
 
-2026-11-30 441 → 2026-12-29 449（+8）
+2026-12-01 441 → 2026-12-30 450（+9）
 
 
 ---

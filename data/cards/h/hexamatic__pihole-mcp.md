@@ -1,6 +1,6 @@
 # hexamatic/pihole-mcp
 
-⭐ 18 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hexamatic/pihole-mcp) · 个人维护
+⭐ 19 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/hexamatic/pihole-mcp) · 个人维护
 
 **让 AI 助手通过 MCP 管理 Pi-hole v6 的 Go 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hexamatic/pihole-mcp 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-14", "2026-12-29"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-14", "2026-12-30"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-11-30 16 → 2026-12-29 18（+2）
+2026-12-01 16 → 2026-12-30 19（+3）
 
 
 ---

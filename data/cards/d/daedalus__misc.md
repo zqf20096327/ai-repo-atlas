@@ -1,6 +1,6 @@
 # daedalus/misc
 
-⭐ 23 · Python · 推送 2026-10-20 · [GitHub](https://github.com/daedalus/misc) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **密码学/比特币/安全研究的杂项脚本集合，供授权安全测试与学习**
 

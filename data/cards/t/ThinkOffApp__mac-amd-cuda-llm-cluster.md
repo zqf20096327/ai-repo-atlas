@@ -1,6 +1,6 @@
 # ThinkOffApp/mac-amd-cuda-llm-cluster
 
-⭐ 10 · C · 推送 2026-12-03 · [GitHub](https://github.com/ThinkOffApp/mac-amd-cuda-llm-cluster) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **跨 Mac/AMD/NVIDIA 硬件跑同一 LLM 的分布式推理基准报告**
 

@@ -1,6 +1,6 @@
 # OpenNMT/OpenNMT-py
 
-⭐ 7,021 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/OpenNMT/OpenNMT-py) · [官网](https://opennmt.net/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给研究者的开源神经机器翻译与 LLM 微调框架**
 
@@ -11,7 +11,7 @@ OpenNMT 项目的 PyTorch 实现，MIT 许可的神经机器翻译框架，支�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

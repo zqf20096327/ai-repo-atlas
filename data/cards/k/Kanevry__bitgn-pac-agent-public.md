@@ -1,6 +1,6 @@
 # Kanevry/bitgn-pac-agent-public
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Kanevry/bitgn-pac-agent-public) · [官网](https://bitgn.com/challenge/PAC) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 BitGN PAC 2026 基准的防御纵深个人 Agent 参考实现**
 
@@ -11,7 +11,7 @@ BitGN Personal Agent Challenge 2026（Vienna 赛区第一名）的参赛代码�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

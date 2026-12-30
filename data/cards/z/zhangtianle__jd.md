@@ -1,6 +1,6 @@
 # zhangtianle/jd
 
-⭐ 79 · Python · 推送 2026-08-11 · [GitHub](https://github.com/zhangtianle/jd) · [官网](http://jddjr.joybuy.com/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **京东金融2017信贷需求预测大赛的参赛方案总结文档**
 

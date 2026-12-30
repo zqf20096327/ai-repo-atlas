@@ -1,6 +1,6 @@
 # tensorflow/examples
 
-⭐ 8,282 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/tensorflow/examples) · [官网](https://www.tensorflow.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **TensorFlow 官方示例与课程教材仓库，供学习者参考**
 
@@ -11,7 +11,7 @@ TensorFlow 官方维护的示例仓库，收录多类材料：社区示例展示
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

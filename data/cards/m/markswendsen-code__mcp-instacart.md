@@ -1,6 +1,6 @@
 # markswendsen-code/mcp-instacart
 
-⭐ 13 · TypeScript · 推送 2026-06-11 · [GitHub](https://github.com/markswendsen-code/mcp-instacart) · [官网](https://www.npmjs.com/package/@striderlabs/mcp-instacart) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 AI agent 通过 MCP 在 Instacart 下单买菜的服务器**
 

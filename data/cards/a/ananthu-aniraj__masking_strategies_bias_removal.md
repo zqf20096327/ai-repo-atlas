@@ -1,6 +1,6 @@
 # ananthu-aniraj/masking_strategies_bias_removal
 
-⭐ 16 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/ananthu-aniraj/masking_strategies_bias_removal) · [官网](https://ananthu-aniraj.github.io/masking_strategies_bias_removal/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ICCVW 2023 论文官方实现：细粒度分类的背景偏差掩码策略**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

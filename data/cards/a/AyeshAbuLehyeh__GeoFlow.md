@@ -1,6 +1,6 @@
 # AyeshAbuLehyeh/GeoFlow
 
-⭐ 15 · Python · 推送 2026-10-13 · [GitHub](https://github.com/AyeshAbuLehyeh/GeoFlow) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **CVPR'26 论文官方实现：细粒度跨视角地理定位框架**
 

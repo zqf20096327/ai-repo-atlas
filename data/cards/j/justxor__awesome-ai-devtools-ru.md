@@ -1,6 +1,6 @@
 # justxor/awesome-ai-devtools-ru
 
-⭐ 32 · NOASSERTION · 推送 2026-10-19 · [GitHub](https://github.com/justxor/awesome-ai-devtools-ru) · 组织维护
+⭐ 33 · NOASSERTION · 推送 2026-10-19 · [GitHub](https://github.com/justxor/awesome-ai-devtools-ru) · 组织维护
 
 **俄语 AI 开发者工具目录：IDE、代理、MCP、LLMOps 分类清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "justxor/awesome-ai-devtools-ru 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 29 --> 33
-    line [31, 30, 31, 32, 31, 32, 32]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 29 --> 34
+    line [31, 30, 31, 32, 31, 32, 33]
 ```
 
-2026-11-30 31 → 2026-12-29 32（+1）
+2026-12-01 31 → 2026-12-30 33（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ae-bii/neural-geometry
 
-⭐ 19 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/ae-bii/neural-geometry) · [官网](https://ae-bii.github.io/neural-geometry/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **探索神经网络潜空间几何性质的 Python 库**
 
@@ -11,7 +11,7 @@ Neural Geometry 是一个 Python 库，用于探索与操纵神经网络潜空�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

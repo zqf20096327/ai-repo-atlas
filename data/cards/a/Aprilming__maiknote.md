@@ -1,6 +1,6 @@
 # Aprilming/maiknote
 
-⭐ 41 · Vue · GPL-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Aprilming/maiknote) · [官网](https://maiknote.91kfc.vip/) · 个人维护 · 中文 README
+⭐ 41 · Vue · GPL-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Aprilming/maiknote) · [官网](https://maiknote.91kfc.vip/) · 个人维护 · 中文 README
 
 **macOS 原生 AI Markdown 悬浮便签应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Aprilming/maiknote 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
     y-axis "stars" 40 --> 43
     line [42, 41, 41]
 ```
 
-2026-11-30 42 → 2026-12-29 41（-1）
+2026-12-01 42 → 2026-12-30 41（-1）
 
 
 ---

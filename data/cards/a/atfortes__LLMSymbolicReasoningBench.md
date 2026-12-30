@@ -1,6 +1,6 @@
 # atfortes/LLMSymbolicReasoningBench
 
-⭐ 23 · Python · 推送 2026-08-13 · [GitHub](https://github.com/atfortes/LLMSymbolicReasoningBench) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LLM 符号与逻辑推理评测数据集的合成生成实现集合**
 

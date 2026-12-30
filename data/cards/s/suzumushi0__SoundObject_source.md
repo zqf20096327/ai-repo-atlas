@@ -1,6 +1,6 @@
 # suzumushi0/SoundObject_source
 
-⭐ 10 · C · 推送 2026-08-13 · [GitHub](https://github.com/suzumushi0/SoundObject_source) · [官网](https://suzumushi0.hatenablog.com/entry/SOv1/SO_EN) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 HRTF/HRIR 的双耳 3D 音频 VST3 插件源码**
 

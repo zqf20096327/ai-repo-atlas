@@ -1,6 +1,6 @@
 # trekhleb/trekhleb.github.io
 
-⭐ 241 · TypeScript · 0BSD · 推送 2026-12-25 · [GitHub](https://github.com/trekhleb/trekhleb.github.io) · [官网](https://trekhleb.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **工程师个人网站源码：项目集与 ML/Web 博客**
 
@@ -11,7 +11,7 @@ trekhleb.dev 个人网站的源码仓库，基于 Gatsby 构建，收集作者�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | 0BSD |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

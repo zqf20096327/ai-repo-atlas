@@ -1,6 +1,6 @@
 # sehoon787/my-claude
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sehoon787/my-claude) · [官网](https://sehoon787.github.io/my-claude/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Claude Code 用户提供一体化 agent 编排插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

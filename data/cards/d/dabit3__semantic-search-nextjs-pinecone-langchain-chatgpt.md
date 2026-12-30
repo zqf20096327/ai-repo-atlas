@@ -1,6 +1,6 @@
 # dabit3/semantic-search-nextjs-pinecone-langchain-chatgpt
 
-⭐ 761 · TypeScript · 推送 2026-02-26 · [GitHub](https://github.com/dabit3/semantic-search-nextjs-pinecone-langchain-chatgpt) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Next.js 语义搜索入门模板：文本向量化入 Pinecone 后可查询**
 

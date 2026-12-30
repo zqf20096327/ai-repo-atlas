@@ -1,6 +1,6 @@
 # Rohith045-alt/PhytoMonitor
 
-⭐ 22 · JavaScript · 推送 2026-09-27 · [GitHub](https://github.com/Rohith045-alt/PhytoMonitor) · [官网](https://rohith045-alt.github.io/PhytoMonitor/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **上传叶片照片即可预测植物病害的全栈 Web 应用**
 

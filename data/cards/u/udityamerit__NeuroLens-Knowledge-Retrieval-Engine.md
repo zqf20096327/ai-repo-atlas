@@ -1,6 +1,6 @@
 # udityamerit/NeuroLens-Knowledge-Retrieval-Engine
 
-⭐ 12 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/udityamerit/NeuroLens-Knowledge-Retrieval-Engine) · [官网](https://udityamerit.github.io/NeuroLens-Knowledge-Retrieval-Engine/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多组织私有知识库 RAG 平台：传文档提问并返回带引用的回答**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

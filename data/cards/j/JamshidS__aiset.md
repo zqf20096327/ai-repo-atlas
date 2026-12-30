@@ -1,6 +1,6 @@
 # JamshidS/aiset
 
-⭐ 18 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JamshidS/aiset) · [官网](https://pypi.org/project/aiset-cli/) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JamshidS/aiset) · [官网](https://pypi.org/project/aiset-cli/) · 个人维护
 
 **把代码仓库组织成 Claude Code 智能体团队的开发工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JamshidS/aiset 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-30"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-11-30 16 → 2026-12-29 18（+2）
+2026-12-01 16 → 2026-12-30 19（+3）
 
 
 ---

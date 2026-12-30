@@ -1,6 +1,6 @@
 # perso-ai/perso-dubbing-plugin
 
-⭐ 41 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/perso-ai/perso-dubbing-plugin) · [官网](https://perso.ai/dubbing) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让编码代理调用 API 为视频配音、做字幕与剪辑的插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

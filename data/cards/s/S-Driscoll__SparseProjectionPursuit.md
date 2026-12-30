@@ -1,6 +1,6 @@
 # S-Driscoll/SparseProjectionPursuit
 
-⭐ 12 · MATLAB · 推送 2026-06-08 · [GitHub](https://github.com/S-Driscoll/SparseProjectionPursuit) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **MATLAB 实现的稀疏投影寻踪算法，用于高维化学数据探索**
 

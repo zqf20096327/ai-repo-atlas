@@ -1,6 +1,6 @@
 # cdklabs/genai-idp
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/cdklabs/genai-idp) · [官网](https://cdklabs.github.io/genai-idp/) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/cdklabs/genai-idp) · [官网](https://cdklabs.github.io/genai-idp/) · 组织维护
 
 **AWS CDK 版 GenAI 文档处理加速器：非结构化文档转结构化数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cdklabs/genai-idp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-30 15（+0）
 
 
 ---

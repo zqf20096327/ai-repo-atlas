@@ -1,6 +1,6 @@
 # Unstructured-IO/UNS-MCP
 
-⭐ 43 · Jupyter Notebook · 推送 2026-10-20 · [GitHub](https://github.com/Unstructured-IO/UNS-MCP) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **管理 Unstructured 平台连接器与工作流的 MCP 服务器（已停止维护）**
 

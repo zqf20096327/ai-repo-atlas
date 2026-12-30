@@ -1,6 +1,6 @@
 # ramene/awesome-deepnote
 
-⭐ 58 · 推送 2026-06-15 · [GitHub](https://github.com/ramene/awesome-deepnote) · [官网](https://ramene.github.io/awesome-deepnote/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Deepnote 平台笔记本与数据科学资源的策展清单**
 

@@ -1,6 +1,6 @@
 # iArunava/Neural-Style-Transfer-with-OpenCV
 
-⭐ 25 · Python · 推送 2026-11-15 · [GitHub](https://github.com/iArunava/Neural-Style-Transfer-with-OpenCV) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 OpenCV 与预训练模型做图像/视频风格迁移的演示项目**
 

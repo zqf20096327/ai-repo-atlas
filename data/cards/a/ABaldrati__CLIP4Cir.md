@@ -1,6 +1,6 @@
 # ABaldrati/CLIP4Cir
 
-⭐ 196 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/ABaldrati/CLIP4Cir) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **组合图像检索研究代码：用 CLIP 特征微调与 Combiner 网络**
 
@@ -11,7 +11,7 @@ ACM TOMM 2023 论文官方代码，处理组合图像检索任务：给定参考
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

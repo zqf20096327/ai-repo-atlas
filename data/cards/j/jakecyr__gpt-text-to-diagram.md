@@ -1,6 +1,6 @@
 # jakecyr/gpt-text-to-diagram
 
-⭐ 17 · TypeScript · 推送 2026-12-19 · [GitHub](https://github.com/jakecyr/gpt-text-to-diagram) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 GPT 模型从文本描述生成软件设计图**
 

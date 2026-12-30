@@ -1,6 +1,6 @@
 # google-deepmind/amplio
 
-⭐ 117 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/google-deepmind/amplio) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **轻量多智能体运行框架：面向长周期任务，崩溃可恢复**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

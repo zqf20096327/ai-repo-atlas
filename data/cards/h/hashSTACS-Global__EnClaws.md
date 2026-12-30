@@ -1,6 +1,6 @@
 # hashSTACS-Global/EnClaws
 
-⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-06-05 · [GitHub](https://github.com/hashSTACS-Global/EnClaws) · [官网](https://www.enclaws.ai) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向企业的数字员工容器化管理与调度平台**
 
@@ -11,7 +11,7 @@ EnClaws 定位为企业 AI 助手容器平台：创建、调度、隔离、升�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

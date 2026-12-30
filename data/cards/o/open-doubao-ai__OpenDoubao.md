@@ -1,6 +1,6 @@
 # open-doubao-ai/OpenDoubao
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/open-doubao-ai/OpenDoubao) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/open-doubao-ai/OpenDoubao) · 个人维护 · 中文 README
 
 **聊天生成网页前后端的 Agent-to-API 引擎：稳态调用零 Token**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "open-doubao-ai/OpenDoubao 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-30 14（+1）
 
 
 ---

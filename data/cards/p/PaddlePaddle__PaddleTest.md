@@ -1,6 +1,6 @@
 # PaddlePaddle/PaddleTest
 
-⭐ 47 · Python · 推送 2026-12-21 · [GitHub](https://github.com/PaddlePaddle/PaddleTest) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **PaddlePaddle 测试套件仓库：框架/预测/模型的 CI 测试与代码规范**
 

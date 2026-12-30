@@ -1,6 +1,6 @@
 # EVEngine/EVEngine
 
-⭐ 69 · C++ · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/EVEngine/EVEngine) · [官网](https://evengine.github.io/) · 组织维护 · 中文 README
+⭐ 70 · C++ · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/EVEngine/EVEngine) · [官网](https://evengine.github.io/) · 组织维护 · 中文 README
 
 **AI 可驱动的开源 2D/3D 游戏引擎，供个人开发者快速迭代**
 
@@ -46,12 +46,12 @@ EVEngine 是以 C++20 与 Vulkan 为基础的开源游戏引擎，游戏逻辑�
 ```mermaid
 xychart-beta
     title "EVEngine/EVEngine 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-19", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 65 --> 70
-    line [66, 67, 68, 69, 69]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-19", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 65 --> 71
+    line [66, 67, 68, 69, 70]
 ```
 
-2026-11-30 66 → 2026-12-29 69（+3）
+2026-12-01 66 → 2026-12-30 70（+4）
 
 
 ---

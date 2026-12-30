@@ -1,6 +1,6 @@
 # LlamaToaster/LlamaToaster
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/LlamaToaster/LlamaToaster) · [官网](https://llamatoaster.com) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/LlamaToaster/LlamaToaster) · [官网](https://llamatoaster.com) · 个人维护
 
 **在你自己的 GPU/CPU 上测 llama.cpp 跑 GGUF 的速度与配置**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LlamaToaster/LlamaToaster 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-30 16（+1）
 
 
 ---

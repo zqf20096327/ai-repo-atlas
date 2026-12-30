@@ -1,6 +1,6 @@
 # AHHHZ975/Semantic-Visibility-UV-Param
 
-⭐ 20 · Python · 推送 2026-08-21 · [GitHub](https://github.com/AHHHZ975/Semantic-Visibility-UV-Param) · [官网](https://ahhhz975.github.io/Automatic3DMeshParameterization/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ICLR 2026 论文官方代码：无监督 3D 网格 UV 参数化**
 

@@ -1,6 +1,6 @@
 # iDiagoValeta/MonkeyGrab
 
-⭐ 16 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/iDiagoValeta/MonkeyGrab) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地多语言 PDF 问答 RAG 系统，数据不出本机**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

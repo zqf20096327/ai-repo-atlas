@@ -1,6 +1,6 @@
 # EvanZhouDev/graphite
 
-⭐ 37 · JavaScript · GPL-3.0 · 推送 2026-04-06 · [GitHub](https://github.com/EvanZhouDev/graphite) · [官网](https://graphite-editor.vercel.app) · 个人维护
+⭐ 38 · JavaScript · GPL-3.0 · 推送 2026-04-06 · [GitHub](https://github.com/EvanZhouDev/graphite) · [官网](https://graphite-editor.vercel.app) · 个人维护
 
 **面向写作者的 AI 辅助文本编辑器（Web 应用）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EvanZhouDev/graphite 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-30 37 → 2026-12-29 37（+0）
+2026-12-01 37 → 2026-12-30 38（+1）
 
 
 ---

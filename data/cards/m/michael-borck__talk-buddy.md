@@ -1,6 +1,6 @@
 # michael-borck/talk-buddy
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/michael-borck/talk-buddy) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/michael-borck/talk-buddy) · 个人维护
 
 **面向学生与 ESL 学习者的 AI 口语对话练习桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "michael-borck/talk-buddy 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-27", "2026-12-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-27 10 → 2026-12-29 10（+0）
+2026-12-27 10 → 2026-12-30 11（+1）
 
 
 ---

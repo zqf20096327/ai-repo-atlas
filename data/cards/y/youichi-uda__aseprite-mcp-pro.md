@@ -1,6 +1,6 @@
 # youichi-uda/aseprite-mcp-pro
 
-⭐ 40 · Lua · MIT · 推送 2026-12-26 · [GitHub](https://github.com/youichi-uda/aseprite-mcp-pro) · [官网](https://aseprite-mcp.abyo.net/) · 个人维护
+⭐ 40 · Lua · MIT · 推送 2026-12-27 · [GitHub](https://github.com/youichi-uda/aseprite-mcp-pro) · [官网](https://aseprite-mcp.abyo.net/) · 个人维护
 
 **把 AI 助手接入 Aseprite 的 MCP 工具集：自然语言创作像素画**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "youichi-uda/aseprite-mcp-pro 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-18", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-18", "2026-12-28", "2026-12-30"]
     y-axis "stars" 36 --> 41
     line [37, 38, 39, 40, 40]
 ```
 
-2026-11-30 37 → 2026-12-29 40（+3）
+2026-12-01 37 → 2026-12-30 40（+3）
 
 
 ---

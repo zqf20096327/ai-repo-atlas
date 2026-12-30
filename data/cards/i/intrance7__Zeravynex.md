@@ -1,6 +1,6 @@
 # intrance7/Zeravynex
 
-⭐ 20 · TypeScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/intrance7/Zeravynex) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Windows PE 文件的可解释 AI 静态恶意软件分析平台**
 
@@ -11,7 +11,7 @@ Zeravynex 是对 Windows PE（.exe/.dll）文件做静态恶意软件分析与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

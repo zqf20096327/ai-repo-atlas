@@ -1,6 +1,6 @@
 # meydeey/obsidian-god-mode-claude-code
 
-⭐ 41 · MIT · 推送 2026-04-20 · [GitHub](https://github.com/meydeey/obsidian-god-mode-claude-code) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 Claude Code 自动生成 Obsidian 知识库的提示词集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # llocuscompany/openkestrel
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/llocuscompany/openkestrel) · [官网](https://llocus.cc/kestrel) · 组织维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/llocuscompany/openkestrel) · [官网](https://llocus.cc/kestrel) · 组织维护
 
 **LLM 部署优化与精度认证 CLI：为本地推理服务寻找更快且可认证的配置**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "llocuscompany/openkestrel 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-30"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-03 3 → 2026-12-29 5（+2）
+2026-12-03 3 → 2026-12-30 5（+2）
 
 
 ---

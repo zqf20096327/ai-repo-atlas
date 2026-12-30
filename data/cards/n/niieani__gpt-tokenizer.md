@@ -1,6 +1,6 @@
 # niieani/gpt-tokenizer
 
-⭐ 862 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/niieani/gpt-tokenizer) · [官网](https://gpt-tokenizer.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **TypeScript 实现的 OpenAI GPT 模型 BPE 分词器库**
 
@@ -11,7 +11,7 @@ gpt-tokenizer 是用 TypeScript 编写的字节对编码（BPE）分词/解码�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

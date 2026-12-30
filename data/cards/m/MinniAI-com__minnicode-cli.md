@@ -46,12 +46,12 @@ MinniCode 是一个运行在终端的 MIT 开源编码 agent（beta 阶段）：
 ```mermaid
 xychart-beta
     title "MinniAI-com/minnicode-cli 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-28 5 → 2026-12-29 5（+0）
+2026-12-28 5 → 2026-12-30 5（+0）
 
 
 ---

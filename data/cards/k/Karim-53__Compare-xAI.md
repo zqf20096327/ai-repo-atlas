@@ -1,6 +1,6 @@
 # Karim-53/Compare-xAI
 
-⭐ 14 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/Karim-53/Compare-xAI) · [官网](https://karim-53.github.io/cxai/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给数据科学家的可解释AI方法功能测试基准**
 
@@ -11,7 +11,7 @@ Compare-xAI 用一组功能性单元测试对特征归因类可解释方法（SH
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

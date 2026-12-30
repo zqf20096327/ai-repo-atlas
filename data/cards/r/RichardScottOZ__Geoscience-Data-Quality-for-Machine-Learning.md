@@ -1,6 +1,6 @@
 # RichardScottOZ/Geoscience-Data-Quality-for-Machine-Learning
 
-⭐ 20 · Jupyter Notebook · 推送 2026-03-10 · [GitHub](https://github.com/RichardScottOZ/Geoscience-Data-Quality-for-Machine-Learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **地球科学数据质量评估 Python 库：为 ML 流水线量化数据质量**
 

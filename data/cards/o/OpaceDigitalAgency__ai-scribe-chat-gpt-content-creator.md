@@ -1,6 +1,6 @@
 # OpaceDigitalAgency/ai-scribe-chat-gpt-content-creator
 
-⭐ 54 · PHP · GPL-3.0 · 推送 2026-09-05 · [GitHub](https://github.com/OpaceDigitalAgency/ai-scribe-chat-gpt-content-creator) · [官网](https://opace.agency/services/web-design/wordpress-development) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **WordPress 用户的 SEO 文章生成与拟人化写作插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # mateoespinosa/cem
 
-⭐ 85 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/mateoespinosa/cem) · [官网](https://arxiv.org/abs/2209.09056) · 个人维护
+⭐ 86 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/mateoespinosa/cem) · [官网](https://arxiv.org/abs/2209.09056) · 个人维护
 
 **概念瓶颈/概念嵌入可解释神经网络模型族的 PyTorch 官方实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mateoespinosa/cem 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 84 --> 86
-    line [85, 85]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 84 --> 87
+    line [85, 86]
 ```
 
-2026-11-30 85 → 2026-12-29 85（+0）
+2026-12-01 85 → 2026-12-30 86（+1）
 
 
 ---

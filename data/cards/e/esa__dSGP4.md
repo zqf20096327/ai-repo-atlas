@@ -1,6 +1,6 @@
 # esa/dSGP4
 
-⭐ 104 · Python · GPL-3.0 · 推送 2026-10-16 · [GitHub](https://github.com/esa/dSGP4) · [官网](https://esa.github.io/dSGP4/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **可微 SGP4 轨道传播库：PyTorch 自动微分+ML 集成**
 
@@ -11,7 +11,7 @@ ESA 维护的 PyTorch 版 SGP4 轨道传播实现，支持对传播状态关于�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

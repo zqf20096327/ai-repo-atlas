@@ -1,6 +1,6 @@
 # Aether-Grid/openticker
 
-⭐ 12 · Rust · MPL-2.0 · 推送 2026-07-14 · [GitHub](https://github.com/Aether-Grid/openticker) · [官网](https://openticker.com/) · 组织维护
+⭐ 13 · Rust · MPL-2.0 · 推送 2026-07-14 · [GitHub](https://github.com/Aether-Grid/openticker) · [官网](https://openticker.com/) · 组织维护
 
 **面向股票与加密现货交易的可配置 Rust 交易运行时**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Aether-Grid/openticker 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 13（+1）
 
 
 ---

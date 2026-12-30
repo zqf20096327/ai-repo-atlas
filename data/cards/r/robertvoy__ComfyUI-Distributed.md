@@ -1,6 +1,6 @@
 # robertvoy/ComfyUI-Distributed
 
-⭐ 667 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/robertvoy/ComfyUI-Distributed) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 分布式扩展：跨多 GPU 与多机并行生成/放大图片视频**
 
@@ -11,7 +11,7 @@ ComfyUI 的 custom node 扩展，把工作流分发到多块 GPU 并行执行：
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

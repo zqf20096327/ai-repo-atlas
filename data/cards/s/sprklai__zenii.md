@@ -1,6 +1,6 @@
 # sprklai/zenii
 
-⭐ 25 · JavaScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/sprklai/zenii) · [官网](https://zenii.sprklai.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 AI 后端：一个守护进程让桌面/CLI/脚本共享 AI 记忆与工具**
 
@@ -11,7 +11,7 @@ Rust 实现的本地 AI 后端守护进程，运行于 localhost:18981，向桌�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

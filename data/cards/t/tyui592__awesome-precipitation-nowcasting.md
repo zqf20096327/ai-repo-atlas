@@ -1,6 +1,6 @@
 # tyui592/awesome-precipitation-nowcasting
 
-⭐ 200 · 推送 2026-11-25 · [GitHub](https://github.com/tyui592/awesome-precipitation-nowcasting) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **降水临近预报论文与资源策展清单**
 

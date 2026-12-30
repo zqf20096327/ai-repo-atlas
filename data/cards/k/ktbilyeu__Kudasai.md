@@ -1,6 +1,6 @@
 # ktbilyeu/Kudasai
 
-⭐ 26 · Python · GPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/ktbilyeu/Kudasai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **日英文本预处理与机器翻译工具，面向轻小说/小说译者**
 
@@ -11,7 +11,7 @@ Kudasai 是命令行/交互式日英翻译工具：先用 Kairyou 按替换 JSON
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # saswattulo/NoMem
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/saswattulo/NoMem) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/saswattulo/NoMem) · 个人维护
 
 **为 agent 与 RAG 应用提供无 LLM、token 预算可控的记忆层**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "saswattulo/NoMem 星数(近 5 点)"
-    x-axis ["2026-12-12", "2026-12-15", "2026-12-18", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-12", "2026-12-15", "2026-12-18", "2026-12-22", "2026-12-30"]
     y-axis "stars" 10 --> 13
     line [11, 12, 11, 12, 12]
 ```
 
-2026-12-12 11 → 2026-12-29 12（+1）
+2026-12-12 11 → 2026-12-30 12（+1）
 
 
 ---

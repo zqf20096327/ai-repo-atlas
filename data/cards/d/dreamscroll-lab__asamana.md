@@ -1,6 +1,6 @@
 # dreamscroll-lab/asamana
 
-⭐ 171 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/dreamscroll-lab/asamana) · 组织维护 · 中文 README
+⭐ 172 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/dreamscroll-lab/asamana) · 组织维护 · 中文 README
 
 **AI 驱动的涌现叙事引擎：多智能体自主演绎故事**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dreamscroll-lab/asamana 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-07", "2026-12-29"]
-    y-axis "stars" 167 --> 172
-    line [168, 170, 171, 171]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-07", "2026-12-30"]
+    y-axis "stars" 167 --> 173
+    line [168, 170, 171, 172]
 ```
 
-2026-11-30 168 → 2026-12-29 171（+3）
+2026-12-01 168 → 2026-12-30 172（+4）
 
 
 ---

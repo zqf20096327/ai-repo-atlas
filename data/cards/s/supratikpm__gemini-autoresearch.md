@@ -1,6 +1,6 @@
 # supratikpm/gemini-autoresearch
 
-⭐ 53 · JavaScript · 推送 2026-03-27 · [GitHub](https://github.com/supratikpm/gemini-autoresearch) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Gemini CLI 自主迭代改进技能：设定目标后整夜自动实验并保留增益**
 

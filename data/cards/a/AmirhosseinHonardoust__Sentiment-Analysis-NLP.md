@@ -1,6 +1,6 @@
 # AmirhosseinHonardoust/Sentiment-Analysis-NLP
 
-⭐ 26 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/AmirhosseinHonardoust/Sentiment-Analysis-NLP) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学习/作品集的合成评论情感分类参考实现**
 
@@ -11,7 +11,7 @@ Python + scikit-learn 的客户评论情感分类流水线：生成确定性的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

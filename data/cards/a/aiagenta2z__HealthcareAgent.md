@@ -1,6 +1,6 @@
 # aiagenta2z/HealthcareAgent
 
-⭐ 31 · Python · 推送 2026-12-27 · [GitHub](https://github.com/aiagenta2z/HealthcareAgent) · [官网](http://www.deepnlp.org/search/agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **医疗健康 AI Agent 开发者的通用 API 接口 PyPI 包与项目清单**
 

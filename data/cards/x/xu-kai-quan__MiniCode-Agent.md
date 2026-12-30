@@ -1,6 +1,6 @@
 # xu-kai-quan/MiniCode-Agent
 
-⭐ 11 · Python · 推送 2026-04-25 · [GitHub](https://github.com/xu-kai-quan/MiniCode-Agent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **单文件教学版本地编码 agent：无框架展示 ReAct 原理**
 

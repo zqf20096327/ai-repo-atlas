@@ -1,6 +1,6 @@
 # yogthos/chiasmus
 
-⭐ 234 · TypeScript · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/yogthos/chiasmus) · 个人维护
+⭐ 235 · TypeScript · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/yogthos/chiasmus) · 个人维护
 
 **给 LLM 接入 Z3/Prolog 形式化验证能力的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yogthos/chiasmus 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 225 --> 235
-    line [226, 230, 232, 233, 234, 234]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 225 --> 236
+    line [226, 230, 232, 233, 234, 235]
 ```
 
-2026-11-30 226 → 2026-12-29 234（+8）
+2026-12-01 226 → 2026-12-30 235（+9）
 
 
 ---

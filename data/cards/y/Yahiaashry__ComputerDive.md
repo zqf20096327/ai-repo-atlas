@@ -1,6 +1,6 @@
 # Yahiaashry/ComputerDive
 
-⭐ 4 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Yahiaashry/ComputerDive) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Yahiaashry/ComputerDive) · 个人维护
 
 **让 AI agent 通过 MCP 控制桌面 OS 的 Rust 引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Yahiaashry/ComputerDive 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-27 3 → 2026-12-29 4（+1）
+2026-12-27 3 → 2026-12-30 5（+2）
 
 
 ---

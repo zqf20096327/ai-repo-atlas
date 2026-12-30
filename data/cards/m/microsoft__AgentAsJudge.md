@@ -1,6 +1,6 @@
 # microsoft/AgentAsJudge
 
-⭐ 24 · Python · MIT · 推送 2026-02-11 · [GitHub](https://github.com/microsoft/AgentAsJudge) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **微软的多智能体文本质量评测框架，输出评分与反馈**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

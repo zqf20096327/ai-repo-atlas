@@ -1,6 +1,6 @@
 # ArthurQQQQ/yuelao-chatgpt-plugin
 
-⭐ 6 · Python · 推送 2026-11-16 · [GitHub](https://github.com/ArthurQQQQ/yuelao-chatgpt-plugin) · [官网](https://yuelao-trial-feedback.arthurqiu50.chatgpt.site/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向中文用户的多聊法月老连麦对话插件，可检索相似连麦案例**
 

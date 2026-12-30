@@ -1,6 +1,6 @@
 # cihataykas/OpenGrammar
 
-⭐ 9 · Swift · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/cihataykas/OpenGrammar) · [官网](https://opengrammar.cihataykas.com) · 个人维护
+⭐ 10 · Swift · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/cihataykas/OpenGrammar) · [官网](https://opengrammar.cihataykas.com) · 个人维护
 
 **macOS 本地写作助手：任意应用内纠错、翻译与改语气**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cihataykas/OpenGrammar 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 10
-    line [4, 9, 9]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 11
+    line [4, 9, 10]
 ```
 
-2026-12-27 4 → 2026-12-29 9（+5）
+2026-12-27 4 → 2026-12-30 10（+6）
 
 
 ---

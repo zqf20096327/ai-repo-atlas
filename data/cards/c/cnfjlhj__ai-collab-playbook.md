@@ -1,6 +1,6 @@
 # cnfjlhj/ai-collab-playbook
 
-⭐ 485 · Python · 推送 2026-12-27 · [GitHub](https://github.com/cnfjlhj/ai-collab-playbook) · [官网](https://github.com/cnfjlhj/ai-collab-playbook/blob/main/docs/phd-ai-collab.md) · 个人维护 · 中文 README
+⭐ 490 · Python · 推送 2026-12-29 · [GitHub](https://github.com/cnfjlhj/ai-collab-playbook) · [官网](https://github.com/cnfjlhj/ai-collab-playbook/blob/main/docs/phd-ai-collab.md) · 个人维护 · 中文 README
 
 **面向科研写作者的 AI 协作手册：沉淀提示词与协作规则**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cnfjlhj/ai-collab-playbook 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 476 --> 486
-    line [477, 478, 479, 482, 480, 482, 481, 482, 484, 485, 485]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-26", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 476 --> 491
+    line [477, 478, 479, 482, 480, 482, 481, 482, 484, 485, 490]
 ```
 
-2026-11-30 477 → 2026-12-29 485（+8）
+2026-12-01 477 → 2026-12-30 490（+13）
 
 
 ---

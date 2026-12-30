@@ -1,6 +1,6 @@
 # BiomedSciAI/biomed-multi-omic
 
-⭐ 64 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/BiomedSciAI/biomed-multi-omic) · [官网](https://research.ibm.com/projects/biomedical-foundation-models) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **构建与运行 RNA/DNA 组学基础模型的 Python 框架**
 
@@ -11,7 +11,7 @@ IBM 相关团队（BiomedSciAI）维护的生物医学基础模型包：支持 s
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

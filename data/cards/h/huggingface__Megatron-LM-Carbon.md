@@ -1,6 +1,6 @@
 # huggingface/Megatron-LM-Carbon
 
-⭐ 11 · Python · 推送 2026-05-19 · [GitHub](https://github.com/huggingface/Megatron-LM-Carbon) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Carbon DNA 语言模型的两阶段训练代码，基于 Megatron-LM**
 

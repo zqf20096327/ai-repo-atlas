@@ -1,6 +1,6 @@
 # comsky/remy-skill-recipes
 
-⭐ 13 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/comsky/remy-skill-recipes) · [官网](https://skills.sh/comsky/remy-skill-recipes) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/comsky/remy-skill-recipes) · [官网](https://skills.sh/comsky/remy-skill-recipes) · 个人维护 · 中文 README
 
 **面向 LLM agent 的软件工程 SKILL.md 结构化工作流配方集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "comsky/remy-skill-recipes 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 12 --> 16
+    line [13, 15]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-30 15（+2）
 
 
 ---

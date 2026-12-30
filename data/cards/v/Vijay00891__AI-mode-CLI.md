@@ -1,6 +1,6 @@
 # Vijay00891/AI-mode-CLI
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Vijay00891/AI-mode-CLI) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Vijay00891/AI-mode-CLI) · 个人维护
 
 **捕获 Google AI Mode 回答并在本地 CLI/聊天界面中使用的桥接工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Vijay00891/AI-mode-CLI 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-09", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-09 3 → 2026-12-29 4（+1）
+2026-12-09 3 → 2026-12-30 5（+2）
 
 
 ---

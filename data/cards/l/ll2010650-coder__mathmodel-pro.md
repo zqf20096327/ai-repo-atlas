@@ -1,6 +1,6 @@
 # ll2010650-coder/mathmodel-pro
 
-⭐ 12 · Python · MIT · 推送 2026-07-27 · [GitHub](https://github.com/ll2010650-coder/mathmodel-pro) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **数学建模竞赛全流程 AI Agent 工作流 Skill 与方法论手册**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

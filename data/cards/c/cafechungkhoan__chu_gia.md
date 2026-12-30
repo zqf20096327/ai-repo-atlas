@@ -1,6 +1,6 @@
 # cafechungkhoan/chu_gia
 
-⭐ 11 · Jupyter Notebook · 推送 2026-09-15 · [GitHub](https://github.com/cafechungkhoan/chu_gia) · [官网](http://cafechungkhoan.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **证券公司数据科学从业者的个人主页仓库**
 

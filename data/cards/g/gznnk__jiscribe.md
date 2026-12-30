@@ -1,6 +1,6 @@
 # gznnk/jiscribe
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/gznnk/jiscribe) · [官网](https://beta.jiscribe.dev) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gznnk/jiscribe) · [官网](https://beta.jiscribe.dev) · 个人维护
 
 **人与 AI agent 共同绘制的 SVG 画布：图表、原型、海报、文档**
 
@@ -46,12 +46,12 @@ Jiscribe 是一个 SVG 绘图画布，文档以普通对象存在于代码中、
 ```mermaid
 xychart-beta
     title "gznnk/jiscribe 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 9 --> 17
+    line [10, 11, 16]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-30 16（+6）
 
 
 ---

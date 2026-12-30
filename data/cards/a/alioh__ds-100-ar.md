@@ -1,6 +1,6 @@
 # alioh/ds-100-ar
 
-⭐ 10 · HTML · 推送 2026-12-24 · [GitHub](https://github.com/alioh/ds-100-ar) · [官网](https://alioh.github.io/ds-100-ar) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **加州大学伯克利 Data 100 教科书阿拉伯语译本**
 

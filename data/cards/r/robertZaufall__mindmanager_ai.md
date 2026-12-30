@@ -1,6 +1,6 @@
 # robertZaufall/mindmanager_ai
 
-⭐ 70 · Python · MIT · 推送 2026-02-07 · [GitHub](https://github.com/robertZaufall/mindmanager_ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 MindManager 用户的 AI 思维导图增强宏与脚本集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

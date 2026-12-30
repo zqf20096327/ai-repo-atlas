@@ -1,6 +1,6 @@
 # brightwave-inc/tidebreak
 
-⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/brightwave-inc/tidebreak) · [官网](https://www.tidebreak.io) · 组织维护
+⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/brightwave-inc/tidebreak) · [官网](https://www.tidebreak.io) · 组织维护
 
 **本地优先桌面应用：在隔离 Git worktree 中运行 AI 编码代理**
 
@@ -46,12 +46,12 @@ Apache-2.0 的本地优先桌面工作台，以 Rust 编写，分 Code mode 与 
 ```mermaid
 xychart-beta
     title "brightwave-inc/tidebreak 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34]
 ```
 
-2026-11-30 32 → 2026-12-29 33（+1）
+2026-12-01 32 → 2026-12-30 34（+2）
 
 
 ---

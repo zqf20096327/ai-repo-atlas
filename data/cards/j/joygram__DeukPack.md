@@ -1,6 +1,6 @@
 # joygram/DeukPack
 
-⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/joygram/DeukPack) · [官网](https://deuklab.com/deukpack) · 组织维护
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/joygram/DeukPack) · [官网](https://deuklab.com/deukpack) · 组织维护
 
 **面向 AI 编码代理的多语言 schema 代码生成与序列化 CLI**
 
@@ -47,12 +47,12 @@ DeukPack 是一个代码生成 CLI：从 .deuk/.proto/.thrift 等 IDL 或 TS 类
 ```mermaid
 xychart-beta
     title "joygram/DeukPack 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-30 19 → 2026-12-29 20（+1）
+2026-12-01 19 → 2026-12-30 20（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # guoliang1114-boop/AriaAI
 
-⭐ 41 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/guoliang1114-boop/AriaAI) · [官网](https://aria.d2cgo.co/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向专业知识工作的开源 Agentic 工作区，含项目/客户记忆与技能工作流**
 
@@ -11,7 +11,7 @@ AriaAI 是开源的 AI-native 工作区，面向专业团队的知识工作：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

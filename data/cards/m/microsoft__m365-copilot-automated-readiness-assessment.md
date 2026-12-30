@@ -1,6 +1,6 @@
 # microsoft/m365-copilot-automated-readiness-assessment
 
-⭐ 105 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/microsoft/m365-copilot-automated-readiness-assessment) · [官网](https://aka.ms/MARA) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **评估 M365 租户部署 Copilot 与 Agent 就绪度的自动化工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

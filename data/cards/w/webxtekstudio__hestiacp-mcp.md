@@ -1,6 +1,6 @@
 # webxtekstudio/hestiacp-mcp
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/webxtekstudio/hestiacp-mcp) · [官网](https://www.npmjs.com/package/@webxtekstudio/hestiacp-mcp) · 组织维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/webxtekstudio/hestiacp-mcp) · [官网](https://www.npmjs.com/package/@webxtekstudio/hestiacp-mcp) · 组织维护
 
 **面向管理员的 HestiaCP/Linux 主机 MCP 服务器**
 
@@ -45,12 +45,12 @@ TypeScript 编写的 Model Context Protocol 服务器（v1.3.2），通过 stdio
 ```mermaid
 xychart-beta
     title "webxtekstudio/hestiacp-mcp 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-25", "2026-12-30"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-10 3 → 2026-12-29 4（+1）
+2026-12-10 3 → 2026-12-30 4（+1）
 
 
 ---

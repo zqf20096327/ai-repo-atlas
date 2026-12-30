@@ -1,6 +1,6 @@
 # guuguo/remodeck
 
-⭐ 28 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/guuguo/remodeck) · [官网](https://hub.guuguo.top/agent-control) · 个人维护 · 中文 README
+⭐ 29 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/guuguo/remodeck) · [官网](https://hub.guuguo.top/agent-control) · 个人维护 · 中文 README
 
 **给 AI 编程 Agent 用户的多开桌面控制台与手机远程面板**
 
@@ -47,12 +47,12 @@ RemoDeck 是一个自托管的轻量桌面控制台（macOS/Linux/Windows，Node
 ```mermaid
 xychart-beta
     title "guuguo/remodeck 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-18", "2026-12-23", "2026-12-25", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 18 --> 29
-    line [19, 20, 21, 22, 23, 26, 27, 28, 28]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-18", "2026-12-23", "2026-12-25", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 18 --> 30
+    line [19, 20, 21, 22, 23, 26, 27, 28, 29]
 ```
 
-2026-11-30 19 → 2026-12-29 28（+9）
+2026-12-01 19 → 2026-12-30 29（+10）
 
 
 ---

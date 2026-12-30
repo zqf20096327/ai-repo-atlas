@@ -1,6 +1,6 @@
 # josephfemia/robotic_learning
 
-⭐ 10 · Vue · 推送 2026-07-07 · [GitHub](https://github.com/josephfemia/robotic_learning) · [官网](https://josephfemia.github.io/robotic_learning/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ETH 机器人学习课程的交互式学习伴侣**
 

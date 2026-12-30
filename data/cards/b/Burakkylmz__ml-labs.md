@@ -1,6 +1,6 @@
 # Burakkylmz/ml-labs
 
-⭐ 19 · Jupyter Notebook · 推送 2026-11-24 · [GitHub](https://github.com/Burakkylmz/ml-labs) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Docker 的机器学习动手实验环境与教程实验集**
 

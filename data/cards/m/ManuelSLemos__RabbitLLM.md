@@ -1,6 +1,6 @@
 # ManuelSLemos/RabbitLLM
 
-⭐ 97 · Python · Apache-2.0 · 推送 2026-02-28 · [GitHub](https://github.com/ManuelSLemos/RabbitLLM) · 个人维护
+⭐ 96 · Python · Apache-2.0 · 推送 2026-02-28 · [GitHub](https://github.com/ManuelSLemos/RabbitLLM) · 个人维护
 
 **AirLLM 分支：4GB 显存逐层流式推理 70B+ 大模型**
 
@@ -46,12 +46,12 @@ AirLLM 的 fork，以 Python 库（pip 安装）形式提供：将 HuggingFace c
 ```mermaid
 xychart-beta
     title "ManuelSLemos/RabbitLLM 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-06", "2026-12-14", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-06", "2026-12-14", "2026-12-20", "2026-12-30"]
     y-axis "stars" 94 --> 98
-    line [95, 96, 95, 96, 97, 97]
+    line [95, 96, 95, 96, 97, 96]
 ```
 
-2026-11-30 95 → 2026-12-29 97（+2）
+2026-12-01 95 → 2026-12-30 96（+1）
 
 
 ---

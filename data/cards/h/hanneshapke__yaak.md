@@ -1,6 +1,6 @@
 # hanneshapke/yaak
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-09-12 · [GitHub](https://github.com/hanneshapke/yaak) · [官网](https://getyaak.ai/) · 个人维护
+⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/hanneshapke/yaak) · [官网](https://getyaak.ai/) · 个人维护
 
 **终端自然语言转 shell 命令的 CLI 工具，支持 8 种语言**
 
@@ -46,12 +46,12 @@ Rust 编写的终端小工具：输入自然语言描述，调用任意 OpenAI �
 ```mermaid
 xychart-beta
     title "hanneshapke/yaak 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-30 18（+0）
 
 
 ---

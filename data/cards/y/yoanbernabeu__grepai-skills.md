@@ -1,6 +1,6 @@
 # yoanbernabeu/grepai-skills
 
-⭐ 20 · MIT · 推送 2026-10-30 · [GitHub](https://github.com/yoanbernabeu/grepai-skills) · [官网](https://github.com/yoanbernabeu/grepai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **GrepAI 语义代码搜索工具的 27 条 AI agent 技能合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

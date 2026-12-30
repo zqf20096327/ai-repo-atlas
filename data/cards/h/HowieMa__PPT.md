@@ -1,6 +1,6 @@
 # HowieMa/PPT
 
-⭐ 63 · Python · 推送 2026-06-01 · [GitHub](https://github.com/HowieMa/PPT) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ECCV 2022 论文官方代码：token 剪枝的人体姿态估计 Transformer**
 

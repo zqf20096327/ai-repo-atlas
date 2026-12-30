@@ -1,6 +1,6 @@
 # manycore-research/ComfyUI-Lux3D
 
-⭐ 154 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/manycore-research/ComfyUI-Lux3D) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **为 ComfyUI 用户提供图/文生 3D 与 3D 后处理的节点扩展**
 
@@ -11,7 +11,7 @@ ComfyUI 扩展，通过调用 Lux3D 云服务，在工作流中把文本描述�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # cv/pit
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cv/pit) · [官网](https://github.com/cv/pit/tree/main/docs/case_study) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Pi 编码 agent 提供单一类型化 TypeScript 工具的扩展**
 
@@ -11,7 +11,7 @@ Pit 是 Pi 编码 agent 的扩展：将内置编码工具替换为单个 typescr
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

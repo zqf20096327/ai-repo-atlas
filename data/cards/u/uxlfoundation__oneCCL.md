@@ -1,6 +1,6 @@
 # uxlfoundation/oneCCL
 
-⭐ 277 · C++ · NOASSERTION · 推送 2026-11-03 · [GitHub](https://github.com/uxlfoundation/oneCCL) · [官网](https://oneapi-src.github.io/oneCCL) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向深度学习的集合通信库，实现高效通信模式**
 
@@ -11,7 +11,7 @@ oneAPI Collective Communications Library (oneCCL) 提供深度学习中常用通
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

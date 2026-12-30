@@ -1,6 +1,6 @@
 # bigai-nlco/LooGLE
 
-⭐ 203 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/bigai-nlco/LooGLE) · 组织维护
+⭐ 204 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/bigai-nlco/LooGLE) · 组织维护
 
 **LLM 长上下文理解评测基准：超长文档与 7 类任务数据集**
 
@@ -45,12 +45,12 @@ ACL 2024 论文配套的长上下文评测基准：收录 2022 年后真实长�
 ```mermaid
 xychart-beta
     title "bigai-nlco/LooGLE 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
     y-axis "stars" 202 --> 205
-    line [204, 203, 203]
+    line [204, 203, 204]
 ```
 
-2026-11-30 204 → 2026-12-29 203（-1）
+2026-12-01 204 → 2026-12-30 204（+0）
 
 
 ---

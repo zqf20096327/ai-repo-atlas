@@ -1,6 +1,6 @@
 # ethanhq/cc-fleet
 
-⭐ 203 · Go · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/ethanhq/cc-fleet) · 个人维护 · 中文 README
+⭐ 204 · Go · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/ethanhq/cc-fleet) · 个人维护 · 中文 README
 
 **让 Claude Code 的工作流/团队/子代理接入任意第三方模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ethanhq/cc-fleet 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-16", "2026-12-30"]
     y-axis "stars" 201 --> 205
-    line [202, 203, 204, 203, 203]
+    line [202, 203, 204, 203, 204]
 ```
 
-2026-11-30 202 → 2026-12-29 203（+1）
+2026-12-01 202 → 2026-12-30 204（+2）
 
 
 ---

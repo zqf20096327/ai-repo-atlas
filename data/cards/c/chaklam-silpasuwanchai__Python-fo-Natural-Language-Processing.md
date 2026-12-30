@@ -1,6 +1,6 @@
 # chaklam-silpasuwanchai/Python-fo-Natural-Language-Processing
 
-⭐ 93 · Jupyter Notebook · 推送 2026-03-21 · [GitHub](https://github.com/chaklam-silpasuwanchai/Python-fo-Natural-Language-Processing) · [官网](http://chaklam.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AIT 自然语言处理课程的配套代码与讲义仓库**
 

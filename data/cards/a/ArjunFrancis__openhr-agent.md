@@ -1,6 +1,6 @@
 # ArjunFrancis/openhr-agent
 
-⭐ 10 · JavaScript · 推送 2026-02-23 · [GitHub](https://github.com/ArjunFrancis/openhr-agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自主求职/接单 AI 代理：替自由职业者发现机会并自动投递**
 

@@ -1,6 +1,6 @@
 # ODINN-SciML/MassBalanceMachine
 
-⭐ 42 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ODINN-SciML/MassBalanceMachine) · [官网](https://massbalancemachine.readthedocs.io/en/latest/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **机器学习冰川物质平衡建模框架，融合观测与遥感数据**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # TrebuchetDynamics/gormes-agent
 
-⭐ 10 · Go · 推送 2026-11-05 · [GitHub](https://github.com/TrebuchetDynamics/gormes-agent) · [官网](https://gormes.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Go 单二进制 agent 运行时，便携运行 Hermes 兼容代理**
 

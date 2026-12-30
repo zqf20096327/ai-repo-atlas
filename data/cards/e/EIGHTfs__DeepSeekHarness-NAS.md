@@ -1,6 +1,6 @@
 # EIGHTfs/DeepSeekHarness-NAS
 
-⭐ 36 · Shell · 推送 2026-12-27 · [GitHub](https://github.com/EIGHTfs/DeepSeekHarness-NAS) · [官网](https://deepseek-ai.github.io/deepseek-harness/) · 组织维护 · 中文 README
+⭐ 38 · Shell · 推送 2026-12-29 · [GitHub](https://github.com/EIGHTfs/DeepSeekHarness-NAS) · [官网](https://deepseek-ai.github.io/deepseek-harness/) · 组织维护 · 中文 README
 
 **DeepSeek Agent 框架的群晖/飞牛 NAS 原生安装包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EIGHTfs/DeepSeekHarness-NAS 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 25 --> 37
-    line [26, 27, 28, 30, 31, 32, 33, 34, 35, 36, 36]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 25 --> 39
+    line [26, 27, 28, 30, 31, 32, 33, 34, 35, 36, 38]
 ```
 
-2026-11-30 26 → 2026-12-29 36（+10）
+2026-12-01 26 → 2026-12-30 38（+12）
 
 
 ---

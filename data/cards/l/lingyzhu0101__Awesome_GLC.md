@@ -1,6 +1,6 @@
 # lingyzhu0101/Awesome_GLC
 
-⭐ 15 · 推送 2026-05-09 · [GitHub](https://github.com/lingyzhu0101/Awesome_GLC) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **生成式学习压缩（GLC）论文清单：图像/视频生成压缩与评测条件**
 

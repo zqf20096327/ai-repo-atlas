@@ -1,6 +1,6 @@
 # b-data/jupyterlab-julia-docker-stack
 
-⭐ 16 · Dockerfile · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/b-data/jupyterlab-julia-docker-stack) · [官网](https://gitlab.com/b-data/jupyterlab/julia/docker-stack) · 组织维护
+⭐ 16 · Dockerfile · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/b-data/jupyterlab-julia-docker-stack) · [官网](https://gitlab.com/b-data/jupyterlab/julia/docker-stack) · 组织维护
 
 **多架构 JupyterLab Julia Docker 镜像栈，供数据/技术计算环境部署**
 
@@ -46,12 +46,12 @@ b-data 维护的 JupyterLab Julia Docker 镜像集，支持 linux/amd64 与 linu
 ```mermaid
 xychart-beta
     title "b-data/jupyterlab-julia-docker-stack 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 16（+1）
+2026-12-01 15 → 2026-12-30 16（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # xingjian-bai/opal
 
-⭐ 497 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/xingjian-bai/opal) · [官网](https://xingjianbai.com/reactive-optimizers/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **训练中由 coding agent 在线改写优化器的 PyTorch 包装器**
 
@@ -11,7 +11,7 @@ OPAL 将 PyTorch 优化器包装为一行代码的程序，训练过程中由编
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

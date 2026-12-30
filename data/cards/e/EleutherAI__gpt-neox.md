@@ -1,6 +1,6 @@
 # EleutherAI/gpt-neox
 
-⭐ 7,484 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/EleutherAI/gpt-neox) · [官网](https://www.eleuther.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **供研究者在 GPU 上从零训练大规模自回归语言模型的库**
 
@@ -11,7 +11,7 @@ EleutherAI 维护的大规模语言模型训练库，基于 NVIDIA Megatron 并�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # HannaMeyer/CAST
 
-⭐ 140 · R · 推送 2026-11-20 · [GitHub](https://github.com/HannaMeyer/CAST) · [官网](https://hannameyer.github.io/CAST/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 包：为时空数据的 caret 建模提供空间交叉验证与变量选择**
 

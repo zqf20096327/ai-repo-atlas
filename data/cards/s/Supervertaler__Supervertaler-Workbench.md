@@ -1,6 +1,6 @@
 # Supervertaler/Supervertaler-Workbench
 
-⭐ 65 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Supervertaler/Supervertaler-Workbench) · [官网](https://supervertaler.com/) · 个人维护
+⭐ 65 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Supervertaler/Supervertaler-Workbench) · [官网](https://supervertaler.com/) · 个人维护
 
 **面向译员的免费开源 CAT 工具，含多 LLM 翻译**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Supervertaler/Supervertaler-Workbench 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-30"]
     y-axis "stars" 62 --> 66
     line [63, 64, 65, 64, 65, 65]
 ```
 
-2026-11-30 63 → 2026-12-29 65（+2）
+2026-12-01 63 → 2026-12-30 65（+2）
 
 
 ---

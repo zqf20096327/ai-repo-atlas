@@ -1,6 +1,6 @@
 # hcchengithub/peforth
 
-⭐ 37 · Python · 推送 2026-12-27 · [GitHub](https://github.com/hcchengithub/peforth) · [官网](https://hcchengithub.github.io/peforth/) · 个人维护 · 中文 README
+⭐ 37 · Python · 推送 2026-12-29 · [GitHub](https://github.com/hcchengithub/peforth) · [官网](https://hcchengithub.github.io/peforth/) · 个人维护 · 中文 README
 
 **AI 驱动的 Forth 编程环境：对话让 AI 写 Forth 代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hcchengithub/peforth 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-30 37 → 2026-12-29 37（+0）
+2026-12-01 37 → 2026-12-30 37（+0）
 
 
 ---

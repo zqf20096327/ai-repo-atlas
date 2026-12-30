@@ -1,6 +1,6 @@
 # evllabs/JGAAP
 
-⭐ 289 · Java · 推送 2026-03-18 · [GitHub](https://github.com/evllabs/JGAAP) · [官网](http://www.evllabs.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向非专家的文本作者归属分析工具**
 

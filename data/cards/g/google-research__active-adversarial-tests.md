@@ -1,6 +1,6 @@
 # google-research/active-adversarial-tests
 
-⭐ 25 · Python · 推送 2026-06-20 · [GitHub](https://github.com/google-research/active-adversarial-tests) · [官网](https://zimmerrol.github.io/active-tests/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **论文官方实现：主动测试提升对抗鲁棒性评估置信度**
 

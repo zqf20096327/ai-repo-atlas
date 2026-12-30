@@ -1,6 +1,6 @@
 # SiliconLabsSoftware/sisdk-release
 
-⭐ 13 · C · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/SiliconLabsSoftware/sisdk-release) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Silicon Labs Simplicity SDK 发布镜像仓库，仅供文档链接引用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

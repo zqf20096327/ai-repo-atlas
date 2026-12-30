@@ -1,6 +1,6 @@
 # leoxiaoping/pbottleRPA
 
-⭐ 154 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/leoxiaoping/pbottleRPA) · [官网](https://officetool.online/pbottle-rpa/) · 组织维护 · 中文 README
+⭐ 153 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/leoxiaoping/pbottleRPA) · [官网](https://officetool.online/pbottle-rpa/) · 组织维护 · 中文 README
 
 **面向专业用户的 RPA+AI 流程自动化软件**
 
@@ -45,12 +45,12 @@ Pbottle RPA 是一款轻量级桌面 RPA 软件，支持浏览器网页应用与
 ```mermaid
 xychart-beta
     title "leoxiaoping/pbottleRPA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 153 --> 155
-    line [154, 154]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 152 --> 155
+    line [154, 153]
 ```
 
-2026-11-30 154 → 2026-12-29 154（+0）
+2026-12-01 154 → 2026-12-30 153（-1）
 
 
 ---

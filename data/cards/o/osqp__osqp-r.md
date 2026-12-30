@@ -1,6 +1,6 @@
 # osqp/osqp-r
 
-⭐ 16 · R · Apache-2.0 · 推送 2026-02-28 · [GitHub](https://github.com/osqp/osqp-r) · [官网](https://osqp.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **OSQP 二次规划求解器的 R 语言接口**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # zidniryi/cutvii
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/zidniryi/cutvii) · [官网](https://cutvii.space) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zidniryi/cutvii) · [官网](https://cutvii.space) · 个人维护
 
 **离线优先的跨平台开源桌面视频编辑器，含端侧 AI 功能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zidniryi/cutvii 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-23", "2026-12-30"]
     y-axis "stars" 30 --> 34
     line [31, 32, 33, 33]
 ```
 
-2026-11-30 31 → 2026-12-29 33（+2）
+2026-12-01 31 → 2026-12-30 33（+2）
 
 
 ---

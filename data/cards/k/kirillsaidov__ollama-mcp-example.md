@@ -1,6 +1,6 @@
 # kirillsaidov/ollama-mcp-example
 
-⭐ 27 · Python · Unlicense · 推送 2026-07-10 · [GitHub](https://github.com/kirillsaidov/ollama-mcp-example) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向初学者的 Ollama MCP 服务器/客户端搭建示例**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Unlicense |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

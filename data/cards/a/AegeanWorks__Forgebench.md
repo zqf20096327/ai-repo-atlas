@@ -1,6 +1,6 @@
 # AegeanWorks/Forgebench
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/AegeanWorks/Forgebench) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/AegeanWorks/Forgebench) · 个人维护
 
 **面向模型修改的快速推理与编码基准工具**
 
@@ -45,12 +45,12 @@ Forgebench 是一个针对模型编辑的公开推理与编码基准：用户提
 ```mermaid
 xychart-beta
     title "AegeanWorks/Forgebench 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-27", "2026-12-30"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-20 3 → 2026-12-29 4（+1）
+2026-12-20 3 → 2026-12-30 4（+1）
 
 
 ---

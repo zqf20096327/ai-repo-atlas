@@ -1,6 +1,6 @@
 # justlovemaki/PrismFlowAgent
 
-⭐ 102 · JavaScript · GPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/justlovemaki/PrismFlowAgent) · [官网](https://hex2077.dev/) · 个人维护 · 中文 README
+⭐ 103 · JavaScript · GPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/justlovemaki/PrismFlowAgent) · [官网](https://hex2077.dev/) · 个人维护 · 中文 README
 
 **全栈自动化资讯抓取、AI 总结与多渠道分发系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "justlovemaki/PrismFlowAgent 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-18", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 98 --> 103
-    line [100, 99, 100, 101, 102, 102]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-18", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 98 --> 104
+    line [100, 99, 100, 101, 102, 103]
 ```
 
-2026-11-30 100 → 2026-12-29 102（+2）
+2026-12-01 100 → 2026-12-30 103（+3）
 
 
 ---

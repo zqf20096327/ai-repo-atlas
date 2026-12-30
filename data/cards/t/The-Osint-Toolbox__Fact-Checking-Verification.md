@@ -45,12 +45,12 @@ The-Osint-Toolbox 组织维护的资源目录页，按事实核查、图像验�
 ```mermaid
 xychart-beta
     title "The-Osint-Toolbox/Fact-Checking-Verification 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-30 69 → 2026-12-29 69（+0）
+2026-12-01 69 → 2026-12-30 69（+0）
 
 
 ---

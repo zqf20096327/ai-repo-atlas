@@ -1,6 +1,6 @@
 # openvenues/libpostal
 
-⭐ 4,939 · C · MIT · 推送 2026-05-13 · [GitHub](https://github.com/openvenues/libpostal) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **全球街道地址解析/归一化的 C 库，供地理与数据清洗使用**
 
@@ -11,7 +11,7 @@ libpostal 是纯 C 编写的街道地址解析与归一化库，面向处理地�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

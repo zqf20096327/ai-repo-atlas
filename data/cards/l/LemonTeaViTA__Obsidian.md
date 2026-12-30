@@ -1,6 +1,6 @@
 # LemonTeaViTA/Obsidian
 
-⭐ 10 · JavaScript · NOASSERTION · 推送 2026-10-16 · [GitHub](https://github.com/LemonTeaViTA/Obsidian) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 Java 后端与 AI 工程求职者的 Obsidian 技术题库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

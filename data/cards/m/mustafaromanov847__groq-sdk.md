@@ -1,6 +1,6 @@
 # mustafaromanov847/groq-sdk
 
-⭐ 436 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/mustafaromanov847/groq-sdk) · [官网](https://mustafaromanov847.github.io/groq-sdk/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 Groq 低延迟推理客户端（Python/TypeScript）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

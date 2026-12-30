@@ -1,6 +1,6 @@
 # cognisrun/cognis
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/cognisrun/cognis) · [官网](https://docs.cognis.run/) · 组织维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/cognisrun/cognis) · [官网](https://docs.cognis.run/) · 组织维护
 
 **自托管的多智能体工作平台：让 Agent 执行、协作、产出可审阅成果**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cognisrun/cognis 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-30"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-10 20 → 2026-12-29 20（+0）
+2026-12-10 20 → 2026-12-30 20（+0）
 
 
 ---

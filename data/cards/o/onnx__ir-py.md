@@ -1,6 +1,6 @@
 # onnx/ir-py
 
-⭐ 54 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/onnx/ir-py) · [官网](http://onnx.ai/ir-py/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Python 内存 IR 库：完整支持 ONNX 规范的图构建与变换**
 
@@ -11,7 +11,7 @@ onnx/ir-py 提供 ONNX 模型的内存中间表示（IR），覆盖完整 ONNX �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

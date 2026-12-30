@@ -1,6 +1,6 @@
 # sustainable-computing-io/kepler-model-server
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-03-19 · [GitHub](https://github.com/sustainable-computing-io/kepler-model-server) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Kepler 功耗模型的训练与服务基础设施**
 
@@ -11,7 +11,7 @@ Kepler 项目的模型服务器组件，包含模型服务器、estimator、离�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

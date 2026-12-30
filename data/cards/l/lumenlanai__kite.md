@@ -1,6 +1,6 @@
 # lumenlanai/kite
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/lumenlanai/kite) · [官网](https://kite.lumenlan.com) · 个人维护 · 中文 README
+⭐ 3 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/lumenlanai/kite) · [官网](https://kite.lumenlan.com) · 个人维护 · 中文 README
 
 **自托管浏览器控制台：调度多台电脑上的编码智能体**
 
@@ -46,12 +46,12 @@ Kite（云鸢）是一个自托管的智能体开发环境（ADE），由 kite-r
 ```mermaid
 xychart-beta
     title "lumenlanai/kite 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-26 3 → 2026-12-29 3（+0）
+2026-12-26 3 → 2026-12-30 3（+0）
 
 
 ---

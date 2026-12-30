@@ -1,6 +1,6 @@
 # AP6YC/AdaptiveResonance.jl
 
-⭐ 28 · Julia · MIT · 推送 2026-10-15 · [GitHub](https://github.com/AP6YC/AdaptiveResonance.jl) · [官网](https://AP6YC.github.io/AdaptiveResonance.jl) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Julia 实现的自适应共振理论（ART）算法库，供科研与工程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

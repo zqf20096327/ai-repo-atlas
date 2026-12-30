@@ -1,6 +1,6 @@
 # YSocialTwin/YSocial
 
-⭐ 39 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/YSocialTwin/YSocial) · [官网](https://y-not.social) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向计算社会科学的 LLM 驱动社交媒体数字孪生仿真平台**
 
@@ -11,7 +11,7 @@ YSocial 提供零代码环境运行社交媒体仿真：LLM 智能体与真人�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

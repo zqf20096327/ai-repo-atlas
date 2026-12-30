@@ -1,6 +1,6 @@
 # hyeonsangjeon/Hyperparameters-Optimization
 
-⭐ 17 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/hyeonsangjeon/Hyperparameters-Optimization) · 个人维护 · 中文 README
+⭐ 17 · Jupyter Notebook · MIT · 推送 2026-12-29 · [GitHub](https://github.com/hyeonsangjeon/Hyperparameters-Optimization) · 个人维护 · 中文 README
 
 **英韩双语 HPO 实验设计教学实验室：等预算多基准对比教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hyeonsangjeon/Hyperparameters-Optimization 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-03", "2026-12-30"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-03 17 → 2026-12-29 17（+0）
+2026-12-03 17 → 2026-12-30 17（+0）
 
 
 ---

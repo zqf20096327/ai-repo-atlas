@@ -1,6 +1,6 @@
 # Xqqqskye/wuhan-smart-city-digital-twin
 
-⭐ 49 · Python · 推送 2026-12-23 · [GitHub](https://github.com/Xqqqskye/wuhan-smart-city-digital-twin) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **武汉 3D 数字孪生多智能体平台：B 端选址与出行决策**
 

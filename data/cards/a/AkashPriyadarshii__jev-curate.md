@@ -1,6 +1,6 @@
 # AkashPriyadarshii/jev-curate
 
-⭐ 117 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/AkashPriyadarshii/jev-curate) · [官网](https://jev-curate.vercel.app) · 个人维护
+⭐ 117 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/AkashPriyadarshii/jev-curate) · [官网](https://jev-curate.vercel.app) · 个人维护
 
 **面向 LLM 训练数据筛选的 Parquet/JSONL 数据集过滤 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AkashPriyadarshii/jev-curate 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-22", "2026-12-30"]
     y-axis "stars" 115 --> 119
     line [116, 117, 118, 117, 117]
 ```
 
-2026-11-30 116 → 2026-12-29 117（+1）
+2026-12-01 116 → 2026-12-30 117（+1）
 
 
 ---

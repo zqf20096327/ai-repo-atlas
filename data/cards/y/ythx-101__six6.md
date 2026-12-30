@@ -1,6 +1,6 @@
 # ythx-101/six6
 
-⭐ 21 · Python · 推送 2026-11-12 · [GitHub](https://github.com/ythx-101/six6) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 AI Agent 的零依赖文件式记忆与认知模块集（6 模块）**
 

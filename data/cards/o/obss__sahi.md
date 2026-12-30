@@ -1,6 +1,6 @@
 # obss/sahi
 
-⭐ 5,666 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/obss/sahi) · [官网](https://obss.github.io/sahi/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给检测模型做切片推理的视觉库：大图小目标不漏检**
 
@@ -11,7 +11,7 @@ SAHI 提供切片辅助超推理：将大图切为重叠切片，在各切片上
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

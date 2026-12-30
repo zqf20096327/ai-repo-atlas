@@ -1,6 +1,6 @@
 # Microck/font-mcp
 
-⭐ 10 · TypeScript · 推送 2026-11-18 · [GitHub](https://github.com/Microck/font-mcp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **MCP 字体设计顾问服务器：研究并推荐适配项目的字体**
 

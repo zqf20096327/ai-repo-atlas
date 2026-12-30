@@ -1,6 +1,6 @@
 # fjl-gj/meshdesk
 
-⭐ 3 · Dart · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/fjl-gj/meshdesk) · [官网](https://meshdeskai.com) · 组织维护 · 中文 README
+⭐ 3 · Dart · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/fjl-gj/meshdesk) · [官网](https://meshdeskai.com) · 组织维护 · 中文 README
 
 **在手机上控制多台电脑的 AI 编程代理会话**
 
@@ -47,12 +47,12 @@ MeshDesk 由运行在电脑端的 Bridge 与 Android/Web 客户端组成：Bridg
 ```mermaid
 xychart-beta
     title "fjl-gj/meshdesk 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-25 3 → 2026-12-29 3（+0）
+2026-12-25 3 → 2026-12-30 3（+0）
 
 
 ---

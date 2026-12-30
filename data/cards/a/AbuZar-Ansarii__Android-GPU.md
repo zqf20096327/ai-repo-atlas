@@ -1,6 +1,6 @@
 # AbuZar-Ansarii/Android-GPU
 
-⭐ 40 · HTML · MIT · 推送 2026-11-03 · [GitHub](https://github.com/AbuZar-Ansarii/Android-GPU) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 Android 手机变成 PC 的离线本地 LLM 推理加速器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

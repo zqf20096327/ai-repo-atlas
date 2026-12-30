@@ -1,6 +1,6 @@
 # datatorch/python
 
-⭐ 10 · Python · 推送 2026-12-10 · [GitHub](https://github.com/datatorch/python) · [官网](https://docs.datatorch.io/python) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **DataTorch 数据标注平台的 Python API 与 CLI 客户端**
 

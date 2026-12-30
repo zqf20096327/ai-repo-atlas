@@ -1,6 +1,6 @@
 # augustwester/searchthearxiv
 
-⭐ 177 · Python · GPL-3.0 · 推送 2026-05-17 · [GitHub](https://github.com/augustwester/searchthearxiv) · [官网](https://searchthearxiv.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 arXiv 逾 50 万篇 ML 论文的语义搜索引擎源码**
 
@@ -11,7 +11,7 @@ searchthearxiv.com 网站的实现代码，对 arXiv 上超过 50 万篇机器�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

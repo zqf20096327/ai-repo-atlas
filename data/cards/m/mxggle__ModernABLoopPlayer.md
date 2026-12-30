@@ -1,6 +1,6 @@
 # mxggle/ModernABLoopPlayer
 
-⭐ 11 · TypeScript · 推送 2026-04-16 · [GitHub](https://github.com/mxggle/ModernABLoopPlayer) · [官网](https://loopmate.harrysui.me/) · 个人维护
+⭐ 12 · TypeScript · 推送 2026-04-16 · [GitHub](https://github.com/mxggle/ModernABLoopPlayer) · [官网](https://loopmate.harrysui.me/) · 个人维护
 
 **给语言学习者与音乐人的 A-B 循环播放跟读录音 Web 应用**
 
@@ -46,12 +46,12 @@ LoopMate 是一个 Web 端音视频循环播放器，面向语言学习者、音
 ```mermaid
 xychart-beta
     title "mxggle/ModernABLoopPlayer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-30 12（+2）
 
 
 ---

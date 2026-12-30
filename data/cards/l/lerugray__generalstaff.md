@@ -45,12 +45,12 @@ GeneralStaff 是一个本地运行、自带密钥（BYOK）的自主编码 Agent
 ```mermaid
 xychart-beta
     title "lerugray/generalstaff 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 20（+0）
 
 
 ---

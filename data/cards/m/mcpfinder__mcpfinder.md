@@ -1,6 +1,6 @@
 # mcpfinder/mcpfinder
 
-⭐ 17 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/mcpfinder/mcpfinder) · [官网](https://mcpfinder.dev) · 个人维护
+⭐ 17 · JavaScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/mcpfinder/mcpfinder) · [官网](https://mcpfinder.dev) · 个人维护
 
 **供 AI 助手搜索、评估并安装其他 MCP 服务器的 MCP 服务器**
 
@@ -45,12 +45,12 @@ MCPfinder 是一层面向 agent 的 MCP 服务器发现层，聚合 Official MCP
 ```mermaid
 xychart-beta
     title "mcpfinder/mcpfinder 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-30"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-30 16 → 2026-12-29 17（+1）
+2026-12-01 16 → 2026-12-30 17（+1）
 
 
 ---

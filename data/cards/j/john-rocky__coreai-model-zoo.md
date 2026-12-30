@@ -1,6 +1,6 @@
 # john-rocky/coreai-model-zoo
 
-⭐ 472 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/john-rocky/coreai-model-zoo) · [官网](https://john-rocky.github.io/coreai-model-zoo/) · 个人维护
+⭐ 472 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/john-rocky/coreai-model-zoo) · [官网](https://john-rocky.github.io/coreai-model-zoo/) · 个人维护
 
 **为 iOS/macOS 开发者提供 Core AI 端侧模型目录与转换配方**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "john-rocky/coreai-model-zoo 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-16", "2026-12-21", "2026-12-24", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-16", "2026-12-21", "2026-12-24", "2026-12-28", "2026-12-30"]
     y-axis "stars" 465 --> 473
     line [466, 467, 468, 469, 470, 471, 472, 472]
 ```
 
-2026-11-30 466 → 2026-12-29 472（+6）
+2026-12-01 466 → 2026-12-30 472（+6）
 
 
 ---

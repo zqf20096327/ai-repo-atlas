@@ -1,6 +1,6 @@
 # psySoo215/RAG-MathStar
 
-⭐ 12 · 推送 2026-07-09 · [GitHub](https://github.com/psySoo215/RAG-MathStar) · [官网](http://starvii.tpddns.cn:9001/info) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向多学段数学问答的 RAG 智能解答系统与量化模型**
 

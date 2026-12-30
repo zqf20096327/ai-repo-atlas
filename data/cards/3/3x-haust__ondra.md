@@ -1,6 +1,6 @@
 # 3x-haust/ondra
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/3x-haust/ondra) · [官网](https://axolotl.zip/ondra) · 个人维护 · 中文 README
+⭐ 24 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/3x-haust/ondra) · [官网](https://axolotl.zip/ondra) · 个人维护 · 中文 README
 
 **macOS/Win/Linux 的 AI 工作区：拆分任务、调用工具并核验结果**
 
@@ -47,12 +47,12 @@ Ondra 是一个面向终端用户与开发者的 AI 工作区应用：在单一�
 ```mermaid
 xychart-beta
     title "3x-haust/ondra 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-14", "2026-12-30"]
     y-axis "stars" 5 --> 25
     line [6, 11, 24, 24]
 ```
 
-2026-11-30 6 → 2026-12-29 24（+18）
+2026-12-01 6 → 2026-12-30 24（+18）
 
 
 ---

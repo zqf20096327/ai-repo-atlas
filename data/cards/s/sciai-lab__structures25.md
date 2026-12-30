@@ -1,6 +1,6 @@
 # sciai-lab/structures25
 
-⭐ 28 · Python · LGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/sciai-lab/structures25) · [官网](https://sciai-lab.github.io/structures25/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用等变图神经网络的机器学习无轨道DFT 库**
 
@@ -11,7 +11,7 @@ JACS 2025 论文《Stable and Accurate Orbital-Free Density Functional Theory Po
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | LGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

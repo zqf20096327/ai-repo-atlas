@@ -1,6 +1,6 @@
 # agrumery/aGrUM
 
-⭐ 63 · Jupyter Notebook · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/agrumery/aGrUM) · [官网](https://agrum.org) · 组织维护
+⭐ 63 · Jupyter Notebook · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/agrumery/aGrUM) · [官网](https://agrum.org) · 组织维护
 
 **给开发者的贝叶斯网络等图模型 C++/Python 库**
 
@@ -47,12 +47,12 @@ aGrUM 是基于图模型（贝叶斯网络、影响图、决策树、GAI 网络�
 ```mermaid
 xychart-beta
     title "agrumery/aGrUM 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-30"]
     y-axis "stars" 61 --> 64
     line [62, 63, 63]
 ```
 
-2026-11-30 62 → 2026-12-29 63（+1）
+2026-12-01 62 → 2026-12-30 63（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # google/XNNPACK
 
-⭐ 2,554 · C · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/google/XNNPACK) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向移动/服务器/Web 的神经网络算子优化库，供框架底层加速**
 
@@ -11,7 +11,7 @@ XNNPACK 是在 ARM、x86、WebAssembly、RISC-V 及 Hexagon 平台上运行的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

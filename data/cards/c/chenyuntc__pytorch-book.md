@@ -1,6 +1,6 @@
 # chenyuntc/pytorch-book
 
-⭐ 12,844 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/chenyuntc/pytorch-book) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **PyTorch 中文入门教程与实战项目代码库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

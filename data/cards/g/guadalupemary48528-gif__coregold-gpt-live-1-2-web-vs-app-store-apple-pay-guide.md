@@ -1,6 +1,6 @@
 # guadalupemary48528-gif/coregold-gpt-live-1-2-web-vs-app-store-apple-pay-guide
 
-⭐ 12 · 推送 2026-12-23 · [GitHub](https://github.com/guadalupemary48528-gif/coregold-gpt-live-1-2-web-vs-app-store-apple-pay-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 24 · 推送 2026-12-23 · [GitHub](https://github.com/guadalupemary48528-gif/coregold-gpt-live-1-2-web-vs-app-store-apple-pay-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教程：对比 ChatGPT 网页/应用订阅渠道并教绑卡付款**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "guadalupemary48528-gif/coregold-gpt-live-1-2-web-vs-app-store-apple-pay-guide 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 8 --> 13
-    line [9, 12, 12]
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 8 --> 25
+    line [9, 12, 24]
 ```
 
-2026-12-24 9 → 2026-12-29 12（+3）
+2026-12-24 9 → 2026-12-30 24（+15）
 
 
 ---

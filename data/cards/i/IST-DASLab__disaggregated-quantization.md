@@ -1,6 +1,6 @@
 # IST-DASLab/disaggregated-quantization
 
-⭐ 48 · Jupyter Notebook · 推送 2026-10-21 · [GitHub](https://github.com/IST-DASLab/disaggregated-quantization) · [官网](https://arxiv.org/abs/2609.26333) · 组织维护
+⭐ 48 · Jupyter Notebook · 推送 2026-12-29 · [GitHub](https://github.com/IST-DASLab/disaggregated-quantization) · [官网](https://arxiv.org/abs/2609.26333) · 组织维护
 
 **LLM 预填充/解码阶段差异化量化（DQ）的研究代码库**
 
@@ -47,12 +47,12 @@ IST-DASLab 发布的论文官方代码库：提出 disaggregated quantization，
 ```mermaid
 xychart-beta
     title "IST-DASLab/disaggregated-quantization 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-27", "2026-12-30"]
     y-axis "stars" 40 --> 49
     line [41, 42, 43, 44, 45, 46, 47, 48, 48]
 ```
 
-2026-11-30 41 → 2026-12-29 48（+7）
+2026-12-01 41 → 2026-12-30 48（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # Sklyvan/AgeGenderPrediction
 
-⭐ 30 · Jupyter Notebook · GPL-3.0 · 推送 2026-07-22 · [GitHub](https://github.com/Sklyvan/AgeGenderPrediction) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **两阶段深度学习管线：人脸检测并预测年龄段与性别**
 
@@ -11,7 +11,7 @@ Deep Learning 2022 课程最终项目，含两阶段管线：先用 YOLOv5（WID
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

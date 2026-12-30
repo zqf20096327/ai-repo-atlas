@@ -1,6 +1,6 @@
 # Projects-Developer/Top-10-MCA-Projects-Ideas
 
-⭐ 10 · 推送 2026-01-22 · [GitHub](https://github.com/Projects-Developer/Top-10-MCA-Projects-Ideas) · [官网](https://www.finalproject.in/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 MCA 毕业生的项目选题清单，附教程与材料获取方式**
 

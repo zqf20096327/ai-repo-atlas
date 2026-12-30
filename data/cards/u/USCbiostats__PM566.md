@@ -1,6 +1,6 @@
 # USCbiostats/PM566
 
-⭐ 18 · R · 推送 2026-12-03 · [GitHub](https://github.com/USCbiostats/PM566) · [官网](https://uscbiostats.github.io/PM566/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **南加州大学健康数据科学课程（PM566）教学资料仓库**
 

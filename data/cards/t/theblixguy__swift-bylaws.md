@@ -1,6 +1,6 @@
 # theblixguy/swift-bylaws
 
-⭐ 58 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/theblixguy/swift-bylaws) · [官网](https://theblixguy.github.io/swift-bylaws/documentation/bylaws/) · 个人维护
+⭐ 58 · Swift · MIT · 推送 2026-12-28 · [GitHub](https://github.com/theblixguy/swift-bylaws) · [官网](https://theblixguy.github.io/swift-bylaws/documentation/bylaws/) · 个人维护
 
 **Swift 架构规则检查器：供开发者与编码 agent 强制项目规范**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "theblixguy/swift-bylaws 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-25", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-25", "2026-12-26", "2026-12-30"]
     y-axis "stars" 52 --> 59
     line [53, 54, 55, 56, 57, 58, 58]
 ```
 
-2026-11-30 53 → 2026-12-29 58（+5）
+2026-12-01 53 → 2026-12-30 58（+5）
 
 
 ---

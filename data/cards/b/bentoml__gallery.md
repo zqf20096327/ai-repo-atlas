@@ -1,6 +1,6 @@
 # bentoml/gallery
 
-⭐ 145 · 推送 2026-12-10 · [GitHub](https://github.com/bentoml/gallery) · [官网](https://bentoml.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **BentoML 官方示例项目集合**
 

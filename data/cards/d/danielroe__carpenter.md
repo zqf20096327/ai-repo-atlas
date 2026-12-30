@@ -1,6 +1,6 @@
 # danielroe/carpenter
 
-⭐ 77 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/danielroe/carpenter) · [官网](https://github.com/nuxt/nuxt) · 个人维护
+⭐ 77 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/danielroe/carpenter) · [官网](https://github.com/nuxt/nuxt) · 个人维护
 
 **面向 Nuxt 仓库的 LLM 驱动 issue 分类机器人**
 
@@ -46,12 +46,12 @@ Carpenter 是部署在 Vercel 上的 GitHub 机器人，通过 webhook 监听 Nu
 ```mermaid
 xychart-beta
     title "danielroe/carpenter 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-30"]
     y-axis "stars" 75 --> 78
     line [76, 77, 77]
 ```
 
-2026-11-30 76 → 2026-12-29 77（+1）
+2026-12-01 76 → 2026-12-30 77（+1）
 
 
 ---

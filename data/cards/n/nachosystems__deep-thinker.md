@@ -1,6 +1,6 @@
 # nachosystems/deep-thinker
 
-⭐ 14 · TypeScript · MIT · 推送 2026-05-23 · [GitHub](https://github.com/nachosystems/deep-thinker) · [官网](https://www.npmjs.com/package/deep-thinker) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 MCP 客户端提供结构化深度推理服务的认知思考服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

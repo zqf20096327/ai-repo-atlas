@@ -1,6 +1,6 @@
 # T-Onix/opencode-provider-manager
 
-⭐ 6 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/T-Onix/opencode-provider-manager) · 个人维护
+⭐ 6 · TypeScript · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/T-Onix/opencode-provider-manager) · 个人维护
 
 **OpenCode 插件：在 TUI 中添加管理自定义 AI Provider**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "T-Onix/opencode-provider-manager 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-15", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-15", "2026-12-18", "2026-12-30"]
     y-axis "stars" 3 --> 7
     line [4, 5, 6, 6]
 ```
 
-2026-12-10 4 → 2026-12-29 6（+2）
+2026-12-10 4 → 2026-12-30 6（+2）
 
 
 ---

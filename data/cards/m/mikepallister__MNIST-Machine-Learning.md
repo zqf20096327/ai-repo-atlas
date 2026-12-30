@@ -1,6 +1,6 @@
 # mikepallister/MNIST-Machine-Learning
 
-⭐ 30 · 推送 2026-02-05 · [GitHub](https://github.com/mikepallister/MNIST-Machine-Learning) · [官网](https://www.youtube.com/edit?o=U&video_id=kCL065_0zTY) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Excel 中用神经网络识别 MNIST 手写数字的教学项目**
 

@@ -1,6 +1,6 @@
 # Lord1Egypt/RA-Skills
 
-⭐ 12 · 推送 2026-12-27 · [GitHub](https://github.com/Lord1Egypt/RA-Skills) · [官网](https://github.com/Lord1Egypt/RA-Skills) · 个人维护
+⭐ 13 · 推送 2026-12-29 · [GitHub](https://github.com/Lord1Egypt/RA-Skills) · [官网](https://github.com/Lord1Egypt/RA-Skills) · 个人维护
 
 **离线可用的 90,896 条 Hermes Agent 技能聚合仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lord1Egypt/RA-Skills 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 10 --> 13
-    line [12, 11, 12, 11, 12, 12]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 10 --> 14
+    line [12, 11, 12, 11, 12, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # AlvaroCavalcante/hand-face-detector
 
-⭐ 18 · Python · 推送 2026-01-15 · [GitHub](https://github.com/AlvaroCavalcante/hand-face-detector) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **手语场景的手部与面部检测数据集、预训练模型及代码**
 

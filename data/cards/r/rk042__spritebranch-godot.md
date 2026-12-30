@@ -1,6 +1,6 @@
 # rk042/spritebranch-godot
 
-⭐ 6 · GDScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rk042/spritebranch-godot) · 个人维护
+⭐ 8 · GDScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rk042/spritebranch-godot) · 个人维护
 
 **Godot 内用 OpenAI 生成并管理 2D 游戏素材的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rk042/spritebranch-godot 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
 ```
 
-2026-12-28 6 → 2026-12-29 6（+0）
+2026-12-28 6 → 2026-12-30 8（+2）
 
 
 ---

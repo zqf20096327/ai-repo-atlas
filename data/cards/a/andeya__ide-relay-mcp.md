@@ -1,6 +1,6 @@
 # andeya/ide-relay-mcp
 
-⭐ 71 · Rust · MIT · 推送 2026-04-27 · [GitHub](https://github.com/andeya/ide-relay-mcp) · 个人维护 · 中文 README
+⭐ 70 · Rust · MIT · 推送 2026-04-27 · [GitHub](https://github.com/andeya/ide-relay-mcp) · 个人维护 · 中文 README
 
 **给 AI 编程 agent 加人工审查检查点的 MCP 桌面工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "andeya/ide-relay-mcp 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 70 --> 73
-    line [72, 71, 71]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 69 --> 73
+    line [72, 71, 70]
 ```
 
-2026-11-30 72 → 2026-12-29 71（-1）
+2026-12-01 72 → 2026-12-30 70（-2）
 
 
 ---

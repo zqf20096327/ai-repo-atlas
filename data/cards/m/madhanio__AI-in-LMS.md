@@ -1,6 +1,6 @@
 # madhanio/AI-in-LMS
 
-⭐ 25 · Dart · 推送 2026-07-14 · [GitHub](https://github.com/madhanio/AI-in-LMS) · 个人维护
+⭐ 26 · Dart · 推送 2026-07-14 · [GitHub](https://github.com/madhanio/AI-in-LMS) · 个人维护
 
 **Moodle 集成的 RAG 学术答疑助手，含 Flutter 移动端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "madhanio/AI-in-LMS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-30 26（+1）
 
 
 ---

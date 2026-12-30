@@ -1,6 +1,6 @@
 # Raymvp/HACSurv
 
-⭐ 14 · Jupyter Notebook · 推送 2026-06-06 · [GitHub](https://github.com/Raymvp/HACSurv) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AISTATS 2025 论文 HACSurv 的 PyTorch 实现：依赖竞争风险的生存分析**
 

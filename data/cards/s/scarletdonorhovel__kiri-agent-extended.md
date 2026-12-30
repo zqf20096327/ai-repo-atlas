@@ -1,6 +1,6 @@
 # scarletdonorhovel/kiri-agent-extended
 
-⭐ 43 · 推送 2026-12-04 · [GitHub](https://github.com/scarletdonorhovel/kiri-agent-extended) · 组织维护
+⭐ 42 · 推送 2026-12-04 · [GitHub](https://github.com/scarletdonorhovel/kiri-agent-extended) · 组织维护
 
 **面向开发者的 Rust 编码 Agent CLI 社区分叉，扩展多模型接入**
 
@@ -47,12 +47,12 @@ libracoder/kiri 的社区扩展分叉：在保留上游单 Rust 二进制、流�
 ```mermaid
 xychart-beta
     title "scarletdonorhovel/kiri-agent-extended 星数(近 9 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-18", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 27 --> 226
-    line [210, 208, 206, 199, 198, 155, 154, 43, 43]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-18", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 26 --> 226
+    line [210, 208, 206, 199, 198, 155, 154, 43, 42]
 ```
 
-2026-12-05 210 → 2026-12-29 43（-167）
+2026-12-05 210 → 2026-12-30 42（-168）
 
 
 ---

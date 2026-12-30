@@ -1,6 +1,6 @@
 # huggingface/sentence-transformers
 
-⭐ 19,436 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/huggingface/sentence-transformers) · [官网](https://www.sbert.net) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为开发者提供句向量嵌入、检索与重排序的计算和训练框架**
 
@@ -11,7 +11,7 @@ Python 框架，提供四类模型的统一接口：Sentence Transformer 嵌入�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

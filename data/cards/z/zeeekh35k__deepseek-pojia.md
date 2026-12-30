@@ -1,6 +1,6 @@
 # zeeekh35k/deepseek-pojia
 
-⭐ 690 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/zeeekh35k/deepseek-pojia) · [官网](https://zeeekh35k.github.io/deepseek-pojia/) · 个人维护 · 中文 README
+⭐ 961 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/zeeekh35k/deepseek-pojia) · [官网](https://zeeekh35k.github.io/deepseek-pojia/) · 个人维护 · 中文 README
 
 **为 DeepSeek 等模型提供破限提示词预设与规则包的用户工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zeeekh35k/deepseek-pojia 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 536 --> 704
-    line [550, 662, 685, 690, 690]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 509 --> 1002
+    line [550, 662, 685, 690, 961]
 ```
 
-2026-12-25 550 → 2026-12-29 690（+140）
+2026-12-25 550 → 2026-12-30 961（+411）
 
 
 ---

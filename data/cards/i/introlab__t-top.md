@@ -1,6 +1,6 @@
 # introlab/t-top
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/introlab/t-top) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **开源桌面社交陪护机器人平台：音频视觉感知与人机交互**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

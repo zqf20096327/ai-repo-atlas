@@ -1,6 +1,6 @@
 # BlackLotus0930/Lemona_Studio
 
-⭐ 85 · TypeScript · Apache-2.0 · 推送 2026-03-21 · [GitHub](https://github.com/BlackLotus0930/Lemona_Studio) · [官网](https://lemona.studio) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向长篇创作的集成 AI 写作编辑器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Greal-dev/goldenbrain
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Greal-dev/goldenbrain) · 个人维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Greal-dev/goldenbrain) · 个人维护
 
 **本地的 AI 编码 agent 任务编排台：任务即 Markdown 笔记**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Greal-dev/goldenbrain 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7, 7]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 3 --> 9
+    line [4, 5, 6, 7, 8]
 ```
 
-2026-11-30 4 → 2026-12-29 7（+3）
+2026-12-01 4 → 2026-12-30 8（+4）
 
 
 ---

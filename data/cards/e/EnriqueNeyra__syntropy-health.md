@@ -1,6 +1,6 @@
 # EnriqueNeyra/syntropy-health
 
-⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/EnriqueNeyra/syntropy-health) · [官网](https://health.syntropylabs.io/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管个人健康档案：聚合各处医疗与穿戴数据**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

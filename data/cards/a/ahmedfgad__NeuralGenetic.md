@@ -1,6 +1,6 @@
 # ahmedfgad/NeuralGenetic
 
-⭐ 253 · Python · 推送 2026-10-17 · [GitHub](https://github.com/ahmedfgad/NeuralGenetic) · [官网](https://pygad.readthedocs.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用遗传算法训练神经网络的 Python 库（PyGAD 的 gann 模块源码仓库）**
 

@@ -1,6 +1,6 @@
 # huggingface/chat-template-playground
 
-⭐ 12 · TypeScript · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/chat-template-playground) · [官网](https://huggingface.co/spaces/huggingfacejs/chat-template-playground) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **试验聊天 UI 与聊天模板的 SvelteKit 在线 Playgroun**
 

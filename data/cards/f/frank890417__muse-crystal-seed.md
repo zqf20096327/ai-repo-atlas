@@ -1,6 +1,6 @@
 # frank890417/muse-crystal-seed
 
-⭐ 44 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/frank890417/muse-crystal-seed) · [官网](https://muse.cheyuwu.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在 Claude Code 上培育个人 AI agent 的晶种模板集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

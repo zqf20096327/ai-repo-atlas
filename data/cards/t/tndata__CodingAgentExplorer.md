@@ -1,6 +1,6 @@
 # tndata/CodingAgentExplorer
 
-⭐ 55 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tndata/CodingAgentExplorer) · [官网](https://nestenius.se/ai/introducing-the-coding-agent-explorer-net/) · 组织维护
+⭐ 55 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/tndata/CodingAgentExplorer) · [官网](https://nestenius.se/ai/introducing-the-coding-agent-explorer-net/) · 组织维护
 
 **为开发者提供实时检视 AI 编码代理 API 调用的代理与面板**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tndata/CodingAgentExplorer 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-30"]
     y-axis "stars" 54 --> 57
     line [55, 56, 55, 55]
 ```
 
-2026-11-30 55 → 2026-12-29 55（+0）
+2026-12-01 55 → 2026-12-30 55（+0）
 
 
 ---

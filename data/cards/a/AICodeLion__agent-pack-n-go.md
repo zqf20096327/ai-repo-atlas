@@ -1,6 +1,6 @@
 # AICodeLion/agent-pack-n-go
 
-⭐ 92 · Shell · 推送 2026-03-08 · [GitHub](https://github.com/AICodeLion/agent-pack-n-go) · [官网](https://clawhub.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把 OpenClaw AI Agent 一句话克隆到新 Linux 设备的 Skill**
 

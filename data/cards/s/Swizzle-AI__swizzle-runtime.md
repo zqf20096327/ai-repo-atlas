@@ -1,6 +1,6 @@
 # Swizzle-AI/swizzle-runtime
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Swizzle-AI/swizzle-runtime) · [官网](https://swizzle-ten.vercel.app) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Rust 编写的本地 LLM 推理运行时，读取 GGUF/.ktc 模型**
 
@@ -11,7 +11,7 @@ Swizzle Runtime 是用 Rust 编写的本地推理运行时，读取 GGUF 与 .kt
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

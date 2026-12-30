@@ -1,6 +1,6 @@
 # alexanderdh1/memjoin
 
-⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/alexanderdh1/memjoin) · [官网](https://github.com/alexanderdh1/memjoin/blob/main/docs/writeup.md) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/alexanderdh1/memjoin) · [官网](https://github.com/alexanderdh1/memjoin/blob/main/docs/writeup.md) · 个人维护
 
 **为 Claude Code 提供单人长期记忆的 MCP 服务器与 hooks 集合**
 
@@ -45,12 +45,12 @@ memjoin 通过 Claude Code hooks 与 MCP 服务器，在本地单个 SQLite 文�
 ```mermaid
 xychart-beta
     title "alexanderdh1/memjoin 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-29 3（+0）
+2026-12-24 3 → 2026-12-30 3（+0）
 
 
 ---

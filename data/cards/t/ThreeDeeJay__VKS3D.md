@@ -1,6 +1,6 @@
 # ThreeDeeJay/VKS3D
 
-⭐ 13 · C · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/ThreeDeeJay/VKS3D) · [官网](https://airtable.com/appByPZJsOQSVGDID/shrAfMuGs1IOIEpRT?gtyDn=b%3AWzAsWyI3T05lYiIsNixbInNlbDNidUxBR0w1SHhiQXZ1Il0sImdGWUgwIl1d&uMgeK=recMg6WtuLtg9MUbS) · 个人维护
+⭐ 13 · C · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/ThreeDeeJay/VKS3D) · [官网](https://airtable.com/appByPZJsOQSVGDID/shrAfMuGs1IOIEpRT?gtyDn=b%3AWzAsWyI3T05lYiIsNixbInNlbDNidUxBR0w1SHhiQXZ1Il0sImdGWUgwIl1d&uMgeK=recMg6WtuLtg9MUbS) · 个人维护
 
 **给 Vulkan 应用透明注入 SBS 立体 3D 渲染的驱动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ThreeDeeJay/VKS3D 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-21", "2026-12-30"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-30 11 → 2026-12-29 13（+2）
+2026-12-01 11 → 2026-12-30 13（+2）
 
 
 ---

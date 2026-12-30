@@ -1,6 +1,6 @@
 # auroxion/ori
 
-⭐ 14 · C++ · GPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/auroxion/ori) · 个人维护
+⭐ 15 · C++ · GPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/auroxion/ori) · 个人维护
 
 **面向 Linux 终端用户的 AI 助手，TUI+Web 界面接入 OpenRouter**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "auroxion/ori 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14, 14]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-30 12 → 2026-12-29 14（+2）
+2026-12-01 12 → 2026-12-30 15（+3）
 
 
 ---

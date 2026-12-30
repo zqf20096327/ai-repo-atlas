@@ -1,6 +1,6 @@
 # daniel-ngo82/qdrant
 
-⭐ 437 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/daniel-ngo82/qdrant) · [官网](https://daniel-ngo82.github.io/qdrant/) · 个人维护
+⭐ 508 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/daniel-ngo82/qdrant) · [官网](https://daniel-ngo82.github.io/qdrant/) · 个人维护
 
 **面向 Windows 用户的 Qdrant 向量数据库参考页与安装器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "daniel-ngo82/qdrant 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 11 --> 475
-    line [49, 189, 265, 376, 437, 437]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 4 --> 553
+    line [49, 189, 265, 376, 437, 508]
 ```
 
-2026-12-24 49 → 2026-12-29 437（+388）
+2026-12-24 49 → 2026-12-30 508（+459）
 
 
 ---

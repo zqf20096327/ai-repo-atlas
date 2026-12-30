@@ -1,6 +1,6 @@
 # GrandpaEJ/Agent-EJ
 
-⭐ 12 · C · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/GrandpaEJ/Agent-EJ) · 个人维护
+⭐ 13 · C · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/GrandpaEJ/Agent-EJ) · 个人维护
 
 **纯 C11 的 AI agent 与免 Java Android 逆向工具套件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "GrandpaEJ/Agent-EJ 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-21", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-12-19", "2026-12-21", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-12-19 10 → 2026-12-29 12（+2）
+2026-12-19 10 → 2026-12-30 13（+3）
 
 
 ---

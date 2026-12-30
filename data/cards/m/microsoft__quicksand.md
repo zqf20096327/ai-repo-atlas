@@ -1,6 +1,6 @@
 # microsoft/quicksand
 
-⭐ 460 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/quicksand) · [官网](https://microsoft.github.io/quicksand/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 AI 代理在本地硬件隔离 VM 中运行 Docker 镜像的沙箱库**
 
@@ -11,7 +11,7 @@ Microsoft 出品的 Python 沙箱库：无需 Docker、WSL2、root 权限或云�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

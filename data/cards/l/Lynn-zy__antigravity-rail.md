@@ -1,6 +1,6 @@
 # Lynn-zy/antigravity-rail
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Lynn-zy/antigravity-rail) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Lynn-zy/antigravity-rail) · 个人维护 · 中文 README
 
 **为 Antigravity 智能体提供行为护栏与侧边栏控制面板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lynn-zy/antigravity-rail 星数(近 5 点)"
-    x-axis ["2026-12-07", "2026-12-19", "2026-12-21", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-07", "2026-12-19", "2026-12-21", "2026-12-25", "2026-12-30"]
     y-axis "stars" 2 --> 8
     line [3, 5, 6, 7, 7]
 ```
 
-2026-12-07 3 → 2026-12-29 7（+4）
+2026-12-07 3 → 2026-12-30 7（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # elliotwutingfeng/SpamdexingSites
 
-⭐ 30 · BSD-3-Clause · 推送 2026-01-29 · [GitHub](https://github.com/elliotwutingfeng/SpamdexingSites) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **阻断搜索引擎垃圾优化网站（spamdexing）的 URL 屏蔽列表源**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

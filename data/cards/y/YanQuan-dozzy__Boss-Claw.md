@@ -1,6 +1,6 @@
 # YanQuan-dozzy/Boss-Claw
 
-⭐ 116 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/YanQuan-dozzy/Boss-Claw) · [官网](https://github.com/YanQuan-dozzy/Boss-Claw/releases/latest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向求职者的本地 AI 简历投递助手，覆盖国内四大招聘平台**
 
@@ -11,7 +11,7 @@ BossClaw 是一款 Electron 桌面应用，在同一窗口对 BOSS 直聘、猎�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

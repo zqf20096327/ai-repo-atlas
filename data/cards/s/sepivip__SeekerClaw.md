@@ -1,6 +1,6 @@
 # sepivip/SeekerClaw
 
-⭐ 323 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sepivip/SeekerClaw) · [官网](https://seekerclaw.xyz) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 Android 手机变成 24/7 个人 AI agent 的应用**
 
@@ -11,7 +11,7 @@ Android 端的常驻 AI agent 应用：在手机上运行一个 on-device agent 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

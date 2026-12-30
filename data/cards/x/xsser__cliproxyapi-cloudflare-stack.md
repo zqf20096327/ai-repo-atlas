@@ -1,6 +1,6 @@
 # xsser/cliproxyapi-cloudflare-stack
 
-⭐ 121 · Shell · 推送 2026-07-12 · [GitHub](https://github.com/xsser/cliproxyapi-cloudflare-stack) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自托管 OpenAI 兼容 LLM API 网关部署栈（Cloudflare）**
 

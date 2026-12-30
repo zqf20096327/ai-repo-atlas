@@ -1,6 +1,6 @@
 # Ashford-A/UniVI
 
-⭐ 11 · Jupyter Notebook · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Ashford-A/UniVI) · [官网](https://univi.readthedocs.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **单细胞多模态 VAE 工具包：将异构单细胞数据对齐到共享潜空间**
 
@@ -11,7 +11,7 @@ UniVI 是面向单细胞组学的多模态变分自编码器 Python 工具包，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

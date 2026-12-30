@@ -1,6 +1,6 @@
 # doccker/cc-use-exp
 
-⭐ 1,058 · Shell · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/doccker/cc-use-exp) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **六款 AI 编码工具共用的规则与技能配置集（已停止更新）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Flames1217/BaiduTieba
 
-⭐ 10 · Python · 推送 2026-07-24 · [GitHub](https://github.com/Flames1217/BaiduTieba) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **爬取百度贴吧帖子并存为 CSV 的 Python 爬虫**
 

@@ -1,6 +1,6 @@
 # shekharmaheshwari/intelligent-search-platform
 
-⭐ 50 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/shekharmaheshwari/intelligent-search-platform) · [官网](https://shekharmaheshwari.github.io/intelligent-search-platform/) · 个人维护
+⭐ 50 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/shekharmaheshwari/intelligent-search-platform) · [官网](https://shekharmaheshwari.github.io/intelligent-search-platform/) · 个人维护
 
 **自托管电商搜索后端：混合检索+商品问答，控制 LLM 成本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shekharmaheshwari/intelligent-search-platform 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-30 50 → 2026-12-29 50（+0）
+2026-12-01 50 → 2026-12-30 50（+0）
 
 
 ---

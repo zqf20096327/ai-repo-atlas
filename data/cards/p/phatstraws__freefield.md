@@ -1,6 +1,6 @@
 # phatstraws/freefield
 
-⭐ 14 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/phatstraws/freefield) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给内容创作者的开源视频特效库：一张照片一键生成可分享短片**
 
@@ -11,7 +11,7 @@ FreeField 将 Higgsfield 式的一键视频特效做成开放文件：每个预�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

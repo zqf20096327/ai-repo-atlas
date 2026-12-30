@@ -1,6 +1,6 @@
 # techiejd/payloadcms-vectorize
 
-⭐ 98 · TypeScript · MIT · 推送 2026-06-22 · [GitHub](https://github.com/techiejd/payloadcms-vectorize) · [官网](http://npmjs.com/package/payloadcms-vectorize) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Payload CMS 3.0 集合提供向量搜索的插件，用于构建 RAG**
 
@@ -11,7 +11,7 @@ Payload CMS 3.x 的插件，将集合内容向量化以支持语义搜索与 RAG
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

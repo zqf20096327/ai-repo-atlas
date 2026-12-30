@@ -1,6 +1,6 @@
 # emperorclaw/emperorclaw
 
-⭐ 474 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/emperorclaw/emperorclaw) · [官网](https://emperorclaw.com) · 组织维护 · 中文 README
+⭐ 475 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/emperorclaw/emperorclaw) · [官网](https://emperorclaw.com) · 组织维护 · 中文 README
 
 **给 AI agent 团队的自托管管控平面：任务/审批/预算**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "emperorclaw/emperorclaw 星数(近 6 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-27", "2026-12-30"]
     y-axis "stars" 467 --> 559
-    line [552, 488, 489, 476, 474, 474]
+    line [552, 488, 489, 476, 474, 475]
 ```
 
-2026-12-19 552 → 2026-12-29 474（-78）
+2026-12-19 552 → 2026-12-30 475（-77）
 
 
 ---

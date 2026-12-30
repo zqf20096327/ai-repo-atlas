@@ -1,6 +1,6 @@
 # jakublibik/readfine
 
-⭐ 26 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/jakublibik/readfine) · [官网](https://readfine.app) · 个人维护
+⭐ 26 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/jakublibik/readfine) · [官网](https://readfine.app) · 个人维护
 
 **自托管 RSS 阅读器，带过滤、相关性评分与可选 AI 摘要**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jakublibik/readfine 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-26", "2026-12-30"]
     y-axis "stars" 22 --> 27
     line [23, 24, 25, 26, 26]
 ```
 
-2026-11-30 23 → 2026-12-29 26（+3）
+2026-12-01 23 → 2026-12-30 26（+3）
 
 
 ---

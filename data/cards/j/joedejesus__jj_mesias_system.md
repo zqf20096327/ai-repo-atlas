@@ -1,6 +1,6 @@
 # joedejesus/jj_mesias_system
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/joedejesus/jj_mesias_system) · [官网](https://github.com/joedejesus/jj_mesias_system) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 Python AI 助手工程：推理、记忆、API、界面与 LoRA 训练一体化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

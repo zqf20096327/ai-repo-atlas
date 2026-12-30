@@ -46,12 +46,12 @@ OpenMail 是一款面向 macOS 和 Windows 的开源桌面邮件客户端，通�
 ```mermaid
 xychart-beta
     title "Rodgervvv/OpenMail 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-29 3（+0）
+2026-12-27 3 → 2026-12-30 3（+0）
 
 
 ---

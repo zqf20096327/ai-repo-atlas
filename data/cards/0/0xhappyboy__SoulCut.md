@@ -1,6 +1,6 @@
 # 0xhappyboy/SoulCut
 
-⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/0xhappyboy/SoulCut) · [官网](https://soulcut-art.vercel.app/) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/0xhappyboy/SoulCut) · [官网](https://soulcut-art.vercel.app/) · 个人维护 · 中文 README
 
 **给创作者的离线优先本地桌面非线性剪辑系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "0xhappyboy/SoulCut 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-15", "2026-12-30"]
     y-axis "stars" 11 --> 14
     line [12, 13, 12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # PacktPublishing/Time-Series-Analysis-with-Python-Cookbook
 
-⭐ 288 · Jupyter Notebook · 推送 2026-03-02 · [GitHub](https://github.com/PacktPublishing/Time-Series-Analysis-with-Python-Cookbook) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **时间序列分析与预测 Python 配方代码集（图书配套仓库）**
 

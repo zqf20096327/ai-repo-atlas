@@ -1,6 +1,6 @@
 # DotWang/HKNAS
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/DotWang/HKNAS) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向高光谱影像分类的神经架构搜索模型实现（论文复现）**
 
@@ -11,7 +11,7 @@ TNNLS 2023 论文 HKNAS 的官方 PyTorch 实现，通过超核（Hyper Kernel�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

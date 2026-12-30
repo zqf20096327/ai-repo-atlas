@@ -1,6 +1,6 @@
 # Rustam-Z/machine-learning-and-ai
 
-⭐ 42 · Jupyter Notebook · 推送 2026-02-18 · [GitHub](https://github.com/Rustam-Z/machine-learning-and-ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习/深度学习/Agentic AI 学习路线资源清单**
 

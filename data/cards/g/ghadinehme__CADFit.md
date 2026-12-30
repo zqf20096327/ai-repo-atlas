@@ -1,6 +1,6 @@
 # ghadinehme/CADFit
 
-⭐ 129 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/ghadinehme/CADFit) · [官网](https://ghadinehme.github.io/cadfit.github.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从网格重建可编辑 CAD 程序的优化框架（科研代码）**
 
@@ -11,7 +11,7 @@ ICML 2026 论文的官方代码库：CADFit 将网格到 CAD 的重建表述为�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

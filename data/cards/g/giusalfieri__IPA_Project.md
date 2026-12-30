@@ -1,6 +1,6 @@
 # giusalfieri/IPA_Project
 
-⭐ 14 · C++ · MIT · 推送 2026-10-22 · [GitHub](https://github.com/giusalfieri/IPA_Project) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 CV 与 SVM 检测卫星图像中飞机的流水线工具**
 
@@ -11,7 +11,7 @@ C++20/Python 编写的卫星图像飞机检测项目：按固定顺序执行飞�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

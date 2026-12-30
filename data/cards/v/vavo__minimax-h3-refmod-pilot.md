@@ -1,6 +1,6 @@
 # vavo/minimax-h3-refmod-pilot
 
-⭐ 13 · JavaScript · 推送 2026-10-09 · [GitHub](https://github.com/vavo/minimax-h3-refmod-pilot) · [官网](https://www.lorapilot.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 ComfyUI 用户的 MiniMax H3 角色参考视频生成工作流包**
 

@@ -1,6 +1,6 @@
 # AMAP-ML/LoopArena
 
-⭐ 158 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/AMAP-ML/LoopArena) · [官网](https://amap-ml.github.io/LoopArena/) · 组织维护 · 中文 README
+⭐ 159 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/AMAP-ML/LoopArena) · [官网](https://amap-ml.github.io/LoopArena/) · 组织维护 · 中文 README
 
 **评测 LLM 作为运行时控制器引导编码 agent 能力的基准**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AMAP-ML/LoopArena 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 155 --> 159
-    line [156, 157, 158, 158]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 155 --> 160
+    line [156, 157, 158, 159]
 ```
 
-2026-11-30 156 → 2026-12-29 158（+2）
+2026-12-01 156 → 2026-12-30 159（+3）
 
 
 ---

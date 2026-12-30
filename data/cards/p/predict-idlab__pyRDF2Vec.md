@@ -1,6 +1,6 @@
 # predict-idlab/pyRDF2Vec
 
-⭐ 270 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/predict-idlab/pyRDF2Vec) · [官网](https://pyrdf2vec.readthedocs.io/en/latest/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **知识图谱实体嵌入生成库（RDF2Vec 的 Python 实现与扩展）**
 
@@ -11,7 +11,7 @@ RDF2Vec 论文算法的 Python 实现与扩展：在知识图谱上按可配置�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # SyntheticAutonomicMind/ALICE
 
-⭐ 19 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/SyntheticAutonomicMind/ALICE) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地图像与音频生成服务，带 Web 界面与 OpenAI 兼容 API**
 
@@ -11,7 +11,7 @@ ALICE 是一个 Python 服务，在本机运行 Stable Diffusion 图像生成与
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

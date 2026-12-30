@@ -1,6 +1,6 @@
 # kenneth-bhatt/audio-imperia-chorus
 
-⭐ 398 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/kenneth-bhatt/audio-imperia-chorus) · [官网](https://kenneth-bhatt.github.io/audio-imperia-chorus/) · 个人维护
+⭐ 465 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/kenneth-bhatt/audio-imperia-chorus) · [官网](https://kenneth-bhatt.github.io/audio-imperia-chorus/) · 个人维护
 
 **面向作曲家与声音设计师的人声合唱采样库（Windows 插件）**
 
@@ -45,12 +45,12 @@ Audio Imperia Chorus 的 Windows 10/11 参考页与发布说明：一个以 VST3
 ```mermaid
 xychart-beta
     title "kenneth-bhatt/audio-imperia-chorus 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 76 --> 427
-    line [105, 234, 365, 398, 398]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 69 --> 501
+    line [105, 234, 365, 398, 465]
 ```
 
-2026-12-18 105 → 2026-12-29 398（+293）
+2026-12-18 105 → 2026-12-30 465（+360）
 
 
 ---

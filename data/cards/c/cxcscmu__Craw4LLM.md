@@ -1,6 +1,6 @@
 # cxcscmu/Craw4LLM
 
-⭐ 668 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/cxcscmu/Craw4LLM) · [官网](https://arxiv.org/pdf/2502.13347) · 组织维护
+⭐ 669 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/cxcscmu/Craw4LLM) · [官网](https://arxiv.org/pdf/2502.13347) · 组织维护
 
 **面向 LLM 预训练的高效网络爬虫研究代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cxcscmu/Craw4LLM 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
-    y-axis "stars" 667 --> 669
-    line [668, 668]
+    x-axis ["2026-12-24", "2026-12-30"]
+    y-axis "stars" 667 --> 670
+    line [668, 669]
 ```
 
-2026-12-24 668 → 2026-12-29 668（+0）
+2026-12-24 668 → 2026-12-30 669（+1）
 
 
 ---

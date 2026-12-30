@@ -1,6 +1,6 @@
 # vllm-project/guidellm
 
-⭐ 1,880 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/vllm-project/guidellm) · [官网](https://vllm-project.github.io/guidellm/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向工程团队的 LLM 推理服务基准评测平台**
 
@@ -11,7 +11,7 @@ GuideLLM 是一个评测 LLM 推理服务在真实负载下表现的基准平台
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

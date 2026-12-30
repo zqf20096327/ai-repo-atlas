@@ -1,6 +1,6 @@
 # daeryundf2-prog/LAZYANTIGRAVITY
 
-⭐ 14 · TypeScript · 推送 2026-12-16 · [GitHub](https://github.com/daeryundf2-prog/LAZYANTIGRAVITY) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 Antigravity/Gemini CLI 等环境提供确定性多智能体编排与维护自动化**
 

@@ -1,6 +1,6 @@
 # Unfold-Security/pydantic-collab
 
-⭐ 33 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/Unfold-Security/pydantic-collab) · 组织维护
+⭐ 34 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/Unfold-Security/pydantic-collab) · 组织维护
 
 **基于 Pydantic AI 的多智能体编排框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Unfold-Security/pydantic-collab 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-11-30 33 → 2026-12-29 33（+0）
+2026-12-01 33 → 2026-12-30 34（+1）
 
 
 ---

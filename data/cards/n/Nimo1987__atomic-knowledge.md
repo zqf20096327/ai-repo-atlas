@@ -1,6 +1,6 @@
 # Nimo1987/atomic-knowledge
 
-⭐ 43 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/Nimo1987/atomic-knowledge) · 个人维护 · 中文 README
+⭐ 44 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/Nimo1987/atomic-knowledge) · 个人维护 · 中文 README
 
 **给已有 agent 的 Markdown 工作记忆协议：跨会话维护知识库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Nimo1987/atomic-knowledge 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
-    y-axis "stars" 41 --> 44
-    line [42, 43, 43]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
+    y-axis "stars" 41 --> 45
+    line [42, 43, 44]
 ```
 
-2026-11-30 42 → 2026-12-29 43（+1）
+2026-12-01 42 → 2026-12-30 44（+2）
 
 
 ---

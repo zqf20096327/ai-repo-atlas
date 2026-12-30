@@ -1,6 +1,6 @@
 # MoonshotAI/Kimi-K3
 
-⭐ 9,216 · NOASSERTION · 推送 2026-08-06 · [GitHub](https://github.com/MoonshotAI/Kimi-K3) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **开源权重的原生多模态 agentic 前沿模型（2.8T MoE）**
 
@@ -11,7 +11,7 @@ MoonshotAI 发布的开源权重模型：2.8T 参数 MoE 架构（激活 104B）
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

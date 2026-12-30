@@ -1,6 +1,6 @@
 # volcengine/MineContext
 
-⭐ 5,568 · Python · Apache-2.0 · 推送 2026-05-07 · [GitHub](https://github.com/volcengine/MineContext) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **主动式情境感知 AI 伙伴：截屏采集上下文并主动推送洞察与摘要**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

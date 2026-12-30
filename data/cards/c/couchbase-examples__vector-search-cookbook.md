@@ -1,6 +1,6 @@
 # couchbase-examples/vector-search-cookbook
 
-⭐ 11 · Jupyter Notebook · MIT · 推送 2026-11-20 · [GitHub](https://github.com/couchbase-examples/vector-search-cookbook) · [官网](https://developer.couchbase.com/tutorials/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Couchbase 向量搜索示例集：多厂商嵌入模型+LLM 的语义搜索/RAG 配方**
 
@@ -11,7 +11,7 @@ Couchbase 官方示例仓库，演示以 Couchbase 为后端数据库构建语�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

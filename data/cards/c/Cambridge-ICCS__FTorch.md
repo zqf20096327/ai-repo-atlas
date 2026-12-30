@@ -1,6 +1,6 @@
 # Cambridge-ICCS/FTorch
 
-⭐ 213 · Fortran · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Cambridge-ICCS/FTorch) · [官网](https://cambridge-iccs.github.io/FTorch/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 Fortran 代码直接调用 PyTorch ML 模型的库**
 
@@ -11,7 +11,7 @@ FTorch 提供 Fortran 绑定，使用户将 Python/PyTorch 训练的模型以 To
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

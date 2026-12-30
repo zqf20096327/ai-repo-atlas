@@ -1,6 +1,6 @@
 # dramaclaw/dramaclaw
 
-⭐ 5,204 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/dramaclaw/dramaclaw) · [官网](https://dramaclaw.ai) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **自托管的 AIGC 视频生产线：从剧本到成片一条流水线**
 
@@ -11,7 +11,7 @@ DramaClaw 是可自托管的 AI 短剧/视频生产引擎，包含三个核心�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

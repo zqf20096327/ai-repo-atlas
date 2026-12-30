@@ -1,6 +1,6 @@
 # qdrant/webinar-vibe-coding-rag
 
-⭐ 19 · JavaScript · 推送 2026-08-08 · [GitHub](https://github.com/qdrant/webinar-vibe-coding-rag) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **webinar 演示项目：YouTube 视频转录的 RAG 站内搜索应用**
 

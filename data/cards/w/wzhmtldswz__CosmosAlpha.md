@@ -1,6 +1,6 @@
 # wzhmtldswz/CosmosAlpha
 
-⭐ 19 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wzhmtldswz/CosmosAlpha) · [官网](https://arxiv.org/abs/2611.04555) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wzhmtldswz/CosmosAlpha) · [官网](https://arxiv.org/abs/2611.04555) · 个人维护 · 中文 README
 
 **面向量化研究者，用 LLM 挖掘 Alpha 因子的框架**
 
@@ -45,12 +45,12 @@ CosmosAlpha 将因子池组织为多关系图（生成谱系、表达式结构�
 ```mermaid
 xychart-beta
     title "wzhmtldswz/CosmosAlpha 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 13 --> 20
-    line [14, 15, 16, 17, 18, 19, 19]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 13 --> 21
+    line [14, 15, 16, 17, 18, 19, 20]
 ```
 
-2026-11-30 14 → 2026-12-29 19（+5）
+2026-12-01 14 → 2026-12-30 20（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # viktoriasemaan/data-ai-tutorials
 
-⭐ 128 · Jupyter Notebook · MIT · 推送 2026-11-20 · [GitHub](https://github.com/viktoriasemaan/data-ai-tutorials) · 个人维护
+⭐ 129 · Jupyter Notebook · MIT · 推送 2026-11-20 · [GitHub](https://github.com/viktoriasemaan/data-ai-tutorials) · 个人维护
 
 **面向数据与 AI 工程者的 lakehouse 与 AI agent 教程集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "viktoriasemaan/data-ai-tutorials 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
-    y-axis "stars" 126 --> 129
-    line [127, 128, 128]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
+    y-axis "stars" 126 --> 130
+    line [127, 128, 129]
 ```
 
-2026-11-30 127 → 2026-12-29 128（+1）
+2026-12-01 127 → 2026-12-30 129（+2）
 
 
 ---

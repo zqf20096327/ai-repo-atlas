@@ -1,6 +1,6 @@
 # viswanath-lab/RadQy
 
-⭐ 126 · JavaScript · 推送 2026-11-10 · [GitHub](https://github.com/viswanath-lab/RadQy) · [官网](https://viswanath-lab.github.io/RadQy/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MRI/CT 影像数据质量评估与可视化审查平台**
 

@@ -46,12 +46,12 @@ Behave 是一份零依赖的 Markdown 指令文件（BEHAVE.md）加一个仅用
 ```mermaid
 xychart-beta
     title "zeljkoavramovic/behave 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-30 14（+0）
 
 
 ---

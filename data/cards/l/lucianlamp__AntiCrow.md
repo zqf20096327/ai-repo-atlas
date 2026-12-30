@@ -1,6 +1,6 @@
 # lucianlamp/AntiCrow
 
-⭐ 23 · TypeScript · NOASSERTION · 推送 2026-03-25 · [GitHub](https://github.com/lucianlamp/AntiCrow) · [官网](https://anticrow.pages.dev) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **从 Discord 远程控制 Antigravity AI 的桥接扩展**
 
@@ -11,7 +11,7 @@ AntiCrow 是一个 Antigravity 扩展，充当 Discord 与 Antigravity AI 编辑
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

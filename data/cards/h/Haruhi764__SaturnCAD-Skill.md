@@ -1,6 +1,6 @@
 # Haruhi764/SaturnCAD-Skill
 
-⭐ 598 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Haruhi764/SaturnCAD-Skill) · 个人维护 · 中文 README
+⭐ 618 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Haruhi764/SaturnCAD-Skill) · 个人维护 · 中文 README
 
 **给 Codex 等 AI Agent 用的二维 CAD 自动绘图与验收技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Haruhi764/SaturnCAD-Skill 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 568 --> 600
-    line [570, 586, 598, 598]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 566 --> 622
+    line [570, 586, 598, 618]
 ```
 
-2026-12-26 570 → 2026-12-29 598（+28）
+2026-12-26 570 → 2026-12-30 618（+48）
 
 
 ---

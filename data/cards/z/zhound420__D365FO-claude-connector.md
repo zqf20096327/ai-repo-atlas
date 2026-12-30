@@ -1,6 +1,6 @@
 # zhound420/D365FO-claude-connector
 
-⭐ 10 · TypeScript · MIT · 推送 2026-03-15 · [GitHub](https://github.com/zhound420/D365FO-claude-connector) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-03-15 · [GitHub](https://github.com/zhound420/D365FO-claude-connector) · 个人维护
 
 **让 Claude 等 AI 助手访问 Dynamics 365 F&O 数据的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhound420/D365FO-claude-connector 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-30 11（+1）
 
 
 ---

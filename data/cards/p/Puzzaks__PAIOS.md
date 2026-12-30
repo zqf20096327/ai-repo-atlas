@@ -1,6 +1,6 @@
 # Puzzaks/PAIOS
 
-⭐ 180 · Dart · Unlicense · 推送 2026-12-27 · [GitHub](https://github.com/Puzzaks/PAIOS) · [官网](https://puzzak.page) · 个人维护
+⭐ 180 · Dart · Unlicense · 推送 2026-12-29 · [GitHub](https://github.com/Puzzaks/PAIOS) · [官网](https://puzzak.page) · 个人维护
 
 **安卓端 100% 离线运行 Gemini Nano 的私人 AI 界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Puzzaks/PAIOS 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-19", "2026-12-21", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-19", "2026-12-21", "2026-12-27", "2026-12-30"]
     y-axis "stars" 174 --> 181
     line [175, 176, 177, 178, 180, 180]
 ```
 
-2026-11-30 175 → 2026-12-29 180（+5）
+2026-12-01 175 → 2026-12-30 180（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # Anil-matcha/Open-AI-Design-Agent
 
-⭐ 510 · JavaScript · MIT · 推送 2026-10-01 · [GitHub](https://github.com/Anil-matcha/Open-AI-Design-Agent) · [官网](https://muapi.ai/assistant?utm_source=github&utm_medium=about&utm_campaign=open-ai-design-agent) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **开源 AI 设计 Agent：自然语言生成海报、品牌套件与视频**
 
@@ -11,7 +11,7 @@ MIT 许可的自托管 AI 设计 Agent，将自然语言简报转化为完整创
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

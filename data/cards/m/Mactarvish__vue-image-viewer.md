@@ -1,6 +1,6 @@
 # Mactarvish/vue-image-viewer
 
-⭐ 42 · Vue · 推送 2026-12-25 · [GitHub](https://github.com/Mactarvish/vue-image-viewer) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给深度学习从业者用的 web 看图工具，可本地或远程部署**
 

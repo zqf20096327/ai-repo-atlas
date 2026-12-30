@@ -1,6 +1,6 @@
 # joranemla/dsh-pojia
 
-⭐ 161 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/joranemla/dsh-pojia) · [官网](https://joranemla.github.io/dsh-pojia/) · 个人维护 · 中文 README
+⭐ 461 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/joranemla/dsh-pojia) · [官网](https://joranemla.github.io/dsh-pojia/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的破限提示词管理与预设插件**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "joranemla/dsh-pojia 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 51 --> 171
-    line [61, 161, 161]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 21 --> 501
+    line [61, 161, 461]
 ```
 
-2026-12-25 61 → 2026-12-29 161（+100）
+2026-12-25 61 → 2026-12-30 461（+400）
 
 
 ---

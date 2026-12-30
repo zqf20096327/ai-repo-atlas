@@ -1,6 +1,6 @@
 # anthropics/claude-code-base-action
 
-⭐ 1,121 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/anthropics/claude-code-base-action) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 GitHub Actions 工作流中运行 Claude Code 的基础 Action**
 
@@ -11,7 +11,7 @@ anthropics/claude-code-action 中 base-action 目录的自动镜像仓库，本�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

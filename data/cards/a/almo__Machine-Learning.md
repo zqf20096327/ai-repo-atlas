@@ -1,6 +1,6 @@
 # almo/Machine-Learning
 
-⭐ 13 · Kotlin · 推送 2026-08-16 · [GitHub](https://github.com/almo/Machine-Learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Kotlin 机器学习代码片段与用例集合**
 

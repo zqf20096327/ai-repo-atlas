@@ -1,6 +1,6 @@
 # sb-ai-lab/RePlay
 
-⭐ 417 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sb-ai-lab/RePlay) · [官网](https://sb-ai-lab.github.io/RePlay/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **推荐系统全流程开发与评估框架：数据处理到上线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

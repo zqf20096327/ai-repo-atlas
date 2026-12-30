@@ -1,6 +1,6 @@
 # bayshier/deep-live-cam-zh
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/bayshier/deep-live-cam-zh) · 个人维护 · 中文 README
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/bayshier/deep-live-cam-zh) · 个人维护 · 中文 README
 
 **Deep-Live-Cam 中文版：一张照片实现实时换脸/视频 deepfake**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bayshier/deep-live-cam-zh 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-29 3（+0）
+2026-12-14 3 → 2026-12-30 4（+1）
 
 
 ---

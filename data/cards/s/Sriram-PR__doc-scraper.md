@@ -1,6 +1,6 @@
 # Sriram-PR/doc-scraper
 
-⭐ 112 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Sriram-PR/doc-scraper) · [官网](https://sriram-pr.github.io/doc-scraper/) · 个人维护
+⭐ 112 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Sriram-PR/doc-scraper) · [官网](https://sriram-pr.github.io/doc-scraper/) · 个人维护
 
 **给 coding agent 提供离线文档搜索的 Go 爬虫/MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sriram-PR/doc-scraper 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-21", "2026-12-30"]
     y-axis "stars" 109 --> 114
     line [110, 111, 113, 112, 112]
 ```
 
-2026-11-30 110 → 2026-12-29 112（+2）
+2026-12-01 110 → 2026-12-30 112（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # RobotBase/robotclaw
 
-⭐ 15 · Python · MIT · 推送 2026-03-14 · [GitHub](https://github.com/RobotBase/robotclaw) · [官网](https://pypi.org/project/robotclaw/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 AI agent 操控 LOBOT LX 总线舵机机器人的 Python 库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

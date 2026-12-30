@@ -1,6 +1,6 @@
 # juliennonin/variational-gaussian-mixture
 
-⭐ 16 · Python · 推送 2026-12-05 · [GitHub](https://github.com/juliennonin/variational-gaussian-mixture) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **变分贝叶斯高斯混合模型的Python实现与对比**
 

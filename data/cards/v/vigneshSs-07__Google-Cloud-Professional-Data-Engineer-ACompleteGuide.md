@@ -1,6 +1,6 @@
 # vigneshSs-07/Google-Cloud-Professional-Data-Engineer-ACompleteGuide
 
-⭐ 12 · Python · 推送 2026-02-11 · [GitHub](https://github.com/vigneshSs-07/Google-Cloud-Professional-Data-Engineer-ACompleteGuide) · [官网](https://www.udemy.com/course/gcp-professional-dataengineer-certification-a-complete-guide/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **GCP 数据工程师认证课程配套学习与实验资料库**
 

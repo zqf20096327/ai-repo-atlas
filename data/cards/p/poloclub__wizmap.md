@@ -1,6 +1,6 @@
 # poloclub/wizmap
 
-⭐ 541 · TypeScript · MIT · 推送 2026-01-22 · [GitHub](https://github.com/poloclub/wizmap) · [官网](https://poloclub.github.io/wizmap/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在浏览器中交互探索大规模机器学习嵌入的的可视化工具**
 
@@ -11,7 +11,7 @@ Georgia Tech Polo Club 出品的嵌入可视化工具：通过多分辨率嵌入
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

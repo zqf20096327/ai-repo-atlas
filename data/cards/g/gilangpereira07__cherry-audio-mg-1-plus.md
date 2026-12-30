@@ -1,6 +1,6 @@
 # gilangpereira07/cherry-audio-mg-1-plus
 
-⭐ 438 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/gilangpereira07/cherry-audio-mg-1-plus) · [官网](https://gilangpereira07.github.io/cherry-audio-mg-1-plus/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向音乐人的 Minimoog 软件合成器参考页面与教程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

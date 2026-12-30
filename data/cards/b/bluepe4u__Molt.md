@@ -1,6 +1,6 @@
 # bluepe4u/Molt
 
-⭐ 3 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/bluepe4u/Molt) · [官网](https://moltharness.dev) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/bluepe4u/Molt) · [官网](https://moltharness.dev) · 个人维护
 
 **为前沿模型提供的极简 Rust AI harness：模型自管上下文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bluepe4u/Molt 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-20 3 → 2026-12-29 3（+0）
+2026-12-20 3 → 2026-12-30 3（+0）
 
 
 ---

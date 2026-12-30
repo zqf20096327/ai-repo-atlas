@@ -1,6 +1,6 @@
 # hasso5703/alzeo
 
-⭐ 308 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hasso5703/alzeo) · [官网](https://alzeo.ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **一条命令把 DGX Spark/GB10 机器装成本地私有 AI 服务器**
 
@@ -11,7 +11,7 @@ Alzeo 是面向 DGX Spark 及其他 GB10 机器的开源安装器：一条 curl 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

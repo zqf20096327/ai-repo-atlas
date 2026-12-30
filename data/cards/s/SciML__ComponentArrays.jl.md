@@ -1,6 +1,6 @@
 # SciML/ComponentArrays.jl
 
-⭐ 379 · Julia · MIT · 推送 2026-12-27 · [GitHub](https://github.com/SciML/ComponentArrays.jl) · [官网](https://docs.sciml.ai/ComponentArrays/stable/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给科学与动力学建模者的嵌套命名分量数组 Julia 库**
 
@@ -11,7 +11,7 @@ Julia 包，核心导出 ComponentArray 类型：以命名索引访问数组分�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

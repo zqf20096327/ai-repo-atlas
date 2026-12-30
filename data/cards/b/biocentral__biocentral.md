@@ -1,6 +1,6 @@
 # biocentral/biocentral
 
-⭐ 20 · Dart · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/biocentral/biocentral) · [官网](https://app.biocentral.cloud/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向生物医学数据与机器学习连接的科研平台（Web+Python API）**
 
@@ -11,7 +11,7 @@ Biocentral 提供连接生物医学数据与机器学习的生态系统：浏览
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

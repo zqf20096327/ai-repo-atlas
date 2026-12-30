@@ -1,6 +1,6 @@
 # tobna/WhatTransformerToFavor
 
-⭐ 33 · Python · MIT · 推送 2026-02-25 · [GitHub](https://github.com/tobna/WhatTransformerToFavor) · [官网](https://tobias.nauen-it.de/publication/wtf-benchmark/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **高效视觉 Transformer 的效率基准评测代码（WACV 2025 论文）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

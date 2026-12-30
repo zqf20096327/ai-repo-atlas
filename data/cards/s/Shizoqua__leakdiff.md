@@ -1,6 +1,6 @@
 # Shizoqua/leakdiff
 
-⭐ 3 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Shizoqua/leakdiff) · [官网](https://shizoqua.github.io/leakdiff/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Shizoqua/leakdiff) · [官网](https://shizoqua.github.io/leakdiff/) · 个人维护
 
 **检索管线发布前隐私泄露回归检查工具：对比基线与候选运行并阻断未授权记录暴露**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Shizoqua/leakdiff 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-18 3 → 2026-12-29 3（+0）
+2026-12-18 3 → 2026-12-30 3（+0）
 
 
 ---

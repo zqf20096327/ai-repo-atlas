@@ -1,6 +1,6 @@
 # Correr-Zhou/PackLab
 
-⭐ 13 · Python · 推送 2026-09-23 · [GitHub](https://github.com/Correr-Zhou/PackLab) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向机器人装箱任务的多模态大模型开发、训练与评测框架**
 

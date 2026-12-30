@@ -1,6 +1,6 @@
 # shubh-techie/AeglysAI
 
-⭐ 17 · Python · 推送 2026-11-02 · [GitHub](https://github.com/shubh-techie/AeglysAI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **实验性自适应授权研究平台：RBAC/ABAC/风险分级决策与行为异常检测探索**
 

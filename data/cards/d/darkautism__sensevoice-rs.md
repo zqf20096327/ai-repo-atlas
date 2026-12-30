@@ -1,6 +1,6 @@
 # darkautism/sensevoice-rs
 
-⭐ 43 · Rust · 推送 2026-12-16 · [GitHub](https://github.com/darkautism/sensevoice-rs) · 个人维护 · 中文 README
+⭐ 43 · Rust · 推送 2026-12-28 · [GitHub](https://github.com/darkautism/sensevoice-rs) · 个人维护 · 中文 README
 
 **纯 Rust 实现的 SenseVoiceSmall 语音识别库，支持 CPU 与瑞芯微 NPU**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "darkautism/sensevoice-rs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-30 43 → 2026-12-29 43（+0）
+2026-12-01 43 → 2026-12-30 43（+0）
 
 
 ---

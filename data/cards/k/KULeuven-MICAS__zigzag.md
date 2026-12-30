@@ -1,6 +1,6 @@
 # KULeuven-MICAS/zigzag
 
-⭐ 213 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/KULeuven-MICAS/zigzag) · [官网](https://kuleuven-micas.github.io/zigzag/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 DL 加速器的架构-映射设计空间探索框架**
 
@@ -11,7 +11,7 @@ ZigZag 是一个用于深度学习加速器的硬件架构与映射设计空间�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

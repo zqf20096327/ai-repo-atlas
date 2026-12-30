@@ -1,6 +1,6 @@
 # DeekeScript/ad-voice
 
-⭐ 14 · 推送 2026-07-17 · [GitHub](https://github.com/DeekeScript/ad-voice) · [官网](https://aiutter.cn) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向私域销售的 AI 语音获客系统，覆盖微信/QQ/抖音/TikTok 等平台**
 

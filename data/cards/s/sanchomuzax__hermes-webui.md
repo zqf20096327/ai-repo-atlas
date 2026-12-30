@@ -1,6 +1,6 @@
 # sanchomuzax/hermes-webui
 
-⭐ 114 · Python · 推送 2026-03-24 · [GitHub](https://github.com/sanchomuzax/hermes-webui) · [官网](https://github.com/NousResearch/hermes-agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Hermes Agent 的进程监控与配置管理 Web 面板**
 

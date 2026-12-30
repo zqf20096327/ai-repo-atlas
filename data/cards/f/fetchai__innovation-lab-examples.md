@@ -1,6 +1,6 @@
 # fetchai/innovation-lab-examples
 
-⭐ 1,664 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fetchai/innovation-lab-examples) · [官网](https://innovationlab.fetch.ai/resources/docs/intro) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 Python 开发者提供 80+ 可直接运行的 AI agent 示例项目**
 
@@ -11,7 +11,7 @@ Fetch.ai Innovation Lab 维护的示例仓库，每个文件夹是自包含可�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Qiuyue-OS/Qiuyue
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Qiuyue-OS/Qiuyue) · [官网](https://qiuyue-os.github.io) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **跨应用的持久数字生命 OS：一个心智连接 Discord/Telegram/QQ 等应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

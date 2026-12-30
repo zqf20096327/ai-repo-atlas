@@ -1,6 +1,6 @@
 # Hamna-Munir/SmartClass-AI
 
-⭐ 10 · Python · MIT · 推送 2026-07-16 · [GitHub](https://github.com/Hamna-Munir/SmartClass-AI) · [官网](https://smartclass-ai-27.streamlit.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **教师用 AI 实时检测学生专注与情绪的课堂监控台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

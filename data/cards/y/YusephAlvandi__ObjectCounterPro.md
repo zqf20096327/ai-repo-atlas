@@ -1,6 +1,6 @@
 # YusephAlvandi/ObjectCounterPro
 
-⭐ 15 · Python · 推送 2026-06-04 · [GitHub](https://github.com/YusephAlvandi/ObjectCounterPro) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **离线检测并统计图片中物体数量的桌面工具**
 

@@ -1,6 +1,6 @@
 # ashwinsingh2007/J.A.R.V.I.S
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ashwinsingh2007/J.A.R.V.I.S) · [官网](https://jarvis.dataotto.com) · 个人维护
 
 **macOS 语音助手：唤醒词对话、本地语音与记忆，Claude Code 驱动**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ashwinsingh2007/J.A.R.V.I.S 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-12-03", "2026-12-09"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6]
+    title "ashwinsingh2007/J.A.R.V.I.S 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-12-03", "2026-12-09", "2026-12-30"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 5, 6, 11]
 ```
 
-2026-11-10 3 → 2026-12-09 6（+3）
+2026-11-11 3 → 2026-12-30 11（+8）
 
 
 ---

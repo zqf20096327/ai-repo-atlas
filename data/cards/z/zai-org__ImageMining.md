@@ -1,6 +1,6 @@
 # zai-org/ImageMining
 
-⭐ 14 · 推送 2026-05-16 · [GitHub](https://github.com/zai-org/ImageMining) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **多模态 agent 视觉深度搜索评测基准数据集（217 题）**
 

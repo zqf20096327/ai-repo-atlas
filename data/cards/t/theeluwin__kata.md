@@ -1,6 +1,6 @@
 # theeluwin/kata
 
-⭐ 20 · Python · 推送 2026-03-30 · [GitHub](https://github.com/theeluwin/kata) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人机器学习算法手写实现练习仓库，含任务与评测**
 

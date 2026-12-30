@@ -1,6 +1,6 @@
 # MurrellGroup/Flowfusion.jl
 
-⭐ 40 · Julia · MIT · 推送 2026-05-29 · [GitHub](https://github.com/MurrellGroup/Flowfusion.jl) · [官网](https://murrellgroup.github.io/Flowfusion.jl/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Julia 生成式模型库：统一训练与采样扩散/流匹配模型**
 
@@ -11,7 +11,7 @@ Julia 语言包，在单一框架与接口内提供扩散模型与流匹配模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

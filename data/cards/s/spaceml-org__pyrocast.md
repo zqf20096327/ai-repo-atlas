@@ -1,6 +1,6 @@
 # spaceml-org/pyrocast
 
-⭐ 12 · Jupyter Notebook · 推送 2026-10-18 · [GitHub](https://github.com/spaceml-org/pyrocast) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **预测极端野火的端到端机器学习流水线（火积雨云预报）**
 

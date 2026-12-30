@@ -1,6 +1,6 @@
 # shanliuling/dsh-image-gen
 
-⭐ 2,239 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/shanliuling/dsh-image-gen) · [官网](https://github.com/shanliuling/dsh-image-gen#readme) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把 DeepSeek Harness 变成对话内图像/视频生成工作台的插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness 的 DSH 插件，在对话内提供图像与视频生成：一�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

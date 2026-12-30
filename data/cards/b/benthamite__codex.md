@@ -1,6 +1,6 @@
 # benthamite/codex
 
-⭐ 18 · Emacs Lisp · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/benthamite/codex) · [官网](https://stafforini.com/notes/codex/) · 个人维护
+⭐ 17 · Emacs Lisp · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/benthamite/codex) · [官网](https://stafforini.com/notes/codex/) · 个人维护
 
 **在 Emacs 中集成 OpenAI Codex CLI 的扩展包**
 
@@ -46,12 +46,12 @@ codex.el 为 Emacs 用户提供 Codex CLI 的编辑器内集成：在编辑器�
 ```mermaid
 xychart-beta
     title "benthamite/codex 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-22", "2026-12-30"]
     y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    line [16, 17, 18, 17]
 ```
 
-2026-11-30 16 → 2026-12-29 18（+2）
+2026-12-01 16 → 2026-12-30 17（+1）
 
 
 ---

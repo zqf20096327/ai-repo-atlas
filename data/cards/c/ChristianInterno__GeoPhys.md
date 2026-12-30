@@ -1,6 +1,6 @@
 # ChristianInterno/GeoPhys
 
-⭐ 40 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ChristianInterno/GeoPhys) · [官网](https://christianinterno.github.io/GeoPhys/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **免训练的视频物理合理性评分与检测库（NeurIPS 论文）**
 
@@ -11,7 +11,7 @@ GeoPhys 用冻结图像编码器（DINOv2/DINOv3/CORnet-S/VOneNet）把视频帧
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # steelydylan/gut-cli
 
-⭐ 28 · TypeScript · MIT · 推送 2026-06-04 · [GitHub](https://github.com/steelydylan/gut-cli) · [官网](https://jsers.dev/service/gut-cli) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-06-04 · [GitHub](https://github.com/steelydylan/gut-cli) · [官网](https://jsers.dev/service/gut-cli) · 个人维护
 
 **AI 驱动的 git 命令行工具：生成提交信息/PR 描述等**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "steelydylan/gut-cli 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 27 --> 30
-    line [29, 28, 28]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 26 --> 30
+    line [29, 28, 27]
 ```
 
-2026-11-30 29 → 2026-12-29 28（-1）
+2026-12-01 29 → 2026-12-30 27（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # chenyangkang/stemflow
 
-⭐ 26 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/chenyangkang/stemflow) · [官网](https://chenyangkang.github.io/stemflow/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向生态科研的时空自适应建模与预测 Python 工具包**
 
@@ -11,7 +11,7 @@ stemflow 实现 AdaSTEM（自适应时空探索模型）的 Python 工具包：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

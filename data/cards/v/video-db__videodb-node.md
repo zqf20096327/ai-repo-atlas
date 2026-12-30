@@ -1,6 +1,6 @@
 # video-db/videodb-node
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/video-db/videodb-node) · [官网](https://www.npmjs.com/package/videodb) · 组织维护
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/video-db/videodb-node) · [官网](https://www.npmjs.com/package/videodb) · 组织维护
 
 **给 AI 应用开发者的视频数据库 Node.js SDK**
 
@@ -46,12 +46,12 @@ VideoDB 的官方 Node.js/TypeScript SDK，提供视频/音频/图像的上传�
 ```mermaid
 xychart-beta
     title "video-db/videodb-node 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 16（+0）
 
 
 ---

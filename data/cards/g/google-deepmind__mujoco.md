@@ -1,6 +1,6 @@
 # google-deepmind/mujoco
 
-⭐ 19,329 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/google-deepmind/mujoco) · [官网](https://mujoco.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向机器人与机器学习研究者的通用物理仿真引擎**
 
@@ -11,7 +11,7 @@ MuJoCo（Multi-Joint dynamics with Contact）是通用物理引擎，面向机�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

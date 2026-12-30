@@ -1,6 +1,6 @@
 # sniklaus/softmax-splatting
 
-⭐ 515 · Python · 推送 2026-12-05 · [GitHub](https://github.com/sniklaus/softmax-splatting) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **视频帧插值所需的可微前向形变 PyTorch 算子实现**
 

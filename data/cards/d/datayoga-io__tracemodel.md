@@ -1,6 +1,6 @@
 # datayoga-io/tracemodel
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/datayoga-io/tracemodel) · [官网](https://datayoga-io.github.io/tracemodel/) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/datayoga-io/tracemodel) · [官网](https://datayoga-io.github.io/tracemodel/) · 组织维护
 
 **Python 财务建模库：每个数字有地址、来源与校验规则**
 
@@ -47,12 +47,12 @@ tracemodel 提供在 Python 中构建财务模型的库：为每个数字分配�
 ```mermaid
 xychart-beta
     title "datayoga-io/tracemodel 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-30 15（+1）
 
 
 ---

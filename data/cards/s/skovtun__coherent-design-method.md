@@ -1,6 +1,6 @@
 # skovtun/coherent-design-method
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/skovtun/coherent-design-method) · [官网](https://getcoherent.design) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/skovtun/coherent-design-method) · [官网](https://getcoherent.design) · 个人维护
 
 **治理 AI 编码代理改前端：限定范围、浏览器验证、失败回滚**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "skovtun/coherent-design-method 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-30 22（+0）
 
 
 ---

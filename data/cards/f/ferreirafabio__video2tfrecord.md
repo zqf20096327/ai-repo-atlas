@@ -1,6 +1,6 @@
 # ferreirafabio/video2tfrecord
 
-⭐ 154 · Python · MIT · 推送 2026-02-09 · [GitHub](https://github.com/ferreirafabio/video2tfrecord) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将 RGB 视频转换为 TFRecord 训练数据格式的预处理工具**
 
@@ -11,7 +11,7 @@ Python 包，把 .avi/.mp4 等 RGB 视频转写为 TensorFlow 的 TFRecord 文�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

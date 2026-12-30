@@ -1,6 +1,6 @@
 # LexStack-AI/LexReviewer
 
-⭐ 23 · Python · 推送 2026-03-16 · [GitHub](https://github.com/LexStack-AI/LexReviewer) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向法律 PDF 的引用感知 RAG 问答后端服务**
 

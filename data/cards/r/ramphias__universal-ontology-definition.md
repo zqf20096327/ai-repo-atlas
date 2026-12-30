@@ -1,6 +1,6 @@
 # ramphias/universal-ontology-definition
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/ramphias/universal-ontology-definition) · [官网](https://ramphias.github.io/universal-ontology-definition/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **开放的四层企业本体框架：统一建模供知识图谱与 AI Agent 知识库复用**
 
@@ -11,7 +11,7 @@ UOD 是一个开放的四层企业本体框架（L0 平台绑定、L1 核心本�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

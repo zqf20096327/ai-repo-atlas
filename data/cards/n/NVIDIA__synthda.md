@@ -1,6 +1,6 @@
 # NVIDIA/synthda
 
-⭐ 51 · Jupyter Notebook · 推送 2026-02-25 · [GitHub](https://github.com/NVIDIA/synthda) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **姿态级合成数据增强框架：为动作识别生成少数类训练视频**
 

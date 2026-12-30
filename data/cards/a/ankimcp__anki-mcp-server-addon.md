@@ -1,6 +1,6 @@
 # ankimcp/anki-mcp-server-addon
 
-⭐ 120 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ankimcp/anki-mcp-server-addon) · [官网](https://ankimcp.ai) · 组织维护
+⭐ 122 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ankimcp/anki-mcp-server-addon) · [官网](https://ankimcp.ai) · 组织维护
 
 **在 Anki 内运行 MCP 服务器的插件，让 AI 助手读写卡片库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ankimcp/anki-mcp-server-addon 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 113 --> 121
-    line [114, 115, 116, 118, 119, 120, 120]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 113 --> 123
+    line [114, 115, 116, 118, 119, 120, 122]
 ```
 
-2026-11-30 114 → 2026-12-29 120（+6）
+2026-12-01 114 → 2026-12-30 122（+8）
 
 
 ---

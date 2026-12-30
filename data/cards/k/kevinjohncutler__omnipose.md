@@ -1,6 +1,6 @@
 # kevinjohncutler/omnipose
 
-⭐ 166 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/kevinjohncutler/omnipose) · [官网](https://omnipose.readthedocs.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Omnipose 细胞分割库的精简重构版（进行中）**
 
@@ -11,7 +11,7 @@ Omnipose（显微图像细胞实例分割）代码库的重构工程（README �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

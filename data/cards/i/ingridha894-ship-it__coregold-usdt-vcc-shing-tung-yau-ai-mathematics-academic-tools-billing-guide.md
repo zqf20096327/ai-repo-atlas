@@ -1,6 +1,6 @@
 # ingridha894-ship-it/coregold-usdt-vcc-shing-tung-yau-ai-mathematics-academic-tools-billing-guide
 
-⭐ 79 · 推送 2026-12-12 · [GitHub](https://github.com/ingridha894-ship-it/coregold-usdt-vcc-shing-tung-yau-ai-mathematics-academic-tools-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 85 · 推送 2026-12-12 · [GitHub](https://github.com/ingridha894-ship-it/coregold-usdt-vcc-shing-tung-yau-ai-mathematics-academic-tools-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向高校师生的 CoreGold 虚拟卡跨境订阅支付指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ingridha894-ship-it/coregold-usdt-vcc-shing-tung-yau-ai-mathematics-academic-tools-billing-guide 星数(近 9 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 0 --> 86
-    line [4, 27, 30, 57, 64, 71, 77, 79, 79]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 0 --> 93
+    line [4, 27, 30, 57, 64, 71, 77, 79, 85]
 ```
 
-2026-12-14 4 → 2026-12-29 79（+75）
+2026-12-14 4 → 2026-12-30 85（+81）
 
 
 ---

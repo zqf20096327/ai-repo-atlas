@@ -1,6 +1,6 @@
 # Abhiindigloo/EvalHarness
 
-⭐ 13 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Abhiindigloo/EvalHarness) · [官网](https://indigloo.co) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **帮开发者找到通过自定测试的最便宜 AI 模型的 MCP 工具**
 
@@ -11,7 +11,7 @@ Model Finder 由五个 Agent Skills 加一个本地 MCP server 组成（Python 3
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

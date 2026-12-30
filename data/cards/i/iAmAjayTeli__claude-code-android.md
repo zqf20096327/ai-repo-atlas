@@ -1,6 +1,6 @@
 # iAmAjayTeli/claude-code-android
 
-⭐ 18 · Shell · MIT · 推送 2026-08-02 · [GitHub](https://github.com/iAmAjayTeli/claude-code-android) · 个人维护
+⭐ 19 · Shell · MIT · 推送 2026-08-02 · [GitHub](https://github.com/iAmAjayTeli/claude-code-android) · 个人维护
 
 **在未 root 的 Android 手机上运行 Claude Code 的教程与脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iAmAjayTeli/claude-code-android 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-21", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 14 --> 19
-    line [15, 16, 17, 18, 18]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-21", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 14 --> 20
+    line [15, 16, 17, 18, 19]
 ```
 
-2026-11-30 15 → 2026-12-29 18（+3）
+2026-12-01 15 → 2026-12-30 19（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # adamraziv/plus-one
 
-⭐ 10 · TypeScript · MIT · 推送 2026-09-17 · [GitHub](https://github.com/adamraziv/plus-one) · [官网](https://open.substack.com/pub/adamraziv/p/inside-plus-one-building-a-verifiable?r=24re3c&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的家庭财务 agent：情侣通过 Telegram 记账与查询**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

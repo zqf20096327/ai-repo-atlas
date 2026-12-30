@@ -1,6 +1,6 @@
 # AdityaKr015/Free-Resources-for-AI-ML
 
-⭐ 26 · 推送 2026-08-16 · [GitHub](https://github.com/AdityaKr015/Free-Resources-for-AI-ML) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学生的免费 AI/ML 训练资源清单：平台对比与上手指南**
 

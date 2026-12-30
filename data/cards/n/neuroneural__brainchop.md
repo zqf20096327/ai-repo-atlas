@@ -1,6 +1,6 @@
 # neuroneural/brainchop
 
-⭐ 677 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/neuroneural/brainchop) · [官网](https://brainchop.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **浏览器内隐私优先的 3D MRI 脑分割与颅骨剥离工具**
 
@@ -11,7 +11,7 @@ BrainChop 在用户设备上完全本地运行 3D MeshNet 体积分割：核心�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

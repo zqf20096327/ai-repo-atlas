@@ -1,6 +1,6 @@
 # simota/agent-skills
 
-⭐ 113 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/simota/agent-skills) · [官网](https://simota.github.io/agent-skills/) · 组织维护
+⭐ 113 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/simota/agent-skills) · [官网](https://simota.github.io/agent-skills/) · 组织维护
 
 **90 个专家型 AI agent 技能包，供 Claude Code 等 CLI 使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "simota/agent-skills 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-18", "2026-12-22", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-18", "2026-12-22", "2026-12-25", "2026-12-30"]
     y-axis "stars" 105 --> 114
     line [106, 107, 108, 109, 111, 112, 113, 113]
 ```
 
-2026-11-30 106 → 2026-12-29 113（+7）
+2026-12-01 106 → 2026-12-30 113（+7）
 
 
 ---

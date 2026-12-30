@@ -1,6 +1,6 @@
 # jerich2121/cs-video-courses
 
-⭐ 21 · 推送 2026-02-25 · [GitHub](https://github.com/jerich2121/cs-video-courses) · [官网](https://github.com/Developer-Y/cs-video-courses) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **计算机科学视频课程清单：聚合大学课程视频链接**
 

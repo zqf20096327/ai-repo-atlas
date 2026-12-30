@@ -1,6 +1,6 @@
 # qxresearch/qxresearch-event-1
 
-⭐ 3,057 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/qxresearch/qxresearch-event-1) · [官网](https://www.youtube.com/qxresearch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Python 学习者的 50+ 段 10 行代码应用教程集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

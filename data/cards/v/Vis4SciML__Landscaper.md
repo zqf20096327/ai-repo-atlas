@@ -1,6 +1,6 @@
 # Vis4SciML/Landscaper
 
-⭐ 47 · Python · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/Vis4SciML/Landscaper) · [官网](https://vis4sciml.github.io/Landscaper/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **深度学习模型损失景观的构建、量化与可视化 Python 框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

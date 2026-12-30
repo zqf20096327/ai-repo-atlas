@@ -1,6 +1,6 @@
 # xbsheng/lakala-cs80
 
-⭐ 31 · Python · 推送 2026-12-20 · [GitHub](https://github.com/xbsheng/lakala-cs80) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把拉卡拉 CS80 客显屏改造成本地副屏，显示画布与 Agent 状态**
 

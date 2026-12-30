@@ -1,6 +1,6 @@
 # xiaolinlin360/dsh-supabase
 
-⭐ 10 · JavaScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/xiaolinlin360/dsh-supabase) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 DeepSeek Harness Agent 用自然语言操作 Supabase 的插件**
 
@@ -11,7 +11,7 @@ Cordis 动态插件，为 DeepSeek Harness 中的 Agent 提供 10 个模型工�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

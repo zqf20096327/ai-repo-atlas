@@ -1,6 +1,6 @@
 # cansik/deep-vision-processing
 
-⭐ 107 · Java · 推送 2026-01-09 · [GitHub](https://github.com/cansik/deep-vision-processing) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Processing 提供深度计算机视觉推理的 Java 库**
 

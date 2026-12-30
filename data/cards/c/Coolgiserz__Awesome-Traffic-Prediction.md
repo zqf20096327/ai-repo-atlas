@@ -1,6 +1,6 @@
 # Coolgiserz/Awesome-Traffic-Prediction
 
-⭐ 167 · Python · 推送 2026-12-20 · [GitHub](https://github.com/Coolgiserz/Awesome-Traffic-Prediction) · [官网](https://coolgiserz.github.io/Awesome-Traffic-Prediction/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **交通预测研究资源清单：论文、数据集与教程汇总**
 

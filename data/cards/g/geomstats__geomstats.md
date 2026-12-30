@@ -1,6 +1,6 @@
 # geomstats/geomstats
 
-⭐ 1,542 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/geomstats/geomstats) · [官网](http://geomstats.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **流形上的几何计算与统计机器学习 Python 库**
 
@@ -11,7 +11,7 @@ Geomstats 提供 manifolds 上的计算、统计、机器学习与深度学习�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

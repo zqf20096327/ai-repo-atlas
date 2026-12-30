@@ -1,6 +1,6 @@
 # swarmclawai/andrej-karpathy-skills
 
-⭐ 63 · JavaScript · MIT · 推送 2026-05-11 · [GitHub](https://github.com/swarmclawai/andrej-karpathy-skills) · 组织维护 · 中文 README
+⭐ 64 · JavaScript · MIT · 推送 2026-05-11 · [GitHub](https://github.com/swarmclawai/andrej-karpathy-skills) · 组织维护 · 中文 README
 
 **打包给各类编程 Agent 的 Karpathy 编码准则技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "swarmclawai/andrej-karpathy-skills 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
-    y-axis "stars" 61 --> 64
-    line [62, 63, 63]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-30"]
+    y-axis "stars" 61 --> 65
+    line [62, 63, 64]
 ```
 
-2026-11-30 62 → 2026-12-29 63（+1）
+2026-12-01 62 → 2026-12-30 64（+2）
 
 
 ---

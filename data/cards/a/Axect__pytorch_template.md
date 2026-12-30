@@ -1,6 +1,6 @@
 # Axect/pytorch_template
 
-⭐ 10 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Axect/pytorch_template) · [官网](https://axect.github.io/pytorch_template) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **研究者用 YAML 驱动的 PyTorch 实验流水线模板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

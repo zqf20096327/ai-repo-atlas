@@ -1,6 +1,6 @@
 # joshuatochinwachi/Solana-Game-Signals-and-Predictive-Modelling
 
-⭐ 20 · TypeScript · NOASSERTION · 推送 2026-02-18 · [GitHub](https://github.com/joshuatochinwachi/Solana-Game-Signals-and-Predictive-Modelling) · [官网](https://solana-games.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Solana 游戏链上流失预测平台：提前 14 天预测玩家流失**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

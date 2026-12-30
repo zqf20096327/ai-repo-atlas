@@ -1,6 +1,6 @@
 # saita-kun/saita-kun-planner
 
-⭐ 10 · Shell · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/saita-kun/saita-kun-planner) · [官网](https://www.subsidy-support.tech) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **中小企業者がClaude Codeで補助金申請用事業計画書の叩き台を作るOSSテンプレート**
 
@@ -11,7 +11,7 @@ Apache-2.0のGitHubテンプレートrepoで、Claude Code契約者が公式公�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

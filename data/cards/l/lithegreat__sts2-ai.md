@@ -1,6 +1,6 @@
 # lithegreat/sts2-ai
 
-⭐ 3 · C# · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/lithegreat/sts2-ai) · 个人维护 · 中文 README
+⭐ 3 · C# · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/lithegreat/sts2-ai) · 个人维护 · 中文 README
 
 **《杀戮尖塔2》游戏内 AI 顾问与自动出牌模组及联机 RL 训练管线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lithegreat/sts2-ai 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2026-12-29 3（+0）
+2026-12-28 3 → 2026-12-30 3（+0）
 
 
 ---

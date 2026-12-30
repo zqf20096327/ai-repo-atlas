@@ -1,6 +1,6 @@
 # caeser-org/caeser
 
-⭐ 46 · Go · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/caeser-org/caeser) · [官网](caeser.yaxh.tech) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Go CI 失败调查引擎：连接日志与源码，产出可核查的 PR 报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

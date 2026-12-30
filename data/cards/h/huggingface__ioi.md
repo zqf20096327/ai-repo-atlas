@@ -1,6 +1,6 @@
 # huggingface/ioi
 
-⭐ 42 · Python · 推送 2026-10-22 · [GitHub](https://github.com/huggingface/ioi) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **国际信息学奥赛（IOI）评测数据集与模型解题评估工具集**
 

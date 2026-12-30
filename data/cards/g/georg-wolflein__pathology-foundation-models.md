@@ -1,6 +1,6 @@
 # georg-wolflein/pathology-foundation-models
 
-⭐ 209 · Makefile · 推送 2026-02-15 · [GitHub](https://github.com/georg-wolflein/pathology-foundation-models) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **病理学基础模型与特征提取器清单（含 patch 级与切片级）**
 

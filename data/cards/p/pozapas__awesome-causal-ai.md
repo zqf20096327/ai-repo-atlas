@@ -1,6 +1,6 @@
 # pozapas/awesome-causal-ai
 
-⭐ 20 · 推送 2026-05-13 · [GitHub](https://github.com/pozapas/awesome-causal-ai) · [官网](https://zenodo.org/records/20044980) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **因果 AI 研究资源策展清单：论文、库、数据集与课程索引**
 

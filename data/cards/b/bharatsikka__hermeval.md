@@ -1,6 +1,6 @@
 # bharatsikka/hermeval
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/bharatsikka/hermeval) · [官网](https://bharatsikka.github.io/hermeval/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为开发者提供可复现的 LLM 评测：记录并核验分数依赖的全部输入**
 
@@ -11,7 +11,7 @@ hermeval 将构建系统的封闭性概念应用于 LLM 评测：评测用单个
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

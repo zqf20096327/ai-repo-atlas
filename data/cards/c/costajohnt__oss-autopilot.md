@@ -1,6 +1,6 @@
 # costajohnt/oss-autopilot
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/costajohnt/oss-autopilot) · [官网](https://github.com/costajohnt/oss-autopilot#readme) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开源贡献者的 AI 自动驾驶：跟踪 PR、回复维护者、发现 issue**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

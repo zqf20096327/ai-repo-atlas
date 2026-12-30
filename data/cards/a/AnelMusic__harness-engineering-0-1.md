@@ -1,6 +1,6 @@
 # AnelMusic/harness-engineering-0-1
 
-⭐ 6 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AnelMusic/harness-engineering-0-1) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/AnelMusic/harness-engineering-0-1) · 个人维护
 
 **从单次 LLM 调用到编码 agent 的渐进式教程脚本集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AnelMusic/harness-engineering-0-1 星数(近 4 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 2 --> 7
-    line [3, 5, 6, 6]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 2 --> 11
+    line [3, 5, 6, 10]
 ```
 
-2026-12-25 3 → 2026-12-29 6（+3）
+2026-12-25 3 → 2026-12-30 10（+7）
 
 
 ---

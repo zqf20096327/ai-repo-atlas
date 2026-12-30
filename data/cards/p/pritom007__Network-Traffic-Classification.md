@@ -1,6 +1,6 @@
 # pritom007/Network-Traffic-Classification
 
-⭐ 42 · Jupyter Notebook · 推送 2026-06-02 · [GitHub](https://github.com/pritom007/Network-Traffic-Classification) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向科研的 SDN 网络流量分类：ML 实验、模型与数据集说明**
 

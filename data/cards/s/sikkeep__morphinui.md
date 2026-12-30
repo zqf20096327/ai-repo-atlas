@@ -1,6 +1,6 @@
 # sikkeep/morphinui
 
-⭐ 25 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/sikkeep/morphinui) · [官网](https://morphin.dev) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/sikkeep/morphinui) · [官网](https://morphin.dev) · 个人维护
 
 **面向 AI 产品的 React 组件库：CLI 复制源码进项目**
 
@@ -45,12 +45,12 @@ morphin-ui 是 morphin.dev 使用的 React 组件集合，基于 React 19、Type
 ```mermaid
 xychart-beta
     title "sikkeep/morphinui 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 20 --> 26
-    line [21, 22, 23, 24, 25, 25]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-30"]
+    y-axis "stars" 20 --> 27
+    line [21, 22, 23, 24, 25, 26]
 ```
 
-2026-11-30 21 → 2026-12-29 25（+4）
+2026-12-01 21 → 2026-12-30 26（+5）
 
 
 ---

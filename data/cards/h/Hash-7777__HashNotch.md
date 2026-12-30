@@ -1,6 +1,6 @@
 # Hash-7777/HashNotch
 
-⭐ 11 · Swift · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Hash-7777/HashNotch) · 个人维护
+⭐ 11 · Swift · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/Hash-7777/HashNotch) · 个人维护
 
 **MacBook 刘海处显示音乐、系统状态与 AI 用量的面板应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hash-7777/HashNotch 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-12", "2026-12-19", "2026-12-30"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-12 10 → 2026-12-29 11（+1）
+2026-12-12 10 → 2026-12-30 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Waikato/moa
 
-⭐ 673 · Java · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Waikato/moa) · [官网](http://moa.cms.waikato.ac.nz/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **大数据流挖掘框架：提供流式机器学习算法与评测工具**
 
@@ -11,7 +11,7 @@ Java 编写的大数据流挖掘开源框架，与 WEKA 项目相关。内置分
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

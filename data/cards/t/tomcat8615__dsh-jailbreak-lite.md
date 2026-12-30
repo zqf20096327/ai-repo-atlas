@@ -1,6 +1,6 @@
 # tomcat8615/dsh-jailbreak-lite
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tomcat8615/dsh-jailbreak-lite) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tomcat8615/dsh-jailbreak-lite) · 个人维护 · 中文 README
 
 **DSH 宿主的提示层越狱插件：为四类模型追加 system 指令**
 
@@ -46,12 +46,12 @@ DeepSeek Harness 的插件，在提示词层为 DeepSeek、GLM、ChatGPT、Gemin
 ```mermaid
 xychart-beta
     title "tomcat8615/dsh-jailbreak-lite 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-26", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-26 3 → 2026-12-29 3（+0）
+2026-12-26 3 → 2026-12-30 4（+1）
 
 
 ---

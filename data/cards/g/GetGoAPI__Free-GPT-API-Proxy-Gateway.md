@@ -1,6 +1,6 @@
 # GetGoAPI/Free-GPT-API-Proxy-Gateway
 
-⭐ 44 · HTML · 推送 2026-03-14 · [GitHub](https://github.com/GetGoAPI/Free-GPT-API-Proxy-Gateway) · [官网](https://getgoapi.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向中国用户的 OpenAI/Claude API 转发网关服务**
 

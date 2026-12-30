@@ -1,6 +1,6 @@
 # lgy1027/matrix-live-diarizer
 
-⭐ 127 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lgy1027/matrix-live-diarizer) · 个人维护 · 中文 README
+⭐ 128 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lgy1027/matrix-live-diarizer) · 个人维护 · 中文 README
 
 **本机优先的会议转写工具：音频不出本机完成分离与纪要**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lgy1027/matrix-live-diarizer 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-30"]
     y-axis "stars" 126 --> 136
-    line [135, 134, 135, 127, 127]
+    line [135, 134, 135, 127, 128]
 ```
 
-2026-11-30 135 → 2026-12-29 127（-8）
+2026-12-01 135 → 2026-12-30 128（-7）
 
 
 ---

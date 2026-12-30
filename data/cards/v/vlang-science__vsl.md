@@ -1,6 +1,6 @@
 # vlang-science/vsl
 
-⭐ 412 · V · MIT · 推送 2026-12-27 · [GitHub](https://github.com/vlang-science/vsl) · [官网](https://vlang-science.github.io/vsl/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **V 语言科学计算库：线性代数、数值方法与经典 ML，支持 GPU 加速**
 
@@ -11,7 +11,7 @@ VSL 是面向 AI 与高性能科学计算的 V 语言库，模块覆盖线性代
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

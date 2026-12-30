@@ -1,6 +1,6 @@
 # Mattral/simd-ml-kernels
 
-⭐ 14 · C++ · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/Mattral/simd-ml-kernels) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Python/NumPy 用户提供神经网络推理核心运算的手写 x86 SIMD 内核库**
 
@@ -11,7 +11,7 @@ C++17 编写的 x86 SIMD 内核库，覆盖 GEMM、decode 阶段的 GEMV（逐 t
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

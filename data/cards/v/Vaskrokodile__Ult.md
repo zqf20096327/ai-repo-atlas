@@ -1,6 +1,6 @@
 # Vaskrokodile/Ult
 
-⭐ 21 · Python · 推送 2026-12-25 · [GitHub](https://github.com/Vaskrokodile/Ult) · 个人维护
+⭐ 26 · Python · 推送 2026-12-25 · [GitHub](https://github.com/Vaskrokodile/Ult) · 个人维护
 
 **纯 Rust 本地 LLM 推理引擎，CUDA megakernel + OpenAI 兼容 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Vaskrokodile/Ult 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 12 --> 22
-    line [13, 15, 19, 21, 21]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 12 --> 27
+    line [13, 15, 19, 21, 26]
 ```
 
-2026-12-19 13 → 2026-12-29 21（+8）
+2026-12-19 13 → 2026-12-30 26（+13）
 
 
 ---

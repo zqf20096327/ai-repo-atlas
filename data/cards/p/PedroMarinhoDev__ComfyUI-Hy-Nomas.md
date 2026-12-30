@@ -1,6 +1,6 @@
 # PedroMarinhoDev/ComfyUI-Hy-Nomas
 
-⭐ 26 · Python · GPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/PedroMarinhoDev/ComfyUI-Hy-Nomas) · [官网](https://huggingface.co/PedroMarinhoDev/Hy-Nomas-ComfyUI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 ComfyUI 中原生运行腾讯 Hy-Nomas 视频世界模型的节点集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

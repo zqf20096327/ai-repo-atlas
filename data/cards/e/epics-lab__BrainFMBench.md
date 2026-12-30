@@ -1,6 +1,6 @@
 # epics-lab/BrainFMBench
 
-⭐ 39 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/epics-lab/BrainFMBench) · [官网](http://www.epics-lab.ca/BrainFMBench/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **脑结构 MRI 基础模型基准：冻结特征在多任务下统一评测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ColomboAI-com/Cairo-Super-Agent
 
-⭐ 15 · CSS · 推送 2026-07-27 · [GitHub](https://github.com/ColomboAI-com/Cairo-Super-Agent) · [官网](https://Cairo.sh) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向终端用户的 AI 超级代理：以目标驱动自主执行任务**
 

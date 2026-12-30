@@ -1,6 +1,6 @@
 # julianromli/shadcn-vega-faiz
 
-⭐ 4 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/julianromli/shadcn-vega-faiz) · 个人维护
+⭐ 5 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/julianromli/shadcn-vega-faiz) · 个人维护
 
 **shadcn/ui vega 风格组件目录：68 组件可视化文档，附 AI agent 文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "julianromli/shadcn-vega-faiz 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-25 3 → 2026-12-29 4（+1）
+2026-12-25 3 → 2026-12-30 5（+2）
 
 
 ---

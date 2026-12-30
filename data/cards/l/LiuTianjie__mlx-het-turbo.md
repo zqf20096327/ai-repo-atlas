@@ -1,6 +1,6 @@
 # LiuTianjie/mlx-het-turbo
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/LiuTianjie/mlx-het-turbo) · [官网](https://liutianjie.github.io/mlx-het-turbo/) · 个人维护 · 中文 README
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/LiuTianjie/mlx-het-turbo) · [官网](https://liutianjie.github.io/mlx-het-turbo/) · 个人维护 · 中文 README
 
 **在 Apple Silicon 上协同调度 GPU 与 ANE 的本地图像/视频/LLM 推理引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LiuTianjie/mlx-het-turbo 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-26", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-26 3 → 2026-12-29 3（+0）
+2026-12-26 3 → 2026-12-30 4（+1）
 
 
 ---

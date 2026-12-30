@@ -1,6 +1,6 @@
 # apache/tvm
 
-⭐ 14,000 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/apache/tvm) · [官网](https://tvm.apache.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 ML 开发者的开源机器学习编译框架**
 
@@ -11,7 +11,7 @@ Apache TVM 是开源机器学习编译框架，采用 Python-first 开发方式�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # nkarasiak/dzetsaka
 
-⭐ 99 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/nkarasiak/dzetsaka) · 个人维护
+⭐ 100 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/nkarasiak/dzetsaka) · 个人维护
 
 **QGIS 遥感影像分类插件：11 种机器学习算法做栅格分类**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nkarasiak/dzetsaka 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 98 --> 100
-    line [99, 99]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 98 --> 101
+    line [99, 100]
 ```
 
-2026-11-30 99 → 2026-12-29 99（+0）
+2026-12-01 99 → 2026-12-30 100（+1）
 
 
 ---

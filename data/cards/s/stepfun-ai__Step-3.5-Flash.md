@@ -1,6 +1,6 @@
 # stepfun-ai/Step-3.5-Flash
 
-⭐ 2,085 · C++ · Apache-2.0 · 推送 2026-04-03 · [GitHub](https://github.com/stepfun-ai/Step-3.5-Flash) · [官网](https://static.stepfun.com/blog/step-3.5-flash/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **196B 稀疏 MoE 开源基础模型，面向推理与 Agent 任务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-24g` | |

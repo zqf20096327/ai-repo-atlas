@@ -1,6 +1,6 @@
 # skygazer42/Taroai
 
-⭐ 10 · Python · 推送 2026-07-27 · [GitHub](https://github.com/skygazer42/Taroai) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向知识工作者和小团队的多租户 Agent 工作空间平台**
 

@@ -1,6 +1,6 @@
 # SkeneTechnologies/skene
 
-⭐ 129 · Go · MIT · 推送 2026-09-03 · [GitHub](https://github.com/SkeneTechnologies/skene) · [官网](https://pypi.org/project/skene/) · 组织维护
+⭐ 130 · Go · MIT · 推送 2026-09-03 · [GitHub](https://github.com/SkeneTechnologies/skene) · [官网](https://pypi.org/project/skene/) · 组织维护
 
 **读取代码库生成产品用户旅程分析的 CLI/TUI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SkeneTechnologies/skene 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 128 --> 130
-    line [129, 129]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 128 --> 131
+    line [129, 130]
 ```
 
-2026-11-30 129 → 2026-12-29 129（+0）
+2026-12-01 129 → 2026-12-30 130（+1）
 
 
 ---

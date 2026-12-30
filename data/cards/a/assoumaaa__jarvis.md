@@ -1,6 +1,6 @@
 # assoumaaa/jarvis
 
-⭐ 3 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/assoumaaa/jarvis) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/assoumaaa/jarvis) · 个人维护
 
 **Mac 上的开源语音助手：喊 Hey Jarvis 控制定时、音乐与智能家居**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "assoumaaa/jarvis 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-29 3（+0）
+2026-12-24 3 → 2026-12-30 3（+0）
 
 
 ---

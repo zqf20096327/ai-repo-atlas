@@ -1,6 +1,6 @@
 # AkaCoder404/tenniscourt-detector
 
-⭐ 10 · Jupyter Notebook · 推送 2026-04-19 · [GitHub](https://github.com/AkaCoder404/tenniscourt-detector) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 YOLOv8-pose 检测网球场 14 个关键点的训练项目**
 

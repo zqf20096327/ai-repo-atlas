@@ -1,6 +1,6 @@
 # DavidCarliez/cover
 
-⭐ 66 · Go · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/DavidCarliez/cover) · 个人维护
+⭐ 67 · Go · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/DavidCarliez/cover) · 个人维护
 
 **面向 AI 编程代理的双向隐私代理，防止敏感数据外泄**
 
@@ -45,12 +45,12 @@ Cover 是一个运行在本机的双向隐私代理，位于 AI 编程代理与�
 ```mermaid
 xychart-beta
     title "DavidCarliez/cover 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-18", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 62 --> 67
-    line [63, 64, 65, 66, 66]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-18", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 62 --> 68
+    line [63, 64, 65, 66, 67]
 ```
 
-2026-11-30 63 → 2026-12-29 66（+3）
+2026-12-01 63 → 2026-12-30 67（+4）
 
 
 ---

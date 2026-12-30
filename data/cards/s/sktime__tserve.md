@@ -1,6 +1,6 @@
 # sktime/tserve
 
-⭐ 23 · Python · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/sktime/tserve) · [官网](https://tserve.readthedocs.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **时序基础模型本地推理服务器：加载一次、HTTP 应答预测请求**
 
@@ -11,7 +11,7 @@ TServe 是运行在自有硬件上的本地推理服务器，面向时序预测�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

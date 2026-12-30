@@ -1,6 +1,6 @@
 # microsoft/AsgardBench
 
-⭐ 10 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/microsoft/AsgardBench) · [官网](https://microsoft.github.io/AsgardBench/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **评测 VLM 在家庭具身任务上规划能力的基准**
 
@@ -11,7 +11,7 @@ AsgardBench 是微软发布的评测基准，衡量视觉语言模型作为具�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ErickWendel/neo4j-ai-experiments
 
-⭐ 81 · JavaScript · MIT · 推送 2026-01-08 · [GitHub](https://github.com/ErickWendel/neo4j-ai-experiments) · [官网](https://ewbr.cc/rag-ai-neo4j) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **视频教程源码：用本地模型将自然语言转为 Neo4j Cypher 查询**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

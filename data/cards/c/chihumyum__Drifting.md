@@ -1,6 +1,6 @@
 # chihumyum/Drifting
 
-⭐ 87 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/chihumyum/Drifting) · [官网](https://drifting.cc) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地优先的 AI 原生小说写作应用，带全书 AI Agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

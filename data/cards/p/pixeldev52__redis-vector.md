@@ -1,6 +1,6 @@
 # pixeldev52/redis-vector
 
-⭐ 436 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/pixeldev52/redis-vector) · [官网](https://pixeldev52.github.io/redis-vector/) · 个人维护
+⭐ 505 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/pixeldev52/redis-vector) · [官网](https://pixeldev52.github.io/redis-vector/) · 个人维护
 
 **面向后端工程师的 Redis 向量搜索参考页：索引与查询一站式说明**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pixeldev52/redis-vector 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 12 --> 474
-    line [50, 184, 254, 375, 436, 436]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 5 --> 550
+    line [50, 184, 254, 375, 436, 505]
 ```
 
-2026-12-24 50 → 2026-12-29 436（+386）
+2026-12-24 50 → 2026-12-30 505（+455）
 
 
 ---

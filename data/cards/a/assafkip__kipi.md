@@ -1,6 +1,6 @@
 # assafkip/kipi
 
-⭐ 121 · Python · NOASSERTION · 推送 2026-10-22 · [GitHub](https://github.com/assafkip/kipi) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 OSINT 调查平台：文档转实体图谱并由 agent 自主调查**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

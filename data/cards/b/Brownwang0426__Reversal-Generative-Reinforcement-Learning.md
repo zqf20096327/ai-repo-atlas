@@ -1,6 +1,6 @@
 # Brownwang0426/Reversal-Generative-Reinforcement-Learning
 
-⭐ 10 · Python · MIT · 推送 2026-05-11 · [GitHub](https://github.com/Brownwang0426/Reversal-Generative-Reinforcement-Learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **研究者验证无模型无值函数的强化学习方法 RGRL**
 
@@ -11,7 +11,7 @@ RGRL 是一种仅由神经网络构成的强化学习方法：将 agent 视为�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

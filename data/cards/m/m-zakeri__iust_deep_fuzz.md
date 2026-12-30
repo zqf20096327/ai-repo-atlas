@@ -1,6 +1,6 @@
 # m-zakeri/iust_deep_fuzz
 
-⭐ 41 · Python · MIT · 推送 2026-07-31 · [GitHub](https://github.com/m-zakeri/iust_deep_fuzz) · [官网](https://m-zakeri.github.io/iust_deep_fuzz/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于神经语言模型的文件格式模糊测试工具，生成测试数据**
 
@@ -11,7 +11,7 @@ IUST-DeepFuzz 是一个用深度神经语言模型（TensorFlow/Keras，含 RNN�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

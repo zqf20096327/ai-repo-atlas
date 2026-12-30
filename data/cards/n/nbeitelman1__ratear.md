@@ -1,6 +1,6 @@
 # nbeitelman1/ratear
 
-⭐ 10 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nbeitelman1/ratear) · 个人维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nbeitelman1/ratear) · 个人维护
 
 **在 Colab 上将长音频转为带说话人标注的精确转录**
 
@@ -46,12 +46,12 @@ RatEar 是一个运行于 Google Colab 的两遍语音转录流水线：第一�
 ```mermaid
 xychart-beta
     title "nbeitelman1/ratear 星数(近 4 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 7 --> 11
-    line [8, 9, 10, 10]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 7 --> 13
+    line [8, 9, 10, 12]
 ```
 
-2026-12-23 8 → 2026-12-29 10（+2）
+2026-12-23 8 → 2026-12-30 12（+4）
 
 
 ---

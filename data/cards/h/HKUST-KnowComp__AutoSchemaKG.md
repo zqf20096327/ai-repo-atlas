@@ -1,6 +1,6 @@
 # HKUST-KnowComp/AutoSchemaKG
 
-⭐ 863 · Python · MIT · 推送 2026-04-29 · [GitHub](https://github.com/HKUST-KnowComp/AutoSchemaKG) · [官网](https://hkust-knowcomp.github.io/AutoSchemaKG/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的自动知识图谱构建框架：LLM 抽取三元组并归纳 schema**
 
@@ -11,7 +11,7 @@ HKUST KnowComp 团队的知识图谱构建框架，采用两阶段方法：用 L
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

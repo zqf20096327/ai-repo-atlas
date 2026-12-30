@@ -1,6 +1,6 @@
 # opengenesishq/EastGenesis
 
-⭐ 101 · TypeScript · AGPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/opengenesishq/EastGenesis) · [官网](https://www.caogen.dev) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **智能模型路由的本地 AI 助手桌面应用，自动为任务选模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

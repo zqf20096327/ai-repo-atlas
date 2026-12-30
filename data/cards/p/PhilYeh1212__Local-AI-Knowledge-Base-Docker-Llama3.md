@@ -1,6 +1,6 @@
 # PhilYeh1212/Local-AI-Knowledge-Base-Docker-Llama3
 
-⭐ 13 · 推送 2026-05-11 · [GitHub](https://github.com/PhilYeh1212/Local-AI-Knowledge-Base-Docker-Llama3) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的离线 RAG 知识库问答栈（Docker+Llama 3+Ollama）**
 

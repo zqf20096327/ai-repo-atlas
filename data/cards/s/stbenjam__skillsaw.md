@@ -1,6 +1,6 @@
 # stbenjam/skillsaw
 
-⭐ 82 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/stbenjam/skillsaw) · [官网](https://skillsaw.org/) · 个人维护
+⭐ 83 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/stbenjam/skillsaw) · [官网](https://skillsaw.org/) · 个人维护
 
 **为 AI 编码 agent 的配置文件做 lint 检查的工具**
 
@@ -46,12 +46,12 @@ skillsaw 是一个面向 AI 编码 agent 引导文件的 linter，覆盖 skills�
 ```mermaid
 xychart-beta
     title "stbenjam/skillsaw 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-23", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 72 --> 83
-    line [73, 74, 76, 77, 78, 79, 80, 82, 82]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-23", "2026-12-26", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 72 --> 84
+    line [73, 74, 76, 77, 78, 79, 80, 82, 83]
 ```
 
-2026-11-30 73 → 2026-12-29 82（+9）
+2026-12-01 73 → 2026-12-30 83（+10）
 
 
 ---

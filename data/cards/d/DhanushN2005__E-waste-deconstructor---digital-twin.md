@@ -1,6 +1,6 @@
 # DhanushN2005/E-waste-deconstructor---digital-twin
 
-⭐ 17 · Python · 推送 2026-02-26 · [GitHub](https://github.com/DhanushN2005/E-waste-deconstructor---digital-twin) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **电子垃圾分类与危险等级预测的数字孪生系统**
 

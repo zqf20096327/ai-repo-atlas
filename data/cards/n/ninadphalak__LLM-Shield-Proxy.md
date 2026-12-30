@@ -1,6 +1,6 @@
 # ninadphalak/LLM-Shield-Proxy
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ninadphalak/LLM-Shield-Proxy) · [官网](https://llmshieldproxy.com) · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ninadphalak/LLM-Shield-Proxy) · [官网](https://llmshieldproxy.com) · 个人维护
 
 **自托管代理：请求发给 LLM 提供商前替换个人数据与密钥，回复中原样还原**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ninadphalak/LLM-Shield-Proxy 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-30"]
     y-axis "stars" 18 --> 23
     line [20, 19, 20, 21, 22, 22]
 ```
 
-2026-11-30 20 → 2026-12-29 22（+2）
+2026-12-01 20 → 2026-12-30 22（+2）
 
 
 ---

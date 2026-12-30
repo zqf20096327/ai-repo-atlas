@@ -1,6 +1,6 @@
 # aws-samples/sagemaker-custom-project-templates
 
-⭐ 241 · Python · MIT-0 · 推送 2026-04-21 · [GitHub](https://github.com/aws-samples/sagemaker-custom-project-templates) · [官网](https://docs.aws.amazon.com/sagemaker/latest/dg/sagemaker-projects-whatis.html) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 SageMaker AI Projects 提供自定义 MLOps 项目模板集合**
 
@@ -11,7 +11,7 @@ aws-samples 仓库，收录用于 Amazon SageMaker AI Projects 的自定义项�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT-0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

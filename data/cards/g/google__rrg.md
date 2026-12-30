@@ -1,6 +1,6 @@
 # google/rrg
 
-⭐ 75 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/google/rrg) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **GRR 取证 agent 的 Rust 重写实验项目**
 
@@ -11,7 +11,7 @@ RRG 是 GRR 远程实时取证框架客户端 agent 的 Rust 重写，属于实�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

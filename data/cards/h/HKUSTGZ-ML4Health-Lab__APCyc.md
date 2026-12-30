@@ -1,6 +1,6 @@
 # HKUSTGZ-ML4Health-Lab/APCyc
 
-⭐ 17 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/HKUSTGZ-ML4Health-Lab/APCyc) · [官网](https://hkustgz-ml4health-lab.github.io/APCyc/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给药物设计研究者：受体条件下自动环化生成环肽并按性质筛选**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # TomStog/Infrared-BP
 
-⭐ 13 · Python · 推送 2026-12-19 · [GitHub](https://github.com/TomStog/Infrared-BP) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **非接触红外视频血压估算研究的数据集与拟合代码**
 

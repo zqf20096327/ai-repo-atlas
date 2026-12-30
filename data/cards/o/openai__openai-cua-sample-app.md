@@ -1,6 +1,6 @@
 # openai/openai-cua-sample-app
 
-⭐ 1,964 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/openai/openai-cua-sample-app) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **OpenAI 计算机使用代理（CUA）示例应用集，含浏览器与桌面两种**
 
@@ -11,7 +11,7 @@ OpenAI 官方仓库，演示如何通过 Responses API 构建计算机使用代�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

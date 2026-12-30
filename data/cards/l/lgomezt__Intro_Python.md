@@ -1,6 +1,6 @@
 # lgomezt/Intro_Python
 
-⭐ 95 · Jupyter Notebook · MIT · 推送 2026-09-15 · [GitHub](https://github.com/lgomezt/Intro_Python) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学生的 Python 数据分析与机器学习课程资料库（两模块）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

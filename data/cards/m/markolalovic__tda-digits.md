@@ -1,6 +1,6 @@
 # markolalovic/tda-digits
 
-⭐ 10 · Python · 推送 2026-10-25 · [GitHub](https://github.com/markolalovic/tda-digits) · [官网](https://tdadigits.pages.dev/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **教程代码库：在 MNIST 手写数字上提取拓扑特征**
 

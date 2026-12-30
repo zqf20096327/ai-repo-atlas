@@ -1,6 +1,6 @@
 # GEEKOMOfficial/geekom-a9-mega-local-llm-benchmarks
 
-⭐ 19 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/GEEKOMOfficial/geekom-a9-mega-local-llm-benchmarks) · [官网](https://www.geekompc.com/geekom-a9-mega-mini-pc/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **GEEKOM A9 Mega 迷你主机的本地 LLM 实测基准数据集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

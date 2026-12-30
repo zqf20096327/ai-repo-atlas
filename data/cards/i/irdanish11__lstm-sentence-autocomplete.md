@@ -1,6 +1,6 @@
 # irdanish11/lstm-sentence-autocomplete
 
-⭐ 27 · Python · 推送 2026-12-05 · [GitHub](https://github.com/irdanish11/lstm-sentence-autocomplete) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的词级 LSTM 句子自动补全模型与流水线**
 

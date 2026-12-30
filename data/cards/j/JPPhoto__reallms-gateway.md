@@ -1,6 +1,6 @@
 # JPPhoto/reallms-gateway
 
-⭐ 5 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/JPPhoto/reallms-gateway) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/JPPhoto/reallms-gateway) · 个人维护
 
 **面向开发者的多后端 LLM 网关：策略选路与连接级故障转移**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JPPhoto/reallms-gateway 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-26 3 → 2026-12-29 5（+2）
+2026-12-26 3 → 2026-12-30 5（+2）
 
 
 ---

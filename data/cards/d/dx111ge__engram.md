@@ -1,6 +1,6 @@
 # dx111ge/engram
 
-⭐ 20 · JavaScript · NOASSERTION · 推送 2026-10-16 · [GitHub](https://github.com/dx111ge/engram) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 AI 知识引擎：单二进制集成知识图谱+语义搜索+推理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

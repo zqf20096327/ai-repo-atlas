@@ -1,6 +1,6 @@
 # Alkush-Pipania/Carter
 
-⭐ 16 · TypeScript · 推送 2026-01-06 · [GitHub](https://github.com/Alkush-Pipania/Carter) · [官网](https://www.2alabs.pro/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **链接收集与分享管理的 Next.js SaaS 项目（README 仅含脚手架默认说明）**
 

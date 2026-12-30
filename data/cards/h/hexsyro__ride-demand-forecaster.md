@@ -1,6 +1,6 @@
 # hexsyro/ride-demand-forecaster
 
-⭐ 32 · Jupyter Notebook · 推送 2026-12-21 · [GitHub](https://github.com/hexsyro/ride-demand-forecaster) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **共享单车需求预测项目：对比四阶段特征工程的 RMSE**
 

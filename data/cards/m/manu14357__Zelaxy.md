@@ -1,6 +1,6 @@
 # manu14357/Zelaxy
 
-⭐ 16 · TypeScript · MIT · 推送 2026-07-27 · [GitHub](https://github.com/manu14357/Zelaxy) · [官网](https://zelaxy.in) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-07-27 · [GitHub](https://github.com/manu14357/Zelaxy) · [官网](https://zelaxy.in) · 个人维护
 
 **开源可视化 AI agent 与工作流构建平台，自托管、无代码**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "manu14357/Zelaxy 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 17（+1）
 
 
 ---

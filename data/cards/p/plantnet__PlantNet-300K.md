@@ -1,6 +1,6 @@
 # plantnet/PlantNet-300K
 
-⭐ 275 · Python · BSD-2-Clause · 推送 2026-10-30 · [GitHub](https://github.com/plantnet/PlantNet-300K) · [官网](https://doi.org/10.5281/zenodo.5645731) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **植物图像长尾分类数据集及训练代码：面向植物识别研究者**
 
@@ -11,7 +11,7 @@ Pl@ntNet-300K-v2 数据集仓库，含 306,087 张图像、1,000 个植物物种
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-2-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

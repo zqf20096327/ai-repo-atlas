@@ -1,6 +1,6 @@
 # 10up/classifai
 
-⭐ 715 · PHP · GPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/10up/classifai) · [官网](https://classifaiplugin.com) · 组织维护
+⭐ 716 · PHP · GPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/10up/classifai) · [官网](https://classifaiplugin.com) · 组织维护
 
 **为 WordPress 站点接入云 AI 服务的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "10up/classifai 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-06", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 712 --> 716
-    line [714, 713, 714, 715, 715]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-06", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 712 --> 717
+    line [714, 713, 714, 715, 716]
 ```
 
-2026-11-30 714 → 2026-12-29 715（+1）
+2026-12-01 714 → 2026-12-30 716（+2）
 
 
 ---

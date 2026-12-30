@@ -1,6 +1,6 @@
 # aihpi/workshop-getting-started
 
-⭐ 28 · Jupyter Notebook · 推送 2026-10-13 · [GitHub](https://github.com/aihpi/workshop-getting-started) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI 研讨会入门教程：开发环境与工具链准备指南**
 

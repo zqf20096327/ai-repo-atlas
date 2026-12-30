@@ -1,6 +1,6 @@
 # tatopenn-cell/Dense-Armor
 
-⭐ 13 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/tatopenn-cell/Dense-Armor) · [官网](https://tatopenn-cell.github.io/Dense-Armor/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向流式数据的在线/深度学习原语工具库**
 
@@ -11,7 +11,7 @@ Python 编写的低层学习工具库，按在线学习、深度学习、批式�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

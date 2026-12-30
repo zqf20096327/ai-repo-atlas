@@ -1,6 +1,6 @@
 # gia-uh/autogoal
 
-⭐ 215 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/gia-uh/autogoal) · [官网](https://autogoal.uhgia.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AutoML/程序合成 Python 框架：自动搜索最优机器学习流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

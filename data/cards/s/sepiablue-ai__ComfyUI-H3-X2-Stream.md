@@ -1,6 +1,6 @@
 # sepiablue-ai/ComfyUI-H3-X2-Stream
 
-⭐ 39 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/sepiablue-ai/ComfyUI-H3-X2-Stream) · [官网](https://sayakabenchmark.pages.dev/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **加速 MiniMax H3 视频生成的 ComfyUI 自定义节点：INT8 X2 VAE + 异步 NVENC 保存**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

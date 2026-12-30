@@ -1,6 +1,6 @@
 # vinodbavage31/ITSM-dataset-ML
 
-⭐ 10 · Jupyter Notebook · 推送 2026-01-23 · [GitHub](https://github.com/vinodbavage31/ITSM-dataset-ML) · [官网](https://itsm-project-ui.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 ITSM 运营的事故分类与预测 ML 流水线**
 

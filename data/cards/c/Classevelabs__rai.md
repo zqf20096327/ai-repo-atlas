@@ -1,6 +1,6 @@
 # Classevelabs/rai
 
-⭐ 17 · Rust · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/Classevelabs/rai) · [官网](https://classeve.com/public/rai) · 组织维护
+⭐ 18 · Rust · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/Classevelabs/rai) · [官网](https://classeve.com/public/rai) · 组织维护
 
 **纯 CPU 本地运行语言模型的推理引擎，附聊天页与 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Classevelabs/rai 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-30 16 → 2026-12-29 17（+1）
+2026-12-01 16 → 2026-12-30 18（+2）
 
 
 ---

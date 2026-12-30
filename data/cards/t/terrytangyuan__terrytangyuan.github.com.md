@@ -1,6 +1,6 @@
 # terrytangyuan/terrytangyuan.github.com
 
-⭐ 12 · HTML · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/terrytangyuan/terrytangyuan.github.com) · [官网](http://terrytangyuan.github.io/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人博客网站：Jekyll 构建的静态个人主页与博文站点**
 
@@ -11,7 +11,7 @@ Yuan Tang 的个人网站源码仓库，基于 Jekyll 4.3.4+ 的静态站点，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

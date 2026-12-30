@@ -1,6 +1,6 @@
 # receptor-ai/pocket-cfdm
 
-⭐ 10 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/receptor-ai/pocket-cfdm) · [官网](https://doi.org/10.1039/D3RA08147H) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为科研人员生成分子对接构象的等变扩散模型工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

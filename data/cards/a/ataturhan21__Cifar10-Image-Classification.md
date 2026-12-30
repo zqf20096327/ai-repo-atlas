@@ -1,6 +1,6 @@
 # ataturhan21/Cifar10-Image-Classification
 
-⭐ 29 · Jupyter Notebook · 推送 2026-12-22 · [GitHub](https://github.com/ataturhan21/Cifar10-Image-Classification) · [官网](https://ataturhan21.github.io/Cifar10-Image-Classification/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Kaggle CIFAR-10 竞赛的 TensorFlow/Keras CNN 分类训练笔记**
 

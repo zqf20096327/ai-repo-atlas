@@ -1,6 +1,6 @@
 # josoavj/aichat
 
-⭐ 16 · Dart · MIT · 推送 2026-09-12 · [GitHub](https://github.com/josoavj/aichat) · 个人维护 · 中文 README
+⭐ 16 · Dart · MIT · 推送 2026-12-28 · [GitHub](https://github.com/josoavj/aichat) · 个人维护 · 中文 README
 
 **面向多动人群的本地优先 Flutter 生产力助手，集成 Gemini AI 教练**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "josoavj/aichat 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 16（+0）
 
 
 ---

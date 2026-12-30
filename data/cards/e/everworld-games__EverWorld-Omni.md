@@ -1,6 +1,6 @@
 # everworld-games/EverWorld-Omni
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/everworld-games/EverWorld-Omni) · [官网](https://everworld.games/omni/) · 组织维护 · 中文 README
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/everworld-games/EverWorld-Omni) · [官网](https://everworld.games/omni/) · 组织维护 · 中文 README
 
 **33B 统一音视频生成模型：文本/关键帧/多模态参考生成 24fps 视频与立体声**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "everworld-games/EverWorld-Omni 星数(近 4 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 11 --> 26
-    line [12, 24, 25, 25]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 10 --> 41
+    line [12, 24, 25, 39]
 ```
 
-2026-12-25 12 → 2026-12-29 25（+13）
+2026-12-25 12 → 2026-12-30 39（+27）
 
 
 ---

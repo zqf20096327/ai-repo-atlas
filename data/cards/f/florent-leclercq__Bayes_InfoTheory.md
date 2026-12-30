@@ -1,6 +1,6 @@
 # florent-leclercq/Bayes_InfoTheory
 
-⭐ 32 · Jupyter Notebook · 推送 2026-10-13 · [GitHub](https://github.com/florent-leclercq/Bayes_InfoTheory) · [官网](https://florent-leclercq.eu/teaching.php) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **贝叶斯统计与信息论课程的 Jupyter 讲义合集**
 

@@ -1,6 +1,6 @@
 # etornam45/vl-jepa
 
-⭐ 13 · Python · 推送 2026-01-18 · [GitHub](https://github.com/etornam45/vl-jepa) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **VL-JEPA 自监督学习架构的复现实现（DINOv3+EmbeddingGemma）**
 

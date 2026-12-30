@@ -1,6 +1,6 @@
 # HKU-BAL/ClairS
 
-⭐ 117 · Python · BSD-3-Clause · 推送 2026-09-11 · [GitHub](https://github.com/HKU-BAL/ClairS) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **长读长肿瘤-正常配对体细胞小变异检测的深度学习方法**
 
@@ -11,7 +11,7 @@ ClairS 是面向配对样本（主要 ONT 长读长，另支持 PacBio Revio/HiF
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # docdyhr/simplenote-mcp-server
 
-⭐ 21 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/docdyhr/simplenote-mcp-server) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/docdyhr/simplenote-mcp-server) · 个人维护
 
 **让 Claude Desktop 读写管理 Simplenote 笔记的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "docdyhr/simplenote-mcp-server 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-22", "2026-12-30"]
     y-axis "stars" 20 --> 23
     line [21, 22, 21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-30 21（+0）
 
 
 ---

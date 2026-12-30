@@ -1,6 +1,6 @@
 # mmottl/aifad
 
-⭐ 30 · OCaml · NOASSERTION · 推送 2026-08-11 · [GitHub](https://github.com/mmottl/aifad) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **OCaml 编写的决策树学习工具，支持代数数据类型**
 
@@ -11,7 +11,7 @@ AIFAD 是用 OCaml 实现的命令行应用，将决策树学习扩展到代数�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

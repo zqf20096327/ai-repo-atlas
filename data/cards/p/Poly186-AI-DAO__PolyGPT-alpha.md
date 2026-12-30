@@ -1,6 +1,6 @@
 # Poly186-AI-DAO/PolyGPT-alpha
 
-⭐ 89 · Python · 推送 2026-07-19 · [GitHub](https://github.com/Poly186-AI-DAO/PolyGPT-alpha) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 AI DAO 的多智能体框架：工厂式生成并管理专用 agent 团队**
 

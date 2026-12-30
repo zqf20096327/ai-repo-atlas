@@ -1,6 +1,6 @@
 # OpenGVLab/Ask-Anything
 
-⭐ 3,355 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/OpenGVLab/Ask-Anything) · [官网](https://vchat.opengvlab.com/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **视频理解对话模型系列 VideoChat：支持多种 LLM 的视频问答**
 
@@ -11,7 +11,7 @@ OpenGVLab/上海AI实验室开源的视频对话模型家族，包含端到端�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

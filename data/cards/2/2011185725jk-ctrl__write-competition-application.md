@@ -1,6 +1,6 @@
 # 2011185725jk-ctrl/write-competition-application
 
-⭐ 3 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/2011185725jk-ctrl/write-competition-application) · [官网](https://2011185725jk-ctrl.github.io/write-competition-application/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/2011185725jk-ctrl/write-competition-application) · [官网](https://2011185725jk-ctrl.github.io/write-competition-application/defense/) · 个人维护
 
 **竞赛检索与申报材料编排技能：查获奖作品并排版申报书**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "2011185725jk-ctrl/write-competition-application 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-26 3 → 2026-12-29 3（+0）
+2026-12-26 3 → 2026-12-30 3（+0）
 
 
 ---

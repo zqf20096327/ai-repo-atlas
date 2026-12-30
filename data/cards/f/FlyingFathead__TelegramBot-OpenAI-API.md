@@ -1,6 +1,6 @@
 # FlyingFathead/TelegramBot-OpenAI-API
 
-⭐ 40 · Python · 推送 2026-11-04 · [GitHub](https://github.com/FlyingFathead/TelegramBot-OpenAI-API) · [官网](https://github.com/FlyingFathead/TelegramBot-OpenAI-API) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **接 OpenAI/Perplexity 的多功能 Python Telegram 机器人**
 

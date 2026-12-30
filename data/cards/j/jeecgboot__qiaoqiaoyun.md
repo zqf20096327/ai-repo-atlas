@@ -1,6 +1,6 @@
 # jeecgboot/qiaoqiaoyun
 
-⭐ 174 · Java · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/jeecgboot/qiaoqiaoyun) · [官网](https://www.qiaoqiaoyun.com) · 组织维护 · 中文 README
+⭐ 175 · Java · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/jeecgboot/qiaoqiaoyun) · [官网](https://www.qiaoqiaoyun.com) · 组织维护 · 中文 README
 
 **企业免费零代码平台，可搭建业务系统与AI应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jeecgboot/qiaoqiaoyun 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-12", "2026-12-29"]
-    y-axis "stars" 171 --> 175
-    line [172, 173, 174, 174]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-12", "2026-12-30"]
+    y-axis "stars" 171 --> 176
+    line [172, 173, 174, 175]
 ```
 
-2026-11-30 172 → 2026-12-29 174（+2）
+2026-12-01 172 → 2026-12-30 175（+3）
 
 
 ---

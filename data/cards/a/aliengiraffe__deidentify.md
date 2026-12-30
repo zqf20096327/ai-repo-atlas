@@ -1,6 +1,6 @@
 # aliengiraffe/deidentify
 
-⭐ 41 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/aliengiraffe/deidentify) · 组织维护
+⭐ 41 · Go · MIT · 推送 2026-12-28 · [GitHub](https://github.com/aliengiraffe/deidentify) · 组织维护
 
 **Go 库：检测文本与结构化数据中的个人身份信息并做确定性匿名化替换**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aliengiraffe/deidentify 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-30 41（+0）
 
 
 ---

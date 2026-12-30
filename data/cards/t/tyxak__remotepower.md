@@ -1,6 +1,6 @@
 # tyxak/remotepower
 
-⭐ 86 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tyxak/remotepower) · [官网](https://remotepower.tvipper.com) · 个人维护
+⭐ 87 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tyxak/remotepower) · [官网](https://remotepower.tvipper.com) · 个人维护
 
 **自托管服务器集群监控与远程管理平台，AI 为可选层**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tyxak/remotepower 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 80 --> 87
-    line [81, 82, 83, 84, 85, 86, 86]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 80 --> 88
+    line [81, 82, 83, 84, 85, 86, 87]
 ```
 
-2026-11-30 81 → 2026-12-29 86（+5）
+2026-12-01 81 → 2026-12-30 87（+6）
 
 
 ---

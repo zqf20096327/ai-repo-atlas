@@ -1,6 +1,6 @@
 # anthropics/claude-tag-plugins
 
-⭐ 89 · Shell · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/anthropics/claude-tag-plugins) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **将 Claude agent 接入常见 SaaS 服务的官方插件集合**
 
@@ -11,7 +11,7 @@ Anthropic 维护的 @claude 插件集合，每个服务一个独立插件，覆�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

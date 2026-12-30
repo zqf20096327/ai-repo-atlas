@@ -1,6 +1,6 @@
 # Kyin-code/KDock
 
-⭐ 21 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Kyin-code/KDock) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向嵌入式开发的 Windows AI Agent 工作台，内置全套调试工具**
 
@@ -11,7 +11,7 @@ KDock 是运行于 Windows x64 的嵌入式开发工作台，以 Tauri 2 + Rust 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

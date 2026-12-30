@@ -1,6 +1,6 @@
 # MdHashim1011/omnitrix
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/MdHashim1011/omnitrix) · [官网](https://www.npmjs.com/package/omnitrix) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/MdHashim1011/omnitrix) · [官网](https://www.npmjs.com/package/omnitrix) · 个人维护
 
 **MCP 服务器：把 Claude Code 的任务分派给你已有的其他 AI 账号执行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MdHashim1011/omnitrix 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
+    y-axis "stars" 8 --> 12
+    line [9, 10, 11]
 ```
 
-2026-11-30 9 → 2026-12-29 10（+1）
+2026-12-01 9 → 2026-12-30 11（+2）
 
 
 ---

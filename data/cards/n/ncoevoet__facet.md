@@ -1,6 +1,6 @@
 # ncoevoet/facet
 
-⭐ 472 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ncoevoet/facet) · [官网](https://ncoevoet.github.io/facet/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地照片评分筛选与画廊应用：人脸识别与语义检索，无云端**
 
@@ -11,7 +11,7 @@ Facet 是本地运行的照片分析与筛选引擎：对每张照片按美学�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-24g` | |

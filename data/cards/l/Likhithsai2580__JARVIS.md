@@ -1,6 +1,6 @@
 # Likhithsai2580/JARVIS
 
-⭐ 155 · Python · MIT · 推送 2026-07-30 · [GitHub](https://github.com/Likhithsai2580/JARVIS) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多功能离线 AI 助手：语音、OCR、图像生成与任务自动化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

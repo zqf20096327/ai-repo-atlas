@@ -1,6 +1,6 @@
 # MehmoodCoder/Learning_Python
 
-⭐ 23 · Python · 推送 2026-09-10 · [GitHub](https://github.com/MehmoodCoder/Learning_Python) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人 Python 与 Django 学习代码仓库（≤30字）**
 

@@ -1,6 +1,6 @@
 # TheAndreyZakharov/Frappe-HR-Forge
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-06-28 · [GitHub](https://github.com/TheAndreyZakharov/Frappe-HR-Forge) · 个人维护 · 中文 README
+⭐ 29 · Python · Apache-2.0 · 推送 2026-06-28 · [GitHub](https://github.com/TheAndreyZakharov/Frappe-HR-Forge) · 个人维护 · 中文 README
 
 **面向 ERPNext/Frappe HRMS 的本地 HR 模块开发基础（含 ML 脚手架）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TheAndreyZakharov/Frappe-HR-Forge 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 18 --> 29
-    line [19, 27, 28, 28]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 18 --> 30
+    line [19, 27, 28, 29]
 ```
 
-2026-11-30 19 → 2026-12-29 28（+9）
+2026-12-01 19 → 2026-12-30 29（+10）
 
 
 ---

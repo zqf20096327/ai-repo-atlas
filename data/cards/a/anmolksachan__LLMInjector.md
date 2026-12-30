@@ -1,6 +1,6 @@
 # anmolksachan/LLMInjector
 
-⭐ 51 · Python · Apache-2.0 · 推送 2026-04-06 · [GitHub](https://github.com/anmolksachan/LLMInjector) · [官网](https://medium.com/@anmolksachan/i-built-a-burp-suite-extension-to-automate-llm-prompt-injection-testing-b4add8a11774) · 个人维护
+⭐ 50 · Python · Apache-2.0 · 推送 2026-04-06 · [GitHub](https://github.com/anmolksachan/LLMInjector) · [官网](https://medium.com/@anmolksachan/i-built-a-burp-suite-extension-to-automate-llm-prompt-injection-testing-b4add8a11774) · 个人维护
 
 **Burp Suite 扩展：自动化 LLM 提示注入渗透测试**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anmolksachan/LLMInjector 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 50 --> 53
-    line [52, 51, 51]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 49 --> 53
+    line [52, 51, 50]
 ```
 
-2026-11-30 52 → 2026-12-29 51（-1）
+2026-12-01 52 → 2026-12-30 50（-2）
 
 
 ---

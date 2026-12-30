@@ -45,12 +45,12 @@ Python 库，通过本地 Ollama 视觉模型分析视频：筛选关键帧后�
 ```mermaid
 xychart-beta
     title "ymrohit/openscenesense-ollama 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-30 54 → 2026-12-29 54（+0）
+2026-12-01 54 → 2026-12-30 54（+0）
 
 
 ---

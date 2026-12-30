@@ -1,6 +1,6 @@
 # 2600th/inkwell-svg
 
-⭐ 6 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/2600th/inkwell-svg) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/2600th/inkwell-svg) · 个人维护
 
 **本地运行 baidu/Unlimited-SVG 模型把图像重绘为可编辑 SVG 的工作室**
 
@@ -46,12 +46,12 @@ Inkwell 是围绕百度开源模型 baidu/Unlimited-SVG 构建的本地图像转
 ```mermaid
 xychart-beta
     title "2600th/inkwell-svg 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 2 --> 7
-    line [3, 5, 6, 6]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 2 --> 8
+    line [3, 5, 6, 7]
 ```
 
-2026-12-17 3 → 2026-12-29 6（+3）
+2026-12-17 3 → 2026-12-30 7（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Kernel-Hunter/vesper
 
-⭐ 13 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Kernel-Hunter/vesper) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Kernel-Hunter/vesper) · 个人维护 · 中文 README
 
 **终端与桌面的开源编程 agent：读项目、改代码、跑测试、可撤销**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Kernel-Hunter/vesper 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-28", "2026-12-30"]
     y-axis "stars" 5 --> 14
     line [6, 13, 13]
 ```
 
-2026-12-10 6 → 2026-12-29 13（+7）
+2026-12-10 6 → 2026-12-30 13（+7）
 
 
 ---

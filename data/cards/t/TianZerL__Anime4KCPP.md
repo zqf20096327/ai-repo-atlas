@@ -1,6 +1,6 @@
 # TianZerL/Anime4KCPP
 
-⭐ 2,056 · C++ · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/TianZerL/Anime4KCPP) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 CNN 的动漫图像/视频超分辨率放大工具**
 
@@ -11,7 +11,7 @@ Anime4KCPP 是一个面向动漫图像放大的 C++ 项目，v3 采用基于 CNN
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

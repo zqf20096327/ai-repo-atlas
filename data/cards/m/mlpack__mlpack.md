@@ -1,6 +1,6 @@
 # mlpack/mlpack
 
-⭐ 5,749 · C++ · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/mlpack/mlpack) · [官网](https://www.mlpack.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 C++ 机器学习开发者的 header-only 多语言绑定 ML 库**
 
@@ -11,7 +11,7 @@ header-only 的 C++ 机器学习库，定位为机器学习领域的 LAPACK 式�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

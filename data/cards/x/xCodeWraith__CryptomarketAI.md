@@ -1,6 +1,6 @@
 # xCodeWraith/CryptomarketAI
 
-⭐ 12 · 推送 2026-11-19 · [GitHub](https://github.com/xCodeWraith/CryptomarketAI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给交易者：Telegram 上的 GPT-4o 图表技术分析 Agent**
 

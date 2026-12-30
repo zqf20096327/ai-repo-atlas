@@ -1,6 +1,6 @@
 # SENATOROVAI/Normal-equations-scalar-form-solver-simple-linear-regression-course
 
-⭐ 36 · Jupyter Notebook · MIT · 推送 2026-03-17 · [GitHub](https://github.com/SENATOROVAI/Normal-equations-scalar-form-solver-simple-linear-regression-course) · [官网](https://SenatorovAI.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **教学用：一元线性回归正规方程闭式解的 NumPy 求解器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

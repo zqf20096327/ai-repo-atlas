@@ -1,6 +1,6 @@
 # YafetGetu/Data_scraper-from-online-marketplace-jiji-ethiopia
 
-⭐ 15 · Python · 推送 2026-08-28 · [GitHub](https://github.com/YafetGetu/Data_scraper-from-online-marketplace-jiji-ethiopia) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从 Jiji 埃塞俄比亚集市抓取商品列表的爬虫工具**
 

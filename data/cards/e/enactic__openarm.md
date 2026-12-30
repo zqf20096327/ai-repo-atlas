@@ -1,6 +1,6 @@
 # enactic/openarm
 
-⭐ 3,803 · MDX · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/enactic/openarm) · [官网](https://openarm.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 physical AI 研究的开源 7DOF 人形机械臂**
 
@@ -11,7 +11,7 @@ OpenArm 是一个完全开源的 7 自由度人形机械臂硬件与软件项目
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # pipeshub-ai/pipeshub-ai
 
-⭐ 4,228 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/pipeshub-ai/pipeshub-ai) · [官网](https://pipeshub.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **企业知识上下文层：为人和 AI agent 提供带权限的检索与引用回答**
 
@@ -11,7 +11,7 @@ PipesHub 是开源的企业上下文层与搜索平台：通过 50+ 连接器同
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

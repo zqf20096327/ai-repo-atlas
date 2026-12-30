@@ -1,6 +1,6 @@
 # showlab/videogui
 
-⭐ 55 · JavaScript · 推送 2026-02-22 · [GitHub](https://github.com/showlab/videogui) · [官网](https://showlab.github.io/videogui/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于教学视频的 GUI 自动化多模态评测基准数据集**
 

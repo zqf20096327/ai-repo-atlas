@@ -1,6 +1,6 @@
 # hululuzhu/llm-primer
 
-⭐ 19 · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/hululuzhu/llm-primer) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **LLM 入门教程幻灯集：讲解 LLM 基础与 ChatGPT 原理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

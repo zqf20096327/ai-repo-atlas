@@ -1,6 +1,6 @@
 # mirzayasirabdullahbaig07/GenAI-NLP
 
-⭐ 43 · Python · 推送 2026-03-16 · [GitHub](https://github.com/mirzayasirabdullahbaig07/GenAI-NLP) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **NLP 课程的结构化笔记与实现集合（含实战项目）**
 

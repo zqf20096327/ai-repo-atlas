@@ -1,6 +1,6 @@
 # 100yenadmin/hermes-teammates
 
-⭐ 217 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/100yenadmin/hermes-teammates) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Hermes agent 提供固定命名队友、上下文延续与 Kanban 审核泳道的插件**
 
@@ -11,7 +11,7 @@ Hermes Agent 的插件：用户在 config.yaml 中定义带角色、指令与可
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

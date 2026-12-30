@@ -1,6 +1,6 @@
 # open-spaced-repetition/fsrs4anki
 
-⭐ 4,176 · Jupyter Notebook · MIT · 推送 2026-08-14 · [GitHub](https://github.com/open-spaced-repetition/fsrs4anki) · [官网](https://github.com/open-spaced-repetition/fsrs4anki/wiki) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **基于 FSRS 算法的 Anki 记忆卡片间隔重复调度器与优化器**
 
@@ -11,7 +11,7 @@ FSRS4Anki 由两部分组成：调度器（scheduler）替换 Anki 内置调度�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

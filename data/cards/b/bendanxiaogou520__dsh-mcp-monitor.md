@@ -1,6 +1,6 @@
 # bendanxiaogou520/dsh-mcp-monitor
 
-⭐ 3 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bendanxiaogou520/dsh-mcp-monitor) · 个人维护 · 中文 README
+⭐ 3 · HTML · MIT · 推送 2026-12-28 · [GitHub](https://github.com/bendanxiaogou520/dsh-mcp-monitor) · 个人维护 · 中文 README
 
 **Antigravity 用户的 dsh 子代理调用监控看板与三通道免费回落桥**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bendanxiaogou520/dsh-mcp-monitor 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-29 3（+0）
+2026-12-27 3 → 2026-12-30 3（+0）
 
 
 ---

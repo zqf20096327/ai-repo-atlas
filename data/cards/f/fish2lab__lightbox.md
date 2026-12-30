@@ -1,6 +1,6 @@
 # fish2lab/lightbox
 
-⭐ 6 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fish2lab/lightbox) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fish2lab/lightbox) · 个人维护 · 中文 README
 
 **把照片文件夹渲染成灯箱胶片风格 4K 视频的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fish2lab/lightbox 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 6, 7]
 ```
 
-2026-12-26 4 → 2026-12-29 6（+2）
+2026-12-26 4 → 2026-12-30 7（+3）
 
 
 ---

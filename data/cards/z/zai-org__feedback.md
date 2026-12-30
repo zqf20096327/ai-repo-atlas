@@ -1,6 +1,6 @@
 # zai-org/feedback
 
-⭐ 40 · NOASSERTION · 推送 2026-08-17 · [GitHub](https://github.com/zai-org/feedback) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **ZCode 官方用户反馈收集仓库，处理状态全程公开**
 
@@ -11,7 +11,7 @@ Z.ai 官方维护的 ZCode 反馈中心：通过 GitHub Issues 与 Discussions �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

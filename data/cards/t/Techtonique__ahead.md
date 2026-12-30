@@ -1,6 +1,6 @@
 # Techtonique/ahead
 
-⭐ 25 · R · BSD-3-Clause-Clear · 推送 2026-10-18 · [GitHub](https://github.com/Techtonique/ahead) · [官网](https://techtonique.github.io/ahead/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 包：单变量与多变量时间序列预测，含量化不确定性**
 
@@ -11,7 +11,7 @@ Techtonique 维护的 R 时间序列预测库（描述称支持 Python），提�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | BSD-3-Clause-Clear |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

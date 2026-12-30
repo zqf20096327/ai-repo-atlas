@@ -1,6 +1,6 @@
 # shivammehta25/Matcha-TTS
 
-⭐ 1,379 · Jupyter Notebook · MIT · 推送 2026-12-26 · [GitHub](https://github.com/shivammehta25/Matcha-TTS) · [官网](https://shivammehta25.github.io/Matcha-TTS/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于条件流匹配的 TTS 模型实现，文本合成语音**
 
@@ -11,7 +11,7 @@ ICASSP 2024 论文的官方代码实现：非自回归神经 TTS，采用条件�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

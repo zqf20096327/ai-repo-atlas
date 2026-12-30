@@ -1,6 +1,6 @@
 # FlorianMarquardt/machine-learning-for-physicists
 
-⭐ 350 · Jupyter Notebook · 推送 2026-05-14 · [GitHub](https://github.com/FlorianMarquardt/machine-learning-for-physicists) · [官网](https://machine-learning-for-physicists.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **物理学家机器学习课程的教学代码集合**
 

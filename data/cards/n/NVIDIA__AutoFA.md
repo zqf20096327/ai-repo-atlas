@@ -1,6 +1,6 @@
 # NVIDIA/AutoFA
 
-⭐ 1,042 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/NVIDIA/AutoFA) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向评测者的 agent 失败原因分析工具包**
 
@@ -11,7 +11,7 @@ AutoFA 读取已完成的评测运行结果（本地 NeMo Gym/Harbor 目录或�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ufukertenli/streamdeq-code
 
-⭐ 10 · Python · 推送 2026-12-08 · [GitHub](https://github.com/ufukertenli/streamdeq-code) · [官网](https://ufukertenli.github.io/streamdeq/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **视频流式推理的深度平衡模型官方实现（ECCV 2022）**
 

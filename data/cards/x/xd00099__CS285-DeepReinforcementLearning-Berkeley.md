@@ -1,6 +1,6 @@
 # xd00099/CS285-DeepReinforcementLearning-Berkeley
 
-⭐ 11 · Jupyter Notebook · 推送 2026-09-23 · [GitHub](https://github.com/xd00099/CS285-DeepReinforcementLearning-Berkeley) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **伯克利 CS285 深度强化学习课程作业的个人解答集**
 

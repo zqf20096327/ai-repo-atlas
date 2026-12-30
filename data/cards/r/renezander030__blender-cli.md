@@ -1,6 +1,6 @@
 # renezander030/blender-cli
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/renezander030/blender-cli) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/renezander030/blender-cli) · 个人维护
 
 **供 AI agent 驱动 Blender 的零依赖 CLI：跑 bpy 出 JSON**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "renezander030/blender-cli 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 13, 13]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 13, 15]
 ```
 
-2026-12-17 10 → 2026-12-29 13（+3）
+2026-12-17 10 → 2026-12-30 15（+5）
 
 
 ---

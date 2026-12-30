@@ -1,6 +1,6 @@
 # Rimagination/scansci-harness
 
-⭐ 37 · Python · 推送 2026-12-21 · [GitHub](https://github.com/Rimagination/scansci-harness) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **科研人员的证据优先文献综述工作台，AI 辅助文献检索与引用核验**
 

@@ -1,6 +1,6 @@
 # emuzinun/evren-mcp
 
-⭐ 12 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/emuzinun/evren-mcp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 EVREN AI 平台接入 Claude Code 的非官方 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

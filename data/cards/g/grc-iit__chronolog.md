@@ -1,6 +1,6 @@
 # grc-iit/chronolog
 
-⭐ 15 · C++ · BSD-2-Clause · 推送 2026-12-27 · [GitHub](https://github.com/grc-iit/chronolog) · [官网](https://chronolog.dev) · 组织维护
+⭐ 15 · C++ · BSD-2-Clause · 推送 2026-12-29 · [GitHub](https://github.com/grc-iit/chronolog) · [官网](https://chronolog.dev) · 组织维护
 
 **面向 HPC 与日志负载的分布式分层共享日志存储系统**
 
@@ -46,12 +46,12 @@ ChronoLog 是分布式、分层的共享日志存储系统，以物理时间对�
 ```mermaid
 xychart-beta
     title "grc-iit/chronolog 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-30 15（+0）
 
 
 ---

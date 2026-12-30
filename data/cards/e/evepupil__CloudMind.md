@@ -1,6 +1,6 @@
 # evepupil/CloudMind
 
-⭐ 18 · TypeScript · 推送 2026-08-14 · [GitHub](https://github.com/evepupil/CloudMind) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **运行在用户自有 Cloudflare 账号中的 BYOC 个人 AI 记忆层**
 

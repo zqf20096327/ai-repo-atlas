@@ -1,6 +1,6 @@
 # avinashpaliwal/PanoDreamer
 
-⭐ 114 · Python · 推送 2026-04-24 · [GitHub](https://github.com/avinashpaliwal/PanoDreamer) · [官网](https://people.engr.tamu.edu/nimak/Papers/PanoDreamer) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **单张图像生成 360° 全景与 3D 高斯泼溅场景的研究代码**
 

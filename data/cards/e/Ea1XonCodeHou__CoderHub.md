@@ -1,6 +1,6 @@
 # Ea1XonCodeHou/CoderHub
 
-⭐ 35 · Vue · 推送 2026-03-17 · [GitHub](https://github.com/Ea1XonCodeHou/CoderHub) · [官网](http://8.140.19.7/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向开发者的智能技术博客社区平台，内置 RAG 问答助手**
 

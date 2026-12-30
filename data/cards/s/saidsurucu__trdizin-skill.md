@@ -1,6 +1,6 @@
 # saidsurucu/trdizin-skill
 
-⭐ 43 · Python · MIT · 推送 2026-06-27 · [GitHub](https://github.com/saidsurucu/trdizin-skill) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **TR Dizin 学术检索 agent 技能：自然语言查土耳其学术文献**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

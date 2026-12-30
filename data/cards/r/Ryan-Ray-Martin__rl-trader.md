@@ -1,6 +1,6 @@
 # Ryan-Ray-Martin/rl-trader
 
-⭐ 30 · Python · 推送 2026-08-23 · [GitHub](https://github.com/Ryan-Ray-Martin/rl-trader) · [官网](https://ryanraymartin.medium.com/deep-reinforcement-learning-for-stock-trading-with-kafka-and-rllib-d738b9634675) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **2021 年案例研究：Kafka+Ray/RLlib 分布式强化学习训练与部署**
 

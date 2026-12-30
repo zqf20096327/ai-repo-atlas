@@ -1,6 +1,6 @@
 # Sara12-2/Resume_Categorizer_NLP
 
-⭐ 12 · Jupyter Notebook · 推送 2026-07-20 · [GitHub](https://github.com/Sara12-2/Resume_Categorizer_NLP) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **HR/招聘者：NLP+深度学习自动分类简历到职位类别**
 

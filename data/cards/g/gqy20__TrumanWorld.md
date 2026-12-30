@@ -1,6 +1,6 @@
 # gqy20/TrumanWorld
 
-⭐ 18 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/gqy20/TrumanWorld) · [官网](https://home.gqy20.top/projects/trumanworld/) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gqy20/TrumanWorld) · [官网](https://home.gqy20.top/projects/trumanworld/) · 个人维护 · 中文 README
 
 **楚门秀式 AI 小镇模拟：观察不知自己是 AI 的 LLM 居民**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gqy20/TrumanWorld 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-30 19（+1）
 
 
 ---

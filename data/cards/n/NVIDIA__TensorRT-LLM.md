@@ -1,6 +1,6 @@
 # NVIDIA/TensorRT-LLM
 
-⭐ 15,405 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/NVIDIA/TensorRT-LLM) · [官网](https://nvidia.github.io/TensorRT-LLM) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **NVIDIA GPU 上优化 LLM 与视觉生成模型推理的开源库**
 
@@ -11,7 +11,7 @@ TensorRT LLM 提供面向 LLM 与视觉生成（Visual Gen）模型推理优化�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

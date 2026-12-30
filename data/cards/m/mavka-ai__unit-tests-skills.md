@@ -1,6 +1,6 @@
 # mavka-ai/unit-tests-skills
 
-⭐ 78 · Shell · MIT · 推送 2026-09-23 · [GitHub](https://github.com/mavka-ai/unit-tests-skills) · [官网](https://mavka.ai) · 组织维护
+⭐ 79 · Shell · MIT · 推送 2026-09-23 · [GitHub](https://github.com/mavka-ai/unit-tests-skills) · [官网](https://mavka.ai) · 组织维护
 
 **给 AI agent 的 Java 单元测试生成技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mavka-ai/unit-tests-skills 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-14", "2026-12-22", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 74 --> 79
-    line [76, 75, 76, 77, 78, 78]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-14", "2026-12-22", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 74 --> 80
+    line [76, 75, 76, 77, 78, 79]
 ```
 
-2026-11-30 76 → 2026-12-29 78（+2）
+2026-12-01 76 → 2026-12-30 79（+3）
 
 
 ---

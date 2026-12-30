@@ -1,6 +1,6 @@
 # unrealcv/unrealcv
 
-⭐ 2,238 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/unrealcv/unrealcv) · [官网](https://unrealcv.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给计算机视觉研究者的 Unreal Engine 插件：构建虚拟世界生成合成数据**
 
@@ -11,7 +11,7 @@ UnrealCV 是一个将虚幻引擎（UE）扩展为计算机视觉研究平台的
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

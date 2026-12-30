@@ -1,6 +1,6 @@
 # DreamSoul-AI/RPipe
 
-⭐ 25 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/DreamSoul-AI/RPipe) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给科研人员的可复制修改实验流水线代码起点**
 
@@ -11,7 +11,7 @@ RPipe 是研究项目的代码模板：用 study.yaml 与 experiment_config.yaml
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

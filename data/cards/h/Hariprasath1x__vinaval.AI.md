@@ -1,6 +1,6 @@
 # Hariprasath1x/vinaval.AI
 
-⭐ 16 · Python · 推送 2026-12-20 · [GitHub](https://github.com/Hariprasath1x/vinaval.AI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向考生备考的 AI 学习平台：辅导、出题与复习笔记**
 

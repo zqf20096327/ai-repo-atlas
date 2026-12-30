@@ -1,6 +1,6 @@
 # EmmanuelleB985/UK_BOB
 
-⭐ 52 · Python · MIT · 推送 2026-03-29 · [GitHub](https://github.com/EmmanuelleB985/UK_BOB) · [官网](https://emmanuelleb985.github.io/ukbob/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **3D MRI 分割数据集与 Swin-BOB 基础模型（ICCV 2025）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

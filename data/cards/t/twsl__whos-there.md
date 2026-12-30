@@ -1,6 +1,6 @@
 # twsl/whos-there
 
-⭐ 78 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/twsl/whos-there) · [官网](https://twsl.github.io/whos-there/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **PyTorch Lightning 训练通知回调：训练结束或崩溃时推送通知**
 
@@ -11,7 +11,7 @@ knockknock 的后继项目，以单个回调（NotificationCallback）集成到 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

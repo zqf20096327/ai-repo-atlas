@@ -1,6 +1,6 @@
 # skydashnet/material-design-3-ui-skill
 
-⭐ 520 · PowerShell · MIT · 推送 2026-09-30 · [GitHub](https://github.com/skydashnet/material-design-3-ui-skill) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 AI 编码代理的 Material Design 3 设计决策技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

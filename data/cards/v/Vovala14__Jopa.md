@@ -1,6 +1,6 @@
 # Vovala14/Jopa
 
-⭐ 8 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Vovala14/Jopa) · [官网](https://vovala14.github.io/Jopa/) · 个人维护
+⭐ 9 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Vovala14/Jopa) · [官网](https://vovala14.github.io/Jopa/) · 个人维护
 
 **纯前端图像视频工作室模板，可接本地 ComfyUI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Vovala14/Jopa 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 6 --> 9
-    line [7, 8, 8]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 6 --> 10
+    line [7, 8, 9]
 ```
 
-2026-12-26 7 → 2026-12-29 8（+1）
+2026-12-26 7 → 2026-12-30 9（+2）
 
 
 ---

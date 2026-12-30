@@ -1,6 +1,6 @@
 # OshekharO/GPT-AI
 
-⭐ 47 · JavaScript · GPL-3.0 · 推送 2026-09-19 · [GitHub](https://github.com/OshekharO/GPT-AI) · [官网](https://gpt-ai-lovat.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **聚合 15 个免费聊天 API 的 Node.js 统一网关服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

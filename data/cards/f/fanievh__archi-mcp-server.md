@@ -1,6 +1,6 @@
 # fanievh/archi-mcp-server
 
-⭐ 48 · Java · MIT · 推送 2026-11-05 · [GitHub](https://github.com/fanievh/archi-mcp-server) · 个人维护
+⭐ 50 · Java · MIT · 推送 2026-12-29 · [GitHub](https://github.com/fanievh/archi-mcp-server) · 个人维护
 
 **将 Archi 的 ArchiMate 模型经 MCP 暴露给 LLM 客户端的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fanievh/archi-mcp-server 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 43 --> 49
-    line [44, 45, 46, 47, 48, 48]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 43 --> 51
+    line [44, 45, 46, 47, 48, 50]
 ```
 
-2026-11-30 44 → 2026-12-29 48（+4）
+2026-12-01 44 → 2026-12-30 50（+6）
 
 
 ---

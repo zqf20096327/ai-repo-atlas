@@ -1,6 +1,6 @@
 # AgriciDaniel/claude-canvas
 
-⭐ 309 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/claude-canvas) · [官网](https://agricidaniel.com/blog/claude-canvas-ai-visual-production) · 个人维护
+⭐ 308 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/claude-canvas) · [官网](https://agricidaniel.com/blog/claude-canvas-ai-visual-production) · 个人维护
 
 **Claude Code 驱动的 Obsidian Canvas 可视化生产技能插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AgriciDaniel/claude-canvas 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-19", "2026-12-30"]
     y-axis "stars" 307 --> 310
-    line [309, 308, 309, 309]
+    line [309, 308, 309, 308]
 ```
 
-2026-11-30 309 → 2026-12-29 309（+0）
+2026-12-01 309 → 2026-12-30 308（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # For-Hives/ForVoyez
 
-⭐ 13 · JavaScript · 推送 2026-12-26 · [GitHub](https://github.com/For-Hives/ForVoyez) · [官网](https://forvoyez.com/) · 组织维护
+⭐ 13 · JavaScript · 推送 2026-12-29 · [GitHub](https://github.com/For-Hives/ForVoyez) · [官网](https://forvoyez.com/) · 组织维护
 
 **给图片自动生成 SEO 优化 alt/title/caption 的 AI SaaS**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "For-Hives/ForVoyez 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-30 13（+0）
 
 
 ---

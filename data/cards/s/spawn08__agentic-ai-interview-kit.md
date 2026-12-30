@@ -1,6 +1,6 @@
 # spawn08/agentic-ai-interview-kit
 
-⭐ 12 · HTML · 推送 2026-10-14 · [GitHub](https://github.com/spawn08/agentic-ai-interview-kit) · [官网](https://spawn08.github.io/agentic-ai-interview-kit/) · 个人维护
+⭐ 12 · HTML · 推送 2026-12-28 · [GitHub](https://github.com/spawn08/agentic-ai-interview-kit) · [官网](https://spawn08.github.io/agentic-ai-interview-kit/) · 个人维护
 
 **面向工程师的 Agentic AI 面试与系统设计学习指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "spawn08/agentic-ai-interview-kit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 12（+0）
 
 
 ---

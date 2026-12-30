@@ -1,6 +1,6 @@
 # huggingface/post-training-takehome
 
-⭐ 53 · 推送 2026-04-23 · [GitHub](https://github.com/huggingface/post-training-takehome) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Hugging Face 后训练团队实习的家庭作业挑战题**
 

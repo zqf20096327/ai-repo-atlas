@@ -1,6 +1,6 @@
 # off-grid-ai/OGAC
 
-⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/off-grid-ai/OGAC) · [官网](https://console.getoffgridai.co) · 组织维护
+⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/off-grid-ai/OGAC) · [官网](https://ogac.getoffgridai.co) · 组织维护
 
 **为小企业代建并运行 AI 自动化，支持自装**
 
@@ -47,12 +47,12 @@ OGAC 是 Off Grid AI（Wednesday 团队）的业务自动化产品：用户描�
 ```mermaid
 xychart-beta
     title "off-grid-ai/OGAC 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-30"]
     y-axis "stars" 26 --> 35
     line [27, 28, 30, 31, 34, 33, 34, 34]
 ```
 
-2026-11-30 27 → 2026-12-29 34（+7）
+2026-12-01 27 → 2026-12-30 34（+7）
 
 
 ---

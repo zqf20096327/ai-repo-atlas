@@ -1,6 +1,6 @@
 # budzianowski/multiwoz
 
-⭐ 968 · Python · MIT · 推送 2026-04-18 · [GitHub](https://github.com/budzianowski/multiwoz) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向研究者的多领域任务型对话标注数据集与基准榜单**
 
@@ -11,7 +11,7 @@ MultiWOZ 是 10k 规模的人工-人工书面对话完全标注语料库，覆�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # heymrun/heym
 
-⭐ 1,544 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/heymrun/heym) · [官网](https://heym.run) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管 agent 系统运行时：编排、运行、观测并控制 AI 工作流**
 
@@ -11,7 +11,7 @@ Heym 是一个自托管的 agentic 系统运行时与平台，覆盖 Build→Orc
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

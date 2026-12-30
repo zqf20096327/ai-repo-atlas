@@ -1,6 +1,6 @@
 # alash3al/stash
 
-⭐ 773 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/alash3al/stash) · [官网](https://usestash.io) · 个人维护
+⭐ 772 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/alash3al/stash) · [官网](https://usestash.io) · 个人维护
 
 **给 AI agent 提供持久记忆层的自托管服务，含 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alash3al/stash 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-14", "2026-12-30"]
     y-axis "stars" 770 --> 774
-    line [772, 771, 772, 773, 773]
+    line [772, 771, 772, 773, 772]
 ```
 
-2026-11-30 772 → 2026-12-29 773（+1）
+2026-12-01 772 → 2026-12-30 772（+0）
 
 
 ---

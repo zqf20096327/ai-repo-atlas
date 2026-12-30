@@ -1,6 +1,6 @@
 # wachawo/text-to-speech
 
-⭐ 37 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wachawo/text-to-speech) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多 TTS 引擎统一接口：CLI/Python API/HTTP 服务与 Web UI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

@@ -1,6 +1,6 @@
 # x-CK-x/Dataset-Curation-Tool
 
-⭐ 39 · Python · GPL-3.0 · 推送 2026-07-12 · [GitHub](https://github.com/x-CK-x/Dataset-Curation-Tool) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地优先的数据集整理与打标工具：管理媒体、运行模型、编排代理工作流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

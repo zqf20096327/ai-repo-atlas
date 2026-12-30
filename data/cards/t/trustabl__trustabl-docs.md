@@ -1,6 +1,6 @@
 # trustabl/trustabl-docs
 
-⭐ 25 · Python · 推送 2026-10-01 · [GitHub](https://github.com/trustabl/trustabl-docs) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Trustabl 文档站源码：聚合 Agent 可靠性分析器文档**
 

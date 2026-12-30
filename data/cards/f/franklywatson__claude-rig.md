@@ -1,6 +1,6 @@
 # franklywatson/claude-rig
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/franklywatson/claude-rig) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/franklywatson/claude-rig) · 个人维护
 
 **为 Claude Code 工具栈提供统一面板的编排器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "franklywatson/claude-rig 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 16（+0）
 
 
 ---

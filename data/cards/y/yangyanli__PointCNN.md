@@ -1,6 +1,6 @@
 # yangyanli/PointCNN
 
-⭐ 1,437 · Python · NOASSERTION · 推送 2026-03-12 · [GitHub](https://github.com/yangyanli/PointCNN) · [官网](https://arxiv.org/abs/1801.07791) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **点云特征学习的通用卷积框架（NeurIPS 2018）**
 
@@ -11,7 +11,7 @@ PointCNN 提出对点云先做 X-变换再用卷积（X-Conv/X-DeConv）的通�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

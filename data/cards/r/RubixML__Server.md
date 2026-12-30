@@ -1,6 +1,6 @@
 # RubixML/Server
 
-⭐ 63 · PHP · MIT · 推送 2026-03-03 · [GitHub](https://github.com/RubixML/Server) · [官网](https://rubixml.github.io/ML) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **将训练好的 Rubix ML 模型封装为 HTTP 服务的 PHP 推理服务器**
 
@@ -11,7 +11,7 @@ Rubix ML 官方生态的模型部署库：把训练好的 estimator 包装成 JS
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

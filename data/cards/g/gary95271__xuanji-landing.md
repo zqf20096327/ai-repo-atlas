@@ -1,6 +1,6 @@
 # gary95271/xuanji-landing
 
-⭐ 82 · HTML · 推送 2026-06-14 · [GitHub](https://github.com/gary95271/xuanji-landing) · [官网](https://xuanji.dev) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **国内直连 Claude/DeepSeek 的办公 AI 客户端服务平台宣传页**
 

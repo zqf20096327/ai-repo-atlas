@@ -1,6 +1,6 @@
 # NVIDIA/nurec-skills
 
-⭐ 52 · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/NVIDIA/nurec-skills) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **NVIDIA 的神经重建 agent 技能仓库（已弃用，迁移至产品仓库）**
 
@@ -11,7 +11,7 @@ NVIDIA Omniverse NuRec 的 agent 技能集合，用于自动驾驶与机器人�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

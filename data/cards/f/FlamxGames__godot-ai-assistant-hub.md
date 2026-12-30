@@ -1,6 +1,6 @@
 # FlamxGames/godot-ai-assistant-hub
 
-⭐ 325 · GDScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/FlamxGames/godot-ai-assistant-hub) · 个人维护
+⭐ 327 · GDScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/FlamxGames/godot-ai-assistant-hub) · 个人维护
 
 **在 Godot 编辑器中嵌入 AI 助手的插件：读写代码与场景**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FlamxGames/godot-ai-assistant-hub 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 322 --> 326
-    line [323, 324, 325, 325]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-15", "2026-12-30"]
+    y-axis "stars" 322 --> 328
+    line [323, 324, 325, 327]
 ```
 
-2026-11-30 323 → 2026-12-29 325（+2）
+2026-12-01 323 → 2026-12-30 327（+4）
 
 
 ---

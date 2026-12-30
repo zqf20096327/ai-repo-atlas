@@ -1,6 +1,6 @@
 # gyupro/EasyKoreanLpDetector
 
-⭐ 59 · Python · 推送 2026-04-27 · [GitHub](https://github.com/gyupro/EasyKoreanLpDetector) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **韩国车牌识别系统：车辆检测+车牌检测+OCR 三步流水线**
 

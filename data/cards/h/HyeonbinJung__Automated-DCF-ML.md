@@ -1,6 +1,6 @@
 # HyeonbinJung/Automated-DCF-ML
 
-⭐ 16 · Python · 推送 2026-10-13 · [GitHub](https://github.com/HyeonbinJung/Automated-DCF-ML) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ML 驱动的 DCF 估值管线：预测六大价值驱动因子并算公平价值**
 

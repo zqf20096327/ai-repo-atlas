@@ -1,6 +1,6 @@
 # huggingface/feel
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/feel) · [官网](https://huggingface.co/spaces/feel-fl/open-human-feedback-chat) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **社区实时人类反馈驱动的开源 LLM 持续微调平台**
 
@@ -11,7 +11,7 @@ MIT 与 HuggingFace 合作、联合 IBM/Cohere/KAIST 等方开发的自动 RLHF 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

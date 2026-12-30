@@ -1,6 +1,6 @@
 # jikongabc/CogDoc
 
-⭐ 21 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/jikongabc/CogDoc) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/jikongabc/CogDoc) · 个人维护 · 中文 README
 
 **个人与团队的本地优先 RAG 知识与研究工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jikongabc/CogDoc 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-30 22（+1）
 
 
 ---

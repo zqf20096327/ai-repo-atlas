@@ -1,6 +1,6 @@
 # gregordinary/ggml-rocket
 
-⭐ 30 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/gregordinary/ggml-rocket) · 个人维护
+⭐ 30 · C++ · MIT · 推送 2026-12-28 · [GitHub](https://github.com/gregordinary/ggml-rocket) · 个人维护
 
 **为 Rockchip NPU 提供 ggml 后端，加速 llama.cpp/whisper.cpp 预填充**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gregordinary/ggml-rocket 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-19", "2026-12-30"]
     y-axis "stars" 27 --> 31
     line [28, 29, 30, 30]
 ```
 
-2026-11-30 28 → 2026-12-29 30（+2）
+2026-12-01 28 → 2026-12-30 30（+2）
 
 
 ---

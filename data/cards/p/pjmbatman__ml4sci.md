@@ -1,6 +1,6 @@
 # pjmbatman/ml4sci
 
-⭐ 19 · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/pjmbatman/ml4sci) · [官网](https://ml4sci.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向科研人员的免费交互式机器学习在线书（226 章）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

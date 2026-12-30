@@ -1,6 +1,6 @@
 # ModelOriented/treeshap
 
-⭐ 106 · R · GPL-3.0 · 推送 2026-05-13 · [GitHub](https://github.com/ModelOriented/treeshap) · [官网](https://modeloriented.github.io/treeshap/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 包：用 TreeSHAP 算法为树集成模型计算 SHAP 值**
 
@@ -11,7 +11,7 @@ R 语言包，实现 TreeSHAP 算法为树集成模型计算 SHAP 值与交互�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

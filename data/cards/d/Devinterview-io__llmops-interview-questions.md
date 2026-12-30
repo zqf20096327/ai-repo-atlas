@@ -1,6 +1,6 @@
 # Devinterview-io/llmops-interview-questions
 
-⭐ 19 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/llmops-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向求职者的 LLMOps/MLOps 面试题与答案集合（50 题）**
 

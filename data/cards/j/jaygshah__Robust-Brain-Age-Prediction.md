@@ -1,6 +1,6 @@
 # jaygshah/Robust-Brain-Age-Prediction
 
-⭐ 19 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/jaygshah/Robust-Brain-Age-Prediction) · [官网](https://doi.org/10.1109/wacv57701.2024.00770) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从 MRI 预测脑年龄的 PyTorch 官方实现（WACV 2024）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

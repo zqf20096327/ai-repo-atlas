@@ -1,6 +1,6 @@
 # qq456cvb/CanonicalVoting
 
-⭐ 49 · Python · 推送 2026-10-05 · [GitHub](https://github.com/qq456cvb/CanonicalVoting) · [官网](https://qq456cvb.github.io/projects/canonical-voting) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **CVPR2022 论文官方实现：3D 点云带朝向包围框检测**
 

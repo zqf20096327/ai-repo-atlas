@@ -1,6 +1,6 @@
 # DragonKingpin/Hydra
 
-⭐ 406 · Java · MIT · 推送 2026-12-17 · [GitHub](https://github.com/DragonKingpin/Hydra) · [官网](https://www.nutsky.com) · 组织维护 · 中文 README
+⭐ 406 · Java · MIT · 推送 2026-12-28 · [GitHub](https://github.com/DragonKingpin/Hydra) · [官网](https://www.nutsky.com) · 组织维护 · 中文 README
 
 **面向个人的一站式分布式数据与AI调度基架系统**
 
@@ -46,12 +46,12 @@ Hydra 是由 DragonKing 及其团队用 Java 开发的分布式基架系统，�
 ```mermaid
 xychart-beta
     title "DragonKingpin/Hydra 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-23", "2026-12-30"]
     y-axis "stars" 404 --> 407
     line [406, 405, 406, 406]
 ```
 
-2026-11-30 406 → 2026-12-29 406（+0）
+2026-12-01 406 → 2026-12-30 406（+0）
 
 
 ---

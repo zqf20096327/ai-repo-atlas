@@ -1,6 +1,6 @@
 # Dependable-Intelligent-Systems-Lab/xwhy
 
-⭐ 15 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Dependable-Intelligent-Systems-Lab/xwhy) · [官网](https://dependable-intelligent-systems-lab.github.io/xwhy/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **模型不可知局部解释工具包：用统计距离度量生成黑盒解释**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

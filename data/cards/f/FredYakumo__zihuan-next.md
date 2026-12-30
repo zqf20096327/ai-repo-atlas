@@ -1,6 +1,6 @@
 # FredYakumo/zihuan-next
 
-⭐ 105 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/FredYakumo/zihuan-next) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Rust 编写的 AI Agent 平台：提供写码 Agent 与 QQ 机器人 Agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

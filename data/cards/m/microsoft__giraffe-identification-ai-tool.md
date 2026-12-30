@@ -1,6 +1,6 @@
 # microsoft/giraffe-identification-ai-tool
 
-⭐ 14 · Python · MIT · 推送 2026-07-24 · [GitHub](https://github.com/microsoft/giraffe-identification-ai-tool) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于视觉的长颈鹿个体再识别系统，服务野生动物保护**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

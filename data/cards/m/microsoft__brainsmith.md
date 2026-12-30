@@ -1,6 +1,6 @@
 # microsoft/brainsmith
 
-⭐ 65 · Python · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/microsoft/brainsmith) · [官网](https://microsoft.github.io/brainsmith/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **微软开源工具：把 ONNX 模型自动转为 FPGA 数据流加速器 RTL**
 
@@ -11,7 +11,7 @@ Brainsmith 是微软开源的 AI 加速编译工具链：读取 ONNX 神经网�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # omnichar/OmniChar
 
-⭐ 640 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/omnichar/OmniChar) · [官网](https://www.omnichar.org) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给图像/视频创作者的角色一致性 LoRA 训练与生成工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | GPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

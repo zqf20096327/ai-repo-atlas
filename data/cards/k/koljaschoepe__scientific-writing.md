@@ -1,6 +1,6 @@
 # koljaschoepe/scientific-writing
 
-⭐ 13 · JavaScript · MIT · 推送 2026-10-02 · [GitHub](https://github.com/koljaschoepe/scientific-writing) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-10-02 · [GitHub](https://github.com/koljaschoepe/scientific-writing) · 个人维护
 
 **面向非技术用户的 Claude Code 学术写作模板，从选题到 LaTeX PDF**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "koljaschoepe/scientific-writing 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-30 14（+1）
 
 
 ---

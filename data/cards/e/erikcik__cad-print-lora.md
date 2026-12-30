@@ -1,6 +1,6 @@
 # erikcik/cad-print-lora
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/erikcik/cad-print-lora) · [官网](https://huggingface.co/collections/glasalab/cad-print-loras-for-qwen38-27b-dec-2026) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/erikcik/cad-print-lora) · [官网](https://huggingface.co/collections/glasalab/cad-print-loras-for-qwen38-27b-dec-2026) · 个人维护
 
 **给研究者验证 RL 评分器是否携带训练信号的 LoRA 适配器集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "erikcik/cad-print-lora 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-29"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-20", "2026-12-30"]
+    y-axis "stars" 4 --> 16
+    line [5, 15]
 ```
 
-2026-12-20 5 → 2026-12-29 5（+0）
+2026-12-20 5 → 2026-12-30 15（+10）
 
 
 ---

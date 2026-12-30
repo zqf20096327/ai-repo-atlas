@@ -1,6 +1,6 @@
 # xin-huang/sstar
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-08-09 · [GitHub](https://github.com/xin-huang/sstar) · [官网](https://xin-huang.github.io/sstar) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从群体遗传数据中检测古人类渐渗的 S* 方法实现**
 
@@ -11,7 +11,7 @@ sstar 是实现 S* 方法的工具，用于从群体遗传数据中检测古人�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

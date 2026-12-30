@@ -1,6 +1,6 @@
 # cscsearching/ai-api-price-calculator
 
-⭐ 480 · JavaScript · 推送 2026-12-26 · [GitHub](https://github.com/cscsearching/ai-api-price-calculator) · [官网](https://getcheapai.dev/) · 个人维护 · 中文 README
+⭐ 585 · JavaScript · 推送 2026-12-26 · [GitHub](https://github.com/cscsearching/ai-api-price-calculator) · [官网](https://getcheapai.dev/) · 个人维护 · 中文 README
 
 **AI API 中转站比价与离线费用计算器，帮开发者选站**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cscsearching/ai-api-price-calculator 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 77 --> 516
-    line [113, 233, 347, 480, 480]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 66 --> 632
+    line [113, 233, 347, 480, 585]
 ```
 
-2026-12-25 113 → 2026-12-29 480（+367）
+2026-12-25 113 → 2026-12-30 585（+472）
 
 
 ---

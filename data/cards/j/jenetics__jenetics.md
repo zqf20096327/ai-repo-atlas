@@ -1,6 +1,6 @@
 # jenetics/jenetics
 
-⭐ 912 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/jenetics/jenetics) · [官网](https://jenetics.io) · 个人维护 · 中文 README
+⭐ 912 · Java · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/jenetics/jenetics) · [官网](https://jenetics.io) · 个人维护 · 中文 README
 
 **Java 遗传算法与多目标优化库，供开发者求解优化问题**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jenetics/jenetics 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 911 --> 913
     line [912, 912]
 ```
 
-2026-11-30 912 → 2026-12-29 912（+0）
+2026-12-01 912 → 2026-12-30 912（+0）
 
 
 ---

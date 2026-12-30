@@ -1,6 +1,6 @@
 # fancyyan/xiaohongshu-content-collector
 
-⭐ 37 · JavaScript · MIT · 推送 2026-10-01 · [GitHub](https://github.com/fancyyan/xiaohongshu-content-collector) · 个人维护 · 中文 README
+⭐ 38 · JavaScript · MIT · 推送 2026-10-01 · [GitHub](https://github.com/fancyyan/xiaohongshu-content-collector) · 个人维护 · 中文 README
 
 **小红书笔记被动采集与多模态 AI 分析的 Chrome 扩展 + MCP 工具箱**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fancyyan/xiaohongshu-content-collector 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 34 --> 38
-    line [35, 36, 37, 37]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 34 --> 39
+    line [35, 36, 37, 38]
 ```
 
-2026-11-30 35 → 2026-12-29 37（+2）
+2026-12-01 35 → 2026-12-30 38（+3）
 
 
 ---

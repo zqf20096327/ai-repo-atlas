@@ -1,6 +1,6 @@
 # vukmanovicmilos/web-app
 
-⭐ 32 · Java · 推送 2026-03-09 · [GitHub](https://github.com/vukmanovicmilos/web-app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Java 开发者的 Spring Boot 微服务 + OpenAI 集成演示应用**
 

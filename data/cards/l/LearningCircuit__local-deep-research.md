@@ -1,6 +1,6 @@
 # LearningCircuit/local-deep-research
 
-⭐ 9,901 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/LearningCircuit/local-deep-research) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地运行的 AI 深度研究助手，多 LLM 多搜索引擎生成带引用报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

@@ -1,6 +1,6 @@
 # JoeStrout/miniclaw
 
-⭐ 12 · MAXScript · 推送 2026-04-16 · [GitHub](https://github.com/JoeStrout/miniclaw) · [官网](https://miniscript.org/MiniMicro/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **运行在 Mini Micro 沙箱中的 MiniScript LLM agent**
 

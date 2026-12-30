@@ -1,6 +1,6 @@
 # usecastor/castor
 
-⭐ 19 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/usecastor/castor) · [官网](https://usecastor.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为云端编码 agent 提供本地沙箱执行的 Rust MCP 基础设施**
 
@@ -11,7 +11,7 @@ Castor 是一个 Rust 编写的 MCP 服务器，让云端编码 agent（负责�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

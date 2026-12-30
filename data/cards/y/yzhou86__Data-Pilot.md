@@ -1,6 +1,6 @@
 # yzhou86/Data-Pilot
 
-⭐ 48 · Python · 推送 2026-05-11 · [GitHub](https://github.com/yzhou86/Data-Pilot) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向学生与科研者的数据分析 AI Agent：LLM 驱动 ML 分析**
 

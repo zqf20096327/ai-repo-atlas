@@ -1,6 +1,6 @@
 # 0xarkstar/awesome-hermes-agent
 
-⭐ 61 · CC0-1.0 · 推送 2026-03-24 · [GitHub](https://github.com/0xarkstar/awesome-hermes-agent) · 个人维护
+⭐ 62 · CC0-1.0 · 推送 2026-03-24 · [GitHub](https://github.com/0xarkstar/awesome-hermes-agent) · 个人维护
 
 **Hermes Agent 周边资源策展清单：模型/部署/技能/教程**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "0xarkstar/awesome-hermes-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 60 --> 62
-    line [61, 61]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 60 --> 63
+    line [61, 62]
 ```
 
-2026-11-30 61 → 2026-12-29 61（+0）
+2026-12-01 61 → 2026-12-30 62（+1）
 
 
 ---

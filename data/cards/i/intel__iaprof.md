@@ -1,6 +1,6 @@
 # intel/iaprof
 
-⭐ 262 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/intel/iaprof) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为开发者生成 Intel GPU 上 AI 工作负载火焰图的性能分析工具**
 
@@ -11,7 +11,7 @@ iaprof 基于 Intel Xe 系 GPU 的硬件采样收集性能剖析数据，将 EU 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

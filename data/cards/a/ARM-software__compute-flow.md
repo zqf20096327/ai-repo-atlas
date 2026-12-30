@@ -1,6 +1,6 @@
 # ARM-software/compute-flow
 
-⭐ 19 · C++ · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/ARM-software/compute-flow) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Arm 边缘设备端 AI 应用的 SDK：跨运行时的可复用积木式构建**
 
@@ -11,7 +11,7 @@ Arm 官方的端侧 AI/GenAI 应用 SDK：将 LiteRT、ExecuTorch、ONNX Runtime
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # G-man3207/oh-my-blood
 
-⭐ 8 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/G-man3207/oh-my-blood) · [官网](https://ohmyblood.com) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/G-man3207/oh-my-blood) · [官网](https://ohmyblood.com) · 个人维护
 
 **终端里的极简 AI 编码 agent，用 Blood 语言写的单二进制 omb**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "G-man3207/oh-my-blood 星数(近 4 点)"
-    x-axis ["2026-12-25", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 9
-    line [3, 6, 8, 8]
+    x-axis ["2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 10
+    line [3, 6, 8, 9]
 ```
 
-2026-12-25 3 → 2026-12-29 8（+5）
+2026-12-25 3 → 2026-12-30 9（+6）
 
 
 ---

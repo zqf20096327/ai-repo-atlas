@@ -1,6 +1,6 @@
 # cookieY/Yearning
 
-⭐ 8,998 · Go · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/cookieY/Yearning) · [官网](https://v4.yearning.io/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向 DBA 与平台团队的 AI SQL 审核与数据库变更治理平台**
 
@@ -11,7 +11,7 @@ Yearning v4 是以 Go 单二进制加 React 前端、PostgreSQL 元数据平面�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

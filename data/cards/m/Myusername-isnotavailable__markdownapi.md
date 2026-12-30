@@ -1,6 +1,6 @@
 # Myusername-isnotavailable/markdownapi
 
-⭐ 14 · JavaScript · 推送 2026-12-25 · [GitHub](https://github.com/Myusername-isnotavailable/markdownapi) · 个人维护
+⭐ 15 · JavaScript · 推送 2026-12-25 · [GitHub](https://github.com/Myusername-isnotavailable/markdownapi) · 个人维护
 
 **把网页转成干净 Markdown 的 API：供 LLM/RAG 流水线取料**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Myusername-isnotavailable/markdownapi 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 10 --> 15
-    line [11, 14, 14]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 10 --> 16
+    line [11, 14, 15]
 ```
 
-2026-12-26 11 → 2026-12-29 14（+3）
+2026-12-26 11 → 2026-12-30 15（+4）
 
 
 ---

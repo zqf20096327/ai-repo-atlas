@@ -1,6 +1,6 @@
 # light-and-ray/Minimalistic-Comfy-Wrapper-WebUI
 
-⭐ 150 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/light-and-ray/Minimalistic-Comfy-Wrapper-WebUI) · [官网](https://registry.comfy.org/publishers/light-and-ray/nodes/mcww-webui) · 个人维护
+⭐ 151 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/light-and-ray/Minimalistic-Comfy-Wrapper-WebUI) · [官网](https://registry.comfy.org/publishers/light-and-ray/nodes/mcww-webui) · 个人维护
 
 **为 ComfyUI 用户提供推理向的非节点式简化界面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "light-and-ray/Minimalistic-Comfy-Wrapper-WebUI 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-22", "2026-12-30"]
     y-axis "stars" 149 --> 152
-    line [150, 151, 150, 150]
+    line [150, 151, 150, 151]
 ```
 
-2026-11-30 150 → 2026-12-29 150（+0）
+2026-12-01 150 → 2026-12-30 151（+1）
 
 
 ---

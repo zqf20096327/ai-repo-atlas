@@ -1,6 +1,6 @@
 # existential-birds/amelia
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/existential-birds/amelia) · [官网](https://existentialbirds.com/projects/amelia) · 个人维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/existential-birds/amelia) · [官网](https://existentialbirds.com/projects/amelia) · 个人维护
 
 **多 Agent 软件开发编排器：人审批门+全链路可观测**
 
@@ -45,12 +45,12 @@ Amelia 是面向软件开发的多 Agent 编排 CLI 工具：任务在 LangGraph
 ```mermaid
 xychart-beta
     title "existential-birds/amelia 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-30 21（+0）
 
 
 ---

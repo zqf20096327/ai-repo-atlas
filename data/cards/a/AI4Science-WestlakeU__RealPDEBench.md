@@ -1,6 +1,6 @@
 # AI4Science-WestlakeU/RealPDEBench
 
-⭐ 146 · Python · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/AI4Science-WestlakeU/RealPDEBench) · [官网](https://realpdebench.github.io/) · 组织维护 · 中文 README
+⭐ 146 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/AI4Science-WestlakeU/RealPDEBench) · [官网](https://realpdebench.github.io/) · 组织维护 · 中文 README
 
 **科学 ML 基准：配对真实测量与仿真的物理系统预测评测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AI4Science-WestlakeU/RealPDEBench 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-12", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-26", "2026-12-30"]
     y-axis "stars" 142 --> 147
     line [143, 144, 145, 146, 146]
 ```
 
-2026-11-30 143 → 2026-12-29 146（+3）
+2026-12-01 143 → 2026-12-30 146（+3）
 
 
 ---

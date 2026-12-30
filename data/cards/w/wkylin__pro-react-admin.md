@@ -1,6 +1,6 @@
 # wkylin/pro-react-admin
 
-⭐ 949 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/wkylin/pro-react-admin) · [官网](https://pro-react-admin.vercel.app/) · 个人维护 · 中文 README
+⭐ 949 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wkylin/pro-react-admin) · [官网](https://pro-react-admin.vercel.app/) · 个人维护 · 中文 README
 
 **可插拔的企业 React 后台底座，含租户权限与审计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wkylin/pro-react-admin 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 948 --> 950
     line [949, 949]
 ```
 
-2026-11-30 949 → 2026-12-29 949（+0）
+2026-12-01 949 → 2026-12-30 949（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # tasirm/zero
 
-⭐ 6 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tasirm/zero) · [官网](https://askzero.vercel.app) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tasirm/zero) · [官网](https://askzero.vercel.app) · 个人维护
 
 **Windows 桌面语音+屏幕自主 AI 代理，免费替代 OpenAI Skydive**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tasirm/zero 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 5 --> 11
+    line [6, 10]
 ```
 
-2026-12-28 6 → 2026-12-29 6（+0）
+2026-12-28 6 → 2026-12-30 10（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # rikarazome/prolog-reasoner
 
-⭐ 13 · Python · MIT · 推送 2026-05-01 · [GitHub](https://github.com/rikarazome/prolog-reasoner) · [官网](https://pypi.org/project/prolog-reasoner/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-05-01 · [GitHub](https://github.com/rikarazome/prolog-reasoner) · [官网](https://pypi.org/project/prolog-reasoner/) · 个人维护
 
 **给 LLM 用的 SWI-Prolog 逻辑计算器：MCP 服务器 + Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rikarazome/prolog-reasoner 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-30 14（+2）
 
 
 ---

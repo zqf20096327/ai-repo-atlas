@@ -1,6 +1,6 @@
 # HKU-BAL/ClairS-TO
 
-⭐ 101 · Python · BSD-3-Clause · 推送 2026-11-16 · [GitHub](https://github.com/HKU-BAL/ClairS-TO) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向肿瘤无配对样本的长读长体细胞变异深度学习检测工具**
 
@@ -11,7 +11,7 @@ Clair 系列（Clair3/ClairS 的姊妹工具）中的肿瘤-only 体细胞小变
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

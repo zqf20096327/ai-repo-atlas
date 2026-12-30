@@ -1,6 +1,6 @@
 # ashishpatel26/agentic-ai-visual-guide
 
-⭐ 9 · Python · CC-BY-4.0 · 推送 2026-12-24 · [GitHub](https://github.com/ashishpatel26/agentic-ai-visual-guide) · [官网](https://ashishpatel26.github.io/agentic-ai-visual-guide/) · 个人维护
+⭐ 10 · Python · CC-BY-4.0 · 推送 2026-12-24 · [GitHub](https://github.com/ashishpatel26/agentic-ai-visual-guide) · [官网](https://ashishpatel26.github.io/agentic-ai-visual-guide/) · 个人维护
 
 **AI 学习者的 128 主题一页图解视觉指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ashishpatel26/agentic-ai-visual-guide 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 7 --> 10
-    line [8, 9, 9]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 7 --> 11
+    line [8, 9, 10]
 ```
 
-2026-12-26 8 → 2026-12-29 9（+1）
+2026-12-26 8 → 2026-12-30 10（+2）
 
 
 ---

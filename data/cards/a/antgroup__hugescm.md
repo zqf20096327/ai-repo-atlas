@@ -1,6 +1,6 @@
 # antgroup/hugescm
 
-⭐ 134 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/antgroup/hugescm) · 组织维护 · 中文 README
+⭐ 134 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/antgroup/hugescm) · 组织维护 · 中文 README
 
 **面向 AI 模型与大型仓库的云原生版本控制系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "antgroup/hugescm 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-24", "2026-12-30"]
     y-axis "stars" 131 --> 135
     line [132, 133, 134, 134]
 ```
 
-2026-11-30 132 → 2026-12-29 134（+2）
+2026-12-01 132 → 2026-12-30 134（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/azure-ai-search-foundry-iq-live-knowledge-sources
 
-⭐ 17 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/azure-ai-search-foundry-iq-live-knowledge-sources) · [官网](https://microsoft.github.io/azure-ai-search-foundry-iq-live-knowledge-sources/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 Azure 开发者部署 Foundry IQ 知识源的组合式加速器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

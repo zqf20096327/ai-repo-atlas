@@ -1,6 +1,6 @@
 # LAVA-LAB/COOL-MC
 
-⭐ 21 · Python · 推送 2026-12-19 · [GitHub](https://github.com/LAVA-LAB/COOL-MC) · 组织维护
+⭐ 21 · Python · 推送 2026-12-29 · [GitHub](https://github.com/LAVA-LAB/COOL-MC) · 组织维护
 
 **面向研究者的策略形式化验证与训练工具：检验策略是否满足规约**
 
@@ -47,12 +47,12 @@ COOL-MC 连接概率模型检测与数据驱动的策略学习：输入随机系
 ```mermaid
 xychart-beta
     title "LAVA-LAB/COOL-MC 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-30 21（+0）
 
 
 ---

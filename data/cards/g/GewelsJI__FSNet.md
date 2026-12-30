@@ -1,6 +1,6 @@
 # GewelsJI/FSNet
 
-⭐ 68 · Python · Apache-2.0 · 推送 2026-04-01 · [GitHub](https://github.com/GewelsJI/FSNet) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **ICCV 2021 视频目标分割论文 FSNet 的官方 PyTorch 代码**
 
@@ -11,7 +11,7 @@ FSNet（Full-duplex Strategy Network）的官方实现仓库，发表于 ICCV 20
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

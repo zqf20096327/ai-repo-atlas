@@ -1,6 +1,6 @@
 # Viewer-HX/BinProv
 
-⭐ 10 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/Viewer-HX/BinProv) · [官网](https://huggingface.co/XuViewer/binprov) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **免反汇编识别二进制编译来源的模型与复现实现**
 
@@ -11,7 +11,7 @@ BinProv 的可复现重建版：读取 ELF 的 .text 原始字节，用字节级
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Helsinki-NLP/OPUS-MT-train
 
-⭐ 407 · Makefile · MIT · 推送 2026-01-17 · [GitHub](https://github.com/Helsinki-NLP/OPUS-MT-train) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **训练开源神经机器翻译模型的脚本与流水线（MarianNMT）**
 
@@ -11,7 +11,7 @@ Helsinki-NLP 维护的 OPUS-MT 训练包：基于 MarianNMT 与 OPUS 平行语�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

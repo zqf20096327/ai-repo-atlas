@@ -1,6 +1,6 @@
 # FF-TEC/NeuronCite
 
-⭐ 10 · Rust · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/FF-TEC/NeuronCite) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地隐私语义文档搜索与学术引用核验引擎**
 
@@ -11,7 +11,7 @@ Rust 编写的本地语义搜索引擎，将 PDF 文档库索为可检索知识�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

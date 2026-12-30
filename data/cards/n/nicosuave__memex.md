@@ -1,6 +1,6 @@
 # nicosuave/memex
 
-⭐ 362 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nicosuave/memex) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为开发者聚合检索多种编码 Agent 的会话历史记录**
 
@@ -11,7 +11,7 @@ Memex 对本机多种编码 Agent 工具（Claude Code、Codex、Cursor、OpenCo
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

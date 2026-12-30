@@ -1,6 +1,6 @@
 # databrickslabs/dbx
 
-⭐ 467 · Python · NOASSERTION · 推送 2026-03-27 · [GitHub](https://github.com/databrickslabs/dbx) · [官网](https://dbx.readthedocs.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Databricks 工作流开发与部署的 CLI 工具（已停止维护）**
 
@@ -11,7 +11,7 @@ dbx 是 Databricks Labs 推出的命令行工具，用于在多环境间简化 D
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

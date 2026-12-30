@@ -1,6 +1,6 @@
 # MHKhan50/kaggle-playground-series
 
-⭐ 8 · Jupyter Notebook · MIT · 推送 2026-12-27 · [GitHub](https://github.com/MHKhan50/kaggle-playground-series) · 个人维护
+⭐ 8 · Jupyter Notebook · MIT · 推送 2026-12-29 · [GitHub](https://github.com/MHKhan50/kaggle-playground-series) · 个人维护
 
 **Kaggle Playground 系列每日增量实验代码与日志**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "MHKhan50/kaggle-playground-series 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-30"]
     y-axis "stars" 5 --> 9
     line [6, 8, 8]
 ```
 
-2026-12-26 6 → 2026-12-29 8（+2）
+2026-12-26 6 → 2026-12-30 8（+2）
 
 
 ---

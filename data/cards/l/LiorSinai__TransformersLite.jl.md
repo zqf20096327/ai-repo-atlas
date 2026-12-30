@@ -1,6 +1,6 @@
 # LiorSinai/TransformersLite.jl
 
-⭐ 44 · Julia · 推送 2026-11-21 · [GitHub](https://github.com/LiorSinai/TransformersLite.jl) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Jula 语言的轻量 Transformer 层与模型教学库**
 

@@ -1,6 +1,6 @@
 # probabilists/zuko
 
-⭐ 473 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/probabilists/zuko) · [官网](https://zuko.readthedocs.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给概率推断研究者的 PyTorch 归一化流库**
 
@@ -11,7 +11,7 @@ Zuko 是在 PyTorch 中实现归一化流的 Python 包，尽量复用 PyTorch �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

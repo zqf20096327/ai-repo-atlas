@@ -1,6 +1,6 @@
 # miaixzo/bus
 
-⭐ 793 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/miaixzo/bus) · [官网](https://miaixz.org) · 个人维护 · 中文 README
+⭐ 793 · Java · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/miaixzo/bus) · [官网](https://miaixz.org) · 个人维护 · 中文 README
 
 **Java 企业级应用/服务总线框架，提供全套业务组件与中间件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "miaixzo/bus 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-09", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-14", "2026-12-30"]
     y-axis "stars" 792 --> 799
     line [798, 796, 794, 793, 793]
 ```
 
-2026-11-30 798 → 2026-12-29 793（-5）
+2026-12-01 798 → 2026-12-30 793（-5）
 
 
 ---

@@ -1,6 +1,6 @@
 # hugoavmedeiros/ciencia_politica_com_r
 
-⭐ 27 · R · 推送 2026-08-02 · [GitHub](https://github.com/hugoavmedeiros/ciencia_politica_com_r) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 语言政治学与公共政策数据分析教学资料库**
 

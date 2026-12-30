@@ -1,6 +1,6 @@
 # kivo360/OmoiOS
 
-⭐ 81 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/kivo360/OmoiOS) · [官网](https://omoios.dev) · 个人维护
+⭐ 82 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/kivo360/OmoiOS) · [官网](https://omoios.dev) · 个人维护
 
 **自托管的多编码代理群体运行时：从功能规格到合并 PR**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kivo360/OmoiOS 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 79 --> 82
-    line [80, 81, 81]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    y-axis "stars" 79 --> 83
+    line [80, 81, 82]
 ```
 
-2026-11-30 80 → 2026-12-29 81（+1）
+2026-12-01 80 → 2026-12-30 82（+2）
 
 
 ---

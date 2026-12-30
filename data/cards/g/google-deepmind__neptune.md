@@ -1,6 +1,6 @@
 # google-deepmind/neptune
 
-⭐ 102 · Apache-2.0 · 推送 2026-04-28 · [GitHub](https://github.com/google-deepmind/neptune) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **长视频推理评测数据集合集：4 个视频问答基准数据集**
 
@@ -11,7 +11,7 @@ DeepMind 维护的视频 QA 数据集集合，包含四个基准：Minerva-cultu
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

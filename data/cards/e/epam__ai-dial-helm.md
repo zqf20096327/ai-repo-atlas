@@ -43,12 +43,12 @@ EPAM 维护的 AI DIAL Helm Chart 仓库，通过 charts.dialx.ai 提供 AI DIAL
 ```mermaid
 xychart-beta
     title "epam/ai-dial-helm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-30 23（+0）
 
 
 ---

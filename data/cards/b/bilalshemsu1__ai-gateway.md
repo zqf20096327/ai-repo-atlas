@@ -1,6 +1,6 @@
 # bilalshemsu1/ai-gateway
 
-⭐ 17 · JavaScript · ISC · 推送 2026-12-24 · [GitHub](https://github.com/bilalshemsu1/ai-gateway) · 个人维护
+⭐ 17 · JavaScript · ISC · 推送 2026-12-28 · [GitHub](https://github.com/bilalshemsu1/ai-gateway) · 个人维护
 
 **多 AI 供应商的统一网关：一个 API 聚合多家免费服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bilalshemsu1/ai-gateway 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-30 17（+0）
 
 
 ---

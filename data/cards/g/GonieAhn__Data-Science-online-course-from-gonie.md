@@ -1,6 +1,6 @@
 # GonieAhn/Data-Science-online-course-from-gonie
 
-⭐ 14 · Jupyter Notebook · 推送 2026-11-22 · [GitHub](https://github.com/GonieAhn/Data-Science-online-course-from-gonie) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **数据科学在线课程主页：从入门到进阶的讲义与实战代码**
 

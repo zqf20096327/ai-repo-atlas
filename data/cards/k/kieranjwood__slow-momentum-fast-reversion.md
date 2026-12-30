@@ -1,6 +1,6 @@
 # kieranjwood/slow-momentum-fast-reversion
 
-⭐ 283 · Python · MIT · 推送 2026-03-19 · [GitHub](https://github.com/kieranjwood/slow-momentum-fast-reversion) · [官网](https://kieranjwood.github.io/publication/slow-momentum-fast-reversion/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **论文配套代码：深度学习+变点检测的动量交易策略**
 
@@ -11,7 +11,7 @@ Oxford 研究者论文《Slow Momentum with Fast Reversion: A Trading Strategy U
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

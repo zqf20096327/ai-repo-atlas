@@ -1,6 +1,6 @@
 # gchq/Bailo
 
-⭐ 102 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/gchq/Bailo) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **机器学习全生命周期管理平台：合规协作共享**
 
@@ -11,7 +11,7 @@ Bailo 是由 GCHQ 发布的机器学习生命周期管理平台，围绕可扩�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

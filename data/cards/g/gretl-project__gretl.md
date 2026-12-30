@@ -1,6 +1,6 @@
 # gretl-project/gretl
 
-⭐ 23 · C · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/gretl-project/gretl) · [官网](https://gretl.sourceforge.net/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **计量经济学统计软件包：回归、时间序列与面板数据分析**
 
@@ -11,7 +11,7 @@ Gretl（GNU regression, econometrics and time-series library）包含三部分�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

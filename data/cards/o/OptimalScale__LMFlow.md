@@ -1,6 +1,6 @@
 # OptimalScale/LMFlow
 
-⭐ 8,475 · Python · Apache-2.0 · 推送 2026-08-10 · [GitHub](https://github.com/OptimalScale/LMFlow) · [官网](https://optimalscale.github.io/LMFlow/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向社区的大模型微调与推理工具箱，支持全量/LoRA/LISA/DPO**
 
@@ -11,7 +11,7 @@ LMFlow 是一个用于大基础模型微调与推理的可扩展工具箱，提�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

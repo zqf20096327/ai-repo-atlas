@@ -1,6 +1,6 @@
 # caudena/beam_weaver
 
-⭐ 65 · Elixir · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/caudena/beam_weaver) · [官网](https://docs.weavescope.com/beamweaver) · 组织维护
+⭐ 66 · Elixir · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/caudena/beam_weaver) · [官网](https://docs.weavescope.com/beamweaver) · 组织维护
 
 **Elixir 原生 LLM Agent 与工作流框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "caudena/beam_weaver 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 64 --> 66
-    line [65, 65]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 64 --> 67
+    line [65, 66]
 ```
 
-2026-11-30 65 → 2026-12-29 65（+0）
+2026-12-01 65 → 2026-12-30 66（+1）
 
 
 ---

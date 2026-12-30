@@ -1,6 +1,6 @@
 # noobcoder17/ISCHEMIC-STROKE-LESION-SEGMENTATION-BY-DEEP-LEARNING-ISLES-2015
 
-⭐ 14 · Jupyter Notebook · 推送 2026-01-04 · [GitHub](https://github.com/noobcoder17/ISCHEMIC-STROKE-LESION-SEGMENTATION-BY-DEEP-LEARNING-ISLES-2015) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 ISLES 2015 数据集的缺血性脑卒中病灶 CNN 分割模型**
 

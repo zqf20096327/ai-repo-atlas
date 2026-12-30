@@ -1,6 +1,6 @@
 # nagisanzenin/nagi-quant
 
-⭐ 8 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/nagisanzenin/nagi-quant) · [官网](https://huggingface.co/nagisanzeninz/Muse-Glimmer-1.5-30B-Nagi-GGUF) · 个人维护
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/nagisanzenin/nagi-quant) · [官网](https://huggingface.co/nagisanzeninz/Muse-Glimmer-1.5-30B-Nagi-GGUF) · 个人维护
 
 **面向 llama.cpp 的 2-bit GGUF 量化编译器，附 Lean 4 形式化证明**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nagisanzenin/nagi-quant 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 4 --> 9
-    line [5, 7, 8, 8]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 4 --> 17
+    line [5, 7, 8, 16]
 ```
 
-2026-12-26 5 → 2026-12-29 8（+3）
+2026-12-26 5 → 2026-12-30 16（+11）
 
 
 ---

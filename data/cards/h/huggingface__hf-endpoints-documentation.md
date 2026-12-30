@@ -1,6 +1,6 @@
 # huggingface/hf-endpoints-documentation
 
-⭐ 27 · JavaScript · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/hf-endpoints-documentation) · [官网](https://huggingface.co/docs/inference-endpoints) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Hugging Face Inference Endpoints 官方文档仓库**
 

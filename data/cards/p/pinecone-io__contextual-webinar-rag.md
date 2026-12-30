@@ -1,6 +1,6 @@
 # pinecone-io/contextual-webinar-rag
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/pinecone-io/contextual-webinar-rag) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 Claude/Pinecone/AWS 的网络研讨会视频 RAG 问答应用**
 
@@ -11,7 +11,7 @@ Pinecone 官方的 Contextual Video RAG 示例实现：将用户放入 data/vide
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # shiker1996/jianzi-editroom
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/shiker1996/jianzi-editroom) · [官网](https://guide.shiker.tech/) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/shiker1996/jianzi-editroom) · [官网](https://guide.shiker.tech/) · 个人维护 · 中文 README
 
 **面向中文创作者的本地优先公众号图文编辑工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shiker1996/jianzi-editroom 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 21]
 ```
 
-2026-12-23 18 → 2026-12-29 19（+1）
+2026-12-23 18 → 2026-12-30 21（+3）
 
 
 ---

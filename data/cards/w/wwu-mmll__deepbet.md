@@ -1,6 +1,6 @@
 # wwu-mmll/deepbet
 
-⭐ 56 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wwu-mmll/deepbet) · [官网](https://wwu-mmll.github.io/deepbet/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **神经网络的 T1w MRI 脑提取工具**
 
@@ -11,7 +11,7 @@ deepbet 是基于神经网络（卷积网络）的脑提取（颅骨剥离）工
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

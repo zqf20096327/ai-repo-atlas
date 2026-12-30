@@ -1,6 +1,6 @@
 # feiyun0112/Gradio.Net
 
-⭐ 338 · C# · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/feiyun0112/Gradio.Net) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 .NET 开发者用的 Gradio 移植：为模型或方法快速建 Web UI**
 
@@ -11,7 +11,7 @@ Python 库 Gradio 的 .NET 移植：通过 gr.Interface / gr.Blocks 工厂函数
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

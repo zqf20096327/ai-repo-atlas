@@ -1,6 +1,6 @@
 # wjsghk7664/CUDAXceed
 
-⭐ 8 · Cuda · MIT · 推送 2026-12-27 · [GitHub](https://github.com/wjsghk7664/CUDAXceed) · [官网](https://wjsghk7664.github.io/CUDAXceed/) · 个人维护
+⭐ 12 · Cuda · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wjsghk7664/CUDAXceed) · [官网](https://wjsghk7664.github.io/CUDAXceed/) · 个人维护
 
 **面向多代 NVIDIA GPU 的 C++20/CUDA LLM/VLM 推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wjsghk7664/CUDAXceed 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 6 --> 9
-    line [7, 8, 8]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 6 --> 13
+    line [7, 8, 12]
 ```
 
-2026-12-27 7 → 2026-12-29 8（+1）
+2026-12-27 7 → 2026-12-30 12（+5）
 
 
 ---

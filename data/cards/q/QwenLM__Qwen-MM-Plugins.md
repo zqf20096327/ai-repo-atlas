@@ -1,6 +1,6 @@
 # QwenLM/Qwen-MM-Plugins
 
-⭐ 3,256 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/QwenLM/Qwen-MM-Plugins) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **让任意 agent harness 具备原生多模态能力的 Qwen 插件集**
 
@@ -11,7 +11,7 @@ Qwen 团队发布的插件体系，以 Skill + 可选 MCP server 的形式为各
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # QuickerHub/quicker-rpc
 
-⭐ 14 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/QuickerHub/quicker-rpc) · [官网](https://github.com/QuickerHub/quicker-rpc/blob/main/docs/quicker-agent.md) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Quicker 的 AI 桌面副驾与无头动作 RPC 工具集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

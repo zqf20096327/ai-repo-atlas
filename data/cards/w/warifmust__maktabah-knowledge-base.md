@@ -1,6 +1,6 @@
 # warifmust/maktabah-knowledge-base
 
-⭐ 14 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/warifmust/maktabah-knowledge-base) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/warifmust/maktabah-knowledge-base) · 个人维护
 
 **即插即用的伊斯兰教 RAG 知识库集合，预计算向量可导入多种向量库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "warifmust/maktabah-knowledge-base 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-19", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 9 --> 15
-    line [10, 12, 13, 14, 14]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-19", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 9 --> 16
+    line [10, 12, 13, 14, 15]
 ```
 
-2026-12-02 10 → 2026-12-29 14（+4）
+2026-12-02 10 → 2026-12-30 15（+5）
 
 
 ---

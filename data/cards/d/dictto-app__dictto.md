@@ -1,6 +1,6 @@
 # dictto-app/dictto
 
-⭐ 11 · Rust · AGPL-3.0 · 推送 2026-03-14 · [GitHub](https://github.com/dictto-app/dictto) · [官网](https://dictto.dev/) · 组织维护
+⭐ 10 · Rust · AGPL-3.0 · 推送 2026-03-14 · [GitHub](https://github.com/dictto-app/dictto) · [官网](https://dictto.dev/) · 组织维护
 
 **Windows 按键说话听写工具：松开热键即上屏整理文本**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dictto-app/dictto 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 10（-1）
 
 
 ---

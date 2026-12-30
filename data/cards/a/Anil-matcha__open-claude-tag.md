@@ -1,6 +1,6 @@
 # Anil-matcha/open-claude-tag
 
-⭐ 24 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/Anil-matcha/open-claude-tag) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/Anil-matcha/open-claude-tag) · 个人维护
 
 **自托管 Slack 共享 AI 队友：每频道一个共享智能体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/open-claude-tag 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 20 --> 25
-    line [21, 22, 23, 24, 24]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 20 --> 26
+    line [21, 22, 23, 24, 25]
 ```
 
-2026-11-30 21 → 2026-12-29 24（+3）
+2026-12-01 21 → 2026-12-30 25（+4）
 
 
 ---

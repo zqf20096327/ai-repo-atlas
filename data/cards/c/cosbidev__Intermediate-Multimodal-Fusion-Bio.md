@@ -1,6 +1,6 @@
 # cosbidev/Intermediate-Multimodal-Fusion-Bio
 
-⭐ 16 · 推送 2026-02-28 · [GitHub](https://github.com/cosbidev/Intermediate-Multimodal-Fusion-Bio) · [官网](https://www.sciencedirect.com/science/article/pii/S0262885625000976?via%3Dihub) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **生物医学多模态中间融合方法系统综述配套资源库**
 

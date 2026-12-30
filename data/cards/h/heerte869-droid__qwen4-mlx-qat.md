@@ -1,6 +1,6 @@
 # heerte869-droid/qwen4-mlx-qat
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/heerte869-droid/qwen4-mlx-qat) · [官网](https://huggingface.co/Bill09219/Qwen4-35B-A3B-QAT-5.2bit-MLX) · 个人维护
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/heerte869-droid/qwen4-mlx-qat) · [官网](https://huggingface.co/Bill09219/Qwen4-35B-A3B-QAT-5.2bit-MLX) · 个人维护
 
 **面向 Mac 用户的 Qwen4-35B-A3B MLX 量化审计与启动工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "heerte869-droid/qwen4-mlx-qat 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 7]
 ```
 
-2026-12-21 3 → 2026-12-29 4（+1）
+2026-12-21 3 → 2026-12-30 7（+4）
 
 
 ---

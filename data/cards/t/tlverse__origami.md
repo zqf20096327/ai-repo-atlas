@@ -1,6 +1,6 @@
 # tlverse/origami
 
-⭐ 28 · R · GPL-3.0 · 推送 2026-05-23 · [GitHub](https://github.com/tlverse/origami) · [官网](https://tlverse.org/origami) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 语言通用交叉验证框架：把任意函数套上 CV 方案**
 
@@ -11,7 +11,7 @@ origami 是一个 R 包，提供将交叉验证方案应用于任意函数的通
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

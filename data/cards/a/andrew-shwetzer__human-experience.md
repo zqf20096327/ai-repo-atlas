@@ -1,6 +1,6 @@
 # andrew-shwetzer/human-experience
 
-⭐ 10 · JavaScript · MIT · 推送 2026-03-10 · [GitHub](https://github.com/andrew-shwetzer/human-experience) · [官网](https://github.com/andrew-shwetzer/human-experience) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Claude Code 的视觉 UX 模拟插件：自动走查页面并输出评分报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

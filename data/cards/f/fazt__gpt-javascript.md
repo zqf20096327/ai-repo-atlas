@@ -1,6 +1,6 @@
 # fazt/gpt-javascript
 
-⭐ 11 · JavaScript · 推送 2026-05-09 · [GitHub](https://github.com/fazt/gpt-javascript) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Node.js 后端安全调用 OpenAI 的小型 JavaScript 应用**
 

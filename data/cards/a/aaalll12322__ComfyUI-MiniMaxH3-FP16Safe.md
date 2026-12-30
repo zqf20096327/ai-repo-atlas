@@ -1,6 +1,6 @@
 # aaalll12322/ComfyUI-MiniMaxH3-FP16Safe
 
-⭐ 24 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/aaalll12322/ComfyUI-MiniMaxH3-FP16Safe) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 MiniMax H3 在 V100 等 fp16 硬件上稳定快速出图/出视频的 ComfyUI 插件**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点，针对官方仅支持 bf16/fp32 的 MiniMax H3 视频�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

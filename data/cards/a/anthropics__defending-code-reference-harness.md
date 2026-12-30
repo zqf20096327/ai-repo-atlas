@@ -1,6 +1,6 @@
 # anthropics/defending-code-reference-harness
 
-⭐ 8,113 · Python · NOASSERTION · 推送 2026-08-06 · [GitHub](https://github.com/anthropics/defending-code-reference-harness) · [官网](https://claude.com/blog/using-llms-to-secure-source-code) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 Claude 自主发现与修复代码漏洞的参考流水线**
 
@@ -11,7 +11,7 @@ Anthropic 发布的开源参考实现：基于 Claude Code 的技能（威胁建
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

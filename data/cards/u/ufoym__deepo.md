@@ -1,6 +1,6 @@
 # ufoym/deepo
 
-⭐ 6,278 · Python · MIT · 推送 2026-03-25 · [GitHub](https://github.com/ufoym/deepo) · [官网](http://ufoym.com/deepo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为深度学习研究组装定制 Docker 镜像的生成器与预构建镜像集**
 
@@ -11,7 +11,7 @@ Deepo 提供两部分：一个 Dockerfile 生成器，将数十个深度学习�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

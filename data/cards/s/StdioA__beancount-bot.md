@@ -1,6 +1,6 @@
 # StdioA/beancount-bot
 
-⭐ 30 · Python · 推送 2026-05-19 · [GitHub](https://github.com/StdioA/beancount-bot) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **通过 IM 快速记录 beancount 记账的 RAG 机器人**
 

@@ -1,6 +1,6 @@
 # yfzhang114/OneNet
 
-⭐ 128 · Python · 推送 2026-05-25 · [GitHub](https://github.com/yfzhang114/OneNet) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向概念漂移的在线时间序列预测模型（NeurIPS 2023 官方实现）**
 

@@ -1,6 +1,6 @@
 # EricZhang1412/Spatial-temporal-ERF
 
-⭐ 17 · Python · 推送 2026-07-30 · [GitHub](https://github.com/EricZhang1412/Spatial-temporal-ERF) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **NeurIPS 2025 论文官方实现：SNN 时空有效感受野分析与实验代码**
 

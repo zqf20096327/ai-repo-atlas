@@ -1,6 +1,6 @@
 # shoepaladin/statanomics
 
-⭐ 12 · Jupyter Notebook · 推送 2026-07-31 · [GitHub](https://github.com/shoepaladin/statanomics) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **因果推断模型统一语法库：估计处理效应并诊断假设**
 

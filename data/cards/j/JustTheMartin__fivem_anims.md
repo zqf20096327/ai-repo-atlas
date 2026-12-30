@@ -1,6 +1,6 @@
 # JustTheMartin/fivem_anims
 
-⭐ 23 · Lua · 推送 2026-10-23 · [GitHub](https://github.com/JustTheMartin/fivem_anims) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **FiveM 服务器动画脚本：举手/抱臂/下蹲/指人/布娃娃**
 

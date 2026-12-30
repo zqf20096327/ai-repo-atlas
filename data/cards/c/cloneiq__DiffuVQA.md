@@ -1,6 +1,6 @@
 # cloneiq/DiffuVQA
 
-⭐ 11 · Python · 推送 2026-07-15 · [GitHub](https://github.com/cloneiq/DiffuVQA) · [官网](https://github.com/cloneiq/DiffuVQA) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **扩散模型做医学图像问答，生成开放式临床答案**
 

@@ -1,6 +1,6 @@
 # agelenler/gen-ai-java-spring
 
-⭐ 20 · Java · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/agelenler/gen-ai-java-spring) · [官网](https://www.udemy.com/course/complete-genai-with-java-spring-ai-llms-rag-ai-agents/?referralCode=EAF28E814432B8BB9A98) · 个人维护
+⭐ 21 · Java · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/agelenler/gen-ai-java-spring) · [官网](https://www.udemy.com/course/complete-genai-with-java-spring-ai-llms-rag-ai-agents/?referralCode=EAF28E814432B8BB9A98) · 个人维护
 
 **Udemy 课程配套代码库：用 Java/Spring AI 实现 LLM、RAG 与多 Agent**
 
@@ -45,12 +45,12 @@ Udemy 课程《Complete GenAI with Java & Spring AI》的配套源码仓库，�
 ```mermaid
 xychart-beta
     title "agelenler/gen-ai-java-spring 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-30 19 → 2026-12-29 20（+1）
+2026-12-01 19 → 2026-12-30 21（+2）
 
 
 ---

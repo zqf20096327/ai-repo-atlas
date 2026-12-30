@@ -1,6 +1,6 @@
 # CVL-UESTC/CTMSR
 
-⭐ 60 · Python · MIT · 推送 2026-01-07 · [GitHub](https://github.com/CVL-UESTC/CTMSR) · [官网](https://arxiv.org/abs/2503.20349) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **单步生成式超分模型 CTMSR 的官方训练与测试代码**
 
@@ -11,7 +11,7 @@ ICCV 2025 论文 Consistency Trajectory Matching for One-Step Generative Super-R
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

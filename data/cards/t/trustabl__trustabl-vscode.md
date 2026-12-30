@@ -1,6 +1,6 @@
 # trustabl/trustabl-vscode
 
-⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/trustabl/trustabl-vscode) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 VS Code/Cursor 中扫描 agent 代码可靠性问题的诊断插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

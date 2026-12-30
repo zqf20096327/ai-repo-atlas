@@ -1,6 +1,6 @@
 # SentryPeer/SentryPeerHQ
 
-⭐ 24 · Elixir · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/SentryPeer/SentryPeerHQ) · [官网](https://sentrypeer.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **管理 SentryPeer 节点数据的 Web 应用与 API（VoIP 欺诈检测）**
 
@@ -11,7 +11,7 @@ Elixir/Phoenix 编写的 Web 应用与 RESTful API，用于管理和查询用户
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

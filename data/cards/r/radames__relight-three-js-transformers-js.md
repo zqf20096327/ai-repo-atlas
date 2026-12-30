@@ -1,6 +1,6 @@
 # radames/relight-three-js-transformers-js
 
-⭐ 14 · TypeScript · 推送 2026-08-21 · [GitHub](https://github.com/radames/relight-three-js-transformers-js) · [官网](https://radames.github.io/relight-three-js-transformers-js/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器内单目深度估计重打光的 Three.js WebGPU 演示**
 

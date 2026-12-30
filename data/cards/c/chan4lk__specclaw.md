@@ -1,6 +1,6 @@
 # chan4lk/specclaw
 
-⭐ 15 · Shell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/chan4lk/specclaw) · [官网](https://chan4lk.github.io/specclaw/) · 个人维护
+⭐ 15 · Shell · MIT · 推送 2026-12-29 · [GitHub](https://github.com/chan4lk/specclaw) · [官网](https://chan4lk.github.io/specclaw/) · 个人维护
 
 **Claude Code/Codex 的规格驱动开发插件：从想法到合并 PR**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chan4lk/specclaw 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-30 15（+0）
 
 
 ---

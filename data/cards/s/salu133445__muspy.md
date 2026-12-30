@@ -1,6 +1,6 @@
 # salu133445/muspy
 
-⭐ 531 · Python · MIT · 推送 2026-03-11 · [GitHub](https://github.com/salu133445/muspy) · [官网](https://salu133445.github.io/muspy/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **符号音乐生成系统开发的 Python 工具库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

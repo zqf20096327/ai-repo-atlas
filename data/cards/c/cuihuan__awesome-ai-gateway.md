@@ -1,6 +1,6 @@
 # cuihuan/awesome-ai-gateway
 
-⭐ 173 · Python · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/cuihuan/awesome-ai-gateway) · [官网](https://cuihuan.github.io/awesome-ai-gateway/) · 个人维护 · 中文 README
+⭐ 173 · Python · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/cuihuan/awesome-ai-gateway) · [官网](https://cuihuan.github.io/awesome-ai-gateway/) · 个人维护 · 中文 README
 
 **305+ AI/LLM 网关选型决策指南与成本基准清单**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cuihuan/awesome-ai-gateway 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-22", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-22", "2026-12-26", "2026-12-30"]
     y-axis "stars" 162 --> 174
     line [163, 164, 165, 168, 169, 170, 171, 172, 173, 173]
 ```
 
-2026-11-30 163 → 2026-12-29 173（+10）
+2026-12-01 163 → 2026-12-30 173（+10）
 
 
 ---

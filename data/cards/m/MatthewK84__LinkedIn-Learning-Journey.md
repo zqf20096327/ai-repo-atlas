@@ -1,6 +1,6 @@
 # MatthewK84/LinkedIn-Learning-Journey
 
-⭐ 31 · Jupyter Notebook · 推送 2026-02-14 · [GitHub](https://github.com/MatthewK84/LinkedIn-Learning-Journey) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人学习历程仓库：时间序列、机器学习、系统工程方向文章**
 

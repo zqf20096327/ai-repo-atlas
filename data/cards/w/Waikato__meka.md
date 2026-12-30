@@ -1,6 +1,6 @@
 # Waikato/meka
 
-⭐ 207 · Java · GPL-3.0 · 推送 2026-07-17 · [GitHub](https://github.com/Waikato/meka) · [官网](http://waikato.github.io/meka/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 Weka 的多标签学习与评测开源实现**
 
@@ -11,7 +11,7 @@ Waikato 大学维护的 Java 开源项目，在 Weka 机器学习框架上实现
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

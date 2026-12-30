@@ -1,6 +1,6 @@
 # lh0x00/docsifer
 
-⭐ 11 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/lh0x00/docsifer) · [官网](https://lamhieu-docsifer.hf.space) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将多格式文档转换为 LLM 就绪 Markdown 的转换服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

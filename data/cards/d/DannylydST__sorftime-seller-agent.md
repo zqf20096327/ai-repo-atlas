@@ -1,6 +1,6 @@
 # DannylydST/sorftime-seller-agent
 
-⭐ 61 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DannylydST/sorftime-seller-agent) · [官网](https://open-intl.sorftime.com/?tag=REFOTllWSVA~) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **跨境电商卖家的 MCP 数据服务器：147 个工具做多平台选品与竞品分析**
 
@@ -11,7 +11,7 @@ Sorftime Seller Agent 是一个 MCP 服务器，提供 147 个工具、覆盖 8 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

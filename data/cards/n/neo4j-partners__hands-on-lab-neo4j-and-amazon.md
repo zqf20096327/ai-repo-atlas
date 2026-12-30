@@ -1,6 +1,6 @@
 # neo4j-partners/hands-on-lab-neo4j-and-amazon
 
-⭐ 61 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/neo4j-partners/hands-on-lab-neo4j-and-amazon) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向数据科学家的 Neo4j 与 Amazon Bedrock GraphRAG 实操教程**
 
@@ -11,7 +11,7 @@ Neo4j 合作方维护的动手实验（Hands-On Lab）教程仓库，主题为�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

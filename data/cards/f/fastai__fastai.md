@@ -1,6 +1,6 @@
 # fastai/fastai
 
-⭐ 28,301 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/fastai/fastai) · [官网](http://docs.fast.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向实践者与研究者的 PyTorch 深度学习训练库**
 
@@ -11,7 +11,7 @@ fastai 是构建在 PyTorch 之上的深度学习库，为实践者提供高层�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

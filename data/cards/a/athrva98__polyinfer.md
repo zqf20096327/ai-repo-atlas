@@ -1,6 +1,6 @@
 # athrva98/polyinfer
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-07-27 · [GitHub](https://github.com/athrva98/polyinfer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发者统一多后端 ML 推理接口与部署流程**
 
@@ -11,7 +11,7 @@ PolyInfer 提供 Python API 与 CLI，通过统一接口在同一代码下调用
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

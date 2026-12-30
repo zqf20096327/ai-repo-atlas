@@ -1,6 +1,6 @@
 # joanby/r-course
 
-⭐ 150 · Java · MIT · 推送 2026-12-22 · [GitHub](https://github.com/joanby/r-course) · [官网](https://www.udemy.com/r-data-science/?couponCode=GIT_JB) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 数据分析入门到进阶的课程配套代码仓库（西语）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

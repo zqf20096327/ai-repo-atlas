@@ -1,6 +1,6 @@
 # Beancount-Trans/Beancount-Trans
 
-⭐ 83 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Beancount-Trans/Beancount-Trans) · [官网](https://trans.dhr2333.cn/) · 个人维护 · 中文 README
+⭐ 82 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Beancount-Trans/Beancount-Trans) · [官网](https://trans.dhr2333.cn/) · 个人维护 · 中文 README
 
 **给记账用户：账单自动转 Beancount 复式账本并出报表**
 
@@ -45,12 +45,12 @@ Web 平台，用户上传支付宝/微信等账单后自动转换为可审计的
 ```mermaid
 xychart-beta
     title "Beancount-Trans/Beancount-Trans 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-30"]
     y-axis "stars" 81 --> 84
-    line [82, 83, 83]
+    line [82, 83, 82]
 ```
 
-2026-11-30 82 → 2026-12-29 83（+1）
+2026-12-01 82 → 2026-12-30 82（+0）
 
 
 ---

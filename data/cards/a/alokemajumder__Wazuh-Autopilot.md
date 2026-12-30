@@ -1,6 +1,6 @@
 # alokemajumder/Wazuh-Autopilot
 
-⭐ 81 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/alokemajumder/Wazuh-Autopilot) · [官网](https://pypi.org/project/wazuh-autopilot/) · 个人维护
+⭐ 84 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/alokemajumder/Wazuh-Autopilot) · [官网](https://pypi.org/project/wazuh-autopilot/) · 个人维护
 
 **面向 Wazuh 的 Agentic SOC：13 个 agent 自动分诊与响应**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alokemajumder/Wazuh-Autopilot 星数(近 9 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 71 --> 82
-    line [72, 73, 74, 76, 77, 79, 80, 81, 81]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 71 --> 85
+    line [72, 73, 74, 76, 77, 79, 80, 81, 84]
 ```
 
-2026-12-20 72 → 2026-12-29 81（+9）
+2026-12-20 72 → 2026-12-30 84（+12）
 
 
 ---

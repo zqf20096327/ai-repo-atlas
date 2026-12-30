@@ -1,6 +1,6 @@
 # saksham10arora-dotcom/ecx
 
-⭐ 197 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/saksham10arora-dotcom/ecx) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给多个编码 agent 提供统一共享记忆与命令防护的工具**
 
@@ -11,7 +11,7 @@ ECX 为多个编码 agent（Claude Code、Codex、Cursor 等）提供共享记�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

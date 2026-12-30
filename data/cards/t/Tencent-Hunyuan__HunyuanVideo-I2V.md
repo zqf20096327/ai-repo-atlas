@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HunyuanVideo-I2V
 
-⭐ 1,864 · Python · NOASSERTION · 推送 2026-04-07 · [GitHub](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) · [官网](https://video.hunyuan.tencent.com/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **腾讯混元图生视频模型：基于参考图生成视频并支持 LoRA 定制训练**
 
@@ -11,7 +11,7 @@ HunyuanVideo 的图生视频扩展版本，官方 PyTorch 模型定义、预训�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |

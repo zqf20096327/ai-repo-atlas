@@ -1,6 +1,6 @@
 # memengine/memory-api
 
-⭐ 13 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/memengine/memory-api) · [官网](https://memoryo.dev/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/memengine/memory-api) · [官网](https://memoryo.dev/) · 个人维护
 
 **面向 AI agent 的带来源追踪与更正历史的记忆 API**
 
@@ -45,12 +45,12 @@ MemoryOS 提供开源记忆 API：保存来自对话与服务的信息更新，�
 ```mermaid
 xychart-beta
     title "memengine/memory-api 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 12 --> 16
+    line [13, 15]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-30 15（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # SII-ljh/MANTA
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/SII-ljh/MANTA) · 组织维护 · 中文 README
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/SII-ljh/MANTA) · 组织维护 · 中文 README
 
 **MANTA 上下文压缩方法官方代码：ICLR 2027 论文实现**
 
@@ -46,12 +46,12 @@ MANTA（MAtryoshka Nesting with Tolerance-conditioned Allocation）的官方代�
 ```mermaid
 xychart-beta
     title "SII-ljh/MANTA 星数(近 6 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 3 --> 15
-    line [4, 10, 12, 13, 14, 14]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 3 --> 16
+    line [4, 10, 12, 13, 14, 15]
 ```
 
-2026-12-21 4 → 2026-12-29 14（+10）
+2026-12-21 4 → 2026-12-30 15（+11）
 
 
 ---

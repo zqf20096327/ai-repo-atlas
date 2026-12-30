@@ -1,6 +1,6 @@
 # GioiaZheng/msmarco-genqa
 
-⭐ 37 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/GioiaZheng/msmarco-genqa) · [官网](https://gioiazheng.github.io/projects/msmarco-genqa/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **MS MARCO 检索增强问答流水线：检索、重排、生成与统计评测的可复现实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

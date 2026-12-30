@@ -1,6 +1,6 @@
 # MrAryavart/atlas-memory
 
-⭐ 5 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/MrAryavart/atlas-memory) · [官网](https://github.com/MrAryavart/atlas-memory#readme) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/MrAryavart/atlas-memory) · [官网](https://github.com/MrAryavart/atlas-memory#readme) · 个人维护
 
 **给 AI agent 提供本地化记忆：原子化事实存储与混合检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MrAryavart/atlas-memory 星数(近 4 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-12-25 3 → 2026-12-29 5（+2）
+2026-12-25 3 → 2026-12-30 5（+2）
 
 
 ---

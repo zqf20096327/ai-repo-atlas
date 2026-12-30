@@ -1,6 +1,6 @@
 # vibeknow/cli
 
-⭐ 14 · Go · MIT · 推送 2026-11-23 · [GitHub](https://github.com/vibeknow/cli) · [官网](https://vibeknow.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **文档/网页一键生成视频的 CLI，为人类与 AI Agent 设计**
 
@@ -11,7 +11,7 @@ VibeKnow 官方命令行工具：从文件、URL 或文档 ID 一步生成视频
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

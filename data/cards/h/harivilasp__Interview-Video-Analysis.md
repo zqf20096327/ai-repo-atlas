@@ -1,6 +1,6 @@
 # harivilasp/Interview-Video-Analysis
 
-⭐ 58 · JavaScript · 推送 2026-05-10 · [GitHub](https://github.com/harivilasp/Interview-Video-Analysis) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **开源视频面试评估平台：情绪检测、语音分析与简历匹配打分**
 

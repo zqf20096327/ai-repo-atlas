@@ -1,6 +1,6 @@
 # zhang-zengjie/dl-vehicle-mpc
 
-⭐ 15 · MATLAB · BSD-3-Clause · 推送 2026-09-12 · [GitHub](https://github.com/zhang-zengjie/dl-vehicle-mpc) · [官网](https://arxiv.org/abs/2310.02843) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **深度学习轨迹预测驱动的自动驾驶 MPC 演示代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

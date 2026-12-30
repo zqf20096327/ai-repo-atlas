@@ -1,6 +1,6 @@
 # r-earth-or/cross-device-superagent
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/r-earth-or/cross-device-superagent) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/r-earth-or/cross-device-superagent) · 个人维护 · 中文 README
 
 **自托管中心：一句话跨设备调度 Claude Code 与 Codex 会话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "r-earth-or/cross-device-superagent 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-21", "2026-12-30"]
+    y-axis "stars" 3 --> 6
+    line [5, 4]
 ```
 
-2026-12-21 5 → 2026-12-29 5（+0）
+2026-12-21 5 → 2026-12-30 4（-1）
 
 
 ---

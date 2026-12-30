@@ -1,6 +1,6 @@
 # Lourdle/cosyvoice.cpp
 
-⭐ 70 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Lourdle/cosyvoice.cpp) · 个人维护 · 中文 README
+⭐ 71 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Lourdle/cosyvoice.cpp) · 个人维护 · 中文 README
 
 **CosyVoice TTS 的 C++/GGML 推理实现，供本地语音合成**
 
@@ -47,12 +47,12 @@ Python CosyVoice 推理管线（当前聚焦 CosyVoice3）的 C++/GGML 移植，
 ```mermaid
 xychart-beta
     title "Lourdle/cosyvoice.cpp 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 63 --> 71
-    line [64, 65, 66, 67, 66, 68, 69, 70, 70]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 63 --> 72
+    line [64, 65, 66, 67, 66, 68, 69, 70, 71]
 ```
 
-2026-11-30 64 → 2026-12-29 70（+6）
+2026-12-01 64 → 2026-12-30 71（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # goaltang/homestay-booking-platform
 
-⭐ 15 · Java · 推送 2026-11-16 · [GitHub](https://github.com/goaltang/homestay-booking-platform) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向房客、房东与管理员的全栈民宿预订系统**
 

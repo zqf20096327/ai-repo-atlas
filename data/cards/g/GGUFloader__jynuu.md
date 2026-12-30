@@ -1,6 +1,6 @@
 # GGUFloader/jynuu
 
-⭐ 5 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/GGUFloader/jynuu) · [官网](https://jynuu.github.io/) · 组织维护
+⭐ 5 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/GGUFloader/jynuu) · [官网](https://jynuu.github.io/) · 组织维护
 
 **本地优先的桌面 AI agent：运行 Qwen 模型编写代码并生成 Office 文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GGUFloader/jynuu 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-28", "2026-12-30"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-25 4 → 2026-12-29 5（+1）
+2026-12-25 4 → 2026-12-30 5（+1）
 
 
 ---

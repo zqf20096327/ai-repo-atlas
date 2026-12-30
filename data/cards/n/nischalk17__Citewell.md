@@ -1,6 +1,6 @@
 # nischalk17/Citewell
 
-⭐ 4 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/nischalk17/Citewell) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/nischalk17/Citewell) · 个人维护
 
 **文档问答工具：页级引用、拒答与声明核查**
 
@@ -46,12 +46,12 @@ Citewell 是一个文档问答 Web 应用：上传 PDF/DOCX/TXT 后用 RAG 提�
 ```mermaid
 xychart-beta
     title "nischalk17/Citewell 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-12", "2026-12-30"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-12 4 → 2026-12-29 4（+0）
+2026-12-12 4 → 2026-12-30 5（+1）
 
 
 ---

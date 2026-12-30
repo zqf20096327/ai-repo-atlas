@@ -1,6 +1,6 @@
 # shengdaklp99/ComfyUI-lyw-MA-Loader
 
-⭐ 62 · JavaScript · 推送 2026-12-27 · [GitHub](https://github.com/shengdaklp99/ComfyUI-lyw-MA-Loader) · 个人维护 · 中文 README
+⭐ 62 · JavaScript · 推送 2026-12-28 · [GitHub](https://github.com/shengdaklp99/ComfyUI-lyw-MA-Loader) · 个人维护 · 中文 README
 
 **给 ComfyUI 用户的可视化 LoRA 加载与管理插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shengdaklp99/ComfyUI-lyw-MA-Loader 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-30"]
     y-axis "stars" 53 --> 63
     line [54, 55, 56, 57, 59, 60, 61, 62, 62]
 ```
 
-2026-11-30 54 → 2026-12-29 62（+8）
+2026-12-01 54 → 2026-12-30 62（+8）
 
 
 ---

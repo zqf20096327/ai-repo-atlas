@@ -1,6 +1,6 @@
 # JQ-WCoding/devkit
 
-⭐ 4 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/JQ-WCoding/devkit) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **团队开发工作流 Claude Code 插件：分析到 PR/MR 全流程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

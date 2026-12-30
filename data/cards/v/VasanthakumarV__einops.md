@@ -1,6 +1,6 @@
 # VasanthakumarV/einops
 
-⭐ 36 · Rust · 推送 2026-06-22 · [GitHub](https://github.com/VasanthakumarV/einops) · [官网](https://docs.rs/einops) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Rust 版 einops：深度学习张量维度操作库**
 

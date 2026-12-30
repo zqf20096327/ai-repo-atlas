@@ -1,6 +1,6 @@
 # receptor-ai/dock-eval
 
-⭐ 11 · Python · 推送 2026-01-31 · [GitHub](https://github.com/receptor-ai/dock-eval) · [官网](https://doi.org/10.1021/acs.jcim.5c02777) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **蛋白质-配体对接基准的搭建与评测代码库（PLINDER/PoseBusters）**
 

@@ -1,6 +1,6 @@
 # enmerasoftware/ai-design-check
 
-⭐ 300 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/enmerasoftware/ai-design-check) · [官网](https://www.npmjs.com/package/@enmera/ai-design-check) · 组织维护
+⭐ 301 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/enmerasoftware/ai-design-check) · [官网](https://www.npmjs.com/package/@enmera/ai-design-check) · 组织维护
 
 **为 AI 生成界面提供 147 条设计规则与零依赖检查器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "enmerasoftware/ai-design-check 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 290 --> 301
-    line [291, 292, 294, 296, 297, 298, 299, 300, 300]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 290 --> 302
+    line [291, 292, 294, 296, 297, 298, 299, 300, 301]
 ```
 
-2026-11-30 291 → 2026-12-29 300（+9）
+2026-12-01 291 → 2026-12-30 301（+10）
 
 
 ---

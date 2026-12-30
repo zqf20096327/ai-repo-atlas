@@ -1,6 +1,6 @@
 # MehmoodCoder/Customer_Churn_Prediction_ML_System
 
-⭐ 12 · Jupyter Notebook · 推送 2026-10-18 · [GitHub](https://github.com/MehmoodCoder/Customer_Churn_Prediction_ML_System) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **端到端客户流失预测 ML 管线：训练模型并经 FastAPI 提供预测服务**
 

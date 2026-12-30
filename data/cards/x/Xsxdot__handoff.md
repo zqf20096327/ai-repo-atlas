@@ -1,6 +1,6 @@
 # Xsxdot/handoff
 
-⭐ 25 · Go · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/Xsxdot/handoff) · [官网](https://handoff.gosuper.dev) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **CLI 两角色协作工具：把实现计划派给其他 AI 执行，人只负责审**
 
@@ -11,7 +11,7 @@ Go 编写的纯 CLI 协调者/执行者协作工具：协调者（人或 Claude 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

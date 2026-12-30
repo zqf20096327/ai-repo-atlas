@@ -1,6 +1,6 @@
 # MouseLand/facemap
 
-⭐ 205 · Python · GPL-3.0 · 推送 2026-01-26 · [GitHub](https://github.com/MouseLand/facemap) · [官网](https://facemap.readthedocs.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从小鼠面部动作预测神经活动的框架，含姿态跟踪与视频 SVD**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # dlwhyte/GenAI_foundry
 
-⭐ 19 · Jupyter Notebook · MIT · 推送 2026-04-11 · [GitHub](https://github.com/dlwhyte/GenAI_foundry) · 个人维护
+⭐ 20 · Jupyter Notebook · MIT · 推送 2026-04-11 · [GitHub](https://github.com/dlwhyte/GenAI_foundry) · 个人维护
 
 **生成式 AI 入门教程库：Notebook 课程与 Streamlit 交互演示**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dlwhyte/GenAI_foundry 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-30 20（+1）
 
 
 ---

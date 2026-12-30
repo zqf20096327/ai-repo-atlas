@@ -1,6 +1,6 @@
 # panetun/video-colorization
 
-⭐ 17 · Python · 推送 2026-11-01 · [GitHub](https://github.com/panetun/video-colorization) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **逐帧调用 DeOldify 为黑白视频上色的脚本工具**
 

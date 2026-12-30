@@ -1,6 +1,6 @@
 # notcoderhuman/resume-intelligence
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/notcoderhuman/resume-intelligence) · [官网](https://resume-intelligence-nhc.vercel.app/)
+⭐ — · [GitHub]()
 
 **给求职者的证据可溯简历-岗位匹配与技能差距分析工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

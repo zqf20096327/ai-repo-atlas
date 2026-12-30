@@ -1,6 +1,6 @@
 # Dharshaneshwaran/hyperpod
 
-⭐ 57 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Dharshaneshwaran/hyperpod) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将多台消费级笔记本组成本地运行时以运行 Llama 模型**
 
@@ -11,7 +11,7 @@ HyperPod 是本地推理控制器：在可信局域网内通过 UDP 广播发现
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

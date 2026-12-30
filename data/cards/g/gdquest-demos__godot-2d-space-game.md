@@ -1,6 +1,6 @@
 # gdquest-demos/godot-2d-space-game
 
-⭐ 1,116 · GDScript · NOASSERTION · 推送 2026-05-16 · [GitHub](https://github.com/gdquest-demos/godot-2d-space-game) · 组织维护
+⭐ 1,117 · GDScript · NOASSERTION · 推送 2026-05-16 · [GitHub](https://github.com/gdquest-demos/godot-2d-space-game) · 组织维护
 
 **Godot 制作的俯视角太空采矿开源游戏**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gdquest-demos/godot-2d-space-game 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 1113 --> 1117
-    line [1114, 1115, 1116, 1116]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 1113 --> 1118
+    line [1114, 1115, 1116, 1117]
 ```
 
-2026-11-30 1,114 → 2026-12-29 1,116（+2）
+2026-12-01 1,114 → 2026-12-30 1,117（+3）
 
 
 ---

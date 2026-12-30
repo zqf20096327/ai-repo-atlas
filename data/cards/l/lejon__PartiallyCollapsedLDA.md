@@ -1,6 +1,6 @@
 # lejon/PartiallyCollapsedLDA
 
-⭐ 28 · Java · 推送 2026-06-30 · [GitHub](https://github.com/lejon/PartiallyCollapsedLDA) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向科研的主题模型（LDA）并行采样器 Java 工具包**
 

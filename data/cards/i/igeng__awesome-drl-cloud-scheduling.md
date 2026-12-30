@@ -1,6 +1,6 @@
 # igeng/awesome-drl-cloud-scheduling
 
-⭐ 14 · 推送 2026-08-27 · [GitHub](https://github.com/igeng/awesome-drl-cloud-scheduling) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **DRL 云资源调度与弹性伸缩研究的论文与代码策展清单**
 

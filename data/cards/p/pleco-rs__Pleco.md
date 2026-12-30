@@ -1,6 +1,6 @@
 # pleco-rs/Pleco
 
-⭐ 437 · Rust · GPL-3.0 · 推送 2026-02-22 · [GitHub](https://github.com/pleco-rs/Pleco) · [官网](https://crates.io/crates/pleco) · 个人维护
+⭐ 438 · Rust · GPL-3.0 · 推送 2026-02-22 · [GitHub](https://github.com/pleco-rs/Pleco) · [官网](https://crates.io/crates/pleco) · 个人维护
 
 **Rust 重写的 Stockfish 国际象棋引擎与库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pleco-rs/Pleco 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-10", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 432 --> 438
-    line [433, 434, 435, 437, 437]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-10", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 432 --> 439
+    line [433, 434, 435, 437, 438]
 ```
 
-2026-11-30 433 → 2026-12-29 437（+4）
+2026-12-01 433 → 2026-12-30 438（+5）
 
 
 ---

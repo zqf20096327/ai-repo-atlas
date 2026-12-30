@@ -1,6 +1,6 @@
 # amscotti/local-LLM-with-RAG
 
-⭐ 291 · Python · MIT · 推送 2026-07-11 · [GitHub](https://github.com/amscotti/local-LLM-with-RAG) · 个人维护
+⭐ 290 · Python · MIT · 推送 2026-07-11 · [GitHub](https://github.com/amscotti/local-LLM-with-RAG) · 个人维护
 
 **本地 LLM 驱动的 agentic RAG 文档问答应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "amscotti/local-LLM-with-RAG 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-19", "2026-12-30"]
     y-axis "stars" 289 --> 292
-    line [291, 290, 291, 291]
+    line [291, 290, 291, 290]
 ```
 
-2026-11-30 291 → 2026-12-29 291（+0）
+2026-12-01 291 → 2026-12-30 290（-1）
 
 
 ---

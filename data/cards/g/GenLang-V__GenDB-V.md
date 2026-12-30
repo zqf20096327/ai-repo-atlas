@@ -1,6 +1,6 @@
 # GenLang-V/GenDB-V
 
-⭐ 28 · Rust · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/GenLang-V/GenDB-V) · [官网](https://genlang-v.github.io/GenDB-V/) · 组织维护
+⭐ 32 · Rust · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/GenLang-V/GenDB-V) · [官网](https://genlang-v.github.io/GenDB-V/) · 组织维护
 
 **给研究者的 AI 生成+形式化验证数据库引擎合成系统**
 
@@ -46,12 +46,12 @@ GenDB-V 面向给定负载与硬件，由 AI agent 编写 Rust 查询/存储代�
 ```mermaid
 xychart-beta
     title "GenLang-V/GenDB-V 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 23 --> 29
-    line [24, 27, 28, 28]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 23 --> 33
+    line [24, 27, 28, 32]
 ```
 
-2026-11-30 24 → 2026-12-29 28（+4）
+2026-12-01 24 → 2026-12-30 32（+8）
 
 
 ---

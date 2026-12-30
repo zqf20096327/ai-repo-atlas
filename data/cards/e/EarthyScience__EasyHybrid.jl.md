@@ -1,6 +1,6 @@
 # EarthyScience/EasyHybrid.jl
 
-⭐ 29 · Julia · MIT · 推送 2026-12-14 · [GitHub](https://github.com/EarthyScience/EasyHybrid.jl) · [官网](https://earthyscience.github.io/EasyHybrid.jl/stable/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为科研者提供神经网络与过程模型耦合的混合建模 Julia 框架**
 
@@ -11,7 +11,7 @@ EasyHybrid.jl 是一个 Julia 语言的混合建模框架，将神经网络与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

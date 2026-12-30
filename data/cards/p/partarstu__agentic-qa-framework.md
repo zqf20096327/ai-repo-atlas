@@ -45,12 +45,12 @@ QuAIA 是一个多模块 Maven 项目：编排器接收 Jira webhook 与仪表�
 ```mermaid
 xychart-beta
     title "partarstu/agentic-qa-framework 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-30 39（+0）
 
 
 ---

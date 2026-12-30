@@ -1,6 +1,6 @@
 # SeldonIO/seldon-core
 
-⭐ 4,786 · Go · NOASSERTION · 推送 2026-03-23 · [GitHub](https://github.com/SeldonIO/seldon-core) · [官网](https://www.seldon.io/solutions/core/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Kubernetes 上部署、管理与扩缩 ML/LLM 模型的 MLOps 框架**
 
@@ -11,7 +11,7 @@ Seldon Core 2 是面向 Kubernetes 的 MLOps/LLMOps 框架，用于以标准化�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

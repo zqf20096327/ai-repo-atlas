@@ -1,6 +1,6 @@
 # RAIL-Suite/RAIL
 
-⭐ 14 · C++ · MIT · 推送 2026-01-21 · [GitHub](https://github.com/RAIL-Suite/RAIL) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让任意应用经一行代码接入 LLM 的通用桥接协议与 SDK 套件**
 
@@ -11,7 +11,7 @@ RAIL（Remote Agent Invocation Layer）提供一套由多个子项目组成的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

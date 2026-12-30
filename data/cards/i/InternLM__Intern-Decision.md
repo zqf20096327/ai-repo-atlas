@@ -1,6 +1,6 @@
 # InternLM/Intern-Decision
 
-⭐ 779 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/InternLM/Intern-Decision) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **开源多模态结构化决策模型（0.8B–27B）及训练推理工具链**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # lumenastrum/clio-style-preview
 
-⭐ 213 · HTML · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/lumenastrum/clio-style-preview) · [官网](https://lumenastrum.github.io/clio-style-preview/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **414 个艺术风格提示词的 ComfyUI 节点与画廊预览**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # sobowalebukola/memcortex
 
-⭐ 21 · Go · MIT · 推送 2026-09-10 · [GitHub](https://github.com/sobowalebukola/memcortex) · [官网](https://www.memcortex.ai) · 个人维护
+⭐ 22 · Go · MIT · 推送 2026-09-10 · [GitHub](https://github.com/sobowalebukola/memcortex) · [官网](https://www.memcortex.ai) · 个人维护
 
 **为 LLM 应用提供持久长期记忆的 Memory-RAG 中间层**
 
@@ -46,12 +46,12 @@ Memcortex 是一个 Go 编写的概念验证（PoC）项目，为对话 agent �
 ```mermaid
 xychart-beta
     title "sobowalebukola/memcortex 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-30 22（+1）
 
 
 ---

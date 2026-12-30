@@ -1,6 +1,6 @@
 # apenasdouglas/ai-motion-library
 
-⭐ 101 · MIT · 推送 2026-10-14 · [GitHub](https://github.com/apenasdouglas/ai-motion-library) · [官网](https://apenasdouglas.github.io/ai-motion-library/) · 个人维护
+⭐ 102 · MIT · 推送 2026-10-14 · [GitHub](https://github.com/apenasdouglas/ai-motion-library) · [官网](https://apenasdouglas.github.io/ai-motion-library/) · 个人维护
 
 **面向 Claude Code 的 24 种动画效果提示词库与技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "apenasdouglas/ai-motion-library 星数(近 13 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 87 --> 102
-    line [88, 89, 90, 91, 92, 93, 95, 96, 97, 98, 100, 101, 101]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 87 --> 103
+    line [88, 89, 90, 91, 92, 93, 95, 96, 97, 98, 100, 101, 102]
 ```
 
-2026-11-30 88 → 2026-12-29 101（+13）
+2026-12-01 88 → 2026-12-30 102（+14）
 
 
 ---

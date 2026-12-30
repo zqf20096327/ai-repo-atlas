@@ -1,6 +1,6 @@
 # Hoaiduc195/rhinotape
 
-⭐ 9 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Hoaiduc195/rhinotape) · [官网](https://pypi.org/project/rhinotape/) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Hoaiduc195/rhinotape) · [官网](https://pypi.org/project/rhinotape/) · 个人维护
 
 **LLM HTTP/SSE 调用的录制回放与断言测试工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hoaiduc195/rhinotape 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-15", "2026-12-18", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-15", "2026-12-18", "2026-12-25", "2026-12-30"]
     y-axis "stars" 2 --> 10
     line [3, 4, 5, 6, 7, 8, 9, 9]
 ```
 
-2026-11-30 3 → 2026-12-29 9（+6）
+2026-12-01 3 → 2026-12-30 9（+6）
 
 
 ---

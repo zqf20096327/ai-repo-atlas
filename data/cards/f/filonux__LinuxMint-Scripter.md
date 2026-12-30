@@ -1,6 +1,6 @@
 # filonux/LinuxMint-Scripter
 
-⭐ 41 · HTML · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/filonux/LinuxMint-Scripter) · [官网](https://filonux.github.io/LinuxMint-Scripter/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Linux/Mint 用户的单文件 AI 脚本生成与审计工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

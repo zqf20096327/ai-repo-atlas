@@ -1,6 +1,6 @@
 # huggingface/huggingface-llama-recipes
 
-⭐ 714 · Jupyter Notebook · 推送 2026-08-24 · [GitHub](https://github.com/huggingface/huggingface-llama-recipes) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Hugging Face 官方 Llama 3.x 模型上手示例与教程合集**
 

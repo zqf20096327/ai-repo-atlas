@@ -1,6 +1,6 @@
 # LeoRigasaki/stock-market-prediction-engine
 
-⭐ 11 · Python · 推送 2026-03-11 · [GitHub](https://github.com/LeoRigasaki/stock-market-prediction-engine) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向量化研究者的股票预测 ML 系统（API+仪表盘）**
 

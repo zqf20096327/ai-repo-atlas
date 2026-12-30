@@ -1,6 +1,6 @@
 # LeelaChessZero/lc0
 
-⭐ 3,348 · C++ · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/LeelaChessZero/lc0) · [官网](https://lczero.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为国际象棋对弈者提供神经网络引擎，GPU 加速运行 LeelaChessZero 网络**
 
@@ -11,7 +11,7 @@ Lc0 是符合 UCI 协议的国际象棋引擎，通过神经网络计算走法�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

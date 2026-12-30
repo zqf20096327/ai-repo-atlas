@@ -1,6 +1,6 @@
 # gerdm/reinforcement-learning
 
-⭐ 39 · Jupyter Notebook · 推送 2026-03-06 · [GitHub](https://github.com/gerdm/reinforcement-learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Sutton & Barto 强化学习教材算法的 Python 笔记与 notebook 实现**
 

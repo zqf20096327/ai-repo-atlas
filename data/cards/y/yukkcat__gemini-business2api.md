@@ -1,6 +1,6 @@
 # yukkcat/gemini-business2api
 
-⭐ 1,335 · Python · NOASSERTION · 推送 2026-05-21 · [GitHub](https://github.com/yukkcat/gemini-business2api) · [官网](https://api.klong.lat) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把 Gemini Business 转为 OpenAI 兼容接口的网关服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

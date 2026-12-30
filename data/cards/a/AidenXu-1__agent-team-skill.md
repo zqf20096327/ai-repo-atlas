@@ -1,6 +1,6 @@
 # AidenXu-1/agent-team-skill
 
-⭐ 12 · Python · 推送 2026-09-16 · [GitHub](https://github.com/AidenXu-1/agent-team-skill) · [官网](https://github.com/AidenXu-1/agent-team-skill/releases/latest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 Codex 类 AI 的多会话部门制团队协作 Skill**
 

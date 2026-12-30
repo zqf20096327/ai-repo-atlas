@@ -1,6 +1,6 @@
 # rshankras/SwiftShip
 
-⭐ 15 · Shell · 推送 2026-12-17 · [GitHub](https://github.com/rshankras/SwiftShip) · 个人维护
+⭐ 17 · Shell · 推送 2026-12-17 · [GitHub](https://github.com/rshankras/SwiftShip) · 个人维护
 
 **基于 Claude Code 的 iOS/macOS 规格驱动开发工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rshankras/SwiftShip 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 12 --> 16
-    line [13, 15, 15]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    y-axis "stars" 12 --> 18
+    line [13, 15, 17]
 ```
 
-2026-11-30 13 → 2026-12-29 15（+2）
+2026-12-01 13 → 2026-12-30 17（+4）
 
 
 ---

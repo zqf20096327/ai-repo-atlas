@@ -1,6 +1,6 @@
 # EigenformAI/modulo
 
-⭐ 42 · Python · 推送 2026-11-28 · [GitHub](https://github.com/EigenformAI/modulo) · [官网](https://www.eigenform.ai/ ) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让本地模型用工具自行调整自身激活态的库**
 

@@ -1,6 +1,6 @@
 # open-spaced-repetition/srs-simulator
 
-⭐ 15 · Python · 推送 2026-07-18 · [GitHub](https://github.com/open-spaced-repetition/srs-simulator) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **间隔重复调度器的双引擎模拟器，供大规模比较研究**
 

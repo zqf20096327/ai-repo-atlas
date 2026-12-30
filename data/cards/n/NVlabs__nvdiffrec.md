@@ -1,6 +1,6 @@
 # NVlabs/nvdiffrec
 
-⭐ 2,305 · Python · NOASSERTION · 推送 2026-08-12 · [GitHub](https://github.com/NVlabs/nvdiffrec) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **CVPR 2022 论文官方代码：从多视角图像重建三角网格 3D 模型、材质与光照**
 
@@ -11,7 +11,7 @@ NVIDIA 实验室发布的论文官方实现，通过联合优化拓扑、材质�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

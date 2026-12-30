@@ -1,6 +1,6 @@
 # ForeverBlue816/PhysioWave
 
-⭐ 211 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ForeverBlue816/PhysioWave) · [官网](https://huggingface.co/ForeverBlue) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 EEG/ECG/sEMG 的小波基础模型与多模态融合代码库**
 
@@ -11,7 +11,7 @@ NeurIPS 2025 论文 PhysioWave-T 的官方实现：提供 EEG、ECG、sEMG 三�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

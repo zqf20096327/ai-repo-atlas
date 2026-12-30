@@ -1,6 +1,6 @@
 # mxyhi/token_proxy
 
-⭐ 96 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mxyhi/token_proxy) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地 AI API 网关：让任意 agent 共用你所有订阅与 API key**
 
@@ -11,7 +11,7 @@ TPX 是基于 yetone/magpie 的本地网关桌面应用（macOS/Windows/Linux �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # dajin10/antigravity-multi-vault
 
-⭐ 4 · Python · 推送 2026-11-25 · [GitHub](https://github.com/dajin10/antigravity-multi-vault) · 个人维护 · 中文 README
+⭐ 3 · Python · 推送 2026-11-25 · [GitHub](https://github.com/dajin10/antigravity-multi-vault) · 个人维护 · 中文 README
 
 **为 Antigravity IDE 用户提供 N 账号仓切换的桌面工作台 Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dajin10/antigravity-multi-vault 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [4, 3]
 ```
 
-2026-11-30 4 → 2026-12-29 4（+0）
+2026-12-01 4 → 2026-12-30 3（-1）
 
 
 ---

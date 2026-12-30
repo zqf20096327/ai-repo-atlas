@@ -1,6 +1,6 @@
 # Devinterview-io/bias-and-variance-interview-questions
 
-⭐ 15 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/bias-and-variance-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **偏置与方差面试题库：45 道机器学习面试问答**
 

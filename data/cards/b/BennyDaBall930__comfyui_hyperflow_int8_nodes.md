@@ -1,6 +1,6 @@
 # BennyDaBall930/comfyui_hyperflow_int8_nodes
 
-⭐ 44 · Python · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/BennyDaBall930/comfyui_hyperflow_int8_nodes) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 ComfyUI 中加载 HyperFlow H3 Flash INT8 模型生成视频**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点包，提供 HyperFlow INT8 Loader、HyperFlow LoRA 与 p
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |

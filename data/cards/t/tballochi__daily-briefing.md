@@ -1,6 +1,6 @@
 # tballochi/daily-briefing
 
-⭐ 10 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tballochi/daily-briefing) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tballochi/daily-briefing) · 个人维护
 
 **每天早晨用邮件发送 AI 撰写的个性化新闻简报的 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tballochi/daily-briefing 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-26 10 → 2026-12-29 10（+0）
+2026-12-26 10 → 2026-12-30 10（+0）
 
 
 ---

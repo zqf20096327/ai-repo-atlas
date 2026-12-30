@@ -1,6 +1,6 @@
 # Avarok-Cybersecurity/atlas
 
-⭐ 745 · Rust · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Avarok-Cybersecurity/atlas) · [官网](https://atlasinference.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **纯 Rust 编写的本地 LLM 推理引擎，提供 OpenAI 兼容服务**
 
@@ -11,7 +11,7 @@ Atlas 以纯 Rust 和 CUDA 实现 LLM 推理，从单个约 75 MB 二进制文�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

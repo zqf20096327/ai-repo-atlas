@@ -1,6 +1,6 @@
 # JuliaAI/MLJ.jl
 
-⭐ 1,950 · Julia · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/JuliaAI/MLJ.jl) · [官网](https://juliaml.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Julia 机器学习工具箱：统一接口组织 200+ 模型的调参与评估**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

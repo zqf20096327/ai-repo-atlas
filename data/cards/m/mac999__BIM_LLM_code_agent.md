@@ -1,6 +1,6 @@
 # mac999/BIM_LLM_code_agent
 
-⭐ 41 · Python · 推送 2026-05-19 · [GitHub](https://github.com/mac999/BIM_LLM_code_agent) · 个人维护 · 中文 README
+⭐ 42 · Python · 推送 2026-05-19 · [GitHub](https://github.com/mac999/BIM_LLM_code_agent) · 个人维护 · 中文 README
 
 **BIM/IFC 数据分析与代码生成的 LLM Agent，面向论文研究**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mac999/BIM_LLM_code_agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 40 --> 43
+    line [41, 42]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-30 42（+1）
 
 
 ---

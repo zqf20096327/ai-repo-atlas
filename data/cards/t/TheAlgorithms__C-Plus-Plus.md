@@ -1,6 +1,6 @@
 # TheAlgorithms/C-Plus-Plus
 
-⭐ 35,004 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/TheAlgorithms/C-Plus-Plus) · [官网](https://thealgorithms.github.io/C-Plus-Plus) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **C++ 实现的教学用算法合集仓库**
 
@@ -11,7 +11,7 @@ The Algorithms 社区维护的开源算法合集：用 C++ 实现计算机科学
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

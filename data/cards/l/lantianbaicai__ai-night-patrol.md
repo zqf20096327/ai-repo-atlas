@@ -1,6 +1,6 @@
 # lantianbaicai/ai-night-patrol
 
-⭐ 11 · Python · 推送 2026-08-23 · [GitHub](https://github.com/lantianbaicai/ai-night-patrol) · [官网](https://lantianbaicai.github.io/ai-night-patrol/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **独立开发者的可信机会情报与决策代理工作流**
 

@@ -1,6 +1,6 @@
 # gabe00122/mapox-trainer
 
-⭐ 17 · Python · 推送 2026-12-25 · [GitHub](https://github.com/gabe00122/mapox-trainer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Transformer 训练部分可观测多智能体 RL 的 JAX 框架**
 

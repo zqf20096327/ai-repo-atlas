@@ -1,6 +1,6 @@
 # amathislab/DeepDraw
 
-⭐ 17 · Jupyter Notebook · MIT · 推送 2026-10-20 · [GitHub](https://github.com/amathislab/DeepDraw) · [官网](https://www.mathislab.org/deepdraw) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本体感觉任务驱动建模代码：从肌梭输入训练层级网络识别动作**
 
@@ -11,7 +11,7 @@ eLife 2023 论文的官方代码仓库，实现任务驱动的本体感觉建模
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

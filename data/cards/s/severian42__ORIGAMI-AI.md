@@ -1,6 +1,6 @@
 # severian42/ORIGAMI-AI
 
-⭐ 3 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/severian42/ORIGAMI-AI) · [官网](https://pypi.org/project/origami-local/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/severian42/ORIGAMI-AI) · [官网](https://pypi.org/project/origami-local/) · 个人维护
 
 **本地 LLM 自训练工具：用已验证答案训练可回滚的 LoRA 适配器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "severian42/ORIGAMI-AI 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-29 3（+0）
+2026-12-24 3 → 2026-12-30 3（+0）
 
 
 ---

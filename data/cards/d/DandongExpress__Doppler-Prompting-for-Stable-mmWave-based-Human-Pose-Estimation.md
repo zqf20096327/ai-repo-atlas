@@ -1,6 +1,6 @@
 # DandongExpress/Doppler-Prompting-for-Stable-mmWave-based-Human-Pose-Estimation
 
-⭐ 41 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DandongExpress/Doppler-Prompting-for-Stable-mmWave-based-Human-Pose-Estimation) · [官网](https://zhengshuntian.github.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ICML 2026 论文代码库：毫米波雷达人体姿态估计模型 PULSE**
 
@@ -11,7 +11,7 @@ PULSE 是 mmWave 雷达人体姿态估计模型的官方实现，随 ICML 2026 �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

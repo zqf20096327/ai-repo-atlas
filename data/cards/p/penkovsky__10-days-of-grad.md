@@ -1,6 +1,6 @@
 # penkovsky/10-days-of-grad
 
-⭐ 34 · Jupyter Notebook · 推送 2026-11-05 · [GitHub](https://github.com/penkovsky/10-days-of-grad) · [官网](http://penkovsky.com/neural-networks) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Haskell 神经网络与深度学习入门教程（10 天系列）**
 

@@ -1,6 +1,6 @@
 # Flames1217/LOL-DeepWinPredictor
 
-⭐ 17 · TypeScript · 推送 2026-11-03 · [GitHub](https://github.com/Flames1217/LOL-DeepWinPredictor) · [官网](https://lol.flames.de5.net) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **英雄联盟职业赛事数据聚合与 BiLSTM-Attention 胜率预测 Web 应用**
 

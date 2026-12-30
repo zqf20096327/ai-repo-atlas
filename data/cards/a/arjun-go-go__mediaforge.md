@@ -1,6 +1,6 @@
 # arjun-go-go/mediaforge
 
-⭐ 13 · Python · MIT · 推送 2026-08-09 · [GitHub](https://github.com/arjun-go-go/mediaforge) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向电商运营团队的 AI 商品图片创作与爆款参考检索平台**
 
@@ -11,7 +11,7 @@ MediaForge 将商品原图、爆款参考检索、平台图片规则、提示词
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

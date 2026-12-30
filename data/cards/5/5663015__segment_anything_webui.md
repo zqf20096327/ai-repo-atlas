@@ -1,6 +1,6 @@
 # 5663015/segment_anything_webui
 
-⭐ 81 · Python · 推送 2026-08-02 · [GitHub](https://github.com/5663015/segment_anything_webui) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Gradio 的 Segment Anything 分割模型网页界面**
 

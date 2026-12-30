@@ -1,6 +1,6 @@
 # kingjones30/superroc
 
-⭐ 32 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kingjones30/superroc) · [官网](https://kingjones30.github.io/superroc/) · 个人维护
+⭐ 36 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kingjones30/superroc) · [官网](https://kingjones30.github.io/superroc/) · 个人维护
 
 **面向 AMD Strix Halo 的 LLM 推理引擎：本地运行 GGUF/ROCmFP4 模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kingjones30/superroc 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 4 --> 34
-    line [6, 7, 10, 11, 26, 28, 29, 32, 32]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 3 --> 39
+    line [6, 7, 10, 11, 26, 28, 29, 32, 36]
 ```
 
-2026-11-30 6 → 2026-12-29 32（+26）
+2026-12-01 6 → 2026-12-30 36（+30）
 
 
 ---

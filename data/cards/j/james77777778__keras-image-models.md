@@ -1,6 +1,6 @@
 # james77777778/keras-image-models
 
-⭐ 48 · Python · Apache-2.0 · 推送 2026-01-01 · [GitHub](https://github.com/james77777778/keras-image-models) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Keras 3 图像模型库：预训练视觉模型与迁移学习 API**
 
@@ -11,7 +11,7 @@ KIMM（kimm）是用 Keras 3 编写的图像模型集合，包含层、块与模
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

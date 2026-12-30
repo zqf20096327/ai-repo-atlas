@@ -1,6 +1,6 @@
 # ayyitong888/VRCForge
 
-⭐ 26 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/ayyitong888/VRCForge) · [官网](https://ayyitong888.github.io/VRCForge/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 VRChat/Unity 创作者的自然语言改模工具（AI Agent + MCP）**
 
@@ -11,7 +11,7 @@ VRCForge 由 Windows 桌面 App 与 Unity 插件两部分组成，二者需配�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

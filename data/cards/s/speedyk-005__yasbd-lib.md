@@ -1,6 +1,6 @@
 # speedyk-005/yasbd-lib
 
-⭐ 40 · Python · MPL-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/speedyk-005/yasbd-lib) · [官网](https://deepwiki.com/speedyk-005/yasbd-lib) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多语言规则式句子边界检测库：为 NLP 管线切句**
 
@@ -11,7 +11,7 @@ Python 编写的句子边界检测（SBD）库，采用两遍流水线：先宽�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MPL-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

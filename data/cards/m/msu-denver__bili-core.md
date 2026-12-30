@@ -1,6 +1,6 @@
 # msu-denver/bili-core
 
-⭐ 15 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/msu-denver/bili-core) · [官网](https://c3-lab.org/) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/msu-denver/bili-core) · [官网](https://c3-lab.org/) · 组织维护
 
 **面向开发者的 LLM 应用构建与测试框架（单/多智能体+对抗安全测试）**
 
@@ -46,12 +46,12 @@ BiliCore 是一个领域无关的开源框架，包含三个组件：IRIS 提供
 ```mermaid
 xychart-beta
     title "msu-denver/bili-core 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-30 15（+0）
 
 
 ---

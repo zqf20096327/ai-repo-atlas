@@ -1,6 +1,6 @@
 # YaJing0412/comfyui-ref-lookbook
 
-⭐ 13 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/YaJing0412/comfyui-ref-lookbook) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 ComfyUI 用户提供参考图册节点库与组合出图工作流**
 
@@ -11,7 +11,7 @@ ComfyUI 节点包：把六套公开 AI 参考素材（服装/姿势/脸部/深�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

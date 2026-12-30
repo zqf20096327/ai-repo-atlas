@@ -1,6 +1,6 @@
 # jnorthrup/hermes-jekyl-hyde
 
-⭐ 20 · Python · 推送 2026-08-17 · [GitHub](https://github.com/jnorthrup/hermes-jekyl-hyde) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Hermes agent 插件：审计会话完成度缺口并生成可验证下一步行动**
 

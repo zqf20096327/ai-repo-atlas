@@ -1,6 +1,6 @@
 # mdasharaf07/Gold-Price-Prediction
 
-⭐ 18 · Jupyter Notebook · 推送 2026-01-22 · [GitHub](https://github.com/mdasharaf07/Gold-Price-Prediction) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用机器学习回归预测金价的 Jupyter Notebook 教学项目**
 

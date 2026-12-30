@@ -1,6 +1,6 @@
 # FridrichMethod/awesome-skills
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/FridrichMethod/awesome-skills) · [官网](https://github.com/FridrichMethod/awesome-skills/blob/main/docs/catalog.md) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 Codex 与 Claude Code 的可检索科研技能库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

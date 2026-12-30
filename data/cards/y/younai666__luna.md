@@ -1,6 +1,6 @@
 # younai666/luna
 
-⭐ 11 · Rust · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/younai666/luna) · [官网](https://github.com/younai666/luna/releases/latest) · 个人维护 · 中文 README
+⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/younai666/luna) · [官网](https://github.com/younai666/luna/releases/latest) · 个人维护 · 中文 README
 
 **安卓开源 AI 角色聊天应用：私聊、群聊、语音通话与本地记忆**
 
@@ -46,12 +46,12 @@ Flutter/Rust/Kotlin 构建的 Android 应用，提供角色私聊、群聊、语
 ```mermaid
 xychart-beta
     title "younai666/luna 星数(近 5 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 8 --> 12
-    line [10, 9, 10, 11, 11]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 8 --> 14
+    line [10, 9, 10, 11, 13]
 ```
 
-2026-12-24 10 → 2026-12-29 11（+1）
+2026-12-24 10 → 2026-12-30 13（+3）
 
 
 ---

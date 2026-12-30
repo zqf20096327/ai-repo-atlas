@@ -1,6 +1,6 @@
 # waifuai/waifu-companion
 
-⭐ 46 · JavaScript · MIT-0 · 推送 2026-12-22 · [GitHub](https://github.com/waifuai/waifu-companion) · [官网](https://waifuai.com) · 个人维护
+⭐ 47 · JavaScript · MIT-0 · 推送 2026-12-22 · [GitHub](https://github.com/waifuai/waifu-companion) · [官网](https://waifuai.com) · 个人维护
 
 **浏览器端 Live2D AI 伴侣：语音对话、长期记忆、可自定义人格**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "waifuai/waifu-companion 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 42 --> 47
-    line [43, 44, 45, 46, 46]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 42 --> 48
+    line [43, 44, 45, 46, 47]
 ```
 
-2026-11-30 43 → 2026-12-29 46（+3）
+2026-12-01 43 → 2026-12-30 47（+4）
 
 
 ---

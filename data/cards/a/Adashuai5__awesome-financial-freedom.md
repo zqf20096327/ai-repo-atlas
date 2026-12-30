@@ -1,6 +1,6 @@
 # Adashuai5/awesome-financial-freedom
 
-⭐ 19 · JavaScript · NOASSERTION · 推送 2026-05-21 · [GitHub](https://github.com/Adashuai5/awesome-financial-freedom) · [官网](https://adashuai5.github.io/awesome-financial-freedom/demo/index.html) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · NOASSERTION · 推送 2026-05-21 · [GitHub](https://github.com/Adashuai5/awesome-financial-freedom) · [官网](https://adashuai5.github.io/awesome-financial-freedom/demo/index.html) · 个人维护 · 中文 README
 
 **面向中国投资者的 FIRE 财务自由结构化知识库与工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Adashuai5/awesome-financial-freedom 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 17 --> 20
+    line [19, 18]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-30 18（-1）
 
 
 ---

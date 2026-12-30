@@ -1,6 +1,6 @@
 # besidka/besidka
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/besidka/besidka) · [官网](https://besidka.com) · 组织维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/besidka/besidka) · [官网](https://besidka.com) · 组织维护
 
 **BYOK 自托管 AI 聊天应用：用自己的 API key 接入多家 LLM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "besidka/besidka 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-18", "2026-12-30"]
     y-axis "stars" 29 --> 33
     line [30, 31, 32, 32]
 ```
 
-2026-11-30 30 → 2026-12-29 32（+2）
+2026-12-01 30 → 2026-12-30 32（+2）
 
 
 ---

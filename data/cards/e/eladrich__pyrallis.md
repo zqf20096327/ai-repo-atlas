@@ -1,6 +1,6 @@
 # eladrich/pyrallis
 
-⭐ 262 · Python · MIT · 推送 2026-03-01 · [GitHub](https://github.com/eladrich/pyrallis) · [官网](https://eladrich.github.io/pyrallis/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 dataclass 定义配置、从命令行与文件解析的 Python 库**
 
@@ -11,7 +11,7 @@ Pyrallis 是从 simple-parsing 派生、受 Hydra 启发的 Python 配置解析�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

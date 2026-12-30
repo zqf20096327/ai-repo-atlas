@@ -1,6 +1,6 @@
 # smixs/agent-memory-skill
 
-⭐ 11 · Python · MIT · 推送 2026-07-21 · [GitHub](https://github.com/smixs/agent-memory-skill) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI agent 提供基于遗忘曲线的 Markdown 记忆管理脚本**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

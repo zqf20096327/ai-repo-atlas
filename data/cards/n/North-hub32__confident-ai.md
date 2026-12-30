@@ -1,6 +1,6 @@
 # North-hub32/confident-ai
 
-⭐ 438 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/North-hub32/confident-ai) · [官网](https://north-hub32.github.io/confident-ai/) · 个人维护
+⭐ 506 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/North-hub32/confident-ai) · [官网](https://north-hub32.github.io/confident-ai/) · 个人维护
 
 **面向 ML 工程师的模型置信度校准与阈值调优工具页**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "North-hub32/confident-ai 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 13 --> 476
-    line [51, 186, 262, 369, 438, 438]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 6 --> 551
+    line [51, 186, 262, 369, 438, 506]
 ```
 
-2026-12-24 51 → 2026-12-29 438（+387）
+2026-12-24 51 → 2026-12-30 506（+455）
 
 
 ---

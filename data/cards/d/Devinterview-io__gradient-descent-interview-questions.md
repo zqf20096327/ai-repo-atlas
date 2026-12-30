@@ -1,6 +1,6 @@
 # Devinterview-io/gradient-descent-interview-questions
 
-⭐ 18 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/gradient-descent-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **梯度下降机器学习面试题与答案合集（50 题）**
 

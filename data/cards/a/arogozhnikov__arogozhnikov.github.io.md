@@ -1,6 +1,6 @@
 # arogozhnikov/arogozhnikov.github.io
 
-⭐ 133 · HTML · 推送 2026-10-10 · [GitHub](https://github.com/arogozhnikov/arogozhnikov.github.io) · [官网](http://arogozhnikov.github.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人科学编程博客，含机器学习可视化文章**
 

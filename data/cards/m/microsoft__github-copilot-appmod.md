@@ -1,6 +1,6 @@
 # microsoft/github-copilot-appmod
 
-⭐ 21 · MIT · 推送 2026-08-25 · [GitHub](https://github.com/microsoft/github-copilot-appmod) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **微软的 Java/.NET 应用现代化 AI agent 集，迁移至 Azure**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

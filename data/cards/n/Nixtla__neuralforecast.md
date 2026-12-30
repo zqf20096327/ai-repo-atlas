@@ -1,6 +1,6 @@
 # Nixtla/neuralforecast
 
-⭐ 4,370 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Nixtla/neuralforecast) · [官网](https://nixtlaverse.nixtla.io/neuralforecast) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的神经预测模型库：30+ 时序预测模型统一接口**
 
@@ -11,7 +11,7 @@ Nixtla 维护的 Python 时间序列预测库，实现 30 余种神经预测模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

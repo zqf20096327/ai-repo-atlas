@@ -1,6 +1,6 @@
 # CyannSHI/ai-interview-kit
 
-⭐ 12 · HTML · MIT · 推送 2026-07-10 · [GitHub](https://github.com/CyannSHI/ai-interview-kit) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 UX 研究者/PM 提供可大规模执行的用户访谈提示工程套件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

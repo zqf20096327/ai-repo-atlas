@@ -1,6 +1,6 @@
 # CHIRABRATA/vagacore
 
-⭐ 13 · HTML · 推送 2026-04-02 · [GitHub](https://github.com/CHIRABRATA/vagacore) · [官网](https://vagacore-documentation.netlify.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从非结构化文本抽取结构化时间感知事实的 NLP 库**
 

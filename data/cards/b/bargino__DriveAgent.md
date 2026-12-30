@@ -1,6 +1,6 @@
 # bargino/DriveAgent
 
-⭐ 3 · Python · 推送 2026-11-13 · [GitHub](https://github.com/bargino/DriveAgent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **桌面网盘 AI 助手：检索、理解并受控整理百度网盘文件**
 

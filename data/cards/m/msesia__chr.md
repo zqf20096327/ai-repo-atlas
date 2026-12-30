@@ -1,6 +1,6 @@
 # msesia/chr
 
-⭐ 25 · Python · 推送 2026-12-04 · [GitHub](https://github.com/msesia/chr) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **非参数回归的共形直方图预测区间 Python 实现**
 

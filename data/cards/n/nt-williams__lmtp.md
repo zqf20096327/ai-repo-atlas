@@ -1,6 +1,6 @@
 # nt-williams/lmtp
 
-⭐ 88 · R · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/nt-williams/lmtp) · [官网](http://www.beyondtheate.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 包：估计修正治疗策略下的非参数因果效应**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

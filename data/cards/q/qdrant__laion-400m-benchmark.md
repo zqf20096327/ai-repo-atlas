@@ -1,6 +1,6 @@
 # qdrant/laion-400m-benchmark
 
-⭐ 15 · Python · 推送 2026-06-23 · [GitHub](https://github.com/qdrant/laion-400m-benchmark) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LAION 400M 向量数据集在 Qdrant 中的上传与检索基准评测脚本**
 

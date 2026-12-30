@@ -1,6 +1,6 @@
 # intel/auto-round
 
-⭐ 1,732 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/intel/auto-round) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 LLM/VLM 的训练后量化工具包，产出低比特量化模型**
 
@@ -11,7 +11,7 @@ AutoRound 是 Intel 维护的训练后量化（PTQ）工具包，面向大语言
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

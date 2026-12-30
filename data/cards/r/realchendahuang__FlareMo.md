@@ -1,6 +1,6 @@
 # realchendahuang/FlareMo
 
-⭐ 376 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/realchendahuang/FlareMo) · [官网](https://flaremo.app) · 个人维护 · 中文 README
+⭐ 377 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/realchendahuang/FlareMo) · [官网](https://flaremo.app) · 个人维护 · 中文 README
 
 **给个人与团队：在 Cloudflare 上零服务器运行的知识库与 AI Agent 笔记记忆**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "realchendahuang/FlareMo 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 369 --> 377
-    line [370, 371, 372, 373, 374, 375, 376, 376]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 369 --> 378
+    line [370, 371, 372, 373, 374, 375, 376, 377]
 ```
 
-2026-11-30 370 → 2026-12-29 376（+6）
+2026-12-01 370 → 2026-12-30 377（+7）
 
 
 ---

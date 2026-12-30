@@ -1,6 +1,6 @@
 # couchbase-examples/rag-demo
 
-⭐ 26 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/couchbase-examples/rag-demo) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 Couchbase 向量检索的 PDF 对话 RAG 演示应用**
 
@@ -11,7 +11,7 @@ Streamlit 演示应用：上传 PDF 后在聊天框提问，用 Couchbase 向量
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

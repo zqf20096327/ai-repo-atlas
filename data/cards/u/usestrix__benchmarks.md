@@ -1,6 +1,6 @@
 # usestrix/benchmarks
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/usestrix/benchmarks) · [官网](https://strix.ai) · 组织维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/usestrix/benchmarks) · [官网](https://strix.ai) · 组织维护
 
 **Strix 安全 agent 的基准评测框架**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "usestrix/benchmarks 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-17", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 24 --> 29
-    line [25, 26, 27, 28, 28]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-17", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 24 --> 30
+    line [25, 26, 27, 28, 29]
 ```
 
-2026-11-30 25 → 2026-12-29 28（+3）
+2026-12-01 25 → 2026-12-30 29（+4）
 
 
 ---

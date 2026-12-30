@@ -1,6 +1,6 @@
 # visitantexbox64-byte/cursor-pro-subscription-guide
 
-⭐ 106 · 推送 2026-11-03 · [GitHub](https://github.com/visitantexbox64-byte/cursor-pro-subscription-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 107 · 推送 2026-11-03 · [GitHub](https://github.com/visitantexbox64-byte/cursor-pro-subscription-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教用户用 CoreGold 虚拟卡订阅 Cursor Pro/Business 的图文教程**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "visitantexbox64-byte/cursor-pro-subscription-guide 星数(近 13 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-30"]
     y-axis "stars" 104 --> 133
-    line [116, 117, 118, 119, 126, 131, 128, 126, 121, 120, 107, 106, 106]
+    line [116, 117, 118, 119, 126, 131, 128, 126, 121, 120, 107, 106, 107]
 ```
 
-2026-11-30 116 → 2026-12-29 106（-10）
+2026-12-01 116 → 2026-12-30 107（-9）
 
 
 ---

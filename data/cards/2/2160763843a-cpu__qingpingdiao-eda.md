@@ -1,6 +1,6 @@
 # 2160763843a-cpu/qingpingdiao-eda
 
-⭐ 3 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/2160763843a-cpu/qingpingdiao-eda) · [官网](https://jlc-ext.com/item/mxhyc/jlceda-qingpingdiao) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/2160763843a-cpu/qingpingdiao-eda) · [官网](https://jlc-ext.com/item/mxhyc/jlceda-qingpingdiao) · 个人维护 · 中文 README
 
 **面向嘉立创EDA用户的AI电路仿真与参数调优Agent**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "2160763843a-cpu/qingpingdiao-eda 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-29 3（+0）
+2026-12-23 3 → 2026-12-30 3（+0）
 
 
 ---

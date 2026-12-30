@@ -1,6 +1,6 @@
 # RattyDAVE/docker-jupyterhub
 
-⭐ 20 · Python · 推送 2026-10-30 · [GitHub](https://github.com/RattyDAVE/docker-jupyterhub) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多用户 JupyterHub Docker 镜像：预装 C++/Java/Python/TensorFlow 等多语言环境**
 

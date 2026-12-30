@@ -1,6 +1,6 @@
 # roandejager/Hillock
 
-⭐ 326 · Python · AGPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/roandejager/Hillock) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地运行的神经符号记忆引擎，为离线 LLM 提供事实门控**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

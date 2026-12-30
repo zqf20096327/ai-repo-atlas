@@ -1,6 +1,6 @@
 # aliasgharebrahimi/MNISTVision
 
-⭐ 96 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/aliasgharebrahimi/MNISTVision) · 个人维护
+⭐ 97 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/aliasgharebrahimi/MNISTVision) · 个人维护
 
 **轻量级 MNIST 手写数字识别模型项目（PyTorch）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aliasgharebrahimi/MNISTVision 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-10", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 94 --> 97
-    line [95, 96, 95, 96, 96]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 94 --> 98
+    line [95, 96, 95, 96, 97]
 ```
 
-2026-11-30 95 → 2026-12-29 96（+1）
+2026-12-01 95 → 2026-12-30 97（+2）
 
 
 ---

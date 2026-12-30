@@ -1,6 +1,6 @@
 # deepseek-ai/DualPipe
 
-⭐ 3,051 · Python · MIT · 推送 2026-01-14 · [GitHub](https://github.com/deepseek-ai/DualPipe) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向 DeepSeek V3/R1 训练的双向流水线并行算法**
 
@@ -11,7 +11,7 @@ DeepSeek-AI 发布的流水线并行算法实现，用于大模型训练中计�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

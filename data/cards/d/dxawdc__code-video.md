@@ -1,6 +1,6 @@
 # dxawdc/code-video
 
-⭐ 16 · JavaScript · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/dxawdc/code-video) · [官网](https://github.com/dxawdc/code-video) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/dxawdc/code-video) · [官网](https://github.com/dxawdc/code-video) · 个人维护 · 中文 README
 
 **给 AI Agent 的代码做视频技能与 film CLI，一键出片**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dxawdc/code-video 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 10 --> 17
-    line [11, 13, 14, 15, 16, 16]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 10 --> 18
+    line [11, 13, 14, 15, 16, 17]
 ```
 
-2026-11-30 11 → 2026-12-29 16（+5）
+2026-12-01 11 → 2026-12-30 17（+6）
 
 
 ---

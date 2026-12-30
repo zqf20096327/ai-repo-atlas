@@ -1,6 +1,6 @@
 # opencodeiiita/Alum-X-Backend
 
-⭐ 14 · Java · 推送 2026-01-31 · [GitHub](https://github.com/opencodeiiita/Alum-X-Backend) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **校友导师制社交平台 AlumX 的 Spring Boot 后端**
 

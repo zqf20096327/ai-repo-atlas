@@ -1,6 +1,6 @@
 # Nugwa628/d2rAI-toolkit
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Nugwa628/d2rAI-toolkit) · 个人维护
 
 **用 AI agent 构建与移植 D2R 引擎级模组的工具包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Nugwa628/d2rAI-toolkit 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-13"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-11-15", "2026-12-30"]
+    y-axis "stars" 6 --> 11
+    line [7, 10]
 ```
 
-2026-11-14 7 → 2026-12-13 7（+0）
+2026-11-15 7 → 2026-12-30 10（+3）
 
 
 ---

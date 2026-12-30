@@ -1,6 +1,6 @@
 # jina-ai/embedding-fingerprints
 
-⭐ 23 · Python · 推送 2026-03-07 · [GitHub](https://github.com/jina-ai/embedding-fingerprints) · [官网](https://embedding-inversion-demo.jina.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **识别嵌入向量来自哪个嵌入模型的分类工具**
 

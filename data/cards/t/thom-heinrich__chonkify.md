@@ -1,6 +1,6 @@
 # thom-heinrich/chonkify
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-03-26 · [GitHub](https://github.com/thom-heinrich/chonkify) · 个人维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-03-26 · [GitHub](https://github.com/thom-heinrich/chonkify) · 个人维护
 
 **面向 RAG 与 agent 管线的抽取式文档压缩工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thom-heinrich/chonkify 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-30 22（+1）
 
 
 ---

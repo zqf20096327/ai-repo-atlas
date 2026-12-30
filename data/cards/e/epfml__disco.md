@@ -1,6 +1,6 @@
 # epfml/disco
 
-⭐ 195 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/epfml/disco) · [官网](https://discolab.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让非技术用户在浏览器里协作训练模型、不共享原始数据**
 
@@ -11,7 +11,7 @@ DISCO 是一个免代码、免安装的浏览器平台，基于联邦学习与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

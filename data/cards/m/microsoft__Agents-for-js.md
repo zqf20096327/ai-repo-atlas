@@ -1,6 +1,6 @@
 # microsoft/Agents-for-js
 
-⭐ 91 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/Agents-for-js) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **M365 Agent SDK for JavaScript：为开发者构建多渠道企业级 Agent**
 
@@ -11,7 +11,7 @@ Microsoft 365 Agent SDK 的 JavaScript/TypeScript 实现，提供一系列 NPM �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Coolhand-Labs/coolhand-ruby
 
-⭐ 12 · Ruby · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Coolhand-Labs/coolhand-ruby) · [官网](https://coolhandlabs.com) · 组织维护
+⭐ 12 · Ruby · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Coolhand-Labs/coolhand-ruby) · [官网](https://coolhandlabs.com) · 组织维护
 
 **为 Ruby 应用自动记录并分析 LLM API 调用的监控 SDK**
 
@@ -46,12 +46,12 @@ Coolhand 的 Ruby SDK，通过拦截应用发出的 LLM API HTTP 请求（OpenAI
 ```mermaid
 xychart-beta
     title "Coolhand-Labs/coolhand-ruby 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-30"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

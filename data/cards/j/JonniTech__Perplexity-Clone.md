@@ -1,6 +1,6 @@
 # JonniTech/Perplexity-Clone
 
-⭐ 13 · TypeScript · 推送 2026-01-30 · [GitHub](https://github.com/JonniTech/Perplexity-Clone) · [官网](https://perplexityclone-zeta.vercel.app) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **复刻 Perplexity 界面的 Web 搜索问答应用（RAG）**
 

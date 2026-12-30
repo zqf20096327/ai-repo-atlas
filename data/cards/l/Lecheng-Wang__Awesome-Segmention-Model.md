@@ -1,6 +1,6 @@
 # Lecheng-Wang/Awesome-Segmention-Model
 
-⭐ 10 · Python · 推送 2026-01-28 · [GitHub](https://github.com/Lecheng-Wang/Awesome-Segmention-Model) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向分割任务研究者的14种语义分割模型统一训练框架**
 

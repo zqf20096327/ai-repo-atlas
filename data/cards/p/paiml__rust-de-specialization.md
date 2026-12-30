@@ -1,6 +1,6 @@
 # paiml/rust-de-specialization
 
-⭐ 14 · Makefile · MIT · 推送 2026-12-02 · [GitHub](https://github.com/paiml/rust-de-specialization) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Rust 数据工程 Coursera 专项课程目录（31 门，含配套代码）**
 
@@ -11,7 +11,7 @@ Pragmatic AI Labs 维护的 Rust 数据工程教学仓库：编目 31 门已上�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

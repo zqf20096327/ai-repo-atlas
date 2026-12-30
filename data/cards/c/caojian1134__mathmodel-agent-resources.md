@@ -1,6 +1,6 @@
 # caojian1134/mathmodel-agent-resources
 
-⭐ 10 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/caojian1134/mathmodel-agent-resources) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **数学建模 AI agent/技能/工具的分类目录（32 个项目）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

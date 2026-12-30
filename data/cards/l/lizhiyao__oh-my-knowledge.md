@@ -1,6 +1,6 @@
 # lizhiyao/oh-my-knowledge
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lizhiyao/oh-my-knowledge) · [官网](https://oh-my-knowledge.pages.dev) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/lizhiyao/oh-my-knowledge) · [官网](https://oh-my-knowledge.pages.dev) · 个人维护 · 中文 README
 
 **面向 agent 用户的知识管理与评估框架**
 
@@ -46,12 +46,12 @@ OMK 是一个以 CLI 与 Studio（本地 Web 界面）形式提供的知识工�
 ```mermaid
 xychart-beta
     title "lizhiyao/oh-my-knowledge 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-30 26 → 2026-12-29 27（+1）
+2026-12-01 26 → 2026-12-30 27（+1）
 
 
 ---

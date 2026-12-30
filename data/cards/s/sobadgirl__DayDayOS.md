@@ -1,6 +1,6 @@
 # sobadgirl/DayDayOS
 
-⭐ 7 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/sobadgirl/DayDayOS) · [官网](https://daydayos.ai) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/sobadgirl/DayDayOS) · [官网](https://daydayos.ai) · 个人维护 · 中文 README
 
 **为 Hermes Agent 打造的日常工作台客户端（Web/插件）**
 
@@ -45,12 +45,12 @@ DayDayOS 是 Nous Research 开源的 Hermes Agent 的客户端插件，以 Herme
 ```mermaid
 xychart-beta
     title "sobadgirl/DayDayOS 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-12", "2026-12-30"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-12 7 → 2026-12-29 7（+0）
+2026-12-12 7 → 2026-12-30 7（+0）
 
 
 ---

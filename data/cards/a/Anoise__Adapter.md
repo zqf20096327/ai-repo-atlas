@@ -1,6 +1,6 @@
 # Anoise/Adapter
 
-⭐ 12 · Jupyter Notebook · 推送 2026-04-14 · [GitHub](https://github.com/Anoise/Adapter) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **后处理式时间序列预测适配器：冻结原模型即可增强已部署预测器**
 

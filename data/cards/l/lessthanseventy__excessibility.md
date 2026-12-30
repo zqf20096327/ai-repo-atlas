@@ -1,6 +1,6 @@
 # lessthanseventy/excessibility
 
-⭐ 43 · Elixir · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lessthanseventy/excessibility) · [官网](https://hexdocs.pm/excessibility) · 个人维护
+⭐ 45 · Elixir · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lessthanseventy/excessibility) · [官网](https://hexdocs.pm/excessibility) · 个人维护
 
 **Phoenix LiveView 无障碍快照测试库，支持 AI 调试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lessthanseventy/excessibility 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 42 --> 44
-    line [43, 43]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 42 --> 46
+    line [43, 45]
 ```
 
-2026-11-30 43 → 2026-12-29 43（+0）
+2026-12-01 43 → 2026-12-30 45（+2）
 
 
 ---

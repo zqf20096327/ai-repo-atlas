@@ -1,6 +1,6 @@
 # gmortuza/machine-learning-scratch
 
-⭐ 18 · Jupyter Notebook · 推送 2026-01-04 · [GitHub](https://github.com/gmortuza/machine-learning-scratch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从零实现主流机器学习算法的教学型代码库**
 

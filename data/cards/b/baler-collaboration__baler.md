@@ -1,6 +1,6 @@
 # baler-collaboration/baler
 
-⭐ 43 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/baler-collaboration/baler) · [官网](https://github.com/baler-collaboration/baler.github.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于机器学习自编码器的科学数据压缩工具**
 
@@ -11,7 +11,7 @@ Baler 用于测试以机器学习自编码器压缩不同类型科学数据的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

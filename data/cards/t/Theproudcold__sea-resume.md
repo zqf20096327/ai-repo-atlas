@@ -1,6 +1,6 @@
 # Theproudcold/sea-resume
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Theproudcold/sea-resume) · [官网](https://blog.hypoy.cn/sea-resume/) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Theproudcold/sea-resume) · [官网](https://blog.hypoy.cn/sea-resume/) · 个人维护 · 中文 README
 
 **面向求职者的纯前端简历工作台：版本管理与 AI 优化**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Theproudcold/sea-resume 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 17 --> 23
-    line [18, 19, 20, 21, 20, 21, 22, 22]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 17 --> 24
+    line [18, 19, 20, 21, 20, 21, 22, 23]
 ```
 
-2026-11-30 18 → 2026-12-29 22（+4）
+2026-12-01 18 → 2026-12-30 23（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # hendersontrent/theft
 
-⭐ 47 · R · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/hendersontrent/theft) · [官网](https://hendersontrent.github.io/theft/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **时间序列特征提取的 R 统一接口库，聚合约 6000 个特征**
 
@@ -11,7 +11,7 @@ R 包，为时间序列特征提取提供单一一致接口：从 6 个既有 R/
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

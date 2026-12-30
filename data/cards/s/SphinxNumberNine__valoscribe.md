@@ -1,6 +1,6 @@
 # SphinxNumberNine/valoscribe
 
-⭐ 22 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/SphinxNumberNine/valoscribe) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用计算机视觉与 OCR 从 Valorant 比赛视频提取结构化事件与选手状态**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

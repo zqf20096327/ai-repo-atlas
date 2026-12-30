@@ -1,6 +1,6 @@
 # anthropics/anthropic-cli
 
-⭐ 798 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/anthropic-cli) · [官网](https://platform.claude.com/docs/en/api/sdks/cli) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Claude 平台官方 CLI，在终端发送消息并管理 agents/sessions**
 
@@ -11,7 +11,7 @@ ant 是 Claude Platform 的官方命令行工具，把 Claude API 放入终端�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

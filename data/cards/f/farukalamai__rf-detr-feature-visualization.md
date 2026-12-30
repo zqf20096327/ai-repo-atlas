@@ -1,6 +1,6 @@
 # farukalamai/rf-detr-feature-visualization
 
-⭐ 14 · Python · 推送 2026-07-10 · [GitHub](https://github.com/farukalamai/rf-detr-feature-visualization) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **可视化 RF-DETR 主干网络推理时特征图的脚本工具**
 

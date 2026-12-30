@@ -1,6 +1,6 @@
 # praneethreddyganta/Multilingual_News_Classifier
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/praneethreddyganta/Multilingual_News_Classifier) · [官网](https://huggingface.co/spaces/Jaykumardas/Multilingual_News_Classifier) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **对印度语言新闻标题直接分类的 XLM-RoBERTa 系统（10 类）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

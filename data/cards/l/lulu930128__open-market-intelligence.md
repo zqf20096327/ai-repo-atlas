@@ -1,6 +1,6 @@
 # lulu930128/open-market-intelligence
 
-⭐ 63 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/lulu930128/open-market-intelligence) · 个人维护 · 中文 README
+⭐ 63 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/lulu930128/open-market-intelligence) · 个人维护 · 中文 README
 
 **本地优先的台湾/美股证据型投资研究工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lulu930128/open-market-intelligence 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-30 63 → 2026-12-29 63（+0）
+2026-12-01 63 → 2026-12-30 63（+0）
 
 
 ---

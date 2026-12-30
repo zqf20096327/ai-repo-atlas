@@ -1,6 +1,6 @@
 # enkhbold470/bci-mcp
 
-⭐ 27 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/enkhbold470/bci-mcp) · [官网](https://enkhbold470.github.io/bci-mcp/) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/enkhbold470/bci-mcp) · [官网](https://enkhbold470.github.io/bci-mcp/) · 个人维护
 
 **把 EEG 脑电状态接入 Claude 与 MCP 客户端的服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "enkhbold470/bci-mcp 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-19", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-19", "2026-12-22", "2026-12-30"]
     y-axis "stars" 22 --> 28
     line [23, 25, 26, 27, 27]
 ```
 
-2026-11-30 23 → 2026-12-29 27（+4）
+2026-12-01 23 → 2026-12-30 27（+4）
 
 
 ---

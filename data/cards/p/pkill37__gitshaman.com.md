@@ -1,6 +1,6 @@
 # pkill37/gitshaman.com
 
-⭐ 80 · TypeScript · 推送 2026-12-26 · [GitHub](https://github.com/pkill37/gitshaman.com) · [官网](https://gitshaman.com) · 个人维护
+⭐ 80 · TypeScript · 推送 2026-12-28 · [GitHub](https://github.com/pkill37/gitshaman.com) · [官网](https://gitshaman.com) · 个人维护
 
 **给开发者的语义代码导航与索引检索工具（网站+CLI+浏览器扩展）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pkill37/gitshaman.com 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-12", "2026-12-30"]
     y-axis "stars" 77 --> 81
     line [78, 79, 80, 80]
 ```
 
-2026-11-30 78 → 2026-12-29 80（+2）
+2026-12-01 78 → 2026-12-30 80（+2）
 
 
 ---

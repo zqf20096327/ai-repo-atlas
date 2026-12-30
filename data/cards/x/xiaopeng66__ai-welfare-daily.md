@@ -1,6 +1,6 @@
 # xiaopeng66/ai-welfare-daily
 
-⭐ 10 · Python · 推送 2026-12-27 · [GitHub](https://github.com/xiaopeng66/ai-welfare-daily) · [官网](https://xiaopeng66.github.io/ai-welfare-daily/) · 个人维护 · 中文 README
+⭐ 10 · Python · 推送 2026-12-29 · [GitHub](https://github.com/xiaopeng66/ai-welfare-daily) · [官网](https://xiaopeng66.github.io/ai-welfare-daily/) · 个人维护 · 中文 README
 
 **聚合五个中文论坛 AI 中转站/公益站福利帖的每日静态页面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xiaopeng66/ai-welfare-daily 星数(近 6 点)"
-    x-axis ["2026-10-18", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-10-18", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-28", "2026-12-30"]
     y-axis "stars" 3 --> 11
     line [4, 5, 4, 5, 10, 10]
 ```
 
-2026-10-18 4 → 2026-12-29 10（+6）
+2026-10-18 4 → 2026-12-30 10（+6）
 
 
 ---

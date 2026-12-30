@@ -1,6 +1,6 @@
 # johnzfitch/human-interface-markdown
 
-⭐ 21 · 推送 2026-03-27 · [GitHub](https://github.com/johnzfitch/human-interface-markdown) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Apple 人机界面指南历史档案库：35 份文档的 LLM 就绪化数据集**
 

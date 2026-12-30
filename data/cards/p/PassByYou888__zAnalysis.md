@@ -1,6 +1,6 @@
 # PassByYou888/zAnalysis
 
-⭐ 64 · Pascal · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/PassByYou888/zAnalysis) · [官网](https://zpascal.net/capability/vision-gauge.html) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **纯 Pascal 科学计算库：数据分析、渲染引擎与统计学习**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | GPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

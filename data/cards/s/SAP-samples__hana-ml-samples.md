@@ -1,6 +1,6 @@
 # SAP-samples/hana-ml-samples
 
-⭐ 117 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/SAP-samples/hana-ml-samples) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **SAP HANA 预测与机器学习场景的示例代码集（教学用）**
 
@@ -11,7 +11,7 @@ SAP 官方提供的教学性示例代码仓库，覆盖 SAP HANA 预测分析与
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

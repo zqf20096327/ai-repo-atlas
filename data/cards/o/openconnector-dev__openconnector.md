@@ -1,6 +1,6 @@
 # openconnector-dev/openconnector
 
-⭐ 40 · AGPL-3.0 · 推送 2026-10-13 · [GitHub](https://github.com/openconnector-dev/openconnector) · [官网](https://openconnector.dev) · 组织维护
+⭐ 41 · AGPL-3.0 · 推送 2026-10-13 · [GitHub](https://github.com/openconnector-dev/openconnector) · [官网](https://openconnector.dev) · 组织维护
 
 **面向 AI agent 的自托管连接器平台（源码待发布）**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "openconnector-dev/openconnector 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 31 --> 41
-    line [32, 34, 36, 37, 38, 39, 40, 40]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 31 --> 42
+    line [32, 34, 36, 37, 38, 39, 40, 41]
 ```
 
-2026-11-30 32 → 2026-12-29 40（+8）
+2026-12-01 32 → 2026-12-30 41（+9）
 
 
 ---

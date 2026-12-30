@@ -1,6 +1,6 @@
 # datastax/jvector
 
-⭐ 1,761 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/datastax/jvector) · [官网](https://datastax.github.io/jvector/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Java 语言的近似最近邻向量搜索库，构建可增量更新的图索引**
 
@@ -11,7 +11,7 @@ JVector 是 Datastax 维护的 Java 库，用于近似最近邻（ANN）向量�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

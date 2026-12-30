@@ -1,6 +1,6 @@
 # OVVO-Financial/NNS
 
-⭐ 117 · HTML · 推送 2026-12-27 · [GitHub](https://github.com/OVVO-Financial/NNS) · [官网](https://github.com/OVVO-Financial/NNS/blob/NNS-Beta-Version/examples/index.md) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于部分矩的非线性非参数统计 R 包**
 

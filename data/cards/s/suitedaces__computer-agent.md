@@ -1,6 +1,6 @@
 # suitedaces/computer-agent
 
-⭐ 723 · Rust · NOASSERTION · 推送 2026-08-13 · [GitHub](https://github.com/suitedaces/computer-agent) · 个人维护
+⭐ 724 · Rust · NOASSERTION · 推送 2026-08-13 · [GitHub](https://github.com/suitedaces/computer-agent) · 个人维护
 
 **本地桌面 AI agent：用自然语言指令控制终端、浏览器与键鼠**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "suitedaces/computer-agent 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-20", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 715 --> 724
-    line [717, 716, 717, 718, 719, 722, 723, 723]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-20", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 715 --> 725
+    line [717, 716, 717, 718, 719, 722, 723, 724]
 ```
 
-2026-11-30 717 → 2026-12-29 723（+6）
+2026-12-01 717 → 2026-12-30 724（+7）
 
 
 ---

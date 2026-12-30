@@ -1,6 +1,6 @@
 # ADGEfficiency/ml-resources
 
-⭐ 13 · 推送 2026-10-03 · [GitHub](https://github.com/ADGEfficiency/ml-resources) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人维护的机器学习学习资源清单（书籍/论文/社区）**
 

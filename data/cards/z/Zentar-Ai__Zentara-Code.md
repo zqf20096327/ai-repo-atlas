@@ -1,6 +1,6 @@
 # Zentar-Ai/Zentara-Code
 
-⭐ 83 · TypeScript · Apache-2.0 · 推送 2026-03-17 · [GitHub](https://github.com/Zentar-Ai/Zentara-Code) · [官网](https://zentar.ai) · 组织维护
+⭐ 84 · TypeScript · Apache-2.0 · 推送 2026-03-17 · [GitHub](https://github.com/Zentar-Ai/Zentara-Code) · [官网](https://zentar.ai) · 组织维护
 
 **VS Code 的 AI 编码助手扩展：聊天驱动改码与运行时调试**
 
@@ -46,12 +46,12 @@ Zentara Code 是一个 VS Code 扩展，把聊天指令转化为代码库变更�
 ```mermaid
 xychart-beta
     title "Zentar-Ai/Zentara-Code 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 82 --> 84
-    line [83, 83]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 82 --> 85
+    line [83, 84]
 ```
 
-2026-11-30 83 → 2026-12-29 83（+0）
+2026-12-01 83 → 2026-12-30 84（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # hamzashafiq28/CardioState-Jepa
 
-⭐ 16 · Python · 推送 2026-12-02 · [GitHub](https://github.com/hamzashafiq28/CardioState-Jepa) · [官网](https://hamzashafiq28.github.io/projects/cardiostate-jepa/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向心血管研究者的 ECG/PPG/PCG 多模态自监督基础模型**
 

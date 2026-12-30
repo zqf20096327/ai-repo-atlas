@@ -1,6 +1,6 @@
 # anqimouty907-byte/groq-cloud-batch-lpu-billing
 
-⭐ 106 · 推送 2026-11-06 · [GitHub](https://github.com/anqimouty907-byte/groq-cloud-batch-lpu-billing) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 107 · 推送 2026-11-06 · [GitHub](https://github.com/anqimouty907-byte/groq-cloud-batch-lpu-billing) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **推广 CoreGold 虚拟卡为 Groq Cloud API 充值扣款的服务页**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "anqimouty907-byte/groq-cloud-batch-lpu-billing 星数(近 12 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-30"]
     y-axis "stars" 104 --> 133
-    line [115, 117, 118, 125, 131, 128, 126, 121, 120, 107, 106, 106]
+    line [115, 117, 118, 125, 131, 128, 126, 121, 120, 107, 106, 107]
 ```
 
-2026-11-30 115 → 2026-12-29 106（-9）
+2026-12-01 115 → 2026-12-30 107（-8）
 
 
 ---

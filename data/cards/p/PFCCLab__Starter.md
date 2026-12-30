@@ -1,6 +1,6 @@
 # PFCCLab/Starter
 
-⭐ 17 · 推送 2026-03-10 · [GitHub](https://github.com/PFCCLab/Starter) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **飞桨启航计划集训营的周报与资料管理仓库**
 

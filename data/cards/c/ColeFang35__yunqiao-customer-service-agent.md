@@ -1,6 +1,6 @@
 # ColeFang35/yunqiao-customer-service-agent
 
-⭐ 21 · Python · 推送 2026-09-15 · [GitHub](https://github.com/ColeFang35/yunqiao-customer-service-agent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于 AgentScope 的电商智能客服 Agent，17 个工具全链路**
 

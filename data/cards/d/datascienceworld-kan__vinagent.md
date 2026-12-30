@@ -1,6 +1,6 @@
 # datascienceworld-kan/vinagent
 
-⭐ 82 · Jupyter Notebook · MIT · 推送 2026-12-20 · [GitHub](https://github.com/datascienceworld-kan/vinagent) · [官网](https://datascienceworld-kan.github.io/vinagent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **构建智能 Agent 助手的 Python 库：工具注册、记忆与可观测性**
 
@@ -11,7 +11,7 @@ Vinagent 是用于构建 Agent 助手的 Python 库，提供三类工具注册�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

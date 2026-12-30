@@ -1,6 +1,6 @@
 # HKUST-Aerial-Robotics/FC-Family
 
-⭐ 14 · 推送 2026-08-29 · [GitHub](https://github.com/HKUST-Aerial-Robotics/FC-Family) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **无人机主动感知与空中操作系列研究项目合集**
 

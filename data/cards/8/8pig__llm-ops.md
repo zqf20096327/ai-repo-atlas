@@ -1,6 +1,6 @@
 # 8pig/llm-ops
 
-⭐ 13 · Python · 推送 2026-11-28 · [GitHub](https://github.com/8pig/llm-ops) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向开发者的 AI 应用可视化编排开发平台（Agent/工作流/RAG）**
 

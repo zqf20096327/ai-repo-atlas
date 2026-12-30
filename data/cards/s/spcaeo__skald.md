@@ -1,6 +1,6 @@
 # spcaeo/skald
 
-⭐ 37 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/spcaeo/skald) · [官网](https://skaldanalytics.com) · 组织维护
+⭐ 38 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/spcaeo/skald) · [官网](https://skaldanalytics.com) · 组织维护
 
 **自托管网站分析：从服务器访问日志统计真人、AI 助手与爬虫流量**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "spcaeo/skald 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 30 --> 38
-    line [31, 33, 34, 36, 37, 37]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 30 --> 39
+    line [31, 33, 34, 36, 37, 38]
 ```
 
-2026-11-30 31 → 2026-12-29 37（+6）
+2026-12-01 31 → 2026-12-30 38（+7）
 
 
 ---

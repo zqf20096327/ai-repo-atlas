@@ -1,6 +1,6 @@
 # nanojudge/nanojudge
 
-⭐ 30 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nanojudge/nanojudge) · [官网](https://nanojudge.ai/) · 个人维护
+⭐ 29 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nanojudge/nanojudge) · [官网](https://nanojudge.ai/) · 个人维护
 
 **用 LLM 作裁判对任意列表按自定义标准打分排序的 CLI 工具**
 
@@ -46,12 +46,12 @@ NanoJudge 是一个 Rust 编写的排序引擎：用户给出评判标准（如"
 ```mermaid
 xychart-beta
     title "nanojudge/nanojudge 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 28 --> 31
+    line [30, 29]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-30 29（-1）
 
 
 ---

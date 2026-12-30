@@ -1,6 +1,6 @@
 # shihabcodes/Cogniflow_AI
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/shihabcodes/Cogniflow_AI) · [官网](https://cogniflow-ai-eight.vercel.app) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/shihabcodes/Cogniflow_AI) · [官网](https://cogniflow-ai-eight.vercel.app) · 个人维护
 
 **浏览器内 RAG 应用：对视频/播客/PDF 提问并给出带引用的回答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shihabcodes/Cogniflow_AI 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-30 27（+0）
 
 
 ---

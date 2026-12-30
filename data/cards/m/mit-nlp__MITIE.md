@@ -1,6 +1,6 @@
 # mit-nlp/MITIE
 
-⭐ 2,959 · C++ · 推送 2026-12-17 · [GitHub](https://github.com/mit-nlp/MITIE) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **免费商用（含商业用途）的命名实体识别与关系检测 C++ 库**
 

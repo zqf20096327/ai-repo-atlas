@@ -1,6 +1,6 @@
 # prism-oncology/omni
 
-⭐ 16 · Python · 推送 2026-10-19 · [GitHub](https://github.com/prism-oncology/omni) · [官网](https://sofiene-boutaj.github.io/omni/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **数字病理多教师蒸馏视觉编码器（10 个病理基础模型合一）**
 

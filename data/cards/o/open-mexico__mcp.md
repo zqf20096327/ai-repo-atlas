@@ -1,6 +1,6 @@
 # open-mexico/mcp
 
-⭐ 18 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/open-mexico/mcp) · [官网](https://mcp.open-mexico.com) · 组织维护
+⭐ 19 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/open-mexico/mcp) · [官网](https://mcp.open-mexico.com) · 组织维护
 
 **统一 MCP 服务器：让 AI 助手查询墨西哥公开数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "open-mexico/mcp 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 8 --> 19
-    line [9, 14, 15, 17, 18, 18]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 8 --> 20
+    line [9, 14, 15, 17, 18, 19]
 ```
 
-2026-12-23 9 → 2026-12-29 18（+9）
+2026-12-23 9 → 2026-12-30 19（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # NanoFlow-io/clawdboss-upgrade
 
-⭐ 46 · Shell · 推送 2026-03-11 · [GitHub](https://github.com/NanoFlow-io/clawdboss-upgrade) · [官网](https://github.com/NanoFlow-io/clawdboss) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **已有 OpenClaw 安装的非破坏性升级脚本**
 

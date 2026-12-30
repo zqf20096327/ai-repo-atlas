@@ -1,6 +1,6 @@
 # dylantarre/taste-test
 
-⭐ 31 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dylantarre/taste-test) · [官网](https://dylantarre.github.io/taste-test/) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/dylantarre/taste-test) · [官网](https://dylantarre.github.io/taste-test/) · 个人维护
 
 **给编码 agent 并排试跑多个设计技能的策展库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dylantarre/taste-test 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 16 --> 32
-    line [17, 18, 26, 27, 31, 31]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 16 --> 35
+    line [17, 18, 26, 27, 31, 34]
 ```
 
-2026-12-24 17 → 2026-12-29 31（+14）
+2026-12-24 17 → 2026-12-30 34（+17）
 
 
 ---

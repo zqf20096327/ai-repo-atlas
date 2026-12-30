@@ -1,6 +1,6 @@
 # ashishpatel26/Agent-harness-using-Agno
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-11-19 · [GitHub](https://github.com/ashishpatel26/Agent-harness-using-Agno) · 个人维护
 
 **用 Agno+本地 Ollama 分层教学构建 agent 工程能力的示例集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ashishpatel26/Agent-harness-using-Agno 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-11"]
-    y-axis "stars" 6 --> 9
-    line [7, 8, 8]
+    x-axis ["2026-11-13", "2026-11-20", "2026-12-30"]
+    y-axis "stars" 6 --> 11
+    line [7, 8, 10]
 ```
 
-2026-11-12 7 → 2026-12-11 8（+1）
+2026-11-13 7 → 2026-12-30 10（+3）
 
 
 ---

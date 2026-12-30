@@ -1,6 +1,6 @@
 # Hy4ri/antigravity-flake
 
-⭐ 14 · Nix · 推送 2026-12-26 · [GitHub](https://github.com/Hy4ri/antigravity-flake) · [官网](https://antigravity.google/) · 个人维护
+⭐ 14 · Nix · 推送 2026-12-29 · [GitHub](https://github.com/Hy4ri/antigravity-flake) · [官网](https://antigravity.google/) · 个人维护
 
 **在 Nix 系统上安装 Google Antigravity CLI/Hub/IDE/SDK 的 flake**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hy4ri/antigravity-flake 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-19", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-19", "2026-12-26", "2026-12-30"]
     y-axis "stars" 10 --> 15
     line [11, 12, 13, 14, 14]
 ```
 
-2026-11-30 11 → 2026-12-29 14（+3）
+2026-12-01 11 → 2026-12-30 14（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # rexleimo/aios
 
-⭐ 64 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rexleimo/aios) · [官网](https://cli.rexai.top/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 AI 编码 agent 加跨会话记忆与多 agent 协调的本地控制层**
 
@@ -11,7 +11,7 @@ AIOS 是本地运行的 agent 控制平面，构建在用户已有的编码 CLI�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

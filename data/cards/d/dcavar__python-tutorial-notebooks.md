@@ -1,6 +1,6 @@
 # dcavar/python-tutorial-notebooks
 
-⭐ 165 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/dcavar/python-tutorial-notebooks) · [官网](http://damir.cavar.me/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向计算语言学课程的 Python/NLP/ML/AI 教程笔记本集**
 
@@ -11,7 +11,7 @@ Damir Cavar 自 2016 年起在印第安纳大学计算语言学、NLP、ML、AI 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

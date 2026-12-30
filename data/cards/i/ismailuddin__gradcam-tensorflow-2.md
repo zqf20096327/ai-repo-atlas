@@ -1,6 +1,6 @@
 # ismailuddin/gradcam-tensorflow-2
 
-⭐ 48 · Python · 推送 2026-02-21 · [GitHub](https://github.com/ismailuddin/gradcam-tensorflow-2) · [官网](https://ismailuddin.github.io/gradcam-tensorflow-2/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **TensorFlow 2.X 的 Grad-CAM 实现：生成热力图解释模型**
 

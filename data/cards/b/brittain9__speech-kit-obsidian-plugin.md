@@ -1,6 +1,6 @@
 # brittain9/speech-kit-obsidian-plugin
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/brittain9/speech-kit-obsidian-plugin) · [官网](https://obsidian.md/plugins?id=local-dictation) · 个人维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/brittain9/speech-kit-obsidian-plugin) · [官网](https://obsidian.md/plugins?id=local-dictation) · 个人维护
 
 **为 Obsidian 用户提供本地离线的语音转写、翻译与朗读工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "brittain9/speech-kit-obsidian-plugin 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-15", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-15", "2026-12-18", "2026-12-30"]
     y-axis "stars" 32 --> 38
     line [33, 34, 35, 36, 37, 37]
 ```
 
-2026-11-30 33 → 2026-12-29 37（+4）
+2026-12-01 33 → 2026-12-30 37（+4）
 
 
 ---

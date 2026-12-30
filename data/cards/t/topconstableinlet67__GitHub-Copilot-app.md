@@ -46,12 +46,12 @@ GitHub 官方的 agent 桌面应用：面向开发者在一个控制中心内查
 ```mermaid
 xychart-beta
     title "topconstableinlet67/GitHub-Copilot-app 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 214 --> 216
     line [215, 215]
 ```
 
-2026-11-30 215 → 2026-12-29 215（+0）
+2026-12-01 215 → 2026-12-30 215（+0）
 
 
 ---

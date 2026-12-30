@@ -1,6 +1,6 @@
 # kkyuhun94/dalda
 
-⭐ 33 · Python · 推送 2026-02-06 · [GitHub](https://github.com/kkyuhun94/dalda) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 LLM 与扩散模型生成合成数据的训练增强框架**
 

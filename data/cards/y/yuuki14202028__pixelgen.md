@@ -1,6 +1,6 @@
 # yuuki14202028/pixelgen
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-08-23 · [GitHub](https://github.com/yuuki14202028/pixelgen) · [官网](https://huggingface.co/spaces/yuuki14202028/minecraft-item-16px-demo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从文本提示生成真实 16×16 Minecraft 模组物品贴图的微调模型与工具链**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

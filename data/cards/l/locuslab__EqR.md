@@ -1,6 +1,6 @@
 # locuslab/EqR
 
-⭐ 62 · Python · Apache-2.0 · 推送 2026-09-14 · [GitHub](https://github.com/locuslab/EqR) · [官网](https://x.com/huskydogewoof/status/2057641657580064941?s=20) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ICML 2026 论文代码：用吸引子动力学训练均衡推理模型解 Sudoku 与 Maze**
 
@@ -11,7 +11,7 @@ CMU 研究者发布的 EqR（Equilibrium Reasoners）官方复现代码，配套
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

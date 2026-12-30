@@ -1,6 +1,6 @@
 # KarelPeeters/Kyanite
 
-⭐ 74 · Rust · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/KarelPeeters/Kyanite) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Rust 神经网络推理库：运行 ONNX 模型于 CPU 或 Nvidia GPU**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

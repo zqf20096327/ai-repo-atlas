@@ -1,6 +1,6 @@
 # chroma-core/package-search
 
-⭐ 56 · 推送 2026-11-27 · [GitHub](https://github.com/chroma-core/package-search) · [官网](https://trychroma.com/package-search) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Chroma 索引的公开代码包策展清单，供 MCP 代码检索**
 

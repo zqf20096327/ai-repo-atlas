@@ -1,6 +1,6 @@
 # hwdsl2/self-hosted-ai-stack
 
-⭐ 185 · Shell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hwdsl2/self-hosted-ai-stack) · [官网](https://selfhostedaistack.com) · 个人维护
+⭐ 186 · Shell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hwdsl2/self-hosted-ai-stack) · [官网](https://selfhostedaistack.com) · 个人维护
 
 **Docker Compose 一键部署本地 AI 服务栈（LLM/语音/文档/MCP）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hwdsl2/self-hosted-ai-stack 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-13", "2026-12-29"]
-    y-axis "stars" 180 --> 186
-    line [181, 182, 183, 184, 185, 185]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-13", "2026-12-30"]
+    y-axis "stars" 180 --> 187
+    line [181, 182, 183, 184, 185, 186]
 ```
 
-2026-11-30 181 → 2026-12-29 185（+4）
+2026-12-01 181 → 2026-12-30 186（+5）
 
 
 ---

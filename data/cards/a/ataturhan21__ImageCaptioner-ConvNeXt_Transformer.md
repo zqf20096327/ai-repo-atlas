@@ -1,6 +1,6 @@
 # ataturhan21/ImageCaptioner-ConvNeXt_Transformer
 
-⭐ 24 · Jupyter Notebook · 推送 2026-12-23 · [GitHub](https://github.com/ataturhan21/ImageCaptioner-ConvNeXt_Transformer) · [官网](https://ataturhan21.github.io/ImageCaptioner-ConvNeXt_Transformer/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **研究笔记本：ConvNeXt 编码器+Transformer 解码器生成图像描述**
 

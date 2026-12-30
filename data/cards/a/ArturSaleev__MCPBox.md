@@ -1,6 +1,6 @@
 # ArturSaleev/MCPBox
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ArturSaleev/MCPBox) · 个人维护
+⭐ 10 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/ArturSaleev/MCPBox) · 个人维护
 
 **个人/小团队本地 MCP 服务器管理中心：统一入口与权限审计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ArturSaleev/MCPBox 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-30 10（+0）
 
 
 ---

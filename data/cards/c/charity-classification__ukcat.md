@@ -1,6 +1,6 @@
 # charity-classification/ukcat
 
-⭐ 13 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-12-01 · [GitHub](https://github.com/charity-classification/ukcat) · [官网](https://www.charityclassification.org.uk/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **对全英国注册慈善组织做分类打标的数据与工具集**
 
@@ -11,7 +11,7 @@ UK Charity Activity Tags 项目仓库：使用 UK-CAT 与 ICNP/TSO 两套分类�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

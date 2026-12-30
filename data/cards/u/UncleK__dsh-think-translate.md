@@ -1,6 +1,6 @@
 # UncleK/dsh-think-translate
 
-⭐ 101 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/UncleK/dsh-think-translate) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **将 DeepSeek Harness Web UI 的思考链/任务卡/回答翻译为 8 种语言的插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）Web UI 的显示层翻译插件：对推理思考链、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

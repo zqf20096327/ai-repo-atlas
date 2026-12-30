@@ -1,6 +1,6 @@
 # oussama2210/skymit
 
-⭐ 3 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/oussama2210/skymit) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/oussama2210/skymit) · 个人维护
 
 **免费开源的 Windows 桌面 AI 自动化助手，替代 Skydive**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oussama2210/skymit 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-27", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-27 3 → 2026-12-29 3（+0）
+2026-12-27 3 → 2026-12-30 5（+2）
 
 
 ---

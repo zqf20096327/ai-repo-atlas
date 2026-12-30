@@ -1,6 +1,6 @@
 # DaveParr/awesome-climate-data
 
-⭐ 30 · 推送 2026-06-27 · [GitHub](https://github.com/DaveParr/awesome-climate-data) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **人工策展的气候数据源、库与组织索引清单**
 

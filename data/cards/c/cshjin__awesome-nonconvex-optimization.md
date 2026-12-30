@@ -1,6 +1,6 @@
 # cshjin/awesome-nonconvex-optimization
 
-⭐ 31 · 推送 2026-03-26 · [GitHub](https://github.com/cshjin/awesome-nonconvex-optimization) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **非凸优化论文阅读清单：按年份收录 2004-2024 经典论文**
 

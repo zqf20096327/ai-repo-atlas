@@ -1,6 +1,6 @@
 # krishna-bairagi/llm-speculative-decoding-lab
 
-⭐ 19 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/krishna-bairagi/llm-speculative-decoding-lab) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/krishna-bairagi/llm-speculative-decoding-lab) · 个人维护
 
 **为开发者提供的无损投机解码实现与加速基准实验库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "krishna-bairagi/llm-speculative-decoding-lab 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-30"]
     y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    line [18, 19, 18]
 ```
 
-2026-12-21 18 → 2026-12-29 19（+1）
+2026-12-21 18 → 2026-12-30 18（+0）
 
 
 ---

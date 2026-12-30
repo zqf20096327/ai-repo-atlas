@@ -1,6 +1,6 @@
 # ythx-101/agent-sop
 
-⭐ 74 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ythx-101/agent-sop) · 个人维护 · 中文 README
+⭐ 73 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ythx-101/agent-sop) · 个人维护 · 中文 README
 
 **人类守门的多 Agent 编码 SOP 技能：跨厂商评审与签核**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ythx-101/agent-sop 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 73 --> 75
-    line [74, 74]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 72 --> 75
+    line [74, 73]
 ```
 
-2026-11-30 74 → 2026-12-29 74（+0）
+2026-12-01 74 → 2026-12-30 73（-1）
 
 
 ---

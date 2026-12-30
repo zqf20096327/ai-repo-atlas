@@ -1,6 +1,6 @@
 # hookprobe/hookprobe
 
-⭐ 55 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/hookprobe/hookprobe) · [官网](https://hookprobe.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **家庭与小型网络使用的本地安全操作系统**
 
@@ -11,7 +11,7 @@ HookProbe OS 是一个 source-available 的安全操作系统，当前运行在 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

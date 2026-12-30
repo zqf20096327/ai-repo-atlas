@@ -1,6 +1,6 @@
 # ariadne-mark/ComfyUI-Ariadne-Mark
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ariadne-mark/ComfyUI-Ariadne-Mark) · [官网](https://ariadnemark.xyz/guides/comfyui-watermarking/?utm_source=github&utm_medium=referral&utm_campaign=comfyui) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ariadne-mark/ComfyUI-Ariadne-Mark) · [官网](https://ariadnemark.xyz/guides/comfyui-watermarking/?utm_source=github&utm_medium=referral&utm_campaign=comfyui) · 个人维护
 
 **为 ComfyUI 输出图像视频加隐形水印与 C2PA 签名凭证**
 
@@ -45,12 +45,12 @@ ComfyUI 自定义节点集，在导出环节为生成的图像和视频添加隐
 ```mermaid
 xychart-beta
     title "ariadne-mark/ComfyUI-Ariadne-Mark 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-30 10（+0）
 
 
 ---

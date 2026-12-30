@@ -1,6 +1,6 @@
 # jonasw247/flow-around-stuff
 
-⭐ 11 · Python · CC-BY-4.0 · 推送 2026-12-23 · [GitHub](https://github.com/jonasw247/flow-around-stuff) · [官网](https://flow-around-stuff.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从 3D 表面网格快速预测物体周围气流的推理模型**
 
@@ -11,7 +11,7 @@ fas 模型接收任意三维物体的表面网格，预测定常不可压缩流�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

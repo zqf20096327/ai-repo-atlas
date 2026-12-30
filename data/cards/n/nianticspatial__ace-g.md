@@ -1,6 +1,6 @@
 # nianticspatial/ace-g
 
-⭐ 113 · Python · NOASSERTION · 推送 2026-02-20 · [GitHub](https://github.com/nianticspatial/ace-g) · [官网](https://nianticspatial.github.io/ace-g/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ICCV 2025 场景坐标回归视觉重定位的架构与预训练方案**
 
@@ -11,7 +11,7 @@ Niantic 空间团队发布的 ICCV 2025 论文官方代码：ACE-G 通过查询�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

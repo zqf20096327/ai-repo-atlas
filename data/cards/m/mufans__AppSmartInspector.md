@@ -1,6 +1,6 @@
 # mufans/AppSmartInspector
 
-⭐ 19 · Python · 推送 2026-06-04 · [GitHub](https://github.com/mufans/AppSmartInspector) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AI 驱动的移动端性能分析 CLI：自然语言采集 trace 并归因到源码**
 

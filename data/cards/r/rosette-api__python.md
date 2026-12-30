@@ -1,6 +1,6 @@
 # rosette-api/python
 
-⭐ 38 · Python · NOASSERTION · 推送 2026-10-05 · [GitHub](https://github.com/rosette-api/python) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Babel Street Analytics（文本分析）Python 客户端库**
 
@@ -11,7 +11,7 @@ Babel Street Analytics（原 Rosette）的官方 Python 客户端库，通过 AP
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

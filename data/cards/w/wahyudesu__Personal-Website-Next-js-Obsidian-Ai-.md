@@ -1,6 +1,6 @@
 # wahyudesu/Personal-Website-Next-js-Obsidian-Ai-
 
-⭐ 21 · TypeScript · CC0-1.0 · 推送 2026-01-02 · [GitHub](https://github.com/wahyudesu/Personal-Website-Next-js-Obsidian-Ai-) · [官网](https://wahyuikbal.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人网站模板：Next.js 15 博客与作品集，附开发中 AI 功能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

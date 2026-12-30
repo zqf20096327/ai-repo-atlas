@@ -1,6 +1,6 @@
 # elbruno/openclawnet
 
-⭐ 67 · C# · MIT · 推送 2026-09-28 · [GitHub](https://github.com/elbruno/openclawnet) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 .NET 10 构建 AI Agent 平台的系列课程配套仓库**
 
@@ -11,7 +11,7 @@ Microsoft Reactor 直播系列（4 场，每场 50 分钟）的配套仓库，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

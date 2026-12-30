@@ -1,6 +1,6 @@
 # erendikmenn/jev-rag-benchmark
 
-⭐ 21 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/erendikmenn/jev-rag-benchmark) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **土耳其语 RAG 重排序基准：可复现对比重排序质量、成本**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -47,12 +47,12 @@ Chainstacklabs 发布的教程型项目：在 BASE 区块链上通过 Uniswap V4
 ```mermaid
 xychart-beta
     title "chainstacklabs/web3-ai-trading-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 71 --> 73
     line [72, 72]
 ```
 
-2026-11-30 72 → 2026-12-29 72（+0）
+2026-12-01 72 → 2026-12-30 72（+0）
 
 
 ---

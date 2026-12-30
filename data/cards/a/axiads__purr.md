@@ -1,6 +1,6 @@
 # axiads/purr
 
-⭐ 8 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/axiads/purr) · [官网](https://purr.axiads.com) · 组织维护
+⭐ 8 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/axiads/purr) · [官网](https://purr.axiads.com) · 组织维护
 
 **本地优先的桌面 AI agent：聊天、文档与代码，本地运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "axiads/purr 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-25", "2026-12-30"]
     y-axis "stars" 3 --> 9
     line [4, 5, 7, 8, 8]
 ```
 
-2026-12-18 4 → 2026-12-29 8（+4）
+2026-12-18 4 → 2026-12-30 8（+4）
 
 
 ---

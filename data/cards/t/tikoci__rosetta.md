@@ -1,6 +1,6 @@
 # tikoci/rosetta
 
-⭐ 62 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tikoci/rosetta) · [官网](https://tikoci.github.io/p/rosetta) · 个人维护
+⭐ 62 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/tikoci/rosetta) · [官网](https://tikoci.github.io/p/rosetta) · 个人维护
 
 **为 AI 助手提供 MikroTik RouterOS 文档检索的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tikoci/rosetta 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-30"]
     y-axis "stars" 57 --> 63
     line [58, 59, 60, 61, 62, 62]
 ```
 
-2026-11-30 58 → 2026-12-29 62（+4）
+2026-12-01 58 → 2026-12-30 62（+4）
 
 
 ---

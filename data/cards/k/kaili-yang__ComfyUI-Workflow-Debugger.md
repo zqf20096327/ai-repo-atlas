@@ -1,6 +1,6 @@
 # kaili-yang/ComfyUI-Workflow-Debugger
 
-⭐ 21 · Python · 推送 2026-08-06 · [GitHub](https://github.com/kaili-yang/ComfyUI-Workflow-Debugger) · [官网](https://comfy-workflow-debugger.netlify.app/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **浏览器端离线静态分析工具：诊断并修复 ComfyUI 工作流 JSON**
 

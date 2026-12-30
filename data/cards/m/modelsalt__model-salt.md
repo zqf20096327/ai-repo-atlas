@@ -45,12 +45,12 @@ Model Salt 是一个 MCP 服务器，安装后在 Claude Code、Codex、Gemini C
 ```mermaid
 xychart-beta
     title "modelsalt/model-salt 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-30 10（+0）
 
 
 ---

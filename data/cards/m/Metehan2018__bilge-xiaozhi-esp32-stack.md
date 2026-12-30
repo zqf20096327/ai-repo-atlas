@@ -1,6 +1,6 @@
 # Metehan2018/bilge-xiaozhi-esp32-stack
 
-⭐ 6 · 推送 2026-12-18 · [GitHub](https://github.com/Metehan2018/bilge-xiaozhi-esp32-stack) · 个人维护 · 中文 README
+⭐ 7 · 推送 2026-12-18 · [GitHub](https://github.com/Metehan2018/bilge-xiaozhi-esp32-stack) · 个人维护 · 中文 README
 
 **为 ESP32 语音机器人搭建本地三服务器栈的配置指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Metehan2018/bilge-xiaozhi-esp32-stack 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-12-21", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-12-21 5 → 2026-12-29 6（+1）
+2026-12-21 5 → 2026-12-30 7（+2）
 
 
 ---

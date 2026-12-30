@@ -1,6 +1,6 @@
 # Robinishear/BCH-Blaze-AI
 
-⭐ 5 · TypeScript · 推送 2026-11-21 · [GitHub](https://github.com/Robinishear/BCH-Blaze-AI) · [官网](https://bch-blaze-client.onrender.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给终端用户按次付费的 BCH 支付 AI 分析服务**
 

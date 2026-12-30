@@ -1,6 +1,6 @@
 # csr1010/whatsapp-ai-agent-sdk
 
-⭐ 352 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/csr1010/whatsapp-ai-agent-sdk) · [官网](https://www.buckl.ai/) · 个人维护
+⭐ 354 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/csr1010/whatsapp-ai-agent-sdk) · [官网](https://www.buckl.ai/) · 个人维护
 
 **在本地构建和运行 WhatsApp AI agent 的开源 SDK**
 
@@ -46,12 +46,12 @@ TypeScript SDK，用于在开发者自己的机器上构建、定制和部署 Wh
 ```mermaid
 xychart-beta
     title "csr1010/whatsapp-ai-agent-sdk 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-23", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 341 --> 353
-    line [342, 343, 345, 347, 348, 349, 350, 352, 352]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-23", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 341 --> 355
+    line [342, 343, 345, 347, 348, 349, 350, 352, 354]
 ```
 
-2026-11-30 342 → 2026-12-29 352（+10）
+2026-12-01 342 → 2026-12-30 354（+12）
 
 
 ---

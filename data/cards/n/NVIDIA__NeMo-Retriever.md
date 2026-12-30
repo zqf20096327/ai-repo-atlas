@@ -1,6 +1,6 @@
 # NVIDIA/NeMo-Retriever
 
-⭐ 3,116 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/NVIDIA/NeMo-Retriever) · [官网](https://nvidia.github.io/NeMo-Retriever/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 RAG 的文档内容与元数据提取微服务框架**
 
@@ -11,7 +11,7 @@ NVIDIA 的文档内容与元数据提取框架：将文档按页并行拆分，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

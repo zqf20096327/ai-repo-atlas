@@ -1,6 +1,6 @@
 # feyninc/cookbook
 
-⭐ 18 · Jupyter Notebook · MIT · 推送 2026-02-28 · [GitHub](https://github.com/feyninc/cookbook) · [官网](https://docs.chonkie.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Chonkie 文本分块库的示例、教程与社区资源集合**
 
@@ -11,7 +11,7 @@ Chonkie 官方 cookbook 仓库，汇集使用 Chonkie 的示例、教程与项�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

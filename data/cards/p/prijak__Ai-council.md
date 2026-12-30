@@ -1,6 +1,6 @@
 # prijak/Ai-council
 
-⭐ 20 · JavaScript · 推送 2026-02-24 · [GitHub](https://github.com/prijak/Ai-council) · [官网](https://council.gameinghub.com/) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · 推送 2026-02-24 · [GitHub](https://github.com/prijak/Ai-council) · [官网](https://council.gameinghub.com/) · 个人维护 · 中文 README
 
 **自托管 Web 应用：多模型议会式商议与 Agent 对话平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "prijak/Ai-council 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 21（+1）
 
 
 ---

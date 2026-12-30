@@ -1,6 +1,6 @@
 # dromara/liteflow
 
-⭐ 3,930 · Java · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/dromara/liteflow) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向 Java 开发者的组件编排规则引擎，可将 AI Agent 编排进业务规则**
 
@@ -11,7 +11,7 @@ LiteFlow 是基于 Java 的轻量级规则/编排引擎：业务逻辑统一抽�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

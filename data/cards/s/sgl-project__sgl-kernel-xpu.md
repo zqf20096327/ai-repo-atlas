@@ -1,6 +1,6 @@
 # sgl-project/sgl-kernel-xpu
 
-⭐ 41 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/sgl-project/sgl-kernel-xpu) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **SGLang 框架在 Intel XPU 上的官方算子内核库**
 
@@ -11,7 +11,7 @@ sglang-kernel-xpu 是 SGLang 框架面向 Intel XPU 平台的官方内核库，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

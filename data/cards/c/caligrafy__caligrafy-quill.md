@@ -1,6 +1,6 @@
 # caligrafy/caligrafy-quill
 
-⭐ 10 · PHP · MIT · 推送 2026-12-24 · [GitHub](https://github.com/caligrafy/caligrafy-quill) · [官网](https://caligrafy.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向编码 agent 的 PHP MVC 框架：一次编写能力多端交付**
 
@@ -11,7 +11,7 @@ Caligrafy 是一个 PHP MVC 框架，将每个功能写成 capability（含输�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # redis/redis-vl-python
 
-⭐ 437 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/redis/redis-vl-python) · [官网](https://docs.redisvl.com) · 组织维护
+⭐ 438 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/redis/redis-vl-python) · [官网](https://docs.redisvl.com) · 组织维护
 
 **构建 RAG 与 AI 应用的 Redis 向量检索 Python 客户端**
 
@@ -46,12 +46,12 @@ RedisVL 是基于 Redis 的 Python 客户端（MIT，需 Python>=3.11），提�
 ```mermaid
 xychart-beta
     title "redis/redis-vl-python 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-12-13", "2026-12-18", "2026-12-22", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 434 --> 438
-    line [435, 436, 437, 436, 437, 437]
+    x-axis ["2026-11-30", "2026-12-13", "2026-12-18", "2026-12-22", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 434 --> 439
+    line [435, 436, 437, 436, 437, 438]
 ```
 
-2026-11-29 435 → 2026-12-29 437（+2）
+2026-11-30 435 → 2026-12-30 438（+3）
 
 
 ---

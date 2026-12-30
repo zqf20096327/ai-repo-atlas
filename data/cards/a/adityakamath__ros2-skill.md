@@ -1,6 +1,6 @@
 # adityakamath/ros2-skill
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/adityakamath/ros2-skill) · [官网](kamathrobotics.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 Claude Code agent 通过统一 CLI 检查与操控 ROS 2 机器人的技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

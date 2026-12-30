@@ -1,6 +1,6 @@
 # hakanbogan/gpt2-turkish
 
-⭐ 16 · MIT · 推送 2026-08-16 · [GitHub](https://github.com/hakanbogan/gpt2-turkish) · [官网](https://huggingface.co/redrussianarmy/gpt2-turkish-cased) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **土耳其语 GPT-2 预训练模型，作为后续微调的入口**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

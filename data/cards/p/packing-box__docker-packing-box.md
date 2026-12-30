@@ -1,6 +1,6 @@
 # packing-box/docker-packing-box
 
-⭐ 70 · YARA · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/packing-box/docker-packing-box) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向安全研究者的加壳检测数据集生成与模型训练 Docker 工具箱**
 
@@ -11,7 +11,7 @@ Docker 容器形式的 CLI 环境，集成可执行文件分析器、加壳检�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

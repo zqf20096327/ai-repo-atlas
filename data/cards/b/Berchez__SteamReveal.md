@@ -1,6 +1,6 @@
 # Berchez/SteamReveal
 
-⭐ 31 · TypeScript · 推送 2026-12-26 · [GitHub](https://github.com/Berchez/SteamReveal) · [官网](https://steam-reveal.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Steam 玩家 OSINT 工具：推断位置、好友网络与 CS 作弊概率**
 

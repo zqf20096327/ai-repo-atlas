@@ -1,6 +1,6 @@
 # OpenSeizureDetector/OpenSeizureDatabase
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/OpenSeizureDetector/OpenSeizureDatabase) · [官网](https://openseizuredetector.org.uk) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **癫痫发作数据库的处理工具包与数据访问管理（OSTK）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # rickytang666/yapdraw
 
-⭐ 18 · TypeScript · MIT · 推送 2026-03-24 · [GitHub](https://github.com/rickytang666/yapdraw) · [官网](https://yapdraw.vercel.app) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/rickytang666/yapdraw) · [官网](https://yapdraw.vercel.app) · 个人维护
 
 **语音描述生成 Excalidraw 图表的网页应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rickytang666/yapdraw 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-30 18（+0）
 
 
 ---

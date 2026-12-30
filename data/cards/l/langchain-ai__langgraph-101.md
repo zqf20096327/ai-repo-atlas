@@ -1,6 +1,6 @@
 # langchain-ai/langgraph-101
 
-⭐ 769 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/langchain-ai/langgraph-101) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LangGraph 官方入门教程库：用 notebook 学习构建 agent**
 
@@ -11,7 +11,7 @@ LangChain 团队维护的动手教程仓库，分 101/201 两条学习路径：1
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

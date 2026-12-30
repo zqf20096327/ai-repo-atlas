@@ -1,6 +1,6 @@
 # guitaripod/Swollama
 
-⭐ 17 · Swift · NOASSERTION · 推送 2026-07-20 · [GitHub](https://github.com/guitaripod/Swollama) · [官网](https://guitaripod.github.io/Swollama/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Swift 开发者访问 Ollama API 的类型安全 SDK 与 CLI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

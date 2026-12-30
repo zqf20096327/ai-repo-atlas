@@ -1,6 +1,6 @@
 # QwenLM/BlenderWorld
 
-⭐ 375 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/QwenLM/BlenderWorld) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **评测视觉 agent 从真实参考生成 Blender 3D 场景的基准**
 
@@ -11,7 +11,7 @@ BlenderWorld 是一个 3D 创建基准：包含 223 个任务（9 大类 22 子�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

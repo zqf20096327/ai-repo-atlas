@@ -1,6 +1,6 @@
 # Privoce/Bot-Studio
 
-⭐ 299 · TypeScript · 推送 2026-11-12 · [GitHub](https://github.com/Privoce/Bot-Studio) · [官网](https://bot-studio.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **测试 OpenAI GPT 模型的开源聊天界面仪表盘**
 

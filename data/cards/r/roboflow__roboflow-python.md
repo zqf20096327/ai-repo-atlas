@@ -1,6 +1,6 @@
 # roboflow/roboflow-python
 
-⭐ 647 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/roboflow/roboflow-python) · [官网](https://docs.roboflow.com/python) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Roboflow 官方 Python SDK：管理视觉数据集、训练与部署**
 
@@ -11,7 +11,7 @@ Roboflow 平台的官方 Python 包，用于以代码方式与托管在 Roboflow
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

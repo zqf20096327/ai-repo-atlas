@@ -1,6 +1,6 @@
 # MadSkittles/Router-Maestro
 
-⭐ 18 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MadSkittles/Router-Maestro) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/MadSkittles/Router-Maestro) · 个人维护
 
 **本地/自托管模型网关：让多协议客户端访问 Copilot 等模型目录**
 
@@ -46,12 +46,12 @@ Router-Maestro 是一个本地或自托管部署的模型网关，将客户端�
 ```mermaid
 xychart-beta
     title "MadSkittles/Router-Maestro 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-30 18（+0）
 
 
 ---

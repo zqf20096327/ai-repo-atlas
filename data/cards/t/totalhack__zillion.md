@@ -1,6 +1,6 @@
 # totalhack/zillion
 
-⭐ 208 · Python · MIT · 推送 2026-10-07 · [GitHub](https://github.com/totalhack/zillion) · 个人维护
+⭐ 209 · Python · MIT · 推送 2026-10-07 · [GitHub](https://github.com/totalhack/zillion) · 个人维护
 
 **数据建模与分析的语义层工具，含自然语言问答**
 
@@ -46,12 +46,12 @@ Python 数据建模与分析工具：在多个 SQL/文件类数据源之上构�
 ```mermaid
 xychart-beta
     title "totalhack/zillion 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 207 --> 209
-    line [208, 208]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 207 --> 210
+    line [208, 209]
 ```
 
-2026-11-30 208 → 2026-12-29 208（+0）
+2026-12-01 208 → 2026-12-30 209（+1）
 
 
 ---

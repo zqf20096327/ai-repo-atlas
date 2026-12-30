@@ -1,6 +1,6 @@
 # facebookresearch/stopes
 
-⭐ 316 · Python · MIT · 推送 2026-08-16 · [GitHub](https://github.com/facebookresearch/stopes) · [官网](https://facebookresearch.github.io/stopes/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **机器翻译研究的数据准备库：清洗单语数据、挖掘双语平行句对**
 
@@ -11,7 +11,7 @@ FAIR NLLB 团队构建的机器翻译数据处理库，提供可扩展流水线�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

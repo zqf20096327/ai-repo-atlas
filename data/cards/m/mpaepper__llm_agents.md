@@ -1,6 +1,6 @@
 # mpaepper/llm_agents
 
-⭐ 1,063 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mpaepper/llm_agents) · [官网](https://www.paepper.com/blog/posts/intelligent-agents-guided-by-llms/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从零实现的极简 LLM agent 库，用于理解 agent 原理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

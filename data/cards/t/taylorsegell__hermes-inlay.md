@@ -1,6 +1,6 @@
 # taylorsegell/hermes-inlay
 
-⭐ 67 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/taylorsegell/hermes-inlay) · 个人维护
+⭐ 83 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/taylorsegell/hermes-inlay) · 个人维护
 
 **Hermes Desktop 插件：在聊天回复内绘制图表、表格与表单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "taylorsegell/hermes-inlay 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 37 --> 69
-    line [39, 57, 61, 67, 67]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 35 --> 87
+    line [39, 57, 61, 67, 83]
 ```
 
-2026-12-25 39 → 2026-12-29 67（+28）
+2026-12-25 39 → 2026-12-30 83（+44）
 
 
 ---

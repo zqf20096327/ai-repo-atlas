@@ -1,6 +1,6 @@
 # Apageoflove/vernier
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Apageoflove/vernier) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Apageoflove/vernier) · 个人维护 · 中文 README
 
 **面向 Windows 的本地编程工作台，按轮次审查 agent 运行**
 
@@ -46,12 +46,12 @@ VERNIER 是一款面向 Windows 的本地桌面编程工作台（Electron/Svelte
 ```mermaid
 xychart-beta
     title "Apageoflove/vernier 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-25 3 → 2026-12-29 3（+0）
+2026-12-25 3 → 2026-12-30 3（+0）
 
 
 ---

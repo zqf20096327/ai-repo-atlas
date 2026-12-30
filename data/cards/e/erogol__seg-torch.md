@@ -1,6 +1,6 @@
 # erogol/seg-torch
 
-⭐ 36 · Lua · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/erogol/seg-torch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Torch 深度学习图像分割训练代码库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

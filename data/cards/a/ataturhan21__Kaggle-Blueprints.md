@@ -1,6 +1,6 @@
 # ataturhan21/Kaggle-Blueprints
 
-⭐ 25 · Jupyter Notebook · 推送 2026-12-22 · [GitHub](https://github.com/ataturhan21/Kaggle-Blueprints) · [官网](https://ataturhan21.github.io/Kaggle-Blueprints/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **表格数据分类的实验性 notebook 蓝图与示例**
 

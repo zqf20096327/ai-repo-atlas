@@ -1,6 +1,6 @@
 # lsegal/aviary
 
-⭐ 14 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lsegal/aviary) · [官网](https://aviary.bot) · 个人维护
+⭐ 14 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lsegal/aviary) · [官网](https://aviary.bot) · 个人维护
 
 **自托管 AI agent 平台：接入聊天渠道并调度任务**
 
@@ -45,12 +45,12 @@ Aviary 是一个自托管的 AI 助手/agent 平台：将 AI agent 接入 Slack�
 ```mermaid
 xychart-beta
     title "lsegal/aviary 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-21", "2026-12-30"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-11-30 12 → 2026-12-29 14（+2）
+2026-12-01 12 → 2026-12-30 14（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # lululxvi/tutorials
 
-⭐ 232 · Jupyter Notebook · 推送 2026-03-21 · [GitHub](https://github.com/lululxvi/tutorials) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **深度学习/Python/DPD 教程讲稿清单，供学习者查阅**
 

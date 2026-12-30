@@ -1,6 +1,6 @@
 # msainsburydale/NeuralEstimators.jl
 
-⭐ 65 · Julia · MIT · 推送 2026-12-27 · [GitHub](https://github.com/msainsburydale/NeuralEstimators.jl) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向似然不可解场景的 Julia 神经网络仿真推断包**
 
@@ -11,7 +11,7 @@ Julia 语言包，提供基于神经网络的仿真式（似然无关）参数�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

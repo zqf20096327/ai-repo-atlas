@@ -1,6 +1,6 @@
 # audeering/opensmile-python
 
-⭐ 338 · BitBake · NOASSERTION · 推送 2026-09-15 · [GitHub](https://github.com/audeering/opensmile-python) · [官网](https://audeering.github.io/opensmile-python/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **openSMILE 音频特征提取工具的 Python 接口，面向语音研究**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

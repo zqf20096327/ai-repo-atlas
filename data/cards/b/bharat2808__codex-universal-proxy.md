@@ -1,6 +1,6 @@
 # bharat2808/codex-universal-proxy
 
-⭐ 20 · JavaScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/bharat2808/codex-universal-proxy) · [官网](https://www.npmjs.com/package/codex-ollama-proxy) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 Codex 使用任意 OpenAI 兼容模型的本地代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

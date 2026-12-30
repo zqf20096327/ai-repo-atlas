@@ -1,6 +1,6 @@
 # Thefrizzy1/The_frizzy1-Workflows
 
-⭐ 188 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Thefrizzy1/The_frizzy1-Workflows) · [官网](https://civitai.com/user/The_frizzy1) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向普通 GPU 用户的低显存 ComfyUI 工作流文档合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

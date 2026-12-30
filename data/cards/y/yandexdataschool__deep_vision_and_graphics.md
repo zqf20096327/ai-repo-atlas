@@ -1,6 +1,6 @@
 # yandexdataschool/deep_vision_and_graphics
 
-⭐ 420 · Jupyter Notebook · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yandexdataschool/deep_vision_and_graphics) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **YSDA 计算机视觉与图形学深度学习课程资料库**
 
@@ -11,7 +11,7 @@ YSDA 与 Skoltech 合作开设的《Deep Vision and Graphics》课程配套仓�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

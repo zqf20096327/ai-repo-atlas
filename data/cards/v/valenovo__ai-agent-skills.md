@@ -1,6 +1,6 @@
 # valenovo/ai-agent-skills
 
-⭐ 60 · Python · 推送 2026-06-01 · [GitHub](https://github.com/valenovo/ai-agent-skills) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 AI Agent 的 Skills 合集仓库，集中发布分类能力包**
 

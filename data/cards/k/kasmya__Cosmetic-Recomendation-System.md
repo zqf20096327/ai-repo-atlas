@@ -1,6 +1,6 @@
 # kasmya/Cosmetic-Recomendation-System
 
-⭐ 25 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kasmya/Cosmetic-Recomendation-System) · [官网](https://colour-atelier.pages.dev/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于机器学习与计算机视觉的护肤/彩妆推荐 REST API 系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

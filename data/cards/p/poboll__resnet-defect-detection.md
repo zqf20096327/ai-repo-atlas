@@ -1,6 +1,6 @@
 # poboll/resnet-defect-detection
 
-⭐ 15 · HTML · MIT · 推送 2026-01-13 · [GitHub](https://github.com/poboll/resnet-defect-detection) · [官网](https://poboll.github.io/resnet-defect-detection/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **课程作业级 ResNet18 工业零件表面缺陷分类系统（6 类，98.33%）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

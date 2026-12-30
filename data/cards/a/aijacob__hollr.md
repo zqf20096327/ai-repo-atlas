@@ -1,6 +1,6 @@
 # aijacob/hollr
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 5 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aijacob/hollr) · 个人维护
 
 **自托管全渠道客服工单台，内置可执行操作的 AI 助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aijacob/hollr 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-26"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-24", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-24 3 → 2026-12-26 3（+0）
+2026-12-24 3 → 2026-12-30 5（+2）
 
 
 ---

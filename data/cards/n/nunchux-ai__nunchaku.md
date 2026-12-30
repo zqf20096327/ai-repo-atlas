@@ -1,6 +1,6 @@
 # nunchux-ai/nunchaku
 
-⭐ 3,975 · Python · Apache-2.0 · 推送 2026-09-06 · [GitHub](https://github.com/nunchux-ai/nunchaku) · [官网](nunchux.ai) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **4-bit 神经网络高性能推理引擎，加速扩散模型显存与速度**
 
@@ -11,7 +11,7 @@ Nunchaku 是面向低比特神经网络的推理引擎，实现 ICLR 2025 Spotli
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

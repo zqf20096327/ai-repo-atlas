@@ -1,6 +1,6 @@
 # SAP-samples/btp-cap-genai-rag
 
-⭐ 143 · TypeScript · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/SAP-samples/btp-cap-genai-rag) · [官网](https://discovery-center.cloud.sap/refArchDetail/ref-arch-open-ai) · 组织维护
+⭐ 144 · TypeScript · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/SAP-samples/btp-cap-genai-rag) · [官网](https://discovery-center.cloud.sap/refArchDetail/ref-arch-open-ai) · 组织维护
 
 **SAP BTP 上 CAP+GenAI+RAG 的示例应用：邮件洞察客服场景**
 
@@ -45,12 +45,12 @@ SAP 官方样例仓库，演示在 SAP BTP 上用 CAP 框架开发 GenAI 应用�
 ```mermaid
 xychart-beta
     title "SAP-samples/btp-cap-genai-rag 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 140 --> 144
-    line [141, 142, 143, 143]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 140 --> 145
+    line [141, 142, 143, 144]
 ```
 
-2026-11-30 141 → 2026-12-29 143（+2）
+2026-12-01 141 → 2026-12-30 144（+3）
 
 
 ---

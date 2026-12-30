@@ -1,6 +1,6 @@
 # bigmacfive/turbo-graph
 
-⭐ 50 · Rust · MIT · 推送 2026-06-19 · [GitHub](https://github.com/bigmacfive/turbo-graph) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向受约束 RAG 的向量检索加图记忆层，供 Python/Rust 开发者**
 
@@ -11,7 +11,7 @@ turbovec 的 fork，保留 TurboQuant 编码/搜索核心，叠加图记忆层�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

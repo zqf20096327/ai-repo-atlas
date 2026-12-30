@@ -1,6 +1,6 @@
 # xinxin7/claw-shield
 
-⭐ 24 · Rust · MIT · 推送 2026-03-11 · [GitHub](https://github.com/xinxin7/claw-shield) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI agent 治理层：监控推理链、审计工具调用、拦截高风险操作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

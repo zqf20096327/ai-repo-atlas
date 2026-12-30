@@ -1,6 +1,6 @@
 # arclab-hku/DEIO
 
-⭐ 125 · Jupyter Notebook · MIT · 推送 2026-07-07 · [GitHub](https://github.com/arclab-hku/DEIO) · [官网](https://kwanwaipang.github.io/DEIO/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **首个单目学习型事件-惯性里程计，输出高鲁棒位姿估计**
 
@@ -11,7 +11,7 @@ ICCV 2025 论文的官方代码实现：基于事件相机的循环网络，在�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

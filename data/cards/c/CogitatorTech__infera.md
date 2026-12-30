@@ -1,6 +1,6 @@
 # CogitatorTech/infera
 
-⭐ 138 · Rust · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/CogitatorTech/infera) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **DuckDB 扩展：在 SQL 查询中直接运行 ML 模型推理**
 
@@ -11,7 +11,7 @@ Infera 是一个用 Rust 编写的 DuckDB 扩展，以 Tract 为后端推理引�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # huggingface/datatrove
 
-⭐ 3,480 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/huggingface/datatrove) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **大规模文本数据处理的管道框架，面向 LLM 训练数据**
 
@@ -11,7 +11,7 @@ DataTrove 是一个用于大规模处理、过滤与去重文本数据的 Python
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # jaumpedro214/posts
 
-⭐ 76 · Jupyter Notebook · 推送 2026-10-13 · [GitHub](https://github.com/jaumpedro214/posts) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人博客文章与项目清单：机器学习与数据科学主题**
 

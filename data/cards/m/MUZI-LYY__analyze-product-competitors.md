@@ -1,6 +1,6 @@
 # MUZI-LYY/analyze-product-competitors
 
-⭐ 19 · 推送 2026-08-17 · [GitHub](https://github.com/MUZI-LYY/analyze-product-competitors) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给产品经理的 Codex 竞品分析技能：证据化对比并转化为产品机会**
 

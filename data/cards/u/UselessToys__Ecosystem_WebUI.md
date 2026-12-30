@@ -1,6 +1,6 @@
 # UselessToys/Ecosystem_WebUI
 
-⭐ 25 · Python · NOASSERTION · 推送 2026-08-27 · [GitHub](https://github.com/UselessToys/Ecosystem_WebUI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LoRA/大模型训练套件 WebUI：数据集、训练、生成一体化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

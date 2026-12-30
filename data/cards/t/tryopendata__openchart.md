@@ -1,6 +1,6 @@
 # tryopendata/openchart
 
-⭐ 68 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/tryopendata/openchart) · [官网](https://openchart.steamfield.io) · 组织维护
+⭐ 68 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/tryopendata/openchart) · [官网](https://openchart.steamfield.io) · 组织维护
 
 **JSON 规格驱动的出版级图表引擎，支持 LLM 生成图表**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tryopendata/openchart 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-30"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-12-21 68 → 2026-12-29 68（+0）
+2026-12-21 68 → 2026-12-30 68（+0）
 
 
 ---

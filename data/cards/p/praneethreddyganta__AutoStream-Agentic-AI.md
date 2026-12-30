@@ -1,6 +1,6 @@
 # praneethreddyganta/AutoStream-Agentic-AI
 
-⭐ 12 · Python · 推送 2026-11-15 · [GitHub](https://github.com/praneethreddyganta/AutoStream-Agentic-AI) · [官网](https://autostream-agentic-ai.streamlit.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 SaaS 销售线索收集的对话式 Agent 应用（LangGraph+RAG）**
 

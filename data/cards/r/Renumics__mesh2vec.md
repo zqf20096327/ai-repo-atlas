@@ -1,6 +1,6 @@
 # Renumics/mesh2vec
 
-⭐ 17 · KFramework · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Renumics/mesh2vec) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **将 LS-DYNA CAE 网格数据转为等长单元特征向量供机器学习使用**
 
@@ -11,7 +11,7 @@ Python 库，读取 LS-DYNA 的 CAE 网格数据（经由 ANSA 接口），计�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

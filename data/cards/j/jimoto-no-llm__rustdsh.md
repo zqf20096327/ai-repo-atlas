@@ -1,6 +1,6 @@
 # jimoto-no-llm/rustdsh
 
-⭐ 111 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jimoto-no-llm/rustdsh) · [官网](https://jimoto-no-llm.github.io/rustdsh/) · 组织维护
+⭐ 111 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/jimoto-no-llm/rustdsh) · [官网](https://jimoto-no-llm.github.io/rustdsh/) · 组织维护
 
 **DeepSeek Harness 的 Rust 启动器：运行 AI agent 与本地工具**
 
@@ -46,12 +46,12 @@ rdsh 是用 Rust/C/汇编编写的 CLI，用于在终端或浏览器中运行 AI
 ```mermaid
 xychart-beta
     title "jimoto-no-llm/rustdsh 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-30"]
     y-axis "stars" 109 --> 112
     line [110, 111, 111]
 ```
 
-2026-11-30 110 → 2026-12-29 111（+1）
+2026-12-01 110 → 2026-12-30 111（+1）
 
 
 ---

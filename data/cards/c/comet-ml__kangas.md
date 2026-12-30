@@ -1,6 +1,6 @@
 # comet-ml/kangas
 
-⭐ 1,078 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/comet-ml/kangas) · [官网](https://github.com/comet-ml/kangas/wiki) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 ML 从业者大规模探索多媒体数据集的可视化工具**
 
@@ -11,7 +11,7 @@ Kangas 是一个 Python 库加可视化界面，用于记录、查询、分组�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # mw00/project-maya
 
-⭐ 4,549 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mw00/project-maya) · [官网](https://mayaengine.dev) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地运行 26B-748B 开源 MoE 模型的推理引擎**
 
@@ -11,7 +11,7 @@ Maya 在自有硬件上本地运行大语言模型推理，按模型将权重分
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

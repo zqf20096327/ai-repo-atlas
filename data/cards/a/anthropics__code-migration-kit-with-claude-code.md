@@ -1,6 +1,6 @@
 # anthropics/code-migration-kit-with-claude-code
 
-⭐ 833 · Python · NOASSERTION · 推送 2026-07-08 · [GitHub](https://github.com/anthropics/code-migration-kit-with-claude-code) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 Claude Code 执行大规模语言迁移的提示词/模板/脚本套件**
 
@@ -11,7 +11,7 @@ Anthropic 发布的配套代码库，提供用 Claude Code 做跨语言整体迁
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

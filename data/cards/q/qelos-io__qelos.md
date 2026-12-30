@@ -1,6 +1,6 @@
 # qelos-io/qelos
 
-⭐ 53 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/qelos-io/qelos) · [官网](https://qelos.io) · 组织维护
+⭐ 53 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/qelos-io/qelos) · [官网](https://qelos.io) · 组织维护
 
 **给开发者提供带 AI agent 管理的后端应用层网关**
 
@@ -47,12 +47,12 @@ Qelos 是一个应用层网关平台，为应用提供托管后端：通过 blue
 ```mermaid
 xychart-beta
     title "qelos-io/qelos 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-30"]
     y-axis "stars" 52 --> 55
     line [54, 53, 53]
 ```
 
-2026-11-30 54 → 2026-12-29 53（-1）
+2026-12-01 54 → 2026-12-30 53（-1）
 
 
 ---

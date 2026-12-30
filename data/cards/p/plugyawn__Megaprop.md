@@ -1,6 +1,6 @@
 # plugyawn/Megaprop
 
-⭐ 33 · 推送 2026-06-17 · [GitHub](https://github.com/plugyawn/Megaprop) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 MoE 大模型训练的预条件优化器跨仓库集成工程**
 

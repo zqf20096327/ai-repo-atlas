@@ -1,6 +1,6 @@
 # Picom-code/pico-dgx-ds4
 
-⭐ 245 · Cuda · MIT · 推送 2026-11-20 · [GitHub](https://github.com/Picom-code/pico-dgx-ds4) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 4 台 DGX Spark 上分摊运行 DeepSeek V4.1 Flash 的推理引擎分支**
 
@@ -11,7 +11,7 @@ blaesus/dsgx10 推理引擎的分支，将 DeepSeek V4.1 Flash 部署在 4 台 N
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # izzzzzi/agent-asearch
 
-⭐ 10 · Go · MIT · 推送 2026-06-08 · [GitHub](https://github.com/izzzzzi/agent-asearch) · 个人维护
+⭐ 10 · Go · MIT · 推送 2026-12-28 · [GitHub](https://github.com/izzzzzi/agent-asearch) · 个人维护
 
 **面向 LLM agent 的多源搜索 CLI，一条命令查 18 个来源**
 
@@ -47,12 +47,12 @@ Go 编写的单二进制命令行工具，供 LLM agent 调用：并行检索 we
 ```mermaid
 xychart-beta
     title "izzzzzi/agent-asearch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-30 10（+0）
 
 
 ---

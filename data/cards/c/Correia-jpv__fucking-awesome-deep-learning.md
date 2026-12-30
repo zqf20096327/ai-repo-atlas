@@ -1,6 +1,6 @@
 # Correia-jpv/fucking-awesome-deep-learning
 
-⭐ 18 · 推送 2026-11-16 · [GitHub](https://github.com/Correia-jpv/fucking-awesome-deep-learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **深度学习教程/论文/课程资源清单，供学习者检索**
 

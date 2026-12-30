@@ -1,6 +1,6 @@
 # fishmingyu/OrcaLoca
 
-⭐ 47 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/fishmingyu/OrcaLoca) · [官网](https://fishmingyu.github.io/OrcaLoca/) · 组织维护
+⭐ 48 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/fishmingyu/OrcaLoca) · [官网](https://fishmingyu.github.io/OrcaLoca/) · 组织维护
 
 **ICML 25 论文：LLM agent 框架做软件 issue 定位**
 
@@ -44,12 +44,12 @@ OrcaLoca（前名 Orcar）是用于软件 issue 定位的 LLM agent 框架，整
 ```mermaid
 xychart-beta
     title "fishmingyu/OrcaLoca 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 46 --> 49
+    line [47, 48]
 ```
 
-2026-11-30 47 → 2026-12-29 47（+0）
+2026-12-01 47 → 2026-12-30 48（+1）
 
 
 ---

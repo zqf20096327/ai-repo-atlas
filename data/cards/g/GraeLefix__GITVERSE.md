@@ -1,6 +1,6 @@
 # GraeLefix/GITVERSE
 
-⭐ 120 · TypeScript · MIT · 推送 2026-06-25 · [GitHub](https://github.com/GraeLefix/GITVERSE) · [官网](http://gitverse.id/) · 个人维护
+⭐ 121 · TypeScript · MIT · 推送 2026-06-25 · [GitHub](https://github.com/GraeLefix/GITVERSE) · [官网](http://gitverse.id/) · 个人维护
 
 **把任意代码库逆向为 AI 重建提示词的 Web 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GraeLefix/GITVERSE 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
-    y-axis "stars" 118 --> 121
-    line [119, 120, 120]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-30"]
+    y-axis "stars" 118 --> 122
+    line [119, 120, 121]
 ```
 
-2026-11-30 119 → 2026-12-29 120（+1）
+2026-12-01 119 → 2026-12-30 121（+2）
 
 
 ---

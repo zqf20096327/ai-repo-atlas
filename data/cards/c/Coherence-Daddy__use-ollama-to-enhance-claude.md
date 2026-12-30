@@ -1,6 +1,6 @@
 # Coherence-Daddy/use-ollama-to-enhance-claude
 
-⭐ 48 · HTML · MIT · 推送 2026-04-29 · [GitHub](https://github.com/Coherence-Daddy/use-ollama-to-enhance-claude) · [官网](https://coherencedaddy.com/tutorials/use-ollama-to-enhance-claude) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **教程仓库：用 Ollama 为 Claude Code 分流以降低账单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

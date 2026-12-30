@@ -1,6 +1,6 @@
 # microsoft/skala
 
-⭐ 280 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/skala) · [官网](https://aka.ms/dft) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于深度学习的 DFT 交换关联泛函，供量子化学计算用**
 
@@ -11,7 +11,7 @@ Microsoft Research AI for Science 开发的神经网络交换关联泛函，从�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

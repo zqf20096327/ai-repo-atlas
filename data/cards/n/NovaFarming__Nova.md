@@ -1,6 +1,6 @@
 # NovaFarming/Nova
 
-⭐ 22 · TypeScript · 推送 2026-06-22 · [GitHub](https://github.com/NovaFarming/Nova) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Solana 收益路由的净 APR 分配引擎：Claude agent 生成再平衡方案**
 

@@ -1,6 +1,6 @@
 # andyvandaric/acs
 
-⭐ 22 · PowerShell · 推送 2026-11-27 · [GitHub](https://github.com/andyvandaric/acs) · [官网](https://uikode.com/acs) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地自治的 AI 编码 Agent 多体编排与控制台**
 

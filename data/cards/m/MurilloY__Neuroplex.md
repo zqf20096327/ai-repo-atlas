@@ -1,6 +1,6 @@
 # MurilloY/Neuroplex
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/MurilloY/Neuroplex) · [官网](https://neuroplex.dev) · 个人维护
+⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/MurilloY/Neuroplex) · [官网](https://neuroplex.dev) · 个人维护
 
 **把代码库变成知识图谱并经 MCP 提供给 AI 编码助手查询的工具**
 
@@ -47,12 +47,12 @@ Neuroplex 将任意代码库解析为独立的知识图谱仓库（brain repo）
 ```mermaid
 xychart-beta
     title "MurilloY/Neuroplex 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 8
-    line [3, 7, 7]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 10
+    line [3, 7, 9]
 ```
 
-2026-12-27 3 → 2026-12-29 7（+4）
+2026-12-27 3 → 2026-12-30 9（+6）
 
 
 ---

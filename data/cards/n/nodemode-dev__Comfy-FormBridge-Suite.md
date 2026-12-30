@@ -1,6 +1,6 @@
 # nodemode-dev/Comfy-FormBridge-Suite
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/nodemode-dev/Comfy-FormBridge-Suite) · [官网](https://formai.tools/download/?utm_source=github) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/nodemode-dev/Comfy-FormBridge-Suite) · [官网](https://formai.tools/download/?utm_source=github) · 组织维护
 
 **让 Form 系列应用调用自有 ComfyUI 服务器的节点包**
 
@@ -45,12 +45,12 @@ ComfyUI 自定义节点包，为应用提供稳定版本化的方式使用用户
 ```mermaid
 xychart-beta
     title "nodemode-dev/Comfy-FormBridge-Suite 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-09", "2026-12-14", "2026-12-30"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-09 3 → 2026-12-29 4（+1）
+2026-12-09 3 → 2026-12-30 4（+1）
 
 
 ---

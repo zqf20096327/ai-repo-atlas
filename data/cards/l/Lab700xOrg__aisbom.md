@@ -1,6 +1,6 @@
 # Lab700xOrg/aisbom
 
-⭐ 86 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Lab700xOrg/aisbom) · [官网](https://www.aisbom.io/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发者静态扫描 ML 模型文件并生成 AI-BOM 的安全工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

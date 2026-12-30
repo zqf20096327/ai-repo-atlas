@@ -1,6 +1,6 @@
 # pytorch/pytorch-integration-testing
 
-⭐ 20 · Shell · NOASSERTION · 推送 2026-10-10 · [GitHub](https://github.com/pytorch/pytorch-integration-testing) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 PyTorch 候选版本测试下游库的集成测试工具**
 
@@ -11,7 +11,7 @@ PyTorch 官方维护的集成测试基础设施：在 PyTorch 发布候选版本
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

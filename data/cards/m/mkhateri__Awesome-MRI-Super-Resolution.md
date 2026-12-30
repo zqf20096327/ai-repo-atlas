@@ -1,6 +1,6 @@
 # mkhateri/Awesome-MRI-Super-Resolution
 
-⭐ 41 · NOASSERTION · 推送 2026-04-27 · [GitHub](https://github.com/mkhateri/Awesome-MRI-Super-Resolution) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MRI 超分辨率研究资源清单：论文、代码、数据集、教程**
 
@@ -11,7 +11,7 @@ MRI 超分辨率深度学习综述（arXiv）的官方配套资源仓库，由 H
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

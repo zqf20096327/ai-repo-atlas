@@ -1,6 +1,6 @@
 # ccxt/node-binance-api
 
-⭐ 1,669 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ccxt/node-binance-api) · 组织维护
+⭐ 1,668 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ccxt/node-binance-api) · 组织维护
 
 **Node.js 开发者的 Binance 交易所 API 异步封装库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ccxt/node-binance-api 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-18", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 1668 --> 1672
-    line [1671, 1670, 1669, 1669]
+    x-axis ["2026-12-13", "2026-12-18", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 1667 --> 1672
+    line [1671, 1670, 1669, 1668]
 ```
 
-2026-12-13 1,671 → 2026-12-29 1,669（-2）
+2026-12-13 1,671 → 2026-12-30 1,668（-3）
 
 
 ---

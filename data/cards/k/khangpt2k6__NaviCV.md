@@ -1,6 +1,6 @@
 # khangpt2k6/NaviCV
 
-⭐ 11 · JavaScript · 推送 2026-02-19 · [GitHub](https://github.com/khangpt2k6/NaviCV) · [官网](https://navicv.vps.phuchoang.sbs/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 求职助手：简历分析与多来源职位匹配**
 

@@ -1,6 +1,6 @@
 # sinabs/spring-agent-scope
 
-⭐ 102 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/sinabs/spring-agent-scope) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **基于 AgentScope Java 与 Spring Boot 的可运行 Agent 服务教程项目**
 
@@ -11,7 +11,7 @@ Yoke 是友客AI开源的单体 Agent 服务（harness），每课解决一个�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

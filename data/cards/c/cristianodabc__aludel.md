@@ -1,6 +1,6 @@
 # cristianodabc/aludel
 
-⭐ 41 · Elixir · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/cristianodabc/aludel) · [官网](https://hexdocs.pm/aludel) · 个人维护
+⭐ 41 · Elixir · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/cristianodabc/aludel) · [官网](https://hexdocs.pm/aludel) · 个人维护
 
 **Elixir 应用内嵌的 LLM 评测、提示词测试与观测工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cristianodabc/aludel 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-30 41（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # fivetran/great_expectations
 
-⭐ 12,010 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/fivetran/great_expectations) · [官网](https://docs.greatexpectations.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **数据团队的数据质量验证库：用 Expectations 单元测试管理数据**
 
@@ -11,7 +11,7 @@ GX Core 是面向数据团队的 Python 数据质量库，核心机制是 Expect
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

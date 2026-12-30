@@ -1,6 +1,6 @@
 # NWPU-LHH/WFLM-GAN
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-08-10 · [GitHub](https://github.com/NWPU-LHH/WFLM-GAN) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向研究者的 SAR 图像转光学图像 GAN 模型实现**
 
@@ -11,7 +11,7 @@ WFLM-GAN 的官方 PyTorch 代码实现，用于将 SAR 图像翻译为保留关
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

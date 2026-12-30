@@ -1,6 +1,6 @@
 # decisionbox-io/decisionbox-platform
 
-⭐ 124 · Go · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/decisionbox-io/decisionbox-platform) · [官网](https://decisionbox.io) · 组织维护
+⭐ 125 · Go · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/decisionbox-io/decisionbox-platform) · [官网](https://decisionbox.io) · 组织维护
 
 **连接数据仓库的自主 AI 数据发现分析平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "decisionbox-io/decisionbox-platform 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-18", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 122 --> 125
-    line [123, 124, 123, 124, 124]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-18", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 122 --> 126
+    line [123, 124, 123, 124, 125]
 ```
 
-2026-11-30 123 → 2026-12-29 124（+1）
+2026-12-01 123 → 2026-12-30 125（+2）
 
 
 ---

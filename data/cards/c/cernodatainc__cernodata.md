@@ -1,6 +1,6 @@
 # cernodatainc/cernodata
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/cernodatainc/cernodata) · 个人维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/cernodatainc/cernodata) · 个人维护
 
 **PDF 解析控制层：自动选方法、质检并回退**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cernodatainc/cernodata 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-30"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-30 27 → 2026-12-29 28（+1）
+2026-12-01 27 → 2026-12-30 28（+1）
 
 
 ---

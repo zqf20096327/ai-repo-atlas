@@ -1,6 +1,6 @@
 # mistralai/mistral-common
 
-⭐ 985 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/mistralai/mistral-common) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Mistral 模型官方推理预处理库：分词与请求校验**
 
@@ -11,7 +11,7 @@ Mistral AI 官方开源的推理工具库，提供其模型的 tokenizer、请�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

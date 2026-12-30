@@ -1,6 +1,6 @@
 # Jott2121/ai-career-threat-index
 
-⭐ 14 · Python · MIT · 推送 2026-07-23 · [GitHub](https://github.com/Jott2121/ai-career-threat-index) · [官网](https://jott2121.github.io/ai-career-threat-index/) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-07-23 · [GitHub](https://github.com/Jott2121/ai-career-threat-index) · [官网](https://jott2121.github.io/ai-career-threat-index/) · 组织维护
 
 **300 个美国职业的 AI 替代风险开放评分数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jott2121/ai-career-threat-index 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-30 15（+1）
 
 
 ---

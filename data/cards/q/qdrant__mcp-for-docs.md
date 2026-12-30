@@ -1,6 +1,6 @@
 # qdrant/mcp-for-docs
 
-⭐ 10 · Python · 推送 2026-06-23 · [GitHub](https://github.com/qdrant/mcp-for-docs) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 LLM 提供开发工具文档检索的 MCP 服务器**
 

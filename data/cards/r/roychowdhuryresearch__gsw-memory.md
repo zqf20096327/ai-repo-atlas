@@ -1,6 +1,6 @@
 # roychowdhuryresearch/gsw-memory
 
-⭐ 25 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/roychowdhuryresearch/gsw-memory) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/roychowdhuryresearch/gsw-memory) · 组织维护
 
 **LLM 结构化长期记忆框架：为 RAG 构建生成式语义工作空间**
 
@@ -45,12 +45,12 @@ AAAI-26 与 ICML 2026 两篇论文的官方代码库，以 pip 包形式提供�
 ```mermaid
 xychart-beta
     title "roychowdhuryresearch/gsw-memory 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-10", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-22", "2026-12-30"]
     y-axis "stars" 23 --> 27
-    line [26, 25, 24, 25, 25]
+    line [26, 25, 24, 25, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 25（-1）
+2026-12-01 26 → 2026-12-30 26（+0）
 
 
 ---

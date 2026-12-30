@@ -45,12 +45,12 @@ easy-llama 是包装 llama.cpp C/C++ API（libllama）的 Python 包，用于在
 ```mermaid
 xychart-beta
     title "ddh0/easy-llama 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 105 --> 107
     line [106, 106]
 ```
 
-2026-11-30 106 → 2026-12-29 106（+0）
+2026-12-01 106 → 2026-12-30 106（+0）
 
 
 ---

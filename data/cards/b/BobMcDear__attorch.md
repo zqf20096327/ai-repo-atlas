@@ -1,6 +1,6 @@
 # BobMcDear/attorch
 
-⭐ 611 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/BobMcDear/attorch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Triton 实现的 PyTorch 神经网络层子集库，供开发者改写**
 
@@ -11,7 +11,7 @@ attorch 是用纯 Python 与 OpenAI Triton 编写的 PyTorch nn 模块子集，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

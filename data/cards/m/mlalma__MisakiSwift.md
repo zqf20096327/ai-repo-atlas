@@ -1,6 +1,6 @@
 # mlalma/MisakiSwift
 
-⭐ 35 · Swift · Apache-2.0 · 推送 2026-06-30 · [GitHub](https://github.com/mlalma/MisakiSwift) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Apple 平台的英语 G2P 库，为 Kokoro TTS 生成音素**
 
@@ -11,7 +11,7 @@ Misaki G2P 的 Swift 移植库，将英文文本转换为音素表示，供 Koko
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

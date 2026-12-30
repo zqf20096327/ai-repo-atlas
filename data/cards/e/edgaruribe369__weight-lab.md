@@ -1,6 +1,6 @@
 # edgaruribe369/weight-lab
 
-⭐ 5 · HTML · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/edgaruribe369/weight-lab) · [官网](https://edgaruribe369.github.io/weight-lab/) · 个人维护
+⭐ 5 · HTML · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/edgaruribe369/weight-lab) · [官网](https://edgaruribe369.github.io/weight-lab/) · 个人维护
 
 **个人研究者记录的模型权重合并/压缩/修复工具与小型定理集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "edgaruribe369/weight-lab 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-30"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-24 4 → 2026-12-29 5（+1）
+2026-12-24 4 → 2026-12-30 5（+1）
 
 
 ---

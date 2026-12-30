@@ -1,6 +1,6 @@
 # MnemosyneOS/mnemosyne
 
-⭐ 40 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/MnemosyneOS/mnemosyne) · [官网](https://ai-memory.net) · 个人维护 · 中文 README
+⭐ 41 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/MnemosyneOS/mnemosyne) · [官网](https://ai-memory.net) · 个人维护 · 中文 README
 
 **为 AI agent 提供本地优先长期记忆的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MnemosyneOS/mnemosyne 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 39 --> 42
+    line [40, 41]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-30 41（+1）
 
 
 ---

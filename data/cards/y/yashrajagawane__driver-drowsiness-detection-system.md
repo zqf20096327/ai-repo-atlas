@@ -1,6 +1,6 @@
 # yashrajagawane/driver-drowsiness-detection-system
 
-⭐ 24 · HTML · 推送 2026-09-23 · [GitHub](https://github.com/yashrajagawane/driver-drowsiness-detection-system) · [官网](https://driver-drowsiness-detection-system-42lp.onrender.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器端实时检测驾驶员疲劳并通过短信/电话告警**
 

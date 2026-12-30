@@ -1,6 +1,6 @@
 # sozercan/vekil
 
-⭐ 23 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sozercan/vekil) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 AI 网关：统一 Anthropic/Gemini/OpenAI 接口接入多上游**
 
@@ -11,7 +11,7 @@ Go 编写的反向代理，把 Anthropic、Gemini 和 OpenAI 兼容 API 暴露�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

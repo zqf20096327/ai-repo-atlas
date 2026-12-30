@@ -1,6 +1,6 @@
 # zivtech/accessibility-skills
 
-⭐ 17 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/zivtech/accessibility-skills) · [官网](https://zivtech.github.io/accessibility-skills/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Claude Code 的网页无障碍测试与 WCAG 2.2 审计技能集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

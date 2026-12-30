@@ -1,6 +1,6 @@
 # coko7/latuicon
 
-⭐ 58 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/coko7/latuicon) · 个人维护
+⭐ 59 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/coko7/latuicon) · 个人维护
 
 **终端里的图标选择器：emoji/颜文字/Unicode/Nerd Font**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "coko7/latuicon 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 56 --> 59
-    line [57, 58, 58]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 56 --> 60
+    line [57, 58, 59]
 ```
 
-2026-11-30 57 → 2026-12-29 58（+1）
+2026-12-01 57 → 2026-12-30 59（+2）
 
 
 ---

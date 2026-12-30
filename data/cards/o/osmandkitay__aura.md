@@ -1,6 +1,6 @@
 # osmandkitay/aura
 
-⭐ 108 · TypeScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/osmandkitay/aura) · 个人维护
+⭐ 109 · TypeScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/osmandkitay/aura) · 个人维护
 
 **让网站以声明式清单向 AI agent 开放 HTTP 动作的协议工具链**
 
@@ -47,12 +47,12 @@ AURA 是一个使网页能力可被 AI agent 直接使用的开放协议提案�
 ```mermaid
 xychart-beta
     title "osmandkitay/aura 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 107 --> 109
-    line [108, 108]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 107 --> 110
+    line [108, 109]
 ```
 
-2026-11-30 108 → 2026-12-29 108（+0）
+2026-12-01 108 → 2026-12-30 109（+1）
 
 
 ---

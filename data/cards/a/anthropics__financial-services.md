@@ -1,6 +1,6 @@
 # anthropics/financial-services
 
-⭐ 42,310 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/anthropics/financial-services) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向金融从业者的 Claude 参考智能体、技能与数据连接器合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

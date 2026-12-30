@@ -1,6 +1,6 @@
 # DeepMyst/Mysti
 
-⭐ 1,165 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/DeepMyst/Mysti) · [官网](https://www.deepmyst.com) · 组织维护
+⭐ 1,168 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/DeepMyst/Mysti) · [官网](https://www.deepmyst.com) · 组织维护
 
 **VS Code 多编码 agent 协作扩展：多 agent 讨论、交接与综合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DeepMyst/Mysti 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-15", "2026-12-23", "2026-12-25", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 1161 --> 1166
-    line [1164, 1163, 1162, 1163, 1164, 1165, 1165]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-15", "2026-12-23", "2026-12-25", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 1161 --> 1169
+    line [1164, 1163, 1162, 1163, 1164, 1165, 1168]
 ```
 
-2026-11-30 1,164 → 2026-12-29 1,165（+1）
+2026-12-01 1,164 → 2026-12-30 1,168（+4）
 
 
 ---

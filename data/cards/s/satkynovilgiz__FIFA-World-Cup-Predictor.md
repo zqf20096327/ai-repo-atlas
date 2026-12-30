@@ -1,6 +1,6 @@
 # satkynovilgiz/FIFA-World-Cup-Predictor
 
-⭐ 18 · Jupyter Notebook · 推送 2026-11-24 · [GitHub](https://github.com/satkynovilgiz/FIFA-World-Cup-Predictor) · [官网](https://satkynovilgiz.github.io/FIFA-World-Cup-Predictor/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用机器学习与蒙特卡洛模拟预测世界杯赛果的开源项目**
 

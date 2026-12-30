@@ -1,6 +1,6 @@
 # frefrik/comfyui-flux
 
-⭐ 55 · Shell · 推送 2026-01-07 · [GitHub](https://github.com/frefrik/comfyui-flux) · [官网](https://hub.docker.com/r/frefrik/comfyui-flux) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Docker Compose 运行 ComfyUI 与 FLUX.1 模型的容器化部署方案**
 

@@ -1,6 +1,6 @@
 # alexiosus/KOTfor1C
 
-⭐ 57 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/alexiosus/KOTfor1C) · [官网](https://marketplace.visualstudio.com/items?itemName=AlexeyEremeev.kot-test-toolkit) · 个人维护
+⭐ 57 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/alexiosus/KOTfor1C) · [官网](https://marketplace.visualstudio.com/items?itemName=AlexeyEremeev.kot-test-toolkit) · 个人维护
 
 **1С 测试工程师的 VS Code 工作台：编写、运行与维护 1С 自动化测试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alexiosus/KOTfor1C 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-23", "2026-12-25", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-23", "2026-12-25", "2026-12-28", "2026-12-30"]
     y-axis "stars" 48 --> 58
     line [49, 50, 53, 54, 55, 56, 57, 57]
 ```
 
-2026-11-30 49 → 2026-12-29 57（+8）
+2026-12-01 49 → 2026-12-30 57（+8）
 
 
 ---

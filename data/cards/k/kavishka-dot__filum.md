@@ -1,6 +1,6 @@
 # kavishka-dot/filum
 
-⭐ 29 · C · 推送 2026-05-10 · [GitHub](https://github.com/kavishka-dot/filum) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 MCU 边缘设备的纯 C99 LoRa 联邦学习库**
 

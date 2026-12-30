@@ -1,6 +1,6 @@
 # NASA-EarthRISE/EarthRISE-Applied-Artificial-Intelligence-and-Deep-Learning-Book
 
-⭐ 70 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/NASA-EarthRISE/EarthRISE-Applied-Artificial-Intelligence-and-Deep-Learning-Book) · [官网](https://nasa-earthrise.github.io/EarthRISE-Applied-Artificial-Intelligence-and-Deep-Learning-Book/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向从业者的遥感 AI/深度学习应用教程书（NASA EarthRISE）**
 
@@ -11,7 +11,7 @@ NASA EarthRISE 项目发布的 Quarto 在线书籍，为地球观测领域的从
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

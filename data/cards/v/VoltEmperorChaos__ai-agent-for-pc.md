@@ -1,6 +1,6 @@
 # VoltEmperorChaos/ai-agent-for-pc
 
-⭐ 47 · 推送 2026-09-30 · [GitHub](https://github.com/VoltEmperorChaos/ai-agent-for-pc) · [官网](https://github.com/VoltEmperorChaos/ai-agent-for-pc) · 个人维护
+⭐ 46 · 推送 2026-09-30 · [GitHub](https://github.com/VoltEmperorChaos/ai-agent-for-pc) · [官网](https://github.com/VoltEmperorChaos/ai-agent-for-pc) · 个人维护
 
 **本地 Windows 单文件 AI agent：双击 .exe 即启动**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "VoltEmperorChaos/ai-agent-for-pc 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 45 --> 48
+    line [47, 46]
 ```
 
-2026-11-30 47 → 2026-12-29 47（+0）
+2026-12-01 47 → 2026-12-30 46（-1）
 
 
 ---

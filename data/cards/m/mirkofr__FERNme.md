@@ -1,6 +1,6 @@
 # mirkofr/FERNme
 
-⭐ 27 · Python · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/mirkofr/FERNme) · [官网](https://www.fernme.dev) · 个人维护
+⭐ 28 · Python · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/mirkofr/FERNme) · [官网](https://www.fernme.dev) · 个人维护
 
 **面向 AI agent 的零 LLM 调用个性化记忆引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mirkofr/FERNme 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-30 28（+1）
 
 
 ---

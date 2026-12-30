@@ -1,6 +1,6 @@
 # zqzqz/AdvTrajectoryPrediction
 
-⭐ 122 · Python · 推送 2026-10-08 · [GitHub](https://github.com/zqzqz/AdvTrajectoryPrediction) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **CVPR 2022 论文官方代码：自动驾驶轨迹预测的对抗鲁棒性分析**
 

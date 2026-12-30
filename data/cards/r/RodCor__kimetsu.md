@@ -1,6 +1,6 @@
 # RodCor/kimetsu
 
-⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/RodCor/kimetsu) · 个人维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/RodCor/kimetsu) · 个人维护
 
 **给 Claude Code/Codex 等编码 agent 提供本地持久记忆的旁路工具**
 
@@ -46,12 +46,12 @@ Kimetsu 是一个以 Rust 二进制 + 每项目单个 SQLite 文件形式存在�
 ```mermaid
 xychart-beta
     title "RodCor/kimetsu 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-30 17（+0）
 
 
 ---

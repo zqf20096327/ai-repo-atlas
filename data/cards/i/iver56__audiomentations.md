@@ -1,6 +1,6 @@
 # iver56/audiomentations
 
-⭐ 2,346 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/iver56/audiomentations) · [官网](https://iver56.github.io/audiomentations/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Python 音频数据增强库：为音频 ML 训练提供变换**
 
@@ -11,7 +11,7 @@ Audiomentations 是一个 Python 音频数据增强库，API 设计参考 albume
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

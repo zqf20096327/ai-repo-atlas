@@ -1,6 +1,6 @@
 # lablup/backend.ai-kernels
 
-⭐ 34 · Jupyter Notebook · LGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/lablup/backend.ai-kernels) · [官网](https://www.backend.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Backend.AI 容器内核配方仓库：多语言与深度学习镜像清单**
 
@@ -11,7 +11,7 @@ Lablup 维护的 Backend.AI agent 内核容器配方仓库，列出官方支持�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | LGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

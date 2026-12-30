@@ -1,6 +1,6 @@
 # tensorflow/tfjs-examples
 
-⭐ 6,776 · JavaScript · Apache-2.0 · 推送 2026-09-22 · [GitHub](https://github.com/tensorflow/tfjs-examples) · [官网](https://js.tensorflow.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **TensorFlow.js 官方示例集：浏览器/Node.js 中的训练与推理**
 
@@ -11,7 +11,7 @@ TensorFlow.js 官方维护的示例集合，含 40 余个独立示例目录，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

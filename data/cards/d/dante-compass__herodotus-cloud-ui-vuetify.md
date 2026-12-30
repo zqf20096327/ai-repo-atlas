@@ -1,6 +1,6 @@
 # dante-compass/herodotus-cloud-ui-vuetify
 
-⭐ 12 · Vue · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/dante-compass/herodotus-cloud-ui-vuetify) · [官网](https://www.herodotus.cn) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Dante Cloud 微服务基座的新版前端管理界面（Vuetify 版）**
 
@@ -11,7 +11,7 @@ Herodotus Cloud UI Vuetify 是 Dante Cloud 4.4.X 微服务/单体基座的前端
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

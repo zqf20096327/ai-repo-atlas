@@ -1,6 +1,6 @@
 # huggingface/gpu-fryer
 
-⭐ 423 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/huggingface/gpu-fryer) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **GPU 压力测试工具：检测热降频与性能劣化**
 
@@ -11,7 +11,7 @@ Hugging Face 维护的 GPU 压力测试工具：通过 CUBLAS 执行 8192x8192 �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

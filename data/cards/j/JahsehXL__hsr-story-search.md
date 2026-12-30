@@ -1,6 +1,6 @@
 # JahsehXL/hsr-story-search
 
-⭐ 9 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/JahsehXL/hsr-story-search) · [官网](https://jahsehxx.dpdns.org) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **星穹铁道剧情检索与上下文阅读工具，服务内容创作者**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

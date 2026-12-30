@@ -1,6 +1,6 @@
 # tatwan/ASAC_Data_Science
 
-⭐ 22 · HTML · 推送 2026-11-26 · [GitHub](https://github.com/tatwan/ASAC_Data_Science) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向分析师新手的 BigQuery/Power BI 数据分析课程资料库**
 

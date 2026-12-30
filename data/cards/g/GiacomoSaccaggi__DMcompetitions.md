@@ -1,6 +1,6 @@
 # GiacomoSaccaggi/DMcompetitions
 
-⭐ 11 · HTML · 推送 2026-08-25 · [GitHub](https://github.com/GiacomoSaccaggi/DMcompetitions) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **数据挖掘与机器学习竞赛的解题 notebook 集合**
 

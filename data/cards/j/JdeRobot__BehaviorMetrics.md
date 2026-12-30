@@ -1,6 +1,6 @@
 # JdeRobot/BehaviorMetrics
 
-⭐ 65 · Python · GPL-3.0 · 推送 2026-10-24 · [GitHub](https://github.com/JdeRobot/BehaviorMetrics) · [官网](https://jderobot.github.io/BehaviorMetrics/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自动驾驶方案的仿真评测工具：量化对比各控制器表现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

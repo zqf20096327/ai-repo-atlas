@@ -1,6 +1,6 @@
 # SAP/leanix-ai-plugins
 
-⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/SAP/leanix-ai-plugins) · 组织维护
+⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/SAP/leanix-ai-plugins) · 组织维护
 
 **为 AI 编码代理提供 LeanIX 技能与 MCP 集成的插件集**
 
@@ -44,12 +44,12 @@ SAP LeanIX 官方发布的 Agent Skills 集合：以 sap-leanix 插件打包自�
 ```mermaid
 xychart-beta
     title "SAP/leanix-ai-plugins 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 12（+0）
 
 
 ---

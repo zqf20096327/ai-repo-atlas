@@ -1,6 +1,6 @@
 # brodysmith1/dylan-ipsum
 
-⭐ 17 · Svelte · 推送 2026-06-25 · [GitHub](https://github.com/brodysmith1/dylan-ipsum) · [官网](https://brody.fyi/tools/dylan-ipsum) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **生成 Bob Dylan 歌词随机文本的占位文本生成器**
 

@@ -1,6 +1,6 @@
 # ebrahimpichka/DeepRL-trade
 
-⭐ 21 · Jupyter Notebook · 推送 2026-02-13 · [GitHub](https://github.com/ebrahimpichka/DeepRL-trade) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 PPO/DQN 深度强化学习做 GOOG 股票算法交易的项目**
 

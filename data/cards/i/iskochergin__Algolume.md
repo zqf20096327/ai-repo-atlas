@@ -1,6 +1,6 @@
 # iskochergin/Algolume
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-08-26 · [GitHub](https://github.com/iskochergin/Algolume) · [官网](https://algolume.kochergin.me) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **算法学习者：粘贴 Python 代码逐步可视化其数据结构**
 
@@ -11,7 +11,7 @@ Algolume 接收用户粘贴的 Python 程序，通过 sys.settrace 钩子逐行�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

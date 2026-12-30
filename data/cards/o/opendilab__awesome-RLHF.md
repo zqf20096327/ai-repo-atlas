@@ -1,6 +1,6 @@
 # opendilab/awesome-RLHF
 
-⭐ 4,438 · Apache-2.0 · 推送 2026-05-20 · [GitHub](https://github.com/opendilab/awesome-RLHF) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **RLHF 研究论文策展清单：持续追踪人类反馈强化学习前沿**
 
@@ -11,7 +11,7 @@ opendilab 维护的 RLHF（基于人类反馈的强化学习）研究资源聚�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

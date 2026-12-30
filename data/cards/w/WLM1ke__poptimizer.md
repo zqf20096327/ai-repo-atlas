@@ -1,6 +1,6 @@
 # WLM1ke/poptimizer
 
-⭐ 163 · Python · Unlicense · 推送 2026-12-26 · [GitHub](https://github.com/WLM1ke/poptimizer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **莫斯科交易所股票长期投资组合的自动化优化与推荐系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Unlicense |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # zosmaai/zosma-cowork
 
-⭐ 121 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/zosmaai/zosma-cowork) · [官网](https://www.zosma.ai/zosma-cowork) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向团队的开源 AI 工作平台：跨机器运行与监督 AI agent**
 
@@ -11,7 +11,7 @@ MIT 许可的 work-focused AI agent 平台，供个人、小团队与企业在�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

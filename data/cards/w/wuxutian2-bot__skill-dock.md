@@ -1,6 +1,6 @@
 # wuxutian2-bot/skill-dock
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/wuxutian2-bot/skill-dock) · 个人维护 · 中文 README
+⭐ 9 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/wuxutian2-bot/skill-dock) · 个人维护 · 中文 README
 
 **Windows 灵动岛式 AI Agent Skill 管理：扫描、翻译与跨 Agent 安装**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wuxutian2-bot/skill-dock 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 3 --> 9
-    line [4, 8, 8]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 3 --> 10
+    line [4, 8, 9]
 ```
 
-2026-12-24 4 → 2026-12-29 8（+4）
+2026-12-24 4 → 2026-12-30 9（+5）
 
 
 ---

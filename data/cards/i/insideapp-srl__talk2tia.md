@@ -1,6 +1,6 @@
 # insideapp-srl/talk2tia
 
-⭐ 8 · C# · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/insideapp-srl/talk2tia) · [官网](https://talk2tia.insideapp.it) · 组织维护
+⭐ 10 · C# · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/insideapp-srl/talk2tia) · [官网](https://talk2tia.insideapp.it) · 组织维护
 
 **MCP 服务器：让 AI 助手通过 Openness 操作 TIA Portal 工程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "insideapp-srl/talk2tia 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-22", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8, 8]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-22", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 4 --> 11
+    line [5, 6, 7, 8, 10]
 ```
 
-2026-11-30 5 → 2026-12-29 8（+3）
+2026-12-01 5 → 2026-12-30 10（+5）
 
 
 ---

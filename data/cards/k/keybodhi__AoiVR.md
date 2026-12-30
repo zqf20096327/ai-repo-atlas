@@ -1,6 +1,6 @@
 # keybodhi/AoiVR
 
-⭐ 11 · C# · MIT · 推送 2026-09-03 · [GitHub](https://github.com/keybodhi/AoiVR) · 个人维护 · 中文 README
+⭐ 12 · C# · MIT · 推送 2026-09-03 · [GitHub](https://github.com/keybodhi/AoiVR) · 个人维护 · 中文 README
 
 **住在 SteamVR 控制器上的 VR AI 语音助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "keybodhi/AoiVR 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

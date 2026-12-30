@@ -1,6 +1,6 @@
 # lorraine2/csc411_fall2018_tutorials
 
-⭐ 16 · Jupyter Notebook · MIT · 推送 2026-06-10 · [GitHub](https://github.com/lorraine2/csc411_fall2018_tutorials) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多伦多大学机器学习课程（CSC411/2515）教程资料合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

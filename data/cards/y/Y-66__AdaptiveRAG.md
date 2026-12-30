@@ -1,6 +1,6 @@
 # Y-66/AdaptiveRAG
 
-⭐ 10 · Python · 推送 2026-02-15 · [GitHub](https://github.com/Y-66/AdaptiveRAG) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的自适应 RAG 查询路由与多智能体问答系统**
 

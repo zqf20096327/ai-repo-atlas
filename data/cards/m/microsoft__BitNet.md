@@ -1,6 +1,6 @@
 # microsoft/BitNet
 
-⭐ 43,040 · C++ · MIT · 推送 2026-07-27 · [GitHub](https://github.com/microsoft/BitNet) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **1-bit 大模型的官方 CPU/GPU 推理框架**
 
@@ -11,7 +11,7 @@ bitnet.cpp 是 1-bit LLM（如 BitNet b1.58）的官方推理框架，提供 I2_
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

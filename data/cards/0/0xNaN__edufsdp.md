@@ -1,6 +1,6 @@
 # 0xNaN/edufsdp
 
-⭐ 13 · Python · 推送 2026-01-26 · [GitHub](https://github.com/0xNaN/edufsdp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向教学的 FSDP 最小实现：展示分布式训练分片机制**
 

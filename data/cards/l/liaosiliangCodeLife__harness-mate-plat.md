@@ -1,6 +1,6 @@
 # liaosiliangCodeLife/harness-mate-plat
 
-⭐ 32 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/liaosiliangCodeLife/harness-mate-plat) · [官网](https://harness.alltman.com) · 个人维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/liaosiliangCodeLife/harness-mate-plat) · [官网](https://harness.alltman.com) · 个人维护 · 中文 README
 
 **把本机 AI Agent 变成多人可用 Web 产品的端到端平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "liaosiliangCodeLife/harness-mate-plat 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 29 --> 33
-    line [30, 31, 32, 32]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 29 --> 34
+    line [30, 31, 32, 33]
 ```
 
-2026-11-30 30 → 2026-12-29 32（+2）
+2026-12-01 30 → 2026-12-30 33（+3）
 
 
 ---

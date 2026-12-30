@@ -1,6 +1,6 @@
 # T-Crypt/replicator
 
-⭐ 27 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/T-Crypt/replicator) · [官网](https://t-crypt.github.io/replicator/) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/T-Crypt/replicator) · [官网](https://t-crypt.github.io/replicator/) · 个人维护
 
 **工程师用一句话生成可验证实体模型并导出 CAD/3D 打印**
 
@@ -47,12 +47,12 @@ Replicator 是面向工程师的 3D 建模工作台：用户选定的语言模�
 ```mermaid
 xychart-beta
     title "T-Crypt/replicator 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-09", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-27", "2026-12-30"]
     y-axis "stars" 25 --> 29
-    line [26, 27, 28, 27, 27]
+    line [26, 27, 28, 27, 28]
 ```
 
-2026-11-30 26 → 2026-12-29 27（+1）
+2026-12-01 26 → 2026-12-30 28（+2）
 
 
 ---

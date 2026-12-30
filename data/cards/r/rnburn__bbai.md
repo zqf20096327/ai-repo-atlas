@@ -1,6 +1,6 @@
 # rnburn/bbai
 
-⭐ 63 · Python · CC-BY-4.0 · 推送 2026-02-01 · [GitHub](https://github.com/rnburn/bbai) · [官网](https://buildingblock.ai/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **客观贝叶斯推断与超参数优化的确定性算法库**
 
@@ -11,7 +11,7 @@ Python 库 bbai，提供客观贝叶斯推断（基于 Jeffreys/参考先验）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

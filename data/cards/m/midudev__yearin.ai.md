@@ -1,6 +1,6 @@
 # midudev/yearin.ai
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/midudev/yearin.ai) · [官网](https://yearin.ai) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/midudev/yearin.ai) · [官网](https://yearin.ai) · 个人维护
 
 **把编码 agent 使用历史生成年度统计与可分享视频的 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "midudev/yearin.ai 星数(近 7 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-25", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 11 --> 19
-    line [12, 14, 15, 16, 17, 18, 18]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-25", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 11 --> 20
+    line [12, 14, 15, 16, 17, 18, 19]
 ```
 
-2026-12-16 12 → 2026-12-29 18（+6）
+2026-12-16 12 → 2026-12-30 19（+7）
 
 
 ---

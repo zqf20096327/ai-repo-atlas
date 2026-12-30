@@ -1,6 +1,6 @@
 # yacine-benbaccar/Pool-Detection
 
-⭐ 18 · Jupyter Notebook · 推送 2026-02-18 · [GitHub](https://github.com/yacine-benbaccar/Pool-Detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从卫星图像中检测游泳池的 Convnet 图像分类 POC**
 

@@ -1,6 +1,6 @@
 # team-telnyx/telnyx-code-examples
 
-⭐ 171 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/team-telnyx/telnyx-code-examples) · [官网](https://developers.telnyx.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为开发者提供 Telnyx 语音 AI/通信 API 的示例代码集**
 
@@ -11,7 +11,7 @@ Telnyx 平台的官方示例代码仓库，每个示例为自包含项目，含�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

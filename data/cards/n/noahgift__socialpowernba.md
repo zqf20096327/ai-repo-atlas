@@ -1,6 +1,6 @@
 # noahgift/socialpowernba
 
-⭐ 30 · Jupyter Notebook · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/socialpowernba) · [官网](https://www.amazon.com/Pragmatic-AI-Introduction-Cloud-based-Learning/dp/0134863860) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 R 与 Jupyter 探索 NBA 社交影响力与赛场表现的教材项目**
 
@@ -11,7 +11,7 @@ Pragmatic AI Labs 出品的配套项目（《Pragmatic AI》第 6 章），通�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

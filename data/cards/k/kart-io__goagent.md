@@ -1,6 +1,6 @@
 # kart-io/goagent
 
-⭐ 12 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/kart-io/goagent) · [官网](https://pkg.go.dev/github.com/kart-io/goagent) · 组织维护 · 中文 README
+⭐ 12 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/kart-io/goagent) · [官网](https://pkg.go.dev/github.com/kart-io/goagent) · 组织维护 · 中文 README
 
 **Go 服务用的可恢复、有预算、可观测的 AI Agent 执行内核**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kart-io/goagent 星数(近 4 点)"
-    x-axis ["2026-12-20", "2026-12-23", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-23", "2026-12-27", "2026-12-30"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-12-20 10 → 2026-12-29 12（+2）
+2026-12-20 10 → 2026-12-30 12（+2）
 
 
 ---

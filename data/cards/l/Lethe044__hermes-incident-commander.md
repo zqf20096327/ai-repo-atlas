@@ -1,6 +1,6 @@
 # Lethe044/hermes-incident-commander
 
-⭐ 77 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Lethe044/hermes-incident-commander) · [官网](https://lethe044.github.io/hermes-incident-commander/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Linux 主机/容器事故看门狗：检测故障并用 Claude 生成诊断与告警**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

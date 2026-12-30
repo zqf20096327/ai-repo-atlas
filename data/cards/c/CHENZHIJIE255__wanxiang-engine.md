@@ -1,6 +1,6 @@
 # CHENZHIJIE255/wanxiang-engine
 
-⭐ 3 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/CHENZHIJIE255/wanxiang-engine) · 个人维护 · 中文 README
+⭐ 4 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/CHENZHIJIE255/wanxiang-engine) · 个人维护 · 中文 README
 
 **本地运行的 AI 文字跑团引擎：规则管状态，LLM 管叙事**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CHENZHIJIE255/wanxiang-engine 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-26", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-26 3 → 2026-12-29 3（+0）
+2026-12-26 3 → 2026-12-30 4（+1）
 
 
 ---

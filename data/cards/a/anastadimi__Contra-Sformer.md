@@ -1,6 +1,6 @@
 # anastadimi/Contra-Sformer
 
-⭐ 14 · Python · 推送 2026-11-23 · [GitHub](https://github.com/anastadimi/Contra-Sformer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器人手术技能评估的对比回归 Transformer 论文代码**
 

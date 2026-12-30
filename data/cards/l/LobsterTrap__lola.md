@@ -1,6 +1,6 @@
 # LobsterTrap/lola
 
-⭐ 138 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/LobsterTrap/lola) · [官网](https://getlola.dev/) · 组织维护
+⭐ 137 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/LobsterTrap/lola) · [官网](https://getlola.dev/) · 组织维护
 
 **面向 AI 助手的技能/上下文包管理器，一次编写多处安装**
 
@@ -45,12 +45,12 @@ Lola 是将 Agent 技能与上下文模块打包为可移植包并安装到多�
 ```mermaid
 xychart-beta
     title "LobsterTrap/lola 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-15", "2026-12-20", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-15", "2026-12-20", "2026-12-27", "2026-12-30"]
     y-axis "stars" 134 --> 140
-    line [135, 136, 138, 139, 138, 138]
+    line [135, 136, 138, 139, 138, 137]
 ```
 
-2026-11-30 135 → 2026-12-29 138（+3）
+2026-12-01 135 → 2026-12-30 137（+2）
 
 
 ---

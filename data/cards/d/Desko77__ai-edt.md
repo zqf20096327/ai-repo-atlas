@@ -1,6 +1,6 @@
 # Desko77/ai-edt
 
-⭐ 32 · Java · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Desko77/ai-edt) · [官网](https://desko77.github.io/ai-edt/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **1C:EDT 内的 MCP 服务器，让 AI 代理语义化访问 1C 项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

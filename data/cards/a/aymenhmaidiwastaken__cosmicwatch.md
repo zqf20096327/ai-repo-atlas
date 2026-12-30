@@ -1,6 +1,6 @@
 # aymenhmaidiwastaken/cosmicwatch
 
-⭐ 14 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/aymenhmaidiwastaken/cosmicwatch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **整合 NASA 数据的地球与太空实时监测 AI 仪表盘平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

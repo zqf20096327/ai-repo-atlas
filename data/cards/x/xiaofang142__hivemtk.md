@@ -1,6 +1,6 @@
 # xiaofang142/hivemtk
 
-⭐ 271 · Go · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/xiaofang142/hivemtk) · [官网](https://xapptool.cn/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给销售团队的开源 SCRM/CRM/CDP：AI 线索挖掘、画像与撮合**
 
@@ -11,7 +11,7 @@ HiveMtk 是一套开源 AI 私域营销与销售增长系统，将 SCRM、CRM、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

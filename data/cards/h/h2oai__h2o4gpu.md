@@ -1,6 +1,6 @@
 # h2oai/h2o4gpu
 
-⭐ 466 · C++ · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/h2oai/h2o4gpu) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **H2O.ai 的 GPU 机器学习求解器库，可替换 scikit-learn**
 
@@ -11,7 +11,7 @@ H2O4GPU 是 H2O.ai 维护的 GPU 求解器集合，提供 Python 与 R 两种 AP
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # vector-index-bench/vibe
 
-⭐ 85 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vector-index-bench/vibe) · [官网](https://vector-index-bench.github.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用现代 embedding 数据集评测向量索引算法的基准框架**
 
@@ -11,7 +11,7 @@ VIBE 是一个可扩展的近似最近邻搜索（ANN）基准，用现代 embed
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

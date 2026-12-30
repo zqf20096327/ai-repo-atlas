@@ -1,6 +1,6 @@
 # olimorris/agentsdk.nvim
 
-⭐ 18 · Lua · MIT · 推送 2026-12-25 · [GitHub](https://github.com/olimorris/agentsdk.nvim) · [官网](https://agentsdk.olimorris.dev) · 个人维护
+⭐ 21 · Lua · MIT · 推送 2026-12-28 · [GitHub](https://github.com/olimorris/agentsdk.nvim) · [官网](https://agentsdk.olimorris.dev) · 个人维护
 
 **给 Neovim 插件开发者连接 LLM 与 agent 的 SDK**
 
@@ -46,12 +46,12 @@ AgentSDK.nvim 是一个 Lua SDK，供开发者在 Neovim 插件中通过 HTTP �
 ```mermaid
 xychart-beta
     title "olimorris/agentsdk.nvim 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 19
-    line [3, 16, 15, 17, 18, 18]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 22
+    line [3, 16, 15, 17, 18, 21]
 ```
 
-2026-12-23 3 → 2026-12-29 18（+15）
+2026-12-23 3 → 2026-12-30 21（+18）
 
 
 ---

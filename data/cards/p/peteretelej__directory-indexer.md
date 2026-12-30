@@ -1,6 +1,6 @@
 # peteretelej/directory-indexer
 
-⭐ 17 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/peteretelej/directory-indexer) · [官网](https://etelej.com/apps/directory-indexer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将本地目录索引为知识库、供 AI 助手语义检索的 MCP Server**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

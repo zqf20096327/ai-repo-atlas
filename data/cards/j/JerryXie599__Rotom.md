@@ -1,6 +1,6 @@
 # JerryXie599/Rotom
 
-⭐ 13 · Python · 推送 2026-11-11 · [GitHub](https://github.com/JerryXie599/Rotom) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自动化 CTF/众测/渗透解题 Agent 平台，全程审计**
 

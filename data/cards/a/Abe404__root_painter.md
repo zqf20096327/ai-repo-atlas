@@ -1,6 +1,6 @@
 # Abe404/root_painter
 
-⭐ 86 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Abe404/root_painter) · [官网](https://nph.onlinelibrary.wiley.com/doi/full/10.1111/nph.18387) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **生物图像深度学习分割 GUI 软件：人机回环纠错标注训练**
 
@@ -11,7 +11,7 @@ RootPainter 是用于生物图像分析的 GUI 软件，通过人机回环（hum
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

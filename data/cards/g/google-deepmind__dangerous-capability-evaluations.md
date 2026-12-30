@@ -1,6 +1,6 @@
 # google-deepmind/dangerous-capability-evaluations
 
-⭐ 77 · Python · Apache-2.0 · 推送 2026-06-16 · [GitHub](https://github.com/google-deepmind/dangerous-capability-evaluations) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **供复现前沿模型危险能力评测的资源数据集**
 
@@ -11,7 +11,7 @@ DeepMind 论文《Evaluating Frontier Models for Dangerous Capabilities》的评
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # lxcong/deepseek-harness-book
 
-⭐ 16 · CC-BY-SA-4.0 · 推送 2026-08-13 · [GitHub](https://github.com/lxcong/deepseek-harness-book) · 个人维护 · 中文 README
+⭐ 17 · CC-BY-SA-4.0 · 推送 2026-08-13 · [GitHub](https://github.com/lxcong/deepseek-harness-book) · 个人维护 · 中文 README
 
 **面向工程师的 DeepSeek Harness 源码解读开源书**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lxcong/deepseek-harness-book 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-16", "2026-12-18", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 11 --> 17
-    line [12, 13, 14, 15, 16, 16]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-16", "2026-12-18", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 11 --> 18
+    line [12, 13, 14, 15, 16, 17]
 ```
 
-2026-11-30 12 → 2026-12-29 16（+4）
+2026-12-01 12 → 2026-12-30 17（+5）
 
 
 ---

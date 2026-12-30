@@ -1,6 +1,6 @@
 # m-kortas/Sound-based-bird-species-detection
 
-⭐ 102 · Jupyter Notebook · 推送 2026-04-14 · [GitHub](https://github.com/m-kortas/Sound-based-bird-species-detection) · [官网](https://wimlds.voicelab.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于声音的中欧鸟类物种识别 Web 应用与训练流程**
 

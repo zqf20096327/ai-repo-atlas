@@ -1,6 +1,6 @@
 # KuOnoda/AutoRef
 
-⭐ 44 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/KuOnoda/AutoRef) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **论文代码库：自动优化多参考图像生成的编排程序**
 
@@ -11,7 +11,7 @@ ICLR 2027 论文 AutoRef 的官方实现。方法保持图像生成器与推理�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

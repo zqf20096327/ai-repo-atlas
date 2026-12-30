@@ -1,6 +1,6 @@
 # gorgonia/tensor
 
-⭐ 378 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/gorgonia/tensor) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 Go 提供面向机器学习的通用 n 维张量运算库**
 
@@ -11,7 +11,7 @@ Go 语言的 n 维数组（张量）库，提供算术、比较与线性代数�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

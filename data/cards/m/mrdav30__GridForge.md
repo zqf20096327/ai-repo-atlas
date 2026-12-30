@@ -1,6 +1,6 @@
 # mrdav30/GridForge
 
-⭐ 22 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mrdav30/GridForge) · [官网](https://mrdav30.github.io/GridForge/) · 个人维护
+⭐ 22 · C# · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mrdav30/GridForge) · [官网](https://mrdav30.github.io/GridForge/) · 个人维护
 
 **.NET 游戏与仿真开发者的确定性体素网格系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mrdav30/GridForge 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
     y-axis "stars" 21 --> 24
     line [23, 22, 22]
 ```
 
-2026-11-30 23 → 2026-12-29 22（-1）
+2026-12-01 23 → 2026-12-30 22（-1）
 
 
 ---

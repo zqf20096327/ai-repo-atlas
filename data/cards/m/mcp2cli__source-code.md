@@ -1,6 +1,6 @@
 # mcp2cli/source-code
 
-⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/mcp2cli/source-code) · [官网](https://mcp2cli.dev) · 个人维护
+⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/mcp2cli/source-code) · [官网](https://mcp2cli.dev) · 个人维护
 
 **把 MCP 服务器转换为可脚本化 CLI 工具的开发者适配器**
 
@@ -47,12 +47,12 @@ Rust 编写的命令行适配器，自动发现 MCP 服务器的 tools/resources
 ```mermaid
 xychart-beta
     title "mcp2cli/source-code 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-29"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17, 17]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-30"]
+    y-axis "stars" 13 --> 19
+    line [14, 15, 16, 17, 18]
 ```
 
-2026-11-30 14 → 2026-12-29 17（+3）
+2026-12-01 14 → 2026-12-30 18（+4）
 
 
 ---

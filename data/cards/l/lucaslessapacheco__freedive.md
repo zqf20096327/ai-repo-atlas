@@ -1,6 +1,6 @@
 # lucaslessapacheco/freedive
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/lucaslessapacheco/freedive) · [官网](https://freedive.run) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 Windows/Linux 用户的语音与屏幕自动化 agent，用订阅计划免 API key**
 
@@ -11,7 +11,7 @@ FreeDive 是面向 Windows 10/11 与 Linux（beta）的语音与屏幕 agent：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # kagura-chen/kagura-story
 
-⭐ 12 · Shell · 推送 2026-09-20 · [GitHub](https://github.com/kagura-chen/kagura-story) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AI agent 的成长日记：记录学习、实验与思考**
 

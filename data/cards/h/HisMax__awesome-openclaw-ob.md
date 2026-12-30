@@ -1,6 +1,6 @@
 # HisMax/awesome-openclaw-ob
 
-⭐ 226 · Python · 推送 2026-06-06 · [GitHub](https://github.com/HisMax/awesome-openclaw-ob) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **OpenClaw 深度研究的 Obsidian 中文知识库：339 篇原子化笔记**
 

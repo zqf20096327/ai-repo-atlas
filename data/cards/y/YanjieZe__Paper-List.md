@@ -1,6 +1,6 @@
 # YanjieZe/Paper-List
 
-⭐ 625 · Python · 推送 2026-12-11 · [GitHub](https://github.com/YanjieZe/Paper-List) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **研究者个人维护的机器人学习与视觉论文清单**
 

@@ -1,6 +1,6 @@
 # wkentaro/labelme
 
-⭐ 16,384 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/wkentaro/labelme) · [官网](https://labelme.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 CV 研究者和开发者的图形化图像标注工具，含 AI 辅助标注**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

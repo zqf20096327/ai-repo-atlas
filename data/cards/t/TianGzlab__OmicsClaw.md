@@ -1,6 +1,6 @@
 # TianGzlab/OmicsClaw
 
-⭐ 162 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/TianGzlab/OmicsClaw) · [官网](https://TianGzlab.github.io/OmicsClaw/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **多组学研究的对话式 AI agent，88 个分析技能，CLI+桌面端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

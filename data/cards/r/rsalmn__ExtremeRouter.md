@@ -1,6 +1,6 @@
 # rsalmn/ExtremeRouter
 
-⭐ 69 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/rsalmn/ExtremeRouter) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自托管 AI 网关：统一接入 304+ 提供商并路由编码工具流量**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

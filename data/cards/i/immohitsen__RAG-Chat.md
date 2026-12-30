@@ -1,6 +1,6 @@
 # immohitsen/RAG-Chat
 
-⭐ 21 · JavaScript · 推送 2026-09-08 · [GitHub](https://github.com/immohitsen/RAG-Chat) · [官网](https://rag-chat-lac.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向终端用户的文档问答应用：上传文件、基于文档获得带引用的回答**
 

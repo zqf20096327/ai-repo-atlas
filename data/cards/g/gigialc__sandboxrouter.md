@@ -1,6 +1,6 @@
 # gigialc/sandboxrouter
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/gigialc/sandboxrouter) · [官网](https://www.sandboxrouter.ai) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/gigialc/sandboxrouter) · [官网](https://www.sandboxrouter.ai) · 个人维护
 
 **统一 API 路由 37 个 AI 沙箱服务商，按价格/速度自动选择与回退**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gigialc/sandboxrouter 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-23", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-23", "2026-12-26", "2026-12-30"]
     y-axis "stars" 4 --> 18
     line [5, 9, 10, 12, 13, 15, 16, 17, 17]
 ```
 
-2026-11-30 5 → 2026-12-29 17（+12）
+2026-12-01 5 → 2026-12-30 17（+12）
 
 
 ---

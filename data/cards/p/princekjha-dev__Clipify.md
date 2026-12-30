@@ -1,6 +1,6 @@
 # princekjha-dev/Clipify
 
-⭐ 27 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/princekjha-dev/Clipify) · [官网](https://clipify-in.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向内容团队的 AI 长视频切短视频生成工具**
 
@@ -11,7 +11,7 @@ Clipify 将长视频转换为适配各平台的短视频：从本地文件或 Yo
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

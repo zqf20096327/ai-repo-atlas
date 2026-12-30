@@ -1,6 +1,6 @@
 # saurabheights/Pixion
 
-⭐ 17 · Python · MIT · 推送 2026-02-02 · [GitHub](https://github.com/saurabheights/Pixion) · [官网](https://pixion.readthedocs.io/en/latest/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Pixel Perception 团队的计算机视觉工具与库**
 
@@ -11,7 +11,7 @@ Pixel Perception 团队开源的 Python 库 pixion，附带 hue-picker 额外工
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

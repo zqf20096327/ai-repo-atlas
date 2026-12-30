@@ -1,6 +1,6 @@
 # Hazrat-Ali9/Agentic-Engineering
 
-⭐ 67 · 推送 2026-12-09 · [GitHub](https://github.com/Hazrat-Ali9/Agentic-Engineering) · [官网](https://github.com/Hazrat-Ali9/Agentic-Engineering) · 个人维护
+⭐ 69 · 推送 2026-12-09 · [GitHub](https://github.com/Hazrat-Ali9/Agentic-Engineering) · [官网](https://github.com/Hazrat-Ali9/Agentic-Engineering) · 个人维护
 
 **讲解 Agentic AI 工程学科的知识型指南仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hazrat-Ali9/Agentic-Engineering 星数(近 10 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 51 --> 68
-    line [52, 56, 57, 58, 59, 60, 65, 66, 67, 67]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 51 --> 70
+    line [52, 56, 57, 58, 59, 60, 65, 66, 67, 69]
 ```
 
-2026-12-12 52 → 2026-12-29 67（+15）
+2026-12-12 52 → 2026-12-30 69（+17）
 
 
 ---

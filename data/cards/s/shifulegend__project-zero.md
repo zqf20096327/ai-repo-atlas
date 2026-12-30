@@ -1,6 +1,6 @@
 # shifulegend/project-zero
 
-⭐ 63 · C · MIT · 推送 2026-12-27 · [GitHub](https://github.com/shifulegend/project-zero) · [官网](https://github.com/shifulegend/project-zero/discussions) · 个人维护
+⭐ 64 · C · MIT · 推送 2026-12-27 · [GitHub](https://github.com/shifulegend/project-zero) · [官网](https://github.com/shifulegend/project-zero/discussions) · 个人维护
 
 **纯 C 编写的 CPU 端 LLM 推理引擎，无 GPU 无依赖**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shifulegend/project-zero 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 57 --> 64
-    line [58, 59, 61, 62, 63, 63]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 57 --> 65
+    line [58, 59, 61, 62, 63, 64]
 ```
 
-2026-11-30 58 → 2026-12-29 63（+5）
+2026-12-01 58 → 2026-12-30 64（+6）
 
 
 ---

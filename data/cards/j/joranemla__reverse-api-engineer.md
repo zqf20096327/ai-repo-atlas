@@ -1,6 +1,6 @@
 # joranemla/reverse-api-engineer
 
-⭐ 688 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/joranemla/reverse-api-engineer) · [官网](https://joranemla.github.io/reverse-api-engineer/) · 个人维护
+⭐ 686 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/joranemla/reverse-api-engineer) · [官网](https://joranemla.github.io/reverse-api-engineer/) · 个人维护
 
 **浏览一次站点，生成其真实接口的类型化 API 客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "joranemla/reverse-api-engineer 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
-    y-axis "stars" 687 --> 689
-    line [688, 688]
+    x-axis ["2026-12-26", "2026-12-30"]
+    y-axis "stars" 685 --> 689
+    line [688, 686]
 ```
 
-2026-12-26 688 → 2026-12-29 688（+0）
+2026-12-26 688 → 2026-12-30 686（-2）
 
 
 ---

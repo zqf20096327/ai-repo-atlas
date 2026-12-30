@@ -1,6 +1,6 @@
 # wasikahmed/dataScience-and-ML
 
-⭐ 17 · Jupyter Notebook · 推送 2026-10-03 · [GitHub](https://github.com/wasikahmed/dataScience-and-ML) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人学习笔记仓库：Python 数据与机器学习栈实践 notebook**
 

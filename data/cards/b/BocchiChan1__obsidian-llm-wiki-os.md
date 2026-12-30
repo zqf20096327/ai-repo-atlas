@@ -1,6 +1,6 @@
 # BocchiChan1/obsidian-llm-wiki-os
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/BocchiChan1/obsidian-llm-wiki-os) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/BocchiChan1/obsidian-llm-wiki-os) · 个人维护
 
 **把 Obsidian 知识库改造成带本地 AI 检索与安全护栏的知识管理架构包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BocchiChan1/obsidian-llm-wiki-os 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-26 3 → 2026-12-29 4（+1）
+2026-12-26 3 → 2026-12-30 4（+1）
 
 
 ---

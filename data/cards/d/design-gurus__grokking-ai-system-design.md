@@ -1,6 +1,6 @@
 # design-gurus/grokking-ai-system-design
 
-⭐ 10 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/design-gurus/grokking-ai-system-design) · 组织维护
+⭐ 11 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/design-gurus/grokking-ai-system-design) · 组织维护
 
 **AI 系统设计面试的免费开源学习手册与参考清单**
 
@@ -46,12 +46,12 @@ DesignGurus.io 维护的《Grokking the AI System Design Interview》课程免�
 ```mermaid
 xychart-beta
     title "design-gurus/grokking-ai-system-design 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-16", "2026-12-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-16 10 → 2026-12-29 10（+0）
+2026-12-16 10 → 2026-12-30 11（+1）
 
 
 ---

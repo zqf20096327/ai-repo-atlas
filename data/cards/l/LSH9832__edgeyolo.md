@@ -1,6 +1,6 @@
 # LSH9832/edgeyolo
 
-⭐ 531 · Python · Apache-2.0 · 推送 2026-04-20 · [GitHub](https://github.com/LSH9832/edgeyolo) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向边缘设备的无锚框实时目标检测器（含训练与多平台部署）**
 
@@ -11,7 +11,7 @@ EdgeYOLO 是一个 anchor-free 单阶段目标检测模型，在 COCO2017 上达
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

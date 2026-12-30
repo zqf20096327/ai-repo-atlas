@@ -1,6 +1,6 @@
 # Trustworthy-ML-Lab/posthoc-generative-cbm
 
-⭐ 21 · Jupyter Notebook · 推送 2026-07-13 · [GitHub](https://github.com/Trustworthy-ML-Lab/posthoc-generative-cbm) · [官网](https://lilywenglab.github.io/posthoc-generative-cbm/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **CVPR 2025 论文官方代码：将预训练生成模型事后改造为可解释概念瓶颈模型**
 

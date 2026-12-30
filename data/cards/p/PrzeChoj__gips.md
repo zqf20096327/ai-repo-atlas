@@ -1,6 +1,6 @@
 # PrzeChoj/gips
 
-⭐ 10 · R · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/PrzeChoj/gips) · [官网](https://przechoj.github.io/gips/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **高斯变量置换对称性发现与协方差估计的 R 包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

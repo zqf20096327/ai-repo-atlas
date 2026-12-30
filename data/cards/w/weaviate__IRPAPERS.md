@@ -1,6 +1,6 @@
 # weaviate/IRPAPERS
 
-⭐ 34 · Jupyter Notebook · MIT · 推送 2026-09-30 · [GitHub](https://github.com/weaviate/IRPAPERS) · [官网](https://arxiv.org/pdf/2602.17687) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **科学文献视觉检索与问答基准数据集，附双榜单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

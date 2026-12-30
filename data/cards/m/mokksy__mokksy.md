@@ -1,6 +1,6 @@
 # mokksy/mokksy
 
-⭐ 56 · Kotlin · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/mokksy/mokksy) · [官网](https://mokksy.dev) · 组织维护
+⭐ 56 · Kotlin · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/mokksy/mokksy) · [官网](https://mokksy.dev) · 组织维护
 
 **本地 mock 服务器：替代真实 LLM API 做集成测试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mokksy/mokksy 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-16", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-12", "2026-12-16", "2026-12-24", "2026-12-30"]
     y-axis "stars" 52 --> 57
     line [53, 55, 56, 56]
 ```
 
-2026-12-12 53 → 2026-12-29 56（+3）
+2026-12-12 53 → 2026-12-30 56（+3）
 
 
 ---

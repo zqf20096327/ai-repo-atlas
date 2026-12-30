@@ -1,6 +1,6 @@
 # gabrielpreda/Kaggle
 
-⭐ 42 · Jupyter Notebook · 推送 2026-10-19 · [GitHub](https://github.com/gabrielpreda/Kaggle) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Kaggle 数据竞赛与数据集的 Notebook 脚本合集**
 

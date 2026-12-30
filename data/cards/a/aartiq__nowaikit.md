@@ -1,6 +1,6 @@
 # aartiq/nowaikit
 
-⭐ 22 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/aartiq/nowaikit) · [官网](https://nowaikit.com) · 组织维护
+⭐ 22 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/aartiq/nowaikit) · [官网](https://nowaikit.com) · 组织维护
 
 **将 Claude、Copilot 等 AI 客户端接入 ServiceNow 的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aartiq/nowaikit 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-16", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-16", "2026-12-21", "2026-12-30"]
     y-axis "stars" 17 --> 23
     line [18, 19, 20, 21, 22, 22]
 ```
 
-2026-11-30 18 → 2026-12-29 22（+4）
+2026-12-01 18 → 2026-12-30 22（+4）
 
 
 ---

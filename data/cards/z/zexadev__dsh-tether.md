@@ -1,6 +1,6 @@
 # zexadev/dsh-tether
 
-⭐ 127 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/zexadev/dsh-tether) · [官网](https://dsh-tether.zexa.cc/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **手机远程使用电脑上的 DSH 编码代理，点对点直连**
 
@@ -11,7 +11,7 @@ DSH Tether 是 DeepSeek Harness (dsh) 的独立社区移动客户端插件，声
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # zixinwng/verqua
 
-⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/zixinwng/verqua) · [官网](https://verqua.zixinwng.workers.dev/) · 个人维护 · 中文 README
+⭐ 34 · TypeScript · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/zixinwng/verqua) · [官网](https://verqua.zixinwng.workers.dev/) · 个人维护 · 中文 README
 
 **搜索质量与相关性运营平台：评测、badcase 治理、A/B 实验与网关**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zixinwng/verqua 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-12-28 33 → 2026-12-29 33（+0）
+2026-12-28 33 → 2026-12-30 34（+1）
 
 
 ---

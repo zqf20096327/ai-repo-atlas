@@ -46,12 +46,12 @@ Doofinder 官方 Magento 2 集成模块，将商店搜索接入 Doofinder 服务
 ```mermaid
 xychart-beta
     title "doofinder/doofinder-magento2 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-30 13（+0）
 
 
 ---

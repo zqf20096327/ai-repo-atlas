@@ -1,6 +1,6 @@
 # silviutroscot/CodeSLAM
 
-⭐ 209 · Python · 推送 2026-03-26 · [GitHub](https://github.com/silviutroscot/CodeSLAM) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **CodeSLAM 论文 PyTorch 实现：紧凑深度表示的单目稠密 SLAM**
 

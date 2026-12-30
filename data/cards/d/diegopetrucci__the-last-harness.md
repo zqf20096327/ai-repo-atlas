@@ -1,6 +1,6 @@
 # diegopetrucci/the-last-harness
 
-⭐ 40 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/diegopetrucci/the-last-harness) · 个人维护
+⭐ 40 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/diegopetrucci/the-last-harness) · 个人维护
 
 **面向软件工程师的终端 coding-agent 编排工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "diegopetrucci/the-last-harness 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-30"]
     y-axis "stars" 38 --> 41
     line [39, 40, 40]
 ```
 
-2026-11-30 39 → 2026-12-29 40（+1）
+2026-12-01 39 → 2026-12-30 40（+1）
 
 
 ---

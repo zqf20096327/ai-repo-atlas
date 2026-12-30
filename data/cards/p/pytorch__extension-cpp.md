@@ -1,6 +1,6 @@
 # pytorch/extension-cpp
 
-⭐ 1,204 · Python · 推送 2026-11-10 · [GitHub](https://github.com/pytorch/extension-cpp) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PyTorch 官方 C++/CUDA 扩展编写示例仓库**
 

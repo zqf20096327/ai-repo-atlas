@@ -1,6 +1,6 @@
 # mlwithme/MachineLearningWithMe
 
-⭐ 282 · Jupyter Notebook · 推送 2026-07-11 · [GitHub](https://github.com/mlwithme/MachineLearningWithMe) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **机器学习算法原理与从零实现的教程仓库（配书/视频）**
 

@@ -1,6 +1,6 @@
 # midudev/isbetter.ai
 
-⭐ 65 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/midudev/isbetter.ai) · [官网](https://isbetter.ai) · 个人维护
+⭐ 65 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/midudev/isbetter.ai) · [官网](https://isbetter.ai) · 个人维护
 
 **在同一提示词下盲测对比多个 AI 模型的输出、速度与成本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "midudev/isbetter.ai 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-30"]
     y-axis "stars" 61 --> 66
     line [62, 63, 64, 65, 65]
 ```
 
-2026-11-30 62 → 2026-12-29 65（+3）
+2026-12-01 62 → 2026-12-30 65（+3）
 
 
 ---

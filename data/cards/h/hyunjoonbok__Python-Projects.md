@@ -1,6 +1,6 @@
 # hyunjoonbok/Python-Projects
 
-⭐ 48 · Jupyter Notebook · 推送 2026-07-02 · [GitHub](https://github.com/hyunjoonbok/Python-Projects) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人数据科学项目集：营销分析与ML/DL建模的Jupyter笔记本合集**
 

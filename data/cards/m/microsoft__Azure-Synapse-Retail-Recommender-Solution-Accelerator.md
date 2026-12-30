@@ -1,6 +1,6 @@
 # microsoft/Azure-Synapse-Retail-Recommender-Solution-Accelerator
 
-⭐ 44 · TypeScript · MIT · 推送 2026-05-09 · [GitHub](https://github.com/microsoft/Azure-Synapse-Retail-Recommender-Solution-Accelerator) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Azure 零售推荐系统端到端解决方案加速器，面向开发者**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

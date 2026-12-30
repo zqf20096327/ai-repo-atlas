@@ -1,6 +1,6 @@
 # xiaotonng/pikiloom
 
-⭐ 292 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/xiaotonng/pikiloom) · [官网](https://xiaotonng.github.io/pikiloom/) · 个人维护 · 中文 README
+⭐ 292 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/xiaotonng/pikiloom) · [官网](https://xiaotonng.github.io/pikiloom/) · 个人维护 · 中文 README
 
 **开源多 Agent 编排器：从 IM/Web/CLI 并行驱动多个 AI Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiaotonng/pikiloom 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-18", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-18", "2026-12-28", "2026-12-30"]
     y-axis "stars" 290 --> 293
     line [291, 292, 291, 292, 292]
 ```
 
-2026-11-30 291 → 2026-12-29 292（+1）
+2026-12-01 291 → 2026-12-30 292（+1）
 
 
 ---

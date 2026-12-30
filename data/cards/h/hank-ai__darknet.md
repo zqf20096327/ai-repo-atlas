@@ -1,6 +1,6 @@
 # hank-ai/darknet
 
-⭐ 868 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/hank-ai/darknet) · [官网](https://www.ccoderun.ca/darknet/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **C/C++/CUDA 实现的 Darknet/YOLO 目标检测框架**
 
@@ -11,7 +11,7 @@ Darknet 是用 C、C++ 和 CUDA 编写的开源神经网络框架，运行 YOLO 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

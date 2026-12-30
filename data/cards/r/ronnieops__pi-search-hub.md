@@ -1,6 +1,6 @@
 # ronnieops/pi-search-hub
 
-⭐ 53 · TypeScript · 推送 2026-07-24 · [GitHub](https://github.com/ronnieops/pi-search-hub) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 pi 编码 agent 提供统一 web 搜索与网页读取的扩展**
 

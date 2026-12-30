@@ -47,12 +47,12 @@ Windows 桌面 IDE，面向 PLC 工程师。通过官方 Openness API 连接西�
 ```mermaid
 xychart-beta
     title "StaniB88/AnyAutomationStudio 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-30"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 16（+1）
+2026-12-01 15 → 2026-12-30 16（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # raseidi/skpm
 
-⭐ 28 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/raseidi/skpm) · [官网](https://skpm.readthedocs.io/en/latest/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 scikit-learn 的过程挖掘库：把事件日志变成无泄漏的监督学习问题**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

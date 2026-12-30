@@ -1,6 +1,6 @@
 # antononcube/Raku-WWW-OpenAI
 
-⭐ 10 · Raku · Artistic-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/antononcube/Raku-WWW-OpenAI) · [官网](https://raku.land/zef:antononcube/WWW::OpenAI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Raku 语言的 OpenAI API 访问库，封装文本/图像/音频/嵌入接口**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | Artistic-2.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

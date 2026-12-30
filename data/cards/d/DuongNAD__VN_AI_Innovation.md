@@ -1,6 +1,6 @@
 # DuongNAD/VN_AI_Innovation
 
-⭐ 10 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/DuongNAD/VN_AI_Innovation) · [官网](https://vn-ai-innovation-iota.vercel.app) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向越南公民与企业的行政手续 AI 助手**
 

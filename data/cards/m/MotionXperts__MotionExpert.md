@@ -1,6 +1,6 @@
 # MotionXperts/MotionExpert
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/MotionXperts/MotionExpert) · [官网](https://motionxperts.github.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于动作分析生成体育教学指导指令的研究模型（ACL 2025）**
 
@@ -11,7 +11,7 @@ CoachMe 是一篇 ACL 2025 论文的配套代码库，实现一个基于参考�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

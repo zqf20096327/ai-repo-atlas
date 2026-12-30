@@ -1,6 +1,6 @@
 # rmsander/learning-machine_learning
 
-⭐ 14 · Jupyter Notebook · 推送 2026-11-30 · [GitHub](https://github.com/rmsander/learning-machine_learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习入门学习资源库：教程、概念讲义与多语言练习**
 

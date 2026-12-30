@@ -1,6 +1,6 @@
 # hrygo/hotplex
 
-⭐ 53 · Go · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/hrygo/hotplex) · [官网](https://github.com/hrygo/hotplex) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自托管网关：把 AI 编码 agent 接入 Web、Slack、飞书等团队场景**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

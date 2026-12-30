@@ -1,6 +1,6 @@
 # Elkhn/mcp-playground
 
-⭐ 47 · Python · 推送 2026-03-05 · [GitHub](https://github.com/Elkhn/mcp-playground) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Streamlit 的多 MCP 工具 LLM 对话应用，Docker 编排**
 

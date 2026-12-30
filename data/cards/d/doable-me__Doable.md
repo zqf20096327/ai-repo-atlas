@@ -1,6 +1,6 @@
 # doable-me/Doable
 
-⭐ 68 · TypeScript · MIT · 推送 2026-07-21 · [GitHub](https://github.com/doable-me/Doable) · [官网](https://doable.me) · 组织维护
+⭐ 69 · TypeScript · MIT · 推送 2026-07-21 · [GitHub](https://github.com/doable-me/Doable) · [官网](https://doable.me) · 组织维护
 
 **面向团队的自托管多租户 AI 应用构建平台**
 
@@ -47,12 +47,12 @@ MIT 许可的自托管 AI 应用构建器：用户用自然语言描述需求，
 ```mermaid
 xychart-beta
     title "doable-me/Doable 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 63 --> 69
-    line [64, 65, 66, 67, 68, 68]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 63 --> 70
+    line [64, 65, 66, 67, 68, 69]
 ```
 
-2026-11-30 64 → 2026-12-29 68（+4）
+2026-12-01 64 → 2026-12-30 69（+5）
 
 
 ---

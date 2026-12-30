@@ -1,6 +1,6 @@
 # wiki3-ai/agent-client-kernel
 
-⭐ 37 · Jupyter Notebook · BSD-3-Clause · 推送 2026-05-16 · [GitHub](https://github.com/wiki3-ai/agent-client-kernel) · [官网](https://wiki3-ai.github.io/agent-client-kernel/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Jupyter Kernel：作为 ACP 客户端在笔记本中接入编码 agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

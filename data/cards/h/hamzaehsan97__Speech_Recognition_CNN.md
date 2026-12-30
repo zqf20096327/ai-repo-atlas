@@ -1,6 +1,6 @@
 # hamzaehsan97/Speech_Recognition_CNN
 
-⭐ 10 · Python · 推送 2026-12-22 · [GitHub](https://github.com/hamzaehsan97/Speech_Recognition_CNN) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Keras CNN 构建语音识别模型的开发者项目**
 

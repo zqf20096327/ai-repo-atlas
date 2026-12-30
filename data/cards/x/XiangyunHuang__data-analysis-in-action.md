@@ -1,6 +1,6 @@
 # XiangyunHuang/data-analysis-in-action
 
-⭐ 95 · TeX · 推送 2026-05-10 · [GitHub](https://github.com/XiangyunHuang/data-analysis-in-action) · [官网](https://xiangyunhuang.github.io/data-analysis-in-action/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **《R 语言数据分析实战》书稿源码仓库（写作中）**
 

@@ -1,6 +1,6 @@
 # AI-SDC/SACRO-ML
 
-⭐ 49 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/AI-SDC/SACRO-ML) · [官网](https://ai-sdc.github.io/SACRO-ML/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向研究者的 ML 模型统计披露控制评估工具包**
 
@@ -11,7 +11,7 @@ sacroml 包用于管理训练后 ML 模型的统计披露控制（SDC），分�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

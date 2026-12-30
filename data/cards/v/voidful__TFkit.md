@@ -1,6 +1,6 @@
 # voidful/TFkit
 
-⭐ 56 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/voidful/TFkit) · [官网](https://voidful.github.io/TFkit/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 transformers 的多任务 NLP 训练工具包**
 
@@ -11,7 +11,7 @@ TFKit 是一个以文本生成为主要方向的 NLP 工具包，在统一框架
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Sanane001/torch-hydra-starter
 
-⭐ 55 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/Sanane001/torch-hydra-starter) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向研究者的 PyTorch+Hydra 深度学习实验模板**
 

@@ -1,6 +1,6 @@
 # microsoft/Prior-Authorization-Multi-Agent-Solution-Accelerator
 
-⭐ 23 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/microsoft/Prior-Authorization-Multi-Agent-Solution-Accelerator) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向医保支付方的 AI 预授权审查多智能体方案加速器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

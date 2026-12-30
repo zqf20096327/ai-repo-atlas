@@ -1,6 +1,6 @@
 # LSTM-Kirigaya/DiskRookie
 
-⭐ 81 · TypeScript · NOASSERTION · 推送 2026-04-12 · [GitHub](https://github.com/LSTM-Kirigaya/DiskRookie) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向小白的 AI 磁盘清理助手：扫描分析并建议删除或迁移**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

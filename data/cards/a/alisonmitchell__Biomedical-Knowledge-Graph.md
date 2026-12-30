@@ -1,6 +1,6 @@
 # alisonmitchell/Biomedical-Knowledge-Graph
 
-⭐ 18 · Jupyter Notebook · 推送 2026-05-29 · [GitHub](https://github.com/alisonmitchell/Biomedical-Knowledge-Graph) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从新冠药物重用文献抽取实体关系构建生物医学知识图谱**
 

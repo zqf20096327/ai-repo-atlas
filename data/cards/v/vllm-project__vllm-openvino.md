@@ -1,6 +1,6 @@
 # vllm-project/vllm-openvino
 
-⭐ 64 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/vllm-project/vllm-openvino) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 vLLM 提供 OpenVINO 后端的推理插件，支持 Intel CPU/GPU**
 
@@ -11,7 +11,7 @@ vLLM 的 OpenVINO 后端插件，在支持 AVX2 的 x86-64 CPU 以及 Intel 集�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

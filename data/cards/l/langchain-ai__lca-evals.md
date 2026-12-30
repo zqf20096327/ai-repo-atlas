@@ -1,6 +1,6 @@
 # langchain-ai/lca-evals
 
-⭐ 10 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/langchain-ai/lca-evals) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LangChain Academy 的 Agent 评测课程配套代码库**
 

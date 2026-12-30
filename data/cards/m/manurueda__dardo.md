@@ -1,6 +1,6 @@
 # manurueda/dardo
 
-⭐ 203 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/manurueda/dardo) · [官网](https://heydardo.com) · 个人维护
+⭐ 216 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/manurueda/dardo) · [官网](https://heydardo.com) · 个人维护
 
 **用语音操控 Mac 的桌面 agent，复用你已有的 Claude/ChatGPT 计划**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "manurueda/dardo 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 15 --> 220
-    line [32, 158, 172, 187, 203, 203]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 14 --> 234
+    line [32, 158, 172, 187, 203, 216]
 ```
 
-2026-12-24 32 → 2026-12-29 203（+171）
+2026-12-24 32 → 2026-12-30 216（+184）
 
 
 ---

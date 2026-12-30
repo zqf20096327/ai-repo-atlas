@@ -1,6 +1,6 @@
 # marcopesani/mcp-server-serper
 
-⭐ 172 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/marcopesani/mcp-server-serper) · [官网](https://www.npmjs.com/package/serper-search-scrape-mcp-server) · 个人维护
+⭐ 171 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/marcopesani/mcp-server-serper) · [官网](https://www.npmjs.com/package/serper-search-scrape-mcp-server) · 个人维护
 
 **给 AI 客户端接入 Google 搜索与网页抓取的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "marcopesani/mcp-server-serper 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-29"]
-    y-axis "stars" 171 --> 173
-    line [172, 172]
+    x-axis ["2026-12-16", "2026-12-30"]
+    y-axis "stars" 170 --> 173
+    line [172, 171]
 ```
 
-2026-12-16 172 → 2026-12-29 172（+0）
+2026-12-16 172 → 2026-12-30 171（-1）
 
 
 ---

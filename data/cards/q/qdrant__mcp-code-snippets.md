@@ -1,6 +1,6 @@
 # qdrant/mcp-code-snippets
 
-⭐ 13 · Python · 推送 2026-09-04 · [GitHub](https://github.com/qdrant/mcp-code-snippets) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地 MCP 适配器：让 Agent 在项目中查询代码片段**
 

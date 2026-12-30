@@ -1,6 +1,6 @@
 # patil215/scrapsort
 
-⭐ 31 · JavaScript · GPL-3.0 · 推送 2026-02-02 · [GitHub](https://github.com/patil215/scrapsort) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **树莓派垃圾自动分类装置：卷积网络识别可回收物**
 
@@ -11,7 +11,7 @@ Hackathon 项目（Greylock Hackfest 2017）：用相机拍摄托盘上的垃圾
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

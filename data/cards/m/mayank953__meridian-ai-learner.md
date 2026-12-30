@@ -1,6 +1,6 @@
 # mayank953/meridian-ai-learner
 
-⭐ 19 · TypeScript · 推送 2026-10-31 · [GitHub](https://github.com/mayank953/meridian-ai-learner) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **学习型多智能体采购审计与 RAG 文档问答演示应用**
 

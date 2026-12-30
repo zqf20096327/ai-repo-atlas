@@ -1,6 +1,6 @@
 # open-webui/terminals
 
-⭐ 157 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/open-webui/terminals) · [官网](https://docs.openwebui.com/ecosystem/open-terminal) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Open WebUI 的机器编排层：按模板按需运行终端容器**
 
@@ -11,7 +11,7 @@ Machines API (Terminals) 是面向 Open WebUI（0.13.4+）的机器编排服务�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # breath57/how-ai-agents-remember
 
-⭐ 46 · 推送 2026-06-17 · [GitHub](https://github.com/breath57/how-ai-agents-remember) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **5 个开源 AI Agent 记忆系统的源码级逆向分析文集**
 

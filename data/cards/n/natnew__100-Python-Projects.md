@@ -1,6 +1,6 @@
 # natnew/100-Python-Projects
 
-⭐ 182 · Python · MIT · 推送 2026-01-18 · [GitHub](https://github.com/natnew/100-Python-Projects) · [官网](https://natnew.github.io/100-Python-Projects/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **100 个自包含 Python 项目的 AI Agent 工程教程仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # jedld/tensor_stream
 
-⭐ 502 · Ruby · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jedld/tensor_stream) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Ruby 开发者的机器学习框架，兼容 TensorFlow API 在 CPU/GPU 上构建训练模型**
 
@@ -11,7 +11,7 @@ TensorStream 是面向 Ruby 的开源机器学习框架，基于与 TensorFlow �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

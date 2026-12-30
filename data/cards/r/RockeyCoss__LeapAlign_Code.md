@@ -1,6 +1,6 @@
 # RockeyCoss/LeapAlign_Code
 
-⭐ 64 · Python · Apache-2.0 · 推送 2026-06-13 · [GitHub](https://github.com/RockeyCoss/LeapAlign_Code) · [官网](https://arxiv.org/abs/2604.15311) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **流匹配模型的后训练对齐方法：构建两步轨迹优化任意生成步**
 
@@ -11,7 +11,7 @@ CVPR2026 论文的官方 PyTorch 实现，来自 ANU 与 ByteDance Seed。LeapAl
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # T8mars/Comfyui-Strata-T8
 
-⭐ 29 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/T8mars/Comfyui-Strata-T8) · 个人维护 · 中文 README
+⭐ 30 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/T8mars/Comfyui-Strata-T8) · 个人维护 · 中文 README
 
 **把 Strata 本地语言/视觉推理接入 ComfyUI 的节点集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "T8mars/Comfyui-Strata-T8 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-10", "2026-12-15", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 25 --> 30
-    line [27, 26, 27, 28, 29, 29]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-10", "2026-12-15", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 25 --> 31
+    line [27, 26, 27, 28, 29, 30]
 ```
 
-2026-11-30 27 → 2026-12-29 29（+2）
+2026-12-01 27 → 2026-12-30 30（+3）
 
 
 ---

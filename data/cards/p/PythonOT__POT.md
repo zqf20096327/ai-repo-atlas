@@ -1,6 +1,6 @@
 # PythonOT/POT
 
-⭐ 2,880 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/PythonOT/POT) · [官网](https://PythonOT.github.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向机器学习与信号图像处理的Python最优传输求解库**
 
@@ -11,7 +11,7 @@ MIT 许可的开源 Python 库，为最优传输相关优化问题提供多种�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

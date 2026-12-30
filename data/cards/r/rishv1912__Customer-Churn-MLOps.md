@@ -1,6 +1,6 @@
 # rishv1912/Customer-Churn-MLOps
 
-⭐ 10 · Jupyter Notebook · 推送 2026-07-24 · [GitHub](https://github.com/rishv1912/Customer-Churn-MLOps) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **电信客户流失预测的端到端 ML 工程与 MLOps 项目**
 

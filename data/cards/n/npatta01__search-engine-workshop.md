@@ -1,6 +1,6 @@
 # npatta01/search-engine-workshop
 
-⭐ 23 · Jupyter Notebook · 推送 2026-08-21 · [GitHub](https://github.com/npatta01/search-engine-workshop) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **构建语义搜索引擎的实操研讨会材料（Jupyter 笔记本）**
 

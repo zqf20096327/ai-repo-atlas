@@ -1,6 +1,6 @@
 # camail-official/compressm
 
-⭐ 35 · Python · MIT · 推送 2026-02-23 · [GitHub](https://github.com/camail-official/compressm) · [官网](https://openreview.net/pdf?id=LtzmeSMBTW) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **训练中压缩状态空间模型（LRU）的研究代码，ICLR 2026 论文配套**
 
@@ -11,7 +11,7 @@ ICLR 2026 论文 The Curious Case of In-Training Compression of State Space Mode
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

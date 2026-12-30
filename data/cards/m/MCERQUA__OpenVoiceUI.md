@@ -1,6 +1,6 @@
 # MCERQUA/OpenVoiceUI
 
-⭐ 90 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/MCERQUA/OpenVoiceUI) · [官网](https://openvoiceui.com) · 个人维护
+⭐ 90 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/MCERQUA/OpenVoiceUI) · [官网](https://openvoiceui.com) · 个人维护
 
 **自托管语音优先 AI 助手前端：浏览器对话+实时画布**
 
@@ -47,12 +47,12 @@ OpenVoiceUI 是自托管 AI agent 的浏览器前端：用户以语音对话，a
 ```mermaid
 xychart-beta
     title "MCERQUA/OpenVoiceUI 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-30"]
     y-axis "stars" 86 --> 91
     line [89, 88, 87, 88, 89, 90, 90]
 ```
 
-2026-11-30 89 → 2026-12-29 90（+1）
+2026-12-01 89 → 2026-12-30 90（+1）
 
 
 ---

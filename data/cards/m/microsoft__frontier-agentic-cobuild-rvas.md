@@ -1,6 +1,6 @@
 # microsoft/frontier-agentic-cobuild-rvas
 
-⭐ 10 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/microsoft/frontier-agentic-cobuild-rvas) · [官网](https://microsoft.github.io/frontier-agentic-cobuild-rvas) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **微软的 Agentic 协同构建插件：从想法到 Azure 审核过的构建**
 
@@ -11,7 +11,7 @@ Microsoft 维护的插件型仓库，作为 GitHub Copilot CLI 与 VS Code Copil
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # norse/norse
 
-⭐ 830 · Python · LGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/norse/norse) · [官网](https://norse.github.io/norse/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 PyTorch 中构建脉冲神经网络（SNN）的深度学习库**
 
@@ -11,7 +11,7 @@ Norse 是一个扩展 PyTorch 的脉冲神经网络（SNN）库：提供生物�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | LGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

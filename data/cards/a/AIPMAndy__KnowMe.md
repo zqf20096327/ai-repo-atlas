@@ -1,6 +1,6 @@
 # AIPMAndy/KnowMe
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/AIPMAndy/KnowMe) · 个人维护 · 中文 README
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/AIPMAndy/KnowMe) · 个人维护 · 中文 README
 
 **从 AI 聊天记录与飞书对话本地分析 MBTI 行为倾向**
 
@@ -46,12 +46,12 @@ KnowMe 是开源的对话行为分析工具：读取用户与 ChatGPT、Claude�
 ```mermaid
 xychart-beta
     title "AIPMAndy/KnowMe 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-30 19（+0）
 
 
 ---

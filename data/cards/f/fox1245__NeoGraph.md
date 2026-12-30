@@ -1,6 +1,6 @@
 # fox1245/NeoGraph
 
-⭐ 13 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/fox1245/NeoGraph) · [官网](https://fox1245.github.io/NeoGraph/) · 个人维护
+⭐ 13 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/fox1245/NeoGraph) · [官网](https://fox1245.github.io/NeoGraph/) · 个人维护
 
 **C++20 有状态图工作流引擎与持久化 Agent 运行时库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fox1245/NeoGraph 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-03", "2026-12-30"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-03 13 → 2026-12-29 13（+0）
+2026-12-03 13 → 2026-12-30 13（+0）
 
 
 ---

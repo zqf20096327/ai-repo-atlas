@@ -1,6 +1,6 @@
 # roney492/pcpilot
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/roney492/pcpilot) · [官网](https://roney492.github.io/pcpilot/) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/roney492/pcpilot) · [官网](https://roney492.github.io/pcpilot/) · 个人维护
 
 **Windows/Ubuntu 本地离线 AI 助手：自然语言操控与诊断 PC**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "roney492/pcpilot 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-29 3（+0）
+2026-12-21 3 → 2026-12-30 3（+0）
 
 
 ---

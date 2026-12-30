@@ -1,6 +1,6 @@
 # Sherrylone/PQDiff
 
-⭐ 92 · Python · 推送 2026-01-06 · [GitHub](https://github.com/Sherrylone/PQDiff) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ICLR 2024 论文官方实现：单步任意倍率图像外扩生成**
 

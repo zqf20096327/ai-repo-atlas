@@ -1,6 +1,6 @@
 # pranavpanchal1326/ARGUS-PRISM
 
-⭐ 11 · Python · 推送 2026-07-15 · [GitHub](https://github.com/pranavpanchal1326/ARGUS-PRISM) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向零售银行的账户洗钱（mule）检测与反洗钱调查平台**
 

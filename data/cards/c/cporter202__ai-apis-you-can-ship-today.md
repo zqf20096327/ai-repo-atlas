@@ -1,6 +1,6 @@
 # cporter202/ai-apis-you-can-ship-today
 
-⭐ 72 · 推送 2026-10-20 · [GitHub](https://github.com/cporter202/ai-apis-you-can-ship-today) · 个人维护
+⭐ 73 · 推送 2026-10-20 · [GitHub](https://github.com/cporter202/ai-apis-you-can-ship-today) · 个人维护
 
 **可直接投产的 AI API 目录：1,555 个 API 分 5 类导航**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cporter202/ai-apis-you-can-ship-today 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 70 --> 73
-    line [71, 72, 72]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 70 --> 74
+    line [71, 72, 73]
 ```
 
-2026-11-30 71 → 2026-12-29 72（+1）
+2026-12-01 71 → 2026-12-30 73（+2）
 
 
 ---

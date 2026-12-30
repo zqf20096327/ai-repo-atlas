@@ -1,6 +1,6 @@
 # SocAIty/face2face
 
-⭐ 159 · Python · MIT · 推送 2026-06-22 · [GitHub](https://github.com/SocAIty/face2face) · 组织维护
+⭐ 160 · Python · MIT · 推送 2026-06-22 · [GitHub](https://github.com/SocAIty/face2face) · 组织维护
 
 **图像/视频换脸 SDK 与 API 服务：换脸、人脸嵌入与画质增强**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SocAIty/face2face 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 157 --> 160
-    line [158, 159, 159]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 157 --> 161
+    line [158, 159, 160]
 ```
 
-2026-11-30 158 → 2026-12-29 159（+1）
+2026-12-01 158 → 2026-12-30 160（+2）
 
 
 ---

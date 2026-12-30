@@ -1,6 +1,6 @@
 # inukshuk/anystyle
 
-⭐ 1,307 · Ruby · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/inukshuk/anystyle) · [官网](https://anystyle.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **解析参考文献引用的机器学习工具：供科研与开发者拆分引用字段**
 
@@ -11,7 +11,7 @@ AnyStyle 是基于机器学习（条件随机场）的参考文献解析器，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # op7418/Generative-UI-MCP
 
-⭐ 66 · TypeScript · 推送 2026-03-16 · [GitHub](https://github.com/op7418/Generative-UI-MCP) · 个人维护
+⭐ 67 · TypeScript · 推送 2026-03-16 · [GitHub](https://github.com/op7418/Generative-UI-MCP) · 个人维护
 
 **为 AI 模型按需提供生成式 UI 设计规范的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "op7418/Generative-UI-MCP 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-15", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 62 --> 67
-    line [63, 64, 65, 66, 66]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-15", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 62 --> 68
+    line [63, 64, 65, 66, 67]
 ```
 
-2026-11-30 63 → 2026-12-29 66（+3）
+2026-12-01 63 → 2026-12-30 67（+4）
 
 
 ---

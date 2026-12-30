@@ -1,6 +1,6 @@
 # Harry-2546/qwen3.8-flash-next-rtx5090-vllm
 
-⭐ 19 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Harry-2546/qwen3.8-flash-next-rtx5090-vllm) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Harry-2546/qwen3.8-flash-next-rtx5090-vllm) · 个人维护
 
 **在 4×RTX 5090 上用 vLLM 服务 Qwen3.8-Flash-Next 的逐参数配方与基准**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Harry-2546/qwen3.8-flash-next-rtx5090-vllm 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 7 --> 20
-    line [8, 12, 19, 19]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 7 --> 22
+    line [8, 12, 19, 21]
 ```
 
-2026-12-26 8 → 2026-12-29 19（+11）
+2026-12-26 8 → 2026-12-30 21（+13）
 
 
 ---

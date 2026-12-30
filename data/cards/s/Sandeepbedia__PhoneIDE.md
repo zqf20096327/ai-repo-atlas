@@ -1,6 +1,6 @@
 # Sandeepbedia/PhoneIDE
 
-⭐ 13 · 推送 2026-11-28 · [GitHub](https://github.com/Sandeepbedia/PhoneIDE) · [官网](https://t.me/phoneide) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Android 手机上的完整 IDE：写码、构建、终端与 AI 助手**
 

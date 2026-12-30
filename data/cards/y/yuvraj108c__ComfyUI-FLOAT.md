@@ -1,6 +1,6 @@
 # yuvraj108c/ComfyUI-FLOAT
 
-⭐ 272 · Python · 推送 2026-06-05 · [GitHub](https://github.com/yuvraj108c/ComfyUI-FLOAT) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 节点：音频驱动人像说话视频生成（FLOAT）**
 

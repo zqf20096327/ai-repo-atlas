@@ -1,6 +1,6 @@
 # st1vms/AModel
 
-⭐ 19 · Python · 推送 2026-10-31 · [GitHub](https://github.com/st1vms/AModel) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **足球比赛结果预测引擎：数据管线+ML模型+回测**
 

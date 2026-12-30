@@ -1,6 +1,6 @@
 # ZzzitaoFang/NeurIPT
 
-⭐ 11 · MIT · 推送 2026-03-02 · [GitHub](https://github.com/ZzzitaoFang/NeurIPT) · [官网](https://zzzitaofang.github.io/projects/NeurIPT/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **神经接口领域的基础模型（NeurIPS 2025 论文项目页）**
 
@@ -11,7 +11,7 @@ NeurIPT 是面向神经接口（如 EEG）的基础模型研究项目，论文�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

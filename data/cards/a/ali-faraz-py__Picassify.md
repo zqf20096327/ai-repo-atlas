@@ -1,6 +1,6 @@
 # ali-faraz-py/Picassify
 
-⭐ 31 · Python · 推送 2026-09-17 · [GitHub](https://github.com/ali-faraz-py/Picassify) · [官网](https://picassify-art.streamlit.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给普通用户的神经风格迁移图像生成 Web 应用**
 

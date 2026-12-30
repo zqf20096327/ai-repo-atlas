@@ -1,6 +1,6 @@
 # ardianryan/eyd-v
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ardianryan/eyd-v) · [官网](https://ejaan.kemendikdasmen.go.id) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 AI Agent 与开发者的印尼语正字法（EYD V）规则、数据集与 linter 工具集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

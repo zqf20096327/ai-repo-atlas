@@ -1,6 +1,6 @@
 # harisankarsnair/LanguageTranslator
 
-⭐ 11 · Python · 推送 2026-02-19 · [GitHub](https://github.com/harisankarsnair/LanguageTranslator) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **网页翻译应用：多语言互译并生成可下载的语音**
 

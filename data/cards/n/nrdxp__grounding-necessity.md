@@ -1,6 +1,6 @@
 # nrdxp/grounding-necessity
 
-⭐ 72 · Lean · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/nrdxp/grounding-necessity) · 个人维护
+⭐ 74 · Lean · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/nrdxp/grounding-necessity) · 个人维护
 
 **用 Lean 4 机器检验的闭式计算信息界与可废弃对齐条件定理集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nrdxp/grounding-necessity 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 49 --> 74
-    line [51, 70, 72, 72]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 49 --> 76
+    line [51, 70, 72, 74]
 ```
 
-2026-12-26 51 → 2026-12-29 72（+21）
+2026-12-26 51 → 2026-12-30 74（+23）
 
 
 ---

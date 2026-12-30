@@ -1,6 +1,6 @@
 # ntakafumi/aime
 
-⭐ 26 · Python · NOASSERTION · 推送 2026-07-20 · [GitHub](https://github.com/ntakafumi/aime) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **模型不可知的 XAI 库：学习逆算子解释黑箱模型**
 
@@ -11,7 +11,7 @@ Python 库，通过学习近似逆算子 A† 将模型输出映射回输入特�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

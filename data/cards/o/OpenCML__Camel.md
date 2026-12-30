@@ -1,6 +1,6 @@
 # OpenCML/Camel
 
-⭐ 22 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/OpenCML/Camel) · 组织维护 · 中文 README
+⭐ 22 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/OpenCML/Camel) · 组织维护 · 中文 README
 
 **以 AI 为主要应用的图原生通用编程语言**
 
@@ -47,12 +47,12 @@ Camel 是一门图原生、多阶段、类型驱动的通用编程语言：程�
 ```mermaid
 xychart-beta
     title "OpenCML/Camel 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-30 21 → 2026-12-29 22（+1）
+2026-12-01 21 → 2026-12-30 22（+1）
 
 
 ---

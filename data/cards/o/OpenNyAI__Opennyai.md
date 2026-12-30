@@ -1,6 +1,6 @@
 # OpenNyAI/Opennyai
 
-⭐ 104 · Python · MIT · 推送 2026-04-01 · [GitHub](https://github.com/OpenNyAI/Opennyai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **印度法律文书 NLP 库：NER、修辞角色与摘要三模型管线**
 
@@ -11,7 +11,7 @@ OpenNyAI 开发的 Python 库，面向印度法院判决文本提供自然语言
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

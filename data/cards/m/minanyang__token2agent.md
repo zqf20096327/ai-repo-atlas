@@ -1,6 +1,6 @@
 # minanyang/token2agent
 
-⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/minanyang/token2agent) · [官网](https://token2agent.com) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/minanyang/token2agent) · [官网](https://token2agent.com) · 个人维护 · 中文 README
 
 **面向 AI/LLM 工程学习者的免费路线图教程**
 
@@ -45,12 +45,12 @@ Token2Agent 是一个免费开放的 AI/LLM 工程学习路线图，提供英文
 ```mermaid
 xychart-beta
     title "minanyang/token2agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 16（+0）
 
 
 ---

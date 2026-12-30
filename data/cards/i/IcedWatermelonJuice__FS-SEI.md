@@ -1,6 +1,6 @@
 # IcedWatermelonJuice/FS-SEI
 
-⭐ 24 · Python · 推送 2026-12-04 · [GitHub](https://github.com/IcedWatermelonJuice/FS-SEI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 6G 安全的少样本特定辐射源识别方法（PyTorch）**
 

@@ -1,6 +1,6 @@
 # marcohuber/SYN-MAD-2022
 
-⭐ 11 · 推送 2026-11-09 · [GitHub](https://github.com/marcohuber/SYN-MAD-2022) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **人脸变形攻击检测竞赛的数据与基准发布仓库**
 

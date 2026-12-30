@@ -1,6 +1,6 @@
 # otwld/ollama-helm
 
-⭐ 596 · Go Template · MIT · 推送 2026-12-25 · [GitHub](https://github.com/otwld/ollama-helm) · [官网](https://artifacthub.io/packages/helm/ollama-helm/ollama) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 Kubernetes 上部署 Ollama 的社区 Helm chart**
 
@@ -11,7 +11,7 @@ OTWLD 维护的社区 Helm chart，用于在 Kubernetes 集群中部署 Ollama �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

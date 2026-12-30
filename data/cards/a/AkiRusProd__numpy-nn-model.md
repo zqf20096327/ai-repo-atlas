@@ -1,6 +1,6 @@
 # AkiRusProd/numpy-nn-model
 
-⭐ 82 · Python · 推送 2026-02-28 · [GitHub](https://github.com/AkiRusProd/numpy-nn-model) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 NumPy/CuPy 的 torch 风格神经网络框架，含磁带自动微分**
 

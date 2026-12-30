@@ -1,6 +1,6 @@
 # Sampreet/python-for-physicists
 
-⭐ 20 · Jupyter Notebook · 推送 2026-07-11 · [GitHub](https://github.com/Sampreet/python-for-physicists) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向物理学研究者的 Python 编程教程系列**
 

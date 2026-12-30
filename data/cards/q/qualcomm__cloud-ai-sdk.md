@@ -1,6 +1,6 @@
 # qualcomm/cloud-ai-sdk
 
-⭐ 87 · Jupyter Notebook · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/qualcomm/cloud-ai-sdk) · [官网](https://quic.github.io/cloud-ai-sdk-pages/latest/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向高通 Cloud AI 加速器的模型编译、推理与服务开发资源库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

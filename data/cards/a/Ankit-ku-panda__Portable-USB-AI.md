@@ -1,6 +1,6 @@
 # Ankit-ku-panda/Portable-USB-AI
 
-⭐ 17 · Shell · MIT · 推送 2026-09-26 · [GitHub](https://github.com/Ankit-ku-panda/Portable-USB-AI) · 个人维护
+⭐ 18 · Shell · MIT · 推送 2026-09-26 · [GitHub](https://github.com/Ankit-ku-panda/Portable-USB-AI) · 个人维护
 
 **U 盘便携离线聊天助手：llama.cpp+GGUF 免安装本地对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ankit-ku-panda/Portable-USB-AI 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-11-30 15 → 2026-12-29 17（+2）
+2026-12-01 15 → 2026-12-30 18（+3）
 
 
 ---

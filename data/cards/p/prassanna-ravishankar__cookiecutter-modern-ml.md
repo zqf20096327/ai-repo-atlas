@@ -1,6 +1,6 @@
 # prassanna-ravishankar/cookiecutter-modern-ml
 
-⭐ 10 · Python · 推送 2026-11-29 · [GitHub](https://github.com/prassanna-ravishankar/cookiecutter-modern-ml) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 NLP/语音/视觉项目的机器学习工程脚手架模板**
 

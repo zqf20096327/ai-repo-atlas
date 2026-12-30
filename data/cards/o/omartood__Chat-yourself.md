@@ -1,6 +1,6 @@
 # omartood/Chat-yourself
 
-⭐ 12 · TypeScript · 推送 2026-01-22 · [GitHub](https://github.com/omartood/Chat-yourself) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向终端用户的文档问答聊天应用：上传 PDF/DOCX 基于内容对话**
 

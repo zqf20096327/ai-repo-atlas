@@ -1,6 +1,6 @@
 # RiftMEV/Rift
 
-⭐ 22 · TypeScript · 推送 2026-06-22 · [GitHub](https://github.com/RiftMEV/Rift) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **扫描 Solana 可见 MEV 机会并输出排序机会板的雷达工具**
 

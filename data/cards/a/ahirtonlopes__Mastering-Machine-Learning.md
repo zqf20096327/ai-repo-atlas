@@ -1,6 +1,6 @@
 # ahirtonlopes/Mastering-Machine-Learning
 
-⭐ 39 · Jupyter Notebook · 推送 2026-05-16 · [GitHub](https://github.com/ahirtonlopes/Mastering-Machine-Learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习开放课程：算法原理与 16 个 Notebook 实践项目**
 

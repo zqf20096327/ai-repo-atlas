@@ -1,6 +1,6 @@
 # georgekhananaev/excel-ai-assistant
 
-⭐ 77 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/georgekhananaev/excel-ai-assistant) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **桌面应用：用 OpenAI 或本地 Ollama 对 Excel/CSV 做 AI 变换**
 
@@ -11,7 +11,7 @@ Python 桌面应用，读取 Excel 与 CSV 文件，对指定行列区间的单�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

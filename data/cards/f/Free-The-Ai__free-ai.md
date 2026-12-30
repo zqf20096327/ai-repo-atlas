@@ -1,6 +1,6 @@
 # Free-The-Ai/free-ai
 
-⭐ 38 · Astro · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Free-The-Ai/free-ai) · [官网](https://freetheai.org) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **开发者用单个 OpenAI 兼容密钥访问多家模型并按 token 付费的 API 网关**
 
@@ -11,7 +11,7 @@ FreeTheAI 提供 OpenAI 兼容的 API 网关：一个账户一个密钥即可访
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # j-morano/rrwnet
 
-⭐ 54 · Python · MIT · 推送 2026-08-05 · [GitHub](https://github.com/j-morano/rrwnet) · [官网](https://doi.org/10.1016/j.eswa.2024.124970) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **视网膜动静脉分割与分类的深度学习模型（论文官方实现）**
 
@@ -11,7 +11,7 @@ RRWNet 论文（Expert Systems with Applications, 2024）的官方 PyTorch 实�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

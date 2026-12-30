@@ -1,6 +1,6 @@
 # jmaczan/curiosity
 
-⭐ 13 · C · 推送 2026-11-15 · [GitHub](https://github.com/jmaczan/curiosity) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从零实现底层深度学习概念的 C 语言学习项目**
 

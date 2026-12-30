@@ -1,6 +1,6 @@
 # soummarin/hotel-chatbot
 
-⭐ 3 · Python · 推送 2026-12-27 · [GitHub](https://github.com/soummarin/hotel-chatbot) · 个人维护
+⭐ 5 · Python · 推送 2026-12-27 · [GitHub](https://github.com/soummarin/hotel-chatbot) · 个人维护
 
 **多酒店隔离的多语言 RAG 礼宾聊天机器人平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "soummarin/hotel-chatbot 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-28 3 → 2026-12-29 3（+0）
+2026-12-28 3 → 2026-12-30 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # facebookresearch/mmf
 
-⭐ 5,637 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/facebookresearch/mmf) · [官网](https://mmf.sh/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **视觉-语言多模态研究的模块化 PyTorch 框架**
 
@@ -11,7 +11,7 @@ Facebook AI Research 开源的视觉与语言多模态研究模块化框架，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

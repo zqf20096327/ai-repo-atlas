@@ -1,6 +1,6 @@
 # visual-layer/fastdup
 
-⭐ 1,927 · Python · NOASSERTION · 推送 2026-08-23 · [GitHub](https://github.com/visual-layer/fastdup) · [官网](https://docs.visual-layer.com/fastdup_docs_old/First%20Steps/getting-started) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **图像/视频数据集质量分析工具：找重复、异常与错标**
 
@@ -11,7 +11,7 @@ fastdup 是面向图像与视频数据集的分析工具，识别重复/近重�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

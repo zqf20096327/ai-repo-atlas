@@ -1,6 +1,6 @@
 # streamient/streamient
 
-⭐ 49 · JavaScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/streamient/streamient) · [官网](https://streamient.com) · 组织维护
+⭐ 49 · JavaScript · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/streamient/streamient) · [官网](https://streamient.com) · 组织维护
 
 **为 AI 工具与团队提供自托管记忆基础设施的平台**
 
@@ -47,12 +47,12 @@ Streamient 是一个开源记忆层：集中存储笔记、memories、URL 及其
 ```mermaid
 xychart-beta
     title "streamient/streamient 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-30"]
     y-axis "stars" 47 --> 50
     line [48, 49, 49]
 ```
 
-2026-11-30 48 → 2026-12-29 49（+1）
+2026-12-01 48 → 2026-12-30 49（+1）
 
 
 ---

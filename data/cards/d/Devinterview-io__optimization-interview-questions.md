@@ -1,6 +1,6 @@
 # Devinterview-io/optimization-interview-questions
 
-⭐ 29 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/optimization-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **机器学习优化算法面试题答案集，面向 2026 求职者**
 

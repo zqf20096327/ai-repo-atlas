@@ -1,6 +1,6 @@
 # daehuikim/KoBLEX
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/daehuikim/KoBLEX) · 组织维护
 
 **韩国法律多跳推理问答评测基准（226 题，EMNLP 2025）**
 
@@ -11,7 +11,7 @@ EMNLP 2025 论文 KoBLEX 的官方仓库，提供韩国法律可解释开放式�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ EMNLP 2025 论文 KoBLEX 的官方仓库，提供韩国法律可解释开放式�
 ```mermaid
 xychart-beta
     title "daehuikim/KoBLEX 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-11-07"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-10-18", "2026-12-30"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-10-18 16 → 2026-11-07 16（+0）
+2026-10-18 16 → 2026-12-30 17（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # cango91/beyond-full-rank
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/cango91/beyond-full-rank) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/cango91/beyond-full-rank) · 个人维护
 
 **论文配套仓库：JEPA 雅可比体积反演研究的代码与证明**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cango91/beyond-full-rank 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-24", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-24 3 → 2026-12-29 3（+0）
+2026-12-24 3 → 2026-12-30 4（+1）
 
 
 ---

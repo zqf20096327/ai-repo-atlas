@@ -1,6 +1,6 @@
 # Golden-Promise/vscode-cc-switch
 
-⭐ 311 · MIT · 推送 2026-03-19 · [GitHub](https://github.com/Golden-Promise/vscode-cc-switch) · 个人维护 · 中文 README
+⭐ 312 · MIT · 推送 2026-03-19 · [GitHub](https://github.com/Golden-Promise/vscode-cc-switch) · 个人维护 · 中文 README
 
 **图文教程：用 VS Code + cc-Switch 让 Claude Code 调第三方模型 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Golden-Promise/vscode-cc-switch 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-30"]
     y-axis "stars" 309 --> 314
-    line [313, 312, 311, 310, 311, 311]
+    line [313, 312, 311, 310, 311, 312]
 ```
 
-2026-11-30 313 → 2026-12-29 311（-2）
+2026-12-01 313 → 2026-12-30 312（-1）
 
 
 ---

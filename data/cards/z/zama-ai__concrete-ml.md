@@ -1,6 +1,6 @@
 # zama-ai/concrete-ml
 
-⭐ 1,459 · Python · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/zama-ai/concrete-ml) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **数据科学家用的全同态加密隐私保护机器学习框架**
 
@@ -11,7 +11,7 @@ Zama 维护的隐私保护机器学习（PPML）Python 库，基于 Concrete 构
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

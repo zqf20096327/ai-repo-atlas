@@ -1,6 +1,6 @@
 # zrt-ai-lab/claudeme
 
-⭐ 14 · TypeScript · 推送 2026-07-06 · [GitHub](https://github.com/zrt-ai-lab/claudeme) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **终端 AI 编程助手：Claude Code 分支，接任意 OpenAI 兼容 API**
 

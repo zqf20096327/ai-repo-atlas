@@ -1,6 +1,6 @@
 # kiharalab/DiffModeler
 
-⭐ 59 · Python · 推送 2026-01-12 · [GitHub](https://github.com/kiharalab/DiffModeler) · [官网](https://em.kiharalab.org/algorithm/DiffModeler) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从 cryo-EM 密度图自动构建蛋白质复合物结构的扩散模型工具**
 

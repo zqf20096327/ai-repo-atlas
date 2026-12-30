@@ -1,6 +1,6 @@
 # yushu-ing/MacOverseas
 
-⭐ 1,964 · Swift · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/yushu-ing/MacOverseas) · [官网](https://yushu-ing.github.io/MacOverseas/) · 个人维护 · 中文 README
+⭐ 2,020 · Swift · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/yushu-ing/MacOverseas) · [官网](https://yushu-ing.github.io/MacOverseas/) · 个人维护 · 中文 README
 
 **给国行/跨区 Mac 用户解锁 Apple 智能、Siri 外接模型与外区服务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yushu-ing/MacOverseas 星数(近 7 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 1302 --> 2024
-    line [1362, 1437, 1687, 1864, 1939, 1964, 1964]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 1297 --> 2085
+    line [1362, 1437, 1687, 1864, 1939, 1964, 2020]
 ```
 
-2026-12-23 1,362 → 2026-12-29 1,964（+602）
+2026-12-23 1,362 → 2026-12-30 2,020（+658）
 
 
 ---

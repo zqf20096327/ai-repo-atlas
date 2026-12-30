@@ -1,6 +1,6 @@
 # jianhx189/qwenwork2api
 
-⭐ 13 · HTML · MIT · 推送 2026-11-20 · [GitHub](https://github.com/jianhx189/qwenwork2api) · 个人维护 · 中文 README
+⭐ 14 · HTML · MIT · 推送 2026-11-20 · [GitHub](https://github.com/jianhx189/qwenwork2api) · 个人维护 · 中文 README
 
 **把千问办公积分转为 OpenAI 兼容 API 的自托管网关**
 
@@ -46,12 +46,12 @@ Node.js 编写的反向代理网关：将千问办公（QwenWork）账号的办�
 ```mermaid
 xychart-beta
     title "jianhx189/qwenwork2api 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 7 --> 14
-    line [8, 9, 10, 11, 12, 13, 13]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 7 --> 15
+    line [8, 9, 10, 11, 12, 13, 14]
 ```
 
-2026-11-30 8 → 2026-12-29 13（+5）
+2026-12-01 8 → 2026-12-30 14（+6）
 
 
 ---

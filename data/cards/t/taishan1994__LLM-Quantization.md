@@ -1,6 +1,6 @@
 # taishan1994/LLM-Quantization
 
-⭐ 81 · Python · 推送 2026-01-08 · [GitHub](https://github.com/taishan1994/LLM-Quantization) · 个人维护 · 中文 README
+⭐ 82 · Python · 推送 2026-01-08 · [GitHub](https://github.com/taishan1994/LLM-Quantization) · 个人维护 · 中文 README
 
 **量化 LLM 技术文章与论文解读的知识记录仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "taishan1994/LLM-Quantization 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 80 --> 82
-    line [81, 81]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 80 --> 83
+    line [81, 82]
 ```
 
-2026-11-30 81 → 2026-12-29 81（+0）
+2026-12-01 81 → 2026-12-30 82（+1）
 
 
 ---

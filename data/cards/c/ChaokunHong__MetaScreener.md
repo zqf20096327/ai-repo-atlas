@@ -1,6 +1,6 @@
 # ChaokunHong/MetaScreener
 
-⭐ 1,348 · Python · Apache-2.0 · 推送 2026-06-11 · [GitHub](https://github.com/ChaokunHong/MetaScreener) · [官网](https://www.metascreener.net/) · 个人维护
+⭐ 1,349 · Python · Apache-2.0 · 推送 2026-06-11 · [GitHub](https://github.com/ChaokunHong/MetaScreener) · [官网](https://www.metascreener.net/) · 个人维护
 
 **多 LLM 集成做系统综述文献筛选的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChaokunHong/MetaScreener 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 1344 --> 1349
-    line [1345, 1346, 1348, 1348]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 1344 --> 1350
+    line [1345, 1346, 1348, 1349]
 ```
 
-2026-11-30 1,345 → 2026-12-29 1,348（+3）
+2026-12-01 1,345 → 2026-12-30 1,349（+4）
 
 
 ---

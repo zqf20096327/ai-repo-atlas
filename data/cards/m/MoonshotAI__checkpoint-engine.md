@@ -1,6 +1,6 @@
 # MoonshotAI/checkpoint-engine
 
-⭐ 1,032 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/MoonshotAI/checkpoint-engine) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **LLM 推理引擎的模型权重热更新中间件，面向强化学习场景**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

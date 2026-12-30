@@ -1,6 +1,6 @@
 # hachmannlab/chemml
 
-⭐ 180 · Python · BSD-3-Clause · 推送 2026-11-23 · [GitHub](https://github.com/hachmannlab/chemml) · [官网](https://hachmannlab.github.io/chemml) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向化学与材料科学的机器学习与信息学程序套件**
 
@@ -11,7 +11,7 @@ ChemML 是用于化学与材料数据分析、挖掘与建模的机器学习和�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

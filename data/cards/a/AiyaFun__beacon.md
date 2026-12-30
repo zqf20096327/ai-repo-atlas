@@ -1,6 +1,6 @@
 # AiyaFun/beacon
 
-⭐ 101 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/AiyaFun/beacon) · [官网](https://beacon.iyunci.cn) · 个人维护 · 中文 README
+⭐ 102 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/AiyaFun/beacon) · [官网](https://beacon.iyunci.cn) · 个人维护 · 中文 README
 
 **给创作者的多平台选题创作 SaaS：热榜、竞对、AI 选题与发布闭环**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AiyaFun/beacon 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-22", "2026-12-30"]
     y-axis "stars" 99 --> 104
-    line [100, 101, 102, 103, 101, 101]
+    line [100, 101, 102, 103, 101, 102]
 ```
 
-2026-11-30 100 → 2026-12-29 101（+1）
+2026-12-01 100 → 2026-12-30 102（+2）
 
 
 ---

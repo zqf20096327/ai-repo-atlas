@@ -1,6 +1,6 @@
 # yeshwanth95/Pix2Poly
 
-⭐ 141 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/yeshwanth95/Pix2Poly) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从遥感影像端到端提取建筑物多边形轮廓的深度学习模型**
 
@@ -11,7 +11,7 @@ WACV 2025 论文 Pix2Poly 的官方 PyTorch 实现：基于编码器-解码器 t
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

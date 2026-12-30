@@ -1,6 +1,6 @@
 # SamurAIGPT/AI-Faceless-Video-Generator
 
-⭐ 559 · Jupyter Notebook · MIT · 推送 2026-09-17 · [GitHub](https://github.com/SamurAIGPT/AI-Faceless-Video-Generator) · [官网](https://www.vadoo.tv/ai-faceless-video-generator) · 个人维护
+⭐ 560 · Jupyter Notebook · MIT · 推送 2026-09-17 · [GitHub](https://github.com/SamurAIGPT/AI-Faceless-Video-Generator) · [官网](https://www.vadoo.tv/ai-faceless-video-generator) · 个人维护
 
 **输入主题自动生成口播脚本、语音与说话头像视频的工具**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "SamurAIGPT/AI-Faceless-Video-Generator 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 552 --> 560
-    line [553, 554, 553, 554, 555, 554, 556, 558, 559, 559]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 552 --> 561
+    line [553, 554, 553, 554, 555, 554, 556, 558, 559, 560]
 ```
 
-2026-11-30 553 → 2026-12-29 559（+6）
+2026-12-01 553 → 2026-12-30 560（+7）
 
 
 ---

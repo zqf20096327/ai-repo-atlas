@@ -1,6 +1,6 @@
 # NVIDIA/aistore
 
-⭐ 1,988 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/NVIDIA/aistore) · [官网](https://docs.nvidia.com/aistore) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 AI 应用的分布式对象存储集群**
 
@@ -11,7 +11,7 @@ AIStore 是 NVIDIA 开源的轻量级分布式存储栈，面向 AI/ML 工作负
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

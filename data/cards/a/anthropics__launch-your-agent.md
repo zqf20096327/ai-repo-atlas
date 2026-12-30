@@ -1,6 +1,6 @@
 # anthropics/launch-your-agent
 
-⭐ 1,781 · HTML · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/anthropics/launch-your-agent) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **引导技术创始人用 Claude Code 搭建 Claude 托管 Agent 的技能包**
 
@@ -11,7 +11,7 @@ Anthropic 发布的 Claude Code skill 参考实现：面向想在 Claude Managed
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

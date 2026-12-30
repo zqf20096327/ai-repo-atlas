@@ -1,6 +1,6 @@
 # hao-lh/the-books-making-you-better
 
-⭐ 188 · 推送 2026-02-28 · [GitHub](https://github.com/hao-lh/the-books-making-you-better) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学习者的 ML/AI 与计算机科学书籍策展清单**
 

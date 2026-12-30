@@ -1,6 +1,6 @@
 # Mohamedelrefaie/DrivAerNet
 
-⭐ 571 · Python · NOASSERTION · 推送 2026-05-14 · [GitHub](https://github.com/Mohamedelrefaie/DrivAerNet) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **8,150 个汽车设计的 CFD 仿真多模态数据集与深度学习基准**
 
@@ -11,7 +11,7 @@ DrivAerNet++ 提供涵盖 fastback、notchback、estateback 等构型的 8,150 �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # aliammari1/awesome-ai-tools
 
-⭐ 126 · Astro · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/aliammari1/awesome-ai-tools) · [官网](https://docs.aliammari.dev/en/) · 个人维护
+⭐ 128 · Astro · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/aliammari1/awesome-ai-tools) · [官网](https://docs.aliammari.dev/en/) · 个人维护
 
 **按任务分类检索 500+ AI 工具的 CC0 目录，可导出 JSON/CSV**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aliammari1/awesome-ai-tools 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 117 --> 127
-    line [118, 119, 120, 121, 122, 123, 125, 126, 126]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 117 --> 129
+    line [118, 119, 120, 121, 122, 123, 125, 126, 128]
 ```
 
-2026-11-30 118 → 2026-12-29 126（+8）
+2026-12-01 118 → 2026-12-30 128（+10）
 
 
 ---

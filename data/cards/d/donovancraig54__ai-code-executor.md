@@ -1,6 +1,6 @@
 # donovancraig54/ai-code-executor
 
-⭐ 45 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/donovancraig54/ai-code-executor) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为开发者提供的 AI 代码沙箱执行器：生成代码自动在 Docker 运行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

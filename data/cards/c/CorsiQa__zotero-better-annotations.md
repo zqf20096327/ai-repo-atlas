@@ -1,6 +1,6 @@
 # CorsiQa/zotero-better-annotations
 
-⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/CorsiQa/zotero-better-annotations) · [官网](https://github.com/CorsiQa/zotero-better-annotations/blob/main/docs/README.md) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Zotero 注释颜色命名与编码插件：给文献批注建立标签体系**
 
@@ -11,7 +11,7 @@ Zotero 7–10 的插件，为八种注释颜色添加可自定义的名称标签
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # peace-orefejo/attest
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/peace-orefejo/attest) · [官网](https://pypi.org/project/agent-attest/) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/peace-orefejo/attest) · [官网](https://pypi.org/project/agent-attest/) · 个人维护
 
 **面向 AI agent 的证据核验式评估库与 CLI**
 
@@ -46,12 +46,12 @@ attest 是开源 Python 库与 CLI，用于 AI agent 评估：将 agent 回答�
 ```mermaid
 xychart-beta
     title "peace-orefejo/attest 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 20（+0）
 
 
 ---

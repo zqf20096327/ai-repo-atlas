@@ -1,6 +1,6 @@
 # AstrBotDevs/atri
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-01-24 · [GitHub](https://github.com/AstrBotDevs/atri) · [官网](https://astrbot.app) · 组织维护 · 中文 README
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-01-24 · [GitHub](https://github.com/AstrBotDevs/atri) · [官网](https://astrbot.app) · 组织维护 · 中文 README
 
 **为 AstrBot 提供基于图与向量检索的长期记忆模块**
 
@@ -45,12 +45,12 @@ ATRI 是 AstrBot（The Alkaid Project）下的记忆层组件，实现方式为�
 ```mermaid
 xychart-beta
     title "AstrBotDevs/atri 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-30 11（+1）
 
 
 ---

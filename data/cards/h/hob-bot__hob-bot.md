@@ -1,6 +1,6 @@
 # hob-bot/hob-bot
 
-⭐ 178 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/hob-bot/hob-bot) · [官网](https://hob-bot.com) · 组织维护 · 中文 README
+⭐ 178 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/hob-bot/hob-bot) · [官网](https://hob-bot.com) · 组织维护 · 中文 README
 
 **可自托管的个人 AI agent 团队：托管邮件、研究、网页与代码任务**
 
@@ -47,12 +47,12 @@ Hob 是一个 24/7 运行的个人 AI agent 团队系统，可在 Hob Cloud 使�
 ```mermaid
 xychart-beta
     title "hob-bot/hob-bot 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 177 --> 179
     line [178, 178]
 ```
 
-2026-12-28 178 → 2026-12-29 178（+0）
+2026-12-28 178 → 2026-12-30 178（+0）
 
 
 ---

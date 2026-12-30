@@ -1,6 +1,6 @@
 # Aaaaq-as/GrowMe
 
-⭐ 137 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Aaaaq-as/GrowMe) · 个人维护 · 中文 README
+⭐ 149 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Aaaaq-as/GrowMe) · 个人维护 · 中文 README
 
 **让 AI 助手从反馈中持续学习的 agent 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Aaaaq-as/GrowMe 星数(近 4 点)"
-    x-axis ["2026-12-25", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 32 --> 146
-    line [41, 106, 137, 137]
+    x-axis ["2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 31 --> 159
+    line [41, 106, 137, 149]
 ```
 
-2026-12-25 41 → 2026-12-29 137（+96）
+2026-12-25 41 → 2026-12-30 149（+108）
 
 
 ---

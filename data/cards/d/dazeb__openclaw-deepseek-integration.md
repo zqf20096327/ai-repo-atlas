@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dazeb/openclaw-deepseek-integration 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 94 --> 96
     line [95, 95]
 ```
 
-2026-11-30 95 → 2026-12-29 95（+0）
+2026-12-01 95 → 2026-12-30 95（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # MHKhan50/ChronoFact-AgentBench
 
-⭐ 9 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/ChronoFact-AgentBench) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/MHKhan50/ChronoFact-AgentBench) · 个人维护
 
 **对本地 LLM 时效性知识声明验证做可复现评测的基准工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MHKhan50/ChronoFact-AgentBench 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-30"]
     y-axis "stars" 6 --> 10
     line [7, 9, 9]
 ```
 
-2026-12-26 7 → 2026-12-29 9（+2）
+2026-12-26 7 → 2026-12-30 9（+2）
 
 
 ---

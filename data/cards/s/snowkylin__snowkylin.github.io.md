@@ -1,6 +1,6 @@
 # snowkylin/snowkylin.github.io
 
-⭐ 14 · HTML · 推送 2026-08-31 · [GitHub](https://github.com/snowkylin/snowkylin.github.io) · [官网](https://snowkylin.github.io) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **个人技术博客网站，主题涉及深度学习与机器学习**
 

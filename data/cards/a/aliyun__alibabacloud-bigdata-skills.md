@@ -1,6 +1,6 @@
 # aliyun/alibabacloud-bigdata-skills
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-06-16 · [GitHub](https://github.com/aliyun/alibabacloud-bigdata-skills) · [官网](https://www.aliyun.com/product/dide) · 组织维护 · 中文 README
+⭐ 21 · Python · Apache-2.0 · 推送 2026-06-16 · [GitHub](https://github.com/aliyun/alibabacloud-bigdata-skills) · [官网](https://www.aliyun.com/product/dide) · 组织维护 · 中文 README
 
 **教 AI agent 使用阿里云大数据服务 Open API 的技能包集合**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "aliyun/alibabacloud-bigdata-skills 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 21（+1）
 
 
 ---

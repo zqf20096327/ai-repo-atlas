@@ -1,6 +1,6 @@
 # naver-ai/eccv-caption
 
-⭐ 57 · Python · NOASSERTION · 推送 2026-07-07 · [GitHub](https://github.com/naver-ai/eccv-caption) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **扩展 COCO 图文检索评测数据集与指标计算库（ECCV 2022）**
 
@@ -11,7 +11,7 @@ NAVER AI Lab 发布的 Extended COCO Validation (ECCV) Caption 数据集及配�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Emory-Melody/awesome-graph-reduction
 
-⭐ 189 · 推送 2026-11-19 · [GitHub](https://github.com/Emory-Melody/awesome-graph-reduction) · [官网](https://arxiv.org/abs/2402.03358) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **图缩减（浓缩/粗化/稀疏化）论文清单，服务 GNN 研究者**
 

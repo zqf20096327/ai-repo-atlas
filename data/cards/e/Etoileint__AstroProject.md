@@ -45,12 +45,12 @@ AstroProject 晚星计划是由四个可独立 pip install 的包组成的 monor
 ```mermaid
 xychart-beta
     title "Etoileint/AstroProject 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-30 10（+0）
 
 
 ---

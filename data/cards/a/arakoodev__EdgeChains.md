@@ -1,6 +1,6 @@
 # arakoodev/EdgeChains
 
-⭐ 435 · JavaScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/arakoodev/EdgeChains) · [官网](https://www.arakoo.ai/) · 组织维护
+⭐ 436 · JavaScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/arakoodev/EdgeChains) · [官网](https://www.arakoo.ai/) · 组织维护
 
 **基于 jsonnet 声明式管理提示词与链的全栈 GenAI 框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arakoodev/EdgeChains 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
-    y-axis "stars" 433 --> 436
-    line [434, 435, 435]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
+    y-axis "stars" 433 --> 437
+    line [434, 435, 436]
 ```
 
-2026-11-30 434 → 2026-12-29 435（+1）
+2026-12-01 434 → 2026-12-30 436（+2）
 
 
 ---

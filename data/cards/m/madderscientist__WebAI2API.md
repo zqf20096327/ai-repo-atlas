@@ -1,6 +1,6 @@
 # madderscientist/WebAI2API
 
-⭐ 38 · TypeScript · 推送 2026-10-31 · [GitHub](https://github.com/madderscientist/WebAI2API) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **将 DeepSeek 网页版封装为 OpenAI 兼容 API 的个人自用工具**
 

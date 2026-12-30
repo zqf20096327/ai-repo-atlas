@@ -1,6 +1,6 @@
 # little51/agent-dev
 
-⭐ 160 · Python · 推送 2026-03-26 · [GitHub](https://github.com/little51/agent-dev) · [官网](https://aliendao.cn) · 个人维护 · 中文 README
+⭐ 161 · Python · 推送 2026-03-26 · [GitHub](https://github.com/little51/agent-dev) · [官网](https://aliendao.cn) · 个人维护 · 中文 README
 
 **《大模型项目实战：Agent开发与应用》图书配套资源仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "little51/agent-dev 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
-    y-axis "stars" 158 --> 161
-    line [159, 160, 160]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
+    y-axis "stars" 158 --> 162
+    line [159, 160, 161]
 ```
 
-2026-11-30 159 → 2026-12-29 160（+1）
+2026-12-01 159 → 2026-12-30 161（+2）
 
 
 ---

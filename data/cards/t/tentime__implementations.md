@@ -1,6 +1,6 @@
 # tentime/implementations
 
-⭐ 26 · Python · 推送 2026-04-09 · [GitHub](https://github.com/tentime/implementations) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习里程碑的从零实现合集：12 个独立教学实现**
 

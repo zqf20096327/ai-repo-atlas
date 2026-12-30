@@ -1,6 +1,6 @@
 # rindow/rindow-math-matrix
 
-⭐ 13 · PHP · BSD-3-Clause · 推送 2026-08-31 · [GitHub](https://github.com/rindow/rindow-math-matrix) · [官网](https://rindow.github.io/mathematics/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PHP 8 的 N 维数组与科学矩阵运算基础库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

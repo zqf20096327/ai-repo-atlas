@@ -1,6 +1,6 @@
 # scale-snu/layered-prefill
 
-⭐ 24 · Python · MIT · 推送 2026-03-09 · [GitHub](https://github.com/scale-snu/layered-prefill) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-03-09 · [GitHub](https://github.com/scale-snu/layered-prefill) · 组织维护
 
 **LLM 服务调度方法：按层推进 prefill，消除 MoE 权重冗余重载**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "scale-snu/layered-prefill 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-30 25（+1）
 
 
 ---

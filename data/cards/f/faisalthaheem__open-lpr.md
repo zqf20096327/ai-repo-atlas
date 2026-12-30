@@ -1,6 +1,6 @@
 # faisalthaheem/open-lpr
 
-⭐ 240 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/faisalthaheem/open-lpr) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **对图片做车牌检测与文字识别的开源 Web 应用**
 
@@ -11,7 +11,7 @@ Django 后端加 Next.js SPA 前端的车牌识别应用：默认在进程内以
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

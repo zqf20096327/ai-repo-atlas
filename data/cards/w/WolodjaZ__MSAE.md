@@ -1,6 +1,6 @@
 # WolodjaZ/MSAE
 
-⭐ 29 · Jupyter Notebook · MIT · 推送 2026-01-17 · [GitHub](https://github.com/WolodjaZ/MSAE) · [官网](https://arxiv.org/abs/2502.20578) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ICML 2025 论文代码：用层级稀疏自编码器解释 CLIP**
 
@@ -11,7 +11,7 @@ Matryoshka SAE（MSAE）的研究代码：一种在多粒度上同时学习层�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

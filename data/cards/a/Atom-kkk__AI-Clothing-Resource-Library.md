@@ -1,6 +1,6 @@
 # Atom-kkk/AI-Clothing-Resource-Library
 
-⭐ 37 · HTML · MIT · 推送 2026-10-30 · [GitHub](https://github.com/Atom-kkk/AI-Clothing-Resource-Library) · [官网](https://ai-clothing-library.app.workbuddy.host/?sharecode=E2QQTAQUAL) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **1407 张 AI 服装参考图的纯静态图库，支持上传与 AI 提示词生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

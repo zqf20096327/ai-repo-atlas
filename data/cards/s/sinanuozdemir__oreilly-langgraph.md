@@ -1,6 +1,6 @@
 # sinanuozdemir/oreilly-langgraph
 
-⭐ 12 · Jupyter Notebook · 推送 2026-05-22 · [GitHub](https://github.com/sinanuozdemir/oreilly-langgraph) · [官网](https://www.oreilly.com/live-events/building-ai-agents-and-workflows-with-langgraph/0642572283223) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LangGraph 构建 AI Agent 与工作流的 O'Reilly 课程配套代码**
 

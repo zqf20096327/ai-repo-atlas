@@ -1,6 +1,6 @@
 # ctokx/tokmap
 
-⭐ 10 · Rust · MIT · 推送 2026-11-07 · [GitHub](https://github.com/ctokx/tokmap) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ctokx/tokmap) · 个人维护
 
 **Rust 异步网络扫描器：读取 nmap 签名库识别服务与操作系统**
 
@@ -46,12 +46,12 @@ tokmap 是 Rust 编写的异步网络扫描器，运行时读取 nmap 公开签�
 ```mermaid
 xychart-beta
     title "ctokx/tokmap 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-30 10（+0）
 
 
 ---

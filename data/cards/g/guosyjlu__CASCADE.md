@@ -1,6 +1,6 @@
 # guosyjlu/CASCADE
 
-⭐ 10 · Python · 推送 2026-05-11 · [GitHub](https://github.com/guosyjlu/CASCADE) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **LLM 部署期基于案例持续学习的框架，附 DTLBench 基准**
 

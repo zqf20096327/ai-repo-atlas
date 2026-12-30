@@ -45,12 +45,12 @@ H·AI·K·U 是一个 Claude Code 插件，将任意领域的 AI 辅助工作编
 ```mermaid
 xychart-beta
     title "gigsmart/haiku-method 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-30 30（+0）
 
 
 ---

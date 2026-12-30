@@ -1,6 +1,6 @@
 # Greex-l/agent-e2e
 
-⭐ 7 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Greex-l/agent-e2e) · [官网](https://github.com/Greex-l/agent-e2e) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Greex-l/agent-e2e) · [官网](https://github.com/Greex-l/agent-e2e) · 个人维护 · 中文 README
 
 **给测试团队用 agent 生成、修复并维护 Playwright E2E 用例的框架**
 
@@ -47,12 +47,12 @@ Agent 驱动的 E2E 测试框架：将验收标准加浏览器探索结果转成
 ```mermaid
 xychart-beta
     title "Greex-l/agent-e2e 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-26 7 → 2026-12-29 7（+0）
+2026-12-26 7 → 2026-12-30 7（+0）
 
 
 ---

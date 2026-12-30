@@ -1,6 +1,6 @@
 # Diyago/Tabular-data-generation
 
-⭐ 569 · Python · Apache-2.0 · 推送 2026-03-29 · [GitHub](https://github.com/Diyago/Tabular-data-generation) · [官网](https://towardsdatascience.com/review-of-gans-for-tabular-data-a30a2199342) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给数据科学家的表格数据合成库：GAN/扩散/LLM 生成与过滤**
 
@@ -11,7 +11,7 @@ Python 库 tabgan，提供统一接口用多种生成方法合成表格数据：
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

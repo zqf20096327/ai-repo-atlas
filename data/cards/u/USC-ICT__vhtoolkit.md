@@ -1,6 +1,6 @@
 # USC-ICT/vhtoolkit
 
-⭐ 27 · ShaderLab · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/USC-ICT/vhtoolkit) · [官网](https://vhtoolkit.ict.usc.edu) · 组织维护
+⭐ 28 · ShaderLab · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/USC-ICT/vhtoolkit) · [官网](https://vhtoolkit.ict.usc.edu) · 组织维护
 
 **面向研究者的具身对话虚拟人创建平台（Unity，多厂商 AI）**
 
@@ -45,12 +45,12 @@ USC ICT 开发的研究平台，基于 Unity 构建具身对话智能体：集�
 ```mermaid
 xychart-beta
     title "USC-ICT/vhtoolkit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-30 28（+1）
 
 
 ---

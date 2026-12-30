@@ -1,6 +1,6 @@
 # Alndaly/Mosael
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Alndaly/Mosael) · [官网](https://mosael.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给个人创作者的本地优先 AI 视频创作桌面软件**
 
@@ -11,7 +11,7 @@ macOS/Windows 桌面应用，覆盖从生成到发布的流程：接入用户自
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

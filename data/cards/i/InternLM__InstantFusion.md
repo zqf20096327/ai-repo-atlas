@@ -1,6 +1,6 @@
 # InternLM/InstantFusion
 
-⭐ 23 · Python · 推送 2026-10-12 · [GitHub](https://github.com/InternLM/InstantFusion) · [官网](https://internlm.github.io/InstantFusion/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **将异构扩散模型潜空间对齐共享以实现跨模型协作的方法实现**
 

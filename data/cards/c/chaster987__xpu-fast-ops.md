@@ -1,6 +1,6 @@
 # chaster987/xpu-fast-ops
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/chaster987/xpu-fast-ops) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/chaster987/xpu-fast-ops) · 个人维护
 
 **为 Intel Arc GPU 提供 INT8/SageAttention 推理内核加速**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chaster987/xpu-fast-ops 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-28 3 → 2026-12-29 3（+0）
+2026-12-28 3 → 2026-12-30 4（+1）
 
 
 ---

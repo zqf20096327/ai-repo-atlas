@@ -1,6 +1,6 @@
 # Champ-X/MMA-RAG
 
-⭐ 23 · Python · 推送 2026-11-30 · [GitHub](https://github.com/Champ-X/MMA-RAG) · [官网](https://tessmora.xiangqingping.com/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自托管多模态知识库：检索文档图片音视频并带引用回答**
 

@@ -1,6 +1,6 @@
 # malhotrawesley/smolagents
 
-⭐ 434 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/malhotrawesley/smolagents) · [官网](https://malhotrawesley.github.io/smolagents/) · 个人维护
+⭐ 500 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/malhotrawesley/smolagents) · [官网](https://malhotrawesley.github.io/smolagents/) · 个人维护
 
 **面向开发者的代码生成型 AI agent Python 库**
 
@@ -45,12 +45,12 @@ Smolagents 是一个用于构建会编写代码的 AI agent 的轻量级 Python 
 ```mermaid
 xychart-beta
     title "malhotrawesley/smolagents 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 7 --> 472
-    line [45, 180, 257, 371, 434, 434]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 0 --> 545
+    line [45, 180, 257, 371, 434, 500]
 ```
 
-2026-12-24 45 → 2026-12-29 434（+389）
+2026-12-24 45 → 2026-12-30 500（+455）
 
 
 ---

@@ -1,6 +1,6 @@
 # BankkRoll/repo2pdf
 
-⭐ 385 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/BankkRoll/repo2pdf) · [官网](https://repo2pdf.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 GitHub 仓库克隆并转换为格式化 PDF 的 CLI 工具**
 
@@ -11,7 +11,7 @@ Node.js 命令行工具：克隆或读取本地仓库，解析文本类代码文
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

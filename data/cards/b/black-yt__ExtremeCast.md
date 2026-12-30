@@ -1,6 +1,6 @@
 # black-yt/ExtremeCast
 
-⭐ 28 · Python · 推送 2026-03-17 · [GitHub](https://github.com/black-yt/ExtremeCast) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向科研者的极端天气预报增强模型：Exloss 损失 + ExBooster 模块**
 

@@ -1,6 +1,6 @@
 # FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall
 
-⭐ 18 · Python · 推送 2026-12-25 · [GitHub](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall) · [官网](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向自学者：14 讲免费 ComfyUI 生成式 AI 课程（含视频与工作流）**
 

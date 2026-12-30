@@ -1,6 +1,6 @@
 # pZayash/hbk-to-md
 
-⭐ 10 · Python · 推送 2026-06-19 · [GitHub](https://github.com/pZayash/hbk-to-md) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **1C .hbk 帮助档案转 Markdown vault 的 CLI 转换器**
 

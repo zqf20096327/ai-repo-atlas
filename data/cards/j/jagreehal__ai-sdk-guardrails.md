@@ -1,6 +1,6 @@
 # jagreehal/ai-sdk-guardrails
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jagreehal/ai-sdk-guardrails) · [官网](https://www.npmjs.com/package/ai-sdk-guardrails) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jagreehal/ai-sdk-guardrails) · [官网](https://www.npmjs.com/package/ai-sdk-guardrails) · 个人维护
 
 **给 Vercel AI SDK 应用加安全与质量中间件的库**
 
@@ -45,12 +45,12 @@ AI SDK Guardrails 是一个为 Vercel AI SDK 提供输入/输出安全控制中�
 ```mermaid
 xychart-beta
     title "jagreehal/ai-sdk-guardrails 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-30"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-30 24 → 2026-12-29 25（+1）
+2026-12-01 24 → 2026-12-30 25（+1）
 
 
 ---

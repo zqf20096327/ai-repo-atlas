@@ -1,6 +1,6 @@
 # paccafelipe/itau-quant-challenge-2025
 
-⭐ 24 · Jupyter Notebook · MIT · 推送 2026-02-28 · [GitHub](https://github.com/paccafelipe/itau-quant-challenge-2025) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Ibovespa 的拓扑数据分析量化配置策略框架**
 
@@ -11,7 +11,7 @@ Itaú Quant Challenge 2025 的参赛项目（自称排名 40/953）：纯多头�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

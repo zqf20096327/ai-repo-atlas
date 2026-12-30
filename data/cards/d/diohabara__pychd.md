@@ -1,6 +1,6 @@
 # diohabara/pychd
 
-⭐ 55 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/diohabara/pychd) · 个人维护
+⭐ 54 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/diohabara/pychd) · 个人维护
 
 **Python .pyc 反编译器（3.0–3.14），规则层+LLM 混合并量化记忆污染**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "diohabara/pychd 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 54 --> 56
-    line [55, 55]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 53 --> 56
+    line [55, 54]
 ```
 
-2026-11-30 55 → 2026-12-29 55（+0）
+2026-12-01 55 → 2026-12-30 54（-1）
 
 
 ---

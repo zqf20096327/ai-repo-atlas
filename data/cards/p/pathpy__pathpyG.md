@@ -1,6 +1,6 @@
 # pathpy/pathpyG
 
-⭐ 63 · Python · AGPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/pathpy/pathpyG) · [官网](https://www.pathpy.net) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向时序网络数据的 GPU 加速图学习与网络分析库**
 
@@ -11,7 +11,7 @@ pathpyG 是基于高阶 De Bruijn 图模型对时序数据进行因果结构建�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

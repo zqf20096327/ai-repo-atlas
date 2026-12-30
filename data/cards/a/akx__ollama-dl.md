@@ -1,6 +1,6 @@
 # akx/ollama-dl
 
-⭐ 153 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/akx/ollama-dl) · 个人维护
+⭐ 152 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/akx/ollama-dl) · 个人维护
 
 **免装 Ollama 直接从其模型库下载 GGUF 模型的工具**
 
@@ -44,12 +44,12 @@ Python 命令行脚本，用于从 Ollama 模型库下载模型（GGUF 及模板
 ```mermaid
 xychart-beta
     title "akx/ollama-dl 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 152 --> 155
-    line [154, 153, 153]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 151 --> 155
+    line [154, 153, 152]
 ```
 
-2026-11-30 154 → 2026-12-29 153（-1）
+2026-12-01 154 → 2026-12-30 152（-2）
 
 
 ---

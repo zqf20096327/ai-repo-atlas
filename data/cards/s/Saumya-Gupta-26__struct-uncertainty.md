@@ -1,6 +1,6 @@
 # Saumya-Gupta-26/struct-uncertainty
 
-⭐ 54 · C++ · 推送 2026-05-05 · [GitHub](https://github.com/Saumya-Gupta-26/struct-uncertainty) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **NeurIPS 2023 论文官方代码：图像分割的拓扑感知不确定性量化**
 

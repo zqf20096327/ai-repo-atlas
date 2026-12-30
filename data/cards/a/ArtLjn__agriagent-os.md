@@ -1,6 +1,6 @@
 # ArtLjn/agriagent-os
 
-⭐ 54 · Python · 推送 2026-10-25 · [GitHub](https://github.com/ArtLjn/agriagent-os) · [官网](https://farm.lllcnm.cn) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向农场日常经营的 AI 助手与管理工作台**
 

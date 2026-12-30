@@ -1,6 +1,6 @@
 # opsyhq/claw
 
-⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-03-15 · [GitHub](https://github.com/opsyhq/claw) · [官网](https://www.npmjs.com/package/@opsyhq/claw) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把 AI agent 的文件与命令工具经 SSH 扩展到远程机器的 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

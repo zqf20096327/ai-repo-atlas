@@ -1,6 +1,6 @@
 # Ambuj123-lab/agentic-rag-financial-parser
 
-⭐ 112 · Python · AGPL-3.0 · 推送 2026-09-30 · [GitHub](https://github.com/Ambuj123-lab/agentic-rag-financial-parser) · [官网](https://agentic-rag-financial-parser.onrender.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向印度金融法律文档的 11 节点 Agentic RAG 问答系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -46,12 +46,12 @@ jevfetch 面向 Claude Code、Codex 等编码 agent，解决整页抓取占用�
 ```mermaid
 xychart-beta
     title "a2sys-ai/jevfetch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-30 57 → 2026-12-29 57（+0）
+2026-12-01 57 → 2026-12-30 57（+0）
 
 
 ---

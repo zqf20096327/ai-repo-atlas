@@ -1,6 +1,6 @@
 # denven/mediascribe
 
-⭐ 40 · Python · MIT · 推送 2026-04-16 · [GitHub](https://github.com/denven/mediascribe) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **音视频与文本转录+摘要的 CLI 工具，支持本地/云端后端**
 
@@ -11,7 +11,7 @@ Python CLI，提供音频转录、文本摘要与视频摘要的分阶段工作�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

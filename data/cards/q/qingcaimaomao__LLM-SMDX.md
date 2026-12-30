@@ -1,6 +1,6 @@
 # qingcaimaomao/LLM-SMDX
 
-⭐ 5 · C · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/qingcaimaomao/LLM-SMDX) · 个人维护 · 中文 README
+⭐ 6 · C · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/qingcaimaomao/LLM-SMDX) · 个人维护 · 中文 README
 
 **仅几 MB 的 C 语言本地 LLM 推理运行时**
 
@@ -45,12 +45,12 @@ LLM-SMDX 是用 C 实现的本地 LLM 推理运行时，支持 GGUF 与 .mtmd �
 ```mermaid
 xychart-beta
     title "qingcaimaomao/LLM-SMDX 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-23", "2026-12-30"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-23 5 → 2026-12-29 5（+0）
+2026-12-23 5 → 2026-12-30 6（+1）
 
 
 ---

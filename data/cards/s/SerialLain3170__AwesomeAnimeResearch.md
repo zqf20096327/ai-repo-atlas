@@ -1,6 +1,6 @@
 # SerialLain3170/AwesomeAnimeResearch
 
-⭐ 1,262 · 推送 2026-12-14 · [GitHub](https://github.com/SerialLain3170/AwesomeAnimeResearch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **动漫/漫画研究论文与数据集的策展清单**
 

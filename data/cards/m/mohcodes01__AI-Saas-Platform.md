@@ -1,6 +1,6 @@
 # mohcodes01/AI-Saas-Platform
 
-⭐ 21 · TypeScript · MIT · 推送 2026-07-11 · [GitHub](https://github.com/mohcodes01/AI-Saas-Platform) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管多模型 AI 聊天平台，统一接入各 AI 提供商**
 
@@ -11,7 +11,7 @@ LibreChat 是一个自托管的开源 AI 对话平台，在单一界面中统一
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

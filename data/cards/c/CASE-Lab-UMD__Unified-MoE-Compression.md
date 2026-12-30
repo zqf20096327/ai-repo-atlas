@@ -1,6 +1,6 @@
 # CASE-Lab-UMD/Unified-MoE-Compression
 
-⭐ 94 · Python · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/CASE-Lab-UMD/Unified-MoE-Compression) · [官网](https://openreview.net/forum?id=HTpMOl6xSI) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MoE 大模型压缩研究框架：论文官方实现，统一剪枝/量化/结构裁剪**
 
@@ -11,7 +11,7 @@ TMLR 2025 论文的官方实现，来自马里兰大学 CASE Lab 等机构。提
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

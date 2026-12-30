@@ -1,6 +1,6 @@
 # Megum1/CO-SPY
 
-⭐ 57 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Megum1/CO-SPY) · [官网](https://www.cs.purdue.edu/homes/cheng535/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI 生成图像检测模型实现：组合语义与像素特征判别合成图**
 
@@ -11,7 +11,7 @@ CVPR 2025 论文 CO-SPY 的官方实现，将语义特征与像素级伪影特�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # wanpubg/arcgis-live
 
-⭐ 3 · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/wanpubg/arcgis-live) · 个人维护 · 中文 README
+⭐ 4 · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/wanpubg/arcgis-live) · 个人维护 · 中文 README
 
 **让 AI 通过自然语言驱动 ArcGIS Pro/ArcMap 出图的助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wanpubg/arcgis-live 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-25", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-25 3 → 2026-12-29 3（+0）
+2026-12-25 3 → 2026-12-30 4（+1）
 
 
 ---

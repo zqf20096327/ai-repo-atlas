@@ -1,6 +1,6 @@
 # mediaic/Crash_Course_for_New_Members
 
-⭐ 44 · 推送 2026-08-20 · [GitHub](https://github.com/mediaic/Crash_Course_for_New_Members) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **实验室新生训练课程表：深度学习与 VLSI 入门营**
 

@@ -1,6 +1,6 @@
 # mlflow/mlflow-website
 
-⭐ 22 · TypeScript · 推送 2026-12-25 · [GitHub](https://github.com/mlflow/mlflow-website) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MLflow 官网源码仓库：基于 Docusaurus 的文档与博客站点**
 

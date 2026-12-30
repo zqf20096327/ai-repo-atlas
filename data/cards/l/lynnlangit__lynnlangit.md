@@ -1,6 +1,6 @@
 # lynnlangit/lynnlangit
 
-⭐ 84 · Julia · 推送 2026-08-12 · [GitHub](https://github.com/lynnlangit/lynnlangit) · [官网](https://www.lynnlangit.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Lynn Langit 个人 GitHub 主页：云计算与生物信息学学习项目集合**
 

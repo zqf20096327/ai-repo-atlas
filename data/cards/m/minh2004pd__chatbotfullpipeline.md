@@ -1,6 +1,6 @@
 # minh2004pd/chatbotfullpipeline
 
-⭐ 18 · Python · 推送 2026-04-22 · [GitHub](https://github.com/minh2004pd/chatbotfullpipeline) · [官网](https://d3qrt08bgfyl3d.cloudfront.net/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多模态 AI 研究助手：RAG、长期记忆、实时转录与 Wiki 知识库**
 

@@ -1,6 +1,6 @@
 # codewithbro95/J.A.R.V.I.S
 
-⭐ 194 · Jupyter Notebook · MIT · 推送 2026-04-25 · [GitHub](https://github.com/codewithbro95/J.A.R.V.I.S) · [官网](https://youtu.be/4qOmHOBCtk8) · 个人维护
+⭐ 195 · Jupyter Notebook · MIT · 推送 2026-04-25 · [GitHub](https://github.com/codewithbro95/J.A.R.V.I.S) · [官网](https://youtu.be/4qOmHOBCtk8) · 个人维护
 
 **漫威 J.A.R.V.I.S 风格的本地离线 AI 语音助手项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "codewithbro95/J.A.R.V.I.S 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-20", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 187 --> 195
-    line [189, 188, 189, 190, 192, 193, 194, 194]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-20", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 187 --> 196
+    line [189, 188, 189, 190, 192, 193, 194, 195]
 ```
 
-2026-11-30 189 → 2026-12-29 194（+5）
+2026-12-01 189 → 2026-12-30 195（+6）
 
 
 ---

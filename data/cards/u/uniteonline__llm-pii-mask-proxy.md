@@ -1,6 +1,6 @@
 # uniteonline/llm-pii-mask-proxy
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/uniteonline/llm-pii-mask-proxy) · [官网](https://modelseed.dev/docs/sensitive-data-masking-api-proxy/) · 组织维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/uniteonline/llm-pii-mask-proxy) · [官网](https://modelseed.dev/docs/sensitive-data-masking-api-proxy/) · 组织维护
 
 **本地代理：调用 LLM API 前掩码密钥与个人信息并支持还原**
 
@@ -45,12 +45,12 @@ Modelseed 工程团队发布的 Node.js 本地代理（MIT，零外部依赖）�
 ```mermaid
 xychart-beta
     title "uniteonline/llm-pii-mask-proxy 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-28 3 → 2026-12-29 3（+0）
+2026-12-28 3 → 2026-12-30 4（+1）
 
 
 ---

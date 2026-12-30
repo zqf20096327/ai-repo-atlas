@@ -1,6 +1,6 @@
 # vuejs-ai/vue-tui
 
-⭐ 368 · TypeScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/vuejs-ai/vue-tui) · 组织维护
+⭐ 367 · TypeScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/vuejs-ai/vue-tui) · 组织维护
 
 **用 Vue 构建交互式终端 UI 的应用框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vuejs-ai/vue-tui 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-18", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 367 --> 372
-    line [371, 370, 369, 368, 368]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-18", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 366 --> 372
+    line [371, 370, 369, 368, 367]
 ```
 
-2026-11-30 371 → 2026-12-29 368（-3）
+2026-12-01 371 → 2026-12-30 367（-4）
 
 
 ---

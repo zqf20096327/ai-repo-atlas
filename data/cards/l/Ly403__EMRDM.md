@@ -1,6 +1,6 @@
 # Ly403/EMRDM
 
-⭐ 74 · Python · AGPL-3.0 · 推送 2026-01-10 · [GitHub](https://github.com/Ly403/EMRDM) · [官网](https://arxiv.org/abs/2503.23717) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **CVPR 2025 论文官方实现：遥感图像去云的扩散模型**
 
@@ -11,7 +11,7 @@ EMRDM 是 CVPR 2025 论文的官方 PyTorch 实现，用于遥感影像去云：
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

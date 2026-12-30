@@ -1,6 +1,6 @@
 # alaliqing/AlphaAD
 
-⭐ 38 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/alaliqing/AlphaAD) · [官网](https://alaliqing.github.io/AlphaAD/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自动驾驶 arXiv 论文每日自动策展清单（1387 篇，10 类）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

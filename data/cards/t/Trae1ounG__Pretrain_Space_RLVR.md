@@ -1,6 +1,6 @@
 # Trae1ounG/Pretrain_Space_RLVR
 
-⭐ 20 · Python · MIT · 推送 2026-04-16 · [GitHub](https://github.com/Trae1ounG/Pretrain_Space_RLVR) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-04-16 · [GitHub](https://github.com/Trae1ounG/Pretrain_Space_RLVR) · 组织维护
 
 **论文代码：DSRL 双空间 RL 训练，预训练空间负样本强化热身后转标准 RL**
 
@@ -45,12 +45,12 @@ NeurIPS 2026 Pre-to-Post 投稿论文《From P(y|x) to P(y)》的官方实现：
 ```mermaid
 xychart-beta
     title "Trae1ounG/Pretrain_Space_RLVR 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
     y-axis "stars" 19 --> 22
-    line [21, 20, 20]
+    line [21, 20, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 20（-1）
+2026-12-01 21 → 2026-12-30 21（+0）
 
 
 ---

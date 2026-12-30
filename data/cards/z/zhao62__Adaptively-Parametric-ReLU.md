@@ -1,6 +1,6 @@
 # zhao62/Adaptively-Parametric-ReLU
 
-⭐ 16 · Python · 推送 2026-12-08 · [GitHub](https://github.com/zhao62/Adaptively-Parametric-ReLU) · [官网](https://zhao62.github.io/Adaptively-Parametric-ReLU/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **故障诊断论文 ResNet-APReLU 的官方实现：给研究者复现**
 

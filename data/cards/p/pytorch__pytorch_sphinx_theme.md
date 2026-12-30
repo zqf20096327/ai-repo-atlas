@@ -1,6 +1,6 @@
 # pytorch/pytorch_sphinx_theme
 
-⭐ 108 · CSS · MIT · 推送 2026-09-02 · [GitHub](https://github.com/pytorch/pytorch_sphinx_theme) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PyTorch 文档与教程的 Sphinx 主题（已弃用维护）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

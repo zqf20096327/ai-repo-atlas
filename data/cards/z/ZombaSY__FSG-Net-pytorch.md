@@ -1,6 +1,6 @@
 # ZombaSY/FSG-Net-pytorch
 
-⭐ 39 · Python · 推送 2026-01-06 · [GitHub](https://github.com/ZombaSY/FSG-Net-pytorch) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **视网膜血管分割网络 FSG-Net 的官方 PyTorch 实现**
 

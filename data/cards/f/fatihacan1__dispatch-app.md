@@ -1,6 +1,6 @@
 # fatihacan1/dispatch-app
 
-⭐ 6 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/fatihacan1/dispatch-app) · [官网](https://dispatch.mehmetfatihacan.com) · 个人维护
+⭐ 6 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/fatihacan1/dispatch-app) · [官网](https://dispatch.mehmetfatihacan.com) · 个人维护
 
 **多编码 agent 编排桌面应用：boss agent 规划并调度多个 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fatihacan1/dispatch-app 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-28 6 → 2026-12-29 6（+0）
+2026-12-28 6 → 2026-12-30 6（+0）
 
 
 ---

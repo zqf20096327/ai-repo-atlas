@@ -1,6 +1,6 @@
 # smallchao/EvoForge
 
-⭐ 84 · 推送 2026-08-23 · [GitHub](https://github.com/smallchao/EvoForge) · [官网](https://evoforge.cc) · 个人维护
+⭐ 84 · 推送 2026-12-29 · [GitHub](https://github.com/smallchao/EvoForge) · [官网](https://evoforge.cc) · 个人维护
 
 **具备记忆与技能沉淀能力的桌面智能体工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "smallchao/EvoForge 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-30"]
     y-axis "stars" 83 --> 95
     line [94, 84, 84]
 ```
 
-2026-11-30 94 → 2026-12-29 84（-10）
+2026-12-01 94 → 2026-12-30 84（-10）
 
 
 ---

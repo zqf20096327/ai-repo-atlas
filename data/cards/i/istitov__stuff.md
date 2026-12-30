@@ -1,6 +1,6 @@
 # istitov/stuff
 
-⭐ 52 · Shell · GPL-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/istitov/stuff) · [官网](https://istitov.github.io/stuff/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Gentoo 用户的 ebuild 覆盖层：打包本地 AI、科学计算等软件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-2.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

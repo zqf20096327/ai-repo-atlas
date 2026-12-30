@@ -1,6 +1,6 @@
 # video-db/videodb-capture-quickstart
 
-⭐ 29 · Python · ISC · 推送 2026-12-27 · [GitHub](https://github.com/video-db/videodb-capture-quickstart) · [官网](https://docs.videodb.io/pages/ingest/capture-sdks/overview) · 组织维护
+⭐ 29 · Python · ISC · 推送 2026-12-29 · [GitHub](https://github.com/video-db/videodb-capture-quickstart) · [官网](https://docs.videodb.io/pages/ingest/capture-sdks/overview) · 组织维护
 
 **让 AI agent 实时读取桌面屏幕与声音的开发者 SDK**
 
@@ -46,12 +46,12 @@ VideoDB Capture SDK 提供实时桌面采集能力：后端创建会话并签发
 ```mermaid
 xychart-beta
     title "video-db/videodb-capture-quickstart 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-30 29（+0）
 
 
 ---

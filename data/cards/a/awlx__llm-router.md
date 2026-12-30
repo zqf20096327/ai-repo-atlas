@@ -1,6 +1,6 @@
 # awlx/llm-router
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/awlx/llm-router) · 个人维护
 
 **面向多模型服务器的 OpenAI 兼容路由代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "awlx/llm-router 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-09"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-11-11", "2026-12-30"]
+    y-axis "stars" 7 --> 11
+    line [8, 10]
 ```
 
-2026-11-10 8 → 2026-12-09 8（+0）
+2026-11-11 8 → 2026-12-30 10（+2）
 
 
 ---

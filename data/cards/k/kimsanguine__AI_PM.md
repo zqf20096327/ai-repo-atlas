@@ -1,6 +1,6 @@
 # kimsanguine/AI_PM
 
-⭐ 59 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/kimsanguine/AI_PM) · 个人维护
+⭐ 59 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/kimsanguine/AI_PM) · 个人维护
 
 **面向 PM 的 Claude Code 实战教程：重构产品经理工作流**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kimsanguine/AI_PM 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-30 59 → 2026-12-29 59（+0）
+2026-12-01 59 → 2026-12-30 59（+0）
 
 
 ---

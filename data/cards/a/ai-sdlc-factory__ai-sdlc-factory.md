@@ -1,6 +1,6 @@
 # ai-sdlc-factory/ai-sdlc-factory
 
-⭐ 26 · C# · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ai-sdlc-factory/ai-sdlc-factory) · [官网](https://ai-sdlc-factory.com) · 组织维护
+⭐ 27 · C# · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ai-sdlc-factory/ai-sdlc-factory) · [官网](https://ai-sdlc-factory.com) · 组织维护
 
 **给工单打标签即产出已评审 PR 的 AI 软件流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ai-sdlc-factory/ai-sdlc-factory 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-19", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-19", "2026-12-27", "2026-12-30"]
     y-axis "stars" 25 --> 28
-    line [27, 26, 27, 26, 26]
+    line [27, 26, 27, 26, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 26（-1）
+2026-12-01 27 → 2026-12-30 27（+0）
 
 
 ---

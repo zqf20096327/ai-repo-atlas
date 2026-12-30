@@ -1,6 +1,6 @@
 # zeeekh35k/firecrawl
 
-⭐ 541 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/zeeekh35k/firecrawl) · [官网](https://zeeekh35k.github.io/firecrawl/) · 个人维护
+⭐ 538 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/zeeekh35k/firecrawl) · [官网](https://zeeekh35k.github.io/firecrawl/) · 个人维护
 
 **面向 Agent 的知识基建：把网页转成干净 Markdown**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zeeekh35k/firecrawl 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
-    y-axis "stars" 540 --> 542
-    line [541, 541]
+    x-axis ["2026-12-26", "2026-12-30"]
+    y-axis "stars" 537 --> 542
+    line [541, 538]
 ```
 
-2026-12-26 541 → 2026-12-29 541（+0）
+2026-12-26 541 → 2026-12-30 538（-3）
 
 
 ---

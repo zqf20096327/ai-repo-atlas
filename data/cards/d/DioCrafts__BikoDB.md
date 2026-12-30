@@ -1,6 +1,6 @@
 # DioCrafts/BikoDB
 
-⭐ 11 · Rust · 推送 2026-04-23 · [GitHub](https://github.com/DioCrafts/BikoDB) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Rust 编写的多模型知识图谱数据库，供查询图/文档/向量数据**
 

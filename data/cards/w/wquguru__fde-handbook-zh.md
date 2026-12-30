@@ -1,6 +1,6 @@
 # wquguru/fde-handbook-zh
 
-⭐ 5 · HTML · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/wquguru/fde-handbook-zh) · [官网](https://wquguru.github.io/fde-handbook-zh/) · 个人维护 · 中文 README
+⭐ 6 · HTML · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/wquguru/fde-handbook-zh) · [官网](https://wquguru.github.io/fde-handbook-zh/) · 个人维护 · 中文 README
 
 **把 AI agent 落地企业的方法论中文手册，面向 FDE**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wquguru/fde-handbook-zh 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-12-16", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-12-16 4 → 2026-12-29 5（+1）
+2026-12-16 4 → 2026-12-30 6（+2）
 
 
 ---

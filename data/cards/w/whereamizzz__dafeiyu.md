@@ -1,6 +1,6 @@
 # whereamizzz/dafeiyu
 
-⭐ 10 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/whereamizzz/dafeiyu) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/whereamizzz/dafeiyu) · 个人维护 · 中文 README
 
 **本地运行的微信群聊机器人：接话、插话、人格与情绪控制台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "whereamizzz/dafeiyu 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-09", "2026-12-14", "2026-12-29"]
-    y-axis "stars" 7 --> 11
-    line [8, 9, 10, 10]
+    x-axis ["2026-11-29", "2026-12-09", "2026-12-14", "2026-12-30"]
+    y-axis "stars" 7 --> 12
+    line [8, 9, 10, 11]
 ```
 
-2026-11-28 8 → 2026-12-29 10（+2）
+2026-11-29 8 → 2026-12-30 11（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # dominikamann/ha-machine-learning-based-pv-forecast
 
-⭐ 13 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dominikamann/ha-machine-learning-based-pv-forecast) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 Home Assistant 用自家历史学习光伏发电预测的集成**
 
@@ -11,7 +11,7 @@ Home Assistant 集成：读取用户已有的产量传感器历史（recorder �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

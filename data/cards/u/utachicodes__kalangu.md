@@ -1,6 +1,6 @@
 # utachicodes/kalangu
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/utachicodes/kalangu) · [官网](https://kalangu.utachi.website/) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/utachicodes/kalangu) · [官网](https://kalangu.utachi.website/) · 个人维护
 
 **在按键功能机上运行 AI agent 的 TypeScript 工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "utachicodes/kalangu 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-20 3 → 2026-12-29 3（+0）
+2026-12-20 3 → 2026-12-30 3（+0）
 
 
 ---

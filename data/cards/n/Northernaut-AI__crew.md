@@ -1,6 +1,6 @@
 # Northernaut-AI/crew
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Northernaut-AI/crew) · 组织维护
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Northernaut-AI/crew) · 组织维护
 
 **给代码仓库运行 planner/worker/reviewer agent 团队并需人工审批**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Northernaut-AI/crew 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 11 --> 19
-    line [12, 15, 17, 18, 18]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 11 --> 21
+    line [12, 15, 17, 18, 20]
 ```
 
-2026-12-19 12 → 2026-12-29 18（+6）
+2026-12-19 12 → 2026-12-30 20（+8）
 
 
 ---

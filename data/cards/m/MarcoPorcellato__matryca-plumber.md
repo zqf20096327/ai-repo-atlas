@@ -1,6 +1,6 @@
 # MarcoPorcellato/matryca-plumber
 
-⭐ 104 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/MarcoPorcellato/matryca-plumber) · 个人维护
+⭐ 105 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/MarcoPorcellato/matryca-plumber) · 个人维护
 
 **为人类与 agent 提供共享的本地 Logseq 笔记图安全访问层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MarcoPorcellato/matryca-plumber 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
-    y-axis "stars" 102 --> 105
-    line [103, 104, 104]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
+    y-axis "stars" 102 --> 106
+    line [103, 104, 105]
 ```
 
-2026-11-30 103 → 2026-12-29 104（+1）
+2026-12-01 103 → 2026-12-30 105（+2）
 
 
 ---

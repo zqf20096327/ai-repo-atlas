@@ -1,6 +1,6 @@
 # elon-lo/omitless
 
-⭐ 4 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/elon-lo/omitless) · [官网](https://omitless.elonlo.top) · 个人维护 · 中文 README
+⭐ 5 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/elon-lo/omitless) · [官网](https://omitless.elonlo.top) · 个人维护 · 中文 README
 
 **为国内出行生成行李清单，附可溯源的官方安检规则提醒**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "elon-lo/omitless 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-25 3 → 2026-12-29 4（+1）
+2026-12-25 3 → 2026-12-30 5（+2）
 
 
 ---

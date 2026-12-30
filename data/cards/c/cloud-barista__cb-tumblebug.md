@@ -1,6 +1,6 @@
 # cloud-barista/cb-tumblebug
 
-⭐ 83 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/cloud-barista/cb-tumblebug) · [官网](https://cloud-barista.github.io/cb-tumblebug/) · 组织维护 · 中文 README
+⭐ 83 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/cloud-barista/cb-tumblebug) · [官网](https://cloud-barista.github.io/cb-tumblebug/) · 组织维护 · 中文 README
 
 **多云基础设施编排系统，含 MCP 自然语言管理**
 
@@ -47,12 +47,12 @@ Cloud-Barista 项目的多云基础设施管理系统，用 Go 编写，提供�
 ```mermaid
 xychart-beta
     title "cloud-barista/cb-tumblebug 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
     y-axis "stars" 81 --> 84
     line [82, 83, 83]
 ```
 
-2026-11-30 82 → 2026-12-29 83（+1）
+2026-12-01 82 → 2026-12-30 83（+1）
 
 
 ---

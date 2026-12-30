@@ -1,6 +1,6 @@
 # CherylHuang/Faces2Anime
 
-⭐ 108 · Jupyter Notebook · 推送 2026-03-04 · [GitHub](https://github.com/CherylHuang/Faces2Anime) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **人脸转动漫/卡通风格的 GAN 风格迁移模型（硕士论文项目）**
 

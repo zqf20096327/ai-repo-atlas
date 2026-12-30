@@ -1,6 +1,6 @@
 # TJR181/Cruiser-Agent
 
-⭐ 29 · 推送 2026-11-23 · [GitHub](https://github.com/TJR181/Cruiser-Agent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **CTF 评测平台上的自动化 Web/逻辑漏洞挖掘 Agent（筹备开源）**
 

@@ -1,6 +1,6 @@
 # kubeflow/pipelines
 
-⭐ 4,302 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/kubeflow/pipelines) · [官网](https://www.kubeflow.org/docs/components/pipelines/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 Kubernetes 上编排端到端机器学习工作流的管道服务**
 
@@ -11,7 +11,7 @@ Kubeflow Pipelines 是 Kubeflow 项目中的 ML 工作流编排服务：用户�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

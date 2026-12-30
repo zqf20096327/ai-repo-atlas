@@ -1,6 +1,6 @@
 # cumbof/hdlib
 
-⭐ 44 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/cumbof/hdlib) · [官网](https://cumbof.github.io/hdlib/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **构建向量符号架构（VSA/超维计算）的 Python 3 库**
 
@@ -11,7 +11,7 @@ hdlib 是用于设计 Vector-Symbolic Architectures（VSA，又称超维计算�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

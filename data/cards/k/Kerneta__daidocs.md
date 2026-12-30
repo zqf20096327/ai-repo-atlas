@@ -1,6 +1,6 @@
 # Kerneta/daidocs
 
-⭐ 56 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Kerneta/daidocs) · [官网](https://daidocs.com) · 组织维护 · 中文 README
+⭐ 57 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Kerneta/daidocs) · [官网](https://daidocs.com) · 组织维护 · 中文 README
 
 **面向 AI 助手的开放纯文本长期记忆文件格式（.dai/.cai）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kerneta/daidocs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 55 --> 57
-    line [56, 56]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 55 --> 58
+    line [56, 57]
 ```
 
-2026-11-30 56 → 2026-12-29 56（+0）
+2026-12-01 56 → 2026-12-30 57（+1）
 
 
 ---

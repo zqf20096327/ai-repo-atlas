@@ -1,6 +1,6 @@
 # digitaldrywood/detent
 
-⭐ 20 · Go · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/digitaldrywood/detent) · [官网](https://digitaldrywood.com) · 组织维护
+⭐ 20 · Go · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/digitaldrywood/detent) · [官网](https://digitaldrywood.com) · 组织维护
 
 **看板驱动的编码 Agent 工作编排工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "digitaldrywood/detent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 20（+0）
 
 
 ---

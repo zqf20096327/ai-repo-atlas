@@ -1,6 +1,6 @@
 # cvg/glue-factory
 
-⭐ 1,181 · Python · Apache-2.0 · 推送 2026-07-20 · [GitHub](https://github.com/cvg/glue-factory) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **局部特征检测与匹配模型的训练和评测库**
 
@@ -11,7 +11,7 @@ CVG 维护的深度学习库，用于训练和评测提取与匹配局部视觉�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

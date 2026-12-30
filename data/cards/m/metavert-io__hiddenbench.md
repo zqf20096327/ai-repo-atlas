@@ -1,6 +1,6 @@
 # metavert-io/hiddenbench
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-02-02 · [GitHub](https://github.com/metavert-io/hiddenbench) · 个人维护
 
 **评测多智能体 LLM 系统集体推理能力的基准工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "metavert-io/hiddenbench 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-27"]
+    x-axis ["2026-12-23", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-23 10 → 2026-12-27 10（+0）
+2026-12-23 10 → 2026-12-30 10（+0）
 
 
 ---

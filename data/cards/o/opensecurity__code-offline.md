@@ -1,6 +1,6 @@
 # opensecurity/code-offline
 
-⭐ 15 · Makefile · 推送 2026-03-28 · [GitHub](https://github.com/opensecurity/code-offline) · 组织维护
+⭐ 16 · Makefile · 推送 2026-03-28 · [GitHub](https://github.com/opensecurity/code-offline) · 组织维护
 
 **全本地容器化的 pi 编码 agent + llama.cpp 运行环境**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "opensecurity/code-offline 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-30 16（+1）
 
 
 ---

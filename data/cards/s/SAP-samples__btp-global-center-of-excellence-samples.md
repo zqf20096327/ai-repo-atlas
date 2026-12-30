@@ -1,6 +1,6 @@
 # SAP-samples/btp-global-center-of-excellence-samples
 
-⭐ 34 · Jupyter Notebook · Apache-2.0 · 推送 2026-06-02 · [GitHub](https://github.com/SAP-samples/btp-global-center-of-excellence-samples) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **SAP BTP 全球卓越中心配套博客的示例代码集**
 
@@ -11,7 +11,7 @@ SAP 全球卓越中心（BTP 方向）维护的示例代码仓库：按博客或
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

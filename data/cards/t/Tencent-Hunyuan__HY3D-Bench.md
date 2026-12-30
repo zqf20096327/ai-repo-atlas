@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HY3D-Bench
 
-⭐ 371 · Python · NOASSERTION · 推送 2026-02-27 · [GitHub](https://github.com/Tencent-Hunyuan/HY3D-Bench) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **腾讯发布的高质量 3D 数据集合集，供 3D 生成模型训练评测**
 
@@ -11,7 +11,7 @@ HY3D-Bench 是腾讯混元发布的三个互补 3D 数据集合集：Full-level�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

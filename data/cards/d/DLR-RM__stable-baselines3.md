@@ -1,6 +1,6 @@
 # DLR-RM/stable-baselines3
 
-⭐ 14,162 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DLR-RM/stable-baselines3) · [官网](https://stable-baselines3.readthedocs.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **强化学习算法的 PyTorch 可靠实现库，供研究者复用与对比**
 
@@ -11,7 +11,7 @@ Stable-Baselines3 提供 A2C、PPO、DQN、SAC、TD3 等强化学习算法的 Py
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

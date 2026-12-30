@@ -1,6 +1,6 @@
 # johannfaouzi/pyts
 
-⭐ 1,885 · Python · BSD-3-Clause · 推送 2026-12-26 · [GitHub](https://github.com/johannfaouzi/pyts) · [官网](https://pyts.readthedocs.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **时间序列分类的 Python 机器学习库**
 
@@ -11,7 +11,7 @@ pyts 是面向时间序列分类的 Python 包，提供预处理与实用工具�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

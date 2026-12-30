@@ -1,6 +1,6 @@
 # maklachur/MambaLiteUNet
 
-⭐ 44 · Python · 推送 2026-11-18 · [GitHub](https://github.com/maklachur/MambaLiteUNet) · [官网](https://openaccess.thecvf.com/content/CVPR2026/html/Rahman_MambaLiteUNet_Cross-Gated_Adaptive_Feature_Fusion_for_Robust_Skin_Lesion_Segmentation_CVPR_2026_paper.html) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **皮肤病变分割模型 MambaLiteUNet 的论文代码库**
 

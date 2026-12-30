@@ -1,6 +1,6 @@
 # haroontrailblazer/haroontrailblazer
 
-⭐ 12 · HTML · 推送 2026-07-19 · [GitHub](https://github.com/haroontrailblazer/haroontrailblazer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人 GitHub 主页 README：AI/ML 工程师技能与项目展示**
 

@@ -1,6 +1,6 @@
 # lkopf/cosy
 
-⭐ 21 · Jupyter Notebook · 推送 2026-01-28 · [GitHub](https://github.com/lkopf/cosy) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **神经元文本解释的自动评估框架（NeurIPS 2024）**
 

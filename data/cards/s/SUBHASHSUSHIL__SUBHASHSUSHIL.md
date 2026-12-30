@@ -1,6 +1,6 @@
 # SUBHASHSUSHIL/SUBHASHSUSHIL
 
-⭐ 11 · 推送 2026-12-13 · [GitHub](https://github.com/SUBHASHSUSHIL/SUBHASHSUSHIL) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人 GitHub 主页 README：展示后端与 ML 技术栈**
 

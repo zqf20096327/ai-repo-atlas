@@ -1,6 +1,6 @@
 # JinraeKim/ParametrisedConvexApproximators.jl
 
-⭐ 10 · Julia · MIT · 推送 2026-01-07 · [GitHub](https://github.com/JinraeKim/ParametrisedConvexApproximators.jl) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Julia 用户提供参数化凸逼近器网络库**
 
@@ -11,7 +11,7 @@ Julia 语言包，提供预定义的参数化凸逼近器及相关功能，包�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

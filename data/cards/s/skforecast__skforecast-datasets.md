@@ -1,6 +1,6 @@
 # skforecast/skforecast-datasets
 
-⭐ 17 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/skforecast/skforecast-datasets) · [官网](https://skforecast.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 skforecast 库及其教程提供时间序列预测数据集**
 
@@ -11,7 +11,7 @@ skforecast 库所用数据集的集中存放仓库，同时收录相关教程使
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

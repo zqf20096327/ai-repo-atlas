@@ -1,6 +1,6 @@
 # Sipty/jobfit
 
-⭐ 8 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/Sipty/jobfit) · [官网](https://exitnode.dev/get-jobfit/) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/Sipty/jobfit) · [官网](https://exitnode.dev/get-jobfit/) · 个人维护
 
 **求职者用 LLM 匹配职位并生成定制简历 PDF 的 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sipty/jobfit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
 ```
 
-2026-11-30 8 → 2026-12-29 8（+0）
+2026-12-01 8 → 2026-12-30 9（+1）
 
 
 ---

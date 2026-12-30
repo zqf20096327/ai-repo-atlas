@@ -1,6 +1,6 @@
 # Thangterter-Pipo/flowgraph-studio
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Thangterter-Pipo/flowgraph-studio) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 Google Flow 变成节点式 AI 视频工作流工作室的 Chrome 扩展**
 
@@ -11,7 +11,7 @@ Chrome MV3 扩展，100% 客户端运行、无后端。用户在类型化节点�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

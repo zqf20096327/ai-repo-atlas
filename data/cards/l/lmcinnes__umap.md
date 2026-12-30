@@ -1,6 +1,6 @@
 # lmcinnes/umap
 
-⭐ 8,358 · Python · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/lmcinnes/umap) · [官网](https://umap-learn.readthedocs.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给数据科研工作者的通用非线性降维与可视化 Python 库**
 
@@ -11,7 +11,7 @@ UMAP 是一个流形学习降维库，可用于可视化及一般非线性降维
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

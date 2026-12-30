@@ -1,6 +1,6 @@
 # aiflowy/aiflowy
 
-⭐ 798 · Vue · NOASSERTION · 推送 2026-06-15 · [GitHub](https://github.com/aiflowy/aiflowy) · [官网](https://aiflowy.tech) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Java 企业级 AI 应用开发平台：Bot/RAG/工作流一体化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

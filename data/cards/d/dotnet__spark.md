@@ -1,6 +1,6 @@
 # dotnet/spark
 
-⭐ 2,095 · C# · MIT · 推送 2026-11-05 · [GitHub](https://github.com/dotnet/spark) · [官网](https://dot.net/spark) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 .NET 开发者用 C#/F# 使用 Apache Spark 的绑定库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

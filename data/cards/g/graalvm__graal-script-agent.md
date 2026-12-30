@@ -1,6 +1,6 @@
 # graalvm/graal-script-agent
 
-⭐ 16 · Java · UPL-1.0 · 推送 2026-09-06 · [GitHub](https://github.com/graalvm/graal-script-agent) · [官网](https://graalvm.github.io/graal-script-agent/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Java 库：通过提示词让 LLM 生成可复用的 JS/Python 应用扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | UPL-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

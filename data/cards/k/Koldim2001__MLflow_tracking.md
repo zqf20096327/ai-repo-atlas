@@ -1,6 +1,6 @@
 # Koldim2001/MLflow_tracking
 
-⭐ 34 · Jupyter Notebook · 推送 2026-12-08 · [GitHub](https://github.com/Koldim2001/MLflow_tracking) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Docker 部署 MLflow 追踪 PyTorch 与 Sklearn 实验的示例工程**
 

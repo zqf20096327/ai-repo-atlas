@@ -1,6 +1,6 @@
 # ncchung/jackstraw
 
-⭐ 17 · R · 推送 2026-04-07 · [GitHub](https://github.com/ncchung/jackstraw) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 包：对 PCA、聚类等无监督学习结果做统计显著性检验**
 

@@ -1,6 +1,6 @@
 # TradeSEB/Solana-AI-Algo-Trading-Bot
 
-⭐ 12 · TypeScript · 推送 2026-12-26 · [GitHub](https://github.com/TradeSEB/Solana-AI-Algo-Trading-Bot) · 个人维护
+⭐ 17 · TypeScript · 推送 2026-12-26 · [GitHub](https://github.com/TradeSEB/Solana-AI-Algo-Trading-Bot) · 个人维护
 
 **基于 AI 算法的 Solana 交易机器人**
 
@@ -41,12 +41,12 @@
 ```mermaid
 xychart-beta
     title "TradeSEB/Solana-AI-Algo-Trading-Bot 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 13
-    line [4, 6, 8, 10, 12, 12]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 18
+    line [4, 6, 8, 10, 12, 17]
 ```
 
-2026-12-24 4 → 2026-12-29 12（+8）
+2026-12-24 4 → 2026-12-30 17（+13）
 
 
 ---

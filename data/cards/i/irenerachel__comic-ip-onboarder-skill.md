@@ -1,6 +1,6 @@
 # irenerachel/comic-ip-onboarder-skill
 
-⭐ 73 · 推送 2026-06-19 · [GitHub](https://github.com/irenerachel/comic-ip-onboarder-skill) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把照片或吉祥物转成可复用漫画 IP 档案的 Agent Skill**
 

@@ -1,6 +1,6 @@
 # louvain-ai/louvain-engine
 
-⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/louvain-ai/louvain-engine) · [官网](https://louvain.ai/engine) · 组织维护
+⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/louvain-ai/louvain-engine) · [官网](https://louvain.ai/engine) · 组织维护
 
 **企业 AI agent 的权限感知混合检索引擎，自托管，经 MCP 提供**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "louvain-ai/louvain-engine 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-30"]
     y-axis "stars" 18 --> 35
-    line [19, 21, 22, 33, 34, 27, 26, 26]
+    line [19, 21, 22, 33, 34, 27, 26, 27]
 ```
 
-2026-11-30 19 → 2026-12-29 26（+7）
+2026-12-01 19 → 2026-12-30 27（+8）
 
 
 ---

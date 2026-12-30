@@ -1,6 +1,6 @@
 # di37/animated-machine-learning-algorithm
 
-⭐ 30 · Python · 推送 2026-11-30 · [GitHub](https://github.com/di37/animated-machine-learning-algorithm) · [官网](https://di37.github.io/animated-machine-learning-algorithm/) · 个人维护
+⭐ 31 · Python · 推送 2026-11-30 · [GitHub](https://github.com/di37/animated-machine-learning-algorithm) · [官网](https://di37.github.io/animated-machine-learning-algorithm/) · 个人维护
 
 **ML 学习者的算法可视化教程库：观看 scikit-learn 模型训练与预测动画**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "di37/animated-machine-learning-algorithm 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-20", "2026-12-30"]
     y-axis "stars" 29 --> 32
-    line [30, 31, 30, 30]
+    line [30, 31, 30, 31]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-30 31（+1）
 
 
 ---

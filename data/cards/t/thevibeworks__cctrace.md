@@ -1,6 +1,6 @@
 # thevibeworks/cctrace
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/thevibeworks/cctrace) · [官网](https://thevibeworks.github.io/cctrace) · 组织维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/thevibeworks/cctrace) · [官网](https://thevibeworks.github.io/cctrace) · 组织维护 · 中文 README
 
 **TLS 拦截追踪器：可视化排查编码 Agent 的 API 流量与会话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thevibeworks/cctrace 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-30 10（+0）
 
 
 ---

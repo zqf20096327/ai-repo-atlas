@@ -1,6 +1,6 @@
 # luongnv89/asm
 
-⭐ 981 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/luongnv89/asm) · [官网](https://luongnv.com/asm) · 个人维护
+⭐ 984 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/luongnv89/asm) · [官网](https://luongnv.com/asm) · 个人维护
 
 **为 AI coding agent 统一安装与管理技能的 CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "luongnv89/asm 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 975 --> 982
-    line [976, 977, 978, 979, 980, 981, 981]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 975 --> 985
+    line [976, 977, 978, 979, 980, 981, 984]
 ```
 
-2026-11-30 976 → 2026-12-29 981（+5）
+2026-12-01 976 → 2026-12-30 984（+8）
 
 
 ---

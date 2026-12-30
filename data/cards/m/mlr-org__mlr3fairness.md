@@ -1,6 +1,6 @@
 # mlr-org/mlr3fairness
 
-⭐ 14 · HTML · LGPL-3.0 · 推送 2026-04-24 · [GitHub](https://github.com/mlr-org/mlr3fairness) · [官网](https://mlr3fairness.mlr-org.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **mlr3 的机器学习公平性扩展：审计、可视化与去偏**
 
@@ -11,7 +11,7 @@ R 语言 mlr3 生态的公平性扩展包，面向使用 mlr3 的机器学习从
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | LGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

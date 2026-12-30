@@ -1,6 +1,6 @@
 # InternLM/Intern-S2-Mobius
 
-⭐ 61 · Python · 推送 2026-08-14 · [GitHub](https://github.com/InternLM/Intern-S2-Mobius) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **35B 基础模型：知识-推理分离架构的高效推理模型**
 

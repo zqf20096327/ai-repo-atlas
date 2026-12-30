@@ -1,6 +1,6 @@
 # aasimansari1/Sales-Forecasting-System
 
-⭐ 82 · JavaScript · MIT · 推送 2026-08-23 · [GitHub](https://github.com/aasimansari1/Sales-Forecasting-System) · [官网](https://salescast-ai.onrender.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **全栈销售预测平台：5 种 ML 模型预测销量并管理库存**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # teilomillet/gollm
 
-⭐ 676 · Go · Apache-2.0 · 推送 2026-03-21 · [GitHub](https://github.com/teilomillet/gollm) · [官网](https://docs.gollm.co) · 个人维护
+⭐ 675 · Go · Apache-2.0 · 推送 2026-03-21 · [GitHub](https://github.com/teilomillet/gollm) · [官网](https://docs.gollm.co) · 个人维护
 
 **Go 统一 LLM 接口库：一套 API 接多家模型服务商**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "teilomillet/gollm 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-07", "2026-12-30"]
     y-axis "stars" 673 --> 677
-    line [674, 675, 676, 676]
+    line [674, 675, 676, 675]
 ```
 
-2026-11-30 674 → 2026-12-29 676（+2）
+2026-12-01 674 → 2026-12-30 675（+1）
 
 
 ---

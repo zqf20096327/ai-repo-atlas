@@ -1,6 +1,6 @@
 # flowork-os/agent-android
 
-⭐ 17 · Rust · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/flowork-os/agent-android) · [官网](https://floworkos.com) · 组织维护 · 中文 README
+⭐ 21 · Rust · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/flowork-os/agent-android) · [官网](https://floworkos.com) · 组织维护 · 中文 README
 
 **面向 root Android 设备的自主 AI 代理与桌面启动器**
 
@@ -46,12 +46,12 @@ FlowOS Mobile 将标准 Android 设备改造成自主 AI 工作站：以透明�
 ```mermaid
 xychart-beta
     title "flowork-os/agent-android 星数(近 7 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 18
-    line [3, 4, 13, 14, 15, 17, 17]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-26", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 22
+    line [3, 4, 13, 14, 15, 17, 21]
 ```
 
-2026-12-07 3 → 2026-12-29 17（+14）
+2026-12-07 3 → 2026-12-30 21（+18）
 
 
 ---

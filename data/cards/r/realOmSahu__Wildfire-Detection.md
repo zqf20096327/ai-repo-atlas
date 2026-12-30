@@ -1,6 +1,6 @@
 # realOmSahu/Wildfire-Detection
 
-⭐ 12 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/realOmSahu/Wildfire-Detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于深度学习的野火探测系统：卫星/相机图像与气象数据预测火险**
 
@@ -11,7 +11,7 @@ Flask Web 应用，整合三类模型：基于 ResNet50v2 的卫星图像野火�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # baker27727/ds4-8gb-cpu
 
-⭐ 42 · C · MIT · 推送 2026-08-18 · [GitHub](https://github.com/baker27727/ds4-8gb-cpu) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 8GB RAM 无 GPU 的 Linux 上跑 78.62 GiB DeepSeek V4 Flash 的研究性推理 fork**
 
@@ -11,7 +11,7 @@ antirez/ds4（DwarfStar）的研究分支，验证在 7.7 GiB 物理内存、纯
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | `cpu-ok` | |

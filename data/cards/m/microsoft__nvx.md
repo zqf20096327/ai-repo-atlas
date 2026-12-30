@@ -1,6 +1,6 @@
 # microsoft/nvx
 
-⭐ 925 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/nvx) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Agent 工作负载的跨平台微型虚拟机沙箱**
 
@@ -11,7 +11,7 @@ NVX 基于微软 OpenVMM 构建，以硬件强制隔离运行不可信工作负�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

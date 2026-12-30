@@ -1,6 +1,6 @@
 # Obyflow/obyflow
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Obyflow/obyflow) · [官网](https://obyflowapp.onrender.com) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Obyflow/obyflow) · [官网](https://obyflowapp.onrender.com) · 个人维护
 
 **面向应用开发者的本地优先可观测性 CLI，用证据定位根因**
 
@@ -46,12 +46,12 @@ CLI-first 的可观测性工具：通过 Node.js 与 Python SDK 对 HTTP 请求�
 ```mermaid
 xychart-beta
     title "Obyflow/obyflow 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-30 14（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # datasifaw/dataiku-projet-bancaire-analytics
 
-⭐ 104 · 推送 2026-12-05 · [GitHub](https://github.com/datasifaw/dataiku-projet-bancaire-analytics) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Dataiku 银行数据分析项目文档仓库**
 

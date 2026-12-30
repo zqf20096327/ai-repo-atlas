@@ -1,6 +1,6 @@
 # MaxGfeller/open-harness
 
-⭐ 629 · TypeScript · MIT · 推送 2026-07-17 · [GitHub](https://github.com/MaxGfeller/open-harness) · [官网](https://open-harness.dev) · 个人维护
+⭐ 628 · TypeScript · MIT · 推送 2026-07-17 · [GitHub](https://github.com/MaxGfeller/open-harness) · [官网](https://open-harness.dev) · 个人维护
 
 **用代码构建通用 AI agent 的组合式 TypeScript SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MaxGfeller/open-harness 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-22", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-22", "2026-12-25", "2026-12-30"]
     y-axis "stars" 621 --> 630
-    line [622, 623, 624, 625, 627, 626, 628, 629, 629]
+    line [622, 623, 624, 625, 627, 626, 628, 629, 628]
 ```
 
-2026-11-30 622 → 2026-12-29 629（+7）
+2026-12-01 622 → 2026-12-30 628（+6）
 
 
 ---

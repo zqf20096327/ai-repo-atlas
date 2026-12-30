@@ -1,6 +1,6 @@
 # tensorflow/quantum
 
-⭐ 2,227 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/tensorflow/quantum) · [官网](https://www.tensorflow.org/quantum) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **混合量子-经典机器学习 Python 框架，面向量子算法研究者**
 
@@ -11,7 +11,7 @@ TensorFlow Quantum (TFQ) 是一个开源 Python 框架，用于构建混合量�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

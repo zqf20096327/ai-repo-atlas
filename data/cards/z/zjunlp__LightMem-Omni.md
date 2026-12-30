@@ -1,6 +1,6 @@
 # zjunlp/LightMem-Omni
 
-⭐ 141 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zjunlp/LightMem-Omni) · [官网](https://lightmem-ego.zjukg.cn/) · 组织维护 · 中文 README
+⭐ 143 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zjunlp/LightMem-Omni) · [官网](https://lightmem-ego.zjukg.cn/) · 组织维护 · 中文 README
 
 **为智能眼镜/桌面代理等多模态流提供自托管结构化记忆系统**
 
@@ -47,12 +47,12 @@ FastAPI 后端 + React Web UI 的多模态记忆平台，将持续的视频、�
 ```mermaid
 xychart-beta
     title "zjunlp/LightMem-Omni 星数(近 4 点)"
-    x-axis ["2026-12-20", "2026-12-22", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 138 --> 142
-    line [139, 140, 141, 141]
+    x-axis ["2026-12-20", "2026-12-22", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 138 --> 144
+    line [139, 140, 141, 143]
 ```
 
-2026-12-20 139 → 2026-12-29 141（+2）
+2026-12-20 139 → 2026-12-30 143（+4）
 
 
 ---

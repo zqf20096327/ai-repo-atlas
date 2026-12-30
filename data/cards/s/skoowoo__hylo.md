@@ -1,6 +1,6 @@
 # skoowoo/hylo
 
-⭐ 114 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/skoowoo/hylo) · [官网](https://skoo.build/apps/hylo) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **内置个人 AI 的本地笔记应用：笔记自动编译为上下文**
 
@@ -11,7 +11,7 @@ Hylo 是一款带内置个人 AI 的笔记应用：笔记以 Markdown 文件存�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

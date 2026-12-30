@@ -1,6 +1,6 @@
 # CASE-Lab-UMD/Router-Tuning-Mixture-of-Depths
 
-⭐ 34 · Python · 推送 2026-10-02 · [GitHub](https://github.com/CASE-Lab-UMD/Router-Tuning-Mixture-of-Depths) · [官网](https://aclanthology.org/2025.emnlp-main.99) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **EMNLP 2025 论文官方实现：冻结主干、只训路由器的动态深度方法**
 

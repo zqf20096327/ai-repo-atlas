@@ -1,6 +1,6 @@
 # Ly-Systems-Lab/ao-agent
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Ly-Systems-Lab/ao-agent) · 个人维护 · 中文 README
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Ly-Systems-Lab/ao-agent) · 个人维护 · 中文 README
 
 **本地优先的个人 AI 伙伴：聊天、记忆与设备控制**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Ly-Systems-Lab/ao-agent 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-27", "2026-12-30"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
 ```
 
-2026-12-27 4 → 2026-12-29 4（+0）
+2026-12-27 4 → 2026-12-30 6（+2）
 
 
 ---

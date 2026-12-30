@@ -1,6 +1,6 @@
 # NVIDIA/agent-policy-fabric
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/NVIDIA/agent-policy-fabric) · [官网](https://docs.nvidia.com/agent-policy-fabric) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给企业 agentic 工作负载提供签名策略准入与逐请求执行管控**
 
@@ -11,7 +11,7 @@ APF 治理 agent 工作负载被允许执行的操作：策略一次编写并签
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

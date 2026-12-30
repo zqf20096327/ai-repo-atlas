@@ -1,6 +1,6 @@
 # deepinv/deepinv
 
-⭐ 873 · Python · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/deepinv/deepinv) · [官网](http://deepinv.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向研究者的成像逆问题深度学习 PyTorch 库**
 
@@ -11,7 +11,7 @@ DeepInverse 是基于 PyTorch 的成像逆问题求解库，为去噪、去模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

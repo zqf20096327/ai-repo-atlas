@@ -1,6 +1,6 @@
 # metareflection/formal-disco
 
-⭐ 15 · Python · 推送 2026-12-24 · [GitHub](https://github.com/metareflection/formal-disco) · [官网](https://arxiv.org/abs/2607.04631) · 组织维护
+⭐ 16 · Python · 推送 2026-12-24 · [GitHub](https://github.com/metareflection/formal-disco) · [官网](https://arxiv.org/abs/2607.04631) · 组织维护
 
 **用 LLM 工作者分布式生成形式化验证程序的研究框架**
 
@@ -46,12 +46,12 @@ Formal Disco 是一个分布式发现系统：LLM 驱动的三类工作者（Ini
 ```mermaid
 xychart-beta
     title "metareflection/formal-disco 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-30 16（+1）
 
 
 ---

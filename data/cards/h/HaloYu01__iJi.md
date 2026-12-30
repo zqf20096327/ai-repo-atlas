@@ -1,6 +1,6 @@
 # HaloYu01/iJi
 
-⭐ 11 · Kotlin · 推送 2026-12-15 · [GitHub](https://github.com/HaloYu01/iJi) · 个人维护 · 中文 README
+⭐ 12 · Kotlin · 推送 2026-12-15 · [GitHub](https://github.com/HaloYu01/iJi) · 个人维护 · 中文 README
 
 **MIUI/HyperOS 本地优先记账 App，AI 可关闭**
 
@@ -46,12 +46,12 @@ Android 11+ 的个人记账应用，四 tab（账本/资产/日历/统计）加�
 ```mermaid
 xychart-beta
     title "HaloYu01/iJi 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-19", "2026-12-25", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 2 --> 12
-    line [3, 5, 10, 11, 11]
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-25", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 2 --> 13
+    line [3, 5, 10, 11, 12]
 ```
 
-2026-12-16 3 → 2026-12-29 11（+8）
+2026-12-16 3 → 2026-12-30 12（+9）
 
 
 ---

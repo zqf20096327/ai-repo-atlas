@@ -1,6 +1,6 @@
 # hermes-hq/hermes-ide
 
-⭐ 366 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/hermes-hq/hermes-ide) · [官网](https://hermes-ide.com) · 组织维护
+⭐ 367 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/hermes-hq/hermes-ide) · [官网](https://hermes-ide.com) · 组织维护
 
 **多编码 agent 统一控制台：并行运行、隔离分支与集中审阅**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hermes-hq/hermes-ide 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 361 --> 367
-    line [362, 363, 364, 363, 365, 366, 366]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 361 --> 368
+    line [362, 363, 364, 363, 365, 366, 367]
 ```
 
-2026-11-30 362 → 2026-12-29 366（+4）
+2026-12-01 362 → 2026-12-30 367（+5）
 
 
 ---

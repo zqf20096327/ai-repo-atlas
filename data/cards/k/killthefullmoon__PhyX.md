@@ -1,6 +1,6 @@
 # killthefullmoon/PhyX
 
-⭐ 55 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/killthefullmoon/PhyX) · [官网](https://phyx-bench.github.io/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **评测多模态模型物理推理能力的 3,000 题基准**
 
@@ -11,7 +11,7 @@ PhyX 提供一个大规模多模态物理推理基准，包含 testmini（1,000 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

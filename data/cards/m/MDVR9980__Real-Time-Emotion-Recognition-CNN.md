@@ -1,6 +1,6 @@
 # MDVR9980/Real-Time-Emotion-Recognition-CNN
 
-⭐ 27 · Jupyter Notebook · 推送 2026-01-28 · [GitHub](https://github.com/MDVR9980/Real-Time-Emotion-Recognition-CNN) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **CNN 实时摄像头表情识别工具，按情绪叠加滤镜**
 

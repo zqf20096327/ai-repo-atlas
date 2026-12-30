@@ -1,6 +1,6 @@
 # aka-kika/the-librarian
 
-⭐ 45 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/aka-kika/the-librarian) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **MCP 技能图书馆员：让 agent 按需索取技能，避免全量技能占用上下文**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

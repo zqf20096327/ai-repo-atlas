@@ -1,6 +1,6 @@
 # iamwaqargulzar/Marketing-Agent-OS
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/iamwaqargulzar/Marketing-Agent-OS) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/iamwaqargulzar/Marketing-Agent-OS) · 个人维护
 
 **给营销工作的跨平台 AI agent 技能库（244 个技能）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "iamwaqargulzar/Marketing-Agent-OS 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-30"]
     y-axis "stars" 9 --> 16
     line [10, 12, 13, 14, 15, 15]
 ```
 
-2026-11-30 10 → 2026-12-29 15（+5）
+2026-12-01 10 → 2026-12-30 15（+5）
 
 
 ---

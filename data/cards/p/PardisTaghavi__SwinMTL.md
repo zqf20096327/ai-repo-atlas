@@ -1,6 +1,6 @@
 # PardisTaghavi/SwinMTL
 
-⭐ 50 · Jupyter Notebook · GPL-3.0 · 推送 2026-09-13 · [GitHub](https://github.com/PardisTaghavi/SwinMTL) · [官网](https://pardistaghavi.github.io/#swinmtl) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **单目图像同时做深度估计与语义分割的多任务学习框架**
 
@@ -11,7 +11,7 @@ IROS 2024 论文的官方代码库：基于 Swin Transformer 的共享架构多�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

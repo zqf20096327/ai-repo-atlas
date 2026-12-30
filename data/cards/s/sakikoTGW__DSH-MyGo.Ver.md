@@ -1,6 +1,6 @@
 # sakikoTGW/DSH-MyGo.Ver
 
-⭐ 4 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sakikoTGW/DSH-MyGo.Ver) · 个人维护 · 中文 README
+⭐ 4 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sakikoTGW/DSH-MyGo.Ver) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的社区原生 Windows 桌面客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sakikoTGW/DSH-MyGo.Ver 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-26 4 → 2026-12-29 4（+0）
+2026-12-26 4 → 2026-12-30 4（+0）
 
 
 ---

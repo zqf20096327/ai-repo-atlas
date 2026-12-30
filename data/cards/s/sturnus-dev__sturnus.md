@@ -1,6 +1,6 @@
 # sturnus-dev/sturnus
 
-⭐ 14 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sturnus-dev/sturnus) · [官网](https://sturnus.dev) · 组织维护
+⭐ 14 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/sturnus-dev/sturnus) · [官网](https://sturnus.dev) · 组织维护
 
 **LLM 多供应商延迟感知负载均衡 sidecar，OpenAI 兼容代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sturnus-dev/sturnus 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-30 14（+0）
 
 
 ---

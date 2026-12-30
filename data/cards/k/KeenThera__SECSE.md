@@ -1,6 +1,6 @@
 # KeenThera/SECSE
 
-⭐ 91 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/KeenThera/SECSE) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **药物发现用化学空间探索器：从种子片段进化生长分子**
 
@@ -11,7 +11,7 @@ SECSE 是面向药物发现的从头分子设计工具：在蛋白质口袋内�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

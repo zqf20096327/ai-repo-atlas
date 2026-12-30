@@ -1,6 +1,6 @@
 # stared/thinking-in-tensors-writing-in-pytorch
 
-⭐ 398 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/stared/thinking-in-tensors-writing-in-pytorch) · [官网](https://colab.research.google.com/github/stared/thinking-in-tensors-writing-in-pytorch/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 PyTorch 代码讲解深度学习数学基础的实践教程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

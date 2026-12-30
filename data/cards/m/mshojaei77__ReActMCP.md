@@ -1,6 +1,6 @@
 # mshojaei77/ReActMCP
 
-⭐ 144 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mshojaei77/ReActMCP) · 个人维护
+⭐ 144 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mshojaei77/ReActMCP) · 个人维护
 
 **本地优先的个人 AI 助手，通过 MCP 让 ReAct agent 调用工具执行任务**
 
@@ -45,12 +45,12 @@ ReActor 是本地优先的开源个人 AI 助手，核心引擎 ReActMCP 用 Pyt
 ```mermaid
 xychart-beta
     title "mshojaei77/ReActMCP 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 143 --> 145
     line [144, 144]
 ```
 
-2026-12-28 144 → 2026-12-29 144（+0）
+2026-12-28 144 → 2026-12-30 144（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/SWE-Edit
 
-⭐ 14 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/microsoft/SWE-Edit) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向软件工程 Agent 的代码编辑双优化框架（论文官方代码）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

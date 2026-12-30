@@ -1,6 +1,6 @@
 # noahgift/kubernetes-hello-world-python-flask
 
-⭐ 38 · Python · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/kubernetes-hello-world-python-flask) · [官网](https://www.coursera.org/learn/github-zero?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=kubernetes-hello-world-python-flask) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Python Flask 应用的 Kubernetes 部署示例教程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # raunakpatil/ronie-pocket-offline-mobile-ai
 
-⭐ 5 · Kotlin · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/raunakpatil/ronie-pocket-offline-mobile-ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **手机端 100% 离线运行的无审查 AI 助手与图像生成应用**
 
@@ -11,7 +11,7 @@ Android 应用，将 Gemma 4 等本地大模型与 SD-Turbo 图像生成模型�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Shizoqua/hermes-scout
 
-⭐ 9 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Shizoqua/hermes-scout) · [官网](https://shizoqua.github.io/hermes-scout/) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Shizoqua/hermes-scout) · [官网](https://shizoqua.github.io/hermes-scout/) · 个人维护
 
 **本地文件语义+关键词混合搜索工具，Hermes 插件与 CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Shizoqua/hermes-scout 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-24", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-24", "2026-12-27", "2026-12-30"]
     y-axis "stars" 5 --> 10
     line [6, 8, 9, 8, 9, 9]
 ```
 
-2026-11-30 6 → 2026-12-29 9（+3）
+2026-12-01 6 → 2026-12-30 9（+3）
 
 
 ---

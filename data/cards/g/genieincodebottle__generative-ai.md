@@ -1,6 +1,6 @@
 # genieincodebottle/generative-ai
 
-⭐ 2,699 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/genieincodebottle/generative-ai) · [官网](https://aimlcompanion.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **GenAI 学习资源库：路线图、项目、面试与编码准备**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ppjian19/PhoreGen
 
-⭐ 42 · Python · MIT · 推送 2026-01-26 · [GitHub](https://github.com/ppjian19/PhoreGen) · [官网](https://phoregen.ddtmlab.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向药效团约束的 3D 分子生成框架，用于药物发现**
 
@@ -11,7 +11,7 @@ PhoreGen 是基于扩散去噪的药效团导向 3D 分子生成框架：给定�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

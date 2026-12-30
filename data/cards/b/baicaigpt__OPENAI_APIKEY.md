@@ -1,6 +1,6 @@
 # baicaigpt/OPENAI_APIKEY
 
-⭐ 18 · Python · 推送 2026-07-29 · [GitHub](https://github.com/baicaigpt/OPENAI_APIKEY) · [官网](https://BaiCaiGPT.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向国内用户的 OpenAI 中转 API KEY 售卖服务**
 

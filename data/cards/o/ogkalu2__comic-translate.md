@@ -1,6 +1,6 @@
 # ogkalu2/comic-translate
 
-⭐ 3,053 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ogkalu2/comic-translate) · [官网](https://comictranslate.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自动翻译漫画/日漫/韩漫/条漫的桌面应用与浏览器扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

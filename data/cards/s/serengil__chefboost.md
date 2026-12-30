@@ -1,6 +1,6 @@
 # serengil/chefboost
 
-⭐ 489 · Python · MIT · 推送 2026-05-13 · [GitHub](https://github.com/serengil/chefboost) · [官网](https://www.youtube.com/watch?v=Z93qE5eb6eg&list=PLsS_1RYmYQQHp_xZObt76dpacY543GrJD&index=3) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **轻量级 Python 决策树框架，支持 ID3/C4.5/CART/CHAID 及集成方法**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

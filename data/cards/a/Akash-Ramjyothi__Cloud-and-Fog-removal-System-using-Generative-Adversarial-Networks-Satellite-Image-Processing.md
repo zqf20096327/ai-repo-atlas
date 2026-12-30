@@ -1,6 +1,6 @@
 # Akash-Ramjyothi/Cloud-and-Fog-removal-System-using-Generative-Adversarial-Networks-Satellite-Image-Processing
 
-⭐ 13 · Python · 推送 2026-05-29 · [GitHub](https://github.com/Akash-Ramjyothi/Cloud-and-Fog-removal-System-using-Generative-Adversarial-Networks-Satellite-Image-Processing) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 GAN 去除卫星影像中云雾的图像处理系统**
 

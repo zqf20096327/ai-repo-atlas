@@ -1,6 +1,6 @@
 # mesh-adaptation/UM2N
 
-⭐ 23 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/mesh-adaptation/UM2N) · [官网](https://erizmr.github.io/UM2N) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **通用于不同 PDE 的网格移动神经网络（NeurIPS 2024）**
 
@@ -11,7 +11,7 @@ NeurIPS 2024 Spotlight 论文 Toward Universal Mesh Movement Networks 的官方�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

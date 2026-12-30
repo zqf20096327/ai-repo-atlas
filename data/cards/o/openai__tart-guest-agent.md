@@ -1,6 +1,6 @@
 # openai/tart-guest-agent
 
-⭐ 48 · Go · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/openai/tart-guest-agent) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Tart 虚拟机的客户机代理：宿主与虚拟机通信及磁盘自动扩容**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # fabiogreter/lily-qwen3.8-flash-next
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/fabiogreter/lily-qwen3.8-flash-next) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Apple Silicon 上单模型 Metal 推理服务器：运行 Qwen3.8-Flash-Next**
 
@@ -11,7 +11,7 @@ Perplexity lily 引擎的 fork，用 Rust 与手写 Metal 内核在 Apple Silico
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

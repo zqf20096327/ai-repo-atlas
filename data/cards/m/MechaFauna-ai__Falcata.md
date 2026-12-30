@@ -1,6 +1,6 @@
 # MechaFauna-ai/Falcata
 
-⭐ 45 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/MechaFauna-ai/Falcata) · [官网](https://docs.mechafauna.ai/Falcata/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向数据科学者的 NVIDIA GPU 梯度提升树与随机森林库**
 
@@ -11,7 +11,7 @@ CUDA 原生的表格机器学习库，提供梯度提升决策树、随机森林
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

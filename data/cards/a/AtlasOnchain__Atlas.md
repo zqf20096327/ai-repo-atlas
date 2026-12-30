@@ -1,6 +1,6 @@
 # AtlasOnchain/Atlas
 
-⭐ 37 · TypeScript · 推送 2026-06-22 · [GitHub](https://github.com/AtlasOnchain/Atlas) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Solana 链上资金流追踪器：定位先手钱包与跟风传播**
 

@@ -1,6 +1,6 @@
 # gabrielkoo/bedrock-access-gateway-function-url
 
-⭐ 19 · Shell · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/gabrielkoo/bedrock-access-gateway-function-url) · [官网](https://dev.to/aws-builders/use-amazon-bedrock-models-via-an-openai-api-compatible-serverless-endpoint-now-without-fixed-cost-5hf5) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发者的 Amazon Bedrock OpenAI 兼容 API 网关（Lambda 无固定成本）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

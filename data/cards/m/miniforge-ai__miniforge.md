@@ -1,6 +1,6 @@
 # miniforge-ai/miniforge
 
-⭐ 61 · Clojure · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/miniforge-ai/miniforge) · 组织维护
+⭐ 61 · Clojure · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/miniforge-ai/miniforge) · 组织维护
 
 **治理 AI 编码 agent 的开源运行时：约束权限、校验变更、管控合并部署**
 
@@ -47,12 +47,12 @@ Miniforge 是一个运行在本地、围绕 AI 编码 agent 的治理运行时�
 ```mermaid
 xychart-beta
     title "miniforge-ai/miniforge 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-30"]
     y-axis "stars" 59 --> 62
     line [60, 61, 61]
 ```
 
-2026-11-30 60 → 2026-12-29 61（+1）
+2026-12-01 60 → 2026-12-30 61（+1）
 
 
 ---

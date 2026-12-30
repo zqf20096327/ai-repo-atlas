@@ -1,6 +1,6 @@
 # LostBeard/SpawnDev.BlazorJS.TransformersJS
 
-⭐ 10 · C# · MIT · 推送 2026-11-15 · [GitHub](https://github.com/LostBeard/SpawnDev.BlazorJS.TransformersJS) · [官网](https://lostbeard.github.io/SpawnDev.BlazorJS.TransformersJS/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 .NET 开发者在 Blazor WASM 浏览器中运行预训练模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

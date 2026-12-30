@@ -1,6 +1,6 @@
 # samueltuoyo15/AR-Object-Scanner
 
-⭐ 26 · TypeScript · 推送 2026-03-13 · [GitHub](https://github.com/samueltuoyo15/AR-Object-Scanner) · [官网](https://ar-object-scanner.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器端实时物体检测应用：摄像头画面叠加 AR 检测框**
 

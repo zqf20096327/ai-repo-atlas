@@ -1,6 +1,6 @@
 # kayquer/portugues-tecnico-controlado
 
-⭐ 26 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kayquer/portugues-tecnico-controlado) · [官网](https://kayquer.github.io/portugues-tecnico-controlado/) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kayquer/portugues-tecnico-controlado) · [官网](https://kayquer.github.io/portugues-tecnico-controlado/) · 个人维护
 
 **巴西葡语技术文本受控语言改写技能：一遍读懂**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kayquer/portugues-tecnico-controlado 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-29"]
-    y-axis "stars" 22 --> 27
-    line [23, 24, 25, 26, 26]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-30"]
+    y-axis "stars" 22 --> 28
+    line [23, 24, 25, 26, 27]
 ```
 
-2026-11-30 23 → 2026-12-29 26（+3）
+2026-12-01 23 → 2026-12-30 27（+4）
 
 
 ---

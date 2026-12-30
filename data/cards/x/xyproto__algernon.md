@@ -1,6 +1,6 @@
 # xyproto/algernon
 
-⭐ 3,033 · JavaScript · BSD-3-Clause · 推送 2026-12-25 · [GitHub](https://github.com/xyproto/algernon) · [官网](https://algernon.roboticoverlords.org) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发者的自包含纯 Go 网页服务器：一个可执行文件覆盖脚本、模板与数据库**
 
@@ -11,7 +11,7 @@ Algernon 是一个用 Go 编写的自包含网页服务器，单个可执行文�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

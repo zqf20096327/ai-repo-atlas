@@ -1,6 +1,6 @@
 # JsonMatrixLab/matrix-power-nodes
 
-⭐ 23 · Python · MIT · 推送 2026-07-30 · [GitHub](https://github.com/JsonMatrixLab/matrix-power-nodes) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ComfyUI 自定义节点包：通过 WaveSpeed 生成 25 镜头 AI 图像数据集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

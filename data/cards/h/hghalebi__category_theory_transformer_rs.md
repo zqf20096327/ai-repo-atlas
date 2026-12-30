@@ -1,6 +1,6 @@
 # hghalebi/category_theory_transformer_rs
 
-⭐ 115 · Rust · NOASSERTION · 推送 2026-05-20 · [GitHub](https://github.com/hghalebi/category_theory_transformer_rs) · [官网](https://hghalebi.github.io/category_theory_transformer_rs/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Rust 类型与范畴论讲解微型 ML 结构的可执行教程书**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

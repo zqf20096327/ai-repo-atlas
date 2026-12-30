@@ -1,6 +1,6 @@
 # rohitxsh/hermes-hive-ops
 
-⭐ 10 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rohitxsh/hermes-hive-ops) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/rohitxsh/hermes-hive-ops) · 个人维护
 
 **把 Hermes Agent 部署成常驻多智能体团队的运维套件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rohitxsh/hermes-hive-ops 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 11
-    line [3, 10, 10]
+    x-axis ["2026-12-05", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 1 --> 25
+    line [3, 10, 23]
 ```
 
-2026-12-05 3 → 2026-12-29 10（+7）
+2026-12-05 3 → 2026-12-30 23（+20）
 
 
 ---

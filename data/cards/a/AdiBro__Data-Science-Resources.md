@@ -1,6 +1,6 @@
 # AdiBro/Data-Science-Resources
 
-⭐ 78 · 推送 2026-03-21 · [GitHub](https://github.com/AdiBro/Data-Science-Resources) · [官网](https://adibro.github.io/Data-Science-Resources/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **数据科学学习资源与速查表聚合清单**
 

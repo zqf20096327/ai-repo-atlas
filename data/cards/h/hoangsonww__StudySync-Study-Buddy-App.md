@@ -1,6 +1,6 @@
 # hoangsonww/StudySync-Study-Buddy-App
 
-⭐ 30 · Vue · MIT · 推送 2026-09-27 · [GitHub](https://github.com/hoangsonww/StudySync-Study-Buddy-App) · [官网](https://study-sync-app.vercel.app) · 个人维护
+⭐ 31 · Vue · MIT · 推送 2026-09-27 · [GitHub](https://github.com/hoangsonww/StudySync-Study-Buddy-App) · [官网](https://study-sync-app.vercel.app) · 个人维护
 
 **面向学生的全栈生产力应用：番茄钟、闪卡、待办与 AI 学习助手**
 
@@ -45,12 +45,12 @@ Vue+Vuetify 前端与 Node/Express 后端构成的学习生产力 Web 应用，�
 ```mermaid
 xychart-beta
     title "hoangsonww/StudySync-Study-Buddy-App 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-30 31（+1）
 
 
 ---

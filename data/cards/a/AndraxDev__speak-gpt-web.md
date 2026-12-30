@@ -1,6 +1,6 @@
 # AndraxDev/speak-gpt-web
 
-⭐ 33 · JavaScript · 推送 2026-10-14 · [GitHub](https://github.com/AndraxDev/speak-gpt-web) · [官网](https://assistant.teslasoft.org) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 ReactJS 的开源网页版 AI 聊天助手（SpeakGPT Web）**
 

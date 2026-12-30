@@ -1,6 +1,6 @@
 # mrveiss/AutoBot-AI
 
-⭐ 50 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/mrveiss/AutoBot-AI) · [官网](https://mrveiss.github.io/AutoBot-AI/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的私有 AI 平台：数据与模型留在自己的基础设施上**
 
@@ -11,7 +11,7 @@ AutoBot 是一个自托管的 AI 平台，分三层：Platform Core 提供聊天
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # mohcodes01/Document-Intelligence
 
-⭐ 14 · Python · 推送 2026-07-10 · [GitHub](https://github.com/mohcodes01/Document-Intelligence) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多文档问答平台：上传文档后获得带引用的回答与主题洞察**
 

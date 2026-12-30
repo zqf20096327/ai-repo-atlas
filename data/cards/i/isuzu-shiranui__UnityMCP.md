@@ -1,6 +1,6 @@
 # isuzu-shiranui/UnityMCP
 
-⭐ 354 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/isuzu-shiranui/UnityMCP) · [官网](https://unity-mcp.shiranui-isuzu.dev/en/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 AI 代理或终端通过 MCP 直接驱动 Unity Editor 的框架**
 
@@ -11,7 +11,7 @@ Unity Editor 自身作为 MCP 服务器，通过 Streamable HTTP 端点（仅绑
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

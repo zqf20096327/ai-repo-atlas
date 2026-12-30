@@ -1,6 +1,6 @@
 # physiclaw/PhysiClaw
 
-⭐ 489 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/physiclaw/PhysiClaw) · [官网](https://physiclaw.ai) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **用机械臂实体操作手机的 AI 代理**
 
@@ -11,7 +11,7 @@ PhysiClaw 通过摄像头读取手机屏幕，用实体触控笔完成点击与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

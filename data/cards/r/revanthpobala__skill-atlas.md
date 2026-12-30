@@ -1,6 +1,6 @@
 # revanthpobala/skill-atlas
 
-⭐ 14 · TypeScript · 推送 2026-07-12 · [GitHub](https://github.com/revanthpobala/skill-atlas) · [官网](https://atlas-skills.vercel.app/) · 个人维护
+⭐ 13 · TypeScript · 推送 2026-07-12 · [GitHub](https://github.com/revanthpobala/skill-atlas) · [官网](https://atlas-skills.vercel.app/) · 个人维护
 
 **可视化编辑与校验 AI agent 技能指令图的无服务器工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "revanthpobala/skill-atlas 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 12 --> 15
+    line [14, 13]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-30 13（-1）
 
 
 ---

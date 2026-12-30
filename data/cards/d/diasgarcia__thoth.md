@@ -1,6 +1,6 @@
 # diasgarcia/thoth
 
-⭐ 3 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/diasgarcia/thoth) · [官网](https://thoth.diasgarcia.com) · 个人维护
+⭐ 3 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/diasgarcia/thoth) · [官网](https://thoth.diasgarcia.com) · 个人维护
 
 **Windows 本地会议录音转写工具，生成 Obsidian 笔记**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "diasgarcia/thoth 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-20 3 → 2026-12-29 3（+0）
+2026-12-20 3 → 2026-12-30 3（+0）
 
 
 ---

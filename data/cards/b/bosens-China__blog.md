@@ -1,6 +1,6 @@
 # bosens-China/blog
 
-⭐ 10 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bosens-China/blog) · [官网](https://blog.xiaowo.live) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/bosens-China/blog) · [官网](https://blog.xiaowo.live) · 个人维护 · 中文 README
 
 **基于 GitHub Issues 写作的极简个人博客，带 AI 问答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bosens-China/blog 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-26 10 → 2026-12-29 10（+0）
+2026-12-26 10 → 2026-12-30 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # jihe520/Agentic-Desktop-Pet
 
-⭐ 346 · Python · 推送 2026-01-10 · [GitHub](https://github.com/jihe520/Agentic-Desktop-Pet) · 个人维护 · 中文 README
+⭐ 347 · Python · 推送 2026-01-10 · [GitHub](https://github.com/jihe520/Agentic-Desktop-Pet) · 个人维护 · 中文 README
 
 **带记忆、情感与 RPG 属性的 LLM 桌面宠物**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jihe520/Agentic-Desktop-Pet 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-16", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-16", "2026-12-18", "2026-12-30"]
     y-axis "stars" 344 --> 348
-    line [345, 346, 347, 346, 346]
+    line [345, 346, 347, 346, 347]
 ```
 
-2026-11-30 345 → 2026-12-29 346（+1）
+2026-12-01 345 → 2026-12-30 347（+2）
 
 
 ---

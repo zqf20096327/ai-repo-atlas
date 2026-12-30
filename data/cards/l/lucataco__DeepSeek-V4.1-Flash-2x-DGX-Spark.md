@@ -1,6 +1,6 @@
 # lucataco/DeepSeek-V4.1-Flash-2x-DGX-Spark
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/lucataco/DeepSeek-V4.1-Flash-2x-DGX-Spark) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在两台 DGX Spark 上部署 DeepSeek-V4.1-Flash 的脚本与实测记录**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # RhythrosaLabs/multi-agent-viral-video-maker
 
-⭐ 10 · Python · 推送 2026-10-26 · [GitHub](https://github.com/RhythrosaLabs/multi-agent-viral-video-maker) · [官网](https://viral-video-maker.streamlit.app) · 个人维护
+⭐ 14 · Python · 推送 2026-10-26 · [GitHub](https://github.com/RhythrosaLabs/multi-agent-viral-video-maker) · [官网](https://viral-video-maker.streamlit.app) · 个人维护
 
 **多 Agent 流水线：从主题一键生成带配音配乐的 HD 长视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RhythrosaLabs/multi-agent-viral-video-maker 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-03", "2026-12-30"]
+    y-axis "stars" 9 --> 15
+    line [10, 14]
 ```
 
-2026-12-03 10 → 2026-12-29 10（+0）
+2026-12-03 10 → 2026-12-30 14（+4）
 
 
 ---

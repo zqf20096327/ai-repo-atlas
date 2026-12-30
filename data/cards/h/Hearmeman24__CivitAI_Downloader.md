@@ -1,6 +1,6 @@
 # Hearmeman24/CivitAI_Downloader
 
-⭐ 17 · Python · 推送 2026-12-08 · [GitHub](https://github.com/Hearmeman24/CivitAI_Downloader) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **CivitAI 模型文件下载 CLI：按 ID/URL 下载 LoRA 并校验**
 

@@ -1,6 +1,6 @@
 # WarMatrixAI/WarMatrix
 
-⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-08-03 · [GitHub](https://github.com/WarMatrixAI/WarMatrix) · [官网](https://war-matrix.vercel.app) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向指挥官的 3D 战术仿真与指挥控制台，AI 生成简报与场景**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

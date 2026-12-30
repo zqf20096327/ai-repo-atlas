@@ -1,6 +1,6 @@
 # addyosmani/chatty
 
-⭐ 848 · TypeScript · MIT · 推送 2026-08-09 · [GitHub](https://github.com/addyosmani/chatty) · 个人维护
+⭐ 849 · TypeScript · MIT · 推送 2026-08-09 · [GitHub](https://github.com/addyosmani/chatty) · 个人维护
 
 **浏览器内本地运行 LLM 的私有 AI 聊天应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "addyosmani/chatty 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 842 --> 849
-    line [843, 845, 846, 847, 848, 848]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 842 --> 850
+    line [843, 845, 846, 847, 848, 849]
 ```
 
-2026-11-30 843 → 2026-12-29 848（+5）
+2026-12-01 843 → 2026-12-30 849（+6）
 
 
 ---

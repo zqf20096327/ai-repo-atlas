@@ -1,6 +1,6 @@
 # andrewbrereton/claude-sidekick
 
-⭐ 17 · TypeScript · 推送 2026-10-23 · [GitHub](https://github.com/andrewbrereton/claude-sidekick) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **连接 Claude 与本地 Ollama 的 MCP 服务器，分流简单任务省 token**
 

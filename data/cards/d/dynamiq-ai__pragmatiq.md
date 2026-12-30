@@ -1,6 +1,6 @@
 # dynamiq-ai/pragmatiq
 
-⭐ 67 · Python · Apache-2.0 · 推送 2026-09-15 · [GitHub](https://github.com/dynamiq-ai/pragmatiq) · [官网](https://pragmatiq.getdynamiq.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **银行业行为基础模型开源实现：把用户事件史转为嵌入并支持下游任务**
 
@@ -11,7 +11,7 @@ PRAGMA 论文（arXiv:2604.08649）的独立开源实现，面向研究人员、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

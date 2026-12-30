@@ -1,6 +1,6 @@
 # hegelai/prompttools
 
-⭐ 3,056 · Python · Apache-2.0 · 推送 2026-02-11 · [GitHub](https://github.com/hegelai/prompttools) · [官网](http://prompttools.readthedocs.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给开发者的 LLM 与向量数据库提示词测试评测工具集**
 
@@ -11,7 +11,7 @@ Hegel AI 维护的开源自托管 Python 库，用于实验、测试与评估 LL
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

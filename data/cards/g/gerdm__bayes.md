@@ -1,6 +1,6 @@
 # gerdm/bayes
 
-⭐ 58 · Jupyter Notebook · 推送 2026-02-10 · [GitHub](https://github.com/gerdm/bayes) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多种贝叶斯机器学习方法的示例实现集**
 

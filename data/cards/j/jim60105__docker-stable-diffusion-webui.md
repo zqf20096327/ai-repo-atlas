@@ -1,6 +1,6 @@
 # jim60105/docker-stable-diffusion-webui
 
-⭐ 39 · Dockerfile · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/jim60105/docker-stable-diffusion-webui) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Stable Diffusion WebUI 的 Docker 镜像封装：小型化并遵循最佳实践**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

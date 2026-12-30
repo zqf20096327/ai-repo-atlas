@@ -1,6 +1,6 @@
 # bnediction/scBoolSeq
 
-⭐ 16 · Python · 推送 2026-09-03 · [GitHub](https://github.com/bnediction/scBoolSeq) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **单细胞 RNA 数据二值化与布尔动力学合成生成库**
 

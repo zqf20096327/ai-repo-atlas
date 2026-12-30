@@ -1,6 +1,6 @@
 # CocoSgt/dsh-attachments
 
-⭐ 12 · JavaScript · 推送 2026-11-26 · [GitHub](https://github.com/CocoSgt/dsh-attachments) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DeepSeek Harness 第三方附件插件：任意文件带入对话，零类型拒绝**
 

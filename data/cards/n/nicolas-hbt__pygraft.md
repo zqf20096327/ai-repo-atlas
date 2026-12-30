@@ -1,6 +1,6 @@
 # nicolas-hbt/pygraft
 
-⭐ 718 · Python · MIT · 推送 2026-01-26 · [GitHub](https://github.com/nicolas-hbt/pygraft) · [官网](https://pygraft.readthedocs.io/en/latest/) · 个人维护
+⭐ 720 · Python · MIT · 推送 2026-01-26 · [GitHub](https://github.com/nicolas-hbt/pygraft) · [官网](https://pygraft.readthedocs.io/en/latest/) · 个人维护
 
 **为科研人员按参数生成合成模式与知识图谱的 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nicolas-hbt/pygraft 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-30"]
     y-axis "stars" 717 --> 721
-    line [719, 720, 718, 718]
+    line [719, 720, 718, 720]
 ```
 
-2026-11-30 719 → 2026-12-29 718（-1）
+2026-12-01 719 → 2026-12-30 720（+1）
 
 
 ---

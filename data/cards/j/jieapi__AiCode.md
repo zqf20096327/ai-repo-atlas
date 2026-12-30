@@ -1,6 +1,6 @@
 # jieapi/AiCode
 
-⭐ 557 · Kotlin · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/jieapi/AiCode) · [官网](https://aicode.murk.top) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Android 上的 AI 编程 Agent：手机内完成编码、运行与调试**
 
@@ -11,7 +11,7 @@ AiCode 是运行在 Android 上的通用 AI 编程助手，内置基于 Termux/P
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

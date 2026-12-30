@@ -1,6 +1,6 @@
 # dataware-tools/pydtk
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/dataware-tools/pydtk) · [官网](https://dataware-tools.github.io/pydtk/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Python 数据管理工具包：统一接口读取与处理多类数据**
 
@@ -11,7 +11,7 @@ PyDTK 是一个用于管理、检索与处理数据的 Python 工具包。核心
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

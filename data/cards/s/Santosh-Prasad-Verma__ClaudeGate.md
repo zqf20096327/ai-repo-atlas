@@ -1,6 +1,6 @@
 # Santosh-Prasad-Verma/ClaudeGate
 
-⭐ 32 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/Santosh-Prasad-Verma/ClaudeGate) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地代理网关：让 Claude Code 等 CLI 编码助手接入任意 OpenAI 兼容模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

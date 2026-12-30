@@ -1,6 +1,6 @@
 # wkentaro/yolo-world-onnx
 
-⭐ 33 · Python · GPL-3.0 · 推送 2026-08-21 · [GitHub](https://github.com/wkentaro/yolo-world-onnx) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **YOLO-World 开放词汇目标检测模型的 ONNX 导出与推理工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

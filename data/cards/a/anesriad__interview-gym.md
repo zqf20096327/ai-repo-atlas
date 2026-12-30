@@ -1,6 +1,6 @@
 # anesriad/interview-gym
 
-⭐ 23 · Python · 推送 2026-07-16 · [GitHub](https://github.com/anesriad/interview-gym) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地离线的数据科学/ML 面试刷题应用，配本地 LLM 导师**
 

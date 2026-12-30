@@ -1,6 +1,6 @@
 # vk22006/predictive-cooling-optimizer-for-data-centers
 
-⭐ 15 · Jupyter Notebook · MIT · 推送 2026-10-24 · [GitHub](https://github.com/vk22006/predictive-cooling-optimizer-for-data-centers) · [官网](https://predictive-cooling-optimizer.vercel.app/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **预测数据中心冷却能耗与温度并优化冷水机调度的系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

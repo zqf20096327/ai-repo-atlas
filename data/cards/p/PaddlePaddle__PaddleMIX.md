@@ -1,6 +1,6 @@
 # PaddlePaddle/PaddleMIX
 
-⭐ 720 · Python · Apache-2.0 · 推送 2026-03-06 · [GitHub](https://github.com/PaddlePaddle/PaddleMIX) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **基于飞桨的多模态大模型开发套件，覆盖训推全流程**
 
@@ -11,7 +11,7 @@ PaddleMIX 是基于飞桨的多模态大模型开发套件，面向开发者，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

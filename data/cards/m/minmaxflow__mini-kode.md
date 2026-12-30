@@ -1,6 +1,6 @@
 # minmaxflow/mini-kode
 
-⭐ 304 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/minmaxflow/mini-kode) · 个人维护 · 中文 README
+⭐ 303 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/minmaxflow/mini-kode) · 个人维护 · 中文 README
 
 **教学用 AI 编码代理 CLI，帮助开发者理解 Coding Agent 架构**
 
@@ -46,12 +46,12 @@ Mini-Kode 是一个教育性质的项目，以约 1.4 万行 TypeScript 代码�
 ```mermaid
 xychart-beta
     title "minmaxflow/mini-kode 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 303 --> 306
-    line [305, 304, 304]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 302 --> 306
+    line [305, 304, 303]
 ```
 
-2026-11-30 305 → 2026-12-29 304（-1）
+2026-12-01 305 → 2026-12-30 303（-2）
 
 
 ---

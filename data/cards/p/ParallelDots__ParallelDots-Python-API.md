@@ -1,6 +1,6 @@
 # ParallelDots/ParallelDots-Python-API
 
-⭐ 45 · Python · 推送 2026-01-19 · [GitHub](https://github.com/ParallelDots/ParallelDots-Python-API) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ParallelDots AI API 的 Python 封装客户端**
 

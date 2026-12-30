@@ -1,6 +1,6 @@
 # dallay/agentsync
 
-⭐ 93 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/dallay/agentsync) · [官网](https://dallay.github.io/agentsync/) · 个人维护
+⭐ 93 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/dallay/agentsync) · [官网](https://dallay.github.io/agentsync/) · 个人维护
 
 **为多 AI 编码助手统一同步 agent 配置的 CLI 工具**
 
@@ -46,12 +46,12 @@ AgentSync 是一个用符号链接同步 AI 编码助手配置的便携 CLI。�
 ```mermaid
 xychart-beta
     title "dallay/agentsync 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-22", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-22", "2026-12-23", "2026-12-30"]
     y-axis "stars" 82 --> 94
     line [83, 84, 85, 86, 88, 89, 91, 92, 93, 93]
 ```
 
-2026-11-30 83 → 2026-12-29 93（+10）
+2026-12-01 83 → 2026-12-30 93（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # Seattle-Aquarium/underwater-auto-image-encoder
 
-⭐ 10 · Python · 推送 2026-07-02 · [GitHub](https://github.com/Seattle-Aquarium/underwater-auto-image-encoder) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **水下 ROV 图像增强 ML 管线，免手动修图**
 

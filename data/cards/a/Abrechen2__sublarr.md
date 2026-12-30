@@ -1,6 +1,6 @@
 # Abrechen2/sublarr
 
-⭐ 57 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Abrechen2/sublarr) · [官网](https://sublarr.de) · 个人维护
+⭐ 57 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/Abrechen2/sublarr) · [官网](https://sublarr.de) · 个人维护
 
 **给 Sonarr/Radarr 媒体库自动找齐并修复字幕，含本地 AI 翻译**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Abrechen2/sublarr 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-18", "2026-12-21", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-18", "2026-12-21", "2026-12-27", "2026-12-30"]
     y-axis "stars" 50 --> 58
     line [51, 52, 53, 55, 57, 57]
 ```
 
-2026-11-30 51 → 2026-12-29 57（+6）
+2026-12-01 51 → 2026-12-30 57（+6）
 
 
 ---

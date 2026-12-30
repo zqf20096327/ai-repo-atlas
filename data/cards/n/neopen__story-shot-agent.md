@@ -1,6 +1,6 @@
 # neopen/story-shot-agent
 
-⭐ 260 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/neopen/story-shot-agent) · [官网](https://shot.helpenx.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把剧本解析成 AI 视频分镜提示词的 LangGraph 智能体**
 
@@ -11,7 +11,7 @@ PenShot 社区版是一个基于 LangGraph 编排的分镜规划引擎：解析�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

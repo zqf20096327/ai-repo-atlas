@@ -1,6 +1,6 @@
 # AgnostiqHQ/multi-agent-llm
 
-⭐ 136 · Python · AGPL-3.0 · 推送 2026-10-10 · [GitHub](https://github.com/AgnostiqHQ/multi-agent-llm) · 组织维护
+⭐ 137 · Python · AGPL-3.0 · 推送 2026-10-10 · [GitHub](https://github.com/AgnostiqHQ/multi-agent-llm) · 组织维护
 
 **多智能体 LLM 推理方法库：AIoT/GIoT/AGoT 的精简实现**
 
@@ -45,12 +45,12 @@ Agnostiq 维护的 Python 库，提供多种多智能体 LLM 推理方法的精�
 ```mermaid
 xychart-beta
     title "AgnostiqHQ/multi-agent-llm 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
-    y-axis "stars" 134 --> 137
-    line [135, 136, 136]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-30"]
+    y-axis "stars" 134 --> 138
+    line [135, 136, 137]
 ```
 
-2026-11-30 135 → 2026-12-29 136（+1）
+2026-12-01 135 → 2026-12-30 137（+2）
 
 
 ---

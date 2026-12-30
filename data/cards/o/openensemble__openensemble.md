@@ -1,6 +1,6 @@
 # openensemble/openensemble
 
-⭐ 15 · JavaScript · AGPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/openensemble/openensemble) · [官网](https://openensemble.github.io/openensemble/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管多用户 AI 助手：本地/云模型、Agent、仪表盘与语音设备**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

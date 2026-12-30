@@ -1,6 +1,6 @@
 # OmidZamani/dspy-skills
 
-⭐ 129 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/OmidZamani/dspy-skills) · 个人维护
+⭐ 130 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/OmidZamani/dspy-skills) · 个人维护
 
 **面向 Claude Code 的 DSPy 开发技能插件（22 个技能）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OmidZamani/dspy-skills 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 125 --> 130
-    line [126, 127, 128, 129, 129]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 125 --> 131
+    line [126, 127, 128, 129, 130]
 ```
 
-2026-11-30 126 → 2026-12-29 129（+3）
+2026-12-01 126 → 2026-12-30 130（+4）
 
 
 ---

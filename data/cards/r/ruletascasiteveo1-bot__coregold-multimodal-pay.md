@@ -1,6 +1,6 @@
 # ruletascasiteveo1-bot/coregold-multimodal-pay
 
-⭐ 108 · 推送 2026-11-02 · [GitHub](https://github.com/ruletascasiteveo1-bot/coregold-multimodal-pay) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 109 · 推送 2026-11-02 · [GitHub](https://github.com/ruletascasiteveo1-bot/coregold-multimodal-pay) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向视频 AI 订阅付费的商业虚拟卡服务推广**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ruletascasiteveo1-bot/coregold-multimodal-pay 星数(近 12 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-30"]
     y-axis "stars" 106 --> 135
-    line [118, 119, 121, 127, 133, 130, 128, 123, 122, 109, 108, 108]
+    line [118, 119, 121, 127, 133, 130, 128, 123, 122, 109, 108, 109]
 ```
 
-2026-11-30 118 → 2026-12-29 108（-10）
+2026-12-01 118 → 2026-12-30 109（-9）
 
 
 ---

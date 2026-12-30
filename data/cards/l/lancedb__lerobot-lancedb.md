@@ -1,6 +1,6 @@
 # lancedb/lerobot-lancedb
 
-⭐ 33 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/lancedb/lerobot-lancedb) · [官网](https://lancedb.github.io/lerobot-lancedb/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把 LeRobot v3 数据集转成 Lance 格式的机器人训练数据工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

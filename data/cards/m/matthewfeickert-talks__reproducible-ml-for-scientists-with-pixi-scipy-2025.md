@@ -1,6 +1,6 @@
 # matthewfeickert-talks/reproducible-ml-for-scientists-with-pixi-scipy-2025
 
-⭐ 11 · Python · BSD-3-Clause · 推送 2026-03-03 · [GitHub](https://github.com/matthewfeickert-talks/reproducible-ml-for-scientists-with-pixi-scipy-2025) · [官网](https://matthewfeickert-talks.github.io/reproducible-ml-for-scientists-with-pixi-scipy-2025/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **SciPy 2025 教程：用 pixi 构建可复现 ML 工作流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

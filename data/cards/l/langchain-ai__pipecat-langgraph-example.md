@@ -1,6 +1,6 @@
 # langchain-ai/pipecat-langgraph-example
 
-⭐ 15 · Python · 推送 2026-10-12 · [GitHub](https://github.com/langchain-ai/pipecat-langgraph-example) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LangGraph 多智能体交接的示例语音客服（健身房）**
 

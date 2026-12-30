@@ -1,6 +1,6 @@
 # microsoft/wiqd
 
-⭐ 54 · PowerShell · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/wiqd) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为开发者提供构建与发布 Microsoft 365 Copilot 插件的命令行与引导式体验**
 
@@ -11,7 +11,7 @@ WIQD 是面向 Microsoft 365 Copilot 插件全生命周期的开发工具，覆�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

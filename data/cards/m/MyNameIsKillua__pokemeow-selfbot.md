@@ -1,6 +1,6 @@
 # MyNameIsKillua/pokemeow-selfbot
 
-⭐ 13 · Python · 推送 2026-12-04 · [GitHub](https://github.com/MyNameIsKillua/pokemeow-selfbot) · [官网](https://mynameiskillua.de) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **PokeMeow 玩家的 Discord 自动抓宝 selfbot 工具**
 

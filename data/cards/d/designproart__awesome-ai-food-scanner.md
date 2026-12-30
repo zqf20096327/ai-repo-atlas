@@ -1,6 +1,6 @@
 # designproart/awesome-ai-food-scanner
 
-⭐ 25 · 推送 2026-09-14 · [GitHub](https://github.com/designproart/awesome-ai-food-scanner) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 食物拍照识别与热量分析工具的策展介绍页**
 

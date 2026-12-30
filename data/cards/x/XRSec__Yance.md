@@ -1,6 +1,6 @@
 # XRSec/Yance
 
-⭐ 14 · Swift · 推送 2026-11-26 · [GitHub](https://github.com/XRSec/Yance) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地优先的多平台个人关系与沟通辅助大脑（MCP 驱动）**
 

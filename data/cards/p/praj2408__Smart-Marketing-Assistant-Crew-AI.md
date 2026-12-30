@@ -1,6 +1,6 @@
 # praj2408/Smart-Marketing-Assistant-Crew-AI
 
-⭐ 36 · Python · 推送 2026-06-29 · [GitHub](https://github.com/praj2408/Smart-Marketing-Assistant-Crew-AI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 CrewAI 多智能体自动化 Instagram 营销流程的项目**
 

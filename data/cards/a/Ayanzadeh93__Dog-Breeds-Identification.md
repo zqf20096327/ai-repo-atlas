@@ -1,6 +1,6 @@
 # Ayanzadeh93/Dog-Breeds-Identification
 
-⭐ 11 · Jupyter Notebook · 推送 2026-09-28 · [GitHub](https://github.com/Ayanzadeh93/Dog-Breeds-Identification) · [官网](https://web.itu.edu.tr/ayanzadeh17/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Keras/TensorFlow 犬种细粒度图像分类实践项目**
 

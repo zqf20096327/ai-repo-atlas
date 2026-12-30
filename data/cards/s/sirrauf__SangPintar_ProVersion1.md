@@ -1,6 +1,6 @@
 # sirrauf/SangPintar_ProVersion1
 
-⭐ 4 · Python · GPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/sirrauf/SangPintar_ProVersion1) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向印尼用户的自治 Telegram Bot：会计/建站/部署/WordPress 自动发文**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

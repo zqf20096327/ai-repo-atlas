@@ -1,6 +1,6 @@
 # fangvv/LassoADMM
 
-⭐ 65 · MATLAB · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/fangvv/LassoADMM) · [官网](https://fangvv.github.io/LassoADMM/) · 组织维护
+⭐ 65 · MATLAB · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/fangvv/LassoADMM) · [官网](https://fangvv.github.io/LassoADMM/) · 组织维护
 
 **论文代码：边缘计算下分布式 ADMM 求解 lasso 回归**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fangvv/LassoADMM 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-11-30 65 → 2026-12-29 65（+0）
+2026-12-01 65 → 2026-12-30 65（+0）
 
 
 ---

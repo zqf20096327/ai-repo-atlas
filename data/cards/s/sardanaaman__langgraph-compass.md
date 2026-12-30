@@ -1,6 +1,6 @@
 # sardanaaman/langgraph-compass
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-02-02 · [GitHub](https://github.com/sardanaaman/langgraph-compass) · [官网](https://sardanaaman-langgraph-compass-demo.hf.space/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 LangGraph agent 生成上下文相关追问的 Python 组件**
 
@@ -11,7 +11,7 @@ Compass 是一个可插入 LangGraph 图的 CompassNode 组件，用于在对话
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

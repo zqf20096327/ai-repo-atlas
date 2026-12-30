@@ -1,6 +1,6 @@
 # InternLM/ETCHR
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-05-25 · [GitHub](https://github.com/InternLM/ETCHR) · [官网](https://arxiv.org/abs/2605.23897) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向 MLLM 的视觉推理辅助图像编辑模型，即插即用提升理解准确率**
 
@@ -11,7 +11,7 @@ ETCHR 是一个问答条件化、推理感知的图像编辑模型（基于 FLUX
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

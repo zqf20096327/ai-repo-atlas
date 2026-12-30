@@ -1,6 +1,6 @@
 # NazmusSayad/offsite
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/NazmusSayad/offsite) · [官网](https://offsite.sayad.dev) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/NazmusSayad/offsite) · [官网](https://offsite.sayad.dev) · 个人维护
 
 **在浏览器中运行 Claude Code/Codex/OpenCode 并与 CLI 共享会话**
 
@@ -45,12 +45,12 @@ OffSite 把 Claude Code、Codex 与 OpenCode 三款编码代理 CLI 的会话带
 ```mermaid
 xychart-beta
     title "NazmusSayad/offsite 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-11", "2026-11-18", "2026-11-23", "2026-12-29"]
-    y-axis "stars" 8 --> 12
-    line [9, 10, 11, 10, 10]
+    x-axis ["2026-10-28", "2026-11-11", "2026-11-18", "2026-11-23", "2026-12-30"]
+    y-axis "stars" 8 --> 13
+    line [9, 10, 11, 10, 12]
 ```
 
-2026-10-27 9 → 2026-12-29 10（+1）
+2026-10-28 9 → 2026-12-30 12（+3）
 
 
 ---

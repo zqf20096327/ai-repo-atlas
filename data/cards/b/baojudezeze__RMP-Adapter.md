@@ -1,6 +1,6 @@
 # baojudezeze/RMP-Adapter
 
-⭐ 20 · Python · 推送 2026-03-13 · [GitHub](https://github.com/baojudezeze/RMP-Adapter) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **文本生成图像扩散模型的多概念定制适配器（推理代码+权重）**
 

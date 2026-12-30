@@ -1,6 +1,6 @@
 # SlavkoPrytula/QCell
 
-⭐ 16 · JavaScript · 推送 2026-09-01 · [GitHub](https://github.com/SlavkoPrytula/QCell) · [官网](https://slavkoprytula.github.io/QCell/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **重叠细胞实例分割的官方研究代码（BMVC 2026 论文）**
 

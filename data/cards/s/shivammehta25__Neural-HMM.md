@@ -1,6 +1,6 @@
 # shivammehta25/Neural-HMM
 
-⭐ 164 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/shivammehta25/Neural-HMM) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **神经 HMM 文本转语音模型的论文官方实现**
 
@@ -11,7 +11,7 @@ ICASSP 2022 论文 Neural HMMs are all you need (for high-quality attention-free
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

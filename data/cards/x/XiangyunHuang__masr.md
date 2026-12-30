@@ -1,6 +1,6 @@
 # XiangyunHuang/masr
 
-⭐ 26 · TeX · 推送 2026-05-12 · [GitHub](https://github.com/XiangyunHuang/masr) · [官网](https://masr.netlify.app/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **中文统计教材：R、INLA 与 Stan 的现代应用统计**
 

@@ -1,6 +1,6 @@
 # MLT-OSS/FirstData
 
-⭐ 190 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/MLT-OSS/FirstData) · [官网](https://firstdata.deepminer.com.cn) · 组织维护 · 中文 README
+⭐ 191 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/MLT-OSS/FirstData) · [官网](https://firstdata.deepminer.com.cn) · 组织维护 · 中文 README
 
 **面向 AI Agent 的权威数据源知识库与 MCP 检索服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MLT-OSS/FirstData 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 187 --> 191
-    line [188, 190, 190]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 187 --> 192
+    line [188, 190, 191]
 ```
 
-2026-11-30 188 → 2026-12-29 190（+2）
+2026-12-01 188 → 2026-12-30 191（+3）
 
 
 ---

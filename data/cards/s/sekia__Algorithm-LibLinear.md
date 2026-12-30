@@ -1,6 +1,6 @@
 # sekia/Algorithm-LibLinear
 
-⭐ 11 · C++ · 推送 2026-06-14 · [GitHub](https://github.com/sekia/Algorithm-LibLinear) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LIBLINEAR 的 Perl XS 绑定：线性 SVM 分类/回归/异常检测**
 

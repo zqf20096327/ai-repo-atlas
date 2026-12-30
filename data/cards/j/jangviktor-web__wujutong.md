@@ -1,6 +1,6 @@
 # jangviktor-web/wujutong
 
-⭐ 32 · HTML · MIT · 推送 2026-08-23 · [GitHub](https://github.com/jangviktor-web/wujutong) · [官网](https://jangviktor-web.github.io/wujutong/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **温病学派吴鞠通中医知识 Skill：供 AI 角色扮演与辨证参考**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

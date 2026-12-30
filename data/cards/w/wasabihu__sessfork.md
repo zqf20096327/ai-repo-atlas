@@ -1,6 +1,6 @@
 # wasabihu/sessfork
 
-⭐ 46 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护 · 中文 README
+⭐ 46 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护 · 中文 README
 
 **为 Claude Code 等 AI agent 提供低 token 浏览器自动化的 Rust MCP 服务器**
 
@@ -46,12 +46,12 @@ Rust 实现的浏览器 MCP 服务器，面向 Claude Code、Cursor 等 AI 编�
 ```mermaid
 xychart-beta
     title "wasabihu/sessfork 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-30"]
     y-axis "stars" 35 --> 48
     line [36, 37, 38, 39, 46, 47, 46, 46]
 ```
 
-2026-11-30 36 → 2026-12-29 46（+10）
+2026-12-01 36 → 2026-12-30 46（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/SecRL
 
-⭐ 169 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/SecRL) · [官网](https://arxiv.org/abs/2507.14201) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **评测 LLM agent 网络威胁调查能力的基准**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

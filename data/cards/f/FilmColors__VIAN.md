@@ -1,6 +1,6 @@
 # FilmColors/VIAN
 
-⭐ 36 · Python · GPL-3.0 · 推送 2026-01-06 · [GitHub](https://github.com/FilmColors/VIAN) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用于电影色彩标注、分析与可视化的软件包**
 
@@ -11,7 +11,7 @@ VIAN 是一个用于电影中色彩标注、分析与可视化的软件包（Bet
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

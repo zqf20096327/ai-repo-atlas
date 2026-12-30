@@ -1,6 +1,6 @@
 # openai/sign-in-with-chatgpt-devkit
 
-⭐ 499 · TypeScript · NOASSERTION · 推送 2026-10-07 · [GitHub](https://github.com/openai/sign-in-with-chatgpt-devkit) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让用户用 ChatGPT 账号登录本地开源应用的集成开发包**
 
@@ -11,7 +11,7 @@ OpenAI 提供的 Sign in with ChatGPT 开发套件：包含本地 Node.js SDK（
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

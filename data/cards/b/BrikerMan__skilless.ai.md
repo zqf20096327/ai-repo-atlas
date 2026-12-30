@@ -1,6 +1,6 @@
 # BrikerMan/skilless.ai
 
-⭐ 229 · Astro · 推送 2026-07-04 · [GitHub](https://github.com/BrikerMan/skilless.ai) · [官网](https://skilless.ai) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 AI Agent 装上真实数据能力的技能包安装器**
 

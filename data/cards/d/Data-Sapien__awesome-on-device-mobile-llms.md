@@ -1,6 +1,6 @@
 # Data-Sapien/awesome-on-device-mobile-llms
 
-⭐ 11 · 推送 2026-06-22 · [GitHub](https://github.com/Data-Sapien/awesome-on-device-mobile-llms) · [官网](https://datasapien.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **移动端本地 LLM 落地资源清单：运行时对比与选型实践**
 

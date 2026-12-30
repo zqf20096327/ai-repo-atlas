@@ -1,6 +1,6 @@
 # mrwogu/factory-droid-openai
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/mrwogu/factory-droid-openai) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/mrwogu/factory-droid-openai) · 个人维护
 
 **非官方 OpenAI 兼容桥：让任意 OpenAI 客户端调用 Factory Droid**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mrwogu/factory-droid-openai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 12（+0）
 
 
 ---

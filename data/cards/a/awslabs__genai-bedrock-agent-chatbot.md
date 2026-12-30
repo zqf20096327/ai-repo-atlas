@@ -1,6 +1,6 @@
 # awslabs/genai-bedrock-agent-chatbot
 
-⭐ 132 · Python · MIT-0 · 推送 2026-11-09 · [GitHub](https://github.com/awslabs/genai-bedrock-agent-chatbot) · [官网](https://aws.amazon.com/blogs/machine-learning/automate-chatbot-for-document-and-data-retrieval-using-agents-and-knowledge-bases-for-amazon-bedrock/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 Amazon Bedrock 的 AWS 架构演示聊天机器人（RAG+text-to-SQL）**
 
@@ -11,7 +11,7 @@ AWS Labs 出品的 GenAI 聊天机器人演示应用：用 Amazon Bedrock Agent 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT-0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

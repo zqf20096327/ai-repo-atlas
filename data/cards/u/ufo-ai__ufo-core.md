@@ -1,6 +1,6 @@
 # ufo-ai/ufo-core
 
-⭐ 103 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/ufo-ai/ufo-core) · [官网](https://ufo.ai) · 组织维护
+⭐ 104 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/ufo-ai/ufo-core) · [官网](https://ufo.ai) · 组织维护
 
 **面向团队自托管的 AI agent 运行时与终端客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ufo-ai/ufo-core 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 101 --> 104
-    line [102, 103, 103]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 101 --> 105
+    line [102, 103, 104]
 ```
 
-2026-11-30 102 → 2026-12-29 103（+1）
+2026-12-01 102 → 2026-12-30 104（+2）
 
 
 ---

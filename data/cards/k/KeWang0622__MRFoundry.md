@@ -1,6 +1,6 @@
 # KeWang0622/MRFoundry
 
-⭐ 39 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/KeWang0622/MRFoundry) · [官网](https://kewang0622.github.io/slides/mrfoundry/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 MRI 科研 agent 的开源技能包：领域知识+工具+研究记忆**
 
@@ -11,7 +11,7 @@ MRFoundry 是供编程型研究 agent 使用的开源技能包，覆盖 MRI 物�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Denis2054/RAG-Driven-Generative-AI-2nd-Edition
 
-⭐ 22 · Jupyter Notebook · MIT · 推送 2026-05-07 · [GitHub](https://github.com/Denis2054/RAG-Driven-Generative-AI-2nd-Edition) · [官网](https://www.linkedin.com/in/denis-rothman-0b034043/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **RAG 生成式 AI 第二版配套代码库：Oracle 数据库内构建主权 RAG 系统**
 
@@ -11,7 +11,7 @@ Denis Rothman 所著《RAG-Driven Generative AI, Second Edition》(Packt) 的配
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

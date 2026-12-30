@@ -1,6 +1,6 @@
 # khedekarpratik0337/featureiq
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-04-10 · [GitHub](https://github.com/khedekarpratik0337/featureiq) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **数据科学家用的上下文感知自动特征工程框架**
 
@@ -11,7 +11,7 @@ Python 库，将特征工程经验编码为带文献引用的规则知识图谱�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

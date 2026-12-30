@@ -1,6 +1,6 @@
 # tobecwb/facial-features-yolo8x-seg
 
-⭐ 15 · 推送 2026-10-09 · [GitHub](https://github.com/tobecwb/facial-features-yolo8x-seg) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **女性面部五官分割模型：为修图生成眼睛/眉毛/鼻子/嘴部掩码**
 

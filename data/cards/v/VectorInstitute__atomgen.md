@@ -1,6 +1,6 @@
 # VectorInstitute/atomgen
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/VectorInstitute/atomgen) · [官网](https://vectorinstitute.github.io/AtomGen/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向材料/分子研究的原子图数据与 Transformer 训练库**
 
@@ -11,7 +11,7 @@ AtomGen 提供处理原子图数据集的框架，聚焦 Transformer 类实现�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

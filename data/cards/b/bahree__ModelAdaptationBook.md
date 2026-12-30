@@ -1,6 +1,6 @@
 # bahree/ModelAdaptationBook
 
-⭐ 21 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/bahree/ModelAdaptationBook) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/bahree/ModelAdaptationBook) · 个人维护
 
 **《LLM Customization and Fine-Tuning》一书配套代码：开源权重 LLM 端到端适配**
 
@@ -46,12 +46,12 @@ Manning 出版社图书《LLM Customization and Fine-Tuning: Adaptation, Distill
 ```mermaid
 xychart-beta
     title "bahree/ModelAdaptationBook 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
+    y-axis "stars" 19 --> 24
+    line [20, 21, 23]
 ```
 
-2026-11-30 20 → 2026-12-29 21（+1）
+2026-12-01 20 → 2026-12-30 23（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Theodora-Y/MaskClaw
 
-⭐ 13 · Python · 推送 2026-09-26 · [GitHub](https://github.com/Theodora-Y/MaskClaw) · [官网](https://arxiv.org/abs/2605.28646) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **端侧 Agent 的隐私守卫层：本地识别敏感信息并脱敏拦截**
 

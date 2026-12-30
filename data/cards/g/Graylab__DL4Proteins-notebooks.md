@@ -1,6 +1,6 @@
 # Graylab/DL4Proteins-notebooks
 
-⭐ 744 · Jupyter Notebook · MIT · 推送 2026-04-17 · [GitHub](https://github.com/Graylab/DL4Proteins-notebooks) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向科研与教学的蛋白质深度学习 Jupyter/Colab 笔记本教程集**
 
@@ -11,7 +11,7 @@ Johns Hopkins Gray 实验室维护的 DL4Proteins 工作坊教程：以 10 章 J
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

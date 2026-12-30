@@ -1,6 +1,6 @@
 # noumena-labs/PromptCastGameExample
 
-⭐ 11 · TypeScript · MIT · 推送 2026-06-29 · [GitHub](https://github.com/noumena-labs/PromptCastGameExample) · [官网](https://promptcast.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **浏览器内本地 LLM 驱动的 P2P 自然语言 3D 咏唱对战游戏示例**
 
@@ -11,7 +11,7 @@ PromptCast 是一个基于 Next.js + React Three Fiber + Rapier 的 1v1 法术�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

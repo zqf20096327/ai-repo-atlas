@@ -1,6 +1,6 @@
 # jenasuraj/Ai_agents
 
-⭐ 15 · Python · 推送 2026-06-10 · [GitHub](https://github.com/jenasuraj/Ai_agents) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 LangGraph/MCP 的多智能体实验集合（10 个 agent）**
 

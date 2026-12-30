@@ -1,6 +1,6 @@
 # huggingface/training-agents-course
 
-⭐ 86 · MDX · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/huggingface/training-agents-course) · [官网](https://huggingface.co/learn/training-agents-course) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **免费的语言模型后训练智能体课程：教 SFT/蒸馏/RL 训练 Agent**
 
@@ -11,7 +11,7 @@ Hugging Face 出品的免费课程，以编程 agent 为贯穿案例，讲解语
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

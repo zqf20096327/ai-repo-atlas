@@ -1,6 +1,6 @@
 # Mvila035/dna_parser
 
-⭐ 11 · Rust · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Mvila035/dna_parser) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Rust 编写的 DNA 序列编码 Python 库，服务机器学习**
 
@@ -11,7 +11,7 @@ dna-parser 是一个以 Rust 实现核心、以 Python 库形式提供的工具�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

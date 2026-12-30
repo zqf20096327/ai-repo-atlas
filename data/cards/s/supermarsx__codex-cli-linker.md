@@ -1,6 +1,6 @@
 # supermarsx/codex-cli-linker
 
-⭐ 13 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/supermarsx/codex-cli-linker) · [官网](https://supermarsx.github.io/codex-cli-linker/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Codex CLI 生成第三方模型服务器配置的命令行工具**
 
@@ -11,7 +11,7 @@ Codex CLI Linker 是一个 CLI 工具，为用户自控的兼容模型服务器�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

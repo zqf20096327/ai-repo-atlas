@@ -1,6 +1,6 @@
 # SekeunKim/EchoFM
 
-⭐ 54 · Jupyter Notebook · 推送 2026-08-15 · [GitHub](https://github.com/SekeunKim/EchoFM) · [官网](https://sekeunkim.github.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给医学AI研究者：超声心动图视频基础模型，产出跨任务表征**
 

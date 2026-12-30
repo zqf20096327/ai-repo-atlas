@@ -1,6 +1,6 @@
 # waseemnasir2k26/sitebot-in-a-box
 
-⭐ 14 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/waseemnasir2k26/sitebot-in-a-box) · [官网](https://skynetjoe.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向小型企业销售演示的网站本地爬取问答聊天挂件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

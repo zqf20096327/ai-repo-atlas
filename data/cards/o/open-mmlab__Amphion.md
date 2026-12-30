@@ -1,6 +1,6 @@
 # open-mmlab/Amphion
 
-⭐ 10,366 · Python · MIT · 推送 2026-03-25 · [GitHub](https://github.com/open-mmlab/Amphion) · [官网](https://openhlt.github.io/amphion/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **音频/音乐/语音生成工具包，面向科研与工程的复现平台**
 
@@ -11,7 +11,7 @@ open-mmlab 维护的开源工具包，支持 TTS、歌声合成、语音/歌声�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

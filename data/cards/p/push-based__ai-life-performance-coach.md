@@ -1,6 +1,6 @@
 # push-based/ai-life-performance-coach
 
-⭐ 59 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/push-based/ai-life-performance-coach) · [官网](https://push-based.github.io/ai-life-performance-coach/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 Obsidian 库中运行的 AI 教练：管理目标、习惯与深度学习**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

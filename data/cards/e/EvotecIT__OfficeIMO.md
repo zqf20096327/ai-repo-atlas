@@ -1,6 +1,6 @@
 # EvotecIT/OfficeIMO
 
-⭐ 777 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/EvotecIT/OfficeIMO) · [官网](https://officeimo.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **无需 Office/COM 的 .NET 文档处理库：创建读取编辑转换多格式**
 
@@ -11,7 +11,7 @@ MIT 许可的托管代码 .NET 库族，用于创建、读取、编辑、转换 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

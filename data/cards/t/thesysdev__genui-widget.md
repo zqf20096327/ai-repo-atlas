@@ -1,6 +1,6 @@
 # thesysdev/genui-widget
 
-⭐ 21 · TypeScript · 推送 2026-01-16 · [GitHub](https://github.com/thesysdev/genui-widget) · [官网](https://www.thesys.dev/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **可嵌入网页的生成式 UI 聊天组件，连接 LangGraph/n8n 后端**
 

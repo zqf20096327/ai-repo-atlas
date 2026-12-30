@@ -1,6 +1,6 @@
 # TallyGov/Tally
 
-⭐ 23 · TypeScript · 推送 2026-06-22 · [GitHub](https://github.com/TallyGov/Tally) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向代币持有者的 Solana/DeFi 治理提案信号看板**
 

@@ -1,6 +1,6 @@
 # lbl-camera/fvGP
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/lbl-camera/fvGP) · [官网](https://fvgp.readthedocs.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 HPC 的函数值高斯过程（GP）Python 库**
 
@@ -11,7 +11,7 @@ Python 包 fvGP，提供高度灵活的函数值高斯过程实现，专长包�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

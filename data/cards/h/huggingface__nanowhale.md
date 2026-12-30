@@ -1,6 +1,6 @@
 # huggingface/nanowhale
 
-⭐ 394 · Python · 推送 2026-05-04 · [GitHub](https://github.com/huggingface/nanowhale) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 DeepSeek-V4 架构从零训练的 ~110M 小型语言模型**
 

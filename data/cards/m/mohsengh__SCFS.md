@@ -1,6 +1,6 @@
 # mohsengh/SCFS
 
-⭐ 14 · Python · 推送 2026-06-10 · [GitHub](https://github.com/mohsengh/SCFS) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **论文官方实现：无监督特征选择，联合子空间聚类与自适应相似度学习**
 

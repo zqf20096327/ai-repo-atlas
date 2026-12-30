@@ -1,6 +1,6 @@
 # wnstify/hermes-agent
 
-⭐ 10 · Shell · 推送 2026-05-23 · [GitHub](https://github.com/wnstify/hermes-agent) · [官网](https://webnestify.cloud/insights/cybersecurity-hardening/hermes-agent-deployment/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **企业自托管 AI Agent 技术栈的安全加固参考配置**
 

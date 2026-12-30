@@ -1,6 +1,6 @@
 # ServiceNow/SyGra
 
-⭐ 99 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/ServiceNow/SyGra) · [官网](https://servicenow.github.io/SyGra/) · 组织维护
+⭐ 100 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/ServiceNow/SyGra) · [官网](https://servicenow.github.io/SyGra/) · 组织维护
 
 **面向合成数据生成的图式低代码流水线框架（含可视化 Studio）**
 
@@ -46,12 +46,12 @@ ServiceNow 维护的 Python 框架，将合成数据生成过程建模为计算�
 ```mermaid
 xychart-beta
     title "ServiceNow/SyGra 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
-    y-axis "stars" 96 --> 100
-    line [97, 99, 99]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
+    y-axis "stars" 96 --> 101
+    line [97, 99, 100]
 ```
 
-2026-11-30 97 → 2026-12-29 99（+2）
+2026-12-01 97 → 2026-12-30 100（+3）
 
 
 ---

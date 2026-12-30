@@ -1,6 +1,6 @@
 # FareedKhan-dev/timesfm-from-scratch
 
-⭐ 27 · Python · NOASSERTION · 推送 2026-06-27 · [GitHub](https://github.com/FareedKhan-dev/timesfm-from-scratch) · [官网](https://medium.com/@fareedkhandev/building-a-200m-parameter-time-series-forecasting-llm-from-scratch-a99ec624ba15) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从零复现 Google TimesFM 并补齐未开源的预训练流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

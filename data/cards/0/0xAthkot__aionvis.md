@@ -1,6 +1,6 @@
 # 0xAthkot/aionvis
 
-⭐ 10 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/0xAthkot/aionvis) · [官网](https://aionvis.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **一句话生成合成数据并训练出目标检测模型，零人工标注**
 
@@ -11,7 +11,7 @@ aionVIS 是一个面向计算机视觉的自治 agent 集群：用户输入一�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

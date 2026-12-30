@@ -1,6 +1,6 @@
 # hkchengrex/MMAudio
 
-⭐ 2,492 · Python · MIT · 推送 2026-02-23 · [GitHub](https://github.com/hkchengrex/MMAudio) · [官网](https://hkchengrex.com/MMAudio/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给开发者的视频/文本生成同步音频的模型（CVPR 2025）**
 
@@ -11,7 +11,7 @@ MMAudio 是一个视频转音频与文本转音频合成模型（CVPR 2025），
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

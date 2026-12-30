@@ -1,6 +1,6 @@
 # yuvraj108c/ComfyUI-Thera
 
-⭐ 37 · Python · 推送 2026-07-30 · [GitHub](https://github.com/yuvraj108c/ComfyUI-Thera) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 的 Thera 任意尺度超分辨率节点（非官方实现）**
 

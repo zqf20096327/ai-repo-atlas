@@ -1,6 +1,6 @@
 # NVIDIA/Ising-Decoding
 
-⭐ 126 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/NVIDIA/Ising-Decoding) · [官网](https://developer.nvidia.com/ising) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为量子纠错解码器提供 AI 训练配方与预训练模型**
 
@@ -11,7 +11,7 @@ NVIDIA 发布的量子纠错（QEC）解码器训练配方库：神经网络读�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

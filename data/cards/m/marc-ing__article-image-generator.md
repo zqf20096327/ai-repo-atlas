@@ -1,6 +1,6 @@
 # marc-ing/article-image-generator
 
-⭐ 15 · TypeScript · 推送 2026-08-21 · [GitHub](https://github.com/marc-ing/article-image-generator) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本机 Markdown 文章配图工作台：规划并生成首图与章节图**
 

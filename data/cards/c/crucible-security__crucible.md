@@ -1,6 +1,6 @@
 # crucible-security/crucible
 
-⭐ 53 · Python · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/crucible-security/crucible) · [官网](https://crucible-security.github.io/crucible-website/) · 组织维护
+⭐ 54 · Python · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/crucible-security/crucible) · [官网](https://crucible-security.github.io/crucible-website/) · 组织维护
 
 **面向 LLM 智能体的自动化红队与安全测试 CLI 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "crucible-security/crucible 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 50 --> 54
-    line [51, 52, 53, 53]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 50 --> 55
+    line [51, 52, 53, 54]
 ```
 
-2026-11-30 51 → 2026-12-29 53（+2）
+2026-12-01 51 → 2026-12-30 54（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # vllm-project/vllm-neuron
 
-⭐ 77 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/vllm-project/vllm-neuron) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **vLLM 的 AWS Neuron 硬件插件：在 Trainium/Inferentia 上提供 LLM 推理服务**
 
@@ -11,7 +11,7 @@ vLLM 的 Neuron 后端插件，为 AWS Trainium/Inferentia 实例上的大模型
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

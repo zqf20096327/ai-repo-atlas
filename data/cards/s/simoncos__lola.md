@@ -1,6 +1,6 @@
 # simoncos/lola
 
-⭐ 144 · Python · 推送 2026-08-10 · [GitHub](https://github.com/simoncos/lola) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **英雄联盟对局数据挖掘与预测的历史课程项目（存档状态）**
 

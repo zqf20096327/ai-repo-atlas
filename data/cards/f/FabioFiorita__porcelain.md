@@ -1,6 +1,6 @@
 # FabioFiorita/porcelain
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/FabioFiorita/porcelain) · [官网](https://porcelain.fabiofiorita.com) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/FabioFiorita/porcelain) · [官网](https://porcelain.fabiofiorita.com) · 个人维护
 
 **由新 agent 逐行走读代码变更的开发者代码评审工具**
 
@@ -46,12 +46,12 @@ Porcelain 将编码 agent 完成的变更交给一个未接触过该工作的 ag
 ```mermaid
 xychart-beta
     title "FabioFiorita/porcelain 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-16", "2026-12-30"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-30 14 → 2026-12-29 16（+2）
+2026-12-01 14 → 2026-12-30 16（+2）
 
 
 ---

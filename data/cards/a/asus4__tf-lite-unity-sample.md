@@ -1,6 +1,6 @@
 # asus4/tf-lite-unity-sample
 
-⭐ 959 · C# · 推送 2026-05-28 · [GitHub](https://github.com/asus4/tf-lite-unity-sample) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **TensorFlow Lite 与 MediaPipe 在 Unity 中的示例与插件**
 

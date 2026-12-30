@@ -1,6 +1,6 @@
 # yyexee/dsh-go
 
-⭐ 552 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/yyexee/dsh-go) · [官网](https://yyexee.github.io/dsh-go/) · 个人维护
+⭐ 559 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/yyexee/dsh-go) · [官网](https://yyexee.github.io/dsh-go/) · 个人维护
 
 **手机上运行与远程控制 DeepSeek Harness 会话的客户端**
 
@@ -45,12 +45,12 @@ dsh-go 提供 Go 编译的静态二进制分发，面向手持终端与便携 sh
 ```mermaid
 xychart-beta
     title "yyexee/dsh-go 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 455 --> 560
-    line [463, 481, 485, 551, 552, 552]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 454 --> 568
+    line [463, 481, 485, 551, 552, 559]
 ```
 
-2026-12-23 463 → 2026-12-29 552（+89）
+2026-12-23 463 → 2026-12-30 559（+96）
 
 
 ---

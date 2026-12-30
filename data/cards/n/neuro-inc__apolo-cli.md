@@ -1,6 +1,6 @@
 # neuro-inc/apolo-cli
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/neuro-inc/apolo-cli) · [官网](https://docs.apolo.us/index/apolo-cli) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Apoolo 平台的 Python SDK 库与命令行客户端**
 
@@ -11,7 +11,7 @@ neuro-inc 维护的仓库，包含 Apolo SDK 库（平台 API 的 Python 客户�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # AlexFengCisco/Telemetry_Receiver
 
-⭐ 23 · Python · 推送 2026-01-05 · [GitHub](https://github.com/AlexFengCisco/Telemetry_Receiver) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **采集 Cisco NX-OS/IOS-XR 遥测数据的 Python 示例代码集**
 

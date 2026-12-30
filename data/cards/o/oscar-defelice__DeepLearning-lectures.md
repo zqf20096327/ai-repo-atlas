@@ -1,6 +1,6 @@
 # oscar-defelice/DeepLearning-lectures
 
-⭐ 15 · Jupyter Notebook · 推送 2026-04-18 · [GitHub](https://github.com/oscar-defelice/DeepLearning-lectures) · [官网](https://oscar-defelice.github.io/DeepLearning-lectures/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **深度学习两周课程的讲义与 notebook 教学材料**
 

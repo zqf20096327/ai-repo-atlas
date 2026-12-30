@@ -1,6 +1,6 @@
 # openai/frontier-evals
 
-⭐ 1,360 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/openai/frontier-evals) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **OpenAI 前沿模型能力评测代码集（PaperBench/SWE-Lancer 等）**
 
@@ -11,7 +11,7 @@ OpenAI 维护的前沿模型评测代码仓库，包含多个评测套件：Pape
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

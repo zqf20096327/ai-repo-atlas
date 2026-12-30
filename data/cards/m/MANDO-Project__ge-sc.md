@@ -1,6 +1,6 @@
 # MANDO-Project/ge-sc
 
-⭐ 35 · Solidity · MIT · 推送 2026-04-13 · [GitHub](https://github.com/MANDO-Project/ge-sc) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于异构图神经网络的智能合约漏洞检测（合约级+行级）**
 
@@ -11,7 +11,7 @@ MANDO 论文（DSAA 2022）的官方实现：将 Solidity 智能合约源码表�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

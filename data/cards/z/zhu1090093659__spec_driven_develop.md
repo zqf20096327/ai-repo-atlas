@@ -1,6 +1,6 @@
 # zhu1090093659/spec_driven_develop
 
-⭐ 991 · Shell · MIT · 推送 2026-07-26 · [GitHub](https://github.com/zhu1090093659/spec_driven_develop) · 个人维护 · 中文 README
+⭐ 990 · Shell · MIT · 推送 2026-07-26 · [GitHub](https://github.com/zhu1090093659/spec_driven_develop) · 个人维护 · 中文 README
 
 **给 AI 编程 agent 的规格驱动开发工作流插件（纯 Markdown）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhu1090093659/spec_driven_develop 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-15", "2026-12-30"]
     y-axis "stars" 989 --> 993
-    line [991, 992, 991, 990, 991, 991]
+    line [991, 992, 991, 990, 991, 990]
 ```
 
-2026-11-30 991 → 2026-12-29 991（+0）
+2026-12-01 991 → 2026-12-30 990（-1）
 
 
 ---

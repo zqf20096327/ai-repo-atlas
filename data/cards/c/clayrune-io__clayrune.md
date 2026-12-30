@@ -1,6 +1,6 @@
 # clayrune-io/clayrune
 
-⭐ 23 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/clayrune-io/clayrune) · [官网](https://clayrune.io) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/clayrune-io/clayrune) · [官网](https://clayrune.io) · 个人维护
 
 **为多项目 Claude Code agent 提供统一看板与调度的本地控制台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "clayrune-io/clayrune 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-18", "2026-12-30"]
     y-axis "stars" 17 --> 24
     line [18, 22, 23, 23]
 ```
 
-2026-11-30 18 → 2026-12-29 23（+5）
+2026-12-01 18 → 2026-12-30 23（+5）
 
 
 ---

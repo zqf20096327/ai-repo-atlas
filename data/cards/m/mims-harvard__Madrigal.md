@@ -1,6 +1,6 @@
 # mims-harvard/Madrigal
 
-⭐ 45 · Jupyter Notebook · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mims-harvard/Madrigal) · [官网](https://zitniklab.hms.harvard.edu/projects/Madrigal) · 组织维护
+⭐ 45 · Jupyter Notebook · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mims-harvard/Madrigal) · [官网](https://zitniklab.hms.harvard.edu/projects/Madrigal) · 组织维护
 
 **临床前多模态药物组合效果预测模型，服务药理学研究**
 
@@ -46,12 +46,12 @@ Madrigal 是一个开源多模态模型，从分子结构、知识图谱、细�
 ```mermaid
 xychart-beta
     title "mims-harvard/Madrigal 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-30 45 → 2026-12-29 45（+0）
+2026-12-01 45 → 2026-12-30 45（+0）
 
 
 ---

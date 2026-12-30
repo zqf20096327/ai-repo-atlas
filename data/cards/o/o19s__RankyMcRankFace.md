@@ -1,6 +1,6 @@
 # o19s/RankyMcRankFace
 
-⭐ 46 · Java · NOASSERTION · 推送 2026-10-29 · [GitHub](https://github.com/o19s/RankyMcRankFace) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Ranklib 学习排序库的加固分支，便于接入 ES/OpenSearch LTR 插件**
 
@@ -11,7 +11,7 @@ OpenSource Connections 维护的 Ranklib 学习排序（learning to rank）库�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

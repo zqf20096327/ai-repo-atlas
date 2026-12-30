@@ -1,6 +1,6 @@
 # artokun/comfyui-mcp
 
-⭐ 1,044 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/artokun/comfyui-mcp) · [官网](https://comfyui-mcp.artokun.io/docs) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让任意 LLM 通过 MCP 驱动 ComfyUI 生成与改图的控制面**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

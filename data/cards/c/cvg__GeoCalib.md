@@ -1,6 +1,6 @@
 # cvg/GeoCalib
 
-⭐ 987 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/cvg/GeoCalib) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **单张图像相机内参与重力方向估计（深度学习+几何优化）**
 
@@ -11,7 +11,7 @@ ECCV 2024 论文的官方代码库：GeoCalib 算法从单张图像估计相机�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

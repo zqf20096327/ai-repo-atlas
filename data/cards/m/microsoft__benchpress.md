@@ -1,6 +1,6 @@
 # microsoft/benchpress
 
-⭐ 43 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/microsoft/benchpress) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 LLM 补全未跑评测分数的基准成绩预测工具与数据集**
 
@@ -11,7 +11,7 @@ Microsoft Research 发布的基准分数补全工具：整理 84 个前沿模型
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

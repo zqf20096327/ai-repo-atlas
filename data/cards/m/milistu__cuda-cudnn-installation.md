@@ -1,6 +1,6 @@
 # milistu/cuda-cudnn-installation
 
-⭐ 21 · Python · 推送 2026-05-14 · [GitHub](https://github.com/milistu/cuda-cudnn-installation) · [官网](https://medium.com/@milistu/how-to-install-cuda-cudnn-7e4a00ae4f44) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Ubuntu 上安装 CUDA 与 cuDNN 以配置深度学习环境的教程**
 

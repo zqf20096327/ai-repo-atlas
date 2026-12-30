@@ -1,6 +1,6 @@
 # ii-research/EasyRAG
 
-⭐ 12 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/ii-research/EasyRAG) · [官网](https://dl.acm.org/doi/10.1145/3805712.3808385) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向初学者的交互式 RAG 框架：5 种算法实现加训练评测面板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

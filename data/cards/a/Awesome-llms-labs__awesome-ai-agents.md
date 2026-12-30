@@ -1,6 +1,6 @@
 # Awesome-llms-labs/awesome-ai-agents
 
-⭐ 13 · Python · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/Awesome-llms-labs/awesome-ai-agents) · 组织维护
+⭐ 13 · Python · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/Awesome-llms-labs/awesome-ai-agents) · 组织维护
 
 **面向开发者的 AI Agent 生态目录清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Awesome-llms-labs/awesome-ai-agents 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-07", "2026-12-20", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07", "2026-12-20", "2026-12-24", "2026-12-30"]
     y-axis "stars" 4 --> 14
     line [5, 7, 11, 12, 13, 13]
 ```
 
-2026-11-06 5 → 2026-12-29 13（+8）
+2026-11-07 5 → 2026-12-30 13（+8）
 
 
 ---

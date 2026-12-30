@@ -1,6 +1,6 @@
 # hexsyro/complaint-triage
 
-⭐ 44 · Jupyter Notebook · 推送 2026-12-21 · [GitHub](https://github.com/hexsyro/complaint-triage) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将消费者投诉文本分类到产品类别的模型项目**
 

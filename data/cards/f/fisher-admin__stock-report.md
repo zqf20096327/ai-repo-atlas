@@ -1,6 +1,6 @@
 # fisher-admin/stock-report
 
-⭐ 13 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fisher-admin/stock-report) · [官网](https://fisher-admin.github.io/stock-report/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **A股量化研究 AI 流水线的公开展示层与结果发布仓库**
 
@@ -11,7 +11,7 @@ FisherQuant 是一条自主 AI agent 选股流水线的公开代码与结果仓�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

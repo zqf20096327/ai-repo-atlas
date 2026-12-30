@@ -1,6 +1,6 @@
 # buldezir/lemmary
 
-⭐ 130 · Go · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/buldezir/lemmary) · [官网](https://lemmary.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管文档库：OCR、元数据提取与自然语言检索研究**
 
@@ -11,7 +11,7 @@ Go + PocketBase 后端、React 前端的自托管文档管理系统。上传 PDF
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

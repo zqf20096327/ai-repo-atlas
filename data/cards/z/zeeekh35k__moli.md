@@ -1,6 +1,6 @@
 # zeeekh35k/moli
 
-⭐ 379 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/zeeekh35k/moli) · [官网](https://zeeekh35k.github.io/moli/) · 个人维护
+⭐ 435 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/zeeekh35k/moli) · [官网](https://zeeekh35k.github.io/moli/) · 个人维护
 
 **供 AI agent 使用的轻量无头浏览器，输出 Markdown 与语义树**
 
@@ -45,12 +45,12 @@ README 将 moli 描述为面向 AI agent 的轻量无头浏览器，可抓取网
 ```mermaid
 xychart-beta
     title "zeeekh35k/moli 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 378 --> 382
-    line [381, 379, 379]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 374 --> 440
+    line [381, 379, 435]
 ```
 
-2026-12-26 381 → 2026-12-29 379（-2）
+2026-12-26 381 → 2026-12-30 435（+54）
 
 
 ---

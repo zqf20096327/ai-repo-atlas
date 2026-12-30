@@ -1,6 +1,6 @@
 # kurcontko/mnemotree
 
-⭐ 16 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kurcontko/mnemotree) · [官网](https://pypi.org/project/mnemotree/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kurcontko/mnemotree) · [官网](https://pypi.org/project/mnemotree/) · 个人维护
 
 **为 LLM agent 提供本地持久化、溯源优先的记忆库**
 
@@ -46,12 +46,12 @@ Mnemotree 以 SQLite/FTS5/sqlite-vec 为存储，逐字保存消息并在回忆�
 ```mermaid
 xychart-beta
     title "kurcontko/mnemotree 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 11 --> 17
-    line [12, 13, 14, 15, 16, 16]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-15", "2026-12-30"]
+    y-axis "stars" 11 --> 18
+    line [12, 13, 14, 15, 16, 17]
 ```
 
-2026-11-30 12 → 2026-12-29 16（+4）
+2026-12-01 12 → 2026-12-30 17（+5）
 
 
 ---

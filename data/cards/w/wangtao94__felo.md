@@ -1,6 +1,6 @@
 # wangtao94/felo
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/wangtao94/felo) · 个人维护 · 中文 README
+⭐ 4 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/wangtao94/felo) · 个人维护 · 中文 README
 
 **可嵌入的 Rust 编码 Agent 核心循环库，供集成到自有产品**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wangtao94/felo 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-26", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-26 3 → 2026-12-29 3（+0）
+2026-12-26 3 → 2026-12-30 4（+1）
 
 
 ---

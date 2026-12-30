@@ -1,6 +1,6 @@
 # nlp-with-transformers/website
 
-⭐ 29 · HTML · Apache-2.0 · 推送 2026-04-16 · [GitHub](https://github.com/nlp-with-transformers/website) · [官网](https://nlp-with-transformers.github.io/website/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **《Natural Language Processing with Transformers》图书的官方网站**
 
@@ -11,7 +11,7 @@ O'Reilly 图书 Natural Language Processing with Transformers 的配套网站仓
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

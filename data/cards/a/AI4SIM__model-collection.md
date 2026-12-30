@@ -1,6 +1,6 @@
 # AI4SIM/model-collection
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/AI4SIM/model-collection) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **物理过程代理模型的 PyTorch Lightning 训练管线集合**
 
@@ -11,7 +11,7 @@ Atos AI4SIM 团队与 CERFACS、ECMWF 等伙伴合作维护的深度学习模型
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

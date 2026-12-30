@@ -1,6 +1,6 @@
 # kumi-stack/diagrams
 
-⭐ 15 · Svelte · GPL-3.0 · 推送 2026-09-02 · [GitHub](https://github.com/kumi-stack/diagrams) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的本地 Mermaid 图表桌面编辑器，可配 Ollama 本地 AI**
 
@@ -11,7 +11,7 @@ KumiDiagrams 是基于 SvelteKit、Tauri 与 Rust 后端的桌面应用，用于
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

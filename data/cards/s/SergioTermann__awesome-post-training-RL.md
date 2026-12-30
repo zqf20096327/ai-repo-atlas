@@ -1,6 +1,6 @@
 # SergioTermann/awesome-post-training-RL
 
-⭐ 55 · MIT · 推送 2026-09-13 · [GitHub](https://github.com/SergioTermann/awesome-post-training-RL) · 个人维护 · 中文 README
+⭐ 56 · MIT · 推送 2026-09-13 · [GitHub](https://github.com/SergioTermann/awesome-post-training-RL) · 个人维护 · 中文 README
 
 **LLM 强化学习后训练论文策展清单（55 篇，7 类）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "SergioTermann/awesome-post-training-RL 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 52 --> 56
-    line [53, 54, 55, 55]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-16", "2026-12-30"]
+    y-axis "stars" 52 --> 57
+    line [53, 54, 55, 56]
 ```
 
-2026-11-30 53 → 2026-12-29 55（+2）
+2026-12-01 53 → 2026-12-30 56（+3）
 
 
 ---

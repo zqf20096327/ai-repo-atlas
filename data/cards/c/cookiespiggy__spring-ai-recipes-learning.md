@@ -1,6 +1,6 @@
 # cookiespiggy/spring-ai-recipes-learning
 
-⭐ 11 · Java · 推送 2026-07-12 · [GitHub](https://github.com/cookiespiggy/spring-ai-recipes-learning) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Spring AI 中文实战教程：24 个模块覆盖 ChatClient 到 A2A**
 

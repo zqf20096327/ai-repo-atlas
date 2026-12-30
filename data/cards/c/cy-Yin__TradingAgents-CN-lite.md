@@ -1,6 +1,6 @@
 # cy-Yin/TradingAgents-CN-lite
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-05-31 · [GitHub](https://github.com/cy-Yin/TradingAgents-CN-lite) · 个人维护 · 中文 README
+⭐ 27 · Python · Apache-2.0 · 推送 2026-05-31 · [GitHub](https://github.com/cy-Yin/TradingAgents-CN-lite) · 个人维护 · 中文 README
 
 **多智能体股票分析框架：输入代码与日期，输出买卖建议与报告**
 
@@ -46,12 +46,12 @@ TauricResearch/TradingAgents 的轻量 fork，保留 CLI 架构并新增 A 股�
 ```mermaid
 xychart-beta
     title "cy-Yin/TradingAgents-CN-lite 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    y-axis "stars" 24 --> 28
+    line [25, 26, 27]
 ```
 
-2026-11-30 25 → 2026-12-29 26（+1）
+2026-12-01 25 → 2026-12-30 27（+2）
 
 
 ---

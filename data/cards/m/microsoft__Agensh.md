@@ -1,6 +1,6 @@
 # microsoft/Agensh
 
-⭐ 2,195 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/Agensh) · [官网](https://aka.ms/Agensh) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **可扩展至 1,024 个 agent 的去中心化多智能体协作框架**
 
@@ -11,7 +11,7 @@ Agensh 是一个自组织的多 agent harness：agent 异步地认领子任务�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

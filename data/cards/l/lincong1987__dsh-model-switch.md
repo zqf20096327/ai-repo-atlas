@@ -1,6 +1,6 @@
 # lincong1987/dsh-model-switch
 
-⭐ 11 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/lincong1987/dsh-model-switch) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 子代理与计划执行切换模型的插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness 的插件，让主会话、子代理与计划执行各自使用
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

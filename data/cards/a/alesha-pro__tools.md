@@ -1,6 +1,6 @@
 # alesha-pro/tools
 
-⭐ 1,266 · HTML · MIT · 推送 2026-11-26 · [GitHub](https://github.com/alesha-pro/tools) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人本地推理工作台的 ComfyUI 工作流与基准配置集合**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |

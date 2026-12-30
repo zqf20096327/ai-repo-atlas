@@ -1,6 +1,6 @@
 # rares9301/anomaly-detection
 
-⭐ 161 · MATLAB · MIT · 推送 2026-05-15 · [GitHub](https://github.com/rares9301/anomaly-detection) · [官网](http://raresbyte.com/anomaly-detection/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **学生课程项目：核回归与异常检测算法实现**
 
@@ -11,7 +11,7 @@ MN 团队的异常检测项目，README 标题与描述声明提供核回归与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

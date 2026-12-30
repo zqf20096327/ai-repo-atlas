@@ -1,6 +1,6 @@
 # richardChenzhihui/OfficeBuddy
 
-⭐ 55 · Python · MIT · 推送 2026-08-07 · [GitHub](https://github.com/richardChenzhihui/OfficeBuddy) · 个人维护 · 中文 README
+⭐ 55 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/richardChenzhihui/OfficeBuddy) · 个人维护 · 中文 README
 
 **macOS 上经真实 Word/Excel 渲染校验的文档编辑 Agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "richardChenzhihui/OfficeBuddy 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-30 55 → 2026-12-29 55（+0）
+2026-12-01 55 → 2026-12-30 55（+0）
 
 
 ---

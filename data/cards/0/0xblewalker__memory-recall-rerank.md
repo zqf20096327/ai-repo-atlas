@@ -1,6 +1,6 @@
 # 0xblewalker/memory-recall-rerank
 
-⭐ 27 · Python · AGPL-3.0 · 推送 2026-08-17 · [GitHub](https://github.com/0xblewalker/memory-recall-rerank) · 个人维护 · 中文 README
+⭐ 28 · Python · AGPL-3.0 · 推送 2026-08-17 · [GitHub](https://github.com/0xblewalker/memory-recall-rerank) · 个人维护 · 中文 README
 
 **长期记忆检索的重排序参考流水线与可复现基准**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0xblewalker/memory-recall-rerank 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-30 28（+1）
 
 
 ---

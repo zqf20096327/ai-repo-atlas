@@ -1,6 +1,6 @@
 # markswendsen-code/mcp-doordash
 
-⭐ 11 · TypeScript · 推送 2026-04-21 · [GitHub](https://github.com/markswendsen-code/mcp-doordash) · [官网](https://www.npmjs.com/package/@striderlabs/mcp-doordash) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 AI agent 通过 MCP 下单 DoorDash 外卖的连接器**
 

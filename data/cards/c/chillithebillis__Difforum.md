@@ -1,6 +1,6 @@
 # chillithebillis/Difforum
 
-⭐ 11 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/chillithebillis/Difforum) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用时间轴绘制镜头并调用模型渲染动画的 ComfyUI 节点包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Ontos-AI/knowhere
 
-⭐ 4,398 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Ontos-AI/knowhere) · [官网](https://knowhereto.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 AI Agent 与 RAG 准备结构化文档记忆的解析检索基础设施**
 
@@ -11,7 +11,7 @@ Knowhere 是文档智能与检索基础设施：摄取非结构化文件，经�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

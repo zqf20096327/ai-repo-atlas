@@ -1,6 +1,6 @@
 # sotopia-lab/sotopia
 
-⭐ 354 · Python · MIT · 推送 2026-06-05 · [GitHub](https://github.com/sotopia-lab/sotopia) · [官网](https://docs.sotopia.world) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **开放社交学习环境：评测语言 agent 的社交智能**
 
@@ -11,7 +11,7 @@ Sotopia 是一个开放式社交学习环境，让语言 agent 在环境中相�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

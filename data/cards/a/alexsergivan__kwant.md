@@ -1,6 +1,6 @@
 # alexsergivan/kwant
 
-⭐ 748 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/alexsergivan/kwant) · [官网](https://kwant.si) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的 AI 机器人团队运行时：多 bot 协作+审批+例行任务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

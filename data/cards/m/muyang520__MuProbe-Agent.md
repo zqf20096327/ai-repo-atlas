@@ -1,6 +1,6 @@
 # muyang520/MuProbe-Agent
 
-⭐ 233 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/muyang520/MuProbe-Agent) · [官网](https://muprobe.com) · 个人维护 · 中文 README
+⭐ 280 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/muyang520/MuProbe-Agent) · [官网](https://muprobe.com) · 个人维护 · 中文 README
 
 **移动逆向工作台：投屏抓包编解码与 AI 协同逆向闭环**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "muyang520/MuProbe-Agent 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 0 --> 255
-    line [9, 164, 208, 233, 233]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 0 --> 307
+    line [9, 164, 208, 233, 280]
 ```
 
-2026-12-25 9 → 2026-12-29 233（+224）
+2026-12-25 9 → 2026-12-30 280（+271）
 
 
 ---

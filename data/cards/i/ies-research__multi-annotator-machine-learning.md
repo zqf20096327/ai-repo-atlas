@@ -1,6 +1,6 @@
 # ies-research/multi-annotator-machine-learning
 
-⭐ 13 · Python · BSD-3-Clause · 推送 2026-08-23 · [GitHub](https://github.com/ies-research/multi-annotator-machine-learning) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多标注者噪声标签学习框架：从众包标注训练分类模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

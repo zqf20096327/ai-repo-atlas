@@ -1,6 +1,6 @@
 # PeepSick/usbplus
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/PeepSick/usbplus) · [官网](https://usbplus.peepsicklabs.com) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/PeepSick/usbplus) · [官网](https://usbplus.peepsicklabs.com) · 组织维护
 
 **为 AI agent 提供安全、信任与互操作的基础设施桥**
 
@@ -47,12 +47,12 @@ USB+ 提供面向 AI agent 的安全与互操作能力：只读仓库扫描（se
 ```mermaid
 xychart-beta
     title "PeepSick/usbplus 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-30"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-30 13 → 2026-12-29 14（+1）
+2026-12-01 13 → 2026-12-30 14（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # bigartm/bigartm
 
-⭐ 673 · C++ · NOASSERTION · 推送 2026-02-05 · [GitHub](https://github.com/bigartm/bigartm) · [官网](http://bigartm.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向大数据集的正则化主题建模开源平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

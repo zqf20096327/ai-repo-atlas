@@ -1,6 +1,6 @@
 # polyaxon/hypertune
 
-⭐ 63 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/polyaxon/hypertune) · [官网](https://docs.polyaxon.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向机器学习工作流的超参数优化库**
 
@@ -11,7 +11,7 @@ Polyaxon 旗下的 hypertune 是一个执行超参数优化的 Python 库，服�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

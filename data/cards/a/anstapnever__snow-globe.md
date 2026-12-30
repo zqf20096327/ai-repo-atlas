@@ -1,6 +1,6 @@
 # anstapnever/snow-globe
 
-⭐ 4 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/anstapnever/snow-globe) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/anstapnever/snow-globe) · 个人维护
 
 **用代码生成的 30 秒动画短片及其完整提示词**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anstapnever/snow-globe 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-25", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-25 3 → 2026-12-29 4（+1）
+2026-12-25 3 → 2026-12-30 5（+2）
 
 
 ---

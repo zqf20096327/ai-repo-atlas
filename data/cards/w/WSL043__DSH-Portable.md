@@ -1,6 +1,6 @@
 # WSL043/DSH-Portable
 
-⭐ 130 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/WSL043/DSH-Portable) · [官网](https://wsl043.github.io/DSH-Portable/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **DeepSeek Harness 便携版：会话与工作区随文件夹迁移**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

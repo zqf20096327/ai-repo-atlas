@@ -1,6 +1,6 @@
 # huggingface/hub-tutorials
 
-⭐ 38 · Jupyter Notebook · 推送 2026-02-16 · [GitHub](https://github.com/huggingface/hub-tutorials) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Hugging Face Hub 官方教程与练习仓库，聚焦 AI agent 构建与使用**
 

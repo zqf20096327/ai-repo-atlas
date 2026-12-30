@@ -1,6 +1,6 @@
 # asahala/BabyLemmatizer
 
-⭐ 18 · Python · 推送 2026-08-13 · [GitHub](https://github.com/asahala/BabyLemmatizer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向楔形文字等古语言的神经词形还原与词性标注工具**
 

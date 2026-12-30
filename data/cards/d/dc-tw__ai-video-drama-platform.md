@@ -1,6 +1,6 @@
 # dc-tw/ai-video-drama-platform
 
-⭐ 16 · Python · 推送 2026-10-11 · [GitHub](https://github.com/dc-tw/ai-video-drama-platform) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把故事大纲转成短视频的全栈流水线后端骨架**
 

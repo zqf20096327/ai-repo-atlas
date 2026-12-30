@@ -1,6 +1,6 @@
 # SciML/sciml.ai
 
-⭐ 77 · CSS · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SciML/sciml.ai) · [官网](https://sciml.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **SciML 科学机器学习组织的官网，展示生态内各软件包与动态**
 
@@ -11,7 +11,7 @@ SciML 开源组织的展示型网站：用于展示组织内各软件包并发�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

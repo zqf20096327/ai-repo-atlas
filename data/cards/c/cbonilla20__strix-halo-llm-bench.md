@@ -1,6 +1,6 @@
 # cbonilla20/strix-halo-llm-bench
 
-⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/cbonilla20/strix-halo-llm-bench) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/cbonilla20/strix-halo-llm-bench) · 个人维护
 
 **AMD Strix Halo 本地 LLM 基准数据集：带完整溯源的实测数据仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cbonilla20/strix-halo-llm-bench 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-29 3（+0）
+2026-12-23 3 → 2026-12-30 3（+0）
 
 
 ---

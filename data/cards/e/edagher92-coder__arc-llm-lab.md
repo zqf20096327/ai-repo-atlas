@@ -1,6 +1,6 @@
 # edagher92-coder/arc-llm-lab
 
-⭐ 15 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/edagher92-coder/arc-llm-lab) · [官网](https://edagher92-coder.github.io/arc-llm-lab/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Intel Arc 显卡上跑 Qwen 27B 的调优与评测栈：基准、调参、可靠性评估**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-24g` | |

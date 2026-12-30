@@ -1,6 +1,6 @@
 # SeyhmusKaya/freellmapi-extended
 
-⭐ 21 · TypeScript · MIT · 推送 2026-06-03 · [GitHub](https://github.com/SeyhmusKaya/freellmapi-extended) · [官网](https://github.com/SeyhmusKaya/freellmapi-extended/pkgs/container/freellmapi-extended) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-06-03 · [GitHub](https://github.com/SeyhmusKaya/freellmapi-extended) · [官网](https://github.com/SeyhmusKaya/freellmapi-extended/pkgs/container/freellmapi-extended) · 个人维护
 
 **自托管 OpenAI 兼容 LLM 网关：聚合 15+ 免费供应商自动故障转移**
 
@@ -46,12 +46,12 @@ Node.js/TypeScript 编写的自托管 LLM API 网关与聚合器，暴露单一 
 ```mermaid
 xychart-beta
     title "SeyhmusKaya/freellmapi-extended 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-14", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 15 --> 22
-    line [16, 17, 18, 19, 20, 21, 21]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-14", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 15 --> 23
+    line [16, 17, 18, 19, 20, 21, 22]
 ```
 
-2026-11-30 16 → 2026-12-29 21（+5）
+2026-12-01 16 → 2026-12-30 22（+6）
 
 
 ---

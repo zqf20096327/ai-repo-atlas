@@ -1,6 +1,6 @@
 # aimacode/aima-glossary
 
-⭐ 103 · Unlicense · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-glossary) · [官网](https://aima.cs.berkeley.edu/) · 个人维护
+⭐ 104 · Unlicense · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-glossary) · [官网](https://aima.cs.berkeley.edu/) · 个人维护
 
 **AIMA 教材 1,703 个术语的术语表，供查阅与贡献**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "aimacode/aima-glossary 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 101 --> 104
-    line [102, 103, 103]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 101 --> 105
+    line [102, 103, 104]
 ```
 
-2026-11-30 102 → 2026-12-29 103（+1）
+2026-12-01 102 → 2026-12-30 104（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # tryAGI/Tiktoken
 
-⭐ 94 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tryAGI/Tiktoken) · [官网](https://www.nuget.org/packages/Tiktoken/) · 组织维护
+⭐ 93 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tryAGI/Tiktoken) · [官网](https://www.nuget.org/packages/Tiktoken/) · 组织维护
 
 **.NET 高性能 BPE 分词器库，供开发者集成模型 tokenization**
 
@@ -45,12 +45,12 @@ C#/.NET 实现的 BPE 分词器库，以 NuGet 包提供。支持 o200k_base/o20
 ```mermaid
 xychart-beta
     title "tryAGI/Tiktoken 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-30"]
     y-axis "stars" 92 --> 95
-    line [93, 94, 94]
+    line [93, 94, 93]
 ```
 
-2026-11-30 93 → 2026-12-29 94（+1）
+2026-12-01 93 → 2026-12-30 93（+0）
 
 
 ---

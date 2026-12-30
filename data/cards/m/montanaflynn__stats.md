@@ -1,6 +1,6 @@
 # montanaflynn/stats
 
-⭐ 3,043 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/montanaflynn/stats) · [官网](https://pkg.go.dev/github.com/montanaflynn/stats) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **零依赖 Go 语言统计函数库，供开发者做统计分析**
 
@@ -11,7 +11,7 @@ Go 语言统计库，提供相关系数、百分位数等统计函数，无第�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

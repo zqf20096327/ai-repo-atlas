@@ -1,6 +1,6 @@
 # GabeSimanjuntak/benchmark-tbs-rf-detr-vs-yolo
 
-⭐ 14 · Python · 推送 2026-12-23 · [GitHub](https://github.com/GabeSimanjuntak/benchmark-tbs-rf-detr-vs-yolo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **油棕果成熟度检测跨域基准：对比 RF-DETR 与 YOLO**
 

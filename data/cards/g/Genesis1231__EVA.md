@@ -1,6 +1,6 @@
 # Genesis1231/EVA
 
-⭐ 27 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/Genesis1231/EVA) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给个人用户的多模态实验性语音助手：可本地或 API 运行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # urobots-io/anno
 
-⭐ 14 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/urobots-io/anno) · 个人维护
+⭐ 14 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/urobots-io/anno) · 个人维护
 
 **跨平台图像标注工具：为 AI 训练制作标注数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "urobots-io/anno 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-30 14（+0）
 
 
 ---

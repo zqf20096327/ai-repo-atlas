@@ -1,6 +1,6 @@
 # jcouser/spellmind
 
-⭐ 7 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/jcouser/spellmind) · [官网](https://github.com/jcouser/spellmind) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给魔兽世界玩家用的游戏内 AI 问答伴侣插件+桌面应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

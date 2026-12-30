@@ -1,6 +1,6 @@
 # harrrshall/barunlm-35m
 
-⭐ 76 · Python · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/harrrshall/barunlm-35m) · [官网](https://huggingface.co/harrrshall/BarunLM-35M) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **35M 参数小型基座语言模型，5.7B token 预训练**
 
@@ -11,7 +11,7 @@ BarunLM-35M 是一个 35,072,768 参数的基座语言模型，在 5.7B token �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

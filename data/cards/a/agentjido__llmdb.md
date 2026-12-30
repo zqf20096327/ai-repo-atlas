@@ -1,6 +1,6 @@
 # agentjido/llmdb
 
-⭐ 69 · Elixir · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/agentjido/llmdb) · [官网](https://llmcatalog.dev) · 组织维护
+⭐ 69 · Elixir · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/agentjido/llmdb) · [官网](https://llmcatalog.dev) · 组织维护
 
 **给开发者的 LLM 模型元数据目录库：按能力检索模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "agentjido/llmdb 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-10", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-24", "2026-12-30"]
     y-axis "stars" 65 --> 70
     line [66, 67, 68, 69, 69]
 ```
 
-2026-11-30 66 → 2026-12-29 69（+3）
+2026-12-01 66 → 2026-12-30 69（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # MarkMoHR/Awesome-Image-Colorization
 
-⭐ 1,165 · 推送 2026-12-24 · [GitHub](https://github.com/MarkMoHR/Awesome-Image-Colorization) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向研究者收录深度学习图像/视频上色论文与代码的清单**
 

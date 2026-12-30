@@ -1,6 +1,6 @@
 # sandraschi/qcad-mcp
 
-⭐ 21 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sandraschi/qcad-mcp) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sandraschi/qcad-mcp) · 个人维护
 
 **让 AI 助手通过 MCP 工具操作建筑 CAD 文件的本地服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sandraschi/qcad-mcp 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-30"]
     y-axis "stars" 17 --> 22
     line [18, 19, 20, 21, 21]
 ```
 
-2026-11-30 18 → 2026-12-29 21（+3）
+2026-12-01 18 → 2026-12-30 21（+3）
 
 
 ---

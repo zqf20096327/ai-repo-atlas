@@ -1,6 +1,6 @@
 # artlite-project/artlite
 
-⭐ 43 · Python · LGPL-2.1 · 推送 2026-12-27 · [GitHub](https://github.com/artlite-project/artlite) · [官网](https://artlite-project.github.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 AMD Ryzen AI NPU 上运行 LLM/视觉/语音模型并提供 API 服务的推理引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | LGPL-2.1 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

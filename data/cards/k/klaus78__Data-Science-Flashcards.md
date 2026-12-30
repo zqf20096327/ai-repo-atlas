@@ -1,6 +1,6 @@
 # klaus78/Data-Science-Flashcards
 
-⭐ 34 · CSS · MIT · 推送 2026-06-24 · [GitHub](https://github.com/klaus78/Data-Science-Flashcards) · [官网](https://klaus78.github.io/Data-Science-Flashcards/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **数据科学与机器学习知识闪卡集合，助学习者自测扩展知识**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

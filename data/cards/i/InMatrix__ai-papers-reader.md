@@ -1,6 +1,6 @@
 # InMatrix/ai-papers-reader
 
-⭐ 33 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/InMatrix/ai-papers-reader) · [官网](https://ai-papers-reader.taodong.net/) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/InMatrix/ai-papers-reader) · [官网](https://ai-papers-reader.taodong.net/) · 个人维护
 
 **为研究者生成每周 AI 论文个性化摘要的 agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "InMatrix/ai-papers-reader 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-30"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-11-30 32 → 2026-12-29 33（+1）
+2026-12-01 32 → 2026-12-30 33（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # hajdu-patrik/peppycut
 
-⭐ 121 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/hajdu-patrik/peppycut) · [官网](https://peppycut.vercel.app) · 个人维护
+⭐ 125 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/hajdu-patrik/peppycut) · [官网](https://peppycut.vercel.app) · 个人维护
 
 **本地 AI 视频切片工具：长视频自动产出 9:16 竖屏带字幕短片**
 
@@ -47,12 +47,12 @@ Peppycut 是在本机运行的开源 AI 视频切片工具，输入长视频、�
 ```mermaid
 xychart-beta
     title "hajdu-patrik/peppycut 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 120 --> 122
-    line [121, 121]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 120 --> 126
+    line [121, 125]
 ```
 
-2026-12-28 121 → 2026-12-29 121（+0）
+2026-12-28 121 → 2026-12-30 125（+4）
 
 
 ---

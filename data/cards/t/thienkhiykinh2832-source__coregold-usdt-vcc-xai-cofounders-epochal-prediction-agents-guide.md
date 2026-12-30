@@ -1,6 +1,6 @@
 # thienkhiykinh2832-source/coregold-usdt-vcc-xai-cofounders-epochal-prediction-agents-guide
 
-⭐ 102 · 推送 2026-11-25 · [GitHub](https://github.com/thienkhiykinh2832-source/coregold-usdt-vcc-xai-cofounders-epochal-prediction-agents-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 107 · 推送 2026-11-25 · [GitHub](https://github.com/thienkhiykinh2832-source/coregold-usdt-vcc-xai-cofounders-epochal-prediction-agents-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **借 AI 资讯推广 CoreGold 虚拟卡开卡绑定的中文教程**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "thienkhiykinh2832-source/coregold-usdt-vcc-xai-cofounders-epochal-prediction-agents-guide 星数(近 14 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-30"]
     y-axis "stars" 46 --> 124
-    line [52, 68, 95, 105, 111, 114, 117, 118, 116, 113, 112, 103, 102, 102]
+    line [52, 68, 95, 105, 111, 114, 117, 118, 116, 113, 112, 103, 102, 107]
 ```
 
-2026-11-30 52 → 2026-12-29 102（+50）
+2026-12-01 52 → 2026-12-30 107（+55）
 
 
 ---

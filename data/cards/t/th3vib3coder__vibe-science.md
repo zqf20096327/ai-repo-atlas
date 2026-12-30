@@ -1,6 +1,6 @@
 # th3vib3coder/vibe-science
 
-⭐ 17 · JavaScript · Apache-2.0 · 推送 2026-08-19 · [GitHub](https://github.com/th3vib3coder/vibe-science) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Claude Code 的科研完整性运行时：对抗式审查与质量门**
 
@@ -11,7 +11,7 @@ Vibe Science 是构建在 Claude Code 之上的研究运行时插件系统，分
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

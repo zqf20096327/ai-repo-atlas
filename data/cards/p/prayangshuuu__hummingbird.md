@@ -1,6 +1,6 @@
 # prayangshuuu/hummingbird
 
-⭐ 72 · C · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/prayangshuuu/hummingbird) · 个人维护
+⭐ 73 · C · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/prayangshuuu/hummingbird) · 个人维护
 
 **零依赖 C17 推理运行时：消费级硬件上跑大 MoE 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "prayangshuuu/hummingbird 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 68 --> 73
-    line [69, 70, 71, 72, 71, 72, 72]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 68 --> 74
+    line [69, 70, 71, 72, 71, 72, 73]
 ```
 
-2026-11-30 69 → 2026-12-29 72（+3）
+2026-12-01 69 → 2026-12-30 73（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # gusnion/WaifuStudio
 
-⭐ 154 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/gusnion/WaifuStudio) · [官网](https://www.patreon.com/gusnon) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **动漫创作工作室：本地/私有云 GPU 生成图像、角色、音视频**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

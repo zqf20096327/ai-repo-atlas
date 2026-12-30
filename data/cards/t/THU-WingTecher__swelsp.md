@@ -1,6 +1,6 @@
 # THU-WingTecher/swelsp
 
-⭐ 23 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/THU-WingTecher/swelsp) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/THU-WingTecher/swelsp) · 组织维护
 
 **给 Claude Code 等编码 agent 提供 LSP 语义代码导航工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "THU-WingTecher/swelsp 星数(近 7 点)"
-    x-axis ["2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 1 --> 25
-    line [3, 19, 20, 21, 22, 23, 23]
+    x-axis ["2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 1 --> 26
+    line [3, 19, 20, 21, 22, 23, 24]
 ```
 
-2026-12-20 3 → 2026-12-29 23（+20）
+2026-12-20 3 → 2026-12-30 24（+21）
 
 
 ---

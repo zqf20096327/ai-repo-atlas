@@ -1,6 +1,6 @@
 # swarm-agent/swarm
 
-⭐ 12 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/swarm-agent/swarm) · [官网](https://swarmagent.dev) · 组织维护
+⭐ 12 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/swarm-agent/swarm) · [官网](https://swarmagent.dev) · 组织维护
 
 **Linux 自托管的 headless AI agent 平台，托管与调度多类 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "swarm-agent/swarm 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-30"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

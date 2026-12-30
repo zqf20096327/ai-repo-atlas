@@ -1,6 +1,6 @@
 # garfiec/Librechat-Mobile
 
-⭐ 185 · Kotlin · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/garfiec/Librechat-Mobile) · [官网](https://garfiec.com/Librechat-Mobile/) · 个人维护
+⭐ 188 · Kotlin · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/garfiec/Librechat-Mobile) · [官网](https://garfiec.com/Librechat-Mobile/) · 个人维护
 
 **LibreChat 原生 Android/iOS 客户端：手机端访问自建聊天服务**
 
@@ -46,12 +46,12 @@ Switchboard 是 LibreChat 的原生移动客户端，基于 Kotlin Multiplatform
 ```mermaid
 xychart-beta
     title "garfiec/Librechat-Mobile 星数(近 13 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 168 --> 186
-    line [169, 170, 171, 173, 175, 178, 179, 180, 181, 183, 184, 185, 185]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 168 --> 189
+    line [169, 170, 171, 173, 175, 178, 179, 180, 181, 183, 184, 185, 188]
 ```
 
-2026-11-30 169 → 2026-12-29 185（+16）
+2026-12-01 169 → 2026-12-30 188（+19）
 
 
 ---

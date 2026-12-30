@@ -1,6 +1,6 @@
 # Qovery/qovery-skills
 
-⭐ 16 · Shell · 推送 2026-12-04 · [GitHub](https://github.com/Qovery/qovery-skills) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Qovery K8s 部署 AI agent 技能包（13 个，兼容 SKILL.md）**
 

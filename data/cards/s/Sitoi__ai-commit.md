@@ -1,6 +1,6 @@
 # Sitoi/ai-commit
 
-⭐ 162 · TypeScript · MIT · 推送 2026-05-05 · [GitHub](https://github.com/Sitoi/ai-commit) · [官网](https://marketplace.visualstudio.com/items?itemName=Sitoi.ai-commit) · 个人维护 · 中文 README
+⭐ 163 · TypeScript · MIT · 推送 2026-05-05 · [GitHub](https://github.com/Sitoi/ai-commit) · [官网](https://marketplace.visualstudio.com/items?itemName=Sitoi.ai-commit) · 个人维护 · 中文 README
 
 **VSCode 扩展：用 LLM API 生成符合规范的 Git 提交信息**
 
@@ -46,12 +46,12 @@ AI Commit 是一个 VSCode 扩展，读取暂存区 git diff，调用 OpenAI / A
 ```mermaid
 xychart-beta
     title "Sitoi/ai-commit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 161 --> 163
-    line [162, 162]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 161 --> 164
+    line [162, 163]
 ```
 
-2026-11-30 162 → 2026-12-29 162（+0）
+2026-12-01 162 → 2026-12-30 163（+1）
 
 
 ---

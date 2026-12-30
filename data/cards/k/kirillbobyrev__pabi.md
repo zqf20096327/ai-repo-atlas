@@ -1,6 +1,6 @@
 # kirillbobyrev/pabi
 
-⭐ 12 · Rust · GPL-3.0 · 推送 2026-07-21 · [GitHub](https://github.com/kirillbobyrev/pabi) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Rust 编写的 MCTS 国际象棋引擎（开发中）**
 
@@ -11,7 +11,7 @@ Pabi 是一个用 Rust 编写的国际象棋引擎，受 lc0 与 KataGo 等 Ches
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

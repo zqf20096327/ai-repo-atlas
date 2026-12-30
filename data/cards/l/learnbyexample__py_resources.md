@@ -1,6 +1,6 @@
 # learnbyexample/py_resources
 
-⭐ 182 · CC0-1.0 · 推送 2026-10-02 · [GitHub](https://github.com/learnbyexample/py_resources) · [官网](https://learnbyexample.github.io/py_resources/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向所有人的 Python 学习资源策展清单**
 
@@ -11,7 +11,7 @@ learnbyexample 维护的 Python 学习资源合集，以 mdBook 生成的网页�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

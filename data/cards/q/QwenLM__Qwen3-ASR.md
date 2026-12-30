@@ -1,6 +1,6 @@
 # QwenLM/Qwen3-ASR
 
-⭐ 4,078 · Python · Apache-2.0 · 推送 2026-06-26 · [GitHub](https://github.com/QwenLM/Qwen3-ASR) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **阿里 Qwen 团队的开源多语言语音识别模型系列（ASR + 强制对齐）**
 
@@ -11,7 +11,7 @@ Qwen3-ASR 系列包含 1.7B/0.6B 两个语音识别模型，支持 52 种语言�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

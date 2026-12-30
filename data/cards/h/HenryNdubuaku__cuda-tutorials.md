@@ -1,6 +1,6 @@
 # HenryNdubuaku/cuda-tutorials
 
-⭐ 241 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/HenryNdubuaku/cuda-tutorials) · [官网](https://henryndubuaku.github.io/intelligent-systems-compendium/chapter%2019%20-%20CUDA%20and%20GPU%20programming/05.%20CUDA%20tutorials%20-%20vectors%20and%20statistics/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **CUDA C++ 教程集：已迁入智能系统手册第 19 章**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

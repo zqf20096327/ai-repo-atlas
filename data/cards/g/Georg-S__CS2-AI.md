@@ -1,6 +1,6 @@
 # Georg-S/CS2-AI
 
-⭐ 54 · C++ · BSD-3-Clause · 推送 2026-08-01 · [GitHub](https://github.com/Georg-S/CS2-AI) · 个人维护
+⭐ 55 · C++ · BSD-3-Clause · 推送 2026-08-01 · [GitHub](https://github.com/Georg-S/CS2-AI) · 个人维护
 
 **CS2 外部 AI 辅助工具：自瞄、扳机与自动移动**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "Georg-S/CS2-AI 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
-    y-axis "stars" 52 --> 55
-    line [53, 54, 54]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-30"]
+    y-axis "stars" 52 --> 56
+    line [53, 54, 55]
 ```
 
-2026-11-30 53 → 2026-12-29 54（+1）
+2026-12-01 53 → 2026-12-30 55（+2）
 
 
 ---

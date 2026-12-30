@@ -1,6 +1,6 @@
 # 1picassoai/orochi
 
-⭐ 29 · C++ · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/1picassoai/orochi) · [官网](https://orochi.juvina.ai) · 个人维护 · 中文 README
+⭐ 44 · C++ · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/1picassoai/orochi) · [官网](https://orochi.juvina.ai) · 个人维护 · 中文 README
 
 **消费级 8-16 GB GPU 上运行 30B/35B LLM 的 C++17 Vulkan 推理引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "1picassoai/orochi 星数(近 10 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 31
-    line [5, 13, 15, 20, 23, 24, 25, 26, 29, 29]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 47
+    line [5, 13, 15, 20, 23, 24, 25, 26, 29, 44]
 ```
 
-2026-12-18 5 → 2026-12-29 29（+24）
+2026-12-18 5 → 2026-12-30 44（+39）
 
 
 ---

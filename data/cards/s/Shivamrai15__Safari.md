@@ -1,6 +1,6 @@
 # Shivamrai15/Safari
 
-⭐ 25 · TypeScript · 推送 2026-09-25 · [GitHub](https://github.com/Shivamrai15/Safari) · [官网](https://safari-music.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **开源音乐流媒体应用：播放歌单与好友共听**
 

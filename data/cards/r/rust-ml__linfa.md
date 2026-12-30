@@ -1,6 +1,6 @@
 # rust-ml/linfa
 
-⭐ 4,794 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/rust-ml/linfa) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Rust 机器学习工具箱：提供经典 ML 算法与预处理**
 
@@ -11,7 +11,7 @@ linfa 是以 Rust 编写的机器学习框架，目标是为构建 ML 应用提�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

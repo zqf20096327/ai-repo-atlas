@@ -1,6 +1,6 @@
 # cgao-comp/C3N
 
-⭐ 19 · Python · 推送 2026-02-22 · [GitHub](https://github.com/cgao-comp/C3N) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **多模态假新闻检测论文代码：利用跨模态内容相关性**
 

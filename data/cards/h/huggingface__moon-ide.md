@@ -1,6 +1,6 @@
 # huggingface/moon-ide
 
-⭐ 11 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/huggingface/moon-ide) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向团队的定制 IDE，Rust 核心内置编码 Agent 与容器化工作区**
 
@@ -11,7 +11,7 @@ Hugging Face moon 团队自研的桌面 IDE：Tauri 2（Rust 后端 + Web UI）+
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

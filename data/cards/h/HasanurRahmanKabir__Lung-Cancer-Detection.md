@@ -1,6 +1,6 @@
 # HasanurRahmanKabir/Lung-Cancer-Detection
 
-⭐ 11 · Jupyter Notebook · 推送 2026-01-24 · [GitHub](https://github.com/HasanurRahmanKabir/Lung-Cancer-Detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于调查健康数据的肺癌风险机器学习预测研究项目**
 

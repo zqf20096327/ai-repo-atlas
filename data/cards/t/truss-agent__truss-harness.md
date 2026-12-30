@@ -47,12 +47,12 @@ Truss 是一个本地优先、provider 中立的编码 Agent 平台，通过统�
 ```mermaid
 xychart-beta
     title "truss-agent/truss-harness 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ilkertoklu/foreman
 
-⭐ 3 · Ruby · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ilkertoklu/foreman) · 个人维护
+⭐ 3 · Ruby · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ilkertoklu/foreman) · 个人维护
 
 **给团队的 AI 代理聊天：代理自主执行工具，变更需人工批准**
 
@@ -46,12 +46,12 @@ Foreman 是一个团队聊天应用，AI 代理在其中自主使用团队工具
 ```mermaid
 xychart-beta
     title "ilkertoklu/foreman 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-26 3 → 2026-12-29 3（+0）
+2026-12-26 3 → 2026-12-30 3（+0）
 
 
 ---

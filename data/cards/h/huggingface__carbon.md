@@ -1,6 +1,6 @@
 # huggingface/carbon
 
-⭐ 270 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/huggingface/carbon) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Hugging Face 的基因组基础模型及训练评测工具库**
 
@@ -11,7 +11,7 @@ Hugging Face 发布的基因组基础模型集合，包含 Carbon-500M/3B/8B 与
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

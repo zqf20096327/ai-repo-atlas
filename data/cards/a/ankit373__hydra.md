@@ -1,6 +1,6 @@
 # ankit373/hydra
 
-⭐ 13 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ankit373/hydra) · [官网](https://hydra.uvansa.com/) · 个人维护
+⭐ 13 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ankit373/hydra) · [官网](https://hydra.uvansa.com/) · 个人维护
 
 **开发者的本地模型路由与答案校验控制平面**
 
@@ -46,12 +46,12 @@ Hydra 是一个终端 CLI（hyctl）与桌面应用形式的 AI 路由控制平�
 ```mermaid
 xychart-beta
     title "ankit373/hydra 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-30"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-30 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # theRizwan/community-claude-code
 
-⭐ 50 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/theRizwan/community-claude-code) · 个人维护
+⭐ 50 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/theRizwan/community-claude-code) · 个人维护
 
 **连接编码 agent 与任意 OpenAI 兼容模型的本地代理网关**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "theRizwan/community-claude-code 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-16", "2026-12-30"]
     y-axis "stars" 47 --> 51
     line [48, 49, 50, 50]
 ```
 
-2026-11-30 48 → 2026-12-29 50（+2）
+2026-12-01 48 → 2026-12-30 50（+2）
 
 
 ---

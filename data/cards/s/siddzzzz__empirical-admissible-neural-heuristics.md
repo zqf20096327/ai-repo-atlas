@@ -1,6 +1,6 @@
 # siddzzzz/empirical-admissible-neural-heuristics
 
-⭐ 25 · Python · 推送 2026-07-30 · [GitHub](https://github.com/siddzzzz/empirical-admissible-neural-heuristics) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **学习可采纳神经启发式以引导最优 A* 搜索的研究框架**
 

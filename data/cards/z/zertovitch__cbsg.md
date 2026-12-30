@@ -1,6 +1,6 @@
 # zertovitch/cbsg
 
-⭐ 17 · Ada · 推送 2026-06-28 · [GitHub](https://github.com/zertovitch/cbsg) · [官网](https://tinyurl.com/y3d6wyd6) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Ada 编写的随机企业黑话生成器**
 

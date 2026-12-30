@@ -1,6 +1,6 @@
 # lidambrunel309-ship-it/coregold-usdt-vcc-cloudflare-namecheap-domains-ecommerce-ads-beginner-guide
 
-⭐ 33 · 推送 2026-12-18 · [GitHub](https://github.com/lidambrunel309-ship-it/coregold-usdt-vcc-cloudflare-namecheap-domains-ecommerce-ads-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 48 · 推送 2026-12-18 · [GitHub](https://github.com/lidambrunel309-ship-it/coregold-usdt-vcc-cloudflare-namecheap-domains-ecommerce-ads-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **用 CoreGold 虚拟卡分卡支付域名、AI 订阅与广告账单的新手教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lidambrunel309-ship-it/coregold-usdt-vcc-cloudflare-namecheap-domains-ecommerce-ads-beginner-guide 星数(近 6 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 2 --> 35
-    line [4, 14, 20, 32, 33, 33]
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 0 --> 52
+    line [4, 14, 20, 32, 33, 48]
 ```
 
-2026-12-19 4 → 2026-12-29 33（+29）
+2026-12-19 4 → 2026-12-30 48（+44）
 
 
 ---

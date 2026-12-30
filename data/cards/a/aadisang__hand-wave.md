@@ -1,6 +1,6 @@
 # aadisang/hand-wave
 
-⭐ 23 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/aadisang/hand-wave) · [官网](https://handwave.sh) · 个人维护
+⭐ 23 · Swift · MIT · 推送 2026-12-29 · [GitHub](https://github.com/aadisang/hand-wave) · [官网](https://handwave.sh) · 个人维护
 
 **把手语拼打识别为语音的智能眼镜移动应用**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "aadisang/hand-wave 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-30 23（+0）
 
 
 ---

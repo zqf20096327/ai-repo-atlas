@@ -1,6 +1,6 @@
 # NVIDIA/model-distillation-finetuning-recipes
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/NVIDIA/model-distillation-finetuning-recipes) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LoRA 微调与知识蒸馏的 PyTorch 参考配方，面向 GPU 训练者**
 
@@ -11,7 +11,7 @@ NVIDIA 提供的研究型训练代码库：以紧凑的显式训练循环实现 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

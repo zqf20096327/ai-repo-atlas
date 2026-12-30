@@ -1,6 +1,6 @@
 # hyperai/triton-cn
 
-⭐ 131 · TypeScript · MIT · 推送 2026-03-05 · [GitHub](https://github.com/hyperai/triton-cn) · [官网](https://triton.hyper.ai) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Triton 中文文档翻译项目：GPU 内核编程语言的学习资料**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

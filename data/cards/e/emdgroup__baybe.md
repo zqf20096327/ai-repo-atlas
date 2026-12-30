@@ -1,6 +1,6 @@
 # emdgroup/baybe
 
-⭐ 546 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/emdgroup/baybe) · [官网](https://emdgroup.github.io/baybe/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **科研与工程人员的贝叶斯实验设计（DOE）工具箱**
 
@@ -11,7 +11,7 @@ BayBE 是一个用于贝叶斯实验设计（Design of Experiments）的 Python 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

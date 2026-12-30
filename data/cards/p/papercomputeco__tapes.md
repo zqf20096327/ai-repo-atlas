@@ -1,6 +1,6 @@
 # papercomputeco/tapes
 
-⭐ 347 · Go · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/papercomputeco/tapes) · [官网](https://tapes.dev) · 组织维护
+⭐ 348 · Go · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/papercomputeco/tapes) · [官网](https://tapes.dev) · 组织维护
 
 **面向开发者的 agent 遥测系统：持久化采集 LLM 会话并派生会话/追踪/ spans**
 
@@ -46,12 +46,12 @@ tapes 是一个 Agentic 遥测系统，面向需要留存和查询 agent 工作�
 ```mermaid
 xychart-beta
     title "papercomputeco/tapes 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 343 --> 348
-    line [344, 345, 346, 347, 347]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 343 --> 349
+    line [344, 345, 346, 347, 348]
 ```
 
-2026-11-30 344 → 2026-12-29 347（+3）
+2026-12-01 344 → 2026-12-30 348（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # icon-lab/MedTrim
 
-⭐ 16 · Python · MIT · 推送 2026-03-27 · [GitHub](https://github.com/icon-lab/MedTrim) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **医学影像-报告视觉语言模型对齐的官方 PyTorch 实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

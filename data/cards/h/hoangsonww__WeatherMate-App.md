@@ -1,6 +1,6 @@
 # hoangsonww/WeatherMate-App
 
-⭐ 28 · Java · MIT · 推送 2026-09-27 · [GitHub](https://github.com/hoangsonww/WeatherMate-App) · [官网](https://the-weathermate.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **查询任意地点天气、空气质量与预报的 Web 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

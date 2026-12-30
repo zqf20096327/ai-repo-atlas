@@ -1,6 +1,6 @@
 # aws-samples/amazon-bedrock-samples
 
-⭐ 1,545 · Jupyter Notebook · MIT-0 · 推送 2026-12-18 · [GitHub](https://github.com/aws-samples/amazon-bedrock-samples) · [官网](https://aws.amazon.com/bedrock/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Amazon Bedrock 官方示例代码集：帮助用户上手基础模型**
 
@@ -11,7 +11,7 @@ AWS 官方维护的 Amazon Bedrock 示例仓库：提供覆盖各可用基础模
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT-0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

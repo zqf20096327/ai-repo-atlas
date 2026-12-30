@@ -1,6 +1,6 @@
 # JimmyWangJimmy/claude-code-source-analysis
 
-⭐ 17 · 推送 2026-12-23 · [GitHub](https://github.com/JimmyWangJimmy/claude-code-source-analysis) · [官网](https://jimmywangjimmy.github.io/claude-code-source-analysis/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **解析 Claude Code 泄露源码的中文架构分析手册**
 

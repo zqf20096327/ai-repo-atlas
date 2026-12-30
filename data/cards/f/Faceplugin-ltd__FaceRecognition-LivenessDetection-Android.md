@@ -1,6 +1,6 @@
 # Faceplugin-ltd/FaceRecognition-LivenessDetection-Android
 
-⭐ 476 · Kotlin · 推送 2026-12-22 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-Android) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Android 端侧人脸识别与活体检测 SDK，面向 eKYC/身份验证**
 

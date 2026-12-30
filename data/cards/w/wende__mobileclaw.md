@@ -1,6 +1,6 @@
 # wende/mobileclaw
 
-⭐ 22 · TypeScript · 推送 2026-07-15 · [GitHub](https://github.com/wende/mobileclaw) · [官网](https://mobileclaw.vercel.app?demo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **移动优先的 OpenClaw/LM Studio 聊天界面（PWA）**
 

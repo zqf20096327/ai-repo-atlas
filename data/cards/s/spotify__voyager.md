@@ -1,6 +1,6 @@
 # spotify/voyager
 
-⭐ 1,618 · C++ · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/spotify/voyager) · [官网](https://spotify.github.io/voyager/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Python/Java 内存向量近似最近邻搜索库**
 
@@ -11,7 +11,7 @@ Spotify 开源的近似最近邻搜索库，对内存中的向量集合执行 HN
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

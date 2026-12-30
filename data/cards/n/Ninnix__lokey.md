@@ -1,6 +1,6 @@
 # Ninnix/lokey
 
-⭐ 13 · Kotlin · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Ninnix/lokey) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 AI 驱动的 Android 原生键盘：离线预测/听写/翻译**
 
@@ -11,7 +11,7 @@ Lokey 是一个 Android 原生键盘应用（Kotlin + Android Canvas，C11 桥�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

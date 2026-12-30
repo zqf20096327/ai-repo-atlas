@@ -1,6 +1,6 @@
 # elkimek/get-based
 
-⭐ 172 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/elkimek/get-based) · [官网](https://getbased.health) · 个人维护
+⭐ 173 · TypeScript · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/elkimek/get-based) · [官网](https://getbased.health) · 个人维护
 
 **本地优先的个人健康数据仪表盘，可选 AI 分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "elkimek/get-based 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-09", "2026-12-15", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 168 --> 173
-    line [170, 169, 170, 171, 172, 172]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-15", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 168 --> 174
+    line [170, 169, 170, 171, 172, 173]
 ```
 
-2026-11-30 170 → 2026-12-29 172（+2）
+2026-12-01 170 → 2026-12-30 173（+3）
 
 
 ---

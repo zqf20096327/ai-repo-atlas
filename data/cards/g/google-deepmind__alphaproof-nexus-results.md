@@ -1,6 +1,6 @@
 # google-deepmind/alphaproof-nexus-results
 
-⭐ 342 · Lean · Apache-2.0 · 推送 2026-07-21 · [GitHub](https://github.com/google-deepmind/alphaproof-nexus-results) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AlphaProof Nexus 论文产出的 Lean 形式化证明与自然语言证明结果集**
 
@@ -11,7 +11,7 @@ Google DeepMind 发布的证明数据仓库：收录 AlphaProof Nexus 成功发�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

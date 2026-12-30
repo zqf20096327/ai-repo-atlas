@@ -1,6 +1,6 @@
 # dialogue-evaluation/RuSentNE-evaluation
 
-⭐ 11 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/dialogue-evaluation/RuSentNE-evaluation) · [官网](https://www.dialog-21.ru/media/5896/golubevaplusetal118.pdf) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **俄语新闻实体级情感分析竞赛（RuSentNE-2023）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

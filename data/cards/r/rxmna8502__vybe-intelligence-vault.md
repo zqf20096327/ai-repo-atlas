@@ -1,6 +1,6 @@
 # rxmna8502/vybe-intelligence-vault
 
-⭐ 27 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rxmna8502/vybe-intelligence-vault) · [官网](https://rxmna8502.github.io/vybe-intelligence-vault/) · 个人维护
+⭐ 27 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/rxmna8502/vybe-intelligence-vault) · [官网](https://rxmna8502.github.io/vybe-intelligence-vault/) · 个人维护
 
 **AI 工程知识的自更新索引库：给开发者提供经验证的 agent/RAG/MCP 资源**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rxmna8502/vybe-intelligence-vault 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-15", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-15", "2026-12-25", "2026-12-30"]
     y-axis "stars" 22 --> 28
     line [23, 25, 26, 27, 27]
 ```
 
-2026-11-30 23 → 2026-12-29 27（+4）
+2026-12-01 23 → 2026-12-30 27（+4）
 
 
 ---

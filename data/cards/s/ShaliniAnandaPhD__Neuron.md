@@ -1,6 +1,6 @@
 # ShaliniAnandaPhD/Neuron
 
-⭐ 26 · Python · NOASSERTION · 推送 2026-10-22 · [GitHub](https://github.com/ShaliniAnandaPhD/Neuron) · [官网](https://www.notion.so/shalini-ananda-phd/Neuron-A-Journey-Through-Modular-Intelligence-1f7c18ea2aa18081a07ce75683eec80b) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向研究的多智能体编排框架：以电路结构构建与监控 agent 系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

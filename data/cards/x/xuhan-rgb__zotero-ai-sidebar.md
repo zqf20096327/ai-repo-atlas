@@ -1,6 +1,6 @@
 # xuhan-rgb/zotero-ai-sidebar
 
-⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/xuhan-rgb/zotero-ai-sidebar) · 个人维护 · 中文 README
+⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/xuhan-rgb/zotero-ai-sidebar) · 个人维护 · 中文 README
 
 **Zotero 7–10 内的 AI 科研侧边栏插件，边读边问边译**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xuhan-rgb/zotero-ai-sidebar 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-30 36 → 2026-12-29 36（+0）
+2026-12-01 36 → 2026-12-30 36（+0）
 
 
 ---

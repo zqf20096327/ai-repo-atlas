@@ -1,6 +1,6 @@
 # lfnovo/esperanto
 
-⭐ 231 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lfnovo/esperanto) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发者的多供应商 LLM/嵌入/TTS 统一 Python 接口**
 
@@ -11,7 +11,7 @@ Python 库，为 15+ 模型供应商（LLM、Embedding、Reranking、语音转�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

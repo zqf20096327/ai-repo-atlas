@@ -1,6 +1,6 @@
 # thejanu-dileepa/wifi-human-detector-esp32
 
-⭐ 13 · Python · 推送 2026-10-04 · [GitHub](https://github.com/thejanu-dileepa/wifi-human-detector-esp32) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Wi-Fi CSI 在 ESP32-S3 上做人体存在与活动检测的开源项目**
 

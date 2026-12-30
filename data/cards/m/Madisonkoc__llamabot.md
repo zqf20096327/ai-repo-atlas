@@ -1,6 +1,6 @@
 # Madisonkoc/llamabot
 
-⭐ 439 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Madisonkoc/llamabot) · [官网](https://madisonkoc.github.io/llamabot/) · 个人维护
+⭐ 504 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Madisonkoc/llamabot) · [官网](https://madisonkoc.github.io/llamabot/) · 个人维护
 
 **Windows 桌面应用：把聊天消息路由到本地大模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Madisonkoc/llamabot 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 5 --> 478
-    line [44, 185, 264, 377, 439, 439]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 0 --> 550
+    line [44, 185, 264, 377, 439, 504]
 ```
 
-2026-12-24 44 → 2026-12-29 439（+395）
+2026-12-24 44 → 2026-12-30 504（+460）
 
 
 ---

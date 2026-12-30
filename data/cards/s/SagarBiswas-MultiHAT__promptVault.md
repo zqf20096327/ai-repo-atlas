@@ -1,6 +1,6 @@
 # SagarBiswas-MultiHAT/promptVault
 
-⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/SagarBiswas-MultiHAT/promptVault) · [官网](https://promptvault.multihat.dev/) · 个人维护
+⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/SagarBiswas-MultiHAT/promptVault) · [官网](https://promptvault.multihat.dev/) · 个人维护
 
 **离线加密的 AI 提示词管理库，供 AI 用户保存与优化 prompt**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SagarBiswas-MultiHAT/promptVault 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-30 36（+1）
 
 
 ---

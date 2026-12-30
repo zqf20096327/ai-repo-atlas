@@ -1,6 +1,6 @@
 # haghish/shapley
 
-⭐ 18 · R · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/haghish/shapley) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 包：为多模型与集成学习计算加权 SHAP 特征重要性**
 
@@ -11,7 +11,7 @@ shapley 是一个 R 包，计算 WMSHAP（加权平均 SHAP 值）及其 95% 置
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

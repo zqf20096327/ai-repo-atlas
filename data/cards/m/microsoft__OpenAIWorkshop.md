@@ -1,6 +1,6 @@
 # microsoft/OpenAIWorkshop
 
-⭐ 903 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/OpenAIWorkshop) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **微软官方 AI Agent 工作坊：基于 Azure 的智能体方案教学材料**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

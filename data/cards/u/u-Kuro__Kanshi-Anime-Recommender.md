@@ -1,6 +1,6 @@
 # u-Kuro/Kanshi-Anime-Recommender
 
-⭐ 41 · Svelte · 推送 2026-12-22 · [GitHub](https://github.com/u-Kuro/Kanshi-Anime-Recommender) · [官网](https://kanshi-alpha.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向动漫画轻小说爱好者的个性化推荐系统（网页与安卓应用）**
 

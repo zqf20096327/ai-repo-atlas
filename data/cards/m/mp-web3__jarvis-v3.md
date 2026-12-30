@@ -1,6 +1,6 @@
 # mp-web3/jarvis-v3
 
-⭐ 36 · Python · 推送 2026-03-24 · [GitHub](https://github.com/mp-web3/jarvis-v3) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Apple Silicon 本地语音界面：用说话方式操作 Claude Code**
 

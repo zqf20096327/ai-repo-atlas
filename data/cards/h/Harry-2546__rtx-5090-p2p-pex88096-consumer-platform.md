@@ -1,6 +1,6 @@
 # Harry-2546/rtx-5090-p2p-pex88096-consumer-platform
 
-⭐ 19 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Harry-2546/rtx-5090-p2p-pex88096-consumer-platform) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **消费级主板上 4×RTX 5090 P2P 推理机的完整工程记录**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-24g` | |

@@ -1,6 +1,6 @@
 # giuliocsr/better-prompt
 
-⭐ 14 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/giuliocsr/better-prompt) · 个人维护
+⭐ 15 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/giuliocsr/better-prompt) · 个人维护
 
 **Claude Code 技能：把粗略提示词改写为带验证的规格并执行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "giuliocsr/better-prompt 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-17", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 12 --> 15
-    line [14, 13, 14, 14]
+    x-axis ["2026-12-10", "2026-12-17", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 12 --> 16
+    line [14, 13, 14, 15]
 ```
 
-2026-12-10 14 → 2026-12-29 14（+0）
+2026-12-10 14 → 2026-12-30 15（+1）
 
 
 ---

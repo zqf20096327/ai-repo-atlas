@@ -1,6 +1,6 @@
 # holasoymalva/my-little-office
 
-⭐ 12 · TypeScript · 推送 2026-08-30 · [GitHub](https://github.com/holasoymalva/my-little-office) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **像素风办公室界面，编排 AI 编码代理完成真实开发任务**
 

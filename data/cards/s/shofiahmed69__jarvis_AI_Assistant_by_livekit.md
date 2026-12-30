@@ -1,6 +1,6 @@
 # shofiahmed69/jarvis_AI_Assistant_by_livekit
 
-⭐ 13 · Python · 推送 2026-02-08 · [GitHub](https://github.com/shofiahmed69/jarvis_AI_Assistant_by_livekit) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 LiveKit 的实时语音助手：天气查询与网络搜索**
 

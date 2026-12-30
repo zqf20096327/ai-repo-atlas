@@ -1,6 +1,6 @@
 # robot-agent-exploration/rax
 
-⭐ 473 · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/robot-agent-exploration/rax) · [官网](https://robot-agent-exploration.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让编程 agent 驱动机器人并通过在线探索自我改进的开源框架**
 
@@ -11,7 +11,7 @@ RAX 是一个面向机器人 agent 的开源 harness：以冻结的通用编程 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

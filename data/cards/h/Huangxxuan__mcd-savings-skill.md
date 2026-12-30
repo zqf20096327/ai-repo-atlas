@@ -1,6 +1,6 @@
 # Huangxxuan/mcd-savings-skill
 
-⭐ 10 · JavaScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Huangxxuan/mcd-savings-skill) · [官网](https://huangxxuan.github.io/mcd-savings-skill/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给价格敏感用户的麦当劳点单省钱助手：算最优搭配并领券下单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

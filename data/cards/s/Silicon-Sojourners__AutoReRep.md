@@ -1,6 +1,6 @@
 # Silicon-Sojourners/AutoReRep
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Silicon-Sojourners/AutoReRep) · 组织维护 · 中文 README
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Silicon-Sojourners/AutoReRep) · 组织维护 · 中文 README
 
 **面向科研者的神经表示诊断多智能体框架**
 
@@ -46,12 +46,12 @@ AutoReRep 是用于探索性表示分析、模型机制诊断与证据驱动改�
 ```mermaid
 xychart-beta
     title "Silicon-Sojourners/AutoReRep 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 7]
 ```
 
-2026-12-26 4 → 2026-12-29 5（+1）
+2026-12-26 4 → 2026-12-30 7（+3）
 
 
 ---

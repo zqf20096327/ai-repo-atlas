@@ -1,6 +1,6 @@
 # openagentidentityprotocol/agentidentityprotocol
 
-⭐ 39 · Apache-2.0 · 推送 2026-03-05 · [GitHub](https://github.com/openagentidentityprotocol/agentidentityprotocol) · [官网](https://github.com/openagentidentityprotocol/openagentidentityprotocol#readme) · 个人维护
+⭐ 40 · Apache-2.0 · 推送 2026-03-05 · [GitHub](https://github.com/openagentidentityprotocol/agentidentityprotocol) · [官网](https://github.com/openagentidentityprotocol/openagentidentityprotocol#readme) · 个人维护
 
 **AI agent 的零信任身份与授权协议及 MCP 策略执行代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openagentidentityprotocol/agentidentityprotocol 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 38 --> 41
+    line [39, 40]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-30 40（+1）
 
 
 ---

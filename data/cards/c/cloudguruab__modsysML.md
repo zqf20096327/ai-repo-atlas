@@ -1,6 +1,6 @@
 # cloudguruab/modsysML
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/cloudguruab/modsysML) · 组织维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/cloudguruab/modsysML) · 组织维护
 
 **LLM 输出评测与提示调优的 Python SDK/CLI 框架**
 
@@ -46,12 +46,12 @@ ModsysML（modsys）是开源的模型响应评测工具箱：以 Python SDK 与
 ```mermaid
 xychart-beta
     title "cloudguruab/modsysML 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-30"]
     y-axis "stars" 33 --> 36
     line [35, 34, 34]
 ```
 
-2026-11-30 35 → 2026-12-29 34（-1）
+2026-12-01 35 → 2026-12-30 34（-1）
 
 
 ---

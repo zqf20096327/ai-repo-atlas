@@ -1,6 +1,6 @@
 # CodeandoGuadalajara/dof-rag
 
-⭐ 27 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/CodeandoGuadalajara/dof-rag) · [官网](https://codeandoguadalajara.github.io/dof-rag-website/) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/CodeandoGuadalajara/dof-rag) · [官网](https://codeandoguadalajara.github.io/dof-rag-website/) · 组织维护
 
 **检索增强问答系统：探索墨西哥联邦官方公报 DOF 各期内容**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CodeandoGuadalajara/dof-rag 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-30"]
     y-axis "stars" 24 --> 28
     line [25, 26, 27, 27]
 ```
 
-2026-11-30 25 → 2026-12-29 27（+2）
+2026-12-01 25 → 2026-12-30 27（+2）
 
 
 ---

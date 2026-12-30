@@ -1,6 +1,6 @@
 # kYangLi/DeepH-dock
 
-⭐ 43 · Python · GPL-3.0 · 推送 2026-11-02 · [GitHub](https://github.com/kYangLi/DeepH-dock) · [官网](https://docs.deeph-pack.com/deeph-dock) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **连接 DFT 计算与 DeepH 深度学习方法的接口工具包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

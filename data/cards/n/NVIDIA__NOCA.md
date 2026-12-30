@@ -1,6 +1,6 @@
 # NVIDIA/NOCA
 
-⭐ 13,608 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/NVIDIA/NOCA) · [官网](https://docs.nvidia.com/noca/docs/overview) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向研究者的隔离环境 computer-use agent 实验工具包与 CLI**
 
@@ -11,7 +11,7 @@ NOCA 是面向研究计算机使用（computer use）安全性的实验工具包
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

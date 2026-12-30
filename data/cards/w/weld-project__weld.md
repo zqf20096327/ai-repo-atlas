@@ -1,6 +1,6 @@
 # weld-project/weld
 
-⭐ 3,014 · Rust · BSD-3-Clause · 推送 2026-04-13 · [GitHub](https://github.com/weld-project/weld) · [官网](https://www.weld.rs) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **跨库优化数据分析工作流的语言与运行时**
 
@@ -11,7 +11,7 @@ Weld 是一种语言与运行时，面向数据密集型应用：各库的核心
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

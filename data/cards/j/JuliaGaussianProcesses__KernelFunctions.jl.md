@@ -1,6 +1,6 @@
 # JuliaGaussianProcesses/KernelFunctions.jl
 
-⭐ 277 · Julia · MIT · 推送 2026-12-22 · [GitHub](https://github.com/JuliaGaussianProcesses/KernelFunctions.jl) · [官网](https://juliagaussianprocesses.github.io/KernelFunctions.jl/stable/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Julia 机器学习核函数库：灵活构建与组合各类核函数**
 
@@ -11,7 +11,7 @@ Julia 生态的通用核函数包，提供创建与操作核函数的框架及�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

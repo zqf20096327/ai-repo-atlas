@@ -1,6 +1,6 @@
 # 3dlg-hcvc/multi3drefer
 
-⭐ 99 · Python · MIT · 推送 2026-03-26 · [GitHub](https://github.com/3dlg-hcvc/multi3drefer) · [官网](https://3dlg-hcvc.github.io/multi3drefer/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **3D 视觉定位研究代码：文本描述定位多个 3D 物体**
 
@@ -11,7 +11,7 @@ ICCV 2023 论文 Multi3DRefer 的官方 PyTorch 实现（M3DRef-CLIP）：将自
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

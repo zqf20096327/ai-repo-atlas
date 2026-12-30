@@ -1,6 +1,6 @@
 # nicolay-r/awesome-sentiment-attitude-extraction
 
-⭐ 20 · 推送 2026-03-23 · [GitHub](https://github.com/nicolay-r/awesome-sentiment-attitude-extraction) · [官网](http://nlpprogress.com/russian/sentiment-analysis.html) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **情感态度抽取研究的策展论文/框架清单**
 

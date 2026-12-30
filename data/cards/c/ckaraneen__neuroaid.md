@@ -1,6 +1,6 @@
 # ckaraneen/neuroaid
 
-⭐ 59 · MIT · 推送 2026-11-24 · [GitHub](https://github.com/ckaraneen/neuroaid) · 个人维护
+⭐ 60 · MIT · 推送 2026-11-24 · [GitHub](https://github.com/ckaraneen/neuroaid) · 个人维护
 
 **神经科学与 AI 交叉领域的入门论文与资源清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ckaraneen/neuroaid 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 58 --> 60
-    line [59, 59]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 58 --> 61
+    line [59, 60]
 ```
 
-2026-11-30 59 → 2026-12-29 59（+0）
+2026-12-01 59 → 2026-12-30 60（+1）
 
 
 ---

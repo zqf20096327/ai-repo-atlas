@@ -1,6 +1,6 @@
 # xu-xiang/awesome-top-skills
 
-⭐ 40 · 推送 2026-03-07 · [GitHub](https://github.com/xu-xiang/awesome-top-skills) · [官网](https://oneskill.one) · 个人维护 · 中文 README
+⭐ 41 · 推送 2026-03-07 · [GitHub](https://github.com/xu-xiang/awesome-top-skills) · [官网](https://oneskill.one) · 个人维护 · 中文 README
 
 **AI agent 技能自动策展清单：11,870 条技能按标签分类索引**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xu-xiang/awesome-top-skills 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 36 --> 41
-    line [37, 38, 40, 40]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 36 --> 42
+    line [37, 38, 40, 41]
 ```
 
-2026-11-30 37 → 2026-12-29 40（+3）
+2026-12-01 37 → 2026-12-30 41（+4）
 
 
 ---

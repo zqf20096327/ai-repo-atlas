@@ -1,6 +1,6 @@
 # Fuusio/kide
 
-⭐ 11 · Kotlin · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Fuusio/kide) · [官网](https://fuusio.org) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Kotlin Multiplatform 的严格 MVI 架构库，内置 MCP 服务器供 AI 代理调试**
 
@@ -11,7 +11,7 @@ Kotlin Multiplatform 架构库，提供严格 MVI 表现层（ViewIntent→Actio
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

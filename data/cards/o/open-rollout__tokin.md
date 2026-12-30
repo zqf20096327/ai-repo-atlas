@@ -1,6 +1,6 @@
 # open-rollout/tokin
 
-⭐ 164 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/open-rollout/tokin) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让任意 agent harness 以 token 级会话接入推理引擎**
 
@@ -11,7 +11,7 @@ tokin 是一个位于 agent harness 与推理引擎之间的网关服务：harne
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

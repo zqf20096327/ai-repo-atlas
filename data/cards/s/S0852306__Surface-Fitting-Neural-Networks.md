@@ -1,6 +1,6 @@
 # S0852306/Surface-Fitting-Neural-Networks
 
-⭐ 13 · MATLAB · MIT · 推送 2026-05-20 · [GitHub](https://github.com/S0852306/Surface-Fitting-Neural-Networks) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **纯 MATLAB 实现的 N 维曲面拟合与非线性回归神经网络工具箱**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

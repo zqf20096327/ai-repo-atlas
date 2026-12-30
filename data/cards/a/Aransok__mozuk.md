@@ -1,6 +1,6 @@
 # Aransok/mozuk
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Aransok/mozuk) · [官网](https://aransok.github.io/mozuk/) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Aransok/mozuk) · [官网](https://aransok.github.io/mozuk/) · 个人维护
 
 **给 Claude Code 提供本地离线会话记忆的 MCP 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Aransok/mozuk 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-29 3（+0）
+2026-12-24 3 → 2026-12-30 3（+0）
 
 
 ---

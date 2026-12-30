@@ -1,6 +1,6 @@
 # jinxojin/essencia
 
-⭐ 3 · Kotlin · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/jinxojin/essencia) · 个人维护
+⭐ 5 · Kotlin · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/jinxojin/essencia) · 个人维护
 
 **本地优先 Android 捕获应用：离线 AI 提取摘要与任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jinxojin/essencia 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-28 3 → 2026-12-29 3（+0）
+2026-12-28 3 → 2026-12-30 5（+2）
 
 
 ---

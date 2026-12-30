@@ -1,6 +1,6 @@
 # AIVFI/Video-Depth-Estimation-Rankings-and-Stereo-Video-Conversion-Rankings
 
-⭐ 265 · 推送 2026-12-07 · [GitHub](https://github.com/AIVFI/Video-Depth-Estimation-Rankings-and-Stereo-Video-Conversion-Rankings) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **视频深度估计与立体视频转换模型排名及数据集清单**
 

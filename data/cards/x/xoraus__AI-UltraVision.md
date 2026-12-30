@@ -1,6 +1,6 @@
 # xoraus/AI-UltraVision
 
-⭐ 23 · Jupyter Notebook · MIT · 推送 2026-05-15 · [GitHub](https://github.com/xoraus/AI-UltraVision) · [官网](https://medium.com/datadriveninvestor/using-the-super-resolution-convolutional-neural-network-for-image-restoration-ff1e8420d846) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **SRCNN 图像超分辨率实现：从低分辨率输入重建高清图像**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

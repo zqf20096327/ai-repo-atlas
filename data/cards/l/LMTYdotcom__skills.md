@@ -1,6 +1,6 @@
 # LMTYdotcom/skills
 
-⭐ 92 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/LMTYdotcom/skills) · [官网](https://lmty.com) · 组织维护
+⭐ 94 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/LMTYdotcom/skills) · [官网](https://lmty.com) · 组织维护
 
 **面向 GTM 工作的 AI 助手技能包：战卡、赢单/丢单、定位、定价等**
 
@@ -47,12 +47,12 @@ LMTY 提供的 Agent Skills 插件包，收录 competitive-（市场简报、竞
 ```mermaid
 xychart-beta
     title "LMTYdotcom/skills 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-13", "2026-12-23", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 84 --> 93
-    line [85, 88, 90, 91, 92, 92]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-13", "2026-12-23", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 84 --> 95
+    line [85, 88, 90, 91, 92, 94]
 ```
 
-2026-11-30 85 → 2026-12-29 92（+7）
+2026-12-01 85 → 2026-12-30 94（+9）
 
 
 ---

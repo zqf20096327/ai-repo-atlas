@@ -1,6 +1,6 @@
 # frankzch/ai-news-skill
 
-⭐ 25 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/frankzch/ai-news-skill) · [官网](https://inbrief.info) · 个人维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/frankzch/ai-news-skill) · [官网](https://inbrief.info) · 个人维护 · 中文 README
 
 **编码 Agent 内取 AI 新闻的技能：聚合 370+ 来源生成摘要**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "frankzch/ai-news-skill 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-30 26（+1）
 
 
 ---

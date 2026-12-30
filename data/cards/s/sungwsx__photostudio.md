@@ -1,6 +1,6 @@
 # sungwsx/photostudio
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/sungwsx/photostudio) · [官网](https://github.com/sungwsx/photostudio/releases/latest) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sungwsx/photostudio) · [官网](https://github.com/sungwsx/photostudio/releases/latest) · 个人维护 · 中文 README
 
 **本地离线中文优先的 Photoshop 风格图像编辑器，可被 Agent 调用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sungwsx/photostudio 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-27 3 → 2026-12-29 5（+2）
+2026-12-27 3 → 2026-12-30 5（+2）
 
 
 ---

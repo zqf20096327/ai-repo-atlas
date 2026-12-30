@@ -1,6 +1,6 @@
 # htqin/BiFSMNv2
 
-⭐ 37 · Python · 推送 2026-09-11 · [GitHub](https://github.com/htqin/BiFSMNv2) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **二值神经网络关键词检出模型 BiFSMNv2 的 PyTorch 实现**
 

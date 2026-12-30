@@ -1,6 +1,6 @@
 # lorenzozanizz/rendersynth
 
-⭐ 29 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lorenzozanizz/rendersynth) · [官网](https://lorenzozanizz.github.io/rendersynth/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 CV 开发者用 Blender 无代码生成合成图像数据集**
 
@@ -11,7 +11,7 @@ Blender 扩展，通过程序化随机化与批量渲染生成合成图像数据
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

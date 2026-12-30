@@ -1,6 +1,6 @@
 # syndicalt/pathlight
 
-⭐ 25 · TypeScript · 推送 2026-05-01 · [GitHub](https://github.com/syndicalt/pathlight) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 AI agent 开发者的可视化调试与执行追踪观测平台**
 

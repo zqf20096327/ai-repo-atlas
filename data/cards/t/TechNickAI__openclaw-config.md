@@ -1,6 +1,6 @@
 # TechNickAI/openclaw-config
 
-⭐ 75 · Python · 推送 2026-08-04 · [GitHub](https://github.com/TechNickAI/openclaw-config) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 Claude Code 变成有记忆、技能和自主工作流的个人 AI 配置层**
 

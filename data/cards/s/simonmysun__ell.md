@@ -1,6 +1,6 @@
 # simonmysun/ell
 
-⭐ 429 · Shell · MIT · 推送 2026-09-26 · [GitHub](https://github.com/simonmysun/ell) · 个人维护
+⭐ 428 · Shell · MIT · 推送 2026-09-26 · [GitHub](https://github.com/simonmysun/ell) · 个人维护
 
 **Bash 编写的 LLM 命令行客户端，在终端提问与对话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "simonmysun/ell 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 428 --> 430
-    line [429, 429]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 427 --> 430
+    line [429, 428]
 ```
 
-2026-11-30 429 → 2026-12-29 429（+0）
+2026-12-01 429 → 2026-12-30 428（-1）
 
 
 ---

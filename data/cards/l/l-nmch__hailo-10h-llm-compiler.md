@@ -1,6 +1,6 @@
 # l-nmch/hailo-10h-llm-compiler
 
-⭐ 27 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/l-nmch/hailo-10h-llm-compiler) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/l-nmch/hailo-10h-llm-compiler) · 个人维护
 
 **把 Hugging Face LLM 编译为 Hailo-10H HEF 的逆向工程流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "l-nmch/hailo-10h-llm-compiler 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 27]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-16", "2026-12-30"]
+    y-axis "stars" 24 --> 30
+    line [25, 26, 27, 29]
 ```
 
-2026-11-30 25 → 2026-12-29 27（+2）
+2026-12-01 25 → 2026-12-30 29（+4）
 
 
 ---

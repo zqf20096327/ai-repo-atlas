@@ -1,6 +1,6 @@
 # hanssmail/quantQ
 
-⭐ 102 · q · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/hanssmail/quantQ) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **kdb+/q 机器学习与大数据图书配套代码库**
 
@@ -11,7 +11,7 @@ Novotny 等人《Machine Learning and Big Data with kdb+/q》一书的官方代�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

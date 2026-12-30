@@ -1,6 +1,6 @@
 # matlab-deep-learning/pretrained-spatial-CNN
 
-⭐ 25 · MATLAB · NOASSERTION · 推送 2026-02-17 · [GitHub](https://github.com/matlab-deep-learning/pretrained-spatial-CNN) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MATLAB 预训练 Spatial-CNN 车道线检测模型**
 
@@ -11,7 +11,7 @@ MathWorks 维护的 MATLAB 预训练车道线检测仓库：实现以 VGG-16 为
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

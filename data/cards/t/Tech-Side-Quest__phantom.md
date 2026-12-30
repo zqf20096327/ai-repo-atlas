@@ -1,6 +1,6 @@
 # Tech-Side-Quest/phantom
 
-⭐ 25 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Tech-Side-Quest/phantom) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Tech-Side-Quest/phantom) · 个人维护
 
 **本地音视频系统：从多人重叠对话中分离所选说话人的声音**
 
@@ -46,12 +46,12 @@ PHANTOM 是一个实验性的本地音频-视觉目标说话人提取系统：�
 ```mermaid
 xychart-beta
     title "Tech-Side-Quest/phantom 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 16 --> 26
-    line [17, 20, 23, 25, 25]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 16 --> 27
+    line [17, 20, 23, 25, 26]
 ```
 
-2026-12-25 17 → 2026-12-29 25（+8）
+2026-12-25 17 → 2026-12-30 26（+9）
 
 
 ---

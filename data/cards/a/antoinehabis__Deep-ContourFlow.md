@@ -1,6 +1,6 @@
 # antoinehabis/Deep-ContourFlow
 
-⭐ 20 · Python · MIT · 推送 2026-08-15 · [GitHub](https://github.com/antoinehabis/Deep-ContourFlow) · [官网](https://arxiv.org/abs/2407.10696) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **免训练主动轮廓图像分割库：冻结 CNN 特征驱动轮廓演化**
 
@@ -11,7 +11,7 @@ Python/PyTorch 图像分割库，面向需要无监督或单样本分割的开�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

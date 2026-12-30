@@ -1,6 +1,6 @@
 # yoanbernabeu/producthunt-skills
 
-⭐ 26 · MIT · 推送 2026-01-30 · [GitHub](https://github.com/yoanbernabeu/producthunt-skills) · 个人维护
+⭐ 27 · MIT · 推送 2026-01-30 · [GitHub](https://github.com/yoanbernabeu/producthunt-skills) · 个人维护
 
 **31 个 Product Hunt 发布向 AI Agent 技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yoanbernabeu/producthunt-skills 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-30 27（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ArturPen/angry-birds-transformers-farmer
 
-⭐ 30 · Python · MIT · 推送 2026-05-28 · [GitHub](https://github.com/ArturPen/angry-birds-transformers-farmer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Angry Birds Transformers 时间跳跃刷资源自动化工具（需模拟器 Root）**
 
@@ -11,7 +11,7 @@ Python tkinter 桌面 GUI 工具，通过 ADB 连接已 Root 的 BlueStacks 5 �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

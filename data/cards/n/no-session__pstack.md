@@ -1,6 +1,6 @@
 # no-session/pstack
 
-⭐ 172 · TypeScript · MIT · 推送 2026-03-30 · [GitHub](https://github.com/no-session/pstack) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向独立开发者的 Claude Code 技能栈：验证→规划→开发→评审→上线闭环**
 
@@ -11,7 +11,7 @@ gstack 的分支，为单人创业者重新组织的一套 Claude Code 技能（
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

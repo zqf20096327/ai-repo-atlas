@@ -1,6 +1,6 @@
 # Hanzo-Huang/rk3576-home-assistant-voice
 
-⭐ 25 · Python · 推送 2026-10-24 · [GitHub](https://github.com/Hanzo-Huang/rk3576-home-assistant-voice) · 个人维护
+⭐ 25 · Python · 推送 2026-12-29 · [GitHub](https://github.com/Hanzo-Huang/rk3576-home-assistant-voice) · 个人维护
 
 **在 RK3576 开发板上本地运行 Home Assistant 语音助手全套服务栈**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hanzo-Huang/rk3576-home-assistant-voice 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-18", "2026-12-24", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-18", "2026-12-24", "2026-12-26", "2026-12-30"]
     y-axis "stars" 20 --> 26
     line [21, 22, 23, 24, 25, 25]
 ```
 
-2026-11-30 21 → 2026-12-29 25（+4）
+2026-12-01 21 → 2026-12-30 25（+4）
 
 
 ---

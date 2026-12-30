@@ -1,6 +1,6 @@
 # yinho999/rubyx
 
-⭐ 34 · Rust · 推送 2026-05-20 · [GitHub](https://github.com/yinho999/rubyx) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Ruby 进程内直调 Python 的互操作库，基于 Rust**
 

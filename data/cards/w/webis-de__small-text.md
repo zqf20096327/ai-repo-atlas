@@ -1,6 +1,6 @@
 # webis-de/small-text
 
-⭐ 649 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/webis-de/small-text) · [官网](https://small-text.readthedocs.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **文本分类的主动学习 Python 库：高效标注少量数据训练模型**
 
@@ -11,7 +11,7 @@ small-text 提供文本分类场景下的主动学习框架：内置 19 种查�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

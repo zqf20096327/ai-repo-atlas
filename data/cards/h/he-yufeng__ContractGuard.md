@@ -1,6 +1,6 @@
 # he-yufeng/ContractGuard
 
-⭐ 156 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/he-yufeng/ContractGuard) · 个人维护 · 中文 README
+⭐ 156 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/he-yufeng/ContractGuard) · 个人维护 · 中文 README
 
 **面向普通人的合同风险扫描 CLI：上传合同输出红旗条款**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "he-yufeng/ContractGuard 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-13", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-13", "2026-12-19", "2026-12-30"]
     y-axis "stars" 152 --> 157
     line [153, 154, 155, 156, 156]
 ```
 
-2026-11-30 153 → 2026-12-29 156（+3）
+2026-12-01 153 → 2026-12-30 156（+3）
 
 
 ---

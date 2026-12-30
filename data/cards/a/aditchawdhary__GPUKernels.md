@@ -1,6 +1,6 @@
 # aditchawdhary/GPUKernels
 
-⭐ 21 · Cuda · 推送 2026-12-15 · [GitHub](https://github.com/aditchawdhary/GPUKernels) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **CUDA GPU 内核实现与原理学习集，覆盖注意力与 GEMM**
 

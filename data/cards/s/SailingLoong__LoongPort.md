@@ -1,6 +1,6 @@
 # SailingLoong/LoongPort
 
-⭐ 134 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/SailingLoong/LoongPort) · [官网](https://loongport.dev) · 个人维护 · 中文 README
+⭐ 134 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/SailingLoong/LoongPort) · [官网](https://loongport.dev) · 个人维护 · 中文 README
 
 **中转站专用的 AI CLI 配置客户端：填域名登录即用 Codex/Claude Code**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SailingLoong/LoongPort 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-30"]
     y-axis "stars" 133 --> 143
     line [141, 142, 137, 134, 134]
 ```
 
-2026-11-30 141 → 2026-12-29 134（-7）
+2026-12-01 141 → 2026-12-30 134（-7）
 
 
 ---

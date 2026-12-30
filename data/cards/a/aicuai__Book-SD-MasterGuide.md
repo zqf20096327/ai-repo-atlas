@@ -1,6 +1,6 @@
 # aicuai/Book-SD-MasterGuide
 
-⭐ 12 · Jupyter Notebook · 推送 2026-09-24 · [GitHub](https://github.com/aicuai/Book-SD-MasterGuide) · [官网](https://comfy.aicu.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **《ComfyUI Master Guide》书籍配套支持仓库**
 

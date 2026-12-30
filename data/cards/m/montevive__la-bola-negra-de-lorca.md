@@ -1,6 +1,6 @@
 # montevive/la-bola-negra-de-lorca
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/montevive/la-bola-negra-de-lorca) · [官网](https://lorca.montevive.ai) · 组织维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/montevive/la-bola-negra-de-lorca) · [官网](https://lorca.montevive.ai) · 组织维护
 
 **AI Agent 续写洛尔卡未竟剧本并制作成 AI 电影的实验档案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "montevive/la-bola-negra-de-lorca 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-26 3 → 2026-12-29 4（+1）
+2026-12-26 3 → 2026-12-30 5（+2）
 
 
 ---

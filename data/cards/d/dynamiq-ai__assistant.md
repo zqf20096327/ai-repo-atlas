@@ -1,6 +1,6 @@
 # dynamiq-ai/assistant
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/dynamiq-ai/assistant) · [官网](https://getdynamiq.ai) · 组织维护
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/dynamiq-ai/assistant) · [官网](https://getdynamiq.ai) · 组织维护
 
 **给 Web 开发者的 React/JS 聊天组件，接入 Dynamiq AI agent**
 
@@ -45,12 +45,12 @@ dynamiq-assistant 是面向 React 与原生 JavaScript 的聊天挂件库，用�
 ```mermaid
 xychart-beta
     title "dynamiq-ai/assistant 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-30 18（+0）
 
 
 ---

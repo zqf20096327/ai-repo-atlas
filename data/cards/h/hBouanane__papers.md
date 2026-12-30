@@ -1,6 +1,6 @@
 # hBouanane/papers
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/hBouanane/papers) · 个人维护
+⭐ 23 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/hBouanane/papers) · 个人维护
 
 **科研论文 AI 阅读伴侣：检索文献、整篇问答与复习记忆**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hBouanane/papers 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 9 --> 24
+    line [10, 11, 12, 13, 23]
 ```
 
-2026-11-30 10 → 2026-12-29 13（+3）
+2026-12-01 10 → 2026-12-30 23（+13）
 
 
 ---

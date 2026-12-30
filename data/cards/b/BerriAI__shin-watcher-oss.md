@@ -1,6 +1,6 @@
 # BerriAI/shin-watcher-oss
 
-⭐ 11 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/BerriAI/shin-watcher-oss) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自动复现并评审 LiteLLM GitHub issue 的 agent**
 

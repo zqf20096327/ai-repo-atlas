@@ -1,6 +1,6 @@
 # MHKhan50/agent-tool-permission-gateway
 
-⭐ 8 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/MHKhan50/agent-tool-permission-gateway) · 个人维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/MHKhan50/agent-tool-permission-gateway) · 个人维护
 
 **为 AI agent 工具调用提供规则化权限网关与审计**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MHKhan50/agent-tool-permission-gateway 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-30"]
     y-axis "stars" 5 --> 9
     line [6, 8, 8]
 ```
 
-2026-12-26 6 → 2026-12-29 8（+2）
+2026-12-26 6 → 2026-12-30 8（+2）
 
 
 ---

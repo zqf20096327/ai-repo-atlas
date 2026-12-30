@@ -1,6 +1,6 @@
 # Martha-dev-2745/griptape
 
-⭐ 434 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Martha-dev-2745/griptape) · [官网](https://martha-dev-2745.github.io/griptape/) · 组织维护
+⭐ 505 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Martha-dev-2745/griptape) · [官网](https://martha-dev-2745.github.io/griptape/) · 组织维护
 
 **面向 Windows 10/11 开发者的 Python AI agent 与工作流框架**
 
@@ -45,12 +45,12 @@ Griptape 为开发者提供 Python 框架用于构建 AI agent 与工作流，�
 ```mermaid
 xychart-beta
     title "Martha-dev-2745/griptape 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 5 --> 473
-    line [44, 181, 265, 371, 434, 434]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 0 --> 551
+    line [44, 181, 265, 371, 434, 505]
 ```
 
-2026-12-24 44 → 2026-12-29 434（+390）
+2026-12-24 44 → 2026-12-30 505（+461）
 
 
 ---

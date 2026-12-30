@@ -1,6 +1,6 @@
 # Jenoyrex/ctx-receipt
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Jenoyrex/ctx-receipt) · [官网](https://www.npmjs.com/package/ctx-receipt) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Jenoyrex/ctx-receipt) · [官网](https://www.npmjs.com/package/ctx-receipt) · 个人维护
 
 **为 AI 编码 agent 统计预加载上下文 token 的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jenoyrex/ctx-receipt 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-09", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-09 3 → 2026-12-29 3（+0）
+2026-12-09 3 → 2026-12-30 4（+1）
 
 
 ---

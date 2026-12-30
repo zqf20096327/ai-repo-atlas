@@ -1,6 +1,6 @@
 # Xpropel/Pi-Remote
 
-⭐ 347 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Xpropel/Pi-Remote) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **在浏览器/手机上远程查看并控制 pi 编码 agent 会话**
 
@@ -11,7 +11,7 @@ Pi-Remote 通过 pi 的官方扩展 API 附加到正在运行的 pi 编码 agent
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

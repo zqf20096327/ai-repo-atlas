@@ -1,6 +1,6 @@
 # NVIDIA/NVIDIA-GenAI-Creator-Toolkit
 
-⭐ 90 · Python · NOASSERTION · 推送 2026-10-19 · [GitHub](https://github.com/NVIDIA/NVIDIA-GenAI-Creator-Toolkit) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向创作者的 ComfyUI 生成式 AI 工作流合集（3D 资产与视觉）**
 
@@ -11,7 +11,7 @@ NVIDIA 维护的 ComfyUI 预构建工作流合集，改编自 GTC 2026 DLI 课�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

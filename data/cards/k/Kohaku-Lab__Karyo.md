@@ -1,6 +1,6 @@
 # Kohaku-Lab/Karyo
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Kohaku-Lab/Karyo) · [官网](https://karyo.kohaku-lab.org) · 组织维护 · 中文 README
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Kohaku-Lab/Karyo) · [官网](https://karyo.kohaku-lab.org) · 组织维护 · 中文 README
 
 **面向开发者的 agent 循环库：编排模型请求与工具执行顺序**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kohaku-Lab/Karyo 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-27", "2026-12-30"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-27 4 → 2026-12-29 4（+0）
+2026-12-27 4 → 2026-12-30 5（+1）
 
 
 ---

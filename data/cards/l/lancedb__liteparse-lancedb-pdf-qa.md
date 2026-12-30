@@ -1,6 +1,6 @@
 # lancedb/liteparse-lancedb-pdf-qa
 
-⭐ 10 · Python · 推送 2026-06-30 · [GitHub](https://github.com/lancedb/liteparse-lancedb-pdf-qa) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把视觉型 PDF 报告解析为本地 LanceDB 多模态证据库并评测检索**
 

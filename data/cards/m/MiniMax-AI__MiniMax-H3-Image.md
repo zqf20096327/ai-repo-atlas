@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-H3-Image
 
-⭐ 591 · Python · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/MiniMax-AI/MiniMax-H3-Image) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **开源权重图像生成与编辑模型，支持16MP文生图与多图编辑**
 
@@ -11,7 +11,7 @@ MiniMax 公司发布的开源权重图像模型，单一 checkpoint 同时支持
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

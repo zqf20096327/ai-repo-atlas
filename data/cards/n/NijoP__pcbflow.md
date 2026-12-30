@@ -1,6 +1,6 @@
 # NijoP/pcbflow
 
-⭐ 16 · Python · MIT · 推送 2026-07-14 · [GitHub](https://github.com/NijoP/pcbflow) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-07-14 · [GitHub](https://github.com/NijoP/pcbflow) · 个人维护
 
 **AI 辅助 PCB 设计工作区：从需求到可制造文件，工程师把关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NijoP/pcbflow 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 17（+1）
 
 
 ---

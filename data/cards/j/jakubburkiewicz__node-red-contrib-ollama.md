@@ -1,6 +1,6 @@
 # jakubburkiewicz/node-red-contrib-ollama
 
-⭐ 30 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jakubburkiewicz/node-red-contrib-ollama) · [官网](https://jakubburkiewicz.github.io/node-red-contrib-ollama/) · 个人维护
+⭐ 30 · HTML · MIT · 推送 2026-12-29 · [GitHub](https://github.com/jakubburkiewicz/node-red-contrib-ollama) · [官网](https://jakubburkiewicz.github.io/node-red-contrib-ollama/) · 个人维护
 
 **把 Ollama 封装为 Node-RED 节点的集成模块**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jakubburkiewicz/node-red-contrib-ollama 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-30 30（+0）
 
 
 ---

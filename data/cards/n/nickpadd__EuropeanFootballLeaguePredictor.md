@@ -1,6 +1,6 @@
 # nickpadd/EuropeanFootballLeaguePredictor
 
-⭐ 74 · Python · MIT · 推送 2026-02-17 · [GitHub](https://github.com/nickpadd/EuropeanFootballLeaguePredictor) · [官网](https://nickpadd.github.io/EuropeanFootballLeaguePredictor/Home.html) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **欧洲五大联赛足球比赛结果预测的机器学习/统计模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

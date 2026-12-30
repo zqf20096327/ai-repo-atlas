@@ -1,6 +1,6 @@
 # minghangz/cpl
 
-⭐ 65 · Python · 推送 2026-03-22 · [GitHub](https://github.com/minghangz/cpl) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **视频时序句子定位研究代码：弱监督高斯对比提议学习（CPL）**
 

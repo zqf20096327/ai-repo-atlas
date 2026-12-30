@@ -1,6 +1,6 @@
 # ComPDFKit/compdf-skills
 
-⭐ 113 · 推送 2026-08-12 · [GitHub](https://github.com/ComPDFKit/compdf-skills) · [官网](https://www.compdf.com/?utm_source=github&utm_medium=skills_about&utm_campaign=compdf_github_skills_about_repo&ref_platform_id=github_compdfkit) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向 39+ 编码代理的 PDF/图像处理技能包，含转换编辑解析**
 

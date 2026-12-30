@@ -1,6 +1,6 @@
 # qualcomm/ai-hub-apps
 
-⭐ 501 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/qualcomm/ai-hub-apps) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的 Qualcomm 设备端 ML 部署示例应用与教程合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

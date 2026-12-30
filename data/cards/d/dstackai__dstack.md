@@ -1,6 +1,6 @@
 # dstackai/dstack
 
-⭐ 2,351 · Python · MPL-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/dstackai/dstack) · [官网](https://dstack.ai/docs) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **GPU 集群统一的算力编排与推理部署控制平面**
 
@@ -11,7 +11,7 @@ dstack 提供 GPU 供给与编排的统一控制平面，支持任意 GPU 云、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MPL-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

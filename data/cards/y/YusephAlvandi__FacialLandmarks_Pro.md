@@ -1,6 +1,6 @@
 # YusephAlvandi/FacialLandmarks_Pro
 
-⭐ 15 · Python · 推送 2026-06-29 · [GitHub](https://github.com/YusephAlvandi/FacialLandmarks_Pro) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **离线图像人脸 478 点网格标注的桌面应用**
 

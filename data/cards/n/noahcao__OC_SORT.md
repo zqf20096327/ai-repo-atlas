@@ -1,6 +1,6 @@
 # noahcao/OC_SORT
 
-⭐ 1,171 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/noahcao/OC_SORT) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **视频多目标跟踪器：纯运动模型，遮挡与非线性运动下保持鲁棒**
 
@@ -11,7 +11,7 @@ CVPR2023 论文 Observation-Centric SORT 的官方实现，基于纯运动模型
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # TheLime1/harness-bench
 
-⭐ 10 · TypeScript · MIT · 推送 2026-06-30 · [GitHub](https://github.com/TheLime1/harness-bench) · [官网](https://thelime1.github.io/harness-bench/) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/TheLime1/harness-bench) · [官网](https://thelime1.github.io/harness-bench/) · 个人维护
 
 **面向开发者的 AI 编码 harness 按模型维度评测榜单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TheLime1/harness-bench 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-30 10（+0）
 
 
 ---

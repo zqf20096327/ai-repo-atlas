@@ -1,6 +1,6 @@
 # YuriyKolesnikov/diffquant
 
-⭐ 14 · Python · 推送 2026-04-15 · [GitHub](https://github.com/YuriyKolesnikov/diffquant) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **端到端可微交易研究管线：用反向传播直接优化交易策略**
 

@@ -1,6 +1,6 @@
 # AndresCasado/pergamo
 
-⭐ 40 · Python · 推送 2026-11-08 · [GitHub](https://github.com/AndresCasado/pergamo) · [官网](http://mslab.es/projects/PERGAMO/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从单目视频学习3D服装可变形模型的研究代码**
 

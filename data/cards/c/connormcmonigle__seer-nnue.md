@@ -1,6 +1,6 @@
 # connormcmonigle/seer-nnue
 
-⭐ 148 · C++ · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/connormcmonigle/seer-nnue) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用神经网络做局面评估的国际象棋 UCI 引擎**
 
@@ -11,7 +11,7 @@ Seer 是一个 UCI 协议的国际象棋引擎，用神经网络估算 WDL 概�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

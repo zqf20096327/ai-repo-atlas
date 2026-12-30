@@ -1,6 +1,6 @@
 # KlockTX/KlockUI
 
-⭐ 31 · JavaScript · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/KlockTX/KlockUI) · [官网](https://github.com/KlockTX/KlockUI/releases/latest) · 个人维护 · 中文 README
+⭐ 31 · JavaScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/KlockTX/KlockUI) · [官网](https://github.com/KlockTX/KlockUI/releases/latest) · 个人维护 · 中文 README
 
 **零门槛中文本地文生图 WebUI，包在 ComfyUI 外面**
 
@@ -48,12 +48,12 @@ KlockUI 是包在 ComfyUI 引擎外面的本地 WebUI：选定底模后采样器
 ```mermaid
 xychart-beta
     title "KlockTX/KlockUI 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-15", "2026-12-30"]
     y-axis "stars" 27 --> 32
     line [28, 30, 31, 31]
 ```
 
-2026-11-30 28 → 2026-12-29 31（+3）
+2026-12-01 28 → 2026-12-30 31（+3）
 
 
 ---

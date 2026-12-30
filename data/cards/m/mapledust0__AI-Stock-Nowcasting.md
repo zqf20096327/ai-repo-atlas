@@ -1,6 +1,6 @@
 # mapledust0/AI-Stock-Nowcasting
 
-⭐ 45 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mapledust0/AI-Stock-Nowcasting) · 组织维护
+⭐ 46 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mapledust0/AI-Stock-Nowcasting) · 组织维护
 
 **北大光华团队发布的 LLM 股票实时评分研究论文与数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mapledust0/AI-Stock-Nowcasting 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 44 --> 46
-    line [45, 45]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 44 --> 47
+    line [45, 46]
 ```
 
-2026-11-30 45 → 2026-12-29 45（+0）
+2026-12-01 45 → 2026-12-30 46（+1）
 
 
 ---

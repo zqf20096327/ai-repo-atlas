@@ -1,6 +1,6 @@
 # JugalGajjar/Multimodal-Sentiment-Analysis-with-MOSEI-Dataset
 
-⭐ 15 · Python · MIT · 推送 2026-05-24 · [GitHub](https://github.com/JugalGajjar/Multimodal-Sentiment-Analysis-with-MOSEI-Dataset) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向情感与情绪理解的可解释多模态融合架构**
 
@@ -11,7 +11,7 @@ X-MoFE 是一个多模态融合架构项目，针对情感与情绪理解任务�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

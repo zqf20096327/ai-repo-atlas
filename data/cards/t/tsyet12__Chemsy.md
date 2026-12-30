@@ -1,6 +1,6 @@
 # tsyet12/Chemsy
 
-⭐ 12 · Python · BSD-2-Clause · 推送 2026-11-09 · [GitHub](https://github.com/tsyet12/Chemsy) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **化学计量学自动预处理搜索框架：光谱与工业过程数据建模**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-2-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

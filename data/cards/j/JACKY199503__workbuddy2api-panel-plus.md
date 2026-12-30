@@ -1,6 +1,6 @@
 # JACKY199503/workbuddy2api-panel-plus
 
-⭐ 34 · Go · MIT · 推送 2026-10-16 · [GitHub](https://github.com/JACKY199503/workbuddy2api-panel-plus) · [官网](https://github.com/JACKY199503/workbuddy2api-panel-plus) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把 CodeBuddy 账号变成 OpenAI 兼容 API 的多账号网关增强版**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

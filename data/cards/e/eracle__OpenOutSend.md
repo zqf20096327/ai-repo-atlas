@@ -1,6 +1,6 @@
 # eracle/OpenOutSend
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/eracle/OpenOutSend) · [官网](https://openoutreach.app) · 个人维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/eracle/OpenOutSend) · [官网](https://openoutreach.app) · 个人维护
 
 **B2B 冷邮件发送器：读入线索、按节奏发送并答复回信**
 
@@ -46,12 +46,12 @@ OpenOutreach 的发送半边：从 stdin 读取 JSON Lines 格式的合格线索
 ```mermaid
 xychart-beta
     title "eracle/OpenOutSend 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-29"]
-    y-axis "stars" 21 --> 26
-    line [22, 23, 24, 25, 25]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-30"]
+    y-axis "stars" 21 --> 27
+    line [22, 23, 24, 25, 26]
 ```
 
-2026-11-30 22 → 2026-12-29 25（+3）
+2026-12-01 22 → 2026-12-30 26（+4）
 
 
 ---

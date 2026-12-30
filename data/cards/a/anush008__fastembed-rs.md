@@ -1,6 +1,6 @@
 # anush008/fastembed-rs
 
-⭐ 1,078 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/anush008/fastembed-rs) · [官网](https://docs.rs/fastembed) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Rust 本地向量嵌入与重排序库**
 
@@ -11,7 +11,7 @@ Rust 库，用于在本地生成向量嵌入并执行重排序：支持文本/�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

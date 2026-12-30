@@ -1,6 +1,6 @@
 # anmolgupta262186-ctrl/ContextForge
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/anmolgupta262186-ctrl/ContextForge) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/anmolgupta262186-ctrl/ContextForge) · 个人维护
 
 **本地 LLM 聊天的持久记忆与 token 预算上下文引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "anmolgupta262186-ctrl/ContextForge 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-28 3 → 2026-12-29 3（+0）
+2026-12-28 3 → 2026-12-30 5（+2）
 
 
 ---

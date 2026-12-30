@@ -1,6 +1,6 @@
 # dkedar7/fast_dash
 
-⭐ 130 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/dkedar7/fast_dash) · [官网](https://docs.fastdash.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 Python 函数一键变成交互式 Web 应用的框架**
 
@@ -11,7 +11,7 @@ Fast Dash 通过装饰器读取 Python 函数签名，按类型提示与默认�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

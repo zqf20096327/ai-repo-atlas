@@ -1,6 +1,6 @@
 # chrisvdweth/selene
 
-⭐ 279 · Jupyter Notebook · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/chrisvdweth/selene) · 组织维护
+⭐ 280 · Jupyter Notebook · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/chrisvdweth/selene) · 组织维护
 
 **面向 AI 等主题的开放交互式学习教科书平台（Jupyter 笔记本集）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chrisvdweth/selene 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-17", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 267 --> 280
-    line [268, 272, 273, 275, 277, 278, 279, 279]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-17", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 267 --> 281
+    line [268, 272, 273, 275, 277, 278, 279, 280]
 ```
 
-2026-11-30 268 → 2026-12-29 279（+11）
+2026-12-01 268 → 2026-12-30 280（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # Vir-Multiplicis/ai-frameworks
 
-⭐ 31 · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Vir-Multiplicis/ai-frameworks) · 个人维护
+⭐ 32 · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Vir-Multiplicis/ai-frameworks) · 个人维护
 
 **提升 LLM 推理可靠性与引用审计的提示词框架集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Vir-Multiplicis/ai-frameworks 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 30 --> 33
+    line [31, 32]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-30 32（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # lucasm/skills
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lucasm/skills) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lucasm/skills) · [官网](https://lucasmaues.com/tools) · 个人维护
 
 **面向普通读者的可信新闻聚合源与事实核查站点**
 
@@ -45,12 +45,12 @@ README 内容为 Aspiral.app：一个新闻标题聚合站点，从多个新闻�
 ```mermaid
 xychart-beta
     title "lucasm/skills 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-30"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-24 15 → 2026-12-29 15（+0）
+2026-12-24 15 → 2026-12-30 15（+0）
 
 
 ---

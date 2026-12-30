@@ -1,6 +1,6 @@
 # ViperEkura/AstrAI
 
-⭐ 112 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ViperEkura/AstrAI) · 个人维护
+⭐ 112 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ViperEkura/AstrAI) · 个人维护
 
 **轻量 Transformer 训练与推理框架：数据准备到服务一站式**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ViperEkura/AstrAI 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-30"]
     y-axis "stars" 111 --> 114
     line [113, 112, 112]
 ```
 
-2026-11-30 113 → 2026-12-29 112（-1）
+2026-12-01 113 → 2026-12-30 112（-1）
 
 
 ---

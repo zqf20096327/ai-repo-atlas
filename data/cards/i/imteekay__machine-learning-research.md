@@ -1,6 +1,6 @@
 # imteekay/machine-learning-research
 
-⭐ 462 · Jupyter Notebook · MIT · 推送 2026-12-27 · [GitHub](https://github.com/imteekay/machine-learning-research) · [官网](https://www.iamtk.co/ml-ai-learning-path) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI/ML 学习资源导航清单：为学习者整理路线图与教材**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

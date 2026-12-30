@@ -1,6 +1,6 @@
 # synapticore-io/marimo-flow
 
-⭐ 17 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/synapticore-io/marimo-flow) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向科研/开发者的 PDE 物理信息神经网络多智能体编排平台**
 
@@ -11,7 +11,7 @@ marimo-flow 以 pydantic-ai/pydantic-graph 构建的 9 节点多智能体团队�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

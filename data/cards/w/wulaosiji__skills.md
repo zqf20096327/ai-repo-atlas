@@ -1,6 +1,6 @@
 # wulaosiji/skills
 
-⭐ 28 · Python · 推送 2026-10-15 · [GitHub](https://github.com/wulaosiji/skills) · [官网](https://uniqueclub.ai) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **OpenClaw AI Agent 技能仓库：71 个 SKILL.md 覆盖飞书与工作流自动化**
 

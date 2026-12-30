@@ -1,6 +1,6 @@
 # trimplexx/music-transcription
 
-⭐ 21 · TeX · 推送 2026-01-14 · [GitHub](https://github.com/trimplexx/music-transcription) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **深度学习吉他六线谱自动转录系统（CRNN，PyTorch）**
 

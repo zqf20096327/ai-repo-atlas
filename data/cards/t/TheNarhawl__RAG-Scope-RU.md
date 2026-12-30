@@ -1,6 +1,6 @@
 # TheNarhawl/RAG-Scope-RU
 
-⭐ 10 · Jupyter Notebook · 推送 2026-11-08 · [GitHub](https://github.com/TheNarhawl/RAG-Scope-RU) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **俄语语料上 RAG 检索组件消融实验的研究沙盒**
 

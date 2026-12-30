@@ -1,6 +1,6 @@
 # AmirMansurian/AttnFD
 
-⭐ 43 · Python · 推送 2026-06-08 · [GitHub](https://github.com/AmirMansurian/AttnFD) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **语义分割的特征蒸馏方法官方实现（WACV26 论文）**
 

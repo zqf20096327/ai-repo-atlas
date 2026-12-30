@@ -1,6 +1,6 @@
 # ServiceNow/eva
 
-⭐ 253 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ServiceNow/eva) · [官网](https://servicenow.github.io/eva/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向对话语音 Agent 的端到端自动评测框架**
 
@@ -11,7 +11,7 @@ EVA 由 ServiceNow 发布，用于对对话式语音 Agent 做端到端评测：
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

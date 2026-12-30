@@ -1,6 +1,6 @@
 # jagres0039/hermes-market-skills
 
-⭐ 13 · Python · MIT · 推送 2026-05-30 · [GitHub](https://github.com/jagres0039/hermes-market-skills) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Hermes AI agent 提供加密货币/印尼股票/外汇大宗商品市场分析技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

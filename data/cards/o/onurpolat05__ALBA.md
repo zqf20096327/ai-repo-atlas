@@ -1,6 +1,6 @@
 # onurpolat05/ALBA
 
-⭐ 25 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/onurpolat05/ALBA) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 Claude Code 配置为带持久记忆的个人 AI 助手**
 
@@ -11,7 +11,7 @@ ALBA 是一组 bash 脚本与 markdown 模板，通过交互式 /setup（7 个�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

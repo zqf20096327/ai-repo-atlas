@@ -1,6 +1,6 @@
 # dreamrec/ComfyUI-Pixal3D
 
-⭐ 29 · Python · NOASSERTION · 推送 2026-05-14 · [GitHub](https://github.com/dreamrec/ComfyUI-Pixal3D) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Pixal3D 的 ComfyUI 自定义节点：Windows 上单图生成 PBR 3D 网格**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

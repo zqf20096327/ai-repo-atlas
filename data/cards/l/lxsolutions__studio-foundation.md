@@ -1,6 +1,6 @@
 # lxsolutions/studio-foundation
 
-⭐ 30 · Python · NOASSERTION · 推送 2026-09-14 · [GitHub](https://github.com/lxsolutions/studio-foundation) · [官网](https://lxsolutions.github.io/studio-foundation/) · 组织维护
+⭐ 31 · Python · NOASSERTION · 推送 2026-09-14 · [GitHub](https://github.com/lxsolutions/studio-foundation) · [官网](https://lxsolutions.github.io/studio-foundation/) · 组织维护
 
 **面向 AI agent 的确定性游戏资产工具链与验证基座**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lxsolutions/studio-foundation 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-30 31（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # im-saif/Machine-Fault-Recognition
 
-⭐ 10 · Python · 推送 2026-05-07 · [GitHub](https://github.com/im-saif/Machine-Fault-Recognition) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **工业机械声学故障识别流水线：判别正常/异常运行**
 

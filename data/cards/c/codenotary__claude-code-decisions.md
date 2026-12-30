@@ -1,6 +1,6 @@
 # codenotary/claude-code-decisions
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/codenotary/claude-code-decisions) · 组织维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/codenotary/claude-code-decisions) · 组织维护
 
 **Claude Code 插件：展示代理自行做出的决策与等待用户的事项**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "codenotary/claude-code-decisions 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-14", "2026-12-27", "2026-12-30"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-14 3 → 2026-12-29 4（+1）
+2026-12-14 3 → 2026-12-30 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # getzep/graphiti
 
-⭐ 33,967 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/getzep/graphiti) · [官网](https://help.getzep.com/graphiti) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 AI Agent 构建时序知识图谱的 Python 框架**
 
@@ -11,7 +11,7 @@ Graphiti 是构建和查询时序上下文图谱的开源 Python 框架：从结
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # PeterCha90/tarry
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/PeterCha90/tarry) · [官网](https://tarry.here) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/PeterCha90/tarry) · [官网](https://tarry.here) · 个人维护
 
 **个人 AI 助手：在自家 PC 上运行 Claude Code/Codex/Ollama 并整理为待办/书签/日程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PeterCha90/tarry 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-27", "2026-12-30"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-21 3 → 2026-12-29 4（+1）
+2026-12-21 3 → 2026-12-30 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # EliFuzz/awesome-system-prompts
 
-⭐ 292 · JavaScript · GPL-3.0 · 推送 2026-03-06 · [GitHub](https://github.com/EliFuzz/awesome-system-prompts) · [官网](https://elifuzz.github.io/awesome-system-prompts/) · 个人维护
+⭐ 293 · JavaScript · GPL-3.0 · 推送 2026-03-06 · [GitHub](https://github.com/EliFuzz/awesome-system-prompts) · [官网](https://elifuzz.github.io/awesome-system-prompts/) · 个人维护
 
 **各 AI 编码助手与 LLM 产品系统提示词的收集清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "EliFuzz/awesome-system-prompts 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07", "2026-12-14", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 288 --> 293
-    line [290, 289, 290, 291, 292, 292]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-14", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 288 --> 294
+    line [290, 289, 290, 291, 292, 293]
 ```
 
-2026-11-30 290 → 2026-12-29 292（+2）
+2026-12-01 290 → 2026-12-30 293（+3）
 
 
 ---

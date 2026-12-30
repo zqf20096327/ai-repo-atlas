@@ -1,6 +1,6 @@
 # fangvv/RTFD-Dataset
 
-⭐ 28 · Python · 推送 2026-12-16 · [GitHub](https://github.com/fangvv/RTFD-Dataset) · [官网](https://fangvv.github.io/Homepage/Edgecomp/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向钢轨表面缺陷检测的铁路轨道图像数据集**
 

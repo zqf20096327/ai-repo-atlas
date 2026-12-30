@@ -1,6 +1,6 @@
 # FarhanAliRaza/django-hawkeye
 
-⭐ 79 · Python · 推送 2026-01-07 · [GitHub](https://github.com/FarhanAliRaza/django-hawkeye) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Django BM25 全文检索库：基于 PostgreSQL，可作 RAG 检索层**
 

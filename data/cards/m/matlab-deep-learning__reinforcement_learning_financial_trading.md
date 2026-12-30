@@ -1,6 +1,6 @@
 # matlab-deep-learning/reinforcement_learning_financial_trading
 
-⭐ 185 · MATLAB · NOASSERTION · 推送 2026-02-13 · [GitHub](https://github.com/matlab-deep-learning/reinforcement_learning_financial_trading) · [官网](https://www.mathworks.com/products/reinforcement-learning.html) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MATLAB 强化学习股票交易示例（单智能体+多智能体）**
 
@@ -11,7 +11,7 @@ MathWorks 官方 MATLAB 示例项目，演示用强化学习训练股票交易�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

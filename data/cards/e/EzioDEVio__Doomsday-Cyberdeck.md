@@ -1,6 +1,6 @@
 # EzioDEVio/Doomsday-Cyberdeck
 
-⭐ 31 · MIT · 推送 2026-10-11 · [GitHub](https://github.com/EzioDEVio/Doomsday-Cyberdeck) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于树莓派5的离线生存电脑DIY项目，带离线AI助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

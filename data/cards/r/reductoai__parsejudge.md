@@ -1,6 +1,6 @@
 # reductoai/parsejudge
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/reductoai/parsejudge) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在自己的文档上对比各 PDF 解析/OCR API 的开源基准工具**
 
@@ -11,7 +11,7 @@ Parse Judge 将文档每页渲染为同一图像发送给多个解析服务商�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

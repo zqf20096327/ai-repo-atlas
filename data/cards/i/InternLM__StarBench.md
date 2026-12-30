@@ -1,6 +1,6 @@
 # InternLM/StarBench
 
-⭐ 49 · Python · MIT · 推送 2026-04-19 · [GitHub](https://github.com/InternLM/StarBench) · [官网](https://internlm.github.io/StarBench/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **音频 4D 时空推理基准数据集与评测管线（ICLR 2026）**
 
@@ -11,7 +11,7 @@ STAR-Bench 是一个评测音频模型时空推理能力（audio 4D intelligence
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

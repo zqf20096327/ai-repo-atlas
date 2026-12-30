@@ -1,6 +1,6 @@
 # Kendiukhov/ergodicity_library
 
-⭐ 24 · Python · MIT · 推送 2026-08-29 · [GitHub](https://github.com/Kendiukhov/ergodicity_library) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **遍历性与随机过程研究库：模拟、求解与训练决策智能体**
 
@@ -11,7 +11,7 @@ Python 科研库，面向遍历性经济学及更广的随机过程研究：提�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

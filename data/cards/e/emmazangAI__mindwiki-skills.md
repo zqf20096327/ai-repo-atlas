@@ -1,6 +1,6 @@
 # emmazangAI/mindwiki-skills
 
-⭐ 22 · 推送 2026-05-29 · [GitHub](https://github.com/emmazangAI/mindwiki-skills) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **10 位专家思维模型封装的 Agent Skills 决策追问包**
 

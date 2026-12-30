@@ -1,6 +1,6 @@
 # rushindrasinha/ares-mbl
 
-⭐ 11 · MIT · 推送 2026-05-01 · [GitHub](https://github.com/rushindrasinha/ares-mbl) · 个人维护
+⭐ 12 · MIT · 推送 2026-05-01 · [GitHub](https://github.com/rushindrasinha/ares-mbl) · 个人维护
 
 **面向 AI 使用者的可复制系统提示词：抑制 8 种模型行为缺陷**
 
@@ -46,12 +46,12 @@ Ares MBL 是一个可移植的行为层文档与提示词制品：命名 8 种�
 ```mermaid
 xychart-beta
     title "rushindrasinha/ares-mbl 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

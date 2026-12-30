@@ -1,6 +1,6 @@
 # xl0/lovely-numpy
 
-⭐ 75 · Jupyter Notebook · MIT · 推送 2026-05-15 · [GitHub](https://github.com/xl0/lovely-numpy) · [官网](https://xl0.github.io/lovely-numpy) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发者调试 NumPy 数组的人类可读展示库**
 
@@ -11,7 +11,7 @@ Python 库，替代 NumPy 数组的原始 repr 输出：以 lo() 包装数组，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

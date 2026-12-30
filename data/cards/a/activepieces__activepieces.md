@@ -1,6 +1,6 @@
 # activepieces/activepieces
 
-⭐ 26,330 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/activepieces/activepieces) · [官网](https://www.activepieces.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **开源无代码工作流自动化平台，可把集成发布为 MCP 服务器供 AI agent 使用**
 
@@ -11,7 +11,7 @@ Activepieces 是一个开源工作流自动化平台，提供无代码流程构�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

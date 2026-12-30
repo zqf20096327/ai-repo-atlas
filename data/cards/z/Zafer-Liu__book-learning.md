@@ -1,6 +1,6 @@
 # Zafer-Liu/book-learning
 
-⭐ 46 · Python · GPL-3.0 · 推送 2026-11-01 · [GitHub](https://github.com/Zafer-Liu/book-learning) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自托管多账户教材学习助手：AI 回答逐句附原文引用**
 
@@ -11,7 +11,7 @@ Flask 单实例自托管应用，上传 Markdown/TXT/DOCX 教材后提供问答�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

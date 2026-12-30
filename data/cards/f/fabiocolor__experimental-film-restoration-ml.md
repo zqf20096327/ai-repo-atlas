@@ -1,6 +1,6 @@
 # fabiocolor/experimental-film-restoration-ml
 
-⭐ 14 · Python · 推送 2026-12-27 · [GitHub](https://github.com/fabiocolor/experimental-film-restoration-ml) · [官网](https://fabiocolor.github.io/experimental-film-restoration-ml/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向胶片修复者的 ML 修复研究与工作流文档站**
 

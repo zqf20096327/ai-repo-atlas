@@ -1,6 +1,6 @@
 # AVISEngine/AVIS-Engine-Python-API
 
-⭐ 23 · Python · 推送 2026-11-26 · [GitHub](https://github.com/AVISEngine/AVIS-Engine-Python-API) · [官网](https://AVISEngine.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自动驾驶仿真软件 AVIS Engine 的 Python 控制与传感器数据接口库**
 

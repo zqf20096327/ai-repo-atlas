@@ -1,6 +1,6 @@
 # fishaudio/fish-audio-hermes
 
-⭐ 366 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/fishaudio/fish-audio-hermes) · [官网](https://fish.audio) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 Hermes agent 说话与听写的 Fish Audio 官方插件**
 
@@ -11,7 +11,7 @@ Fish Audio 官方维护的 Hermes Agent 插件，为 agent 接入 Fish Audio 语
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

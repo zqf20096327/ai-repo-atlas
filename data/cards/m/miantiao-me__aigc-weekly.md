@@ -1,6 +1,6 @@
 # miantiao-me/aigc-weekly
 
-⭐ 568 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/miantiao-me/aigc-weekly) · [官网](https://aigc-weekly.agi.li) · 个人维护 · 中文 README
+⭐ 568 · TypeScript · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/miantiao-me/aigc-weekly) · [官网](https://aigc-weekly.agi.li) · 个人维护 · 中文 README
 
 **由 AI Agent 自动策展的 AIGC 周刊网站**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "miantiao-me/aigc-weekly 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-10", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-18", "2026-12-30"]
     y-axis "stars" 565 --> 569
     line [567, 566, 567, 568, 568]
 ```
 
-2026-11-30 567 → 2026-12-29 568（+1）
+2026-12-01 567 → 2026-12-30 568（+1）
 
 
 ---

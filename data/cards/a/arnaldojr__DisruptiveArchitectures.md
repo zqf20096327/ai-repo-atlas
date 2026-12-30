@@ -1,6 +1,6 @@
 # arnaldojr/DisruptiveArchitectures
 
-⭐ 26 · Jupyter Notebook · 推送 2026-09-25 · [GitHub](https://github.com/arnaldojr/DisruptiveArchitectures) · [官网](https://arnaldojr.github.io/DisruptiveArchitectures/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **FIAP 课程仓库：IA 与 IoT 教学内容与实验**
 

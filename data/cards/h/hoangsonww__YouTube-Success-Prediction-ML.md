@@ -1,6 +1,6 @@
 # hoangsonww/YouTube-Success-Prediction-ML
 
-⭐ 21 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/hoangsonww/YouTube-Success-Prediction-ML) · [官网](https://hoangsonww.github.io/YouTube-Success-Prediction-ML/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 YouTube 频道表现预测与 MLOps 部署平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

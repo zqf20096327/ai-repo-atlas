@@ -1,6 +1,6 @@
 # swcstudiospace/PumpDesk
 
-⭐ 345 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/swcstudiospace/PumpDesk) · 组织维护
+⭐ 355 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/swcstudiospace/PumpDesk) · 组织维护
 
 **面向交易者的 AI 多智能体加密货币与 memecoin 风控交易台**
 
@@ -46,12 +46,12 @@ PumpDesk 是由十个专职 agent 席位（CHIEF、RISK、SCOUT 等）协作运�
 ```mermaid
 xychart-beta
     title "swcstudiospace/PumpDesk 星数(近 8 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 284 --> 350
-    line [289, 316, 324, 333, 336, 344, 345, 345]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 283 --> 361
+    line [289, 316, 324, 333, 336, 344, 345, 355]
 ```
 
-2026-12-21 289 → 2026-12-29 345（+56）
+2026-12-21 289 → 2026-12-30 355（+66）
 
 
 ---

@@ -1,6 +1,6 @@
 # hilo-mpc/hilo-mpc
 
-⭐ 204 · Python · LGPL-3.0 · 推送 2026-04-03 · [GitHub](https://github.com/hilo-mpc/hilo-mpc) · [官网](https://www.ccps.tu-darmstadt.de/research_ccps/hilo_mpc/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **机器学习支持的最优控制与估计 Python 工具箱**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | LGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

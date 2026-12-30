@@ -1,6 +1,6 @@
 # mengyou658/keywords
 
-⭐ 97 · HTML · 推送 2026-01-10 · [GitHub](https://github.com/mengyou658/keywords) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **个人开发资源链接清单：按关键词分类的教程与开源项目索引**
 

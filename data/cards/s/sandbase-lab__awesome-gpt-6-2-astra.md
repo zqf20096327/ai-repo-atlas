@@ -1,6 +1,6 @@
 # sandbase-lab/awesome-gpt-6-2-astra
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/sandbase-lab/awesome-gpt-6-2-astra) · [官网](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **GPT-6.2 Astra 生成视频与提示词的策展清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

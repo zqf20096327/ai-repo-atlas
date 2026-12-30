@@ -1,6 +1,6 @@
 # 404diavol-dotcom/prismation-lens
 
-⭐ 3 · C# · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/404diavol-dotcom/prismation-lens) · 个人维护
+⭐ 4 · C# · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/404diavol-dotcom/prismation-lens) · 个人维护
 
 **Windows 游戏屏幕翻译器：冻结画面取词，经自有 Gemini 学习英语**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "404diavol-dotcom/prismation-lens 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-28 3 → 2026-12-29 3（+0）
+2026-12-28 3 → 2026-12-30 4（+1）
 
 
 ---

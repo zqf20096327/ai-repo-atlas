@@ -1,6 +1,6 @@
 # dabit3/a2a-x402-typescript
 
-⭐ 107 · TypeScript · 推送 2026-07-07 · [GitHub](https://github.com/dabit3/a2a-x402-typescript) · 个人维护
+⭐ 108 · TypeScript · 推送 2026-07-07 · [GitHub](https://github.com/dabit3/a2a-x402-typescript) · 个人维护
 
 **给 AI agent 开发者：TypeScript 版 x402 加密支付协议库**
 
@@ -45,12 +45,12 @@ Python x402 支付协议扩展的 TypeScript 完整实现，用于 A2A（Agent-t
 ```mermaid
 xychart-beta
     title "dabit3/a2a-x402-typescript 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-07", "2026-12-29"]
-    y-axis "stars" 104 --> 108
-    line [105, 106, 107, 107]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-30"]
+    y-axis "stars" 104 --> 109
+    line [105, 106, 107, 108]
 ```
 
-2026-11-30 105 → 2026-12-29 107（+2）
+2026-12-01 105 → 2026-12-30 108（+3）
 
 
 ---

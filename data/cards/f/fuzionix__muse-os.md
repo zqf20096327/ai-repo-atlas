@@ -1,6 +1,6 @@
 # fuzionix/muse-os
 
-⭐ 39 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/fuzionix/muse-os) · 个人维护
+⭐ 163 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/fuzionix/muse-os) · 个人维护
 
 **为 Muse AI 构建的网页版桌面式 Muse Space：文件、终端、编辑器与系统状态**
 
@@ -47,12 +47,12 @@ Muse OS 不是真正的操作系统，而是一个在网页中模仿 OS 的桌�
 ```mermaid
 xychart-beta
     title "fuzionix/muse-os 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 27 --> 175
+    line [39, 163]
 ```
 
-2026-12-28 39 → 2026-12-29 39（+0）
+2026-12-28 39 → 2026-12-30 163（+124）
 
 
 ---

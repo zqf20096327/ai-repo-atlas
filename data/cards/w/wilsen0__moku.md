@@ -1,6 +1,6 @@
 # wilsen0/moku
 
-⭐ 30 · HTML · 推送 2026-10-23 · [GitHub](https://github.com/wilsen0/moku) · [官网](https://mokuapp.dev/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **移动/桌面跨平台 SSH 工作台：扫描并一键恢复远端 AI 编程会话**
 

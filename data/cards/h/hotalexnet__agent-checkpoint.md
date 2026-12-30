@@ -1,6 +1,6 @@
 # hotalexnet/agent-checkpoint
 
-⭐ 15 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/hotalexnet/agent-checkpoint) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让编码 agent 在会话/机器/模型间交接工作的检查点工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

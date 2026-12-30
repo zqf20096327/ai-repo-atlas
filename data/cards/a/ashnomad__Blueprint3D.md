@@ -1,6 +1,6 @@
 # ashnomad/Blueprint3D
 
-⭐ 10 · Python · 推送 2026-01-11 · [GitHub](https://github.com/ashnomad/Blueprint3D) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将 2D 户型图转换为 3D 建筑模型的深度学习管线**
 

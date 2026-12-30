@@ -1,6 +1,6 @@
 # Arittra-Bag/UsageHarbor
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Arittra-Bag/UsageHarbor) · [官网](https://usage-harbor.vercel.app) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Arittra-Bag/UsageHarbor) · [官网](https://usage-harbor.vercel.app) · 个人维护
 
 **本地桌面应用：汇总各 AI 编码工具的套餐额度与花费**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Arittra-Bag/UsageHarbor 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-17", "2026-12-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-17 4 → 2026-12-29 4（+0）
+2026-12-17 4 → 2026-12-30 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # yuxumin/PoinTr
 
-⭐ 878 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/yuxumin/PoinTr) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **基于 Transformer 的点云补全模型（ICCV 2021 Oral）**
 
@@ -11,7 +11,7 @@ PoinTr 是点云补全任务的 PyTorch 实现：将点云表示为带位置嵌�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

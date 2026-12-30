@@ -1,6 +1,6 @@
 # BotHarness/DeepSeekBot
 
-⭐ 1,138 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/BotHarness/DeepSeekBot) · [官网](https://tobs.app) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **有记忆与身份的多 Bot 团队平台，接入常用聊天软件**
 
@@ -11,7 +11,7 @@ Tobs（原名 DeepSeekBot）是运行在 DeepSeek Harness（DSH）插件宿主�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # acnlabs/OpenPersona
 
-⭐ 64 · Jupyter Notebook · MIT · 推送 2026-08-11 · [GitHub](https://github.com/acnlabs/OpenPersona) · [官网](https://openpersona.co) · 组织维护
+⭐ 65 · Jupyter Notebook · MIT · 推送 2026-08-11 · [GitHub](https://github.com/acnlabs/OpenPersona) · [官网](https://openpersona.co) · 组织维护
 
 **四层架构的 AI persona 生命周期框架：声明、生成、约束与演化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "acnlabs/OpenPersona 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-09", "2026-12-14", "2026-12-20", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 59 --> 65
-    line [61, 60, 61, 62, 63, 64, 64]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-14", "2026-12-20", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 59 --> 66
+    line [61, 60, 61, 62, 63, 64, 65]
 ```
 
-2026-11-30 61 → 2026-12-29 64（+3）
+2026-12-01 61 → 2026-12-30 65（+4）
 
 
 ---

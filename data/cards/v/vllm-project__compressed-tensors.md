@@ -1,6 +1,6 @@
 # vllm-project/compressed-tensors
 
-⭐ 344 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/vllm-project/compressed-tensors) · [官网](https://docs.vllm.ai/projects/compressed-tensors) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 LLM 开发者与研究人员，统一存储多种压缩量化模型的张量格式库**
 
@@ -11,7 +11,7 @@ compressed-tensors 扩展 safetensors 格式，以统一可扩展的格式存储
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

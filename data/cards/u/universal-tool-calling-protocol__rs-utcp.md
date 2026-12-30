@@ -1,6 +1,6 @@
 # universal-tool-calling-protocol/rs-utcp
 
-⭐ 61 · Rust · MPL-2.0 · 推送 2026-05-12 · [GitHub](https://github.com/universal-tool-calling-protocol/rs-utcp) · [官网](https://universal-tool-calling-protocol.github.io/rust/) · 组织维护
+⭐ 62 · Rust · MPL-2.0 · 推送 2026-05-12 · [GitHub](https://github.com/universal-tool-calling-protocol/rs-utcp) · [官网](https://universal-tool-calling-protocol.github.io/rust/) · 组织维护
 
 **UTCP 协议的 Rust 客户端：统一接口调用 12 种协议的工具**
 
@@ -47,12 +47,12 @@ Universal Tool Calling Protocol 的官方 Rust 实现，为开发者提供单一
 ```mermaid
 xychart-beta
     title "universal-tool-calling-protocol/rs-utcp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 60 --> 62
-    line [61, 61]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 60 --> 63
+    line [61, 62]
 ```
 
-2026-11-30 61 → 2026-12-29 61（+0）
+2026-12-01 61 → 2026-12-30 62（+1）
 
 
 ---

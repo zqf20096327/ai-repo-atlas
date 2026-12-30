@@ -1,6 +1,6 @@
 # itayinbarr/little-coder
 
-⭐ 2,788 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/itayinbarr/little-coder) · [官网](https://itayinbarr.github.io/little-coder/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为本地小模型调优的终端编码 Agent**
 
@@ -11,7 +11,7 @@ little-coder 是面向小型本地模型的终端编码 Agent，在 pi 之上叠
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # DatanoiseTV/revenant
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-07-05 · [GitHub](https://github.com/DatanoiseTV/revenant) · 个人维护
+⭐ 52 · Python · Apache-2.0 · 推送 2026-07-05 · [GitHub](https://github.com/DatanoiseTV/revenant) · 个人维护
 
 **面向被厂商弃维固件/二进制的 LLM 自动逆向工程引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DatanoiseTV/revenant 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-29"]
-    y-axis "stars" 14 --> 20
-    line [15, 16, 17, 18, 19, 19]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-30"]
+    y-axis "stars" 12 --> 55
+    line [15, 16, 17, 18, 19, 52]
 ```
 
-2026-11-30 15 → 2026-12-29 19（+4）
+2026-12-01 15 → 2026-12-30 52（+37）
 
 
 ---

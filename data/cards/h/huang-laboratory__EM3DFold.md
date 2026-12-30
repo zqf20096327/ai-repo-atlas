@@ -1,6 +1,6 @@
 # huang-laboratory/EM3DFold
 
-⭐ 11 · Python · 推送 2026-11-02 · [GitHub](https://github.com/huang-laboratory/EM3DFold) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **从冷冻电镜密度图自动构建蛋白质/RNA/DNA原子结构模型**
 

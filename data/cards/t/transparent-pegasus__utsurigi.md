@@ -1,6 +1,6 @@
 # transparent-pegasus/utsurigi
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-11-17 · [GitHub](https://github.com/transparent-pegasus/utsurigi) · 个人维护
 
 **为多服务 AI Bot 外置数据并统一管理的工具**
 
@@ -11,7 +11,7 @@ utsurigi 将 AI Bot 的数据外置到统一存储（默认经 Bot 连接器写�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ utsurigi 将 AI Bot 的数据外置到统一存储（默认经 Bot 连接器写�
 ```mermaid
 xychart-beta
     title "transparent-pegasus/utsurigi 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
-    y-axis "stars" 8 --> 10
-    line [9, 9]
+    x-axis ["2026-11-29", "2026-12-30"]
+    y-axis "stars" 8 --> 11
+    line [9, 10]
 ```
 
-2026-11-28 9 → 2026-12-27 9（+0）
+2026-11-29 9 → 2026-12-30 10（+1）
 
 
 ---

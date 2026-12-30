@@ -1,6 +1,6 @@
 # autogame-17/prism
 
-⭐ 21 · Go · AGPL-3.0 · 推送 2026-05-20 · [GitHub](https://github.com/autogame-17/prism) · 个人维护 · 中文 README
+⭐ 22 · Go · AGPL-3.0 · 推送 2026-05-20 · [GitHub](https://github.com/autogame-17/prism) · 个人维护 · 中文 README
 
 **桌面单二进制 LLM 网关：37 家供应商统一为一个 OpenAI 兼容端点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "autogame-17/prism 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22]
 ```
 
-2026-11-30 20 → 2026-12-29 21（+1）
+2026-12-01 20 → 2026-12-30 22（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # HKUDS/VideoRAG
 
-⭐ 3,558 · Python · NOASSERTION · 推送 2026-03-18 · [GitHub](https://github.com/HKUDS/VideoRAG) · [官网](https://arxiv.org/abs/2502.01549) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向用户的视频对话桌面应用：基于 VideoRAG 与超长视频问答**
 
@@ -11,7 +11,7 @@ HKUDS 团队推出的桌面应用 Vimo，让用户以自然语言与视频对话
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

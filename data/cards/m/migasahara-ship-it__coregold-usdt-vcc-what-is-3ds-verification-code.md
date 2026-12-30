@@ -1,6 +1,6 @@
 # migasahara-ship-it/coregold-usdt-vcc-what-is-3ds-verification-code
 
-⭐ 32 · 推送 2026-12-21 · [GitHub](https://github.com/migasahara-ship-it/coregold-usdt-vcc-what-is-3ds-verification-code) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 41 · 推送 2026-12-21 · [GitHub](https://github.com/migasahara-ship-it/coregold-usdt-vcc-what-is-3ds-verification-code) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **讲解 3DS 验证码机制及 CoreGold 虚拟卡获取验证码的教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "migasahara-ship-it/coregold-usdt-vcc-what-is-3ds-verification-code 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 7 --> 34
-    line [9, 15, 31, 32, 32]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 6 --> 44
+    line [9, 15, 31, 32, 41]
 ```
 
-2026-12-21 9 → 2026-12-29 32（+23）
+2026-12-21 9 → 2026-12-30 41（+32）
 
 
 ---

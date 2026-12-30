@@ -1,6 +1,6 @@
 # thingctx/thingctx
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/thingctx/thingctx) · [官网](https://thingctx.com) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/thingctx/thingctx) · [官网](https://thingctx.com) · 个人维护
 
 **把 API/设备描述转为 AI agent 工具的 Python 库，按操作授权**
 
@@ -46,12 +46,12 @@ thingctx 读取 W3C WoT Thing Description（JSON 文件，可从 OpenAPI 3.x 编
 ```mermaid
 xychart-beta
     title "thingctx/thingctx 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 16（+0）
 
 
 ---

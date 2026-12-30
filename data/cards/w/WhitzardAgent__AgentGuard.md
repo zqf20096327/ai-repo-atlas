@@ -1,6 +1,6 @@
 # WhitzardAgent/AgentGuard
 
-⭐ 166 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/WhitzardAgent/AgentGuard) · [官网](https://whitzard.tech/AgentGuard/) · 组织维护 · 中文 README
+⭐ 167 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/WhitzardAgent/AgentGuard) · [官网](https://whitzard.tech/AgentGuard/) · 组织维护 · 中文 README
 
 **面向 AI agent 的零信任安全防护层：策略化的访问控制与审计**
 
@@ -46,12 +46,12 @@ AgentGuard 是部署在 LLM 规划引擎与工具之间的安全防护组件，�
 ```mermaid
 xychart-beta
     title "WhitzardAgent/AgentGuard 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-22", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 160 --> 167
-    line [161, 162, 163, 164, 165, 166, 166]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-22", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 160 --> 168
+    line [161, 162, 163, 164, 165, 166, 167]
 ```
 
-2026-11-30 161 → 2026-12-29 166（+5）
+2026-12-01 161 → 2026-12-30 167（+6）
 
 
 ---

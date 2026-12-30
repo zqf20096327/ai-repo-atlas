@@ -1,6 +1,6 @@
 # ShioUmiusi/Intern.skill
 
-⭐ 14 · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/ShioUmiusi/Intern.skill) · 个人维护 · 中文 README
+⭐ 13 · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/ShioUmiusi/Intern.skill) · 个人维护 · 中文 README
 
 **给 Agent 使用者的可粘贴工作方法文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ShioUmiusi/Intern.skill 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 12 --> 15
+    line [14, 13]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-30 13（-1）
 
 
 ---

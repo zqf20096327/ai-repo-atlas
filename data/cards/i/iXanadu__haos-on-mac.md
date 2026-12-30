@@ -1,6 +1,6 @@
 # iXanadu/haos-on-mac
 
-⭐ 15 · MIT · 推送 2026-07-20 · [GitHub](https://github.com/iXanadu/haos-on-mac) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Mac Mini 上部署 HAOS 与本地 Ollama 语音助手教程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

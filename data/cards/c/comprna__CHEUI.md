@@ -1,6 +1,6 @@
 # comprna/CHEUI
 
-⭐ 46 · C++ · NOASSERTION · 推送 2026-06-07 · [GitHub](https://github.com/comprna/CHEUI) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从纳米孔直接 RNA 测序数据检测单分子 m6A/m5C 修饰的深度学习软件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

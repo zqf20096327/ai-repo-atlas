@@ -1,6 +1,6 @@
 # AI4S-YB/scAgent
 
-⭐ 16 · Go · 推送 2026-03-24 · [GitHub](https://github.com/AI4S-YB/scAgent) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向生物学家的无代码单细胞分析 LLM Agent 平台**
 

@@ -1,6 +1,6 @@
 # samirpatil2000/agentic-template
 
-⭐ 36 · Python · 推送 2026-06-02 · [GitHub](https://github.com/samirpatil2000/agentic-template) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 FastAPI + LangGraph AI 工作流编排模板**
 

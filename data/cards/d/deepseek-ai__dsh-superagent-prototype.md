@@ -1,6 +1,6 @@
 # deepseek-ai/dsh-superagent-prototype
 
-⭐ 25,805 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/deepseek-ai/dsh-superagent-prototype) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向单仓库的主动编码 agent 原型，打包为 DeepSeek Harness bundle**
 
@@ -11,7 +11,7 @@ DeepSeek 团队发布的研究原型：dsh-superagent 是针对单个 GitHub 仓
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # udaykdk/pixelant
 
-⭐ 23 · Jupyter Notebook · NOASSERTION · 推送 2026-02-11 · [GitHub](https://github.com/udaykdk/pixelant) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **神经网络逆向设计像素化微带天线的科研代码库**
 
@@ -11,7 +11,7 @@ IIT Madras 团队发布的天线逆向设计代码：以 12×12 二值像素表�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

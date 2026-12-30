@@ -1,6 +1,6 @@
 # weaviate/spark-connector
 
-⭐ 35 · Scala · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/weaviate/spark-connector) · [官网](https://weaviate.io/developers/weaviate/tutorials/spark-connector) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **向 Weaviate 向量数据库写入 Spark 数据的连接器**
 
@@ -11,7 +11,7 @@ Apache Spark 与 Weaviate 向量数据库之间的官方连接器：在 Spark �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

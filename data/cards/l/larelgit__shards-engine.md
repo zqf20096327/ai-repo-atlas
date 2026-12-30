@@ -1,6 +1,6 @@
 # larelgit/shards-engine
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/larelgit/shards-engine) · [官网](https://github.com/larelgit/shards-engine/blob/main/docs/manual.md) · 个人维护
+⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/larelgit/shards-engine) · [官网](https://github.com/larelgit/shards-engine/blob/main/docs/manual.md) · 个人维护
 
 **可被编码 Agent 从终端游玩与测试的确定性 Rust 游戏引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "larelgit/shards-engine 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-29"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-12-09", "2026-12-30"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-12-09 18 → 2026-12-29 18（+0）
+2026-12-09 18 → 2026-12-30 19（+1）
 
 
 ---

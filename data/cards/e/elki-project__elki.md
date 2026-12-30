@@ -1,6 +1,6 @@
 # elki-project/elki
 
-⭐ 834 · Java · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/elki-project/elki) · [官网](https://elki-project.github.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Java 数据挖掘框架：面向聚簇与离群检测算法研究**
 
@@ -11,7 +11,7 @@ AGPLv3 许可的开源 Java 数据挖掘软件，聚焦算法研究，侧重无�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

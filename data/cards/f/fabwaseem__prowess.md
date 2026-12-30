@@ -1,6 +1,6 @@
 # fabwaseem/prowess
 
-⭐ 8 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/fabwaseem/prowess) · [官网](https://prowess.fabwaseem.com) · 个人维护
+⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/fabwaseem/prowess) · [官网](https://prowess.fabwaseem.com) · 个人维护
 
 **统一管理 AI agent 技能、MCP 服务器与插件的桌面应用与 CLI**
 
@@ -45,12 +45,12 @@ Prowess 是一款桌面应用与命令行工具，用于在 37 个 AI coding age
 ```mermaid
 xychart-beta
     title "fabwaseem/prowess 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 6 --> 9
-    line [7, 8, 8]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 6 --> 12
+    line [7, 8, 11]
 ```
 
-2026-12-27 7 → 2026-12-29 8（+1）
+2026-12-27 7 → 2026-12-30 11（+4）
 
 
 ---

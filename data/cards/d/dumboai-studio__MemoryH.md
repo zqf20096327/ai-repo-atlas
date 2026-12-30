@@ -1,6 +1,6 @@
 # dumboai-studio/MemoryH
 
-⭐ 11 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dumboai-studio/MemoryH) · 组织维护 · 中文 README
+⭐ 11 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/dumboai-studio/MemoryH) · 组织维护 · 中文 README
 
 **给 AI Agent 提供嵌入式长期记忆存储与检索的 Rust 引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dumboai-studio/MemoryH 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-26 11 → 2026-12-29 11（+0）
+2026-12-26 11 → 2026-12-30 11（+0）
 
 
 ---

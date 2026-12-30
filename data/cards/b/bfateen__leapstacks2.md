@@ -1,6 +1,6 @@
 # bfateen/leapstacks2
 
-⭐ 60 · 推送 2026-02-22 · [GitHub](https://github.com/bfateen/leapstacks2) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **向自有 AWS 账号一键部署 AI agent/RAG/聊天应用的模板集**
 

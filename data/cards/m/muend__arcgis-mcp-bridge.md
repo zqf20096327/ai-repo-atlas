@@ -1,6 +1,6 @@
 # muend/arcgis-mcp-bridge
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/muend/arcgis-mcp-bridge) · [官网](https://pypi.org/project/arcgis-mcp-bridge/) · 个人维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/muend/arcgis-mcp-bridge) · [官网](https://pypi.org/project/arcgis-mcp-bridge/) · 个人维护
 
 **向 Claude Desktop 等暴露 ArcPy 引擎的本地 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "muend/arcgis-mcp-bridge 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-20", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 27 --> 32
-    line [28, 29, 30, 31, 31]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-20", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 27 --> 33
+    line [28, 29, 30, 31, 32]
 ```
 
-2026-11-30 28 → 2026-12-29 31（+3）
+2026-12-01 28 → 2026-12-30 32（+4）
 
 
 ---

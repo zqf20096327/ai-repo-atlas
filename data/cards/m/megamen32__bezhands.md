@@ -1,6 +1,6 @@
 # megamen32/bezhands
 
-⭐ 16 · Go · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/megamen32/bezhands) · [官网](https://became.bezrabotnyi.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 MCP 枢纽：让 AI 客户端控制已授权机器**
 
@@ -11,7 +11,7 @@ BezHands 提供 Server、Client 和 Full 三种组件：AI 客户端经 Server �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

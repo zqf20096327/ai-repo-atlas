@@ -1,6 +1,6 @@
 # Suraj1235/open-dynamic-workflows
 
-⭐ 50 · JavaScript · MIT · 推送 2026-07-09 · [GitHub](https://github.com/Suraj1235/open-dynamic-workflows) · [官网](https://github.com/Suraj1235/open-dynamic-workflows#readme) · 个人维护
+⭐ 49 · JavaScript · MIT · 推送 2026-07-09 · [GitHub](https://github.com/Suraj1235/open-dynamic-workflows) · [官网](https://github.com/Suraj1235/open-dynamic-workflows#readme) · 个人维护
 
 **本地多智能体工作流编排引擎，脚本而非模型做协调者**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Suraj1235/open-dynamic-workflows 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 49 --> 51
-    line [50, 50]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 48 --> 51
+    line [50, 49]
 ```
 
-2026-11-30 50 → 2026-12-29 50（+0）
+2026-12-01 50 → 2026-12-30 49（-1）
 
 
 ---

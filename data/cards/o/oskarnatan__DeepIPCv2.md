@@ -1,6 +1,6 @@
 # oskarnatan/DeepIPCv2
 
-⭐ 11 · Python · MIT · 推送 2026-01-12 · [GitHub](https://github.com/oskarnatan/DeepIPCv2) · [官网](https://oskarnatan.staff.ugm.ac.id/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自动驾驶车端感知与导航控制的深度学习实现代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

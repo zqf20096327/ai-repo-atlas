@@ -1,6 +1,6 @@
 # Labo-Lacourse/stepmix
 
-⭐ 94 · Python · MIT · 推送 2026-05-04 · [GitHub](https://github.com/Labo-Lacourse/stepmix) · [官网](https://stepmix.readthedocs.io/en/latest/index.html) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于伪似然的广义混合模型 Python 库：潜类别/潜剖面分析与聚类**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

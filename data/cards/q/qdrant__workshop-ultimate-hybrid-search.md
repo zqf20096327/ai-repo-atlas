@@ -1,6 +1,6 @@
 # qdrant/workshop-ultimate-hybrid-search
 
-⭐ 50 · Jupyter Notebook · 推送 2026-09-02 · [GitHub](https://github.com/qdrant/workshop-ultimate-hybrid-search) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Qdrant 混合检索实战教程：用 Query API 构建并评测混合搜索**
 

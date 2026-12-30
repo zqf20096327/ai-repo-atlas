@@ -1,6 +1,6 @@
 # doyle-lab-ucla/auto-qchem
 
-⭐ 134 · Python · GPL-3.0 · 推送 2026-01-14 · [GitHub](https://github.com/doyle-lab-ucla/auto-qchem) · [官网](https://doyle-lab-ucla.github.io/auto-qchem/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **有机分子 DFT 计算自动化生成与存储的工作流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

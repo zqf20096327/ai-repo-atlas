@@ -1,6 +1,6 @@
 # huggingface/physics-intern
 
-⭐ 36 · Shell · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/physics-intern) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **驱动 AI 编码代理执行理论物理研究的方法论包**
 

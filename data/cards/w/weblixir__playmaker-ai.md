@@ -1,6 +1,6 @@
 # weblixir/playmaker-ai
 
-⭐ 6 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/weblixir/playmaker-ai) · 组织维护
+⭐ 7 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/weblixir/playmaker-ai) · 组织维护
 
 **本地开源模型的结构化决策服务：给 AI agent 的下一步提供判断**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "weblixir/playmaker-ai 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-25", "2026-12-30"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-12-25 6 → 2026-12-29 6（+0）
+2026-12-25 6 → 2026-12-30 7（+1）
 
 
 ---

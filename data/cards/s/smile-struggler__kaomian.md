@@ -1,6 +1,6 @@
 # smile-struggler/kaomian
 
-⭐ 108 · 推送 2026-04-19 · [GitHub](https://github.com/smile-struggler/kaomian) · 个人维护 · 中文 README
+⭐ 107 · 推送 2026-04-19 · [GitHub](https://github.com/smile-struggler/kaomian) · 个人维护 · 中文 README
 
 **从真实面经帖聚合出的 AI Agent 面试高频题库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "smile-struggler/kaomian 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-27", "2026-12-30"]
     y-axis "stars" 103 --> 109
-    line [104, 105, 107, 108, 108]
+    line [104, 105, 107, 108, 107]
 ```
 
-2026-11-30 104 → 2026-12-29 108（+4）
+2026-12-01 104 → 2026-12-30 107（+3）
 
 
 ---

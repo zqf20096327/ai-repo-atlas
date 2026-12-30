@@ -1,6 +1,6 @@
 # microsoft/fara
 
-⭐ 6,266 · Python · MIT · 推送 2026-09-22 · [GitHub](https://github.com/microsoft/fara) · [官网](https://www.microsoft.com/en-us/research/articles/fara1-5-computer-use-agent/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **微软的计算机使用 agent 模型家族（4B/9B/27B）**
 
@@ -11,7 +11,7 @@ Fara1.5 是基于 Qwen3.5 训练的原生 Computer Use Agent 模型家族，含 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

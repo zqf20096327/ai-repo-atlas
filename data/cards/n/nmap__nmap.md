@@ -1,6 +1,6 @@
 # nmap/nmap
 
-⭐ 14,381 · C · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/nmap/nmap) · [官网](https://svn.nmap.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **网络扫描与主机发现工具，供网络管理员使用**
 
@@ -11,7 +11,7 @@ GitHub 上的 Nmap 官方 SVN 镜像仓库。Nmap 是网络扫描工具（Networ
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `dual` | NOASSERTION |
+| 许可风险 | `dual` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

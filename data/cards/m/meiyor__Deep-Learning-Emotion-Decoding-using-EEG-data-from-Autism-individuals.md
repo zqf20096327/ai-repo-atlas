@@ -1,6 +1,6 @@
 # meiyor/Deep-Learning-Emotion-Decoding-using-EEG-data-from-Autism-individuals
 
-⭐ 61 · Python · 推送 2026-03-28 · [GitHub](https://github.com/meiyor/Deep-Learning-Emotion-Decoding-using-EEG-data-from-Autism-individuals) · [官网](https://www.lernerlab.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 CNN 对自闭症群体 EEG 数据做情绪解码的科研代码**
 

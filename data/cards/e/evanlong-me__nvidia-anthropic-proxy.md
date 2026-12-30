@@ -1,6 +1,6 @@
 # evanlong-me/nvidia-anthropic-proxy
 
-⭐ 39 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/evanlong-me/nvidia-anthropic-proxy) · 个人维护 · 中文 README
+⭐ 39 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/evanlong-me/nvidia-anthropic-proxy) · 个人维护 · 中文 README
 
 **让 Claude Code 使用 NVIDIA NIM 及 OpenAI 兼容 API 的代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "evanlong-me/nvidia-anthropic-proxy 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-17", "2026-12-30"]
     y-axis "stars" 37 --> 40
     line [39, 38, 39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-30 39（+0）
 
 
 ---

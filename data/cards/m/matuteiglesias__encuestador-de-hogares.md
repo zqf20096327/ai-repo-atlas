@@ -1,6 +1,6 @@
 # matuteiglesias/encuestador-de-hogares
 
-⭐ 10 · Jupyter Notebook · 推送 2026-10-25 · [GitHub](https://github.com/matuteiglesias/encuestador-de-hogares) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **阿根廷住户调查 ML 管线：由 EPH 证据推断目标期住户福利量**
 

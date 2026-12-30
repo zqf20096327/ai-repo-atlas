@@ -1,6 +1,6 @@
 # kstevica/captain-claw
 
-⭐ 210 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kstevica/captain-claw) · [官网](https://captain-claw.com) · 个人维护
+⭐ 210 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kstevica/captain-claw) · [官网](https://captain-claw.com) · 个人维护
 
 **自托管多智能体平台：编排团队、记忆、编码流水线与语音设备**
 
@@ -46,12 +46,12 @@ Python 编写的自托管多智能体平台（MIT 许可），提供 7 种编排
 ```mermaid
 xychart-beta
     title "kstevica/captain-claw 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-30"]
     y-axis "stars" 200 --> 211
     line [201, 202, 203, 204, 208, 209, 210, 210]
 ```
 
-2026-11-30 201 → 2026-12-29 210（+9）
+2026-12-01 201 → 2026-12-30 210（+9）
 
 
 ---

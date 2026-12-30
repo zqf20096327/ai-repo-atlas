@@ -1,6 +1,6 @@
 # Phenzic/shiplogue
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Phenzic/shiplogue) · [官网](https://shiplogue.dev/) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Phenzic/shiplogue) · [官网](https://shiplogue.dev/) · 组织维护
 
 **给开发者把编码与 AI agent 活动自动汇编成每日站会草稿的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Phenzic/shiplogue 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-13", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-13", "2026-12-17", "2026-12-30"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-12-04 10 → 2026-12-29 13（+3）
+2026-12-04 10 → 2026-12-30 13（+3）
 
 
 ---

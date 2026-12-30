@@ -1,6 +1,6 @@
 # liamsmith86/talaria-webui
 
-⭐ 13 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/liamsmith86/talaria-webui) · [官网](https://fly.withtalaria.com/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/liamsmith86/talaria-webui) · [官网](https://fly.withtalaria.com/) · 个人维护
 
 **自托管的 Hermes Agent 网页聊天界面**
 
@@ -45,12 +45,12 @@ Talaria WebUI 是一个轻量级 Web 应用，通过 Hermes Agent 的 API 服务
 ```mermaid
 xychart-beta
     title "liamsmith86/talaria-webui 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-22", "2026-12-30"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-30 11 → 2026-12-29 13（+2）
+2026-12-01 11 → 2026-12-30 13（+2）
 
 
 ---

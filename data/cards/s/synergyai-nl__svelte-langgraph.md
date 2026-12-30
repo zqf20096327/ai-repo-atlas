@@ -1,6 +1,6 @@
 # synergyai-nl/svelte-langgraph
 
-⭐ 14 · TypeScript · Unlicense · 推送 2026-12-11 · [GitHub](https://github.com/synergyai-nl/svelte-langgraph) · [官网](https://svelte-langgraph-demo.synergyai.nl/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 LangGraph Agent 的 SvelteKit LLM 前端模板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Unlicense |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

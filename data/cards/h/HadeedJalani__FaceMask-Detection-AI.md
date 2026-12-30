@@ -1,6 +1,6 @@
 # HadeedJalani/FaceMask-Detection-AI
 
-⭐ 11 · Python · 推送 2026-09-03 · [GitHub](https://github.com/HadeedJalani/FaceMask-Detection-AI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **检测图像/视频/摄像头中人脸口罩佩戴的 YOLO 应用**
 

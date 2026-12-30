@@ -1,6 +1,6 @@
 # csjad/zcode-mobile
 
-⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/csjad/zcode-mobile) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/csjad/zcode-mobile) · 个人维护 · 中文 README
 
 **在手机上远程查看和操控电脑端 ZCode 任务的控制台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "csjad/zcode-mobile 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-24", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-24 3 → 2026-12-29 3（+0）
+2026-12-24 3 → 2026-12-30 4（+1）
 
 
 ---

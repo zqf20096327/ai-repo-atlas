@@ -1,6 +1,6 @@
 # havingautism/Qurio
 
-⭐ 45 · JavaScript · NOASSERTION · 推送 2026-06-25 · [GitHub](https://github.com/havingautism/Qurio) · [官网](https://havingautism.github.io/Qurio/) · 个人维护 · 中文 README
+⭐ 46 · JavaScript · NOASSERTION · 推送 2026-06-25 · [GitHub](https://github.com/havingautism/Qurio) · [官网](https://havingautism.github.io/Qurio/) · 个人维护 · 中文 README
 
 **自托管多模型 AI 知识工作台：深度研究、Agent 与工具编排**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "havingautism/Qurio 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 44 --> 46
-    line [45, 45]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 44 --> 47
+    line [45, 46]
 ```
 
-2026-11-30 45 → 2026-12-29 45（+0）
+2026-12-01 45 → 2026-12-30 46（+1）
 
 
 ---

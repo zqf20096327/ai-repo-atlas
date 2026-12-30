@@ -1,6 +1,6 @@
 # teddykoker/blog
 
-⭐ 200 · Jupyter Notebook · MIT · 推送 2026-11-11 · [GitHub](https://github.com/teddykoker/blog) · [官网](https://teddykoker.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人博客站点源码，含机器学习文章的 Notebook**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Simple-Attention-Sparsification
 
-⭐ 69 · Python · 推送 2026-09-14 · [GitHub](https://github.com/Tencent-Hunyuan/Simple-Attention-Sparsification) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **论文代码：可端到端优化上下文排序的门控稀疏注意力方法 SAS**
 

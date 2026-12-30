@@ -1,6 +1,6 @@
 # PacificAI/langtest
 
-⭐ 561 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/PacificAI/langtest) · [官网](http://langtest.org/) · 组织维护
+⭐ 563 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/PacificAI/langtest) · [官网](http://langtest.org/) · 组织维护
 
 **LLM/NLP 模型安全与质量评测库，60+ 类测试一行代码执行**
 
@@ -46,12 +46,12 @@ Python 评测库 LangTest，面向数据科学家与 NLP 从业者：对 NLP 模
 ```mermaid
 xychart-beta
     title "PacificAI/langtest 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 559 --> 562
-    line [560, 561, 561]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-30"]
+    y-axis "stars" 559 --> 564
+    line [560, 561, 563]
 ```
 
-2026-11-30 560 → 2026-12-29 561（+1）
+2026-12-01 560 → 2026-12-30 563（+3）
 
 
 ---

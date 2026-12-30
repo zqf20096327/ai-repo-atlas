@@ -1,6 +1,6 @@
 # executordk/executor-community
 
-⭐ 61 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/executordk/executor-community) · [官网](https://executor.dk) · 组织维护
+⭐ 62 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/executordk/executor-community) · [官网](https://executor.dk) · 组织维护
 
 **Windows 桌面工作流/启动器应用的社区资源仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "executordk/executor-community 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 58 --> 62
-    line [59, 60, 61, 61]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 58 --> 63
+    line [59, 60, 61, 62]
 ```
 
-2026-11-30 59 → 2026-12-29 61（+2）
+2026-12-01 59 → 2026-12-30 62（+3）
 
 
 ---

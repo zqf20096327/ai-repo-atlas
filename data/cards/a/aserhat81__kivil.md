@@ -1,6 +1,6 @@
 # aserhat81/kivil
 
-⭐ 14 · C# · MIT · 推送 2026-07-21 · [GitHub](https://github.com/aserhat81/kivil) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ESP32-S3 桌面助手固件与 Windows Bridge，带可选本地 AI 语音**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

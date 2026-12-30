@@ -1,6 +1,6 @@
 # holasoymalva/deepseek-cli
 
-⭐ 336 · TypeScript · MIT · 推送 2026-07-23 · [GitHub](https://github.com/holasoymalva/deepseek-cli) · [官网](https://deepseek-cli.vercel.app/) · 个人维护
+⭐ 337 · TypeScript · MIT · 推送 2026-07-23 · [GitHub](https://github.com/holasoymalva/deepseek-cli) · [官网](https://deepseek-cli.vercel.app/) · 个人维护
 
 **调用 DeepSeek Coder 模型的命令行 AI 编程助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "holasoymalva/deepseek-cli 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-16", "2026-12-19", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 331 --> 337
-    line [332, 333, 334, 335, 336, 336]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-16", "2026-12-19", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 331 --> 338
+    line [332, 333, 334, 335, 336, 337]
 ```
 
-2026-11-30 332 → 2026-12-29 336（+4）
+2026-12-01 332 → 2026-12-30 337（+5）
 
 
 ---

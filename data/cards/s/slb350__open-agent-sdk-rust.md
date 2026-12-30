@@ -1,6 +1,6 @@
 # slb350/open-agent-sdk-rust
 
-⭐ 26 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/slb350/open-agent-sdk-rust) · 个人维护
+⭐ 26 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/slb350/open-agent-sdk-rust) · 个人维护
 
 **Rust SDK：对接本地/云端模型服务器构建 AI agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "slb350/open-agent-sdk-rust 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-30 26（+0）
 
 
 ---

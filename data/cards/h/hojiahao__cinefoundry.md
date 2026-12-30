@@ -1,6 +1,6 @@
 # hojiahao/cinefoundry
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-10-19 · [GitHub](https://github.com/hojiahao/cinefoundry) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在单台 DGX Spark 上运行的 agent 电影制片厂：一句话生成成片**
 
@@ -11,7 +11,7 @@ Cinefoundry 在单台 NVIDIA DGX Spark 上以 26 个角色 agent（创意总监�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # connwang7/JobAgent-MultiAgent
 
-⭐ 12 · Python · 推送 2026-09-26 · [GitHub](https://github.com/connwang7/JobAgent-MultiAgent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向求职者的多智能体求职助手：简历分析、岗位搜索、求职信生成**
 

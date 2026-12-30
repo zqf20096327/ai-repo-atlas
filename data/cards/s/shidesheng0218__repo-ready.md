@@ -1,6 +1,6 @@
 # shidesheng0218/repo-ready
 
-⭐ 23 · JavaScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/shidesheng0218/repo-ready) · [官网](https://www.npmjs.com/package/@shidesheng0218/repo-ready) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **检查仓库是否适合 AI 编程代理协作的 CLI 工具**
 
@@ -11,7 +11,7 @@ CLI 优先的 AI 编程代理就绪度检查与修复工具：静态扫描仓库
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

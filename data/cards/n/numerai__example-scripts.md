@@ -1,6 +1,6 @@
 # numerai/example-scripts
 
-⭐ 1,214 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/numerai/example-scripts) · [官网](https://numer.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Numerai 锦标赛官方入门脚本与教程笔记本集合**
 
@@ -11,7 +11,7 @@ Numerai 官方提供的入门资料库：包含代理（Agent）使用示例—�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

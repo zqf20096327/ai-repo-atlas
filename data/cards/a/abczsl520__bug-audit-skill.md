@@ -1,6 +1,6 @@
 # abczsl520/bug-audit-skill
 
-⭐ 20 · 推送 2026-10-20 · [GitHub](https://github.com/abczsl520/bug-audit-skill) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **OpenClaw agent 技能：Node.js 项目动态 bug 审计方法论**
 

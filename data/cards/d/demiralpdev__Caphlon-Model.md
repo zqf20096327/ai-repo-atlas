@@ -1,6 +1,6 @@
 # demiralpdev/Caphlon-Model
 
-⭐ 23 · HTML · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/demiralpdev/Caphlon-Model) · [官网](https://caphlon.dev) · 个人维护 · 中文 README
+⭐ 24 · HTML · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/demiralpdev/Caphlon-Model) · [官网](https://caphlon.dev) · 个人维护 · 中文 README
 
 **6 GB VRAM/8 GB RAM 本地运行 Qwen 3.8 27B 的极小 GGUF 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "demiralpdev/Caphlon-Model 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-30 24（+1）
 
 
 ---

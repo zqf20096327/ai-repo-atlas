@@ -1,6 +1,6 @@
 # 19PINE-AI/programmable-kv
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/19PINE-AI/programmable-kv) · [官网](https://01.me/research/programmable-kv/) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/19PINE-AI/programmable-kv) · [官网](https://01.me/research/programmable-kv/) · 组织维护
 
 **可编辑/可组合 KV Cache 的论文配套代码与实验系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "19PINE-AI/programmable-kv 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-30 18（+1）
 
 
 ---

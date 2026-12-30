@@ -1,6 +1,6 @@
 # swaraj-khan/pocketfire
 
-⭐ 9 · Swift · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/swaraj-khan/pocketfire) · [官网](https://swaraj-khan.github.io/pocketfire/) · 个人维护
+⭐ 9 · Swift · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/swaraj-khan/pocketfire) · [官网](https://swaraj-khan.github.io/pocketfire/) · 个人维护
 
 **iPhone 端离线私有 AI 聊天应用：本地运行 30+ 开源模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "swaraj-khan/pocketfire 星数(近 6 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-28", "2026-12-30"]
     y-axis "stars" 2 --> 10
     line [3, 4, 6, 8, 9, 9]
 ```
 
-2026-12-18 3 → 2026-12-29 9（+6）
+2026-12-18 3 → 2026-12-30 9（+6）
 
 
 ---

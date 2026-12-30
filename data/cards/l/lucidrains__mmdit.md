@@ -1,6 +1,6 @@
 # lucidrains/mmdit
 
-⭐ 564 · Python · MIT · 推送 2026-01-18 · [GitHub](https://github.com/lucidrains/mmdit) · 个人维护
+⭐ 565 · Python · MIT · 推送 2026-01-18 · [GitHub](https://github.com/lucidrains/mmdit) · 个人维护
 
 **PyTorch 实现的 MMDiT 层，出自 Stable Diffusion 3**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/mmdit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 563 --> 565
-    line [564, 564]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 563 --> 566
+    line [564, 565]
 ```
 
-2026-11-30 564 → 2026-12-29 564（+0）
+2026-12-01 564 → 2026-12-30 565（+1）
 
 
 ---

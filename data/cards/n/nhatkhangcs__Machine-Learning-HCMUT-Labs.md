@@ -1,6 +1,6 @@
 # nhatkhangcs/Machine-Learning-HCMUT-Labs
 
-⭐ 10 · Jupyter Notebook · 推送 2026-06-27 · [GitHub](https://github.com/nhatkhangcs/Machine-Learning-HCMUT-Labs) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给机器学习课学生的实验代码与教程仓库**
 

@@ -1,6 +1,6 @@
 # Visual-Intelligence-UMN/GNN-101
 
-⭐ 48 · TypeScript · 推送 2026-03-10 · [GitHub](https://github.com/Visual-Intelligence-UMN/GNN-101) · [官网](https://visual-intelligence-umn.github.io/GNN-101/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在浏览器中交互式学习图神经网络的可视化教育工具**
 

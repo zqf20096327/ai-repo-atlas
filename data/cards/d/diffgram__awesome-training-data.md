@@ -1,6 +1,6 @@
 # diffgram/awesome-training-data
 
-⭐ 12 · 推送 2026-06-12 · [GitHub](https://github.com/diffgram/awesome-training-data) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **训练数据工具与平台策展清单（标注、数据质量、工作流）**
 

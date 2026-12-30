@@ -1,6 +1,6 @@
 # aminmadaniofficial/bale-mcp-server
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/aminmadaniofficial/bale-mcp-server) · 个人维护
 
 **让 LLM 操作 Bale Messenger 账号的 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aminmadaniofficial/bale-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-17"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-19", "2026-12-30"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-18 14 → 2026-12-17 14（+0）
+2026-11-19 14 → 2026-12-30 15（+1）
 
 
 ---

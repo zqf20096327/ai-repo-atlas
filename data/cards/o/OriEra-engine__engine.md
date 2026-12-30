@@ -1,6 +1,6 @@
 # OriEra-engine/engine
 
-⭐ 36 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/OriEra-engine/engine) · [官网](https://oriera-engine.github.io/engine/) · 组织维护 · 中文 README
+⭐ 36 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/OriEra-engine/engine) · [官网](https://oriera-engine.github.io/engine/) · 组织维护 · 中文 README
 
 **AI 驱动、可自演化的跨平台开放 3D 世界引擎运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OriEra-engine/engine 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-09", "2026-12-30"]
     y-axis "stars" 33 --> 37
     line [34, 35, 36, 36]
 ```
 
-2026-11-30 34 → 2026-12-29 36（+2）
+2026-12-01 34 → 2026-12-30 36（+2）
 
 
 ---

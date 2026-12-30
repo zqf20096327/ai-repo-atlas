@@ -1,6 +1,6 @@
 # matheofernandes27-lang/Dark-gpt-v1-free
 
-⭐ 31 · TypeScript · MIT · 推送 2026-09-20 · [GitHub](https://github.com/matheofernandes27-lang/Dark-gpt-v1-free) · [官网](https://dark-gpt-v1-free.vercel.app) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-09-20 · [GitHub](https://github.com/matheofernandes27-lang/Dark-gpt-v1-free) · [官网](https://dark-gpt-v1-free.vercel.app) · 个人维护
 
 **面向网络安全研究的无限制 AI 对话 CLI 助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "matheofernandes27-lang/Dark-gpt-v1-free 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 21 --> 32
-    line [22, 23, 24, 25, 26, 27, 29, 30, 31, 31]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 21 --> 33
+    line [22, 23, 24, 25, 26, 27, 29, 30, 31, 32]
 ```
 
-2026-11-30 22 → 2026-12-29 31（+9）
+2026-12-01 22 → 2026-12-30 32（+10）
 
 
 ---

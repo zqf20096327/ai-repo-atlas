@@ -1,6 +1,6 @@
 # EESJGong/Graph-CAD
 
-⭐ 107 · Python · 推送 2026-03-30 · [GitHub](https://github.com/EESJGong/Graph-CAD) · 组织维护
+⭐ 108 · Python · 推送 2026-03-30 · [GitHub](https://github.com/EESJGong/Graph-CAD) · 组织维护
 
 **图结构中介的 Text-to-CAD 框架：自然语言生成可执行 Blender 代码**
 
@@ -45,12 +45,12 @@ ICLR 2026 论文的官方代码库：将文本到 CAD 的生成分解为三阶�
 ```mermaid
 xychart-beta
     title "EESJGong/Graph-CAD 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-27", "2026-12-30"]
     y-axis "stars" 106 --> 109
-    line [107, 108, 107, 107]
+    line [107, 108, 107, 108]
 ```
 
-2026-11-30 107 → 2026-12-29 107（+0）
+2026-12-01 107 → 2026-12-30 108（+1）
 
 
 ---

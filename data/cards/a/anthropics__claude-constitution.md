@@ -1,6 +1,6 @@
 # anthropics/claude-constitution
 
-⭐ 193 · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/anthropics/claude-constitution) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向公众的 Claude 价值观与行为准则文档集**
 
@@ -11,7 +11,7 @@ Anthropic 发布的 Claude Constitution 仓库，收录描述 Claude 应体现�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

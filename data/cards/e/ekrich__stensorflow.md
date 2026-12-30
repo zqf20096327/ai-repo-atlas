@@ -1,6 +1,6 @@
 # ekrich/stensorflow
 
-⭐ 43 · Scala · NOASSERTION · 推送 2026-09-09 · [GitHub](https://github.com/ekrich/stensorflow) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 Scala Native 开发者：在 Scala Native 平台绑定 TensorFlow C API**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

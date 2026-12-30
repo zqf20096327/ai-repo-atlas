@@ -1,6 +1,6 @@
 # Tbench-AI/relaybench
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Tbench-AI/relaybench) · [官网](https://relay.tbench.in) · 组织维护
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Tbench-AI/relaybench) · [官网](https://relay.tbench.in) · 组织维护
 
 **面向开发者的多智能体编码交接基准与 HANDOFF.md 质检 CLI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tbench-AI/relaybench 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-24", "2026-12-30"]
+    y-axis "stars" 2 --> 8
+    line [3, 7]
 ```
 
-2026-12-24 3 → 2026-12-29 3（+0）
+2026-12-24 3 → 2026-12-30 7（+4）
 
 
 ---

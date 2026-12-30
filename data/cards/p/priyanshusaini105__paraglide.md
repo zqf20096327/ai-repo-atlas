@@ -1,6 +1,6 @@
 # priyanshusaini105/paraglide
 
-⭐ 42 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/priyanshusaini105/paraglide) · [官网](https://priyanshusaini105.github.io/paraglide/) · 个人维护
+⭐ 42 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/priyanshusaini105/paraglide) · [官网](https://priyanshusaini105.github.io/paraglide/) · 个人维护
 
 **开源语音电脑操作 agent：说话即控制 Linux/Windows 桌面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "priyanshusaini105/paraglide 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-27", "2026-12-30"]
     y-axis "stars" 33 --> 44
     line [34, 39, 43, 42, 42]
 ```
 
-2026-12-18 34 → 2026-12-29 42（+8）
+2026-12-18 34 → 2026-12-30 42（+8）
 
 
 ---

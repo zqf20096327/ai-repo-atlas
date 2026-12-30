@@ -1,6 +1,6 @@
 # TokenDanceLab/AgentHub
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/TokenDanceLab/AgentHub) · [官网](https://hub.tokendancelab.com) · 组织维护 · 中文 README
+⭐ 15 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/TokenDanceLab/AgentHub) · [官网](https://hub.tokendancelab.com/) · 组织维护 · 中文 README
 
 **把 AI Agent 拉进 IM 群聊协作的多智能体平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TokenDanceLab/AgentHub 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-30 15（+0）
 
 
 ---

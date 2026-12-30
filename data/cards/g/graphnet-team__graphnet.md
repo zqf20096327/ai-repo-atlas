@@ -1,6 +1,6 @@
 # graphnet-team/graphnet
 
-⭐ 122 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/graphnet-team/graphnet) · [官网](https://graphnet-team.github.io/graphnet/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **中微子望远镜事件重建的深度学习 Python 框架**
 
@@ -11,7 +11,7 @@ GraphNeT 是面向中微子望远镜（IceCube、KM3NeT 等）的开源 Python �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

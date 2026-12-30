@@ -1,6 +1,6 @@
 # vijaymasand/PyChem-Pro
 
-⭐ 412 · Python · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/vijaymasand/PyChem-Pro) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **纯 Python 实现的化学桌面应用与化学信息学库**
 
@@ -11,7 +11,7 @@ PyChem-Pro 是基于 Python 3.10+ 与 PySide6/NumPy 的桌面化学应用及 Pyt
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

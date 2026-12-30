@@ -1,6 +1,6 @@
 # blueprints-for-text-analytics-python/blueprints-text
 
-⭐ 275 · Jupyter Notebook · Apache-2.0 · 推送 2026-05-28 · [GitHub](https://github.com/blueprints-for-text-analytics-python/blueprints-text) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **O'Reilly《Blueprints for Text Analytics Using Python》配套代码 notebook 集**
 
@@ -11,7 +11,7 @@ O'Reilly 2020 年出版的 Python 文本分析书籍的官方代码仓库：按 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

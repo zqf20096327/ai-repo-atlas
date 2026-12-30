@@ -1,6 +1,6 @@
 # bentoml/BentoVLLM
 
-⭐ 176 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/bentoml/BentoVLLM) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 vLLM 与 BentoML 自托管部署开源 LLM 的示例集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

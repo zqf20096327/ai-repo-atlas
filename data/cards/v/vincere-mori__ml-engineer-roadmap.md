@@ -1,6 +1,6 @@
 # vincere-mori/ml-engineer-roadmap
 
-⭐ 26 · CC-BY-SA-4.0 · 推送 2026-11-28 · [GitHub](https://github.com/vincere-mori/ml-engineer-roadmap) · 个人维护
+⭐ 26 · Jupyter Notebook · CC-BY-SA-4.0 · 推送 2026-12-29 · [GitHub](https://github.com/vincere-mori/ml-engineer-roadmap) · 个人维护
 
 **俄语市场 ML 工程师求职路线图与 AI 模拟面试技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vincere-mori/ml-engineer-roadmap 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-30 26（+0）
 
 
 ---

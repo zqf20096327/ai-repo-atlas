@@ -1,6 +1,6 @@
 # stepfun-ai/Step1X-Edit
 
-⭐ 2,274 · Python · Apache-2.0 · 推送 2026-04-29 · [GitHub](https://github.com/stepfun-ai/Step1X-Edit) · [官网](https://step1x-edit.github.io) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **阶跃开源图像编辑模型：指令驱动的图像编辑与生成**
 
@@ -11,7 +11,7 @@ Step1X-Edit 是 StepFun（阶跃星辰）发布的开源图像编辑模型，采
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |

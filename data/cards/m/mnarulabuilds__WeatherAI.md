@@ -1,6 +1,6 @@
 # mnarulabuilds/WeatherAI
 
-⭐ 30 · Python · 推送 2026-12-20 · [GitHub](https://github.com/mnarulabuilds/WeatherAI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **神经网络天气分类与特征预测的桌面应用**
 

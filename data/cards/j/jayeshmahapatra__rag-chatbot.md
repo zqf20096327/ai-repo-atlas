@@ -1,6 +1,6 @@
 # jayeshmahapatra/rag-chatbot
 
-⭐ 11 · Python · MIT · 推送 2026-06-05 · [GitHub](https://github.com/jayeshmahapatra/rag-chatbot) · [官网](https://chat.jayeshdev.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为个人技术博客搭建的 RAG 问答聊天机器人**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

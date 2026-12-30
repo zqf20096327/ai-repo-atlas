@@ -1,6 +1,6 @@
 # cocoonstack/cocoon
 
-⭐ 275 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/cocoonstack/cocoon) · [官网](https://cocoonstack.github.io/cocoon/) · 组织维护
+⭐ 276 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/cocoonstack/cocoon) · [官网](https://cocoonstack.github.io/cocoon/) · 组织维护
 
 **基于 Cloud Hypervisor 的轻量 MicroVM 引擎，类 Docker CLI 管理 VM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cocoonstack/cocoon 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-15", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-15", "2026-12-24", "2026-12-30"]
     y-axis "stars" 271 --> 277
-    line [272, 273, 274, 275, 276, 275, 275]
+    line [272, 273, 274, 275, 276, 275, 276]
 ```
 
-2026-11-30 272 → 2026-12-29 275（+3）
+2026-12-01 272 → 2026-12-30 276（+4）
 
 
 ---

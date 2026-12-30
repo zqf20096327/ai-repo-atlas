@@ -1,6 +1,6 @@
 # mrconter1/vibemathed
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/mrconter1/vibemathed) · [官网](https://vibemathed.com) · 组织维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/mrconter1/vibemathed) · [官网](https://vibemathed.com) · 组织维护
 
 **记录被 AI 求解的数学问题的社区策展目录**
 
@@ -46,12 +46,12 @@ vibemathed.com 的源码仓库：一个由社区维护的网站，追踪、策�
 ```mermaid
 xychart-beta
     title "mrconter1/vibemathed 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-30"]
     y-axis "stars" 34 --> 38
     line [35, 36, 37, 37]
 ```
 
-2026-11-30 35 → 2026-12-29 37（+2）
+2026-12-01 35 → 2026-12-30 37（+2）
 
 
 ---

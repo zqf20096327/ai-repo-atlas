@@ -1,6 +1,6 @@
 # samarinm/APML
 
-⭐ 10 · Jupyter Notebook · 推送 2026-05-20 · [GitHub](https://github.com/samarinm/APML) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **巴塞尔大学高级 Python 与机器学习课程材料集**
 

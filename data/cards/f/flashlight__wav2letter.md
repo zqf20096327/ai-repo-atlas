@@ -1,6 +1,6 @@
 # flashlight/wav2letter
 
-⭐ 6,441 · C++ · NOASSERTION · 推送 2026-08-28 · [GitHub](https://github.com/flashlight/wav2letter) · [官网](https://github.com/facebookresearch/wav2letter/wiki) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Facebook AI 的端到端语音识别工具包，已并入 Flashlight**
 
@@ -11,7 +11,7 @@ Facebook AI Research 的自动语音识别（ASR）工具包 wav2letter++。READ
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

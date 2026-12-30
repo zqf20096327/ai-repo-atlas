@@ -1,6 +1,6 @@
 # AshishKumar4/FlaxDiff
 
-⭐ 41 · Jupyter Notebook · 推送 2026-10-28 · [GitHub](https://github.com/AshishKumar4/FlaxDiff) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学习与实验的 Flax/Jax 扩散模型库，附从零教程**
 

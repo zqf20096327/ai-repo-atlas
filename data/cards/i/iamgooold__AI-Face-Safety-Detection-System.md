@@ -1,6 +1,6 @@
 # iamgooold/AI-Face-Safety-Detection-System
 
-⭐ 12 · Python · 推送 2026-03-26 · [GitHub](https://github.com/iamgooold/AI-Face-Safety-Detection-System) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **实时清醒度与安全危害检测的微服务系统（摄像头/图像分类）**
 

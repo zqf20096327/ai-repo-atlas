@@ -1,6 +1,6 @@
 # gzbin365/map
 
-⭐ 68 · GPL-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/gzbin365/map) · [官网](https://gzbin.gitbook.io/map/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **算法工程师的个人网址导航与知识收藏夹**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | GPL-2.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

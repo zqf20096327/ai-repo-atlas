@@ -1,6 +1,6 @@
 # kartik12421/GenUI
 
-⭐ 77 · JavaScript · 推送 2026-10-24 · [GitHub](https://github.com/kartik12421/GenUI) · [官网](https://genui-1-tkei.onrender.com/) · 个人维护
+⭐ 78 · JavaScript · 推送 2026-10-24 · [GitHub](https://github.com/kartik12421/GenUI) · [官网](https://genui-1-tkei.onrender.com/) · 个人维护
 
 **用提示词生成 React 组件并预览保存的 Web 应用**
 
@@ -45,12 +45,12 @@ GenUI 是一个 Web 应用：用户通过提示词经 OpenRouter 生成 React �
 ```mermaid
 xychart-beta
     title "kartik12421/GenUI 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
-    y-axis "stars" 76 --> 78
-    line [77, 77]
+    x-axis ["2026-12-26", "2026-12-30"]
+    y-axis "stars" 76 --> 79
+    line [77, 78]
 ```
 
-2026-12-26 77 → 2026-12-29 77（+0）
+2026-12-26 77 → 2026-12-30 78（+1）
 
 
 ---

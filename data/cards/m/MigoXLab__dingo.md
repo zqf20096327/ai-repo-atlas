@@ -1,6 +1,6 @@
 # MigoXLab/dingo
 
-⭐ 773 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/MigoXLab/dingo) · [官网](https://dingo.openxlab.org.cn/) · 组织维护 · 中文 README
+⭐ 774 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/MigoXLab/dingo) · [官网](https://dingo.openxlab.org.cn/) · 组织维护 · 中文 README
 
 **AI 数据/模型/应用质量评测工具：数据质量、幻觉检测、RAG 评估**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MigoXLab/dingo 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-18", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 769 --> 774
-    line [770, 771, 772, 773, 773]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-18", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 769 --> 775
+    line [770, 771, 772, 773, 774]
 ```
 
-2026-11-30 770 → 2026-12-29 773（+3）
+2026-12-01 770 → 2026-12-30 774（+4）
 
 
 ---

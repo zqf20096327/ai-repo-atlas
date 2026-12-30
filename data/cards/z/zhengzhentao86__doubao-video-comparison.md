@@ -1,6 +1,6 @@
 # zhengzhentao86/doubao-video-comparison
 
-⭐ 33 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhengzhentao86/doubao-video-comparison) · [官网](https://bvvp9yto7k.feishu.cn/wiki/ZIbrwShfkirvVok3hIHcUz5nnTc) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **短视频好差对比复盘 Skill：找规律并输出拍摄模板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

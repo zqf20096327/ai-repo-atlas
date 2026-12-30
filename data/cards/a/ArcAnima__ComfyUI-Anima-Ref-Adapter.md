@@ -1,6 +1,6 @@
 # ArcAnima/ComfyUI-Anima-Ref-Adapter
 
-⭐ 289 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/ArcAnima/ComfyUI-Anima-Ref-Adapter) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 参考图角色与风格迁移节点：保持人物，姿势由提示词控制**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

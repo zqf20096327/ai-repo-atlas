@@ -1,6 +1,6 @@
 # arvi12377/build-your-own-x
 
-⭐ 12 · Markdown · 推送 2026-10-12 · [GitHub](https://github.com/arvi12377/build-your-own-x) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **通过从零重建流行技术来学习编程的教程资源库**
 

@@ -1,6 +1,6 @@
 # EdinburghAI/workshops
 
-⭐ 26 · Jupyter Notebook · 推送 2026-11-26 · [GitHub](https://github.com/EdinburghAI/workshops) · [官网](https://www.edinburghai.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **爱丁堡大学 AI 社团的工作坊教学笔记本与数据集合集**
 

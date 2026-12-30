@@ -1,6 +1,6 @@
 # lukehollis/three-mlagents
 
-⭐ 38 · Python · 推送 2026-07-06 · [GitHub](https://github.com/lukehollis/three-mlagents) · [官网](https://lukehollis.github.io/three-mlagents/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器可视化 + Python 训练的 Unity ML-Agents 重新实现**
 

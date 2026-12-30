@@ -1,6 +1,6 @@
 # symfony/ai-mate
 
-⭐ 47 · PHP · MIT · 推送 2026-12-26 · [GitHub](https://github.com/symfony/ai-mate) · [官网](https://symfony.com/packages/ai-mate) · 组织维护
+⭐ 47 · PHP · MIT · 推送 2026-12-28 · [GitHub](https://github.com/symfony/ai-mate) · [官网](https://symfony.com/packages/ai-mate) · 组织维护
 
 **面向 Symfony 项目的 AI 开发助手 CLI，向编码 agent 暴露项目工具**
 
@@ -46,12 +46,12 @@ Symfony AI 的 Mate 组件：提供命令行助手 vendor/bin/mate，将项目�
 ```mermaid
 xychart-beta
     title "symfony/ai-mate 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-30 47 → 2026-12-29 47（+0）
+2026-12-01 47 → 2026-12-30 47（+0）
 
 
 ---

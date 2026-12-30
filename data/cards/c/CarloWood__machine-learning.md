@@ -1,6 +1,6 @@
 # CarloWood/machine-learning
 
-⭐ 27 · C++ · 推送 2026-01-13 · [GitHub](https://github.com/CarloWood/machine-learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人机器学习沙盒：纯 C++ 实现神经网络并借 Tensorflow 跑 GPU**
 

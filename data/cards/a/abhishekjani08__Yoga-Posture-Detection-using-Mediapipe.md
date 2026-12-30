@@ -1,6 +1,6 @@
 # abhishekjani08/Yoga-Posture-Detection-using-Mediapipe
 
-⭐ 10 · Jupyter Notebook · 推送 2026-02-09 · [GitHub](https://github.com/abhishekjani08/Yoga-Posture-Detection-using-Mediapipe) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **实时检测瑜伽体式并给出反馈的视觉工具**
 

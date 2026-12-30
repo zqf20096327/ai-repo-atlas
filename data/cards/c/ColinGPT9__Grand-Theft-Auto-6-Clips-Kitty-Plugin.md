@@ -1,6 +1,6 @@
 # ColinGPT9/Grand-Theft-Auto-6-Clips-Kitty-Plugin
 
-⭐ 72 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ColinGPT9/Grand-Theft-Auto-6-Clips-Kitty-Plugin) · 个人维护
+⭐ 71 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ColinGPT9/Grand-Theft-Auto-6-Clips-Kitty-Plugin) · 个人维护
 
 **GTA 直播流高光片段检测的 Clips Kitty 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ColinGPT9/Grand-Theft-Auto-6-Clips-Kitty-Plugin 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-30"]
     y-axis "stars" 64 --> 73
-    line [65, 67, 68, 69, 70, 72, 71, 72, 71, 72, 72]
+    line [65, 67, 68, 69, 70, 72, 71, 72, 71, 72, 71]
 ```
 
-2026-11-30 65 → 2026-12-29 72（+7）
+2026-12-01 65 → 2026-12-30 71（+6）
 
 
 ---

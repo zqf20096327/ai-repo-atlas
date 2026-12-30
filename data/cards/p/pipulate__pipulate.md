@@ -1,6 +1,6 @@
 # pipulate/pipulate
 
-⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/pipulate/pipulate) · [官网](https://pipulate.com/) · 个人维护
+⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/pipulate/pipulate) · [官网](https://pipulate.com/) · 个人维护
 
 **本地优先的 AI 工作流框架：Nix 可复现环境中的分步 AI 工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pipulate/pipulate 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-30"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 15（+1）
+2026-12-01 14 → 2026-12-30 15（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # gridctl/gridctl
 
-⭐ 48 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/gridctl/gridctl) · 组织维护
+⭐ 52 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/gridctl/gridctl) · 组织维护
 
 **AI agent 的 MCP 服务器与技能 IaC 管理网关**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gridctl/gridctl 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-06", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 46 --> 49
-    line [47, 48, 47, 48, 48]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-06", "2026-12-16", "2026-12-30"]
+    y-axis "stars" 46 --> 53
+    line [47, 48, 47, 48, 52]
 ```
 
-2026-11-30 47 → 2026-12-29 48（+1）
+2026-12-01 47 → 2026-12-30 52（+5）
 
 
 ---

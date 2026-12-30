@@ -1,6 +1,6 @@
 # openai/openai-reflect
 
-⭐ 199 · C++ · MIT · 推送 2026-03-27 · [GitHub](https://github.com/openai/openai-reflect) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ESP32 硬件 AI 语音助手 demo：声光交互、手机持钥**
 
@@ -11,7 +11,7 @@ OpenAI 黑客松产出的实体 AI 助手项目：运行于 espressif（ESP32S3�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

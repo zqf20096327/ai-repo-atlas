@@ -1,6 +1,6 @@
 # sandevgo/tuskbot
 
-⭐ 25 · Go · MIT · 推送 2026-04-04 · [GitHub](https://github.com/sandevgo/tuskbot) · [官网](https://tuskbot.ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的 Telegram 个人 AI agent，支持 MCP 与本地 RAG**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # eldadshulman/path2space-companion
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-05-14 · [GitHub](https://github.com/eldadshulman/path2space-companion) · [官网](https://doi.org/10.1016/j.cell.2026.04.023) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从 H&E 病理切片预测空间转录组的论文配套代码**
 
@@ -11,7 +11,7 @@ Shulman et al., Cell 2026 论文的配套代码库，由相互独立的组件构
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # friguzzi/cplint
 
-⭐ 89 · Prolog · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/friguzzi/cplint) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **SWI-Prolog 概率逻辑程序推理与学习套件**
 
@@ -11,7 +11,7 @@ cplint 是基于 SWI-Prolog 的概率逻辑程序套件，提供推理与学习�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

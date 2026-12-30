@@ -1,6 +1,6 @@
 # Dwsy/agent
 
-⭐ 26 · HTML · 推送 2026-11-16 · [GitHub](https://github.com/Dwsy/agent) · [官网](https://dwsy.github.io/agent/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向软件开发的自主 AI 编排系统（monorepo：网关+技能+子代理）**
 

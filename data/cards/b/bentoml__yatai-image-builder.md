@@ -1,6 +1,6 @@
 # bentoml/yatai-image-builder
 
-⭐ 17 · Go · 推送 2026-11-19 · [GitHub](https://github.com/bentoml/yatai-image-builder) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 k8s 中为 Bento 构建 OCI 镜像的 Yatai 组件**
 

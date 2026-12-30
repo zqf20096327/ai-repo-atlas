@@ -1,6 +1,6 @@
 # GewoonJaap/gemini-cli-openai
 
-⭐ 892 · TypeScript · 推送 2026-11-09 · [GitHub](https://github.com/GewoonJaap/gemini-cli-openai) · 个人维护
+⭐ 893 · TypeScript · 推送 2026-11-09 · [GitHub](https://github.com/GewoonJaap/gemini-cli-openai) · 个人维护
 
 **将 Gemini CLI 接口转为 OpenAI 兼容 API 的 Cloudflare Worker**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GewoonJaap/gemini-cli-openai 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-17", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-17", "2026-12-25", "2026-12-30"]
     y-axis "stars" 891 --> 896
-    line [895, 894, 893, 892, 892]
+    line [895, 894, 893, 892, 893]
 ```
 
-2026-11-30 895 → 2026-12-29 892（-3）
+2026-12-01 895 → 2026-12-30 893（-2）
 
 
 ---

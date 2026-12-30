@@ -1,6 +1,6 @@
 # Agentic-AI-Coach/AgenticAICoach
 
-⭐ 34 · Python · MIT · 推送 2026-03-01 · [GitHub](https://github.com/Agentic-AI-Coach/AgenticAICoach) · 组织维护
+⭐ 35 · Python · MIT · 推送 2026-03-01 · [GitHub](https://github.com/Agentic-AI-Coach/AgenticAICoach) · 组织维护
 
 **面向 AI 创业者的多智能体教练系统（CrewAI 实现）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Agentic-AI-Coach/AgenticAICoach 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 35]
 ```
 
-2026-11-30 33 → 2026-12-29 34（+1）
+2026-12-01 33 → 2026-12-30 35（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # modal-labs/loom
 
-⭐ 10 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/modal-labs/loom) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/modal-labs/loom) · 组织维护
 
 **面向 Spindle 的多 LoRA 分布式 LLM 训练库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "modal-labs/loom 星数(近 5 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 11
-    line [4, 6, 8, 10, 10]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 13
+    line [4, 6, 8, 10, 12]
 ```
 
-2026-12-20 4 → 2026-12-29 10（+6）
+2026-12-20 4 → 2026-12-30 12（+8）
 
 
 ---

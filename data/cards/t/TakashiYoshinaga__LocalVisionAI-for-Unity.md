@@ -1,6 +1,6 @@
 # TakashiYoshinaga/LocalVisionAI-for-Unity
 
-⭐ 17 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/TakashiYoshinaga/LocalVisionAI-for-Unity) · [官网](https://takashiyoshinaga.github.io/portfolio/) · 个人维护
+⭐ 20 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/TakashiYoshinaga/LocalVisionAI-for-Unity) · [官网](https://takashiyoshinaga.github.io/portfolio/) · 个人维护
 
 **Android 离线 Unity 示例：端上用 Gemma 描述相机画面并回答问题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TakashiYoshinaga/LocalVisionAI-for-Unity 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 12 --> 18
-    line [13, 14, 15, 17, 17]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 12 --> 21
+    line [13, 14, 15, 17, 20]
 ```
 
-2026-11-30 13 → 2026-12-29 17（+4）
+2026-12-01 13 → 2026-12-30 20（+7）
 
 
 ---

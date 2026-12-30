@@ -1,6 +1,6 @@
 # hherb/bmlibrarian
 
-⭐ 14 · Python · 推送 2026-12-25 · [GitHub](https://github.com/hherb/bmlibrarian) · [官网](https://bmlibrarian.org/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向生物医学研究者的本地 AI 文献研究工作台**
 

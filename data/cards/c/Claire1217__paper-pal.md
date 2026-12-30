@@ -1,6 +1,6 @@
 # Claire1217/paper-pal
 
-⭐ 28 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Claire1217/paper-pal) · 个人维护 · 中文 README
+⭐ 29 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Claire1217/paper-pal) · 个人维护 · 中文 README
 
 **本地 LaTeX 论文 AI 改写审阅工具：批注→词级 diff→接受才写入**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Claire1217/paper-pal 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-30 29（+1）
 
 
 ---

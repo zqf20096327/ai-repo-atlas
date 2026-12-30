@@ -1,6 +1,6 @@
 # oranmcclintock/quotanap
 
-⭐ 4 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/oranmcclintock/quotanap) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/oranmcclintock/quotanap) · 个人维护
 
 **为 Antigravity 用户节省配额的 Rust 后台守护工具**
 
@@ -46,12 +46,12 @@ quotanap 是一个面向 Antigravity（agy/IDE/App）用户的单二进制 Rust 
 ```mermaid
 xychart-beta
     title "oranmcclintock/quotanap 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-26 4 → 2026-12-29 4（+0）
+2026-12-26 4 → 2026-12-30 4（+0）
 
 
 ---

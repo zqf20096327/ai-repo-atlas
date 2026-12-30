@@ -1,6 +1,6 @@
 # Averyyy/pi-dsh-minimal
 
-⭐ 51 · TypeScript · NOASSERTION · 推送 2026-08-20 · [GitHub](https://github.com/Averyyy/pi-dsh-minimal) · [官网](https://pi.dev/packages/pi-dsh-minimal) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **将 DeepSeek V4 模型映射到官方 Harness 最小模式的 Pi 扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

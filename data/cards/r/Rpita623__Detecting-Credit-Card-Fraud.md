@@ -1,6 +1,6 @@
 # Rpita623/Detecting-Credit-Card-Fraud
 
-⭐ 22 · R · 推送 2026-06-10 · [GitHub](https://github.com/Rpita623/Detecting-Credit-Card-Fraud) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 R 与多种机器学习算法构建信用卡欺诈分类器**
 

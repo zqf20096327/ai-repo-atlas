@@ -1,6 +1,6 @@
 # FluxYield/Flux
 
-⭐ 22 · TypeScript · 推送 2026-06-22 · [GitHub](https://github.com/FluxYield/Flux) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Solana DeFi 收益自动优化器：轮询借贷协议并用 Claude 决策再平衡**
 

@@ -1,6 +1,6 @@
 # Core-Bioinformatics/ClustAssess
 
-⭐ 34 · R · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/Core-Bioinformatics/ClustAssess) · [官网](https://core-bioinformatics.github.io/ClustAssess/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **评估聚类稳健性的 R 包，面向单细胞 RNA-seq 分析**
 
@@ -11,7 +11,7 @@ R 语言包，提供单细胞聚类结果稳健性评估工具集：基于元素
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

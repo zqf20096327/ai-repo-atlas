@@ -1,6 +1,6 @@
 # infobubble/infobubble-support
 
-⭐ 75 · 推送 2026-12-01 · [GitHub](https://github.com/infobubble/infobubble-support) · [官网](https://infobubble.github.io/infobubble-support/) · 个人维护
+⭐ 75 · 推送 2026-12-28 · [GitHub](https://github.com/infobubble/infobubble-support) · [官网](https://infobubble.github.io/infobubble-support/) · 个人维护
 
 **给 macOS 新闻聚合应用 InfoBubble 提供支持页与 RSS 源目录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "infobubble/infobubble-support 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
     y-axis "stars" 74 --> 77
     line [76, 75, 75]
 ```
 
-2026-11-30 76 → 2026-12-29 75（-1）
+2026-12-01 76 → 2026-12-30 75（-1）
 
 
 ---

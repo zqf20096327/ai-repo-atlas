@@ -1,6 +1,6 @@
 # AEmotionStudio/ComfyUI-EnhancedLinksandNodes
 
-⭐ 86 · TypeScript · GPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/AEmotionStudio/ComfyUI-EnhancedLinksandNodes) · [官网](https://aemotionstudio.org/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 ComfyUI 工作流的连线与节点加自定义动画效果的扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

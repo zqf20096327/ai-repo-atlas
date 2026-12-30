@@ -1,6 +1,6 @@
 # ethanstoner/Hunyuan3D-2.1-Complete-Install-Guide
 
-⭐ 15 · PowerShell · 推送 2026-09-12 · [GitHub](https://github.com/ethanstoner/Hunyuan3D-2.1-Complete-Install-Guide) · [官网](https://ethanstoner.dev/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 上为 ComfyUI 安装 Hunyuan3D-2.1 的脚本化安装指南**
 

@@ -1,6 +1,6 @@
 # Teboho66/SentinelPay
 
-⭐ 28 · Python · NOASSERTION · 推送 2026-06-08 · [GitHub](https://github.com/Teboho66/SentinelPay) · [官网](https://teboho66.github.io/SentinelPay) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向金融支付场景的实时欺诈检测引擎（FastAPI + ML 集成）**
 
@@ -11,7 +11,7 @@ CPUT 软件工程研究生课程项目：以 FastAPI 提供 REST API 的欺诈�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

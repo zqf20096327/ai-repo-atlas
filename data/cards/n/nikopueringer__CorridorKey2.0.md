@@ -1,6 +1,6 @@
 # nikopueringer/CorridorKey2.0
 
-⭐ 2,429 · Python · NOASSERTION · 推送 2026-10-15 · [GitHub](https://github.com/nikopueringer/CorridorKey2.0) · [官网](https://corridorkey.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向绿幕/蓝幕抠像的 AI 视频 matte 生成工具，供 VFX 艺术家使用**
 
@@ -11,7 +11,7 @@ CorridorKey 2.0 是由 Zachary Harris 与 Corridor Digital 合作设计训练的
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

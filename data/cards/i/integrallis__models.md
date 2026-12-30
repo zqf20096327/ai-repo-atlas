@@ -1,6 +1,6 @@
 # integrallis/models
 
-⭐ 14 · Java · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/integrallis/models) · [官网](https://integrallis.github.io/models/) · 组织维护
+⭐ 14 · Java · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/integrallis/models) · [官网](https://integrallis.github.io/models/) · 组织维护
 
 **面向 Java 应用的进程内小型语言模型推理库**
 
@@ -47,12 +47,12 @@ Java 25 的进程内推理库：读取 GGUF、Safetensors、CACT 与 ONNX 工件
 ```mermaid
 xychart-beta
     title "integrallis/models 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-30 14（+0）
 
 
 ---

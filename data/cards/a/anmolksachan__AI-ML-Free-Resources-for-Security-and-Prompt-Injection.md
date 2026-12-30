@@ -1,6 +1,6 @@
 # anmolksachan/AI-ML-Free-Resources-for-Security-and-Prompt-Injection
 
-⭐ 862 · 推送 2026-12-21 · [GitHub](https://github.com/anmolksachan/AI-ML-Free-Resources-for-Security-and-Prompt-Injection) · [官网](https://anmolksachan.github.io/LLMPenTestHub/ai-ml-roadmap-for-pentester.html) · 个人维护
+⭐ 863 · 推送 2026-12-21 · [GitHub](https://github.com/anmolksachan/AI-ML-Free-Resources-for-Security-and-Prompt-Injection) · [官网](https://anmolksachan.github.io/LLMPenTestHub/ai-ml-roadmap-for-pentester.html) · 个人维护
 
 **AI/ML 安全与提示注入渗透测试学习路线图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anmolksachan/AI-ML-Free-Resources-for-Security-and-Prompt-Injection 星数(近 13 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 846 --> 863
-    line [847, 849, 852, 853, 855, 856, 855, 856, 857, 858, 861, 862, 862]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 846 --> 864
+    line [847, 849, 852, 853, 855, 856, 855, 856, 857, 858, 861, 862, 863]
 ```
 
-2026-11-30 847 → 2026-12-29 862（+15）
+2026-12-01 847 → 2026-12-30 863（+16）
 
 
 ---

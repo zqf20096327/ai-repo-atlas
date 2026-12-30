@@ -1,6 +1,6 @@
 # buberlo/aaf-gate
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/buberlo/aaf-gate) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/buberlo/aaf-gate) · 个人维护
 
 **为 AI agent 运行时提供确定性策略门控与审计的组件**
 
@@ -45,12 +45,12 @@ aaf-gate 是部署在既有 AI agent 运行时（主要为 Hermes Agent，锁定
 ```mermaid
 xychart-beta
     title "buberlo/aaf-gate 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-30"]
     y-axis "stars" 5 --> 8
     line [6, 7, 7]
 ```
 
-2026-11-30 6 → 2026-12-29 7（+1）
+2026-12-01 6 → 2026-12-30 7（+1）
 
 
 ---

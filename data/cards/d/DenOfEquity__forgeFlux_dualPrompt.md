@@ -1,6 +1,6 @@
 # DenOfEquity/forgeFlux_dualPrompt
 
-⭐ 39 · Python · 推送 2026-04-10 · [GitHub](https://github.com/DenOfEquity/forgeFlux_dualPrompt) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Forge2 WebUI 扩展：为 Flux/SD3/SDXL 增加多提示词与采样控制**
 

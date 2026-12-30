@@ -1,6 +1,6 @@
 # anthropics/html-effectiveness
 
-⭐ 719 · HTML · MIT · 推送 2026-07-03 · [GitHub](https://github.com/anthropics/html-effectiveness) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **HTML 作为输出格式的独立示例集，配合作者博客文章**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

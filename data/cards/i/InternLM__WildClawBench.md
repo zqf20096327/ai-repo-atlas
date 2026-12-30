@@ -1,6 +1,6 @@
 # InternLM/WildClawBench
 
-⭐ 540 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/InternLM/WildClawBench) · [官网](https://internlm.github.io/WildClawBench/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **在真实 OpenClaw 环境中评测 AI agent 的 60 任务基准**
 
@@ -11,7 +11,7 @@ WildClawBench 将 agent 置于运行中的 OpenClaw 实例内，执行 60 个原
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

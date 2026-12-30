@@ -1,6 +1,6 @@
 # novalgo-x/LingTrade
 
-⭐ 31 · TypeScript · AGPL-3.0 · 推送 2026-09-22 · [GitHub](https://github.com/novalgo-x/LingTrade) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向个人的 A 股 AI 投研工作站：多智能体分析与模拟交易**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # junhoeKu/Jeju-Translation
 
-⭐ 12 · Jupyter Notebook · 推送 2026-07-08 · [GitHub](https://github.com/junhoeKu/Jeju-Translation) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **济州方言与韩语标准语双向翻译与语音模型项目（学生团队）**
 

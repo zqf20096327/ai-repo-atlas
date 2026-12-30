@@ -1,6 +1,6 @@
 # ROCm/AMDMIGraphX
 
-⭐ 350 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ROCm/AMDMIGraphX) · [官网](https://rocm.docs.amd.com/projects/AMDMIGraphX/en/latest/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AMD GPU 上的机器学习模型推理图优化引擎**
 
@@ -11,7 +11,7 @@ AMD MIGraphX 是 ROCm 生态中的图推理引擎，用于加速机器学习模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Gana-Y/Florix_AI
 
-⭐ 16 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/Gana-Y/Florix_AI) · [官网](https://florix-4rkmoj877-ganesh-y-s-projects.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学生的异步多模态 RAG 学习平台，含口试模拟与间隔重复**
 
@@ -11,7 +11,7 @@ Florix AI 是面向学生/学习者教育的多模态 RAG 应用：将科学 PDF
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

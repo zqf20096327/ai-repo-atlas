@@ -1,6 +1,6 @@
 # Thinklab-SJTU/UniCO
 
-⭐ 18 · Python · 推送 2026-12-23 · [GitHub](https://github.com/Thinklab-SJTU/UniCO) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **ICLR 2025 论文实现：将组合优化问题归约为矩阵编码 TSP 统一求解**
 

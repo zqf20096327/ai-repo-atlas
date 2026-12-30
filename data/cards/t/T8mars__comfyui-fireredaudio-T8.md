@@ -1,6 +1,6 @@
 # T8mars/comfyui-fireredaudio-T8
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/T8mars/comfyui-fireredaudio-T8) · [官网](https://huggingface.co/t8star/Firered-Audio-Comfy) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **ComfyUI 的 FireRedAudio 全能力节点包：ASR、声音克隆与配音生产**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |

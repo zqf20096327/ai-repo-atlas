@@ -1,6 +1,6 @@
 # denkovarik/Fingerprint
 
-⭐ 13 · Jupyter Notebook · 推送 2026-01-27 · [GitHub](https://github.com/denkovarik/Fingerprint) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 GAN 增强潜指纹图像的研究项目，PyTorch 实现**
 

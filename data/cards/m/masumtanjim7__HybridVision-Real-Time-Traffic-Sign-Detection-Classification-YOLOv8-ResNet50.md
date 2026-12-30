@@ -1,6 +1,6 @@
 # masumtanjim7/HybridVision-Real-Time-Traffic-Sign-Detection-Classification-YOLOv8-ResNet50
 
-⭐ 18 · Jupyter Notebook · GPL-3.0 · 推送 2026-09-25 · [GitHub](https://github.com/masumtanjim7/HybridVision-Real-Time-Traffic-Sign-Detection-Classification-YOLOv8-ResNet50) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向孟加拉国路况的交通标志检测与分类系统（YOLOv7+ResNet50）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

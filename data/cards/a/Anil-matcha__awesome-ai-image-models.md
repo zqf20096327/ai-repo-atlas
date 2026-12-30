@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-ai-image-models
 
-⭐ 96 · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Anil-matcha/awesome-ai-image-models) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **开发者选型的 AI 图像生成模型对比清单：模型、API、价格**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

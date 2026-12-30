@@ -1,6 +1,6 @@
 # cyberdeliaAI/comfyui-cyberdelia-metadata
 
-⭐ 11 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/cyberdeliaAI/comfyui-cyberdelia-metadata) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ComfyUI 图像保存节点：写入 Civitai 兼容的 PNG/JPG/WebP 元数据**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点扩展，替换原生 Save Image 节点后，将 seed、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

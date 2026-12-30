@@ -1,6 +1,6 @@
 # astra-vision/SceneRF
 
-⭐ 380 · Python · Apache-2.0 · 推送 2026-03-25 · [GitHub](https://github.com/astra-vision/SceneRF) · [官网](https://astra-vision.github.io/SceneRF/)
+⭐ — · [GitHub]()
 
 **自监督单目 3D 场景重建的官方 PyTorch 实现**
 
@@ -11,7 +11,7 @@ ICCV 2023 论文 SceneRF 的官方代码：用辐射场（NeRF）从单张图像
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

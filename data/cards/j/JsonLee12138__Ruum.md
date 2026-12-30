@@ -1,6 +1,6 @@
 # JsonLee12138/Ruum
 
-⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/JsonLee12138/Ruum) · [官网](https://ruum.jsonlee12138.com/) · 个人维护 · 中文 README
+⭐ 15 · Rust · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/JsonLee12138/Ruum) · [官网](https://ruum.jsonlee12138.com/) · 个人维护 · 中文 README
 
 **跨平台磁盘空间分析与清理工具，带 AI 助手与 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JsonLee12138/Ruum 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 15]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-30 15（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # dohyung1/x402-fpl-api
 
-⭐ 14 · Python · MIT · 推送 2026-03-23 · [GitHub](https://github.com/dohyung1/x402-fpl-api) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/dohyung1/x402-fpl-api) · 个人维护
 
 **让 Claude 分析英超幻想足球（FPL）的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dohyung1/x402-fpl-api 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-20", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-20", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 13, 14, 15]
 ```
 
-2026-11-30 11 → 2026-12-29 14（+3）
+2026-12-01 11 → 2026-12-30 15（+4）
 
 
 ---

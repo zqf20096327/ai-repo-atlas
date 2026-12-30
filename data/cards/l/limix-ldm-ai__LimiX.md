@@ -1,6 +1,6 @@
 # limix-ldm-ai/LimiX
 
-⭐ 4,442 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/limix-ldm-ai/LimiX) · [官网](https://www.limix.ai) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向表格数据的结构化基础模型，支持分类/回归/插补**
 
@@ -11,7 +11,7 @@ LimiX 是针对结构化（表格）数据的预训练基础模型系列，提�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

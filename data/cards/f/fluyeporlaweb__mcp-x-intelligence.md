@@ -1,6 +1,6 @@
 # fluyeporlaweb/mcp-x-intelligence
 
-⭐ 51 · TypeScript · 推送 2026-08-17 · [GitHub](https://github.com/fluyeporlaweb/mcp-x-intelligence) · [官网](https://fluyeporlaweb.com/?src=mcp-x-intelligence) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Claude/Cursor 等 AI agent 的 X/Twitter 只读研究 MCP 服务器**
 

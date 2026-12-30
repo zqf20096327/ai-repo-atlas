@@ -1,6 +1,6 @@
 # yinchunhui-ahu/Location-aware_Deep_Collaborative_Filtering
 
-⭐ 14 · Python · MIT · 推送 2026-06-02 · [GitHub](https://github.com/yinchunhui-ahu/Location-aware_Deep_Collaborative_Filtering) · [官网](http://bigdata.ahu.edu.cn) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **论文 LDCF 的 PyTorch 复现：位置感知协同过滤预测服务 QoS**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

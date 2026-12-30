@@ -1,6 +1,6 @@
 # y3nk0/practical-guides
 
-⭐ 99 · TeX · 推送 2026-10-29 · [GitHub](https://github.com/y3nk0/practical-guides) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ML/NLP 学位论文实用指南合集：博士/硕士/本科三套 PDF**
 

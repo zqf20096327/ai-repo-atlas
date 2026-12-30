@@ -1,6 +1,6 @@
 # somastllc/sep-ds-ml-bootcamp-2025
 
-⭐ 76 · Jupyter Notebook · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/somastllc/sep-ds-ml-bootcamp-2025) · [官网](https://www.somast.so) · 组织维护
+⭐ 77 · Jupyter Notebook · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/somastllc/sep-ds-ml-bootcamp-2025) · [官网](https://www.somast.so) · 组织维护
 
 **一个月数据科学与机器学习训练营的课程资料仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "somastllc/sep-ds-ml-bootcamp-2025 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 75 --> 77
-    line [76, 76]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 75 --> 78
+    line [76, 77]
 ```
 
-2026-11-30 76 → 2026-12-29 76（+0）
+2026-12-01 76 → 2026-12-30 77（+1）
 
 
 ---

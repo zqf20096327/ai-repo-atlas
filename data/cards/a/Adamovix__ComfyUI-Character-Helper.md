@@ -1,6 +1,6 @@
 # Adamovix/ComfyUI-Character-Helper
 
-⭐ 38 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Adamovix/ComfyUI-Character-Helper) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Adamovix/ComfyUI-Character-Helper) · 个人维护
 
 **ComfyUI 自定义节点：用 Danbooru 标签构建角色一致性提示词**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Adamovix/ComfyUI-Character-Helper 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-10", "2026-12-25", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 33 --> 39
-    line [34, 35, 36, 37, 38, 38]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-25", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 33 --> 40
+    line [34, 35, 36, 37, 38, 39]
 ```
 
-2026-11-30 34 → 2026-12-29 38（+4）
+2026-12-01 34 → 2026-12-30 39（+5）
 
 
 ---

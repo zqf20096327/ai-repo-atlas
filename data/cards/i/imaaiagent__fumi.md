@@ -1,6 +1,6 @@
 # imaaiagent/fumi
 
-⭐ 22 · C++ · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/imaaiagent/fumi) · [官网](https://fumi.codes/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **桌搭开源 AI 伙伴：ESP32-S3 实体电子宠物，可对话**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

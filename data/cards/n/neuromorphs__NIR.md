@@ -1,6 +1,6 @@
 # neuromorphs/NIR
 
-⭐ 200 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/neuromorphs/NIR) · [官网](https://neuroir.org/docs) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给神经形态开发者提供跨框架/硬件迁移模型的中间表示**
 
@@ -11,7 +11,7 @@ NIR 是一套跨神经形态框架与技术栈共享的计算原语参考实现�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

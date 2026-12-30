@@ -1,6 +1,6 @@
 # vllm-project/media-kit
 
-⭐ 11 · 推送 2026-01-15 · [GitHub](https://github.com/vllm-project/media-kit) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **vLLM 官方 Logo 素材库：多格式多版本品牌资产**
 

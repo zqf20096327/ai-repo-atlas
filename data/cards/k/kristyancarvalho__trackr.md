@@ -1,6 +1,6 @@
 # kristyancarvalho/trackr
 
-⭐ 4 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/kristyancarvalho/trackr) · [官网](https://trackr.kristyan.dev) · 个人维护
+⭐ 4 · Python · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/kristyancarvalho/trackr) · [官网](https://trackr.kristyan.dev) · 个人维护
 
 **自托管新闻阅读器，自带 AI 翻译与摘要（用你自己的 key）**
 
@@ -46,12 +46,12 @@ trackr 由 Python 服务端采集、按相关性排序并存储文章，GTK4 桌
 ```mermaid
 xychart-beta
     title "kristyancarvalho/trackr 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-27 3 → 2026-12-29 4（+1）
+2026-12-27 3 → 2026-12-30 4（+1）
 
 
 ---

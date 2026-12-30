@@ -1,6 +1,6 @@
 # qdrant/vector-db-benchmark
 
-⭐ 377 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/qdrant/vector-db-benchmark) · [官网](https://qdrant.tech/benchmarks/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **向量搜索引擎性能基准测试框架：统一硬件下对比多种引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

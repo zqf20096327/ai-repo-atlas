@@ -1,6 +1,6 @@
 # 7WaySecurity/ai_osint
 
-⭐ 201 · Python · NOASSERTION · 推送 2026-10-29 · [GitHub](https://github.com/7WaySecurity/ai_osint) · [官网](https://www.7waysecurity.co) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向红队与 OSINT 研究者的 AI 基础设施暴露面侦察资源清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

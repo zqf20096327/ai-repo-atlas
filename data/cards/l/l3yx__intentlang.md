@@ -1,6 +1,6 @@
 # l3yx/intentlang
 
-⭐ 101 · Python · MIT · 推送 2026-01-11 · [GitHub](https://github.com/l3yx/intentlang) · 个人维护 · 中文 README
+⭐ 102 · Python · MIT · 推送 2026-01-11 · [GitHub](https://github.com/l3yx/intentlang) · 个人维护 · 中文 README
 
 **面向 AI Agent 的意图驱动编程框架，基于 Python**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "l3yx/intentlang 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 99 --> 102
-    line [100, 101, 101]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 99 --> 103
+    line [100, 101, 102]
 ```
 
-2026-11-30 100 → 2026-12-29 101（+1）
+2026-12-01 100 → 2026-12-30 102（+2）
 
 
 ---

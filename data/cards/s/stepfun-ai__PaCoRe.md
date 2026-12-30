@@ -1,6 +1,6 @@
 # stepfun-ai/PaCoRe
 
-⭐ 341 · Python · 推送 2026-02-05 · [GitHub](https://github.com/stepfun-ai/PaCoRe) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **并行协同推理框架：以多轮并行扩展提升测试时计算**
 

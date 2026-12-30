@@ -1,6 +1,6 @@
 # chrisjq/AICoderNetBeansPlugin
 
-⭐ 12 · Java · MIT · 推送 2026-12-17 · [GitHub](https://github.com/chrisjq/AICoderNetBeansPlugin) · 个人维护
+⭐ 12 · Java · MIT · 推送 2026-12-29 · [GitHub](https://github.com/chrisjq/AICoderNetBeansPlugin) · 个人维护
 
 **NetBeans IDE 内多后端 AI 编码对话插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chrisjq/AICoderNetBeansPlugin 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-30"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

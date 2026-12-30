@@ -1,6 +1,6 @@
 # stanfordmlgroup/ngboost
 
-⭐ 1,917 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/stanfordmlgroup/ngboost) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **不确定性预测的梯度提升 Python 库：输出概率分布**
 
@@ -11,7 +11,7 @@ NGBoost 是实现自然梯度提升（Natural Gradient Boosting）的 Python 库
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

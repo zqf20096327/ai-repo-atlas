@@ -1,6 +1,6 @@
 # mirzayasirabdullahbaig07/All-Kaggle-Competitions
 
-⭐ 42 · 推送 2026-08-01 · [GitHub](https://github.com/mirzayasirabdullahbaig07/All-Kaggle-Competitions) · [官网](https://www.kaggle.com/myab07/competitions) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人 Kaggle 竞赛作品集：汇总参赛记录与排名**
 

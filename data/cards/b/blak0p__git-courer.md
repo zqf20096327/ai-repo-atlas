@@ -1,6 +1,6 @@
 # blak0p/git-courer
 
-⭐ 46 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/blak0p/git-courer) · [官网](https://blak0p.github.io/git-courer/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI agent 用的 Git MCP 服务器，本地运行零 token 成本**
 
@@ -11,7 +11,7 @@ Go 编写的 MCP 服务器，向 AI agent 暴露 13 个结构化 Git 工具（st
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

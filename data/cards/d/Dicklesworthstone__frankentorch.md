@@ -1,6 +1,6 @@
 # Dicklesworthstone/frankentorch
 
-⭐ 19 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Dicklesworthstone/frankentorch) · [官网](https://frankentorch.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **PyTorch 的内存安全 Rust 清室重实现，面向需要确定性训练的开发者**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

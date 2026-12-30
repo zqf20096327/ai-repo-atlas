@@ -1,6 +1,6 @@
 # git-disl/Vaccine
 
-⭐ 56 · Shell · Apache-2.0 · 推送 2026-01-15 · [GitHub](https://github.com/git-disl/Vaccine) · [官网](https://arxiv.org/abs/2402.01109) · 组织维护
+⭐ 57 · Shell · Apache-2.0 · 推送 2026-01-15 · [GitHub](https://github.com/git-disl/Vaccine) · [官网](https://arxiv.org/abs/2402.01109) · 组织维护
 
 **面向有害微调攻击的 LLM 安全对齐训练方法（NeurIPS 2024）**
 
@@ -46,12 +46,12 @@ NeurIPS 2024 论文 Vaccine 的官方代码：实现一种扰动感知的安全�
 ```mermaid
 xychart-beta
     title "git-disl/Vaccine 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 54 --> 57
-    line [55, 56, 56]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
+    y-axis "stars" 54 --> 58
+    line [55, 56, 57]
 ```
 
-2026-11-30 55 → 2026-12-29 56（+1）
+2026-12-01 55 → 2026-12-30 57（+2）
 
 
 ---

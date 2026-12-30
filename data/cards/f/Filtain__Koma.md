@@ -1,6 +1,6 @@
 # Filtain/Koma
 
-⭐ 10 · C++ · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Filtain/Koma) · 组织维护 · 中文 README
+⭐ 11 · C++ · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Filtain/Koma) · 组织维护 · 中文 README
 
 **面向摄影师的 macOS 物理胶片暗房调色软件，可由 AI Agent 操控**
 
@@ -46,12 +46,12 @@ Koma 是运行在 macOS（Apple Metal GPU）上的原生照片调色应用，通
 ```mermaid
 xychart-beta
     title "Filtain/Koma 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 11
-    line [4, 5, 9, 10, 10]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 12
+    line [4, 5, 9, 10, 11]
 ```
 
-2026-12-25 4 → 2026-12-29 10（+6）
+2026-12-25 4 → 2026-12-30 11（+7）
 
 
 ---

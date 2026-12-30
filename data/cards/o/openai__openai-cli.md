@@ -1,6 +1,6 @@
 # openai/openai-cli
 
-⭐ 1,219 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/openai/openai-cli) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **OpenAI 官方命令行工具：调用 REST API 完成生成/图像/语音等任务**
 
@@ -11,7 +11,7 @@ OpenAI 官方发布的命令行工具，将 REST API 的资源映射为命令组
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # huggingface/paperswithcode-feedback
 
-⭐ 11 · MIT · 推送 2026-05-18 · [GitHub](https://github.com/huggingface/paperswithcode-feedback) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **收集对 Papers with Code 网站反馈的社区仓库**
 
@@ -11,7 +11,7 @@ Hugging Face 维护的反馈收集仓库，供用户以 issue 或清单形式提
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

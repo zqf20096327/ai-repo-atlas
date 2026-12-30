@@ -1,6 +1,6 @@
 # JasperPengC/feronavi
 
-⭐ 25 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/JasperPengC/feronavi) · [官网](https://feronavi.com) · 个人维护 · 中文 README
+⭐ 26 · TypeScript · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/JasperPengC/feronavi) · [官网](https://feronavi.com) · 个人维护 · 中文 README
 
 **为团队和 Agent 提供带 MCP 与 RAG 的自托管项目协作平台**
 
@@ -47,12 +47,12 @@ Code Mode 驱动的开源项目协作平台：把需求、工作项、迭代、�
 ```mermaid
 xychart-beta
     title "JasperPengC/feronavi 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 3 --> 27
-    line [5, 16, 18, 19, 22, 23, 25, 25]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 3 --> 28
+    line [5, 16, 18, 19, 22, 23, 25, 26]
 ```
 
-2026-11-30 5 → 2026-12-29 25（+20）
+2026-12-01 5 → 2026-12-30 26（+21）
 
 
 ---

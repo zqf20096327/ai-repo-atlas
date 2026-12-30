@@ -1,6 +1,6 @@
 # tallclub/matimo
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/tallclub/matimo) · [官网](http://matimo.dev/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 AI Agent 工具调用加策略门控与人工审批的治理层**
 
@@ -11,7 +11,7 @@ Matimo 在 Agent 与其调用的工具之间放置一个策略引擎：YAML 定�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

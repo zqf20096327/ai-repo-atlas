@@ -1,6 +1,6 @@
 # saya-ch/dsh-mobile
 
-⭐ 1,174 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/saya-ch/dsh-mobile) · [官网](https://dsh-mobile.saya.work/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让手机远程使用电脑端 DeepSeek Harness 的插件与 Android App**
 
@@ -11,7 +11,7 @@ DeepSeek Harness 的社区插件，使手机浏览器或 Android App 通过局�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

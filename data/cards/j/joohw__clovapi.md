@@ -1,6 +1,6 @@
 # joohw/clovapi
 
-⭐ 13 · Go · 推送 2026-12-22 · [GitHub](https://github.com/joohw/clovapi) · [官网](https://clovapi.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地 AI API 网关 CLI 与面板，统一管理多供应商接入**
 

@@ -1,6 +1,6 @@
 # jakecyr/chatgpt-voice-assistant
 
-⭐ 137 · Python · 推送 2026-11-06 · [GitHub](https://github.com/jakecyr/chatgpt-voice-assistant) · 个人维护
+⭐ 138 · Python · 推送 2026-11-06 · [GitHub](https://github.com/jakecyr/chatgpt-voice-assistant) · 个人维护
 
 **终端语音助手：麦克风语音经 Whisper 转写并朗读模型回答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jakecyr/chatgpt-voice-assistant 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-30"]
     y-axis "stars" 136 --> 139
-    line [138, 137, 137]
+    line [138, 137, 138]
 ```
 
-2026-11-30 138 → 2026-12-29 137（-1）
+2026-12-01 138 → 2026-12-30 138（+0）
 
 
 ---

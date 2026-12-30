@@ -1,6 +1,6 @@
 # LuciferForge/polymarket-btc-autotrader
 
-⭐ 21 · Python · 推送 2026-03-14 · [GitHub](https://github.com/LuciferForge/polymarket-btc-autotrader) · [官网](https://protodex.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Polymarket 的 BTC/SOL 15 分钟自动交易机器人**
 

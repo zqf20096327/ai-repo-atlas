@@ -1,6 +1,6 @@
 # jrniemiec/embercast
 
-⭐ 5 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jrniemiec/embercast) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从社交与开放数据流实时检测热点并生成网络头版的应用**
 
@@ -11,7 +11,7 @@ Embercast 持续读取 Bluesky firehose 与 Wikipedia 编辑流，将帖子嵌�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

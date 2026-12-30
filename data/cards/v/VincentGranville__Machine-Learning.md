@@ -1,6 +1,6 @@
 # VincentGranville/Machine-Learning
 
-⭐ 123 · Python · 推送 2026-09-23 · [GitHub](https://github.com/VincentGranville/Machine-Learning) · [官网](https://mltechniques.com/product/intuitive-machine-learning/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **《Intuitive Machine Learning》书籍配套的 Python 代码与电子表格**
 

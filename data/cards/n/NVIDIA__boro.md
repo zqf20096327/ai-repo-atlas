@@ -1,6 +1,6 @@
 # NVIDIA/boro
 
-⭐ 73 · Rust · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/NVIDIA/boro) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Linux 内核开发者的 AI 补丁审查与测试 CLI**
 
@@ -11,7 +11,7 @@ Rust 编写的内核开发辅助 CLI，在开发者本地 git 树上运行：多
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

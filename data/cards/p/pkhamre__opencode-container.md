@@ -1,6 +1,6 @@
 # pkhamre/opencode-container
 
-⭐ 75 · Shell · 推送 2026-11-09 · [GitHub](https://github.com/pkhamre/opencode-container) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在加固容器中隔离运行 OpenCode CLI 的封装环境**
 

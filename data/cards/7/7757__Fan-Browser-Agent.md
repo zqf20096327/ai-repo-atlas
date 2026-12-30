@@ -1,6 +1,6 @@
 # 7757/Fan-Browser-Agent
 
-⭐ 40 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/7757/Fan-Browser-Agent) · [官网](https://fandcode.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **开源桌面浏览器 AI agent，人机协同完成网页任务**
 
@@ -11,7 +11,7 @@ Electron 桌面应用 + 内嵌 Chromium + 本地 Python agent 运行时的桌面
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

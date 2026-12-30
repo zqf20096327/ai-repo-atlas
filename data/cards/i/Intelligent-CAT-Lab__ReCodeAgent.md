@@ -1,6 +1,6 @@
 # Intelligent-CAT-Lab/ReCodeAgent
 
-⭐ 15 · C · MIT · 推送 2026-10-08 · [GitHub](https://github.com/Intelligent-CAT-Lab/ReCodeAgent) · [官网](https://doi.org/10.5281/zenodo.19214481) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多智能体框架：仓库级跨语言代码翻译与验证（ASE 2026 论文）**
 
@@ -11,7 +11,7 @@ ASE 2026 论文的 artifact 仓库。ReCodeAgent 结合静态分析与 LLM 智�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

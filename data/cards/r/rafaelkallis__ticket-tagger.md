@@ -1,6 +1,6 @@
 # rafaelkallis/ticket-tagger
 
-⭐ 28 · TypeScript · AGPL-3.0 · 推送 2026-08-03 · [GitHub](https://github.com/rafaelkallis/ticket-tagger) · [官网](https://github.com/apps/ticket-tagger) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于机器学习的 GitHub issue 自动分类机器人**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

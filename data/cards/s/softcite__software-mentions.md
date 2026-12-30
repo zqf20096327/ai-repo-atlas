@@ -1,6 +1,6 @@
 # softcite/software-mentions
 
-⭐ 86 · JavaScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/softcite/software-mentions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从学术文献 PDF/XML 中识别软件提及与引用的服务**
 
@@ -11,7 +11,7 @@ GROBID 模块形式的服务，识别学术文本、出版商 XML 和 PDF 中的
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

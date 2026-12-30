@@ -1,6 +1,6 @@
 # grigio/opencode-benchmark-dashboard
 
-⭐ 47 · TypeScript · 推送 2026-06-05 · [GitHub](https://github.com/grigio/opencode-benchmark-dashboard) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **测试 opencode 与多种 LLM 模型的基准系统：测延迟与准确率**
 

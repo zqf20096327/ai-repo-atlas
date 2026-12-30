@@ -1,6 +1,6 @@
 # Contextary/Hammer-MCP-Ultimate-Download
 
-⭐ 3 · 推送 2026-12-14 · [GitHub](https://github.com/Contextary/Hammer-MCP-Ultimate-Download) · [官网](https://contextary.dev) · 组织维护
+⭐ 3 · 推送 2026-12-29 · [GitHub](https://github.com/Contextary/Hammer-MCP-Ultimate-Download) · [官网](https://contextary.dev) · 组织维护
 
 **给 GMod 关卡制作者的 MCP 桥：让 AI 代理在 Hammer 里建图**
 
@@ -46,12 +46,12 @@ Contextary 出品的 Windows 桌面应用与 MCP 服务器，将支持 MCP 的 A
 ```mermaid
 xychart-beta
     title "Contextary/Hammer-MCP-Ultimate-Download 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-29 3（+0）
+2026-12-23 3 → 2026-12-30 3（+0）
 
 
 ---

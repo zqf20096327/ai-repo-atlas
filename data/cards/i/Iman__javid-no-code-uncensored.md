@@ -1,6 +1,6 @@
 # Iman/javid-no-code-uncensored
 
-⭐ 24 · MIT · 推送 2026-08-31 · [GitHub](https://github.com/Iman/javid-no-code-uncensored) · 个人维护 · 中文 README
+⭐ 26 · MIT · 推送 2026-08-31 · [GitHub](https://github.com/Iman/javid-no-code-uncensored) · 个人维护 · 中文 README
 
 **本地无审查 LLM 选型与部署指南清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Iman/javid-no-code-uncensored 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 20 --> 25
-    line [21, 22, 23, 24, 24]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-16", "2026-12-30"]
+    y-axis "stars" 20 --> 27
+    line [21, 22, 23, 24, 26]
 ```
 
-2026-11-30 21 → 2026-12-29 24（+3）
+2026-12-01 21 → 2026-12-30 26（+5）
 
 
 ---

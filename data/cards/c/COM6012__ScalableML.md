@@ -1,6 +1,6 @@
 # COM6012/ScalableML
 
-⭐ 100 · HTML · 推送 2026-05-12 · [GitHub](https://github.com/COM6012/ScalableML) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **谢菲尔德大学可扩展机器学习课程资料（Spark/HPC）**
 

@@ -1,6 +1,6 @@
 # damminhtien/deepnet-for-semantic-labeling-photogrammetry
 
-⭐ 22 · Jupyter Notebook · 推送 2026-11-10 · [GitHub](https://github.com/damminhtien/deepnet-for-semantic-labeling-photogrammetry) · [官网](https://damminhtien.github.io/deepnet-for-semantic-labeling-photogrammetry/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **航拍影像语义分割研究项目：Potsdam/Vaihingen 配方对比与误差分析**
 

@@ -1,6 +1,6 @@
 # mirzayasirabdullahbaig07/Advanced-Machine-Learning
 
-⭐ 46 · Python · 推送 2026-01-12 · [GitHub](https://github.com/mirzayasirabdullahbaig07/Advanced-Machine-Learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习学习路径仓库：从基础到进阶的笔记与代码实现**
 

@@ -1,6 +1,6 @@
 # smaharx/Finova
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-09-14 · [GitHub](https://github.com/smaharx/Finova) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人财务追踪应用：NLP 分类、异常检测与支出预测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # reidjohnson/nn-field-guide
 
-⭐ 23 · Python · CC-BY-SA-4.0 · 推送 2026-10-31 · [GitHub](https://github.com/reidjohnson/nn-field-guide) · [官网](https://reidjohnson.github.io/nn-field-guide/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **神经网络架构参考图表：从感知机到扩散 LLM 的海报与交互页**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-SA-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

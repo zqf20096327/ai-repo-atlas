@@ -1,6 +1,6 @@
 # francomascareloai/EA_SCALPER_XAUUSD
 
-⭐ 344 · MQL5 · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/francomascareloai/EA_SCALPER_XAUUSD) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人 XAUUSD 量化交易研究实验室的公开 MQL5 快照**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

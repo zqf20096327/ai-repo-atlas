@@ -1,6 +1,6 @@
 # contour-terminal/endo
 
-⭐ 34 · C++ · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/contour-terminal/endo) · [官网](https://contour-terminal.github.io/endo/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **跨平台函数式 shell：脚本先经证明再运行**
 
@@ -11,7 +11,7 @@ Endo 是一个交互式 shell 和脚本语言，将命令行惯例与 F# 风格�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # diandiancha/LittleAIBox
 
-⭐ 196 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/diandiancha/LittleAIBox) · [官网](https://littleaibox.com) · 个人维护 · 中文 README
+⭐ 196 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/diandiancha/LittleAIBox) · [官网](https://littleaibox.com) · 个人维护 · 中文 README
 
 **无需注册的跨平台 AI 聊天应用：本地解析文档并调用模型对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "diandiancha/LittleAIBox 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-30"]
     y-axis "stars" 195 --> 214
     line [213, 202, 196, 196]
 ```
 
-2026-11-30 213 → 2026-12-29 196（-17）
+2026-12-01 213 → 2026-12-30 196（-17）
 
 
 ---

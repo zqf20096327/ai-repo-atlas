@@ -1,6 +1,6 @@
 # CypherSisters/HomeBotBuild
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/CypherSisters/HomeBotBuild) · [官网](https://www.puffpai.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Windows/Linux PC 上的私有离线家庭 AI 助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

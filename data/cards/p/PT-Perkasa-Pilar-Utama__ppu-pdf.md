@@ -1,6 +1,6 @@
 # PT-Perkasa-Pilar-Utama/ppu-pdf
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/PT-Perkasa-Pilar-Utama/ppu-pdf) · [官网](https://pt-perkasa-pilar-utama.github.io/ppu-pdf/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的 PDF 文本提取库，支持扫描件 OCR 与画布渲染**
 
@@ -11,7 +11,7 @@ TypeScript/JavaScript 库，提供 PdfReader（基于 mupdfjs）与 PdfReaderLeg
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

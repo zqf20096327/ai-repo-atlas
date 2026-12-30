@@ -1,6 +1,6 @@
 # SKKU-SecLab/AdFlush
 
-⭐ 69 · HTML · 推送 2026-01-19 · [GitHub](https://github.com/SKKU-SecLab/AdFlush) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于机器学习的 Chrome 广告与追踪器拦截扩展（WWW 2024 论文）**
 

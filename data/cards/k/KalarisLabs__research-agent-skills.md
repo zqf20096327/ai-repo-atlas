@@ -1,6 +1,6 @@
 # KalarisLabs/research-agent-skills
 
-⭐ 340 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/KalarisLabs/research-agent-skills) · [官网](https://skills.kalarislabs.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向科研人员的 AI agent 学术技能库：250 个技能覆盖文献、引用与写作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

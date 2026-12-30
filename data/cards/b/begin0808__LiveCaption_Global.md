@@ -1,6 +1,6 @@
 # begin0808/LiveCaption_Global
 
-⭐ 45 · JavaScript · 推送 2026-07-31 · [GitHub](https://github.com/begin0808/LiveCaption_Global) · [官网](https://begin0808.github.io/LiveCaption_Global/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为浏览器影片提供本机离线实时双语字幕的 Chrome 扩展系统**
 

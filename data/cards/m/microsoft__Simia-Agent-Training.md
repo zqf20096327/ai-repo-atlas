@@ -1,6 +1,6 @@
 # microsoft/Simia-Agent-Training
 
-⭐ 70 · Python · MIT · 推送 2026-02-18 · [GitHub](https://github.com/microsoft/Simia-Agent-Training) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **论文官方实现：用推理模型模拟环境做 agent 训练**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

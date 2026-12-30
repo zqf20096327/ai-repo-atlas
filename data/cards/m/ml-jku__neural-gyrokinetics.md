@@ -1,6 +1,6 @@
 # ml-jku/neural-gyrokinetics
 
-⭐ 42 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ml-jku/neural-gyrokinetics) · [官网](https://ml-jku.github.io/blog/2025/gyroswin/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为等离子体湍流模拟研究者提供 ML 加速与压缩工具集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

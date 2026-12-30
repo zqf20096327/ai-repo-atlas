@@ -1,6 +1,6 @@
 # Devinterview-io/k-nearest-neighbors-interview-questions
 
-⭐ 14 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/k-nearest-neighbors-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **K 近邻算法面试题库：45 题+答案供 ML/数据科学面试备考**
 

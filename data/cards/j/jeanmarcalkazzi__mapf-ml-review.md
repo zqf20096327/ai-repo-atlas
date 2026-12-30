@@ -1,6 +1,6 @@
 # jeanmarcalkazzi/mapf-ml-review
 
-⭐ 14 · TeX · 推送 2026-11-29 · [GitHub](https://github.com/jeanmarcalkazzi/mapf-ml-review) · [官网](https://jeremarc.com/projects/mapf-ml-review/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向机器人/规划研究者的 MAPF 机器学习方法持续更新综述**
 

@@ -1,6 +1,6 @@
 # modelscope/twinkle
 
-⭐ 280 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/modelscope/twinkle) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **轻量客户端-服务器 LLM 训练框架，兼容 Tinker API**
 
@@ -11,7 +11,7 @@ ModelScope 团队的模型训练框架，将训练逻辑封装为标准化 API�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

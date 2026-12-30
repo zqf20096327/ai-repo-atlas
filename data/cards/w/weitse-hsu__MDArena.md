@@ -1,6 +1,6 @@
 # weitse-hsu/MDArena
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/weitse-hsu/MDArena) · [官网](https://github.com/weitse-hsu/MDArena) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **评估 AI agent 分子动力学工作流的开放基准（50 任务）**
 
@@ -11,7 +11,7 @@ MDArena 是一个用于评测 AI agent 在分子动力学（MD）工作流上表
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

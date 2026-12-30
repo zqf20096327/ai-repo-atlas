@@ -1,6 +1,6 @@
 # eth-siplab/egoPPG
 
-⭐ 14 · Python · 推送 2026-03-20 · [GitHub](https://github.com/eth-siplab/egoPPG) · [官网](https://siplab.org/projects/egoPPG) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ICCV 2025 论文官方代码：从眼动追踪相机估计心率**
 

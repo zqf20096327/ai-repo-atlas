@@ -1,6 +1,6 @@
 # kravchik/orc
 
-⭐ 15 · Python · 推送 2026-10-16 · [GitHub](https://github.com/kravchik/orc) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **通过 Telegram/Slack 操控本地编码 agent 的控制平面与会话路由器**
 

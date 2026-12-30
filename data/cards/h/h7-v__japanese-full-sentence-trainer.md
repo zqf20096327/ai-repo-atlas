@@ -1,6 +1,6 @@
 # h7-v/japanese-full-sentence-trainer
 
-⭐ 10 · JavaScript · 推送 2026-07-09 · [GitHub](https://github.com/h7-v/japanese-full-sentence-trainer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **日语全句翻译练习应用：用 LLM 为学习者批改答案**
 

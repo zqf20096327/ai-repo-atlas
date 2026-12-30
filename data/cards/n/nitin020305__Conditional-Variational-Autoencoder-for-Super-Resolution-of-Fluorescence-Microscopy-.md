@@ -1,6 +1,6 @@
 # nitin020305/Conditional-Variational-Autoencoder-for-Super-Resolution-of-Fluorescence-Microscopy-
 
-⭐ 11 · Jupyter Notebook · 推送 2026-11-03 · [GitHub](https://github.com/nitin020305/Conditional-Variational-Autoencoder-for-Super-Resolution-of-Fluorescence-Microscopy-) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **宽场荧光显微图像 2× 超分辨的条件变分自编码器实现**
 

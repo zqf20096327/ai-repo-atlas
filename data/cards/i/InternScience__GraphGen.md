@@ -1,6 +1,6 @@
 # InternScience/GraphGen
 
-⭐ 1,243 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/InternScience/GraphGen) · [官网](https://chenzihong.gitbook.io/graphgen-cookbook/) · 组织维护 · 中文 README
+⭐ 1,246 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/InternScience/GraphGen) · [官网](https://chenzihong.gitbook.io/graphgen-cookbook/) · 组织维护 · 中文 README
 
 **基于知识图谱的合成数据生成框架：为 LLM 训练生成 QA 数据**
 
@@ -46,12 +46,12 @@ GraphGen 是一个由知识图谱引导的合成数据生成框架：从源文�
 ```mermaid
 xychart-beta
     title "InternScience/GraphGen 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 1234 --> 1244
-    line [1235, 1237, 1236, 1237, 1236, 1237, 1238, 1241, 1242, 1243, 1243]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 1234 --> 1247
+    line [1235, 1237, 1236, 1237, 1236, 1237, 1238, 1241, 1242, 1243, 1246]
 ```
 
-2026-11-30 1,235 → 2026-12-29 1,243（+8）
+2026-12-01 1,235 → 2026-12-30 1,246（+11）
 
 
 ---

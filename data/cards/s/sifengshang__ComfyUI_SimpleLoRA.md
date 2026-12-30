@@ -1,6 +1,6 @@
 # sifengshang/ComfyUI_SimpleLoRA
 
-⭐ 10 · Python · 推送 2026-03-09 · [GitHub](https://github.com/sifengshang/ComfyUI_SimpleLoRA) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 自定义节点：单节点配置完成 LoRA 微调**
 

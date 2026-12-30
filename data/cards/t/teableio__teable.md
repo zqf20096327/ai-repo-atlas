@@ -1,6 +1,6 @@
 # teableio/teable
 
-⭐ 22,139 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/teableio/teable) · [官网](https://teable.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **企业 AI 表格平台：数据管理与 AI 工作流、应用构建一体**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

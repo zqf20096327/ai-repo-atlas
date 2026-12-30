@@ -1,6 +1,6 @@
 # cporter202/ai-agent-data-apis
 
-⭐ 52 · MIT · 推送 2026-10-20 · [GitHub](https://github.com/cporter202/ai-agent-data-apis) · [官网](https://apify.com?fpr=p2hrc6) · 个人维护
+⭐ 53 · MIT · 推送 2026-10-20 · [GitHub](https://github.com/cporter202/ai-agent-data-apis) · [官网](https://apify.com?fpr=p2hrc6) · 个人维护
 
 **面向 AI agent 的数据 API 目录：2,070 个 Apify actor 清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cporter202/ai-agent-data-apis 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 51 --> 53
-    line [52, 52]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 51 --> 54
+    line [52, 53]
 ```
 
-2026-11-30 52 → 2026-12-29 52（+0）
+2026-12-01 52 → 2026-12-30 53（+1）
 
 
 ---

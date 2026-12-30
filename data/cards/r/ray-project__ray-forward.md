@@ -1,6 +1,6 @@
 # ray-project/ray-forward
 
-⭐ 42 · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ray-project/ray-forward) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Ray 中文社区大会资料集：42 套历年演讲幻灯片与议程**
 
@@ -11,7 +11,7 @@ Ray Forward 社区活动的资料汇总仓库，收录 2020–2026 年间 42 套
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

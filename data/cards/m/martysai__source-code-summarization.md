@@ -1,6 +1,6 @@
 # martysai/source-code-summarization
 
-⭐ 17 · Python · 推送 2026-02-16 · [GitHub](https://github.com/martysai/source-code-summarization) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **微调小型代码 LLM 为 Python 函数生成 docstring 并做 AST 评测**
 

@@ -1,6 +1,6 @@
 # z11y11w/dsh-subagent-tool-guard
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/z11y11w/dsh-subagent-tool-guard) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/z11y11w/dsh-subagent-tool-guard) · 个人维护 · 中文 README
 
 **DSH 子代理工具白名单插件：只保留其 preset 声明的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "z11y11w/dsh-subagent-tool-guard 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-29 3（+0）
+2026-12-21 3 → 2026-12-30 3（+0）
 
 
 ---

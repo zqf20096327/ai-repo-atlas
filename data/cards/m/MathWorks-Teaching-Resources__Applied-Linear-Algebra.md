@@ -1,6 +1,6 @@
 # MathWorks-Teaching-Resources/Applied-Linear-Algebra
 
-⭐ 23 · MATLAB · BSD-3-Clause · 推送 2026-11-20 · [GitHub](https://github.com/MathWorks-Teaching-Resources/Applied-Linear-Algebra) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用化学配平、隐写、静力学与机器学习应用教线性代数的 MATLAB 课程模块**
 
@@ -11,7 +11,7 @@ MathWorks 出品的线性代数课程模块，由多个交互式 MATLAB live scr
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # nuxt-ui-templates/chat
 
-⭐ 384 · Vue · MIT · 推送 2026-12-21 · [GitHub](https://github.com/nuxt-ui-templates/chat) · [官网](https://chat-template.nuxt.dev) · 组织维护
+⭐ 384 · Vue · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nuxt-ui-templates/chat) · [官网](https://chat-template.nuxt.dev) · 组织维护
 
 **基于 Nuxt UI 与 AI SDK 的 AI 聊天机器人应用模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nuxt-ui-templates/chat 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-25", "2026-12-30"]
     y-axis "stars" 381 --> 385
     line [383, 384, 383, 384, 383, 382, 384, 384]
 ```
 
-2026-11-30 383 → 2026-12-29 384（+1）
+2026-12-01 383 → 2026-12-30 384（+1）
 
 
 ---

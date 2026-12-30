@@ -1,6 +1,6 @@
 # invariantlabs-ai/invariant
 
-⭐ 480 · Python · Apache-2.0 · 推送 2026-01-12 · [GitHub](https://github.com/invariantlabs-ai/invariant) · [官网](https://invariantlabs.ai) · 组织维护
+⭐ 483 · Python · Apache-2.0 · 推送 2026-01-12 · [GitHub](https://github.com/invariantlabs-ai/invariant) · [官网](https://invariantlabs.ai) · 组织维护
 
 **为 LLM/MCP 智能体应用提供规则式安全护栏层**
 
@@ -45,12 +45,12 @@ Invariant Guardrails 是部署在应用与 MCP 服务器或 LLM 提供方之间�
 ```mermaid
 xychart-beta
     title "invariantlabs-ai/invariant 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-06", "2026-12-18", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 479 --> 482
-    line [480, 481, 480, 481, 480, 480]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-18", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 479 --> 484
+    line [480, 481, 480, 481, 480, 483]
 ```
 
-2026-11-30 480 → 2026-12-29 480（+0）
+2026-12-01 480 → 2026-12-30 483（+3）
 
 
 ---

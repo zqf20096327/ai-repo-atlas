@@ -1,6 +1,6 @@
 # JuliaML/TableTransforms.jl
 
-⭐ 109 · Julia · MIT · 推送 2026-12-15 · [GitHub](https://github.com/JuliaML/TableTransforms.jl) · [官网](https://juliaml.github.io/TableTransforms.jl/stable) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Julia 表格数据变换与流水线库，用于统计与机器学习特征工程**
 
@@ -11,7 +11,7 @@ JuliaML 组织维护的 Julia 包，提供统计学与机器学习中常用的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

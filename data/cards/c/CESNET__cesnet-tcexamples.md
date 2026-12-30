@@ -1,6 +1,6 @@
 # CESNET/cesnet-tcexamples
 
-⭐ 12 · Jupyter Notebook · 推送 2026-03-17 · [GitHub](https://github.com/CESNET/cesnet-tcexamples) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **流量分类示例 Jupyter 笔记本集合：演示 DataZoo 与 Models 用法**
 

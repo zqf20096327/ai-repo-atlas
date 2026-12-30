@@ -1,6 +1,6 @@
 # KenKaiii/chat-man
 
-⭐ 10 · TypeScript · 推送 2026-11-19 · [GitHub](https://github.com/KenKaiii/chat-man) · [官网](https://www.kenkais.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地优先的隐私 AI 聊天应用：数据不出本机**
 

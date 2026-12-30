@@ -1,6 +1,6 @@
 # the-AMA-team/scraply
 
-⭐ 10 · TypeScript · 推送 2026-10-05 · [GitHub](https://github.com/the-AMA-team/scraply) · [官网](https://scraply-five.vercel.app/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **神经网络的拖拽式 no-code 深度学习训练平台**
 

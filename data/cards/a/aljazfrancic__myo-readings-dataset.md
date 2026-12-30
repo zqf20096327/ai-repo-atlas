@@ -1,6 +1,6 @@
 # aljazfrancic/myo-readings-dataset
 
-⭐ 22 · Jupyter Notebook · MIT · 推送 2026-06-14 · [GitHub](https://github.com/aljazfrancic/myo-readings-dataset) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Myo 腕带 8 类手势肌电（EMG）机器学习数据集**
 
@@ -11,7 +11,7 @@ Myo armband 采集的表面肌电（EMG）数据集，覆盖休眠、屈曲、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

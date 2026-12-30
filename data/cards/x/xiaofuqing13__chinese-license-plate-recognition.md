@@ -1,6 +1,6 @@
 # xiaofuqing13/chinese-license-plate-recognition
 
-⭐ 16 · Python · 推送 2026-03-01 · [GitHub](https://github.com/xiaofuqing13/chinese-license-plate-recognition) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向中文车牌的两阶段检测识别系统：YOLOv5定位+PlateNet识别**
 

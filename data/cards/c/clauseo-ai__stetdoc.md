@@ -1,6 +1,6 @@
 # clauseo-ai/stetdoc
 
-⭐ 17 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/clauseo-ai/stetdoc) · [官网](https://stetdoc.clauseo.chat) · 组织维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/clauseo-ai/stetdoc) · [官网](https://stetdoc.clauseo.chat) · 组织维护
 
 **让 AI agent 以 Word 修订模式编辑 .docx 的 CLI/MCP 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "clauseo-ai/stetdoc 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-23", "2026-12-30"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-11-30 15 → 2026-12-29 17（+2）
+2026-12-01 15 → 2026-12-30 17（+2）
 
 
 ---

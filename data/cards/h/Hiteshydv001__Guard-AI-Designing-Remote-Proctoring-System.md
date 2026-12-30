@@ -1,6 +1,6 @@
 # Hiteshydv001/Guard-AI-Designing-Remote-Proctoring-System
 
-⭐ 17 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/Hiteshydv001/Guard-AI-Designing-Remote-Proctoring-System) · [官网](https://guard-ai-proctor.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向教师的 AI 监考在线考试系统：身份核验、实时监控与证据回看**
 

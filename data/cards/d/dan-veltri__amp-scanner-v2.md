@@ -1,6 +1,6 @@
 # dan-veltri/amp-scanner-v2
 
-⭐ 14 · Python · GPL-3.0 · 推送 2026-09-26 · [GitHub](https://github.com/dan-veltri/amp-scanner-v2) · [官网](https://www.ampscanner.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **抗菌肽识别工具：深度学习预测蛋白序列是否为 AMP**
 
@@ -11,7 +11,7 @@ AMP Scanner v2 是 2018 年 Bioinformatics 论文 'Deep learning improves antimi
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

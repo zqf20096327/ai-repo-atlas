@@ -1,6 +1,6 @@
 # masci/banks
 
-⭐ 131 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/masci/banks) · [官网](https://masci.github.io/banks/) · 个人维护
+⭐ 132 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/masci/banks) · [官网](https://masci.github.io/banks/) · 个人维护
 
 **基于 Jinja 的 LLM 提示词模板语言与提示管理库**
 
@@ -45,12 +45,12 @@ Python 库，提供基于 Jinja 的模板语言来构建提示词文本与聊天
 ```mermaid
 xychart-beta
     title "masci/banks 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
-    y-axis "stars" 129 --> 132
-    line [130, 131, 131]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-30"]
+    y-axis "stars" 129 --> 133
+    line [130, 131, 132]
 ```
 
-2026-11-30 130 → 2026-12-29 131（+1）
+2026-12-01 130 → 2026-12-30 132（+2）
 
 
 ---

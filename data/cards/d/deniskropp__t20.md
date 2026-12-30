@@ -1,6 +1,6 @@
 # deniskropp/t20
 
-⭐ 14 · Python · 推送 2026-10-26 · [GitHub](https://github.com/deniskropp/t20) · [官网](https://ai.violass.club/t20) · 个人维护
+⭐ 14 · Python · 推送 2026-12-28 · [GitHub](https://github.com/deniskropp/t20) · [官网](https://ai.violass.club/t20) · 个人维护
 
 **面向多智能体协作任务编排的 CLI 框架：目标→计划→委派执行**
 
@@ -46,12 +46,12 @@ Python 编写的多智能体框架：用户给出高层目标后，由 Orchestra
 ```mermaid
 xychart-beta
     title "deniskropp/t20 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-30 14（+0）
 
 
 ---

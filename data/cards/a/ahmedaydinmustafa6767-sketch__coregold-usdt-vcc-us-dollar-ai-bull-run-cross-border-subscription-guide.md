@@ -1,6 +1,6 @@
 # ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-us-dollar-ai-bull-run-cross-border-subscription-guide
 
-⭐ 50 · 推送 2026-12-17 · [GitHub](https://github.com/ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-us-dollar-ai-bull-run-cross-border-subscription-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 63 · 推送 2026-12-17 · [GitHub](https://github.com/ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-us-dollar-ai-bull-run-cross-border-subscription-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向跨境用户的美元虚拟卡订阅付费教程（CoreGold + USDT 充值）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-us-dollar-ai-bull-run-cross-border-subscription-guide 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 6 --> 54
-    line [10, 18, 28, 34, 49, 50, 50]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 5 --> 68
+    line [10, 18, 28, 34, 49, 50, 63]
 ```
 
-2026-12-18 10 → 2026-12-29 50（+40）
+2026-12-18 10 → 2026-12-30 63（+53）
 
 
 ---

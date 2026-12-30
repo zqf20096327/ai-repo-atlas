@@ -1,6 +1,6 @@
 # humayunkhanytstudio6547/survival-editor-z
 
-⭐ 55 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/humayunkhanytstudio6547/survival-editor-z) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **7 Days to Die 单人存档/游戏状态修改工具，面向实验型玩家**
 

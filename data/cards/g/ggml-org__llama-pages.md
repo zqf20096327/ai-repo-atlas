@@ -1,6 +1,6 @@
 # ggml-org/llama-pages
 
-⭐ 24 · Svelte · 推送 2026-12-22 · [GitHub](https://github.com/ggml-org/llama-pages) · [官网](https://llama.app) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **llama.cpp 官方网站（建设中）**
 

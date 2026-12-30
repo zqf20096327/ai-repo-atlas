@@ -1,6 +1,6 @@
 # bourbaki/catboost-go
 
-⭐ 30 · Go · 推送 2026-08-07 · [GitHub](https://github.com/bourbaki/catboost-go) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **CatBoost C 库的 Go 封装，用于模型预测**
 

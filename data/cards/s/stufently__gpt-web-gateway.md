@@ -1,6 +1,6 @@
 # stufently/gpt-web-gateway
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/stufently/gpt-web-gateway) · [官网](https://stufently.github.io/gpt-web-gateway/) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/stufently/gpt-web-gateway) · [官网](https://stufently.github.io/gpt-web-gateway/) · 个人维护
 
 **把 ChatGPT 网页会话封装成 OpenAI 兼容 API 的自托管网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stufently/gpt-web-gateway 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-07", "2026-12-30"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 21]
 ```
 
-2026-11-30 19 → 2026-12-29 21（+2）
+2026-12-01 19 → 2026-12-30 21（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # jfirma1/ComfyUI-6DOF-Camera
 
-⭐ 10 · JavaScript · 推送 2026-05-26 · [GitHub](https://github.com/jfirma1/ComfyUI-6DOF-Camera) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 插件：360° 全景内 6DOF 相机控制与角色摆放**
 

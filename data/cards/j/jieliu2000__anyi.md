@@ -1,6 +1,6 @@
 # jieliu2000/anyi
 
-⭐ 37 · Go · Apache-2.0 · 推送 2026-03-10 · [GitHub](https://github.com/jieliu2000/anyi) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Go 语言自主 AI agent 框架：统一接口接入多家 LLM 构建工作流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Visterainer/aidea-zotero
 
-⭐ 178 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Visterainer/aidea-zotero) · [官网](https://visterainer.github.io/aidea-zotero/) · 组织维护 · 中文 README
+⭐ 179 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Visterainer/aidea-zotero) · [官网](https://visterainer.github.io/aidea-zotero/) · 组织维护 · 中文 README
 
 **Zotero 论文阅读 AI 插件：问答、引文定位、双语 PDF 翻译**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Visterainer/aidea-zotero 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 165 --> 179
-    line [166, 168, 170, 172, 174, 175, 176, 178, 178]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 165 --> 180
+    line [166, 168, 170, 172, 174, 175, 176, 178, 179]
 ```
 
-2026-11-30 166 → 2026-12-29 178（+12）
+2026-12-01 166 → 2026-12-30 179（+13）
 
 
 ---

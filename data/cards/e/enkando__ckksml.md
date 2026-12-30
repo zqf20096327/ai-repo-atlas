@@ -1,6 +1,6 @@
 # enkando/ckksml
 
-⭐ 15 · Python · BSD-3-Clause · 推送 2026-12-27 · [GitHub](https://github.com/enkando/ckksml) · [官网](https://ckksml.org) · 个人维护
+⭐ 15 · Python · BSD-3-Clause · 推送 2026-12-28 · [GitHub](https://github.com/enkando/ckksml) · [官网](https://ckksml.org) · 个人维护
 
 **用 CKKS 同态加密对 sklearn/XGBoost/PyTorch 模型做加密推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "enkando/ckksml 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-28 15 → 2026-12-29 15（+0）
+2026-12-28 15 → 2026-12-30 15（+0）
 
 
 ---

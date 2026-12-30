@@ -1,6 +1,6 @@
 # xingbpshen/prompt4trust
 
-⭐ 14 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/xingbpshen/prompt4trust) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向医学影像 MLLM 置信度校准的强化学习提示增强框架（论文官方实现）**
 
@@ -11,7 +11,7 @@ ICCV 2025 workshop 论文 Prompt4Trust 的官方实现：训练一个轻量 LLM 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

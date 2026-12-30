@@ -1,6 +1,6 @@
 # jehaad1/Deepbox
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jehaad1/Deepbox) · [官网](https://deepbox.dev) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/jehaad1/Deepbox) · [官网](https://deepbox.dev) · 个人维护
 
 **TypeScript 的 AI 与数值计算工具库：张量/ML/NN/统计/绘图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jehaad1/Deepbox 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-30 23（+0）
 
 
 ---

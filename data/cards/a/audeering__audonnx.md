@@ -1,6 +1,6 @@
 # audeering/audonnx
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-09-15 · [GitHub](https://github.com/audeering/audonnx) · [官网](https://audeering.github.io/audonnx/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的 ONNX 模型部署 Python 库**
 
@@ -11,7 +11,7 @@ audonnx 是用于部署 ONNX 格式机器学习模型的 Python 库。模型可�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

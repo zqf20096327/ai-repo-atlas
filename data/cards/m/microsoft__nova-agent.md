@@ -1,6 +1,6 @@
 # microsoft/nova-agent
 
-⭐ 33 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/microsoft/nova-agent) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **微软病理组化图像分析的 agentic 框架，动态生成代码调度 49 种工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

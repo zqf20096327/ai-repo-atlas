@@ -1,6 +1,6 @@
 # ljxpython/ai-agent-platform
 
-⭐ 184 · Python · 推送 2026-12-27 · [GitHub](https://github.com/ljxpython/ai-agent-platform) · [官网](https://ljxpython.github.io/ai-agent-platform-docs/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给企业团队基于 LangGraph 二次开发私有 AI Agent 平台的工程底座**
 

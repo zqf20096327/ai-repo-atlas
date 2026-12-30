@@ -1,6 +1,6 @@
 # bhklab/med-imagetools
 
-⭐ 61 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/bhklab/med-imagetools) · [官网](https://bhklab.github.io/med-imagetools) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **医学影像处理流水线：将 DICOM 数据集转为深度学习就绪格式**
 
@@ -11,7 +11,7 @@ Python 包 med-imagetools，面向医学影像深度学习预处理：爬取数�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

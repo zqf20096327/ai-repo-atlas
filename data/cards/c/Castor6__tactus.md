@@ -1,6 +1,6 @@
 # Castor6/tactus
 
-⭐ 378 · TypeScript · Apache-2.0 · 推送 2026-05-10 · [GitHub](https://github.com/Castor6/tactus) · [官网](https://tactus.cc.cd/) · 个人维护 · 中文 README
+⭐ 379 · TypeScript · Apache-2.0 · 推送 2026-05-10 · [GitHub](https://github.com/Castor6/tactus) · [官网](https://tactus.cc.cd/) · 个人维护 · 中文 README
 
 **支持 Agent Skills 的浏览器 AI Agent 扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Castor6/tactus 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-14", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-14", "2026-12-28", "2026-12-30"]
     y-axis "stars" 377 --> 382
-    line [381, 380, 379, 378, 378]
+    line [381, 380, 379, 378, 379]
 ```
 
-2026-11-30 381 → 2026-12-29 378（-3）
+2026-12-01 381 → 2026-12-30 379（-2）
 
 
 ---

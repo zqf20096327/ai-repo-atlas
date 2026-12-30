@@ -1,6 +1,6 @@
 # cuddly-guacamole/opencode-routing-suite
 
-⭐ 19 · JavaScript · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/cuddly-guacamole/opencode-routing-suite) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DeepSeek V4 专用任务路由套件：opencode 插件，四阶段渐进披露**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

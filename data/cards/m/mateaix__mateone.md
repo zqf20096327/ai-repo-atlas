@@ -1,6 +1,6 @@
 # mateaix/mateone
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/mateaix/mateone) · [官网](https://one.mate.vip) · 组织维护 · 中文 README
+⭐ 14 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/mateaix/mateone) · [官网](https://one.mate.vip) · 组织维护 · 中文 README
 
 **本地优先的 AI 编码工作台：统一驱动多个编码 CLI 并比较模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mateaix/mateone 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 13
-    line [3, 7, 10, 11, 12, 12]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 15
+    line [3, 7, 10, 11, 12, 14]
 ```
 
-2026-12-24 3 → 2026-12-29 12（+9）
+2026-12-24 3 → 2026-12-30 14（+11）
 
 
 ---

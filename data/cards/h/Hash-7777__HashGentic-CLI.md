@@ -1,6 +1,6 @@
 # Hash-7777/HashGentic-CLI
 
-⭐ 21 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Hash-7777/HashGentic-CLI) · [官网](https://hashcortx.com) · 个人维护
+⭐ 21 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Hash-7777/HashGentic-CLI) · [官网](https://hashcortx.com) · 个人维护
 
 **Rust 终端编码 Agent：本地/云模型下审查补丁并运行测试**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Hash-7777/HashGentic-CLI 星数(近 7 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-26", "2026-12-30"]
     y-axis "stars" 5 --> 22
     line [6, 7, 9, 17, 20, 21, 21]
 ```
 
-2026-12-17 6 → 2026-12-29 21（+15）
+2026-12-17 6 → 2026-12-30 21（+15）
 
 
 ---

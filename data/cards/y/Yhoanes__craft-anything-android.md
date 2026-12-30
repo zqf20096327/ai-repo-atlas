@@ -1,6 +1,6 @@
 # Yhoanes/craft-anything-android
 
-⭐ 4 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Yhoanes/craft-anything-android) · [官网](https://yhoanes.github.io/craft-anything-android/) · 个人维护
+⭐ 6 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Yhoanes/craft-anything-android) · [官网](https://yhoanes.github.io/craft-anything-android/) · 个人维护
 
 **ARM64 Android 端逆向工程与自主构建工作室 APK**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Yhoanes/craft-anything-android 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 6]
 ```
 
-2026-12-26 3 → 2026-12-29 4（+1）
+2026-12-26 3 → 2026-12-30 6（+3）
 
 
 ---

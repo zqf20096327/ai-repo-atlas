@@ -1,6 +1,6 @@
 # ralis-ai/weir
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ralis-ai/weir) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ralis-ai/weir) · 组织维护
 
 **检测 AI agent 与 Claude Code 会话是否泄露 API 密钥的安全工具**
 
@@ -45,12 +45,12 @@ Weir 通过投放假密钥（canary token）测试自建 agent：在真实密钥
 ```mermaid
 xychart-beta
     title "ralis-ai/weir 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-30"]
     y-axis "stars" 16 --> 19
     line [18, 17, 17]
 ```
 
-2026-11-30 18 → 2026-12-29 17（-1）
+2026-12-01 18 → 2026-12-30 17（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # looker-open-source/app-ml-accelerator
 
-⭐ 18 · LookML · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/looker-open-source/app-ml-accelerator) · [官网](https://youtu.be/bvP5syhh2AI) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让业务用户在 Looker 中无代码创建 BigQuery/Vertex AI 机器学习模型的应用**
 
@@ -11,7 +11,7 @@ Looker 扩展应用，面向业务分析师，通过无代码界面引导用户�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

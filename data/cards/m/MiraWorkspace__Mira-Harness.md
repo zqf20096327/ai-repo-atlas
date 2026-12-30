@@ -1,6 +1,6 @@
 # MiraWorkspace/Mira-Harness
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MiraWorkspace/Mira-Harness) · [官网](https://miraworkspace.github.io) · 组织维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/MiraWorkspace/Mira-Harness) · [官网](https://miraworkspace.github.io) · 组织维护 · 中文 README
 
 **本地优先的 AI 桌面工作台：智能体操作文件/终端/浏览器完成任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MiraWorkspace/Mira-Harness 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-27", "2026-12-30"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-20 10 → 2026-12-29 11（+1）
+2026-12-20 10 → 2026-12-30 11（+1）
 
 
 ---

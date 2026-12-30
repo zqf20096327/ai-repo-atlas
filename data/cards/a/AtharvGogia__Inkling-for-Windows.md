@@ -1,6 +1,6 @@
 # AtharvGogia/Inkling-for-Windows
 
-⭐ 3 · C# · MIT · 推送 2026-11-14 · [GitHub](https://github.com/AtharvGogia/Inkling-for-Windows) · [官网](https://github.com/AtharvGogia/Inkling-for-Windows/releases/latest) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 任意输入处快捷键调用 AI 生成短答案的工具**
 
@@ -11,7 +11,7 @@ Inkling 是 Windows 托盘应用：按 Ctrl+Alt+Space 在任意可输入位置�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

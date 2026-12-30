@@ -1,6 +1,6 @@
 # nazariitaran/hacopa
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/nazariitaran/hacopa) · [官网](https://nazariitaran.github.io/hacopa/) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/nazariitaran/hacopa) · [官网](https://nazariitaran.github.io/hacopa/) · 个人维护
 
 **给开发者与编码 agent 共用的终端项目管理面板**
 
@@ -47,12 +47,12 @@ hacopa 是一个终端 TUI 项目追踪工作区，把工单看板、里程碑�
 ```mermaid
 xychart-beta
     title "nazariitaran/hacopa 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-12-26", "2026-12-30"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-12-26 22 → 2026-12-29 22（+0）
+2026-12-26 22 → 2026-12-30 23（+1）
 
 
 ---

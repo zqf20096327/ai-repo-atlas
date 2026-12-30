@@ -1,6 +1,6 @@
 # Bevel-Software/Hexis
 
-⭐ 144 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Bevel-Software/Hexis) · [官网](https://demo.bevel.software/) · 组织维护
+⭐ 144 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Bevel-Software/Hexis) · [官网](https://demo.bevel.software/) · 组织维护
 
 **企业级 AI agent 技能/权限的 git 托管控制平面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Bevel-Software/Hexis 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-22", "2026-12-23", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-22", "2026-12-23", "2026-12-28", "2026-12-30"]
     y-axis "stars" 134 --> 145
     line [135, 136, 137, 139, 140, 141, 142, 143, 144, 144]
 ```
 
-2026-11-30 135 → 2026-12-29 144（+9）
+2026-12-01 135 → 2026-12-30 144（+9）
 
 
 ---

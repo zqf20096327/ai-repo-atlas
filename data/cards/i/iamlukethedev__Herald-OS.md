@@ -1,6 +1,6 @@
 # iamlukethedev/Herald-OS
 
-⭐ 681 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/iamlukethedev/Herald-OS) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **以 Hermes Agent 为交互界面的 agent 原生操作系统**
 
@@ -11,7 +11,7 @@ Herald OS 是围绕 AI agent 构建的操作系统：用户通过语音或文字
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

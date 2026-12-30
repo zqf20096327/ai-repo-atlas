@@ -1,6 +1,6 @@
 # yzfly/TokenCode
 
-⭐ 39 · Rust · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/yzfly/TokenCode) · 个人维护
+⭐ 40 · Rust · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/yzfly/TokenCode) · 个人维护
 
 **终端 Coding Agent 的 Rust 复刻：一个循环加一个 bash 工具**
 
@@ -46,12 +46,12 @@ Microsoft FreeHand 的 Rust 实现：会话循环把对话发给模型、执行�
 ```mermaid
 xychart-beta
     title "yzfly/TokenCode 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-29"]
-    y-axis "stars" 34 --> 40
-    line [35, 37, 39, 39]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-30"]
+    y-axis "stars" 34 --> 41
+    line [35, 37, 39, 40]
 ```
 
-2026-11-30 35 → 2026-12-29 39（+4）
+2026-12-01 35 → 2026-12-30 40（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # gagolews/datawranglingpy
 
-⭐ 83 · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/gagolews/datawranglingpy) · [官网](https://datawranglingpy.gagolewski.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学生的 Python 数据科学入门开放教材**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

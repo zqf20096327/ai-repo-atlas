@@ -1,6 +1,6 @@
 # zhiyuzi/Signex
 
-⭐ 98 · Python · AGPL-3.0 · 推送 2026-02-27 · [GitHub](https://github.com/zhiyuzi/Signex) · [官网](https://signex.fyi) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **运行于 Claude Code 的个人信息情报 agent：自动采集分析多源信号**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Faceplugin-ltd/FaceLivenessDetection-iOS
 
-⭐ 20 · Swift · 推送 2026-11-27 · [GitHub](https://github.com/Faceplugin-ltd/FaceLivenessDetection-iOS) · [官网](https://faceplugin.com/face-liveness-detection/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **iOS 端侧人脸活体检测与防伪 SDK，面向 KYC 身份核验**
 

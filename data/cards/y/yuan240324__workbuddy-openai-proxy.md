@@ -1,6 +1,6 @@
 # yuan240324/workbuddy-openai-proxy
 
-⭐ 57 · JavaScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/yuan240324/workbuddy-openai-proxy) · 个人维护 · 中文 README
+⭐ 58 · JavaScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/yuan240324/workbuddy-openai-proxy) · 个人维护 · 中文 README
 
 **把 WorkBuddy/CodeBuddy 额度转成本机 OpenAI/Anthropic 兼容 API 的代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yuan240324/workbuddy-openai-proxy 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-23", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 52 --> 58
-    line [53, 54, 56, 57, 57]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-23", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 52 --> 59
+    line [53, 54, 56, 57, 58]
 ```
 
-2026-11-30 53 → 2026-12-29 57（+4）
+2026-12-01 53 → 2026-12-30 58（+5）
 
 
 ---

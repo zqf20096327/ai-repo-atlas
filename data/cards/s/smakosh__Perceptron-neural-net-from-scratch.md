@@ -1,6 +1,6 @@
 # smakosh/Perceptron-neural-net-from-scratch
 
-⭐ 18 · Jupyter Notebook · 推送 2026-11-06 · [GitHub](https://github.com/smakosh/Perceptron-neural-net-from-scratch) · [官网](https://smakosh.com/build-your-perceptron) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从零实现的单个感知机教学项目，含鸢尾花分类**
 

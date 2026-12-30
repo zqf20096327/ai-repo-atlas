@@ -1,6 +1,6 @@
 # harryopo/tdsf-terminal-agent
 
-⭐ 77 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/harryopo/tdsf-terminal-agent) · [官网](https://harryopo.github.io/tdsf-terminal-agent/) · 组织维护 · 中文 README
+⭐ 77 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/harryopo/tdsf-terminal-agent) · [官网](https://harryopo.github.io/tdsf-terminal-agent/) · 组织维护 · 中文 README
 
 **给 Linux 运维学习者与教师提供带分级审批与教学模式的终端 AI 工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "harryopo/tdsf-terminal-agent 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-20", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-25", "2026-12-30"]
     y-axis "stars" 76 --> 92
     line [91, 86, 78, 77, 77]
 ```
 
-2026-11-30 91 → 2026-12-29 77（-14）
+2026-12-01 91 → 2026-12-30 77（-14）
 
 
 ---

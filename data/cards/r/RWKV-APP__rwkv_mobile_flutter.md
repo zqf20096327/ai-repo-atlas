@@ -1,6 +1,6 @@
 # RWKV-APP/rwkv_mobile_flutter
 
-⭐ 20 · Dart · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/RWKV-APP/rwkv_mobile_flutter) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **连接 Flutter 应用与 rwkv-mobile 本地推理引擎的 FFI 桥接层**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

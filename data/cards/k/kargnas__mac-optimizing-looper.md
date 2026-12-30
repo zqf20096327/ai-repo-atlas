@@ -1,6 +1,6 @@
 # kargnas/mac-optimizing-looper
 
-⭐ 22 · Swift · MIT · 推送 2026-07-26 · [GitHub](https://github.com/kargnas/mac-optimizing-looper) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **macOS 菜单栏 AI 性能分析器：让 Claude/Codex 定位拖慢系统的进程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # zzzlip/langgraph-AI-interview-agent
 
-⭐ 58 · Java · 推送 2026-07-10 · [GitHub](https://github.com/zzzlip/langgraph-AI-interview-agent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向求职者的 AI 面试辅助平台：简历评估/优化与模拟面试**
 

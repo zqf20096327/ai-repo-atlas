@@ -1,6 +1,6 @@
 # andandandand/practical-computer-vision
 
-⭐ 205 · Jupyter Notebook · NOASSERTION · 推送 2026-09-18 · [GitHub](https://github.com/andandandand/practical-computer-vision) · 个人维护
+⭐ 206 · Jupyter Notebook · NOASSERTION · 推送 2026-09-18 · [GitHub](https://github.com/andandandand/practical-computer-vision) · 个人维护
 
 **计算机视觉动手教程仓库：notebook+测验+视频课程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "andandandand/practical-computer-vision 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 203 --> 206
-    line [204, 205, 205]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
+    y-axis "stars" 203 --> 207
+    line [204, 205, 206]
 ```
 
-2026-11-30 204 → 2026-12-29 205（+1）
+2026-12-01 204 → 2026-12-30 206（+2）
 
 
 ---

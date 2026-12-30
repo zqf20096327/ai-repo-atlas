@@ -1,6 +1,6 @@
 # cross-entropy-ai/deck
 
-⭐ 17 · Rust · 推送 2026-09-13 · [GitHub](https://github.com/cross-entropy-ai/deck) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在终端内管理 tmux 会话与 AI agent 会话的侧边栏工具**
 

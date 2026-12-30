@@ -1,6 +1,6 @@
 # tobecwb/stable-diffusion-regularization-images
 
-⭐ 162 · 推送 2026-10-09 · [GitHub](https://github.com/tobecwb/stable-diffusion-regularization-images) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **预生成的 Stable Diffusion 正则化图像数据集（512/768/1024px）**
 

@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/fraudfinder
 
-⭐ 252 · Jupyter Notebook · Apache-2.0 · 推送 2026-02-20 · [GitHub](https://github.com/GoogleCloudPlatform/fraudfinder) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Google Cloud 实时欺诈检测端到端实验室教程系列**
 
@@ -11,7 +11,7 @@ Google Cloud 官方的 Data to AI 实验室系列，以实时交易欺诈检测�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

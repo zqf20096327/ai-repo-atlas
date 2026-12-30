@@ -1,6 +1,6 @@
 # Kypaku/vue-gpt-playground
 
-⭐ 14 · Vue · 推送 2026-02-03 · [GitHub](https://github.com/Kypaku/vue-gpt-playground) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Vue 示例项目：演示 OpenAI GPT 文本流、图像生成与音频转写**
 

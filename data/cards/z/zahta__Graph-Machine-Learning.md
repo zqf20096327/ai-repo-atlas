@@ -1,6 +1,6 @@
 # zahta/Graph-Machine-Learning
 
-⭐ 30 · Jupyter Notebook · 推送 2026-06-02 · [GitHub](https://github.com/zahta/Graph-Machine-Learning) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向研究生的图机器学习研究生课程资料库**
 

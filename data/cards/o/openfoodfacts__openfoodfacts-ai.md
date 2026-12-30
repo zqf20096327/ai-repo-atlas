@@ -1,6 +1,6 @@
 # openfoodfacts/openfoodfacts-ai
 
-⭐ 279 · Python · 推送 2026-12-16 · [GitHub](https://github.com/openfoodfacts/openfoodfacts-ai) · 组织维护
+⭐ 279 · Python · 推送 2026-12-28 · [GitHub](https://github.com/openfoodfacts/openfoodfacts-ai) · 组织维护
 
 **Open Food Facts 的 AI 实验追踪仓库：记录模型训练与项目清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openfoodfacts/openfoodfacts-ai 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-30"]
     y-axis "stars" 277 --> 280
     line [278, 279, 278, 279, 279]
 ```
 
-2026-11-30 278 → 2026-12-29 279（+1）
+2026-12-01 278 → 2026-12-30 279（+1）
 
 
 ---

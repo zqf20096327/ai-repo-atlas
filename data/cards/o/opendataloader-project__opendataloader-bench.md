@@ -1,6 +1,6 @@
 # opendataloader-project/opendataloader-bench
 
-⭐ 110 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/opendataloader-project/opendataloader-bench) · [官网](https://opendataloader.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PDF 文档结构解析引擎的评测基准：帮助选择解析工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

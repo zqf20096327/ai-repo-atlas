@@ -1,6 +1,6 @@
 # AI21Labs/multi-window-chunk-size
 
-⭐ 11 · Jupyter Notebook · 推送 2026-01-28 · [GitHub](https://github.com/AI21Labs/multi-window-chunk-size) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **演示 RAG 多尺度分块检索与 RRF 聚合的示例仓库**
 

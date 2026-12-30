@@ -1,6 +1,6 @@
 # BCG-X-Official/facet
 
-⭐ 533 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/BCG-X-Official/facet) · [官网](https://bcg-x-official.github.io/facet) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **监督学习模型的可解释性分析库：特征依赖量化与模型仿真**
 
@@ -11,7 +11,7 @@ FACET 是面向监督机器学习模型的可解释性 Python 库，包含三部
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

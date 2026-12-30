@@ -1,6 +1,6 @@
 # epam/ai-dial-adapter-vertexai
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/epam/ai-dial-adapter-vertexai) · [官网](https://dialx.ai) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/epam/ai-dial-adapter-vertexai) · [官网](https://dialx.ai) · 组织维护
 
 **让 Google Vertex AI 的模型通过 AI DIAL API 供 DIAL Core 调用**
 
@@ -45,12 +45,12 @@ LLM Adapter 类组件：实现 AI DIAL API，将 Google Vertex AI 上的聊天�
 ```mermaid
 xychart-beta
     title "epam/ai-dial-adapter-vertexai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-30 13（+0）
 
 
 ---

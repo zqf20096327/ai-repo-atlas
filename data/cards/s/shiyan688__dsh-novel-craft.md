@@ -1,6 +1,6 @@
 # shiyan688/dsh-novel-craft
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/shiyan688/dsh-novel-craft) · [官网](https://www.npmjs.com/package/dsh-novel-craft) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/shiyan688/dsh-novel-craft) · [官网](https://www.npmjs.com/package/dsh-novel-craft) · 个人维护 · 中文 README
 
 **给中文小说作者的 DSH 插件：点赞点踩校准 AI 文风**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shiyan688/dsh-novel-craft 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-26", "2026-12-30"]
     y-axis "stars" 14 --> 19
-    line [15, 16, 17, 18, 17, 17]
+    line [15, 16, 17, 18, 17, 18]
 ```
 
-2026-11-30 15 → 2026-12-29 17（+2）
+2026-12-01 15 → 2026-12-30 18（+3）
 
 
 ---

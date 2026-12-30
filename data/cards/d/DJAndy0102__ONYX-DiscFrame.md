@@ -1,6 +1,6 @@
 # DJAndy0102/ONYX-DiscFrame
 
-⭐ 17 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/DJAndy0102/ONYX-DiscFrame) · 组织维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/DJAndy0102/ONYX-DiscFrame) · 组织维护 · 中文 README
 
 **给 AI agent 的离线电影导演制作技能：分镜、连续性、QC、成片**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DJAndy0102/ONYX-DiscFrame 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 7 --> 18
-    line [8, 17, 17]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 7 --> 19
+    line [8, 17, 18]
 ```
 
-2026-12-27 8 → 2026-12-29 17（+9）
+2026-12-27 8 → 2026-12-30 18（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # ultralytics/skills
 
-⭐ 52 · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/ultralytics/skills) · [官网](https://docs.ultralytics.com/integrations/agent-skills) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **教 AI 编码代理使用 Ultralytics YOLO 全流程的技能包与 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

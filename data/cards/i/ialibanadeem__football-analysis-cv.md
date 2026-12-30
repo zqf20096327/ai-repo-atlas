@@ -1,6 +1,6 @@
 # ialibanadeem/football-analysis-cv
 
-⭐ 15 · Python · 推送 2026-07-22 · [GitHub](https://github.com/ialibanadeem/football-analysis-cv) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **足球比赛视频分析管线：跟踪球员并计算速度/控球**
 

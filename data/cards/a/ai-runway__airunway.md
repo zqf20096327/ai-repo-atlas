@@ -46,12 +46,12 @@ AI Runway 提供 Web UI 与统一的 Kubernetes CRD（ModelDeployment），用�
 ```mermaid
 xychart-beta
     title "ai-runway/airunway 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 108 --> 110
     line [109, 109]
 ```
 
-2026-11-30 109 → 2026-12-29 109（+0）
+2026-12-01 109 → 2026-12-30 109（+0）
 
 
 ---

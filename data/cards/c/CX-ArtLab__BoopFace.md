@@ -1,6 +1,6 @@
 # CX-ArtLab/BoopFace
 
-⭐ 282 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/CX-ArtLab/BoopFace) · [官网](https://boopface.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 AI 机器人/Agent 提供表情化的机器人头像 Web 组件**
 
@@ -11,7 +11,7 @@ BoopFace 是一个基于 SVG 与原生 JavaScript 的 Web Component 机器人头
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

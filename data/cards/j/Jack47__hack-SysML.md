@@ -1,6 +1,6 @@
 # Jack47/hack-SysML
 
-⭐ 522 · Emacs Lisp · 推送 2026-10-07 · [GitHub](https://github.com/Jack47/hack-SysML) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **个人 SysML 学习路线笔记：聚合论文、课程与开源框架资源**
 

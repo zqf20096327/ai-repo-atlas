@@ -1,6 +1,6 @@
 # lhe-hl/TokenBoxes
 
-⭐ 68 · JavaScript · 推送 2026-12-27 · [GitHub](https://github.com/lhe-hl/TokenBoxes) · [官网](https://tokenboxes.netlify.app/) · 个人维护 · 中文 README
+⭐ 69 · Rust · 推送 2026-12-29 · [GitHub](https://github.com/lhe-hl/TokenBoxes) · [官网](https://tokenboxes.netlify.app/) · 个人维护 · 中文 README
 
 **Windows 桌面小组件：汇总本机 AI 编程工具的 token 用量**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lhe-hl/TokenBoxes 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 6 --> 73
-    line [11, 50, 68, 68]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 6 --> 74
+    line [11, 50, 68, 69]
 ```
 
-2026-12-26 11 → 2026-12-29 68（+57）
+2026-12-26 11 → 2026-12-30 69（+58）
 
 
 ---

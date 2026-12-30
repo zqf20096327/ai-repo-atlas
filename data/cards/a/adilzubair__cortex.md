@@ -1,6 +1,6 @@
 # adilzubair/cortex
 
-⭐ 10 · Python · 推送 2026-05-29 · [GitHub](https://github.com/adilzubair/cortex) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地运行的开发者代码库问答助手（RAG+多智能体）**
 

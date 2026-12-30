@@ -1,6 +1,6 @@
 # BANTAM-ADMIN/bantam-factory
 
-⭐ 27 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/BANTAM-ADMIN/bantam-factory) · [官网](https://bantam-admin.github.io/bantam-factory/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用本地模型或 Codex 跑编码任务与 Blender 场景制作的多 agent 工厂**
 
@@ -11,7 +11,7 @@ Bantam Factory 是一个以本地或 Codex 模型执行编码与创意项目的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

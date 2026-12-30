@@ -1,6 +1,6 @@
 # iamgooold/ai-ml-roadmap
 
-⭐ 13 · 推送 2026-01-02 · [GitHub](https://github.com/iamgooold/ai-ml-roadmap) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学生与自学者的 AI/机器学习入门路线图**
 

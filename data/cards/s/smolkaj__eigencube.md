@@ -1,6 +1,6 @@
 # smolkaj/eigencube
 
-⭐ 63 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/smolkaj/eigencube) · [官网](https://youtu.be/kRrK4VJBf2s) · 个人维护
+⭐ 64 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/smolkaj/eigencube) · [官网](https://youtu.be/kRrK4VJBf2s) · 个人维护
 
 **用线性代数求解魔方的 Python 求解器与可视化工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "smolkaj/eigencube 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-15", "2026-12-19", "2026-12-20", "2026-12-25", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-15", "2026-12-19", "2026-12-20", "2026-12-25", "2026-12-27", "2026-12-30"]
     y-axis "stars" 58 --> 65
-    line [59, 60, 61, 62, 63, 64, 63, 63]
+    line [59, 60, 61, 62, 63, 64, 63, 64]
 ```
 
-2026-11-30 59 → 2026-12-29 63（+4）
+2026-12-01 59 → 2026-12-30 64（+5）
 
 
 ---

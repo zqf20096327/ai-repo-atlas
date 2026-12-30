@@ -1,6 +1,6 @@
 # octopusreview/octopus
 
-⭐ 119 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/octopusreview/octopus) · [官网](https://octopus-review.ai) · 组织维护
+⭐ 119 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/octopusreview/octopus) · [官网](https://mergwell.ai) · 组织维护
 
 **为团队在代码托管平台自动生成 PR AI 审查的服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "octopusreview/octopus 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-09", "2026-12-17", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-09", "2026-12-17", "2026-12-19", "2026-12-30"]
     y-axis "stars" 114 --> 120
     line [115, 116, 117, 118, 119, 119]
 ```
 
-2026-11-30 115 → 2026-12-29 119（+4）
+2026-12-01 115 → 2026-12-30 119（+4）
 
 
 ---

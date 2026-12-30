@@ -1,6 +1,6 @@
 # eastreams/loong
 
-⭐ 638 · Rust · MIT · 推送 2026-10-14 · [GitHub](https://github.com/eastreams/loong) · [官网](https://loongclaw.ai) · 组织维护 · 中文 README
+⭐ 637 · Rust · MIT · 推送 2026-10-14 · [GitHub](https://github.com/eastreams/loong) · [官网](https://loongclaw.ai) · 组织维护 · 中文 README
 
 **Rust 编写的垂直 AI agent 基础设施框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eastreams/loong 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 637 --> 642
-    line [640, 641, 640, 639, 638, 638]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 636 --> 642
+    line [640, 641, 640, 639, 638, 637]
 ```
 
-2026-11-30 640 → 2026-12-29 638（-2）
+2026-12-01 640 → 2026-12-30 637（-3）
 
 
 ---

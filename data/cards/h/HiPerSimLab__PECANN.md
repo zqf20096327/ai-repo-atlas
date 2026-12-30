@@ -1,6 +1,6 @@
 # HiPerSimLab/PECANN
 
-⭐ 27 · Jupyter Notebook · MIT · 推送 2026-03-30 · [GitHub](https://github.com/HiPerSimLab/PECANN) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **物理与等式约束神经网络：用增广拉格朗日法求解正/逆 PDE 问题**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

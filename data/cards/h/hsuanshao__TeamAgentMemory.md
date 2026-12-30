@@ -1,6 +1,6 @@
 # hsuanshao/TeamAgentMemory
 
-⭐ 40 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/hsuanshao/TeamAgentMemory) · 个人维护 · 中文 README
+⭐ 41 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/hsuanshao/TeamAgentMemory) · 个人维护 · 中文 README
 
 **自托管团队级 AI agent 长期记忆服务（Rust）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hsuanshao/TeamAgentMemory 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 38 --> 42
+    line [39, 40, 41]
 ```
 
-2026-11-30 39 → 2026-12-29 40（+1）
+2026-12-01 39 → 2026-12-30 41（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # tidy-finance/website
 
-⭐ 125 · HTML · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/tidy-finance/website) · [官网](https://tidy-finance.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Tidy Finance 两本量化金融书籍与博客的网站源码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

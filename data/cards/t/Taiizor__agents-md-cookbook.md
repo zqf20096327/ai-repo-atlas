@@ -1,6 +1,6 @@
 # Taiizor/agents-md-cookbook
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Taiizor/agents-md-cookbook) · [官网](https://agents.md) · 个人维护
+⭐ 34 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Taiizor/agents-md-cookbook) · [官网](https://agents.md) · 个人维护
 
 **给开发者的 AGENTS.md 模板套件与 CI 校验工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Taiizor/agents-md-cookbook 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-16", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-16", "2026-12-27", "2026-12-30"]
     y-axis "stars" 28 --> 35
     line [30, 29, 30, 31, 32, 33, 34, 34]
 ```
 
-2026-11-30 30 → 2026-12-29 34（+4）
+2026-12-01 30 → 2026-12-30 34（+4）
 
 
 ---

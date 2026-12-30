@@ -1,6 +1,6 @@
 # google/pathways-job
 
-⭐ 23 · Go · Apache-2.0 · 推送 2026-07-09 · [GitHub](https://github.com/google/pathways-job) · [官网](https://github.com/google/pathways-job) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Kubernetes 原生 API：在 GKE 上以 Pathways 部署 JAX 训练与批量推理**
 
@@ -11,7 +11,7 @@ PathwaysJob 是 Google 开源的 Kubernetes 原生 API（CRD + controller），�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

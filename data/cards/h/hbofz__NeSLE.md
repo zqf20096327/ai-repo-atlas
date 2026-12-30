@@ -1,6 +1,6 @@
 # hbofz/NeSLE
 
-⭐ 37 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/hbofz/NeSLE) · [官网](https://github.com/hbofz/NeSLE/tree/main/docs) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 NES 模拟器跑进 CUDA 内核，为 RL 训练提供 GPU 并行环境**
 
@@ -11,7 +11,7 @@ NeSLE 将完整 NES 硬件（6502 CPU、PPU、总线）实现为 CUDA 内核，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

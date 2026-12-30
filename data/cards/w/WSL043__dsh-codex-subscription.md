@@ -1,6 +1,6 @@
 # WSL043/dsh-codex-subscription
 
-⭐ 663 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/WSL043/dsh-codex-subscription) · [官网](https://www.npmjs.com/package/dsh-codex-subscription) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在 DSH 中使用 ChatGPT Plus/Pro 订阅额度与 Codex 模型的插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）的插件，通过 ChatGPT 浏览器登录把 Codex 订
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

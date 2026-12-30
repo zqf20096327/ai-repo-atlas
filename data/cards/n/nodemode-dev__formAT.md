@@ -1,6 +1,6 @@
 # nodemode-dev/formAT
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/nodemode-dev/formAT) · [官网](https://formai.tools/download/?utm_source=github) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用自有 API Key 运行的本地聊天与 agent 工作台，替代 Claude Desktop**
 
@@ -11,7 +11,7 @@ FormAT 是 FormAI 系列中的聊天与 agent 工作台应用：以用户自己�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # vroomfondel/dgxarley
 
-⭐ 15 · Python · LGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/vroomfondel/dgxarley) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 DGX Spark 集群部署分布式 LLM 推理的 Ansible 配置库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | LGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

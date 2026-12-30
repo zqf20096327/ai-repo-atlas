@@ -1,6 +1,6 @@
 # wangjc683/galley
 
-⭐ 75 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/wangjc683/galley) · 个人维护 · 中文 README
+⭐ 75 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wangjc683/galley) · 个人维护 · 中文 README
 
 **本地运行的个人 AI 助理：替你在终端、文件与浏览器中完成任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wangjc683/galley 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-30"]
     y-axis "stars" 72 --> 76
     line [74, 73, 74, 75, 75]
 ```
 
-2026-11-30 74 → 2026-12-29 75（+1）
+2026-12-01 74 → 2026-12-30 75（+1）
 
 
 ---

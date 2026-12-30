@@ -1,6 +1,6 @@
 # nikhileshmeher0204/ScanMyFood
 
-⭐ 39 · Dart · 推送 2026-12-16 · [GitHub](https://github.com/nikhileshmeher0204/ScanMyFood) · 个人维护
+⭐ 38 · Dart · 推送 2026-12-16 · [GitHub](https://github.com/nikhileshmeher0204/ScanMyFood) · 个人维护
 
 **拍照扫描食品标签或菜品并做 AI 营养分析的移动应用**
 
@@ -45,12 +45,12 @@ Flutter 移动端 + Spring Boot 后端的营养分析平台：用户用相机拍
 ```mermaid
 xychart-beta
     title "nikhileshmeher0204/ScanMyFood 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 37 --> 40
+    line [39, 38]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-30 38（-1）
 
 
 ---

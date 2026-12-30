@@ -1,6 +1,6 @@
 # dafarusd/Ultra-Agent-Release
 
-⭐ 10 · HTML · 推送 2026-09-26 · [GitHub](https://github.com/dafarusd/Ultra-Agent-Release) · [官网](https://dafarusd.github.io/Ultra-Agent-Release/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在手机本地跑 LLM 的 Android agent，驱动真实应用**
 

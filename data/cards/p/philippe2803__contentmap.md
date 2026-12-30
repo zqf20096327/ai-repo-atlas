@@ -1,6 +1,6 @@
 # philippe2803/contentmap
 
-⭐ 49 · Python · 推送 2026-10-16 · [GitHub](https://github.com/philippe2803/contentmap) · [官网](https://philippeoger.com/pages/can-we-rag-the-whole-web) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用网站 XML sitemap 生成 SQLite 内容数据集（RAG 用）的 Python 库**
 

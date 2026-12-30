@@ -1,6 +1,6 @@
 # luongnv89/ccl
 
-⭐ 39 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/luongnv89/ccl) · [官网](https://luongnv.com/ccl) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 Claude Code/Codex/Pi 切换到本地模型运行的 CLI 工具**
 
@@ -11,7 +11,7 @@ CCL（claude-codex-local）为使用 Claude Code、Codex CLI 或 Pi 终端编码
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

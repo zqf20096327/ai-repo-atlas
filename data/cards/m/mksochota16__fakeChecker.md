@@ -1,6 +1,6 @@
 # mksochota16/fakeChecker
 
-⭐ 11 · Python · 推送 2026-05-07 · [GitHub](https://github.com/mksochota16/fakeChecker) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 FastAPI 服务：检测 Google Maps 波兰语评论可信度**
 

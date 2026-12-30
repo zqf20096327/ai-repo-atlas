@@ -1,6 +1,6 @@
 # DavidOsherdiagnostica/data-gov-il-mcp
 
-⭐ 111 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/DavidOsherdiagnostica/data-gov-il-mcp) · 个人维护
+⭐ 111 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/DavidOsherdiagnostica/data-gov-il-mcp) · 个人维护
 
 **接入以色列政府开放数据的 MCP 服务器，供 MCP 客户端查询数据集**
 
@@ -45,12 +45,12 @@ TypeScript 实现的 Model Context Protocol 服务器，通过官方 CKAN API �
 ```mermaid
 xychart-beta
     title "DavidOsherdiagnostica/data-gov-il-mcp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 110 --> 112
     line [111, 111]
 ```
 
-2026-11-30 111 → 2026-12-29 111（+0）
+2026-12-01 111 → 2026-12-30 111（+0）
 
 
 ---

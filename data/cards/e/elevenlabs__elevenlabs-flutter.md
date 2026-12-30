@@ -1,6 +1,6 @@
 # elevenlabs/elevenlabs-flutter
 
-⭐ 42 · Dart · MIT · 推送 2026-12-27 · [GitHub](https://github.com/elevenlabs/elevenlabs-flutter) · [官网](https://elevenlabs.io) · 组织维护
+⭐ 42 · Dart · MIT · 推送 2026-12-29 · [GitHub](https://github.com/elevenlabs/elevenlabs-flutter) · [官网](https://elevenlabs.io) · 组织维护
 
 **给 Flutter 开发者接入 ElevenAgents 语音对话会话的官方 SDK**
 
@@ -46,12 +46,12 @@ ElevenLabs 官方 Flutter SDK，封装与 ElevenAgents 的实时双向语音会�
 ```mermaid
 xychart-beta
     title "elevenlabs/elevenlabs-flutter 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-30 42（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # MiiFlow/miiflow-agent
 
-⭐ 19 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MiiFlow/miiflow-agent) · [官网](https://www.miiflow.ai) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/MiiFlow/miiflow-agent) · [官网](https://www.miiflow.ai) · 组织维护
 
 **Python Agent 框架库：统一多 LLM 接入并运行 ReAct 循环**
 
@@ -47,12 +47,12 @@ miiflow-agent 是一个 Python 库，定位为 LLM agent 的运行骨架（harne
 ```mermaid
 xychart-beta
     title "MiiFlow/miiflow-agent 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-26", "2026-12-30"]
     y-axis "stars" 18 --> 22
     line [21, 20, 19, 19]
 ```
 
-2026-11-30 21 → 2026-12-29 19（-2）
+2026-12-01 21 → 2026-12-30 19（-2）
 
 
 ---

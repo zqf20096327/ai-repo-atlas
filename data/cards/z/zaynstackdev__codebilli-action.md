@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zaynstackdev/codebilli-action 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-12-26 9 → 2026-12-29 9（+0）
+2026-12-26 9 → 2026-12-30 9（+0）
 
 
 ---

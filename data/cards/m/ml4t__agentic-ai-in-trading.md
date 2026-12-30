@@ -1,6 +1,6 @@
 # ml4t/agentic-ai-in-trading
 
-⭐ 15 · Jupyter Notebook · MIT · 推送 2026-09-24 · [GitHub](https://github.com/ml4t/agentic-ai-in-trading) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **交易研讨会材料：编码 agent 写的预测流水线及其实证审计**
 
@@ -11,7 +11,7 @@ QuantInsti 算法交易会议 2026 开场研讨会材料。内容为：一个编
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

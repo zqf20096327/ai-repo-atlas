@@ -1,6 +1,6 @@
 # RudrenduPaul/Python-Ecommerce-recommendation-system-using-machine-learning
 
-⭐ 96 · Jupyter Notebook · 推送 2026-08-10 · [GitHub](https://github.com/RudrenduPaul/Python-Ecommerce-recommendation-system-using-machine-learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **电商推荐系统 Notebook：冷启动到协同过滤三阶段方案**
 

@@ -1,6 +1,6 @@
 # tinyhumansai/medulla
 
-⭐ 77 · Rust · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/tinyhumansai/medulla) · [官网](https://tinyhumans.ai/medulla) · 组织维护
+⭐ 79 · Rust · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/tinyhumansai/medulla) · [官网](https://tinyhumans.ai/medulla) · 组织维护
 
 **单终端并行管理多机器上多个编码 agent 的终端**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "tinyhumansai/medulla 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-17", "2026-12-20", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 68 --> 78
-    line [69, 71, 73, 74, 75, 76, 77, 77]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-17", "2026-12-20", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 68 --> 80
+    line [69, 71, 73, 74, 75, 76, 77, 79]
 ```
 
-2026-11-30 69 → 2026-12-29 77（+8）
+2026-12-01 69 → 2026-12-30 79（+10）
 
 
 ---

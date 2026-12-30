@@ -1,6 +1,6 @@
 # open-webui/mcpo
 
-⭐ 4,452 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/open-webui/mcpo) · [官网](https://docs.openwebui.com/features/plugin/tools/openapi-servers/mcp) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把 MCP 服务器工具转成 OpenAPI HTTP 接口的代理服务**
 
@@ -11,7 +11,7 @@ mcpo 是一个 MCP 到 OpenAPI 的代理服务器：为任意 MCP server 启动�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

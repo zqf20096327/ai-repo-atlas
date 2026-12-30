@@ -1,6 +1,6 @@
 # OpenWhale-Org/OpenWhale
 
-⭐ 69 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/OpenWhale-Org/OpenWhale) · [官网](https://open.whale.dance) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **TypeScript 自动化交易策略框架，AI 可编写/驱动策略**
 

@@ -1,6 +1,6 @@
 # d-wwei/learn-anything
 
-⭐ 13 · MIT · 推送 2026-05-15 · [GitHub](https://github.com/d-wwei/learn-anything) · 个人维护 · 中文 README
+⭐ 14 · MIT · 推送 2026-05-15 · [GitHub](https://github.com/d-wwei/learn-anything) · 个人维护 · 中文 README
 
 **通用 AI 学习 skill：把任意内容变成自适应学习系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "d-wwei/learn-anything 星数(近 5 点)"
-    x-axis ["2026-12-06", "2026-12-14", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-12-06", "2026-12-14", "2026-12-26", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-12-06 10 → 2026-12-29 13（+3）
+2026-12-06 10 → 2026-12-30 14（+4）
 
 
 ---

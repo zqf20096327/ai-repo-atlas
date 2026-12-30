@@ -1,6 +1,6 @@
 # aman179102/trust-aware
 
-⭐ 15 · Python · 推送 2026-02-02 · [GitHub](https://github.com/aman179102/trust-aware) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **信任感知情感分析 API：判断何时应转人工审核**
 

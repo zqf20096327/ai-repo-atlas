@@ -1,6 +1,6 @@
 # izzzzzi/agent-assh
 
-⭐ 23 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/izzzzzi/agent-assh) · 个人维护
+⭐ 23 · Go · MIT · 推送 2026-12-28 · [GitHub](https://github.com/izzzzzi/agent-assh) · 个人维护
 
 **让 LLM agent 通过 SSH 执行命令并按需读取输出的 CLI**
 
@@ -46,12 +46,12 @@ Go 编写的 CLI 工具，供 AI agent 在远程服务器上通过 SSH 执行命
 ```mermaid
 xychart-beta
     title "izzzzzi/agent-assh 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-30 22 → 2026-12-29 23（+1）
+2026-12-01 22 → 2026-12-30 23（+1）
 
 
 ---

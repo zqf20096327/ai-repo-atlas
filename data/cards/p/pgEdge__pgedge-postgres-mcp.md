@@ -1,6 +1,6 @@
 # pgEdge/pgedge-postgres-mcp
 
-⭐ 254 · Go · PostgreSQL · 推送 2026-12-21 · [GitHub](https://github.com/pgEdge/pgedge-postgres-mcp) · [官网](https://docs.pgedge.com/pgedge-postgres-mcp-server) · 组织维护
+⭐ 255 · Go · PostgreSQL · 推送 2026-12-21 · [GitHub](https://github.com/pgEdge/pgedge-postgres-mcp) · [官网](https://docs.pgedge.com/pgedge-postgres-mcp-server) · 组织维护
 
 **让 MCP 客户端用自然语言查询 PostgreSQL 的服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pgEdge/pgedge-postgres-mcp 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 250 --> 255
-    line [251, 252, 253, 254, 253, 254, 254]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 250 --> 256
+    line [251, 252, 253, 254, 253, 254, 255]
 ```
 
-2026-11-30 251 → 2026-12-29 254（+3）
+2026-12-01 251 → 2026-12-30 255（+4）
 
 
 ---

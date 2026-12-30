@@ -1,6 +1,6 @@
 # tomohiro-owada/devrag
 
-⭐ 65 · Go · 推送 2026-04-15 · [GitHub](https://github.com/tomohiro-owada/devrag) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 Claude Code 开发者的本地 Markdown 向量检索 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # hzxie/Stereo-3D-Reconstruction
 
-⭐ 21 · 推送 2026-06-15 · [GitHub](https://github.com/hzxie/Stereo-3D-Reconstruction) · [官网](https://haozhexie.com/projects/stereo-3d-reconstruction) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **科研代码：双目立体图像重建物体 3D 体素/点云（Neurocomputing 2021 论文）**
 

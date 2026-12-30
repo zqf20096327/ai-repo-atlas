@@ -1,6 +1,6 @@
 # raphaelmansuy/edgequake
 
-⭐ 2,345 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/raphaelmansuy/edgequake) · [官网](https://edgequake.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Rust 实现的 GraphRAG 服务：文档转知识图谱并带来源回答**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

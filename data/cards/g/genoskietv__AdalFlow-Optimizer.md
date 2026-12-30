@@ -1,6 +1,6 @@
 # genoskietv/AdalFlow-Optimizer
 
-⭐ 55 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/genoskietv/AdalFlow-Optimizer) · 组织维护
+⭐ 55 · HTML · 推送 2026-12-29 · [GitHub](https://github.com/genoskietv/AdalFlow-Optimizer) · 组织维护
 
 **LLM 应用编排层：把模型调用组织为可自优化的反思式流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "genoskietv/AdalFlow-Optimizer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-30 55 → 2026-12-29 55（+0）
+2026-12-01 55 → 2026-12-30 55（+0）
 
 
 ---

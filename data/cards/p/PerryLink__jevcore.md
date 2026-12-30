@@ -1,6 +1,6 @@
 # PerryLink/jevcore
 
-⭐ 93 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/PerryLink/jevcore) · [官网](https://www.npmjs.com/package/jevcore) · 个人维护
+⭐ 94 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/PerryLink/jevcore) · [官网](https://www.npmjs.com/package/jevcore) · 个人维护
 
 **为 agent 框架提供类型化判断的 MCP/DSH 插件，默认离线**
 
@@ -47,12 +47,12 @@ jevcore 是一个决策层包族：把 agent 中的判断抽象为三类类型�
 ```mermaid
 xychart-beta
     title "PerryLink/jevcore 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-16", "2026-12-20", "2026-12-25", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-16", "2026-12-20", "2026-12-25", "2026-12-28", "2026-12-30"]
     y-axis "stars" 91 --> 112
-    line [111, 110, 98, 93, 92, 93, 93]
+    line [111, 110, 98, 93, 92, 93, 94]
 ```
 
-2026-11-30 111 → 2026-12-29 93（-18）
+2026-12-01 111 → 2026-12-30 94（-17）
 
 
 ---

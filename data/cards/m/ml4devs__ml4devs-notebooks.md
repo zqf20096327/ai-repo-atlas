@@ -1,6 +1,6 @@
 # ml4devs/ml4devs-notebooks
 
-⭐ 18 · Jupyter Notebook · MIT · 推送 2026-08-12 · [GitHub](https://github.com/ml4devs/ml4devs-notebooks) · [官网](https://www.ML4Devs.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ML4Devs 网站博客/教程的配套代码笔记本集合**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

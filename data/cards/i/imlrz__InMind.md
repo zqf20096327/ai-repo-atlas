@@ -1,6 +1,6 @@
 # imlrz/InMind
 
-⭐ 19 · Python · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/imlrz/InMind) · 组织维护
+⭐ 20 · Python · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/imlrz/InMind) · 组织维护
 
 **评测长期记忆 agent 隐式关联盲区的 125 任务基准**
 
@@ -46,12 +46,12 @@ InMind 是一个 125 任务的英文基准数据集，用于检验长期记忆 a
 ```mermaid
 xychart-beta
     title "imlrz/InMind 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-30 20（+1）
 
 
 ---

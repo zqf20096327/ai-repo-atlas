@@ -1,6 +1,6 @@
 # apache/cloudberry-pxf
 
-⭐ 14 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/apache/cloudberry-pxf) · [官网](https://cloudberry.apache.org) · 组织维护
+⭐ 14 · Java · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/apache/cloudberry-pxf) · [官网](https://cloudberry.apache.org) · 组织维护
 
 **让 Cloudberry/Greenplum 分布式数据库查询外部数据文件的扩展框架**
 
@@ -45,12 +45,12 @@ PXF 是 Apache Cloudberry（孵化中）的可扩展外部数据访问框架：�
 ```mermaid
 xychart-beta
     title "apache/cloudberry-pxf 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-30 14（+0）
 
 
 ---

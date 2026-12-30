@@ -1,6 +1,6 @@
 # homewayio/AddOn
 
-⭐ 50 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/homewayio/AddOn) · [官网](https://homeway.io) · 组织维护
+⭐ 49 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/homewayio/AddOn) · [官网](https://homeway.io) · 组织维护
 
 **面向 Home Assistant 的免费远程访问云服务，附 AI 语音助手与 MCP**
 
@@ -46,12 +46,12 @@ Home Assistant 社区云项目，提供远程访问、官方 iOS/Android 应用�
 ```mermaid
 xychart-beta
     title "homewayio/AddOn 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-30"]
     y-axis "stars" 48 --> 51
-    line [49, 50, 50]
+    line [49, 50, 49]
 ```
 
-2026-11-30 49 → 2026-12-29 50（+1）
+2026-12-01 49 → 2026-12-30 49（+0）
 
 
 ---

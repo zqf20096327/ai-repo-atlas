@@ -1,6 +1,6 @@
 # firefly1office/then-later
 
-⭐ 8 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/firefly1office/then-later) · [官网](https://www.npmjs.com/package/then-later) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/firefly1office/then-later) · [官网](https://www.npmjs.com/package/then-later) · 个人维护 · 中文 README
 
 **给 AI 伴侣与长期运行 Agent 提供本机自传体记忆库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "firefly1office/then-later 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 5 --> 9
-    line [6, 8, 8]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 5 --> 10
+    line [6, 8, 9]
 ```
 
-2026-12-26 6 → 2026-12-29 8（+2）
+2026-12-26 6 → 2026-12-30 9（+3）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Theepankumargandhi/Multi-Agent-Orchestration 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-30 23 → 2026-12-29 24（+1）
+2026-12-01 23 → 2026-12-30 24（+1）
 
 
 ---

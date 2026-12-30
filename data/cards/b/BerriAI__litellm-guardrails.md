@@ -1,6 +1,6 @@
 # BerriAI/litellm-guardrails
 
-⭐ 19 · Svelte · 推送 2026-02-07 · [GitHub](https://github.com/BerriAI/litellm-guardrails) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LiteLLM 代理服务器的社区自定义代码护栏注册表**
 

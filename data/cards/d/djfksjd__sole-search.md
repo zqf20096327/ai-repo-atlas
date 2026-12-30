@@ -1,6 +1,6 @@
 # djfksjd/sole-search
 
-⭐ 45 · Python · MIT · 推送 2026-07-30 · [GitHub](https://github.com/djfksjd/sole-search) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **韩国个体商户查政府扶持项目的 agent 技能：全量爬取公告并按店铺画像判定资格**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

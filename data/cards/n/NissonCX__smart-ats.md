@@ -1,6 +1,6 @@
 # NissonCX/smart-ats
 
-⭐ 12 · Java · MIT · 推送 2026-02-25 · [GitHub](https://github.com/NissonCX/smart-ats) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 HR 的 AI 招聘管理系统，含简历解析与 RAG 语义搜索**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # yukkcat/media2api
 
-⭐ 20 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/yukkcat/media2api) · [官网](https://api.klong.lat) · 个人维护 · 中文 README
+⭐ 21 · Go · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/yukkcat/media2api) · [官网](https://api.klong.lat) · 个人维护 · 中文 README
 
 **自托管多厂商生图模型的跨协议 API 网关与控制台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yukkcat/media2api 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 17 --> 21
-    line [18, 20, 20]
+    x-axis ["2026-12-09", "2026-12-15", "2026-12-30"]
+    y-axis "stars" 17 --> 22
+    line [18, 20, 21]
 ```
 
-2026-12-09 18 → 2026-12-29 20（+2）
+2026-12-09 18 → 2026-12-30 21（+3）
 
 
 ---

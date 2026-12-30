@@ -1,6 +1,6 @@
 # qdrant/miniCOIL
 
-⭐ 41 · Python · 推送 2026-09-02 · [GitHub](https://github.com/qdrant/miniCOIL) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **上下文相关的逐词小型嵌入模型（8d/4d）**
 

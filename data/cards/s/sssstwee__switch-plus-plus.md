@@ -1,6 +1,6 @@
 # sssstwee/switch-plus-plus
 
-⭐ 13 · TypeScript · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/sssstwee/switch-plus-plus) · [官网](https://sssstwee.github.io/switch-plus-plus/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给开发者：Claude Code/Codex 第三方模型配置切换与本地兼容网关**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

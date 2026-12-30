@@ -1,6 +1,6 @@
 # huggingface/skills
 
-⭐ 11,574 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/huggingface/skills) · [官网](https://huggingface.co) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 AI agent 使用 Hugging Face 生态的技能定义仓库**
 
@@ -11,7 +11,7 @@ Hugging Face 官方维护的 Agent Skills 仓库：以标准化 SKILL.md 格式�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

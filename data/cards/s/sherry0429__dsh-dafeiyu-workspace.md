@@ -1,6 +1,6 @@
 # sherry0429/dsh-dafeiyu-workspace
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/sherry0429/dsh-dafeiyu-workspace) · [官网](https://sherry0429.github.io/dsh-dafeiyu-workspace/) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/sherry0429/dsh-dafeiyu-workspace) · [官网](https://sherry0429.github.io/dsh-dafeiyu-workspace/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 云工作区插件：跨设备继续开发**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sherry0429/dsh-dafeiyu-workspace 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-26", "2026-12-30"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-26 5 → 2026-12-29 5（+0）
+2026-12-26 5 → 2026-12-30 6（+1）
 
 
 ---

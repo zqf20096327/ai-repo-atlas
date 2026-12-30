@@ -1,6 +1,6 @@
 # tongtou-matrix/tongtou-matrix
 
-⭐ 3 · Go · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/tongtou-matrix/tongtou-matrix) · [官网](https://tongtoumatrix.com) · 组织维护 · 中文 README
+⭐ 3 · Go · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/tongtou-matrix/tongtou-matrix) · [官网](https://tongtoumatrix.com) · 组织维护 · 中文 README
 
 **本地三栏多模型 AI 编码工作台，支持跨厂商盲审与证据封存**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tongtou-matrix/tongtou-matrix 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-29 3（+0）
+2026-12-24 3 → 2026-12-30 3（+0）
 
 
 ---

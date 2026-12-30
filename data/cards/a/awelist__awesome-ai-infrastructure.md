@@ -1,6 +1,6 @@
 # awelist/awesome-ai-infrastructure
 
-⭐ 79 · Python · 推送 2026-12-21 · [GitHub](https://github.com/awelist/awesome-ai-infrastructure) · [官网](https://lnktr.net/awesome) · 个人维护
+⭐ 79 · Python · 推送 2026-12-29 · [GitHub](https://github.com/awelist/awesome-ai-infrastructure) · [官网](https://lnktr.net/awesome) · 个人维护
 
 **AI 基础设施工具与资源的策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "awelist/awesome-ai-infrastructure 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-30"]
     y-axis "stars" 77 --> 80
     line [78, 79, 79]
 ```
 
-2026-11-30 78 → 2026-12-29 79（+1）
+2026-12-01 78 → 2026-12-30 79（+1）
 
 
 ---

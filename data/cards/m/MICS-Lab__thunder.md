@@ -1,6 +1,6 @@
 # MICS-Lab/thunder
 
-⭐ 51 · Python · CC-BY-4.0 · 推送 2026-12-02 · [GitHub](https://github.com/MICS-Lab/thunder) · [官网](https://mics-lab.github.io/thunder/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **病理基础模型评测基准：23个模型在16个数据集上比较**
 
@@ -11,7 +11,7 @@ THUNDER 是发表于 NeurIPS 2025 Datasets & Benchmarks Track 的瓦片级病理
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

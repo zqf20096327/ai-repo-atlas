@@ -1,6 +1,6 @@
 # eltociear/awesome-molt-ecosystem
 
-⭐ 68 · Dockerfile · 推送 2026-12-25 · [GitHub](https://github.com/eltociear/awesome-molt-ecosystem) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI agent 变现路径的实测数据地图，含纠错记录**
 

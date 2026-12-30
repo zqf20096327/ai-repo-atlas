@@ -1,6 +1,6 @@
 # Khanz9664/TrustLens
 
-⭐ 17 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/Khanz9664/TrustLens) · [官网](https://pypi.org/project/trustlens) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 ML 从业者的模型可靠性与公平性诊断评测库**
 
@@ -11,7 +11,7 @@ Python 库，用于在准确率之外审计机器学习模型：四个诊断引�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

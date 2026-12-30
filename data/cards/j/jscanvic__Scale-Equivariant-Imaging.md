@@ -1,6 +1,6 @@
 # jscanvic/Scale-Equivariant-Imaging
 
-⭐ 11 · Python · 推送 2026-02-06 · [GitHub](https://github.com/jscanvic/Scale-Equivariant-Imaging) · [官网](https://doi.org/10.1109/TCI.2026.3660011) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自监督图像超分与去模糊的 PyTorch 官方实现（IEEE TCI 2026）**
 

@@ -1,6 +1,6 @@
 # mni-ml/transformer
 
-⭐ 28 · JavaScript · 推送 2026-05-05 · [GitHub](https://github.com/mni-ml/transformer) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Node.js 实现的 12M 参数 Transformer LLM：训练与文本生成**
 

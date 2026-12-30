@@ -1,6 +1,6 @@
 # YeyingLab/RaindropClarity
 
-⭐ 80 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/YeyingLab/RaindropClarity) · [官网](https://arxiv.org/abs/2407.16957) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向研究者的昼夜雨滴去除数据集与扩散模型基线**
 
@@ -11,7 +11,7 @@ ECCV 2024 发布的雨滴去除数据集，含 15,186 对白天（5,442）与夜
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

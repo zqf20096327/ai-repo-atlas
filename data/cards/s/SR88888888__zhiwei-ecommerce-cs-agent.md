@@ -1,6 +1,6 @@
 # SR88888888/zhiwei-ecommerce-cs-agent
 
-⭐ 21 · Python · MIT · 推送 2026-08-08 · [GitHub](https://github.com/SR88888888/zhiwei-ecommerce-cs-agent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **电商客服 Agent 系统：意图分流+工具调用+RAG 处理订单物流售后咨询**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

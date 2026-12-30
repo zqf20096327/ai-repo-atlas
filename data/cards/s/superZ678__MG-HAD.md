@@ -1,6 +1,6 @@
 # superZ678/MG-HAD
 
-⭐ 10 · MIT · 推送 2026-04-24 · [GitHub](https://github.com/superZ678/MG-HAD) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **手部动作检测数据集与方法的论文配套仓库**
 
@@ -11,7 +11,7 @@ ACM MM '24 论文 Multi-Granularity Hand Action Detection 的官方仓库：发�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

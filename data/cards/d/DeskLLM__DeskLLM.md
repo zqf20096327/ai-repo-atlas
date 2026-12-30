@@ -1,6 +1,6 @@
 # DeskLLM/DeskLLM
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/DeskLLM/DeskLLM) · 个人维护
+⭐ 4 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/DeskLLM/DeskLLM) · 个人维护
 
 **给普通用户在本地电脑运行大模型对话的 Windows 桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DeskLLM/DeskLLM 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-30 3 → 2026-12-29 3（+0）
+2026-12-01 3 → 2026-12-30 4（+1）
 
 
 ---

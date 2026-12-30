@@ -1,6 +1,6 @@
 # CodeAlive-AI/codealive-mcp
 
-⭐ 89 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/CodeAlive-AI/codealive-mcp) · [官网](https://www.codealive.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向大型代码库的 MCP 上下文引擎：给 AI 编程代理提供精确仓库上下文**
 
@@ -11,7 +11,7 @@ CodeAlive 是基于图谱检索的代码库上下文引擎，通过 MCP 服务�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

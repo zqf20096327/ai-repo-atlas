@@ -1,6 +1,6 @@
 # fendouai/ViralForge
 
-⭐ 611 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/fendouai/ViralForge) · [官网](https://wearai.net/ai-video-generator) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向增长/电商团队的爆款短视频拆解与复刻工作室**
 
@@ -11,7 +11,7 @@ ViralForge 接收一条爆款视频链接或本地文件，生成 Viral DNA 报�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

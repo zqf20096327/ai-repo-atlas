@@ -1,6 +1,6 @@
 # cloudflare/agents-starter
 
-⭐ 1,369 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/cloudflare/agents-starter) · [官网](https://github.com/cloudflare/agents/) · 组织维护
+⭐ 1,371 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/cloudflare/agents-starter) · [官网](https://github.com/cloudflare/agents/) · 组织维护
 
 **在 Cloudflare 上构建 AI 对话 agent 的起步模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cloudflare/agents-starter 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 1358 --> 1370
-    line [1359, 1361, 1362, 1363, 1364, 1365, 1366, 1367, 1368, 1369, 1369]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 1358 --> 1372
+    line [1359, 1361, 1362, 1363, 1364, 1365, 1366, 1367, 1368, 1369, 1371]
 ```
 
-2026-11-30 1,359 → 2026-12-29 1,369（+10）
+2026-12-01 1,359 → 2026-12-30 1,371（+12）
 
 
 ---

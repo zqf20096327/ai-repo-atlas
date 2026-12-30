@@ -1,6 +1,6 @@
 # google-deepmind/origami-design
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/origami-design) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向折纸设计者的盒式褶皱折痕图案生成库与 CLI**
 
@@ -11,7 +11,7 @@ DeepMind 发布的 Python 库与 CLI（bp_pipeline），将度量 3D 树状骨�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # egemenozen1/pytorch-forecasting-tft
 
-⭐ 21 · Jupyter Notebook · 推送 2026-12-19 · [GitHub](https://github.com/egemenozen1/pytorch-forecasting-tft) · [官网](https://egemenozen1.github.io/projects/pytorch-forecasting-tft/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 TFT 预测未来 24 小时 CO 浓度的可复现实验项目**
 

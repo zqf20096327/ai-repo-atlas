@@ -1,6 +1,6 @@
 # Jason-Cyr/AgenticProductTeam
 
-⭐ 20 · TypeScript · MIT · 推送 2026-02-23 · [GitHub](https://github.com/Jason-Cyr/AgenticProductTeam) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-02-23 · [GitHub](https://github.com/Jason-Cyr/AgenticProductTeam) · 个人维护
 
 **给 Claude Code 的多 agent 产品流程加速器：输入想法产出全套产品文档**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Jason-Cyr/AgenticProductTeam 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 18 --> 21
+    line [20, 19]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 19（-1）
 
 
 ---

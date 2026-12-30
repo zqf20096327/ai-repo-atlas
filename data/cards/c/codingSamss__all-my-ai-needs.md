@@ -1,6 +1,6 @@
 # codingSamss/all-my-ai-needs
 
-⭐ 15 · Python · 推送 2026-12-05 · [GitHub](https://github.com/codingSamss/all-my-ai-needs) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 Claude Code、Antigravity、Codex 维护多平台 agent skill 真源仓库**
 

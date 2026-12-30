@@ -1,6 +1,6 @@
 # microsoft/Agent-Christine
 
-⭐ 11 · MIT · 推送 2026-03-10 · [GitHub](https://github.com/microsoft/Agent-Christine) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Microsoft 合作伙伴的 Marketplace 助手虚拟 agent**
 
@@ -11,7 +11,7 @@ Agent Christine 是一个用 Copilot Studio 构建的虚拟代理，目标用户
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

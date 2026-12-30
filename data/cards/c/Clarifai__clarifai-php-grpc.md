@@ -45,12 +45,12 @@ Clarifai 官方发布的 PHP gRPC 客户端库，供 PHP 开发者通过 gRPC �
 ```mermaid
 xychart-beta
     title "Clarifai/clarifai-php-grpc 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 12（+0）
 
 
 ---

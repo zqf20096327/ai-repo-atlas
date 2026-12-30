@@ -1,6 +1,6 @@
 # carlomarxdk/life2vec-light
 
-⭐ 60 · Python · MIT · 推送 2026-04-03 · [GitHub](https://github.com/carlomarxdk/life2vec-light) · [官网](https://life2vec.dk) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **life2vec 生命轨迹 Transformer 模型的轻量实现与示例**
 
@@ -11,7 +11,7 @@ life2vec 论文（Using Sequences of Life-events to Predict Human Lives）模型
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

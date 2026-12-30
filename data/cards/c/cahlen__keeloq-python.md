@@ -1,6 +1,6 @@
 # cahlen/keeloq-python
 
-⭐ 11 · Python · MIT · 推送 2026-04-23 · [GitHub](https://github.com/cahlen/keeloq-python) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **对降轮 KeeLoq 密码的代数+神经网络差分密码分析工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

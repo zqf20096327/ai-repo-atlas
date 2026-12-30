@@ -1,6 +1,6 @@
 # Shape-Lab/DSPHARM-Net
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-01-26 · [GitHub](https://github.com/Shape-Lab/DSPHARM-Net) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **脑沟标注的球面 CNN 官方 PyTorch 实现（科研论文代码）**
 
@@ -11,7 +11,7 @@ DSPHARM-Net 是论文 'Leveraging Input-Level Feature Deformation with Guided-At
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

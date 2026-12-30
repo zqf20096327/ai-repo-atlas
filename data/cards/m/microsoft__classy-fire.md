@@ -1,6 +1,6 @@
 # microsoft/classy-fire
 
-⭐ 80 · Jupyter Notebook · NOASSERTION · 推送 2026-09-14 · [GitHub](https://github.com/microsoft/classy-fire) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **调用 OpenAI/Azure LLM API 做多类文本分类的 Python 库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # SciML/NeuralPDE.jl
 
-⭐ 1,244 · Julia · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/SciML/NeuralPDE.jl) · [官网](https://docs.sciml.ai/NeuralPDE/stable/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **科研计算开发者用 PINN 神经网络求解微分方程的 Julia 库**
 
@@ -11,7 +11,7 @@ NeuralPDE.jl 是 SciML 生态下的 Julia 求解器包，用物理信息神经�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

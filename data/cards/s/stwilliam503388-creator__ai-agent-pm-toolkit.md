@@ -1,6 +1,6 @@
 # stwilliam503388-creator/ai-agent-pm-toolkit
 
-⭐ 11 · Python · 推送 2026-05-26 · [GitHub](https://github.com/stwilliam503388-creator/ai-agent-pm-toolkit) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 AI Agent 产品经理的 12 周学习产出物合集**
 

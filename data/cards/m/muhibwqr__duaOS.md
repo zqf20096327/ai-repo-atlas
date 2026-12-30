@@ -1,6 +1,6 @@
 # muhibwqr/duaOS
 
-⭐ 26 · TypeScript · 推送 2026-10-07 · [GitHub](https://github.com/muhibwqr/duaOS) · [官网](https://duaos.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为穆斯林用户提供语义搜索古兰经圣训并润色祈祷文的 Web 应用**
 

@@ -1,6 +1,6 @@
 # ActiveInferenceInstitute/Journal_Utilities
 
-⭐ 11 · Python · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/ActiveInferenceInstitute/Journal_Utilities) · [官网](https://activeinferenceinstitute.github.io/ActiveInferenceJournal/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 Active Inference 期刊内容创作提供的工具与文档集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

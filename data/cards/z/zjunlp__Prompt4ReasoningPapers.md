@@ -1,6 +1,6 @@
 # zjunlp/Prompt4ReasoningPapers
 
-⭐ 1,007 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/zjunlp/Prompt4ReasoningPapers) · 组织维护 · 中文 README
+⭐ 1,008 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/zjunlp/Prompt4ReasoningPapers) · 组织维护 · 中文 README
 
 **面向研究者的语言模型提示推理论文清单（ACL 2023 综述配套）**
 
@@ -46,12 +46,12 @@ ACL 2023 综述《Reasoning with Language Model Prompting: A Survey》的配套�
 ```mermaid
 xychart-beta
     title "zjunlp/Prompt4ReasoningPapers 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-02", "2026-12-27", "2026-12-30"]
     y-axis "stars" 1006 --> 1009
-    line [1008, 1007, 1007]
+    line [1008, 1007, 1008]
 ```
 
-2026-12-02 1,008 → 2026-12-29 1,007（-1）
+2026-12-02 1,008 → 2026-12-30 1,008（+0）
 
 
 ---

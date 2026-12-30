@@ -1,6 +1,6 @@
 # BESSER-PEARL/BESSER
 
-⭐ 224 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/BESSER-PEARL/BESSER) · [官网](https://besser.readthedocs.io/en/latest/) · 组织维护
+⭐ 224 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/BESSER-PEARL/BESSER) · [官网](https://besser.readthedocs.io/en/latest/) · 组织维护
 
 **低代码平台：画 UML 模型生成全栈应用代码**
 
@@ -46,12 +46,12 @@ BESSER 是基于 Python 的开源模型驱动低代码平台，用户在浏览�
 ```mermaid
 xychart-beta
     title "BESSER-PEARL/BESSER 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-19", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-19", "2026-12-26", "2026-12-30"]
     y-axis "stars" 214 --> 225
     line [215, 216, 217, 218, 220, 221, 222, 223, 224, 224]
 ```
 
-2026-11-30 215 → 2026-12-29 224（+9）
+2026-12-01 215 → 2026-12-30 224（+9）
 
 
 ---

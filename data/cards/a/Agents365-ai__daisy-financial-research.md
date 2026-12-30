@@ -1,6 +1,6 @@
 # Agents365-ai/daisy-financial-research
 
-⭐ 29 · Python · 推送 2026-05-17 · [GitHub](https://github.com/Agents365-ai/daisy-financial-research) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 AI agent 的股票研究技能：计划→取数→校验→报告**
 

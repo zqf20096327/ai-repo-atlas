@@ -1,6 +1,6 @@
 # MakiDevelop/VirtualMe
 
-⭐ 29 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/MakiDevelop/VirtualMe) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把一個人萃取成 AI 代理人：8 週治療師式訪談取代填表**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

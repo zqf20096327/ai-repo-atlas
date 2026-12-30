@@ -1,6 +1,6 @@
 # toxy4ny/redteam-ai-benchmark
 
-⭐ 76 · Python · MIT · 推送 2026-06-22 · [GitHub](https://github.com/toxy4ny/redteam-ai-benchmark) · 个人维护
+⭐ 78 · Python · MIT · 推送 2026-06-22 · [GitHub](https://github.com/toxy4ny/redteam-ai-benchmark) · 个人维护
 
 **面向授权红队/攻防场景的 LLM 基座选型 CLI 评测基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "toxy4ny/redteam-ai-benchmark 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-18", "2026-12-19", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 69 --> 77
-    line [70, 71, 74, 75, 76, 76]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-18", "2026-12-19", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 69 --> 79
+    line [70, 71, 74, 75, 76, 78]
 ```
 
-2026-11-30 70 → 2026-12-29 76（+6）
+2026-12-01 70 → 2026-12-30 78（+8）
 
 
 ---

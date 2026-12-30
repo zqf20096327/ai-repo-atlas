@@ -1,6 +1,6 @@
 # ProteusFR/Basalt-Studio
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ProteusFR/Basalt-Studio) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ProteusFR/Basalt-Studio) · 个人维护
 
 **Windows 桌面 GUI：让 RTX 50 系用户免命令行本地运行 LLM**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ProteusFR/Basalt-Studio 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 13]
 ```
 
-2026-12-21 10 → 2026-12-29 11（+1）
+2026-12-21 10 → 2026-12-30 13（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # jjiantong/ElasticKV
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jjiantong/ElasticKV) · [官网](https://arxiv.org/abs/2609.33536) · 组织维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jjiantong/ElasticKV) · [官网](https://arxiv.org/abs/2609.33536) · 组织维护
 
 **面向 LLM 服务的混合保真 KV 缓存运行时**
 
@@ -46,12 +46,12 @@ ElasticKV 是论文的官方实现，一个面向 LLM serving 的混合保真 KV
 ```mermaid
 xychart-beta
     title "jjiantong/ElasticKV 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-24", "2026-12-30"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
 ```
 
-2026-12-24 3 → 2026-12-29 3（+0）
+2026-12-24 3 → 2026-12-30 6（+3）
 
 
 ---

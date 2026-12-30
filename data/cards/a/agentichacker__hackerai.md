@@ -1,6 +1,6 @@
 # agentichacker/hackerai
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/agentichacker/hackerai) · [官网](https://hackerai.sh) · 组织维护
+⭐ 9 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/agentichacker/hackerai) · [官网](https://hackerai.sh) · 组织维护
 
 **把多个编程 agent 汇入同一界面的开源控制台**
 
@@ -45,12 +45,12 @@ HackerAI 是面向编程 agent 的开源控制平面：运行用户本机已安�
 ```mermaid
 xychart-beta
     title "agentichacker/hackerai 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 3 --> 10
+    line [4, 5, 9]
 ```
 
-2026-12-23 4 → 2026-12-29 5（+1）
+2026-12-23 4 → 2026-12-30 9（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # shengchaochen82/Awesome-Foundation-Models-for-Weather-and-Climate
 
-⭐ 302 · Python · 推送 2026-12-27 · [GitHub](https://github.com/shengchaochen82/Awesome-Foundation-Models-for-Weather-and-Climate) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **天气与气候基础模型研究资源清单：论文、数据集与基准**
 

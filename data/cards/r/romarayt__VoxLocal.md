@@ -1,6 +1,6 @@
 # romarayt/VoxLocal
 
-⭐ 12 · Swift · MIT · 推送 2026-07-14 · [GitHub](https://github.com/romarayt/VoxLocal) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 全局语音听写应用：本地 whisper.cpp 转写，可选本地 Ollama 润色**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

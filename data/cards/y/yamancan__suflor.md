@@ -1,6 +1,6 @@
 # yamancan/suflor
 
-⭐ 4 · Swift · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/yamancan/suflor) · 个人维护
+⭐ 5 · Swift · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/yamancan/suflor) · 个人维护
 
 **Mac 通话提词器：听到问题即时显示你的准备答案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yamancan/suflor 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-27", "2026-12-30"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-27 4 → 2026-12-29 4（+0）
+2026-12-27 4 → 2026-12-30 5（+1）
 
 
 ---

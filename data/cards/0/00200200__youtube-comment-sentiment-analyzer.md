@@ -1,6 +1,6 @@
 # 00200200/youtube-comment-sentiment-analyzer
 
-⭐ 39 · TypeScript · 推送 2026-10-28 · [GitHub](https://github.com/00200200/youtube-comment-sentiment-analyzer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **分析 YouTube 评论情感的全栈 Web 应用（FastAPI+React）**
 

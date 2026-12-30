@@ -1,6 +1,6 @@
 # weaviate/weaviate-podcast-MCP
 
-⭐ 58 · Python · 推送 2026-05-25 · [GitHub](https://github.com/weaviate/weaviate-podcast-MCP) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Weaviate 播客的 MCP 服务器：向 MCP 客户端提供节目内容**
 

@@ -1,6 +1,6 @@
 # underworldhistory1-ctrl/minimax-h3-interface
 
-⭐ 40 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/underworldhistory1-ctrl/minimax-h3-interface) · [官网](https://underworldhistory1-ctrl.github.io/minimax-h3-interface/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 ComfyUI 工作台：生成 MiniMax H3 带音频视频与 Qwen 图像**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

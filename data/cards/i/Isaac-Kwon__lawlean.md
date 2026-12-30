@@ -1,6 +1,6 @@
 # Isaac-Kwon/lawlean
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Isaac-Kwon/lawlean) · [官网](http://lawlean.isaack.dev/) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Isaac-Kwon/lawlean) · [官网](http://lawlean.isaack.dev/) · 个人维护
 
 **将韩国法典语料形式化为 Lean 4 可验证图谱**
 
@@ -45,12 +45,12 @@ Lawlean 将韩国法律法规语料（legalize-kr：法律、行政规则、地�
 ```mermaid
 xychart-beta
     title "Isaac-Kwon/lawlean 星数(近 5 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-21", "2026-12-30"]
     y-axis "stars" 10 --> 17
     line [11, 14, 15, 16, 16]
 ```
 
-2026-12-12 11 → 2026-12-29 16（+5）
+2026-12-12 11 → 2026-12-30 16（+5）
 
 
 ---

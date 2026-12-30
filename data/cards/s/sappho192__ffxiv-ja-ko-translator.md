@@ -1,6 +1,6 @@
 # sappho192/ffxiv-ja-ko-translator
 
-⭐ 11 · C# · MIT · 推送 2026-07-02 · [GitHub](https://github.com/sappho192/ffxiv-ja-ko-translator) · [官网](https://sappho192.github.io/ffxiv-ja-ko-translator/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向《最终幻想14》的日韩翻译模型（BERT-Japanese+KoGPT2）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

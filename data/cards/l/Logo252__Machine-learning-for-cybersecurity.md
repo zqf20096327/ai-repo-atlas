@@ -1,6 +1,6 @@
 # Logo252/Machine-learning-for-cybersecurity
 
-⭐ 10 · Python · 推送 2026-11-09 · [GitHub](https://github.com/Logo252/Machine-learning-for-cybersecurity) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习方法在网络安全问题上的性能对比项目**
 

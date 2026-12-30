@@ -1,6 +1,6 @@
 # r0b0tlab/qwen38-exl3-dflash2
 
-⭐ 26 · Python · MIT · 推送 2026-09-20 · [GitHub](https://github.com/r0b0tlab/qwen38-exl3-dflash2) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Qwen3.8-27B EXL3 量化与 DFlash2 投机解码 3090 运行方案**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

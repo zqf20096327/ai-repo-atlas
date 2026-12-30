@@ -1,6 +1,6 @@
 # ximing/aimo
 
-⭐ 25 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/ximing/aimo) · [官网](https://aimo.plus) · 个人维护 · 中文 README
+⭐ 25 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/ximing/aimo) · [官网](https://aimo.plus) · 个人维护 · 中文 README
 
 **自托管 AI 卡片笔记：随手记录，检索/关联/复习交给 AI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ximing/aimo 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-24", "2026-12-30"]
     y-axis "stars" 24 --> 28
     line [27, 26, 25, 25]
 ```
 
-2026-11-30 27 → 2026-12-29 25（-2）
+2026-12-01 27 → 2026-12-30 25（-2）
 
 
 ---

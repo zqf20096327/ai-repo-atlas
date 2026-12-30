@@ -1,6 +1,6 @@
 # lihor-hub/news-dashboard
 
-⭐ 35 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lihor-hub/news-dashboard) · [官网](https://docs.lihor.ro/) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/lihor-hub/news-dashboard) · [官网](https://docs.lihor.ro/) · 个人维护
 
 **给开发者的自托管技术新闻收件箱，带 AI 摘要与问答回顾**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lihor-hub/news-dashboard 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-30 35（+0）
 
 
 ---

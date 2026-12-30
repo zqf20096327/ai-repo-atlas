@@ -1,6 +1,6 @@
 # dynexcoin/Dynex
 
-⭐ 163 · C++ · MIT · 推送 2026-08-26 · [GitHub](https://github.com/dynexcoin/Dynex) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向神经形态计算的去中心化区块链平台与 DNX 币节点/钱包**
 
@@ -11,7 +11,7 @@ Dynex 是基于自适应区块链的去中心化神经形态计算网络：矿�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

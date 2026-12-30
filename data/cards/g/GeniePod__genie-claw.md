@@ -1,6 +1,6 @@
 # GeniePod/genie-claw
 
-⭐ 47 · Rust · AGPL-3.0 · 推送 2026-07-30 · [GitHub](https://github.com/GeniePod/genie-claw) · [官网](https://genieclaw.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Jetson 家庭设备的本地 AI agent 运行层**
 
@@ -11,7 +11,7 @@ Rust 编写的私有家庭 agent 层，面向 NVIDIA Jetson Orin Nano 8GB，以 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

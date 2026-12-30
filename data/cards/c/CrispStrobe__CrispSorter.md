@@ -1,6 +1,6 @@
 # CrispStrobe/CrispSorter
 
-⭐ 16 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/CrispStrobe/CrispSorter) · 个人维护
+⭐ 16 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/CrispStrobe/CrispSorter) · 个人维护
 
 **本地 LLM 文档整理器：读取 PDF/DOCX/电子书并按作者年份归档**
 
@@ -47,12 +47,12 @@ Rust 桌面应用与 CLI：将 PDF、DOCX、EPUB、PPTX、邮件等文件批量�
 ```mermaid
 xychart-beta
     title "CrispStrobe/CrispSorter 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-12", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-28", "2026-12-30"]
     y-axis "stars" 12 --> 17
     line [13, 14, 15, 16, 16]
 ```
 
-2026-11-30 13 → 2026-12-29 16（+3）
+2026-12-01 13 → 2026-12-30 16（+3）
 
 
 ---

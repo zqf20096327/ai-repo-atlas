@@ -1,6 +1,6 @@
 # aimeos/prisma
 
-⭐ 253 · PHP · MIT · 推送 2026-12-26 · [GitHub](https://github.com/aimeos/prisma) · [官网](https://php-prisma.org) · 组织维护
+⭐ 253 · PHP · MIT · 推送 2026-12-29 · [GitHub](https://github.com/aimeos/prisma) · [官网](https://php-prisma.org) · 组织维护
 
 **PHP 多媒体/文本 LLM 统一接入库，覆盖音频图像视频文本 API**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aimeos/prisma 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-30"]
     y-axis "stars" 249 --> 254
     line [250, 251, 252, 253, 253]
 ```
 
-2026-11-30 250 → 2026-12-29 253（+3）
+2026-12-01 250 → 2026-12-30 253（+3）
 
 
 ---

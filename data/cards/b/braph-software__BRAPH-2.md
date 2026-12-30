@@ -1,6 +1,6 @@
 # braph-software/BRAPH-2
 
-⭐ 72 · MATLAB · NOASSERTION · 推送 2026-07-01 · [GitHub](https://github.com/braph-software/BRAPH-2) · [官网](http://braph.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MATLAB 脑连接组网络分析框架，供神经科学研究者做多图层与深度学习分析**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

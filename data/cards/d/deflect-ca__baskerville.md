@@ -1,6 +1,6 @@
 # deflect-ca/baskerville
 
-⭐ 31 · Python · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/deflect-ca/baskerville) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **应用层 DDoS 攻击检测引擎：用 ML 区分正常与异常 Web 流量**
 
@@ -11,7 +11,7 @@ Deflect 生态的分析引擎组件，针对 Layer 7 DDoS 攻击：将进入的 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

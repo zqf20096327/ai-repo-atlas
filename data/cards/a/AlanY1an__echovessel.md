@@ -1,6 +1,6 @@
 # AlanY1an/echovessel
 
-⭐ 17 · Python · MIT · 推送 2026-08-27 · [GitHub](https://github.com/AlanY1an/echovessel) · [官网](https://www.alanyian.com/projects/echovessel/) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-08-27 · [GitHub](https://github.com/AlanY1an/echovessel) · [官网](https://www.alanyian.com/projects/echovessel/) · 个人维护 · 中文 README
 
 **本地优先的数字人格引擎：长期记忆、语音与多渠道对话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AlanY1an/echovessel 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-30 18（+1）
 
 
 ---

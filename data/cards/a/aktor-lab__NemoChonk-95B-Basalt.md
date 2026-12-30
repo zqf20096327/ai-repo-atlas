@@ -1,6 +1,6 @@
 # aktor-lab/NemoChonk-95B-Basalt
 
-⭐ 9 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aktor-lab/NemoChonk-95B-Basalt) · [官网](https://aktorlab.com) · 组织维护
+⭐ 9 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/aktor-lab/NemoChonk-95B-Basalt) · [官网](https://aktorlab.com) · 组织维护
 
 **在 Blackwell GPU 本地运行 Mistral NemoChonk 95B 的验证配方与打包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aktor-lab/NemoChonk-95B-Basalt 星数(近 6 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-30"]
     y-axis "stars" 3 --> 10
     line [4, 5, 6, 7, 9, 9]
 ```
 
-2026-12-21 4 → 2026-12-29 9（+5）
+2026-12-21 4 → 2026-12-30 9（+5）
 
 
 ---

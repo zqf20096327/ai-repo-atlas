@@ -1,6 +1,6 @@
 # strongdm/leash
 
-⭐ 603 · Go · Apache-2.0 · 推送 2026-04-06 · [GitHub](https://github.com/strongdm/leash) · [官网](https://leash.strongdm.ai/) · 组织维护
+⭐ 602 · Go · Apache-2.0 · 推送 2026-04-06 · [GitHub](https://github.com/strongdm/leash) · [官网](https://leash.strongdm.ai/) · 组织维护
 
 **容器化并监控 AI 编码 agent 的策略执行工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "strongdm/leash 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-18", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-18", "2026-12-23", "2026-12-30"]
     y-axis "stars" 597 --> 604
-    line [598, 599, 600, 602, 603, 603]
+    line [598, 599, 600, 602, 603, 602]
 ```
 
-2026-11-30 598 → 2026-12-29 603（+5）
+2026-12-01 598 → 2026-12-30 602（+4）
 
 
 ---

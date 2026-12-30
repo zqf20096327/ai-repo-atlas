@@ -1,6 +1,6 @@
 # tageecc/clawteam
 
-⭐ 14 · TypeScript · MIT · 推送 2026-04-03 · [GitHub](https://github.com/tageecc/clawteam) · [官网](https://github.com/tageecc/pond) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **OpenClaw 桌面控制中心：多实例编排、团队协作与实时监控**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

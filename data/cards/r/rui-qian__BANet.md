@@ -1,6 +1,6 @@
 # rui-qian/BANet
 
-⭐ 13 · 推送 2026-02-12 · [GitHub](https://github.com/rui-qian/BANet) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **点云边界感知 3D 目标检测方法 BADet 的论文主页**
 

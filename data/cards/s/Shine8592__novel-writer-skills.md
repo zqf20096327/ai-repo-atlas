@@ -1,6 +1,6 @@
 # Shine8592/novel-writer-skills
 
-⭐ 17 · Python · 推送 2026-04-06 · [GitHub](https://github.com/Shine8592/novel-writer-skills) · [官网](https://clawhub.ai) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **零 API 成本写中文长篇网文的 3 个 OpenClaw 技能包**
 

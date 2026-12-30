@@ -1,6 +1,6 @@
 # attogram/llm-council
 
-⭐ 24 · Shell · MIT · 推送 2026-07-06 · [GitHub](https://github.com/attogram/llm-council) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **单文件 Bash 脚本：让本地 Ollama 上的多个模型互相群聊**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

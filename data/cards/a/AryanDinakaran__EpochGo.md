@@ -1,6 +1,6 @@
 # AryanDinakaran/EpochGo
 
-⭐ 26 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/AryanDinakaran/EpochGo) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地多智能体 AutoML 平台：上传 CSV 自动完成训练与部署预测**
 
@@ -11,7 +11,7 @@ EpochGo 是一个本地优先的开源 AutoML 平台，由三个 AI Agent 组成
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

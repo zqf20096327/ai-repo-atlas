@@ -1,6 +1,6 @@
 # dyneth02/Genome-based-Disorder-Prediction-System
 
-⭐ 12 · JavaScript · 推送 2026-01-02 · [GitHub](https://github.com/dyneth02/Genome-based-Disorder-Prediction-System) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **预测遗传疾病及子类的两级机器学习系统（附 Web 应用）**
 

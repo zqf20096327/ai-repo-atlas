@@ -1,6 +1,6 @@
 # NLeSC/mcfly
 
-⭐ 367 · JavaScript · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/NLeSC/mcfly) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向研究者的时间序列深度学习分类与回归工具**
 
@@ -11,7 +11,7 @@ mcfly 降低深度学习在时间序列分类与回归任务上的使用门槛�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

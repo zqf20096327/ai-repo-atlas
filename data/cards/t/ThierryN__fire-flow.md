@@ -1,6 +1,6 @@
 # ThierryN/fire-flow
 
-⭐ 78 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ThierryN/fire-flow) · 个人维护
+⭐ 79 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ThierryN/fire-flow) · 个人维护
 
 **给 Claude Code 用户的结构化工作流编排插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ThierryN/fire-flow 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 77 --> 79
-    line [78, 78]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 77 --> 80
+    line [78, 79]
 ```
 
-2026-11-30 78 → 2026-12-29 78（+0）
+2026-12-01 78 → 2026-12-30 79（+1）
 
 
 ---

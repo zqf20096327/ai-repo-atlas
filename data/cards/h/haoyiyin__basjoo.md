@@ -1,6 +1,6 @@
 # haoyiyin/basjoo
 
-⭐ 168 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/haoyiyin/basjoo) · [官网](https://basjoo.de) · 个人维护 · 中文 README
+⭐ 169 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/haoyiyin/basjoo) · [官网](https://basjoo.de) · 个人维护 · 中文 README
 
 **自托管 AI 客服平台：网站+文档变成可嵌入的支持代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "haoyiyin/basjoo 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-22", "2026-12-30"]
     y-axis "stars" 167 --> 170
-    line [168, 169, 168, 168]
+    line [168, 169, 168, 169]
 ```
 
-2026-11-30 168 → 2026-12-29 168（+0）
+2026-12-01 168 → 2026-12-30 169（+1）
 
 
 ---

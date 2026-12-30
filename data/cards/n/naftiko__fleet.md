@@ -1,6 +1,6 @@
 # naftiko/fleet
 
-⭐ 14 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/naftiko/fleet) · [官网](https://shipyard.naftiko.io/fleet/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **企业将既有 API 治理为 agent 可用能力的平台**
 
@@ -11,7 +11,7 @@ Naftiko Fleet 是面向业务自动化的 agentic 能力平台，提出 Spec-Dri
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ashvardanian/DejaLens
 
-⭐ 164 · Swift · 推送 2026-12-25 · [GitHub](https://github.com/ashvardanian/DejaLens) · [官网](https://github.com/unum-cloud/uform) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **iOS/Android 相机应用：实时拍摄匹配本机相册中的照片**
 

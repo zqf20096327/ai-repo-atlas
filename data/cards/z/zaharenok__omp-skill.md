@@ -1,6 +1,6 @@
 # zaharenok/omp-skill
 
-⭐ 13 · Shell · MIT · 推送 2026-09-14 · [GitHub](https://github.com/zaharenok/omp-skill) · 个人维护
+⭐ 14 · Shell · MIT · 推送 2026-09-14 · [GitHub](https://github.com/zaharenok/omp-skill) · 个人维护
 
 **教任意 AI agent 驱动 omp 终端编码代理的技能手册**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zaharenok/omp-skill 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 13, 13]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-15", "2026-12-30"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 13, 14]
 ```
 
-2026-11-30 10 → 2026-12-29 13（+3）
+2026-12-01 10 → 2026-12-30 14（+4）
 
 
 ---

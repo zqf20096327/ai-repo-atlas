@@ -1,6 +1,6 @@
 # SimoneRecchia/minecraft-schematic-lab
 
-⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/SimoneRecchia/minecraft-schematic-lab) · 个人维护
+⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/SimoneRecchia/minecraft-schematic-lab) · 个人维护
 
 **给 Minecraft 玩家的 AI 建筑插件：描述即生成建筑方案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SimoneRecchia/minecraft-schematic-lab 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-25 11 → 2026-12-29 11（+0）
+2026-12-25 11 → 2026-12-30 11（+0）
 
 
 ---

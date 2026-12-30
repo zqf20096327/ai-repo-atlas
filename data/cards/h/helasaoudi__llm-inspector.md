@@ -1,6 +1,6 @@
 # helasaoudi/llm-inspector
 
-⭐ 77 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/helasaoudi/llm-inspector) · 个人维护
+⭐ 79 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/helasaoudi/llm-inspector) · 个人维护
 
 **LLM 推理进程的 GPU 显存分解与量化收益测算工具**
 
@@ -46,12 +46,12 @@ Python 编写的 htop 风格 CLI 工具，检视运行中的推理进程，展�
 ```mermaid
 xychart-beta
     title "helasaoudi/llm-inspector 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 75 --> 78
-    line [76, 77, 77]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 75 --> 80
+    line [76, 77, 79]
 ```
 
-2026-11-30 76 → 2026-12-29 77（+1）
+2026-12-01 76 → 2026-12-30 79（+3）
 
 
 ---

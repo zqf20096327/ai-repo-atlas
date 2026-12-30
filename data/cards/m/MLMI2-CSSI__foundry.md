@@ -1,6 +1,6 @@
 # MLMI2-CSSI/foundry
 
-⭐ 90 · Python · MIT · 推送 2026-01-22 · [GitHub](https://github.com/MLMI2-CSSI/foundry) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **材料科学与化学领域的机器学习就绪数据集发现与加载库**
 
@@ -11,7 +11,7 @@ Foundry-ML 是面向材料科学与化学研究者的 Python 库，用于查找�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

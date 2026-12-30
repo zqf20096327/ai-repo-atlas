@@ -1,6 +1,6 @@
 # dennynan/quantlab-oss
 
-⭐ 25 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/dennynan/quantlab-oss) · [官网](https://dennynanmac-mini.tail1971a3.ts.net:8444) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AI 驱动的开源量化分析平台：因子分析/选股/回测/因子挖掘**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # CircuitSOL/Circuit
 
-⭐ 22 · TypeScript · MIT · 推送 2026-07-13 · [GitHub](https://github.com/CircuitSOL/Circuit) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Solana 杠杆仓位的清算防御断路器：分级告警与行动建议**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

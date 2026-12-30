@@ -1,6 +1,6 @@
 # RibomX/GD-AI-bridge
 
-⭐ 13 · C++ · MIT · 推送 2026-12-03 · [GitHub](https://github.com/RibomX/GD-AI-bridge) · 个人维护
+⭐ 13 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/RibomX/GD-AI-bridge) · 个人维护
 
 **让 AI 经 MCP/HTTP 在 Geometry Dash 编辑器中读写关卡的桥接 mod**
 
@@ -46,12 +46,12 @@ Geometry Dash 的 Geode mod，在本地运行 JSON API（127.0.0.1:7312），通
 ```mermaid
 xychart-beta
     title "RibomX/GD-AI-bridge 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-05", "2026-12-21", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-21", "2026-12-27", "2026-12-30"]
     y-axis "stars" 6 --> 14
     line [7, 10, 12, 13, 13]
 ```
 
-2026-11-21 7 → 2026-12-29 13（+6）
+2026-11-22 7 → 2026-12-30 13（+6）
 
 
 ---

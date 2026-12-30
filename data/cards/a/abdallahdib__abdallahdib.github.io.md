@@ -1,6 +1,6 @@
 # abdallahdib/abdallahdib.github.io
 
-⭐ 29 · HTML · 推送 2026-10-04 · [GitHub](https://github.com/abdallahdib/abdallahdib.github.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **计算机视觉研究科学家的个人学术主页（论文与项目汇集）**
 

@@ -1,6 +1,6 @@
 # OmniJev/awesome-jev-gallery
 
-⭐ 453 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/OmniJev/awesome-jev-gallery) · [官网](https://omnijev.github.io/awesome-jev-gallery/) · 个人维护
+⭐ 454 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/OmniJev/awesome-jev-gallery) · [官网](https://omnijev.github.io/awesome-jev-gallery/) · 个人维护
 
 **System One/Jev 决策模型的论文、开源模型与评测清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OmniJev/awesome-jev-gallery 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-30"]
     y-axis "stars" 449 --> 503
-    line [495, 494, 495, 497, 498, 499, 471, 470, 469, 453, 453]
+    line [495, 494, 495, 497, 498, 499, 471, 470, 469, 453, 454]
 ```
 
-2026-11-30 495 → 2026-12-29 453（-42）
+2026-12-01 495 → 2026-12-30 454（-41）
 
 
 ---

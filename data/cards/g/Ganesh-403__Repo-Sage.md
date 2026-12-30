@@ -1,6 +1,6 @@
 # Ganesh-403/Repo-Sage
 
-⭐ 26 · Python · 推送 2026-07-13 · [GitHub](https://github.com/Ganesh-403/Repo-Sage) · 个人维护
+⭐ 25 · Python · 推送 2026-07-13 · [GitHub](https://github.com/Ganesh-403/Repo-Sage) · 个人维护
 
 **面向开发者的本地 Agentic GraphRAG 代码库问答系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ganesh-403/Repo-Sage 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 24 --> 27
+    line [26, 25]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-30 25（-1）
 
 
 ---

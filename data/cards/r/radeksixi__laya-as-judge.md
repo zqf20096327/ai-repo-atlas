@@ -1,6 +1,6 @@
 # radeksixi/laya-as-judge
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/radeksixi/laya-as-judge) · [官网](https://pypi.org/project/laya-as-judge/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给受监管企业 AI Agent 的零输出 token 本地决策/评审/网关路由引擎**
 
@@ -11,7 +11,7 @@ Apache-2.0 的本地控制平面，围绕零输出 token 的 ActionGate 核心�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

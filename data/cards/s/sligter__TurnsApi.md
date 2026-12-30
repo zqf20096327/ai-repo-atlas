@@ -1,6 +1,6 @@
 # sligter/TurnsApi
 
-⭐ 28 · Go · 推送 2026-04-25 · [GitHub](https://github.com/sligter/TurnsApi) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **多提供商 LLM API 代理服务，含密钥轮询与监控**
 

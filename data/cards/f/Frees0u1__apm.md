@@ -1,6 +1,6 @@
 # Frees0u1/apm
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Frees0u1/apm) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Frees0u1/apm) · 个人维护 · 中文 README
 
 **AI 编码 agent 编排器：把 GitHub issue 推到已合并 PR**
 
@@ -45,12 +45,12 @@ APM（Agent Program Manager）是一个面向 AI 编码 agent 的开源编排器
 ```mermaid
 xychart-beta
     title "Frees0u1/apm 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-28", "2026-12-30"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-25 3 → 2026-12-29 4（+1）
+2026-12-25 3 → 2026-12-30 4（+1）
 
 
 ---

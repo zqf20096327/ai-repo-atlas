@@ -1,6 +1,6 @@
 # ml4fp/2025-lbnl
 
-⭐ 22 · Jupyter Notebook · MIT · 推送 2026-02-13 · [GitHub](https://github.com/ml4fp/2025-lbnl) · [官网](https://ml4fp.github.io/2025-lbnl/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **粒子物理机器学习学校（ML4FP 2025）教程 notebook 仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

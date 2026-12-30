@@ -1,6 +1,6 @@
 # tazmen3/opencode-context-panel
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/tazmen3/opencode-context-panel) · 个人维护
+⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/tazmen3/opencode-context-panel) · 个人维护
 
 **OpenCode Desktop 的上下文用量与压缩控制插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tazmen3/opencode-context-panel 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-30"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-24 5 → 2026-12-29 5（+0）
+2026-12-24 5 → 2026-12-30 5（+0）
 
 
 ---

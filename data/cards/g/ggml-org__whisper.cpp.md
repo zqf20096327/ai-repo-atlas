@@ -1,6 +1,6 @@
 # ggml-org/whisper.cpp
 
-⭐ 56,511 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ggml-org/whisper.cpp) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **OpenAI Whisper 语音识别模型的 C/C++ 推理实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

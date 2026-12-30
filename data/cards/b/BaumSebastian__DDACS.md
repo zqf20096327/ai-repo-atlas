@@ -1,6 +1,6 @@
 # BaumSebastian/DDACS
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/BaumSebastian/DDACS) · [官网](https://doi.org/10.18419/DARUS-4801) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 ML 研究者的 3.2 万例钣金拉深 FEM 仿真数据集接口**
 
@@ -11,7 +11,7 @@ DDACS 数据集的 Python 访问包：数据集含 32,466 例两工序（拉深+
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

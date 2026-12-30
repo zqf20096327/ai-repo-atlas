@@ -1,6 +1,6 @@
 # cheapbutsimilar/Agent-Meter
 
-⭐ 13 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/cheapbutsimilar/Agent-Meter) · 个人维护 · 中文 README
+⭐ 13 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/cheapbutsimilar/Agent-Meter) · 个人维护 · 中文 README
 
 **任务栏/菜单栏小组件，监控各家 AI 编码 CLI 的用量与额度**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cheapbutsimilar/Agent-Meter 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-20", "2026-12-30"]
     y-axis "stars" 8 --> 15
     line [9, 10, 11, 13, 14, 13, 13]
 ```
 
-2026-11-30 9 → 2026-12-29 13（+4）
+2026-12-01 9 → 2026-12-30 13（+4）
 
 
 ---

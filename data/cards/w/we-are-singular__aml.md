@@ -1,6 +1,6 @@
 # we-are-singular/aml
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/we-are-singular/aml) · [官网](http://agent-markup-language.com/) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/we-are-singular/aml) · [官网](http://agent-markup-language.com/) · 组织维护
 
 **用 JSX 以 TypeScript 组合多 Agent 工作流的运行时框架**
 
@@ -46,12 +46,12 @@ AML 是一个 TypeScript/JSX 框架，用于构建 AI agent 与多 agent 应用�
 ```mermaid
 xychart-beta
     title "we-are-singular/aml 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-09", "2026-12-30"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-09 15 → 2026-12-29 15（+0）
+2026-12-09 15 → 2026-12-30 15（+0）
 
 
 ---

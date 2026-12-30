@@ -1,6 +1,6 @@
 # aphp/edsnlp
 
-⭐ 169 · Python · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/aphp/edsnlp) · [官网](https://aphp.github.io/edsnlp/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向法语临床笔记的信息抽取 NLP 框架**
 
@@ -11,7 +11,7 @@ EDS-NLP 是一个 NLP 框架，主要用于从法语临床笔记中抽取信息�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

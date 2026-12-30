@@ -1,6 +1,6 @@
 # hooosberg/tedcub
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hooosberg/tedcub) · [官网](https://tedcub.hooosberg.com/) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/hooosberg/tedcub) · [官网](https://tedcub.hooosberg.com/) · 个人维护 · 中文 README
 
 **macOS/Windows 多智能体桌面聊天 OS，本地 SOP.md 记忆**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hooosberg/tedcub 星数(近 9 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 8 --> 19
-    line [9, 12, 15, 16, 17, 18, 17, 18, 18]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-26", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 8 --> 24
+    line [9, 12, 15, 16, 17, 18, 17, 18, 23]
 ```
 
-2026-12-16 9 → 2026-12-29 18（+9）
+2026-12-16 9 → 2026-12-30 23（+14）
 
 
 ---

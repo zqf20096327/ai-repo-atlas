@@ -1,6 +1,6 @@
 # eulercodes/edepth
 
-⭐ 42 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/eulercodes/edepth) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **单目深度估计 PyTorch 库：DINOv2+DPT，输出相对/米制深度**
 
@@ -11,7 +11,7 @@ edepth 是一个 PyTorch 单目深度估计代码库：DINOv2 视觉 transformer
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

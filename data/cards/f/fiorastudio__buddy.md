@@ -1,6 +1,6 @@
 # fiorastudio/buddy
 
-⭐ 121 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/fiorastudio/buddy) · 组织维护
+⭐ 121 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/fiorastudio/buddy) · 组织维护
 
 **给 AI 编程客户端加虚拟宠物伙伴：持久记忆、成长与代码审查反馈**
 
@@ -46,12 +46,12 @@ Buddy 是一个本地优先的 MCP 服务器，为 Claude Code、Codex、Gemini 
 ```mermaid
 xychart-beta
     title "fiorastudio/buddy 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-19", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-19", "2026-12-28", "2026-12-30"]
     y-axis "stars" 119 --> 122
     line [120, 121, 120, 121, 121]
 ```
 
-2026-11-30 120 → 2026-12-29 121（+1）
+2026-12-01 120 → 2026-12-30 121（+1）
 
 
 ---

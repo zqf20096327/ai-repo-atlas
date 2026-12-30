@@ -1,6 +1,6 @@
 # d1vai/d1v-app
 
-⭐ 10 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/d1vai/d1v-app) · [官网](https://www.d1v.ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把多个编码 Agent 集中在一个原生桌面应用里运行管理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

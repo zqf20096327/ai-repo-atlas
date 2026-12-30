@@ -1,6 +1,6 @@
 # Hive-Academy/PtahCode
 
-⭐ 39 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Hive-Academy/PtahCode) · [官网](https://ptah.live) · 组织维护 · 中文 README
+⭐ 39 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Hive-Academy/PtahCode) · [官网](https://ptah.live) · 组织维护 · 中文 README
 
 **给开发者编排多个编程 CLI/模型会话的 Electron 桌面控制台**
 
@@ -47,12 +47,12 @@ PtahCode 是一个面向开发者的 Electron 桌面应用（含 Windows/macOS/L
 ```mermaid
 xychart-beta
     title "Hive-Academy/PtahCode 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-28", "2026-12-30"]
     y-axis "stars" 34 --> 40
     line [35, 36, 37, 39, 39]
 ```
 
-2026-11-30 35 → 2026-12-29 39（+4）
+2026-12-01 35 → 2026-12-30 39（+4）
 
 
 ---

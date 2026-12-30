@@ -1,6 +1,6 @@
 # chvvkumar/simpleCloudDetect
 
-⭐ 36 · Python · 推送 2026-10-12 · [GitHub](https://github.com/chvvkumar/simpleCloudDetect) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给天文摄影者的全天候相机云量 ML 检测服务（MQTT/ASCOM）**
 

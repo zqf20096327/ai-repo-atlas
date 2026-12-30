@@ -1,6 +1,6 @@
 # NingzeXu/lovephone-studio
 
-⭐ 23 · JavaScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/NingzeXu/lovephone-studio) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/NingzeXu/lovephone-studio) · 个人维护 · 中文 README
 
 **面向个人的 AI 陪伴小手机 DIY 搭建器（网页/Electron）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NingzeXu/lovephone-studio 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-20", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 19 --> 24
-    line [20, 21, 22, 23, 23]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-20", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 19 --> 25
+    line [20, 21, 22, 23, 24]
 ```
 
-2026-11-30 20 → 2026-12-29 23（+3）
+2026-12-01 20 → 2026-12-30 24（+4）
 
 
 ---

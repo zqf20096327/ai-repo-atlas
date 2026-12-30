@@ -1,6 +1,6 @@
 # ansh07verma/fpga-mini-npu
 
-⭐ 13 · Verilog · 推送 2026-05-25 · [GitHub](https://github.com/ansh07verma/fpga-mini-npu) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **教学用 FPGA NPU：Verilog 实现的 INT8 脉动阵列 CNN 加速器**
 

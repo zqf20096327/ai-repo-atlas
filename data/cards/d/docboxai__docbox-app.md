@@ -1,6 +1,6 @@
 # docboxai/docbox-app
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/docboxai/docbox-app) · [官网](https://docbox-iota.vercel.app/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地运行的桌面 OCR 应用：从图片和 PDF 读取文字**
 
@@ -11,7 +11,7 @@ DocBox 是面向 Windows、macOS（Apple Silicon）和 Linux 的桌面应用，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

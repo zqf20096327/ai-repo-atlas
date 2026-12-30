@@ -1,6 +1,6 @@
 # rasonyang/cascade-realtime-gateway
 
-⭐ 52 · Go · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/rasonyang/cascade-realtime-gateway) · 个人维护
+⭐ 53 · Go · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/rasonyang/cascade-realtime-gateway) · 个人维护
 
 **自托管语音网关：OpenAI Realtime 协议后接 ASR→LLM→TTS 级联**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rasonyang/cascade-realtime-gateway 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-25", "2026-12-30"]
     y-axis "stars" 51 --> 67
-    line [65, 66, 54, 55, 57, 53, 54, 52, 52]
+    line [65, 66, 54, 55, 57, 53, 54, 52, 53]
 ```
 
-2026-11-30 65 → 2026-12-29 52（-13）
+2026-12-01 65 → 2026-12-30 53（-12）
 
 
 ---

@@ -1,6 +1,6 @@
 # dharmeshgurnani/codeotter
 
-⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/dharmeshgurnani/codeotter) · [官网](https://codeotter.io) · 个人维护
+⭐ 19 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/dharmeshgurnani/codeotter) · [官网](https://codeotter.io) · 个人维护
 
 **自托管的 AI 代码评审工具：本地模型打分并设合并门槛**
 
@@ -47,12 +47,12 @@ CodeOtter 是一个自托管的 AI 代码评审系统：对 pull request 或本�
 ```mermaid
 xychart-beta
     title "dharmeshgurnani/codeotter 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-23", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 9 --> 19
-    line [10, 11, 13, 14, 15, 16, 17, 18, 18]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-23", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 9 --> 20
+    line [10, 11, 13, 14, 15, 16, 17, 18, 19]
 ```
 
-2026-11-30 10 → 2026-12-29 18（+8）
+2026-12-01 10 → 2026-12-30 19（+9）
 
 
 ---

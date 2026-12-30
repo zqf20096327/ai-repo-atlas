@@ -1,6 +1,6 @@
 # GHSaiMo/antigravity-mobile
 
-⭐ 323 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/GHSaiMo/antigravity-mobile) · [官网](https://multigravity.app) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Google Antigravity 的开源移动端伴侣应用：手机上审查与审批 AI 编码任务**
 
@@ -11,7 +11,7 @@ Multigravity 是 Google Antigravity 的独立 MIT 开源原生伴侣应用，覆
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

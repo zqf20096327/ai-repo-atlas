@@ -1,6 +1,6 @@
 # tam159/next-role
 
-⭐ 71 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tam159/next-role) · [官网](https://next-role.dev) · 个人维护
+⭐ 72 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tam159/next-role) · [官网](https://next-role.dev) · 个人维护
 
 **求职者上传简历与 JD，多智能体生成定制简历与面试准备材料**
 
@@ -46,12 +46,12 @@ NextRole 是一个面向求职/内部晋升的 GenAI 应用：用户上传简历
 ```mermaid
 xychart-beta
     title "tam159/next-role 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 69 --> 72
-    line [70, 71, 71]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
+    y-axis "stars" 69 --> 73
+    line [70, 71, 72]
 ```
 
-2026-11-30 70 → 2026-12-29 71（+1）
+2026-12-01 70 → 2026-12-30 72（+2）
 
 
 ---

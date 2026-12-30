@@ -1,6 +1,6 @@
 # SasanLabs/LLMForge
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/SasanLabs/LLMForge) · 组织维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/SasanLabs/LLMForge) · 组织维护
 
 **面向安全学习者的 LLM 漏洞实验场：攻破真实本地模型**
 
@@ -45,12 +45,12 @@ OWASP VulnerableApp 的 AI/LLM 漏洞模块，是一个故意存在漏洞的 Fas
 ```mermaid
 xychart-beta
     title "SasanLabs/LLMForge 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 15 --> 22
-    line [16, 17, 18, 19, 20, 21, 21]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 15 --> 24
+    line [16, 17, 18, 19, 20, 21, 23]
 ```
 
-2026-11-30 16 → 2026-12-29 21（+5）
+2026-12-01 16 → 2026-12-30 23（+7）
 
 
 ---

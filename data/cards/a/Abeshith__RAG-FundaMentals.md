@@ -1,6 +1,6 @@
 # Abeshith/RAG-FundaMentals
 
-⭐ 15 · Jupyter Notebook · 推送 2026-04-09 · [GitHub](https://github.com/Abeshith/RAG-FundaMentals) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **RAG 技术教程仓库：从基础到 Agentic/Graph RAG 的实践 notebook 合集**
 

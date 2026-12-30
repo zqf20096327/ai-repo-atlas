@@ -1,6 +1,6 @@
 # apache/flink-ml
 
-⭐ 333 · Java · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/apache/flink-ml) · [官网](https://flink.apache.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Apache Flink 的机器学习库：提供构建 ML 流水线的 API 与基础设施**
 
@@ -11,7 +11,7 @@ Apache Flink 旗下的机器学习库，提供标准 ML API 与基础设施，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

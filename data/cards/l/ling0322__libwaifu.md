@@ -1,6 +1,6 @@
 # ling0322/libwaifu
 
-⭐ 115 · Rust · MIT · 推送 2026-11-16 · [GitHub](https://github.com/ling0322/libwaifu) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 GPU 上的 AI 图像生成与语音推理库**
 
@@ -11,7 +11,7 @@ Rust + C++ 编写的本地推理库：输入提示词生成图片（SDXL/Anima/K
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

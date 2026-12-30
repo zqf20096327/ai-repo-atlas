@@ -1,6 +1,6 @@
 # pykale/pykale
 
-⭐ 493 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/pykale/pykale) · [官网](https://pykale.github.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向跨学科科研的多模态知识感知 PyTorch 机器学习库**
 
@@ -11,7 +11,7 @@ PyKale 是 PyTorch 生态中的 Python 库，定位为降低跨学科研究的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

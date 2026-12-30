@@ -1,6 +1,6 @@
 # nicorobinreal/llmspeed
 
-⭐ 210 · TypeScript · MIT · 推送 2026-10-20 · [GitHub](https://github.com/nicorobinreal/llmspeed) · [官网](https://llmspeed.dev) · 个人维护
+⭐ 212 · TypeScript · MIT · 推送 2026-10-20 · [GitHub](https://github.com/nicorobinreal/llmspeed) · [官网](https://llmspeed.dev) · 个人维护
 
 **本地 LLM 硬件速度预估网站：购卡前看真实流式速度**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nicorobinreal/llmspeed 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 204 --> 212
-    line [205, 206, 208, 209, 210, 211, 210, 210]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 204 --> 213
+    line [205, 206, 208, 209, 210, 211, 210, 212]
 ```
 
-2026-11-30 205 → 2026-12-29 210（+5）
+2026-12-01 205 → 2026-12-30 212（+7）
 
 
 ---

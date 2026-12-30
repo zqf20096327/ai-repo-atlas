@@ -1,6 +1,6 @@
 # noahclark556/paged-moe
 
-⭐ 24 · Python · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/noahclark556/paged-moe) · [官网](https://pagedmoe.com) · 个人维护
+⭐ 25 · Python · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/noahclark556/paged-moe) · [官网](https://pagedmoe.com) · 个人维护
 
 **在 Mac 上运行和微调超出内存的 MoE 大模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "noahclark556/paged-moe 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-30 25（+1）
 
 
 ---

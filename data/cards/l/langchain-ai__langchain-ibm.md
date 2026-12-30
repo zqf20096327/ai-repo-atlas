@@ -1,6 +1,6 @@
 # langchain-ai/langchain-ibm
 
-⭐ 36 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/langchain-ai/langchain-ibm) · [官网](https://python.langchain.com/docs/integrations/providers/ibm) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LangChain 的 IBM watsonx 与 Db2 向量库集成包**
 
@@ -11,7 +11,7 @@ langchain-ai 维护的 monorepo，含两个 Python 包：langchain-ibm 将 IBM w
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

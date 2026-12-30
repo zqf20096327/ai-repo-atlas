@@ -1,6 +1,6 @@
 # slayerlabs/slayer
 
-⭐ 49 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/slayerlabs/slayer) · [官网](https://slayer.fabryka.ai/) · 组织维护
+⭐ 50 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/slayerlabs/slayer) · [官网](https://slayer.fabryka.ai/) · 组织维护
 
 **波兰语模型实验协议：规范化评测与数据变更决策流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "slayerlabs/slayer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
-    y-axis "stars" 47 --> 50
-    line [48, 49, 49]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-30"]
+    y-axis "stars" 47 --> 51
+    line [48, 49, 50]
 ```
 
-2026-11-30 48 → 2026-12-29 49（+1）
+2026-12-01 48 → 2026-12-30 50（+2）
 
 
 ---

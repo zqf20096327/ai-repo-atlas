@@ -1,6 +1,6 @@
 # machinelearningZH/audio-transcription
 
-⭐ 103 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/machinelearningZH/audio-transcription) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地音频/视频转写工具，含说话人分离与 HTML 编辑器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

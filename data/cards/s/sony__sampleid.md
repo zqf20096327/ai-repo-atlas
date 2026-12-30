@@ -1,6 +1,6 @@
 # sony/sampleid
 
-⭐ 35 · Python · MIT · 推送 2026-05-22 · [GitHub](https://github.com/sony/sampleid) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **论文代码：检测音乐采样片段并检索其原始来源**
 
@@ -11,7 +11,7 @@ Sony 研究团队发布的 ICASSP 2025 论文官方实现，任务为自动音�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

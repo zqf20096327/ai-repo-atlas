@@ -1,6 +1,6 @@
 # nirholas/bitrefill-agent
 
-⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/nirholas/bitrefill-agent) · [官网](https://github.com/nirholas/bitrefill-agent#readme) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **指导用户用加密货币购买礼品卡/eSIM/话费充值的 AI 购物助手 agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

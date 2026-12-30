@@ -1,6 +1,6 @@
 # FIUBA-Posgrado-Inteligencia-Artificial/aprendizaje_maquina_II
 
-⭐ 20 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/FIUBA-Posgrado-Inteligencia-Artificial/aprendizaje_maquina_II) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **FIUBA 研究生 MLOps 课程的教学材料仓库**
 

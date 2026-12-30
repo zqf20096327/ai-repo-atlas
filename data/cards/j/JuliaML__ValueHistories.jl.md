@@ -1,6 +1,6 @@
 # JuliaML/ValueHistories.jl
 
-⭐ 30 · Julia · NOASSERTION · 推送 2026-02-24 · [GitHub](https://github.com/JuliaML/ValueHistories.jl) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Julia 优化过程记录库：追踪训练曲线与任意类型数值历史**
 
@@ -11,7 +11,7 @@ Julia 语言的工具包，用于在优化或训练过程中按时间/迭代记�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # anthropics/claude-cookbooks
 
-⭐ 56,888 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/claude-cookbooks) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的 Claude 使用示例与教程合集**
 
@@ -11,7 +11,7 @@ Anthropic 维护的 Claude cookbook 仓库，以 notebook/recipe 形式提供可
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

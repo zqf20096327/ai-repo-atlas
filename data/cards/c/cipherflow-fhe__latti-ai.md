@@ -1,6 +1,6 @@
 # cipherflow-fhe/latti-ai
 
-⭐ 10 · C++ · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/cipherflow-fhe/latti-ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 AI 开发者的全同态加密模型推理部署框架**
 
@@ -11,7 +11,7 @@ LattiAI 是基于 CipherFlow 的 LattiSense FHE 框架构建的隐私保护 AI �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

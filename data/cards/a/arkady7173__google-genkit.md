@@ -1,6 +1,6 @@
 # arkady7173/google-genkit
 
-⭐ 439 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/arkady7173/google-genkit) · [官网](https://arkady7173.github.io/google-genkit/) · 组织维护
+⭐ 507 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/arkady7173/google-genkit) · [官网](https://arkady7173.github.io/google-genkit/) · 组织维护
 
 **面向开发者构建生成式 AI 应用流程的开源框架（Windows 指南）**
 
@@ -46,12 +46,12 @@ Google Genkit 是 Google 维护的开源 AI 应用框架，用于构建生成式
 ```mermaid
 xychart-beta
     title "arkady7173/google-genkit 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 6 --> 478
-    line [45, 175, 257, 371, 439, 439]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 0 --> 553
+    line [45, 175, 257, 371, 439, 507]
 ```
 
-2026-12-24 45 → 2026-12-29 439（+394）
+2026-12-24 45 → 2026-12-30 507（+462）
 
 
 ---

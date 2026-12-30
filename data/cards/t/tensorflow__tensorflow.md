@@ -1,6 +1,6 @@
 # tensorflow/tensorflow
 
-⭐ 200,376 · C++ · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/tensorflow/tensorflow) · [官网](https://tensorflow.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向研究者与开发者的端到端开源机器学习平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

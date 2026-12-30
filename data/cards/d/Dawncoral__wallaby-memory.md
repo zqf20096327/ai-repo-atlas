@@ -1,6 +1,6 @@
 # Dawncoral/wallaby-memory
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Dawncoral/wallaby-memory) · 组织维护 · 中文 README
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Dawncoral/wallaby-memory) · 组织维护 · 中文 README
 
 **给 AI 编码 agent 的文件式长期记忆与项目索引系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Dawncoral/wallaby-memory 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-12-12", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 13 --> 18
+    line [14, 15, 17]
 ```
 
-2026-12-12 14 → 2026-12-29 15（+1）
+2026-12-12 14 → 2026-12-30 17（+3）
 
 
 ---

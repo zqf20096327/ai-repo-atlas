@@ -1,6 +1,6 @@
 # vllm-project/vime
 
-⭐ 523 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/vllm-project/vime) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **基于 vLLM 的 LLM 强化学习后训练框架，面向 RL 扩展**
 
@@ -11,7 +11,7 @@ Vime 是建立在 slime 之上的 LLM 后训练框架，保留 slime 的训练�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Replyze/ai-customer-support-agent
 
-⭐ 19 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Replyze/ai-customer-support-agent) · [官网](https://replyze.chat/?utm_source=github&utm_medium=referral&utm_campaign=ai-customer-support-agent) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 Markdown 文档带引用作答并可转人工的客服 AI agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

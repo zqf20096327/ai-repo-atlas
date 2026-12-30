@@ -1,6 +1,6 @@
 # josephgoksu/TaskWing
 
-⭐ 90 · Go · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/josephgoksu/TaskWing) · [官网](https://taskwing.app) · 个人维护
+⭐ 90 · Go · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/josephgoksu/TaskWing) · [官网](https://taskwing.app) · 个人维护
 
 **为开发者编排编码 agent 的任务执行工具**
 
@@ -46,12 +46,12 @@ Go 编写的 CLI 编排工具：将一个开发任务拆为互不重叠的文件
 ```mermaid
 xychart-beta
     title "josephgoksu/TaskWing 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 89 --> 91
     line [90, 90]
 ```
 
-2026-11-30 90 → 2026-12-29 90（+0）
+2026-12-01 90 → 2026-12-30 90（+0）
 
 
 ---

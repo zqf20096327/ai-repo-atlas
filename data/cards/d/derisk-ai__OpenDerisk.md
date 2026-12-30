@@ -1,6 +1,6 @@
 # derisk-ai/OpenDerisk
 
-⭐ 987 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/derisk-ai/OpenDerisk) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向应用系统运维的 AI 风险智能管理与根因分析系统**
 
@@ -11,7 +11,7 @@ AI-Native 风险智能系统，用于 AIOps/SRE 场景的 7×24 小时系统保�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

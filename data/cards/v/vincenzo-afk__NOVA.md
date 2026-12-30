@@ -1,6 +1,6 @@
 # vincenzo-afk/NOVA
 
-⭐ 44 · Python · 推送 2026-09-19 · [GitHub](https://github.com/vincenzo-afk/NOVA) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地优先的 Python 个人 AI 助手：推理、记忆、语音、视觉与设备控制**
 

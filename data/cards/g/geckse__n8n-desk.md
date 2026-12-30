@@ -1,6 +1,6 @@
 # geckse/n8n-desk
 
-⭐ 84 · TypeScript · NOASSERTION · 推送 2026-07-08 · [GitHub](https://github.com/geckse/n8n-desk) · [官网](https://n8n-desk.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **n8n 的桌面/移动伴侣应用：对话式触发与编排 n8n 工作流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

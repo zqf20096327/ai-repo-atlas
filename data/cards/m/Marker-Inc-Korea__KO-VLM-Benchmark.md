@@ -1,6 +1,6 @@
 # Marker-Inc-Korea/KO-VLM-Benchmark
 
-⭐ 33 · Python · 推送 2026-07-28 · [GitHub](https://github.com/Marker-Inc-Korea/KO-VLM-Benchmark) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **韩语文档 VLM 评测基准数据集（3 套，KO-VQA/VDC/OCRAG）**
 

@@ -1,6 +1,6 @@
 # Kuanhao-Chao/splam
 
-⭐ 63 · C++ · 推送 2026-07-29 · [GitHub](https://github.com/Kuanhao-Chao/splam) · [官网](https://khchao.com/splam/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **深度学习剪接位点预测器，评估并清理 RNA-Seq 剪接比对**
 

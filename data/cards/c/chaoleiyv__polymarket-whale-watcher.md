@@ -1,6 +1,6 @@
 # chaoleiyv/polymarket-whale-watcher
 
-⭐ 219 · Python · 推送 2026-05-06 · [GitHub](https://github.com/chaoleiyv/polymarket-whale-watcher) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **监控 Polymarket 巨额交易的 AI 情报工具，输出信息不对称评分**
 

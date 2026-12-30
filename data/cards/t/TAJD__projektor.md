@@ -1,6 +1,6 @@
 # TAJD/projektor
 
-⭐ 70 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/TAJD/projektor) · [官网](https://projektor-demo.tajdickson.workers.dev) · 个人维护
+⭐ 70 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/TAJD/projektor) · [官网](https://projektor-demo.tajdickson.workers.dev) · 个人维护
 
 **自托管在 Cloudflare Workers 的 MCP 原生 issue 追踪与 wiki**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TAJD/projektor 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-19", "2026-12-30"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-12-19 70 → 2026-12-29 70（+0）
+2026-12-19 70 → 2026-12-30 70（+0）
 
 
 ---

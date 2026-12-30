@@ -1,6 +1,6 @@
 # Colin-XKL/FeedCraft
 
-⭐ 315 · Go · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Colin-XKL/FeedCraft) · [官网](https://feed-craft-doc.vercel.app/) · 个人维护 · 中文 README
+⭐ 316 · Go · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Colin-XKL/FeedCraft) · [官网](https://feed-craft-doc.vercel.app/) · 个人维护 · 中文 README
 
 **RSS 中间件：为订阅源加全文、翻译、AI 摘要与筛选**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Colin-XKL/FeedCraft 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-30"]
     y-axis "stars" 312 --> 317
-    line [313, 314, 315, 316, 315, 316, 315, 315]
+    line [313, 314, 315, 316, 315, 316, 315, 316]
 ```
 
-2026-11-30 313 → 2026-12-29 315（+2）
+2026-12-01 313 → 2026-12-30 316（+3）
 
 
 ---

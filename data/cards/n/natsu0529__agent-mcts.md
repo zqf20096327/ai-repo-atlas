@@ -1,6 +1,6 @@
 # natsu0529/agent-mcts
 
-⭐ 20 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/natsu0529/agent-mcts) · [官网](https://pypi.org/project/agent-mcts/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/natsu0529/agent-mcts) · [官网](https://pypi.org/project/agent-mcts/) · 个人维护
 
 **在本地 GPU 上多次运行编码模型并按测试择优的 MCTS 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "natsu0529/agent-mcts 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-13", "2026-12-14", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-13", "2026-12-14", "2026-12-28", "2026-12-30"]
     y-axis "stars" 15 --> 21
     line [16, 17, 18, 19, 20, 20]
 ```
 
-2026-11-30 16 → 2026-12-29 20（+4）
+2026-12-01 16 → 2026-12-30 20（+4）
 
 
 ---

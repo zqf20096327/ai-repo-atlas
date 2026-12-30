@@ -1,6 +1,6 @@
 # aryn-ai/sycamore
 
-⭐ 607 · Python · Apache-2.0 · 推送 2026-08-01 · [GitHub](https://github.com/aryn-ai/sycamore) · [官网](https://sycamore.readthedocs.io) · 组织维护
+⭐ 608 · Python · Apache-2.0 · 推送 2026-08-01 · [GitHub](https://github.com/aryn-ai/sycamore) · [官网](https://sycamore.readthedocs.io) · 组织维护
 
 **面向非结构化数据的 LLM 文档处理引擎，服务 ETL/RAG 与分析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aryn-ai/sycamore 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-22", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-22", "2026-12-27", "2026-12-30"]
     y-axis "stars" 606 --> 610
-    line [607, 609, 608, 607, 607]
+    line [607, 609, 608, 607, 608]
 ```
 
-2026-11-30 607 → 2026-12-29 607（+0）
+2026-12-01 607 → 2026-12-30 608（+1）
 
 
 ---

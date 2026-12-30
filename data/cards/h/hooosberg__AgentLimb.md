@@ -1,6 +1,6 @@
 # hooosberg/AgentLimb
 
-⭐ 109 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hooosberg/AgentLimb) · [官网](https://agentlimb.com/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让任意 MCP 客户端控制本机 Chrome 多后台标签页的本地桥**
 
@@ -11,7 +11,7 @@ MIT 开源的 Chrome 扩展（Chrome Web Store 上架，5.0★）加 100% 本地
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

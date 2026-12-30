@@ -1,6 +1,6 @@
 # datasifaw/dataiku-fx-api-analytics-ml
 
-⭐ 23 · 推送 2026-10-25 · [GitHub](https://github.com/datasifaw/dataiku-fx-api-analytics-ml) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Dataiku 端到端汇率数据项目：摄取、分析、仪表盘与机器学习**
 

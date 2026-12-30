@@ -1,6 +1,6 @@
 # paziresh24/Griffin
 
-⭐ 12 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/paziresh24/Griffin) · [官网](https://griffin.paziresh24.com/) · 组织维护
+⭐ 12 · JavaScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/paziresh24/Griffin) · [官网](https://griffin.paziresh24.com/) · 组织维护
 
 **自托管 AI agent 团队平台：定义 agent、工具权限与委托**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "paziresh24/Griffin 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-30"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # kanttouchthis/ComfyUI-SDNQ
 
-⭐ 20 · Python · 推送 2026-01-06 · [GitHub](https://github.com/kanttouchthis/ComfyUI-SDNQ) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 ComfyUI 提供 SDNQ 量化支持的插件节点**
 

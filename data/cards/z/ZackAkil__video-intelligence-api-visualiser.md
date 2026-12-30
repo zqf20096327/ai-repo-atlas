@@ -1,6 +1,6 @@
 # ZackAkil/video-intelligence-api-visualiser
 
-⭐ 139 · JavaScript · 推送 2026-06-29 · [GitHub](https://github.com/ZackAkil/video-intelligence-api-visualiser) · [官网](https://zackakil.github.io/video-intelligence-api-visualiser/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **可视化 Google Cloud Video Intelligence API 标注结果的本地应用**
 

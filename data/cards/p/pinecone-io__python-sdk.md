@@ -1,6 +1,6 @@
 # pinecone-io/python-sdk
 
-⭐ 457 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/pinecone-io/python-sdk) · [官网](https://pinecone-io.github.io/python-sdk/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 Python 开发者提供 Pinecone 向量数据库的官方客户端**
 
@@ -11,7 +11,7 @@ Pinecone 官方 Python SDK，提供客户端从 Python 创建和管理索引、u
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

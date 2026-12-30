@@ -1,6 +1,6 @@
 # google-deepmind/chex
 
-⭐ 963 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/google-deepmind/chex) · [官网](https://chex.readthedocs.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **JAX 代码的测试与调试工具库：断言、变体测试、调试变换**
 
@@ -11,7 +11,7 @@ DeepMind 维护的 Python 工具库，面向编写 JAX 代码的开发者。提�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # jpowellgz/fight_detection_pose_lstm
 
-⭐ 12 · Python · 推送 2026-10-20 · [GitHub](https://github.com/jpowellgz/fight_detection_pose_lstm) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于姿态估计与 Bi-LSTM 的视频打斗检测研究与训练代码**
 

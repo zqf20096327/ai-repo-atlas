@@ -1,6 +1,6 @@
 # bigd4/PyNEP
 
-⭐ 71 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/bigd4/PyNEP) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **GPUMD 机器学习势 NEP 的 Python 接口，供材料计算使用**
 
@@ -11,7 +11,7 @@ PyNEP 为 GPUMD 中的机器学习势 NEP 提供 Python 接口：提供 ASE calc
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # YuanYeYouTao/Yuki
 
-⭐ 30 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/YuanYeYouTao/Yuki) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自托管的社交型 AI Agent，跨 QQ/Telegram/飞书运行**
 
@@ -11,7 +11,7 @@ Yuki 是一个以 Python 3.12 编写的开源、自行部署的多平台 Agent �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

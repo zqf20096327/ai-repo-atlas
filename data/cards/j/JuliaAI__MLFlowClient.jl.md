@@ -1,6 +1,6 @@
 # JuliaAI/MLFlowClient.jl
 
-⭐ 59 · Julia · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JuliaAI/MLFlowClient.jl) · [官网](https://juliaai.github.io/MLFlowClient.jl/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Julia 语言的 MLflow 客户端：实验追踪与模型管理**
 
@@ -11,7 +11,7 @@ MLflow REST API 的 Julia 客户端库，面向使用 Julia 做机器学习的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

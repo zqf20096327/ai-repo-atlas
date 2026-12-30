@@ -1,6 +1,6 @@
 # skylucky163/ravencat
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/skylucky163/ravencat) · 个人维护 · 中文 README
+⭐ 19 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/skylucky163/ravencat) · 个人维护 · 中文 README
 
 **开源安卓多模型 AI 聊天客户端，支持多人格与群聊**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "skylucky163/ravencat 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
     y-axis "stars" 16 --> 20
     line [17, 19, 19]
 ```
 
-2026-11-30 17 → 2026-12-29 19（+2）
+2026-12-01 17 → 2026-12-30 19（+2）
 
 
 ---

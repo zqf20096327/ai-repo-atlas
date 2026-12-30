@@ -1,6 +1,6 @@
 # matthias-wright/flaxmodels
 
-⭐ 268 · Python · 推送 2026-09-04 · [GitHub](https://github.com/matthias-wright/flaxmodels) · [官网](https://github.com/matthias-wright/flaxmodels) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Jax/Flax 预训练模型集合：GPT2/StyleGAN2/VGG/ResNet 等**
 

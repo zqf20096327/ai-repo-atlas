@@ -1,6 +1,6 @@
 # IbLahlou/SpellX
 
-⭐ 11 · Python · 推送 2026-10-14 · [GitHub](https://github.com/IbLahlou/SpellX) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向拼写纠正任务的端到端 MLOps 教学实践平台**
 

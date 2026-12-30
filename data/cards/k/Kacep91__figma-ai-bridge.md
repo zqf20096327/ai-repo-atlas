@@ -1,6 +1,6 @@
 # Kacep91/figma-ai-bridge
 
-⭐ 17 · JavaScript · MIT · 推送 2026-08-11 · [GitHub](https://github.com/Kacep91/figma-ai-bridge) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-08-11 · [GitHub](https://github.com/Kacep91/figma-ai-bridge) · 个人维护 · 中文 README
 
 **本地 Figma 插件+桥接器：把设计文件导出为 AI 可读的交付包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kacep91/figma-ai-bridge 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-30 18（+1）
 
 
 ---

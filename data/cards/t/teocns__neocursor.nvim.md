@@ -1,6 +1,6 @@
 # teocns/neocursor.nvim
 
-⭐ 82 · Lua · MIT · 推送 2026-12-02 · [GitHub](https://github.com/teocns/neocursor.nvim) · 个人维护
+⭐ 83 · Lua · MIT · 推送 2026-12-02 · [GitHub](https://github.com/teocns/neocursor.nvim) · 个人维护
 
 **Neovim 插件：通过 Cursor 官方后端提供 Tab 补全与跳转**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "teocns/neocursor.nvim 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 80 --> 83
-    line [81, 82, 82]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-30"]
+    y-axis "stars" 80 --> 84
+    line [81, 82, 83]
 ```
 
-2026-11-30 81 → 2026-12-29 82（+1）
+2026-12-01 81 → 2026-12-30 83（+2）
 
 
 ---

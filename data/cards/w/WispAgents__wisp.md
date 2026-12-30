@@ -1,6 +1,6 @@
 # WispAgents/wisp
 
-⭐ 22 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/WispAgents/wisp) · [官网](https://trywisp.dev/) · 个人维护
+⭐ 22 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/WispAgents/wisp) · [官网](https://trywisp.dev/) · 个人维护
 
 **为开发者并行运行与追踪多个编码 agent 的控制室**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "WispAgents/wisp 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-18", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-18", "2026-12-23", "2026-12-30"]
     y-axis "stars" 17 --> 23
     line [18, 19, 20, 21, 22, 22]
 ```
 
-2026-11-30 18 → 2026-12-29 22（+4）
+2026-12-01 18 → 2026-12-30 22（+4）
 
 
 ---

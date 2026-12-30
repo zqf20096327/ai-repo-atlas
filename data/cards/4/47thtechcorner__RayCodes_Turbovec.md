@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_Turbovec
 
-⭐ 11 · Python · 推送 2026-06-10 · [GitHub](https://github.com/47thtechcorner/RayCodes_Turbovec) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **4GB 内存设备可运行的本地文档 RAG 问答系统**
 

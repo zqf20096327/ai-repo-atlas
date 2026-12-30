@@ -1,6 +1,6 @@
 # rockbenben/legend-talk
 
-⭐ 63 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/rockbenben/legend-talk) · [官网](https://talk.newzone.top/) · 个人维护 · 中文 README
+⭐ 64 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/rockbenben/legend-talk) · [官网](https://talk.newzone.top/) · 个人维护 · 中文 README
 
 **与 161 位历史思想家进行多轮 AI 圆桌辩论的本地优先 Web 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rockbenben/legend-talk 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 62 --> 64
-    line [63, 63]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 62 --> 65
+    line [63, 64]
 ```
 
-2026-11-30 63 → 2026-12-29 63（+0）
+2026-12-01 63 → 2026-12-30 64（+1）
 
 
 ---

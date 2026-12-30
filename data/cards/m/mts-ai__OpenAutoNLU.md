@@ -1,6 +1,6 @@
 # mts-ai/OpenAutoNLU
 
-⭐ 57 · Python · NOASSERTION · 推送 2026-06-19 · [GitHub](https://github.com/mts-ai/OpenAutoNLU) · [官网](https://openautonlu.dev) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向从业者与科研的 NLU 模型自动训练流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

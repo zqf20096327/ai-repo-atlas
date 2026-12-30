@@ -1,6 +1,6 @@
 # LakshayD02/FullStack_SaaS_ChatBot_CipherGPT
 
-⭐ 13 · TypeScript · 推送 2026-08-20 · [GitHub](https://github.com/LakshayD02/FullStack_SaaS_ChatBot_CipherGPT) · [官网](https://ciphergpt-lakshay.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **MERN 全栈 SaaS AI 聊天平台，面向开发者与重度用户**
 

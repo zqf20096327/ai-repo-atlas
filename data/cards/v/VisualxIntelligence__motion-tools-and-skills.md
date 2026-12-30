@@ -1,6 +1,6 @@
 # VisualxIntelligence/motion-tools-and-skills
 
-⭐ 39 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/VisualxIntelligence/motion-tools-and-skills) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 AI agent 做动态设计的技能、工具与指南合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

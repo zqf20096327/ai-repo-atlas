@@ -1,6 +1,6 @@
 # Nitmi/blea
 
-⭐ 15 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/Nitmi/blea) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **供 AI agent 安全执行 BLE 诊断与自动化的插件与 CLI 运行时**
 
@@ -11,7 +11,7 @@ BLEA 是一个面向 AI agent 的蓝牙低功耗（BLE）工具集：以 `ble` �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

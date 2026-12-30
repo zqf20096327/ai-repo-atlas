@@ -1,6 +1,6 @@
 # torrentclaw/torrentclaw-skill
 
-⭐ 14 · Shell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/torrentclaw/torrentclaw-skill) · [官网](https://torrentclaw.com/skill) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 AI 编码 agent 用的种子搜索技能：自然语言找片并确认后下载**
 
@@ -11,7 +11,7 @@ TorrentClaw 的官方 agent 技能：在支持 Agent Skills 规范的工具（Cl
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

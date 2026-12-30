@@ -1,6 +1,6 @@
 # THUDM/IndexCache
 
-⭐ 150 · NOASSERTION · 推送 2026-03-14 · [GitHub](https://github.com/THUDM/IndexCache) · [官网](https://huggingface.co/papers/2603.12201) · 组织维护 · 中文 README
+⭐ 149 · NOASSERTION · 推送 2026-03-14 · [GitHub](https://github.com/THUDM/IndexCache) · [官网](https://huggingface.co/papers/2603.12201) · 组织维护 · 中文 README
 
 **给推理引擎的补丁：跨层复用稀疏注意力索引以加速 DSA 推理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "THUDM/IndexCache 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-25", "2026-12-30"]
     y-axis "stars" 147 --> 151
-    line [148, 149, 150, 150]
+    line [148, 149, 150, 149]
 ```
 
-2026-11-30 148 → 2026-12-29 150（+2）
+2026-12-01 148 → 2026-12-30 149（+1）
 
 
 ---

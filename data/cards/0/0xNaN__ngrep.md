@@ -1,6 +1,6 @@
 # 0xNaN/ngrep
 
-⭐ 47 · Rust · 推送 2026-03-22 · [GitHub](https://github.com/0xNaN/ngrep) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用词向量做语义匹配的 grep 扩展 CLI 工具**
 

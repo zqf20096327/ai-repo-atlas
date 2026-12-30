@@ -1,6 +1,6 @@
 # enzoampil/fastquant
 
-⭐ 1,767 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/enzoampil/fastquant) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **量化交易者用 3 行代码回测与优化交易策略**
 
@@ -11,7 +11,7 @@ Python 库，提供股票（Yahoo Finance、菲律宾证交所）与加密货币
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

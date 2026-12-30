@@ -1,6 +1,6 @@
 # Blazity/atlas
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Blazity/atlas) · [官网](https://blazity.com/atlas) · 组织维护
+⭐ 26 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Blazity/atlas) · [官网](https://blazity.com/atlas) · 组织维护
 
 **一条命令为代码仓库生成各编码 agent 共享的文档结构与仓库记忆**
 
@@ -46,12 +46,12 @@ Atlas 是面向编码 agent 的仓库级上下文脚手架：`init` 命令生成
 ```mermaid
 xychart-beta
     title "Blazity/atlas 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-30 26（+0）
 
 
 ---

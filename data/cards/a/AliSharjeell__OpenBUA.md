@@ -1,6 +1,6 @@
 # AliSharjeell/OpenBUA
 
-⭐ 69 · TypeScript · 推送 2026-12-25 · [GitHub](https://github.com/AliSharjeell/OpenBUA) · [官网](www.openbua.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **开源浏览器 AI Agent Chrome 扩展：用已有登录态自动执行网页任务**
 

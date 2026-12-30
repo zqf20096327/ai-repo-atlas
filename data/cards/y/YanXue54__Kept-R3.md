@@ -1,6 +1,6 @@
 # YanXue54/Kept-R3
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/YanXue54/Kept-R3) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/YanXue54/Kept-R3) · 个人维护 · 中文 README
 
 **零依赖 Node.js 本地对话记忆与检索引擎，面向单机应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YanXue54/Kept-R3 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-29 3（+0）
+2026-12-14 3 → 2026-12-30 4（+1）
 
 
 ---

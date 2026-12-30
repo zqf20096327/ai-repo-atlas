@@ -1,6 +1,6 @@
 # JuliaAI/MLJTuning.jl
 
-⭐ 70 · Julia · MIT · 推送 2026-12-10 · [GitHub](https://github.com/JuliaAI/MLJTuning.jl) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MLJ 机器学习框架的超参数优化组件**
 
@@ -11,7 +11,7 @@ MLJTuning 是 Julia MLJ 机器学习平台的超参数优化组件，不面向�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

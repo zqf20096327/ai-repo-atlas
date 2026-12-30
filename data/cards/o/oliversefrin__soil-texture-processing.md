@@ -1,6 +1,6 @@
 # oliversefrin/soil-texture-processing
 
-⭐ 15 · Jupyter Notebook · NOASSERTION · 推送 2026-02-01 · [GitHub](https://github.com/oliversefrin/soil-texture-processing) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从 Sentinel-2 影像生成机器学习训练与分类数据**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

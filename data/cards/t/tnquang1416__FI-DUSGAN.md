@@ -1,6 +1,6 @@
 # tnquang1416/FI-DUSGAN
 
-⭐ 19 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/tnquang1416/FI-DUSGAN) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **视频帧插值论文 FI-DUSGAN 的官方 PyTorch 实现**
 
@@ -11,7 +11,7 @@ Tran 与 Yang 2022 年发表于 Computer Vision and Image Understanding 的论�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

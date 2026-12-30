@@ -1,6 +1,6 @@
 # Runtime-weekly/runtime-tutorials
 
-⭐ 10 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Runtime-weekly/runtime-tutorials) · [官网](https://www.youtube.com/@runtime-weekly) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 RUNTIME 观众提供可本地运行的 LLM 教程示例合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

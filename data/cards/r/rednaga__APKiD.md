@@ -1,6 +1,6 @@
 # rednaga/APKiD
 
-⭐ 2,662 · YARA · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/rednaga/APKiD) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **识别 APK 编译器/加固/混淆工具的静态分析工具**
 
@@ -11,7 +11,7 @@ APKiD 分析 APK/DEX 文件并识别其制作方式：编译器、加壳器、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

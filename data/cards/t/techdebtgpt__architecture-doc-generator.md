@@ -1,6 +1,6 @@
 # techdebtgpt/architecture-doc-generator
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-06-13 · [GitHub](https://github.com/techdebtgpt/architecture-doc-generator) · [官网](https://www.techdebtgpt.com/) · 个人维护
+⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-06-13 · [GitHub](https://github.com/techdebtgpt/architecture-doc-generator) · [官网](https://www.techdebtgpt.com/) · 个人维护
 
 **分析代码库自动生成架构文档的 AI CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "techdebtgpt/architecture-doc-generator 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-30 19（+1）
 
 
 ---

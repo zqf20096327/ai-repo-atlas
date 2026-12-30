@@ -1,6 +1,6 @@
 # snapmeasureai/website
 
-⭐ 22 · HTML · 推送 2026-12-27 · [GitHub](https://github.com/snapmeasureai/website) · [官网](https://snapmeasureai.com/) · 组织维护
+⭐ 22 · HTML · 推送 2026-12-28 · [GitHub](https://github.com/snapmeasureai/website) · [官网](https://snapmeasureai.com/) · 组织维护
 
 **两张照片生成 100+ 人体尺寸与 3D 模型的商业 API**
 
@@ -46,12 +46,12 @@ SnapMeasureAI 提供基于两张普通手机照片的 3D 人体扫描服务：�
 ```mermaid
 xychart-beta
     title "snapmeasureai/website 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-30 22（+0）
 
 
 ---

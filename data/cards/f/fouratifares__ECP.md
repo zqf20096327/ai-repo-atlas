@@ -1,6 +1,6 @@
 # fouratifares/ECP
 
-⭐ 16 · Jupyter Notebook · MIT · 推送 2026-04-23 · [GitHub](https://github.com/fouratifares/ECP) · [官网](https://arxiv.org/abs/2502.04290) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **黑箱函数全局优化算法 ECP 的官方实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

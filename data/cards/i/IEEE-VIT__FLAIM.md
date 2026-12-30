@@ -1,6 +1,6 @@
 # IEEE-VIT/FLAIM
 
-⭐ 12 · Python · 推送 2026-07-07 · [GitHub](https://github.com/IEEE-VIT/FLAIM) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **联邦学习胸部 X 光诊断框架：多医院不共享原始数据协同训练**
 

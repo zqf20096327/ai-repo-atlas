@@ -1,6 +1,6 @@
 # name-ethnicity-classifier/name-ethnicity-classifier
 
-⭐ 33 · Python · AGPL-3.0 · 推送 2026-09-06 · [GitHub](https://github.com/name-ethnicity-classifier/name-ethnicity-classifier) · [官网](https://pypi.org/project/n2e/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于姓名预测族裔的 Python 包与 CLI 工具（n2e）**
 
@@ -11,7 +11,7 @@ name-ethnicity 研究项目提供的 Python 包 n2e，通过分析姓名的语�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

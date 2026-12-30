@@ -1,6 +1,6 @@
 # keyshadougherty70-dev/coregold-reseller-api
 
-⭐ 108 · 推送 2026-10-31 · [GitHub](https://github.com/keyshadougherty70-dev/coregold-reseller-api) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 109 · 推送 2026-10-31 · [GitHub](https://github.com/keyshadougherty70-dev/coregold-reseller-api) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向号商与 API 中继站的批量虚拟发卡服务推广页**
 
@@ -43,12 +43,12 @@ CoreGold 发卡服务的宣传 README，目标用户为海外账号批发商（C
 ```mermaid
 xychart-beta
     title "keyshadougherty70-dev/coregold-reseller-api 星数(近 13 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-30"]
     y-axis "stars" 106 --> 135
-    line [118, 119, 120, 121, 128, 133, 130, 128, 123, 122, 109, 108, 108]
+    line [118, 119, 120, 121, 128, 133, 130, 128, 123, 122, 109, 108, 109]
 ```
 
-2026-11-30 118 → 2026-12-29 108（-10）
+2026-12-01 118 → 2026-12-30 109（-9）
 
 
 ---

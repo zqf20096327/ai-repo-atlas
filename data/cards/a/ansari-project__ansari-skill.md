@@ -1,6 +1,6 @@
 # ansari-project/ansari-skill
 
-⭐ 21 · MIT · 推送 2026-11-24 · [GitHub](https://github.com/ansari-project/ansari-skill) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **伊斯兰知识问答的 Agent 技能：依据古兰经与圣训回答**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

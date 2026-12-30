@@ -1,6 +1,6 @@
 # jasonmassie01/pg_sage
 
-⭐ 17 · Go · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/jasonmassie01/pg_sage) · 个人维护
+⭐ 18 · Go · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/jasonmassie01/pg_sage) · 个人维护
 
 **面向 DBA 的 LLM 驱动 PostgreSQL 监控与优化代理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jasonmassie01/pg_sage 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-30 18（+1）
 
 
 ---

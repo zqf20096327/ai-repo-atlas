@@ -1,6 +1,6 @@
 # JustVugg/tuneforge
 
-⭐ 17 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/JustVugg/tuneforge) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/JustVugg/tuneforge) · 个人维护
 
 **MCP 服务器：让编码 agent 直接生成数据集、微调与评测 LLM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JustVugg/tuneforge 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-30 18（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # JG91/CNNPRE
 
-⭐ 10 · Jupyter Notebook · 推送 2026-01-13 · [GitHub](https://github.com/JG91/CNNPRE) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 CNN 的协议逆向工程方法（消息类型识别）**
 

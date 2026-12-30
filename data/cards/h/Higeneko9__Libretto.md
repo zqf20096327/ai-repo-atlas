@@ -1,6 +1,6 @@
 # Higeneko9/Libretto
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Higeneko9/Libretto) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 ComfyUI 用户提供节点式图像提示词组装与生成管理桌面工具**
 
@@ -11,7 +11,7 @@ Libretto 是面向 ComfyUI 用户的节点式提示词生成工具：把角色�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

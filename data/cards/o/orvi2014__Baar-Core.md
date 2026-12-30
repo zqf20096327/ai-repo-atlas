@@ -1,6 +1,6 @@
 # orvi2014/Baar-Core
 
-⭐ 19 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/orvi2014/Baar-Core) · [官网](https://noburn.dev) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/orvi2014/Baar-Core) · [官网](https://baar.robatdasorvi.com) · 个人维护
 
 **LLM Agent 的本地预算熔断与模型路由库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "orvi2014/Baar-Core 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-30"]
     y-axis "stars" 18 --> 21
     line [20, 19, 19]
 ```
 
-2026-11-30 20 → 2026-12-29 19（-1）
+2026-12-01 20 → 2026-12-30 19（-1）
 
 
 ---

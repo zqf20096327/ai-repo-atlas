@@ -1,6 +1,6 @@
 # jrsimog/pactox
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/jrsimog/pactox) · [官网](https://jrsimog.github.io/pactox/) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/jrsimog/pactox) · [官网](https://jrsimog.github.io/pactox/) · 个人维护
 
 **MCP 服务器合约审计 CLI：破坏性变更、多 LLM 兼容与安全检查**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jrsimog/pactox 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2026-12-29 3（+0）
+2026-12-28 3 → 2026-12-30 3（+0）
 
 
 ---

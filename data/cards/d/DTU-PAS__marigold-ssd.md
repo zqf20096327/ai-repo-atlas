@@ -1,6 +1,6 @@
 # DTU-PAS/marigold-ssd
 
-⭐ 19 · Python · 推送 2026-06-01 · [GitHub](https://github.com/DTU-PAS/marigold-ssd) · [官网](https://dtu-pas.github.io/marigold-ssd/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **单步扩散零样本深度补全的官方实现（CVPRW 2026）**
 

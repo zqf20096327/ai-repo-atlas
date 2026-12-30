@@ -1,6 +1,6 @@
 # nicknisi/fleet
 
-⭐ 43 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/nicknisi/fleet) · 个人维护
+⭐ 43 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/nicknisi/fleet) · 个人维护
 
 **在 tmux 中管理多个 AI agent 会话的终端仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nicknisi/fleet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-30 43 → 2026-12-29 43（+0）
+2026-12-01 43 → 2026-12-30 43（+0）
 
 
 ---

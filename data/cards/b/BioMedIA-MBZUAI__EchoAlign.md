@@ -1,6 +1,6 @@
 # BioMedIA-MBZUAI/EchoAlign
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/BioMedIA-MBZUAI/EchoAlign) · [官网](https://biomedia-mbzuai.github.io/EchoAlign/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **心脏超声影像研究者：视频-报告对齐的超声心动图基础模型及评测代码**
 
@@ -11,7 +11,7 @@ EchoAlign 是在 159 个临床中心 287 万条超声心动图视频/图像上�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

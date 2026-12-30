@@ -1,6 +1,6 @@
 # AIAnytime/Medical-RAG-using-Meditron-7B-LLM
 
-⭐ 63 · HTML · MIT · 推送 2026-12-01 · [GitHub](https://github.com/AIAnytime/Medical-RAG-using-Meditron-7B-LLM) · 个人维护
+⭐ 64 · HTML · MIT · 推送 2026-12-01 · [GitHub](https://github.com/AIAnytime/Medical-RAG-using-Meditron-7B-LLM) · 个人维护
 
 **基于 Meditron-7B 的医疗问答 RAG 应用**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "AIAnytime/Medical-RAG-using-Meditron-7B-LLM 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 61 --> 64
-    line [62, 63, 63]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-30"]
+    y-axis "stars" 61 --> 65
+    line [62, 63, 64]
 ```
 
-2026-12-03 62 → 2026-12-29 63（+1）
+2026-12-03 62 → 2026-12-30 64（+2）
 
 
 ---

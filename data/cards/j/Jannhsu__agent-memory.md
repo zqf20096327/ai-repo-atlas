@@ -1,6 +1,6 @@
 # Jannhsu/agent-memory
 
-⭐ 13 · JavaScript · 推送 2026-03-20 · [GitHub](https://github.com/Jannhsu/agent-memory) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 AI agent 的自动长期记忆插件：纯 markdown 无向量库**
 

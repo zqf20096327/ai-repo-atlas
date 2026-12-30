@@ -1,6 +1,6 @@
 # neuronflow/blob_loss
 
-⭐ 37 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/neuronflow/blob_loss) · [官网](https://arxiv.org/abs/2205.08209) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向分割任务的实例不均衡损失函数示例实现**
 
@@ -11,7 +11,7 @@ blob loss 的示例实现，用于语义分割中提升欠表示（实例不均�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

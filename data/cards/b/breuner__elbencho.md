@@ -1,6 +1,6 @@
 # breuner/elbencho
 
-⭐ 307 · C++ · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/breuner/elbencho) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **分布式存储基准测试工具：测文件/对象/块设备性能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

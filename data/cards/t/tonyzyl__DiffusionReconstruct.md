@@ -1,6 +1,6 @@
 # tonyzyl/DiffusionReconstruct
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-03-22 · [GitHub](https://github.com/tonyzyl/DiffusionReconstruct) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **稀疏观测下全球物理场重建的跨注意力扩散模型代码库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

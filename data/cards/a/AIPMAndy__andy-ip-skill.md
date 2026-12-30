@@ -1,6 +1,6 @@
 # AIPMAndy/andy-ip-skill
 
-⭐ 12 · Shell · MIT · 推送 2026-11-27 · [GitHub](https://github.com/AIPMAndy/andy-ip-skill) · 个人维护 · 中文 README
+⭐ 12 · Shell · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AIPMAndy/andy-ip-skill) · 个人维护 · 中文 README
 
 **面向个人IP打造者的AI内容创作技能工具箱**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AIPMAndy/andy-ip-skill 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-30"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

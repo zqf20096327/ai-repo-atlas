@@ -1,6 +1,6 @@
 # BinaLab/3DAeroRelief
 
-⭐ 11 · Python · 推送 2026-06-30 · [GitHub](https://github.com/BinaLab/3DAeroRelief) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **灾后评估的无人机 3D 点云语义分割基准数据集**
 

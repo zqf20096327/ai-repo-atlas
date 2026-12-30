@@ -46,12 +46,12 @@ Forward Deployed Engineering Bootcamp 的官方课程仓库（Maven 平台 cohor
 ```mermaid
 xychart-beta
     title "hamzafarooq/multi-agent-course 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-27", "2026-12-30"]
     y-axis "stars" 100 --> 103
     line [102, 101, 102, 102]
 ```
 
-2026-12-19 102 → 2026-12-29 102（+0）
+2026-12-19 102 → 2026-12-30 102（+0）
 
 
 ---

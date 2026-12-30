@@ -1,6 +1,6 @@
 # vllm-project/perf-eval
 
-⭐ 21 · Python · 推送 2026-12-24 · [GitHub](https://github.com/vllm-project/perf-eval) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 vLLM 的性能与精度评测编排仓库**
 

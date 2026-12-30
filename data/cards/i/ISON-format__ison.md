@@ -1,6 +1,6 @@
 # ISON-format/ison
 
-⭐ 128 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ISON-format/ison) · [官网](https://www.ison.dev) · 个人维护
+⭐ 129 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ISON-format/ison) · [官网](https://www.ison.dev) · 个人维护
 
 **面向 LLM/Agent 工作流的省 token 数据序列化格式与多语言解析器**
 
@@ -47,12 +47,12 @@ ISON 是一种表格式数据格式：字段名只在块头声明一次，行按
 ```mermaid
 xychart-beta
     title "ISON-format/ison 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
-    y-axis "stars" 126 --> 129
-    line [127, 128, 128]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-30"]
+    y-axis "stars" 126 --> 130
+    line [127, 128, 129]
 ```
 
-2026-11-30 127 → 2026-12-29 128（+1）
+2026-12-01 127 → 2026-12-30 129（+2）
 
 
 ---

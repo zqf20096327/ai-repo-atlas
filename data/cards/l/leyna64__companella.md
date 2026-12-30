@@ -1,6 +1,6 @@
 # leyna64/companella
 
-⭐ 28 · C# · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/leyna64/companella) · [官网](https://erdbee.re) · 个人维护
+⭐ 28 · C# · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/leyna64/companella) · [官网](https://erdbee.re) · 个人维护
 
 **osu!mania 玩家与制谱者的练习与制谱辅助工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "leyna64/companella 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-30"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-30 27 → 2026-12-29 28（+1）
+2026-12-01 27 → 2026-12-30 28（+1）
 
 
 ---

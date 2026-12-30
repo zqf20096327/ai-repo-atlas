@@ -1,6 +1,6 @@
 # Bosnian-frangipanni945/locally-uncensored
 
-⭐ 10 · 推送 2026-10-13 · [GitHub](https://github.com/Bosnian-frangipanni945/locally-uncensored) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地运行文本/图像/视频 AI，无需云端与 API key**
 

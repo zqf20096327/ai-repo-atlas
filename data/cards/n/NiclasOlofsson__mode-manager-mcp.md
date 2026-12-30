@@ -1,6 +1,6 @@
 # NiclasOlofsson/mode-manager-mcp
 
-⭐ 10 · Python · MIT · 推送 2026-01-01 · [GitHub](https://github.com/NiclasOlofsson/mode-manager-mcp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 VS Code Copilot 提供持久记忆与指令管理的 MCP 服务器**
 
@@ -11,7 +11,7 @@ Mode Manager MCP 是一个面向开发者和团队的 MCP 服务器，通过 VS 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

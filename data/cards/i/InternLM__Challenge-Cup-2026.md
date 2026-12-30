@@ -1,6 +1,6 @@
 # InternLM/Challenge-Cup-2026
 
-⭐ 25 · Python · 推送 2026-08-06 · [GitHub](https://github.com/InternLM/Challenge-Cup-2026) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **挑战杯 AI 赛道初赛 baseline：数学推理智能体接口与调试框架**
 

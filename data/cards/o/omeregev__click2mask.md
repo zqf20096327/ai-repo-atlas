@@ -1,6 +1,6 @@
 # omeregev/click2mask
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-01-22 · [GitHub](https://github.com/omeregev/click2mask) · [官网](https://omeregev.github.io/click2mask/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **点击定位的图像局部编辑方法：点击处动态生成掩码加对象**
 
@@ -11,7 +11,7 @@ AAAI 2025 论文 Click2Mask 的官方 PyTorch 实现：给定输入图像、一�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

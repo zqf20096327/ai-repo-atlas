@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hunyuan3D-WorldClaw
 
-⭐ 1,508 · 推送 2026-12-27 · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw) · [官网](https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的交互式 3D 世界生成流水线**
 

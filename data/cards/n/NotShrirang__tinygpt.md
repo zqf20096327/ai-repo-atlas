@@ -1,6 +1,6 @@
 # NotShrirang/tinygpt
 
-⭐ 19 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/NotShrirang/tinygpt) · [官网](https://tinygpt.streamlit.app/) · 个人维护
+⭐ 19 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/NotShrirang/tinygpt) · [官网](https://tinygpt.streamlit.app/) · 个人维护
 
 **教育向轻量 GPT 模型系列，供学习者训练与文本生成**
 
@@ -48,12 +48,12 @@ TinyGPT 是 GPT 架构的教学实现，包含三个模型：51M 的 TinyGPT（T
 ```mermaid
 xychart-beta
     title "NotShrirang/tinygpt 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-30 19（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # CzzzzzzJ/mdldm-knowledge-kit
 
-⭐ 57 · TypeScript · Apache-2.0 · 推送 2026-10-16 · [GitHub](https://github.com/CzzzzzzJ/mdldm-knowledge-kit) · [官网](https://www.mdldm.club) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **创作者独立知识站脚手架：图文/视频、会员订阅与单课购买，由 Coding Agent 搭建**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

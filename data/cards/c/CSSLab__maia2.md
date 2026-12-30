@@ -1,6 +1,6 @@
 # CSSLab/maia2
 
-⭐ 170 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/CSSLab/maia2) · [官网](https://www.maiachess.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **跨 Elo 水平预测人类走棋的统一国际象棋模型**
 
@@ -11,7 +11,7 @@ Maia-2 是一个技能感知的国际象棋模型，输入棋盘局面与对局�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

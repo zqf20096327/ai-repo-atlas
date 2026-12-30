@@ -1,6 +1,6 @@
 # sisaman/GAP
 
-⭐ 50 · Jupyter Notebook · CC0-1.0 · 推送 2026-10-20 · [GitHub](https://github.com/sisaman/GAP) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **论文官方实现：差分隐私图神经网络训练与复现代码**
 
@@ -11,7 +11,7 @@ USENIX Security 2023 论文 GAP（Aggregation Perturbation 差分隐私图神经
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

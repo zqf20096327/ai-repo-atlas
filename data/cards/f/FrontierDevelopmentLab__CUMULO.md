@@ -1,6 +1,6 @@
 # FrontierDevelopmentLab/CUMULO
 
-⭐ 31 · Jupyter Notebook · GPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/FrontierDevelopmentLab/CUMULO) · [官网](https://www.dropbox.com/sh/i3s9q2v2jjyk2it/AACxXnXfMF5wuIqLXqH4NJOra?dl=0) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **全球云分类基准数据集：30 万+ 标注多光谱卫星图像**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

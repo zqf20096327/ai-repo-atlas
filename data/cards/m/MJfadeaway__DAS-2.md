@@ -1,6 +1,6 @@
 # MJfadeaway/DAS-2
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/MJfadeaway/DAS-2) · [官网](https://link.springer.com/article/10.1007/s10915-024-02711-1) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向科研人员：参数化微分方程代理模型的无标注深度自适应采样实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

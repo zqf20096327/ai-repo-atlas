@@ -1,6 +1,6 @@
 # enesakar/sayitbetter
 
-⭐ 30 · JavaScript · 推送 2026-02-06 · [GitHub](https://github.com/enesakar/sayitbetter) · [官网](https://say-it-better.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **调用 ChatGPT 改写选中文本的 Chrome 扩展**
 

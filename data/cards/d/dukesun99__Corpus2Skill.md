@@ -1,6 +1,6 @@
 # dukesun99/Corpus2Skill
 
-⭐ 97 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/dukesun99/Corpus2Skill) · [官网](https://arxiv.org/abs/2604.14572) · 个人维护
+⭐ 98 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/dukesun99/Corpus2Skill) · [官网](https://arxiv.org/abs/2604.14572) · 个人维护
 
 **把文档语料编译为可导航技能树供 LLM agent 查询**
 
@@ -44,12 +44,12 @@ EMNLP 2026 Findings 论文的官方实现：在编译期将 .txt/.md/.json/.json
 ```mermaid
 xychart-beta
     title "dukesun99/Corpus2Skill 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 95 --> 98
-    line [96, 97, 97]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 95 --> 99
+    line [96, 97, 98]
 ```
 
-2026-11-30 96 → 2026-12-29 97（+1）
+2026-12-01 96 → 2026-12-30 98（+2）
 
 
 ---

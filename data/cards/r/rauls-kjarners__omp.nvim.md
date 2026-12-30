@@ -1,6 +1,6 @@
 # rauls-kjarners/omp.nvim
 
-⭐ 28 · Lua · MIT · 推送 2026-12-12 · [GitHub](https://github.com/rauls-kjarners/omp.nvim) · 个人维护
+⭐ 28 · Lua · MIT · 推送 2026-12-28 · [GitHub](https://github.com/rauls-kjarners/omp.nvim) · 个人维护
 
 **让 Oh My Pi 编码 agent 实时感知 Neovim 编辑上下文的桥接插件**
 
@@ -46,12 +46,12 @@ omp.nvim 是连接 Neovim 编辑器与 Oh My Pi (OMP) 编码 agent 的集成桥�
 ```mermaid
 xychart-beta
     title "rauls-kjarners/omp.nvim 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-30 28（+0）
 
 
 ---

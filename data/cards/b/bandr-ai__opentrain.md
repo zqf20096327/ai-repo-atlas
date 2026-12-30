@@ -1,6 +1,6 @@
 # bandr-ai/opentrain
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/bandr-ai/opentrain) · [官网](https://bandr.ai/write-up/opentrain/) · 组织维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/bandr-ai/opentrain) · [官网](https://bandr.ai/write-up/opentrain/) · 组织维护
 
 **用 Agent 为开源模型做后训练：自动找数据、训练并发布**
 
@@ -46,12 +46,12 @@ OpenTrain 是一个后训练 Agent：用户给出改进目标，它读取本地�
 ```mermaid
 xychart-beta
     title "bandr-ai/opentrain 星数(近 6 点)"
-    x-axis ["2026-12-14", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 10 --> 18
-    line [11, 12, 13, 15, 17, 17]
+    x-axis ["2026-12-14", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 9 --> 38
+    line [11, 12, 13, 15, 17, 36]
 ```
 
-2026-12-14 11 → 2026-12-29 17（+6）
+2026-12-14 11 → 2026-12-30 36（+25）
 
 
 ---

@@ -1,6 +1,6 @@
 # wrab12/diff-amp
 
-⭐ 19 · Python · 推送 2026-02-25 · [GitHub](https://github.com/wrab12/diff-amp) · [官网](https://doi.org/10.1093/bib/bbae078) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **抗菌肽设计一体化框架：生成、识别、性质预测与优化**
 

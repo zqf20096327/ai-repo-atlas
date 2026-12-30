@@ -1,6 +1,6 @@
 # drawliin/openclaw-searxng
 
-⭐ 21 · TypeScript · 推送 2026-10-10 · [GitHub](https://github.com/drawliin/openclaw-searxng) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **OpenClaw 插件：将 web_search 工具接到自托管 SearXNG**
 

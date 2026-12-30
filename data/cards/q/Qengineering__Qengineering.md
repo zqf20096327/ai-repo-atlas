@@ -1,6 +1,6 @@
 # Qengineering/Qengineering
 
-⭐ 44 · 推送 2026-07-23 · [GitHub](https://github.com/Qengineering/Qengineering) · [官网](https://qengineering.eu/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **树莓派等边缘设备上的独立 AI 视觉应用合集**
 

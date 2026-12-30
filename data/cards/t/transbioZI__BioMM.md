@@ -1,6 +1,6 @@
 # transbioZI/BioMM
 
-⭐ 14 · HTML · 推送 2026-06-14 · [GitHub](https://github.com/transbioZI/BioMM) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向组学表型预测的生物信息引导两阶段机器学习框架（R 包）**
 

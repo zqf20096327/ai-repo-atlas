@@ -1,6 +1,6 @@
 # SnowWarri0r/lingxi
 
-⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/SnowWarri0r/lingxi) · 个人维护 · 中文 README
+⭐ 22 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/SnowWarri0r/lingxi) · 个人维护 · 中文 README
 
 **面向开发者：构建可定制人设、具备生活模拟与长期记忆的虚拟人格 agent**
 
@@ -47,12 +47,12 @@ Lingxi 是一个可定制人设的虚拟人格 agent，目标为提供接近真�
 ```mermaid
 xychart-beta
     title "SnowWarri0r/lingxi 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22]
 ```
 
-2026-11-30 20 → 2026-12-29 21（+1）
+2026-12-01 20 → 2026-12-30 22（+2）
 
 
 ---

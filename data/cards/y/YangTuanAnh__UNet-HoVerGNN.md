@@ -1,6 +1,6 @@
 # YangTuanAnh/UNet-HoVerGNN
 
-⭐ 18 · Jupyter Notebook · 推送 2026-03-04 · [GitHub](https://github.com/YangTuanAnh/UNet-HoVerGNN) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **病理图像细胞核实例分割与分类框架**
 

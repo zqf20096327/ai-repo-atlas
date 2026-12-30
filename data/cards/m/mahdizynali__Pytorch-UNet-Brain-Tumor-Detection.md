@@ -1,6 +1,6 @@
 # mahdizynali/Pytorch-UNet-Brain-Tumor-Detection
 
-⭐ 12 · Python · 推送 2026-05-14 · [GitHub](https://github.com/mahdizynali/Pytorch-UNet-Brain-Tumor-Detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给研究/学习者的 PyTorch U-Net 脑肿瘤 MRI 分割训练流水线**
 

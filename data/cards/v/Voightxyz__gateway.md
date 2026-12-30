@@ -1,6 +1,6 @@
 # Voightxyz/gateway
 
-⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Voightxyz/gateway) · [官网](https://voight.xyz/) · 组织维护
+⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Voightxyz/gateway) · [官网](https://voight.xyz/) · 组织维护
 
 **给编码 Agent 与应用的 API 格式转换与模型接入网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Voightxyz/gateway 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-18", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-06", "2026-12-18", "2026-12-21", "2026-12-30"]
     y-axis "stars" 5 --> 9
     line [6, 7, 8, 8]
 ```
 
-2026-12-06 6 → 2026-12-29 8（+2）
+2026-12-06 6 → 2026-12-30 8（+2）
 
 
 ---

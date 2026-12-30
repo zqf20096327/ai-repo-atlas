@@ -1,6 +1,6 @@
 # Parad0x-Labs/vool
 
-⭐ 7 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Parad0x-Labs/vool) · [官网](https://vool.dev) · 组织维护
+⭐ 24 · JavaScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Parad0x-Labs/vool) · [官网](https://vool.dev) · 组织维护
 
 **本地优先的个人 agent 运行时：本地模型执行任务并留存记忆**
 
@@ -46,12 +46,12 @@ Parad0x Labs 开发的桌面端个人 agent 应用：连接本地 LLM（通过 O
 ```mermaid
 xychart-beta
     title "Parad0x-Labs/vool 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-25", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 5 --> 16
-    line [15, 6, 7, 7]
+    x-axis ["2026-11-29", "2026-12-25", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 5 --> 25
+    line [15, 6, 7, 24]
 ```
 
-2026-11-28 15 → 2026-12-29 7（-8）
+2026-11-29 15 → 2026-12-30 24（+9）
 
 
 ---

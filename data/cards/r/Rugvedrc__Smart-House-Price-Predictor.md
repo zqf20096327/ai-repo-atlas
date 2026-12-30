@@ -1,6 +1,6 @@
 # Rugvedrc/Smart-House-Price-Predictor
 
-⭐ 16 · HTML · 推送 2026-12-03 · [GitHub](https://github.com/Rugvedrc/Smart-House-Price-Predictor) · [官网](https://smart-house-price-predictor.onrender.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **印度房价预测 Web 应用：XGBoost 预测并用 SHAP 解释**
 

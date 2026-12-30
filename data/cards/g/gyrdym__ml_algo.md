@@ -1,6 +1,6 @@
 # gyrdym/ml_algo
 
-⭐ 197 · Dart · BSD-2-Clause · 推送 2026-12-04 · [GitHub](https://github.com/gyrdym/ml_algo) · [官网](https://gyrdym.github.io/ml_algo/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Dart 开发者提供原生机器学习算法的库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-2-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

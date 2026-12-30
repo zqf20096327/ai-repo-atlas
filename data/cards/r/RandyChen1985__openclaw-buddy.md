@@ -1,6 +1,6 @@
 # RandyChen1985/openclaw-buddy
 
-⭐ 70 · TypeScript · MIT · 推送 2026-06-16 · [GitHub](https://github.com/RandyChen1985/openclaw-buddy) · [官网](https://github.com/RandyChen1985/openclaw-buddy) · 个人维护 · 中文 README
+⭐ 69 · TypeScript · MIT · 推送 2026-06-16 · [GitHub](https://github.com/RandyChen1985/openclaw-buddy) · [官网](https://github.com/RandyChen1985/openclaw-buddy) · 个人维护 · 中文 README
 
 **OpenClaw AI Agent 的 Web 管理台：可视化管理、在线聊天与自愈守护**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "RandyChen1985/openclaw-buddy 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 69 --> 71
-    line [70, 70]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 68 --> 71
+    line [70, 69]
 ```
 
-2026-11-30 70 → 2026-12-29 70（+0）
+2026-12-01 70 → 2026-12-30 69（-1）
 
 
 ---

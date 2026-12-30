@@ -1,6 +1,6 @@
 # rb81/ollama-feed-summarizer
 
-⭐ 16 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/rb81/ollama-feed-summarizer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给阅读者：用本地/任意 LLM 生成 RSS 订阅源文章摘要**
 
@@ -11,7 +11,7 @@ Python CLI 工具，读取 feeds.txt 中的 RSS 订阅源，并发抓取并提�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

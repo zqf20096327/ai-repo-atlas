@@ -1,6 +1,6 @@
 # business-science/modeltime
 
-⭐ 587 · R · NOASSERTION · 推送 2026-01-30 · [GitHub](https://github.com/business-science/modeltime) · [官网](https://business-science.github.io/modeltime/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 语言时间序列预测统一框架：机器学习与经典模型并用**
 
@@ -11,7 +11,7 @@ R 包，为时间序列建模与预测提供统一基础设施：在 tidymodels 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # qdrant/demo-food-discovery
 
-⭐ 52 · JavaScript · 推送 2026-11-19 · [GitHub](https://github.com/qdrant/demo-food-discovery) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 Qdrant 的菜品图片发现搜索演示应用**
 

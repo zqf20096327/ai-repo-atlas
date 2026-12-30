@@ -1,6 +1,6 @@
 # Jauharmuhammed/beyondgpt-ai-saas
 
-⭐ 52 · TypeScript · 推送 2026-09-14 · [GitHub](https://github.com/Jauharmuhammed/beyondgpt-ai-saas) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 OpenAI API 的 ChatGPT 克隆 SaaS 模板，含订阅与流式输出**
 

@@ -1,6 +1,6 @@
 # Prot10/MyTripPlanner
 
-⭐ 13 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Prot10/MyTripPlanner) · [官网](https://prot10.github.io/MyTripPlanner/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管公路旅行规划器：对话式 AI 代理生成真实行程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

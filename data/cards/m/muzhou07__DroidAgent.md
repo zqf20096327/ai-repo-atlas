@@ -1,6 +1,6 @@
 # muzhou07/DroidAgent
 
-⭐ 8 · Kotlin · MIT · 推送 2026-12-19 · [GitHub](https://github.com/muzhou07/DroidAgent) · 个人维护 · 中文 README
+⭐ 9 · Kotlin · MIT · 推送 2026-12-19 · [GitHub](https://github.com/muzhou07/DroidAgent) · 个人维护 · 中文 README
 
 **运行在 Android 手机上的开源 AI Agent 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "muzhou07/DroidAgent 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-12", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8, 8]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 4 --> 10
+    line [5, 6, 7, 8, 9]
 ```
 
-2026-11-30 5 → 2026-12-29 8（+3）
+2026-12-01 5 → 2026-12-30 9（+4）
 
 
 ---

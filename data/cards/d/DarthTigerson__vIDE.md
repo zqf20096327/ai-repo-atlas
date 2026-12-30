@@ -1,6 +1,6 @@
 # DarthTigerson/vIDE
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DarthTigerson/vIDE) · [官网](https://vsuite.tech/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向终端 AI 编码代理的 Electron 桌面 IDE，支持本地模型**
 
@@ -11,7 +11,7 @@ Electron 桌面应用：将 Monaco 编辑器、真实终端与 git 工具（多�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

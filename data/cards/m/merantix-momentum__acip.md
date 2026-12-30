@@ -1,6 +1,6 @@
 # merantix-momentum/acip
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-02-11 · [GitHub](https://github.com/merantix-momentum/acip) · [官网](https://arxiv.org/abs/2502.01717) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LLM 迭代剪枝压缩算法 ACIP 的官方实现**
 
@@ -11,7 +11,7 @@ Merantix Momentum 开发的 ACIP（Adaptive Compression by Iterative Pruning）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

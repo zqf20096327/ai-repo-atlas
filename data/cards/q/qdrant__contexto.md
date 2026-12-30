@@ -1,6 +1,6 @@
 # qdrant/contexto
 
-⭐ 11 · JavaScript · 推送 2026-09-04 · [GitHub](https://github.com/qdrant/contexto) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用词向量求解 contexto.me 游戏的脚本**
 

@@ -1,6 +1,6 @@
 # qdrant/workshop-rag-optimization
 
-⭐ 21 · Jupyter Notebook · 推送 2026-09-02 · [GitHub](https://github.com/qdrant/workshop-rag-optimization) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **RAG 优化工作坊教程：Jupyter 笔记本配 Qdrant 实操**
 

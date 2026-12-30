@@ -1,6 +1,6 @@
 # 1Alcazer/opencode-rune-android
 
-⭐ 3 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/1Alcazer/opencode-rune-android) · [官网](https://github.com/1Alcazer/opencode-rune-android/releases/latest) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/1Alcazer/opencode-rune-android) · [官网](https://github.com/1Alcazer/opencode-rune-android/releases/latest) · 个人维护
 
 **OpenCode 编程代理客户端的 Android ARM64 原生移植**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "1Alcazer/opencode-rune-android 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-29 3（+0）
+2026-12-27 3 → 2026-12-30 3（+0）
 
 
 ---

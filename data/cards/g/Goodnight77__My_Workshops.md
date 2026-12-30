@@ -1,6 +1,6 @@
 # Goodnight77/My_Workshops
 
-⭐ 10 · HTML · 推送 2026-03-28 · [GitHub](https://github.com/Goodnight77/My_Workshops) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **NLP/RAG/GenAI 实战工作坊的教学资料库**
 

@@ -1,6 +1,6 @@
 # una-auxme/ros2smolvla_docker
 
-⭐ 26 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/una-auxme/ros2smolvla_docker) · [官网](https://una-auxme.github.io/en/projects/ros2smolvla/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 UR 协作机器人上运行 LeRobot/SmoLVLA 的 Docker 容器套件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

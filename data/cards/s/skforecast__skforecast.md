@@ -1,6 +1,6 @@
 # skforecast/skforecast
 
-⭐ 1,560 · Python · BSD-3-Clause · 推送 2026-12-27 · [GitHub](https://github.com/skforecast/skforecast) · [官网](https://skforecast.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **时间序列预测 Python 库：统一 API 使用 ML/统计/基础模型**
 
@@ -11,7 +11,7 @@ skforecast 是一个 Python 时间序列预测库，支持任意兼容 scikit-le
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

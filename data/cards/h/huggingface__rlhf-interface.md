@@ -1,6 +1,6 @@
 # huggingface/rlhf-interface
 
-⭐ 36 · Python · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/rlhf-interface) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Amazon Mechanical Turk 的 RLHF 数据收集界面**
 

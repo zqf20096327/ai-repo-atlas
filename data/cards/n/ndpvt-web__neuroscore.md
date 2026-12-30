@@ -1,6 +1,6 @@
 # ndpvt-web/neuroscore
 
-⭐ 10 · Python · 推送 2026-04-04 · [GitHub](https://github.com/ndpvt-web/neuroscore) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 TRIBE v2 预测内容对大脑激活影响的 CLI 与 Python 库**
 

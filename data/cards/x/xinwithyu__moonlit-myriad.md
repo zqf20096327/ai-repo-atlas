@@ -1,6 +1,6 @@
 # xinwithyu/moonlit-myriad
 
-⭐ 88 · Python · 推送 2026-12-11 · [GitHub](https://github.com/xinwithyu/moonlit-myriad) · 个人维护 · 中文 README
+⭐ 90 · Python · 推送 2026-12-11 · [GitHub](https://github.com/xinwithyu/moonlit-myriad) · 个人维护 · 中文 README
 
 **专为 AI 玩家设计的单文件卡牌肉鸽游戏**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xinwithyu/moonlit-myriad 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 85 --> 89
-    line [86, 87, 88, 88]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 85 --> 91
+    line [86, 87, 88, 90]
 ```
 
-2026-11-30 86 → 2026-12-29 88（+2）
+2026-12-01 86 → 2026-12-30 90（+4）
 
 
 ---

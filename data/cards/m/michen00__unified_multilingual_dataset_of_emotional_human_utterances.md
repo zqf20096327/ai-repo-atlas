@@ -1,6 +1,6 @@
 # michen00/unified_multilingual_dataset_of_emotional_human_utterances
 
-⭐ 32 · Jupyter Notebook · NOASSERTION · 推送 2026-01-16 · [GitHub](https://github.com/michen00/unified_multilingual_dataset_of_emotional_human_utterances) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多语言情感语音统一数据集：87,146 条带情感标注的音频**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

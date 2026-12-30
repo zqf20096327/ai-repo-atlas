@@ -1,6 +1,6 @@
 # rlaope/ultraprompt
 
-⭐ 40 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/rlaope/ultraprompt) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/rlaope/ultraprompt) · 个人维护
 
 **给编码 agent 提供蒸馏自前沿模型推理轨迹的策略提示词技能集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rlaope/ultraprompt 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-16", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 36 --> 41
-    line [37, 38, 39, 40, 40]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-16", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 36 --> 42
+    line [37, 38, 39, 40, 41]
 ```
 
-2026-11-30 37 → 2026-12-29 40（+3）
+2026-12-01 37 → 2026-12-30 41（+4）
 
 
 ---

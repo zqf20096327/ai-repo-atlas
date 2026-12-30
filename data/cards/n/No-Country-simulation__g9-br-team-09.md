@@ -1,6 +1,6 @@
 # No-Country-simulation/g9-br-team-09
 
-⭐ 10 · Jupyter Notebook · 推送 2026-08-18 · [GitHub](https://github.com/No-Country-simulation/g9-br-team-09) · [官网](https://energiai.vercel.app) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **全栈能源消费分析 MVP：五项输入输出效率分类与建议**
 

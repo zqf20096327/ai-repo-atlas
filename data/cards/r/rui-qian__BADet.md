@@ -1,6 +1,6 @@
 # rui-qian/BADet
 
-⭐ 28 · Python · 推送 2026-02-05 · [GitHub](https://github.com/rui-qian/BADet) · [官网](https://github.com/rui-qian/BADet) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于点云的边界感知 3D 目标检测研究代码（Pattern Recognition 2022）**
 

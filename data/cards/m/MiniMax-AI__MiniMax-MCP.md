@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-MCP
 
-⭐ 1,623 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/MiniMax-AI/MiniMax-MCP) · [官网](https://www.minimax.io/platform) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **MiniMax 官方 MCP 服务器：为 MCP 客户端接入语音/图像/视频生成 API**
 
@@ -11,7 +11,7 @@ MiniMax 官方的 Model Context Protocol 服务器，让 Claude Desktop、Cursor
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

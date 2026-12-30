@@ -1,6 +1,6 @@
 # YKeanoe/AIpacman
 
-⭐ 22 · Python · 推送 2026-11-12 · [GitHub](https://github.com/YKeanoe/AIpacman) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **UC Berkeley Pacman 课程项目：实现搜索与强化学习算法**
 

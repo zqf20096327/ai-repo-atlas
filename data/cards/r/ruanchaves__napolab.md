@@ -1,6 +1,6 @@
 # ruanchaves/napolab
 
-⭐ 71 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ruanchaves/napolab) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **葡萄牙语 LLM 评测数据集集合与排行榜**
 
@@ -11,7 +11,7 @@ Napolab 汇总多个葡萄牙语数据集（ASSIN、HateBR、FaQUAD-NLI 等 7 �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

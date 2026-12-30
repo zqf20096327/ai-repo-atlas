@@ -1,6 +1,6 @@
 # ai-swiss/base
 
-⭐ 74 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ai-swiss/base) · [官网](https://a-i.swiss/en/base) · 组织维护
+⭐ 75 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ai-swiss/base) · [官网](https://a-i.swiss/en/base) · 组织维护
 
 **让个人与团队在 Markdown 中自有、验证并传承与 AI 协作的方法知识**
 
@@ -46,12 +46,12 @@ BASE 是一个开放框架与标准提案：用户以自有 UTF-8 Markdown 文�
 ```mermaid
 xychart-beta
     title "ai-swiss/base 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 65 --> 75
-    line [66, 67, 68, 72, 73, 74, 74]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 65 --> 76
+    line [66, 67, 68, 72, 73, 74, 75]
 ```
 
-2026-11-30 66 → 2026-12-29 74（+8）
+2026-12-01 66 → 2026-12-30 75（+9）
 
 
 ---

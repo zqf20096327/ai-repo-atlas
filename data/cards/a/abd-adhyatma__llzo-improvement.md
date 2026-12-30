@@ -1,6 +1,6 @@
 # abd-adhyatma/llzo-improvement
 
-⭐ 10 · Jupyter Notebook · 推送 2026-06-02 · [GitHub](https://github.com/abd-adhyatma/llzo-improvement) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用机器学习分类掺杂 LLZO 固态电解质离子电导率的研究工具**
 

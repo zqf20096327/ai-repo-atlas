@@ -1,6 +1,6 @@
 # FriedSushi87/mr-handy
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/FriedSushi87/mr-handy) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/FriedSushi87/mr-handy) · 个人维护
 
 **Windows 桌面 AI 语音/视觉管家：语音对话、PC 控制与后台 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FriedSushi87/mr-handy 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-30"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
 ```
 
-2026-12-21 3 → 2026-12-29 3（+0）
+2026-12-21 3 → 2026-12-30 6（+3）
 
 
 ---

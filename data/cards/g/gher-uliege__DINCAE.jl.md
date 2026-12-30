@@ -1,6 +1,6 @@
 # gher-uliege/DINCAE.jl
 
-⭐ 41 · Julia · GPL-3.0 · 推送 2026-01-27 · [GitHub](https://github.com/gher-uliege/DINCAE.jl) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **重建卫星观测缺失数据的卷积自编码器神经网络（Julia 版）**
 
@@ -11,7 +11,7 @@ DINCAE.jl 是用 Julia 实现的数据插值卷积自编码器，用于重建卫
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

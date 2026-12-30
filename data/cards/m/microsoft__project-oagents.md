@@ -1,6 +1,6 @@
 # microsoft/project-oagents
 
-⭐ 314 · C# · CC-BY-4.0 · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/project-oagents) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **构建事件驱动 AI Agent 的 .NET 框架**
 
@@ -11,7 +11,7 @@ Microsoft 维护的实验性 .NET 框架，基于 Semantic Kernel 与 Orleans �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

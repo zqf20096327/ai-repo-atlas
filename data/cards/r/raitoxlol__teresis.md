@@ -1,6 +1,6 @@
 # raitoxlol/teresis
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/raitoxlol/teresis) · [官网](https://www.raitox.tech/teresis) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/raitoxlol/teresis) · [官网](https://www.raitox.tech/teresis) · 个人维护
 
 **给 AI agent 提供共享本地长期记忆的 MCP 服务器**
 
@@ -46,12 +46,12 @@ Teresis 将多个 AI agent（Claude Code、Codex、Cursor、Hermes 等）的记�
 ```mermaid
 xychart-beta
     title "raitoxlol/teresis 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 2 --> 11
-    line [3, 9, 10, 10]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 2 --> 12
+    line [3, 9, 10, 11]
 ```
 
-2026-12-09 3 → 2026-12-29 10（+7）
+2026-12-09 3 → 2026-12-30 11（+8）
 
 
 ---

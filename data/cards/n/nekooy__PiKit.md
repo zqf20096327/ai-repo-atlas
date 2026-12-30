@@ -1,6 +1,6 @@
 # nekooy/PiKit
 
-⭐ 13 · Kotlin · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/nekooy/PiKit) · 个人维护 · 中文 README
+⭐ 13 · Kotlin · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/nekooy/PiKit) · 个人维护 · 中文 README
 
 **在安卓手机上运行 pi 编码 Agent 的原生应用**
 
@@ -46,12 +46,12 @@ PiKit 将 pi 编码 Agent 打包进安卓 APK：Termux 环境、Node.js 与 pi C
 ```mermaid
 xychart-beta
     title "nekooy/PiKit 星数(近 7 点)"
-    x-axis ["2026-10-18", "2026-11-02", "2026-11-06", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-10-18", "2026-11-02", "2026-11-06", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-30"]
     y-axis "stars" 3 --> 14
     line [4, 5, 4, 10, 12, 13, 13]
 ```
 
-2026-10-18 4 → 2026-12-29 13（+9）
+2026-10-18 4 → 2026-12-30 13（+9）
 
 
 ---

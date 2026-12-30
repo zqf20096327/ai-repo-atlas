@@ -1,6 +1,6 @@
 # 0xTaoZ/brain-recall
 
-⭐ 39 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/0xTaoZ/brain-recall) · 个人维护 · 中文 README
+⭐ 40 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/0xTaoZ/brain-recall) · 个人维护 · 中文 README
 
 **为编码代理提供本地共享记忆：检索历史会话原文代替重载**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "0xTaoZ/brain-recall 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 10 --> 41
-    line [12, 37, 39, 39]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-30"]
+    y-axis "stars" 10 --> 42
+    line [12, 37, 39, 40]
 ```
 
-2026-12-06 12 → 2026-12-29 39（+27）
+2026-12-06 12 → 2026-12-30 40（+28）
 
 
 ---

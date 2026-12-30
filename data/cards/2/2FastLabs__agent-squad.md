@@ -1,6 +1,6 @@
 # 2FastLabs/agent-squad
 
-⭐ 7,824 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/2FastLabs/agent-squad) · [官网](https://2fastlabs.github.io/agent-squad/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多 AI agent 编排框架：路由查询至专属 agent 并维护上下文**
 
@@ -11,7 +11,7 @@ Agent Squad 是一个多 agent 编排开源框架，提供 Python、TypeScript �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

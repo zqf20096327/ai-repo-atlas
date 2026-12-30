@@ -1,6 +1,6 @@
 # yaohui325/codex-bridge
 
-⭐ 48 · Shell · MIT · 推送 2026-08-11 · [GitHub](https://github.com/yaohui325/codex-bridge) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把 Claude Code 桥接到 Codex CLI 的 skill：外化上下文并机械校验响应**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

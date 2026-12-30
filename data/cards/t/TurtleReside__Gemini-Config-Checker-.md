@@ -1,6 +1,6 @@
 # TurtleReside/Gemini-Config-Checker-
 
-⭐ 251 · Go · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/TurtleReside/Gemini-Config-Checker-) · 个人维护
+⭐ 252 · Go · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/TurtleReside/Gemini-Config-Checker-) · 个人维护
 
 **扫描代理配置能否真正进入 Google AI Studio 与 Gemini 的桌面/移动工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TurtleReside/Gemini-Config-Checker- 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-24", "2026-12-30"]
     y-axis "stars" 250 --> 254
-    line [253, 252, 251, 251]
+    line [253, 252, 251, 252]
 ```
 
-2026-11-30 253 → 2026-12-29 251（-2）
+2026-12-01 253 → 2026-12-30 252（-1）
 
 
 ---

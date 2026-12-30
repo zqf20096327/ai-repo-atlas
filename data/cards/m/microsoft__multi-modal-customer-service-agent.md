@@ -1,6 +1,6 @@
 # microsoft/multi-modal-customer-service-agent
 
-⭐ 79 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/microsoft/multi-modal-customer-service-agent) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 Azure 的多模态实时客服 agent 解决方案加速器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

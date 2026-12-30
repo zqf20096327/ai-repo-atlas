@@ -1,6 +1,6 @@
 # agarwalvishal/claude-chat-exporter
 
-⭐ 773 · JavaScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/agarwalvishal/claude-chat-exporter) · [官网](https://agarwalvishal.github.io/claude-chat-exporter/) · 个人维护
+⭐ 777 · JavaScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/agarwalvishal/claude-chat-exporter) · [官网](https://agarwalvishal.github.io/claude-chat-exporter/) · 个人维护
 
 **浏览器端一键导出 Claude.ai 对话为 Markdown 的书签工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agarwalvishal/claude-chat-exporter 星数(近 14 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 757 --> 774
-    line [758, 759, 762, 763, 765, 766, 767, 768, 769, 770, 771, 772, 773, 773]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 757 --> 778
+    line [758, 759, 762, 763, 765, 766, 767, 768, 769, 770, 771, 772, 773, 777]
 ```
 
-2026-11-30 758 → 2026-12-29 773（+15）
+2026-12-01 758 → 2026-12-30 777（+19）
 
 
 ---

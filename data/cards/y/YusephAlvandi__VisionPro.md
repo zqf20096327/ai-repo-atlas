@@ -1,6 +1,6 @@
 # YusephAlvandi/VisionPro
 
-⭐ 15 · Python · 推送 2026-06-22 · [GitHub](https://github.com/YusephAlvandi/VisionPro) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **离线 YOLOv8m 物体检测与人脸计数桌面工具**
 

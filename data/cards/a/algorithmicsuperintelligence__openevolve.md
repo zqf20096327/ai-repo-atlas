@@ -1,6 +1,6 @@
 # algorithmicsuperintelligence/openevolve
 
-⭐ 8,137 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/algorithmicsuperintelligence/openevolve) · [官网](https://pypi.org/project/openevolve/) · 组织维护
+⭐ 8,155 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/algorithmicsuperintelligence/openevolve) · [官网](https://pypi.org/project/openevolve/) · 组织维护
 
 **AlphaEvolve 开源实现：用 LLM 进化搜索发现并优化可评分的算法**
 
@@ -47,12 +47,12 @@ OpenEvolve 是 DeepMind AlphaEvolve 的开源实现：LLM 变异程序，配合 
 ```mermaid
 xychart-beta
     title "algorithmicsuperintelligence/openevolve 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 8120 --> 8138
-    line [8121, 8134, 8137, 8137]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 8118 --> 8158
+    line [8121, 8134, 8137, 8155]
 ```
 
-2026-12-26 8,121 → 2026-12-29 8,137（+16）
+2026-12-26 8,121 → 2026-12-30 8,155（+34）
 
 
 ---

@@ -1,6 +1,6 @@
 # statuser-cloud/mcp
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/statuser-cloud/mcp) · [官网](https://statuser.cloud) · 组织维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/statuser-cloud/mcp) · [官网](https://statuser.cloud) · 组织维护
 
 **Statuser 监控服务的 MCP 服务器：让 AI 客户端直接管理账号**
 
@@ -46,12 +46,12 @@ Statuser（服务监控/状态页平台）的官方 MCP 服务器，将 Statuser
 ```mermaid
 xychart-beta
     title "statuser-cloud/mcp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-30 24（+0）
 
 
 ---

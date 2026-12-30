@@ -1,6 +1,6 @@
 # InternLM/JanusCoder
 
-⭐ 81 · Jupyter Notebook · Apache-2.0 · 推送 2026-05-09 · [GitHub](https://github.com/InternLM/JanusCoder) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **开源模型套件：统一视觉-程序接口处理多模态代码任务**
 
@@ -11,7 +11,7 @@ ICLR 2026 论文的公开实现，包含 JanusCoder（文本侧，基于 Qwen3-8
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

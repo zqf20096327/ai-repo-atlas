@@ -1,6 +1,6 @@
 # alaintural/synctile-h3
 
-⭐ 32 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/alaintural/synctile-h3) · [官网](https://pixedi.com/lab/minimax-h3-4k-synctile) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 节点：将 MiniMax H3 视频分块精修升格至 1080p/2K/4K**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

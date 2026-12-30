@@ -1,6 +1,6 @@
 # astro-informatics/harmonic
 
-⭐ 92 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/astro-informatics/harmonic) · [官网](https://astro-informatics.github.io/harmonic/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给科研/统计用户：机器学习辅助的贝叶斯证据（边际似然）估计库**
 
@@ -11,7 +11,7 @@ Python 实现的 learned harmonic mean estimator（McEwen et al. 2021），用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | GPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

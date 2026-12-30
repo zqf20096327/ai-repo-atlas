@@ -1,6 +1,6 @@
 # ostad-ai/Machine-Learning
 
-⭐ 33 · Jupyter Notebook · 推送 2026-07-03 · [GitHub](https://github.com/ostad-ai/Machine-Learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习与数据科学的 Python 教学笔记本合集（39 篇）**
 

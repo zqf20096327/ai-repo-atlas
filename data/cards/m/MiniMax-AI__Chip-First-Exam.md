@@ -1,6 +1,6 @@
 # MiniMax-AI/Chip-First-Exam
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/MiniMax-AI/Chip-First-Exam) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 AI Agent 的芯片工程设计全流程基准系列**
 
@@ -11,7 +11,7 @@ Chip First Exam 是一系列由从业者构建、经 EDA 验证的基准，覆�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

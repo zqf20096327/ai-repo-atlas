@@ -1,6 +1,6 @@
 # Rover1218/nova-1b
 
-⭐ 75 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Rover1218/nova-1b) · [官网](https://huggingface.co/Anindya121/Llama-Nova-1B-Chat) · 个人维护
+⭐ 93 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Rover1218/nova-1b) · [官网](https://huggingface.co/Anindya121/Llama-Nova-1B-Chat) · 个人维护
 
 **个人从零训练的 1B 代码+对话模型，附全部训练代码与过程记录**
 
@@ -46,12 +46,12 @@ Nova 是一个 0.97B 参数的 Llama 风格代码与英文对话模型，从 tok
 ```mermaid
 xychart-beta
     title "Rover1218/nova-1b 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 0 --> 82
-    line [3, 5, 52, 75, 75]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 0 --> 102
+    line [3, 5, 52, 75, 93]
 ```
 
-2026-12-25 3 → 2026-12-29 75（+72）
+2026-12-25 3 → 2026-12-30 93（+90）
 
 
 ---

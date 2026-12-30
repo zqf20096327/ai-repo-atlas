@@ -1,6 +1,6 @@
 # GiacomoSaccaggi/giacomosaccaggi.github.io
 
-⭐ 11 · HTML · 推送 2026-12-04 · [GitHub](https://github.com/GiacomoSaccaggi/giacomosaccaggi.github.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人数据科学作品集与博客站点**
 

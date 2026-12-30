@@ -1,6 +1,6 @@
 # isdou/colab-studio
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/isdou/colab-studio) · [官网](https://colab.isdou.dev/) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/isdou/colab-studio) · [官网](https://colab.isdou.dev/) · 个人维护 · 中文 README
 
 **macOS 桌面端 Google Colab 图形化工作台：零代码运行 18 个 AI 任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "isdou/colab-studio 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-18 3 → 2026-12-29 3（+0）
+2026-12-18 3 → 2026-12-30 3（+0）
 
 
 ---

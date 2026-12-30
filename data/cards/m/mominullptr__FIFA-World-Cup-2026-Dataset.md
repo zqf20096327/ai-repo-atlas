@@ -1,6 +1,6 @@
 # mominullptr/FIFA-World-Cup-2026-Dataset
 
-⭐ 76 · Python · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/mominullptr/FIFA-World-Cup-2026-Dataset) · [官网](https://mominullptr.github.io/FIFA-World-Cup-2026-Dataset/) · 个人维护
+⭐ 77 · Python · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/mominullptr/FIFA-World-Cup-2026-Dataset) · [官网](https://mominullptr.github.io/FIFA-World-Cup-2026-Dataset/) · 个人维护
 
 **2026 世界杯全量关系型数据集：供分析与建模使用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mominullptr/FIFA-World-Cup-2026-Dataset 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 74 --> 77
-    line [75, 76, 76]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 74 --> 78
+    line [75, 76, 77]
 ```
 
-2026-11-30 75 → 2026-12-29 76（+1）
+2026-12-01 75 → 2026-12-30 77（+2）
 
 
 ---

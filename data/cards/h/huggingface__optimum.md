@@ -1,6 +1,6 @@
 # huggingface/optimum
 
-⭐ 3,560 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/huggingface/optimum) · [官网](https://huggingface.co/docs/optimum/main/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **加速 Transformers 等模型推理与训练的硬件优化工具库**
 
@@ -11,7 +11,7 @@ Hugging Face 维护的 Transformers、Diffusers、TIMM 与 Sentence-Transformers
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # gdsfactory/sax
 
-⭐ 143 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/gdsfactory/sax) · [官网](https://gdsfactory.github.io/sax/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 JAX 的 S 参数频域光子集成电路仿真与优化库**
 
@@ -11,7 +11,7 @@ SAX 是构建在 JAX 之上的散射参数（S-parameter）电路仿真器与优
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

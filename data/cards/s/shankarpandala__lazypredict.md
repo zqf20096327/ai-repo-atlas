@@ -1,6 +1,6 @@
 # shankarpandala/lazypredict
 
-⭐ 3,358 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/shankarpandala/lazypredict) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为数据科学者批量跑数十个模型并汇总指标的 AutoML 库**
 
@@ -11,7 +11,7 @@ Python 库，一次调用即可批量训练 40+ 机器学习模型并输出排�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # emonney/QuickApp
 
-⭐ 1,352 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/emonney/QuickApp) · [官网](https://www.ebenmonney.com/quickapp) · 个人维护
+⭐ 1,352 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/emonney/QuickApp) · [官网](https://www.ebenmonney.com/quickapp) · 个人维护
 
 **给开发者提供可被 AI 工具安全扩展的全栈项目基础架构**
 
@@ -46,12 +46,12 @@ Angular 22 + ASP.NET Core 10 的全栈项目模板，预置 OpenIddict/OAuth2 JW
 ```mermaid
 xychart-beta
     title "emonney/QuickApp 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-30"]
     y-axis "stars" 1351 --> 1354
     line [1353, 1352, 1352]
 ```
 
-2026-11-30 1,353 → 2026-12-29 1,352（-1）
+2026-12-01 1,353 → 2026-12-30 1,352（-1）
 
 
 ---

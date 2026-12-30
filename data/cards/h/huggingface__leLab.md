@@ -1,6 +1,6 @@
 # huggingface/leLab
 
-⭐ 218 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/huggingface/leLab) · [官网](https://huggingface.co/spaces/lerobot/LeLab) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LeRobot 机器人学习工作流的官方 Web 图形界面**
 
@@ -11,7 +11,7 @@ Hugging Face LeRobot 团队维护的 Web 应用，把机械臂机器人学习全
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

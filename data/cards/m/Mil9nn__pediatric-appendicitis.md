@@ -1,6 +1,6 @@
 # Mil9nn/pediatric-appendicitis
 
-⭐ 18 · Jupyter Notebook · 推送 2026-11-11 · [GitHub](https://github.com/Mil9nn/pediatric-appendicitis) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用机器学习预测儿童阑尾炎的教学科研项目，含 Streamlit 应用**
 

@@ -1,6 +1,6 @@
 # cozymantis/human-parser-comfyui-node
 
-⭐ 140 · Python · GPL-3.0 · 推送 2026-04-13 · [GitHub](https://github.com/cozymantis/human-parser-comfyui-node) · [官网](https://cozymantis.gumroad.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ComfyUI 人体解析节点：为身体部位与服装生成分割掩码**
 
@@ -11,7 +11,7 @@ CozyMantis 开发的 ComfyUI 自定义节点集，基于 Self-Correction for Hum
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

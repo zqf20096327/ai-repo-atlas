@@ -1,6 +1,6 @@
 # etalab-ia/OpenGateLLM
 
-⭐ 224 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/etalab-ia/OpenGateLLM) · 组织维护
+⭐ 225 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/etalab-ia/OpenGateLLM) · 组织维护
 
 **面向自托管 LLM 的统一 API 网关：集中接入、安全与治理**
 
@@ -45,12 +45,12 @@ OpenGateLLM 是一个开源的生成式 AI API 网关，定位为面向组织的
 ```mermaid
 xychart-beta
     title "etalab-ia/OpenGateLLM 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 222 --> 225
-    line [223, 224, 224]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
+    y-axis "stars" 222 --> 226
+    line [223, 224, 225]
 ```
 
-2026-11-30 223 → 2026-12-29 224（+1）
+2026-12-01 223 → 2026-12-30 225（+2）
 
 
 ---

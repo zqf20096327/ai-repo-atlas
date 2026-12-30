@@ -1,6 +1,6 @@
 # Carl-McBride-Ellis/TOBoML
 
-⭐ 63 · 推送 2026-08-18 · [GitHub](https://github.com/Carl-McBride-Ellis/TOBoML) · [官网](https://carl-mcbride-ellis.github.io/TOBoML/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习免费电子书（238页，含代码与实践资源链接）**
 

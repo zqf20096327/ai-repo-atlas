@@ -1,6 +1,6 @@
 # openpol-world/openpol
 
-⭐ 7 · JavaScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/openpol-world/openpol) · [官网](https://openpol-world.github.io/openpol/) · 组织维护
+⭐ 10 · JavaScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/openpol-world/openpol) · [官网](https://openpol-world.github.io/openpol/) · 组织维护
 
 **面向网络攻击受害者的社区共治 AI 项目（原型阶段）**
 
@@ -45,12 +45,12 @@ OpenPOL 是一个开放社区项目，目标是构建一个属于公众的 AI，
 ```mermaid
 xychart-beta
     title "openpol-world/openpol 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 8
-    line [4, 7, 7]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 11
+    line [4, 7, 10]
 ```
 
-2026-12-27 4 → 2026-12-29 7（+3）
+2026-12-27 4 → 2026-12-30 10（+6）
 
 
 ---

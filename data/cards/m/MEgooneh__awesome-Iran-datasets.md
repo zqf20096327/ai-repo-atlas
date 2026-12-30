@@ -1,6 +1,6 @@
 # MEgooneh/awesome-Iran-datasets
 
-⭐ 185 · 推送 2026-12-23 · [GitHub](https://github.com/MEgooneh/awesome-Iran-datasets) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **伊朗/波斯语数据集策展清单，按 17 个类别组织链接**
 

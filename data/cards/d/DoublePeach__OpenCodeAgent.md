@@ -1,6 +1,6 @@
 # DoublePeach/OpenCodeAgent
 
-⭐ 11 · TypeScript · 推送 2026-04-03 · [GitHub](https://github.com/DoublePeach/OpenCodeAgent) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **开源终端 AI 编程助手 CLI，可接多厂商模型与本地部署**
 

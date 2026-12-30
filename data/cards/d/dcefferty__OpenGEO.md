@@ -1,6 +1,6 @@
 # dcefferty/OpenGEO
 
-⭐ 97 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/dcefferty/OpenGEO) · [官网](https://dcefferty.github.io/OpenGEO/) · 个人维护
+⭐ 173 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/dcefferty/OpenGEO) · [官网](https://dcefferty.github.io/OpenGEO/) · 个人维护
 
 **检验页面改动能否提升 AI 答案引用率的可复现因果基准**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dcefferty/OpenGEO 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 52 --> 101
-    line [56, 69, 97, 97]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 45 --> 184
+    line [56, 69, 97, 173]
 ```
 
-2026-12-26 56 → 2026-12-29 97（+41）
+2026-12-26 56 → 2026-12-30 173（+117）
 
 
 ---

@@ -1,6 +1,6 @@
 # binkljinokef/twenty
 
-⭐ 152 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/binkljinokef/twenty) · [官网](https://binkljinokef.github.io/twenty/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 AI 场景的开源自托管 CRM 工作区**
 
@@ -11,7 +11,7 @@ Twenty 是一个可自托管的开源 CRM，README 自述面向营收与客户�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

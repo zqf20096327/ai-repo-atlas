@@ -1,6 +1,6 @@
 # sniklaus/sepconv-slomo
 
-⭐ 1,018 · Python · 推送 2026-11-29 · [GitHub](https://github.com/sniklaus/sepconv-slomo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 PyTorch 实现基于自适应可分离卷积的视频插帧**
 

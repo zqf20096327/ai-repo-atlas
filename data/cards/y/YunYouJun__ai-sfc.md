@@ -1,6 +1,6 @@
 # YunYouJun/ai-sfc
 
-⭐ 301 · TypeScript · MPL-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/YunYouJun/ai-sfc) · [官网](https://ai-sfc.yunyoujun.cn) · 个人维护 · 中文 README
+⭐ 301 · TypeScript · MPL-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/YunYouJun/ai-sfc) · [官网](https://ai-sfc.yunyoujun.cn) · 个人维护 · 中文 README
 
 **AI 生成春联的 Web 应用，支持登录计费与浏览器直连**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YunYouJun/ai-sfc 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
     y-axis "stars" 299 --> 302
     line [300, 301, 301]
 ```
 
-2026-11-30 300 → 2026-12-29 301（+1）
+2026-12-01 300 → 2026-12-30 301（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # carloscinelli/dml.sensemakr
 
-⭐ 20 · R · 推送 2026-10-23 · [GitHub](https://github.com/carloscinelli/dml.sensemakr) · [官网](http://carloscinelli.com/dml.sensemakr/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 包：因果机器学习估计的敏感性分析工具套件**
 

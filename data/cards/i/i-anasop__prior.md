@@ -1,6 +1,6 @@
 # i-anasop/prior
 
-⭐ 5 · Jupyter Notebook · MIT · 推送 2026-12-27 · [GitHub](https://github.com/i-anasop/prior) · [官网](https://i-anasop.github.io/prior/) · 组织维护
+⭐ 6 · Jupyter Notebook · MIT · 推送 2026-12-27 · [GitHub](https://github.com/i-anasop/prior) · [官网](https://i-anasop.github.io/prior/) · 组织维护
 
 **可解释学生流失概率估算器：贝叶斯模型+浏览器端问答应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "i-anasop/prior 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-29"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-19", "2026-12-30"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-19 5 → 2026-12-29 5（+0）
+2026-12-19 5 → 2026-12-30 6（+1）
 
 
 ---

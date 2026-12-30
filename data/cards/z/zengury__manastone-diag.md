@@ -1,6 +1,6 @@
 # zengury/manastone-diag
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-07-03 · [GitHub](https://github.com/zengury/manastone-diag) · [官网](https://pypi.org/project/manastone-diag/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **人形机器人离线日志故障诊断助手，LLM agent 三轮复核出报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

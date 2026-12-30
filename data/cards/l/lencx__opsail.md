@@ -1,6 +1,6 @@
 # lencx/opsail
 
-⭐ 67 · Rust · Apache-2.0 · 推送 2026-08-21 · [GitHub](https://github.com/lencx/opsail) · 个人维护 · 中文 README
+⭐ 68 · Rust · Apache-2.0 · 推送 2026-08-21 · [GitHub](https://github.com/lencx/opsail) · 个人维护 · 中文 README
 
 **给软件 agent 用的 Rust 原生工具集：网页读取与 Codex 界面改造**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lencx/opsail 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-30"]
     y-axis "stars" 65 --> 69
-    line [66, 67, 68, 67, 67]
+    line [66, 67, 68, 67, 68]
 ```
 
-2026-11-30 66 → 2026-12-29 67（+1）
+2026-12-01 66 → 2026-12-30 68（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # romainvo/efficient-unrolling
 
-⭐ 13 · Jupyter Notebook · 推送 2026-06-23 · [GitHub](https://github.com/romainvo/efficient-unrolling) · [官网](https://romainvo.github.io/efficient-unrolling/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向科研者的3D大规模逆问题展开网络训练与重建代码**
 

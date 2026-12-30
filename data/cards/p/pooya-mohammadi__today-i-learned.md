@@ -1,6 +1,6 @@
 # pooya-mohammadi/today-i-learned
 
-⭐ 24 · 推送 2026-07-31 · [GitHub](https://github.com/pooya-mohammadi/today-i-learned) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人学习笔记仓库：Python/深度学习/Docker/Git/Linux 等 Q&A**
 

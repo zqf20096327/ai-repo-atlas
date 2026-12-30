@@ -1,6 +1,6 @@
 # Mininglamp-OSS/octo-adapters
 
-⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Mininglamp-OSS/octo-adapters) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **OCTO 职场的第三方适配器集合：桥接 IM 平台、AI 通道与外部服务**
 
@@ -11,7 +11,7 @@ Mininglamp-OSS 维护的 OCTO 第三方集成仓库：提供独立启停的自�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

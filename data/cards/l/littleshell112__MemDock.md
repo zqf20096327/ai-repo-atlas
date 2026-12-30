@@ -1,6 +1,6 @@
 # littleshell112/MemDock
 
-⭐ 29 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/littleshell112/MemDock) · [官网](https://pypi.org/project/memdock/) · 个人维护 · 中文 README
+⭐ 51 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/littleshell112/MemDock) · [官网](https://pypi.org/project/memdock/) · 个人维护 · 中文 README
 
 **给 AI 编码客户端提供本地 Markdown 记忆的 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "littleshell112/MemDock 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 31
-    line [5, 7, 22, 29, 29]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 1 --> 55
+    line [5, 7, 22, 29, 51]
 ```
 
-2026-12-25 5 → 2026-12-29 29（+24）
+2026-12-25 5 → 2026-12-30 51（+46）
 
 
 ---

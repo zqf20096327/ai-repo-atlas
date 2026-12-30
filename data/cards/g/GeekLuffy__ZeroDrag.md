@@ -1,6 +1,6 @@
 # GeekLuffy/ZeroDrag
 
-⭐ 47 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/GeekLuffy/ZeroDrag) · [官网](https://zerodrag.pro) · 个人维护
+⭐ 55 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/GeekLuffy/ZeroDrag) · [官网](https://zerodrag.pro) · 个人维护
 
 **给 Windows/Linux 用户的语音与桌面操作 agent，本地快速执行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GeekLuffy/ZeroDrag 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 24 --> 49
-    line [26, 38, 42, 44, 47, 47]
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 24 --> 57
+    line [26, 38, 42, 44, 47, 55]
 ```
 
-2026-12-23 26 → 2026-12-29 47（+21）
+2026-12-23 26 → 2026-12-30 55（+29）
 
 
 ---

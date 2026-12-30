@@ -1,6 +1,6 @@
 # AliSharjeell/BUADive
 
-⭐ 250 · Rust · 推送 2026-12-27 · [GitHub](https://github.com/AliSharjeell/BUADive) · 个人维护
+⭐ 967 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AliSharjeell/BUADive) · 个人维护
 
 **Rust 编写的 Windows 桌面操作 Agent，可语音中途插话改指令**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AliSharjeell/BUADive 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 249 --> 251
-    line [250, 250]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 179 --> 1038
+    line [250, 967]
 ```
 
-2026-12-28 250 → 2026-12-29 250（+0）
+2026-12-28 250 → 2026-12-30 967（+717）
 
 
 ---

@@ -1,6 +1,6 @@
 # zyxue/sutton-barto-rl-exercises
 
-⭐ 85 · Jupyter Notebook · 推送 2026-10-16 · [GitHub](https://github.com/zyxue/sutton-barto-rl-exercises) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Sutton & Barto 强化学习教材习题解答与个人笔记仓库**
 

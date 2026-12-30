@@ -1,6 +1,6 @@
 # Unbabel/COMET
 
-⭐ 793 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Unbabel/COMET) · [官网](https://unbabel.github.io/COMET/html/index.html) · 组织维护
+⭐ 795 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Unbabel/COMET) · [官网](https://unbabel.github.io/COMET/html/index.html) · 组织维护
 
 **机器翻译质量评测框架：为译文打分并定位错误**
 
@@ -46,12 +46,12 @@ Unbabel 维护的神经 MT 评测框架：基于 XLM-R/InfoXLM 等预训练模�
 ```mermaid
 xychart-beta
     title "Unbabel/COMET 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 791 --> 794
-    line [792, 793, 793]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
+    y-axis "stars" 791 --> 796
+    line [792, 793, 795]
 ```
 
-2026-11-30 792 → 2026-12-29 793（+1）
+2026-12-01 792 → 2026-12-30 795（+3）
 
 
 ---

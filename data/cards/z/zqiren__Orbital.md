@@ -1,6 +1,6 @@
 # zqiren/Orbital
 
-⭐ 1,334 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/zqiren/Orbital) · [官网](https://orbital.top/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把分散在各 CLI agent 的上下文统一管理为可复用资产的工作台**
 
@@ -11,7 +11,7 @@ Orbital 是一个本地运行的 agent 工作台：运行用户已安装并登�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

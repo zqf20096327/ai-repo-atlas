@@ -1,6 +1,6 @@
 # ChaoTeam861/bentoml
 
-⭐ 438 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ChaoTeam861/bentoml) · [官网](https://chaoteam861.github.io/bentoml/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向后端工程师的 Python 模型服务与部署框架参考页**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

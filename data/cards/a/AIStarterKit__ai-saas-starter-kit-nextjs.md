@@ -1,6 +1,6 @@
 # AIStarterKit/ai-saas-starter-kit-nextjs
 
-⭐ 46 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/AIStarterKit/ai-saas-starter-kit-nextjs) · [官网](https://nextjstemplates.com/templates/ai-starter-kit) · 组织维护
+⭐ 47 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/AIStarterKit/ai-saas-starter-kit-nextjs) · [官网](https://nextjstemplates.com/templates/ai-starter-kit) · 组织维护
 
 **面向开发者的 Next.js AI SaaS 应用启动模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AIStarterKit/ai-saas-starter-kit-nextjs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
 ```
 
-2026-11-30 46 → 2026-12-29 46（+0）
+2026-12-01 46 → 2026-12-30 47（+1）
 
 
 ---

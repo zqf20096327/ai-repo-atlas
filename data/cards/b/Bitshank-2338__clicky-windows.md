@@ -1,6 +1,6 @@
 # Bitshank-2338/clicky-windows
 
-⭐ 349 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Bitshank-2338/clicky-windows) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 屏幕感知离线 AI 助手：提问即指点讲解**
 
@@ -11,7 +11,7 @@ farzaa/clicky 的 Windows 移植版，基于 Python 3.11+ 与 PyQt6 的桌面应
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

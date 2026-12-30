@@ -1,6 +1,6 @@
 # Jackychen-12/AI-Search
 
-⭐ 105 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Jackychen-12/AI-Search) · [官网](https://aisearches.cc/) · 个人维护 · 中文 README
+⭐ 105 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Jackychen-12/AI-Search) · [官网](https://aisearches.cc/) · 个人维护 · 中文 README
 
 **零服务器零数据库的 AI 行业资讯聚合站，每日自动抓取 40+ 源**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Jackychen-12/AI-Search 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-18", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-18", "2026-12-25", "2026-12-30"]
     y-axis "stars" 104 --> 117
     line [116, 107, 106, 105, 105]
 ```
 
-2026-11-30 116 → 2026-12-29 105（-11）
+2026-12-01 116 → 2026-12-30 105（-11）
 
 
 ---

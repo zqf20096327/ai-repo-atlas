@@ -1,6 +1,6 @@
 # noemaai-labs/noema-atlas
 
-⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/noemaai-labs/noema-atlas) · 组织维护
+⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/noemaai-labs/noema-atlas) · 组织维护
 
 **本地 LLM 权重文件的 P2P 多源分发与校验网络**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "noemaai-labs/noema-atlas 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-30"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-30 18 → 2026-12-29 19（+1）
+2026-12-01 18 → 2026-12-30 20（+2）
 
 
 ---

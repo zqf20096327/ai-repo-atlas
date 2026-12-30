@@ -1,6 +1,6 @@
 # nagnitin/FedStream
 
-⭐ 3 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/nagnitin/FedStream) · 个人维护
+⭐ 3 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/nagnitin/FedStream) · 个人维护
 
 **移动网络吞吐量预测的课程研究项目：对比 21 种预测方法**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nagnitin/FedStream 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-29 3（+0）
+2026-12-27 3 → 2026-12-30 3（+0）
 
 
 ---

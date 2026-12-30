@@ -1,6 +1,6 @@
 # f/to-wordpress
 
-⭐ 16 · TypeScript · MIT · 推送 2026-05-29 · [GitHub](https://github.com/f/to-wordpress) · [官网](https://www.npmjs.com/package/to-wordpress) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **一条命令把静态站点/文档迁移为本地 WordPress 站**
 
@@ -11,7 +11,7 @@ Node.js CLI 工具 to-wordpress：检测 Jekyll/Hugo/Astro/WXR/Medium/DOCX 等 2
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

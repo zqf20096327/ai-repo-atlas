@@ -1,6 +1,6 @@
 # qusaismael/localllm
 
-⭐ 92 · JavaScript · MIT · 推送 2026-02-05 · [GitHub](https://github.com/qusaismael/localllm) · [官网](https://localllm.qusai.pro) · 个人维护
+⭐ 91 · JavaScript · MIT · 推送 2026-02-05 · [GitHub](https://github.com/qusaismael/localllm) · [官网](https://localllm.qusai.pro) · 个人维护
 
 **通过 Ollama 与本地 LLM 对话的 Web 界面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qusaismael/localllm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 91 --> 93
-    line [92, 92]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 90 --> 93
+    line [92, 91]
 ```
 
-2026-11-30 92 → 2026-12-29 92（+0）
+2026-12-01 92 → 2026-12-30 91（-1）
 
 
 ---

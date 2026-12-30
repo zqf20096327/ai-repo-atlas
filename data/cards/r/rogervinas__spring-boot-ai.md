@@ -1,6 +1,6 @@
 # rogervinas/spring-boot-ai
 
-⭐ 11 · Kotlin · 推送 2026-10-27 · [GitHub](https://github.com/rogervinas/spring-boot-ai) · [官网](https://dev.to/rogervinas/spring-boot-ai-evaluation-testing-2ijk) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Spring AI 示例工程：MCP+RAG 构建 AI agent 及评估测试**
 

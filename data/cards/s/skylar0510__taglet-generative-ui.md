@@ -1,6 +1,6 @@
 # skylar0510/taglet-generative-ui
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/skylar0510/taglet-generative-ui) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/skylar0510/taglet-generative-ui) · 个人维护 · 中文 README
 
 **为自建聊天前端提供 LLM 生成式 UI 组件的插件包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "skylar0510/taglet-generative-ui 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 3 --> 15
-    line [4, 13, 14, 14]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 3 --> 16
+    line [4, 13, 14, 15]
 ```
 
-2026-12-21 4 → 2026-12-29 14（+10）
+2026-12-21 4 → 2026-12-30 15（+11）
 
 
 ---

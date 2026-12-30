@@ -1,6 +1,6 @@
 # manifatura/manifatura
 
-⭐ 5 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/manifatura/manifatura) · [官网](https://manifatura.dev) · 组织维护
+⭐ 5 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/manifatura/manifatura) · [官网](https://manifatura.dev) · 组织维护
 
 **Rust 库：在自己的程序中构建 agent 循环**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "manifatura/manifatura 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-27 3 → 2026-12-29 5（+2）
+2026-12-27 3 → 2026-12-30 5（+2）
 
 
 ---

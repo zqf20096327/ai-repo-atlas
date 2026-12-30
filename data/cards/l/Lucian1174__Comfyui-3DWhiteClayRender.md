@@ -1,6 +1,6 @@
 # Lucian1174/Comfyui-3DWhiteClayRender
 
-⭐ 5 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Lucian1174/Comfyui-3DWhiteClayRender) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Lucian1174/Comfyui-3DWhiteClayRender) · 个人维护 · 中文 README
 
 **ComfyUI 3D 白模姿势编辑节点：摆姿势生成参考图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Lucian1174/Comfyui-3DWhiteClayRender 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-21", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-21 3 → 2026-12-29 5（+2）
+2026-12-21 3 → 2026-12-30 6（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # roddar92/linguistics_problems
 
-⭐ 25 · Jupyter Notebook · 推送 2026-05-22 · [GitHub](https://github.com/roddar92/linguistics_problems) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **计算语言学示例与小游戏集合：多语言 NLP 算法实现**
 

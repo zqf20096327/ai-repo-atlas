@@ -1,6 +1,6 @@
 # muyexiuluo/ComfyUI-Muye-nodes
 
-⭐ 103 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/muyexiuluo/ComfyUI-Muye-nodes) · 个人维护 · 中文 README
+⭐ 104 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/muyexiuluo/ComfyUI-Muye-nodes) · 个人维护 · 中文 README
 
 **ComfyUI 自定义节点集：图像反推提示词、面部处理与图像/遮罩/文本工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "muyexiuluo/ComfyUI-Muye-nodes 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-12", "2026-12-14", "2026-12-29"]
-    y-axis "stars" 98 --> 104
-    line [99, 100, 101, 102, 103, 103]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-12", "2026-12-14", "2026-12-30"]
+    y-axis "stars" 98 --> 105
+    line [99, 100, 101, 102, 103, 104]
 ```
 
-2026-11-30 99 → 2026-12-29 103（+4）
+2026-12-01 99 → 2026-12-30 104（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # acosmi/OpenMyBot
 
-⭐ 20 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/acosmi/OpenMyBot) · [官网](https://wrokbot.com) · 组织维护 · 中文 README
+⭐ 20 · Rust · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/acosmi/OpenMyBot) · [官网](https://wrokbot.com) · 组织维护 · 中文 README
 
 **本地优先的 AI agent 平台：调度任务并审核代理请求**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "acosmi/OpenMyBot 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-12", "2026-12-25", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-12", "2026-12-25", "2026-12-26", "2026-12-30"]
     y-axis "stars" 15 --> 21
     line [16, 17, 18, 19, 20, 20]
 ```
 
-2026-11-30 16 → 2026-12-29 20（+4）
+2026-12-01 16 → 2026-12-30 20（+4）
 
 
 ---

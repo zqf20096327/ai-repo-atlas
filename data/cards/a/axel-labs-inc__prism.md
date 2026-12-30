@@ -1,6 +1,6 @@
 # axel-labs-inc/prism
 
-⭐ 18 · HTML · MIT · 推送 2026-12-21 · [GitHub](https://github.com/axel-labs-inc/prism) · [官网](https://axel-labs.com/prism) · 组织维护
+⭐ 19 · HTML · MIT · 推送 2026-12-21 · [GitHub](https://github.com/axel-labs-inc/prism) · [官网](https://axel-labs.com/prism) · 组织维护
 
 **MoE/混合注意力 LLM 推理遥测的 3D 可视化浏览器**
 
@@ -46,12 +46,12 @@ Axel Prism 以浏览器形式提供 LLM 推理过程的 3D 遥测查看器：展
 ```mermaid
 xychart-beta
     title "axel-labs-inc/prism 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 7 --> 19
-    line [8, 10, 11, 16, 18, 18]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 7 --> 20
+    line [8, 10, 11, 16, 18, 19]
 ```
 
-2026-12-16 8 → 2026-12-29 18（+10）
+2026-12-16 8 → 2026-12-30 19（+11）
 
 
 ---

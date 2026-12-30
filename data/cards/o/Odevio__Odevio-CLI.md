@@ -1,6 +1,6 @@
 # Odevio/Odevio-CLI
 
-⭐ 425 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/Odevio/Odevio-CLI) · [官网](https://www.odevio.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 AI 代理在任意系统上构建、签名并发布 iOS 应用**
 
@@ -11,7 +11,7 @@ Odevio 是一个 Python 编写的 CLI 工具，通过远程 Mac 机器完成 Flu
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

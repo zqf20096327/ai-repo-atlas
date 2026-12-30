@@ -1,6 +1,6 @@
 # FluxML/ParameterSchedulers.jl
 
-⭐ 41 · Julia · MIT · 推送 2026-11-24 · [GitHub](https://github.com/FluxML/ParameterSchedulers.jl) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 ML 训练提供超参数调度函数的 Julia 库**
 
@@ -11,7 +11,7 @@ ParameterSchedulers.jl 提供 ML 常见超参数调度器：实现 Step、Exp、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

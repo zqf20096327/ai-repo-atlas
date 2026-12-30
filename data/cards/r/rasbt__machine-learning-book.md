@@ -1,6 +1,6 @@
 # rasbt/machine-learning-book
 
-⭐ 5,522 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rasbt/machine-learning-book) · [官网](https://sebastianraschka.com/books/#machine-learning-with-pytorch-and-scikit-learn) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **《Machine Learning with PyTorch and Scikit-Learn》一书配套代码仓库**
 
@@ -11,7 +11,7 @@ Packt 出版的机器学习教材（770 页，2022）的官方代码仓库，作
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

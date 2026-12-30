@@ -1,6 +1,6 @@
 # JMS1717/ming-voice
 
-⭐ 467 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/JMS1717/ming-voice) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地低延迟语音助手：说话即答，全程音频不出机器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

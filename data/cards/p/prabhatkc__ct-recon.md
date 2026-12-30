@@ -1,6 +1,6 @@
 # prabhatkc/ct-recon
 
-⭐ 10 · Python · 推送 2026-06-09 · [GitHub](https://github.com/prabhatkc/ct-recon) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **医学图像前向与逆过程算法的 Python 实现库**
 

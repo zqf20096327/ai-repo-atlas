@@ -1,6 +1,6 @@
 # rkansal47/MPGAN
 
-⭐ 13 · Python · MIT · 推送 2026-10-05 · [GitHub](https://github.com/rkansal47/MPGAN) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **物理学者/科研：生成高能物理粒子云的 GAN 与 Transformer 模型**
 
@@ -11,7 +11,7 @@ PyTorch 实现的消息传递 GAN（MPGAN，NeurIPS 2021）与生成对抗粒子
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # InternLM/InternBootcamp
 
-⭐ 353 · Python · 推送 2026-12-07 · [GitHub](https://github.com/InternLM/InternBootcamp) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向研究者的 LLM 智能体可验证任务训练与评测环境框架**
 

@@ -1,6 +1,6 @@
 # cap-js/agents
 
-⭐ 20 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/cap-js/agents) · 组织维护
+⭐ 20 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/cap-js/agents) · 组织维护
 
 **SAP CAP 的 Node.js 插件：基于 A2A 协议构建 agent**
 
@@ -43,12 +43,12 @@ SAP Cloud Application Programming Model (CAP) 的 CDS 插件，面向 Node.js，
 ```mermaid
 xychart-beta
     title "cap-js/agents 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 20（+0）
 
 
 ---

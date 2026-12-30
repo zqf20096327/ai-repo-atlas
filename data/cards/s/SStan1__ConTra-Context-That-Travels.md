@@ -1,6 +1,6 @@
 # SStan1/ConTra-Context-That-Travels
 
-⭐ 10 · Python · 推送 2026-12-13 · [GitHub](https://github.com/SStan1/ConTra-Context-That-Travels) · [官网](https://sstan1.github.io/ConTra-Context-That-Travels/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 RAG 检索生成上下文前缀的 RL 训练框架**
 

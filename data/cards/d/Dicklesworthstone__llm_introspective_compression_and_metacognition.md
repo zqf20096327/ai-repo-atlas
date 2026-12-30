@@ -1,6 +1,6 @@
 # Dicklesworthstone/llm_introspective_compression_and_metacognition
 
-⭐ 36 · NOASSERTION · 推送 2026-03-22 · [GitHub](https://github.com/Dicklesworthstone/llm_introspective_compression_and_metacognition) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向研究者的 transformer 内部状态压缩与内省方法提案**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ankane/xgboost-ruby
 
-⭐ 122 · Ruby · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ankane/xgboost-ruby) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Ruby 版 XGBoost 绑定库：在 Ruby 中训练与预测梯度提升模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # microsoft/fabric-rti-mcp
 
-⭐ 136 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/fabric-rti-mcp) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 AI agent 通过 MCP 操作 Fabric 实时智能服务的服务器**
 
@@ -11,7 +11,7 @@ Microsoft 维护的 MCP 服务器，作为 AI agent 与 Microsoft Fabric Real-Ti
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

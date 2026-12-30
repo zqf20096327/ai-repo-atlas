@@ -1,6 +1,6 @@
 # Sachin7456/ollama-local-coding-agent
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/Sachin7456/ollama-local-coding-agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向本地 Qwen 模型的离线终端编码 Agent（经 Ollama 运行）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

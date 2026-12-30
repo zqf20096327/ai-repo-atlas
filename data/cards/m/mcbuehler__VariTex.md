@@ -1,6 +1,6 @@
 # mcbuehler/VariTex
 
-⭐ 66 · Jupyter Notebook · 推送 2026-01-02 · [GitHub](https://github.com/mcbuehler/VariTex) · [官网](https://mcbuehler.github.io/VariTex/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ICCV 2021 人脸纹理变分生成模型：合成可控人脸图像**
 

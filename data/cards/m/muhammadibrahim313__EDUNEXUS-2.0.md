@@ -1,6 +1,6 @@
 # muhammadibrahim313/EDUNEXUS-2.0
 
-⭐ 10 · Python · 推送 2026-12-14 · [GitHub](https://github.com/muhammadibrahim313/EDUNEXUS-2.0) · [官网](https://edunexus-2.streamlit.app/) · 组织维护
+⭐ 10 · Python · 推送 2026-12-28 · [GitHub](https://github.com/muhammadibrahim313/EDUNEXUS-2.0) · [官网](https://edunexus-2.streamlit.app/) · 组织维护
 
 **面向学生的 AI 学习平台：个性化学习、答疑与心理支持**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "muhammadibrahim313/EDUNEXUS-2.0 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-16 10 → 2026-12-29 10（+0）
+2026-12-16 10 → 2026-12-30 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # QwenLM/qwenlm.github.io
 
-⭐ 109 · HTML · 推送 2026-01-21 · [GitHub](https://github.com/QwenLM/qwenlm.github.io) · [官网](https://qwen.ai/research) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Qwen 团队博客仓库：已停止更新，转向 qwen.ai**
 

@@ -1,6 +1,6 @@
 # ek15072809/Swap-MoE
 
-⭐ 13 · C++ · MIT · 推送 2026-10-20 · [GitHub](https://github.com/ek15072809/Swap-MoE) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **低内存 PC 上按需从 SSD 加载 MoE 大模型专家权重的 llama.cpp 补丁**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

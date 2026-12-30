@@ -1,6 +1,6 @@
 # baixianger/snowball-cli
 
-⭐ 26 · TypeScript · 推送 2026-11-02 · [GitHub](https://github.com/baixianger/snowball-cli) · [官网](https://www.npmjs.com/package/snowball-cli) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **供 AI agent 调用的雪球股票数据 CLI（30 条命令）**
 

@@ -1,6 +1,6 @@
 # machinelearningZH/simply-simplify-language
 
-⭐ 51 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/machinelearningZH/simply-simplify-language) · 组织维护
+⭐ 51 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/machinelearningZH/simply-simplify-language) · 组织维护
 
 **面向公共机构用 LLM 将德语行政文本改写为简易/易读语言**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "machinelearningZH/simply-simplify-language 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-30 51 → 2026-12-29 51（+0）
+2026-12-01 51 → 2026-12-30 51（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # LIU42/Surveillance
 
-⭐ 16 · Vue · 推送 2026-08-24 · [GitHub](https://github.com/LIU42/Surveillance) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向监控视频的视频异常行为检测系统（模型+前后端）**
 

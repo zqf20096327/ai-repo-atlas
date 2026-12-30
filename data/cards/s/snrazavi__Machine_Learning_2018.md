@@ -1,6 +1,6 @@
 # snrazavi/Machine_Learning_2018
 
-⭐ 218 · Jupyter Notebook · 推送 2026-01-26 · [GitHub](https://github.com/snrazavi/Machine_Learning_2018) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **机器学习课程代码与讲义仓库：波斯语教学配套练习**
 

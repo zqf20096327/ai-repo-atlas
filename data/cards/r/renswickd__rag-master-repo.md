@@ -1,6 +1,6 @@
 # renswickd/rag-master-repo
 
-⭐ 12 · Python · 推送 2026-01-16 · [GitHub](https://github.com/renswickd/rag-master-repo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **模块化 RAG 流水线仓库：七种 RAG 变体与持久向量库**
 

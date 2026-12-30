@@ -1,6 +1,6 @@
 # listener-He/java-harness-agent
 
-⭐ 18 · Python · MIT · 推送 2026-05-31 · [GitHub](https://github.com/listener-He/java-harness-agent) · [官网](https://blog.hehouhui.cn/archives/java-harness-agent-intent-driven-development-practice) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **约束 Claude Code 行为的 Java 开发 agent 协议框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_OpenSky
 
-⭐ 4 · HTML · 推送 2026-12-16 · [GitHub](https://github.com/47thtechcorner/RayCodes_OpenSky) · [官网](https://youtu.be/e_Aj5m0U0Y4) · 个人维护
+⭐ 5 · HTML · 推送 2026-12-16 · [GitHub](https://github.com/47thtechcorner/RayCodes_OpenSky) · [官网](https://youtu.be/e_Aj5m0U0Y4) · 个人维护
 
 **本地语音+多模型视觉的 Windows 桌面 AI Agent**
 
@@ -47,12 +47,12 @@ MIT 许可的桌面 AI Agent，支持 Windows/macOS/Linux。简单语音命令�
 ```mermaid
 xychart-beta
     title "47thtechcorner/RayCodes_OpenSky 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-18 3 → 2026-12-29 4（+1）
+2026-12-18 3 → 2026-12-30 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # EYamanS/fmod-studio-mcp
 
-⭐ 19 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/EYamanS/fmod-studio-mcp) · [官网](https://pypi.org/project/fmod-studio-mcp/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **供 AI agent 实时操控 FMOD Studio 音频制作的 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

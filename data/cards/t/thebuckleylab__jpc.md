@@ -1,6 +1,6 @@
 # thebuckleylab/jpc
 
-⭐ 95 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/thebuckleylab/jpc) · [官网](https://thebuckleylab.github.io/jpc/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **JAX 预测编码（PC）神经网络训练库，供研究者使用**
 
@@ -11,7 +11,7 @@ JPC 是基于 JAX 的预测编码网络（PCN）训练库，支持判别式、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

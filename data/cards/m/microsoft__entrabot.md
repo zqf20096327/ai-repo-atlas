@@ -1,6 +1,6 @@
 # microsoft/entrabot
 
-⭐ 13 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/entrabot) · [官网](https://microsoft.github.io/entrabot/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给设备本地 AI agent 配置 Entra 身份的 MCP 服务器**
 
@@ -11,7 +11,7 @@ Python MCP 服务器，为设备本地 agent 提供 Entra Agent ID 与 Agent Use
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

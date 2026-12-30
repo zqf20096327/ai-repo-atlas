@@ -1,6 +1,6 @@
 # TirendazAcademy/Hugging-Face-Tutorials
 
-⭐ 46 · Jupyter Notebook · 推送 2026-01-02 · [GitHub](https://github.com/TirendazAcademy/Hugging-Face-Tutorials) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Hugging Face 平台入门教程合集（notebook/博客/视频）**
 

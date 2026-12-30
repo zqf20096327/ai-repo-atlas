@@ -1,6 +1,6 @@
 # nullpointexception-i/agent-sphere
 
-⭐ 81 · Java · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nullpointexception-i/agent-sphere) · [官网](https://as.buukle.top) · 个人维护 · 中文 README
+⭐ 81 · Java · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nullpointexception-i/agent-sphere) · [官网](https://as.buukle.top) · 个人维护 · 中文 README
 
 **企业级 AI Agent 托管与编排平台：配置即交付多形态应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nullpointexception-i/agent-sphere 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-30"]
     y-axis "stars" 75 --> 82
     line [78, 76, 79, 80, 81, 81]
 ```
 
-2026-11-30 78 → 2026-12-29 81（+3）
+2026-12-01 78 → 2026-12-30 81（+3）
 
 
 ---

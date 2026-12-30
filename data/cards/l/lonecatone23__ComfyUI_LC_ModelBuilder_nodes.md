@@ -1,6 +1,6 @@
 # lonecatone23/ComfyUI_LC_ModelBuilder_nodes
 
-⭐ 22 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lonecatone23/ComfyUI_LC_ModelBuilder_nodes) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 模型合并节点包：供用户做 checkpoint/LoRA 合并编辑与量化**
 
@@ -11,7 +11,7 @@ lonecatone23 开发的 ComfyUI 自定义节点包，与其 LC123/LC_AV 节点包
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

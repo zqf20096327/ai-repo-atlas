@@ -1,6 +1,6 @@
 # yvsgrndjn/RXNMapper_v2
 
-⭐ 23 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/yvsgrndjn/RXNMapper_v2) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **化学反应原子映射工具：从反应 SMILES 生成原子映射并可自训模型**
 
@@ -11,7 +11,7 @@ RXNMapper v2 基于 ALBERT 模型，通过掩码语言建模从无监督的反�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # aieng-abdullah/production-rag-assistant
 
-⭐ 54 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aieng-abdullah/production-rag-assistant) · [官网](https://groundedai-frontend.onrender.com) · 个人维护
+⭐ 54 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/aieng-abdullah/production-rag-assistant) · [官网](https://groundedai-frontend.onrender.com) · 个人维护
 
 **引用强制校验的 RAG 研究助手：每句回答附可核验出处**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aieng-abdullah/production-rag-assistant 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
     y-axis "stars" 52 --> 55
     line [53, 54, 54]
 ```
 
-2026-11-30 53 → 2026-12-29 54（+1）
+2026-12-01 53 → 2026-12-30 54（+1）
 
 
 ---

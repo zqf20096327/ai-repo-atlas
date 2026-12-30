@@ -1,6 +1,6 @@
 # Quazmoz/npu-windows
 
-⭐ 32 · Python · 推送 2026-09-18 · [GitHub](https://github.com/Quazmoz/npu-windows) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Intel Core Ultra NPU 上本地运行 LLM 的 OpenAI 兼容服务器**
 

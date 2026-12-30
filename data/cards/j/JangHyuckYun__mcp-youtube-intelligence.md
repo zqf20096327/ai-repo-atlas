@@ -1,6 +1,6 @@
 # JangHyuckYun/mcp-youtube-intelligence
 
-⭐ 54 · Python · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/JangHyuckYun/mcp-youtube-intelligence) · 个人维护 · 中文 README
+⭐ 55 · Python · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/JangHyuckYun/mcp-youtube-intelligence) · 个人维护 · 中文 README
 
 **YouTube 转录提取与内容分析的 MCP 服务器 + CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "JangHyuckYun/mcp-youtube-intelligence 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 53 --> 55
-    line [54, 54]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 53 --> 56
+    line [54, 55]
 ```
 
-2026-11-30 54 → 2026-12-29 54（+0）
+2026-12-01 54 → 2026-12-30 55（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # pierridotite/explore-compile-replay
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/pierridotite/explore-compile-replay) · [官网](https://pierridotite.github.io/explore-compile-replay/) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/pierridotite/explore-compile-replay) · [官网](https://pierridotite.github.io/explore-compile-replay/) · 个人维护 · 中文 README
 
 **把 agent 的一次探索编译成无模型 CI 回放的测试模式与契约**
 
@@ -46,12 +46,12 @@ ECR 是一个确定性 agent 测试模式与开放契约：agent 按角色探索
 ```mermaid
 xychart-beta
     title "pierridotite/explore-compile-replay 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 7 --> 14
-    line [8, 9, 10, 11, 12, 13, 13]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 7 --> 16
+    line [8, 9, 10, 11, 12, 13, 15]
 ```
 
-2026-11-30 8 → 2026-12-29 13（+5）
+2026-12-01 8 → 2026-12-30 15（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # zaydmulani09/mnemo
 
-⭐ 240 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zaydmulani09/mnemo) · [官网](https://zaydmulani09.github.io/mnemo/) · 个人维护
+⭐ 241 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zaydmulani09/mnemo) · [官网](https://zaydmulani09.github.io/mnemo/) · 个人维护
 
 **LLM 应用的本地记忆服务器：抽取实体存知识图谱，返回检索上下文**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zaydmulani09/mnemo 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 238 --> 241
-    line [239, 240, 240]
+    x-axis ["2026-12-09", "2026-12-15", "2026-12-30"]
+    y-axis "stars" 238 --> 242
+    line [239, 240, 241]
 ```
 
-2026-12-09 239 → 2026-12-29 240（+1）
+2026-12-09 239 → 2026-12-30 241（+2）
 
 
 ---

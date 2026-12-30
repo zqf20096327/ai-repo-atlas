@@ -1,6 +1,6 @@
 # xonoxitron/metamorph
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/xonoxitron/metamorph) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/xonoxitron/metamorph) · 个人维护
 
 **给红队/漏洞研究者的零日漏洞挖掘 Agent Skill 与 CLI**
 
@@ -47,12 +47,12 @@ METAMORPH 是一个九阶段漏洞研究工作流工具：映射目标→枚举 
 ```mermaid
 xychart-beta
     title "xonoxitron/metamorph 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-29 3（+0）
+2026-12-23 3 → 2026-12-30 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Gsync/jobsync
 
-⭐ 1,623 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Gsync/jobsync) · [官网](https://demo.jobsync.ca) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管求职助手：AI 简历评审、职位匹配与申请追踪**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

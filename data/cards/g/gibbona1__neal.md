@@ -1,6 +1,6 @@
 # gibbona1/neal
 
-⭐ 20 · R · NOASSERTION · 推送 2026-07-12 · [GitHub](https://github.com/gibbona1/neal) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向专家与公民科学家的交互式音频标注工具（R/Shiny）**
 
@@ -11,7 +11,7 @@ NEAL 是基于 R 与 Shiny 框架构建的开源交互式音频标注工具，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # m1-llie/Revelio
 
-⭐ 33 · Python · 推送 2026-10-26 · [GitHub](https://github.com/m1-llie/Revelio) · [官网](https://arxiv.org/pdf/2606.22263) · 个人维护
+⭐ 35 · Python · 推送 2026-10-26 · [GitHub](https://github.com/m1-llie/Revelio) · [官网](https://arxiv.org/pdf/2606.22263) · 个人维护
 
 **仓库级 C/C++ 内存安全漏洞检测 Agent，以 sanitizer 复现确认发现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "m1-llie/Revelio 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 32 --> 36
+    line [33, 35]
 ```
 
-2026-11-30 33 → 2026-12-29 33（+0）
+2026-12-01 33 → 2026-12-30 35（+2）
 
 
 ---

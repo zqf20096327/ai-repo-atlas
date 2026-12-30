@@ -1,6 +1,6 @@
 # fraunhoferportugal/pymdma
 
-⭐ 62 · Python · LGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/fraunhoferportugal/pymdma) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多模态数据集审计库：评估真实与合成数据的质量**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | LGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

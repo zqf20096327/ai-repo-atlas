@@ -1,6 +1,6 @@
 # sarrouti/HealthVer
 
-⭐ 23 · Python · 推送 2026-10-21 · [GitHub](https://github.com/sarrouti/HealthVer) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **健康声明的循证事实核查数据集（14,330 对证据-声明）**
 

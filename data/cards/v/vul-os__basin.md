@@ -1,6 +1,6 @@
 # vul-os/basin
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/vul-os/basin) · [官网](https://vulos.org/projects/basin) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的自托管 serverless Postgres：S3 桶上的列式多租户数据库**
 
@@ -11,7 +11,7 @@ Rust 编写的自托管数据库：pgwire 协议接入、Vortex 压缩列式文�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

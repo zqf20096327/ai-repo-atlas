@@ -1,6 +1,6 @@
 # hamzafer/cursor-commands
 
-⭐ 675 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/hamzafer/cursor-commands) · [官网](https://cursor.com/changelog/1-6) · 个人维护
+⭐ 674 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/hamzafer/cursor-commands) · [官网](https://cursor.com/changelog/1-6) · 个人维护
 
 **为 Cursor IDE 团队提供可复用、版本化的斜杠命令提示词集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hamzafer/cursor-commands 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-24", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 674 --> 677
-    line [676, 675, 676, 675, 675]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-24", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 673 --> 677
+    line [676, 675, 676, 675, 674]
 ```
 
-2026-11-30 676 → 2026-12-29 675（-1）
+2026-12-01 676 → 2026-12-30 674（-2）
 
 
 ---

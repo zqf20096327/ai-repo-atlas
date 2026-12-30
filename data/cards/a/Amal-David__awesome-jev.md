@@ -1,6 +1,6 @@
 # Amal-David/awesome-jev
 
-⭐ 249 · Python · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/Amal-David/awesome-jev) · 个人维护
+⭐ 249 · Python · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/Amal-David/awesome-jev) · 个人维护
 
 **Jev 生态策展清单：模型演示、SDK、技能与项目聚合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Amal-David/awesome-jev 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-30"]
     y-axis "stars" 248 --> 251
     line [250, 249, 250, 249, 249]
 ```
 
-2026-11-30 250 → 2026-12-29 249（-1）
+2026-12-01 250 → 2026-12-30 249（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ituracingdriverless/TTVS
 
-⭐ 80 · Python · 推送 2026-05-06 · [GitHub](https://github.com/ituracingdriverless/TTVS) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **土耳其交通标志数据集：贡献者标注换访问的共享数据集**
 

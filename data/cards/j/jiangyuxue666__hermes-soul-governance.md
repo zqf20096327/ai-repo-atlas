@@ -1,6 +1,6 @@
 # jiangyuxue666/hermes-soul-governance
 
-⭐ 24 · Python · 推送 2026-05-15 · [GitHub](https://github.com/jiangyuxue666/hermes-soul-governance) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Hermes Agent 的治理框架：替代原生记忆压缩并维护技能**
 

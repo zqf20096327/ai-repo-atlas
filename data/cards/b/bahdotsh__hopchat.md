@@ -1,6 +1,6 @@
 # bahdotsh/hopchat
 
-⭐ 16 · Rust · MIT · 推送 2026-11-11 · [GitHub](https://github.com/bahdotsh/hopchat) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **局域网端到端加密终端聊天，附本地模型问答与智能家居控制**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

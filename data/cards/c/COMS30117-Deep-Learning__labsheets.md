@@ -1,6 +1,6 @@
 # COMS30117-Deep-Learning/labsheets
 
-⭐ 20 · Jupyter Notebook · 推送 2026-10-06 · [GitHub](https://github.com/COMS30117-Deep-Learning/labsheets) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **布里斯托大学应用深度学习课程的 PyTorch 实验讲义集**
 

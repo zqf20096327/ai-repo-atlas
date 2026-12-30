@@ -1,6 +1,6 @@
 # ThepExcel/ComfyAngel
 
-⭐ 16 · Python · 推送 2026-12-02 · [GitHub](https://github.com/ThepExcel/ComfyAngel) · [官网](https://registry.comfy.org/publishers/thepexcel/nodes/comfyangel) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 自定义节点集：文本排列、循环、参数叠加与可视化编辑**
 

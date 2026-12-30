@@ -1,6 +1,6 @@
 # nullata/llamaMan
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/nullata/llamaMan) · [官网](https://nickscripts.com) · 个人维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/nullata/llamaMan) · [官网](https://nickscripts.com) · 个人维护
 
 **本地 llama.cpp 实例的编排管理器：统一端点启动/监控/集群**
 
@@ -47,12 +47,12 @@ llamaMan 是本地推理服务器的编排引擎，自身不含推理代码：�
 ```mermaid
 xychart-beta
     title "nullata/llamaMan 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-22", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-22", "2026-12-24", "2026-12-30"]
     y-axis "stars" 17 --> 23
     line [18, 19, 20, 21, 22, 22]
 ```
 
-2026-11-30 18 → 2026-12-29 22（+4）
+2026-12-01 18 → 2026-12-30 22（+4）
 
 
 ---

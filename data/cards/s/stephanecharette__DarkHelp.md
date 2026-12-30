@@ -1,6 +1,6 @@
 # stephanecharette/DarkHelp
 
-⭐ 185 · C++ · MIT · 推送 2026-02-25 · [GitHub](https://github.com/stephanecharette/DarkHelp) · [官网](https://www.ccoderun.ca/darkhelp/api/Summary.html) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **封装 Darknet 的 C++ 库：加载 YOLO 网络并做图像推理**
 
@@ -11,7 +11,7 @@ C++ 包装库，封装 Darknet 的 C 功能（libdarknet.so）：加载 .cfg/.na
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

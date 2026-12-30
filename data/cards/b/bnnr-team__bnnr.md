@@ -1,6 +1,6 @@
 # bnnr-team/bnnr
 
-⭐ 36 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/bnnr-team/bnnr) · [官网](https://www.bnnr.dev/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 PyTorch 视觉模型的 XAI 诊断与显著性引导增强工具包**
 
@@ -11,7 +11,7 @@ PyTorch 计算机视觉工具包：`bnrr analyze` 对已训练 checkpoint 无需
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

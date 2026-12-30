@@ -1,6 +1,6 @@
 # felladrin/MiniSearch
 
-⭐ 619 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/felladrin/MiniSearch) · [官网](https://felladrin-minisearch.hf.space) · 个人维护
+⭐ 619 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/felladrin/MiniSearch) · [官网](https://felladrin-minisearch.hf.space) · 个人维护
 
 **浏览器内运行的私有 AI 搜索引擎，自托管单容器部署**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "felladrin/MiniSearch 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-25", "2026-12-30"]
     y-axis "stars" 612 --> 620
     line [614, 613, 614, 615, 616, 617, 619, 619]
 ```
 
-2026-11-30 614 → 2026-12-29 619（+5）
+2026-12-01 614 → 2026-12-30 619（+5）
 
 
 ---

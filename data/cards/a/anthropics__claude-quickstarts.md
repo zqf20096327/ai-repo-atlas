@@ -1,6 +1,6 @@
 # anthropics/claude-quickstarts
 
-⭐ 22,859 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/anthropics/claude-quickstarts) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **帮开发者快速上手 Claude API 构建应用的示例项目集**
 
@@ -11,7 +11,7 @@ Anthropic 官方维护的 quickstart 项目集合，包含约 20 个可运行的
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

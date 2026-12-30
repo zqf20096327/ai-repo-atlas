@@ -1,6 +1,6 @@
 # pfnet-research/tgan2
 
-⭐ 82 · Python · MIT · 推送 2026-02-05 · [GitHub](https://github.com/pfnet-research/tgan2) · [官网](https://arxiv.org/abs/1811.09245) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **论文官方实现：高分辨率时序 GAN 的无监督视频生成**
 
@@ -11,7 +11,7 @@ TGANv2 的官方实现仓库，对应论文《Train Sparsely, Generate Densely: 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

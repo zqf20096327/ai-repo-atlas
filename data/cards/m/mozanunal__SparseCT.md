@@ -1,6 +1,6 @@
 # mozanunal/SparseCT
 
-⭐ 56 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/mozanunal/SparseCT) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **稀疏视图/低剂量CT重建算法的设计训练与基准框架**
 
@@ -11,7 +11,7 @@ CT 重建算法研究框架，提出自监督方法 Proj2Proj：在 4x4 网格�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

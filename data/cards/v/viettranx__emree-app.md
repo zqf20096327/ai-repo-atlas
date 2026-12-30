@@ -1,6 +1,6 @@
 # viettranx/emree-app
 
-⭐ 36 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/viettranx/emree-app) · [官网](https://emree.app) · 个人维护 · 中文 README
+⭐ 38 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/viettranx/emree-app) · [官网](https://emree.app) · 个人维护 · 中文 README
 
 **离线本地 AI 桌面应用：办公聊天/翻译/纪要/报表/图像生成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "viettranx/emree-app 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 21 --> 37
-    line [22, 36, 36]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 21 --> 39
+    line [22, 36, 38]
 ```
 
-2026-12-27 22 → 2026-12-29 36（+14）
+2026-12-27 22 → 2026-12-30 38（+16）
 
 
 ---

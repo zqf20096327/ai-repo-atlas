@@ -1,6 +1,6 @@
 # terrytangyuan/autoplotly
 
-⭐ 94 · R · 推送 2026-08-23 · [GitHub](https://github.com/terrytangyuan/autoplotly) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 包：将统计结果自动生成为 plotly.js 交互式可视化**
 

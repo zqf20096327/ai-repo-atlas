@@ -1,6 +1,6 @@
 # cs-chan/Exclusively-Dark-Image-Dataset
 
-⭐ 658 · MATLAB · BSD-3-Clause · 推送 2026-09-30 · [GitHub](https://github.com/cs-chan/Exclusively-Dark-Image-Dataset) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **低光照图像数据集：7,363 张暗光图像带目标框标注**
 
@@ -11,7 +11,7 @@ CVIU2019 论文配套的 Exclusively Dark (ExDark) 数据集，收录 7,363 张�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # DataForScience/Graphs4Sci
 
-⭐ 50 · Jupyter Notebook · MIT · 推送 2026-05-09 · [GitHub](https://github.com/DataForScience/Graphs4Sci) · [官网](https://graphs4sci.substack.com/subscribe) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **图与网络算法的博客配套笔记本集合（25 篇）**
 
@@ -11,7 +11,7 @@ Data For Science（Bruno Gonçalves）Substack 专栏的代码仓库：每篇博
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

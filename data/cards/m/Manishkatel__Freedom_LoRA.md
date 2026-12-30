@@ -1,6 +1,6 @@
 # Manishkatel/Freedom_LoRA
 
-⭐ 13 · Python · 推送 2026-12-23 · [GitHub](https://github.com/Manishkatel/Freedom_LoRA) · 个人维护
+⭐ 13 · Python · 推送 2026-12-29 · [GitHub](https://github.com/Manishkatel/Freedom_LoRA) · [官网](https://freedomlora-docs.vercel.app) · 个人维护
 
 **研究者发布的 92.7M 参数 SDXL LoRA：生成佩戴正确施工 PPE 的图像**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Manishkatel/Freedom_LoRA 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-23", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-23", "2026-12-26", "2026-12-30"]
     y-axis "stars" 4 --> 14
     line [5, 6, 11, 12, 13, 13]
 ```
 
-2026-12-16 5 → 2026-12-29 13（+8）
+2026-12-16 5 → 2026-12-30 13（+8）
 
 
 ---

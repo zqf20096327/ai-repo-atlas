@@ -1,6 +1,6 @@
 # curiosity-ai/catalyst
 
-⭐ 864 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/curiosity-ai/catalyst) · 组织维护
+⭐ 865 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/curiosity-ai/catalyst) · 组织维护
 
 **C# 开发者的高速 NLP 库：分词、实体识别与嵌入训练**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "curiosity-ai/catalyst 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-15", "2026-12-30"]
     y-axis "stars" 863 --> 866
-    line [864, 865, 864, 864]
+    line [864, 865, 864, 865]
 ```
 
-2026-11-30 864 → 2026-12-29 864（+0）
+2026-12-01 864 → 2026-12-30 865（+1）
 
 
 ---

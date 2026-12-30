@@ -1,6 +1,6 @@
 # artyomsv/quil
 
-⭐ 35 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/artyomsv/quil) · [官网](https://quil.cc/) · 个人维护
+⭐ 35 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/artyomsv/quil) · [官网](https://quil.cc/) · 个人维护
 
 **面向 AI 开发者的终端复用器：重启后恢复工作区与 AI 会话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "artyomsv/quil 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-30"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-30 34 → 2026-12-29 35（+1）
+2026-12-01 34 → 2026-12-30 35（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mohsen1/llm-debugger-vscode-extension
 
-⭐ 361 · TypeScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/mohsen1/llm-debugger-vscode-extension) · 个人维护
+⭐ 362 · TypeScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/mohsen1/llm-debugger-vscode-extension) · 个人维护
 
 **VSCode 扩展：LLM 驱动真实调试器逐步定位并修复 bug**
 
@@ -46,12 +46,12 @@ VSCode 调试扩展，通过驱动真实调试器（设断点、单步、读取�
 ```mermaid
 xychart-beta
     title "mohsen1/llm-debugger-vscode-extension 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
     y-axis "stars" 360 --> 363
-    line [362, 361, 361]
+    line [362, 361, 362]
 ```
 
-2026-11-30 362 → 2026-12-29 361（-1）
+2026-12-01 362 → 2026-12-30 362（+0）
 
 
 ---

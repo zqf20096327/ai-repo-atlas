@@ -1,6 +1,6 @@
 # bxybfy-hash/kurolace-memory-models
 
-⭐ 29 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/bxybfy-hash/kurolace-memory-models) · [官网](https://huggingface.co/kurolace) · 个人维护 · 中文 README
+⭐ 30 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/bxybfy-hash/kurolace-memory-models) · [官网](https://huggingface.co/kurolace) · 个人维护 · 中文 README
 
 **为陪伴式 AI 长期记忆微调的中文端侧 embedding 与 reranker 模型套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bxybfy-hash/kurolace-memory-models 星数(近 14 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 1 --> 31
-    line [3, 6, 15, 18, 19, 20, 21, 22, 24, 25, 26, 28, 29, 29]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 1 --> 32
+    line [3, 6, 15, 18, 19, 20, 21, 22, 24, 25, 26, 28, 29, 30]
 ```
 
-2026-12-07 3 → 2026-12-29 29（+26）
+2026-12-07 3 → 2026-12-30 30（+27）
 
 
 ---

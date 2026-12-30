@@ -1,6 +1,6 @@
 # le-liang/wcmlbook
 
-⭐ 15 · Python · 推送 2026-03-06 · [GitHub](https://github.com/le-liang/wcmlbook) · [官网](https://www.cambridge.org/highereducation/books/wireless-communications-and-machine-learning/89C6FA4941FDB08A242870C4A56E4B2B#overview) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **无线通信与机器学习教材的配套 Python 复现代码库**
 

@@ -1,6 +1,6 @@
 # sfxnz/DeepSeek-V4.1-Flash-EXL3-vLLM-2x-DGX-Spark
 
-⭐ 29 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sfxnz/DeepSeek-V4.1-Flash-EXL3-vLLM-2x-DGX-Spark) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 2× DGX Spark 上以 vLLM 服务 DeepSeek-V4.1-Flash EXL3 的部署配方**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

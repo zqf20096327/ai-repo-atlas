@@ -1,6 +1,6 @@
 # NVIDIA/flashdreams
 
-⭐ 553 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/flashdreams) · [官网](https://nvidia.github.io/flashdreams/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向交互式自回归视频与世界模型的高性能推理服务库**
 
@@ -11,7 +11,7 @@ NVIDIA 维护的推理与 serving 库，面向交互式自回归视频模型与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # mlcommons/inference_results_v5.0
 
-⭐ 14 · HTML · 推送 2026-02-12 · [GitHub](https://github.com/mlcommons/inference_results_v5.0) · [官网](https://docs.mlcommons.org/inference_results_v5.0/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MLPerf Inference v5.0 基准测试的结果与代码仓库**
 

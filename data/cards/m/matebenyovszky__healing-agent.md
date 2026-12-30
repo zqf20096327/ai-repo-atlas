@@ -1,6 +1,6 @@
 # matebenyovszky/healing-agent
 
-⭐ 27 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/matebenyovszky/healing-agent) · [官网](https://agentplaybooks.ai) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/matebenyovszky/healing-agent) · [官网](https://agentplaybooks.ai) · 个人维护
 
 **给 Python 函数加装饰器，异常时由 AI 生成修复并重跑**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "matebenyovszky/healing-agent 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-30 26 → 2026-12-29 27（+1）
+2026-12-01 26 → 2026-12-30 27（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # bottradingnet/tradingview-mcp
 
-⭐ 10 · JavaScript · NOASSERTION · 推送 2026-08-23 · [GitHub](https://github.com/bottradingnet/tradingview-mcp) · 组织维护
+⭐ 11 · JavaScript · NOASSERTION · 推送 2026-08-23 · [GitHub](https://github.com/bottradingnet/tradingview-mcp) · 组织维护
 
 **通过 MCP 让 Claude 操控 TradingView 桌面图表的 84 工具服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bottradingnet/tradingview-mcp 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-27", "2026-12-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-27 10 → 2026-12-29 10（+0）
+2026-12-27 10 → 2026-12-30 11（+1）
 
 
 ---

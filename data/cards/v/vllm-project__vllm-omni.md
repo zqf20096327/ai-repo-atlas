@@ -1,6 +1,6 @@
 # vllm-project/vllm-omni
 
-⭐ 8,632 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/vllm-project/vllm-omni) · [官网](https://docs.vllm.ai/projects/vllm-omni) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向全模态模型的推理服务框架，扩展 vLLM 的多模态生成能力**
 
@@ -11,7 +11,7 @@ vLLM 官方社区发布的全模态模型服务框架，将 vLLM 原本面向文
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

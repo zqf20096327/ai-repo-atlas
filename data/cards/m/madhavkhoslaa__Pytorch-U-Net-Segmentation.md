@@ -1,6 +1,6 @@
 # madhavkhoslaa/Pytorch-U-Net-Segmentation
 
-⭐ 12 · Jupyter Notebook · GPL-3.0 · 推送 2026-02-03 · [GitHub](https://github.com/madhavkhoslaa/Pytorch-U-Net-Segmentation) · [官网](https://arxiv.org/abs/1505.04597) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **U-Net 语义分割的 PyTorch 实现，含 one-hot 编码工具**
 
@@ -11,7 +11,7 @@ U-Net 论文的 PyTorch 实现仓库，用于图像语义分割训练。提供�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

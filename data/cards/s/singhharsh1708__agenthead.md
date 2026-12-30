@@ -1,6 +1,6 @@
 # singhharsh1708/agenthead
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/singhharsh1708/agenthead) · [官网](https://singhharsh1708.github.io/agenthead/) · 个人维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/singhharsh1708/agenthead) · [官网](https://singhharsh1708.github.io/agenthead/) · 个人维护
 
 **给编码 agent 的本地上下文层：按任务打包上下文并记录验证**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "singhharsh1708/agenthead 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-29 3（+0）
+2026-12-16 3 → 2026-12-30 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # token-hunter/CrewVela
 
-⭐ 32 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/token-hunter/CrewVela) · [官网](https://github.com/token-hunter/CrewVela/blob/main/docs/downloads.md) · 个人维护 · 中文 README
+⭐ 33 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/token-hunter/CrewVela) · [官网](https://github.com/token-hunter/CrewVela/blob/main/docs/downloads.md) · 个人维护 · 中文 README
 
 **多 Agent 桌面工作台：组织 Claude Code、Codex 等协作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "token-hunter/CrewVela 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-14", "2026-12-17", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 22 --> 33
-    line [23, 25, 26, 28, 29, 30, 32, 32]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-14", "2026-12-17", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 22 --> 34
+    line [23, 25, 26, 28, 29, 30, 32, 33]
 ```
 
-2026-11-30 23 → 2026-12-29 32（+9）
+2026-12-01 23 → 2026-12-30 33（+10）
 
 
 ---

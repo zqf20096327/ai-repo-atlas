@@ -1,6 +1,6 @@
 # FluxML/DaggerFlux.jl
 
-⭐ 69 · Julia · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/FluxML/DaggerFlux.jl) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Julia 包：为 Flux 模型提供跨多 worker/GPU 的分布式微分流水线**
 
@@ -11,7 +11,7 @@ Dagger.jl 与 Flux.jl 的早期集成包，通过 Dagger 的任务图调度将 F
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

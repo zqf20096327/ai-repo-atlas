@@ -1,6 +1,6 @@
 # Ginfofinance/BovDBrepository
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-08-25 · [GitHub](https://github.com/Ginfofinance/BovDBrepository) · [官网](https://doi.org/10.7910/DVN/TMB4IG) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 ML 研究者提供巴西 B3 全市场股票行情开放数据集**
 
@@ -11,7 +11,7 @@ BovDB 是覆盖巴西 B3 交易所全部上市股票（ON/PN/UNT/BDR）的历史
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

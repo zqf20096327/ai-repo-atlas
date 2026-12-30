@@ -1,6 +1,6 @@
 # Anil-matcha/Awesome-GPT-Image-2-API-Prompts
 
-⭐ 27 · 推送 2026-10-01 · [GitHub](https://github.com/Anil-matcha/Awesome-GPT-Image-2-API-Prompts) · [官网](https://muapi.ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **GPT-Image-2 提示词策展清单：人像/海报/插画等即用提示词**
 

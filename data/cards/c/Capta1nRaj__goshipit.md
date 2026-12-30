@@ -1,6 +1,6 @@
 # Capta1nRaj/goshipit
 
-⭐ 37 · JavaScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/Capta1nRaj/goshipit) · [官网](https://www.npmjs.com/package/goshipit) · 个人维护
+⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/Capta1nRaj/goshipit) · [官网](https://www.npmjs.com/package/goshipit) · 个人维护
 
 **面向 AI 编程工具的上线前代码库审计技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Capta1nRaj/goshipit 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-29"]
-    y-axis "stars" 33 --> 38
-    line [34, 35, 36, 37, 37]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-30"]
+    y-axis "stars" 33 --> 39
+    line [34, 35, 36, 37, 38]
 ```
 
-2026-11-30 34 → 2026-12-29 37（+3）
+2026-12-01 34 → 2026-12-30 38（+4）
 
 
 ---

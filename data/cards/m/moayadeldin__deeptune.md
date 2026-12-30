@@ -1,6 +1,6 @@
 # moayadeldin/deeptune
 
-⭐ 19 · Python · 推送 2026-12-22 · [GitHub](https://github.com/moayadeldin/deeptune) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向多模态数据的 AutoML 深度学习训练工具**
 

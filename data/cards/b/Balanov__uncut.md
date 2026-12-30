@@ -1,6 +1,6 @@
 # Balanov/uncut
 
-⭐ 105 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Balanov/uncut) · [官网](https://balanov.pro/uncut/) · 个人维护
+⭐ 106 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Balanov/uncut) · [官网](https://balanov.pro/uncut/) · 个人维护
 
 **给开发者的无头无损编码 Agent 运行壳（单二进制 CLI）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Balanov/uncut 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-29"]
-    y-axis "stars" 100 --> 106
-    line [102, 101, 102, 103, 105, 105]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-30"]
+    y-axis "stars" 100 --> 107
+    line [102, 101, 102, 103, 105, 106]
 ```
 
-2026-11-30 102 → 2026-12-29 105（+3）
+2026-12-01 102 → 2026-12-30 106（+4）
 
 
 ---

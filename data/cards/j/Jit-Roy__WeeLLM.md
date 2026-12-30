@@ -1,6 +1,6 @@
 # Jit-Roy/WeeLLM
 
-⭐ 170 · Python · 推送 2026-12-11 · [GitHub](https://github.com/Jit-Roy/WeeLLM) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给低显存机器流式运行大型扩散模型的推理库**
 

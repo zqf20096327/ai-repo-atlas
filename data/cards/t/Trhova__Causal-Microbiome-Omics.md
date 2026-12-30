@@ -1,6 +1,6 @@
 # Trhova/Causal-Microbiome-Omics
 
-⭐ 19 · Python · 推送 2026-01-15 · [GitHub](https://github.com/Trhova/Causal-Microbiome-Omics) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向微生物组/多组学研究者的因果推断入门指南（含玩具数据与代码）**
 

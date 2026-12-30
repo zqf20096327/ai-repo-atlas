@@ -1,6 +1,6 @@
 # jose-compu/logosdb
 
-⭐ 14 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jose-compu/logosdb) · [官网](https://jose-compu.github.io/logosdb/) · 个人维护
+⭐ 14 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/jose-compu/logosdb) · [官网](https://jose-compu.github.io/logosdb/) · 个人维护
 
 **面向 agent 记忆与 RAG 的嵌入式向量数据库，零配置**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jose-compu/logosdb 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-30"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-30 13 → 2026-12-29 14（+1）
+2026-12-01 13 → 2026-12-30 14（+1）
 
 
 ---

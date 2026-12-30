@@ -1,6 +1,6 @@
 # cap-ntu/Video-to-Retail-Platform
 
-⭐ 146 · Python · Apache-2.0 · 推送 2026-02-23 · [GitHub](https://github.com/cap-ntu/Video-to-Retail-Platform) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **视频-商品-广告多模态分析系统，支撑推荐与视频检索等应用**
 
@@ -11,7 +11,7 @@ Hysia 是基于多模态学习的视频、商品与广告分析系统（Hysia Vi
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

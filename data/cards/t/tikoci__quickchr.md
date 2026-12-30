@@ -1,6 +1,6 @@
 # tikoci/quickchr
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tikoci/quickchr) · [官网](https://tikoci.github.io/p/quickchr) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tikoci/quickchr) · [官网](https://tikoci.github.io/p/quickchr) · 个人维护
 
 **用 QEMU 下载、启动和管理 MikroTik CHR 虚拟机的 CLI/库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tikoci/quickchr 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-30"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-30 10 → 2026-12-29 12（+2）
+2026-12-01 10 → 2026-12-30 12（+2）
 
 
 ---

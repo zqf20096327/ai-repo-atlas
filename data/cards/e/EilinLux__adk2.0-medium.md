@@ -1,6 +1,6 @@
 # EilinLux/adk2.0-medium
 
-⭐ 25 · Python · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/EilinLux/adk2.0-medium) · [官网](https://medium.com/@ailluzdatascience/list/agent-developer-kit-adk-5d957c62e9a9 ) · 个人维护
+⭐ 25 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/EilinLux/adk2.0-medium) · [官网](https://medium.com/@ailluzdatascience/list/agent-developer-kit-adk-5d957c62e9a9 ) · 个人维护
 
 **Google ADK 2.0 教程系列的配套实现仓库（SostaApp 示例）**
 
@@ -46,12 +46,12 @@ Medium 上 ADK 2.0 教程系列的代码实现仓库，每篇文章对应一个 
 ```mermaid
 xychart-beta
     title "EilinLux/adk2.0-medium 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-30"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-30 24 → 2026-12-29 25（+1）
+2026-12-01 24 → 2026-12-30 25（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # pauloacs/Solving-Poisson-s-Equation-through-DL-for-CFD-apllications
 
-⭐ 12 · C++ · MIT · 推送 2026-01-15 · [GitHub](https://github.com/pauloacs/Solving-Poisson-s-Equation-through-DL-for-CFD-apllications) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用深度学习求解 CFD 压力泊松方程的代理模型代码库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

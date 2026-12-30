@@ -1,6 +1,6 @@
 # mozilla-ai/any-agent
 
-⭐ 1,271 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/mozilla-ai/any-agent) · [官网](https://docs.mozilla.ai/any-agent) · 组织维护
+⭐ 1,272 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/mozilla-ai/any-agent) · [官网](https://docs.mozilla.ai/any-agent) · 组织维护
 
 **统一 API 调用与评测多种 agent 框架的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mozilla-ai/any-agent 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 1263 --> 1272
-    line [1264, 1266, 1267, 1268, 1269, 1270, 1271, 1271]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 1263 --> 1273
+    line [1264, 1266, 1267, 1268, 1269, 1270, 1271, 1272]
 ```
 
-2026-11-30 1,264 → 2026-12-29 1,271（+7）
+2026-12-01 1,264 → 2026-12-30 1,272（+8）
 
 
 ---

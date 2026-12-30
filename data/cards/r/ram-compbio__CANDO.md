@@ -1,6 +1,6 @@
 # ram-compbio/CANDO
 
-⭐ 44 · Python · BSD-3-Clause · 推送 2026-07-23 · [GitHub](https://github.com/ram-compbio/CANDO) · [官网](http://compbio.org/protinfo/cando) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多尺度药物发现、重定位与设计平台，供计算生物医学研究者使用**
 
@@ -11,7 +11,7 @@ CANDO 是一个面向治疗药物发现、重定位与设计的多尺度计算�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

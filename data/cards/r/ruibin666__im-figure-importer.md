@@ -1,6 +1,6 @@
 # ruibin666/im-figure-importer
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/ruibin666/im-figure-importer) · 个人维护 · 中文 README
+⭐ 3 · Python · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/ruibin666/im-figure-importer) · 个人维护 · 中文 README
 
 **Blender 扩展：导入 Genesis 角色并经 MCP 供 AI Agent 操控**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ruibin666/im-figure-importer 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-29 3（+0）
+2026-12-27 3 → 2026-12-30 3（+0）
 
 
 ---

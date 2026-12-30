@@ -1,6 +1,6 @@
 # pytorch/xla
 
-⭐ 2,811 · C++ · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/pytorch/xla) · [官网](https://pytorch.org/xla) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 PyTorch 在 XLA 设备（Google TPU）上运行的 Python 包**
 
@@ -11,7 +11,7 @@ PyTorch/XLA 是一个 Python 包，通过 XLA 深度学习编译器连接 PyTorc
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

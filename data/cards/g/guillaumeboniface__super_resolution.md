@@ -1,6 +1,6 @@
 # guillaumeboniface/super_resolution
 
-⭐ 25 · Jupyter Notebook · 推送 2026-04-09 · [GitHub](https://github.com/guillaumeboniface/super_resolution) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **SR3 论文图像超分辨率复现：16x16→128x128 扩散模型**
 

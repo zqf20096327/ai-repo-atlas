@@ -1,6 +1,6 @@
 # Constantine-Kostikas/memorable
 
-⭐ 3 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Constantine-Kostikas/memorable) · [官网](https://constantine-kostikas.github.io/memorable/) · 个人维护
+⭐ 4 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Constantine-Kostikas/memorable) · [官网](https://constantine-kostikas.github.io/memorable/) · 个人维护
 
 **为 Claude Code 提供本地持久化可检索记忆的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Constantine-Kostikas/memorable 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-30 3 → 2026-12-29 3（+0）
+2026-12-01 3 → 2026-12-30 4（+1）
 
 
 ---

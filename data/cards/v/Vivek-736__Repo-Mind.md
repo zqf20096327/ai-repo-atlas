@@ -1,6 +1,6 @@
 # Vivek-736/Repo-Mind
 
-⭐ 89 · TypeScript · MIT · 推送 2026-06-17 · [GitHub](https://github.com/Vivek-736/Repo-Mind) · [官网](https://repo-mind-sigma.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 GitHub 仓库 AI 文档生成与代码问答平台**
 
@@ -11,7 +11,7 @@ RepoMind 是一个基于 Next.js 的 Web 应用：接入 GitHub 账号后，用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

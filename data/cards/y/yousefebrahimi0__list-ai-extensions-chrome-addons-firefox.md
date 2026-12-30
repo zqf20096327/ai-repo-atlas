@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yousefebrahimi0/list-ai-extensions-chrome-addons-firefox 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 125 --> 127
     line [126, 126]
 ```
 
-2026-11-30 126 → 2026-12-29 126（+0）
+2026-12-01 126 → 2026-12-30 126（+0）
 
 
 ---

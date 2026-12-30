@@ -1,6 +1,6 @@
 # phodal/coca
 
-⭐ 987 · Go · MPL-2.0 · 推送 2026-01-06 · [GitHub](https://github.com/phodal/coca) · [官网](https://coca.migration.ink/) · 个人维护 · 中文 README
+⭐ 988 · Go · MPL-2.0 · 推送 2026-01-06 · [GitHub](https://github.com/phodal/coca) · [官网](https://coca.migration.ink/) · 个人维护 · 中文 README
 
 **遗留系统重构与分析工具箱：调用图、坏味道、依赖与 Git 分析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "phodal/coca 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-18", "2026-12-30"]
     y-axis "stars" 986 --> 990
-    line [989, 988, 987, 987]
+    line [989, 988, 987, 988]
 ```
 
-2026-11-30 989 → 2026-12-29 987（-2）
+2026-12-01 989 → 2026-12-30 988（-1）
 
 
 ---

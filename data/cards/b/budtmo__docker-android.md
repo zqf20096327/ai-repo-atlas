@@ -1,6 +1,6 @@
 # budtmo/docker-android
 
-⭐ 16,351 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/budtmo/docker-android) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **容器化 Android 模拟器镜像，供开发测试与 AI-Agent 控制模拟器**
 
@@ -11,7 +11,7 @@ Docker-Android 是一个用于 Android 相关工作的 Docker 镜像，可用于
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

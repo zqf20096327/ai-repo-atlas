@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LJungang/Awesome-Video-Reasoning-Landscape 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 194 --> 196
     line [195, 195]
 ```
 
-2026-11-30 195 → 2026-12-29 195（+0）
+2026-12-01 195 → 2026-12-30 195（+0）
 
 
 ---

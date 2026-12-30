@@ -1,6 +1,6 @@
 # herdodp/snapgent-connector
 
-⭐ 413 · JavaScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/herdodp/snapgent-connector) · [官网](https://herdodp.github.io/snapgent-connector/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将网页 AI 聊天接入 VS Code 等 MCP 目标的浏览器扩展与本地桥**
 
@@ -11,7 +11,7 @@ snapgentV3 由浏览器扩展与本地桥组成：用户在支持的 AI 聊天�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

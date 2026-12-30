@@ -1,6 +1,6 @@
 # netzpirat/openclaw-trading-agent
 
-⭐ 451 · Python · 推送 2026-11-16 · [GitHub](https://github.com/netzpirat/openclaw-trading-agent) · [官网](https://agentvps.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LLM 驱动的加密货币交易 agent，接入 Hyperliquid 自动执行交易**
 

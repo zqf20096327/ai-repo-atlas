@@ -1,6 +1,6 @@
 # xvxv-stack7/android-claude-wechat
 
-⭐ 14 · Shell · MIT · 推送 2026-08-03 · [GitHub](https://github.com/xvxv-stack7/android-claude-wechat) · [官网](http://claudecode.miyohost.cn/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **一条命令在安卓 Termux 上运行 Claude Code 并接入微信**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

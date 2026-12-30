@@ -1,6 +1,6 @@
 # jterrazz/spwn
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jterrazz/spwn) · [官网](https://spwn.sh) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/jterrazz/spwn) · [官网](https://spwn.sh) · 个人维护
 
 **为 AI agent 配置专属机器的声明式管理工具（macOS）**
 
@@ -46,12 +46,12 @@ Spwn 将一个 Machinefile 声明转换为可工作的机器（本机 Mac 或其
 ```mermaid
 xychart-beta
     title "jterrazz/spwn 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-30 15（+0）
 
 
 ---

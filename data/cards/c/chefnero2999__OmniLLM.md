@@ -1,6 +1,6 @@
 # chefnero2999/OmniLLM
 
-⭐ 3 · Kotlin · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/chefnero2999/OmniLLM) · [官网](https://github.com/chefnero2999/OmniLLM/releases/latest) · 个人维护
+⭐ 4 · Kotlin · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/chefnero2999/OmniLLM) · [官网](https://github.com/chefnero2999/OmniLLM/releases/latest) · 个人维护
 
 **Android 零账号 AI 工作台：本地 GGUF 离线推理+免密钥云端路由**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "chefnero2999/OmniLLM 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-29 3（+0）
+2026-12-14 3 → 2026-12-30 4（+1）
 
 
 ---

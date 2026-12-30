@@ -1,6 +1,6 @@
 # aj-geddes/claude-code-bmad-skills
 
-⭐ 498 · Shell · NOASSERTION · 推送 2026-06-20 · [GitHub](https://github.com/aj-geddes/claude-code-bmad-skills) · 个人维护
+⭐ 499 · Shell · NOASSERTION · 推送 2026-06-20 · [GitHub](https://github.com/aj-geddes/claude-code-bmad-skills) · 个人维护
 
 **把 BMAD 敏捷方法接入 Claude Code 的规划编排插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aj-geddes/claude-code-bmad-skills 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-30"]
     y-axis "stars" 496 --> 500
-    line [497, 498, 499, 498, 497, 498, 498]
+    line [497, 498, 499, 498, 497, 498, 499]
 ```
 
-2026-11-30 497 → 2026-12-29 498（+1）
+2026-12-01 497 → 2026-12-30 499（+2）
 
 
 ---

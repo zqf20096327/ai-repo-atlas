@@ -1,6 +1,6 @@
 # Phrourios/photophore
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Phrourios/photophore) · [官网](https://photophore.dev) · 组织维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Phrourios/photophore) · [官网](https://photophore.dev) · 组织维护
 
 **自托管 AI 的安全监控：发现无鉴权服务并留存证据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Phrourios/photophore 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-30"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-12-24 8 → 2026-12-29 8（+0）
+2026-12-24 8 → 2026-12-30 8（+0）
 
 
 ---

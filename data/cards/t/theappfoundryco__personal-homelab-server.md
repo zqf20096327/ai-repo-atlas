@@ -1,6 +1,6 @@
 # theappfoundryco/personal-homelab-server
 
-⭐ 10 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/theappfoundryco/personal-homelab-server) · [官网](https://theappfoundry.co/homelab) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管个人助理套件：仪表盘+Telegram机器人+本地AI可选应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # RavenscarAI/WholeChip
 
-⭐ 12 · Swift · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/RavenscarAI/WholeChip) · [官网](https://ravenscar.ai/wholechip) · 组织维护
+⭐ 18 · Swift · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/RavenscarAI/WholeChip) · [官网](https://ravenscar.ai/wholechip) · 组织维护
 
 **Apple M6 上利用 FP8 GPU 与神经引擎的 Swift LLM 训练引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RavenscarAI/WholeChip 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 11 --> 19
+    line [12, 18]
 ```
 
-2026-12-28 12 → 2026-12-29 12（+0）
+2026-12-28 12 → 2026-12-30 18（+6）
 
 
 ---

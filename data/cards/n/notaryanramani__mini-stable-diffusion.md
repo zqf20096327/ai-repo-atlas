@@ -1,6 +1,6 @@
 # notaryanramani/mini-stable-diffusion
 
-⭐ 11 · Python · 推送 2026-04-29 · [GitHub](https://github.com/notaryanramani/mini-stable-diffusion) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **仅用 PyTorch 的精简 Stable Diffusion 文生图实现**
 

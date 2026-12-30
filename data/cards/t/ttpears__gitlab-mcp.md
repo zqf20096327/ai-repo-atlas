@@ -1,6 +1,6 @@
 # ttpears/gitlab-mcp
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ttpears/gitlab-mcp) · [官网](https://www.npmjs.com/package/@ttpears/gitlab-mcp-server) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ttpears/gitlab-mcp) · [官网](https://www.npmjs.com/package/@ttpears/gitlab-mcp-server) · 个人维护
 
 **连接 AI 客户端与 GitLab 的 MCP 服务器，提供搜索/读仓/MR 等工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ttpears/gitlab-mcp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-30 13（+0）
 
 
 ---

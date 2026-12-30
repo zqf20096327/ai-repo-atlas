@@ -1,6 +1,6 @@
 # MJAHMADEE/Cataract-LMM
 
-⭐ 18 · Jupyter Notebook · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/MJAHMADEE/Cataract-LMM) · [官网](https://mjahmadee.github.io/Cataract-LMM/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **白内障手术视频分析框架：分割、分期识别与技能评估**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

@@ -1,6 +1,6 @@
 # botkop/akkordeon
 
-⭐ 58 · Scala · 推送 2026-01-06 · [GitHub](https://github.com/botkop/akkordeon) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Akka actor 训练分布式神经网络的 Scala 实验项目**
 

@@ -1,6 +1,6 @@
 # betweentwomidnights/gary-localhost-installer
 
-⭐ 13 · Python · 推送 2026-12-25 · [GitHub](https://github.com/betweentwomidnights/gary-localhost-installer) · [官网](https://thecollabagepatch.com) · 个人维护
+⭐ 13 · Python · 推送 2026-12-29 · [GitHub](https://github.com/betweentwomidnights/gary-localhost-installer) · [官网](https://thecollabagepatch.com) · 个人维护
 
 **本地运行 9 个音乐生成模型的桌面控制中心**
 
@@ -47,12 +47,12 @@ gary4local 是 gary4juce 的一键安装与控制中心，用 Tauri/Rust/Svelte 
 ```mermaid
 xychart-beta
     title "betweentwomidnights/gary-localhost-installer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-30"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-30 13（+1）
 
 
 ---

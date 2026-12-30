@@ -1,6 +1,6 @@
 # SHARUN266/AI-mock-interview
 
-⭐ 31 · JavaScript · 推送 2026-01-01 · [GitHub](https://github.com/SHARUN266/AI-mock-interview) · [官网](https://ai-interview-mocker-two.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向求职者的 AI 模拟面试平台，用 Gemini 生成问题与反馈**
 

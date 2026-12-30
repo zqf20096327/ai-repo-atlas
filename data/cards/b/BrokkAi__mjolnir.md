@@ -1,6 +1,6 @@
 # BrokkAi/mjolnir
 
-⭐ 144 · Go · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/BrokkAi/mjolnir) · [官网](https://mjolnir.slopcop.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多编码 Agent 的终端/Web 控制平面：持久会话与配额管理**
 
@@ -11,7 +11,7 @@ Rust 编写的终端仪表盘与后台服务，基于 Agent Client Protocol 管�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # emarco177/langgraph-course
 
-⭐ 770 · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/emarco177/langgraph-course) · [官网](https://www.udemy.com/course/langchain/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 LangGraph 实战课程，动手构建生产级 LLM Agent**
 
@@ -11,7 +11,7 @@ Udemy 课程配套的实战代码仓库：每个分支是一个项目、每个 c
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

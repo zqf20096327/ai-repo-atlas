@@ -1,6 +1,6 @@
 # varun29ankuS/shodh-memory
 
-⭐ 337 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/varun29ankuS/shodh-memory) · [官网](https://www.shodh-memory.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 代理与机器人的本地持久记忆：单个 Rust 二进制、无 LLM 调用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

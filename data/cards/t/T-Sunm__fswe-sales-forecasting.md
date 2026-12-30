@@ -1,6 +1,6 @@
 # T-Sunm/fswe-sales-forecasting
 
-⭐ 13 · Jupyter Notebook · 推送 2026-03-26 · [GitHub](https://github.com/T-Sunm/fswe-sales-forecasting) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向天气敏感零售需求的端到端销量预测与 XAI 系统**
 

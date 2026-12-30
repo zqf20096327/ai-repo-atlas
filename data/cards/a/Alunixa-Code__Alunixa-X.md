@@ -1,6 +1,6 @@
 # Alunixa-Code/Alunixa-X
 
-⭐ 12 · Rust · AGPL-3.0 · 推送 2026-10-23 · [GitHub](https://github.com/Alunixa-Code/Alunixa-X) · [官网](https://github.com/Alunixa-Code/Alunixa-X/releases/latest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **桌面 AI Agent 控制系统：统一管理 Codex 的供应商、模型与工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

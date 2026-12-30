@@ -1,6 +1,6 @@
 # OxWearables/stepcount
 
-⭐ 57 · Jupyter Notebook · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/OxWearables/stepcount) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于基础模型的手腕加速度计计步命令行工具**
 
@@ -11,7 +11,7 @@ OxWearables 出品的计步 CLI 工具：使用在英国生物银行大规模加
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

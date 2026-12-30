@@ -1,6 +1,6 @@
 # sudokku/ferrite-nn
 
-⭐ 12 · Rust · 推送 2026-03-05 · [GitHub](https://github.com/sudokku/ferrite-nn) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **纯 Rust 从零实现的神经网络库，附 JSON REST API 训练服务**
 

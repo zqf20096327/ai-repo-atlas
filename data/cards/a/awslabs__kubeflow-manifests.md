@@ -1,6 +1,6 @@
 # awslabs/kubeflow-manifests
 
-⭐ 185 · YAML · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/awslabs/kubeflow-manifests) · [官网](https://awslabs.github.io/kubeflow-manifests/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Kubeflow 在 AWS 上的发行版：提供集成 AWS 服务的 manifests 部署方案**
 
@@ -11,7 +11,7 @@ AWS 维护的 Kubeflow 开源发行版仓库，核心内容是一套 Kubeflow ma
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

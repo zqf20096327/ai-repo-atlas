@@ -1,6 +1,6 @@
 # iosaka-co/hipocampo
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/iosaka-co/hipocampo) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/iosaka-co/hipocampo) · 个人维护
 
 **AI agent 共享长期记忆：自托管 MCP 记忆服务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "iosaka-co/hipocampo 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-28 3 → 2026-12-29 3（+0）
+2026-12-28 3 → 2026-12-30 4（+1）
 
 
 ---

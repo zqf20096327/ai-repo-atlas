@@ -1,6 +1,6 @@
 # rhammell/planesnet
 
-⭐ 30 · 推送 2026-01-15 · [GitHub](https://github.com/rhammell/planesnet) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **飞机检测训练数据集：3.2 万张 Planet 卫星影像标注切片**
 

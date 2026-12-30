@@ -1,6 +1,6 @@
 # CYNERGY-APP/paradox
 
-⭐ 9 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/CYNERGY-APP/paradox) · [官网](https://cyn.ai) · 个人维护
+⭐ 9 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/CYNERGY-APP/paradox) · [官网](https://cyn.ai) · 个人维护
 
 **为 AI Agent 的 Markdown 指令文件做矛盾与冲突检测的分析引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CYNERGY-APP/paradox 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-30"]
     y-axis "stars" 3 --> 10
     line [4, 8, 9, 9]
 ```
 
-2026-12-24 4 → 2026-12-29 9（+5）
+2026-12-24 4 → 2026-12-30 9（+5）
 
 
 ---

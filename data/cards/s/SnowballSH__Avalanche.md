@@ -1,6 +1,6 @@
 # SnowballSH/Avalanche
 
-⭐ 114 · Zig · GPL-3.0 · 推送 2026-10-23 · [GitHub](https://github.com/SnowballSH/Avalanche) · [官网](https://avalanche.snowballsh.com) · 个人维护 · 中文 README
+⭐ 114 · Zig · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/SnowballSH/Avalanche) · [官网](https://avalanche.snowballsh.com) · 个人维护 · 中文 README
 
 **Zig 编写的 UCI 国际象棋引擎，NNUE 评估**
 
@@ -46,12 +46,12 @@ Avalanche 是首个用 Zig 语言编写的 UCI 国际象棋引擎，评估采用
 ```mermaid
 xychart-beta
     title "SnowballSH/Avalanche 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 113 --> 115
     line [114, 114]
 ```
 
-2026-11-30 114 → 2026-12-29 114（+0）
+2026-12-01 114 → 2026-12-30 114（+0）
 
 
 ---

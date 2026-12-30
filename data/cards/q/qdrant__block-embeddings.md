@@ -1,6 +1,6 @@
 # qdrant/block-embeddings
 
-⭐ 28 · Python · 推送 2026-06-23 · [GitHub](https://github.com/qdrant/block-embeddings) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **稠密向量到块向量的可训练变换：置信度估计与稀疏化**
 

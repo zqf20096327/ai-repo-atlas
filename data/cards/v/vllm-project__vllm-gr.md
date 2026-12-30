@@ -1,6 +1,6 @@
 # vllm-project/vllm-gr
 
-⭐ 279 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/vllm-project/vllm-gr) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **为生成式推荐模型提供 vLLM 高效推理的扩展框架**
 
@@ -11,7 +11,7 @@ vLLM-GR 是 vLLM 的独立扩展，为自回归生成式推荐模型提供推理
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # AmrShaaban99/super-resolution
 
-⭐ 37 · Jupyter Notebook · 推送 2026-04-06 · [GitHub](https://github.com/AmrShaaban99/super-resolution) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **七个深度学习超分辨率模型的实现与 Tkinter GUI**
 

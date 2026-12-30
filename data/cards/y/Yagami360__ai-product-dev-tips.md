@@ -1,6 +1,6 @@
 # Yagami360/ai-product-dev-tips
 
-⭐ 30 · Python · 推送 2026-12-10 · [GitHub](https://github.com/Yagami360/ai-product-dev-tips) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 产品开发全流程的技巧文章目录集**
 

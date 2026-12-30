@@ -1,6 +1,6 @@
 # ac12644/langgraph-starter-kit
 
-⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/ac12644/langgraph-starter-kit) · [官网](https://www.npmjs.com/package/create-langgraph-app   ) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LangGraph 多智能体应用脚手架：一键生成可运行项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

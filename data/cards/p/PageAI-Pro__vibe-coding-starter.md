@@ -1,6 +1,6 @@
 # PageAI-Pro/vibe-coding-starter
 
-⭐ 366 · TypeScript · NOASSERTION · 推送 2026-03-29 · [GitHub](https://github.com/PageAI-Pro/vibe-coding-starter) · [官网](https://pageai.pro/blog/vibe-coding-starter-guide) · 组织维护
+⭐ 365 · TypeScript · NOASSERTION · 推送 2026-03-29 · [GitHub](https://github.com/PageAI-Pro/vibe-coding-starter) · [官网](https://pageai.pro/blog/vibe-coding-starter-guide) · 组织维护
 
 **AI 网站生成工具的 starter 模板（配套教程）**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "PageAI-Pro/vibe-coding-starter 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 365 --> 368
-    line [367, 366, 366]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 364 --> 368
+    line [367, 366, 365]
 ```
 
-2026-11-30 367 → 2026-12-29 366（-1）
+2026-12-01 367 → 2026-12-30 365（-2）
 
 
 ---

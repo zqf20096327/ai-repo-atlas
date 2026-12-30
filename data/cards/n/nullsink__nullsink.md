@@ -1,6 +1,6 @@
 # nullsink/nullsink
 
-⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/nullsink/nullsink) · [官网](https://nullsink.is/) · 组织维护
+⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/nullsink/nullsink) · [官网](https://nullsink.is/) · 组织维护
 
 **无账户加密货币付费的模型 API 计量代理服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nullsink/nullsink 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-30"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-23 12 → 2026-12-29 12（+0）
+2026-12-23 12 → 2026-12-30 12（+0）
 
 
 ---

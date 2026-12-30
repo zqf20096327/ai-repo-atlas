@@ -1,6 +1,6 @@
 # microsoft/Agents
 
-⭐ 1,134 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/Agents) · [官网](https://aka.ms/agentsdkdocs) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **微软多渠道 agent 构建接入 SDK：面向企业开发者**
 
@@ -11,7 +11,7 @@ Microsoft 365 Agents SDK 用于创建可部署到 Microsoft 365 Copilot、Teams�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

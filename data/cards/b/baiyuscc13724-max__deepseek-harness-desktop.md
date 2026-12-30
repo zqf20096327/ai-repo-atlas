@@ -1,6 +1,6 @@
 # baiyuscc13724-max/deepseek-harness-desktop
 
-⭐ 11 · JavaScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/baiyuscc13724-max/deepseek-harness-desktop) · [官网](https://github.com/baiyuscc13724-max/deepseek-harness-desktop/releases/latest) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/baiyuscc13724-max/deepseek-harness-desktop) · [官网](https://github.com/baiyuscc13724-max/deepseek-harness-desktop/releases/latest) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的中文 Windows/macOS 桌面客户端，含桌宠与插件市场**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "baiyuscc13724-max/deepseek-harness-desktop 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

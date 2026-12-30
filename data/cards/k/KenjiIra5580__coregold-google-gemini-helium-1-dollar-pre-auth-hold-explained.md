@@ -1,6 +1,6 @@
 # KenjiIra5580/coregold-google-gemini-helium-1-dollar-pre-auth-hold-explained
 
-⭐ 14 · 推送 2026-12-23 · [GitHub](https://github.com/KenjiIra5580/coregold-google-gemini-helium-1-dollar-pre-auth-hold-explained) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 25 · 推送 2026-12-23 · [GitHub](https://github.com/KenjiIra5580/coregold-google-gemini-helium-1-dollar-pre-auth-hold-explained) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **讲解 Google 绑卡 $1 预授权冻结原理的教程**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "KenjiIra5580/coregold-google-gemini-helium-1-dollar-pre-auth-hold-explained 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 12 --> 26
+    line [13, 14, 25]
 ```
 
-2026-12-24 13 → 2026-12-29 14（+1）
+2026-12-24 13 → 2026-12-30 25（+12）
 
 
 ---

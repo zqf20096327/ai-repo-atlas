@@ -1,6 +1,6 @@
 # pykt-team/pykt-toolkit
 
-⭐ 468 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/pykt-team/pykt-toolkit) · [官网](https://pykt.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 PyTorch 的深度知识追踪模型基准测试库**
 
@@ -11,7 +11,7 @@ pyKT 是基于 PyTorch 构建的 Python 库，用于训练深度学习知识追�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

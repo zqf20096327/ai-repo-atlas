@@ -1,6 +1,6 @@
 # Tranvanviet27/NLP-LLM-Fine-Tuning-Studio
 
-⭐ 58 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/Tranvanviet27/NLP-LLM-Fine-Tuning-Studio) · 个人维护
+⭐ 58 · HTML · 推送 2026-12-29 · [GitHub](https://github.com/Tranvanviet27/NLP-LLM-Fine-Tuning-Studio) · 个人维护
 
 **面向多语言场景的 LLM 微调训练框架与评测工具集**
 
@@ -45,12 +45,12 @@ PolyglotMind 提供模块化的 LLM 有监督微调编排层：包含训练调�
 ```mermaid
 xychart-beta
     title "Tranvanviet27/NLP-LLM-Fine-Tuning-Studio 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-30"]
     y-axis "stars" 56 --> 59
     line [57, 58, 58]
 ```
 
-2026-11-30 57 → 2026-12-29 58（+1）
+2026-12-01 57 → 2026-12-30 58（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # pytorch/ao
 
-⭐ 3,054 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/pytorch/ao) · [官网](https://pytorch.org/ao/stable/index.html) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PyTorch 原生量化库：为训练与推理提供低精度量化工作流**
 
@@ -11,7 +11,7 @@ TorchAO 是面向原生 PyTorch 的量化库，提供 int4/int8/float8/MXFP8 等
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

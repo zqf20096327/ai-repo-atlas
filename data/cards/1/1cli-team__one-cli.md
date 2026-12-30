@@ -1,6 +1,6 @@
 # 1cli-team/one-cli
 
-⭐ 12 · Go · 推送 2026-12-17 · [GitHub](https://github.com/1cli-team/one-cli) · [官网](https://www.1cli.dev) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向 AI 编程时代的多语言工作区管理与零落盘密钥 CLI**
 

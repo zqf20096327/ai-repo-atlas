@@ -1,6 +1,6 @@
 # ryanduguid/DrDebits
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ryanduguid/DrDebits) · [官网](https://duguid.com.au/tools/refusals/#drdebits) · 个人维护
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ryanduguid/DrDebits) · [官网](https://duguid.com.au/tools/refusals/#drdebits) · 个人维护
 
 **面向澳洲税务从业者的 LLM 护栏与合规检查工具**
 
@@ -46,12 +46,12 @@ DrDebits 将 TPB 框架、APES 110、APES 220 及 AML/CTF 义务转化为可用�
 ```mermaid
 xychart-beta
     title "ryanduguid/DrDebits 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-30"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-27 14 → 2026-12-29 14（+0）
+2026-12-27 14 → 2026-12-30 14（+0）
 
 
 ---

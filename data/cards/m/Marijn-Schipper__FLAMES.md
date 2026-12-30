@@ -1,6 +1,6 @@
 # Marijn-Schipper/FLAMES
 
-⭐ 66 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/Marijn-Schipper/FLAMES) · [官网](https://www.nature.com/articles/s41588-025-02084-7) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **GWAS 位点基因优先化工具：为可信集位点预测致病基因**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

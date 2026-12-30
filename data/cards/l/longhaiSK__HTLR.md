@@ -1,6 +1,6 @@
 # longhaiSK/HTLR
 
-⭐ 10 · R · GPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/longhaiSK/HTLR) · [官网](https://longhaisk.github.io/HTLR) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 包：重尾先验的贝叶斯逻辑回归，用于高维分类与特征选择**
 
@@ -11,7 +11,7 @@ HTLR 是一个 R 包，通过拟合基于重尾先验的多项逻辑回归模型
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

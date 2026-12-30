@@ -1,6 +1,6 @@
 # aryashah2k/AryaGPT
 
-⭐ 12 · Python · 推送 2026-03-04 · [GitHub](https://github.com/aryashah2k/AryaGPT) · [官网](https://aryagpt.streamlit.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **回答简历问题的个人 AI 问答 Web 应用**
 

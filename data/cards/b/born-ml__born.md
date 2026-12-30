@@ -1,6 +1,6 @@
 # born-ml/born
 
-⭐ 147 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/born-ml/born) · [官网](https://pkg.go.dev/github.com/born-ml/born) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Go 开发者的纯 Go 深度学习框架，模型编译为单一二进制部署**
 
@@ -11,7 +11,7 @@ Born 是受 Burn（Rust）启发的 Go 深度学习框架，提供张量运算�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

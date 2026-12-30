@@ -1,6 +1,6 @@
 # openai/privacy-filter
 
-⭐ 2,856 · Python · Apache-2.0 · 推送 2026-04-22 · [GitHub](https://github.com/openai/privacy-filter) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地运行的 PII 检测与脱敏模型（1.5B，Apache 2.0）**
 
@@ -11,7 +11,7 @@ OpenAI 发布的双向 token 分类模型，用于检测并遮蔽文本中的个
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

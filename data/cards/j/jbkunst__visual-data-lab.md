@@ -1,6 +1,6 @@
 # jbkunst/visual-data-lab
 
-⭐ 56 · HTML · 推送 2026-12-25 · [GitHub](https://github.com/jbkunst/visual-data-lab) · [官网](https://jkunst.com/visual-data-lab/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **统计与机器学习交互式 Shiny 教学实验画廊**
 

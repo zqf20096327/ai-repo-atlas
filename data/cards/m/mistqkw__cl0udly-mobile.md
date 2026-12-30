@@ -1,6 +1,6 @@
 # mistqkw/cl0udly-mobile
 
-⭐ 175 · Kotlin · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/mistqkw/cl0udly-mobile) · [官网](https://almost.ink/en/download/cl0udly) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Android 手机上运行完整 OpenCode 服务器的客户端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

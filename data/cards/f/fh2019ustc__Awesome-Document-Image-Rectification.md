@@ -1,6 +1,6 @@
 # fh2019ustc/Awesome-Document-Image-Rectification
 
-⭐ 576 · 推送 2026-10-24 · [GitHub](https://github.com/fh2019ustc/Awesome-Document-Image-Rectification) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **文档图像矫正领域论文、数据集与演示的论文集清单**
 

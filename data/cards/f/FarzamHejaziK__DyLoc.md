@@ -1,6 +1,6 @@
 # FarzamHejaziK/DyLoc
 
-⭐ 11 · Python · 推送 2026-06-07 · [GitHub](https://github.com/FarzamHejaziK/DyLoc) · [官网](https://doi.org/10.1109/INFOCOM42981.2021.9488913) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **大规模 MIMO 动态定位论文复现代码（PredRNN）**
 

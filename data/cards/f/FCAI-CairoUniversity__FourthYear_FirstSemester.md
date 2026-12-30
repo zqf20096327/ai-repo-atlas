@@ -1,6 +1,6 @@
 # FCAI-CairoUniversity/FourthYear_FirstSemester
 
-⭐ 16 · 推送 2026-12-23 · [GitHub](https://github.com/FCAI-CairoUniversity/FourthYear_FirstSemester) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **FCAI-CU 大四上学期课程资料的学生共建中枢仓库**
 

@@ -1,6 +1,6 @@
 # Hyland/DocumentFilters
 
-⭐ 28 · C++ · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/Hyland/DocumentFilters) · [官网](https://www.documentfilters.com) · 组织维护
+⭐ 29 · C++ · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/Hyland/DocumentFilters) · [官网](https://www.documentfilters.com) · 组织维护
 
 **文档解析与转换 SDK：从非结构化文件提取数据供应用与 AI 模型使用**
 
@@ -46,12 +46,12 @@ Hyland 出品的商业文档处理 SDK：对 600 余种文件格式（文档、�
 ```mermaid
 xychart-beta
     title "Hyland/DocumentFilters 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-30 29（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # nclsndr/tack
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nclsndr/tack) · [官网](https://tackup.dev) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nclsndr/tack) · [官网](https://tackup.dev) · 个人维护
 
 **把团队 agent 技能与文档统一链接到各 agent 工具的 CLI**
 
@@ -46,12 +46,12 @@ Tack 是一个开源 CLI，将用户与团队自有的 agent 技能、命令、�
 ```mermaid
 xychart-beta
     title "nclsndr/tack 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-13", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-13 3 → 2026-12-29 3（+0）
+2026-12-13 3 → 2026-12-30 3（+0）
 
 
 ---

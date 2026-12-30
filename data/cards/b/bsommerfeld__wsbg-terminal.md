@@ -1,6 +1,6 @@
 # bsommerfeld/wsbg-terminal
 
-⭐ 22 · Java · AGPL-3.0 · 推送 2026-09-30 · [GitHub](https://github.com/bsommerfeld/wsbg-terminal) · [官网](https://wsbg.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 r/wallstreetbetsGER 的本地 AI 财经行情终端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

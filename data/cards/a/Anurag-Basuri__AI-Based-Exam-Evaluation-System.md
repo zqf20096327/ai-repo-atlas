@@ -1,6 +1,6 @@
 # Anurag-Basuri/AI-Based-Exam-Evaluation-System
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Anurag-Basuri/AI-Based-Exam-Evaluation-System) · [官网](https://ai-based-exam-evaluation-system.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **教师用 AI 从课件出题并按 RAG 引据批改主观题的考试平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

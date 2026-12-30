@@ -1,6 +1,6 @@
 # smhassanerfani/atlantis
 
-⭐ 50 · Python · 推送 2026-07-22 · [GitHub](https://github.com/smhassanerfani/atlantis) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **水体图像语义分割基准数据集（5,195 张，56 类标签）**
 

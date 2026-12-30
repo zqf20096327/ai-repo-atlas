@@ -1,6 +1,6 @@
 # soda-inria/sepal
 
-⭐ 26 · Python · BSD-3-Clause · 推送 2026-03-17 · [GitHub](https://github.com/soda-inria/sepal)
+⭐ — · [GitHub]()
 
 **知识图谱上生成下游机器学习特征嵌入的方法实现**
 
@@ -11,7 +11,7 @@ SEPAL 论文（NeurIPS 2025，Lefebvre 与 Varoquaux）的官方实现：在大�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

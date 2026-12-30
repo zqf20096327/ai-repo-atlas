@@ -1,6 +1,6 @@
 # bdiesel/tensorflow-svhn
 
-⭐ 28 · Python · 推送 2026-11-23 · [GitHub](https://github.com/bdiesel/tensorflow-svhn) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 SVHN 数据集识别真实照片中多位数字序列的 TensorFlow 模型**
 

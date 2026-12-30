@@ -1,6 +1,6 @@
 # DZhaoXd/ChangeDiff
 
-⭐ 55 · Jupyter Notebook · 推送 2026-03-18 · [GitHub](https://github.com/DZhaoXd/ChangeDiff) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **扩散模型生成多时相遥感变化检测合成数据的 PyTorch 实现**
 

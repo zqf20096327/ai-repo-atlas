@@ -1,6 +1,6 @@
 # MLI-lab/ProPicker
 
-⭐ 14 · Jupyter Notebook · 推送 2026-03-30 · [GitHub](https://github.com/MLI-lab/ProPicker) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **冷冻电子断层扫描图中基于提示的颗粒挑选与微调工具**
 

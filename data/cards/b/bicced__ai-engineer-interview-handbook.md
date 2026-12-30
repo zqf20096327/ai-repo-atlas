@@ -1,6 +1,6 @@
 # bicced/ai-engineer-interview-handbook
 
-⭐ 48 · CC-BY-4.0 · 推送 2026-11-03 · [GitHub](https://github.com/bicced/ai-engineer-interview-handbook) · [官网](https://deployprep.vercel.app) · 个人维护
+⭐ 50 · CC-BY-4.0 · 推送 2026-11-03 · [GitHub](https://github.com/bicced/ai-engineer-interview-handbook) · [官网](https://deployprep.vercel.app) · 个人维护
 
 **面向 AI 工程师/FDE 求职者的面试手册（LLM、RAG、Agent 等题型）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bicced/ai-engineer-interview-handbook 星数(近 12 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-25", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 33 --> 49
-    line [34, 35, 37, 40, 41, 42, 44, 45, 46, 47, 48, 48]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-25", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 33 --> 51
+    line [34, 35, 37, 40, 41, 42, 44, 45, 46, 47, 48, 50]
 ```
 
-2026-11-30 34 → 2026-12-29 48（+14）
+2026-12-01 34 → 2026-12-30 50（+16）
 
 
 ---

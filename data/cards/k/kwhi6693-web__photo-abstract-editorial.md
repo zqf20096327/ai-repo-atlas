@@ -1,6 +1,6 @@
 # kwhi6693-web/photo-abstract-editorial
 
-⭐ 144 · Python · AGPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/kwhi6693-web/photo-abstract-editorial) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把照片转成忠实于原图的编辑式艺术作品的 Agent Skill**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Pale-Blue-Dot-97/Minerva
 
-⭐ 22 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Pale-Blue-Dot-97/Minerva) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **辅助构建、训练与测试多光谱地理空间神经网络模型的 Python 包**
 
@@ -11,7 +11,7 @@ Minerva 是面向多光谱地理空间遥感数据的神经网络模型工具包
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

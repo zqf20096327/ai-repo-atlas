@@ -1,6 +1,6 @@
 # binkljinokef/claude-pojia
 
-⭐ 219 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/binkljinokef/claude-pojia) · [官网](https://binkljinokef.github.io/claude-pojia/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 Claude 用户的破甲提示词包与预设切换 CLI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

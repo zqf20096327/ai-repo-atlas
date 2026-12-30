@@ -1,6 +1,6 @@
 # NVIDIA/physicsnemo
 
-⭐ 4,461 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/NVIDIA/physicsnemo) · [官网](https://developer.nvidia.com/physicsnemo) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **科学/工程研究者的物理机器学习 PyTorch 框架**
 
@@ -11,7 +11,7 @@ NVIDIA 开源的 PyTorch 框架，用于构建、训练和微调基于物理的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

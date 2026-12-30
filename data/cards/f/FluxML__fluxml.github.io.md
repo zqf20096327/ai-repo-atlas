@@ -1,6 +1,6 @@
 # FluxML/fluxml.github.io
 
-⭐ 21 · HTML · MIT · 推送 2026-03-26 · [GitHub](https://github.com/FluxML/fluxml.github.io) · [官网](https://fluxml.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **FluxML 官网的网站源码仓库（基于 Franklin.jl）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

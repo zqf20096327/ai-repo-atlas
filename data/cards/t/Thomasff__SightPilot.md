@@ -1,6 +1,6 @@
 # Thomasff/SightPilot
 
-⭐ 4 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Thomasff/SightPilot) · 个人维护 · 中文 README
+⭐ 4 · C# · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Thomasff/SightPilot) · 个人维护 · 中文 README
 
 **开源 Windows 桌面助手：语音/文字指挥 AI 操作电脑，可随时改口**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Thomasff/SightPilot 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-28 4 → 2026-12-29 4（+0）
+2026-12-28 4 → 2026-12-30 4（+0）
 
 
 ---

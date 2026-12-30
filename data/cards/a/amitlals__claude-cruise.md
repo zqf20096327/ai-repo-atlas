@@ -1,6 +1,6 @@
 # amitlals/claude-cruise
 
-⭐ 30 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/amitlals/claude-cruise) · [官网](https://amitlals.github.io/claude-cruise/) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/amitlals/claude-cruise) · [官网](https://amitlals.github.io/claude-cruise/) · 个人维护
 
 **给 Claude Code 用户的本地代理：自动切换后备模型避免触发限流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "amitlals/claude-cruise 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-18", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 17 --> 31
-    line [18, 19, 20, 21, 27, 30, 30]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-18", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 17 --> 32
+    line [18, 19, 20, 21, 27, 30, 31]
 ```
 
-2026-11-30 18 → 2026-12-29 30（+12）
+2026-12-01 18 → 2026-12-30 31（+13）
 
 
 ---

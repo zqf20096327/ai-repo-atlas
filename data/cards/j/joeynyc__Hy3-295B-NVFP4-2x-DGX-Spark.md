@@ -1,6 +1,6 @@
 # joeynyc/Hy3-295B-NVFP4-2x-DGX-Spark
 
-⭐ 14 · Shell · MIT · 推送 2026-07-07 · [GitHub](https://github.com/joeynyc/Hy3-295B-NVFP4-2x-DGX-Spark) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在 2 台 DGX Spark 上部署 Hunyuan 3 295B 的 vLLM 配置与脚本集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

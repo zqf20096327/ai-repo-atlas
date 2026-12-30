@@ -1,6 +1,6 @@
 # rjurney/Agile_Data_Code_2
 
-⭐ 461 · Jupyter Notebook · MIT · 推送 2026-02-11 · [GitHub](https://github.com/rjurney/Agile_Data_Code_2) · [官网](http://bit.ly/agile_data_science) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **《Agile Data Science 2.0》书籍配套示例代码库**
 
@@ -11,7 +11,7 @@ O'Reilly 2017 年《Agile Data Science 2.0》一书的配套源代码仓库。�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

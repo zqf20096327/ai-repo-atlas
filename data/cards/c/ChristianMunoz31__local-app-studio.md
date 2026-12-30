@@ -1,6 +1,6 @@
 # ChristianMunoz31/local-app-studio
 
-⭐ 4 · JavaScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/ChristianMunoz31/local-app-studio) · [官网](https://local-app-studio.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 单机低代码工具：用现成部件拼装小型业务应用，数据留本机**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

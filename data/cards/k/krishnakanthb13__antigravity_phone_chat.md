@@ -1,6 +1,6 @@
 # krishnakanthb13/antigravity_phone_chat
 
-⭐ 829 · JavaScript · NOASSERTION · 推送 2026-06-16 · [GitHub](https://github.com/krishnakanthb13/antigravity_phone_chat) · 个人维护
+⭐ 830 · JavaScript · NOASSERTION · 推送 2026-06-16 · [GitHub](https://github.com/krishnakanthb13/antigravity_phone_chat) · 个人维护
 
 **把桌面 Antigravity AI 会话镜像到手机并远程控制的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "krishnakanthb13/antigravity_phone_chat 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-30"]
     y-axis "stars" 825 --> 831
-    line [827, 826, 827, 828, 829, 828, 829, 830, 829, 829]
+    line [827, 826, 827, 828, 829, 828, 829, 830, 829, 830]
 ```
 
-2026-11-30 827 → 2026-12-29 829（+2）
+2026-12-01 827 → 2026-12-30 830（+3）
 
 
 ---

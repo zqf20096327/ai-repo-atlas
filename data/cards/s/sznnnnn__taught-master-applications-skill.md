@@ -1,6 +1,6 @@
 # sznnnnn/taught-master-applications-skill
 
-⭐ 22 · HTML · 推送 2026-06-03 · [GitHub](https://github.com/sznnnnn/taught-master-applications-skill) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **留学申请工作流 Agent Skill：选校分流、证据地图、文书与时间线**
 

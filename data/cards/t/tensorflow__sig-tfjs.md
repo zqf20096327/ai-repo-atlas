@@ -1,6 +1,6 @@
 # tensorflow/sig-tfjs
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/tensorflow/sig-tfjs) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **TensorFlow.js SIG 的社区协作仓库**
 
@@ -11,7 +11,7 @@ TensorFlow.js 特别兴趣小组（SIG）的社区仓库，用于承载 TFJS SIG
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

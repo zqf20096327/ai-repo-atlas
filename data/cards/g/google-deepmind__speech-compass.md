@@ -1,6 +1,6 @@
 # google-deepmind/speech-compass
 
-⭐ 19 · Java · Apache-2.0 · 推送 2026-07-03 · [GitHub](https://github.com/google-deepmind/speech-compass) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **移动语音转文字的实时说话人定位与方向指引系统（听障无障碍）**
 
@@ -11,7 +11,7 @@ CHI 2025 论文的官方代码发布：面向听障用户的移动字幕增强�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

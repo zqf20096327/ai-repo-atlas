@@ -1,6 +1,6 @@
 # ray-project/serve_config_examples
 
-⭐ 12 · Python · 推送 2026-03-16 · [GitHub](https://github.com/ray-project/serve_config_examples) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Ray Serve 官方示例集合：KubeRay RayService 的工作目录**
 

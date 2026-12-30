@@ -1,6 +1,6 @@
 # wmcbtech30/JakeyBot
 
-⭐ 42 · Python · 推送 2026-08-15 · [GitHub](https://github.com/wmcbtech30/JakeyBot) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Discord 多模型 AI 与音乐机器人，接入主流大模型聊天**
 

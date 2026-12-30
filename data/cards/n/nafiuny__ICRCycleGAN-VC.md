@@ -1,6 +1,6 @@
 # nafiuny/ICRCycleGAN-VC
 
-⭐ 15 · Python · MIT · 推送 2026-04-15 · [GitHub](https://github.com/nafiuny/ICRCycleGAN-VC) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **波斯语/英语非平行语音转换的 CycleGAN PyTorch 实现**
 
@@ -11,7 +11,7 @@ ICRCycleGAN-VC 的官方 PyTorch 实现：基于循环生成对抗网络做非�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

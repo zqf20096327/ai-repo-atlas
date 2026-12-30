@@ -1,6 +1,6 @@
 # ViTAE-Transformer/ViTAE-Transformer
 
-⭐ 281 · Python · 推送 2026-04-15 · [GitHub](https://github.com/ViTAE-Transformer/ViTAE-Transformer) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ViTAE/ViTAEv2 视觉 Transformer 论文官方代码库**
 

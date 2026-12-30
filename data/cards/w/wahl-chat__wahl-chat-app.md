@@ -1,6 +1,6 @@
 # wahl-chat/wahl-chat-app
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/wahl-chat/wahl-chat-app) · [官网](https://wahl.chat) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **德国选举政治问答聊天机器人平台（RAG，带来源佐证）**
 
@@ -11,7 +11,7 @@ wahl.chat 的平台源码：面向德国联邦/州/地方选举的政治信息�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

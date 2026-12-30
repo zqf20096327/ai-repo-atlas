@@ -45,12 +45,12 @@ Python 编写的 SEO 内容生成流水线：从 DuckDuckGo、Bing、Google、Re
 ```mermaid
 xychart-beta
     title "aymenhmaidiwastaken/seo-article-generator 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-30 15（+0）
 
 
 ---

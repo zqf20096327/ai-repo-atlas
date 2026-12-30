@@ -1,6 +1,6 @@
 # Yzmblog/DMAD
 
-⭐ 281 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Yzmblog/DMAD) · [官网](https://yzmblog.github.io/projects/DMAD/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **扩散模型对抗蒸馏方法 DMAD：少步生成音视频的模型与代码**
 
@@ -11,7 +11,7 @@ DMAD 是 ICLR 2027 论文的官方仓库，提出把分布匹配蒸馏转化为�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

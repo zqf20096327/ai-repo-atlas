@@ -1,6 +1,6 @@
 # silicondawn/memory-viewer
 
-⭐ 20 · TypeScript · MIT · 推送 2026-03-13 · [GitHub](https://github.com/silicondawn/memory-viewer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览与编辑 OpenClaw agent 记忆文件的 Web 界面**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

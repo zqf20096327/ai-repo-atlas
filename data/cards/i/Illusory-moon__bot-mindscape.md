@@ -1,6 +1,6 @@
 # Illusory-moon/bot-mindscape
 
-⭐ 10 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Illusory-moon/bot-mindscape) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Illusory-moon/bot-mindscape) · 个人维护 · 中文 README
 
 **为 AstrBot 群聊 bot 注入长期记忆与人设化表达的插件框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Illusory-moon/bot-mindscape 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-30 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # EscVM/RAMS
 
-⭐ 95 · Jupyter Notebook · Apache-2.0 · 推送 2026-01-10 · [GitHub](https://github.com/EscVM/RAMS) · [官网](https://www.mdpi.com/2072-4292/12/14/2207) · 个人维护
+⭐ 96 · Jupyter Notebook · Apache-2.0 · 推送 2026-01-10 · [GitHub](https://github.com/EscVM/RAMS) · [官网](https://www.mdpi.com/2072-4292/12/14/2207) · 个人维护
 
 **遥感多帧超分辨率论文官方代码：Proba-V 数据集与预训练 RAMS 网络**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "EscVM/RAMS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 94 --> 96
-    line [95, 95]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 94 --> 97
+    line [95, 96]
 ```
 
-2026-11-30 95 → 2026-12-29 95（+0）
+2026-12-01 95 → 2026-12-30 96（+1）
 
 
 ---

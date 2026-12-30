@@ -1,6 +1,6 @@
 # Source-Robotics/PAR6-Collaborative-Robot-Arm
 
-⭐ 44 · G-code · CERN-OHL-S-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/Source-Robotics/PAR6-Collaborative-Robot-Arm) · [官网](https://docs.source-robotics.com/par6/) · 组织维护
+⭐ 44 · G-code · CERN-OHL-S-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Source-Robotics/PAR6-Collaborative-Robot-Arm) · [官网](https://docs.source-robotics.com/par6/) · 组织维护
 
 **面向具身/物理 AI 研究教育的开源 3D 打印协作机械臂**
 
@@ -46,12 +46,12 @@ PAR6 是一个 3D 打印六轴协作机械臂的开放硬件平台，仓库提�
 ```mermaid
 xychart-beta
     title "Source-Robotics/PAR6-Collaborative-Robot-Arm 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-15", "2026-12-30"]
     y-axis "stars" 39 --> 45
     line [40, 41, 42, 43, 44, 44]
 ```
 
-2026-11-30 40 → 2026-12-29 44（+4）
+2026-12-01 40 → 2026-12-30 44（+4）
 
 
 ---

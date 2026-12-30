@@ -1,6 +1,6 @@
 # Ammar-1993/Job_Vacancies_Platform
 
-⭐ 13 · Blade · 推送 2026-09-20 · [GitHub](https://github.com/Ammar-1993/Job_Vacancies_Platform) · [官网](https://hireme-platform.online) · 个人维护
+⭐ 14 · Blade · 推送 2026-09-20 · [GitHub](https://github.com/Ammar-1993/Job_Vacancies_Platform) · [官网](https://hireme-platform.online) · 个人维护
 
 **AI 辅助招聘平台：职位匹配、简历分析与兼容度评分**
 
@@ -46,12 +46,12 @@ Laravel 12 单仓库招聘平台，包含面向候选人的 job-app、面向雇�
 ```mermaid
 xychart-beta
     title "Ammar-1993/Job_Vacancies_Platform 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-30 14（+2）
 
 
 ---

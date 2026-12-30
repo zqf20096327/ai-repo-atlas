@@ -1,6 +1,6 @@
 # rohitgit1/Target-Detection-in-MSTAR-Images
 
-⭐ 26 · Python · 推送 2026-09-21 · [GitHub](https://github.com/rohitgit1/Target-Detection-in-MSTAR-Images) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **MSTAR SAR 图像军用车辆目标识别的深度学习套件**
 

@@ -1,6 +1,6 @@
 # NexusBetweenVoids/gunkly
 
-⭐ 5 · Go · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/NexusBetweenVoids/gunkly) · [官网](https://gunkly.app) · 个人维护
+⭐ 7 · Go · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/NexusBetweenVoids/gunkly) · [官网](https://gunkly.app) · 个人维护
 
 **自托管家务与房屋维护追踪器，支持轮值提醒和 AI 助手接入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NexusBetweenVoids/gunkly 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-19", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-17", "2026-12-19", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 7]
 ```
 
-2026-12-17 3 → 2026-12-29 5（+2）
+2026-12-17 3 → 2026-12-30 7（+4）
 
 
 ---

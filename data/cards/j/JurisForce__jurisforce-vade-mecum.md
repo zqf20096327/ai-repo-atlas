@@ -1,6 +1,6 @@
 # JurisForce/jurisforce-vade-mecum
 
-⭐ 3 · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/JurisForce/jurisforce-vade-mecum) · [官网](https://jurisforce.com.br) · 组织维护
+⭐ 4 · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/JurisForce/jurisforce-vade-mecum) · [官网](https://jurisforce.com.br) · 组织维护
 
 **按条文结构化编排的巴西联邦法律数据集，供检索/RAG 使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JurisForce/jurisforce-vade-mecum 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-29 3（+0）
+2026-12-14 3 → 2026-12-30 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # incubrain/foundry
 
-⭐ 79 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/incubrain/foundry) · [官网](https://foundry.incubrain.org) · 组织维护
+⭐ 80 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/incubrain/foundry) · [官网](https://foundry.incubrain.org) · 组织维护
 
 **面向 AI 原生业务的营销站点 Nuxt 4 模板层**
 
@@ -46,12 +46,12 @@ Foundry 是一个以 Nuxt layer 形式发布的网站模板，作者通过 exten
 ```mermaid
 xychart-beta
     title "incubrain/foundry 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 78 --> 80
-    line [79, 79]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 78 --> 81
+    line [79, 80]
 ```
 
-2026-11-30 79 → 2026-12-29 79（+0）
+2026-12-01 79 → 2026-12-30 80（+1）
 
 
 ---

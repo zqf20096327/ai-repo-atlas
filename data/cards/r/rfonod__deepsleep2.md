@@ -1,6 +1,6 @@
 # rfonod/deepsleep2
 
-⭐ 22 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/rfonod/deepsleep2) · [官网](https://doi.org/10.3390/ai3010010) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向睡眠研究的轻量 CNN：从整夜 PSG 记录分割睡眠觉醒**
 
@@ -11,7 +11,7 @@ DeepSleep 2.0 是一个 740,551 参数的 1D U-Net 式全卷积网络，以 5 �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

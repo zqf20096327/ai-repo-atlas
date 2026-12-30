@@ -1,6 +1,6 @@
 # Saganaki22/ComfyUI-KugelAudio
 
-⭐ 34 · Python · 推送 2026-02-10 · [GitHub](https://github.com/Saganaki22/ComfyUI-KugelAudio) · [官网](https://huggingface.co/kugelaudio/kugelaudio-0-open) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 的 KugelAudio 语音合成自定义节点：24 种欧洲语言 TTS 与声音克隆**
 

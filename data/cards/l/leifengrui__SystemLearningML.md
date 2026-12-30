@@ -1,6 +1,6 @@
 # leifengrui/SystemLearningML
 
-⭐ 34 · 推送 2026-12-26 · [GitHub](https://github.com/leifengrui/SystemLearningML) · 个人维护 · 中文 README
+⭐ 34 · 推送 2026-12-29 · [GitHub](https://github.com/leifengrui/SystemLearningML) · 个人维护 · 中文 README
 
 **面向工程师的 ML/LLM/AI Infra Obsidian 知识库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "leifengrui/SystemLearningML 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-30"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-11-30 33 → 2026-12-29 34（+1）
+2026-12-01 33 → 2026-12-30 34（+1）
 
 
 ---

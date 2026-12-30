@@ -1,6 +1,6 @@
 # the-aSak/ComfyUI-Photocraft-Bridge
 
-⭐ 24 · Python · Unlicense · 推送 2026-12-17 · [GitHub](https://github.com/the-aSak/ComfyUI-Photocraft-Bridge) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **连接 ComfyUI 工作流与 PhotoCraft 图像编辑器的两个节点**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Unlicense |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

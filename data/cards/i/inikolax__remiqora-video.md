@@ -1,6 +1,6 @@
 # inikolax/remiqora-video
 
-⭐ 25 · Python · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/inikolax/remiqora-video) · [官网](https://remiqora.com/video/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地 AI 视频工作室：一句想法由本地 LLM 写分镜并逐场景生成成片**
 
@@ -11,7 +11,7 @@ Windows + NVIDIA 平台上的本地视频生成应用：本地语言模型（lla
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

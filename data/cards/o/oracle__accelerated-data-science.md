@@ -1,6 +1,6 @@
 # oracle/accelerated-data-science
 
-⭐ 126 · Python · UPL-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/oracle/accelerated-data-science) · [官网](https://accelerated-data-science.readthedocs.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Oracle 云数据科学 Python SDK：模型全生命周期管理与 OCI 服务接口**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | UPL-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

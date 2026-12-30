@@ -1,6 +1,6 @@
 # ashuthe1/LocalMind
 
-⭐ 20 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/ashuthe1/LocalMind) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的多 LLM 私密聊天界面，对话数据本地存储**
 
@@ -11,7 +11,7 @@ Go 单二进制同时提供 API 与 Web UI 的自托管聊天应用，可连接�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

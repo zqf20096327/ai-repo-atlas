@@ -1,6 +1,6 @@
 # Devinterview-io/rnn-interview-questions
 
-⭐ 18 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/rnn-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向求职者的 47 道 RNN 面试问答知识库**
 

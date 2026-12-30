@@ -1,6 +1,6 @@
 # reichenbach/iwork_mcp
 
-⭐ 53 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/reichenbach/iwork_mcp) · 个人维护
+⭐ 54 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/reichenbach/iwork_mcp) · 个人维护
 
 **macOS 上让 AI 客户端自动化 iWork 的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "reichenbach/iwork_mcp 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-20", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 49 --> 54
-    line [50, 51, 52, 53, 53]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-20", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 49 --> 55
+    line [50, 51, 52, 53, 54]
 ```
 
-2026-11-30 50 → 2026-12-29 53（+3）
+2026-12-01 50 → 2026-12-30 54（+4）
 
 
 ---

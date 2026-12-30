@@ -1,6 +1,6 @@
 # MoonshotAI/Kimi-Vendor-Verifier
 
-⭐ 225 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MoonshotAI/Kimi-Vendor-Verifier) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **验证 Kimi 模型供应商部署是否达到精度与 API 功能要求的评测工具**
 
@@ -11,7 +11,7 @@ Kimi Vendor Verifier 对各供应商部署的 Kimi 模型做两类验证：基�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

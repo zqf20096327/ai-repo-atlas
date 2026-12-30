@@ -1,6 +1,6 @@
 # eee1723/dsh-houdini
 
-⭐ 129 · Python · 推送 2026-12-18 · [GitHub](https://github.com/eee1723/dsh-houdini) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DSH Desktop 插件：用自然语言构建与维护 Houdini 工程**
 

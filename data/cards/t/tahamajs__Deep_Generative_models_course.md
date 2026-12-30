@@ -1,6 +1,6 @@
 # tahamajs/Deep_Generative_models_course
 
-⭐ 21 · Jupyter Notebook · 推送 2026-02-14 · [GitHub](https://github.com/tahamajs/Deep_Generative_models_course) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **德黑兰大学深度生成模型课程资料库：课件、作业、代码与论文**
 

@@ -1,6 +1,6 @@
 # shofiahmed69/Jarvis_Voice_Ai_Assistant
 
-⭐ 11 · Python · 推送 2026-01-08 · [GitHub](https://github.com/shofiahmed69/Jarvis_Voice_Ai_Assistant) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 ElevenLabs 的语音助手：用语音生成图像、网站并搜索**
 

@@ -1,6 +1,6 @@
 # Waqar-743/RAG_Chatbot
 
-⭐ 11 · Python · 推送 2026-07-16 · [GitHub](https://github.com/Waqar-743/RAG_Chatbot) · [官网](https://rag-chatbot-waqar.onrender.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的带引用溯源的 RAG 文档问答应用**
 

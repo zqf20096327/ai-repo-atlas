@@ -1,6 +1,6 @@
 # fairdataihub/alt-text-generator
 
-⭐ 38 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/fairdataihub/alt-text-generator) · [官网](https://alt.fairdataihub.org) · 组织维护
+⭐ 38 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/fairdataihub/alt-text-generator) · [官网](https://alt.fairdataihub.org) · 组织维护
 
 **Flask REST 服务：为图片 URL 生成无障碍替代文本**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "fairdataihub/alt-text-generator 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-30 38 → 2026-12-29 38（+0）
+2026-12-01 38 → 2026-12-30 38（+0）
 
 
 ---

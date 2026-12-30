@@ -1,6 +1,6 @@
 # MasterAgentAI/QuantPath
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-04-03 · [GitHub](https://github.com/MasterAgentAI/QuantPath) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 MFE 申请者的录取概率预测与选校 CLI 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

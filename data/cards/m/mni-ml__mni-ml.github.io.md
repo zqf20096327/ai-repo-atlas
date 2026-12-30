@@ -1,6 +1,6 @@
 # mni-ml/mni-ml.github.io
 
-⭐ 21 · TypeScript · 推送 2026-05-02 · [GitHub](https://github.com/mni-ml/mni-ml.github.io) · [官网](https://mni-ml.github.io/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从零构建机器学习的课程式技术博客，附浏览器推理演示**
 

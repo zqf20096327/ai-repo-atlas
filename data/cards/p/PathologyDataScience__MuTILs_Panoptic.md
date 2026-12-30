@@ -1,6 +1,6 @@
 # PathologyDataScience/MuTILs_Panoptic
 
-⭐ 30 · Python · MIT · 推送 2026-02-06 · [GitHub](https://github.com/PathologyDataScience/MuTILs_Panoptic) · [官网](https://www.medrxiv.org/content/10.1101/2022.01.08.22268814v3) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **乳腺癌病理图像中肿瘤浸润淋巴细胞（TILs）的 panorptic 分割与评分模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

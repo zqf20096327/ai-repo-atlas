@@ -1,6 +1,6 @@
 # boquila/montgomery
 
-⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/boquila/montgomery) · [官网](https://boquila.org/montgomery) · 个人维护
+⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/boquila/montgomery) · [官网](https://boquila.org/montgomery) · 个人维护
 
 **Rust 计算机视觉训练与推理 CLI：GPU 上训练检测分割模型**
 
@@ -46,12 +46,12 @@ Rust 库与 CLI，基于 Burn 提供 CPU/GPU 上的计算机视觉推理与 WGPU
 ```mermaid
 xychart-beta
     title "boquila/montgomery 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-30 16 → 2026-12-29 17（+1）
+2026-12-01 16 → 2026-12-30 17（+1）
 
 
 ---

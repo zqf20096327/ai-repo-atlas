@@ -1,6 +1,6 @@
 # IgnitionAI/ignition
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/IgnitionAI/ignition) · [官网](https://ignitionai.dev/) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/IgnitionAI/ignition) · [官网](https://ignitionai.dev/) · 组织维护
 
 **给 JS/Three.js 创意开发者的浏览器内强化学习训练框架**
 
@@ -46,12 +46,12 @@ TypeScript 编写的强化学习框架，以 pnpm monorepo 组织：开发者实
 ```mermaid
 xychart-beta
     title "IgnitionAI/ignition 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
     y-axis "stars" 24 --> 27
     line [26, 25, 25]
 ```
 
-2026-11-30 26 → 2026-12-29 25（-1）
+2026-12-01 26 → 2026-12-30 25（-1）
 
 
 ---

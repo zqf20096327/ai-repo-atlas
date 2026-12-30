@@ -1,6 +1,6 @@
 # stfc/janus-core
 
-⭐ 55 · Python · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/stfc/janus-core) · [官网](https://stfc.github.io/janus-core/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给材料/计算化学研究者：运行机器学习原子间势的计算工具集**
 
@@ -11,7 +11,7 @@ janus-core 提供 Python 接口与 `janus` CLI 两套入口，用于执行基于
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

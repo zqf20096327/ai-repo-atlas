@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/DisCa
 
-⭐ 26 · Python · 推送 2026-04-15 · [GitHub](https://github.com/Tencent-Hunyuan/DisCa) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给视频扩散模型研究者的推理加速方法：可蒸馏兼容的可学习特征缓存**
 

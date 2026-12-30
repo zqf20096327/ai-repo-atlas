@@ -1,6 +1,6 @@
 # avivsinai/langfuse-mcp
 
-⭐ 112 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/avivsinai/langfuse-mcp) · [官网](https://github.com/avivsinai/langfuse-mcp) · 个人维护
+⭐ 112 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/avivsinai/langfuse-mcp) · [官网](https://github.com/avivsinai/langfuse-mcp) · 个人维护
 
 **让 AI agent 查询 Langfuse 追踪数据的本地 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "avivsinai/langfuse-mcp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 111 --> 113
     line [112, 112]
 ```
 
-2026-11-30 112 → 2026-12-29 112（+0）
+2026-12-01 112 → 2026-12-30 112（+0）
 
 
 ---

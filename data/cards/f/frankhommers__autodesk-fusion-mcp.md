@@ -1,6 +1,6 @@
 # frankhommers/autodesk-fusion-mcp
 
-⭐ 53 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/frankhommers/autodesk-fusion-mcp) · 个人维护
+⭐ 55 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/frankhommers/autodesk-fusion-mcp) · 个人维护
 
 **在 Fusion 内运行的 MCP 服务器，让 AI agent 操作 CAD 会话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "frankhommers/autodesk-fusion-mcp 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 42 --> 54
-    line [43, 44, 45, 46, 49, 50, 51, 53, 53]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-30"]
+    y-axis "stars" 42 --> 56
+    line [43, 44, 45, 46, 49, 50, 51, 53, 55]
 ```
 
-2026-11-30 43 → 2026-12-29 53（+10）
+2026-12-01 43 → 2026-12-30 55（+12）
 
 
 ---

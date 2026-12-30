@@ -1,6 +1,6 @@
 # ngxson/ggml-easy
 
-⭐ 48 · C++ · MIT · 推送 2026-07-26 · [GitHub](https://github.com/ngxson/ggml-easy) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **简化 GGML 模型加载与执行的头文件库，支持 GPU 加速**
 
@@ -11,7 +11,7 @@ ggml-easy 是一个 header-only 的 C++ 库，封装 GGML（llama.cpp 所用的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

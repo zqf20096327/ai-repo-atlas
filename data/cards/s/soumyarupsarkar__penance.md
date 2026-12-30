@@ -1,6 +1,6 @@
 # soumyarupsarkar/penance
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/soumyarupsarkar/penance) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/soumyarupsarkar/penance) · 个人维护
 
 **修复消融模型提示注入脆弱性的 LoRA 后训练工具**
 
@@ -46,12 +46,12 @@ Penance 针对 Heretic 式消融（abliteration）导致模型降低对工具调
 ```mermaid
 xychart-beta
     title "soumyarupsarkar/penance 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-28", "2026-12-30"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-16 3 → 2026-12-29 5（+2）
+2026-12-16 3 → 2026-12-30 5（+2）
 
 
 ---

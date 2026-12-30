@@ -1,6 +1,6 @@
 # BlazingDB/Welcome_to_BlazingSQL_Notebooks
 
-⭐ 22 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/BlazingDB/Welcome_to_BlazingSQL_Notebooks) · [官网](https://app.blazingsql.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向数据科学者的 GPU JupyterLab 托管环境示例笔记本集**
 
@@ -11,7 +11,7 @@ BlazingSQL Notebooks 的官方笔记本集合：每个环境提供带 GPU 的 Ju
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # jaredhuling/oem
 
-⭐ 27 · C++ · 推送 2026-12-04 · [GitHub](https://github.com/jaredhuling/oem) · [官网](http://jaredhuling.org/oem) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 包：用 OEM 算法估计多种罚化线性模型**
 

@@ -1,6 +1,6 @@
 # modelscope/ms-enclave
 
-⭐ 58 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/modelscope/ms-enclave) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **为 Agent 提供基于 Docker 的安全沙箱代码执行运行时**
 
@@ -11,7 +11,7 @@ ms-enclave 是一个模块化的沙箱运行环境，通过 Docker 容器实现�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Panghooo/YuanoAI
 
-⭐ 3 · PowerShell · 推送 2026-12-25 · [GitHub](https://github.com/Panghooo/YuanoAI) · 个人维护 · 中文 README
+⭐ 5 · PowerShell · 推送 2026-12-29 · [GitHub](https://github.com/Panghooo/YuanoAI) · 个人维护 · 中文 README
 
 **给 PS 用户的即梦/ChatGPT 图片处理插件：改图、扩图、抠图免切软件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Panghooo/YuanoAI 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-25", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-25 3 → 2026-12-29 3（+0）
+2026-12-25 3 → 2026-12-30 5（+2）
 
 
 ---

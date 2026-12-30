@@ -1,6 +1,6 @@
 # demixr/demixr-app
 
-⭐ 110 · Dart · MIT · 推送 2026-12-21 · [GitHub](https://github.com/demixr/demixr-app) · [官网](https://demixr.github.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在手机/桌面本地把歌曲分离成人声/鼓/贝斯/其他四轨的应用**
 
@@ -11,7 +11,7 @@ Demixr 是一个跨平台（Android/iOS/macOS）音乐源分离应用，在设�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

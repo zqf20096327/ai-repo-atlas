@@ -1,6 +1,6 @@
 # MielPopsssssss/TFT_GOAT
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-06-11 · [GitHub](https://github.com/MielPopsssssss/TFT_GOAT) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **通过自我博弈强化学习学习《云顶之弈》的开源 RL agent**
 
@@ -11,7 +11,7 @@ TFT_GOAT 按 Riot 在 GDC 2024 描述的思路构建 TFT agent：用强化学习
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

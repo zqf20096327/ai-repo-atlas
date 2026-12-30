@@ -1,6 +1,6 @@
 # dilluti0n/sib
 
-⭐ 11 · Shell · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/dilluti0n/sib) · [官网](https://git.dilluti0n.com/sib.git/) · 个人维护
+⭐ 11 · Shell · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/dilluti0n/sib) · [官网](https://git.dilluti0n.com/sib.git/) · 个人维护
 
 **基于 Git 构建的 AI 命令行客户端**
 
@@ -45,12 +45,12 @@ Sib 是构建在 Git 之上的 AI 客户端：用户通过 `sib ask` 等命令�
 ```mermaid
 xychart-beta
     title "dilluti0n/sib 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-28 11 → 2026-12-29 11（+0）
+2026-12-28 11 → 2026-12-30 11（+0）
 
 
 ---

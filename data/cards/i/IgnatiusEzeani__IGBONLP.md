@@ -1,6 +1,6 @@
 # IgnatiusEzeani/IGBONLP
 
-⭐ 14 · 推送 2026-10-12 · [GitHub](https://github.com/IgnatiusEzeani/IGBONLP) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **伊博语（低资源语言）NLP 研究项目仓库**
 

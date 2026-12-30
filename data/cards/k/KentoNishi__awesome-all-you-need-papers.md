@@ -1,6 +1,6 @@
 # KentoNishi/awesome-all-you-need-papers
 
-⭐ 163 · Python · 推送 2026-12-25 · [GitHub](https://github.com/KentoNishi/awesome-all-you-need-papers) · [官网](https://kentonishi.github.io/awesome-all-you-need-papers/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **「All You Need」论文清单，经 arXiv API 每日更新**
 

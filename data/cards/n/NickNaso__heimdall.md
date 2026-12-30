@@ -1,6 +1,6 @@
 # NickNaso/heimdall
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/NickNaso/heimdall) · [官网](https://github.com/NickNaso/heimdall) · 个人维护
+⭐ 3 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/NickNaso/heimdall) · [官网](https://github.com/NickNaso/heimdall) · 个人维护
 
 **AI 辅助的 Linux 内核行为观测与入侵告警诊断工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NickNaso/heimdall 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-29 3（+0）
+2026-12-10 3 → 2026-12-30 3（+0）
 
 
 ---

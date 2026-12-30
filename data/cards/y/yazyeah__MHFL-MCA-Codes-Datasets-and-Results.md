@@ -1,6 +1,6 @@
 # yazyeah/MHFL-MCA-Codes-Datasets-and-Results
 
-⭐ 10 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/yazyeah/MHFL-MCA-Codes-Datasets-and-Results) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **小样本多模态轴承故障诊断的论文代码、数据与结果仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

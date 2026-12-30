@@ -1,6 +1,6 @@
 # racstan/KDE-AI-Chat
 
-⭐ 16 · QML · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/racstan/KDE-AI-Chat) · [官网](https://kdeaichat.racstan.dev) · 个人维护
+⭐ 17 · QML · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/racstan/KDE-AI-Chat) · [官网](https://kdeaichat.racstan.dev) · 个人维护
 
 **KDE Plasma 6 桌面面板上的 AI 聊天小组件，支持多种云端与本地模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "racstan/KDE-AI-Chat 星数(近 8 点)"
-    x-axis ["2026-12-10", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 9 --> 17
-    line [10, 11, 12, 13, 14, 15, 16, 16]
+    x-axis ["2026-12-10", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 9 --> 18
+    line [10, 11, 12, 13, 14, 15, 16, 17]
 ```
 
-2026-12-10 10 → 2026-12-29 16（+6）
+2026-12-10 10 → 2026-12-30 17（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # FIIT-IAU/IAU-course
 
-⭐ 55 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/FIIT-IAU/IAU-course) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **布拉迪斯拉发理工大学的数据科学导论课程仓库**
 
@@ -11,7 +11,7 @@ FIIT STU（斯洛伐克理工大学）IAU_B 课程 'Intelligent Data Analysis' �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

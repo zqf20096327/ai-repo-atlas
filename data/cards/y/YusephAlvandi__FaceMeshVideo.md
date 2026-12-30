@@ -1,6 +1,6 @@
 # YusephAlvandi/FaceMeshVideo
 
-⭐ 16 · Python · 推送 2026-07-06 · [GitHub](https://github.com/YusephAlvandi/FaceMeshVideo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **离线视频人脸检测与 478 点面部网格标注工具**
 

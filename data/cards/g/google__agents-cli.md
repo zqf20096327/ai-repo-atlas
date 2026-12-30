@@ -1,6 +1,6 @@
 # google/agents-cli
 
-⭐ 6,655 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/google/agents-cli) · [官网](https://google.github.io/agents-cli/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给编码助手加装技能与命令，在 Google Cloud 上构建、评估、部署 agent**
 
@@ -11,7 +11,7 @@ agents-cli 提供 CLI 命令与 Agent Skills 两类能力：技能文件让编�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

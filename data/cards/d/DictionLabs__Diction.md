@@ -1,6 +1,6 @@
 # DictionLabs/Diction
 
-⭐ 270 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DictionLabs/Diction) · [官网](https://diction.one) · 组织维护
+⭐ 270 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/DictionLabs/Diction) · [官网](https://diction.one) · 组织维护
 
 **为 Diction 语音键盘提供自托管语音转写与 AI 清理的服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DictionLabs/Diction 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-27", "2026-12-30"]
     y-axis "stars" 267 --> 271
     line [268, 269, 270, 270]
 ```
 
-2026-12-24 268 → 2026-12-29 270（+2）
+2026-12-24 268 → 2026-12-30 270（+2）
 
 
 ---

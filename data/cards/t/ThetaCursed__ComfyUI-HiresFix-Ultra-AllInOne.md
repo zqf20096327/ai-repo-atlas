@@ -1,6 +1,6 @@
 # ThetaCursed/ComfyUI-HiresFix-Ultra-AllInOne
 
-⭐ 30 · Python · MIT · 推送 2026-04-06 · [GitHub](https://github.com/ThetaCursed/ComfyUI-HiresFix-Ultra-AllInOne) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 高清修复一体化节点：放大+采样+色彩校正合一**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # fdhhhdjd/AI-Fingerprint-Datasets
 
-⭐ 11 · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/fdhhhdjd/AI-Fingerprint-Datasets) · [官网](https://www.tiktok.com/@code.web.khng.kh) · 个人维护
+⭐ 11 · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/fdhhhdjd/AI-Fingerprint-Datasets) · [官网](https://www.tiktok.com/@code.web.khng.kh) · 个人维护
 
 **指纹数据集策展清单：供识别算法研究与评测选数据**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "fdhhhdjd/AI-Fingerprint-Datasets 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 11（+0）
 
 
 ---

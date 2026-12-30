@@ -1,6 +1,6 @@
 # Projects-Developer/Top-40-Python-Projects-for-Beginners-to-Advanced
 
-⭐ 16 · 推送 2026-01-22 · [GitHub](https://github.com/Projects-Developer/Top-40-Python-Projects-for-Beginners-to-Advanced) · [官网](https://www.finalproject.in/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **40 个 Python 毕业设计项目清单：含代码、文档与视频教程链接**
 

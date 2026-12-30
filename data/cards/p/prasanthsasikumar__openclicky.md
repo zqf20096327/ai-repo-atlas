@@ -1,6 +1,6 @@
 # prasanthsasikumar/openclicky
 
-⭐ 87 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/prasanthsasikumar/openclicky) · [官网](https://openclicky.org) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **开源语音+屏幕助手：开口提问，指针指到答案并代为操作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

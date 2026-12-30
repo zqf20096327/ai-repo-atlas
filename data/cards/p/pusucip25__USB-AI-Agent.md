@@ -1,6 +1,6 @@
 # pusucip25/USB-AI-Agent
 
-⭐ 17 · Python · 推送 2026-11-21 · [GitHub](https://github.com/pusucip25/USB-AI-Agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从 USB/SSD 便携运行的无审查 AI agent 工具包**
 

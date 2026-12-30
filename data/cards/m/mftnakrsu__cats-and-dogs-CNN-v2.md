@@ -1,6 +1,6 @@
 # mftnakrsu/cats-and-dogs-CNN-v2
 
-⭐ 10 · Jupyter Notebook · 推送 2026-11-18 · [GitHub](https://github.com/mftnakrsu/cats-and-dogs-CNN-v2) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 VGG16 预训练模型的猫狗二分类教程项目**
 

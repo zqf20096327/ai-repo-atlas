@@ -1,6 +1,6 @@
 # lzq-0529/jev-span
 
-⭐ 18 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/lzq-0529/jev-span) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/lzq-0529/jev-span) · 个人维护 · 中文 README
 
 **零样本中英文命名实体识别 CLI/库，用自然语言定义实体类型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lzq-0529/jev-span 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-11-30 16 → 2026-12-29 18（+2）
+2026-12-01 16 → 2026-12-30 19（+3）
 
 
 ---

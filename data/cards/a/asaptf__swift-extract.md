@@ -1,6 +1,6 @@
 # asaptf/swift-extract
 
-⭐ 35 · Swift · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/asaptf/swift-extract) · 个人维护
+⭐ 35 · Swift · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/asaptf/swift-extract) · 个人维护
 
 **Swift 结构化抽取库：从 PDF/照片/文本提取类型化数据**
 
@@ -46,12 +46,12 @@ Swift 库，开发者声明 @Extractable 类型后，可从 PDF、照片截图�
 ```mermaid
 xychart-beta
     title "asaptf/swift-extract 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-30"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-30 34 → 2026-12-29 35（+1）
+2026-12-01 34 → 2026-12-30 35（+1）
 
 
 ---

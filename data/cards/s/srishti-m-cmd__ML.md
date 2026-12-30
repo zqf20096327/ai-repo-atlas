@@ -1,6 +1,6 @@
 # srishti-m-cmd/ML
 
-⭐ 11 · Python · 推送 2026-07-08 · [GitHub](https://github.com/srishti-m-cmd/ML) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习课程实验程序集：EDA、PCA、分类聚类等 Python 实现**
 

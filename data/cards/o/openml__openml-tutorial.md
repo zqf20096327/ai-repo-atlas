@@ -1,6 +1,6 @@
 # openml/openml-tutorial
 
-⭐ 15 · HTML · 推送 2026-10-08 · [GitHub](https://github.com/openml/openml-tutorial) · [官网](https://openml.github.io/openml-tutorial/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **学习 OpenML 做可复现协作机器学习项目的教程**
 

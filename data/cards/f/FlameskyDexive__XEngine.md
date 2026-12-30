@@ -1,6 +1,6 @@
 # FlameskyDexive/XEngine
 
-⭐ 40 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/FlameskyDexive/XEngine) · 个人维护 · 中文 README
+⭐ 52 · C# · MIT · 推送 2026-12-29 · [GitHub](https://github.com/FlameskyDexive/XEngine) · 个人维护 · 中文 README
 
 **AI 原生开源 C# 2D/3D 游戏引擎，Agent 可读写工程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FlameskyDexive/XEngine 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 36 --> 41
-    line [37, 40, 40]
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 36 --> 53
+    line [37, 40, 52]
 ```
 
-2026-12-26 37 → 2026-12-29 40（+3）
+2026-12-26 37 → 2026-12-30 52（+15）
 
 
 ---

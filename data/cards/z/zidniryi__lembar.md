@@ -1,6 +1,6 @@
 # zidniryi/lembar
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/zidniryi/lembar) · [官网](https://zidniryi.my.id/lembar) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zidniryi/lembar) · [官网](https://zidniryi.my.id/lembar) · 个人维护
 
 **本地优先的 Markdown 笔记编辑器，支持 wiki 链接、图谱与 MCP 供 AI 只读访问**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zidniryi/lembar 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
     y-axis "stars" 18 --> 23
     line [19, 22, 22]
 ```
 
-2026-12-27 19 → 2026-12-29 22（+3）
+2026-12-27 19 → 2026-12-30 22（+3）
 
 
 ---

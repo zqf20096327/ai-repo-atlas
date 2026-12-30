@@ -1,6 +1,6 @@
 # yb2460/AI-character-skill
 
-⭐ 12 · Java · NOASSERTION · 推送 2026-06-03 · [GitHub](https://github.com/yb2460/AI-character-skill) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **将公众人物蒸馏为 Claude Code 对话智能体的角色技能合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

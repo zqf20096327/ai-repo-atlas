@@ -1,6 +1,6 @@
 # aicell-lab/bioengine
 
-⭐ 12 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/aicell-lab/bioengine) · [官网](https://bioimage.io/#/bioengine) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **生物图像 AI 的可扩展执行与适配平台**
 
@@ -11,7 +11,7 @@ BioEngine 是连接精选生物图像 AI 模型与可扩展算力的执行层：
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

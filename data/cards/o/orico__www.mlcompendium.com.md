@@ -1,6 +1,6 @@
 # orico/www.mlcompendium.com
 
-⭐ 2,207 · 推送 2026-12-24 · [GitHub](https://github.com/orico/www.mlcompendium.com) · [官网](https://www.mlcompendium.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习与深度学习资源的开放策展书（502 主题）**
 

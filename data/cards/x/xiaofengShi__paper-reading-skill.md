@@ -1,6 +1,6 @@
 # xiaofengShi/paper-reading-skill
 
-⭐ 36 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/xiaofengShi/paper-reading-skill) · [官网](https://xiaofengshi.github.io/paper-reading-skill/) · 个人维护 · 中文 README
+⭐ 36 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/xiaofengShi/paper-reading-skill) · [官网](https://xiaofengshi.github.io/paper-reading-skill/) · 个人维护 · 中文 README
 
 **给 AI agent 用的论文精读技能：生成单一离线 HTML 精读文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiaofengShi/paper-reading-skill 星数(近 13 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-28", "2026-12-30"]
     y-axis "stars" 16 --> 37
     line [17, 18, 19, 23, 24, 26, 28, 29, 32, 34, 35, 36, 36]
 ```
 
-2026-12-05 17 → 2026-12-29 36（+19）
+2026-12-05 17 → 2026-12-30 36（+19）
 
 
 ---

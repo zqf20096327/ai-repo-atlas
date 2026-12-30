@@ -1,6 +1,6 @@
 # chris-ch/openllm-clash
 
-⭐ 4 · Haskell · MIT · 推送 2026-12-26 · [GitHub](https://github.com/chris-ch/openllm-clash) · 个人维护
+⭐ 5 · Haskell · MIT · 推送 2026-12-29 · [GitHub](https://github.com/chris-ch/openllm-clash) · 个人维护
 
 **在小型 FPGA 上以 Haskell/Clash 实现的 Qwen3-1.7B 本地推理芯片设计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chris-ch/openllm-clash 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-28 4 → 2026-12-29 4（+0）
+2026-12-28 4 → 2026-12-30 5（+1）
 
 
 ---

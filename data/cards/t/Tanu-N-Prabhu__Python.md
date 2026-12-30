@@ -1,6 +1,6 @@
 # Tanu-N-Prabhu/Python
 
-⭐ 2,348 · Jupyter Notebook · 推送 2026-12-27 · [GitHub](https://github.com/Tanu-N-Prabhu/Python) · [官网](https://github.com/Tanu-N-Prabhu) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从零学习 Python、数据科学与机器学习的教程合集**
 

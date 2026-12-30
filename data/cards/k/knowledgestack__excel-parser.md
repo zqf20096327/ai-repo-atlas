@@ -1,6 +1,6 @@
 # knowledgestack/excel-parser
 
-⭐ 77 · Python · MIT · 推送 2026-09-02 · [GitHub](https://github.com/knowledgestack/excel-parser) · [官网](https://knowledgestack.github.io/excel-parser/) · 组织维护
+⭐ 78 · Python · MIT · 推送 2026-09-02 · [GitHub](https://github.com/knowledgestack/excel-parser) · [官网](https://knowledgestack.github.io/excel-parser/) · 组织维护
 
 **将 Excel(.xlsx) 解析为可引用、带公式与依赖图 JSON 的 Python 库，供 LLM/RAG 使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "knowledgestack/excel-parser 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 76 --> 78
-    line [77, 77]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 76 --> 79
+    line [77, 78]
 ```
 
-2026-11-30 77 → 2026-12-29 77（+0）
+2026-12-01 77 → 2026-12-30 78（+1）
 
 
 ---

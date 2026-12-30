@@ -1,6 +1,6 @@
 # anthropics/claude-code-security-review
 
-⭐ 7,513 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/claude-code-security-review) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 Claude 分析 PR 代码变更安全漏洞的 GitHub Action**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

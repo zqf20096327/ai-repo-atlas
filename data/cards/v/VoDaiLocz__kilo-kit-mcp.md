@@ -1,6 +1,6 @@
 # VoDaiLocz/kilo-kit-mcp
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/VoDaiLocz/kilo-kit-mcp) · [官网](https://glama.ai/mcp/servers/VoDaiLocz/kilo-kit-mcp/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI 编码代理加治理护栏的 MCP 服务器：规划、记忆与完成前校验**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

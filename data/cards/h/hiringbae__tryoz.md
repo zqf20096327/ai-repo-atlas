@@ -1,6 +1,6 @@
 # hiringbae/tryoz
 
-⭐ 17 · JavaScript · MIT · 推送 2026-06-16 · [GitHub](https://github.com/hiringbae/tryoz) · [官网](https://tryoz.dev) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2026-06-16 · [GitHub](https://github.com/hiringbae/tryoz) · [官网](https://tryoz.dev) · 个人维护
 
 **为编码 agent 一行命令配置 Oz 文档 MCP 服务器的安装器**
 
@@ -45,12 +45,12 @@ npm CLI 工具，通过交互式向导为已安装的编码 agent（Codex、Clau
 ```mermaid
 xychart-beta
     title "hiringbae/tryoz 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-30"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-30 16 → 2026-12-29 17（+1）
+2026-12-01 16 → 2026-12-30 18（+2）
 
 
 ---

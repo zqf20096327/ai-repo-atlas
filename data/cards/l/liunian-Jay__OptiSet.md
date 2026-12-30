@@ -1,6 +1,6 @@
 # liunian-Jay/OptiSet
 
-⭐ 11 · 推送 2026-01-09 · [GitHub](https://github.com/liunian-Jay/OptiSet) · 组织维护 · 中文 README
+⭐ 12 · 推送 2026-01-09 · [GitHub](https://github.com/liunian-Jay/OptiSet) · 组织维护 · 中文 README
 
 **RAG 证据集合选择与排序的统一优化框架（论文代码）**
 
@@ -44,12 +44,12 @@ EMNLP 2026 论文 OptiSet 的代码仓库，作者来自哈尔滨工业大学。
 ```mermaid
 xychart-beta
     title "liunian-Jay/OptiSet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

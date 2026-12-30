@@ -1,6 +1,6 @@
 # alvertogit/bigdata_docker
 
-⭐ 19 · Python · 推送 2026-12-20 · [GitHub](https://github.com/alvertogit/bigdata_docker) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给数据科学场景的 Spark/Hadoop 容器化集群模板**
 

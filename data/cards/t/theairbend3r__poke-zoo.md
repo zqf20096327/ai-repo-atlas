@@ -1,6 +1,6 @@
 # theairbend3r/poke-zoo
 
-⭐ 19 · JavaScript · GPL-3.0 · 推送 2026-02-28 · [GitHub](https://github.com/theairbend3r/poke-zoo) · [官网](https://pokezoo.onrender.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **网页应用：从图片识别宝可梦并建立收藏（Tensorflow.js）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

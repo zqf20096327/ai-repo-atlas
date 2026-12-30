@@ -1,6 +1,6 @@
 # shivam2014/llama-webui
 
-⭐ 10 · Python · 推送 2026-10-28 · [GitHub](https://github.com/shivam2014/llama-webui) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为任何 OpenAI 兼容后端独立运行 llama.cpp 聊天界面的 Python 代理服务器**
 

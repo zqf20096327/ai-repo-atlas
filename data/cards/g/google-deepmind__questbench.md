@@ -1,6 +1,6 @@
 # google-deepmind/questbench
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-06-30 · [GitHub](https://github.com/google-deepmind/questbench) · [官网](https://openreview.net/pdf?id=gpwA9aZLTZ) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LLM 欠定推理任务追问能力的基准数据集与评测代码**
 
@@ -11,7 +11,7 @@ QuestBench 将欠定任务形式化为缺失变量赋值的约束满足问题，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

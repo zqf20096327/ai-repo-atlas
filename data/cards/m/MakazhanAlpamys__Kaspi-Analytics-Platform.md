@@ -1,6 +1,6 @@
 # MakazhanAlpamys/Kaspi-Analytics-Platform
 
-⭐ 13 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/MakazhanAlpamys/Kaspi-Analytics-Platform) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Kaspi.kz 卖家的电商数据分析平台，含销量预测模型**
 

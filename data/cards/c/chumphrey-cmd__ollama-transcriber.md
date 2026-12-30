@@ -1,6 +1,6 @@
 # chumphrey-cmd/ollama-transcriber
 
-⭐ 13 · Python · 推送 2026-08-30 · [GitHub](https://github.com/chumphrey-cmd/ollama-transcriber) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地音频转写与会议摘要工具，全程离线不上传**
 

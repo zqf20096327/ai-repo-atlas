@@ -1,6 +1,6 @@
 # Joel-Todd-Swarm-Mechanics/RustMesh
 
-⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Joel-Todd-Swarm-Mechanics/RustMesh) · [官网](https://github.com/Joel-Todd-Swarm-Mechanics/RustMesh/blob/main/docs/QUICKSTART.md) · 个人维护
+⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Joel-Todd-Swarm-Mechanics/RustMesh) · [官网](https://github.com/Joel-Todd-Swarm-Mechanics/RustMesh/blob/main/docs/QUICKSTART.md) · 个人维护
 
 **把多台 Windows/Linux/macOS 机器 GPU 汇聚为加密本地 LLM 集群**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Joel-Todd-Swarm-Mechanics/RustMesh 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
     y-axis "stars" 3 --> 8
     line [4, 5, 6, 7, 7]
 ```
 
-2026-12-25 4 → 2026-12-29 7（+3）
+2026-12-25 4 → 2026-12-30 7（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # lanpa/tensorboardX
 
-⭐ 8,007 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/lanpa/tensorboardX) · [官网](https://tensorboardx.readthedocs.io/en/latest/tensorboard.html) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 PyTorch 等框架训练写 TensorBoard 事件的记录库**
 
@@ -11,7 +11,7 @@ tensorboardX 是一个以简单函数调用写入 TensorBoard 事件文件的 Py
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

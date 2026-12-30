@@ -1,6 +1,6 @@
 # monkbai/DNN-decompiler
 
-⭐ 199 · Python · NOASSERTION · 推送 2026-03-13 · [GitHub](https://github.com/monkbai/DNN-decompiler) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 x86 DNN 可执行文件反编译还原为模型结构的学术工具**
 
@@ -11,7 +11,7 @@ USENIX Security 2023 论文 'Decompiling x86 Deep Neural Network Executables' �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

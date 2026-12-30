@@ -1,6 +1,6 @@
 # PassByYou888/LingoFuse-pasAgent
 
-⭐ 14 · Pascal · MIT · 推送 2026-12-27 · [GitHub](https://github.com/PassByYou888/LingoFuse-pasAgent) · [官网](https://github.com/PassByYou888/Z-AgentHub) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Z-AgentHub 的 Pascal 官方客户端：让存量 Pascal 桌面工具接入 Agent 能力**
 
@@ -11,7 +11,7 @@ Pascal（Delphi/Free Pascal）v1 线的 Z-AgentHub 官方客户端与原生工�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

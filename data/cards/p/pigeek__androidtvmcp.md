@@ -1,6 +1,6 @@
 # pigeek/androidtvmcp
 
-⭐ 12 · Python · MIT · 推送 2026-03-04 · [GitHub](https://github.com/pigeek/androidtvmcp) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/pigeek/androidtvmcp) · 个人维护
 
 **让 AI 助手通过 MCP 协议控制 Android TV 的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pigeek/androidtvmcp 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-26", "2026-12-30"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-30 10 → 2026-12-29 12（+2）
+2026-12-01 10 → 2026-12-30 12（+2）
 
 
 ---

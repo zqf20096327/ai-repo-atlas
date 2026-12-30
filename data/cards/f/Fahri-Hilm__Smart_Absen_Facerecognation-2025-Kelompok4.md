@@ -1,6 +1,6 @@
 # Fahri-Hilm/Smart_Absen_Facerecognation-2025-Kelompok4
 
-⭐ 14 · Python · 推送 2026-01-03 · [GitHub](https://github.com/Fahri-Hilm/Smart_Absen_Facerecognation-2025-Kelompok4) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **基于人脸识别的自动考勤 Web 应用（InsightFace）**
 

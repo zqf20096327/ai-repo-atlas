@@ -1,6 +1,6 @@
 # langchain-ai/voice-sandwich-demo
 
-⭐ 146 · TypeScript · 推送 2026-06-28 · [GitHub](https://github.com/langchain-ai/voice-sandwich-demo) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **实时语音到语音 AI 管线演示：三明治店点单助手**
 

@@ -1,6 +1,6 @@
 # ebringelvissanchez/Image-AI-Generator-2026
 
-⭐ 53 · MIT · 推送 2026-04-06 · [GitHub](https://github.com/ebringelvissanchez/Image-AI-Generator-2026) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地运行的 AI 图像生成桌面应用：文生图/图生图/放大/修补**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

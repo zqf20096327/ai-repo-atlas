@@ -1,6 +1,6 @@
 # ali-faraz-py/SentimentSense
 
-⭐ 26 · Python · 推送 2026-07-25 · [GitHub](https://github.com/ali-faraz-py/SentimentSense) · [官网](https://sentiment-sense-ai.streamlit.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向企业反馈的 ABSA 情感分析 Streamlit 仪表盘**
 

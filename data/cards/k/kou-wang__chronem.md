@@ -1,6 +1,6 @@
 # kou-wang/chronem
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/kou-wang/chronem) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/kou-wang/chronem) · 个人维护
 
 **为 AI 应用提供带生命周期与溯源的时序记忆引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kou-wang/chronem 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-30"]
     y-axis "stars" 13 --> 20
-    line [19, 14, 14]
+    line [19, 14, 15]
 ```
 
-2026-11-30 19 → 2026-12-29 14（-5）
+2026-12-01 19 → 2026-12-30 15（-4）
 
 
 ---

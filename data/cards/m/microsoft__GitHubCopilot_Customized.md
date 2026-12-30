@@ -1,6 +1,6 @@
 # microsoft/GitHubCopilot_Customized
 
-⭐ 65 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/GitHubCopilot_Customized) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **GitHub Copilot 官方动手实验演示项目（OctoCAT Supply 电商站）**
 

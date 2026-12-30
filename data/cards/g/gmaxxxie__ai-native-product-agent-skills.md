@@ -1,6 +1,6 @@
 # gmaxxxie/ai-native-product-agent-skills
 
-⭐ 44 · Python · 推送 2026-09-09 · [GitHub](https://github.com/gmaxxxie/ai-native-product-agent-skills) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AI 产品方法论技能包：80 个 SKILL 助产品经理分阶段决策**
 

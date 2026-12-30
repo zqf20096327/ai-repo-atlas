@@ -1,6 +1,6 @@
 # rebound-how/rebound
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-05-05 · [GitHub](https://github.com/rebound-how/rebound) · [官网](https://rebound.how) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-05-05 · [GitHub](https://github.com/rebound-how/rebound) · [官网](https://rebound.how) · 组织维护
 
 **面向韧性运营的开源工具箱：故障注入、混沌工程与可靠性平台**
 
@@ -45,12 +45,12 @@ Rebound 是一个由三个应用组成的开源韧性运营工具箱：fault（R
 ```mermaid
 xychart-beta
     title "rebound-how/rebound 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

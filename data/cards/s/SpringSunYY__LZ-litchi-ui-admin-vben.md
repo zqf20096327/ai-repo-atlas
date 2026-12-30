@@ -1,6 +1,6 @@
 # SpringSunYY/LZ-litchi-ui-admin-vben
 
-⭐ 11 · Vue · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SpringSunYY/LZ-litchi-ui-admin-vben) · [官网](https://www.litchi.work) · 个人维护 · 中文 README
+⭐ 12 · Vue · MIT · 推送 2026-12-29 · [GitHub](https://github.com/SpringSunYY/LZ-litchi-ui-admin-vben) · [官网](https://www.litchi.work) · 个人维护 · 中文 README
 
 **企业级快速开发平台的前端管理后台，内置 RBAC、多租户与 AI 模块**
 
@@ -46,12 +46,12 @@ LZ-Litchi（荔枝软件开发平台）的前端仓库，基于 Vben Admin 5.7�
 ```mermaid
 xychart-beta
     title "SpringSunYY/LZ-litchi-ui-admin-vben 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-30 12（+2）
 
 
 ---

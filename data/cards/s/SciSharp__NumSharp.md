@@ -1,6 +1,6 @@
 # SciSharp/NumSharp
 
-⭐ 1,487 · C# · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/SciSharp/NumSharp) · [官网](https://scisharp.github.io/NumSharp/) · 组织维护
+⭐ 1,487 · C# · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/SciSharp/NumSharp) · [官网](https://scisharp.github.io/NumSharp/) · 组织维护
 
 **给 .NET 开发者的 NumPy 兼容数组计算库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SciSharp/NumSharp 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-30"]
     y-axis "stars" 1484 --> 1488
     line [1485, 1487, 1486, 1487, 1487]
 ```
 
-2026-11-30 1,485 → 2026-12-29 1,487（+2）
+2026-12-01 1,485 → 2026-12-30 1,487（+2）
 
 
 ---

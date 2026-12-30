@@ -1,6 +1,6 @@
 # ddz16/TSFpaper
 
-⭐ 3,210 · 推送 2026-12-25 · [GitHub](https://github.com/ddz16/TSFpaper) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **时间序列与时空预测论文阅读清单（400+篇按模型类型分类）**
 

@@ -1,6 +1,6 @@
 # h3nock/scriptify
 
-⭐ 14 · Python · 推送 2026-12-24 · [GitHub](https://github.com/h3nock/scriptify) · [官网](https://scriptify.h3nok.dev/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发者的手写笔迹生成模型：文本转笔尖轨迹序列**
 

@@ -1,6 +1,6 @@
 # IvanMurzak/Unity-AI-Animation
 
-⭐ 124 · C# · MIT · 推送 2026-10-16 · [GitHub](https://github.com/IvanMurzak/Unity-AI-Animation) · [官网](https://ai-game.dev) · 个人维护
+⭐ 125 · C# · MIT · 推送 2026-10-16 · [GitHub](https://github.com/IvanMurzak/Unity-AI-Animation) · [官网](https://ai-game.dev) · 个人维护
 
 **通过 MCP/RQL 用自然语言编辑 Unity 动画与 Animator 的工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IvanMurzak/Unity-AI-Animation 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
-    y-axis "stars" 122 --> 125
-    line [123, 124, 124]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-30"]
+    y-axis "stars" 122 --> 126
+    line [123, 124, 125]
 ```
 
-2026-11-30 123 → 2026-12-29 124（+1）
+2026-12-01 123 → 2026-12-30 125（+2）
 
 
 ---

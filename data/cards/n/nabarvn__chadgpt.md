@@ -1,6 +1,6 @@
 # nabarvn/chadgpt
 
-⭐ 24 · TypeScript · 推送 2026-11-05 · [GitHub](https://github.com/nabarvn/chadgpt) · [官网](https://gpt.nabarun.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **全栈网页应用：展示 2023 年 1 月版 ChatGPT 交互体验**
 

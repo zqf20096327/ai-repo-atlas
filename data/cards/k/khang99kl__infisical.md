@@ -1,6 +1,6 @@
 # khang99kl/infisical
 
-⭐ 157 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/khang99kl/infisical) · [官网](https://khang99kl.github.io/infisical/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **开源密钥/证书/身份管理平台：为工程团队统一管理凭证**
 
@@ -11,7 +11,7 @@ Infisical 自述为面向 secrets、证书与身份的开源平台，供需要�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

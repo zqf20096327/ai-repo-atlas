@@ -1,6 +1,6 @@
 # seva8756/agentur-agent
 
-⭐ 11 · TypeScript · MIT · 推送 2026-09-16 · [GitHub](https://github.com/seva8756/agentur-agent) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-09-16 · [GitHub](https://github.com/seva8756/agentur-agent) · 个人维护 · 中文 README
 
 **自托管多聊天 AI agent：每个聊天独立记忆与技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "seva8756/agentur-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

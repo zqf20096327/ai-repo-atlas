@@ -1,6 +1,6 @@
 # grainulation/grainulator
 
-⭐ 89 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/grainulation/grainulator) · [官网](https://grainulator.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 AI 代理的模型辅助工作提供证据记录与核验的 CLI/插件**
 
@@ -11,7 +11,7 @@ Grainulator 为模型辅助的研究与工程任务提供流程化工具：以�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

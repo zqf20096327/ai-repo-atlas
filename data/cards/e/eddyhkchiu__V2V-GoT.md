@@ -1,6 +1,6 @@
 # eddyhkchiu/V2V-GoT
 
-⭐ 34 · Python · 推送 2026-04-01 · [GitHub](https://github.com/eddyhkchiu/V2V-GoT) · [官网](https://arxiv.org/abs/2509.18053) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **车联网协同自动驾驶的 MLLM 图思维推理框架（ICRA2026 论文代码）**
 

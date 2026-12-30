@@ -1,6 +1,6 @@
 # Kaleemullahqasim/KV-Direct
 
-⭐ 12 · MIT · 推送 2026-08-12 · [GitHub](https://github.com/Kaleemullahqasim/KV-Direct) · [官网](https://kaleemullahqasim.github.io) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **用残差流检查点替代 KV 缓存的有界内存推理研究论文**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

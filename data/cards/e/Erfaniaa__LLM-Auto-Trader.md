@@ -1,6 +1,6 @@
 # Erfaniaa/LLM-Auto-Trader
 
-⭐ 55 · Python · NOASSERTION · 推送 2026-07-21 · [GitHub](https://github.com/Erfaniaa/LLM-Auto-Trader) · 个人维护
+⭐ 56 · Python · NOASSERTION · 推送 2026-07-21 · [GitHub](https://github.com/Erfaniaa/LLM-Auto-Trader) · 个人维护
 
 **LLM 决策的加密货币自动交易机器人（纸面交易优先）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Erfaniaa/LLM-Auto-Trader 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 52 --> 56
-    line [53, 54, 53, 54, 55, 55]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 52 --> 57
+    line [53, 54, 53, 54, 55, 56]
 ```
 
-2026-11-30 53 → 2026-12-29 55（+2）
+2026-12-01 53 → 2026-12-30 56（+3）
 
 
 ---

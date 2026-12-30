@@ -1,6 +1,6 @@
 # ArtsticH/ComfyUI_EasyKitHT_NodeAlignPro
 
-⭐ 68 · JavaScript · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/ArtsticH/ComfyUI_EasyKitHT_NodeAlignPro) · [官网](https://registry.comfy.org/nodes/easykit-node-align) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **ComfyUI 节点对齐与上色插件，管理节点布局和配色**
 
@@ -11,7 +11,7 @@ EasyKit-NodeAlign-Pro 是一款 ComfyUI 自定义节点插件，面向使用 Com
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # humanspeak/svelte-markdown
 
-⭐ 149 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/humanspeak/svelte-markdown) · [官网](https://markdown.svelte.page) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Svelte 5 的 Markdown/HTML 渲染组件，用于流式呈现 AI 输出**
 
@@ -11,7 +11,7 @@ Svelte 5 组件库，将 Markdown 与混合 HTML 渲染为 Svelte 组件，默�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

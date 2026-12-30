@@ -1,6 +1,6 @@
 # RUSOCIAL-SU/RUSocial-Panel
 
-⭐ 137 · 推送 2026-11-20 · [GitHub](https://github.com/RUSOCIAL-SU/RUSocial-Panel) · [官网](https://panel.rusocial.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 OFM/Fame 运营团队的社媒管理面板**
 

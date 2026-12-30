@@ -1,6 +1,6 @@
 # romanticamaj/awesome-image-gen-toolkit
 
-⭐ 8 · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/romanticamaj/awesome-image-gen-toolkit) · [官网](https://github.com/romanticamaj/awesome-hub-gh) · 个人维护 · 中文 README
+⭐ 8 · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/romanticamaj/awesome-image-gen-toolkit) · [官网](https://github.com/romanticamaj/awesome-hub-gh) · 个人维护 · 中文 README
 
 **按任务索引的开源图像生成/编辑工具清单，供开发者与 agent 检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "romanticamaj/awesome-image-gen-toolkit 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-30"]
     y-axis "stars" 4 --> 9
     line [5, 8, 8]
 ```
 
-2026-12-18 5 → 2026-12-29 8（+3）
+2026-12-18 5 → 2026-12-30 8（+3）
 
 
 ---

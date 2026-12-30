@@ -1,6 +1,6 @@
 # UBC-MDS/public
 
-⭐ 238 · 推送 2026-12-09 · [GitHub](https://github.com/UBC-MDS/public) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **UBC 数据科学硕士课程的公开教学资料索引**
 

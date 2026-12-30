@@ -1,6 +1,6 @@
 # bowang-lab/ecg-fm
 
-⭐ 333 · Python · MIT · 推送 2026-01-14 · [GitHub](https://github.com/bowang-lab/ecg-fm) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **心电图（ECG）分析基础模型，供研究者做推理与微调**
 
@@ -11,7 +11,7 @@ ECG-FM 是面向心电图分析的基础模型，90.9M 参数，采用 wav2vec 2
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # shashankshashank4023-cmyk/vexor-ai
 
-⭐ 5 · Java · MIT · 推送 2026-12-04 · [GitHub](https://github.com/shashankshashank4023-cmyk/vexor-ai) · [官网](https://vexor-ui.vercel.app/) · 个人维护
+⭐ 6 · Java · MIT · 推送 2026-12-04 · [GitHub](https://github.com/shashankshashank4023-cmyk/vexor-ai) · [官网](https://vexor-ui.vercel.app/) · 个人维护
 
 **给 PR 做安全/性能/架构自动评审的平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shashankshashank4023-cmyk/vexor-ai 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-29"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-16", "2026-12-30"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-16 5 → 2026-12-29 5（+0）
+2026-12-16 5 → 2026-12-30 6（+1）
 
 
 ---

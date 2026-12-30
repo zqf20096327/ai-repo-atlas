@@ -1,6 +1,6 @@
 # Trustworthy-ML-Lab/CB-LLMs
 
-⭐ 37 · Python · 推送 2026-02-05 · [GitHub](https://github.com/Trustworthy-ML-Lab/CB-LLMs) · [官网](https://lilywenglab.github.io/CB-LLMs/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **构建内在可解释 LLM 的研究框架（ICLR 2025 论文代码）**
 

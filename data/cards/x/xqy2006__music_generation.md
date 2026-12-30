@@ -1,6 +1,6 @@
 # xqy2006/music_generation
 
-⭐ 11 · Python · 推送 2026-02-05 · [GitHub](https://github.com/xqy2006/music_generation) · [官网](https://xqy2006.github.io/music_generation) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在 GitHub Issues 提交中文歌词、由 Actions 自动谱曲的 AI 应用**
 

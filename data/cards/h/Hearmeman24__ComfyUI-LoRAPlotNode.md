@@ -1,6 +1,6 @@
 # Hearmeman24/ComfyUI-LoRAPlotNode
 
-⭐ 44 · Python · 推送 2026-07-08 · [GitHub](https://github.com/Hearmeman24/ComfyUI-LoRAPlotNode) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 节点：批量测试 LoRA 不同强度并生成对比图**
 

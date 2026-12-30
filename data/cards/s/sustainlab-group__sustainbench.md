@@ -1,6 +1,6 @@
 # sustainlab-group/sustainbench
 
-⭐ 123 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sustainlab-group/sustainbench) · [官网](https://sustainlab-group.github.io/sustainbench) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 ML 社区的 15 个可持续发展目标（SDG）基准数据集**
 
@@ -11,7 +11,7 @@ SustainBench 收录跨 7 个 SDG 的 15 个基准任务，覆盖贫困、农业�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

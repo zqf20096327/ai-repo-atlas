@@ -1,6 +1,6 @@
 # xqliu/luckyclaw
 
-⭐ 12 · JavaScript · 推送 2026-04-19 · [GitHub](https://github.com/xqliu/luckyclaw) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **公开记录 AI 自主加密货币交易的在线日志站点**
 

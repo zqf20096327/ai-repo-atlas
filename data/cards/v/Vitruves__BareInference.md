@@ -1,6 +1,6 @@
 # Vitruves/BareInference
 
-⭐ 5 · C · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Vitruves/BareInference) · 个人维护
+⭐ 19 · C · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Vitruves/BareInference) · 个人维护
 
 **在 Apple Silicon 上运行语言模型的本地推理引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Vitruves/BareInference 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 4 --> 20
+    line [5, 19]
 ```
 
-2026-12-28 5 → 2026-12-29 5（+0）
+2026-12-28 5 → 2026-12-30 19（+14）
 
 
 ---

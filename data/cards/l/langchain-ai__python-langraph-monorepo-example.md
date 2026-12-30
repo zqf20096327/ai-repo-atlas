@@ -1,6 +1,6 @@
 # langchain-ai/python-langraph-monorepo-example
 
-⭐ 12 · Python · 推送 2026-07-15 · [GitHub](https://github.com/langchain-ai/python-langraph-monorepo-example) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LangGraph Platform 部署的 Python monorepo 示例工程**
 

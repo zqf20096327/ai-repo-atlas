@@ -1,6 +1,6 @@
 # o-l-l-i/ComfyUI-Olm-SoL-Refiner
 
-⭐ 24 · Python · NOASSERTION · 推送 2026-09-30 · [GitHub](https://github.com/o-l-l-i/ComfyUI-Olm-SoL-Refiner) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 ComfyUI 中运行 NVIDIA SoL Refiner 的视频精修放大节点**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点集，封装 NVIDIA SoL Refiner（LTX-2.5 MiniMax-H3 检�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |

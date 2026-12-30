@@ -1,6 +1,6 @@
 # sno-ai/mda
 
-⭐ 618 · TypeScript · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/sno-ai/mda) · [官网](https://mda.sno.dev) · 个人维护 · 中文 README
+⭐ 619 · TypeScript · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/sno-ai/mda) · [官网](https://mda.sno.dev) · 个人维护 · 中文 README
 
 **给 agent 文档作者：一份 .mda 源编译为多运行时可加载的 .md 工件**
 
@@ -45,12 +45,12 @@ MDA 是一个开放规范加 TypeScript 参考实现（npm 包 @markdown-ai/cli�
 ```mermaid
 xychart-beta
     title "sno-ai/mda 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 617 --> 619
-    line [618, 618]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 617 --> 620
+    line [618, 619]
 ```
 
-2026-11-30 618 → 2026-12-29 618（+0）
+2026-12-01 618 → 2026-12-30 619（+1）
 
 
 ---

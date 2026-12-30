@@ -1,6 +1,6 @@
 # liufeng1976/douyin-taobao-cs
 
-⭐ 22 · JavaScript · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/liufeng1976/douyin-taobao-cs) · [官网](https://bossaios.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **抖音/淘宝/天猫/千牛客服消息接入 BossAI 的 Connector 参考实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

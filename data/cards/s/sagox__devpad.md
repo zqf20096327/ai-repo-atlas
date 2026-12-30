@@ -1,6 +1,6 @@
 # sagox/devpad
 
-⭐ 6 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sagox/devpad) · [官网](https://sagox.github.io/devpad/) · 个人维护
+⭐ 6 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sagox/devpad) · [官网](https://sagox.github.io/devpad/) · 个人维护
 
 **离线单二进制开发者工具箱：检测/解析 MCP、SSE、LLM token 等**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sagox/devpad 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-30"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-23 6 → 2026-12-29 6（+0）
+2026-12-23 6 → 2026-12-30 6（+0）
 
 
 ---

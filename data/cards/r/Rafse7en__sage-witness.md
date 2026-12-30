@@ -1,6 +1,6 @@
 # Rafse7en/sage-witness
 
-⭐ 21 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Rafse7en/sage-witness) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Rafse7en/sage-witness) · 组织维护
 
 **为 AI agent 提供带置信度衰减与矛盾追踪的记忆层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rafse7en/sage-witness 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 17 --> 22
-    line [18, 21, 21]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 17 --> 25
+    line [18, 21, 24]
 ```
 
-2026-12-27 18 → 2026-12-29 21（+3）
+2026-12-27 18 → 2026-12-30 24（+6）
 
 
 ---

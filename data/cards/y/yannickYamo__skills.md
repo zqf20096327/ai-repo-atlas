@@ -1,6 +1,6 @@
 # yannickYamo/skills
 
-⭐ 25 · MIT · 推送 2026-10-04 · [GitHub](https://github.com/yannickYamo/skills) · 个人维护
+⭐ 26 · MIT · 推送 2026-12-28 · [GitHub](https://github.com/yannickYamo/skills) · 个人维护
 
 **面向 Claude Code 的产品与 GTM 策略技能集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yannickYamo/skills 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 23 --> 27
+    line [24, 25, 26]
 ```
 
-2026-11-30 24 → 2026-12-29 25（+1）
+2026-12-01 24 → 2026-12-30 26（+2）
 
 
 ---

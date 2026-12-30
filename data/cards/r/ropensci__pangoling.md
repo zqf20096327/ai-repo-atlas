@@ -1,6 +1,6 @@
 # ropensci/pangoling
 
-⭐ 13 · R · NOASSERTION · 推送 2026-06-30 · [GitHub](https://github.com/ropensci/pangoling) · [官网](https://docs.ropensci.org/pangoling/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 包：用 transformer 模型估计上下文中词的对数概率**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

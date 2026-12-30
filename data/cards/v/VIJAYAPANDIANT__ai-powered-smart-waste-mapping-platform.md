@@ -1,6 +1,6 @@
 # VIJAYAPANDIANT/ai-powered-smart-waste-mapping-platform
 
-⭐ 11 · JavaScript · 推送 2026-07-08 · [GitHub](https://github.com/VIJAYAPANDIANT/ai-powered-smart-waste-mapping-platform) · [官网](https://ai-powered-smart-waste-mapping-plat.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向市民与市政的垃圾热点地图与清理协作平台**
 

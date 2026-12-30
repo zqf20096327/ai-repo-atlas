@@ -1,6 +1,6 @@
 # teconomix/local-transcriber
 
-⭐ 13 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/teconomix/local-transcriber) · [官网](https://transcriber.teconomix.net/en/?k=gh-home) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **macOS 菜单栏工具：本地转录会议/通话/口述并识别说话人**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

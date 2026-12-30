@@ -1,6 +1,6 @@
 # knifeyspoony/ghidra-copilot
 
-⭐ 40 · Java · 推送 2026-03-21 · [GitHub](https://github.com/knifeyspoony/ghidra-copilot) · 个人维护
+⭐ 41 · Java · 推送 2026-03-21 · [GitHub](https://github.com/knifeyspoony/ghidra-copilot) · 个人维护
 
 **Ghidra 内的 LLM 聊天助手：逆向分析中问答与工具调用**
 
@@ -45,12 +45,12 @@ Ghidra 逆向工程平台的扩展插件：嵌入聊天面板，针对当前打�
 ```mermaid
 xychart-beta
     title "knifeyspoony/ghidra-copilot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 39 --> 42
+    line [40, 41]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-30 41（+1）
 
 
 ---

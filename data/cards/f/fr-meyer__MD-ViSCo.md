@@ -1,6 +1,6 @@
 # fr-meyer/MD-ViSCo
 
-⭐ 13 · Python · MIT · 推送 2026-04-17 · [GitHub](https://github.com/fr-meyer/MD-ViSCo) · [官网](https://ieeexplore.ieee.org/document/11366001) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **生命体征波形多向转换的深度学习框架（ECG/PPG/ABP）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

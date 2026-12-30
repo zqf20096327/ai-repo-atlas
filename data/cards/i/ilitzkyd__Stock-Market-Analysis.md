@@ -1,6 +1,6 @@
 # ilitzkyd/Stock-Market-Analysis
 
-⭐ 19 · Python · 推送 2026-11-04 · [GitHub](https://github.com/ilitzkyd/Stock-Market-Analysis) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地股票研究应用：价格预测、交易信号与宏观相关性分析**
 

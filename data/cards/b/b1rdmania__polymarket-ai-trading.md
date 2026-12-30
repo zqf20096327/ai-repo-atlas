@@ -1,6 +1,6 @@
 # b1rdmania/polymarket-ai-trading
 
-⭐ 11 · Python · 推送 2026-02-03 · [GitHub](https://github.com/b1rdmania/polymarket-ai-trading) · [官网](https://polymarket-trading-dashboard.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 驱动的 Polymarket 预测市场模拟交易系统**
 

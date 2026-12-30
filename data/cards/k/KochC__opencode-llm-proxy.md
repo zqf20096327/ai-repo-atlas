@@ -1,6 +1,6 @@
 # KochC/opencode-llm-proxy
 
-⭐ 99 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/KochC/opencode-llm-proxy) · [官网](https://www.npmjs.com/package/opencode-llm-proxy) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 LLM 网关插件：让任意 API 格式的工具复用 OpenCode 已配置的模型**
 
@@ -11,7 +11,7 @@ OpenCode 插件，启动本地 HTTP 服务（默认 127.0.0.1:4010），在工�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

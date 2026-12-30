@@ -1,6 +1,6 @@
 # AhmadHassan-BTed/Jantt
 
-⭐ 6,226 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/AhmadHassan-BTed/Jantt) · [官网](https://ahmadhassan-bted.github.io/Jantt/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **无代码 AI 甘特图工具：自然语言生成时间线并离线规划**
 
@@ -11,7 +11,7 @@ MIT 许可的甘特图与路线图工具，本地优先运行于浏览器，支�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

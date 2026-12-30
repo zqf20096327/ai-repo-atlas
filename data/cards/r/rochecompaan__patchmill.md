@@ -1,6 +1,6 @@
 # rochecompaan/patchmill
 
-⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/rochecompaan/patchmill) · [官网](https://patchmill.dev) · 个人维护
+⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/rochecompaan/patchmill) · [官网](https://patchmill.dev) · 个人维护
 
 **把 issue 转成 pull request 的 agent 驱动软件工厂**
 
@@ -46,12 +46,12 @@ Patchmill 在本地仓库克隆中运行，调用 AI 编码 agent（Pi）读取 
 ```mermaid
 xychart-beta
     title "rochecompaan/patchmill 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-30"]
     y-axis "stars" 22 --> 28
     line [23, 24, 25, 26, 27, 27]
 ```
 
-2026-11-30 23 → 2026-12-29 27（+4）
+2026-12-01 23 → 2026-12-30 27（+4）
 
 
 ---

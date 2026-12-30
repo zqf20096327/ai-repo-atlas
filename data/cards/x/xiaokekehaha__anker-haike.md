@@ -1,6 +1,6 @@
 # xiaokekehaha/anker-haike
 
-⭐ 10 · Python · 推送 2026-11-01 · [GitHub](https://github.com/xiaokekehaha/anker-haike) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 eufy 智能硬件售后场景的客服 Agent，支持排障与服务单办理**
 

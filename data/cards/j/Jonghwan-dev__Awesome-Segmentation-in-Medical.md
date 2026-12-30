@@ -1,6 +1,6 @@
 # Jonghwan-dev/Awesome-Segmentation-in-Medical
 
-⭐ 11 · Python · MIT · 推送 2026-01-23 · [GitHub](https://github.com/Jonghwan-dev/Awesome-Segmentation-in-Medical) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **乳腺超声图像分割的公平评测基准框架：11 模型×5 数据集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

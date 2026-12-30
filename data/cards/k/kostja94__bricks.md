@@ -1,6 +1,6 @@
 # kostja94/bricks
 
-⭐ 190 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/kostja94/bricks) · [官网](https://alignify.co/products/bricks) · 个人维护
+⭐ 190 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/kostja94/bricks) · [官网](https://alignify.co/products/bricks) · 个人维护
 
 **给编码代理的组件契约层：按项目上下文构建 UI 组件**
 
@@ -46,12 +46,12 @@ Bricks 为编码代理提供一组 skill 入口（component-builder/inventory/au
 ```mermaid
 xychart-beta
     title "kostja94/bricks 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-13", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-13", "2026-12-15", "2026-12-30"]
     y-axis "stars" 189 --> 194
     line [193, 192, 191, 190, 190]
 ```
 
-2026-11-30 193 → 2026-12-29 190（-3）
+2026-12-01 193 → 2026-12-30 190（-3）
 
 
 ---

@@ -1,6 +1,6 @@
 # johnzfitch/claude-wiki
 
-⭐ 27 · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/johnzfitch/claude-wiki) · [官网](https://www.platform.claude.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者与 agent 的 Anthropic Claude 文档 Markdown 镜像**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

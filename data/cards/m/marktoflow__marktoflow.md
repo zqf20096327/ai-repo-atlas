@@ -1,6 +1,6 @@
 # marktoflow/marktoflow
 
-⭐ 32 · TypeScript · MIT · 推送 2026-06-08 · [GitHub](https://github.com/marktoflow/marktoflow) · [官网](https://github.com/scottgl9/skelm) · 组织维护
+⭐ 33 · TypeScript · MIT · 推送 2026-06-08 · [GitHub](https://github.com/marktoflow/marktoflow) · [官网](https://soulsteads.github.io/soulsteads/) · 组织维护
 
 **以 Markdown+YAML 编写工作流的 CLI 原生 AI 自动化框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "marktoflow/marktoflow 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-11-30 32 → 2026-12-29 32（+0）
+2026-12-01 32 → 2026-12-30 33（+1）
 
 
 ---

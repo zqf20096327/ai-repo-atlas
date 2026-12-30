@@ -1,6 +1,6 @@
 # WangWilly/gaze-correction-cam
 
-⭐ 161 · Python · BSD-3-Clause · 推送 2026-03-12 · [GitHub](https://github.com/WangWilly/gaze-correction-cam) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 虚拟摄像头：实时校正视线，让视频通话保持眼神接触**
 
@@ -11,7 +11,7 @@ macOS 虚拟摄像头扩展应用，实时捕获摄像头画面，检测人脸�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

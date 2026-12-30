@@ -1,6 +1,6 @@
 # jellyheadandrew/autoresearch-robotics
 
-⭐ 20 · Python · 推送 2026-03-10 · [GitHub](https://github.com/jellyheadandrew/autoresearch-robotics) · [官网](https://jellyheadandrew.github.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让编码 agent 自主迭代机器人 RL 实验的实验框架**
 

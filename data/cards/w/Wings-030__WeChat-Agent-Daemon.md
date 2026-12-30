@@ -1,6 +1,6 @@
 # Wings-030/WeChat-Agent-Daemon
 
-⭐ 3 · Go · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Wings-030/WeChat-Agent-Daemon) · 个人维护 · 中文 README
+⭐ 3 · Go · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/Wings-030/WeChat-Agent-Daemon) · 个人维护 · 中文 README
 
 **自托管 Go 守护进程，把微信接入 Agent CLI 打造个人 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Wings-030/WeChat-Agent-Daemon 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-26 3 → 2026-12-29 3（+0）
+2026-12-26 3 → 2026-12-30 3（+0）
 
 
 ---

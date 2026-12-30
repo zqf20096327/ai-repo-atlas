@@ -1,6 +1,6 @@
 # udacity/deep-learning-v2-pytorch
 
-⭐ 5,529 · Jupyter Notebook · MIT · 推送 2026-11-04 · [GitHub](https://github.com/udacity/deep-learning-v2-pytorch) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Udacity 深度学习纳米学位的 PyTorch 教程与项目笔记本集**
 
@@ -11,7 +11,7 @@ Udacity Deep Learning Nanodegree (ND101 v7) 配套仓库，提供覆盖神经网
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

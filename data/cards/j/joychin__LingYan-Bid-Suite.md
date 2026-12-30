@@ -1,6 +1,6 @@
 # joychin/LingYan-Bid-Suite
 
-⭐ 7 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/joychin/LingYan-Bid-Suite) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/joychin/LingYan-Bid-Suite) · 个人维护 · 中文 README
 
 **给投标人员用的 Agent 技能：招标文件进，标书 Word 出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joychin/LingYan-Bid-Suite 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-19", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-19", "2026-12-28", "2026-12-30"]
     y-axis "stars" 3 --> 8
     line [4, 5, 6, 7, 7]
 ```
 
-2026-12-14 4 → 2026-12-29 7（+3）
+2026-12-14 4 → 2026-12-30 7（+3）
 
 
 ---

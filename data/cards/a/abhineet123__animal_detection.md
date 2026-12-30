@@ -1,6 +1,6 @@
 # abhineet123/animal_detection
 
-⭐ 44 · Python · 推送 2026-05-19 · [GitHub](https://github.com/abhineet123/animal_detection) · [官网](https://ieeexplore.ieee.org/document/9093504) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **论文配套代码：深度学习检测人造环境中的动物**
 

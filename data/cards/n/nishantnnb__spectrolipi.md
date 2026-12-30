@@ -1,6 +1,6 @@
 # nishantnnb/spectrolipi
 
-⭐ 14 · JavaScript · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/nishantnnb/spectrolipi) · [官网](https://spectrolipi.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器内生物声学频谱图标注与 BirdNET 辅助分析工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

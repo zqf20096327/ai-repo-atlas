@@ -1,6 +1,6 @@
 # openklas/openklas
 
-⭐ 10 · Python · 推送 2026-06-27 · [GitHub](https://github.com/openklas/openklas) · [官网](https://openklas.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给光云大学学生的 KLAS 学习系统 MCP 服务，接入 AI 助手**
 

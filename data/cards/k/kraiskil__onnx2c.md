@@ -1,6 +1,6 @@
 # kraiskil/onnx2c
 
-⭐ 433 · C · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/kraiskil/onnx2c) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 ONNX 模型编译为 C 代码的工具，面向微控制器推理**
 
@@ -11,7 +11,7 @@ onnx2c 读取 ONNX 模型文件并生成单个 C 文件，嵌入用户已有项�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

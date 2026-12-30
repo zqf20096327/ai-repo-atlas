@@ -1,6 +1,6 @@
 # Yawanaika/agy-market
 
-⭐ 5 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Yawanaika/agy-market) · [官网](https://yawanaika.github.io/agy-market/) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Yawanaika/agy-market) · [官网](https://yawanaika.github.io/agy-market/) · 个人维护 · 中文 README
 
 **Google Antigravity 的社区插件可视化市场与管理器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Yawanaika/agy-market 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-23", "2026-12-30"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-12-16 3 → 2026-12-29 5（+2）
+2026-12-16 3 → 2026-12-30 5（+2）
 
 
 ---

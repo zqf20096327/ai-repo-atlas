@@ -1,6 +1,6 @@
 # iil-postech/semantic-attention
 
-⭐ 16 · Jupyter Notebook · 推送 2026-01-22 · [GitHub](https://github.com/iil-postech/semantic-attention) · [官网](https://doi.org/10.1109/JIOT.2024.3440313) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **注意力感知语义通信协同推理的论文官方实现（IEEE IoTJ 2024）**
 

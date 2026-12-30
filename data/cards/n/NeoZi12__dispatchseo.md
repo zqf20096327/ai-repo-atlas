@@ -1,6 +1,6 @@
 # NeoZi12/dispatchseo
 
-⭐ 107 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/NeoZi12/dispatchseo) · [官网](https://dispatchseo.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给网站主用的 SEO 自动化后端：AI 研究关键词并生成文章发到你仓库**
 
@@ -11,7 +11,7 @@ DispatchSEO 是一个自托管的 SEO 内容自动化后端：从 Search Console
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

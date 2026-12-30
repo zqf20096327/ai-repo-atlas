@@ -1,6 +1,6 @@
 # aurintex/pai-os
 
-⭐ 10 · Rust · AGPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/aurintex/pai-os) · [官网](https://docs.aurintex.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为个人 AI 硬件（服务器/可穿戴）提供的开源操作系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # v-sundaresan/microbleed-detection
 
-⭐ 12 · Python · 推送 2026-03-19 · [GitHub](https://github.com/v-sundaresan/microbleed-detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于知识蒸馏的脑微出血 MRI 自动检测工具**
 

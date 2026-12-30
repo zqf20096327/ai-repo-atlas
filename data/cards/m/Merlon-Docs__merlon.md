@@ -1,6 +1,6 @@
 # Merlon-Docs/merlon
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Merlon-Docs/merlon) · [官网](https://merlon-docs.github.io/merlon/) · 组织维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Merlon-Docs/merlon) · [官网](https://merlon-docs.github.io/merlon/) · 组织维护
 
 **给软件项目提供 Agent 可维护、可校验的文档系统技能**
 
@@ -45,12 +45,12 @@ Merlon Docs（前身为 MDCP）以 Agent Skill 加 merlon CLI 的形式交付一
 ```mermaid
 xychart-beta
     title "Merlon-Docs/merlon 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 20（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ytjz2005-ctrl/AsiaPilot_ws
 
-⭐ 19 · Python · 推送 2026-05-12 · [GitHub](https://github.com/ytjz2005-ctrl/AsiaPilot_ws) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **可微分物理无人机避障框架：MAVROS 桥接神经网络规划器与 PX4**
 

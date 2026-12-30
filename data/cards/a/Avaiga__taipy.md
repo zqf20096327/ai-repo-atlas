@@ -1,6 +1,6 @@
 # Avaiga/taipy
 
-⭐ 19,458 · Python · Apache-2.0 · 推送 2026-08-10 · [GitHub](https://github.com/Avaiga/taipy) · [官网](https://www.taipy.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给数据科学家/ML工程师：把数据和AI算法快速变成Web应用**
 
@@ -11,7 +11,7 @@ Taipy 是 Avaiga 维护的 Python 库，面向数据科学家与机器学习工�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

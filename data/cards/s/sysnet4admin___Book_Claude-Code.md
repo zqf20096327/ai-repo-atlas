@@ -1,6 +1,6 @@
 # sysnet4admin/_Book_Claude-Code
 
-⭐ 84 · TypeScript · 推送 2026-11-20 · [GitHub](https://github.com/sysnet4admin/_Book_Claude-Code) · [官网](https://product.kyobobook.co.kr/detail/S000217402731) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 Claude Code 图书配套实代码库**
 

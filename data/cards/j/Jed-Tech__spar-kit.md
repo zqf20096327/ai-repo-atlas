@@ -1,6 +1,6 @@
 # Jed-Tech/spar-kit
 
-⭐ 17 · JavaScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Jed-Tech/spar-kit) · [官网](https://jed-tech.github.io/spar-kit/) · 组织维护
+⭐ 16 · JavaScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Jed-Tech/spar-kit) · [官网](https://jed-tech.github.io/spar-kit/) · 组织维护
 
 **为 AI 编码 agent 提供规格驱动工作流与项目记忆的工作流层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jed-Tech/spar-kit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 15 --> 18
+    line [17, 16]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-30 16（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Leci37/TensorFlow-stocks-prediction-Machine-learning-RealTime
 
-⭐ 315 · Python · 推送 2026-10-05 · [GitHub](https://github.com/Leci37/TensorFlow-stocks-prediction-Machine-learning-RealTime) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 TensorFlow/Sklearn/XGBoost 从技术指标预测股票买卖点的框架**
 

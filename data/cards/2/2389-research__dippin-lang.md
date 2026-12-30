@@ -1,6 +1,6 @@
 # 2389-research/dippin-lang
 
-⭐ 35 · Go · 推送 2026-10-29 · [GitHub](https://github.com/2389-research/dippin-lang) · [官网](https://2389.ai/research/products/dippin-lang/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **编写 AI pipeline 工作流的 DSL 语言与命令行工具链**
 

@@ -1,6 +1,6 @@
 # maja601/EuroCrops
 
-⭐ 228 · Jupyter Notebook · CC-BY-SA-4.0 · 推送 2026-03-11 · [GitHub](https://github.com/maja601/EuroCrops) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **欧盟各国自报农作物数据集集合，含 HCAT 分类体系**
 
@@ -11,7 +11,7 @@ EuroCrops 是汇总欧盟各成员国公开的自报农作物申报数据的矢�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-SA-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

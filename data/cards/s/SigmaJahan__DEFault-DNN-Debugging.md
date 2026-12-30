@@ -1,6 +1,6 @@
 # SigmaJahan/DEFault-DNN-Debugging
 
-⭐ 10 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/SigmaJahan/DEFault-DNN-Debugging) · [官网](https://default-ai.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **检测并诊断 DNN 程序故障的研究工具（ICSE 2025 论文复现包）**
 
@@ -11,7 +11,7 @@ DEFault 是 ICSE 2025 论文的复现包：在模型训练过程中采集动态�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

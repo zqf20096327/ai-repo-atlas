@@ -1,6 +1,6 @@
 # monk1337/Aweome-Heathcare-Federated-Learning
 
-⭐ 107 · 推送 2026-02-09 · [GitHub](https://github.com/monk1337/Aweome-Heathcare-Federated-Learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **医疗联邦学习论文与资源策展清单**
 

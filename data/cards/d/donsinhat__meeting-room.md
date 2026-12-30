@@ -1,6 +1,6 @@
 # donsinhat/meeting-room
 
-⭐ 8 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/donsinhat/meeting-room) · 个人维护
+⭐ 8 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/donsinhat/meeting-room) · 个人维护
 
 **把 Claude Code、Codex、Gemini 聚在一室同答、讨论并投票的 Windows 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "donsinhat/meeting-room 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-12-28 8 → 2026-12-29 8（+0）
+2026-12-28 8 → 2026-12-30 8（+0）
 
 
 ---

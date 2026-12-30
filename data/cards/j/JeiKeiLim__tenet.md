@@ -1,6 +1,6 @@
 # JeiKeiLim/tenet
 
-⭐ 95 · TypeScript · 推送 2026-11-26 · [GitHub](https://github.com/JeiKeiLim/tenet) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向长时自主开发周期的 AI 编码 agent 编排框架**
 

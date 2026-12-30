@@ -1,6 +1,6 @@
 # no1msd/seance
 
-⭐ 140 · Zig · MIT · 推送 2026-09-11 · [GitHub](https://github.com/no1msd/seance) · [官网](https://no1msd.github.io/seance) · 个人维护
+⭐ 139 · Zig · MIT · 推送 2026-09-11 · [GitHub](https://github.com/no1msd/seance) · [官网](https://no1msd.github.io/seance) · 个人维护
 
 **追踪 AI 编码 agent 状态的 GTK4 Linux 终端复用器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "no1msd/seance 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
     y-axis "stars" 138 --> 141
-    line [139, 140, 140]
+    line [139, 140, 139]
 ```
 
-2026-11-30 139 → 2026-12-29 140（+1）
+2026-12-01 139 → 2026-12-30 139（+0）
 
 
 ---

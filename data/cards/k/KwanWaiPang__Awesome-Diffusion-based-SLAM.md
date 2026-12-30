@@ -1,6 +1,6 @@
 # KwanWaiPang/Awesome-Diffusion-based-SLAM
 
-⭐ 36 · 推送 2026-05-02 · [GitHub](https://github.com/KwanWaiPang/Awesome-Diffusion-based-SLAM) · [官网](https://kwanwaipang.github.io/Diffusion_SLAM/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **扩散模型 SLAM 论文策展清单：匹配/深度/位姿估计**
 

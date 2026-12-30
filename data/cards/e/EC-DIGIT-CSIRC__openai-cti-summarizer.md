@@ -1,6 +1,6 @@
 # EC-DIGIT-CSIRC/openai-cti-summarizer
 
-⭐ 59 · Python · EUPL-1.2 · 推送 2026-08-03 · [GitHub](https://github.com/EC-DIGIT-CSIRC/openai-cti-summarizer) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **将网络威胁情报报告摘要为结构化 schema 的 FastAPI 服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | EUPL-1.2 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

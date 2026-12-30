@@ -1,6 +1,6 @@
 # fainir/most-capable-agent-system-prompt
 
-⭐ 902 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fainir/most-capable-agent-system-prompt) · [官网](https://dashob.com/agent-wall?utm_source=github&utm_medium=about&utm_campaign=system-prompt) · 个人维护
+⭐ 903 · Shell · MIT · 推送 2026-12-28 · [GitHub](https://github.com/fainir/most-capable-agent-system-prompt) · [官网](https://github.com/fainir/agent-harness) · 个人维护
 
 **一段系统提示词：让 Claude Code/Codex/Cursor 式 agent 自主规划并持续工作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fainir/most-capable-agent-system-prompt 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 889 --> 903
-    line [890, 891, 893, 895, 896, 898, 900, 901, 902, 902]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 889 --> 904
+    line [890, 891, 893, 895, 896, 898, 900, 901, 902, 903]
 ```
 
-2026-11-30 890 → 2026-12-29 902（+12）
+2026-12-01 890 → 2026-12-30 903（+13）
 
 
 ---

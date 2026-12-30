@@ -1,6 +1,6 @@
 # techsaurabh-394/ai-engineer-roadmap
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/techsaurabh-394/ai-engineer-roadmap) · [官网](https://mernstackdev.com/ai-roadmap/) · 个人维护
 
 **面向 AI 工程学习者的 132 主题路线图教程库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "techsaurabh-394/ai-engineer-roadmap 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-12-02", "2026-12-06", "2026-12-08"]
-    y-axis "stars" 4 --> 10
-    line [5, 6, 8, 9, 9]
+    x-axis ["2026-11-10", "2026-11-11", "2026-12-02", "2026-12-06", "2026-12-30"]
+    y-axis "stars" 4 --> 11
+    line [5, 6, 8, 9, 10]
 ```
 
-2026-11-08 5 → 2026-12-08 9（+4）
+2026-11-10 5 → 2026-12-30 10（+5）
 
 
 ---

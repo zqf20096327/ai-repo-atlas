@@ -1,6 +1,6 @@
 # shaneconner/fold
 
-⭐ 20 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/shaneconner/fold) · [官网](https://shaneconner.com/projects/pi-fold/) · 个人维护
+⭐ 20 · JavaScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/shaneconner/fold) · [官网](https://shaneconner.com/projects/pi-fold/) · 个人维护
 
 **Pi 编码代理的无损上下文折叠扩展**
 
@@ -45,12 +45,12 @@ pi-fold 是 Pi 编码代理的扩展包：当上下文窗口接近阈值时，�
 ```mermaid
 xychart-beta
     title "shaneconner/fold 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 20（+0）
 
 
 ---

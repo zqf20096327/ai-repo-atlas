@@ -1,6 +1,6 @@
 # anthropics/claude-desktop-buddy
 
-⭐ 2,771 · C++ · NOASSERTION · 推送 2026-04-16 · [GitHub](https://github.com/anthropics/claude-desktop-buddy) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Claude 桌面端 BLE API 参考实现：ESP32 桌宠硬件示例**
 
@@ -11,7 +11,7 @@ Anthropic 官方仓库，提供 Claude for macOS/Windows 连接外设的蓝牙�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

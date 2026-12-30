@@ -1,6 +1,6 @@
 # SantanderAI/ralph-vault-skill
 
-⭐ 69 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/SantanderAI/ralph-vault-skill) · [官网](https://github.com/SantanderAI) · 组织维护
+⭐ 70 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/SantanderAI/ralph-vault-skill) · [官网](https://github.com/SantanderAI) · 组织维护
 
 **为代码仓库生成分层知识库（deepwiki）的 agent 技能与 CLI**
 
@@ -46,12 +46,12 @@ Santander AI Lab 开源的 Python CLI/技能：为单个或多个代码仓库创
 ```mermaid
 xychart-beta
     title "SantanderAI/ralph-vault-skill 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 68 --> 70
-    line [69, 69]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 68 --> 71
+    line [69, 70]
 ```
 
-2026-11-30 69 → 2026-12-29 69（+0）
+2026-12-01 69 → 2026-12-30 70（+1）
 
 
 ---

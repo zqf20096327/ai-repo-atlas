@@ -1,6 +1,6 @@
 # pasekahq/quota-balancer
 
-⭐ 3 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/pasekahq/quota-balancer) · 组织维护
+⭐ 3 · Rust · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/pasekahq/quota-balancer) · 组织维护
 
 **为编码 agent 订阅做配额预调度与可选模型网关的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pasekahq/quota-balancer 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-29 3（+0）
+2026-12-10 3 → 2026-12-30 3（+0）
 
 
 ---

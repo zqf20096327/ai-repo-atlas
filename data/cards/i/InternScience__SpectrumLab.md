@@ -1,6 +1,6 @@
 # InternScience/SpectrumLab
 
-⭐ 39 · Python · 推送 2026-08-08 · [GitHub](https://github.com/InternScience/SpectrumLab) · [官网](https://migo-chem.intern-ai.org.cn/spectrumlab/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **光谱学深度学习研究的统一评测平台**
 

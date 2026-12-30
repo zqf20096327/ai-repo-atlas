@@ -1,6 +1,6 @@
 # dinhanhthi/mooc-de
 
-⭐ 11 · Jupyter Notebook · 推送 2026-06-27 · [GitHub](https://github.com/dinhanhthi/mooc-de) · [官网](https://dinhanhthi.com/tag/mooc-de/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **学习笔记：DeepLearning.AI 数据工程课程资源整理**
 

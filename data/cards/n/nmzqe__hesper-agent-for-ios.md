@@ -1,6 +1,6 @@
 # nmzqe/hesper-agent-for-ios
 
-⭐ 3 · Swift · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/nmzqe/hesper-agent-for-ios) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **无后端的 iOS 原生 Agent 应用：自带 Key 接模型服务并调用工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

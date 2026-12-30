@@ -1,6 +1,6 @@
 # any4ai/AnyCrawl
 
-⭐ 3,655 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/any4ai/AnyCrawl) · [官网](https://anycrawl.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把网页转成 LLM 可用数据并提取结构化 SERP 的爬虫**
 
@@ -11,7 +11,7 @@ Node.js/TypeScript 实现的爬取工具包，提供三类 API：单页抓取（
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

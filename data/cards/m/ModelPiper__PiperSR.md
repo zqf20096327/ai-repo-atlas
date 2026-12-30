@@ -1,6 +1,6 @@
 # ModelPiper/PiperSR
 
-⭐ 13 · Python · AGPL-3.0 · 推送 2026-10-21 · [GitHub](https://github.com/ModelPiper/PiperSR) · [官网](https://modelpiper.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Apple Neural Engine 的 2x 实时图像超分模型**
 
@@ -11,7 +11,7 @@ PiperSR 是为 Apple Neural Engine 从头设计的单图像 2x 超分辨率模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

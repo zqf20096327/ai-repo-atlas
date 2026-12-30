@@ -1,6 +1,6 @@
 # dmitryryabkov/local-ai-mac
 
-⭐ 122 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/dmitryryabkov/local-ai-mac) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Apple Silicon Mac 上本地运行 LLM 与编码代理的实践指南**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

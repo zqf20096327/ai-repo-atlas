@@ -45,12 +45,12 @@ Rust 编写的 agentic loop 框架，面向需要构建 agent harness 的开发�
 ```mermaid
 xychart-beta
     title "canvascomputing/agentwerk 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-30 28（+0）
 
 
 ---

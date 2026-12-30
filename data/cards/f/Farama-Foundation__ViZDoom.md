@@ -1,6 +1,6 @@
 # Farama-Foundation/ViZDoom
 
-⭐ 2,119 · C++ · 推送 2026-12-27 · [GitHub](https://github.com/Farama-Foundation/ViZDoom) · [官网](https://vizdoom.farama.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 Doom 的视觉强化学习环境，供研究者训练评估智能体**
 

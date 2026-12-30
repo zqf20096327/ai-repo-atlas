@@ -1,6 +1,6 @@
 # Noirmiles/FL-Studio-MCP-Tool
 
-⭐ 3 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Noirmiles/FL-Studio-MCP-Tool) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Noirmiles/FL-Studio-MCP-Tool) · 个人维护
 
 **通过 MCP 让 Claude/ChatGPT 等控制 FL Studio 混音与编曲**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Noirmiles/FL-Studio-MCP-Tool 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-29 3（+0）
+2026-12-27 3 → 2026-12-30 3（+0）
 
 
 ---

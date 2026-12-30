@@ -1,6 +1,6 @@
 # beuve/waterlo
 
-⭐ 10 · Python · 推送 2026-08-15 · [GitHub](https://github.com/beuve/waterlo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向深度伪造检测的图像水印研究代码**
 

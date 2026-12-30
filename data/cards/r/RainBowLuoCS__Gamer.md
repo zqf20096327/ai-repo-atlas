@@ -1,6 +1,6 @@
 # RainBowLuoCS/Gamer
 
-⭐ 1,706 · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/RainBowLuoCS/Gamer) · [官网](https://mihoyo-gamer.github.io/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **通用视觉-语言-动作游戏智能体基础模型，生成键鼠操作**
 
@@ -11,7 +11,7 @@ miHoYo 荣耀 AI 研发团队与多所高校合作的官方实现：Gamer 通过
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

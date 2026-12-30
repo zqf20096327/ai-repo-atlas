@@ -1,6 +1,6 @@
 # Yrzsh/paper-workbench
 
-⭐ 125 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Yrzsh/paper-workbench) · 个人维护 · 中文 README
+⭐ 126 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Yrzsh/paper-workbench) · 个人维护 · 中文 README
 
 **给论文作者：LLM 写作+机器门禁的六阶段审查工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Yrzsh/paper-workbench 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-19", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 122 --> 126
-    line [123, 124, 125, 125]
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 122 --> 127
+    line [123, 124, 125, 126]
 ```
 
-2026-12-16 123 → 2026-12-29 125（+2）
+2026-12-16 123 → 2026-12-30 126（+3）
 
 
 ---

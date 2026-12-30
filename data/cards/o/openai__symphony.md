@@ -1,6 +1,6 @@
 # openai/symphony
 
-⭐ 28,699 · Elixir · Apache-2.0 · 推送 2026-09-15 · [GitHub](https://github.com/openai/symphony) · [官网](https://openai.com/index/open-source-codex-orchestration-symphony/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给工程团队的自主编码任务编排器：监控任务板并派发 agent 执行**
 
@@ -11,7 +11,7 @@ Symphony 将项目工作转化为隔离的、自主的实现运行（implementat
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

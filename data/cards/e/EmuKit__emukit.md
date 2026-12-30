@@ -1,6 +1,6 @@
 # EmuKit/emukit
 
-⭐ 684 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/EmuKit/emukit) · [官网](https://emukit.github.io/emukit/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **不确定性决策 Python 工具箱：贝叶斯优化/多保真建模**
 
@@ -11,7 +11,7 @@ Emukit 是一个可扩展的 Python 工具包，用于在不确定性下辅助�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # huggingface/making-games-with-ai-course
 
-⭐ 120 · MDX · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/making-games-with-ai-course) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Hugging Face 的机器学习游戏课程内容仓库（mdx 与 notebooks）**
 

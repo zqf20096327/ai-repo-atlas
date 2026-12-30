@@ -1,6 +1,6 @@
 # emrehangorgec/awesome-llm-on-anything
 
-⭐ 41 · JavaScript · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/emrehangorgec/awesome-llm-on-anything) · [官网](https://emrehangorgec.github.io/awesome-llm-on-anything/) · 个人维护
+⭐ 43 · JavaScript · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/emrehangorgec/awesome-llm-on-anything) · [官网](https://emrehangorgec.github.io/awesome-llm-on-anything/) · 个人维护
 
 **收录在老旧硬件上本地运行语言模型项目的清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "emrehangorgec/awesome-llm-on-anything 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-07", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 24 --> 42
-    line [25, 26, 30, 39, 40, 41, 41]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-07", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 24 --> 44
+    line [25, 26, 30, 39, 40, 41, 43]
 ```
 
-2026-11-30 25 → 2026-12-29 41（+16）
+2026-12-01 25 → 2026-12-30 43（+18）
 
 
 ---

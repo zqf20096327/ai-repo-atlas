@@ -1,6 +1,6 @@
 # ddshif/TALA
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ddshif/TALA) · [官网](https://ddshif.github.io/TALA/) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ddshif/TALA) · [官网](https://ddshif.github.io/TALA/) · 个人维护
 
 **面向研究人员和开发者的KV缓存压缩注意力架构，含训练/评估代码与预训练模型**
 
@@ -46,12 +46,12 @@ TALA（Token-Anchored Latent Attention）是一种注意力机制：每个token�
 ```mermaid
 xychart-beta
     title "ddshif/TALA 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-16", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-16", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 10 --> 19
+    line [11, 12, 13, 14, 18]
 ```
 
-2026-12-05 11 → 2026-12-29 14（+3）
+2026-12-05 11 → 2026-12-30 18（+7）
 
 
 ---

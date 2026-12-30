@@ -1,6 +1,6 @@
 # datalayer/agent-skills
 
-⭐ 18 · Python · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/datalayer/agent-skills) · [官网](https://agent-skills.datalayer.tech) · 组织维护
+⭐ 18 · Python · BSD-3-Clause · 推送 2026-12-28 · [GitHub](https://github.com/datalayer/agent-skills) · [官网](https://agent-skills.datalayer.tech) · 组织维护
 
 **为 AI agent 提供可复用代码技能创建、管理与执行的 Python 库**
 
@@ -46,12 +46,12 @@ agent-skills 是一个 Python 库，用于创建、管理和执行供 AI agent �
 ```mermaid
 xychart-beta
     title "datalayer/agent-skills 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-30 18（+0）
 
 
 ---

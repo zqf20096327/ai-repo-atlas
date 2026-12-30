@@ -1,6 +1,6 @@
 # metarank/metarank
 
-⭐ 2,472 · Scala · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/metarank/metarank) · [官网](https://metarank.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **开源实时个性化排序服务：为搜索与推荐做 Learning-to-Rank 重排**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

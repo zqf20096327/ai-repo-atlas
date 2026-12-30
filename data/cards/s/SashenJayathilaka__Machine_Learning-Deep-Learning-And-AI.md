@@ -1,6 +1,6 @@
 # SashenJayathilaka/Machine_Learning-Deep-Learning-And-AI
 
-⭐ 34 · Jupyter Notebook · 推送 2026-01-01 · [GitHub](https://github.com/SashenJayathilaka/Machine_Learning-Deep-Learning-And-AI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Django 建站与 Python 机器学习的个人学习笔记仓库**
 

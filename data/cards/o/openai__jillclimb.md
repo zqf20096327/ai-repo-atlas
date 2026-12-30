@@ -1,6 +1,6 @@
 # openai/jillclimb
 
-⭐ 927 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/openai/jillclimb) · [官网](https://jillclimb.openai.chatgpt.site/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在进程内安全运行不可信 JavaScript/WASM 的 Rust 运行时**
 
@@ -11,7 +11,7 @@ jillclimb 是 OpenAI 发布的实验性 JavaScript 运行时（含 willclimb Web
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

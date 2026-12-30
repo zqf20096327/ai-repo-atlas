@@ -1,6 +1,6 @@
 # tebjan/autobahn
 
-⭐ 24 · Python · 推送 2026-12-27 · [GitHub](https://github.com/tebjan/autobahn) · [官网](https://autolocal.app/) · 组织维护
+⭐ 31 · Python · 推送 2026-12-29 · [GitHub](https://github.com/tebjan/autobahn) · [官网](https://autolocal.app/) · 组织维护
 
 **本地 AI 工作站应用：自动扫描硬件并下载适配的本地模型**
 
@@ -45,12 +45,12 @@ Autobahn 是一个面向 Windows、macOS 和 Linux 的桌面应用，安装后�
 ```mermaid
 xychart-beta
     title "tebjan/autobahn 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 20 --> 25
-    line [21, 22, 24, 24]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 20 --> 32
+    line [21, 22, 24, 31]
 ```
 
-2026-12-24 21 → 2026-12-29 24（+3）
+2026-12-24 21 → 2026-12-30 31（+10）
 
 
 ---

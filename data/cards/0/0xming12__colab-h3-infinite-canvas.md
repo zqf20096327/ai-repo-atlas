@@ -1,6 +1,6 @@
 # 0xming12/colab-h3-infinite-canvas
 
-⭐ 3 · Jupyter Notebook · MIT · 推送 2026-11-14 · [GitHub](https://github.com/0xming12/colab-h3-infinite-canvas) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **普通电脑用户借助 Colab 云端 GPU + 无限画布生成 AI 视频**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

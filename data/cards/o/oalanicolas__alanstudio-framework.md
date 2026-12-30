@@ -1,6 +1,6 @@
 # oalanicolas/alanstudio-framework
 
-⭐ 58 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/oalanicolas/alanstudio-framework) · [官网](https://games.alanicolas.com/framework) · 个人维护
+⭐ 59 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/oalanicolas/alanstudio-framework) · [官网](https://games.alanicolas.com/framework) · 个人维护
 
 **用 AI 对话创建与迭代游戏的轻量 harness（非游戏引擎）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oalanicolas/alanstudio-framework 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 55 --> 59
-    line [56, 57, 58, 58]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 55 --> 60
+    line [56, 57, 58, 59]
 ```
 
-2026-11-30 56 → 2026-12-29 58（+2）
+2026-12-01 56 → 2026-12-30 59（+3）
 
 
 ---

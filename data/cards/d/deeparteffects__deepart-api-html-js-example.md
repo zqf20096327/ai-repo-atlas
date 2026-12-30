@@ -1,6 +1,6 @@
 # deeparteffects/deepart-api-html-js-example
 
-⭐ 34 · JavaScript · 推送 2026-04-01 · [GitHub](https://github.com/deeparteffects/deepart-api-html-js-example) · [官网](https://developer.deeparteffects.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Deep Art Effects 风格迁移 API 的 JavaScript 网页示例**
 

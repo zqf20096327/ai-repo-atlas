@@ -45,12 +45,12 @@ README 宣称 Manus 是一个自主 AI agent 应用：代替用户编写并执�
 ```mermaid
 xychart-beta
     title "densityadmiralamp/ai--manus 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-30 39（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # rsarka34/RDLINet
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-08-10 · [GitHub](https://github.com/rsarka34/RDLINet) · [官网](https://sites.google.com/view/arka-roy/home) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **轻量级 Inception 网络，用肺音信号分类呼吸系统疾病**
 
@@ -11,7 +11,7 @@ IEEE TIM 论文的官方代码仓库：提出 RDLINet 轻量级 Inception 网络
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

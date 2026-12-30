@@ -1,6 +1,6 @@
 # khanlab/hippunfold
 
-⭐ 71 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/khanlab/hippunfold) · [官网](https://hippunfold.readthedocs.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **海马体 MRI 自动展开与亚区分割的神经影像工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

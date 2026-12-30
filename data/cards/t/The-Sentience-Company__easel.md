@@ -1,6 +1,6 @@
 # The-Sentience-Company/easel
 
-⭐ 63 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/The-Sentience-Company/easel) · [官网](https://github.com/The-Sentience-Company/easel#readme) · 组织维护
+⭐ 63 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/The-Sentience-Company/easel) · [官网](https://github.com/The-Sentience-Company/easel#readme) · 组织维护
 
 **本地人机审核看板：agent 发布工作，人批注，反馈以 JSON 回流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "The-Sentience-Company/easel 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-28", "2026-12-30"]
     y-axis "stars" 60 --> 64
     line [61, 62, 63, 63]
 ```
 
-2026-11-30 61 → 2026-12-29 63（+2）
+2026-12-01 61 → 2026-12-30 63（+2）
 
 
 ---

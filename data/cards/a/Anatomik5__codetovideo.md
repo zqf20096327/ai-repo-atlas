@@ -1,6 +1,6 @@
 # Anatomik5/codetovideo
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Anatomik5/codetovideo) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Anatomik5/codetovideo) · 个人维护
 
 **开发者用 AI 规划+Playwright 录制，把 Web 应用提示词转成演示/宣传视频**
 
@@ -47,12 +47,12 @@ CTV 读取代码仓库与提示词，由 LLM 生成场景规划（标题、字�
 ```mermaid
 xychart-beta
     title "Anatomik5/codetovideo 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 13 --> 18
+    line [14, 15, 16, 17]
 ```
 
-2026-11-30 14 → 2026-12-29 16（+2）
+2026-12-01 14 → 2026-12-30 17（+3）
 
 
 ---

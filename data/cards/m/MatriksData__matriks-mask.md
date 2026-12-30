@@ -1,6 +1,6 @@
 # MatriksData/matriks-mask
 
-⭐ 43 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/MatriksData/matriks-mask) · 组织维护
+⭐ 43 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/MatriksData/matriks-mask) · 组织维护
 
 **面向土耳其语文本的可逆 PII 脱敏 LiteLLM 防护栏**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MatriksData/matriks-mask 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-19", "2026-12-30"]
     y-axis "stars" 31 --> 44
     line [32, 34, 38, 39, 41, 42, 43, 43]
 ```
 
-2026-11-30 32 → 2026-12-29 43（+11）
+2026-12-01 32 → 2026-12-30 43（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # bgreenwell/pdp
 
-⭐ 99 · R · 推送 2026-10-08 · [GitHub](https://github.com/bgreenwell/pdp) · [官网](http://bgreenwell.github.io/pdp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 语言模型解释包：绘制部分依赖图（PDP）与 ICE 曲线**
 

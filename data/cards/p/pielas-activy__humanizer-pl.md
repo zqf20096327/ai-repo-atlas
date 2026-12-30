@@ -1,6 +1,6 @@
 # pielas-activy/humanizer-pl
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-06-15 · [GitHub](https://github.com/pielas-activy/humanizer-pl) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **波兰语+英语双语的去 AI 痕迹改写技能，供 Claude Code 使用**
 
@@ -11,7 +11,7 @@ blader/humanizer 的 fork，作为 Claude Code/Cowork 的 skill 安装：检测�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Febrianggi/CNN-Implementer
 
-⭐ 3 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Febrianggi/CNN-Implementer) · [官网](https://febrianggi.github.io/CNN-Implementer/) · 个人维护
+⭐ 4 · HTML · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Febrianggi/CNN-Implementer) · [官网](https://febrianggi.github.io/CNN-Implementer/) · 个人维护
 
 **浏览器内逐层可视化小型 CNN 的交互式教学面板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Febrianggi/CNN-Implementer 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-09", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-09 3 → 2026-12-29 3（+0）
+2026-12-09 3 → 2026-12-30 4（+1）
 
 
 ---

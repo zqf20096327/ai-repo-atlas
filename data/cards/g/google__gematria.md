@@ -1,6 +1,6 @@
 # google/gematria
 
-⭐ 96 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/google/gematria) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向机器码的机器学习框架：预测基本块反向吞吐量**
 
@@ -11,7 +11,7 @@ Google 开源的机器码机器学习框架，包含 GRANITE 图神经网络模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

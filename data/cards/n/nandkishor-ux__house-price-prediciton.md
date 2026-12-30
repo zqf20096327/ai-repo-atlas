@@ -1,6 +1,6 @@
 # nandkishor-ux/house-price-prediciton
 
-⭐ 11 · Jupyter Notebook · 推送 2026-07-07 · [GitHub](https://github.com/nandkishor-ux/house-price-prediciton) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于房屋特征预测房价的回归机器学习模型**
 

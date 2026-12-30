@@ -1,6 +1,6 @@
 # Abdulk084/Smiles2vec
 
-⭐ 34 · Jupyter Notebook · MIT · 推送 2026-10-20 · [GitHub](https://github.com/Abdulk084/Smiles2vec) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **smiles2vec 论文的概念验证实现：从 SMILES 预测毒性**
 
@@ -11,7 +11,7 @@ smiles2vec 论文（arXiv:1712.02034）的概念验证实现：直接从分子 S
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

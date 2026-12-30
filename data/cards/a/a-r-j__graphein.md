@@ -1,6 +1,6 @@
 # a-r-j/graphein
 
-⭐ 1,214 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/a-r-j/graphein) · [官网](https://graphein.ai/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为研究者生成蛋白质/分子/网络图结构的 Python 库**
 
@@ -11,7 +11,7 @@ Graphein 是用于构建蛋白质、RNA 结构与生物相互作用网络几何�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

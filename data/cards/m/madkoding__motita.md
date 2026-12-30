@@ -1,6 +1,6 @@
 # madkoding/motita
 
-⭐ 10 · Go · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/madkoding/motita) · [官网](https://madkoding.github.io/motita/) · 组织维护
+⭐ 10 · Go · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/madkoding/motita) · [官网](https://madkoding.github.io/motita/) · 组织维护
 
 **纯 Go 单二进制自主 AI agent，用确定性检查判定任务完成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "madkoding/motita 星数(近 3 点)"
-    x-axis ["2026-10-19", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-10-20", "2026-12-17", "2026-12-30"]
     y-axis "stars" 7 --> 11
     line [8, 10, 10]
 ```
 
-2026-10-19 8 → 2026-12-29 10（+2）
+2026-10-20 8 → 2026-12-30 10（+2）
 
 
 ---

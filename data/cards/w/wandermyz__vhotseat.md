@@ -1,6 +1,6 @@
 # wandermyz/vhotseat
 
-⭐ 18 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wandermyz/vhotseat) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让本地 LLM 与 ComfyUI 在同一 GPU 上轮流使用的调度器**
 
@@ -11,7 +11,7 @@ vhotseat 通过门控机制协调多个 GPU 工作负载共享一块显卡：LLM
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

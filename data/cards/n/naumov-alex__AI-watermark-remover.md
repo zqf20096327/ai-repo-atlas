@@ -1,6 +1,6 @@
 # naumov-alex/AI-watermark-remover
 
-⭐ 10 · Python · 推送 2026-08-15 · [GitHub](https://github.com/naumov-alex/AI-watermark-remover) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **去除 AI 生成文本水印的多阶段流水线应用**
 

@@ -1,6 +1,6 @@
 # MLD3/FIDDLE
 
-⭐ 102 · Jupyter Notebook · MIT · 推送 2026-03-19 · [GitHub](https://github.com/MLD3/FIDDLE) · [官网](http://tiny.cc/get_FIDDLE) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把结构化 EHR 数据转成 ML 特征向量的预处理流水线**
 
@@ -11,7 +11,7 @@ FIDDLE 读取四列格式（ID/t/variable_name/variable_value）的结构化电�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

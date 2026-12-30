@@ -1,6 +1,6 @@
 # qf-studio/pilot
 
-⭐ 751 · Go · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/qf-studio/pilot) · [官网](https://docs.pilotcloud.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为开发团队自动领取工单并产出 PR 的 AI 编码代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

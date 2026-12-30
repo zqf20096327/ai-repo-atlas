@@ -1,6 +1,6 @@
 # kirkegaardlab/deeptangle
 
-⭐ 43 · Python · MIT · 推送 2026-06-30 · [GitHub](https://github.com/kirkegaardlab/deeptangle) · [官网](https://www.nature.com/articles/s42003-023-05098-1) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **论文官方代码：高密度显微图像中细长体的快速检测**
 
@@ -11,7 +11,7 @@ Communications Biology 2023 论文 Fast detection of slender bodies in high dens
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

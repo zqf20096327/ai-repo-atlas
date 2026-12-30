@@ -1,6 +1,6 @@
 # ArminMoghimi/Fine-tune-the-Segment-Anything-Model-SAM-
 
-⭐ 29 · Jupyter Notebook · 推送 2026-10-14 · [GitHub](https://github.com/ArminMoghimi/Fine-tune-the-Segment-Anything-Model-SAM-) · [官网](https://doi.org/10.1109/ACCESS.2024.3385425) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **微调 SAM 进行河流水体分割的代码库，配套论文数据集**
 

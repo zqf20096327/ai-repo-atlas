@@ -1,6 +1,6 @@
 # AEON-7/matrix-voip-agent
 
-⭐ 22 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/AEON-7/matrix-voip-agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Matrix 用户可通过 WebRTC 语音/视频通话直接与 AI 对话**
 
@@ -11,7 +11,7 @@ Headless 的 Matrix VoIP 代理：自动接听并发起 Matrix WebRTC 语音与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

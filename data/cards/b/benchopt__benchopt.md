@@ -1,6 +1,6 @@
 # benchopt/benchopt
 
-⭐ 371 · Python · BSD-3-Clause · 推送 2026-12-12 · [GitHub](https://github.com/benchopt/benchopt) · [官网](https://benchopt.github.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为科研与 ML 社区提供可复现、可对比的基准测试框架**
 
@@ -11,7 +11,7 @@ benchopt 是一个用于构建可复现基准的 Python 框架：用户以一个
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # dbookstaber/OpenAI_Assist_All_Tools
 
-⭐ 15 · Python · 推送 2026-08-16 · [GitHub](https://github.com/dbookstaber/OpenAI_Assist_All_Tools) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **演示 OpenAI Assistant 全部工具类型的 GUI 示例**
 

@@ -1,6 +1,6 @@
 # hybroai/hybro-hub
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-07-02 · [GitHub](https://github.com/hybroai/hybro-hub) · [官网](https://hybro.ai) · 组织维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-07-02 · [GitHub](https://github.com/hybroai/hybro-hub) · [官网](https://hybro.ai) · 组织维护
 
 **把本地 AI agent 接入 hybro.ai 门户、与云端 agent 统一使用的守护进程**
 
@@ -46,12 +46,12 @@ Hybro Hub 是一个 pip 安装的轻量后台守护进程，将用户机器上�
 ```mermaid
 xychart-beta
     title "hybroai/hybro-hub 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
-    y-axis "stars" 29 --> 32
-    line [30, 31, 31]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
+    y-axis "stars" 29 --> 33
+    line [30, 31, 32]
 ```
 
-2026-11-30 30 → 2026-12-29 31（+1）
+2026-12-01 30 → 2026-12-30 32（+2）
 
 
 ---

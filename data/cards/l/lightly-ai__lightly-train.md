@@ -1,6 +1,6 @@
 # lightly-ai/lightly-train
 
-⭐ 1,757 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/lightly-ai/lightly-train) · [官网](https://docs.lightly.ai/train) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **视觉模型训练框架：预训练/微调/蒸馏一站式**
 
@@ -11,7 +11,7 @@ LightlyTrain 是一个面向计算机视觉模型开发的 Python 训练框架�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # PrimeFoldTools/Andon
 
-⭐ 173 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/PrimeFoldTools/Andon) · [官网](https://primefold.tools) · 个人维护
+⭐ 173 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/PrimeFoldTools/Andon) · [官网](https://primefold.tools) · 个人维护
 
 **给 AI 编码 agent 加质量防错钩子，杜绝无证据的完成声明**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PrimeFoldTools/Andon 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-30"]
     y-axis "stars" 169 --> 174
     line [170, 171, 172, 173, 173]
 ```
 
-2026-11-30 170 → 2026-12-29 173（+3）
+2026-12-01 170 → 2026-12-30 173（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # turgutino/Mazu
 
-⭐ 11 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/turgutino/Mazu) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/turgutino/Mazu) · 个人维护
 
 **本地运行的记忆增强编码 agent：持久记忆、检查点与成本控制**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "turgutino/Mazu 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 11（+0）
 
 
 ---

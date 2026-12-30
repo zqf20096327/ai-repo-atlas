@@ -1,6 +1,6 @@
 # hustcc/ai-figure
 
-⭐ 32 · TypeScript · MIT · 推送 2026-06-11 · [GitHub](https://github.com/hustcc/ai-figure) · [官网](https://figure.ling.pub/gallery) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-06-11 · [GitHub](https://github.com/hustcc/ai-figure) · [官网](https://figure.ling.pub/gallery) · 个人维护
 
 **面向开发者的 SVG 图表渲染库：定义配置即得 13 类图表**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hustcc/ai-figure 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07", "2026-12-29"]
-    y-axis "stars" 29 --> 33
-    line [30, 31, 32, 32]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-30"]
+    y-axis "stars" 29 --> 34
+    line [30, 31, 32, 33]
 ```
 
-2026-11-30 30 → 2026-12-29 32（+2）
+2026-12-01 30 → 2026-12-30 33（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # aaronhma/awesome-tensorflow-js
 
-⭐ 189 · CC0-1.0 · 推送 2026-12-06 · [GitHub](https://github.com/aaronhma/awesome-tensorflow-js) · [官网](https://www.tensorflow.org/js/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Web 开发者的 TensorFlow.js 学习资源策展清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

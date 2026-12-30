@@ -1,6 +1,6 @@
 # Ditectrev/Amazon-Web-Services-Certified-AWS-Certified-Machine-Learning-MLS-C01-Practice-Tests-Exams-Question
 
-⭐ 86 · 推送 2026-03-20 · [GitHub](https://github.com/Ditectrev/Amazon-Web-Services-Certified-AWS-Certified-Machine-Learning-MLS-C01-Practice-Tests-Exams-Question) · [官网](https://education.ditectrev.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AWS 机器学习认证 MLS-C01 模拟题库（137 题）**
 

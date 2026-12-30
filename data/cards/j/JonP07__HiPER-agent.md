@@ -1,6 +1,6 @@
 # JonP07/HiPER-agent
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-06-24 · [GitHub](https://github.com/JonP07/HiPER-agent) · [官网](https://arxiv.org/abs/2602.16165) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **训练 LLM 智能体的分层强化学习框架（论文官方实现）**
 
@@ -11,7 +11,7 @@ ICML 2026 论文 HiPER 的官方实现：面向长时序环境中大语言模型
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

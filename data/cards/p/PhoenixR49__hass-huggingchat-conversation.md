@@ -1,6 +1,6 @@
 # PhoenixR49/hass-huggingchat-conversation
 
-⭐ 16 · Python · GPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/PhoenixR49/hass-huggingchat-conversation) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 Home Assistant 通过 HuggingChat 进行对话的集成组件**
 
@@ -11,7 +11,7 @@ Home Assistant 自定义组件（custom component），将 HuggingChat 接入 Ho
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

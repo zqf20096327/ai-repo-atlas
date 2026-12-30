@@ -1,6 +1,6 @@
 # enkidevs/curriculum
 
-⭐ 836 · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/enkidevs/curriculum) · [官网](https://www.enki.com/mobile-app) · 组织维护
+⭐ 837 · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/enkidevs/curriculum) · [官网](https://www.enki.com/mobile-app) · 组织维护
 
 **Enki 开源课程内容库：供编辑与共建的学习课程**
 
@@ -44,12 +44,12 @@ Enki 的开源课程内容仓库，覆盖算法、区块链、数据科学、计
 ```mermaid
 xychart-beta
     title "enkidevs/curriculum 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 834 --> 837
-    line [835, 836, 836]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-30"]
+    y-axis "stars" 834 --> 838
+    line [835, 836, 837]
 ```
 
-2026-11-30 835 → 2026-12-29 836（+1）
+2026-12-01 835 → 2026-12-30 837（+2）
 
 
 ---

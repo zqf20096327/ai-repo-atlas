@@ -1,6 +1,6 @@
 # Thinklab-SJTU/ML4TSPBench
 
-⭐ 47 · C · 推送 2026-12-23 · [GitHub](https://github.com/Thinklab-SJTU/ML4TSPBench) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **TSP 机器学习求解方法的统一基准与模块化工具库**
 

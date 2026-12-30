@@ -1,6 +1,6 @@
 # langchain-ai/langchain-redis
 
-⭐ 66 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/langchain-ai/langchain-redis) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Redis 与 LangChain 的集成包，提供 Redis 向量存储等接入**
 
@@ -11,7 +11,7 @@ langchain-ai 组织下的 Redis 集成仓库，根 README 仅作索引：包含�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

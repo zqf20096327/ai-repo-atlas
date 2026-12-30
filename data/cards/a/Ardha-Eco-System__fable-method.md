@@ -1,6 +1,6 @@
 # Ardha-Eco-System/fable-method
 
-⭐ 14 · Python · MIT · 推送 2026-09-09 · [GitHub](https://github.com/Ardha-Eco-System/fable-method) · [官网](https://github.com/ardhaecosystem/fable-method) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-09-09 · [GitHub](https://github.com/Ardha-Eco-System/fable-method) · [官网](https://github.com/ardhaecosystem/fable-method) · 组织维护
 
 **给任意模型加结构化解题循环的 Hermes Agent 技能包（四技能+对抗评测）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ardha-Eco-System/fable-method 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 12 --> 15
+    line [14, 13]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-30 13（-1）
 
 
 ---

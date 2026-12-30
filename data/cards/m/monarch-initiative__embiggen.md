@@ -1,6 +1,6 @@
 # monarch-initiative/embiggen
 
-⭐ 44 · Python · BSD-3-Clause · 推送 2026-01-08 · [GitHub](https://github.com/monarch-initiative/embiggen) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **GRAPE 库的图表示学习与预测 Python 子模块**
 
@@ -11,7 +11,7 @@ Embiggen 是 GRAPE 图处理与嵌入库的图机器学习子模块，提供图�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

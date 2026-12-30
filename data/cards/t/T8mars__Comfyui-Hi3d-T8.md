@@ -1,6 +1,6 @@
 # T8mars/Comfyui-Hi3d-T8
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/T8mars/Comfyui-Hi3d-T8) · [官网](https://huggingface.co/t8star/Hi3d-Comfy) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 ComfyUI 与本地工作台用户提供 3D 几何精细化的节点与工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

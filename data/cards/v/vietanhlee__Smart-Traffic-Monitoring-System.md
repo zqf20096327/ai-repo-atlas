@@ -1,6 +1,6 @@
 # vietanhlee/Smart-Traffic-Monitoring-System
 
-⭐ 40 · TypeScript · AGPL-3.0 · 推送 2026-05-12 · [GitHub](https://github.com/vietanhlee/Smart-Traffic-Monitoring-System) · [官网](https://smart-traffic-monitoring-system.vercel.app/) · 个人维护
+⭐ 41 · TypeScript · AGPL-3.0 · 推送 2026-05-12 · [GitHub](https://github.com/vietanhlee/Smart-Traffic-Monitoring-System) · [官网](https://smart-traffic-monitoring-system.vercel.app/) · 个人维护
 
 **实时车辆检测与交通流监测系统，含可视化看板与 AI 问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vietanhlee/Smart-Traffic-Monitoring-System 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
+    y-axis "stars" 38 --> 42
+    line [39, 40, 41]
 ```
 
-2026-11-30 39 → 2026-12-29 40（+1）
+2026-12-01 39 → 2026-12-30 41（+2）
 
 
 ---

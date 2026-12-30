@@ -1,6 +1,6 @@
 # fastfinge/aimud
 
-⭐ 13 · Python · BSD-3-Clause · 推送 2026-10-22 · [GitHub](https://github.com/fastfinge/aimud) · 个人维护
+⭐ 13 · Python · BSD-3-Clause · 推送 2026-12-29 · [GitHub](https://github.com/fastfinge/aimud) · 个人维护
 
 **文本 MUD 游戏：世界、人物与动词随游玩由 AI 实时生成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fastfinge/aimud 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-30 13（+1）
 
 
 ---

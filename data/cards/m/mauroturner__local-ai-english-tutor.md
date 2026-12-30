@@ -1,6 +1,6 @@
 # mauroturner/local-ai-english-tutor
 
-⭐ 4 · Python · 推送 2026-11-16 · [GitHub](https://github.com/mauroturner/local-ai-english-tutor) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 上完全离线的英语口语陪练与语法反馈应用**
 

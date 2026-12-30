@@ -1,6 +1,6 @@
 # pipeshub-ai/mcp-server
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/pipeshub-ai/mcp-server) · [官网](https://docs.pipeshub.com/mcp/overview) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 MCP 客户端接入 PipesHub 企业搜索的远程服务器与 CLI**
 
@@ -11,7 +11,7 @@ PipesHub 提供的 MCP 服务器组件：通过 Streamable HTTP 暴露远程 MCP
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

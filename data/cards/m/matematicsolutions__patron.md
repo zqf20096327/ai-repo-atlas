@@ -1,6 +1,6 @@
 # matematicsolutions/patron
 
-⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/matematicsolutions/patron) · [官网](https://matematicsolutions.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **律所本地优先 AI 工作台：案卷不出机、带可验证审计链**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

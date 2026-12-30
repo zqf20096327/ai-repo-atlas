@@ -1,6 +1,6 @@
 # doffskiii/claude-server-kit
 
-⭐ 33 · Python · 推送 2026-06-25 · [GitHub](https://github.com/doffskiii/claude-server-kit) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 VPS 变成带记忆与 Telegram 的个人 AI 助手工具套件**
 

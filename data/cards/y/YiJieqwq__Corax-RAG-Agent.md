@@ -1,6 +1,6 @@
 # YiJieqwq/Corax-RAG-Agent
 
-⭐ 11 · Java · MIT · 推送 2026-09-22 · [GitHub](https://github.com/YiJieqwq/Corax-RAG-Agent) · 个人维护 · 中文 README
+⭐ 12 · Java · MIT · 推送 2026-09-22 · [GitHub](https://github.com/YiJieqwq/Corax-RAG-Agent) · 个人维护 · 中文 README
 
 **QQ 群聊的 Agentic RAG 框架：长期记忆、身份隔离、虚拟文件系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YiJieqwq/Corax-RAG-Agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-30 12（+1）
 
 
 ---

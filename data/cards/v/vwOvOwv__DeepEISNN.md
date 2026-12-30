@@ -1,6 +1,6 @@
 # vwOvOwv/DeepEISNN
 
-⭐ 11 · Python · 推送 2026-05-16 · [GitHub](https://github.com/vwOvOwv/DeepEISNN) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **科研代码库：复现无归一化深层脉冲神经网络论文训练**
 

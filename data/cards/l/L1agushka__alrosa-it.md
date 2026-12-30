@@ -1,6 +1,6 @@
 # L1agushka/alrosa-it
 
-⭐ 18 · Python · 推送 2026-12-17 · [GitHub](https://github.com/L1agushka/alrosa-it) · [官网](https://synonixai.online/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **评估工作站在俄产软件迁移中就绪度的教学平台**
 

@@ -1,6 +1,6 @@
 # openai/planttalk
 
-⭐ 322 · TypeScript · Apache-2.0 · 推送 2026-06-30 · [GitHub](https://github.com/openai/planttalk) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **可对话的盆栽项目：用 ChatGPT 让植物开口说话**
 
@@ -11,7 +11,7 @@ OpenAI 发布的 DIY 硬件项目：通过电脑摄像头与麦克风结合 Open
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # MarsonShine/Books
 
-⭐ 50 · C# · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/MarsonShine/Books) · [官网](https://marsonshine.github.io/Books) · 个人维护 · 中文 README
+⭐ 50 · C# · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/MarsonShine/Books) · [官网](https://marsonshine.github.io/Books) · 个人维护 · 中文 README
 
 **中文技术读书笔记站：覆盖系统、架构、语言与 AI/Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MarsonShine/Books 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-30"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-12-23 50 → 2026-12-29 50（+0）
+2026-12-23 50 → 2026-12-30 50（+0）
 
 
 ---

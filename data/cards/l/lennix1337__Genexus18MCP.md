@@ -1,6 +1,6 @@
 # lennix1337/Genexus18MCP
 
-⭐ 51 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lennix1337/Genexus18MCP) · [官网](https://www.npmjs.com/package/genexus-mcp) · 个人维护
+⭐ 51 · C# · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lennix1337/Genexus18MCP) · [官网](https://www.npmjs.com/package/genexus-mcp) · 个人维护
 
 **让 Claude/Cursor 等 AI 客户端直接读写 GeneXus 知识库的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lennix1337/Genexus18MCP 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-27", "2026-12-30"]
     y-axis "stars" 48 --> 52
     line [49, 50, 51, 51]
 ```
 
-2026-11-30 49 → 2026-12-29 51（+2）
+2026-12-01 49 → 2026-12-30 51（+2）
 
 
 ---

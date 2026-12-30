@@ -1,6 +1,6 @@
 # jszmajda/lid
 
-⭐ 126 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jszmajda/lid) · [官网](https://linked-intent.dev) · 个人维护
+⭐ 127 · HTML · MIT · 推送 2026-12-29 · [GitHub](https://github.com/jszmajda/lid) · [官网](https://linked-intent.dev) · 个人维护
 
 **给用 AI 编码代理的开发者提供设计先行的规范化开发方法论**
 
@@ -46,12 +46,12 @@ Linked-Intent Development 是一套面向 agentic coding 的 spec-driven 开发�
 ```mermaid
 xychart-beta
     title "jszmajda/lid 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 121 --> 127
-    line [122, 123, 124, 125, 126, 126]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-30"]
+    y-axis "stars" 121 --> 128
+    line [122, 123, 124, 125, 126, 127]
 ```
 
-2026-11-30 122 → 2026-12-29 126（+4）
+2026-12-01 122 → 2026-12-30 127（+5）
 
 
 ---

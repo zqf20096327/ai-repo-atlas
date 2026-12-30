@@ -1,6 +1,6 @@
 # symfony/ai-demo
 
-⭐ 48 · PHP · MIT · 推送 2026-12-27 · [GitHub](https://github.com/symfony/ai-demo) · [官网](https://symfony.com/packages/ai-demo) · 组织维护
+⭐ 48 · PHP · MIT · 推送 2026-12-29 · [GitHub](https://github.com/symfony/ai-demo) · [官网](https://symfony.com/packages/ai-demo) · 组织维护
 
 **Symfony AI 组件的演示应用：聊天、RAG、多模态与多 Agent 示例**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "symfony/ai-demo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-30 48 → 2026-12-29 48（+0）
+2026-12-01 48 → 2026-12-30 48（+0）
 
 
 ---

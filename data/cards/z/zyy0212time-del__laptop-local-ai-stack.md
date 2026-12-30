@@ -1,6 +1,6 @@
 # zyy0212time-del/laptop-local-ai-stack
 
-⭐ 10 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/zyy0212time-del/laptop-local-ai-stack) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **消费级笔记本本地 AI 全栈调优工程案例：运行时+量化+推理策略+评测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

@@ -1,6 +1,6 @@
 # AsadiAhmad/100-Sports-Image-Classification
 
-⭐ 17 · Jupyter Notebook · MIT · 推送 2026-06-28 · [GitHub](https://github.com/AsadiAhmad/100-Sports-Image-Classification) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于定制 VGG19 的 100 类运动图像分类项目，含 Grad-CAM 可视化**
 
@@ -11,7 +11,7 @@ Jupyter Notebook 形式提供的深度学习图像分类项目：使用 torchvis
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

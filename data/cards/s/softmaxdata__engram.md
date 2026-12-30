@@ -1,6 +1,6 @@
 # softmaxdata/engram
 
-⭐ 52 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/softmaxdata/engram) · [官网](https://engram.so) · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/softmaxdata/engram) · [官网](https://engram.so) · 个人维护
 
 **面向 AI agent 的类脑上下文数据库服务器**
 
@@ -46,12 +46,12 @@ Engram 以独立服务器形式在 AI agent 与知识图谱之间提供持久化
 ```mermaid
 xychart-beta
     title "softmaxdata/engram 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 48 --> 53
-    line [49, 50, 49, 51, 52, 52]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 48 --> 54
+    line [49, 50, 49, 51, 52, 53]
 ```
 
-2026-11-30 49 → 2026-12-29 52（+3）
+2026-12-01 49 → 2026-12-30 53（+4）
 
 
 ---

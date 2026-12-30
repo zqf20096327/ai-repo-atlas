@@ -1,6 +1,6 @@
 # libxsmm/tpp-mlir
 
-⭐ 167 · MLIR · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/libxsmm/tpp-mlir) · [官网](https://arxiv.org/abs/2404.15204) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 MLIR 为线性代数自动选择张量处理原语的实验项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

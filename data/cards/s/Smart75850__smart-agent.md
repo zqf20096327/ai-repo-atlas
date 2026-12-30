@@ -1,6 +1,6 @@
 # Smart75850/smart-agent
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-10-06 · [GitHub](https://github.com/Smart75850/smart-agent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **7 平台社媒数据采集与 7 Agent 内容分析引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

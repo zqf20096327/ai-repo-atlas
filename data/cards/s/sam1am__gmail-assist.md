@@ -1,6 +1,6 @@
 # sam1am/gmail-assist
 
-⭐ 52 · Python · 推送 2026-08-09 · [GitHub](https://github.com/sam1am/gmail-assist) · [官网](http://merrythieves.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 GPT-3 为 Gmail 未读邮件按重要性打标签的脚本**
 

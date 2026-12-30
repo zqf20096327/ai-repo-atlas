@@ -1,6 +1,6 @@
 # butttons/dora
 
-⭐ 112 · MIT · 推送 2026-12-26 · [GitHub](https://github.com/butttons/dora) · [官网](https://dora-cli.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **帮 AI 编码代理导航代码库的图查询 CLI，替代 grep/find**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

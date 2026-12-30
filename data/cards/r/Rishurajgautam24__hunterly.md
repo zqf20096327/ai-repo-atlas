@@ -1,6 +1,6 @@
 # Rishurajgautam24/hunterly
 
-⭐ 10 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/Rishurajgautam24/hunterly) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **求职者用的招聘经理邮箱查找与本地 AI 外联工具**
 
@@ -11,7 +11,7 @@ Chrome 侧边栏扩展加本地 Python 后端：在 LinkedIn 个人页一键保�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

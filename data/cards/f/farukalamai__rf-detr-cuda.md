@@ -1,6 +1,6 @@
 # farukalamai/rf-detr-cuda
 
-⭐ 10 · Cuda · 推送 2026-07-24 · [GitHub](https://github.com/farukalamai/rf-detr-cuda) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **RF-DETR 计算关键内核的从零 CUDA 实现与教程**
 

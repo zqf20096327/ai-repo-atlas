@@ -1,6 +1,6 @@
 # aws-neuron/aws-neuron-samples
 
-⭐ 162 · Jupyter Notebook · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/aws-neuron/aws-neuron-samples) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 AWS Neuron SDK 开发者的推理/训练示例代码集合**
 
@@ -11,7 +11,7 @@ AWS Neuron 团队维护的示例代码仓库：Neuron SDK 用于在 AWS 自研�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

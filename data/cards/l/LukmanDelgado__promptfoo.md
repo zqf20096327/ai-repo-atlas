@@ -1,6 +1,6 @@
 # LukmanDelgado/promptfoo
 
-⭐ 435 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/LukmanDelgado/promptfoo) · [官网](https://lukmandelgado.github.io/promptfoo/) · 个人维护
+⭐ 496 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/LukmanDelgado/promptfoo) · [官网](https://lukmandelgado.github.io/promptfoo/) · 个人维护
 
 **面向开发者的 LLM 评测与红队测试 CLI 参考页**
 
@@ -46,12 +46,12 @@ Promptfoo 的 Windows 参考页面，以从业者问答形式记录其用法：�
 ```mermaid
 xychart-beta
     title "LukmanDelgado/promptfoo 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 6 --> 474
-    line [45, 178, 267, 377, 435, 435]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 0 --> 541
+    line [45, 178, 267, 377, 435, 496]
 ```
 
-2026-12-24 45 → 2026-12-29 435（+390）
+2026-12-24 45 → 2026-12-30 496（+451）
 
 
 ---

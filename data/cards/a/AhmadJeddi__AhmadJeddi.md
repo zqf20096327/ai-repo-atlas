@@ -1,6 +1,6 @@
 # AhmadJeddi/AhmadJeddi
 
-⭐ 12 · 推送 2026-08-09 · [GitHub](https://github.com/AhmadJeddi/AhmadJeddi) · 个人维护
+⭐ 12 · 推送 2026-12-29 · [GitHub](https://github.com/AhmadJeddi/AhmadJeddi) · 个人维护
 
 **AI 研究工程师的个人主页：展示语音/视觉研究与前端项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AhmadJeddi/AhmadJeddi 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 12（+0）
 
 
 ---

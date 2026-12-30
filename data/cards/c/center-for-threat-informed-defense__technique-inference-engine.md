@@ -1,6 +1,6 @@
 # center-for-threat-informed-defense/technique-inference-engine
 
-⭐ 74 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/center-for-threat-informed-defense/technique-inference-engine) · [官网](https://ctid.io/tie) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从已观测战术预测 ATT&CK 技术的 ML 模型**
 
@@ -11,7 +11,7 @@ MITRE 中心维护的机器学习模型：输入先前观测到的 ATT&CK 技术
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Sergey-Dubinin/Neural-Networks
 
-⭐ 12 · Jupyter Notebook · 推送 2026-06-07 · [GitHub](https://github.com/Sergey-Dubinin/Neural-Networks) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 ML 初学者的神经网络与深度学习俄语课程（Jupyter 教程）**
 

@@ -1,6 +1,6 @@
 # davidchris/fafycat
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/davidchris/fafycat) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地机器学习分类银行交易 CSV 的隐私记账工具**
 
@@ -11,7 +11,7 @@ FafyCat 是一个本地优先的银行交易分类工具：导入银行 CSV 导�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

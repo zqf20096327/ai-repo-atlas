@@ -1,6 +1,6 @@
 # yeuxuan/Ace-Mcp-Node
 
-⭐ 359 · TypeScript · 推送 2026-04-20 · [GitHub](https://github.com/yeuxuan/Ace-Mcp-Node) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 AI 助手提供代码库索引与语义搜索的 MCP Server**
 

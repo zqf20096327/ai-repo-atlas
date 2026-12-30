@@ -1,6 +1,6 @@
 # stefanhoelzl/codehydra
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/stefanhoelzl/codehydra) · [官网](https://codehydra.stho.net) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/stefanhoelzl/codehydra) · [官网](https://codehydra.stho.net) · 个人维护
 
 **并行 AI 编码代理的多工作区 IDE：隔离运行与状态监控**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stefanhoelzl/codehydra 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 20（+0）
 
 
 ---

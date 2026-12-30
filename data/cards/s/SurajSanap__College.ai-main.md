@@ -1,6 +1,6 @@
 # SurajSanap/College.ai-main
 
-⭐ 44 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SurajSanap/College.ai-main) · [官网](https://surajsanap.github.io/College.ai-main/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学生与求职者的 AI 学习求职工具集（PDF 问答/简历/面试）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

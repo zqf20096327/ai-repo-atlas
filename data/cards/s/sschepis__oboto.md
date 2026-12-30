@@ -1,6 +1,6 @@
 # sschepis/oboto
 
-⭐ 27 · JavaScript · MIT · 推送 2026-05-08 · [GitHub](https://github.com/sschepis/oboto) · [官网](https://oboto.bot) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **运行于本机与云端的多 agent 个人 AI 助理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

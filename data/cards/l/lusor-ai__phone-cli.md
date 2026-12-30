@@ -1,6 +1,6 @@
 # lusor-ai/phone-cli
 
-⭐ 42 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lusor-ai/phone-cli) · 组织维护
+⭐ 161 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lusor-ai/phone-cli) · 组织维护
 
 **给 coding agent 的手机控制 CLI 与 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lusor-ai/phone-cli 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 17 --> 44
-    line [19, 42, 42]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 5 --> 175
+    line [19, 42, 161]
 ```
 
-2026-12-27 19 → 2026-12-29 42（+23）
+2026-12-27 19 → 2026-12-30 161（+142）
 
 
 ---

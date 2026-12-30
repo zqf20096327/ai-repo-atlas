@@ -1,6 +1,6 @@
 # tan000tan/dsh-solidworks
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/tan000tan/dsh-solidworks) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 AI 助手通过 MCP 驱动本机 SolidWorks 建模的插件**
 
@@ -11,7 +11,7 @@ dsh-solidworks 由一个 MCP 服务器和 DeepSeek Harness 插件组成，通过
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

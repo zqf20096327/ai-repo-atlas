@@ -1,6 +1,6 @@
 # brunocpf/spritekiln
 
-⭐ 87 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/brunocpf/spritekiln) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地免费 2D 游戏美术生成：ComfyUI 节点包+40 工作流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | GPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

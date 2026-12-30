@@ -1,6 +1,6 @@
 # N-Erickson/AetherLink-SDR-MCP
 
-⭐ 33 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/N-Erickson/AetherLink-SDR-MCP) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/N-Erickson/AetherLink-SDR-MCP) · 个人维护
 
 **面向 Claude/LLM 的 SDR MCP 服务器：自然语言控制 RTL-SDR/HackRF**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "N-Erickson/AetherLink-SDR-MCP 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-11-30 33 → 2026-12-29 33（+0）
+2026-12-01 33 → 2026-12-30 34（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # karloti/typeahead-kmp
 
-⭐ 11 · Kotlin · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/karloti/typeahead-kmp) · [官网](https://smartcoding.youtrack.cloud/projects/typeahead_kmp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 Kotlin 开发者的跨平台内存模糊搜索引擎库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

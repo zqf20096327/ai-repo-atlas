@@ -1,6 +1,6 @@
 # microsoft/Build26-LAB501-from-zero-to-deployed-on-azure-with-ai-agents
 
-⭐ 56 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/Build26-LAB501-from-zero-to-deployed-on-azure-with-ai-agents) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Microsoft Build 2026 实验：用 Copilot CLI 与 Azure Skills 部署应用**
 
@@ -11,7 +11,7 @@ Microsoft Build 2026 的 75 分钟动手实验（LAB501）配套仓库，指导�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

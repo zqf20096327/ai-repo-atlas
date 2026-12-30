@@ -1,6 +1,6 @@
 # merefield/discourse-chatbot
 
-⭐ 87 · Ruby · GPL-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/merefield/discourse-chatbot) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Discourse 论坛提供带 RAG 问答的 AI 聊天机器人插件**
 
@@ -11,7 +11,7 @@ Discourse 插件，为社区的话题、私信、聊天频道与线程提供 AI 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-2.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

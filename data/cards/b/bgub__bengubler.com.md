@@ -1,6 +1,6 @@
 # bgub/bengubler.com
 
-⭐ 14 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/bgub/bengubler.com) · [官网](https://bengubler.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Fig 与 TanStack Start 构建的个人网站**
 

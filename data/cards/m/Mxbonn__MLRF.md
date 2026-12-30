@@ -1,6 +1,6 @@
 # Mxbonn/MLRF
 
-⭐ 96 · Python · 推送 2026-05-12 · [GitHub](https://github.com/Mxbonn/MLRF) · [官网](https://mlrf.pages.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习论文记忆闪卡合集，配合 Anki/Obsidian 使用**
 

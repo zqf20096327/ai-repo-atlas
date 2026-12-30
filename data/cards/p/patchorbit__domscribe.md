@@ -1,6 +1,6 @@
 # patchorbit/domscribe
 
-⭐ 200 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/patchorbit/domscribe) · [官网](https://domscribe.com) · 组织维护
+⭐ 201 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/patchorbit/domscribe) · [官网](https://domscribe.com) · 组织维护
 
 **前端开发者的 DOM↔源码桥接工具：让编码 Agent 看见运行中的页面**
 
@@ -46,12 +46,12 @@ Domscribe 通过构建期在源码中注入稳定的 data-ds ID，建立 DOM 元
 ```mermaid
 xychart-beta
     title "patchorbit/domscribe 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-13", "2026-12-29"]
-    y-axis "stars" 194 --> 201
-    line [195, 196, 198, 199, 200, 200]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-13", "2026-12-30"]
+    y-axis "stars" 194 --> 202
+    line [195, 196, 198, 199, 200, 201]
 ```
 
-2026-11-30 195 → 2026-12-29 200（+5）
+2026-12-01 195 → 2026-12-30 201（+6）
 
 
 ---

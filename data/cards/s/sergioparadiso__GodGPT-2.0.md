@@ -1,6 +1,6 @@
 # sergioparadiso/GodGPT-2.0
 
-⭐ 10 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/sergioparadiso/GodGPT-2.0) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sergioparadiso/GodGPT-2.0) · 个人维护
 
 **让本地小模型组成多 agent 团队写代码的编码代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sergioparadiso/GodGPT-2.0 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-23", "2026-12-30"]
     y-axis "stars" 4 --> 11
-    line [5, 8, 10, 10]
+    line [5, 8, 10, 9]
 ```
 
-2026-12-19 5 → 2026-12-29 10（+5）
+2026-12-19 5 → 2026-12-30 9（+4）
 
 
 ---

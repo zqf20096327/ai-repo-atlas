@@ -1,6 +1,6 @@
 # inference-gateway/adl-cli
 
-⭐ 16 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/inference-gateway/adl-cli) · [官网](https://github.com/inference-gateway) · 组织维护
+⭐ 16 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/inference-gateway/adl-cli) · [官网](https://github.com/inference-gateway) · 组织维护
 
 **从 ADL YAML 文件生成与管理 A2A 协议 AI Agent 项目的 CLI 脚手架**
 
@@ -45,12 +45,12 @@ Go 编写的命令行工具，读取 YAML 格式的 Agent Definition Language �
 ```mermaid
 xychart-beta
     title "inference-gateway/adl-cli 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 16（+0）
 
 
 ---

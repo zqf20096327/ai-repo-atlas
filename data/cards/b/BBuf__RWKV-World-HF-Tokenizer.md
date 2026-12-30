@@ -1,6 +1,6 @@
 # BBuf/RWKV-World-HF-Tokenizer
 
-⭐ 34 · Python · 推送 2026-12-12 · [GitHub](https://github.com/BBuf/RWKV-World-HF-Tokenizer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **RWKV World 词表的 Hugging Face tokenizer 适配与转换示例库**
 

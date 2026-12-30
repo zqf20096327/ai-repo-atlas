@@ -1,6 +1,6 @@
 # fani-lab/OpeNTF
 
-⭐ 31 · Python · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/fani-lab/OpeNTF) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **神经团队组建/推荐的开源基准库：训练模型预测专家团队**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

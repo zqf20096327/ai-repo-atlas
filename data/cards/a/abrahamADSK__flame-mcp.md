@@ -1,6 +1,6 @@
 # abrahamADSK/flame-mcp
 
-⭐ 10 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/abrahamADSK/flame-mcp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用自然语言通过 Claude 控制 Autodesk Flame 的 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

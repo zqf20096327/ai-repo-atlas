@@ -1,6 +1,6 @@
 # hslion111/qwen4-35b-8gb-vram-tuning
 
-⭐ 6 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hslion111/qwen4-35b-8gb-vram-tuning) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/hslion111/qwen4-35b-8gb-vram-tuning) · 个人维护 · 中文 README
 
 **8GB 显存笔记本跑 Qwen4-35B 的调参教程与基准报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hslion111/qwen4-35b-8gb-vram-tuning 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-20", "2026-12-30"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-12-10 5 → 2026-12-29 6（+1）
+2026-12-10 5 → 2026-12-30 6（+1）
 
 
 ---

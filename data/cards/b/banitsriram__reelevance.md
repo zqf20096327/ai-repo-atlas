@@ -1,6 +1,6 @@
 # banitsriram/reelevance
 
-⭐ 10 · Python · MIT · 推送 2026-05-30 · [GitHub](https://github.com/banitsriram/reelevance) · [官网](https://github.com/banitsriram/movie-recomendation-system-) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于电影内容的推荐器：输入喜欢的片名，返回相似影片**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

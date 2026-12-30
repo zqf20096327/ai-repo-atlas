@@ -1,6 +1,6 @@
 # microsoft/forge-lab
 
-⭐ 34 · JavaScript · CC-BY-4.0 · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/forge-lab) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **微软 FORGE 实验室公开披露的 CVE 漏洞清单数据集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # G0d2i11a/demosmith-mcp
 
-⭐ 10 · TypeScript · 推送 2026-11-21 · [GitHub](https://github.com/G0d2i11a/demosmith-mcp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **MCP server：让 AI agent 录制带动画光标的浏览器演示并生成文档**
 

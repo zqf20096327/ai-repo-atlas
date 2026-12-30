@@ -1,6 +1,6 @@
 # MarinaWyss/are-you-a-cat
 
-⭐ 78 · HTML · 推送 2026-07-09 · [GitHub](https://github.com/MarinaWyss/are-you-a-cat) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **判断自拍是否为猫的端到端 MLOps 练习项目**
 

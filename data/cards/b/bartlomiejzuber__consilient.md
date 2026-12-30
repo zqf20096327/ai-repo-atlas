@@ -1,6 +1,6 @@
 # bartlomiejzuber/consilient
 
-⭐ 20 · MIT · 推送 2026-07-28 · [GitHub](https://github.com/bartlomiejzuber/consilient) · [官网](https://bartlomiejzuber.github.io/consilient/) · 个人维护
+⭐ 21 · MIT · 推送 2026-07-28 · [GitHub](https://github.com/bartlomiejzuber/consilient) · [官网](https://bartlomiejzuber.github.io/consilient/) · 个人维护
 
 **从 PR 审查历史提取团队编码规范供 AI 助手加载的构建规范**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bartlomiejzuber/consilient 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 21（+1）
 
 
 ---

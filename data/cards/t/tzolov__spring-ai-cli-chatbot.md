@@ -1,6 +1,6 @@
 # tzolov/spring-ai-cli-chatbot
 
-⭐ 69 · Java · 推送 2026-01-03 · [GitHub](https://github.com/tzolov/spring-ai-cli-chatbot) · [官网](https://docs.spring.io/spring-ai/reference/index.html) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Spring AI 构建的 CLI 聊天机器人示例：演示 RAG 与对话记忆**
 

@@ -1,6 +1,6 @@
 # JayDev-27/Hikari
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/JayDev-27/Hikari) · [官网](https://hikari-ai-companion.vercel.app) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/JayDev-27/Hikari) · [官网](https://hikari-ai-companion.vercel.app) · 个人维护
 
 **macOS 桌面上的本地优先动漫 AI 伴侣，支持印地语/英语口型同步**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JayDev-27/Hikari 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-22", "2026-12-30"]
     y-axis "stars" 6 --> 12
     line [7, 8, 10, 11, 11]
 ```
 
-2026-11-30 7 → 2026-12-29 11（+4）
+2026-12-01 7 → 2026-12-30 11（+4）
 
 
 ---

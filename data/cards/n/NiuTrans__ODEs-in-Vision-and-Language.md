@@ -1,6 +1,6 @@
 # NiuTrans/ODEs-in-Vision-and-Language
 
-⭐ 15 · HTML · 推送 2026-02-26 · [GitHub](https://github.com/NiuTrans/ODEs-in-Vision-and-Language) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **介绍 ODE 及其在视觉与语言深度学习中应用的教程文章**
 

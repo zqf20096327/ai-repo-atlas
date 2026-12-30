@@ -1,6 +1,6 @@
 # DraconicDragon/ComfyUI-RyuuNoodles
 
-⭐ 11 · Python · GPL-3.0 · 推送 2026-07-12 · [GitHub](https://github.com/DraconicDragon/ComfyUI-RyuuNoodles) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 自定义节点合集：token 计数器、回退切换与文本工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

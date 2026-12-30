@@ -1,6 +1,6 @@
 # Buddhi19/SyntheticGen
 
-⭐ 13 · Python · MIT · 推送 2026-08-27 · [GitHub](https://github.com/Buddhi19/SyntheticGen) · [官网](https://buddhi19.github.io/SyntheticGen/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **生成可控类别比例的遥感分割合成数据（扩散模型）**
 
@@ -11,7 +11,7 @@ IGARSS 2026 论文的官方实现：针对 LoveDA 遥感语义分割数据集的
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

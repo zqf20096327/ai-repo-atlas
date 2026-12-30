@@ -1,6 +1,6 @@
 # NVIDIA/cuml
 
-⭐ 5,345 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/NVIDIA/cuml) · [官网](https://docs.nvidia.com/cuml/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 NVIDIA GPU 的机器学习加速库，兼容 scikit-learn 工作流**
 
@@ -11,7 +11,7 @@ NVIDIA 开源的 CUDA-X 数据科学库，提供两种在 GPU 上运行机器学
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # HosniBelfeki/actilo
 
-⭐ 16 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/HosniBelfeki/actilo) · [官网](https://actilo.github.io) · 个人维护
+⭐ 19 · Go · MIT · 推送 2026-12-28 · [GitHub](https://github.com/HosniBelfeki/actilo) · [官网](https://actilo.github.io) · 个人维护
 
 **桌面语音/屏幕 agent：用自然语言让 PC 替你操作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HosniBelfeki/actilo 星数(近 7 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 4 --> 17
-    line [5, 9, 10, 12, 14, 16, 16]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 4 --> 20
+    line [5, 9, 10, 12, 14, 16, 19]
 ```
 
-2026-12-21 5 → 2026-12-29 16（+11）
+2026-12-21 5 → 2026-12-30 19（+14）
 
 
 ---

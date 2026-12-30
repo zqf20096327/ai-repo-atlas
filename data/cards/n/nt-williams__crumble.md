@@ -1,6 +1,6 @@
 # nt-williams/crumble
 
-⭐ 13 · R · GPL-3.0 · 推送 2026-05-04 · [GitHub](https://github.com/nt-williams/crumble) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 包：用机器学习估计因果中介效应**
 
@@ -11,7 +11,7 @@ crumble 是实现 Liu et al. 2024 统一估计策略的 R 包，用于因果中�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

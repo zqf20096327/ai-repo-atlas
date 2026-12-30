@@ -1,6 +1,6 @@
 # gpu-mode/Triton-Puzzles
 
-⭐ 2,700 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-01 · [GitHub](https://github.com/gpu-mode/Triton-Puzzles) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Triton GPU 编程教学谜题集，无需 GPU 即可练习**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

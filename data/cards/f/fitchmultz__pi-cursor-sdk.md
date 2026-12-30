@@ -1,6 +1,6 @@
 # fitchmultz/pi-cursor-sdk
 
-⭐ 358 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/fitchmultz/pi-cursor-sdk) · 个人维护
+⭐ 358 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/fitchmultz/pi-cursor-sdk) · 个人维护
 
 **Pi 扩展：在 Pi 中运行 Cursor agent，本地或云端**
 
@@ -45,12 +45,12 @@ pi-cursor-sdk 是 Pi 的扩展包，让用户从 Pi 会话中运行 Cursor agent
 ```mermaid
 xychart-beta
     title "fitchmultz/pi-cursor-sdk 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-27", "2026-12-30"]
     y-axis "stars" 355 --> 359
     line [356, 357, 358, 358]
 ```
 
-2026-11-30 356 → 2026-12-29 358（+2）
+2026-12-01 356 → 2026-12-30 358（+2）
 
 
 ---

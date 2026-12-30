@@ -1,6 +1,6 @@
 # nalamap/nalamap
 
-⭐ 20 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nalamap/nalamap) · [官网](http://www.nalamap.org/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用自然语言创建网络地图并分析地理空间数据的开源平台**
 
@@ -11,7 +11,7 @@ NaLaMap 是开源 Web 应用，由 Python FastAPI 后端与 Next.js 前端组成
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

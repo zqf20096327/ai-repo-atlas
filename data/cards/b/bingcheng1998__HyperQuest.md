@@ -1,6 +1,6 @@
 # bingcheng1998/HyperQuest
 
-⭐ 10 · Jupyter Notebook · 推送 2026-01-11 · [GitHub](https://github.com/bingcheng1998/HyperQuest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **帮 ML 初学者建立超参数选择直觉的教学网页应用**
 

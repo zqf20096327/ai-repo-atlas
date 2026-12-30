@@ -1,6 +1,6 @@
 # CallmeTruong/Comic_Studio
 
-⭐ 13 · Python · 推送 2026-11-10 · [GitHub](https://github.com/CallmeTruong/Comic_Studio) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 LangGraph 与本地 Stable Diffusion 的自主漫画生成 agent**
 

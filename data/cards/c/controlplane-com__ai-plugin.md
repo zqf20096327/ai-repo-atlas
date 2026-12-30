@@ -1,6 +1,6 @@
 # controlplane-com/ai-plugin
 
-⭐ 12 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/controlplane-com/ai-plugin) · [官网](https://controlplane.com) · 组织维护
+⭐ 12 · Shell · MIT · 推送 2026-12-29 · [GitHub](https://github.com/controlplane-com/ai-plugin) · [官网](https://controlplane.com) · 组织维护
 
 **给 Claude Code/Codex 等 AI 助手的 Control Plane 云工作负载管理插件**
 
@@ -46,12 +46,12 @@ Control Plane 官方发布的 AI 助手插件：将领域技能、生产护栏�
 ```mermaid
 xychart-beta
     title "controlplane-com/ai-plugin 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-30 12（+0）
 
 
 ---

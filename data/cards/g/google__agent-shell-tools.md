@@ -1,6 +1,6 @@
 # google/agent-shell-tools
 
-⭐ 19 · Go · Apache-2.0 · 推送 2026-06-08 · [GitHub](https://github.com/google/agent-shell-tools) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让编码 agent 安全访问 shell 的工具集（沙箱/过滤/执行/代理）**
 
@@ -11,7 +11,7 @@ Google 仓库下的四个组件：nsjail 沙箱（以容器边界为安全模型
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

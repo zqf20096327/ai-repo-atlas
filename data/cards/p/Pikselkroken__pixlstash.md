@@ -1,6 +1,6 @@
 # Pikselkroken/pixlstash
 
-⭐ 168 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Pikselkroken/pixlstash) · [官网](http://pixlstash.dev/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **摄影师桌面图库：本地 AI 检索打标，连接 ComfyUI 与 LoRA 训练**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

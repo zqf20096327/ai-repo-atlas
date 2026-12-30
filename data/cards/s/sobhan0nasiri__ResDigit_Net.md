@@ -1,6 +1,6 @@
 # sobhan0nasiri/ResDigit_Net
 
-⭐ 10 · Python · 推送 2026-05-05 · [GitHub](https://github.com/sobhan0nasiri/ResDigit_Net) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **手写数字识别全栈系统：ResNet+ConvNeXt 混合模型与 FastAPI 后端**
 

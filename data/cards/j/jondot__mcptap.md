@@ -1,6 +1,6 @@
 # jondot/mcptap
 
-⭐ 16 · Rust · 推送 2026-01-03 · [GitHub](https://github.com/jondot/mcptap) · 个人维护
+⭐ 15 · Rust · 推送 2026-01-03 · [GitHub](https://github.com/jondot/mcptap) · 个人维护
 
 **给开发者的 MCP 通信诊断代理：实时拦截与监控 MCP 流量**
 
@@ -45,12 +45,12 @@ Rust 编写的 Model Context Protocol 诊断工具，作为透明代理插入 MC
 ```mermaid
 xychart-beta
     title "jondot/mcptap 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 14 --> 17
+    line [16, 15]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 15（-1）
 
 
 ---

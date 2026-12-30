@@ -1,6 +1,6 @@
 # KarelZe/anki-decks
 
-⭐ 46 · 推送 2026-10-22 · [GitHub](https://github.com/KarelZe/anki-decks) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **卡尔斯鲁厄理工学院课程 Anki 闪卡牌组合集**
 

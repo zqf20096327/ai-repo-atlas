@@ -1,6 +1,6 @@
 # PlamenTSV/plamen
 
-⭐ 322 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/PlamenTSV/plamen) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Claude Code/Codex CLI 的 Web3 安全审计多 Agent 编排器**
 
@@ -11,7 +11,7 @@ Plamen 是运行在 Claude Code 或 OpenAI Codex CLI 之上的自主 Web3 安全
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # NERSC/sc25-dl-tutorial
 
-⭐ 19 · Python · 推送 2026-09-09 · [GitHub](https://github.com/NERSC/sc25-dl-tutorial) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **SC25 大规模深度学习教程示例代码：分布式训练 ViT 天气预报模型**
 

@@ -1,6 +1,6 @@
 # puranikyashaswin/ferrotensor
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/puranikyashaswin/ferrotensor) · [官网](https://ferrotensor.dev) · 个人维护
+⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/puranikyashaswin/ferrotensor) · [官网](https://ferrotensor.dev) · 个人维护
 
 **在本地 GPU 上预训练、LoRA 微调并运行语言模型的 Rust CLI**
 
@@ -47,12 +47,12 @@ Ferrotensor 是一个以单一 CLI 分发的 Rust 深度学习框架：内核用
 ```mermaid
 xychart-beta
     title "puranikyashaswin/ferrotensor 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-30"]
     y-axis "stars" 9 --> 19
     line [10, 11, 12, 13, 17, 18, 18]
 ```
 
-2026-11-30 10 → 2026-12-29 18（+8）
+2026-12-01 10 → 2026-12-30 18（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # AmirhosseinHonardoust/Financial-Fraud-Risk-Engine
 
-⭐ 24 · Python · MIT · 推送 2026-08-13 · [GitHub](https://github.com/AmirhosseinHonardoust/Financial-Fraud-Risk-Engine) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于合成数据的金融欺诈风险端到端演示系统，含成本敏感阈值与 SHAP 解释**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

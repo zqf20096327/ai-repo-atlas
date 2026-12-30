@@ -1,6 +1,6 @@
 # SAP/ai-sdk
 
-⭐ 16 · HTML · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/SAP/ai-sdk) · 组织维护
+⭐ 16 · HTML · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/SAP/ai-sdk) · 组织维护
 
 **SAP Cloud SDK for AI 的文档门户仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SAP/ai-sdk 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 16（+0）
 
 
 ---

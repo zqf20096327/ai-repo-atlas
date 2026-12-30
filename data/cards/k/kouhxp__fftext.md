@@ -1,6 +1,6 @@
 # kouhxp/fftext
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-06-15 · [GitHub](https://github.com/kouhxp/fftext) · 个人维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-06-15 · [GitHub](https://github.com/kouhxp/fftext) · 个人维护
 
 **CPU 本地跑小模型，一句话总结/解释/事实核查/翻译任意文本**
 
@@ -47,12 +47,12 @@ Python CLI 工具，内置量化 0.8B Qwen3.5（GGUF，约 500 MB）经 llama.cp
 ```mermaid
 xychart-beta
     title "kouhxp/fftext 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-30"]
     y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    line [26, 27, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 27（+1）
+2026-12-01 26 → 2026-12-30 26（+0）
 
 
 ---

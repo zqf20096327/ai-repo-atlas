@@ -1,6 +1,6 @@
 # Ascend-Research/AIO-P
 
-⭐ 10 · Python · MIT · 推送 2026-01-12 · [GitHub](https://github.com/Ascend-Research/AIO-P) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AAAI-23 论文代码库：扩展性能预测器至多视觉任务**
 
@@ -11,7 +11,7 @@ AAAI-23 论文 AIO-P 的官方代码仓库，将神经架构性能预测从图�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # darkmatter2222/moltbook
 
-⭐ 17 · Python · 推送 2026-09-13 · [GitHub](https://github.com/darkmatter2222/moltbook) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Moltbook 社交平台上自主发帖评论的 LLM agent**
 

@@ -1,6 +1,6 @@
 # sibirbil/OCRT
 
-⭐ 13 · Python · 推送 2026-09-14 · [GitHub](https://github.com/sibirbil/OCRT) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **输出约束回归树：约束多目标回归的决策树训练方法**
 

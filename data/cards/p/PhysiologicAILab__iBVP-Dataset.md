@@ -1,6 +1,6 @@
 # PhysiologicAILab/iBVP-Dataset
 
-⭐ 28 · Python · NOASSERTION · 推送 2026-04-07 · [GitHub](https://github.com/PhysiologicAILab/iBVP-Dataset) · [官网](https://doi.org/10.3390/electronics13071334) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **RGB-热红外 rPPG 数据集：372 分钟视频与高分辨率信号质量标签**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

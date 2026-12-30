@@ -1,6 +1,6 @@
 # Team-BRAPA/BRAPA
 
-⭐ 10 · 推送 2026-07-06 · [GitHub](https://github.com/Team-BRAPA/BRAPA) · 个人维护
+⭐ 11 · 推送 2026-07-06 · [GitHub](https://github.com/Team-BRAPA/BRAPA) · 个人维护
 
 **面向语音合成器的巴西葡萄牙语音标字母表资源**
 
@@ -46,12 +46,12 @@ BRAPA（Brazilian Phonetic Alphabet）是一个为合成器（synthesizers）制
 ```mermaid
 xychart-beta
     title "Team-BRAPA/BRAPA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-30 11（+1）
 
 
 ---

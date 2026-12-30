@@ -1,6 +1,6 @@
 # jaikydota/BullFlow
 
-⭐ 1,089 · TypeScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/jaikydota/BullFlow) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **开源企业级 RAG 平台：知识库驱动 AI 内容创作与 17 平台分发**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

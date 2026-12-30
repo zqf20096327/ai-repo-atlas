@@ -1,6 +1,6 @@
 # wangtianbao-debug/dsh-network-engineer
 
-⭐ 17 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/wangtianbao-debug/dsh-network-engineer) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向网络工程师的命令知识库插件：五厂商命令对照与高危提醒**
 
@@ -11,7 +11,7 @@ DeepSeek Harness 插件，分发一个「网络工程师助手」预设 Agent �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

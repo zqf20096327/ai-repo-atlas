@@ -1,6 +1,6 @@
 # Enricko/RAST
 
-⭐ 113 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Enricko/RAST) · [官网](https://runrast.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 Linux 服务器管理员的单二进制自托管 Web 桌面（含 AI 助手）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

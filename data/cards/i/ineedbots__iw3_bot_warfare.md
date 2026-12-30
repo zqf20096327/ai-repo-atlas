@@ -1,6 +1,6 @@
 # ineedbots/iw3_bot_warfare
 
-⭐ 81 · GSC · 推送 2026-12-13 · [GitHub](https://github.com/ineedbots/iw3_bot_warfare) · [官网](https://www.moddb.com/mods/bot-warfare) · 个人维护
+⭐ 82 · GSC · 推送 2026-12-13 · [GitHub](https://github.com/ineedbots/iw3_bot_warfare) · [官网](https://www.moddb.com/mods/bot-warfare) · 个人维护
 
 **为 CoD4 多人游戏添加可玩 AI 机器人的 GSC 模组**
 
@@ -45,12 +45,12 @@ Bot Warfare 是面向 CoD4x 项目的 GSC 模组，目标是为 CoD4 多人游�
 ```mermaid
 xychart-beta
     title "ineedbots/iw3_bot_warfare 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-18", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-12", "2026-12-18", "2026-12-23", "2026-12-30"]
     y-axis "stars" 80 --> 83
-    line [81, 82, 81, 81]
+    line [81, 82, 81, 82]
 ```
 
-2026-12-12 81 → 2026-12-29 81（+0）
+2026-12-12 81 → 2026-12-30 82（+1）
 
 
 ---

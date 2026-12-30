@@ -1,6 +1,6 @@
 # browser-use/template-library
 
-⭐ 28 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/browser-use/template-library) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **browser-use CLI 的项目模板集合，供 init 命令加载**
 
@@ -11,7 +11,7 @@ browser-use 官方模板库：以 templates.json 作为模板注册表，记录�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

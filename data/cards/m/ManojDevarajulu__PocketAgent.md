@@ -1,6 +1,6 @@
 # ManojDevarajulu/PocketAgent
 
-⭐ 11 · Kotlin · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ManojDevarajulu/PocketAgent) · [官网](https://manojdevarajulu.github.io/PocketAgent/) · 个人维护
+⭐ 12 · Kotlin · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ManojDevarajulu/PocketAgent) · [官网](https://manojdevarajulu.github.io/PocketAgent/) · 个人维护
 
 **Android 端侧自主 AI 代理：免 PC/ADB/后端操作手机应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ManojDevarajulu/PocketAgent 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-18", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 4 --> 12
-    line [5, 6, 7, 8, 10, 11, 11]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-18", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 4 --> 13
+    line [5, 6, 7, 8, 10, 11, 12]
 ```
 
-2026-11-30 5 → 2026-12-29 11（+6）
+2026-12-01 5 → 2026-12-30 12（+7）
 
 
 ---

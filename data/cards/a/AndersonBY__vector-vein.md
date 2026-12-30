@@ -1,6 +1,6 @@
 # AndersonBY/vector-vein
 
-⭐ 937 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/AndersonBY/vector-vein) · [官网](https://vectorvein.ai) · 个人维护 · 中文 README
+⭐ 937 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/AndersonBY/vector-vein) · [官网](https://vectorvein.ai) · 个人维护 · 中文 README
 
 **本地桌面端：给日常工作者无代码搭建 AI 任务 Agent 与可视化工作流**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AndersonBY/vector-vein 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-30"]
     y-axis "stars" 936 --> 939
     line [938, 937, 937]
 ```
 
-2026-11-30 938 → 2026-12-29 937（-1）
+2026-12-01 938 → 2026-12-30 937（-1）
 
 
 ---

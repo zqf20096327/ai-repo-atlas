@@ -1,6 +1,6 @@
 # chosenecho/weimingzi_archive
 
-⭐ 8 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/chosenecho/weimingzi_archive) · 个人维护 · 中文 README
+⭐ 8 · Python · 推送 2026-12-29 · [GitHub](https://github.com/chosenecho/weimingzi_archive) · 个人维护 · 中文 README
 
 **未明子公开视频文字稿与评论归档库，支持本地全文检索**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chosenecho/weimingzi_archive 星数(近 5 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-18", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-18", "2026-12-23", "2026-12-30"]
     y-axis "stars" 2 --> 9
     line [3, 6, 7, 8, 8]
 ```
 
-2026-12-12 3 → 2026-12-29 8（+5）
+2026-12-12 3 → 2026-12-30 8（+5）
 
 
 ---

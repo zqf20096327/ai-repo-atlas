@@ -1,6 +1,6 @@
 # FedericoTs/quantprobe
 
-⭐ 94 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/FedericoTs/quantprobe) · [官网](https://federicots.github.io/quantprobe/) · 个人维护
+⭐ 95 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/FedericoTs/quantprobe) · [官网](https://federicots.github.io/quantprobe/) · 个人维护
 
 **本地 LLM 硬件适配规划器：下载前预测 GGUF 运行速度与内存**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FedericoTs/quantprobe 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-23", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 91 --> 95
-    line [93, 92, 93, 94, 94]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-23", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 91 --> 96
+    line [93, 92, 93, 94, 95]
 ```
 
-2026-11-30 93 → 2026-12-29 94（+1）
+2026-12-01 93 → 2026-12-30 95（+2）
 
 
 ---

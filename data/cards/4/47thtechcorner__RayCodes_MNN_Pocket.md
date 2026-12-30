@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_MNN_Pocket
 
-⭐ 4 · HTML · 推送 2026-11-12 · [GitHub](https://github.com/47thtechcorner/RayCodes_MNN_Pocket) · [官网](https://youtu.be/TOWUUAqOi9E) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为移动/边缘设备提供的 173MB 本地语言模型与运行管线**
 

@@ -1,6 +1,6 @@
 # acheAIsuiyimen/ache-life-to-comic-skill
 
-⭐ 81 · JavaScript · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/acheAIsuiyimen/ache-life-to-comic-skill) · [官网](https://ai-suiyimen-site.openai.site) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把日常、照片、会议与长文收进按月成册的漫画手帐 AI skill**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

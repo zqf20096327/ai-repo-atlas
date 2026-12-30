@@ -1,6 +1,6 @@
 # metrosir/consistent-ai-character-prompts
 
-⭐ 11 · 推送 2026-06-24 · [GitHub](https://github.com/metrosir/consistent-ai-character-prompts) · [官网](https://www.picovix.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 AI 虚拟网红提供保持角色一致性的提示词库**
 

@@ -1,6 +1,6 @@
 # paralleldrive/aidd
 
-⭐ 392 · JavaScript · MIT · 推送 2026-06-12 · [GitHub](https://github.com/paralleldrive/aidd) · 组织维护
+⭐ 393 · JavaScript · MIT · 推送 2026-06-12 · [GitHub](https://github.com/paralleldrive/aidd) · 组织维护
 
 **AI 驱动开发框架：让 AI agent 写出的代码可维护、安全**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "paralleldrive/aidd 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 389 --> 393
-    line [390, 391, 392, 392]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 389 --> 394
+    line [390, 391, 392, 393]
 ```
 
-2026-11-30 390 → 2026-12-29 392（+2）
+2026-12-01 390 → 2026-12-30 393（+3）
 
 
 ---

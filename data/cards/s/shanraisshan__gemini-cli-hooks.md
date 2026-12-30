@@ -1,6 +1,6 @@
 # shanraisshan/gemini-cli-hooks
 
-⭐ 14 · Python · MIT · 推送 2026-05-26 · [GitHub](https://github.com/shanraisshan/gemini-cli-hooks) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-05-26 · [GitHub](https://github.com/shanraisshan/gemini-cli-hooks) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
 
 **为 Gemini CLI 各钩子事件添加语音提醒的工具**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "shanraisshan/gemini-cli-hooks 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-30 13 → 2026-12-29 14（+1）
+2026-12-01 13 → 2026-12-30 15（+2）
 
 
 ---

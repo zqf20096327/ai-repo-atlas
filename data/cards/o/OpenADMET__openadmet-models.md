@@ -1,6 +1,6 @@
 # OpenADMET/openadmet-models
 
-⭐ 63 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/OpenADMET/openadmet-models) · [官网](https://docs.openadmet.org/en/latest/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 ADMET 预测任务的机器学习建模工具库**
 
@@ -11,7 +11,7 @@ openadmet-models 提供 OpenADMET 项目中机器学习架构与训练流程的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

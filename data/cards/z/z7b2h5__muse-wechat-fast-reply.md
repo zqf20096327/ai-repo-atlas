@@ -1,6 +1,6 @@
 # z7b2h5/muse-wechat-fast-reply
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/z7b2h5/muse-wechat-fast-reply) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/z7b2h5/muse-wechat-fast-reply) · 个人维护 · 中文 README
 
 **给 Muse Agent 接入微信私聊的低延迟桥接层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "z7b2h5/muse-wechat-fast-reply 星数(近 4 点)"
-    x-axis ["2026-12-25", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 11 --> 17
-    line [12, 15, 16, 16]
+    x-axis ["2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 11 --> 20
+    line [12, 15, 16, 19]
 ```
 
-2026-12-25 12 → 2026-12-29 16（+4）
+2026-12-25 12 → 2026-12-30 19（+7）
 
 
 ---

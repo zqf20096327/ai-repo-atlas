@@ -1,6 +1,6 @@
 # OpenPawz/openpawz
 
-⭐ 75 · Rust · MIT · 推送 2026-04-17 · [GitHub](https://github.com/OpenPawz/openpawz) · [官网](https://openpawz.ai) · 组织维护 · 中文 README
+⭐ 76 · Rust · MIT · 推送 2026-04-17 · [GitHub](https://github.com/OpenPawz/openpawz) · [官网](https://openpawz.ai) · 组织维护 · 中文 README
 
 **离线优先的桌面 AI Agent 平台，本地模型+任意提供商接入**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OpenPawz/openpawz 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 74 --> 76
-    line [75, 75]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 74 --> 77
+    line [75, 76]
 ```
 
-2026-11-30 75 → 2026-12-29 75（+0）
+2026-12-01 75 → 2026-12-30 76（+1）
 
 
 ---

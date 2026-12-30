@@ -1,6 +1,6 @@
 # supadata-ai/mcp
 
-⭐ 68 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/supadata-ai/mcp) · [官网](https://supadata.ai) · 组织维护
+⭐ 69 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/supadata-ai/mcp) · [官网](https://supadata.ai) · 组织维护
 
 **为 AI agent 提供 Supadata 视频转录与网页抓取的 MCP 服务器**
 
@@ -45,12 +45,12 @@ Supadata 官方的 MCP 服务器，供 Claude、ChatGPT、Cursor 等 AI 客户�
 ```mermaid
 xychart-beta
     title "supadata-ai/mcp 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-10", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 64 --> 69
-    line [65, 66, 67, 68, 68]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 64 --> 70
+    line [65, 66, 67, 68, 69]
 ```
 
-2026-11-30 65 → 2026-12-29 68（+3）
+2026-12-01 65 → 2026-12-30 69（+4）
 
 
 ---

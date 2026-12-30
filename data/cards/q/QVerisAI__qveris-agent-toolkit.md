@@ -1,6 +1,6 @@
 # QVerisAI/qveris-agent-toolkit
 
-⭐ 262 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/QVerisAI/qveris-agent-toolkit) · [官网](https://qveris.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 AI 助手发现并调用专业数据服务的 MCP/CLI/SDK 工具包**
 
@@ -11,7 +11,7 @@ QVeris 是面向 AI 的专业数据与工具访问平台，本开源工具包提
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

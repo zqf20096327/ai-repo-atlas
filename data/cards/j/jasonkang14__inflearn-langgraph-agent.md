@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jasonkang14/inflearn-langgraph-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-30 53 → 2026-12-29 53（+0）
+2026-12-01 53 → 2026-12-30 53（+0）
 
 
 ---

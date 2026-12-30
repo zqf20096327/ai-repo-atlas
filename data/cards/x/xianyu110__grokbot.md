@@ -1,6 +1,6 @@
 # xianyu110/grokbot
 
-⭐ 119 · Python · 推送 2026-12-27 · [GitHub](https://github.com/xianyu110/grokbot) · [官网](https://grokbotai.asia) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **中文图文教程：教用户从零把 Grok Bot 用到定时交付任务**
 

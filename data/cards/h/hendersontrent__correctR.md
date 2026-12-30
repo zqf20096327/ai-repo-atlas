@@ -1,6 +1,6 @@
 # hendersontrent/correctR
 
-⭐ 29 · R · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/hendersontrent/correctR) · [官网](https://hendersontrent.github.io/correctR/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 包：为相关样本上的 ML 模型比较计算校正检验统计量**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

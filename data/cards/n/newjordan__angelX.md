@@ -1,6 +1,6 @@
 # newjordan/angelX
 
-⭐ 57 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/newjordan/angelX) · [官网](https://angelx.dev) · 个人维护
+⭐ 57 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/newjordan/angelX) · [官网](https://angelx.dev) · 个人维护
 
 **给开发者的 Rust 终端 agent 运行框架，接入本地与 API 模型**
 
@@ -46,12 +46,12 @@ Rust 编写的终端工具，定位为编码与研究 agent 的 harness/cockpit�
 ```mermaid
 xychart-beta
     title "newjordan/angelX 星数(近 10 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-27", "2026-12-30"]
     y-axis "stars" 44 --> 59
     line [45, 46, 48, 50, 55, 56, 58, 56, 57, 57]
 ```
 
-2026-12-14 45 → 2026-12-29 57（+12）
+2026-12-14 45 → 2026-12-30 57（+12）
 
 
 ---

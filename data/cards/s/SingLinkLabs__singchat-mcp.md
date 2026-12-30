@@ -1,6 +1,6 @@
 # SingLinkLabs/singchat-mcp
 
-⭐ 12 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SingLinkLabs/singchat-mcp) · [官网](https://mcp.singchat.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给开发者的网站免费在线客服+AI 支持代理，经 MCP 接入管理**
 
@@ -11,7 +11,7 @@ SingChat MCP 是托管客服平台 SingChat 的 MCP 服务器入口（HTTPS 端�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

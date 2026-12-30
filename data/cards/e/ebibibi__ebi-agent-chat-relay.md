@@ -1,6 +1,6 @@
 # ebibibi/ebi-agent-chat-relay
 
-⭐ 68 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ebibibi/ebi-agent-chat-relay) · 个人维护
+⭐ 69 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ebibibi/ebi-agent-chat-relay) · 个人维护
 
 **通过网页控制台/Discord/Teams 并行运行多个编码 agent 的中继**
 
@@ -47,12 +47,12 @@ Ebi Agent Chat Relay 是一个编码 agent 中继与控制台：一个进程同�
 ```mermaid
 xychart-beta
     title "ebibibi/ebi-agent-chat-relay 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 67 --> 69
-    line [68, 68]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 67 --> 70
+    line [68, 69]
 ```
 
-2026-11-30 68 → 2026-12-29 68（+0）
+2026-12-01 68 → 2026-12-30 69（+1）
 
 
 ---

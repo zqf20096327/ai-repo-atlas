@@ -1,6 +1,6 @@
 # jiteshsaini/model_garden
 
-⭐ 21 · Python · 推送 2026-09-15 · [GitHub](https://github.com/jiteshsaini/model_garden) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **树莓派上实时对比测试视觉模型的教育工具**
 

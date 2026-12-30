@@ -1,6 +1,6 @@
 # joyehuang/Learn-Open-Harness
 
-⭐ 50 · TypeScript · 推送 2026-04-07 · [GitHub](https://github.com/joyehuang/Learn-Open-Harness) · [官网](https://learn-open-harness.vercel.app/) · 个人维护 · 中文 README
+⭐ 51 · TypeScript · 推送 2026-04-07 · [GitHub](https://github.com/joyehuang/Learn-Open-Harness) · [官网](https://learn-open-harness.vercel.app/) · 个人维护 · 中文 README
 
 **OpenHarness 的交互式教程：12 章讲解 AI Agent 架构**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "joyehuang/Learn-Open-Harness 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 47 --> 51
-    line [48, 49, 50, 50]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 47 --> 52
+    line [48, 49, 50, 51]
 ```
 
-2026-11-30 48 → 2026-12-29 50（+2）
+2026-12-01 48 → 2026-12-30 51（+3）
 
 
 ---

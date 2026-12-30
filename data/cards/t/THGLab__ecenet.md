@@ -1,6 +1,6 @@
 # THGLab/ecenet
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-09-10 · [GitHub](https://github.com/THGLab/ecenet) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向计算化学/材料研究者的 SO(3)-等变机器学习原子间势**
 
@@ -11,7 +11,7 @@ ECENet 是一个用逐边 SO(2)-等变特征并通过节点传递 SO(3)-等变�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

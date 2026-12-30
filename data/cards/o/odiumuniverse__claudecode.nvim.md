@@ -1,6 +1,6 @@
 # odiumuniverse/claudecode.nvim
 
-⭐ 10 · Lua · MIT · 推送 2026-12-24 · [GitHub](https://github.com/odiumuniverse/claudecode.nvim) · [官网](https://home.odiumuniverse.com/p/claudecode-nvim) · 个人维护
+⭐ 10 · Lua · MIT · 推送 2026-12-29 · [GitHub](https://github.com/odiumuniverse/claudecode.nvim) · [官网](https://home.odiumuniverse.com/p/claudecode-nvim) · 个人维护
 
 **为 Neovim 用户提供带逐块审查的 Claude Code 集成插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "odiumuniverse/claudecode.nvim 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-30 10（+0）
 
 
 ---

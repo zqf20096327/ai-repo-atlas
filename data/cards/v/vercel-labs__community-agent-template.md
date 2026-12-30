@@ -1,6 +1,6 @@
 # vercel-labs/community-agent-template
 
-⭐ 25 · TypeScript · MIT · 推送 2026-05-21 · [GitHub](https://github.com/vercel-labs/community-agent-template) · [官网](https://community-agent.labs.vercel.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 Slack 社区管理者的 AI 机器人模板，附 Next.js 管理面板**
 
@@ -11,7 +11,7 @@ Vercel Labs 出品的开源模板：Fork 后部署到 Vercel，得到一个 AI �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

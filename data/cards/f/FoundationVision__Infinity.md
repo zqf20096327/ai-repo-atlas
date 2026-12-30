@@ -1,6 +1,6 @@
 # FoundationVision/Infinity
 
-⭐ 1,597 · Python · MIT · 推送 2026-04-16 · [GitHub](https://github.com/FoundationVision/Infinity) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **逐位自回归文生图模型，生成高分辨率图像**
 
@@ -11,7 +11,7 @@ CVPR 2025 Oral 论文的官方实现：Infinity 以逐位 token 预测框架做�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

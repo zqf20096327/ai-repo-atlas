@@ -1,6 +1,6 @@
 # GrafeoDB/grafeo-memory
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/GrafeoDB/grafeo-memory) · [官网](http://grafeo.dev/ecosystem/grafeo-memory) · 组织维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/GrafeoDB/grafeo-memory) · [官网](http://grafeo.dev/ecosystem/grafeo-memory) · 组织维护
 
 **给 AI agent 提供单文件长期记忆的 Python 库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "GrafeoDB/grafeo-memory 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-29"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-17", "2026-12-30"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-17 13 → 2026-12-29 13（+0）
+2026-12-17 13 → 2026-12-30 14（+1）
 
 
 ---

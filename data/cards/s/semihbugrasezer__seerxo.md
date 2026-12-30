@@ -1,6 +1,6 @@
 # semihbugrasezer/seerxo
 
-⭐ 31 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/semihbugrasezer/seerxo) · [官网](https://seerxo.com) · 组织维护
+⭐ 31 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/semihbugrasezer/seerxo) · [官网](https://www.seerxo.com) · 组织维护
 
 **面向 Etsy 卖家的 listing 生成与审计 CLI/MCP 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "semihbugrasezer/seerxo 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-12-28 31 → 2026-12-29 31（+0）
+2026-12-28 31 → 2026-12-30 31（+0）
 
 
 ---

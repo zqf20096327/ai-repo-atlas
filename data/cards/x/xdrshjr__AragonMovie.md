@@ -1,6 +1,6 @@
 # xdrshjr/AragonMovie
 
-⭐ 16 · Python · 推送 2026-10-22 · [GitHub](https://github.com/xdrshjr/AragonMovie) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **多Agent架构的AI短剧自动生成工具，剧本转完整视频**
 

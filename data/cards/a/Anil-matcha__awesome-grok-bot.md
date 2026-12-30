@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-grok-bot
 
-⭐ 90 · 推送 2026-09-20 · [GitHub](https://github.com/Anil-matcha/awesome-grok-bot) · 个人维护
+⭐ 91 · 推送 2026-09-20 · [GitHub](https://github.com/Anil-matcha/awesome-grok-bot) · 个人维护
 
 **面向 Grok 的即用型机器人提示词模板清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/awesome-grok-bot 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 83 --> 91
-    line [84, 86, 87, 88, 90, 90]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 83 --> 92
+    line [84, 86, 87, 88, 90, 91]
 ```
 
-2026-11-30 84 → 2026-12-29 90（+6）
+2026-12-01 84 → 2026-12-30 91（+7）
 
 
 ---

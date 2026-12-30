@@ -1,6 +1,6 @@
 # vllm-project/bart-plugin
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/vllm-project/bart-plugin) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 vLLM 推理引擎添加 BART/Florence-2 模型支持的插件**
 
@@ -11,7 +11,7 @@ vLLM 官方插件仓库，通过 vllm.general_plugins 入口点将 BART 编码�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

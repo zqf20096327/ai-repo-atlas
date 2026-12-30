@@ -1,6 +1,6 @@
 # natnew/awesome-recursive-self-improvement
 
-⭐ 30 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/natnew/awesome-recursive-self-improvement) · 个人维护
+⭐ 31 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/natnew/awesome-recursive-self-improvement) · 个人维护
 
 **递归自我改进 AI 研究资源精选清单：论文按改进落点分类**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "natnew/awesome-recursive-self-improvement 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 24 --> 31
-    line [25, 26, 28, 29, 30, 30]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-30"]
+    y-axis "stars" 24 --> 32
+    line [25, 26, 28, 29, 30, 31]
 ```
 
-2026-11-30 25 → 2026-12-29 30（+5）
+2026-12-01 25 → 2026-12-30 31（+6）
 
 
 ---

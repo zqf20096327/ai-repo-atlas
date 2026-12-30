@@ -1,6 +1,6 @@
 # agentforge-tech/AgentForge
 
-⭐ 12 · Java · MIT · 推送 2026-12-27 · [GitHub](https://github.com/agentforge-tech/AgentForge) · [官网](https://agentforge-tech.github.io/AgentForge/) · 组织维护 · 中文 README
+⭐ 12 · Java · MIT · 推送 2026-12-29 · [GitHub](https://github.com/agentforge-tech/AgentForge) · [官网](https://agentforge-tech.github.io/AgentForge/) · 组织维护 · 中文 README
 
 **Java 开发者的 AI Agent 框架与工作台：从模型层向上构建生产级 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agentforge-tech/AgentForge 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-12-06", "2026-12-07", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-10-26", "2026-12-06", "2026-12-07", "2026-12-26", "2026-12-30"]
     y-axis "stars" 2 --> 13
     line [3, 10, 11, 12, 12]
 ```
 
-2026-10-26 3 → 2026-12-29 12（+9）
+2026-10-26 3 → 2026-12-30 12（+9）
 
 
 ---

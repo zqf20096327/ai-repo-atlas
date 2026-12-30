@@ -1,6 +1,6 @@
 # firstdreamlh/wechat-ilink-muse-kit
 
-⭐ 17 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/firstdreamlh/wechat-ilink-muse-kit) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/firstdreamlh/wechat-ilink-muse-kit) · 个人维护 · 中文 README
 
 **把 Muse AI 本体接入微信的 iLink 桥接工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "firstdreamlh/wechat-ilink-muse-kit 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 5 --> 18
-    line [6, 9, 10, 11, 15, 17, 17]
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 5 --> 26
+    line [6, 9, 10, 11, 15, 17, 25]
 ```
 
-2026-12-18 6 → 2026-12-29 17（+11）
+2026-12-18 6 → 2026-12-30 25（+19）
 
 
 ---

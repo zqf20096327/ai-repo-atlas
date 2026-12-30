@@ -1,6 +1,6 @@
 # intelligencedev/manifold
 
-⭐ 506 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/intelligencedev/manifold) · [官网](https://intelligence.dev) · 个人维护
+⭐ 507 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/intelligencedev/manifold) · [官网](https://intelligence.dev) · 个人维护
 
 **实验性 AI 助手团队平台：面向长周期多步工作流自动化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "intelligencedev/manifold 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 504 --> 507
-    line [505, 506, 506]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
+    y-axis "stars" 504 --> 508
+    line [505, 506, 507]
 ```
 
-2026-11-30 505 → 2026-12-29 506（+1）
+2026-12-01 505 → 2026-12-30 507（+2）
 
 
 ---

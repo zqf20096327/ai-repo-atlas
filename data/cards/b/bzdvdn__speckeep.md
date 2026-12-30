@@ -1,6 +1,6 @@
 # bzdvdn/speckeep
 
-⭐ 54 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/bzdvdn/speckeep) · [官网](https://bzdvdn.github.io/speckeep/) · 个人维护
+⭐ 54 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/bzdvdn/speckeep) · [官网](https://bzdvdn.github.io/speckeep/) · 个人维护
 
 **给编码 agent 的任务卡工作流：每张卡带可核验证据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bzdvdn/speckeep 星数(近 8 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-30"]
     y-axis "stars" 39 --> 55
     line [40, 42, 43, 42, 54, 53, 54, 54]
 ```
 
-2026-12-03 40 → 2026-12-29 54（+14）
+2026-12-03 40 → 2026-12-30 54（+14）
 
 
 ---

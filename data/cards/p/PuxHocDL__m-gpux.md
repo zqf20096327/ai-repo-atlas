@@ -1,6 +1,6 @@
 # PuxHocDL/m-gpux
 
-⭐ 20 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/PuxHocDL/m-gpux) · [官网](https://puxhocdl.github.io/m-gpux/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Modal 用户的 GPU 工作流 CLI 与 VS Code 扩展**
 
@@ -11,7 +11,7 @@ m-gpux 将 Modal 的 Sandboxes、Functions、Volumes 等原语封装为 CLI 工�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

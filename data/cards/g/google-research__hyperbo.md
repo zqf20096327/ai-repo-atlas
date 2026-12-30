@@ -1,6 +1,6 @@
 # google-research/hyperbo
 
-⭐ 109 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/google-research/hyperbo) · [官网](https://arxiv.org/abs/2109.08215) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **预训练高斯过程做贝叶斯优化的 Jax/Flax 代码库**
 
@@ -11,7 +11,7 @@ HyperBO（Prior Discovery）是 JMLR 论文《Pre-trained Gaussian processes for
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

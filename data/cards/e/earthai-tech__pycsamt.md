@@ -1,6 +1,6 @@
 # earthai-tech/pycsamt
 
-⭐ 49 · Python · LGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/earthai-tech/pycsamt) · [官网](https://pycsamt.org) · 个人维护
+⭐ 49 · Python · LGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/earthai-tech/pycsamt) · [官网](https://pycsamt.org) · 个人维护
 
 **电磁地球物理科研工具库：处理、反演、AI 辅助解释一体化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "earthai-tech/pycsamt 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-27", "2026-12-30"]
     y-axis "stars" 46 --> 50
     line [47, 48, 49, 49]
 ```
 
-2026-11-30 47 → 2026-12-29 49（+2）
+2026-12-01 47 → 2026-12-30 49（+2）
 
 
 ---

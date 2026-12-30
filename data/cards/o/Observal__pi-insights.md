@@ -1,6 +1,6 @@
 # Observal/pi-insights
 
-⭐ 63 · TypeScript · AGPL-3.0 · 推送 2026-05-27 · [GitHub](https://github.com/Observal/pi-insights) · [官网](https://www.npmjs.com/package/@observal/pi-insights) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Pi 编码代理的个人使用分析扩展：扫描会话生成洞察报告**
 
@@ -11,7 +11,7 @@ Observal 团队开发的 Pi coding agent 扩展，扫描用户的会话历史日
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

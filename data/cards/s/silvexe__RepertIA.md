@@ -1,6 +1,6 @@
 # silvexe/RepertIA
 
-⭐ 33 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/silvexe/RepertIA) · [官网](https://t.me/RepertIA) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为取证分析师在本地离线分析磁盘镜像、手机提取与无人机日志的取证工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

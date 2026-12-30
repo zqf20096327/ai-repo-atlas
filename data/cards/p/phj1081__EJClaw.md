@@ -1,6 +1,6 @@
 # phj1081/EJClaw
 
-⭐ 45 · TypeScript · 推送 2026-07-25 · [GitHub](https://github.com/phj1081/EJClaw) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于上游 NanoClaw 的 agent 栈 carry 补丁镜像与重建手册**
 

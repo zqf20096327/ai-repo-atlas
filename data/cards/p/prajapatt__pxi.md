@@ -1,6 +1,6 @@
 # prajapatt/pxi
 
-⭐ 84 · Unlicense · 推送 2026-11-13 · [GitHub](https://github.com/prajapatt/pxi) · [官网](https://pxi.prajapatt.tech) · 个人维护
+⭐ 85 · Unlicense · 推送 2026-11-13 · [GitHub](https://github.com/prajapatt/pxi) · [官网](https://pxi.prajapatt.tech) · 个人维护
 
 **信息不足：仅项目名与主题标签可确认**
 
@@ -40,12 +40,12 @@ README 仅含标题 'PXI - Prajapatt eXtreme Intelligence'。仓库主题标签�
 ```mermaid
 xychart-beta
     title "prajapatt/pxi 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 83 --> 85
-    line [84, 84]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 83 --> 86
+    line [84, 85]
 ```
 
-2026-11-30 84 → 2026-12-29 84（+0）
+2026-12-01 84 → 2026-12-30 85（+1）
 
 
 ---

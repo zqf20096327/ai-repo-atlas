@@ -1,6 +1,6 @@
 # cdzombak/lychee-ai-organizer
 
-⭐ 13 · Go · GPL-3.0 · 推送 2026-04-23 · [GitHub](https://github.com/cdzombak/lychee-ai-organizer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用本地 LLM 整理 Lychee 相册中未分类照片的 Web 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

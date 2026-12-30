@@ -1,6 +1,6 @@
 # CatOneTwo/Collaborative-Perception-in-Autonomous-Driving
 
-⭐ 69 · 推送 2026-06-01 · [GitHub](https://github.com/CatOneTwo/Collaborative-Perception-in-Autonomous-Driving) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **自动驾驶协同感知综述论文的论文/数据集收集清单**
 

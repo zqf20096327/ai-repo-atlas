@@ -1,6 +1,6 @@
 # two35s/reclaude
 
-⭐ 28 · Python · 推送 2026-12-25 · [GitHub](https://github.com/two35s/reclaude) · 个人维护 · 中文 README
+⭐ 29 · Python · 推送 2026-12-25 · [GitHub](https://github.com/two35s/reclaude) · 个人维护 · 中文 README
 
 **复用浏览器会话在终端直连 Claude.ai/ChatGPT/Meta AI 的客户端与代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "two35s/reclaude 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-11-30 27 → 2026-12-29 28（+1）
+2026-12-01 27 → 2026-12-30 29（+2）
 
 
 ---

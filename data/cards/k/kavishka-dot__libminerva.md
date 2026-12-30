@@ -1,6 +1,6 @@
 # kavishka-dot/libminerva
 
-⭐ 59 · C · 推送 2026-05-13 · [GitHub](https://github.com/kavishka-dot/libminerva) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 MCU 的加密验证神经网络推理库，最小支持 ATmega328P**
 

@@ -1,6 +1,6 @@
 # Kobaayyy/Awesome-AIGC-Research-Groups
 
-⭐ 108 · 推送 2026-09-08 · [GitHub](https://github.com/Kobaayyy/Awesome-AIGC-Research-Groups) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AIGC 研究团队名录：按国家机构收录学者团队**
 

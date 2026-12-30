@@ -1,6 +1,6 @@
 # zillow/quantile-forest
 
-⭐ 261 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/zillow/quantile-forest) · [官网](https://zillow.github.io/quantile-forest/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给数据科学家的分位数回归森林库：预测区间与不确定性估计**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

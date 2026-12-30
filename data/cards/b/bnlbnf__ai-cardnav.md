@@ -1,6 +1,6 @@
 # bnlbnf/ai-cardnav
 
-⭐ 12 · Python · MIT · 推送 2026-08-10 · [GitHub](https://github.com/bnlbnf/ai-cardnav) · [官网](http://relaywatch.online) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-08-10 · [GitHub](https://github.com/bnlbnf/ai-cardnav) · [官网](http://relaywatch.online) · 个人维护 · 中文 README
 
 **AI 订阅与卡网渠道的公开价格比价导航平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bnlbnf/ai-cardnav 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-22", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-22", "2026-12-26", "2026-12-30"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    line [10, 11, 12, 11]
 ```
 
-2026-12-18 10 → 2026-12-29 12（+2）
+2026-12-18 10 → 2026-12-30 11（+1）
 
 
 ---

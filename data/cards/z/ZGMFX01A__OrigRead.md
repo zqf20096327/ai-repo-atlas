@@ -1,6 +1,6 @@
 # ZGMFX01A/OrigRead
 
-⭐ 53 · Kotlin · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/ZGMFX01A/OrigRead) · [官网](https://zgmfx01a.github.io/OrigRead/) · 个人维护 · 中文 README
+⭐ 54 · Kotlin · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/ZGMFX01A/OrigRead) · [官网](https://zgmfx01a.github.io/OrigRead/) · 个人维护 · 中文 README
 
 **Android RSS 阅读器：全文阅读与可溯源的 AI 引用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ZGMFX01A/OrigRead 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 48 --> 54
-    line [49, 50, 51, 52, 53, 53]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 48 --> 55
+    line [49, 50, 51, 52, 53, 54]
 ```
 
-2026-11-30 49 → 2026-12-29 53（+4）
+2026-12-01 49 → 2026-12-30 54（+5）
 
 
 ---

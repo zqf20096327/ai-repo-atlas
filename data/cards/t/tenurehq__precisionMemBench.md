@@ -1,6 +1,6 @@
 # tenurehq/precisionMemBench
 
-⭐ 20 · TypeScript · MIT · 推送 2026-09-17 · [GitHub](https://github.com/tenurehq/precisionMemBench) · [官网](https://tenureai.dev/benchmark) · 组织维护
+⭐ 21 · TypeScript · MIT · 推送 2026-09-17 · [GitHub](https://github.com/tenurehq/precisionMemBench) · [官网](https://tenureai.dev/benchmark) · 组织维护
 
 **LLM 记忆系统检索基准：测精度/噪声隔离/延迟/可变性**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tenurehq/precisionMemBench 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 21（+1）
 
 
 ---

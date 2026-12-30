@@ -1,6 +1,6 @@
 # luigibonati/mlcolvar
 
-⭐ 149 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/luigibonati/mlcolvar) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **供模拟开发者设计数据驱动集合变量的 Python 库**
 
@@ -11,7 +11,7 @@ mlcolvar 是面向增强采样分子模拟的 Python 库，用于设计数据驱
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

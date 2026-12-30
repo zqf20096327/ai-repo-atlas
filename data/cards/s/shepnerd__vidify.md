@@ -1,6 +1,6 @@
 # shepnerd/vidify
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-07-15 · [GitHub](https://github.com/shepnerd/vidify) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **视频理解 agent：把视频转为时间线、问答、报告与片段**
 
@@ -11,7 +11,7 @@ Vidify 是一个 ASR 优先的视频理解 agent，输入 YouTube URL、HTTP 视
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

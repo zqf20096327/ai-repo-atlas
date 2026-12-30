@@ -1,6 +1,6 @@
 # Makhsum/httptrafficmonitr
 
-⭐ 27 · C# · MIT · 推送 2026-10-06 · [GitHub](https://github.com/Makhsum/httptrafficmonitr) · 个人维护
+⭐ 28 · C# · MIT · 推送 2026-10-06 · [GitHub](https://github.com/Makhsum/httptrafficmonitr) · 个人维护
 
 **带 MCP 服务器的 Windows HTTP/HTTPS 抓包调试工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Makhsum/httptrafficmonitr 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 25 --> 29
+    line [26, 27, 28]
 ```
 
-2026-11-30 26 → 2026-12-29 27（+1）
+2026-12-01 26 → 2026-12-30 28（+2）
 
 
 ---

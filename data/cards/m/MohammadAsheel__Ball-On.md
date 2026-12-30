@@ -1,6 +1,6 @@
 # MohammadAsheel/Ball-On
 
-⭐ 12 · TypeScript · 推送 2026-09-08 · [GitHub](https://github.com/MohammadAsheel/Ball-On) · [官网](https://ballon-eight.vercel.app) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用机器学习估算足球运动员转会费的端到端预测系统**
 

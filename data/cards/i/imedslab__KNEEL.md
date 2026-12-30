@@ -1,6 +1,6 @@
 # imedslab/KNEEL
 
-⭐ 52 · Python · 推送 2026-06-15 · [GitHub](https://github.com/imedslab/KNEEL) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **膝关节X光片解剖标志点定位模型推理包（论文KNEEL）**
 

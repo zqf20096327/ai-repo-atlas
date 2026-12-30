@@ -1,6 +1,6 @@
 # microsoft/frontiertour27-ILL335-building-deploying-ai-agents-with-microsoft-foundry
 
-⭐ 31 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/frontiertour27-ILL335-building-deploying-ai-agents-with-microsoft-foundry) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Microsoft Foundry 构建/部署托管 AI Agent 的动手实验教程**
 
@@ -11,7 +11,7 @@ Frontier Tour 2027 会话 ILL335 的实验仓库：以虚构药企 Caldova 的 B
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

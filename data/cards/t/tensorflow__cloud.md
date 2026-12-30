@@ -1,6 +1,6 @@
 # tensorflow/cloud
 
-⭐ 381 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/tensorflow/cloud) · [官网](https://github.com/tensorflow/cloud) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把本地 Keras/TF 训练代码一键转为 GCP 分布式云训练的 API**
 
@@ -11,7 +11,7 @@ TensorFlow 官方仓库（已声明 DEPRECATED）提供的 Python API：通过 r
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # TsLu1s/tsforecasting
 
-⭐ 31 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/TsLu1s/tsforecasting) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **时间序列预测自动化框架：多模型评估、选优并输出预测区间**
 
@@ -11,7 +11,7 @@ TSForecasting 是一个 Python 库，把时间序列预测流程组织为预处�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

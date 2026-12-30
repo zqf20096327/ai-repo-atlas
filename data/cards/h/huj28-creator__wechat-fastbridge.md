@@ -1,6 +1,6 @@
 # huj28-creator/wechat-fastbridge
 
-⭐ 12 · JavaScript · MIT · 推送 2026-07-22 · [GitHub](https://github.com/huj28-creator/wechat-fastbridge) · [官网](https://github.com/huj28-creator/wechat-fastbridge) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 Codex 快速读写 macOS 微信消息的本地 MCP 桥**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

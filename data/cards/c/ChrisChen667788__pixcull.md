@@ -1,6 +1,6 @@
 # ChrisChen667788/pixcull
 
-⭐ 139 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ChrisChen667788/pixcull) · [官网](https://github.com/ChrisChen667788/pixcull) · 个人维护 · 中文 README
+⭐ 139 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ChrisChen667788/pixcull) · [官网](https://github.com/ChrisChen667788/pixcull) · 个人维护 · 中文 README
 
 **面向职业摄影师的本地优先 AI 选片工具，给出评分与理由**
 
@@ -47,12 +47,12 @@ PixCull 在本机完成 RAW 解码、六轴评分（技术/主体/构图/光线/
 ```mermaid
 xychart-beta
     title "ChrisChen667788/pixcull 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-30"]
     y-axis "stars" 134 --> 146
     line [143, 144, 145, 135, 136, 137, 139, 139]
 ```
 
-2026-11-30 143 → 2026-12-29 139（-4）
+2026-12-01 143 → 2026-12-30 139（-4）
 
 
 ---

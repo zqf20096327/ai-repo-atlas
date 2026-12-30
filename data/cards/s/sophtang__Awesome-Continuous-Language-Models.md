@@ -1,6 +1,6 @@
 # sophtang/Awesome-Continuous-Language-Models
 
-⭐ 48 · 推送 2026-12-22 · [GitHub](https://github.com/sophtang/Awesome-Continuous-Language-Models) · [官网](https://continuous-lm.github.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **连续扩散与流语言模型领域的论文策展清单**
 

@@ -1,6 +1,6 @@
 # Helias/Crash-Bandicoot-Resources
 
-⭐ 42 · 推送 2026-10-25 · [GitHub](https://github.com/Helias/Crash-Bandicoot-Resources) · 个人维护
+⭐ 43 · 推送 2026-10-25 · [GitHub](https://github.com/Helias/Crash-Bandicoot-Resources) · 个人维护
 
 **Crash Bandicoot 游戏文件格式逆向与改模资源合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Helias/Crash-Bandicoot-Resources 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 41 --> 43
-    line [42, 42]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 41 --> 44
+    line [42, 43]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-30 43（+1）
 
 
 ---

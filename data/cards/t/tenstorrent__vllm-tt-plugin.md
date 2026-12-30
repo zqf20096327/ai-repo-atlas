@@ -1,6 +1,6 @@
 # tenstorrent/vllm-tt-plugin
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/tenstorrent/vllm-tt-plugin) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/tenstorrent/vllm-tt-plugin) · 组织维护
 
 **在 Tenstorrent 硬件上运行 vLLM 推理的后端插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tenstorrent/vllm-tt-plugin 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-03", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-03", "2026-12-18", "2026-12-30"]
     y-axis "stars" 10 --> 21
-    line [18, 20, 11, 12, 12]
+    line [18, 20, 11, 12, 14]
 ```
 
-2026-11-06 18 → 2026-12-29 12（-6）
+2026-11-07 18 → 2026-12-30 14（-4）
 
 
 ---

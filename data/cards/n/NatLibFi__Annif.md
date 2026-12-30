@@ -1,6 +1,6 @@
 # NatLibFi/Annif
 
-⭐ 283 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/NatLibFi/Annif) · [官网](https://annif.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为图书馆、档案馆、博物馆自动生成主题标引的工具包**
 
@@ -11,7 +11,7 @@ Annif 是一个多算法自动主题标引工具包，最初基于 Finna.fi 发�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

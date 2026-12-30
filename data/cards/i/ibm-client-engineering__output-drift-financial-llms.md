@@ -1,6 +1,6 @@
 # ibm-client-engineering/output-drift-financial-llms
 
-⭐ 20 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/ibm-client-engineering/output-drift-financial-llms) · [官网](https://ibm-client-engineering.github.io/output-drift-financial-llms/) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/ibm-client-engineering/output-drift-financial-llms) · [官网](https://ibm-client-engineering.github.io/output-drift-financial-llms/) · 组织维护
 
 **面向金融场景 agent 的可复现基准：测量重复运行的决策与执行路径漂移**
 
@@ -47,12 +47,12 @@ DFAH-Bench 是一个金融 AI 研究工件，附可安装的 alpha 版 Python �
 ```mermaid
 xychart-beta
     title "ibm-client-engineering/output-drift-financial-llms 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 18 --> 21
+    line [20, 19]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-30 19（-1）
 
 
 ---

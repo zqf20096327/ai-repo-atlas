@@ -1,6 +1,6 @@
 # openteams-ai/whybook
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/openteams-ai/whybook) · [官网](https://whybook.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向数据分析者的 JupyterLab 扩展：以提问驱动探索并追溯结果依据**
 
@@ -11,7 +11,7 @@ Whybook 是一个 JupyterLab 扩展，为 notebook 提供提问式视图：用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -44,12 +44,12 @@ PyTorch 复现苹果论文《MM1: Methods, Analysis & Insights from Multimodal L
 ```mermaid
 xychart-beta
     title "kyegomez/MM1 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-30"]
     y-axis "stars" 24 --> 27
     line [26, 25, 25]
 ```
 
-2026-11-30 26 → 2026-12-29 25（-1）
+2026-12-01 26 → 2026-12-30 25（-1）
 
 
 ---

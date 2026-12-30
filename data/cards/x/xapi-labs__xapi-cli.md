@@ -1,6 +1,6 @@
 # xapi-labs/xapi-cli
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/xapi-labs/xapi-cli) · [官网](https://xapi.to) · 组织维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/xapi-labs/xapi-cli) · [官网](https://xapi.to) · 组织维护 · 中文 README
 
 **面向 AI agent 的 xAPI 命令行工具：发现并调用各类 API**
 
@@ -46,12 +46,12 @@ xapi-to 是一个基于 Node.js 18.17+ 的命令行工具，供用户或 AI agen
 ```mermaid
 xychart-beta
     title "xapi-labs/xapi-cli 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-30 16（+0）
 
 
 ---

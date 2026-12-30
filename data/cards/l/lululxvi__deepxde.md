@@ -1,6 +1,6 @@
 # lululxvi/deepxde
 
-⭐ 4,539 · Python · LGPL-2.1 · 推送 2026-11-16 · [GitHub](https://github.com/lululxvi/deepxde) · [官网](https://deepxde.readthedocs.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **科学机器学习库：用 PINN/DeepONet 求解微分方程**
 
@@ -11,7 +11,7 @@ Python 库，面向科学机器学习与物理信息学习，实现 PINN 及其�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | LGPL-2.1 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

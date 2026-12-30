@@ -1,6 +1,6 @@
 # MelissaCroston361308/virtual-card-usdt-multimodal-3d-gaming-asset-pipelines-vcc
 
-⭐ 105 · 推送 2026-11-14 · [GitHub](https://github.com/MelissaCroston361308/virtual-card-usdt-multimodal-3d-gaming-asset-pipelines-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 106 · 推送 2026-11-14 · [GitHub](https://github.com/MelissaCroston361308/virtual-card-usdt-multimodal-3d-gaming-asset-pipelines-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向游戏工作室的 USDT 虚拟卡支付清结算指南（CoreGold VCC）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MelissaCroston361308/virtual-card-usdt-multimodal-3d-gaming-asset-pipelines-vcc 星数(近 12 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-30"]
     y-axis "stars" 103 --> 129
-    line [111, 114, 116, 122, 127, 125, 123, 119, 118, 106, 105, 105]
+    line [111, 114, 116, 122, 127, 125, 123, 119, 118, 106, 105, 106]
 ```
 
-2026-11-30 111 → 2026-12-29 105（-6）
+2026-12-01 111 → 2026-12-30 106（-5）
 
 
 ---

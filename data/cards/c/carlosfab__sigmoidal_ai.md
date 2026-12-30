@@ -1,6 +1,6 @@
 # carlosfab/sigmoidal_ai
 
-⭐ 176 · Jupyter Notebook · 推送 2026-03-25 · [GitHub](https://github.com/carlosfab/sigmoidal_ai) · [官网](http://sigmoidal.ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Sigmoidal 博客的 Python/Data Science/ML 教程 notebook 集合**
 

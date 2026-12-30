@@ -1,6 +1,6 @@
 # Mrbaeksang/deepcloak
 
-⭐ 62 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/Mrbaeksang/deepcloak) · [官网](https://deepcloak.vercel.app) · 个人维护
+⭐ 63 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/Mrbaeksang/deepcloak) · [官网](https://deepcloak.vercel.app) · 个人维护
 
 **研究者使用的本地优先研究工具：显式记录抓取决策并输出带引证报告**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Mrbaeksang/deepcloak 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
-    y-axis "stars" 60 --> 63
-    line [61, 62, 62]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-30"]
+    y-axis "stars" 60 --> 64
+    line [61, 62, 63]
 ```
 
-2026-11-30 61 → 2026-12-29 62（+1）
+2026-12-01 61 → 2026-12-30 63（+2）
 
 
 ---

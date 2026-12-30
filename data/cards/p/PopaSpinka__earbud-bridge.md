@@ -1,6 +1,6 @@
 # PopaSpinka/earbud-bridge
 
-⭐ 9 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/PopaSpinka/earbud-bridge) · [官网](https://youtu.be/ES66j9E5c4M) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/PopaSpinka/earbud-bridge) · [官网](https://youtu.be/ES66j9E5c4M) · 个人维护
 
 **把 Soundcore AeroFit 2 耳机麦克风接入自建语音助手/听写的桥接工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PopaSpinka/earbud-bridge 星数(近 8 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 10
-    line [3, 4, 5, 6, 7, 8, 9, 9]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 5, 6, 7, 8, 9, 11]
 ```
 
-2026-12-16 3 → 2026-12-29 9（+6）
+2026-12-16 3 → 2026-12-30 11（+8）
 
 
 ---

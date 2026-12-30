@@ -1,6 +1,6 @@
 # JJLibra/CC-Pan
 
-⭐ 145 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/JJLibra/CC-Pan) · [官网](https://salad-pan.github.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于通道压缩扩散的全色锐化模型，生成高分辨率多光谱影像**
 
@@ -11,7 +11,7 @@ TMM 2026 论文的官方实现：以 PAN 与低分辨率多光谱影像对为输
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

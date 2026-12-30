@@ -1,6 +1,6 @@
 # runtimenoteslabs/DeepSeek-V4.1-Flash-1214-1x-DGX-Spark
 
-⭐ 5 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/runtimenoteslabs/DeepSeek-V4.1-Flash-1214-1x-DGX-Spark) · [官网](https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/) · 组织维护
+⭐ 8 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/runtimenoteslabs/DeepSeek-V4.1-Flash-1214-1x-DGX-Spark) · [官网](https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/) · 组织维护
 
 **在单台 DGX Spark 上运行 510GB DeepSeek 模型的推理引擎与脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "runtimenoteslabs/DeepSeek-V4.1-Flash-1214-1x-DGX-Spark 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 5, 8]
 ```
 
-2026-12-21 3 → 2026-12-29 5（+2）
+2026-12-21 3 → 2026-12-30 8（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # sravan27/context-os
 
-⭐ 10 · Python · MIT · 推送 2026-05-28 · [GitHub](https://github.com/sravan27/context-os) · [官网](https://sravan27.github.io/money-27-proof/agent-cost-leak-checker.html) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sravan27/context-os) · [官网](https://sravan27.github.io/money-27-proof/agent-cost-leak-checker.html) · 个人维护
 
 **为 Claude Code 注入仓库静态图的本地钩子，减少首轮探索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sravan27/context-os 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-30 10（+0）
 
 
 ---

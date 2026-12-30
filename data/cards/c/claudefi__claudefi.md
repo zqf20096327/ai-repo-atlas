@@ -1,6 +1,6 @@
 # claudefi/claudefi
 
-⭐ 21 · TypeScript · 推送 2026-01-11 · [GitHub](https://github.com/claudefi/claudefi) · [官网](https://claudefi.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **开源 Claude 交易 Agent：自主在多链 DeFi 市场循环交易并学习**
 

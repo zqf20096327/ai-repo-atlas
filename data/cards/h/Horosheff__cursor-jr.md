@@ -1,6 +1,6 @@
 # Horosheff/cursor-jr
 
-⭐ 11 · PowerShell · MIT · 推送 2026-07-02 · [GitHub](https://github.com/Horosheff/cursor-jr) · [官网](https://t.me/maya_pro) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向新手的 Cursor 俄语导师子代理：教学与自动化指导**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

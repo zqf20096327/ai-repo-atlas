@@ -1,6 +1,6 @@
 # SaltyPretz3l/jenny
 
-⭐ 47 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SaltyPretz3l/jenny) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地模型驱动的桌面编程助手：读代码、审改动**
 
@@ -11,7 +11,7 @@ MIT 许可的桌面应用，面向在自己电脑上用本地模型做开发的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # nasa/ExoMiner
 
-⭐ 143 · Python · 推送 2026-10-13 · [GitHub](https://github.com/nasa/ExoMiner) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **NASA 开发的系外行星候选自动识别与验证深度学习分类器**
 

@@ -1,6 +1,6 @@
 # 2722039978-source/Noosphere
 
-⭐ 54 · Go · 推送 2026-12-13 · [GitHub](https://github.com/2722039978-source/Noosphere) · [官网](https://github.com/2722039978-source/Noosphere/releases/latest) · 个人维护 · 中文 README
+⭐ 54 · Go · 推送 2026-12-29 · [GitHub](https://github.com/2722039978-source/Noosphere) · [官网](https://github.com/2722039978-source/Noosphere/releases/latest) · 个人维护 · 中文 README
 
 **本地优先的 Windows AI 项目工作台，集成对话、任务与项目记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "2722039978-source/Noosphere 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
     y-axis "stars" 52 --> 55
     line [53, 54, 54]
 ```
 
-2026-11-30 53 → 2026-12-29 54（+1）
+2026-12-01 53 → 2026-12-30 54（+1）
 
 
 ---

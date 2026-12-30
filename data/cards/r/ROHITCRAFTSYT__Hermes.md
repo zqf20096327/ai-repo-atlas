@@ -1,6 +1,6 @@
 # ROHITCRAFTSYT/Hermes
 
-⭐ 19 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/ROHITCRAFTSYT/Hermes) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **DIY 语音 AI 助手：ESP32 卫星端加本地 Python 大脑控制 PC 与智能家居**
 
@@ -11,7 +11,7 @@ Hermes 将约 ₹1,500 的 ESP32 做成按键说话的语音助手终端，录�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

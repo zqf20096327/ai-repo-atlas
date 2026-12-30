@@ -1,6 +1,6 @@
 # hegongshan/Storage-for-AI-Paper
 
-⭐ 67 · 推送 2026-11-18 · [GitHub](https://github.com/hegongshan/Storage-for-AI-Paper) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向系统与存储研究者的 AI 存储方向论文清单**
 

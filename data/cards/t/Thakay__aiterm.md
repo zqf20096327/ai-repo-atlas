@@ -1,6 +1,6 @@
 # Thakay/aiterm
 
-⭐ 65 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Thakay/aiterm) · 个人维护
+⭐ 65 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Thakay/aiterm) · 个人维护
 
 **把自然语言转成终端 shell 命令并按确认执行的 Go CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Thakay/aiterm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-11-30 65 → 2026-12-29 65（+0）
+2026-12-01 65 → 2026-12-30 65（+0）
 
 
 ---

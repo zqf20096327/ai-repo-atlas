@@ -1,6 +1,6 @@
 # alirezadir/Agentic-AI-Systems
 
-⭐ 526 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/alirezadir/Agentic-AI-Systems) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 Agentic AI 系统设计知识库与实战指南**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

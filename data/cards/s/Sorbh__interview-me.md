@@ -1,6 +1,6 @@
 # Sorbh/interview-me
 
-⭐ 69 · MIT · 推送 2026-07-25 · [GitHub](https://github.com/Sorbh/interview-me) · 个人维护
+⭐ 70 · MIT · 推送 2026-07-25 · [GitHub](https://github.com/Sorbh/interview-me) · 个人维护
 
 **Claude Code 技能：以架构师式访谈把模糊需求转为规范文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sorbh/interview-me 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 65 --> 70
-    line [66, 68, 69, 69]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-30"]
+    y-axis "stars" 65 --> 71
+    line [66, 68, 69, 70]
 ```
 
-2026-11-30 66 → 2026-12-29 69（+3）
+2026-12-01 66 → 2026-12-30 70（+4）
 
 
 ---

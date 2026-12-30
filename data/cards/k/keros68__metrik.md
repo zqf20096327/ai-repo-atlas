@@ -1,6 +1,6 @@
 # keros68/metrik
 
-⭐ 115 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/keros68/metrik) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **桌面组件集中查看多个 AI 编程 Agent 的配额与 Token 用量**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

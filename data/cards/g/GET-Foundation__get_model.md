@@ -1,6 +1,6 @@
 # GET-Foundation/get_model
 
-⭐ 118 · Jupyter Notebook · 推送 2026-12-23 · [GitHub](https://github.com/GET-Foundation/get_model) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **跨细胞类型转录调控多模态基础模型框架，供科研训练与推理**
 

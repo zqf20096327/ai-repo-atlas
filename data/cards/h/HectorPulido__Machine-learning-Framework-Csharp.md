@@ -1,6 +1,6 @@
 # HectorPulido/Machine-learning-Framework-Csharp
 
-⭐ 13 · C# · MIT · 推送 2026-07-22 · [GitHub](https://github.com/HectorPulido/Machine-learning-Framework-Csharp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **C# 极简类 PyTorch 自动微分框架，零依赖可入 Unity**
 
@@ -11,7 +11,7 @@ TAS（Training Autograd System）是用 C# 编写的类 PyTorch 机器学习框�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

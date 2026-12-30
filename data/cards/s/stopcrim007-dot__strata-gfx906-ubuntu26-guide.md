@@ -1,6 +1,6 @@
 # stopcrim007-dot/strata-gfx906-ubuntu26-guide
 
-⭐ 4 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/stopcrim007-dot/strata-gfx906-ubuntu26-guide) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/stopcrim007-dot/strata-gfx906-ubuntu26-guide) · 个人维护 · 中文 README
 
 **在双 MI50 GPU 上运行 Strata+Qwen 模型的部署手册**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stopcrim007-dot/strata-gfx906-ubuntu26-guide 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-12 3 → 2026-12-29 4（+1）
+2026-12-12 3 → 2026-12-30 5（+2）
 
 
 ---

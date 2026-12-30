@@ -1,6 +1,6 @@
 # Meko1/llm-interview-guide
 
-⭐ 50 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Meko1/llm-interview-guide) · [官网](https://meko1.github.io/llm-interview-guide/) · 个人维护 · 中文 README
+⭐ 52 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Meko1/llm-interview-guide) · [官网](https://meko1.github.io/llm-interview-guide/) · 个人维护 · 中文 README
 
 **给大模型应用开发者与求职者的四阶段学习地图与面试手册**
 
@@ -45,12 +45,12 @@ LLMGuide 是一份以 VitePress 站点形式组织的大模型应用开发中文
 ```mermaid
 xychart-beta
     title "Meko1/llm-interview-guide 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 42 --> 51
-    line [43, 44, 45, 46, 47, 48, 49, 50, 50]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 42 --> 53
+    line [43, 44, 45, 46, 47, 48, 49, 50, 52]
 ```
 
-2026-11-30 43 → 2026-12-29 50（+7）
+2026-12-01 43 → 2026-12-30 52（+9）
 
 
 ---

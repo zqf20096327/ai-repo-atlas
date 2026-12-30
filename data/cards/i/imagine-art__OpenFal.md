@@ -1,6 +1,6 @@
 # imagine-art/OpenFal
 
-⭐ 4 · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/imagine-art/OpenFal) · [官网](https://oss.imagine.art) · 组织维护
+⭐ 18 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/imagine-art/OpenFal) · [官网](https://imagine-art.github.io/OpenFal/) · 组织维护
 
 **自托管的开源 fal.ai 替代：统一 AI 媒体推理网关**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "imagine-art/OpenFal 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 19
+    line [4, 18]
 ```
 
-2026-12-28 4 → 2026-12-29 4（+0）
+2026-12-28 4 → 2026-12-30 18（+14）
 
 
 ---

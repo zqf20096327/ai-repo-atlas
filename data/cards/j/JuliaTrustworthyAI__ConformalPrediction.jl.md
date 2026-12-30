@@ -1,6 +1,6 @@
 # JuliaTrustworthyAI/ConformalPrediction.jl
 
-⭐ 149 · Julia · MIT · 推送 2026-02-17 · [GitHub](https://github.com/JuliaTrustworthyAI/ConformalPrediction.jl) · [官网](https://www.taija.org/ConformalPrediction.jl/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 MLJ 用户的 Julia 共形预测不确定性量化包**
 
@@ -11,7 +11,7 @@ Julia 包，为 MLJ 框架中训练的有监督模型提供共形预测（Confor
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # 0bserver07/Study-Reinforcement-Learning
 
-⭐ 169 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/0bserver07/Study-Reinforcement-Learning) · [官网](https://rl.yad.codes) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **RL 与 LLM 对齐的学习笔记与讲义集，面向学习者**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # betweentwomidnights/gary4juce
 
-⭐ 149 · C++ · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/betweentwomidnights/gary4juce) · [官网](https://thecollabagepatch.com) · 个人维护
+⭐ 151 · C++ · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/betweentwomidnights/gary4juce) · [官网](https://thecollabagepatch.com) · 个人维护
 
 **把九个 AI 音乐模型嵌入 DAW 的 VST3/AU 插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "betweentwomidnights/gary4juce 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 113 --> 152
-    line [116, 119, 121, 122, 123, 124, 125, 138, 149, 149]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 113 --> 154
+    line [116, 119, 121, 122, 123, 124, 125, 138, 149, 151]
 ```
 
-2026-11-30 116 → 2026-12-29 149（+33）
+2026-12-01 116 → 2026-12-30 151（+35）
 
 
 ---

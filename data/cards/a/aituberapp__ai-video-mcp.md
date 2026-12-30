@@ -1,6 +1,6 @@
 # aituberapp/ai-video-mcp
 
-⭐ 10 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/aituberapp/ai-video-mcp) · [官网](https://aituber.app/mcp) · 组织维护
+⭐ 10 · TypeScript · 推送 2026-12-29 · [GitHub](https://github.com/aituberapp/ai-video-mcp) · [官网](https://aituber.app/mcp) · 组织维护
 
 **AITuber 的远程 MCP 服务器：让 AI 助手生成并发布短视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aituberapp/ai-video-mcp 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-25 10 → 2026-12-29 10（+0）
+2026-12-25 10 → 2026-12-30 10（+0）
 
 
 ---

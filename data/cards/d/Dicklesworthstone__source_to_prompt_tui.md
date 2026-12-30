@@ -1,6 +1,6 @@
 # Dicklesworthstone/source_to_prompt_tui
 
-⭐ 24 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Dicklesworthstone/source_to_prompt_tui) · 个人维护
+⭐ 24 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/Dicklesworthstone/source_to_prompt_tui) · 个人维护
 
 **终端 TUI：把源码文件组合成 LLM 可用的结构化提示词**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Dicklesworthstone/source_to_prompt_tui 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-30 23 → 2026-12-29 24（+1）
+2026-12-01 23 → 2026-12-30 24（+1）
 
 
 ---

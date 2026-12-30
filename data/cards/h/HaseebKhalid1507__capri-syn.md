@@ -1,6 +1,6 @@
 # HaseebKhalid1507/capri-syn
 
-⭐ 45 · Rust · MIT · 推送 2026-11-25 · [GitHub](https://github.com/HaseebKhalid1507/capri-syn) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 Edgerunners 的 Capri 做成桌面宠物，接 agent 会话陪你干活**
 
@@ -11,7 +11,7 @@ Rust + GPUI 编写的桌面伴侣应用，角色为《赛博朋克：边缘行�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

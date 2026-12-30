@@ -1,6 +1,6 @@
 # qdrant/bm42_eval
 
-⭐ 75 · Python · 推送 2026-06-23 · [GitHub](https://github.com/qdrant/bm42_eval) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **BM42 稀疏索引与 BM25 的检索评测基准代码**
 

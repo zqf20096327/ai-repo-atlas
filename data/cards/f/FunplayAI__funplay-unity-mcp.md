@@ -1,6 +1,6 @@
 # FunplayAI/funplay-unity-mcp
 
-⭐ 339 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/FunplayAI/funplay-unity-mcp) · 组织维护 · 中文 README
+⭐ 338 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/FunplayAI/funplay-unity-mcp) · 组织维护 · 中文 README
 
 **让 AI 助手直接操作 Unity Editor 的 MCP 服务器**
 
@@ -46,12 +46,12 @@ Unity Editor 的 MCP 服务器（Unity Package Manager 包），通过 execute_c
 ```mermaid
 xychart-beta
     title "FunplayAI/funplay-unity-mcp 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-19", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-19", "2026-12-25", "2026-12-30"]
     y-axis "stars" 336 --> 342
-    line [337, 338, 339, 340, 341, 339, 338, 339, 339]
+    line [337, 338, 339, 340, 341, 339, 338, 339, 338]
 ```
 
-2026-11-30 337 → 2026-12-29 339（+2）
+2026-12-01 337 → 2026-12-30 338（+1）
 
 
 ---

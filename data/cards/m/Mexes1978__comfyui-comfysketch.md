@@ -1,6 +1,6 @@
 # Mexes1978/comfyui-comfysketch
 
-⭐ 127 · JavaScript · MIT · 推送 2026-03-13 · [GitHub](https://github.com/Mexes1978/comfyui-comfysketch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 的绘图/草稿画板节点，供手绘输入图像**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点：在 ComfyUI 内提供全屏绘图编辑器，支持 8 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

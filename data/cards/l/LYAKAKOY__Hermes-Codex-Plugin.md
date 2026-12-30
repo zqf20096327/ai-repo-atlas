@@ -1,6 +1,6 @@
 # LYAKAKOY/Hermes-Codex-Plugin
 
-⭐ 20 · Python · 推送 2026-06-05 · [GitHub](https://github.com/LYAKAKOY/Hermes-Codex-Plugin) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 Codex 开发者的本地记忆与技能演化插件**
 

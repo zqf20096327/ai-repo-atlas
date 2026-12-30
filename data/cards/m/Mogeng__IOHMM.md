@@ -1,6 +1,6 @@
 # Mogeng/IOHMM
 
-⭐ 180 · Python · BSD-3-Clause · 推送 2026-05-23 · [GitHub](https://github.com/Mogeng/IOHMM) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Python 的输入-输出隐马尔可夫模型（IOHMM）实现包**
 
@@ -11,7 +11,7 @@ Python 包，实现输入-输出隐马尔可夫模型：在标准 HMM 基础上�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # cran-task-views/ModelDeployment
 
-⭐ 20 · 推送 2026-04-24 · [GitHub](https://github.com/cran-task-views/ModelDeployment) · [官网](https://CRAN.R-project.org/view=ModelDeployment) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 模型部署的 CRAN 任务视图：包清单与维护信息**
 

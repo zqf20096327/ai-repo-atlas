@@ -1,6 +1,6 @@
 # c1660181647-hash/freecode2api
 
-⭐ 12 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/c1660181647-hash/freecode2api) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/c1660181647-hash/freecode2api) · 个人维护 · 中文 README
 
 **把 freecode.sh 转成 OpenAI 兼容 API 的多账号 Cookie 网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "c1660181647-hash/freecode2api 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 13
-    line [4, 8, 12, 12]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 19
+    line [4, 8, 12, 18]
 ```
 
-2026-12-26 4 → 2026-12-29 12（+8）
+2026-12-26 4 → 2026-12-30 18（+14）
 
 
 ---

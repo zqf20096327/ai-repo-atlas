@@ -1,6 +1,6 @@
 # finos/jupyterlab_templates
 
-⭐ 413 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/finos/jupyterlab_templates) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **JupyterLab 笔记本模板扩展：从指定目录加载模板供选用**
 
@@ -11,7 +11,7 @@ FINOS 毕业项目，为 JupyterLab 提供笔记本模板功能的 server/lab �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

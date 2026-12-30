@@ -1,6 +1,6 @@
 # HorizonWind2004/reconstruction-alignment
 
-⭐ 421 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/HorizonWind2004/reconstruction-alignment) · [官网](https://reconstruction-alignment.github.io/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **统一多模态模型的自监督后训练方法与训练代码（ICLR 2026）**
 
@@ -11,7 +11,7 @@ RecA 是针对预训练统一多模态模型（UMMs）的自监督后训练方�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # vieval-dev/vieval
 
-⭐ 73 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/vieval-dev/vieval) · [官网](https://vieval.dev/en/) · 组织维护
+⭐ 74 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/vieval-dev/vieval) · [官网](https://vieval.dev/en/) · 组织维护
 
 **基于 Vitest 的 agent/模型评测框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vieval-dev/vieval 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 72 --> 74
-    line [73, 73]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 72 --> 75
+    line [73, 74]
 ```
 
-2026-11-30 73 → 2026-12-29 73（+0）
+2026-12-01 73 → 2026-12-30 74（+1）
 
 
 ---

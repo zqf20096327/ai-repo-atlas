@@ -1,6 +1,6 @@
 # NishanthSundaran/embodied_agent
 
-⭐ 17 · Python · 推送 2026-04-20 · [GitHub](https://github.com/NishanthSundaran/embodied_agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Claude 驱动的 UR3e 仿真机械臂自然语言抓放 agent**
 

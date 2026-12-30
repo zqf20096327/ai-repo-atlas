@@ -1,6 +1,6 @@
 # PierpaoloPernici/pi-basalt
 
-⭐ 6 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/PierpaoloPernici/pi-basalt) · 个人维护
+⭐ 8 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/PierpaoloPernici/pi-basalt) · 个人维护
 
 **让 Pi 编码代理接入并管理 Basalt 服务器模型目录的扩展**
 
@@ -47,12 +47,12 @@ pi-basalt 是 Pi 编码代理的扩展包，将 Pi 连接到本地或远程 Basa
 ```mermaid
 xychart-beta
     title "PierpaoloPernici/pi-basalt 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
 ```
 
-2026-12-28 6 → 2026-12-29 6（+0）
+2026-12-28 6 → 2026-12-30 8（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Temavrix/JARVIS
 
-⭐ 79 · Python · AGPL-3.0 · 推送 2026-01-02 · [GitHub](https://github.com/Temavrix/JARVIS) · [官网](https://temavrix.github.io/epicalable.html) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **带 GUI 的桌面聊天机器人，提供天气、新闻、股票、Wiki 等回答**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

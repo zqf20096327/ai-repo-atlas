@@ -1,6 +1,6 @@
 # yiwenlu66/PiloTY
 
-⭐ 44 · Python · NOASSERTION · 推送 2026-04-23 · [GitHub](https://github.com/yiwenlu66/PiloTY) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI agent 提供持久交互式终端的 MCP 服务器**
 
@@ -11,7 +11,7 @@ PiloTY 是一个 MCP server，通过 stdio 由 MCP 客户端启动，为 agent �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

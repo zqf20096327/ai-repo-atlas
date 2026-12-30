@@ -1,6 +1,6 @@
 # SamurAIGPT/ai-knowledge-base
 
-⭐ 20 · JavaScript · 推送 2026-07-27 · [GitHub](https://github.com/SamurAIGPT/ai-knowledge-base) · [官网](https://muapi.ai?utm_source=github&utm_medium=about&utm_campaign=ai-knowledge-base) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管知识库 RAG 聊天机器人构建平台（Next.js SaaS）**
 

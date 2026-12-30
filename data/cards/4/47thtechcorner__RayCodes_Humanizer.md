@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_Humanizer
 
-⭐ 11 · Python · 推送 2026-09-15 · [GitHub](https://github.com/47thtechcorner/RayCodes_Humanizer) · [官网](https://youtu.be/A5Z7XJpZLWI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地运行的人工智能文本人性化处理 skill：将 AI 生成的技术文档改写为开发者博客文体**
 

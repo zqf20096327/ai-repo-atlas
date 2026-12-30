@@ -1,6 +1,6 @@
 # xw-hu/Unveiling-Deep-Shadows
 
-⭐ 111 · Python · 推送 2026-02-27 · [GitHub](https://github.com/xw-hu/Unveiling-Deep-Shadows) · [官网](https://arxiv.org/abs/2409.02108v3) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **图像/视频阴影检测、去除与生成的综述与基准仓库**
 

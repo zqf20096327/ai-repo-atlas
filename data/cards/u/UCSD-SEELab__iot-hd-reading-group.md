@@ -1,6 +1,6 @@
 # UCSD-SEELab/iot-hd-reading-group
 
-⭐ 38 · 推送 2026-09-28 · [GitHub](https://github.com/UCSD-SEELab/iot-hd-reading-group) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **SEELab 的 IoT/超维计算/ML 论文阅读跟踪清单**
 

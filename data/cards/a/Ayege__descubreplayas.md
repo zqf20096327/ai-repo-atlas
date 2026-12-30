@@ -1,6 +1,6 @@
 # Ayege/descubreplayas
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Ayege/descubreplayas) · [官网](https://descubreplayas.com.do/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向多米尼加海岸的马尾藻卫星监测与漂移预警系统**
 
@@ -11,7 +11,7 @@ POC 级预警系统：从 Sentinel-2 影像检测漂浮马尾藻，用 NOAA/USF 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

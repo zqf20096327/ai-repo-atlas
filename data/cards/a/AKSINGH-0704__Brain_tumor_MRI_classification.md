@@ -1,6 +1,6 @@
 # AKSINGH-0704/Brain_tumor_MRI_classification
 
-⭐ 17 · Jupyter Notebook · 推送 2026-05-18 · [GitHub](https://github.com/AKSINGH-0704/Brain_tumor_MRI_classification) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **脑瘤 MRI 四分类的 CNN vs ResNet50 对比实验管线**
 

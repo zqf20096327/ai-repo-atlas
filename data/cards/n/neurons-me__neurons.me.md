@@ -1,6 +1,6 @@
 # neurons-me/neurons.me
 
-⭐ 64 · HTML · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/neurons-me/neurons.me) · [官网](https://neurons.me) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **主权身份与联邦计算平台：跨设备语义解析**
 
@@ -11,7 +11,7 @@ neurons.me 自述为主权身份与联邦计算平台，协调跨设备、跨域
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

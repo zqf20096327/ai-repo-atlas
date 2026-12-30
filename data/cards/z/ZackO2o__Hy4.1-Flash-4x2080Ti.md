@@ -1,6 +1,6 @@
 # ZackO2o/Hy4.1-Flash-4x2080Ti
 
-⭐ 29 · C++ · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/ZackO2o/Hy4.1-Flash-4x2080Ti) · 个人维护 · 中文 README
+⭐ 55 · C++ · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/ZackO2o/Hy4.1-Flash-4x2080Ti) · 个人维护 · 中文 README
 
 **在 4×2080Ti 上运行 Hunyuan 63.5B MoE 的 C++/CUDA 推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZackO2o/Hy4.1-Flash-4x2080Ti 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 27 --> 57
+    line [29, 55]
 ```
 
-2026-12-28 29 → 2026-12-29 29（+0）
+2026-12-28 29 → 2026-12-30 55（+26）
 
 
 ---

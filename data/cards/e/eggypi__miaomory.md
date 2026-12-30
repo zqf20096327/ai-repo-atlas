@@ -1,6 +1,6 @@
 # eggypi/miaomory
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/eggypi/miaomory) · [官网](https://eggypi.github.io/miaomory/) · 个人维护 · 中文 README
+⭐ 6 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/eggypi/miaomory) · [官网](https://eggypi.github.io/miaomory/) · 个人维护 · 中文 README
 
 **给 Codex 和 Claude Code 用的本地长期记忆插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eggypi/miaomory 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-30"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-02 3 → 2026-12-29 5（+2）
+2026-12-02 3 → 2026-12-30 6（+3）
 
 
 ---

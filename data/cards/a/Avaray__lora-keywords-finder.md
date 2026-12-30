@@ -1,6 +1,6 @@
 # Avaray/lora-keywords-finder
 
-⭐ 24 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Avaray/lora-keywords-finder) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ForgeUI/A1111 扩展：查询 CivitAI API 查找本地 LoRA 的触发词**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

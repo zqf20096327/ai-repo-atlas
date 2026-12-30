@@ -1,6 +1,6 @@
 # sciencemj/dotori
 
-⭐ 3 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/sciencemj/dotori) · [官网](https://huggingface.co/sciencemj/Qwen4-35B-A3B-4bit-on-ssd) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sciencemj/dotori) · [官网](https://huggingface.co/sciencemj/Qwen4-35B-A3B-4bit-on-ssd) · 个人维护
 
 **在 Apple Silicon Mac 上以约 7.2 GB 内存本地运行大模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sciencemj/dotori 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2026-12-29 3（+0）
+2026-12-28 3 → 2026-12-30 3（+0）
 
 
 ---

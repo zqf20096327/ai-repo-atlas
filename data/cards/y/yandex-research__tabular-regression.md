@@ -1,6 +1,6 @@
 # yandex-research/tabular-regression
 
-⭐ 28 · Python · 推送 2026-10-07 · [GitHub](https://github.com/yandex-research/tabular-regression) · [官网](https://arxiv.org/abs/2610.13909) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **表格深度回归论文代码：18 种回归目标与早停研究复现**
 

@@ -1,6 +1,6 @@
 # ATOMScience-org/AMPL
 
-⭐ 150 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ATOMScience-org/AMPL) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向药物研发者的分子性质预测建模流水线**
 
@@ -11,7 +11,7 @@ AMPL 是 ATOM 联盟开发的开源模块化流水线，覆盖数据整理、分
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

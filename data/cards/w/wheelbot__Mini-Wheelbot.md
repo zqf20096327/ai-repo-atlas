@@ -1,6 +1,6 @@
 # wheelbot/Mini-Wheelbot
 
-⭐ 51 · C · 推送 2026-12-09 · [GitHub](https://github.com/wheelbot/Mini-Wheelbot) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向学习型控制研究的平衡轮式独轮机器人试验台**
 

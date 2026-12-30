@@ -1,6 +1,6 @@
 # GreenCoreFast/gpt-researcher
 
-⭐ 441 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/GreenCoreFast/gpt-researcher) · [官网](https://greencorefast.github.io/gpt-researcher/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向分析人员的 Windows 桌面工具：多步网页检索并生成带引证报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

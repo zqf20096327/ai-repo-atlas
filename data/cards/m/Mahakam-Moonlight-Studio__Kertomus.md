@@ -1,6 +1,6 @@
 # Mahakam-Moonlight-Studio/Kertomus
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Mahakam-Moonlight-Studio/Kertomus) · [官网](https://mahakam-moonlight-studio.github.io/Kertomus/) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Mahakam-Moonlight-Studio/Kertomus) · [官网](https://mahakam-moonlight-studio.github.io/Kertomus/) · 组织维护
 
 **本地优先的 AI 写作工作室：聊天、故事圣经与 AI 改稿可回溯**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Mahakam-Moonlight-Studio/Kertomus 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-12-26 12 → 2026-12-29 13（+1）
+2026-12-26 12 → 2026-12-30 14（+2）
 
 
 ---

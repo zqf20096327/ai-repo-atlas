@@ -1,6 +1,6 @@
 # atomicmilkshake/llama-cpp-turboquant
 
-⭐ 60 · C++ · MIT · 推送 2026-07-02 · [GitHub](https://github.com/atomicmilkshake/llama-cpp-turboquant) · [官网](https://huggingface.co/atomicmilkshake/llama-cpp-turboquant-binaries) · 个人维护
+⭐ 61 · C++ · MIT · 推送 2026-07-02 · [GitHub](https://github.com/atomicmilkshake/llama-cpp-turboquant) · [官网](https://huggingface.co/atomicmilkshake/llama-cpp-turboquant-binaries) · 个人维护
 
 **llama.cpp fork：TurboQuant 低比特量化 + TriAttention KV 缓存剪枝**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "atomicmilkshake/llama-cpp-turboquant 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 58 --> 61
-    line [59, 60, 60]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 58 --> 62
+    line [59, 60, 61]
 ```
 
-2026-11-30 59 → 2026-12-29 60（+1）
+2026-12-01 59 → 2026-12-30 61（+2）
 
 
 ---

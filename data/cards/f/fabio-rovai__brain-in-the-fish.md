@@ -1,6 +1,6 @@
 # fabio-rovai/brain-in-the-fish
 
-⭐ 105 · Rust · MIT · 推送 2026-08-11 · [GitHub](https://github.com/fabio-rovai/brain-in-the-fish) · 个人维护
+⭐ 106 · Rust · MIT · 推送 2026-08-11 · [GitHub](https://github.com/fabio-rovai/brain-in-the-fish) · 个人维护
 
 **文档评分与声明核验工具：LLM 评分 + 本体证据校验**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fabio-rovai/brain-in-the-fish 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 101 --> 106
-    line [102, 103, 105, 105]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-22", "2026-12-30"]
+    y-axis "stars" 101 --> 107
+    line [102, 103, 105, 106]
 ```
 
-2026-11-30 102 → 2026-12-29 105（+3）
+2026-12-01 102 → 2026-12-30 106（+4）
 
 
 ---

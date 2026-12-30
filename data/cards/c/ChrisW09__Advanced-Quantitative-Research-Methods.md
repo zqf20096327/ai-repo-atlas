@@ -1,6 +1,6 @@
 # ChrisW09/Advanced-Quantitative-Research-Methods
 
-⭐ 19 · Jupyter Notebook · 推送 2026-12-25 · [GitHub](https://github.com/ChrisW09/Advanced-Quantitative-Research-Methods) · [官网](https://chrisw09.github.io/Advanced-Quantitative-Research-Methods/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 ISLP 教材的大学统计学习课程全套教学材料**
 

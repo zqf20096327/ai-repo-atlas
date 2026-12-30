@@ -1,6 +1,6 @@
 # aerdem4/lofo-importance
 
-⭐ 872 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aerdem4/lofo-importance) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **机器学习特征重要性计算库：留一特征法评估各特征贡献**
 
@@ -11,7 +11,7 @@ LOFO Importance 通过逐个移除特征、重训模型并在验证集上评估�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

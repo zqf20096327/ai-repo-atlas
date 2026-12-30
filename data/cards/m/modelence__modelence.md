@@ -1,6 +1,6 @@
 # modelence/modelence
 
-⭐ 440 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/modelence/modelence) · [官网](https://modelence.com) · 组织维护
+⭐ 439 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/modelence/modelence) · [官网](https://modelence.com) · 组织维护
 
 **托管 AWS 云平台：用编码代理部署应用并内置数据库与监控**
 
@@ -45,12 +45,12 @@ Modelence 提供托管 AWS 云服务，用户通过编码代理（Claude Code、
 ```mermaid
 xychart-beta
     title "modelence/modelence 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-28", "2026-12-30"]
     y-axis "stars" 436 --> 441
-    line [437, 438, 437, 438, 439, 440, 440]
+    line [437, 438, 437, 438, 439, 440, 439]
 ```
 
-2026-11-30 437 → 2026-12-29 440（+3）
+2026-12-01 437 → 2026-12-30 439（+2）
 
 
 ---

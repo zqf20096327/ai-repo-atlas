@@ -1,6 +1,6 @@
 # AbdoKnbGit/tau
 
-⭐ 436 · TypeScript · 推送 2026-12-26 · [GitHub](https://github.com/AbdoKnbGit/tau) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **终端编码 agent 工具：内置 30 家模型接入与完整 agent 循环**
 

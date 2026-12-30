@@ -1,6 +1,6 @@
 # dom96/KillSwitch
 
-⭐ 197 · Rust · AGPL-3.0 · 推送 2026-09-20 · [GitHub](https://github.com/dom96/KillSwitch) · [官网](https://killswitch-lang.org) · 个人维护
+⭐ 197 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/dom96/KillSwitch) · [官网](https://killswitch-lang.org) · 个人维护
 
 **专为让 LLM 无法生成/修改代码而设计的深奥编程语言**
 
@@ -46,12 +46,12 @@ KillSwitch 是一门深奥编程语言（esolang），设计目标是使 LLM 难
 ```mermaid
 xychart-beta
     title "dom96/KillSwitch 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-10", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-10", "2026-12-24", "2026-12-30"]
     y-axis "stars" 195 --> 199
     line [196, 197, 198, 197, 197]
 ```
 
-2026-11-30 196 → 2026-12-29 197（+1）
+2026-12-01 196 → 2026-12-30 197（+1）
 
 
 ---

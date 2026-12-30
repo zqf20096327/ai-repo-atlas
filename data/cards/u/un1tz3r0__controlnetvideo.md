@@ -1,6 +1,6 @@
 # un1tz3r0/controlnetvideo
 
-⭐ 82 · Python · 推送 2026-06-09 · [GitHub](https://github.com/un1tz3r0/controlnetvideo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **命令行工具：用 Stable Diffusion 重绘视频并保持帧间一致**
 

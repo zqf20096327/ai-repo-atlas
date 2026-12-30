@@ -1,6 +1,6 @@
 # vercel-labs/ai-facts
 
-⭐ 171 · TypeScript · 推送 2026-04-25 · [GitHub](https://github.com/vercel-labs/ai-facts) · [官网](https://ai-facts.vercel.app) · 组织维护
+⭐ 172 · TypeScript · 推送 2026-04-25 · [GitHub](https://github.com/vercel-labs/ai-facts) · [官网](https://ai-facts.vercel.app) · 组织维护
 
 **实时核验口语陈述真伪的 Next.js 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vercel-labs/ai-facts 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 169 --> 172
-    line [170, 171, 170, 171, 171]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 169 --> 173
+    line [170, 171, 170, 171, 172]
 ```
 
-2026-11-30 170 → 2026-12-29 171（+1）
+2026-12-01 170 → 2026-12-30 172（+2）
 
 
 ---

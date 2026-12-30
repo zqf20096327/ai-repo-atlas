@@ -1,6 +1,6 @@
 # aunysillyme-dev/shared-agent-memory
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/aunysillyme-dev/shared-agent-memory) · [官网](https://aunysillyme.dev/projects/shared-agent-memory/) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/aunysillyme-dev/shared-agent-memory) · [官网](https://aunysillyme.dev/projects/shared-agent-memory/) · 个人维护
 
 **为 AI 编码代理提供跨工具共享本地记忆的收集与检索工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aunysillyme-dev/shared-agent-memory 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-28", "2026-12-30"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
 ```
 
-2026-12-28 5 → 2026-12-29 5（+0）
+2026-12-28 5 → 2026-12-30 7（+2）
 
 
 ---

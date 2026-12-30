@@ -1,6 +1,6 @@
 # supervc-stack/VectorChord
 
-⭐ 1,861 · Rust · NOASSERTION · 推送 2026-08-06 · [GitHub](https://github.com/supervc-stack/VectorChord) · [官网](https://docs.vectorchord.ai/vectorchord/getting-started/overview.html) · 组织维护
+⭐ 1,862 · Rust · NOASSERTION · 推送 2026-08-06 · [GitHub](https://github.com/supervc-stack/VectorChord) · [官网](https://docs.vectorchord.ai/vectorchord/getting-started/overview.html) · 组织维护
 
 **PostgreSQL 向量检索扩展，支持十亿级向量的低成本存储与搜索**
 
@@ -45,12 +45,12 @@ TensorChord 维护的 PostgreSQL 扩展（vchord），是 pgvecto.rs 的后继�
 ```mermaid
 xychart-beta
     title "supervc-stack/VectorChord 星数(近 13 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 1847 --> 1862
-    line [1849, 1850, 1851, 1849, 1848, 1849, 1851, 1853, 1854, 1857, 1860, 1861, 1861]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 1847 --> 1863
+    line [1849, 1850, 1851, 1849, 1848, 1849, 1851, 1853, 1854, 1857, 1860, 1861, 1862]
 ```
 
-2026-11-30 1,849 → 2026-12-29 1,861（+12）
+2026-12-01 1,849 → 2026-12-30 1,862（+13）
 
 
 ---

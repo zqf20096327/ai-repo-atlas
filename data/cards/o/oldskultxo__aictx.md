@@ -1,6 +1,6 @@
 # oldskultxo/aictx
 
-⭐ 58 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/oldskultxo/aictx) · [官网](https://aictx.org) · 个人维护
+⭐ 63 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/oldskultxo/aictx) · [官网](https://aictx.org) · 个人维护
 
 **给 AI 编码代理做任务协调与决策共享的本地 CLI**
 
@@ -45,12 +45,12 @@ AICTX 是面向多 AI 编码代理并行的协调层：通过文件预留（team
 ```mermaid
 xychart-beta
     title "oldskultxo/aictx 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 57 --> 60
-    line [59, 58, 58]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 57 --> 64
+    line [59, 58, 63]
 ```
 
-2026-11-30 59 → 2026-12-29 58（-1）
+2026-12-01 59 → 2026-12-30 63（+4）
 
 
 ---

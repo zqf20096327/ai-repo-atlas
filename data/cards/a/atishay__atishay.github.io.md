@@ -1,6 +1,6 @@
 # atishay/atishay.github.io
 
-⭐ 20 · HTML · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/atishay/atishay.github.io) · [官网](http://atishay.me) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人网站源码：基于 Hugo 的静态站点**
 
@@ -11,7 +11,7 @@ Atishay Jain 的个人网站（atishay.me）源码，使用 Hugo、HTML 和 CSS 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # wildminder/AI-windows-whl
 
-⭐ 892 · 推送 2026-12-20 · [GitHub](https://github.com/wildminder/AI-windows-whl) · [官网](https://wildminder.github.io/AI-windows-whl/) · 个人维护
+⭐ 893 · 推送 2026-12-20 · [GitHub](https://github.com/wildminder/AI-windows-whl) · [官网](https://wildminder.github.io/AI-windows-whl/) · 个人维护
 
 **为 Windows 用户提供难以安装的 AI/ML 库预编译 whl 集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wildminder/AI-windows-whl 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-21", "2026-12-30"]
     y-axis "stars" 889 --> 894
-    line [890, 891, 892, 893, 892, 892]
+    line [890, 891, 892, 893, 892, 893]
 ```
 
-2026-11-30 890 → 2026-12-29 892（+2）
+2026-12-01 890 → 2026-12-30 893（+3）
 
 
 ---

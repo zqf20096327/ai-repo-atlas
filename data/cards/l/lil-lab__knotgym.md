@@ -1,6 +1,6 @@
 # lil-lab/knotgym
 
-⭐ 20 · Python · 推送 2026-06-09 · [GitHub](https://github.com/lil-lab/knotgym) · [官网](https://lil-lab.github.io/knotgym/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **视觉空间推理（打结）研究的极简强化学习环境**
 

@@ -1,6 +1,6 @@
 # Zhayr1/BitMamba-2
 
-⭐ 29 · Python · MIT · 推送 2026-02-04 · [GitHub](https://github.com/Zhayr1/BitMamba-2) · [官网](https://zenodo.org/records/18394665) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Zhayr1/BitMamba-2) · [官网](https://zenodo.org/records/18394665) · 个人维护
 
 **1.58-bit Mamba-2 状态空间模型的 JAX 预训练代码与模型**
 
@@ -45,12 +45,12 @@ BitMamba-2 的官方实现：将 BitNet 1.58-bit 三值量化集成进 Mamba-2 �
 ```mermaid
 xychart-beta
     title "Zhayr1/BitMamba-2 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-30"]
     y-axis "stars" 25 --> 30
     line [26, 27, 28, 29, 29]
 ```
 
-2026-11-30 26 → 2026-12-29 29（+3）
+2026-12-01 26 → 2026-12-30 29（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # CASE-Lab-UMD/LLM-Drop
 
-⭐ 194 · Python · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/CASE-Lab-UMD/LLM-Drop) · [官网](https://openreview.net/forum?id=1I7PCbOPfe) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Transformer 层删除压缩框架：统一删层提速省显存**
 
@@ -11,7 +11,7 @@ TMLR 2026 论文的官方实现，面向 LLM 研究者与模型压缩使用者�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

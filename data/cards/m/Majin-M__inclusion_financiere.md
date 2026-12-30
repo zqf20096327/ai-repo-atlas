@@ -1,6 +1,6 @@
 # Majin-M/inclusion_financiere
 
-⭐ 13 · Jupyter Notebook · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Majin-M/inclusion_financiere) · [官网](https://portfolio-data-lovat.vercel.app/projets/inclusion-financiere/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **预测个人是否拥有银行账户的机器学习应用与数据管道**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

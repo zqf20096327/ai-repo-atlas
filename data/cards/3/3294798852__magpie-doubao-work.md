@@ -1,6 +1,6 @@
 # 3294798852/magpie-doubao-work
 
-⭐ 8 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/3294798852/magpie-doubao-work) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 Magpie 提供豆包工作供应商接入的插件**
 
@@ -11,7 +11,7 @@ magpie-doubao-work 是 Magpie 的供应商插件，提供 doubaowork 供应商�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # yiaany/Mekka
 
-⭐ 22 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/yiaany/Mekka) · 个人维护
+⭐ 22 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/yiaany/Mekka) · 个人维护
 
 **面向人与 AI agent 的 SQLite/libSQL 后端（Baas）实验项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yiaany/Mekka 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
     y-axis "stars" 21 --> 24
     line [23, 22, 22]
 ```
 
-2026-11-30 23 → 2026-12-29 22（-1）
+2026-12-01 23 → 2026-12-30 22（-1）
 
 
 ---

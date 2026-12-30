@@ -1,6 +1,6 @@
 # Luisliuu/DeepSnooker
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Luisliuu/DeepSnooker) · [官网](https://direct.deepsnookerstudio.com/) · 个人维护 · 中文 README
 
 **面向斯诺克爱好者的 3D 模拟器：人机对战、训练与复盘**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Luisliuu/DeepSnooker 星数(近 4 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 6 --> 12
-    line [7, 10, 11, 10]
+    title "Luisliuu/DeepSnooker 星数(近 5 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 2 --> 12
+    line [7, 10, 11, 10, 3]
 ```
 
-2026-12-23 7 → 2026-12-26 10（+3）
+2026-12-23 7 → 2026-12-30 3（-4）
 
 
 ---

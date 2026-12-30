@@ -1,6 +1,6 @@
 # Devfusion009/yolov8-multiple-vehicle-detection
 
-⭐ 34 · Python · 推送 2026-07-10 · [GitHub](https://github.com/Devfusion009/yolov8-multiple-vehicle-detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 YOLOv8 的视频车辆检测与桥梁载荷控制演示**
 

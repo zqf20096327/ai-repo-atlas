@@ -1,6 +1,6 @@
 # sero-labs/sero
 
-⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/sero-labs/sero) · [官网](https://sero-ai.dev/) · 组织维护
+⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/sero-labs/sero) · [官网](https://sero-ai.dev/) · 组织维护
 
 **给开发者的本地优先 AI agent 桌面工作台**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "sero-labs/sero 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-30 30（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Tverous/pytorch-notebook
 
-⭐ 110 · Dockerfile · 推送 2026-10-17 · [GitHub](https://github.com/Tverous/pytorch-notebook) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **内置 Jupyter、PyTorch 与 CUDA 支持的 Docker 镜像**
 

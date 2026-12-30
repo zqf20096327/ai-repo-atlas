@@ -1,6 +1,6 @@
 # google-deepmind/deepmind-research
 
-⭐ 15,404 · Jupyter Notebook · Apache-2.0 · 推送 2026-06-17 · [GitHub](https://github.com/google-deepmind/deepmind-research) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为科研人员提供 DeepMind 论文的配套开源代码与环境**
 
@@ -11,7 +11,7 @@ DeepMind 官方研究仓库，收录其发表论文的实现与示例代码，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

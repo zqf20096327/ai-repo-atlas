@@ -1,6 +1,6 @@
 # egeominotti/bunqueue
 
-⭐ 605 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/egeominotti/bunqueue) · [官网](https://bunqueue.dev) · 个人维护
+⭐ 606 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/egeominotti/bunqueue) · [官网](https://bunqueue.dev) · 个人维护
 
 **面向后台任务与 AI/GPU 工作负载的任务队列与工作流引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "egeominotti/bunqueue 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-18", "2026-12-20", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 601 --> 606
-    line [602, 603, 602, 603, 604, 605, 605]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-18", "2026-12-20", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 601 --> 607
+    line [602, 603, 602, 603, 604, 605, 606]
 ```
 
-2026-11-30 602 → 2026-12-29 605（+3）
+2026-12-01 602 → 2026-12-30 606（+4）
 
 
 ---

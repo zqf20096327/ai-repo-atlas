@@ -1,6 +1,6 @@
 # justinkay/coda
 
-⭐ 19 · Python · 推送 2026-11-16 · [GitHub](https://github.com/justinkay/coda) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向科研的主动模型选择方法 CODA 的官方实现**
 

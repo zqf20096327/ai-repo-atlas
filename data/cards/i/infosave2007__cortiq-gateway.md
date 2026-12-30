@@ -1,6 +1,6 @@
 # infosave2007/cortiq-gateway
 
-⭐ 11 · Rust · NOASSERTION · 推送 2026-08-21 · [GitHub](https://github.com/infosave2007/cortiq-gateway) · [官网](https://api.allaigate.com/) · 个人维护 · 中文 README
+⭐ 12 · Rust · NOASSERTION · 推送 2026-08-21 · [GitHub](https://github.com/infosave2007/cortiq-gateway) · [官网](https://api.allaigate.com/) · 个人维护 · 中文 README
 
 **面向开发者的统一 LLM 网关：一个端点自动路由多个模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "infosave2007/cortiq-gateway 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-30"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-30 12（+2）
 
 
 ---

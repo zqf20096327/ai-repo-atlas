@@ -1,6 +1,6 @@
 # OpenCowAI/opencow
 
-⭐ 396 · TypeScript · Apache-2.0 · 推送 2026-05-11 · [GitHub](https://github.com/OpenCowAI/opencow) · [官网](https://opencow.ai) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **任务驱动自主 AI 智能体平台：一任务一智能体并行交付**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

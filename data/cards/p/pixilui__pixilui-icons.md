@@ -1,6 +1,6 @@
 # pixilui/pixilui-icons
 
-⭐ 33 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pixilui/pixilui-icons) · [官网](https://icons.pixilui.com) · 组织维护
+⭐ 34 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pixilui/pixilui-icons) · [官网](https://icons.pixilui.com) · 组织维护
 
 **面向 AI 产品的 1,490 个 CSS 动画图标库**
 
@@ -46,12 +46,12 @@ PixilUI 发布的 MIT 许可动画图标集，共 1,490 个，面向 AI 产品�
 ```mermaid
 xychart-beta
     title "pixilui/pixilui-icons 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 8 --> 35
-    line [10, 24, 30, 32, 33, 33]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 8 --> 36
+    line [10, 24, 30, 32, 33, 34]
 ```
 
-2026-12-24 10 → 2026-12-29 33（+23）
+2026-12-24 10 → 2026-12-30 34（+24）
 
 
 ---

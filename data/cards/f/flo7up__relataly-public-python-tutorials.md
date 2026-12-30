@@ -1,6 +1,6 @@
 # flo7up/relataly-public-python-tutorials
 
-⭐ 164 · Jupyter Notebook · CC-BY-SA-4.0 · 推送 2026-08-24 · [GitHub](https://github.com/flo7up/relataly-public-python-tutorials) · [官网](https://www.relataly.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **机器学习/深度学习/生成式 AI 的实战 Python notebook 教程集**
 
@@ -11,7 +11,7 @@ Relataly.com 技术文章配套的 Jupyter notebook 集合，覆盖应用机器�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-SA-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

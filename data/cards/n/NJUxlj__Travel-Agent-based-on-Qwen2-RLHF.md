@@ -1,6 +1,6 @@
 # NJUxlj/Travel-Agent-based-on-Qwen2-RLHF
 
-⭐ 84 · Python · 推送 2026-07-06 · [GitHub](https://github.com/NJUxlj/Travel-Agent-based-on-Qwen2-RLHF) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于Qwen2.5微调+RLHF+RAG的旅游路径规划智能体项目**
 

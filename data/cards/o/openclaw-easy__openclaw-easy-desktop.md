@@ -1,6 +1,6 @@
 # openclaw-easy/openclaw-easy-desktop
 
-⭐ 32 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/openclaw-easy/openclaw-easy-desktop) · [官网](https://openclaw-easy.com) · 组织维护 · 中文 README
+⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/openclaw-easy/openclaw-easy-desktop) · [官网](https://openclaw-easy.com) · 组织维护 · 中文 README
 
 **给非技术用户的桌面 AI 助手：一键接入聊天应用**
 
@@ -47,12 +47,12 @@ OpenClaw 的桌面封装应用（Electron），把原本需要终端、配置文
 ```mermaid
 xychart-beta
     title "openclaw-easy/openclaw-easy-desktop 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-22", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 27 --> 33
-    line [28, 29, 30, 32, 32]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-22", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 27 --> 34
+    line [28, 29, 30, 32, 33]
 ```
 
-2026-11-30 28 → 2026-12-29 32（+4）
+2026-12-01 28 → 2026-12-30 33（+5）
 
 
 ---

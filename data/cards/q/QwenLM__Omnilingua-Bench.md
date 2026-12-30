@@ -1,6 +1,6 @@
 # QwenLM/Omnilingua-Bench
 
-⭐ 18 · Python · 推送 2026-10-28 · [GitHub](https://github.com/QwenLM/Omnilingua-Bench) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向多语言全模态模型的长音频评测基准数据集**
 

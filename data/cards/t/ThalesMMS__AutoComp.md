@@ -1,6 +1,6 @@
 # ThalesMMS/AutoComp
 
-⭐ 34 · Swift · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/ThalesMMS/AutoComp) · 个人维护
+⭐ 35 · Swift · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/ThalesMMS/AutoComp) · 个人维护
 
 **为 macOS 用户提供菜单栏文本自动补全建议**
 
@@ -46,12 +46,12 @@ AutoComp 是一款运行于 macOS 14+ Apple Silicon 的菜单栏应用，监测�
 ```mermaid
 xychart-beta
     title "ThalesMMS/AutoComp 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-06", "2026-12-29"]
-    y-axis "stars" 31 --> 35
-    line [32, 33, 34, 34]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-06", "2026-12-30"]
+    y-axis "stars" 31 --> 36
+    line [32, 33, 34, 35]
 ```
 
-2026-11-30 32 → 2026-12-29 34（+2）
+2026-12-01 32 → 2026-12-30 35（+3）
 
 
 ---

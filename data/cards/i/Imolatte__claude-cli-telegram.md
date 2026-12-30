@@ -1,6 +1,6 @@
 # Imolatte/claude-cli-telegram
 
-⭐ 37 · JavaScript · MIT · 推送 2026-09-25 · [GitHub](https://github.com/Imolatte/claude-cli-telegram) · [官网](https://github.com/Imolatte/tg-claude#readme) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 Mac/Linux 变成 Telegram 远程 Claude Code 终端的 bot**
 
@@ -11,7 +11,7 @@ Node.js 编写的 Telegram bot，在用户本机或服务器上启动真实的 C
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # foorgange/unet-me
 
-⭐ 10 · Python · 推送 2026-12-10 · [GitHub](https://github.com/foorgange/unet-me) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 Vaihingen 六类分割的 PyTorch U-Net 训练评估代码**
 

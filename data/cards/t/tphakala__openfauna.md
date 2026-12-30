@@ -1,6 +1,6 @@
 # tphakala/openfauna
 
-⭐ 10 · Go · CC-BY-SA-4.0 · 推送 2026-12-12 · [GitHub](https://github.com/tphakala/openfauna) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为生物声学模型提供物种元数据与多语言翻译字典**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-SA-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

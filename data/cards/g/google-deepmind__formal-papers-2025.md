@@ -1,6 +1,6 @@
 # google-deepmind/formal-papers-2025
 
-⭐ 13 · Lean · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/google-deepmind/formal-papers-2025) · [官网](https://google-deepmind.github.io/formal-papers/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向数学/计算机科学研究者的 Lean 4 论文形式化合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

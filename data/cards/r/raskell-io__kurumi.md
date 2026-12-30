@@ -1,6 +1,6 @@
 # raskell-io/kurumi
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/raskell-io/kurumi) · [官网](https://kurumi.raskell.io/) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/raskell-io/kurumi) · [官网](https://kurumi.raskell.io/) · 组织维护
 
 **本地优先 AI 笔记应用：Markdown 笔记+语音转录+AI 召回**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "raskell-io/kurumi 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-26 11 → 2026-12-29 11（+0）
+2026-12-26 11 → 2026-12-30 11（+0）
 
 
 ---

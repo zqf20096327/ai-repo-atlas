@@ -1,6 +1,6 @@
 # philfung/awesome-computer-use
 
-⭐ 25 · 推送 2026-12-24 · [GitHub](https://github.com/philfung/awesome-computer-use) · 个人维护
+⭐ 26 · 推送 2026-12-29 · [GitHub](https://github.com/philfung/awesome-computer-use) · 个人维护
 
 **LLM 自动化操作 GUI 的论文与框架资源清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "philfung/awesome-computer-use 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-30"]
+    y-axis "stars" 23 --> 27
+    line [24, 25, 26]
 ```
 
-2026-11-30 24 → 2026-12-29 25（+1）
+2026-12-01 24 → 2026-12-30 26（+2）
 
 
 ---

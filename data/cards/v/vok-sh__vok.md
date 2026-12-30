@@ -1,6 +1,6 @@
 # vok-sh/vok
 
-⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/vok-sh/vok) · [官网](https://vok.sh) · 组织维护
+⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/vok-sh/vok) · [官网](https://vok.sh) · 组织维护
 
 **零 Python 本地 LLM 与多模态推理引擎及自举 LLVM 编译器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vok-sh/vok 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 38 --> 42
-    line [39, 41, 41]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 38 --> 46
+    line [39, 41, 45]
 ```
 
-2026-12-21 39 → 2026-12-29 41（+2）
+2026-12-21 39 → 2026-12-30 45（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # Axect/Neural_Hamilton
 
-⭐ 14 · Python · MIT · 推送 2026-06-12 · [GitHub](https://github.com/Axect/Neural_Hamilton) · [官网](https://arxiv.org/abs/2410.20951) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **论文官方实现：用神经算子学习求解哈密顿力学方程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

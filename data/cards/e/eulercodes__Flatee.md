@@ -1,6 +1,6 @@
 # eulercodes/Flatee
 
-⭐ 6 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/eulercodes/Flatee) · [官网](https://eulercodes.github.io/Flatee/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/eulercodes/Flatee) · [官网](https://eulercodes.github.io/Flatee/) · 个人维护
 
 **把 3D 曲面展平为 3/4 边服装裁片的 Python 工具**
 
@@ -46,12 +46,12 @@ Flatee 读取 STL、OBJ、STEP 等网格模型，按曲率热图划分面板，�
 ```mermaid
 xychart-beta
     title "eulercodes/Flatee 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-28", "2026-12-30"]
     y-axis "stars" 3 --> 7
     line [4, 5, 6, 6]
 ```
 
-2026-12-21 4 → 2026-12-29 6（+2）
+2026-12-21 4 → 2026-12-30 6（+2）
 
 
 ---

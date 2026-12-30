@@ -1,6 +1,6 @@
 # sgl-project/mini-sglang
 
-⭐ 5,824 · Python · MIT · 推送 2026-05-17 · [GitHub](https://github.com/sgl-project/mini-sglang) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **SGLang 的紧凑实现：约 5000 行的 LLM 推理服务框架**
 
@@ -11,7 +11,7 @@ sgl-project 维护的 LLM 推理框架，是 SGLang 的精简实现（约 5,000 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

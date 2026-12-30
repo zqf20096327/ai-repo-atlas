@@ -1,6 +1,6 @@
 # ShuweiShao/IEBins
 
-⭐ 90 · Python · MIT · 推送 2026-03-24 · [GitHub](https://github.com/ShuweiShao/IEBins) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **单目深度估计模型 IEBins：迭代弹性分箱逐阶段优化深度搜索范围**
 
@@ -11,7 +11,7 @@ NeurIPS 2023 提出的分类-回归式单目深度估计方法：多阶段迭代
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

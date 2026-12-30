@@ -1,6 +1,6 @@
 # BoundlessWindMoon/wenet-hotword
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-05-21 · [GitHub](https://github.com/BoundlessWindMoon/wenet-hotword) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **WeNet C++ 运行时的热词偏置解码扩展，提升 ASR 热词召回**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

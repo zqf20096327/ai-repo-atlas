@@ -1,6 +1,6 @@
 # Heek1/prooffit
 
-⭐ 3 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Heek1/prooffit) · [官网](https://prooffit.onrender.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **对比简历与职位要求并逐条给出证据支撑匹配报告的工具**
 
@@ -11,7 +11,7 @@ ProofFit 读取 PDF 简历与职位描述，抽取 must-have/nice-to-have 要求
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

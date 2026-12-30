@@ -1,6 +1,6 @@
 # exodialabsxyz/exodus
 
-⭐ 18 · Python · MIT · 推送 2026-02-23 · [GitHub](https://github.com/exodialabsxyz/exodus) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-02-23 · [GitHub](https://github.com/exodialabsxyz/exodus) · 组织维护
 
 **面向渗透测试的轻量模块化多 agent 网络安全框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "exodialabsxyz/exodus 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-11-30 16 → 2026-12-29 18（+2）
+2026-12-01 16 → 2026-12-30 19（+3）
 
 
 ---

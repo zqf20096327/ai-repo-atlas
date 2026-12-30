@@ -1,6 +1,6 @@
 # SelfMemory/SelfMemory
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/SelfMemory/SelfMemory) · [官网](https://selfmemory.com) · 组织维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/SelfMemory/SelfMemory) · [官网](https://selfmemory.com) · 组织维护
 
 **为用户与 AI agent 提供跨模型记忆存储与检索的开源引擎**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "SelfMemory/SelfMemory 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 33 --> 36
+    line [34, 35]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-30 35（+1）
 
 
 ---

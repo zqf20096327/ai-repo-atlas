@@ -1,6 +1,6 @@
 # aravpanwar/dsmai
 
-⭐ 90 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/aravpanwar/dsmai) · [官网](https://dsmai.aravpanwar.com/) · 个人维护
+⭐ 91 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/aravpanwar/dsmai) · [官网](https://dsmai.aravpanwar.com/) · 个人维护
 
 **现代 AI 概念依赖结构的交互式分层学习地图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aravpanwar/dsmai 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-15", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 75 --> 91
-    line [76, 79, 83, 84, 85, 88, 90, 90]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-15", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 75 --> 92
+    line [76, 79, 83, 84, 85, 88, 90, 91]
 ```
 
-2026-11-30 76 → 2026-12-29 90（+14）
+2026-12-01 76 → 2026-12-30 91（+15）
 
 
 ---

@@ -1,6 +1,6 @@
 # PrithivirajDamodaran/FlashRank
 
-⭐ 1,019 · Python · Apache-2.0 · 推送 2026-07-11 · [GitHub](https://github.com/PrithivirajDamodaran/FlashRank) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为检索管线添加轻量重排序的 Python 库**
 
@@ -11,7 +11,7 @@ Python 库，在既有搜索与检索管线中对候选段落做重排序，再�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

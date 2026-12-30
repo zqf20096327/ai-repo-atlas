@@ -1,6 +1,6 @@
 # IvenKooLab/loci
 
-⭐ 88 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/IvenKooLab/loci) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给 AI 编码工具提供可溯源共享记忆的本地 MCP 服务器**
 
@@ -11,7 +11,7 @@ loci 为多个 AI 工具提供同一份本地知识库：混合检索（向量+B
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

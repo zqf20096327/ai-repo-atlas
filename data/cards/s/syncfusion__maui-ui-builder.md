@@ -1,6 +1,6 @@
 # syncfusion/maui-ui-builder
 
-⭐ 27 · JavaScript · 推送 2026-06-01 · [GitHub](https://github.com/syncfusion/maui-ui-builder) · [官网](https://www.syncfusion.com/explore/agentic-ui-builder/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 .NET MAUI 的 AI agent 技能：按需求生成 UI 组件代码**
 

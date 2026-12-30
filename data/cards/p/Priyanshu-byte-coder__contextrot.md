@@ -1,6 +1,6 @@
 # Priyanshu-byte-coder/contextrot
 
-⭐ 159 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/Priyanshu-byte-coder/contextrot) · [官网](https://priyanshu-byte-coder.github.io/contextrot/) · 个人维护
+⭐ 158 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/Priyanshu-byte-coder/contextrot) · [官网](https://priyanshu-byte-coder.github.io/contextrot/) · 个人维护
 
 **本地分析 coding agent 会话日志，检测上下文退化趋势**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Priyanshu-byte-coder/contextrot 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-27", "2026-12-30"]
     y-axis "stars" 156 --> 165
-    line [157, 161, 163, 164, 163, 162, 161, 160, 159, 159]
+    line [157, 161, 163, 164, 163, 162, 161, 160, 159, 158]
 ```
 
-2026-11-30 157 → 2026-12-29 159（+2）
+2026-12-01 157 → 2026-12-30 158（+1）
 
 
 ---

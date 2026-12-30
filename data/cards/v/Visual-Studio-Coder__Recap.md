@@ -46,12 +46,12 @@ Recap 是面向学生的 iOS/Android 应用：用户输入笔记、图片、URL�
 ```mermaid
 xychart-beta
     title "Visual-Studio-Coder/Recap 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-30 39（+0）
 
 
 ---

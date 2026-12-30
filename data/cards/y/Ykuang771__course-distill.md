@@ -1,6 +1,6 @@
 # Ykuang771/course-distill
 
-⭐ 5 · Python · 推送 2026-12-27 · [GitHub](https://github.com/Ykuang771/course-distill) · 个人维护 · 中文 README
+⭐ 6 · Python · 推送 2026-12-27 · [GitHub](https://github.com/Ykuang771/course-distill) · 个人维护 · 中文 README
 
 **给大学生：把课程录播/PPT 提取蒸馏成考纲复习材料**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ykuang771/course-distill 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-12-27 4 → 2026-12-29 5（+1）
+2026-12-27 4 → 2026-12-30 6（+2）
 
 
 ---

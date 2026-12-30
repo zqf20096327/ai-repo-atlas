@@ -1,6 +1,6 @@
 # rwjdk/agent-framework-samples
 
-⭐ 345 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rwjdk/agent-framework-samples) · [官网](https://youtube.com/playlist?list=PLhGl0l5La4sYXjYOBv7h9l7x6qNuW34Cx) · 个人维护
+⭐ 346 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rwjdk/agent-framework-samples) · [官网](https://youtube.com/playlist?list=PLhGl0l5La4sYXjYOBv7h9l7x6qNuW34Cx) · 个人维护
 
 **微软 Agent Framework 的 C# 示例代码集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "rwjdk/agent-framework-samples 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-24", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 340 --> 346
-    line [341, 342, 343, 344, 343, 344, 345, 345]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-24", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 340 --> 347
+    line [341, 342, 343, 344, 343, 344, 345, 346]
 ```
 
-2026-11-30 341 → 2026-12-29 345（+4）
+2026-12-01 341 → 2026-12-30 346（+5）
 
 
 ---

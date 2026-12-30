@@ -1,6 +1,6 @@
 # optuna/optunahub
 
-⭐ 67 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/optuna/optunahub) · [官网](https://hub.optuna.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **使用与发布 OptunaHub 优化算法包的 Python 客户端库**
 
@@ -11,7 +11,7 @@ OptunaHub 是基于 Optuna 的黑盒优化算法共享平台，本仓库为其�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

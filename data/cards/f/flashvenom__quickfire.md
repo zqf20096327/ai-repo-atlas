@@ -1,6 +1,6 @@
 # flashvenom/quickfire
 
-⭐ 48 · HTML · NOASSERTION · 推送 2026-09-24 · [GitHub](https://github.com/flashvenom/quickfire) · [官网](https://quickfireams.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向独立财产险经纪团队的保险代理管理系统（含 AI 功能）**
 
@@ -11,7 +11,7 @@ Quickfire 是面向独立 P&C 经纪人、批发商与代理团队的保险代�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

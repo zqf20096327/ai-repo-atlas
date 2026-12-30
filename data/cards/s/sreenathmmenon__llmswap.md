@@ -1,6 +1,6 @@
 # sreenathmmenon/llmswap
 
-⭐ 36 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sreenathmmenon/llmswap) · [官网](https://llmswap.org) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/sreenathmmenon/llmswap) · [官网](https://llmswap.org) · 个人维护
 
 **统一调用、切换与保护 15+ LLM 提供商的 Python SDK 与 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sreenathmmenon/llmswap 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-30 36 → 2026-12-29 36（+0）
+2026-12-01 36 → 2026-12-30 36（+0）
 
 
 ---

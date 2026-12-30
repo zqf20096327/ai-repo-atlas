@@ -1,6 +1,6 @@
 # gobuildwp/wordpress-mcp-ai-gobuildwp
 
-⭐ 68 · PHP · GPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/gobuildwp/wordpress-mcp-ai-gobuildwp) · [官网](https://gobuildwp.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把 WordPress 站点变成 MCP 服务器的插件，供 AI 客户端建站运维**
 
@@ -11,7 +11,7 @@ GoBuildWP（前身 WPPilot）是一个自托管 WordPress 插件，将站点转�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-2.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

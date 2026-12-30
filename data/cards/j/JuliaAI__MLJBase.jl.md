@@ -1,6 +1,6 @@
 # JuliaAI/MLJBase.jl
 
-⭐ 163 · Julia · MIT · 推送 2026-12-21 · [GitHub](https://github.com/JuliaAI/MLJBase.jl) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MLJ 机器学习框架的核心功能库，供开发者使用**
 
@@ -11,7 +11,7 @@ Julia 语言 MLJ 机器学习框架的核心功能仓库，面向开发者而非
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

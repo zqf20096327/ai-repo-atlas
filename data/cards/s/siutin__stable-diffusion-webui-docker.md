@@ -1,6 +1,6 @@
 # siutin/stable-diffusion-webui-docker
 
-⭐ 121 · 推送 2026-10-18 · [GitHub](https://github.com/siutin/stable-diffusion-webui-docker) · [官网](https://hub.docker.com/r/siutin/stable-diffusion-webui-docker) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将 AUTOMATIC1111 stable-diffusion-webui 打包为 Docker 镜像的运行方案**
 

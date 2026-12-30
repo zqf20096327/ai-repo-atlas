@@ -1,6 +1,6 @@
 # jailsonbronk21-sketch/coregold-usdt-vcc-xai-grok-4-2-coding-reasoning-multi-model-beginner-guide
 
-⭐ 57 · 推送 2026-12-16 · [GitHub](https://github.com/jailsonbronk21-sketch/coregold-usdt-vcc-xai-grok-4-2-coding-reasoning-multi-model-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 74 · 推送 2026-12-16 · [GitHub](https://github.com/jailsonbronk21-sketch/coregold-usdt-vcc-xai-grok-4-2-coding-reasoning-multi-model-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教新手用 CoreGold 虚拟卡订阅海外 AI 会员的支付攻略**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jailsonbronk21-sketch/coregold-usdt-vcc-xai-grok-4-2-coding-reasoning-multi-model-beginner-guide 星数(近 6 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 18 --> 60
-    line [21, 28, 39, 45, 57, 57]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30"]
+    y-axis "stars" 16 --> 79
+    line [21, 28, 39, 45, 57, 74]
 ```
 
-2026-12-18 21 → 2026-12-29 57（+36）
+2026-12-18 21 → 2026-12-30 74（+53）
 
 
 ---

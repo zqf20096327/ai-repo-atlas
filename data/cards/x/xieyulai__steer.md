@@ -1,6 +1,6 @@
 # xieyulai/steer
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/xieyulai/steer) · [官网](https://github.com/xieyulai/steer) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给研究者用 agent 自主改代码跑实验的证据治理框架**
 
@@ -11,7 +11,7 @@ AI4R 实验框架：接入已有训练项目，冻结任务、评分器与证据
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

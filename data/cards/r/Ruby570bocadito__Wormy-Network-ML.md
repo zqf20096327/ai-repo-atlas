@@ -1,6 +1,6 @@
 # Ruby570bocadito/Wormy-Network-ML
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-09-13 · [GitHub](https://github.com/Ruby570bocadito/Wormy-Network-ML) · [官网](https://github.com/Ruby570bocadito/Wormy-ML-Network-Worm#readme) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向授权安全实验室的强化学习驱动网络传播模拟框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

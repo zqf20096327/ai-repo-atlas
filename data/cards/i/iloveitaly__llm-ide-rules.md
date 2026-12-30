@@ -1,6 +1,6 @@
 # iloveitaly/llm-ide-rules
 
-⭐ 13 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/iloveitaly/llm-ide-rules) · [官网](https://github.com/iloveitaly/llm_ide_rules) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/iloveitaly/llm-ide-rules) · [官网](https://github.com/iloveitaly/llm_ide_rules) · 个人维护
 
 **为 AI 编码助手集中管理并转换指令规则文件的 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iloveitaly/llm-ide-rules 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-30 13（+0）
 
 
 ---

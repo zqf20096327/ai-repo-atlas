@@ -1,6 +1,6 @@
 # mxngjxa/lshrs
 
-⭐ 14 · Python · MIT · 推送 2026-06-08 · [GitHub](https://github.com/mxngjxa/lshrs) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 LSH 的余弦近似最近邻检索工具包，Redis 存桶索引**
 
@@ -11,7 +11,7 @@ Python 工具包：用带状随机投影签名实现 LSH 工作流，Redis 只�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # onetwothird/OOTDify
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/onetwothird/OOTDify) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/onetwothird/OOTDify) · 个人维护
 
 **手机端 AI 穿搭助手：管理衣橱、生成搭配与虚拟试穿**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "onetwothird/OOTDify 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-26", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-26", "2026-12-27", "2026-12-30"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    line [10, 11, 12, 13, 12]
 ```
 
-2026-12-19 10 → 2026-12-29 13（+3）
+2026-12-19 10 → 2026-12-30 12（+2）
 
 
 ---

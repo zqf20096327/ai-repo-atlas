@@ -1,6 +1,6 @@
 # argoproj/argo-workflows
 
-⭐ 17,182 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/argoproj/argo-workflows) · [官网](https://argo-workflows.readthedocs.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Kubernetes 的容器化并行任务工作流引擎**
 
@@ -11,7 +11,7 @@ Argo Workflows 是以 Kubernetes CRD 形式实现的开源工作流引擎，用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

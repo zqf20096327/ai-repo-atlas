@@ -1,6 +1,6 @@
 # farrashaykar/AnywhereMCP
 
-⭐ 106 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/farrashaykar/AnywhereMCP) · 个人维护
+⭐ 111 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/farrashaykar/AnywhereMCP) · [官网](https://farrashaykar.github.io/AnywhereMCP/) · 个人维护
 
 **给 AI agent 连接本地工作区的自托管 MCP 网关**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "farrashaykar/AnywhereMCP 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 99 --> 107
-    line [100, 101, 106, 106]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 99 --> 112
+    line [100, 101, 106, 111]
 ```
 
-2026-12-26 100 → 2026-12-29 106（+6）
+2026-12-26 100 → 2026-12-30 111（+11）
 
 
 ---

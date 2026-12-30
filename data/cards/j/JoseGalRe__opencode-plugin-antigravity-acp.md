@@ -1,6 +1,6 @@
 # JoseGalRe/opencode-plugin-antigravity-acp
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/JoseGalRe/opencode-plugin-antigravity-acp) · 个人维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/JoseGalRe/opencode-plugin-antigravity-acp) · 个人维护
 
 **让 OpenCode 通过官方 agy ACP 服务器使用 Antigravity 订阅的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JoseGalRe/opencode-plugin-antigravity-acp 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 5 --> 9
-    line [6, 7, 8, 8]
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-28", "2026-12-30"]
+    y-axis "stars" 5 --> 10
+    line [6, 7, 8, 9]
 ```
 
-2026-12-21 6 → 2026-12-29 8（+2）
+2026-12-21 6 → 2026-12-30 9（+3）
 
 
 ---

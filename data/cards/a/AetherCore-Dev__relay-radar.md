@@ -1,6 +1,6 @@
 # AetherCore-Dev/relay-radar
 
-⭐ 156 · JavaScript · 推送 2026-12-21 · [GitHub](https://github.com/AetherCore-Dev/relay-radar) · [官网](https://aethercore-dev.github.io/relay-radar/) · 组织维护 · 中文 README
+⭐ 156 · JavaScript · 推送 2026-12-28 · [GitHub](https://github.com/AetherCore-Dev/relay-radar) · [官网](https://aethercore-dev.github.io/relay-radar/) · 组织维护 · 中文 README
 
 **AI 中转站质量检测工具：验模型真假、审计 Token 计费**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AetherCore-Dev/relay-radar 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-12", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-12", "2026-12-18", "2026-12-30"]
     y-axis "stars" 152 --> 157
     line [154, 153, 154, 156, 156]
 ```
 
-2026-11-30 154 → 2026-12-29 156（+2）
+2026-12-01 154 → 2026-12-30 156（+2）
 
 
 ---

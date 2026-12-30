@@ -1,6 +1,6 @@
 # AdhemarDeSenneville/HEC
 
-⭐ 11 · Python · 推送 2026-07-06 · [GitHub](https://github.com/AdhemarDeSenneville/HEC) · [官网](https://adhemardesenneville.github.io/HEC/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **研究代码：LVLM 上免训练的少样本/零样本图像分类方法**
 

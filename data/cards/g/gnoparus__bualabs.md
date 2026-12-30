@@ -1,6 +1,6 @@
 # gnoparus/bualabs
 
-⭐ 34 · Jupyter Notebook · MIT · 推送 2026-06-01 · [GitHub](https://github.com/gnoparus/bualabs) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **泰语深度学习教程站 bualabs 的配套示例代码集**
 
@@ -11,7 +11,7 @@ bualabs.com（泰语 AI/ML 学习社区）的配套代码仓库，含 130+ 个 J
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

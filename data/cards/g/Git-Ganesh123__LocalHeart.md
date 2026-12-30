@@ -1,6 +1,6 @@
 # Git-Ganesh123/LocalHeart
 
-⭐ 5 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Git-Ganesh123/LocalHeart) · [官网](https://git-ganesh123.github.io/LocalHeart/) · 个人维护
+⭐ 6 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Git-Ganesh123/LocalHeart) · [官网](https://git-ganesh123.github.io/LocalHeart/) · 个人维护
 
 **面向普通用户的本地 LLM 桌面客户端：选型、下载、离线对话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Git-Ganesh123/LocalHeart 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-25", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-25 3 → 2026-12-29 5（+2）
+2026-12-25 3 → 2026-12-30 6（+3）
 
 
 ---

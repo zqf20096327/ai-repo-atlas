@@ -1,6 +1,6 @@
 # scverse/anndata
 
-⭐ 794 · Python · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/scverse/anndata) · [官网](http://anndata.scverse.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **单细胞组学带注释数据矩阵的 Python 存储与操作包**
 
@@ -11,7 +11,7 @@ Python 包，用于在内存和磁盘上处理带注释的数据矩阵，定位�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

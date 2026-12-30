@@ -1,6 +1,6 @@
 # CaioScura/expression-lab
 
-⭐ 23 · Python · 推送 2026-10-10 · [GitHub](https://github.com/CaioScura/expression-lab) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **实时识别手势与面部表情并显示对应梗图的摄像头应用**
 

@@ -1,6 +1,6 @@
 # oracle/sandwood
 
-⭐ 38 · Java · NOASSERTION · 推送 2026-10-08 · [GitHub](https://github.com/oracle/sandwood) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Java 开发者的 JVM 概率编程语言与编译运行时**
 
@@ -11,7 +11,7 @@ Sandwood 是 Oracle 维护的基于 JVM 的概率编程语言、编译器与运�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

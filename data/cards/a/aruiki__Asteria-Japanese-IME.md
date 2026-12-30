@@ -1,6 +1,6 @@
 # aruiki/Asteria-Japanese-IME
 
-⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/aruiki/Asteria-Japanese-IME) · [官网](https://www.stemstudio.jp/asteria) · 个人维护
+⭐ 22 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/aruiki/Asteria-Japanese-IME) · [官网](https://www.stemstudio.jp/asteria) · 个人维护
 
 **面向 Windows 用户的本地 LLM 日语输入法：按上下文选汉字**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aruiki/Asteria-Japanese-IME 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 2 --> 18
-    line [3, 10, 12, 13, 14, 15, 16, 17, 17]
+    x-axis ["2026-10-31", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 2 --> 23
+    line [3, 10, 12, 13, 14, 15, 16, 17, 22]
 ```
 
-2026-10-31 3 → 2026-12-29 17（+14）
+2026-10-31 3 → 2026-12-30 22（+19）
 
 
 ---

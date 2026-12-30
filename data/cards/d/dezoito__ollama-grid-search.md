@@ -1,6 +1,6 @@
 # dezoito/ollama-grid-search
 
-⭐ 963 · TypeScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/dezoito/ollama-grid-search) · 个人维护
+⭐ 964 · TypeScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/dezoito/ollama-grid-search) · 个人维护
 
 **桌面应用：批量评测与 A/B 对比 Ollama 本地模型和提示词**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dezoito/ollama-grid-search 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-20", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-20", "2026-12-25", "2026-12-30"]
     y-axis "stars" 961 --> 965
-    line [962, 963, 962, 963, 964, 963, 963]
+    line [962, 963, 962, 963, 964, 963, 964]
 ```
 
-2026-11-30 962 → 2026-12-29 963（+1）
+2026-12-01 962 → 2026-12-30 964（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # saintheraldfaust/purplefinger
 
-⭐ 13 · JavaScript · AGPL-3.0 · 推送 2026-07-18 · [GitHub](https://github.com/saintheraldfaust/purplefinger) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **实时人脸替换流式系统：轻客户端+远程 GPU 推理节点**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

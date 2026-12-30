@@ -1,6 +1,6 @@
 # nahyeonkaty/fairpro
 
-⭐ 13 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/nahyeonkaty/fairpro) · [官网](https://fairpro-t2i.github.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **免训练的公平性元提示框架：自审生成公平感知系统提示（T2I 偏见评测）**
 
@@ -11,7 +11,7 @@ arXiv'25 论文官方代码库：发现 LLM-based T2I 模型产生更多社会�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

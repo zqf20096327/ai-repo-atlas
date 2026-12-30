@@ -1,6 +1,6 @@
 # heurema/signum
 
-⭐ 18 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/heurema/signum) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Codex 插件：跨会话保留项目决策并转化为可验证契约**
 
@@ -11,7 +11,7 @@ Signum 是 OpenAI Codex 的插件，将对话中达成一致的决策记录到�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

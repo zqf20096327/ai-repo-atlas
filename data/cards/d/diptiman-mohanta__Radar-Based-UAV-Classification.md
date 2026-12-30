@@ -1,6 +1,6 @@
 # diptiman-mohanta/Radar-Based-UAV-Classification
 
-⭐ 24 · MATLAB · 推送 2026-06-02 · [GitHub](https://github.com/diptiman-mohanta/Radar-Based-UAV-Classification) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **雷达回波分类无人机/鸟类/遥控飞机的 MATLAB 深度学习系统**
 

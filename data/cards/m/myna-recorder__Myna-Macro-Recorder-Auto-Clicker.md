@@ -46,12 +46,12 @@ Windows 桌面自动化工具：录制键盘鼠标操作并回放，宏以步骤
 ```mermaid
 xychart-beta
     title "myna-recorder/Myna-Macro-Recorder-Auto-Clicker 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-30"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-30 28（+0）
 
 
 ---

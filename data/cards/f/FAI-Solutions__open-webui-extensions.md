@@ -1,6 +1,6 @@
 # FAI-Solutions/open-webui-extensions
 
-⭐ 19 · MIT · 推送 2026-10-17 · [GitHub](https://github.com/FAI-Solutions/open-webui-extensions) · 组织维护
+⭐ 20 · MIT · 推送 2026-10-17 · [GitHub](https://github.com/FAI-Solutions/open-webui-extensions) · 组织维护
 
 **Open WebUI 的过滤器/管道扩展集合：LLM 流程可视化与用量监控**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "FAI-Solutions/open-webui-extensions 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-30"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-30 18 → 2026-12-29 19（+1）
+2026-12-01 18 → 2026-12-30 20（+2）
 
 
 ---

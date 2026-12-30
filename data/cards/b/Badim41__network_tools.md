@@ -1,6 +1,6 @@
 # Badim41/network_tools
 
-⭐ 31 · Jupyter Notebook · 推送 2026-11-24 · [GitHub](https://github.com/Badim41/network_tools) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **统一 API 封装库：多模型文本/图像/视频/音频/嵌入调用**
 

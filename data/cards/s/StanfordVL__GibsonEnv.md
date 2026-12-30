@@ -1,6 +1,6 @@
 # StanfordVL/GibsonEnv
 
-⭐ 948 · C · MIT · 推送 2026-10-20 · [GitHub](https://github.com/StanfordVL/GibsonEnv) · [官网](http://gibsonenv.stanford.edu/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **供具身智能体在真实感场景中训练感知的仿真环境**
 
@@ -11,7 +11,7 @@ StanfordVL 发布的具身智能体仿真环境（CVPR 2018），将真实空间
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

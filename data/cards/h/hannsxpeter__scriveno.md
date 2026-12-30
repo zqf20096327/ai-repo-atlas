@@ -1,6 +1,6 @@
 # hannsxpeter/scriveno
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/hannsxpeter/scriveno) · [官网](https://www.npmjs.com/package/@hxp-tools/scriveno) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/hannsxpeter/scriveno) · [官网](https://www.npmjs.com/package/@hxp-tools/scriveno) · 个人维护
 
 **写作者的 AI 写作工作室：大纲、续写、审校到出版全流程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hannsxpeter/scriveno 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-30 15（+1）
 
 
 ---

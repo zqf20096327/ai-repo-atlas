@@ -1,6 +1,6 @@
 # agentfront/enclave
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/agentfront/enclave) · [官网](https://enclave.agentfront.dev) · 组织维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/agentfront/enclave) · [官网](https://enclave.agentfront.dev) · 组织维护
 
 **给 AI agent 生成代码用的 JS 沙箱，安全执行与隔离**
 
@@ -45,12 +45,12 @@ Enclave 是一个 JavaScript 沙箱，用于在受控环境下运行语言模型
 ```mermaid
 xychart-beta
     title "agentfront/enclave 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-25 10 → 2026-12-29 10（+0）
+2026-12-25 10 → 2026-12-30 10（+0）
 
 
 ---

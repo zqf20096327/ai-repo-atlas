@@ -1,6 +1,6 @@
 # DomDemetz/claude-soul
 
-⭐ 94 · TypeScript · MIT · 推送 2026-05-29 · [GitHub](https://github.com/DomDemetz/claude-soul) · 个人维护
+⭐ 95 · TypeScript · MIT · 推送 2026-05-29 · [GitHub](https://github.com/DomDemetz/claude-soul) · 个人维护
 
 **Claude Code 的跨会话记忆与行为校正学习引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DomDemetz/claude-soul 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 93 --> 95
-    line [94, 94]
+    x-axis ["2026-12-01", "2026-12-30"]
+    y-axis "stars" 93 --> 96
+    line [94, 95]
 ```
 
-2026-11-30 94 → 2026-12-29 94（+0）
+2026-12-01 94 → 2026-12-30 95（+1）
 
 
 ---

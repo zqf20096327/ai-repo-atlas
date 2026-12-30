@@ -1,6 +1,6 @@
 # RongLiu-Leo/IPST
 
-⭐ 28 · Python · 推送 2026-02-10 · [GitHub](https://github.com/RongLiu-Leo/IPST) · [官网](https://rongliu-leo.github.io/IPST/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **图像/视频照片级风格迁移方法，秒级完成无需预训练**
 

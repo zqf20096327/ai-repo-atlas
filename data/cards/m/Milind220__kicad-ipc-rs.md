@@ -1,6 +1,6 @@
 # Milind220/kicad-ipc-rs
 
-⭐ 37 · Rust · MIT · 推送 2026-05-25 · [GitHub](https://github.com/Milind220/kicad-ipc-rs) · [官网](https://milind220.github.io/kicad-ipc-rs/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **KiCad IPC API 的 Rust 绑定库，异步优先、全命令覆盖**
 
@@ -11,7 +11,7 @@ Rust 语言编写的 KiCad IPC API 客户端库，实现 KiCad v10.0.1 全部 59
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

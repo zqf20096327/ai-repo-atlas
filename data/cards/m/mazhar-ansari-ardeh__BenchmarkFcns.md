@@ -1,6 +1,6 @@
 # mazhar-ansari-ardeh/BenchmarkFcns
 
-⭐ 74 · C++ · MIT · 推送 2026-05-21 · [GitHub](https://github.com/mazhar-ansari-ardeh/BenchmarkFcns) · [官网](https://benchmarkfcns.info/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **优化算法基准测试函数库：310+ 数学目标函数的 Python/MATLAB 实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

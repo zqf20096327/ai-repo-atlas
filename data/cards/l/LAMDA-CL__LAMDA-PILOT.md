@@ -1,6 +1,6 @@
 # LAMDA-CL/LAMDA-PILOT
 
-⭐ 616 · Python · MIT · 推送 2026-01-29 · [GitHub](https://github.com/LAMDA-CL/LAMDA-PILOT) · [官网](https://arxiv.org/abs/2309.07117) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **基于预训练模型的持续学习算法工具箱，复现20+方法**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

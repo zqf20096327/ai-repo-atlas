@@ -1,6 +1,6 @@
 # eaplatanios/ryft
 
-⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/eaplatanios/ryft) · [官网](https://platanios.ai/ryft/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Rust 数值计算与 ML 框架： tracing、自动微分与 JIT 编译**
 
@@ -11,7 +11,7 @@ Rust 编写的数值计算与机器学习框架，对标 JAX 的用法：对通�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

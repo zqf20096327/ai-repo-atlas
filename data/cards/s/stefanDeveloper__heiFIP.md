@@ -1,6 +1,6 @@
 # stefanDeveloper/heiFIP
 
-⭐ 29 · C++ · EUPL-1.2 · 推送 2026-03-27 · [GitHub](https://github.com/stefanDeveloper/heiFIP) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **将网络流量 pcap 转为图像的深度学习数据预处理工具**
 
@@ -11,7 +11,7 @@ Heidelberg Flow Image Processor（heiFIP）以 C++ 实现，读取离线 pcap �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | EUPL-1.2 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

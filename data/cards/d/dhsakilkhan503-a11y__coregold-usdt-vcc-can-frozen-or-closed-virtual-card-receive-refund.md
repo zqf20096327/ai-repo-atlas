@@ -1,6 +1,6 @@
 # dhsakilkhan503-a11y/coregold-usdt-vcc-can-frozen-or-closed-virtual-card-receive-refund
 
-⭐ 29 · 推送 2026-12-21 · [GitHub](https://github.com/dhsakilkhan503-a11y/coregold-usdt-vcc-can-frozen-or-closed-virtual-card-receive-refund) · 个人维护 · 中文 README
+⭐ 45 · 推送 2026-12-21 · [GitHub](https://github.com/dhsakilkhan503-a11y/coregold-usdt-vcc-can-frozen-or-closed-virtual-card-receive-refund) · 个人维护 · 中文 README
 
 **讲解虚拟卡冻结/注销后退款能否到账的 CoreGold 开卡教程文**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dhsakilkhan503-a11y/coregold-usdt-vcc-can-frozen-or-closed-virtual-card-receive-refund 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 5 --> 31
-    line [7, 13, 28, 29, 29]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
+    y-axis "stars" 4 --> 48
+    line [7, 13, 28, 29, 45]
 ```
 
-2026-12-21 7 → 2026-12-29 29（+22）
+2026-12-21 7 → 2026-12-30 45（+38）
 
 
 ---

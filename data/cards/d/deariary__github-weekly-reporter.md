@@ -1,6 +1,6 @@
 # deariary/github-weekly-reporter
 
-⭐ 30 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/deariary/github-weekly-reporter) · [官网](https://deariary.github.io/github-weekly-reporter/) · 个人维护
+⭐ 30 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/deariary/github-weekly-reporter) · [官网](https://deariary.github.io/github-weekly-reporter/) · 个人维护
 
 **把 GitHub 活动自动生成 AI 摘要周报页面的 Action**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "deariary/github-weekly-reporter 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-30"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-30 29 → 2026-12-29 30（+1）
+2026-12-01 29 → 2026-12-30 30（+1）
 
 
 ---

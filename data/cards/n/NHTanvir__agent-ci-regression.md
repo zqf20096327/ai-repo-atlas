@@ -1,6 +1,6 @@
 # NHTanvir/agent-ci-regression
 
-⭐ 7 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/NHTanvir/agent-ci-regression) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/NHTanvir/agent-ci-regression) · 个人维护
 
 **把 AI agent 运行录制成回放的 pytest CI 回归测试插件**
 
@@ -45,12 +45,12 @@ Python pytest 插件，用于将 AI agent 的运行轨迹转为离线 CI 回归�
 ```mermaid
 xychart-beta
     title "NHTanvir/agent-ci-regression 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 2 --> 8
-    line [3, 6, 7, 7]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-30"]
+    y-axis "stars" 2 --> 14
+    line [3, 6, 7, 13]
 ```
 
-2026-12-21 3 → 2026-12-29 7（+4）
+2026-12-21 3 → 2026-12-30 13（+10）
 
 
 ---

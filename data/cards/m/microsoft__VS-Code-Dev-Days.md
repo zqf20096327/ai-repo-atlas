@@ -1,6 +1,6 @@
 # microsoft/VS-Code-Dev-Days
 
-⭐ 92 · MIT · 推送 2026-07-10 · [GitHub](https://github.com/microsoft/VS-Code-Dev-Days) · [官网](https://code.visualstudio.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **VS Code 与 GitHub Copilot 线下开发者活动的内容与组织材料库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

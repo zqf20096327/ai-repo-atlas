@@ -1,6 +1,6 @@
 # Fire0206/Presight-AI
 
-⭐ 34 · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Fire0206/Presight-AI) · [官网](https://presight.cloud) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向个人投资者的基金估值、持仓跟踪与 AI 研究工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

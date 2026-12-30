@@ -1,6 +1,6 @@
 # PaddlePaddle/PaConvert
 
-⭐ 123 · Python · Apache-2.0 · 推送 2026-08-17 · [GitHub](https://github.com/PaddlePaddle/PaConvert) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **将 PyTorch 代码自动转换为飞桨 PaddlePaddle 代码的迁移工具**
 
@@ -11,7 +11,7 @@ Paddle 官方维护的代码转换工具：基于 PyTorch 与 Paddle 的 API 映
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

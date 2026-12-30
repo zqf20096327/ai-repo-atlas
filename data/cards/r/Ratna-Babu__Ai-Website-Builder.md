@@ -1,6 +1,6 @@
 # Ratna-Babu/Ai-Website-Builder
 
-⭐ 230 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/Ratna-Babu/Ai-Website-Builder) · [官网](https://ai-website-builder-mu.vercel.app) · 个人维护
+⭐ 231 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/Ratna-Babu/Ai-Website-Builder) · [官网](https://ai-website-builder-mu.vercel.app) · 个人维护
 
 **开发者自托管：用提示词生成 React 网站并浏览器内实时编辑**
 
@@ -47,12 +47,12 @@ Forgely 是一个自托管的 AI 网站生成器：输入提示词或截图，�
 ```mermaid
 xychart-beta
     title "Ratna-Babu/Ai-Website-Builder 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 224 --> 231
-    line [225, 226, 227, 228, 227, 228, 229, 230, 230]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-25", "2026-12-30"]
+    y-axis "stars" 224 --> 232
+    line [225, 226, 227, 228, 227, 228, 229, 230, 231]
 ```
 
-2026-11-30 225 → 2026-12-29 230（+5）
+2026-12-01 225 → 2026-12-30 231（+6）
 
 
 ---

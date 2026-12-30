@@ -1,6 +1,6 @@
 # langchain-ai/openevals
 
-⭐ 1,276 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/langchain-ai/openevals) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LLM 应用预置评测器库：提供 LLM-as-judge 等开箱评测**
 
@@ -11,7 +11,7 @@ LangChain 团队维护的 LLM 应用评测库，提供 Python 与 TypeScript 版
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

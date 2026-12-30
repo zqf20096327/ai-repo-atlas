@@ -1,6 +1,6 @@
 # OptiGTO/ForceLookupAI
 
-⭐ 4 · Swift · MIT · 推送 2026-12-14 · [GitHub](https://github.com/OptiGTO/ForceLookupAI) · 个人维护
+⭐ 5 · Swift · MIT · 推送 2026-12-14 · [GitHub](https://github.com/OptiGTO/ForceLookupAI) · 个人维护
 
 **把 macOS Force Click 变成由本地 AI CLI 支持的即时查询弹窗**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OptiGTO/ForceLookupAI 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-13", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-13 3 → 2026-12-29 4（+1）
+2026-12-13 3 → 2026-12-30 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # sambalshikhar/WelllLogBench
 
-⭐ 3 · Python · CC-BY-4.0 · 推送 2026-12-22 · [GitHub](https://github.com/sambalshikhar/WelllLogBench) · 组织维护
+⭐ 4 · Python · CC-BY-4.0 · 推送 2026-12-22 · [GitHub](https://github.com/sambalshikhar/WelllLogBench) · 组织维护
 
 **评测 LLM 井测井解释能力的基准与领域模型复现工具**
 
@@ -46,12 +46,12 @@ WellLogBench 提供 1,075 条经专家审核的测井解释问题（public60 含
 ```mermaid
 xychart-beta
     title "sambalshikhar/WelllLogBench 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-26", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-26 3 → 2026-12-29 3（+0）
+2026-12-26 3 → 2026-12-30 4（+1）
 
 
 ---

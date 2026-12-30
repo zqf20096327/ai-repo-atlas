@@ -1,6 +1,6 @@
 # lsjsj92/keras_basic
 
-⭐ 49 · Jupyter Notebook · 推送 2026-03-11 · [GitHub](https://github.com/lsjsj92/keras_basic) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Keras 深度学习基础教学示例集（韩文）**
 

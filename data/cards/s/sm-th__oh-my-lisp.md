@@ -1,6 +1,6 @@
 # sm-th/oh-my-lisp
 
-⭐ 20 · Clojure · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/sm-th/oh-my-lisp) · [官网](https://oml.sh) · 个人维护
+⭐ 21 · Clojure · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/sm-th/oh-my-lisp) · [官网](https://oml.sh) · 个人维护
 
 **给 AI agent 的可执行记忆库：EDN 数据+Lisp 函数经一个 MCP 工具共享**
 
@@ -46,12 +46,12 @@ OML 把一个 store 实现为纯文件目录：EDN 映射为对象、Markdown �
 ```mermaid
 xychart-beta
     title "sm-th/oh-my-lisp 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 14 --> 21
-    line [15, 16, 17, 19, 20, 20]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-30"]
+    y-axis "stars" 14 --> 22
+    line [15, 16, 17, 19, 20, 21]
 ```
 
-2026-11-30 15 → 2026-12-29 20（+5）
+2026-12-01 15 → 2026-12-30 21（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # Jeet-Lohar-29/Stock-Market-Predictor-Analysis-Dashboard
 
-⭐ 11 · Python · 推送 2026-02-26 · [GitHub](https://github.com/Jeet-Lohar-29/Stock-Market-Predictor-Analysis-Dashboard) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向股票分析的 ML/LSTM 预测与 Power BI 仪表板项目**
 

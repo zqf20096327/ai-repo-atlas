@@ -1,6 +1,6 @@
 # eternalyouthy/serum-finder
 
-⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/eternalyouthy/serum-finder) · [官网](https://t.me/serumfinder) · 个人维护
+⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/eternalyouthy/serum-finder) · [官网](https://t.me/serumfinder) · 个人维护
 
 **音频样本找 Xfer Serum 相似预置的离线 VST3 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eternalyouthy/serum-finder 星数(近 6 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 10 --> 16
-    line [11, 12, 13, 14, 15, 15]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-30"]
+    y-axis "stars" 10 --> 17
+    line [11, 12, 13, 14, 15, 16]
 ```
 
-2026-12-10 11 → 2026-12-29 15（+4）
+2026-12-10 11 → 2026-12-30 16（+5）
 
 
 ---

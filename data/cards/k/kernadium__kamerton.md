@@ -1,6 +1,6 @@
 # kernadium/kamerton
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/kernadium/kamerton) · [官网](https://kamerton.kernadium.dev) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/kernadium/kamerton) · [官网](https://kamerton.kernadium.dev) · 组织维护
 
 **同一神经网络配方在多引擎实现间的正确性与执行成本对比工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kernadium/kamerton 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-23", "2026-12-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-23 3 → 2026-12-29 3（+0）
+2026-12-23 3 → 2026-12-30 4（+1）
 
 
 ---

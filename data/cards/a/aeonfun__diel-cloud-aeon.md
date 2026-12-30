@@ -1,6 +1,6 @@
 # aeonfun/diel-cloud-aeon
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/aeonfun/diel-cloud-aeon) · [官网](https://t.me/aeon_agent) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 GitHub Actions 上 24/7 定时运行技能的自主 agent 框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # veris-ai/riley-agent
 
-⭐ 20 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/veris-ai/riley-agent) · [官网](https://veris.ai/leaderboard) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **VAmoS 基准的语音 agent 参考实现集合，跨 17 种语音平台可对比**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

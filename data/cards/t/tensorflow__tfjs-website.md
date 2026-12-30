@@ -1,6 +1,6 @@
 # tensorflow/tfjs-website
 
-⭐ 75 · CSS · Apache-2.0 · 推送 2026-06-16 · [GitHub](https://github.com/tensorflow/tfjs-website) · [官网](https://js.tensorflow.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **TensorFlow.js 官方文档网站的源码仓库与构建工具**
 
@@ -11,7 +11,7 @@ TensorFlow.js 官网（js.tensorflow.org / tensorflow.org/js）的源码仓库�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

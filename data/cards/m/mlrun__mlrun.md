@@ -1,6 +1,6 @@
 # mlrun/mlrun
 
-⭐ 1,712 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/mlrun/mlrun) · [官网](https://mlrun.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向企业的开源 MLOps/GenAI 编排平台，覆盖全生命周期**
 
@@ -11,7 +11,7 @@ MLRun 是开源 AI 编排平台，用于构建和管理持续运行的（生成�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # SimonFirestone1/empirical_agent
 
-⭐ 17 · Python · 推送 2026-09-20 · [GitHub](https://github.com/SimonFirestone1/empirical_agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **评测与评分框架：沙箱运行 agentic LLM 并按基准打分**
 

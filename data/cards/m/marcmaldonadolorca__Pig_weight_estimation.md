@@ -1,6 +1,6 @@
 # marcmaldonadolorca/Pig_weight_estimation
 
-⭐ 12 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/marcmaldonadolorca/Pig_weight_estimation) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从深度图像估计猪体重的本科毕业论文项目（无需称重）**
 
@@ -11,7 +11,7 @@ BSc 学位论文代码库（UAB，评分 9.2/10）：用养殖场头顶深度相
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

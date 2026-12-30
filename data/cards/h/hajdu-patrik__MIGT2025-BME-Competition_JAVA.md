@@ -1,6 +1,6 @@
 # hajdu-patrik/MIGT2025-BME-Competition_JAVA
 
-⭐ 14 · Java · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/hajdu-patrik/MIGT2025-BME-Competition_JAVA) · [官网](https://vik.hk/verseny/mesterseges-intelligencia/) · 个人维护
+⭐ 14 · Java · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/hajdu-patrik/MIGT2025-BME-Competition_JAVA) · [官网](https://vik.hk/verseny/mesterseges-intelligencia/) · 个人维护
 
 **BME 2025 学生竞赛参赛解：USAR 多智能体协同策略**
 
@@ -45,12 +45,12 @@ BME 人工智能与系统工程系组织的 2025 学生竞赛的第三名参赛�
 ```mermaid
 xychart-beta
     title "hajdu-patrik/MIGT2025-BME-Competition_JAVA 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-14", "2026-12-30"]
     y-axis "stars" 12 --> 15
     line [14, 13, 14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-30 14（+0）
 
 
 ---

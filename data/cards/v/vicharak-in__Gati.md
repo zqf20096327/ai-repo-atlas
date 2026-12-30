@@ -1,6 +1,6 @@
 # vicharak-in/Gati
 
-⭐ 29 · Verilog · GPL-2.0 · 推送 2026-06-12 · [GitHub](https://github.com/vicharak-in/Gati) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 FPGA 的 CNN 硬件推理加速器（Verilog 实现）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-2.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

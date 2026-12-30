@@ -1,6 +1,6 @@
 # RahulAutade2288/fraud-detection-federated
 
-⭐ 110 · Python · 推送 2026-11-26 · [GitHub](https://github.com/RahulAutade2288/fraud-detection-federated) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **银行间联邦学习欺诈检测原型：数据不出行 jointly 训练共享模型**
 

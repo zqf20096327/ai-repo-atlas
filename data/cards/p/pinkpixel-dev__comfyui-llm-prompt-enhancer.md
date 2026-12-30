@@ -1,6 +1,6 @@
 # pinkpixel-dev/comfyui-llm-prompt-enhancer
 
-⭐ 24 · Python · MIT · 推送 2026-08-16 · [GitHub](https://github.com/pinkpixel-dev/comfyui-llm-prompt-enhancer) · [官网](https://pinkpixel.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 LLM 在 CLIP 编码前改写提示词的 ComfyUI 自定义节点**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点：接收 CLIP 输入与用户简短提示词，调用 LL
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

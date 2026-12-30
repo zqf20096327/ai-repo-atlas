@@ -1,6 +1,6 @@
 # OpenMOSS/MOSS
 
-⭐ 12,409 · Python · Apache-2.0 · 推送 2026-09-06 · [GitHub](https://github.com/OpenMOSS/MOSS) · [官网](https://txsun1997.github.io/blogs/moss.html) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **复旦开源的中英双语对话语言模型及部署微调代码**
 
@@ -11,7 +11,7 @@ MOSS-003 系列是 160 亿参数、支持中英双语对话与工具调用的开
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
