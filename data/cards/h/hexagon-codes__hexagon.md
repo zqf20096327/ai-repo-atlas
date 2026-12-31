@@ -1,6 +1,6 @@
 # hexagon-codes/hexagon
 
-⭐ 16 · Go · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/hexagon-codes/hexagon) · [官网](https://hexclaw.net) · 组织维护 · 中文 README
+⭐ 16 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/hexagon-codes/hexagon) · [官网](https://hexclaw.net) · 组织维护 · 中文 README
 
 **Go 开发者构建 AI Agent 的框架组件库**
 
@@ -45,13 +45,13 @@ Hexagon 是一个 Go 语言 AI Agent 框架，围绕并发执行、扩展性、�
 
 ```mermaid
 xychart-beta
-    title "hexagon-codes/hexagon 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    title "hexagon-codes/hexagon 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
 ```
 
-2026-12-01 15 → 2026-12-30 16（+1）
+2026-12-02 16 → 2026-12-31 16（+0）
 
 
 ---

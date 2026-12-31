@@ -1,6 +1,6 @@
 # microsoft/openaivec
 
-⭐ 26 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/microsoft/openaivec) · [官网](https://microsoft.github.io/openaivec/) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/openaivec) · [官网](https://microsoft.github.io/openaivec/) · 组织维护
 
 **让 pandas/Spark 等 DataFrame 逐行调用 LLM 的批处理库**
 
@@ -47,12 +47,12 @@ openaivec 是一个 Python 库，把 OpenAI Responses API 调用应用到 DataFr
 ```mermaid
 xychart-beta
     title "microsoft/openaivec 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-12-25 26 → 2026-12-30 26（+0）
+2026-12-25 26 → 2026-12-31 26（+0）
 
 
 ---

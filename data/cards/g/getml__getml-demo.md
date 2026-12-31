@@ -1,6 +1,6 @@
 # getml/getml-demo
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 19 · Jupyter Notebook · 推送 2026-01-20 · [GitHub](https://github.com/getml/getml-demo) · [官网](https://github.com/getml/getml-community) · 组织维护
 
 **getML 关系数据机器学习工具的演示 Notebook 集合（17 个项目）**
 
@@ -45,12 +45,12 @@ getML 官方维护的 Jupyter Notebook 展示仓库，覆盖客户流失预测�
 ```mermaid
 xychart-beta
     title "getml/getml-demo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

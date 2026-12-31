@@ -1,6 +1,6 @@
 # o19s/elasticsearch-learning-to-rank
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,523 · Java · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/o19s/elasticsearch-learning-to-rank) · [官网](http://opensourceconnections.com/blog/2017/02/14/elasticsearch-learning-to-rank/) · 组织维护
 
 **给搜索工程师的 Elasticsearch 插件：用机器学习模型重排搜索结果**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "o19s/elasticsearch-learning-to-rank 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 1518 --> 1523
-    line [1519, 1520, 1522, 1520, 1522, 1522]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 1518 --> 1524
+    line [1519, 1520, 1522, 1520, 1522, 1523]
 ```
 
-2026-11-30 1,519 → 2026-12-29 1,522（+3）
+2026-12-01 1,519 → 2026-12-31 1,523（+4）
 
 
 ---

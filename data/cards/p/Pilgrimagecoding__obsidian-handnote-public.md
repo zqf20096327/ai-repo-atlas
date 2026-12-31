@@ -1,6 +1,6 @@
 # Pilgrimagecoding/obsidian-handnote-public
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 26 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Pilgrimagecoding/obsidian-handnote-public) · [官网](https://community.obsidian.md/plugins/handnote) · 个人维护 · 中文 README
 
 **Obsidian 手写笔记插件：iPad/桌面手写、文档批注与可选 AI 协作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Pilgrimagecoding/obsidian-handnote-public 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-20", "2026-12-27", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-20", "2026-12-27", "2026-12-28", "2026-12-31"]
     y-axis "stars" 21 --> 27
     line [22, 23, 24, 25, 26, 26]
 ```
 
-2026-12-16 22 → 2026-12-29 26（+4）
+2026-12-16 22 → 2026-12-31 26（+4）
 
 
 ---

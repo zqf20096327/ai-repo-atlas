@@ -1,6 +1,6 @@
 # JosefAlbers/wtm
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 227 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/JosefAlbers/wtm) · 个人维护
 
 **基于 MLX 的 Whisper 语音转文本库，单文件实现**
 
@@ -11,7 +11,7 @@ Whisper Turbo MLX 的 Python 封装，核心代码为单文件、少于 300 行�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Whisper Turbo MLX 的 Python 封装，核心代码为单文件、少于 300 行�
 ```mermaid
 xychart-beta
     title "JosefAlbers/wtm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 226 --> 228
     line [227, 227]
 ```
 
-2026-11-30 227 → 2026-12-29 227（+0）
+2026-12-01 227 → 2026-12-31 227（+0）
 
 
 ---

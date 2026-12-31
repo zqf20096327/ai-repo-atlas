@@ -1,6 +1,6 @@
 # CASE-Lab-UMD/Unified-MoE-Compression
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 94 · Python · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/CASE-Lab-UMD/Unified-MoE-Compression) · [官网](https://openreview.net/forum?id=HTpMOl6xSI) · 组织维护
 
 **MoE 大模型压缩研究框架：论文官方实现，统一剪枝/量化/结构裁剪**
 
@@ -11,7 +11,7 @@ TMLR 2025 论文的官方实现，来自马里兰大学 CASE Lab 等机构。提
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ TMLR 2025 论文的官方实现，来自马里兰大学 CASE Lab 等机构。提
 ```mermaid
 xychart-beta
     title "CASE-Lab-UMD/Unified-MoE-Compression 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 92 --> 95
     line [93, 94, 94]
 ```
 
-2026-11-30 93 → 2026-12-29 94（+1）
+2026-12-01 93 → 2026-12-31 94（+1）
 
 
 ---

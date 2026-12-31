@@ -1,6 +1,6 @@
 # vllm-project/vllm-torchtpu
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 168 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/vllm-project/vllm-torchtpu) · [官网](https://vllm-torchtpu.readthedocs.io/) · 组织维护
 
 **vLLM 的 PyTorch 原生 TPU 后端插件，不改模型代码在 Google TPU 上运行推理**
 
@@ -11,7 +11,7 @@ vLLM 的 out-of-tree 平台插件（vllm-torchtpu），通过 TorchTPU（torch.c
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ vLLM 的 out-of-tree 平台插件（vllm-torchtpu），通过 TorchTPU（torch.c
 ```mermaid
 xychart-beta
     title "vllm-project/vllm-torchtpu 星数(近 12 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 147 --> 165
-    line [148, 151, 152, 153, 155, 156, 158, 159, 161, 163, 164, 164]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 146 --> 170
+    line [148, 151, 152, 153, 155, 156, 158, 159, 161, 163, 164, 168]
 ```
 
-2026-11-30 148 → 2026-12-29 164（+16）
+2026-12-01 148 → 2026-12-31 168（+20）
 
 
 ---

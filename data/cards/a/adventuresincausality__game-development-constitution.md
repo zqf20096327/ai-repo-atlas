@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "adventuresincausality/game-development-constitution 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    title "adventuresincausality/game-development-constitution 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-30", "2026-12-31"]
     y-axis "stars" 25 --> 29
-    line [26, 27, 28]
+    line [26, 27, 28, 28]
 ```
 
-2026-12-01 26 → 2026-12-30 28（+2）
+2026-12-02 26 → 2026-12-31 28（+2）
 
 
 ---

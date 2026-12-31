@@ -1,6 +1,6 @@
 # quantylab/rltrader
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 364 · Jupyter Notebook · MIT · 推送 2026-07-25 · [GitHub](https://github.com/quantylab/rltrader) · [官网](https://quantylab.com/) · 个人维护
 
 **强化学习股票投资模拟程序的书籍配套代码（韩文）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "quantylab/rltrader 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 363 --> 366
     line [365, 364, 364]
 ```
 
-2026-11-30 365 → 2026-12-29 364（-1）
+2026-12-01 365 → 2026-12-31 364（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # badirj/lithium
 
-⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/badirj/lithium) · 个人维护
+⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/badirj/lithium) · 个人维护
 
 **在手机与小型设备固定内存预算内运行语言模型的推理引擎**
 
@@ -40,6 +40,18 @@
 > L3: **More intelligence. Less hardware.** An open-source engine that runs language models on phones,
 > L10: llama.cpp, unmodified. Lithium is the runtime around them:
 > L43: |`lithium serve MODEL`|OpenAI-compatible server on localhost, with streaming, and a demo page with chat and live me
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "badirj/lithium 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-30 7 → 2026-12-31 7（+0）
 
 
 ---

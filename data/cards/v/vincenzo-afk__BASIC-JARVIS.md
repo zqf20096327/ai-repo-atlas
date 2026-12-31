@@ -1,6 +1,6 @@
 # vincenzo-afk/BASIC-JARVIS
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 35 · Python · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/vincenzo-afk/BASIC-JARVIS) · 个人维护
 
 **本地优先的桌面 AI 助手：Electron+FastAPI+Ollama**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vincenzo-afk/BASIC-JARVIS 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-30 34 → 2026-12-29 35（+1）
+2026-12-01 34 → 2026-12-31 35（+1）
 
 
 ---

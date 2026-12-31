@@ -1,6 +1,6 @@
 # xfbaby/acp-agent-hub
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 24 · TypeScript · MIT · 推送 2026-05-23 · [GitHub](https://github.com/xfbaby/acp-agent-hub) · 个人维护 · 中文 README
 
 **多平台 ACP 客户端：在 VS Code/CLI/手机上连接 11 种 AI 编程 agent**
 
@@ -11,7 +11,7 @@ Agent Client Protocol (ACP) 的开源多平台实现，为 vscode-acp 的 fork �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Agent Client Protocol (ACP) 的开源多平台实现，为 vscode-acp 的 fork �
 ```mermaid
 xychart-beta
     title "xfbaby/acp-agent-hub 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 23 --> 27
     line [26, 24, 24]
 ```
 
-2026-11-30 26 → 2026-12-29 24（-2）
+2026-12-01 26 → 2026-12-31 24（-2）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "virtualsteve-star/chat-playground 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-12-01 42 → 2026-12-30 42（+0）
+2026-12-02 42 → 2026-12-31 42（+0）
 
 
 ---

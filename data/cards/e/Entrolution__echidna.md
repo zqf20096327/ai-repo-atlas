@@ -1,6 +1,6 @@
 # Entrolution/echidna
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-09-05 · [GitHub](https://github.com/Entrolution/echidna) · 个人维护
 
 **Rust 高性能自动微分库：多模式求导与梯度计算**
 
@@ -11,7 +11,7 @@ Rust 生态中的自动微分库，提供前向模式（对偶数/JVP）、反�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Rust 生态中的自动微分库，提供前向模式（对偶数/JVP）、反�
 ```mermaid
 xychart-beta
     title "Entrolution/echidna 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-27", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-21 10 → 2026-12-29 11（+1）
+2026-12-21 10 → 2026-12-31 11（+1）
 
 
 ---

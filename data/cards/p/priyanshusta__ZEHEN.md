@@ -1,6 +1,6 @@
 # priyanshusta/ZEHEN
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/priyanshusta/ZEHEN) · [官网](https://priyanshusta.github.io/ZEHEN/) · 个人维护
 
 **Windows 语音控制桌面 AI agent，声控完成 PC 操作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "priyanshusta/ZEHEN 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-12-19", "2026-12-20", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 7 --> 14
-    line [8, 10, 11, 13, 13]
+    x-axis ["2026-11-27", "2026-12-19", "2026-12-20", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 7 --> 15
+    line [8, 10, 11, 13, 14]
 ```
 
-2026-11-27 8 → 2026-12-29 13（+5）
+2026-11-27 8 → 2026-12-31 14（+6）
 
 
 ---

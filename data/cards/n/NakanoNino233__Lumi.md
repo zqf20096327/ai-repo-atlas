@@ -1,6 +1,6 @@
 # NakanoNino233/Lumi
 
-⭐ 37 · Swift · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/NakanoNino233/Lumi) · [官网](https://github.com/NakanoNino233/Lumi/releases/latest) · 个人维护 · 中文 README
+⭐ 38 · Swift · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/NakanoNino233/Lumi) · [官网](https://github.com/NakanoNino233/Lumi/releases/latest) · 个人维护 · 中文 README
 
 **原生 iOS/Android AI 好友应用：自定义人设、本地记忆与朋友圈**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NakanoNino233/Lumi 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-26", "2026-12-31"]
     y-axis "stars" 35 --> 39
-    line [37, 38, 37, 36, 37, 38, 37, 37]
+    line [37, 38, 37, 36, 37, 38, 37, 38]
 ```
 
-2026-12-01 37 → 2026-12-30 37（+0）
+2026-12-02 37 → 2026-12-31 38（+1）
 
 
 ---

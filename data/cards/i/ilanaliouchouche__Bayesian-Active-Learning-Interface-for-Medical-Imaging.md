@@ -1,6 +1,6 @@
 # ilanaliouchouche/Bayesian-Active-Learning-Interface-for-Medical-Imaging
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · JavaScript · 推送 2026-01-23 · [GitHub](https://github.com/ilanaliouchouche/Bayesian-Active-Learning-Interface-for-Medical-Imaging) · 个人维护
 
 **面向医学专业人员的教学式主动学习界面，结合 BNN 与领域知识**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ilanaliouchouche/Bayesian-Active-Learning-Interface-for-Medical-Imaging 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

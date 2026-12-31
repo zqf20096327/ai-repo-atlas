@@ -1,6 +1,6 @@
 # Unstructured-IO/UNS-MCP
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 43 · Jupyter Notebook · 推送 2026-10-20 · [GitHub](https://github.com/Unstructured-IO/UNS-MCP) · 组织维护
 
 **管理 Unstructured 平台连接器与工作流的 MCP 服务器（已停止维护）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Unstructured-IO/UNS-MCP 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-30 43 → 2026-12-29 43（+0）
+2026-12-01 43 → 2026-12-31 43（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # AISmithLab/CoBRA
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 103 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/AISmithLab/CoBRA) · [官网](https://cobra.clawder.ai/) · 组织维护 · 中文 README
 
 **科研工具包：用经典社科实验测量并调控 LLM agent 的认知偏差**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AISmithLab/CoBRA 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 99 --> 103
-    line [100, 101, 102, 102]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 99 --> 104
+    line [100, 101, 102, 103]
 ```
 
-2026-11-30 100 → 2026-12-29 102（+2）
+2026-12-01 100 → 2026-12-31 103（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # panvv-ai/bid-engine
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 11 · Go · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/panvv-ai/bid-engine) · 组织维护 · 中文 README
 
 **给投标团队的全流程 AI 工作台：找标、读标、写标、审标**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "panvv-ai/bid-engine 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-24"]
-    y-axis "stars" 6 --> 9
-    line [7, 8, 8]
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-31"]
+    y-axis "stars" 6 --> 12
+    line [7, 8, 11]
 ```
 
-2026-11-08 7 → 2026-11-24 8（+1）
+2026-11-08 7 → 2026-12-31 11（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # YYYIKES/insult-generator
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Python · GPL-3.0 · 推送 2026-02-20 · [GitHub](https://github.com/YYYIKES/insult-generator) · 个人维护
 
 **Markov 链辱骂语生成器：Flask 网页应用+Python 脚本**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "YYYIKES/insult-generator 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 17（+1）
 
 
 ---

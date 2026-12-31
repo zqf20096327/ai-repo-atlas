@@ -1,6 +1,6 @@
 # FlaxXTT/Typeleast
 
-⭐ 127 · Swift · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/FlaxXTT/Typeleast) · [官网](https://typeleast.promptking.workers.dev) · 个人维护 · 中文 README
+⭐ 127 · Swift · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/FlaxXTT/Typeleast) · [官网](https://typeleast.promptking.workers.dev) · 个人维护 · 中文 README
 
 **按快捷键语音输入、本机识别并写入光标处的桌面听写工具**
 
@@ -46,12 +46,12 @@ TypeLeast 是 macOS 与 Windows 11 的开源听写应用：按听写快捷键说
 ```mermaid
 xychart-beta
     title "FlaxXTT/Typeleast 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-24", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-24", "2026-12-28", "2026-12-31"]
     y-axis "stars" 123 --> 128
     line [124, 125, 126, 127, 127]
 ```
 
-2026-12-01 124 → 2026-12-30 127（+3）
+2026-12-02 124 → 2026-12-31 127（+3）
 
 
 ---

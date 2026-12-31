@@ -1,6 +1,6 @@
 # L-Reichardt/spconv-triton
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/L-Reichardt/spconv-triton) · 个人维护
 
 **跨 GPU 厂商的 PyTorch 稀疏卷积库，替代 spconv 2.x**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "L-Reichardt/spconv-triton 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-05", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-05 10 → 2026-12-29 10（+0）
+2026-12-05 10 → 2026-12-31 10（+0）
 
 
 ---

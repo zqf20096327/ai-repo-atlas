@@ -1,6 +1,6 @@
 # HisMax/awesome-openclaw-ob
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 226 · Python · 推送 2026-06-06 · [GitHub](https://github.com/HisMax/awesome-openclaw-ob) · 个人维护 · 中文 README
 
 **OpenClaw 深度研究的 Obsidian 中文知识库：339 篇原子化笔记**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HisMax/awesome-openclaw-ob 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 225 --> 227
     line [226, 226]
 ```
 
-2026-11-30 226 → 2026-12-29 226（+0）
+2026-12-01 226 → 2026-12-31 226（+0）
 
 
 ---

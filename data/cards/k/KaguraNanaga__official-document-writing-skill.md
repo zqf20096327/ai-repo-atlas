@@ -1,6 +1,6 @@
 # KaguraNanaga/official-document-writing-skill
 
-⭐ 321 · MIT · 推送 2026-01-26 · [GitHub](https://github.com/KaguraNanaga/official-document-writing-skill) · 个人维护 · 中文 README
+⭐ 322 · MIT · 推送 2026-01-26 · [GitHub](https://github.com/KaguraNanaga/official-document-writing-skill) · 个人维护 · 中文 README
 
 **面向公文写作者的中文公文写作 AI Skill 工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KaguraNanaga/official-document-writing-skill 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-13", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 315 --> 322
-    line [317, 318, 316, 317, 318, 319, 320, 321, 321]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-13", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 315 --> 323
+    line [317, 318, 316, 317, 318, 319, 320, 321, 322]
 ```
 
-2026-12-01 317 → 2026-12-30 321（+4）
+2026-12-02 317 → 2026-12-31 322（+5）
 
 
 ---

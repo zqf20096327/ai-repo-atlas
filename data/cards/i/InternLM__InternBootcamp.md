@@ -1,6 +1,6 @@
 # InternLM/InternBootcamp
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 353 · Python · 推送 2026-12-07 · [GitHub](https://github.com/InternLM/InternBootcamp) · 组织维护 · 中文 README
 
 **面向研究者的 LLM 智能体可验证任务训练与评测环境框架**
 
@@ -46,12 +46,12 @@ InternAgentHarness（InternBootcamp）将智能体任务统一封装为可执行
 ```mermaid
 xychart-beta
     title "InternLM/InternBootcamp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 352 --> 354
     line [353, 353]
 ```
 
-2026-11-30 353 → 2026-12-29 353（+0）
+2026-12-01 353 → 2026-12-31 353（+0）
 
 
 ---

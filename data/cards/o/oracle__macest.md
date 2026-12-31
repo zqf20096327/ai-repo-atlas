@@ -1,6 +1,6 @@
 # oracle/macest
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 100 · Jupyter Notebook · UPL-1.0 · 推送 2026-06-22 · [GitHub](https://github.com/oracle/macest) · 组织维护
 
 **模型无关的置信度校准库：为监督模型预测附加可信置信估计**
 
@@ -11,7 +11,7 @@ Oracle 维护的 Python 库，可与任意监督学习模型（回归或分类�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | UPL-1.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Oracle 维护的 Python 库，可与任意监督学习模型（回归或分类�
 ```mermaid
 xychart-beta
     title "oracle/macest 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 99 --> 101
     line [100, 100]
 ```
 
-2026-11-30 100 → 2026-12-29 100（+0）
+2026-12-01 100 → 2026-12-31 100（+0）
 
 
 ---

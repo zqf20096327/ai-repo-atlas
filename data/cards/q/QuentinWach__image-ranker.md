@@ -1,6 +1,6 @@
 # QuentinWach/image-ranker
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 94 · Python · MIT · 推送 2026-03-31 · [GitHub](https://github.com/QuentinWach/image-ranker) · 个人维护
 
 **浏览器内两两对比并用 TrueSkill 排序图片、生成偏好数据集的 Web 工具**
 
@@ -11,7 +11,7 @@ Flask Web 应用：用户在浏览器中对本地目录图片做两两比较，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Flask Web 应用：用户在浏览器中对本地目录图片做两两比较，�
 ```mermaid
 xychart-beta
     title "QuentinWach/image-ranker 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 93 --> 95
     line [94, 94]
 ```
 
-2026-11-30 94 → 2026-12-29 94（+0）
+2026-12-01 94 → 2026-12-31 94（+0）
 
 
 ---

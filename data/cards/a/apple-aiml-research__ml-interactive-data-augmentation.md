@@ -1,6 +1,6 @@
 # apple-aiml-research/ml-interactive-data-augmentation
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 33 · Svelte · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/apple-aiml-research/ml-interactive-data-augmentation) · 组织维护
 
 **交互式文本数据增强研究工具：可视化嵌入并填充数据空白区**
 
@@ -11,7 +11,7 @@ CHI 2025 论文《Exploring Empty Spaces》的配套代码。Amplio 可视化输
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ CHI 2025 论文《Exploring Empty Spaces》的配套代码。Amplio 可视化输
 ```mermaid
 xychart-beta
     title "apple-aiml-research/ml-interactive-data-augmentation 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-30 33 → 2026-12-29 33（+0）
+2026-12-01 33 → 2026-12-31 33（+0）
 
 
 ---

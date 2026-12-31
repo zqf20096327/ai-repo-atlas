@@ -1,6 +1,6 @@
 # cloudflare/sandbox-sdk
 
-⭐ 1,187 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/cloudflare/sandbox-sdk) · [官网](https://sandbox.cloudflare.com/) · 组织维护
+⭐ 1,187 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/cloudflare/sandbox-sdk) · [官网](https://sandbox.cloudflare.com/) · 组织维护
 
 **在 Cloudflare 边缘运行沙箱代码环境的 SDK**
 
@@ -46,12 +46,12 @@ Cloudflare 官方 SDK，在边缘网络上为单个用户、任务或会话提�
 ```mermaid
 xychart-beta
     title "cloudflare/sandbox-sdk 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-23", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31"]
     y-axis "stars" 1174 --> 1188
-    line [1176, 1175, 1176, 1177, 1180, 1181, 1182, 1183, 1184, 1187]
+    line [1175, 1176, 1177, 1180, 1181, 1182, 1183, 1184, 1187, 1187]
 ```
 
-2026-12-01 1,176 → 2026-12-30 1,187（+11）
+2026-12-02 1,175 → 2026-12-31 1,187（+12）
 
 
 ---

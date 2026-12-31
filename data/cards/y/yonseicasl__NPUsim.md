@@ -1,6 +1,6 @@
 # yonseicasl/NPUsim
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 58 · C++ · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/yonseicasl/NPUsim) · 组织维护
 
 **DNN 加速器全模型周期级功能仿真框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yonseicasl/NPUsim 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 56 --> 59
     line [57, 58, 58]
 ```
 
-2026-11-30 57 → 2026-12-29 58（+1）
+2026-12-01 57 → 2026-12-31 58（+1）
 
 
 ---

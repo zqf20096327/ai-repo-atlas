@@ -1,6 +1,6 @@
 # michaelgold/comfy3d
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 73 · Python · 推送 2026-11-08 · [GitHub](https://github.com/michaelgold/comfy3d) · 个人维护
 
 **面向 ComfyUI 3D 工作流的 GPU 加速 Docker 容器环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "michaelgold/comfy3d 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 71 --> 74
     line [72, 73, 73]
 ```
 
-2026-11-30 72 → 2026-12-29 73（+1）
+2026-12-01 72 → 2026-12-31 73（+1）
 
 
 ---

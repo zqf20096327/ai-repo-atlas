@@ -1,6 +1,6 @@
 # qdrant/bm42_eval
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 75 · Python · 推送 2026-06-23 · [GitHub](https://github.com/qdrant/bm42_eval) · 组织维护
 
 **BM42 稀疏索引与 BM25 的检索评测基准代码**
 
@@ -46,12 +46,12 @@ Qdrant 维护的评测仓库：在 BEIR 的 Quora 数据集上，用同一评测
 ```mermaid
 xychart-beta
     title "qdrant/bm42_eval 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 74 --> 76
     line [75, 75]
 ```
 
-2026-11-30 75 → 2026-12-29 75（+0）
+2026-12-01 75 → 2026-12-31 75（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # HewlettPackard/swarm-learning
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 356 · Python · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/HewlettPackard/swarm-learning) · 组织维护
 
 **面向分布式数据源的隐私保护去中心化机器学习框架**
 
@@ -11,7 +11,7 @@ HPE 开发的去中心化、隐私保护机器学习框架：在数据源附近�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ HPE 开发的去中心化、隐私保护机器学习框架：在数据源附近�
 ```mermaid
 xychart-beta
     title "HewlettPackard/swarm-learning 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 354 --> 357
     line [355, 356, 356]
 ```
 
-2026-11-30 355 → 2026-12-29 356（+1）
+2026-12-01 355 → 2026-12-31 356（+1）
 
 
 ---

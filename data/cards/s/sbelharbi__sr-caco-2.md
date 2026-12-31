@@ -1,6 +1,6 @@
 # sbelharbi/sr-caco-2
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 23 · Python · BSD-3-Clause · 推送 2026-01-30 · [GitHub](https://github.com/sbelharbi/sr-caco-2) · [官网](https://sbelharbi.github.io/sr-caco-2) · 组织维护
 
 **共聚焦荧光显微图像超分辨率数据集与基准（NeurIPS 2024）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sbelharbi/sr-caco-2 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

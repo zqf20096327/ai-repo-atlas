@@ -1,6 +1,6 @@
 # verseles/codewalk
 
-⭐ 195 · Dart · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/verseles/codewalk) · 个人维护
+⭐ 195 · Dart · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/verseles/codewalk) · 个人维护
 
 **在手机/桌面/浏览器远程跟进并操控代码 Agent 的客户端**
 
@@ -47,12 +47,12 @@ Flutter 构建的跨平台客户端，让用户从手机、桌面或浏览器连
 ```mermaid
 xychart-beta
     title "verseles/codewalk 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-18", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-18", "2026-12-31"]
     y-axis "stars" 190 --> 196
     line [191, 192, 193, 194, 195, 195]
 ```
 
-2026-12-01 191 → 2026-12-30 195（+4）
+2026-12-02 191 → 2026-12-31 195（+4）
 
 
 ---

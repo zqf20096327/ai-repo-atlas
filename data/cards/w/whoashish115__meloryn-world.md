@@ -1,6 +1,6 @@
 # whoashish115/meloryn-world
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/whoashish115/meloryn-world) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/whoashish115/meloryn-world) · 个人维护
 
 **用 180M 扩散世界模型逐帧生成的像素风平台跳跃游戏**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "whoashish115/meloryn-world 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 8 --> 16
-    line [9, 13, 15, 15]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 8 --> 17
+    line [9, 13, 15, 16]
 ```
 
-2026-12-26 9 → 2026-12-30 15（+6）
+2026-12-26 9 → 2026-12-31 16（+7）
 
 
 ---

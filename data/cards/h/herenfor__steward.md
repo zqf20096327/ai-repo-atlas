@@ -1,6 +1,6 @@
 # herenfor/steward
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/herenfor/steward) · 个人维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/herenfor/steward) · 个人维护 · 中文 README
 
 **面向长程软件工程的最小因果快照编码微内核**
 
@@ -46,12 +46,12 @@ Steward 以固定的 6 个纯文本工具（read/edit/write/glob/grep/bash）暴
 ```mermaid
 xychart-beta
     title "herenfor/steward 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-24", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-30 3（+0）
+2026-12-24 3 → 2026-12-31 3（+0）
 
 
 ---

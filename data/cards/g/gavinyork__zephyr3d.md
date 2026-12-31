@@ -1,6 +1,6 @@
 # gavinyork/zephyr3d
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 145 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gavinyork/zephyr3d) · [官网](https://zephyr3d.org) · 组织维护 · 中文 README
 
 **给浏览器开发者提供跨 WebGPU/WebGL2 的 TypeScript 3D 渲染引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gavinyork/zephyr3d 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 143 --> 146
     line [144, 145, 145]
 ```
 
-2026-11-30 144 → 2026-12-29 145（+1）
+2026-12-01 144 → 2026-12-31 145（+1）
 
 
 ---

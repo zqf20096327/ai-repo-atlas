@@ -1,6 +1,6 @@
 # huggingface/optimum-nvidia
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,042 · Python · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/optimum-nvidia) · 组织维护
 
 **面向 NVIDIA GPU 的 Hugging Face transformers 推理加速库**
 
@@ -11,7 +11,7 @@ Hugging Face 维护的推理加速库：通过替换 transformers 代码中的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Hugging Face 维护的推理加速库：通过替换 transformers 代码中的�
 ```mermaid
 xychart-beta
     title "huggingface/optimum-nvidia 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-24", "2026-12-31"]
     y-axis "stars" 1040 --> 1043
     line [1042, 1041, 1042, 1041, 1042, 1042]
 ```
 
-2026-11-30 1,042 → 2026-12-29 1,042（+0）
+2026-12-01 1,042 → 2026-12-31 1,042（+0）
 
 
 ---

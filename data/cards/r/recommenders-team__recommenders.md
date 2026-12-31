@@ -1,10 +1,10 @@
 # recommenders-team/recommenders
 
-⭐ 22,056 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/recommenders-team/recommenders) · [官网](https://recommenders-team.github.io/recommenders/intro.html) · 组织维护
+⭐ 22,055 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/recommenders-team/recommenders) · [官网](https://recommenders-team.github.io/recommenders/intro.html) · 组织维护
 
-**为研究人员与开发者提供推荐系统算法实现与最佳实践库**
+**为研究者与开发者提供推荐系统算法实现与最佳实践库**
 
-Linux Foundation of AI and Data 旗下的推荐系统项目，以 Jupyter notebook 形式提供从数据准备、模型构建、离线评估、超参调优到 Azure 上生产化部署五类任务的示例与最佳实践；随包提供数据加载、评估、训练/测试切分等工具函数，并内置多种经典与深度学习推荐算法实现供学习与定制。通过 PyPI 安装，提供 gpu/spark/dev 等可选扩展，另附算法基准对比 notebook。
+Linux Foundation of AI and Data 旗下的 Python 项目：以 Jupyter notebook 形式提供推荐系统五类任务的示例——数据准备、模型构建（ALS、xDeepFM、NCF、SASRec 等 30+ 种协同过滤与基于内容的算法）、离线指标评估、超参调优、以及在 Azure 上的生产化部署。附带数据加载、数据集切分、评估等工具函数，并提供 gpu/spark/experimental 等 extras 安装配置。算法表标注哪些由 Microsoft 发明或贡献，另提供 benchmark notebook 展示算法对比方法。
 
 ## 筛选速览
 
@@ -27,39 +27,40 @@ Linux Foundation of AI and Data 旗下的推荐系统项目，以 Jupyter notebo
 
 ## 能力要点
 
+- 内置 30+ 种推荐算法实现，含 ALS、xDeepFM、NCF、SASRec、LightGCN 等
 - 以 Jupyter notebook 提供 Quick start 与 Deep dive 两级示例
-- 内置 ALS、xDeepFM、SASRec、LightGCN 等 30 余种协同过滤与内容过滤算法
-- 提供 [gpu]/[spark]/[dev]/[all]/[experimental] 可选安装扩展
-- 提供基于 MovieLens 数据集的算法对比基准 notebook
+- 提供 gpu、spark、dev、all、experimental 五种 extras 安装配置
+- 提供算法对比 benchmark notebook 与 MovieLens 上的评估流程
 
 ## 适用场景
 
 - 为业务数据原型化并实验不同的推荐算法
-- 用离线指标评估与比较多种推荐模型
-- 参考最佳实践将推荐模型部署到 Azure 生产环境
+- 按最佳实践做推荐模型的离线评估与超参调优
+- 学习推荐算法的数学原理与实现细节
+- 将推荐模型部署到生产环境
 
 ## 场景标签
 
-`推荐系统` · 领域:学习与行业
+`推荐系统` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L19: Recommenders objective is to assist researchers, developers and enthusiasts in prototyping, experimenting with and 
-> L23: This repository contains examples and best practices for building recommendation systems, provided as Jupyter noteb
-> L31: Several utilities are provided in recommenders to support common tasks such as loading datasets in the format expec
+> L9: Recommenders objective is to assist researchers, developers and enthusiasts in prototyping, experimenting with and b
+> L16: - Model: Building models using various classical and deep learning recommendation algorithms such as Alternating Le
+> L21: Several utilities are provided in recommenders to support common tasks such as loading datasets in the format expec
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "recommenders-team/recommenders 星数(近 23 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 22014 --> 22059
-    line [22017, 22022, 22026, 22025, 22024, 22026, 22029, 22034, 22031, 22035, 22039, 22041, 22042, 22044, 22042, 22041, 22042, 22044, 22046, 22047, 22052, 22054, 22056]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 22019 --> 22059
+    line [22022, 22026, 22025, 22024, 22026, 22029, 22034, 22031, 22035, 22039, 22041, 22042, 22044, 22042, 22041, 22042, 22044, 22046, 22047, 22052, 22054, 22056, 22055]
 ```
 
-2026-12-01 22,017 → 2026-12-30 22,056（+39）
+2026-12-02 22,022 → 2026-12-31 22,055（+33）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `e16dae799954` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `807f8c643313` · [字段定义](../../DATASET.md)*

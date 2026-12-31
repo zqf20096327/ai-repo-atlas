@@ -1,6 +1,6 @@
 # Bande-a-Bonnot/Boucle-framework
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 128 · Shell · MIT · 推送 2026-09-25 · [GitHub](https://github.com/Bande-a-Bonnot/Boucle-framework) · [官网](https://framework.boucle.sh/) · 个人维护
 
 **Claude Code 安全钩子与审计工具集，拦截危险命令操作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Bande-a-Bonnot/Boucle-framework 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-23", "2026-12-31"]
     y-axis "stars" 125 --> 129
     line [126, 127, 128, 128]
 ```
 
-2026-11-30 126 → 2026-12-29 128（+2）
+2026-12-01 126 → 2026-12-31 128（+2）
 
 
 ---

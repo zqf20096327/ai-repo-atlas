@@ -1,6 +1,6 @@
 # microsoft/Build26-LAB501-from-zero-to-deployed-on-azure-with-ai-agents
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 56 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/Build26-LAB501-from-zero-to-deployed-on-azure-with-ai-agents) · 组织维护
 
 **Microsoft Build 2026 实验：用 Copilot CLI 与 Azure Skills 部署应用**
 
@@ -11,7 +11,7 @@ Microsoft Build 2026 的 75 分钟动手实验（LAB501）配套仓库，指导�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Microsoft Build 2026 的 75 分钟动手实验（LAB501）配套仓库，指导�
 ```mermaid
 xychart-beta
     title "microsoft/Build26-LAB501-from-zero-to-deployed-on-azure-with-ai-agents 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 55 --> 58
     line [57, 56, 56]
 ```
 
-2026-11-30 57 → 2026-12-29 56（-1）
+2026-12-01 57 → 2026-12-31 56（-1）
 
 
 ---

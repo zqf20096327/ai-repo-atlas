@@ -1,6 +1,6 @@
 # sspaeti/obsidian-note-taking-assistant
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 68 · Python · 推送 2026-08-02 · [GitHub](https://github.com/sspaeti/obsidian-note-taking-assistant) · [官网](https://explore.ssp.sh) · 个人维护
 
 **本地优先的 Obsidian 笔记 RAG 检索系统：语义+图谱查询**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sspaeti/obsidian-note-taking-assistant 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-09", "2026-12-31"]
     y-axis "stars" 67 --> 70
-    line [69, 68, 69, 69]
+    line [69, 68, 69, 68]
 ```
 
-2026-11-30 69 → 2026-12-29 69（+0）
+2026-12-01 69 → 2026-12-31 68（-1）
 
 
 ---

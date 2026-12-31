@@ -1,6 +1,6 @@
 # xiaomochn/openclaw-feishu-swarm
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 36 · TypeScript · 推送 2026-03-18 · [GitHub](https://github.com/xiaomochn/openclaw-feishu-swarm) · 个人维护 · 中文 README
 
 **让飞书群内多个 AI 机器人互相对话的 OpenClaw 插件**
 
@@ -46,12 +46,12 @@ OpenClaw 的飞书多 Bot 协作插件，解决飞书机器人彼此看不到对
 ```mermaid
 xychart-beta
     title "xiaomochn/openclaw-feishu-swarm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-30 36 → 2026-12-29 36（+0）
+2026-12-01 36 → 2026-12-31 36（+0）
 
 
 ---

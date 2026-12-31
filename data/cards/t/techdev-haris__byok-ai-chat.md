@@ -1,6 +1,6 @@
 # techdev-haris/byok-ai-chat
 
-⭐ 3 · Dart · MIT · 推送 2026-12-24 · [GitHub](https://github.com/techdev-haris/byok-ai-chat) · 个人维护
+⭐ 4 · Dart · MIT · 推送 2026-12-24 · [GitHub](https://github.com/techdev-haris/byok-ai-chat) · 个人维护
 
 **自带密钥的多模态 AI 聊天应用，供 Android 与 Windows 使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "techdev-haris/byok-ai-chat 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-25", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-25 3 → 2026-12-30 3（+0）
+2026-12-25 3 → 2026-12-31 4（+1）
 
 
 ---

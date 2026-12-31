@@ -41,6 +41,18 @@
 > L37: 2. **Bilingual Mathematical Foundation** (`math_foundation/en/` and `math_foundation/zh/`): The complete 5-part mat
 > L89: 本公开仓库聚焦服务开源与科研社区，**仅收录两项核心资产**：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mtj5576-tech/sSAM-Math 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-30 6 → 2026-12-31 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f91be75057cb` · [字段定义](../../DATASET.md)*

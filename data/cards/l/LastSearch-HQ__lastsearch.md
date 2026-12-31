@@ -1,6 +1,6 @@
 # LastSearch-HQ/lastsearch
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/LastSearch-HQ/lastsearch) · [官网](https://lastsearch.ai) · 个人维护
 
 **为 AI agent 提供带引用与置信度的联网搜索与事实验证服务**
 
@@ -11,7 +11,7 @@ LastSearch 提供 agent 用的验证与检索基础设施：核心 verify 接口
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ LastSearch 提供 agent 用的验证与检索基础设施：核心 verify 接口
 ```mermaid
 xychart-beta
     title "LastSearch-HQ/lastsearch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

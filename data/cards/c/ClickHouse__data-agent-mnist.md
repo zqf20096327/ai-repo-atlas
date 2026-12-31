@@ -1,6 +1,6 @@
 # ClickHouse/data-agent-mnist
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ClickHouse/data-agent-mnist) · [官网](https://clickhouse.com/blog/agentic-analytics-benchmark-data-agent-mnist) · 组织维护
 
 **用自有 ClickHouse 数仓构建分析型 agent 评测基准的工具集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ClickHouse/data-agent-mnist 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-31 14（+2）
 
 
 ---

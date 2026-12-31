@@ -1,6 +1,6 @@
 # welsione/dsh-mmx-bridge
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 14 · JavaScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/welsione/dsh-mmx-bridge) · [官网](https://www.npmjs.com/package/dsh-mmx-bridge) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 接入 MiniMax 全套多模态能力的插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "welsione/dsh-mmx-bridge 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

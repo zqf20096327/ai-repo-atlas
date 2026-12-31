@@ -1,6 +1,6 @@
 # ratschlab/DeepSpot2Cell
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ratschlab/DeepSpot2Cell) · [官网](https://www.biorxiv.org/content/10.1101/2025.09.23.678121v3) · 组织维护
 
 **从 H&E 图像预测单细胞级空间转录组的研究工具**
 
@@ -11,7 +11,7 @@ DeepSpot2Cell 是一个基于 PyTorch 的深度学习模型实现，以斑点级
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DeepSpot2Cell 是一个基于 PyTorch 的深度学习模型实现，以斑点级
 ```mermaid
 xychart-beta
     title "ratschlab/DeepSpot2Cell 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

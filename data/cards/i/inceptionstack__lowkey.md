@@ -1,6 +1,6 @@
 # inceptionstack/lowkey
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 77 · Shell · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/inceptionstack/lowkey) · 组织维护
 
 **在自有 AWS 账户部署自托管 AI 编码 Agent 全栈的一键安装器**
 
@@ -11,7 +11,7 @@ LowKey Deployer 通过交互式或非交互式安装脚本，将多种 AI 编码
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ LowKey Deployer 通过交互式或非交互式安装脚本，将多种 AI 编码
 ```mermaid
 xychart-beta
     title "inceptionstack/lowkey 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-28", "2026-12-31"]
     y-axis "stars" 74 --> 78
     line [75, 76, 75, 76, 77, 77]
 ```
 
-2026-11-30 75 → 2026-12-29 77（+2）
+2026-12-01 75 → 2026-12-31 77（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # boost-R/FDboost
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · R · 推送 2026-04-12 · [GitHub](https://github.com/boost-R/FDboost) · 组织维护
 
 **R 包：用梯度提升拟合函数数据回归模型**
 
@@ -46,12 +46,12 @@ FDboost 是一个 R 包，通过分量式梯度提升算法拟合函数数据回
 ```mermaid
 xychart-beta
     title "boost-R/FDboost 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L9: PhishGuard is a hybrid machine learning and rule-based cybersecurity analysis platform built with Django and scikit-
 > L12: - **Try Live Demo (No Registration):** Instant URL scanner with controlled test fixtures (`http://http.badssl.com/`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Akshay-M-Gupta/PhishGuard-Smart-phishing-link-detection-and-risk-awareness. 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b7d990a4472c` · [字段定义](../../DATASET.md)*

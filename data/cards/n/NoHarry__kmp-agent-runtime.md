@@ -1,6 +1,6 @@
 # NoHarry/kmp-agent-runtime
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 17 · Kotlin · MIT · 推送 2026-12-29 · [GitHub](https://github.com/NoHarry/kmp-agent-runtime) · 个人维护 · 中文 README
 
 **嵌入 Android/JVM/iOS 应用的 Kotlin agent 运行时**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NoHarry/kmp-agent-runtime 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-20 17 → 2026-12-29 17（+0）
+2026-12-20 17 → 2026-12-31 17（+0）
 
 
 ---

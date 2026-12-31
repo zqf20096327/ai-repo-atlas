@@ -42,6 +42,18 @@
 > L40: |**`/play`** Crew app|participants|A mobile-first, GTA-style mission phone: briefing, round tabs, live standings, a
 > L105:  - Node.js 22 with Express 4. The database is Node's built-in `node:sqlite`, so there are no native modules and it
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vaibhav-pyy/wanted-level-vi 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-30 17 → 2026-12-31 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `88f60d75dd67` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Corbell-AI/evalmonkey
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 40 · Python · Apache-2.0 · 推送 2026-06-11 · [GitHub](https://github.com/Corbell-AI/evalmonkey) · 组织维护
 
 **面向 agent 开发者的本地基准测试与混沌工程 CLI 框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Corbell-AI/evalmonkey 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

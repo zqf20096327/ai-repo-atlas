@@ -1,6 +1,6 @@
 # zhangpelf/wiki-compiler
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 47 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/zhangpelf/wiki-compiler) · [官网](https://skillhub.cn/skills/user_7e6ec712/wiki-compiler) · 个人维护 · 中文 README
 
 **个人知识库编译 Skill：三层架构沉淀笔记并自动生成索引**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zhangpelf/wiki-compiler 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-29"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-12-03", "2026-12-31"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
 ```
 
-2026-12-03 46 → 2026-12-29 46（+0）
+2026-12-03 46 → 2026-12-31 47（+1）
 
 
 ---

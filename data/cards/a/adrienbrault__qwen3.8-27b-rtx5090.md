@@ -1,6 +1,6 @@
 # adrienbrault/qwen3.8-27b-rtx5090
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 28 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/adrienbrault/qwen3.8-27b-rtx5090) · 个人维护
 
 **在 2×RTX 5090 上以 vLLM 服务 Qwen3.8-27B 的配置与实测记录**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "adrienbrault/qwen3.8-27b-rtx5090 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

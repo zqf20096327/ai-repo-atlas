@@ -1,6 +1,6 @@
 # puck-security/puck-scout
 
-⭐ 24 · Go · MIT · 推送 2026-07-06 · [GitHub](https://github.com/puck-security/puck-scout) · [官网](https://puck.security) · 组织维护
+⭐ 23 · Go · MIT · 推送 2026-07-06 · [GitHub](https://github.com/puck-security/puck-scout) · [官网](https://puck.security) · 组织维护
 
 **经 MCP 的端点自治调查工具：自然语言问询得出安全结论**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "puck-security/puck-scout 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 22 --> 25
+    line [24, 23]
 ```
 
-2026-12-01 24 → 2026-12-30 24（+0）
+2026-12-02 24 → 2026-12-31 23（-1）
 
 
 ---

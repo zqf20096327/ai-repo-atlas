@@ -1,6 +1,6 @@
 # ar-gen-tin/rockpile
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 41 · Swift · NOASSERTION · 推送 2026-07-01 · [GitHub](https://github.com/ar-gen-tin/rockpile) · 个人维护 · 中文 README
 
 **栖身 MacBook 刘海区的像素宠物，实时可视化 AI agent 状态**
 
@@ -11,7 +11,7 @@ macOS 桌面应用：在 MacBook 刘海区显示像素小龙虾/寄居蟹，通�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ macOS 桌面应用：在 MacBook 刘海区显示像素小龙虾/寄居蟹，通�
 ```mermaid
 xychart-beta
     title "ar-gen-tin/rockpile 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 40 --> 43
     line [42, 41, 41]
 ```
 
-2026-11-30 42 → 2026-12-29 41（-1）
+2026-12-01 42 → 2026-12-31 41（-1）
 
 
 ---

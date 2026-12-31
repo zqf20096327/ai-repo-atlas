@@ -1,6 +1,6 @@
 # openai/openai-realtime-meeting-assistant
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 282 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/openai/openai-realtime-meeting-assistant) · 组织维护
 
 **语音操控 Kanban 看板的 Realtime API 会议助手示例**
 
@@ -11,7 +11,7 @@ OpenAI 官方提供的 Go 语言示例应用，演示如何用 Realtime API 实�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ OpenAI 官方提供的 Go 语言示例应用，演示如何用 Realtime API 实�
 ```mermaid
 xychart-beta
     title "openai/openai-realtime-meeting-assistant 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-10", "2026-12-24", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 276 --> 282
-    line [277, 278, 279, 280, 281, 281]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-24", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 276 --> 283
+    line [277, 278, 279, 280, 281, 282]
 ```
 
-2026-11-30 277 → 2026-12-29 281（+4）
+2026-12-01 277 → 2026-12-31 282（+5）
 
 
 ---

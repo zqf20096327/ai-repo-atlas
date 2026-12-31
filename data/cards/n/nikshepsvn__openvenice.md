@@ -1,6 +1,6 @@
 # nikshepsvn/openvenice
 
-⭐ 74 · TypeScript · 推送 2026-04-17 · [GitHub](https://github.com/nikshepsvn/openvenice) · 个人维护
+⭐ 75 · TypeScript · 推送 2026-04-17 · [GitHub](https://github.com/nikshepsvn/openvenice) · 个人维护
 
 **Venice AI 的自托管多模态前端：聊天/图像/音频/视频/工作流**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nikshepsvn/openvenice 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-23", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 69 --> 75
-    line [70, 71, 72, 73, 74]
+    title "nikshepsvn/openvenice 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-23", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 69 --> 76
+    line [70, 71, 72, 73, 74, 75]
 ```
 
-2026-12-01 70 → 2026-12-30 74（+4）
+2026-12-02 70 → 2026-12-31 75（+5）
 
 
 ---

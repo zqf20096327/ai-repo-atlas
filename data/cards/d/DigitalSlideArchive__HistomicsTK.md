@@ -1,6 +1,6 @@
 # DigitalSlideArchive/HistomicsTK
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 493 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/DigitalSlideArchive/HistomicsTK) · [官网](https://digitalslidearchive.github.io/HistomicsTK/) · 组织维护
 
 **病理全切片图像分析的 Python 算法工具包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DigitalSlideArchive/HistomicsTK 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-26", "2026-12-31"]
     y-axis "stars" 491 --> 495
     line [492, 493, 494, 493, 494, 493, 493]
 ```
 
-2026-11-30 492 → 2026-12-29 493（+1）
+2026-12-01 492 → 2026-12-31 493（+1）
 
 
 ---

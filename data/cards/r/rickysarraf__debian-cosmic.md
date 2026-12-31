@@ -1,6 +1,6 @@
 # rickysarraf/debian-cosmic
 
-⭐ 12 · Python · 推送 2026-12-06 · [GitHub](https://github.com/rickysarraf/debian-cosmic) · 个人维护
+⭐ 13 · Python · 推送 2026-12-06 · [GitHub](https://github.com/rickysarraf/debian-cosmic) · 个人维护
 
 **为 Debian Testing/Sid 打包 System76 COSMIC 桌面环境的项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rickysarraf/debian-cosmic 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-13", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-13", "2026-12-31"]
     y-axis "stars" 11 --> 14
-    line [12, 13, 12, 12]
+    line [12, 13, 12, 13]
 ```
 
-2026-12-01 12 → 2026-12-30 12（+0）
+2026-12-02 12 → 2026-12-31 13（+1）
 
 
 ---

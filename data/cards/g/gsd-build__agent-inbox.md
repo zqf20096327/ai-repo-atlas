@@ -1,6 +1,6 @@
 # gsd-build/agent-inbox
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 68 · JavaScript · MIT · 推送 2026-04-10 · [GitHub](https://github.com/gsd-build/agent-inbox) · 组织维护
 
 **给 AI agent 提供一次性邮箱的 MCP 服务器，用于验证邮件与测试**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gsd-build/agent-inbox 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-21", "2026-12-31"]
     y-axis "stars" 65 --> 69
     line [66, 67, 68, 68]
 ```
 
-2026-11-30 66 → 2026-12-29 68（+2）
+2026-12-01 66 → 2026-12-31 68（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # dongfangbai-a/Reman
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/dongfangbai-a/Reman) · [官网](https://github.com/dongfangbai-a/Reman#readme) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dongfangbai-a/Reman) · [官网](https://github.com/dongfangbai-a/Reman#readme) · 个人维护 · 中文 README
 
 **多 AI 成员协作运行时：网页端可见的多智能体协作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dongfangbai-a/Reman 星数(近 11 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-31"]
     y-axis "stars" 5 --> 23
     line [6, 7, 10, 11, 12, 14, 15, 17, 21, 22, 22]
 ```
 
-2026-12-01 6 → 2026-12-30 22（+16）
+2026-12-02 6 → 2026-12-31 22（+16）
 
 
 ---

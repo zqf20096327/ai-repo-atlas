@@ -1,6 +1,6 @@
 # nderus/DeepHit-PyTorch
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-07-02 · [GitHub](https://github.com/nderus/DeepHit-PyTorch) · 个人维护
 
 **DeepHit 生存分析模型的 PyTorch 非官方实现**
 
@@ -11,7 +11,7 @@ Lee 等人 DeepHit 模型的 PyTorch 移植版：深度神经网络处理带竞�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Lee 等人 DeepHit 模型的 PyTorch 移植版：深度神经网络处理带竞�
 ```mermaid
 xychart-beta
     title "nderus/DeepHit-PyTorch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 18（+1）
 
 
 ---

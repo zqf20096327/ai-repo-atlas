@@ -1,6 +1,6 @@
 # EhsanShahbazii/messy-jobs-fa
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/EhsanShahbazii/messy-jobs-fa) · [官网](https://ehsanshahbazii.github.io/messy-jobs-fa/) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/EhsanShahbazii/messy-jobs-fa) · [官网](https://ehsanshahbazii.github.io/messy-jobs-fa/) · 个人维护
 
 **《Messy Jobs》一书完整波斯语译本：交互式网页版与可打印 PDF**
 
@@ -39,6 +39,18 @@
 > L6: **ترجمه فارسی کامل از کتاب *Messy Jobs: The Work That AI Cannot Reach* (۲۰۲۶)**
 > L59: - امکانات مطالعه وب در `docs/index.html`: فهرست کشویی تعاملی، حالت صفحه‌به‌صفحه و پیوسته، تغییر اندازه قلم، سه تم (
 > L74: # ۱) ساخت دوباره نسخه وب تعاملی (docs/index.html)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EhsanShahbazii/messy-jobs-fa 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

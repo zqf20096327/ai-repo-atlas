@@ -46,12 +46,12 @@ starsmith 每日自动重建的 GitHub Star 收藏清单：共 4,631 个仓库�
 ```mermaid
 xychart-beta
     title "maxgfr/awesome-stars 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-30"]
+    x-axis ["2026-12-09", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-09 23 → 2026-12-30 23（+0）
+2026-12-09 23 → 2026-12-31 23（+0）
 
 
 ---

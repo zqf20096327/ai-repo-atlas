@@ -1,6 +1,6 @@
 # miladce/Bayesian-network-learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Jupyter Notebook · 推送 2026-05-13 · [GitHub](https://github.com/miladce/Bayesian-network-learning) · 个人维护
 
 **学习贝叶斯网络结构的 Python 实验项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "miladce/Bayesian-network-learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # KittenCN/stock_prediction
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 394 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/KittenCN/stock_prediction) · [官网](https://www.coderfan.com) · 个人维护 · 中文 README
 
 **基于 PyTorch 的股票时间序列预测实验项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "KittenCN/stock_prediction 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-15", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 389 --> 394
-    line [390, 391, 392, 393, 393]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-15", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 389 --> 395
+    line [390, 391, 392, 393, 394]
 ```
 
-2026-11-30 390 → 2026-12-29 393（+3）
+2026-12-01 390 → 2026-12-31 394（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # auto-use/Auto-Use
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 115 · Python · Apache-2.0 · 推送 2026-07-26 · [GitHub](https://github.com/auto-use/Auto-Use) · [官网](https://autouse.netlify.app/) · 个人维护
 
 **让 AI 用自然语言操控电脑的桌面/浏览器自动化框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "auto-use/Auto-Use 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 114 --> 117
     line [116, 115, 115]
 ```
 
-2026-11-30 116 → 2026-12-29 115（-1）
+2026-12-01 116 → 2026-12-31 115（-1）
 
 
 ---

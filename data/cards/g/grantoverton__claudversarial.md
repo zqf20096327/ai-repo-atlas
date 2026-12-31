@@ -1,6 +1,6 @@
 # grantoverton/claudversarial
 
-⭐ 46 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/grantoverton/claudversarial) · 个人维护
+⭐ 47 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/grantoverton/claudversarial) · 个人维护
 
 **审计 AI 生成代码的只读对抗性审查技能文件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "grantoverton/claudversarial 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 43 --> 47
-    line [44, 46]
+    title "grantoverton/claudversarial 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 43 --> 48
+    line [44, 46, 47]
 ```
 
-2026-12-28 44 → 2026-12-30 46（+2）
+2026-12-28 44 → 2026-12-31 47（+3）
 
 
 ---

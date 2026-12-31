@@ -1,6 +1,6 @@
 # manu12121999/GIMP-Selection-Refiner
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 32 · Python · 推送 2026-02-01 · [GitHub](https://github.com/manu12121999/GIMP-Selection-Refiner) · 个人维护
 
 **GIMP 插件：用 SAM2 神经网络细化粗略选区**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "manu12121999/GIMP-Selection-Refiner 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-30 32 → 2026-12-29 32（+0）
+2026-12-01 32 → 2026-12-31 32（+0）
 
 
 ---

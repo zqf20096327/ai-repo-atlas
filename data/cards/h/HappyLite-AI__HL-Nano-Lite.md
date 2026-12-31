@@ -41,6 +41,18 @@ HL-Nano Lite 是 Happy Lite 发布的 63.98M 参数开源权重语言模型，�
 > L18: Built with zero distillation and zero weight cloning, HL-Nano Lite targets lightweight local inference, edge deploy
 > L36: |**HumanEval** (`164`, pass@1)|0.61% (`1/164`)|**4.88%** (`8/164`)|**8.0× lift**|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HappyLite-AI/HL-Nano-Lite 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9d6375d04e44` · [字段定义](../../DATASET.md)*

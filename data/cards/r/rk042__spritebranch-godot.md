@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rk042/spritebranch-godot 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    title "rk042/spritebranch-godot 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 5 --> 9
-    line [6, 8]
+    line [6, 8, 8]
 ```
 
-2026-12-28 6 → 2026-12-30 8（+2）
+2026-12-28 6 → 2026-12-31 8（+2）
 
 
 ---

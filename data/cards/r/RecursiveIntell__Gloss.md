@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RecursiveIntell/Gloss 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "RecursiveIntell/Gloss 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 46 --> 60
-    line [47, 59]
+    line [47, 59, 59]
 ```
 
-2026-12-01 47 → 2026-12-30 59（+12）
+2026-12-02 47 → 2026-12-31 59（+12）
 
 
 ---

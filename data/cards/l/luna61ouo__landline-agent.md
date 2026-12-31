@@ -1,6 +1,6 @@
 # luna61ouo/landline-agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/luna61ouo/landline-agent) · 个人维护 · 中文 README
 
 **让 AI 通过自家固话打用户审批过的电话**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "luna61ouo/landline-agent 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-09", "2026-12-31"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-12-09 36 → 2026-12-29 36（+0）
+2026-12-09 36 → 2026-12-31 36（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # digiLab-ai/twinLab-Interface
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · 推送 2026-02-09 · [GitHub](https://github.com/digiLab-ai/twinLab-Interface) · [官网](https://twinlab.ai/) · 组织维护
 
 **面向工程师的云端概率机器学习仿真代理接口**
 
@@ -45,12 +45,12 @@ digiLab 的 twinLab Python 接口：连接云端概率机器学习服务，用�
 ```mermaid
 xychart-beta
     title "digiLab-ai/twinLab-Interface 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

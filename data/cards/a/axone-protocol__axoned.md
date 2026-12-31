@@ -1,6 +1,6 @@
 # axone-protocol/axoned
 
-⭐ 176 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/axone-protocol/axoned) · [官网](https://axone.xyz) · 组织维护
+⭐ 176 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/axone-protocol/axoned) · [官网](https://axone.xyz) · 组织维护
 
 **面向 AI 资源共享与编排的 Cosmos SDK 公链节点实现**
 
@@ -46,12 +46,12 @@ axoned 是 AXONE 网络（dPoS layer 1）的节点软件，基于 Cosmos SDK 与
 ```mermaid
 xychart-beta
     title "axone-protocol/axoned 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 175 --> 177
     line [176, 176]
 ```
 
-2026-12-01 176 → 2026-12-30 176（+0）
+2026-12-02 176 → 2026-12-31 176（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # educlopez/codevator
 
-⭐ 65 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/educlopez/codevator) · [官网](https://codevator.dev) · 个人维护
+⭐ 65 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/educlopez/codevator) · [官网](https://codevator.dev) · 个人维护
 
 **为 AI 编码 agent 播放背景音乐、agent 停止时静音的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "educlopez/codevator 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-12-01 65 → 2026-12-30 65（+0）
+2026-12-02 65 → 2026-12-31 65（+0）
 
 
 ---

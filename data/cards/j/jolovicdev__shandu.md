@@ -1,6 +1,6 @@
 # jolovicdev/shandu
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/jolovicdev/shandu) · [官网](https://shandu.app) · 个人维护
 
 **本地运行的深度研究 agent：多源检索并审计每条引用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jolovicdev/shandu 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-30 26 → 2026-12-29 27（+1）
+2026-12-01 26 → 2026-12-31 27（+1）
 
 
 ---

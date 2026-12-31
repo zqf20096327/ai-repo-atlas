@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "infobubble/infobubble-support 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 74 --> 77
-    line [76, 75, 75]
+    title "infobubble/infobubble-support 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 74 --> 76
+    line [75, 75]
 ```
 
-2026-12-01 76 → 2026-12-30 75（-1）
+2026-12-02 75 → 2026-12-31 75（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # pozapas/awesome-causal-ai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · 推送 2026-05-13 · [GitHub](https://github.com/pozapas/awesome-causal-ai) · [官网](https://zenodo.org/records/20044980) · 个人维护
 
 **因果 AI 研究资源策展清单：论文、库、数据集与课程索引**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pozapas/awesome-causal-ai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

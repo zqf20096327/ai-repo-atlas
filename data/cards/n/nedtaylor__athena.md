@@ -1,6 +1,6 @@
 # nedtaylor/athena
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 41 · Fortran · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nedtaylor/athena) · 个人维护
 
 **给 Fortran 科学计算用户提供神经网络训练部署库**
 
@@ -11,7 +11,7 @@ ATHENA 是一个用于开发、训练和部署神经网络的 Fortran 库。核�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ ATHENA 是一个用于开发、训练和部署神经网络的 Fortran 库。核�
 ```mermaid
 xychart-beta
     title "nedtaylor/athena 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 38 --> 42
     line [39, 41, 41]
 ```
 
-2026-11-30 39 → 2026-12-29 41（+2）
+2026-12-01 39 → 2026-12-31 41（+2）
 
 
 ---

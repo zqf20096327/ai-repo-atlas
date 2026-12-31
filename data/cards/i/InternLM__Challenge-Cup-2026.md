@@ -1,6 +1,6 @@
 # InternLM/Challenge-Cup-2026
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 25 · Python · 推送 2026-08-06 · [GitHub](https://github.com/InternLM/Challenge-Cup-2026) · 组织维护 · 中文 README
 
 **挑战杯 AI 赛道初赛 baseline：数学推理智能体接口与调试框架**
 
@@ -46,12 +46,12 @@ InternLM 维护的挑战杯人工智能赛道初赛 baseline 仓库：围绕 Int
 ```mermaid
 xychart-beta
     title "InternLM/Challenge-Cup-2026 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-31 25（+0）
 
 
 ---

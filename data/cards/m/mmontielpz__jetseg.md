@@ -1,6 +1,6 @@
 # mmontielpz/jetseg
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 26 · Jupyter Notebook · CC-BY-SA-4.0 · 推送 2026-12-03 · [GitHub](https://github.com/mmontielpz/jetseg) · [官网](https://arxiv.org/abs/2305.11419) · 组织维护
 
 **面向低功耗嵌入式 GPU 的实时语义分割研究模型**
 
@@ -11,7 +11,7 @@ JetSeg 是 2023 年的历史研究实现（存档状态），用 PyTorch 实现�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC-BY-SA-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ JetSeg 是 2023 年的历史研究实现（存档状态），用 PyTorch 实现�
 ```mermaid
 xychart-beta
     title "mmontielpz/jetseg 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

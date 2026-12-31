@@ -1,6 +1,6 @@
 # aclai-lab/SoleData.jl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · Julia · MIT · 推送 2026-09-03 · [GitHub](https://github.com/aclai-lab/SoleData.jl) · 组织维护
 
 **符号 AI 的逻辑数据集结构库，供逻辑模型反复检验**
 
@@ -11,7 +11,7 @@ Julia 包，提供 logiset（逻辑解释的集合）数据结构，作为机器
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Julia 包，提供 logiset（逻辑解释的集合）数据结构，作为机器
 ```mermaid
 xychart-beta
     title "aclai-lab/SoleData.jl 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

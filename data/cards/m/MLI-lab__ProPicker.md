@@ -1,6 +1,6 @@
 # MLI-lab/ProPicker
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Jupyter Notebook · 推送 2026-03-30 · [GitHub](https://github.com/MLI-lab/ProPicker) · 组织维护
 
 **冷冻电子断层扫描图中基于提示的颗粒挑选与微调工具**
 
@@ -44,12 +44,12 @@ ProPicker 的论文实现，面向 cryo-ET 颗粒挑选：提供基于提示的�
 ```mermaid
 xychart-beta
     title "MLI-lab/ProPicker 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

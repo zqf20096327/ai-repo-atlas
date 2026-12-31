@@ -1,6 +1,6 @@
 # roboflow/roboflow-python
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 647 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/roboflow/roboflow-python) · [官网](https://docs.roboflow.com/python) · 组织维护
 
 **Roboflow 官方 Python SDK：管理视觉数据集、训练与部署**
 
@@ -11,7 +11,7 @@ Roboflow 平台的官方 Python 包，用于以代码方式与托管在 Roboflow
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Roboflow 平台的官方 Python 包，用于以代码方式与托管在 Roboflow
 ```mermaid
 xychart-beta
     title "roboflow/roboflow-python 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-21", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-21", "2026-12-24", "2026-12-31"]
     y-axis "stars" 640 --> 648
     line [641, 642, 643, 644, 645, 646, 647, 647]
 ```
 
-2026-11-30 641 → 2026-12-29 647（+6）
+2026-12-01 641 → 2026-12-31 647（+6）
 
 
 ---

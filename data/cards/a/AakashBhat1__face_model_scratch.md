@@ -1,6 +1,6 @@
 # AakashBhat1/face_model_scratch
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-04-09 · [GitHub](https://github.com/AakashBhat1/face_model_scratch) · 个人维护
 
 **从零训练人脸嵌入模型的 PyTorch 度量学习核心**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AakashBhat1/face_model_scratch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

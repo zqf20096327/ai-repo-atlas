@@ -1,6 +1,6 @@
 # newfound-labs/promptlean
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/newfound-labs/promptlean) · [官网](https://newfound-labs.github.io/promptlean/) · 组织维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/newfound-labs/promptlean) · [官网](https://newfound-labs.github.io/promptlean/) · 组织维护
 
 **面向开发者与创作者的省 token 提示词开源库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "newfound-labs/promptlean 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-30"]
+    title "newfound-labs/promptlean 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-30", "2026-12-31"]
     y-axis "stars" 13 --> 16
-    line [15, 14]
+    line [15, 14, 14]
 ```
 
-2026-12-13 15 → 2026-12-30 14（-1）
+2026-12-13 15 → 2026-12-31 14（-1）
 
 
 ---

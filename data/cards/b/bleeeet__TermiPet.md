@@ -1,6 +1,6 @@
 # bleeeet/TermiPet
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 85 · Swift · Apache-2.0 · 推送 2026-09-16 · [GitHub](https://github.com/bleeeet/TermiPet) · [官网](https://github.com/bleeeet/TermiPet/releases/tag/v0.1) · 个人维护 · 中文 README
 
 **macOS 终端桌宠：陪伴 Claude Code 并查看状态与用量**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bleeeet/TermiPet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 84 --> 86
     line [85, 85]
 ```
 
-2026-11-30 85 → 2026-12-29 85（+0）
+2026-12-01 85 → 2026-12-31 85（+0）
 
 
 ---

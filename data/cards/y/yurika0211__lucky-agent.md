@@ -1,6 +1,6 @@
 # yurika0211/lucky-agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 17 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yurika0211/lucky-agent) · [官网](https://yurika0211.github.io/lucky-agent/) · 个人维护 · 中文 README
 
 **Go 语言的 Agent 框架：长任务规划与记忆基础设施**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yurika0211/lucky-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

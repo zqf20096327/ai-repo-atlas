@@ -1,6 +1,6 @@
 # ppradyoth/prompt-injection-ctf
 
-⭐ 104 · HTML · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ppradyoth/prompt-injection-ctf) · [官网](https://knowyourai.live/ctf) · 个人维护
+⭐ 105 · HTML · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ppradyoth/prompt-injection-ctf) · [官网](https://knowyourai.live/ctf) · 个人维护
 
 **免费的提示注入 CTF 与 AI 红队练习场：65 个安全实验**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ppradyoth/prompt-injection-ctf 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 103 --> 105
-    line [104, 104]
+    x-axis ["2026-12-28", "2026-12-31"]
+    y-axis "stars" 103 --> 106
+    line [104, 105]
 ```
 
-2026-12-28 104 → 2026-12-30 104（+0）
+2026-12-28 104 → 2026-12-31 105（+1）
 
 
 ---

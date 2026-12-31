@@ -1,6 +1,6 @@
 # MRMANASRAKHOLIA/my-linkedin-studio
 
-⭐ 20 · TypeScript · 推送 2026-12-29 · [GitHub](https://github.com/MRMANASRAKHOLIA/my-linkedin-studio) · 个人维护
+⭐ 20 · TypeScript · 推送 2026-12-30 · [GitHub](https://github.com/MRMANASRAKHOLIA/my-linkedin-studio) · 个人维护
 
 **面向个人 LinkedIn 运营的 AI 内容工作台：调研到发布到分析**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MRMANASRAKHOLIA/my-linkedin-studio 星数(近 8 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-27", "2026-12-30"]
+    title "MRMANASRAKHOLIA/my-linkedin-studio 星数(近 9 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-27", "2026-12-30", "2026-12-31"]
     y-axis "stars" 10 --> 25
-    line [11, 14, 19, 21, 22, 24, 22, 20]
+    line [11, 14, 19, 21, 22, 24, 22, 20, 20]
 ```
 
-2026-12-10 11 → 2026-12-30 20（+9）
+2026-12-10 11 → 2026-12-31 20（+9）
 
 
 ---

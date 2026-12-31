@@ -1,6 +1,6 @@
 # xulogin/GeeLo
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/xulogin/GeeLo) · 个人维护 · 中文 README
 
 **让 AI 编码工具自主运行并调通 GEE 脚本的 skill 工作流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xulogin/GeeLo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 13 --> 17
+    line [14, 16]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 16（+2）
 
 
 ---

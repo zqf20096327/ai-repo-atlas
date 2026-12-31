@@ -1,6 +1,6 @@
 # muhittincamdali/SwiftAI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Swift · MIT · 推送 2026-10-29 · [GitHub](https://github.com/muhittincamdali/SwiftAI) · [官网](https://muhittincamdali.github.io/SwiftAI/documentation/swiftai/) · 个人维护
 
 **给 Swift 应用开发者：在设备端纯 Swift 训练运行经典 ML 模型**
 
@@ -11,7 +11,7 @@ SwiftAI 是一个零依赖的 Swift 包，面向 Apple 平台上的应用开发�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ SwiftAI 是一个零依赖的 Swift 包，面向 Apple 平台上的应用开发�
 ```mermaid
 xychart-beta
     title "muhittincamdali/SwiftAI 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-23 10 → 2026-12-29 10（+0）
+2026-12-23 10 → 2026-12-31 10（+0）
 
 
 ---

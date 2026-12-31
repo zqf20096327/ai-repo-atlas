@@ -1,6 +1,6 @@
 # arafkarsh/ms-springboot-ai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 41 · Java · Apache-2.0 · 推送 2026-07-18 · [GitHub](https://github.com/arafkarsh/ms-springboot-ai) · [官网](https://www.arafkarsh.com) · 个人维护
 
 **Java 23 + SpringBoot 3.4.1 的生成式 AI 示例集（LangChain4J/DL4J）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arafkarsh/ms-springboot-ai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

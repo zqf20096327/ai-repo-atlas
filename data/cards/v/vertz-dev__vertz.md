@@ -46,12 +46,12 @@ TypeScript 全栈框架，用单一 schema 生成类型化的数据库 ORM（Pos
 ```mermaid
 xychart-beta
     title "vertz-dev/vertz 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-12-01 46 → 2026-12-30 46（+0）
+2026-12-02 46 → 2026-12-31 46（+0）
 
 
 ---

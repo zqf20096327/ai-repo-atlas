@@ -1,6 +1,6 @@
 # zhaopeizhao41-ops/optiforge
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/zhaopeizhao41-ops/optiforge) · 个人维护 · 中文 README
 
 **光学工程师的 AI 原生光学设计工作室与 Zemax MCP 工具服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zhaopeizhao41-ops/optiforge 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 12
-    line [3, 10, 11, 11]
+    x-axis ["2026-10-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 2 --> 13
+    line [3, 10, 11, 12]
 ```
 
-2026-10-26 3 → 2026-12-29 11（+8）
+2026-10-26 3 → 2026-12-31 12（+9）
 
 
 ---

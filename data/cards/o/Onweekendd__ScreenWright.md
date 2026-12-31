@@ -1,6 +1,6 @@
 # Onweekendd/ScreenWright
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 30 · TypeScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/Onweekendd/ScreenWright) · [官网](https://screenwright.design) · 个人维护 · 中文 README
 
 **用自然语言或 Figma 链接搭数据大屏的 AI 原生 BI 编辑器**
 
@@ -11,7 +11,7 @@ B/S 架构的数据大屏/BI 可视化编辑器：编辑器（Vue 3）与 Agent 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ B/S 架构的数据大屏/BI 可视化编辑器：编辑器（Vue 3）与 Agent 
 ```mermaid
 xychart-beta
     title "Onweekendd/ScreenWright 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

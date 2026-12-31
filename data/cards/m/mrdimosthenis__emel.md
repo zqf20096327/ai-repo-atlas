@@ -1,6 +1,6 @@
 # mrdimosthenis/emel
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 116 · Gleam · 推送 2026-12-17 · [GitHub](https://github.com/mrdimosthenis/emel) · [官网](https://hexdocs.pm/emel/) · 个人维护
 
 **为 Erlang/Elixir/Gleam 生态提供的函数式机器学习库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mrdimosthenis/emel 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-31"]
     y-axis "stars" 114 --> 117
     line [115, 116, 116]
 ```
 
-2026-12-18 115 → 2026-12-29 116（+1）
+2026-12-18 115 → 2026-12-31 116（+1）
 
 
 ---

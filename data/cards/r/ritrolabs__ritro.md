@@ -1,6 +1,6 @@
 # ritrolabs/ritro
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/ritrolabs/ritro) · [官网](https://ritro.vercel.app) · 个人维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/ritrolabs/ritro) · [官网](https://ritro.vercel.app) · 个人维护
 
 **个人链接存档工具：AI 自动打标签并定时把存档推回给你**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ritrolabs/ritro 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-01 13 → 2026-12-30 13（+0）
+2026-12-02 13 → 2026-12-31 13（+0）
 
 
 ---

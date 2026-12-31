@@ -1,6 +1,6 @@
 # Projects-Developer/Top-10-BCA-Final-Year-Projects
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 22 · 推送 2026-01-22 · [GitHub](https://github.com/Projects-Developer/Top-10-BCA-Final-Year-Projects) · [官网](https://www.finalproject.in/) · 个人维护
 
 **面向 BCA 毕业生的 10+ 个毕业设计项目合集（含代码/文档/视频）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Projects-Developer/Top-10-BCA-Final-Year-Projects 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

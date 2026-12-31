@@ -1,6 +1,6 @@
 # devstermarts/Notebooks
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 40 · Jupyter Notebook · 推送 2026-11-16 · [GitHub](https://github.com/devstermarts/Notebooks) · 个人维护
 
 **在 Kaggle 上训练神经音频与潜扩散模型的笔记本集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "devstermarts/Notebooks 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

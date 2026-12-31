@@ -1,6 +1,6 @@
 # Guilherme-M-Mateus/keyframe-coach
 
-⭐ 19 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/Guilherme-M-Mateus/keyframe-coach) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/Guilherme-M-Mateus/keyframe-coach) · 个人维护
 
 **驱动 Blender 做游戏动画的 Claude Code 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Guilherme-M-Mateus/keyframe-coach 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-23", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 9 --> 20
-    line [10, 12, 13, 15, 16, 17, 18, 19, 19]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-23", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 9 --> 21
+    line [10, 12, 13, 15, 16, 17, 18, 19, 20]
 ```
 
-2026-12-01 10 → 2026-12-30 19（+9）
+2026-12-02 10 → 2026-12-31 20（+10）
 
 
 ---

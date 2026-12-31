@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "iArunava/YOLOv3-Object-Detection-with-OpenCV 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 359 --> 361
     line [360, 360]
 ```
 
-2026-12-01 360 → 2026-12-30 360（+0）
+2026-12-02 360 → 2026-12-31 360（+0）
 
 
 ---

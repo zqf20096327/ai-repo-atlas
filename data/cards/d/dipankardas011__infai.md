@@ -1,6 +1,6 @@
 # dipankardas011/infai
 
-⭐ 15 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/dipankardas011/infai) · [官网](https://infai.dipankar-das.com/) · 个人维护
+⭐ 16 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/dipankardas011/infai) · [官网](https://infai.dipankar-das.com/) · 个人维护
 
 **终端里的本地推理控制台与守护进程式 Agent 运行环境**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dipankardas011/infai 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-12-01 15 → 2026-12-30 15（+0）
+2026-12-02 15 → 2026-12-31 16（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # PyTorchKR/tutorials-kr
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 377 · Jupyter Notebook · BSD-3-Clause · 推送 2026-07-28 · [GitHub](https://github.com/PyTorchKR/tutorials-kr) · [官网](http://tutorials.pytorch.kr) · 组织维护
 
 **PyTorch 官方教程的韩语翻译仓库**
 
@@ -11,7 +11,7 @@ PyTorchKR 维护的社区仓库，将 PyTorch 官方教程（基于 pytorch/tuto
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ PyTorchKR 维护的社区仓库，将 PyTorch 官方教程（基于 pytorch/tuto
 ```mermaid
 xychart-beta
     title "PyTorchKR/tutorials-kr 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-19", "2026-12-31"]
     y-axis "stars" 374 --> 378
     line [375, 376, 377, 377]
 ```
 
-2026-11-30 375 → 2026-12-29 377（+2）
+2026-12-01 375 → 2026-12-31 377（+2）
 
 
 ---

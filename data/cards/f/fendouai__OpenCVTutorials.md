@@ -1,6 +1,6 @@
 # fendouai/OpenCVTutorials
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 1,440 · Python · Apache-2.0 · 推送 2026-07-28 · [GitHub](https://github.com/fendouai/OpenCVTutorials) · [官网](http://woshicver.com/) · 个人维护 · 中文 README
 
 **OpenCV-Python 4.1 官方教程的中文翻译文档**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "fendouai/OpenCVTutorials 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-31"]
     y-axis "stars" 1438 --> 1441
     line [1440, 1439, 1440, 1440]
 ```
 
-2026-11-30 1,440 → 2026-12-29 1,440（+0）
+2026-12-01 1,440 → 2026-12-31 1,440（+0）
 
 
 ---

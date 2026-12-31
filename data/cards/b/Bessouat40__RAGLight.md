@@ -1,6 +1,6 @@
 # Bessouat40/RAGLight
 
-⭐ 672 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Bessouat40/RAGLight) · [官网](https://raglight.mintlify.app/) · 个人维护
+⭐ 671 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Bessouat40/RAGLight) · [官网](https://raglight.mintlify.app/) · 个人维护
 
 **模块化 RAG 框架：可插拔 LLM/嵌入/向量库的检索增强生成管线**
 
@@ -45,12 +45,12 @@ RAGLight 4 是一个小型类型化的 Python 工具包，用于组装经典与 
 ```mermaid
 xychart-beta
     title "Bessouat40/RAGLight 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-25", "2026-12-31"]
     y-axis "stars" 670 --> 673
-    line [671, 672, 672]
+    line [671, 672, 671]
 ```
 
-2026-12-01 671 → 2026-12-30 672（+1）
+2026-12-02 671 → 2026-12-31 671（+0）
 
 
 ---

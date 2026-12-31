@@ -1,6 +1,6 @@
 # Escap1ng/math-modeling-skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 25 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Escap1ng/math-modeling-skill) · 个人维护 · 中文 README
 
 **数学建模竞赛全流程 AI 技能：从赛题到论文定稿**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Escap1ng/math-modeling-skill 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-17", "2026-12-31"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 25]
 ```
 
-2026-11-30 22 → 2026-12-29 24（+2）
+2026-12-01 22 → 2026-12-31 25（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # elliotwutingfeng/SpamdexingSites
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · BSD-3-Clause · 推送 2026-01-29 · [GitHub](https://github.com/elliotwutingfeng/SpamdexingSites) · 个人维护
 
 **阻断搜索引擎垃圾优化网站（spamdexing）的 URL 屏蔽列表源**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "elliotwutingfeng/SpamdexingSites 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 31（+1）
 
 
 ---

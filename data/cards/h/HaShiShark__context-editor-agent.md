@@ -1,6 +1,6 @@
 # HaShiShark/context-editor-agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 39 · Python · GPL-3.0 · 推送 2026-08-05 · [GitHub](https://github.com/HaShiShark/context-editor-agent) · 个人维护 · 中文 README
 
 **桌面 AI 聊天客户端：可视化并让第二个 AI 精确编辑上下文**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HaShiShark/context-editor-agent 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-18", "2026-12-31"]
     y-axis "stars" 38 --> 44
     line [43, 40, 39, 39]
 ```
 
-2026-11-30 43 → 2026-12-29 39（-4）
+2026-12-01 43 → 2026-12-31 39（-4）
 
 
 ---

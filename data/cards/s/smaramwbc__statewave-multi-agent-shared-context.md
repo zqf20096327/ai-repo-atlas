@@ -46,12 +46,12 @@ Statewave 生态的示例仓库：用 Planner/Coder/Reviewer 三个 Python CLI A
 ```mermaid
 xychart-beta
     title "smaramwbc/statewave-multi-agent-shared-context 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-31"]
     y-axis "stars" 32 --> 35
     line [34, 33, 33]
 ```
 
-2026-12-01 34 → 2026-12-30 33（-1）
+2026-12-02 34 → 2026-12-31 33（-1）
 
 
 ---

@@ -41,6 +41,18 @@ ESP-DL v3.3.18 的 MicroPython 绑定，运行在 MicroPython v1.29.0 与 ESP-ID
 > L22: |`FaceDetector`|`MP_DL_FACE_DETECTOR_ENABLED`|MSRMNP (`0.18 MB`) / ESPDet (`0.46 MB`)|Faces + 5 facial landmarks (M
 > L3: MicroPython bindings for **ESP-DL v3.3.18** running on **MicroPython v1.29.0** and **ESP-IDF v5.5.4**, with **MicroP
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cnadler86/mp_esp_dl_models 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-30 16 → 2026-12-31 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `4b6c889aaab3` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L17: ### List of tools, libraries and concepts
 > L153: **Notes and Study Material**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xandie985/gradient-ascent 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 352 --> 354
+    line [353, 353]
+```
+
+2026-12-30 353 → 2026-12-31 353（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `63a16a776f4a` · [字段定义](../../DATASET.md)*

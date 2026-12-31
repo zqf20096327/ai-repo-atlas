@@ -44,12 +44,12 @@ Node.js 编写的模块化 WhatsApp 自动化项目，基于 Baileys 库实现�
 ```mermaid
 xychart-beta
     title "blazetech-glitch/BLAZE-XMD 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-01 17 → 2026-12-30 17（+0）
+2026-12-02 17 → 2026-12-31 17（+0）
 
 
 ---

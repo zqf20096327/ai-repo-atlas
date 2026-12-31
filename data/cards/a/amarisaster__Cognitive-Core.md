@@ -1,6 +1,6 @@
 # amarisaster/Cognitive-Core
 
-⭐ 17 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/amarisaster/Cognitive-Core) · 个人维护
+⭐ 17 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/amarisaster/Cognitive-Core) · 个人维护
 
 **AI 伴侣的认知持久层：MCP 记忆/情绪/身份/漂移检测服务**
 
@@ -45,12 +45,12 @@ CogCor 是部署在 Cloudflare Workers + Supabase 上的 MCP 服务器，为 AI 
 ```mermaid
 xychart-beta
     title "amarisaster/Cognitive-Core 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-27", "2026-12-31"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-12-01 15 → 2026-12-30 17（+2）
+2026-12-02 15 → 2026-12-31 17（+2）
 
 
 ---

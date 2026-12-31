@@ -1,6 +1,6 @@
 # nintendoitsaso-wq/coregold-openai-anthropic-api-billing-circuit-breaker-guide
 
-⭐ 20 · 推送 2026-12-28 · [GitHub](https://github.com/nintendoitsaso-wq/coregold-openai-anthropic-api-billing-circuit-breaker-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 26 · 推送 2026-12-28 · [GitHub](https://github.com/nintendoitsaso-wq/coregold-openai-anthropic-api-billing-circuit-breaker-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **用预付虚拟卡控制 OpenAI/Anthropic API 支出的绑卡教程**
 
@@ -38,6 +38,18 @@
 > L2: 把 OpenAI API 或 Anthropic API 接进自己的小程序、脚本或自动化工作流，最怕代码出 Bug 一夜烧光预算？这篇纯干货教程教你用 CoreGold 预付虚拟卡做最硬的物理级支出锁。
 > L3: # ⚡ OpenAI / Anthropic API 绑卡教程：用 CoreGold 给接口调用装上“物理保险丝”
 > L27: 1. 在 **CoreGold「卡片管理」** 复制 **卡号、有效期、CVV** 与 **北美账单地址**，填入 OpenAI 或 Anthropic 的 `Billing` 页面。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nintendoitsaso-wq/coregold-openai-anthropic-api-billing-circuit-breaker-guide 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 19 --> 27
+    line [20, 26]
+```
+
+2026-12-30 20 → 2026-12-31 26（+6）
 
 
 ---

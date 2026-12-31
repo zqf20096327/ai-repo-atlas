@@ -1,6 +1,6 @@
 # neverbiasu/ComfyUI-SAM2
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 267 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/neverbiasu/ComfyUI-SAM2) · 个人维护
 
 **将 Segment Anything 2 接入 ComfyUI 的图像分割扩展节点**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点扩展，把 SAM2（Segment Anything 2）适配进 ComfyU
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ComfyUI 自定义节点扩展，把 SAM2（Segment Anything 2）适配进 ComfyU
 ```mermaid
 xychart-beta
     title "neverbiasu/ComfyUI-SAM2 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-26", "2026-12-31"]
     y-axis "stars" 264 --> 268
     line [265, 266, 267, 267]
 ```
 
-2026-11-30 265 → 2026-12-29 267（+2）
+2026-12-01 265 → 2026-12-31 267（+2）
 
 
 ---

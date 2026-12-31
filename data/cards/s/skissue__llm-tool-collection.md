@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "skissue/llm-tool-collection 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 98 --> 101
-    line [99, 100, 100]
+    title "skissue/llm-tool-collection 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 99 --> 101
+    line [100, 100]
 ```
 
-2026-12-01 99 → 2026-12-30 100（+1）
+2026-12-02 100 → 2026-12-31 100（+0）
 
 
 ---

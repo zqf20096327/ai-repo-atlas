@@ -1,6 +1,6 @@
 # by256/imagedataextractor
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-07-27 · [GitHub](https://github.com/by256/imagedataextractor) · [官网](https://imagedataextractor.org) · 个人维护
 
 **纳米颗粒电镜图像定量分析库：分割、定位与尺度提取**
 
@@ -11,7 +11,7 @@ Python 库 imagedataextractor，面向电子显微镜纳米颗粒图像的量化
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Python 库 imagedataextractor，面向电子显微镜纳米颗粒图像的量化
 ```mermaid
 xychart-beta
     title "by256/imagedataextractor 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

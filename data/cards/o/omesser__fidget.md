@@ -1,6 +1,6 @@
 # omesser/fidget
 
-⭐ 13 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/omesser/fidget) · [官网](https://omesser.github.io/fidget/) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/omesser/fidget) · [官网](https://omesser.github.io/fidget/) · 个人维护
 
 **桌面宠物应用，可接入已有 AI Agent 进行对话与执行任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "omesser/fidget 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-22", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-22", "2026-12-27", "2026-12-31"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 13, 13]
 ```
 
-2026-12-01 12 → 2026-12-30 13（+1）
+2026-12-02 12 → 2026-12-31 13（+1）
 
 
 ---

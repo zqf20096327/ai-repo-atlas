@@ -40,6 +40,18 @@
 > L3: VectorDB is a simple, lightweight, fully local, end-to-end solution for using embeddings-based text retrieval.
 > L11: - Text chunking, embeddings and vector search in one small package, with no server to run
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kagisearch/vectordb 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 806 --> 808
+    line [807, 807]
+```
+
+2026-12-30 807 → 2026-12-31 807（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0d6a372aa6ec` · [字段定义](../../DATASET.md)*

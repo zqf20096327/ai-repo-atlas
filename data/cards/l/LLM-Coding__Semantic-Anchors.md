@@ -1,6 +1,6 @@
 # LLM-Coding/Semantic-Anchors
 
-⭐ 558 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/LLM-Coding/Semantic-Anchors) · [官网](https://llm-coding.github.io/Semantic-Anchors/)
+⭐ 559 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/LLM-Coding/Semantic-Anchors) · [官网](https://llm-coding.github.io/Semantic-Anchors/)
 
 **面向 LLM 使用者的 230+ 语义锚点术语编目清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LLM-Coding/Semantic-Anchors 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-20", "2026-12-24", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 548 --> 559
-    line [549, 550, 552, 553, 554, 555, 556, 557, 558]
+    title "LLM-Coding/Semantic-Anchors 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-20", "2026-12-24", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 548 --> 560
+    line [549, 550, 552, 553, 554, 555, 556, 557, 558, 559]
 ```
 
-2026-12-01 549 → 2026-12-30 558（+9）
+2026-12-02 549 → 2026-12-31 559（+10）
 
 
 ---

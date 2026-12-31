@@ -1,6 +1,6 @@
 # msainsburydale/NeuralEstimators.jl
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 65 · Julia · MIT · 推送 2026-12-28 · [GitHub](https://github.com/msainsburydale/NeuralEstimators.jl) · 个人维护
 
 **面向似然不可解场景的 Julia 神经网络仿真推断包**
 
@@ -11,7 +11,7 @@ Julia 语言包，提供基于神经网络的仿真式（似然无关）参数�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Julia 语言包，提供基于神经网络的仿真式（似然无关）参数�
 ```mermaid
 xychart-beta
     title "msainsburydale/NeuralEstimators.jl 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-12", "2026-12-31"]
     y-axis "stars" 62 --> 66
     line [63, 64, 65, 65]
 ```
 
-2026-11-30 63 → 2026-12-29 65（+2）
+2026-12-01 63 → 2026-12-31 65（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # eriktaveras/pana-companion
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 30 · C · MIT · 推送 2026-10-31 · [GitHub](https://github.com/eriktaveras/pana-companion) · 个人维护
 
 **在 Waveshare 圆屏上给你的 AI 代理一张脸和一副嗓子**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "eriktaveras/pana-companion 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-15", "2026-12-31"]
     y-axis "stars" 27 --> 31
     line [28, 29, 30, 30]
 ```
 
-2026-11-30 28 → 2026-12-29 30（+2）
+2026-12-01 28 → 2026-12-31 30（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # irdanish11/lstm-sentence-autocomplete
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 27 · Python · 推送 2026-12-05 · [GitHub](https://github.com/irdanish11/lstm-sentence-autocomplete) · 个人维护
 
 **面向开发者的词级 LSTM 句子自动补全模型与流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "irdanish11/lstm-sentence-autocomplete 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-06", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-12-06 27 → 2026-12-29 27（+0）
+2026-12-06 27 → 2026-12-31 27（+0）
 
 
 ---

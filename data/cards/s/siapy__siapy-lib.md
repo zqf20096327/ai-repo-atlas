@@ -1,6 +1,6 @@
 # siapy/siapy-lib
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 114 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/siapy/siapy-lib) · [官网](https://siapy.github.io/siapy-lib/) · 组织维护
 
 **科研用的光谱图像处理与分析 Python 库**
 
@@ -11,7 +11,7 @@ SiaPy 是面向科学与学术用途的 Python 库，提供光谱图像的读取
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ SiaPy 是面向科学与学术用途的 Python 库，提供光谱图像的读取
 ```mermaid
 xychart-beta
     title "siapy/siapy-lib 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 113 --> 115
     line [114, 114]
 ```
 
-2026-11-30 114 → 2026-12-29 114（+0）
+2026-12-01 114 → 2026-12-31 114（+0）
 
 
 ---

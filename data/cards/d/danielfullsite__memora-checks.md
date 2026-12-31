@@ -1,6 +1,6 @@
 # danielfullsite/memora-checks
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/danielfullsite/memora-checks) · [官网](https://memora.services/try#own) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/danielfullsite/memora-checks) · [官网](https://memora.services/try?utm_source=github#pair) · 个人维护
 
 **本地 RAG 检索回归检查工具：比对版本间答案来源 ID 变化**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "danielfullsite/memora-checks 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-28", "2026-12-30"]
+    title "danielfullsite/memora-checks 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 8
-    line [3, 4, 7]
+    line [3, 4, 7, 7]
 ```
 
-2026-12-24 3 → 2026-12-30 7（+4）
+2026-12-24 3 → 2026-12-31 7（+4）
 
 
 ---

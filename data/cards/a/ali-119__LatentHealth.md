@@ -1,6 +1,6 @@
 # ali-119/LatentHealth
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-11-10 · [GitHub](https://github.com/ali-119/LatentHealth) · 个人维护
 
 **面向公众的健康数据分析项目：从调查数据做患者表型分组与糖尿病风险打分**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ali-119/LatentHealth 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

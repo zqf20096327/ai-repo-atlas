@@ -1,6 +1,6 @@
 # sliday/resume-job-matcher
 
-⭐ 280 · TypeScript · 推送 2026-08-31 · [GitHub](https://github.com/sliday/resume-job-matcher) · 个人维护
+⭐ 281 · TypeScript · 推送 2026-08-31 · [GitHub](https://github.com/sliday/resume-job-matcher) · 个人维护
 
 **AI 简历筛选 CLI：硬性门槛先淘汰，每项评分引用简历原文**
 
@@ -45,13 +45,13 @@ TypeScript 命令行工具，将一个文件夹内的简历 PDF 与职位描述�
 
 ```mermaid
 xychart-beta
-    title "sliday/resume-job-matcher 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-18", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 274 --> 281
-    line [275, 276, 278, 279, 280, 280]
+    title "sliday/resume-job-matcher 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-18", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 275 --> 282
+    line [276, 278, 279, 280, 281]
 ```
 
-2026-12-01 275 → 2026-12-30 280（+5）
+2026-12-02 276 → 2026-12-31 281（+5）
 
 
 ---

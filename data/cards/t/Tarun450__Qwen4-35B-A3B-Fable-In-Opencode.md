@@ -1,6 +1,6 @@
 # Tarun450/Qwen4-35B-A3B-Fable-In-Opencode
 
-⭐ 11 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Tarun450/Qwen4-35B-A3B-Fable-In-Opencode) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Kaggle 免费 T4 上用 llama.cpp 跑 Qwen4-35B 并接入 OpenCode 的部署指南**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-24g` | |

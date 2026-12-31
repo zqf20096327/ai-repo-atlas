@@ -1,6 +1,6 @@
 # thuml/awesome-multi-task-learning
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 842 · 推送 2026-03-03 · [GitHub](https://github.com/thuml/awesome-multi-task-learning) · [官网](https://github.com/thuml/awesome-multi-task-learning) · 组织维护
 
 **多任务学习（MTL）数据集、代码库与论文的策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "thuml/awesome-multi-task-learning 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-31"]
     y-axis "stars" 841 --> 844
-    line [843, 842, 843, 843]
+    line [843, 842, 843, 842]
 ```
 
-2026-11-30 843 → 2026-12-29 843（+0）
+2026-12-01 843 → 2026-12-31 842（-1）
 
 
 ---

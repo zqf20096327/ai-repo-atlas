@@ -1,6 +1,6 @@
 # langchain-ai/retrieval-agent-template
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 186 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/langchain-ai/retrieval-agent-template) · 组织维护
 
 **LangGraph 检索问答 Agent 起步模板，供开发者定制**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/retrieval-agent-template 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 182 --> 186
-    line [183, 184, 185, 185]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 182 --> 187
+    line [183, 184, 185, 186]
 ```
 
-2026-11-30 183 → 2026-12-29 185（+2）
+2026-12-01 183 → 2026-12-31 186（+3）
 
 
 ---

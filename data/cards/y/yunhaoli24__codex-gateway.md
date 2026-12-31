@@ -1,6 +1,6 @@
 # yunhaoli24/codex-gateway
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 40 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yunhaoli24/codex-gateway) · 个人维护 · 中文 README
 
 **自托管 Web 前端与 SSH 网关，浏览器管理远程 Codex 会话**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yunhaoli24/codex-gateway 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-26", "2026-12-31"]
     y-axis "stars" 39 --> 42
     line [40, 41, 40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

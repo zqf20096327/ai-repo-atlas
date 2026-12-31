@@ -1,6 +1,6 @@
 # StigLidu/AdaExplore
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/StigLidu/AdaExplore) · 组织维护
 
 **LLM 驱动 GPU kernel 生成的论文官方实现**
 
@@ -11,7 +11,7 @@ COLM-LLA 2026 论文 AdaExplore 的研究代码库，面向 LLM 驱动的 GPU ke
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ COLM-LLA 2026 论文 AdaExplore 的研究代码库，面向 LLM 驱动的 GPU ke
 ```mermaid
 xychart-beta
     title "StigLidu/AdaExplore 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-30 24 → 2026-12-29 25（+1）
+2026-12-01 24 → 2026-12-31 25（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # YeyingLab/S-Aware-network
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 90 · HTML · 推送 2026-12-22 · [GitHub](https://github.com/YeyingLab/S-Aware-network) · [官网](https://arxiv.org/abs/2211.14751) · 组织维护
 
 **从单张图像估计反射层的研究实现（AAAI 2023）**
 
@@ -45,12 +45,12 @@ AAAI 2023 论文《Estimating Reflectance Layer from A Single Image: Integrating
 ```mermaid
 xychart-beta
     title "YeyingLab/S-Aware-network 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-31"]
     y-axis "stars" 89 --> 91
     line [90, 90]
 ```
 
-2026-12-23 90 → 2026-12-29 90（+0）
+2026-12-23 90 → 2026-12-31 90（+0）
 
 
 ---

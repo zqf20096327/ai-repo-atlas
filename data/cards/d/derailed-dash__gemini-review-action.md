@@ -1,6 +1,6 @@
 # derailed-dash/gemini-review-action
 
-⭐ 21 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/derailed-dash/gemini-review-action) · [官网](https://github.com/derailed-dash/gemini-review-action) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/derailed-dash/gemini-review-action) · [官网](https://github.com/derailed-dash/gemini-review-action) · 个人维护
 
 **以 GitHub Action 运行的 Gemini PR 审查与 Issue 自动分诊工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "derailed-dash/gemini-review-action 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-12-01 21 → 2026-12-30 21（+0）
+2026-12-02 21 → 2026-12-31 21（+0）
 
 
 ---

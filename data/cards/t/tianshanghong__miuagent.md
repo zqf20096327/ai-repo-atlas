@@ -1,6 +1,6 @@
 # tianshanghong/miuagent
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tianshanghong/miuagent) · [官网](https://miuagent.com) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/tianshanghong/miuagent) · [官网](https://miuagent.com/) · 个人维护 · 中文 README
 
 **在浏览器中零安装运行 DeepSeek Harness agent 的工作区**
 
@@ -46,13 +46,13 @@ miuAgent 在浏览器 Web Worker 中完整运行 DeepSeek Harness（dsh）agent 
 
 ```mermaid
 xychart-beta
-    title "tianshanghong/miuagent 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    title "tianshanghong/miuagent 星数(近 4 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 3 --> 11
-    line [4, 7, 10]
+    line [4, 7, 10, 10]
 ```
 
-2026-12-27 4 → 2026-12-30 10（+6）
+2026-12-27 4 → 2026-12-31 10（+6）
 
 
 ---

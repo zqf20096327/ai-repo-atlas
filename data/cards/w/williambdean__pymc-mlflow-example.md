@@ -1,6 +1,6 @@
 # williambdean/pymc-mlflow-example
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · 推送 2026-08-14 · [GitHub](https://github.com/williambdean/pymc-mlflow-example) · 个人维护
 
 **PyMC 贝叶斯建模接入 MLflow 实验追踪的示例集合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "williambdean/pymc-mlflow-example 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # holasoymalva/my-little-office
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · TypeScript · 推送 2026-08-30 · [GitHub](https://github.com/holasoymalva/my-little-office) · 个人维护
 
 **像素风办公室界面，编排 AI 编码代理完成真实开发任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "holasoymalva/my-little-office 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-31 12（+1）
 
 
 ---

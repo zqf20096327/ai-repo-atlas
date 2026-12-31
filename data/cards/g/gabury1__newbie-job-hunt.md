@@ -1,6 +1,6 @@
 # gabury1/newbie-job-hunt
 
-⭐ 13 · Python · 推送 2026-12-29 · [GitHub](https://github.com/gabury1/newbie-job-hunt) · 个人维护
+⭐ 13 · Python · 推送 2026-12-30 · [GitHub](https://github.com/gabury1/newbie-job-hunt) · 个人维护
 
 **韩国开发新人·初级招聘公告的每日 AI 可读整理清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gabury1/newbie-job-hunt 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-31"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-12-01 10 → 2026-12-30 13（+3）
+2026-12-02 10 → 2026-12-31 13（+3）
 
 
 ---

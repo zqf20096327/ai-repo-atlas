@@ -1,6 +1,6 @@
 # wengroup/matten
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 46 · Python · 推送 2026-05-28 · [GitHub](https://github.com/wengroup/matten) · [官网](https://doi.org/10.1039/D3DD00233K) · 组织维护
 
 **等变图神经网络模型，预测晶体的弹性张量等张量性质**
 
@@ -45,12 +45,12 @@ MatTen 是基于 e3nn 构建的等变图神经网络，用于预测晶体材料�
 ```mermaid
 xychart-beta
     title "wengroup/matten 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-30 46 → 2026-12-29 46（+0）
+2026-12-01 46 → 2026-12-31 46（+0）
 
 
 ---

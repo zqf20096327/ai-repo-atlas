@@ -1,6 +1,6 @@
 # athaker/econ_136
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 29 · Jupyter Notebook · 推送 2026-08-12 · [GitHub](https://github.com/athaker/econ_136) · 个人维护
 
 **Kalshi 事件合约做市 Agent 的教学演示代码（会议演讲配套）**
 
@@ -45,12 +45,12 @@ Ai4 2026 演讲配套代码：用一个微型 Q-network 将市场状态（最优
 ```mermaid
 xychart-beta
     title "athaker/econ_136 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-30 28 → 2026-12-29 29（+1）
+2026-12-01 28 → 2026-12-31 29（+1）
 
 
 ---

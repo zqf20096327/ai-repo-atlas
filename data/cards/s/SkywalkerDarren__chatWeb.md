@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SkywalkerDarren/chatWeb 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 913 --> 916
-    line [915, 914, 914]
+    title "SkywalkerDarren/chatWeb 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 913 --> 915
+    line [914, 914]
 ```
 
-2026-12-01 915 → 2026-12-30 914（-1）
+2026-12-02 914 → 2026-12-31 914（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Sherrylone/PQDiff
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 92 · Python · 推送 2026-01-06 · [GitHub](https://github.com/Sherrylone/PQDiff) · 组织维护
 
 **ICLR 2024 论文官方实现：单步任意倍率图像外扩生成**
 
@@ -46,12 +46,12 @@ PQDiff 是论文 Continuous-Multiple Image Outpainting in One-Step via Positiona
 ```mermaid
 xychart-beta
     title "Sherrylone/PQDiff 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-30 92 → 2026-12-29 92（+0）
+2026-12-01 92 → 2026-12-31 92（+0）
 
 
 ---

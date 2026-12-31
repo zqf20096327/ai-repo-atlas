@@ -1,6 +1,6 @@
 # Guang000/Awesome-Dataset-Distillation
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,990 · HTML · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Guang000/Awesome-Dataset-Distillation) · [官网](https://guang000.github.io/Awesome-Dataset-Distillation/) · 组织维护
 
 **数据集蒸馏领域的论文策展清单，供研究者跟踪文献**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Guang000/Awesome-Dataset-Distillation 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-16", "2026-12-22", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-16", "2026-12-22", "2026-12-27", "2026-12-31"]
     y-axis "stars" 1983 --> 1991
     line [1984, 1986, 1987, 1988, 1989, 1990, 1990]
 ```
 
-2026-11-30 1,984 → 2026-12-29 1,990（+6）
+2026-12-01 1,984 → 2026-12-31 1,990（+6）
 
 
 ---

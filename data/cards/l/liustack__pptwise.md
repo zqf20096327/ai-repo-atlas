@@ -1,6 +1,6 @@
 # liustack/pptwise
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 33 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/liustack/pptwise) · [官网](https://pptwise.com) · 个人维护 · 中文 README
 
 **让 AI agent 在本地生成可编辑 PPTX 的渲染引擎与 Agent skill**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liustack/pptwise 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 29 --> 34
     line [30, 31, 32, 33, 33]
 ```
 
-2026-11-30 30 → 2026-12-29 33（+3）
+2026-12-01 30 → 2026-12-31 33（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # EndoluminalSurgicalVision-IMR/ATM-22-Related-Work
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 174 · Python · MIT · 推送 2026-01-15 · [GitHub](https://github.com/EndoluminalSurgicalVision-IMR/ATM-22-Related-Work) · [官网](https://atm22.grand-challenge.org/) · 组织维护 · 中文 README
 
 **气道树建模(ATM'22)挑战赛基准与气道分割论文合集**
 
@@ -11,7 +11,7 @@ MICCAI 2022 Multi-site, Multi-domain Airway Tree Modeling (ATM'22) 挑战赛的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ MICCAI 2022 Multi-site, Multi-domain Airway Tree Modeling (ATM'22) 挑战赛的�
 ```mermaid
 xychart-beta
     title "EndoluminalSurgicalVision-IMR/ATM-22-Related-Work 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 173 --> 175
     line [174, 174]
 ```
 
-2026-11-30 174 → 2026-12-29 174（+0）
+2026-12-01 174 → 2026-12-31 174（+0）
 
 
 ---

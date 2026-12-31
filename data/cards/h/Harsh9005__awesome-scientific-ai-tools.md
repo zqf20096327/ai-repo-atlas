@@ -1,6 +1,6 @@
 # Harsh9005/awesome-scientific-ai-tools
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · CC0-1.0 · 推送 2026-05-15 · [GitHub](https://github.com/Harsh9005/awesome-scientific-ai-tools) · 个人维护
 
 **科研工作流 AI 工具策展清单：从文献检索到投稿**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Harsh9005/awesome-scientific-ai-tools 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-31 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # langchain-ai/langchain-milvus
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 60 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/langchain-ai/langchain-milvus) · [官网](https://milvus.io/docs/integrate_with_langchain.md) · 组织维护
 
 **LangChain 与 Milvus 向量数据库的集成包，支持向量检索与 RAG**
 
@@ -11,7 +11,7 @@ langchain-ai 维护的集成包，将 Milvus 向量数据库接入 LangChain：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ langchain-ai 维护的集成包，将 Milvus 向量数据库接入 LangChain：�
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-milvus 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 59 --> 61
     line [60, 60]
 ```
 
-2026-11-30 60 → 2026-12-29 60（+0）
+2026-12-01 60 → 2026-12-31 60（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # aihpi/workshop-getting-started
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · Jupyter Notebook · 推送 2026-10-13 · [GitHub](https://github.com/aihpi/workshop-getting-started) · 组织维护
 
 **AI 研讨会入门教程：开发环境与工具链准备指南**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "aihpi/workshop-getting-started 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # lixiangyu890601/EasyAICC-Easy-AI-Call-Center
 
-⭐ 16 · Java · MIT · 推送 2026-11-01 · [GitHub](https://github.com/lixiangyu890601/EasyAICC-Easy-AI-Call-Center) · [官网](https://www.easyaicc.com) · 个人维护 · 中文 README
+⭐ 17 · Java · MIT · 推送 2026-11-01 · [GitHub](https://github.com/lixiangyu890601/EasyAICC-Easy-AI-Call-Center) · [官网](https://www.easyaicc.com) · 个人维护 · 中文 README
 
 **面向企业的智能外呼呼叫中心系统（大模型+人工坐席）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lixiangyu890601/EasyAICC-Easy-AI-Call-Center 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-12-01 16 → 2026-12-30 16（+0）
+2026-12-02 16 → 2026-12-31 17（+1）
 
 
 ---

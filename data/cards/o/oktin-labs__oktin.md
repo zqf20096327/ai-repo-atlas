@@ -1,6 +1,6 @@
 # oktin-labs/oktin
 
-⭐ 109 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/oktin-labs/oktin) · [官网](https://oktin-labs.github.io/) · 组织维护
+⭐ 113 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/oktin-labs/oktin) · [官网](https://oktin-labs.github.io/) · 组织维护
 
 **纯 Rust 无头 LLM 推理引擎，带原生 GPU 内核与本地网关**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "oktin-labs/oktin 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 119
-    line [3, 4, 18, 63, 89, 109]
+    title "oktin-labs/oktin 星数(近 7 点)"
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 124
+    line [3, 4, 18, 63, 89, 109, 113]
 ```
 
-2026-12-23 3 → 2026-12-30 109（+106）
+2026-12-23 3 → 2026-12-31 113（+110）
 
 
 ---

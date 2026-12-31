@@ -1,6 +1,6 @@
 # opensquad-ai/opensquad
 
-⭐ 11 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/opensquad-ai/opensquad) · [官网](https://github.com/opensquad-ai/opensquad) · 组织维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/opensquad-ai/opensquad) · [官网](https://github.com/opensquad-ai/opensquad) · 组织维护 · 中文 README
 
 **本地优先的多智能体协作框架，PM/Coder/QA 群聊协作完成任务**
 
@@ -40,6 +40,18 @@ OpenSquad 以本地优先方式运行多智能体协作：每个 agent 作为独
 > L18: OpenSquad is a local-first multi-agent collaboration framework. Multiple autonomous agents (PM, Coder, QA, etc.) co
 > L26: OpenSquad enables multiple AI agents to collaborate like a real team. Each agent runs as an independent process wit
 > L59: - **MCP support** — Dynamically connect external MCP servers to extend tool capabilities
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "opensquad-ai/opensquad 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-30 11 → 2026-12-31 11（+0）
 
 
 ---

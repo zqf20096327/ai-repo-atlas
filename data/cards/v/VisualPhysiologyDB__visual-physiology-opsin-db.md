@@ -1,6 +1,6 @@
 # VisualPhysiologyDB/visual-physiology-opsin-db
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Jupyter Notebook · GPL-3.0 · 推送 2026-09-09 · [GitHub](https://github.com/VisualPhysiologyDB/visual-physiology-opsin-db) · 组织维护
 
 **视蛋白基因型-表型数据库及λmax预测ML模型**
 
@@ -11,7 +11,7 @@ VPOD 汇编了来自 120+ 篇文献的 1714 条视蛋白基因型及对应最大
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ VPOD 汇编了来自 120+ 篇文献的 1714 条视蛋白基因型及对应最大
 ```mermaid
 xychart-beta
     title "VisualPhysiologyDB/visual-physiology-opsin-db 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

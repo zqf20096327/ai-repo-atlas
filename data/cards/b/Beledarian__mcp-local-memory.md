@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Beledarian/mcp-local-memory 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "Beledarian/mcp-local-memory 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 61 --> 64
-    line [62, 63]
+    line [62, 63, 63]
 ```
 
-2026-12-01 62 → 2026-12-30 63（+1）
+2026-12-02 62 → 2026-12-31 63（+1）
 
 
 ---

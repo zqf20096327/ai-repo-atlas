@@ -1,6 +1,6 @@
 # kstawiski/OmicSelector
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 36 · R · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/kstawiski/OmicSelector) · [官网](https://kstawiski.github.io/OmicSelector/) · 组织维护
 
 **面向生物标志物研究者的 R 包：组学特征筛选与单样本分类**
 
@@ -11,7 +11,7 @@ OmicSelector 是一个面向生物标志物研究者的 R 包，基于 mlr3 生�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ OmicSelector 是一个面向生物标志物研究者的 R 包，基于 mlr3 生�
 ```mermaid
 xychart-beta
     title "kstawiski/OmicSelector 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-30 36 → 2026-12-29 36（+0）
+2026-12-01 36 → 2026-12-31 36（+0）
 
 
 ---

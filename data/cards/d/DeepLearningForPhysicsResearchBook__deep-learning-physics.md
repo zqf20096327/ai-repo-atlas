@@ -1,6 +1,6 @@
 # DeepLearningForPhysicsResearchBook/deep-learning-physics
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 81 · Jupyter Notebook · NOASSERTION · 推送 2026-03-06 · [GitHub](https://github.com/DeepLearningForPhysicsResearchBook/deep-learning-physics) · [官网](http://www.deeplearningphysics.org/) · 组织维护
 
 **物理研究深度学习教材的配套习题仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "DeepLearningForPhysicsResearchBook/deep-learning-physics 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
     y-axis "stars" 79 --> 82
     line [80, 81, 81]
 ```
 
-2026-11-30 80 → 2026-12-29 81（+1）
+2026-12-01 80 → 2026-12-31 81（+1）
 
 
 ---

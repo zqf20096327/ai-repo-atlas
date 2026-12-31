@@ -1,6 +1,6 @@
 # rustic-ai/uni-db
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 63 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/rustic-ai/uni-db) · [官网](https://rustic-ai.github.io/uni-db/) · 组织维护
 
 **嵌入式多模态数据库：属性图+向量检索+列式存储一体**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rustic-ai/uni-db 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 60 --> 62
-    line [61, 61]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 60 --> 64
+    line [61, 63]
 ```
 
-2026-11-30 61 → 2026-12-29 61（+0）
+2026-12-01 61 → 2026-12-31 63（+2）
 
 
 ---

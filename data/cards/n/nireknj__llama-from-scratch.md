@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nireknj/llama-from-scratch 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-30"]
+    title "nireknj/llama-from-scratch 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-30", "2026-12-31"]
     y-axis "stars" 3 --> 6
-    line [5, 4]
+    line [5, 4, 4]
 ```
 
-2026-12-16 5 → 2026-12-30 4（-1）
+2026-12-16 5 → 2026-12-31 4（-1）
 
 
 ---

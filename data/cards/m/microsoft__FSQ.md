@@ -1,6 +1,6 @@
 # microsoft/FSQ
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/FSQ) · [官网](https://microsoft.github.io/FSQ/) · 组织维护 · 中文 README
 
 **给测试开发者的 AI 录制、零 LLM 回放的跨平台 UI 测试工具**
 
@@ -11,7 +11,7 @@ FSQ 提供"AI 录制一次、CI 严格回放"的 UI 测试流程：用自然语�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ FSQ 提供"AI 录制一次、CI 严格回放"的 UI 测试流程：用自然语�
 ```mermaid
 xychart-beta
     title "microsoft/FSQ 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-11-30 30 → 2026-12-29 31（+1）
+2026-12-01 30 → 2026-12-31 31（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # supermandiao/zhanchat
 
-⭐ 3 · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/supermandiao/zhanchat) · 个人维护 · 中文 README
+⭐ 4 · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/supermandiao/zhanchat) · 个人维护 · 中文 README
 
 **Android 本地 AI 聊天客户端：内置离线模型与 API 破甲策略**
 
@@ -40,6 +40,18 @@
 > L10: Android 本地 AI 客户端，三个关键点：
 > L12: - **本地无审查**：APK 内置 506 MB 无审查小模型，纯 Java 推理，断网也能用，对话不出手机
 > L16: 接口兼容任意 OpenAI 格式（DeepSeek、硅基流动等），主模型 + 备用模型两套配置。本地小模型只在「纯本地」挡和你手动点「交给本地模型」时参与，Android 层只做推理和网络传输。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "supermandiao/zhanchat 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

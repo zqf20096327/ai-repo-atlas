@@ -1,6 +1,6 @@
 # jeho-lee/Awesome-On-Device-AI-Systems
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 197 · 推送 2026-11-29 · [GitHub](https://github.com/jeho-lee/Awesome-On-Device-AI-Systems) · 个人维护
 
 **面向移动/边缘设备端侧 AI 系统的资源清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jeho-lee/Awesome-On-Device-AI-Systems 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
-    y-axis "stars" 194 --> 197
-    line [195, 196, 196]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
+    y-axis "stars" 194 --> 198
+    line [195, 196, 197]
 ```
 
-2026-11-30 195 → 2026-12-29 196（+1）
+2026-12-01 195 → 2026-12-31 197（+2）
 
 
 ---

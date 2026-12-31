@@ -46,12 +46,12 @@ TypeScript 网页抓取与爬取库，定位为 LLM agent 的信息获取工具�
 ```mermaid
 xychart-beta
     title "SiluPanda/agent-crawl 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-01 12 → 2026-12-30 12（+0）
+2026-12-02 12 → 2026-12-31 12（+0）
 
 
 ---

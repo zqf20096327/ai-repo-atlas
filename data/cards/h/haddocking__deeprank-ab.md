@@ -1,6 +1,6 @@
 # haddocking/deeprank-ab
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 31 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/haddocking/deeprank-ab) · 组织维护
 
 **给抗体-抗原对接模型打分排序的几何深度学习工具**
 
@@ -11,7 +11,7 @@ DeepRank-Ab 是一个几何深度学习打分函数，读取原始 PDB 文件，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DeepRank-Ab 是一个几何深度学习打分函数，读取原始 PDB 文件，
 ```mermaid
 xychart-beta
     title "haddocking/deeprank-ab 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-11-30 30 → 2026-12-29 31（+1）
+2026-12-01 30 → 2026-12-31 31（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # joanby/python-ml-course
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 857 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/joanby/python-ml-course) · [官网](https://www.udemy.com/course/machinelearningpython/) · 个人维护
 
 **西语 Python 机器学习入门课程配套代码仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joanby/python-ml-course 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 856 --> 858
     line [857, 857]
 ```
 
-2026-11-30 857 → 2026-12-29 857（+0）
+2026-12-01 857 → 2026-12-31 857（+0）
 
 
 ---

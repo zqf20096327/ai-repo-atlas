@@ -1,6 +1,6 @@
 # SFDW-Cloud/muse-cockpit
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SFDW-Cloud/muse-cockpit) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SFDW-Cloud/muse-cockpit) · 个人维护 · 中文 README
 
 **Muse 桌面端多账号沙箱与 AI MCP 批量调度控制台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SFDW-Cloud/muse-cockpit 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 2 --> 7
-    line [3, 6, 6]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 2 --> 8
+    line [3, 6, 7]
 ```
 
-2026-12-26 3 → 2026-12-30 6（+3）
+2026-12-26 3 → 2026-12-31 7（+4）
 
 
 ---

@@ -45,13 +45,13 @@ C++/CUDA 编写的实验性推理运行时，面向 NVIDIA GB10（DGX Spark）�
 
 ```mermaid
 xychart-beta
-    title "GrandeVx/QwenDive 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    title "GrandeVx/QwenDive 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-28 4 → 2026-12-30 5（+1）
+2026-12-28 4 → 2026-12-31 5（+1）
 
 
 ---

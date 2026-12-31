@@ -1,6 +1,6 @@
 # Staks-sor/qwen_free_cli
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 32 · Python · 推送 2026-12-28 · [GitHub](https://github.com/Staks-sor/qwen_free_cli) · [官网](https://stas-sor.ru/) · 个人维护
 
 **在项目内运行 Qwen Code CLI 编码代理的启动模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Staks-sor/qwen_free_cli 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-30 32 → 2026-12-29 32（+0）
+2026-12-01 32 → 2026-12-31 32（+0）
 
 
 ---

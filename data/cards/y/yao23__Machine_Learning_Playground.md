@@ -1,6 +1,6 @@
 # yao23/Machine_Learning_Playground
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-02-22 · [GitHub](https://github.com/yao23/Machine_Learning_Playground) · 个人维护
 
 **机器学习练习与课程作业的代码试验场**
 
@@ -41,12 +41,12 @@
 ```mermaid
 xychart-beta
     title "yao23/Machine_Learning_Playground 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

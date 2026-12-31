@@ -1,6 +1,6 @@
 # virelay/virelay
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 30 · Python · AGPL-3.0 · 推送 2026-04-30 · [GitHub](https://github.com/virelay/virelay) · 组织维护
 
 **可视化 CoRelAy 生成的谱相关性分析结果的 Web 工具**
 
@@ -11,7 +11,7 @@ XAI 可视化工具，以小型 Web 应用的形式查看、浏览和交互分�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ XAI 可视化工具，以小型 Web 应用的形式查看、浏览和交互分�
 ```mermaid
 xychart-beta
     title "virelay/virelay 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

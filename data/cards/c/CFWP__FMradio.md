@@ -1,6 +1,6 @@
 # CFWP/FMradio
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · R · 推送 2026-09-25 · [GitHub](https://github.com/CFWP/FMradio) · 个人维护
 
 **R 包：通过因子分析建模实现影像组学数据的稳定预测与分类**
 
@@ -44,12 +44,12 @@ FMradio 是一个发布于 CRAN 的 R 包，对影像组学（radiomics）数据
 ```mermaid
 xychart-beta
     title "CFWP/FMradio 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

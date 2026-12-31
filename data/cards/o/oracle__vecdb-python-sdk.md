@@ -1,6 +1,6 @@
 # oracle/vecdb-python-sdk
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 73 · Python · UPL-1.0 · 推送 2026-11-27 · [GitHub](https://github.com/oracle/vecdb-python-sdk) · [官网](https://docs.oracle.com/en/database/oracle/vector-sdk/vcapi/quickstart.html) · 组织维护
 
 **在 Oracle AI 数据库上用 Python 构建向量检索与 RAG 应用**
 
@@ -11,7 +11,7 @@ Oracle 官方发布的 Python SDK，将向量搜索、嵌入与 RAG 能力接入
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | UPL-1.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Oracle 官方发布的 Python SDK，将向量搜索、嵌入与 RAG 能力接入
 ```mermaid
 xychart-beta
     title "oracle/vecdb-python-sdk 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-11-30 73 → 2026-12-29 73（+0）
+2026-12-01 73 → 2026-12-31 73（+0）
 
 
 ---

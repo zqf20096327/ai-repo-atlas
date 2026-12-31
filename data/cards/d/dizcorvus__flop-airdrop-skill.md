@@ -1,6 +1,6 @@
 # dizcorvus/flop-airdrop-skill
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/dizcorvus/flop-airdrop-skill) · [官网](https://flop.finance/) · 个人维护
 
 **参与 FLOP 测试网空投的 AI agent 技能与端到端指南**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dizcorvus/flop-airdrop-skill 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-31"]
     y-axis "stars" 9 --> 16
     line [10, 13, 14, 15, 15]
 ```
 
-2026-11-30 10 → 2026-12-29 15（+5）
+2026-12-01 10 → 2026-12-31 15（+5）
 
 
 ---

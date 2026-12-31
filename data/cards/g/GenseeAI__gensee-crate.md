@@ -1,6 +1,6 @@
 # GenseeAI/gensee-crate
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 125 · Rust · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/GenseeAI/gensee-crate) · [官网](https://crate-docs.gensee.ai/) · 组织维护
 
 **自主 AI agent 的安全与控制层：策略约束、审查与恢复**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GenseeAI/gensee-crate 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-31"]
     y-axis "stars" 123 --> 127
     line [126, 125, 124, 125, 125]
 ```
 
-2026-11-30 126 → 2026-12-29 125（-1）
+2026-12-01 126 → 2026-12-31 125（-1）
 
 
 ---

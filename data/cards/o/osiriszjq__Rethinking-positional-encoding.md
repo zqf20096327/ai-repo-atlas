@@ -1,6 +1,6 @@
 # osiriszjq/Rethinking-positional-encoding
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 88 · Jupyter Notebook · 推送 2026-12-12 · [GitHub](https://github.com/osiriszjq/Rethinking-positional-encoding) · 个人维护
 
 **2021 年位置编码预印论文的配套代码仓库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "osiriszjq/Rethinking-positional-encoding 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-13", "2026-12-31"]
     y-axis "stars" 87 --> 89
     line [88, 88]
 ```
 
-2026-12-13 88 → 2026-12-29 88（+0）
+2026-12-13 88 → 2026-12-31 88（+0）
 
 
 ---

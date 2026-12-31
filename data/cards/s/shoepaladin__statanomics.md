@@ -1,6 +1,6 @@
 # shoepaladin/statanomics
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Jupyter Notebook · 推送 2026-07-31 · [GitHub](https://github.com/shoepaladin/statanomics) · 个人维护
 
 **因果推断模型统一语法库：估计处理效应并诊断假设**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shoepaladin/statanomics 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Moro-w/pawprint-archive
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · 推送 2026-09-07 · [GitHub](https://github.com/Moro-w/pawprint-archive) · 个人维护 · 中文 README
 
 **给宠物主人的记忆档案与对话 Web App 原型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Moro-w/pawprint-archive 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

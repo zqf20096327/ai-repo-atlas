@@ -46,13 +46,13 @@ Model Context Protocol 服务器，将 Backblaze B2 云存储暴露给任意 MCP
 
 ```mermaid
 xychart-beta
-    title "Backblaze/b2-mcp 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-30"]
+    title "Backblaze/b2-mcp 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-30", "2026-12-31"]
     y-axis "stars" 49 --> 54
-    line [50, 52, 53]
+    line [50, 52, 53, 53]
 ```
 
-2026-12-19 50 → 2026-12-30 53（+3）
+2026-12-19 50 → 2026-12-31 53（+3）
 
 
 ---

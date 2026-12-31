@@ -1,6 +1,6 @@
 # tubecreate/tubecli
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 179 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tubecreate/tubecli) · [官网](https://tubecli.app) · 组织维护 · 中文 README
 
 **自托管多 Agent 团队：自动做视频、操作浏览器、部署网站**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tubecreate/tubecli 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-24", "2026-12-31"]
     y-axis "stars" 176 --> 180
     line [177, 178, 179, 179]
 ```
 
-2026-11-30 177 → 2026-12-29 179（+2）
+2026-12-01 177 → 2026-12-31 179（+2）
 
 
 ---

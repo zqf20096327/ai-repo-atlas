@@ -1,6 +1,6 @@
 # EscVM/Efficient-CapsNet
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 274 · Python · Apache-2.0 · 推送 2026-01-10 · [GitHub](https://github.com/EscVM/Efficient-CapsNet) · [官网](https://www.nature.com/articles/s41598-021-93977-0) · 组织维护
 
 **Efficient-CapsNet 论文官方 TensorFlow 实现，供复现与扩展实验**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EscVM/Efficient-CapsNet 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 272 --> 275
     line [273, 274, 274]
 ```
 
-2026-11-30 273 → 2026-12-29 274（+1）
+2026-12-01 273 → 2026-12-31 274（+1）
 
 
 ---

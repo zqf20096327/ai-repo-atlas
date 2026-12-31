@@ -1,6 +1,6 @@
 # adapter-hub/adapters
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 2,841 · Python · Apache-2.0 · 推送 2026-04-26 · [GitHub](https://github.com/adapter-hub/adapters) · [官网](https://docs.adapterhub.ml) · 组织维护
 
 **为 NLP 研究者提供的参数高效微调统一库（适配器/LoRA 等）**
 
@@ -11,7 +11,7 @@ HuggingFace Transformers 的附加库，将 10+ 种参数高效微调方法（Bo
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ HuggingFace Transformers 的附加库，将 10+ 种参数高效微调方法（Bo
 ```mermaid
 xychart-beta
     title "adapter-hub/adapters 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-14", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 2833 --> 2836
-    line [2834, 2835, 2834, 2835, 2835]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-14", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 2833 --> 2842
+    line [2834, 2835, 2834, 2835, 2841]
 ```
 
-2026-11-30 2,834 → 2026-12-29 2,835（+1）
+2026-12-01 2,834 → 2026-12-31 2,841（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # Vassity/Omarchy-AI-Sentinel
 
-⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Vassity/Omarchy-AI-Sentinel) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Vassity/Omarchy-AI-Sentinel) · 个人维护
 
 **Omarchy Linux 用户的状态栏本地 AI 服务器监控与 VRAM 释放工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Vassity/Omarchy-AI-Sentinel 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-25 3 → 2026-12-30 3（+0）
+2026-12-25 3 → 2026-12-31 3（+0）
 
 
 ---

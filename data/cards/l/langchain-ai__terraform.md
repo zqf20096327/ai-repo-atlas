@@ -1,6 +1,6 @@
 # langchain-ai/terraform
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 25 · HCL · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/langchain-ai/terraform) · 组织维护
 
 **在 AWS/Azure/GCP/OpenShift 部署 LangSmith 自托管的 Terraform 模块**
 
@@ -11,7 +11,7 @@ langchain-ai 官方仓库，将 LangSmith（LangChain 的可观测性、评估�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ langchain-ai 官方仓库，将 LangSmith（LangChain 的可观测性、评估�
 ```mermaid
 xychart-beta
     title "langchain-ai/terraform 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-30 24 → 2026-12-29 25（+1）
+2026-12-01 24 → 2026-12-31 25（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # jeffheaton/app_deep_learning
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 495 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/jeffheaton/app_deep_learning) · [官网](https://sites.wustl.edu/jeffheaton/t81-558/) · 组织维护
 
 **华盛顿大学深度神经网络应用课程仓库（PyTorch）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jeffheaton/app_deep_learning 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 493 --> 496
     line [494, 495, 495]
 ```
 
-2026-11-30 494 → 2026-12-29 495（+1）
+2026-12-01 494 → 2026-12-31 495（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # EGABO-TECH/DaktariScribe
 
-⭐ 15 · TypeScript · 推送 2026-11-07 · [GitHub](https://github.com/EGABO-TECH/DaktariScribe) · [官网](https://daktariscribe.vercel.app) · 组织维护
+⭐ 15 · TypeScript · 推送 2026-11-07 · [GitHub](https://github.com/EGABO-TECH/DaktariScribe) · [官网](https://daktariscribe.egaboaaron.me) · 组织维护
 
 **面向偏远地区一线医护的离线临床记录与报告工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EGABO-TECH/DaktariScribe 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-01 15 → 2026-12-30 15（+0）
+2026-12-02 15 → 2026-12-31 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/YOLaT-VectorGraphicsRecognition
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 109 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/microsoft/YOLaT-VectorGraphicsRecognition) · 组织维护
 
 **面向研究者的矢量图形识别模型（YOLaT/YOLaT++）PyTorch 实现**
 
@@ -11,7 +11,7 @@ NeurIPS 2021 与 T-PAMI 2024 论文的官方 PyTorch 实现：将矢量图形的
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NeurIPS 2021 与 T-PAMI 2024 论文的官方 PyTorch 实现：将矢量图形的
 ```mermaid
 xychart-beta
     title "microsoft/YOLaT-VectorGraphicsRecognition 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 108 --> 110
     line [109, 109]
 ```
 
-2026-11-30 109 → 2026-12-29 109（+0）
+2026-12-01 109 → 2026-12-31 109（+0）
 
 
 ---

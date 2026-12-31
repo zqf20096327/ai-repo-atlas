@@ -1,6 +1,6 @@
 # dusk1644/agent-buffer.nvim
 
-⭐ 143 · Lua · MIT · 推送 2026-12-29 · [GitHub](https://github.com/dusk1644/agent-buffer.nvim) · 个人维护 · 中文 README
+⭐ 160 · Lua · MIT · 推送 2026-12-29 · [GitHub](https://github.com/dusk1644/agent-buffer.nvim) · 个人维护 · 中文 README
 
 **把任意 CLI agent 作为 Neovim 终端 buffer 运行的插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dusk1644/agent-buffer.nvim 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 90 --> 147
-    line [94, 143]
+    title "dusk1644/agent-buffer.nvim 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 88 --> 166
+    line [94, 143, 160]
 ```
 
-2026-12-28 94 → 2026-12-30 143（+49）
+2026-12-28 94 → 2026-12-31 160（+66）
 
 
 ---

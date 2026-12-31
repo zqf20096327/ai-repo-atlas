@@ -1,6 +1,6 @@
 # zomry1/Samuraizer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 29 · JavaScript · MIT · 推送 2026-06-15 · [GitHub](https://github.com/zomry1/Samuraizer) · 个人维护
 
 **面向安全研究者的自托管安全知识库引擎：自动摘要/打标/检索**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zomry1/Samuraizer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 29（+0）
 
 
 ---

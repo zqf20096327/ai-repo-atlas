@@ -1,6 +1,6 @@
 # CornellNLP/ConvoKit
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 661 · Jupyter Notebook · MIT · 推送 2026-12-29 · [GitHub](https://github.com/CornellNLP/ConvoKit) · [官网](https://convokit.cornell.edu/documentation/) · 组织维护
 
 **对话分析工具包：为研究者和开发者提取对话特征与社会现象**
 
@@ -11,7 +11,7 @@ Cornell NLP 组维护的 Python 工具包，提供统一接口（与 scikit-lear
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Cornell NLP 组维护的 Python 工具包，提供统一接口（与 scikit-lear
 ```mermaid
 xychart-beta
     title "CornellNLP/ConvoKit 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 654 --> 660
-    line [655, 656, 657, 658, 659, 659]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 654 --> 662
+    line [655, 656, 657, 658, 659, 661]
 ```
 
-2026-11-30 655 → 2026-12-29 659（+4）
+2026-12-01 655 → 2026-12-31 661（+6）
 
 
 ---

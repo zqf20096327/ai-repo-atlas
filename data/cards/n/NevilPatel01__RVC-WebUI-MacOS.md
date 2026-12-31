@@ -1,6 +1,6 @@
 # NevilPatel01/RVC-WebUI-MacOS
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 63 · Python · AGPL-3.0 · 推送 2026-01-31 · [GitHub](https://github.com/NevilPatel01/RVC-WebUI-MacOS) · 个人维护 · 中文 README
 
 **面向 Apple Silicon Mac 的语音变换（RVC）训练与推理 WebUI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NevilPatel01/RVC-WebUI-MacOS 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
     y-axis "stars" 61 --> 64
     line [62, 63, 63]
 ```
 
-2026-11-30 62 → 2026-12-29 63（+1）
+2026-12-01 62 → 2026-12-31 63（+1）
 
 
 ---

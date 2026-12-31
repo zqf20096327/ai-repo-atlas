@@ -1,6 +1,6 @@
 # gfo-project/Gradient-Free-Optimizers
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 1,279 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/gfo-project/Gradient-Free-Optimizers) · [官网](https://gradient-free-optimizers.readthedocs.io/en/latest/) · 个人维护
 
 **黑盒函数无梯度优化库：23 种算法统一接口调参/寻优**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gfo-project/Gradient-Free-Optimizers 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 1277 --> 1280
     line [1278, 1279, 1279]
 ```
 
-2026-11-30 1,278 → 2026-12-29 1,279（+1）
+2026-12-01 1,278 → 2026-12-31 1,279（+1）
 
 
 ---

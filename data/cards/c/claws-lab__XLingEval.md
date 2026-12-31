@@ -45,13 +45,13 @@ Web Conference 2024 论文 "Better to Ask in English" 的代码与资源库：�
 
 ```mermaid
 xychart-beta
-    title "claws-lab/XLingEval 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-13", "2026-12-30"]
-    y-axis "stars" 406 --> 410
-    line [409, 408, 407, 407]
+    title "claws-lab/XLingEval 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-31"]
+    y-axis "stars" 406 --> 409
+    line [408, 407, 407]
 ```
 
-2026-12-01 409 → 2026-12-30 407（-2）
+2026-12-02 408 → 2026-12-31 407（-1）
 
 
 ---

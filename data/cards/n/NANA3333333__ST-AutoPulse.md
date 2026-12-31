@@ -1,6 +1,6 @@
 # NANA3333333/ST-AutoPulse
 
-⭐ 15 · JavaScript · NOASSERTION · 推送 2026-07-30 · [GitHub](https://github.com/NANA3333333/ST-AutoPulse) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/NANA3333333/ST-AutoPulse) · 个人维护 · 中文 README
 
 **SillyTavern 扩展：让私聊角色按间隔主动发消息**
 
@@ -45,12 +45,12 @@ SillyTavern 前端扩展加可选 Server Plugin，为每个角色私聊设置独
 ```mermaid
 xychart-beta
     title "NANA3333333/ST-AutoPulse 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-01 15 → 2026-12-30 15（+0）
+2026-12-02 15 → 2026-12-31 15（+0）
 
 
 ---

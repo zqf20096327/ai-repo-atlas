@@ -1,6 +1,6 @@
 # eyuputku57-ops/claude-opus-5-6-sonnet-5-6-card-opening-tutorial.md
 
-⭐ 8 · 推送 2026-12-29 · [GitHub](https://github.com/eyuputku57-ops/claude-opus-5-6-sonnet-5-6-card-opening-tutorial.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 14 · 推送 2026-12-29 · [GitHub](https://github.com/eyuputku57-ops/claude-opus-5-6-sonnet-5-6-card-opening-tutorial.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向小白的 Claude 会员/API 绑卡付费分步教程**
 
@@ -39,6 +39,18 @@
 
 > L2: Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6（API 定价与 5.5 持平），详解从注册 CoreGold、USDT 充值到完成 Anthropic 网页会员与 API 绑卡的完整小白教程。
 > L3: # Claude Opus 5.6 与 Sonnet 5.6 订阅及 API 绑卡全攻略（纯小白分步教程）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eyuputku57-ops/claude-opus-5-6-sonnet-5-6-card-opening-tutorial.md 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 7 --> 15
+    line [8, 14]
+```
+
+2026-12-30 8 → 2026-12-31 14（+6）
 
 
 ---

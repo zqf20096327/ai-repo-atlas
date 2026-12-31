@@ -1,6 +1,6 @@
 # soyenriquerocha/agente-pagokit
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 75 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/soyenriquerocha/agente-pagokit) · [官网](https://tododeia.com) · 个人维护
 
 **Claude Code 支付集成插件：分析项目并生成支付接入代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "soyenriquerocha/agente-pagokit 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-12", "2026-12-31"]
     y-axis "stars" 74 --> 76
     line [75, 75]
 ```
 
-2026-12-12 75 → 2026-12-29 75（+0）
+2026-12-12 75 → 2026-12-31 75（+0）
 
 
 ---

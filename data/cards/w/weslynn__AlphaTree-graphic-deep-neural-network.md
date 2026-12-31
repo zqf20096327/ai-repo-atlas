@@ -1,6 +1,6 @@
 # weslynn/AlphaTree-graphic-deep-neural-network
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 3,025 · 推送 2026-10-13 · [GitHub](https://github.com/weslynn/AlphaTree-graphic-deep-neural-network) · 个人维护 · 中文 README
 
 **深度学习发展路线图与图解知识库，附交互时间线站点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "weslynn/AlphaTree-graphic-deep-neural-network 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-18", "2026-12-31"]
     y-axis "stars" 3024 --> 3029
     line [3028, 3027, 3025, 3025]
 ```
 
-2026-11-30 3,028 → 2026-12-29 3,025（-3）
+2026-12-01 3,028 → 2026-12-31 3,025（-3）
 
 
 ---

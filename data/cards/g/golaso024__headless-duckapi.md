@@ -1,6 +1,6 @@
 # golaso024/headless-duckapi
 
-⭐ 20 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/golaso024/headless-duckapi) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/golaso024/headless-duckapi) · 个人维护
 
 **把 duck.ai 免费模型封装为 OpenAI 兼容 API 与多端客户端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "golaso024/headless-duckapi 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-30"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-12-01 19 → 2026-12-30 20（+1）
+2026-12-02 19 → 2026-12-31 21（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # zayedrais/DocumentSearchEngine
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 56 · Jupyter Notebook · 推送 2026-11-03 · [GitHub](https://github.com/zayedrais/DocumentSearchEngine) · 个人维护
 
 **基于 TF-IDF 与 Google USE 的语义文档搜索引擎示例项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zayedrais/DocumentSearchEngine 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-30 56 → 2026-12-29 56（+0）
+2026-12-01 56 → 2026-12-31 56（+0）
 
 
 ---

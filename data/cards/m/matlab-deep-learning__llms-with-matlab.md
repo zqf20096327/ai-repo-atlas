@@ -1,6 +1,6 @@
 # matlab-deep-learning/llms-with-matlab
 
-⭐ 243 · MATLAB · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/matlab-deep-learning/llms-with-matlab) · 组织维护
+⭐ 244 · MATLAB · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/matlab-deep-learning/llms-with-matlab) · 组织维护
 
 **让 MATLAB 连接各大 LLM API 的官方工具箱**
 
@@ -46,12 +46,12 @@ MathWorks 官方维护的 MATLAB 附加功能（add-on），在 MATLAB 中连接
 ```mermaid
 xychart-beta
     title "matlab-deep-learning/llms-with-matlab 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 240 --> 244
-    line [241, 242, 243, 243]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 240 --> 245
+    line [241, 242, 243, 244]
 ```
 
-2026-12-01 241 → 2026-12-30 243（+2）
+2026-12-02 241 → 2026-12-31 244（+3）
 
 
 ---

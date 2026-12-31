@@ -1,6 +1,6 @@
 # laolin5564/Liny
 
-⭐ 9 · Swift · MIT · 推送 2026-12-29 · [GitHub](https://github.com/laolin5564/Liny) · [官网](https://liny.laolin.ai/) · 个人维护 · 中文 README
+⭐ 9 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/laolin5564/Liny) · [官网](https://liny.laolin.ai/) · 个人维护 · 中文 README
 
 **在电脑和手机上调度多位 AI 编程助手的开源客户端**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "laolin5564/Liny 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
+    title "laolin5564/Liny 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-30", "2026-12-31"]
     y-axis "stars" 6 --> 10
-    line [7, 9]
+    line [7, 9, 9]
 ```
 
-2026-12-27 7 → 2026-12-30 9（+2）
+2026-12-27 7 → 2026-12-31 9（+2）
 
 
 ---

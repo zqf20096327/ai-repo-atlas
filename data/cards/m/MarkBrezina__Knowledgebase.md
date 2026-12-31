@@ -1,6 +1,6 @@
 # MarkBrezina/Knowledgebase
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · R · 推送 2026-11-07 · [GitHub](https://github.com/MarkBrezina/Knowledgebase) · 个人维护
 
 **面向量化金融学习者的跨学科资源笔记合集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MarkBrezina/Knowledgebase 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 19（+1）
 
 
 ---

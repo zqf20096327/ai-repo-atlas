@@ -1,6 +1,6 @@
 # JoeStrout/miniclaw
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · MAXScript · 推送 2026-04-16 · [GitHub](https://github.com/JoeStrout/miniclaw) · [官网](https://miniscript.org/MiniMicro/) · 个人维护
 
 **运行在 Mini Micro 沙箱中的 MiniScript LLM agent**
 
@@ -43,12 +43,12 @@ MiniClaw 用 MiniScript 编写、运行于 Mini Micro 虚拟机内，是一个�
 ```mermaid
 xychart-beta
     title "JoeStrout/miniclaw 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-31 12（+1）
 
 
 ---

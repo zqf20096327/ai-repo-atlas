@@ -1,6 +1,6 @@
 # ScrapingBee/chatgpt-scraper-api
 
-⭐ 1,461 · 推送 2026-07-15 · [GitHub](https://github.com/ScrapingBee/chatgpt-scraper-api) · [官网](https://www.scrapingbee.com/features/chatgpt/) · 组织维护
+⭐ 1,460 · 推送 2026-07-15 · [GitHub](https://github.com/ScrapingBee/chatgpt-scraper-api) · [官网](https://www.scrapingbee.com/features/chatgpt/) · 组织维护
 
 **ScrapingBee ChatGPT 抓取 API 的示例与接入指南仓库**
 
@@ -45,13 +45,13 @@ ScrapingBee 官方仓库，演示如何通过单一 API（chatGPT 端点）构�
 
 ```mermaid
 xychart-beta
-    title "ScrapingBee/chatgpt-scraper-api 星数(近 14 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 1460 --> 1471
-    line [1469, 1470, 1469, 1468, 1465, 1466, 1465, 1466, 1465, 1464, 1463, 1462, 1461, 1461]
+    title "ScrapingBee/chatgpt-scraper-api 星数(近 13 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 1459 --> 1471
+    line [1470, 1469, 1468, 1465, 1466, 1465, 1466, 1465, 1464, 1463, 1462, 1461, 1460]
 ```
 
-2026-12-01 1,469 → 2026-12-30 1,461（-8）
+2026-12-02 1,470 → 2026-12-31 1,460（-10）
 
 
 ---

@@ -40,6 +40,18 @@
 > L7: **MiniCPM5-2B-Med** is a compact language model for medical question answering in English and Chinese. FTP2026 adapt
 > L74: This model is for research and education. It can give inaccurate or incomplete answers. Do not use its output for d
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FTP2026/MiniCPM5-2B-Med 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-30 5 → 2026-12-31 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `32349d8b0c9e` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # AYproject/XIAO-Robot-Lab
 
-⭐ 160 · Kotlin · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/AYproject/XIAO-Robot-Lab) · [官网](https://github.com/AYproject/XIAO-Robot-Lab#start) · 组织维护 · 中文 README
+⭐ 170 · Kotlin · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/AYproject/XIAO-Robot-Lab) · [官网](https://github.com/AYproject/XIAO-Robot-Lab#start) · 组织维护 · 中文 README
 
 **把闲置 Android 手机变成会看会说的桌面机器人宠物**
 
@@ -40,6 +40,18 @@ Spark 是一个 Android 应用，将备用手机变成桌面宠物：本地人�
 > L5:  Spark turns a spare Android phone into a desk pet — add an ESP32 to wave. Lightweight embodied AI using Bluetooth, 
 > L49: |Open-ended chat and action planning|Select **Cloud LLM**, choose a provider, enter your key and check the model na
 > L64: Say **“Give me a wave.”** The phone can match a built-in command or ask an LLM to propose a plan. Android checks ea
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AYproject/XIAO-Robot-Lab 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 159 --> 171
+    line [160, 170]
+```
+
+2026-12-30 160 → 2026-12-31 170（+10）
 
 
 ---

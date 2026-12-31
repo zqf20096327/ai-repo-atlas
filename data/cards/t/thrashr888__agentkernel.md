@@ -1,6 +1,6 @@
 # thrashr888/agentkernel
 
-⭐ 66 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/thrashr888/agentkernel) · [官网](https://thrashr888.github.io/agentkernel/) · 个人维护
+⭐ 66 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/thrashr888/agentkernel) · [官网](https://thrashr888.github.io/agentkernel/) · 个人维护
 
 **在隔离 microVM 沙箱中运行 AI 编码代理的 CLI/桌面工具**
 
@@ -47,12 +47,12 @@ agentkernel 提供在安全隔离沙箱中执行命令与运行 AI 编码代理�
 ```mermaid
 xychart-beta
     title "thrashr888/agentkernel 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-19", "2026-12-20", "2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-19", "2026-12-20", "2026-12-26", "2026-12-31"]
     y-axis "stars" 62 --> 67
     line [63, 64, 65, 66, 66]
 ```
 
-2026-12-01 63 → 2026-12-30 66（+3）
+2026-12-02 63 → 2026-12-31 66（+3）
 
 
 ---

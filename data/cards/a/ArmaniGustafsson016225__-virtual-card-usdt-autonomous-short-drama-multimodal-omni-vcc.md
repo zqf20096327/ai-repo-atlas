@@ -1,6 +1,6 @@
 # ArmaniGustafsson016225/-virtual-card-usdt-autonomous-short-drama-multimodal-omni-vcc
 
-⭐ 109 · 推送 2026-11-14 · [GitHub](https://github.com/ArmaniGustafsson016225/-virtual-card-usdt-autonomous-short-drama-multimodal-omni-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 110 · 推送 2026-11-14 · [GitHub](https://github.com/ArmaniGustafsson016225/-virtual-card-usdt-autonomous-short-drama-multimodal-omni-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **推广 CoreGold 虚拟卡（VCC）+USDT 支付方案的营销文档，面向短剧出海团队**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "ArmaniGustafsson016225/-virtual-card-usdt-autonomous-short-drama-multimodal-omni-vcc 星数(近 12 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31"]
     y-axis "stars" 102 --> 126
-    line [110, 113, 115, 120, 124, 123, 121, 117, 116, 105, 104, 109]
+    line [113, 115, 120, 124, 123, 121, 117, 116, 105, 104, 109, 110]
 ```
 
-2026-12-01 110 → 2026-12-30 109（-1）
+2026-12-02 113 → 2026-12-31 110（-3）
 
 
 ---

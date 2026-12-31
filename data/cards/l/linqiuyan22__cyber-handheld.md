@@ -1,6 +1,6 @@
 # linqiuyan22/cyber-handheld
 
-⭐ 9 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/linqiuyan22/cyber-handheld) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/linqiuyan22/cyber-handheld) · 个人维护 · 中文 README
 
 **给家机 Agent 在电脑里操控安卓模拟器的本地控制底座**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "linqiuyan22/cyber-handheld 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 3 --> 10
-    line [4, 8, 9, 9]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 3 --> 11
+    line [4, 8, 9, 10]
 ```
 
-2026-12-26 4 → 2026-12-30 9（+5）
+2026-12-26 4 → 2026-12-31 10（+6）
 
 
 ---

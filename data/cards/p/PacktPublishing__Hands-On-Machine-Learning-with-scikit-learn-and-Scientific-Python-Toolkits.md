@@ -1,6 +1,6 @@
 # PacktPublishing/Hands-On-Machine-Learning-with-scikit-learn-and-Scientific-Python-Toolkits
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 154 · Jupyter Notebook · 推送 2026-12-29 · [GitHub](https://github.com/PacktPublishing/Hands-On-Machine-Learning-with-scikit-learn-and-Scientific-Python-Toolkits) · [官网](https://www.packtpub.com/eu/data/hands-on-machine-learning-with-scikit-learn) · 组织维护
 
 **机器学习书籍配套代码库：scikit-learn 实战示例**
 
@@ -45,12 +45,12 @@ Packt 出版书籍《Hands-On Machine Learning with Scikit-Learn and Scientific 
 ```mermaid
 xychart-beta
     title "PacktPublishing/Hands-On-Machine-Learning-with-scikit-learn-and-Scientific-Python-Toolkits 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 153 --> 155
     line [154, 154]
 ```
 
-2026-11-30 154 → 2026-12-29 154（+0）
+2026-12-01 154 → 2026-12-31 154（+0）
 
 
 ---

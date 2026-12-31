@@ -1,6 +1,6 @@
 # nextain/naia-shell
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/nextain/naia-shell) · [官网](https://www.naia.land) · 组织维护
 
 **给任意 AI agent 加上虚拟形象与语音的开源可视化外壳与本地工作区**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nextain/naia-shell 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-22", "2026-12-31"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-12-18 17 → 2026-12-29 18（+1）
+2026-12-18 17 → 2026-12-31 18（+1）
 
 
 ---

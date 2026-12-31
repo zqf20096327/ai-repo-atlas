@@ -1,6 +1,6 @@
 # Armanidrisi/chatgpt-telegram-bot-php
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · PHP · 推送 2026-06-29 · [GitHub](https://github.com/Armanidrisi/chatgpt-telegram-bot-php) · 个人维护
 
 **PHP 编写的 Telegram ChatGPT 对话机器人，通过 OpenAI API 回复**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "Armanidrisi/chatgpt-telegram-bot-php 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

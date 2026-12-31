@@ -1,6 +1,6 @@
 # dralkh/seerai
 
-⭐ 99 · TypeScript · MIT · 推送 2026-10-06 · [GitHub](https://github.com/dralkh/seerai) · 个人维护
+⭐ 100 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dralkh/seerai) · 个人维护
 
 **Zotero 9/10 的 AI 研究助手插件：文献对话、检索、RAG 与系统综述**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dralkh/seerai 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-17", "2026-12-30"]
-    y-axis "stars" 96 --> 100
-    line [97, 98, 99]
+    title "dralkh/seerai 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-17", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 96 --> 101
+    line [97, 98, 99, 100]
 ```
 
-2026-12-01 97 → 2026-12-30 99（+2）
+2026-12-02 97 → 2026-12-31 100（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # YSGStudyHards/Awesome-Tools
 
-⭐ 1,242 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/YSGStudyHards/Awesome-Tools) · [官网](https://ysgstudyhards.github.io/Awesome-Tools/) · 个人维护 · 中文 README
+⭐ 1,243 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/YSGStudyHards/Awesome-Tools) · [官网](https://ysgstudyhards.github.io/Awesome-Tools/) · 个人维护 · 中文 README
 
 **程序员效率工具精选清单，含大量 AI 编程与效率工具条目**
 
@@ -39,6 +39,18 @@
 > L8: Awesome Tools，程序员常用高效实用工具、软件资源精选，办公效率提升利器，以下工具、软件排名不分先后（A Curated Collection of High-Efficiency and Practical Tools 
 > L69: ## 💥AI辅助编程工具
 > L110: ## 🤖AI实用效率工具
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YSGStudyHards/Awesome-Tools 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 1241 --> 1244
+    line [1242, 1243]
+```
+
+2026-12-30 1,242 → 2026-12-31 1,243（+1）
 
 
 ---

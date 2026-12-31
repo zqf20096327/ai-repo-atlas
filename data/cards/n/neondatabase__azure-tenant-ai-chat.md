@@ -1,6 +1,6 @@
 # neondatabase/azure-tenant-ai-chat
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-03-05 · [GitHub](https://github.com/neondatabase/azure-tenant-ai-chat) · [官网](https://multiuser-rag-g0e0g3h6ekhtf7cg.germanywestcentral-01.azurewebsites.net/) · 组织维护
 
 **部署在 Azure 的多用户私有 RAG 聊天应用，Neon Postgres 存储**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "neondatabase/azure-tenant-ai-chat 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

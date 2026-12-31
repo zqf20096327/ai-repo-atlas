@@ -1,6 +1,6 @@
 # casoukmilert/deeptutor
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/casoukmilert/deeptutor) · [官网](https://casoukmilert.github.io/deeptutor/) · 个人维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/casoukmilert/deeptutor) · [官网](https://casoukmilert.github.io/deeptutor/) · 个人维护
 
 **AI 私人导师：长期跟踪学习进度并生成课程**
 
@@ -45,12 +45,12 @@ DeepTutor 是一个面向学习者的 AI 导师工具：维护学习者画像（
 ```mermaid
 xychart-beta
     title "casoukmilert/deeptutor 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-28", "2026-12-31"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-12-28 12 → 2026-12-30 12（+0）
+2026-12-28 12 → 2026-12-31 11（-1）
 
 
 ---

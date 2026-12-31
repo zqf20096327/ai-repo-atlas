@@ -1,6 +1,6 @@
 # Ubani-Studio/clo3d-mcp
 
-⭐ 62 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/Ubani-Studio/clo3d-mcp) · 组织维护
+⭐ 63 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/Ubani-Studio/clo3d-mcp) · 组织维护
 
 **让 Claude/Cursor 等 MCP 客户端控制 CLO3D 服装设计的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ubani-Studio/clo3d-mcp 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-30"]
-    y-axis "stars" 56 --> 63
-    line [57, 58, 59, 61, 62, 62]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-31"]
+    y-axis "stars" 56 --> 64
+    line [57, 58, 59, 61, 62, 63]
 ```
 
-2026-12-01 57 → 2026-12-30 62（+5）
+2026-12-02 57 → 2026-12-31 63（+6）
 
 
 ---

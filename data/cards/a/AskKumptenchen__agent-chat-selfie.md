@@ -1,6 +1,6 @@
 # AskKumptenchen/agent-chat-selfie
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 39 · Python · MIT · 推送 2026-03-26 · [GitHub](https://github.com/AskKumptenchen/agent-chat-selfie) · 个人维护 · 中文 README
 
 **给 AI Agent 发情感自拍的技能：按心情生成图片并主动推送**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AskKumptenchen/agent-chat-selfie 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-06", "2026-12-31"]
     y-axis "stars" 37 --> 40
     line [39, 38, 39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 39（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # uw-cryo/DeepDEM
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 31 · Jupyter Notebook · MIT · 推送 2026-10-27 · [GitHub](https://github.com/uw-cryo/DeepDEM) · 组织维护
 
 **深度学习精化立体卫星影像 DSM/DTM 的遥感框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "uw-cryo/DeepDEM 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-11-30 30 → 2026-12-29 31（+1）
+2026-12-01 30 → 2026-12-31 31（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # HiMyNameIsDavidKim/Study
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 28 · Jupyter Notebook · 推送 2026-10-26 · [GitHub](https://github.com/HiMyNameIsDavidKim/Study) · 个人维护
 
 **个人数据科学/AI 学习与论文阅读记录仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "HiMyNameIsDavidKim/Study 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 27 --> 30
     line [29, 28, 28]
 ```
 
-2026-11-30 29 → 2026-12-29 28（-1）
+2026-12-01 29 → 2026-12-31 28（-1）
 
 
 ---

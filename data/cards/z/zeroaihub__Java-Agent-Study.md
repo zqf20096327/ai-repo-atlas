@@ -1,6 +1,6 @@
 # zeroaihub/Java-Agent-Study
 
-⭐ 83 · Java · MIT · 推送 2026-10-17 · [GitHub](https://github.com/zeroaihub/Java-Agent-Study) · 组织维护 · 中文 README
+⭐ 84 · Java · MIT · 推送 2026-10-17 · [GitHub](https://github.com/zeroaihub/Java-Agent-Study) · 组织维护 · 中文 README
 
 **Java 开发者转型 AI Agent 工程师的 30 天学习路线与实战源码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zeroaihub/Java-Agent-Study 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-16", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 78 --> 84
-    line [79, 80, 81, 82, 81, 83, 83]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-16", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 78 --> 85
+    line [79, 80, 81, 82, 81, 83, 84]
 ```
 
-2026-12-01 79 → 2026-12-30 83（+4）
+2026-12-02 79 → 2026-12-31 84（+5）
 
 
 ---

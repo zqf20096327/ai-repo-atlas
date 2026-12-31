@@ -1,6 +1,6 @@
 # drpwchen/textbook-to-note
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 115 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/drpwchen/textbook-to-note) · [官网](https://drpwchen.com/posts/textbook-to-note/) · 个人维护 · 中文 README
 
 **把个人 PDF 教材转为 AI 可检索知识库并生成带引注的结构化笔记**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | `cpu-ok` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "drpwchen/textbook-to-note 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-11-29", "2026-12-13", "2026-12-20", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-29", "2026-12-13", "2026-12-20", "2026-12-21", "2026-12-31"]
     y-axis "stars" 109 --> 116
     line [110, 111, 112, 113, 114, 115, 115]
 ```
 
-2026-11-22 110 → 2026-12-29 115（+5）
+2026-11-23 110 → 2026-12-31 115（+5）
 
 
 ---

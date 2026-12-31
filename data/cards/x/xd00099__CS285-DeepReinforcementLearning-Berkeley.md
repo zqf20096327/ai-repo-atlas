@@ -1,6 +1,6 @@
 # xd00099/CS285-DeepReinforcementLearning-Berkeley
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Jupyter Notebook · 推送 2026-09-23 · [GitHub](https://github.com/xd00099/CS285-DeepReinforcementLearning-Berkeley) · 个人维护
 
 **伯克利 CS285 深度强化学习课程作业的个人解答集**
 
@@ -44,12 +44,12 @@ UC Berkeley CS285（深度强化学习、决策与控制）Fall 2022 课程作�
 ```mermaid
 xychart-beta
     title "xd00099/CS285-DeepReinforcementLearning-Berkeley 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

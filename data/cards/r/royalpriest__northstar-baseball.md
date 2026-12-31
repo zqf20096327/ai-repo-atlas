@@ -1,6 +1,6 @@
 # royalpriest/northstar-baseball
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/royalpriest/northstar-baseball) · [官网](https://northstar-baseball.vercel.app) · 个人维护
 
 **将 MLB Statcast 数据转化为击球手诊断的棒球分析项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "royalpriest/northstar-baseball 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
     y-axis "stars" 54 --> 57
     line [55, 56, 56]
 ```
 
-2026-11-30 55 → 2026-12-29 56（+1）
+2026-12-01 55 → 2026-12-31 56（+1）
 
 
 ---

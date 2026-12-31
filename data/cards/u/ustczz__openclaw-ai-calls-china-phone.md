@@ -1,6 +1,6 @@
 # ustczz/openclaw-ai-calls-china-phone
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 19 · Python · MIT-0 · 推送 2026-11-04 · [GitHub](https://github.com/ustczz/openclaw-ai-calls-china-phone) · [官网](https://www.steponeai.com/skill) · 个人维护 · 中文 README
 
 **给 OpenClaw 的 AI 电话外呼/呼入接待 Skill，面向中国大陆手机号**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT-0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ustczz/openclaw-ai-calls-china-phone 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-25", "2026-12-31"]
     y-axis "stars" 16 --> 20
     line [17, 18, 19, 19]
 ```
 
-2026-11-30 17 → 2026-12-29 19（+2）
+2026-12-01 17 → 2026-12-31 19（+2）
 
 
 ---

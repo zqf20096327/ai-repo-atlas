@@ -1,6 +1,6 @@
 # Rimagination/scansci-harness
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 37 · Python · 推送 2026-12-21 · [GitHub](https://github.com/Rimagination/scansci-harness) · 个人维护 · 中文 README
 
 **科研人员的证据优先文献综述工作台，AI 辅助文献检索与引用核验**
 
@@ -47,12 +47,12 @@ Windows 桌面科研工作台，覆盖文献检索与全文获取、本地知识
 ```mermaid
 xychart-beta
     title "Rimagination/scansci-harness 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-31"]
     y-axis "stars" 34 --> 38
     line [35, 36, 37, 37]
 ```
 
-2026-12-21 35 → 2026-12-29 37（+2）
+2026-12-21 35 → 2026-12-31 37（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Azure-Samples/JavaScript-AI-Buildathon
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 124 · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Azure-Samples/JavaScript-AI-Buildathon) · [官网](https://azure-samples.github.io/JavaScript-AI-Buildathon/) · 组织维护
 
 **面向 JS/TS 开发者的 AI 实战学习任务集（5 个 Quest）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Azure-Samples/JavaScript-AI-Buildathon 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-29"]
+    x-axis ["2026-11-23", "2026-12-31"]
     y-axis "stars" 123 --> 125
     line [124, 124]
 ```
 
-2026-11-22 124 → 2026-12-29 124（+0）
+2026-11-23 124 → 2026-12-31 124（+0）
 
 
 ---

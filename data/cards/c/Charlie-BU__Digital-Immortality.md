@@ -1,6 +1,6 @@
 # Charlie-BU/Digital-Immortality
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · 推送 2026-06-04 · [GitHub](https://github.com/Charlie-BU/Digital-Immortality) · [官网](https://pypi.org/project/Digital-Immortality/) · 个人维护 · 中文 README
 
 **基于结构化记忆与向量检索的数字分身 agent CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Charlie-BU/Digital-Immortality 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

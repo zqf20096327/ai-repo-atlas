@@ -1,6 +1,6 @@
 # GramCrewHQ/telegram-mcp
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/GramCrewHQ/telegram-mcp) · [官网](https://gramcrew.com) · 组织维护
+⭐ 3 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/GramCrewHQ/telegram-mcp) · [官网](https://gramcrew.com) · 组织维护
 
 **让 Claude 等 MCP 客户端读取并回复 Telegram 聊天的本地网关**
 
@@ -39,6 +39,18 @@
 
 > L5: **GramCrew** (`gramcrew`) is a local-first Telegram MCP gateway, distributed as a single Go binary and the GramCrew 
 > L19: |**Clients**|Desktop and terminal MCP clients (stdio and local Streamable HTTP)|Desktop and terminal MCP clients (l
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GramCrewHQ/telegram-mcp 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

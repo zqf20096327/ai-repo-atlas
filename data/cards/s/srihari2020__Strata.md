@@ -1,6 +1,6 @@
 # srihari2020/Strata
 
-⭐ 3 · Jupyter Notebook · 推送 2026-11-16 · [GitHub](https://github.com/srihari2020/Strata) · [官网](https://huggingface.co/Srihari2020/Strata-Qwen2.5-7B-Archaeology-LoRA) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地部署的考古领域 RAG 问答系统（Qwen2.5-7B LoRA）**
 

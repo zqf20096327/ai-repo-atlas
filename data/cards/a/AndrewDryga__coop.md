@@ -1,6 +1,6 @@
 # AndrewDryga/coop
 
-⭐ 101 · Go · MIT · 推送 2026-12-28 · [GitHub](https://github.com/AndrewDryga/coop) · [官网](https://coop.dryga.com/) · 个人维护
+⭐ 101 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/AndrewDryga/coop) · [官网](https://coop.dryga.com/) · 个人维护
 
 **在受限沙箱中运行编码 agent 的 CLI 与 Mac 应用**
 
@@ -46,13 +46,13 @@ co:op 把 Claude Code、Codex、Antigravity、Grok 等 CLI 编码 agent 运行�
 
 ```mermaid
 xychart-beta
-    title "AndrewDryga/coop 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-22", "2026-12-30"]
+    title "AndrewDryga/coop 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-22", "2026-12-31"]
     y-axis "stars" 99 --> 102
-    line [101, 100, 101, 101]
+    line [100, 101, 101]
 ```
 
-2026-12-01 101 → 2026-12-30 101（+0）
+2026-12-02 100 → 2026-12-31 101（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # siriwiz/wizza-engine
 
-⭐ 146 · C++ · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/siriwiz/wizza-engine) · [官网](https://wizzaengine.netlify.app/) · 个人维护
+⭐ 166 · C++ · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/siriwiz/wizza-engine) · [官网](https://wizzaengine.netlify.app/) · 个人维护
 
 **本地 LLM 推理引擎，支持 OpenAI/Anthropic 兼容 API**
 
@@ -45,13 +45,13 @@ Wizza Engine 是一个本地大模型推理引擎，Windows 提供 Wizza Desktop
 
 ```mermaid
 xychart-beta
-    title "siriwiz/wizza-engine 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 10 --> 158
-    line [22, 86, 104, 146]
+    title "siriwiz/wizza-engine 星数(近 5 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 8 --> 180
+    line [22, 86, 104, 146, 166]
 ```
 
-2026-12-26 22 → 2026-12-30 146（+124）
+2026-12-26 22 → 2026-12-31 166（+144）
 
 
 ---

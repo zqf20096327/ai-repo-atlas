@@ -1,6 +1,6 @@
 # T8mars/Comfyui-SenseNova-U1.5-Wrapper-T8
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 26 · Python · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/T8mars/Comfyui-SenseNova-U1.5-Wrapper-T8) · [官网](https://registry.comfy.org/nodes/sensenova-u15-t8) · 个人维护 · 中文 README
 
 **SenseNova U1.5 图像生成/多参考图编辑的 ComfyUI 原生节点**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-24g` | |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "T8mars/Comfyui-SenseNova-U1.5-Wrapper-T8 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

@@ -44,13 +44,13 @@ Universal Tool Calling Protocol 的官方 Go 客户端库：在 HTTP、gRPC、Gr
 
 ```mermaid
 xychart-beta
-    title "universal-tool-calling-protocol/go-utcp 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-15", "2026-12-30"]
-    y-axis "stars" 134 --> 141
-    line [135, 137, 138, 139, 140, 140]
+    title "universal-tool-calling-protocol/go-utcp 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-15", "2026-12-31"]
+    y-axis "stars" 136 --> 141
+    line [137, 138, 139, 140, 140]
 ```
 
-2026-12-01 135 → 2026-12-30 140（+5）
+2026-12-02 137 → 2026-12-31 140（+3）
 
 
 ---

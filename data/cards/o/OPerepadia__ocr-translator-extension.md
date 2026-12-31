@@ -1,6 +1,6 @@
 # OPerepadia/ocr-translator-extension
 
-⭐ 12 · TypeScript · MPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/OPerepadia/ocr-translator-extension) · 个人维护
+⭐ 12 · TypeScript · MPL-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/OPerepadia/ocr-translator-extension) · 个人维护
 
 **浏览器扩展：本地 OCR 识别网页/图片文字并即时翻译**
 
@@ -45,13 +45,13 @@ Firefox 与 Chrome 浏览器扩展，可在网页上框选任意区域、右键�
 
 ```mermaid
 xychart-beta
-    title "OPerepadia/ocr-translator-extension 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-23", "2026-12-30"]
+    title "OPerepadia/ocr-translator-extension 星数(近 4 点)"
+    x-axis ["2026-12-20", "2026-12-23", "2026-12-30", "2026-12-31"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-12-20 10 → 2026-12-30 12（+2）
+2026-12-20 10 → 2026-12-31 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # emptymalei/deep-learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 28 · Python · 推送 2026-11-16 · [GitHub](https://github.com/emptymalei/deep-learning) · [官网](https://emptymalei.github.io/deep-learning) · 个人维护
 
 **个人深度学习学习笔记站点：以叙事式条目整理时序预测等知识**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "emptymalei/deep-learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

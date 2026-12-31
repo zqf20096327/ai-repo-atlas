@@ -1,6 +1,6 @@
 # kontext-security/kontext
 
-⭐ 234 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kontext-security/kontext) · [官网](https://kontext.security) · 组织维护
+⭐ 235 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kontext-security/kontext) · [官网](https://kontext.security) · 组织维护
 
 **AI agent 运行时安全工具：策略前置审批与授权台账**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kontext-security/kontext 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-31"]
     y-axis "stars" 233 --> 236
-    line [235, 234, 234]
+    line [235, 234, 235]
 ```
 
-2026-12-01 235 → 2026-12-30 234（-1）
+2026-12-02 235 → 2026-12-31 235（+0）
 
 
 ---

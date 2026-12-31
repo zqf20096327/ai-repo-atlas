@@ -1,6 +1,6 @@
 # openai/homebrew-tools
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 38 · Ruby · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/openai/homebrew-tools) · 组织维护
 
 **OpenAI 官方 Homebrew tap，分发 OpenAI CLI 及 Tart 相关命令行工具**
 
@@ -11,7 +11,7 @@ OpenAI 维护的 Homebrew tap 仓库，发布 openai cask（OpenAI CLI 的 Homeb
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ OpenAI 维护的 Homebrew tap 仓库，发布 openai cask（OpenAI CLI 的 Homeb
 ```mermaid
 xychart-beta
     title "openai/homebrew-tools 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-31"]
     y-axis "stars" 32 --> 40
-    line [33, 34, 35, 34, 36, 37, 38, 39, 39]
+    line [33, 34, 35, 34, 36, 37, 38, 39, 38]
 ```
 
-2026-11-30 33 → 2026-12-29 39（+6）
+2026-12-01 33 → 2026-12-31 38（+5）
 
 
 ---

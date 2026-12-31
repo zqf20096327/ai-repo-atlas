@@ -1,6 +1,6 @@
 # sdpython/mlinsights
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 73 · Python · MIT · 推送 2026-01-18 · [GitHub](https://github.com/sdpython/mlinsights) · [官网](http://www.xavierdupre.fr/app/mlinsights/helpsphinx/index.html) · 个人维护
 
 **扩展 scikit-learn 的模型与变换器 Python 库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sdpython/mlinsights 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-11-30 73 → 2026-12-29 73（+0）
+2026-12-01 73 → 2026-12-31 73（+0）
 
 
 ---

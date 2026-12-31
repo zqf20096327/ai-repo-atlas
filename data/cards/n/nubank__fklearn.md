@@ -1,6 +1,6 @@
 # nubank/fklearn
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,548 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/nubank/fklearn) · 组织维护
 
 **函数式机器学习 Python 库，供构建可复现、生产就绪的模型**
 
@@ -11,7 +11,7 @@ Nubank 开源的函数式机器学习库，名称致敬 scikit-learn。以函数
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Nubank 开源的函数式机器学习库，名称致敬 scikit-learn。以函数
 ```mermaid
 xychart-beta
     title "nubank/fklearn 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 1547 --> 1550
     line [1549, 1548, 1548]
 ```
 
-2026-11-30 1,549 → 2026-12-29 1,548（-1）
+2026-12-01 1,549 → 2026-12-31 1,548（-1）
 
 
 ---

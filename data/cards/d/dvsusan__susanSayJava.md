@@ -1,6 +1,6 @@
 # dvsusan/susanSayJava
 
-⭐ 496 · 推送 2026-12-23 · [GitHub](https://github.com/dvsusan/susanSayJava) · [官网](https://susan.net.cn) · 个人维护 · 中文 README
+⭐ 497 · 推送 2026-12-23 · [GitHub](https://github.com/dvsusan/susanSayJava) · [官网](https://susan.net.cn) · 个人维护 · 中文 README
 
 **面向 Java 求职者的面试题集与后端学习路线合集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dvsusan/susanSayJava 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-20", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 488 --> 497
-    line [489, 490, 492, 493, 494, 495, 496]
+    title "dvsusan/susanSayJava 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-20", "2026-12-22", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 488 --> 498
+    line [489, 490, 492, 493, 494, 495, 496, 497]
 ```
 
-2026-12-01 489 → 2026-12-30 496（+7）
+2026-12-02 489 → 2026-12-31 497（+8）
 
 
 ---

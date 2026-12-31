@@ -1,6 +1,6 @@
 # gregordinary/rocket-userspace
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 27 · C · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gregordinary/rocket-userspace) · 个人维护
 
 **Rockchip NPU 用户态驱动与片上算子库（RK3588/RK3576）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gregordinary/rocket-userspace 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-27", "2026-12-31"]
     y-axis "stars" 24 --> 28
     line [25, 26, 27, 27]
 ```
 
-2026-11-30 25 → 2026-12-29 27（+2）
+2026-12-01 25 → 2026-12-31 27（+2）
 
 
 ---

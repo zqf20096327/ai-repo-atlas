@@ -1,6 +1,6 @@
 # lowenbjer/claude-terse
 
-⭐ 60 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/lowenbjer/claude-terse) · [官网](https://github.com/lowenbjer/claude-terse#readme) · 个人维护
+⭐ 61 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/lowenbjer/claude-terse) · [官网](https://github.com/lowenbjer/claude-terse#readme) · 个人维护
 
 **Claude Code 插件：让回复去掉冗长文风、直接给答案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lowenbjer/claude-terse 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-18", "2026-12-30"]
-    y-axis "stars" 57 --> 61
-    line [59, 58, 60, 60]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 57 --> 62
+    line [59, 58, 60, 61]
 ```
 
-2026-12-01 59 → 2026-12-30 60（+1）
+2026-12-02 59 → 2026-12-31 61（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Leooo-Huang/awesome-human-activity-recognition
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 232 · Python · CC-BY-4.0 · 推送 2026-12-30 · [GitHub](https://github.com/Leooo-Huang/awesome-human-activity-recognition) · [官网](https://leooo-huang.github.io/awesome-human-activity-recognition/) · 个人维护 · 中文 README
 
 **人体活动识别（HAR）研究资源清单：数据集、框架、模型、教程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Leooo-Huang/awesome-human-activity-recognition 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-24", "2026-12-31"]
     y-axis "stars" 228 --> 233
     line [231, 229, 230, 231, 232, 232]
 ```
 
-2026-11-30 231 → 2026-12-29 232（+1）
+2026-12-01 231 → 2026-12-31 232（+1）
 
 
 ---

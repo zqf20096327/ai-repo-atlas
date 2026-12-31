@@ -1,6 +1,6 @@
 # strnad/HeartMuse
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/strnad/HeartMuse) · [官网](https://github.com/strnad/HeartMuse) · 个人维护
 
 **本地 AI 音乐生成器：歌词+音乐全程本地生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "strnad/HeartMuse 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 29（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # StdioA/beancount-bot
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 30 · Python · 推送 2026-05-19 · [GitHub](https://github.com/StdioA/beancount-bot) · 个人维护 · 中文 README
 
 **通过 IM 快速记录 beancount 记账的 RAG 机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "StdioA/beancount-bot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

@@ -40,6 +40,18 @@ README 自述为开源 AI 语音工作室，提供克隆、听写与生成语音
 > L7: **Open-source AI voice studio: clone, dictate, create**
 > L18: Open-source AI voice studio: clone, dictate, create — 语音克隆 工具。Clone, dictate and generate；Local inference；600+ lang
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zeeekh35k/voice-cloning 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 276 --> 278
+    line [277, 277]
+```
+
+2026-12-30 277 → 2026-12-31 277（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `baad310ea86f` · [字段定义](../../DATASET.md)*

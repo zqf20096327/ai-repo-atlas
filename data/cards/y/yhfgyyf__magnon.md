@@ -1,6 +1,6 @@
 # yhfgyyf/magnon
 
-⭐ 3 · Cuda · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/yhfgyyf/magnon) · 个人维护 · 中文 README
+⭐ 4 · Cuda · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/yhfgyyf/magnon) · 个人维护 · 中文 README
 
 **无 Python 依赖的原生 C++/Rust LLM/VLM 推理引擎**
 
@@ -40,6 +40,18 @@
 > L10: **Magnon** is a native **C++20 / CUDA / PTX + Rust** LLM & VLM inference engine for **Hy4.1-flash, Muse-Glimmer and
 > L12: Magnon streams Hugging Face and ModelScope `.safetensors` weights directly from disk. It serves text, images, tool 
 > L130: - **OS**: Linux x86_64
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yhfgyyf/magnon 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

@@ -49,13 +49,13 @@ Deepgram 官方的 JavaScript/TypeScript SDK，封装其语音识别（STT）、
 
 ```mermaid
 xychart-beta
-    title "deepgram/deepgram-js-sdk 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-30"]
-    y-axis "stars" 285 --> 292
-    line [286, 289, 290, 291, 291]
+    title "deepgram/deepgram-js-sdk 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-31"]
+    y-axis "stars" 288 --> 292
+    line [289, 290, 291, 291]
 ```
 
-2026-12-01 286 → 2026-12-30 291（+5）
+2026-12-02 289 → 2026-12-31 291（+2）
 
 
 ---

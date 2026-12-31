@@ -1,6 +1,6 @@
 # laxmimerit/Multi-Agent-Deep-RAG
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 66 · Jupyter Notebook · 推送 2026-03-28 · [GitHub](https://github.com/laxmimerit/Multi-Agent-Deep-RAG) · [官网](https://www.udemy.com/course/deep-agent/?referralCode=4E55DAF3C217A36DA602) · 个人维护
 
 **KGP Talkie 的 AI/ML 付费课程导流清单，覆盖 RAG 与多 Agent**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "laxmimerit/Multi-Agent-Deep-RAG 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-31"]
     y-axis "stars" 61 --> 67
     line [62, 64, 66, 66]
 ```
 
-2026-11-30 62 → 2026-12-29 66（+4）
+2026-12-01 62 → 2026-12-31 66（+4）
 
 
 ---

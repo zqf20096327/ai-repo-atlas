@@ -1,6 +1,6 @@
 # bodepudimuneendra-netizen/ConsciousDB
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 59 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/bodepudimuneendra-netizen/ConsciousDB) · 个人维护
 
 **图数据库无关的 Agentic GraphRAG 框架，可切换本地/云决策模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bodepudimuneendra-netizen/ConsciousDB 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-31"]
     y-axis "stars" 55 --> 60
     line [56, 57, 58, 59, 59]
 ```
 
-2026-11-30 56 → 2026-12-29 59（+3）
+2026-12-01 56 → 2026-12-31 59（+3）
 
 
 ---

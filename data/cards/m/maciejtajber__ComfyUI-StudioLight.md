@@ -1,6 +1,6 @@
 # maciejtajber/ComfyUI-StudioLight
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/maciejtajber/ComfyUI-StudioLight) · [官网](https://metamaterial.dev) · 个人维护
 
 **ComfyUI 3D 布光节点：为图像做三点式影棚重打光**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "maciejtajber/ComfyUI-StudioLight 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-21", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 3 --> 29
-    line [5, 6, 16, 19, 25, 27, 27]
+    x-axis ["2026-11-08", "2026-11-21", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 3 --> 32
+    line [5, 6, 16, 19, 25, 27, 30]
 ```
 
-2026-11-08 5 → 2026-12-29 27（+22）
+2026-11-08 5 → 2026-12-31 30（+25）
 
 
 ---

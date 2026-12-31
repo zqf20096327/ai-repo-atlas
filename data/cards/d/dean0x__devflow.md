@@ -1,6 +1,6 @@
 # dean0x/devflow
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/dean0x/devflow) · [官网](https://dean0x.github.io/x/devflow/) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dean0x/devflow) · [官网](https://dean0x.github.io/x/devflow/) · 个人维护
 
 **给 Claude Code 加多角色审查与合规流程的 CLI 框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dean0x/devflow 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 20 --> 24
-    line [21, 23, 23]
+    title "dean0x/devflow 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
 ```
 
-2026-12-01 21 → 2026-12-30 23（+2）
+2026-12-02 23 → 2026-12-31 23（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # HuangYuChuh/ComfyUI_Skills_OpenClaw
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 430 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/HuangYuChuh/ComfyUI_Skills_OpenClaw) · [官网](https://huangyuchuh.github.io/ComfyUI_Skills_OpenClaw/) · 个人维护 · 中文 README
 
 **将 ComfyUI 工作流封装为 AI agent 可调用技能的 CLI 桥接层**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HuangYuChuh/ComfyUI_Skills_OpenClaw 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 425 --> 430
-    line [427, 428, 426, 427, 428, 427, 428, 429, 429]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-26", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 425 --> 431
+    line [427, 428, 426, 427, 428, 427, 428, 429, 430]
 ```
 
-2026-11-30 427 → 2026-12-29 429（+2）
+2026-12-01 427 → 2026-12-31 430（+3）
 
 
 ---

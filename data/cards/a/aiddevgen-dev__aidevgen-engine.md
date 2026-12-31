@@ -1,6 +1,6 @@
 # aiddevgen-dev/aidevgen-engine
 
-⭐ 61 · C++ · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/aiddevgen-dev/aidevgen-engine) · [官网](https://aidevgen.org) · 组织维护
+⭐ 61 · C++ · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/aiddevgen-dev/aidevgen-engine) · [官网](https://aidevgen.org) · 组织维护
 
 **基于 llama.cpp 的本地 LLM 推理引擎，面向消费级 CPU/GPU**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aiddevgen-dev/aidevgen-engine 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30"]
+    title "aiddevgen-dev/aidevgen-engine 星数(近 7 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 32 --> 63
-    line [34, 45, 52, 56, 58, 61]
+    line [34, 45, 52, 56, 58, 61, 61]
 ```
 
-2026-12-23 34 → 2026-12-30 61（+27）
+2026-12-23 34 → 2026-12-31 61（+27）
 
 
 ---

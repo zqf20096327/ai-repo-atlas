@@ -1,6 +1,6 @@
 # ancientcomputing/locallm
 
-⭐ 11 · Swift · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ancientcomputing/locallm) · [官网](https://thisbrain.ai/locallm) · 组织维护
+⭐ 11 · Swift · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ancientcomputing/locallm) · [官网](https://thisbrain.ai/locallm) · 组织维护
 
 **给 Mac 应用加本地 AI 聊天与工具调用的 Swift SDK**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ancientcomputing/locallm 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-01 10 → 2026-12-30 11（+1）
+2026-12-02 10 → 2026-12-31 11（+1）
 
 
 ---

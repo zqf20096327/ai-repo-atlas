@@ -1,6 +1,6 @@
 # jaswinder9051998/zoofs
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 254 · Python · Apache-2.0 · 推送 2026-01-09 · [GitHub](https://github.com/jaswinder9051998/zoofs) · [官网](https://jaswinder9051998.github.io/zoofs/) · 个人维护
 
 **面向 ML 从业者的自然启发式特征选择 Python 库**
 
@@ -11,7 +11,7 @@ zoofs 是用自然启发式包装算法做特征选择的 Python 库，提供粒
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ zoofs 是用自然启发式包装算法做特征选择的 Python 库，提供粒
 ```mermaid
 xychart-beta
     title "jaswinder9051998/zoofs 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
     y-axis "stars" 253 --> 256
     line [255, 254, 254]
 ```
 
-2026-11-30 255 → 2026-12-29 254（-1）
+2026-12-01 255 → 2026-12-31 254（-1）
 
 
 ---

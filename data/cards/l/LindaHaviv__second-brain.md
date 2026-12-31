@@ -1,6 +1,6 @@
 # LindaHaviv/second-brain
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/LindaHaviv/second-brain) · 个人维护
 
 **把个人内容存入 Oracle 数据库、供 AI 语义检索的第二大脑教程工程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LindaHaviv/second-brain 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-28", "2026-12-31"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-11-30 15 → 2026-12-29 17（+2）
+2026-12-01 15 → 2026-12-31 17（+2）
 
 
 ---

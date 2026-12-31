@@ -1,6 +1,6 @@
 # jkitchin/crucible
 
-⭐ 16 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jkitchin/crucible) · [官网](http://kitchingroup.cheme.cmu.edu/crucible/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jkitchin/crucible) · [官网](http://kitchingroup.cheme.cmu.edu/crucible/) · 个人维护
 
 **把论文与数据经 LLM 编译成可检索 org-mode 知识库**
 
@@ -45,13 +45,13 @@ Crucible 是一个个人知识库系统：将论文、notebook、实验数据等
 
 ```mermaid
 xychart-beta
-    title "jkitchin/crucible 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 11 --> 17
-    line [12, 13, 14, 15, 16, 16]
+    title "jkitchin/crucible 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 12 --> 18
+    line [13, 14, 15, 16, 17]
 ```
 
-2026-12-01 12 → 2026-12-30 16（+4）
+2026-12-02 13 → 2026-12-31 17（+4）
 
 
 ---

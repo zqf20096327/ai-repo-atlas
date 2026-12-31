@@ -1,6 +1,6 @@
 # MagnumVD/RotoForge-AI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 116 · Python · NOASSERTION · 推送 2026-09-30 · [GitHub](https://github.com/MagnumVD/RotoForge-AI) · [官网](https://ko-fi.com/s/5025cf0a06) · 个人维护
 
 **Blender 机器学习辅助动态遮罩（roto）生成扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MagnumVD/RotoForge-AI 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 114 --> 117
     line [115, 116, 116]
 ```
 
-2026-11-30 115 → 2026-12-29 116（+1）
+2026-12-01 115 → 2026-12-31 116（+1）
 
 
 ---

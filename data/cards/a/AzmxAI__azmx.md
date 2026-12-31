@@ -1,6 +1,6 @@
 # AzmxAI/azmx
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 118 · TypeScript · NOASSERTION · 推送 2026-06-22 · [GitHub](https://github.com/AzmxAI/azmx) · [官网](https://azmx.ai) · 组织维护
 
 **本地优先的 AI 终端/Agent 桌面应用，BYOK 或本地模型直连**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AzmxAI/azmx 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 117 --> 120
     line [119, 118, 118]
 ```
 
-2026-11-30 119 → 2026-12-29 118（-1）
+2026-12-01 119 → 2026-12-31 118（-1）
 
 
 ---

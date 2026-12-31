@@ -1,6 +1,6 @@
 # Misakamoe/Misaka0
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 24 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Misakamoe/Misaka0) · [官网](https://t.me/Misaka0_bot) · 组织维护 · 中文 README
 
 **自带 AI Agent 与 WebUI 管理后台的轻量 Telegram 机器人**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Misakamoe/Misaka0 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-31"]
     y-axis "stars" 21 --> 25
     line [22, 24, 24]
 ```
 
-2026-12-25 22 → 2026-12-29 24（+2）
+2026-12-25 22 → 2026-12-31 24（+2）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "engrshoaibh/owasp-security-audit-skill 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
+    title "engrshoaibh/owasp-security-audit-skill 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-19", "2026-12-30", "2026-12-31"]
     y-axis "stars" 4 --> 21
-    line [5, 19, 20]
+    line [5, 19, 20, 20]
 ```
 
-2026-12-01 5 → 2026-12-30 20（+15）
+2026-12-02 5 → 2026-12-31 20（+15）
 
 
 ---

@@ -1,6 +1,6 @@
 # ibbybuilds/discli
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · TypeScript · 推送 2026-03-16 · [GitHub](https://github.com/ibbybuilds/discli) · 个人维护
 
 **供 AI 代理与人类使用的 Discord 服务器管理 CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ibbybuilds/discli 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-30 24 → 2026-12-29 25（+1）
+2026-12-01 24 → 2026-12-31 25（+1）
 
 
 ---

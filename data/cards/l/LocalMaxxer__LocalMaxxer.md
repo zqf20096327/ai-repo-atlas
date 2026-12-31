@@ -1,6 +1,6 @@
 # LocalMaxxer/LocalMaxxer
 
-⭐ 1,008 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/LocalMaxxer/LocalMaxxer) · [官网](https://LocalMaxxer.org) · 组织维护
+⭐ 1,282 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/LocalMaxxer/LocalMaxxer) · [官网](https://LocalMaxxer.org) · 组织维护
 
 **在 8GB GPU 上离线快速运行大 MoE 模型的本地引擎**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "LocalMaxxer/LocalMaxxer 星数(近 10 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 1108
-    line [4, 5, 6, 12, 16, 134, 216, 279, 419, 1008]
+    title "LocalMaxxer/LocalMaxxer 星数(近 11 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 1409
+    line [4, 5, 6, 12, 16, 134, 216, 279, 419, 1008, 1282]
 ```
 
-2026-12-18 4 → 2026-12-30 1,008（+1,004）
+2026-12-18 4 → 2026-12-31 1,282（+1,278）
 
 
 ---

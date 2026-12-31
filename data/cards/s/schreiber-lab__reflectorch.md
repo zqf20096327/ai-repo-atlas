@@ -1,6 +1,6 @@
 # schreiber-lab/reflectorch
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/schreiber-lab/reflectorch) · [官网](https://www.soft-matter.uni-tuebingen.de/) · 组织维护
 
 **为科研人员提供融合物理先验的反射率数据分析 ML 包**
 
@@ -11,7 +11,7 @@ Reflectorch 是图宾根大学编写的 Python 机器学习包，用于分析 X 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Reflectorch 是图宾根大学编写的 Python 机器学习包，用于分析 X 
 ```mermaid
 xychart-beta
     title "schreiber-lab/reflectorch 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-31 11（+1）
 
 
 ---

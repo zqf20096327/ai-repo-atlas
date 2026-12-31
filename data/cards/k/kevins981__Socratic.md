@@ -1,6 +1,6 @@
 # kevins981/Socratic
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 84 · JavaScript · Apache-2.0 · 推送 2026-01-13 · [GitHub](https://github.com/kevins981/Socratic) · 个人维护
 
 **让专家通过人机交互构建垂直领域知识库的 KnowledgeOps 平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kevins981/Socratic 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 83 --> 85
     line [84, 84]
 ```
 
-2026-11-30 84 → 2026-12-29 84（+0）
+2026-12-01 84 → 2026-12-31 84（+0）
 
 
 ---

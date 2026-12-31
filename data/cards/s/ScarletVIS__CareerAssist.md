@@ -1,6 +1,6 @@
 # ScarletVIS/CareerAssist
 
-⭐ 14 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ScarletVIS/CareerAssist) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ScarletVIS/CareerAssist) · 个人维护
 
 **本地优先的桌面求职助手：追踪申请、匹配简历素材**
 
@@ -46,12 +46,12 @@ CareerAssist 是一款管理求职流程的桌面应用：将职位要求与用�
 ```mermaid
 xychart-beta
     title "ScarletVIS/CareerAssist 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 5 --> 15
-    line [6, 10, 11, 12, 13, 14, 14]
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 5 --> 16
+    line [6, 10, 11, 12, 13, 14, 15]
 ```
 
-2026-12-18 6 → 2026-12-30 14（+8）
+2026-12-18 6 → 2026-12-31 15（+9）
 
 
 ---

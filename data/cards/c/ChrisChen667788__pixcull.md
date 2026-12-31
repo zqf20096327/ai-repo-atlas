@@ -1,6 +1,6 @@
 # ChrisChen667788/pixcull
 
-⭐ 139 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ChrisChen667788/pixcull) · [官网](https://github.com/ChrisChen667788/pixcull) · 个人维护 · 中文 README
+⭐ 139 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ChrisChen667788/pixcull) · [官网](https://github.com/ChrisChen667788/pixcull) · 个人维护 · 中文 README
 
 **面向摄影师的本地优先 AI 挑图与交付核对工具**
 
@@ -46,12 +46,12 @@ PixCull 是一款本地优先的照片挑选（culling）与交付核对应用�
 ```mermaid
 xychart-beta
     title "ChrisChen667788/pixcull 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-31"]
     y-axis "stars" 134 --> 146
     line [143, 144, 145, 135, 136, 137, 139, 139]
 ```
 
-2026-12-01 143 → 2026-12-30 139（-4）
+2026-12-02 143 → 2026-12-31 139（-4）
 
 
 ---

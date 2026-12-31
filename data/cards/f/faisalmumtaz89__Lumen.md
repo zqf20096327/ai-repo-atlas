@@ -1,6 +1,6 @@
 # faisalmumtaz89/Lumen
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/faisalmumtaz89/Lumen) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/faisalmumtaz89/Lumen) · 个人维护
 
 **Rust 编写的 LLM 推理引擎，面向 Apple Silicon 与 NVIDIA GPU**
 
@@ -39,6 +39,18 @@
 
 > L14: **LLM inference in Rust, for Apple Silicon and NVIDIA CUDA.**
 > L62: - **OpenAI- and Anthropic-compatible HTTP server** with SSE streaming and template-driven tool calls; optional per-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "faisalmumtaz89/Lumen 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-30 10 → 2026-12-31 11（+1）
 
 
 ---

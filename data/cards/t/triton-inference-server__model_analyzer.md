@@ -1,6 +1,6 @@
 # triton-inference-server/model_analyzer
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 532 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/triton-inference-server/model_analyzer) · 组织维护
 
 **CLI 工具：为 Triton 推理服务模型搜索最优配置并生成报告**
 
@@ -11,7 +11,7 @@ NVIDIA Triton 生态的命令行工具，面向在 Triton Inference Server 上�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ NVIDIA Triton 生态的命令行工具，面向在 Triton Inference Server 上�
 ```mermaid
 xychart-beta
     title "triton-inference-server/model_analyzer 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-26", "2026-12-31"]
     y-axis "stars" 530 --> 533
     line [531, 532, 531, 532, 532]
 ```
 
-2026-11-30 531 → 2026-12-29 532（+1）
+2026-12-01 531 → 2026-12-31 532（+1）
 
 
 ---

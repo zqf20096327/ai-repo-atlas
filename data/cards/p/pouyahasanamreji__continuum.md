@@ -1,6 +1,6 @@
 # pouyahasanamreji/continuum
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 84 · TypeScript · 推送 2026-05-14 · [GitHub](https://github.com/pouyahasanamreji/continuum) · 个人维护
 
 **面向编码 agent 的本地 MCP 服务器：共享向量记忆与编排**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pouyahasanamreji/continuum 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-31"]
     y-axis "stars" 81 --> 85
     line [82, 83, 84, 84]
 ```
 
-2026-11-30 82 → 2026-12-29 84（+2）
+2026-12-01 82 → 2026-12-31 84（+2）
 
 
 ---

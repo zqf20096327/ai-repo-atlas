@@ -1,6 +1,6 @@
 # Niketkumardheeryan/ML-CaPsule
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 686 · Jupyter Notebook · MIT · 推送 2026-09-16 · [GitHub](https://github.com/Niketkumardheeryan/ML-CaPsule) · 组织维护
 
 **面向自学者的机器学习实践项目合集与学习资源库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Niketkumardheeryan/ML-CaPsule 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-17", "2026-12-31"]
     y-axis "stars" 684 --> 688
-    line [687, 686, 685, 685]
+    line [687, 686, 685, 686]
 ```
 
-2026-11-30 687 → 2026-12-29 685（-2）
+2026-12-01 687 → 2026-12-31 686（-1）
 
 
 ---

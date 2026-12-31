@@ -45,13 +45,13 @@ Lasso Security 维护的 Claude Code hooks 集合，核心为 Prompt Injection D
 
 ```mermaid
 xychart-beta
-    title "lasso-security/claude-hooks 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-30"]
+    title "lasso-security/claude-hooks 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-31"]
     y-axis "stars" 271 --> 274
-    line [273, 272, 273, 273]
+    line [272, 273, 273]
 ```
 
-2026-12-01 273 → 2026-12-30 273（+0）
+2026-12-02 272 → 2026-12-31 273（+1）
 
 
 ---

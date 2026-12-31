@@ -1,6 +1,6 @@
 # solygambas/python-openai-projects
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 55 · Jupyter Notebook · 推送 2026-04-05 · [GitHub](https://github.com/solygambas/python-openai-projects) · 个人维护
 
 **13 个基于 OpenAI API 的 Python 示例项目合集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "solygambas/python-openai-projects 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-30 55 → 2026-12-29 55（+0）
+2026-12-01 55 → 2026-12-31 55（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Devinterview-io/pandas-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 75 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/pandas-interview-questions) · 组织维护
 
 **Pandas 面试题库：45 题含答案，备面试**
 
@@ -43,12 +43,12 @@ Devinterview.io 维护的 Pandas 面试问答集合，收录 45 道基础问题�
 ```mermaid
 xychart-beta
     title "Devinterview-io/pandas-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 74 --> 76
     line [75, 75]
 ```
 
-2026-11-30 75 → 2026-12-29 75（+0）
+2026-12-01 75 → 2026-12-31 75（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ThreeMoonsLab/agents-shipgate
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 81 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ThreeMoonsLab/agents-shipgate) · [官网](https://threemoonslab.com/agents-shipgate/) · 组织维护
 
 **AI 代理能力变更的确定性合并门禁 CLI 与 GitHub Action**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ThreeMoonsLab/agents-shipgate 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-25", "2026-12-31"]
     y-axis "stars" 79 --> 88
     line [87, 80, 81, 81]
 ```
 
-2026-11-30 87 → 2026-12-29 81（-6）
+2026-12-01 87 → 2026-12-31 81（-6）
 
 
 ---

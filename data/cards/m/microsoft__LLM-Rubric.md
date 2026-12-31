@@ -1,6 +1,6 @@
 # microsoft/LLM-Rubric
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 47 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/microsoft/LLM-Rubric) · 组织维护
 
 **面向研究者的 LLM 文本多维评估框架（ACL 2024 论文代码）**
 
@@ -11,7 +11,7 @@ LLM-Rubric 论文的官方代码库：用人工构建的 rubric 描述多维度�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ LLM-Rubric 论文的官方代码库：用人工构建的 rubric 描述多维度�
 ```mermaid
 xychart-beta
     title "microsoft/LLM-Rubric 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-11-30 46 → 2026-12-29 47（+1）
+2026-12-01 46 → 2026-12-31 47（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # nekko-labs/nekko-agent
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nekko-labs/nekko-agent) · [官网](https://nekkoagent.com) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nekko-labs/nekko-agent) · [官网](https://nekkoagent.com) · 组织维护
 
 **本地 AI 助手与内置模型服务器合一的开源桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nekko-labs/nekko-agent 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-24", "2026-12-31"]
     y-axis "stars" 19 --> 24
     line [20, 21, 23, 23]
 ```
 
-2026-12-05 20 → 2026-12-30 23（+3）
+2026-12-05 20 → 2026-12-31 23（+3）
 
 
 ---

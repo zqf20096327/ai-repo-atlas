@@ -1,6 +1,6 @@
 # BerriAI/example_openai_endpoint
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Python · 推送 2026-09-26 · [GitHub](https://github.com/BerriAI/example_openai_endpoint) · 组织维护
 
 **OpenAI /chat/completions 端点的示例实现**
 
@@ -40,12 +40,12 @@ BerriAI 维护的示例项目，实现一个 OpenAI 风格的 /chat/completions 
 ```mermaid
 xychart-beta
     title "BerriAI/example_openai_endpoint 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

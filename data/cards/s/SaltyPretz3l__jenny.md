@@ -1,6 +1,6 @@
 # SaltyPretz3l/jenny
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 48 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/SaltyPretz3l/jenny) · 个人维护
 
 **本地模型驱动的桌面编程助手：读代码、审改动**
 
@@ -11,7 +11,7 @@ MIT 许可的桌面应用，面向在自己电脑上用本地模型做开发的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ MIT 许可的桌面应用，面向在自己电脑上用本地模型做开发的�
 ```mermaid
 xychart-beta
     title "SaltyPretz3l/jenny 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 46 --> 49
+    line [47, 48]
 ```
 
-2026-11-30 47 → 2026-12-29 47（+0）
+2026-12-01 47 → 2026-12-31 48（+1）
 
 
 ---

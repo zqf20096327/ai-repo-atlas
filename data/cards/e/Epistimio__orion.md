@@ -1,6 +1,6 @@
 # Epistimio/orion
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 307 · Python · NOASSERTION · 推送 2026-04-11 · [GitHub](https://github.com/Epistimio/orion) · [官网](https://orion.readthedocs.io) · 组织维护
 
 **异步分布式超参数优化框架，供科研调优模型**
 
@@ -11,7 +11,7 @@ Oríon 是面向黑盒函数优化的异步框架，定位为机器学习模型�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Oríon 是面向黑盒函数优化的异步框架，定位为机器学习模型�
 ```mermaid
 xychart-beta
     title "Epistimio/orion 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 304 --> 307
-    line [305, 306, 306]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
+    y-axis "stars" 304 --> 308
+    line [305, 306, 307]
 ```
 
-2026-11-30 305 → 2026-12-29 306（+1）
+2026-12-01 305 → 2026-12-31 307（+2）
 
 
 ---

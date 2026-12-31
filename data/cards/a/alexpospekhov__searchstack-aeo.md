@@ -1,6 +1,6 @@
 # alexpospekhov/searchstack-aeo
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 116 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/alexpospekhov/searchstack-aeo) · [官网](https://github.com/alexpospekhov/searchstack-aeo#readme) · 个人维护
 
 **面向 AI 原生创始人的 AEO/GEO/SEO 可见性监控 CLI**
 
@@ -11,7 +11,7 @@ Python 编写的命令行工具，用于监控网站在 Google、Google AI Overv
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Python 编写的命令行工具，用于监控网站在 Google、Google AI Overv
 ```mermaid
 xychart-beta
     title "alexpospekhov/searchstack-aeo 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-31"]
     y-axis "stars" 114 --> 117
     line [115, 116, 116]
 ```
 
-2026-11-30 115 → 2026-12-29 116（+1）
+2026-12-01 115 → 2026-12-31 116（+1）
 
 
 ---

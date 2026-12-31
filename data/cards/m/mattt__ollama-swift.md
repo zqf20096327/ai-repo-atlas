@@ -1,6 +1,6 @@
 # mattt/ollama-swift
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 453 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mattt/ollama-swift) · [官网](https://ollama.com) · 个人维护
 
 **给 Swift 开发者接入 Ollama API 的客户端库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mattt/ollama-swift 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-20", "2026-12-31"]
     y-axis "stars" 451 --> 454
     line [453, 452, 453, 453]
 ```
 
-2026-11-30 453 → 2026-12-29 453（+0）
+2026-12-01 453 → 2026-12-31 453（+0）
 
 
 ---

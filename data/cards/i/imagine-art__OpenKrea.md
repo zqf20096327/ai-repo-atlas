@@ -1,6 +1,6 @@
 # imagine-art/OpenKrea
 
-⭐ 18 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/imagine-art/OpenKrea) · [官网](https://imagine-art.github.io/OpenKrea/) · 组织维护
+⭐ 18 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/imagine-art/OpenKrea) · [官网](https://imagine-art.github.io/OpenKrea/) · 组织维护
 
 **开源浏览器端图像创作工作室：实时绘画、生成、放大与关键帧动画**
 
@@ -41,6 +41,18 @@ ImagineArt 开源的浏览器创作工作室，提供实时画布（绘制即预
 > L3:  Draw, animate and build reusable image workflows in OpenKrea, an open-source browser studio by ImagineArt.
 > L54: |Images|Draw, edit, remove backgrounds and generate pixel art|Generate and redraw with ComfyUI|Generate from text w
 > L58: Browser models may download files on first use. The local runner connects to separately installed models and keeps 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "imagine-art/OpenKrea 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-30 18 → 2026-12-31 18（+0）
 
 
 ---

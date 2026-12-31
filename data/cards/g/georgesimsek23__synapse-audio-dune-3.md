@@ -1,6 +1,6 @@
 # georgesimsek23/synapse-audio-dune-3
 
-⭐ 502 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/georgesimsek23/synapse-audio-dune-3) · [官网](https://georgesimsek23.github.io/synapse-audio-dune-3/) · 个人维护
+⭐ 557 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/georgesimsek23/synapse-audio-dune-3) · [官网](https://georgesimsek23.github.io/synapse-audio-dune-3/) · 个人维护
 
 **面向声音设计师的 Dune 3 合成器参考页**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "georgesimsek23/synapse-audio-dune-3 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 547
-    line [44, 177, 261, 373, 437, 502]
+    title "georgesimsek23/synapse-audio-dune-3 星数(近 7 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 608
+    line [44, 177, 261, 373, 437, 502, 557]
 ```
 
-2026-12-24 44 → 2026-12-30 502（+458）
+2026-12-24 44 → 2026-12-31 557（+513）
 
 
 ---

@@ -1,6 +1,6 @@
 # gyrdym/ml_preprocessing
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Dart · BSD-2-Clause · 推送 2026-11-07 · [GitHub](https://github.com/gyrdym/ml_preprocessing) · 个人维护
 
 **面向 Dart 的机器学习数据预处理算法库**
 
@@ -11,7 +11,7 @@ Dart 语言实现的 ML 数据预处理库，为使用 Dart 的数据科学家�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-2-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Dart 语言实现的 ML 数据预处理库，为使用 Dart 的数据科学家�
 ```mermaid
 xychart-beta
     title "gyrdym/ml_preprocessing 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

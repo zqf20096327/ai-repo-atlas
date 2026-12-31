@@ -1,6 +1,6 @@
 # softmeta/cocurdex
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/softmeta/cocurdex) · [官网](https://cocurdex.com) · 组织维护 · 中文 README
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/softmeta/cocurdex) · [官网](https://cocurdex.com) · 组织维护 · 中文 README
 
 **桌面优先的多 AI 编码 Agent 工作区，集中管理各会话**
 
@@ -45,12 +45,12 @@ Electron 桌面应用，将聊天、终端、编辑器与浏览器预览集成�
 ```mermaid
 xychart-beta
     title "softmeta/cocurdex 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-01 11 → 2026-12-30 11（+0）
+2026-12-02 11 → 2026-12-31 11（+0）
 
 
 ---

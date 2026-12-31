@@ -1,6 +1,6 @@
 # tinyBigGAMES/Gemma4.pas
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 32 · Python · NOASSERTION · 推送 2026-07-08 · [GitHub](https://github.com/tinyBigGAMES/Gemma4.pas) · 组织维护
 
 **纯 Delphi 编写的 Gemma 4 E4B 本地多模态推理引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tinyBigGAMES/Gemma4.pas 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-30 32 → 2026-12-29 32（+0）
+2026-12-01 32 → 2026-12-31 32（+0）
 
 
 ---

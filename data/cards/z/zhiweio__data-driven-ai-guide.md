@@ -1,6 +1,6 @@
 # zhiweio/data-driven-ai-guide
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 24 · Shell · NOASSERTION · 推送 2026-08-15 · [GitHub](https://github.com/zhiweio/data-driven-ai-guide) · [官网](https://zhiweio.github.io/data-driven-ai-guide/) · 个人维护 · 中文 README
 
 **写给数据工程师的开源技术书：从数据视角讲 AI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zhiweio/data-driven-ai-guide 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

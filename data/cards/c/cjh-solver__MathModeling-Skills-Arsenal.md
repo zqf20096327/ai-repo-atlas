@@ -1,6 +1,6 @@
 # cjh-solver/MathModeling-Skills-Arsenal
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 115 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/cjh-solver/MathModeling-Skills-Arsenal) · 个人维护 · 中文 README
 
 **数学建模竞赛的 AI Agent 技能集与本地工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cjh-solver/MathModeling-Skills-Arsenal 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
     y-axis "stars" 113 --> 116
     line [114, 115, 115]
 ```
 
-2026-11-30 114 → 2026-12-29 115（+1）
+2026-12-01 114 → 2026-12-31 115（+1）
 
 
 ---

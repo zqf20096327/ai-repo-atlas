@@ -1,6 +1,6 @@
 # pyxelr/recommendations-for-engineers
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 165 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/pyxelr/recommendations-for-engineers) · [官网](https://pawelcislo.com/recommendations/) · 个人维护
 
 **面向成长期工程师的领域资源聚合清单（博客/书籍等）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pyxelr/recommendations-for-engineers 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 163 --> 166
     line [164, 165, 165]
 ```
 
-2026-11-30 164 → 2026-12-29 165（+1）
+2026-12-01 164 → 2026-12-31 165（+1）
 
 
 ---

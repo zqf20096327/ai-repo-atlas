@@ -1,6 +1,6 @@
 # Tiny-Prism-Labs/bird-sound-classifier-on-the-edge
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Tiny-Prism-Labs/bird-sound-classifier-on-the-edge) · [官网](https://tiny-prism-labs.github.io/bird-sound-classifier-on-the-edge/) · 个人维护
 
 **在 Arduino Nano 33 BLE Sense 上识别鸟鸣的 TinyML 分类器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Tiny-Prism-Labs/bird-sound-classifier-on-the-edge 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-10 14 → 2026-12-29 14（+0）
+2026-12-10 14 → 2026-12-31 14（+0）
 
 
 ---

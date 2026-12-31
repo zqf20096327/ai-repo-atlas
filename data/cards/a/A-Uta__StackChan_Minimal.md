@@ -1,6 +1,6 @@
 # A-Uta/StackChan_Minimal
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 28 · C++ · Apache-2.0 · 推送 2026-06-15 · [GitHub](https://github.com/A-Uta/StackChan_Minimal) · 个人维护
 
 **M5Stack AtomS3R 小型 AI 陪伴机器人固件，接本地 STT/LLM/TTS**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "A-Uta/StackChan_Minimal 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-30 27 → 2026-12-29 28（+1）
+2026-12-01 27 → 2026-12-31 28（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # sekia/Algorithm-LibLinear
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · C++ · 推送 2026-06-14 · [GitHub](https://github.com/sekia/Algorithm-LibLinear) · 个人维护
 
 **LIBLINEAR 的 Perl XS 绑定：线性 SVM 分类/回归/异常检测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sekia/Algorithm-LibLinear 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

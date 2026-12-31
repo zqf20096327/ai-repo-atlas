@@ -1,6 +1,6 @@
 # shjo-april/RecurSeed_and_EdgePredictMix
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 44 · Python · 推送 2026-11-24 · [GitHub](https://github.com/shjo-april/RecurSeed_and_EdgePredictMix) · 组织维护
 
 **弱监督语义分割论文 RecurSeed/EPM 的官方实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shjo-april/RecurSeed_and_EdgePredictMix 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-30 44 → 2026-12-29 44（+0）
+2026-12-01 44 → 2026-12-31 44（+0）
 
 
 ---

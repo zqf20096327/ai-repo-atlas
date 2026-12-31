@@ -1,6 +1,6 @@
 # JiSenHua/ComfyUI-TD
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 169 · Python · AGPL-3.0 · 推送 2026-08-20 · [GitHub](https://github.com/JiSenHua/ComfyUI-TD) · 个人维护 · 中文 README
 
 **将 ComfyUI 生成内容实时串流到 TouchDesigner 的自定义节点**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点集合，通过 WebSocket 将 ComfyUI 生成的图像、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ComfyUI 自定义节点集合，通过 WebSocket 将 ComfyUI 生成的图像、�
 ```mermaid
 xychart-beta
     title "JiSenHua/ComfyUI-TD 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 167 --> 170
     line [168, 169, 169]
 ```
 
-2026-11-30 168 → 2026-12-29 169（+1）
+2026-12-01 168 → 2026-12-31 169（+1）
 
 
 ---

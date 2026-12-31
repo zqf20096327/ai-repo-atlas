@@ -1,6 +1,6 @@
 # Stellenbosch-Technologies/rhebok
 
-⭐ 14 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Stellenbosch-Technologies/rhebok) · [官网](https://stelltec.com/rhebok/) · 组织维护
+⭐ 14 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Stellenbosch-Technologies/rhebok) · [官网](https://stelltec.com/rhebok/) · 组织维护
 
 **为编码 agent 提供本地知识库检索与跨会话记忆**
 
@@ -46,12 +46,12 @@ Rust 编写的 MCP server 与 Claude Code 插件：对用户指定的文件夹�
 ```mermaid
 xychart-beta
     title "Stellenbosch-Technologies/rhebok 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-01 13 → 2026-12-30 14（+1）
+2026-12-02 13 → 2026-12-31 14（+1）
 
 
 ---

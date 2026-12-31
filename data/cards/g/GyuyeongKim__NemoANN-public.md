@@ -1,6 +1,6 @@
 # GyuyeongKim/NemoANN-public
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/GyuyeongKim/NemoANN-public) · [官网](https://gyuyeongkim.github.io/papers/nemoann_socc26.pdf) · 组织维护
 
 **SSD 图索引的过滤向量搜索研究实现（SoCC'26 论文）**
 
@@ -11,7 +11,7 @@ SoCC'26 论文 NemoANN 的官方实现：基于 PipeANN 的 SSD 图索引上做�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ SoCC'26 论文 NemoANN 的官方实现：基于 PipeANN 的 SSD 图索引上做�
 ```mermaid
 xychart-beta
     title "GyuyeongKim/NemoANN-public 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

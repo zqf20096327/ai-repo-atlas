@@ -1,6 +1,6 @@
 # Xmax-AI/XmaxSDK-Android
 
-⭐ 84 · Kotlin · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-Android) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
+⭐ 85 · Kotlin · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-Android) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
 
 **Android 开发者实时交互式视频生成的原生 SDK**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Xmax-AI/XmaxSDK-Android 星数(近 11 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-07", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 75 --> 85
-    line [76, 77, 78, 79, 81, 82, 83, 84, 82, 83, 84]
+    title "Xmax-AI/XmaxSDK-Android 星数(近 12 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-07", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 75 --> 86
+    line [76, 77, 78, 79, 81, 82, 83, 84, 82, 83, 84, 85]
 ```
 
-2026-12-01 76 → 2026-12-30 84（+8）
+2026-12-02 76 → 2026-12-31 85（+9）
 
 
 ---

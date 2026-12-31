@@ -1,6 +1,6 @@
 # anthropics/anthropic-sdk-csharp
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 356 · C# · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/anthropic-sdk-csharp) · 组织维护
 
 **C# 官方 SDK，接入 Claude 语言模型 API**
 
@@ -11,7 +11,7 @@ Anthropic 官方 C# SDK，供 .NET 应用调用 Claude API。通过 NuGet 包 An
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Anthropic 官方 C# SDK，供 .NET 应用调用 Claude API。通过 NuGet 包 An
 ```mermaid
 xychart-beta
     title "anthropics/anthropic-sdk-csharp 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-15", "2026-12-19", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 347 --> 355
-    line [348, 349, 351, 352, 351, 352, 354, 354]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-15", "2026-12-19", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 347 --> 357
+    line [348, 349, 351, 352, 351, 352, 354, 356]
 ```
 
-2026-11-30 348 → 2026-12-29 354（+6）
+2026-12-01 348 → 2026-12-31 356（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # wilhelm-lab/dlomix
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 47 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wilhelm-lab/dlomix) · [官网](https://dlomix.readthedocs.io/) · 组织维护
 
 **蛋白质组学深度学习框架：肽段性质预测的模型库**
 
@@ -11,7 +11,7 @@ DLOmix 是面向蛋白质组学研究的 Python 深度学习框架，提供 Tens
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DLOmix 是面向蛋白质组学研究的 Python 深度学习框架，提供 Tens
 ```mermaid
 xychart-beta
     title "wilhelm-lab/dlomix 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-13", "2026-12-29"]
-    y-axis "stars" 43 --> 47
-    line [44, 45, 46, 46]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-13", "2026-12-31"]
+    y-axis "stars" 43 --> 48
+    line [44, 45, 46, 47]
 ```
 
-2026-11-30 44 → 2026-12-29 46（+2）
+2026-12-01 44 → 2026-12-31 47（+3）
 
 
 ---

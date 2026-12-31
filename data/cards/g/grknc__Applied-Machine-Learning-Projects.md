@@ -1,6 +1,6 @@
 # grknc/Applied-Machine-Learning-Projects
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 37 · Jupyter Notebook · 推送 2026-02-23 · [GitHub](https://github.com/grknc/Applied-Machine-Learning-Projects) · 个人维护
 
 **面向训练营学员的经典机器学习项目模板与实例目录（25 例/8 行业）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "grknc/Applied-Machine-Learning-Projects 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-18", "2026-12-31"]
     y-axis "stars" 36 --> 39
     line [37, 38, 37, 37]
 ```
 
-2026-11-30 37 → 2026-12-29 37（+0）
+2026-12-01 37 → 2026-12-31 37（+0）
 
 
 ---

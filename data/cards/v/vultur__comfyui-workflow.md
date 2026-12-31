@@ -1,6 +1,6 @@
 # vultur/comfyui-workflow
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · 推送 2026-05-16 · [GitHub](https://github.com/vultur/comfyui-workflow) · 个人维护 · 中文 README
 
 **为 ComfyUI 用户整理的图像生成工作流模板与安装教程集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vultur/comfyui-workflow 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

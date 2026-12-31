@@ -1,6 +1,6 @@
 # sneezeparty/soupy
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 39 · Python · 推送 2026-12-28 · [GitHub](https://github.com/sneezeparty/soupy) · 个人维护
 
 **全本地 Discord 机器人：对话、RAG 记忆、自主发帖与图像生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sneezeparty/soupy 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 39（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # tersekmatija/eWaSR
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 41 · Python · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/tersekmatija/eWaSR) · 组织维护
 
 **面向嵌入式计算的海上障碍物检测网络 PyTorch 实现**
 
@@ -11,7 +11,7 @@ eWaSR 的官方 PyTorch 实现：WaSR 的嵌入式计算变体，基于轻量 tr
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -45,12 +45,12 @@ eWaSR 的官方 PyTorch 实现：WaSR 的嵌入式计算变体，基于轻量 tr
 ```mermaid
 xychart-beta
     title "tersekmatija/eWaSR 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 39 --> 42
     line [40, 41, 41]
 ```
 
-2026-11-30 40 → 2026-12-29 41（+1）
+2026-12-01 40 → 2026-12-31 41（+1）
 
 
 ---

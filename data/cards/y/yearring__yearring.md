@@ -41,6 +41,18 @@
 > L14: **给 DeepSeek Harness（DSH）用的本地优先 AI 记忆系统。**
 > L46: - **浮现层**：年轮在后台自动检索，把想起的旧话拍进 AI 的上下文 `<yearring-surface>` —— 不是等你问，而是它自己想起来。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yearring/yearring 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `50c488375ee9` · [字段定义](../../DATASET.md)*

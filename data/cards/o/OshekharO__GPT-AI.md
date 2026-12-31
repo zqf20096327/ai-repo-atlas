@@ -1,6 +1,6 @@
 # OshekharO/GPT-AI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 47 · JavaScript · GPL-3.0 · 推送 2026-09-19 · [GitHub](https://github.com/OshekharO/GPT-AI) · [官网](https://gpt-ai-lovat.vercel.app/) · 个人维护
 
 **聚合 15 个免费聊天 API 的 Node.js 统一网关服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OshekharO/GPT-AI 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-26", "2026-12-31"]
     y-axis "stars" 44 --> 48
     line [45, 46, 47, 47]
 ```
 
-2026-11-30 45 → 2026-12-29 47（+2）
+2026-12-01 45 → 2026-12-31 47（+2）
 
 
 ---

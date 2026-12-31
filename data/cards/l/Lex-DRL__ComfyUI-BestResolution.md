@@ -1,6 +1,6 @@
 # Lex-DRL/ComfyUI-BestResolution
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · Python · LGPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/Lex-DRL/ComfyUI-BestResolution) · 个人维护
 
 **ComfyUI 节点包：半自动计算扩散模型的最优采样分辨率**
 
@@ -11,7 +11,7 @@ ComfyUI 的自定义节点包（UX/QoL），用于半自动计算最优采样分
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ComfyUI 的自定义节点包（UX/QoL），用于半自动计算最优采样分
 ```mermaid
 xychart-beta
     title "Lex-DRL/ComfyUI-BestResolution 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

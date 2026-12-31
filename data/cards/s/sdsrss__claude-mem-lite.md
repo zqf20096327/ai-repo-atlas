@@ -1,6 +1,6 @@
 # sdsrss/claude-mem-lite
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 71 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sdsrss/claude-mem-lite) · 个人维护 · 中文 README
 
 **给 Claude Code 加跨会话持久记忆的 MCP 插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sdsrss/claude-mem-lite 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
-    y-axis "stars" 68 --> 71
-    line [69, 70, 70]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
+    y-axis "stars" 68 --> 72
+    line [69, 70, 71]
 ```
 
-2026-11-30 69 → 2026-12-29 70（+1）
+2026-12-01 69 → 2026-12-31 71（+2）
 
 
 ---

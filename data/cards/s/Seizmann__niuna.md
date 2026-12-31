@@ -1,6 +1,6 @@
 # Seizmann/niuna
 
-⭐ 5 · Go · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Seizmann/niuna) · [官网](https://niuna.rexio.pro) · 个人维护
+⭐ 5 · Go · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Seizmann/niuna) · [官网](https://niuna.rexio.pro) · 个人维护
 
 **GitHub PR 自动审查机器人：审查、修复、批准、合并皆可设定边界**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Seizmann/niuna 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-26", "2026-12-31"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-26 5 → 2026-12-30 5（+0）
+2026-12-26 5 → 2026-12-31 5（+0）
 
 
 ---

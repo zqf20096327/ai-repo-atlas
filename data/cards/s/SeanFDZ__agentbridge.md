@@ -1,6 +1,6 @@
 # SeanFDZ/agentbridge
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 30 · C · GPL-3.0 · 推送 2026-04-20 · [GitHub](https://github.com/SeanFDZ/agentbridge) · [官网](https://apps.fallingdata.zone/agentbridge/) · 个人维护
 
 **让 AI agent 通过共享文件夹协议控制 Classic Mac OS（7–9）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SeanFDZ/agentbridge 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-22", "2026-12-31"]
     y-axis "stars" 27 --> 31
     line [28, 29, 30, 30]
 ```
 
-2026-11-30 28 → 2026-12-29 30（+2）
+2026-12-01 28 → 2026-12-31 30（+2）
 
 
 ---

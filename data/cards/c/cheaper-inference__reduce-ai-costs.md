@@ -1,6 +1,6 @@
 # cheaper-inference/reduce-ai-costs
 
-⭐ 48 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/cheaper-inference/reduce-ai-costs) · [官网](https://www.cheaperinference.com) · 组织维护
+⭐ 63 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/cheaper-inference/reduce-ai-costs) · [官网](https://www.cheaperinference.com) · 组织维护
 
 **本地扫描代码库 LLM 调用并估算切换到 Cheaper Inference 的省钱 CLI**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cheaper-inference/reduce-ai-costs 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 9 --> 51
-    line [12, 23, 48]
+    title "cheaper-inference/reduce-ai-costs 星数(近 4 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 7 --> 68
+    line [12, 23, 48, 63]
 ```
 
-2026-12-27 12 → 2026-12-30 48（+36）
+2026-12-27 12 → 2026-12-31 63（+51）
 
 
 ---

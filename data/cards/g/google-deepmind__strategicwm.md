@@ -1,6 +1,6 @@
 # google-deepmind/strategicwm
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-05-19 · [GitHub](https://github.com/google-deepmind/strategicwm) · 组织维护
 
 **用 LLM 从自然语言构建博弈树并做博弈论分析的 Python 库**
 
@@ -11,7 +11,7 @@ DeepMind 的 strategicwm（swm）面向研究者和开发者：用 LLM 从自然
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DeepMind 的 strategicwm（swm）面向研究者和开发者：用 LLM 从自然
 ```mermaid
 xychart-beta
     title "google-deepmind/strategicwm 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-16", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20, 20]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-16", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 16 --> 22
+    line [17, 18, 19, 20, 21]
 ```
 
-2026-11-30 17 → 2026-12-29 20（+3）
+2026-12-01 17 → 2026-12-31 21（+4）
 
 
 ---

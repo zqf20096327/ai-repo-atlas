@@ -1,6 +1,6 @@
 # smfworks/qwen4-strix-halo
 
-⭐ 3 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/smfworks/qwen4-strix-halo) · [官网](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) · 个人维护
+⭐ 4 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/smfworks/qwen4-strix-halo) · [官网](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) · 个人维护
 
 **在 AMD Strix Halo 上以 Q8 本地运行 Qwen4-35B 的部署配方**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "smfworks/qwen4-strix-halo 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-17", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-17 3 → 2026-12-30 3（+0）
+2026-12-17 3 → 2026-12-31 4（+1）
 
 
 ---

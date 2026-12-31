@@ -1,6 +1,6 @@
 # matlab-deep-learning/reinforcement_learning_financial_trading
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 185 · MATLAB · NOASSERTION · 推送 2026-02-13 · [GitHub](https://github.com/matlab-deep-learning/reinforcement_learning_financial_trading) · [官网](https://www.mathworks.com/products/reinforcement-learning.html) · 组织维护
 
 **MATLAB 强化学习股票交易示例（单智能体+多智能体）**
 
@@ -11,7 +11,7 @@ MathWorks 官方 MATLAB 示例项目，演示用强化学习训练股票交易�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ MathWorks 官方 MATLAB 示例项目，演示用强化学习训练股票交易�
 ```mermaid
 xychart-beta
     title "matlab-deep-learning/reinforcement_learning_financial_trading 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 184 --> 186
     line [185, 185]
 ```
 
-2026-11-30 185 → 2026-12-29 185（+0）
+2026-12-01 185 → 2026-12-31 185（+0）
 
 
 ---

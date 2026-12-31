@@ -1,6 +1,6 @@
 # meiyor/Deep-Learning-Emotion-Decoding-using-EEG-data-from-Autism-individuals
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 61 · Python · 推送 2026-03-28 · [GitHub](https://github.com/meiyor/Deep-Learning-Emotion-Decoding-using-EEG-data-from-Autism-individuals) · [官网](https://www.lernerlab.com/) · 组织维护
 
 **用 CNN 对自闭症群体 EEG 数据做情绪解码的科研代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "meiyor/Deep-Learning-Emotion-Decoding-using-EEG-data-from-Autism-individuals 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 59 --> 62
     line [60, 61, 61]
 ```
 
-2026-11-30 60 → 2026-12-29 61（+1）
+2026-12-01 60 → 2026-12-31 61（+1）
 
 
 ---

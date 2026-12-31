@@ -1,6 +1,6 @@
 # ripperhe/Bob
 
-⭐ 9,779 · 推送 2026-12-29 · [GitHub](https://github.com/ripperhe/Bob) · [官网](https://bobtranslate.com) · 个人维护 · 中文 README
+⭐ 9,781 · 推送 2026-12-29 · [GitHub](https://github.com/ripperhe/Bob) · [官网](https://bobtranslate.com) · 个人维护 · 中文 README
 
 **给 macOS 用户的菜单栏 AI 翻译与 OCR 工具**
 
@@ -41,6 +41,18 @@
 > L4:  macOS 菜单栏 AI 翻译与 OCR 软件，随手就翻，即用即走
 > L26: 支持划词、截图与输入多种翻译方式，按下快捷键即可呼出翻译窗口同时对比多家译文，支持 AI 译文 Markdown 渲染、朗读、收藏与离线词典查词。
 > L55: Bob 内置了无需申请密钥的免费与本地服务，也支持接入自己的 API 密钥（部分服务商提供免费额度，具体以官方政策为准），并可通过插件持续扩展：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ripperhe/Bob 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9778 --> 9782
+    line [9779, 9781]
+```
+
+2026-12-30 9,779 → 2026-12-31 9,781（+2）
 
 
 ---

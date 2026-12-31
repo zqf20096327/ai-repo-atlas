@@ -1,6 +1,6 @@
 # aparsoft/yolo-streamlit-detection-tracking
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 435 · Python · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/aparsoft/yolo-streamlit-detection-tracking) · [官网](https://aparsoft.com) · 个人维护
 
 **基于 Streamlit 的视频目标检测/分割/姿态/文本检索与追踪计数应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aparsoft/yolo-streamlit-detection-tracking 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-23", "2026-12-31"]
     y-axis "stars" 432 --> 436
     line [433, 434, 435, 435]
 ```
 
-2026-11-30 433 → 2026-12-29 435（+2）
+2026-12-01 433 → 2026-12-31 435（+2）
 
 
 ---

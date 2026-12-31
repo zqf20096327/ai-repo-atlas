@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-ai-game-generation
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 60 · NOASSERTION · 推送 2026-09-02 · [GitHub](https://github.com/Anil-matcha/awesome-ai-game-generation) · 个人维护
 
 **AI 游戏生成工具与研究策展清单（世界模型到资产生成）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/awesome-ai-game-generation 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-17", "2026-12-31"]
     y-axis "stars" 57 --> 61
     line [58, 59, 60, 60]
 ```
 
-2026-11-30 58 → 2026-12-29 60（+2）
+2026-12-01 58 → 2026-12-31 60（+2）
 
 
 ---

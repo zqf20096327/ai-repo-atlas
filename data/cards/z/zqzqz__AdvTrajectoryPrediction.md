@@ -1,6 +1,6 @@
 # zqzqz/AdvTrajectoryPrediction
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 122 · Python · 推送 2026-10-08 · [GitHub](https://github.com/zqzqz/AdvTrajectoryPrediction) · 个人维护
 
 **CVPR 2022 论文官方代码：自动驾驶轨迹预测的对抗鲁棒性分析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zqzqz/AdvTrajectoryPrediction 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 121 --> 123
     line [122, 122]
 ```
 
-2026-11-30 122 → 2026-12-29 122（+0）
+2026-12-01 122 → 2026-12-31 122（+0）
 
 
 ---

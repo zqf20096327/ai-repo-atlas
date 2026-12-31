@@ -1,6 +1,6 @@
 # groundgrounder/Anulus
 
-⭐ 3 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/groundgrounder/Anulus) · 个人维护 · 中文 README
+⭐ 3 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/groundgrounder/Anulus) · 个人维护 · 中文 README
 
 **给开发者在 macOS/Linux 上编排本机 CLI Agent 的原生宿主**
 
@@ -46,12 +46,12 @@ Anulus 是运行于 macOS 26.0+ 与 Linux 的原生桌面与终端宿主，通�
 ```mermaid
 xychart-beta
     title "groundgrounder/Anulus 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2026-12-30 3（+0）
+2026-12-28 3 → 2026-12-31 3（+0）
 
 
 ---

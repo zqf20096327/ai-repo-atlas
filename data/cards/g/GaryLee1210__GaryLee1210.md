@@ -1,6 +1,6 @@
 # GaryLee1210/GaryLee1210
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · 推送 2026-11-22 · [GitHub](https://github.com/GaryLee1210/GaryLee1210) · 个人维护 · 中文 README
 
 **个人研究者主页：AI/具身智能/机器人导航知识图谱与论文清单**
 
@@ -45,12 +45,12 @@ GaryLee1210 的个人 GitHub 主页 README，作者为东北大学机器人学�
 ```mermaid
 xychart-beta
     title "GaryLee1210/GaryLee1210 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

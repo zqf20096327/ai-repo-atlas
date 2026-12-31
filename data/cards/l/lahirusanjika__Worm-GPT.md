@@ -1,6 +1,6 @@
 # lahirusanjika/Worm-GPT
 
-⭐ 124 · JavaScript · MIT · 推送 2026-05-07 · [GitHub](https://github.com/lahirusanjika/Worm-GPT) · 个人维护
+⭐ 123 · JavaScript · MIT · 推送 2026-05-07 · [GitHub](https://github.com/lahirusanjika/Worm-GPT) · 个人维护
 
 **基于 Groq API 的 Electron+React 桌面聊天客户端（Windows）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lahirusanjika/Worm-GPT 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-31"]
     y-axis "stars" 117 --> 125
-    line [118, 119, 120, 121, 122, 123, 124, 124]
+    line [118, 119, 120, 121, 122, 123, 124, 123]
 ```
 
-2026-12-01 118 → 2026-12-30 124（+6）
+2026-12-02 118 → 2026-12-31 123（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # madrury/py-glm
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 132 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/madrury/py-glm) · 个人维护
 
 **Python 广义线性模型拟合库：含推断、公式与加权**
 
@@ -11,7 +11,7 @@ py-glm 提供 Python 中广义线性模型的拟合、检验与模拟：用 Fish
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ py-glm 提供 Python 中广义线性模型的拟合、检验与模拟：用 Fish
 ```mermaid
 xychart-beta
     title "madrury/py-glm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 131 --> 133
     line [132, 132]
 ```
 
-2026-11-30 132 → 2026-12-29 132（+0）
+2026-12-01 132 → 2026-12-31 132（+0）
 
 
 ---

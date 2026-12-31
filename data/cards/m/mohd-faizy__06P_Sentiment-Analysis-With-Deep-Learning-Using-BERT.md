@@ -1,6 +1,6 @@
 # mohd-faizy/06P_Sentiment-Analysis-With-Deep-Learning-Using-BERT
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Jupyter Notebook · MIT · 推送 2026-09-13 · [GitHub](https://github.com/mohd-faizy/06P_Sentiment-Analysis-With-Deep-Learning-Using-BERT) · 个人维护
 
 **用 PyTorch 微调 BERT 做推特 6 类情绪分类的教学项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mohd-faizy/06P_Sentiment-Analysis-With-Deep-Learning-Using-BERT 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-31"]
     y-axis "stars" 20 --> 23
     line [22, 21, 21]
 ```
 
-2026-11-30 22 → 2026-12-29 21（-1）
+2026-12-01 22 → 2026-12-31 21（-1）
 
 
 ---

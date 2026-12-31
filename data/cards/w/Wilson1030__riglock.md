@@ -1,6 +1,6 @@
 # Wilson1030/riglock
 
-⭐ 163 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Wilson1030/riglock) · [官网](https://wilson1030.github.io/riglock/) · 个人维护 · 中文 README
+⭐ 169 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Wilson1030/riglock) · [官网](https://wilson1030.github.io/riglock/) · 个人维护 · 中文 README
 
 **给 coding agent 加防自审批与 Git 门禁的本地编排工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Wilson1030/riglock 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 71 --> 171
-    line [79, 109, 142, 163]
+    title "Wilson1030/riglock 星数(近 5 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 70 --> 178
+    line [79, 109, 142, 163, 169]
 ```
 
-2026-12-26 79 → 2026-12-30 163（+84）
+2026-12-26 79 → 2026-12-31 169（+90）
 
 
 ---

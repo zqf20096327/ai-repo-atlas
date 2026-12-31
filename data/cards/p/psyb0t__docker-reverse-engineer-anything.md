@@ -1,6 +1,6 @@
 # psyb0t/docker-reverse-engineer-anything
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · TypeScript · WTFPL · 推送 2026-11-27 · [GitHub](https://github.com/psyb0t/docker-reverse-engineer-anything) · 个人维护
 
 **把 APK 逆向工具打包为 Docker 镜像，供 AI Agent 经 MCP 调用**
 
@@ -11,7 +11,7 @@ morluto/rea（rea-agents npm 包）的非官方 Docker 封装：镜像内预装 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | WTFPL |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ morluto/rea（rea-agents npm 包）的非官方 Docker 封装：镜像内预装 
 ```mermaid
 xychart-beta
     title "psyb0t/docker-reverse-engineer-anything 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-31"]
     y-axis "stars" 7 --> 14
     line [8, 9, 10, 11, 12, 13, 13]
 ```
 
-2026-11-27 8 → 2026-12-29 13（+5）
+2026-11-28 8 → 2026-12-31 13（+5）
 
 
 ---

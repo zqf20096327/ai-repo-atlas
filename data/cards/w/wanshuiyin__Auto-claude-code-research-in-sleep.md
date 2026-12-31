@@ -1,10 +1,10 @@
 # wanshuiyin/Auto-claude-code-research-in-sleep
 
-⭐ 21,467 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) · 个人维护 · 中文 README
+⭐ 21,528 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) · 组织维护 · 中文 README
 
-**科研人员的 Markdown 技能集：让 LLM agent 自主跑 ML 研究流程**
+**面向科研人员的 Markdown 技能集，让 LLM agent 自主跑研究流程**
 
-ARIS 是一套纯 Markdown 格式的 agent 技能（88 个 SKILL.md），安装到 Claude Code 等编码 agent 后执行自主 ML 研究工作流：读论文找弱点、生成改进想法、运行实验、撰写论文与 rebuttal、生成幻灯片。核心机制是跨模型评审：执行模型与独立评审模型（默认 Codex MCP）配对以避免单模型自评盲区。无框架、无数据库、无 Docker 依赖，可换用 Codex CLI、Cursor 等其他 agent；另提供 CLI 与多平台插件打包。
+ARIS 是一套纯 Markdown（SKILL.md）格式的 agent 技能集，覆盖文献综述、想法发现、实验桥接、跨模型对抗评审、论文写作、rebuttal、演讲与专利起草，共 85 个技能（可选 38 个核心的 --profile core）。执行模型跑流程、独立评审模型打分，默认 Claude Code 执行、Codex MCP 评审；无需数据库、Docker 或平台锁定，通过 git clone 加安装脚本装入 Claude Code/Codex CLI 等任意 agent。部分工作流（功能构建、证明、演讲、海报）为可选安装。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ ARIS 是一套纯 Markdown 格式的 agent 技能（88 个 SKILL.md），安装�
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -27,40 +27,40 @@ ARIS 是一套纯 Markdown 格式的 agent 技能（88 个 SKILL.md），安装�
 
 ## 能力要点
 
-- 88 个纯 Markdown 技能，无框架/数据库/Docker 依赖
-- 跨模型评审循环：执行与评审由不同模型承担
-- 覆盖文献→想法→实验→论文→rebuttal→幻灯片全流程
-- 可替换运行于 Claude Code/Codex CLI/Cursor 等多种 agent
+- 85 个可组合的 Markdown 技能，可独立运行或经 /research-pipeline 串联
+- 跨模型对抗评审：执行模型与独立评审模型配对，附 DBLP/CrossRef 反幻觉引用
+- Research Wiki 持久研究记忆（纯 Python 标准库，零依赖）
+- 11 条替代模型路由，含不需要 Claude/OpenAI API 的组合
 
 ## 适用场景
 
-- 睡前给出研究方向，让 agent 夜间跑完实验并整理结果
-- 针对一篇论文加代码库，生成针对性改进想法并验证
-- 收到审稿意见后自动起草符合字数限制的 rebuttal
-- 跨会话保存论文、想法与失败实验的研究记忆库
+- 让 agent 过夜自主完成从选题到实验的流水线
+- 投稿前用跨模型评审循环打磨论文并生成 rebuttal
+- 多日数学证明战役与可选 Lean 形式化
+- 已有结果时自动生成论文图表与演讲幻灯片
 
 ## 场景标签
 
-`工作流自动化` `科研工具` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L9: 🌱 *ARIS is a methodology, not a platform. What matters is the research workflow — take it wherever you go.*
-> L11: 💡 *Use ARIS as a skill-based workflow in Claude Code / Codex CLI / Cursor / Trae / Antigravity / GitHub Copilot CLI
-> L27: > 🌙 **Let Claude Code do research while you sleep.** Wake up to find your paper scored, weaknesses identified, expe
+> L13: 🌱 *ARIS is a methodology, not a platform. What matters is the research workflow — take it wherever you go.*
+> L29: > 🌙 **Let Claude Code do research while you sleep.** Wake up to find your paper scored, weaknesses identified, expe
+> L31: > 🪶 **Radically lightweight.** ARIS workflows are written in plain Markdown (`SKILL.md`). No database, no Docker, n
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "wanshuiyin/Auto-claude-code-research-in-sleep 星数(近 27 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 19968 --> 21603
-    line [20104, 20206, 20302, 20371, 20416, 20465, 20499, 20552, 20667, 20722, 20768, 20793, 20821, 20885, 20935, 21009, 21054, 21070, 21094, 21143, 21197, 21256, 21295, 21325, 21355, 21386, 21467]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 20074 --> 21660
+    line [20206, 20302, 20371, 20416, 20465, 20499, 20552, 20667, 20722, 20768, 20793, 20821, 20885, 20935, 21009, 21054, 21070, 21094, 21143, 21197, 21256, 21295, 21325, 21355, 21386, 21467, 21528]
 ```
 
-2026-12-01 20,104 → 2026-12-30 21,467（+1,363）
+2026-12-02 20,206 → 2026-12-31 21,528（+1,322）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `9cd654b64b98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 low · 依据 README sha `1f1f05f5d51e` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # RL-MIND/LibRSI
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/RL-MIND/LibRSI) · 组织维护 · 中文 README
+⭐ 54 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/RL-MIND/LibRSI) · 组织维护 · 中文 README
 
 **给 RSI 研究者提供的递归自我改进方法统一评测框架**
 
@@ -40,6 +40,18 @@ LibRSI 在同一评测协议下比较 agent 递归自我改进（RSI）方法：
 > L4: LibRSI — A unified framework for agent-level recursive self-improvement
 > L17: For each model and benchmark, LibRSI starts methods from the same base model, uses the same task splits and applies
 > L88: - **RSI researchers** can compare model and harness updates under the same evaluation rule.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RL-MIND/LibRSI 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 31 --> 56
+    line [33, 54]
+```
+
+2026-12-30 33 → 2026-12-31 54（+21）
 
 
 ---

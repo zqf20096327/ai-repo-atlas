@@ -1,6 +1,6 @@
 # lynk-101-li/CatIF-RL
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 56 · Python · NOASSERTION · 推送 2026-07-18 · [GitHub](https://github.com/lynk-101-li/CatIF-RL) · 组织维护
 
 **面向科研的酶序列活性导向设计框架：逆向折叠+GRPO后训练**
 
@@ -11,7 +11,7 @@ CatIF-RL 将图结构离散扩散逆向折叠模型改造为以酶转换数（kc
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ CatIF-RL 将图结构离散扩散逆向折叠模型改造为以酶转换数（kc
 ```mermaid
 xychart-beta
     title "lynk-101-li/CatIF-RL 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-30 56 → 2026-12-29 56（+0）
+2026-12-01 56 → 2026-12-31 56（+0）
 
 
 ---

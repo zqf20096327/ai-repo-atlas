@@ -1,6 +1,6 @@
 # superlinear-ai/conformal-tights
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 120 · Python · MIT · 推送 2026-05-01 · [GitHub](https://github.com/superlinear-ai/conformal-tights) · 组织维护
 
 **为 sklearn 回归器与 Darts 预测器提供保形分位数与区间预测的 Python 包**
 
@@ -11,7 +11,7 @@ Conformal Tights 是一个 Python 包，导出两个组件：scikit-learn 元估
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Conformal Tights 是一个 Python 包，导出两个组件：scikit-learn 元估
 ```mermaid
 xychart-beta
     title "superlinear-ai/conformal-tights 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 118 --> 121
     line [119, 120, 120]
 ```
 
-2026-11-30 119 → 2026-12-29 120（+1）
+2026-12-01 119 → 2026-12-31 120（+1）
 
 
 ---

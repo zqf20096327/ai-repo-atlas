@@ -1,6 +1,6 @@
 # gpustack/genie
 
-⭐ 14 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gpustack/genie) · 组织维护
+⭐ 16 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gpustack/genie) · 组织维护
 
 **面向 Apple Silicon 编程 Agent 的本地 LLM 推理引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gpustack/genie 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 9 --> 15
-    line [10, 12, 14]
+    title "gpustack/genie 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 17
+    line [10, 12, 14, 16]
 ```
 
-2026-12-18 10 → 2026-12-30 14（+4）
+2026-12-18 10 → 2026-12-31 16（+6）
 
 
 ---

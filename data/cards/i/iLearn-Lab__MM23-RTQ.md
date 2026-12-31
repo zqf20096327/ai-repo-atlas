@@ -1,6 +1,6 @@
 # iLearn-Lab/MM23-RTQ
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · Python · BSD-3-Clause · 推送 2026-04-07 · [GitHub](https://github.com/iLearn-Lab/MM23-RTQ) · 组织维护
 
 **视频-语言理解研究代码：基于图文模型的检索/描述/问答框架**
 
@@ -11,7 +11,7 @@ ACM Multimedia 2023 论文 RTQ 的官方代码：提出 Refine、Temporal model�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ACM Multimedia 2023 论文 RTQ 的官方代码：提出 Refine、Temporal model�
 ```mermaid
 xychart-beta
     title "iLearn-Lab/MM23-RTQ 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

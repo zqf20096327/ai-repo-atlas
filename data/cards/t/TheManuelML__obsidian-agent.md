@@ -1,6 +1,6 @@
 # TheManuelML/obsidian-agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 72 · TypeScript · MIT · 推送 2026-06-14 · [GitHub](https://github.com/TheManuelML/obsidian-agent) · [官网](https://community.obsidian.md/plugins/ai-agent) · 个人维护
 
 **Obsidian 插件：用 AI agent 读写搜索笔记库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TheManuelML/obsidian-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 71 --> 73
     line [72, 72]
 ```
 
-2026-11-30 72 → 2026-12-29 72（+0）
+2026-12-01 72 → 2026-12-31 72（+0）
 
 
 ---

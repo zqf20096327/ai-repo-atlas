@@ -1,6 +1,6 @@
 # myrialabs/clopen
 
-⭐ 77 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/myrialabs/clopen) · [官网](https://clopen.myrialabs.dev) · 组织维护
+⭐ 77 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/myrialabs/clopen) · [官网](https://clopen.myrialabs.dev) · 组织维护
 
 **自托管的 AI 编程 agent 统一工作区，浏览器多端访问**
 
@@ -45,12 +45,12 @@ Clopen 是一个在本地电脑或服务器上运行、通过浏览器访问的 
 ```mermaid
 xychart-beta
     title "myrialabs/clopen 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-31"]
     y-axis "stars" 65 --> 78
     line [66, 67, 68, 69, 74, 76, 77, 77]
 ```
 
-2026-12-01 66 → 2026-12-30 77（+11）
+2026-12-02 66 → 2026-12-31 77（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # yuwen-cool/ywcrew
 
-⭐ 43 · TypeScript · MIT · 推送 2026-07-29 · [GitHub](https://github.com/yuwen-cool/ywcrew) · 个人维护 · 中文 README
+⭐ 43 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yuwen-cool/ywcrew) · 个人维护 · 中文 README
 
 **让本地订阅的多个 AI 编程智能体互相派活并汇总结果**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "yuwen-cool/ywcrew 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 41 --> 44
-    line [42, 43, 43]
+    title "yuwen-cool/ywcrew 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 42 --> 44
+    line [43, 43]
 ```
 
-2026-12-01 42 → 2026-12-30 43（+1）
+2026-12-02 43 → 2026-12-31 43（+0）
 
 
 ---

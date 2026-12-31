@@ -1,6 +1,6 @@
 # jaumpedro214/posts
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 76 · Jupyter Notebook · 推送 2026-10-13 · [GitHub](https://github.com/jaumpedro214/posts) · 个人维护
 
 **个人博客文章与项目清单：机器学习与数据科学主题**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "jaumpedro214/posts 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 75 --> 77
     line [76, 76]
 ```
 
-2026-11-30 76 → 2026-12-29 76（+0）
+2026-12-01 76 → 2026-12-31 76（+0）
 
 
 ---

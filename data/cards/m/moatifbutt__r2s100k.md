@@ -1,6 +1,6 @@
 # moatifbutt/r2s100k
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 24 · Jupyter Notebook · 推送 2026-01-28 · [GitHub](https://github.com/moatifbutt/r2s100k) · [官网](https://r2s100k.github.io/) · 组织维护
 
 **非结构化道路分割数据集与半监督训练基准（14,000+ 标注图）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "moatifbutt/r2s100k 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-30 23 → 2026-12-29 24（+1）
+2026-12-01 23 → 2026-12-31 24（+1）
 
 
 ---

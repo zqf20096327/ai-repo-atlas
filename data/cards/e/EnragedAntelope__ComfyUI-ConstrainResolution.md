@@ -1,6 +1,6 @@
 # EnragedAntelope/ComfyUI-ConstrainResolution
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/EnragedAntelope/ComfyUI-ConstrainResolution) · 个人维护
 
 **ComfyUI 图像尺寸约束节点：按模型分辨率规则缩放裁剪图像**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EnragedAntelope/ComfyUI-ConstrainResolution 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-25 13 → 2026-12-29 13（+0）
+2026-12-25 13 → 2026-12-31 13（+0）
 
 
 ---

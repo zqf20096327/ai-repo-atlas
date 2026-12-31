@@ -1,6 +1,6 @@
 # avidevelops/claude-architect-exam-prep
 
-⭐ 605 · NOASSERTION · 推送 2026-06-19 · [GitHub](https://github.com/avidevelops/claude-architect-exam-prep) · 个人维护
+⭐ 606 · NOASSERTION · 推送 2026-06-19 · [GitHub](https://github.com/avidevelops/claude-architect-exam-prep) · 个人维护
 
 **Claude 认证架构师基础考试的备考问答指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "avidevelops/claude-architect-exam-prep 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-17", "2026-12-30"]
-    y-axis "stars" 602 --> 606
-    line [603, 604, 605, 605]
+    title "avidevelops/claude-architect-exam-prep 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-17", "2026-12-31"]
+    y-axis "stars" 603 --> 607
+    line [604, 605, 606]
 ```
 
-2026-12-01 603 → 2026-12-30 605（+2）
+2026-12-02 604 → 2026-12-31 606（+2）
 
 
 ---

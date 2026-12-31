@@ -1,6 +1,6 @@
 # ByteBunny777/Promptrace
 
-⭐ 34 · Python · MIT · 推送 2026-07-08 · [GitHub](https://github.com/ByteBunny777/Promptrace) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-07-08 · [GitHub](https://github.com/ByteBunny777/Promptrace) · 个人维护
 
 **零依赖的 LLM API 调用日志库：记录 token/成本/延迟到 JSONL**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ByteBunny777/Promptrace 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 33 --> 36
+    line [34, 35]
 ```
 
-2026-12-01 34 → 2026-12-30 34（+0）
+2026-12-02 34 → 2026-12-31 35（+1）
 
 
 ---

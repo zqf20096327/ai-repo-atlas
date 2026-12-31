@@ -1,6 +1,6 @@
 # chuongmep/bim-skills
 
-⭐ 104 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/chuongmep/bim-skills) · [官网](https://chuongmep.com/posts/2026-12-19-BIM-Skills-For-AI-Agents) · 个人维护
+⭐ 108 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/chuongmep/bim-skills) · [官网](https://chuongmep.com/posts/2026-12-19-BIM-Skills-For-AI-Agents) · 个人维护
 
 **给 AI agent 提供 BIM/AEC 团队知识的 140+ 技能包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chuongmep/bim-skills 星数(近 8 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 87 --> 105
-    line [88, 93, 96, 97, 98, 99, 100, 104]
+    title "chuongmep/bim-skills 星数(近 9 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 86 --> 110
+    line [88, 93, 96, 97, 98, 99, 100, 104, 108]
 ```
 
-2026-12-20 88 → 2026-12-30 104（+16）
+2026-12-20 88 → 2026-12-31 108（+20）
 
 
 ---

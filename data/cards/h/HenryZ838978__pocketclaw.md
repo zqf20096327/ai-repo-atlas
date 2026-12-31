@@ -1,6 +1,6 @@
 # HenryZ838978/pocketclaw
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 40 · Kotlin · 推送 2026-03-17 · [GitHub](https://github.com/HenryZ838978/pocketclaw) · 个人维护 · 中文 README
 
 **安卓手机本地运行的 AI agent 应用：单 APK 免服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HenryZ838978/pocketclaw 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
     y-axis "stars" 38 --> 41
     line [39, 40, 40]
 ```
 
-2026-11-30 39 → 2026-12-29 40（+1）
+2026-12-01 39 → 2026-12-31 40（+1）
 
 
 ---

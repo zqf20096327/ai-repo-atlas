@@ -1,6 +1,6 @@
 # Yangyi-Chen/Multimodal-AND-Large-Language-Models
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 765 · 推送 2026-05-21 · [GitHub](https://github.com/Yangyi-Chen/Multimodal-AND-Large-Language-Models) · 个人维护
 
 **个人维护的多模态与大语言模型论文阅读清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Yangyi-Chen/Multimodal-AND-Large-Language-Models 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-31"]
     y-axis "stars" 763 --> 766
     line [765, 764, 765, 765]
 ```
 
-2026-11-30 765 → 2026-12-29 765（+0）
+2026-12-01 765 → 2026-12-31 765（+0）
 
 
 ---

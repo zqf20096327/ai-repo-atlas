@@ -1,6 +1,6 @@
 # Azure/mlops-v2
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 660 · Shell · MIT · 推送 2026-06-03 · [GitHub](https://github.com/Azure/mlops-v2) · [官网](https://learn.microsoft.com/en-us/azure/machine-learning/concept-model-management-and-deployment) · 组织维护
 
 **面向企业的 Azure MLOps 端到端部署模板加速器**
 
@@ -11,7 +11,7 @@ Azure 官方维护的 MLOps (v2) 解决方案加速器：提供基于模式架�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Azure 官方维护的 MLOps (v2) 解决方案加速器：提供基于模式架�
 ```mermaid
 xychart-beta
     title "Azure/mlops-v2 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
     y-axis "stars" 658 --> 661
     line [659, 660, 660]
 ```
 
-2026-11-30 659 → 2026-12-29 660（+1）
+2026-12-01 659 → 2026-12-31 660（+1）
 
 
 ---

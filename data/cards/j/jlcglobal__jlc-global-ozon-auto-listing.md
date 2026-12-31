@@ -1,6 +1,6 @@
 # jlcglobal/jlc-global-ozon-auto-listing
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 146 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/jlcglobal/jlc-global-ozon-auto-listing) · [官网](https://jlcglobal.me) · 组织维护 · 中文 README
 
 **俄语跨境电商卖家的 Ozon 自动上架与报错急救 CLI 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jlcglobal/jlc-global-ozon-auto-listing 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 138 --> 140
-    line [139, 139]
+    x-axis ["2026-12-28", "2026-12-31"]
+    y-axis "stars" 138 --> 147
+    line [139, 146]
 ```
 
-2026-12-28 139 → 2026-12-29 139（+0）
+2026-12-28 139 → 2026-12-31 146（+7）
 
 
 ---

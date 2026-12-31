@@ -1,6 +1,6 @@
 # estera-ai/noclaim
 
-⭐ 5 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/estera-ai/noclaim) · [官网](https://www.npmjs.com/package/noclaim) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/estera-ai/noclaim) · [官网](https://www.npmjs.com/package/noclaim) · 个人维护
 
 **拦截 LLM Agent 谎称“已完成”却未调用工具的回复，并强制补调工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "estera-ai/noclaim 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-24", "2026-12-31"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-24 5 → 2026-12-30 5（+0）
+2026-12-24 5 → 2026-12-31 5（+0）
 
 
 ---

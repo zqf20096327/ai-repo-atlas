@@ -1,6 +1,6 @@
 # Lxiayu/DshCockpit
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 39 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Lxiayu/DshCockpit) · [官网](dshcockpit.site) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的桌面驾驶舱：监控 Agent 团队用量成本**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（dsh）的开源桌面壳（Electron），提供原生会话�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ DeepSeek Harness（dsh）的开源桌面壳（Electron），提供原生会话�
 ```mermaid
 xychart-beta
     title "Lxiayu/DshCockpit 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-28", "2026-12-31"]
     y-axis "stars" 37 --> 40
     line [39, 38, 39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 39（+0）
 
 
 ---

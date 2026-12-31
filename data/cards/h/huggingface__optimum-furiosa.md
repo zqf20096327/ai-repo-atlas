@@ -1,6 +1,6 @@
 # huggingface/optimum-furiosa
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 27 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/optimum-furiosa) · 组织维护
 
 **在 FuriosaAI NPU 上加速运行 Hugging Face 模型推理的库**
 
@@ -11,7 +11,7 @@ Hugging Face Optimum 的硬件后端扩展：将 Transformers 模型加载到 Fu
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ Hugging Face Optimum 的硬件后端扩展：将 Transformers 模型加载到 Fu
 ```mermaid
 xychart-beta
     title "huggingface/optimum-furiosa 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 27（+0）
 
 
 ---

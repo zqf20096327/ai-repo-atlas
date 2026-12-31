@@ -1,6 +1,6 @@
 # drprojects/DeepViewAgg
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 240 · Python · NOASSERTION · 推送 2026-02-11 · [GitHub](https://github.com/drprojects/DeepViewAgg) · 组织维护
 
 **CVPR'22 论文官方实现：多视角聚合的大规模 3D 语义分割**
 
@@ -11,7 +11,7 @@ Learning Multi-View Aggregation In the Wild for Large-Scale 3D Semantic Segmenta
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Learning Multi-View Aggregation In the Wild for Large-Scale 3D Semantic Segmenta
 ```mermaid
 xychart-beta
     title "drprojects/DeepViewAgg 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-31"]
     y-axis "stars" 237 --> 241
     line [238, 239, 240, 240]
 ```
 
-2026-11-30 238 → 2026-12-29 240（+2）
+2026-12-01 238 → 2026-12-31 240（+2）
 
 
 ---

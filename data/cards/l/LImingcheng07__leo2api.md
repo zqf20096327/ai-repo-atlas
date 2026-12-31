@@ -1,6 +1,6 @@
 # LImingcheng07/leo2api
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 43 · Go · MIT · 推送 2026-08-07 · [GitHub](https://github.com/LImingcheng07/leo2api) · 个人维护 · 中文 README
 
 **Leonardo 视频生成的 OpenAI 风格 API 网关，含 Token 池调度**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LImingcheng07/leo2api 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-21", "2026-12-31"]
     y-axis "stars" 41 --> 44
     line [43, 42, 43, 43]
 ```
 
-2026-11-30 43 → 2026-12-29 43（+0）
+2026-12-01 43 → 2026-12-31 43（+0）
 
 
 ---

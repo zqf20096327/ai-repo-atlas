@@ -1,6 +1,6 @@
 # pooya-mohammadi/deep_utils
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 112 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/pooya-mohammadi/deep_utils) · [官网](https://github.com/pooya-mohammadi/deep_utils) · 组织维护
 
 **面向深度学习从业者的模型与工具函数工具箱**
 
@@ -11,7 +11,7 @@ Python 库 deep-utils，聚合常用深度学习模型为统一接口：人脸�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Python 库 deep-utils，聚合常用深度学习模型为统一接口：人脸�
 ```mermaid
 xychart-beta
     title "pooya-mohammadi/deep_utils 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 111 --> 113
     line [112, 112]
 ```
 
-2026-11-30 112 → 2026-12-29 112（+0）
+2026-12-01 112 → 2026-12-31 112（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L27: |桥|一个 Open WebUI **Pipe 函数**（`pipe/xiaoyu_img.py`）|把 ComfyUI 的 checkpoint × 比例声明成"模型"，收到消息就去 `/prompt` 出图|
 > L170: **0. 需要**：Windows + NVIDIA 显卡（本机 8GB 显存跑得动 SDXL）、ComfyUI 便携版、一个 `.safetensors` 模型。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lng-ux/openwebui-comfyui-local 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `98547ede7af8` · [字段定义](../../DATASET.md)*

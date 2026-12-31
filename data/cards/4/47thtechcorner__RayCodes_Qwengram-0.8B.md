@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_Qwengram-0.8B
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · 推送 2026-09-26 · [GitHub](https://github.com/47thtechcorner/RayCodes_Qwengram-0.8B) · 个人维护
 
 **0.8B 本地 LLM 运行引擎：Qwengram N-gram 记忆迁移模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "47thtechcorner/RayCodes_Qwengram-0.8B 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

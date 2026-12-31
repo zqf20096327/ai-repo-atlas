@@ -1,6 +1,6 @@
 # georgebuilds/anneal
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 38 · Go · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/georgebuilds/anneal) · [官网](https://georgebuilds.github.io/anneal/) · 个人维护
 
 **Go 语言的张量编译器，tinygrad 从零移植版**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "georgebuilds/anneal 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 35 --> 38
-    line [36, 37, 37]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 35 --> 39
+    line [36, 37, 38]
 ```
 
-2026-11-30 36 → 2026-12-29 37（+1）
+2026-12-01 36 → 2026-12-31 38（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # pgmergulhao75-dot/openbb-calvona-market-research
 
-⭐ 41 · TypeScript · 推送 2026-12-29 · [GitHub](https://github.com/pgmergulhao75-dot/openbb-calvona-market-research) · 个人维护
+⭐ 41 · TypeScript · 推送 2026-12-30 · [GitHub](https://github.com/pgmergulhao75-dot/openbb-calvona-market-research) · 个人维护
 
 **面向量化分析师的多资产市场数据分析桌面工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pgmergulhao75-dot/openbb-calvona-market-research 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-31"]
     y-axis "stars" 40 --> 46
     line [45, 44, 43, 42, 41, 41]
 ```
 
-2026-12-01 45 → 2026-12-30 41（-4）
+2026-12-02 45 → 2026-12-31 41（-4）
 
 
 ---

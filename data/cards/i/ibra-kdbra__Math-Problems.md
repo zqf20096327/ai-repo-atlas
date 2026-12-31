@@ -1,6 +1,6 @@
 # ibra-kdbra/Math-Problems
 
-⭐ 54 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ibra-kdbra/Math-Problems) · [官网](https://docs-math.vercel.app) · 个人维护
+⭐ 54 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ibra-kdbra/Math-Problems) · [官网](https://docs-math.vercel.app) · 个人维护
 
 **计算数学可视化项目集：36 个混沌/分形/算法实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ibra-kdbra/Math-Problems 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-30"]
+    x-axis ["2026-12-14", "2026-12-31"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-12-14 54 → 2026-12-30 54（+0）
+2026-12-14 54 → 2026-12-31 54（+0）
 
 
 ---

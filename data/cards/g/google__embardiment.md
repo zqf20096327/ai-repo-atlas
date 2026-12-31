@@ -1,6 +1,6 @@
 # google/embardiment
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 30 · C# · Apache-2.0 · 推送 2026-05-01 · [GitHub](https://github.com/google/embardiment) · [官网](http://embardiment.github.io/) · 组织维护
 
 **在 Unity/Android XR 中集成 ASR/LLM/OCR/TTS 的 AI agent 工具包**
 
@@ -11,7 +11,7 @@ Google 团队发布的 Unity Package（v1.0.0，需 Unity v6000.0+，Apache 2.0�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Google 团队发布的 Unity Package（v1.0.0，需 Unity v6000.0+，Apache 2.0�
 ```mermaid
 xychart-beta
     title "google/embardiment 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # modelscope/modelscope-studio
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 152 · Python · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/modelscope/modelscope-studio) · 组织维护 · 中文 README
 
 **基于 Gradio 的第三方 UI 组件库，集成 Ant Design 等前端组件**
 
@@ -11,7 +11,7 @@ modelscope_studio 是基于 Gradio 的第三方组件库，将 Ant Design、Ant 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ modelscope_studio 是基于 Gradio 的第三方组件库，将 Ant Design、Ant 
 ```mermaid
 xychart-beta
     title "modelscope/modelscope-studio 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 151 --> 153
     line [152, 152]
 ```
 
-2026-11-30 152 → 2026-12-29 152（+0）
+2026-12-01 152 → 2026-12-31 152（+0）
 
 
 ---

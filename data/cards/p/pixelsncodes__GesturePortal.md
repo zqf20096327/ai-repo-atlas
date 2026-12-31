@@ -1,6 +1,6 @@
 # pixelsncodes/GesturePortal
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · Python · 推送 2026-10-07 · [GitHub](https://github.com/pixelsncodes/GesturePortal) · [官网](https://github.com/pixelsncodes/GesturePortal#see-it-working) · 个人维护
 
 **手势控制本地 AI 摄像头：双手框选窗口揭示风格化画面**
 
@@ -45,12 +45,12 @@ Windows 原型应用：用 MediaPipe 追踪双手，双手比出 L 形取景框�
 ```mermaid
 xychart-beta
     title "pixelsncodes/GesturePortal 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-11-30 30 → 2026-12-29 31（+1）
+2026-12-01 30 → 2026-12-31 31（+1）
 
 
 ---

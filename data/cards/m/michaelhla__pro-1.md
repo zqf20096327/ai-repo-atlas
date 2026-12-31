@@ -1,6 +1,6 @@
 # michaelhla/pro-1
 
-⭐ 103 · Python · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/michaelhla/pro-1) · [官网](https://michaelhla.com/blog/pro1.html) · 个人维护
+⭐ 102 · Python · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/michaelhla/pro-1) · [官网](https://michaelhla.com/blog/pro1.html) · 个人维护
 
 **GRPO 训练的蛋白质稳定性改造推理模型**
 
@@ -45,12 +45,12 @@ Pro-1 是以 GRPO 强化学习方法、面向 Rosetta REF2015 物理能量奖励
 ```mermaid
 xychart-beta
     title "michaelhla/pro-1 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 102 --> 104
-    line [103, 103]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 101 --> 104
+    line [103, 102]
 ```
 
-2026-12-01 103 → 2026-12-30 103（+0）
+2026-12-02 103 → 2026-12-31 102（-1）
 
 
 ---

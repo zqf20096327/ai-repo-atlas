@@ -1,6 +1,6 @@
 # jamtheim/LUND-PROBE
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 19 · Python · 推送 2026-03-20 · [GitHub](https://github.com/jamtheim/LUND-PROBE) · [官网](https://datahub.aida.scilifelab.se/10.23698/aida/lund-probe) · 组织维护
 
 **前列腺癌 MRI 放疗开放基准数据集（432 例）及加载可视化 notebook**
 
@@ -44,12 +44,12 @@ LUND-PROBE 是面向 MRI 基放疗计划研究的数据集：432 例前列腺癌
 ```mermaid
 xychart-beta
     title "jamtheim/LUND-PROBE 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-30 18 → 2026-12-29 19（+1）
+2026-12-01 18 → 2026-12-31 19（+1）
 
 
 ---

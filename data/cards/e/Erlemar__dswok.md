@@ -1,6 +1,6 @@
 # Erlemar/dswok
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 34 · JavaScript · CC-BY-4.0 · 推送 2026-07-31 · [GitHub](https://github.com/Erlemar/dswok) · [官网](https://dswok.com/Index) · 个人维护
 
 **机器学习与数据科学互链笔记知识库（Obsidian 仓库）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Erlemar/dswok 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-31 34（+0）
 
 
 ---

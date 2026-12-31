@@ -1,6 +1,6 @@
 # clearml/clearml-pycharm-plugin
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 36 · Java · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/clearml/clearml-pycharm-plugin) · [官网](https://clear.ml/docs/latest/docs/guides/ide/integration_pycharm) · 组织维护
 
 **将本地执行配置同步到远程调试机的 PyCharm 插件**
 
@@ -11,7 +11,7 @@ ClearML 出品的 PyCharm 插件：把本地仓库信息同步到远程执行/�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ClearML 出品的 PyCharm 插件：把本地仓库信息同步到远程执行/�
 ```mermaid
 xychart-beta
     title "clearml/clearml-pycharm-plugin 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-30 36 → 2026-12-29 36（+0）
+2026-12-01 36 → 2026-12-31 36（+0）
 
 
 ---

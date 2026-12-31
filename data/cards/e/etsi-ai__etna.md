@@ -1,6 +1,6 @@
 # etsi-ai/etna
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 26 · Python · BSD-2-Clause · 推送 2026-02-25 · [GitHub](https://github.com/etsi-ai/etna) · 组织维护
 
 **面向表格数据的轻量神经网络库，Rust 核心 Python 接口**
 
@@ -11,7 +11,7 @@ etsi-etna 是一个依赖轻量的神经网络库，用于结构化/表格数据
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-2-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ etsi-etna 是一个依赖轻量的神经网络库，用于结构化/表格数据
 ```mermaid
 xychart-beta
     title "etsi-ai/etna 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

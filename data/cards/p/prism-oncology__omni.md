@@ -1,6 +1,6 @@
 # prism-oncology/omni
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 16 · Python · 推送 2026-10-19 · [GitHub](https://github.com/prism-oncology/omni) · [官网](https://sofiene-boutaj.github.io/omni/) · 组织维护
 
 **数字病理多教师蒸馏视觉编码器（10 个病理基础模型合一）**
 
@@ -45,12 +45,12 @@ OMNI 将 10 个病理基础模型蒸馏为单一紧凑视觉编码器：学生�
 ```mermaid
 xychart-beta
     title "prism-oncology/omni 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 16（+1）
+2026-12-01 15 → 2026-12-31 16（+1）
 
 
 ---

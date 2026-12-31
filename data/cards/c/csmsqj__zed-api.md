@@ -1,6 +1,6 @@
 # csmsqj/zed-api
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 27 · Zig · MIT · 推送 2026-09-27 · [GitHub](https://github.com/csmsqj/zed-api) · 个人维护 · 中文 README
 
 **把 Zed 托管模型转为本地 OpenAI/Anthropic 兼容 API 的代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "csmsqj/zed-api 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
     y-axis "stars" 26 --> 29
     line [28, 27, 27]
 ```
 
-2026-11-30 28 → 2026-12-29 27（-1）
+2026-12-01 28 → 2026-12-31 27（-1）
 
 
 ---

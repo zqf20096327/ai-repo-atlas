@@ -1,6 +1,6 @@
 # WaveSpeedAI/wavespeed-comfyui
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 68 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/WaveSpeedAI/wavespeed-comfyui) · [官网](https://wavespeed.ai) · 组织维护
 
 **ComfyUI 插件：在工作流中调用 WaveSpeed 托管的图像视频模型**
 
@@ -11,7 +11,7 @@ WaveSpeed AI 官方发布的 ComfyUI 自定义节点插件：通过统一的 Pre
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ WaveSpeed AI 官方发布的 ComfyUI 自定义节点插件：通过统一的 Pre
 ```mermaid
 xychart-beta
     title "WaveSpeedAI/wavespeed-comfyui 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-13", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-13", "2026-12-27", "2026-12-31"]
     y-axis "stars" 64 --> 69
     line [65, 66, 67, 68, 68]
 ```
 
-2026-11-30 65 → 2026-12-29 68（+3）
+2026-12-01 65 → 2026-12-31 68（+3）
 
 
 ---

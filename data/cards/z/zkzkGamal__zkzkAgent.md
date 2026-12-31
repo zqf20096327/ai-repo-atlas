@@ -1,6 +1,6 @@
 # zkzkGamal/zkzkAgent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/zkzkGamal/zkzkAgent) · 个人维护
 
 **Linux 本地 AI 代理系统管理器：25 个工具执行任务并带确认门**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zkzkGamal/zkzkAgent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 16（+1）
 
 
 ---

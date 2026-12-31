@@ -1,6 +1,6 @@
 # vavo/minimax-h3-refmod-pilot
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · JavaScript · 推送 2026-10-09 · [GitHub](https://github.com/vavo/minimax-h3-refmod-pilot) · [官网](https://www.lorapilot.com) · 组织维护
 
 **给 ComfyUI 用户的 MiniMax H3 角色参考视频生成工作流包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vavo/minimax-h3-refmod-pilot 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-27", "2026-12-31"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-12-09 11 → 2026-12-29 13（+2）
+2026-12-09 11 → 2026-12-31 13（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # BerriAI/litellm-docs
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 69 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/BerriAI/litellm-docs) · [官网](https://litellm.vercel.app) · 组织维护
 
 **LiteLLM 官方文档站点的文档源码仓库**
 
@@ -11,7 +11,7 @@ LiteLLM 官方文档（docs.litellm.ai）的源码仓库，基于 Docusaurus 3 �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ LiteLLM 官方文档（docs.litellm.ai）的源码仓库，基于 Docusaurus 3 �
 ```mermaid
 xychart-beta
     title "BerriAI/litellm-docs 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 57 --> 69
-    line [58, 61, 62, 64, 65, 67, 68, 68]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 57 --> 70
+    line [58, 61, 62, 64, 65, 67, 68, 69]
 ```
 
-2026-11-30 58 → 2026-12-29 68（+10）
+2026-12-01 58 → 2026-12-31 69（+11）
 
 
 ---

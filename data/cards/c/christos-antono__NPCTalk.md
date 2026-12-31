@@ -1,6 +1,6 @@
 # christos-antono/NPCTalk
 
-⭐ 237 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/christos-antono/NPCTalk) · [官网](https://patch.gg) · 个人维护
+⭐ 236 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/christos-antono/NPCTalk) · [官网](https://patch.gg) · 个人维护
 
 **让游戏 NPC 用克隆语音实时对话的 agent 工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "christos-antono/NPCTalk 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-27", "2026-12-31"]
     y-axis "stars" 233 --> 239
-    line [234, 236, 235, 237, 238, 237, 237]
+    line [234, 236, 235, 237, 238, 237, 236]
 ```
 
-2026-12-01 234 → 2026-12-30 237（+3）
+2026-12-02 234 → 2026-12-31 236（+2）
 
 
 ---

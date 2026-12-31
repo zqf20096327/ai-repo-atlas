@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "marcopesani/mcp-server-serper 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-30"]
+    title "marcopesani/mcp-server-serper 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-30", "2026-12-31"]
     y-axis "stars" 170 --> 173
-    line [172, 171]
+    line [172, 171, 171]
 ```
 
-2026-12-16 172 → 2026-12-30 171（-1）
+2026-12-16 172 → 2026-12-31 171（-1）
 
 
 ---

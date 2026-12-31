@@ -1,6 +1,6 @@
 # shardreel/clipforge
 
-⭐ 7 · Rust · MIT · 推送 2026-11-26 · [GitHub](https://github.com/shardreel/clipforge) · [官网](https://shardreel.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地把长游戏录像切成 9:16 竖版短视频的工具**
 
@@ -11,7 +11,7 @@ Rust 编写的本地流水线：将长游戏录像转为 Shorts/Reels/TikTok 竖
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

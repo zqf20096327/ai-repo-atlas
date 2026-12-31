@@ -1,6 +1,6 @@
 # ModernOps888/mcplex
 
-⭐ 14 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ModernOps888/mcplex) · [官网](https://infinitytechstack.uk/mcplex) · 组织维护
+⭐ 14 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ModernOps888/mcplex) · [官网](https://infinitytechstack.uk/mcplex) · 组织维护
 
 **面向 AI agent 开发者的 MCP 智能网关：路由工具、控制访问、节省上下文**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "ModernOps888/mcplex 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-31"]
     y-axis "stars" 13 --> 16
     line [15, 14, 14]
 ```
 
-2026-12-01 15 → 2026-12-30 14（-1）
+2026-12-02 15 → 2026-12-31 14（-1）
 
 
 ---

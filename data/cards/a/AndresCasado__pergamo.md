@@ -1,6 +1,6 @@
 # AndresCasado/pergamo
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 40 · Python · 推送 2026-11-08 · [GitHub](https://github.com/AndresCasado/pergamo) · [官网](http://mslab.es/projects/PERGAMO/) · 个人维护
 
 **从单目视频学习3D服装可变形模型的研究代码**
 
@@ -45,12 +45,12 @@ PERGAMO（SCA 2022 论文）的两步方法：先从单目图像重建服装3D�
 ```mermaid
 xychart-beta
     title "AndresCasado/pergamo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

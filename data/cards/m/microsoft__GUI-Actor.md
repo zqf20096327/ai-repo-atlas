@@ -1,6 +1,6 @@
 # microsoft/GUI-Actor
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 426 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/microsoft/GUI-Actor) · [官网](https://microsoft.github.io/GUI-Actor/) · 组织维护
 
 **GUI Agent 的免坐标视觉定位模型：为界面元素定位动作区域**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/GUI-Actor 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-27", "2026-12-31"]
     y-axis "stars" 423 --> 427
     line [424, 425, 426, 426]
 ```
 
-2026-11-30 424 → 2026-12-29 426（+2）
+2026-12-01 424 → 2026-12-31 426（+2）
 
 
 ---

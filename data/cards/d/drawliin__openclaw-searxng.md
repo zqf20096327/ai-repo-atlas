@@ -1,6 +1,6 @@
 # drawliin/openclaw-searxng
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · TypeScript · 推送 2026-10-10 · [GitHub](https://github.com/drawliin/openclaw-searxng) · 个人维护
 
 **OpenClaw 插件：将 web_search 工具接到自托管 SearXNG**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "drawliin/openclaw-searxng 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

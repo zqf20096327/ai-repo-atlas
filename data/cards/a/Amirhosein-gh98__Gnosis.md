@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Amirhosein-gh98/Gnosis 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 45 --> 48
-    line [47, 46, 46]
+    title "Amirhosein-gh98/Gnosis 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 45 --> 47
+    line [46, 46]
 ```
 
-2026-12-01 47 → 2026-12-30 46（-1）
+2026-12-02 46 → 2026-12-31 46（+0）
 
 
 ---

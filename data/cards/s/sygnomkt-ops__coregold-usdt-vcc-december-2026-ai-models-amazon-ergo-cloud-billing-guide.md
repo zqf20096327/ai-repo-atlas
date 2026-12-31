@@ -1,6 +1,6 @@
 # sygnomkt-ops/coregold-usdt-vcc-december-2026-ai-models-amazon-ergo-cloud-billing-guide
 
-⭐ 102 · 推送 2026-12-02 · [GitHub](https://github.com/sygnomkt-ops/coregold-usdt-vcc-december-2026-ai-models-amazon-ergo-cloud-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 104 · 推送 2026-12-02 · [GitHub](https://github.com/sygnomkt-ops/coregold-usdt-vcc-december-2026-ai-models-amazon-ergo-cloud-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 AI 开发者的 CoreGold 虚拟卡海外支付开卡与绑卡教程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sygnomkt-ops/coregold-usdt-vcc-december-2026-ai-models-amazon-ergo-cloud-billing-guide 星数(近 14 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 0 --> 111
-    line [4, 21, 30, 38, 42, 59, 81, 89, 85, 86, 94, 99, 98, 102]
+    title "sygnomkt-ops/coregold-usdt-vcc-december-2026-ai-models-amazon-ergo-cloud-billing-guide 星数(近 15 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 114
+    line [4, 21, 30, 38, 42, 59, 81, 89, 85, 86, 94, 99, 98, 102, 104]
 ```
 
-2026-12-03 4 → 2026-12-30 102（+98）
+2026-12-03 4 → 2026-12-31 104（+100）
 
 
 ---

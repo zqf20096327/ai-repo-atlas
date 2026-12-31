@@ -1,6 +1,6 @@
 # microsoft/FlowDAgger
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 96 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/microsoft/FlowDAgger) · [官网](https://microsoft.github.io/FlowDAgger) · 组织维护
 
 **机器人生成式策略的潜空间人机协同适应方法参考实现**
 
@@ -11,7 +11,7 @@ CoRL 2026 论文 FlowDAgger 的官方实现：针对流匹配与扩散类机器�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ CoRL 2026 论文 FlowDAgger 的官方实现：针对流匹配与扩散类机器�
 ```mermaid
 xychart-beta
     title "microsoft/FlowDAgger 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-21", "2026-12-31"]
     y-axis "stars" 92 --> 97
     line [93, 94, 95, 96, 96]
 ```
 
-2026-11-30 93 → 2026-12-29 96（+3）
+2026-12-01 93 → 2026-12-31 96（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # daniel-ngo82/qdrant
 
-⭐ 508 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/daniel-ngo82/qdrant) · [官网](https://daniel-ngo82.github.io/qdrant/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Windows 用户的 Qdrant 向量数据库参考页与安装器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

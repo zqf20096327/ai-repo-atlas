@@ -1,6 +1,6 @@
 # ThepExcel/ComfyAngel
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · Python · 推送 2026-12-02 · [GitHub](https://github.com/ThepExcel/ComfyAngel) · [官网](https://registry.comfy.org/publishers/thepexcel/nodes/comfyangel) · 个人维护
 
 **ComfyUI 自定义节点集：文本排列、循环、参数叠加与可视化编辑**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ThepExcel/ComfyAngel 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

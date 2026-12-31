@@ -1,6 +1,6 @@
 # jwmoss/awesome-strix-halo
 
-⭐ 20 · Shell · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/jwmoss/awesome-strix-halo) · [官网](https://jwmoss.github.io/awesome-strix-halo/) · 个人维护 · 中文 README
+⭐ 23 · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/jwmoss/awesome-strix-halo) · [官网](https://jwmoss.github.io/awesome-strix-halo/) · 个人维护 · 中文 README
 
 **AMD Strix Halo 平台的 LLM 推理引擎与工具资源清单**
 
@@ -40,6 +40,18 @@
 > L5: > A curated list of awesome LLM inference engines, tools, guides, and resources for AMD Strix Halo and its unified-m
 > L13: Entries must name Strix Halo, Ryzen AI Max, Radeon 8050S/8060S, or `gfx1151` in their own README, or publish result
 > L38: llama.cpp, Ollama, vLLM and SGLang all landed `gfx1151` paths upstream. The entries below are the Strix-specific fo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jwmoss/awesome-strix-halo 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 19 --> 24
+    line [20, 23]
+```
+
+2026-12-30 20 → 2026-12-31 23（+3）
 
 
 ---

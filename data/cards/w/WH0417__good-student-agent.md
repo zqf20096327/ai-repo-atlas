@@ -1,6 +1,6 @@
 # WH0417/good-student-agent
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/WH0417/good-student-agent) · 个人维护 · 中文 README
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/WH0417/good-student-agent) · 个人维护 · 中文 README
 
 **帮大学生把课件录音整理成本机复习资料的 Agent 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WH0417/good-student-agent 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-28", "2026-12-31"]
+    y-axis "stars" 5 --> 8
+    line [7, 6]
 ```
 
-2026-12-28 7 → 2026-12-30 7（+0）
+2026-12-28 7 → 2026-12-31 6（-1）
 
 
 ---

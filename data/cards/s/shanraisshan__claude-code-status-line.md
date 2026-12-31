@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "shanraisshan/claude-code-status-line 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-14", "2026-12-30"]
+    title "shanraisshan/claude-code-status-line 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-14", "2026-12-31"]
     y-axis "stars" 64 --> 67
-    line [65, 66, 65, 65]
+    line [66, 65, 65]
 ```
 
-2026-12-01 65 → 2026-12-30 65（+0）
+2026-12-02 66 → 2026-12-31 65（-1）
 
 
 ---

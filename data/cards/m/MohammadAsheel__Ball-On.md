@@ -1,6 +1,6 @@
 # MohammadAsheel/Ball-On
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · TypeScript · 推送 2026-09-08 · [GitHub](https://github.com/MohammadAsheel/Ball-On) · [官网](https://ballon-eight.vercel.app) · 组织维护
 
 **用机器学习估算足球运动员转会费的端到端预测系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MohammadAsheel/Ball-On 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

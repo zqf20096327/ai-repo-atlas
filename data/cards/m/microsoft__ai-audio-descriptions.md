@@ -1,6 +1,6 @@
 # microsoft/ai-audio-descriptions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 57 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/microsoft/ai-audio-descriptions) · 组织维护
 
 **用 AI 为视频生成可编辑的音频描述（无障碍旁白）草稿**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/ai-audio-descriptions 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 55 --> 58
     line [56, 57, 57]
 ```
 
-2026-11-30 56 → 2026-12-29 57（+1）
+2026-12-01 56 → 2026-12-31 57（+1）
 
 
 ---

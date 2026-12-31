@@ -1,6 +1,6 @@
 # cyberdeliaAI/comfyui-negpip-zimage
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/cyberdeliaAI/comfyui-negpip-zimage) · [官网](https://cyberrealistic.com) · 组织维护
 
 **ComfyUI 单节点：为多模型提供 NegPiP 负向提示词加权**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cyberdeliaAI/comfyui-negpip-zimage 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

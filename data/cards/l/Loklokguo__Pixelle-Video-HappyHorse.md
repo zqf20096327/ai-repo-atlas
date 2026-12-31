@@ -1,6 +1,6 @@
 # Loklokguo/Pixelle-Video-HappyHorse
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 65 · Python · Apache-2.0 · 推送 2026-05-14 · [GitHub](https://github.com/Loklokguo/Pixelle-Video-HappyHorse) · [官网](https://dashscope.aliyuncs.com) · 个人维护 · 中文 README
 
 **输入主题一键全自动生成短视频的 AI 引擎（含云端文生视频）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Loklokguo/Pixelle-Video-HappyHorse 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-25", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-25", "2026-12-28", "2026-12-31"]
     y-axis "stars" 58 --> 66
     line [59, 60, 61, 62, 64, 65, 65]
 ```
 
-2026-11-30 59 → 2026-12-29 65（+6）
+2026-12-01 59 → 2026-12-31 65（+6）
 
 
 ---

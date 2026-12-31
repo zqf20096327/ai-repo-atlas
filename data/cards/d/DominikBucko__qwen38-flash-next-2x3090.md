@@ -1,6 +1,6 @@
 # DominikBucko/qwen38-flash-next-2x3090
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 148 · Python · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/DominikBucko/qwen38-flash-next-2x3090) · [官网](https://huggingface.co/albucino/Qwen3.8-Flash-Next-W4A16-FP8PLE) · 个人维护
 
 **在 2×RTX 3090 上高速运行 Qwen3.8-Flash-Next 的推理构建**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DominikBucko/qwen38-flash-next-2x3090 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-19", "2026-12-31"]
     y-axis "stars" 147 --> 150
-    line [149, 148, 149, 149]
+    line [149, 148, 149, 148]
 ```
 
-2026-11-30 149 → 2026-12-29 149（+0）
+2026-12-01 149 → 2026-12-31 148（-1）
 
 
 ---

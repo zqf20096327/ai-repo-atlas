@@ -1,6 +1,6 @@
 # irenerachel/comic-ip-onboarder-skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 73 · 推送 2026-06-19 · [GitHub](https://github.com/irenerachel/comic-ip-onboarder-skill) · 个人维护 · 中文 README
 
 **把照片或吉祥物转成可复用漫画 IP 档案的 Agent Skill**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "irenerachel/comic-ip-onboarder-skill 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-12", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-26", "2026-12-31"]
     y-axis "stars" 69 --> 74
     line [70, 71, 72, 73, 73]
 ```
 
-2026-11-30 70 → 2026-12-29 73（+3）
+2026-12-01 70 → 2026-12-31 73（+3）
 
 
 ---

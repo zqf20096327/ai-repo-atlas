@@ -1,6 +1,6 @@
 # JdeRobot/BehaviorMetrics
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 65 · Python · GPL-3.0 · 推送 2026-10-24 · [GitHub](https://github.com/JdeRobot/BehaviorMetrics) · [官网](https://jderobot.github.io/BehaviorMetrics/) · 组织维护
 
 **自动驾驶方案的仿真评测工具：量化对比各控制器表现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JdeRobot/BehaviorMetrics 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-11-30 65 → 2026-12-29 65（+0）
+2026-12-01 65 → 2026-12-31 65（+0）
 
 
 ---

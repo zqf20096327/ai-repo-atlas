@@ -1,6 +1,6 @@
 # RafiHDW/Gokko
 
-⭐ 5 · Dart · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/RafiHDW/Gokko) · [官网](https://rafihdw.github.io/Gokko/) · 个人维护
+⭐ 6 · Dart · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/RafiHDW/Gokko) · [官网](https://rafihdw.github.io/Gokko/) · 个人维护
 
 **面向角色扮演用户的本地 AI 聊天应用（Android/Windows）**
 
@@ -41,6 +41,18 @@
 > L8: Gokko (ごっこ, as in ごっこ遊び, "playing pretend") is a local AI roleplay chat app built with Flutter, based on Glaze by hy
 > L18: - **OpenAI-compatible APIs**: Connect to any Chat Completion provider, with built-in parsing for native reasoning b
 > L21: - **Long chats that cost less**: The AI rereads the chat for every reply, so a growing chat costs more and more tok
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RafiHDW/Gokko 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-30 5 → 2026-12-31 6（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # iDiagoValeta/MonkeyGrab
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/iDiagoValeta/MonkeyGrab) · 个人维护
 
 **本地多语言 PDF 问答 RAG 系统，数据不出本机**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iDiagoValeta/MonkeyGrab 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 17（+1）
 
 
 ---

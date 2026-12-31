@@ -1,6 +1,6 @@
 # jsxlei/SCALEX
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 86 · Jupyter Notebook · BSD-3-Clause · 推送 2026-06-25 · [GitHub](https://github.com/jsxlei/SCALEX) · 个人维护
 
 **将异源单细胞数据投影到共同细胞嵌入空间的在线整合工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jsxlei/SCALEX 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 85 --> 87
     line [86, 86]
 ```
 
-2026-11-30 86 → 2026-12-29 86（+0）
+2026-12-01 86 → 2026-12-31 86（+0）
 
 
 ---

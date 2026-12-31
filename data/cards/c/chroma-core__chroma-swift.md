@@ -1,6 +1,6 @@
 # chroma-core/chroma-swift
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 69 · Swift · Apache-2.0 · 推送 2026-02-18 · [GitHub](https://github.com/chroma-core/chroma-swift) · 组织维护
 
 **Swift 包：在 macOS/iOS 应用中嵌入使用 Chroma 向量数据库**
 
@@ -11,7 +11,7 @@ Chroma 官方提供的 Swift 包，将 Chroma 向量数据库引擎嵌入 macOS/
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Chroma 官方提供的 Swift 包，将 Chroma 向量数据库引擎嵌入 macOS/
 ```mermaid
 xychart-beta
     title "chroma-core/chroma-swift 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-30 69 → 2026-12-29 69（+0）
+2026-12-01 69 → 2026-12-31 69（+0）
 
 
 ---

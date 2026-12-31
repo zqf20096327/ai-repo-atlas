@@ -1,6 +1,6 @@
 # sametcopur/ruleopt
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 49 · Python · BSD-3-Clause · 推送 2026-03-26 · [GitHub](https://github.com/sametcopur/ruleopt) · [官网](https://ruleopt.readthedocs.io) · 个人维护
 
 **基于线性规划的分类规则学习 Python 库**
 
@@ -11,7 +11,7 @@ Python 库 ruleopt，用线性规划做规则生成与规则提取：既可作�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Python 库 ruleopt，用线性规划做规则生成与规则提取：既可作�
 ```mermaid
 xychart-beta
     title "sametcopur/ruleopt 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 49 --> 51
-    line [50, 50]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 48 --> 51
+    line [50, 49]
 ```
 
-2026-11-30 50 → 2026-12-29 50（+0）
+2026-12-01 50 → 2026-12-31 49（-1）
 
 
 ---

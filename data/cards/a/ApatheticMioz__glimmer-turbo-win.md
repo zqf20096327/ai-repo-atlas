@@ -1,6 +1,6 @@
 # ApatheticMioz/glimmer-turbo-win
 
-⭐ 35 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ApatheticMioz/glimmer-turbo-win) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ApatheticMioz/glimmer-turbo-win) · 个人维护
 
 **面向 RTX 3090 的 Muse Glimmer 1.5 30B llama.cpp Windows 发行版**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ApatheticMioz/glimmer-turbo-win 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 26 --> 36
-    line [27, 29, 30, 35]
+    title "ApatheticMioz/glimmer-turbo-win 星数(近 5 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 26 --> 37
+    line [27, 29, 30, 35, 36]
 ```
 
-2026-12-26 27 → 2026-12-30 35（+8）
+2026-12-26 27 → 2026-12-31 36（+9）
 
 
 ---

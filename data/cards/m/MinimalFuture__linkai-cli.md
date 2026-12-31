@@ -1,6 +1,6 @@
 # MinimalFuture/linkai-cli
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 24 · Go · MIT · 推送 2026-07-08 · [GitHub](https://github.com/MinimalFuture/linkai-cli) · [官网](https://link-ai.tech/) · 组织维护 · 中文 README
 
 **终端里访问 LinkAI 智能体平台资源的命令行工具**
 
@@ -11,7 +11,7 @@ LinkAI 平台的官方 CLI，用 Go 编写、npm/脚本分发的预编译二进�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ LinkAI 平台的官方 CLI，用 Go 编写、npm/脚本分发的预编译二进�
 ```mermaid
 xychart-beta
     title "MinimalFuture/linkai-cli 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-17", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-17", "2026-12-18", "2026-12-31"]
     y-axis "stars" 20 --> 25
     line [21, 22, 23, 24, 24]
 ```
 
-2026-11-30 21 → 2026-12-29 24（+3）
+2026-12-01 21 → 2026-12-31 24（+3）
 
 
 ---

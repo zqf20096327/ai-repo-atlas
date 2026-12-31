@@ -1,6 +1,6 @@
 # open-winmale/wmshare
 
-⭐ 54 · Python · BSD-3-Clause · 推送 2026-12-29 · [GitHub](https://github.com/open-winmale/wmshare) · [官网](https://open.winmale.com) · 组织维护 · 中文 README
+⭐ 54 · Python · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/open-winmale/wmshare) · [官网](https://open.winmale.com) · 组织维护 · 中文 README
 
 **个人投资者的 A股/港股/美股财经数据 Python SDK，AI 可直接调用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "open-winmale/wmshare 星数(近 7 点)"
-    x-axis ["2026-12-12", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-30"]
+    title "open-winmale/wmshare 星数(近 8 点)"
+    x-axis ["2026-12-12", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-30", "2026-12-31"]
     y-axis "stars" 45 --> 55
-    line [46, 47, 48, 50, 52, 53, 54]
+    line [46, 47, 48, 50, 52, 53, 54, 54]
 ```
 
-2026-12-12 46 → 2026-12-30 54（+8）
+2026-12-12 46 → 2026-12-31 54（+8）
 
 
 ---

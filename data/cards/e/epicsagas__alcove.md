@@ -1,6 +1,6 @@
 # epicsagas/alcove
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 18 · Rust · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/epicsagas/alcove) · [官网](https://epicsagas.github.io/alcove/) · 组织维护 · 中文 README
 
 **给 AI 编码代理按需检索私有项目文档的本地服务器**
 
@@ -11,7 +11,7 @@ Alcove 是一个 Rust 编写的本地 HTTP API 服务器（兼容 MCP），让 A
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Alcove 是一个 Rust 编写的本地 HTTP API 服务器（兼容 MCP），让 A
 ```mermaid
 xychart-beta
     title "epicsagas/alcove 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

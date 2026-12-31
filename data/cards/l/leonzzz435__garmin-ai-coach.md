@@ -1,6 +1,6 @@
 # leonzzz435/garmin-ai-coach
 
-⭐ 155 · Python · MIT · 推送 2026-01-31 · [GitHub](https://github.com/leonzzz435/garmin-ai-coach) · 个人维护
+⭐ 156 · Python · MIT · 推送 2026-01-31 · [GitHub](https://github.com/leonzzz435/garmin-ai-coach) · 个人维护
 
 **把 Garmin Connect 数据变成 AI 训练分析与赛季计划报告的 CLI 工具**
 
@@ -46,12 +46,12 @@ Python 编写的 CLI 工具，读取 Garmin Connect 训练数据，经 LangGraph
 ```mermaid
 xychart-beta
     title "leonzzz435/garmin-ai-coach 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-15", "2026-12-20", "2026-12-23", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-15", "2026-12-20", "2026-12-23", "2026-12-31"]
     y-axis "stars" 154 --> 159
-    line [157, 158, 157, 156, 155, 155]
+    line [157, 158, 157, 156, 155, 156]
 ```
 
-2026-12-01 157 → 2026-12-30 155（-2）
+2026-12-02 157 → 2026-12-31 156（-1）
 
 
 ---

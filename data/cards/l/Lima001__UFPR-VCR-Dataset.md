@@ -1,6 +1,6 @@
 # Lima001/UFPR-VCR-Dataset
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · 推送 2026-09-07 · [GitHub](https://github.com/Lima001/UFPR-VCR-Dataset) · [官网](https://doi.org/10.1109/SIBGRAPI62404.2024.10716307) · 组织维护
 
 **面向科研者的复杂场景车辆颜色识别数据集（10,039 图）**
 
@@ -46,12 +46,12 @@ UFPR-VCR 是一个车辆颜色识别数据集，包含 10,039 张图像、9,502 
 ```mermaid
 xychart-beta
     title "Lima001/UFPR-VCR-Dataset 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

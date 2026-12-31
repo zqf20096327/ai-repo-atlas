@@ -1,6 +1,6 @@
 # coseto6125/egent-code-plexus
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/coseto6125/egent-code-plexus) · 个人维护
 
 **为 AI 编码 agent 提供代码结构图查询的 CLI 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "coseto6125/egent-code-plexus 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-31 11（+1）
 
 
 ---

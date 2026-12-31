@@ -1,6 +1,6 @@
 # bourbaki/catboost-go
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 30 · Go · 推送 2026-08-07 · [GitHub](https://github.com/bourbaki/catboost-go) · 个人维护
 
 **CatBoost C 库的 Go 封装，用于模型预测**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "bourbaki/catboost-go 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

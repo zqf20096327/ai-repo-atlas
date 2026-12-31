@@ -1,6 +1,6 @@
 # kdhRick2222/UCMNet
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · Python · 推送 2026-08-18 · [GitHub](https://github.com/kdhRick2222/UCMNet) · [官网](https://kdhrick2222.github.io/projects/UCMNet/) · 组织维护
 
 **屏下摄像头图像修复模型官方实现（CVPR'26）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "kdhRick2222/UCMNet 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
     y-axis "stars" 21 --> 24
     line [23, 22, 22]
 ```
 
-2026-11-30 23 → 2026-12-29 22（-1）
+2026-12-01 23 → 2026-12-31 22（-1）
 
 
 ---

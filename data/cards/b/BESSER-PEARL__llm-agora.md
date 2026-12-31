@@ -1,6 +1,6 @@
 # BESSER-PEARL/llm-agora
 
-⭐ 11 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/BESSER-PEARL/llm-agora) · [官网](https://llm-agora.besser-pearl.org/) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/BESSER-PEARL/llm-agora) · [官网](https://llm-agora.besser-pearl.org/) · 组织维护
 
 **多 LLM 答案的治理选型演示应用：评审盲投+可执行策略**
 
@@ -46,12 +46,12 @@ BESSER 项目的演示应用：多个 solution agent 独立回答同一 prompt�
 ```mermaid
 xychart-beta
     title "BESSER-PEARL/llm-agora 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-13", "2026-12-30"]
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-10 10 → 2026-12-30 11（+1）
+2026-12-10 10 → 2026-12-31 11（+1）
 
 
 ---

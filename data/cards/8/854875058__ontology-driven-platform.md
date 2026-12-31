@@ -1,6 +1,6 @@
 # 854875058/ontology-driven-platform
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 26 · Vue · 推送 2026-06-08 · [GitHub](https://github.com/854875058/ontology-driven-platform) · [官网](https://github.com/854875058/ontology-driven-platform) · 个人维护 · 中文 README
 
 **企业级本体智能平台：数据治理、本体建模到智能体编排**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "854875058/ontology-driven-platform 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-31"]
     y-axis "stars" 23 --> 27
     line [24, 25, 26, 26]
 ```
 
-2026-11-30 24 → 2026-12-29 26（+2）
+2026-12-01 24 → 2026-12-31 26（+2）
 
 
 ---

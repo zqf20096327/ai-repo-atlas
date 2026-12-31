@@ -1,6 +1,6 @@
 # RichardScottOZ/mineral-exploration-machine-learning
 
-⭐ 363 · 推送 2026-12-26 · [GitHub](https://github.com/RichardScottOZ/mineral-exploration-machine-learning) · 个人维护
+⭐ 364 · 推送 2026-12-26 · [GitHub](https://github.com/RichardScottOZ/mineral-exploration-machine-learning) · 个人维护
 
 **矿物勘探与机器学习资源清单：汇总代码、论文与数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RichardScottOZ/mineral-exploration-machine-learning 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 361 --> 364
-    line [362, 363, 363]
+    x-axis ["2026-12-02", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 361 --> 365
+    line [362, 363, 364]
 ```
 
-2026-12-01 362 → 2026-12-30 363（+1）
+2026-12-02 362 → 2026-12-31 364（+2）
 
 
 ---

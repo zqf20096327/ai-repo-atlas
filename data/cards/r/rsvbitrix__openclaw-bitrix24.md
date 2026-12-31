@@ -1,6 +1,6 @@
 # rsvbitrix/openclaw-bitrix24
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · TypeScript · 推送 2026-03-08 · [GitHub](https://github.com/rsvbitrix/openclaw-bitrix24) · 组织维护
 
 **把 OpenClaw AI 代理接入 Bitrix24 的渠道插件与技能**
 
@@ -45,12 +45,12 @@ OpenClaw 的 Bitrix24 渠道插件与配套技能：在 Bitrix24 门户自动注
 ```mermaid
 xychart-beta
     title "rsvbitrix/openclaw-bitrix24 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

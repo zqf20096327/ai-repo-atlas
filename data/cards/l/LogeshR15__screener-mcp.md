@@ -1,6 +1,6 @@
 # LogeshR15/screener-mcp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/LogeshR15/screener-mcp) · [官网](https://logeshr15.github.io/screener-mcp/) · 个人维护
 
 **将 Claude 接入印度股票数据的 MCP 服务器，供个人研究**
 
@@ -11,7 +11,7 @@ screener-mcp 是一个 MCP 服务器，将 Claude（Claude Code、Claude Desktop
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ screener-mcp 是一个 MCP 服务器，将 Claude（Claude Code、Claude Desktop
 ```mermaid
 xychart-beta
     title "LogeshR15/screener-mcp 星数(近 12 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-31"]
     y-axis "stars" 29 --> 41
     line [30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 40]
 ```
 
-2026-11-30 30 → 2026-12-29 40（+10）
+2026-12-01 30 → 2026-12-31 40（+10）
 
 
 ---

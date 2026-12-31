@@ -41,6 +41,18 @@
 > L23: **`gecko.cpp`** is a standalone, cross-platform **C++20** neural network inference runtime engineered by **Lofty Te
 > L25: `gecko.cpp` powers **GeckoQL** (our local-first AI SQL workspace) and is built as a reusable C++ library with **zer
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "loftytechlabs-dev/gecko.cpp 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `b841ab9377da` · [字段定义](../../DATASET.md)*

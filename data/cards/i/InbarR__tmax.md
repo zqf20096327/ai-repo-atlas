@@ -1,6 +1,6 @@
 # InbarR/tmax
 
-⭐ 76 · TypeScript · 推送 2026-12-29 · [GitHub](https://github.com/InbarR/tmax) · [官网](https://inbarr.github.io/tmax/) · 个人维护
+⭐ 76 · TypeScript · 推送 2026-12-30 · [GitHub](https://github.com/InbarR/tmax) · [官网](https://inbarr.github.io/tmax/) · 个人维护
 
 **带 AI 会话监控的跨平台多终端平铺式终端应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "InbarR/tmax 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-22", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-22", "2026-12-31"]
     y-axis "stars" 75 --> 78
     line [77, 76, 76]
 ```
 
-2026-12-01 77 → 2026-12-30 76（-1）
+2026-12-02 77 → 2026-12-31 76（-1）
 
 
 ---

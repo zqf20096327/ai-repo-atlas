@@ -1,6 +1,6 @@
 # MPCoreDeveloper/SharpCoreDB
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 47 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/MPCoreDeveloper/SharpCoreDB) · [官网](https://github.com/MPCoreDeveloper/SharpCoreDB) · 个人维护
 
 **.NET 单文件加密 SQL 数据库，含向量检索与 GraphRAG**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MPCoreDeveloper/SharpCoreDB 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-16", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-16", "2026-12-24", "2026-12-31"]
     y-axis "stars" 43 --> 48
     line [44, 45, 46, 47, 47]
 ```
 
-2026-11-30 44 → 2026-12-29 47（+3）
+2026-12-01 44 → 2026-12-31 47（+3）
 
 
 ---

@@ -45,12 +45,12 @@ Go 编写的多租户 agent 运行时（agent harness）：Agent 以 YAML 定义
 ```mermaid
 xychart-beta
     title "richardartoul/swarmd 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-12-01 33 → 2026-12-30 33（+0）
+2026-12-02 33 → 2026-12-31 33（+0）
 
 
 ---

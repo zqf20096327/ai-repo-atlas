@@ -1,6 +1,6 @@
 # Antony-Jia/OpenAnyWork
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-05-06 · [GitHub](https://github.com/Antony-Jia/OpenAnyWork) · [官网](https://openanywork.cn) · 个人维护 · 中文 README
 
 **面向深度 Agent 的桌面工作台：本地工具调用与任务编排**
 
@@ -11,7 +11,7 @@ langchain-ai/openwork 的维护分支，为 Deep Agents 提供桌面工作台，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ langchain-ai/openwork 的维护分支，为 Deep Agents 提供桌面工作台，
 ```mermaid
 xychart-beta
     title "Antony-Jia/OpenAnyWork 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-31 12（+1）
 
 
 ---

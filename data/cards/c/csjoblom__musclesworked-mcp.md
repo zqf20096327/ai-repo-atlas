@@ -1,6 +1,6 @@
 # csjoblom/musclesworked-mcp
 
-⭐ 13 · TypeScript · MIT · 推送 2026-02-17 · [GitHub](https://github.com/csjoblom/musclesworked-mcp) · [官网](https://musclesworked.com) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-02-17 · [GitHub](https://github.com/csjoblom/musclesworked-mcp) · [官网](https://musclesworked.com) · 个人维护
 
 **连接 MCP 客户端查询 856 种动作肌肉映射数据的 MCP server**
 
@@ -40,6 +40,18 @@ musclesworked.com 动作-肌肉映射 API 的 MCP server 封装：接入 Claude 
 > L3: MCP server for the musclesworked.com exercise-to-muscle mapping API.
 > L5: Connects Claude Desktop, Claude Code, Cursor, and other MCP clients to 856 exercises and 65 muscles with detailed pr
 > L25: claude mcp add musclesworked -- npx -y musclesworked-mcp --api-key mw_live_...
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "csjoblom/musclesworked-mcp 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 12 --> 27
+    line [13, 26]
+```
+
+2026-12-30 13 → 2026-12-31 26（+13）
 
 
 ---

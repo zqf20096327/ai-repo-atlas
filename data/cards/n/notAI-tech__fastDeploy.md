@@ -1,6 +1,6 @@
 # notAI-tech/fastDeploy
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 106 · Python · MIT · 推送 2026-02-10 · [GitHub](https://github.com/notAI-tech/fastDeploy) · 组织维护
 
 **以最少代码将 Python 推理管道部署为微服务的框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "notAI-tech/fastDeploy 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 105 --> 107
     line [106, 106]
 ```
 
-2026-11-30 106 → 2026-12-29 106（+0）
+2026-12-01 106 → 2026-12-31 106（+0）
 
 
 ---

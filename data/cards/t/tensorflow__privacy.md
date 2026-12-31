@@ -1,6 +1,6 @@
 # tensorflow/privacy
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 2,043 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/tensorflow/privacy) · 组织维护
 
 **TensorFlow 差分隐私训练库：DP 优化器与隐私保证分析工具**
 
@@ -11,7 +11,7 @@ TensorFlow Privacy 是 Google 维护的 Python 库，提供差分隐私版 Tenso
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ TensorFlow Privacy 是 Google 维护的 Python 库，提供差分隐私版 Tenso
 ```mermaid
 xychart-beta
     title "tensorflow/privacy 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-17", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-17", "2026-12-21", "2026-12-31"]
     y-axis "stars" 2040 --> 2044
     line [2042, 2043, 2041, 2042, 2043, 2043]
 ```
 
-2026-11-30 2,042 → 2026-12-29 2,043（+1）
+2026-12-01 2,042 → 2026-12-31 2,043（+1）
 
 
 ---

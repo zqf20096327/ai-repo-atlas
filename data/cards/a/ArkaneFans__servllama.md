@@ -1,6 +1,6 @@
 # ArkaneFans/servllama
 
-⭐ 127 · Dart · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ArkaneFans/servllama) · 组织维护 · 中文 README
+⭐ 129 · Dart · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ArkaneFans/servllama) · 组织维护 · 中文 README
 
 **安卓端统一接入本地与云端 LLM 的聊天应用**
 
@@ -46,13 +46,13 @@ ServLlama 是开源 Android AI 应用：在同一应用内支持离线聊天（l
 
 ```mermaid
 xychart-beta
-    title "ArkaneFans/servllama 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-21", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 120 --> 128
-    line [121, 122, 124, 125, 126, 127, 127]
+    title "ArkaneFans/servllama 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-21", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 121 --> 130
+    line [122, 124, 125, 126, 127, 129]
 ```
 
-2026-12-01 121 → 2026-12-30 127（+6）
+2026-12-02 122 → 2026-12-31 129（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # VQLite/VQLite
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 92 · Go · 推送 2026-12-21 · [GitHub](https://github.com/VQLite/VQLite) · 组织维护 · 中文 README
 
 **给开发者的轻量向量相似度搜索引擎，文档级管理向量**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VQLite/VQLite 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-31"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-12-18 92 → 2026-12-29 92（+0）
+2026-12-18 92 → 2026-12-31 92（+0）
 
 
 ---

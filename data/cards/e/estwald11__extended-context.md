@@ -40,6 +40,18 @@
 > L9: `extended-context` is an MCP server that turns an entire project folder into a **tool** for your standard AI agent. 
 > L11: Works on folders of any size. Validated on **50–100 GB of chaotic documents** (PDFs, `.p7m`, drawings, scans, Excel
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "estwald11/extended-context 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a2d0148a1802` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # elastic/eland
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 693 · Python · Apache-2.0 · 推送 2026-06-16 · [GitHub](https://github.com/elastic/eland) · [官网](https://eland.readthedocs.io) · 组织维护
 
 **用 Pandas 兼容 API 操作 Elasticsearch 数据的 Python 客户端与工具包**
 
@@ -11,7 +11,7 @@ Elastic 官方维护的 Python 客户端：以 Pandas 兼容的 DataFrame API �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Elastic 官方维护的 Python 客户端：以 Pandas 兼容的 DataFrame API �
 ```mermaid
 xychart-beta
     title "elastic/eland 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 692 --> 694
     line [693, 693]
 ```
 
-2026-11-30 693 → 2026-12-29 693（+0）
+2026-12-01 693 → 2026-12-31 693（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # sizzlecar/ferrum-infer-rs
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 25 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sizzlecar/ferrum-infer-rs) · [官网](https://ferrum.pandaailabs.com/) · 组织维护 · 中文 README
 
 **单二进制 Rust 推理引擎，服务文本/图像/视频生成**
 
@@ -11,7 +11,7 @@ Ferrum 以单个 Rust 二进制提供 LLM 文本、图像生成/编辑与音视�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Ferrum 以单个 Rust 二进制提供 LLM 文本、图像生成/编辑与音视�
 ```mermaid
 xychart-beta
     title "sizzlecar/ferrum-infer-rs 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 25]
 ```
 
-2026-11-30 22 → 2026-12-29 24（+2）
+2026-12-01 22 → 2026-12-31 25（+3）
 
 
 ---

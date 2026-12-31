@@ -1,6 +1,6 @@
 # BinaryFroggy/Hopet
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 63 · Swift · MIT · 推送 2026-07-27 · [GitHub](https://github.com/BinaryFroggy/Hopet) · 个人维护 · 中文 README
 
 **macOS 桌面 AI 宠物：实时显示 Claude Code / Codex CLI 会话状态**
 
@@ -11,7 +11,7 @@ SwiftUI + AppKit 编写的 macOS 桌面应用，面向使用 Claude Code 与 Cod
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ SwiftUI + AppKit 编写的 macOS 桌面应用，面向使用 Claude Code 与 Cod
 ```mermaid
 xychart-beta
     title "BinaryFroggy/Hopet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-30 63 → 2026-12-29 63（+0）
+2026-12-01 63 → 2026-12-31 63（+0）
 
 
 ---

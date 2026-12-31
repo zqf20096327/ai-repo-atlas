@@ -1,6 +1,6 @@
 # Y-66/AdaptiveRAG
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-02-15 · [GitHub](https://github.com/Y-66/AdaptiveRAG) · 个人维护
 
 **面向开发者的自适应 RAG 查询路由与多智能体问答系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Y-66/AdaptiveRAG 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

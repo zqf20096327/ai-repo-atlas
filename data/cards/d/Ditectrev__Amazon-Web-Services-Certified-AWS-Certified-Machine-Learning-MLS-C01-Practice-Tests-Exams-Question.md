@@ -1,6 +1,6 @@
 # Ditectrev/Amazon-Web-Services-Certified-AWS-Certified-Machine-Learning-MLS-C01-Practice-Tests-Exams-Question
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 86 · 推送 2026-03-20 · [GitHub](https://github.com/Ditectrev/Amazon-Web-Services-Certified-AWS-Certified-Machine-Learning-MLS-C01-Practice-Tests-Exams-Question) · [官网](https://education.ditectrev.com) · 组织维护
 
 **AWS 机器学习认证 MLS-C01 模拟题库（137 题）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ditectrev/Amazon-Web-Services-Certified-AWS-Certified-Machine-Learning-MLS-C01-Practice-Tests-Exams-Question 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 84 --> 87
     line [85, 86, 86]
 ```
 
-2026-11-30 85 → 2026-12-29 86（+1）
+2026-12-01 85 → 2026-12-31 86（+1）
 
 
 ---

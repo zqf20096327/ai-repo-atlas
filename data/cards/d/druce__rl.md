@@ -1,6 +1,6 @@
 # druce/rl
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 110 · Jupyter Notebook · 推送 2026-08-19 · [GitHub](https://github.com/druce/rl) · [官网](https://alphaarchitect.com/2020/02/26/reinforcement-learning-for-trading/) · 个人维护
 
 **强化学习交易教学笔记本集：从DQN到RL交易算法**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "druce/rl 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 109 --> 111
     line [110, 110]
 ```
 
-2026-11-30 110 → 2026-12-29 110（+0）
+2026-12-01 110 → 2026-12-31 110（+0）
 
 
 ---

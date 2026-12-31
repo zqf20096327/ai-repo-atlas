@@ -1,6 +1,6 @@
 # lijingyuan719-maker/link-hub
 
-⭐ 4 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lijingyuan719-maker/link-hub) · 个人维护 · 中文 README
+⭐ 5 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lijingyuan719-maker/link-hub) · 个人维护 · 中文 README
 
 **自部署多设备 AI Agent 中枢与低带宽远程桌面，手机操控多台电脑**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lijingyuan719-maker/link-hub 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-13", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-13 3 → 2026-12-30 4（+1）
+2026-12-13 3 → 2026-12-31 5（+2）
 
 
 ---

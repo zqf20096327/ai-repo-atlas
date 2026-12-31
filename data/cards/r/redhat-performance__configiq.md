@@ -1,6 +1,6 @@
 # redhat-performance/configiq
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/redhat-performance/configiq) · [官网](https://configiq.io) · 组织维护
+⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/redhat-performance/configiq) · [官网](https://configiq.io) · 组织维护
 
 **为工程师与基础设施团队做 LLM 推理容量估算与成本建模的工具**
 
@@ -47,12 +47,12 @@ ConfigIQ 提供 LLM 推理容量估算、GPU 对比与成本建模的 Web 工具
 ```mermaid
 xychart-beta
     title "redhat-performance/configiq 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-12-01 23 → 2026-12-30 24（+1）
+2026-12-02 23 → 2026-12-31 24（+1）
 
 
 ---

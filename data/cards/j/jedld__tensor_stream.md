@@ -1,6 +1,6 @@
 # jedld/tensor_stream
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 502 · Ruby · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jedld/tensor_stream) · 个人维护
 
 **Ruby 开发者的机器学习框架，兼容 TensorFlow API 在 CPU/GPU 上构建训练模型**
 
@@ -11,7 +11,7 @@ TensorStream 是面向 Ruby 的开源机器学习框架，基于与 TensorFlow �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ TensorStream 是面向 Ruby 的开源机器学习框架，基于与 TensorFlow �
 ```mermaid
 xychart-beta
     title "jedld/tensor_stream 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-07", "2026-12-31"]
     y-axis "stars" 501 --> 503
     line [502, 502]
 ```
 
-2026-12-07 502 → 2026-12-29 502（+0）
+2026-12-07 502 → 2026-12-31 502（+0）
 
 
 ---

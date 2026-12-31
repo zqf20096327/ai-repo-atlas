@@ -1,6 +1,6 @@
 # cc1252/ai-remote-debug
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/cc1252/ai-remote-debug) · 个人维护 · 中文 README
 
 **自托管远程诊断基础设施：让 AI 诊断客户 PC 与 Android**
 
@@ -11,7 +11,7 @@ ARD 由三部分组成：自托管 Relay（FastAPI 服务，负责设备注册�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ ARD 由三部分组成：自托管 Relay（FastAPI 服务，负责设备注册�
 ```mermaid
 xychart-beta
     title "cc1252/ai-remote-debug 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

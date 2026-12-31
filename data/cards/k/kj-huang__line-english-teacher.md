@@ -41,6 +41,18 @@
 > L5: 1. transcribe what you said (OpenAI Whisper),
 > L6: 2. correct and improve the sentence (OpenAI chat model),
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kj-huang/line-english-teacher 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-30 20 → 2026-12-31 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c517f0c26ce1` · [字段定义](../../DATASET.md)*

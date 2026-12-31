@@ -1,6 +1,6 @@
 # jengzang/dialects-backend
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · Python · 推送 2026-11-11 · [GitHub](https://github.com/jengzang/dialects-backend) · [官网](https://dialects.yzup.top) · 个人维护 · 中文 README
 
 **汉语方言地理语言学研究后端：提供读音查询、音系分析、声学与聚类 API**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jengzang/dialects-backend 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

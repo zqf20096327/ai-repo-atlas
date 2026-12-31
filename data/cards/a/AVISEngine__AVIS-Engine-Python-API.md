@@ -1,6 +1,6 @@
 # AVISEngine/AVIS-Engine-Python-API
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 23 · Python · 推送 2026-11-26 · [GitHub](https://github.com/AVISEngine/AVIS-Engine-Python-API) · [官网](https://AVISEngine.com) · 组织维护
 
 **自动驾驶仿真软件 AVIS Engine 的 Python 控制与传感器数据接口库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AVISEngine/AVIS-Engine-Python-API 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-04", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-04 23 → 2026-12-29 23（+0）
+2026-12-04 23 → 2026-12-31 23（+0）
 
 
 ---

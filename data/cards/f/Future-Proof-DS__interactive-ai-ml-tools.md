@@ -1,6 +1,6 @@
 # Future-Proof-DS/interactive-ai-ml-tools
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 310 · 推送 2026-11-02 · [GitHub](https://github.com/Future-Proof-DS/interactive-ai-ml-tools) · [官网](https://futureproofds.com/tools?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=interactive_tools) · 个人维护
 
 **面向数据科学家的交互式 MLOps/ML 系统设计/agentic 分析学习工具集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Future-Proof-DS/interactive-ai-ml-tools 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-29"]
-    y-axis "stars" 303 --> 309
-    line [304, 305, 306, 307, 308, 308]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-31"]
+    y-axis "stars" 303 --> 311
+    line [304, 305, 306, 307, 308, 310]
 ```
 
-2026-11-30 304 → 2026-12-29 308（+4）
+2026-12-01 304 → 2026-12-31 310（+6）
 
 
 ---

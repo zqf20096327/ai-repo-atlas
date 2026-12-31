@@ -1,6 +1,6 @@
 # shandar/HAL9000
 
-⭐ 16 · Python · MIT · 推送 2026-03-20 · [GitHub](https://github.com/shandar/HAL9000) · [官网](https://affordance.design/hal9000/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-03-20 · [GitHub](https://github.com/shandar/HAL9000) · [官网](https://affordance.design/hal9000/) · 个人维护
 
 **本地多模态 AI agent：看听说思考并操控你的电脑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shandar/HAL9000 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16, 16]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-10", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 12 --> 18
+    line [13, 14, 15, 16, 17]
 ```
 
-2026-12-01 13 → 2026-12-30 16（+3）
+2026-12-02 13 → 2026-12-31 17（+4）
 
 
 ---

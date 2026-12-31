@@ -1,6 +1,6 @@
 # dkedar7/fast_dash
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 130 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dkedar7/fast_dash) · [官网](https://docs.fastdash.app) · 个人维护
 
 **把 Python 函数一键变成交互式 Web 应用的框架**
 
@@ -11,7 +11,7 @@ Fast Dash 通过装饰器读取 Python 函数签名，按类型提示与默认�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Fast Dash 通过装饰器读取 Python 函数签名，按类型提示与默认�
 ```mermaid
 xychart-beta
     title "dkedar7/fast_dash 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 129 --> 131
     line [130, 130]
 ```
 
-2026-11-30 130 → 2026-12-29 130（+0）
+2026-12-01 130 → 2026-12-31 130（+0）
 
 
 ---

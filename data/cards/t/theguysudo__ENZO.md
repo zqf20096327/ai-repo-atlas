@@ -1,6 +1,6 @@
 # theguysudo/ENZO
 
-⭐ 128 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/theguysudo/ENZO) · [官网](https://enzo-hub.duckdns.org) · 个人维护
+⭐ 129 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/theguysudo/ENZO) · [官网](https://enzo-hub.duckdns.org) · 个人维护
 
 **自托管 AI 工作台：用自己的 API key 聊天、建 Agent、做调查**
 
@@ -46,12 +46,12 @@ ENZO 是一个自托管的 AI 工作空间，用户以 BYOK 方式接入自有 p
 ```mermaid
 xychart-beta
     title "theguysudo/ENZO 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 122 --> 129
-    line [123, 124, 126, 127, 126, 127, 128]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-24", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 123 --> 130
+    line [124, 126, 127, 126, 127, 128, 129]
 ```
 
-2026-12-01 123 → 2026-12-30 128（+5）
+2026-12-02 124 → 2026-12-31 129（+5）
 
 
 ---

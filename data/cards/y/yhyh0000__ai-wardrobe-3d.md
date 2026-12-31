@@ -1,6 +1,6 @@
 # yhyh0000/ai-wardrobe-3d
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/yhyh0000/ai-wardrobe-3d) · [官网](https://yhyh0000.github.io/ai-wardrobe-3d/) · 个人维护 · 中文 README
+⭐ 23 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/yhyh0000/ai-wardrobe-3d) · [官网](https://yhyh0000.github.io/ai-wardrobe-3d/) · 个人维护 · 中文 README
 
 **个人 3D 电子衣柜小程序：拍照入库、生成 3D 模型与 AI 试衣**
 
@@ -41,6 +41,18 @@
 > L5: **微信小程序 + Python FastAPI 的轻量级 3D 数字衣帽间**
 > L34: |👗 **自由穿搭台 & AI 试衣**|画布自由拖拽搭配，支持接入 OpenAI 兼容多图生图接口或本地 GPU 节点实现 AI 试衣|
 > L43: |**完整开源版（本地 / Docker）**|个人长期使用或二次开发|拍照自动去背、AI 熨平、1 秒生成 `.glb` 3D 模型、AI 虚拟试衣、SQLite 持久化|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yhyh0000/ai-wardrobe-3d 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
+```
+
+2026-12-30 22 → 2026-12-31 23（+1）
 
 
 ---

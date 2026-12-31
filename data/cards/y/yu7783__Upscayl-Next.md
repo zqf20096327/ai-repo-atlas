@@ -1,6 +1,6 @@
 # yu7783/Upscayl-Next
 
-⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/yu7783/Upscayl-Next) · [官网](https://yu7783.github.io/Upscayl-Next/) · 个人维护
+⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/yu7783/Upscayl-Next) · [官网](https://yu7783.github.io/Upscayl-Next/) · 个人维护
 
 **Windows 本地 AI 图像与视频放大工具，最高 16 倍**
 
@@ -40,6 +40,18 @@
 > L3: **Make images and videos sharper and larger with AI, right on your Windows PC**
 > L42: |🖼 **Images**|Upscale one image or a whole folder, subfolders included, up to 16x. Transparency is preserved|
 > L55: Everything runs on your own PC. Your images are not uploaded.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yu7783/Upscayl-Next 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 35 --> 37
+    line [36, 36]
+```
+
+2026-12-30 36 → 2026-12-31 36（+0）
 
 
 ---

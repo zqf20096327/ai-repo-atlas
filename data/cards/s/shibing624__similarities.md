@@ -1,6 +1,6 @@
 # shibing624/similarities
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 906 · Python · Apache-2.0 · 推送 2026-03-05 · [GitHub](https://github.com/shibing624/similarities) · [官网](https://pypi.org/project/similarities/) · 个人维护 · 中文 README
 
 **文本/图像相似度计算与语义搜索 Python 工具包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shibing624/similarities 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-22", "2026-12-31"]
     y-axis "stars" 905 --> 909
     line [908, 907, 906, 906]
 ```
 
-2026-11-30 908 → 2026-12-29 906（-2）
+2026-12-01 908 → 2026-12-31 906（-2）
 
 
 ---

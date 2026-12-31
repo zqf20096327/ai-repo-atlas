@@ -1,6 +1,6 @@
 # RikyZ90/ShibaClaw
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 87 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/RikyZ90/ShibaClaw) · [官网](https://rikyz90.github.io/ShibaClaw/) · 个人维护 · 中文 README
 
 **自托管个人 AI 助手：内置 WebUI、记忆、工具与自动化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "RikyZ90/ShibaClaw 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-12", "2026-12-29"]
-    y-axis "stars" 82 --> 86
-    line [83, 84, 85, 85]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-12", "2026-12-31"]
+    y-axis "stars" 82 --> 88
+    line [83, 84, 85, 87]
 ```
 
-2026-11-30 83 → 2026-12-29 85（+2）
+2026-12-01 83 → 2026-12-31 87（+4）
 
 
 ---

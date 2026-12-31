@@ -1,6 +1,6 @@
 # alankudakkad17/AutoRAG
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Python · 推送 2026-06-04 · [GitHub](https://github.com/alankudakkad17/AutoRAG) · 个人维护
 
 **汽车行业文档的图+向量混合 RAG 问答系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alankudakkad17/AutoRAG 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-31"]
     y-axis "stars" 13 --> 19
     line [14, 18, 18]
 ```
 
-2026-12-17 14 → 2026-12-29 18（+4）
+2026-12-17 14 → 2026-12-31 18（+4）
 
 
 ---

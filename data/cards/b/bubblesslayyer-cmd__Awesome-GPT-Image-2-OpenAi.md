@@ -1,6 +1,6 @@
 # bubblesslayyer-cmd/Awesome-GPT-Image-2-OpenAi
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 64 · TypeScript · MIT · 推送 2026-04-23 · [GitHub](https://github.com/bubblesslayyer-cmd/Awesome-GPT-Image-2-OpenAi) · 个人维护
 
 **面向 OpenAI GPT Image 2 的提示词合集，覆盖角色/设计/艺术类提示**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "bubblesslayyer-cmd/Awesome-GPT-Image-2-OpenAi 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-15", "2026-12-31"]
     y-axis "stars" 61 --> 65
     line [62, 63, 64, 64]
 ```
 
-2026-11-30 62 → 2026-12-29 64（+2）
+2026-12-01 62 → 2026-12-31 64（+2）
 
 
 ---

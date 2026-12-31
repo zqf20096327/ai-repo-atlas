@@ -1,6 +1,6 @@
 # dlab-berkeley/R-Deep-Learning
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 125 · R · 推送 2026-06-02 · [GitHub](https://github.com/dlab-berkeley/R-Deep-Learning) · [官网](https://dlab-berkeley.github.io/Deep-Learning-in-R/slides.html) · 组织维护
 
 **给 R 用户的深度学习入门工作坊教程（6 小时）**
 
@@ -45,12 +45,12 @@ UC Berkeley D-Lab 出品的六小时 R 深度学习教学材料库：以 TensorF
 ```mermaid
 xychart-beta
     title "dlab-berkeley/R-Deep-Learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 124 --> 126
     line [125, 125]
 ```
 
-2026-11-30 125 → 2026-12-29 125（+0）
+2026-12-01 125 → 2026-12-31 125（+0）
 
 
 ---

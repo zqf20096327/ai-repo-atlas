@@ -1,6 +1,6 @@
 # mindspore-ai/hyper-multicore
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 72 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/mindspore-ai/hyper-multicore) · 组织维护 · 中文 README
 
 **面向昇腾 NPU 开发者的 MoE MegaKernel 编程框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mindspore-ai/hyper-multicore 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-12", "2026-12-14", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 66 --> 72
-    line [67, 68, 69, 70, 71, 71]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-14", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 66 --> 73
+    line [67, 68, 69, 70, 71, 72]
 ```
 
-2026-11-30 67 → 2026-12-29 71（+4）
+2026-12-01 67 → 2026-12-31 72（+5）
 
 
 ---

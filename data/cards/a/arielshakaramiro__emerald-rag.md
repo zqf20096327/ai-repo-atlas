@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "arielshakaramiro/emerald-rag 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    title "arielshakaramiro/emerald-rag 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-28 10 → 2026-12-30 11（+1）
+2026-12-28 10 → 2026-12-31 11（+1）
 
 
 ---

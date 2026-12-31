@@ -1,6 +1,6 @@
 # helios-base/librcsc
 
-⭐ 31 · C++ · LGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/helios-base/librcsc) · 组织维护
+⭐ 31 · C++ · LGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/helios-base/librcsc) · 组织维护
 
 **面向 RoboCup 足球仿真开发仿真球队的基础库**
 
@@ -45,12 +45,12 @@ librcsc 是为 RoboCup 2D 足球仿真开发仿真球队及相关工具的基础
 ```mermaid
 xychart-beta
     title "helios-base/librcsc 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-12-01 31 → 2026-12-30 31（+0）
+2026-12-02 31 → 2026-12-31 31（+0）
 
 
 ---

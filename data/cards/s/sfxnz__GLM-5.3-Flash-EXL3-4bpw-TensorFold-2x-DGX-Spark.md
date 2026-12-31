@@ -1,6 +1,6 @@
 # sfxnz/GLM-5.3-Flash-EXL3-4bpw-TensorFold-2x-DGX-Spark
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sfxnz/GLM-5.3-Flash-EXL3-4bpw-TensorFold-2x-DGX-Spark) · 个人维护
 
 **在双 DGX Spark 上部署 GLM-5.3-Flash EXL3 4bpw 量化模型的运行配置**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sfxnz/GLM-5.3-Flash-EXL3-4bpw-TensorFold-2x-DGX-Spark 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-25 10 → 2026-12-29 10（+0）
+2026-12-25 10 → 2026-12-31 10（+0）
 
 
 ---

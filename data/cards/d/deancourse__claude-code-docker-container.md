@@ -1,6 +1,6 @@
 # deancourse/claude-code-docker-container
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 27 · Shell · MIT · 推送 2026-09-12 · [GitHub](https://github.com/deancourse/claude-code-docker-container) · [官网](https://www.youtube.com/watch?v=BPdyiaC-3Lw) · 个人维护 · 中文 README
 
 **在 Docker 容器中隔离执行 Claude Code 并以防火墙白名单限制其对外连线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "deancourse/claude-code-docker-container 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 27（+0）
 
 
 ---

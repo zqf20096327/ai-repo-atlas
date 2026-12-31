@@ -1,10 +1,10 @@
 # walidboulanouar/freefall
 
-⭐ 46,966 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/walidboulanouar/freefall) · [官网](freefall.run) · 个人维护
+⭐ 47,679 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/walidboulanouar/freefall) · [官网](freefall.run) · 个人维护
 
-**macOS/Win/Linux 语音+屏幕桌面 Agent，兼容任意模型**
+**macOS/Win/Linux 语音+屏幕 agent：说话即操作电脑，接入任意模型**
 
-开源的语音与屏幕 Agent：将屏幕流与语音流输入规划模型，逐行生成操作命令并经安全门控后在本机执行，快速决策模型处理即时判断以减少大模型负担；Esc 两次停止，触碰鼠标键盘即暂停。支持 OpenAI、Anthropic、Google Gemini、OpenRouter 或本地模型，也可选 Demo 无密钥模式。提供 macOS DMG/一行安装脚本、Windows MSI 与 Linux AppImage（后两者为预览版），安装时可校验 SHA256SUMS 与 SBOM。
+Freefall 是面向 Mac、Windows、Linux 的语音与屏幕 agent（Win/Linux 为预览版）：流式传输屏幕画面与语音，在用户仍在说话时开始行动，快速决策模型处理即时判断，大模型只负责规划；每条命令经过安全门控再执行，Esc 两次或触碰鼠标键盘即暂停。支持 OpenAI、Anthropic、Gemini、OpenRouter、本地模型或免 key 的 Demo 模式。macOS 需 14+ 且仅支持 Apple silicon；应用未签名，需手动放行或使用带 SHA256 校验的一行安装器。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 屏幕+语音输入的桌面操作 Agent，边说话边执行
-- 支持 OpenAI/Anthropic/Gemini/OpenRouter/本地模型（Ollama）与无密钥 Demo 模式
-- 双层模型机制：大模型规划、快速决策模型回答即时判断
-- 发布文件附带 SHA256SUMS、SBOM 与签名构建证明
+- 语音驱动屏幕操作，边说边执行，Esc 两次随时停止
+- 双模型架构：快决策模型处理即时判断，大模型只做规划
+- 支持云模型、本地模型与免 key 离线 Demo 模式
+- 发布产物带 SHA256SUMS、SBOM 与构建来源证明
 
 ## 适用场景
 
-- 语音指挥电脑完成打开应用、点击界面等操作
-- 接入本地 Ollama 模型在离线环境试用桌面 Agent
-- 用 CLI 的 dry run 模式无密钥体验屏幕规划流程
+- 在任意应用中用语音下达指令让 agent 代为操作
+- 通过菜单栏输入文本让 agent 自动完成任务
+- 纯本地模型环境下在 Mac 上运行屏幕 agent
 
 ## 场景标签
 
@@ -37,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L11:  The #1 open-source alternative to OpenAI Skydive. Talk, it clicks.
 > L15: Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any 
+> L87: The app starts its own brain. Before you pick anything, **See it work first** on the first page runs "scroll down" 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "walidboulanouar/freefall 星数(近 14 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 51504
-    line [1577, 10540, 24865, 29952, 33274, 35725, 38434, 40056, 41480, 42601, 43557, 44306, 45261, 46966]
+    title "walidboulanouar/freefall 星数(近 15 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 52289
+    line [1577, 10540, 24865, 29952, 33274, 35725, 38434, 40056, 41480, 42601, 43557, 44306, 45261, 46966, 47679]
 ```
 
-2026-12-16 1,577 → 2026-12-30 46,966（+45,389）
+2026-12-16 1,577 → 2026-12-31 47,679（+46,102）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `fb0d30b4d4e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `929a533d252d` · [字段定义](../../DATASET.md)*

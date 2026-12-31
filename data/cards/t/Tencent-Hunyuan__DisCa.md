@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/DisCa
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 26 · Python · 推送 2026-04-15 · [GitHub](https://github.com/Tencent-Hunyuan/DisCa) · 组织维护 · 中文 README
 
 **给视频扩散模型研究者的推理加速方法：可蒸馏兼容的可学习特征缓存**
 
@@ -45,12 +45,12 @@ CVPR 2026 论文 DisCa 的官方代码，由上海交大 EPIC Lab 与腾讯混�
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/DisCa 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

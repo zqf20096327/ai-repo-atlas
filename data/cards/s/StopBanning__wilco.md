@@ -1,6 +1,6 @@
 # StopBanning/wilco
 
-⭐ 3 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/StopBanning/wilco) · 个人维护
+⭐ 7 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/StopBanning/wilco) · 个人维护
 
 **无法用鼠标键盘者用语音操控 Mac 的辅助工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "StopBanning/wilco 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-27", "2026-12-31"]
+    y-axis "stars" 2 --> 8
+    line [3, 7]
 ```
 
-2026-12-27 3 → 2026-12-30 3（+0）
+2026-12-27 3 → 2026-12-31 7（+4）
 
 
 ---

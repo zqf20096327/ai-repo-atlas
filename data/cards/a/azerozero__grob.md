@@ -1,6 +1,6 @@
 # azerozero/grob
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/azerozero/grob) · 组织维护
 
 **面向编码代理的 LLM 代理网关：DLP 脱敏、多供应商故障转移与合规审计**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "azerozero/grob 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-31"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-30 25 → 2026-12-29 26（+1）
+2026-12-01 25 → 2026-12-31 26（+1）
 
 
 ---

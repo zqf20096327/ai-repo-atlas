@@ -1,6 +1,6 @@
 # oneapi-src/oneAPI-samples
 
-⭐ 1,174 · C++ · MIT · 推送 2026-12-01 · [GitHub](https://github.com/oneapi-src/oneAPI-samples) · [官网](https://oneapi-src.github.io/oneAPI-samples/) · 组织维护
+⭐ 1,173 · C++ · MIT · 推送 2026-12-01 · [GitHub](https://github.com/oneapi-src/oneAPI-samples) · [官网](https://oneapi-src.github.io/oneAPI-samples/) · 组织维护
 
 **Intel oneAPI 工具链官方代码示例集合，覆盖 CPU/GPU/FPGA**
 
@@ -46,12 +46,12 @@ Intel 官方维护的 oneAPI Toolkits 示例仓库：按 DirectProgramming（C++
 ```mermaid
 xychart-beta
     title "oneapi-src/oneAPI-samples 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-25", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-25", "2026-12-27", "2026-12-31"]
     y-axis "stars" 1171 --> 1176
-    line [1172, 1173, 1172, 1173, 1174, 1175, 1174, 1174]
+    line [1172, 1173, 1172, 1173, 1174, 1175, 1174, 1173]
 ```
 
-2026-12-01 1,172 → 2026-12-30 1,174（+2）
+2026-12-02 1,172 → 2026-12-31 1,173（+1）
 
 
 ---

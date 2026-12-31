@@ -1,6 +1,6 @@
 # zyycn/codex-proxy-rs
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 1,783 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/zyycn/codex-proxy-rs) · [官网](https://codex-proxy-rs.ainz.cc) · 个人维护 · 中文 README
 
 **给多账号 Codex/Claude Code/Grok/Antigravity 用户的自托管代理网关**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zyycn/codex-proxy-rs 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 1688 --> 1755
-    line [1693, 1715, 1728, 1739, 1750, 1750]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 1684 --> 1792
+    line [1693, 1715, 1728, 1739, 1750, 1783]
 ```
 
-2026-12-24 1,693 → 2026-12-29 1,750（+57）
+2026-12-24 1,693 → 2026-12-31 1,783（+90）
 
 
 ---

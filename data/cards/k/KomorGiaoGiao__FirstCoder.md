@@ -1,6 +1,6 @@
 # KomorGiaoGiao/FirstCoder
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 249 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/KomorGiaoGiao/FirstCoder) · [官网](https://komorgiaogiao.github.io/FirstCoder/) · 个人维护 · 中文 README
 
 **可读源码的本地 Python 编码 Agent，供学习与日常使用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KomorGiaoGiao/FirstCoder 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-21", "2026-12-31"]
     y-axis "stars" 244 --> 250
     line [245, 246, 247, 248, 249, 248, 249, 249]
 ```
 
-2026-11-30 245 → 2026-12-29 249（+4）
+2026-12-01 245 → 2026-12-31 249（+4）
 
 
 ---

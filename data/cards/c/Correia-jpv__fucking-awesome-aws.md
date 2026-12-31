@@ -1,6 +1,6 @@
 # Correia-jpv/fucking-awesome-aws
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/Correia-jpv/fucking-awesome-aws) · 个人维护
 
 **AWS 开发者的资源清单：收录库、SDK、指南与博客**
 
@@ -11,7 +11,7 @@ AWS 资源聚合清单，收录开源库、各语言 SDK 与示例、命令行�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ AWS 资源聚合清单，收录开源库、各语言 SDK 与示例、命令行�
 ```mermaid
 xychart-beta
     title "Correia-jpv/fucking-awesome-aws 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

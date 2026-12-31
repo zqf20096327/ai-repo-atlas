@@ -1,6 +1,6 @@
 # MunzirH/Applications-of-Physics-Informed-Machine-Learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · 推送 2026-04-29 · [GitHub](https://github.com/MunzirH/Applications-of-Physics-Informed-Machine-Learning) · 个人维护
 
 **SINDy 稀疏识别非线性动力学方程的 Python 实现：从数据恢复控制方程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MunzirH/Applications-of-Physics-Informed-Machine-Learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L14: drive **CapCut desktop** projects on **macOS and Windows**. It is AI video editing automation for CapCut: the AI bu
 > L51: - **macOS:** `capcut_ui.py` + `CapCutHelper.app` (Accessibility).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sonpham8840-dot/capcut-mcp 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `98cf2d3de1d0` · [字段定义](../../DATASET.md)*

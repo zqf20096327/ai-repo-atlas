@@ -1,6 +1,6 @@
 # Rustam-Z/machine-learning-and-ai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 42 · Jupyter Notebook · 推送 2026-02-18 · [GitHub](https://github.com/Rustam-Z/machine-learning-and-ai) · 个人维护
 
 **机器学习/深度学习/Agentic AI 学习路线资源清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rustam-Z/machine-learning-and-ai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 42（+0）
 
 
 ---

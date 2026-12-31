@@ -1,6 +1,6 @@
 # khang99kl/garak
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/khang99kl/garak) · [官网](https://khang99kl.github.io/garak/) · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/khang99kl/garak) · [官网](https://khang99kl.github.io/garak/) · 个人维护
 
 **对 LLM 应用做漏洞探测的安全扫描工具**
 
@@ -45,12 +45,12 @@ garak 是一个 LLM 漏洞扫描器，内置 190+ 探针，针对模型端点运
 ```mermaid
 xychart-beta
     title "khang99kl/garak 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-28", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-12-28 11 → 2026-12-30 11（+0）
+2026-12-28 11 → 2026-12-31 10（-1）
 
 
 ---

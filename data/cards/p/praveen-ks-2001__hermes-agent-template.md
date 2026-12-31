@@ -1,6 +1,6 @@
 # praveen-ks-2001/hermes-agent-template
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 332 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/praveen-ks-2001/hermes-agent-template) · [官网](https://railway.com/deploy/hermes-agent-ai?referralCode=QXdhdr) · 个人维护
 
 **在 Railway 一键部署 Hermes Agent 的管理面板模板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "praveen-ks-2001/hermes-agent-template 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 327 --> 332
-    line [328, 329, 330, 331, 331]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 327 --> 333
+    line [328, 329, 330, 331, 332]
 ```
 
-2026-11-30 328 → 2026-12-29 331（+3）
+2026-12-01 328 → 2026-12-31 332（+4）
 
 
 ---

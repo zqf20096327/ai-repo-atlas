@@ -1,6 +1,6 @@
 # guoliang1114-boop/AriaAI
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 41 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/guoliang1114-boop/AriaAI) · [官网](https://aria.d2cgo.co/) · 个人维护 · 中文 README
 
 **面向专业知识工作的开源 Agentic 工作区，含项目/客户记忆与技能工作流**
 
@@ -11,7 +11,7 @@ AriaAI 是开源的 AI-native 工作区，面向专业团队的知识工作：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ AriaAI 是开源的 AI-native 工作区，面向专业团队的知识工作：�
 ```mermaid
 xychart-beta
     title "guoliang1114-boop/AriaAI 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

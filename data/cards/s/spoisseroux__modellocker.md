@@ -1,6 +1,6 @@
 # spoisseroux/modellocker
 
-⭐ 3 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/spoisseroux/modellocker) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/spoisseroux/modellocker) · 个人维护
 
 **自托管开放权重模型管理与归档服务器，供局域网各机拉取**
 
@@ -41,6 +41,18 @@
 > L15: ModelLocker is a self-hosted model manager, server and archive for open-weight AI models, running as one container
 > L16: on your NAS or server. Download a model once and every machine on your network loads it from there: Ollama,
 > L17: llama.cpp, LM Studio, ComfyUI, Hugging Face tools, OpenAI-compatible harnesses and agents over MCP.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "spoisseroux/modellocker 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

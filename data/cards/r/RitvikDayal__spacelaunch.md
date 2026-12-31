@@ -1,6 +1,6 @@
 # RitvikDayal/spacelaunch
 
-⭐ 7 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/RitvikDayal/spacelaunch) · [官网](https://ritvikdayal.github.io/spacelaunch/) · 个人维护
+⭐ 7 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/RitvikDayal/spacelaunch) · [官网](https://ritvikdayal.github.io/spacelaunch/) · 个人维护
 
 **语音控制电脑与 AI 会话的开源桌面代理**
 
@@ -40,6 +40,18 @@
 > L3: An open source AI agent for your computer, and a free alternative to OpenAI Skydive.
 > L7: SpaceLaunch works in your apps, keeps track of your AI sessions and repeats what you teach it.
 > L43: Use the plan you already pay for, your own key, or a local AI model with Ollama, llama.cpp or LM Studio. Connect yo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RitvikDayal/spacelaunch 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-30 7 → 2026-12-31 7（+0）
 
 
 ---

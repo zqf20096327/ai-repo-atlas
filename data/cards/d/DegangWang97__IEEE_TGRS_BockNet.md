@@ -1,6 +1,6 @@
 # DegangWang97/IEEE_TGRS_BockNet
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Python · GPL-2.0 · 推送 2026-07-14 · [GitHub](https://github.com/DegangWang97/IEEE_TGRS_BockNet) · [官网](https://ieeexplore.ieee.org/abstract/document/10330742) · 个人维护
 
 **高光谱异常检测研究代码：带保护窗的自监督盲块重建网络**
 
@@ -11,7 +11,7 @@ IEEE TGRS 2023 论文 BockNet 的官方 PyTorch 实现，面向遥感与计算�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ IEEE TGRS 2023 论文 BockNet 的官方 PyTorch 实现，面向遥感与计算�
 ```mermaid
 xychart-beta
     title "DegangWang97/IEEE_TGRS_BockNet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

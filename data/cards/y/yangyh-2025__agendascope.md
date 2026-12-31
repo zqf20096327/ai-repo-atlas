@@ -1,6 +1,6 @@
 # yangyh-2025/agendascope
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-08-05 · [GitHub](https://github.com/yangyh-2025/agendascope) · [官网](https://www.wordread.cn) · 个人维护 · 中文 README
+⭐ 18 · Python · NOASSERTION · 推送 2026-08-05 · [GitHub](https://github.com/yangyh-2025/agendascope) · [官网](https://www.wordread.cn) · 个人维护 · 中文 README
 
 **面向国际关系研究的全球媒体议程设置监控平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yangyh-2025/agendascope 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-12-01 17 → 2026-12-30 17（+0）
+2026-12-02 17 → 2026-12-31 18（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # XUANTIE-RV/csi-nn2
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 105 · C · Apache-2.0 · 推送 2026-02-10 · [GitHub](https://github.com/XUANTIE-RV/csi-nn2) · 组织维护 · 中文 README
 
 **面向玄铁 RISC-V CPU 的神经网络算子库，供端侧推理部署**
 
@@ -11,7 +11,7 @@ SHL（csi-nn2）是玄铁提供的异构计算库，为玄铁 CPU 平台实现 C
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ SHL（csi-nn2）是玄铁提供的异构计算库，为玄铁 CPU 平台实现 C
 ```mermaid
 xychart-beta
     title "XUANTIE-RV/csi-nn2 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 104 --> 106
     line [105, 105]
 ```
 
-2026-11-30 105 → 2026-12-29 105（+0）
+2026-12-01 105 → 2026-12-31 105（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # sernote/kv-handbook
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sernote/kv-handbook) · [官网](https://kvhandbook.tech) · 个人维护
+⭐ 23 · MDX · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sernote/kv-handbook) · [官网](https://kvhandbook.tech) · 个人维护
 
 **面向工程师的 LLM 前缀与 KV 缓存交互式手册**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sernote/kv-handbook 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    title "sernote/kv-handbook 星数(近 5 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 12 --> 24
-    line [13, 20, 21, 23]
+    line [13, 20, 21, 23, 23]
 ```
 
-2026-12-26 13 → 2026-12-30 23（+10）
+2026-12-26 13 → 2026-12-31 23（+10）
 
 
 ---

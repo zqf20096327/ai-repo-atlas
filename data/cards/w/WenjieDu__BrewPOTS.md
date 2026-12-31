@@ -1,6 +1,6 @@
 # WenjieDu/BrewPOTS
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 128 · Jupyter Notebook · BSD-3-Clause · 推送 2026-08-25 · [GitHub](https://github.com/WenjieDu/BrewPOTS) · [官网](https://pypots.com) · 个人维护
 
 **PyPOTS 的使用教程集：部分观测时间序列数据挖掘上手指南**
 
@@ -11,7 +11,7 @@ PyPOTS 库的配套教程仓库，以'咖啡豆（POTS 数据）用咖啡壶（P
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ PyPOTS 库的配套教程仓库，以'咖啡豆（POTS 数据）用咖啡壶（P
 ```mermaid
 xychart-beta
     title "WenjieDu/BrewPOTS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 127 --> 129
     line [128, 128]
 ```
 
-2026-11-30 128 → 2026-12-29 128（+0）
+2026-12-01 128 → 2026-12-31 128（+0）
 
 
 ---

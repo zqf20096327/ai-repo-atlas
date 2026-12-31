@@ -39,6 +39,18 @@
 > L18: 中文 Claude Code / Codex / Cursor skills 合集 — claude skills 中文 工具。中文优先的 skills 合集；兼容 Claude Code / Codex / Cursor；SKI
 > L22: - SKILL.md 标准格式
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "khang99kl/claude-skills-zh 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 333 --> 335
+    line [334, 334]
+```
+
+2026-12-30 334 → 2026-12-31 334（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a41eb4a3e0d0` · [字段定义](../../DATASET.md)*

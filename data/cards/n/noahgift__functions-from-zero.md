@@ -1,6 +1,6 @@
 # noahgift/functions-from-zero
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 22 · Jupyter Notebook · MIT · 推送 2026-12-29 · [GitHub](https://github.com/noahgift/functions-from-zero) · [官网](https://www.coursera.org/learn/ai-debugging?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=functions-from-zero) · 个人维护
 
 **面向学习者的 Python 微服务构建与测试培训教程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "noahgift/functions-from-zero 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

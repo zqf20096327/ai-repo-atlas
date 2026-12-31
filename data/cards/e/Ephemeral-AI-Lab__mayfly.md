@@ -1,6 +1,6 @@
 # Ephemeral-AI-Lab/mayfly
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 25 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Ephemeral-AI-Lab/mayfly) · [官网](https://may-fly.dev) · 组织维护 · 中文 README
 
 **为 DeepSeek Harness 提供独立终端 TUI 前端**
 
@@ -11,7 +11,7 @@ Mayfly 是面向 DeepSeek Harness（dsh）的独立终端前端，以双进程�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Mayfly 是面向 DeepSeek Harness（dsh）的独立终端前端，以双进程�
 ```mermaid
 xychart-beta
     title "Ephemeral-AI-Lab/mayfly 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-30 24 → 2026-12-29 25（+1）
+2026-12-01 24 → 2026-12-31 25（+1）
 
 
 ---

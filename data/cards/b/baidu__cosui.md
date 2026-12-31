@@ -1,6 +1,6 @@
 # baidu/cosui
 
-⭐ 108 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/baidu/cosui) · [官网](https://baidu.github.io/cosui/) · 组织维护 · 中文 README
+⭐ 108 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/baidu/cosui) · [官网](https://baidu.github.io/cosui/) · 组织维护 · 中文 README
 
 **面向大模型应用的前端 UI 方案：协议+渲染 SDK+组件库**
 
@@ -46,12 +46,12 @@ COSUI 是一套前端 UI 解决方案，包含数据驱动渲染的 UI 协议（
 ```mermaid
 xychart-beta
     title "baidu/cosui 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-31"]
     y-axis "stars" 103 --> 109
     line [104, 107, 108, 108]
 ```
 
-2026-12-01 104 → 2026-12-30 108（+4）
+2026-12-02 104 → 2026-12-31 108（+4）
 
 
 ---

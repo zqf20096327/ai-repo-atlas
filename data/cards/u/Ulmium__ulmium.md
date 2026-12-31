@@ -1,6 +1,6 @@
 # Ulmium/ulmium
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Ulmium/ulmium) · [官网](https://pypi.org/project/ulmium/) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Ulmium/ulmium) · [官网](https://pypi.org/project/ulmium/) · 个人维护
 
 **面向开发者的 Apple 芯片本地 LLM 推理引擎**
 
@@ -41,6 +41,18 @@
 > L8: Ulmium runs language models on your Mac and serves many requests at once, as vLLM and SGLang
 > L11: videos. Everything from the matrix kernels to the scheduler is written for Apple GPUs, without
 > L84: The server speaks the OpenAI API at `/v1/chat/completions`, `/v1/completions` and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ulmium/ulmium 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-30 5 → 2026-12-31 7（+2）
 
 
 ---

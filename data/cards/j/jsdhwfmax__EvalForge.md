@@ -1,6 +1,6 @@
 # jsdhwfmax/EvalForge
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 172 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/jsdhwfmax/EvalForge) · 个人维护
 
 **RAG 应用发布前的离线评估证据与质量门禁工具**
 
@@ -11,7 +11,7 @@ EvalForge 把 AI 评估结果转换为可审查的发布证据：导入 promptfo
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ EvalForge 把 AI 评估结果转换为可审查的发布证据：导入 promptfo
 ```mermaid
 xychart-beta
     title "jsdhwfmax/EvalForge 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 170 --> 195
     line [193, 181, 172, 172]
 ```
 
-2026-11-30 193 → 2026-12-29 172（-21）
+2026-12-01 193 → 2026-12-31 172（-21）
 
 
 ---

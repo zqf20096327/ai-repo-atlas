@@ -1,6 +1,6 @@
 # Hilbert-beinghappy/seektty
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 182 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Hilbert-beinghappy/seektty) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 的 Claude Code 风格终端工作区界面**
 
@@ -11,7 +11,7 @@ SeekTTY 是面向 DeepSeek Harness（dsh）的终端界面插件：在一个终�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ SeekTTY 是面向 DeepSeek Harness（dsh）的终端界面插件：在一个终�
 ```mermaid
 xychart-beta
     title "Hilbert-beinghappy/seektty 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-25", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-25", "2026-12-28", "2026-12-31"]
     y-axis "stars" 180 --> 193
     line [192, 182, 181, 182, 182]
 ```
 
-2026-11-30 192 → 2026-12-29 182（-10）
+2026-12-01 192 → 2026-12-31 182（-10）
 
 
 ---

@@ -1,6 +1,6 @@
 # AstroQore/cursor2api
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-09-03 · [GitHub](https://github.com/AstroQore/cursor2api) · 组织维护 · 中文 README
 
 **把 Cursor 订阅转换为 OpenAI 兼容 API 的协议网关**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AstroQore/cursor2api 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

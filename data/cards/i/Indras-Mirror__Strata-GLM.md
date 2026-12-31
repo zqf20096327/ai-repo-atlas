@@ -1,6 +1,6 @@
 # Indras-Mirror/Strata-GLM
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · C++ · MIT · 推送 2026-10-10 · [GitHub](https://github.com/Indras-Mirror/Strata-GLM) · 个人维护
 
 **消费级硬件上运行 GLM-5.3-Flash 320B MoE 的推理引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Indras-Mirror/Strata-GLM 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-12-06", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-11-20", "2026-12-06", "2026-12-15", "2026-12-31"]
     y-axis "stars" 7 --> 12
     line [8, 10, 11, 11]
 ```
 
-2026-11-19 8 → 2026-12-29 11（+3）
+2026-11-20 8 → 2026-12-31 11（+3）
 
 
 ---

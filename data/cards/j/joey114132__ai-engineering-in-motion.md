@@ -1,6 +1,6 @@
 # joey114132/ai-engineering-in-motion
 
-⭐ 3 · Python · CC-BY-4.0 · 推送 2026-12-28 · [GitHub](https://github.com/joey114132/ai-engineering-in-motion) · [官网](https://ai-engineering-in-motion.robotics-site.workers.dev) · 个人维护
+⭐ 3 · Python · CC-BY-4.0 · 推送 2026-12-30 · [GitHub](https://github.com/joey114132/ai-engineering-in-motion) · [官网](https://ai-engineering-in-motion.robotics-site.workers.dev) · 个人维护
 
 **面向 Python 初学者的免费 AI 工程课程（56 课，英韩双语）**
 
@@ -40,6 +40,18 @@
 > L10: A free course for people who can read a little Python and want to learn how AI systems are built, from the maths be
 > L59: |Phase|#|Lesson|
 > L120: The stages/ folder holds the longer reference guide behind the lessons: 18 stages and 123 topics, each with an exe
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "joey114132/ai-engineering-in-motion 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # merantix-momentum/acip
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-02-11 · [GitHub](https://github.com/merantix-momentum/acip) · [官网](https://arxiv.org/abs/2502.01717) · 组织维护
 
 **LLM 迭代剪枝压缩算法 ACIP 的官方实现**
 
@@ -11,7 +11,7 @@ Merantix Momentum 开发的 ACIP（Adaptive Compression by Iterative Pruning）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Merantix Momentum 开发的 ACIP（Adaptive Compression by Iterative Pruning）�
 ```mermaid
 xychart-beta
     title "merantix-momentum/acip 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

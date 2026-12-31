@@ -1,6 +1,6 @@
 # puremachinery/carapace
 
-⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/puremachinery/carapace) · [官网](https://getcara.io/) · 组织维护
+⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/puremachinery/carapace) · [官网](https://getcara.io/) · 组织维护
 
 **本地优先的个人 AI 助手，注重安全，多渠道多模型接入**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "puremachinery/carapace 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-22", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-22", "2026-12-28", "2026-12-31"]
     y-axis "stars" 49 --> 54
     line [50, 51, 52, 53, 53]
 ```
 
-2026-12-01 50 → 2026-12-30 53（+3）
+2026-12-02 50 → 2026-12-31 53（+3）
 
 
 ---

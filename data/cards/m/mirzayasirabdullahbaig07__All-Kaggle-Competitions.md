@@ -1,6 +1,6 @@
 # mirzayasirabdullahbaig07/All-Kaggle-Competitions
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 42 · 推送 2026-08-01 · [GitHub](https://github.com/mirzayasirabdullahbaig07/All-Kaggle-Competitions) · [官网](https://www.kaggle.com/myab07/competitions) · 个人维护
 
 **个人 Kaggle 竞赛作品集：汇总参赛记录与排名**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mirzayasirabdullahbaig07/All-Kaggle-Competitions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 42（+0）
 
 
 ---

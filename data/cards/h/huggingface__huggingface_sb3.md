@@ -1,6 +1,6 @@
 # huggingface/huggingface_sb3
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 100 · Jupyter Notebook · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/huggingface_sb3) · 组织维护
 
 **为 Stable-Baselines3 提供 Hub 模型上传下载的辅助库**
 
@@ -45,12 +45,12 @@ Hugging Face 官方维护的 Stable-Baselines3 扩展库：从 Hub 下载训练�
 ```mermaid
 xychart-beta
     title "huggingface/huggingface_sb3 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-18", "2026-12-31"]
     y-axis "stars" 98 --> 101
     line [100, 99, 100, 100]
 ```
 
-2026-11-30 100 → 2026-12-29 100（+0）
+2026-12-01 100 → 2026-12-31 100（+0）
 
 
 ---

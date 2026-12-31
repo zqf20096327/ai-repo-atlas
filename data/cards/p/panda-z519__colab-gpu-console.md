@@ -1,6 +1,6 @@
 # panda-z519/colab-gpu-console
 
-⭐ 5 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/panda-z519/colab-gpu-console) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/panda-z519/colab-gpu-console) · 个人维护 · 中文 README
 
 **调度 Colab GPU 并以 OpenAI 网关统一部署 LLM 的控制台**
 
@@ -40,6 +40,18 @@
 
 > L7: **面向 Google Colab GPU 算力实例的多账号并发调度、按机器独立自检、大语言/生图/生视频多模态异构部署、统一 OpenAI 路由网关、按账号 CU 算力止损保护、双保险保活与全链路可观测网页控制台（v6.4）**
 > L20: - **多账号池编排（1 账号 1 台机器 · 最多 5 账号 = 5 台机器）+ 统一多模态 OpenAI 网关**：每个新增 Google 账号独立隔离 `HOME` 沙箱（会话/keyring/SSH 密钥/独立 GCP P
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "panda-z519/colab-gpu-console 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 11
+    line [5, 10]
+```
+
+2026-12-30 5 → 2026-12-31 10（+5）
 
 
 ---

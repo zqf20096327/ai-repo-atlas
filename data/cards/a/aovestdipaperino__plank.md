@@ -1,6 +1,6 @@
 # aovestdipaperino/plank
 
-⭐ 39 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/aovestdipaperino/plank) · [官网](https://plank-agent.dev) · 个人维护
+⭐ 39 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/aovestdipaperino/plank) · [官网](https://plank-agent.dev) · 个人维护
 
 **面向本地与远程模型的 Rust 终端编码 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aovestdipaperino/plank 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-13", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-13", "2026-12-31"]
     y-axis "stars" 36 --> 40
     line [37, 38, 39, 39]
 ```
 
-2026-12-01 37 → 2026-12-30 39（+2）
+2026-12-02 37 → 2026-12-31 39（+2）
 
 
 ---

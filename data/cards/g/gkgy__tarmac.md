@@ -1,6 +1,6 @@
 # gkgy/tarmac
 
-⭐ 3 · Go · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/gkgy/tarmac) · [官网](https://github.com/gkgy/tarmac) · 个人维护 · 中文 README
+⭐ 3 · Go · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/gkgy/tarmac) · [官网](https://github.com/gkgy/tarmac) · 个人维护 · 中文 README
 
 **为 Apple Silicon Mac 提供本地模型统一内存调度与 OpenAI 兼容网关**
 
@@ -40,6 +40,18 @@
 > L37: 在同一台 Apple Silicon Mac（32 GB / 64 GB / 128 GB 统一内存）上同时运行 Ollama、LM Studio、llama.cpp、oMLX、Splash、Strata、ComfyUI、Whis
 > L40: - **多模态一等接入**：提供 OpenAI 兼容端点（`/v1/chat/completions`、`/v1/responses`、`/v1/images/generations`、`/v1/audio/transcripti
 > L76: - **First-Class Multimodal Gateway**: Serves `/v1/chat/completions` (zero-buffer SSE streaming & tool pass-through)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gkgy/tarmac 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

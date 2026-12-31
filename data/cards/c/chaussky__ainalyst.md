@@ -1,6 +1,6 @@
 # chaussky/ainalyst
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 52 · Python · AGPL-3.0 · 推送 2026-08-31 · [GitHub](https://github.com/chaussky/ainalyst) · 个人维护 · 中文 README
 
 **基于 Claude Code 的 BABOK v3 业务分析 AI 助手平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | — |
+| 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chaussky/ainalyst 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 50 --> 53
     line [51, 52, 52]
 ```
 
-2026-11-30 51 → 2026-12-29 52（+1）
+2026-12-01 51 → 2026-12-31 52（+1）
 
 
 ---

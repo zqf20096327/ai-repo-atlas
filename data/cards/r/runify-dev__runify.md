@@ -1,6 +1,6 @@
 # runify-dev/runify
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 39 · Java · Apache-2.0 · 推送 2026-09-16 · [GitHub](https://github.com/runify-dev/runify) · [官网](https://runify.cn) · 组织维护 · 中文 README
 
 **轻量白盒多智能体平台：可视化编排工作流与知识库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "runify-dev/runify 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 38 --> 42
     line [41, 39, 39]
 ```
 
-2026-11-30 41 → 2026-12-29 39（-2）
+2026-12-01 41 → 2026-12-31 39（-2）
 
 
 ---

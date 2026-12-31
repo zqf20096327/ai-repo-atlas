@@ -1,6 +1,6 @@
 # lllllllama/RigorPilot-Skills
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 472 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/lllllllama/RigorPilot-Skills) · [官网](https://lllllllama.github.io/research-reproduction/) · 个人维护 · 中文 README
 
 **让 agent 按研究仓库 README 复现实验并留存证据的技能集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lllllllama/RigorPilot-Skills 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-24", "2026-12-31"]
     y-axis "stars" 468 --> 494
     line [489, 490, 491, 492, 470, 471, 472, 472]
 ```
 
-2026-11-30 489 → 2026-12-29 472（-17）
+2026-12-01 489 → 2026-12-31 472（-17）
 
 
 ---

@@ -1,6 +1,6 @@
 # mbzuai-oryx/VideoGLaMM
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 107 · Python · 推送 2026-09-05 · [GitHub](https://github.com/mbzuai-oryx/VideoGLaMM) · [官网](https://mbzuai-oryx.github.io/VideoGLaMM/) · 组织维护
 
 **视频像素级视觉定位的大多模态模型（CVPR 2025）**
 
@@ -45,12 +45,12 @@ VideoGLaMM 是面向视频理解的大型多模态模型，响应用户自然语
 ```mermaid
 xychart-beta
     title "mbzuai-oryx/VideoGLaMM 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
     y-axis "stars" 105 --> 108
     line [106, 107, 107]
 ```
 
-2026-11-30 106 → 2026-12-29 107（+1）
+2026-12-01 106 → 2026-12-31 107（+1）
 
 
 ---

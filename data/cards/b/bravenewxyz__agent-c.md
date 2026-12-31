@@ -1,6 +1,6 @@
 # bravenewxyz/agent-c
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 445 · C · 推送 2026-03-05 · [GitHub](https://github.com/bravenewxyz/agent-c) · [官网](https://bravenew.xyz) · 个人维护
 
 **C 语言编写的超轻量 AI Agent，接入 OpenRouter 执行 shell 命令**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bravenewxyz/agent-c 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-13", "2026-12-31"]
     y-axis "stars" 443 --> 446
-    line [444, 445, 444, 444]
+    line [444, 445, 444, 445]
 ```
 
-2026-11-30 444 → 2026-12-29 444（+0）
+2026-12-01 444 → 2026-12-31 445（+1）
 
 
 ---

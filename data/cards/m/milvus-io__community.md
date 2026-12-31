@@ -1,6 +1,6 @@
 # milvus-io/community
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 39 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/milvus-io/community) · [官网](https://milvus-io.github.io/community/) · 组织维护
 
 **Milvus 向量数据库的社区贡献与治理文档仓库**
 
@@ -11,7 +11,7 @@ Milvus 官方社区仓库，存放社区相关文档：说明贡献方式（改�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Milvus 官方社区仓库，存放社区相关文档：说明贡献方式（改�
 ```mermaid
 xychart-beta
     title "milvus-io/community 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 37 --> 40
     line [38, 39, 39]
 ```
 
-2026-11-30 38 → 2026-12-29 39（+1）
+2026-12-01 38 → 2026-12-31 39（+1）
 
 
 ---

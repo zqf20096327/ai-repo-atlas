@@ -1,6 +1,6 @@
 # atomind-ai/mlip-arena
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 111 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-02 · [GitHub](https://github.com/atomind-ai/mlip-arena) · [官网](https://huggingface.co/spaces/atomind/mlip-arena) · 组织维护
 
 **机器学习原子间势（MLIP）的基准评测平台，评估物理合理性**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "atomind-ai/mlip-arena 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
-    y-axis "stars" 108 --> 111
-    line [109, 110, 110]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
+    y-axis "stars" 108 --> 112
+    line [109, 110, 111]
 ```
 
-2026-11-30 109 → 2026-12-29 110（+1）
+2026-12-01 109 → 2026-12-31 111（+2）
 
 
 ---

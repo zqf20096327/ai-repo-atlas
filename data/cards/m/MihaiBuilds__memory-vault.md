@@ -1,6 +1,6 @@
 # MihaiBuilds/memory-vault
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 68 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/MihaiBuilds/memory-vault) · [官网](https://mihaibuilds.com) · 个人维护
 
 **为 AI 应用提供自托管持久记忆库：混合检索+MCP+知识图谱**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | `cpu-ok` | |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MihaiBuilds/memory-vault 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-11-30 68 → 2026-12-29 68（+0）
+2026-12-01 68 → 2026-12-31 68（+0）
 
 
 ---

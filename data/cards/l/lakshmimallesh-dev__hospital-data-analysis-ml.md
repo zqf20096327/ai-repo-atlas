@@ -1,6 +1,6 @@
 # lakshmimallesh-dev/hospital-data-analysis-ml
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Jupyter Notebook · 推送 2026-04-19 · [GitHub](https://github.com/lakshmimallesh-dev/hospital-data-analysis-ml) · 个人维护
 
 **医院患者数据的 EDA 分析与病情严重度预测项目**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lakshmimallesh-dev/hospital-data-analysis-ml 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

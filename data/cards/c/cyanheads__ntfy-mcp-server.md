@@ -1,6 +1,6 @@
 # cyanheads/ntfy-mcp-server
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/cyanheads/ntfy-mcp-server) · [官网](https://www.npmjs.com/package/ntfy-mcp-server) · 个人维护
 
 **让 MCP 客户端发送与管理 ntfy 推送通知的服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cyanheads/ntfy-mcp-server 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-18", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-18", "2026-12-28", "2026-12-31"]
     y-axis "stars" 26 --> 31
     line [27, 28, 29, 30, 30]
 ```
 
-2026-11-30 27 → 2026-12-29 30（+3）
+2026-12-01 27 → 2026-12-31 30（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # whispem/ferrikit
 
-⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/whispem/ferrikit) · 个人维护
+⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/whispem/ferrikit) · 个人维护
 
 **Rust 版 scikit-learn 复刻：为无 Python 环境给出一致结果**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "whispem/ferrikit 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-21", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-21", "2026-12-27", "2026-12-31"]
     y-axis "stars" 2 --> 8
     line [3, 5, 6, 7, 7]
 ```
 
-2026-12-17 3 → 2026-12-30 7（+4）
+2026-12-17 3 → 2026-12-31 7（+4）
 
 
 ---

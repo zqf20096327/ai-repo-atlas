@@ -1,6 +1,6 @@
 # zhanp199/ButtplugLLM
 
-⭐ 10 · Python · BSD-3-Clause · 推送 2026-08-06 · [GitHub](https://github.com/zhanp199/ButtplugLLM) · 个人维护 · 中文 README
+⭐ 11 · Python · BSD-3-Clause · 推送 2026-08-06 · [GitHub](https://github.com/zhanp199/ButtplugLLM) · 个人维护 · 中文 README
 
 **本地 LLM 角色扮演聊天并通过 Buttplug 协议控制亲密硬件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zhanp199/ButtplugLLM 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-30"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-12", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-12 10 → 2026-12-30 10（+0）
+2026-12-12 10 → 2026-12-31 11（+1）
 
 
 ---

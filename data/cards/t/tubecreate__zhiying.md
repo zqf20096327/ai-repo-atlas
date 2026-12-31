@@ -1,6 +1,6 @@
 # tubecreate/zhiying
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 71 · JavaScript · 推送 2026-04-02 · [GitHub](https://github.com/tubecreate/zhiying) · [官网](https://tubecreate.com) · 组织维护 · 中文 README
 
 **开源多智能体协同系统：浏览器控制、工作流编排与 3D 可视化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tubecreate/zhiying 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-11-30 71 → 2026-12-29 71（+0）
+2026-12-01 71 → 2026-12-31 71（+0）
 
 
 ---

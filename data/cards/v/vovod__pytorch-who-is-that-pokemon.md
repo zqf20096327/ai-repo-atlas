@@ -1,6 +1,6 @@
 # vovod/pytorch-who-is-that-pokemon
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vovod/pytorch-who-is-that-pokemon) · 个人维护
 
 **PyTorch 宝可梦第一代 151 类图像分类器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "vovod/pytorch-who-is-that-pokemon 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-24 15 → 2026-12-29 15（+0）
+2026-12-24 15 → 2026-12-31 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # hexart/praise-ai
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 31 · TypeScript · 推送 2026-04-15 · [GitHub](https://github.com/hexart/praise-ai) · [官网](https://hexart.github.io/praise-ai/) · 个人维护 · 中文 README
 
 **情感陪伴 AI 聊天应用：多模式对话与情感分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hexart/praise-ai 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-11-30 30 → 2026-12-29 31（+1）
+2026-12-01 30 → 2026-12-31 31（+1）
 
 
 ---

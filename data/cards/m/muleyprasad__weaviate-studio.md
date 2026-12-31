@@ -1,6 +1,6 @@
 # muleyprasad/weaviate-studio
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/muleyprasad/weaviate-studio) · [官网](https://marketplace.visualstudio.com/items?itemName=prasadmuley.weaviate-studio) · 个人维护
 
 **VS Code 中的 Weaviate 向量库管理与 GraphQL 查询插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "muleyprasad/weaviate-studio 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # mediaworkbench/steuermann-ai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-12-29 · [GitHub](https://github.com/mediaworkbench/steuermann-ai) · 个人维护
 
 **自托管的多智能体 AI 系统运行时，以 profile 配置适配多领域**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mediaworkbench/steuermann-ai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

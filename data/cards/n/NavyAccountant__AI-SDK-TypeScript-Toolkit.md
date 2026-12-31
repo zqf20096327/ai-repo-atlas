@@ -46,13 +46,13 @@ provider-agnostic 的 TypeScript 工具包，提供统一 API 调用 OpenAI、An
 
 ```mermaid
 xychart-beta
-    title "NavyAccountant/AI-SDK-TypeScript-Toolkit 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-30"]
+    title "NavyAccountant/AI-SDK-TypeScript-Toolkit 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-30", "2026-12-31"]
     y-axis "stars" 66 --> 146
-    line [116, 140, 76, 74, 72]
+    line [116, 140, 76, 74, 72, 72]
 ```
 
-2026-12-10 116 → 2026-12-30 72（-44）
+2026-12-10 116 → 2026-12-31 72（-44）
 
 
 ---

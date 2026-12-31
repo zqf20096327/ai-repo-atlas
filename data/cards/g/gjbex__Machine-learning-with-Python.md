@@ -1,6 +1,6 @@
 # gjbex/Machine-learning-with-Python
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-12-21 · [GitHub](https://github.com/gjbex/Machine-learning-with-Python) · [官网](https://gjbex.github.io/Machine-learning-with-Python/) · 个人维护
 
 **Python 机器学习培训课程的教学材料仓库（课件+Notebook+示例）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gjbex/Machine-learning-with-Python 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 20 --> 25
     line [21, 24, 24]
 ```
 
-2026-11-30 21 → 2026-12-29 24（+3）
+2026-12-01 21 → 2026-12-31 24（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # PaddlePaddle/community
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 145 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/PaddlePaddle/community) · 组织维护 · 中文 README
 
 **PaddlePaddle 框架的开源社区治理与贡献入口**
 
@@ -11,7 +11,7 @@ PaddlePaddle 官方社区仓库，汇集社区活动信息、双周贡献者线�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ PaddlePaddle 官方社区仓库，汇集社区活动信息、双周贡献者线�
 ```mermaid
 xychart-beta
     title "PaddlePaddle/community 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 144 --> 146
     line [145, 145]
 ```
 
-2026-11-30 145 → 2026-12-29 145（+0）
+2026-12-01 145 → 2026-12-31 145（+0）
 
 
 ---

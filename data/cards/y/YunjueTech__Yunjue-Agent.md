@@ -1,6 +1,6 @@
 # YunjueTech/Yunjue-Agent
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 545 · Python · Apache-2.0 · 推送 2026-03-06 · [GitHub](https://github.com/YunjueTech/Yunjue-Agent) · [官网](https://www.yunjuetech.com/Yunjue-Agent/) · 组织维护 · 中文 README
 
 **零起点自进化 agent 系统：运行时自主合成与复用工具**
 
@@ -11,7 +11,7 @@ Yunjue Technology 开源的 In-Situ Self-Evolving agent 系统官方实现，面
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Yunjue Technology 开源的 In-Situ Self-Evolving agent 系统官方实现，面
 ```mermaid
 xychart-beta
     title "YunjueTech/Yunjue-Agent 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-12", "2026-12-15", "2026-12-24", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-12", "2026-12-15", "2026-12-24", "2026-12-26", "2026-12-31"]
     y-axis "stars" 544 --> 548
     line [547, 546, 547, 546, 547, 546, 545, 545]
 ```
 
-2026-11-30 547 → 2026-12-29 545（-2）
+2026-12-01 547 → 2026-12-31 545（-2）
 
 
 ---

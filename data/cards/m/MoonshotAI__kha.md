@@ -1,6 +1,6 @@
 # MoonshotAI/kha
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 21 · Go · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/MoonshotAI/kha) · 组织维护 · 中文 README
 
 **Kimi Hosted Agents 云端 Agent 平台的 Go SDK 与 CLI 客户端**
 
@@ -11,7 +11,7 @@ KHA 是 MoonshotAI 官方提供的 Go SDK 与命令行客户端，面向 Kimi Ho
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ KHA 是 MoonshotAI 官方提供的 Go SDK 与命令行客户端，面向 Kimi Ho
 ```mermaid
 xychart-beta
     title "MoonshotAI/kha 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-16", "2026-12-31"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 21]
 ```
 
-2026-11-30 19 → 2026-12-29 21（+2）
+2026-12-01 19 → 2026-12-31 21（+2）
 
 
 ---

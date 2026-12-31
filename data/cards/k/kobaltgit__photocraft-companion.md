@@ -1,6 +1,6 @@
 # kobaltgit/photocraft-companion
 
-⭐ 77 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kobaltgit/photocraft-companion) · [官网](https://kobaltgit.github.io/photocraft-companion/) · 个人维护
+⭐ 77 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kobaltgit/photocraft-companion) · [官网](https://kobaltgit.github.io/photocraft-companion/) · 个人维护
 
 **为 PhotoCraft 图像编辑器提供本地 AI 工具与插件生态的伴侣应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "kobaltgit/photocraft-companion 星数(近 16 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 59 --> 78
-    line [60, 61, 64, 65, 66, 67, 68, 69, 70, 72, 73, 74, 75, 76, 77, 77]
+    title "kobaltgit/photocraft-companion 星数(近 15 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 60 --> 78
+    line [61, 64, 65, 66, 67, 68, 69, 70, 72, 73, 74, 75, 76, 77, 77]
 ```
 
-2026-12-01 60 → 2026-12-30 77（+17）
+2026-12-02 61 → 2026-12-31 77（+16）
 
 
 ---

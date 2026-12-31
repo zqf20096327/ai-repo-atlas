@@ -1,6 +1,6 @@
 # somastllc/dastuur-agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · TypeScript · 推送 2026-02-06 · [GitHub](https://github.com/somastllc/dastuur-agent) · [官网](https://dastuur.omartood.com) · 个人维护
 
 **索马里临时宪法问答助手：用索马里语自然语言查询宪法条文**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "somastllc/dastuur-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

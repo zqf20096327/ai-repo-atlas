@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "liaosiliangCodeLife/harness-mate-plat 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-23", "2026-12-24", "2026-12-30"]
+    title "liaosiliangCodeLife/harness-mate-plat 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31"]
     y-axis "stars" 29 --> 34
-    line [30, 31, 32, 33]
+    line [30, 31, 32, 33, 33]
 ```
 
-2026-12-01 30 → 2026-12-30 33（+3）
+2026-12-02 30 → 2026-12-31 33（+3）
 
 
 ---

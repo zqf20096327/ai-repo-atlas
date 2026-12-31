@@ -1,6 +1,6 @@
 # alex0com/LocalAgentShell
 
-⭐ 3 · Swift · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/alex0com/LocalAgentShell) · 个人维护
+⭐ 4 · Swift · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/alex0com/LocalAgentShell) · 个人维护
 
 **在 iPhone 上本地运行 LLM 并让 agent 在内置 Linux 中执行任务**
 
@@ -41,6 +41,18 @@ iOS 应用，将四件事合并：用 MLX 在手机上运行开放权重模型�
 > L6:  It runs a model on the phone, works in a real 64-bit Linux inside the app (Debian by default),
 > L21: - **A model on the device.** Open-weight models (Qwen3.5, Gemma 4, LFM2.5, …) run on the phone
 > L26: - **A real 64-bit Linux per project.** SwiptermKit
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alex0com/LocalAgentShell 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

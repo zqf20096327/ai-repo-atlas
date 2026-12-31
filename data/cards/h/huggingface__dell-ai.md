@@ -1,6 +1,6 @@
 # huggingface/dell-ai
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/huggingface/dell-ai) · [官网](https://dell.huggingface.co/) · 组织维护
 
 **Dell Enterprise Hub 的 Python SDK 与 CLI：浏览、部署和管理 Dell 硬件上的 AI 模型**
 
@@ -11,7 +11,7 @@ Hugging Face 维护的 Dell Enterprise Hub（DEH）官方 Python SDK 与 CLI：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Hugging Face 维护的 Dell Enterprise Hub（DEH）官方 Python SDK 与 CLI：�
 ```mermaid
 xychart-beta
     title "huggingface/dell-ai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Luo-Yihang/3DEnhancer
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 108 · Python · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/Luo-Yihang/3DEnhancer) · [官网](https://yihangluo.com/projects/3DEnhancer) · 组织维护
 
 **CVPR 2025 多视角扩散模型：增强低质量多视角图像以提升 3D 模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Luo-Yihang/3DEnhancer 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-14", "2026-12-31"]
     y-axis "stars" 105 --> 109
     line [106, 107, 108, 108]
 ```
 
-2026-11-30 106 → 2026-12-29 108（+2）
+2026-12-01 106 → 2026-12-31 108（+2）
 
 
 ---

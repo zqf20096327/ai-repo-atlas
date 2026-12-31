@@ -1,6 +1,6 @@
 # tongriyaotxt/open-mhs
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/tongriyaotxt/open-mhs) · 个人维护
 
 **AI agent 硬件控制的开源标准实现：统一协议操控物理设备**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tongriyaotxt/open-mhs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

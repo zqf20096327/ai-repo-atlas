@@ -1,6 +1,6 @@
 # NannyML/The-Little-Book-of-ML-Metrics
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,014 · Jupyter Notebook · 推送 2026-11-28 · [GitHub](https://github.com/NannyML/The-Little-Book-of-ML-Metrics) · [官网](https://www.nannyml.com/metrics) · 组织维护
 
 **数据科学家桌面速查手册：机器学习指标解析**
 
@@ -45,12 +45,12 @@ NannyML 支持的开源书籍项目，系统讲解机器学习各类指标，覆
 ```mermaid
 xychart-beta
     title "NannyML/The-Little-Book-of-ML-Metrics 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 1013 --> 1015
     line [1014, 1014]
 ```
 
-2026-11-30 1,014 → 2026-12-29 1,014（+0）
+2026-12-01 1,014 → 2026-12-31 1,014（+0）
 
 
 ---

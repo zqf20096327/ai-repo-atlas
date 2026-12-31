@@ -1,6 +1,6 @@
 # NX-AI/xlstm-jax
 
-⭐ 105 · Python · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/NX-AI/xlstm-jax) · [官网](https://xlstm-jax.readthedocs.io/en/latest/) · 组织维护
+⭐ 106 · Python · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/NX-AI/xlstm-jax) · [官网](https://xlstm-jax.readthedocs.io/en/latest/) · 组织维护
 
 **xLSTM 循环神经网络架构的官方 JAX 训练与推理实现**
 
@@ -45,12 +45,12 @@ NX-AI 维护的 xLSTM 模型官方 JAX 代码库，提供在语言建模任务�
 ```mermaid
 xychart-beta
     title "NX-AI/xlstm-jax 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-31"]
     y-axis "stars" 104 --> 107
-    line [106, 105, 105]
+    line [106, 105, 106]
 ```
 
-2026-12-01 106 → 2026-12-30 105（-1）
+2026-12-02 106 → 2026-12-31 106（+0）
 
 
 ---

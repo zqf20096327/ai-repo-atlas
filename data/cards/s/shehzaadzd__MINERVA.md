@@ -1,6 +1,6 @@
 # shehzaadzd/MINERVA
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 322 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/shehzaadzd/MINERVA) · 组织维护
 
 **知识图谱上做强化学习路径推理的问答 agent 代码库**
 
@@ -11,7 +11,7 @@ ICLR 2018 论文《Go for a Walk and Arrive at the Answer》的官方代码与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ICLR 2018 论文《Go for a Walk and Arrive at the Answer》的官方代码与�
 ```mermaid
 xychart-beta
     title "shehzaadzd/MINERVA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 321 --> 323
     line [322, 322]
 ```
 
-2026-11-30 322 → 2026-12-29 322（+0）
+2026-12-01 322 → 2026-12-31 322（+0）
 
 
 ---

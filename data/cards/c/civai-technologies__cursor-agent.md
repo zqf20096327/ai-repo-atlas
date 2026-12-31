@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "civai-technologies/cursor-agent 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-30"]
+    title "civai-technologies/cursor-agent 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
     y-axis "stars" 134 --> 137
-    line [135, 136, 135, 135]
+    line [136, 135, 135]
 ```
 
-2026-12-01 135 → 2026-12-30 135（+0）
+2026-12-02 136 → 2026-12-31 135（-1）
 
 
 ---

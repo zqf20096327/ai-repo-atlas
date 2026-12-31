@@ -1,6 +1,6 @@
 # iammrduncan/awesome-local-ai
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/iammrduncan/awesome-local-ai) · [官网](https://discord.gg/3Qs2uejUf9) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/iammrduncan/awesome-local-ai) · [官网](https://discord.gg/3Qs2uejUf9) · 个人维护
 
 **本地运行 AI 的资源清单：推理引擎、硬件指南与论文**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "iammrduncan/awesome-local-ai 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-06", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 7 --> 12
-    line [8, 9, 10, 11]
+    title "iammrduncan/awesome-local-ai 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 7 --> 13
+    line [8, 9, 10, 11, 12]
 ```
 
-2026-12-04 8 → 2026-12-30 11（+3）
+2026-12-04 8 → 2026-12-31 12（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # davidaparicio/swarm-ollama
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-04-13 · [GitHub](https://github.com/davidaparicio/swarm-ollama) · [官网](https://github.com/openai/swarm) · 个人维护
 
 **给开发者的本地多智能体编排框架，基于 Ollama 离线运行**
 
@@ -11,7 +11,7 @@ OpenAI Swarm 的教育性框架封装，将底层调用替换为 Ollama，实现
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ OpenAI Swarm 的教育性框架封装，将底层调用替换为 Ollama，实现
 ```mermaid
 xychart-beta
     title "davidaparicio/swarm-ollama 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

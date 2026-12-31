@@ -1,6 +1,6 @@
 # antonbabenko/deliberation
 
-⭐ 198 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/antonbabenko/deliberation) · [官网](https://usedeliberation.com/) · 个人维护
+⭐ 199 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/antonbabenko/deliberation) · [官网](https://usedeliberation.com/) · 个人维护
 
 **为编码代理提供跨厂商多模型第二意见与共识仲裁的 MCP 服务器**
 
@@ -45,13 +45,13 @@ Deliberation 是一个 MCP 服务器与 Claude Code 插件：将用户的计划�
 
 ```mermaid
 xychart-beta
-    title "antonbabenko/deliberation 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-21", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 188 --> 199
-    line [189, 190, 191, 192, 193, 196, 197, 198, 198]
+    title "antonbabenko/deliberation 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-21", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 189 --> 200
+    line [190, 191, 192, 193, 196, 197, 198, 199]
 ```
 
-2026-12-01 189 → 2026-12-30 198（+9）
+2026-12-02 190 → 2026-12-31 199（+9）
 
 
 ---

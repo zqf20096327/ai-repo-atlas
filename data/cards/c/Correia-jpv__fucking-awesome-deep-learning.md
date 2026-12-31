@@ -1,6 +1,6 @@
 # Correia-jpv/fucking-awesome-deep-learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · 推送 2026-11-16 · [GitHub](https://github.com/Correia-jpv/fucking-awesome-deep-learning) · 个人维护
 
 **深度学习教程/论文/课程资源清单，供学习者检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Correia-jpv/fucking-awesome-deep-learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # aigem/ComfyUI_KuAi_Power
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 62 · Python · 推送 2026-05-28 · [GitHub](https://github.com/aigem/ComfyUI_KuAi_Power) · [官网](https://www.bilibili.com/video/BV1umCjBqEpt/) · 组织维护 · 中文 README
 
 **ComfyUI 节点扩展：通过 API 调用 Sora2/Veo/Nano Banana 等模型**
 
@@ -46,12 +46,12 @@ ComfyUI 插件，通过 kuai.host API 服务接入 Sora2 与 Veo 视频生成、
 ```mermaid
 xychart-beta
     title "aigem/ComfyUI_KuAi_Power 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-11-30 62 → 2026-12-29 62（+0）
+2026-12-01 62 → 2026-12-31 62（+0）
 
 
 ---

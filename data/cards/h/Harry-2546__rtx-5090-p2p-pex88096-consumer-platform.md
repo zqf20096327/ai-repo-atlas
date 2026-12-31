@@ -1,6 +1,6 @@
 # Harry-2546/rtx-5090-p2p-pex88096-consumer-platform
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 22 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Harry-2546/rtx-5090-p2p-pex88096-consumer-platform) · 个人维护
 
 **消费级主板上 4×RTX 5090 P2P 推理机的完整工程记录**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-24g` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Harry-2546/rtx-5090-p2p-pex88096-consumer-platform 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 9 --> 20
-    line [10, 16, 19, 19]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 9 --> 23
+    line [10, 16, 19, 22]
 ```
 
-2026-12-26 10 → 2026-12-29 19（+9）
+2026-12-26 10 → 2026-12-31 22（+12）
 
 
 ---

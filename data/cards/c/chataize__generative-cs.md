@@ -1,6 +1,6 @@
 # chataize/generative-cs
 
-⭐ 43 · C# · GPL-3.0 · 推送 2026-07-10 · [GitHub](https://github.com/chataize/generative-cs) · [官网](https://www.chataize.com) · 组织维护
+⭐ 42 · C# · GPL-3.0 · 推送 2026-07-10 · [GitHub](https://github.com/chataize/generative-cs) · [官网](https://www.chataize.com) · 组织维护
 
 **.NET 生成式 AI 库：多厂商模型客户端与反射式函数调用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chataize/generative-cs 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 42 --> 44
-    line [43, 43]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 41 --> 44
+    line [43, 42]
 ```
 
-2026-12-01 43 → 2026-12-30 43（+0）
+2026-12-02 43 → 2026-12-31 42（-1）
 
 
 ---

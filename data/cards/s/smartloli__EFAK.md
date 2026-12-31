@@ -1,6 +1,6 @@
 # smartloli/EFAK
 
-⭐ 3,173 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/smartloli/EFAK) · [官网](https://www.kafka-eagle.org/) · 个人维护 · 中文 README
+⭐ 3,172 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/smartloli/EFAK) · [官网](https://www.kafka-eagle.org/) · 个人维护 · 中文 README
 
 **给 Kafka 集群管理员：多集群监控管理平台，AI 助手辅助诊断积压**
 
@@ -46,12 +46,12 @@ EFAK-AI 是开源的 Apache Kafka 监控与管理平台，同一控制台管理�
 ```mermaid
 xychart-beta
     title "smartloli/EFAK 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-24", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 3172 --> 3177
-    line [3176, 3175, 3176, 3175, 3174, 3173, 3173]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-24", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 3171 --> 3177
+    line [3176, 3175, 3176, 3175, 3174, 3173, 3172]
 ```
 
-2026-12-01 3,176 → 2026-12-30 3,173（-3）
+2026-12-02 3,176 → 2026-12-31 3,172（-4）
 
 
 ---

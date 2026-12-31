@@ -1,6 +1,6 @@
 # MasirJafri1/AI-Chatbots-and-Agents
 
-⭐ 15 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/MasirJafri1/AI-Chatbots-and-Agents) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/MasirJafri1/AI-Chatbots-and-Agents) · 个人维护
 
 **面向开发者的 11 个可直接运行的 AI agent/聊天机器人示例集**
 
@@ -41,6 +41,18 @@
 > L16: This repository showcases various AI agents and chatbots designed to solve real-world problems across different dom
 > L32: |**Chat with GitHub Agent**|Code Repository Q&A|RAG-based agent that enables conversational interaction with GitHub
 > L121: ### Install Dependencies for a Specific Agent
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MasirJafri1/AI-Chatbots-and-Agents 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-30 15 → 2026-12-31 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # HannaMeyer/CAST
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 140 · R · 推送 2026-11-20 · [GitHub](https://github.com/HannaMeyer/CAST) · [官网](https://hannameyer.github.io/CAST/) · 组织维护
 
 **R 包：为时空数据的 caret 建模提供空间交叉验证与变量选择**
 
@@ -45,12 +45,12 @@ R 语言包，为机器学习框架 caret 补充空间与时空建模支持：�
 ```mermaid
 xychart-beta
     title "HannaMeyer/CAST 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 139 --> 141
     line [140, 140]
 ```
 
-2026-11-30 140 → 2026-12-29 140（+0）
+2026-12-01 140 → 2026-12-31 140（+0）
 
 
 ---

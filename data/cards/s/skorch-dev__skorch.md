@@ -1,6 +1,6 @@
 # skorch-dev/skorch
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 6,189 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/skorch-dev/skorch) · 组织维护
 
 **给 scikit-learn 用户提供兼容 sklearn API 的 PyTorch 神经网络封装库**
 
@@ -11,7 +11,7 @@ skorch 是一个与 scikit-learn 兼容、封装 PyTorch 的神经网络库，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ skorch 是一个与 scikit-learn 兼容、封装 PyTorch 的神经网络库，�
 ```mermaid
 xychart-beta
     title "skorch-dev/skorch 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-23", "2026-12-31"]
     y-axis "stars" 6184 --> 6190
     line [6186, 6187, 6186, 6185, 6187, 6189, 6189]
 ```
 
-2026-11-30 6,186 → 2026-12-29 6,189（+3）
+2026-12-01 6,186 → 2026-12-31 6,189（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # MagnivOrg/prompt-layer-library
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 792 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/MagnivOrg/prompt-layer-library) · [官网](https://www.promptlayer.com) · 组织维护
 
 **面向开发者的提示词版本管理与 LLM 请求追踪 SDK（Python）**
 
@@ -11,7 +11,7 @@ PromptLayer 的官方 Python SDK：提供对 PromptLayer API 的访问，功能�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ PromptLayer 的官方 Python SDK：提供对 PromptLayer API 的访问，功能�
 ```mermaid
 xychart-beta
     title "MagnivOrg/prompt-layer-library 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-31"]
     y-axis "stars" 790 --> 794
     line [791, 792, 793, 792, 792]
 ```
 
-2026-11-30 791 → 2026-12-29 792（+1）
+2026-12-01 791 → 2026-12-31 792（+1）
 
 
 ---

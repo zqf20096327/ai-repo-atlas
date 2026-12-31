@@ -1,6 +1,6 @@
 # unohee/kis-agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 52 · Python · 推送 2026-10-08 · [GitHub](https://github.com/unohee/kis-agent) · [官网](https://unohee.github.io/kis-agent/) · 个人维护
 
 **韩国投资证券 OpenAPI 的 Python 封装与 CLI，支持 LLM Agent 调用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "unohee/kis-agent 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-16", "2026-12-31"]
     y-axis "stars" 51 --> 54
     line [52, 53, 52, 52]
 ```
 
-2026-11-30 52 → 2026-12-29 52（+0）
+2026-12-01 52 → 2026-12-31 52（+0）
 
 
 ---

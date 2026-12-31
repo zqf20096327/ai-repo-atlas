@@ -1,6 +1,6 @@
 # mdesalvo/Morgana
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · C# · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/mdesalvo/Morgana) · [官网](https://mdesalvo.github.io/Morgana/) · 个人维护
 
 **基于 .NET 与 Akka.NET 的多智能体对话 AI 框架**
 
@@ -11,7 +11,7 @@ Morgana 是一个对话式 AI 框架，采用多智能体（multi-agent）架构
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Morgana 是一个对话式 AI 框架，采用多智能体（multi-agent）架构
 ```mermaid
 xychart-beta
     title "mdesalvo/Morgana 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-05", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-05 11 → 2026-12-29 11（+0）
+2026-12-05 11 → 2026-12-31 11（+0）
 
 
 ---

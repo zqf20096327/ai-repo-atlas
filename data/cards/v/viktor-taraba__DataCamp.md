@@ -1,6 +1,6 @@
 # viktor-taraba/DataCamp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · Jupyter Notebook · 推送 2026-09-12 · [GitHub](https://github.com/viktor-taraba/DataCamp) · [官网](https://app.datacamp.com/learn) · 个人维护
 
 **个人在 DataCamp 完成的课程练习与项目代码存档**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "viktor-taraba/DataCamp 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-31"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-30 23 → 2026-12-29 24（+1）
+2026-12-01 23 → 2026-12-31 24（+1）
 
 
 ---

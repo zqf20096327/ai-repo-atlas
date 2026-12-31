@@ -1,6 +1,6 @@
 # Quazmoz/npu-windows
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 32 · Python · 推送 2026-09-18 · [GitHub](https://github.com/Quazmoz/npu-windows) · 个人维护
 
 **在 Intel Core Ultra NPU 上本地运行 LLM 的 OpenAI 兼容服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Quazmoz/npu-windows 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-11-30 31 → 2026-12-29 32（+1）
+2026-12-01 31 → 2026-12-31 32（+1）
 
 
 ---

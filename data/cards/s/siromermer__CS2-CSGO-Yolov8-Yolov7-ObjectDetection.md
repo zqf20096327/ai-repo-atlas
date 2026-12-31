@@ -1,6 +1,6 @@
 # siromermer/CS2-CSGO-Yolov8-Yolov7-ObjectDetection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 62 · Jupyter Notebook · 推送 2026-02-19 · [GitHub](https://github.com/siromermer/CS2-CSGO-Yolov8-Yolov7-ObjectDetection) · 个人维护
 
 **CSGO 游戏内实时目标检测与自动瞄准的 YOLOv8 扩展**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "siromermer/CS2-CSGO-Yolov8-Yolov7-ObjectDetection 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-31"]
     y-axis "stars" 60 --> 63
     line [61, 62, 62]
 ```
 
-2026-11-30 61 → 2026-12-29 62（+1）
+2026-12-01 61 → 2026-12-31 62（+1）
 
 
 ---

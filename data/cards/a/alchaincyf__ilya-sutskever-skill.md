@@ -1,6 +1,6 @@
 # alchaincyf/ilya-sutskever-skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 59 · MIT · 推送 2026-10-13 · [GitHub](https://github.com/alchaincyf/ilya-sutskever-skill) · 个人维护 · 中文 README
 
 **Ilya Sutskever 认知风格 agent 技能：让 AI 用其思维框架分析问题**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alchaincyf/ilya-sutskever-skill 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-18", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-18", "2026-12-24", "2026-12-31"]
     y-axis "stars" 55 --> 60
     line [56, 57, 58, 59, 59]
 ```
 
-2026-11-30 56 → 2026-12-29 59（+3）
+2026-12-01 56 → 2026-12-31 59（+3）
 
 
 ---

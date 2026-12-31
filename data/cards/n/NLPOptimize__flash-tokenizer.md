@@ -1,6 +1,6 @@
 # NLPOptimize/flash-tokenizer
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 457 · C++ · 推送 2026-02-02 · [GitHub](https://github.com/NLPOptimize/flash-tokenizer) · [官网](https://github.com/NLPOptimize/flash-tokenizer) · 组织维护
 
 **C++17 实现的高速 BertTokenizer 库，面向 LLM 推理服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NLPOptimize/flash-tokenizer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 456 --> 458
     line [457, 457]
 ```
 
-2026-11-30 457 → 2026-12-29 457（+0）
+2026-12-01 457 → 2026-12-31 457（+0）
 
 
 ---

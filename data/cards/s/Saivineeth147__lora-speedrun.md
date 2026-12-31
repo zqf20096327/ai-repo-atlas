@@ -1,6 +1,6 @@
 # Saivineeth147/lora-speedrun
 
-⭐ 153 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Saivineeth147/lora-speedrun) · 个人维护
+⭐ 154 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Saivineeth147/lora-speedrun) · 个人维护
 
 **LoRA 微调速度竞技场：固定任务与硬件的公开计时排行榜**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Saivineeth147/lora-speedrun 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-30"]
-    y-axis "stars" 150 --> 154
-    line [151, 152, 153, 152, 153, 153]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-31"]
+    y-axis "stars" 150 --> 155
+    line [151, 152, 153, 152, 153, 154]
 ```
 
-2026-12-01 151 → 2026-12-30 153（+2）
+2026-12-02 151 → 2026-12-31 154（+3）
 
 
 ---

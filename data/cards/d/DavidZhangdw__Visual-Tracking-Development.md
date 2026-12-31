@@ -1,6 +1,6 @@
 # DavidZhangdw/Visual-Tracking-Development
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 601 · Python · 推送 2026-06-15 · [GitHub](https://github.com/DavidZhangdw/Visual-Tracking-Development) · 组织维护 · 中文 README
 
 **视觉目标跟踪论文清单：按会议年份收录跟踪方法论文与代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DavidZhangdw/Visual-Tracking-Development 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-31"]
     y-axis "stars" 599 --> 602
     line [601, 600, 601, 601]
 ```
 
-2026-11-30 601 → 2026-12-29 601（+0）
+2026-12-01 601 → 2026-12-31 601（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ultralytics/velocity
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 154 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ultralytics/velocity) · [官网](https://www.ultralytics.com) · 组织维护
 
 **用机器学习与SFM从图像估算车辆速度的研究工具集**
 
@@ -11,7 +11,7 @@ Ultralytics Velocity 仓库结合机器学习与运动恢复结构（SFM）技�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | — |
+| 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Ultralytics Velocity 仓库结合机器学习与运动恢复结构（SFM）技�
 ```mermaid
 xychart-beta
     title "ultralytics/velocity 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-31"]
     y-axis "stars" 147 --> 155
     line [148, 151, 152, 154, 154]
 ```
 
-2026-11-30 148 → 2026-12-29 154（+6）
+2026-12-01 148 → 2026-12-31 154（+6）
 
 
 ---

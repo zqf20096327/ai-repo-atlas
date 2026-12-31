@@ -1,6 +1,6 @@
 # zyxue/sutton-barto-rl-exercises
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 85 · Jupyter Notebook · 推送 2026-10-16 · [GitHub](https://github.com/zyxue/sutton-barto-rl-exercises) · 个人维护
 
 **Sutton & Barto 强化学习教材习题解答与个人笔记仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "zyxue/sutton-barto-rl-exercises 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 84 --> 86
     line [85, 85]
 ```
 
-2026-11-30 85 → 2026-12-29 85（+0）
+2026-12-01 85 → 2026-12-31 85（+0）
 
 
 ---

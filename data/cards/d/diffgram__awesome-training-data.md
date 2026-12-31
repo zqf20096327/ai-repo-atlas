@@ -1,6 +1,6 @@
 # diffgram/awesome-training-data
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · 推送 2026-06-12 · [GitHub](https://github.com/diffgram/awesome-training-data) · 组织维护
 
 **训练数据工具与平台策展清单（标注、数据质量、工作流）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "diffgram/awesome-training-data 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

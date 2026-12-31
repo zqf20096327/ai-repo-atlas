@@ -1,6 +1,6 @@
 # darren7753/Vidio-Google-Play-Store-Reviews
 
-⭐ 12 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/darren7753/Vidio-Google-Play-Store-Reviews) · [官网](https://vidioreviews.streamlit.app/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/darren7753/Vidio-Google-Play-Store-Reviews) · [官网](https://vidioreviews.streamlit.app/) · 个人维护
 
 **印尼 Vidio 应用 28.4 万条 Google Play 评论的数据集与日报表**
 
@@ -40,6 +40,18 @@
 > L3: **What 284,000 Google Play Store reviews, written since May 2015, say about Indonesia's Vidio app: scraped every day
 > L28: |**Who reads the reviews**|GPT-3.5 Turbo, paid per token|Sahabat-AI 9B, an open Indonesian model on a free GPU|
 > L30: |**Storage**|MongoDB Atlas, fully reloaded every run|Parquet files in this repo, queried with DuckDB|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "darren7753/Vidio-Google-Play-Store-Reviews 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-30 12 → 2026-12-31 12（+0）
 
 
 ---

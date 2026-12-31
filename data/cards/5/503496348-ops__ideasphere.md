@@ -1,6 +1,6 @@
 # 503496348-ops/ideasphere
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-07-28 · [GitHub](https://github.com/503496348-ops/ideasphere) · 组织维护 · 中文 README
 
 **自媒体视频一站式剪辑技能包：供 Agent 执行视频处理流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "503496348-ops/ideasphere 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

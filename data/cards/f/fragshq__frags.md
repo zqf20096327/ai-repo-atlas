@@ -1,6 +1,6 @@
 # fragshq/frags
 
-⭐ 22 · Go · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/fragshq/frags) · 组织维护
+⭐ 22 · Go · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/fragshq/frags) · 组织维护
 
 **面向工程师的 Go AI Agent：执行复杂数据检索/转换/提取/聚合工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fragshq/frags 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-17", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-17", "2026-12-31"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-12-01 21 → 2026-12-30 22（+1）
+2026-12-02 21 → 2026-12-31 22（+1）
 
 
 ---

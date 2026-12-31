@@ -1,6 +1,6 @@
 # zeokeel/ZeoKeel-Harness
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 19 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/zeokeel/ZeoKeel-Harness) · [官网](https://www.zeokeel.com) · 组织维护 · 中文 README
 
 **为企业在内网桌面运行 DeepSeek Harness 的客户端+管控台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zeokeel/ZeoKeel-Harness 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-26", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-26", "2026-12-28", "2026-12-31"]
     y-axis "stars" 15 --> 20
     line [16, 17, 18, 19, 19]
 ```
 
-2026-11-30 16 → 2026-12-29 19（+3）
+2026-12-01 16 → 2026-12-31 19（+3）
 
 
 ---

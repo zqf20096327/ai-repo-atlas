@@ -1,6 +1,6 @@
 # aplaceforallmystuff/mcp-local-llm
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/aplaceforallmystuff/mcp-local-llm) · 个人维护
 
 **让 Claude Code 把机械性任务委托给本地 LLM 的 MCP server**
 
@@ -11,7 +11,7 @@ TypeScript 实现的 MCP server，供 Claude Code（或其他 MCP 客户端）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ TypeScript 实现的 MCP server，供 Claude Code（或其他 MCP 客户端）�
 ```mermaid
 xychart-beta
     title "aplaceforallmystuff/mcp-local-llm 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 16（+1）
+2026-12-01 15 → 2026-12-31 16（+1）
 
 
 ---

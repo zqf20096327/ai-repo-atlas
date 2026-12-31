@@ -41,6 +41,18 @@
 > L67: - **2-3 ranked follow-ups + stacked 3-option popover**: generates up to 3 distinct next prompts in one `--json-sche
 > L29: |Turns generated|`342`|Real daily conversations (`Stop` hook -> warm `agy` pool)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "korisame/agy-ghost-prompt 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6c23d86e26b5` · [字段定义](../../DATASET.md)*

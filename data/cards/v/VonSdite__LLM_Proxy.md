@@ -1,6 +1,6 @@
 # VonSdite/LLM_Proxy
 
-⭐ 77 · Python · 推送 2026-12-28 · [GitHub](https://github.com/VonSdite/LLM_Proxy) · 个人维护 · 中文 README
+⭐ 77 · Python · 推送 2026-12-30 · [GitHub](https://github.com/VonSdite/LLM_Proxy) · 个人维护 · 中文 README
 
 **面向个人与团队的自托管 LLM API 网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "VonSdite/LLM_Proxy 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-31"]
     y-axis "stars" 74 --> 78
     line [75, 76, 77, 77]
 ```
 
-2026-12-01 75 → 2026-12-30 77（+2）
+2026-12-02 75 → 2026-12-31 77（+2）
 
 
 ---

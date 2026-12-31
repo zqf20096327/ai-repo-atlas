@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/ExplorationBench
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 28 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/Tencent-Hunyuan/ExplorationBench) · [官网](www.explorationbench.com) · 组织维护 · 中文 README
 
 **评测 AI 系统在可验证异星环境中探索能力的基准**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/ExplorationBench 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

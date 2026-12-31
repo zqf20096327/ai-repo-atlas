@@ -1,6 +1,6 @@
 # microsoft/webgym
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 50 · Python · NOASSERTION · 推送 2026-06-09 · [GitHub](https://github.com/microsoft/webgym) · 组织维护
 
 **异步多步强化学习训练视觉 Web Agent 的框架**
 
@@ -11,7 +11,7 @@ Microsoft 与 UIUC 等机构发布的 AsyncWebRL：基于 AReaL 异步 RL 框架
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Microsoft 与 UIUC 等机构发布的 AsyncWebRL：基于 AReaL 异步 RL 框架
 ```mermaid
 xychart-beta
     title "microsoft/webgym 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 49 --> 52
     line [51, 50, 50]
 ```
 
-2026-11-30 51 → 2026-12-29 50（-1）
+2026-12-01 51 → 2026-12-31 50（-1）
 
 
 ---

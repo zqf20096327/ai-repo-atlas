@@ -1,6 +1,6 @@
 # ChaofanTao/Autoregressive-Models-in-Vision-Survey
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 807 · 推送 2026-05-05 · [GitHub](https://github.com/ChaofanTao/Autoregressive-Models-in-Vision-Survey) · [官网](https://arxiv.org/abs/2411.05902) · 组织维护 · 中文 README
 
 **视觉自回归模型论文策展清单（TMLR 2025 综述配套）**
 
@@ -45,12 +45,12 @@ TMLR 2025 综述论文《Autoregressive Models in Vision: A Survey》的配套�
 ```mermaid
 xychart-beta
     title "ChaofanTao/Autoregressive-Models-in-Vision-Survey 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-24", "2026-12-31"]
     y-axis "stars" 804 --> 808
     line [805, 806, 807, 807]
 ```
 
-2026-11-30 805 → 2026-12-29 807（+2）
+2026-12-01 805 → 2026-12-31 807（+2）
 
 
 ---

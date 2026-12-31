@@ -1,6 +1,6 @@
 # jaisidhsingh/CoN-CLIP
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 40 · Python · NOASSERTION · 推送 2026-04-03 · [GitHub](https://github.com/jaisidhsingh/CoN-CLIP) · 个人维护
 
 **WACV 2025 论文官方代码：含否定理解能力的 CLIP 模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jaisidhsingh/CoN-CLIP 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

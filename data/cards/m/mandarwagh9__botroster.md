@@ -1,6 +1,6 @@
 # mandarwagh9/botroster
 
-⭐ 54 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/mandarwagh9/botroster) · 个人维护
+⭐ 55 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/mandarwagh9/botroster) · 个人维护
 
 **自托管持久 AI 队友：具名长驻 agent 共享一台可用浏览器/shell 的电脑**
 
@@ -46,12 +46,12 @@ Rust + Tauri 桌面应用与 CLI：用户创建具名 Bot（有固定简报、�
 ```mermaid
 xychart-beta
     title "mandarwagh9/botroster 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-14", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 50 --> 55
-    line [51, 52, 53, 54, 54]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-14", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 50 --> 56
+    line [51, 52, 53, 54, 55]
 ```
 
-2026-12-01 51 → 2026-12-30 54（+3）
+2026-12-02 51 → 2026-12-31 55（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # xiincs/deepseek-harness-desktop
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 63 · Rust · MIT · 推送 2026-09-21 · [GitHub](https://github.com/xiincs/deepseek-harness-desktop) · 组织维护 · 中文 README
 
 **DeepSeek Harness 的社区桌面壳：托盘常驻、免命令行、带文件面板与插件市场**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiincs/deepseek-harness-desktop 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-30 63 → 2026-12-29 63（+0）
+2026-12-01 63 → 2026-12-31 63（+0）
 
 
 ---

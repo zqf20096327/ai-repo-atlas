@@ -1,6 +1,6 @@
 # dide0x0/pamyat
 
-⭐ 4 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/dide0x0/pamyat) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dide0x0/pamyat) · 个人维护
 
 **本地离线的聊天记录自然语言搜索与摘要 CLI 工具**
 
@@ -41,6 +41,18 @@
 > L14: **Память** (Russian for "memory") is a fully local command-line tool. It imports chat exports from WhatsApp, Telegr
 > L46: |Arabic summaries|Through local Ollama (`granite3.2:8b`) with fixed, skimmable Arabic sections|
 > L50: |Fallback index|Works fully without model downloads: word and n-gram matching with one command|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dide0x0/pamyat 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [4, 3]
+```
+
+2026-12-30 4 → 2026-12-31 3（-1）
 
 
 ---

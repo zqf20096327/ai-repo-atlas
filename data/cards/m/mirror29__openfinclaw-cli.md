@@ -1,6 +1,6 @@
 # mirror29/openfinclaw-cli
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 24 · TypeScript · 推送 2026-05-27 · [GitHub](https://github.com/mirror29/openfinclaw-cli) · [官网](https://hub.openfinclaw.ai/) · 个人维护 · 中文 README
 
 **量化研究 AI agent 的 MCP 工具集：一句话完成研究·策略·回测·模拟**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mirror29/openfinclaw-cli 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

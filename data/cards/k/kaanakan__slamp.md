@@ -1,6 +1,6 @@
 # kaanakan/slamp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 38 · Python · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/kaanakan/slamp) · [官网](https://kuis-ai.github.io/slamp/) · 个人维护
 
 **随机视频未来帧预测模型（ICCV 2021）官方 PyTorch 实现**
 
@@ -11,7 +11,7 @@ ICCV 2021 论文 SLAMP 的官方 PyTorch 实现：基于随机潜在变量模型
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ICCV 2021 论文 SLAMP 的官方 PyTorch 实现：基于随机潜在变量模型
 ```mermaid
 xychart-beta
     title "kaanakan/slamp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-30 38 → 2026-12-29 38（+0）
+2026-12-01 38 → 2026-12-31 38（+0）
 
 
 ---

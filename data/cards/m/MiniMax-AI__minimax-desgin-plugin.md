@@ -1,6 +1,6 @@
 # MiniMax-AI/minimax-desgin-plugin
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 12 · TypeScript · 推送 2026-08-20 · [GitHub](https://github.com/MiniMax-AI/minimax-desgin-plugin) · 组织维护 · 中文 README
 
 **ComfyUI 插件：为 MiniMax Design 提供可视化工作流与本地推理**
 
@@ -45,12 +45,12 @@ MiniMax 官方开源的 ComfyUI 插件，为 MiniMax Design 创作产品提供�
 ```mermaid
 xychart-beta
     title "MiniMax-AI/minimax-desgin-plugin 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-31 12（+1）
 
 
 ---

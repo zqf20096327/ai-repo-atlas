@@ -40,6 +40,18 @@
 > L7: **Claude Code skill: hand-drawn style prompt recipes**
 > L18: Claude Code skill: hand-drawn style prompt recipes — Claude提示词 工具。内置手绘画风配方；Claude Code skill 格式；一键产出可复制提示词。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hawerjamon/claude-prompts 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 434 --> 436
+    line [435, 435]
+```
+
+2026-12-30 435 → 2026-12-31 435（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `a64da98727a6` · [字段定义](../../DATASET.md)*

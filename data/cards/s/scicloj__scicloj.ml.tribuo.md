@@ -1,6 +1,6 @@
 # scicloj/scicloj.ml.tribuo
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Clojure · EPL-1.0 · 推送 2026-04-05 · [GitHub](https://github.com/scicloj/scicloj.ml.tribuo) · 个人维护
 
 **把 Tribuo 机器学习库集成进 scicloj.ml/metamorph 的 Clojure 库**
 
@@ -11,7 +11,7 @@ Clojure 库，将 Java 机器学习库 Tribuo 接入 scicloj.ml / metamorph 框�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | EPL-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Clojure 库，将 Java 机器学习库 Tribuo 接入 scicloj.ml / metamorph 框�
 ```mermaid
 xychart-beta
     title "scicloj/scicloj.ml.tribuo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

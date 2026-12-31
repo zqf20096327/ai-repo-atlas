@@ -1,6 +1,6 @@
 # HZYAI/RagScore
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/HZYAI/RagScore) · 个人维护 · 中文 README
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/HZYAI/RagScore) · 个人维护 · 中文 README
 
 **给 RAG 开发者：两条命令生成 QA 数据集并评测 RAG 系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HZYAI/RagScore 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-21", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-21", "2026-12-31"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-12-01 15 → 2026-12-30 16（+1）
+2026-12-02 15 → 2026-12-31 16（+1）
 
 
 ---

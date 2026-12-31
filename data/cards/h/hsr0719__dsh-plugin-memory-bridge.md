@@ -40,6 +40,18 @@
 > L9: **DeepSeek Harness (`dsh`) 零依赖、零 LLM 成本「会话内压缩 + 跨会话项目记忆 + 防失忆简报」三位一体插件**（基于 Cordis 架构）。直接继承官方 `@deepseek-ai/dsh-comp
 > L20: |**压缩阶段 LLM 消耗**|每轮调 `ctx.llm.stream()`（4 轮实测消耗 **44,206 Tokens**）|**0 LLM Tokens**（纯本地 6 类工程事件归约，约 15ms）|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hsr0719/dsh-plugin-memory-bridge 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e1a3d1db8f50` · [字段定义](../../DATASET.md)*

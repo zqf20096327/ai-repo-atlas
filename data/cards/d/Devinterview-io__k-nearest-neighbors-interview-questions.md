@@ -1,6 +1,6 @@
 # Devinterview-io/k-nearest-neighbors-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/k-nearest-neighbors-interview-questions) · 组织维护
 
 **K 近邻算法面试题库：45 题+答案供 ML/数据科学面试备考**
 
@@ -44,12 +44,12 @@ Devinterview.io 的 K-Nearest Neighbors（K-NN）面试题仓库，提供 45 道
 ```mermaid
 xychart-beta
     title "Devinterview-io/k-nearest-neighbors-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

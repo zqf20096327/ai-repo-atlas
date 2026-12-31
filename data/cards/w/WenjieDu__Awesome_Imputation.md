@@ -1,6 +1,6 @@
 # WenjieDu/Awesome_Imputation
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 430 · Python · BSD-3-Clause · 推送 2026-08-03 · [GitHub](https://github.com/WenjieDu/Awesome_Imputation) · 个人维护
 
 **时间序列插补论文与工具清单，附 TSI-Bench 基准复现代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "WenjieDu/Awesome_Imputation 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-24", "2026-12-31"]
     y-axis "stars" 427 --> 431
     line [428, 429, 430, 430]
 ```
 
-2026-11-30 428 → 2026-12-29 430（+2）
+2026-12-01 428 → 2026-12-31 430（+2）
 
 
 ---

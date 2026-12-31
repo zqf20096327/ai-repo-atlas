@@ -1,6 +1,6 @@
 # marc-ing/article-image-generator
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 15 · TypeScript · 推送 2026-08-21 · [GitHub](https://github.com/marc-ing/article-image-generator) · 个人维护 · 中文 README
 
 **本机 Markdown 文章配图工作台：规划并生成首图与章节图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "marc-ing/article-image-generator 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

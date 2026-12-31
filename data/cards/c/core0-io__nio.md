@@ -1,6 +1,6 @@
 # core0-io/nio
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/core0-io/nio) · [官网](https://core0-io.github.io/nio/) · 组织维护
 
 **自主 AI agent 的执行守卫与可观测性插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "core0-io/nio 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-11-30", "2026-12-24", "2026-12-31"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-29 20 → 2026-12-29 21（+1）
+2026-11-30 20 → 2026-12-31 21（+1）
 
 
 ---

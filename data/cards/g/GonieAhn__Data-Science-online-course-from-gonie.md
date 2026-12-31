@@ -1,6 +1,6 @@
 # GonieAhn/Data-Science-online-course-from-gonie
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Jupyter Notebook · 推送 2026-11-22 · [GitHub](https://github.com/GonieAhn/Data-Science-online-course-from-gonie) · 个人维护
 
 **数据科学在线课程主页：从入门到进阶的讲义与实战代码**
 
@@ -46,12 +46,12 @@ Gonie Ahn 的数据科学课程资料仓库：按 10 个 Class 组织 PDF 讲义
 ```mermaid
 xychart-beta
     title "GonieAhn/Data-Science-online-course-from-gonie 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

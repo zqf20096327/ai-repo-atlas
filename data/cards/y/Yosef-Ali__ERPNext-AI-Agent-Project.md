@@ -1,6 +1,6 @@
 # Yosef-Ali/ERPNext-AI-Agent-Project
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 22 · Python · 推送 2026-05-05 · [GitHub](https://github.com/Yosef-Ali/ERPNext-AI-Agent-Project) · 个人维护
 
 **面向 ERPNext 的多智能体 AI 助手：语义检索与文档处理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Yosef-Ali/ERPNext-AI-Agent-Project 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-21", "2026-12-31"]
     y-axis "stars" 21 --> 24
     line [22, 23, 22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

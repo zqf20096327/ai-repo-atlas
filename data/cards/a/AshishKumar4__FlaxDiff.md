@@ -1,6 +1,6 @@
 # AshishKumar4/FlaxDiff
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 41 · Jupyter Notebook · 推送 2026-10-28 · [GitHub](https://github.com/AshishKumar4/FlaxDiff) · 个人维护
 
 **面向学习与实验的 Flax/Jax 扩散模型库，附从零教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AshishKumar4/FlaxDiff 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

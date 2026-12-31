@@ -1,6 +1,6 @@
 # jsmastery-pro/askwell
 
-⭐ 14 · TypeScript · 推送 2026-11-06 · [GitHub](https://github.com/jsmastery-pro/askwell) · [官网](https://askwell-rho.vercel.app) · 组织维护
+⭐ 15 · TypeScript · 推送 2026-11-06 · [GitHub](https://github.com/jsmastery-pro/askwell) · [官网](https://askwell-rho.vercel.app) · 组织维护
 
 **把业务文档变成网站可嵌入 AI 客服机器人的 SaaS 教程项目**
 
@@ -45,12 +45,12 @@ AskWell 是一个配套 JavaScript Mastery YouTube 教程的 SaaS 项目代码�
 ```mermaid
 xychart-beta
     title "jsmastery-pro/askwell 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-14", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-14", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 13, 14, 15]
 ```
 
-2026-12-01 11 → 2026-12-30 14（+3）
+2026-12-02 11 → 2026-12-31 15（+4）
 
 
 ---

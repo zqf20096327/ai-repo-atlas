@@ -1,6 +1,6 @@
 # 8treenet/deeptrade
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 63 · Go · 推送 2026-08-16 · [GitHub](https://github.com/8treenet/deeptrade) · 个人维护 · 中文 README
 
 **面向 ETH 期货的 LLM 量化交易系统（Go）**
 
@@ -45,12 +45,12 @@ Go 编写的加密货币量化交易 Agent，专用于 ETH 期货：并发获取
 ```mermaid
 xychart-beta
     title "8treenet/deeptrade 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-30 63 → 2026-12-29 63（+0）
+2026-12-01 63 → 2026-12-31 63（+0）
 
 
 ---

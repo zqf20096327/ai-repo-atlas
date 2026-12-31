@@ -1,6 +1,6 @@
 # Hearmeman24/comfyui-wan
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 60 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Hearmeman24/comfyui-wan) · [官网](https://hearmemanai.com/runpod-templates/wan-2-2/) · 个人维护
 
 **在 RunPod 上部署 ComfyUI 运行 Wan 2.2/2.1 视频生成的模板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Hearmeman24/comfyui-wan 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-29"]
-    y-axis "stars" 58 --> 60
-    line [59, 59]
+    x-axis ["2026-12-18", "2026-12-31"]
+    y-axis "stars" 58 --> 61
+    line [59, 60]
 ```
 
-2026-12-18 59 → 2026-12-29 59（+0）
+2026-12-18 59 → 2026-12-31 60（+1）
 
 
 ---

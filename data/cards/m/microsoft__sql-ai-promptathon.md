@@ -1,6 +1,6 @@
 # microsoft/sql-ai-promptathon
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 49 · Shell · MIT · 推送 2026-06-25 · [GitHub](https://github.com/microsoft/sql-ai-promptathon) · 组织维护
 
 **微软 SQL 数据上练习 agentic prompt 的 Promptathon 工作区**
 
@@ -11,7 +11,7 @@ Codespaces 就绪的练习工作区：预配置含 Zava 公司销售/客服/产�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Codespaces 就绪的练习工作区：预配置含 Zava 公司销售/客服/产�
 ```mermaid
 xychart-beta
     title "microsoft/sql-ai-promptathon 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-30 49 → 2026-12-29 49（+0）
+2026-12-01 49 → 2026-12-31 49（+0）
 
 
 ---

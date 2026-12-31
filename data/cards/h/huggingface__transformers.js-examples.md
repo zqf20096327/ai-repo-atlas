@@ -1,6 +1,6 @@
 # huggingface/transformers.js-examples
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 2,128 · JavaScript · Apache-2.0 · 推送 2026-02-17 · [GitHub](https://github.com/huggingface/transformers.js-examples) · 组织维护
 
 **Transformers.js 官方示例与演示应用合集**
 
@@ -11,7 +11,7 @@ HuggingFace 维护的 Transformers.js 演示与示例应用集合，覆盖 WebGP
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ HuggingFace 维护的 Transformers.js 演示与示例应用集合，覆盖 WebGP
 ```mermaid
 xychart-beta
     title "huggingface/transformers.js-examples 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 2121 --> 2128
-    line [2122, 2123, 2122, 2123, 2124, 2125, 2126, 2127, 2127]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 2121 --> 2129
+    line [2122, 2123, 2122, 2123, 2124, 2125, 2126, 2127, 2128]
 ```
 
-2026-11-30 2,122 → 2026-12-29 2,127（+5）
+2026-12-01 2,122 → 2026-12-31 2,128（+6）
 
 
 ---

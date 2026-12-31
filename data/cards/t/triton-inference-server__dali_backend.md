@@ -1,6 +1,6 @@
 # triton-inference-server/dali_backend
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 148 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/triton-inference-server/dali_backend) · [官网](https://docs.nvidia.com/deeplearning/dali/user-guide/docs/index.html) · 组织维护
 
 **让 Triton 推理服务器运行 DALI GPU 数据预处理管线的后端**
 
@@ -11,7 +11,7 @@ NVIDIA 官方维护的 Triton Inference Server 后端，使用户能把 DALI Pyt
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NVIDIA 官方维护的 Triton Inference Server 后端，使用户能把 DALI Pyt
 ```mermaid
 xychart-beta
     title "triton-inference-server/dali_backend 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 147 --> 149
     line [148, 148]
 ```
 
-2026-11-30 148 → 2026-12-29 148（+0）
+2026-12-01 148 → 2026-12-31 148（+0）
 
 
 ---

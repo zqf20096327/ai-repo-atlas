@@ -1,6 +1,6 @@
 # OMD-123/browser-verified-skill
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/OMD-123/browser-verified-skill) · [官网](https://github.com/OMD-123/browser-verified-skill#readme) · 个人维护
 
 **给 AI agent 的带审计证据的浏览器自动化技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OMD-123/browser-verified-skill 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 16（+1）
 
 
 ---

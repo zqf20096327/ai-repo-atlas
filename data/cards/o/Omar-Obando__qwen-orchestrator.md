@@ -1,6 +1,6 @@
 # Omar-Obando/qwen-orchestrator
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 54 · TypeScript · MIT · 推送 2026-06-28 · [GitHub](https://github.com/Omar-Obando/qwen-orchestrator) · [官网](https://qwen.ai/qwencode) · 个人维护 · 中文 README
 
 **Qwen Code CLI 的多 agent 编排扩展：24 个专职 agent 协作开发**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Omar-Obando/qwen-orchestrator 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-31"]
     y-axis "stars" 52 --> 55
     line [53, 54, 54]
 ```
 
-2026-11-30 53 → 2026-12-29 54（+1）
+2026-12-01 53 → 2026-12-31 54（+1）
 
 
 ---

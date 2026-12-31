@@ -40,6 +40,18 @@
 > L3: Switching an AI agent from one model provider to another usually means a new session and a lost conversation. This s
 > L22: One Strands agent reached from a browser through a laptop FastAPI server, AWS Lambda MicroVMs, AWS Lambda or AgentC
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "elizabethfuentes12/switch-ai-models-mid-conversation-sample 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-30 15 → 2026-12-31 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `d9ad932cbc30` · [字段定义](../../DATASET.md)*

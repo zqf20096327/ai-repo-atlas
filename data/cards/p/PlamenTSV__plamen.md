@@ -1,6 +1,6 @@
 # PlamenTSV/plamen
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 323 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/PlamenTSV/plamen) · 个人维护
 
 **面向 Claude Code/Codex CLI 的 Web3 安全审计多 Agent 编排器**
 
@@ -11,7 +11,7 @@ Plamen 是运行在 Claude Code 或 OpenAI Codex CLI 之上的自主 Web3 安全
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Plamen 是运行在 Claude Code 或 OpenAI Codex CLI 之上的自主 Web3 安全
 ```mermaid
 xychart-beta
     title "PlamenTSV/plamen 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 319 --> 323
-    line [320, 321, 322, 322]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 319 --> 324
+    line [320, 321, 322, 323]
 ```
 
-2026-11-30 320 → 2026-12-29 322（+2）
+2026-12-01 320 → 2026-12-31 323（+3）
 
 
 ---

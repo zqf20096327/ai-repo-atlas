@@ -1,6 +1,6 @@
 # Natuworkguy/Flash
 
-⭐ 24 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Natuworkguy/Flash) · [官网](https://flashproject.dev) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Natuworkguy/Flash) · [官网](https://flashproject.dev) · 个人维护
 
 **本地优先的终端 AI Agent 外壳：对话驱动执行命令与编辑文件**
 
@@ -47,12 +47,12 @@ FLASH（Fast Local Agent Shell）是一个命令行 AI agent 界面，通过本�
 ```mermaid
 xychart-beta
     title "Natuworkguy/Flash 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-10", "2026-12-23", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-10", "2026-12-23", "2026-12-31"]
     y-axis "stars" 18 --> 25
     line [19, 20, 23, 24, 24]
 ```
 
-2026-12-01 19 → 2026-12-30 24（+5）
+2026-12-02 19 → 2026-12-31 24（+5）
 
 
 ---

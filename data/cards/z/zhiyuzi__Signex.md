@@ -1,6 +1,6 @@
 # zhiyuzi/Signex
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 98 · Python · AGPL-3.0 · 推送 2026-02-27 · [GitHub](https://github.com/zhiyuzi/Signex) · [官网](https://signex.fyi) · 个人维护 · 中文 README
 
 **运行于 Claude Code 的个人信息情报 agent：自动采集分析多源信号**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhiyuzi/Signex 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 97 --> 99
     line [98, 98]
 ```
 
-2026-11-30 98 → 2026-12-29 98（+0）
+2026-12-01 98 → 2026-12-31 98（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # iArunava/Neural-Style-Transfer-with-OpenCV
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · Python · 推送 2026-11-15 · [GitHub](https://github.com/iArunava/Neural-Style-Transfer-with-OpenCV) · 个人维护
 
 **用 OpenCV 与预训练模型做图像/视频风格迁移的演示项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iArunava/Neural-Style-Transfer-with-OpenCV 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-31 25（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # JuliaTrustworthyAI/ConformalPrediction.jl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 149 · Julia · MIT · 推送 2026-02-17 · [GitHub](https://github.com/JuliaTrustworthyAI/ConformalPrediction.jl) · [官网](https://www.taija.org/ConformalPrediction.jl/) · 组织维护
 
 **给 MLJ 用户的 Julia 共形预测不确定性量化包**
 
@@ -11,7 +11,7 @@ Julia 包，为 MLJ 框架中训练的有监督模型提供共形预测（Confor
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Julia 包，为 MLJ 框架中训练的有监督模型提供共形预测（Confor
 ```mermaid
 xychart-beta
     title "JuliaTrustworthyAI/ConformalPrediction.jl 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-31"]
     y-axis "stars" 147 --> 150
     line [148, 149, 149]
 ```
 
-2026-11-30 148 → 2026-12-29 149（+1）
+2026-12-01 148 → 2026-12-31 149（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L15:  小途 AI 采发助手 是一款基于 WXT + Vue 3 + TypeScript + Element Plus 构建的 Chrome / Edge 浏览器扩展（Manifest V3）。 全程在真实浏览器环境中拟人化模拟人工浏
 > L103:  默认推荐 智谱 GLM-4-Flash （免费高可用），兼容 OpenAI / 本地中枢
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "luhalucn/social-media-collector 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `36c2cddd6aca` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Sandeepbedia/PhoneIDE
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · 推送 2026-11-28 · [GitHub](https://github.com/Sandeepbedia/PhoneIDE) · [官网](https://t.me/phoneide) · 个人维护
 
 **Android 手机上的完整 IDE：写码、构建、终端与 AI 助手**
 
@@ -46,12 +46,12 @@ PhoneIDE 是运行在 Android 设备上的移动开发环境，提供代码编�
 ```mermaid
 xychart-beta
     title "Sandeepbedia/PhoneIDE 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-14", "2026-12-20", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-14", "2026-12-20", "2026-12-26", "2026-12-31"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 12, 13, 13]
 ```
 
-2026-11-30 11 → 2026-12-29 13（+2）
+2026-12-01 11 → 2026-12-31 13（+2）
 
 
 ---

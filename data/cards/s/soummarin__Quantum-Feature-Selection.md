@@ -40,6 +40,18 @@
 > L3: A self-contained research project that formulates **feature selection as a QUBO**, solves it with an **explicitly im
 > L11: Q-Select asks which `k = 4` of 8 candidate features (pre-selected from the 30 WDBC features) maximise relevance to 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soummarin/Quantum-Feature-Selection 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `99044edceeb9` · [字段定义](../../DATASET.md)*

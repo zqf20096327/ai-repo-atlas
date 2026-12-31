@@ -1,6 +1,6 @@
 # rickiepark/intro_ml_with_python_2nd_revised
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 60 · Jupyter Notebook · MIT · 推送 2026-02-27 · [GitHub](https://github.com/rickiepark/intro_ml_with_python_2nd_revised) · 个人维护
 
 **《파이썬 라이브러리를 활용한 머신러닝》(개정2판) 翻译书配套代码仓库**
 
@@ -11,7 +11,7 @@ Andreas Müller 与 Sarah Guido 所著《Introduction to Machine Learning with P
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Andreas Müller 与 Sarah Guido 所著《Introduction to Machine Learning with P
 ```mermaid
 xychart-beta
     title "rickiepark/intro_ml_with_python_2nd_revised 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 59 --> 62
     line [61, 60, 60]
 ```
 
-2026-11-30 61 → 2026-12-29 60（-1）
+2026-12-01 61 → 2026-12-31 60（-1）
 
 
 ---

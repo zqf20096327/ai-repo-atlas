@@ -1,6 +1,6 @@
 # quant-scraper/AI-ML-Internships-New-Grad-2027
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · 推送 2026-12-30 · [GitHub](https://github.com/quant-scraper/AI-ML-Internships-New-Grad-2027) · [官网](https://quant-scraper.com/ai?for=students) · 个人维护
 
 **面向求职学生的 2027 AI/ML 实习与应届岗位清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "quant-scraper/AI-ML-Internships-New-Grad-2027 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-12", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 7 --> 14
-    line [8, 9, 10, 11, 12, 13, 13]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-12", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 7 --> 15
+    line [8, 9, 10, 11, 12, 13, 14]
 ```
 
-2026-11-30 8 → 2026-12-29 13（+5）
+2026-12-01 8 → 2026-12-31 14（+6）
 
 
 ---

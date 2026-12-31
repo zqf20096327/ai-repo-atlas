@@ -1,6 +1,6 @@
 # stevancarlon/omni
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Kotlin · Apache-2.0 · 推送 2026-08-18 · [GitHub](https://github.com/stevancarlon/omni) · [官网](https://github.com/stevancarlon/omni) · 个人维护
 
 **自托管的 Android computer-use 智能体：看屏幕并代替用户操作手机**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stevancarlon/omni 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

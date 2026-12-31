@@ -1,6 +1,6 @@
 # darkanita/MLOps_wsPycon2023
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 50 · Python · 推送 2026-10-24 · [GitHub](https://github.com/darkanita/MLOps_wsPycon2023) · 个人维护
 
 **PyCon 2023 MLOps 工作坊教程：用 WandB 与 GitHub Actions 演练 ML 流程**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "darkanita/MLOps_wsPycon2023 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-30 50 → 2026-12-29 50（+0）
+2026-12-01 50 → 2026-12-31 50（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # qdrant/migration
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 87 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/qdrant/migration) · 组织维护
 
 **Qdrant 官方数据迁移 CLI：从 17 类来源迁向量数据**
 
@@ -11,7 +11,7 @@ Qdrant 提供的命令行迁移工具，将 Chroma、Pinecone、Milvus、Weaviat
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Qdrant 提供的命令行迁移工具，将 Chroma、Pinecone、Milvus、Weaviat
 ```mermaid
 xychart-beta
     title "qdrant/migration 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
     y-axis "stars" 85 --> 88
     line [86, 87, 87]
 ```
 
-2026-11-30 86 → 2026-12-29 87（+1）
+2026-12-01 86 → 2026-12-31 87（+1）
 
 
 ---

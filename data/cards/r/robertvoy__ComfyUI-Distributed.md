@@ -1,6 +1,6 @@
 # robertvoy/ComfyUI-Distributed
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 669 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/robertvoy/ComfyUI-Distributed) · 个人维护
 
 **ComfyUI 分布式扩展：跨多 GPU 与多机并行生成/放大图片视频**
 
@@ -11,7 +11,7 @@ ComfyUI 的 custom node 扩展，把工作流分发到多块 GPU 并行执行：
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ ComfyUI 的 custom node 扩展，把工作流分发到多块 GPU 并行执行：
 ```mermaid
 xychart-beta
     title "robertvoy/ComfyUI-Distributed 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-25", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 659 --> 668
-    line [660, 661, 662, 663, 664, 665, 667, 667]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-25", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 659 --> 670
+    line [660, 661, 662, 663, 664, 665, 667, 669]
 ```
 
-2026-11-30 660 → 2026-12-29 667（+7）
+2026-12-01 660 → 2026-12-31 669（+9）
 
 
 ---

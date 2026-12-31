@@ -1,6 +1,6 @@
 # openai/euphony
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 429 · TypeScript · Apache-2.0 · 推送 2026-04-22 · [GitHub](https://github.com/openai/euphony) · [官网](https://openai.github.io/euphony/) · 组织维护
 
 **在浏览器中可视化 Harmony 对话与 Codex 会话数据的查看器**
 
@@ -11,7 +11,7 @@ OpenAI 维护的浏览器端数据可视化工具：以可嵌入的 Web Componen
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ OpenAI 维护的浏览器端数据可视化工具：以可嵌入的 Web Componen
 ```mermaid
 xychart-beta
     title "openai/euphony 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 424 --> 429
-    line [425, 426, 428, 428]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-15", "2026-12-31"]
+    y-axis "stars" 424 --> 430
+    line [425, 426, 428, 429]
 ```
 
-2026-11-30 425 → 2026-12-29 428（+3）
+2026-12-01 425 → 2026-12-31 429（+4）
 
 
 ---

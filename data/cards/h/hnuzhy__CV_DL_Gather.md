@@ -1,6 +1,6 @@
 # hnuzhy/CV_DL_Gather
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 84 · 推送 2026-10-12 · [GitHub](https://github.com/hnuzhy/CV_DL_Gather) · 个人维护
 
 **计算机视觉深度学习方向的论文/代码/笔记聚合清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "hnuzhy/CV_DL_Gather 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 83 --> 85
     line [84, 84]
 ```
 
-2026-11-30 84 → 2026-12-29 84（+0）
+2026-12-01 84 → 2026-12-31 84（+0）
 
 
 ---

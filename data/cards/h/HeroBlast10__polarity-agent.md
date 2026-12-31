@@ -1,6 +1,6 @@
 # HeroBlast10/polarity-agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-03-21 · [GitHub](https://github.com/HeroBlast10/polarity-agent) · [官网](https://www.polarityai.xyz/) · 个人维护 · 中文 README
 
 **讽刺性双人格 AI Agent 框架：捧哏或杠精二选一死磕到底**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HeroBlast10/polarity-agent 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-30 26 → 2026-12-29 27（+1）
+2026-12-01 26 → 2026-12-31 27（+1）
 
 
 ---

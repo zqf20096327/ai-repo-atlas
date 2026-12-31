@@ -1,6 +1,6 @@
 # ModelPiper/PiperSR
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Python · AGPL-3.0 · 推送 2026-10-21 · [GitHub](https://github.com/ModelPiper/PiperSR) · [官网](https://modelpiper.com) · 个人维护
 
 **面向 Apple Neural Engine 的 2x 实时图像超分模型**
 
@@ -11,7 +11,7 @@ PiperSR 是为 Apple Neural Engine 从头设计的单图像 2x 超分辨率模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ PiperSR 是为 Apple Neural Engine 从头设计的单图像 2x 超分辨率模�
 ```mermaid
 xychart-beta
     title "ModelPiper/PiperSR 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-31 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/model-mondays
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 310 · Jupyter Notebook · MIT · 推送 2026-11-11 · [GitHub](https://github.com/microsoft/model-mondays) · [官网](https://microsoft.github.io/model-mondays/) · 组织维护
 
 **面向开发者的生成式 AI 模型选型周播直播与 Discord 答疑系列**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/model-mondays 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-24", "2026-12-31"]
     y-axis "stars" 305 --> 311
     line [306, 309, 310, 310]
 ```
 
-2026-11-30 306 → 2026-12-29 310（+4）
+2026-12-01 306 → 2026-12-31 310（+4）
 
 
 ---

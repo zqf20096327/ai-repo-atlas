@@ -40,6 +40,18 @@ IA (.ia) 是一门以 Rust 实现的编译型编程语言，单一 TypedIR 同�
 > L10:  One compact, strictly verified language designed for AI-assisted &amp; systems software engineering.
 > L143: - **LSP (`ia lsp`)**: live diagnostics, one-click Quick Fix code actions from `suggested_patches`, hover signature
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "feudracode/ia-lang 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `832d8011a7b9` · [字段定义](../../DATASET.md)*

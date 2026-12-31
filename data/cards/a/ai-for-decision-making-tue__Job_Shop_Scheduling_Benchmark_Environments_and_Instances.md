@@ -1,6 +1,6 @@
 # ai-for-decision-making-tue/Job_Shop_Scheduling_Benchmark_Environments_and_Instances
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 223 · Jupyter Notebook · MIT · 推送 2026-09-24 · [GitHub](https://github.com/ai-for-decision-making-tue/Job_Shop_Scheduling_Benchmark_Environments_and_Instances) · 组织维护
 
 **面向研究者的多种机器调度问题基准环境与算例集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ai-for-decision-making-tue/Job_Shop_Scheduling_Benchmark_Environments_and_Instances 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-23", "2026-12-31"]
     y-axis "stars" 220 --> 225
     line [221, 222, 223, 224, 223, 223]
 ```
 
-2026-11-30 221 → 2026-12-29 223（+2）
+2026-12-01 221 → 2026-12-31 223（+2）
 
 
 ---

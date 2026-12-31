@@ -42,6 +42,18 @@
 > L25: **AIBP OSS** is the open-source product built around the Rust-native AIBP gateway. The
 > L28: endpoint. It gives platform teams one place to route, govern, secure, and observe LLM
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tjgaba/AIBP 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-30 21 → 2026-12-31 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0cf9642b500e` · [字段定义](../../DATASET.md)*

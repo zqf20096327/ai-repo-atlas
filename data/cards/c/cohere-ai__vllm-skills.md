@@ -1,6 +1,6 @@
 # cohere-ai/vllm-skills
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Apache-2.0 · 推送 2026-06-24 · [GitHub](https://github.com/cohere-ai/vllm-skills) · 组织维护
 
 **为 vLLM 长期维护 fork 的 AI agent 技能集：自动 rebase 与验证**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cohere-ai/vllm-skills 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-23 10 → 2026-12-29 10（+0）
+2026-12-23 10 → 2026-12-31 10（+0）
 
 
 ---

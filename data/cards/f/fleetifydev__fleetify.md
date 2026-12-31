@@ -1,6 +1,6 @@
 # fleetifydev/fleetify
 
-⭐ 17 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/fleetifydev/fleetify) · [官网](https://fleetify.dev) · 组织维护
+⭐ 17 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/fleetifydev/fleetify) · [官网](https://fleetify.dev) · 组织维护
 
 **AI 编码 agent 的统一指挥台：一屏启动、调度、查看多个 CLI agent 会话**
 
@@ -46,13 +46,13 @@ Fleetify 是一个桌面应用（Tauri v2，Rust shell + 本地 axum 后端）�
 
 ```mermaid
 xychart-beta
-    title "fleetifydev/fleetify 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-18", "2026-12-30"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    title "fleetifydev/fleetify 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 15 --> 18
+    line [16, 17, 17]
 ```
 
-2026-12-01 15 → 2026-12-30 17（+2）
+2026-12-02 16 → 2026-12-31 17（+1）
 
 
 ---

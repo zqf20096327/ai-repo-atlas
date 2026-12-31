@@ -1,6 +1,6 @@
 # medevs/smart-portfolio
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/medevs/smart-portfolio) · [官网](https://medevsmaker.vercel.app) · 个人维护
 
 **带 AI 聊天机器人、可回答个人相关问题的作品集网站模板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "medevs/smart-portfolio 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-21", "2026-12-31"]
     y-axis "stars" 45 --> 48
     line [46, 47, 46, 46]
 ```
 
-2026-11-30 46 → 2026-12-29 46（+0）
+2026-12-01 46 → 2026-12-31 46（+0）
 
 
 ---

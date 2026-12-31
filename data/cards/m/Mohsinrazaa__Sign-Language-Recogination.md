@@ -1,6 +1,6 @@
 # Mohsinrazaa/Sign-Language-Recogination
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 136 · Jupyter Notebook · 推送 2026-10-20 · [GitHub](https://github.com/Mohsinrazaa/Sign-Language-Recogination) · 个人维护
 
 **手语识别应用：摄像头识别手势并组句，面向学习/毕设**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mohsinrazaa/Sign-Language-Recogination 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-31"]
     y-axis "stars" 131 --> 137
     line [132, 133, 134, 135, 136, 136]
 ```
 
-2026-11-30 132 → 2026-12-29 136（+4）
+2026-12-01 132 → 2026-12-31 136（+4）
 
 
 ---

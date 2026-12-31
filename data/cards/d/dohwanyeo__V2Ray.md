@@ -1,6 +1,6 @@
 # dohwanyeo/V2Ray
 
-⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dohwanyeo/V2Ray) · [官网](https://v2ray.now) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dohwanyeo/V2Ray) · [官网](https://v2ray.now) · 个人维护 · 中文 README
 
 **Ubuntu/Debian V2Ray 节点一键部署脚本，含 AI 自愈排障**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dohwanyeo/V2Ray 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-27", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-30 3（+0）
+2026-12-27 3 → 2026-12-31 3（+0）
 
 
 ---

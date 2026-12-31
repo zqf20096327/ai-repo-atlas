@@ -1,6 +1,6 @@
 # lunaroute/lunatic-local
 
-⭐ 22 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/lunaroute/lunatic-local) · 组织维护
+⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/lunaroute/lunatic-local) · 组织维护
 
 **在本地硬件上运行 agent 所需模型的推理服务器**
 
@@ -45,13 +45,13 @@ lunatic-local 以单一二进制在本地硬件上运行 agent 背后的模型�
 
 ```mermaid
 xychart-beta
-    title "lunaroute/lunatic-local 星数(近 7 点)"
-    x-axis ["2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 13 --> 23
-    line [14, 15, 17, 18, 20, 21, 22]
+    title "lunaroute/lunatic-local 星数(近 8 点)"
+    x-axis ["2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 13 --> 25
+    line [14, 15, 17, 18, 20, 21, 22, 24]
 ```
 
-2026-12-20 14 → 2026-12-30 22（+8）
+2026-12-20 14 → 2026-12-31 24（+10）
 
 
 ---

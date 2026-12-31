@@ -1,6 +1,6 @@
 # juyterman1000/entroly
 
-⭐ 499 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/juyterman1000/entroly) · [官网](https://juyterman1000.github.io/entroly/docs/index.html) · 个人维护
+⭐ 500 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/juyterman1000/entroly) · [官网](https://juyterman1000.github.io/entroly/docs/index.html) · 个人维护
 
 **面向编码 agent 与 LLM 应用的本地上下文压缩与核验层**
 
@@ -46,13 +46,13 @@ Entroly 为 AI 编码 agent 和 LLM 应用提供 token 效率工具：Context As
 
 ```mermaid
 xychart-beta
-    title "juyterman1000/entroly 星数(近 11 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-24", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 488 --> 500
-    line [489, 491, 492, 493, 495, 496, 495, 496, 497, 498, 499]
+    title "juyterman1000/entroly 星数(近 12 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 488 --> 501
+    line [489, 491, 492, 493, 495, 496, 495, 496, 497, 498, 499, 500]
 ```
 
-2026-12-01 489 → 2026-12-30 499（+10）
+2026-12-02 489 → 2026-12-31 500（+11）
 
 
 ---

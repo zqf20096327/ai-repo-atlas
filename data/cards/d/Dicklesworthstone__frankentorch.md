@@ -1,6 +1,6 @@
 # Dicklesworthstone/frankentorch
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Dicklesworthstone/frankentorch) · [官网](https://frankentorch.com) · 个人维护
 
 **PyTorch 的内存安全 Rust 清室重实现，面向需要确定性训练的开发者**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Dicklesworthstone/frankentorch 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-14", "2026-12-31"]
     y-axis "stars" 16 --> 20
     line [17, 18, 19, 19]
 ```
 
-2026-11-30 17 → 2026-12-29 19（+2）
+2026-12-01 17 → 2026-12-31 19（+2）
 
 
 ---

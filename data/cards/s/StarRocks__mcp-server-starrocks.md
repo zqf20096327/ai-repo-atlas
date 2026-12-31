@@ -1,6 +1,6 @@
 # StarRocks/mcp-server-starrocks
 
-⭐ 201 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/StarRocks/mcp-server-starrocks) · 组织维护
+⭐ 202 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/StarRocks/mcp-server-starrocks) · 组织维护
 
 **连接 AI 助手与 StarRocks 数据库的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "StarRocks/mcp-server-starrocks 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 196 --> 202
-    line [197, 198, 199, 200, 201, 201]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 196 --> 203
+    line [197, 198, 199, 200, 201, 202]
 ```
 
-2026-12-01 197 → 2026-12-30 201（+4）
+2026-12-02 197 → 2026-12-31 202（+5）
 
 
 ---

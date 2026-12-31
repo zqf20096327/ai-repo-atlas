@@ -1,6 +1,6 @@
 # Kminer2053/gongmuwon
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-08-13 · [GitHub](https://github.com/Kminer2053/gongmuwon) · [官网](https://kminer2053.github.io/gongmuwon/) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-08-13 · [GitHub](https://github.com/Kminer2053/gongmuwon) · [官网](https://kminer2053.github.io/gongmuwon/) · 个人维护
 
 **给内网/离线环境公务员的本地 AI 工作台：问答、检索、日程、公文生成**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Kminer2053/gongmuwon 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-12-01 12 → 2026-12-30 12（+0）
+2026-12-02 12 → 2026-12-31 13（+1）
 
 
 ---

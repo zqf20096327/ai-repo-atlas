@@ -46,12 +46,12 @@ Ourogen 是一个 monorepo，包含 Web 聊天应用、Flask 后端、代码 CLI
 ```mermaid
 xychart-beta
     title "anote-ai/Ourogen-Product 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-12-01 36 → 2026-12-30 36（+0）
+2026-12-02 36 → 2026-12-31 36（+0）
 
 
 ---

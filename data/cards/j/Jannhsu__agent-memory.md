@@ -1,6 +1,6 @@
 # Jannhsu/agent-memory
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · JavaScript · 推送 2026-03-20 · [GitHub](https://github.com/Jannhsu/agent-memory) · 个人维护
 
 **面向 AI agent 的自动长期记忆插件：纯 markdown 无向量库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jannhsu/agent-memory 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 14（+1）
 
 
 ---

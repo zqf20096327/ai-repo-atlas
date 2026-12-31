@@ -1,6 +1,6 @@
 # deongdion/OpenSkydive
 
-⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/deongdion/OpenSkydive) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/deongdion/OpenSkydive) · 个人维护
 
 **开源 computer-use 代理：AI 看屏操作鼠标键盘，用户可随时接管**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "deongdion/OpenSkydive 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-25 3 → 2026-12-30 3（+0）
+2026-12-25 3 → 2026-12-31 3（+0）
 
 
 ---

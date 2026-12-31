@@ -1,6 +1,6 @@
 # sturlabragason/fleet
 
-⭐ 12 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sturlabragason/fleet) · [官网](https://sturlabragason.github.io/fleet/) · 个人维护
+⭐ 12 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sturlabragason/fleet) · [官网](https://sturlabragason.github.io/fleet/) · 个人维护
 
 **在单个 tmux 窗口并行运行并监督多个 AI 编码 agent 的 Go 工具**
 
@@ -46,12 +46,12 @@ fleet 将 Copilot CLI、Claude Code、agy、vibe、Pi 等编码 agent 会话放�
 ```mermaid
 xychart-beta
     title "sturlabragason/fleet 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-11-26", "2026-12-12", "2026-12-27", "2026-12-31"]
     y-axis "stars" 7 --> 13
     line [8, 9, 12, 12]
 ```
 
-2026-11-26 8 → 2026-12-30 12（+4）
+2026-11-26 8 → 2026-12-31 12（+4）
 
 
 ---

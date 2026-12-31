@@ -41,6 +41,18 @@
 > L15: - **AI assisted autofill** — Capture photos, and the assistant autofills the items in each bin. Bring your own AI.
 > L67: |**AI (server-wide fallback)**|||
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "akifbayram/openbin 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e02fd03096ec` · [字段定义](../../DATASET.md)*

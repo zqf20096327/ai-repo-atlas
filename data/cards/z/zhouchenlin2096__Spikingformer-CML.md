@@ -1,6 +1,6 @@
 # zhouchenlin2096/Spikingformer-CML
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 49 · Python · Apache-2.0 · 推送 2026-04-16 · [GitHub](https://github.com/zhouchenlin2096/Spikingformer-CML) · 组织维护
 
 **脉冲 Transformer 的 CML 下采样研究代码：SNN 图像识别训练与测试**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhouchenlin2096/Spikingformer-CML 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-30 49 → 2026-12-29 49（+0）
+2026-12-01 49 → 2026-12-31 49（+0）
 
 
 ---

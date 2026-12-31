@@ -1,6 +1,6 @@
 # microsoft/NeuralInvariantRanker
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Slash · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/NeuralInvariantRanker) · 组织维护
 
 **对 LLM 生成的循环不变式进行排序，用于程序验证**
 
@@ -11,7 +11,7 @@ EMNLP 2023 论文的官方代码发布：训练一个神经 ranker，对 GPT-3.5
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ EMNLP 2023 论文的官方代码发布：训练一个神经 ranker，对 GPT-3.5
 ```mermaid
 xychart-beta
     title "microsoft/NeuralInvariantRanker 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

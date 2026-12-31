@@ -1,6 +1,6 @@
 # TUI-NICR/EMSANet
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 71 · Python · Apache-2.0 · 推送 2026-04-22 · [GitHub](https://github.com/TUI-NICR/EMSANet) · 组织维护
 
 **RGB-D 室内场景多任务分割网络：全景分割+朝向估计+场景分类**
 
@@ -11,7 +11,7 @@ EMSANet 论文（IEEE Xplore/arXiv）的官方代码库，基于 PyTorch，在�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ EMSANet 论文（IEEE Xplore/arXiv）的官方代码库，基于 PyTorch，在�
 ```mermaid
 xychart-beta
     title "TUI-NICR/EMSANet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-11-30 71 → 2026-12-29 71（+0）
+2026-12-01 71 → 2026-12-31 71（+0）
 
 
 ---

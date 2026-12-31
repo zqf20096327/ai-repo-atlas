@@ -1,6 +1,6 @@
 # lw-xiong/lw-xiong
 
-⭐ 3 · 推送 2026-12-29 · [GitHub](https://github.com/lw-xiong/lw-xiong) · 个人维护 · 中文 README
+⭐ 4 · 推送 2026-12-30 · [GitHub](https://github.com/lw-xiong/lw-xiong) · 个人维护 · 中文 README
 
 **浙江科技大学 AI 本科生的个人主页与项目清单**
 
@@ -37,6 +37,18 @@ GitHub profile README，展示个人信息、技术栈与学习方向（agentic 
 
 > L10: Undergrad Freshman at Zhejiang University of Science and Technology, majoring in AI.
 > L34: |**Silica**|Native Rust/GPUI knowledge base — opens Obsidian vaults unchanged.|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lw-xiong/lw-xiong 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

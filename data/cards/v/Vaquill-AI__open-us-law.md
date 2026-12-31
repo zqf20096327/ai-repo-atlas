@@ -1,6 +1,6 @@
 # Vaquill-AI/open-us-law
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 105 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Vaquill-AI/open-us-law) · [官网](https://huggingface.co/datasets/vaquill/open-us-law) · 组织维护
 
 **面向研究者的美国一手法律开放数据集，含采集管线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Vaquill-AI/open-us-law 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-04", "2026-12-13", "2026-12-29"]
-    y-axis "stars" 97 --> 105
-    line [98, 100, 101, 104, 104]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-04", "2026-12-13", "2026-12-31"]
+    y-axis "stars" 97 --> 106
+    line [98, 100, 101, 104, 105]
 ```
 
-2026-11-22 98 → 2026-12-29 104（+6）
+2026-11-23 98 → 2026-12-31 105（+7）
 
 
 ---

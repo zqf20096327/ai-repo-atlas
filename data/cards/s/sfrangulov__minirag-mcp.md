@@ -1,6 +1,6 @@
 # sfrangulov/minirag-mcp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 58 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/sfrangulov/minirag-mcp) · 个人维护
 
 **本地运行的 RAG MCP 服务器：为文档文件夹提供混合检索**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sfrangulov/minirag-mcp 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-28", "2026-12-31"]
     y-axis "stars" 56 --> 60
-    line [59, 58, 57, 57]
+    line [59, 58, 57, 58]
 ```
 
-2026-11-30 59 → 2026-12-29 57（-2）
+2026-12-01 59 → 2026-12-31 58（-1）
 
 
 ---

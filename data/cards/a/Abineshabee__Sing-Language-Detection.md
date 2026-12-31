@@ -1,6 +1,6 @@
 # Abineshabee/Sing-Language-Detection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 44 · Python · 推送 2026-03-08 · [GitHub](https://github.com/Abineshabee/Sing-Language-Detection) · 个人维护
 
 **基于 CNN 与 OpenCV 的 ASL 字母手势实时识别系统**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Abineshabee/Sing-Language-Detection 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-30 44 → 2026-12-29 44（+0）
+2026-12-01 44 → 2026-12-31 44（+0）
 
 
 ---

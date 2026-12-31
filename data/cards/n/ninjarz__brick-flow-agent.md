@@ -1,6 +1,6 @@
 # ninjarz/brick-flow-agent
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ninjarz/brick-flow-agent) · [官网](https://ninjarz.github.io/brick-flow-agent/) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ninjarz/brick-flow-agent) · [官网](https://ninjarz.github.io/brick-flow-agent/) · 个人维护 · 中文 README
 
 **浏览器 3D 积木搭建工作台，可选 LLM 从提示/图片生成模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ninjarz/brick-flow-agent 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-30"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-26", "2026-12-31"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-12-26 12 → 2026-12-30 12（+0）
+2026-12-26 12 → 2026-12-31 11（-1）
 
 
 ---

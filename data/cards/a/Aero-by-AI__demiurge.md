@@ -1,6 +1,6 @@
 # Aero-by-AI/demiurge
 
-⭐ 24 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Aero-by-AI/demiurge) · 个人维护
+⭐ 79 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Aero-by-AI/demiurge) · 个人维护
 
 **从 SSD 直读、纯 CPU 运行 Qwen4-35B 的 C++ 推理调试引擎**
 
@@ -41,6 +41,18 @@
 > L10: **Demiurge** is an engine in C++, written from zero, for the Qwen4 35B (a mixture of experts; 30 of its 40 layers a
 > L12: It is not only an engine that answers. Every piece of the model has an address and a socket, and so it is also a **
 > L97: - **To debug another engine.** Demiurge works beside the engine you already use (gufo, llama.cpp): it follows gufo'
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Aero-by-AI/demiurge 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 19 --> 84
+    line [24, 79]
+```
+
+2026-12-30 24 → 2026-12-31 79（+55）
 
 
 ---

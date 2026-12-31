@@ -1,6 +1,6 @@
 # niobium617/prompt-reverse-engineer-skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/niobium617/prompt-reverse-engineer-skill) · 个人维护 · 中文 README
 
 **给创作者把视频/图片/文案反推成各模型格式提示词的 Agent 技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "niobium617/prompt-reverse-engineer-skill 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-15", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 14 --> 19
-    line [15, 16, 17, 18, 18]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-15", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 14 --> 20
+    line [15, 16, 17, 18, 19]
 ```
 
-2026-11-30 15 → 2026-12-29 18（+3）
+2026-12-01 15 → 2026-12-31 19（+4）
 
 
 ---

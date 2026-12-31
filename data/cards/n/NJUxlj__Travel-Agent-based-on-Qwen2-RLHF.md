@@ -1,6 +1,6 @@
 # NJUxlj/Travel-Agent-based-on-Qwen2-RLHF
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 84 · Python · 推送 2026-07-06 · [GitHub](https://github.com/NJUxlj/Travel-Agent-based-on-Qwen2-RLHF) · 个人维护 · 中文 README
 
 **基于Qwen2.5微调+RLHF+RAG的旅游路径规划智能体项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NJUxlj/Travel-Agent-based-on-Qwen2-RLHF 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-31"]
     y-axis "stars" 82 --> 85
     line [83, 84, 84]
 ```
 
-2026-11-30 83 → 2026-12-29 84（+1）
+2026-12-01 83 → 2026-12-31 84（+1）
 
 
 ---

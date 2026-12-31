@@ -40,6 +40,18 @@ NLPCC 2026 共享任务 4 的官方仓库：提供 CN-Buzz2Portfolio 基准的�
 > L56: This task evaluates the ability of LLM-based Investment Advisor Agents to perform complex reasoning and quantitativ
 > L71: * **Dataset and DataLoader**: The Dataset, corresponding DataLoader, and Starter Kit are now **officially released*
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "splash-li/NLPCC2026-Shared-Task-4 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-30 11 → 2026-12-31 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5fd7accd09ca` · [字段定义](../../DATASET.md)*

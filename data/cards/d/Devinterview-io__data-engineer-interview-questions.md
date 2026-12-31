@@ -1,6 +1,6 @@
 # Devinterview-io/data-engineer-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 109 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/data-engineer-interview-questions) · 组织维护
 
 **数据工程师面试题库：100 道问答与解析**
 
@@ -44,12 +44,12 @@ Devinterview.io 维护的数据工程师面试准备资料仓库，以 Markdown 
 ```mermaid
 xychart-beta
     title "Devinterview-io/data-engineer-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 107 --> 109
-    line [108, 108]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 107 --> 110
+    line [108, 109]
 ```
 
-2026-11-30 108 → 2026-12-29 108（+0）
+2026-12-01 108 → 2026-12-31 109（+1）
 
 
 ---

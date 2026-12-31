@@ -1,6 +1,6 @@
 # bingcheng1998/HyperQuest
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Jupyter Notebook · 推送 2026-01-11 · [GitHub](https://github.com/bingcheng1998/HyperQuest) · 个人维护 · 中文 README
 
 **帮 ML 初学者建立超参数选择直觉的教学网页应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bingcheng1998/HyperQuest 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

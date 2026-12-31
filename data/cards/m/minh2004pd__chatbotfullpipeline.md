@@ -1,6 +1,6 @@
 # minh2004pd/chatbotfullpipeline
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Python · 推送 2026-04-22 · [GitHub](https://github.com/minh2004pd/chatbotfullpipeline) · [官网](https://d3qrt08bgfyl3d.cloudfront.net/) · 个人维护
 
 **多模态 AI 研究助手：RAG、长期记忆、实时转录与 Wiki 知识库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "minh2004pd/chatbotfullpipeline 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

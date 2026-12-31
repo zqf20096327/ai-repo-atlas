@@ -1,6 +1,6 @@
 # lifeidle/comfyui-5090-24gb-local-image-video-music-uncensored-benchmark
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 36 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lifeidle/comfyui-5090-24gb-local-image-video-music-uncensored-benchmark) · [官网](https://lifeidle.github.io/comfyui-5090-24gb-local-image-video-music-uncensored-benchmark/) · 个人维护 · 中文 README
 
 **RTX 5090 24GB 本地 ComfyUI 模型实测基准与选型清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lifeidle/comfyui-5090-24gb-local-image-video-music-uncensored-benchmark 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-12-28 36 → 2026-12-29 36（+0）
+2026-12-28 36 → 2026-12-31 36（+0）
 
 
 ---

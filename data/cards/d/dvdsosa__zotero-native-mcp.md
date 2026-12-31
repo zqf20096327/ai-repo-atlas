@@ -1,6 +1,6 @@
 # dvdsosa/zotero-native-mcp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/dvdsosa/zotero-native-mcp) · [官网](https://github.com/dvdsosa/zotero-native-mcp#readme) · 个人维护
 
 **连接 Zotero 10+ 与 MCP 客户端的本地读写 MCP server**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dvdsosa/zotero-native-mcp 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-31"]
     y-axis "stars" 15 --> 20
     line [16, 17, 19, 19]
 ```
 
-2026-11-30 16 → 2026-12-29 19（+3）
+2026-12-01 16 → 2026-12-31 19（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # AgentAnycast/agentanycast
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 74 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/AgentAnycast/agentanycast) · 组织维护
 
 **给 AI Agent 提供跨网络 P2P 互联与任务路由的基础设施**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AgentAnycast/agentanycast 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 73 --> 82
     line [81, 75, 74, 74]
 ```
 
-2026-11-30 81 → 2026-12-29 74（-7）
+2026-12-01 81 → 2026-12-31 74（-7）
 
 
 ---

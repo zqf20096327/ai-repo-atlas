@@ -1,6 +1,6 @@
 # arch3rPro/1Panel-Appstore
 
-⭐ 242 · CSS · MIT · 推送 2026-12-28 · [GitHub](https://github.com/arch3rPro/1Panel-Appstore) · [官网](https://arch3rpro.github.io/appstore) · 个人维护 · 中文 README
+⭐ 242 · CSS · MIT · 推送 2026-12-29 · [GitHub](https://github.com/arch3rPro/1Panel-Appstore) · [官网](https://arch3rpro.github.io/appstore) · 个人维护 · 中文 README
 
 **1Panel 面板的第三方应用商店合集仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arch3rPro/1Panel-Appstore 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-14", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-06", "2026-12-14", "2026-12-31"]
     y-axis "stars" 238 --> 243
     line [239, 240, 241, 242, 242]
 ```
 
-2026-12-01 239 → 2026-12-30 242（+3）
+2026-12-02 239 → 2026-12-31 242（+3）
 
 
 ---

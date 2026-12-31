@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_LangExtract
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Python · 推送 2026-08-11 · [GitHub](https://github.com/47thtechcorner/RayCodes_LangExtract) · [官网](https://youtu.be/edwCp-cSfOc) · 个人维护
 
 **本地 Ollama 模型驱动的文档结构化信息抽取工具，带字符级溯源**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "47thtechcorner/RayCodes_LangExtract 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

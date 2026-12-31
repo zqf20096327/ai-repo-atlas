@@ -1,6 +1,6 @@
 # umfieldrobotics/SurfSLAM_Stereo
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Python · 推送 2026-09-18 · [GitHub](https://github.com/umfieldrobotics/SurfSLAM_Stereo) · [官网](https://umfieldrobotics.github.io/SurfSLAM/) · 组织维护
 
 **水下双目深度估计与实时 SLAM 的训练推理代码（科研论文配套）**
 
@@ -46,12 +46,12 @@ SurfSLAM 论文的立体视觉训练与推理代码：用仿真数据加自监�
 ```mermaid
 xychart-beta
     title "umfieldrobotics/SurfSLAM_Stereo 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-31"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-30 16 → 2026-12-29 17（+1）
+2026-12-01 16 → 2026-12-31 17（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # jiangylin5-hue/meta-ads-agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 84 · Python · 推送 2026-10-19 · [GitHub](https://github.com/jiangylin5-hue/meta-ads-agent) · 个人维护
 
 **面向 Meta 广告运营的有界 AI 副驾驶，带审批式草稿工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jiangylin5-hue/meta-ads-agent 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-31"]
     y-axis "stars" 81 --> 85
     line [82, 83, 84, 84]
 ```
 
-2026-11-30 82 → 2026-12-29 84（+2）
+2026-12-01 82 → 2026-12-31 84（+2）
 
 
 ---

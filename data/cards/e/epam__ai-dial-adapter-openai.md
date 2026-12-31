@@ -1,6 +1,6 @@
 # epam/ai-dial-adapter-openai
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/epam/ai-dial-adapter-openai) · [官网](https://dialx.ai) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/epam/ai-dial-adapter-openai) · [官网](https://dialx.ai) · 组织维护
 
 **将 Azure OpenAI 等模型接入 AI DIAL API 的适配器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "epam/ai-dial-adapter-openai 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-01 18 → 2026-12-30 18（+0）
+2026-12-02 18 → 2026-12-31 18（+0）
 
 
 ---

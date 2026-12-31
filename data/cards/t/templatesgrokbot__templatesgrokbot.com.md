@@ -1,6 +1,6 @@
 # templatesgrokbot/templatesgrokbot.com
 
-⭐ 34 · MIT · 推送 2026-12-28 · [GitHub](https://github.com/templatesgrokbot/templatesgrokbot.com) · [官网](https://templatesgrokbot.com/) · 组织维护
+⭐ 35 · MIT · 推送 2026-12-28 · [GitHub](https://github.com/templatesgrokbot/templatesgrokbot.com) · [官网](https://templatesgrokbot.com/) · 组织维护
 
 **11,000+ Grok Bot 即用模板库，按职业组织并经 MCP 接入**
 
@@ -45,12 +45,12 @@ TemplatesGrokBot.com 的配套仓库，收录 11,184 个 Grok Bot 模板，按 2
 ```mermaid
 xychart-beta
     title "templatesgrokbot/templatesgrokbot.com 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 31 --> 35
-    line [32, 33, 34, 34]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 31 --> 36
+    line [32, 33, 34, 35]
 ```
 
-2026-12-01 32 → 2026-12-30 34（+2）
+2026-12-02 32 → 2026-12-31 35（+3）
 
 
 ---

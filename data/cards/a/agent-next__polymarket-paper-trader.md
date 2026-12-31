@@ -1,6 +1,6 @@
 # agent-next/polymarket-paper-trader
 
-⭐ 510 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/agent-next/polymarket-paper-trader) · [官网](https://polymarket-leaderboard.com) · 组织维护
+⭐ 511 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/agent-next/polymarket-paper-trader) · [官网](https://polymarket-leaderboard.com) · 组织维护
 
 **面向 AI agent 的 Polymarket 模拟盘交易环境与评测工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "agent-next/polymarket-paper-trader 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-26", "2026-12-30"]
+    title "agent-next/polymarket-paper-trader 星数(近 11 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-26", "2026-12-30", "2026-12-31"]
     y-axis "stars" 505 --> 513
-    line [506, 507, 508, 510, 512, 508, 507, 508, 509, 510]
+    line [506, 507, 508, 510, 512, 508, 507, 508, 509, 510, 511]
 ```
 
-2026-12-01 506 → 2026-12-30 510（+4）
+2026-12-02 506 → 2026-12-31 511（+5）
 
 
 ---

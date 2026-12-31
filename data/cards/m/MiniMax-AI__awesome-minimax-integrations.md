@@ -1,6 +1,6 @@
 # MiniMax-AI/awesome-minimax-integrations
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 82 · 推送 2026-01-30 · [GitHub](https://github.com/MiniMax-AI/awesome-minimax-integrations) · 组织维护 · 中文 README
 
 **MiniMax 多模态 API 集成应用策展清单**
 
@@ -44,12 +44,12 @@ MiniMax 维护的第三方应用集成清单：罗列接入 MiniMax 多模态 AP
 ```mermaid
 xychart-beta
     title "MiniMax-AI/awesome-minimax-integrations 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-25", "2026-12-31"]
     y-axis "stars" 80 --> 83
     line [82, 81, 82, 82]
 ```
 
-2026-11-30 82 → 2026-12-29 82（+0）
+2026-12-01 82 → 2026-12-31 82（+0）
 
 
 ---

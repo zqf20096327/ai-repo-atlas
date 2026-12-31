@@ -1,6 +1,6 @@
 # CascadeProtocol/Cascade
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 27 · TypeScript · MIT · 推送 2026-06-22 · [GitHub](https://github.com/CascadeProtocol/Cascade) · 组织维护
 
 **Solana 跨 DEX 套利扫描器：Claude agent 评估并执行价差机会**
 
@@ -11,7 +11,7 @@ TypeScript/Bun 实现的自动化套利程序：每 3 秒并行拉取 Jupiter、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ TypeScript/Bun 实现的自动化套利程序：每 3 秒并行拉取 Jupiter、
 ```mermaid
 xychart-beta
     title "CascadeProtocol/Cascade 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 27（+0）
 
 
 ---

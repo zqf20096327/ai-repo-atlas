@@ -1,6 +1,6 @@
 # YuriKovalov22/the-finn
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 27 · Lua · MIT · 推送 2026-09-17 · [GitHub](https://github.com/YuriKovalov22/the-finn) · [官网](https://github.com/YuriKovalov22/the-finn/blob/main/docs/how-he-decides-what-to-say.md) · 个人维护
 
 **跑在 OpenWrt 路由器上的 LLM 网络观察 agent，用 Telegram 发言**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YuriKovalov22/the-finn 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 27（+0）
 
 
 ---

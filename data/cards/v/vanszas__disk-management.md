@@ -1,6 +1,6 @@
 # vanszas/disk-management
 
-⭐ 8 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/vanszas/disk-management) · [官网](https://vanszas.github.io/disk-management/) · 个人维护
+⭐ 9 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/vanszas/disk-management) · [官网](https://vanszas.github.io/disk-management/) · 个人维护
 
 **Windows 磁盘分析与缓存清理工具，含 GPU/Ollama 监控**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "vanszas/disk-management 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 3 --> 9
-    line [4, 8]
+    title "vanszas/disk-management 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 10
+    line [4, 8, 9]
 ```
 
-2026-12-28 4 → 2026-12-30 8（+4）
+2026-12-28 4 → 2026-12-31 9（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # gia-uh/autogoal
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 215 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/gia-uh/autogoal) · [官网](https://autogoal.uhgia.org) · 组织维护
 
 **AutoML/程序合成 Python 框架：自动搜索最优机器学习流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gia-uh/autogoal 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 214 --> 216
     line [215, 215]
 ```
 
-2026-11-30 215 → 2026-12-29 215（+0）
+2026-12-01 215 → 2026-12-31 215（+0）
 
 
 ---

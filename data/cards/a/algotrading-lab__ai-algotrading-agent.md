@@ -1,6 +1,6 @@
 # algotrading-lab/ai-algotrading-agent
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 129 · Python · MIT · 推送 2026-06-17 · [GitHub](https://github.com/algotrading-lab/ai-algotrading-agent) · 组织维护
 
 **加密货币算法交易框架（TypeScript）：回测与逐 tick 重放**
 
@@ -11,7 +11,7 @@ TypeScript 编写的加密货币算法交易工具包，由原 Python 框架移�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ TypeScript 编写的加密货币算法交易工具包，由原 Python 框架移�
 ```mermaid
 xychart-beta
     title "algotrading-lab/ai-algotrading-agent 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-19", "2026-12-31"]
     y-axis "stars" 126 --> 130
     line [127, 128, 129, 129]
 ```
 
-2026-11-30 127 → 2026-12-29 129（+2）
+2026-12-01 127 → 2026-12-31 129（+2）
 
 
 ---

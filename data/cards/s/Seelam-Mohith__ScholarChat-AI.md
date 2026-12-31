@@ -1,6 +1,6 @@
 # Seelam-Mohith/ScholarChat-AI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · 推送 2026-09-25 · [GitHub](https://github.com/Seelam-Mohith/ScholarChat-AI) · [官网](https://scholarchat-ai.streamlit.app) · 个人维护
 
 **学生上传课程大纲 PDF，用文字或语音提问获得基于文档的回答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Seelam-Mohith/ScholarChat-AI 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

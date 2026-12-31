@@ -1,6 +1,6 @@
 # amandamode/mcd-solo-meal
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · Python · 推送 2026-11-11 · [GitHub](https://github.com/amandamode/mcd-solo-meal) · 个人维护 · 中文 README
 
 **给独居人群的麦当劳一人食点餐决策与陪伴 Skill**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "amandamode/mcd-solo-meal 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

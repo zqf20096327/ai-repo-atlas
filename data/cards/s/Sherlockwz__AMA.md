@@ -44,13 +44,13 @@ ACL 2026 论文 AMA 的官方代码库：通过 Constructor/Retriever/Judge/Refr
 
 ```mermaid
 xychart-beta
-    title "Sherlockwz/AMA 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "Sherlockwz/AMA 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 114 --> 117
-    line [115, 116]
+    line [115, 116, 116]
 ```
 
-2026-12-01 115 → 2026-12-30 116（+1）
+2026-12-02 115 → 2026-12-31 116（+1）
 
 
 ---

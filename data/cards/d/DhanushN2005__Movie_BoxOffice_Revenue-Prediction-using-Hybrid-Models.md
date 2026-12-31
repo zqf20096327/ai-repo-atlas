@@ -1,6 +1,6 @@
 # DhanushN2005/Movie_BoxOffice_Revenue-Prediction-using-Hybrid-Models
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · HTML · 推送 2026-01-09 · [GitHub](https://github.com/DhanushN2005/Movie_BoxOffice_Revenue-Prediction-using-Hybrid-Models) · 个人维护
 
 **电影上映前预测票房收入的机器学习项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DhanushN2005/Movie_BoxOffice_Revenue-Prediction-using-Hybrid-Models 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

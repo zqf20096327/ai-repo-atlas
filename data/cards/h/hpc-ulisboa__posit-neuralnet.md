@@ -1,6 +1,6 @@
 # hpc-ulisboa/posit-neuralnet
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · C++ · MIT · 推送 2026-08-17 · [GitHub](https://github.com/hpc-ulisboa/posit-neuralnet) · [官网](https://arxiv.org/abs/2105.00053) · 组织维护
 
 **C++ 深度学习框架：用 posit 数值格式做神经网络训练与推理**
 
@@ -11,7 +11,7 @@ C++ 实现的深度学习训练与测试框架，用 posit 数值格式替代浮
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ C++ 实现的深度学习训练与测试框架，用 posit 数值格式替代浮
 ```mermaid
 xychart-beta
     title "hpc-ulisboa/posit-neuralnet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

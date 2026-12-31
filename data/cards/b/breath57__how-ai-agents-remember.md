@@ -1,6 +1,6 @@
 # breath57/how-ai-agents-remember
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 46 · 推送 2026-06-17 · [GitHub](https://github.com/breath57/how-ai-agents-remember) · 个人维护 · 中文 README
 
 **5 个开源 AI Agent 记忆系统的源码级逆向分析文集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "breath57/how-ai-agents-remember 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-30 46 → 2026-12-29 46（+0）
+2026-12-01 46 → 2026-12-31 46（+0）
 
 
 ---

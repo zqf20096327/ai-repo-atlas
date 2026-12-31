@@ -1,6 +1,6 @@
 # coldxiangyu163/prompt-vault
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 13 · Python · 推送 2026-04-09 · [GitHub](https://github.com/coldxiangyu163/prompt-vault) · [官网](https://coldxiangyu163.github.io/prompt-vault) · 个人维护 · 中文 README
 
 **AI 生图提示词视觉图库：2500+ 提示词配预览图供搜索复用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "coldxiangyu163/prompt-vault 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

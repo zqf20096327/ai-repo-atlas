@@ -1,6 +1,6 @@
 # animaquill/animaquill
 
-⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/animaquill/animaquill) · [官网](https://animaquill.com) · 个人维护 · 中文 README
+⭐ 55 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/animaquill/animaquill) · [官网](https://animaquill.com) · 个人维护 · 中文 README
 
 **AI 生成动画片段的视频编辑器：AI 做剪辑，人随时接手**
 
@@ -40,6 +40,18 @@
 > L3: **让 AI 做视频，你随时能改。**
 > L5: 说一句，AI 就在时间轴上把动画做出来。哪里不满意，自己动两下，或者框住它再说一句，画面当场就变。
 > L51:  想改多细都行。 画面是 AI 写的网页代码。不会代码，照样能拖、能让它改；会的话，改一行，存一下，预览就变。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "animaquill/animaquill 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 44 --> 56
+    line [45, 55]
+```
+
+2026-12-30 45 → 2026-12-31 55（+10）
 
 
 ---

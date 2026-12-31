@@ -1,6 +1,6 @@
 # vishwaswarup/Artefax
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · TypeScript · 推送 2026-09-15 · [GitHub](https://github.com/vishwaswarup/Artefax) · [官网](https://artefax.onrender.com/) · 个人维护
 
 **解析一份文档后按受众生成多种格式内容的 AI 平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vishwaswarup/Artefax 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

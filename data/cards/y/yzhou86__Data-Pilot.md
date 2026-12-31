@@ -1,6 +1,6 @@
 # yzhou86/Data-Pilot
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 48 · Python · 推送 2026-05-11 · [GitHub](https://github.com/yzhou86/Data-Pilot) · 个人维护 · 中文 README
 
 **面向学生与科研者的数据分析 AI Agent：LLM 驱动 ML 分析**
 
@@ -45,12 +45,12 @@ AI 优先的数据与研究工作台（原名 DataPilot，README 标为 SciPilot
 ```mermaid
 xychart-beta
     title "yzhou86/Data-Pilot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-30 48 → 2026-12-29 48（+0）
+2026-12-01 48 → 2026-12-31 48（+0）
 
 
 ---

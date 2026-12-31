@@ -1,6 +1,6 @@
 # barndog-ai/barndog-cli
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/barndog-ai/barndog-cli) · [官网](https://barndog.dev) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/barndog-ai/barndog-cli) · [官网](https://barndog.dev) · 组织维护
 
 **跨 AI 编码工具统一安装与同步 Skills/MCP/Hooks 的 CLI**
 
@@ -46,12 +46,12 @@ barndog 是 BarnDog 的命令行工具，把 Skills、MCP 服务器、Hooks 和�
 ```mermaid
 xychart-beta
     title "barndog-ai/barndog-cli 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-12", "2026-12-30"]
-    y-axis "stars" 8 --> 13
-    line [9, 10, 11, 12]
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12, 12]
 ```
 
-2026-12-01 9 → 2026-12-30 12（+3）
+2026-12-02 10 → 2026-12-31 12（+2）
 
 
 ---

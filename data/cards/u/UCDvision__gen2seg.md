@@ -1,6 +1,6 @@
 # UCDvision/gen2seg
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 80 · Python · 推送 2026-02-09 · [GitHub](https://github.com/UCDvision/gen2seg) · [官网](https://reachomk.github.io/gen2seg/) · 组织维护
 
 **基于生成模型的通用实例分割方法（ICLR 2026 代码）**
 
@@ -46,12 +46,12 @@ UC Davis 团队在 ICLR 2026 发表的 gen2seg 论文官方代码：将 Stable D
 ```mermaid
 xychart-beta
     title "UCDvision/gen2seg 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 79 --> 81
     line [80, 80]
 ```
 
-2026-11-30 80 → 2026-12-29 80（+0）
+2026-12-01 80 → 2026-12-31 80（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # bing-xu-graphics/light_transformer
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 23 · Python · 推送 2026-10-16 · [GitHub](https://github.com/bing-xu-graphics/light_transformer) · [官网](https://bingxu.tech/projects/2026_lighttransformer/page.html) · 组织维护
 
 **预测全局光照的 3D 光传输嵌入模型（SIGGRAPH 2026 论文代码）**
 
@@ -46,12 +46,12 @@ SIGGRAPH 2026 论文 "A Generalizable Light Transport 3D Embedding for Global Il
 ```mermaid
 xychart-beta
     title "bing-xu-graphics/light_transformer 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 19 --> 23
-    line [20, 21, 22, 22]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 19 --> 24
+    line [20, 21, 22, 23]
 ```
 
-2026-11-30 20 → 2026-12-29 22（+2）
+2026-12-01 20 → 2026-12-31 23（+3）
 
 
 ---

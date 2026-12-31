@@ -1,6 +1,6 @@
 # xlisp/visualization-machine-learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · Python · 推送 2026-06-27 · [GitHub](https://github.com/xlisp/visualization-machine-learning) · 个人维护
 
 **机器学习/深度学习/强化学习可视化代码示例集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xlisp/visualization-machine-learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

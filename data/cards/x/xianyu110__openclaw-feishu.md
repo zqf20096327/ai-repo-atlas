@@ -1,6 +1,6 @@
 # xianyu110/openclaw-feishu
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 39 · 推送 2026-12-23 · [GitHub](https://github.com/xianyu110/openclaw-feishu) · 个人维护 · 中文 README
 
 **Clawdbot 本地 AI 助手安装与接入飞书教程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xianyu110/openclaw-feishu 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 38 --> 41
     line [40, 39, 39]
 ```
 
-2026-11-30 40 → 2026-12-29 39（-1）
+2026-12-01 40 → 2026-12-31 39（-1）
 
 
 ---

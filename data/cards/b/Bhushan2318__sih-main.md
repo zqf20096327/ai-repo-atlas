@@ -1,6 +1,6 @@
 # Bhushan2318/sih-main
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Bhushan2318/sih-main) · [官网](https://sanket-a0dd.onrender.com) · 个人维护
 
 **面向印度 666 个区县的中期天气预报失误概率预测系统**
 
@@ -11,7 +11,7 @@ SIH 2026 赛题（MoES）的参赛项目：对 NOAA GEFS 预报，逐区县、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ SIH 2026 赛题（MoES）的参赛项目：对 NOAA GEFS 预报，逐区县、�
 ```mermaid
 xychart-beta
     title "Bhushan2318/sih-main 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

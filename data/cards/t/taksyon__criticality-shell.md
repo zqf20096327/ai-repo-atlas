@@ -1,6 +1,6 @@
 # taksyon/criticality-shell
 
-⭐ 4 · QML · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/taksyon/criticality-shell) · 个人维护
+⭐ 4 · QML · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/taksyon/criticality-shell) · 个人维护
 
 **以核电站控制室为造型的 Hyprland 桌面 Shell，内置 Claude 助手**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "taksyon/criticality-shell 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-30"]
+    title "taksyon/criticality-shell 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-26 3 → 2026-12-30 4（+1）
+2026-12-26 3 → 2026-12-31 4（+1）
 
 
 ---

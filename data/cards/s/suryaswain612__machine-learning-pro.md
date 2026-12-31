@@ -1,6 +1,6 @@
 # suryaswain612/machine-learning-pro
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · 推送 2026-08-24 · [GitHub](https://github.com/suryaswain612/machine-learning-pro) · 个人维护
 
 **机器学习结构化学习路径仓库：从基础到进阶的笔记与代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "suryaswain612/machine-learning-pro 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

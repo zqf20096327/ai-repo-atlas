@@ -1,6 +1,6 @@
 # liiiiiiiiil/coding-agent-from-scratch
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 99 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/liiiiiiiiil/coding-agent-from-scratch) · 个人维护 · 中文 README
 
 **教程仓库：教开发者用纯 Python 从零搭建编程 Agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liiiiiiiiil/coding-agent-from-scratch 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-28", "2026-12-31"]
     y-axis "stars" 97 --> 109
     line [106, 108, 103, 98, 99, 99]
 ```
 
-2026-11-30 106 → 2026-12-29 99（-7）
+2026-12-01 106 → 2026-12-31 99（-7）
 
 
 ---

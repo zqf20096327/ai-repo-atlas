@@ -1,6 +1,6 @@
 # KernelTuner/kernel_tuner
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 430 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/KernelTuner/kernel_tuner) · [官网](https://kerneltuner.github.io/kernel_tuner/) · 组织维护
 
 **面向 GPU 开发者的内核自动调优工具库**
 
@@ -11,7 +11,7 @@ Python 编写的 GPU 内核自动调优工具：作为外部工具对现有 CUDA
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Python 编写的 GPU 内核自动调优工具：作为外部工具对现有 CUDA
 ```mermaid
 xychart-beta
     title "KernelTuner/kernel_tuner 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-21", "2026-12-31"]
     y-axis "stars" 426 --> 432
-    line [427, 428, 429, 430, 431, 431]
+    line [427, 428, 429, 430, 431, 430]
 ```
 
-2026-11-30 427 → 2026-12-29 431（+4）
+2026-12-01 427 → 2026-12-31 430（+3）
 
 
 ---

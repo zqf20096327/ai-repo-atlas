@@ -1,6 +1,6 @@
 # parvvaresh/SnappFood
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · Python · 推送 2026-01-29 · [GitHub](https://github.com/parvvaresh/SnappFood) · [官网](https://parvvaresh.github.io/SnappFood/) · 个人维护
 
 **波斯语评论情感分析 Flask Web 应用（经典 ML 与 LSTM 对比）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "parvvaresh/SnappFood 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-31 25（+0）
 
 
 ---

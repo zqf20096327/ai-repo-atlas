@@ -1,6 +1,6 @@
 # igrigorik/decisiontree
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 1,505 · Ruby · MIT · 推送 2026-12-27 · [GitHub](https://github.com/igrigorik/decisiontree) · 个人维护
 
 **纯 Ruby 零依赖决策树学习库，支持离散与连续特征分类**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "igrigorik/decisiontree 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 1504 --> 1506
     line [1505, 1505]
 ```
 
-2026-12-28 1,505 → 2026-12-29 1,505（+0）
+2026-12-28 1,505 → 2026-12-31 1,505（+0）
 
 
 ---

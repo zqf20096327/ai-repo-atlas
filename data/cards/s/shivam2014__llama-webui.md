@@ -1,6 +1,6 @@
 # shivam2014/llama-webui
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-10-28 · [GitHub](https://github.com/shivam2014/llama-webui) · 个人维护
 
 **为任何 OpenAI 兼容后端独立运行 llama.cpp 聊天界面的 Python 代理服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shivam2014/llama-webui 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-28 10 → 2026-12-29 10（+0）
+2026-12-28 10 → 2026-12-31 10（+0）
 
 
 ---

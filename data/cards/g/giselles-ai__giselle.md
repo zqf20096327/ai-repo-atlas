@@ -1,6 +1,6 @@
 # giselles-ai/giselle
 
-⭐ 565 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/giselles-ai/giselle) · [官网](https://giselles.ai) · 组织维护
+⭐ 565 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/giselles-ai/giselle) · [官网](https://giselles.ai) · 组织维护
 
 **开源 AI agent 工作流构建工具，支持本地/自托管运行**
 
@@ -47,12 +47,12 @@ Giselle 是一个开源 AI 工作流工具，面向本地与自托管部署，�
 ```mermaid
 xychart-beta
     title "giselles-ai/giselle 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-20", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-20", "2026-12-31"]
     y-axis "stars" 560 --> 566
     line [561, 562, 563, 564, 565, 565]
 ```
 
-2026-12-01 561 → 2026-12-30 565（+4）
+2026-12-02 561 → 2026-12-31 565（+4）
 
 
 ---

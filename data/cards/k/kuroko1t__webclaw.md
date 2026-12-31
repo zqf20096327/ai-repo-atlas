@@ -1,6 +1,6 @@
 # kuroko1t/webclaw
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/kuroko1t/webclaw) · [官网](https://github.com/kuroko1t/webclaw) · 个人维护
 
 **MCP 浏览器代理：让 Claude/Cursor 等 MCP 客户端操控真实 Chrome**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kuroko1t/webclaw 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

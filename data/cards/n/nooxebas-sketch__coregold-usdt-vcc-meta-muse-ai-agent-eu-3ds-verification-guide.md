@@ -1,6 +1,6 @@
 # nooxebas-sketch/coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide
 
-⭐ 33 · 推送 2026-12-22 · [GitHub](https://github.com/nooxebas-sketch/coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 39 · 推送 2026-12-22 · [GitHub](https://github.com/nooxebas-sketch/coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向欧洲用户讲解 3DS 验证并提供 CoreGold 虚拟卡绑定钱包教程**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "nooxebas-sketch/coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide 星数(近 4 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 5 --> 35
-    line [7, 21, 24, 33]
+    title "nooxebas-sketch/coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide 星数(近 5 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 42
+    line [7, 21, 24, 33, 39]
 ```
 
-2026-12-23 7 → 2026-12-30 33（+26）
+2026-12-23 7 → 2026-12-31 39（+32）
 
 
 ---

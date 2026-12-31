@@ -1,6 +1,6 @@
 # huggingface/finepdfs
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 191 · Python · NOASSERTION · 推送 2026-01-09 · [GitHub](https://github.com/huggingface/finepdfs) · [官网](https://huggingface.co/datasets/HuggingFaceFW/finepdfs) · 组织维护
 
 **FinePDFs 数据集的端到端 PDF 数据处理流水线代码**
 
@@ -11,7 +11,7 @@ HuggingFace 团队随 FinePDFs 数据集发布的代码库：对大规模 Common
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ HuggingFace 团队随 FinePDFs 数据集发布的代码库：对大规模 Common
 ```mermaid
 xychart-beta
     title "huggingface/finepdfs 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 189 --> 192
     line [190, 191, 191]
 ```
 
-2026-11-30 190 → 2026-12-29 191（+1）
+2026-12-01 190 → 2026-12-31 191（+1）
 
 
 ---

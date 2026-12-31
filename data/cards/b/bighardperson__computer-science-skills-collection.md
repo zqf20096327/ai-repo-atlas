@@ -1,6 +1,6 @@
 # bighardperson/computer-science-skills-collection
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 73 · Python · NOASSERTION · 推送 2026-04-26 · [GitHub](https://github.com/bighardperson/computer-science-skills-collection) · 个人维护 · 中文 README
 
 **计算机专业 Claude Code/OpenClaw 风格技能合集（610 条）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "bighardperson/computer-science-skills-collection 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-19", "2026-12-31"]
     y-axis "stars" 70 --> 74
     line [71, 72, 73, 73]
 ```
 
-2026-11-30 71 → 2026-12-29 73（+2）
+2026-12-01 71 → 2026-12-31 73（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ThirdKeyAI/agentsniff
 
-⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ThirdKeyAI/agentsniff) · [官网](https://docs.agentsniff.org) · 组织维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ThirdKeyAI/agentsniff) · [官网](https://docs.agentsniff.org) · 组织维护
 
 **Rust 网络扫描器：发现网络中的 AI agent 基础设施**
 
@@ -47,12 +47,12 @@ AgentSniff 是一个用 Rust 编写的网络扫描工具，通过主动探测、
 ```mermaid
 xychart-beta
     title "ThirdKeyAI/agentsniff 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-31"]
     y-axis "stars" 14 --> 17
     line [16, 15, 15]
 ```
 
-2026-12-01 16 → 2026-12-30 15（-1）
+2026-12-02 16 → 2026-12-31 15（-1）
 
 
 ---

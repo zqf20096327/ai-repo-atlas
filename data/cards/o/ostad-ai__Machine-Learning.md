@@ -1,6 +1,6 @@
 # ostad-ai/Machine-Learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 33 · Jupyter Notebook · 推送 2026-07-03 · [GitHub](https://github.com/ostad-ai/Machine-Learning) · 个人维护
 
 **机器学习与数据科学的 Python 教学笔记本合集（39 篇）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ostad-ai/Machine-Learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-30 33 → 2026-12-29 33（+0）
+2026-12-01 33 → 2026-12-31 33（+0）
 
 
 ---

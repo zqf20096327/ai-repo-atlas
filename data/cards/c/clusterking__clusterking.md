@@ -1,6 +1,6 @@
 # clusterking/clusterking
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/clusterking/clusterking) · [官网](http://clusterking.rtfd.io/) · 组织维护
 
 **高能物理中直方图集合的聚类与基准点选取框架**
 
@@ -11,7 +11,7 @@ Python 包，提供对直方图（或其他高维数据）集合进行聚类并�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Python 包，提供对直方图（或其他高维数据）集合进行聚类并�
 ```mermaid
 xychart-beta
     title "clusterking/clusterking 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

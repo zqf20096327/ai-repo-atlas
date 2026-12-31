@@ -1,6 +1,6 @@
 # Arenukvern/mcp_flutter
 
-⭐ 404 · Dart · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Arenukvern/mcp_flutter) · [官网](https://docs.page/arenukvern/mcp_flutter) · 个人维护
+⭐ 405 · Dart · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Arenukvern/mcp_flutter) · [官网](https://docs.page/arenukvern/mcp_flutter) · 个人维护
 
 **让 AI 代理检查并驱动运行中 Flutter 应用的 MCP 工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Arenukvern/mcp_flutter 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-13", "2026-12-16", "2026-12-24", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 400 --> 405
-    line [401, 402, 403, 402, 403, 404, 404]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-13", "2026-12-16", "2026-12-24", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 400 --> 406
+    line [401, 402, 403, 402, 403, 404, 405]
 ```
 
-2026-12-01 401 → 2026-12-30 404（+3）
+2026-12-02 401 → 2026-12-31 405（+4）
 
 
 ---

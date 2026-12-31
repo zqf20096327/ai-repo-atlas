@@ -1,6 +1,6 @@
 # chaoleiyv/polymarket-whale-watcher
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 219 · Python · 推送 2026-05-06 · [GitHub](https://github.com/chaoleiyv/polymarket-whale-watcher) · 个人维护
 
 **监控 Polymarket 巨额交易的 AI 情报工具，输出信息不对称评分**
 
@@ -46,12 +46,12 @@ Python 3.10+ 程序：实时监控 Polymarket 700+ 活跃市场（按交易量�
 ```mermaid
 xychart-beta
     title "chaoleiyv/polymarket-whale-watcher 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-22", "2026-12-31"]
     y-axis "stars" 218 --> 221
     line [219, 220, 219, 219]
 ```
 
-2026-11-30 219 → 2026-12-29 219（+0）
+2026-12-01 219 → 2026-12-31 219（+0）
 
 
 ---

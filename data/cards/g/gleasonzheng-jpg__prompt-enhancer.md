@@ -1,6 +1,6 @@
 # gleasonzheng-jpg/prompt-enhancer
 
-⭐ 3 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/gleasonzheng-jpg/prompt-enhancer) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gleasonzheng-jpg/prompt-enhancer) · 个人维护 · 中文 README
 
 **给 coding agent 用的提示词增强 Skill：保留原意改写为可执行规格**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gleasonzheng-jpg/prompt-enhancer 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-30"]
+    x-axis ["2026-12-04", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-30 3（+0）
+2026-12-04 3 → 2026-12-31 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # alexjsmac/soundscape-generator
 
-⭐ 11 · JavaScript · 推送 2026-12-17 · [GitHub](https://github.com/alexjsmac/soundscape-generator) · [官网](https://soundscape-generator-prod-499357478113.herokuapp.com/) · 个人维护
+⭐ 11 · JavaScript · 推送 2026-12-30 · [GitHub](https://github.com/alexjsmac/soundscape-generator) · [官网](https://soundscape-generator-prod-499357478113.herokuapp.com/) · 个人维护
 
 **从图片/视频生成环境音景的 Flask 网页应用**
 
@@ -42,12 +42,12 @@ Flask 网页应用：用 Amazon Rekognition 扫描图片与视频，获取媒体
 ```mermaid
 xychart-beta
     title "alexjsmac/soundscape-generator 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-01 11 → 2026-12-30 11（+0）
+2026-12-02 11 → 2026-12-31 11（+0）
 
 
 ---

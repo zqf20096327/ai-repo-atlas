@@ -1,6 +1,6 @@
 # blackzhanzhan/Cyber-Ming-Protocol
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 57 · JavaScript · MIT · 推送 2026-05-07 · [GitHub](https://github.com/blackzhanzhan/Cyber-Ming-Protocol) · 个人维护 · 中文 README
 
 **面向 AI coding 深水区的人机协作治理协议，附 CLI 安装器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "blackzhanzhan/Cyber-Ming-Protocol 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-30 57 → 2026-12-29 57（+0）
+2026-12-01 57 → 2026-12-31 57（+0）
 
 
 ---

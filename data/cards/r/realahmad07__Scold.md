@@ -1,6 +1,6 @@
 # realahmad07/Scold
 
-⭐ 35 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/realahmad07/Scold) · [官网](https://realahmad07.github.io/Scold/) · 个人维护
+⭐ 41 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/realahmad07/Scold) · [官网](https://realahmad07.github.io/Scold/) · 个人维护
 
 **Windows 桌面 AI 代理：用语音/文字代你操作应用、浏览器和文件**
 
@@ -41,6 +41,18 @@
 > L6: A free, open-source AI agent that works in your apps, browser and files while you watch.
 > L36: - **Uses your apps.** Works in Windows apps, your browser, and Word, Excel and PowerPoint.
 > L59: - **Works with your key.** Gemini, Groq, OpenAI, Anthropic, OpenRouter, or a model on your own PC: Scold finds Olla
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "realahmad07/Scold 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 34 --> 42
+    line [35, 41]
+```
+
+2026-12-30 35 → 2026-12-31 41（+6）
 
 
 ---

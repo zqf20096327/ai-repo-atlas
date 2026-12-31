@@ -1,6 +1,6 @@
 # viswanath-lab/RadQy
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 126 · JavaScript · 推送 2026-11-10 · [GitHub](https://github.com/viswanath-lab/RadQy) · [官网](https://viswanath-lab.github.io/RadQy/) · 组织维护
 
 **MRI/CT 影像数据质量评估与可视化审查平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "viswanath-lab/RadQy 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 125 --> 127
     line [126, 126]
 ```
 
-2026-11-30 126 → 2026-12-29 126（+0）
+2026-12-01 126 → 2026-12-31 126（+0）
 
 
 ---

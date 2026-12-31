@@ -1,6 +1,6 @@
 # TokenSpender/ComfyUI-Sidebar-Gallery
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 52 · JavaScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/TokenSpender/ComfyUI-Sidebar-Gallery) · 个人维护
 
 **ComfyUI 侧边栏媒体画廊：索引产物并读取生成元数据**
 
@@ -11,7 +11,7 @@ ComfyUI 扩展，在侧边栏添加媒体浏览器：索引 output 及自选文�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ComfyUI 扩展，在侧边栏添加媒体浏览器：索引 output 及自选文�
 ```mermaid
 xychart-beta
     title "TokenSpender/ComfyUI-Sidebar-Gallery 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-15", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-15", "2026-12-25", "2026-12-31"]
     y-axis "stars" 48 --> 53
     line [49, 50, 51, 52, 52]
 ```
 
-2026-11-30 49 → 2026-12-29 52（+3）
+2026-12-01 49 → 2026-12-31 52（+3）
 
 
 ---

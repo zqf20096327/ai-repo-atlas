@@ -1,6 +1,6 @@
 # btsouth/toolport
 
-⭐ 253 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/btsouth/toolport) · [官网](https://toolport.app) · 组织维护
+⭐ 254 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/btsouth/toolport) · [官网](https://toolport.app) · 组织维护
 
 **为多编码 agent 用户提供统一的配置检查与 MCP 网关**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "btsouth/toolport 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-30"]
-    y-axis "stars" 246 --> 254
-    line [247, 248, 249, 250, 251, 252, 253]
+    title "btsouth/toolport 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-07", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 246 --> 255
+    line [247, 248, 249, 250, 251, 252, 253, 254]
 ```
 
-2026-12-01 247 → 2026-12-30 253（+6）
+2026-12-02 247 → 2026-12-31 254（+7）
 
 
 ---

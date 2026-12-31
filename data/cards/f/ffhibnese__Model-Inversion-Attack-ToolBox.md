@@ -1,6 +1,6 @@
 # ffhibnese/Model-Inversion-Attack-ToolBox
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 199 · Python · 推送 2026-09-15 · [GitHub](https://github.com/ffhibnese/Model-Inversion-Attack-ToolBox) · 组织维护
 
 **模型反演攻击与防御的统一 Python 基准工具箱，面向隐私研究**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ffhibnese/Model-Inversion-Attack-ToolBox 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 197 --> 200
     line [198, 199, 199]
 ```
 
-2026-11-30 198 → 2026-12-29 199（+1）
+2026-12-01 198 → 2026-12-31 199（+1）
 
 
 ---

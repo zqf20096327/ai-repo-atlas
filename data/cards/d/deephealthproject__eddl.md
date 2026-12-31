@@ -1,6 +1,6 @@
 # deephealthproject/eddl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 38 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/deephealthproject/eddl) · [官网](https://deephealthproject.github.io/eddl/) · 组织维护
 
 **C++ 分布式深度学习与张量运算库（CPU/GPU/FPGA）**
 
@@ -11,7 +11,7 @@ EDDL 是面向分布式深度学习与张量运算的 C++ 开源库，支持 CPU
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ EDDL 是面向分布式深度学习与张量运算的 C++ 开源库，支持 CPU
 ```mermaid
 xychart-beta
     title "deephealthproject/eddl 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-30 38 → 2026-12-29 38（+0）
+2026-12-01 38 → 2026-12-31 38（+0）
 
 
 ---

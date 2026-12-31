@@ -1,6 +1,6 @@
 # NoEdgeAI/Doc2XAPITranslate
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 137 · Python · 推送 2026-12-22 · [GitHub](https://github.com/NoEdgeAI/Doc2XAPITranslate) · 个人维护 · 中文 README
 
 **将英文 PDF/Markdown 文档翻译为中文 Markdown/Word 的桌面翻译工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NoEdgeAI/Doc2XAPITranslate 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-31"]
     y-axis "stars" 136 --> 138
     line [137, 137]
 ```
 
-2026-12-10 137 → 2026-12-29 137（+0）
+2026-12-10 137 → 2026-12-31 137（+0）
 
 
 ---

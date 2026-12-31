@@ -1,6 +1,6 @@
 # velane-sh/velane
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 39 · Go · NOASSERTION · 推送 2026-08-27 · [GitHub](https://github.com/velane-sh/velane) · [官网](https://velane.sh) · 个人维护
 
 **面向 agent 与小型应用的云部署平台：沙箱执行+800+集成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "velane-sh/velane 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 39（+0）
 
 
 ---

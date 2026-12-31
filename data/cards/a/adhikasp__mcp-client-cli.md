@@ -1,6 +1,6 @@
 # adhikasp/mcp-client-cli
 
-⭐ 675 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/adhikasp/mcp-client-cli) · 个人维护
+⭐ 675 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/adhikasp/mcp-client-cli) · 个人维护
 
 **终端里运行 LLM 提示与 MCP 服务器的命令行客户端**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "adhikasp/mcp-client-cli 星数(近 7 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-16", "2026-11-26", "2026-12-19", "2026-12-26", "2026-12-30"]
+    title "adhikasp/mcp-client-cli 星数(近 6 点)"
+    x-axis ["2026-11-12", "2026-11-16", "2026-11-26", "2026-12-19", "2026-12-26", "2026-12-31"]
     y-axis "stars" 674 --> 677
-    line [676, 675, 676, 675, 676, 675, 675]
+    line [675, 676, 675, 676, 675, 675]
 ```
 
-2026-11-11 676 → 2026-12-30 675（-1）
+2026-11-12 675 → 2026-12-31 675（+0）
 
 
 ---

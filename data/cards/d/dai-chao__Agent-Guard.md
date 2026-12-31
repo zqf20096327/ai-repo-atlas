@@ -1,6 +1,6 @@
 # dai-chao/Agent-Guard
 
-⭐ 23 · 推送 2026-08-25 · [GitHub](https://github.com/dai-chao/Agent-Guard) · [官网](https://www.safeclaude.net/#) · 个人维护 · 中文 README
+⭐ 22 · 推送 2026-08-25 · [GitHub](https://github.com/dai-chao/Agent-Guard) · [官网](https://www.safeclaude.net/#) · 个人维护 · 中文 README
 
 **本机 AI Agent 环境合规扫描与修复桌面应用，降低账号封禁风险**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dai-chao/Agent-Guard 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 21 --> 24
+    line [23, 22]
 ```
 
-2026-12-01 23 → 2026-12-30 23（+0）
+2026-12-02 23 → 2026-12-31 22（-1）
 
 
 ---

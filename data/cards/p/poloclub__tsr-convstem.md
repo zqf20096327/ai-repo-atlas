@@ -1,6 +1,6 @@
 # poloclub/tsr-convstem
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 45 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/poloclub/tsr-convstem) · [官网](https://arxiv.org/abs/2311.05565) · 组织维护
 
 **表格结构识别模型的轻量卷积视觉编码器研究代码**
 
@@ -11,7 +11,7 @@ NeurIPS 2023 表格表示学习 Workshop（Oral）论文的官方代码：研究
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ NeurIPS 2023 表格表示学习 Workshop（Oral）论文的官方代码：研究
 ```mermaid
 xychart-beta
     title "poloclub/tsr-convstem 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-30 45 → 2026-12-29 45（+0）
+2026-12-01 45 → 2026-12-31 45（+0）
 
 
 ---

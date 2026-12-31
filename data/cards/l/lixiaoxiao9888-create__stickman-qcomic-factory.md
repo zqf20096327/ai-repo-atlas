@@ -1,6 +1,6 @@
 # lixiaoxiao9888-create/stickman-qcomic-factory
 
-⭐ 26 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lixiaoxiao9888-create/stickman-qcomic-factory) · 个人维护 · 中文 README
+⭐ 29 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/lixiaoxiao9888-create/stickman-qcomic-factory) · 个人维护 · 中文 README
 
 **给小说作者/漫剧创作者：把小说原文转成条漫逐格生图提示词**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lixiaoxiao9888-create/stickman-qcomic-factory 星数(近 13 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 2 --> 28
-    line [4, 7, 10, 11, 14, 15, 17, 20, 21, 22, 24, 25, 26]
+    title "lixiaoxiao9888-create/stickman-qcomic-factory 星数(近 14 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 31
+    line [4, 7, 10, 11, 14, 15, 17, 20, 21, 22, 24, 25, 26, 29]
 ```
 
-2026-12-10 4 → 2026-12-30 26（+22）
+2026-12-10 4 → 2026-12-31 29（+25）
 
 
 ---

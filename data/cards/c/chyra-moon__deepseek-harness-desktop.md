@@ -1,6 +1,6 @@
 # chyra-moon/deepseek-harness-desktop
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/chyra-moon/deepseek-harness-desktop) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的 Windows 桌面适配壳：Electron 加载官方 Web 界面**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chyra-moon/deepseek-harness-desktop 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

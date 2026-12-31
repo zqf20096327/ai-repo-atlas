@@ -1,6 +1,6 @@
 # cran-task-views/MachineLearning
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · 推送 2026-12-11 · [GitHub](https://github.com/cran-task-views/MachineLearning) · [官网](https://CRAN.R-project.org/view=MachineLearning) · 组织维护
 
 **R 语言机器学习包的 CRAN 任务视图清单**
 
@@ -44,12 +44,12 @@ CRAN 官方任务视图仓库中机器学习与统计学习分区的镜像/源�
 ```mermaid
 xychart-beta
     title "cran-task-views/MachineLearning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

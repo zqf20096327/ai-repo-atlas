@@ -1,6 +1,6 @@
 # licyk/term-sd
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 29 · Shell · GPL-3.0 · 推送 2026-05-25 · [GitHub](https://github.com/licyk/term-sd) · 个人维护 · 中文 README
 
 **基于 Dialog 的 AI 绘图软件安装与管理器（Bash 脚本）**
 
@@ -11,7 +11,7 @@ Term-SD 是用 Bash 编写、以 Dialog 作为终端前端界面的 AI 软件管
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Term-SD 是用 Bash 编写、以 Dialog 作为终端前端界面的 AI 软件管
 ```mermaid
 xychart-beta
     title "licyk/term-sd 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-30 28 → 2026-12-29 29（+1）
+2026-12-01 28 → 2026-12-31 29（+1）
 
 
 ---

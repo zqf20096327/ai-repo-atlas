@@ -46,12 +46,12 @@ jevelry 提供 CLI、TypeScript 库与 TUI，把「工单分诊、bug 是否重�
 ```mermaid
 xychart-beta
     title "backant-io/jevelry 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-01 13 → 2026-12-30 13（+0）
+2026-12-02 13 → 2026-12-31 13（+0）
 
 
 ---

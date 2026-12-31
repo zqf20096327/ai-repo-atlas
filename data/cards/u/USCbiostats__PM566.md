@@ -1,6 +1,6 @@
 # USCbiostats/PM566
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · R · 推送 2026-12-03 · [GitHub](https://github.com/USCbiostats/PM566) · [官网](https://uscbiostats.github.io/PM566/) · 组织维护
 
 **南加州大学健康数据科学课程（PM566）教学资料仓库**
 
@@ -44,12 +44,12 @@ USC 生物统计系 PM566《健康数据科学导论》的课程材料仓库，�
 ```mermaid
 xychart-beta
     title "USCbiostats/PM566 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

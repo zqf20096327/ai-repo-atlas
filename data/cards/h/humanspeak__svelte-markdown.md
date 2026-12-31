@@ -1,6 +1,6 @@
 # humanspeak/svelte-markdown
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 149 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/humanspeak/svelte-markdown) · [官网](https://markdown.svelte.page) · 组织维护
 
 **面向 Svelte 5 的 Markdown/HTML 渲染组件，用于流式呈现 AI 输出**
 
@@ -11,7 +11,7 @@ Svelte 5 组件库，将 Markdown 与混合 HTML 渲染为 Svelte 组件，默�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Svelte 5 组件库，将 Markdown 与混合 HTML 渲染为 Svelte 组件，默�
 ```mermaid
 xychart-beta
     title "humanspeak/svelte-markdown 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-23", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-23", "2026-12-26", "2026-12-31"]
     y-axis "stars" 146 --> 150
     line [148, 147, 148, 149, 149]
 ```
 
-2026-11-30 148 → 2026-12-29 149（+1）
+2026-12-01 148 → 2026-12-31 149（+1）
 
 
 ---

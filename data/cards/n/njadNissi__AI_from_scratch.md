@@ -1,6 +1,6 @@
 # njadNissi/AI_from_scratch
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 109 · Python · 推送 2026-04-29 · [GitHub](https://github.com/njadNissi/AI_from_scratch) · 个人维护 · 中文 README
 
 **从零实现 AI 模型并讲解边缘部署与 TinyML 的教学仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "njadNissi/AI_from_scratch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 108 --> 110
     line [109, 109]
 ```
 
-2026-11-30 109 → 2026-12-29 109（+0）
+2026-12-01 109 → 2026-12-31 109（+0）
 
 
 ---

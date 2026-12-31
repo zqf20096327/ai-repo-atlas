@@ -1,6 +1,6 @@
 # ocean-data-factory-sweden/kso
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · GPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/ocean-data-factory-sweden/kso) · 组织维护
 
 **海洋科学家的水下视频 ML 流水线笔记本：从数据到发布**
 
@@ -11,7 +11,7 @@ KSO System 是面向水下视频分析的机器学习笔记本集合，源自 Ko
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -47,12 +47,12 @@ KSO System 是面向水下视频分析的机器学习笔记本集合，源自 Ko
 ```mermaid
 xychart-beta
     title "ocean-data-factory-sweden/kso 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

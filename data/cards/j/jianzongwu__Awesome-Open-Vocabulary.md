@@ -1,6 +1,6 @@
 # jianzongwu/Awesome-Open-Vocabulary
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,010 · 推送 2026-05-12 · [GitHub](https://github.com/jianzongwu/Awesome-Open-Vocabulary) · [官网](https://arxiv.org/abs/2306.15880) · 组织维护
 
 **开放词汇学习综述配套论文清单：追踪检测/分割/跟踪方法**
 
@@ -44,12 +44,12 @@ TPAMI 2024 综述《Towards Open Vocabulary Learning: A Survey》的配套仓库
 ```mermaid
 xychart-beta
     title "jianzongwu/Awesome-Open-Vocabulary 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 1009 --> 1011
     line [1010, 1010]
 ```
 
-2026-11-30 1,010 → 2026-12-29 1,010（+0）
+2026-12-01 1,010 → 2026-12-31 1,010（+0）
 
 
 ---

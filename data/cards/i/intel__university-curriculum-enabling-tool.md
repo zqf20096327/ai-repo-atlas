@@ -1,6 +1,6 @@
 # intel/university-curriculum-enabling-tool
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/intel/university-curriculum-enabling-tool) · 组织维护
 
 **面向高校师生的课程建设与个性化学习 LLM+RAG 应用**
 
@@ -11,7 +11,7 @@ Intel 开发的本地单用户应用，结合微调语言模型与检索增强�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Intel 开发的本地单用户应用，结合微调语言模型与检索增强�
 ```mermaid
 xychart-beta
     title "intel/university-curriculum-enabling-tool 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

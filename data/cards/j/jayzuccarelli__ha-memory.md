@@ -1,6 +1,6 @@
 # jayzuccarelli/ha-memory
 
-⭐ 13 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/jayzuccarelli/ha-memory) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/jayzuccarelli/ha-memory) · 个人维护
 
 **Home Assistant Assist 的长期记忆集成，以 markdown 存储**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jayzuccarelli/ha-memory 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-01 13 → 2026-12-30 13（+0）
+2026-12-02 13 → 2026-12-31 14（+1）
 
 
 ---

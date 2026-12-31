@@ -1,6 +1,6 @@
 # denfry/codebase-index
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/denfry/codebase-index) · 个人维护
 
 **给 AI 编程 agent 用的本地代码索引：查找、追踪、影响预测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "denfry/codebase-index 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-20", "2026-12-31"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-30 14 → 2026-12-29 16（+2）
+2026-12-01 14 → 2026-12-31 16（+2）
 
 
 ---

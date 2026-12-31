@@ -1,6 +1,6 @@
 # saehm/DruidJS
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 126 · JavaScript · LGPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/saehm/DruidJS) · [官网](https://saehm.github.io/DruidJS/) · 组织维护
 
 **浏览器端高维数据降维的 JavaScript 算法库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "saehm/DruidJS 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 125 --> 129
     line [128, 126, 126]
 ```
 
-2026-11-30 128 → 2026-12-29 126（-2）
+2026-12-01 128 → 2026-12-31 126（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # 3DOM-FBK/COLMAP_SLAM
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 313 · C++ · 推送 2026-12-22 · [GitHub](https://github.com/3DOM-FBK/COLMAP_SLAM) · 组织维护
 
 **基于 COLMAP 的深度学习视觉 SLAM 系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "3DOM-FBK/COLMAP_SLAM 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 311 --> 313
-    line [312, 312]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 311 --> 314
+    line [312, 313]
 ```
 
-2026-11-30 312 → 2026-12-29 312（+0）
+2026-12-01 312 → 2026-12-31 313（+1）
 
 
 ---

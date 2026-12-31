@@ -1,6 +1,6 @@
 # EdAn-EdAn/bioheat-thermography-research
 
-⭐ 31 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/EdAn-EdAn/bioheat-thermography-research) · 个人维护
+⭐ 40 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/EdAn-EdAn/bioheat-thermography-research) · 个人维护
 
 **物理信息混合模型的乳腺癌热成像分诊研究展示仓库**
 
@@ -39,6 +39,18 @@
 
 > L5: **Coupling Multi-View Late Fusion CNNs and 2D Axisymmetric Pennes Bioheat Inverse Solvers for interpretable, non-inv
 > L25: 1. **Strict Subject-Wise Partitioning (`N = 119`)** on the Mendeley Data breast thermography corpus, eliminating mu
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EdAn-EdAn/bioheat-thermography-research 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 30 --> 41
+    line [31, 40]
+```
+
+2026-12-30 31 → 2026-12-31 40（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # Flames1217/BaiduTieba
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · 推送 2026-07-24 · [GitHub](https://github.com/Flames1217/BaiduTieba) · 个人维护 · 中文 README
 
 **爬取百度贴吧帖子并存为 CSV 的 Python 爬虫**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "Flames1217/BaiduTieba 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

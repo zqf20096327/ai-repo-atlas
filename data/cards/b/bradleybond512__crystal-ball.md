@@ -1,6 +1,6 @@
 # bradleybond512/crystal-ball
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/bradleybond512/crystal-ball) · [官网](https://crystal-ball-observatory.bradleybond512.chatgpt.site/) · 个人维护
 
 **面向 Mac 的本地优先全球情报监控桌面平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bradleybond512/crystal-ball 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-31 13（+1）
 
 
 ---

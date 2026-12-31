@@ -1,6 +1,6 @@
 # Blackcat-Informatics/gmeow-ontology
 
-⭐ 18 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Blackcat-Informatics/gmeow-ontology) · [官网](https://blackcatinformatics.ca/gmeow) · 组织维护
+⭐ 18 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Blackcat-Informatics/gmeow-ontology) · [官网](https://blackcatinformatics.ca/gmeow) · 组织维护
 
 **把 LLM 输出落为带出处声明的本体引擎与 agent 记忆库**
 
@@ -45,13 +45,13 @@ GMEOW 是一个以 RDF 1.2 为原生逻辑的本体引擎，将每条事实建�
 
 ```mermaid
 xychart-beta
-    title "Blackcat-Informatics/gmeow-ontology 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 15 --> 19
-    line [16, 18, 18]
+    title "Blackcat-Informatics/gmeow-ontology 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-12-01 16 → 2026-12-30 18（+2）
+2026-12-02 18 → 2026-12-31 18（+0）
 
 
 ---

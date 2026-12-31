@@ -1,6 +1,6 @@
 # hakanbogan/gpt2-turkish
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · MIT · 推送 2026-08-16 · [GitHub](https://github.com/hakanbogan/gpt2-turkish) · [官网](https://huggingface.co/redrussianarmy/gpt2-turkish-cased) · 个人维护
 
 **土耳其语 GPT-2 预训练模型，作为后续微调的入口**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "hakanbogan/gpt2-turkish 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

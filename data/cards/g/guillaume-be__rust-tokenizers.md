@@ -1,6 +1,6 @@
 # guillaume-be/rust-tokenizers
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 345 · Rust · Apache-2.0 · 推送 2026-01-22 · [GitHub](https://github.com/guillaume-be/rust-tokenizers) · 个人维护
 
 **Rust 实现的 Transformer 分词器库，供 rust-bert 使用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "guillaume-be/rust-tokenizers 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
     y-axis "stars" 343 --> 346
     line [344, 345, 345]
 ```
 
-2026-11-30 344 → 2026-12-29 345（+1）
+2026-12-01 344 → 2026-12-31 345（+1）
 
 
 ---

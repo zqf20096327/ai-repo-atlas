@@ -1,6 +1,6 @@
 # syda-ai/syda
 
-⭐ 149 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/syda-ai/syda) · [官网](https://python.syda.ai/) · 组织维护
+⭐ 149 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/syda-ai/syda) · [官网](https://python.syda.ai/) · 组织维护
 
 **给开发者的 LLM 合成数据生成库：保持引用完整性的结构化表格与文档**
 
@@ -46,12 +46,12 @@ Python 库（CLI 同步提供），调用多提供商 LLM 生成合成测试数�
 ```mermaid
 xychart-beta
     title "syda-ai/syda 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-16", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-16", "2026-12-31"]
     y-axis "stars" 147 --> 178
     line [176, 151, 149, 149]
 ```
 
-2026-12-01 176 → 2026-12-30 149（-27）
+2026-12-02 176 → 2026-12-31 149（-27）
 
 
 ---

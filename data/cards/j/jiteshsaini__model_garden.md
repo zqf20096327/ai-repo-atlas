@@ -1,6 +1,6 @@
 # jiteshsaini/model_garden
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Python · 推送 2026-09-15 · [GitHub](https://github.com/jiteshsaini/model_garden) · 个人维护
 
 **树莓派上实时对比测试视觉模型的教育工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jiteshsaini/model_garden 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

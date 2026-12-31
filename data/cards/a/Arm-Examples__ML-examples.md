@@ -1,6 +1,6 @@
 # Arm-Examples/ML-examples
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 492 · Python · Apache-2.0 · 推送 2026-07-09 · [GitHub](https://github.com/Arm-Examples/ML-examples) · [官网](https://developer.arm.com/technologies/machine-learning-on-arm) · 组织维护
 
 **Arm 官方机器学习教程与示例合集，面向 NPU/嵌入式开发者**
 
@@ -11,7 +11,7 @@ Arm 维护的机器学习教程与示例源码汇编，覆盖 Ethos-U NPU（Cors
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Arm 维护的机器学习教程与示例源码汇编，覆盖 Ethos-U NPU（Cors
 ```mermaid
 xychart-beta
     title "Arm-Examples/ML-examples 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 490 --> 492
-    line [491, 491]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 490 --> 493
+    line [491, 492]
 ```
 
-2026-11-30 491 → 2026-12-29 491（+0）
+2026-12-01 491 → 2026-12-31 492（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # anatoly505/ios-reverse-skills
 
-⭐ 21 · Shell · Unlicense · 推送 2026-05-06 · [GitHub](https://github.com/anatoly505/ios-reverse-skills) · 个人维护
+⭐ 22 · Shell · Unlicense · 推送 2026-05-06 · [GitHub](https://github.com/anatoly505/ios-reverse-skills) · 个人维护
 
 **多 LLM 适配的 iOS 逆向工程技能包：14 阶段工作流**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "anatoly505/ios-reverse-skills 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-12-01 21 → 2026-12-30 21（+0）
+2026-12-02 21 → 2026-12-31 22（+1）
 
 
 ---

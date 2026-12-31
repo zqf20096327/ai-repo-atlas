@@ -1,6 +1,6 @@
 # ashvardanian/DejaLens
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 164 · Swift · 推送 2026-12-25 · [GitHub](https://github.com/ashvardanian/DejaLens) · [官网](https://github.com/unum-cloud/uform) · 个人维护
 
 **iOS/Android 相机应用：实时拍摄匹配本机相册中的照片**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ashvardanian/DejaLens 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-27", "2026-12-31"]
     y-axis "stars" 162 --> 165
     line [163, 164, 164]
 ```
 
-2026-12-25 163 → 2026-12-29 164（+1）
+2026-12-25 163 → 2026-12-31 164（+1）
 
 
 ---

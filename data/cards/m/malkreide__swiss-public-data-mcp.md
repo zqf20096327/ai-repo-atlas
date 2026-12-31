@@ -1,6 +1,6 @@
 # malkreide/swiss-public-data-mcp
 
-⭐ 25 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/malkreide/swiss-public-data-mcp) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/malkreide/swiss-public-data-mcp) · 个人维护
 
 **连接 AI 助手与瑞士公共开放数据的 42 个 MCP 服务器组合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "malkreide/swiss-public-data-mcp 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-21", "2026-12-30"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25, 25]
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 22 --> 27
+    line [23, 24, 25, 26]
 ```
 
-2026-12-01 23 → 2026-12-30 25（+2）
+2026-12-02 23 → 2026-12-31 26（+3）
 
 
 ---

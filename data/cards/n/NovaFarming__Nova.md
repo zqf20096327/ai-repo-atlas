@@ -1,6 +1,6 @@
 # NovaFarming/Nova
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · TypeScript · 推送 2026-06-22 · [GitHub](https://github.com/NovaFarming/Nova) · 组织维护
 
 **面向 Solana 收益路由的净 APR 分配引擎：Claude agent 生成再平衡方案**
 
@@ -45,12 +45,12 @@ TypeScript 编写的 Solana 收益分配引擎，维护链上收益路由注册�
 ```mermaid
 xychart-beta
     title "NovaFarming/Nova 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

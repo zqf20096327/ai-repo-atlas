@@ -1,6 +1,6 @@
 # KeyID-AI/sdk-py
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 294 · Python · 推送 2026-03-13 · [GitHub](https://github.com/KeyID-AI/sdk-py) · [官网](https://keyid.ai) · 组织维护
 
 **为 AI agent 提供免注册免费邮箱的 Python SDK**
 
@@ -46,12 +46,12 @@ KeyID.ai 官方 Python SDK：agent 生成 Ed25519 密钥对后调用 provision()
 ```mermaid
 xychart-beta
     title "KeyID-AI/sdk-py 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 293 --> 298
     line [297, 294, 294]
 ```
 
-2026-11-30 297 → 2026-12-29 294（-3）
+2026-12-01 297 → 2026-12-31 294（-3）
 
 
 ---

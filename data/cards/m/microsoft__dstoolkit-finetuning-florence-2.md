@@ -1,6 +1,6 @@
 # microsoft/dstoolkit-finetuning-florence-2
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Jupyter Notebook · MIT · 推送 2026-11-20 · [GitHub](https://github.com/microsoft/dstoolkit-finetuning-florence-2) · 组织维护
 
 **教开发者微调 Florence-2 视觉模型的教程加速器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/dstoolkit-finetuning-florence-2 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # nancyalaswad90/nancyalaswad90
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · 推送 2026-10-30 · [GitHub](https://github.com/nancyalaswad90/nancyalaswad90) · [官网](https://drive.google.com/file/d/1LTMtY7__7Qco90weyHFY4nEvWWF6cWLW/view) · 个人维护
 
 **个人 GitHub 主页：会计/数据科学背景的学习与认证档案**
 
@@ -43,12 +43,12 @@ Nancy 的 GitHub 个人主页 README，自我介绍为会计学博士候选人�
 ```mermaid
 xychart-beta
     title "nancyalaswad90/nancyalaswad90 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

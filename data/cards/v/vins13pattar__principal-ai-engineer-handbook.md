@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vins13pattar/principal-ai-engineer-handbook 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 97 --> 99
     line [98, 98]
 ```
 
-2026-12-01 98 → 2026-12-30 98（+0）
+2026-12-02 98 → 2026-12-31 98（+0）
 
 
 ---

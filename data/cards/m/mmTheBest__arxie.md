@@ -1,6 +1,6 @@
 # mmTheBest/arxie
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 115 · Python · MIT · 推送 2026-06-17 · [GitHub](https://github.com/mmTheBest/arxie) · [官网](https://github.com/mmTheBest/arxie) · 个人维护
 
 **面向科研者的文献扎根 AI 助手：综述/基准/批判生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mmTheBest/arxie 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 114 --> 116
     line [115, 115]
 ```
 
-2026-11-30 115 → 2026-12-29 115（+0）
+2026-12-01 115 → 2026-12-31 115（+0）
 
 
 ---

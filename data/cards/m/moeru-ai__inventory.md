@@ -1,6 +1,6 @@
 # moeru-ai/inventory
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Go · MIT · 推送 2026-01-13 · [GitHub](https://github.com/moeru-ai/inventory) · [官网](https://inventory.moeru.ai/apis/docs/v1) · 组织维护
 
 **通用模型目录服务：聚合各处模型信息，提供 HTTP/gRPC API**
 
@@ -11,7 +11,7 @@ moeru-ai 维护的模型目录服务（v0.0.1），以 Go 编写，构建后作�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ moeru-ai 维护的模型目录服务（v0.0.1），以 Go 编写，构建后作�
 ```mermaid
 xychart-beta
     title "moeru-ai/inventory 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

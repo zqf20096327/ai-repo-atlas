@@ -1,6 +1,6 @@
 # clee-ai/3d-ml
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · Python · 推送 2026-12-21 · [GitHub](https://github.com/clee-ai/3d-ml) · 组织维护
 
 **基于 PyTorch Lightning 与 Hydra 的 3D 机器学习训练框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "clee-ai/3d-ml 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

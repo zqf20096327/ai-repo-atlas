@@ -1,6 +1,6 @@
 # raiyanyahya/ensemble
 
-⭐ 13 · Python · MIT · 推送 2026-06-04 · [GitHub](https://github.com/raiyanyahya/ensemble) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-06-04 · [GitHub](https://github.com/raiyanyahya/ensemble) · 个人维护
 
 **多模型共识辩论工具：多个 LLM 提案、互审、反驳、投票、合成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raiyanyahya/ensemble 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-12-01 12 → 2026-12-30 13（+1）
+2026-12-02 12 → 2026-12-31 14（+2）
 
 
 ---

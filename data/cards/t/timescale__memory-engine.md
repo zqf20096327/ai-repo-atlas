@@ -1,6 +1,6 @@
 # timescale/memory-engine
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 44 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/timescale/memory-engine) · [官网](https://memory.build) · 组织维护
 
 **为 AI 编码 agent 提供基于 PostgreSQL 的持久化记忆层**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "timescale/memory-engine 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
     y-axis "stars" 42 --> 45
     line [43, 44, 44]
 ```
 
-2026-11-30 43 → 2026-12-29 44（+1）
+2026-12-01 43 → 2026-12-31 44（+1）
 
 
 ---

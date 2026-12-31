@@ -1,6 +1,6 @@
 # vivoCameraResearch/MagicBokeh
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 67 · Python · 推送 2026-06-17 · [GitHub](https://github.com/vivoCameraResearch/MagicBokeh) · 组织维护
 
 **基于扩散的高倍变焦散景渲染框架（CVPR 2026 论文代码）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vivoCameraResearch/MagicBokeh 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 63 --> 67
-    line [64, 65, 66, 66]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 63 --> 68
+    line [64, 65, 66, 67]
 ```
 
-2026-11-30 64 → 2026-12-29 66（+2）
+2026-12-01 64 → 2026-12-31 67（+3）
 
 
 ---

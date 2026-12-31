@@ -1,6 +1,6 @@
 # huggingface/doc-builder
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 147 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/huggingface/doc-builder) · 组织维护
 
 **Hugging Face 文档站构建工具：将 markdown/MDX 构建为文档页面**
 
@@ -11,7 +11,7 @@ Hugging Face 用于构建其各仓库文档的 Python 包。提供 preview 本�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Hugging Face 用于构建其各仓库文档的 Python 包。提供 preview 本�
 ```mermaid
 xychart-beta
     title "huggingface/doc-builder 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 146 --> 148
     line [147, 147]
 ```
 
-2026-11-30 147 → 2026-12-29 147（+0）
+2026-12-01 147 → 2026-12-31 147（+0）
 
 
 ---

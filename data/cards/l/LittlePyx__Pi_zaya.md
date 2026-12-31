@@ -1,6 +1,6 @@
 # LittlePyx/Pi_zaya
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 102 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/LittlePyx/Pi_zaya) · [官网](https://github.com/LittlePyx/Pi_zaya/releases) · 个人维护 · 中文 README
 
 **面向本地学术文献库的循证阅读助手：检索、溯源引用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LittlePyx/Pi_zaya 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-29"]
+    x-axis ["2026-11-23", "2026-12-31"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-22 102 → 2026-12-29 102（+0）
+2026-11-23 102 → 2026-12-31 102（+0）
 
 
 ---

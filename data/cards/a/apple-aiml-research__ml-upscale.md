@@ -1,6 +1,6 @@
 # apple-aiml-research/ml-upscale
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 74 · Jupyter Notebook · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/apple-aiml-research/ml-upscale) · [官网](https://upscale.aaalv.in) · 组织维护
 
 **无约束通道剪枝的掩码与导出工具，面向 PyTorch 模型压缩**
 
@@ -11,7 +11,7 @@ Apple 研究团队发布的 ICML 2023 论文 UPSCALE 配套库：对训练后模
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Apple 研究团队发布的 ICML 2023 论文 UPSCALE 配套库：对训练后模
 ```mermaid
 xychart-beta
     title "apple-aiml-research/ml-upscale 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-11-30 74 → 2026-12-29 74（+0）
+2026-12-01 74 → 2026-12-31 74（+0）
 
 
 ---

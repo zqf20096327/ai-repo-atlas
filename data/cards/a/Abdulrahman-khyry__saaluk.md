@@ -46,13 +46,13 @@ Sa'luk v2.5 是一个从零训练的 127.4M 参数 Llama 风格解码器语言�
 
 ```mermaid
 xychart-beta
-    title "Abdulrahman-khyry/saaluk 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-30"]
+    title "Abdulrahman-khyry/saaluk 星数(近 4 点)"
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 4 --> 9
-    line [5, 7, 8]
+    line [5, 7, 8, 8]
 ```
 
-2026-12-26 5 → 2026-12-30 8（+3）
+2026-12-26 5 → 2026-12-31 8（+3）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sayedgamal99/Real-Time-Smoke-Fire-Detection-YOLO11 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-27", "2026-12-30"]
+    title "sayedgamal99/Real-Time-Smoke-Fire-Detection-YOLO11 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-27", "2026-12-30", "2026-12-31"]
     y-axis "stars" 140 --> 145
-    line [141, 142, 143, 144]
+    line [141, 142, 143, 144, 144]
 ```
 
-2026-12-01 141 → 2026-12-30 144（+3）
+2026-12-02 141 → 2026-12-31 144（+3）
 
 
 ---

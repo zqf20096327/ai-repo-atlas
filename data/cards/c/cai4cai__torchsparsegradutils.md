@@ -1,6 +1,6 @@
 # cai4cai/torchsparsegradutils
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 41 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/cai4cai/torchsparsegradutils) · [官网](https://torchsparsegradutils.readthedocs.io/en/latest/) · 组织维护
 
 **PyTorch 稀疏张量梯度保留运算工具库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cai4cai/torchsparsegradutils 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

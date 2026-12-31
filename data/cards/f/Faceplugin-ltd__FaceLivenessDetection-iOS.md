@@ -1,6 +1,6 @@
 # Faceplugin-ltd/FaceLivenessDetection-iOS
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 20 · Swift · 推送 2026-11-27 · [GitHub](https://github.com/Faceplugin-ltd/FaceLivenessDetection-iOS) · [官网](https://faceplugin.com/face-liveness-detection/) · 组织维护
 
 **iOS 端侧人脸活体检测与防伪 SDK，面向 KYC 身份核验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Faceplugin-ltd/FaceLivenessDetection-iOS 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-30 19 → 2026-12-29 20（+1）
+2026-12-01 19 → 2026-12-31 20（+1）
 
 
 ---

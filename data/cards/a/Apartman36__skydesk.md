@@ -41,6 +41,18 @@ SkyDesk 以 PyPI 包与 MCP 服务器形式提供 Windows 桌面控制能力：�
 > L20: Requires Python 3.11+ (`0` third-party pip dependencies). `--auto-init` builds and starts the `222 KB` native Windo
 > L46: - **Remote OpenSSH (bypasses Session 0):** run `uvx skydesk init` once, then omit `--local --auto-init` in your MCP
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Apartman36/skydesk 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-30 5 → 2026-12-31 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b182074a1002` · [字段定义](../../DATASET.md)*

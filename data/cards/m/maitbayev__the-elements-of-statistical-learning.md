@@ -1,6 +1,6 @@
 # maitbayev/the-elements-of-statistical-learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 431 · Jupyter Notebook · MIT · 推送 2026-02-10 · [GitHub](https://github.com/maitbayev/the-elements-of-statistical-learning) · 个人维护
 
 **《统计学习基础》教材的算法实现笔记（Jupyter）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "maitbayev/the-elements-of-statistical-learning 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 430 --> 433
     line [432, 431, 431]
 ```
 
-2026-11-30 432 → 2026-12-29 431（-1）
+2026-12-01 432 → 2026-12-31 431（-1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L57: A group chat gets several bots to work together, at a higher cost. So every group chat has an admin: it answers you
 > L73: Settings → **Capabilities** is a shared library of MCP servers, skills and packs. Add a capability to a Bot in its 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "apmixai/apmixbot 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `bb638caa4012` · [字段定义](../../DATASET.md)*

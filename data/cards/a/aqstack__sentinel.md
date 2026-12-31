@@ -1,6 +1,6 @@
 # aqstack/sentinel
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 287 · Go · MIT · 推送 2026-01-04 · [GitHub](https://github.com/aqstack/sentinel) · 组织维护
 
 **Kubernetes 边缘节点的故障预测与自治编排代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aqstack/sentinel 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 285 --> 287
-    line [286, 286]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 285 --> 288
+    line [286, 287]
 ```
 
-2026-11-30 286 → 2026-12-29 286（+0）
+2026-12-01 286 → 2026-12-31 287（+1）
 
 
 ---

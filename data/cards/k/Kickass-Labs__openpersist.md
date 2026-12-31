@@ -1,6 +1,6 @@
 # Kickass-Labs/openpersist
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Kickass-Labs/openpersist) · [官网](https://openpersist.dev) · 组织维护
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Kickass-Labs/openpersist) · [官网](https://openpersist.dev) · 组织维护
 
 **面向 agent 开发者的实时视频/语音/文本流基础设施**
 
@@ -40,6 +40,18 @@ openpersist 为实时 agent 提供基础设施：应用通过一条持久连接�
 > L3: **Open source infrastructure for real-time agents.**
 > L21: The ones that run live mostly depend on closed models. To do it with an open one, you first have to build the video
 > L26: - **Easy to add.** It speaks OpenAI's Realtime format, so agents that are built for it connect with one command.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kickass-Labs/openpersist 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-30 9 → 2026-12-31 9（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/OpenAIWorkshop
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 904 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/microsoft/OpenAIWorkshop) · 组织维护
 
 **微软官方 AI Agent 工作坊：基于 Azure 的智能体方案教学材料**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/OpenAIWorkshop 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-20", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 900 --> 904
-    line [902, 901, 902, 903, 903]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-20", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 900 --> 905
+    line [902, 901, 902, 903, 904]
 ```
 
-2026-11-30 902 → 2026-12-29 903（+1）
+2026-12-01 902 → 2026-12-31 904（+2）
 
 
 ---

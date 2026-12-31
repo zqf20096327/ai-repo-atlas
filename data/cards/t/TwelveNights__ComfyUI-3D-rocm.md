@@ -1,6 +1,6 @@
 # TwelveNights/ComfyUI-3D-rocm
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/TwelveNights/ComfyUI-3D-rocm) · [官网](https://registry.comfy.org/nodes/comfyui-3d-rocm) · 个人维护
 
 **AMD GPU 上在 ComfyUI 内图生带 PBR 纹理 3D 资产的节点包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TwelveNights/ComfyUI-3D-rocm 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 3 --> 9
-    line [4, 5, 6, 7, 8, 8]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 3 --> 11
+    line [4, 5, 6, 7, 8, 10]
 ```
 
-2026-11-30 4 → 2026-12-29 8（+4）
+2026-12-01 4 → 2026-12-31 10（+6）
 
 
 ---

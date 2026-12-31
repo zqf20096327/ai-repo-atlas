@@ -1,6 +1,6 @@
 # chfr19820610-cell/AIComics
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/chfr19820610-cell/AIComics) · [官网](https://chfr1982.gumroad.com) · 个人维护 · 中文 README
 
 **本地运行的 AI 漫剧生成流水线：故事到成片发布**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chfr19820610-cell/AIComics 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-30 27 → 2026-12-29 28（+1）
+2026-12-01 27 → 2026-12-31 28（+1）
 
 
 ---

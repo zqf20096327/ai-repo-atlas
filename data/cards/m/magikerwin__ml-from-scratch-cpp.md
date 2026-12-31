@@ -1,6 +1,6 @@
 # magikerwin/ml-from-scratch-cpp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 32 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/magikerwin/ml-from-scratch-cpp) · [官网](https://magikerwin.github.io/ml-from-scratch-cpp/) · 个人维护
 
 **C++17 从零实现的机器学习/深度学习算法 header-only 库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "magikerwin/ml-from-scratch-cpp 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-31"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-12-26 32 → 2026-12-29 32（+0）
+2026-12-26 32 → 2026-12-31 32（+0）
 
 
 ---

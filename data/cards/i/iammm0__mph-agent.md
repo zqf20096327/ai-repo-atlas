@@ -1,6 +1,6 @@
 # iammm0/mph-agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 46 · Python · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/iammm0/mph-agent) · [官网](https://mphagent.site) · 个人维护 · 中文 README
 
 **把自然语言建模需求转为 COMSOL .mph 文件的桌面 Agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iammm0/mph-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-30 46 → 2026-12-29 46（+0）
+2026-12-01 46 → 2026-12-31 46（+0）
 
 
 ---

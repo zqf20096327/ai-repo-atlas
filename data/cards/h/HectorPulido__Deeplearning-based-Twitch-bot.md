@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HectorPulido/Deeplearning-based-Twitch-bot 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-12-01 30 → 2026-12-30 30（+0）
+2026-12-02 30 → 2026-12-31 30（+0）
 
 
 ---

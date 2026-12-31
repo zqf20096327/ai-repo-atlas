@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hunyuan3D-Buffalo1.0
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 277 · 推送 2026-08-10 · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan3D-Buffalo1.0) · [官网](https://tencent-hunyuan.github.io/Hunyuan3D-Buffalo1.0) · 组织维护 · 中文 README
 
 **腾讯统一多模态 3D 生成、理解与编辑模型（论文发布）**
 
@@ -44,12 +44,12 @@ Tencent Hunyuan3D 团队发布的 Hunyuan3D-Buffalo 1.0 技术报告仓库：定
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/Hunyuan3D-Buffalo1.0 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-26", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-26", "2026-12-28", "2026-12-31"]
     y-axis "stars" 268 --> 278
     line [269, 272, 273, 274, 275, 276, 277, 277]
 ```
 
-2026-11-30 269 → 2026-12-29 277（+8）
+2026-12-01 269 → 2026-12-31 277（+8）
 
 
 ---

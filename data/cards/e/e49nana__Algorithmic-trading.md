@@ -1,6 +1,6 @@
 # e49nana/Algorithmic-trading
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 52 · MQL5 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/e49nana/Algorithmic-trading) · [官网](https://algosphere-quant.com) · 组织维护
 
 **MT5 与 NinjaTrader 8 量化交易开源工具集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "e49nana/Algorithmic-trading 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 46 --> 49
-    line [47, 48, 48]
+    x-axis ["2026-12-09", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 46 --> 53
+    line [47, 48, 52]
 ```
 
-2026-12-09 47 → 2026-12-29 48（+1）
+2026-12-09 47 → 2026-12-31 52（+5）
 
 
 ---

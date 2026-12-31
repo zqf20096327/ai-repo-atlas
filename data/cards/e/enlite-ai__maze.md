@@ -1,6 +1,6 @@
 # enlite-ai/maze
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 295 · Python · NOASSERTION · 推送 2026-06-01 · [GitHub](https://github.com/enlite-ai/maze) · [官网](https://maze-rl.readthedocs.io/) · 组织维护
 
 **面向真实决策问题的应用型深度强化学习框架**
 
@@ -11,7 +11,7 @@ MazeRL 是基于 PyTorch 的应用导向深度强化学习框架，覆盖 RL 应
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ MazeRL 是基于 PyTorch 的应用导向深度强化学习框架，覆盖 RL 应
 ```mermaid
 xychart-beta
     title "enlite-ai/maze 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 294 --> 296
     line [295, 295]
 ```
 
-2026-11-30 295 → 2026-12-29 295（+0）
+2026-12-01 295 → 2026-12-31 295（+0）
 
 
 ---

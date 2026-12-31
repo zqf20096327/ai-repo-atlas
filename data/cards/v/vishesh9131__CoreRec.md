@@ -1,6 +1,6 @@
 # vishesh9131/CoreRec
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/vishesh9131/CoreRec) · [官网](https://corerec.online) · 个人维护
 
 **PyTorch 推荐系统框架：16 个模型统一 API，一键训练到 HTTP 服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vishesh9131/CoreRec 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

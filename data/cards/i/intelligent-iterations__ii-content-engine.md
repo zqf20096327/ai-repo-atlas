@@ -1,6 +1,6 @@
 # intelligent-iterations/ii-content-engine
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · HTML · MIT · 推送 2026-08-08 · [GitHub](https://github.com/intelligent-iterations/ii-content-engine) · 组织维护
 
 **面向内容创作者的 AI 视频与轮播图生成及自动发布引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "intelligent-iterations/ii-content-engine 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-30 19 → 2026-12-29 20（+1）
+2026-12-01 19 → 2026-12-31 21（+2）
 
 
 ---

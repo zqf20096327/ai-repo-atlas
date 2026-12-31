@@ -44,13 +44,13 @@ Electron 桌面应用，面向需要将代码仓库喂给 AI 工具的用户：�
 
 ```mermaid
 xychart-beta
-    title "codingworkflow/ai-code-fusion 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-30"]
+    title "codingworkflow/ai-code-fusion 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-30", "2026-12-31"]
     y-axis "stars" 87 --> 90
-    line [88, 89, 88]
+    line [88, 89, 88, 88]
 ```
 
-2026-12-01 88 → 2026-12-30 88（+0）
+2026-12-02 88 → 2026-12-31 88（+0）
 
 
 ---

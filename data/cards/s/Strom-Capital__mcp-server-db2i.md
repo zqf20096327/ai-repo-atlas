@@ -1,6 +1,6 @@
 # Strom-Capital/mcp-server-db2i
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Strom-Capital/mcp-server-db2i) · [官网](https://db2i-mcp.com/) · 组织维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Strom-Capital/mcp-server-db2i) · [官网](https://db2i-mcp.com/) · 组织维护
 
 **让 Claude/Cursor 等查询 IBM Db2 for i 的只读 MCP 服务器**
 
@@ -45,12 +45,12 @@ Model Context Protocol 服务器，使 Claude Desktop、Claude Code、Cursor 等
 ```mermaid
 xychart-beta
     title "Strom-Capital/mcp-server-db2i 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-21", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-21", "2026-12-31"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-12-01 31 → 2026-12-30 32（+1）
+2026-12-02 31 → 2026-12-31 32（+1）
 
 
 ---

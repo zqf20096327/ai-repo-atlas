@@ -1,6 +1,6 @@
 # aidongise-cell/prism-scanner
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-04-07 · [GitHub](https://github.com/aidongise-cell/prism-scanner) · [官网](https://github.com/aidongise-cell/prism-scanner#-prism-scanner) · 组织维护
 
 **AI Agent 技能/插件/MCP 服务器的安全扫描器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aidongise-cell/prism-scanner 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

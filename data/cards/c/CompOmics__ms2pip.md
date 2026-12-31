@@ -1,6 +1,6 @@
 # CompOmics/ms2pip
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 51 · HTML · Apache-2.0 · 推送 2026-07-13 · [GitHub](https://github.com/CompOmics/ms2pip) · [官网](https://ms2pip.readthedocs.io) · 组织维护
 
 **从肽序列预测 MS2 质谱峰强度的蛋白质组学工具**
 
@@ -11,7 +11,7 @@ MS²PIP 基于 XGBoost 机器学习算法（Python 编写，Rust 辅助函数）
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ MS²PIP 基于 XGBoost 机器学习算法（Python 编写，Rust 辅助函数）
 ```mermaid
 xychart-beta
     title "CompOmics/ms2pip 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-30 51 → 2026-12-29 51（+0）
+2026-12-01 51 → 2026-12-31 51（+0）
 
 
 ---

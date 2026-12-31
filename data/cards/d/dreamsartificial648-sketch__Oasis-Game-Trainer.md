@@ -1,6 +1,6 @@
 # dreamsartificial648-sketch/Oasis-Game-Trainer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-10-17 · [GitHub](https://github.com/dreamsartificial648-sketch/Oasis-Game-Trainer) · [官网]([oasis-game-trainer-visual-guide.pdf](https://github.com/user-attachments/files/33606544/oasis-game-trainer-visual-guide.pdf)) · 个人维护
 
 **从单张游戏截图加载训练模型生成可交互游戏世界画面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dreamsartificial648-sketch/Oasis-Game-Trainer 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-07", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-07 10 → 2026-12-29 10（+0）
+2026-12-07 10 → 2026-12-31 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ethanfel/ComfyUI-H3-Prompt-IDE
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 53 · JavaScript · GPL-3.0 · 推送 2026-09-23 · [GitHub](https://github.com/ethanfel/ComfyUI-H3-Prompt-IDE) · 个人维护
 
 **ComfyUI 中 MiniMax H3 提示词的富文本编辑器节点**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点，受 VS Code 启发，为 MiniMax H3 提供提示词编
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ComfyUI 自定义节点，受 VS Code 启发，为 MiniMax H3 提供提示词编
 ```mermaid
 xychart-beta
     title "ethanfel/ComfyUI-H3-Prompt-IDE 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 44 --> 53
-    line [45, 47, 48, 50, 51, 52, 52]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-31"]
+    y-axis "stars" 44 --> 54
+    line [45, 47, 48, 50, 51, 52, 53]
 ```
 
-2026-11-30 45 → 2026-12-29 52（+7）
+2026-12-01 45 → 2026-12-31 53（+8）
 
 
 ---

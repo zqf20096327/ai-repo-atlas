@@ -1,6 +1,6 @@
 # ZhangShenao/harness9
 
-⭐ 158 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ZhangShenao/harness9) · [官网](https://zhangshenao.github.io/harness9/) · 个人维护 · 中文 README
+⭐ 158 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ZhangShenao/harness9) · [官网](https://zhangshenao.github.io/harness9/) · 个人维护 · 中文 README
 
 **Go 开发者的工具调用 Agent 运行时：SDK/服务器/桌面三形态**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZhangShenao/harness9 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-18", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-31"]
     y-axis "stars" 155 --> 160
     line [156, 158, 159, 158, 158]
 ```
 
-2026-12-18 156 → 2026-12-30 158（+2）
+2026-12-18 156 → 2026-12-31 158（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # seojoonkim/prompt-guard
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 183 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/seojoonkim/prompt-guard) · 个人维护
 
 **为 LLM agent 检测并拦截 prompt injection 的 Python 安全库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "seojoonkim/prompt-guard 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-24", "2026-12-31"]
     y-axis "stars" 180 --> 184
     line [181, 182, 183, 183]
 ```
 
-2026-11-30 181 → 2026-12-29 183（+2）
+2026-12-01 181 → 2026-12-31 183（+2）
 
 
 ---

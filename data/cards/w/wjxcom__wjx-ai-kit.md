@@ -1,6 +1,6 @@
 # wjxcom/wjx-ai-kit
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 26 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wjxcom/wjx-ai-kit) · [官网](https://www.npmjs.com/package/wjx-mcp-server) · 组织维护 · 中文 README
 
 **问卷星 OpenAPI 的开发者工具包：SDK+CLI+MCP**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wjxcom/wjx-ai-kit 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 23 --> 27
     line [24, 26, 26]
 ```
 
-2026-11-30 24 → 2026-12-29 26（+2）
+2026-12-01 24 → 2026-12-31 26（+2）
 
 
 ---

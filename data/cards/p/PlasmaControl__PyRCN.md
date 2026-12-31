@@ -1,6 +1,6 @@
 # PlasmaControl/PyRCN
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 100 · Python · BSD-3-Clause · 推送 2026-07-22 · [GitHub](https://github.com/PlasmaControl/PyRCN) · 组织维护
 
 **储备计算 Python 框架：实现 ESN/ELM 的分类与回归**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PlasmaControl/PyRCN 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 99 --> 101
     line [100, 100]
 ```
 
-2026-11-30 100 → 2026-12-29 100（+0）
+2026-12-01 100 → 2026-12-31 100（+0）
 
 
 ---

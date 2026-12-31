@@ -1,6 +1,6 @@
 # cuicaihao/split_raster
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 27 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/cuicaihao/split_raster) · [官网](https://cuicaihao.github.io/split_raster/) · 个人维护
 
 **给深度学习任务切分大图为小瓦片的 Python 库**
 
@@ -11,7 +11,7 @@ Python 包 splitraster，将大尺寸栅格图像（含遥感 GeoTIFF）切分�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Python 包 splitraster，将大尺寸栅格图像（含遥感 GeoTIFF）切分�
 ```mermaid
 xychart-beta
     title "cuicaihao/split_raster 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 27（+0）
 
 
 ---

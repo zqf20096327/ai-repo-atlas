@@ -1,6 +1,6 @@
 # gravion-ux/agent-skills
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/gravion-ux/agent-skills) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
 
 **面向 agent 开发者的 1,224 条技能目录与 BM25 路由库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gravion-ux/agent-skills 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-22"]
+    x-axis ["2026-11-28", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-22 3（+0）
+2026-11-28 3 → 2026-12-31 3（+0）
 
 
 ---

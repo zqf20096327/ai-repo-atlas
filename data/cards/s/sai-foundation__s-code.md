@@ -1,6 +1,6 @@
 # sai-foundation/s-code
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/sai-foundation/s-code) · [官网](https://code.sai.foundation) · 组织维护
 
 **面向开发者的安全、快速、可自进化的编码 agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sai-foundation/s-code 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-23", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-23 10 → 2026-12-29 10（+0）
+2026-12-23 10 → 2026-12-31 11（+1）
 
 
 ---

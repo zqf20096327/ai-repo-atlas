@@ -1,6 +1,6 @@
 # ratneshjha/Clapboard
 
-⭐ 83 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ratneshjha/Clapboard) · 个人维护
+⭐ 84 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ratneshjha/Clapboard) · 个人维护
 
 **把故事文本转成分镜、剧照与 AI 视频片段的本地应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ratneshjha/Clapboard 星数(近 7 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 72 --> 84
-    line [73, 77, 78, 79, 80, 81, 83]
+    title "ratneshjha/Clapboard 星数(近 8 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 72 --> 85
+    line [73, 77, 78, 79, 80, 81, 83, 84]
 ```
 
-2026-12-21 73 → 2026-12-30 83（+10）
+2026-12-21 73 → 2026-12-31 84（+11）
 
 
 ---

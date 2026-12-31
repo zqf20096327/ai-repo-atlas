@@ -1,6 +1,6 @@
 # PasinduSuraweera/mri-brain-tumor-diagnosis-system
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Jupyter Notebook · 推送 2026-10-13 · [GitHub](https://github.com/PasinduSuraweera/mri-brain-tumor-diagnosis-system) · 个人维护
 
 **用 VGG16 迁移学习对 MRI 脑肿瘤做四分类的深度学习系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PasinduSuraweera/mri-brain-tumor-diagnosis-system 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

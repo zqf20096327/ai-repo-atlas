@@ -1,6 +1,6 @@
 # fmaclen/julia-sanfrancisco
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/fmaclen/julia-sanfrancisco) · [官网](https://julia.fernando.is) · 个人维护
 
 **用生成式 AI 制作素材的 Carmen Sandiego 风格网页侦探游戏**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fmaclen/julia-sanfrancisco 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

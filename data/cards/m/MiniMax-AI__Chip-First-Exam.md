@@ -1,6 +1,6 @@
 # MiniMax-AI/Chip-First-Exam
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 26 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/MiniMax-AI/Chip-First-Exam) · 组织维护
 
 **面向 AI Agent 的芯片工程设计全流程基准系列**
 
@@ -11,7 +11,7 @@ Chip First Exam 是一系列由从业者构建、经 EDA 验证的基准，覆�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Chip First Exam 是一系列由从业者构建、经 EDA 验证的基准，覆�
 ```mermaid
 xychart-beta
     title "MiniMax-AI/Chip-First-Exam 星数(近 5 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 12 --> 21
-    line [13, 18, 19, 20, 20]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 12 --> 27
+    line [13, 18, 19, 20, 26]
 ```
 
-2026-12-24 13 → 2026-12-29 20（+7）
+2026-12-24 13 → 2026-12-31 26（+13）
 
 
 ---

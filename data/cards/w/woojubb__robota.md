@@ -1,6 +1,6 @@
 # woojubb/robota
 
-⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/woojubb/robota) · [官网](https://robota.io) · 个人维护
+⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/woojubb/robota) · [官网](https://robota.io) · 个人维护
 
 **TypeScript AI Agent 框架：多提供商接入、工具调用与 CLI 编程助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "woojubb/robota 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-24", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-24", "2026-12-27", "2026-12-31"]
     y-axis "stars" 20 --> 24
     line [21, 22, 23, 23]
 ```
 
-2026-12-01 21 → 2026-12-30 23（+2）
+2026-12-02 21 → 2026-12-31 23（+2）
 
 
 ---

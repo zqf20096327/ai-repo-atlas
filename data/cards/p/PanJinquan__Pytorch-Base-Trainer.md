@@ -1,6 +1,6 @@
 # PanJinquan/Pytorch-Base-Trainer
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 87 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/PanJinquan/Pytorch-Base-Trainer) · 个人维护 · 中文 README
 
 **基于 PyTorch 的轻量训练框架：多卡/分布式训练、回调、剪枝**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PanJinquan/Pytorch-Base-Trainer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 86 --> 89
     line [88, 87, 87]
 ```
 
-2026-11-30 88 → 2026-12-29 87（-1）
+2026-12-01 88 → 2026-12-31 87（-1）
 
 
 ---

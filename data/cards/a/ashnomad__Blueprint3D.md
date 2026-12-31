@@ -1,6 +1,6 @@
 # ashnomad/Blueprint3D
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-01-11 · [GitHub](https://github.com/ashnomad/Blueprint3D) · 个人维护
 
 **将 2D 户型图转换为 3D 建筑模型的深度学习管线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ashnomad/Blueprint3D 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-12", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2026-12-29 10（+0）
+2026-12-12 10 → 2026-12-31 10（+0）
 
 
 ---

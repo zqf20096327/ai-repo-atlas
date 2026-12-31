@@ -1,6 +1,6 @@
 # AmirMansurian/AICSD
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 29 · Python · 推送 2026-06-08 · [GitHub](https://github.com/AmirMansurian/AICSD) · 个人维护
 
 **语义分割的知识蒸馏方法 AICSD 官方实现（MTAP 2025）**
 
@@ -45,12 +45,12 @@ AICSD（Adaptive Inter-Class Similarity Distillation）论文的 PyTorch 源码�
 ```mermaid
 xychart-beta
     title "AmirMansurian/AICSD 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 29（+0）
 
 
 ---

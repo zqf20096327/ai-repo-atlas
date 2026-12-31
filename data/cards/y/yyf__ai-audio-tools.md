@@ -40,6 +40,18 @@
 > L3: Community list of **open-source** AI tools, models, and datasets for audio, music, and speech.
 > L9: Edit this README and open a pull request. Prefer open-source projects with a clear license and a short, concrete des
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yyf/ai-audio-tools 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `429858992050` · [字段定义](../../DATASET.md)*

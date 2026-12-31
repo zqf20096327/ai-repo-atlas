@@ -1,6 +1,6 @@
 # HenryNdubuaku/cuda-tutorials
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 241 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/HenryNdubuaku/cuda-tutorials) · [官网](https://henryndubuaku.github.io/intelligent-systems-compendium/chapter%2019%20-%20CUDA%20and%20GPU%20programming/05.%20CUDA%20tutorials%20-%20vectors%20and%20statistics/) · 个人维护
 
 **CUDA C++ 教程集：已迁入智能系统手册第 19 章**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HenryNdubuaku/cuda-tutorials 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 240 --> 242
     line [241, 241]
 ```
 
-2026-11-30 241 → 2026-12-29 241（+0）
+2026-12-01 241 → 2026-12-31 241（+0）
 
 
 ---

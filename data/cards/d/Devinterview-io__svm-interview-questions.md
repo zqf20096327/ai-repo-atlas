@@ -1,6 +1,6 @@
 # Devinterview-io/svm-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 20 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/svm-interview-questions) · 组织维护
 
 **面向求职者的 SVM 面试题与答案知识清单（70 题）**
 
@@ -44,12 +44,12 @@ Devinterview.io 维护的机器学习面试准备资料仓库，收录 70 道 SV
 ```mermaid
 xychart-beta
     title "Devinterview-io/svm-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # SKKU-ESLAB/ANT-Model-DB
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-02-10 · [GitHub](https://github.com/SKKU-ESLAB/ANT-Model-DB) · 组织维护
 
 **ANT 框架的 DNN 模型数据库：面向 IoT 设备收录压缩模型**
 
@@ -11,7 +11,7 @@ ANT 框架的模型数据库项目，包含三部分：记录压缩 DNN 模型�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ ANT 框架的模型数据库项目，包含三部分：记录压缩 DNN 模型�
 ```mermaid
 xychart-beta
     title "SKKU-ESLAB/ANT-Model-DB 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

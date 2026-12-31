@@ -1,6 +1,6 @@
 # LucasAlegre/sumo-rl
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 1,107 · Python · MIT · 推送 2026-03-08 · [GitHub](https://github.com/LucasAlegre/sumo-rl) · [官网](https://lucasalegre.github.io/sumo-rl) · 个人维护
 
 **给研究者的交通信号控制强化学习环境库（基于 SUMO）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LucasAlegre/sumo-rl 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-31"]
     y-axis "stars" 1102 --> 1108
     line [1103, 1104, 1106, 1107, 1107]
 ```
 
-2026-11-30 1,103 → 2026-12-29 1,107（+4）
+2026-12-01 1,103 → 2026-12-31 1,107（+4）
 
 
 ---

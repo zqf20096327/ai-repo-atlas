@@ -1,6 +1,6 @@
 # dariyooo/DaKanji-Single-Kanji-Recognition
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 68 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/dariyooo/DaKanji-Single-Kanji-Recognition) · 个人维护
 
 **识别日文手写/印刷单字的 CNN 模型与训练流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dariyooo/DaKanji-Single-Kanji-Recognition 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-11-30 68 → 2026-12-29 68（+0）
+2026-12-01 68 → 2026-12-31 68（+0）
 
 
 ---

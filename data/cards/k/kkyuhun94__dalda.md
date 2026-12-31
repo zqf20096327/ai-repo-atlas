@@ -1,6 +1,6 @@
 # kkyuhun94/dalda
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 33 · Python · 推送 2026-02-06 · [GitHub](https://github.com/kkyuhun94/dalda) · 组织维护
 
 **用 LLM 与扩散模型生成合成数据的训练增强框架**
 
@@ -45,12 +45,12 @@ ECCV 2024 Workshop Oral 论文 DALDA 的官方实现：在数据稀缺场景下�
 ```mermaid
 xychart-beta
     title "kkyuhun94/dalda 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-30 33 → 2026-12-29 33（+0）
+2026-12-01 33 → 2026-12-31 33（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Plaer1/open-clank
 
-⭐ 265 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Plaer1/open-clank) · 个人维护
+⭐ 265 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Plaer1/open-clank) · 个人维护
 
 **自托管工作区：聊天、笔记、文件与代码同处一地，代理可编辑文件**
 
@@ -47,12 +47,12 @@ Open Clank 是一个自托管工作区，将聊天、Journal 笔记（支持 [[�
 ```mermaid
 xychart-beta
     title "Plaer1/open-clank 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-31"]
     y-axis "stars" 263 --> 266
     line [264, 265, 265]
 ```
 
-2026-12-23 264 → 2026-12-30 265（+1）
+2026-12-23 264 → 2026-12-31 265（+1）
 
 
 ---

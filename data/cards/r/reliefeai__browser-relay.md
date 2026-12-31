@@ -1,6 +1,6 @@
 # reliefeai/browser-relay
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 140 · JavaScript · MIT · 推送 2026-09-17 · [GitHub](https://github.com/reliefeai/browser-relay) · [官网](https://www.npmjs.com/package/@linsoai/browser-relay) · 组织维护 · 中文 README
 
 **让 AI agent 共享你已登录 Chrome 的 Skill+CLI 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "reliefeai/browser-relay 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-14", "2026-12-19", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-14", "2026-12-19", "2026-12-22", "2026-12-31"]
     y-axis "stars" 136 --> 141
     line [138, 137, 138, 139, 140, 140]
 ```
 
-2026-11-30 138 → 2026-12-29 140（+2）
+2026-12-01 138 → 2026-12-31 140（+2）
 
 
 ---

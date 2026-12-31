@@ -1,6 +1,6 @@
 # wulaosiji/skills
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 28 · Python · 推送 2026-10-15 · [GitHub](https://github.com/wulaosiji/skills) · [官网](https://uniqueclub.ai) · 个人维护 · 中文 README
 
 **OpenClaw AI Agent 技能仓库：71 个 SKILL.md 覆盖飞书与工作流自动化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wulaosiji/skills 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

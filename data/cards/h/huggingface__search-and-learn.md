@@ -1,6 +1,6 @@
 # huggingface/search-and-learn
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,135 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/search-and-learn) · 组织维护
 
 **开源 LLM 推理时算力扩展（test-time compute）方法配方集**
 
@@ -11,7 +11,7 @@ Hugging Face 团队维护的推理时算力扩展工具库：提供脚本与 YAM
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Hugging Face 团队维护的推理时算力扩展工具库：提供脚本与 YAM
 ```mermaid
 xychart-beta
     title "huggingface/search-and-learn 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 1133 --> 1136
     line [1134, 1135, 1135]
 ```
 
-2026-11-30 1,134 → 2026-12-29 1,135（+1）
+2026-12-01 1,134 → 2026-12-31 1,135（+1）
 
 
 ---

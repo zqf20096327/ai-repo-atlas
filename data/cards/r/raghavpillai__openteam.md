@@ -1,6 +1,6 @@
 # raghavpillai/openteam
 
-⭐ 39 · TypeScript · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/raghavpillai/openteam) · [官网](https://openteam.so) · 组织维护
+⭐ 39 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/raghavpillai/openteam) · [官网](https://openteam.so) · 组织维护
 
 **自托管 AI agent 平台：持久记忆、浏览器/桌面操作与定时任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raghavpillai/openteam 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-14", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-14", "2026-12-27", "2026-12-31"]
     y-axis "stars" 38 --> 41
     line [39, 40, 39, 40, 39, 39]
 ```
 
-2026-12-01 39 → 2026-12-30 39（+0）
+2026-12-02 39 → 2026-12-31 39（+0）
 
 
 ---

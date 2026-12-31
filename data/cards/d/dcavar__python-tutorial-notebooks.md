@@ -1,6 +1,6 @@
 # dcavar/python-tutorial-notebooks
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 165 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/dcavar/python-tutorial-notebooks) · [官网](http://damir.cavar.me/) · 组织维护
 
 **面向计算语言学课程的 Python/NLP/ML/AI 教程笔记本集**
 
@@ -11,7 +11,7 @@ Damir Cavar 自 2016 年起在印第安纳大学计算语言学、NLP、ML、AI 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Damir Cavar 自 2016 年起在印第安纳大学计算语言学、NLP、ML、AI 
 ```mermaid
 xychart-beta
     title "dcavar/python-tutorial-notebooks 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 164 --> 167
     line [166, 165, 165]
 ```
 
-2026-11-30 166 → 2026-12-29 165（-1）
+2026-12-01 166 → 2026-12-31 165（-1）
 
 
 ---

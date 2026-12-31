@@ -1,6 +1,6 @@
 # ErdemOzgen/Python-developer-roadmap
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 419 · Python · MIT · 推送 2026-07-01 · [GitHub](https://github.com/ErdemOzgen/Python-developer-roadmap) · 个人维护
 
 **Python 开发者学习路线图与资源清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ErdemOzgen/Python-developer-roadmap 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-31"]
     y-axis "stars" 414 --> 420
     line [415, 416, 418, 419, 419]
 ```
 
-2026-11-30 415 → 2026-12-29 419（+4）
+2026-12-01 415 → 2026-12-31 419（+4）
 
 
 ---

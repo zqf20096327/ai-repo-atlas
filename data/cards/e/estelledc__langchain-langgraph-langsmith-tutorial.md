@@ -1,6 +1,6 @@
 # estelledc/langchain-langgraph-langsmith-tutorial
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 44 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/estelledc/langchain-langgraph-langsmith-tutorial) · 个人维护 · 中文 README
 
 **Agent 工程实践课程：25 个实验，离线对比 Workflow 与 Agent 框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "estelledc/langchain-langgraph-langsmith-tutorial 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 41 --> 44
-    line [42, 43, 43]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 41 --> 45
+    line [42, 43, 44]
 ```
 
-2026-11-30 42 → 2026-12-29 43（+1）
+2026-12-01 42 → 2026-12-31 44（+2）
 
 
 ---

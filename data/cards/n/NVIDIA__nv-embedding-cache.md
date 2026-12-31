@@ -1,6 +1,6 @@
 # NVIDIA/nv-embedding-cache
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 34 · C++ · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/NVIDIA/nv-embedding-cache) · 组织维护
 
 **面向推荐系统的分层嵌入查表加速 SDK**
 
@@ -11,7 +11,7 @@ NVIDIA 出品的领域专用 SDK，用于推荐系统推理中的嵌入查表加
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NVIDIA 出品的领域专用 SDK，用于推荐系统推理中的嵌入查表加
 ```mermaid
 xychart-beta
     title "NVIDIA/nv-embedding-cache 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-11-30 33 → 2026-12-29 34（+1）
+2026-12-01 33 → 2026-12-31 34（+1）
 
 
 ---

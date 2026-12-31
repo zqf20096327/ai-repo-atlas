@@ -1,6 +1,6 @@
 # thisis-Blake/gguf-cassette
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/thisis-Blake/gguf-cassette) · [官网](https://doi.org/10.5281/zenodo.25690885) · 个人维护
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/thisis-Blake/gguf-cassette) · [官网](https://doi.org/10.5281/zenodo.25690885) · 个人维护
 
 **为量化 MoE GGUF 模型提供 34MB 可逆专家槽位补丁与实时路由调节**
 
@@ -40,6 +40,18 @@
 > L3: **A bit-reversible, zero-requantization slot-patch format for sparse MoE GGUF models**
 > L5: A cassette (`.qwen4pt`, 33.6 MB) overwrites 16 rarely used routed experts of `Qwen4-35B-A3B` inside a standard GGUF 
 > L12: The first two demos shorten reasoning: a **math** cassette and a **coding** cassette, each trained by multi-stage s
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thisis-Blake/gguf-cassette 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
+```
+
+2026-12-30 16 → 2026-12-31 17（+1）
 
 
 ---

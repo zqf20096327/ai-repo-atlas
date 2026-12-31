@@ -1,6 +1,6 @@
 # tomkam1702/OCR-Translator
 
-⭐ 84 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/tomkam1702/OCR-Translator) · [官网](https://tomkam1702.github.io/OCR-Translator/) · 个人维护
+⭐ 85 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/tomkam1702/OCR-Translator) · [官网](https://tomkam1702.github.io/OCR-Translator/) · 个人维护
 
 **给玩家实时翻译游戏屏幕字幕并配音的桌面工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tomkam1702/OCR-Translator 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-14", "2026-12-30"]
-    y-axis "stars" 81 --> 85
-    line [82, 83, 84]
+    title "tomkam1702/OCR-Translator 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-14", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 81 --> 86
+    line [82, 83, 84, 85]
 ```
 
-2026-12-01 82 → 2026-12-30 84（+2）
+2026-12-02 82 → 2026-12-31 85（+3）
 
 
 ---

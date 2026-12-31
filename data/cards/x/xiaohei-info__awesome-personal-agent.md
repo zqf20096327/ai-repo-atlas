@@ -1,6 +1,6 @@
 # xiaohei-info/awesome-personal-agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 14 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/xiaohei-info/awesome-personal-agent) · [官网](https://xiaohei-info.github.io/awesome-personal-agent/) · 个人维护 · 中文 README
 
 **自托管的个人 Agent 工作台：跟踪事项与决策队列**
 
@@ -11,7 +11,7 @@ APA（Awesome Personal Agent）是一个开源自托管工作台，作为 CLI Ag
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ APA（Awesome Personal Agent）是一个开源自托管工作台，作为 CLI Ag
 ```mermaid
 xychart-beta
     title "xiaohei-info/awesome-personal-agent 星数(近 10 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 4 --> 14
-    line [5, 6, 7, 8, 9, 10, 11, 12, 13, 13]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 4 --> 15
+    line [5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
 ```
 
-2026-12-03 5 → 2026-12-29 13（+8）
+2026-12-03 5 → 2026-12-31 14（+9）
 
 
 ---

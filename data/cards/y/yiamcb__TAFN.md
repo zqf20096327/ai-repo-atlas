@@ -1,6 +1,6 @@
 # yiamcb/TAFN
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 16 · Jupyter Notebook · 推送 2026-03-18 · [GitHub](https://github.com/yiamcb/TAFN) · 组织维护
 
 **EEG-fNIRS 分类的时序注意力融合网络模型代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yiamcb/TAFN 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

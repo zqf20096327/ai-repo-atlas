@@ -1,6 +1,6 @@
 # harshtikuu/Abnormal_Event_Detection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 183 · Python · 推送 2026-12-16 · [GitHub](https://github.com/harshtikuu/Abnormal_Event_Detection) · 个人维护
 
 **对监控视频做异常事件检测的时空自编码器实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "harshtikuu/Abnormal_Event_Detection 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-31"]
     y-axis "stars" 182 --> 184
     line [183, 183]
 ```
 
-2026-12-18 183 → 2026-12-29 183（+0）
+2026-12-18 183 → 2026-12-31 183（+0）
 
 
 ---

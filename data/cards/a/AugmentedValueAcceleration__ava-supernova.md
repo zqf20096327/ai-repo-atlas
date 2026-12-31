@@ -46,12 +46,12 @@ Ava Supernova 是一个开源 AI 编码 agent，以 VS Code 扩展为主要形�
 ```mermaid
 xychart-beta
     title "AugmentedValueAcceleration/ava-supernova 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-30"]
+    x-axis ["2026-12-23", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-23 12 → 2026-12-30 12（+0）
+2026-12-23 12 → 2026-12-31 12（+0）
 
 
 ---

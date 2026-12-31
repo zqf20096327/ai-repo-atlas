@@ -1,6 +1,6 @@
 # duongngocbinh56599-ui/local-llm-lab
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 82 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/duongngocbinh56599-ui/local-llm-lab) · 个人维护
 
 **本地 LLM 部署规划与基准测试 CLI，判断模型能否装进内存**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "duongngocbinh56599-ui/local-llm-lab 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-31"]
     y-axis "stars" 81 --> 94
     line [93, 87, 86, 82, 82]
 ```
 
-2026-11-30 93 → 2026-12-29 82（-11）
+2026-12-01 93 → 2026-12-31 82（-11）
 
 
 ---

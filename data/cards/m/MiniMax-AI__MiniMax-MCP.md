@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-MCP
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 1,624 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/MiniMax-AI/MiniMax-MCP) · [官网](https://www.minimax.io/platform) · 组织维护 · 中文 README
 
 **MiniMax 官方 MCP 服务器：为 MCP 客户端接入语音/图像/视频生成 API**
 
@@ -11,7 +11,7 @@ MiniMax 官方的 Model Context Protocol 服务器，让 Claude Desktop、Cursor
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ MiniMax 官方的 Model Context Protocol 服务器，让 Claude Desktop、Cursor
 ```mermaid
 xychart-beta
     title "MiniMax-AI/MiniMax-MCP 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-25", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 1613 --> 1624
-    line [1614, 1616, 1619, 1618, 1620, 1618, 1619, 1620, 1622, 1623, 1623]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-25", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 1613 --> 1625
+    line [1614, 1616, 1619, 1618, 1620, 1618, 1619, 1620, 1622, 1623, 1624]
 ```
 
-2026-11-30 1,614 → 2026-12-29 1,623（+9）
+2026-12-01 1,614 → 2026-12-31 1,624（+10）
 
 
 ---

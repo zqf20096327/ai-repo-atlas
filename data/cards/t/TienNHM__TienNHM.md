@@ -1,6 +1,6 @@
 # TienNHM/TienNHM
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · JavaScript · 推送 2026-12-16 · [GitHub](https://github.com/TienNHM/TienNHM) · [官网](http://tiennhm.io.vn/TienNHM/) · 个人维护
 
 **越南后端开发者的 GitHub 个人主页 README**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "TienNHM/TienNHM 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 12 --> 15
     line [14, 13, 13]
 ```
 
-2026-11-30 14 → 2026-12-29 13（-1）
+2026-12-01 14 → 2026-12-31 13（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # jiamings/tsong.me
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Astro · 推送 2026-12-28 · [GitHub](https://github.com/jiamings/tsong.me) · [官网](http://tsong.me) · 个人维护
 
 **基于 Astro 的个人网站/博客源码，部署于 GitHub Pages**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "jiamings/tsong.me 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

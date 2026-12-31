@@ -1,6 +1,6 @@
 # cloverchara/TwinFile
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · Rust · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/cloverchara/TwinFile) · 个人维护 · 中文 README
 
 **面向 Windows 用户的 Rust 双栏文件管理器，含手机传输与镜像工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cloverchara/TwinFile 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-10 11 → 2026-12-29 11（+0）
+2026-12-10 11 → 2026-12-31 11（+0）
 
 
 ---

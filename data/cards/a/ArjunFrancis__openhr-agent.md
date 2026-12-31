@@ -1,6 +1,6 @@
 # ArjunFrancis/openhr-agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · JavaScript · 推送 2026-02-23 · [GitHub](https://github.com/ArjunFrancis/openhr-agent) · 个人维护
 
 **自主求职/接单 AI 代理：替自由职业者发现机会并自动投递**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ArjunFrancis/openhr-agent 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-23 10 → 2026-12-29 10（+0）
+2026-12-23 10 → 2026-12-31 10（+0）
 
 
 ---

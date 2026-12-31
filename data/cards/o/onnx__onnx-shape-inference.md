@@ -1,6 +1,6 @@
 # onnx/onnx-shape-inference
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/onnx/onnx-shape-inference) · [官网](https://pypi.org/project/onnx-shape-inference/) · 个人维护
 
 **ONNX 模型的符号形状推理库，直接在 IR 上推算张量形状**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "onnx/onnx-shape-inference 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

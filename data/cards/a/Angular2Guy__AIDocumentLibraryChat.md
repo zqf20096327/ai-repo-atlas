@@ -47,12 +47,12 @@ Spring Boot + Angular 的演示工程：上传文档后由 AI 生成嵌入并存
 ```mermaid
 xychart-beta
     title "Angular2Guy/AIDocumentLibraryChat 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-12-01 31 → 2026-12-30 31（+0）
+2026-12-02 31 → 2026-12-31 31（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # irinabuht12-oss/n8n-google-meta-ads
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 16 · 推送 2026-09-09 · [GitHub](https://github.com/irinabuht12-oss/n8n-google-meta-ads) · [官网](https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp) · 组织维护
 
 **在 n8n 中通过 Ryze MCP 让 AI agent 读取并操作 Google/Meta 广告账户**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "irinabuht12-oss/n8n-google-meta-ads 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-17", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-17", "2026-12-20", "2026-12-31"]
     y-axis "stars" 12 --> 17
     line [13, 14, 15, 16, 16]
 ```
 
-2026-11-30 13 → 2026-12-29 16（+3）
+2026-12-01 13 → 2026-12-31 16（+3）
 
 
 ---

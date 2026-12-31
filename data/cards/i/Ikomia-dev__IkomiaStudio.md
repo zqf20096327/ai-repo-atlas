@@ -45,12 +45,12 @@ Ikomia 公司开发的计算机视觉桌面软件，配套 Ikomia API Python 库
 ```mermaid
 xychart-beta
     title "Ikomia-dev/IkomiaStudio 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-12-01 63 → 2026-12-30 63（+0）
+2026-12-02 63 → 2026-12-31 63（+0）
 
 
 ---

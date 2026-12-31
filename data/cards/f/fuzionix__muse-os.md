@@ -1,6 +1,6 @@
 # fuzionix/muse-os
 
-⭐ 163 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/fuzionix/muse-os) · 个人维护
+⭐ 343 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/fuzionix/muse-os) · 个人维护
 
 **给 Muse AI 用户提供网页版虚拟桌面：文件、终端与系统状态管理**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fuzionix/muse-os 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 27 --> 175
-    line [39, 163]
+    title "fuzionix/muse-os 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 373
+    line [39, 163, 343]
 ```
 
-2026-12-28 39 → 2026-12-30 163（+124）
+2026-12-28 39 → 2026-12-31 343（+304）
 
 
 ---

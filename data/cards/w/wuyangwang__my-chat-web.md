@@ -1,6 +1,6 @@
 # wuyangwang/my-chat-web
 
-⭐ 57 · JavaScript · MIT · 推送 2026-07-02 · [GitHub](https://github.com/wuyangwang/my-chat-web) · [官网](https://chat.handybox.top) · 个人维护 · 中文 README
+⭐ 56 · JavaScript · MIT · 推送 2026-07-02 · [GitHub](https://github.com/wuyangwang/my-chat-web) · [官网](https://chat.handybox.top) · 个人维护 · 中文 README
 
 **自部署的 AI 聊天网站：Cloudflare Workers AI 驱动聊天/画图/翻译**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wuyangwang/my-chat-web 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 56 --> 58
-    line [57, 57]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 55 --> 58
+    line [57, 56]
 ```
 
-2026-12-01 57 → 2026-12-30 57（+0）
+2026-12-02 57 → 2026-12-31 56（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # LucasKook/comets
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · R · 推送 2026-11-13 · [GitHub](https://github.com/LucasKook/comets) · [官网](https://doi.org/10.1093/bib/bbae475) · 组织维护
 
 **多模态监督学习显著性检验的 R 包（GCM/PCM 等检验）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LucasKook/comets 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

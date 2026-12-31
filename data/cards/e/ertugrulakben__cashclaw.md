@@ -1,6 +1,6 @@
 # ertugrulakben/cashclaw
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 309 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ertugrulakben/cashclaw) · [官网](https://cashclawai.com) · 个人维护
 
 **让 AI agent 自主接单交付收费的 OpenClaw 技能包**
 
@@ -11,7 +11,7 @@ CashClaw 是一组 OpenClaw 技能，将接入的 AI agent 变为可出售、交
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ CashClaw 是一组 OpenClaw 技能，将接入的 AI agent 变为可出售、交
 ```mermaid
 xychart-beta
     title "ertugrulakben/cashclaw 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 309 --> 311
-    line [310, 310]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 308 --> 311
+    line [310, 309]
 ```
 
-2026-11-30 310 → 2026-12-29 310（+0）
+2026-12-01 310 → 2026-12-31 309（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ask-marcel/ask-marcel-office-cli
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ask-marcel/ask-marcel-office-cli) · [官网](https://www.ask-marcel.com) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ask-marcel/ask-marcel-office-cli) · [官网](https://www.ask-marcel.com) · 个人维护
 
 **为 AI agent 提供只读访问 Microsoft 365 数据的命令行与 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ask-marcel/ask-marcel-office-cli 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-01 10 → 2026-12-30 10（+0）
+2026-12-02 10 → 2026-12-31 10（+0）
 
 
 ---

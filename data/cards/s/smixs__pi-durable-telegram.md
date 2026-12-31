@@ -1,6 +1,6 @@
 # smixs/pi-durable-telegram
 
-⭐ 73 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/smixs/pi-durable-telegram) · [官网](https://github.com/smixs/pi-durable-telegram#readme) · 个人维护 · 中文 README
+⭐ 75 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/smixs/pi-durable-telegram) · [官网](https://github.com/smixs/pi-durable-telegram#readme) · 个人维护 · 中文 README
 
 **在服务器上常驻运行的 pi agent，通过 Telegram 与之对话**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "smixs/pi-durable-telegram 星数(近 12 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 56 --> 74
-    line [57, 58, 59, 60, 61, 62, 63, 64, 65, 68, 69, 73]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 57 --> 76
+    line [58, 59, 60, 61, 62, 63, 64, 65, 68, 69, 73, 75]
 ```
 
-2026-12-01 57 → 2026-12-30 73（+16）
+2026-12-02 58 → 2026-12-31 75（+17）
 
 
 ---

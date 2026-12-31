@@ -1,6 +1,6 @@
 # Undertone0809/gcop
 
-⭐ 197 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/Undertone0809/gcop) · [官网](https://gcop.zeeland.top) · 个人维护
+⭐ 197 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Undertone0809/gcop) · [官网](https://gcop.zeeland.studio) · 个人维护
 
 **给开发者的 AI Git 提交信息生成与 Git 别名工具**
 
@@ -46,12 +46,12 @@ Python 编写的 Git 命令行助手：通过 git c / git ac 调用用户配置�
 ```mermaid
 xychart-beta
     title "Undertone0809/gcop 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 196 --> 198
     line [197, 197]
 ```
 
-2026-12-01 197 → 2026-12-30 197（+0）
+2026-12-02 197 → 2026-12-31 197（+0）
 
 
 ---

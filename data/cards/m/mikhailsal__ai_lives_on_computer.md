@@ -1,6 +1,6 @@
 # mikhailsal/ai_lives_on_computer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 44 · Shell · 推送 2026-03-10 · [GitHub](https://github.com/mikhailsal/ai_lives_on_computer) · 个人维护
 
 **让自主 AI 代理驻留服务器的实验框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mikhailsal/ai_lives_on_computer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-30 44 → 2026-12-29 44（+0）
+2026-12-01 44 → 2026-12-31 44（+0）
 
 
 ---

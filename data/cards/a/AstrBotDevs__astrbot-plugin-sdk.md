@@ -1,6 +1,6 @@
 # AstrBotDevs/astrbot-plugin-sdk
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/AstrBotDevs/astrbot-plugin-sdk) · 组织维护 · 中文 README
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/AstrBotDevs/astrbot-plugin-sdk) · 组织维护 · 中文 README
 
 **为 AstrBot 开发 Python 插件的 SDK，把机器人能力扩展到聊天之外**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AstrBotDevs/astrbot-plugin-sdk 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    title "AstrBotDevs/astrbot-plugin-sdk 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 18 --> 21
-    line [19, 20]
+    line [19, 20, 20]
 ```
 
-2026-12-28 19 → 2026-12-30 20（+1）
+2026-12-28 19 → 2026-12-31 20（+1）
 
 
 ---

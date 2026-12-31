@@ -1,6 +1,6 @@
 # yuvraj108c/ComfyUI-Video-Depth-Anything
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 64 · Python · Apache-2.0 · 推送 2026-01-08 · [GitHub](https://github.com/yuvraj108c/ComfyUI-Video-Depth-Anything) · 个人维护
 
 **ComfyUI 节点：对长视频做一致性深度估计**
 
@@ -11,7 +11,7 @@ Video Depth Anything 的非官方 ComfyUI 实现，以 custom_nodes 形式接入
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Video Depth Anything 的非官方 ComfyUI 实现，以 custom_nodes 形式接入
 ```mermaid
 xychart-beta
     title "yuvraj108c/ComfyUI-Video-Depth-Anything 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-26", "2026-12-31"]
     y-axis "stars" 63 --> 66
     line [64, 65, 64, 64]
 ```
 
-2026-11-30 64 → 2026-12-29 64（+0）
+2026-12-01 64 → 2026-12-31 64（+0）
 
 
 ---

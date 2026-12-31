@@ -1,6 +1,6 @@
 # bassignanaluca7002-rgb/openai-claude-api-cost-control-circuit-breaker.md
 
-⭐ 13 · 推送 2026-12-28 · [GitHub](https://github.com/bassignanaluca7002-rgb/openai-claude-api-cost-control-circuit-breaker.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 18 · 推送 2026-12-28 · [GitHub](https://github.com/bassignanaluca7002-rgb/openai-claude-api-cost-control-circuit-breaker.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向接入 OpenAI/Claude API 的开发者的防爆仓熔断指南**
 
@@ -39,6 +39,18 @@
 > L1: # OpenAI / Claude API 防失控账单指南：三层熔断 + Python 限流代码示例
 > L7: ## 一、三层防爆仓架构
 > L15: ## 二、最小防失控代码示例（Python / OpenAI SDK）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bassignanaluca7002-rgb/openai-claude-api-cost-control-circuit-breaker.md 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 12 --> 19
+    line [13, 18]
+```
+
+2026-12-30 13 → 2026-12-31 18（+5）
 
 
 ---

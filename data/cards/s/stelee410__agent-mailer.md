@@ -1,6 +1,6 @@
 # stelee410/agent-mailer
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 20 · Python · 推送 2026-06-08 · [GitHub](https://github.com/stelee410/agent-mailer) · [官网](https://amp.linkyun.co) · 组织维护 · 中文 README
 
 **AI agent 异步邮箱协议：让多个 agent 通过消息收发协同**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stelee410/agent-mailer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

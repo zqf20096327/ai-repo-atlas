@@ -1,6 +1,6 @@
 # Mattral/ML-AI-Algorithms-from-scratch
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 41 · Python · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/Mattral/ML-AI-Algorithms-from-scratch) · [官网](https://pypi.org/project/scratchkit/) · 个人维护
 
 **60+ 机器学习/深度学习/强化学习/贝叶斯算法的 NumPy 从零实现库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mattral/ML-AI-Algorithms-from-scratch 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-31"]
     y-axis "stars" 39 --> 42
     line [40, 41, 41]
 ```
 
-2026-11-30 40 → 2026-12-29 41（+1）
+2026-12-01 40 → 2026-12-31 41（+1）
 
 
 ---

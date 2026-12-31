@@ -41,6 +41,18 @@
 > L45: - **Minimal kernel** — one loop + a small toolset (shell / read_file / write_file / edit_file / grep / subtask); ev
 > L121: - **Upstream idea**: this project is an independent **Rust rewrite + engineering extension** of microsoft/FreeHand
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iamsamyiok/freehand-rs 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `57a83881ce20` · [字段定义](../../DATASET.md)*

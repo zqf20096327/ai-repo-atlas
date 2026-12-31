@@ -1,6 +1,6 @@
 # spsanderson/tidyAML
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 69 · R · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/spsanderson/tidyAML) · [官网](http://www.spsanderson.com/tidyAML/) · 个人维护
 
 **R 语言的 AutoML 包：批量生成、训练并比较 tidymodels 模型**
 
@@ -11,7 +11,7 @@ tidyAML 是构建在 tidymodels 生态之上的 R 包，面向使用 tidyverse �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ tidyAML 是构建在 tidymodels 生态之上的 R 包，面向使用 tidyverse �
 ```mermaid
 xychart-beta
     title "spsanderson/tidyAML 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-30 69 → 2026-12-29 69（+0）
+2026-12-01 69 → 2026-12-31 69（+0）
 
 
 ---

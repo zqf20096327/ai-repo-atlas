@@ -1,6 +1,6 @@
 # gmen1057/fitness-coach
 
-⭐ 11 · Python · MIT · 推送 2026-06-16 · [GitHub](https://github.com/gmen1057/fitness-coach) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-06-16 · [GitHub](https://github.com/gmen1057/fitness-coach) · 个人维护
 
 **开源 AI 健身教练：多模型接入的对话式训练计划与进度追踪**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gmen1057/fitness-coach 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-12", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-12 10 → 2026-12-30 11（+1）
+2026-12-12 10 → 2026-12-31 12（+2）
 
 
 ---

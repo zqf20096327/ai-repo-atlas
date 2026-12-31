@@ -46,12 +46,12 @@ TypeMaid 是一个 TypeScript SDK，开发者用 Mermaid `.mmd` 文件描述流�
 ```mermaid
 xychart-beta
     title "typemaid/typemaid 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-31"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-01 3 → 2026-12-30 4（+1）
+2026-12-02 3 → 2026-12-31 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # qdrant/demo-food-discovery
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 52 · JavaScript · 推送 2026-11-19 · [GitHub](https://github.com/qdrant/demo-food-discovery) · 组织维护
 
 **基于 Qdrant 的菜品图片发现搜索演示应用**
 
@@ -49,12 +49,12 @@
 ```mermaid
 xychart-beta
     title "qdrant/demo-food-discovery 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-16", "2026-12-31"]
     y-axis "stars" 50 --> 53
     line [52, 51, 52, 52]
 ```
 
-2026-11-30 52 → 2026-12-29 52（+0）
+2026-12-01 52 → 2026-12-31 52（+0）
 
 
 ---

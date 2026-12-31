@@ -1,6 +1,6 @@
 # Alunixa-Code/Alunixa-X
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · Rust · AGPL-3.0 · 推送 2026-10-23 · [GitHub](https://github.com/Alunixa-Code/Alunixa-X) · [官网](https://github.com/Alunixa-Code/Alunixa-X/releases/latest) · 个人维护 · 中文 README
 
 **桌面 AI Agent 控制系统：统一管理 Codex 的供应商、模型与工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Alunixa-Code/Alunixa-X 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

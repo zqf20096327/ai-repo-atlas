@@ -1,6 +1,6 @@
 # kevinhughes27/TensorKart
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 1,574 · Python · MIT · 推送 2026-08-03 · [GitHub](https://github.com/kevinhughes27/TensorKart) · 个人维护
 
 **用 TensorFlow 训练 AI 自动驾驶 MarioKart 64 的项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "kevinhughes27/TensorKart 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-31"]
     y-axis "stars" 1573 --> 1576
     line [1574, 1575, 1574, 1574]
 ```
 
-2026-11-30 1,574 → 2026-12-29 1,574（+0）
+2026-12-01 1,574 → 2026-12-31 1,574（+0）
 
 
 ---

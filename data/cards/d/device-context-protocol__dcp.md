@@ -1,6 +1,6 @@
 # device-context-protocol/dcp
 
-⭐ 62 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/device-context-protocol/dcp) · 组织维护
+⭐ 61 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/device-context-protocol/dcp) · 组织维护
 
 **让 LLM agent 安全控制微控制器等物理设备的协议与桥接**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "device-context-protocol/dcp 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 61 --> 63
-    line [62, 62]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 60 --> 63
+    line [62, 61]
 ```
 
-2026-12-01 62 → 2026-12-30 62（+0）
+2026-12-02 62 → 2026-12-31 61（-1）
 
 
 ---

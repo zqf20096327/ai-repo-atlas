@@ -1,6 +1,6 @@
 # Hearmeman24/Magi2-ComfyUI-HmAI
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Hearmeman24/Magi2-ComfyUI-HmAI) · 个人维护
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Hearmeman24/Magi2-ComfyUI-HmAI) · 个人维护
 
 **单卡运行 482B 音视频模型 MAGI-2 的 ComfyUI 节点包**
 
@@ -39,6 +39,18 @@
 
 > L5: Runs MAGI-2, Sand AI's 482B audio-video model, on one GPU, 1.8 to 2.3 times as fast as the best code we found (Decem
 > L63: Restart ComfyUI and open a workflow from `example_workflows`: text to video or image to video, both 480p. The first
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hearmeman24/Magi2-ComfyUI-HmAI 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-30 3 → 2026-12-31 6（+3）
 
 
 ---

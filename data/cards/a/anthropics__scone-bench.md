@@ -1,6 +1,6 @@
 # anthropics/scone-bench
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 72 · Python · Apache-2.0 · 推送 2026-05-19 · [GitHub](https://github.com/anthropics/scone-bench) · 组织维护
 
 **评测 LLM agent 发现并利用智能合约漏洞的基准（417 任务）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anthropics/scone-bench 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 68 --> 71
-    line [70, 69, 70, 70]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 68 --> 73
+    line [70, 69, 70, 72]
 ```
 
-2026-11-30 70 → 2026-12-29 70（+0）
+2026-12-01 70 → 2026-12-31 72（+2）
 
 
 ---

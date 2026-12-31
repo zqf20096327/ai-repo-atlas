@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DasDigitaleMomentum/opencode-processing-skills 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-25", "2026-12-31"]
     y-axis "stars" 60 --> 63
     line [61, 62, 62]
 ```
 
-2026-12-01 61 → 2026-12-30 62（+1）
+2026-12-02 61 → 2026-12-31 62（+1）
 
 
 ---

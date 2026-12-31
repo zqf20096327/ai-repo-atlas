@@ -1,6 +1,6 @@
 # zeeekh35k/agent-browser
 
-⭐ 207 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/zeeekh35k/agent-browser) · [官网](https://zeeekh35k.github.io/agent-browser/) · 个人维护
+⭐ 206 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/zeeekh35k/agent-browser) · [官网](https://zeeekh35k.github.io/agent-browser/) · 个人维护
 
 **为 AI agent 把网页压缩为无障碍树快照的 CLI**
 
@@ -44,13 +44,13 @@ agent-browser 是一个命令行工具：加载网页后将其压缩为紧凑的
 
 ```mermaid
 xychart-beta
-    title "zeeekh35k/agent-browser 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    title "zeeekh35k/agent-browser 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 0 --> 226
-    line [10, 207]
+    line [10, 207, 206]
 ```
 
-2026-12-28 10 → 2026-12-30 207（+197）
+2026-12-28 10 → 2026-12-31 206（+196）
 
 
 ---

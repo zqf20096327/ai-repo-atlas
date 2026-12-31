@@ -1,6 +1,6 @@
 # SnowSky1/universal-imagegen-agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 233 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/SnowSky1/universal-imagegen-agent) · [官网](https://snowsky1.github.io/open-source/#imagegen) · 个人维护 · 中文 README
 
 **把图像生成/编辑/批处理接入命令行智能体的 CLI 与技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SnowSky1/universal-imagegen-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 232 --> 234
     line [233, 233]
 ```
 
-2026-11-30 233 → 2026-12-29 233（+0）
+2026-12-01 233 → 2026-12-31 233（+0）
 
 
 ---

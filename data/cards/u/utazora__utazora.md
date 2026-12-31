@@ -1,6 +1,6 @@
 # utazora/utazora
 
-⭐ 253 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/utazora/utazora) · [官网](https://utazora.com) · 组织维护 · 中文 README
+⭐ 253 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/utazora/utazora) · [官网](https://utazora.com) · 组织维护 · 中文 README
 
 **本地聊天室聚合多个 AI 编码助手，点名谁谁回答**
 
@@ -41,6 +41,18 @@
 > L6: **Put Claude, Codex, Gemini and Cursor in the same chat.** Say who you want by name, and they answer you and each ot
 > L42: 1. Open Utazora and press **Add AI**. It finds the AI apps on your computer and connects the ones you pick. Each ke
 > L150: Claude Code, Codex, Gemini CLI, Cursor, Claude Desktop, ChatGPT, Grok, VS Code, OpenCode and more: 36 apps. You ca
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "utazora/utazora 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 252 --> 254
+    line [253, 253]
+```
+
+2026-12-30 253 → 2026-12-31 253（+0）
 
 
 ---

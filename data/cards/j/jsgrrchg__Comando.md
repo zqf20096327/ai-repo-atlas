@@ -1,6 +1,6 @@
 # jsgrrchg/Comando
 
-⭐ 15 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/jsgrrchg/Comando) · 个人维护
+⭐ 16 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/jsgrrchg/Comando) · 个人维护
 
 **本地优先的多面板 AI agent 编码工作区（桌面应用）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jsgrrchg/Comando 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-12-01 15 → 2026-12-30 15（+0）
+2026-12-02 15 → 2026-12-31 16（+1）
 
 
 ---

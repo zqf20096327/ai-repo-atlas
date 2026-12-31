@@ -1,6 +1,6 @@
 # moysesinsan23/clickup-full-bajaren
 
-⭐ 133 · HTML · 推送 2026-12-29 · [GitHub](https://github.com/moysesinsan23/clickup-full-bajaren) · 个人维护
+⭐ 133 · HTML · 推送 2026-12-30 · [GitHub](https://github.com/moysesinsan23/clickup-full-bajaren) · 个人维护
 
 **通过本地 MCP 服务器让 AI 助手调用 ClickUp API**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "moysesinsan23/clickup-full-bajaren 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
+    title "moysesinsan23/clickup-full-bajaren 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-30", "2026-12-31"]
     y-axis "stars" 131 --> 134
-    line [132, 133]
+    line [132, 133, 133]
 ```
 
-2026-12-27 132 → 2026-12-30 133（+1）
+2026-12-27 132 → 2026-12-31 133（+1）
 
 
 ---

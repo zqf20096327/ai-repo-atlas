@@ -1,6 +1,6 @@
 # skypitcher/risk_aware_marl
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/skypitcher/risk_aware_marl) · 个人维护
 
 **超密集 LEO 卫星网络的风险感知多智能体强化学习路由框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "skypitcher/risk_aware_marl 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-11-30 27 → 2026-12-29 28（+1）
+2026-12-01 27 → 2026-12-31 29（+2）
 
 
 ---

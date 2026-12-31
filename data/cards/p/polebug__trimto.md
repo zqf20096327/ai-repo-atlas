@@ -1,6 +1,6 @@
 # polebug/trimto
 
-⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/polebug/trimto) · [官网](https://trimto.polebug.com) · 组织维护 · 中文 README
+⭐ 38 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/polebug/trimto) · [官网](https://trimto.polebug.com) · 组织维护 · 中文 README
 
 **面向 AI 开发者的 LLM 成本审计与节省验证 CLI 工具**
 
@@ -41,6 +41,18 @@ TrimTo 是一个 Node.js CLI，扫描代码库中的 LLM 调用点与日志，�
 > L5:  Audit LLM spend across code and logs, generate an actionable report, verify fixes with real-log replay, and ship on
 > L32: As AI agents add more tools and longer contexts, LLM bills grow quickly. TrimTo turns cost reduction into a clear, 
 > L53: 1. Connects to your local agent CLI and wires TrimTo's read-only tools automatically, with no manual config editing
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "polebug/trimto 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 33 --> 39
+    line [34, 38]
+```
+
+2026-12-30 34 → 2026-12-31 38（+4）
 
 
 ---

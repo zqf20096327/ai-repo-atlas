@@ -1,6 +1,6 @@
 # sally-suite/sally
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/sally-suite/sally) · [官网](https://www.sally.bot) · 组织维护 · 中文 README
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/sally-suite/sally) · [官网](https://www.sally.bot) · 组织维护 · 中文 README
 
 **企业自托管 AI 办公工作台：Agent 直接读写 Office/WPS/OnlyOffice 文档**
 
@@ -41,6 +41,18 @@
 > L28: **SALLY is an agent-powered AI workspace.** The agent doesn't just offer suggestions in a chat window — it **plans 
 > L34: - 🏢 **Your intranet**: **one-command Docker deployment**, data stays on-prem, models can point at local LLMs, and I
 > L135: - **Data stays on-prem**: files, conversations, and user data live in your own PostgreSQL and data volumes; the mo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sally-suite/sally 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

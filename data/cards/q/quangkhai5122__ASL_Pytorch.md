@@ -1,6 +1,6 @@
 # quangkhai5122/ASL_Pytorch
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Python · 推送 2026-06-02 · [GitHub](https://github.com/quangkhai5122/ASL_Pytorch) · 个人维护
 
 **面向 Kaggle GISLR 数据集的 ASL 手语词识别 PyTorch 基线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "quangkhai5122/ASL_Pytorch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

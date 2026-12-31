@@ -1,6 +1,6 @@
 # chaklam-silpasuwanchai/Python-fo-Natural-Language-Processing
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 93 · Jupyter Notebook · 推送 2026-03-21 · [GitHub](https://github.com/chaklam-silpasuwanchai/Python-fo-Natural-Language-Processing) · [官网](http://chaklam.com) · 组织维护
 
 **AIT 自然语言处理课程的配套代码与讲义仓库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "chaklam-silpasuwanchai/Python-fo-Natural-Language-Processing 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 92 --> 94
     line [93, 93]
 ```
 
-2026-11-30 93 → 2026-12-29 93（+0）
+2026-12-01 93 → 2026-12-31 93（+0）
 
 
 ---

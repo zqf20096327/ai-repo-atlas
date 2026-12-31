@@ -1,6 +1,6 @@
 # youssefHosni/Data-Science-Handbook
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 569 · 推送 2026-12-25 · [GitHub](https://github.com/youssefHosni/Data-Science-Handbook) · [官网](https://todatabeyond.com) · 个人维护
 
 **数据科学学习者的一站式课程/书籍资源清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "youssefHosni/Data-Science-Handbook 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-31"]
     y-axis "stars" 568 --> 570
     line [569, 569]
 ```
 
-2026-12-26 569 → 2026-12-29 569（+0）
+2026-12-26 569 → 2026-12-31 569（+0）
 
 
 ---

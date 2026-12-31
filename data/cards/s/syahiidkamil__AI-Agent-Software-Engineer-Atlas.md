@@ -1,6 +1,6 @@
 # syahiidkamil/AI-Agent-Software-Engineer-Atlas
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 413 · JavaScript · 推送 2026-12-13 · [GitHub](https://github.com/syahiidkamil/AI-Agent-Software-Engineer-Atlas) · [官网](https://www.npmjs.com/package/swe-atlas) · 个人维护
 
 **把 Claude Code 配置成全流程 AI 软件工程师的文件模板**
 
@@ -45,12 +45,12 @@ SWE-ATLAS 以 skills、subagents、slash commands、hooks 与工程约定等纯�
 ```mermaid
 xychart-beta
     title "syahiidkamil/AI-Agent-Software-Engineer-Atlas 星数(近 7 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-28", "2026-12-31"]
     y-axis "stars" 407 --> 414
     line [408, 409, 410, 411, 412, 413, 413]
 ```
 
-2026-12-14 408 → 2026-12-29 413（+5）
+2026-12-14 408 → 2026-12-31 413（+5）
 
 
 ---

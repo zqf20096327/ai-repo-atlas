@@ -1,6 +1,6 @@
 # ARM-software/mango
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 418 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/ARM-software/mango) · 组织维护
 
 **面向机器学习分类器的并行超参数调优 Python 库**
 
@@ -11,7 +11,7 @@ Mango 是 ARM 软件团队维护的 Python 超参数优化库：定义兼容 sci
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Mango 是 ARM 软件团队维护的 Python 超参数优化库：定义兼容 sci
 ```mermaid
 xychart-beta
     title "ARM-software/mango 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 417 --> 420
-    line [418, 419, 419]
+    line [418, 419, 418]
 ```
 
-2026-11-30 418 → 2026-12-29 419（+1）
+2026-12-01 418 → 2026-12-31 418（+0）
 
 
 ---

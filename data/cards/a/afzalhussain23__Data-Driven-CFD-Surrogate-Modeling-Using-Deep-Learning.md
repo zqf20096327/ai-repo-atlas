@@ -1,6 +1,6 @@
 # afzalhussain23/Data-Driven-CFD-Surrogate-Modeling-Using-Deep-Learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-07-04 · [GitHub](https://github.com/afzalhussain23/Data-Driven-CFD-Surrogate-Modeling-Using-Deep-Learning) · [官网](https://afzalhussain23.github.io/Data-Driven-CFD-Surrogate-Modeling-Using-Deep-Learning/) · 个人维护
 
 **本科生研究项目：用 ConvLSTM 深度学习预测 CFD 流场仿真结果**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "afzalhussain23/Data-Driven-CFD-Surrogate-Modeling-Using-Deep-Learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-30 38 → 2026-12-29 38（+0）
+2026-12-01 38 → 2026-12-31 38（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L73: 1. 在输入框中描述您想要创建的图表
 > L75: 3. 在右侧查看生成的图表和对应的 Python 代码
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "open-v2ai/deeplot 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-30 20 → 2026-12-31 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `9cdbdc2c4dfb` · [字段定义](../../DATASET.md)*

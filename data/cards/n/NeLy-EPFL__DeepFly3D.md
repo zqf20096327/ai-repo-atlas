@@ -1,6 +1,6 @@
 # NeLy-EPFL/DeepFly3D
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 102 · Jupyter Notebook · LGPL-3.0 · 推送 2026-08-11 · [GitHub](https://github.com/NeLy-EPFL/DeepFly3D) · 组织维护
 
 **针对 tethered 果蝇的多视角无标记 3D 姿态估计流水线与 GUI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NeLy-EPFL/DeepFly3D 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-30 102 → 2026-12-29 102（+0）
+2026-12-01 102 → 2026-12-31 102（+0）
 
 
 ---

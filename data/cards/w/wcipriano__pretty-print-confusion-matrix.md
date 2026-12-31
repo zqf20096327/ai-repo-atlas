@@ -1,6 +1,6 @@
 # wcipriano/pretty-print-confusion-matrix
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 538 · Python · Apache-2.0 · 推送 2026-07-21 · [GitHub](https://github.com/wcipriano/pretty-print-confusion-matrix) · [官网](https://pypi.org/project/pretty-confusion-matrix/) · 个人维护
 
 **用 seaborn/matplotlib 绘制 Matlab 风格混淆矩阵的 Python 库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wcipriano/pretty-print-confusion-matrix 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
     y-axis "stars" 536 --> 539
     line [537, 538, 538]
 ```
 
-2026-11-30 537 → 2026-12-29 538（+1）
+2026-12-01 537 → 2026-12-31 538（+1）
 
 
 ---

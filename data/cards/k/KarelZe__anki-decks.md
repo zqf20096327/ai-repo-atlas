@@ -1,6 +1,6 @@
 # KarelZe/anki-decks
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 46 · 推送 2026-10-22 · [GitHub](https://github.com/KarelZe/anki-decks) · 个人维护
 
 **卡尔斯鲁厄理工学院课程 Anki 闪卡牌组合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KarelZe/anki-decks 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-30 46 → 2026-12-29 46（+0）
+2026-12-01 46 → 2026-12-31 46（+0）
 
 
 ---

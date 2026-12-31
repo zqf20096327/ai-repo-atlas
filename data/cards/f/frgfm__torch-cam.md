@@ -1,6 +1,6 @@
 # frgfm/torch-cam
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 2,309 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/frgfm/torch-cam) · [官网](https://docs.fgfm.dev/torch-cam/) · 个人维护
 
 **为 PyTorch 模型生成类激活图的可解释性库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "frgfm/torch-cam 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-23", "2026-12-31"]
     y-axis "stars" 2301 --> 2310
     line [2302, 2308, 2309, 2309]
 ```
 
-2026-11-30 2,302 → 2026-12-29 2,309（+7）
+2026-12-01 2,302 → 2026-12-31 2,309（+7）
 
 
 ---

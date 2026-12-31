@@ -1,6 +1,6 @@
 # thmsgo18/Shazam
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · 推送 2026-05-26 · [GitHub](https://github.com/thmsgo18/Shazam) · 个人维护
 
 **Shazam 式音乐识别系统：FAISS 向量检索+频谱指纹**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thmsgo18/Shazam 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

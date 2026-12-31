@@ -1,6 +1,6 @@
 # doanbactam/awesome-stable-diffusion
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 85 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/doanbactam/awesome-stable-diffusion) · 个人维护
 
 **Stable Diffusion 与扩散图像模型的资源策展清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "doanbactam/awesome-stable-diffusion 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 83 --> 85
-    line [84, 84]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 83 --> 86
+    line [84, 85]
 ```
 
-2026-11-30 84 → 2026-12-29 84（+0）
+2026-12-01 84 → 2026-12-31 85（+1）
 
 
 ---

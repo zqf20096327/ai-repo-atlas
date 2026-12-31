@@ -1,6 +1,6 @@
 # PerryLink/dsh-defend
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 37 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/PerryLink/dsh-defend) · [官网](https://www.npmjs.com/package/dsh-defend) · 组织维护 · 中文 README
 
 **为 DeepSeek Harness 提供提示注入、越狱与密钥泄露防护的插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness 的安全插件，提供两层防线：危险递归删除门禁
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DeepSeek Harness 的安全插件，提供两层防线：危险递归删除门禁
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-defend 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-23", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-23", "2026-12-28", "2026-12-31"]
     y-axis "stars" 30 --> 38
     line [31, 32, 33, 34, 35, 36, 37, 37]
 ```
 
-2026-11-30 31 → 2026-12-29 37（+6）
+2026-12-01 31 → 2026-12-31 37（+6）
 
 
 ---

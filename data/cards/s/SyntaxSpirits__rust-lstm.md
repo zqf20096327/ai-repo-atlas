@@ -1,6 +1,6 @@
 # SyntaxSpirits/rust-lstm
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · Rust · MIT · 推送 2026-11-15 · [GitHub](https://github.com/SyntaxSpirits/rust-lstm) · [官网](https://syntaxspirits.dev/rust-lstm) · 个人维护
 
 **Rust 开发者的 LSTM/GRU 训练库：纯 Rust 实现序列模型训练**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SyntaxSpirits/rust-lstm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

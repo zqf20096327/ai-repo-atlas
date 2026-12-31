@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_ZONOS3-Mini
 
-⭐ 4 · Python · 推送 2026-11-14 · [GitHub](https://github.com/47thtechcorner/RayCodes_ZONOS3-Mini) · [官网](https://youtu.be/mVjMSurLBB4) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地实时语音克隆与 TTS 管线：100M 激活参数 MoE 模型**
 

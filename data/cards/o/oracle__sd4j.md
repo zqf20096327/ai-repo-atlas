@@ -1,6 +1,6 @@
 # oracle/sd4j
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 181 · Java · UPL-1.0 · 推送 2026-05-06 · [GitHub](https://github.com/oracle/sd4j) · 组织维护
 
 **Java 实现的 Stable Diffusion 推理管线，基于 ONNX Runtime**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | UPL-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oracle/sd4j 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 180 --> 182
     line [181, 181]
 ```
 
-2026-11-30 181 → 2026-12-29 181（+0）
+2026-12-01 181 → 2026-12-31 181（+0）
 
 
 ---

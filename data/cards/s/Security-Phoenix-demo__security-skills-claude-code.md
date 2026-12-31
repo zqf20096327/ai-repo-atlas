@@ -1,6 +1,6 @@
 # Security-Phoenix-demo/security-skills-claude-code
 
-⭐ 88 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Security-Phoenix-demo/security-skills-claude-code) · [官网](phoenix.security) · 组织维护
+⭐ 89 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Security-Phoenix-demo/security-skills-claude-code) · [官网](phoenix.security) · 组织维护
 
 **给安全从业者提供的 Claude Code 安全自动化技能与插件集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Security-Phoenix-demo/security-skills-claude-code 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-30"]
-    y-axis "stars" 87 --> 89
-    line [88, 88]
+    x-axis ["2026-12-12", "2026-12-31"]
+    y-axis "stars" 87 --> 90
+    line [88, 89]
 ```
 
-2026-12-12 88 → 2026-12-30 88（+0）
+2026-12-12 88 → 2026-12-31 89（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # aiagenta2z/HealthcareAgent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · Python · 推送 2026-12-27 · [GitHub](https://github.com/aiagenta2z/HealthcareAgent) · [官网](http://www.deepnlp.org/search/agent) · 个人维护
 
 **医疗健康 AI Agent 开发者的通用 API 接口 PyPI 包与项目清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aiagenta2z/HealthcareAgent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

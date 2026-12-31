@@ -1,6 +1,6 @@
 # binkljinokef/anthropics-skills
 
-⭐ 207 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/binkljinokef/anthropics-skills) · [官网](https://binkljinokef.github.io/anthropics-skills/) · 个人维护
+⭐ 206 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/binkljinokef/anthropics-skills) · [官网](https://binkljinokef.github.io/anthropics-skills/) · 个人维护
 
 **遵循 SKILL.md 规范的 Agent 技能合集，供编码代理按任务加载**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "binkljinokef/anthropics-skills 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    title "binkljinokef/anthropics-skills 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 0 --> 226
-    line [11, 207]
+    line [11, 207, 206]
 ```
 
-2026-12-28 11 → 2026-12-30 207（+196）
+2026-12-28 11 → 2026-12-31 206（+195）
 
 
 ---

@@ -1,6 +1,6 @@
 # talirezun/the-curator
 
-⭐ 111 · JavaScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/talirezun/the-curator) · 个人维护
+⭐ 111 · JavaScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/talirezun/the-curator) · 个人维护
 
 **把文档整理成交互式 markdown 知识库并供 AI agent 跨会话续用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "talirezun/the-curator 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-19", "2026-12-25", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-19", "2026-12-25", "2026-12-27", "2026-12-31"]
     y-axis "stars" 107 --> 112
     line [108, 109, 110, 111, 111]
 ```
 
-2026-12-01 108 → 2026-12-30 111（+3）
+2026-12-02 108 → 2026-12-31 111（+3）
 
 
 ---

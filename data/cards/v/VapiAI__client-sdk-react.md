@@ -1,6 +1,6 @@
 # VapiAI/client-sdk-react
 
-⭐ 17 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/VapiAI/client-sdk-react) · [官网](https://vapi.ai/) · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/VapiAI/client-sdk-react) · [官网](https://vapi.ai/) · 组织维护
 
 **React 语音/聊天 AI 组件库：为网站嵌入 VAPI 语音助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "VapiAI/client-sdk-react 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-01 17 → 2026-12-30 17（+0）
+2026-12-02 17 → 2026-12-31 17（+0）
 
 
 ---

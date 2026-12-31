@@ -1,6 +1,6 @@
 # JasonSloan/DeepFusion
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 60 · C++ · 推送 2026-08-10 · [GitHub](https://github.com/JasonSloan/DeepFusion) · 个人维护 · 中文 README
 
 **深度学习与强化学习算法代码、笔记与推理优化集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JasonSloan/DeepFusion 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 59 --> 62
     line [61, 60, 60]
 ```
 
-2026-11-30 61 → 2026-12-29 60（-1）
+2026-12-01 61 → 2026-12-31 60（-1）
 
 
 ---

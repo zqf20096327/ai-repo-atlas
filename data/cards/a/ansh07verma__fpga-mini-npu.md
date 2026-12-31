@@ -1,6 +1,6 @@
 # ansh07verma/fpga-mini-npu
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Verilog · 推送 2026-05-25 · [GitHub](https://github.com/ansh07verma/fpga-mini-npu) · 个人维护
 
 **教学用 FPGA NPU：Verilog 实现的 INT8 脉动阵列 CNN 加速器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ansh07verma/fpga-mini-npu 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-31 13（+1）
 
 
 ---

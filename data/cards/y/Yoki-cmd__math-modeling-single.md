@@ -1,6 +1,6 @@
 # Yoki-cmd/math-modeling-single
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 17 · Python · 推送 2026-06-23 · [GitHub](https://github.com/Yoki-cmd/math-modeling-single) · 个人维护 · 中文 README
 
 **Claude Code 技能：给一道数模竞赛题，端到端生成可编译 LaTeX 论文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Yoki-cmd/math-modeling-single 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

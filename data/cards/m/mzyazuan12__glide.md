@@ -41,6 +41,18 @@
 > L28: It works with Claude Code, Codex and other AI tools you already have, or with a key of your own.
 > L63: - **It acts while you talk.** The model writes one command per line, and each line runs the moment it is written. W
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mzyazuan12/glide 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `abf074b2e65d` · [字段定义](../../DATASET.md)*

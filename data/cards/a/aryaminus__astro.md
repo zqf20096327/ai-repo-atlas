@@ -1,6 +1,6 @@
 # aryaminus/astro
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-06-08 · [GitHub](https://github.com/aryaminus/astro) · [官网](https://astro-api-a2rc.onrender.com) · 个人维护 · 中文 README
+⭐ 23 · Python · NOASSERTION · 推送 2026-06-08 · [GitHub](https://github.com/aryaminus/astro) · [官网](https://astro-api-a2rc.onrender.com) · 个人维护 · 中文 README
 
 **面向 AI agent 的多体系占星计算 MCP 服务器与 Agent Skill**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aryaminus/astro 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    title "aryaminus/astro 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 20 --> 24
+    line [21, 23]
 ```
 
-2026-12-01 20 → 2026-12-30 21（+1）
+2026-12-02 21 → 2026-12-31 23（+2）
 
 
 ---

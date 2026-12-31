@@ -1,6 +1,6 @@
 # wellmade-play/deepseek-jailbreak-proxy
 
-⭐ 312 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wellmade-play/deepseek-jailbreak-proxy) · 个人维护
+⭐ 491 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/wellmade-play/deepseek-jailbreak-proxy) · 个人维护
 
 **面向 DeepSeek 的 OpenAI 兼容本地代理，注入越狱提示并处理拒答重试**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wellmade-play/deepseek-jailbreak-proxy 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 21 --> 338
-    line [47, 139, 186, 312]
+    title "wellmade-play/deepseek-jailbreak-proxy 星数(近 5 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 535
+    line [47, 139, 186, 312, 491]
 ```
 
-2026-12-26 47 → 2026-12-30 312（+265）
+2026-12-26 47 → 2026-12-31 491（+444）
 
 
 ---

@@ -1,6 +1,6 @@
 # Kuanhao-Chao/OpenSpliceAI
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 59 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Kuanhao-Chao/OpenSpliceAI) · [官网](https://khchao.com/OpenSpliceAI/) · 组织维护
 
 **跨物种剪接位点深度学习预测工具，供基因组学研究者使用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kuanhao-Chao/OpenSpliceAI 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-31"]
     y-axis "stars" 56 --> 60
     line [57, 58, 59, 59]
 ```
 
-2026-11-30 57 → 2026-12-29 59（+2）
+2026-12-01 57 → 2026-12-31 59（+2）
 
 
 ---

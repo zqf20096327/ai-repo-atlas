@@ -1,6 +1,6 @@
 # elsyegvirre/claw-shield
 
-⭐ 103 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/elsyegvirre/claw-shield) · 个人维护
+⭐ 162 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/elsyegvirre/claw-shield) · 个人维护
 
 **本地 AI agent 的零信任防火墙与沙箱，拦截危险命令**
 
@@ -40,6 +40,18 @@
 > L3: **Zero-trust firewall & sandbox for local AI agents.**
 > L19: AI agents are great until they hallucinate a destructive shell command. **AgentGuard** wraps any CLI agent in a lig
 > L43: Wrap any AI agent command with `guard`:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "elsyegvirre/claw-shield 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 98 --> 167
+    line [103, 162]
+```
+
+2026-12-30 103 → 2026-12-31 162（+59）
 
 
 ---

@@ -1,6 +1,6 @@
 # imgx-studio/gpt-image-2-webui
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 61 · TypeScript · 推送 2026-04-27 · [GitHub](https://github.com/imgx-studio/gpt-image-2-webui) · [官网](https://imgx.studio/) · 组织维护 · 中文 README
 
 **自托管的 GPT Image / OpenAI 兼容文生图 WebUI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "imgx-studio/gpt-image-2-webui 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-27", "2026-12-31"]
     y-axis "stars" 60 --> 63
     line [61, 62, 61, 61]
 ```
 
-2026-11-30 61 → 2026-12-29 61（+0）
+2026-12-01 61 → 2026-12-31 61（+0）
 
 
 ---

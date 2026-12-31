@@ -1,6 +1,6 @@
 # JesseRWeigel/minecraft-agent-swarm
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/JesseRWeigel/minecraft-agent-swarm) · 个人维护
 
 **五个本地 LLM agent 协作玩 Minecraft：挖矿、耕种、建造、战斗**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JesseRWeigel/minecraft-agent-swarm 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-19", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-19", "2026-12-21", "2026-12-31"]
     y-axis "stars" 37 --> 43
     line [38, 39, 40, 41, 42, 42]
 ```
 
-2026-11-30 38 → 2026-12-29 42（+4）
+2026-12-01 38 → 2026-12-31 42（+4）
 
 
 ---

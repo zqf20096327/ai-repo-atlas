@@ -1,6 +1,6 @@
 # mgh3326/auto_trader
 
-⭐ 11 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mgh3326/auto_trader) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mgh3326/auto_trader) · 个人维护
 
 **LLM 代理在确定性安全层下自动交易 KR/US 股票与加密货币**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mgh3326/auto_trader 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-19", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-01 10 → 2026-12-30 11（+1）
+2026-12-02 10 → 2026-12-31 11（+1）
 
 
 ---

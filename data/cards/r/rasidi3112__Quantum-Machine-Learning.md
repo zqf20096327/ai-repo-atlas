@@ -1,6 +1,6 @@
 # rasidi3112/Quantum-Machine-Learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 146 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rasidi3112/Quantum-Machine-Learning) · 个人维护
 
 **量子核SVM与混合VQC的可复现基准研究代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rasidi3112/Quantum-Machine-Learning 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 142 --> 145
-    line [143, 144, 144]
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 142 --> 147
+    line [143, 144, 146]
 ```
 
-2026-12-24 143 → 2026-12-29 144（+1）
+2026-12-24 143 → 2026-12-31 146（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # dgerosa/astrostatistics_bicocca_2024
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 39 · Jupyter Notebook · GPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/dgerosa/astrostatistics_bicocca_2024) · 组织维护
 
 **天体物理硕士的天体统计与机器学习课程讲义仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dgerosa/astrostatistics_bicocca_2024 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 39（+0）
 
 
 ---

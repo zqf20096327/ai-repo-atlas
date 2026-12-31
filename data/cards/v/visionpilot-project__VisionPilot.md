@@ -1,6 +1,6 @@
 # visionpilot-project/VisionPilot
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 48 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/visionpilot-project/VisionPilot) · [官网](https://visionpilot-project.github.io/visionpilot-page/) · 组织维护
 
 **面向自动驾驶研究的仿真感知平台：在 BeamNG 中运行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "visionpilot-project/VisionPilot 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-12", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-17", "2026-12-31"]
     y-axis "stars" 43 --> 49
     line [44, 45, 46, 48, 48]
 ```
 
-2026-11-30 44 → 2026-12-29 48（+4）
+2026-12-01 44 → 2026-12-31 48（+4）
 
 
 ---

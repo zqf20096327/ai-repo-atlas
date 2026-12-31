@@ -1,6 +1,6 @@
 # shipwords-dev/shipwords
 
-⭐ 393 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/shipwords-dev/shipwords) · [官网](https://shipwords.dev) · 组织维护 · 中文 README
+⭐ 394 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/shipwords-dev/shipwords) · [官网](https://shipwords.dev) · 组织维护 · 中文 README
 
 **给开发者做新词 AI 站群的 TypeScript 启动框架**
 
@@ -45,13 +45,13 @@ MIT 许可的站群框架：以「一个关键词一个站」的方式批量搭�
 
 ```mermaid
 xychart-beta
-    title "shipwords-dev/shipwords 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 384 --> 394
-    line [385, 387, 388, 389, 391, 392, 393, 392, 393]
+    title "shipwords-dev/shipwords 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-22", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 384 --> 395
+    line [385, 387, 388, 389, 391, 392, 393, 392, 393, 394]
 ```
 
-2026-12-01 385 → 2026-12-30 393（+8）
+2026-12-02 385 → 2026-12-31 394（+9）
 
 
 ---

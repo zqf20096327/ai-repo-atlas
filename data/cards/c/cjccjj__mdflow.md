@@ -1,6 +1,6 @@
 # cjccjj/mdflow
 
-⭐ 23 · C · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/cjccjj/mdflow) · [官网](https://github.com/cjccjj/mdflow#readme) · 个人维护
+⭐ 24 · C · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/cjccjj/mdflow) · [官网](https://github.com/cjccjj/mdflow#readme) · 个人维护
 
 **流式 Markdown 转 ANSI 终端渲染的 C CLI/库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cjccjj/mdflow 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-12-01 23 → 2026-12-30 23（+0）
+2026-12-02 23 → 2026-12-31 24（+1）
 
 
 ---

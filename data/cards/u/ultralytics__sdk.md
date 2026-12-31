@@ -1,6 +1,6 @@
 # ultralytics/sdk
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 32 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/ultralytics/sdk) · [官网](https://platform.ultralytics.com/api/docs) · 组织维护 · 中文 README
 
 **给开发者用的 Ultralytics Platform API 类型化 Python SDK**
 
@@ -11,7 +11,7 @@ Ultralytics Platform API 的官方 Python SDK，由固定版本的 OpenAPI 契�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | — |
+| 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Ultralytics Platform API 的官方 Python SDK，由固定版本的 OpenAPI 契�
 ```mermaid
 xychart-beta
     title "ultralytics/sdk 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 20 --> 31
-    line [21, 24, 25, 29, 30, 30]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 20 --> 33
+    line [21, 24, 25, 29, 30, 32]
 ```
 
-2026-11-30 21 → 2026-12-29 30（+9）
+2026-12-01 21 → 2026-12-31 32（+11）
 
 
 ---

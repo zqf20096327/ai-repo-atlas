@@ -1,6 +1,6 @@
 # abhiramasonny/jaithon
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 45 · Jai · MIT · 推送 2026-12-04 · [GitHub](https://github.com/abhiramasonny/jaithon) · 个人维护
 
 **运行于字节码 VM 的通用编程语言，附 Metal GPU 数值/训练库**
 
@@ -11,7 +11,7 @@ Jaithon 是一门通用垃圾回收语言，含字节码 VM、arm64 JIT 与针�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Jaithon 是一门通用垃圾回收语言，含字节码 VM、arm64 JIT 与针�
 ```mermaid
 xychart-beta
     title "abhiramasonny/jaithon 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-30 45 → 2026-12-29 45（+0）
+2026-12-01 45 → 2026-12-31 45（+0）
 
 
 ---

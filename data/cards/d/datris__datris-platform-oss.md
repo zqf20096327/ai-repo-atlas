@@ -1,6 +1,6 @@
 # datris/datris-platform-oss
 
-⭐ 14 · Scala · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/datris/datris-platform-oss) · [官网](https://datris.ai) · 组织维护
+⭐ 14 · Scala · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/datris/datris-platform-oss) · [官网](https://datris.ai) · 组织维护
 
 **为 AI Agent 提供受治理的数据获取、校验与落地控制平面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "datris/datris-platform-oss 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-01 14 → 2026-12-30 14（+0）
+2026-12-02 14 → 2026-12-31 14（+0）
 
 
 ---

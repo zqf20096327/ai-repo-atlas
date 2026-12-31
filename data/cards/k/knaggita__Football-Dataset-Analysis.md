@@ -1,6 +1,6 @@
 # knaggita/Football-Dataset-Analysis
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 43 · Jupyter Notebook · 推送 2026-03-21 · [GitHub](https://github.com/knaggita/Football-Dataset-Analysis) · 组织维护
 
 **分析 Kaggle 足球数据集的小组项目：提取球队优劣势并做预测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "knaggita/Football-Dataset-Analysis 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-30 43 → 2026-12-29 43（+0）
+2026-12-01 43 → 2026-12-31 43（+0）
 
 
 ---

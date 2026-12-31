@@ -1,6 +1,6 @@
 # mongodb-developer/hr_agentic_chatbot
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Python · 推送 2026-05-27 · [GitHub](https://github.com/mongodb-developer/hr_agentic_chatbot) · 组织维护
 
 **HR 智能问答聊天机器人：查人事信息并操作 Google 服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mongodb-developer/hr_agentic_chatbot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

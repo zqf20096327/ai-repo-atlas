@@ -1,6 +1,6 @@
 # Muhammad-Iqbal-Latif/muninn
 
-⭐ 30 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Muhammad-Iqbal-Latif/muninn) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Muhammad-Iqbal-Latif/muninn) · 个人维护
 
 **面向网络安全求职者的 24/7 AI 职位 scout，推送 Discord 提醒**
 
@@ -40,6 +40,18 @@
 > L3:  Named after Odin's raven of memory and intelligence — scouting 30+ direct ATS &amp; remote job boards every 15 minu
 > L25: 3. **Structured LLM Matching (Zero Paid Subscriptions):** Uses **Gemini (`gemini-3.1-flash-lite`)** with automatic 
 > L68: `.github/workflows/hunt.yml` runs automatically at **`*/15 * * * *` (every 15 minutes, 24/7)** with `actions/cache`
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Muhammad-Iqbal-Latif/muninn 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 29 --> 38
+    line [30, 37]
+```
+
+2026-12-30 30 → 2026-12-31 37（+7）
 
 
 ---

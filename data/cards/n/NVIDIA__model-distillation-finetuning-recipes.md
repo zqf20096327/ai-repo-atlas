@@ -1,6 +1,6 @@
 # NVIDIA/model-distillation-finetuning-recipes
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/NVIDIA/model-distillation-finetuning-recipes) · 组织维护
 
 **LoRA 微调与知识蒸馏的 PyTorch 参考配方，面向 GPU 训练者**
 
@@ -11,7 +11,7 @@ NVIDIA 提供的研究型训练代码库：以紧凑的显式训练循环实现 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -48,12 +48,12 @@ NVIDIA 提供的研究型训练代码库：以紧凑的显式训练循环实现 
 ```mermaid
 xychart-beta
     title "NVIDIA/model-distillation-finetuning-recipes 星数(近 8 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 12 --> 22
-    line [13, 14, 16, 17, 18, 20, 21, 21]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 12 --> 23
+    line [13, 14, 16, 17, 18, 20, 21, 22]
 ```
 
-2026-12-18 13 → 2026-12-29 21（+8）
+2026-12-18 13 → 2026-12-31 22（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # florijanqosja/Albanian-ASR
 
-⭐ 18 · Jupyter Notebook · MIT · 推送 2026-07-19 · [GitHub](https://github.com/florijanqosja/Albanian-ASR) · [官网](https://uneduashqiperine.com) · 个人维护
+⭐ 19 · Jupyter Notebook · MIT · 推送 2026-07-19 · [GitHub](https://github.com/florijanqosja/Albanian-ASR) · [官网](https://uneduashqiperine.com) · 个人维护
 
 **阿尔巴尼亚语语音转写工具：ASR 转录与语音数据标注平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "florijanqosja/Albanian-ASR 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-12-01 18 → 2026-12-30 18（+0）
+2026-12-02 18 → 2026-12-31 19（+1）
 
 
 ---

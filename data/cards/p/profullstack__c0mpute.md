@@ -1,6 +1,6 @@
 # profullstack/c0mpute
 
-⭐ 15 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/profullstack/c0mpute) · [官网](https://c0mpute.com) · 组织维护
+⭐ 15 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/profullstack/c0mpute) · [官网](https://c0mpute.com) · 组织维护
 
 **去中心化算力网络：一条命令跑节点，贡献 CPU/GPU 做 AI 推理与转码**
 
@@ -46,12 +46,12 @@ CLI 优先的去中心化算力网络，节点一条脚本命令即可加入，�
 ```mermaid
 xychart-beta
     title "profullstack/c0mpute 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-12-01 14 → 2026-12-30 15（+1）
+2026-12-02 14 → 2026-12-31 15（+1）
 
 
 ---

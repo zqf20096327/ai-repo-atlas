@@ -1,6 +1,6 @@
 # Kaiden118/Cross-Modality-Conditional-Diffusion-Model
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Kaiden118/Cross-Modality-Conditional-Diffusion-Model) · 个人维护
 
 **面向科研人员的 T1/T2 MRI 跨模态条件扩散模型生成框架**
 
@@ -11,7 +11,7 @@ CMCD 是基于 DDPM 的跨模态医学图像翻译项目，实现 T1 加权与 T
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ CMCD 是基于 DDPM 的跨模态医学图像翻译项目，实现 T1 加权与 T
 ```mermaid
 xychart-beta
     title "Kaiden118/Cross-Modality-Conditional-Diffusion-Model 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-16", "2026-12-31"]
     y-axis "stars" 28 --> 31
     line [29, 30, 29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 29（+0）
 
 
 ---

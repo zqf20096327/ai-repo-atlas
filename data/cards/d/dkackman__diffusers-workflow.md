@@ -1,6 +1,6 @@
 # dkackman/diffusers-workflow
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/dkackman/diffusers-workflow) · 个人维护
 
 **让 AI agent 驱动本地 GPU 跑 Diffusers 的 MCP 工作流服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | `cpu-ok` | |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dkackman/diffusers-workflow 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-28", "2026-12-31"]
     y-axis "stars" 18 --> 24
     line [19, 22, 23, 23]
 ```
 
-2026-11-30 19 → 2026-12-29 23（+4）
+2026-12-01 19 → 2026-12-31 23（+4）
 
 
 ---

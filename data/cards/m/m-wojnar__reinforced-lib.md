@@ -1,6 +1,6 @@
 # m-wojnar/reinforced-lib
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 67 · Python · CC-BY-4.0 · 推送 2026-08-31 · [GitHub](https://github.com/m-wojnar/reinforced-lib) · [官网](https://reinforced-lib.readthedocs.io) · 组织维护
 
 **基于 JAX 的轻量级强化学习库，支持模型导出到嵌入式设备**
 
@@ -11,7 +11,7 @@ Python 强化学习库，提供深度 RL 与经典非神经智能体，基于 JA
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Python 强化学习库，提供深度 RL 与经典非神经智能体，基于 JA
 ```mermaid
 xychart-beta
     title "m-wojnar/reinforced-lib 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 65 --> 68
     line [66, 67, 67]
 ```
 
-2026-11-30 66 → 2026-12-29 67（+1）
+2026-12-01 66 → 2026-12-31 67（+1）
 
 
 ---

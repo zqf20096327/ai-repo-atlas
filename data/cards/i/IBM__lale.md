@@ -1,6 +1,6 @@
 # IBM/lale
 
-⭐ 353 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/IBM/lale) · [官网](https://lale.readthedocs.io) · 组织维护 · 中文 README
+⭐ 353 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/IBM/lale) · [官网](https://lale.readthedocs.io) · 组织维护 · 中文 README
 
 **面向数据科学家的半自动机器学习 Python 库**
 
@@ -45,12 +45,12 @@ IBM 维护的 Python 库，为兼容 scikit-learn 的流水线提供算法自动
 ```mermaid
 xychart-beta
     title "IBM/lale 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-23", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-23", "2026-12-31"]
     y-axis "stars" 352 --> 355
     line [354, 353, 353]
 ```
 
-2026-12-01 354 → 2026-12-30 353（-1）
+2026-12-02 354 → 2026-12-31 353（-1）
 
 
 ---

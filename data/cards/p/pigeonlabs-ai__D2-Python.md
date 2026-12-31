@@ -1,6 +1,6 @@
 # pigeonlabs-ai/D2-Python
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 19 · Python · NOASSERTION · 推送 2026-01-16 · [GitHub](https://github.com/pigeonlabs-ai/D2-Python) · 组织维护
 
 **AI Agent 工具调用的函数级确定性防护 SDK**
 
@@ -11,7 +11,7 @@ Python SDK，通过 @d2_guard 装饰器在每次工具/函数执行前执行基�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Python SDK，通过 @d2_guard 装饰器在每次工具/函数执行前执行基�
 ```mermaid
 xychart-beta
     title "pigeonlabs-ai/D2-Python 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

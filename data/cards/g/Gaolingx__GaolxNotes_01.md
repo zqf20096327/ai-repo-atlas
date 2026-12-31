@@ -1,6 +1,6 @@
 # Gaolingx/GaolxNotes_01
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · HTML · 推送 2026-12-27 · [GitHub](https://github.com/Gaolingx/GaolxNotes_01) · 个人维护
 
 **机器学习/3D/GPGPU 学习笔记仓库**
 
@@ -41,12 +41,12 @@
 ```mermaid
 xychart-beta
     title "Gaolingx/GaolxNotes_01 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [11, 10, 10]
 ```
 
-2026-11-30 11 → 2026-12-29 10（-1）
+2026-12-01 11 → 2026-12-31 10（-1）
 
 
 ---

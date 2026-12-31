@@ -1,6 +1,6 @@
 # luzhenqian/claude-harness
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 122 · MDX · 推送 2026-11-09 · [GitHub](https://github.com/luzhenqian/claude-harness) · [官网](https://claude-harness.dev) · 个人维护 · 中文 README
 
 **解构 Claude Code 的交互式源码分析学习平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "luzhenqian/claude-harness 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-22", "2026-12-31"]
     y-axis "stars" 117 --> 123
     line [118, 119, 120, 121, 122, 122]
 ```
 
-2026-11-30 118 → 2026-12-29 122（+4）
+2026-12-01 118 → 2026-12-31 122（+4）
 
 
 ---

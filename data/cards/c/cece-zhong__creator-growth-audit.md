@@ -41,6 +41,18 @@
 > L9: Instead of generic AI advice like *"improve your hook"* or *"post more consistently,"* `creator-growth-audit` pairs 
 > L36: - **7 Global Platforms & Dual-Track Benchmarks**: Supports `--platform` (`youtube`, `instagram`, `tiktok`, `linkedi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cece-zhong/creator-growth-audit 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2b2ed9643f2a` · [字段定义](../../DATASET.md)*

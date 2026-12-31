@@ -1,6 +1,6 @@
 # SR88888888/zhiwei-ecommerce-cs-agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-08-08 · [GitHub](https://github.com/SR88888888/zhiwei-ecommerce-cs-agent) · 个人维护 · 中文 README
 
 **电商客服 Agent 系统：意图分流+工具调用+RAG 处理订单物流售后咨询**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SR88888888/zhiwei-ecommerce-cs-agent 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22]
 ```
 
-2026-11-30 20 → 2026-12-29 21（+1）
+2026-12-01 20 → 2026-12-31 22（+2）
 
 
 ---

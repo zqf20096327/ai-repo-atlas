@@ -1,6 +1,6 @@
 # wzdavid/ThinkRAG
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 353 · Python · MIT · 推送 2026-01-28 · [GitHub](https://github.com/wzdavid/ThinkRAG) · 个人维护 · 中文 README
 
 **可部署在笔记本上的本地知识库 RAG 问答系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wzdavid/ThinkRAG 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 350 --> 353
-    line [351, 352, 352]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 350 --> 354
+    line [351, 352, 353]
 ```
 
-2026-11-30 351 → 2026-12-29 352（+1）
+2026-12-01 351 → 2026-12-31 353（+2）
 
 
 ---

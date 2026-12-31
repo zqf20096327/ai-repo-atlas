@@ -1,6 +1,6 @@
 # YanTianlong-01/sparrow
 
-⭐ 5 · C++ · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/YanTianlong-01/sparrow) · 个人维护 · 中文 README
+⭐ 10 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/YanTianlong-01/sparrow) · 个人维护 · 中文 README
 
 **低内存本地推理引擎，让 16GB Apple Silicon Mac 运行 35B MoE 模型**
 
@@ -39,6 +39,18 @@
 
 > L9: **Sparrow** is a low-memory local inference engine and Web UI specifically engineered for running **`Qwen4-35B-A3B`*
 > L12: > - **Inference Engine**: Derived from **Splash** (Apache 2.0), currently synced to **`Splash 1.9.3`** (bringing Mi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YanTianlong-01/sparrow 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 11
+    line [5, 10]
+```
+
+2026-12-30 5 → 2026-12-31 10（+5）
 
 
 ---

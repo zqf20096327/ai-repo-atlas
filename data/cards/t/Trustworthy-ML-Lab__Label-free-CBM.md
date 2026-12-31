@@ -1,6 +1,6 @@
 # Trustworthy-ML-Lab/Label-free-CBM
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 147 · Jupyter Notebook · 推送 2026-04-07 · [GitHub](https://github.com/Trustworthy-ML-Lab/Label-free-CBM) · 组织维护
 
 **无需概念标注即可将神经网络转为可解释概念瓶颈模型的框架**
 
@@ -45,12 +45,12 @@ ICLR 2023 论文 Label-free CBM 的官方代码库：提供将任意神经网络
 ```mermaid
 xychart-beta
     title "Trustworthy-ML-Lab/Label-free-CBM 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-14", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-14", "2026-12-23", "2026-12-31"]
     y-axis "stars" 146 --> 150
     line [148, 149, 148, 147, 147]
 ```
 
-2026-11-30 148 → 2026-12-29 147（-1）
+2026-12-01 148 → 2026-12-31 147（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # sojibyyy6-lab/coregold-usdt-vcc-vercel-supabase-vibe-coding-stack-beginner-guide
 
-⭐ 51 · 推送 2026-12-17 · [GitHub](https://github.com/sojibyyy6-lab/coregold-usdt-vcc-vercel-supabase-vibe-coding-stack-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 55 · 推送 2026-12-17 · [GitHub](https://github.com/sojibyyy6-lab/coregold-usdt-vcc-vercel-supabase-vibe-coding-stack-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向非程序员的虚拟卡支付指南，用于支付 AI 编程与部署服务**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "sojibyyy6-lab/coregold-usdt-vcc-vercel-supabase-vibe-coding-stack-beginner-guide 星数(近 6 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 4 --> 55
-    line [8, 18, 24, 40, 41, 51]
+    title "sojibyyy6-lab/coregold-usdt-vcc-vercel-supabase-vibe-coding-stack-beginner-guide 星数(近 7 点)"
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 59
+    line [8, 18, 24, 40, 41, 51, 55]
 ```
 
-2026-12-19 8 → 2026-12-30 51（+43）
+2026-12-19 8 → 2026-12-31 55（+47）
 
 
 ---

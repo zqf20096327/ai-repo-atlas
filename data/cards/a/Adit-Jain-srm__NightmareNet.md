@@ -1,6 +1,6 @@
 # Adit-Jain-srm/NightmareNet
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 46 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Adit-Jain-srm/NightmareNet) · [官网](https://frontend-aj5.vercel.app) · 个人维护
 
 **面向研究者的循环式对抗鲁棒性训练平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Adit-Jain-srm/NightmareNet 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-16", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-16", "2026-12-23", "2026-12-31"]
     y-axis "stars" 42 --> 47
     line [44, 43, 45, 46, 46]
 ```
 
-2026-11-30 44 → 2026-12-29 46（+2）
+2026-12-01 44 → 2026-12-31 46（+2）
 
 
 ---

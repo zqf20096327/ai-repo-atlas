@@ -1,6 +1,6 @@
 # karem505/rusty-inbox
 
-⭐ 41 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/karem505/rusty-inbox) · [官网](https://aboelmakarem.pro/apps/rusty-inbox) · 个人维护
+⭐ 42 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/karem505/rusty-inbox) · [官网](https://aboelmakarem.pro/apps/rusty-inbox) · 个人维护
 
 **支持 IMAP/SMTP 的 Rust 原生桌面邮件客户端，带可选 AI 助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "karem505/rusty-inbox 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 31 --> 42
-    line [32, 34, 36, 37, 38, 39, 40, 39, 40, 41]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-26", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 33 --> 43
+    line [34, 36, 37, 38, 39, 40, 39, 40, 41, 42]
 ```
 
-2026-12-01 32 → 2026-12-30 41（+9）
+2026-12-02 34 → 2026-12-31 42（+8）
 
 
 ---

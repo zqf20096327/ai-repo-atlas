@@ -45,12 +45,12 @@ Claude Code 插件，监测会话状态并利用 Electron 电源管理在 Claude
 ```mermaid
 xychart-beta
     title "samber/cc-caffeine 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-12-01 74 → 2026-12-30 74（+0）
+2026-12-02 74 → 2026-12-31 74（+0）
 
 
 ---

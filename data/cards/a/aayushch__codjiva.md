@@ -1,6 +1,6 @@
 # aayushch/codjiva
 
-⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/aayushch/codjiva) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的代码可视化桌面应用：AI 将代码绘制为蓝图与动画**
 
@@ -11,7 +11,7 @@ Codjiva 是用 Tauri 和 Svelte 构建的桌面应用（macOS/Windows/Linux）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

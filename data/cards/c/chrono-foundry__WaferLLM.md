@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chrono-foundry/WaferLLM 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-30"]
+    title "chrono-foundry/WaferLLM 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-30", "2026-12-31"]
     y-axis "stars" 130 --> 133
-    line [131, 132]
+    line [131, 132, 132]
 ```
 
-2026-12-17 131 → 2026-12-30 132（+1）
+2026-12-17 131 → 2026-12-31 132（+1）
 
 
 ---

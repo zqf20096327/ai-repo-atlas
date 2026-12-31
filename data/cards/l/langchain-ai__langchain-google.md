@@ -1,6 +1,6 @@
 # langchain-ai/langchain-google
 
-⭐ 408 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/langchain-ai/langchain-google) · [官网](https://docs.langchain.com/oss/python/integrations/providers/google) · 组织维护
+⭐ 408 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/langchain-ai/langchain-google) · [官网](https://docs.langchain.com/oss/python/integrations/providers/google) · 组织维护
 
 **LangChain 与 Google AI 产品（Gemini/Vertex AI）的集成包集合**
 
@@ -44,12 +44,12 @@ langchain-ai 团队维护的 monorepo，集中提供 LangChain 对 Google AI 产
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-google 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-19", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-19", "2026-12-24", "2026-12-31"]
     y-axis "stars" 405 --> 409
     line [407, 406, 407, 408, 408]
 ```
 
-2026-12-01 407 → 2026-12-30 408（+1）
+2026-12-02 407 → 2026-12-31 408（+1）
 
 
 ---

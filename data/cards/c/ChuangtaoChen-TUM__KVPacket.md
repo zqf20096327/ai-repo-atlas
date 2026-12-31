@@ -46,12 +46,12 @@ KV Packet 是论文《KV Packet: Recomputation-Free Context-Independent KV Cachi
 ```mermaid
 xychart-beta
     title "ChuangtaoChen-TUM/KVPacket 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-12-01 41 → 2026-12-30 41（+0）
+2026-12-02 41 → 2026-12-31 41（+0）
 
 
 ---

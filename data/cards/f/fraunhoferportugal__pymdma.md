@@ -1,6 +1,6 @@
 # fraunhoferportugal/pymdma
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 62 · Python · LGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/fraunhoferportugal/pymdma) · 组织维护
 
 **多模态数据集审计库：评估真实与合成数据的质量**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fraunhoferportugal/pymdma 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-11-30 62 → 2026-12-29 62（+0）
+2026-12-01 62 → 2026-12-31 62（+0）
 
 
 ---

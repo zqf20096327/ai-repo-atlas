@@ -1,6 +1,6 @@
 # angrysky56/emotion_ai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Python · 推送 2026-09-15 · [GitHub](https://github.com/angrysky56/emotion_ai) · 个人维护
 
 **本地单用户 AI 伴侣后端：带情绪模拟与向量记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "angrysky56/emotion_ai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # gonzalonicolasr/pixel-office
 
-⭐ 10 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/gonzalonicolasr/pixel-office) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/gonzalonicolasr/pixel-office) · 个人维护
 
 **像素风办公室里让 AI Agent 团队协作的多 Agent 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gonzalonicolasr/pixel-office 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-28", "2026-12-02", "2026-12-16", "2026-12-30"]
-    y-axis "stars" 4 --> 11
-    line [5, 6, 7, 10, 10]
+    x-axis ["2026-11-20", "2026-11-28", "2026-12-02", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 4 --> 12
+    line [5, 6, 7, 10, 11]
 ```
 
-2026-11-19 5 → 2026-12-30 10（+5）
+2026-11-20 5 → 2026-12-31 11（+6）
 
 
 ---

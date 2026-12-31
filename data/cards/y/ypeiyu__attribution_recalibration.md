@@ -1,6 +1,6 @@
 # ypeiyu/attribution_recalibration
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 33 · Python · 推送 2026-01-21 · [GitHub](https://github.com/ypeiyu/attribution_recalibration) · [官网](https://openreview.net/forum?id=WUWJIV2Yxtp) · 个人维护
 
 **面向模型解释的特征归因重校准算法实现（ICLR 2023 Spotlight）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ypeiyu/attribution_recalibration 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 32 --> 35
     line [34, 33, 33]
 ```
 
-2026-11-30 34 → 2026-12-29 33（-1）
+2026-12-01 34 → 2026-12-31 33（-1）
 
 
 ---

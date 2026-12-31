@@ -1,6 +1,6 @@
 # invarislabs/invaris-agentsec
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/invarislabs/invaris-agentsec) · [官网](https://pypi.org/project/invaris-agentsec/) · 组织维护
 
 **面向 AI agent 的对抗性安全测试框架与 CI 回归工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "invarislabs/invaris-agentsec 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-22", "2026-12-31"]
     y-axis "stars" 27 --> 33
     line [28, 29, 30, 32, 31, 31]
 ```
 
-2026-11-30 28 → 2026-12-29 31（+3）
+2026-12-01 28 → 2026-12-31 31（+3）
 
 
 ---

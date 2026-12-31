@@ -1,6 +1,6 @@
 # Harsh-vardhan09/AthLead
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 42 · JavaScript · GPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/Harsh-vardhan09/AthLead) · [官网](https://athlead-frontend.onrender.com) · 个人维护
 
 **面向运动员与教练的体育人才发现与排名平台（SIH 2025）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Harsh-vardhan09/AthLead 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 42（+0）
 
 
 ---

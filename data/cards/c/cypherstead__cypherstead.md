@@ -41,6 +41,18 @@
 > L5: It reads the files in one folder you choose, answers from them, writes files after you say yes, remembers what you a
 > L20: 4. Your browser opens `http://127.0.0.1:4321`. Go to **Model**, download one, and start chatting.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cypherstead/cypherstead 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `c525c9993a90` · [字段定义](../../DATASET.md)*

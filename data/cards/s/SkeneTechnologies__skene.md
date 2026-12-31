@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SkeneTechnologies/skene 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "SkeneTechnologies/skene 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 128 --> 131
-    line [129, 130]
+    line [129, 130, 130]
 ```
 
-2026-12-01 129 → 2026-12-30 130（+1）
+2026-12-02 129 → 2026-12-31 130（+1）
 
 
 ---

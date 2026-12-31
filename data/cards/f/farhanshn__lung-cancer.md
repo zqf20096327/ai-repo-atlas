@@ -1,6 +1,6 @@
 # farhanshn/lung-cancer
 
-⭐ 3 · Jupyter Notebook · MIT · 推送 2026-12-29 · [GitHub](https://github.com/farhanshn/lung-cancer) · 个人维护
+⭐ 4 · Jupyter Notebook · MIT · 推送 2026-12-29 · [GitHub](https://github.com/farhanshn/lung-cancer) · 个人维护
 
 **基于问卷数据用 scikit-learn 预测肺癌的学习项目**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "farhanshn/lung-cancer 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-27", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-27 3 → 2026-12-30 3（+0）
+2026-12-27 3 → 2026-12-31 4（+1）
 
 
 ---

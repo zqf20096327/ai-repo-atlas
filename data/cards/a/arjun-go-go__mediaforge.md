@@ -1,6 +1,6 @@
 # arjun-go-go/mediaforge
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-08-09 · [GitHub](https://github.com/arjun-go-go/mediaforge) · 个人维护 · 中文 README
 
 **面向电商运营团队的 AI 商品图片创作与爆款参考检索平台**
 
@@ -11,7 +11,7 @@ MediaForge 将商品原图、爆款参考检索、平台图片规则、提示词
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ MediaForge 将商品原图、爆款参考检索、平台图片规则、提示词
 ```mermaid
 xychart-beta
     title "arjun-go-go/mediaforge 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-18", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-18", "2026-12-25", "2026-12-31"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-11-30 10 → 2026-12-29 13（+3）
+2026-12-01 10 → 2026-12-31 13（+3）
 
 
 ---

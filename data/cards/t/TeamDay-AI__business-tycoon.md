@@ -1,6 +1,6 @@
 # TeamDay-AI/business-tycoon
 
-⭐ 36 · JavaScript · MIT · 推送 2026-03-05 · [GitHub](https://github.com/TeamDay-AI/business-tycoon) · [官网](https://tycoon.teamday.ai) · 组织维护
+⭐ 37 · JavaScript · MIT · 推送 2026-03-05 · [GitHub](https://github.com/TeamDay-AI/business-tycoon) · [官网](https://tycoon.teamday.ai) · 组织维护
 
 **浏览器直接运行的等距 AI 创业公司模拟经营游戏**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TeamDay-AI/business-tycoon 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
-    y-axis "stars" 34 --> 37
-    line [35, 36, 36]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
+    y-axis "stars" 34 --> 38
+    line [35, 36, 37]
 ```
 
-2026-12-01 35 → 2026-12-30 36（+1）
+2026-12-02 35 → 2026-12-31 37（+2）
 
 
 ---

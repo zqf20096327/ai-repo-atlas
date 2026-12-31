@@ -1,6 +1,6 @@
 # sonjari/sonjari
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/sonjari/sonjari) · [官网](https://sonjari.com) · 组织维护
 
 **让 Claude 等 AI 把任务交到本机执行，本地 AI 代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sonjari/sonjari 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-26", "2026-12-31"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-11-30 12 → 2026-12-29 14（+2）
+2026-12-01 12 → 2026-12-31 14（+2）
 
 
 ---

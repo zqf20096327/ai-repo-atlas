@@ -1,6 +1,6 @@
 # aws-solutions-library-samples/guidance-for-scalable-model-inference-and-agentic-ai-on-amazon-eks
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · Python · MIT-0 · 推送 2026-09-04 · [GitHub](https://github.com/aws-solutions-library-samples/guidance-for-scalable-model-inference-and-agentic-ai-on-amazon-eks) · [官网](https://aws.amazon.com/solutions/guidance/scalable-model-inference-and-agentic-ai-on-amazon-eks/) · 组织维护
 
 **AWS 参考架构：在 Amazon EKS 上部署可扩展的 LLM 推理与 Agentic AI 平台**
 
@@ -11,7 +11,7 @@ AWS Solutions Library 的部署指南（Guidance），在 Amazon EKS 上构建�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT-0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ AWS Solutions Library 的部署指南（Guidance），在 Amazon EKS 上构建�
 ```mermaid
 xychart-beta
     title "aws-solutions-library-samples/guidance-for-scalable-model-inference-and-agentic-ai-on-amazon-eks 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-30 20 → 2026-12-29 21（+1）
+2026-12-01 20 → 2026-12-31 21（+1）
 
 
 ---

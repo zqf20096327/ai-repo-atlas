@@ -1,6 +1,6 @@
 # sgl-project/sgl-nvidia-mega
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 102 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/sgl-project/sgl-nvidia-mega) · 组织维护
 
 **为 SGLang 提供 NVIDIA megakernel 融合内核的通用插件**
 
@@ -11,7 +11,7 @@ SGLang 的通用插件包：对支持的模型，将 small-batch decode 与 veri
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ SGLang 的通用插件包：对支持的模型，将 small-batch decode 与 veri
 ```mermaid
 xychart-beta
     title "sgl-project/sgl-nvidia-mega 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-31"]
     y-axis "stars" 90 --> 103
     line [91, 92, 94, 95, 98, 99, 100, 102, 102]
 ```
 
-2026-11-30 91 → 2026-12-29 102（+11）
+2026-12-01 91 → 2026-12-31 102（+11）
 
 
 ---

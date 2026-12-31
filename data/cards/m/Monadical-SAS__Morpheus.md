@@ -1,6 +1,6 @@
 # Monadical-SAS/Morpheus
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 29 · TypeScript · GPL-3.0 · 推送 2026-03-12 · [GitHub](https://github.com/Monadical-SAS/Morpheus) · 组织维护
 
 **基于 Stable Diffusion 的协作式图像生成 Web 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Monadical-SAS/Morpheus 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 29（+0）
 
 
 ---

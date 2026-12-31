@@ -1,6 +1,6 @@
 # mirzayasirabdullahbaig07/GenAI-NLP
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 43 · Python · 推送 2026-03-16 · [GitHub](https://github.com/mirzayasirabdullahbaig07/GenAI-NLP) · 个人维护
 
 **NLP 课程的结构化笔记与实现集合（含实战项目）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mirzayasirabdullahbaig07/GenAI-NLP 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-30 43 → 2026-12-29 43（+0）
+2026-12-01 43 → 2026-12-31 43（+0）
 
 
 ---

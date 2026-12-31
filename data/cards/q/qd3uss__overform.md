@@ -1,6 +1,6 @@
 # qd3uss/overform
 
-⭐ 13 · Kotlin · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/qd3uss/overform) · 个人维护
+⭐ 14 · Kotlin · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/qd3uss/overform) · 个人维护
 
 **操作安卓手机上既有应用的 AI agent，自然语言下达任务**
 
@@ -41,6 +41,18 @@
 > L3: **An AI agent that operates your Android phone, in the apps you already use.**
 > L26: There are no scripts, recorded routes or per-app integrations. A model looks at the current screen and decides the 
 > L64: You need an Android 14+ phone, a machine for the server (any small VPS or your own computer) and an OpenRouter key.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qd3uss/overform 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
+```
+
+2026-12-30 13 → 2026-12-31 14（+1）
 
 
 ---

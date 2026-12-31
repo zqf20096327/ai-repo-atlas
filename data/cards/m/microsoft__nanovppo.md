@@ -1,6 +1,6 @@
 # microsoft/nanovppo
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 73 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/microsoft/nanovppo) · 组织维护
 
 **面向教学的 LLM 强化学习训练最小代码库：复现 GRPO/VPPO/RFT**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/nanovppo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-11-30 73 → 2026-12-29 73（+0）
+2026-12-01 73 → 2026-12-31 73（+0）
 
 
 ---

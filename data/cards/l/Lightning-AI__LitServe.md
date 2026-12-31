@@ -1,6 +1,6 @@
 # Lightning-AI/LitServe
 
-⭐ 4,039 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Lightning-AI/LitServe) · [官网](https://lightning.ai/litserve?utm_source=litserve_readme&utm_medium=referral&utm_campaign=litserve_readme) · 组织维护
+⭐ 4,038 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Lightning-AI/LitServe) · [官网](https://lightning.ai/litserve?utm_source=litserve_readme&utm_medium=referral&utm_campaign=litserve_readme) · 组织维护
 
 **用纯 Python 构建自定义 AI 推理服务器的轻量框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lightning-AI/LitServe 星数(近 15 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-27", "2026-12-30"]
+    title "Lightning-AI/LitServe 星数(近 14 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-27", "2026-12-31"]
     y-axis "stars" 4027 --> 4041
-    line [4030, 4028, 4030, 4032, 4033, 4034, 4033, 4034, 4035, 4036, 4037, 4039, 4040, 4039, 4039]
+    line [4028, 4030, 4032, 4033, 4034, 4033, 4034, 4035, 4036, 4037, 4039, 4040, 4039, 4038]
 ```
 
-2026-12-01 4,030 → 2026-12-30 4,039（+9）
+2026-12-02 4,028 → 2026-12-31 4,038（+10）
 
 
 ---

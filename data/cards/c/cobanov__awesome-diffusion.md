@@ -1,6 +1,6 @@
 # cobanov/awesome-diffusion
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 220 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/cobanov/awesome-diffusion) · 个人维护
 
 **扩散模型笔记本、工具与教程的资源清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cobanov/awesome-diffusion 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 219 --> 221
     line [220, 220]
 ```
 
-2026-11-30 220 → 2026-12-29 220（+0）
+2026-12-01 220 → 2026-12-31 220（+0）
 
 
 ---

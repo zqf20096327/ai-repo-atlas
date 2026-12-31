@@ -1,6 +1,6 @@
 # Jeryi-Sun/LLM-and-Law
 
-⭐ 343 · 推送 2026-12-29 · [GitHub](https://github.com/Jeryi-Sun/LLM-and-Law) · 个人维护
+⭐ 343 · 推送 2026-12-30 · [GitHub](https://github.com/Jeryi-Sun/LLM-and-Law) · 个人维护
 
 **法律领域 LLM 论文每日追踪清单：分类收录 arXiv cs.CL 新作**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Jeryi-Sun/LLM-and-Law 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-17", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-17", "2026-12-25", "2026-12-31"]
     y-axis "stars" 339 --> 344
     line [340, 341, 342, 343, 343]
 ```
 
-2026-12-01 340 → 2026-12-30 343（+3）
+2026-12-02 340 → 2026-12-31 343（+3）
 
 
 ---

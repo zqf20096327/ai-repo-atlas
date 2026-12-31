@@ -1,6 +1,6 @@
 # ing-bank/probatus
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 155 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/ing-bank/probatus) · [官网](https://ing-bank.github.io/probatus) · 组织维护
 
 **为数据科学家提供基于 SHAP 的模型验证与特征选择工具**
 
@@ -11,7 +11,7 @@ Probatus 是一个 Python 包，用于验证回归与（多类）分类模型及
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Probatus 是一个 Python 包，用于验证回归与（多类）分类模型及
 ```mermaid
 xychart-beta
     title "ing-bank/probatus 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 154 --> 156
     line [155, 155]
 ```
 
-2026-11-30 155 → 2026-12-29 155（+0）
+2026-12-01 155 → 2026-12-31 155（+0）
 
 
 ---

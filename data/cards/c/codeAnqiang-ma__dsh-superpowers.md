@@ -1,6 +1,6 @@
 # codeAnqiang-ma/dsh-superpowers
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · JavaScript · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/codeAnqiang-ma/dsh-superpowers) · 个人维护
 
 **为 DeepSeek Harness 移植 obra/superpowers 技能集的插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（dsh）的插件：将 obra/superpowers v6.3.0 的 14 个技�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DeepSeek Harness（dsh）的插件：将 obra/superpowers v6.3.0 的 14 个技�
 ```mermaid
 xychart-beta
     title "codeAnqiang-ma/dsh-superpowers 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-31"]
     y-axis "stars" 12 --> 15
     line [14, 13, 13]
 ```
 
-2026-11-30 14 → 2026-12-29 13（-1）
+2026-12-01 14 → 2026-12-31 13（-1）
 
 
 ---

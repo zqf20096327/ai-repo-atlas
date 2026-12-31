@@ -1,6 +1,6 @@
 # xiaokekehaha/anker-haike
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · Python · 推送 2026-11-01 · [GitHub](https://github.com/xiaokekehaha/anker-haike) · 个人维护 · 中文 README
 
 **面向 eufy 智能硬件售后场景的客服 Agent，支持排障与服务单办理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiaokekehaha/anker-haike 星数(近 6 点)"
-    x-axis ["2026-10-20", "2026-10-29", "2026-11-06", "2026-11-08", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 5 --> 11
-    line [6, 7, 6, 7, 10, 10]
+    x-axis ["2026-10-21", "2026-10-29", "2026-11-06", "2026-11-08", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 5 --> 12
+    line [6, 7, 6, 7, 10, 11]
 ```
 
-2026-10-20 6 → 2026-12-29 10（+4）
+2026-10-21 6 → 2026-12-31 11（+5）
 
 
 ---

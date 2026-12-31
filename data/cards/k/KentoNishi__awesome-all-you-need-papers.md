@@ -1,6 +1,6 @@
 # KentoNishi/awesome-all-you-need-papers
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 163 · Python · 推送 2026-12-30 · [GitHub](https://github.com/KentoNishi/awesome-all-you-need-papers) · [官网](https://kentonishi.github.io/awesome-all-you-need-papers/) · 个人维护
 
 **「All You Need」论文清单，经 arXiv API 每日更新**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "KentoNishi/awesome-all-you-need-papers 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
     y-axis "stars" 161 --> 164
     line [162, 163, 163]
 ```
 
-2026-11-30 162 → 2026-12-29 163（+1）
+2026-12-01 162 → 2026-12-31 163（+1）
 
 
 ---

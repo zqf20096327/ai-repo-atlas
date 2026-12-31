@@ -1,6 +1,6 @@
 # raullenchai/twinspark
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 169 · Shell · MIT · 推送 2026-08-14 · [GitHub](https://github.com/raullenchai/twinspark) · 个人维护
 
 **在 2 台 DGX Spark 上部署 DeepSeek-V4-Flash 集群的完整配方**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raullenchai/twinspark 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
-    y-axis "stars" 169 --> 172
-    line [170, 171, 171]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
+    y-axis "stars" 168 --> 172
+    line [170, 171, 169]
 ```
 
-2026-11-30 170 → 2026-12-29 171（+1）
+2026-12-01 170 → 2026-12-31 169（-1）
 
 
 ---

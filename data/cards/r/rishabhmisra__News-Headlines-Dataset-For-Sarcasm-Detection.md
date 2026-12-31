@@ -1,6 +1,6 @@
 # rishabhmisra/News-Headlines-Dataset-For-Sarcasm-Detection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 96 · 推送 2026-12-28 · [GitHub](https://github.com/rishabhmisra/News-Headlines-Dataset-For-Sarcasm-Detection) · 个人维护
 
 **面向讽刺检测任务的三万条新闻标题标注数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rishabhmisra/News-Headlines-Dataset-For-Sarcasm-Detection 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 95 --> 97
     line [96, 96]
 ```
 
-2026-12-25 96 → 2026-12-29 96（+0）
+2026-12-25 96 → 2026-12-31 96（+0）
 
 
 ---

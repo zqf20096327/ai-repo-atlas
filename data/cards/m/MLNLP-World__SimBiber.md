@@ -1,6 +1,6 @@
 # MLNLP-World/SimBiber
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 472 · Python · MIT · 推送 2026-01-20 · [GitHub](https://github.com/MLNLP-World/SimBiber) · 组织维护
 
 **给论文作者：把 BibTeX 参考文献精简为官方简称格式**
 
@@ -11,7 +11,7 @@ Python 命令行工具，读取 .bib 文件或目录，依据内置映射配置�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Python 命令行工具，读取 .bib 文件或目录，依据内置映射配置�
 ```mermaid
 xychart-beta
     title "MLNLP-World/SimBiber 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 470 --> 473
     line [471, 472, 472]
 ```
 
-2026-11-30 471 → 2026-12-29 472（+1）
+2026-12-01 471 → 2026-12-31 472（+1）
 
 
 ---

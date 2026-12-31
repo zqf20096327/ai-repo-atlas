@@ -1,6 +1,6 @@
 # liteli1987gmail/langchainzh
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 185 · HTML · MIT · 推送 2026-12-28 · [GitHub](https://github.com/liteli1987gmail/langchainzh) · [官网](http://langchain.com.cn) · 个人维护 · 中文 README
 
 **LangChain 官方文档的中文翻译镜像站**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "liteli1987gmail/langchainzh 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 184 --> 186
     line [185, 185]
 ```
 
-2026-11-30 185 → 2026-12-29 185（+0）
+2026-12-01 185 → 2026-12-31 185（+0）
 
 
 ---

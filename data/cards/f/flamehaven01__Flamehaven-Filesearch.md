@@ -1,6 +1,6 @@
 # flamehaven01/Flamehaven-Filesearch
 
-⭐ 109 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/flamehaven01/Flamehaven-Filesearch) · [官网](https://flamehaven.space/work/flamehaven-filesearch/) · 个人维护
+⭐ 109 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/flamehaven01/Flamehaven-Filesearch) · [官网](https://flamehaven.space/work/flamehaven-filesearch/) · 个人维护
 
 **自托管文档搜索引擎：本地索引+混合检索+可选多模型答案生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "flamehaven01/Flamehaven-Filesearch 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-22", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-22", "2026-12-31"]
     y-axis "stars" 108 --> 111
     line [109, 110, 109, 109]
 ```
 
-2026-12-01 109 → 2026-12-30 109（+0）
+2026-12-02 109 → 2026-12-31 109（+0）
 
 
 ---

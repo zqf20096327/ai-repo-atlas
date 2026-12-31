@@ -1,6 +1,6 @@
 # huggingface/jobs-actions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-11-03 · [GitHub](https://github.com/huggingface/jobs-actions) · 组织维护
 
 **在 Hugging Face Jobs 上运行 GitHub Actions 的桥接工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/jobs-actions 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-30 19 → 2026-12-29 20（+1）
+2026-12-01 19 → 2026-12-31 21（+2）
 
 
 ---

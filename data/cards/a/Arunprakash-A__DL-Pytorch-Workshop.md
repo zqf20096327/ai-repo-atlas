@@ -1,6 +1,6 @@
 # Arunprakash-A/DL-Pytorch-Workshop
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 43 · 推送 2026-04-07 · [GitHub](https://github.com/Arunprakash-A/DL-Pytorch-Workshop) · [官网](https://arunprakash-a.github.io/DL-Pytorch-Workshop/) · 个人维护
 
 **PyTorch 与 Hugging Face 深度学习教程仓库（幻灯片+Colab 笔记本）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Arunprakash-A/DL-Pytorch-Workshop 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-30 43 → 2026-12-29 43（+0）
+2026-12-01 43 → 2026-12-31 43（+0）
 
 
 ---

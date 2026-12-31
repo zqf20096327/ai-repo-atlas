@@ -1,6 +1,6 @@
 # leonardochalhoub/agent-observatory
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/leonardochalhoub/agent-observatory) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/leonardochalhoub/agent-observatory) · 个人维护 · 中文 README
 
 **本地仪表盘：查看 Claude Code/Codex agent 的运行、任务、耗时与成本**
 
@@ -40,6 +40,18 @@
 > L83: **agent-observatory** is a local platform for **Agentic Factory Engineering**. These are not "normal", old-style so
 > L91: In one place, you install the Factory, follow each task live and see how long it took, what it would cost in dollar
 > L108: - 🤖 **Claude Code or Codex** (they are the sources; without their sessions, the dashboard opens empty): `claude --
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "leonardochalhoub/agent-observatory 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

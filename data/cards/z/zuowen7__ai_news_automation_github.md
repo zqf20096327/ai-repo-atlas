@@ -1,6 +1,6 @@
 # zuowen7/ai_news_automation_github
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/zuowen7/ai_news_automation_github) · 个人维护 · 中文 README
 
 **多线程抓取全球 AI 新闻并用本地大模型分析摘要、邮件推送的 Python 系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zuowen7/ai_news_automation_github 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-31 12（+1）
 
 
 ---

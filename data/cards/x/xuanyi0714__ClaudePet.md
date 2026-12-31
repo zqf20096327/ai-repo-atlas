@@ -38,6 +38,18 @@
 > L3: ClaudePet 是一个 Windows 桌面宠物。它可以跟随 Claude 桌面应用，并用动画表现 Claude Code 的工作状态。
 > L7: ClaudePet 的角色形象参考自 **ZipZipPipe** 的《AI娘化》（AI Girls）系列中的 Claude 娘。感谢 ZipZipPipe 分享角色设计。原作《AI娘化》（Pixiv） · 《大AI和小AI们》（哔
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xuanyi0714/ClaudePet 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `c3314c860650` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # smakosh/Perceptron-neural-net-from-scratch
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Jupyter Notebook · 推送 2026-11-06 · [GitHub](https://github.com/smakosh/Perceptron-neural-net-from-scratch) · [官网](https://smakosh.com/build-your-perceptron) · 个人维护
 
 **从零实现的单个感知机教学项目，含鸢尾花分类**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "smakosh/Perceptron-neural-net-from-scratch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

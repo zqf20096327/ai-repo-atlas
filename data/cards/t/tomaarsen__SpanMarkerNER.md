@@ -1,6 +1,6 @@
 # tomaarsen/SpanMarkerNER
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 479 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-10 · [GitHub](https://github.com/tomaarsen/SpanMarkerNER) · [官网](https://tomaarsen.github.io/SpanMarkerNER/) · 个人维护
 
 **基于 Transformers 的命名实体识别模型训练框架**
 
@@ -11,7 +11,7 @@ SpanMarker 是构建在 🤗 Transformers 之上的命名实体识别（NER）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ SpanMarker 是构建在 🤗 Transformers 之上的命名实体识别（NER）�
 ```mermaid
 xychart-beta
     title "tomaarsen/SpanMarkerNER 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-27", "2026-12-31"]
     y-axis "stars" 474 --> 480
     line [475, 478, 479, 479]
 ```
 
-2026-11-30 475 → 2026-12-29 479（+4）
+2026-12-01 475 → 2026-12-31 479（+4）
 
 
 ---

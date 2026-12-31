@@ -1,6 +1,6 @@
 # creatis-myriad/ASCENT
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 49 · Python · Apache-2.0 · 推送 2026-04-13 · [GitHub](https://github.com/creatis-myriad/ASCENT) · 组织维护
 
 **心脏超声图像分割与彩色多普勒解卷绕工具箱**
 
@@ -11,7 +11,7 @@ ASCENT 是面向心脏超声图像分析的深度学习工具箱：对超声图�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ASCENT 是面向心脏超声图像分析的深度学习工具箱：对超声图�
 ```mermaid
 xychart-beta
     title "creatis-myriad/ASCENT 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-30 49 → 2026-12-29 49（+0）
+2026-12-01 49 → 2026-12-31 49（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L17:    scene      voice       brain       script       feeds
 > L57: interface BrainAdapter   { ask(req): Promise<string>; stream?(req) }
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MARCCHERGGI/jarvis-home 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `740626d51fe3` · [字段定义](../../DATASET.md)*

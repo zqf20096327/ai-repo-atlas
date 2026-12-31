@@ -44,13 +44,13 @@ Udemy 课程《Complete GenAI with Java & Spring AI》的配套源码仓库，�
 
 ```mermaid
 xychart-beta
-    title "agelenler/gen-ai-java-spring 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-23", "2026-12-30"]
+    title "agelenler/gen-ai-java-spring 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-23", "2026-12-30", "2026-12-31"]
     y-axis "stars" 18 --> 22
-    line [19, 20, 21]
+    line [19, 20, 21, 21]
 ```
 
-2026-12-01 19 → 2026-12-30 21（+2）
+2026-12-02 19 → 2026-12-31 21（+2）
 
 
 ---

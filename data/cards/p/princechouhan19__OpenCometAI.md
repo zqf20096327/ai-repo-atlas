@@ -1,6 +1,6 @@
 # princechouhan19/OpenCometAI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 36 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/princechouhan19/OpenCometAI) · [官网](https://opencomet.onrender.com) · 个人维护
 
 **隐私优先的 Chrome 浏览器 AI agent，屏传前本地脱敏**
 
@@ -11,7 +11,7 @@ Chrome MV3 扩展形式的自主浏览器 agent，从任务描述驱动浏览器
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Chrome MV3 扩展形式的自主浏览器 agent，从任务描述驱动浏览器
 ```mermaid
 xychart-beta
     title "princechouhan19/OpenCometAI 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-31 36（+1）
 
 
 ---

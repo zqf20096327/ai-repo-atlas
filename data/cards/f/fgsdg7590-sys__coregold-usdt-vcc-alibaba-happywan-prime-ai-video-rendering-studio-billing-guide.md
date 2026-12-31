@@ -1,6 +1,6 @@
 # fgsdg7590-sys/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide
 
-⭐ 76 · 推送 2026-12-15 · [GitHub](https://github.com/fgsdg7590-sys/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 77 · 推送 2026-12-15 · [GitHub](https://github.com/fgsdg7590-sys/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向 AI 视频团队的 USDT 虚拟卡开卡与项目预算管控指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fgsdg7590-sys/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide 星数(近 9 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 0 --> 83
-    line [5, 8, 37, 43, 51, 59, 73, 74, 76]
+    title "fgsdg7590-sys/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide 星数(近 10 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 84
+    line [5, 8, 37, 43, 51, 59, 73, 74, 76, 77]
 ```
 
-2026-12-16 5 → 2026-12-30 76（+71）
+2026-12-16 5 → 2026-12-31 77（+72）
 
 
 ---

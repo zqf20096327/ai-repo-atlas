@@ -41,6 +41,18 @@ c2si 读取本地 HuggingFace 检查点的配置与张量，按模型选择逐�
 > L28: 4. **Generate and tune the executable.** Lowering emits the calls, dimensions, weight offsets and execution order f
 > L35: The terminal chat (TUI) runs on Apple Silicon (macOS arm64, Python 3.9+, Command Line Tools). Prebuilt decoders tar
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eliorodr2104/checkpoint-to-silicon 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-30 5 → 2026-12-31 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `24bf1af66e51` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # openfabric-systems/simllm
 
-⭐ 53 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/openfabric-systems/simllm) · [官网](https://openfabric-simllm-codex.yifenwan.chatgpt.site) · 组织维护
+⭐ 54 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/openfabric-systems/simllm) · [官网](https://openfabric-simllm-codex.yifenwan.chatgpt.site) · 组织维护
 
 **在购入硬件前预测大规模 LLM 服务部署性能的网络级模拟器**
 
@@ -47,12 +47,12 @@ SimLLM 将 vLLM/SGLang 的真实前端调度器与模拟 GPU 执行器和包级�
 ```mermaid
 xychart-beta
     title "openfabric-systems/simllm 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-30"]
-    y-axis "stars" 51 --> 54
-    line [52, 53, 53]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-31"]
+    y-axis "stars" 51 --> 55
+    line [52, 53, 54]
 ```
 
-2026-12-01 52 → 2026-12-30 53（+1）
+2026-12-02 52 → 2026-12-31 54（+2）
 
 
 ---

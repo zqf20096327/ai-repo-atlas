@@ -1,6 +1,6 @@
 # rmsander/spatial_LDA
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · Python · 推送 2026-11-14 · [GitHub](https://github.com/rmsander/spatial_LDA) · 组织维护
 
 **无监督图像聚类研究代码：LDA+SIFT+CNN 特征自动归类图片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rmsander/spatial_LDA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

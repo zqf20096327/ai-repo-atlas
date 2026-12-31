@@ -1,6 +1,6 @@
 # giusalfieri/IPA_Project
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · C++ · MIT · 推送 2026-10-22 · [GitHub](https://github.com/giusalfieri/IPA_Project) · 组织维护
 
 **用 CV 与 SVM 检测卫星图像中飞机的流水线工具**
 
@@ -11,7 +11,7 @@ C++20/Python 编写的卫星图像飞机检测项目：按固定顺序执行飞�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ C++20/Python 编写的卫星图像飞机检测项目：按固定顺序执行飞�
 ```mermaid
 xychart-beta
     title "giusalfieri/IPA_Project 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

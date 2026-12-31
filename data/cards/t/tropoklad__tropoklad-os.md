@@ -1,6 +1,6 @@
 # tropoklad/tropoklad-os
 
-⭐ 8 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/tropoklad/tropoklad-os) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tropoklad/tropoklad-os) · 个人维护
 
 **内置 Tropo 助手的 Arch Linux 发行版：自然语言修系统、装软件，快照一键回滚**
 
@@ -40,6 +40,18 @@
 > L6: **Tropoklad OS is a free Linux distribution based on Arch Linux with a built-in assistant, Tropo, that repairs the s
 > L24: |AI models|none required. Local: `qwen3.5:0.8b` to `qwen3.8:27b` through Ollama. Cloud: any OpenAI-compatible servi
 > L66: AI models make mistakes, so the local model has no shell of its own. It picks an action from a short list, and code
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tropoklad/tropoklad-os 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
+```
+
+2026-12-30 8 → 2026-12-31 9（+1）
 
 
 ---

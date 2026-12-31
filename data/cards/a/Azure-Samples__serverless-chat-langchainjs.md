@@ -1,6 +1,6 @@
 # Azure-Samples/serverless-chat-langchainjs
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 868 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Azure-Samples/serverless-chat-langchainjs) · 组织维护
 
 **开发者示例：用 LangChain.js 在 Azure 上搭建 RAG 聊天应用**
 
@@ -11,7 +11,7 @@ Azure 官方示例模板，演示如何构建无服务器 RAG 聊天应用：前
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Azure 官方示例模板，演示如何构建无服务器 RAG 聊天应用：前
 ```mermaid
 xychart-beta
     title "Azure-Samples/serverless-chat-langchainjs 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 868 --> 872
-    line [869, 870, 871, 870, 870]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-26", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 867 --> 872
+    line [869, 870, 871, 870, 868]
 ```
 
-2026-11-30 869 → 2026-12-29 870（+1）
+2026-12-01 869 → 2026-12-31 868（-1）
 
 
 ---

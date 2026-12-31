@@ -1,6 +1,6 @@
 # microsoft/Agent-Framework-Samples
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 421 · Jupyter Notebook · MIT · 推送 2026-06-28 · [GitHub](https://github.com/microsoft/Agent-Framework-Samples) · [官网](https://github.com/microsoft/agent-framework) · 组织维护
 
 **微软 Agent Framework 官方示例教程库：Python/.NET 双栈学建智能体**
 
@@ -11,7 +11,7 @@ microsoft/agent-framework 的配套实操示例仓库，含 10 个章节（00-09
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ microsoft/agent-framework 的配套实操示例仓库，含 10 个章节（00-09
 ```mermaid
 xychart-beta
     title "microsoft/Agent-Framework-Samples 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-24", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 407 --> 421
-    line [408, 409, 411, 412, 414, 415, 417, 418, 419, 420, 420]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-24", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 407 --> 422
+    line [408, 409, 411, 412, 414, 415, 417, 418, 419, 420, 421]
 ```
 
-2026-11-30 408 → 2026-12-29 420（+12）
+2026-12-01 408 → 2026-12-31 421（+13）
 
 
 ---

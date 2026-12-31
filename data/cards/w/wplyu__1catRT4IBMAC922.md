@@ -41,6 +41,18 @@
 > L20: 1CatRT 把 `RadixArk/Qwen4-35B-A3B-NVFP4` 部署为
 > L21: **512k 上下文 / int8 KV / MTP 5 步 / LAN 服务**的生产端点：**TP3 + DCP=3（KV 去复制）**，
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wplyu/1catRT4IBMAC922 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6caa912cbde7` · [字段定义](../../DATASET.md)*

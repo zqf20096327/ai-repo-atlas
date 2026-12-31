@@ -1,6 +1,6 @@
 # Somnius/shadowrealms-ai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Somnius/shadowrealms-ai) · 个人维护
 
 **自托管的 World of Darkness AI 讲述人：本地 LLM 跑团**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Somnius/shadowrealms-ai 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23]
 ```
 
-2026-11-30 21 → 2026-12-29 22（+1）
+2026-12-01 21 → 2026-12-31 23（+2）
 
 
 ---

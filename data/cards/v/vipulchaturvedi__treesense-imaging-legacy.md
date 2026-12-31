@@ -1,6 +1,6 @@
 # vipulchaturvedi/treesense-imaging-legacy
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 40 · Jupyter Notebook · AGPL-3.0 · 推送 2026-09-05 · [GitHub](https://github.com/vipulchaturvedi/treesense-imaging-legacy) · [官网](https://treesense-legacy.vipulchaturvedi.com/) · 个人维护
 
 **卫星/航拍图像自动树木计数与绿地估算的 Web 应用（SIH 原型）**
 
@@ -11,7 +11,7 @@ Smart India Hackathon 2023 的大学原型项目，面向林业伐移地块评�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Smart India Hackathon 2023 的大学原型项目，面向林业伐移地块评�
 ```mermaid
 xychart-beta
     title "vipulchaturvedi/treesense-imaging-legacy 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
     y-axis "stars" 39 --> 42
     line [41, 40, 40]
 ```
 
-2026-11-30 41 → 2026-12-29 40（-1）
+2026-12-01 41 → 2026-12-31 40（-1）
 
 
 ---

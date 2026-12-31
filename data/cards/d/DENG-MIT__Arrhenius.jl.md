@@ -1,6 +1,6 @@
 # DENG-MIT/Arrhenius.jl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 62 · Julia · MIT · 推送 2026-12-17 · [GitHub](https://github.com/DENG-MIT/Arrhenius.jl) · [官网](https://deng-mit.github.io/Arrhenius.jl/dev/) · 组织维护
 
 **可微分反应流与燃烧模拟的 Julia 软件包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DENG-MIT/Arrhenius.jl 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 60 --> 63
     line [61, 62, 62]
 ```
 
-2026-11-30 61 → 2026-12-29 62（+1）
+2026-12-01 61 → 2026-12-31 62（+1）
 
 
 ---

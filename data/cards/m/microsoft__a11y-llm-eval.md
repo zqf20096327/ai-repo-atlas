@@ -1,6 +1,6 @@
 # microsoft/a11y-llm-eval
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 65 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/a11y-llm-eval) · [官网](https://microsoft.github.io/a11y-llm-eval-report/) · 组织维护
 
 **评测 LLM 生成无障碍 HTML 能力的基准测试套件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/a11y-llm-eval 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-14", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-14", "2026-12-17", "2026-12-31"]
     y-axis "stars" 62 --> 66
-    line [63, 64, 65, 64, 64]
+    line [63, 64, 65, 64, 65]
 ```
 
-2026-11-30 63 → 2026-12-29 64（+1）
+2026-12-01 63 → 2026-12-31 65（+2）
 
 
 ---

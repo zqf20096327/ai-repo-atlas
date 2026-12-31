@@ -1,6 +1,6 @@
 # joranemla/system-prompts-ai-tools
 
-⭐ 205 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/joranemla/system-prompts-ai-tools) · [官网](https://joranemla.github.io/system-prompts-ai-tools/) · 个人维护
+⭐ 204 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/joranemla/system-prompts-ai-tools) · [官网](https://joranemla.github.io/system-prompts-ai-tools/) · 个人维护
 
 **面向开发者的 AI 工具系统提示词档案与检索工具**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "joranemla/system-prompts-ai-tools 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    title "joranemla/system-prompts-ai-tools 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 0 --> 224
-    line [11, 205]
+    line [11, 205, 204]
 ```
 
-2026-12-28 11 → 2026-12-30 205（+194）
+2026-12-28 11 → 2026-12-31 204（+193）
 
 
 ---

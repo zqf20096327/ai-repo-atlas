@@ -1,6 +1,6 @@
 # shredEngineer/Archive-Agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 64 · Python · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/shredEngineer/Archive-Agent) · [官网](https://wilhelm.dev) · 个人维护
 
 **命令行文件索引与 RAG 问答工具，自然语言检索本地文档**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shredEngineer/Archive-Agent 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 62 --> 65
     line [63, 64, 64]
 ```
 
-2026-11-30 63 → 2026-12-29 64（+1）
+2026-12-01 63 → 2026-12-31 64（+1）
 
 
 ---

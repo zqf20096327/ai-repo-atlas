@@ -1,6 +1,6 @@
 # ZhiHui6/zhiai_nodes_comfyui
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 187 · JavaScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/ZhiHui6/zhiai_nodes_comfyui) · 个人维护 · 中文 README
 
 **为 ComfyUI 用户提供提示词、翻译、视觉理解等56个自定义节点**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZhiHui6/zhiai_nodes_comfyui 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-16", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-16", "2026-12-24", "2026-12-31"]
     y-axis "stars" 183 --> 188
     line [184, 185, 186, 187, 187]
 ```
 
-2026-11-30 184 → 2026-12-29 187（+3）
+2026-12-01 184 → 2026-12-31 187（+3）
 
 
 ---

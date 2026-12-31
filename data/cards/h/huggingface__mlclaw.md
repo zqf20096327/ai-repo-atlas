@@ -1,6 +1,6 @@
 # huggingface/mlclaw
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/huggingface/mlclaw) · [官网](http://mlclaw.dev/) · 组织维护
 
 **将 OpenClaw agent 部署到 Hugging Face Space 的部署工具**
 
@@ -11,7 +11,7 @@ Hugging Face 官方仓库，把 OpenClaw agent 以受保护的 Docker Space 形�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Hugging Face 官方仓库，把 OpenClaw agent 以受保护的 Docker Space 形�
 ```mermaid
 xychart-beta
     title "huggingface/mlclaw 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # AhmedAlDiab/MindPalace-The-Open-Game-Engine
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine) · [官网](mindpalaceengine.com) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine) · [官网](mindpalaceengine.com) · 个人维护
 
 **面向 coding agent 的确定性 Rust 2D/3D 游戏引擎**
 
@@ -46,13 +46,13 @@ MindPalace 是用 Rust 编写的开源游戏引擎，目标平台为 Android（a
 
 ```mermaid
 xychart-beta
-    title "AhmedAlDiab/MindPalace-The-Open-Game-Engine 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    title "AhmedAlDiab/MindPalace-The-Open-Game-Engine 星数(近 4 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 5 --> 12
-    line [6, 7, 11]
+    line [6, 7, 11, 11]
 ```
 
-2026-12-27 6 → 2026-12-30 11（+5）
+2026-12-27 6 → 2026-12-31 11（+5）
 
 
 ---

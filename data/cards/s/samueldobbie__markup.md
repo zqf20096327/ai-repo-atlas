@@ -1,6 +1,6 @@
 # samueldobbie/markup
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 271 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/samueldobbie/markup) · [官网](https://getmarkup.com) · 个人维护
 
 **面向 NLP/ML 工作者的 AI 辅助文本标注工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "samueldobbie/markup 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 270 --> 272
     line [271, 271]
 ```
 
-2026-11-30 271 → 2026-12-29 271（+0）
+2026-12-01 271 → 2026-12-31 271（+0）
 
 
 ---

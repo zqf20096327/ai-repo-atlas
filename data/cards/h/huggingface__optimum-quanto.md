@@ -1,6 +1,6 @@
 # huggingface/optimum-quanto
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,061 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/huggingface/optimum-quanto) · 组织维护
 
 **为 PyTorch/Hugging Face 模型提供量化后端的 Python 库**
 
@@ -11,7 +11,7 @@ Optimum 的 PyTorch 量化后端：支持 int2/int4/int8/float8 权重与 int8/f
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Optimum 的 PyTorch 量化后端：支持 int2/int4/int8/float8 权重与 int8/f
 ```mermaid
 xychart-beta
     title "huggingface/optimum-quanto 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-21", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-21", "2026-12-25", "2026-12-31"]
     y-axis "stars" 1055 --> 1062
     line [1056, 1057, 1056, 1057, 1058, 1059, 1060, 1061, 1061]
 ```
 
-2026-11-30 1,056 → 2026-12-29 1,061（+5）
+2026-12-01 1,056 → 2026-12-31 1,061（+5）
 
 
 ---

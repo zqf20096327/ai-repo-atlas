@@ -1,6 +1,6 @@
 # ray-zrh/whiteboard_ml_notes
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · Python · 推送 2026-02-25 · [GitHub](https://github.com/ray-zrh/whiteboard_ml_notes) · 个人维护 · 中文 README
 
 **机器学习数学推导的学习笔记仓库（33章）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ray-zrh/whiteboard_ml_notes 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

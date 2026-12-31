@@ -1,6 +1,6 @@
 # smshahbaj/crucible
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-08-24 · [GitHub](https://github.com/smshahbaj/crucible) · [官网](https://crucible.smshahbaj.com) · 个人维护
 
 **面向 Claude Code 等的决策压力测试技能插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "smshahbaj/crucible 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-31"]
     y-axis "stars" 14 --> 20
     line [19, 18, 17, 16, 15, 15]
 ```
 
-2026-11-30 19 → 2026-12-29 15（-4）
+2026-12-01 19 → 2026-12-31 15（-4）
 
 
 ---

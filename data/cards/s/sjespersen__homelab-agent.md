@@ -1,6 +1,6 @@
 # sjespersen/homelab-agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · Shell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/sjespersen/homelab-agent) · 个人维护
 
 **把一台二手迷你 PC/GPU 服务器装成自托管 AI agent 与本地模型栈**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sjespersen/homelab-agent 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-31"]
     y-axis "stars" 28 --> 32
     line [29, 30, 31, 31]
 ```
 
-2026-11-30 29 → 2026-12-29 31（+2）
+2026-12-01 29 → 2026-12-31 31（+2）
 
 
 ---

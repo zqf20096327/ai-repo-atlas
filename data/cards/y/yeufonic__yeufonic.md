@@ -1,6 +1,6 @@
 # yeufonic/yeufonic
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 92 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/yeufonic/yeufonic) · [官网](https://yeufonic.com) · 个人维护
 
 **本地运行 YuE2 模型写歌、翻唱并制作 MV 的 Web 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yeufonic/yeufonic 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 83 --> 89
-    line [84, 88, 88]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 83 --> 93
+    line [84, 88, 92]
 ```
 
-2026-12-27 84 → 2026-12-29 88（+4）
+2026-12-27 84 → 2026-12-31 92（+8）
 
 
 ---

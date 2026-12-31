@@ -1,6 +1,6 @@
 # almo/Machine-Learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Kotlin · 推送 2026-08-16 · [GitHub](https://github.com/almo/Machine-Learning) · 个人维护
 
 **Kotlin 机器学习代码片段与用例集合**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "almo/Machine-Learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

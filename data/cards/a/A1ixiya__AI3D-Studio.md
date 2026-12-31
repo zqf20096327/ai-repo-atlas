@@ -1,6 +1,6 @@
 # A1ixiya/AI3D-Studio
 
-⭐ 4 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/A1ixiya/AI3D-Studio) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/A1ixiya/AI3D-Studio) · 个人维护 · 中文 README
 
 **为 DSH 与 Codex 提供参考图拆解、分部分 Blender 程序化建模的插件**
 
@@ -46,12 +46,12 @@ AI3D Studio 是面向 DeepSeek Harness（DSH）与 OpenAI Codex 的 Windows 原�
 ```mermaid
 xychart-beta
     title "A1ixiya/AI3D-Studio 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-23 3 → 2026-12-30 4（+1）
+2026-12-23 3 → 2026-12-31 5（+2）
 
 
 ---

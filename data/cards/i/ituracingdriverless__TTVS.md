@@ -1,6 +1,6 @@
 # ituracingdriverless/TTVS
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 81 · Python · 推送 2026-12-29 · [GitHub](https://github.com/ituracingdriverless/TTVS) · 组织维护
 
 **土耳其交通标志数据集：贡献者标注换访问的共享数据集**
 
@@ -46,12 +46,12 @@ ITU Racing Driverless 团队维护的土耳其交通标志图像与标注数据�
 ```mermaid
 xychart-beta
     title "ituracingdriverless/TTVS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 79 --> 81
-    line [80, 80]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 79 --> 82
+    line [80, 81]
 ```
 
-2026-11-30 80 → 2026-12-29 80（+0）
+2026-12-01 80 → 2026-12-31 81（+1）
 
 
 ---

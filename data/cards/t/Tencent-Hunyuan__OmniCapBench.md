@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/OmniCapBench
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 11 · Python · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/Tencent-Hunyuan/OmniCapBench) · [官网](https://01yzzyu.github.io/OmniCapBench/) · 组织维护 · 中文 README
 
 **音视频细粒度描述评测基准与配套标注/评分工具包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/OmniCapBench 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-31 11（+1）
 
 
 ---

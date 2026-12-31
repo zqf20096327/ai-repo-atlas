@@ -1,6 +1,6 @@
 # aiagenta2z/onekey-gateway
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 53 · Python · 推送 2026-04-10 · [GitHub](https://github.com/aiagenta2z/onekey-gateway) · [官网](https://www.deepnlp.org/doc/onekey_gateway) · 组织维护
 
 **单一访问密钥的商业 Agent API/MCP/Skills 网关与格式转换器**
 
@@ -46,12 +46,12 @@ OneKey Gateway 提供统一网关，让开发者与 AI Agent 以一次认证接�
 ```mermaid
 xychart-beta
     title "aiagenta2z/onekey-gateway 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 51 --> 54
     line [52, 53, 53]
 ```
 
-2026-11-30 52 → 2026-12-29 53（+1）
+2026-12-01 52 → 2026-12-31 53（+1）
 
 
 ---

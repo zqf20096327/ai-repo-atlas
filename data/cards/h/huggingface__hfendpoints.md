@@ -1,6 +1,6 @@
 # huggingface/hfendpoints
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · Rust · 推送 2026-10-27 · [GitHub](https://github.com/huggingface/hfendpoints) · 组织维护
 
 **创建 Hugging Face Inference Endpoints 部署的 SDK**
 
@@ -41,12 +41,12 @@ Hugging Face 官方组织下的 SDK，用于创建 Hugging Face Inference Endpoi
 ```mermaid
 xychart-beta
     title "huggingface/hfendpoints 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

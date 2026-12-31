@@ -1,6 +1,6 @@
 # Lornatang/CycleGAN-PyTorch
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 167 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Lornatang/CycleGAN-PyTorch) · [官网](https://arxiv.org/abs/1703.10593) · 个人维护
 
 **研究者的 CycleGAN 非成对图像翻译 PyTorch 复现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Lornatang/CycleGAN-PyTorch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 166 --> 168
     line [167, 167]
 ```
 
-2026-11-30 167 → 2026-12-29 167（+0）
+2026-12-01 167 → 2026-12-31 167（+0）
 
 
 ---

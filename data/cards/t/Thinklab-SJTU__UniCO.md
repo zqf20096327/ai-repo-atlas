@@ -1,6 +1,6 @@
 # Thinklab-SJTU/UniCO
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 18 · Python · 推送 2026-12-23 · [GitHub](https://github.com/Thinklab-SJTU/UniCO) · 组织维护 · 中文 README
 
 **ICLR 2025 论文实现：将组合优化问题归约为矩阵编码 TSP 统一求解**
 
@@ -46,12 +46,12 @@ UniCO 是 ICLR 2025 论文的官方实现，提供 MatPOENet（强化学习序�
 ```mermaid
 xychart-beta
     title "Thinklab-SJTU/UniCO 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-24 18 → 2026-12-29 18（+0）
+2026-12-24 18 → 2026-12-31 18（+0）
 
 
 ---

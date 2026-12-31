@@ -1,6 +1,6 @@
 # ZombaSY/FSG-Net-pytorch
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 39 · Python · 推送 2026-01-06 · [GitHub](https://github.com/ZombaSY/FSG-Net-pytorch) · 组织维护
 
 **视网膜血管分割网络 FSG-Net 的官方 PyTorch 实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZombaSY/FSG-Net-pytorch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 39（+0）
 
 
 ---

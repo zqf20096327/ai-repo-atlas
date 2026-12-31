@@ -1,6 +1,6 @@
 # MakazhanAlpamys/Kaspi-Analytics-Platform
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/MakazhanAlpamys/Kaspi-Analytics-Platform) · 个人维护
 
 **面向 Kaspi.kz 卖家的电商数据分析平台，含销量预测模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MakazhanAlpamys/Kaspi-Analytics-Platform 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-21", "2026-12-31"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-30 11 → 2026-12-29 13（+2）
+2026-12-01 11 → 2026-12-31 13（+2）
 
 
 ---

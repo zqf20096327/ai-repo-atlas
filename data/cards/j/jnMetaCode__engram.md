@@ -1,6 +1,6 @@
 # jnMetaCode/engram
 
-⭐ 10 · JavaScript · MIT · 推送 2026-09-10 · [GitHub](https://github.com/jnMetaCode/engram) · [官网](https://github.com/jnMetaCode/local-agent-toolkit) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-09-10 · [GitHub](https://github.com/jnMetaCode/engram) · [官网](https://github.com/jnMetaCode/local-agent-toolkit) · 个人维护 · 中文 README
 
 **本地隐私记忆层：索引笔记文件，带引用与时间推理地检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jnMetaCode/engram 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-28", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-28 10 → 2026-12-30 10（+0）
+2026-12-28 10 → 2026-12-31 11（+1）
 
 
 ---

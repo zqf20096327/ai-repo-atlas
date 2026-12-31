@@ -1,6 +1,6 @@
 # Poyu123/CNN-application-on-CRFAR10-picture-distinguish
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 16 · Python · 推送 2026-03-20 · [GitHub](https://github.com/Poyu123/CNN-application-on-CRFAR10-picture-distinguish) · 个人维护 · 中文 README
 
 **TensorFlow/Keras 的 CIFAR-10 图像分类课程项目：训练 CNN 识别 10 类物体**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Poyu123/CNN-application-on-CRFAR10-picture-distinguish 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 15 --> 30
     line [29, 17, 16, 16]
 ```
 
-2026-11-30 29 → 2026-12-29 16（-13）
+2026-12-01 29 → 2026-12-31 16（-13）
 
 
 ---

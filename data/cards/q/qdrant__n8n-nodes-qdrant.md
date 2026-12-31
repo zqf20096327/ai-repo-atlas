@@ -1,6 +1,6 @@
 # qdrant/n8n-nodes-qdrant
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 78 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/qdrant/n8n-nodes-qdrant) · [官网](https://qdrant.tech) · 组织维护
 
 **在 n8n 工作流中操作 Qdrant 向量数据库的官方节点**
 
@@ -11,7 +11,7 @@ Qdrant 官方发布的 n8n 社区节点，用于在工作流中通过 REST API �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Qdrant 官方发布的 n8n 社区节点，用于在工作流中通过 REST API �
 ```mermaid
 xychart-beta
     title "qdrant/n8n-nodes-qdrant 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-11-30 78 → 2026-12-29 78（+0）
+2026-12-01 78 → 2026-12-31 78（+0）
 
 
 ---

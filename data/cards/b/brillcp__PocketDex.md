@@ -1,6 +1,6 @@
 # brillcp/PocketDex
 
-⭐ 134 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/brillcp/PocketDex) · 个人维护
+⭐ 135 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/brillcp/PocketDex) · 个人维护
 
 **SwiftUI 编写的 Pokedex 应用，含规则 AI 对战与本地多人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "brillcp/PocketDex 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-31"]
     y-axis "stars" 133 --> 138
-    line [137, 136, 135, 136, 134, 134]
+    line [137, 136, 135, 136, 134, 135]
 ```
 
-2026-12-01 137 → 2026-12-30 134（-3）
+2026-12-02 137 → 2026-12-31 135（-2）
 
 
 ---

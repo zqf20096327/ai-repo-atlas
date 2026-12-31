@@ -1,6 +1,6 @@
 # vavrines/Kinetic.jl
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 150 · Julia · MIT · 推送 2026-11-07 · [GitHub](https://github.com/vavrines/Kinetic.jl) · [官网](https://xiaotianbai.com/Kinetic.jl/dev) · 个人维护
 
 **Julia 编写的计算流体力学工具箱，融合机器学习建模**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vavrines/Kinetic.jl 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 149 --> 151
     line [150, 150]
 ```
 
-2026-11-30 150 → 2026-12-29 150（+0）
+2026-12-01 150 → 2026-12-31 150（+0）
 
 
 ---

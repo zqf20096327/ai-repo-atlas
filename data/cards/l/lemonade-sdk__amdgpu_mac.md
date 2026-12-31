@@ -1,6 +1,6 @@
 # lemonade-sdk/amdgpu_mac
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · C · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/lemonade-sdk/amdgpu_mac) · 组织维护
 
 **在 Apple Silicon Mac 上运行 Linux amdgpu 驱动，通过雷电外接 AMD GPU**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lemonade-sdk/amdgpu_mac 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-24 11 → 2026-12-29 11（+0）
+2026-12-24 11 → 2026-12-31 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # winhok/agent-os
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 85 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/winhok/agent-os) · 个人维护 · 中文 README
 
 **通过飞书编排 Claude Code 与 Codex 多智能体的自托管系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "winhok/agent-os 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-12", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 84 --> 96
     line [95, 90, 85, 85]
 ```
 
-2026-12-12 95 → 2026-12-29 85（-10）
+2026-12-12 95 → 2026-12-31 85（-10）
 
 
 ---

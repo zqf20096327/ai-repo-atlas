@@ -1,6 +1,6 @@
 # Tverous/pytorch-notebook
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 110 · Dockerfile · 推送 2026-10-17 · [GitHub](https://github.com/Tverous/pytorch-notebook) · 个人维护
 
 **内置 Jupyter、PyTorch 与 CUDA 支持的 Docker 镜像**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Tverous/pytorch-notebook 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 109 --> 111
     line [110, 110]
 ```
 
-2026-11-30 110 → 2026-12-29 110（+0）
+2026-12-01 110 → 2026-12-31 110（+0）
 
 
 ---

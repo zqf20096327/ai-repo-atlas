@@ -1,6 +1,6 @@
 # cp3hxc/daily-100-fund
 
-⭐ 26 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/cp3hxc/daily-100-fund) · [官网](https://cp3hxc.github.io/daily-100-fund/) · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/cp3hxc/daily-100-fund) · [官网](https://cp3hxc.github.io/daily-100-fund/) · 个人维护 · 中文 README
 
 **每天 100 元规则定投基金的 Agent/Skill 与看板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cp3hxc/daily-100-fund 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 1 --> 28
-    line [3, 23, 25, 26, 26]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 1 --> 29
+    line [3, 23, 25, 26, 27]
 ```
 
-2026-12-17 3 → 2026-12-30 26（+23）
+2026-12-17 3 → 2026-12-31 27（+24）
 
 
 ---

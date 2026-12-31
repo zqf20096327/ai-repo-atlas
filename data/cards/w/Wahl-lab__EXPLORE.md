@@ -1,6 +1,6 @@
 # Wahl-lab/EXPLORE
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · 推送 2026-06-05 · [GitHub](https://github.com/Wahl-lab/EXPLORE) · 组织维护
 
 **为神经科学研究者自动分析啮齿类物体识别实验视频的探索行为**
 
@@ -46,12 +46,12 @@ EXPLORE 是针对物体识别/位置测试的啮齿类探索行为自动分析�
 ```mermaid
 xychart-beta
     title "Wahl-lab/EXPLORE 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-29 10（+0）
+2026-12-10 10 → 2026-12-31 10（+0）
 
 
 ---

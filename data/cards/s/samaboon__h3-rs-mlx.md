@@ -42,6 +42,18 @@
 > L9: Built on apiplant/h3-rs (a Rust port of ComfyUI's `comfy/ldm/minimax` and `comfy_extras/nodes_minimax_h3.py`, Apache
 > L106: - **Pure MLX Neural Stages:** Text encoder (`Qwen3-VL 32B NVFP4 + Vision`), `DiT` (`INT8` & `SvdQ4`), `Fun Control
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "samaboon/h3-rs-mlx 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `75e2e8b6f3fa` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L22: while you are away, and a set of quick tools — screenshot OCR, translation, clipboard history, auto click — that st
 > L32: - **Chat and Agent modes** — one conversation page, switched in the left sidebar. *Chat* is a plain conversation;
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CWHISME/UiharuMind 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `4eeae428a64c` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # zeal422/forge-harness
 
-⭐ 4 · TypeScript · 推送 2026-12-29 · [GitHub](https://github.com/zeal422/forge-harness) · 个人维护
+⭐ 4 · TypeScript · 推送 2026-12-30 · [GitHub](https://github.com/zeal422/forge-harness) · 个人维护
 
 **面向开发者的全栈编码任务 LLM agent 框架，自带密钥接入**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zeal422/forge-harness 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-30"]
+    title "zeal422/forge-harness 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-24 3 → 2026-12-30 4（+1）
+2026-12-24 3 → 2026-12-31 4（+1）
 
 
 ---

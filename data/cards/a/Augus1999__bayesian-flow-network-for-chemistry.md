@@ -1,6 +1,6 @@
 # Augus1999/bayesian-flow-network-for-chemistry
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 32 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Augus1999/bayesian-flow-network-for-chemistry) · [官网](https://augus1999.github.io/bayesian-flow-network-for-chemistry/) · 个人维护
 
 **化学任务生成模型 ChemBFN 的 PyTorch 实现**
 
@@ -11,7 +11,7 @@ ChemBFN 是贝叶斯流网络在化学任务上的 PyTorch 实现库，以 PyPI 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ChemBFN 是贝叶斯流网络在化学任务上的 PyTorch 实现库，以 PyPI 
 ```mermaid
 xychart-beta
     title "Augus1999/bayesian-flow-network-for-chemistry 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-30 32 → 2026-12-29 32（+0）
+2026-12-01 32 → 2026-12-31 32（+0）
 
 
 ---

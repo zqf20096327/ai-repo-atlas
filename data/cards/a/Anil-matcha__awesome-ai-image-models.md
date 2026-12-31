@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-ai-image-models
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 97 · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Anil-matcha/awesome-ai-image-models) · 个人维护
 
 **开发者选型的 AI 图像生成模型对比清单：模型、API、价格**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/awesome-ai-image-models 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 93 --> 97
-    line [94, 95, 96, 96]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-19", "2026-12-31"]
+    y-axis "stars" 93 --> 98
+    line [94, 95, 96, 97]
 ```
 
-2026-11-30 94 → 2026-12-29 96（+2）
+2026-12-01 94 → 2026-12-31 97（+3）
 
 
 ---

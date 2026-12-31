@@ -1,6 +1,6 @@
 # linny006/trending-claude-skills
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 140 · Python · 推送 2026-11-02 · [GitHub](https://github.com/linny006/trending-claude-skills) · [官网](https://github.com/linny006?utm_source=github&utm_medium=about&utm_campaign=trending-claude-skills) · 个人维护
 
 **每15分钟自动更新的 Claude 技能与 AI agent 仓库排行榜**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "linny006/trending-claude-skills 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-15", "2026-12-31"]
     y-axis "stars" 137 --> 141
     line [138, 139, 140, 140]
 ```
 
-2026-11-30 138 → 2026-12-29 140（+2）
+2026-12-01 138 → 2026-12-31 140（+2）
 
 
 ---

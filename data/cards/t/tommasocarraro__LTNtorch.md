@@ -1,6 +1,6 @@
 # tommasocarraro/LTNtorch
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 164 · Python · MIT · 推送 2026-10-16 · [GitHub](https://github.com/tommasocarraro/LTNtorch) · [官网](https://tommasocarraro.github.io/LTNtorch/) · 个人维护
 
 **Logic Tensor Networks 的 PyTorch 实现：用逻辑公理指导神经网络训练**
 
@@ -11,7 +11,7 @@ LTNtorch 是逻辑张量网络（LTN）的 PyTorch 实现。LTN 是神经-符号
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ LTNtorch 是逻辑张量网络（LTN）的 PyTorch 实现。LTN 是神经-符号
 ```mermaid
 xychart-beta
     title "tommasocarraro/LTNtorch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 163 --> 165
     line [164, 164]
 ```
 
-2026-11-30 164 → 2026-12-29 164（+0）
+2026-12-01 164 → 2026-12-31 164（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # joeynyc/honeycomb-lab
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Swift · MIT · 推送 2026-11-23 · [GitHub](https://github.com/joeynyc/honeycomb-lab) · 个人维护
 
 **家庭 GPU 集群的 OpenAI 兼容网关与六边形地图控制面板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "joeynyc/honeycomb-lab 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-30 17 → 2026-12-29 18（+1）
+2026-12-01 17 → 2026-12-31 18（+1）
 
 
 ---

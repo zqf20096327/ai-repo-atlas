@@ -1,6 +1,6 @@
 # AI-QL/api-proxy
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 26 · JavaScript · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/AI-QL/api-proxy) · [官网](https://api.aiql.com/) · 组织维护
 
 **API 网关代理：解决地域限制、CORS 与 TLS 校验下的 API 访问**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AI-QL/api-proxy 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

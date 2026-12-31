@@ -1,6 +1,6 @@
 # tyui592/awesome-precipitation-nowcasting
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 200 · 推送 2026-11-25 · [GitHub](https://github.com/tyui592/awesome-precipitation-nowcasting) · 个人维护
 
 **降水临近预报论文与资源策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tyui592/awesome-precipitation-nowcasting 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-31"]
     y-axis "stars" 198 --> 201
     line [199, 200, 200]
 ```
 
-2026-11-30 199 → 2026-12-29 200（+1）
+2026-12-01 199 → 2026-12-31 200（+1）
 
 
 ---

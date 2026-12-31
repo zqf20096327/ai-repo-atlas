@@ -1,6 +1,6 @@
 # mushroomfire/torchnep
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 20 · Python · GPL-3.0 · 推送 2026-10-20 · [GitHub](https://github.com/mushroomfire/torchnep) · [官网](https://mushroomfire.github.io/torchnep/) · 组织维护
 
 **PyTorch 训练 NEP 机器学习原子间势的工具库**
 
@@ -11,7 +11,7 @@ NEP4 神经进化势架构的从零实现，面向原子尺度模拟研究者：
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ NEP4 神经进化势架构的从零实现，面向原子尺度模拟研究者：
 ```mermaid
 xychart-beta
     title "mushroomfire/torchnep 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-22", "2026-12-31"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-30 18 → 2026-12-29 20（+2）
+2026-12-01 18 → 2026-12-31 20（+2）
 
 
 ---

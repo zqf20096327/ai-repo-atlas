@@ -1,6 +1,6 @@
 # 2389-research/dippin-lang
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 35 · Go · 推送 2026-10-29 · [GitHub](https://github.com/2389-research/dippin-lang) · [官网](https://2389.ai/research/products/dippin-lang/) · 组织维护
 
 **编写 AI pipeline 工作流的 DSL 语言与命令行工具链**
 
@@ -47,12 +47,12 @@ Dippin 是一种领域特定语言，用一等语法表达 AI 流水线中的提
 ```mermaid
 xychart-beta
     title "2389-research/dippin-lang 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-31 35（+0）
 
 
 ---

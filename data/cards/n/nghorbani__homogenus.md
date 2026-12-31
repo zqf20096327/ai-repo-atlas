@@ -1,6 +1,6 @@
 # nghorbani/homogenus
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 134 · Python · NOASSERTION · 推送 2026-09-17 · [GitHub](https://github.com/nghorbani/homogenus) · [官网](https://smpl-x.is.tue.mpg.de/) · 组织维护
 
 **基于全身图像与 OpenPose 关键点的人像性别分类器**
 
@@ -11,7 +11,7 @@ CVPR 2019 论文 Expressive Body Capture 的官方推理代码：输入全身人
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ CVPR 2019 论文 Expressive Body Capture 的官方推理代码：输入全身人
 ```mermaid
 xychart-beta
     title "nghorbani/homogenus 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 133 --> 136
     line [135, 134, 134]
 ```
 
-2026-11-30 135 → 2026-12-29 134（-1）
+2026-12-01 135 → 2026-12-31 134（-1）
 
 
 ---

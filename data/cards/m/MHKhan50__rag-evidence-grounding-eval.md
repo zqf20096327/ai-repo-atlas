@@ -1,6 +1,6 @@
 # MHKhan50/rag-evidence-grounding-eval
 
-⭐ 8 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/rag-evidence-grounding-eval) · 个人维护
+⭐ 9 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/MHKhan50/rag-evidence-grounding-eval) · 个人维护
 
 **评测本地小模型 RAG 回答的引用是否真正支持答案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MHKhan50/rag-evidence-grounding-eval 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 5 --> 9
-    line [6, 8, 8]
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 5 --> 10
+    line [6, 8, 9]
 ```
 
-2026-12-26 6 → 2026-12-30 8（+2）
+2026-12-26 6 → 2026-12-31 9（+3）
 
 
 ---

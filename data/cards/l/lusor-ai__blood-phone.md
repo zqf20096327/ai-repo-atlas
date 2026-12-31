@@ -1,6 +1,6 @@
 # lusor-ai/blood-phone
 
-⭐ 155 · Shell · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lusor-ai/blood-phone) · [官网](https://github.com/lusor-ai/blood-phone) · 组织维护
+⭐ 262 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lusor-ai/blood-phone) · [官网](https://github.com/lusor-ai/blood-phone) · 组织维护
 
 **给终端与 MCP 主机提供 Android/iPhone 设备控制的单二进制 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lusor-ai/blood-phone 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 7 --> 168
-    line [20, 34, 155]
+    title "lusor-ai/blood-phone 星数(近 4 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 286
+    line [20, 34, 155, 262]
 ```
 
-2026-12-27 20 → 2026-12-30 155（+135）
+2026-12-27 20 → 2026-12-31 262（+242）
 
 
 ---

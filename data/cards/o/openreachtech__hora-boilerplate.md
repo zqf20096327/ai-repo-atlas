@@ -1,6 +1,6 @@
 # openreachtech/hora-boilerplate
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 64 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/openreachtech/hora-boilerplate) · [官网](https://openreach.tech/#hora) · 组织维护
 
 **以规格驱动的 web 应用样板：用 Claude Code 技能逐特性构建**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openreachtech/hora-boilerplate 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 62 --> 65
     line [63, 64, 64]
 ```
 
-2026-11-30 63 → 2026-12-29 64（+1）
+2026-12-01 63 → 2026-12-31 64（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # lsszz2100/Codex_King
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 52 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lsszz2100/Codex_King) · 个人维护
 
 **面向韩语读者的 Codex CLI 与一人 SaaS 开发教程书**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lsszz2100/Codex_King 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-31"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-12-18 52 → 2026-12-29 52（+0）
+2026-12-18 52 → 2026-12-31 52（+0）
 
 
 ---

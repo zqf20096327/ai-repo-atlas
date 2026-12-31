@@ -1,6 +1,6 @@
 # albertstarfield/project-zephyrine
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 25 · Ada · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/albertstarfield/project-zephyrine) · [官网](http://zephyrinefoundation.com/zephyrine) · 组织维护
 
 **面向无人机与航天器的自适应 GNC 认知框架系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "albertstarfield/project-zephyrine 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-31 25（+0）
 
 
 ---

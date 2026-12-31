@@ -1,6 +1,6 @@
 # vllm-project/vllm-jax
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · 推送 2026-10-19 · [GitHub](https://github.com/vllm-project/vllm-jax) · [官网](https://docs.vllm.ai/projects/tpu) · 组织维护
 
 **vLLM 的 TPU 硬件插件：在 TPU 上运行 JAX 模型服务**
 
@@ -45,12 +45,12 @@ vLLM JAX（原 tpu-inference）是 vLLM 的硬件插件，用于在 TPU 上提�
 ```mermaid
 xychart-beta
     title "vllm-project/vllm-jax 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-27 10 → 2026-12-29 10（+0）
+2026-12-27 10 → 2026-12-31 10（+0）
 
 
 ---

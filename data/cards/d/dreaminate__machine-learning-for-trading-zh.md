@@ -1,6 +1,6 @@
 # dreaminate/machine-learning-for-trading-zh
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 36 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dreaminate/machine-learning-for-trading-zh) · 个人维护 · 中文 README
 
 **ML for Trading 第3版的中文学习版：汉化文档与 Notebook 注释**
 
@@ -11,7 +11,7 @@ Stefan Jansen 所著 Machine Learning for Trading 第三版的中文学习版仓
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Stefan Jansen 所著 Machine Learning for Trading 第三版的中文学习版仓
 ```mermaid
 xychart-beta
     title "dreaminate/machine-learning-for-trading-zh 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-31"]
     y-axis "stars" 32 --> 37
     line [33, 35, 36, 36]
 ```
 
-2026-12-16 33 → 2026-12-29 36（+3）
+2026-12-16 33 → 2026-12-31 36（+3）
 
 
 ---

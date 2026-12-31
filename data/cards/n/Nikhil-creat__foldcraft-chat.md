@@ -1,6 +1,6 @@
 # Nikhil-creat/foldcraft-chat
 
-⭐ 4 · HTML · 推送 2026-11-14 · [GitHub](https://github.com/Nikhil-creat/foldcraft-chat) · [官网](https://foldcraft-chat-backend.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发者提供内置 AI 助手与审核的实时消息平台示例**
 

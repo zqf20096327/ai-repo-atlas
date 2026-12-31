@@ -1,6 +1,6 @@
 # Balaji-R-05/askdocs-ai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 42 · Python · 推送 2026-04-12 · [GitHub](https://github.com/Balaji-R-05/askdocs-ai) · [官网](https://askdocs-ai.streamlit.app) · 个人维护
 
 **基于混合 RAG 的 PDF 问答聊天机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Balaji-R-05/askdocs-ai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 42（+0）
 
 
 ---

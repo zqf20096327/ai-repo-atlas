@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-MCP-JS
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 135 · TypeScript · MIT · 推送 2026-08-21 · [GitHub](https://github.com/MiniMax-AI/MiniMax-MCP-JS) · [官网](https://www.minimax.io/platform) · 组织维护 · 中文 README
 
 **MiniMax 官方 MCP 服务器：图像/视频生成、TTS、语音克隆工具**
 
@@ -11,7 +11,7 @@ MiniMax-AI 官方维护的 Model Context Protocol JavaScript/TypeScript 实现�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ MiniMax-AI 官方维护的 Model Context Protocol JavaScript/TypeScript 实现�
 ```mermaid
 xychart-beta
     title "MiniMax-AI/MiniMax-MCP-JS 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-19", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-19", "2026-12-25", "2026-12-31"]
     y-axis "stars" 131 --> 136
     line [132, 133, 134, 135, 135]
 ```
 
-2026-11-30 132 → 2026-12-29 135（+3）
+2026-12-01 132 → 2026-12-31 135（+3）
 
 
 ---

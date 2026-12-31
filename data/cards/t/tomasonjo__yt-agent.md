@@ -41,6 +41,18 @@
 > L66: 5. Open the folder in Claude Code. Edit `CLAUDE.md` → "The owners' rules" and `lessons/` to your own rules, and fil
 > L71: Python 3.10 or newer, standard library only. Try the state machine on the examples:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tomasonjo/yt-agent 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `91dd7fdb2ba7` · [字段定义](../../DATASET.md)*

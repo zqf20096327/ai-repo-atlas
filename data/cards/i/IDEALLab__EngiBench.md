@@ -1,6 +1,6 @@
 # IDEALLab/EngiBench
 
-⭐ 40 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/IDEALLab/EngiBench) · [官网](https://engibench.ethz.ch/) · 组织维护
+⭐ 40 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/IDEALLab/EngiBench) · [官网](https://engibench.ethz.ch/) · 组织维护
 
 **工程设计优化与机器学习算法的标准评测基准库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IDEALLab/EngiBench 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-25", "2026-12-31"]
     y-axis "stars" 37 --> 41
     line [38, 39, 40, 40]
 ```
 
-2026-12-01 38 → 2026-12-30 40（+2）
+2026-12-02 38 → 2026-12-31 40（+2）
 
 
 ---

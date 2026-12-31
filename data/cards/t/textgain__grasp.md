@@ -1,6 +1,6 @@
 # textgain/grasp
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 80 · Python · BSD-3-Clause · 推送 2026-12-05 · [GitHub](https://github.com/textgain/grasp) · 组织维护
 
 **纯 Python 轻量 AI 工具箱：数据挖掘/NLP/ML/网络分析 300+ 算法**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "textgain/grasp 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 78 --> 81
     line [79, 80, 80]
 ```
 
-2026-11-30 79 → 2026-12-29 80（+1）
+2026-12-01 79 → 2026-12-31 80（+1）
 
 
 ---

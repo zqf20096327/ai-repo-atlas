@@ -1,6 +1,6 @@
 # PDykun/versto
 
-⭐ 8 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/PDykun/versto) · [官网](https://versto.pashka.eu) · 个人维护
+⭐ 8 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/PDykun/versto) · [官网](https://versto.pashka.eu) · 个人维护
 
 **面向 E-Ink 用户的电子书排版、管理与转换桌面套件**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "PDykun/versto 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-26", "2026-12-30"]
+    title "PDykun/versto 星数(近 5 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-26", "2026-12-30", "2026-12-31"]
     y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8]
+    line [5, 6, 7, 8, 8]
 ```
 
-2026-12-21 5 → 2026-12-30 8（+3）
+2026-12-21 5 → 2026-12-31 8（+3）
 
 
 ---

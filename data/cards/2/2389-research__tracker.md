@@ -1,6 +1,6 @@
 # 2389-research/tracker
 
-⭐ 24 · Go · MIT · 推送 2026-11-08 · [GitHub](https://github.com/2389-research/tracker) · [官网](https://2389.ai/research/products/tracker/) · 组织维护
+⭐ 24 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/2389-research/tracker) · [官网](https://2389.ai/research/products/tracker/) · 组织维护
 
 **多智能体 LLM 工作流的管道编排引擎，含 TUI 仪表盘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "2389-research/tracker 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-12-01 24 → 2026-12-30 24（+0）
+2026-12-02 24 → 2026-12-31 24（+0）
 
 
 ---

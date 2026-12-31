@@ -1,6 +1,6 @@
 # awelist/awesome-ai-edge-computing
 
-⭐ 37 · Python · 推送 2026-12-29 · [GitHub](https://github.com/awelist/awesome-ai-edge-computing) · [官网](https://lnktr.net/awesome) · 个人维护
+⭐ 37 · Python · 推送 2026-12-30 · [GitHub](https://github.com/awelist/awesome-ai-edge-computing) · [官网](https://lnktr.net/awesome) · 个人维护
 
 **面向边缘设备运行 AI 模型的资源清单**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "awelist/awesome-ai-edge-computing 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-22", "2026-12-30"]
+    title "awelist/awesome-ai-edge-computing 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-22", "2026-12-30", "2026-12-31"]
     y-axis "stars" 34 --> 38
-    line [35, 36, 37]
+    line [35, 36, 37, 37]
 ```
 
-2026-12-01 35 → 2026-12-30 37（+2）
+2026-12-02 35 → 2026-12-31 37（+2）
 
 
 ---

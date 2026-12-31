@@ -1,6 +1,6 @@
 # sifengshang/ComfyUI_SimpleLoRA
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-03-09 · [GitHub](https://github.com/sifengshang/ComfyUI_SimpleLoRA) · 个人维护
 
 **ComfyUI 自定义节点：单节点配置完成 LoRA 微调**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sifengshang/ComfyUI_SimpleLoRA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

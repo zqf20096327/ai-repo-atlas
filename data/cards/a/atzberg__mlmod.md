@@ -1,6 +1,6 @@
 # atzberg/mlmod
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · C++ · NOASSERTION · 推送 2026-04-07 · [GitHub](https://github.com/atzberg/mlmod) · [官网](https://web.atzberger.org) · 组织维护
 
 **给研究者提供在 LAMMPS 分子动力学中嵌入 ML 模型的仿真包**
 
@@ -11,7 +11,7 @@ MLMOD 是 Python/C++ 机器学习仿真包，将数据驱动模型接入 LAMMPS 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ MLMOD 是 Python/C++ 机器学习仿真包，将数据驱动模型接入 LAMMPS 
 ```mermaid
 xychart-beta
     title "atzberg/mlmod 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

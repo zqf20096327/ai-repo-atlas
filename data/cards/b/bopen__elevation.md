@@ -1,6 +1,6 @@
 # bopen/elevation
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 358 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/bopen/elevation) · [官网](http://elevation.bopen.eu) · 组织维护
 
 **为 GIS/遥感用户下载、缓存并裁剪全球数字高程模型数据**
 
@@ -11,7 +11,7 @@ elevation 是 B-Open 赞助维护的开源命令行工具与 Python 库，提供
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ elevation 是 B-Open 赞助维护的开源命令行工具与 Python 库，提供
 ```mermaid
 xychart-beta
     title "bopen/elevation 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 354 --> 358
-    line [355, 356, 357, 357]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 354 --> 359
+    line [355, 356, 357, 358]
 ```
 
-2026-11-30 355 → 2026-12-29 357（+2）
+2026-12-01 355 → 2026-12-31 358（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # surajkra/Machine-learning-based-classification-of-Schizophrenic-and-Healthy-control-Using-Resting-State-fMRI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · 推送 2026-05-11 · [GitHub](https://github.com/surajkra/Machine-learning-based-classification-of-Schizophrenic-and-Healthy-control-Using-Resting-State-fMRI) · [官网](https://sites.google.com/site/surajkiran1996raman/projects-1/automatic-classification-of-schizophrenic-healthy-controls-using-resting-state-network-fmri) · 个人维护
 
 **本科毕业论文：用机器学习分析静息态fMRI自动分类精神分裂症**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "surajkra/Machine-learning-based-classification-of-Schizophrenic-and-Healthy-control-Using-Resting-State-fMRI 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

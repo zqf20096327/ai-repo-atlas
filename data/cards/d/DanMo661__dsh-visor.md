@@ -42,6 +42,18 @@
 > L7: 给 DeepSeek Harness 装上一块趁手的实时仪表盘，并把 ZCode 那套可复用多智能体工作流完整搬进来——零第三方依赖、明暗主题原生跟随、装完即用。
 > L159: - 在 DeepSeek Harness `0.2.2-rc.5 ~ 0.3.0-rc.2`（Windows Desktop）上实测通过，零第三方运行时依赖，纯本地运行、无遥测。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DanMo661/dsh-visor 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-30 12 → 2026-12-31 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f41e0d712e98` · [字段定义](../../DATASET.md)*

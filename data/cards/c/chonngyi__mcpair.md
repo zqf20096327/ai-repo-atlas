@@ -41,6 +41,18 @@
 > L63: Keeping these four verdicts separate gives an unambiguous rule before running production histories: retain conformi
 > L69: The archived LLM input-generation and review experiments used `gpt-6.1-sol` (high reasoning effort) in Codex CLI. R
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chonngyi/mcpair 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `0a546e0899e3` · [字段定义](../../DATASET.md)*

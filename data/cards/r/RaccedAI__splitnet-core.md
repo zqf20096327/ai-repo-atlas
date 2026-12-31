@@ -1,6 +1,6 @@
 # RaccedAI/splitnet-core
 
-⭐ 3 · Go · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/RaccedAI/splitnet-core) · [官网](https://splitnet.org/) · 个人维护
+⭐ 3 · Go · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/RaccedAI/splitnet-core) · [官网](https://splitnet.org/) · 个人维护
 
 **让普通电脑分担切片，共同运行单机放不下的大模型**
 
@@ -40,6 +40,18 @@
 > L11: splitnet runs one language model across public community network or computers
 > L76: The **server** turns your prompt into tokens and asks the **bridge** to
 > L78: runs its slice on a GPU. In this example, the model spans three machines:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RaccedAI/splitnet-core 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

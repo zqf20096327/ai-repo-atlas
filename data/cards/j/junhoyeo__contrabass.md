@@ -1,6 +1,6 @@
 # junhoyeo/contrabass
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 233 · Go · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/junhoyeo/contrabass) · [官网](https://contrabass.dev) · 个人维护 · 中文 README
 
 **面向 AI 编程 agent 的项目级任务编排器（TUI/Web）**
 
@@ -11,7 +11,7 @@ Go + Charm 栈实现的终端优先编排器，是 OpenAI Symphony 的重实现�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Go + Charm 栈实现的终端优先编排器，是 OpenAI Symphony 的重实现�
 ```mermaid
 xychart-beta
     title "junhoyeo/contrabass 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 231 --> 234
     line [232, 233, 233]
 ```
 
-2026-11-30 232 → 2026-12-29 233（+1）
+2026-12-01 232 → 2026-12-31 233（+1）
 
 
 ---

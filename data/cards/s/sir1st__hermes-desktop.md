@@ -1,6 +1,6 @@
 # sir1st/hermes-desktop
 
-⭐ 73 · JavaScript · 推送 2026-06-01 · [GitHub](https://github.com/sir1st/hermes-desktop) · [官网](https://github.com/EKKOLearnAI/hermes-web-ui) · 个人维护 · 中文 README
+⭐ 72 · JavaScript · 推送 2026-06-01 · [GitHub](https://github.com/sir1st/hermes-desktop) · [官网](https://github.com/EKKOLearnAI/hermes-web-ui) · 个人维护 · 中文 README
 
 **Hermes Agent 的跨平台一体化桌面打包应用**
 
@@ -46,12 +46,12 @@ Electron 打包壳：将独立 Python 运行时、hermes-agent（Nous Research �
 ```mermaid
 xychart-beta
     title "sir1st/hermes-desktop 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 72 --> 74
-    line [73, 73]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 71 --> 74
+    line [73, 72]
 ```
 
-2026-12-01 73 → 2026-12-30 73（+0）
+2026-12-02 73 → 2026-12-31 72（-1）
 
 
 ---

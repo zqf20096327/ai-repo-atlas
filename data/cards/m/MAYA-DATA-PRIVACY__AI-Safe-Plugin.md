@@ -1,6 +1,6 @@
 # MAYA-DATA-PRIVACY/AI-Safe-Plugin
 
-⭐ 35 · JavaScript · MIT · 推送 2026-10-03 · [GitHub](https://github.com/MAYA-DATA-PRIVACY/AI-Safe-Plugin) · 组织维护
+⭐ 35 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/MAYA-DATA-PRIVACY/AI-Safe-Plugin) · 组织维护
 
 **浏览器插件：在 AI 聊天界面实时检测并遮蔽个人敏感信息**
 
@@ -45,12 +45,12 @@ Chrome 扩展加本地服务器组合，在用户向 AI 聊天网站提交文本
 ```mermaid
 xychart-beta
     title "MAYA-DATA-PRIVACY/AI-Safe-Plugin 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-12-01 35 → 2026-12-30 35（+0）
+2026-12-02 35 → 2026-12-31 35（+0）
 
 
 ---

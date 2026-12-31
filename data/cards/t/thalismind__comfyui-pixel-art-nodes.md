@@ -1,6 +1,6 @@
 # thalismind/comfyui-pixel-art-nodes
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/thalismind/comfyui-pixel-art-nodes) · [官网](https://huggingface.co/ThalisAI/solstice-80m-pixel-art) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/thalismind/comfyui-pixel-art-nodes) · [官网](https://huggingface.co/ThalisAI/solstice-80m-pixel-art) · 个人维护
 
 **ComfyUI 节点包：用 Solstice 模型生成 32×32 像素画精灵**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "thalismind/comfyui-pixel-art-nodes 星数(近 7 点)"
-    x-axis ["2026-12-16", "2026-12-19", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 1 --> 32
-    line [3, 4, 12, 23, 25, 26, 30]
+    title "thalismind/comfyui-pixel-art-nodes 星数(近 8 点)"
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 1 --> 33
+    line [3, 4, 12, 23, 25, 26, 30, 31]
 ```
 
-2026-12-16 3 → 2026-12-30 30（+27）
+2026-12-16 3 → 2026-12-31 31（+28）
 
 
 ---

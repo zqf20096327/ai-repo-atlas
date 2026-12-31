@@ -1,6 +1,6 @@
 # camail-official/discretax
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 39 · Python · MIT · 推送 2026-03-09 · [GitHub](https://github.com/camail-official/discretax) · [官网](https://www.camail.org/discretax) · 组织维护
 
 **面向 JAX 用户的轻量级状态空间模型实现集合**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "camail-official/discretax 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 37 --> 40
     line [38, 39, 39]
 ```
 
-2026-11-30 38 → 2026-12-29 39（+1）
+2026-12-01 38 → 2026-12-31 39（+1）
 
 
 ---

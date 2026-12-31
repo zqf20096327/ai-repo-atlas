@@ -1,6 +1,6 @@
 # picteus/picteus
 
-⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/picteus/picteus) · [官网](https://www.picteus.com) · 组织维护
+⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/picteus/picteus) · [官网](https://www.picteus.com) · 组织维护
 
 **面向创作者的本地优先 AI 图像资产编目与编排框架**
 
@@ -47,12 +47,12 @@ Picteus 是一个本地优先的桌面与服务器平台，用于对 AI 生成�
 ```mermaid
 xychart-beta
     title "picteus/picteus 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-01 22 → 2026-12-30 22（+0）
+2026-12-02 22 → 2026-12-31 22（+0）
 
 
 ---

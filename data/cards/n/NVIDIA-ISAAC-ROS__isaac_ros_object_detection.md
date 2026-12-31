@@ -1,6 +1,6 @@
 # NVIDIA-ISAAC-ROS/isaac_ros_object_detection
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 208 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_object_detection) · [官网](https://developer.nvidia.com/isaac-ros-gems) · 组织维护
 
 **面向机器人开发者的 GPU 加速 ROS 2 目标检测包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NVIDIA-ISAAC-ROS/isaac_ros_object_detection 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
     y-axis "stars" 206 --> 209
     line [207, 208, 208]
 ```
 
-2026-11-30 207 → 2026-12-29 208（+1）
+2026-12-01 207 → 2026-12-31 208（+1）
 
 
 ---

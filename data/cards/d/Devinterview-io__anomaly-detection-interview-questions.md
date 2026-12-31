@@ -1,6 +1,6 @@
 # Devinterview-io/anomaly-detection-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/anomaly-detection-interview-questions) · 组织维护
 
 **机器学习求职者备考异常检测面试题库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Devinterview-io/anomaly-detection-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

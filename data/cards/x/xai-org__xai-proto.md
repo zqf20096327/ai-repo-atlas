@@ -1,6 +1,6 @@
 # xai-org/xai-proto
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 162 · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/xai-org/xai-proto) · 组织维护
 
 **xAI gRPC API 的公开 protobuf 定义，用于生成客户端 SDK**
 
@@ -11,7 +11,7 @@ xAI 官方发布的 gRPC API Protocol Buffer 定义文件，描述服务接口�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ xAI 官方发布的 gRPC API Protocol Buffer 定义文件，描述服务接口�
 ```mermaid
 xychart-beta
     title "xai-org/xai-proto 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 157 --> 162
-    line [158, 160, 161, 161]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-15", "2026-12-31"]
+    y-axis "stars" 157 --> 163
+    line [158, 160, 161, 162]
 ```
 
-2026-11-30 158 → 2026-12-29 161（+3）
+2026-12-01 158 → 2026-12-31 162（+4）
 
 
 ---

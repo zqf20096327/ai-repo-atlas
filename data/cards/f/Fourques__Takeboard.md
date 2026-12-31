@@ -1,6 +1,6 @@
 # Fourques/Takeboard
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Fourques/Takeboard) · [官网](https://fourques.github.io/Takeboard/) · 个人维护 · 中文 README
 
 **基于 ComfyUI 的开源 AI 图片/视频创作画布桌面应用**
 
@@ -11,7 +11,7 @@ TakeBoard 是连接本机或远程 ComfyUI 的桌面端创作画布：用户在�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ TakeBoard 是连接本机或远程 ComfyUI 的桌面端创作画布：用户在�
 ```mermaid
 xychart-beta
     title "Fourques/Takeboard 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 22（+1）
 
 
 ---

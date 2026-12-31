@@ -1,6 +1,6 @@
 # rybakov-ks/ParticleAnalyzer
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 40 · Python · GPL-3.0 · 推送 2026-01-25 · [GitHub](https://github.com/rybakov-ks/ParticleAnalyzer) · [官网](https://particleanalyzer.ru) · 个人维护 · 中文 README
 
 **电镜图像中纳米颗粒的自动分割与尺寸分析工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rybakov-ks/ParticleAnalyzer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 38 --> 41
     line [39, 40, 40]
 ```
 
-2026-11-30 39 → 2026-12-29 40（+1）
+2026-12-01 39 → 2026-12-31 40（+1）
 
 
 ---

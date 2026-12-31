@@ -1,6 +1,6 @@
 # jasonmanesis/Satellite-Imagery-Datasets-Containing-Ships
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 615 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jasonmanesis/Satellite-Imagery-Datasets-Containing-Ships) · 个人维护
 
 **面向船舶检测与分割任务的卫星影像数据集清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jasonmanesis/Satellite-Imagery-Datasets-Containing-Ships 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 612 --> 614
-    line [613, 613]
+    x-axis ["2026-12-27", "2026-12-31"]
+    y-axis "stars" 612 --> 616
+    line [613, 615]
 ```
 
-2026-12-27 613 → 2026-12-29 613（+0）
+2026-12-27 613 → 2026-12-31 615（+2）
 
 
 ---

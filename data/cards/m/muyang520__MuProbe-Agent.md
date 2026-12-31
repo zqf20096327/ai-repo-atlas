@@ -1,6 +1,6 @@
 # muyang520/MuProbe-Agent
 
-⭐ 280 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/muyang520/MuProbe-Agent) · [官网](https://muprobe.com) · 个人维护 · 中文 README
+⭐ 305 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/muyang520/MuProbe-Agent) · [官网](https://muprobe.com) · 个人维护 · 中文 README
 
 **跨平台移动端安全研究与协议分析桌面工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "muyang520/MuProbe-Agent 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 307
-    line [9, 164, 208, 233, 280]
+    title "muyang520/MuProbe-Agent 星数(近 6 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 334
+    line [9, 164, 208, 233, 280, 305]
 ```
 
-2026-12-25 9 → 2026-12-30 280（+271）
+2026-12-25 9 → 2026-12-31 305（+296）
 
 
 ---

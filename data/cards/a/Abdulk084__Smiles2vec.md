@@ -1,6 +1,6 @@
 # Abdulk084/Smiles2vec
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 34 · Jupyter Notebook · MIT · 推送 2026-10-20 · [GitHub](https://github.com/Abdulk084/Smiles2vec) · 个人维护
 
 **smiles2vec 论文的概念验证实现：从 SMILES 预测毒性**
 
@@ -11,7 +11,7 @@ smiles2vec 论文（arXiv:1712.02034）的概念验证实现：直接从分子 S
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ smiles2vec 论文（arXiv:1712.02034）的概念验证实现：直接从分子 S
 ```mermaid
 xychart-beta
     title "Abdulk084/Smiles2vec 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-31 34（+0）
 
 
 ---

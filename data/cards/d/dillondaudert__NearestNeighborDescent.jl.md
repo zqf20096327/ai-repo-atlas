@@ -1,6 +1,6 @@
 # dillondaudert/NearestNeighborDescent.jl
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 50 · Julia · MIT · 推送 2026-09-19 · [GitHub](https://github.com/dillondaudert/NearestNeighborDescent.jl) · 个人维护
 
 **Julia 实现的近似 kNN 图构建与搜索库**
 
@@ -11,7 +11,7 @@ Nearest Neighbor Descent（NNDescent）算法的 Julia 实现包，提供近似 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Nearest Neighbor Descent（NNDescent）算法的 Julia 实现包，提供近似 
 ```mermaid
 xychart-beta
     title "dillondaudert/NearestNeighborDescent.jl 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-30 50 → 2026-12-29 50（+0）
+2026-12-01 50 → 2026-12-31 50（+0）
 
 
 ---

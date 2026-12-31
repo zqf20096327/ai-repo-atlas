@@ -1,6 +1,6 @@
 # gustavomoers/CollisionAvoidance-Carla-DRL-MPC
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/gustavomoers/CollisionAvoidance-Carla-DRL-MPC) · 个人维护
 
 **自动驾驶避障系统：DRL 路径规划 + MPC 控制在 CARLA 中运行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gustavomoers/CollisionAvoidance-Carla-DRL-MPC 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 65 --> 67
     line [66, 66]
 ```
 
-2026-11-30 66 → 2026-12-29 66（+0）
+2026-12-01 66 → 2026-12-31 66（+0）
 
 
 ---

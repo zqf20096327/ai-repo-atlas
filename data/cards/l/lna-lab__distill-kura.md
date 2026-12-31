@@ -1,6 +1,6 @@
 # lna-lab/distill-kura
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 57 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/lna-lab/distill-kura) · 组织维护
 
 **给 agent 开发者：带证据门控的蒸馏式长期记忆系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lna-lab/distill-kura 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 54 --> 57
-    line [55, 56, 56]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 54 --> 58
+    line [55, 56, 57]
 ```
 
-2026-11-30 55 → 2026-12-29 56（+1）
+2026-12-01 55 → 2026-12-31 57（+2）
 
 
 ---

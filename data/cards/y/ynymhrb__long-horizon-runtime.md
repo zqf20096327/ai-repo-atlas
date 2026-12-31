@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ynymhrb/long-horizon-runtime 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-30"]
-    y-axis "stars" 28 --> 53
-    line [30, 39, 51, 51]
+    title "ynymhrb/long-horizon-runtime 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
+    y-axis "stars" 38 --> 52
+    line [39, 51, 51]
 ```
 
-2026-12-01 30 → 2026-12-30 51（+21）
+2026-12-02 39 → 2026-12-31 51（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # asahala/BabyLemmatizer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Python · 推送 2026-08-13 · [GitHub](https://github.com/asahala/BabyLemmatizer) · 个人维护
 
 **面向楔形文字等古语言的神经词形还原与词性标注工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "asahala/BabyLemmatizer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

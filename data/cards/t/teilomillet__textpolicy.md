@@ -1,6 +1,6 @@
 # teilomillet/textpolicy
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-02-15 · [GitHub](https://github.com/teilomillet/textpolicy) · 个人维护
 
 **Apple Silicon 上基于 MLX 的文本生成强化学习工具包**
 
@@ -11,7 +11,7 @@ TextPolicy 是面向 Apple Silicon MLX 框架的文本生成强化学习工具�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ TextPolicy 是面向 Apple Silicon MLX 框架的文本生成强化学习工具�
 ```mermaid
 xychart-beta
     title "teilomillet/textpolicy 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 15（+1）
+2026-12-01 14 → 2026-12-31 15（+1）
 
 
 ---

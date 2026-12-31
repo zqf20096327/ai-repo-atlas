@@ -1,6 +1,6 @@
 # nikitavovch/claude-gym-coach
 
-⭐ 13 · JavaScript · MIT · 推送 2026-09-23 · [GitHub](https://github.com/nikitavovch/claude-gym-coach) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-09-23 · [GitHub](https://github.com/nikitavovch/claude-gym-coach) · 个人维护
 
 **Claude Code 力量训练教练插件：排计划、记录与复盘**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nikitavovch/claude-gym-coach 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-12-09", "2026-12-13", "2026-12-16", "2026-12-30"]
-    y-axis "stars" 4 --> 14
-    line [5, 10, 12, 13, 13]
+    x-axis ["2026-10-29", "2026-12-09", "2026-12-13", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 4 --> 15
+    line [5, 10, 12, 13, 14]
 ```
 
-2026-10-28 5 → 2026-12-30 13（+8）
+2026-10-29 5 → 2026-12-31 14（+9）
 
 
 ---

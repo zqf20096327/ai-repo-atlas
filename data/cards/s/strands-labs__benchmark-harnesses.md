@@ -1,6 +1,6 @@
 # strands-labs/benchmark-harnesses
 
-⭐ 76 · Python · Apache-2.0 · 推送 2026-09-21 · [GitHub](https://github.com/strands-labs/benchmark-harnesses) · [官网](https://strandsagents.com) · 组织维护
+⭐ 75 · Python · Apache-2.0 · 推送 2026-09-21 · [GitHub](https://github.com/strands-labs/benchmark-harnesses) · [官网](https://strandsagents.com) · 组织维护
 
 **基于 Strands 的 agentic 基准测试 agent 与 harness 集合**
 
@@ -46,12 +46,12 @@ strands-labs 维护的 uv workspace 仓库，收录面向 agentic 基准的 agen
 ```mermaid
 xychart-beta
     title "strands-labs/benchmark-harnesses 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-31"]
     y-axis "stars" 70 --> 77
-    line [72, 71, 72, 74, 76, 76]
+    line [72, 71, 72, 74, 76, 75]
 ```
 
-2026-12-01 72 → 2026-12-30 76（+4）
+2026-12-02 72 → 2026-12-31 75（+3）
 
 
 ---

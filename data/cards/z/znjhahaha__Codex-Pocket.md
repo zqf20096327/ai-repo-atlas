@@ -1,6 +1,6 @@
 # znjhahaha/Codex-Pocket
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 17 · Kotlin · MIT · 推送 2026-12-16 · [GitHub](https://github.com/znjhahaha/Codex-Pocket) · [官网](https://codex-pocket.pages.dev) · 个人维护 · 中文 README
 
 **用 Android 手机远程查看进度、审 Diff 并审批 Codex 任务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "znjhahaha/Codex-Pocket 星数(近 4 点)"
-    x-axis ["2026-12-20", "2026-12-22", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-22", "2026-12-24", "2026-12-31"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-12-20 15 → 2026-12-29 17（+2）
+2026-12-20 15 → 2026-12-31 17（+2）
 
 
 ---

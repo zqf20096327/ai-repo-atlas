@@ -1,6 +1,6 @@
 # picoaide/picoaide
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 46 · Go · MIT · 推送 2026-07-28 · [GitHub](https://github.com/picoaide/picoaide) · [官网](https://www.picoaide.com) · 组织维护 · 中文 README
 
 **私有化部署的企业 AI 代理管理平台：沙箱隔离、统一认证**
 
@@ -11,7 +11,7 @@ Go + Gin 实现的私有化 AI 代理管理平台，通过 overlayfs + network n
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Go + Gin 实现的私有化 AI 代理管理平台，通过 overlayfs + network n
 ```mermaid
 xychart-beta
     title "picoaide/picoaide 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 45 --> 48
     line [47, 46, 46]
 ```
 
-2026-11-30 47 → 2026-12-29 46（-1）
+2026-12-01 47 → 2026-12-31 46（-1）
 
 
 ---

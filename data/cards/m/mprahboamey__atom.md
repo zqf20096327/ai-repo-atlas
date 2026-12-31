@@ -1,6 +1,6 @@
 # mprahboamey/atom
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-08-15 · [GitHub](https://github.com/mprahboamey/atom) · 个人维护
 
 **用光学干涉精确计算 Transformer attention 分数的软件/系统基础**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mprahboamey/atom 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 55 --> 58
     line [57, 56, 56]
 ```
 
-2026-11-30 57 → 2026-12-29 56（-1）
+2026-12-01 57 → 2026-12-31 56（-1）
 
 
 ---

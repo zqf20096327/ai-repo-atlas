@@ -1,6 +1,6 @@
 # niieani/gpt-tokenizer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 864 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/niieani/gpt-tokenizer) · [官网](https://gpt-tokenizer.dev) · 个人维护
 
 **TypeScript 实现的 OpenAI GPT 模型 BPE 分词器库**
 
@@ -11,7 +11,7 @@ gpt-tokenizer 是用 TypeScript 编写的字节对编码（BPE）分词/解码�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ gpt-tokenizer 是用 TypeScript 编写的字节对编码（BPE）分词/解码�
 ```mermaid
 xychart-beta
     title "niieani/gpt-tokenizer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 860 --> 863
-    line [861, 862, 862]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 860 --> 865
+    line [861, 862, 864]
 ```
 
-2026-11-30 861 → 2026-12-29 862（+1）
+2026-12-01 861 → 2026-12-31 864（+3）
 
 
 ---

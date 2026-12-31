@@ -1,6 +1,6 @@
 # BloumeSAS/bloume-studio-app
 
-⭐ 11 · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/BloumeSAS/bloume-studio-app) · [官网](https://studio.bloume.fr) · 组织维护
+⭐ 10 · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/BloumeSAS/bloume-studio-app) · [官网](https://studio.bloume.fr) · 组织维护
 
 **面向创作者的 AI 视频制作桌面应用：从想法到发布**
 
@@ -45,13 +45,13 @@ Bloume Studio 是 Bloume SAS 出品的桌面应用，面向创作者、无脸频
 
 ```mermaid
 xychart-beta
-    title "BloumeSAS/bloume-studio-app 星数(近 7 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-26", "2026-12-28", "2026-12-30"]
+    title "BloumeSAS/bloume-studio-app 星数(近 8 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 6 --> 16
-    line [7, 13, 15, 14, 13, 12, 11]
+    line [7, 13, 15, 14, 13, 12, 11, 10]
 ```
 
-2026-12-16 7 → 2026-12-30 11（+4）
+2026-12-16 7 → 2026-12-31 10（+3）
 
 
 ---

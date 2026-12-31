@@ -1,6 +1,6 @@
 # udayj/visiongrep
 
-⭐ 21 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/udayj/visiongrep) · 个人维护
+⭐ 24 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/udayj/visiongrep) · 个人维护
 
 **给编码 Agent 用的本地 CLIP 语义图片搜索 CLI**
 
@@ -40,6 +40,18 @@ Rust 编写的单二进制命令行工具，用 CLIP 模型按内容搜图片：
 > L3: visiongrep searches a folder of images by what is in them. You describe what you want, show it
 > L10: It is written mainly for coding agents such as Claude Code and Codex, though it works just as
 > L20: The CLIP models run on your machine. They are downloaded once, about 375 MB, and after that
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "udayj/visiongrep 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 20 --> 25
+    line [21, 24]
+```
+
+2026-12-30 21 → 2026-12-31 24（+3）
 
 
 ---

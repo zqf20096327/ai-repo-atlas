@@ -1,6 +1,6 @@
 # kessler/gemma-gem
 
-⭐ 975 · TypeScript · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/kessler/gemma-gem) · 个人维护
+⭐ 974 · TypeScript · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/kessler/gemma-gem) · 个人维护
 
 **浏览器内本地运行 Gemma 4 的 Chrome AI 助手扩展**
 
@@ -45,12 +45,12 @@ Chrome 扩展，通过 WebGPU 在设备端运行 Google Gemma 4（E2B/E4B，ONNX
 ```mermaid
 xychart-beta
     title "kessler/gemma-gem 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-20", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-20", "2026-12-30", "2026-12-31"]
     y-axis "stars" 973 --> 978
-    line [975, 974, 975, 976, 977, 976, 975]
+    line [974, 975, 976, 977, 976, 975, 974]
 ```
 
-2026-12-01 975 → 2026-12-30 975（+0）
+2026-12-02 974 → 2026-12-31 974（+0）
 
 
 ---

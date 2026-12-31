@@ -1,6 +1,6 @@
 # Solarity-AI/mimir-offline-ai-android
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Solarity-AI/mimir-offline-ai-android) · [官网](https://solarity-ai.github.io/mimir-offline-ai-android/) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Solarity-AI/mimir-offline-ai-android) · [官网](https://solarity-ai.github.io/mimir-offline-ai-android/) · 组织维护
 
 **在 Android 手机上离线运行本地大模型的聊天应用**
 
@@ -39,6 +39,18 @@ PocketPal AI 的加固分支，在 Android 手机上离线运行 GGUF 格式本�
 
 > L7: A hardened fork of PocketPal AI by Asghar Ghorbani: offline LLM chat on your Android phone, tuned to fall back inste
 > L29: |Capability broker: picks GPU, NPU or CPU and falls back on failure|MVP, in progress|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Solarity-AI/mimir-offline-ai-android 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

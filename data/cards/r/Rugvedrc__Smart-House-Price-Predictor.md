@@ -1,6 +1,6 @@
 # Rugvedrc/Smart-House-Price-Predictor
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · HTML · 推送 2026-12-03 · [GitHub](https://github.com/Rugvedrc/Smart-House-Price-Predictor) · [官网](https://smart-house-price-predictor.onrender.com/) · 个人维护
 
 **印度房价预测 Web 应用：XGBoost 预测并用 SHAP 解释**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rugvedrc/Smart-House-Price-Predictor 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-04", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-04 16 → 2026-12-29 16（+0）
+2026-12-04 16 → 2026-12-31 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # shurutech/mql
 
-⭐ 213 · Python · MIT · 推送 2026-02-25 · [GitHub](https://github.com/shurutech/mql) · [官网](https://shurutech.com/mql-sql-from-natural-language-with-85-accuracy/) · 组织维护
+⭐ 212 · Python · MIT · 推送 2026-02-25 · [GitHub](https://github.com/shurutech/mql) · [官网](https://shurutech.com/mql-sql-from-natural-language-with-85-accuracy/) · 组织维护
 
 **自然语言转 SQL 查询工具，面向不会写 SQL 的用户**
 
@@ -44,13 +44,13 @@ MQL (My Query Language) 将自然语言查询转换为可执行的 SQL 语句，
 
 ```mermaid
 xychart-beta
-    title "shurutech/mql 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 212 --> 216
-    line [215, 214, 213, 213]
+    title "shurutech/mql 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 211 --> 215
+    line [214, 213, 212]
 ```
 
-2026-12-01 215 → 2026-12-30 213（-2）
+2026-12-02 214 → 2026-12-31 212（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # weaviate/weaviate-podcast-MCP
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 58 · Python · 推送 2026-05-25 · [GitHub](https://github.com/weaviate/weaviate-podcast-MCP) · 组织维护
 
 **Weaviate 播客的 MCP 服务器：向 MCP 客户端提供节目内容**
 
@@ -42,12 +42,12 @@ Weaviate 官方为其播客节目构建的 MCP 服务器项目，使 MCP 客户�
 ```mermaid
 xychart-beta
     title "weaviate/weaviate-podcast-MCP 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-30 58 → 2026-12-29 58（+0）
+2026-12-01 58 → 2026-12-31 58（+0）
 
 
 ---

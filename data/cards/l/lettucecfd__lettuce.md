@@ -1,6 +1,6 @@
 # lettucecfd/lettuce
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 301 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/lettucecfd/lettuce) · 组织维护
 
 **基于 PyTorch 与格子玻尔兹曼方法的 CFD 仿真框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lettucecfd/lettuce 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 297 --> 300
-    line [298, 299, 299]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 297 --> 302
+    line [298, 299, 301]
 ```
 
-2026-11-30 298 → 2026-12-29 299（+1）
+2026-12-01 298 → 2026-12-31 301（+3）
 
 
 ---

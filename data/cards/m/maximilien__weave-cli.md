@@ -1,6 +1,6 @@
 # maximilien/weave-cli
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 35 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/maximilien/weave-cli) · [官网](https://github.com/maximilien/weave-cli) · 个人维护
 
 **统一管理 11 种向量数据库集合与文档的 Go CLI，含 AI Agent 模式**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "maximilien/weave-cli 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-31 35（+0）
 
 
 ---

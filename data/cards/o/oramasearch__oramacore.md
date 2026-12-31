@@ -1,6 +1,6 @@
 # oramasearch/oramacore
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 267 · Rust · AGPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/oramasearch/oramacore) · [官网](https://docs.orama.com/docs/cloud) · 组织维护
 
 **自建答案引擎与搜索的 AI 运行时：全文检索+向量库+LLM 接口**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "oramasearch/oramacore 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-14", "2026-12-31"]
     y-axis "stars" 266 --> 269
     line [267, 268, 267, 267]
 ```
 
-2026-11-30 267 → 2026-12-29 267（+0）
+2026-12-01 267 → 2026-12-31 267（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # elixir-ai-tools/pyex
 
-⭐ 25 · Elixir · MIT · 推送 2026-07-07 · [GitHub](https://github.com/elixir-ai-tools/pyex) · [官网](https://pyex.dev) · 组织维护
+⭐ 26 · Elixir · MIT · 推送 2026-07-07 · [GitHub](https://github.com/elixir-ai-tools/pyex) · [官网](https://pyex.dev) · 组织维护
 
 **给 agent 开发者的 Elixir 版 Python 解释器：沙箱化执行 LLM 生成的代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "elixir-ai-tools/pyex 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-12-01 25 → 2026-12-30 25（+0）
+2026-12-02 25 → 2026-12-31 26（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mlr-org/mlr3fairness
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · HTML · LGPL-3.0 · 推送 2026-04-24 · [GitHub](https://github.com/mlr-org/mlr3fairness) · [官网](https://mlr3fairness.mlr-org.com) · 组织维护
 
 **mlr3 的机器学习公平性扩展：审计、可视化与去偏**
 
@@ -11,7 +11,7 @@ R 语言 mlr3 生态的公平性扩展包，面向使用 mlr3 的机器学习从
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ R 语言 mlr3 生态的公平性扩展包，面向使用 mlr3 的机器学习从
 ```mermaid
 xychart-beta
     title "mlr-org/mlr3fairness 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

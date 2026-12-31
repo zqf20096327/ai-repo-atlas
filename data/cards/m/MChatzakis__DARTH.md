@@ -1,6 +1,6 @@
 # MChatzakis/DARTH
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 33 · C++ · MIT · 推送 2026-11-16 · [GitHub](https://github.com/MChatzakis/DARTH) · [官网](https://mchatzakis.github.io/declarative-recall/) · 个人维护
 
 **向量检索研究代码：声明式召回目标下的学习型提前终止**
 
@@ -11,7 +11,7 @@ SIGMOD 2026 论文 DARTH 及扩展版 DARTH+ 的研究代码：在近似最近�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ SIGMOD 2026 论文 DARTH 及扩展版 DARTH+ 的研究代码：在近似最近�
 ```mermaid
 xychart-beta
     title "MChatzakis/DARTH 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-11-30 32 → 2026-12-29 32（+0）
+2026-12-01 32 → 2026-12-31 33（+1）
 
 
 ---

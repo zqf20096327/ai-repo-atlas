@@ -45,12 +45,12 @@ Russell 和 Norvig 所著《Artificial Intelligence: A Modern Approach》一书�
 ```mermaid
 xychart-beta
     title "aimacode/aima-julia 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 128 --> 130
     line [129, 129]
 ```
 
-2026-12-01 129 → 2026-12-30 129（+0）
+2026-12-02 129 → 2026-12-31 129（+0）
 
 
 ---

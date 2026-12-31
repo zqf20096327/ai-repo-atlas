@@ -1,6 +1,6 @@
 # frankxai/agentic-creator-os
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/frankxai/agentic-creator-os) · [官网](https://frankx.ai/products/agentic-creator-os) · 个人维护
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/frankxai/agentic-creator-os) · [官网](https://frankx.ai/products/agentic-creator-os) · 个人维护
 
 **为创作者工作流提供可本地安装的 AI agent 编排技能与安全工具集**
 
@@ -46,12 +46,12 @@ ACOS 是一个公开源码仓库，包含 182 个技能模块、85 个斜杠命�
 ```mermaid
 xychart-beta
     title "frankxai/agentic-creator-os 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-31"]
     y-axis "stars" 13 --> 17
     line [14, 16, 16]
 ```
 
-2026-12-01 14 → 2026-12-30 16（+2）
+2026-12-02 14 → 2026-12-31 16（+2）
 
 
 ---

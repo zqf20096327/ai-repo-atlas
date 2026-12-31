@@ -1,6 +1,6 @@
 # CESNET/cesnet-tcexamples
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · Jupyter Notebook · 推送 2026-03-17 · [GitHub](https://github.com/CESNET/cesnet-tcexamples) · 组织维护
 
 **流量分类示例 Jupyter 笔记本集合：演示 DataZoo 与 Models 用法**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CESNET/cesnet-tcexamples 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

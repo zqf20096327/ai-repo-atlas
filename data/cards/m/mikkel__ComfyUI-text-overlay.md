@@ -1,6 +1,6 @@
 # mikkel/ComfyUI-text-overlay
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 67 · Python · 推送 2026-11-19 · [GitHub](https://github.com/mikkel/ComfyUI-text-overlay) · 个人维护
 
 **ComfyUI 图像文字叠加插件：自定义字体/对齐/位置**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mikkel/ComfyUI-text-overlay 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 66 --> 68
     line [67, 67]
 ```
 
-2026-11-30 67 → 2026-12-29 67（+0）
+2026-12-01 67 → 2026-12-31 67（+0）
 
 
 ---

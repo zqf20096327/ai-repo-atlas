@@ -1,6 +1,6 @@
 # suzumushi0/SoundObject_source
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · C · 推送 2026-08-13 · [GitHub](https://github.com/suzumushi0/SoundObject_source) · [官网](https://suzumushi0.hatenablog.com/entry/SOv1/SO_EN) · 个人维护
 
 **基于 HRTF/HRIR 的双耳 3D 音频 VST3 插件源码**
 
@@ -43,12 +43,12 @@ SoundObject 的源码分发仓库，README 主要内容为构建说明：需 Vis
 ```mermaid
 xychart-beta
     title "suzumushi0/SoundObject_source 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2026-12-29 10（+0）
+2026-12-02 10 → 2026-12-31 10（+0）
 
 
 ---

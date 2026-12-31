@@ -1,6 +1,6 @@
 # MinniAI-com/minnicode-cli
 
-⭐ 5 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/MinniAI-com/minnicode-cli) · [官网](https://minniai.com/minnicode) · 组织维护
+⭐ 5 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/MinniAI-com/minnicode-cli) · [官网](https://minniai.com/minnicode) · 组织维护
 
 **终端里的开源低成本编码 agent，可用自己的模型密钥**
 
@@ -46,12 +46,12 @@ MinniCode 是一个运行在终端的 MIT 开源编码 agent（beta 阶段）：
 ```mermaid
 xychart-beta
     title "MinniAI-com/minnicode-cli 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-28 5 → 2026-12-30 5（+0）
+2026-12-28 5 → 2026-12-31 5（+0）
 
 
 ---

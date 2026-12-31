@@ -1,6 +1,6 @@
 # GrantTotinov/AIExporter
 
-⭐ 31 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/GrantTotinov/AIExporter) · [官网](https://granttotinov.github.io/AIExporter/) · 个人维护
+⭐ 32 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/GrantTotinov/AIExporter) · [官网](https://granttotinov.github.io/AIExporter/) · 个人维护
 
 **把 15 个 AI 聊天站点的对话导出为 9 种格式的浏览器扩展**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "GrantTotinov/AIExporter 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-12", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 22 --> 32
-    line [23, 24, 25, 26, 27, 28, 29, 30, 31, 31]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-12", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 22 --> 33
+    line [23, 24, 25, 26, 27, 28, 29, 30, 31, 32]
 ```
 
-2026-12-01 23 → 2026-12-30 31（+8）
+2026-12-02 23 → 2026-12-31 32（+9）
 
 
 ---

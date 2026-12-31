@@ -1,6 +1,6 @@
 # hanlulong/econ-paper-review-skill
 
-⭐ 48 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/hanlulong/econ-paper-review-skill) · [官网](https://openecon.ai) · 个人维护 · 中文 README
+⭐ 49 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/hanlulong/econ-paper-review-skill) · [官网](https://openecon.ai) · 个人维护 · 中文 README
 
 **给经济学论文生成审稿报告与修改计划的 Claude Code/Codex 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hanlulong/econ-paper-review-skill 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 38 --> 49
-    line [39, 41, 42, 43, 44, 45, 46, 48, 48]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 38 --> 50
+    line [39, 41, 42, 43, 44, 45, 46, 48, 49]
 ```
 
-2026-12-01 39 → 2026-12-30 48（+9）
+2026-12-02 39 → 2026-12-31 49（+10）
 
 
 ---

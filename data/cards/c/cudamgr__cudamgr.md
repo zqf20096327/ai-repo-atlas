@@ -1,6 +1,6 @@
 # cudamgr/cudamgr
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/cudamgr/cudamgr) · [官网](https://cudamgr.github.io) · 组织维护
 
 **免 root 安装、固定与切换 CUDA toolkit 版本的命令行工具**
 
@@ -11,7 +11,7 @@ CudaMgr 从 NVIDIA 官方渠道下载 CUDA redistributables，解包到用户目
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ CudaMgr 从 NVIDIA 官方渠道下载 CUDA redistributables，解包到用户目
 ```mermaid
 xychart-beta
     title "cudamgr/cudamgr 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-20 13 → 2026-12-29 13（+0）
+2026-12-20 13 → 2026-12-31 13（+0）
 
 
 ---

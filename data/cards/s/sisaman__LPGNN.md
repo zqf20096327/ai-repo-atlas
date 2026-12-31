@@ -1,6 +1,6 @@
 # sisaman/LPGNN
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 50 · Jupyter Notebook · MIT · 推送 2026-10-21 · [GitHub](https://github.com/sisaman/LPGNN) · [官网](https://arxiv.org/abs/2006.05535) · 个人维护
 
 **ACM CCS'21 本地差分隐私图神经网络论文官方实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sisaman/LPGNN 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-30 50 → 2026-12-29 50（+0）
+2026-12-01 50 → 2026-12-31 50（+0）
 
 
 ---

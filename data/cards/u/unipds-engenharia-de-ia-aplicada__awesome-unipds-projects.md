@@ -1,6 +1,6 @@
 # unipds-engenharia-de-ia-aplicada/awesome-unipds-projects
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 267 · 推送 2026-11-24 · [GitHub](https://github.com/unipds-engenharia-de-ia-aplicada/awesome-unipds-projects) · 组织维护
 
 **UNIPDS 应用 AI 研究生课程学生原创项目的策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "unipds-engenharia-de-ia-aplicada/awesome-unipds-projects 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-27", "2026-12-31"]
     y-axis "stars" 261 --> 268
     line [262, 263, 264, 265, 266, 267, 267]
 ```
 
-2026-11-30 262 → 2026-12-29 267（+5）
+2026-12-01 262 → 2026-12-31 267（+5）
 
 
 ---

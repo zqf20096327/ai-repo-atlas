@@ -1,6 +1,6 @@
 # cwmd2026/mcd-meal-butler
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 47 · Python · NOASSERTION · 推送 2026-10-10 · [GitHub](https://github.com/cwmd2026/mcd-meal-butler) · [官网](https://github.com/cwmd2026/mcd-meal-butler#readme) · 个人维护 · 中文 README
 
 **麦当劳拼单 Agent Skill：一句话点单、算最优价、AA 分账、出海报**
 
@@ -11,7 +11,7 @@ WorkBuddy Skill 形态的麦当劳拼单助手：由 Agent 读取 SKILL.md 指�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ WorkBuddy Skill 形态的麦当劳拼单助手：由 Agent 读取 SKILL.md 指�
 ```mermaid
 xychart-beta
     title "cwmd2026/mcd-meal-butler 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 46 --> 56
     line [55, 49, 47, 47]
 ```
 
-2026-11-30 55 → 2026-12-29 47（-8）
+2026-12-01 55 → 2026-12-31 47（-8）
 
 
 ---

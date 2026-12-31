@@ -1,6 +1,6 @@
 # explosion/ml-datasets
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 47 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/explosion/ml-datasets) · 组织维护
 
 **供测试与示例脚本使用的机器学习数据集加载器库**
 
@@ -11,7 +11,7 @@ Explosion 维护的 Python 库，为测试和示例脚本提供常用机器学�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Explosion 维护的 Python 库，为测试和示例脚本提供常用机器学�
 ```mermaid
 xychart-beta
     title "explosion/ml-datasets 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-30 47 → 2026-12-29 47（+0）
+2026-12-01 47 → 2026-12-31 47（+0）
 
 
 ---

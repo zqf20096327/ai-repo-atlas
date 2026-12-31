@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Aidenable/Blueprint 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 29 --> 32
-    line [31, 30, 30]
+    title "Aidenable/Blueprint 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
 ```
 
-2026-12-01 31 → 2026-12-30 30（-1）
+2026-12-02 30 → 2026-12-31 30（+0）
 
 
 ---

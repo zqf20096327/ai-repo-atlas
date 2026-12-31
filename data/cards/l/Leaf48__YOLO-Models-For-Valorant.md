@@ -1,6 +1,6 @@
 # Leaf48/YOLO-Models-For-Valorant
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 88 · 推送 2026-01-07 · [GitHub](https://github.com/Leaf48/YOLO-Models-For-Valorant) · 个人维护
 
 **面向 Valorant 游戏的 YOLOv5/YOLOv7 检测模型集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Leaf48/YOLO-Models-For-Valorant 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-18", "2026-12-31"]
     y-axis "stars" 86 --> 89
     line [88, 87, 88, 88]
 ```
 
-2026-11-30 88 → 2026-12-29 88（+0）
+2026-12-01 88 → 2026-12-31 88（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # yifanzhang-pro/deep-delta-learning
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 364 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/yifanzhang-pro/deep-delta-learning) · [官网](https://yifanzhang-pro.github.io/deep-delta-learning) · 组织维护
 
 **Transformer 残差更新机制研究代码：DDL 结构化残差编辑**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yifanzhang-pro/deep-delta-learning 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-19", "2026-12-31"]
     y-axis "stars" 362 --> 366
-    line [363, 364, 365, 363, 363]
+    line [363, 364, 365, 363, 364]
 ```
 
-2026-11-30 363 → 2026-12-29 363（+0）
+2026-12-01 363 → 2026-12-31 364（+1）
 
 
 ---

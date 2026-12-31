@@ -45,13 +45,13 @@ TOON（Token-Oriented Object Notation）是 Python 序列化库与 CLI 工具，
 
 ```mermaid
 xychart-beta
-    title "ScrapeGraphAI/toonify 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-15", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 366 --> 371
-    line [367, 368, 369, 370, 370]
+    title "ScrapeGraphAI/toonify 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 367 --> 371
+    line [368, 369, 370, 370]
 ```
 
-2026-12-01 367 → 2026-12-30 370（+3）
+2026-12-02 368 → 2026-12-31 370（+2）
 
 
 ---

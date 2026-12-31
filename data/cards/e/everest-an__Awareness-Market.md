@@ -1,6 +1,6 @@
 # everest-an/Awareness-Market
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/everest-an/Awareness-Market) · [官网](https://awareness.market) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/everest-an/Awareness-Market) · [官网](https://awareness.market) · 个人维护 · 中文 README
 
 **给 AI 编码智能体提供本地跨会话记忆的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "everest-an/Awareness-Market 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-12-01 12 → 2026-12-30 13（+1）
+2026-12-02 12 → 2026-12-31 13（+1）
 
 
 ---

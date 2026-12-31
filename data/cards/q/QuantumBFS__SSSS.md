@@ -1,6 +1,6 @@
 # QuantumBFS/SSSS
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 180 · Jupyter Notebook · MIT · 推送 2026-09-08 · [GitHub](https://github.com/QuantumBFS/SSSS) · [官网](http://sbisc.sslab.org.cn/programs.php) · 组织维护 · 中文 README
 
 **松山湖“深度学习与量子编程”春季学校课程材料仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "QuantumBFS/SSSS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 179 --> 181
     line [180, 180]
 ```
 
-2026-11-30 180 → 2026-12-29 180（+0）
+2026-12-01 180 → 2026-12-31 180（+0）
 
 
 ---

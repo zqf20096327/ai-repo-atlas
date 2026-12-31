@@ -41,6 +41,18 @@
 > L7: DeepSeek Harness 本地脱敏插件：请求发往云端大模型之前，把密钥、PII 与中文实体替换为
 > L24: - **多版本兼容**：对宿主事件/服务软探测、自动降级；0.1.1-rc.2 → 0.2.3-alpha.3 已逐缝核对。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JunyuZhan/dsh-privmask 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `73c8687db121` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # PIQuIL/QuCumber
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 176 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/PIQuIL/QuCumber) · [官网](https://qucumber.readthedocs.io/) · 组织维护
 
 **用受限玻尔兹曼机从测量数据重构多体量子波函数**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PIQuIL/QuCumber 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 175 --> 178
     line [177, 176, 176]
 ```
 
-2026-11-30 177 → 2026-12-29 176（-1）
+2026-12-01 177 → 2026-12-31 176（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # anaslimem/llm-gateway-core
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-01-13 · [GitHub](https://github.com/anaslimem/llm-gateway-core) · 个人维护
 
 **统一多 LLM 提供商接入的 FastAPI 网关：路由/缓存/限流/监控**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anaslimem/llm-gateway-core 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

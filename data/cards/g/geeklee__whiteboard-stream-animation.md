@@ -1,6 +1,6 @@
 # geeklee/whiteboard-stream-animation
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 82 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/geeklee/whiteboard-stream-animation) · 个人维护 · 中文 README
 
 **把插图渲染为白板手绘动画并导出 H.264 MP4 的 Skill**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "geeklee/whiteboard-stream-animation 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-13", "2026-12-18", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 75 --> 82
-    line [76, 77, 79, 80, 81, 81]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-13", "2026-12-18", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 75 --> 83
+    line [76, 77, 79, 80, 81, 82]
 ```
 
-2026-11-30 76 → 2026-12-29 81（+5）
+2026-12-01 76 → 2026-12-31 82（+6）
 
 
 ---

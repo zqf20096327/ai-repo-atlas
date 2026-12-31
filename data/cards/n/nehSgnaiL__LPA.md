@@ -1,6 +1,6 @@
 # nehSgnaiL/LPA
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · Python · 推送 2026-06-09 · [GitHub](https://github.com/nehSgnaiL/LPA) · [官网](https://nehsgnail.github.io/research/2025-IJDE-LPA/) · 组织维护
 
 **科研者：用推断活动语义增强下一位置预测的 LSTM 模型代码**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "nehSgnaiL/LPA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

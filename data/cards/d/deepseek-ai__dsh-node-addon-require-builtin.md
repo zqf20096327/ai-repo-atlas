@@ -1,6 +1,6 @@
 # deepseek-ai/dsh-node-addon-require-builtin
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 33 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/deepseek-ai/dsh-node-addon-require-builtin) · [官网](https://deepseek.com/harness/) · 组织维护
 
 **让 Node-API 插件获取 Node 内部 requireBuiltin() 的原生组件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness 的内部组件，提供两组 npm 包（node-addon-internal-lo
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DeepSeek Harness 的内部组件，提供两组 npm 包（node-addon-internal-lo
 ```mermaid
 xychart-beta
     title "deepseek-ai/dsh-node-addon-require-builtin 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-13", "2026-12-18", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 25 --> 33
-    line [26, 27, 28, 29, 30, 31, 32, 32]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-13", "2026-12-18", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 25 --> 34
+    line [26, 27, 28, 29, 30, 31, 32, 33]
 ```
 
-2026-11-30 26 → 2026-12-29 32（+6）
+2026-12-01 26 → 2026-12-31 33（+7）
 
 
 ---

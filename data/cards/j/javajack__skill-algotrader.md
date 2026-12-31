@@ -1,6 +1,6 @@
 # javajack/skill-algotrader
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 107 · Python · 推送 2026-02-14 · [GitHub](https://github.com/javajack/skill-algotrader) · 个人维护
 
 **面向 Claude Code 的印度股市量化交易技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "javajack/skill-algotrader 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 102 --> 107
-    line [103, 104, 105, 106, 106]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 102 --> 108
+    line [103, 104, 105, 106, 107]
 ```
 
-2026-11-30 103 → 2026-12-29 106（+3）
+2026-12-01 103 → 2026-12-31 107（+4）
 
 
 ---

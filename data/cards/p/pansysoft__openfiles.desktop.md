@@ -1,6 +1,6 @@
 # pansysoft/openfiles.desktop
 
-⭐ 55 · 推送 2026-12-27 · [GitHub](https://github.com/pansysoft/openfiles.desktop) · [官网](https://openfiles.pansysoft.app/) · 组织维护 · 中文 README
+⭐ 56 · 推送 2026-12-27 · [GitHub](https://github.com/pansysoft/openfiles.desktop) · [官网](https://openfiles.pansysoft.app/) · 组织维护 · 中文 README
 
 **面向 Windows/macOS 的 AI 文件工作区：浏览、编辑 350+ 格式并配合 AI 处理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pansysoft/openfiles.desktop 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 54 --> 56
-    line [55, 55]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 54 --> 57
+    line [55, 56]
 ```
 
-2026-12-01 55 → 2026-12-30 55（+0）
+2026-12-02 55 → 2026-12-31 56（+1）
 
 
 ---

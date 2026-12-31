@@ -1,6 +1,6 @@
 # langchain-ai/managed-deepagents
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 27 · 推送 2026-12-18 · [GitHub](https://github.com/langchain-ai/managed-deepagents) · [官网](https://docs.langchain.com/langsmith/python/managed-deep-agents-overview) · 组织维护
 
 **帮助开发者在 LangSmith 托管基础设施上构建与部署深度 agent 的 SDK/CLI**
 
@@ -45,12 +45,12 @@ LangChain 团队提供的 Managed Deep Agents 工具：通过 mda CLI 初始化 
 ```mermaid
 xychart-beta
     title "langchain-ai/managed-deepagents 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
+    y-axis "stars" 24 --> 28
+    line [25, 26, 27]
 ```
 
-2026-11-30 25 → 2026-12-29 26（+1）
+2026-12-01 25 → 2026-12-31 27（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # huggingface/swift-xet
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 32 · Swift · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/huggingface/swift-xet) · 组织维护
 
 **Swift 版 Xet 协议库：从 HF 内容寻址存储下载文件**
 
@@ -11,7 +11,7 @@ Xet 协议的 Swift 实现，面向从 Hugging Face Hub 下载使用 Xet 存储�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Xet 协议的 Swift 实现，面向从 Hugging Face Hub 下载使用 Xet 存储�
 ```mermaid
 xychart-beta
     title "huggingface/swift-xet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-30 32 → 2026-12-29 32（+0）
+2026-12-01 32 → 2026-12-31 32（+0）
 
 
 ---

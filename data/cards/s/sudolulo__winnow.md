@@ -1,6 +1,6 @@
 # sudolulo/winnow
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/sudolulo/winnow) · [官网](https://github.com/sudolulo/winnow/wiki) · 个人维护
 
 **从 Immich 相库自动挑选照片，作为 Frigate 人脸识别训练数据**
 
@@ -11,7 +11,7 @@ winnow 是一个自托管的 Docker 化流水线工具：读取用户 Immich 相
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -45,12 +45,12 @@ winnow 是一个自托管的 Docker 化流水线工具：读取用户 Immich 相
 ```mermaid
 xychart-beta
     title "sudolulo/winnow 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-12-29"]
+    x-axis ["2026-11-15", "2026-11-19", "2026-12-31"]
     y-axis "stars" 14 --> 18
     line [15, 17, 17]
 ```
 
-2026-11-14 15 → 2026-12-29 17（+2）
+2026-11-15 15 → 2026-12-31 17（+2）
 
 
 ---

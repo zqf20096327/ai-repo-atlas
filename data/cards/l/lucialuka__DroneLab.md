@@ -1,6 +1,6 @@
 # lucialuka/DroneLab
 
-⭐ 147 · Python · 推送 2026-12-29 · [GitHub](https://github.com/lucialuka/DroneLab) · [官网](https://dronelab-web.lucaf.me) · 个人维护 · 中文 README
+⭐ 158 · Python · 推送 2026-12-30 · [GitHub](https://github.com/lucialuka/DroneLab) · [官网](https://dronelab-web.lucaf.me) · 个人维护 · 中文 README
 
 **为自主无人机训练者提供 3D 物理仿真与在线 RL 训练平台**
 
@@ -46,13 +46,13 @@ DroneLab 是运行在 Mac 上的 3D 物理仿真与在线强化学习平台：�
 
 ```mermaid
 xychart-beta
-    title "lucialuka/DroneLab 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 2 --> 160
-    line [15, 24, 61, 147]
+    title "lucialuka/DroneLab 星数(近 5 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 1 --> 172
+    line [15, 24, 61, 147, 158]
 ```
 
-2026-12-26 15 → 2026-12-30 147（+132）
+2026-12-26 15 → 2026-12-31 158（+143）
 
 
 ---

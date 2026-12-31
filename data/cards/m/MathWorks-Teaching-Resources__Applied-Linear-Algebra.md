@@ -1,6 +1,6 @@
 # MathWorks-Teaching-Resources/Applied-Linear-Algebra
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 23 · MATLAB · BSD-3-Clause · 推送 2026-11-20 · [GitHub](https://github.com/MathWorks-Teaching-Resources/Applied-Linear-Algebra) · 组织维护
 
 **用化学配平、隐写、静力学与机器学习应用教线性代数的 MATLAB 课程模块**
 
@@ -11,7 +11,7 @@ MathWorks 出品的线性代数课程模块，由多个交互式 MATLAB live scr
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ MathWorks 出品的线性代数课程模块，由多个交互式 MATLAB live scr
 ```mermaid
 xychart-beta
     title "MathWorks-Teaching-Resources/Applied-Linear-Algebra 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 22 --> 25
     line [24, 23, 23]
 ```
 
-2026-11-30 24 → 2026-12-29 23（-1）
+2026-12-01 24 → 2026-12-31 23（-1）
 
 
 ---

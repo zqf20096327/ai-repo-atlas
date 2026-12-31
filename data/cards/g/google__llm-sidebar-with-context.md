@@ -1,6 +1,6 @@
 # google/llm-sidebar-with-context
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/google/llm-sidebar-with-context) · 组织维护
 
 **Chrome 侧边栏扩展：以浏览器标签页为上下文与 LLM 对话**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "google/llm-sidebar-with-context 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-16", "2026-12-31"]
     y-axis "stars" 35 --> 39
     line [36, 37, 38, 38]
 ```
 
-2026-11-30 36 → 2026-12-29 38（+2）
+2026-12-01 36 → 2026-12-31 38（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # einToast/openai_stt_ha
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/einToast/openai_stt_ha) · 个人维护
 
 **Home Assistant 自定义组件：经 OpenAI API 接入 Whisper 语音转文字**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "einToast/openai_stt_ha 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-31"]
     y-axis "stars" 33 --> 36
     line [35, 34, 34]
 ```
 
-2026-11-30 35 → 2026-12-29 34（-1）
+2026-12-01 35 → 2026-12-31 34（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # FaeMesh1/PennyBuff
 
-⭐ 3 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/FaeMesh1/PennyBuff) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/FaeMesh1/PennyBuff) · 个人维护
 
 **给预算型 LLM 用的 Blender 3D 建模提示词技能包**
 
@@ -40,6 +40,18 @@
 > L13: Leave that to your agent. **PennyBuff** is a skill that helps even a budget model turn an idea in your own language
 > L151: **Download pennybuff.zip** and pick your app. To try just the writing instructions, give your agent SKILL.md with 
 > L186: The local tools need Python 3.11+ or a connection to the MCP server. The writing instructions also work on their o
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FaeMesh1/PennyBuff 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 11
+    line [3, 10]
+```
+
+2026-12-30 3 → 2026-12-31 10（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # JasonItem/muse-canvas
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/JasonItem/muse-canvas) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/JasonItem/muse-canvas) · 个人维护 · 中文 README
 
 **在 Muse Space 内运行的无边画布工作流应用，连接节点并执行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JasonItem/muse-canvas 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-28", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-28 3 → 2026-12-30 3（+0）
+2026-12-28 3 → 2026-12-31 4（+1）
 
 
 ---

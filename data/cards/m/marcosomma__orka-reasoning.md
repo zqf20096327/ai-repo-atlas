@@ -1,6 +1,6 @@
 # marcosomma/orka-reasoning
 
-⭐ 96 · Python · Apache-2.0 · 推送 2026-07-07 · [GitHub](https://github.com/marcosomma/orka-reasoning) · [官网](https://orkacore.com/) · 个人维护
+⭐ 97 · Python · Apache-2.0 · 推送 2026-07-07 · [GitHub](https://github.com/marcosomma/orka-reasoning) · [官网](https://orkacore.com/) · 个人维护
 
 **YAML 驱动的本地优先 AI 工作流编排框架（已停止维护）**
 
@@ -45,12 +45,12 @@ OrKa 是开源的、本地优先的 agent 编排系统：用 YAML 声明式配�
 ```mermaid
 xychart-beta
     title "marcosomma/orka-reasoning 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 95 --> 97
-    line [96, 96]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 95 --> 98
+    line [96, 97]
 ```
 
-2026-12-01 96 → 2026-12-30 96（+0）
+2026-12-02 96 → 2026-12-31 97（+1）
 
 
 ---

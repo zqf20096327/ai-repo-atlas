@@ -41,6 +41,18 @@ Neural 是一个 Neovim/Vim 插件，集成多种机器学习工具，让用户�
 > L12: * Generate text easily `:Neural write a story`
 > L106: You can configure the `url` for an OpenAI provider to run Neural with local
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dense-analysis/neural 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 504 --> 506
+    line [505, 505]
+```
+
+2026-12-30 505 → 2026-12-31 505（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `4e6773d9449f` · [字段定义](../../DATASET.md)*

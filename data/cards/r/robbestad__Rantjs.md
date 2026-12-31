@@ -1,6 +1,6 @@
 # robbestad/Rantjs
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 223 · TypeScript · ISC · 推送 2026-09-04 · [GitHub](https://github.com/robbestad/Rantjs) · [官网](https://rantjs.vercel.app) · 个人维护
 
 **JavaScript 种子化程序化文本生成引擎，写模式即得句子**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | ISC |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "robbestad/Rantjs 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-24", "2026-12-31"]
     y-axis "stars" 220 --> 224
     line [221, 222, 223, 223]
 ```
 
-2026-11-30 221 → 2026-12-29 223（+2）
+2026-12-01 221 → 2026-12-31 223（+2）
 
 
 ---

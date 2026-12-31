@@ -1,6 +1,6 @@
 # Yunado/dsh-local-qol
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 33 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Yunado/dsh-local-qol) · 个人维护
 
 **DSH 本地 LLM 插件：管理 thinking 预算与多引擎适配**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Yunado/dsh-local-qol 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 30 --> 33
-    line [32, 31, 31]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 30 --> 34
+    line [32, 31, 33]
 ```
 
-2026-12-17 32 → 2026-12-29 31（-1）
+2026-12-17 32 → 2026-12-31 33（+1）
 
 
 ---

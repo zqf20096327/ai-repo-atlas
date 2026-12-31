@@ -1,6 +1,6 @@
 # Bhartendu-Kumar/RADAR
 
-⭐ 11 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Bhartendu-Kumar/RADAR) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Bhartendu-Kumar/RADAR) · 组织维护
 
 **给 LLM 置信度做校准与审计的研究工作流，应对分布偏移**
 
@@ -41,6 +41,18 @@
 > L23: The statistical core does not call an LLM provider, inspect cloud settings,
 > L7: This repository is the public, data-first reference implementation of the
 > L30: > **Release status:** `0.6.0` adds explicit deployment classes and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Bhartendu-Kumar/RADAR 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
+```
+
+2026-12-30 11 → 2026-12-31 12（+1）
 
 
 ---

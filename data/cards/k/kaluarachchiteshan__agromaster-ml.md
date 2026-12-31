@@ -1,6 +1,6 @@
 # kaluarachchiteshan/agromaster-ml
 
-⭐ 5 · Jupyter Notebook · 推送 2026-11-27 · [GitHub](https://github.com/kaluarachchiteshan/agromaster-ml) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向农业市场研究者：用机器学习预测商品七天后价格下跌风险等级**
 

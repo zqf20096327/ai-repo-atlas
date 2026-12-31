@@ -1,6 +1,6 @@
 # SiliconLabsSoftware/sisdk-release
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · C · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/SiliconLabsSoftware/sisdk-release) · 组织维护
 
 **Silicon Labs Simplicity SDK 发布镜像仓库，仅供文档链接引用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "SiliconLabsSoftware/sisdk-release 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-31 13（+1）
 
 
 ---

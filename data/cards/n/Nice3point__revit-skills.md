@@ -1,6 +1,6 @@
 # Nice3point/revit-skills
 
-⭐ 30 · C# · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Nice3point/revit-skills) · 个人维护
+⭐ 31 · C# · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Nice3point/revit-skills) · 个人维护
 
 **面向 Revit 插件开发的 AI agent 技能插件集（8 个插件）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Nice3point/revit-skills 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 24 --> 31
-    line [25, 26, 27, 28, 29, 30]
+    title "Nice3point/revit-skills 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-25", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 24 --> 32
+    line [25, 26, 27, 28, 29, 30, 31]
 ```
 
-2026-12-01 25 → 2026-12-30 30（+5）
+2026-12-02 25 → 2026-12-31 31（+6）
 
 
 ---

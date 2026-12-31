@@ -1,6 +1,6 @@
 # openai/teen-safety-policy-pack
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 29 · Apache-2.0 · 推送 2026-03-24 · [GitHub](https://github.com/openai/teen-safety-policy-pack) · 组织维护
 
 **面向青少年保护的提示词安全策略包，配合安全模型做分类**
 
@@ -11,7 +11,7 @@ OpenAI 发布的一组提示词形式的安全策略，初始覆盖 6 个政策�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ OpenAI 发布的一组提示词形式的安全策略，初始覆盖 6 个政策�
 ```mermaid
 xychart-beta
     title "openai/teen-safety-policy-pack 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-30 28 → 2026-12-29 29（+1）
+2026-12-01 28 → 2026-12-31 29（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # usecastor/castor
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/usecastor/castor) · [官网](https://usecastor.dev) · 个人维护
 
 **为云端编码 agent 提供本地沙箱执行的 Rust MCP 基础设施**
 
@@ -11,7 +11,7 @@ Castor 是一个 Rust 编写的 MCP 服务器，让云端编码 agent（负责�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | — |
+| 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Castor 是一个 Rust 编写的 MCP 服务器，让云端编码 agent（负责�
 ```mermaid
 xychart-beta
     title "usecastor/castor 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-21", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-21", "2026-12-25", "2026-12-31"]
     y-axis "stars" 13 --> 20
     line [14, 15, 16, 17, 19, 19]
 ```
 
-2026-11-30 14 → 2026-12-29 19（+5）
+2026-12-01 14 → 2026-12-31 19（+5）
 
 
 ---

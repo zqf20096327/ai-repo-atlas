@@ -1,6 +1,6 @@
 # serval-uni-lu/confetti
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-06-21 · [GitHub](https://github.com/serval-uni-lu/confetti) · [官网](https://confetti-ts.readthedocs.io/en/stable/) · 组织维护
 
 **为多变量时间序列分类器生成反事实解释的 Python 库**
 
@@ -11,7 +11,7 @@ CONFETTI 是面向多变量时间序列分类器的反事实解释生成方法�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ CONFETTI 是面向多变量时间序列分类器的反事实解释生成方法�
 ```mermaid
 xychart-beta
     title "serval-uni-lu/confetti 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

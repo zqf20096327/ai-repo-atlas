@@ -1,6 +1,6 @@
 # cogniplex/codemem
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · Rust · Apache-2.0 · 推送 2026-07-25 · [GitHub](https://github.com/cogniplex/codemem) · 组织维护
 
 **给 AI 编程助手的代码库记忆引擎，跨会话保留探索结果**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cogniplex/codemem 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 17 --> 20
     line [19, 18, 18]
 ```
 
-2026-11-30 19 → 2026-12-29 18（-1）
+2026-12-01 19 → 2026-12-31 18（-1）
 
 
 ---

@@ -42,6 +42,18 @@
 > L39: “Possible leakage” does not help anybody decide. bloodwork has a small model of its own and lets it take exams: wit
 > L130: report = bloodwork.check(df, target="survived")  # pandas, polars or a file name. Shows itself in a notebook
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Baki-B/bloodwork 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-30 5 → 2026-12-31 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6f59e9cd65e3` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # bwelker/Edwin
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-07-05 · [GitHub](https://github.com/bwelker/Edwin) · 个人维护
 
 **给忙碌管理者的本地优先个人 AI 参谋长：接管日程与认知负担**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bwelker/Edwin 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 21（+1）
 
 
 ---

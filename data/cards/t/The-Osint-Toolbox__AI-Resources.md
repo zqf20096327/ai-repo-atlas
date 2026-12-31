@@ -1,6 +1,6 @@
 # The-Osint-Toolbox/AI-Resources
 
-⭐ 182 · 推送 2026-11-15 · [GitHub](https://github.com/The-Osint-Toolbox/AI-Resources) · 个人维护
+⭐ 183 · 推送 2026-11-15 · [GitHub](https://github.com/The-Osint-Toolbox/AI-Resources) · 个人维护
 
 **面向 OSINT 调查者的 AI 工具清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "The-Osint-Toolbox/AI-Resources 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
     y-axis "stars" 181 --> 184
-    line [183, 182, 182]
+    line [183, 182, 183]
 ```
 
-2026-12-01 183 → 2026-12-30 182（-1）
+2026-12-02 183 → 2026-12-31 183（+0）
 
 
 ---

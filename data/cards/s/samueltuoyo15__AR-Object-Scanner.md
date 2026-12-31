@@ -1,6 +1,6 @@
 # samueltuoyo15/AR-Object-Scanner
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · TypeScript · 推送 2026-03-13 · [GitHub](https://github.com/samueltuoyo15/AR-Object-Scanner) · [官网](https://ar-object-scanner.vercel.app/) · 个人维护
 
 **浏览器端实时物体检测应用：摄像头画面叠加 AR 检测框**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "samueltuoyo15/AR-Object-Scanner 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

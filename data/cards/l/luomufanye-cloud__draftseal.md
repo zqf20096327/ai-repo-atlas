@@ -1,6 +1,6 @@
 # luomufanye-cloud/draftseal
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 25 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/luomufanye-cloud/draftseal) · 个人维护 · 中文 README
 
 **给 AI Agent 用的 CAD 制图技能与 MCP 工具包**
 
@@ -11,7 +11,7 @@ DraftSeal 是面向 Claude Code、Codex 等 Agent 宿主的 CAD 技能与 MCP �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ DraftSeal 是面向 Claude Code、Codex 等 Agent 宿主的 CAD 技能与 MCP �
 ```mermaid
 xychart-beta
     title "luomufanye-cloud/draftseal 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-31"]
     y-axis "stars" 18 --> 26
     line [19, 20, 21, 22, 23, 24, 25, 25]
 ```
 
-2026-11-30 19 → 2026-12-29 25（+6）
+2026-12-01 19 → 2026-12-31 25（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # vibheksoni/UniClaudeProxy
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 64 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vibheksoni/UniClaudeProxy) · 个人维护
 
 **让 Claude Code 接任意 LLM 的 Anthropic API 代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vibheksoni/UniClaudeProxy 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
     y-axis "stars" 62 --> 65
     line [63, 64, 64]
 ```
 
-2026-11-30 63 → 2026-12-29 64（+1）
+2026-12-01 63 → 2026-12-31 64（+1）
 
 
 ---

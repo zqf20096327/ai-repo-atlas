@@ -1,6 +1,6 @@
 # liangdabiao/Multimodal-RAG
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 41 · Python · 推送 2026-05-12 · [GitHub](https://github.com/liangdabiao/Multimodal-RAG) · [官网](https://skillhub.cn/skills/user_8bb4b4f5/glm53-flash-pdf-rag) · 个人维护 · 中文 README
 
 **面向 PDF 的多模态 RAG 问答系统：整页转图检索并生成回答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liangdabiao/Multimodal-RAG 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

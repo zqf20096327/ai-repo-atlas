@@ -1,6 +1,6 @@
 # maxsitt/insect-detect-docs
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 35 · CC-BY-SA-4.0 · 推送 2026-04-16 · [GitHub](https://github.com/maxsitt/insect-detect-docs) · [官网](https://maxsitt.github.io/insect-detect-docs/) · 组织维护
 
 **DIY 昆虫监测相机陷阱的文档网站源码：搭建、训练与部署指南**
 
@@ -11,7 +11,7 @@ Insect Detect 项目的文档仓库：存放基于 Material for MkDocs 的文档
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC-BY-SA-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Insect Detect 项目的文档仓库：存放基于 Material for MkDocs 的文档
 ```mermaid
 xychart-beta
     title "maxsitt/insect-detect-docs 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-07", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-23", "2026-12-31"]
     y-axis "stars" 31 --> 36
     line [32, 33, 34, 35, 35]
 ```
 
-2026-11-30 32 → 2026-12-29 35（+3）
+2026-12-01 32 → 2026-12-31 35（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # ml-tooling/opyrator
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 3,133 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ml-tooling/opyrator) · [官网](https://opyrator-playground.mltooling.org) · 组织维护
 
 **把 Python 函数一键变成带 Web API 与 GUI 的微服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ml-tooling/opyrator 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-13", "2026-12-31"]
     y-axis "stars" 3131 --> 3134
     line [3133, 3132, 3133, 3133]
 ```
 
-2026-11-30 3,133 → 2026-12-29 3,133（+0）
+2026-12-01 3,133 → 2026-12-31 3,133（+0）
 
 
 ---

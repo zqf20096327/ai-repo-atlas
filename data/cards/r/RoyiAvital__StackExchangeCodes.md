@@ -1,6 +1,6 @@
 # RoyiAvital/StackExchangeCodes
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 123 · MATLAB · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/RoyiAvital/StackExchangeCodes) · 个人维护
 
 **StackExchange 答案的 MATLAB/Julia 代码合集，供学习者使用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RoyiAvital/StackExchangeCodes 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 122 --> 124
     line [123, 123]
 ```
 
-2026-11-30 123 → 2026-12-29 123（+0）
+2026-12-01 123 → 2026-12-31 123（+0）
 
 
 ---

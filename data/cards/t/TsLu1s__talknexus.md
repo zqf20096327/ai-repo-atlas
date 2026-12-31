@@ -1,6 +1,6 @@
 # TsLu1s/talknexus
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 65 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/TsLu1s/talknexus) · 个人维护
 
 **基于 Ollama 的多模型聊天与 RAG 文档分析界面**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TsLu1s/talknexus 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-11-30 65 → 2026-12-29 65（+0）
+2026-12-01 65 → 2026-12-31 65（+0）
 
 
 ---

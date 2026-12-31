@@ -1,6 +1,6 @@
 # rnqg/yandex-music-rust
 
-⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/rnqg/yandex-music-rust) · 个人维护
+⭐ 14 · Rust · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/rnqg/yandex-music-rust) · 个人维护
 
 **第三方 Yandex Music 桌面播放器，支持本地 AI 混音与歌词**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rnqg/yandex-music-rust 星数(近 7 点)"
-    x-axis ["2026-12-16", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 5 --> 14
-    line [6, 7, 8, 9, 11, 13, 13]
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 5 --> 15
+    line [6, 7, 8, 9, 11, 13, 14]
 ```
 
-2026-12-16 6 → 2026-12-30 13（+7）
+2026-12-16 6 → 2026-12-31 14（+8）
 
 
 ---

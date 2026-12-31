@@ -1,6 +1,6 @@
 # simonorozcoarias/Inpactor2
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 30 · Jupyter Notebook · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/simonorozcoarias/Inpactor2) · 个人维护
 
 **用深度学习检测并分类基因组中 LTR 逆转录转座子的工具**
 
@@ -11,7 +11,7 @@ Inpactor2 接收基因组组装的 FASTA 文件，使用多个神经网络（Inp
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Inpactor2 接收基因组组装的 FASTA 文件，使用多个神经网络（Inp
 ```mermaid
 xychart-beta
     title "simonorozcoarias/Inpactor2 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

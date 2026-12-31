@@ -1,6 +1,6 @@
 # maps-as-data/MapReader
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 156 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/maps-as-data/MapReader) · [官网](https://mapreader.readthedocs.io/en/latest/) · 组织维护
 
 **面向研究者的地图图像批量分析与文本识别 CV 流水线库**
 
@@ -11,7 +11,7 @@ MapReader 是一个开源 Python 库，用于大规模探索与分析地图图�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ MapReader 是一个开源 Python 库，用于大规模探索与分析地图图�
 ```mermaid
 xychart-beta
     title "maps-as-data/MapReader 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-23", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-23", "2026-12-24", "2026-12-31"]
     y-axis "stars" 152 --> 157
     line [153, 154, 155, 156, 156]
 ```
 
-2026-11-30 153 → 2026-12-29 156（+3）
+2026-12-01 153 → 2026-12-31 156（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # tshemsedinov/reslop
 
-⭐ 201 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tshemsedinov/reslop) · [官网](https://reslop.it) · 个人维护
+⭐ 201 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/tshemsedinov/reslop) · [官网](https://reslop.it) · 个人维护
 
 **审查 AI 生成代码并规划修复任务的终端仪表盘**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tshemsedinov/reslop 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-17", "2026-12-20", "2026-12-23", "2026-12-30"]
+    title "tshemsedinov/reslop 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-17", "2026-12-20", "2026-12-23", "2026-12-31"]
     y-axis "stars" 199 --> 202
-    line [200, 201, 200, 201, 200, 201, 200, 201, 201]
+    line [201, 200, 201, 200, 201, 200, 201, 201]
 ```
 
-2026-12-01 200 → 2026-12-30 201（+1）
+2026-12-02 201 → 2026-12-31 201（+0）
 
 
 ---

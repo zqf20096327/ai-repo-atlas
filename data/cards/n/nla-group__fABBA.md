@@ -1,6 +1,6 @@
 # nla-group/fABBA
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 56 · Python · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/nla-group/fABBA) · 组织维护
 
 **时间序列符号化近似 Python 库：将信号转为字符串**
 
@@ -11,7 +11,7 @@ fABBA 将时间序列拟合为折线段，把长度和增量相近的段分组�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ fABBA 将时间序列拟合为折线段，把长度和增量相近的段分组�
 ```mermaid
 xychart-beta
     title "nla-group/fABBA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-30 56 → 2026-12-29 56（+0）
+2026-12-01 56 → 2026-12-31 56（+0）
 
 
 ---

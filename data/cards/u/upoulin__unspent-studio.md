@@ -1,6 +1,6 @@
 # upoulin/unspent-studio
 
-⭐ 6 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/upoulin/unspent-studio) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/upoulin/unspent-studio) · 个人维护
 
 **把 Google Colab 算力变成带字幕竖版 AI 短视频的工具**
 
@@ -39,6 +39,18 @@ Unspent Studio 将一个主题转换为 1080x1920 竖版短视频，包含配音
 
 > L3: Turn the Colab compute units in your Google AI plan into captioned vertical videos.
 > L13: Unspent Studio turns a topic into a 1080x1920 short with a voice-over, original pictures and clips, and word-by-wor
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "upoulin/unspent-studio 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-30 6 → 2026-12-31 6（+0）
 
 
 ---

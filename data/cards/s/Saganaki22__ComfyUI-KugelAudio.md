@@ -1,6 +1,6 @@
 # Saganaki22/ComfyUI-KugelAudio
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 34 · Python · 推送 2026-02-10 · [GitHub](https://github.com/Saganaki22/ComfyUI-KugelAudio) · [官网](https://huggingface.co/kugelaudio/kugelaudio-0-open) · 个人维护
 
 **ComfyUI 的 KugelAudio 语音合成自定义节点：24 种欧洲语言 TTS 与声音克隆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Saganaki22/ComfyUI-KugelAudio 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-31 34（+0）
 
 
 ---

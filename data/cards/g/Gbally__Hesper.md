@@ -1,6 +1,6 @@
 # Gbally/Hesper
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Gbally/Hesper) · [官网](https://gbally.github.io/Hesper/) · 组织维护
 
 **给 Mac/Win 用户的开源离线会议纪要工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Gbally/Hesper 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-06"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-26", "2026-12-31"]
+    y-axis "stars" 4 --> 18
+    line [5, 17]
 ```
 
-2026-11-26 5 → 2026-12-06 5（+0）
+2026-11-26 5 → 2026-12-31 17（+12）
 
 
 ---

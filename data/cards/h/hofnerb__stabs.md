@@ -1,6 +1,6 @@
 # hofnerb/stabs
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 27 · R · 推送 2026-01-30 · [GitHub](https://github.com/hofnerb/stabs) · [官网](https://cran.r-project.org/package=stabs) · 个人维护
 
 **带有限样本误差控制的高维变量选择稳定性评估 R 包**
 
@@ -46,12 +46,12 @@ R 包，实现重采样过程来评估所选变量的稳定性，并为 Lasso、
 ```mermaid
 xychart-beta
     title "hofnerb/stabs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 27（+0）
 
 
 ---

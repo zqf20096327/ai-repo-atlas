@@ -1,6 +1,6 @@
 # wsz987/dsh-channels
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-09-11 · [GitHub](https://github.com/wsz987/dsh-channels) · 个人维护 · 中文 README
 
 **将微信/QQ/钉钉/飞书/Telegram 接入 DeepSeek Harness 的插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wsz987/dsh-channels 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-15", "2026-12-31"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-11-30 15 → 2026-12-29 17（+2）
+2026-12-01 15 → 2026-12-31 17（+2）
 
 
 ---

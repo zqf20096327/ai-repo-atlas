@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RhythrosaLabs/multi-agent-viral-video-maker 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-30"]
+    title "RhythrosaLabs/multi-agent-viral-video-maker 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-30", "2026-12-31"]
     y-axis "stars" 9 --> 15
-    line [10, 14]
+    line [10, 14, 14]
 ```
 
-2026-12-03 10 → 2026-12-30 14（+4）
+2026-12-03 10 → 2026-12-31 14（+4）
 
 
 ---

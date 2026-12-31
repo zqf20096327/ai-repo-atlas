@@ -1,6 +1,6 @@
 # Protein-Engineering-Framework/PyPEF
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 26 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Protein-Engineering-Framework/PyPEF) · 组织维护
 
 **蛋白质工程研究者：从序列预测蛋白适应度**
 
@@ -11,7 +11,7 @@ Python 3 编写的序列级机器学习辅助蛋白质工程命令行框架，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Python 3 编写的序列级机器学习辅助蛋白质工程命令行框架，�
 ```mermaid
 xychart-beta
     title "Protein-Engineering-Framework/PyPEF 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

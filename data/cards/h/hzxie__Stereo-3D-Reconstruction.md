@@ -1,6 +1,6 @@
 # hzxie/Stereo-3D-Reconstruction
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · 推送 2026-06-15 · [GitHub](https://github.com/hzxie/Stereo-3D-Reconstruction) · [官网](https://haozhexie.com/projects/stereo-3d-reconstruction) · 个人维护
 
 **科研代码：双目立体图像重建物体 3D 体素/点云（Neurocomputing 2021 论文）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "hzxie/Stereo-3D-Reconstruction 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

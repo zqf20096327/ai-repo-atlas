@@ -1,6 +1,6 @@
 # lovablelabs/mcp
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/lovablelabs/mcp) · 组织维护
 
 **把 Claude 接入 Lovable 的插件：对话中构建并运维应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lovablelabs/mcp 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-29"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-31"]
+    y-axis "stars" 13 --> 18
+    line [14, 15, 16, 17]
 ```
 
-2026-11-30 14 → 2026-12-29 16（+2）
+2026-12-01 14 → 2026-12-31 17（+3）
 
 
 ---

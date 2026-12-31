@@ -1,6 +1,6 @@
 # sgl-project/sgl-learning-materials
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 911 · MIT · 推送 2026-01-05 · [GitHub](https://github.com/sgl-project/sgl-learning-materials) · [官网](https://www.sglang.io/) · 组织维护
 
 **SGLang 学习资料汇编：幻灯片、博客、视频与论文索引**
 
@@ -11,7 +11,7 @@ SGLang 官方团队维护的学习材料合集，按幻灯片、博客、视频�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ SGLang 官方团队维护的学习材料合集，按幻灯片、博客、视频�
 ```mermaid
 xychart-beta
     title "sgl-project/sgl-learning-materials 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-25", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-25", "2026-12-28", "2026-12-31"]
     y-axis "stars" 907 --> 912
     line [908, 909, 910, 911, 911]
 ```
 
-2026-11-30 908 → 2026-12-29 911（+3）
+2026-12-01 908 → 2026-12-31 911（+3）
 
 
 ---

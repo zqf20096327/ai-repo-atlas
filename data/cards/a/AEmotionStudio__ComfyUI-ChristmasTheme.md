@@ -1,6 +1,6 @@
 # AEmotionStudio/ComfyUI-ChristmasTheme
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 46 · TypeScript · GPL-3.0 · 推送 2026-04-09 · [GitHub](https://github.com/AEmotionStudio/ComfyUI-ChristmasTheme) · [官网](https://aemotionstudio.org/) · 组织维护
 
 **为 ComfyUI 添加圣诞节视觉主题的自定义节点扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AEmotionStudio/ComfyUI-ChristmasTheme 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 44 --> 47
     line [45, 46, 46]
 ```
 
-2026-11-30 45 → 2026-12-29 46（+1）
+2026-12-01 45 → 2026-12-31 46（+1）
 
 
 ---

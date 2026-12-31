@@ -1,6 +1,6 @@
 # adinurlanova218-png/coregold-usdt-vcc-oracle-microsoft-gpu-cloud-compute-finops-guide
 
-⭐ 65 · 推送 2026-12-17 · [GitHub](https://github.com/adinurlanova218-png/coregold-usdt-vcc-oracle-microsoft-gpu-cloud-compute-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 69 · 推送 2026-12-17 · [GitHub](https://github.com/adinurlanova218-png/coregold-usdt-vcc-oracle-microsoft-gpu-cloud-compute-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向开发者/站长的海外云服务器虚拟卡支付管理教程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "adinurlanova218-png/coregold-usdt-vcc-oracle-microsoft-gpu-cloud-compute-finops-guide 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 6 --> 70
-    line [11, 17, 26, 33, 50, 51, 65]
+    title "adinurlanova218-png/coregold-usdt-vcc-oracle-microsoft-gpu-cloud-compute-finops-guide 星数(近 8 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 6 --> 74
+    line [11, 17, 26, 33, 50, 51, 65, 69]
 ```
 
-2026-12-18 11 → 2026-12-30 65（+54）
+2026-12-18 11 → 2026-12-31 69（+58）
 
 
 ---

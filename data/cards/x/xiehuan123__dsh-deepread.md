@@ -1,6 +1,6 @@
 # xiehuan123/dsh-deepread
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 75 · JavaScript · MIT · 推送 2026-09-11 · [GitHub](https://github.com/xiehuan123/dsh-deepread) · [官网](https://xiehuan123.github.io/dsh-deepread/) · 个人维护 · 中文 README
 
 **面向 AI agent 的证据优先深度阅读技能/插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xiehuan123/dsh-deepread 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-31"]
     y-axis "stars" 72 --> 76
     line [73, 74, 75, 75]
 ```
 
-2026-11-30 73 → 2026-12-29 75（+2）
+2026-12-01 73 → 2026-12-31 75（+2）
 
 
 ---

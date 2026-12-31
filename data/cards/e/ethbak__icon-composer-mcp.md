@@ -1,6 +1,6 @@
 # ethbak/icon-composer-mcp
 
-⭐ 86 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ethbak/icon-composer-mcp) · [官网](https://www.npmjs.com/package/icon-composer-mcp) · 个人维护
+⭐ 87 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ethbak/icon-composer-mcp) · [官网](https://www.npmjs.com/package/icon-composer-mcp) · 个人维护
 
 **面向 AI agent 的图标 CLI/MCP server：程序化生成 .icon 包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ethbak/icon-composer-mcp 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 75 --> 87
-    line [76, 77, 78, 80, 82, 83, 84, 85, 86, 86]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 75 --> 88
+    line [76, 77, 78, 80, 82, 83, 84, 85, 86, 87]
 ```
 
-2026-12-01 76 → 2026-12-30 86（+10）
+2026-12-02 76 → 2026-12-31 87（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # DegangWang97/IEEE_JSTARS_NL2Net
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · GPL-2.0 · 推送 2026-07-14 · [GitHub](https://github.com/DegangWang97/IEEE_JSTARS_NL2Net) · [官网](https://ieeexplore.ieee.org/document/10890991) · 个人维护
 
 **高光谱异常检测自监督网络 NL2Net 的 PyTorch 官方实现**
 
@@ -11,7 +11,7 @@ IEEE JSTARS 论文 "Non-Local and Local Feature-Coupled Self-Supervised Network 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ IEEE JSTARS 论文 "Non-Local and Local Feature-Coupled Self-Supervised Network 
 ```mermaid
 xychart-beta
     title "DegangWang97/IEEE_JSTARS_NL2Net 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

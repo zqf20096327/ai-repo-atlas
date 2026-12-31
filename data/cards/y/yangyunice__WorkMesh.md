@@ -1,6 +1,6 @@
 # yangyunice/WorkMesh
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 90 · TypeScript · MIT · 推送 2026-06-02 · [GitHub](https://github.com/yangyunice/WorkMesh) · 个人维护 · 中文 README
 
 **开源 AI 时代就业平台原型：连接个人、企业、治理与 AI 助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yangyunice/WorkMesh 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 89 --> 96
     line [95, 92, 90, 90]
 ```
 
-2026-11-30 95 → 2026-12-29 90（-5）
+2026-12-01 95 → 2026-12-31 90（-5）
 
 
 ---

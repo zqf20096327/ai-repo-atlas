@@ -1,6 +1,6 @@
 # swaroop-kaza/knowledge_graphs
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/swaroop-kaza/knowledge_graphs) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/swaroop-kaza/knowledge_graphs) · 个人维护
 
 **把多源数据构建为可溯源知识图谱的库与基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "swaroop-kaza/knowledge_graphs 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-30"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-31"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-12-18 14 → 2026-12-30 15（+1）
+2026-12-18 14 → 2026-12-31 16（+2）
 
 
 ---

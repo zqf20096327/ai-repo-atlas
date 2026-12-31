@@ -1,6 +1,6 @@
 # AliceLJY/telegram-ai-bridge
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AliceLJY/telegram-ai-bridge) · 个人维护 · 中文 README
 
 **让多个 AI 编码代理在 Telegram 群组中协作自托管桥接器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AliceLJY/telegram-ai-bridge 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-19", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-19", "2026-12-26", "2026-12-31"]
     y-axis "stars" 16 --> 21
     line [17, 18, 19, 20, 20]
 ```
 
-2026-11-30 17 → 2026-12-29 20（+3）
+2026-12-01 17 → 2026-12-31 20（+3）
 
 
 ---

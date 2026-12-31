@@ -1,6 +1,6 @@
 # aws-neuron/aws-neuron-samples
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 162 · Jupyter Notebook · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/aws-neuron/aws-neuron-samples) · 组织维护
 
 **面向 AWS Neuron SDK 开发者的推理/训练示例代码集合**
 
@@ -11,7 +11,7 @@ AWS Neuron 团队维护的示例代码仓库：Neuron SDK 用于在 AWS 自研�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ AWS Neuron 团队维护的示例代码仓库：Neuron SDK 用于在 AWS 自研�
 ```mermaid
 xychart-beta
     title "aws-neuron/aws-neuron-samples 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 161 --> 164
     line [163, 162, 162]
 ```
 
-2026-11-30 163 → 2026-12-29 162（-1）
+2026-12-01 163 → 2026-12-31 162（-1）
 
 
 ---

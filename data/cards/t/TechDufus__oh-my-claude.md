@@ -1,6 +1,6 @@
 # TechDufus/oh-my-claude
 
-⭐ 174 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/TechDufus/oh-my-claude) · [官网](https://oh-my-claude.techdufus.com) · 个人维护
+⭐ 174 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/TechDufus/oh-my-claude) · [官网](https://oh-my-claude.techdufus.com) · 个人维护
 
 **Claude Code 插件：触发词驱动并行执行与审查门禁**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TechDufus/oh-my-claude 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 173 --> 175
     line [174, 174]
 ```
 
-2026-12-01 174 → 2026-12-30 174（+0）
+2026-12-02 174 → 2026-12-31 174（+0）
 
 
 ---

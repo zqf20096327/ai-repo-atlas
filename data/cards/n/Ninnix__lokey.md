@@ -1,6 +1,6 @@
 # Ninnix/lokey
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Kotlin · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Ninnix/lokey) · 个人维护
 
 **本地 AI 驱动的 Android 原生键盘：离线预测/听写/翻译**
 
@@ -11,7 +11,7 @@ Lokey 是一个 Android 原生键盘应用（Kotlin + Android Canvas，C11 桥�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Lokey 是一个 Android 原生键盘应用（Kotlin + Android Canvas，C11 桥�
 ```mermaid
 xychart-beta
     title "Ninnix/lokey 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 12, 13, 13]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 12, 13, 15]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-31 15（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Srijan-D/pdf.ai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · TypeScript · 推送 2026-04-28 · [GitHub](https://github.com/Srijan-D/pdf.ai) · [官网](https://srijan-pdf-ai.vercel.app) · 个人维护
 
 **与 PDF 对话问答的 AI 助手 Web 应用**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Srijan-D/pdf.ai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

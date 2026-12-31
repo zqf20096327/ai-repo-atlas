@@ -1,6 +1,6 @@
 # zouyuanqing/stock_market_prediction
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 36 · TypeScript · MIT · 推送 2026-08-02 · [GitHub](https://github.com/zouyuanqing/stock_market_prediction) · 个人维护 · 中文 README
 
 **桌面股票预测工具：ARIMA/LSTM 预测行情并用 LLM 生成分析**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zouyuanqing/stock_market_prediction 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-30 36 → 2026-12-29 36（+0）
+2026-12-01 36 → 2026-12-31 36（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Shine8592/novel-writer-skills
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 17 · Python · 推送 2026-04-06 · [GitHub](https://github.com/Shine8592/novel-writer-skills) · [官网](https://clawhub.ai) · 个人维护 · 中文 README
 
 **零 API 成本写中文长篇网文的 3 个 OpenClaw 技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Shine8592/novel-writer-skills 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-30 16 → 2026-12-29 17（+1）
+2026-12-01 16 → 2026-12-31 17（+1）
 
 
 ---

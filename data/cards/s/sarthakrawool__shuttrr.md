@@ -45,13 +45,13 @@ Mac 原生引擎与应用，通过分阶段释放、从 SSD 流式读取 transfo
 
 ```mermaid
 xychart-beta
-    title "sarthakrawool/shuttrr 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-30"]
+    title "sarthakrawool/shuttrr 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-09 3 → 2026-12-30 4（+1）
+2026-12-09 3 → 2026-12-31 4（+1）
 
 
 ---

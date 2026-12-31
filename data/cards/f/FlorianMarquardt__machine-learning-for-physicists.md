@@ -1,6 +1,6 @@
 # FlorianMarquardt/machine-learning-for-physicists
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 350 · Jupyter Notebook · 推送 2026-05-14 · [GitHub](https://github.com/FlorianMarquardt/machine-learning-for-physicists) · [官网](https://machine-learning-for-physicists.org/) · 组织维护
 
 **物理学家机器学习课程的教学代码集合**
 
@@ -43,12 +43,12 @@ Florian Marquardt 主讲课程《Machine Learning for Physicists》的配套代�
 ```mermaid
 xychart-beta
     title "FlorianMarquardt/machine-learning-for-physicists 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 349 --> 351
     line [350, 350]
 ```
 
-2026-11-30 350 → 2026-12-29 350（+0）
+2026-12-01 350 → 2026-12-31 350（+0）
 
 
 ---

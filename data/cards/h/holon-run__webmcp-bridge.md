@@ -1,6 +1,6 @@
 # holon-run/webmcp-bridge
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 29 · TypeScript · MIT · 推送 2026-04-12 · [GitHub](https://github.com/holon-run/webmcp-bridge) · [官网](https://webmcp-bridge.holon.run) · 组织维护
 
 **把本地 MCP 客户端经 Playwright 接入浏览器 WebMCP 工具的桥接器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "holon-run/webmcp-bridge 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-30 28 → 2026-12-29 29（+1）
+2026-12-01 28 → 2026-12-31 29（+1）
 
 
 ---

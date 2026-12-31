@@ -1,6 +1,6 @@
 # badgids/ComfyUI-H3-ExactAudioLock
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/badgids/ComfyUI-H3-ExactAudioLock) · 个人维护
 
 **ComfyUI 自定义节点包：为 MiniMax H3 锁定精确目标音频**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "badgids/ComfyUI-H3-ExactAudioLock 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20, 20]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-31"]
+    y-axis "stars" 16 --> 22
+    line [17, 18, 19, 20, 21]
 ```
 
-2026-11-30 17 → 2026-12-29 20（+3）
+2026-12-01 17 → 2026-12-31 21（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # zexuanw958-svg/dsh-hud
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-08-14 · [GitHub](https://github.com/zexuanw958-svg/dsh-hud) · [官网](https://github.com/zexuanw958-svg/dsh-hud#readme) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的只读 Agent 运行态观测插件（HUD）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zexuanw958-svg/dsh-hud 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

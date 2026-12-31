@@ -1,6 +1,6 @@
 # alessandroragano/scoreq
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 125 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/alessandroragano/scoreq) · 个人维护
 
 **面向开发者的语音质量评估模型库**
 
@@ -11,7 +11,7 @@ SCOREQ 是基于预训练编码器（SCOREQ 损失）的语音质量评估框架
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ SCOREQ 是基于预训练编码器（SCOREQ 损失）的语音质量评估框架
 ```mermaid
 xychart-beta
     title "alessandroragano/scoreq 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-31"]
     y-axis "stars" 124 --> 126
     line [125, 125]
 ```
 
-2026-12-10 125 → 2026-12-29 125（+0）
+2026-12-10 125 → 2026-12-31 125（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Devinterview-io/data-analyst-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 98 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/data-analyst-interview-questions) · 组织维护
 
 **面向求职者的数据分析师面试题库：99 道机器学习与数据科学问答**
 
@@ -44,12 +44,12 @@ Devinterview.io 维护的数据分析师面试准备题库，以 Markdown 问答
 ```mermaid
 xychart-beta
     title "Devinterview-io/data-analyst-interview-questions 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-19", "2026-12-31"]
     y-axis "stars" 95 --> 99
     line [96, 97, 98, 98]
 ```
 
-2026-11-30 96 → 2026-12-29 98（+2）
+2026-12-01 96 → 2026-12-31 98（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # atliliw/langchainrust
 
-⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/atliliw/langchainrust) · [官网](https://atliliw.github.io/langchainrust/) · 个人维护 · 中文 README
+⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/atliliw/langchainrust) · [官网](https://atliliw.github.io/langchainrust/) · 个人维护 · 中文 README
 
 **Rust agent 框架：提供崩溃安全工具执行与持久化运行**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "atliliw/langchainrust 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-17", "2026-12-20", "2026-12-30"]
+    title "atliliw/langchainrust 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-17", "2026-12-20", "2026-12-30", "2026-12-31"]
     y-axis "stars" 22 --> 30
-    line [23, 24, 25, 27, 28, 29]
+    line [23, 24, 25, 27, 28, 29, 29]
 ```
 
-2026-12-01 23 → 2026-12-30 29（+6）
+2026-12-02 23 → 2026-12-31 29（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # michael-chow-arch/StreamLingo
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 38 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/michael-chow-arch/StreamLingo) · [官网](https://github.com/michael-chow-arch/StreamLingo/releases/tag/v0.2.0) · 个人维护 · 中文 README
 
 **YouTube 直播实时 AI 翻译字幕工具：本地 Ollama，英中双向**
 
@@ -11,7 +11,7 @@ Chrome 扩展加本地 Python 服务的组合：从浏览器标签页直接采�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Chrome 扩展加本地 Python 服务的组合：从浏览器标签页直接采�
 ```mermaid
 xychart-beta
     title "michael-chow-arch/StreamLingo 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-18", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-18", "2026-12-27", "2026-12-31"]
     y-axis "stars" 34 --> 39
     line [35, 36, 37, 38, 38]
 ```
 
-2026-11-30 35 → 2026-12-29 38（+3）
+2026-12-01 35 → 2026-12-31 38（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # sturlese/numerai-signals-pipeline
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 27 · Python · 推送 2026-07-09 · [GitHub](https://github.com/sturlese/numerai-signals-pipeline) · 个人维护
 
 **量化竞赛管道：从 Yahoo 数据造特征、训练 XGBoost 并提交 Numerai**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sturlese/numerai-signals-pipeline 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 27（+0）
 
 
 ---

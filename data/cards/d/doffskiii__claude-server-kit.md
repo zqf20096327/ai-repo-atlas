@@ -1,6 +1,6 @@
 # doffskiii/claude-server-kit
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 33 · Python · 推送 2026-06-25 · [GitHub](https://github.com/doffskiii/claude-server-kit) · 个人维护
 
 **把 VPS 变成带记忆与 Telegram 的个人 AI 助手工具套件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "doffskiii/claude-server-kit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-30 33 → 2026-12-29 33（+0）
+2026-12-01 33 → 2026-12-31 33（+0）
 
 
 ---

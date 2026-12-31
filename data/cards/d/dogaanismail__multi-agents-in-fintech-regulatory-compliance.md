@@ -42,6 +42,18 @@
 > L13: This project replaces legacy rule engines with an intelligent core workflow: a fully functional, event-driven banki
 > L47: Three specialised agents each analyse fraud from a different dimension:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dogaanismail/multi-agents-in-fintech-regulatory-compliance 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `34493a6d00bf` · [字段定义](../../DATASET.md)*

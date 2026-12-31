@@ -47,12 +47,12 @@ Python 编写的个人 AI 助理：以 Claude Pro/Max 订阅（或 Anthropic 兼
 ```mermaid
 xychart-beta
     title "chjm-ai/vococo 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-12-01 42 → 2026-12-30 42（+0）
+2026-12-02 42 → 2026-12-31 42（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # wzhlearning/fNIRSNet
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-05-23 · [GitHub](https://github.com/wzhlearning/fNIRSNet) · [官网](https://ieeexplore.ieee.org/document/10311392) · 个人维护
 
 **面向 fNIRS 脑机接口分类的 CNN 模型 PyTorch 代码库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "wzhlearning/fNIRSNet 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 37 --> 40
     line [38, 39, 39]
 ```
 
-2026-11-30 38 → 2026-12-29 39（+1）
+2026-12-01 38 → 2026-12-31 39（+1）
 
 
 ---

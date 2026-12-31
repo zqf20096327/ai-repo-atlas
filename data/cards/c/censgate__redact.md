@@ -1,6 +1,6 @@
 # censgate/redact
 
-⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/censgate/redact) · [官网](https://censgate.com) · 组织维护
+⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/censgate/redact) · [官网](https://censgate.com) · 组织维护
 
 **Rust 编写的 PII/密钥检测与脱敏引擎，含 CLI、网关、扫描器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "censgate/redact 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-12-01 26 → 2026-12-30 26（+0）
+2026-12-02 26 → 2026-12-31 26（+0）
 
 
 ---

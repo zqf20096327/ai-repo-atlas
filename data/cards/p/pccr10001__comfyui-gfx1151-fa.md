@@ -1,6 +1,6 @@
 # pccr10001/comfyui-gfx1151-fa
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Dockerfile · 推送 2026-01-12 · [GitHub](https://github.com/pccr10001/comfyui-gfx1151-fa) · 个人维护
 
 **面向 AMD Ryzen AI MAX+ 395 的 ComfyUI Flash Attention 方案**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "pccr10001/comfyui-gfx1151-fa 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

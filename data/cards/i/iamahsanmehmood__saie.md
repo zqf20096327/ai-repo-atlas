@@ -1,6 +1,6 @@
 # iamahsanmehmood/saie
 
-⭐ 17 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/iamahsanmehmood/saie) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/iamahsanmehmood/saie) · 个人维护
 
 **MCP 服务器：AI agent 读取图纸并构建、校验 SketchUp 模型**
 
@@ -44,13 +44,13 @@ SAIE（SketchUp Automation & Intelligence Engine）是一个 MIT 许可的开源
 
 ```mermaid
 xychart-beta
-    title "iamahsanmehmood/saie 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-17", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17, 17]
+    title "iamahsanmehmood/saie 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-17", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-12-01 14 → 2026-12-30 17（+3）
+2026-12-02 15 → 2026-12-31 18（+3）
 
 
 ---

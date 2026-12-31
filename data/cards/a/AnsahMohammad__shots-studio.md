@@ -1,6 +1,6 @@
 # AnsahMohammad/shots-studio
 
-⭐ 698 · Dart · GPL-3.0 · 推送 2026-10-24 · [GitHub](https://github.com/AnsahMohammad/shots-studio) · [官网](https://ansahmohammad.github.io/shots-studio/) · 个人维护
+⭐ 699 · Dart · GPL-3.0 · 推送 2026-10-24 · [GitHub](https://github.com/AnsahMohammad/shots-studio) · [官网](https://ansahmohammad.github.io/shots-studio/) · 个人维护
 
 **Android 截图管理应用：AI 搜索、自动打标签与整理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AnsahMohammad/shots-studio 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-19", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 688 --> 699
-    line [689, 691, 692, 693, 694, 695, 696, 697, 698, 698]
+    title "AnsahMohammad/shots-studio 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-19", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 690 --> 700
+    line [691, 692, 693, 694, 695, 696, 697, 698, 699]
 ```
 
-2026-12-01 689 → 2026-12-30 698（+9）
+2026-12-02 691 → 2026-12-31 699（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # kaya70875/ytfetcher
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 91 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/kaya70875/ytfetcher) · [官网](https://kaya70875.github.io/ytfetcher/) · 个人维护
 
 **批量抓取 YouTube 字幕、元数据与评论，供 NLP/ML 工作流使用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kaya70875/ytfetcher 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 90 --> 92
     line [91, 91]
 ```
 
-2026-11-30 91 → 2026-12-29 91（+0）
+2026-12-01 91 → 2026-12-31 91（+0）
 
 
 ---

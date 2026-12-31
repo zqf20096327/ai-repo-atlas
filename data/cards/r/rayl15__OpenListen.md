@@ -42,6 +42,18 @@
 > L41: |**Understand**|Transcribes on device (Parakeet or Apple's SpeechTranscriber), tells your voice from others, and wr
 > L46: |**Your models**|Per-task privacy: e.g. summaries stay on the phone, commands may use Claude. Apple on-device, open
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rayl15/OpenListen 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-30 7 → 2026-12-31 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `8a76da4a749d` · [字段定义](../../DATASET.md)*

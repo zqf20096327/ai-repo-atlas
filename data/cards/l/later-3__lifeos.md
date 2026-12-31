@@ -1,6 +1,6 @@
 # later-3/lifeos
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/later-3/lifeos) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/later-3/lifeos) · 个人维护 · 中文 README
 
 **给个人的本地优先多 Agent 协作工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "later-3/lifeos 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-21", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-21", "2026-12-31"]
     y-axis "stars" 20 --> 23
-    line [21, 22, 21, 21]
+    line [21, 22, 21, 22]
 ```
 
-2026-12-01 21 → 2026-12-30 21（+0）
+2026-12-02 21 → 2026-12-31 22（+1）
 
 
 ---

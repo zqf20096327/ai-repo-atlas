@@ -1,6 +1,6 @@
 # lstein/PhotoMapAI
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 94 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lstein/PhotoMapAI) · [官网](https://lstein.github.io/PhotoMapAI/) · 个人维护 · 中文 README
 
 **本地照片收藏的 AI 语义地图浏览器与相似度搜索工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lstein/PhotoMapAI 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-31"]
     y-axis "stars" 91 --> 95
     line [92, 93, 94, 94]
 ```
 
-2026-11-30 92 → 2026-12-29 94（+2）
+2026-12-01 92 → 2026-12-31 94（+2）
 
 
 ---

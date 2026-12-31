@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "blackcoffee2/codetree 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "blackcoffee2/codetree 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 13 --> 16
-    line [15, 14]
+    line [15, 14, 14]
 ```
 
-2026-12-01 15 → 2026-12-30 14（-1）
+2026-12-02 15 → 2026-12-31 14（-1）
 
 
 ---

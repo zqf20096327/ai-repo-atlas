@@ -41,6 +41,18 @@
 > L1: # ProbeScope · LLM 推理与线性探针
 > L3: 在浏览器里跟踪语言模型逐词生成的过程。点击一个 Token，查看当时各层的激活、下一词概率和分类头读数。内置 13 步离线回放，实时模式支持输入自己的提示词。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Sphinxes0o0/llm-3d-probe-viz 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `eed9bd535c4a` · [字段定义](../../DATASET.md)*

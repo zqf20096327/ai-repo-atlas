@@ -1,6 +1,6 @@
 # sgx-labs/statelessagent
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 24 · Go · NOASSERTION · 推送 2026-10-15 · [GitHub](https://github.com/sgx-labs/statelessagent) · [官网](https://statelessagent.com) · 组织维护
 
 **给 AI 编程工具的本地持久记忆层：单二进制 MCP 服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sgx-labs/statelessagent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

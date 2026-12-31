@@ -1,6 +1,6 @@
 # appleboy/skills
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · 推送 2026-12-02 · [GitHub](https://github.com/appleboy/skills) · 个人维护
 
 **面向 Claude Code 与 Codex 的 Agent 技能插件集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "appleboy/skills 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-17", "2026-12-31"]
     y-axis "stars" 22 --> 25
     line [23, 24, 23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

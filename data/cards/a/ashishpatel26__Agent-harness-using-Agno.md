@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ashishpatel26/Agent-harness-using-Agno 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-20", "2026-12-30"]
+    title "ashishpatel26/Agent-harness-using-Agno 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-20", "2026-12-30", "2026-12-31"]
     y-axis "stars" 6 --> 11
-    line [7, 8, 10]
+    line [7, 8, 10, 10]
 ```
 
-2026-11-13 7 → 2026-12-30 10（+3）
+2026-11-14 7 → 2026-12-31 10（+3）
 
 
 ---

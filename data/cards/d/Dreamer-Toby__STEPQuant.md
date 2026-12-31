@@ -1,6 +1,6 @@
 # Dreamer-Toby/STEPQuant
 
-⭐ 105 · Python · 推送 2026-12-28 · [GitHub](https://github.com/Dreamer-Toby/STEPQuant) · [官网](https://arxiv.org/abs/2609.38169) · 组织维护
+⭐ 105 · Python · 推送 2026-12-30 · [GitHub](https://github.com/Dreamer-Toby/STEPQuant) · [官网](https://arxiv.org/abs/2609.38169) · 组织维护
 
 **Delta-rule 模型循环状态量化的论文代码库（ICLR 2027）**
 
@@ -45,13 +45,13 @@ ICLR 2027 论文 STEPQuant 的官方代码仓库，研究 Delta-rule 模型循�
 
 ```mermaid
 xychart-beta
-    title "Dreamer-Toby/STEPQuant 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-30"]
+    title "Dreamer-Toby/STEPQuant 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-31"]
     y-axis "stars" 104 --> 114
-    line [106, 107, 109, 111, 112, 113, 107, 108, 105, 105]
+    line [107, 109, 111, 112, 113, 107, 108, 105, 105]
 ```
 
-2026-12-01 106 → 2026-12-30 105（-1）
+2026-12-02 107 → 2026-12-31 105（-2）
 
 
 ---

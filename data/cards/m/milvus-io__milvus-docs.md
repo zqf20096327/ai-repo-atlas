@@ -1,6 +1,6 @@
 # milvus-io/milvus-docs
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 105 · JavaScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/milvus-io/milvus-docs) · 组织维护
 
 **Milvus 向量数据库的官方技术文档仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "milvus-io/milvus-docs 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 103 --> 106
     line [104, 105, 105]
 ```
 
-2026-11-30 104 → 2026-12-29 105（+1）
+2026-12-01 104 → 2026-12-31 105（+1）
 
 
 ---

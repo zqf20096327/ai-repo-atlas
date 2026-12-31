@@ -1,6 +1,6 @@
 # Boarreto/repromend
 
-⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Boarreto/repromend) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Boarreto/repromend) · 个人维护
 
 **自托管调试 agent：把运行时错误转成带测试的 PR**
 
@@ -39,6 +39,18 @@
 
 > L17: ReproMend is a self-hosted debugging agent for Python ASGI applications. It captures unhandled exceptions, assigns 
 > L19: You choose the model provider and define what each agent can read or change in `agent-scope.yaml`. Every fix is del
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Boarreto/repromend 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # olivierzach/tricentis-lead-scoring
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 49 · Python · 推送 2026-09-26 · [GitHub](https://github.com/olivierzach/tricentis-lead-scoring) · 组织维护
 
 **面向营销销售线索的 ML 打分系统：预测转化概率并过滤线索**
 
@@ -45,12 +45,12 @@ Georgia Tech 与 Tricentis 合作的毕业设计仓库：基于 1000+ 营销销�
 ```mermaid
 xychart-beta
     title "olivierzach/tricentis-lead-scoring 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-30 49 → 2026-12-29 49（+0）
+2026-12-01 49 → 2026-12-31 49（+0）
 
 
 ---

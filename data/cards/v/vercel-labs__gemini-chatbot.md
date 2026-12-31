@@ -1,6 +1,6 @@
 # vercel-labs/gemini-chatbot
 
-⭐ 1,368 · TypeScript · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/vercel-labs/gemini-chatbot) · [官网](https://gemini.vercel.ai) · 组织维护
+⭐ 1,369 · TypeScript · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/vercel-labs/gemini-chatbot) · [官网](https://gemini.vercel.ai) · 组织维护
 
 **基于 Next.js 与 Vercel AI SDK 的开源聊天机器人模板**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vercel-labs/gemini-chatbot 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-25", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 1362 --> 1369
-    line [1363, 1364, 1365, 1366, 1367, 1366, 1367, 1368, 1368]
+    title "vercel-labs/gemini-chatbot 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-25", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 1363 --> 1370
+    line [1364, 1365, 1366, 1367, 1366, 1367, 1368, 1369]
 ```
 
-2026-12-01 1,363 → 2026-12-30 1,368（+5）
+2026-12-02 1,364 → 2026-12-31 1,369（+5）
 
 
 ---

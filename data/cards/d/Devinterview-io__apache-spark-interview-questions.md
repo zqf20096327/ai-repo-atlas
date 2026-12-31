@@ -1,6 +1,6 @@
 # Devinterview-io/apache-spark-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 40 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/apache-spark-interview-questions) · 组织维护
 
 **Apache Spark 面试题与答案集合（55 题），面向 2026 年面试备考**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Devinterview-io/apache-spark-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # phreakocious/symbion
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/phreakocious/symbion) · [官网](https://symbion.nullphase.net/) · 个人维护
 
 **与编码 agent 共享的工单队列与项目笔记库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "phreakocious/symbion 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-02", "2026-12-22", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-02 10 → 2026-12-29 11（+1）
+2026-12-02 10 → 2026-12-31 11（+1）
 
 
 ---

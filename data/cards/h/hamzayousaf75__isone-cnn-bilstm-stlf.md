@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hamzayousaf75/isone-cnn-bilstm-stlf 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    title "hamzayousaf75/isone-cnn-bilstm-stlf 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-30", "2026-12-31"]
     y-axis "stars" 4 --> 7
-    line [5, 6, 5]
+    line [5, 6, 5, 5]
 ```
 
-2026-12-01 5 → 2026-12-30 5（+0）
+2026-12-02 5 → 2026-12-31 5（+0）
 
 
 ---

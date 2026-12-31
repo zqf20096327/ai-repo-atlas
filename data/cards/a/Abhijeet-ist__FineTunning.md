@@ -1,6 +1,6 @@
 # Abhijeet-ist/FineTunning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Jupyter Notebook · 推送 2026-02-24 · [GitHub](https://github.com/Abhijeet-ist/FineTunning) · 个人维护
 
 **在 Kaggle 免费 GPU 上用 LoRA 微调开源 LLM 的教程笔记本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Abhijeet-ist/FineTunning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

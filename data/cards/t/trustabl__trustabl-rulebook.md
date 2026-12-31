@@ -1,6 +1,6 @@
 # trustabl/trustabl-rulebook
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 70 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/trustabl/trustabl-rulebook) · 组织维护
 
 **为开发者解析 Agent 可靠性分析器每条规则的威胁模型文档集**
 
@@ -11,7 +11,7 @@ trustabl 静态分析器的规则说明文档仓库：规则 YAML 存于 compani
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ trustabl 静态分析器的规则说明文档仓库：规则 YAML 存于 compani
 ```mermaid
 xychart-beta
     title "trustabl/trustabl-rulebook 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-10", "2026-12-31"]
     y-axis "stars" 67 --> 71
     line [68, 69, 70, 70]
 ```
 
-2026-11-30 68 → 2026-12-29 70（+2）
+2026-12-01 68 → 2026-12-31 70（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # debnsuma/ray-for-developers
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 32 · Jupyter Notebook · 推送 2026-02-12 · [GitHub](https://github.com/debnsuma/ray-for-developers) · 个人维护
 
 **Ray 分布式 AI 开发的实践教程仓库（训练/数据/推理/RL）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "debnsuma/ray-for-developers 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-30 32 → 2026-12-29 32（+0）
+2026-12-01 32 → 2026-12-31 32（+0）
 
 
 ---

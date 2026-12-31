@@ -1,6 +1,6 @@
 # URUWorks/TeroSubtitler
 
-⭐ 477 · Pascal · MPL-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/URUWorks/TeroSubtitler) · [官网](https://uruworks.net) · 组织维护
+⭐ 477 · Pascal · MPL-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/URUWorks/TeroSubtitler) · [官网](https://uruworks.net) · 组织维护
 
 **跨平台开源字幕编辑软件，含自动转录与翻译功能**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "URUWorks/TeroSubtitler 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-28", "2026-12-31"]
     y-axis "stars" 473 --> 479
     line [474, 475, 477, 478, 476, 477, 477]
 ```
 
-2026-12-01 474 → 2026-12-30 477（+3）
+2026-12-02 474 → 2026-12-31 477（+3）
 
 
 ---

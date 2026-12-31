@@ -1,6 +1,6 @@
 # JayWadekar/gwIAS-HM
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-02-19 · [GitHub](https://github.com/JayWadekar/gwIAS-HM) · [官网](https://jaywadekar.github.io/gwIAS-HM/) · 组织维护
 
 **含高阶谐波的引力波搜索流水线（科研代码）**
 
@@ -11,7 +11,7 @@ IAS 引力波研究组开发的搜索流水线，将高阶模式（HM）谐波�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ IAS 引力波研究组开发的搜索流水线，将高阶模式（HM）谐波�
 ```mermaid
 xychart-beta
     title "JayWadekar/gwIAS-HM 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

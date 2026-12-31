@@ -1,6 +1,6 @@
 # lancedb/yoloexplorer
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 146 · Python · 推送 2026-12-07 · [GitHub](https://github.com/lancedb/yoloexplorer) · 组织维护
 
 **用 SQL 与向量语义搜索迭代 YOLO/CV 数据集的探索工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lancedb/yoloexplorer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 145 --> 147
     line [146, 146]
 ```
 
-2026-11-30 146 → 2026-12-29 146（+0）
+2026-12-01 146 → 2026-12-31 146（+0）
 
 
 ---

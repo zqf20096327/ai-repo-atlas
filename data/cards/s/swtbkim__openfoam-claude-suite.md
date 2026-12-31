@@ -1,6 +1,6 @@
 # swtbkim/openfoam-claude-suite
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Shell · MIT · 推送 2026-07-09 · [GitHub](https://github.com/swtbkim/openfoam-claude-suite) · 个人维护
 
 **让工程师用自然语言驱动 OpenFOAM CFD 仿真的 Claude Code 技能集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "swtbkim/openfoam-claude-suite 星数(近 6 点)"
-    x-axis ["2026-12-07", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 13, 14, 14]
+    x-axis ["2026-12-07", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 12, 13, 14, 15]
 ```
 
-2026-12-07 10 → 2026-12-29 14（+4）
+2026-12-07 10 → 2026-12-31 15（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # mckinsey/agents-at-scale-ark
 
-⭐ 447 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/mckinsey/agents-at-scale-ark) · [官网](https://mckinsey.github.io/agents-at-scale-ark/) · 组织维护
+⭐ 448 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/mckinsey/agents-at-scale-ark) · [官网](https://mckinsey.github.io/agents-at-scale-ark/) · 组织维护
 
 **Kubernetes 上的声明式 Agent 运行时框架，供团队构建可移植 agentic 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mckinsey/agents-at-scale-ark 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-15", "2026-12-19", "2026-12-30"]
-    y-axis "stars" 442 --> 448
-    line [443, 444, 445, 446, 447, 447]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-15", "2026-12-19", "2026-12-31"]
+    y-axis "stars" 442 --> 449
+    line [443, 444, 445, 446, 447, 448]
 ```
 
-2026-12-01 443 → 2026-12-30 447（+4）
+2026-12-02 443 → 2026-12-31 448（+5）
 
 
 ---

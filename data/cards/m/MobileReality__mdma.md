@@ -46,12 +46,12 @@ MDMA 在 Markdown 中用 fenced mdma 代码块定义交互组件（表单、按�
 ```mermaid
 xychart-beta
     title "MobileReality/mdma 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 76 --> 78
     line [77, 77]
 ```
 
-2026-12-01 77 → 2026-12-30 77（+0）
+2026-12-02 77 → 2026-12-31 77（+0）
 
 
 ---

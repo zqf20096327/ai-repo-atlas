@@ -1,6 +1,6 @@
 # nick-devvv/boneify
 
-⭐ 3 · TypeScript · 推送 2026-11-15 · [GitHub](https://github.com/nick-devvv/boneify) · [官网](https://boneify.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **逐句核对 AI 输出与原文档并在 PDF 上标证的可运行工具**
 

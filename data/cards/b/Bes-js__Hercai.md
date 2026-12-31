@@ -1,6 +1,6 @@
 # Bes-js/Hercai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 85 · Swift · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Bes-js/Hercai) · [官网](https://discord.gg/css) · 个人维护
 
 **macOS 原生语音优先 AI 桌面助手，带灵动岛与 AI 光标**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Bes-js/Hercai 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 83 --> 85
-    line [84, 84]
+    x-axis ["2026-12-28", "2026-12-31"]
+    y-axis "stars" 83 --> 86
+    line [84, 85]
 ```
 
-2026-12-28 84 → 2026-12-29 84（+0）
+2026-12-28 84 → 2026-12-31 85（+1）
 
 
 ---

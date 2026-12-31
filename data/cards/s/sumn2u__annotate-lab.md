@@ -1,6 +1,6 @@
 # sumn2u/annotate-lab
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 128 · JavaScript · MIT · 推送 2026-06-10 · [GitHub](https://github.com/sumn2u/annotate-lab) · [官网](https://annotate-docs.dwaste.live/) · 个人维护
 
 **开源图像标注工具：为机器学习数据集创建做图像标注**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sumn2u/annotate-lab 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 127 --> 129
     line [128, 128]
 ```
 
-2026-11-30 128 → 2026-12-29 128（+0）
+2026-12-01 128 → 2026-12-31 128（+0）
 
 
 ---

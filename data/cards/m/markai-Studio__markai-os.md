@@ -40,6 +40,18 @@
 > L6:  A free, open-source Linux distro based on Kubuntu, with a voice agent at its core. Its safety brakes live in code, 
 > L32: The AI only proposes. Every action goes through `decidir()` in `v3/nucleo/frenos.py` before anything is touched. Le
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "markai-Studio/markai-os 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `c2052e6d40c3` · [字段定义](../../DATASET.md)*

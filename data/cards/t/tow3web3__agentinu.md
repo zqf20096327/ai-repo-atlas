@@ -1,6 +1,6 @@
 # tow3web3/agentinu
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · HTML · 推送 2026-02-25 · [GitHub](https://github.com/tow3web3/agentinu) · [官网](https://www.agentinu.dog/) · 个人维护
 
 **Solana 上的 memecoin 自动交易 agent，向代币持有者分配利润**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tow3web3/agentinu 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

@@ -42,6 +42,18 @@
 > L9:  Live flight status and flight webhooks as tools for your AI assistant.
 > L96: Parameters carry the API's own names (`carrier`, `flightNumber`, `date`, `origin`, `webhookUrl`, `Idempotency-Key`,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FlightByte-dev/flightbyte-mcp 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-30 13 → 2026-12-31 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ca6679858196` · [字段定义](../../DATASET.md)*

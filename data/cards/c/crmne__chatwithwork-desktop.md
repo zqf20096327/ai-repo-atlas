@@ -1,6 +1,6 @@
 # crmne/chatwithwork-desktop
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Rust · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/crmne/chatwithwork-desktop) · [官网](https://chatwithwork.com) · 组织维护
 
 **让 Chat with Work 的聊天与机器人读写本地文件、跑命令的桌面端**
 
@@ -11,7 +11,7 @@ Chat with Work 的桌面客户端，覆盖 Mac/Windows/Linux：授权云端的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Chat with Work 的桌面客户端，覆盖 Mac/Windows/Linux：授权云端的�
 ```mermaid
 xychart-beta
     title "crmne/chatwithwork-desktop 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-21", "2026-12-31"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-31 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # HenBOMB/Polyfish
 
-⭐ 23 · Rust · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/HenBOMB/Polyfish) · 个人维护
+⭐ 23 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/HenBOMB/Polyfish) · 个人维护
 
 **Polytopia 开源 Rust 游戏引擎与自对弈 AI 训练工具集**
 
@@ -45,12 +45,12 @@ Polyfish 是用 Rust 实现的《The Battle of Polytopia》游戏引擎，复刻
 ```mermaid
 xychart-beta
     title "HenBOMB/Polyfish 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-17", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-17", "2026-12-31"]
     y-axis "stars" 18 --> 24
     line [19, 20, 21, 22, 23, 23]
 ```
 
-2026-12-01 19 → 2026-12-30 23（+4）
+2026-12-02 19 → 2026-12-31 23（+4）
 
 
 ---

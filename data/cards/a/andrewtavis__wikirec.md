@@ -1,6 +1,6 @@
 # andrewtavis/wikirec
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Python · BSD-3-Clause · 推送 2026-02-21 · [GitHub](https://github.com/andrewtavis/wikirec) · 个人维护
 
 **基于维基百科数据的内容推荐引擎框架**
 
@@ -11,7 +11,7 @@ wikirec 是一个 Python 推荐框架：从任意语言的维基百科 dump 下�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ wikirec 是一个 Python 推荐框架：从任意语言的维基百科 dump 下�
 ```mermaid
 xychart-beta
     title "andrewtavis/wikirec 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 20 --> 23
     line [22, 21, 21]
 ```
 
-2026-11-30 22 → 2026-12-29 21（-1）
+2026-12-01 22 → 2026-12-31 21（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # hherb/primer
 
-⭐ 13 · Rust · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/hherb/primer) · [官网](https://primer-ai.org/) · 个人维护
+⭐ 14 · Rust · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/hherb/primer) · [官网](https://primer-ai.org/) · 个人维护
 
 **面向儿童的苏格拉底式 AI 学习伴侣，支持本地离线运行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hherb/primer 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-12-01 11 → 2026-12-30 13（+2）
+2026-12-02 11 → 2026-12-31 14（+3）
 
 
 ---

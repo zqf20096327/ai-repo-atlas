@@ -1,6 +1,6 @@
 # explosion/spacy-layout
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 915 · Python · MIT · 推送 2026-03-27 · [GitHub](https://github.com/explosion/spacy-layout) · 组织维护
 
 **spaCy 插件：将 PDF/Word 等文档转为结构化 Doc 对象**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "explosion/spacy-layout 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 914 --> 916
     line [915, 915]
 ```
 
-2026-11-30 915 → 2026-12-29 915（+0）
+2026-12-01 915 → 2026-12-31 915（+0）
 
 
 ---

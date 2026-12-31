@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-Coding-Plan-MCP
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 105 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Coding-Plan-MCP) · [官网](https://www.minimax.io/platform) · 组织维护 · 中文 README
 
 **面向编码用户的 MiniMax MCP 服务器：网页搜索与图像理解工具**
 
@@ -11,7 +11,7 @@ MiniMax 官方维护的专用 Model Context Protocol (MCP) 服务器，面向 co
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ MiniMax 官方维护的专用 Model Context Protocol (MCP) 服务器，面向 co
 ```mermaid
 xychart-beta
     title "MiniMax-AI/MiniMax-Coding-Plan-MCP 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-07", "2026-12-19", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 100 --> 105
-    line [102, 101, 102, 103, 104, 104]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-07", "2026-12-19", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 100 --> 106
+    line [102, 101, 102, 103, 104, 105]
 ```
 
-2026-11-30 102 → 2026-12-29 104（+2）
+2026-12-01 102 → 2026-12-31 105（+3）
 
 
 ---

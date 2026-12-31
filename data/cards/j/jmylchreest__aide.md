@@ -1,6 +1,6 @@
 # jmylchreest/aide
 
-⭐ 19 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/jmylchreest/aide) · [官网](https://jmylchreest.github.io/aide/) · 个人维护
+⭐ 19 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/jmylchreest/aide) · [官网](https://jmylchreest.github.io/aide/) · 个人维护
 
 **为 AI 编码助手提供持久记忆与多智能体编排的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jmylchreest/aide 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-01 19 → 2026-12-30 19（+0）
+2026-12-02 19 → 2026-12-31 19（+0）
 
 
 ---

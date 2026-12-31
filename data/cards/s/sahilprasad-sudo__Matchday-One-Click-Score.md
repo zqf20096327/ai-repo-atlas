@@ -1,6 +1,6 @@
 # sahilprasad-sudo/Matchday-One-Click-Score
 
-⭐ 16 · Swift · 推送 2026-12-29 · [GitHub](https://github.com/sahilprasad-sudo/Matchday-One-Click-Score) · [官网](https://apps.apple.com/us/app/matchday-one-click-score/id6851380205) · 个人维护
+⭐ 98 · Swift · 推送 2026-12-29 · [GitHub](https://github.com/sahilprasad-sudo/Matchday-One-Click-Score) · [官网](https://apps.apple.com/us/app/matchday-one-click-score/id6851380205) · 个人维护
 
 **iOS 球迷应用：赛程/积分榜/战术板与内置 AI 赛事分析**
 
@@ -41,6 +41,18 @@
 > L3: A SwiftUI iOS football companion app for browsing fixtures, exploring leagues, viewing match details and pitch tacti
 > L36: ## Further Update (v1.1 — AI Match Analyst)
 > L38: A subsequent update introduced a built-in AI analyst powered by a lightweight Swift prompt-chaining layer with supp
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sahilprasad-sudo/Matchday-One-Click-Score 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 8 --> 106
+    line [16, 98]
+```
+
+2026-12-30 16 → 2026-12-31 98（+82）
 
 
 ---

@@ -1,6 +1,6 @@
 # jmcquiggan/Deepfake-Workshop
 
-⭐ 9 · 推送 2026-11-25 · [GitHub](https://github.com/jmcquiggan/Deepfake-Workshop) · [官网](https://www.antisyphontraining.com/product/workshop-build-a-deepfake-learn-the-defense/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Deepfake 研讨会的配套资源仓库**
 

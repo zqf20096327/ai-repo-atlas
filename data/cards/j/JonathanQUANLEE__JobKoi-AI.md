@@ -1,6 +1,6 @@
 # JonathanQUANLEE/JobKoi-AI
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 43 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/JonathanQUANLEE/JobKoi-AI) · [官网](https://jonathanquanlee.github.io/bosszhipin-job-bot-site/) · 个人维护 · 中文 README
 
 **求职者的多平台自动化投递桌面客户端，带 AI 管家与简历精修**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JonathanQUANLEE/JobKoi-AI 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-18", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 33 --> 41
-    line [34, 35, 36, 38, 39, 40, 40]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-18", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 33 --> 44
+    line [34, 35, 36, 38, 39, 40, 43]
 ```
 
-2026-11-30 34 → 2026-12-29 40（+6）
+2026-12-01 34 → 2026-12-31 43（+9）
 
 
 ---

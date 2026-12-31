@@ -1,6 +1,6 @@
 # DegangWang97/IEEE_TGRS_PDBSNet
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · Python · GPL-2.0 · 推送 2026-07-14 · [GitHub](https://github.com/DegangWang97/IEEE_TGRS_PDBSNet) · [官网](https://ieeexplore.ieee.org/abstract/document/10124448) · 个人维护
 
 **高光谱图像异常检测的自监督盲点重建网络（TGRS 2023）**
 
@@ -11,7 +11,7 @@ IEEE TGRS 2023 论文 PDBSNet 的官方 PyTorch 代码实现。面向高光谱�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ IEEE TGRS 2023 论文 PDBSNet 的官方 PyTorch 代码实现。面向高光谱�
 ```mermaid
 xychart-beta
     title "DegangWang97/IEEE_TGRS_PDBSNet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

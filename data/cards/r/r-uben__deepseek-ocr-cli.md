@@ -1,6 +1,6 @@
 # r-uben/deepseek-ocr-cli
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/r-uben/deepseek-ocr-cli) · 个人维护
 
 **本地 OCR 命令行工具：用 DeepSeek 视觉模型识别文档与图片**
 
@@ -11,7 +11,7 @@ Python 编写的命令行 OCR 工具，调用 DeepSeek 视觉模型将 PDF 与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Python 编写的命令行 OCR 工具，调用 DeepSeek 视觉模型将 PDF 与�
 ```mermaid
 xychart-beta
     title "r-uben/deepseek-ocr-cli 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # xugulin/wangpan-manager
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 21 · Python · 推送 2026-09-22 · [GitHub](https://github.com/xugulin/wangpan-manager) · [官网](https://github.com/xugulin/wangpan-manager) · 个人维护 · 中文 README
 
 **免安装桌面网盘管家：跨网盘互传、在线播放与 AI 字幕**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xugulin/wangpan-manager 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 14 --> 21
-    line [15, 16, 17, 18, 19, 20, 20]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 14 --> 22
+    line [15, 16, 17, 18, 19, 20, 21]
 ```
 
-2026-11-30 15 → 2026-12-29 20（+5）
+2026-12-01 15 → 2026-12-31 21（+6）
 
 
 ---

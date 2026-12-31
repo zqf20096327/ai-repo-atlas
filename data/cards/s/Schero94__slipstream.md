@@ -1,6 +1,6 @@
 # Schero94/slipstream
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · Rust · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Schero94/slipstream) · [官网](https://schero94.github.io/slipstream/) · 个人维护
 
 **从 SSD 流式加载 MoE 模型的 macOS 本地推理应用**
 
@@ -11,7 +11,7 @@ Slipstream 是 llama.cpp 的分支，将 MoE 专家权重从 SSD 流式读入有
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Slipstream 是 llama.cpp 的分支，将 MoE 专家权重从 SSD 流式读入有
 ```mermaid
 xychart-beta
     title "Schero94/slipstream 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-22", "2026-12-31"]
     y-axis "stars" 10 --> 17
     line [11, 12, 13, 15, 16, 16]
 ```
 
-2026-11-30 11 → 2026-12-29 16（+5）
+2026-12-01 11 → 2026-12-31 16（+5）
 
 
 ---

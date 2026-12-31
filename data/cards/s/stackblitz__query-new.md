@@ -1,6 +1,6 @@
 # stackblitz/query-new
 
-⭐ 90 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/stackblitz/query-new) · [官网](https://bolt.new/query) · 组织维护
+⭐ 90 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/stackblitz/query-new) · [官网](https://bolt.new/query) · 组织维护
 
 **自托管分析 agent：用自然语言查询数据仓库并生成图表**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "stackblitz/query-new 星数(近 7 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-30"]
+    title "stackblitz/query-new 星数(近 8 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-30", "2026-12-31"]
     y-axis "stars" 32 --> 95
-    line [37, 53, 82, 87, 88, 89, 90]
+    line [37, 53, 82, 87, 88, 89, 90, 90]
 ```
 
-2026-12-17 37 → 2026-12-30 90（+53）
+2026-12-17 37 → 2026-12-31 90（+53）
 
 
 ---

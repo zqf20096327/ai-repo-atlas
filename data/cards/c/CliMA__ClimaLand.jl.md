@@ -1,6 +1,6 @@
 # CliMA/ClimaLand.jl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 76 · Julia · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/CliMA/ClimaLand.jl) · [官网](https://clima.github.io/ClimaLand.jl/) · 组织维护
 
 **面向科研的可模块化、GPU 兼容的陆面过程模拟模型**
 
@@ -11,7 +11,7 @@ CliMA 地球系统模型的陆面分量代码库，以 Julia 编写，可单独�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ CliMA 地球系统模型的陆面分量代码库，以 Julia 编写，可单独�
 ```mermaid
 xychart-beta
     title "CliMA/ClimaLand.jl 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 73 --> 76
-    line [74, 75, 75]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 73 --> 77
+    line [74, 75, 76]
 ```
 
-2026-11-30 74 → 2026-12-29 75（+1）
+2026-12-01 74 → 2026-12-31 76（+2）
 
 
 ---

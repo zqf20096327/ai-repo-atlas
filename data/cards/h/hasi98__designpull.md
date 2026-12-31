@@ -1,6 +1,6 @@
 # hasi98/designpull
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 56 · JavaScript · MIT · 推送 2026-05-02 · [GitHub](https://github.com/hasi98/designpull) · 个人维护
 
 **从任意网站生成 Google Stitch 兼容 DESIGN.md 的 Chrome 扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hasi98/designpull 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
     y-axis "stars" 54 --> 57
     line [55, 56, 56]
 ```
 
-2026-11-30 55 → 2026-12-29 56（+1）
+2026-12-01 55 → 2026-12-31 56（+1）
 
 
 ---

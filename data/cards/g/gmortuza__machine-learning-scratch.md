@@ -1,6 +1,6 @@
 # gmortuza/machine-learning-scratch
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Jupyter Notebook · 推送 2026-01-04 · [GitHub](https://github.com/gmortuza/machine-learning-scratch) · 个人维护
 
 **从零实现主流机器学习算法的教学型代码库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gmortuza/machine-learning-scratch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

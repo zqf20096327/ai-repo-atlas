@@ -1,6 +1,6 @@
 # PaddlePaddle/benchmark
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 81 · Python · 推送 2026-04-07 · [GitHub](https://github.com/PaddlePaddle/benchmark) · 组织维护 · 中文 README
 
 **PaddlePaddle v1.5.0 训练性能与显存占用基准测试报告**
 
@@ -46,12 +46,12 @@ PaddlePaddle 官方基准测试仓库：针对 v1.5.0 版本，在 CV（SE-ResNe
 ```mermaid
 xychart-beta
     title "PaddlePaddle/benchmark 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-11-30 81 → 2026-12-29 81（+0）
+2026-12-01 81 → 2026-12-31 81（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # MajoorWaldi/ComfyUI-Majoor-OmniCam
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 102 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/MajoorWaldi/ComfyUI-Majoor-OmniCam) · 个人维护
 
 **ComfyUI 相机布局与动画插件：为视频模型编排镜头运动**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MajoorWaldi/ComfyUI-Majoor-OmniCam 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-25", "2026-12-31"]
     y-axis "stars" 95 --> 103
     line [96, 97, 99, 100, 101, 102, 102]
 ```
 
-2026-11-30 96 → 2026-12-29 102（+6）
+2026-12-01 96 → 2026-12-31 102（+6）
 
 
 ---

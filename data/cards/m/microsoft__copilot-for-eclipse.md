@@ -1,6 +1,6 @@
 # microsoft/copilot-for-eclipse
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 133 · Java · MIT · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/copilot-for-eclipse) · [官网](https://marketplace.eclipse.org/content/github-copilot) · 组织维护
 
 **为 Eclipse IDE 提供代码补全与对话式 AI 编程助手的插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/copilot-for-eclipse 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-22", "2026-12-31"]
     y-axis "stars" 129 --> 134
     line [130, 132, 133, 133]
 ```
 
-2026-11-30 130 → 2026-12-29 133（+3）
+2026-12-01 130 → 2026-12-31 133（+3）
 
 
 ---

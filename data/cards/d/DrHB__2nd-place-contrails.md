@@ -1,6 +1,6 @@
 # DrHB/2nd-place-contrails
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Python · 推送 2026-01-28 · [GitHub](https://github.com/DrHB/2nd-place-contrails) · 个人维护
 
 **卫星图像尾迹检测的多编码器分割模型实现**
 
@@ -45,12 +45,12 @@ Google Research 主办 Kaggle 竞赛的第二名解决方案（954 支队伍）�
 ```mermaid
 xychart-beta
     title "DrHB/2nd-place-contrails 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

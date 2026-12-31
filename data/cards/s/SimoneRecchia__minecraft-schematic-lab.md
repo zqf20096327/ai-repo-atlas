@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SimoneRecchia/minecraft-schematic-lab 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-25 11 → 2026-12-30 11（+0）
+2026-12-25 11 → 2026-12-31 11（+0）
 
 
 ---

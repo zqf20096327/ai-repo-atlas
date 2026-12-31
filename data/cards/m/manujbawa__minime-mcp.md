@@ -1,6 +1,6 @@
 # manujbawa/minime-mcp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · JavaScript · NOASSERTION · 推送 2026-02-11 · [GitHub](https://github.com/manujbawa/minime-mcp) · [官网](https://recallium.ai) · 个人维护
 
 **已更名为 Recallium 的开发者 AI 助手通用记忆层**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "manujbawa/minime-mcp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

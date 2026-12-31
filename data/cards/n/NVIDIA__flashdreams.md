@@ -1,6 +1,6 @@
 # NVIDIA/flashdreams
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 555 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/flashdreams) · [官网](https://nvidia.github.io/flashdreams/) · 组织维护
 
 **面向交互式自回归视频与世界模型的高性能推理服务库**
 
@@ -11,7 +11,7 @@ NVIDIA 维护的推理与 serving 库，面向交互式自回归视频模型与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ NVIDIA 维护的推理与 serving 库，面向交互式自回归视频模型与�
 ```mermaid
 xychart-beta
     title "NVIDIA/flashdreams 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-14", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 548 --> 554
-    line [550, 549, 550, 551, 553, 553]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-14", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 548 --> 556
+    line [550, 549, 550, 551, 553, 555]
 ```
 
-2026-11-30 550 → 2026-12-29 553（+3）
+2026-12-01 550 → 2026-12-31 555（+5）
 
 
 ---

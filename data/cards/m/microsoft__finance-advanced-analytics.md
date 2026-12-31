@@ -1,6 +1,6 @@
 # microsoft/finance-advanced-analytics
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · TeX · 推送 2026-09-15 · [GitHub](https://github.com/microsoft/finance-advanced-analytics) · [官网](https://microsoft.github.io/finance-advanced-analytics/) · 组织维护
 
 **微软财务高级分析团队的解决方案示例与学习内容仓库**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/finance-advanced-analytics 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

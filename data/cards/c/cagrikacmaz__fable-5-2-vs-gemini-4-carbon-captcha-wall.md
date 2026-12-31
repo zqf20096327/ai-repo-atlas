@@ -1,6 +1,6 @@
 # cagrikacmaz/fable-5-2-vs-gemini-4-carbon-captcha-wall
 
-⭐ 3 · HTML · 推送 2026-11-14 · [GitHub](https://github.com/cagrikacmaz/fable-5-2-vs-gemini-4-carbon-captcha-wall) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **两个 AI 模型各自构建反 AI 验证码的实验记录仓库**
 

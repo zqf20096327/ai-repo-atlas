@@ -1,6 +1,6 @@
 # hendersontrent/correctR
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 29 · R · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/hendersontrent/correctR) · [官网](https://hendersontrent.github.io/correctR/) · 个人维护
 
 **R 包：为相关样本上的 ML 模型比较计算校正检验统计量**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hendersontrent/correctR 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-12-16 29 → 2026-12-29 29（+0）
+2026-12-16 29 → 2026-12-31 29（+0）
 
 
 ---

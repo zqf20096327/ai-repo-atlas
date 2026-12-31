@@ -1,6 +1,6 @@
 # its-ahoh/codey
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/its-ahoh/codey) · [官网](https://its-ahoh.github.io/codey/) · 个人维护 · 中文 README
+⭐ 19 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/its-ahoh/codey) · [官网](https://its-ahoh.github.io/codey/) · 个人维护 · 中文 README
 
 **多 agent 编排工作台：集中调度多种编码 agent CLI**
 
@@ -47,12 +47,12 @@ Codey 是面向已使用 Claude Code、Codex、OpenCode 等 coding agent CLI 的
 ```mermaid
 xychart-beta
     title "its-ahoh/codey 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-17", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-17", "2026-12-31"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-12-01 18 → 2026-12-30 19（+1）
+2026-12-02 18 → 2026-12-31 19（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # jcpsimmons/refusal-dimmer
 
-⭐ 66 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jcpsimmons/refusal-dimmer) · [官网](https://youtu.be/Usj1YKb5-ss) · 个人维护
+⭐ 68 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jcpsimmons/refusal-dimmer) · [官网](https://youtu.be/Usj1YKb5-ss) · 个人维护
 
 **在运行时关闭 Gemma 4 12B 拒绝行为的研究脚本集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jcpsimmons/refusal-dimmer 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 55 --> 67
-    line [56, 60, 63, 64, 66]
+    title "jcpsimmons/refusal-dimmer 星数(近 6 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 55 --> 69
+    line [56, 60, 63, 64, 66, 68]
 ```
 
-2026-12-17 56 → 2026-12-30 66（+10）
+2026-12-17 56 → 2026-12-31 68（+12）
 
 
 ---

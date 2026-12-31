@@ -1,6 +1,6 @@
 # Tushar-Pandey-31/Critikal
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-05-09 · [GitHub](https://github.com/Tushar-Pandey-31/Critikal) · [官网](https://critikalai.com) · 个人维护
 
 **自主智能合约安全审计 agent：定位漏洞并生成 Foundry PoC**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Tushar-Pandey-31/Critikal 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # poipoi300/auto-sd-krita-ext-xl
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/poipoi300/auto-sd-krita-ext-xl) · 个人维护
 
 **Krita 插件：在画布内调用 AUTOMATIC1111 WebUI 生成图像**
 
@@ -11,7 +11,7 @@ Krita 绘图软件的 Stable Diffusion 插件，Fork 自 auto-sd-paint-ext，已
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Krita 绘图软件的 Stable Diffusion 插件，Fork 自 auto-sd-paint-ext，已
 ```mermaid
 xychart-beta
     title "poipoi300/auto-sd-krita-ext-xl 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-12-28 36 → 2026-12-29 36（+0）
+2026-12-28 36 → 2026-12-31 36（+0）
 
 
 ---

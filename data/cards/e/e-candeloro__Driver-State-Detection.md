@@ -1,6 +1,6 @@
 # e-candeloro/Driver-State-Detection
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 159 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/e-candeloro/Driver-State-Detection) · 组织维护
 
 **基于摄像头的驾驶员注意力状态实时监测系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "e-candeloro/Driver-State-Detection 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 158 --> 160
     line [159, 159]
 ```
 
-2026-11-30 159 → 2026-12-29 159（+0）
+2026-12-01 159 → 2026-12-31 159（+0）
 
 
 ---

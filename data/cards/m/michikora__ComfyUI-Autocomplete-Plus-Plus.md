@@ -1,6 +1,6 @@
 # michikora/ComfyUI-Autocomplete-Plus-Plus
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/michikora/ComfyUI-Autocomplete-Plus-Plus) · 个人维护
 
 **ComfyUI 提示词输入辅助扩展：补全、格式化与动态展开**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "michikora/ComfyUI-Autocomplete-Plus-Plus 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-11-30 17 → 2026-12-29 18（+1）
+2026-12-01 17 → 2026-12-31 19（+2）
 
 
 ---

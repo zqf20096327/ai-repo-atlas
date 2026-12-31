@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "youssefHosni/Awesome-AI-Data-Guided-Projects 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-26", "2026-12-31"]
     y-axis "stars" 718 --> 720
     line [719, 719]
 ```
 
-2026-12-26 719 → 2026-12-30 719（+0）
+2026-12-26 719 → 2026-12-31 719（+0）
 
 
 ---

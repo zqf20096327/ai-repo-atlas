@@ -1,6 +1,6 @@
 # Saganaki22/ComfyUI-Raon-OpenTTS
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/Saganaki22/ComfyUI-Raon-OpenTTS) · [官网](https://huggingface.co/drbaph/Raon-OpenTTS-comfyui) · 个人维护 · 中文 README
 
 **为 ComfyUI 提供 Raon-OpenTTS 零样本语音克隆节点**
 
@@ -11,7 +11,7 @@ KRAFTON Raon-OpenTTS（F5-TTS 风格 CFM/DiT + HiFi-GAN，16 kHz 英语）的 Co
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ KRAFTON Raon-OpenTTS（F5-TTS 风格 CFM/DiT + HiFi-GAN，16 kHz 英语）的 Co
 ```mermaid
 xychart-beta
     title "Saganaki22/ComfyUI-Raon-OpenTTS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

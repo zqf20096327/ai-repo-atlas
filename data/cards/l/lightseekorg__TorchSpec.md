@@ -1,6 +1,6 @@
 # lightseekorg/TorchSpec
 
-⭐ 289 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lightseekorg/TorchSpec) · [官网](https://pytorch.org/blog/torchspec-speculative-decoding-training-at-scale/) · 组织维护
+⭐ 290 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lightseekorg/TorchSpec) · [官网](https://pytorch.org/blog/torchspec-speculative-decoding-training-at-scale/) · 组织维护
 
 **训练推测解码草稿模型的 PyTorch 原生训练框架**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "lightseekorg/TorchSpec 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-19", "2026-12-24", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 271 --> 290
-    line [272, 273, 275, 276, 277, 278, 289]
+    title "lightseekorg/TorchSpec 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-19", "2026-12-24", "2026-12-26", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 271 --> 291
+    line [272, 273, 275, 276, 277, 278, 289, 290]
 ```
 
-2026-12-01 272 → 2026-12-30 289（+17）
+2026-12-02 272 → 2026-12-31 290（+18）
 
 
 ---

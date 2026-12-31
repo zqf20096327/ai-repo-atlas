@@ -1,6 +1,6 @@
 # theexperiencecompany/gaia
 
-⭐ 346 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/theexperiencecompany/gaia) · [官网](https://heygaia.io) · 组织维护
+⭐ 347 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/theexperiencecompany/gaia) · [官网](https://heygaia.io) · 组织维护
 
 **面向个人用户的日常自动化 AI 助理：管理邮件、日历与待办**
 
@@ -47,12 +47,12 @@ GAIA 是一个开源个人 AI 助理：接入 Gmail 后每日自动分类邮件�
 ```mermaid
 xychart-beta
     title "theexperiencecompany/gaia 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-12", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 335 --> 347
-    line [336, 337, 338, 337, 339, 341, 342, 346]
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 336 --> 348
+    line [337, 338, 337, 339, 341, 342, 346, 347]
 ```
 
-2026-12-01 336 → 2026-12-30 346（+10）
+2026-12-02 337 → 2026-12-31 347（+10）
 
 
 ---

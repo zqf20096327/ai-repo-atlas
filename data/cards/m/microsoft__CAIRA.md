@@ -1,6 +1,6 @@
 # microsoft/CAIRA
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 230 · TypeScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/microsoft/CAIRA) · [官网](https://microsoft.github.io/CAIRA/) · 组织维护
 
 **面向构建 Azure AI 方案的编码代理参考架构库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/CAIRA 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-31"]
     y-axis "stars" 228 --> 231
     line [230, 229, 230, 230]
 ```
 
-2026-11-30 230 → 2026-12-29 230（+0）
+2026-12-01 230 → 2026-12-31 230（+0）
 
 
 ---

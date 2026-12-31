@@ -1,6 +1,6 @@
 # IDA-HumanCapital/fife
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 23 · Python · NOASSERTION · 推送 2026-03-27 · [GitHub](https://github.com/IDA-HumanCapital/fife) · 组织维护
 
 **面向面板数据的离散时间生存分析与多变量时序预测库**
 
@@ -11,7 +11,7 @@ FIFE 是 Python 库，将离散时间生存分析（含竞争风险）与多变�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ FIFE 是 Python 库，将离散时间生存分析（含竞争风险）与多变�
 ```mermaid
 xychart-beta
     title "IDA-HumanCapital/fife 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

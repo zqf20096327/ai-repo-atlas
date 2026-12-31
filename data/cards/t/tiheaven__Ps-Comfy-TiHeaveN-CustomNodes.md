@@ -1,6 +1,6 @@
 # tiheaven/Ps-Comfy-TiHeaveN-CustomNodes
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 47 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tiheaven/Ps-Comfy-TiHeaveN-CustomNodes) · 个人维护 · 中文 README
 
 **在 Photoshop 中调用 ComfyUI 工作流生图的节点与插件组合**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tiheaven/Ps-Comfy-TiHeaveN-CustomNodes 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 47 --> 49
-    line [48, 48]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 46 --> 49
+    line [48, 47]
 ```
 
-2026-11-30 48 → 2026-12-29 48（+0）
+2026-12-01 48 → 2026-12-31 47（-1）
 
 
 ---

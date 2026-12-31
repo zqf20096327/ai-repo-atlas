@@ -1,6 +1,6 @@
 # NoblerWorks-HQ/minecraft-agentic
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/NoblerWorks-HQ/minecraft-agentic) · [官网](https://noblerworks.com/) · 组织维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/NoblerWorks-HQ/minecraft-agentic) · [官网](https://noblerworks.com/) · 组织维护
 
 **多 agent LLM 团队在 Minecraft 中按一句提示自动建造，浏览器观看**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NoblerWorks-HQ/minecraft-agentic 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-18", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-18", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 11 --> 17
+    line [12, 13, 14, 15, 16]
 ```
 
-2026-12-01 12 → 2026-12-30 15（+3）
+2026-12-02 12 → 2026-12-31 16（+4）
 
 
 ---

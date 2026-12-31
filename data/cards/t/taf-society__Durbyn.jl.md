@@ -1,6 +1,6 @@
 # taf-society/Durbyn.jl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 101 · Julia · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/taf-society/Durbyn.jl) · [官网](https://taf-society.github.io/Durbyn.jl/dev) · 组织维护
 
 **Julia 时间序列预测包：公式接口声明式拟合多类预测模型**
 
@@ -11,7 +11,7 @@ TAFS（维也纳注册非营利协会）维护的开源 Julia 包，提供指数
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ TAFS（维也纳注册非营利协会）维护的开源 Julia 包，提供指数
 ```mermaid
 xychart-beta
     title "taf-society/Durbyn.jl 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 100 --> 102
     line [101, 101]
 ```
 
-2026-11-30 101 → 2026-12-29 101（+0）
+2026-12-01 101 → 2026-12-31 101（+0）
 
 
 ---

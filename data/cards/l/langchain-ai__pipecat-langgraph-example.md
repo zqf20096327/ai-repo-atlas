@@ -1,6 +1,6 @@
 # langchain-ai/pipecat-langgraph-example
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · Python · 推送 2026-10-12 · [GitHub](https://github.com/langchain-ai/pipecat-langgraph-example) · 组织维护
 
 **LangGraph 多智能体交接的示例语音客服（健身房）**
 
@@ -46,12 +46,12 @@ LangChain 官方示例项目：用 LangGraph 构建的虚构健身房客服智�
 ```mermaid
 xychart-beta
     title "langchain-ai/pipecat-langgraph-example 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ctlab/ITMO_FS
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 148 · Python · BSD-3-Clause · 推送 2026-07-21 · [GitHub](https://github.com/ctlab/ITMO_FS) · 组织维护
 
 **Python 特征选择工具箱：统一接口实现数十种算法**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ctlab/ITMO_FS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 147 --> 149
     line [148, 148]
 ```
 
-2026-11-30 148 → 2026-12-29 148（+0）
+2026-12-01 148 → 2026-12-31 148（+0）
 
 
 ---

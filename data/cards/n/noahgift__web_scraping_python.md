@@ -1,6 +1,6 @@
 # noahgift/web_scraping_python
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 27 · Jupyter Notebook · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/web_scraping_python) · [官网](https://www.amazon.com/Pragmatic-AI-Introduction-Cloud-based-Learning/dp/0134863860) · 个人维护
 
 **Python 网页抓取教程：含 AWS Lambda/Step Functions 无服务器编排**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "noahgift/web_scraping_python 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 27（+0）
 
 
 ---

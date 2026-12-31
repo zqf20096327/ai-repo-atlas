@@ -1,6 +1,6 @@
 # beacoder/gptel-agent-harness
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Emacs Lisp · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/beacoder/gptel-agent-harness) · 个人维护
 
 **为 Emacs gptel-agent 增加可靠自主编码代理行为的执行套件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "beacoder/gptel-agent-harness 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-31 12（+1）
 
 
 ---

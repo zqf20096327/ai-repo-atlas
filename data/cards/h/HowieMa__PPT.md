@@ -1,6 +1,6 @@
 # HowieMa/PPT
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 63 · Python · 推送 2026-06-01 · [GitHub](https://github.com/HowieMa/PPT) · 个人维护
 
 **ECCV 2022 论文官方代码：token 剪枝的人体姿态估计 Transformer**
 
@@ -45,12 +45,12 @@ ECCV 2022 论文 "token-Pruned Pose Transformer" 的官方开源实现，面向�
 ```mermaid
 xychart-beta
     title "HowieMa/PPT 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-30 63 → 2026-12-29 63（+0）
+2026-12-01 63 → 2026-12-31 63（+0）
 
 
 ---

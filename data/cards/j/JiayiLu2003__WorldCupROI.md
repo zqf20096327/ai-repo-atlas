@@ -1,6 +1,6 @@
 # JiayiLu2003/WorldCupROI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 115 · Python · 推送 2026-10-09 · [GitHub](https://github.com/JiayiLu2003/WorldCupROI) · [官网](https://github.com/2417467487-hub/WorldCupROI) · 个人维护
 
 **世界杯赞助 ROI 决策平台：比赛数据+文本信号预测与风险分析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JiayiLu2003/WorldCupROI 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 114 --> 131
     line [130, 118, 115, 115]
 ```
 
-2026-11-30 130 → 2026-12-29 115（-15）
+2026-12-01 130 → 2026-12-31 115（-15）
 
 
 ---

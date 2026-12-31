@@ -1,6 +1,6 @@
 # jiiim/ds-menu-bar
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Swift · MIT · 推送 2026-12-29 · [GitHub](https://github.com/jiiim/ds-menu-bar) · 个人维护
 
 **管理本地 ds4-server 进程的 macOS 菜单栏控制面板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jiiim/ds-menu-bar 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-22", "2026-12-31"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-30 18 → 2026-12-29 20（+2）
+2026-12-01 18 → 2026-12-31 20（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # airtaxi/LidGuard
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/airtaxi/LidGuard) · [官网](https://www.nuget.org/packages/lidguard) · 个人维护
 
 **合盖后让本地 AI 编码 agent 会话继续运行并按时休眠的工具**
 
@@ -11,7 +11,7 @@ LidGuard 是一个电源管理 CLI（.NET NativeAOT 全局工具），面向本�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ LidGuard 是一个电源管理 CLI（.NET NativeAOT 全局工具），面向本�
 ```mermaid
 xychart-beta
     title "airtaxi/LidGuard 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

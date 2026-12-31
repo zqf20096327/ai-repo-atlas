@@ -1,6 +1,6 @@
 # adn-dan/taxonero
 
-⭐ 32 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/adn-dan/taxonero) · 个人维护 · 中文 README
+⭐ 32 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/adn-dan/taxonero) · 个人维护 · 中文 README
 
 **自托管照片物种识别服务：接入 Immich 自动鉴定并写回标签**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "adn-dan/taxonero 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "adn-dan/taxonero 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 30 --> 33
-    line [31, 32]
+    line [31, 32, 32]
 ```
 
-2026-12-01 31 → 2026-12-30 32（+1）
+2026-12-02 31 → 2026-12-31 32（+1）
 
 
 ---

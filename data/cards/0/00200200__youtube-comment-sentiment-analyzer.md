@@ -1,6 +1,6 @@
 # 00200200/youtube-comment-sentiment-analyzer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 39 · TypeScript · 推送 2026-10-28 · [GitHub](https://github.com/00200200/youtube-comment-sentiment-analyzer) · 个人维护
 
 **分析 YouTube 评论情感的全栈 Web 应用（FastAPI+React）**
 
@@ -46,12 +46,12 @@ Emotube 是实验性全栈 Web 应用：通过 YouTube Data API 拉取视频元�
 ```mermaid
 xychart-beta
     title "00200200/youtube-comment-sentiment-analyzer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 39（+0）
 
 
 ---

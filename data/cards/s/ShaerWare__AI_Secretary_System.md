@@ -1,6 +1,6 @@
 # ShaerWare/AI_Secretary_System
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 16 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ShaerWare/AI_Secretary_System) · [官网](https://ai-sekretar24.ru/) · 组织维护
 
 **自托管 AI 销售助理：从聊天生成报价单，人工确认后发送**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ShaerWare/AI_Secretary_System 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 16（+1）
+2026-12-01 15 → 2026-12-31 16（+1）
 
 
 ---

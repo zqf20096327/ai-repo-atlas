@@ -1,6 +1,6 @@
 # PapaDanielVi/hermes-pi
 
-⭐ 10 · Shell · MIT · 推送 2026-11-30 · [GitHub](https://github.com/PapaDanielVi/hermes-pi) · [官网](https://github.com/PapaDanielVi/hermes-pi) · 个人维护
+⭐ 11 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/PapaDanielVi/hermes-pi) · [官网](https://github.com/PapaDanielVi/hermes-pi) · 个人维护
 
 **把 Hermes AI agent 自托管到树莓派的 Telegram 私人助手部署方案**
 
@@ -41,6 +41,18 @@
 > L3: Self-hosted Hermes Agent on Raspberry Pi 5 with:
 > L22: Telegram ──► Hermes Gateway (Docker) ──► LLM (Anthropic / OpenRouter / Google Antigravity)
 > L153: The installer enables voice mode by default. No API keys are needed: `scripts/04_hermes_start.sh` installs Hermes'
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PapaDanielVi/hermes-pi 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-30 10 → 2026-12-31 11（+1）
 
 
 ---

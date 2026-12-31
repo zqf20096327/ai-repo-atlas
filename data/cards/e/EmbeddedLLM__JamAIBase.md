@@ -1,6 +1,6 @@
 # EmbeddedLLM/JamAIBase
 
-⭐ 1,102 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/EmbeddedLLM/JamAIBase) · [官网](https://www.jamaibase.com/) · 组织维护
+⭐ 1,101 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/EmbeddedLLM/JamAIBase) · [官网](https://www.jamaibase.com/) · 组织维护
 
 **开源 RAG 后端平台：电子表格式 UI 构建与管理 LLM 应用**
 
@@ -46,12 +46,12 @@ JamAI Base 是开源 RAG 后端平台，内嵌 SQLite 数据库与 LanceDB 向�
 ```mermaid
 xychart-beta
     title "EmbeddedLLM/JamAIBase 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-12", "2026-12-19", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-12", "2026-12-19", "2026-12-31"]
     y-axis "stars" 1100 --> 1104
-    line [1103, 1102, 1101, 1102, 1102]
+    line [1103, 1102, 1101, 1102, 1101]
 ```
 
-2026-12-01 1,103 → 2026-12-30 1,102（-1）
+2026-12-02 1,103 → 2026-12-31 1,101（-2）
 
 
 ---

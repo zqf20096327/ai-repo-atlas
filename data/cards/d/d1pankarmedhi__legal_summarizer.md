@@ -1,6 +1,6 @@
 # d1pankarmedhi/legal_summarizer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/d1pankarmedhi/legal_summarizer) · 个人维护
 
 **给法律从业者的合同条款 RAG 摘要工具，带精确引用**
 
@@ -11,7 +11,7 @@ ClauseSense 是一个全栈 RAG 应用：上传合同 PDF（≤25MB、≤200页�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ ClauseSense 是一个全栈 RAG 应用：上传合同 PDF（≤25MB、≤200页�
 ```mermaid
 xychart-beta
     title "d1pankarmedhi/legal_summarizer 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-12-26 24 → 2026-12-29 24（+0）
+2026-12-26 24 → 2026-12-31 24（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # jmaczan/curiosity
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · C · 推送 2026-11-15 · [GitHub](https://github.com/jmaczan/curiosity) · 个人维护
 
 **从零实现底层深度学习概念的 C 语言学习项目**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "jmaczan/curiosity 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # daha1216/dsh-plugin-collection
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 22 · PowerShell · 推送 2026-11-17 · [GitHub](https://github.com/daha1216/dsh-plugin-collection) · 个人维护 · 中文 README
 
 **DSH（DeepSeek Harness）第三方插件精选目录与安装入口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "daha1216/dsh-plugin-collection 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-30 21 → 2026-12-29 22（+1）
+2026-12-01 21 → 2026-12-31 22（+1）
 
 
 ---

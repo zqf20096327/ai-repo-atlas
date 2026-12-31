@@ -1,6 +1,6 @@
 # novalgo-x/LingTrade
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 31 · TypeScript · AGPL-3.0 · 推送 2026-09-22 · [GitHub](https://github.com/novalgo-x/LingTrade) · 组织维护 · 中文 README
 
 **面向个人的 A 股 AI 投研工作站：多智能体分析与模拟交易**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "novalgo-x/LingTrade 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 30 --> 33
     line [32, 31, 31]
 ```
 
-2026-11-30 32 → 2026-12-29 31（-1）
+2026-12-01 32 → 2026-12-31 31（-1）
 
 
 ---

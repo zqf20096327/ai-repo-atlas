@@ -1,6 +1,6 @@
 # inboxpraveen/ML-Algorithms-from-scratch
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 30 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/inboxpraveen/ML-Algorithms-from-scratch) · [官网](https://inboxpraveen.github.io/projects/project-5.html) · 个人维护
 
 **为学习者用纯 NumPy 从零实现 28 种机器学习算法**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "inboxpraveen/ML-Algorithms-from-scratch 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-27", "2026-12-31"]
     y-axis "stars" 27 --> 31
     line [28, 29, 30, 30]
 ```
 
-2026-11-30 28 → 2026-12-29 30（+2）
+2026-12-01 28 → 2026-12-31 30（+2）
 
 
 ---

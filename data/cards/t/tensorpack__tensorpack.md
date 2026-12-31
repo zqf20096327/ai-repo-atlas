@@ -1,6 +1,6 @@
 # tensorpack/tensorpack
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 6,277 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/tensorpack/tensorpack) · 个人维护
 
 **面向研究者的 TensorFlow 神经网络训练接口**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tensorpack/tensorpack 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-31"]
     y-axis "stars" 6276 --> 6278
     line [6277, 6277]
 ```
 
-2026-12-23 6,277 → 2026-12-29 6,277（+0）
+2026-12-23 6,277 → 2026-12-31 6,277（+0）
 
 
 ---

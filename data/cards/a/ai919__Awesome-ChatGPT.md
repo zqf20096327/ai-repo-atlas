@@ -1,6 +1,6 @@
 # ai919/Awesome-ChatGPT
 
-⭐ 407 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ai919/Awesome-ChatGPT) · 个人维护 · 中文 README
+⭐ 407 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ai919/Awesome-ChatGPT) · 个人维护 · 中文 README
 
 **ChatGPT/OpenAI 中文知识库：入门、Prompt、选型与资讯聚合**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ai919/Awesome-ChatGPT 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-30"]
+    title "ai919/Awesome-ChatGPT 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-30", "2026-12-31"]
     y-axis "stars" 405 --> 408
-    line [406, 407]
+    line [406, 407, 407]
 ```
 
-2026-12-16 406 → 2026-12-30 407（+1）
+2026-12-16 406 → 2026-12-31 407（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # voidful/llm-codec
 
-⭐ 23 · Python · 推送 2026-12-26 · [GitHub](https://github.com/voidful/llm-codec) · [官网](http://eric-lam.com/llm-codec/) · 个人维护
+⭐ 23 · Python · 推送 2026-12-30 · [GitHub](https://github.com/voidful/llm-codec) · [官网](http://eric-lam.com/llm-codec/) · 个人维护
 
 **面向语音 LM 研究者的编解码器训练框架：让 codec token 更易被 LLM 预测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "voidful/llm-codec 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-01 23 → 2026-12-30 23（+0）
+2026-12-02 23 → 2026-12-31 23（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # hatchlight/hatchlight
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hatchlight/hatchlight) · [官网](https://hatchlight.app/) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/hatchlight/hatchlight) · [官网](https://hatchlight.app/) · 组织维护
 
 **本地 GPU 或自有 API key 并行对比多个 AI 画图/视频模型**
 
@@ -46,13 +46,13 @@ Hatchlight 是一个生成图像与视频的应用，提供桌面端、CLI、Doc
 
 ```mermaid
 xychart-beta
-    title "hatchlight/hatchlight 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-30"]
-    y-axis "stars" 14 --> 25
-    line [15, 17, 20, 22, 23, 24, 23, 23]
+    title "hatchlight/hatchlight 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-31"]
+    y-axis "stars" 16 --> 25
+    line [17, 20, 22, 23, 24, 23, 23]
 ```
 
-2026-12-01 15 → 2026-12-30 23（+8）
+2026-12-02 17 → 2026-12-31 23（+6）
 
 
 ---

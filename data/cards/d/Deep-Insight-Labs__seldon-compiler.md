@@ -1,6 +1,6 @@
 # Deep-Insight-Labs/seldon-compiler
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Deep-Insight-Labs/seldon-compiler) · [官网](https://seldon-ai.com) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Deep-Insight-Labs/seldon-compiler) · [官网](https://seldon-ai.com) · 组织维护
 
 **为开发者把既有 LLM 调用编译成更省钱/更快的等价程序**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Deep-Insight-Labs/seldon-compiler 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-26", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-26 3 → 2026-12-30 3（+0）
+2026-12-26 3 → 2026-12-31 4（+1）
 
 
 ---

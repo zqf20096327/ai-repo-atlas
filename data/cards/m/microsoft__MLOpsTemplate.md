@@ -1,6 +1,6 @@
 # microsoft/MLOpsTemplate
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 90 · Jupyter Notebook · MIT · 推送 2026-09-14 · [GitHub](https://github.com/microsoft/MLOpsTemplate) · 组织维护
 
 **微软提供的 MLOps 实践模板与培训材料仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/MLOpsTemplate 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 89 --> 91
     line [90, 90]
 ```
 
-2026-11-30 90 → 2026-12-29 90（+0）
+2026-12-01 90 → 2026-12-31 90（+0）
 
 
 ---

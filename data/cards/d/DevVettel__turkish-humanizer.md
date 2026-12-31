@@ -1,6 +1,6 @@
 # DevVettel/turkish-humanizer
 
-⭐ 31 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/DevVettel/turkish-humanizer) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/DevVettel/turkish-humanizer) · 个人维护
 
 **去除土耳其语文本 AI 写作痕迹的 Claude 技能**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "DevVettel/turkish-humanizer 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-12", "2026-12-26", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 23 --> 32
-    line [24, 25, 26, 29, 30, 31]
+    title "DevVettel/turkish-humanizer 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-12", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 23 --> 35
+    line [24, 25, 26, 29, 30, 31, 34]
 ```
 
-2026-12-01 24 → 2026-12-30 31（+7）
+2026-12-02 24 → 2026-12-31 34（+10）
 
 
 ---

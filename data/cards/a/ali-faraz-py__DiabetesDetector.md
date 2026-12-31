@@ -1,6 +1,6 @@
 # ali-faraz-py/DiabetesDetector
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 27 · JavaScript · 推送 2026-09-07 · [GitHub](https://github.com/ali-faraz-py/DiabetesDetector) · [官网](https://diabetes-detector.vercel.app/) · 个人维护
 
 **面向大众的糖尿病风险预测 Web 应用（随机森林+FastAPI+Next.js）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ali-faraz-py/DiabetesDetector 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 27（+1）
 
 
 ---

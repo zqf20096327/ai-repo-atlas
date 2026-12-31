@@ -1,6 +1,6 @@
 # AbstractionsLab/satrap-dl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · Python · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/AbstractionsLab/satrap-dl) · [官网](https://abstractionslab.github.io/satrap-dl/website/product-presentation.html) · 组织维护
 
 **面向 CTI 分析的半自动化威胁侦察与事件处置工具套件**
 
@@ -11,7 +11,7 @@ SATRAP-DL 套件包含两个子系统：SATRAP 提供基于知识表示系统（
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ SATRAP-DL 套件包含两个子系统：SATRAP 提供基于知识表示系统（
 ```mermaid
 xychart-beta
     title "AbstractionsLab/satrap-dl 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # vita-epfl/social-transmotion
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 65 · Python · AGPL-3.0 · 推送 2026-11-02 · [GitHub](https://github.com/vita-epfl/social-transmotion) · 组织维护
 
 **ICLR 2024 行人轨迹预测模型的官方 PyTorch 实现**
 
@@ -11,7 +11,7 @@ Social-Transmotion 是 ICLR 2024 论文的官方实现：基于 Transformer 的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Social-Transmotion 是 ICLR 2024 论文的官方实现：基于 Transformer 的�
 ```mermaid
 xychart-beta
     title "vita-epfl/social-transmotion 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-11-30 65 → 2026-12-29 65（+0）
+2026-12-01 65 → 2026-12-31 65（+0）
 
 
 ---

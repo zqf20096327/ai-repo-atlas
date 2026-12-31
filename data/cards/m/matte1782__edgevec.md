@@ -1,6 +1,6 @@
 # matte1782/edgevec
 
-⭐ 100 · Rust · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/matte1782/edgevec) · 个人维护
+⭐ 101 · Rust · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/matte1782/edgevec) · 个人维护
 
 **面向浏览器/Node/Edge 的 WASM 嵌入式向量数据库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "matte1782/edgevec 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 99 --> 101
-    line [100, 100]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 99 --> 102
+    line [100, 101]
 ```
 
-2026-12-01 100 → 2026-12-30 100（+0）
+2026-12-02 100 → 2026-12-31 101（+1）
 
 
 ---

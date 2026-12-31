@@ -1,6 +1,6 @@
 # Black0S/Comfy-Launcher-MultiOS
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Shell · 推送 2026-07-09 · [GitHub](https://github.com/Black0S/Comfy-Launcher-MultiOS) · 个人维护
 
 **Linux/macOS 上一键安装、启动、更新 ComfyUI 的 Bash 脚本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Black0S/Comfy-Launcher-MultiOS 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-31 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # momokun7/xgrep
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/momokun7/xgrep) · [官网](https://crates.io/crates/xgrep-search) · 个人维护
 
 **给开发者的三 gram 索引代码搜索引擎，内置 MCP 服务 AI 工具**
 
@@ -11,7 +11,7 @@ Rust 编写的索引式代码搜索工具：首次搜索时自动构建 trigram 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Rust 编写的索引式代码搜索工具：首次搜索时自动构建 trigram 
 ```mermaid
 xychart-beta
     title "momokun7/xgrep 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-11-30 23 → 2026-12-29 24（+1）
+2026-12-01 23 → 2026-12-31 25（+2）
 
 
 ---

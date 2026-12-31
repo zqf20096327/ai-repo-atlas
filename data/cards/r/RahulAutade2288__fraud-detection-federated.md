@@ -1,6 +1,6 @@
 # RahulAutade2288/fraud-detection-federated
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 110 · Python · 推送 2026-11-26 · [GitHub](https://github.com/RahulAutade2288/fraud-detection-federated) · 个人维护
 
 **银行间联邦学习欺诈检测原型：数据不出行 jointly 训练共享模型**
 
@@ -44,12 +44,12 @@ Python 原型项目，模拟多家银行作为客户端在本地交易数据上�
 ```mermaid
 xychart-beta
     title "RahulAutade2288/fraud-detection-federated 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 109 --> 111
     line [110, 110]
 ```
 
-2026-11-30 110 → 2026-12-29 110（+0）
+2026-12-01 110 → 2026-12-31 110（+0）
 
 
 ---

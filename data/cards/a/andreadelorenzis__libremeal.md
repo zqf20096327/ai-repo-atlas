@@ -1,6 +1,6 @@
 # andreadelorenzis/libremeal
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/andreadelorenzis/libremeal) · [官网](https://libremeal.org) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/andreadelorenzis/libremeal) · [官网](https://libremeal.org) · 个人维护
 
 **自托管饮食记录应用：一句话/语音/照片记录餐食并计算营养**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "andreadelorenzis/libremeal 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-27", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-30 3（+0）
+2026-12-27 3 → 2026-12-31 3（+0）
 
 
 ---

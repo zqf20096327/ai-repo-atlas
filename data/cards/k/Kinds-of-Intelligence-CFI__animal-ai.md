@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kinds-of-Intelligence-CFI/animal-ai 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 104 --> 107
-    line [105, 106, 106]
+    title "Kinds-of-Intelligence-CFI/animal-ai 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 105 --> 107
+    line [106, 106]
 ```
 
-2026-12-01 105 → 2026-12-30 106（+1）
+2026-12-02 106 → 2026-12-31 106（+0）
 
 
 ---

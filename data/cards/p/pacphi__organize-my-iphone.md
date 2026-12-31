@@ -1,6 +1,6 @@
 # pacphi/organize-my-iphone
 
-⭐ 3 · Swift · 推送 2026-12-12 · [GitHub](https://github.com/pacphi/organize-my-iphone) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Mac 上扫描 USB 连接的 iPhone 应用并生成整理后的主屏幕方案**
 

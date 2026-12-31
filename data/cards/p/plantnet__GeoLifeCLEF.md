@@ -1,6 +1,6 @@
 # plantnet/GeoLifeCLEF
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 59 · Jupyter Notebook · MIT · 推送 2026-03-05 · [GitHub](https://github.com/plantnet/GeoLifeCLEF) · 组织维护
 
 **GeoLifeCLEF 物种分布建模竞赛的工具包与入门代码**
 
@@ -11,7 +11,7 @@ Pl@ntNet 维护的 GeoLifeCLEF 竞赛配套工具库：提供访问竞赛数据�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ Pl@ntNet 维护的 GeoLifeCLEF 竞赛配套工具库：提供访问竞赛数据�
 ```mermaid
 xychart-beta
     title "plantnet/GeoLifeCLEF 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-30 59 → 2026-12-29 59（+0）
+2026-12-01 59 → 2026-12-31 59（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # mahdieslaminet/4G-5G-Mobile-Signal-Coverage-in-a-Factory
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/mahdieslaminet/4G-5G-Mobile-Signal-Coverage-in-a-Factory) · [官网](https://scholar.google.com/citations?user=lAdzrOoAAAAJ&hl=en) · 个人维护
 
 **工厂私有 4G/5G 覆盖与 URLLC 规划微服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mahdieslaminet/4G-5G-Mobile-Signal-Coverage-in-a-Factory 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-13", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-12-13 25 → 2026-12-29 25（+0）
+2026-12-13 25 → 2026-12-31 25（+0）
 
 
 ---

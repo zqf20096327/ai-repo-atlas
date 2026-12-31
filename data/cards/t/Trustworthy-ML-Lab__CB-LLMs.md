@@ -1,6 +1,6 @@
 # Trustworthy-ML-Lab/CB-LLMs
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 37 · Python · 推送 2026-02-05 · [GitHub](https://github.com/Trustworthy-ML-Lab/CB-LLMs) · [官网](https://lilywenglab.github.io/CB-LLMs/) · 组织维护
 
 **构建内在可解释 LLM 的研究框架（ICLR 2025 论文代码）**
 
@@ -46,12 +46,12 @@ ICLR 2025 论文 Concept Bottleneck Large Language Models 的官方代码库，�
 ```mermaid
 xychart-beta
     title "Trustworthy-ML-Lab/CB-LLMs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-30 37 → 2026-12-29 37（+0）
+2026-12-01 37 → 2026-12-31 37（+0）
 
 
 ---

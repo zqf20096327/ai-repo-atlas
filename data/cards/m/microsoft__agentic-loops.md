@@ -1,6 +1,6 @@
 # microsoft/agentic-loops
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/agentic-loops) · 组织维护
 
 **为任意仓库接入 GitHub Copilot 智能体循环的治理框架模板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/agentic-loops 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-15", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-15", "2026-12-24", "2026-12-31"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-12-10 10 → 2026-12-29 12（+2）
+2026-12-10 10 → 2026-12-31 12（+2）
 
 
 ---

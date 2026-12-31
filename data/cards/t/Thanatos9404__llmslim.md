@@ -45,13 +45,13 @@ LLMSlim 逐字存储用户与 agent 的消息到 SQLite/Postgres/MongoDB，召�
 
 ```mermaid
 xychart-beta
-    title "Thanatos9404/llmslim 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-27", "2026-12-30"]
+    title "Thanatos9404/llmslim 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-27", "2026-12-30", "2026-12-31"]
     y-axis "stars" 26 --> 33
-    line [27, 28, 32]
+    line [27, 28, 32, 32]
 ```
 
-2026-12-01 27 → 2026-12-30 32（+5）
+2026-12-02 27 → 2026-12-31 32（+5）
 
 
 ---

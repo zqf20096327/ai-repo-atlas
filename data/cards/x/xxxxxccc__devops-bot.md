@@ -1,6 +1,6 @@
 # xxxxxccc/devops-bot
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 48 · TypeScript · MIT · 推送 2026-04-10 · [GitHub](https://github.com/xxxxxccc/devops-bot) · 个人维护 · 中文 README
 
 **聊天驱动的 AI 编码代理：群聊提需求，自动改代码并提 PR**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xxxxxccc/devops-bot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-30 48 → 2026-12-29 48（+0）
+2026-12-01 48 → 2026-12-31 48（+0）
 
 
 ---

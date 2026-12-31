@@ -1,6 +1,6 @@
 # rstudio/vetiver-python
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 71 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/rstudio/vetiver-python) · [官网](https://rstudio.github.io/vetiver-python/stable/) · 组织维护
 
 **给开发者提供模型版本化、部署与监控的 Python 工具**
 
@@ -11,7 +11,7 @@ vetiver 提供 Python 工具链，对训练好的模型执行版本管理、共�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ vetiver 提供 Python 工具链，对训练好的模型执行版本管理、共�
 ```mermaid
 xychart-beta
     title "rstudio/vetiver-python 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-11-30 71 → 2026-12-29 71（+0）
+2026-12-01 71 → 2026-12-31 71（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # pinellolab/DNA-Diffusion
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 493 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/pinellolab/DNA-Diffusion) · [官网](https://pinellolab.github.io/DNA-Diffusion/) · 组织维护
 
 **扩散模型生成 200bp 细胞类型特异调控 DNA 序列**
 
@@ -11,7 +11,7 @@ DNA-Diffusion 是基于扩散概率模型的调控 DNA 序列生成工具：生�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ DNA-Diffusion 是基于扩散概率模型的调控 DNA 序列生成工具：生�
 ```mermaid
 xychart-beta
     title "pinellolab/DNA-Diffusion 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 492 --> 494
     line [493, 493]
 ```
 
-2026-11-30 493 → 2026-12-29 493（+0）
+2026-12-01 493 → 2026-12-31 493（+0）
 
 
 ---

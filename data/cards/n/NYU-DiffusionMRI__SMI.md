@@ -1,6 +1,6 @@
 # NYU-DiffusionMRI/SMI
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 30 · MATLAB · 推送 2026-12-02 · [GitHub](https://github.com/NYU-DiffusionMRI/SMI) · 组织维护
 
 **白质扩散标准模型参数估计的 MATLAB 工具箱**
 
@@ -45,12 +45,12 @@ MATLAB 工具箱，对白质中水扩散的标准模型（SM）做参数估计�
 ```mermaid
 xychart-beta
     title "NYU-DiffusionMRI/SMI 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

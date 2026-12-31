@@ -1,6 +1,6 @@
 # LeoLin990405/oral-interview-transcription-skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 21 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/LeoLin990405/oral-interview-transcription-skill) · 个人维护 · 中文 README
 
 **给口述史/播客整理者的逐字稿去口语化 agent 技能流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LeoLin990405/oral-interview-transcription-skill 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-24", "2026-12-31"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 21]
 ```
 
-2026-11-30 19 → 2026-12-29 21（+2）
+2026-12-01 19 → 2026-12-31 21（+2）
 
 
 ---

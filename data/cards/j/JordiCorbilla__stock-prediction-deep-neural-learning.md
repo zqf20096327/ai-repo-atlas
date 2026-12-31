@@ -1,6 +1,6 @@
 # JordiCorbilla/stock-prediction-deep-neural-learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 698 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/JordiCorbilla/stock-prediction-deep-neural-learning) · [官网](https://jordicorbilla.github.io/stock-prediction-deep-neural-learning/) · 个人维护
 
 **金融时序 LSTM 预测研究库：可复现训练与基准评测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JordiCorbilla/stock-prediction-deep-neural-learning 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-31"]
     y-axis "stars" 691 --> 699
     line [692, 693, 694, 695, 696, 697, 698, 698]
 ```
 
-2026-11-30 692 → 2026-12-29 698（+6）
+2026-12-01 692 → 2026-12-31 698（+6）
 
 
 ---

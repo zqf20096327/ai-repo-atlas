@@ -1,6 +1,6 @@
 # magicmadeint/wipedown
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-06-02 · [GitHub](https://github.com/magicmadeint/wipedown) · [官网](https://magicmadeintelligence.com) · 个人维护
 
 **拦截网页提示注入的本地安全代理，供编码 Agent 使用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "magicmadeint/wipedown 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

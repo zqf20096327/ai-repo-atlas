@@ -1,6 +1,6 @@
 # yang10560/tampermonkey-userscript
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 89 · JavaScript · 推送 2026-08-12 · [GitHub](https://github.com/yang10560/tampermonkey-userscript) · [官网](https://greasyfork.org/zh-CN/scripts/459997) · 个人维护 · 中文 README
 
 **油猴用户脚本集合：含 ChatGPT 搜索引擎侧栏等浏览器增强脚本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yang10560/tampermonkey-userscript 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-31"]
     y-axis "stars" 87 --> 90
     line [89, 88, 89, 89]
 ```
 
-2026-11-30 89 → 2026-12-29 89（+0）
+2026-12-01 89 → 2026-12-31 89（+0）
 
 
 ---

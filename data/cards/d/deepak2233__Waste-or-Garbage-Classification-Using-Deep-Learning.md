@@ -1,6 +1,6 @@
 # deepak2233/Waste-or-Garbage-Classification-Using-Deep-Learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 61 · Jupyter Notebook · MIT · 推送 2026-09-21 · [GitHub](https://github.com/deepak2233/Waste-or-Garbage-Classification-Using-Deep-Learning) · [官网](https://garbageclassification-eight.vercel.app) · 个人维护
 
 **垃圾图像分类工具包：识别照片中废弃物类别并可服务化部署**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "deepak2233/Waste-or-Garbage-Classification-Using-Deep-Learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-30 61 → 2026-12-29 61（+0）
+2026-12-01 61 → 2026-12-31 61（+0）
 
 
 ---

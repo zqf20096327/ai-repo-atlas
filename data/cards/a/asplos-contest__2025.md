@@ -1,6 +1,6 @@
 # asplos-contest/2025
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 42 · Apache-2.0 · 推送 2026-06-04 · [GitHub](https://github.com/asplos-contest/2025) · [官网](http://asplos-contest.org) · 组织维护
 
 **ASPLOS/EuroSys 2025 竞赛赛道官方信息页（两项系统竞赛）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "asplos-contest/2025 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 42（+0）
 
 
 ---

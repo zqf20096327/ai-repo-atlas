@@ -1,6 +1,6 @@
 # devAmoghS/Machine-Learning-with-Python
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 1,331 · Python · MIT · 推送 2026-04-14 · [GitHub](https://github.com/devAmoghS/Machine-Learning-with-Python) · 个人维护
 
 **Python 机器学习小型练习项目集合，供学习者理解核心概念**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "devAmoghS/Machine-Learning-with-Python 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 1331 --> 1334
-    line [1333, 1332, 1332]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
+    y-axis "stars" 1330 --> 1334
+    line [1333, 1332, 1331]
 ```
 
-2026-11-30 1,333 → 2026-12-29 1,332（-1）
+2026-12-01 1,333 → 2026-12-31 1,331（-2）
 
 
 ---

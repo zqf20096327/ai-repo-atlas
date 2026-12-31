@@ -40,6 +40,18 @@
 > L3: 在手机上打开网页，直接说想买什么，AI 帮你到 **淘宝 / 天猫、拼多多** 找低价、
 > L72: 要求：**Node.js 24+**，能读取 `SKILL.md` 的 Agent（如 DeepSeek Harness / DSH）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shenxie27-spec/ai-shopping-price-comparison-agent-skill 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `09e66114c634` · [字段定义](../../DATASET.md)*

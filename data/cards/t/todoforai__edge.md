@@ -1,6 +1,6 @@
 # todoforai/edge
 
-⭐ 86 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/todoforai/edge) · [官网](https://todofor.ai) · 组织维护
+⭐ 86 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/todoforai/edge) · [官网](https://todofor.ai) · 组织维护
 
 **将本地机器接入 TODO for AI 服务器的连接器，供 agent 执行本地操作**
 
@@ -45,12 +45,12 @@ TODO for AI 的本地 Web 连接器：将用户机器接入 TODO for AI 服务�
 ```mermaid
 xychart-beta
     title "todoforai/edge 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-31"]
     y-axis "stars" 84 --> 88
     line [87, 86, 85, 86, 86]
 ```
 
-2026-12-01 87 → 2026-12-30 86（-1）
+2026-12-02 87 → 2026-12-31 86（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # atrislabs/atris
 
-⭐ 74 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/atrislabs/atris) · [官网](https://atris.ai) · 组织维护
+⭐ 74 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/atrislabs/atris) · [官网](https://atris.ai) · 组织维护
 
 **给 coding agent 团队提供共享记忆与任务工作区的 CLI**
 
@@ -44,13 +44,13 @@ atris 是一个 CLI 工具：在仓库中创建 atris/ 文件夹（MAP.md、TODO
 
 ```mermaid
 xychart-beta
-    title "atrislabs/atris 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
+    title "atrislabs/atris 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-30", "2026-12-31"]
     y-axis "stars" 70 --> 75
-    line [71, 72, 74]
+    line [71, 72, 74, 74]
 ```
 
-2026-12-01 71 → 2026-12-30 74（+3）
+2026-12-02 71 → 2026-12-31 74（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # BangDills/saaschet
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/BangDills/saaschet) · [官网](https://celiuz.id) · 个人维护
 
 **自托管 AI coding agent 平台：连 GitHub 仓库即可对话改代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BangDills/saaschet 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-26", "2026-12-31"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-12-24 16 → 2026-12-29 17（+1）
+2026-12-24 16 → 2026-12-31 17（+1）
 
 
 ---

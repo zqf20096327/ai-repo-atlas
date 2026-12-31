@@ -1,6 +1,6 @@
 # LuckyOneTwoThree/vibe-skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 41 · JavaScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/LuckyOneTwoThree/vibe-skill) · [官网](https://luckyonetwothree.github.io/all-skill-html/) · 个人维护 · 中文 README
 
 **覆盖产品全生命周期的 AI Agent Skills 方法论集合**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LuckyOneTwoThree/vibe-skill 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-17", "2026-12-25", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-17", "2026-12-25", "2026-12-26", "2026-12-31"]
     y-axis "stars" 37 --> 43
-    line [38, 39, 40, 41, 42, 42]
+    line [38, 39, 40, 41, 42, 41]
 ```
 
-2026-11-30 38 → 2026-12-29 42（+4）
+2026-12-01 38 → 2026-12-31 41（+3）
 
 
 ---

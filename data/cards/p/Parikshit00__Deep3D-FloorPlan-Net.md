@@ -1,6 +1,6 @@
 # Parikshit00/Deep3D-FloorPlan-Net
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 50 · Python · 推送 2026-06-28 · [GitHub](https://github.com/Parikshit00/Deep3D-FloorPlan-Net) · 个人维护
 
 **室内 3D 点云转矢量平面图：RandLANet 分割+RANSAC 后处理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Parikshit00/Deep3D-FloorPlan-Net 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-15", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 45 --> 50
-    line [46, 47, 48, 49, 49]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-15", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 45 --> 51
+    line [46, 47, 48, 49, 50]
 ```
 
-2026-11-30 46 → 2026-12-29 49（+3）
+2026-12-01 46 → 2026-12-31 50（+4）
 
 
 ---

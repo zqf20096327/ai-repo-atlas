@@ -1,6 +1,6 @@
 # microsoft/voice-agent
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 24 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/voice-agent) · [官网](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-voice-agent?pivots=portal) · 组织维护
 
 **给企业开发者的语音 Agent 构建服务社区中心**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/voice-agent 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-31"]
     y-axis "stars" 12 --> 25
     line [13, 14, 15, 16, 22, 23, 24, 24]
 ```
 
-2026-11-30 13 → 2026-12-29 24（+11）
+2026-12-01 13 → 2026-12-31 24（+11）
 
 
 ---

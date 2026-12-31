@@ -1,6 +1,6 @@
 # doomL/langchain-langgraph-tutorial
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 114 · Jupyter Notebook · MIT · 推送 2026-12-30 · [GitHub](https://github.com/doomL/langchain-langgraph-tutorial) · 个人维护
 
 **LangChain/LangGraph/LangSmith 中文外的28篇上手教程集，配 Groq 模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "doomL/langchain-langgraph-tutorial 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-22", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-22", "2026-12-28", "2026-12-31"]
     y-axis "stars" 109 --> 115
     line [110, 111, 112, 114, 114]
 ```
 
-2026-11-30 110 → 2026-12-29 114（+4）
+2026-12-01 110 → 2026-12-31 114（+4）
 
 
 ---

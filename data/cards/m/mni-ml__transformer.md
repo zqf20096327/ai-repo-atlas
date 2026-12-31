@@ -1,6 +1,6 @@
 # mni-ml/transformer
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · JavaScript · 推送 2026-05-05 · [GitHub](https://github.com/mni-ml/transformer) · 组织维护
 
 **Node.js 实现的 12M 参数 Transformer LLM：训练与文本生成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mni-ml/transformer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-31"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-30 27 → 2026-12-29 28（+1）
+2026-12-01 27 → 2026-12-31 28（+1）
 
 
 ---

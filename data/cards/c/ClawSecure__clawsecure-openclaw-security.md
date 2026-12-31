@@ -1,6 +1,6 @@
 # ClawSecure/clawsecure-openclaw-security
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 41 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ClawSecure/clawsecure-openclaw-security) · [官网](https://www.clawsecure.ai) · 组织维护
 
 **面向 OpenClaw AI 技能的免费安全扫描与审计平台**
 
@@ -11,7 +11,7 @@ ClawSecure 是针对 OpenClaw 生态（AI agent 技能与工作流）的安全�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ClawSecure 是针对 OpenClaw 生态（AI agent 技能与工作流）的安全�
 ```mermaid
 xychart-beta
     title "ClawSecure/clawsecure-openclaw-security 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-31"]
     y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    line [41, 42, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 42（+1）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

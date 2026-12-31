@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "liguge/Journals-of-Prognostics-and-Health-Management 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-30"]
+    title "liguge/Journals-of-Prognostics-and-Health-Management 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-31"]
     y-axis "stars" 503 --> 509
-    line [507, 508, 505, 504, 505, 505]
+    line [508, 505, 504, 505, 505]
 ```
 
-2026-12-01 507 → 2026-12-30 505（-2）
+2026-12-02 508 → 2026-12-31 505（-3）
 
 
 ---

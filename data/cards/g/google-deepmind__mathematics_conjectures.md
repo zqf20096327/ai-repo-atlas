@@ -1,6 +1,6 @@
 # google-deepmind/mathematics_conjectures
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 388 · Jupyter Notebook · Apache-2.0 · 推送 2026-03-03 · [GitHub](https://github.com/google-deepmind/mathematics_conjectures) · 组织维护
 
 **随 Nature 论文发布的两个数学研究 Colab 笔记本**
 
@@ -11,7 +11,7 @@ DeepMind 论文《Advancing mathematics by guiding human intuition with AI》的
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ DeepMind 论文《Advancing mathematics by guiding human intuition with AI》的
 ```mermaid
 xychart-beta
     title "google-deepmind/mathematics_conjectures 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-31"]
     y-axis "stars" 386 --> 389
     line [388, 387, 388, 388]
 ```
 
-2026-11-30 388 → 2026-12-29 388（+0）
+2026-12-01 388 → 2026-12-31 388（+0）
 
 
 ---

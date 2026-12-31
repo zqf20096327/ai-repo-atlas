@@ -1,6 +1,6 @@
 # fenixsoft/dmla
 
-⭐ 89 · Python · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/fenixsoft/dmla) · [官网](https://ai.icyfenix.cn) · 个人维护 · 中文 README
+⭐ 90 · Python · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/fenixsoft/dmla) · [官网](https://ai.icyfenix.cn) · 个人维护 · 中文 README
 
 **面向软件工程师的机器学习应用系统设计开放书籍**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fenixsoft/dmla 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-18", "2026-12-19", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 84 --> 90
-    line [85, 86, 87, 88, 89, 89]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-18", "2026-12-19", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 84 --> 91
+    line [85, 86, 87, 88, 89, 90]
 ```
 
-2026-12-01 85 → 2026-12-30 89（+4）
+2026-12-02 85 → 2026-12-31 90（+5）
 
 
 ---

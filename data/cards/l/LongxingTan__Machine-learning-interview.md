@@ -1,6 +1,6 @@
 # LongxingTan/Machine-learning-interview
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 358 · 推送 2026-05-30 · [GitHub](https://github.com/LongxingTan/Machine-learning-interview) · [官网](https://longxingtan.gitbook.io/ml-interview/) · 个人维护 · 中文 README
 
 **面向海外/外企大厂的中文 CS 面试指南书籍**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "LongxingTan/Machine-learning-interview 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07", "2026-12-24", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-24", "2026-12-25", "2026-12-31"]
     y-axis "stars" 354 --> 359
     line [356, 355, 356, 357, 358, 358]
 ```
 
-2026-11-30 356 → 2026-12-29 358（+2）
+2026-12-01 356 → 2026-12-31 358（+2）
 
 
 ---

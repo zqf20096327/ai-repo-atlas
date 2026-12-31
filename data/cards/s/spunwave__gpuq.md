@@ -42,6 +42,18 @@
 > L65: gpuq works with any program that uses the GPU, not only AI tools: renders, video encodes,
 > L97: - LLM servers, with model unloading: llama.cpp `llama-server`,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "spunwave/gpuq 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-30 11 → 2026-12-31 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `5d250e4c9ce0` · [字段定义](../../DATASET.md)*

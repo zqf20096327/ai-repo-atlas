@@ -1,6 +1,6 @@
 # AdiBro/Data-Science-Resources
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 78 · 推送 2026-03-21 · [GitHub](https://github.com/AdiBro/Data-Science-Resources) · [官网](https://adibro.github.io/Data-Science-Resources/) · 个人维护
 
 **数据科学学习资源与速查表聚合清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "AdiBro/Data-Science-Resources 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-11-30 78 → 2026-12-29 78（+0）
+2026-12-01 78 → 2026-12-31 78（+0）
 
 
 ---

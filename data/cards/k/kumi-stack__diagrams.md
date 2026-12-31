@@ -1,6 +1,6 @@
 # kumi-stack/diagrams
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · Svelte · GPL-3.0 · 推送 2026-09-02 · [GitHub](https://github.com/kumi-stack/diagrams) · 组织维护
 
 **面向开发者的本地 Mermaid 图表桌面编辑器，可配 Ollama 本地 AI**
 
@@ -11,7 +11,7 @@ KumiDiagrams 是基于 SvelteKit、Tauri 与 Rust 后端的桌面应用，用于
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ KumiDiagrams 是基于 SvelteKit、Tauri 与 Rust 后端的桌面应用，用于
 ```mermaid
 xychart-beta
     title "kumi-stack/diagrams 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-13", "2026-12-31"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-30 13 → 2026-12-29 15（+2）
+2026-12-01 13 → 2026-12-31 15（+2）
 
 
 ---

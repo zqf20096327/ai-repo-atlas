@@ -1,6 +1,6 @@
 # withvibe/withvibe
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/withvibe/withvibe) · [官网](https://withvibe.dev) · 组织维护
+⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/withvibe/withvibe) · [官网](https://withvibe.dev) · 组织维护
 
 **研发团队自托管的共享 AI 工作区，隔离沙箱协作开发**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "withvibe/withvibe 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
-    y-axis "stars" 10 --> 14
-    line [11, 13, 13]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
+    y-axis "stars" 10 --> 15
+    line [11, 13, 14]
 ```
 
-2026-12-01 11 → 2026-12-30 13（+2）
+2026-12-02 11 → 2026-12-31 14（+3）
 
 
 ---

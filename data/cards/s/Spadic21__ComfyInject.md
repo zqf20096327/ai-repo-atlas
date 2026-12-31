@@ -1,6 +1,6 @@
 # Spadic21/ComfyInject
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 35 · JavaScript · AGPL-3.0 · 推送 2026-03-20 · [GitHub](https://github.com/Spadic21/ComfyInject) · 个人维护
 
 **SillyTavern 扩展：把聊天中 [[IMG:]] 标记自动经本地 ComfyUI 生成图片**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Spadic21/ComfyInject 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-31 35（+0）
 
 
 ---

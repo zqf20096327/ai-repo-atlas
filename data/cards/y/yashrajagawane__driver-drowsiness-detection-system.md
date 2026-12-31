@@ -1,6 +1,6 @@
 # yashrajagawane/driver-drowsiness-detection-system
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · HTML · 推送 2026-09-23 · [GitHub](https://github.com/yashrajagawane/driver-drowsiness-detection-system) · [官网](https://driver-drowsiness-detection-system-42lp.onrender.com) · 个人维护
 
 **浏览器端实时检测驾驶员疲劳并通过短信/电话告警**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yashrajagawane/driver-drowsiness-detection-system 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # graph-part/graph-part
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 37 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-13 · [GitHub](https://github.com/graph-part/graph-part) · [官网](https://pypi.org/project/graph-part/) · 组织维护
 
 **为生物序列 ML 数据集生成低同源性划分的 Python 工具**
 
@@ -11,7 +11,7 @@ GraphPart 是一个 Python 包与命令行工具，为生物序列数据集生�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ GraphPart 是一个 Python 包与命令行工具，为生物序列数据集生�
 ```mermaid
 xychart-beta
     title "graph-part/graph-part 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-14", "2026-12-31"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-12-14 37 → 2026-12-29 37（+0）
+2026-12-14 37 → 2026-12-31 37（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # atukunare/Ywiky
 
-⭐ 20 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/atukunare/Ywiky) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/atukunare/Ywiky) · 个人维护
 
 **把聊天中粘贴的链接/文本沉淀为可搜索的 AI 知识库 wiki**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "atukunare/Ywiky 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-30"]
+    x-axis ["2026-12-19", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-19 20 → 2026-12-30 20（+0）
+2026-12-19 20 → 2026-12-31 20（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Alireza99Salehi/Tipsomaly
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Jupyter Notebook · MIT · 推送 2026-10-27 · [GitHub](https://github.com/Alireza99Salehi/Tipsomaly) · [官网](https://arxiv.org/abs/2602.03594) · 组织维护
 
 **基于 TIPS 视觉语言模型的零样本异常检测 PyTorch 实现**
 
@@ -11,7 +11,7 @@ ICASSP 2026 论文 TIPS Over Tricks 的官方 PyTorch 实现：构建在 TIPS �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ICASSP 2026 论文 TIPS Over Tricks 的官方 PyTorch 实现：构建在 TIPS �
 ```mermaid
 xychart-beta
     title "Alireza99Salehi/Tipsomaly 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-30 13 → 2026-12-29 14（+1）
+2026-12-01 13 → 2026-12-31 14（+1）
 
 
 ---

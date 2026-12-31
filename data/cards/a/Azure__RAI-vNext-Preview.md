@@ -1,6 +1,6 @@
 # Azure/RAI-vNext-Preview
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Azure/RAI-vNext-Preview) · 组织维护
 
 **面向 AzureML 用户的负责任 AI 仪表板公开预览与接入工具**
 
@@ -11,7 +11,7 @@ Azure Machine Learning 负责任 AI 仪表板的公开预览仓库，通过 SDK 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Azure Machine Learning 负责任 AI 仪表板的公开预览仓库，通过 SDK 
 ```mermaid
 xychart-beta
     title "Azure/RAI-vNext-Preview 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

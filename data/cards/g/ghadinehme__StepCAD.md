@@ -1,6 +1,6 @@
 # ghadinehme/StepCAD
 
-⭐ 30 · Python · 推送 2026-12-04 · [GitHub](https://github.com/ghadinehme/StepCAD) · [官网](https://ghadinehme.com/stepcad.github.io/) · 组织维护
+⭐ 31 · Python · 推送 2026-12-04 · [GitHub](https://github.com/ghadinehme/StepCAD) · [官网](https://ghadinehme.com/stepcad.github.io/) · 组织维护
 
 **从 3D 网格恢复可执行可编辑 CadQuery 程序的模型仓库**
 
@@ -46,12 +46,12 @@ MIT 团队发布的 NeurIPS 2026 论文官方代码库，将 3D 网格转换为�
 ```mermaid
 xychart-beta
     title "ghadinehme/StepCAD 星数(近 7 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 22 --> 31
-    line [23, 24, 27, 28, 29, 30, 30]
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 22 --> 32
+    line [23, 24, 27, 28, 29, 30, 31]
 ```
 
-2026-12-05 23 → 2026-12-30 30（+7）
+2026-12-05 23 → 2026-12-31 31（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # imShakil/100-days-mlops-kodekloud
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · Python · GPL-3.0 · 推送 2026-08-11 · [GitHub](https://github.com/imShakil/100-days-mlops-kodekloud) · [官网](http://mhosen.com/100-days-mlops-kodekloud/) · 个人维护
 
 **KodeKloud 100 天 MLOps 挑战的代码与解答仓库**
 
@@ -11,7 +11,7 @@ KodeKloud 100 Days of MLOps 课程的配套仓库，收录 100 个按天递进�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ KodeKloud 100 Days of MLOps 课程的配套仓库，收录 100 个按天递进�
 ```mermaid
 xychart-beta
     title "imShakil/100-days-mlops-kodekloud 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

@@ -46,12 +46,12 @@ VS Code Chat participant 扩展，通过 /docs、/load 等命令管理多个文�
 ```mermaid
 xychart-beta
     title "dmux/pagepilot 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-01 12 → 2026-12-30 12（+0）
+2026-12-02 12 → 2026-12-31 12（+0）
 
 
 ---

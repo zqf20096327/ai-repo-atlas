@@ -1,6 +1,6 @@
 # saita-kun/saita-kun-planner
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Shell · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/saita-kun/saita-kun-planner) · [官网](https://www.subsidy-support.tech) · 个人维护
 
 **中小企業者がClaude Codeで補助金申請用事業計画書の叩き台を作るOSSテンプレート**
 
@@ -11,7 +11,7 @@ Apache-2.0のGitHubテンプレートrepoで、Claude Code契約者が公式公�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Apache-2.0のGitHubテンプレートrepoで、Claude Code契約者が公式公�
 ```mermaid
 xychart-beta
     title "saita-kun/saita-kun-planner 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-18 10 → 2026-12-29 10（+0）
+2026-12-18 10 → 2026-12-31 10（+0）
 
 
 ---

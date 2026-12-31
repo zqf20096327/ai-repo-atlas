@@ -46,12 +46,12 @@ Baldanders 在本机对发往云端 LLM（Claude Code、Codex、Grok CLI）的�
 ```mermaid
 xychart-beta
     title "Nahuel990/Baldanders 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-12-01 27 → 2026-12-30 27（+0）
+2026-12-02 27 → 2026-12-31 27（+0）
 
 
 ---

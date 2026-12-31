@@ -1,6 +1,6 @@
 # kevaday/alphazero-general
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 93 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/kevaday/alphazero-general) · 个人维护
 
 **AlphaZero 的 PyTorch 通用化实现，可训练任意棋盘游戏 AI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kevaday/alphazero-general 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 91 --> 94
     line [92, 93, 93]
 ```
 
-2026-11-30 92 → 2026-12-29 93（+1）
+2026-12-01 92 → 2026-12-31 93（+1）
 
 
 ---

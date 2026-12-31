@@ -1,6 +1,6 @@
 # monk1337/Aweome-Heathcare-Federated-Learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 108 · 推送 2026-02-09 · [GitHub](https://github.com/monk1337/Aweome-Heathcare-Federated-Learning) · 个人维护
 
 **医疗联邦学习论文与资源策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "monk1337/Aweome-Heathcare-Federated-Learning 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 105 --> 108
-    line [106, 107, 107]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 105 --> 109
+    line [106, 107, 108]
 ```
 
-2026-11-30 106 → 2026-12-29 107（+1）
+2026-12-01 106 → 2026-12-31 108（+2）
 
 
 ---

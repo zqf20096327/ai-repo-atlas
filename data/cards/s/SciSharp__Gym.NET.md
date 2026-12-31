@@ -1,6 +1,6 @@
 # SciSharp/Gym.NET
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 142 · C# · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/SciSharp/Gym.NET) · [官网](https://scisharp.github.io/Gym.NET/) · 组织维护
 
 **.NET 开发者的强化学习环境库：Gymnasium 环境的纯 C# 移植**
 
@@ -11,7 +11,7 @@ Gymnasium 1.4.0 环境与 API 在 .NET 上的移植，全部以托管 C# 实现�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Gymnasium 1.4.0 环境与 API 在 .NET 上的移植，全部以托管 C# 实现�
 ```mermaid
 xychart-beta
     title "SciSharp/Gym.NET 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 140 --> 143
     line [141, 142, 142]
 ```
 
-2026-11-30 141 → 2026-12-29 142（+1）
+2026-12-01 141 → 2026-12-31 142（+1）
 
 
 ---

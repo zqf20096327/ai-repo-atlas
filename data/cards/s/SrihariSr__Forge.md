@@ -47,12 +47,12 @@ Forge 是用 Python 从零编写的机器学习库，核心无 PyTorch/TensorFlo
 ```mermaid
 xychart-beta
     title "SrihariSr/Forge 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-12-01 24 → 2026-12-30 24（+0）
+2026-12-02 24 → 2026-12-31 24（+0）
 
 
 ---

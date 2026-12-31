@@ -1,6 +1,6 @@
 # chroma-core/context-1-data-gen
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 440 · Python · Apache-2.0 · 推送 2026-04-01 · [GitHub](https://github.com/chroma-core/context-1-data-gen) · 组织维护
 
 **Chroma 技术报告配套的合成多跳搜索任务数据生成流水线**
 
@@ -11,7 +11,7 @@ Chroma Context-1 技术报告的配套数据生成代码：按 explore → verif
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Chroma Context-1 技术报告的配套数据生成代码：按 explore → verif
 ```mermaid
 xychart-beta
     title "chroma-core/context-1-data-gen 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 438 --> 441
     line [439, 440, 440]
 ```
 
-2026-11-30 439 → 2026-12-29 440（+1）
+2026-12-01 439 → 2026-12-31 440（+1）
 
 
 ---

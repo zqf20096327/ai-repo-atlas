@@ -1,6 +1,6 @@
 # jimitshah77/Focal-CTC-OMR
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 22 · Jupyter Notebook · MIT · 推送 2026-03-03 · [GitHub](https://github.com/jimitshah77/Focal-CTC-OMR) · 个人维护
 
 **科研：将 Focal Loss 思想融入 CTC 损失，用于光学乐谱识别的类不平衡问题**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jimitshah77/Focal-CTC-OMR 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

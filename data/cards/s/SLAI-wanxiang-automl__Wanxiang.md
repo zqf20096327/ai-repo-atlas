@@ -1,6 +1,6 @@
 # SLAI-wanxiang-automl/Wanxiang
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 16 · Python · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/SLAI-wanxiang-automl/Wanxiang) · [官网](https://github.com/SLAI-wanxiang-automl/Wanxiang) · 组织维护 · 中文 README
 
 **新能源出力预测 Agent：Harness 与 Agentic Workflow 双路线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SLAI-wanxiang-automl/Wanxiang 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-17", "2026-12-31"]
     y-axis "stars" 11 --> 17
     line [12, 14, 15, 16, 16]
 ```
 
-2026-12-03 12 → 2026-12-29 16（+4）
+2026-12-03 12 → 2026-12-31 16（+4）
 
 
 ---

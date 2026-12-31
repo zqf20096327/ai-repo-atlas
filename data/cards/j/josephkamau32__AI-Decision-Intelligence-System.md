@@ -1,6 +1,6 @@
 # josephkamau32/AI-Decision-Intelligence-System
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/josephkamau32/AI-Decision-Intelligence-System) · [官网](https://decisera.vercel.app) · 个人维护
 
 **企业表格数据 AutoML 决策平台：自动训练、SHAP 解释与 AI Copilot**
 
@@ -11,7 +11,7 @@ Decisera 是一个客户端-服务器架构的表格 ML 决策平台：前端 Re
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Decisera 是一个客户端-服务器架构的表格 ML 决策平台：前端 Re
 ```mermaid
 xychart-beta
     title "josephkamau32/AI-Decision-Intelligence-System 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

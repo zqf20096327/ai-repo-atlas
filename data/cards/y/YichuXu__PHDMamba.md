@@ -1,6 +1,6 @@
 # YichuXu/PHDMamba
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-01-18 · [GitHub](https://github.com/YichuXu/PHDMamba) · [官网](https://ieeexplore.ieee.org/document/11222630) · 组织维护 · 中文 README
 
 **IEEE GRSL 2025 论文官方代码：高光谱图像分类的混合 Mamba 模型**
 
@@ -11,7 +11,7 @@ PHDMamba 论文（IEEE Geoscience and Remote Sensing Letters 2025）的 PyTorch 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ PHDMamba 论文（IEEE Geoscience and Remote Sensing Letters 2025）的 PyTorch 
 ```mermaid
 xychart-beta
     title "YichuXu/PHDMamba 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # samirsaci/ml-forecast-features-eng
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 74 · Jupyter Notebook · 推送 2026-09-17 · [GitHub](https://github.com/samirsaci/ml-forecast-features-eng) · [官网](https://www.samirsaci.com/machine-learning-for-retail-sales-forecasting-features-engineering/) · 个人维护
 
 **零售销量预测的特征工程分析 Jupyter 教程**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "samirsaci/ml-forecast-features-eng 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-31"]
     y-axis "stars" 73 --> 76
     line [74, 75, 74, 74]
 ```
 
-2026-11-30 74 → 2026-12-29 74（+0）
+2026-12-01 74 → 2026-12-31 74（+0）
 
 
 ---

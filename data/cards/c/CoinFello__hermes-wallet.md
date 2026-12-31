@@ -1,6 +1,6 @@
 # CoinFello/hermes-wallet
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/CoinFello/hermes-wallet) · [官网](https://coinfello.com) · 组织维护
 
 **让 Hermes Agent 执行 DeFi 操作的钱包插件**
 
@@ -11,7 +11,7 @@ Hermes Agent 的 CoinFello 插件：通过 27 个 coinfello_* 工具让 agent �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Hermes Agent 的 CoinFello 插件：通过 27 个 coinfello_* 工具让 agent �
 ```mermaid
 xychart-beta
     title "CoinFello/hermes-wallet 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-21", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 15 --> 20
-    line [16, 18, 19, 19]
+    x-axis ["2026-12-19", "2026-12-21", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 15 --> 21
+    line [16, 18, 19, 20]
 ```
 
-2026-12-19 16 → 2026-12-29 19（+3）
+2026-12-19 16 → 2026-12-31 20（+4）
 
 
 ---

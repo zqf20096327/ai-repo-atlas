@@ -1,6 +1,6 @@
 # HaoW-Tao/AlongDesk
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 84 · C# · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/HaoW-Tao/AlongDesk) · 个人维护 · 中文 README
 
 **给开发者/AI agent 提供后台运行的 Windows 第二桌面**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HaoW-Tao/AlongDesk 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 8 --> 38
-    line [10, 36, 36]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 3 --> 91
+    line [10, 36, 84]
 ```
 
-2026-12-27 10 → 2026-12-29 36（+26）
+2026-12-27 10 → 2026-12-31 84（+74）
 
 
 ---

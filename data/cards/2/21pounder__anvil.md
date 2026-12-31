@@ -1,6 +1,6 @@
 # 21pounder/anvil
 
-⭐ 122 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/21pounder/anvil) · 个人维护 · 中文 README
+⭐ 121 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/21pounder/anvil) · 个人维护 · 中文 README
 
 **终端编码 agent：自然语言描述目标直达可运行代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "21pounder/anvil 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-16", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-12", "2026-12-16", "2026-12-27", "2026-12-31"]
     y-axis "stars" 120 --> 124
-    line [121, 123, 122, 122]
+    line [121, 123, 122, 121]
 ```
 
-2026-12-12 121 → 2026-12-30 122（+1）
+2026-12-12 121 → 2026-12-31 121（+0）
 
 
 ---

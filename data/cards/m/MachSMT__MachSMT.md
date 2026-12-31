@@ -1,6 +1,6 @@
 # MachSMT/MachSMT
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · Python · 推送 2026-08-28 · [GitHub](https://github.com/MachSMT/MachSMT) · [官网](https://machsmt.github.io/) · 组织维护
 
 **SMT 求解器的机器学习算法选择工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MachSMT/MachSMT 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

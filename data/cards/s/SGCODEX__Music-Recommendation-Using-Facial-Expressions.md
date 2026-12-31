@@ -45,12 +45,12 @@ Python 应用：用 OpenCV 从摄像头实时检测人脸，再用预训练深�
 ```mermaid
 xychart-beta
     title "SGCODEX/Music-Recommendation-Using-Facial-Expressions 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-12-01 61 → 2026-12-30 61（+0）
+2026-12-02 61 → 2026-12-31 61（+0）
 
 
 ---

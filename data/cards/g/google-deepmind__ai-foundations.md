@@ -1,6 +1,6 @@
 # google-deepmind/ai-foundations
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 350 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/google-deepmind/ai-foundations) · 组织维护
 
 **现代 AI 八门课程配套实验代码库：面向教学**
 
@@ -11,7 +11,7 @@ Google DeepMind 发布的 AI Research Foundations 八门在线课程配套代码
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Google DeepMind 发布的 AI Research Foundations 八门在线课程配套代码
 ```mermaid
 xychart-beta
     title "google-deepmind/ai-foundations 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-24", "2026-12-31"]
     y-axis "stars" 339 --> 352
     line [340, 341, 342, 344, 345, 347, 350, 351, 350, 350]
 ```
 
-2026-11-30 340 → 2026-12-29 350（+10）
+2026-12-01 340 → 2026-12-31 350（+10）
 
 
 ---

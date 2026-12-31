@@ -1,6 +1,6 @@
 # ZimoLiao/scholaraio
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 594 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/ZimoLiao/scholaraio) · [官网](https://zimoliao.github.io/scholaraio/) · 个人维护 · 中文 README
 
 **为 AI 编程 agent 提供学术研究全流程的文献管理基座**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZimoLiao/scholaraio 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-12", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 589 --> 594
-    line [590, 591, 592, 593, 593]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-12", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 589 --> 595
+    line [590, 591, 592, 593, 594]
 ```
 
-2026-11-30 590 → 2026-12-29 593（+3）
+2026-12-01 590 → 2026-12-31 594（+4）
 
 
 ---

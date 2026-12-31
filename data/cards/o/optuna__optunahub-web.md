@@ -1,6 +1,6 @@
 # optuna/optunahub-web
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/optuna/optunahub-web) · [官网](https://hub.optuna.org) · 组织维护
 
 **OptunaHub 黑盒优化包注册平台的前端网站**
 
@@ -11,7 +11,7 @@ OptunaHub Registry 的前端仓库：提供 OptunaHub 网站的 Web 界面，Opt
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ OptunaHub Registry 的前端仓库：提供 OptunaHub 网站的 Web 界面，Opt
 ```mermaid
 xychart-beta
     title "optuna/optunahub-web 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

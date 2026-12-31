@@ -1,6 +1,6 @@
 # seehiong/pdfusion
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 68 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/seehiong/pdfusion) · [官网](https://seahill.studio/projects/pdfusion) · 个人维护
 
 **浏览器内 PDF 解析与 Markdown 转换工具（BYOK 视觉 OCR）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "seehiong/pdfusion 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-15", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-15", "2026-12-17", "2026-12-31"]
     y-axis "stars" 66 --> 71
     line [70, 69, 67, 68, 68]
 ```
 
-2026-11-30 70 → 2026-12-29 68（-2）
+2026-12-01 70 → 2026-12-31 68（-2）
 
 
 ---

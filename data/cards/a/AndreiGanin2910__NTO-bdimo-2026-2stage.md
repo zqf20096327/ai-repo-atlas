@@ -41,6 +41,18 @@
 > L45: Целевая величина — урожайность в тоннах с гектара (`yield_t_ha`). Kumo-Tabular получает размеченные строки в качест
 > L94: При первом запуске C нужен доступ к Hugging Face для загрузки весов `nvidia/Kumo-Tabular` версии `v1.0.1`.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AndreiGanin2910/NTO-bdimo-2026-2stage 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `431f7920d082` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Hamna-Munir/MoodGuard_2.0
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · Python · 推送 2026-06-24 · [GitHub](https://github.com/Hamna-Munir/MoodGuard_2.0) · [官网](https://moodguard-v-2.streamlit.app/) · 个人维护
 
 **实时情绪检测与专注度追踪的 AI 心理状态分析平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hamna-Munir/MoodGuard_2.0 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

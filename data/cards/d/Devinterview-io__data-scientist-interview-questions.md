@@ -1,6 +1,6 @@
 # Devinterview-io/data-scientist-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 217 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/data-scientist-interview-questions) · 组织维护
 
 **数据科学家面试题与答案清单（100 题，2026 版）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Devinterview-io/data-scientist-interview-questions 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 216 --> 219
-    line [217, 218, 218]
+    line [217, 218, 217]
 ```
 
-2026-11-30 217 → 2026-12-29 218（+1）
+2026-12-01 217 → 2026-12-31 217（+0）
 
 
 ---

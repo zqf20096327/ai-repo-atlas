@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "amosgyamfi/agent_built_swiftui_apps 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-12-01 65 → 2026-12-30 65（+0）
+2026-12-02 65 → 2026-12-31 65（+0）
 
 
 ---

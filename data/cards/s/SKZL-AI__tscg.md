@@ -47,12 +47,12 @@ TSCG（Token-Context Semantic Grammar）是一组 TypeScript npm 包，通过确
 ```mermaid
 xychart-beta
     title "SKZL-AI/tscg 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-12-01 24 → 2026-12-30 24（+0）
+2026-12-02 24 → 2026-12-31 24（+0）
 
 
 ---

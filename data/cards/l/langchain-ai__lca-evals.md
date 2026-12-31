@@ -1,6 +1,6 @@
 # langchain-ai/lca-evals
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/langchain-ai/lca-evals) · 组织维护
 
 **LangChain Academy 的 Agent 评测课程配套代码库**
 
@@ -43,12 +43,12 @@ LangChain Academy 官方 Agent Evals 课程的配套代码，提供一个旅行�
 ```mermaid
 xychart-beta
     title "langchain-ai/lca-evals 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-18", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-18 10 → 2026-12-29 10（+0）
+2026-12-18 10 → 2026-12-31 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # TysAIs/slm-gauntlet
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · HTML · MIT · 推送 2026-11-17 · [GitHub](https://github.com/TysAIs/slm-gauntlet) · 个人维护
 
 **面向 sub-12B 小模型的代理能力基准测试：320 项任务确定性打分**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TysAIs/slm-gauntlet 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-26 13 → 2026-12-29 13（+0）
+2026-12-26 13 → 2026-12-31 13（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L39: When a new caller or agent Kinesis Video stream is initiated, an event is fired using EventBridge. This event trigg
 > L43: Another Lambda function, the Call Event Processor, fed by Kinesis Data Streams, processes and enriches call metadat
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aws-samples/amazon-transcribe-live-call-analytics 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 133 --> 135
+    line [134, 134]
+```
+
+2026-12-30 134 → 2026-12-31 134（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c2d4b1ef3d79` · [字段定义](../../DATASET.md)*

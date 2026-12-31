@@ -1,6 +1,6 @@
 # matteonerini/ml-based-csi-feedback
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · MATLAB · GPL-3.0 · 推送 2026-03-23 · [GitHub](https://github.com/matteonerini/ml-based-csi-feedback) · 个人维护
 
 **复现 FDD 大规模 MIMO 变长 CSI 反馈论文代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "matteonerini/ml-based-csi-feedback 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

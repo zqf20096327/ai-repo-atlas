@@ -1,6 +1,6 @@
 # datenlabor-bmz/easy-redact
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-08-05 · [GitHub](https://github.com/datenlabor-bmz/easy-redact) · [官网](https://easyredact.io) · 组织维护
 
 **为德国联邦部委提供的 AI 辅助 PDF/DOCX 敏感信息涂黑工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "datenlabor-bmz/easy-redact 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

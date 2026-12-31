@@ -1,6 +1,6 @@
 # zahta/Graph-Machine-Learning
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 30 · Jupyter Notebook · 推送 2026-06-02 · [GitHub](https://github.com/zahta/Graph-Machine-Learning) · 组织维护
 
 **面向研究生的图机器学习研究生课程资料库**
 
@@ -45,12 +45,12 @@ Shahid Beheshti 大学数据科学中心 2023 年冬季研究生课程 Graph Mac
 ```mermaid
 xychart-beta
     title "zahta/Graph-Machine-Learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

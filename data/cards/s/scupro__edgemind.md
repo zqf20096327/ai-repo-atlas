@@ -46,12 +46,12 @@ EdgeMind 是部署在 Netlify/Cloudflare Pages/Vercel 或 Node/Docker 上的单�
 ```mermaid
 xychart-beta
     title "scupro/edgemind 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-20", "2026-12-26", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-20 11 → 2026-12-30 12（+1）
+2026-12-20 11 → 2026-12-31 12（+1）
 
 
 ---

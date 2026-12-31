@@ -1,6 +1,6 @@
 # NatLabRockies/COMPASS
 
-⭐ 18 · Python · BSD-3-Clause · 推送 2026-12-29 · [GitHub](https://github.com/NatLabRockies/COMPASS) · [官网](https://natlabrockies.github.io/COMPASS/) · 组织维护
+⭐ 18 · Python · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/NatLabRockies/COMPASS) · [官网](https://natlabrockies.github.io/COMPASS/) · 组织维护
 
 **面向能源基础设施开发的法规条例自动提取与编目工具**
 
@@ -45,13 +45,13 @@ COMPASS 利用 LLM 自动化收集并维护能源基础设施相关的州级与�
 
 ```mermaid
 xychart-beta
-    title "NatLabRockies/COMPASS 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-28", "2026-12-30"]
+    title "NatLabRockies/COMPASS 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 16 --> 19
-    line [17, 18, 17, 18]
+    line [17, 18, 17, 18, 18]
 ```
 
-2026-12-01 17 → 2026-12-30 18（+1）
+2026-12-02 17 → 2026-12-31 18（+1）
 
 
 ---

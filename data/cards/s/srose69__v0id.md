@@ -1,6 +1,6 @@
 # srose69/v0id
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/srose69/v0id) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/srose69/v0id) · 个人维护
 
 **用 YAML 设计、训练并导出可在任意语言嵌入的小型语言模型**
 
@@ -46,12 +46,12 @@ v0id 把语言模型定义为一组 YAML 配置（stem、残差流、逐层注�
 ```mermaid
 xychart-beta
     title "srose69/v0id 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-24", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-24 3 → 2026-12-30 3（+0）
+2026-12-24 3 → 2026-12-31 4（+1）
 
 
 ---

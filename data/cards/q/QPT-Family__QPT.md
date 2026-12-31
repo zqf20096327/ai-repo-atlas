@@ -1,6 +1,6 @@
 # QPT-Family/QPT
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 785 · Python · LGPL-2.1 · 推送 2026-02-06 · [GitHub](https://github.com/QPT-Family/QPT) · 个人维护 · 中文 README
 
 **面向深度学习开源项目的 Python 打包工具（Py 转 EXE）**
 
@@ -11,7 +11,7 @@ QPT 将 Python 项目封装为 Windows 可执行文件，设计上针对深度�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-2.1 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ QPT 将 Python 项目封装为 Windows 可执行文件，设计上针对深度�
 ```mermaid
 xychart-beta
     title "QPT-Family/QPT 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 786 --> 789
-    line [787, 788, 787, 787]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 784 --> 789
+    line [787, 788, 787, 785]
 ```
 
-2026-11-30 787 → 2026-12-29 787（+0）
+2026-12-01 787 → 2026-12-31 785（-2）
 
 
 ---

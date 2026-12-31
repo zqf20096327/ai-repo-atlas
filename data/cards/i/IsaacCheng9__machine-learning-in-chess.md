@@ -1,6 +1,6 @@
 # IsaacCheng9/machine-learning-in-chess
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Jupyter Notebook · 推送 2026-10-07 · [GitHub](https://github.com/IsaacCheng9/machine-learning-in-chess) · 个人维护
 
 **用机器学习分析数百万国际象棋对局模式的学生研究项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IsaacCheng9/machine-learning-in-chess 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

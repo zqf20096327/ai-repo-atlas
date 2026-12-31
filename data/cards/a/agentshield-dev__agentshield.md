@@ -1,6 +1,6 @@
 # agentshield-dev/agentshield
 
-⭐ 70 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/agentshield-dev/agentshield) · [官网](https://agent-shield.dev) · 组织维护
+⭐ 70 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/agentshield-dev/agentshield) · [官网](https://agent-shield.dev) · 组织维护
 
 **为 Kubernetes/AWS 平台与安全工程师检测横向移动路径并给出待批准修复**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "agentshield-dev/agentshield 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-31"]
     y-axis "stars" 68 --> 71
     line [69, 70, 70]
 ```
 
-2026-12-01 69 → 2026-12-30 70（+1）
+2026-12-02 69 → 2026-12-31 70（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # open-mmlab/mmselfsup
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 3,307 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/open-mmlab/mmselfsup) · [官网](https://mmselfsup.readthedocs.io/en/latest/) · 组织维护 · 中文 README
 
 **基于 PyTorch 的自监督表征学习工具箱与基准**
 
@@ -11,7 +11,7 @@ OpenMMLab 项目之一，基于 PyTorch 实现的自监督表征学习工具箱�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ OpenMMLab 项目之一，基于 PyTorch 实现的自监督表征学习工具箱�
 ```mermaid
 xychart-beta
     title "open-mmlab/mmselfsup 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-31"]
     y-axis "stars" 3305 --> 3308
     line [3306, 3307, 3307]
 ```
 
-2026-12-23 3,306 → 2026-12-29 3,307（+1）
+2026-12-23 3,306 → 2026-12-31 3,307（+1）
 
 
 ---

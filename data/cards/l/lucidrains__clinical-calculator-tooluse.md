@@ -1,6 +1,6 @@
 # lucidrains/clinical-calculator-tooluse
 
-⭐ 317 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lucidrains/clinical-calculator-tooluse) · 个人维护
+⭐ 317 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lucidrains/clinical-calculator-tooluse) · 个人维护
 
 **训练开源 LLM 从病史调用临床计算器的实验代码库**
 
@@ -45,12 +45,12 @@ lucidrains 发布的研究性代码库：以 GRPO / S-GRPO 强化学习及进化
 ```mermaid
 xychart-beta
     title "lucidrains/clinical-calculator-tooluse 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-25", "2026-12-31"]
     y-axis "stars" 315 --> 318
     line [316, 317, 317]
 ```
 
-2026-12-01 316 → 2026-12-30 317（+1）
+2026-12-02 316 → 2026-12-31 317（+1）
 
 
 ---

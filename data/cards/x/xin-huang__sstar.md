@@ -1,6 +1,6 @@
 # xin-huang/sstar
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-08-09 · [GitHub](https://github.com/xin-huang/sstar) · [官网](https://xin-huang.github.io/sstar) · 个人维护
 
 **从群体遗传数据中检测古人类渐渗的 S* 方法实现**
 
@@ -11,7 +11,7 @@ sstar 是实现 S* 方法的工具，用于从群体遗传数据中检测古人�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ sstar 是实现 S* 方法的工具，用于从群体遗传数据中检测古人�
 ```mermaid
 xychart-beta
     title "xin-huang/sstar 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

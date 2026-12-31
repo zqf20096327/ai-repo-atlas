@@ -1,6 +1,6 @@
 # feixh/GeoSup
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 30 · Python · 推送 2026-07-17 · [GitHub](https://github.com/feixh/GeoSup) · 组织维护
 
 **ICRA 2019 论文官方代码：几何监督的单目深度预测**
 
@@ -46,12 +46,12 @@ UCLA Vision Lab 发布的 Geo-Supervised Visual Depth Prediction 研究代码，
 ```mermaid
 xychart-beta
     title "feixh/GeoSup 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

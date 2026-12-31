@@ -1,6 +1,6 @@
 # GNEHUY/Awesome-AgenticRAG_DeepResearch
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 36 · JavaScript · 推送 2026-07-23 · [GitHub](https://github.com/GNEHUY/Awesome-AgenticRAG_DeepResearch) · 个人维护 · 中文 README
 
 **Agentic RAG 与 DeepResearch 论文策展清单（2025 年起）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GNEHUY/Awesome-AgenticRAG_DeepResearch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-30 36 → 2026-12-29 36（+0）
+2026-12-01 36 → 2026-12-31 36（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/verus-copilot-vscode
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · Rust · MIT · 推送 2026-01-23 · [GitHub](https://github.com/microsoft/verus-copilot-vscode) · 组织维护
 
 **VS Code 扩展：为 Rust/Verus 代码自动生成形式化证明注解**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/verus-copilot-vscode 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

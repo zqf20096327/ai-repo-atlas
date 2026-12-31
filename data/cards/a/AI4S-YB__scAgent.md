@@ -1,6 +1,6 @@
 # AI4S-YB/scAgent
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 16 · Go · 推送 2026-03-24 · [GitHub](https://github.com/AI4S-YB/scAgent) · 组织维护 · 中文 README
 
 **面向生物学家的无代码单细胞分析 LLM Agent 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AI4S-YB/scAgent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

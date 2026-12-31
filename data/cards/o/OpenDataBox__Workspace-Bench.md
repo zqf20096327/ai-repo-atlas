@@ -44,13 +44,13 @@ Workspace-Bench 是评测 AI agent 在含大规模文件依赖的真实工作区
 
 ```mermaid
 xychart-beta
-    title "OpenDataBox/Workspace-Bench 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-18", "2026-12-30"]
-    y-axis "stars" 88 --> 93
-    line [89, 90, 91, 92, 92]
+    title "OpenDataBox/Workspace-Bench 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 89 --> 93
+    line [90, 91, 92, 92]
 ```
 
-2026-12-01 89 → 2026-12-30 92（+3）
+2026-12-02 90 → 2026-12-31 92（+2）
 
 
 ---

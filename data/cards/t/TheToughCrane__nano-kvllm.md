@@ -1,6 +1,6 @@
 # TheToughCrane/nano-kvllm
 
-⭐ 75 · Python · MIT · 推送 2026-04-24 · [GitHub](https://github.com/TheToughCrane/nano-kvllm) · 个人维护
+⭐ 76 · Python · MIT · 推送 2026-04-24 · [GitHub](https://github.com/TheToughCrane/nano-kvllm) · 个人维护
 
 **面向 LLM 推理的 KV-cache 压缩研究与开发框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TheToughCrane/nano-kvllm 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 74 --> 76
-    line [75, 75]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 74 --> 77
+    line [75, 76]
 ```
 
-2026-12-01 75 → 2026-12-30 75（+0）
+2026-12-02 75 → 2026-12-31 76（+1）
 
 
 ---

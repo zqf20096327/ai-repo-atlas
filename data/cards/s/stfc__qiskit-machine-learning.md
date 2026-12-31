@@ -1,6 +1,6 @@
 # stfc/qiskit-machine-learning
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,117 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/stfc/qiskit-machine-learning) · [官网](https://stfc.github.io/qiskit-machine-learning/) · 组织维护
 
 **基于 Qiskit 的量子机器学习库：量子核与量子神经网络**
 
@@ -11,7 +11,7 @@ Qiskit Community 生态中的机器学习库，由 IBM 与英国 STFC Hartree Ce
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Qiskit Community 生态中的机器学习库，由 IBM 与英国 STFC Hartree Ce
 ```mermaid
 xychart-beta
     title "stfc/qiskit-machine-learning 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-19", "2026-12-31"]
     y-axis "stars" 1115 --> 1119
     line [1116, 1117, 1118, 1117, 1117]
 ```
 
-2026-11-30 1,116 → 2026-12-29 1,117（+1）
+2026-12-01 1,116 → 2026-12-31 1,117（+1）
 
 
 ---

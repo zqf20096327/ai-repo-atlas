@@ -1,6 +1,6 @@
 # bazongotalato-cyber/deepseek-api-overseas-proxy
 
-⭐ 112 · 推送 2026-11-04 · [GitHub](https://github.com/bazongotalato-cyber/deepseek-api-overseas-proxy) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 113 · 推送 2026-11-04 · [GitHub](https://github.com/bazongotalato-cyber/deepseek-api-overseas-proxy) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **推广 CoreGold 虚拟卡用于 DeepSeek API 云平台结算的营销文档**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "bazongotalato-cyber/deepseek-api-overseas-proxy 星数(近 12 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31"]
     y-axis "stars" 105 --> 131
-    line [116, 117, 121, 125, 128, 129, 127, 122, 121, 108, 107, 112]
+    line [117, 121, 125, 128, 129, 127, 122, 121, 108, 107, 112, 113]
 ```
 
-2026-12-01 116 → 2026-12-30 112（-4）
+2026-12-02 117 → 2026-12-31 113（-4）
 
 
 ---

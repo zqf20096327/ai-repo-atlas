@@ -1,6 +1,6 @@
 # ferdousmikdad/Mikuda
 
-⭐ 71 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ferdousmikdad/Mikuda) · [官网](https://mikuda.ferdousmikdad.com/) · 个人维护
+⭐ 73 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ferdousmikdad/Mikuda) · [官网](https://mikuda.ferdousmikdad.com/) · 个人维护
 
 **开源 Windows 语音桌面助手：替你点击和输入的计算机操作 agent**
 
@@ -46,13 +46,13 @@ Mikuda 是面向 Windows 10/11 的免费开源桌面语音助手与 computer-use
 
 ```mermaid
 xychart-beta
-    title "ferdousmikdad/Mikuda 星数(近 8 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 25 --> 75
-    line [29, 53, 60, 65, 67, 69, 70, 71]
+    title "ferdousmikdad/Mikuda 星数(近 9 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 25 --> 77
+    line [29, 53, 60, 65, 67, 69, 70, 71, 73]
 ```
 
-2026-12-20 29 → 2026-12-30 71（+42）
+2026-12-20 29 → 2026-12-31 73（+44）
 
 
 ---

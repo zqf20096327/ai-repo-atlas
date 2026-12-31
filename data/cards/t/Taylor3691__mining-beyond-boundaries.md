@@ -1,6 +1,6 @@
 # Taylor3691/mining-beyond-boundaries
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 40 · Jupyter Notebook · 推送 2026-04-23 · [GitHub](https://github.com/Taylor3691/mining-beyond-boundaries) · 组织维护
 
 **课程数据挖掘项目：图像/表格/时间序列数据的预处理工具集**
 
@@ -46,12 +46,12 @@ Data Mining 2026 课程小组项目（5 名学生），用 Python 实现三类�
 ```mermaid
 xychart-beta
     title "Taylor3691/mining-beyond-boundaries 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # l0vest0rm/mcp-server
 
-⭐ 3 · C · MIT · 推送 2026-12-29 · [GitHub](https://github.com/l0vest0rm/mcp-server) · [官网](https://ping4u.cc/lab) · 组织维护 · 中文 README
+⭐ 4 · C · MIT · 推送 2026-12-29 · [GitHub](https://github.com/l0vest0rm/mcp-server) · [官网](https://ping4u.cc/lab) · 组织维护 · 中文 README
 
 **让 Gemini/ChatGPT 网页版和手机 App 安全操作 Mac 的 MCP 网关**
 
@@ -40,6 +40,18 @@
 > L7: **让你已经付费的 Gemini 网页端和手机 App（同时支持 ChatGPT / Codex）直接安全操作你的 Mac，把闲置的 Gemini 网页订阅额度真正用起来。**
 > L62: - **Gemini（网页版 / 手机 App / Gemini CLI）**：在客户端的 MCP / Connector 设置中填入 `https://<你的域名>/mcp` 并完成跳转授权（粘贴授权码）；`mcpd` 会自动识
 > L103: - **双平面隔离与 OAuth 2.1**：外部平面（`:8790`）完整实现 OAuth 2.1 Protected Resource / Authorization Server 发现文档、`/oauth/register
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "l0vest0rm/mcp-server 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

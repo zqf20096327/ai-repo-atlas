@@ -1,6 +1,6 @@
 # anupamkliv/FedERA
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 137 · Jupyter Notebook · Apache-2.0 · 推送 2026-02-02 · [GitHub](https://github.com/anupamkliv/FedERA) · [官网](https://federa.readthedocs.io) · 组织维护
 
 **面向边缘设备的联邦学习框架：支持异构设备训练与碳排放追踪**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anupamkliv/FedERA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 136 --> 138
     line [137, 137]
 ```
 
-2026-11-30 137 → 2026-12-29 137（+0）
+2026-12-01 137 → 2026-12-31 137（+0）
 
 
 ---

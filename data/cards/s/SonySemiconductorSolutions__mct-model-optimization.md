@@ -1,6 +1,6 @@
 # SonySemiconductorSolutions/mct-model-optimization
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 453 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/SonySemiconductorSolutions/mct-model-optimization) · [官网](https://sonysemiconductorsolutions.github.io/mct-model-optimization/) · 组织维护
 
 **面向开发者的神经网络量化压缩工具库**
 
@@ -11,7 +11,7 @@ Sony 半导体开源的模型压缩工具库（Python 包），对预训练浮�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Sony 半导体开源的模型压缩工具库（Python 包），对预训练浮�
 ```mermaid
 xychart-beta
     title "SonySemiconductorSolutions/mct-model-optimization 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
-    y-axis "stars" 449 --> 453
-    line [450, 452, 452]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
+    y-axis "stars" 449 --> 454
+    line [450, 452, 453]
 ```
 
-2026-11-30 450 → 2026-12-29 452（+2）
+2026-12-01 450 → 2026-12-31 453（+3）
 
 
 ---

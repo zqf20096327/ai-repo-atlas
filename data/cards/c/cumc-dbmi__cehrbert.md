@@ -1,6 +1,6 @@
 # cumc-dbmi/cehrbert
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 52 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/cumc-dbmi/cehrbert) · 组织维护
 
 **面向结构化 EHR 数据的时间感知 BERT 预训练与预测框架**
 
@@ -11,7 +11,7 @@ CEHR-BERT 是针对 OMOP/MEDS 格式结构化电子病历数据（EHR）开发�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ CEHR-BERT 是针对 OMOP/MEDS 格式结构化电子病历数据（EHR）开发�
 ```mermaid
 xychart-beta
     title "cumc-dbmi/cehrbert 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 49 --> 52
-    line [50, 51, 51]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-31"]
+    y-axis "stars" 49 --> 53
+    line [50, 51, 52]
 ```
 
-2026-11-30 50 → 2026-12-29 51（+1）
+2026-12-01 50 → 2026-12-31 52（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # thehydra1/Ultimate-refiner
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/thehydra1/Ultimate-refiner) · 个人维护
 
 **为 ComfyUI 提供 17 个 SDXL/DiT 精修节点的扩展套件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thehydra1/Ultimate-refiner 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-27", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-27", "2026-12-28", "2026-12-31"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-12-21 10 → 2026-12-29 12（+2）
+2026-12-21 10 → 2026-12-31 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # langchain-ai/langchain-neo4j
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 40 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langchain-ai/langchain-neo4j) · 组织维护
 
 **LangChain 的 Neo4j 集成包**
 
@@ -11,7 +11,7 @@ langchain-ai 维护的官方集成仓库，包含单一包 langchain-neo4j，用
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -42,12 +42,12 @@ langchain-ai 维护的官方集成仓库，包含单一包 langchain-neo4j，用
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-neo4j 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

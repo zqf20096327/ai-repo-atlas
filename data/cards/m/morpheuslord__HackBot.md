@@ -1,6 +1,6 @@
 # morpheuslord/HackBot
 
-⭐ 381 · Python · 推送 2026-09-19 · [GitHub](https://github.com/morpheuslord/HackBot) · 个人维护
+⭐ 382 · Python · 推送 2026-09-19 · [GitHub](https://github.com/morpheuslord/HackBot) · 个人维护
 
 **面向网络安全学生的多 agent 网络安全研究与代码分析聊天应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "morpheuslord/HackBot 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 375 --> 382
-    line [376, 377, 378, 379, 380, 381]
+    title "morpheuslord/HackBot 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-22", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 375 --> 383
+    line [376, 377, 378, 379, 380, 381, 382]
 ```
 
-2026-12-01 376 → 2026-12-30 381（+5）
+2026-12-02 376 → 2026-12-31 382（+6）
 
 
 ---

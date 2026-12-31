@@ -1,6 +1,6 @@
 # m3talux/superbrain
 
-⭐ 45 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/m3talux/superbrain) · 个人维护
+⭐ 44 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/m3talux/superbrain) · 个人维护
 
 **Claude Code 插件：自动把每次会话沉淀为 Obsidian 笔记库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "m3talux/superbrain 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-25", "2026-12-26", "2026-12-31"]
     y-axis "stars" 42 --> 46
-    line [43, 44, 45, 45]
+    line [43, 44, 45, 44]
 ```
 
-2026-12-01 43 → 2026-12-30 45（+2）
+2026-12-02 43 → 2026-12-31 44（+1）
 
 
 ---

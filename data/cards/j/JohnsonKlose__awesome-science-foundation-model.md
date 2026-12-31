@@ -1,6 +1,6 @@
 # JohnsonKlose/awesome-science-foundation-model
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 42 · NOASSERTION · 推送 2026-06-17 · [GitHub](https://github.com/JohnsonKlose/awesome-science-foundation-model) · 个人维护 · 中文 README
 
 **科学基础模型策展清单：1,000+ 模型覆盖 9 大领域**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "JohnsonKlose/awesome-science-foundation-model 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
     y-axis "stars" 40 --> 43
     line [41, 42, 42]
 ```
 
-2026-11-30 41 → 2026-12-29 42（+1）
+2026-12-01 41 → 2026-12-31 42（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # yifanzhang-pro/HLA
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 104 · HTML · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/yifanzhang-pro/HLA) · [官网](https://yifanzhang-pro.github.io/HLA) · 个人维护
 
 **论文项目页：高阶线性注意力机制的论文介绍**
 
@@ -11,7 +11,7 @@ HLA（Higher-order Linear Attention）的研究项目页面，介绍一种因果
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ HLA（Higher-order Linear Attention）的研究项目页面，介绍一种因果
 ```mermaid
 xychart-beta
     title "yifanzhang-pro/HLA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-11-30 104 → 2026-12-29 104（+0）
+2026-12-01 104 → 2026-12-31 104（+0）
 
 
 ---

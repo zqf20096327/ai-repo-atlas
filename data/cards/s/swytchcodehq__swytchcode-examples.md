@@ -1,6 +1,6 @@
 # swytchcodehq/swytchcode-examples
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 401 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/swytchcodehq/swytchcode-examples) · [官网](https://swytchcode.com) · 组织维护
 
 **为开发者提供 AI agent 工作流的官方示例与脚手架模板集**
 
@@ -11,7 +11,7 @@ Swytchcode 官方示例仓库，收录可直接脚手架生成的入门模板与
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Swytchcode 官方示例仓库，收录可直接脚手架生成的入门模板与
 ```mermaid
 xychart-beta
     title "swytchcodehq/swytchcode-examples 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-12", "2026-12-14", "2026-12-29"]
-    y-axis "stars" 401 --> 406
-    line [405, 404, 403, 402, 402]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-12", "2026-12-14", "2026-12-31"]
+    y-axis "stars" 400 --> 406
+    line [405, 404, 403, 402, 401]
 ```
 
-2026-11-30 405 → 2026-12-29 402（-3）
+2026-12-01 405 → 2026-12-31 401（-4）
 
 
 ---

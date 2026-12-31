@@ -1,6 +1,6 @@
 # Eeman1113/Study_For_Me_AI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Jupyter Notebook · MIT · 推送 2026-04-24 · [GitHub](https://github.com/Eeman1113/Study_For_Me_AI) · 个人维护
 
 **基于 RoBERTa 的文本问答应用：从用户文本中找答案**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "Eeman1113/Study_For_Me_AI 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

@@ -46,12 +46,12 @@ Visual Studio 扩展，使 GitHub Copilot CLI 能像在 VS Code 中一样通过 
 ```mermaid
 xychart-beta
     title "sailro/CopilotCliIde 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-12-01 25 → 2026-12-30 25（+0）
+2026-12-02 25 → 2026-12-31 25（+0）
 
 
 ---

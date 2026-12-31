@@ -1,6 +1,6 @@
 # arywk40-hue/welliptic
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 16 · Python · 推送 2026-03-12 · [GitHub](https://github.com/arywk40-hue/welliptic) · 组织维护
 
 **带人工审批门与链上审计的 AI 合同审查代理**
 
@@ -45,12 +45,12 @@ Weilliptic Hackathon 2026 参赛项目。LexAudit 是一个法律合同审查 ag
 ```mermaid
 xychart-beta
     title "arywk40-hue/welliptic 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # wlsdzyzl/flemme
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · Python · 推送 2026-05-11 · [GitHub](https://github.com/wlsdzyzl/flemme) · [官网](https://flemme-docs.readthedocs.io/) · 组织维护
 
 **医学影像模块化深度学习平台：免代码构建分割/重建/生成模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wlsdzyzl/flemme 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 27 --> 30
+    line [29, 28]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 28（-1）
 
 
 ---

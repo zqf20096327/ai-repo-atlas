@@ -1,6 +1,6 @@
 # CodeAlive-AI/codealive-mcp
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 89 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/CodeAlive-AI/codealive-mcp) · [官网](https://www.codealive.ai/) · 组织维护
 
 **面向大型代码库的 MCP 上下文引擎：给 AI 编程代理提供精确仓库上下文**
 
@@ -11,7 +11,7 @@ CodeAlive 是基于图谱检索的代码库上下文引擎，通过 MCP 服务�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ CodeAlive 是基于图谱检索的代码库上下文引擎，通过 MCP 服务�
 ```mermaid
 xychart-beta
     title "CodeAlive-AI/codealive-mcp 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 88 --> 91
     line [90, 89, 89]
 ```
 
-2026-11-30 90 → 2026-12-29 89（-1）
+2026-12-01 90 → 2026-12-31 89（-1）
 
 
 ---

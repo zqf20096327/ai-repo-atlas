@@ -1,6 +1,6 @@
 # trefeon/agentrouter-spoof-proxy
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 72 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/trefeon/agentrouter-spoof-proxy) · 个人维护
 
 **把 AgentRouter 模型转成本地 OpenAI 兼容 API 的反向代理**
 
@@ -11,7 +11,7 @@ Go 编写的单二进制反向代理，将 AgentRouter 的 Claude/OpenAI 系列�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Go 编写的单二进制反向代理，将 AgentRouter 的 Claude/OpenAI 系列�
 ```mermaid
 xychart-beta
     title "trefeon/agentrouter-spoof-proxy 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-13", "2026-12-27", "2026-12-31"]
     y-axis "stars" 71 --> 74
-    line [72, 73, 73]
+    line [72, 73, 72]
 ```
 
-2026-12-13 72 → 2026-12-29 73（+1）
+2026-12-13 72 → 2026-12-31 72（+0）
 
 
 ---

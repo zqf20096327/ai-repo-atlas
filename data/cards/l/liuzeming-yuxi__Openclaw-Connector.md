@@ -1,6 +1,6 @@
 # liuzeming-yuxi/Openclaw-Connector
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · Rust · MIT · 推送 2026-03-16 · [GitHub](https://github.com/liuzeming-yuxi/Openclaw-Connector) · 个人维护 · 中文 README
 
 **macOS 桌面连接器：经 SSH 隧道将远程 OpenClaw agent 桥接到本地机器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liuzeming-yuxi/Openclaw-Connector 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

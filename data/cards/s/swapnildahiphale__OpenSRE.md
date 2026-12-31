@@ -1,6 +1,6 @@
 # swapnildahiphale/OpenSRE
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 193 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/swapnildahiphale/OpenSRE) · [官网](https://opensre.in) · 个人维护
 
 **自托管 AI SRE agent：自动调查生产事故并沉淀记忆**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "swapnildahiphale/OpenSRE 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 187 --> 193
-    line [188, 189, 190, 191, 192, 192]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 187 --> 194
+    line [188, 189, 190, 191, 192, 193]
 ```
 
-2026-11-30 188 → 2026-12-29 192（+4）
+2026-12-01 188 → 2026-12-31 193（+5）
 
 
 ---

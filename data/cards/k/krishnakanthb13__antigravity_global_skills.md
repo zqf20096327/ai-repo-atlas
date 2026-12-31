@@ -1,6 +1,6 @@
 # krishnakanthb13/antigravity_global_skills
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 79 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/krishnakanthb13/antigravity_global_skills) · [官网](https://antigravity.google/docs/skills) · 个人维护
 
 **为 Antigravity IDE 提供 22+ 个自动化开发工作流的技能集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "krishnakanthb13/antigravity_global_skills 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-31"]
     y-axis "stars" 71 --> 80
     line [72, 73, 74, 75, 76, 77, 78, 79, 79]
 ```
 
-2026-11-30 72 → 2026-12-29 79（+7）
+2026-12-01 72 → 2026-12-31 79（+7）
 
 
 ---

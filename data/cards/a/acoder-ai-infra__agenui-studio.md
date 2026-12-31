@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "acoder-ai-infra/agenui-studio 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-13", "2026-12-30"]
-    y-axis "stars" 78 --> 82
-    line [81, 80, 79, 79]
+    title "acoder-ai-infra/agenui-studio 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-31"]
+    y-axis "stars" 78 --> 81
+    line [80, 79, 79]
 ```
 
-2026-12-01 81 → 2026-12-30 79（-2）
+2026-12-02 80 → 2026-12-31 79（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # intel/gprofiler-performance-studio
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 200 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/intel/gprofiler-performance-studio) · [官网](https://github.com/intel/gprofiler-performance-studio) · 组织维护
 
 **gProfiler 连续性能分析平台的自托管后端与 UI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "intel/gprofiler-performance-studio 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 199 --> 201
     line [200, 200]
 ```
 
-2026-11-30 200 → 2026-12-29 200（+0）
+2026-12-01 200 → 2026-12-31 200（+0）
 
 
 ---

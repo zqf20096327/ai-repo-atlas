@@ -1,6 +1,6 @@
 # tigercosmos/code-cortex-mcp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/tigercosmos/code-cortex-mcp) · [官网](https://tigercosmos.github.io/code-cortex-mcp/) · 个人维护
 
 **为 AI 编码 agent 提供代码库调用图索引的本地 MCP 服务器**
 
@@ -11,7 +11,7 @@ code-cortex-mcp 是一个本地 MCP 服务器，把代码库索引为可查询�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ code-cortex-mcp 是一个本地 MCP 服务器，把代码库索引为可查询�
 ```mermaid
 xychart-beta
     title "tigercosmos/code-cortex-mcp 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-30 13 → 2026-12-29 14（+1）
+2026-12-01 13 → 2026-12-31 15（+2）
 
 
 ---

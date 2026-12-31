@@ -1,6 +1,6 @@
 # khlaifiabilel/autonomous-uav-visual-navigation
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · C++ · BSD-3-Clause · 推送 2026-08-01 · [GitHub](https://github.com/khlaifiabilel/autonomous-uav-visual-navigation) · 个人维护
 
 **NVIDIA Redtail 历史快照：无人机/地面车的机载视觉自主导航**
 
@@ -11,7 +11,7 @@ NVIDIA Redtail 研究项目的历史快照与策展仓库：TrailNet Caffe S-Res
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NVIDIA Redtail 研究项目的历史快照与策展仓库：TrailNet Caffe S-Res
 ```mermaid
 xychart-beta
     title "khlaifiabilel/autonomous-uav-visual-navigation 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

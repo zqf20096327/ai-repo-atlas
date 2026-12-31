@@ -1,6 +1,6 @@
 # instant-dev/vectors
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · JavaScript · 推送 2026-03-12 · [GitHub](https://github.com/instant-dev/vectors) · 个人维护
 
 **OpenAI 向量批量生成的 Node 工具库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "instant-dev/vectors 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

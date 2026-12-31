@@ -1,6 +1,6 @@
 # ScrapeGraphAI/langchain-scrapegraph
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-04-18 · [GitHub](https://github.com/ScrapeGraphAI/langchain-scrapegraph) · [官网](https://scrapegraphai.com) · 组织维护
 
 **为 LangChain agent 提供 ScrapeGraph AI 网页抓取工具的集成库**
 
@@ -11,7 +11,7 @@ Python 包 langchain-scrapegraph，将 ScrapeGraph AI 的能力封装为 LangCha
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Python 包 langchain-scrapegraph，将 ScrapeGraph AI 的能力封装为 LangCha
 ```mermaid
 xychart-beta
     title "ScrapeGraphAI/langchain-scrapegraph 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

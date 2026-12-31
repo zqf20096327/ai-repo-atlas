@@ -1,6 +1,6 @@
 # YilmazKadir/Volt
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 211 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/YilmazKadir/Volt) · [官网](vision.rwth-aachen.de/Volt) · 组织维护
 
 **3D 场景理解的体素 Transformer 语义/实例分割模型官方实现**
 
@@ -11,7 +11,7 @@ ECCV 2026 论文 Volume Transformer (Volt) 的官方实现，基于 Pointcept �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ECCV 2026 论文 Volume Transformer (Volt) 的官方实现，基于 Pointcept �
 ```mermaid
 xychart-beta
     title "YilmazKadir/Volt 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-31"]
     y-axis "stars" 207 --> 212
     line [208, 209, 210, 211, 211]
 ```
 
-2026-11-30 208 → 2026-12-29 211（+3）
+2026-12-01 208 → 2026-12-31 211（+3）
 
 
 ---

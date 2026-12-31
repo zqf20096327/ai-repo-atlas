@@ -1,6 +1,6 @@
 # A-coder8/MultipleLinearRegression-HomePrice
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-09-18 · [GitHub](https://github.com/A-coder8/MultipleLinearRegression-HomePrice) · 个人维护
 
 **初学者练习项目：用多元线性回归预测房价**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "A-coder8/MultipleLinearRegression-HomePrice 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

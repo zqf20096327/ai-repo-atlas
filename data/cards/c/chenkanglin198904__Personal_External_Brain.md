@@ -1,6 +1,6 @@
 # chenkanglin198904/Personal_External_Brain
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 201 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/chenkanglin198904/Personal_External_Brain) · 个人维护 · 中文 README
 
 **本地优先的个人知识图谱工具：从笔记/网页/PDF/音视频构建可溯源召回**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chenkanglin198904/Personal_External_Brain 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-28", "2026-12-31"]
     y-axis "stars" 199 --> 202
     line [201, 200, 201, 201]
 ```
 
-2026-11-30 201 → 2026-12-29 201（+0）
+2026-12-01 201 → 2026-12-31 201（+0）
 
 
 ---

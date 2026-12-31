@@ -1,6 +1,6 @@
 # weaviate/IRPAPERS
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 34 · Jupyter Notebook · MIT · 推送 2026-09-30 · [GitHub](https://github.com/weaviate/IRPAPERS) · [官网](https://arxiv.org/pdf/2602.17687) · 组织维护
 
 **科学文献视觉检索与问答基准数据集，附双榜单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "weaviate/IRPAPERS 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 33 --> 36
     line [35, 34, 34]
 ```
 
-2026-11-30 35 → 2026-12-29 34（-1）
+2026-12-01 35 → 2026-12-31 34（-1）
 
 
 ---

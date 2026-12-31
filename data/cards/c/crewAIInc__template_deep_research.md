@@ -1,6 +1,6 @@
 # crewAIInc/template_deep_research
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · Python · 推送 2026-03-19 · [GitHub](https://github.com/crewAIInc/template_deep_research) · 组织维护
 
 **开发者：CrewAI Flow 构建的对话式深度研究模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "crewAIInc/template_deep_research 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

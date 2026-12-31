@@ -1,6 +1,6 @@
 # cashubtc/orchard
 
-⭐ 62 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/cashubtc/orchard) · [官网](https://orchard.space) · 组织维护
+⭐ 62 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/cashubtc/orchard) · [官网](https://orchard.space) · 组织维护
 
 **Cashu mint 管理的 Web 应用：运行自己的电子现金铸造服务**
 
@@ -43,12 +43,12 @@ Orchard 是用于 Cashu mint 管理的 Web 应用，自称『网络空间中的�
 ```mermaid
 xychart-beta
     title "cashubtc/orchard 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-23", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-23", "2026-12-31"]
     y-axis "stars" 60 --> 63
     line [61, 62, 62]
 ```
 
-2026-12-01 61 → 2026-12-30 62（+1）
+2026-12-02 61 → 2026-12-31 62（+1）
 
 
 ---

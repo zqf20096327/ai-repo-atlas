@@ -1,6 +1,6 @@
 # spotozkin/threepio
 
-⭐ 33 · Python · 推送 2026-04-28 · [GitHub](https://github.com/spotozkin/threepio) · [官网](https://www.youtube.com/watch?v=wB2CJm4sHcM) · 个人维护
+⭐ 34 · Python · 推送 2026-04-28 · [GitHub](https://github.com/spotozkin/threepio) · [官网](https://www.youtube.com/watch?v=wB2CJm4sHcM) · 个人维护
 
 **运行于树莓派的实时语音对话机器人：麦克风到扬声器全链路**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "spotozkin/threepio 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34]
 ```
 
-2026-12-01 32 → 2026-12-30 33（+1）
+2026-12-02 32 → 2026-12-31 34（+2）
 
 
 ---

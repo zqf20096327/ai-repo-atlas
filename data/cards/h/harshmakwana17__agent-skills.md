@@ -1,6 +1,6 @@
 # harshmakwana17/agent-skills
 
-⭐ 3 · 推送 2026-12-29 · [GitHub](https://github.com/harshmakwana17/agent-skills) · [官网](https://harshmakwana17.github.io/agent-skills/) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/harshmakwana17/agent-skills) · [官网](https://harshmakwana17.github.io/agent-skills/) · 个人维护
 
 **给 AI 编码 agent 用的 39 个可复用技能包与 82 个项目模板库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -41,6 +41,18 @@
 > L5:  A documentation-first library of 39 portable <code>SKILL.md</code> packages, 680 specialist reference guides, and 8
 > L39: **Agent Skills** is a canonical library of reusable, domain-specific AI coding workflows written in portable Markdo
 > L43: > **Scope note:** This repository is the canonical source library. Skills define professional workflows, guardrails
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "harshmakwana17/agent-skills 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

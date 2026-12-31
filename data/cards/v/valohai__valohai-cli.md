@@ -1,6 +1,6 @@
 # valohai/valohai-cli
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/valohai/valohai-cli) · 组织维护
 
 **Valohai 机器学习平台的命令行客户端**
 
@@ -11,7 +11,7 @@ Valohai（机器学习 IaaS 平台）的命令行客户端，安装后提供 vh 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Valohai（机器学习 IaaS 平台）的命令行客户端，安装后提供 vh 
 ```mermaid
 xychart-beta
     title "valohai/valohai-cli 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # priaansh-gupta/beast-search
 
-⭐ 13 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/priaansh-gupta/beast-search) · 个人维护
+⭐ 13 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/priaansh-gupta/beast-search) · 个人维护
 
 **零密钥 Rust 搜索 CLI/MCP 服务器：为人和 AI agent 提供网页搜索与抓取**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "priaansh-gupta/beast-search 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-30"]
+    title "priaansh-gupta/beast-search 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-30", "2026-12-31"]
     y-axis "stars" 11 --> 14
-    line [12, 13]
+    line [12, 13, 13]
 ```
 
-2026-12-24 12 → 2026-12-30 13（+1）
+2026-12-24 12 → 2026-12-31 13（+1）
 
 
 ---

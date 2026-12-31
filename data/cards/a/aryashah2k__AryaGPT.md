@@ -1,6 +1,6 @@
 # aryashah2k/AryaGPT
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · 推送 2026-03-04 · [GitHub](https://github.com/aryashah2k/AryaGPT) · [官网](https://aryagpt.streamlit.app) · 个人维护
 
 **回答简历问题的个人 AI 问答 Web 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aryashah2k/AryaGPT 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # AlekseiUL/hermes-researcher-agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 76 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/AlekseiUL/hermes-researcher-agent) · [官网](https://t.me/Sprut_AI) · 个人维护
 
 **面向研究者的隐私安全 Hermes 研究代理配置：产出证据分级决策简报**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AlekseiUL/hermes-researcher-agent 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-18", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 71 --> 76
-    line [72, 73, 74, 75, 75]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-18", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 71 --> 77
+    line [72, 73, 74, 75, 76]
 ```
 
-2026-11-30 72 → 2026-12-29 75（+3）
+2026-12-01 72 → 2026-12-31 76（+4）
 
 
 ---

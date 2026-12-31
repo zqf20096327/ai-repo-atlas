@@ -1,6 +1,6 @@
 # zaochuan5854/ComfyUI-TensorRT-Reforge
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/zaochuan5854/ComfyUI-TensorRT-Reforge) · [官网](https://qiita.com/zaochuan5854/items/f7b625bb9df5f4742b61) · 个人维护
 
 **面向 ComfyUI 的 TensorRT 引擎导出与加载节点**
 
@@ -11,7 +11,7 @@ ComfyUI 的自定义节点，将扩散模型导出为 TensorRT 引擎并在 Comf
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ComfyUI 的自定义节点，将扩散模型导出为 TensorRT 引擎并在 Comf
 ```mermaid
 xychart-beta
     title "zaochuan5854/ComfyUI-TensorRT-Reforge 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

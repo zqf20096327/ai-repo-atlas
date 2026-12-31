@@ -1,6 +1,6 @@
 # 520cxj/dsh-open
 
-⭐ 76 · MIT · 推送 2026-12-28 · [GitHub](https://github.com/520cxj/dsh-open) · [官网](https://github.com/520cxj/dsh-open/releases/latest) · 个人维护 · 中文 README
+⭐ 76 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/520cxj/dsh-open) · [官网](https://github.com/520cxj/dsh-open/releases/latest) · 个人维护 · 中文 README
 
 **DSH 宿主的模式隔离与红队工作台插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "520cxj/dsh-open 星数(近 6 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-30"]
+    title "520cxj/dsh-open 星数(近 7 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-30", "2026-12-31"]
     y-axis "stars" 71 --> 78
-    line [72, 73, 74, 76, 77, 76]
+    line [72, 73, 74, 76, 77, 76, 76]
 ```
 
-2026-12-19 72 → 2026-12-30 76（+4）
+2026-12-19 72 → 2026-12-31 76（+4）
 
 
 ---

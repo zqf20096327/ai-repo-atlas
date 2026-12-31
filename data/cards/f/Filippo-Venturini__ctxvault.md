@@ -1,6 +1,6 @@
 # Filippo-Venturini/ctxvault
 
-⭐ 73 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Filippo-Venturini/ctxvault) · [官网](https://filippo-venturini.github.io/ctxvault/) · 个人维护
+⭐ 74 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Filippo-Venturini/ctxvault) · [官网](https://filippo-venturini.github.io/ctxvault/) · 个人维护
 
 **给 AI agent 的本地记忆库：分型存储、隔离与回溯查询**
 
@@ -46,13 +46,13 @@ CtxVault 是面向 AI agent 的本地记忆层，以 Python 库形式提供，�
 
 ```mermaid
 xychart-beta
-    title "Filippo-Venturini/ctxvault 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 70 --> 74
-    line [71, 72, 73]
+    title "Filippo-Venturini/ctxvault 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-24", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 70 --> 75
+    line [71, 72, 73, 74]
 ```
 
-2026-12-01 71 → 2026-12-30 73（+2）
+2026-12-02 71 → 2026-12-31 74（+3）
 
 
 ---

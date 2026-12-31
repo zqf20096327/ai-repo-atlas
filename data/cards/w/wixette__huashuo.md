@@ -1,6 +1,6 @@
 # wixette/huashuo
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/wixette/huashuo) · 个人维护 · 中文 README
+⭐ 16 · Python · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/wixette/huashuo) · 个人维护 · 中文 README
 
 **在 Apple Silicon Mac 上把中文小说做成多角色有声书**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wixette/huashuo 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-17", "2026-12-18", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 9 --> 16
-    line [10, 11, 12, 13, 14, 15]
+    title "wixette/huashuo 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-17", "2026-12-18", "2026-12-26", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 17
+    line [10, 11, 12, 13, 14, 15, 16]
 ```
 
-2026-12-01 10 → 2026-12-30 15（+5）
+2026-12-02 10 → 2026-12-31 16（+6）
 
 
 ---

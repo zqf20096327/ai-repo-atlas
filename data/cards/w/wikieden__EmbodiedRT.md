@@ -1,6 +1,6 @@
 # wikieden/EmbodiedRT
 
-⭐ 197 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/wikieden/EmbodiedRT) · 个人维护 · 中文 README
+⭐ 196 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/wikieden/EmbodiedRT) · 个人维护 · 中文 README
 
 **面向具身智能的 Rust 推理框架与确定性运行时**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wikieden/EmbodiedRT 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 196 --> 199
-    line [197, 198, 197]
+    title "wikieden/EmbodiedRT 星数(近 4 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 195 --> 199
+    line [197, 198, 197, 196]
 ```
 
-2026-12-25 197 → 2026-12-30 197（+0）
+2026-12-25 197 → 2026-12-31 196（-1）
 
 
 ---

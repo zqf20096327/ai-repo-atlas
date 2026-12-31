@@ -1,6 +1,6 @@
 # Devinterview-io/numpy-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 39 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/numpy-interview-questions) · 组织维护
 
 **NumPy 面试题库：为 ML/数据科学求职者提供 70 道问答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Devinterview-io/numpy-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 39（+0）
 
 
 ---

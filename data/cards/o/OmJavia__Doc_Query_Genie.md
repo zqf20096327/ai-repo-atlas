@@ -1,6 +1,6 @@
 # OmJavia/Doc_Query_Genie
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Python · 推送 2026-11-21 · [GitHub](https://github.com/OmJavia/Doc_Query_Genie) · 个人维护
 
 **本地 RAG 问答服务：对自有 PDF 提问并返回带引用的答案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OmJavia/Doc_Query_Genie 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

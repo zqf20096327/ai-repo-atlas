@@ -1,6 +1,6 @@
 # KristjanPikhof/Pi-Agents-Team
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/KristjanPikhof/Pi-Agents-Team) · [官网](https://npmjs.com/package/pi-agents-team) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/KristjanPikhof/Pi-Agents-Team) · [官网](https://npmjs.com/package/pi-agents-team) · 个人维护
 
 **把单个 Pi 编码会话扩展为多 agent 后台协作团队的插件**
 
@@ -45,12 +45,12 @@ Pi 编码工具的扩展：将一个 Pi 会话作为 orchestrator，把任务委
 ```mermaid
 xychart-beta
     title "KristjanPikhof/Pi-Agents-Team 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-12-01 18 → 2026-12-30 18（+0）
+2026-12-02 18 → 2026-12-31 19（+1）
 
 
 ---

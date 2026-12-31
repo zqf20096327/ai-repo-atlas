@@ -1,6 +1,6 @@
 # kai-1730441704/Tidekeep
 
-⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kai-1730441704/Tidekeep) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kai-1730441704/Tidekeep) · 个人维护 · 中文 README
 
 **DSH 的本地优先长期记忆与上下文连续性套件**
 
@@ -41,6 +41,18 @@
 > L3: **让 AI 跨对话找回项目上下文与长期记忆** — 面向 DeepSeek Harness (DSH) 的本地优先记忆与上下文连续性套件。
 > L21: - **标准 DSH 插件即插即用**：停用旧记忆插件即零代码切换，兼顾日常陪伴（时间锚定、防串人、自然回忆）与工程工作（多跳、精确标识、4h 折页、`>8 KiB` 工具按 KV-Cache 裁剪）。
 > L22: - **作为一体化框架的记忆底座**（如 AuraBot V2）：通过 `dshMemoryWorker` / `dshAutoRecall` 或 stdio JSON-RPC 提供存储、检索、提纯、遗忘与压缩能力，上层保留各自的
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kai-1730441704/Tidekeep 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

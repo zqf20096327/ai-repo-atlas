@@ -1,6 +1,6 @@
 # Tz-WIND/ATRI_AGENT
 
-⭐ 35 · Python · AGPL-3.0 · 推送 2026-08-20 · [GitHub](https://github.com/Tz-WIND/ATRI_AGENT) · 组织维护 · 中文 README
+⭐ 36 · Python · AGPL-3.0 · 推送 2026-08-20 · [GitHub](https://github.com/Tz-WIND/ATRI_AGENT) · 组织维护 · 中文 README
 
 **本地优先 AI Agent 运行时 + Agent 可直接操作的 DAW 音乐工作站**
 
@@ -47,12 +47,12 @@ ATRI 首先提供可本地运行的多 Provider Agent Runtime：OpenAI 兼容 / 
 ```mermaid
 xychart-beta
     title "Tz-WIND/ATRI_AGENT 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
 ```
 
-2026-12-01 35 → 2026-12-30 35（+0）
+2026-12-02 35 → 2026-12-31 36（+1）
 
 
 ---

@@ -40,6 +40,18 @@
 > L6: A free, open source Mac app that reads anything to you, or teaches it to you.
 > L37: |**Teach, summarize and answer** on your Mac|A model on your Mac through Ollama, LM Studio or anything that speaks 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cafinated/listen-brother 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c252a2ab7b02` · [字段定义](../../DATASET.md)*

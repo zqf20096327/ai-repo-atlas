@@ -1,6 +1,6 @@
 # 2015xli/clangd-graph-rag
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 64 · Python · Apache-2.0 · 推送 2026-04-25 · [GitHub](https://github.com/2015xli/clangd-graph-rag) · 个人维护
 
 **C/C++ 源码知识图谱构建工具：把 Clang/Clangd 索引转为 Neo4j GraphRAG**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "2015xli/clangd-graph-rag 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 62 --> 64
-    line [63, 63]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 62 --> 65
+    line [63, 64]
 ```
 
-2026-11-30 63 → 2026-12-29 63（+0）
+2026-12-01 63 → 2026-12-31 64（+1）
 
 
 ---

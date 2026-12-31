@@ -1,6 +1,6 @@
 # fatihkc/awesome-agentic-engineering
 
-⭐ 37 · JavaScript · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/fatihkc/awesome-agentic-engineering) · [官网](https://awesomeagenticengineering.com) · 个人维护
+⭐ 38 · JavaScript · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/fatihkc/awesome-agentic-engineering) · [官网](https://awesomeagenticengineering.com) · 个人维护
 
 **面向工程师的 AI 编码代理实践资源清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fatihkc/awesome-agentic-engineering 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-14", "2026-12-18", "2026-12-30"]
-    y-axis "stars" 33 --> 38
-    line [34, 35, 36, 37, 37]
+    title "fatihkc/awesome-agentic-engineering 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-14", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 34 --> 39
+    line [35, 36, 37, 38]
 ```
 
-2026-12-01 34 → 2026-12-30 37（+3）
+2026-12-02 35 → 2026-12-31 38（+3）
 
 
 ---

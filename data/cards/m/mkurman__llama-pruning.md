@@ -1,6 +1,6 @@
 # mkurman/llama-pruning
 
-⭐ 11 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mkurman/llama-pruning) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mkurman/llama-pruning) · 个人维护
 
 **面向模型压缩开发者的 LLM 结构化剪枝工具包**
 
@@ -40,6 +40,18 @@
 > L5: A structured pruning toolkit for **dense** and **Mixture-of-Experts (MoE)** LLMs — supporting automatic architecture
 > L34: ## Installation
 > L189: This project is licensed under the MIT License. See the LICENSE file for details.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mkurman/llama-pruning 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-30 11 → 2026-12-31 11（+0）
 
 
 ---

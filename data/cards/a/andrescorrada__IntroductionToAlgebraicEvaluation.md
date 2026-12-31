@@ -1,6 +1,6 @@
 # andrescorrada/IntroductionToAlgebraicEvaluation
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 36 · Jupyter Notebook · CC0-1.0 · 推送 2026-09-22 · [GitHub](https://github.com/andrescorrada/IntroductionToAlgebraicEvaluation) · 个人维护
 
 **代数评测（NTQR）文集与代码：在无标签数据上评测噪声裁判**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "andrescorrada/IntroductionToAlgebraicEvaluation 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-30 36 → 2026-12-29 36（+0）
+2026-12-01 36 → 2026-12-31 36（+0）
 
 
 ---

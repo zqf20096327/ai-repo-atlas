@@ -44,13 +44,13 @@ Windows 桌面工具，针对 LoRA / 角色图像数据集的标签编辑：每�
 
 ```mermaid
 xychart-beta
-    title "storyAura/BooruDatasetTagManagerPlus 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-16", "2026-12-25", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 30 --> 36
-    line [31, 32, 33, 34, 35, 35]
+    title "storyAura/BooruDatasetTagManagerPlus 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-25", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 31 --> 36
+    line [32, 33, 34, 35, 35]
 ```
 
-2026-12-01 31 → 2026-12-30 35（+4）
+2026-12-02 32 → 2026-12-31 35（+3）
 
 
 ---

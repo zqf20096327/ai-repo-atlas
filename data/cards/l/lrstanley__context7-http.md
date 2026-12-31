@@ -45,12 +45,12 @@ Context7 项目的 MCP 服务器实现，支持 HTTP streamable 传输，使 MCP
 ```mermaid
 xychart-beta
     title "lrstanley/context7-http 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-01 23 → 2026-12-30 23（+0）
+2026-12-02 23 → 2026-12-31 23（+0）
 
 
 ---

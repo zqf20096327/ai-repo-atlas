@@ -1,6 +1,6 @@
 # langchain-ai/react-agent-js
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 123 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/langchain-ai/react-agent-js) · 组织维护
 
 **面向开发者的 LangChain AI Agent 应用起始模板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/react-agent-js 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-28", "2026-12-31"]
     y-axis "stars" 120 --> 124
     line [121, 122, 123, 123]
 ```
 
-2026-11-30 121 → 2026-12-29 123（+2）
+2026-12-01 121 → 2026-12-31 123（+2）
 
 
 ---

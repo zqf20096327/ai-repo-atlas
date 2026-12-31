@@ -1,6 +1,6 @@
 # xynehq/xyne
 
-⭐ 698 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/xynehq/xyne) · [官网](https://xyne.ai) · 组织维护
+⭐ 699 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/xynehq/xyne) · [官网](https://xyne.ai) · 组织维护
 
 **面向工作的 AI 优先搜索与问答引擎，聚合企业应用数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xynehq/xyne 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-17", "2026-12-30"]
-    y-axis "stars" 696 --> 699
-    line [697, 698, 698]
+    x-axis ["2026-12-02", "2026-12-17", "2026-12-31"]
+    y-axis "stars" 696 --> 700
+    line [697, 698, 699]
 ```
 
-2026-12-01 697 → 2026-12-30 698（+1）
+2026-12-02 697 → 2026-12-31 699（+2）
 
 
 ---

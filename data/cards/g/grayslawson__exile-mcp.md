@@ -1,6 +1,6 @@
 # grayslawson/exile-mcp
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/grayslawson/exile-mcp) · [官网](https://exilemcp.com) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/grayslawson/exile-mcp) · [官网](https://exilemcp.com) · 个人维护
 
 **为 PoE2 玩家提供 MCP server 与 CLI：制作计算、比价、词缀正则与配装数学**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "grayslawson/exile-mcp 星数(近 11 点)"
-    x-axis ["2026-12-14", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 2 --> 17
-    line [3, 4, 5, 7, 8, 10, 12, 13, 14, 15, 16]
+    title "grayslawson/exile-mcp 星数(近 12 点)"
+    x-axis ["2026-12-14", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 18
+    line [3, 4, 5, 7, 8, 10, 12, 13, 14, 15, 16, 17]
 ```
 
-2026-12-14 3 → 2026-12-30 16（+13）
+2026-12-14 3 → 2026-12-31 17（+14）
 
 
 ---

@@ -1,6 +1,6 @@
 # huocai250/ARTEX-NEXT
 
-⭐ 3 · Go · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/huocai250/ARTEX-NEXT) · 个人维护 · 中文 README
+⭐ 3 · Go · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/huocai250/ARTEX-NEXT) · 个人维护 · 中文 README
 
 **AI 驱动的授权安全测试与内网评估平台**
 
@@ -41,6 +41,18 @@
 > L3: **AI 驱动的授权安全测试与内网安全评估平台**
 > L27: 你只需要在「任务」里建一个任务、填好目标，系统会自动把任务下发给三大 AI（自动攻击面 → 自动参谋 → 自动续跳）和内网拓扑分析，不需要再去 AI 控制中心手动填写任何东西。后端是 Go 单二进制（前端静态导出后嵌入），数据存 
 > L301: - **攻击面**：结论必须锚定证据（资产/发现），无据条目拒绝并记录；LLM 不可用时规则降级，置信度强制标为不足，不编造。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huocai250/ARTEX-NEXT 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # opktunme/XTLLM
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · C++ · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/opktunme/XTLLM) · 个人维护
 
 **在消费级 AMD GPU 上以 Vulkan 运行超大 MoE 模型的推理引擎**
 
@@ -11,7 +11,7 @@ XTLLM (eXpert-Tier LLM) 是一个实验性、纯文本的 Vulkan 推理引擎，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ XTLLM (eXpert-Tier LLM) 是一个实验性、纯文本的 Vulkan 推理引擎，
 ```mermaid
 xychart-beta
     title "opktunme/XTLLM 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

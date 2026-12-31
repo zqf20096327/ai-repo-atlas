@@ -1,6 +1,6 @@
 # justusperillieux/shapenet
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 346 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/justusperillieux/shapenet) · [官网](https://shapenet.rtfd.io) · 组织维护
 
 **PyTorch 实现论文模型的面部关键点检测与形状拟合库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "justusperillieux/shapenet 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-16", "2026-12-31"]
     y-axis "stars" 345 --> 349
     line [348, 347, 346, 346]
 ```
 
-2026-11-30 348 → 2026-12-29 346（-2）
+2026-12-01 348 → 2026-12-31 346（-2）
 
 
 ---

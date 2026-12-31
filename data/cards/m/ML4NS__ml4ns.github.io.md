@@ -1,6 +1,6 @@
 # ML4NS/ml4ns.github.io
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · Jupyter Notebook · 推送 2026-12-29 · [GitHub](https://github.com/ML4NS/ml4ns.github.io) · [官网](https://ml4ns.github.io/) · 组织维护
 
 **帝国理工神经科学机器学习课程站点入口页**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "ML4NS/ml4ns.github.io 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

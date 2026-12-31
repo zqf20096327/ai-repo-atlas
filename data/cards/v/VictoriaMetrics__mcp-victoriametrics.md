@@ -46,13 +46,13 @@ VictoriaMetrics 官方的 Model Context Protocol 服务器实现，让 MCP 客�
 
 ```mermaid
 xychart-beta
-    title "VictoriaMetrics/mcp-victoriametrics 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-19", "2026-12-30"]
+    title "VictoriaMetrics/mcp-victoriametrics 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-19", "2026-12-30", "2026-12-31"]
     y-axis "stars" 247 --> 255
-    line [248, 250, 251, 252, 253, 254]
+    line [248, 250, 251, 252, 253, 254, 254]
 ```
 
-2026-12-01 248 → 2026-12-30 254（+6）
+2026-12-02 248 → 2026-12-31 254（+6）
 
 
 ---

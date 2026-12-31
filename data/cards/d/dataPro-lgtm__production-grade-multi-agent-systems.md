@@ -1,6 +1,6 @@
 # dataPro-lgtm/production-grade-multi-agent-systems
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 26 · JavaScript · CC-BY-4.0 · 推送 2026-07-28 · [GitHub](https://github.com/dataPro-lgtm/production-grade-multi-agent-systems) · [官网](https://datapro-lgtm.github.io/production-grade-multi-agent-systems/) · 个人维护 · 中文 README
 
 **面向 AI 工程师的生产级多智能体系统中文开源书**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dataPro-lgtm/production-grade-multi-agent-systems 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

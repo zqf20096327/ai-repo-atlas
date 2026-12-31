@@ -1,6 +1,6 @@
 # yuchen486/targeted-resume
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/yuchen486/targeted-resume) · [官网](https://yuchen486.github.io/targeted-resume/) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/yuchen486/targeted-resume) · [官网](https://yuchen486.github.io/targeted-resume/) · 个人维护 · 中文 README
 
 **职业经历库技能套件：从对话建档并按岗位生成单页 A4 简历**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yuchen486/targeted-resume 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-30"]
+    x-axis ["2026-12-17", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-17 3 → 2026-12-30 3（+0）
+2026-12-17 3 → 2026-12-31 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # qdrant/workshop-rag-optimization
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · Jupyter Notebook · 推送 2026-09-02 · [GitHub](https://github.com/qdrant/workshop-rag-optimization) · 组织维护
 
 **RAG 优化工作坊教程：Jupyter 笔记本配 Qdrant 实操**
 
@@ -44,12 +44,12 @@ Qdrant 官方维护的 RAG 优化工作坊材料仓库，以一系列 Jupyter �
 ```mermaid
 xychart-beta
     title "qdrant/workshop-rag-optimization 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

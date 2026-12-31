@@ -1,6 +1,6 @@
 # google-deepmind/calm
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 62 · Python · Apache-2.0 · 推送 2026-07-02 · [GitHub](https://github.com/google-deepmind/calm) · 组织维护
 
 **通过交叉注意力组合两个 LLM 的研究框架代码**
 
@@ -11,7 +11,7 @@ Google DeepMind 发布的 CALM（Composition to Augment Language Models）框架
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Google DeepMind 发布的 CALM（Composition to Augment Language Models）框架
 ```mermaid
 xychart-beta
     title "google-deepmind/calm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-11-30 62 → 2026-12-29 62（+0）
+2026-12-01 62 → 2026-12-31 62（+0）
 
 
 ---

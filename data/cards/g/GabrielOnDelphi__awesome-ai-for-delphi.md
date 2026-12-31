@@ -1,6 +1,6 @@
 # GabrielOnDelphi/awesome-ai-for-delphi
 
-⭐ 37 · CC-BY-4.0 · 推送 2026-12-28 · [GitHub](https://github.com/GabrielOnDelphi/awesome-ai-for-delphi) · [官网](https://GabrielMoraru.com/) · 个人维护
+⭐ 39 · CC-BY-4.0 · 推送 2026-12-30 · [GitHub](https://github.com/GabrielOnDelphi/awesome-ai-for-delphi) · [官网](https://GabrielMoraru.com/) · 个人维护
 
 **面向 Delphi/Object Pascal 开发者的 AI 工具精选清单**
 
@@ -40,6 +40,18 @@
 > L1: # Awesome AI for Delphi Awesome
 > L5: A curated list of AI tools for Delphi and Object Pascal developers: MCP servers, RAD Studio IDE plugins, Claude Code
 > L7: **Focus on quality.** Actively maintained projects (small tools/libraries that have too few stars or no recent activ
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GabrielOnDelphi/awesome-ai-for-delphi 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 36 --> 40
+    line [37, 39]
+```
+
+2026-12-30 37 → 2026-12-31 39（+2）
 
 
 ---

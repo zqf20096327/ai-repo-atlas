@@ -1,6 +1,6 @@
 # wm1634208243/Video-Subtitle-OCR
 
-⭐ 19 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/wm1634208243/Video-Subtitle-OCR) · [官网](https://github.com/wm1634208243/Video-Subtitle-OCR) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/wm1634208243/Video-Subtitle-OCR) · [官网](https://github.com/wm1634208243/Video-Subtitle-OCR) · 个人维护 · 中文 README
 
 **本机运行的视频字幕 OCR 工具：提取硬/软字幕并导出 SRT/TXT**
 
@@ -45,13 +45,13 @@ FastAPI 单服务加浏览器前端的本地字幕提取工具：优先导出内
 
 ```mermaid
 xychart-beta
-    title "wm1634208243/Video-Subtitle-OCR 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-22", "2026-12-30"]
+    title "wm1634208243/Video-Subtitle-OCR 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-22", "2026-12-30", "2026-12-31"]
     y-axis "stars" 18 --> 21
-    line [19, 20, 19]
+    line [19, 20, 19, 20]
 ```
 
-2026-12-01 19 → 2026-12-30 19（+0）
+2026-12-02 19 → 2026-12-31 20（+1）
 
 
 ---

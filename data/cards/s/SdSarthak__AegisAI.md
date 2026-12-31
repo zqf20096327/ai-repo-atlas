@@ -1,6 +1,6 @@
 # SdSarthak/AegisAI
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 104 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/SdSarthak/AegisAI) · [官网](https://github.com/SdSarthak/AegisAI) · 组织维护
 
 **给 AI 系统团队提供开源 EU AI Act 合规、LLM 防护与法规问答平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SdSarthak/AegisAI 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-13", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-03", "2026-12-13", "2026-12-27", "2026-12-31"]
     y-axis "stars" 101 --> 105
     line [102, 103, 104, 104]
 ```
 
-2026-12-03 102 → 2026-12-29 104（+2）
+2026-12-03 102 → 2026-12-31 104（+2）
 
 
 ---

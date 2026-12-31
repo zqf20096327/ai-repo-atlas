@@ -1,6 +1,6 @@
 # QJQJQJXJ/WenKeText
 
-⭐ 24 · Python · 推送 2026-12-23 · [GitHub](https://github.com/QJQJQJXJ/WenKeText) · 个人维护 · 中文 README
+⭐ 23 · Python · 推送 2026-12-23 · [GitHub](https://github.com/QJQJQJXJ/WenKeText) · 个人维护 · 中文 README
 
 **给人文社科研究者做知网 PDF 批量提取与引文溯源**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "QJQJQJXJ/WenKeText 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-30"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-12-25", "2026-12-31"]
+    y-axis "stars" 22 --> 25
+    line [24, 23]
 ```
 
-2026-12-25 24 → 2026-12-30 24（+0）
+2026-12-25 24 → 2026-12-31 23（-1）
 
 
 ---

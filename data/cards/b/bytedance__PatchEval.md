@@ -1,6 +1,6 @@
 # bytedance/PatchEval
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 243 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/bytedance/PatchEval) · [官网](https://patcheval.github.io/) · 组织维护 · 中文 README
 
 **评估 LLM/Agent 修补真实漏洞能力的基准：230 个 CVE 案例与 Docker 评测环境**
 
@@ -11,7 +11,7 @@ PatchEval 是字节跳动发布的基准，用于评测大语言模型与编码 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ PatchEval 是字节跳动发布的基准，用于评测大语言模型与编码 
 ```mermaid
 xychart-beta
     title "bytedance/PatchEval 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-10", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 238 --> 243
-    line [239, 240, 241, 242, 242]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-10", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 238 --> 244
+    line [239, 240, 241, 242, 243]
 ```
 
-2026-11-30 239 → 2026-12-29 242（+3）
+2026-12-01 239 → 2026-12-31 243（+4）
 
 
 ---

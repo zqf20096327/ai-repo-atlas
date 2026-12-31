@@ -1,6 +1,6 @@
 # Zhanli-Li/DeepRead
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 66 · Python · Apache-2.0 · 推送 2026-06-03 · [GitHub](https://github.com/Zhanli-Li/DeepRead) · [官网](https://arxiv.org/abs/2602.05014) · 个人维护 · 中文 README
 
 **文档结构感知的 RAG 代理：解析 PDF/Markdown 并回答问题**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Zhanli-Li/DeepRead 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 64 --> 67
     line [65, 66, 66]
 ```
 
-2026-11-30 65 → 2026-12-29 66（+1）
+2026-12-01 65 → 2026-12-31 66（+1）
 
 
 ---

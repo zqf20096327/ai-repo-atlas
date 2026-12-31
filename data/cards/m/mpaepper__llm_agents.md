@@ -1,6 +1,6 @@
 # mpaepper/llm_agents
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 1,063 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mpaepper/llm_agents) · [官网](https://www.paepper.com/blog/posts/intelligent-agents-guided-by-llms/) · 个人维护
 
 **从零实现的极简 LLM agent 库，用于理解 agent 原理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mpaepper/llm_agents 星数(近 6 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-16", "2026-12-22", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-16", "2026-12-22", "2026-12-23", "2026-12-31"]
     y-axis "stars" 1060 --> 1064
     line [1061, 1062, 1061, 1062, 1063, 1063]
 ```
 
-2026-12-05 1,061 → 2026-12-29 1,063（+2）
+2026-12-05 1,061 → 2026-12-31 1,063（+2）
 
 
 ---

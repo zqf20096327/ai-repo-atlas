@@ -1,6 +1,6 @@
 # aws-samples/amazon-sagemaker-pipeline-deploy-manage-100x-models-python-cdk
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · MIT-0 · 推送 2026-07-28 · [GitHub](https://github.com/aws-samples/amazon-sagemaker-pipeline-deploy-manage-100x-models-python-cdk) · 组织维护
 
 **面向 ML 团队的 SageMaker 100x 模型 MLOps 流水线示例**
 
@@ -11,7 +11,7 @@ aws-samples 提供的示例代码仓库：用 Amazon SageMaker Pipelines 与 AWS
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT-0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ aws-samples 提供的示例代码仓库：用 Amazon SageMaker Pipelines 与 AWS
 ```mermaid
 xychart-beta
     title "aws-samples/amazon-sagemaker-pipeline-deploy-manage-100x-models-python-cdk 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

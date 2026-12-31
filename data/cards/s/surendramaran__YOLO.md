@@ -1,6 +1,6 @@
 # surendramaran/YOLO
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 211 · Kotlin · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/surendramaran/YOLO) · [官网](https://www.surendramaran.com/) · 个人维护
 
 **在 Android 与 iOS 应用中集成 YOLO 模型的示例仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "surendramaran/YOLO 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-22", "2026-12-31"]
     y-axis "stars" 210 --> 214
     line [213, 212, 211, 211]
 ```
 
-2026-11-30 213 → 2026-12-29 211（-2）
+2026-12-01 213 → 2026-12-31 211（-2）
 
 
 ---

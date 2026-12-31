@@ -1,6 +1,6 @@
 # daniel-furman/sft-demos
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 79 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/daniel-furman/sft-demos) · [官网](https://huggingface.co/dfurman) · 个人维护
 
 **LLM 微调示例集：ORPO/SFT 训练与推理演示**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "daniel-furman/sft-demos 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-31"]
     y-axis "stars" 78 --> 80
     line [79, 79]
 ```
 
-2026-12-16 79 → 2026-12-29 79（+0）
+2026-12-16 79 → 2026-12-31 79（+0）
 
 
 ---

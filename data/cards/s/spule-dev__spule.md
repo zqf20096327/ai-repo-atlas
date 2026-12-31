@@ -41,6 +41,18 @@
 > L6: `spule` runs **EXL3** models natively on AMD Strix Halo, on **one machine (`TP=1`)** or on **two machines (`TP=2`)**
 > L52: - **OpenAI-compatible server:** `/v1/chat/completions` with SSE streaming, tool calls, `reasoning_content`, `reason
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "spule-dev/spule 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-30 11 → 2026-12-31 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e6c17561c40b` · [字段定义](../../DATASET.md)*

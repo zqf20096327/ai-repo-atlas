@@ -1,6 +1,6 @@
 # symfony/ai-store
 
-⭐ 25 · PHP · MIT · 推送 2026-12-28 · [GitHub](https://github.com/symfony/ai-store) · [官网](https://symfony.com/packages/ai-store) · 组织维护
+⭐ 25 · PHP · MIT · 推送 2026-12-30 · [GitHub](https://github.com/symfony/ai-store) · [官网](https://symfony.com/packages/ai-store) · 组织维护
 
 **向量存储的 PHP 抽象层组件，统一文档存取接口**
 
@@ -44,12 +44,12 @@ Symfony AI 生态的 Store 组件：为在向量存储中存取文档提供低�
 ```mermaid
 xychart-beta
     title "symfony/ai-store 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-12-01 25 → 2026-12-30 25（+0）
+2026-12-02 25 → 2026-12-31 25（+0）
 
 
 ---

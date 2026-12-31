@@ -1,6 +1,6 @@
 # BEN020406/maimen-order-manager
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 107 · Python · 推送 2026-10-22 · [GitHub](https://github.com/BEN020406/maimen-order-manager) · [官网](https://ben020406.github.io/maimen-order-manager/) · 个人维护 · 中文 README
 
 **麦当劳订单权益管理技能：理清待评价、兑礼与发票凑单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BEN020406/maimen-order-manager 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 106 --> 108
     line [107, 107]
 ```
 
-2026-11-30 107 → 2026-12-29 107（+0）
+2026-12-01 107 → 2026-12-31 107（+0）
 
 
 ---

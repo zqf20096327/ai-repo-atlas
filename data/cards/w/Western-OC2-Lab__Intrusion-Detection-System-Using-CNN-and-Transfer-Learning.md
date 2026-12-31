@@ -1,6 +1,6 @@
 # Western-OC2-Lab/Intrusion-Detection-System-Using-CNN-and-Transfer-Learning
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 208 · Jupyter Notebook · MIT · 推送 2026-04-20 · [GitHub](https://github.com/Western-OC2-Lab/Intrusion-Detection-System-Using-CNN-and-Transfer-Learning) · 组织维护
 
 **面向车联网的 CNN+迁移学习入侵检测系统论文代码**
 
@@ -11,7 +11,7 @@ Western 大学 OC2 实验室发布的 IEEE ICC 2022 论文配套代码：用 CNN
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Western 大学 OC2 实验室发布的 IEEE ICC 2022 论文配套代码：用 CNN
 ```mermaid
 xychart-beta
     title "Western-OC2-Lab/Intrusion-Detection-System-Using-CNN-and-Transfer-Learning 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
     y-axis "stars" 206 --> 209
     line [207, 208, 208]
 ```
 
-2026-11-30 207 → 2026-12-29 208（+1）
+2026-12-01 207 → 2026-12-31 208（+1）
 
 
 ---

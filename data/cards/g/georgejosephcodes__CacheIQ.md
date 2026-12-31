@@ -40,6 +40,18 @@ Node.js + React 全栈 RAG 平台，核心为两层语义缓存：先查 Redis S
 > L7: CacheIQ is a full-stack Node.js and React RAG platform with a two-layer semantic cache (Redis exact-match + PostgreS
 > L85: |`POST`|`/api/chat`|Clerk JWT|Cache check (`EXACT` → `SEMANTIC`) → RAG retrieval → Gemini completion|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "georgejosephcodes/CacheIQ 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `de67fa99e50e` · [字段定义](../../DATASET.md)*

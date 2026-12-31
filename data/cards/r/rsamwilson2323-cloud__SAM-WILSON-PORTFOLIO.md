@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rsamwilson2323-cloud/SAM-WILSON-PORTFOLIO 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-30"]
+    x-axis ["2026-12-16", "2026-12-31"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-16 4 → 2026-12-30 4（+0）
+2026-12-16 4 → 2026-12-31 4（+0）
 
 
 ---

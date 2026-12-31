@@ -1,6 +1,6 @@
 # SeemSeam/nozeli
 
-⭐ 23 · JavaScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/SeemSeam/nozeli) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/SeemSeam/nozeli) · 个人维护 · 中文 README
 
 **本地文档 AI 协作编辑工作台：批注讨论与 Agent 审阅**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SeemSeam/nozeli 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-17", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-17", "2026-12-31"]
     y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    line [22, 23, 22]
 ```
 
-2026-12-01 22 → 2026-12-30 23（+1）
+2026-12-02 22 → 2026-12-31 22（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # gyrdym/ml_linalg
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 88 · Dart · BSD-2-Clause · 推送 2026-12-27 · [GitHub](https://github.com/gyrdym/ml_linalg) · 个人维护
 
 **面向 Dart 数据科学的 SIMD 向量/统计计算库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-2-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gyrdym/ml_linalg 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 87 --> 89
     line [88, 88]
 ```
 
-2026-11-30 88 → 2026-12-29 88（+0）
+2026-12-01 88 → 2026-12-31 88（+0）
 
 
 ---

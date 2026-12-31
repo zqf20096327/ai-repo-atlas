@@ -1,6 +1,6 @@
 # arthurpanhku/DocSentinel
 
-⭐ 94 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/arthurpanhku/DocSentinel) · 个人维护
+⭐ 94 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/arthurpanhku/DocSentinel) · 个人维护
 
 **面向安全团队的 AI SSDLC 评估平台：自动分析文档并产出风险与整改**
 
@@ -47,12 +47,12 @@ DocSentinel 定位为证据驱动的 AI SSDLC 控制平面，由 React 控制台
 ```mermaid
 xychart-beta
     title "arthurpanhku/DocSentinel 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-31"]
     y-axis "stars" 89 --> 95
     line [90, 92, 93, 94, 94]
 ```
 
-2026-12-01 90 → 2026-12-30 94（+4）
+2026-12-02 90 → 2026-12-31 94（+4）
 
 
 ---

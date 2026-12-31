@@ -1,6 +1,6 @@
 # robert80203/EgoPER_official
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 47 · Python · 推送 2026-10-07 · [GitHub](https://github.com/robert80203/EgoPER_official) · 组织维护
 
 **自我中心程序性任务视频的错误检测官方实现（CVPR）**
 
@@ -45,12 +45,12 @@ CVPR 论文 Error Detection in Egocentric Procedural Task Videos 的官方代码
 ```mermaid
 xychart-beta
     title "robert80203/EgoPER_official 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
 ```
 
-2026-11-30 46 → 2026-12-29 46（+0）
+2026-12-01 46 → 2026-12-31 47（+1）
 
 
 ---

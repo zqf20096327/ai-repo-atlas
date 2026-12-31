@@ -1,6 +1,6 @@
 # florent-leclercq/Bayes_InfoTheory
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 32 · Jupyter Notebook · 推送 2026-10-13 · [GitHub](https://github.com/florent-leclercq/Bayes_InfoTheory) · [官网](https://florent-leclercq.eu/teaching.php) · 个人维护
 
 **贝叶斯统计与信息论课程的 Jupyter 讲义合集**
 
@@ -44,12 +44,12 @@ Florent Leclercq 在贝叶斯统计与信息论授课中使用的 Jupyter notebo
 ```mermaid
 xychart-beta
     title "florent-leclercq/Bayes_InfoTheory 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-30 32 → 2026-12-29 32（+0）
+2026-12-01 32 → 2026-12-31 32（+0）
 
 
 ---

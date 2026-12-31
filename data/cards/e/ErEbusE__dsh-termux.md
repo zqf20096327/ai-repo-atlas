@@ -1,6 +1,6 @@
 # ErEbusE/dsh-termux
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ErEbusE/dsh-termux) · 个人维护 · 中文 README
 
 **在 Android Termux 免 root 运行 DeepSeek Harness 的安装器**
 
@@ -11,7 +11,7 @@ dsh-termux 是一个安装与运行环境封装项目：通过 Termux 的 glibc 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ dsh-termux 是一个安装与运行环境封装项目：通过 Termux 的 glibc 
 ```mermaid
 xychart-beta
     title "ErEbusE/dsh-termux 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-21 10 → 2026-12-29 11（+1）
+2026-12-21 10 → 2026-12-31 12（+2）
 
 
 ---

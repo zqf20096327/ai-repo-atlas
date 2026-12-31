@@ -42,6 +42,18 @@ Windows 桌面动画伴侣应用，内置 llama.cpp + Gemma 模型的本地大�
 > L53: |Runs|Bundled llama.cpp + **Gemma-4-E2B Q4_0** on loopback (`127.0.0.1:18080`)|Your existing OpenCode service on lo
 > L36: - **Private by default.** No account, no telemetry. Tier 1 runs locally; nothing leaves your PC unless you choose a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shahriarhaqueabir/Sloppy 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b4f5cfb417b5` · [字段定义](../../DATASET.md)*

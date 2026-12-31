@@ -1,6 +1,6 @@
 # flynbird-cyber/Visual-Finisher
 
-⭐ 8 · JavaScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/flynbird-cyber/Visual-Finisher) · [官网](https://www.reddit.com/user/FOR_000/) · 个人维护
+⭐ 9 · JavaScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/flynbird-cyber/Visual-Finisher) · [官网](https://www.reddit.com/user/FOR_000/) · 个人维护
 
 **ComfyUI 扩展：恢复图库并对历史图像批量后处理与生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "flynbird-cyber/Visual-Finisher 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-17", "2026-12-18", "2026-12-30"]
-    y-axis "stars" 5 --> 9
-    line [6, 7, 8, 8]
+    x-axis ["2026-12-05", "2026-12-17", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 5 --> 10
+    line [6, 7, 8, 9]
 ```
 
-2026-12-05 6 → 2026-12-30 8（+2）
+2026-12-05 6 → 2026-12-31 9（+3）
 
 
 ---

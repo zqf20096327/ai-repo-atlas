@@ -1,6 +1,6 @@
 # orka-agents/orka
 
-⭐ 56 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/orka-agents/orka) · [官网](https://orka-agents.github.io/orka/) · 组织维护
+⭐ 57 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/orka-agents/orka) · [官网](https://orka-agents.github.io/orka/) · 组织维护
 
 **在 Kubernetes 集群上运行 AI agent 的编排平台**
 
@@ -46,12 +46,12 @@ Orka 是一个面向 Kubernetes 的多 agent 编排平台：用户以 YAML 定�
 ```mermaid
 xychart-beta
     title "orka-agents/orka 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-27", "2026-12-31"]
     y-axis "stars" 51 --> 58
-    line [52, 53, 54, 55, 56, 57, 56, 56]
+    line [52, 53, 54, 55, 56, 57, 56, 57]
 ```
 
-2026-12-01 52 → 2026-12-30 56（+4）
+2026-12-02 52 → 2026-12-31 57（+5）
 
 
 ---

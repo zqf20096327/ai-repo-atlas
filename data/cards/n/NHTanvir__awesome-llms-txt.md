@@ -41,6 +41,18 @@
 > L5: An `llms.txt` file is a short Markdown page that tells an AI agent what a site covers and where its clean text lives
 > L17: **135 sites and 29 tools**. On 2026-12-28, 132 of the files were fetched and valid.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NHTanvir/awesome-llms-txt 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `59fa0c2b339c` · [字段定义](../../DATASET.md)*

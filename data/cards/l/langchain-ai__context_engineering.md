@@ -1,6 +1,6 @@
 # langchain-ai/context_engineering
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 204 · Jupyter Notebook · 推送 2026-07-27 · [GitHub](https://github.com/langchain-ai/context_engineering) · 组织维护
 
 **LangGraph 上下文工程教学笔记本集（写/选/压/隔离四策略）**
 
@@ -45,12 +45,12 @@ LangChain 官方团队维护的上下文工程教学仓库，包含 4 个 Jupyte
 ```mermaid
 xychart-beta
     title "langchain-ai/context_engineering 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-09", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-24", "2026-12-31"]
     y-axis "stars" 201 --> 205
-    line [202, 203, 204, 203, 203]
+    line [202, 203, 204, 203, 204]
 ```
 
-2026-11-30 202 → 2026-12-29 203（+1）
+2026-12-01 202 → 2026-12-31 204（+2）
 
 
 ---

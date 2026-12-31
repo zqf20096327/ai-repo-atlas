@@ -1,6 +1,6 @@
 # erendikmenn/jev-rag-benchmark
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/erendikmenn/jev-rag-benchmark) · 个人维护
 
 **土耳其语 RAG 重排序基准：可复现对比重排序质量、成本**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "erendikmenn/jev-rag-benchmark 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-30 20 → 2026-12-29 21（+1）
+2026-12-01 20 → 2026-12-31 21（+1）
 
 
 ---

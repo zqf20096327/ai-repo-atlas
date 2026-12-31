@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "eric11yothelast-Hwanshen/PhantomCheck 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-30"]
-    y-axis "stars" 40 --> 46
-    line [41, 43, 44, 45, 45]
+    title "eric11yothelast-Hwanshen/PhantomCheck 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 42 --> 46
+    line [43, 44, 45, 45]
 ```
 
-2026-12-01 41 → 2026-12-30 45（+4）
+2026-12-02 43 → 2026-12-31 45（+2）
 
 
 ---

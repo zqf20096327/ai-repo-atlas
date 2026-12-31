@@ -1,6 +1,6 @@
 # zain-mirza-1060/terminal-coding-agent
 
-⭐ 11 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/zain-mirza-1060/terminal-coding-agent) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/zain-mirza-1060/terminal-coding-agent) · 个人维护
 
 **单文件终端 AI 编码助手：给 LLM 文件与 shell 工具**
 
@@ -39,6 +39,18 @@
 
 > L13: YetAnotherCode is a Cursor/Claude Code-style coding assistant that runs in your terminal. It is written as one Pyth
 > L53: |LLM gateway|OpenRouter API|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zain-mirza-1060/terminal-coding-agent 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 10 --> 14
+    line [11, 13]
+```
+
+2026-12-30 11 → 2026-12-31 13（+2）
 
 
 ---

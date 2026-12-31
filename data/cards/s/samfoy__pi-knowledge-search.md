@@ -1,6 +1,6 @@
 # samfoy/pi-knowledge-search
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/samfoy/pi-knowledge-search) · 个人维护
 
 **为 pi 编码 agent 提供本地文件语义+关键词混合搜索工具**
 
@@ -11,7 +11,7 @@ pi 编辑器的扩展：对本地文本/markdown 目录建立向量嵌入与 SQL
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ pi 编辑器的扩展：对本地文本/markdown 目录建立向量嵌入与 SQL
 ```mermaid
 xychart-beta
     title "samfoy/pi-knowledge-search 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-09", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-09 10 → 2026-12-29 10（+0）
+2026-12-09 10 → 2026-12-31 11（+1）
 
 
 ---

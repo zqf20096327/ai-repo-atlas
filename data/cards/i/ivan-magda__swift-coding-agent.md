@@ -1,6 +1,6 @@
 # ivan-magda/swift-coding-agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 188 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ivan-magda/swift-coding-agent) · [官网](https://swift-coding-agent.ivanmagda.dev) · 个人维护
 
 **Swift 逐阶段重写的 Claude Code 风格编码 Agent CLI，用于学习架构**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ivan-magda/swift-coding-agent 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-06", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-20", "2026-12-31"]
     y-axis "stars" 184 --> 189
     line [185, 186, 187, 188, 188]
 ```
 
-2026-11-30 185 → 2026-12-29 188（+3）
+2026-12-01 185 → 2026-12-31 188（+3）
 
 
 ---

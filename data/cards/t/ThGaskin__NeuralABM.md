@@ -1,6 +1,6 @@
 # ThGaskin/NeuralABM
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 34 · Jupyter Notebook · 推送 2026-02-12 · [GitHub](https://github.com/ThGaskin/NeuralABM) · 个人维护
 
 **科研用户的多智能体模型神经参数校准与混合神经建模工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ThGaskin/NeuralABM 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-31 34（+0）
 
 
 ---

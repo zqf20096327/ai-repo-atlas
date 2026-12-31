@@ -46,12 +46,12 @@ CausaDB 是面向 AI 代理的项目记忆工具：以本地、追加式、哈�
 ```mermaid
 xychart-beta
     title "thebuilderpeligroso-netizen/causadb 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-01 10 → 2026-12-30 10（+0）
+2026-12-02 10 → 2026-12-31 10（+0）
 
 
 ---

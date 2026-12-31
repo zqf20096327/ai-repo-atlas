@@ -1,6 +1,6 @@
 # Anil-matcha/Awesome-GPT-Image-2-API-Prompts
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 27 · 推送 2026-12-30 · [GitHub](https://github.com/Anil-matcha/Awesome-GPT-Image-2-API-Prompts) · [官网](https://muapi.ai) · 个人维护
 
 **GPT-Image-2 提示词策展清单：人像/海报/插画等即用提示词**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/Awesome-GPT-Image-2-API-Prompts 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 27（+0）
 
 
 ---

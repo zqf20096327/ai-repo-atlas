@@ -1,6 +1,6 @@
 # JesperDramsch/seismic-transfer-learning
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 93 · Jupyter Notebook · MIT · 推送 2026-10-12 · [GitHub](https://github.com/JesperDramsch/seismic-transfer-learning) · [官网](https://library.seg.org/doi/abs/10.1190/segam2018-2996783.1) · 组织维护
 
 **用预训练 CNN 迁移学习做地震相分类的研究代码**
 
@@ -11,7 +11,7 @@ SEG 2018 会议论文配套代码：在二维叠后地震剖面上应用在大�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ SEG 2018 会议论文配套代码：在二维叠后地震剖面上应用在大�
 ```mermaid
 xychart-beta
     title "JesperDramsch/seismic-transfer-learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 92 --> 94
     line [93, 93]
 ```
 
-2026-11-30 93 → 2026-12-29 93（+0）
+2026-12-01 93 → 2026-12-31 93（+0）
 
 
 ---

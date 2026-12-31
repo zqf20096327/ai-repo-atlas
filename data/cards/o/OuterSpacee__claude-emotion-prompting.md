@@ -1,6 +1,6 @@
 # OuterSpacee/claude-emotion-prompting
 
-⭐ 75 · MIT · 推送 2026-04-03 · [GitHub](https://github.com/OuterSpacee/claude-emotion-prompting) · 个人维护
+⭐ 76 · MIT · 推送 2026-04-03 · [GitHub](https://github.com/OuterSpacee/claude-emotion-prompting) · 个人维护
 
 **基于 Anthropic 情绪向量研究的 Claude 提示词与配置模板库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OuterSpacee/claude-emotion-prompting 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 74 --> 76
-    line [75, 75]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 74 --> 77
+    line [75, 76]
 ```
 
-2026-12-01 75 → 2026-12-30 75（+0）
+2026-12-02 75 → 2026-12-31 76（+1）
 
 
 ---

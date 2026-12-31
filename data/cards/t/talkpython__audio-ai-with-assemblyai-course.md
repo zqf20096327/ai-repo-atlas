@@ -43,13 +43,13 @@ Talk Python 训练营课程项目仓库：面向处理音频/视频内容的开�
 
 ```mermaid
 xychart-beta
-    title "talkpython/audio-ai-with-assemblyai-course 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "talkpython/audio-ai-with-assemblyai-course 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 52 --> 55
-    line [53, 54]
+    line [53, 54, 54]
 ```
 
-2026-12-01 53 → 2026-12-30 54（+1）
+2026-12-02 53 → 2026-12-31 54（+1）
 
 
 ---

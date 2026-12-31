@@ -1,6 +1,6 @@
 # anthropics/anthropic-sdk-php
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 208 · PHP · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/anthropic-sdk-php) · 组织维护
 
 **PHP 应用的 Claude API 官方 SDK**
 
@@ -11,7 +11,7 @@ Anthropic 官方维护的 PHP SDK，供 PHP 应用接入 Claude API。通过 Com
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Anthropic 官方维护的 PHP SDK，供 PHP 应用接入 Claude API。通过 Com
 ```mermaid
 xychart-beta
     title "anthropics/anthropic-sdk-php 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-13", "2026-12-19", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 199 --> 207
-    line [200, 201, 203, 204, 205, 206, 206]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-13", "2026-12-19", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 199 --> 209
+    line [200, 201, 203, 204, 205, 206, 208]
 ```
 
-2026-11-30 200 → 2026-12-29 206（+6）
+2026-12-01 200 → 2026-12-31 208（+8）
 
 
 ---

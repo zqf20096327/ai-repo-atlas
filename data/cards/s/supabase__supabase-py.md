@@ -1,6 +1,6 @@
 # supabase/supabase-py
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 2,651 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/supabase/supabase-py) · [官网](https://supabase.com/docs/reference/python) · 组织维护
 
 **Python 开发者的 Supabase SDK：从 Python 查询 Postgres 与鉴权**
 
@@ -11,7 +11,7 @@ Supabase 官方 Python 库的 monorepo，包含 supabase、realtime、supabase_f
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Supabase 官方 Python 库的 monorepo，包含 supabase、realtime、supabase_f
 ```mermaid
 xychart-beta
     title "supabase/supabase-py 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-17", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 2641 --> 2649
-    line [2643, 2642, 2643, 2644, 2645, 2646, 2647, 2648, 2648]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-17", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 2641 --> 2652
+    line [2643, 2642, 2643, 2644, 2645, 2646, 2647, 2648, 2651]
 ```
 
-2026-11-30 2,643 → 2026-12-29 2,648（+5）
+2026-12-01 2,643 → 2026-12-31 2,651（+8）
 
 
 ---

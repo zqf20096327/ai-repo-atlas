@@ -1,6 +1,6 @@
 # appautomaton/v0-chat-2api
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · TypeScript · 推送 2026-03-06 · [GitHub](https://github.com/appautomaton/v0-chat-2api) · 个人维护
 
 **将 Vercel v0 聊天封装为本地 OpenAI 兼容 API 的代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "appautomaton/v0-chat-2api 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [13, 12, 12]
 ```
 
-2026-11-30 13 → 2026-12-29 12（-1）
+2026-12-01 13 → 2026-12-31 12（-1）
 
 
 ---

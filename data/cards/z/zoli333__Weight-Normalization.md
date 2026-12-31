@@ -1,6 +1,6 @@
 # zoli333/Weight-Normalization
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · Python · 推送 2026-12-02 · [GitHub](https://github.com/zoli333/Weight-Normalization) · 个人维护
 
 **复现 Weight Normalization 论文 CIFAR-10 实验的 PyTorch 实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zoli333/Weight-Normalization 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

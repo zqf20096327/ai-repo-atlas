@@ -1,6 +1,6 @@
 # Lexsi-Labs/DLBacktrace
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/Lexsi-Labs/DLBacktrace) · [官网](https://dlbacktrace.lexsi.ai/) · 组织维护
 
 **给深度学习研究者的模型无关可解释性框架：逐层相关性溯源**
 
@@ -11,7 +11,7 @@ Lexsi Labs 开发的模型无关深度学习可解释性框架：通过逐层相
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Lexsi Labs 开发的模型无关深度学习可解释性框架：通过逐层相
 ```mermaid
 xychart-beta
     title "Lexsi-Labs/DLBacktrace 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

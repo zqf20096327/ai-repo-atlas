@@ -1,6 +1,6 @@
 # YalaLab/pillar-pretrain
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 46 · Python · NOASSERTION · 推送 2026-01-13 · [GitHub](https://github.com/YalaLab/pillar-pretrain) · 组织维护
 
 **放射学基础模型 Pillar-0 的预训练代码**
 
@@ -11,7 +11,7 @@ YalaLab 发布的 Pillar-0 放射学视觉-语言基础模型预训练代码仓�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ YalaLab 发布的 Pillar-0 放射学视觉-语言基础模型预训练代码仓�
 ```mermaid
 xychart-beta
     title "YalaLab/pillar-pretrain 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
     y-axis "stars" 44 --> 47
     line [45, 46, 46]
 ```
 
-2026-11-30 45 → 2026-12-29 46（+1）
+2026-12-01 45 → 2026-12-31 46（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ChengjinLii/studyhub
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ChengjinLii/studyhub) · [官网](https://study-hub.cn) · 个人维护 · 中文 README
 
 **面向高校学生的资源共享、互助与 AI 问答平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ChengjinLii/studyhub 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-24", "2026-12-31"]
     y-axis "stars" 17 --> 20
     line [18, 19, 18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

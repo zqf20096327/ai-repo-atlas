@@ -1,6 +1,6 @@
 # danielcherubini/fork-a-slicer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · 推送 2026-05-13 · [GitHub](https://github.com/danielcherubini/fork-a-slicer) · 个人维护
 
 **给 AI agent 使用的分步文档：指导 Fork OrcaSlicer 并接入 Bambu 打印机**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "danielcherubini/fork-a-slicer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-11-30 30 → 2026-12-29 31（+1）
+2026-12-01 30 → 2026-12-31 31（+1）
 
 
 ---

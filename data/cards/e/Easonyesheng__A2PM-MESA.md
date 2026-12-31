@@ -1,6 +1,6 @@
 # Easonyesheng/A2PM-MESA
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 172 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Easonyesheng/A2PM-MESA) · 个人维护 · 中文 README
 
 **给点匹配器先匹配区域再配点的研究框架**
 
@@ -11,7 +11,7 @@ A2PM 系列的 Hydra 实现仓库，收录 SGAM（PR 2026）、MESA（CVPR 2024�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ A2PM 系列的 Hydra 实现仓库，收录 SGAM（PR 2026）、MESA（CVPR 2024�
 ```mermaid
 xychart-beta
     title "Easonyesheng/A2PM-MESA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 171 --> 173
     line [172, 172]
 ```
 
-2026-11-30 172 → 2026-12-29 172（+0）
+2026-12-01 172 → 2026-12-31 172（+0）
 
 
 ---

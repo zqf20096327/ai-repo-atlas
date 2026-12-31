@@ -1,6 +1,6 @@
 # ARM-software/AVH
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 58 · Python · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/ARM-software/AVH) · [官网](https://arm-software.github.io/AVH) · 组织维护
 
 **Arm 固定虚拟平台（FVP）的开发者资源与示例集合**
 
@@ -11,7 +11,7 @@ Arm 官方仓库，提供 Fixed Virtual Platform（FVP）仿真的开发者资�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Arm 官方仓库，提供 Fixed Virtual Platform（FVP）仿真的开发者资�
 ```mermaid
 xychart-beta
     title "ARM-software/AVH 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 56 --> 58
-    line [57, 57]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 56 --> 59
+    line [57, 58]
 ```
 
-2026-11-30 57 → 2026-12-29 57（+0）
+2026-12-01 57 → 2026-12-31 58（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # rlops/rlix
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 298 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/rlops/rlix) · 组织维护
 
 **让多个 RL 训练任务共享 GPU 的调度系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rlops/rlix 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 298 --> 300
-    line [299, 299]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 297 --> 300
+    line [299, 298]
 ```
 
-2026-11-30 299 → 2026-12-29 299（+0）
+2026-12-01 299 → 2026-12-31 298（-1）
 
 
 ---

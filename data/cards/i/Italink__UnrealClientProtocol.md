@@ -1,6 +1,6 @@
 # Italink/UnrealClientProtocol
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 132 · C++ · MIT · 推送 2026-08-28 · [GitHub](https://github.com/Italink/UnrealClientProtocol) · 个人维护 · 中文 README
 
 **让 AI Agent 通过 TCP+JSON 操作 UE5 反射系统的编辑器插件**
 
@@ -11,7 +11,7 @@ UE5 纯插件，不改引擎源码：把引擎反射系统的原子能力（调�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ UE5 纯插件，不改引擎源码：把引擎反射系统的原子能力（调�
 ```mermaid
 xychart-beta
     title "Italink/UnrealClientProtocol 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 130 --> 132
-    line [131, 131]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 130 --> 133
+    line [131, 132]
 ```
 
-2026-11-30 131 → 2026-12-29 131（+0）
+2026-12-01 131 → 2026-12-31 132（+1）
 
 
 ---

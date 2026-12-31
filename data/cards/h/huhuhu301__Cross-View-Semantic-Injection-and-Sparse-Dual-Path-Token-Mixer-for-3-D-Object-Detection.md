@@ -1,6 +1,6 @@
 # huhuhu301/Cross-View-Semantic-Injection-and-Sparse-Dual-Path-Token-Mixer-for-3-D-Object-Detection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/huhuhu301/Cross-View-Semantic-Injection-and-Sparse-Dual-Path-Token-Mixer-for-3-D-Object-Detection) · [官网](https://github.com/huhuhu301/Cross-View-Semantic-Injection-and-Sparse-Dual-Path-Token-Mixer-for-3-D-Object-Detection/blob/main/docs/SHOWCASE.md) · 个人维护
 
 **基于 OpenPCDet 的 LiDAR 三维目标检测模型 RV-SDTM 实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huhuhu301/Cross-View-Semantic-Injection-and-Sparse-Dual-Path-Token-Mixer-for-3-D-Object-Detection 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-31"]
     y-axis "stars" 10 --> 23
     line [11, 14, 16, 19, 21, 22, 22]
 ```
 
-2026-11-30 11 → 2026-12-29 22（+11）
+2026-12-01 11 → 2026-12-31 22（+11）
 
 
 ---

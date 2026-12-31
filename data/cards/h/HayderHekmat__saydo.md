@@ -1,6 +1,6 @@
 # HayderHekmat/saydo
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/HayderHekmat/saydo) · [官网](https://hayderhekmat.github.io/saydo/) · 个人维护
+⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/HayderHekmat/saydo) · [官网](https://hayderhekmat.github.io/saydo/) · 个人维护
 
 **本地 Rust 单二进制 AI agent 团队编排器，带审批与审计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HayderHekmat/saydo 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 7]
 ```
 
-2026-12-24 3 → 2026-12-30 5（+2）
+2026-12-24 3 → 2026-12-31 7（+4）
 
 
 ---

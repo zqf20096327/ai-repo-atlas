@@ -1,6 +1,6 @@
 # mingzhizhiren/teeho
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 58 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/mingzhizhiren/teeho) · [官网](https://teeho.chat) · 个人维护 · 中文 README
 
 **给小红书创作者一句话启动的笔记内容诊断工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mingzhizhiren/teeho 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-30 58 → 2026-12-29 58（+0）
+2026-12-01 58 → 2026-12-31 58（+0）
 
 
 ---

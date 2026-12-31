@@ -1,6 +1,6 @@
 # zhubowen-bot/Guncat-Work-for-hmos
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 28 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/zhubowen-bot/Guncat-Work-for-hmos) · [官网](https://appgallery.huawei.com/apptest/955nTWBlvx0) · 个人维护 · 中文 README
 
 **鸿蒙手机上的端侧 AI 工作台：Agent Loop 加 shell/Python 沙箱**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhubowen-bot/Guncat-Work-for-hmos 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-17", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 19 --> 27
-    line [20, 22, 23, 24, 25, 26, 26]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-17", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 19 --> 29
+    line [20, 22, 23, 24, 25, 26, 28]
 ```
 
-2026-11-30 20 → 2026-12-29 26（+6）
+2026-12-01 20 → 2026-12-31 28（+8）
 
 
 ---

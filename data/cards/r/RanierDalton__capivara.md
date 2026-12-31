@@ -41,6 +41,18 @@
 > L13: Um LLM lê contratos bem, mas pode inventar. Aqui, nada do que ele diz é aceito sem verificação:
 > L17: 3. **O score segue regras fixas**, em config/score_nda.yaml. O LLM não dá nota.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RanierDalton/capivara 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `85951a4420ab` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # jangviktor-web/suhuaren
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 15 · HTML · 推送 2026-08-23 · [GitHub](https://github.com/jangviktor-web/suhuaren) · [官网](https://jangviktor-web.github.io/suhuaren/) · 个人维护 · 中文 README
 
 **苏华仁道长8本丹道著作蒸馏成的道家内丹养生 Agent Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jangviktor-web/suhuaren 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 15（+1）
+2026-12-01 14 → 2026-12-31 15（+1）
 
 
 ---

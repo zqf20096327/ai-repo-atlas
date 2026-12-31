@@ -1,6 +1,6 @@
 # jiaqili3/DualCodec
 
-⭐ 73 · Jupyter Notebook · MIT · 推送 2026-09-09 · [GitHub](https://github.com/jiaqili3/DualCodec) · [官网](https://dualcodec.github.io) · 个人维护 · 中文 README
+⭐ 72 · Jupyter Notebook · MIT · 推送 2026-09-09 · [GitHub](https://github.com/jiaqili3/DualCodec) · [官网](https://dualcodec.github.io) · 个人维护 · 中文 README
 
 **面向语音生成的低帧率语义增强神经音频编解码器**
 
@@ -45,12 +45,12 @@ Interspeech 2025 论文对应的神经音频编解码器实现：在 12.5Hz 或 
 ```mermaid
 xychart-beta
     title "jiaqili3/DualCodec 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-25", "2026-12-31"]
     y-axis "stars" 71 --> 74
-    line [72, 73, 73]
+    line [72, 73, 72]
 ```
 
-2026-12-01 72 → 2026-12-30 73（+1）
+2026-12-02 72 → 2026-12-31 72（+0）
 
 
 ---

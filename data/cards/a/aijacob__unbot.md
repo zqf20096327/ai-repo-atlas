@@ -1,6 +1,6 @@
 # aijacob/unbot
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/aijacob/unbot) · [官网](https://github.com/marketplace/actions/unbot-ai-writing-lint) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/aijacob/unbot) · [官网](https://github.com/marketplace/actions/unbot-ai-writing-lint) · 个人维护
 
 **为开发者检测并改写文档中 AI 痕迹文风的 Linter**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aijacob/unbot 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-20", "2026-12-26", "2026-12-30"]
+    title "aijacob/unbot 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-20", "2026-12-26", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 11
-    line [3, 5, 6, 7, 10]
+    line [3, 5, 6, 7, 10, 10]
 ```
 
-2026-12-10 3 → 2026-12-30 10（+7）
+2026-12-10 3 → 2026-12-31 10（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # svg-project/Sparse-VideoGen
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 714 · Python · Apache-2.0 · 推送 2026-07-04 · [GitHub](https://github.com/svg-project/Sparse-VideoGen) · [官网](https://svg-project.github.io/) · 组织维护
 
 **训练免费的稀疏注意力框架：加速视频扩散 Transformer 生成**
 
@@ -11,7 +11,7 @@ Sparse VideoGen 1/2/EAR 是三个 training-free 框架，利用 3D 全注意力�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Sparse VideoGen 1/2/EAR 是三个 training-free 框架，利用 3D 全注意力�
 ```mermaid
 xychart-beta
     title "svg-project/Sparse-VideoGen 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-31"]
     y-axis "stars" 711 --> 715
     line [712, 713, 714, 714]
 ```
 
-2026-11-30 712 → 2026-12-29 714（+2）
+2026-12-01 712 → 2026-12-31 714（+2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cagridursun/agentic-developer-handbook 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "cagridursun/agentic-developer-handbook 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 35 --> 38
-    line [36, 37]
+    line [36, 37, 37]
 ```
 
-2026-12-01 36 → 2026-12-30 37（+1）
+2026-12-02 36 → 2026-12-31 37（+1）
 
 
 ---

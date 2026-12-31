@@ -1,6 +1,6 @@
 # Jordan-Pierce/CoralNet-Toolbox
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 60 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Jordan-Pierce/CoralNet-Toolbox) · [官网](https://pypi.org/project/coralnet-toolbox/) · 组织维护
 
 **底栖图像人工校对标注与模型训练的桌面工具箱**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jordan-Pierce/CoralNet-Toolbox 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 58 --> 61
     line [59, 60, 60]
 ```
 
-2026-11-30 59 → 2026-12-29 60（+1）
+2026-12-01 59 → 2026-12-31 60（+1）
 
 
 ---

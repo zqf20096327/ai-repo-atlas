@@ -1,6 +1,6 @@
 # supriya46788/Research-Paper-Organizer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 68 · HTML · MIT · 推送 2026-05-18 · [GitHub](https://github.com/supriya46788/Research-Paper-Organizer) · [官网](https://supriya46788.github.io/Research-Paper-Organizer/) · 个人维护
 
 **静态网页版研究论文管理工具：添加、分类、检索文献卡片**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "supriya46788/Research-Paper-Organizer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
     y-axis "stars" 66 --> 69
     line [67, 68, 68]
 ```
 
-2026-11-30 67 → 2026-12-29 68（+1）
+2026-12-01 67 → 2026-12-31 68（+1）
 
 
 ---

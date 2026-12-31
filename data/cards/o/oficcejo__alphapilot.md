@@ -1,6 +1,6 @@
 # oficcejo/alphapilot
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 15 · Python · 推送 2026-12-03 · [GitHub](https://github.com/oficcejo/alphapilot) · [官网](https://discord.gg/jk4mnW53gK) · 个人维护 · 中文 README
 
 **面向 OKX 交易所的 AI 量化交易研究平台：自动挖掘因子并支持实盘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oficcejo/alphapilot 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-25", "2026-12-31"]
     y-axis "stars" 11 --> 16
     line [12, 13, 14, 15, 15]
 ```
 
-2026-11-30 12 → 2026-12-29 15（+3）
+2026-12-01 12 → 2026-12-31 15（+3）
 
 
 ---

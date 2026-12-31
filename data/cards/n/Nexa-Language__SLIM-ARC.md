@@ -1,6 +1,6 @@
 # Nexa-Language/SLIM-ARC
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-08-22 · [GitHub](https://github.com/Nexa-Language/SLIM-ARC) · [官网](https://slim.nexa-lang.com/) · 组织维护 · 中文 README
+⭐ 38 · Python · Apache-2.0 · 推送 2026-08-22 · [GitHub](https://github.com/Nexa-Language/SLIM-ARC) · [官网](https://slim.nexa-lang.com/) · 组织维护 · 中文 README
 
 **内存受限端侧设备的 MoE 推理运行时优化系统**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Nexa-Language/SLIM-ARC 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-18", "2026-12-23", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 17 --> 36
-    line [18, 19, 20, 21, 26, 32, 35]
+    title "Nexa-Language/SLIM-ARC 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-18", "2026-12-23", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 16 --> 40
+    line [18, 19, 20, 21, 26, 32, 35, 38]
 ```
 
-2026-12-01 18 → 2026-12-30 35（+17）
+2026-12-02 18 → 2026-12-31 38（+20）
 
 
 ---

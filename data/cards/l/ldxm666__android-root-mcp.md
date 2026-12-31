@@ -1,6 +1,6 @@
 # ldxm666/android-root-mcp
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ldxm666/android-root-mcp) · 个人维护 · 中文 README
 
 **供 AI agent 通过 MCP 驱动已 root 安卓手机的语义控制服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ldxm666/android-root-mcp 星数(近 7 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-13", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 4 --> 11
-    line [5, 6, 7, 8, 9, 10, 10]
+    title "ldxm666/android-root-mcp 星数(近 6 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-02", "2026-12-13", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 5 --> 12
+    line [6, 7, 8, 9, 10, 11]
 ```
 
-2026-11-25 5 → 2026-12-29 10（+5）
+2026-11-26 6 → 2026-12-31 11（+5）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GadaaLabs/claude-code-on-steroids 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-12-01 68 → 2026-12-30 68（+0）
+2026-12-02 68 → 2026-12-31 68（+0）
 
 
 ---

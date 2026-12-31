@@ -1,6 +1,6 @@
 # ddickmann/vllm-factory
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 88 · Python · Apache-2.0 · 推送 2026-07-06 · [GitHub](https://github.com/ddickmann/vllm-factory) · 个人维护
 
 **以 vLLM 插件形式生产化部署编码器模型（ColBERT/GLiNER/ColPali 等）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ddickmann/vllm-factory 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 87 --> 90
     line [89, 88, 88]
 ```
 
-2026-11-30 89 → 2026-12-29 88（-1）
+2026-12-01 89 → 2026-12-31 88（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # hirokawaguchi/open-genai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 142 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hirokawaguchi/open-genai) · 个人维护
 
 **本地化运行日本数字厅源内(GENAI)的开源替代后端项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hirokawaguchi/open-genai 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-19", "2026-12-31"]
     y-axis "stars" 140 --> 143
     line [142, 141, 142, 142]
 ```
 
-2026-11-30 142 → 2026-12-29 142（+0）
+2026-12-01 142 → 2026-12-31 142（+0）
 
 
 ---

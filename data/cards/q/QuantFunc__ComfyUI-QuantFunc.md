@@ -1,6 +1,6 @@
 # QuantFunc/ComfyUI-QuantFunc
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 169 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/QuantFunc/ComfyUI-QuantFunc) · [官网](https://www.quantfunc.com/) · 组织维护 · 中文 README
 
 **ComfyUI 的 C++/CUDA 扩散模型量化推理引擎插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "QuantFunc/ComfyUI-QuantFunc 星数(近 7 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-31"]
     y-axis "stars" 166 --> 176
-    line [172, 174, 175, 167, 169, 168, 168]
+    line [172, 174, 175, 167, 169, 168, 169]
 ```
 
-2026-12-07 172 → 2026-12-29 168（-4）
+2026-12-07 172 → 2026-12-31 169（-3）
 
 
 ---

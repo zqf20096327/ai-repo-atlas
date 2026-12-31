@@ -1,6 +1,6 @@
 # davidkingzyb/SCAST
 
-⭐ 40 · JavaScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/davidkingzyb/SCAST) · [官网](https://davidkingzyb.github.io/scast/SCAST.html) · 个人维护 · 中文 README
+⭐ 40 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/davidkingzyb/SCAST) · [官网](https://davidkingzyb.github.io/SCAST/SCAST.html) · 个人维护 · 中文 README
 
 **静态代码分析可视化工具：代码转 UML/流程图并用 AI 解释**
 
@@ -46,12 +46,12 @@ SCAST 将源代码解析为抽象语法树（AST）并做静态分析，用 Merm
 ```mermaid
 xychart-beta
     title "davidkingzyb/SCAST 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-12-01 40 → 2026-12-30 40（+0）
+2026-12-02 40 → 2026-12-31 40（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # cozdx1/ComfyUI-Dynamic-Sigmas
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-09-14 · [GitHub](https://github.com/cozdx1/ComfyUI-Dynamic-Sigmas) · 个人维护 · 中文 README
 
 **ComfyUI 自定义 sigma 调度节点：可视化编辑与拼接扩散采样曲线**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点集（4 个节点），用于创建、编辑、检查与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ComfyUI 自定义节点集（4 个节点），用于创建、编辑、检查与�
 ```mermaid
 xychart-beta
     title "cozdx1/ComfyUI-Dynamic-Sigmas 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

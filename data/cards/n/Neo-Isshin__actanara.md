@@ -1,6 +1,6 @@
 # Neo-Isshin/actanara
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/Neo-Isshin/actanara) · [官网](https://neo-isshin.github.io/actanara/) · 个人维护 · 中文 README
 
 **为多 Agent 运行时会话做本地持久化记忆与任务图管理**
 
@@ -11,7 +11,7 @@ Actanara 读取本地多个 Agent 运行时（Claude Code、Cursor、Codex、Gem
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@ Actanara 读取本地多个 Agent 运行时（Claude Code、Cursor、Codex、Gem
 ```mermaid
 xychart-beta
     title "Neo-Isshin/actanara 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

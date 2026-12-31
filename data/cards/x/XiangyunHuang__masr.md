@@ -1,6 +1,6 @@
 # XiangyunHuang/masr
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 26 · TeX · 推送 2026-05-12 · [GitHub](https://github.com/XiangyunHuang/masr) · [官网](https://masr.netlify.app/) · 个人维护 · 中文 README
 
 **中文统计教材：R、INLA 与 Stan 的现代应用统计**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "XiangyunHuang/masr 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

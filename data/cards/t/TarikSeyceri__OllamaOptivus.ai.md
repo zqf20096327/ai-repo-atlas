@@ -1,6 +1,6 @@
 # TarikSeyceri/OllamaOptivus.ai
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/TarikSeyceri/OllamaOptivus.ai) · 个人维护
+⭐ 20 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/TarikSeyceri/OllamaOptivus.ai) · 个人维护
 
 **自托管视频理解服务：本地模型从视频提取摘要与事件分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TarikSeyceri/OllamaOptivus.ai 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 19 --> 22
+    line [21, 20]
 ```
 
-2026-12-01 21 → 2026-12-30 21（+0）
+2026-12-02 21 → 2026-12-31 20（-1）
 
 
 ---

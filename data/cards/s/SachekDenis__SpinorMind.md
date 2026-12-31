@@ -1,6 +1,6 @@
 # SachekDenis/SpinorMind
 
-⭐ 46 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SachekDenis/SpinorMind) · 个人维护
+⭐ 47 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SachekDenis/SpinorMind) · 个人维护
 
 **本地 LLM 推理引擎：以物理机制降低 35B MoE 长上下文内存占用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SachekDenis/SpinorMind 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 37 --> 47
-    line [38, 43, 46]
+    title "SachekDenis/SpinorMind 星数(近 4 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 37 --> 48
+    line [38, 43, 46, 47]
 ```
 
-2026-12-27 38 → 2026-12-30 46（+8）
+2026-12-27 38 → 2026-12-31 47（+9）
 
 
 ---

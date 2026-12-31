@@ -1,6 +1,6 @@
 # studeyang/technotes
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 41 · HTML · 推送 2026-12-09 · [GitHub](https://github.com/studeyang/technotes) · [官网](https://studeyang.github.io/technotes/) · 个人维护 · 中文 README
 
 **互联网技术学习笔记仓库：基础/进阶/架构/AI 等分类文档**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "studeyang/technotes 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

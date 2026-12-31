@@ -1,6 +1,6 @@
 # eosho/langchain_data_agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 239 · Python · MIT · 推送 2026-01-14 · [GitHub](https://github.com/eosho/langchain_data_agent) · 个人维护
 
 **面向多数据库的 NL2SQL 智能体平台：英文提问生成 SQL 并执行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "eosho/langchain_data_agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 238 --> 240
     line [239, 239]
 ```
 
-2026-11-30 239 → 2026-12-29 239（+0）
+2026-12-01 239 → 2026-12-31 239（+0）
 
 
 ---

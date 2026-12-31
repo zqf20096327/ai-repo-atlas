@@ -1,6 +1,6 @@
 # eldadshulman/path2space-companion
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-05-14 · [GitHub](https://github.com/eldadshulman/path2space-companion) · [官网](https://doi.org/10.1016/j.cell.2026.04.023) · 个人维护
 
 **从 H&E 病理切片预测空间转录组的论文配套代码**
 
@@ -11,7 +11,7 @@ Shulman et al., Cell 2026 论文的配套代码库，由相互独立的组件构
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Shulman et al., Cell 2026 论文的配套代码库，由相互独立的组件构
 ```mermaid
 xychart-beta
     title "eldadshulman/path2space-companion 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 15（+1）
+2026-12-01 14 → 2026-12-31 15（+1）
 
 
 ---

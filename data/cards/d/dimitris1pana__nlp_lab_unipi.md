@@ -1,6 +1,6 @@
 # dimitris1pana/nlp_lab_unipi
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Jupyter Notebook · 推送 2026-05-22 · [GitHub](https://github.com/dimitris1pana/nlp_lab_unipi) · 组织维护
 
 **皮雷埃夫斯大学 NLP 课程的教学代码仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dimitris1pana/nlp_lab_unipi 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

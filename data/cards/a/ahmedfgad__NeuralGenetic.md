@@ -1,6 +1,6 @@
 # ahmedfgad/NeuralGenetic
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 254 · Python · 推送 2026-10-17 · [GitHub](https://github.com/ahmedfgad/NeuralGenetic) · [官网](https://pygad.readthedocs.io) · 个人维护
 
 **用遗传算法训练神经网络的 Python 库（PyGAD 的 gann 模块源码仓库）**
 
@@ -44,12 +44,12 @@ NeuralGenetic 是 PyGAD 库的 pygad.gann 模块源码仓库，用于以遗传�
 ```mermaid
 xychart-beta
     title "ahmedfgad/NeuralGenetic 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 252 --> 255
-    line [254, 253, 253]
+    line [254, 253, 254]
 ```
 
-2026-11-30 254 → 2026-12-29 253（-1）
+2026-12-01 254 → 2026-12-31 254（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ls1intum/Pyris
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ls1intum/Pyris) · [官网](https://ls1intum.github.io/Pyris/) · 组织维护
 
 **连接 Artemis 学习平台与多种 LLM 的 REST 微服务**
 
@@ -11,7 +11,7 @@ Pyris 是 ls1intum 维护的中间层微服务，通过 REST API 将 Artemis 学
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Pyris 是 ls1intum 维护的中间层微服务，通过 REST API 将 Artemis 学
 ```mermaid
 xychart-beta
     title "ls1intum/Pyris 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-31 13（+1）
 
 
 ---

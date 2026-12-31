@@ -1,6 +1,6 @@
 # contactmenow66/Build-ai-agent-no-code
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · 推送 2026-09-15 · [GitHub](https://github.com/contactmenow66/Build-ai-agent-no-code) · 个人维护
 
 **无代码搭建 AI 客服 agent 的分步教程（基于 Agent X）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "contactmenow66/Build-ai-agent-no-code 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

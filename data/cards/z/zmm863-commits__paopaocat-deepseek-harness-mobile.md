@@ -1,6 +1,6 @@
 # zmm863-commits/paopaocat-deepseek-harness-mobile
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 28 · Dart · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zmm863-commits/paopaocat-deepseek-harness-mobile) · [官网](https://github.com/zmm863-commits/paopaocat-deepseek-harness-mobile/releases/latest) · 个人维护 · 中文 README
 
 **在 Android 手机本地运行 DeepSeek Harness 智能体运行时的 Flutter 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zmm863-commits/paopaocat-deepseek-harness-mobile 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-31"]
     y-axis "stars" 22 --> 29
     line [23, 24, 27, 26, 27, 28, 28]
 ```
 
-2026-11-30 23 → 2026-12-29 28（+5）
+2026-12-01 23 → 2026-12-31 28（+5）
 
 
 ---

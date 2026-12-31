@@ -1,6 +1,6 @@
 # ariannamethod/postgpt
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 27 · C · GPL-3.0 · 推送 2026-10-04 · [GitHub](https://github.com/ariannamethod/postgpt) · [官网](http://x.com/@olegataeff) · 个人维护
 
 **无需训练的 BPE transformer：从共现统计构造"元权重"生成文本**
 
@@ -11,7 +11,7 @@ Python/C 双实现的约 140K 参数小型 transformer（2 层、4 头，含 Con
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@ Python/C 双实现的约 140K 参数小型 transformer（2 层、4 头，含 Con
 ```mermaid
 xychart-beta
     title "ariannamethod/postgpt 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-30 26 → 2026-12-29 27（+1）
+2026-12-01 26 → 2026-12-31 27（+1）
 
 
 ---

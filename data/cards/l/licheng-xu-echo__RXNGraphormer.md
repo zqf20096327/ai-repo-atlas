@@ -1,6 +1,6 @@
 # licheng-xu-echo/RXNGraphormer
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 63 · Jupyter Notebook · MIT · 推送 2026-08-24 · [GitHub](https://github.com/licheng-xu-echo/RXNGraphormer) · [官网](https://www.nature.com/articles/s42256-025-01098-4) · 组织维护 · 中文 README
 
 **化学反应预测与合成规划的预训练深度学习框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "licheng-xu-echo/RXNGraphormer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-30 63 → 2026-12-29 63（+0）
+2026-12-01 63 → 2026-12-31 63（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # openai/ten-proofs
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 224 · Lean · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/openai/ten-proofs) · 组织维护
 
 **十项数学与理论计算机科学结果的 Lean 4 形式化证明仓库**
 
@@ -11,7 +11,7 @@ OpenAI 发布的论文《Ten advances in mathematics and theoretical computer sc
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ OpenAI 发布的论文《Ten advances in mathematics and theoretical computer sc
 ```mermaid
 xychart-beta
     title "openai/ten-proofs 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-23", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-23", "2026-12-26", "2026-12-31"]
     y-axis "stars" 219 --> 225
     line [220, 221, 223, 224, 223, 224, 223, 224, 224]
 ```
 
-2026-11-30 220 → 2026-12-29 224（+4）
+2026-12-01 220 → 2026-12-31 224（+4）
 
 
 ---

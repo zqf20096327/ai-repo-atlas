@@ -1,6 +1,6 @@
 # matjesg/deepflash2
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 64 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/matjesg/deepflash2) · [官网](https://matjesg.github.io/deepflash2/) · 组织维护
 
 **生命科学研究者的显微图像深度学习分割流程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "matjesg/deepflash2 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-11-30 64 → 2026-12-29 64（+0）
+2026-12-01 64 → 2026-12-31 64（+0）
 
 
 ---

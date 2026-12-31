@@ -1,6 +1,6 @@
 # im-saif/Machine-Fault-Recognition
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · 推送 2026-05-07 · [GitHub](https://github.com/im-saif/Machine-Fault-Recognition) · 组织维护
 
 **工业机械声学故障识别流水线：判别正常/异常运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "im-saif/Machine-Fault-Recognition 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

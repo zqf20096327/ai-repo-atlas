@@ -1,6 +1,6 @@
 # RGU-Computing/clood
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Python · 推送 2026-05-01 · [GitHub](https://github.com/RGU-Computing/clood) · [官网](http://cloodcbr.com/) · 组织维护
 
 **面向开发者的微服务化案例推理（CBR）系统框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RGU-Computing/clood 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-31"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-12-03 16 → 2026-12-29 17（+1）
+2026-12-03 16 → 2026-12-31 17（+1）
 
 
 ---

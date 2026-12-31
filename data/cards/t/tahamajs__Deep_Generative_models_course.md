@@ -1,6 +1,6 @@
 # tahamajs/Deep_Generative_models_course
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · Jupyter Notebook · 推送 2026-02-14 · [GitHub](https://github.com/tahamajs/Deep_Generative_models_course) · 组织维护
 
 **德黑兰大学深度生成模型课程资料库：课件、作业、代码与论文**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tahamajs/Deep_Generative_models_course 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # josephfemia/robotic_learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Vue · 推送 2026-07-07 · [GitHub](https://github.com/josephfemia/robotic_learning) · [官网](https://josephfemia.github.io/robotic_learning/) · 个人维护
 
 **ETH 机器人学习课程的交互式学习伴侣**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "josephfemia/robotic_learning 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-14", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-14 10 → 2026-12-29 10（+0）
+2026-12-14 10 → 2026-12-31 10（+0）
 
 
 ---

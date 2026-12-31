@@ -1,6 +1,6 @@
 # Sandermage/sndr_core_engine
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 131 · Python · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/Sandermage/sndr_core_engine) · [官网](https://github.com/Sandermage/sndr_core_engine) · 个人维护
 
 **让 vLLM 在消费级 24GB NVIDIA 卡上运行 Qwen3.6/Gemma4 的运行时补丁层**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sandermage/sndr_core_engine 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-18", "2026-12-31"]
     y-axis "stars" 130 --> 134
     line [133, 132, 131, 131]
 ```
 
-2026-11-30 133 → 2026-12-29 131（-2）
+2026-12-01 133 → 2026-12-31 131（-2）
 
 
 ---

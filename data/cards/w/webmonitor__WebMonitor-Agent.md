@@ -1,6 +1,6 @@
 # webmonitor/WebMonitor-Agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/webmonitor/WebMonitor-Agent) · [官网](https://webagent.ox0pine.cn) · 个人维护 · 中文 README
 
 **对话式配置的自托管公开网页变化监控系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "webmonitor/WebMonitor-Agent 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-25 10 → 2026-12-29 10（+0）
+2026-12-25 10 → 2026-12-31 10（+0）
 
 
 ---

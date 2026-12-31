@@ -1,6 +1,6 @@
 # Pseudogiant-xr/Pseudolife-MCP
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Pseudogiant-xr/Pseudolife-MCP) · 个人维护 · 中文 README
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Pseudogiant-xr/Pseudolife-MCP) · 个人维护 · 中文 README
 
 **为编码 Agent 提供本机共享长期记忆的 MCP 服务器**
 
@@ -41,6 +41,18 @@
 > L13: **One long-term memory that all your coding agents share, on your own computer.**
 > L15: Pseudolife-MCP gives Claude Code, Codex and other MCP clients a single
 > L18: It runs in Docker on your own machine, and it is for people who work with
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Pseudogiant-xr/Pseudolife-MCP 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
 
 
 ---

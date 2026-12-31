@@ -1,6 +1,6 @@
 # Readplace/readplace.com
 
-⭐ 31 · TypeScript · 推送 2026-12-29 · [GitHub](https://github.com/Readplace/readplace.com) · [官网](https://readplace.com/) · 个人维护
+⭐ 31 · TypeScript · 推送 2026-12-30 · [GitHub](https://github.com/Readplace/readplace.com) · [官网](https://readplace.com/) · 个人维护
 
 **免费 read-it-later 应用：存文章、稍后读、无第三方追踪**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Readplace/readplace.com 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-27", "2026-12-31"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-12-01 30 → 2026-12-30 31（+1）
+2026-12-02 30 → 2026-12-31 31（+1）
 
 
 ---

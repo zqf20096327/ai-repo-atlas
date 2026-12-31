@@ -1,6 +1,6 @@
 # vntrevx/Cataly
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 45 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/vntrevx/Cataly) · [官网](https://cataly.dev) · 个人维护
 
 **通过 Discord/Telegram/Slchat 遥控本机 OMP 编码代理的桥接程序**
 
@@ -11,7 +11,7 @@ Cataly 是一个单一签名二进制程序，把用户自己安装的 OMP（编
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Cataly 是一个单一签名二进制程序，把用户自己安装的 OMP（编
 ```mermaid
 xychart-beta
     title "vntrevx/Cataly 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-31"]
     y-axis "stars" 42 --> 46
     line [43, 45, 45]
 ```
 
-2026-12-23 43 → 2026-12-29 45（+2）
+2026-12-23 43 → 2026-12-31 45（+2）
 
 
 ---

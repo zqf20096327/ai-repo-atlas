@@ -1,6 +1,6 @@
 # ymcui/PERT
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 369 · Apache-2.0 · 推送 2026-04-19 · [GitHub](https://github.com/ymcui/PERT) · [官网](https://arxiv.org/abs/2203.06906) · 组织维护 · 中文 README
 
 **基于乱序语言模型的中英文预训练模型（PERT）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ymcui/PERT 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 368 --> 370
     line [369, 369]
 ```
 
-2026-11-30 369 → 2026-12-29 369（+0）
+2026-12-01 369 → 2026-12-31 369（+0）
 
 
 ---

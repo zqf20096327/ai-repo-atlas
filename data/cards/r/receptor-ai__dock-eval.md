@@ -1,6 +1,6 @@
 # receptor-ai/dock-eval
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · Python · 推送 2026-01-31 · [GitHub](https://github.com/receptor-ai/dock-eval) · [官网](https://doi.org/10.1021/acs.jcim.5c02777) · 组织维护
 
 **蛋白质-配体对接基准的搭建与评测代码库（PLINDER/PoseBusters）**
 
@@ -45,12 +45,12 @@ ArtiDock 论文的配套代码：提供经典对接工具（AutoDock 系列与 S
 ```mermaid
 xychart-beta
     title "receptor-ai/dock-eval 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 12（+1）
 
 
 ---

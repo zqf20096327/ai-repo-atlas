@@ -1,6 +1,6 @@
 # L-Trunks/ai-film-skills
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 33 · Python · NOASSERTION · 推送 2026-09-15 · [GitHub](https://github.com/L-Trunks/ai-film-skills) · 个人维护 · 中文 README
 
 **本地 AI 短片创作方法论技能套件：决策知识+踩坑档案**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "L-Trunks/ai-film-skills 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-11-30 32 → 2026-12-29 33（+1）
+2026-12-01 32 → 2026-12-31 33（+1）
 
 
 ---

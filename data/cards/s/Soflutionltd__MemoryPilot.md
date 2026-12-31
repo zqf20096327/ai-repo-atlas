@@ -47,12 +47,12 @@ MemoryPilot 作为单一 Rust 二进制的本地 MCP 服务器，为 Cursor、Cl
 ```mermaid
 xychart-beta
     title "Soflutionltd/MemoryPilot 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-12-01 19 → 2026-12-30 20（+1）
+2026-12-02 19 → 2026-12-31 20（+1）
 
 
 ---

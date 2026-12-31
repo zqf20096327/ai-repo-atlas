@@ -1,6 +1,6 @@
 # Raven-Scout/Scout
 
-⭐ 21 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Raven-Scout/Scout) · [官网](https://raven-scout.github.io/Scout/) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Raven-Scout/Scout) · [官网](https://raven-scout.github.io/Scout/) · 组织维护
 
 **读取工作工具并生成带出处晨报的本地后台 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Raven-Scout/Scout 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-25", "2026-12-31"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-12-01 20 → 2026-12-30 21（+1）
+2026-12-02 20 → 2026-12-31 21（+1）
 
 
 ---

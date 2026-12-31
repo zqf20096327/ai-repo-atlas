@@ -1,6 +1,6 @@
 # Princegautam007/Pothole-Detection
 
-⭐ 13 · Jupyter Notebook · 推送 2026-12-03 · [GitHub](https://github.com/Princegautam007/Pothole-Detection) · 个人维护
+⭐ 14 · Jupyter Notebook · 推送 2026-12-03 · [GitHub](https://github.com/Princegautam007/Pothole-Detection) · 个人维护
 
 **用 YOLOv8 检测路面坑洞图像/视频并分级严重度**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Princegautam007/Pothole-Detection 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-19", "2026-12-30"]
-    y-axis "stars" 9 --> 14
-    line [10, 12, 13, 13]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-19", "2026-12-31"]
+    y-axis "stars" 9 --> 15
+    line [10, 12, 13, 14]
 ```
 
-2026-12-16 10 → 2026-12-30 13（+3）
+2026-12-16 10 → 2026-12-31 14（+4）
 
 
 ---

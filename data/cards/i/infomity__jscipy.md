@@ -1,6 +1,6 @@
 # infomity/jscipy
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 27 · Java · MIT · 推送 2026-11-06 · [GitHub](https://github.com/infomity/jscipy) · [官网](https://infomity.github.io/jscipy/) · 个人维护
 
 **面向 JVM 与 Android 的 Java 科学计算/信号处理库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "infomity/jscipy 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-30 26 → 2026-12-29 27（+1）
+2026-12-01 26 → 2026-12-31 27（+1）
 
 
 ---

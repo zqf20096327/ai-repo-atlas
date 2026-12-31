@@ -1,6 +1,6 @@
 # duckbugio/flock
 
-⭐ 454 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/duckbugio/flock) · [官网](https://roost.duckbug.io) · 组织维护 · 中文 README
+⭐ 454 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/duckbugio/flock) · [官网](https://roost.duckbug.io) · 组织维护 · 中文 README
 
 **自托管 Claude Code AI 开发团队 bot，经聊天驱动交付 PR**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "duckbugio/flock 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-30"]
-    y-axis "stars" 452 --> 456
-    line [455, 454, 453, 454, 454]
+    title "duckbugio/flock 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-31"]
+    y-axis "stars" 452 --> 455
+    line [454, 453, 454, 454]
 ```
 
-2026-12-01 455 → 2026-12-30 454（-1）
+2026-12-02 454 → 2026-12-31 454（+0）
 
 
 ---

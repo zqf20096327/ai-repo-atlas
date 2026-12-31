@@ -1,6 +1,6 @@
 # yinxu-xiong/huawei-training-camp-mcp-connector
 
-⭐ 23 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yinxu-xiong/huawei-training-camp-mcp-connector) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yinxu-xiong/huawei-training-camp-mcp-connector) · 个人维护 · 中文 README
 
 **把华为运动健康训练数据接入 AI 客户端的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yinxu-xiong/huawei-training-camp-mcp-connector 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 17 --> 24
-    line [18, 19, 20, 21, 22, 23, 22, 23, 23]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 17 --> 25
+    line [18, 19, 20, 21, 22, 23, 22, 23, 24]
 ```
 
-2026-12-01 18 → 2026-12-30 23（+5）
+2026-12-02 18 → 2026-12-31 24（+6）
 
 
 ---

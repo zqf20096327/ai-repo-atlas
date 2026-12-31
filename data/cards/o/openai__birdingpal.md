@@ -1,6 +1,6 @@
 # openai/birdingpal
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 74 · Kotlin · MIT · 推送 2026-07-09 · [GitHub](https://github.com/openai/birdingpal) · 组织维护
 
 **毛绒鸟类观察伴侣：ChatGPT 语音交互辅助识鸟与记录**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openai/birdingpal 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 73 --> 76
     line [75, 74, 74]
 ```
 
-2026-11-30 75 → 2026-12-29 74（-1）
+2026-12-01 75 → 2026-12-31 74（-1）
 
 
 ---

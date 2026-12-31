@@ -1,6 +1,6 @@
 # HakaiInstitute/habitat-mapper
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/HakaiInstitute/habitat-mapper) · [官网](https://habitat-mapper.readthedocs.io) · 组织维护
 
 **用深度学习在无人机/卫星影像中绘制海藻等栖息地分布**
 
@@ -11,7 +11,7 @@ Habitat-Mapper（原名 Kelp-O-Matic）是 Hakai Institute 发布的栖息地分
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Habitat-Mapper（原名 Kelp-O-Matic）是 Hakai Institute 发布的栖息地分
 ```mermaid
 xychart-beta
     title "HakaiInstitute/habitat-mapper 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-31 25（+0）
 
 
 ---

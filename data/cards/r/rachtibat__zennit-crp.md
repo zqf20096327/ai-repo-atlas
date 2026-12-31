@@ -1,6 +1,6 @@
 # rachtibat/zennit-crp
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 140 · Jupyter Notebook · NOASSERTION · 推送 2026-01-14 · [GitHub](https://github.com/rachtibat/zennit-crp) · [官网](https://www.nature.com/articles/s42256-023-00711-8) · 组织维护
 
 **PyTorch 神经网络可解释性库：概念相关性传播与相关性最大化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rachtibat/zennit-crp 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-14", "2026-12-29"]
-    y-axis "stars" 140 --> 143
-    line [141, 142, 141, 141]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-14", "2026-12-31"]
+    y-axis "stars" 139 --> 143
+    line [141, 142, 141, 140]
 ```
 
-2026-11-30 141 → 2026-12-29 141（+0）
+2026-12-01 141 → 2026-12-31 140（-1）
 
 
 ---

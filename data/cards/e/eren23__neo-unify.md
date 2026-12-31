@@ -1,6 +1,6 @@
 # eren23/neo-unify
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 52 · Python · 推送 2026-03-08 · [GitHub](https://github.com/eren23/neo-unify) · 个人维护
 
 **玩具级统一多模态模型实验：MLX 上复现 Neo-Unify 架构**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eren23/neo-unify 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-30 52 → 2026-12-29 52（+0）
+2026-12-01 52 → 2026-12-31 52（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # stuttlepress/ComfyUI-Wan-VACE-Prep
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 103 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/stuttlepress/ComfyUI-Wan-VACE-Prep) · 个人维护
 
 **ComfyUI 节点集：为 Wan VACE 等视频生成模型准备编辑控制输入**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stuttlepress/ComfyUI-Wan-VACE-Prep 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 101 --> 104
     line [102, 103, 103]
 ```
 
-2026-11-30 102 → 2026-12-29 103（+1）
+2026-12-01 102 → 2026-12-31 103（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # sharp-007/industrial_agent_mini_demo
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · 推送 2026-07-19 · [GitHub](https://github.com/sharp-007/industrial_agent_mini_demo) · [官网](https://github.com/sharp-007/industrial_agent_mini_demo) · 个人维护 · 中文 README
 
 **基于私有 PDF 文档做 RAG 问答的工业维护知识库演示**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sharp-007/industrial_agent_mini_demo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

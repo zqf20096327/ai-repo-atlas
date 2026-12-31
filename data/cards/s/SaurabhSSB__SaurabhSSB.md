@@ -1,6 +1,6 @@
 # SaurabhSSB/SaurabhSSB
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/SaurabhSSB/SaurabhSSB) · [官网](https://www.linkedin.com/in/saurabhsinghbhandarissb/) · 个人维护
 
 **个人开发者主页：展示 AI/ML 开发者的技能与项目入口**
 
@@ -11,7 +11,7 @@ Saurabh Singh Bhandari 的 GitHub 个人档案 README，而非软件项目：介
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ Saurabh Singh Bhandari 的 GitHub 个人档案 README，而非软件项目：介
 ```mermaid
 xychart-beta
     title "SaurabhSSB/SaurabhSSB 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

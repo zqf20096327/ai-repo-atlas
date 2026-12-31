@@ -1,6 +1,6 @@
 # astra-vision/PODA
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 125 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/astra-vision/PODA) · [官网](https://astra-vision.github.io/PODA/) · 组织维护
 
 **研究者：单文本提示引导的零样本域自适应分割框架**
 
@@ -11,7 +11,7 @@ PØDA 是 ICCV 2023 发表的零样本域自适应框架，核心机制为 Promp
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ PØDA 是 ICCV 2023 发表的零样本域自适应框架，核心机制为 Promp
 ```mermaid
 xychart-beta
     title "astra-vision/PODA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 124 --> 126
     line [125, 125]
 ```
 
-2026-11-30 125 → 2026-12-29 125（+0）
+2026-12-01 125 → 2026-12-31 125（+0）
 
 
 ---

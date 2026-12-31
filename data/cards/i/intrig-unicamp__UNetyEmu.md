@@ -1,6 +1,6 @@
 # intrig-unicamp/UNetyEmu
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · C# · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/intrig-unicamp/UNetyEmu) · [官网](https://github.com/intrig-unicamp/UNetyEmu/wiki) · 组织维护
 
 **城市环境中多飞行器/地面车辆 Unity 仿真器，集成 ROS2 传感器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "intrig-unicamp/UNetyEmu 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

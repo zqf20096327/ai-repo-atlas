@@ -1,6 +1,6 @@
 # bicardinal/brinicle
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 103 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/bicardinal/brinicle) · [官网](https://brinicle.bicardinal.com) · 个人维护
 
 **面向低内存生产环境的磁盘优先 C++ 向量检索引擎**
 
@@ -11,7 +11,7 @@ brinicle 提供磁盘优先的 HNSW 检索引擎，覆盖向量搜索、结构�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ brinicle 提供磁盘优先的 HNSW 检索引擎，覆盖向量搜索、结构�
 ```mermaid
 xychart-beta
     title "bicardinal/brinicle 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-29"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-31"]
     y-axis "stars" 100 --> 104
     line [101, 102, 103, 103]
 ```
 
-2026-11-22 101 → 2026-12-29 103（+2）
+2026-11-23 101 → 2026-12-31 103（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # YusephAlvandi/FacialLandmarks_Pro
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · 推送 2026-06-29 · [GitHub](https://github.com/YusephAlvandi/FacialLandmarks_Pro) · 个人维护
 
 **离线图像人脸 478 点网格标注的桌面应用**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "YusephAlvandi/FacialLandmarks_Pro 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

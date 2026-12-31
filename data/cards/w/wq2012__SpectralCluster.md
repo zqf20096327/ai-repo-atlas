@@ -1,6 +1,6 @@
 # wq2012/SpectralCluster
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 560 · Python · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/wq2012/SpectralCluster) · [官网](https://google.github.io/speaker-id/publications/LstmDiarization/) · 个人维护
 
 **说话人日志论文中谱聚类算法的 Python 复现库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wq2012/SpectralCluster 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-17", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 556 --> 560
-    line [558, 557, 558, 559, 559]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-17", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 556 --> 561
+    line [558, 557, 558, 559, 560]
 ```
 
-2026-11-30 558 → 2026-12-29 559（+1）
+2026-12-01 558 → 2026-12-31 560（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # nekyialabs/resonant
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 67 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/nekyialabs/resonant) · 个人维护
 
 **为 Claude Code 用户提供浏览器/手机端自托管 Web UI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nekyialabs/resonant 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-31"]
     y-axis "stars" 64 --> 68
     line [65, 66, 67, 67]
 ```
 
-2026-11-30 65 → 2026-12-29 67（+2）
+2026-12-01 65 → 2026-12-31 67（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # lerugray/hammerstein
 
-⭐ 17 · Python · MIT · 推送 2026-07-31 · [GitHub](https://github.com/lerugray/hammerstein) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-07-31 · [GitHub](https://github.com/lerugray/hammerstein) · 个人维护
 
 **面向战略推演的推理框架与 CLI：可移植系统提示+检索语料+多模型路由**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lerugray/hammerstein 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-30"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-31"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-12-01 16 → 2026-12-30 17（+1）
+2026-12-02 16 → 2026-12-31 18（+2）
 
 
 ---

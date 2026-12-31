@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jkdodin2003/xinje-automation-mcp 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
+    title "jkdodin2003/xinje-automation-mcp 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-30", "2026-12-31"]
     y-axis "stars" 22 --> 26
-    line [23, 25]
+    line [23, 25, 25]
 ```
 
-2026-12-27 23 → 2026-12-30 25（+2）
+2026-12-27 23 → 2026-12-31 25（+2）
 
 
 ---

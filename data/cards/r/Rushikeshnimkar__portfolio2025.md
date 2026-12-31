@@ -1,6 +1,6 @@
 # Rushikeshnimkar/portfolio2025
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Rushikeshnimkar/portfolio2025) · [官网](https://www.rushikeshnimkar.com/) · 个人维护
 
 **AI 版本人格聊天与主题生成的个人作品集网站**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rushikeshnimkar/portfolio2025 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

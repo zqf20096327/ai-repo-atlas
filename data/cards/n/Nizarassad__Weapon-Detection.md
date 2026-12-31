@@ -1,6 +1,6 @@
 # Nizarassad/Weapon-Detection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Jupyter Notebook · 推送 2026-08-12 · [GitHub](https://github.com/Nizarassad/Weapon-Detection) · 个人维护
 
 **面向科研者的枪支检测研究工件：对比四种深度学习模型**
 
@@ -45,12 +45,12 @@ MSc 数据科学项目的公开研究工件，对比 YOLOv5s、YOLOv7、YOLOv8s 
 ```mermaid
 xychart-beta
     title "Nizarassad/Weapon-Detection 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-31 11（+1）
 
 
 ---

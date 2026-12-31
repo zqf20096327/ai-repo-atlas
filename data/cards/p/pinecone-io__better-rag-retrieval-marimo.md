@@ -1,6 +1,6 @@
 # pinecone-io/better-rag-retrieval-marimo
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/pinecone-io/better-rag-retrieval-marimo) · 组织维护
 
 **讲授 RAG 检索方法选型的 Pinecone 教学 notebook**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pinecone-io/better-rag-retrieval-marimo 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-30 18 → 2026-12-29 19（+1）
+2026-12-01 18 → 2026-12-31 19（+1）
 
 
 ---

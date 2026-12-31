@@ -1,6 +1,6 @@
 # Xavier14-aqua/DSH_memory
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Xavier14-aqua/DSH_memory) · 个人维护 · 中文 README
 
 **给 QQbridge+DSH QQ 机器人提供本地长期记忆的插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Xavier14-aqua/DSH_memory 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 20（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # AtlasCloudAI/atlas-cloud-skills
 
-⭐ 52 · JavaScript · 推送 2026-12-29 · [GitHub](https://github.com/AtlasCloudAI/atlas-cloud-skills) · [官网](https://www.atlascloud.ai) · 组织维护
+⭐ 52 · JavaScript · 推送 2026-12-30 · [GitHub](https://github.com/AtlasCloudAI/atlas-cloud-skills) · [官网](https://www.atlascloud.ai) · 组织维护
 
 **让 Claude Code 等 AI 编码代理调用 300+ 模型生成图像/视频的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AtlasCloudAI/atlas-cloud-skills 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-20", "2026-12-21", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-20", "2026-12-21", "2026-12-31"]
     y-axis "stars" 46 --> 53
     line [47, 48, 49, 50, 51, 52, 52]
 ```
 
-2026-12-01 47 → 2026-12-30 52（+5）
+2026-12-02 47 → 2026-12-31 52（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # caoshuo594/LSTM-Quantitative-Trading-Educational-Project
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-06-05 · [GitHub](https://github.com/caoshuo594/LSTM-Quantitative-Trading-Educational-Project) · [官网](https://github.com/caoshuo594/LSTM) · 个人维护
 
 **教学项目：用 LSTM 训练 EURUSD 预测模型并经 ONNX 部署到 MT5**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "caoshuo594/LSTM-Quantitative-Trading-Educational-Project 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

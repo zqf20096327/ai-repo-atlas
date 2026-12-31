@@ -1,6 +1,6 @@
 # valentingol/yaecs
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · LGPL-3.0 · 推送 2026-06-11 · [GitHub](https://github.com/valentingol/yaecs) · 个人维护
 
 **面向机器学习实验的配置文件管理系统**
 
@@ -11,7 +11,7 @@ YAECS 是一个 Python 配置管理库，用于以安全、清晰、可复现的
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ YAECS 是一个 Python 配置管理库，用于以安全、清晰、可复现的
 ```mermaid
 xychart-beta
     title "valentingol/yaecs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

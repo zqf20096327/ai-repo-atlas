@@ -1,6 +1,6 @@
 # 0xNayel/MonMon
 
-⭐ 52 · TypeScript · MIT · 推送 2026-04-07 · [GitHub](https://github.com/0xNayel/MonMon) · 个人维护
+⭐ 53 · TypeScript · MIT · 推送 2026-04-07 · [GitHub](https://github.com/0xNayel/MonMon) · 个人维护
 
 **面向赏金猎人的自动化变更监控与告警工具**
 
@@ -45,12 +45,12 @@ MonMon 用 Go 编写，面向漏洞赏金猎人，按设定间隔对四类对象
 ```mermaid
 xychart-beta
     title "0xNayel/MonMon 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 51 --> 53
-    line [52, 52]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 51 --> 54
+    line [52, 53]
 ```
 
-2026-12-01 52 → 2026-12-30 52（+0）
+2026-12-02 52 → 2026-12-31 53（+1）
 
 
 ---

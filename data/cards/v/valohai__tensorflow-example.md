@@ -1,6 +1,6 @@
 # valohai/tensorflow-example
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 20 · Python · 推送 2026-12-01 · [GitHub](https://github.com/valohai/tensorflow-example) · [官网](https://valohai.com/) · 组织维护
 
 **Valohai MLOps 平台的 TensorFlow 手写数字识别示例**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "valohai/tensorflow-example 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

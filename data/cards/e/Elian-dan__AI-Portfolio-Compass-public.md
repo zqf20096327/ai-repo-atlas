@@ -1,6 +1,6 @@
 # Elian-dan/AI-Portfolio-Compass-public
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2026-07-14 · [GitHub](https://github.com/Elian-dan/AI-Portfolio-Compass-public) · 个人维护 · 中文 README
 
 **面向多账户个人投资者的本地优先投资组合分析与 AI 诊断工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Elian-dan/AI-Portfolio-Compass-public 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-30 37 → 2026-12-29 37（+0）
+2026-12-01 37 → 2026-12-31 37（+0）
 
 
 ---

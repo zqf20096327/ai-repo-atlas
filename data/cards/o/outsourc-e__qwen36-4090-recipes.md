@@ -1,6 +1,6 @@
 # outsourc-e/qwen36-4090-recipes
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-04-26 · [GitHub](https://github.com/outsourc-e/qwen36-4090-recipes) · 个人维护
 
 **在单卡 RTX 4090 上运行 Qwen3.6-27B 的可复现 llama.cpp 配置与质量基准**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "outsourc-e/qwen36-4090-recipes 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 22 --> 25
     line [24, 23, 23]
 ```
 
-2026-11-30 24 → 2026-12-29 23（-1）
+2026-12-01 24 → 2026-12-31 23（-1）
 
 
 ---

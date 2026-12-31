@@ -1,6 +1,6 @@
 # VarunGumma/IndicTransToolkit
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 40 · Cython · MIT · 推送 2026-10-29 · [GitHub](https://github.com/VarunGumma/IndicTransToolkit) · [官网](https://openreview.net/forum?id=vfT4YuzAYA) · 个人维护
 
 **IndicTrans2 系列翻译模型的工具包：预处理/后处理与评测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "VarunGumma/IndicTransToolkit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 38 --> 41
+    line [39, 40]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 40（+1）
 
 
 ---

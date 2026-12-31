@@ -1,6 +1,6 @@
 # bentoml/yatai-deployment
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Go · 推送 2026-12-10 · [GitHub](https://github.com/bentoml/yatai-deployment) · 组织维护
 
 **在 Kubernetes 上部署 Bento 的 operator 组件**
 
@@ -44,12 +44,12 @@ yatai 生态的 Kubernetes operator，负责监听并调和 BentoDeployment CRD�
 ```mermaid
 xychart-beta
     title "bentoml/yatai-deployment 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

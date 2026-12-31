@@ -1,6 +1,6 @@
 # js05212/BayesianDeepLearning-Survey
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 523 · 推送 2026-07-04 · [GitHub](https://github.com/js05212/BayesianDeepLearning-Survey) · 个人维护
 
 **贝叶斯深度学习论文综述清单：按领域持续更新收录 BDL 论文**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "js05212/BayesianDeepLearning-Survey 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 521 --> 524
     line [522, 523, 523]
 ```
 
-2026-11-30 522 → 2026-12-29 523（+1）
+2026-12-01 522 → 2026-12-31 523（+1）
 
 
 ---

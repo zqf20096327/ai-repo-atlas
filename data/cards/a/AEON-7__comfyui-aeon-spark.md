@@ -1,6 +1,6 @@
 # AEON-7/comfyui-aeon-spark
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 92 · Shell · 推送 2026-11-13 · [GitHub](https://github.com/AEON-7/comfyui-aeon-spark) · [官网](https://ghcr.io/aeon-7/comfyui-aeon-spark) · 个人维护
 
 **为 NVIDIA DGX Spark 打包的 ComfyUI 图像/视频/音乐生成运行环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AEON-7/comfyui-aeon-spark 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 91 --> 94
     line [93, 92, 92]
 ```
 
-2026-11-30 93 → 2026-12-29 92（-1）
+2026-12-01 93 → 2026-12-31 92（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Luckolite/Score-Reader
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Luckolite/Score-Reader) · [官网](https://github.com/Luckolite/Sheet-Music-Recognition/blob/main/docs/README.md) · 个人维护
 
 **将乐谱图像/PDF 离线识别为 MusicXML、MIDI、JSON、MP3 的 OMR 工具**
 
@@ -11,7 +11,7 @@ Score Reader 是一个离线光学乐谱识别工具：输入印刷乐谱图片�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Score Reader 是一个离线光学乐谱识别工具：输入印刷乐谱图片�
 ```mermaid
 xychart-beta
     title "Luckolite/Score-Reader 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-23", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 14 --> 21
-    line [15, 16, 17, 20, 20]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-23", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 14 --> 22
+    line [15, 16, 17, 20, 21]
 ```
 
-2026-12-14 15 → 2026-12-29 20（+5）
+2026-12-14 15 → 2026-12-31 21（+6）
 
 
 ---

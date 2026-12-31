@@ -1,6 +1,6 @@
 # microsoft/Hosted_Agents_Workshop_dotNET
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 26 · Bicep · MIT · 推送 2026-10-27 · [GitHub](https://github.com/microsoft/Hosted_Agents_Workshop_dotNET) · 组织维护
 
 **微软官方 .NET 10 实操工坊：构建并部署 Foundry 托管 Agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Hosted_Agents_Workshop_dotNET 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

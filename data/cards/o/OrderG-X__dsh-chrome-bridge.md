@@ -1,6 +1,6 @@
 # OrderG-X/dsh-chrome-bridge
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 21 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/OrderG-X/dsh-chrome-bridge) · [官网](https://chromewebstore.google.com/detail/bippcbbbipppmhjkjomgdnjbooecbimo) · 个人维护 · 中文 README
 
 **DSH 插件：让模型直接操控你正在用的 Chrome 浏览器**
 
@@ -11,7 +11,7 @@ DeepSeek Harness (DSH) 的浏览器桥接插件，通过 Chrome 原生消息管�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DeepSeek Harness (DSH) 的浏览器桥接插件，通过 Chrome 原生消息管�
 ```mermaid
 xychart-beta
     title "OrderG-X/dsh-chrome-bridge 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-25", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 11 --> 19
-    line [12, 13, 14, 15, 16, 17, 18, 18]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-25", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 11 --> 22
+    line [12, 13, 14, 15, 16, 17, 18, 21]
 ```
 
-2026-11-30 12 → 2026-12-29 18（+6）
+2026-12-01 12 → 2026-12-31 21（+9）
 
 
 ---

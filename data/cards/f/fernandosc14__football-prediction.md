@@ -1,6 +1,6 @@
 # fernandosc14/football-prediction
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fernandosc14/football-prediction) · [官网](https://football-prediction-murex.vercel.app) · 个人维护
 
 **用机器学习预测足球比赛结果的 Web 平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "fernandosc14/football-prediction 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-29"]
+    x-axis ["2026-11-21", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-20 11 → 2026-12-29 11（+0）
+2026-11-21 11 → 2026-12-31 11（+0）
 
 
 ---

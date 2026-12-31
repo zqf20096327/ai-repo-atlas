@@ -1,6 +1,6 @@
 # MushroomFleet/DJZ-Nodes
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 82 · Python · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/DJZ-Nodes) · [官网](http://www.scuffedepoch.com) · 个人维护
 
 **面向 ComfyUI 用户的 75+ 自定义节点集合：视频特效/批处理/提示词工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MushroomFleet/DJZ-Nodes 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 80 --> 83
     line [81, 82, 82]
 ```
 
-2026-11-30 81 → 2026-12-29 82（+1）
+2026-12-01 81 → 2026-12-31 82（+1）
 
 
 ---

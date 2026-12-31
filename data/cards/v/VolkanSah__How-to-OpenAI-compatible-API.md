@@ -1,6 +1,6 @@
 # VolkanSah/How-to-OpenAI-compatible-API
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 87 · PHP · MIT · 推送 2026-12-05 · [GitHub](https://github.com/VolkanSah/How-to-OpenAI-compatible-API) · [官网](https://github.com/VolkanSah/How-to-OpenAI-compatible-API/) · 个人维护
 
 **零依赖 PHP 聊天挂件，接入任意 OpenAI 兼容 API**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VolkanSah/How-to-OpenAI-compatible-API 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-31"]
     y-axis "stars" 84 --> 88
     line [85, 87, 87]
 ```
 
-2026-11-30 85 → 2026-12-29 87（+2）
+2026-12-01 85 → 2026-12-31 87（+2）
 
 
 ---

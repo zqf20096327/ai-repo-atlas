@@ -1,6 +1,6 @@
 # CookSleep/LLM_API_Price_Comparator_Web
 
-⭐ 21 · JavaScript · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/CookSleep/LLM_API_Price_Comparator_Web) · [官网](https://cooksleep.github.io/LLM_API_Price_Comparator_Web/) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/CookSleep/LLM_API_Price_Comparator_Web) · [官网](https://cooksleep.github.io/LLM_API_Price_Comparator_Web/) · 个人维护 · 中文 README
 
 **比较各 LLM API 服务商调用同一模型价格的在线工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CookSleep/LLM_API_Price_Comparator_Web 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-28", "2026-12-31"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-12-01 20 → 2026-12-30 21（+1）
+2026-12-02 20 → 2026-12-31 21（+1）
 
 
 ---

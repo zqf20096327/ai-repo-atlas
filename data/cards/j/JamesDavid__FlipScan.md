@@ -1,6 +1,6 @@
 # JamesDavid/FlipScan
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · Python · NOASSERTION · 推送 2026-08-01 · [GitHub](https://github.com/JamesDavid/FlipScan) · 个人维护
 
 **把翻书视频/照片/PDF 转成校对过的电子书与有声书的本地工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JamesDavid/FlipScan 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-30 22 → 2026-12-29 23（+1）
+2026-12-01 22 → 2026-12-31 23（+1）
 
 
 ---

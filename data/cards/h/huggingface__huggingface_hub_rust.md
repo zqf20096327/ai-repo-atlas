@@ -1,6 +1,6 @@
 # huggingface/huggingface_hub_rust
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 24 · Rust · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/huggingface_hub_rust) · 组织维护
 
 **Rust 版 Hugging Face Hub 客户端库，操作模型库与数据集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/huggingface_hub_rust 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # dan-veltri/amp-scanner-v2
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · GPL-3.0 · 推送 2026-09-26 · [GitHub](https://github.com/dan-veltri/amp-scanner-v2) · [官网](https://www.ampscanner.com) · 个人维护
 
 **抗菌肽识别工具：深度学习预测蛋白序列是否为 AMP**
 
@@ -11,7 +11,7 @@ AMP Scanner v2 是 2018 年 Bioinformatics 论文 'Deep learning improves antimi
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ AMP Scanner v2 是 2018 年 Bioinformatics 论文 'Deep learning improves antimi
 ```mermaid
 xychart-beta
     title "dan-veltri/amp-scanner-v2 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

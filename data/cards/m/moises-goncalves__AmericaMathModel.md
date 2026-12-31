@@ -1,6 +1,6 @@
 # moises-goncalves/AmericaMathModel
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 20 · Jupyter Notebook · 推送 2026-01-30 · [GitHub](https://github.com/moises-goncalves/AmericaMathModel) · 个人维护 · 中文 README
 
 **面向 MCM/ICM 数学建模竞赛的 Python 工具箱与 Prompt 模板库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "moises-goncalves/AmericaMathModel 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-30 19 → 2026-12-29 20（+1）
+2026-12-01 19 → 2026-12-31 20（+1）
 
 
 ---

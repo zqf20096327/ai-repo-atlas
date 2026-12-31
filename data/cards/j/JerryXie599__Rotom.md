@@ -1,6 +1,6 @@
 # JerryXie599/Rotom
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 13 · Python · 推送 2026-11-11 · [GitHub](https://github.com/JerryXie599/Rotom) · 个人维护 · 中文 README
 
 **自动化 CTF/众测/渗透解题 Agent 平台，全程审计**
 
@@ -46,12 +46,12 @@ Rotom 是一个可切换策略的 AI 解题智能体平台，覆盖 CTF 比赛�
 ```mermaid
 xychart-beta
     title "JerryXie599/Rotom 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

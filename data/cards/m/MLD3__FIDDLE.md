@@ -1,6 +1,6 @@
 # MLD3/FIDDLE
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 102 · Jupyter Notebook · MIT · 推送 2026-03-19 · [GitHub](https://github.com/MLD3/FIDDLE) · [官网](http://tiny.cc/get_FIDDLE) · 组织维护
 
 **把结构化 EHR 数据转成 ML 特征向量的预处理流水线**
 
@@ -11,7 +11,7 @@ FIDDLE 读取四列格式（ID/t/variable_name/variable_value）的结构化电�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ FIDDLE 读取四列格式（ID/t/variable_name/variable_value）的结构化电�
 ```mermaid
 xychart-beta
     title "MLD3/FIDDLE 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-30 102 → 2026-12-29 102（+0）
+2026-12-01 102 → 2026-12-31 102（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # skynetcmd/m3-memory
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/skynetcmd/m3-memory) · [官网](https://github.com/skynetcmd/m3-memory) · 个人维护
 
 **给 AI 助手提供本地持久记忆层的 MCP 记忆后端**
 
@@ -11,7 +11,7 @@ m3 是面向 AI 代理的本地优先记忆层，以 MCP 服务器和 CLI 两种
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ m3 是面向 AI 代理的本地优先记忆层，以 MCP 服务器和 CLI 两种
 ```mermaid
 xychart-beta
     title "skynetcmd/m3-memory 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
+    y-axis "stars" 31 --> 36
+    line [32, 33, 35]
 ```
 
-2026-11-30 32 → 2026-12-29 33（+1）
+2026-12-01 32 → 2026-12-31 35（+3）
 
 
 ---

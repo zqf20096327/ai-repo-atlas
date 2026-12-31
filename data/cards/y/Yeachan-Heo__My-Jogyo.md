@@ -1,6 +1,6 @@
 # Yeachan-Heo/My-Jogyo
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 243 · TypeScript · 推送 2026-02-21 · [GitHub](https://github.com/Yeachan-Heo/My-Jogyo) · 个人维护 · 中文 README
 
 **OpenCode/Claude Code 的科研自动化插件：多 agent 协作生成可复现 notebook**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Yeachan-Heo/My-Jogyo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 242 --> 244
     line [243, 243]
 ```
 
-2026-11-30 243 → 2026-12-29 243（+0）
+2026-12-01 243 → 2026-12-31 243（+0）
 
 
 ---

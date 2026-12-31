@@ -1,6 +1,6 @@
 # ntakouris/awesome-dronecraft
 
-⭐ 241 · 推送 2026-06-18 · [GitHub](https://github.com/ntakouris/awesome-dronecraft) · 个人维护
+⭐ 242 · 推送 2026-06-18 · [GitHub](https://github.com/ntakouris/awesome-dronecraft) · 个人维护
 
 **自主旋翼机/无人机方向的学习路线资源清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ntakouris/awesome-dronecraft 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-19", "2026-12-30"]
-    y-axis "stars" 238 --> 242
-    line [239, 240, 241, 241]
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-19", "2026-12-31"]
+    y-axis "stars" 238 --> 243
+    line [239, 240, 241, 242]
 ```
 
-2026-12-01 239 → 2026-12-30 241（+2）
+2026-12-02 239 → 2026-12-31 242（+3）
 
 
 ---

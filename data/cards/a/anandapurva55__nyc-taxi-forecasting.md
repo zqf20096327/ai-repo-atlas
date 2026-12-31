@@ -1,6 +1,6 @@
 # anandapurva55/nyc-taxi-forecasting
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/anandapurva55/nyc-taxi-forecasting) · [官网](https://anandapurva55.github.io/nyc-taxi-forecasting/) · 个人维护
 
 **纽约出租车需求与车费预测的端到端 MLOps 系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "anandapurva55/nyc-taxi-forecasting 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-31 35（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # max-ramas/rms-memory-mcp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 66 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/max-ramas/rms-memory-mcp) · [官网](https://rms-ds.com/) · 个人维护
 
 **为 AI 编码 Agent 提供本地持久化跨 IDE 记忆的 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "max-ramas/rms-memory-mcp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 65 --> 67
     line [66, 66]
 ```
 
-2026-11-30 66 → 2026-12-29 66（+0）
+2026-12-01 66 → 2026-12-31 66（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # 0ldh/claude-code-agents-orchestra
 
-⭐ 86 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/0ldh/claude-code-agents-orchestra) · 个人维护
+⭐ 86 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/0ldh/claude-code-agents-orchestra) · 个人维护
 
 **给 Claude Code 用户的 40+ 专项 AI 子代理插件集合与编排工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0ldh/claude-code-agents-orchestra 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-18", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-18", "2026-12-31"]
     y-axis "stars" 85 --> 88
     line [86, 87, 86, 86]
 ```
 
-2026-12-01 86 → 2026-12-30 86（+0）
+2026-12-02 86 → 2026-12-31 86（+0）
 
 
 ---

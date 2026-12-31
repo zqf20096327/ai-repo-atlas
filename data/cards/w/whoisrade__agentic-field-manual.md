@@ -1,6 +1,6 @@
 # whoisrade/agentic-field-manual
 
-⭐ 14 · MIT · 推送 2026-03-10 · [GitHub](https://github.com/whoisrade/agentic-field-manual) · [官网](https://github.com/whoisrade/agentic-field-manual) · 个人维护
+⭐ 13 · MIT · 推送 2026-03-10 · [GitHub](https://github.com/whoisrade/agentic-field-manual) · [官网](https://github.com/whoisrade/agentic-field-manual) · 个人维护
 
 **生产级 AI 系统运维手册：架构模式、失效模式与运维剧本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "whoisrade/agentic-field-manual 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 12 --> 15
+    line [14, 13]
 ```
 
-2026-12-01 14 → 2026-12-30 14（+0）
+2026-12-02 14 → 2026-12-31 13（-1）
 
 
 ---

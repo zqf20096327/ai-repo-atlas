@@ -1,6 +1,6 @@
 # Eclipse-Softworks/IRIS
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Eclipse-Softworks/IRIS) · [官网](https://github.com/Eclipse-Softworks/IRIS/blob/master/docs/BOOK.md) · 组织维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Eclipse-Softworks/IRIS) · [官网](https://github.com/Eclipse-Softworks/IRIS/blob/master/docs/BOOK.md) · 组织维护
 
 **面向智能/并发/信息物理软件的静态类型双后端编程语言**
 
@@ -47,12 +47,12 @@ IRIS 是一门静态类型编程语言及其单一工具链，统一 Python 建�
 ```mermaid
 xychart-beta
     title "Eclipse-Softworks/IRIS 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-12-01 12 → 2026-12-30 12（+0）
+2026-12-02 12 → 2026-12-31 13（+1）
 
 
 ---

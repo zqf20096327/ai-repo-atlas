@@ -1,6 +1,6 @@
 # google/chrome-ssh-agent
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 291 · Go · Apache-2.0 · 推送 2026-02-19 · [GitHub](https://github.com/google/chrome-ssh-agent) · 组织维护
 
 **Chrome Secure Shell 扩展可用的 SSH Agent 扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "google/chrome-ssh-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 290 --> 292
     line [291, 291]
 ```
 
-2026-11-30 291 → 2026-12-29 291（+0）
+2026-12-01 291 → 2026-12-31 291（+0）
 
 
 ---

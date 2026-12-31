@@ -1,6 +1,6 @@
 # whmc76/ComfyUI-NVIDIA-RTX-VSR-Pro
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 46 · Python · Apache-2.0 · 推送 2026-08-10 · [GitHub](https://github.com/whmc76/ComfyUI-NVIDIA-RTX-VSR-Pro) · 个人维护
 
 **ComfyUI 的 NVIDIA RTX 超分 Pro 节点：16K 输出与色彩保护**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "whmc76/ComfyUI-NVIDIA-RTX-VSR-Pro 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-21", "2026-12-31"]
     y-axis "stars" 43 --> 47
     line [44, 45, 46, 46]
 ```
 
-2026-11-30 44 → 2026-12-29 46（+2）
+2026-12-01 44 → 2026-12-31 46（+2）
 
 
 ---

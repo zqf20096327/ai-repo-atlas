@@ -1,6 +1,6 @@
 # NetherlandsForensicInstitute/DNANet
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · Python · EUPL-1.2 · 推送 2026-12-30 · [GitHub](https://github.com/NetherlandsForensicInstitute/DNANet) · [官网](https://dnanet.readthedocs.io/en/latest/) · 组织维护
 
 **法医 DNA 图谱深度学习分析工具包：解析 EPG 并调用等位基因**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | EUPL-1.2 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "NetherlandsForensicInstitute/DNANet 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 12 --> 15
     line [14, 13, 13]
 ```
 
-2026-11-30 14 → 2026-12-29 13（-1）
+2026-12-01 14 → 2026-12-31 13（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # DiffSharp/DiffSharp
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 617 · F# · BSD-2-Clause · 推送 2026-10-13 · [GitHub](https://github.com/DiffSharp/DiffSharp) · [官网](http://diffsharp.github.io) · 组织维护
 
 **.NET/F# 可微分张量库：支持机器学习与优化中的自动微分**
 
@@ -11,7 +11,7 @@ DiffSharp 是一个支持可微分编程的张量库，面向机器学习、概�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-2-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ DiffSharp 是一个支持可微分编程的张量库，面向机器学习、概�
 ```mermaid
 xychart-beta
     title "DiffSharp/DiffSharp 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-06", "2026-12-31"]
     y-axis "stars" 616 --> 618
     line [617, 617]
 ```
 
-2026-12-06 617 → 2026-12-29 617（+0）
+2026-12-06 617 → 2026-12-31 617（+0）
 
 
 ---

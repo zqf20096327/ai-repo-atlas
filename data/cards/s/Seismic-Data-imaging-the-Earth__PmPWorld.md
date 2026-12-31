@@ -1,6 +1,6 @@
 # Seismic-Data-imaging-the-Earth/PmPWorld
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · HTML · 推送 2026-03-05 · [GitHub](https://github.com/Seismic-Data-imaging-the-Earth/PmPWorld) · 组织维护
 
 **地震学 PmP 震相数据库与自动识别方法的资料站**
 
@@ -46,12 +46,12 @@ PmPWorld 是一个关于莫霍面反射波（PmP 震相）的资料与数据库�
 ```mermaid
 xychart-beta
     title "Seismic-Data-imaging-the-Earth/PmPWorld 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-09", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-09 10 → 2026-12-29 10（+0）
+2026-12-09 10 → 2026-12-31 10（+0）
 
 
 ---

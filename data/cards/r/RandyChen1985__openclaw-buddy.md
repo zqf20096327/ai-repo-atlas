@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "RandyChen1985/openclaw-buddy 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "RandyChen1985/openclaw-buddy 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 68 --> 71
-    line [70, 69]
+    line [70, 69, 69]
 ```
 
-2026-12-01 70 → 2026-12-30 69（-1）
+2026-12-02 70 → 2026-12-31 69（-1）
 
 
 ---

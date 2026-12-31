@@ -1,6 +1,6 @@
 # rmpaolillo/DbCraft
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/rmpaolillo/DbCraft) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/rmpaolillo/DbCraft) · 个人维护
 
 **面向开发者的 Rust 原生多数据库桌面客户端，内置 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rmpaolillo/DbCraft 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-04", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-04 3 → 2026-12-30 3（+0）
+2026-12-04 3 → 2026-12-31 4（+1）
 
 
 ---

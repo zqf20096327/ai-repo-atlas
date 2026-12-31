@@ -1,6 +1,6 @@
 # muxi-ai/muxi
 
-⭐ 176 · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/muxi-ai/muxi) · [官网](https://muxi.org/docs) · 个人维护
+⭐ 176 · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/muxi-ai/muxi) · [官网](https://muxi.org/docs) · 个人维护
 
 **自托管 AI 应用服务器：以声明式 Formation 部署与运行 agent 系统**
 
@@ -46,12 +46,12 @@ MUXI 是一个开源、可自托管的 AI 应用服务器，将 agent 作为原�
 ```mermaid
 xychart-beta
     title "muxi-ai/muxi 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-18", "2026-12-20", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-18", "2026-12-20", "2026-12-31"]
     y-axis "stars" 174 --> 178
     line [175, 176, 177, 176, 176]
 ```
 
-2026-12-01 175 → 2026-12-30 176（+1）
+2026-12-02 175 → 2026-12-31 176（+1）
 
 
 ---

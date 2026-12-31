@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HiLS-Attention
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 155 · Python · 推送 2026-12-04 · [GitHub](https://github.com/Tencent-Hunyuan/HiLS-Attention) · 组织维护 · 中文 README
 
 **面向长上下文建模的分层稀疏注意力官方论文代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/HiLS-Attention 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 154 --> 156
     line [155, 155]
 ```
 
-2026-11-30 155 → 2026-12-29 155（+0）
+2026-12-01 155 → 2026-12-31 155（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Sampreet/python-for-physicists
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Jupyter Notebook · 推送 2026-07-11 · [GitHub](https://github.com/Sampreet/python-for-physicists) · 个人维护
 
 **面向物理学研究者的 Python 编程教程系列**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sampreet/python-for-physicists 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

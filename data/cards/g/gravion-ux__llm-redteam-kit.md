@@ -1,6 +1,6 @@
 # gravion-ux/llm-redteam-kit
 
-⭐ 4 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/gravion-ux/llm-redteam-kit) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/gravion-ux/llm-redteam-kit) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
 
 **面向开发者的 LLM 红队评测工具：注入/越狱探针与 CI 回归门禁**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gravion-ux/llm-redteam-kit 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-23", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-23", "2026-12-31"]
     y-axis "stars" 3 --> 6
-    line [4, 5, 4, 4]
+    line [4, 5, 4, 5]
 ```
 
-2026-12-01 4 → 2026-12-30 4（+0）
+2026-12-02 4 → 2026-12-31 5（+1）
 
 
 ---

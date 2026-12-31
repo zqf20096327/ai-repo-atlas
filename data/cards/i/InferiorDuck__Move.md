@@ -1,6 +1,6 @@
 # InferiorDuck/Move
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/InferiorDuck/Move) · 组织维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/InferiorDuck/Move) · 组织维护 · 中文 README
 
 **给多账号运营者的 AI 操控指纹浏览器**
 
@@ -40,6 +40,18 @@
 > L29: - **独立进程与数据目录**：每个环境独立进程、独立缓存与账号数据，互不串号；系统环境与指纹特征全链路自洽。
 > L36: - **环境 → 空间双层工作台**：AI 在专属任务空间后台干活，不抢你的鼠标和标签页；内置页面结构快照、拟人鼠标轨迹与自然打字节奏。
 > L81: **2. 一键安装 Agent Skill**（自动适配 Claude / Cursor / Codex / Antigravity）：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "InferiorDuck/Move 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
 
 
 ---

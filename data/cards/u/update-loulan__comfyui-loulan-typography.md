@@ -41,6 +41,18 @@ ComfyUI 的自定义节点扩展，包含 8 个可离线运行的节点与 12 �
 > L40: 1. 将安装包解压到 `ComfyUI/custom_nodes/`，或在 ComfyUI Manager 中搜索 `loulan-artistic-words`，核对发布者 `@update-loulan` 和版本后安装。示例 
 > L154: - 使用 ComfyUI V3 节点接口。在 Windows、ComfyUI 0.50.0、前端 1.62.3 环境中，12 个示例均已在空输入目录下加载并运行通过。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "update-loulan/comfyui-loulan-typography 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0be3e66beaa7` · [字段定义](../../DATASET.md)*

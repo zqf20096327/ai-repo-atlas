@@ -1,6 +1,6 @@
 # Ryan-Ray-Martin/rl-trader
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 30 · Python · 推送 2026-08-23 · [GitHub](https://github.com/Ryan-Ray-Martin/rl-trader) · [官网](https://ryanraymartin.medium.com/deep-reinforcement-learning-for-stock-trading-with-kafka-and-rllib-d738b9634675) · 个人维护
 
 **2021 年案例研究：Kafka+Ray/RLlib 分布式强化学习训练与部署**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ryan-Ray-Martin/rl-trader 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

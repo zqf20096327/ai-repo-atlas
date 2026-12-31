@@ -1,6 +1,6 @@
 # israriqbal/agent-ecologies
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 123 · HTML · 推送 2026-12-30 · [GitHub](https://github.com/israriqbal/agent-ecologies) · 个人维护
 
 **多智能体操作系统：让 LLM 驱动的 NPC 自主生活在像素世界中**
 
@@ -46,12 +46,12 @@ Agent-Worlds 是一个基于 FastAPI 与 Model Context Protocol (MCP) 的多智�
 ```mermaid
 xychart-beta
     title "israriqbal/agent-ecologies 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 121 --> 124
     line [122, 123, 123]
 ```
 
-2026-11-30 122 → 2026-12-29 123（+1）
+2026-12-01 122 → 2026-12-31 123（+1）
 
 
 ---

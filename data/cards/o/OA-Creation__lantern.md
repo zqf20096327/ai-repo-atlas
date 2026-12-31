@@ -1,6 +1,6 @@
 # OA-Creation/lantern
 
-⭐ 14 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/OA-Creation/lantern) · [官网](https://www.bilibili.com/video/BV1Rf2wzYESh/) · 组织维护 · 中文 README
+⭐ 15 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/OA-Creation/lantern) · [官网](https://www.bilibili.com/video/BV1Rf2wzYESh/) · 组织维护 · 中文 README
 
 **面向中文读者的英语原著 AI 阅读器，查词翻译讲解**
 
@@ -47,12 +47,12 @@ Lantern 是给中文读者用的英语原著阅读器，支持 EPUB、PDF、TXT 
 ```mermaid
 xychart-beta
     title "OA-Creation/lantern 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-21", "2026-12-30"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-12-07", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-12-07 13 → 2026-12-30 14（+1）
+2026-12-07 13 → 2026-12-31 15（+2）
 
 
 ---

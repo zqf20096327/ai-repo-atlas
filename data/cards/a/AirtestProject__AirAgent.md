@@ -1,6 +1,6 @@
 # AirtestProject/AirAgent
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/AirtestProject/AirAgent) · 组织维护 · 中文 README
+⭐ 32 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/AirtestProject/AirAgent) · 组织维护 · 中文 README
 
 **多智能体协作平台：编排数字员工完成多步骤任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AirtestProject/AirAgent 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-26", "2026-12-27", "2026-12-30"]
+    title "AirtestProject/AirAgent 星数(近 6 点)"
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
     y-axis "stars" 14 --> 33
-    line [15, 16, 30, 31, 32]
+    line [15, 16, 30, 31, 32, 32]
 ```
 
-2026-12-19 15 → 2026-12-30 32（+17）
+2026-12-19 15 → 2026-12-31 32（+17）
 
 
 ---

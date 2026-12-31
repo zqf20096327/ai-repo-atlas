@@ -1,6 +1,6 @@
 # qdrant/webinar-crewai-qdrant-obsidian
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-08-07 · [GitHub](https://github.com/qdrant/webinar-crewai-qdrant-obsidian) · 组织维护
 
 **基于 CrewAI 的智能体：用 Obsidian 知识库自动起草 Gmail 回信**
 
@@ -11,7 +11,7 @@ Qdrant 团队网络研讨会配套代码，实现 agentic RAG 系统：文件系
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Qdrant 团队网络研讨会配套代码，实现 agentic RAG 系统：文件系
 ```mermaid
 xychart-beta
     title "qdrant/webinar-crewai-qdrant-obsidian 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 29（+0）
 
 
 ---

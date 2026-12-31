@@ -1,6 +1,6 @@
 # piyushagni5/langgraph-ai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 118 · Jupyter Notebook · MIT · 推送 2026-01-11 · [GitHub](https://github.com/piyushagni5/langgraph-ai) · [官网](https://medium.com/@piyushagni5) · 个人维护
 
 **LangGraph 实现与教程合集：Agentic RAG、MCP、工作流模式**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "piyushagni5/langgraph-ai 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-17", "2026-12-31"]
     y-axis "stars" 115 --> 119
     line [116, 117, 118, 118]
 ```
 
-2026-11-30 116 → 2026-12-29 118（+2）
+2026-12-01 116 → 2026-12-31 118（+2）
 
 
 ---

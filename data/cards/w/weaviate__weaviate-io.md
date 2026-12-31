@@ -1,6 +1,6 @@
 # weaviate/weaviate-io
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 89 · MDX · 推送 2026-12-22 · [GitHub](https://github.com/weaviate/weaviate-io) · [官网](https://weaviate.io) · 组织维护
 
 **Weaviate 向量数据库文档站的源码仓库（构建与贡献指南）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "weaviate/weaviate-io 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 88 --> 90
     line [89, 89]
 ```
 
-2026-11-30 89 → 2026-12-29 89（+0）
+2026-12-01 89 → 2026-12-31 89（+0）
 
 
 ---

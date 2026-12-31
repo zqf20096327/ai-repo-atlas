@@ -1,6 +1,6 @@
 # openklas/openklas
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · 推送 2026-06-27 · [GitHub](https://github.com/openklas/openklas) · [官网](https://openklas.com) · 组织维护
 
 **给光云大学学生的 KLAS 学习系统 MCP 服务，接入 AI 助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "openklas/openklas 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

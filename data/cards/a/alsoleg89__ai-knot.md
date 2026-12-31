@@ -42,6 +42,18 @@
 > L15: **No LLM on read or write · shared memory for teams of agents · one-line integration · Python · TypeScript · MCP · 
 > L41: |one memory product across stacks|Python, TypeScript, CLI, MCP, HTTP sidecar, Browser inspector, and framework adap
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alsoleg89/ai-knot 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c59def45607e` · [字段定义](../../DATASET.md)*

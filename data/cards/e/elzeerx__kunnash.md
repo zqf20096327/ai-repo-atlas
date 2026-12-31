@@ -1,6 +1,6 @@
 # elzeerx/kunnash
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-08-18 · [GitHub](https://github.com/elzeerx/kunnash) · [官网](https://kunnash.app) · 个人维护
 
 **macOS 个人 AI 工作台：在自选文件夹内运行自定义技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "elzeerx/kunnash 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

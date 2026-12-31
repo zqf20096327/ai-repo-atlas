@@ -1,6 +1,6 @@
 # microsoft/mcp-interactiveUI-samples
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 90 · HTML · MIT · 推送 2026-09-02 · [GitHub](https://github.com/microsoft/mcp-interactiveUI-samples) · 组织维护
 
 **面向 Microsoft 365 Copilot 的 MCP 交互式 UI 示例集合**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/mcp-interactiveUI-samples 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 85 --> 90
-    line [86, 87, 89, 89]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 85 --> 91
+    line [86, 87, 89, 90]
 ```
 
-2026-11-30 86 → 2026-12-29 89（+3）
+2026-12-01 86 → 2026-12-31 90（+4）
 
 
 ---

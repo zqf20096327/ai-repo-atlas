@@ -1,6 +1,6 @@
 # gaosh/ToMoE
 
-⭐ 44 · Python · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/gaosh/ToMoE) · 个人维护
+⭐ 45 · Python · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/gaosh/ToMoE) · 个人维护
 
 **科研代码：通过动态结构剪枝把稠密 LLaMA 转为 MoE 模型**
 
@@ -46,12 +46,12 @@ TMLR 论文 ToMoE 的官方实现，提供两条流水线：Pipeline A 训练超
 ```mermaid
 xychart-beta
     title "gaosh/ToMoE 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-24", "2026-12-31"]
     y-axis "stars" 43 --> 46
-    line [44, 45, 44, 44]
+    line [44, 45, 44, 45]
 ```
 
-2026-12-01 44 → 2026-12-30 44（+0）
+2026-12-02 44 → 2026-12-31 45（+1）
 
 
 ---

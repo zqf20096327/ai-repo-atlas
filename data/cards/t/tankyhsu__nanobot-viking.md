@@ -1,6 +1,6 @@
 # tankyhsu/nanobot-viking
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · 推送 2026-04-05 · [GitHub](https://github.com/tankyhsu/nanobot-viking) · 个人维护 · 中文 README
 
 **为 nanobot 接入 OpenViking 知识库的 RAG 集成服务**
 
@@ -46,12 +46,12 @@ nanobot 的 OpenViking 知识库集成插件：在用户消息送达 LLM 前检�
 ```mermaid
 xychart-beta
     title "tankyhsu/nanobot-viking 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

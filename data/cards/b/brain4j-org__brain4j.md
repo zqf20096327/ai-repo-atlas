@@ -1,6 +1,6 @@
 # brain4j-org/brain4j
 
-⭐ 126 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/brain4j-org/brain4j) · [官网](https://brain4j.org) · 组织维护
+⭐ 126 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/brain4j-org/brain4j) · [官网](https://brain4j.org) · 组织维护
 
 **Java 开发者的轻量级深度学习框架**
 
@@ -44,12 +44,12 @@ Brain4J 是面向 Java 的开源深度学习框架，要求 Java 22 及以上版
 ```mermaid
 xychart-beta
     title "brain4j-org/brain4j 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
     y-axis "stars" 124 --> 127
     line [125, 126, 126]
 ```
 
-2026-12-01 125 → 2026-12-30 126（+1）
+2026-12-02 125 → 2026-12-31 126（+1）
 
 
 ---

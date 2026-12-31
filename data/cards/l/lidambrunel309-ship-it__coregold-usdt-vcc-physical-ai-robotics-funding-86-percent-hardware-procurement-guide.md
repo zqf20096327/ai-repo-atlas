@@ -1,6 +1,6 @@
 # lidambrunel309-ship-it/coregold-usdt-vcc-physical-ai-robotics-funding-86-percent-hardware-procurement-guide
 
-⭐ 90 · 推送 2026-12-11 · [GitHub](https://github.com/lidambrunel309-ship-it/coregold-usdt-vcc-physical-ai-robotics-funding-86-percent-hardware-procurement-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 93 · 推送 2026-12-11 · [GitHub](https://github.com/lidambrunel309-ship-it/coregold-usdt-vcc-physical-ai-robotics-funding-86-percent-hardware-procurement-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向机器人/硬件团队的 CoreGold 虚拟卡跨境支付营销指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lidambrunel309-ship-it/coregold-usdt-vcc-physical-ai-robotics-funding-86-percent-hardware-procurement-guide 星数(近 10 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 2 --> 98
-    line [10, 17, 40, 43, 67, 70, 77, 82, 84, 90]
+    title "lidambrunel309-ship-it/coregold-usdt-vcc-physical-ai-robotics-funding-86-percent-hardware-procurement-guide 星数(近 11 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 101
+    line [10, 17, 40, 43, 67, 70, 77, 82, 84, 90, 93]
 ```
 
-2026-12-13 10 → 2026-12-30 90（+80）
+2026-12-13 10 → 2026-12-31 93（+83）
 
 
 ---

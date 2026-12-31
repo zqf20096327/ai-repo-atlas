@@ -1,6 +1,6 @@
 # DeekeScript/ad-voice
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 14 · 推送 2026-07-17 · [GitHub](https://github.com/DeekeScript/ad-voice) · [官网](https://aiutter.cn) · 组织维护 · 中文 README
 
 **面向私域销售的 AI 语音获客系统，覆盖微信/QQ/抖音/TikTok 等平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DeekeScript/ad-voice 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

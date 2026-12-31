@@ -1,6 +1,6 @@
 # DenOfEquity/forgeFlux_dualPrompt
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 39 · Python · 推送 2026-04-10 · [GitHub](https://github.com/DenOfEquity/forgeFlux_dualPrompt) · 个人维护
 
 **Forge2 WebUI 扩展：为 Flux/SD3/SDXL 增加多提示词与采样控制**
 
@@ -45,12 +45,12 @@ Stable Diffusion Forge2 WebUI 的功能扩展：通过 SPLIT 关键字为 Flux�
 ```mermaid
 xychart-beta
     title "DenOfEquity/forgeFlux_dualPrompt 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 39（+0）
 
 
 ---

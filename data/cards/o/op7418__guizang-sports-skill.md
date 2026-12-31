@@ -1,6 +1,6 @@
 # op7418/guizang-sports-skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 160 · JavaScript · AGPL-3.0 · 推送 2026-08-09 · [GitHub](https://github.com/op7418/guizang-sports-skill) · [官网](https://github.com/op7418/guizang-sports-skill) · 个人维护 · 中文 README
 
 **给 Claude Code/Codex 的运动轨迹分析技能：解析 FIT/KML 生成报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "op7418/guizang-sports-skill 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-12", "2026-12-29"]
-    y-axis "stars" 156 --> 160
-    line [157, 158, 159, 159]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-31"]
+    y-axis "stars" 156 --> 161
+    line [157, 158, 159, 160]
 ```
 
-2026-11-30 157 → 2026-12-29 159（+2）
+2026-12-01 157 → 2026-12-31 160（+3）
 
 
 ---

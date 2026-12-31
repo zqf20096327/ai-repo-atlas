@@ -1,6 +1,6 @@
 # ray-project/serve_config_examples
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · Python · 推送 2026-03-16 · [GitHub](https://github.com/ray-project/serve_config_examples) · 组织维护
 
 **Ray Serve 官方示例集合：KubeRay RayService 的工作目录**
 
@@ -44,12 +44,12 @@ ray-project 维护的 Ray Serve 示例代码集合，涵盖 StableDiffusion 文�
 ```mermaid
 xychart-beta
     title "ray-project/serve_config_examples 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

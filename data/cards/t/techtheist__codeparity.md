@@ -1,6 +1,6 @@
 # techtheist/codeparity
 
-⭐ 3 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/techtheist/codeparity) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/techtheist/codeparity) · 个人维护
 
 **检测文档、测试与代码不一致的仓库扫描工具**
 
@@ -45,12 +45,12 @@ Rust 编写的 CLI 工具，对仓库运行场景检查：比对文档默认值�
 ```mermaid
 xychart-beta
     title "techtheist/codeparity 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-30"]
+    x-axis ["2026-12-23", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-30 3（+0）
+2026-12-23 3 → 2026-12-31 3（+0）
 
 
 ---

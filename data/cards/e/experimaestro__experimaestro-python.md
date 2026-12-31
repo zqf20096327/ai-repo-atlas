@@ -1,6 +1,6 @@
 # experimaestro/experimaestro-python
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 36 · Python · LGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/experimaestro/experimaestro-python) · [官网](https://experimaestro-python.readthedocs.io/) · 组织维护
 
 **ML 实验管理器：类型化配置、依赖调度与缓存去重**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "experimaestro/experimaestro-python 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-29"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-12-14", "2026-12-31"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
 ```
 
-2026-12-14 35 → 2026-12-29 35（+0）
+2026-12-14 35 → 2026-12-31 36（+1）
 
 
 ---

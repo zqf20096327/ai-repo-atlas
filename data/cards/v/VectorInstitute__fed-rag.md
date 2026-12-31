@@ -1,6 +1,6 @@
 # VectorInstitute/fed-rag
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 149 · Python · Apache-2.0 · 推送 2026-06-22 · [GitHub](https://github.com/VectorInstitute/fed-rag) · [官网](https://vectorinstitute.github.io/fed-rag/) · 组织维护
 
 **面向研究者的 RAG 系统微调框架，支持集中式与联邦式架构**
 
@@ -11,7 +11,7 @@ FedRAG 是由 Vector Institute 维护的开源框架，用于在集中式或联�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ FedRAG 是由 Vector Institute 维护的开源框架，用于在集中式或联�
 ```mermaid
 xychart-beta
     title "VectorInstitute/fed-rag 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
     y-axis "stars" 148 --> 151
     line [150, 149, 149]
 ```
 
-2026-11-30 150 → 2026-12-29 149（-1）
+2026-12-01 150 → 2026-12-31 149（-1）
 
 
 ---

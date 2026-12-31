@@ -1,6 +1,6 @@
 # flagos-ai/FlagMega
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/flagos-ai/FlagMega) · [官网](https://flagos-ai.github.io/FlagMega/) · 组织维护 · 中文 README
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/flagos-ai/FlagMega) · [官网](https://flagos-ai.github.io/FlagMega/) · 组织维护 · 中文 README
 
 **面向 FlagTree 的分段式模型编译器，可停靠编辑续跑**
 
@@ -45,13 +45,13 @@ FlagMega 是面向 FlagTree 的分段模型编译器与运行时：将 safetenso
 
 ```mermaid
 xychart-beta
-    title "flagos-ai/FlagMega 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-14", "2026-12-26", "2026-12-28", "2026-12-30"]
+    title "flagos-ai/FlagMega 星数(近 6 点)"
+    x-axis ["2026-12-04", "2026-12-14", "2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 8
-    line [3, 4, 5, 6, 7]
+    line [3, 4, 5, 6, 7, 7]
 ```
 
-2026-12-04 3 → 2026-12-30 7（+4）
+2026-12-04 3 → 2026-12-31 7（+4）
 
 
 ---

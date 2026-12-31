@@ -1,6 +1,6 @@
 # waikato-datamining/adams-base
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 24 · Java · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/waikato-datamining/adams-base) · [官网](https://adams.cms.waikato.ac.nz/) · 组织维护
 
 **ADAMS 数据挖掘与机器学习系统的基础模块集**
 
@@ -11,7 +11,7 @@ Java 编写、Maven 构建的项目，提供 ADAMS（Advanced Data Mining and Ma
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Java 编写、Maven 构建的项目，提供 ADAMS（Advanced Data Mining and Ma
 ```mermaid
 xychart-beta
     title "waikato-datamining/adams-base 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

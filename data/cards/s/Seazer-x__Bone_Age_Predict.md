@@ -1,6 +1,6 @@
 # Seazer-x/Bone_Age_Predict
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Seazer-x/Bone_Age_Predict) · 个人维护 · 中文 README
 
 **从手部 X 光片估计骨龄的开源 YOLOv5 + RUS-CHN 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Seazer-x/Bone_Age_Predict 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-20", "2026-12-31"]
     y-axis "stars" 15 --> 18
     line [16, 17, 16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

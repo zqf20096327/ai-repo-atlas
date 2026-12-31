@@ -1,6 +1,6 @@
 # 78/xiaozhi-esp32
 
-⭐ 35,365 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/78/xiaozhi-esp32) · [官网](https://xiaozhi.me) · 组织维护 · 中文 README
+⭐ 35,439 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/78/xiaozhi-esp32) · [官网](https://xiaozhi.me) · 组织维护 · 中文 README
 
 **面向智能硬件的 ESP32 实时语音与多模态 AI 交互固件与协议实现**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "78/xiaozhi-esp32 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 35095 --> 35389
-    line [35119, 35195, 35365]
+    title "78/xiaozhi-esp32 星数(近 4 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 35087 --> 35471
+    line [35119, 35195, 35365, 35439]
 ```
 
-2026-12-27 35,119 → 2026-12-30 35,365（+246）
+2026-12-27 35,119 → 2026-12-31 35,439（+320）
 
 
 ---

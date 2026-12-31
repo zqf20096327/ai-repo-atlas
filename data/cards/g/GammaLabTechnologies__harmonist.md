@@ -1,6 +1,6 @@
 # GammaLabTechnologies/harmonist
 
-⭐ 2,090 · Python · MIT · 推送 2026-06-09 · [GitHub](https://github.com/GammaLabTechnologies/harmonist) · [官网](https://gammalab.ae) · 组织维护 · 中文 README
+⭐ 2,091 · Python · MIT · 推送 2026-06-09 · [GitHub](https://github.com/GammaLabTechnologies/harmonist) · [官网](https://gammalab.ae) · 组织维护 · 中文 README
 
 **面向 AI 编码助手的多 agent 编排框架，钩子强制执行协议**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "GammaLabTechnologies/harmonist 星数(近 11 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 2089 --> 2099
-    line [2098, 2096, 2095, 2094, 2093, 2094, 2093, 2092, 2091, 2090, 2090]
+    title "GammaLabTechnologies/harmonist 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 2089 --> 2097
+    line [2096, 2095, 2094, 2093, 2094, 2093, 2092, 2091, 2090, 2091]
 ```
 
-2026-12-01 2,098 → 2026-12-30 2,090（-8）
+2026-12-02 2,096 → 2026-12-31 2,091（-5）
 
 
 ---

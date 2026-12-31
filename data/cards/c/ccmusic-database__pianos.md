@@ -1,6 +1,6 @@
 # ccmusic-database/pianos
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 35 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ccmusic-database/pianos) · [官网](https://www.modelscope.cn/models/ccmusic-database/pianos/resolve/master/mat.jpg) · 组织维护 · 中文 README
 
 **钢琴录音音质分类模型：识别八个钢琴品牌/型号类别**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ccmusic-database/pianos 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-29"]
+    x-axis ["2026-10-18", "2026-12-31"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-10-18 35 → 2026-12-29 35（+0）
+2026-10-18 35 → 2026-12-31 35（+0）
 
 
 ---

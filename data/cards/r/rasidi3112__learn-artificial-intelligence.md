@@ -1,6 +1,6 @@
 # rasidi3112/learn-artificial-intelligence
 
-⭐ 38 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rasidi3112/learn-artificial-intelligence) · [官网](https://rasidi3112.github.io/learn-artificial-intelligence/) · 个人维护
+⭐ 39 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rasidi3112/learn-artificial-intelligence) · [官网](https://rasidi3112.github.io/learn-artificial-intelligence/) · 个人维护
 
 **面向初学者/学生/教师的免费开源 AI 课程静态网站**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rasidi3112/learn-artificial-intelligence 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-19", "2026-12-23", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 31 --> 39
-    line [32, 33, 35, 38, 38]
+    x-axis ["2026-12-02", "2026-12-19", "2026-12-23", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 31 --> 40
+    line [32, 33, 35, 38, 39]
 ```
 
-2026-12-01 32 → 2026-12-30 38（+6）
+2026-12-02 32 → 2026-12-31 39（+7）
 
 
 ---

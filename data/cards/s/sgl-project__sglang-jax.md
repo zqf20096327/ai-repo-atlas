@@ -1,6 +1,6 @@
 # sgl-project/sglang-jax
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 382 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/sgl-project/sglang-jax) · 组织维护
 
 **面向 TPU 的 JAX 大模型推理引擎，SGL 的 JAX 后端**
 
@@ -11,7 +11,7 @@ sgl-project 维护的 LLM 推理引擎，基于 JAX 并针对 Google TPU 优化�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ sgl-project 维护的 LLM 推理引擎，基于 JAX 并针对 Google TPU 优化�
 ```mermaid
 xychart-beta
     title "sgl-project/sglang-jax 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-13", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-13", "2026-12-20", "2026-12-31"]
     y-axis "stars" 380 --> 384
-    line [382, 381, 382, 383, 383]
+    line [382, 381, 382, 383, 382]
 ```
 
-2026-11-30 382 → 2026-12-29 383（+1）
+2026-12-01 382 → 2026-12-31 382（+0）
 
 
 ---

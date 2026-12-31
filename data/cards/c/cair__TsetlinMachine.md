@@ -1,6 +1,6 @@
 # cair/TsetlinMachine
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 510 · Cython · MIT · 推送 2026-02-10 · [GitHub](https://github.com/cair/TsetlinMachine) · [官网](https://arxiv.org/abs/1804.01508) · 组织维护
 
 **Tsetlin Machine 原始实现：用可解释命题公式做模式识别的机器学习代码与数据集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cair/TsetlinMachine 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 509 --> 511
     line [510, 510]
 ```
 
-2026-11-30 510 → 2026-12-29 510（+0）
+2026-12-01 510 → 2026-12-31 510（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # langchain-ai/lca-reliable-agents
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/langchain-ai/lca-reliable-agents) · 组织维护
 
 **LangSmith Professional 课程的配套代码教材（Python/TS）**
 
@@ -11,7 +11,7 @@ LangSmith Professional 课程的配套材料，包含 Python 与 TypeScript 两�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ LangSmith Professional 课程的配套材料，包含 Python 与 TypeScript 两�
 ```mermaid
 xychart-beta
     title "langchain-ai/lca-reliable-agents 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

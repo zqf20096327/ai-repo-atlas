@@ -1,6 +1,6 @@
 # labagent-dev/labagent
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/labagent-dev/labagent) · [官网](https://labagent.dev) · 组织维护
+⭐ 48 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/labagent-dev/labagent) · [官网](https://labagent.dev) · 组织维护
 
 **面向开发者的跨云 GPU 沙箱 CLI：一键租用与释放**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "labagent-dev/labagent 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 43 --> 48
-    line [44, 46, 47]
+    title "labagent-dev/labagent 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 43 --> 49
+    line [44, 46, 47, 48]
 ```
 
-2026-12-24 44 → 2026-12-30 47（+3）
+2026-12-24 44 → 2026-12-31 48（+4）
 
 
 ---

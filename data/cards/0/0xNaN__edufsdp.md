@@ -1,6 +1,6 @@
 # 0xNaN/edufsdp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Python · 推送 2026-01-26 · [GitHub](https://github.com/0xNaN/edufsdp) · 个人维护
 
 **面向教学的 FSDP 最小实现：展示分布式训练分片机制**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "0xNaN/edufsdp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

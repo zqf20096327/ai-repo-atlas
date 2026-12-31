@@ -1,6 +1,6 @@
 # model-architectures/GRAPE
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 122 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/model-architectures/GRAPE) · [官网](https://model-architectures.github.io/GRAPE/) · 组织维护
 
 **面向 LLM 研究者的群论位置编码框架与训练代码（ICLR 2026）**
 
@@ -11,7 +11,7 @@ ICLR 2026 论文 GRAPE 的配套代码库：以群作用统一乘性（RoPE）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |
@@ -46,12 +46,12 @@ ICLR 2026 论文 GRAPE 的配套代码库：以群作用统一乘性（RoPE）�
 ```mermaid
 xychart-beta
     title "model-architectures/GRAPE 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 121 --> 123
     line [122, 122]
 ```
 
-2026-11-30 122 → 2026-12-29 122（+0）
+2026-12-01 122 → 2026-12-31 122（+0）
 
 
 ---

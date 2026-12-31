@@ -1,6 +1,6 @@
 # anthropics/cryptography-research-demo
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 80 · C · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/anthropics/cryptography-research-demo) · 组织维护
 
 **伴随论文的密码分析研究代码（AES/HAWK/LEA 三组件）**
 
@@ -11,7 +11,7 @@ Anthropic 发布的密码分析研究产物，包含三个独立组件：AES、H
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ Anthropic 发布的密码分析研究产物，包含三个独立组件：AES、H
 ```mermaid
 xychart-beta
     title "anthropics/cryptography-research-demo 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-17", "2026-12-20", "2026-12-26", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-17", "2026-12-20", "2026-12-26", "2026-12-28", "2026-12-31"]
     y-axis "stars" 73 --> 81
     line [74, 75, 76, 77, 79, 80, 80]
 ```
 
-2026-11-30 74 → 2026-12-29 80（+6）
+2026-12-01 74 → 2026-12-31 80（+6）
 
 
 ---

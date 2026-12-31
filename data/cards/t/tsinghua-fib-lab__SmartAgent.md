@@ -1,6 +1,6 @@
 # tsinghua-fib-lab/SmartAgent
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 29 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/tsinghua-fib-lab/SmartAgent) · 组织维护 · 中文 README
 
 **论文配套代码：三阶段思维链训练具身个性化 agent**
 
@@ -11,7 +11,7 @@ AAAI 2026 论文 SmartAgent 的官方仓库，提出 Chain-of-User-Thought（COU
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ AAAI 2026 论文 SmartAgent 的官方仓库，提出 Chain-of-User-Thought（COU
 ```mermaid
 xychart-beta
     title "tsinghua-fib-lab/SmartAgent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 29（+0）
 
 
 ---

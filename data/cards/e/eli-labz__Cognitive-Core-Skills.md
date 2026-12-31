@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "eli-labz/Cognitive-Core-Skills 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "eli-labz/Cognitive-Core-Skills 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 129 --> 132
-    line [130, 131]
+    line [130, 131, 131]
 ```
 
-2026-12-01 130 → 2026-12-30 131（+1）
+2026-12-02 130 → 2026-12-31 131（+1）
 
 
 ---

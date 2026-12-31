@@ -1,6 +1,6 @@
 # IAAR-Shanghai/xVerify
 
-⭐ 153 · Jupyter Notebook · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/IAAR-Shanghai/xVerify) · [官网](https://arxiv.org/abs/2504.10481) · 组织维护 · 中文 README
+⭐ 152 · Jupyter Notebook · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/IAAR-Shanghai/xVerify) · [官网](https://arxiv.org/abs/2504.10481) · 组织维护 · 中文 README
 
 **判分模型工具：为推理模型评测提取并比对答案等价性**
 
@@ -45,12 +45,12 @@ xVerify 是从预训练大模型微调而来的答案判定工具，面向有唯
 ```mermaid
 xychart-beta
     title "IAAR-Shanghai/xVerify 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-24", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-24", "2026-12-27", "2026-12-31"]
     y-axis "stars" 150 --> 154
-    line [152, 151, 152, 153, 153]
+    line [152, 151, 152, 153, 152]
 ```
 
-2026-12-01 152 → 2026-12-30 153（+1）
+2026-12-02 152 → 2026-12-31 152（+0）
 
 
 ---

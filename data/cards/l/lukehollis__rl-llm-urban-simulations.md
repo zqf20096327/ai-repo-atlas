@@ -1,6 +1,6 @@
 # lukehollis/rl-llm-urban-simulations
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 49 · C# · 推送 2026-04-15 · [GitHub](https://github.com/lukehollis/rl-llm-urban-simulations) · 个人维护
 
 **RL+LLM 混合驱动的城市级游戏引擎多智能体仿真系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lukehollis/rl-llm-urban-simulations 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-31"]
     y-axis "stars" 46 --> 50
     line [47, 48, 49, 49]
 ```
 
-2026-11-30 47 → 2026-12-29 49（+2）
+2026-12-01 47 → 2026-12-31 49（+2）
 
 
 ---

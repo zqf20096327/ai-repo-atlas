@@ -1,6 +1,6 @@
 # ali-faraz-py/AetherQuant
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · JavaScript · 推送 2026-09-16 · [GitHub](https://github.com/ali-faraz-py/AetherQuant) · [官网](https://aether-quant-blush.vercel.app/) · 个人维护
 
 **基于 XGBoost 的加密货币趋势预测仪表盘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ali-faraz-py/AetherQuant 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

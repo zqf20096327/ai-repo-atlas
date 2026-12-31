@@ -1,6 +1,6 @@
 # DevanshSharmaT-T/AI-Skill-Manager
 
-⭐ 6 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/DevanshSharmaT-T/AI-Skill-Manager) · 个人维护
+⭐ 9 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/DevanshSharmaT-T/AI-Skill-Manager) · 个人维护
 
 **AI 编程 agent 技能的包管理 CLI：安装/共享/发布 SKILL.md**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DevanshSharmaT-T/AI-Skill-Manager 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6]
+    title "DevanshSharmaT-T/AI-Skill-Manager 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-25", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 10
+    line [4, 5, 6, 9]
 ```
 
-2026-12-18 4 → 2026-12-30 6（+2）
+2026-12-18 4 → 2026-12-31 9（+5）
 
 
 ---

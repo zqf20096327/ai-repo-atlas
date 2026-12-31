@@ -1,6 +1,6 @@
 # uw-syfi/TeleRAG
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-03-31 · [GitHub](https://github.com/uw-syfi/TeleRAG) · [官网](https://arxiv.org/abs/2502.20969) · 组织维护
 
 **面向研究者的 RAG 推理加速系统（lookahead 预取）**
 
@@ -11,7 +11,7 @@ MLSys'26 论文配套的推理系统仓库：核心机制 lookahead retrieval �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ MLSys'26 论文配套的推理系统仓库：核心机制 lookahead retrieval �
 ```mermaid
 xychart-beta
     title "uw-syfi/TeleRAG 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

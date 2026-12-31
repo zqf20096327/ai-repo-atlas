@@ -1,6 +1,6 @@
 # blazux/prism
 
-⭐ 13 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/blazux/prism) · 个人维护
+⭐ 13 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/blazux/prism) · 个人维护
 
 **自托管 AI 助手：用本地或云端模型操作应用、写码并自建界面**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "blazux/prism 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-01 13 → 2026-12-30 13（+0）
+2026-12-02 13 → 2026-12-31 13（+0）
 
 
 ---

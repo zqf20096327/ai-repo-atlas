@@ -1,6 +1,6 @@
 # dwmk/ai-smash
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · TypeScript · 推送 2026-10-20 · [GitHub](https://github.com/dwmk/ai-smash) · [官网](https://ai-smash.vercel.app) · 个人维护
 
 **浏览器内运行小型 LLM 的 3D 虚拟角色对话平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dwmk/ai-smash 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-31 13（+1）
 
 
 ---

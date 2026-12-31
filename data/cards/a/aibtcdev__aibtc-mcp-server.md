@@ -1,6 +1,6 @@
 # aibtcdev/aibtc-mcp-server
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · TypeScript · 推送 2026-12-30 · [GitHub](https://github.com/aibtcdev/aibtc-mcp-server) · 组织维护
 
 **为 AI agent 提供 Bitcoin/Stacks 钱包与 DeFi 操作的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aibtcdev/aibtc-mcp-server 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-31 13（+1）
 
 
 ---

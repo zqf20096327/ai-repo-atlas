@@ -1,6 +1,6 @@
 # StasPotapov/present
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · HTML · MIT · 推送 2026-11-09 · [GitHub](https://github.com/StasPotapov/present) · 个人维护
 
 **面向AI编码代理的HTML演示文稿生成流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "StasPotapov/present 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-25", "2026-12-31"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-11-30 16 → 2026-12-29 18（+2）
+2026-12-01 16 → 2026-12-31 18（+2）
 
 
 ---

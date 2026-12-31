@@ -1,6 +1,6 @@
 # Mobile-Sensing-and-UbiComp-Laboratory/NormWear
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 74 · Python · Apache-2.0 · 推送 2026-04-27 · [GitHub](https://github.com/Mobile-Sensing-and-UbiComp-Laboratory/NormWear) · 组织维护
 
 **面向可穿戴生理信号的基础模型，支持下游评估与零样本推理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mobile-Sensing-and-UbiComp-Laboratory/NormWear 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-26", "2026-12-31"]
     y-axis "stars" 71 --> 75
     line [72, 73, 74, 74]
 ```
 
-2026-11-30 72 → 2026-12-29 74（+2）
+2026-12-01 72 → 2026-12-31 74（+2）
 
 
 ---

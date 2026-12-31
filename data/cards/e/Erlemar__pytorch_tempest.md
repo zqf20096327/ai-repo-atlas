@@ -1,6 +1,6 @@
 # Erlemar/pytorch_tempest
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 225 · Python · MIT · 推送 2026-05-12 · [GitHub](https://github.com/Erlemar/pytorch_tempest) · [官网](https://pytorch-tempest.readthedocs.io/en/latest/) · 个人维护
 
 **个人 PyTorch-Lightning+Hydra 神经网络训练流水线模板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Erlemar/pytorch_tempest 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 223 --> 226
     line [224, 225, 225]
 ```
 
-2026-11-30 224 → 2026-12-29 225（+1）
+2026-12-01 224 → 2026-12-31 225（+1）
 
 
 ---

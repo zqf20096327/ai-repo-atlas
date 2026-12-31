@@ -1,6 +1,6 @@
 # vkeenan/ai-gateway
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 33 · Apex · MIT · 推送 2026-09-13 · [GitHub](https://github.com/vkeenan/ai-gateway) · [官网](https://salesforcedevops.net) · 个人维护
 
 **把 OpenAI API 接入 Salesforce 的提示工程网关**
 
@@ -11,7 +11,7 @@ Salesforce 平台上的开源方案：通过自定义对象 Prompt__c 存储参�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Salesforce 平台上的开源方案：通过自定义对象 Prompt__c 存储参�
 ```mermaid
 xychart-beta
     title "vkeenan/ai-gateway 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-30 33 → 2026-12-29 33（+0）
+2026-12-01 33 → 2026-12-31 33（+0）
 
 
 ---

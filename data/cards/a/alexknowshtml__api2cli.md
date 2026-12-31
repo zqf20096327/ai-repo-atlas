@@ -1,6 +1,6 @@
 # alexknowshtml/api2cli
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 457 · MIT · 推送 2026-02-20 · [GitHub](https://github.com/alexknowshtml/api2cli) · 个人维护
 
 **Claude Code 技能：把任意 API 文档生成为双模式 CLI 与技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alexknowshtml/api2cli 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 455 --> 458
     line [456, 457, 457]
 ```
 
-2026-11-30 456 → 2026-12-29 457（+1）
+2026-12-01 456 → 2026-12-31 457（+1）
 
 
 ---

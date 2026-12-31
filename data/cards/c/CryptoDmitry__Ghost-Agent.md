@@ -1,6 +1,6 @@
 # CryptoDmitry/Ghost-Agent
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 738 · Shell · MIT · 推送 2026-08-25 · [GitHub](https://github.com/CryptoDmitry/Ghost-Agent) · 组织维护 · 中文 README
 
 **Solana 链上的 MCP Agent 工具执行引擎，支持 CLI/API/Telegram**
 
@@ -11,7 +11,7 @@ Coreon-MCP-Execution-Engine 为结构化 ToolCall 链提供统一运行时：Pla
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Coreon-MCP-Execution-Engine 为结构化 ToolCall 链提供统一运行时：Pla
 ```mermaid
 xychart-beta
     title "CryptoDmitry/Ghost-Agent 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-25", "2026-12-31"]
     y-axis "stars" 737 --> 740
     line [739, 738, 739, 738, 738]
 ```
 
-2026-11-30 739 → 2026-12-29 738（-1）
+2026-12-01 739 → 2026-12-31 738（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # notolog/notolog
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/notolog/notolog) · [官网](https://notolog.app) · 个人维护
 
 **面向写作者的本地优先 Markdown 编辑器，带 AI 助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "notolog/notolog 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-28", "2026-12-31"]
     y-axis "stars" 30 --> 34
     line [31, 32, 33, 33]
 ```
 
-2026-11-30 31 → 2026-12-29 33（+2）
+2026-12-01 31 → 2026-12-31 33（+2）
 
 
 ---

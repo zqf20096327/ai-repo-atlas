@@ -1,6 +1,6 @@
 # tensorflow/recommenders-addons
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 635 · Cuda · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/tensorflow/recommenders-addons) · 组织维护
 
 **为 TensorFlow 引入动态嵌入技术的推荐系统扩展库**
 
@@ -11,7 +11,7 @@ TensorFlow Recommenders Addons（TFRA）由 SIG Recommenders 维护，在 Tensor
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ TensorFlow Recommenders Addons（TFRA）由 SIG Recommenders 维护，在 Tensor
 ```mermaid
 xychart-beta
     title "tensorflow/recommenders-addons 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 634 --> 636
     line [635, 635]
 ```
 
-2026-11-30 635 → 2026-12-29 635（+0）
+2026-12-01 635 → 2026-12-31 635（+0）
 
 
 ---

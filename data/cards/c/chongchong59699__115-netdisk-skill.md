@@ -1,6 +1,6 @@
 # chongchong59699/115-netdisk-skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 33 · Python · 推送 2026-12-17 · [GitHub](https://github.com/chongchong59699/115-netdisk-skill) · 个人维护 · 中文 README
 
 **给 Codex/OpenClaw 等 AI agent 的 115 网盘操作 skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chongchong59699/115-netdisk-skill 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-25", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-09", "2026-12-25", "2026-12-28", "2026-12-31"]
     y-axis "stars" 30 --> 34
     line [31, 32, 33, 33]
 ```
 
-2026-12-09 31 → 2026-12-29 33（+2）
+2026-12-09 31 → 2026-12-31 33（+2）
 
 
 ---

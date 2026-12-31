@@ -41,6 +41,18 @@
 > L121: 1. **`src/transport/`** — Serialized CDP WebSocket client (`9444`) and binary FireTuner TCP client (`4318`) with a
 > L124: 4. **`src/mcp/`** — `McpServer` tool registration, Zod schemas, atomic JSONL turn diary, and stdio transport (all 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AmanThuL/civ7-mcp 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `361799459bea` · [字段定义](../../DATASET.md)*

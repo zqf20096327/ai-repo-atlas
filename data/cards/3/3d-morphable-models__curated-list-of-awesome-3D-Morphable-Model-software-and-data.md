@@ -1,6 +1,6 @@
 # 3d-morphable-models/curated-list-of-awesome-3D-Morphable-Model-software-and-data
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 980 · 推送 2026-12-23 · [GitHub](https://github.com/3d-morphable-models/curated-list-of-awesome-3D-Morphable-Model-software-and-data) · 组织维护
 
 **为3D形变模型研究者收集模型、数据与算法的清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "3d-morphable-models/curated-list-of-awesome-3D-Morphable-Model-software-and-data 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-31"]
     y-axis "stars" 979 --> 981
     line [980, 980]
 ```
 
-2026-12-21 980 → 2026-12-29 980（+0）
+2026-12-21 980 → 2026-12-31 980（+0）
 
 
 ---

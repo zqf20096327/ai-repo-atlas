@@ -1,6 +1,6 @@
 # victornoleto/telltop
 
-⭐ 11 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/victornoleto/telltop) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/victornoleto/telltop) · 个人维护
 
 **Linux 系统监视器：用平实语言解释程序是什么**
 
@@ -40,6 +40,18 @@
 > L3: A system monitor for Linux that says what your programs are, in plain language.
 > L58: - **Explained without AI.** It knows more than 450 common programs: what each one is, and what you lose by closing 
 > L59: - **Explained by AI, if you want.** For all the others, such as extensions and your own services. Works with Claude
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "victornoleto/telltop 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 10 --> 15
+    line [11, 14]
+```
+
+2026-12-30 11 → 2026-12-31 14（+3）
 
 
 ---

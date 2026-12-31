@@ -1,6 +1,6 @@
 # 3DCF-Labs/safepilot
 
-⭐ 178 · Rust · Apache-2.0 · 推送 2026-03-06 · [GitHub](https://github.com/3DCF-Labs/safepilot) · [官网](https://safepilot.dev/) · 组织维护
+⭐ 177 · Rust · Apache-2.0 · 推送 2026-03-06 · [GitHub](https://github.com/3DCF-Labs/safepilot) · [官网](https://safepilot.dev/) · 组织维护
 
 **自托管 Telegram AI 助手：把消息转为带审批检查点的自动化任务执行**
 
@@ -46,12 +46,12 @@ Rust 实现的自托管个人 AI 助手，通过 Telegram 界面交互。消息�
 ```mermaid
 xychart-beta
     title "3DCF-Labs/safepilot 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-26", "2026-12-31"]
     y-axis "stars" 175 --> 179
-    line [176, 177, 178, 178]
+    line [176, 177, 178, 177]
 ```
 
-2026-12-01 176 → 2026-12-30 178（+2）
+2026-12-02 176 → 2026-12-31 177（+1）
 
 
 ---

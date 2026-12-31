@@ -1,6 +1,6 @@
 # spaceman2408/CharacterVault
 
-⭐ 31 · TypeScript · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/spaceman2408/CharacterVault) · [官网](https://charactervault.app/) · 个人维护
+⭐ 31 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/spaceman2408/CharacterVault) · [官网](https://charactervault.app/) · 个人维护
 
 **浏览器端角色卡与Lorebook编辑器，可选AI辅助写作**
 
@@ -46,12 +46,12 @@ CharacterVault 是一个在浏览器中创建、编辑和管理角色扮演角�
 ```mermaid
 xychart-beta
     title "spaceman2408/CharacterVault 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-31"]
     y-axis "stars" 28 --> 32
     line [29, 30, 31, 31]
 ```
 
-2026-12-01 29 → 2026-12-30 31（+2）
+2026-12-02 29 → 2026-12-31 31（+2）
 
 
 ---

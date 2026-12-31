@@ -1,6 +1,6 @@
 # riptideslabs/tokenex
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 88 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/riptideslabs/tokenex) · [官网](https://riptideslabs.github.io/tokenex/) · 组织维护
 
 **Go 库：用工作负载身份令牌换取短期云凭证**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "riptideslabs/tokenex 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 88 --> 90
-    line [89, 89]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 87 --> 90
+    line [89, 88]
 ```
 
-2026-11-30 89 → 2026-12-29 89（+0）
+2026-12-01 89 → 2026-12-31 88（-1）
 
 
 ---

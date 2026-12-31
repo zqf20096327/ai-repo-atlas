@@ -1,6 +1,6 @@
 # qifan777/data-agent-tutorial
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 121 · Kotlin · 推送 2026-11-05 · [GitHub](https://github.com/qifan777/data-agent-tutorial) · [官网](https://www.jarcheng.top/data-agent/) · 个人维护 · 中文 README
 
 **Text2SQL 智能体构建实战教程：章节化拆解复现一个可运行项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qifan777/data-agent-tutorial 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 120 --> 122
     line [121, 121]
 ```
 
-2026-11-30 121 → 2026-12-29 121（+0）
+2026-12-01 121 → 2026-12-31 121（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # superfill-ai/superfill.ai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/superfill-ai/superfill.ai) · [官网](https://superfill.ai) · 个人维护
 
 **跨浏览器 AI 表单自动填充扩展：记忆信息一次，处处填充**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "superfill-ai/superfill.ai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

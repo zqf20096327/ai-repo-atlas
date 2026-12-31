@@ -1,6 +1,6 @@
 # k1ln/VibePlugin
 
-⭐ 13 · HTML · MIT · 推送 2026-12-29 · [GitHub](https://github.com/k1ln/VibePlugin) · [官网](https://k1ln.github.io/VibePlugin/) · 个人维护
+⭐ 13 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/k1ln/VibePlugin) · [官网](https://k1ln.github.io/VibePlugin/) · 个人维护
 
 **让音乐人用一句话提示词生成可用 VST3 插件的工具**
 
@@ -45,13 +45,13 @@ VibePlugin 提供两个 VST3 插件（效果器 FX 与合成器 Synth），本�
 
 ```mermaid
 xychart-beta
-    title "k1ln/VibePlugin 星数(近 4 点)"
-    x-axis ["2026-12-14", "2026-12-17", "2026-12-24", "2026-12-30"]
+    title "k1ln/VibePlugin 星数(近 5 点)"
+    x-axis ["2026-12-14", "2026-12-17", "2026-12-24", "2026-12-30", "2026-12-31"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13]
+    line [10, 11, 12, 13, 13]
 ```
 
-2026-12-14 10 → 2026-12-30 13（+3）
+2026-12-14 10 → 2026-12-31 13（+3）
 
 
 ---

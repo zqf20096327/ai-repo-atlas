@@ -1,6 +1,6 @@
 # milvus-io/milvus-sdk-rust
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 102 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/milvus-io/milvus-sdk-rust) · 组织维护
 
 **Milvus 向量数据库的官方 Rust 客户端 SDK**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "milvus-io/milvus-sdk-rust 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-16", "2026-12-31"]
     y-axis "stars" 99 --> 103
     line [100, 101, 102, 102]
 ```
 
-2026-11-30 100 → 2026-12-29 102（+2）
+2026-12-01 100 → 2026-12-31 102（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # MSKazemi/aobench
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/MSKazemi/aobench) · [官网](https://mskazemi.com/aobench/) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/MSKazemi/aobench) · [官网](https://mskazemi.com/aobench/) · 个人维护
 
 **给研究者评测 HPC 运维 AI agent 的基准框架**
 
@@ -47,12 +47,12 @@ Python 编写的 AI agent 评测框架，针对操作 HPC 系统的 agent：90 �
 ```mermaid
 xychart-beta
     title "MSKazemi/aobench 星数(近 3 点)"
-    x-axis ["2026-11-17", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-18", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-17 10 → 2026-12-30 11（+1）
+2026-11-18 10 → 2026-12-31 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # mzed/RapidLib
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · C++ · BSD-3-Clause · 推送 2026-10-29 · [GitHub](https://github.com/mzed/RapidLib) · [官网](https://mzed.github.io/RapidLib/) · 个人维护
 
 **轻量级交互式机器学习库：分类/回归/序列分类**
 
@@ -11,7 +11,7 @@ RapidLib 是一个面向交互式机器学习的轻量级库，当前提供三�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ RapidLib 是一个面向交互式机器学习的轻量级库，当前提供三�
 ```mermaid
 xychart-beta
     title "mzed/RapidLib 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-30 25 → 2026-12-29 26（+1）
+2026-12-01 25 → 2026-12-31 26（+1）
 
 
 ---

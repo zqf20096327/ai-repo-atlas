@@ -1,6 +1,6 @@
 # Diyago/ML-DL-scripts
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 178 · Jupyter Notebook · Apache-2.0 · 推送 2026-03-07 · [GitHub](https://github.com/Diyago/ML-DL-scripts) · 个人维护
 
 **机器学习与深度学习 Python 脚本合集（含 Kaggle 方案）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Diyago/ML-DL-scripts 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 177 --> 179
     line [178, 178]
 ```
 
-2026-11-30 178 → 2026-12-29 178（+0）
+2026-12-01 178 → 2026-12-31 178（+0）
 
 
 ---

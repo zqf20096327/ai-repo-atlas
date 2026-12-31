@@ -40,6 +40,18 @@
 > L4: Censr finds sensitive details in screenshots on your Mac. You choose what to hide before sharing.
 > L79: 1. **Find likely risks.** Apple Vision reads text and checks for faces and QR codes. Censr uses nearby labels and l
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Censrrr/Censr 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6012f5929c2a` · [字段定义](../../DATASET.md)*

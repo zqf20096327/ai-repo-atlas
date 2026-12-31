@@ -1,6 +1,6 @@
 # Lethe044/hermes-incident-commander
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 77 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Lethe044/hermes-incident-commander) · [官网](https://lethe044.github.io/hermes-incident-commander/) · 个人维护
 
 **Linux 主机/容器事故看门狗：检测故障并用 Claude 生成诊断与告警**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Lethe044/hermes-incident-commander 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-24", "2026-12-31"]
     y-axis "stars" 75 --> 78
     line [77, 76, 77, 77]
 ```
 
-2026-11-30 77 → 2026-12-29 77（+0）
+2026-12-01 77 → 2026-12-31 77（+0）
 
 
 ---

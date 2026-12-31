@@ -1,6 +1,6 @@
 # microsoft/multi-modal-rag-with-colpali
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/microsoft/multi-modal-rag-with-colpali) · 组织维护
 
 **面向企业的视觉文档 RAG 部署加速器（AKS + ColPali）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/multi-modal-rag-with-colpali 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 27（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # NLM-DIR/NSForest
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 71 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/NLM-DIR/NSForest) · 组织维护
 
 **从单细胞RNA测序数据中识别细胞类型最小标记基因组合的机器学习方法**
 
@@ -11,7 +11,7 @@ NS-Forest 是一个 Python 实现的算法工具，用于从单细胞/单核 RNA
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NS-Forest 是一个 Python 实现的算法工具，用于从单细胞/单核 RNA
 ```mermaid
 xychart-beta
     title "NLM-DIR/NSForest 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-11-30 71 → 2026-12-29 71（+0）
+2026-12-01 71 → 2026-12-31 71（+0）
 
 
 ---

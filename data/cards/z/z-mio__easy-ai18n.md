@@ -1,6 +1,6 @@
 # z-mio/easy-ai18n
 
-⭐ 30 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/z-mio/easy-ai18n) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/z-mio/easy-ai18n) · 个人维护 · 中文 README
 
 **Python3 国际化库：自动提取文案并用 LLM 翻译生成多语言**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "z-mio/easy-ai18n 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-12-01 30 → 2026-12-30 30（+0）
+2026-12-02 30 → 2026-12-31 31（+1）
 
 
 ---

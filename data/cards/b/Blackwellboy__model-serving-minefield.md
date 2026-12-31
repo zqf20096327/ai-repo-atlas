@@ -1,6 +1,6 @@
 # Blackwellboy/model-serving-minefield
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 184 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Blackwellboy/model-serving-minefield) · 组织维护
 
 **LLM 部署链路陷阱登记库：按症状定位产生错误测量的 serving bug**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Blackwellboy/model-serving-minefield 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-26", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-26", "2026-12-27", "2026-12-31"]
     y-axis "stars" 177 --> 185
     line [178, 179, 180, 182, 183, 184, 184]
 ```
 
-2026-11-30 178 → 2026-12-29 184（+6）
+2026-12-01 178 → 2026-12-31 184（+6）
 
 
 ---

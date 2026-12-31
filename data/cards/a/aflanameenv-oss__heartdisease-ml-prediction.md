@@ -1,6 +1,6 @@
 # aflanameenv-oss/heartdisease-ml-prediction
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Jupyter Notebook · 推送 2026-11-11 · [GitHub](https://github.com/aflanameenv-oss/heartdisease-ml-prediction) · 个人维护
 
 **临床心衰风险预测的监督分类机器学习流水线**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "aflanameenv-oss/heartdisease-ml-prediction 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

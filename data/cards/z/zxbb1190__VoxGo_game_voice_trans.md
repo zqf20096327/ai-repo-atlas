@@ -1,6 +1,6 @@
 # zxbb1190/VoxGo_game_voice_trans
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 33 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/zxbb1190/VoxGo_game_voice_trans) · [官网](https://voxgo.cn/) · 个人维护 · 中文 README
 
 **Windows 游戏实时语音翻译浮窗，本地 Whisper 识别**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zxbb1190/VoxGo_game_voice_trans 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-29"]
-    y-axis "stars" 28 --> 33
-    line [29, 30, 31, 32, 32]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-31"]
+    y-axis "stars" 28 --> 34
+    line [29, 30, 31, 32, 33]
 ```
 
-2026-11-30 29 → 2026-12-29 32（+3）
+2026-12-01 29 → 2026-12-31 33（+4）
 
 
 ---

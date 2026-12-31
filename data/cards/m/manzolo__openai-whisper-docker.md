@@ -1,6 +1,6 @@
 # manzolo/openai-whisper-docker
 
-⭐ 183 · Shell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/manzolo/openai-whisper-docker) · 个人维护
+⭐ 184 · Shell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/manzolo/openai-whisper-docker) · 个人维护
 
 **Docker 镜像封装 OpenAI Whisper，本地转写音频为文字**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "manzolo/openai-whisper-docker 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-22", "2026-12-26", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 178 --> 184
-    line [179, 180, 181, 182, 183, 183]
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-22", "2026-12-26", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 178 --> 185
+    line [179, 180, 181, 182, 183, 184]
 ```
 
-2026-12-01 179 → 2026-12-30 183（+4）
+2026-12-02 179 → 2026-12-31 184（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # tobs-code/a-mem-mcp-server
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-02-03 · [GitHub](https://github.com/tobs-code/a-mem-mcp-server) · 个人维护
 
 **面向 IDE 的 LLM Agent 记忆系统 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tobs-code/a-mem-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

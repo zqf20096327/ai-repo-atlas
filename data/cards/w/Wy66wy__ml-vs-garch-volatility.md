@@ -1,6 +1,6 @@
 # Wy66wy/ml-vs-garch-volatility
 
-⭐ 4 · Python · 推送 2026-12-15 · [GitHub](https://github.com/Wy66wy/ml-vs-garch-volatility) · 个人维护
+⭐ 6 · Python · 推送 2026-12-15 · [GitHub](https://github.com/Wy66wy/ml-vs-garch-volatility) · 个人维护
 
 **ML 与 GARCH 波动率预测的样本外对比研究（10 只 ETF）**
 
@@ -40,6 +40,18 @@
 > L3: A research-grade comparison of structured econometric volatility models (EWMA, GARCH, HAR) with machine-learning mod
 > L41: All results are out of sample. The full results, tables and figures are produced by the pipeline below but are not 
 > L48: - 14 automated tests, including tests that alter future data and confirm that no feature, machine-learning forecast
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Wy66wy/ml-vs-garch-volatility 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-30 4 → 2026-12-31 6（+2）
 
 
 ---

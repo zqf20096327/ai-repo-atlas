@@ -1,6 +1,6 @@
 # codecoradev/cora-code
 
-⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/codecoradev/cora-code) · [官网](https://codecora.dev) · 组织维护
+⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/codecoradev/cora-code) · [官网](https://codecora.dev) · 组织维护
 
 **开发者的终端 AI 代码审查 CLI：BYOK 接任意模型**
 
@@ -46,13 +46,13 @@ Cora 是以 CLI 为核心的 AI 代码审查与代码智能工具：调用本地
 
 ```mermaid
 xychart-beta
-    title "codecoradev/cora-code 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-21", "2026-12-30"]
+    title "codecoradev/cora-code 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-21", "2026-12-30", "2026-12-31"]
     y-axis "stars" 30 --> 34
-    line [31, 32, 33]
+    line [31, 32, 33, 33]
 ```
 
-2026-12-01 31 → 2026-12-30 33（+2）
+2026-12-02 31 → 2026-12-31 33（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # 00200200/Video-Waste-Dumping-Detection---IWDD
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 53 · Jupyter Notebook · 推送 2026-10-28 · [GitHub](https://github.com/00200200/Video-Waste-Dumping-Detection---IWDD) · 个人维护
 
 **针对 IWDD 竞赛的视频非法倾倒垃圾检测训练与推理代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "00200200/Video-Waste-Dumping-Detection---IWDD 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-30 53 → 2026-12-29 53（+0）
+2026-12-01 53 → 2026-12-31 53（+0）
 
 
 ---

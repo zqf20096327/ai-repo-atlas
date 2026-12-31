@@ -1,6 +1,6 @@
 # ollama/ollama-claude-code
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ollama/ollama-claude-code) · 组织维护
 
 **让 Claude Code 接入并使用 Ollama 模型的插件**
 
@@ -11,7 +11,7 @@ Ollama 官方发布的 Claude Code 插件，在终端与 Claude Desktop 中通�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Ollama 官方发布的 Claude Code 插件，在终端与 Claude Desktop 中通�
 ```mermaid
 xychart-beta
     title "ollama/ollama-claude-code 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 13 --> 18
+    line [14, 15, 16, 17]
 ```
 
-2026-12-21 14 → 2026-12-29 16（+2）
+2026-12-21 14 → 2026-12-31 17（+3）
 
 
 ---

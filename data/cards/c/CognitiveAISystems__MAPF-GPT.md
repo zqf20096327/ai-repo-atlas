@@ -1,6 +1,6 @@
 # CognitiveAISystems/MAPF-GPT
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 141 · C++ · MIT · 推送 2026-04-23 · [GitHub](https://github.com/CognitiveAISystems/MAPF-GPT) · 组织维护
 
 **多智能体路径规划（MAPF）的模仿学习 Transformer 模型**
 
@@ -11,7 +11,7 @@ AAAI-2025 论文官方实现：基于 Transformer 的深度学习模型，通过
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ AAAI-2025 论文官方实现：基于 Transformer 的深度学习模型，通过
 ```mermaid
 xychart-beta
     title "CognitiveAISystems/MAPF-GPT 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 140 --> 142
     line [141, 141]
 ```
 
-2026-11-30 141 → 2026-12-29 141（+0）
+2026-12-01 141 → 2026-12-31 141（+0）
 
 
 ---

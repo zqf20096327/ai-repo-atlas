@@ -1,6 +1,6 @@
 # KanishkNoir/cognikernel
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/KanishkNoir/cognikernel) · [官网](https://github.com/KanishkNoir/cognikernel/releases) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/KanishkNoir/cognikernel) · [官网](https://github.com/KanishkNoir/cognikernel/releases) · 个人维护
 
 **为 Claude Code/Codex 提供跨会话持久项目记忆的开发工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KanishkNoir/cognikernel 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-01 11 → 2026-12-30 11（+0）
+2026-12-02 11 → 2026-12-31 12（+1）
 
 
 ---

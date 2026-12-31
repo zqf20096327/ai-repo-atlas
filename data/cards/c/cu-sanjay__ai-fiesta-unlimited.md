@@ -1,6 +1,6 @@
 # cu-sanjay/ai-fiesta-unlimited
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 40 · JavaScript · 推送 2026-02-02 · [GitHub](https://github.com/cu-sanjay/ai-fiesta-unlimited) · [官网](https://aifiesta.ai/) · 个人维护
 
 **绕过 AI Fiesta.ai 免费用量限制的浏览器扩展**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "cu-sanjay/ai-fiesta-unlimited 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

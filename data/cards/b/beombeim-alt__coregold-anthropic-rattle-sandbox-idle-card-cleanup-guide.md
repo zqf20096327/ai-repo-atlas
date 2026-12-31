@@ -1,6 +1,6 @@
 # beombeim-alt/coregold-anthropic-rattle-sandbox-idle-card-cleanup-guide
 
-⭐ 23 · 推送 2026-12-23 · [GitHub](https://github.com/beombeim-alt/coregold-anthropic-rattle-sandbox-idle-card-cleanup-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 28 · 推送 2026-12-23 · [GitHub](https://github.com/beombeim-alt/coregold-anthropic-rattle-sandbox-idle-card-cleanup-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向开发者的 CoreGold 虚拟卡注册、充值与闲置卡清理操作指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "beombeim-alt/coregold-anthropic-rattle-sandbox-idle-card-cleanup-guide 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
-    y-axis "stars" 5 --> 24
-    line [6, 23]
+    title "beombeim-alt/coregold-anthropic-rattle-sandbox-idle-card-cleanup-guide 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 30
+    line [6, 23, 28]
 ```
 
-2026-12-27 6 → 2026-12-30 23（+17）
+2026-12-27 6 → 2026-12-31 28（+22）
 
 
 ---

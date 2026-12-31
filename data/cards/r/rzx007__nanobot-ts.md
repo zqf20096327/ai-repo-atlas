@@ -1,6 +1,6 @@
 # rzx007/nanobot-ts
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-03-24 · [GitHub](https://github.com/rzx007/nanobot-ts) · 个人维护 · 中文 README
 
 **超轻量个人 AI 助手框架的 TypeScript 实现（多渠道接入）**
 
@@ -11,7 +11,7 @@ nanobot 的 TypeScript 版本，约 5000 行代码，运行于 Bun 1.3+，以 mo
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ nanobot 的 TypeScript 版本，约 5000 行代码，运行于 Bun 1.3+，以 mo
 ```mermaid
 xychart-beta
     title "rzx007/nanobot-ts 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

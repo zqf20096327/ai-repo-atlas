@@ -1,6 +1,6 @@
 # duemig/Stanford-Project-Predicting-stock-prices-using-a-LSTM-Network
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 299 · Jupyter Notebook · 推送 2026-11-10 · [GitHub](https://github.com/duemig/Stanford-Project-Predicting-stock-prices-using-a-LSTM-Network) · 个人维护
 
 **斯坦福 CS230 课程项目：用 LSTM 预测 S&P 500 月度涨跌**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "duemig/Stanford-Project-Predicting-stock-prices-using-a-LSTM-Network 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 298 --> 301
     line [300, 299, 299]
 ```
 
-2026-11-30 300 → 2026-12-29 299（-1）
+2026-12-01 300 → 2026-12-31 299（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Emekaborisama/textgen
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 63 · Jupyter Notebook · 推送 2026-02-03 · [GitHub](https://github.com/Emekaborisama/textgen) · 个人维护
 
 **Python 文本生成库：用 LSTM 训练自定义文本生成模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Emekaborisama/textgen 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-30 63 → 2026-12-29 63（+0）
+2026-12-01 63 → 2026-12-31 63（+0）
 
 
 ---

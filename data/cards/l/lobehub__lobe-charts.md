@@ -1,6 +1,6 @@
 # lobehub/lobe-charts
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 126 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lobehub/lobe-charts) · [官网](https://charts.lobehub.com) · 组织维护
 
 **面向仪表盘与 AI 榜单的 React 图表组件库，基于 recharts**
 
@@ -11,7 +11,7 @@ LobeHub 团队维护的 React 图表库（@lobehub/charts），基于 recharts �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ LobeHub 团队维护的 React 图表库（@lobehub/charts），基于 recharts �
 ```mermaid
 xychart-beta
     title "lobehub/lobe-charts 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
-    y-axis "stars" 123 --> 126
-    line [124, 125, 125]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
+    y-axis "stars" 123 --> 127
+    line [124, 125, 126]
 ```
 
-2026-11-30 124 → 2026-12-29 125（+1）
+2026-12-01 124 → 2026-12-31 126（+2）
 
 
 ---

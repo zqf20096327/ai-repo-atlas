@@ -1,6 +1,6 @@
 # ArminMoghimi/Fine-tune-the-Segment-Anything-Model-SAM-
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 29 · Jupyter Notebook · 推送 2026-10-14 · [GitHub](https://github.com/ArminMoghimi/Fine-tune-the-Segment-Anything-Model-SAM-) · [官网](https://doi.org/10.1109/ACCESS.2024.3385425) · 个人维护
 
 **微调 SAM 进行河流水体分割的代码库，配套论文数据集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ArminMoghimi/Fine-tune-the-Segment-Anything-Model-SAM- 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 29（+0）
 
 
 ---

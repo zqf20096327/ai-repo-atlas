@@ -1,6 +1,6 @@
 # milvus-io/milvus-model
 
-⭐ 64 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/milvus-io/milvus-model) · [官网](https://milvus.io/docs/embeddings.md) · 组织维护
+⭐ 64 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/milvus-io/milvus-model) · [官网](https://milvus.io/docs/embeddings.md) · 组织维护
 
 **为 Milvus 向量库集成 embedding 与 reranker 模型的 Python 库**
 
@@ -44,12 +44,12 @@ milvus-model 是 Milvus 向量数据库生态的模型集成库，接入 OpenAI�
 ```mermaid
 xychart-beta
     title "milvus-io/milvus-model 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-25", "2026-12-31"]
     y-axis "stars" 61 --> 65
     line [62, 63, 64, 64]
 ```
 
-2026-12-01 62 → 2026-12-30 64（+2）
+2026-12-02 62 → 2026-12-31 64（+2）
 
 
 ---

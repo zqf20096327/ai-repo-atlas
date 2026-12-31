@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/DiagSafe
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 42 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Tencent-Hunyuan/DiagSafe) · [官网](https://tencent-hunyuan.github.io/DiagSafe/) · 组织维护 · 中文 README
 
 **面向 LLM 安全的细粒度诊断评测基准与评分工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/DiagSafe 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 38 --> 42
-    line [39, 40, 41, 41]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-17", "2026-12-31"]
+    y-axis "stars" 38 --> 43
+    line [39, 40, 41, 42]
 ```
 
-2026-11-30 39 → 2026-12-29 41（+2）
+2026-12-01 39 → 2026-12-31 42（+3）
 
 
 ---

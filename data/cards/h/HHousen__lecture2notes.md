@@ -1,6 +1,6 @@
 # HHousen/lecture2notes
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 71 · Jupyter Notebook · AGPL-3.0 · 推送 2026-07-02 · [GitHub](https://github.com/HHousen/lecture2notes) · [官网](https://lecture2notes.com/) · 个人维护
 
 **将课程讲座视频自动转换为格式化笔记的研究代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HHousen/lecture2notes 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 68 --> 71
-    line [69, 70, 70]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 68 --> 72
+    line [69, 70, 71]
 ```
 
-2026-11-30 69 → 2026-12-29 70（+1）
+2026-12-01 69 → 2026-12-31 71（+2）
 
 
 ---

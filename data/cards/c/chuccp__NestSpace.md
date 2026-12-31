@@ -1,6 +1,6 @@
 # chuccp/NestSpace
 
-⭐ 16 · Kotlin · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/chuccp/NestSpace) · [官网](https://chuccp.github.io/NestSpace/) · 个人维护 · 中文 README
+⭐ 18 · Kotlin · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/chuccp/NestSpace) · [官网](https://chuccp.github.io/NestSpace/) · 个人维护 · 中文 README
 
 **Android 应用级虚拟空间：多开隔离、AI 助手与 MCP 控制**
 
@@ -46,12 +46,12 @@ Android 上的应用级虚拟空间实验项目：可将第三方 APK 安装进�
 ```mermaid
 xychart-beta
     title "chuccp/NestSpace 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-14", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 10 --> 17
-    line [11, 12, 13, 15, 16, 16]
+    x-axis ["2026-12-02", "2026-12-14", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 10 --> 19
+    line [11, 12, 13, 15, 16, 18]
 ```
 
-2026-12-01 11 → 2026-12-30 16（+5）
+2026-12-02 11 → 2026-12-31 18（+7）
 
 
 ---

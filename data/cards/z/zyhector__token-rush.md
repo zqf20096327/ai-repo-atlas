@@ -1,6 +1,6 @@
 # zyhector/token-rush
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · Python · 推送 2026-09-12 · [GitHub](https://github.com/zyhector/token-rush) · 个人维护
 
 **单卡 RTX 5090 上运行 Qwen3.8-27B 的单流 LLM 推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zyhector/token-rush 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-30 25 → 2026-12-29 26（+1）
+2026-12-01 25 → 2026-12-31 26（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # AndreiiArhire/LightMIS
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 37 · Python · 推送 2026-09-30 · [GitHub](https://github.com/AndreiiArhire/LightMIS) · [官网](https://arxiv.org/pdf/2609.28327) · 组织维护
 
 **面向边缘设备的超轻量 2D 医学图像分割模型**
 
@@ -46,12 +46,12 @@ LightMIS 是一个用于 2D 二值医学图像分割的超轻量神经网络结�
 ```mermaid
 xychart-beta
     title "AndreiiArhire/LightMIS 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 33 --> 38
     line [34, 37, 37]
 ```
 
-2026-11-30 34 → 2026-12-29 37（+3）
+2026-12-01 34 → 2026-12-31 37（+3）
 
 
 ---

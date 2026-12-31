@@ -1,6 +1,6 @@
 # microsoft/azure-devops-skills
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 62 · MIT · 推送 2026-10-29 · [GitHub](https://github.com/microsoft/azure-devops-skills) · 组织维护
 
 **Azure DevOps AI 编码助手可复用技能示例集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/azure-devops-skills 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 57 --> 61
-    line [58, 59, 60, 60]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 57 --> 63
+    line [58, 59, 60, 62]
 ```
 
-2026-11-30 58 → 2026-12-29 60（+2）
+2026-12-01 58 → 2026-12-31 62（+4）
 
 
 ---

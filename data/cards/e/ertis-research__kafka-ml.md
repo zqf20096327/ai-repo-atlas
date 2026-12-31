@@ -1,6 +1,6 @@
 # ertis-research/kafka-ml
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 206 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/ertis-research/kafka-ml) · 组织维护
 
 **面向 ML 从业者的 Kafka 数据流驱动的 Kubernetes 模型训练推理流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ertis-research/kafka-ml 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-18", "2026-12-31"]
     y-axis "stars" 205 --> 208
     line [206, 207, 206, 206]
 ```
 
-2026-11-30 206 → 2026-12-29 206（+0）
+2026-12-01 206 → 2026-12-31 206（+0）
 
 
 ---

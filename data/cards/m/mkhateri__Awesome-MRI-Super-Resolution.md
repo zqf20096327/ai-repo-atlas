@@ -1,6 +1,6 @@
 # mkhateri/Awesome-MRI-Super-Resolution
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 41 · NOASSERTION · 推送 2026-04-27 · [GitHub](https://github.com/mkhateri/Awesome-MRI-Super-Resolution) · 组织维护
 
 **MRI 超分辨率研究资源清单：论文、代码、数据集、教程**
 
@@ -11,7 +11,7 @@ MRI 超分辨率深度学习综述（arXiv）的官方配套资源仓库，由 H
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ MRI 超分辨率深度学习综述（arXiv）的官方配套资源仓库，由 H
 ```mermaid
 xychart-beta
     title "mkhateri/Awesome-MRI-Super-Resolution 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ChinesePrince07/TI-84-GPT-HACK
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · C · GPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/ChinesePrince07/TI-84-GPT-HACK) · [官网](https://api.andypandy.org/gpt/ask?question=HI) · 个人维护
 
 **给 TI-84 图形计算器加 Wi-Fi 与 GPT 聊天的 ESP32 扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChinesePrince07/TI-84-GPT-HACK 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-26", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

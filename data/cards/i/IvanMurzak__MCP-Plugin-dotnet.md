@@ -1,6 +1,6 @@
 # IvanMurzak/MCP-Plugin-dotnet
 
-⭐ 23 · C# · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/IvanMurzak/MCP-Plugin-dotnet) · 个人维护
+⭐ 23 · C# · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/IvanMurzak/MCP-Plugin-dotnet) · 个人维护
 
 **让 .NET 应用把方法/数据暴露为 MCP 工具的插件与桥接服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "IvanMurzak/MCP-Plugin-dotnet 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-30"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23, 23]
+    title "IvanMurzak/MCP-Plugin-dotnet 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-31"]
+    y-axis "stars" 21 --> 24
+    line [22, 23, 23]
 ```
 
-2026-12-01 21 → 2026-12-30 23（+2）
+2026-12-02 22 → 2026-12-31 23（+1）
 
 
 ---

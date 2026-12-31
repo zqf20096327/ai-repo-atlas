@@ -1,6 +1,6 @@
 # amidrent/pi-persistent
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/amidrent/pi-persistent) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/amidrent/pi-persistent) · 个人维护
 
 **Pi 编码代理扩展：跨回合持续推理与会话级目标循环**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "amidrent/pi-persistent 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-21", "2026-12-27", "2026-12-31"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-21 3 → 2026-12-30 4（+1）
+2026-12-21 3 → 2026-12-31 4（+1）
 
 
 ---

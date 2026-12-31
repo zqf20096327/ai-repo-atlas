@@ -1,6 +1,6 @@
 # alibaba/LucaProt
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 237 · Python · Apache-2.0 · 推送 2026-01-29 · [GitHub](https://github.com/alibaba/LucaProt) · [官网](https://www.cell.com/cell/fulltext/S0092-8674(24)01085-7) · 组织维护 · 中文 README
 
 **蛋白质功能预测深度学习框架，应用于病毒 RdRP 识别**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alibaba/LucaProt 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 236 --> 238
     line [237, 237]
 ```
 
-2026-11-30 237 → 2026-12-29 237（+0）
+2026-12-01 237 → 2026-12-31 237（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # z-mahmud22/Dlib_Windows_Python3.x
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 370 · BSL-1.0 · 推送 2026-02-24 · [GitHub](https://github.com/z-mahmud22/Dlib_Windows_Python3.x) · [官网](http://dlib.net/) · 个人维护
 
 **Dlib 的 Windows x64 预编译 wheel 二进制分发仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSL-1.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "z-mahmud22/Dlib_Windows_Python3.x 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 369 --> 371
     line [370, 370]
 ```
 
-2026-11-30 370 → 2026-12-29 370（+0）
+2026-12-01 370 → 2026-12-31 370（+0）
 
 
 ---

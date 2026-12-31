@@ -1,6 +1,6 @@
 # L1agushka/alrosa-it
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · Python · 推送 2026-12-17 · [GitHub](https://github.com/L1agushka/alrosa-it) · [官网](https://synonixai.online/) · 组织维护
 
 **评估工作站在俄产软件迁移中就绪度的教学平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "L1agushka/alrosa-it 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-17", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-17 18 → 2026-12-29 18（+0）
+2026-12-17 18 → 2026-12-31 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # sumansamui/Small-footprint-keyword-spotting
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · C++ · 推送 2026-05-26 · [GitHub](https://github.com/sumansamui/Small-footprint-keyword-spotting) · 组织维护
 
 **TinyML 小足迹关键词检测综述论文的代码与补充材料库**
 
@@ -44,12 +44,12 @@ Neurocomputing (2026) 综述论文《Advances in Small-Footprint Keyword Spottin
 ```mermaid
 xychart-beta
     title "sumansamui/Small-footprint-keyword-spotting 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

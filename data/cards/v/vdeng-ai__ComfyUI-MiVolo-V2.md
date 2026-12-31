@@ -1,6 +1,6 @@
 # vdeng-ai/ComfyUI-MiVolo-V2
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 31 · Python · CC-BY-SA-4.0 · 推送 2026-09-17 · [GitHub](https://github.com/vdeng-ai/ComfyUI-MiVolo-V2) · 个人维护 · 中文 README
 
 **ComfyUI 节点：用 MiVolo V2 模型预测图像中人物的年龄与性别**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC-BY-SA-4.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vdeng-ai/ComfyUI-MiVolo-V2 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

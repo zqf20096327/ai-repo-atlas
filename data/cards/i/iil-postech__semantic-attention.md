@@ -1,6 +1,6 @@
 # iil-postech/semantic-attention
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 16 · Jupyter Notebook · 推送 2026-01-22 · [GitHub](https://github.com/iil-postech/semantic-attention) · [官网](https://doi.org/10.1109/JIOT.2024.3440313) · 组织维护
 
 **注意力感知语义通信协同推理的论文官方实现（IEEE IoTJ 2024）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iil-postech/semantic-attention 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

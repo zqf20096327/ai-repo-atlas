@@ -1,6 +1,6 @@
 # aigengame/aseprite-automation
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 36 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aigengame/aseprite-automation) · [官网](https://aigengame.xyz/aseprite-automation/) · 组织维护
 
 **让 AI agent 通过 CLI/Skill/MCP 操作 Aseprite 制作像素画**
 
@@ -11,7 +11,7 @@ SPA 是面向 AI agent 的 Aseprite 自动化工具，以 CLI、Agent Skill、MC
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ SPA 是面向 AI agent 的 Aseprite 自动化工具，以 CLI、Agent Skill、MC
 ```mermaid
 xychart-beta
     title "aigengame/aseprite-automation 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 27 --> 36
-    line [28, 29, 30, 32, 33, 35, 35]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 27 --> 37
+    line [28, 29, 30, 32, 33, 35, 36]
 ```
 
-2026-11-30 28 → 2026-12-29 35（+7）
+2026-12-01 28 → 2026-12-31 36（+8）
 
 
 ---

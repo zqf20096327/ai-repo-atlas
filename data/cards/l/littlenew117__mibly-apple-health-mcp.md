@@ -1,6 +1,6 @@
 # littlenew117/mibly-apple-health-mcp
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/littlenew117/mibly-apple-health-mcp) · [官网](https://mibly.app) · 个人维护 · 中文 README
 
 **把 Apple Health 数据接入 MCP 兼容 AI 代理的本地接收服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "littlenew117/mibly-apple-health-mcp 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-30 16 → 2026-12-29 17（+1）
+2026-12-01 16 → 2026-12-31 17（+1）
 
 
 ---

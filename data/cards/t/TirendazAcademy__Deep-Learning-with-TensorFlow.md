@@ -1,6 +1,6 @@
 # TirendazAcademy/Deep-Learning-with-TensorFlow
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 34 · Jupyter Notebook · 推送 2026-01-09 · [GitHub](https://github.com/TirendazAcademy/Deep-Learning-with-TensorFlow) · [官网](https://tirendazacademy.medium.com/) · 个人维护
 
 **面向学习者的 Keras/TensorFlow 深度学习教程仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "TirendazAcademy/Deep-Learning-with-TensorFlow 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-31 34（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # GabeSimanjuntak/benchmark-tbs-rf-detr-vs-yolo
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · 推送 2026-12-23 · [GitHub](https://github.com/GabeSimanjuntak/benchmark-tbs-rf-detr-vs-yolo) · 个人维护
 
 **油棕果成熟度检测跨域基准：对比 RF-DETR 与 YOLO**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GabeSimanjuntak/benchmark-tbs-rf-detr-vs-yolo 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-25", "2026-12-31"]
     y-axis "stars" 13 --> 17
     line [16, 15, 14, 14]
 ```
 
-2026-11-30 16 → 2026-12-29 14（-2）
+2026-12-01 16 → 2026-12-31 14（-2）
 
 
 ---

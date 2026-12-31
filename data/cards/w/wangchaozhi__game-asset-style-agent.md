@@ -1,6 +1,6 @@
 # wangchaozhi/game-asset-style-agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/wangchaozhi/game-asset-style-agent) · 个人维护 · 中文 README
 
 **面向游戏开发者的风格一致素材生成 Web 应用：Claude 审核批量出图**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wangchaozhi/game-asset-style-agent 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-11-15", "2026-12-18", "2026-12-31"]
     y-axis "stars" 6 --> 11
     line [7, 10, 10]
 ```
 
-2026-11-14 7 → 2026-12-29 10（+3）
+2026-11-15 7 → 2026-12-31 10（+3）
 
 
 ---

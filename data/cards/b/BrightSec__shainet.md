@@ -1,6 +1,6 @@
 # BrightSec/shainet
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 198 · Crystal · MIT · 推送 2026-12-26 · [GitHub](https://github.com/BrightSec/shainet) · 组织维护
 
 **纯 Crystal 编写的通用神经网络库，支持训练与 LLM 推理**
 
@@ -11,7 +11,7 @@ SHAInet 是用纯 Crystal 编写的神经网络库，最初为生物启发式神
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ SHAInet 是用纯 Crystal 编写的神经网络库，最初为生物启发式神
 ```mermaid
 xychart-beta
     title "BrightSec/shainet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 197 --> 199
     line [198, 198]
 ```
 
-2026-11-30 198 → 2026-12-29 198（+0）
+2026-12-01 198 → 2026-12-31 198（+0）
 
 
 ---

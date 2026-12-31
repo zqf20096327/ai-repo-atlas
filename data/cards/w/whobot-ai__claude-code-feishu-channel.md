@@ -1,6 +1,6 @@
 # whobot-ai/claude-code-feishu-channel
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 26 · TypeScript · 推送 2026-03-22 · [GitHub](https://github.com/whobot-ai/claude-code-feishu-channel) · 组织维护 · 中文 README
 
 **连接飞书与 Claude Code 的 Channel 插件：飞书消息直达本地会话**
 
@@ -45,12 +45,12 @@ Claude Code 的社区飞书（Feishu/Lark）Channel 插件，以本地 MCP 服�
 ```mermaid
 xychart-beta
     title "whobot-ai/claude-code-feishu-channel 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
     y-axis "stars" 25 --> 28
     line [27, 26, 26]
 ```
 
-2026-11-30 27 → 2026-12-29 26（-1）
+2026-12-01 27 → 2026-12-31 26（-1）
 
 
 ---

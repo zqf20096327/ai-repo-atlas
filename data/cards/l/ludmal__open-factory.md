@@ -1,6 +1,6 @@
 # ludmal/open-factory
 
-⭐ 3 · MIT · 推送 2026-11-16 · [GitHub](https://github.com/ludmal/open-factory) · 个人维护
+⭐ 4 · MIT · 推送 2026-11-16 · [GitHub](https://github.com/ludmal/open-factory) · 个人维护
 
 **为 AI 编码工具提供的工单到合并的自动化流水线技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ludmal/open-factory 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-26", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-26 3 → 2026-12-30 3（+0）
+2026-12-26 3 → 2026-12-31 4（+1）
 
 
 ---

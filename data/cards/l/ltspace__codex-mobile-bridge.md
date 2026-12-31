@@ -1,6 +1,6 @@
 # ltspace/codex-mobile-bridge
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ltspace/codex-mobile-bridge) · 个人维护 · 中文 README
 
 **自托管移动端网页界面：手机访问本地 Codex 会话**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ltspace/codex-mobile-bridge 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-10-18", "2026-12-28", "2026-12-31"]
     y-axis "stars" 2 --> 12
     line [3, 11, 11]
 ```
 
-2026-10-18 3 → 2026-12-29 11（+8）
+2026-10-18 3 → 2026-12-31 11（+8）
 
 
 ---

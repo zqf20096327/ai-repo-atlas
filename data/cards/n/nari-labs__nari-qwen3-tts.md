@@ -1,6 +1,6 @@
 # nari-labs/nari-qwen3-tts
 
-⭐ 201 · Python · Apache-2.0 · 推送 2026-08-19 · [GitHub](https://github.com/nari-labs/nari-qwen3-tts) · [官网](https://nari-labs.com/) · 组织维护
+⭐ 202 · Python · Apache-2.0 · 推送 2026-08-19 · [GitHub](https://github.com/nari-labs/nari-qwen3-tts) · [官网](https://nari-labs.com/) · 组织维护
 
 **单卡 H100 上高性能服务 Qwen3-TTS 的流式推理引擎**
 
@@ -46,12 +46,12 @@ Nari Labs 开发的 Qwen3-TTS 1.7B CustomVoice 单 GPU 服务实现：通过 HTT
 ```mermaid
 xychart-beta
     title "nari-labs/nari-qwen3-tts 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-15", "2026-12-20", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 196 --> 202
-    line [197, 198, 199, 200, 201, 201]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-15", "2026-12-20", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 196 --> 203
+    line [197, 198, 199, 200, 201, 202]
 ```
 
-2026-12-01 197 → 2026-12-30 201（+4）
+2026-12-02 197 → 2026-12-31 202（+5）
 
 
 ---

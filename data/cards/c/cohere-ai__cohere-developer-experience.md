@@ -1,6 +1,6 @@
 # cohere-ai/cohere-developer-experience
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 128 · Jupyter Notebook · 推送 2026-12-23 · [GitHub](https://github.com/cohere-ai/cohere-developer-experience) · 组织维护
 
 **Cohere 官方开发者体验仓库：文档、代码片段与 OpenAPI 规范**
 
@@ -45,12 +45,12 @@ Cohere 公司维护的一站式开发者资源仓库：存放 docs.cohere.com �
 ```mermaid
 xychart-beta
     title "cohere-ai/cohere-developer-experience 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-31"]
     y-axis "stars" 123 --> 129
     line [124, 125, 126, 127, 128, 128]
 ```
 
-2026-11-30 124 → 2026-12-29 128（+4）
+2026-12-01 124 → 2026-12-31 128（+4）
 
 
 ---

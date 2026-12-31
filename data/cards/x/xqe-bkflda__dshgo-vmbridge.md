@@ -1,6 +1,6 @@
 # xqe-bkflda/dshgo-vmbridge
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xqe-bkflda/dshgo-vmbridge) · [官网](https://github.com/xqe-bkflda/dshgo-vmbridge#readme) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/xqe-bkflda/dshgo-vmbridge) · [官网](https://github.com/xqe-bkflda/dshgo-vmbridge#readme) · 个人维护 · 中文 README
 
 **DSH Go 插件：让 AI 通过 adb 操控 AndVM 里的 Android 虚拟机**
 
@@ -47,12 +47,12 @@ dshgo-vmbridge 是 DSH Go 的手机端本地插件，运行在 DSH 的 proot Ubu
 ```mermaid
 xychart-beta
     title "xqe-bkflda/dshgo-vmbridge 星数(近 14 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
     y-axis "stars" 2 --> 19
     line [3, 4, 5, 6, 8, 10, 11, 12, 13, 15, 16, 17, 18, 18]
 ```
 
-2026-12-03 3 → 2026-12-30 18（+15）
+2026-12-03 3 → 2026-12-31 18（+15）
 
 
 ---

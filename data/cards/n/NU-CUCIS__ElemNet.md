@@ -1,6 +1,6 @@
 # NU-CUCIS/ElemNet
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 104 · Jupyter Notebook · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/NU-CUCIS/ElemNet) · 组织维护
 
 **仅凭元素组成预测材料性质的深度神经网络模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NU-CUCIS/ElemNet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-11-30 104 → 2026-12-29 104（+0）
+2026-12-01 104 → 2026-12-31 104（+0）
 
 
 ---

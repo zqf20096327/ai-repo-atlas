@@ -1,6 +1,6 @@
 # crftwr/xefm
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/crftwr/xefm) · [官网](https://crftwr.github.io/xefm/) · 个人维护
 
 **键盘驱动的双栏文件管理器，内置 AI agent 会话**
 
@@ -11,7 +11,7 @@ XeFM 是一个键盘驱动的双栏文件管理器，以桌面应用（Windows�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ XeFM 是一个键盘驱动的双栏文件管理器，以桌面应用（Windows�
 ```mermaid
 xychart-beta
     title "crftwr/xefm 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-11-30 15 → 2026-12-29 17（+2）
+2026-12-01 15 → 2026-12-31 18（+3）
 
 
 ---

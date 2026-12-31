@@ -1,6 +1,6 @@
 # lhfer/factory-switcher
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 25 · Swift · MIT · 推送 2026-11-20 · [GitHub](https://github.com/lhfer/factory-switcher) · 个人维护 · 中文 README
 
 **macOS 菜单栏应用：一键切换 Factory (Droid) 多账号并查看额度**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lhfer/factory-switcher 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-30 24 → 2026-12-29 25（+1）
+2026-12-01 24 → 2026-12-31 25（+1）
 
 
 ---

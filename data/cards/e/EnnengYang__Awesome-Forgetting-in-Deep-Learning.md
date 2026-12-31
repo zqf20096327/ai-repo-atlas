@@ -1,6 +1,6 @@
 # EnnengYang/Awesome-Forgetting-in-Deep-Learning
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 371 · 推送 2026-12-08 · [GitHub](https://github.com/EnnengYang/Awesome-Forgetting-in-Deep-Learning) · [官网](https://arxiv.org/abs/2307.09218) · 组织维护
 
 **深度学习遗忘现象论文综述清单（TPAMI 2024）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EnnengYang/Awesome-Forgetting-in-Deep-Learning 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-26", "2026-12-31"]
     y-axis "stars" 369 --> 372
     line [371, 370, 371, 371]
 ```
 
-2026-11-30 371 → 2026-12-29 371（+0）
+2026-12-01 371 → 2026-12-31 371（+0）
 
 
 ---

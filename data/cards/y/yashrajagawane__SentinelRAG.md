@@ -1,6 +1,6 @@
 # yashrajagawane/SentinelRAG
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-08-31 · [GitHub](https://github.com/yashrajagawane/SentinelRAG) · 个人维护
 
 **上传 PDF 即可自然语言问答的 Agentic RAG 知识助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yashrajagawane/SentinelRAG 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-13", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-13 10 → 2026-12-29 10（+0）
+2026-12-13 10 → 2026-12-31 10（+0）
 
 
 ---

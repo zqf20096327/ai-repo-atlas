@@ -1,6 +1,6 @@
 # OscarSouth/theHarmonicAlgorithm
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 119 · Haskell · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/OscarSouth/theHarmonicAlgorithm) · [官网](https://theHarmonicAlgorithm.com) · 个人维护
 
 **面向作曲者/演奏者的 Haskell 算法和声进行生成系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OscarSouth/theHarmonicAlgorithm 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-31"]
     y-axis "stars" 118 --> 122
     line [121, 119, 119]
 ```
 
-2026-11-30 121 → 2026-12-29 119（-2）
+2026-12-01 121 → 2026-12-31 119（-2）
 
 
 ---

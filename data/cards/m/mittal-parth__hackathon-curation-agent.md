@@ -1,6 +1,6 @@
 # mittal-parth/hackathon-curation-agent
 
-⭐ 17 · Python · AGPL-3.0 · 推送 2026-05-03 · [GitHub](https://github.com/mittal-parth/hackathon-curation-agent) · [官网](https://webclub.nitk.ac.in/hackclub_nitk) · 组织维护
+⭐ 18 · Python · AGPL-3.0 · 推送 2026-05-03 · [GitHub](https://github.com/mittal-parth/hackathon-curation-agent) · [官网](https://webclub.nitk.ac.in/hackclub_nitk) · 组织维护
 
 **从 Gmail 通讯中自动筛选招 Hackathon 并推送到表格与 Twitter 的 AI 代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mittal-parth/hackathon-curation-agent 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-30"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-31"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-12-01 16 → 2026-12-30 17（+1）
+2026-12-02 16 → 2026-12-31 18（+2）
 
 
 ---

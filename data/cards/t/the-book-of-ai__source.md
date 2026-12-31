@@ -1,6 +1,6 @@
 # the-book-of-ai/source
 
-⭐ 14 · Markdown · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/the-book-of-ai/source) · [官网](https://the-book-of-ai.github.io/source/) · 个人维护
+⭐ 15 · Markdown · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/the-book-of-ai/source) · [官网](https://the-book-of-ai.github.io/source/) · 个人维护
 
 **面向 agentic engineering 的 AI 知识书籍与资源聚合（Quarto 构建）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "the-book-of-ai/source 星数(近 5 点)"
-    x-axis ["2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    x-axis ["2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 13, 14, 15]
 ```
 
-2026-12-24 11 → 2026-12-30 14（+3）
+2026-12-24 11 → 2026-12-31 15（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # shyhirt/AutoDub
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 32 · Python · 推送 2026-05-04 · [GitHub](https://github.com/shyhirt/AutoDub) · 个人维护
 
 **给视频创作者的自动转录、翻译与配音命令行工具**
 
@@ -46,12 +46,12 @@ Python 命令行脚本：用 OpenAI Whisper 转录视频音频并带时间戳，
 ```mermaid
 xychart-beta
     title "shyhirt/AutoDub 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-30 32 → 2026-12-29 32（+0）
+2026-12-01 32 → 2026-12-31 32（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: **An open-source collective training a craft-focused LLM that turns structured, claim-addressable Research Dossiers 
 > L9: 2. **Longhand (Craft Writer)** handles **order of revelation, reader-state setup, selection/proportion, attribution,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "goodnight000/longhand 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `89675d9e4bbd` · [字段定义](../../DATASET.md)*

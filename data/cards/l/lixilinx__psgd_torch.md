@@ -1,6 +1,6 @@
 # lixilinx/psgd_torch
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 209 · Python · 推送 2026-12-04 · [GitHub](https://github.com/lixilinx/psgd_torch) · 个人维护
 
 **PSGD 二阶优化器的 PyTorch 实现，供深度学习训练使用**
 
@@ -46,12 +46,12 @@ PSGD（Preconditioned SGD）的 PyTorch 实现，是一个通用的二阶优化�
 ```mermaid
 xychart-beta
     title "lixilinx/psgd_torch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 208 --> 210
     line [209, 209]
 ```
 
-2026-11-30 209 → 2026-12-29 209（+0）
+2026-12-01 209 → 2026-12-31 209（+0）
 
 
 ---

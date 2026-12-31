@@ -1,6 +1,6 @@
 # pomagrenate/pomaidb
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · C++ · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/pomagrenate/pomaidb) · [官网](https://pomaidb-web.vercel.app) · 个人维护
 
 **面向边缘设备的嵌入式多模态向量数据库与离线 RAG 引擎**
 
@@ -11,7 +11,7 @@ C++20 编写的嵌入式向量数据库，供资源受限的边缘设备（树�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ C++20 编写的嵌入式向量数据库，供资源受限的边缘设备（树�
 ```mermaid
 xychart-beta
     title "pomagrenate/pomaidb 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

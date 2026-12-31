@@ -1,6 +1,6 @@
 # hlt-mt/FBK-fairseq
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 60 · Python · NOASSERTION · 推送 2026-03-19 · [GitHub](https://github.com/hlt-mt/FBK-fairseq) · 组织维护
 
 **FBK 机器翻译组的论文开源代码集合，基于 fairseq**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hlt-mt/FBK-fairseq 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 59 --> 61
     line [60, 60]
 ```
 
-2026-11-30 60 → 2026-12-29 60（+0）
+2026-12-01 60 → 2026-12-31 60（+0）
 
 
 ---

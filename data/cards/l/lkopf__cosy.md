@@ -1,6 +1,6 @@
 # lkopf/cosy
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · Jupyter Notebook · 推送 2026-01-28 · [GitHub](https://github.com/lkopf/cosy) · 组织维护
 
 **神经元文本解释的自动评估框架（NeurIPS 2024）**
 
@@ -45,12 +45,12 @@ NeurIPS 2024 论文 CoSy: Evaluating Textual Explanations of Neurons 的官方�
 ```mermaid
 xychart-beta
     title "lkopf/cosy 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # bradsec/ComfyUI_ResolutionSelectorPlus
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/bradsec/ComfyUI_ResolutionSelectorPlus) · 个人维护
 
 **ComfyUI 自定义节点：按比例与百万像素快速选择生图分辨率**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bradsec/ComfyUI_ResolutionSelectorPlus 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

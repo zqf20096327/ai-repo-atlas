@@ -1,6 +1,6 @@
 # clearml/clearml-helm-charts
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 50 · Go Template · 推送 2026-06-08 · [GitHub](https://github.com/clearml/clearml-helm-charts) · [官网](https://clear.ml/docs) · 组织维护
 
 **ClearML 服务端在 Kubernetes 上的 Helm 部署 charts**
 
@@ -46,12 +46,12 @@ ClearML 官方提供的 Helm chart 仓库，用于在 Kubernetes 集群上部署
 ```mermaid
 xychart-beta
     title "clearml/clearml-helm-charts 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-30 50 → 2026-12-29 50（+0）
+2026-12-01 50 → 2026-12-31 50（+0）
 
 
 ---

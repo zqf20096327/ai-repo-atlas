@@ -1,6 +1,6 @@
 # anahata-os/anahata-asi
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 30 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/anahata-os/anahata-asi) · [官网](http://asi.anahata.uno) · 个人维护
 
 **纯 Java 的气隙 ASI/AGI 容器与 agent 运行时**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anahata-os/anahata-asi 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-30 29 → 2026-12-29 30（+1）
+2026-12-01 29 → 2026-12-31 30（+1）
 
 
 ---

@@ -46,12 +46,12 @@ Sincromisor 是一个可全部本地部署的 Web 服务基盘：用户通过浏
 ```mermaid
 xychart-beta
     title "Sincromisor/Sincromisor 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-12-01 25 → 2026-12-30 25（+0）
+2026-12-02 25 → 2026-12-31 25（+0）
 
 
 ---

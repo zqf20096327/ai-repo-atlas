@@ -1,6 +1,6 @@
 # tdspora/syngen
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/tdspora/syngen) · [官网](https://tdspora.ai/) · 组织维护
 
 **基于 VAE 的表格合成数据生成工具，供开发者造测试数据**
 
@@ -11,7 +11,7 @@ EPAM 维护的无监督表格数据生成库：以一张真实表为模板，用
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ EPAM 维护的无监督表格数据生成库：以一张真实表为模板，用
 ```mermaid
 xychart-beta
     title "tdspora/syngen 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

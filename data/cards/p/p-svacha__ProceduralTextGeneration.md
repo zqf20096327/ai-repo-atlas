@@ -1,6 +1,6 @@
 # p-svacha/ProceduralTextGeneration
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · ASP.NET · 推送 2026-11-26 · [GitHub](https://github.com/p-svacha/ProceduralTextGeneration) · 个人维护
 
 **Unity 程序化词名生成工具：用 Markov 链/CNN 生成虚构词汇**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "p-svacha/ProceduralTextGeneration 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-30 13 → 2026-12-29 14（+1）
+2026-12-01 13 → 2026-12-31 14（+1）
 
 
 ---

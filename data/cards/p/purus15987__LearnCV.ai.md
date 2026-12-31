@@ -1,6 +1,6 @@
 # purus15987/LearnCV.ai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-10-12 · [GitHub](https://github.com/purus15987/LearnCV.ai) · [官网](https://purus15987.github.io/LearnCV.ai/) · 个人维护
 
 **面向本科生的计算机视觉课程主页：理论、实验与项目**
 
@@ -11,7 +11,7 @@ JBIET 学院 M. Purushotham 讲授的 Computer Vision（2025）官方课程主�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ JBIET 学院 M. Purushotham 讲授的 Computer Vision（2025）官方课程主�
 ```mermaid
 xychart-beta
     title "purus15987/LearnCV.ai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

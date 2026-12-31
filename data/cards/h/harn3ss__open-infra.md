@@ -1,6 +1,6 @@
 # harn3ss/open-infra
 
-⭐ 16 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/harn3ss/open-infra) · 个人维护
+⭐ 16 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/harn3ss/open-infra) · 个人维护
 
 **自托管 AWS 兼容云平台：在自己硬件上提供 AWS 式服务面**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "harn3ss/open-infra 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-01 16 → 2026-12-30 16（+0）
+2026-12-02 16 → 2026-12-31 16（+0）
 
 
 ---

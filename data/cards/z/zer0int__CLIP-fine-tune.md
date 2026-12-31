@@ -1,6 +1,6 @@
 # zer0int/CLIP-fine-tune
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 275 · Python · 推送 2026-06-09 · [GitHub](https://github.com/zer0int/CLIP-fine-tune) · 个人维护
 
 **CLIP 模型微调工具套件：训练、评测与几何诊断**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zer0int/CLIP-fine-tune 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 274 --> 276
     line [275, 275]
 ```
 
-2026-11-30 275 → 2026-12-29 275（+0）
+2026-12-01 275 → 2026-12-31 275（+0）
 
 
 ---

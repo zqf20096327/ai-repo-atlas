@@ -1,6 +1,6 @@
 # IlyaGusev/academia_mcp
 
-⭐ 94 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/IlyaGusev/academia_mcp) · [官网](https://smithery.ai/server/@IlyaGusev/academia_mcp) · 个人维护
+⭐ 93 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/IlyaGusev/academia_mcp) · [官网](https://smithery.ai/server/@IlyaGusev/academia_mcp) · 个人维护
 
 **科研论文与数据集检索分析的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IlyaGusev/academia_mcp 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 93 --> 95
-    line [94, 94]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 92 --> 95
+    line [94, 93]
 ```
 
-2026-12-01 94 → 2026-12-30 94（+0）
+2026-12-02 94 → 2026-12-31 93（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # locuslab/EqR
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 63 · Python · Apache-2.0 · 推送 2026-09-14 · [GitHub](https://github.com/locuslab/EqR) · [官网](https://x.com/huskydogewoof/status/2057641657580064941?s=20) · 组织维护
 
 **ICML 2026 论文代码：用吸引子动力学训练均衡推理模型解 Sudoku 与 Maze**
 
@@ -11,7 +11,7 @@ CMU 研究者发布的 EqR（Equilibrium Reasoners）官方复现代码，配套
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ CMU 研究者发布的 EqR（Equilibrium Reasoners）官方复现代码，配套
 ```mermaid
 xychart-beta
     title "locuslab/EqR 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
-    y-axis "stars" 60 --> 63
-    line [61, 62, 62]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
+    y-axis "stars" 60 --> 64
+    line [61, 62, 63]
 ```
 
-2026-11-30 61 → 2026-12-29 62（+1）
+2026-12-01 61 → 2026-12-31 63（+2）
 
 
 ---

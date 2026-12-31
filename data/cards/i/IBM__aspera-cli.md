@@ -1,6 +1,6 @@
 # IBM/aspera-cli
 
-⭐ 105 · Ruby · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/IBM/aspera-cli) · [官网](https://ibm.github.io/aspera-cli/) · 组织维护
+⭐ 105 · Ruby · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/IBM/aspera-cli) · [官网](https://ibm.github.io/aspera-cli/) · 组织维护
 
 **给管理员、开发者和 AI agent 的 IBM Aspera 命令行自动化工具**
 
@@ -46,13 +46,13 @@ Ruby 编写的开源 CLI 工具包，用于自动化和管理 IBM Aspera 产品�
 
 ```mermaid
 xychart-beta
-    title "IBM/aspera-cli 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-23", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 102 --> 106
-    line [103, 105, 104, 105, 105]
+    title "IBM/aspera-cli 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-23", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 103 --> 106
+    line [105, 104, 105, 105]
 ```
 
-2026-12-01 103 → 2026-12-30 105（+2）
+2026-12-02 105 → 2026-12-31 105（+0）
 
 
 ---

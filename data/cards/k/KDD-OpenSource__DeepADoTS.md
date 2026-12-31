@@ -1,6 +1,6 @@
 # KDD-OpenSource/DeepADoTS
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 600 · Python · MIT · 推送 2026-04-13 · [GitHub](https://github.com/KDD-OpenSource/DeepADoTS) · 组织维护
 
 **时间序列深度异常检测方法的基准评测流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KDD-OpenSource/DeepADoTS 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
     y-axis "stars" 599 --> 602
     line [601, 600, 600]
 ```
 
-2026-11-30 601 → 2026-12-29 600（-1）
+2026-12-01 601 → 2026-12-31 600（-1）
 
 
 ---

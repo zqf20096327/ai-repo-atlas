@@ -1,6 +1,6 @@
 # dsolobalani-bot/-coregold-saas-pass
 
-⭐ 113 · 推送 2026-10-30 · [GitHub](https://github.com/dsolobalani-bot/-coregold-saas-pass) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 114 · 推送 2026-10-30 · [GitHub](https://github.com/dsolobalani-bot/-coregold-saas-pass) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **推广 CoreGold 虚拟卡的 SaaS 试用防扣费指南页**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "dsolobalani-bot/-coregold-saas-pass 星数(近 12 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31"]
     y-axis "stars" 106 --> 135
-    line [119, 120, 125, 129, 133, 130, 128, 123, 122, 109, 108, 113]
+    line [120, 125, 129, 133, 130, 128, 123, 122, 109, 108, 113, 114]
 ```
 
-2026-12-01 119 → 2026-12-30 113（-6）
+2026-12-02 120 → 2026-12-31 114（-6）
 
 
 ---

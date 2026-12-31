@@ -1,6 +1,6 @@
 # chakki-works/sumeval
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 626 · Python · Apache-2.0 · 推送 2026-04-13 · [GitHub](https://github.com/chakki-works/sumeval) · 组织维护
 
 **多语言文本摘要评测框架：计算 ROUGE/BLEU 分数**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "chakki-works/sumeval 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 625 --> 627
     line [626, 626]
 ```
 
-2026-11-30 626 → 2026-12-29 626（+0）
+2026-12-01 626 → 2026-12-31 626（+0）
 
 
 ---

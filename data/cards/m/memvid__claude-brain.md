@@ -1,6 +1,6 @@
 # memvid/claude-brain
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 589 · TypeScript · MIT · 推送 2026-01-19 · [GitHub](https://github.com/memvid/claude-brain) · [官网](https://memvid.com) · 组织维护
 
 **给 Claude Code 增加单文件跨会话记忆的插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "memvid/claude-brain 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 585 --> 589
-    line [586, 587, 588, 588]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 585 --> 590
+    line [586, 587, 588, 589]
 ```
 
-2026-11-30 586 → 2026-12-29 588（+2）
+2026-12-01 586 → 2026-12-31 589（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # jannatul-fredaues/CropLens-AI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/jannatul-fredaues/CropLens-AI) · [官网](https://croplens-ai.vercel.app) · 个人维护
 
 **三分类花卉图像的 CNN 分类与数据集构建端到端项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jannatul-fredaues/CropLens-AI 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 21（+1）
 
 
 ---

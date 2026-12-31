@@ -1,6 +1,6 @@
 # Vinodkumar-yerraballi/Pesonal-Projects
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · Jupyter Notebook · 推送 2026-07-28 · [GitHub](https://github.com/Vinodkumar-yerraballi/Pesonal-Projects) · 个人维护
 
 **个人数据科学与机器学习项目作品集（Jupyter 笔记本合集）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Vinodkumar-yerraballi/Pesonal-Projects 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # lobehub/lobe-lint
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 45 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lobehub/lobe-lint) · [官网](https://lint.lobehub.com/) · 组织维护
 
 **给 JS/TS 项目一键接入 LobeHub 代码规范套件的工具包**
 
@@ -11,7 +11,7 @@ LobeHub 开源的共享配置集合：ESLint、Prettier、Stylelint、Commitlint
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ LobeHub 开源的共享配置集合：ESLint、Prettier、Stylelint、Commitlint
 ```mermaid
 xychart-beta
     title "lobehub/lobe-lint 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-30 45 → 2026-12-29 45（+0）
+2026-12-01 45 → 2026-12-31 45（+0）
 
 
 ---

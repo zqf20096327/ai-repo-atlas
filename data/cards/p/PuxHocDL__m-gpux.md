@@ -1,6 +1,6 @@
 # PuxHocDL/m-gpux
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/PuxHocDL/m-gpux) · [官网](https://puxhocdl.github.io/m-gpux/) · 个人维护
 
 **面向 Modal 用户的 GPU 工作流 CLI 与 VS Code 扩展**
 
@@ -11,7 +11,7 @@ m-gpux 将 Modal 的 Sandboxes、Functions、Volumes 等原语封装为 CLI 工�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ m-gpux 将 Modal 的 Sandboxes、Functions、Volumes 等原语封装为 CLI 工�
 ```mermaid
 xychart-beta
     title "PuxHocDL/m-gpux 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-30 19 → 2026-12-29 20（+1）
+2026-12-01 19 → 2026-12-31 20（+1）
 
 
 ---

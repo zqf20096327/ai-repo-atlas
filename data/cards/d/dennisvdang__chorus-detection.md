@@ -1,6 +1,6 @@
 # dennisvdang/chorus-detection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 52 · Jupyter Notebook · 推送 2026-08-22 · [GitHub](https://github.com/dennisvdang/chorus-detection) · 个人维护
 
 **检测歌曲副歌段落的深度学习模型与 CLI 工具**
 
@@ -45,12 +45,12 @@ PyTorch 实现的层级卷积循环神经网络（CRNN），在 332 首人工标
 ```mermaid
 xychart-beta
     title "dennisvdang/chorus-detection 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 50 --> 53
     line [51, 52, 52]
 ```
 
-2026-11-30 51 → 2026-12-29 52（+1）
+2026-12-01 51 → 2026-12-31 52（+1）
 
 
 ---

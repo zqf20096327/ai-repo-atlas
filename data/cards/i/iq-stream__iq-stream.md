@@ -1,6 +1,6 @@
 # iq-stream/iq-stream
 
-⭐ 7 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/iq-stream/iq-stream) · [官网](https://iq-stream.dev) · 个人维护
+⭐ 7 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/iq-stream/iq-stream) · [官网](https://iq-stream.dev) · 个人维护
 
 **后端 AI Agent 回答经 SSE 高速并发推送至浏览器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iq-stream/iq-stream 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-30"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-31"]
     y-axis "stars" 2 --> 8
     line [3, 5, 6, 7, 7]
 ```
 
-2026-12-17 3 → 2026-12-30 7（+4）
+2026-12-17 3 → 2026-12-31 7（+4）
 
 
 ---

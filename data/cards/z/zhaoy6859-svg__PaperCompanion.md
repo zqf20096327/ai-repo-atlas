@@ -1,6 +1,6 @@
 # zhaoy6859-svg/PaperCompanion
 
-⭐ 6 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/zhaoy6859-svg/PaperCompanion) · [官网](https://github.com/zhaoy6859-svg/PaperCompanion/releases/latest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给论文精读者的 macOS/Windows 桌面 App：PDF 阅读+AI 问答+LaTeX 译文**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

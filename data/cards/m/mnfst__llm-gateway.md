@@ -1,6 +1,6 @@
 # mnfst/llm-gateway
 
-⭐ 7,735 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/mnfst/llm-gateway) · [官网](https://manifest.build) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管 LLM 网关：统一接入 API 密钥、订阅与本地模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ystemsrx/smart-shop
 
-⭐ 21 · JavaScript · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/ystemsrx/smart-shop) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ystemsrx/smart-shop) · 个人维护 · 中文 README
 
 **集成 AI 购物/管理助手的在线商城系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ystemsrx/smart-shop 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-12-01 21 → 2026-12-30 21（+0）
+2026-12-02 21 → 2026-12-31 21（+0）
 
 
 ---

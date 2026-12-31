@@ -1,6 +1,6 @@
 # MHKhan50/fracatlas-fracture-benchmark
 
-⭐ 9 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MHKhan50/fracatlas-fracture-benchmark) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MHKhan50/fracatlas-fracture-benchmark) · 个人维护
 
 **面向研究者的 FracAtlas X 光骨折分类与定位基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MHKhan50/fracatlas-fracture-benchmark 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 6 --> 10
-    line [7, 9, 9]
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 6 --> 11
+    line [7, 9, 10]
 ```
 
-2026-12-26 7 → 2026-12-30 9（+2）
+2026-12-26 7 → 2026-12-31 10（+3）
 
 
 ---

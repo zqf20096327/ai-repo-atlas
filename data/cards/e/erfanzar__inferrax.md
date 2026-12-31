@@ -1,6 +1,6 @@
 # erfanzar/inferrax
 
-⭐ 1,100 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/erfanzar/inferrax) · 个人维护
+⭐ 1,133 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/erfanzar/inferrax) · 个人维护
 
 **Apple Silicon 上的 Rust+Metal LLM 推理与 OpenAI/Anthropic 服务引擎**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "erfanzar/inferrax 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 189 --> 1182
-    line [271, 645, 789, 839, 938, 1100]
+    title "erfanzar/inferrax 星数(近 7 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 185 --> 1219
+    line [271, 645, 789, 839, 938, 1100, 1133]
 ```
 
-2026-12-24 271 → 2026-12-30 1,100（+829）
+2026-12-24 271 → 2026-12-31 1,133（+862）
 
 
 ---

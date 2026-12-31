@@ -1,6 +1,6 @@
 # vanvalenlab/deepcell-tf
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 480 · Python · Apache-2.0 · 推送 2026-06-04 · [GitHub](https://github.com/vanvalenlab/deepcell-tf) · [官网](https://deepcell.readthedocs.io) · 组织维护
 
 **生物图像单细胞分析深度学习库：细胞分割与追踪**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vanvalenlab/deepcell-tf 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 479 --> 482
     line [481, 480, 480]
 ```
 
-2026-11-30 481 → 2026-12-29 480（-1）
+2026-12-01 481 → 2026-12-31 480（-1）
 
 
 ---

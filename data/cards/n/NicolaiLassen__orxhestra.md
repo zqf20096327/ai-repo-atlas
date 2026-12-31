@@ -1,6 +1,6 @@
 # NicolaiLassen/orxhestra
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-05-10 · [GitHub](https://github.com/NicolaiLassen/orxhestra) · [官网](https://orxhestra.com) · 个人维护
 
 **Python 多智能体编排框架：将 agent 配置转为 CLI 或服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NicolaiLassen/orxhestra 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-31"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-30 22 → 2026-12-29 23（+1）
+2026-12-01 22 → 2026-12-31 23（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # 0bserver07/Study-Reinforcement-Learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 169 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/0bserver07/Study-Reinforcement-Learning) · [官网](https://rl.yad.codes) · 个人维护
 
 **RL 与 LLM 对齐的学习笔记与讲义集，面向学习者**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "0bserver07/Study-Reinforcement-Learning 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 167 --> 170
     line [168, 169, 169]
 ```
 
-2026-11-30 168 → 2026-12-29 169（+1）
+2026-12-01 168 → 2026-12-31 169（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mattjhawken/deep-rl-trading
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · 推送 2026-12-07 · [GitHub](https://github.com/mattjhawken/deep-rl-trading) · 个人维护
 
 **基于 transformer 深度强化学习的股票交易 agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mattjhawken/deep-rl-trading 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-06", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-06 14 → 2026-12-29 14（+0）
+2026-12-06 14 → 2026-12-31 14（+0）
 
 
 ---

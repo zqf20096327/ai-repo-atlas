@@ -1,6 +1,6 @@
 # ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4x32GB-TP4
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4x32GB-TP4) · [官网](https://proprietarylegal.ai/labs.html) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4x32GB-TP4) · [官网](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4x32GB-TP4) · 个人维护
 
 **在 4 卡 Tesla V100 上本地推理 DeepSeek-V4.1 的部署工程**
 
@@ -40,6 +40,18 @@
 > L12: model's own drafter (DSpark), vLLM's OpenAI and Anthropic APIs. The engine is PLI Labs' copy of 1Cat-vLLM, the SM70
 > L15: On our four cards, at 200 W each, one chat writes 114 to 133 tokens a second, depending on the text, a prompt of 12
 > L28: You need four V100-SXM2 32 GB on one NVLink board, 308 GiB of memory (411 is better), eight processor cores with AV
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4x32GB-TP4 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
 
 
 ---

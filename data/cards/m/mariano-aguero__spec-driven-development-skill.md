@@ -1,6 +1,6 @@
 # mariano-aguero/spec-driven-development-skill
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/mariano-aguero/spec-driven-development-skill) · 个人维护
 
 **为 AI 编码 agent 提供规范驱动开发流程的技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mariano-aguero/spec-driven-development-skill 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 12（+1）
 
 
 ---

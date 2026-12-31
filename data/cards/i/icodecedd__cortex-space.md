@@ -1,6 +1,6 @@
 # icodecedd/cortex-space
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-06-26 · [GitHub](https://github.com/icodecedd/cortex-space) · [官网](https://cortex-space.vercel.app/) · 个人维护
 
 **本地优先的多面板终端管理器，面向开发者的桌面工作区**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "icodecedd/cortex-space 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-31"]
     y-axis "stars" 21 --> 25
     line [24, 23, 22, 22]
 ```
 
-2026-11-30 24 → 2026-12-29 22（-2）
+2026-12-01 24 → 2026-12-31 22（-2）
 
 
 ---

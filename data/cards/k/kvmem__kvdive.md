@@ -1,6 +1,6 @@
 # kvmem/kvdive
 
-⭐ 3 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kvmem/kvdive) · 个人维护 · 中文 README
+⭐ 3 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kvmem/kvdive) · [官网](https://kvmem.github.io/kvdive/) · 个人维护 · 中文 README
 
 **Windows/Linux 本地语音桌面 agent，用自然语言操控电脑**
 
@@ -41,6 +41,18 @@
 > L5: **KV-Dive** is a native Rust, local-first voice and MCP desktop agent for **Windows and Linux**, engineered for low-
 > L7: It compiles into a single self-contained native binary (`kv-dive.exe` on Windows, `kv-dive` on Linux) with direct Wi
 > L43: - **Local LLM server**: An OpenAI-compatible multimodal endpoint at `http://127.0.0.1:18200` (tested with KVMem run
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kvmem/kvdive 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Token173/doc-token173-api
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 30 · 推送 2026-12-28 · [GitHub](https://github.com/Token173/doc-token173-api) · [官网](https://token173.net) · 组织维护 · 中文 README
 
 **Token173 API 中转站的接入配置文档仓库**
 
@@ -46,12 +46,12 @@ token173.net API 中转站的文档 GitHub 镜像，提供三步接入流程、�
 ```mermaid
 xychart-beta
     title "Token173/doc-token173-api 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-30 29 → 2026-12-29 30（+1）
+2026-12-01 29 → 2026-12-31 30（+1）
 
 
 ---

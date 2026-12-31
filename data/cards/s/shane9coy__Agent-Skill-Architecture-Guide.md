@@ -1,6 +1,6 @@
 # shane9coy/Agent-Skill-Architecture-Guide
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · MIT · 推送 2026-06-15 · [GitHub](https://github.com/shane9coy/Agent-Skill-Architecture-Guide) · [官网](https://www.katana-agent.com) · 个人维护
 
 **面向编码代理的技能与指令模板指南：AGENTS.md 与 SKILL.md 组织规范**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shane9coy/Agent-Skill-Architecture-Guide 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

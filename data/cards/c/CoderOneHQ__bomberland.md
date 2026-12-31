@@ -1,6 +1,6 @@
 # CoderOneHQ/bomberland
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 128 · C++ · MIT · 推送 2026-07-25 · [GitHub](https://github.com/CoderOneHQ/bomberland) · [官网](https://www.coderone.dev/bomberland/) · 组织维护
 
 **Bomberman 风格多智能体 AI 竞赛引擎与入门套件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CoderOneHQ/bomberland 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 127 --> 129
     line [128, 128]
 ```
 
-2026-11-30 128 → 2026-12-29 128（+0）
+2026-12-01 128 → 2026-12-31 128（+0）
 
 
 ---

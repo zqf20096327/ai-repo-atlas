@@ -1,6 +1,6 @@
 # igor-suhorukov/pg_vexec
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · C · 推送 2026-12-30 · [GitHub](https://github.com/igor-suhorukov/pg_vexec) · [官网](https://igor-suhorukov.github.io/blog/2026/10/07/vectorized-postgresql-extension/) · 个人维护
 
 **为 PostgreSQL 19 提供向量化查询执行的分析加速扩展**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "igor-suhorukov/pg_vexec 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-12-21 15 → 2026-12-29 17（+2）
+2026-12-21 15 → 2026-12-31 18（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # xiyangsuna/commercepilot
 
-⭐ 4 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/xiyangsuna/commercepilot) · [官网](https://xiyangsuna.github.io/commercepilot/) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/xiyangsuna/commercepilot) · [官网](https://xiyangsuna.github.io/commercepilot/) · 个人维护 · 中文 README
 
 **给单商家开店运营的多智能体分析产品**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xiyangsuna/commercepilot 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-16", "2026-12-25", "2026-12-31"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-16 3 → 2026-12-30 4（+1）
+2026-12-16 3 → 2026-12-31 4（+1）
 
 
 ---

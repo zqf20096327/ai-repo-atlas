@@ -1,17 +1,17 @@
 # ChatGPTNextWeb/NextChat
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 88,966 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ChatGPTNextWeb/NextChat) · [官网](https://nextchat.club) · 组织维护 · 中文 README
 
-**面向个人与团队的多模型 AI 聊天助手，支持一键部署与多端使用**
+**给个人与企业用户的多模型 AI 聊天客户端，跨平台部署**
 
-基于 Next.js 的 AI 聊天前端应用，接入 OpenAI、Azure、Claude、Gemini、DeepSeek、百度、字节、阿里、讯飞、ChatGLM、SiliconFlow、302.AI 等多家服务商 API，并提供 Vercel 一键部署、Docker 部署、桌面客户端（约 5MB）与 iOS 应用。支持 prompt 模板（mask）、聊天历史压缩、Markdown/LaTex/mermaid 渲染、流式响应、WebDAV 聊天记录同步，以及通过 ENABLE_MCP 环境变量启用的 MCP 功能。另提供面向企业私有化定制的商业版咨询渠道。
+基于 Next.js 的 AI 聊天助手应用，可一键部署到 Vercel，也提供约 5MB 的桌面客户端（Linux/Windows/macOS）与 iOS App。通过环境变量接入多家模型服务（OpenAI、Azure、Gemini、Claude、DeepSeek、百度、字节、阿里、讯飞、ChatGLM、SiliconFlow、302.AI 等），支持访问密码控制、聊天历史自动压缩、提示词模板（mask）、MCP 功能开关与自定义模型列表。数据默认存于浏览器本地，企业版另提供品牌定制、权限控制与私有部署。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 接入 12+ 家模型服务商 API，通过环境变量配置
-- 支持 Vercel 一键部署与 Docker 部署
-- MCP（Model Context Protocol）功能（ENABLE_MCP=true 启用）
-- 兼容自部署 LLM，推荐配合 RWKV-Runner 或 LocalAI
+- 通过环境变量接入 OpenAI/Azure/Gemini/Claude/DeepSeek/百度/字节/阿里/讯飞/ChatGLM/SiliconFlow/302.AI 等多家服务
+- Vercel 一键部署与 Docker/Shell 部署方式
+- 支持 MCP（需设置 ENABLE_MCP=true 并配置 CODE）
+- 聊天历史自动压缩、提示词模板、自定义模型列表（CUSTOM_MODELS）
 
 ## 适用场景
 
-- 自建一个多模型切换的网页版 AI 聊天界面
-- 团队成员共用一个带访问密码控制的聊天入口
-- 在桌面/iOS 上使用轻量 AI 聊天客户端
+- 自部署一个网页版多模型聊天助手
+- 在桌面端/移动端统一使用多家模型服务
+- 企业私有化部署并做权限与知识库管理
 
 ## 场景标签
 
@@ -46,19 +46,20 @@
 
 > L11: ✨ Light and Fast AI Assistant,with Claude, DeepSeek, GPT4 & Gemini Pro support.
 > L69: - Fully compatible with self-deployed LLMs, recommended for use with RWKV-Runner or LocalAI
+> L67: - **Deploy for free with one-click** on Vercel in under 1 minute
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ChatGPTNextWeb/NextChat 星数(近 25 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 88969 --> 89001
-    line [88987, 88996, 88999, 88996, 88985, 88981, 88984, 88985, 88982, 88983, 88979, 88976, 88973, 88977, 88971, 88974, 88980, 88986, 88979, 88984, 88981, 88984, 88976, 88972, 88972]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 88963 --> 89002
+    line [88987, 88996, 88999, 88996, 88985, 88981, 88984, 88985, 88982, 88983, 88979, 88976, 88973, 88977, 88971, 88974, 88980, 88986, 88979, 88984, 88981, 88984, 88976, 88972, 88966]
 ```
 
-2026-11-30 88,987 → 2026-12-29 88,972（-15）
+2026-12-01 88,987 → 2026-12-31 88,966（-21）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `53c001b97486` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5d5d756feeb7` · [字段定义](../../DATASET.md)*

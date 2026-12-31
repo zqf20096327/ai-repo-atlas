@@ -1,6 +1,6 @@
 # GMS64260/gleba
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/GMS64260/gleba) · [官网](https://gleba.fr/) · 个人维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/GMS64260/gleba) · [官网](https://gleba.fr/) · 个人维护
 
 **面向小型农场的开源农场管理软件，内置 AI 助手与 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GMS64260/gleba 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "GMS64260/gleba 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-01 10 → 2026-12-30 11（+1）
+2026-12-02 10 → 2026-12-31 11（+1）
 
 
 ---

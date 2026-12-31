@@ -1,6 +1,6 @@
 # zain-mirza-1060/m2m100-translation-api
 
-⭐ 11 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/zain-mirza-1060/m2m100-translation-api) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/zain-mirza-1060/m2m100-translation-api) · 个人维护
 
 **以 API 服务形式提供 M2M100 多语言神经机器翻译**
 
@@ -40,6 +40,18 @@
 > L15: This project wraps Facebook's M2M100-418M multilingual neural machine translation model in a FastAPI service. It ex
 > L17: Around the model sit the pieces a real inference service needs: a thread-safe LRU cache, a sliding-window rate limi
 > L21: **Translation API**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zain-mirza-1060/m2m100-translation-api 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 10 --> 14
+    line [11, 13]
+```
+
+2026-12-30 11 → 2026-12-31 13（+2）
 
 
 ---

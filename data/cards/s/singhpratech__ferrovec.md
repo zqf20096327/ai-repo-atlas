@@ -1,6 +1,6 @@
 # singhpratech/ferrovec
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/singhpratech/ferrovec) · [官网](https://singhpratech.github.io/ferrovec/) · 个人维护
 
 **浏览器内持久化向量库：为前端应用提供离线语义搜索**
 
@@ -11,7 +11,7 @@ Rust 编写并编译为 WASM 的浏览器内 HNSW 向量库：索引持久化到
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Rust 编写并编译为 WASM 的浏览器内 HNSW 向量库：索引持久化到
 ```mermaid
 xychart-beta
     title "singhpratech/ferrovec 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

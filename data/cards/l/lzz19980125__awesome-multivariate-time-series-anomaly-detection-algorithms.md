@@ -1,6 +1,6 @@
 # lzz19980125/awesome-multivariate-time-series-anomaly-detection-algorithms
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 82 · 推送 2026-08-04 · [GitHub](https://github.com/lzz19980125/awesome-multivariate-time-series-anomaly-detection-algorithms) · 个人维护
 
 **多变量时间序列异常检测论文阅读清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lzz19980125/awesome-multivariate-time-series-anomaly-detection-algorithms 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 81 --> 83
     line [82, 82]
 ```
 
-2026-11-30 82 → 2026-12-29 82（+0）
+2026-12-01 82 → 2026-12-31 82（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # meritz-securities/open-api
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/meritz-securities/open-api) · [官网](https://openapi.imeritz.com) · 组织维护
 
 **韩国 Meritz 证券 Open API 的 Python 调用示例集与本地策略回测工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "meritz-securities/open-api 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-11-01", "2026-11-06", "2026-12-10", "2026-12-23", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-12-10", "2026-12-23", "2026-12-25", "2026-12-31"]
     y-axis "stars" 7 --> 13
     line [8, 9, 8, 10, 11, 12, 12]
 ```
 
-2026-10-26 8 → 2026-12-29 12（+4）
+2026-10-27 8 → 2026-12-31 12（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # yazinsai/site-md
 
-⭐ 58 · TypeScript · MIT · 推送 2026-04-21 · [GitHub](https://github.com/yazinsai/site-md) · [官网](https://www.npmjs.com/package/site-md) · 个人维护
+⭐ 59 · TypeScript · MIT · 推送 2026-04-21 · [GitHub](https://github.com/yazinsai/site-md) · [官网](https://www.npmjs.com/package/site-md) · 个人维护
 
 **让 Next.js 站点对 AI 爬虫与 Agent 输出干净 Markdown 的中间件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yazinsai/site-md 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 57 --> 59
-    line [58, 58]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 57 --> 60
+    line [58, 59]
 ```
 
-2026-12-01 58 → 2026-12-30 58（+0）
+2026-12-02 58 → 2026-12-31 59（+1）
 
 
 ---

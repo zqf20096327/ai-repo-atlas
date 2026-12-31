@@ -1,6 +1,6 @@
 # openai/openai-realtime-twilio-demo
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 540 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/openai/openai-realtime-twilio-demo) · 组织维护
 
 **用 OpenAI Realtime API + Twilio 搭建电话语音 AI 助手的示例工程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openai/openai-realtime-twilio-demo 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
-    y-axis "stars" 538 --> 540
-    line [539, 539]
+    x-axis ["2026-12-21", "2026-12-31"]
+    y-axis "stars" 538 --> 541
+    line [539, 540]
 ```
 
-2026-12-21 539 → 2026-12-29 539（+0）
+2026-12-21 539 → 2026-12-31 540（+1）
 
 
 ---

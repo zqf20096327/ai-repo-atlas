@@ -1,6 +1,6 @@
 # NVIDIA-ISAAC-ROS/isaac_ros_dnn_stereo_depth
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 163 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_dnn_stereo_depth) · [官网](https://developer.nvidia.com/isaac-ros-gems) · 组织维护
 
 **为机器人提供 GPU 加速的 DNN 双目立体视差估计 ROS 2 包**
 
@@ -11,7 +11,7 @@ Isaac ROS 下的 DNN 双目立体深度估计包，包含 ESS 与 FoundationSter
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Isaac ROS 下的 DNN 双目立体深度估计包，包含 ESS 与 FoundationSter
 ```mermaid
 xychart-beta
     title "NVIDIA-ISAAC-ROS/isaac_ros_dnn_stereo_depth 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 159 --> 163
-    line [160, 161, 162, 162]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 159 --> 164
+    line [160, 161, 162, 163]
 ```
 
-2026-11-30 160 → 2026-12-29 162（+2）
+2026-12-01 160 → 2026-12-31 163（+3）
 
 
 ---

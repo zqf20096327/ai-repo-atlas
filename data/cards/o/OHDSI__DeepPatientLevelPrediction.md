@@ -1,6 +1,6 @@
 # OHDSI/DeepPatientLevelPrediction
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · R · 推送 2026-12-12 · [GitHub](https://github.com/OHDSI/DeepPatientLevelPrediction) · [官网](https://ohdsi.github.io/DeepPatientLevelPrediction) · 组织维护
 
 **医疗观察数据上构建深度学习患者级预测模型的 R 包**
 
@@ -45,12 +45,12 @@ OHDSI 生态的 R 包，在 OMOP Common Data Model 格式的观察性医疗数�
 ```mermaid
 xychart-beta
     title "OHDSI/DeepPatientLevelPrediction 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

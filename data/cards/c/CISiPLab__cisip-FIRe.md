@@ -1,6 +1,6 @@
 # CISiPLab/cisip-FIRe
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 72 · Python · BSD-3-Clause · 推送 2026-02-27 · [GitHub](https://github.com/CISiPLab/cisip-FIRe) · [官网](https://fast-image-retrieval.readthedocs.io/en/latest/) · 组织维护
 
 **面向图像检索研究的二值哈希方法统一框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CISiPLab/cisip-FIRe 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 71 --> 73
     line [72, 72]
 ```
 
-2026-11-30 72 → 2026-12-29 72（+0）
+2026-12-01 72 → 2026-12-31 72（+0）
 
 
 ---

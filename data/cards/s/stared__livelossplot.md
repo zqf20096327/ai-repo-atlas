@@ -1,6 +1,6 @@
 # stared/livelossplot
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 1,321 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/stared/livelossplot) · 个人维护
 
 **Jupyter Notebook 中实时绘制深度学习训练损失曲线的 Python 包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "stared/livelossplot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 1320 --> 1322
     line [1321, 1321]
 ```
 
-2026-11-30 1,321 → 2026-12-29 1,321（+0）
+2026-12-01 1,321 → 2026-12-31 1,321（+0）
 
 
 ---

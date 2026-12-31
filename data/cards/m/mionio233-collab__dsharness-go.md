@@ -1,6 +1,6 @@
 # mionio233-collab/dsharness-go
 
-⭐ 32 · Swift · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/mionio233-collab/dsharness-go) · [官网](https://dsharnessgo.top/) · 个人维护 · 中文 README
+⭐ 33 · C++ · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/mionio233-collab/dsharness-go) · [官网](https://dsharnessgo.top/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 移动端客户端：手机本地/远程运行 AI 并控制手机**
 
@@ -46,12 +46,12 @@ Android（Kotlin + Jetpack Compose）与 iOS（Swift 6 + SwiftUI）原生客户�
 ```mermaid
 xychart-beta
     title "mionio233-collab/dsharness-go 星数(近 13 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 17 --> 33
-    line [18, 20, 21, 22, 23, 24, 25, 26, 28, 29, 30, 31, 32]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 19 --> 34
+    line [20, 21, 22, 23, 24, 25, 26, 28, 29, 30, 31, 32, 33]
 ```
 
-2026-12-01 18 → 2026-12-30 32（+14）
+2026-12-02 20 → 2026-12-31 33（+13）
 
 
 ---

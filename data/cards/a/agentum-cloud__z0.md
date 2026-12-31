@@ -1,6 +1,6 @@
 # agentum-cloud/z0
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/agentum-cloud/z0) · [官网](https://agentum.cloud) · 组织维护
+⭐ 3 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/agentum-cloud/z0) · [官网](https://agentum.cloud) · 组织维护
 
 **声明式 Go 全栈框架：让 AI 搭建可读的业务应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agentum-cloud/z0 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-27", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-30 3（+0）
+2026-12-27 3 → 2026-12-31 3（+0）
 
 
 ---

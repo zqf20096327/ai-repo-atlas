@@ -1,6 +1,6 @@
 # AbhishekLabs6585/supabase-vector
 
-⭐ 498 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/AbhishekLabs6585/supabase-vector) · [官网](https://abhisheklabs6585.github.io/supabase-vector/) · 个人维护
+⭐ 562 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/AbhishekLabs6585/supabase-vector) · [官网](https://abhisheklabs6585.github.io/supabase-vector/) · 个人维护
 
 **面向 AI 应用开发者的 Supabase/pgvector 向量检索参考工具包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AbhishekLabs6585/supabase-vector 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 543
-    line [42, 180, 259, 364, 437, 498]
+    title "AbhishekLabs6585/supabase-vector 星数(近 7 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 614
+    line [42, 180, 259, 364, 437, 498, 562]
 ```
 
-2026-12-24 42 → 2026-12-30 498（+456）
+2026-12-24 42 → 2026-12-31 562（+520）
 
 
 ---

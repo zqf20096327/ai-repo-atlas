@@ -1,6 +1,6 @@
 # reallygood83/hermes-for-web
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 82 · Python · MIT · 推送 2026-04-06 · [GitHub](https://github.com/reallygood83/hermes-for-web) · [官网](https://www.youtube.com/@%EB%B0%B0%EC%9B%80%EC%9D%98%EB%8B%AC%EC%9D%B8-p5v) · 个人维护 · 中文 README
 
 **Hermes Agent 的网页工作台：个性化界面、工作流与本地+远程模型**
 
@@ -11,7 +11,7 @@ Hermes WebUI 的 workflow 方向 fork，面向已使用 Hermes CLI 的个人用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Hermes WebUI 的 workflow 方向 fork，面向已使用 Hermes CLI 的个人用�
 ```mermaid
 xychart-beta
     title "reallygood83/hermes-for-web 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 81 --> 83
     line [82, 82]
 ```
 
-2026-11-30 82 → 2026-12-29 82（+0）
+2026-12-01 82 → 2026-12-31 82（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # srcterm/streamlx
 
-⭐ 17 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/srcterm/streamlx) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/srcterm/streamlx) · 个人维护
 
 **Apple Silicon 上 MoE 模型的 SSD 流式推理引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "srcterm/streamlx 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-13", "2026-12-19", "2026-12-30"]
-    y-axis "stars" 10 --> 18
-    line [11, 12, 15, 16, 17, 17]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-06", "2026-12-13", "2026-12-19", "2026-12-31"]
+    y-axis "stars" 10 --> 19
+    line [11, 12, 15, 16, 17, 18]
 ```
 
-2026-12-01 11 → 2026-12-30 17（+6）
+2026-12-02 11 → 2026-12-31 18（+7）
 
 
 ---

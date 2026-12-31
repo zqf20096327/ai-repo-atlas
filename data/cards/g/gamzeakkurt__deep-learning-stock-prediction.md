@@ -1,6 +1,6 @@
 # gamzeakkurt/deep-learning-stock-prediction
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-03-31 · [GitHub](https://github.com/gamzeakkurt/deep-learning-stock-prediction) · [官网](https://www.kaggle.com/code/gamzeakkurt/yahoo-stock-forecasting-60-days-lstm-arima-prophet) · 个人维护
 
 **用 LSTM 与线性回归预测美股股价的分析项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gamzeakkurt/deep-learning-stock-prediction 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-31 25（+0）
 
 
 ---

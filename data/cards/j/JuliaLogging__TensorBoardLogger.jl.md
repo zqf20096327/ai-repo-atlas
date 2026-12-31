@@ -1,6 +1,6 @@
 # JuliaLogging/TensorBoardLogger.jl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 114 · Julia · MIT · 推送 2026-09-25 · [GitHub](https://github.com/JuliaLogging/TensorBoardLogger.jl) · 组织维护
 
 **Julia 标准日志框架的 TensorBoard 日志库**
 
@@ -11,7 +11,7 @@ TensorBoardLogger.jl 是 Julia 原生库，扩展 Julia 标准 Logging 框架，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ TensorBoardLogger.jl 是 Julia 原生库，扩展 Julia 标准 Logging 框架，
 ```mermaid
 xychart-beta
     title "JuliaLogging/TensorBoardLogger.jl 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 113 --> 115
     line [114, 114]
 ```
 
-2026-11-30 114 → 2026-12-29 114（+0）
+2026-12-01 114 → 2026-12-31 114（+0）
 
 
 ---

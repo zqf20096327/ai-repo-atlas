@@ -1,6 +1,6 @@
 # jeamy/pi-roam-termux-mobile
 
-⭐ 19 · Java · MIT · 推送 2026-12-29 · [GitHub](https://github.com/jeamy/pi-roam-termux-mobile) · 个人维护
+⭐ 20 · Java · MIT · 推送 2026-12-30 · [GitHub](https://github.com/jeamy/pi-roam-termux-mobile) · 个人维护
 
 **在 Android 手机侧载运行 Pi Roam 编码代理的实验性 App，SSH 与电脑配对**
 
@@ -40,6 +40,18 @@
 > L8: > - **AI agents run shell commands on your phone**, without asking before each one. They can delete or leak whatever
 > L45: - Node.js 26.15.1, bash, git, ripgrep, npm, OpenSSH and more from Termux (`runtime/termux.lock`, with SHA-256)
 > L58: 4. Sign in to a model provider in Roam.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jeamy/pi-roam-termux-mobile 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
+```
+
+2026-12-30 19 → 2026-12-31 20（+1）
 
 
 ---

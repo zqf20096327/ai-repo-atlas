@@ -1,6 +1,6 @@
 # Kzggzk/sleep-is-all-you-need
 
-⭐ 18 · TeX · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Kzggzk/sleep-is-all-you-need) · [官网](https://github.com/Kzggzk/sleep-is-all-you-need) · 个人维护 · 中文 README
+⭐ 20 · TeX · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Kzggzk/sleep-is-all-you-need) · [官网](https://github.com/Kzggzk/sleep-is-all-you-need) · 个人维护 · 中文 README
 
 **睡眠—AI 生产力理论的开源书与论文包**
 
@@ -40,6 +40,18 @@
 > L12: - 自序 ＋ 5 辑 14 章 ＋ 后记 ＋ 附录 A/B/C，全部章节 Markdown 全文在 book/chapters/，前置页（封面、版权页、献词、目录、插画与图表索引）在 book/front-matter.md
 > L24: Tests: 20/20 pytest
 > L79: 严格区分 **确定性最优控制模型求解结果**（可由 `sim/sleep_crossover_model.py` 与 `sim/data/sim_summary.json` 逐位复现）与 **66 篇一手核验实证文献指标**：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kzggzk/sleep-is-all-you-need 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 17 --> 21
+    line [18, 20]
+```
+
+2026-12-30 18 → 2026-12-31 20（+2）
 
 
 ---

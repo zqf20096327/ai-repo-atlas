@@ -1,6 +1,6 @@
 # personalityson/VBANN
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · VBA · CC0-1.0 · 推送 2026-11-28 · [GitHub](https://github.com/personalityson/VBANN) · 个人维护
 
 **在 Excel 内用 VBA 搭建神经网络与梯度提升树的机器学习库**
 
@@ -11,7 +11,7 @@ VBANN 是一个用纯 VBA 实现的 PyTorch 风格机器学习框架，可在 Ex
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ VBANN 是一个用纯 VBA 实现的 PyTorch 风格机器学习框架，可在 Ex
 ```mermaid
 xychart-beta
     title "personalityson/VBANN 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

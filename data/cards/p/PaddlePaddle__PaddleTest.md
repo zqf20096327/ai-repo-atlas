@@ -1,6 +1,6 @@
 # PaddlePaddle/PaddleTest
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 47 · Python · 推送 2026-12-21 · [GitHub](https://github.com/PaddlePaddle/PaddleTest) · 组织维护 · 中文 README
 
 **PaddlePaddle 测试套件仓库：框架/预测/模型的 CI 测试与代码规范**
 
@@ -45,12 +45,12 @@ PaddlePaddle 官方组织的测试用例仓库，按框架、预测、模型三�
 ```mermaid
 xychart-beta
     title "PaddlePaddle/PaddleTest 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-30 47 → 2026-12-29 47（+0）
+2026-12-01 47 → 2026-12-31 47（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # RudraKsh0091/voice-cloning-system
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-06-30 · [GitHub](https://github.com/RudraKsh0091/voice-cloning-system) · [官网](https://huggingface.co/spaces/RudraKsh-00/voice-cloning-system) · 个人维护
 
 **零样本语音克隆工具：4-10秒样本生成目标音色语音**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RudraKsh0091/voice-cloning-system 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-18 10 → 2026-12-29 10（+0）
+2026-12-18 10 → 2026-12-31 10（+0）
 
 
 ---

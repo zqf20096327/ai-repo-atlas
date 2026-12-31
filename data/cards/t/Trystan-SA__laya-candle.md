@@ -1,6 +1,6 @@
 # Trystan-SA/laya-candle
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/Trystan-SA/laya-candle) · [官网](https://crates.io/crates/laya-candle) · 组织维护
 
 **Rust 库：本地对文本做分类打分与守门判定**
 
@@ -11,7 +11,7 @@ Laya 的纯 Rust 移植版，基于 candle 加载 Hugging Face Hub 上的检查�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Laya 的纯 Rust 移植版，基于 candle 加载 Hugging Face Hub 上的检查�
 ```mermaid
 xychart-beta
     title "Trystan-SA/laya-candle 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-28", "2026-12-31"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-30 11 → 2026-12-29 13（+2）
+2026-12-01 11 → 2026-12-31 13（+2）
 
 
 ---

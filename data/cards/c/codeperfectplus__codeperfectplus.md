@@ -1,6 +1,6 @@
 # codeperfectplus/codeperfectplus
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · MIT · 推送 2026-04-25 · [GitHub](https://github.com/codeperfectplus/codeperfectplus) · 个人维护
 
 **开发者个人 GitHub 主页 README：展示项目、技术栈与经历**
 
@@ -11,7 +11,7 @@ Deepak（codeperfectplus）的个人档案页：以代码块形式自我介绍�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Deepak（codeperfectplus）的个人档案页：以代码块形式自我介绍�
 ```mermaid
 xychart-beta
     title "codeperfectplus/codeperfectplus 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

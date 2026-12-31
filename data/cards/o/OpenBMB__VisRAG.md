@@ -1,6 +1,6 @@
 # OpenBMB/VisRAG
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 994 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/OpenBMB/VisRAG) · 组织维护 · 中文 README
 
 **研究团队的免解析视觉文档 RAG 框架与模型**
 
@@ -11,7 +11,7 @@ VisRAG 提供基于 VLM 的免解析 RAG 流水线：文档不经文本解析、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ VisRAG 提供基于 VLM 的免解析 RAG 流水线：文档不经文本解析、
 ```mermaid
 xychart-beta
     title "OpenBMB/VisRAG 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 992 --> 995
     line [993, 994, 994]
 ```
 
-2026-11-30 993 → 2026-12-29 994（+1）
+2026-12-01 993 → 2026-12-31 994（+1）
 
 
 ---

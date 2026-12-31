@@ -1,6 +1,6 @@
 # jithin-jz/ClashCode
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/jithin-jz/ClashCode) · [官网](https://clash.jithin.site) · 个人维护
 
 **游戏化编程学习平台：闯关练代码，AI 导师辅助**
 
@@ -11,7 +11,7 @@ ClashCode 是一个以关卡闯关方式学习与练习编程的 Web 平台：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ClashCode 是一个以关卡闯关方式学习与练习编程的 Web 平台：�
 ```mermaid
 xychart-beta
     title "jithin-jz/ClashCode 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 16（+1）
+2026-12-01 15 → 2026-12-31 16（+1）
 
 
 ---

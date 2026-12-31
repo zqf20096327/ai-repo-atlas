@@ -1,6 +1,6 @@
 # qdrant/laion-400m-benchmark
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · Python · 推送 2026-06-23 · [GitHub](https://github.com/qdrant/laion-400m-benchmark) · 组织维护
 
 **LAION 400M 向量数据集在 Qdrant 中的上传与检索基准评测脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qdrant/laion-400m-benchmark 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

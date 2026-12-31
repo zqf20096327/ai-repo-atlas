@@ -1,6 +1,6 @@
 # FlyingFathead/TelegramBot-OpenAI-API
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 40 · Python · 推送 2026-11-04 · [GitHub](https://github.com/FlyingFathead/TelegramBot-OpenAI-API) · [官网](https://github.com/FlyingFathead/TelegramBot-OpenAI-API) · 个人维护
 
 **接 OpenAI/Perplexity 的多功能 Python Telegram 机器人**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "FlyingFathead/TelegramBot-OpenAI-API 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # shyftai/WEBOS
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 38 · NOASSERTION · 推送 2026-03-27 · [GitHub](https://github.com/shyftai/WEBOS) · [官网](https://shyft.ai) · 组织维护
 
 **把 Claude Code 变成网络内容运营系统的命令集与工作流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shyftai/WEBOS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-30 38 → 2026-12-29 38（+0）
+2026-12-01 38 → 2026-12-31 38（+0）
 
 
 ---

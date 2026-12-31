@@ -1,6 +1,6 @@
 # mikenguyen13/data_analysis
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 102 · TeX · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/mikenguyen13/data_analysis) · [官网](https://bookdown.org/mike/data_analysis/) · 个人维护
 
 **面向零基础读者的数据分析/因果推断/计量经济学开源在线书**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mikenguyen13/data_analysis 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-31"]
     y-axis "stars" 100 --> 103
     line [101, 102, 102]
 ```
 
-2026-11-30 101 → 2026-12-29 102（+1）
+2026-12-01 101 → 2026-12-31 102（+1）
 
 
 ---

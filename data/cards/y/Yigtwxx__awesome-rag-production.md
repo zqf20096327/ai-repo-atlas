@@ -1,6 +1,6 @@
 # Yigtwxx/awesome-rag-production
 
-⭐ 307 · Python · CC0-1.0 · 推送 2026-12-20 · [GitHub](https://github.com/Yigtwxx/awesome-rag-production) · [官网](https://yigtwxx.github.io/awesome-rag-production/) · 个人维护
+⭐ 309 · Python · CC0-1.0 · 推送 2026-12-20 · [GitHub](https://github.com/Yigtwxx/awesome-rag-production) · [官网](https://yigtwxx.github.io/awesome-rag-production/) · 个人维护
 
 **面向工程师的生产级 RAG 工具与最佳实践清单**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Yigtwxx/awesome-rag-production 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 299 --> 309
-    line [300, 301, 302, 304, 305, 306, 307, 308, 307, 307]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 299 --> 310
+    line [300, 301, 302, 304, 305, 306, 307, 308, 307, 309]
 ```
 
-2026-12-01 300 → 2026-12-30 307（+7）
+2026-12-02 300 → 2026-12-31 309（+9）
 
 
 ---

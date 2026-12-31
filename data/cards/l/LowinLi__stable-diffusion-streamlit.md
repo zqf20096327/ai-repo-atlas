@@ -1,6 +1,6 @@
 # LowinLi/stable-diffusion-streamlit
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 52 · Python · NOASSERTION · 推送 2026-02-07 · [GitHub](https://github.com/LowinLi/stable-diffusion-streamlit) · 个人维护 · 中文 README
 
 **量化版 Stable Diffusion 文生图 Web 应用，内存占用降 75%**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LowinLi/stable-diffusion-streamlit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-30 52 → 2026-12-29 52（+0）
+2026-12-01 52 → 2026-12-31 52（+0）
 
 
 ---

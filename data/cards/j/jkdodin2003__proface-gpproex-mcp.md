@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "jkdodin2003/proface-gpproex-mcp 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
+    title "jkdodin2003/proface-gpproex-mcp 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-30", "2026-12-31"]
     y-axis "stars" 14 --> 18
-    line [15, 17]
+    line [15, 17, 17]
 ```
 
-2026-12-27 15 → 2026-12-30 17（+2）
+2026-12-27 15 → 2026-12-31 17（+2）
 
 
 ---

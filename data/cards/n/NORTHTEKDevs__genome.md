@@ -1,6 +1,6 @@
 # NORTHTEKDevs/genome
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/NORTHTEKDevs/genome) · [官网](https://northtek.io) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/NORTHTEKDevs/genome) · [官网](https://northtek.io) · 组织维护
 
 **给 AI agent 的本地可审计记忆层：零 LLM 调用写入**
 
@@ -47,12 +47,12 @@ GENOME 是面向 AI agent 的持久记忆库：写入路径仅做本地嵌入（
 ```mermaid
 xychart-beta
     title "NORTHTEKDevs/genome 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-26", "2026-12-31"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-12-01 12 → 2026-12-30 14（+2）
+2026-12-02 12 → 2026-12-31 14（+2）
 
 
 ---

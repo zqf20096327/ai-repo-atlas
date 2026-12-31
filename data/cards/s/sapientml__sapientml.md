@@ -1,6 +1,6 @@
 # sapientml/sapientml
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 445 · Python · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/sapientml/sapientml) · [官网](https://sapientml.io/) · 组织维护
 
 **表格数据生成式 AutoML：自动产出预测任务的 ML 流水线**
 
@@ -11,7 +11,7 @@ SapientML 是面向表格数据的 AutoML 库：从已有数据集与人工编�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ SapientML 是面向表格数据的 AutoML 库：从已有数据集与人工编�
 ```mermaid
 xychart-beta
     title "sapientml/sapientml 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-16", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-16", "2026-12-23", "2026-12-31"]
     y-axis "stars" 444 --> 448
     line [446, 447, 446, 445, 445]
 ```
 
-2026-11-30 446 → 2026-12-29 445（-1）
+2026-12-01 446 → 2026-12-31 445（-1）
 
 
 ---

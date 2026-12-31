@@ -1,6 +1,6 @@
 # lqhl/vectordb-comparison
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · HTML · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/lqhl/vectordb-comparison) · [官网](https://vectordb.lqhl.me/) · 个人维护
 
 **向量数据库特性与性能对比清单，助选型决策**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lqhl/vectordb-comparison 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-23 11 → 2026-12-29 11（+0）
+2026-12-23 11 → 2026-12-31 11（+0）
 
 
 ---

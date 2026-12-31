@@ -1,6 +1,6 @@
 # giacbrd/SmartPipeline
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 28 · Python · LGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/giacbrd/SmartPipeline) · [官网](https://smartpipeline.readthedocs.io) · 个人维护
 
 **给开发者的轻量数据流水线框架：阶段化构建健壮 ETL**
 
@@ -11,7 +11,7 @@ Python 数据流水线框架：将每个任务封装为 pipeline stage，按生�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Python 数据流水线框架：将每个任务封装为 pipeline stage，按生�
 ```mermaid
 xychart-beta
     title "giacbrd/SmartPipeline 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # google/allocation-instrumenter
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 491 · Java · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/google/allocation-instrumenter) · 组织维护
 
 **Java 字节码改写 agent：为每次内存分配注入回调**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "google/allocation-instrumenter 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-24", "2026-12-31"]
     y-axis "stars" 489 --> 492
     line [491, 490, 491, 491]
 ```
 
-2026-11-30 491 → 2026-12-29 491（+0）
+2026-12-01 491 → 2026-12-31 491（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # neuronets/nobrainer
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 167 · Python · NOASSERTION · 推送 2026-04-14 · [GitHub](https://github.com/neuronets/nobrainer) · 组织维护
 
 **3D 脑图像深度学习框架：分割/生成/贝叶斯建模**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "neuronets/nobrainer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 166 --> 168
     line [167, 167]
 ```
 
-2026-11-30 167 → 2026-12-29 167（+0）
+2026-12-01 167 → 2026-12-31 167（+0）
 
 
 ---

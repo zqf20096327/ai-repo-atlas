@@ -1,6 +1,6 @@
 # ant-intl/Code2Skill
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 469 · Python · 推送 2026-12-25 · [GitHub](https://github.com/ant-intl/Code2Skill) · [官网](https://ant-intl.github.io/Code2Skill/) · 组织维护
 
 **从源码合成可验证 agent 过程性技能的流水线与技能库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ant-intl/Code2Skill 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 428 --> 432
-    line [429, 431, 431]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 425 --> 473
+    line [429, 431, 469]
 ```
 
-2026-12-26 429 → 2026-12-29 431（+2）
+2026-12-26 429 → 2026-12-31 469（+40）
 
 
 ---

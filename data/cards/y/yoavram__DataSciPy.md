@@ -1,6 +1,6 @@
 # yoavram/DataSciPy
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · Jupyter Notebook · 推送 2026-11-23 · [GitHub](https://github.com/yoavram/DataSciPy) · 个人维护
 
 **Python 深度学习研讨会材料：Jupyter 讲义与环境配置**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "yoavram/DataSciPy 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

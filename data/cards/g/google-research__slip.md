@@ -1,6 +1,6 @@
 # google-research/slip
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 20 · Python · 推送 2026-10-29 · [GitHub](https://github.com/google-research/slip) · 组织维护
 
 **面向科研的蛋白质序列合成适应度工程沙盒环境**
 
@@ -44,12 +44,12 @@ SLIP（Synthetic Landscape Inference for Proteins）是一个用合成适应度�
 ```mermaid
 xychart-beta
     title "google-research/slip 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-13", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-13 20 → 2026-12-29 20（+0）
+2026-12-13 20 → 2026-12-31 20（+0）
 
 
 ---

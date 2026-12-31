@@ -1,6 +1,6 @@
 # nickpadd/EuropeanFootballLeaguePredictor
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 75 · Python · MIT · 推送 2026-02-17 · [GitHub](https://github.com/nickpadd/EuropeanFootballLeaguePredictor) · [官网](https://nickpadd.github.io/EuropeanFootballLeaguePredictor/Home.html) · 个人维护
 
 **欧洲五大联赛足球比赛结果预测的机器学习/统计模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "nickpadd/EuropeanFootballLeaguePredictor 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 73 --> 75
-    line [74, 74]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 73 --> 76
+    line [74, 75]
 ```
 
-2026-11-30 74 → 2026-12-29 74（+0）
+2026-12-01 74 → 2026-12-31 75（+1）
 
 
 ---

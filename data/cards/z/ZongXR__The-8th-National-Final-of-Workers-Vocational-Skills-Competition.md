@@ -1,6 +1,6 @@
 # ZongXR/The-8th-National-Final-of-Workers-Vocational-Skills-Competition
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 40 · Jupyter Notebook · GPL-3.0 · 推送 2026-09-29 · [GitHub](https://github.com/ZongXR/The-8th-National-Final-of-Workers-Vocational-Skills-Competition) · [官网](https://ldjj.acftu.org/wjytzgg/202406/P020240604573052992218.pdf) · 个人维护 · 中文 README
 
 **第八届全国职工职业技能大赛人工智能训练师赛项技术文件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZongXR/The-8th-National-Final-of-Workers-Vocational-Skills-Competition 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
     y-axis "stars" 38 --> 41
     line [39, 40, 40]
 ```
 
-2026-11-30 39 → 2026-12-29 40（+1）
+2026-12-01 39 → 2026-12-31 40（+1）
 
 
 ---

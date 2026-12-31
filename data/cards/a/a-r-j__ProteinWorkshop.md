@@ -1,6 +1,6 @@
 # a-r-j/ProteinWorkshop
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 284 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/a-r-j/ProteinWorkshop) · [官网](https://proteins.sh/) · 个人维护
 
 **面向蛋白质结构表征学习的基准评测框架（ICLR 2024）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "a-r-j/ProteinWorkshop 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 280 --> 284
-    line [281, 282, 283, 283]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 280 --> 285
+    line [281, 282, 283, 284]
 ```
 
-2026-11-30 281 → 2026-12-29 283（+2）
+2026-12-01 281 → 2026-12-31 284（+3）
 
 
 ---

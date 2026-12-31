@@ -1,6 +1,6 @@
 # shofiahmed69/jarvis_AI_Assistant_by_livekit
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Python · 推送 2026-02-08 · [GitHub](https://github.com/shofiahmed69/jarvis_AI_Assistant_by_livekit) · 个人维护
 
 **基于 LiveKit 的实时语音助手：天气查询与网络搜索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shofiahmed69/jarvis_AI_Assistant_by_livekit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

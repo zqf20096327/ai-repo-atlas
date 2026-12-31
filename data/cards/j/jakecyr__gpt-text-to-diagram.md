@@ -1,6 +1,6 @@
 # jakecyr/gpt-text-to-diagram
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · TypeScript · 推送 2026-12-19 · [GitHub](https://github.com/jakecyr/gpt-text-to-diagram) · 个人维护
 
 **用 GPT 模型从文本描述生成软件设计图**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jakecyr/gpt-text-to-diagram 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-21 17 → 2026-12-29 17（+0）
+2026-12-21 17 → 2026-12-31 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # NattoCB/dsh-plugin-memory
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-08-21 · [GitHub](https://github.com/NattoCB/dsh-plugin-memory) · 个人维护 · 中文 README
 
 **给 DSH agent 加持久化五层记忆的插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness (DSH) 的记忆插件：以用户画像、项目索引+主题�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DeepSeek Harness (DSH) 的记忆插件：以用户画像、项目索引+主题�
 ```mermaid
 xychart-beta
     title "NattoCB/dsh-plugin-memory 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-24 16 → 2026-12-29 16（+0）
+2026-12-24 16 → 2026-12-31 16（+0）
 
 
 ---

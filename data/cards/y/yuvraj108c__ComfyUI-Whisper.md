@@ -1,6 +1,6 @@
 # yuvraj108c/ComfyUI-Whisper
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 286 · Python · NOASSERTION · 推送 2026-06-07 · [GitHub](https://github.com/yuvraj108c/ComfyUI-Whisper) · 个人维护
 
 **ComfyUI 的 Whisper 节点：转录音频并为视频生成字幕**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点集合，提供 Apply Whisper（音频转录并输出分�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ComfyUI 自定义节点集合，提供 Apply Whisper（音频转录并输出分�
 ```mermaid
 xychart-beta
     title "yuvraj108c/ComfyUI-Whisper 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 283 --> 286
-    line [284, 285, 285]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 283 --> 287
+    line [284, 285, 286]
 ```
 
-2026-11-30 284 → 2026-12-29 285（+1）
+2026-12-01 284 → 2026-12-31 286（+2）
 
 
 ---

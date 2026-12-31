@@ -1,6 +1,6 @@
 # CombineProsecutor/free-ai-api-proxy
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · Go · 推送 2026-11-30 · [GitHub](https://github.com/CombineProsecutor/free-ai-api-proxy) · 组织维护
 
 **给开发者统一代理与路由多家 AI 模型请求的网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CombineProsecutor/free-ai-api-proxy 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-12", "2026-12-17", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-12", "2026-12-17", "2026-12-19", "2026-12-31"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 12, 12]
+    line [10, 11, 12, 13, 12, 13]
 ```
 
-2026-11-30 10 → 2026-12-29 12（+2）
+2026-12-01 10 → 2026-12-31 13（+3）
 
 
 ---

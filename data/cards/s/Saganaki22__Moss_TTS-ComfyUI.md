@@ -1,6 +1,6 @@
 # Saganaki22/Moss_TTS-ComfyUI
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 31 · Python · 推送 2026-06-28 · [GitHub](https://github.com/Saganaki22/Moss_TTS-ComfyUI) · [官网](https://github.com/OpenMOSS/MOSS-TTS) · 个人维护 · 中文 README
 
 **MOSS-TTS v1.5 的 ComfyUI 节点包：本地 48kHz 立体声语音生成与克隆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Saganaki22/Moss_TTS-ComfyUI 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

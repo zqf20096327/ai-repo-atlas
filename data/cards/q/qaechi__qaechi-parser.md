@@ -1,6 +1,6 @@
 # qaechi/qaechi-parser
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/qaechi/qaechi-parser) · [官网](https://qaechi.github.io/qaechi-parser/) · 个人维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/qaechi/qaechi-parser) · [官网](https://qaechi.github.io/qaechi-parser/) · 个人维护 · 中文 README
 
 **给 RAG/业务系统的取证式文档抽取库：每个值带引文和页码**
 
@@ -47,12 +47,12 @@ qaechi 框架的抽取层：读取 PDF/PPTX/XLSX/CSV/DOCX/HWPX/HTML 等文档，
 ```mermaid
 xychart-beta
     title "qaechi/qaechi-parser 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-25 3 → 2026-12-30 3（+0）
+2026-12-25 3 → 2026-12-31 3（+0）
 
 
 ---

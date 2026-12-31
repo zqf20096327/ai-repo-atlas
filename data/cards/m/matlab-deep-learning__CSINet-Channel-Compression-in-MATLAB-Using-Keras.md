@@ -1,6 +1,6 @@
 # matlab-deep-learning/CSINet-Channel-Compression-in-MATLAB-Using-Keras
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · MATLAB · NOASSERTION · 推送 2026-09-16 · [GitHub](https://github.com/matlab-deep-learning/CSINet-Channel-Compression-in-MATLAB-Using-Keras) · [官网](https://www.mathworks.com/products/communications.html) · 组织维护
 
 **MATLAB+Keras 联合执行示例：CSINet 信道压缩对 MIMO 预编码的影响仿真**
 
@@ -11,7 +11,7 @@ MathWorks 官方示例，演示 MATLAB 与 Python 共同执行的工作流：用
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ MathWorks 官方示例，演示 MATLAB 与 Python 共同执行的工作流：用
 ```mermaid
 xychart-beta
     title "matlab-deep-learning/CSINet-Channel-Compression-in-MATLAB-Using-Keras 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

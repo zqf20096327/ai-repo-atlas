@@ -1,6 +1,6 @@
 # jonortega20/fantasybot
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · Python · 推送 2026-12-12 · [GitHub](https://github.com/jonortega20/fantasybot) · 个人维护
 
 **LALIGA Fantasy 自主代理：读盘、决策并自动操作阵容与出价**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jonortega20/fantasybot 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-31"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-11-30 30 → 2026-12-29 31（+1）
+2026-12-01 30 → 2026-12-31 31（+1）
 
 
 ---

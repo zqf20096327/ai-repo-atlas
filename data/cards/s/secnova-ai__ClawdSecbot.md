@@ -1,6 +1,6 @@
 # secnova-ai/ClawdSecbot
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 93 · Go · GPL-3.0 · 推送 2026-07-23 · [GitHub](https://github.com/secnova-ai/ClawdSecbot) · [官网](https://bot.secnova.ai) · 组织维护 · 中文 README
 
 **本地 AI Bot 终端 agent 的安全防护层：代理、沙箱与审计**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "secnova-ai/ClawdSecbot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 92 --> 94
     line [93, 93]
 ```
 
-2026-11-30 93 → 2026-12-29 93（+0）
+2026-12-01 93 → 2026-12-31 93（+0）
 
 
 ---

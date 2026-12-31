@@ -1,6 +1,6 @@
 # ggml-org/llama-brand
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Svelte · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/ggml-org/llama-brand) · [官网](https://ggml-org-llama-brand-storybook.static.hf.space) · 组织维护
 
 **Llama 与 llama.cpp 的官方品牌素材包**
 
@@ -11,7 +11,7 @@ ggml-org 维护的 Llama.app 与 llama.cpp 品牌资产仓库：提供 logo（SV
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ggml-org 维护的 Llama.app 与 llama.cpp 品牌资产仓库：提供 logo（SV
 ```mermaid
 xychart-beta
     title "ggml-org/llama-brand 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-09", "2026-12-31"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-11-30 12 → 2026-12-29 14（+2）
+2026-12-01 12 → 2026-12-31 14（+2）
 
 
 ---

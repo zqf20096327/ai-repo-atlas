@@ -1,6 +1,6 @@
 # qdrant/contexto
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · JavaScript · 推送 2026-09-04 · [GitHub](https://github.com/qdrant/contexto) · 个人维护
 
 **用词向量求解 contexto.me 游戏的脚本**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "qdrant/contexto 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-31 11（+1）
 
 
 ---

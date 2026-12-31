@@ -1,6 +1,6 @@
 # eastriverlee/LLM.swift
 
-⭐ 883 · Swift · MIT · 推送 2026-07-19 · [GitHub](https://github.com/eastriverlee/LLM.swift) · 个人维护
+⭐ 882 · Swift · MIT · 推送 2026-07-19 · [GitHub](https://github.com/eastriverlee/LLM.swift) · 个人维护
 
 **苹果全平台本地 LLM 推理的 Swift 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eastriverlee/LLM.swift 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-23", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 882 --> 886
-    line [885, 884, 883, 883]
+    x-axis ["2026-12-02", "2026-12-23", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 881 --> 886
+    line [885, 884, 883, 882]
 ```
 
-2026-12-01 885 → 2026-12-30 883（-2）
+2026-12-02 885 → 2026-12-31 882（-3）
 
 
 ---

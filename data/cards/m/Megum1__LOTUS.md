@@ -1,6 +1,6 @@
 # Megum1/LOTUS
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-04-17 · [GitHub](https://github.com/Megum1/LOTUS) · [官网](https://www.cs.purdue.edu/homes/cheng535/) · 个人维护
 
 **CVPR'24 论文 LOTUS 官方 PyTorch 实现：子划分后门攻击**
 
@@ -11,7 +11,7 @@ CVPR 2024 论文 LOTUS（通过子划分实现逃逸与韧性后门攻击）的 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ CVPR 2024 论文 LOTUS（通过子划分实现逃逸与韧性后门攻击）的 
 ```mermaid
 xychart-beta
     title "Megum1/LOTUS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ekkonwork/free-comfyui-colab-pack
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Jupyter Notebook · NOASSERTION · 推送 2026-10-06 · [GitHub](https://github.com/ekkonwork/free-comfyui-colab-pack) · 个人维护
 
 **免费 Colab 上运行热门 ComfyUI 工作流的笔记本合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ekkonwork/free-comfyui-colab-pack 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-30 20 → 2026-12-29 21（+1）
+2026-12-01 20 → 2026-12-31 21（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # LdDl/gan-go
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 87 · Go · 推送 2026-08-19 · [GitHub](https://github.com/LdDl/gan-go) · 个人维护
 
 **Go 语言 GAN 示例库：用 Gorgonia 构建生成对抗网络**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LdDl/gan-go 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 86 --> 88
     line [87, 87]
 ```
 
-2026-11-30 87 → 2026-12-29 87（+0）
+2026-12-01 87 → 2026-12-31 87（+0）
 
 
 ---

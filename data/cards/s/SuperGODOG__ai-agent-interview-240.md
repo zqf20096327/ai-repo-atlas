@@ -1,6 +1,6 @@
 # SuperGODOG/ai-agent-interview-240
 
-⭐ 97 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/SuperGODOG/ai-agent-interview-240) · 个人维护 · 中文 README
+⭐ 98 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/SuperGODOG/ai-agent-interview-240) · 个人维护 · 中文 README
 
 **AI Agent 求职者的面试题库：729 道真题+八股+模拟面试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SuperGODOG/ai-agent-interview-240 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-26", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 90 --> 98
-    line [91, 92, 94, 95, 96, 97, 97]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-26", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 90 --> 99
+    line [91, 92, 94, 95, 96, 97, 98]
 ```
 
-2026-12-01 91 → 2026-12-30 97（+6）
+2026-12-02 91 → 2026-12-31 98（+7）
 
 
 ---

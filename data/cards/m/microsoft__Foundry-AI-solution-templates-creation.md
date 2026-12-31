@@ -1,6 +1,6 @@
 # microsoft/Foundry-AI-solution-templates-creation
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · MIT · 推送 2026-04-23 · [GitHub](https://github.com/microsoft/Foundry-AI-solution-templates-creation) · 组织维护
 
 **面向 AI 编码 agent 的 Azure 项目脚手架生成技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Foundry-AI-solution-templates-creation 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

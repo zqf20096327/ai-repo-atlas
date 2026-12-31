@@ -1,6 +1,6 @@
 # recogna-lab/opytimizer
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/recogna-lab/opytimizer) · [官网](https://recogna-lab.github.io/opytimizer/) · 组织维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/recogna-lab/opytimizer) · [官网](https://recogna-lab.github.io/opytimizer/) · 组织维护
 
 **元启发式优化算法 Python 库：求解单/多目标优化问题**
 
@@ -46,12 +46,12 @@ Opytimizer 提供元启发式优化算法的 Python 实现，支持单目标与�
 ```mermaid
 xychart-beta
     title "recogna-lab/opytimizer 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-12-01 26 → 2026-12-30 26（+0）
+2026-12-02 26 → 2026-12-31 26（+0）
 
 
 ---

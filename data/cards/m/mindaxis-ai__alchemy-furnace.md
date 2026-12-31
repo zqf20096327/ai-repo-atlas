@@ -1,6 +1,6 @@
 # mindaxis-ai/alchemy-furnace
 
-⭐ 63 · Go · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/mindaxis-ai/alchemy-furnace) · [官网](https://mindaxis-ai.pages.dev/alchemy-furnace/) · 个人维护 · 中文 README
+⭐ 64 · Go · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/mindaxis-ai/alchemy-furnace) · [官网](https://mindaxis-ai.pages.dev/alchemy-furnace/) · 个人维护 · 中文 README
 
 **构建并炼成人格化 AI 对话体的桌面工作台**
 
@@ -47,12 +47,12 @@ Alchemy Furnace 是一个 Wails 桌面应用，用于将语言风格、思维习
 ```mermaid
 xychart-beta
     title "mindaxis-ai/alchemy-furnace 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-30"]
-    y-axis "stars" 59 --> 64
-    line [60, 63, 63]
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 59 --> 65
+    line [60, 63, 64]
 ```
 
-2026-12-01 60 → 2026-12-30 63（+3）
+2026-12-02 60 → 2026-12-31 64（+4）
 
 
 ---

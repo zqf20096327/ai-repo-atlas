@@ -1,6 +1,6 @@
 # microsoft/frontiertour27-ILL335-building-deploying-ai-agents-with-microsoft-foundry
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 31 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/frontiertour27-ILL335-building-deploying-ai-agents-with-microsoft-foundry) · 组织维护
 
 **Microsoft Foundry 构建/部署托管 AI Agent 的动手实验教程**
 
@@ -11,7 +11,7 @@ Frontier Tour 2027 会话 ILL335 的实验仓库：以虚构药企 Caldova 的 B
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Frontier Tour 2027 会话 ILL335 的实验仓库：以虚构药企 Caldova 的 B
 ```mermaid
 xychart-beta
     title "microsoft/frontiertour27-ILL335-building-deploying-ai-agents-with-microsoft-foundry 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-12", "2026-12-31"]
     y-axis "stars" 22 --> 32
     line [23, 25, 31, 31]
 ```
 
-2026-11-30 23 → 2026-12-29 31（+8）
+2026-12-01 23 → 2026-12-31 31（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # SakethKanchi/parley
 
-⭐ 40 · Rust · ISC · 推送 2026-12-29 · [GitHub](https://github.com/SakethKanchi/parley) · [官网](https://sakethkanchi.github.io/parley-landing/) · 个人维护
+⭐ 40 · Rust · ISC · 推送 2026-12-30 · [GitHub](https://github.com/SakethKanchi/parley) · [官网](https://sakethkanchi.github.io/parley-landing/) · 个人维护
 
 **自托管 Discord 机器人：录音、本地转录并生成结构化会议笔记**
 
@@ -46,12 +46,12 @@ Node.js 编写的自托管 Discord 语音会议机器人：自动加入语音频
 ```mermaid
 xychart-beta
     title "SakethKanchi/parley 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-17", "2026-12-20", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-17", "2026-12-20", "2026-12-24", "2026-12-31"]
     y-axis "stars" 35 --> 41
     line [36, 37, 38, 39, 40, 40]
 ```
 
-2026-12-01 36 → 2026-12-30 40（+4）
+2026-12-02 36 → 2026-12-31 40（+4）
 
 
 ---

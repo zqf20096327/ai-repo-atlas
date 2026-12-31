@@ -1,6 +1,6 @@
 # Meeting-BaaS/speaking-meeting-bot
 
-⭐ 62 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Meeting-BaaS/speaking-meeting-bot) · 组织维护
+⭐ 62 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Meeting-BaaS/speaking-meeting-bot) · 组织维护
 
 **基于 MeetingBaas 与 Pipecat 构建可加入线上会议的语音 AI 机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Meeting-BaaS/speaking-meeting-bot 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-12-01 62 → 2026-12-30 62（+0）
+2026-12-02 62 → 2026-12-31 62（+0）
 
 
 ---

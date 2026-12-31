@@ -1,6 +1,6 @@
 # Devinterview-io/time-series-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 46 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/time-series-interview-questions) · 组织维护
 
 **时间序列面试题与答案合集（50 题，2026 版）**
 
@@ -44,12 +44,12 @@ Devinterview.io 维护的机器学习与数据科学面试准备资料：以问�
 ```mermaid
 xychart-beta
     title "Devinterview-io/time-series-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-30 46 → 2026-12-29 46（+0）
+2026-12-01 46 → 2026-12-31 46（+0）
 
 
 ---

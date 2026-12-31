@@ -1,6 +1,6 @@
 # bentoml/BentoSentenceTransformers
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · Python · 推送 2026-12-10 · [GitHub](https://github.com/bentoml/BentoSentenceTransformers) · 组织维护
 
 **用 BentoML 构建 SentenceTransformers 文本嵌入推理 API 的示例项目**
 
@@ -46,12 +46,12 @@ BentoML 官方示例项目，演示如何将 SentenceTransformers 模型 all-Min
 ```mermaid
 xychart-beta
     title "bentoml/BentoSentenceTransformers 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

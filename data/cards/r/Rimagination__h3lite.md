@@ -1,6 +1,6 @@
 # Rimagination/h3lite
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 555 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Rimagination/h3lite) · 个人维护 · 中文 README
 
 **用 MiniMax H3 和 ComfyUI 在本机生成有声视频的 Codex 技能集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rimagination/h3lite 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 546 --> 553
-    line [547, 552, 552]
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 546 --> 556
+    line [547, 552, 555]
 ```
 
-2026-12-21 547 → 2026-12-29 552（+5）
+2026-12-21 547 → 2026-12-31 555（+8）
 
 
 ---

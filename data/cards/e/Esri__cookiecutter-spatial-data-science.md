@@ -1,6 +1,6 @@
 # Esri/cookiecutter-spatial-data-science
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 42 · Python · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/Esri/cookiecutter-spatial-data-science) · [官网](https://esri.github.io/cookiecutter-spatial-data-science/) · 组织维护
 
 **地理+数据科学项目的 Cookiecutter 项目模板**
 
@@ -11,7 +11,7 @@ Esri 维护的 Cookiecutter 模板，用于生成结合地理学与数据科学�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Esri 维护的 Cookiecutter 模板，用于生成结合地理学与数据科学�
 ```mermaid
 xychart-beta
     title "Esri/cookiecutter-spatial-data-science 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 42（+0）
 
 
 ---

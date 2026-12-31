@@ -1,6 +1,6 @@
 # christianjianelli/yaai
 
-⭐ 35 · ABAP · MIT · 推送 2026-12-29 · [GitHub](https://github.com/christianjianelli/yaai) · 个人维护
+⭐ 35 · ABAP · MIT · 推送 2026-12-30 · [GitHub](https://github.com/christianjianelli/yaai) · 个人维护
 
 **为 ABAP/SAP 环境接入多个 LLM API 并开发 AI Agent 的工具库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "christianjianelli/yaai 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-27", "2026-12-31"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-12-01 34 → 2026-12-30 35（+1）
+2026-12-02 34 → 2026-12-31 35（+1）
 
 
 ---

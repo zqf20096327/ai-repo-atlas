@@ -1,6 +1,6 @@
 # chengchingwen/Transformers.jl
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 574 · Julia · MIT · 推送 2026-10-24 · [GitHub](https://github.com/chengchingwen/Transformers.jl) · 个人维护
 
 **Julia 语言基于 Flux.jl 的 Transformer 模型实现库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "chengchingwen/Transformers.jl 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 572 --> 574
-    line [573, 573]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 572 --> 575
+    line [573, 574]
 ```
 
-2026-11-30 573 → 2026-12-29 573（+0）
+2026-12-01 573 → 2026-12-31 574（+1）
 
 
 ---

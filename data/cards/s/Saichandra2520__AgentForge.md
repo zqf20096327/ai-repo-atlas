@@ -46,12 +46,12 @@ create-agent-app（AgentForge）是一个 Python CLI 脚手架工具：通过交
 ```mermaid
 xychart-beta
     title "Saichandra2520/AgentForge 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-12-01 21 → 2026-12-30 21（+0）
+2026-12-02 21 → 2026-12-31 21（+0）
 
 
 ---

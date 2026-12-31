@@ -1,6 +1,6 @@
 # derevirn/renewcast
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 42 · Jupyter Notebook · 推送 2026-12-16 · [GitHub](https://github.com/derevirn/renewcast) · [官网](http://renewcast.giannis.io) · 个人维护
 
 **欧盟各国可再生能源发电量预测的 Streamlit 仪表盘应用**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "derevirn/renewcast 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 42（+0）
 
 
 ---

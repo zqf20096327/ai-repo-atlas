@@ -1,6 +1,6 @@
 # posit-dev/pointblank
 
-⭐ 603 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/posit-dev/pointblank) · [官网](https://posit-dev.github.io/pointblank/) · 组织维护
+⭐ 604 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/posit-dev/pointblank) · [官网](https://posit-dev.github.io/pointblank/) · 组织维护
 
 **面向数据团队的多后端数据质量校验与监控 Python 库**
 
@@ -46,13 +46,13 @@ Python 数据校验库：用户以校验步骤计划的形式声明数据应满�
 
 ```mermaid
 xychart-beta
-    title "posit-dev/pointblank 星数(近 8 点)"
-    x-axis ["2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 500 --> 612
-    line [509, 566, 586, 595, 596, 597, 598, 603]
+    title "posit-dev/pointblank 星数(近 9 点)"
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 500 --> 613
+    line [509, 566, 586, 595, 596, 597, 598, 603, 604]
 ```
 
-2026-12-13 509 → 2026-12-30 603（+94）
+2026-12-13 509 → 2026-12-31 604（+95）
 
 
 ---

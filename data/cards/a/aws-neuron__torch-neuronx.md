@@ -1,6 +1,6 @@
 # aws-neuron/torch-neuronx
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 145 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/aws-neuron/torch-neuronx) · [官网](https://awsdocs-neuron.readthedocs-hosted.com/en/latest/torch/index.html) · 组织维护
 
 **给开发者在 AWS Trainium 芯片上运行/训练 PyTorch 模型的后端**
 
@@ -11,7 +11,7 @@ torch-neuronx 是 AWS Trainium 的原生 PyTorch 后端，通过 PrivateUse1 机
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ torch-neuronx 是 AWS Trainium 的原生 PyTorch 后端，通过 PrivateUse1 机
 ```mermaid
 xychart-beta
     title "aws-neuron/torch-neuronx 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-14", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-14", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-31"]
     y-axis "stars" 139 --> 146
     line [141, 140, 141, 142, 143, 144, 145, 145]
 ```
 
-2026-11-30 141 → 2026-12-29 145（+4）
+2026-12-01 141 → 2026-12-31 145（+4）
 
 
 ---

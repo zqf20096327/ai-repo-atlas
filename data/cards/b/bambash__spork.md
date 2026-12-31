@@ -1,6 +1,6 @@
 # bambash/spork
 
-⭐ 3 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/bambash/spork) · [官网](https://rtxspork.com/) · 个人维护
+⭐ 3 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/bambash/spork) · [官网](https://rtxspork.com/) · 个人维护
 
 **在 RTX Spark/Blackwell 上运行 Basalt 引擎的本地推理服务器**
 
@@ -46,12 +46,12 @@ Spork 是一个本地 LLM 推理服务管理工具：运行 Basalt 引擎，按�
 ```mermaid
 xychart-beta
     title "bambash/spork 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-26", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-26 3 → 2026-12-30 3（+0）
+2026-12-26 3 → 2026-12-31 3（+0）
 
 
 ---

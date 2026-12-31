@@ -1,6 +1,6 @@
 # vornicx/Midas
 
-⭐ 14 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/vornicx/Midas) · [官网](https://midas.archic.es/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/vornicx/Midas) · [官网](https://midas.archic.es/) · 个人维护
 
 **给长周期 AI agent 的本地优先、可溯源、无 LLM 摄取的记忆层**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vornicx/Midas 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-01 14 → 2026-12-30 14（+0）
+2026-12-02 14 → 2026-12-31 14（+0）
 
 
 ---

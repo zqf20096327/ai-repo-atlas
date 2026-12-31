@@ -1,6 +1,6 @@
 # tanaymetry/leanpass
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/tanaymetry/leanpass) · [官网](https://leanpass.vercel.app) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/tanaymetry/leanpass) · [官网](https://leanpass.vercel.app) · 个人维护
 
 **轻量 NumPy 自动微分库，用于小规模神经网络实验与教学**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tanaymetry/leanpass 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-30"]
+    title "tanaymetry/leanpass 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-30", "2026-12-31"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-26 4 → 2026-12-30 5（+1）
+2026-12-26 4 → 2026-12-31 5（+1）
 
 
 ---

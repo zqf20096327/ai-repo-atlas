@@ -1,6 +1,6 @@
 # milaogou/HELIX
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · Python · BSD-3-Clause · 推送 2026-05-05 · [GitHub](https://github.com/milaogou/HELIX) · [官网](https://arxiv.org/abs/2605.02278) · 组织维护
 
 **面向科研者的时间序列缺失值填补模型 HELIX 官方实验代码**
 
@@ -11,7 +11,7 @@ ICML 2026 Spotlight 论文 HELIX 的官方实验代码库：提出可学习特�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ ICML 2026 Spotlight 论文 HELIX 的官方实验代码库：提出可学习特�
 ```mermaid
 xychart-beta
     title "milaogou/HELIX 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

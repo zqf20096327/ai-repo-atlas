@@ -1,6 +1,6 @@
 # Devinterview-io/explainable-ai-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/explainable-ai-interview-questions) · 组织维护
 
 **可解释 AI（XAI）面试问答集，面向 ML/数据科学求职者**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Devinterview-io/explainable-ai-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

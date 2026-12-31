@@ -1,6 +1,6 @@
 # ashleykleynhans/comfyui-docker
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 61 · Shell · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ashleykleynhans/comfyui-docker) · 个人维护
 
 **为开发者在 RunPod/本地以 Docker 部署 ComfyUI 的镜像**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ashleykleynhans/comfyui-docker 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 59 --> 62
     line [60, 61, 61]
 ```
 
-2026-11-30 60 → 2026-12-29 61（+1）
+2026-12-01 60 → 2026-12-31 61（+1）
 
 
 ---

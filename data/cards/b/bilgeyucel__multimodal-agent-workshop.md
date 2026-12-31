@@ -1,6 +1,6 @@
 # bilgeyucel/multimodal-agent-workshop
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Jupyter Notebook · MIT · 推送 2026-05-15 · [GitHub](https://github.com/bilgeyucel/multimodal-agent-workshop) · 个人维护
 
 **动手教程：用 Haystack 与 GPT-4o 构建多模态 AI agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bilgeyucel/multimodal-agent-workshop 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 16 --> 19
+    line [18, 17]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 17（-1）
 
 
 ---

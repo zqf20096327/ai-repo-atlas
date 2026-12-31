@@ -1,6 +1,6 @@
 # pathpy/pathpyG
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 63 · Python · AGPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/pathpy/pathpyG) · [官网](https://www.pathpy.net) · 组织维护
 
 **面向时序网络数据的 GPU 加速图学习与网络分析库**
 
@@ -11,7 +11,7 @@ pathpyG 是基于高阶 De Bruijn 图模型对时序数据进行因果结构建�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ pathpyG 是基于高阶 De Bruijn 图模型对时序数据进行因果结构建�
 ```mermaid
 xychart-beta
     title "pathpy/pathpyG 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 61 --> 64
     line [62, 63, 63]
 ```
 
-2026-11-30 62 → 2026-12-29 63（+1）
+2026-12-01 62 → 2026-12-31 63（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # niuniu-869/humanitys-last-math-book
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 20 · Python · CC-BY-SA-4.0 · 推送 2026-11-13 · [GitHub](https://github.com/niuniu-869/humanitys-last-math-book) · 个人维护 · 中文 README
 
 **AI 编写、随读者 Issue 迭代的开源数理基础教材，附答疑插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC-BY-SA-4.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "niuniu-869/humanitys-last-math-book 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-15", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-15", "2026-12-16", "2026-12-31"]
     y-axis "stars" 15 --> 21
     line [16, 17, 19, 20, 20]
 ```
 
-2026-11-30 16 → 2026-12-29 20（+4）
+2026-12-01 16 → 2026-12-31 20（+4）
 
 
 ---

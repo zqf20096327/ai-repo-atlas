@@ -1,6 +1,6 @@
 # mongodb-developer/event-venue-operator
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 76 · Python · MIT · 推送 2026-07-16 · [GitHub](https://github.com/mongodb-developer/event-venue-operator) · 组织维护
 
 **基于 MongoDB Atlas 的 agentic 场馆运营演示（三层记忆+混合检索）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mongodb-developer/event-venue-operator 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 75 --> 77
     line [76, 76]
 ```
 
-2026-11-30 76 → 2026-12-29 76（+0）
+2026-12-01 76 → 2026-12-31 76（+0）
 
 
 ---

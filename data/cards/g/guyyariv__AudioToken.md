@@ -1,6 +1,6 @@
 # guyyariv/AudioToken
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 89 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/guyyariv/AudioToken) · [官网](https://pages.cs.huji.ac.il/adiyoss-lab/AudioToken/) · 个人维护
 
 **音频生成图像的 PyTorch 官方实现：文本条件扩散模型适配音频输入**
 
@@ -11,7 +11,7 @@ InterSpeech 2023 论文 AudioToken 的官方 PyTorch 实现：将文本条件潜
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ InterSpeech 2023 论文 AudioToken 的官方 PyTorch 实现：将文本条件潜
 ```mermaid
 xychart-beta
     title "guyyariv/AudioToken 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 88 --> 90
     line [89, 89]
 ```
 
-2026-11-30 89 → 2026-12-29 89（+0）
+2026-12-01 89 → 2026-12-31 89（+0）
 
 
 ---

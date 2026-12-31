@@ -1,6 +1,6 @@
 # Alkush-Pipania/Carter
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · TypeScript · 推送 2026-01-06 · [GitHub](https://github.com/Alkush-Pipania/Carter) · [官网](https://www.2alabs.pro/) · 个人维护
 
 **链接收集与分享管理的 Next.js SaaS 项目（README 仅含脚手架默认说明）**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "Alkush-Pipania/Carter 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # NJUxlj/Chinese-MedQA-Qwen2
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 90 · Python · 推送 2026-04-29 · [GitHub](https://github.com/NJUxlj/Chinese-MedQA-Qwen2) · 个人维护 · 中文 README
 
 **Qwen2 后训练全流水线的医疗问答系统，含 RAG 与多 Agent 会诊**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NJUxlj/Chinese-MedQA-Qwen2 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 89 --> 91
     line [90, 90]
 ```
 
-2026-11-30 90 → 2026-12-29 90（+0）
+2026-12-01 90 → 2026-12-31 90（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # AdaptInfer/CompBioDatasetsForMachineLearning
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 213 · 推送 2026-09-02 · [GitHub](https://github.com/AdaptInfer/CompBioDatasetsForMachineLearning) · 组织维护
 
 **计算生物学机器学习数据集策展清单（13 类）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "AdaptInfer/CompBioDatasetsForMachineLearning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 211 --> 213
-    line [212, 212]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 211 --> 214
+    line [212, 213]
 ```
 
-2026-11-30 212 → 2026-12-29 212（+0）
+2026-12-01 212 → 2026-12-31 213（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # oracle/ai-optimizer
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 107 · Python · UPL-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/oracle/ai-optimizer) · [官网](https://www.oracle.com/database/ai-optimizer-toolkit/?source=:ex:tb:::::Githubrepo&SC=:ex:tb:::::Githubrepo&pcode=) · 组织维护
 
 **面向开发者的 Oracle AI Database GenAI 应用构建与评测平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | UPL-1.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "oracle/ai-optimizer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
-    y-axis "stars" 104 --> 107
-    line [105, 106, 106]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
+    y-axis "stars" 104 --> 108
+    line [105, 106, 107]
 ```
 
-2026-11-30 105 → 2026-12-29 106（+1）
+2026-12-01 105 → 2026-12-31 107（+2）
 
 
 ---

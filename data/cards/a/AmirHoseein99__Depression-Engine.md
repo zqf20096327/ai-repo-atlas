@@ -1,6 +1,6 @@
 # AmirHoseein99/Depression-Engine
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Python · 推送 2026-11-08 · [GitHub](https://github.com/AmirHoseein99/Depression-Engine) · 个人维护
 
 **基于语音活动与频谱图的抑郁症检测 Python 包（DAIC-WOZ）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AmirHoseein99/Depression-Engine 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: 给 DeepSeek Harness（DSH）的运行中任务加一位**独立的实时监督员**：主代理还在执行长工具或长回复时，你不用等它，直接在原生输入框里插话，就会立刻收到一条监督反馈；监督员同时判断该 **继续、纠偏还是叫停**。你
 > L109: - **不是免费本地规则。** 每次被接受的运行中 steer 会额外发起一次 `ctx.llm.stream`，复用 `agent.model.current()` 的 provider/model，`maxTokens: 7
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "L1yuxuan/dsh-live-feedback 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `d01eb01564a6` · [字段定义](../../DATASET.md)*

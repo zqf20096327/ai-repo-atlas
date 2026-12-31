@@ -1,6 +1,6 @@
 # MEgooneh/awesome-Iran-datasets
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 185 · 推送 2026-12-23 · [GitHub](https://github.com/MEgooneh/awesome-Iran-datasets) · 个人维护
 
 **伊朗/波斯语数据集策展清单，按 17 个类别组织链接**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MEgooneh/awesome-Iran-datasets 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-17", "2026-12-31"]
     y-axis "stars" 184 --> 186
     line [185, 185]
 ```
 
-2026-12-17 185 → 2026-12-29 185（+0）
+2026-12-17 185 → 2026-12-31 185（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # axondeepseg/axondeepseg
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 129 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/axondeepseg/axondeepseg) · [官网](https://axondeepseg.rtfd.io/) · 组织维护
 
 **显微图像中轴突与髓鞘分割的深度学习工具（Python/TensorFlow）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "axondeepseg/axondeepseg 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 128 --> 130
     line [129, 129]
 ```
 
-2026-11-30 129 → 2026-12-29 129（+0）
+2026-12-01 129 → 2026-12-31 129（+0）
 
 
 ---

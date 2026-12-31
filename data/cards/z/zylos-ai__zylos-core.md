@@ -1,6 +1,6 @@
 # zylos-ai/zylos-core
 
-⭐ 1,164 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zylos-ai/zylos-core) · [官网](https://zylos.ai) · 组织维护 · 中文 README
+⭐ 1,164 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/zylos-ai/zylos-core) · [官网](https://zylos.ai) · 组织维护 · 中文 README
 
 **在自有服务器上持久运行 AI Agent 的基础设施：记忆、定时与多渠道接入**
 
@@ -47,12 +47,12 @@ Zylos 在用户自己的 Linux 服务器或 Mac 上全天候运行 Claude Code�
 ```mermaid
 xychart-beta
     title "zylos-ai/zylos-core 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-30", "2026-12-31"]
     y-axis "stars" 1161 --> 1172
-    line [1167, 1169, 1170, 1171, 1162, 1163, 1164]
+    line [1169, 1170, 1171, 1162, 1163, 1164, 1164]
 ```
 
-2026-12-01 1,167 → 2026-12-30 1,164（-3）
+2026-12-02 1,169 → 2026-12-31 1,164（-5）
 
 
 ---

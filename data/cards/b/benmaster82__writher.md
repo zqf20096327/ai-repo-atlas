@@ -1,6 +1,6 @@
 # benmaster82/writher
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 94 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/benmaster82/writher) · [官网](https://getwrither.com/) · 个人维护
 
 **Windows 离线语音听写与语音助手：全本地运行，无云无遥测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "benmaster82/writher 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 93 --> 95
     line [94, 94]
 ```
 
-2026-11-30 94 → 2026-12-29 94（+0）
+2026-12-01 94 → 2026-12-31 94（+0）
 
 
 ---

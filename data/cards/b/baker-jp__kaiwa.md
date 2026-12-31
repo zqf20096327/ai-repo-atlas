@@ -1,6 +1,6 @@
 # baker-jp/kaiwa
 
-⭐ 8 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/baker-jp/kaiwa) · 个人维护
+⭐ 8 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/baker-jp/kaiwa) · 个人维护
 
 **本地运行的日语口语 AI 陪练桌面应用**
 
@@ -41,6 +41,18 @@ Kaiwa 是一个 Windows 桌面应用，用户对着麦克风说日语，应用�
 > L7: **Early alpha** · Windows only · Free app. Your AI provider may charge for use.
 > L11: Talk into your mic and she answers out loud in Japanese. She remembers what you talked about last time.
 > L81: Speech recognition and voice synthesis run on your PC. Your chosen AI receives your words as text, relevant memorie
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "baker-jp/kaiwa 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-30 8 → 2026-12-31 8（+0）
 
 
 ---

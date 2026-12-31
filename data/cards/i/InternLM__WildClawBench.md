@@ -1,6 +1,6 @@
 # InternLM/WildClawBench
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 541 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/InternLM/WildClawBench) · [官网](https://internlm.github.io/WildClawBench/) · 组织维护 · 中文 README
 
 **在真实 OpenClaw 环境中评测 AI agent 的 60 任务基准**
 
@@ -11,7 +11,7 @@ WildClawBench 将 agent 置于运行中的 OpenClaw 实例内，执行 60 个原
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ WildClawBench 将 agent 置于运行中的 OpenClaw 实例内，执行 60 个原
 ```mermaid
 xychart-beta
     title "InternLM/WildClawBench 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 535 --> 541
-    line [536, 537, 538, 539, 540, 540]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 535 --> 542
+    line [536, 537, 538, 539, 540, 541]
 ```
 
-2026-11-30 536 → 2026-12-29 540（+4）
+2026-12-01 536 → 2026-12-31 541（+5）
 
 
 ---

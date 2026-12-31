@@ -1,6 +1,6 @@
 # rekog-labs/MCP-Nest
 
-⭐ 738 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rekog-labs/MCP-Nest) · 组织维护
+⭐ 738 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/rekog-labs/MCP-Nest) · 组织维护
 
 **NestJS 模块：将应用暴露为 MCP 服务器（工具/资源/提示词）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rekog-labs/MCP-Nest 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-17", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-09", "2026-12-17", "2026-12-31"]
     y-axis "stars" 734 --> 739
     line [735, 736, 737, 738, 738]
 ```
 
-2026-12-01 735 → 2026-12-30 738（+3）
+2026-12-02 735 → 2026-12-31 738（+3）
 
 
 ---

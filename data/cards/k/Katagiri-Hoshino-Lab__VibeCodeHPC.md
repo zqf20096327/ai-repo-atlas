@@ -1,6 +1,6 @@
 # Katagiri-Hoshino-Lab/VibeCodeHPC
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 44 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/Katagiri-Hoshino-Lab/VibeCodeHPC) · 组织维护
 
 **多 AI 编程 CLI 协同的 HPC 代码自动调优框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Katagiri-Hoshino-Lab/VibeCodeHPC 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-30 44 → 2026-12-29 44（+0）
+2026-12-01 44 → 2026-12-31 44（+0）
 
 
 ---

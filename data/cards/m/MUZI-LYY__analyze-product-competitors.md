@@ -1,6 +1,6 @@
 # MUZI-LYY/analyze-product-competitors
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 19 · 推送 2026-08-17 · [GitHub](https://github.com/MUZI-LYY/analyze-product-competitors) · 个人维护 · 中文 README
 
 **给产品经理的 Codex 竞品分析技能：证据化对比并转化为产品机会**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MUZI-LYY/analyze-product-competitors 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

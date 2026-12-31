@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sherry0429/dsh-dafeiyu-workspace 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-30"]
+    title "sherry0429/dsh-dafeiyu-workspace 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-30", "2026-12-31"]
     y-axis "stars" 4 --> 7
-    line [5, 6]
+    line [5, 6, 6]
 ```
 
-2026-12-26 5 → 2026-12-30 6（+1）
+2026-12-26 5 → 2026-12-31 6（+1）
 
 
 ---

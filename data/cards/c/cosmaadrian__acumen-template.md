@@ -1,6 +1,6 @@
 # cosmaadrian/acumen-template
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · GPL-3.0 · 推送 2026-11-02 · [GitHub](https://github.com/cosmaadrian/acumen-template) · 个人维护
 
 **给深度学习科研人员提供开箱即用的 PyTorch 项目模板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cosmaadrian/acumen-template 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

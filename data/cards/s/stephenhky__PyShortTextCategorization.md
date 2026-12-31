@@ -1,6 +1,6 @@
 # stephenhky/PyShortTextCategorization
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 474 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/stephenhky/PyShortTextCategorization) · [官网](https://pypi.org/project/shorttext/) · 个人维护
 
 **短文本分类与挖掘的 Python 库，提供多种表示与分类算法**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stephenhky/PyShortTextCategorization 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 472 --> 475
     line [473, 474, 474]
 ```
 
-2026-11-30 473 → 2026-12-29 474（+1）
+2026-12-01 473 → 2026-12-31 474（+1）
 
 
 ---

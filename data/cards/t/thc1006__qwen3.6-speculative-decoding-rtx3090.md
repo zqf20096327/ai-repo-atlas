@@ -1,6 +1,6 @@
 # thc1006/qwen3.6-speculative-decoding-rtx3090
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/thc1006/qwen3.6-speculative-decoding-rtx3090) · 个人维护
 
 **RTX 3090 上 Qwen3.6 投机解码的实测数据与审计研究**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thc1006/qwen3.6-speculative-decoding-rtx3090 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-31 34（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # dolev31/ProactiveInquirer
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/dolev31/ProactiveInquirer) · [官网](https://dolev31.github.io/ProactiveInquirer/) · 组织维护
 
 **研究代码库：用需求图评测 agent 主动性并以 Q&D 训练提问器**
 
@@ -11,7 +11,7 @@ IBM 与魏茨曼科学研究所研究团队的论文配套代码：研究工具�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ IBM 与魏茨曼科学研究所研究团队的论文配套代码：研究工具�
 ```mermaid
 xychart-beta
     title "dolev31/ProactiveInquirer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-30 22 → 2026-12-29 23（+1）
+2026-12-01 22 → 2026-12-31 23（+1）
 
 
 ---

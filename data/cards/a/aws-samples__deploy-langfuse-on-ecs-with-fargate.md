@@ -1,6 +1,6 @@
 # aws-samples/deploy-langfuse-on-ecs-with-fargate
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 79 · Python · MIT-0 · 推送 2026-07-28 · [GitHub](https://github.com/aws-samples/deploy-langfuse-on-ecs-with-fargate) · 组织维护
 
 **用 CDK Python 在 AWS ECS/Fargate 上自托管 Langfuse 的部署代码**
 
@@ -11,7 +11,7 @@ aws-samples 仓库，提供 AWS CDK Python 代码，将开源 LLM 工程平台 L
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT-0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -42,12 +42,12 @@ aws-samples 仓库，提供 AWS CDK Python 代码，将开源 LLM 工程平台 L
 ```mermaid
 xychart-beta
     title "aws-samples/deploy-langfuse-on-ecs-with-fargate 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 78 --> 80
     line [79, 79]
 ```
 
-2026-11-30 79 → 2026-12-29 79（+0）
+2026-12-01 79 → 2026-12-31 79（+0）
 
 
 ---

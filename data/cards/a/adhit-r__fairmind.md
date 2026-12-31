@@ -1,6 +1,6 @@
 # adhit-r/fairmind
 
-⭐ 20 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/adhit-r/fairmind) · [官网](https://www.fairmind.xyz) · 个人维护
+⭐ 20 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/adhit-r/fairmind) · [官网](https://www.fairmind.xyz) · 个人维护
 
 **开源 AI 治理平台：为模型与 agent 生成可审计的合规证据链**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "adhit-r/fairmind 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20, 20]
+    title "adhit-r/fairmind 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20, 20]
 ```
 
-2026-12-01 17 → 2026-12-30 20（+3）
+2026-12-02 18 → 2026-12-31 20（+2）
 
 
 ---

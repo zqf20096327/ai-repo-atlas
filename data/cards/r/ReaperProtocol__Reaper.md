@@ -1,6 +1,6 @@
 # ReaperProtocol/Reaper
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 23 · TypeScript · 推送 2026-09-04 · [GitHub](https://github.com/ReaperProtocol/Reaper) · [官网](https://reaperedge.com/) · 组织维护
 
 **Robinhood 加密抛售后反弹机会扫描与评分工具**
 
@@ -45,12 +45,12 @@ TypeScript 编写的加密市场结构扫描器，基于 Claude Agent SDK 构建
 ```mermaid
 xychart-beta
     title "ReaperProtocol/Reaper 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

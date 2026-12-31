@@ -1,6 +1,6 @@
 # bgreenwell/pdp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 99 · R · 推送 2026-10-08 · [GitHub](https://github.com/bgreenwell/pdp) · [官网](http://bgreenwell.github.io/pdp) · 个人维护
 
 **R 语言模型解释包：绘制部分依赖图（PDP）与 ICE 曲线**
 
@@ -45,12 +45,12 @@ R 包 pdp 用于对已拟合的机器学习模型绘制部分依赖图（PDP）�
 ```mermaid
 xychart-beta
     title "bgreenwell/pdp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 98 --> 100
     line [99, 99]
 ```
 
-2026-11-30 99 → 2026-12-29 99（+0）
+2026-12-01 99 → 2026-12-31 99（+0）
 
 
 ---

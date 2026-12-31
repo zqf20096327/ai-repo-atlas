@@ -1,6 +1,6 @@
 # abczsl520/bug-audit-skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 20 · 推送 2026-10-20 · [GitHub](https://github.com/abczsl520/bug-audit-skill) · 个人维护 · 中文 README
 
 **OpenClaw agent 技能：Node.js 项目动态 bug 审计方法论**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "abczsl520/bug-audit-skill 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

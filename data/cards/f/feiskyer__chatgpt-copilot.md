@@ -1,6 +1,6 @@
 # feiskyer/chatgpt-copilot
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 165 · TypeScript · ISC · 推送 2026-06-20 · [GitHub](https://github.com/feiskyer/chatgpt-copilot) · [官网](https://marketplace.visualstudio.com/items?itemName=feiskyer.chatgpt-copilot) · 个人维护
 
 **VS Code 中的多模型 ChatGPT 对话与代码辅助扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | ISC |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "feiskyer/chatgpt-copilot 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-31"]
     y-axis "stars" 163 --> 166
     line [164, 165, 165]
 ```
 
-2026-11-30 164 → 2026-12-29 165（+1）
+2026-12-01 164 → 2026-12-31 165（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # chs20/RobustVLM
 
-⭐ 165 · Python · MIT · 推送 2026-02-19 · [GitHub](https://github.com/chs20/RobustVLM) · 组织维护
+⭐ 164 · Python · MIT · 推送 2026-02-19 · [GitHub](https://github.com/chs20/RobustVLM) · 组织维护
 
 **面向视觉对抗攻击的 CLIP 无监督对抗微调方法与模型（ICML 2024）**
 
@@ -46,12 +46,12 @@ ICML 2024 Oral 论文 'Robust CLIP' 的官方代码库：提出 FARE 方法对 C
 ```mermaid
 xychart-beta
     title "chs20/RobustVLM 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 164 --> 166
-    line [165, 165]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 163 --> 166
+    line [165, 164]
 ```
 
-2026-12-01 165 → 2026-12-30 165（+0）
+2026-12-02 165 → 2026-12-31 164（-1）
 
 
 ---

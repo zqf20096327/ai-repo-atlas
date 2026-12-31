@@ -1,6 +1,6 @@
 # trimplexx/music-transcription
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · TeX · 推送 2026-01-14 · [GitHub](https://github.com/trimplexx/music-transcription) · 个人维护
 
 **深度学习吉他六线谱自动转录系统（CRNN，PyTorch）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "trimplexx/music-transcription 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-31"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-30 20 → 2026-12-29 21（+1）
+2026-12-01 20 → 2026-12-31 21（+1）
 
 
 ---

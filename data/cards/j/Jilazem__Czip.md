@@ -1,6 +1,6 @@
 # Jilazem/Czip
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-10-15 · [GitHub](https://github.com/Jilazem/Czip) · 个人维护
 
 **将 agent 会话压缩为可检索持久记忆包的工具**
 
@@ -11,7 +11,7 @@ czip 把 Claude Code、Codex、Grok、Hermes 等 agent 的完整会话历史压�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ czip 把 Claude Code、Codex、Grok、Hermes 等 agent 的完整会话历史压�
 ```mermaid
 xychart-beta
     title "Jilazem/Czip 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-10-18", "2026-12-23", "2026-12-31"]
     y-axis "stars" 8 --> 11
     line [9, 10, 10]
 ```
 
-2026-10-18 9 → 2026-12-29 10（+1）
+2026-10-18 9 → 2026-12-31 10（+1）
 
 
 ---

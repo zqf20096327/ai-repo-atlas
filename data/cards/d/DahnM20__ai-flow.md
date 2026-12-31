@@ -1,6 +1,6 @@
 # DahnM20/ai-flow
 
-⭐ 296 · TypeScript · MIT · 推送 2026-05-26 · [GitHub](https://github.com/DahnM20/ai-flow) · [官网](https://ai-flow.net/) · 个人维护
+⭐ 297 · TypeScript · MIT · 推送 2026-05-26 · [GitHub](https://github.com/DahnM20/ai-flow) · [官网](https://ai-flow.net/) · 个人维护
 
 **拖拽式连接多家 AI 模型 API 构建可视化工作流的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DahnM20/ai-flow 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-31"]
     y-axis "stars" 295 --> 298
-    line [297, 296, 296]
+    line [297, 296, 297]
 ```
 
-2026-12-01 297 → 2026-12-30 296（-1）
+2026-12-02 297 → 2026-12-31 297（+0）
 
 
 ---

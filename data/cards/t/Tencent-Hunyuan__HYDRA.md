@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HYDRA
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 101 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/Tencent-Hunyuan/HYDRA) · [官网](https://bollossom.github.io/HYDRA/) · 组织维护 · 中文 README
 
 **统一多模态理解与文生图生成的模型及 tokenizer（NeurIPS 2026）**
 
@@ -11,7 +11,7 @@ HYDRA 提出一个纯 ViT、无量化的 tokenizer（HYDRA-TOK），通过 Gen-V
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ HYDRA 提出一个纯 ViT、无量化的 tokenizer（HYDRA-TOK），通过 Gen-V
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/HYDRA 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 100 --> 111
     line [109, 110, 104, 101, 101]
 ```
 
-2026-11-30 109 → 2026-12-29 101（-8）
+2026-12-01 109 → 2026-12-31 101（-8）
 
 
 ---

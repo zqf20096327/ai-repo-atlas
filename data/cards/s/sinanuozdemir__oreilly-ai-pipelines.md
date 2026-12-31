@@ -1,6 +1,6 @@
 # sinanuozdemir/oreilly-ai-pipelines
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 44 · Jupyter Notebook · 推送 2026-06-26 · [GitHub](https://github.com/sinanuozdemir/oreilly-ai-pipelines) · [官网](https://learning.oreilly.com/live-events/designing-and-deploying-llm-pipelines/0642572014796) · 个人维护
 
 **O'Reilly LLM 流水线课程配套代码：原型到生产的训练材料**
 
@@ -45,12 +45,12 @@ O'Reilly Live Online Training《Designing and Deploying LLM Pipelines》课程�
 ```mermaid
 xychart-beta
     title "sinanuozdemir/oreilly-ai-pipelines 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-30 44 → 2026-12-29 44（+0）
+2026-12-01 44 → 2026-12-31 44（+0）
 
 
 ---

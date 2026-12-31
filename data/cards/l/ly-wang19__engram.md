@@ -1,6 +1,6 @@
 # ly-wang19/engram
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 29 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ly-wang19/engram) · [官网](https://ly-wang19.github.io/engram/) · 个人维护 · 中文 README
 
 **给 LLM agent 提供双时轴长期记忆的引擎**
 
@@ -11,7 +11,7 @@ Engram 为 LLM agent 提供跨会话的持久化、可审计记忆：写入路�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | — |
+| 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Engram 为 LLM agent 提供跨会话的持久化、可审计记忆：写入路�
 ```mermaid
 xychart-beta
     title "ly-wang19/engram 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-19", "2026-12-20", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 24 --> 29
-    line [25, 26, 27, 28, 28]
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-20", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 24 --> 30
+    line [25, 26, 27, 28, 29]
 ```
 
-2026-12-16 25 → 2026-12-29 28（+3）
+2026-12-16 25 → 2026-12-31 29（+4）
 
 
 ---

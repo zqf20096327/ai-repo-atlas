@@ -1,6 +1,6 @@
 # stared/thinking-in-tensors-writing-in-pytorch
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 398 · Jupyter Notebook · MIT · 推送 2026-12-07 · [GitHub](https://github.com/stared/thinking-in-tensors-writing-in-pytorch) · [官网](https://colab.research.google.com/github/stared/thinking-in-tensors-writing-in-pytorch/) · 个人维护
 
 **用 PyTorch 代码讲解深度学习数学基础的实践教程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stared/thinking-in-tensors-writing-in-pytorch 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-31"]
     y-axis "stars" 397 --> 399
     line [398, 398]
 ```
 
-2026-12-21 398 → 2026-12-29 398（+0）
+2026-12-21 398 → 2026-12-31 398（+0）
 
 
 ---

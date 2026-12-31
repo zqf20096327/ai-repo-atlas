@@ -1,6 +1,6 @@
 # meshapplied/goethe
 
-⭐ 94 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/meshapplied/goethe) · [官网](https://goethe.sh) · 组织维护
+⭐ 95 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/meshapplied/goethe) · [官网](https://goethe.sh) · 组织维护
 
 **自托管模型推理网关：三步把自有机器变成 API 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "meshapplied/goethe 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-17", "2026-12-30"]
-    y-axis "stars" 88 --> 95
-    line [89, 90, 92, 93, 94, 94]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-17", "2026-12-31"]
+    y-axis "stars" 88 --> 96
+    line [89, 90, 92, 93, 94, 95]
 ```
 
-2026-12-01 89 → 2026-12-30 94（+5）
+2026-12-02 89 → 2026-12-31 95（+6）
 
 
 ---

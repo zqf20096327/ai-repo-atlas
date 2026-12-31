@@ -1,6 +1,6 @@
 # SimpliGen/SimpliJutsu
 
-⭐ 32 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/SimpliGen/SimpliJutsu) · [官网](https://simplijutsu.com) · 组织维护
+⭐ 37 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/SimpliGen/SimpliJutsu) · [官网](https://simplijutsu.com) · 组织维护
 
 **ComfyUI 本地视频换人/换物/重绘/运动迁移工具**
 
@@ -41,6 +41,18 @@
 > L5:  Swap people and things, restyle a clip, or bring a picture to life. Open source, and it runs on your own GPU inside
 > L49: |Model|MiniMax H3|MiniMax H3|LTX 2.3 with Qwen Image 2.1|MiniMax H3 with the Motion Transfer LoRA|
 > L63:  Drop a clip. Trim it to the part you want.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SimpliGen/SimpliJutsu 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 31 --> 38
+    line [32, 37]
+```
+
+2026-12-30 32 → 2026-12-31 37（+5）
 
 
 ---

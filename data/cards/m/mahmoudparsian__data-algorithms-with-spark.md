@@ -1,6 +1,6 @@
 # mahmoudparsian/data-algorithms-with-spark
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 227 · Python · 推送 2026-12-05 · [GitHub](https://github.com/mahmoudparsian/data-algorithms-with-spark) · 个人维护
 
 **Spark 大数据算法图书配套源码仓库，供读者学习运行**
 
@@ -46,12 +46,12 @@ O'Reilly 图书《Data Algorithms with Spark》的官方配套仓库，托管全
 ```mermaid
 xychart-beta
     title "mahmoudparsian/data-algorithms-with-spark 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-18", "2026-12-31"]
     y-axis "stars" 226 --> 230
     line [229, 228, 227, 227]
 ```
 
-2026-11-30 229 → 2026-12-29 227（-2）
+2026-12-01 229 → 2026-12-31 227（-2）
 
 
 ---

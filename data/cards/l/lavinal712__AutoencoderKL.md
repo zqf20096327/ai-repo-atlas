@@ -1,6 +1,6 @@
 # lavinal712/AutoencoderKL
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 93 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lavinal712/AutoencoderKL) · 个人维护
 
 **为研究者提供训练、微调与评测自编码器的 PyTorch Lightning 工具包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lavinal712/AutoencoderKL 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 91 --> 94
     line [92, 93, 93]
 ```
 
-2026-11-30 92 → 2026-12-29 93（+1）
+2026-12-01 92 → 2026-12-31 93（+1）
 
 
 ---

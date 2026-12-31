@@ -1,6 +1,6 @@
 # mlr-org/mlr3db
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 23 · R · LGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/mlr-org/mlr3db) · [官网](https://mlr3db.mlr-org.com) · 组织维护
 
 **R 包：让 mlr3 透明对接数据库的数据后端扩展**
 
@@ -11,7 +11,7 @@ mlr3 生态的 R 扩展包，为 mlr3 机器学习框架提供三种 DataBackend
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ mlr3 生态的 R 扩展包，为 mlr3 机器学习框架提供三种 DataBackend
 ```mermaid
 xychart-beta
     title "mlr-org/mlr3db 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

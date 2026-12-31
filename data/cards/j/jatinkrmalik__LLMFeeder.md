@@ -1,6 +1,6 @@
 # jatinkrmalik/LLMFeeder
 
-⭐ 498 · JavaScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/jatinkrmalik/LLMFeeder) · [官网](https://llmfeeder.fyi) · 个人维护
+⭐ 499 · JavaScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/jatinkrmalik/LLMFeeder) · [官网](https://llmfeeder.fyi) · 个人维护
 
 **一键把网页转为 Markdown 供 LLM 使用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jatinkrmalik/LLMFeeder 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-23", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 492 --> 501
-    line [493, 494, 495, 496, 497, 498, 499, 500, 498, 498]
+    title "jatinkrmalik/LLMFeeder 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-23", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 493 --> 501
+    line [494, 495, 496, 497, 498, 499, 500, 498, 499]
 ```
 
-2026-12-01 493 → 2026-12-30 498（+5）
+2026-12-02 494 → 2026-12-31 499（+5）
 
 
 ---

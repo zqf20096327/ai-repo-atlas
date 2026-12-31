@@ -1,6 +1,6 @@
 # R3LAMP4GO/clipping-gta-6
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/R3LAMP4GO/clipping-gta-6) · [官网](https://whop.com/opsyscollective/products) · 个人维护
 
 **让 Claude Code/Codex 实时剪辑 GTA 6 直流成字幕竖屏 Shorts**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "R3LAMP4GO/clipping-gta-6 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-31"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-30 13 → 2026-12-29 15（+2）
+2026-12-01 13 → 2026-12-31 15（+2）
 
 
 ---

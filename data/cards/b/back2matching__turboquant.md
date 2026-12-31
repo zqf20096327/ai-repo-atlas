@@ -1,6 +1,6 @@
 # back2matching/turboquant
 
-⭐ 46 · Python · NOASSERTION · 推送 2026-10-07 · [GitHub](https://github.com/back2matching/turboquant) · [官网](https://pypi.org/project/turboquant/) · 个人维护
+⭐ 46 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/back2matching/turboquant) · [官网](https://pypi.org/project/turboquant/) · 个人维护
 
 **LLM 推理 KV cache 压缩库：4-bit 量化省 VRAM、兼容 HuggingFace**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "back2matching/turboquant 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-12-01 46 → 2026-12-30 46（+0）
+2026-12-02 46 → 2026-12-31 46（+0）
 
 
 ---

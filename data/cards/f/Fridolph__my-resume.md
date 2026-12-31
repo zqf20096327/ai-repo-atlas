@@ -1,6 +1,6 @@
 # Fridolph/my-resume
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 35 · TypeScript · GPL-3.0 · 推送 2026-10-07 · [GitHub](https://github.com/Fridolph/my-resume) · [官网](https://resume.fridolph.top) · 个人维护 · 中文 README
 
 **教程型全栈个人简历站：三端架构含 AI 工作台与 RAG**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Fridolph/my-resume 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-31 35（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # mhawthorne/gza
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mhawthorne/gza) · 个人维护
 
 **排队编码任务给后台 AI agent 执行与审查的个人软件工厂**
 
@@ -11,7 +11,7 @@ GZA 是一个命令行工具，将编码任务排入队列，由后台 LLM 编�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ GZA 是一个命令行工具，将编码任务排入队列，由后台 LLM 编�
 ```mermaid
 xychart-beta
     title "mhawthorne/gza 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

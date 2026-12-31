@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "phanhieunghia353/manga-lens 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    title "phanhieunghia353/manga-lens 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 47 --> 59
-    line [48, 58]
+    line [48, 58, 58]
 ```
 
-2026-12-28 48 → 2026-12-30 58（+10）
+2026-12-28 48 → 2026-12-31 58（+10）
 
 
 ---

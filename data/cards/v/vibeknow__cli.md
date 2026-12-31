@@ -1,6 +1,6 @@
 # vibeknow/cli
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 14 · Go · MIT · 推送 2026-11-23 · [GitHub](https://github.com/vibeknow/cli) · [官网](https://vibeknow.com) · 组织维护 · 中文 README
 
 **文档/网页一键生成视频的 CLI，为人类与 AI Agent 设计**
 
@@ -11,7 +11,7 @@ VibeKnow 官方命令行工具：从文件、URL 或文档 ID 一步生成视频
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ VibeKnow 官方命令行工具：从文件、URL 或文档 ID 一步生成视频
 ```mermaid
 xychart-beta
     title "vibeknow/cli 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-30 13 → 2026-12-29 14（+1）
+2026-12-01 13 → 2026-12-31 14（+1）
 
 
 ---

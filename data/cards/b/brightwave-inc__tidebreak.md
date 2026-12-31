@@ -45,13 +45,13 @@ Apache-2.0 的本地优先桌面工作台，以 Rust 编写，分 Code mode 与 
 
 ```mermaid
 xychart-beta
-    title "brightwave-inc/tidebreak 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
+    title "brightwave-inc/tidebreak 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-30", "2026-12-31"]
     y-axis "stars" 31 --> 35
-    line [32, 33, 34]
+    line [32, 33, 34, 34]
 ```
 
-2026-12-01 32 → 2026-12-30 34（+2）
+2026-12-02 32 → 2026-12-31 34（+2）
 
 
 ---

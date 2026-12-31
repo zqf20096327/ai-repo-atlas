@@ -1,6 +1,6 @@
 # asyncdargen/claude-proxy
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Kotlin · MIT · 推送 2026-12-28 · [GitHub](https://github.com/asyncdargen/claude-proxy) · 个人维护
 
 **自托管多账号轮换代理：为 Claude Code 和 Anthropic API 池化账号额度**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "asyncdargen/claude-proxy 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-27", "2026-12-31"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-30 13 → 2026-12-29 15（+2）
+2026-12-01 13 → 2026-12-31 15（+2）
 
 
 ---

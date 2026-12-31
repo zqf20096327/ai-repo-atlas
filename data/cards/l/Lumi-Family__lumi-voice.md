@@ -1,6 +1,6 @@
 # Lumi-Family/lumi-voice
 
-⭐ 35 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Lumi-Family/lumi-voice) · [官网](https://lumi-family.github.io/lumi-voice/) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Lumi-Family/lumi-voice) · [官网](https://lumi-family.github.io/lumi-voice/) · 个人维护
 
 **为 Home Assistant 用户打造的带圆形 AMOLED 屏的自制语音卫星终端**
 
@@ -40,6 +40,18 @@
 > L17: Lumi is a voice assistant you build yourself. You talk to him, and his face shows
 > L118: 1. **Flash.** Connect the board via USB, open the
 > L146: I built Lumi with Claude Code for my own home, and I'm happy if he moves in with you,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lumi-Family/lumi-voice 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
+```
+
+2026-12-30 35 → 2026-12-31 36（+1）
 
 
 ---

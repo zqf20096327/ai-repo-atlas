@@ -1,6 +1,6 @@
 # syndicalt/pathlight
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 25 · TypeScript · 推送 2026-05-01 · [GitHub](https://github.com/syndicalt/pathlight) · 组织维护
 
 **给 AI agent 开发者的可视化调试与执行追踪观测平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "syndicalt/pathlight 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-31 25（+0）
 
 
 ---

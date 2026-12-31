@@ -1,6 +1,6 @@
 # atfortes/LLMSymbolicReasoningBench
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · Python · 推送 2026-08-13 · [GitHub](https://github.com/atfortes/LLMSymbolicReasoningBench) · 个人维护
 
 **LLM 符号与逻辑推理评测数据集的合成生成实现集合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "atfortes/LLMSymbolicReasoningBench 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

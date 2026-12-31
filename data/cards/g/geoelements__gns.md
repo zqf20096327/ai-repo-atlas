@@ -1,6 +1,6 @@
 # geoelements/gns
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 248 · Python · NOASSERTION · 推送 2026-03-27 · [GitHub](https://github.com/geoelements/gns) · [官网](https://www.geoelements.org/gns/) · 组织维护
 
 **GNN 代理模拟器：模拟颗粒与流体系统替代数值方法**
 
@@ -11,7 +11,7 @@ UT Austin 团队维护的基于图神经网络（GNN）的机器学习代理模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -45,12 +45,12 @@ UT Austin 团队维护的基于图神经网络（GNN）的机器学习代理模�
 ```mermaid
 xychart-beta
     title "geoelements/gns 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 244 --> 248
-    line [245, 246, 247, 247]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 244 --> 249
+    line [245, 246, 247, 248]
 ```
 
-2026-11-30 245 → 2026-12-29 247（+2）
+2026-12-01 245 → 2026-12-31 248（+3）
 
 
 ---

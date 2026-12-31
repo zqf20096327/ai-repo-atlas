@@ -1,6 +1,6 @@
 # PicadoLabs/build-with-ai
 
-⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/PicadoLabs/build-with-ai) · [官网](https://picadolabs.me) · 组织维护
+⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/PicadoLabs/build-with-ai) · [官网](https://picadolabs.me) · 组织维护
 
 **本地 CLI/MCP 工具：分阶段引导任意 AI 按工程步骤构建项目**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "PicadoLabs/build-with-ai 星数(近 5 点)"
-    x-axis ["2026-12-12", "2026-12-16", "2026-12-20", "2026-12-24", "2026-12-30"]
+    title "PicadoLabs/build-with-ai 星数(近 6 点)"
+    x-axis ["2026-12-12", "2026-12-16", "2026-12-20", "2026-12-24", "2026-12-30", "2026-12-31"]
     y-axis "stars" 10 --> 16
-    line [11, 12, 13, 14, 15]
+    line [11, 12, 13, 14, 15, 15]
 ```
 
-2026-12-12 11 → 2026-12-30 15（+4）
+2026-12-12 11 → 2026-12-31 15（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # ChiShengChen/neural-signals-101
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 23 · Jupyter Notebook · MIT · 推送 2026-05-30 · [GitHub](https://github.com/ChiShengChen/neural-signals-101) · 个人维护 · 中文 README
 
 **面向初学者的 EEG 机器学习与信号处理教程（可运行 notebooks）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChiShengChen/neural-signals-101 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-24", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 19 --> 23
-    line [20, 21, 22, 21, 21]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-24", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 19 --> 24
+    line [20, 21, 22, 21, 23]
 ```
 
-2026-11-30 20 → 2026-12-29 21（+1）
+2026-12-01 20 → 2026-12-31 23（+3）
 
 
 ---

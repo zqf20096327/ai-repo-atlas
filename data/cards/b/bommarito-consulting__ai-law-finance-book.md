@@ -41,6 +41,18 @@
 > L17: ### Part I — Foundations: LLMs and Prompting
 > L99: 2. **Build the book** (requires LaTeX):
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bommarito-consulting/ai-law-finance-book 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 72 --> 74
+    line [73, 73]
+```
+
+2026-12-30 73 → 2026-12-31 73（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e73d3bce7f84` · [字段定义](../../DATASET.md)*

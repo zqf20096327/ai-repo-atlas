@@ -1,6 +1,6 @@
 # tensorflow/transform
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 993 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/tensorflow/transform) · 组织维护
 
 **给 TensorFlow 用户提供全量遍历式的数据预处理库**
 
@@ -11,7 +11,7 @@ tf.Transform 是基于 TensorFlow 的数据预处理库，针对需要对全量�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ tf.Transform 是基于 TensorFlow 的数据预处理库，针对需要对全量�
 ```mermaid
 xychart-beta
     title "tensorflow/transform 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 991 --> 994
     line [992, 993, 993]
 ```
 
-2026-11-30 992 → 2026-12-29 993（+1）
+2026-12-01 992 → 2026-12-31 993（+1）
 
 
 ---

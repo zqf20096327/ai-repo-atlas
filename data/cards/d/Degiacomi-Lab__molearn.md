@@ -1,6 +1,6 @@
 # Degiacomi-Lab/molearn
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 52 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Degiacomi-Lab/molearn) · [官网](https://degiacomi.org/software/molearn/) · 组织维护
 
 **面向科研的蛋白质构象生成机器学习 Python 库**
 
@@ -11,7 +11,7 @@ molearn 是简化蛋白质构象生成式机器学习模型实现的 Python 包�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ molearn 是简化蛋白质构象生成式机器学习模型实现的 Python 包�
 ```mermaid
 xychart-beta
     title "Degiacomi-Lab/molearn 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-30 52 → 2026-12-29 52（+0）
+2026-12-01 52 → 2026-12-31 52（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # swarmloop/swarmloop
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/swarmloop/swarmloop) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/swarmloop/swarmloop) · 组织维护
 
 **自托管的编码 agent 编排服务：按里程碑跑数天并审查每次变更**
 
@@ -40,6 +40,18 @@
 > L5: ### Coding agents that work through a whole milestone for days, and check every change before it merges.
 > L38: Three levels of planners: each backlog has a backlog planner that plans milestones with you, starts every task and 
 > L110: - **Claude, Codex or Cursor** for each role, as `runtime:model:effort`, and each person can pick their own.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "swarmloop/swarmloop 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
+```
+
+2026-12-30 12 → 2026-12-31 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # renarchi/Re-SISR
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · JavaScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/renarchi/Re-SISR) · [官网](https://renarchi.github.io/Re-SISR/) · 个人维护
 
 **面向动漫/图像放大的超分辨率模型集合**
 
@@ -11,7 +11,7 @@ renarchi 训练的一组超分辨率模型仓库，收录 4 个模型：marina�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ renarchi 训练的一组超分辨率模型仓库，收录 4 个模型：marina�
 ```mermaid
 xychart-beta
     title "renarchi/Re-SISR 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
     y-axis "stars" 30 --> 33
     line [32, 31, 31]
 ```
 
-2026-11-30 32 → 2026-12-29 31（-1）
+2026-12-01 32 → 2026-12-31 31（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # blackurd/gemini-jailbreak
 
-⭐ 40 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/blackurd/gemini-jailbreak) · [官网](https://gemini-jailbreak.online) · 个人维护
+⭐ 41 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/blackurd/gemini-jailbreak) · [官网](https://gemini-jailbreak.online) · 个人维护
 
 **面向学习者的 Gemini 越狱与提示注入教育指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "blackurd/gemini-jailbreak 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-15", "2026-12-18", "2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-10", "2026-12-15", "2026-12-18", "2026-12-26", "2026-12-31"]
     y-axis "stars" 39 --> 43
-    line [41, 42, 41, 40, 40]
+    line [41, 42, 41, 40, 41]
 ```
 
-2026-12-10 41 → 2026-12-30 40（-1）
+2026-12-10 41 → 2026-12-31 41（+0）
 
 
 ---

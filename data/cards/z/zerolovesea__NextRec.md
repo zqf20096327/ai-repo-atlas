@@ -1,6 +1,6 @@
 # zerolovesea/NextRec
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 144 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/zerolovesea/NextRec) · [官网](http://zerolovesea.github.io/NextRec/zh/) · 个人维护 · 中文 README
 
 **基于 PyTorch 的统一推荐系统框架，供研究与工程团队建模训练**
 
@@ -11,7 +11,7 @@ NextRec 是基于 PyTorch 的推荐系统框架，面向研究工程团队与推
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ NextRec 是基于 PyTorch 的推荐系统框架，面向研究工程团队与推
 ```mermaid
 xychart-beta
     title "zerolovesea/NextRec 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
     y-axis "stars" 142 --> 145
     line [143, 144, 144]
 ```
 
-2026-11-30 143 → 2026-12-29 144（+1）
+2026-12-01 143 → 2026-12-31 144（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # InternLM/Intern-S2-Mobius
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 61 · Python · 推送 2026-08-14 · [GitHub](https://github.com/InternLM/Intern-S2-Mobius) · 组织维护 · 中文 README
 
 **35B 基础模型：知识-推理分离架构的高效推理模型**
 
@@ -45,12 +45,12 @@ InternLM 团队发布的 35B 参数基础模型，基于 Mobius-v0 架构，由 
 ```mermaid
 xychart-beta
     title "InternLM/Intern-S2-Mobius 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 59 --> 62
     line [60, 61, 61]
 ```
 
-2026-11-30 60 → 2026-12-29 61（+1）
+2026-12-01 60 → 2026-12-31 61（+1）
 
 
 ---

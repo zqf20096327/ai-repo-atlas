@@ -1,6 +1,6 @@
 # noahgift/core-stats-datascience
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 41 · Jupyter Notebook · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/core-stats-datascience) · [官网](https://noahgift.github.io/core-stats-datascience/) · 个人维护
 
 **面向数据科学学习者的核心统计学讲座与 Notebook 教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "noahgift/core-stats-datascience 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

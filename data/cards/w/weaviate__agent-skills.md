@@ -1,6 +1,6 @@
 # weaviate/agent-skills
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 107 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/weaviate/agent-skills) · 组织维护
 
 **给 Weaviate 开发者的 Agent 技能集，让 AI 助手准确操作 Weaviate**
 
@@ -11,7 +11,7 @@ Weaviate 官方发布的 Agent Skills 仓库：每个技能是一个包含指令
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Weaviate 官方发布的 Agent Skills 仓库：每个技能是一个包含指令
 ```mermaid
 xychart-beta
     title "weaviate/agent-skills 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-31"]
     y-axis "stars" 104 --> 108
     line [105, 106, 107, 107]
 ```
 
-2026-11-30 105 → 2026-12-29 107（+2）
+2026-12-01 105 → 2026-12-31 107（+2）
 
 
 ---

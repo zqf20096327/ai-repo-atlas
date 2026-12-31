@@ -1,6 +1,6 @@
 # perplexityai/perplexity
 
-⭐ 207 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/perplexityai/perplexity) · [官网](https://www.perplexity.ai) · 组织维护
+⭐ 213 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/perplexityai/perplexity) · [官网](https://www.perplexity.ai) · 组织维护
 
 **从终端启动和管理 Perplexity Computer 云端 agent 会话的 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "perplexityai/perplexity 星数(近 12 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 227
-    line [3, 46, 65, 73, 84, 89, 98, 126, 158, 168, 180, 207]
+    title "perplexityai/perplexity 星数(近 13 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 234
+    line [3, 46, 65, 73, 84, 89, 98, 126, 158, 168, 180, 207, 213]
 ```
 
-2026-12-18 3 → 2026-12-30 207（+204）
+2026-12-18 3 → 2026-12-31 213（+210）
 
 
 ---

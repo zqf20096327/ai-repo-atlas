@@ -1,6 +1,6 @@
 # tensorflow/flutter-tflite
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 654 · Dart · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/tensorflow/flutter-tflite) · 组织维护
 
 **Flutter 应用调用 TensorFlow Lite 执行端侧推理的插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tensorflow/flutter-tflite 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-29"]
+    x-axis ["2026-10-18", "2026-12-31"]
     y-axis "stars" 653 --> 655
     line [654, 654]
 ```
 
-2026-10-18 654 → 2026-12-29 654（+0）
+2026-10-18 654 → 2026-12-31 654（+0）
 
 
 ---

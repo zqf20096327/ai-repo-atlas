@@ -1,6 +1,6 @@
 # HuanMeng-official/LumenFlow
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 30 · Dart · MIT · 推送 2026-12-29 · [GitHub](https://github.com/HuanMeng-official/LumenFlow) · 组织维护 · 中文 README
 
 **本地优先的 AI 聊天与角色扮演跨平台客户端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "HuanMeng-official/LumenFlow 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 27 --> 31
+    line [28, 30]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 30（+2）
 
 
 ---

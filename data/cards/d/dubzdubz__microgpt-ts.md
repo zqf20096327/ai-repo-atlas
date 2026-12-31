@@ -44,13 +44,13 @@ Karpathy microgpt 的 TypeScript 移植：~500 行零运行时依赖实现完整
 
 ```mermaid
 xychart-beta
-    title "dubzdubz/microgpt-ts 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "dubzdubz/microgpt-ts 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 42 --> 45
-    line [43, 44]
+    line [43, 44, 44]
 ```
 
-2026-12-01 43 → 2026-12-30 44（+1）
+2026-12-02 43 → 2026-12-31 44（+1）
 
 
 ---

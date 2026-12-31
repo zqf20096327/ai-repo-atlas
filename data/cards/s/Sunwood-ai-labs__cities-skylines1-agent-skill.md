@@ -1,6 +1,6 @@
 # Sunwood-ai-labs/cities-skylines1-agent-skill
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · C# · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Sunwood-ai-labs/cities-skylines1-agent-skill) · [官网](https://sunwood-ai-labs.github.io/cities-skylines1-agent-skill/) · 组织维护
 
 **让 AI agent 通过本地 API 检查、修建与维护 Cities: Skylines 1 城市的 mod 与 skill**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sunwood-ai-labs/cities-skylines1-agent-skill 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-26", "2026-12-31"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-11-30 10 → 2026-12-29 13（+3）
+2026-12-01 10 → 2026-12-31 13（+3）
 
 
 ---

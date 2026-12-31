@@ -1,6 +1,6 @@
 # Tisha-runwal/Personalized-Federated-Learning-for-Privacy--Preserving-and-Scalable-IoT-Driven-Smart-Healthcare
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 266 · Python · MIT · 推送 2026-04-20 · [GitHub](https://github.com/Tisha-runwal/Personalized-Federated-Learning-for-Privacy--Preserving-and-Scalable-IoT-Driven-Smart-Healthcare) · [官网](https://doi.org/10.1109/ICICI65870.2025.11069877) · 组织维护
 
 **面向 IoT 医疗的个性化联邦学习框架，含差分隐私与梯度量化**
 
@@ -11,7 +11,7 @@ ICICI-2025 IEEE 论文的原型实现：基于 Flower 联邦学习与 PyTorch，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |
@@ -45,12 +45,12 @@ ICICI-2025 IEEE 论文的原型实现：基于 Flower 联邦学习与 PyTorch，
 ```mermaid
 xychart-beta
     title "Tisha-runwal/Personalized-Federated-Learning-for-Privacy--Preserving-and-Scalable-IoT-Driven-Smart-Healthcare 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 265 --> 267
     line [266, 266]
 ```
 
-2026-11-30 266 → 2026-12-29 266（+0）
+2026-12-01 266 → 2026-12-31 266（+0）
 
 
 ---

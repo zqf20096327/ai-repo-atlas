@@ -1,6 +1,6 @@
 # zgsndzq/qwen4-35b-flash2
 
-⭐ 17 · C++ · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/zgsndzq/qwen4-35b-flash2) · 个人维护 · 中文 README
+⭐ 18 · C++ · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/zgsndzq/qwen4-35b-flash2) · 个人维护 · 中文 README
 
 **在 8 GB 笔记本 GPU 上本地运行 35B MoE 模型的推理引擎整合包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zgsndzq/qwen4-35b-flash2 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 12 --> 18
-    line [13, 16, 17]
+    title "zgsndzq/qwen4-35b-flash2 星数(近 4 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 12 --> 19
+    line [13, 16, 17, 18]
 ```
 
-2026-12-27 13 → 2026-12-30 17（+4）
+2026-12-27 13 → 2026-12-31 18（+5）
 
 
 ---

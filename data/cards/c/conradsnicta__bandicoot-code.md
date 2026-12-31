@@ -1,6 +1,6 @@
 # conradsnicta/bandicoot-code
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 33 · 推送 2026-10-21 · [GitHub](https://github.com/conradsnicta/bandicoot-code) · [官网](https://coot.sourceforge.io/download.html) · 组织维护
 
 **C++ GPU 线性代数库：在 GPU 上提供 Armadillo 风格 API**
 
@@ -45,12 +45,12 @@ Bandicoot 是提供 Armadillo 类似 API 的 GPU 加速线性代数 C++ 库，�
 ```mermaid
 xychart-beta
     title "conradsnicta/bandicoot-code 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33]
 ```
 
-2026-11-30 31 → 2026-12-29 32（+1）
+2026-12-01 31 → 2026-12-31 33（+2）
 
 
 ---

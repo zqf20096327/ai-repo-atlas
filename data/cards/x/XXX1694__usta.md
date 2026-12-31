@@ -1,6 +1,6 @@
 # XXX1694/usta
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/XXX1694/usta) · [官网](https://github.com/XXX1694/usta/releases/latest) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/XXX1694/usta) · [官网](https://github.com/XXX1694/usta/releases/latest) · 个人维护
 
 **围绕 Claude Code 的本地多 Agent 开发环境桌面端**
 
@@ -45,12 +45,12 @@ Rust + GPUI 编写的 macOS 原生桌面应用，面向同时驱动多个 Claude
 ```mermaid
 xychart-beta
     title "XXX1694/usta 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-31"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-24 3 → 2026-12-30 4（+1）
+2026-12-24 3 → 2026-12-31 4（+1）
 
 
 ---

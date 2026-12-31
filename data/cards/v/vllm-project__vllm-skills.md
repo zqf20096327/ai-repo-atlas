@@ -1,6 +1,6 @@
 # vllm-project/vllm-skills
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 108 · Shell · Apache-2.0 · 推送 2026-04-03 · [GitHub](https://github.com/vllm-project/vllm-skills) · 组织维护
 
 **面向 Claude Code 的 vLLM 部署与基准测试 agent 技能集**
 
@@ -11,7 +11,7 @@ vLLM 项目维护的 agent 技能仓库，遵循 anthropics/skills 的 SKILL.md 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ vLLM 项目维护的 agent 技能仓库，遵循 anthropics/skills 的 SKILL.md 
 ```mermaid
 xychart-beta
     title "vllm-project/vllm-skills 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 106 --> 109
     line [107, 108, 108]
 ```
 
-2026-11-30 107 → 2026-12-29 108（+1）
+2026-12-01 107 → 2026-12-31 108（+1）
 
 
 ---

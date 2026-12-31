@@ -1,6 +1,6 @@
 # WisdomShell/MDS
 
-⭐ 13 · Python · 推送 2026-04-14 · [GitHub](https://github.com/WisdomShell/MDS) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **多轮对话指令微调的数据选择与评测流水线**
 

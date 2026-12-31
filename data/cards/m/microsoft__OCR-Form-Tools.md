@@ -1,6 +1,6 @@
 # microsoft/OCR-Form-Tools
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 540 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/OCR-Form-Tools) · 组织维护
 
 **为 Azure Form Recognizer 提供表单标注、训练与分析的标注工具**
 
@@ -11,7 +11,7 @@ Form OCR Test Toolset（FOTT）中的开源标注工具，为 Microsoft Azure Fo
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Form OCR Test Toolset（FOTT）中的开源标注工具，为 Microsoft Azure Fo
 ```mermaid
 xychart-beta
     title "microsoft/OCR-Form-Tools 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-31"]
     y-axis "stars" 539 --> 541
     line [540, 540]
 ```
 
-2026-12-18 540 → 2026-12-29 540（+0）
+2026-12-18 540 → 2026-12-31 540（+0）
 
 
 ---

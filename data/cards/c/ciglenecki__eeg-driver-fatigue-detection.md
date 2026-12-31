@@ -1,6 +1,6 @@
 # ciglenecki/eeg-driver-fatigue-detection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · Python · 推送 2026-02-21 · [GitHub](https://github.com/ciglenecki/eeg-driver-fatigue-detection) · 个人维护
 
 **复现论文的 EEG 司机疲劳检测系统：多熵融合特征+SVM 等分类**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ciglenecki/eeg-driver-fatigue-detection 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

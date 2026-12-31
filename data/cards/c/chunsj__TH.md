@@ -1,6 +1,6 @@
 # chunsj/TH
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 61 · Common Lisp · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/chunsj/TH) · [官网](https://bitbucket.org/chunsj/th/) · 个人维护
 
 **Common Lisp 深度学习库：张量运算与自动反向传播**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "chunsj/TH 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-29"]
-    y-axis "stars" 59 --> 61
-    line [60, 60]
+    x-axis ["2026-12-06", "2026-12-31"]
+    y-axis "stars" 59 --> 62
+    line [60, 61]
 ```
 
-2026-12-06 60 → 2026-12-29 60（+0）
+2026-12-06 60 → 2026-12-31 61（+1）
 
 
 ---

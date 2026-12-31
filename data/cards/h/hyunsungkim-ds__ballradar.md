@@ -1,6 +1,6 @@
 # hyunsungkim-ds/ballradar
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 36 · Jupyter Notebook · 推送 2026-02-03 · [GitHub](https://github.com/hyunsungkim-ds/ballradar) · [官网](https://arxiv.org/abs/2306.08206) · 个人维护
 
 **KDD 2023 论文代码：从球员轨迹推断足球比赛球体轨迹**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hyunsungkim-ds/ballradar 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-30 36 → 2026-12-29 36（+0）
+2026-12-01 36 → 2026-12-31 36（+0）
 
 
 ---

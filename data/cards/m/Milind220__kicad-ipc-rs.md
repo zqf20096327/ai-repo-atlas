@@ -1,6 +1,6 @@
 # Milind220/kicad-ipc-rs
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 37 · Rust · MIT · 推送 2026-05-25 · [GitHub](https://github.com/Milind220/kicad-ipc-rs) · [官网](https://milind220.github.io/kicad-ipc-rs/) · 个人维护
 
 **KiCad IPC API 的 Rust 绑定库，异步优先、全命令覆盖**
 
@@ -11,7 +11,7 @@ Rust 语言编写的 KiCad IPC API 客户端库，实现 KiCad v10.0.1 全部 59
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Rust 语言编写的 KiCad IPC API 客户端库，实现 KiCad v10.0.1 全部 59
 ```mermaid
 xychart-beta
     title "Milind220/kicad-ipc-rs 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-31"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-11-30 36 → 2026-12-29 37（+1）
+2026-12-01 36 → 2026-12-31 37（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # dexadata/dexaflow
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 63 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/dexadata/dexaflow) · [官网](https://dexaflow.dexadata.ai/) · 组织维护
 
 **在 Kubernetes 上运行 Airflow Task SDK DAG 的开源工作流编排器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dexadata/dexaflow 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 62 --> 65
     line [64, 63, 63]
 ```
 
-2026-11-30 64 → 2026-12-29 63（-1）
+2026-12-01 64 → 2026-12-31 63（-1）
 
 
 ---

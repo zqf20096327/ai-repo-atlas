@@ -1,6 +1,6 @@
 # moonoops/dsh-super-agent-droy
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 36 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/moonoops/dsh-super-agent-droy) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的个人本地 SuperAgent 插件：主控+多 Worker 调度**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "moonoops/dsh-super-agent-droy 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-09", "2026-12-31"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-12-09 36 → 2026-12-29 36（+0）
+2026-12-09 36 → 2026-12-31 36（+0）
 
 
 ---

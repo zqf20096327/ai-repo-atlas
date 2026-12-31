@@ -1,6 +1,6 @@
 # uav4geo/GeoDeep
 
-⭐ 537 · Python · AGPL-3.0 · 推送 2026-05-13 · [GitHub](https://github.com/uav4geo/GeoDeep) · 组织维护
+⭐ 536 · Python · AGPL-3.0 · 推送 2026-05-13 · [GitHub](https://github.com/uav4geo/GeoDeep) · 组织维护
 
 **对地理空间栅格做目标检测与语义分割的 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "uav4geo/GeoDeep 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 535 --> 539
-    line [538, 536, 537]
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 535 --> 538
+    line [536, 537, 536]
 ```
 
-2026-12-01 538 → 2026-12-30 537（-1）
+2026-12-02 536 → 2026-12-31 536（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # lw-xiong/pycalc-pro
 
-⭐ 12 · Python · BSD-3-Clause · 推送 2026-12-28 · [GitHub](https://github.com/lw-xiong/pycalc-pro) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lw-xiong/pycalc-pro) · 个人维护
 
 **面向 AI 工作流的 Python 数学计算引擎库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -40,6 +40,18 @@
 > L11: acceleration — designed to be simple to import and easy to integrate into AI workflows.
 > L89: A high-performance Python math engine for AI systems: arithmetic, transcendental functions, physics, unit conversio
 > L91: **Is PyCalc Pro safe to run LLM-generated expressions?**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lw-xiong/pycalc-pro 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-30 12 → 2026-12-31 12（+0）
 
 
 ---

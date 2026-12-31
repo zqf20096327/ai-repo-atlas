@@ -1,6 +1,6 @@
 # NRCan/geo-deep-learning
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 209 · Jupyter Notebook · MIT · 推送 2026-11-18 · [GitHub](https://github.com/NRCan/geo-deep-learning) · [官网](https://github.com/NRCan/geo-deep-learning/tree/main?tab=readme-ov-file#readme) · 组织维护
 
 **地球观测数据的地理空间深度学习训练框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NRCan/geo-deep-learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 208 --> 210
     line [209, 209]
 ```
 
-2026-11-30 209 → 2026-12-29 209（+0）
+2026-12-01 209 → 2026-12-31 209（+0）
 
 
 ---

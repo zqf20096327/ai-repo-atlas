@@ -1,6 +1,6 @@
 # prestonlogan/Mistral5-NemoChonk-Nano-Single-DGX-Spark
 
-⭐ 12 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/prestonlogan/Mistral5-NemoChonk-Nano-Single-DGX-Spark) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/prestonlogan/Mistral5-NemoChonk-Nano-Single-DGX-Spark) · 个人维护
 
 **在单台 DGX Spark 上运行 NemoChonk 95B 的部署配方**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "prestonlogan/Mistral5-NemoChonk-Nano-Single-DGX-Spark 星数(近 4 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-30"]
+    title "prestonlogan/Mistral5-NemoChonk-Nano-Single-DGX-Spark 星数(近 5 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-30", "2026-12-31"]
     y-axis "stars" 4 --> 13
-    line [5, 7, 9, 12]
+    line [5, 7, 9, 12, 12]
 ```
 
-2026-12-23 5 → 2026-12-30 12（+7）
+2026-12-23 5 → 2026-12-31 12（+7）
 
 
 ---

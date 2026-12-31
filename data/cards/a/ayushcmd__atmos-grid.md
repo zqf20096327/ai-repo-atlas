@@ -1,6 +1,6 @@
 # ayushcmd/atmos-grid
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 68 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/ayushcmd/atmos-grid) · [官网](https://atmosgrid.streamlit.app/) · 组织维护
 
 **面向印度的卫星空气质量分析与 HCHO 热点检测平台**
 
@@ -11,7 +11,7 @@ AtmosGrid 结合地面监测数据、Sentinel-5P/TROPOMI 卫星观测与机器�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ AtmosGrid 结合地面监测数据、Sentinel-5P/TROPOMI 卫星观测与机器�
 ```mermaid
 xychart-beta
     title "ayushcmd/atmos-grid 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 63 --> 71
-    line [64, 70, 69, 68, 69, 69]
+    line [64, 70, 69, 68, 69, 68]
 ```
 
-2026-11-30 64 → 2026-12-29 69（+5）
+2026-12-01 64 → 2026-12-31 68（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Xmax-AI/XmaxSDK-Windows
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 16 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-Windows) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
 
 **面向开发者的实时交互式视频生成 Windows SDK**
 
@@ -11,7 +11,7 @@ XmaxSDK 是接入 Xmax 模型的 Windows SDK，提供从媒体采集、视频流
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ XmaxSDK 是接入 Xmax 模型的 Windows SDK，提供从媒体采集、视频流
 ```mermaid
 xychart-beta
     title "Xmax-AI/XmaxSDK-Windows 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-12", "2026-11-19", "2026-12-03"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-02", "2026-11-12", "2026-11-19", "2026-12-31"]
+    y-axis "stars" 2 --> 17
+    line [3, 4, 5, 16]
 ```
 
-2026-11-02 3 → 2026-12-03 5（+2）
+2026-11-02 3 → 2026-12-31 16（+13）
 
 
 ---

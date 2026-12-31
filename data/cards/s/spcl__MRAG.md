@@ -1,6 +1,6 @@
 # spcl/MRAG
 
-⭐ 241 · Python · NOASSERTION · 推送 2026-02-26 · [GitHub](https://github.com/spcl/MRAG) · [官网](http://arxiv.org/abs/2406.05085) · 组织维护
+⭐ 240 · Python · NOASSERTION · 推送 2026-02-26 · [GitHub](https://github.com/spcl/MRAG) · [官网](http://arxiv.org/abs/2406.05085) · 组织维护
 
 **Multi-Head RAG 论文官方实现：用注意力头激活做多方面检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "spcl/MRAG 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 240 --> 242
-    line [241, 241]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 239 --> 242
+    line [241, 240]
 ```
 
-2026-12-01 241 → 2026-12-30 241（+0）
+2026-12-02 241 → 2026-12-31 240（-1）
 
 
 ---

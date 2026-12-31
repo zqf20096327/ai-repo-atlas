@@ -1,6 +1,6 @@
 # icppWorld/icpp_llm
 
-⭐ 19 · C++ · MIT · 推送 2026-11-25 · [GitHub](https://github.com/icppWorld/icpp_llm) · [官网](https://icgpt.onicai.com) · 个人维护
+⭐ 20 · C++ · MIT · 推送 2026-11-25 · [GitHub](https://github.com/icppWorld/icpp_llm) · [官网](https://icgpt.onicai.com) · 个人维护
 
 **在 Internet Computer 链上运行 LLM 的项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "icppWorld/icpp_llm 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-12-01 19 → 2026-12-30 19（+0）
+2026-12-02 19 → 2026-12-31 20（+1）
 
 
 ---

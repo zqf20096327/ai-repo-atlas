@@ -1,6 +1,6 @@
 # maralski/dory2-metal
 
-⭐ 3 · Swift · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/maralski/dory2-metal) · 个人维护
+⭐ 5 · Swift · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/maralski/dory2-metal) · 个人维护
 
 **在 Apple silicon Mac 的 GPU 上运行 Nemotron Dory2.0-4B 的本地推理工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "maralski/dory2-metal 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-28", "2026-12-31"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-28 3 → 2026-12-30 3（+0）
+2026-12-28 3 → 2026-12-31 5（+2）
 
 
 ---

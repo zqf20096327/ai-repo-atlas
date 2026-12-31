@@ -40,6 +40,18 @@
 > L11: **Nine Android phones from the drawer, run as one LLM cluster over Wi-Fi. No
 > L98: - **Between them**: wireless adb for control, plain HTTP on the home network
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "The-Geek-Freaks/smartphone-llm-cluster 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e3435094e7a4` · [字段定义](../../DATASET.md)*

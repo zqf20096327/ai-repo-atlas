@@ -1,6 +1,6 @@
 # apex-freen/fde-mcp-blade
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · Vue · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/apex-freen/fde-mcp-blade) · [官网](https://fde.agent-plat.com) · 个人维护 · 中文 README
 
 **部署在客户内网的统一 MCP 工具接入与治理网关**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "apex-freen/fde-mcp-blade 星数(近 4 点)"
-    x-axis ["2026-10-18", "2026-12-19", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 2 --> 12
-    line [3, 10, 11, 11]
+    x-axis ["2026-10-18", "2026-12-19", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 2 --> 13
+    line [3, 10, 11, 12]
 ```
 
-2026-10-18 3 → 2026-12-29 11（+8）
+2026-10-18 3 → 2026-12-31 12（+9）
 
 
 ---

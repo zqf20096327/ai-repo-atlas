@@ -1,6 +1,6 @@
 # adroit-app/Adroit
 
-⭐ 22 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/adroit-app/Adroit) · [官网](https://adroit-app.github.io/Adroit/) · 个人维护
+⭐ 22 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/adroit-app/Adroit) · [官网](https://adroit-app.github.io/Adroit/) · 个人维护
 
 **把多个编码 agent 会话统一接入与管理的 ACP 客户端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "adroit-app/Adroit 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-27", "2026-12-28", "2026-12-30"]
+    title "adroit-app/Adroit 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 14 --> 23
-    line [15, 16, 21, 22]
+    line [15, 16, 21, 22, 22]
 ```
 
-2026-12-01 15 → 2026-12-30 22（+7）
+2026-12-02 15 → 2026-12-31 22（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # claudefi/claudefi
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · TypeScript · 推送 2026-01-11 · [GitHub](https://github.com/claudefi/claudefi) · [官网](https://claudefi.com) · 组织维护
 
 **开源 Claude 交易 Agent：自主在多链 DeFi 市场循环交易并学习**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "claudefi/claudefi 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

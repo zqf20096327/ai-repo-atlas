@@ -1,6 +1,6 @@
 # clowlove/Hermes-House
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 14 · HTML · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/clowlove/Hermes-House) · [官网](https://clowlove.github.io/Hermes-House/) · 个人维护 · 中文 README
 
 **自进化多 Agent 系统：持续学习并自动扩展技能库**
 
@@ -11,7 +11,7 @@ Hermès Agent 是一个自进化多 Agent 系统，包含核心记忆系统（ME
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Hermès Agent 是一个自进化多 Agent 系统，包含核心记忆系统（ME
 ```mermaid
 xychart-beta
     title "clowlove/Hermes-House 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-31"]
     y-axis "stars" 13 --> 16
     line [14, 15, 14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

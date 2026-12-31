@@ -1,6 +1,6 @@
 # casoukmilert/codex-pojia
 
-⭐ 423 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/casoukmilert/codex-pojia) · [官网](https://casoukmilert.github.io/codex-pojia/) · 个人维护 · 中文 README
+⭐ 424 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/casoukmilert/codex-pojia) · [官网](https://casoukmilert.github.io/codex-pojia/) · 个人维护 · 中文 README
 
 **为 Codex CLI 提供提示词、指令与 skill 预设的配置集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "casoukmilert/codex-pojia 星数(近 4 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 100 --> 452
-    line [129, 225, 227, 423]
+    title "casoukmilert/codex-pojia 星数(近 5 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 100 --> 453
+    line [129, 225, 227, 423, 424]
 ```
 
-2026-12-25 129 → 2026-12-30 423（+294）
+2026-12-25 129 → 2026-12-31 424（+295）
 
 
 ---

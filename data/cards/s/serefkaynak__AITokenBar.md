@@ -1,6 +1,6 @@
 # serefkaynak/AITokenBar
 
-⭐ 5 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/serefkaynak/AITokenBar) · [官网](https://serefkaynak.github.io/AITokenBar/) · 个人维护
+⭐ 5 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/serefkaynak/AITokenBar) · [官网](https://serefkaynak.github.io/AITokenBar/) · 个人维护
 
 **macOS 菜单栏工具：查看各 AI 工具的 token 用量、限额与成本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "serefkaynak/AITokenBar 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-31"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-23 4 → 2026-12-30 5（+1）
+2026-12-23 4 → 2026-12-31 5（+1）
 
 
 ---

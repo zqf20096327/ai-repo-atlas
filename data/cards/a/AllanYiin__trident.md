@@ -1,6 +1,6 @@
 # AllanYiin/trident
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 69 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/AllanYiin/trident) · 个人维护 · 中文 README
 
 **统一 PyTorch 与 TensorFlow 开发体验的深度学习 API**
 
@@ -11,7 +11,7 @@ Trident 是构建在 PyTorch 与 TensorFlow（纯 Eager 模式，无 Keras 依�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Trident 是构建在 PyTorch 与 TensorFlow（纯 Eager 模式，无 Keras 依�
 ```mermaid
 xychart-beta
     title "AllanYiin/trident 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-30 69 → 2026-12-29 69（+0）
+2026-12-01 69 → 2026-12-31 69（+0）
 
 
 ---

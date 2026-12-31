@@ -1,6 +1,6 @@
 # kalyanraospj/pdf4rag
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/kalyanraospj/pdf4rag) · [官网](https://kalyanraospj.github.io/pdf4rag/) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/kalyanraospj/pdf4rag) · [官网](https://kalyanraospj.github.io/pdf4rag/) · 个人维护
 
 **给 RAG 开发者的确定性 PDF 解析/分块库**
 
@@ -41,6 +41,18 @@
 > L32: `pdf4rag` turns raw PDF coordinates into structured, retrieval-ready output — **without** pulling gigabytes of PyTo
 > L37: - **Configurable RAG chunking & PDF source traceability:** 8 built-in strategies (`structure`, `fixed`, `recursive`
 > L90: **LangChain, LangGraph, LlamaIndex, Haystack, CrewAI, PydanticAI, OpenAI Agents SDK, Google ADK & Vector DBs** (all
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kalyanraospj/pdf4rag 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # argusappsec/argus
 
-⭐ 16 · Go · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/argusappsec/argus) · [官网](https://github.com/argusappsec/argus/blob/main/docs/guide/getting-started.md) · 组织维护
+⭐ 17 · Go · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/argusappsec/argus) · [官网](https://github.com/argusappsec/argus/blob/main/docs/guide/getting-started.md) · 组织维护
 
 **开源应用安全 agent：以对话方式做代码安全审查**
 
@@ -46,12 +46,12 @@ Go 编写的应用安全 agent，以单个组织级守护进程（argusd）运�
 ```mermaid
 xychart-beta
     title "argusappsec/argus 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-12-01 16 → 2026-12-30 16（+0）
+2026-12-02 16 → 2026-12-31 17（+1）
 
 
 ---

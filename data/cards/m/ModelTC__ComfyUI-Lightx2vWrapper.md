@@ -1,6 +1,6 @@
 # ModelTC/ComfyUI-Lightx2vWrapper
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 94 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ModelTC/ComfyUI-Lightx2vWrapper) · 组织维护 · 中文 README
 
 **在 ComfyUI 中运行 LightX2V 视频/音频生成模型的封装节点**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ModelTC/ComfyUI-Lightx2vWrapper 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 93 --> 96
     line [95, 94, 94]
 ```
 
-2026-11-30 95 → 2026-12-29 94（-1）
+2026-12-01 95 → 2026-12-31 94（-1）
 
 
 ---

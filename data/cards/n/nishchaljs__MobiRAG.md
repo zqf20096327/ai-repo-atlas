@@ -1,6 +1,6 @@
 # nishchaljs/MobiRAG
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 30 · C++ · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nishchaljs/MobiRAG) · 个人维护
 
 **Android 离线 RAG 应用：在手机上与本地 PDF 对话**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nishchaljs/MobiRAG 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-03", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-12-03 30 → 2026-12-29 30（+0）
+2026-12-03 30 → 2026-12-31 30（+0）
 
 
 ---

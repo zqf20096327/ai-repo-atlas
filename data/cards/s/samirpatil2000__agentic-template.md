@@ -1,6 +1,6 @@
 # samirpatil2000/agentic-template
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 36 · Python · 推送 2026-06-02 · [GitHub](https://github.com/samirpatil2000/agentic-template) · 个人维护
 
 **面向开发者的 FastAPI + LangGraph AI 工作流编排模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "samirpatil2000/agentic-template 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-30 36 → 2026-12-29 36（+0）
+2026-12-01 36 → 2026-12-31 36（+0）
 
 
 ---

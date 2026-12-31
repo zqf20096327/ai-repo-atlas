@@ -1,6 +1,6 @@
 # carlosholivan/musicaiz
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 194 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/carlosholivan/musicaiz) · [官网](https://carlosholivan.github.io/musicaiz) · 组织维护
 
 **符号音乐分析评估库：解析乐谱与 MIDI 并量化评估生成模型**
 
@@ -11,7 +11,7 @@ musicaiz 是一个 Python 库，读取与写入 MIDI、MusicXML、MEI、Humdrum�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ musicaiz 是一个 Python 库，读取与写入 MIDI、MusicXML、MEI、Humdrum�
 ```mermaid
 xychart-beta
     title "carlosholivan/musicaiz 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-31"]
     y-axis "stars" 193 --> 195
     line [194, 194]
 ```
 
-2026-12-26 194 → 2026-12-29 194（+0）
+2026-12-26 194 → 2026-12-31 194（+0）
 
 
 ---

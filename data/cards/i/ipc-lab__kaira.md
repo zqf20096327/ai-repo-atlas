@@ -1,6 +1,6 @@
 # ipc-lab/kaira
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 64 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/ipc-lab/kaira) · [官网](https://kaira.readthedocs.io/) · 组织维护 · 中文 README
 
 **面向工程师与研究者的通信系统仿真 PyTorch 工具库**
 
@@ -11,7 +11,7 @@ Kaira 是基于 PyTorch 的开源通信系统仿真工具库，面向工程师�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Kaira 是基于 PyTorch 的开源通信系统仿真工具库，面向工程师�
 ```mermaid
 xychart-beta
     title "ipc-lab/kaira 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 62 --> 65
     line [63, 64, 64]
 ```
 
-2026-11-30 63 → 2026-12-29 64（+1）
+2026-12-01 63 → 2026-12-31 64（+1）
 
 
 ---

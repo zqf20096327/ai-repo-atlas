@@ -1,6 +1,6 @@
 # zzhaobh/titaninfra
 
-⭐ 28 · Python · BSD-3-Clause · 推送 2026-12-27 · [GitHub](https://github.com/zzhaobh/titaninfra) · 个人维护 · 中文 README
+⭐ 28 · Python · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/zzhaobh/titaninfra) · 个人维护 · 中文 README
 
 **基于 torchtitan 的大模型全流程训练框架：预训练/SFT/CPT/RL 一体**
 
@@ -46,12 +46,12 @@ TitanInfra 基于 TorchTitan 构建的语言模型训练框架，覆盖预训练
 ```mermaid
 xychart-beta
     title "zzhaobh/titaninfra 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-10", "2026-12-30"]
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-31"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-12-07 27 → 2026-12-30 28（+1）
+2026-12-07 27 → 2026-12-31 28（+1）
 
 
 ---

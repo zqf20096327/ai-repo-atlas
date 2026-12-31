@@ -1,6 +1,6 @@
 # aws-samples/aurora-postgresql-pgvector
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 74 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/aws-samples/aurora-postgresql-pgvector) · [官网](https://catalog.workshops.aws/pgvector) · 组织维护
 
 **四小时自学 Workshop：用 pgvector 与 Bedrock 构建多智能体应用**
 
@@ -11,7 +11,7 @@ AWS 官方示例仓库，包含六个实验室（约 4 小时）：pgvector 语�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ AWS 官方示例仓库，包含六个实验室（约 4 小时）：pgvector 语�
 ```mermaid
 xychart-beta
     title "aws-samples/aurora-postgresql-pgvector 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-14", "2026-12-17", "2026-12-31"]
     y-axis "stars" 72 --> 75
     line [73, 74, 74]
 ```
 
-2026-12-14 73 → 2026-12-29 74（+1）
+2026-12-14 73 → 2026-12-31 74（+1）
 
 
 ---

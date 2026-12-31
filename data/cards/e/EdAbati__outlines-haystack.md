@@ -1,6 +1,6 @@
 # EdAbati/outlines-haystack
 
-⭐ 14 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/EdAbati/outlines-haystack) · [官网](https://pypi.org/project/outlines-haystack/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Haystack 管道中使用 outlines 结构化生成器的集成库**
 
@@ -11,7 +11,7 @@ Python 库，将 outlines 的生成器接入 Haystack pipelines，当前支持 J
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

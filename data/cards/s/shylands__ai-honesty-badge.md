@@ -1,6 +1,6 @@
 # shylands/ai-honesty-badge
 
-⭐ 10 · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/shylands/ai-honesty-badge) · [官网](https://www.aihonestybadge.com) · 个人维护
+⭐ 11 · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/shylands/ai-honesty-badge) · [官网](https://www.aihonestybadge.com) · 个人维护
 
 **为 README 和网站提供 No AI/AI Assisted/AI Generated 披露徽章**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shylands/ai-honesty-badge 星数(近 6 点)"
-    x-axis ["2026-10-18", "2026-10-27", "2026-11-06", "2026-11-08", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 3, 4, 10, 10]
+    x-axis ["2026-10-18", "2026-10-27", "2026-11-06", "2026-11-08", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 3, 4, 10, 11]
 ```
 
-2026-10-18 3 → 2026-12-30 10（+7）
+2026-10-18 3 → 2026-12-31 11（+8）
 
 
 ---

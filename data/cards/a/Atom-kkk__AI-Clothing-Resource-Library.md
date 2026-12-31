@@ -1,6 +1,6 @@
 # Atom-kkk/AI-Clothing-Resource-Library
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 38 · HTML · MIT · 推送 2026-10-30 · [GitHub](https://github.com/Atom-kkk/AI-Clothing-Resource-Library) · [官网](https://ai-clothing-library.app.workbuddy.host/?sharecode=E2QQTAQUAL) · 个人维护 · 中文 README
 
 **1407 张 AI 服装参考图的纯静态图库，支持上传与 AI 提示词生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Atom-kkk/AI-Clothing-Resource-Library 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
-    y-axis "stars" 35 --> 38
-    line [36, 37, 37]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
+    y-axis "stars" 35 --> 39
+    line [36, 37, 38]
 ```
 
-2026-11-30 36 → 2026-12-29 37（+1）
+2026-12-01 36 → 2026-12-31 38（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # PaddyDu/WinInMac
 
-⭐ 14 · Swift · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/PaddyDu/WinInMac) · 个人维护 · 中文 README
+⭐ 14 · Swift · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/PaddyDu/WinInMac) · 个人维护 · 中文 README
 
 **给 Mac 用户的原生 Windows RDP/RemoteApp 客户端，带 AI Agent CLI**
 
@@ -40,6 +40,18 @@
 > L5: **Native macOS Windows Desktop, Coherence-Style RemoteApp & AI-Ready CLI Client for Apple Silicon**
 > L44: ## AI Agent Ready (`wininmac` CLI + Local IPC)
 > L109: WinInMac is built specifically for **Apple Silicon Macs connecting directly over LAN or VPN to Windows 10/11 Pro a
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PaddyDu/WinInMac 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-30 14 → 2026-12-31 14（+0）
 
 
 ---

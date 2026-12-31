@@ -1,6 +1,6 @@
 # zstech-labs/ai-native-software-maker
 
-⭐ 20 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/zstech-labs/ai-native-software-maker) · [官网](https://www.workbuddy.cn/share/asset?shareCode=Uemn6IGLp8vAo3WLnDiipw&sig=ZTRPDGfmrebfr_u3) · 组织维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/zstech-labs/ai-native-software-maker) · [官网](https://www.workbuddy.cn/share/asset?shareCode=Uemn6IGLp8vAo3WLnDiipw&sig=ZTRPDGfmrebfr_u3) · 组织维护 · 中文 README
 
 **把一句模糊需求变成可交付软件的六阶段 agent 技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zstech-labs/ai-native-software-maker 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-30"]
+    x-axis ["2026-12-14", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-14 20 → 2026-12-30 20（+0）
+2026-12-14 20 → 2026-12-31 20（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # AlvaroCavalcante/hand-face-detector
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Python · 推送 2026-01-15 · [GitHub](https://github.com/AlvaroCavalcante/hand-face-detector) · 个人维护
 
 **手语场景的手部与面部检测数据集、预训练模型及代码**
 
@@ -45,12 +45,12 @@ ESANN 论文配套仓库：提供基于 AUTSL 数据集构建的大规模手部�
 ```mermaid
 xychart-beta
     title "AlvaroCavalcante/hand-face-detector 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

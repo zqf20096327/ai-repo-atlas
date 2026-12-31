@@ -1,6 +1,6 @@
 # LTTM/FlyAwareV2
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · Python · GPL-3.0 · 推送 2026-01-16 · [GitHub](https://github.com/LTTM/FlyAwareV2) · [官网](https://medialab.dei.unipd.it/paper_data/FlyAwareV2) · 组织维护
 
 **面向城市场景理解的多模态无人机数据集（RGB/深度/语义，10万+）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LTTM/FlyAwareV2 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # RattyDAVE/docker-jupyterhub
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Python · 推送 2026-10-30 · [GitHub](https://github.com/RattyDAVE/docker-jupyterhub) · 个人维护
 
 **多用户 JupyterHub Docker 镜像：预装 C++/Java/Python/TensorFlow 等多语言环境**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RattyDAVE/docker-jupyterhub 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

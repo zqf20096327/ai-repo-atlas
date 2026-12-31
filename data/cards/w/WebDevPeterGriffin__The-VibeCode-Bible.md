@@ -1,6 +1,6 @@
 # WebDevPeterGriffin/The-VibeCode-Bible
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 43 · TypeScript · 推送 2026-11-04 · [GitHub](https://github.com/WebDevPeterGriffin/The-VibeCode-Bible) · [官网](https://www.thegeorge.tech/) · 个人维护
 
 **面向开发者的 vibe coding 免费知识库，本地运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WebDevPeterGriffin/The-VibeCode-Bible 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 41 --> 44
     line [42, 43, 43]
 ```
 
-2026-11-30 42 → 2026-12-29 43（+1）
+2026-12-01 42 → 2026-12-31 43（+1）
 
 
 ---

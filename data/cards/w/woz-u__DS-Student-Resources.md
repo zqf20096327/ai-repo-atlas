@@ -1,6 +1,6 @@
 # woz-u/DS-Student-Resources
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 81 · Jupyter Notebook · 推送 2026-03-12 · [GitHub](https://github.com/woz-u/DS-Student-Resources) · 组织维护
 
 **数据科学教学配套的 Jupyter 笔记本与数据集集合**
 
@@ -45,12 +45,12 @@ Woz U 数据科学项目的学生配套资源仓库：包含按课程编号组�
 ```mermaid
 xychart-beta
     title "woz-u/DS-Student-Resources 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-11-30 81 → 2026-12-29 81（+0）
+2026-12-01 81 → 2026-12-31 81（+0）
 
 
 ---

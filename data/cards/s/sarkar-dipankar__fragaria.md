@@ -46,12 +46,12 @@ Fragaria 提供 Chain of Thought 推理能力，支持作为 Python 库、CLI �
 ```mermaid
 xychart-beta
     title "sarkar-dipankar/fragaria 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-30"]
+    x-axis ["2026-12-23", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-23 20 → 2026-12-30 20（+0）
+2026-12-23 20 → 2026-12-31 20（+0）
 
 
 ---

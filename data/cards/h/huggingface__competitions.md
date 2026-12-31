@@ -1,6 +1,6 @@
 # huggingface/competitions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 126 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/competitions) · [官网](https://huggingface.co/docs/competitions) · 组织维护
 
 **面向组织/公众创建机器学习竞赛的平台文档仓库**
 
@@ -11,7 +11,7 @@ Hugging Face 维护的竞赛服务说明仓库：介绍两种竞赛类型——g
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Hugging Face 维护的竞赛服务说明仓库：介绍两种竞赛类型——g
 ```mermaid
 xychart-beta
     title "huggingface/competitions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 125 --> 127
     line [126, 126]
 ```
 
-2026-11-30 126 → 2026-12-29 126（+0）
+2026-12-01 126 → 2026-12-31 126（+0）
 
 
 ---

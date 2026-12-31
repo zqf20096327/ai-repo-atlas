@@ -1,6 +1,6 @@
 # Pipelex/pipelex
 
-⭐ 951 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Pipelex/pipelex) · [官网](https://pipelex.com) · 组织维护
+⭐ 951 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Pipelex/pipelex) · [官网](https://pipelex.com) · 组织维护
 
 **用编码 agent 构建多步 AI 方法，并以 MCP/webapp/API 运行**
 
@@ -45,13 +45,13 @@ Pipelex 提供 MTHDS 开放标准的 .mthds 方法文件：用自然语言向编
 
 ```mermaid
 xychart-beta
-    title "Pipelex/pipelex 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-30"]
+    title "Pipelex/pipelex 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
     y-axis "stars" 949 --> 952
-    line [951, 950, 951, 951]
+    line [950, 951, 951]
 ```
 
-2026-12-01 951 → 2026-12-30 951（+0）
+2026-12-02 950 → 2026-12-31 951（+1）
 
 
 ---

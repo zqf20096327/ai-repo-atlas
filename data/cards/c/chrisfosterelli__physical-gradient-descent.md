@@ -1,6 +1,6 @@
 # chrisfosterelli/physical-gradient-descent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 69 · Python · 推送 2026-10-27 · [GitHub](https://github.com/chrisfosterelli/physical-gradient-descent) · 个人维护
 
 **在地球真实地形上运行梯度下降的可视化实验代码**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "chrisfosterelli/physical-gradient-descent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-30 69 → 2026-12-29 69（+0）
+2026-12-01 69 → 2026-12-31 69（+0）
 
 
 ---

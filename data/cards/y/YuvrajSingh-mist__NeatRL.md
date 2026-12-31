@@ -1,6 +1,6 @@
 # YuvrajSingh-mist/NeatRL
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 244 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/YuvrajSingh-mist/NeatRL) · [官网](https://www.neatrl.com) · 个人维护
 
 **研究者可用的单文件 PyTorch 深度强化学习算法库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YuvrajSingh-mist/NeatRL 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-13", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-13", "2026-12-17", "2026-12-31"]
     y-axis "stars" 240 --> 245
     line [241, 242, 243, 244, 244]
 ```
 
-2026-11-30 241 → 2026-12-29 244（+3）
+2026-12-01 241 → 2026-12-31 244（+3）
 
 
 ---

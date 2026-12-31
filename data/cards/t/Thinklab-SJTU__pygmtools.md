@@ -1,6 +1,6 @@
 # Thinklab-SJTU/pygmtools
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 353 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/Thinklab-SJTU/pygmtools) · [官网](https://pygmtools.readthedocs.io/) · 组织维护 · 中文 README
 
 **Python 图匹配求解器库：给研究者的组合优化与深度学习图匹配工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Thinklab-SJTU/pygmtools 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 351 --> 354
     line [352, 353, 353]
 ```
 
-2026-11-30 352 → 2026-12-29 353（+1）
+2026-12-01 352 → 2026-12-31 353（+1）
 
 
 ---

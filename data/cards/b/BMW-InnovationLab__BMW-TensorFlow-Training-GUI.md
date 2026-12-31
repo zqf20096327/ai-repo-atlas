@@ -1,6 +1,6 @@
 # BMW-InnovationLab/BMW-TensorFlow-Training-GUI
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/BMW-InnovationLab/BMW-TensorFlow-Training-GUI) · 组织维护
 
 **给开发者提供无代码 GUI 界面训练 TensorFlow 目标检测模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BMW-InnovationLab/BMW-TensorFlow-Training-GUI 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-25 10 → 2026-12-29 10（+0）
+2026-12-25 10 → 2026-12-31 10（+0）
 
 
 ---

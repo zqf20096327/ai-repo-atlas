@@ -41,6 +41,18 @@
 > L3: **High‑performance numeric, search, parsing and ML primitives for .NET** — SIMD math, dense embedding matrices, Rand
 > L53: |`SlidingRank.ML`|`SlidingML`, `SlidingClassifier`, `SlidingLookupModel{Float,Double}`, `LshIndex`, `SlidingProject
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "likeslines-maker/SlidingRank 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 50 --> 52
+    line [51, 51]
+```
+
+2026-12-30 51 → 2026-12-31 51（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c93173b89280` · [字段定义](../../DATASET.md)*

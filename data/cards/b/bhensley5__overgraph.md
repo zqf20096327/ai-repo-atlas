@@ -1,6 +1,6 @@
 # bhensley5/overgraph
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 67 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/bhensley5/overgraph) · [官网](https://overgraph.io) · 个人维护
 
 **面向 AI agent 记忆与 RAG 场景的嵌入式图数据库**
 
@@ -11,7 +11,7 @@ OverGraph 是以纯 Rust 编写的嵌入式图数据库，以库形式在进程�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ OverGraph 是以纯 Rust 编写的嵌入式图数据库，以库形式在进程�
 ```mermaid
 xychart-beta
     title "bhensley5/overgraph 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-28", "2026-12-31"]
     y-axis "stars" 64 --> 69
-    line [65, 66, 67, 68, 68]
+    line [65, 66, 67, 68, 67]
 ```
 
-2026-11-30 65 → 2026-12-29 68（+3）
+2026-12-01 65 → 2026-12-31 67（+2）
 
 
 ---

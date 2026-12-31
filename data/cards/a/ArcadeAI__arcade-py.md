@@ -1,6 +1,6 @@
 # ArcadeAI/arcade-py
 
-⭐ 55 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ArcadeAI/arcade-py) · [官网](https://docs.arcade.dev) · 组织维护
+⭐ 55 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ArcadeAI/arcade-py) · [官网](https://docs.arcade.dev) · 组织维护
 
 **Arcade 平台的官方 Python API 客户端，供 Python 3.8+ 应用调用其 REST API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ArcadeAI/arcade-py 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-12-01 55 → 2026-12-30 55（+0）
+2026-12-02 55 → 2026-12-31 55（+0）
 
 
 ---

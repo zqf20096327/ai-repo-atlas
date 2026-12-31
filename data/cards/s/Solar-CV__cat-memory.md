@@ -41,6 +41,18 @@
 > L35: - **零依赖 Stdio MCP Server**（`scripts/mcp_server.py`）
 > L38: - **跨对话自动回忆 Hooks**（`hooks.json` + `scripts/hook_memory.py`）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Solar-CV/cat-memory 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `666499a7f160` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Sphere-AI-Lab/orbit
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 156 · Python · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/Sphere-AI-Lab/orbit) · [官网](https://spherelab.ai/orbit/) · 组织维护
 
 **面向万亿参数 LLM 的单节点低精度 RL 后训练框架**
 
@@ -11,7 +11,7 @@ Orbit 是一个轻量级大规模强化学习后训练框架：将基座模型�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Orbit 是一个轻量级大规模强化学习后训练框架：将基座模型�
 ```mermaid
 xychart-beta
     title "Sphere-AI-Lab/orbit 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 154 --> 157
     line [155, 156, 156]
 ```
 
-2026-11-30 155 → 2026-12-29 156（+1）
+2026-12-01 155 → 2026-12-31 156（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # princekjha-dev/Clipify
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/princekjha-dev/Clipify) · [官网](https://clipify-in.vercel.app/) · 个人维护
 
 **面向内容团队的 AI 长视频切短视频生成工具**
 
@@ -11,7 +11,7 @@ Clipify 将长视频转换为适配各平台的短视频：从本地文件或 Yo
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Clipify 将长视频转换为适配各平台的短视频：从本地文件或 Yo
 ```mermaid
 xychart-beta
     title "princekjha-dev/Clipify 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-31"]
+    y-axis "stars" 25 --> 29
+    line [26, 27, 28]
 ```
 
-2026-11-30 26 → 2026-12-29 27（+1）
+2026-12-01 26 → 2026-12-31 28（+2）
 
 
 ---

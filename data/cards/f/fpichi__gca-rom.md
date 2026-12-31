@@ -1,6 +1,6 @@
 # fpichi/gca-rom
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 40 · Jupyter Notebook · GPL-3.0 · 推送 2026-05-15 · [GitHub](https://github.com/fpichi/gca-rom) · [官网](https://fpichi.github.io/gca-rom/) · 组织维护
 
 **科研用图卷积自编码器库，做参数化 PDE 的非线性降阶**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fpichi/gca-rom 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

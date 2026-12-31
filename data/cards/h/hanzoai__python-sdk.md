@@ -1,6 +1,6 @@
 # hanzoai/python-sdk
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/hanzoai/python-sdk) · [官网](https://hanzo.ai) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/hanzoai/python-sdk) · [官网](https://hanzo.ai) · 组织维护
 
 **面向开发者的 Hanzo API Python 客户端与配套工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hanzoai/python-sdk 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-12-01 12 → 2026-12-30 13（+1）
+2026-12-02 12 → 2026-12-31 13（+1）
 
 
 ---

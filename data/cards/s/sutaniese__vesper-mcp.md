@@ -40,6 +40,18 @@
 > L3: **Local-first dataset tools for AI coding agents.** Vesper is a Model Context Protocol (MCP) server that lets Codex,
 > L18: The setup installs the pinned server version, creates a managed Python environment (uv if available, otherwise venv
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sutaniese/vesper-mcp 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-30 5 → 2026-12-31 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `6722390c36ba` · [字段定义](../../DATASET.md)*

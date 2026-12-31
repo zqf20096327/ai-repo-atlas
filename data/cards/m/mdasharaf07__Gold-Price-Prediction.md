@@ -1,6 +1,6 @@
 # mdasharaf07/Gold-Price-Prediction
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Jupyter Notebook · 推送 2026-01-22 · [GitHub](https://github.com/mdasharaf07/Gold-Price-Prediction) · 个人维护
 
 **用机器学习回归预测金价的 Jupyter Notebook 教学项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mdasharaf07/Gold-Price-Prediction 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

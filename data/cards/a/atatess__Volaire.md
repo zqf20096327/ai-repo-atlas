@@ -1,6 +1,6 @@
 # atatess/Volaire
 
-⭐ 4 · Swift · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/atatess/Volaire) · 个人维护
+⭐ 4 · Swift · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/atatess/Volaire) · 个人维护
 
 **macOS 语音助手：说出指令，AI 操作鼠标键盘完成**
 
@@ -39,6 +39,18 @@
 
 > L9:  An open, native Mac assistant that hears you, sees the screen and does the work with your real mouse and keyboard.
 > L97: - **One loop, any app.** The model gets the picture, answers in short command lines, and each line runs the moment 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "atatess/Volaire 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # zmzai-cloud/zheye
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zmzai-cloud/zheye) · [官网](https://zheye.zmzai.cloud) · 组织维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/zmzai-cloud/zheye) · [官网](https://zheye.zmzai.cloud) · 组织维护 · 中文 README
 
 **本地优先 Markdown 知识库：AI 回答可点击引用回到原文段落**
 
@@ -40,6 +40,18 @@
 > L5: 折页是 ZMZAI 推出的开源个人知识库，采用本地优先的设计。你的笔记以普通 Markdown 文件保存在电脑上。用双向链接整理资料，向 AI 提问，再点击回答中的引用核对原文。
 > L26: - **问答与对比**　可以检索整个空间，也可以只问当前页或用 `@` 选定文档。点击回答中的编号核对原文，确认后将结果另存为 Markdown 页面。
 > L41: |**本地离线模型**|**原生支持 Ollama / LM Studio（免登录）**|需插件配置|不支持|需插件|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zmzai-cloud/zheye 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

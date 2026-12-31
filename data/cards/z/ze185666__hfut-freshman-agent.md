@@ -1,6 +1,6 @@
 # ze185666/hfut-freshman-agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 16 · HTML · 推送 2026-10-31 · [GitHub](https://github.com/ze185666/hfut-freshman-agent) · 个人维护 · 中文 README
 
 **面向合工大新生的免登录 Coze Web SDK 聊天页**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ze185666/hfut-freshman-agent 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
     y-axis "stars" 15 --> 20
     line [19, 16, 16]
 ```
 
-2026-11-30 19 → 2026-12-29 16（-3）
+2026-12-01 19 → 2026-12-31 16（-3）
 
 
 ---

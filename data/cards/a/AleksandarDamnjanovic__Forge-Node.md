@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AleksandarDamnjanovic/Forge-Node 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-30"]
+    title "AleksandarDamnjanovic/Forge-Node 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-30", "2026-12-31"]
     y-axis "stars" 10 --> 14
-    line [11, 13]
+    line [11, 13, 13]
 ```
 
-2026-12-25 11 → 2026-12-30 13（+2）
+2026-12-25 11 → 2026-12-31 13（+2）
 
 
 ---

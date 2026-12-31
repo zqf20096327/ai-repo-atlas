@@ -1,6 +1,6 @@
 # uncomplicate/deep-diamond
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 467 · Clojure · EPL-1.0 · 推送 2026-08-19 · [GitHub](https://github.com/uncomplicate/deep-diamond) · [官网](https://aiprobook.com) · 个人维护
 
 **Clojure 张量与神经网络计算库，支持 CPU/GPU**
 
@@ -11,7 +11,7 @@ Deep Diamond 是基于 Clojure 的张量与神经网络计算库，底层调用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | EPL-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -42,12 +42,12 @@ Deep Diamond 是基于 Clojure 的张量与神经网络计算库，底层调用�
 ```mermaid
 xychart-beta
     title "uncomplicate/deep-diamond 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 466 --> 468
     line [467, 467]
 ```
 
-2026-11-30 467 → 2026-12-29 467（+0）
+2026-12-01 467 → 2026-12-31 467（+0）
 
 
 ---

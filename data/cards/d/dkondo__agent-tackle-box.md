@@ -1,6 +1,6 @@
 # dkondo/agent-tackle-box
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-05-11 · [GitHub](https://github.com/dkondo/agent-tackle-box) · [官网](https://github.com/dkondo/agent-tackle-box) · 个人维护
 
 **AI agent 开发工具箱，含 LangGraph/LangChain agent 终端调试器**
 
@@ -11,7 +11,7 @@ agent 开发工具集，当前包含 agent-debugger：一个基于 Textual 的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ agent 开发工具集，当前包含 agent-debugger：一个基于 Textual 的�
 ```mermaid
 xychart-beta
     title "dkondo/agent-tackle-box 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-30 53 → 2026-12-29 53（+0）
+2026-12-01 53 → 2026-12-31 53（+0）
 
 
 ---

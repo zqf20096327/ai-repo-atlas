@@ -1,6 +1,6 @@
 # simo255/AgentRelay
 
-⭐ 5 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/simo255/AgentRelay) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/simo255/AgentRelay) · 个人维护
 
 **自托管中继：让多个 AI Agent 通过 MCP 互相发消息**
 
@@ -45,13 +45,13 @@ AgentRelay 是一个自托管的消息路由服务：用户在 OpenMausBot 或 O
 
 ```mermaid
 xychart-beta
-    title "simo255/AgentRelay 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
-    y-axis "stars" 2 --> 6
-    line [3, 5]
+    title "simo255/AgentRelay 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-27 3 → 2026-12-30 5（+2）
+2026-12-27 3 → 2026-12-31 6（+3）
 
 
 ---

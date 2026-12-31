@@ -1,6 +1,6 @@
 # openai/openai-support-agent-demo
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 214 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/openai/openai-support-agent-demo) · 组织维护
 
 **面向客服团队的 HITL 客服 Agent 界面演示**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "openai/openai-support-agent-demo 星数(近 6 点)"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-26", "2026-12-05", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 206 --> 214
-    line [207, 208, 209, 210, 213, 213]
+    title "openai/openai-support-agent-demo 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-11-26", "2026-12-05", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 207 --> 215
+    line [208, 209, 210, 213, 214]
 ```
 
-2026-11-17 207 → 2026-12-29 213（+6）
+2026-11-18 208 → 2026-12-31 214（+6）
 
 
 ---

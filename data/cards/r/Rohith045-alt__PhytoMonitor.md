@@ -1,6 +1,6 @@
 # Rohith045-alt/PhytoMonitor
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 22 · JavaScript · 推送 2026-09-27 · [GitHub](https://github.com/Rohith045-alt/PhytoMonitor) · [官网](https://rohith045-alt.github.io/PhytoMonitor/) · 个人维护
 
 **上传叶片照片即可预测植物病害的全栈 Web 应用**
 
@@ -46,12 +46,12 @@ Phyto 是一个面向终端用户的全栈 Web 应用：用户上传植物叶片
 ```mermaid
 xychart-beta
     title "Rohith045-alt/PhytoMonitor 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

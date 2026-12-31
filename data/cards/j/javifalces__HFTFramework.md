@@ -1,6 +1,6 @@
 # javifalces/HFTFramework
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 313 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/javifalces/HFTFramework) · 个人维护
 
 **Java+Python 高频交易研究框架：L2级回测与实盘接口**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "javifalces/HFTFramework 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-22", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-22", "2026-12-24", "2026-12-31"]
     y-axis "stars" 310 --> 314
     line [312, 311, 312, 313, 313]
 ```
 
-2026-11-30 312 → 2026-12-29 313（+1）
+2026-12-01 312 → 2026-12-31 313（+1）
 
 
 ---

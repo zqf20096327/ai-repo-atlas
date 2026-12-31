@@ -46,12 +46,12 @@ Battle of the Water Futures 是围绕 WDSA/CCWI 2026 会议组织的水分配系
 ```mermaid
 xychart-beta
     title "WaterFutures/water-futures-battle 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-22", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-22", "2026-12-31"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-12-01 17 → 2026-12-30 18（+1）
+2026-12-02 17 → 2026-12-31 18（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ShimantoRahman/empulse
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 33 · Python · AGPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/ShimantoRahman/empulse) · [官网](https://empulse.readthedocs.io/en/stable/) · 个人维护
 
 **Python 成本敏感/利润驱动机器学习库，兼容 scikit-learn**
 
@@ -11,7 +11,7 @@ Empulse 是面向成本敏感分类与价值驱动（利润驱动）机器学习
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Empulse 是面向成本敏感分类与价值驱动（利润驱动）机器学习
 ```mermaid
 xychart-beta
     title "ShimantoRahman/empulse 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-30 33 → 2026-12-29 33（+0）
+2026-12-01 33 → 2026-12-31 33（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # kishormorol/BanglaNLP-Hub
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kishormorol/BanglaNLP-Hub) · [官网](https://kishormorol.github.io/BanglaNLP-Hub/) · 个人维护
 
 **孟加拉语 NLP 资源目录站：论文/数据集/模型/工具/基准**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kishormorol/BanglaNLP-Hub 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-10-27", "2026-12-10", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [11, 10, 10]
 ```
 
-2026-10-26 11 → 2026-12-29 10（-1）
+2026-10-27 11 → 2026-12-31 10（-1）
 
 
 ---

@@ -42,6 +42,18 @@
 > L5: 将多步 Agent 从“不可复现的黑盒脚本”，升级为具备 **持久化断点、三态人工审批、双向 MCP 护栏、0-Token 确定性回放与自动化消融评测** 的生产级编排工作台。
 > L96: - **零门槛体验与平滑切真**：默认 `DEMO_MODE=replay` 无需任何 API Key 即可跑通完整 FastAPI + LangGraph + FastMCP + AG-UI 链路；配置 `.env` 设 `DE
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "WildBlue58/RelayFlow 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `1888b113f81d` · [字段定义](../../DATASET.md)*

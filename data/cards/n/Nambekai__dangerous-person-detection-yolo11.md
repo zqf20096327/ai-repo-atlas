@@ -1,6 +1,6 @@
 # Nambekai/dangerous-person-detection-yolo11
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 27 · Python · AGPL-3.0 · 推送 2026-08-25 · [GitHub](https://github.com/Nambekai/dangerous-person-detection-yolo11) · [官网](https://drive.google.com/drive/folders/1m-BzFvQwwWzvTCXApwJftQU3tRt0CmCC?usp=drive_link) · 个人维护
 
 **YOLO11 毕业论文原型：检测公共区域中与潜在危险物同行的人**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Nambekai/dangerous-person-detection-yolo11 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-31"]
     y-axis "stars" 26 --> 29
     line [27, 28, 27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 27（+0）
 
 
 ---

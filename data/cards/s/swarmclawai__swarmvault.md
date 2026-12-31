@@ -1,6 +1,6 @@
 # swarmclawai/swarmvault
 
-⭐ 751 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/swarmclawai/swarmvault) · [官网](https://www.swarmvault.ai) · 组织维护 · 中文 README
+⭐ 752 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/swarmclawai/swarmvault) · [官网](https://www.swarmvault.ai) · 组织维护 · 中文 README
 
 **本地优先的 LLM Wiki 工具链：把文档/代码构建为知识图谱与 RAG 库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "swarmclawai/swarmvault 星数(近 11 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 740 --> 752
-    line [741, 742, 741, 742, 743, 745, 746, 747, 748, 750, 751]
+    title "swarmclawai/swarmvault 星数(近 12 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-26", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 740 --> 753
+    line [741, 742, 741, 742, 743, 745, 746, 747, 748, 750, 751, 752]
 ```
 
-2026-12-01 741 → 2026-12-30 751（+10）
+2026-12-02 741 → 2026-12-31 752（+11）
 
 
 ---

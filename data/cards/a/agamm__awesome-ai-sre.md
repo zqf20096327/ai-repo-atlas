@@ -1,6 +1,6 @@
 # agamm/awesome-ai-sre
 
-⭐ 157 · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/agamm/awesome-ai-sre) · [官网](https://github.com/agamm/awesome-ai-sre) · 个人维护
+⭐ 158 · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/agamm/awesome-ai-sre) · [官网](https://github.com/agamm/awesome-ai-sre) · 个人维护
 
 **AI 驱动的 SRE 工具与平台策展清单（100+ 条）**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "agamm/awesome-ai-sre 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-17", "2026-12-19", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 149 --> 158
-    line [150, 151, 152, 153, 154, 155, 156, 157, 157]
+    title "agamm/awesome-ai-sre 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-17", "2026-12-19", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 150 --> 159
+    line [151, 152, 153, 154, 155, 156, 157, 158]
 ```
 
-2026-12-01 150 → 2026-12-30 157（+7）
+2026-12-02 151 → 2026-12-31 158（+7）
 
 
 ---

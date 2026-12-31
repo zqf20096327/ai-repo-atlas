@@ -1,6 +1,6 @@
 # QwenLM/Confident-Decoding
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 37 · Python · 推送 2026-06-30 · [GitHub](https://github.com/QwenLM/Confident-Decoding) · 组织维护
 
 **推理时逐 token 选取低熵中间层 logits 的解码方法（vLLM 分支）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "QwenLM/Confident-Decoding 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-31"]
     y-axis "stars" 34 --> 38
     line [35, 36, 37, 37]
 ```
 
-2026-11-30 35 → 2026-12-29 37（+2）
+2026-12-01 35 → 2026-12-31 37（+2）
 
 
 ---

@@ -45,13 +45,13 @@ Zentara Code 是一个 VS Code 扩展，把聊天指令转化为代码库变更�
 
 ```mermaid
 xychart-beta
-    title "Zentar-Ai/Zentara-Code 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "Zentar-Ai/Zentara-Code 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 82 --> 85
-    line [83, 84]
+    line [83, 84, 84]
 ```
 
-2026-12-01 83 → 2026-12-30 84（+1）
+2026-12-02 83 → 2026-12-31 84（+1）
 
 
 ---

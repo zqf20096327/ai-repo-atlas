@@ -1,6 +1,6 @@
 # osovv/vv-opencode
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/osovv/vv-opencode) · [官网](https://www.npmjs.com/package/@osovv/vv-opencode) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/osovv/vv-opencode) · [官网](https://www.npmjs.com/package/@osovv/vv-opencode) · 个人维护
 
 **OpenCode 的代理开发配置层：按角色分配模型并管理长任务**
 
@@ -45,12 +45,12 @@ VVOC 是面向 OpenCode 的编码代理配置层（harness），以插件与 CLI
 ```mermaid
 xychart-beta
     title "osovv/vv-opencode 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-25", "2026-12-31"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-12-01 18 → 2026-12-30 20（+2）
+2026-12-02 18 → 2026-12-31 20（+2）
 
 
 ---

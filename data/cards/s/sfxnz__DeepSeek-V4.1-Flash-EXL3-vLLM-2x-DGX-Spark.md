@@ -1,6 +1,6 @@
 # sfxnz/DeepSeek-V4.1-Flash-EXL3-vLLM-2x-DGX-Spark
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sfxnz/DeepSeek-V4.1-Flash-EXL3-vLLM-2x-DGX-Spark) · 个人维护
 
 **在 2× DGX Spark 上以 vLLM 服务 DeepSeek-V4.1-Flash EXL3 的部署配方**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sfxnz/DeepSeek-V4.1-Flash-EXL3-vLLM-2x-DGX-Spark 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-12-25 29 → 2026-12-29 29（+0）
+2026-12-25 29 → 2026-12-31 29（+0）
 
 
 ---

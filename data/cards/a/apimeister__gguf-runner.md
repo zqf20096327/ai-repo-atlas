@@ -1,6 +1,6 @@
 # apimeister/gguf-runner
 
-⭐ 18 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/apimeister/gguf-runner) · 组织维护
+⭐ 18 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/apimeister/gguf-runner) · 组织维护
 
 **纯 Rust 的 GGUF 模型运行库与 CLI，CPU 离线推理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "apimeister/gguf-runner 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-01 18 → 2026-12-30 18（+0）
+2026-12-02 18 → 2026-12-31 18（+0）
 
 
 ---

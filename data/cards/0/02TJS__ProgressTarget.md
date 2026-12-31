@@ -1,6 +1,6 @@
 # 02TJS/ProgressTarget
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/02TJS/ProgressTarget) · 个人维护 · 中文 README
 
 **为 DSH/Codex 智能体提供持久化计划、质量门与进度视图的插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "02TJS/ProgressTarget 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

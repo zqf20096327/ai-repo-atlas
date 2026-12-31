@@ -1,6 +1,6 @@
 # kaist-amsg/LocalRetro
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 123 · Jupyter Notebook · NOASSERTION · 推送 2026-01-27 · [GitHub](https://github.com/kaist-amsg/LocalRetro) · 组织维护
 
 **给化学研究者的逆合成反应预测模型实现（LocalRetro）**
 
@@ -11,7 +11,7 @@ KAIST/SNU 团队论文 JACS Au 2021 的官方代码实现：基于局部反应�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ KAIST/SNU 团队论文 JACS Au 2021 的官方代码实现：基于局部反应�
 ```mermaid
 xychart-beta
     title "kaist-amsg/LocalRetro 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 122 --> 124
     line [123, 123]
 ```
 
-2026-11-30 123 → 2026-12-29 123（+0）
+2026-12-01 123 → 2026-12-31 123（+0）
 
 
 ---

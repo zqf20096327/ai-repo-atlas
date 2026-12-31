@@ -1,6 +1,6 @@
 # badhope/badseed
 
-⭐ 37 · Go · MIT · 推送 2026-12-28 · [GitHub](https://github.com/badhope/badseed) · [官网](https://bs.badhope.top) · 个人维护 · 中文 README
+⭐ 37 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/badhope/badseed) · [官网](https://bs.badhope.top) · 个人维护 · 中文 README
 
 **个人自托管 AI 工作台：对话、智能体、自动化装进一个 Go 单二进制**
 
@@ -47,12 +47,12 @@ Go 单二进制 + React SPA 的自托管 AI 助手，将对话、智能体工作
 ```mermaid
 xychart-beta
     title "badhope/badseed 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-12-25 37 → 2026-12-30 37（+0）
+2026-12-25 37 → 2026-12-31 37（+0）
 
 
 ---

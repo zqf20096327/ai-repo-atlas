@@ -1,6 +1,6 @@
 # langchain-ai/text-to-sql-agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 47 · Jupyter Notebook · 推送 2026-11-07 · [GitHub](https://github.com/langchain-ai/text-to-sql-agent) · 个人维护
 
 **自然语言查询数据库的 Text-to-SQL Agent 示例工程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/text-to-sql-agent 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-11-30 46 → 2026-12-29 47（+1）
+2026-12-01 46 → 2026-12-31 47（+1）
 
 
 ---

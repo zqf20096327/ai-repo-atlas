@@ -1,6 +1,6 @@
 # hypernetwork-research-group/hypertorch
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/hypernetwork-research-group/hypertorch) · [官网](https://hypernetwork-research-group.github.io/hypertorch/) · 组织维护
 
 **超图学习模型的训练与基准评测 Python 库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hypernetwork-research-group/hypertorch 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-30 27 → 2026-12-29 28（+1）
+2026-12-01 27 → 2026-12-31 28（+1）
 
 
 ---

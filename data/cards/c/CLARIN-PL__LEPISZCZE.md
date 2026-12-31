@@ -1,6 +1,6 @@
 # CLARIN-PL/LEPISZCZE
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/CLARIN-PL/LEPISZCZE) · [官网](https://clarin-pl.github.io/LEPISZCZE/) · 组织维护
 
 **波兰语综合 NLP 基准：代码、数据集与排行榜**
 
@@ -11,7 +11,7 @@ NeurIPS 2022 论文的官方代码实现，构建并运行覆盖波兰语 NLU �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NeurIPS 2022 论文的官方代码实现，构建并运行覆盖波兰语 NLU �
 ```mermaid
 xychart-beta
     title "CLARIN-PL/LEPISZCZE 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

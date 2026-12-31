@@ -1,6 +1,6 @@
 # pavelkrolevets/face_clustering
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · Python · 推送 2026-11-20 · [GitHub](https://github.com/pavelkrolevets/face_clustering) · 个人维护
 
 **人像照片按相似人脸聚类的三脚本流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pavelkrolevets/face_clustering 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

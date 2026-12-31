@@ -1,6 +1,6 @@
 # Poly186-AI-DAO/PolyGPT-alpha
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 89 · Python · 推送 2026-07-19 · [GitHub](https://github.com/Poly186-AI-DAO/PolyGPT-alpha) · 组织维护
 
 **面向 AI DAO 的多智能体框架：工厂式生成并管理专用 agent 团队**
 
@@ -45,12 +45,12 @@ PolyGPT 是一个开源框架与技术栈，用于在 AI 驱动的去中心化�
 ```mermaid
 xychart-beta
     title "Poly186-AI-DAO/PolyGPT-alpha 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 88 --> 90
     line [89, 89]
 ```
 
-2026-11-30 89 → 2026-12-29 89（+0）
+2026-12-01 89 → 2026-12-31 89（+0）
 
 
 ---

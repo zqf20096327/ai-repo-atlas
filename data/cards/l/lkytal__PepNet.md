@@ -1,6 +1,6 @@
 # lkytal/PepNet
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 41 · Python · 推送 2026-06-10 · [GitHub](https://github.com/lkytal/PepNet) · [官网](https://denovo.predfull.com/) · 个人维护
 
 **基于全卷积神经网络的串联质谱从头肽测序模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lkytal/PepNet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # TuguiDragos/n8n-ai-call-agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · NOASSERTION · 推送 2026-08-02 · [GitHub](https://github.com/TuguiDragos/n8n-ai-call-agent) · [官网](https://tuguidragos.gumroad.com/l/n8n-ai-call-agent) · 个人维护
 
 **给销售团队的 n8n 无代码 AI 电话外呼工作流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TuguiDragos/n8n-ai-call-agent 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-28", "2026-12-31"]
     y-axis "stars" 16 --> 19
     line [18, 17, 18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

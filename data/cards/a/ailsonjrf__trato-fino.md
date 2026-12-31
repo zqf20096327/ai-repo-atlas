@@ -1,6 +1,6 @@
 # ailsonjrf/trato-fino
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ailsonjrf/trato-fino) · [官网](https://ailsonjrf.github.io/trato-fino/) · 个人维护
+⭐ 27 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ailsonjrf/trato-fino) · [官网](https://ailsonjrf.github.io/trato-fino/) · 个人维护
 
 **为 AI 编码工具提供 2,452 份即用设计指南的开源目录**
 
@@ -40,6 +40,18 @@
 > L5:  2.452 designs prontos para mandar para a sua IA.
 > L20: 3. **Mande para a sua IA.** Baixe o `.zip`, copie a mensagem pronta e cole no Claude, ChatGPT, Cursor, Lovable, v0 
 > L39: > **In English:** Trato Fino is a free, open-source library of 2,452 ready-made design guides for AI coding tools. 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ailsonjrf/trato-fino 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
+```
+
+2026-12-30 26 → 2026-12-31 27（+1）
 
 
 ---

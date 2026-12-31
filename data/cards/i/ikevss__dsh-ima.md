@@ -1,6 +1,6 @@
 # ikevss/dsh-ima
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 17 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ikevss/dsh-ima) · [官网](https://www.npmjs.com/package/ik-dsh-ima) · 个人维护 · 中文 README
 
 **把腾讯 ima 知识库接入 DeepSeek Harness 的插件：agent 可搜可读写**
 
@@ -11,7 +11,7 @@ DeepSeek Harness 插件：侧边栏浏览腾讯 ima 知识库（个人/共享分
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DeepSeek Harness 插件：侧边栏浏览腾讯 ima 知识库（个人/共享分
 ```mermaid
 xychart-beta
     title "ikevss/dsh-ima 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-26", "2026-12-31"]
     y-axis "stars" 12 --> 18
     line [13, 15, 14, 15, 17, 17]
 ```
 
-2026-11-30 13 → 2026-12-29 17（+4）
+2026-12-01 13 → 2026-12-31 17（+4）
 
 
 ---

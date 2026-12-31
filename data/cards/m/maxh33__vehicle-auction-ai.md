@@ -1,6 +1,6 @@
 # maxh33/vehicle-auction-ai
 
-⭐ 10 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/maxh33/vehicle-auction-ai) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/maxh33/vehicle-auction-ai) · 个人维护
 
 **巴西事故车拍卖批次的 AI 辅助评估框架，支持出价决策**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "maxh33/vehicle-auction-ai 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-01 10 → 2026-12-30 10（+0）
+2026-12-02 10 → 2026-12-31 11（+1）
 
 
 ---

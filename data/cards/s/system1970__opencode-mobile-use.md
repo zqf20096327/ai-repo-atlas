@@ -1,6 +1,6 @@
 # system1970/opencode-mobile-use
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 51 · TypeScript · MIT · 推送 2026-08-14 · [GitHub](https://github.com/system1970/opencode-mobile-use) · [官网](https://www.npmjs.com/package/opencode-mobile-use) · 个人维护
 
 **OpenCode 插件：让 AI agent 通过 adb 遥控 Android 手机**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "system1970/opencode-mobile-use 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
     y-axis "stars" 49 --> 52
     line [50, 51, 51]
 ```
 
-2026-11-30 50 → 2026-12-29 51（+1）
+2026-12-01 50 → 2026-12-31 51（+1）
 
 
 ---

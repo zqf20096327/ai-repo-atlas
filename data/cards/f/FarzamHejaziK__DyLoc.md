@@ -1,6 +1,6 @@
 # FarzamHejaziK/DyLoc
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Python · 推送 2026-06-07 · [GitHub](https://github.com/FarzamHejaziK/DyLoc) · [官网](https://doi.org/10.1109/INFOCOM42981.2021.9488913) · 个人维护
 
 **大规模 MIMO 动态定位论文复现代码（PredRNN）**
 
@@ -46,12 +46,12 @@ IEEE INFOCOM 2021 论文 DyLoc 的配套代码仓库：用 MATLAB 生成基于 D
 ```mermaid
 xychart-beta
     title "FarzamHejaziK/DyLoc 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

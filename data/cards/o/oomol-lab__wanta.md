@@ -1,6 +1,6 @@
 # oomol-lab/wanta
 
-⭐ 85 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/oomol-lab/wanta) · [官网](https://wanta.ai) · 组织维护 · 中文 README
+⭐ 86 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/oomol-lab/wanta) · [官网](https://wanta.ai) · 组织维护 · 中文 README
 
 **开源桌面 AI Agent 宿主：统一承载自有与外部 Agent、工具与工作应用连接**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "oomol-lab/wanta 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-17", "2026-12-30"]
-    y-axis "stars" 82 --> 86
-    line [83, 84, 85, 85]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-17", "2026-12-31"]
+    y-axis "stars" 82 --> 87
+    line [83, 84, 85, 86]
 ```
 
-2026-12-01 83 → 2026-12-30 85（+2）
+2026-12-02 83 → 2026-12-31 86（+3）
 
 
 ---

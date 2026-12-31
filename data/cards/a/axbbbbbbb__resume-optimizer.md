@@ -41,6 +41,18 @@
 > L21: 将 技能目录 完整复制到用户的 Codex 技能目录，保留 references 子目录。默认入口为 `~/.codex/skills/resume-optimizer/SKILL.md`。自定义 CODEX_HOME 时使用其下
 > L43: 技能本身只包含指令与参考文档。处理私人简历前请确认宿主的数据处理方式。公开 issue 请使用虚构或已脱敏的材料。可用行为测试清单手动复测。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "axbbbbbbb/resume-optimizer 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-30 17 → 2026-12-31 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `022d834031b4` · [字段定义](../../DATASET.md)*

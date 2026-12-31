@@ -1,6 +1,6 @@
 # livetennisapi/livetennisapi-mcp
 
-⭐ 125 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/livetennisapi/livetennisapi-mcp) · [官网](https://docs.livetennisapi.com) · 组织维护
+⭐ 125 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/livetennisapi/livetennisapi-mcp) · [官网](https://docs.livetennisapi.com) · 组织维护
 
 **让 Claude/Cursor 等 MCP 客户端读取实时网球比分、赔率与胜率的 MCP server**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "livetennisapi/livetennisapi-mcp 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-14", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-14", "2026-12-31"]
     y-axis "stars" 124 --> 127
     line [125, 126, 125, 125]
 ```
 
-2026-12-01 125 → 2026-12-30 125（+0）
+2026-12-02 125 → 2026-12-31 125（+0）
 
 
 ---

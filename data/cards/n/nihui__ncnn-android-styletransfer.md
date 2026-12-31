@@ -1,6 +1,6 @@
 # nihui/ncnn-android-styletransfer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 110 · C · 推送 2026-10-27 · [GitHub](https://github.com/nihui/ncnn-android-styletransfer) · 个人维护
 
 **在 Android 上运行风格迁移的 ncnn 示例应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nihui/ncnn-android-styletransfer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 109 --> 111
     line [110, 110]
 ```
 
-2026-11-30 110 → 2026-12-29 110（+0）
+2026-12-01 110 → 2026-12-31 110（+0）
 
 
 ---

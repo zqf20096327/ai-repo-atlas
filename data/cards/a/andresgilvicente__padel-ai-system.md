@@ -1,6 +1,6 @@
 # andresgilvicente/padel-ai-system
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Jupyter Notebook · 推送 2026-10-29 · [GitHub](https://github.com/andresgilvicente/padel-ai-system) · 个人维护
 
 **用手机摄像头的板式网球自动主裁与几何图案门禁系统**
 
@@ -45,12 +45,12 @@ Universidad Pontificia Comillas 计算机视觉课程的双模块项目，运行
 ```mermaid
 xychart-beta
     title "andresgilvicente/padel-ai-system 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-30 13 → 2026-12-29 14（+1）
+2026-12-01 13 → 2026-12-31 14（+1）
 
 
 ---

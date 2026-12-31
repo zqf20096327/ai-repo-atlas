@@ -1,6 +1,6 @@
 # Denis2054/Context-Engineering-for-Multi-Agent-Systems
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 317 · Jupyter Notebook · MIT · 推送 2026-10-11 · [GitHub](https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems) · [官网](https://www.linkedin.com/in/denis-rothman-0b034043/) · 个人维护
 
 **多智能体系统 Context Engine 蓝图：领域无关的语义编排架构**
 
@@ -11,7 +11,7 @@ Denis Rothman 所著《Context Engineering for Multi-Agent Systems》配套代�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Denis Rothman 所著《Context Engineering for Multi-Agent Systems》配套代�
 ```mermaid
 xychart-beta
     title "Denis2054/Context-Engineering-for-Multi-Agent-Systems 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-09", "2026-12-18", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 304 --> 315
-    line [305, 306, 307, 308, 311, 313, 314, 314]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-18", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 304 --> 318
+    line [305, 306, 307, 308, 311, 313, 314, 317]
 ```
 
-2026-11-30 305 → 2026-12-29 314（+9）
+2026-12-01 305 → 2026-12-31 317（+12）
 
 
 ---

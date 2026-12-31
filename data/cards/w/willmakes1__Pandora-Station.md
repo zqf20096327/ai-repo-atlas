@@ -1,6 +1,6 @@
 # willmakes1/Pandora-Station
 
-⭐ 5 · Python · 0BSD · 推送 2026-12-29 · [GitHub](https://github.com/willmakes1/Pandora-Station) · [官网](https://github.com/willmakes1/Pandora-Station/wiki) · 个人维护
+⭐ 5 · Python · 0BSD · 推送 2026-12-30 · [GitHub](https://github.com/willmakes1/Pandora-Station) · [官网](https://github.com/willmakes1/Pandora-Station/wiki) · 个人维护
 
 **本地 AI Agent 工作台：对话、记忆、工具与沙箱一体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "willmakes1/Pandora-Station 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-23", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-10", "2026-12-23", "2026-12-28", "2026-12-31"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-12-10 3 → 2026-12-30 5（+2）
+2026-12-10 3 → 2026-12-31 5（+2）
 
 
 ---

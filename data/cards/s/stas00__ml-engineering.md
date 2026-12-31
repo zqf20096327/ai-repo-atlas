@@ -1,10 +1,10 @@
 # stas00/ml-engineering
 
-⭐ 19,915 · Python · CC-BY-SA-4.0 · 推送 2026-12-29 · [GitHub](https://github.com/stas00/ml-engineering) · [官网](https://stasosphere.com/machine-learning/) · 个人维护
+⭐ 19,917 · Python · CC-BY-SA-4.0 · 推送 2026-12-30 · [GitHub](https://github.com/stas00/ml-engineering) · [官网](https://stasosphere.com/machine-learning/) · 个人维护
 
-**面向 LLM/VLM 训练工程师的开源工程方法论手册**
+**LLM 训练/推理工程方法论与脚本的开源手册**
 
-作者基于训练 BLOOM-176B、IDEFICS-80B 等大规模模型的经验编写的开放式技术资料集，内容覆盖大语言与多模态模型的训练、微调与推理的方法论、脚本与可直接复制的命令，附加速器算力/内存/网络速度对比表、PyTorch 分布式调试指南、slurm 备忘与多个基准测试工具。提供 PDF/EPUB 电子书版本、面向 AI agent 的 SKILL.md 技能文件，以及配套课程与演讲。内容以 CC BY-SA 4.0 分发。
+作者基于 BLOOM-176B、IDEFICS-80B 及 Contextual.AI 训练经验持续整理的技术笔记合集，面向 LLM/VLM 训练工程师与运维人员。内容以方法论、工具与可复制粘贴的命令为主，覆盖分布式调试、GPU 集群评估、网络/存储基准测试（torch-dist-bench、mamf-finder 等）、slurm 使用等。提供 PDF/EPUB 电子书版本托管于 Hugging Face hub，并附两个 SKILL.md 文件供 AI agent 使用。以 CC BY-SA 4.0 分发。
 
 ## 筛选速览
 
@@ -26,39 +26,39 @@
 
 ## 能力要点
 
-- 提供训练/微调/推理的步骤化指令与可复制脚本
-- torch-dist-bench.py、mamf-finder.py 等网络与算力基准工具
-- PDF/EPUB 电子书版本及面向 AI agent 的 SKILL.md 文件
-- 加速器 TFLOPS、显存、节点间/节点内网络速度对比表
+- 内置 torch-dist-bench.py、torch-distributed-gpu-test.py、mamf-finder.py 等基准/测试脚本
+- 提供两个 SKILL.md 文件用于训练 AI agent 执行 ML 工程与 GPU 集群验收
+- 含 PyTorch 调试指南、slurm 备忘单等即拷即用指南
+- 提供 PDF/EPUB 电子书格式并定期重建
 
 ## 适用场景
 
-- 排查大规模 PyTorch 分布式训练中的挂起或中断问题
-- 搭建 LLM 训练集群前评估加速器与网络存储配置
-- 为 AI agent 配置机器学习工程与 GPU 集群验收技能
+- 大规模 LLM 训练遇到挂起/性能问题时查找调试方案
+- 验收新 GPU 集群的计算、网络与存储能力
+- 快速基准测试加速器实际 TFLOPS 与节点间吞吐
+- 查阅 slurm 集群使用技巧
 
 ## 场景标签
 
-`教程课程` `MLOps` · 领域:学习与行业
+`MLOps` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: This is an open collection of methodologies, tools and step by step instructions to help with successful training an
 > L7: This is a technical material suitable for LLM/VLM training engineers and operators. That is the content here contain
-> L31: I maintain two SKILL.md files that you can use to teach your AI agent:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "stas00/ml-engineering 星数(近 23 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 19736 --> 19931
-    line [19752, 19764, 19770, 19773, 19775, 19792, 19825, 19830, 19844, 19852, 19858, 19862, 19871, 19881, 19887, 19890, 19886, 19889, 19902, 19907, 19909, 19908, 19915]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 19749 --> 19932
+    line [19764, 19770, 19773, 19775, 19792, 19825, 19830, 19844, 19852, 19858, 19862, 19871, 19881, 19887, 19890, 19886, 19889, 19902, 19907, 19909, 19908, 19915, 19917]
 ```
 
-2026-12-01 19,752 → 2026-12-30 19,915（+163）
+2026-12-02 19,764 → 2026-12-31 19,917（+153）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `433c1368d135` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `33e8e91fb4b2` · [字段定义](../../DATASET.md)*

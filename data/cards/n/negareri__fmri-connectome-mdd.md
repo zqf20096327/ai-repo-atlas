@@ -1,6 +1,6 @@
 # negareri/fmri-connectome-mdd
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Jupyter Notebook · 推送 2026-11-27 · [GitHub](https://github.com/negareri/fmri-connectome-mdd) · 个人维护
 
 **静息态 fMRI 功能连接与 MDD 分类的 Colab 教学流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "negareri/fmri-connectome-mdd 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-21", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 13]
 ```
 
-2026-12-21 10 → 2026-12-29 11（+1）
+2026-12-21 10 → 2026-12-31 13（+3）
 
 
 ---

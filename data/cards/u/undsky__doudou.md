@@ -1,6 +1,6 @@
 # undsky/doudou
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 15 · JavaScript · 推送 2026-09-28 · [GitHub](https://github.com/undsky/doudou) · [官网](https://www.undsky.com) · 个人维护 · 中文 README
 
 **集成 AI 智能体与画布等功能的 Chrome 日常工具箱扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "undsky/doudou 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 15（+1）
+2026-12-01 14 → 2026-12-31 15（+1）
 
 
 ---

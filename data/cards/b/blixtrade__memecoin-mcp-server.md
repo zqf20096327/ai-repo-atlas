@@ -1,6 +1,6 @@
 # blixtrade/memecoin-mcp-server
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/blixtrade/memecoin-mcp-server) · [官网](https://memecoinapi.com) · 组织维护
+⭐ 17 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/blixtrade/memecoin-mcp-server) · [官网](https://memecoinapi.com) · 组织维护
 
 **给 AI agent 提供 memecoin 数据查询工具的 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "blixtrade/memecoin-mcp-server 星数(近 10 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    title "blixtrade/memecoin-mcp-server 星数(近 11 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 18
-    line [3, 4, 3, 5, 6, 7, 8, 14, 16, 17]
+    line [3, 4, 3, 5, 6, 7, 8, 14, 16, 17, 17]
 ```
 
-2026-12-16 3 → 2026-12-30 17（+14）
+2026-12-16 3 → 2026-12-31 17（+14）
 
 
 ---

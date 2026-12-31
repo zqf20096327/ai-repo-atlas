@@ -1,6 +1,6 @@
 # zhouwu97/SYLUlive
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 22 · Dart · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/zhouwu97/SYLUlive) · [官网](https://sylulive.online/) · 个人维护 · 中文 README
 
 **沈理工学生的非官方校园服务 App，集成课表成绩与 AI 问答**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zhouwu97/SYLUlive 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-27", "2026-12-31"]
+    y-axis "stars" 19 --> 23
+    line [20, 22]
 ```
 
-2026-12-27 20 → 2026-12-29 20（+0）
+2026-12-27 20 → 2026-12-31 22（+2）
 
 
 ---

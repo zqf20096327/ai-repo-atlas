@@ -1,6 +1,6 @@
 # gerdm/bayes
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 58 · Jupyter Notebook · 推送 2026-02-10 · [GitHub](https://github.com/gerdm/bayes) · 个人维护
 
 **多种贝叶斯机器学习方法的示例实现集**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "gerdm/bayes 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-30 58 → 2026-12-29 58（+0）
+2026-12-01 58 → 2026-12-31 58（+0）
 
 
 ---

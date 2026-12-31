@@ -1,6 +1,6 @@
 # theaiautomators/insights-lm-public
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 663 · TypeScript · MIT · 推送 2026-01-16 · [GitHub](https://github.com/theaiautomators/insights-lm-public) · [官网](https://www.theaiautomators.com/) · 组织维护
 
 **可自托管的 NotebookLM 替代品：文档问答与音频摘要**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "theaiautomators/insights-lm-public 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-19", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-19", "2026-12-24", "2026-12-31"]
     y-axis "stars" 661 --> 665
-    line [662, 664, 663, 662, 662]
+    line [662, 664, 663, 662, 663]
 ```
 
-2026-11-30 662 → 2026-12-29 662（+0）
+2026-12-01 662 → 2026-12-31 663（+1）
 
 
 ---

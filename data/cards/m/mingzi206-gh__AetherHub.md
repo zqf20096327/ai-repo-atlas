@@ -1,6 +1,6 @@
 # mingzi206-gh/AetherHub
 
-⭐ 177 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/mingzi206-gh/AetherHub) · [官网](https://github.com/mingzi206-gh/AetherHub/releases) · 个人维护 · 中文 README
+⭐ 190 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/mingzi206-gh/AetherHub) · [官网](https://github.com/mingzi206-gh/AetherHub/releases) · 个人维护 · 中文 README
 
 **把免费云 GPU 与本地硬件统一编排部署开源模型，提供统一 API 网关**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mingzi206-gh/AetherHub 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 194
-    line [6, 62, 94, 152, 164, 177]
+    title "mingzi206-gh/AetherHub 星数(近 7 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 208
+    line [6, 62, 94, 152, 164, 177, 190]
 ```
 
-2026-12-24 6 → 2026-12-30 177（+171）
+2026-12-24 6 → 2026-12-31 190（+184）
 
 
 ---

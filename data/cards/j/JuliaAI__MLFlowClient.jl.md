@@ -1,6 +1,6 @@
 # JuliaAI/MLFlowClient.jl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 59 · Julia · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JuliaAI/MLFlowClient.jl) · [官网](https://juliaai.github.io/MLFlowClient.jl/) · 组织维护
 
 **Julia 语言的 MLflow 客户端：实验追踪与模型管理**
 
@@ -11,7 +11,7 @@ MLflow REST API 的 Julia 客户端库，面向使用 Julia 做机器学习的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ MLflow REST API 的 Julia 客户端库，面向使用 Julia 做机器学习的�
 ```mermaid
 xychart-beta
     title "JuliaAI/MLFlowClient.jl 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-30 59 → 2026-12-29 59（+0）
+2026-12-01 59 → 2026-12-31 59（+0）
 
 
 ---

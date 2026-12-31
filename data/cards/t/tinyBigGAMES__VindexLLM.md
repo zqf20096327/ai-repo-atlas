@@ -1,6 +1,6 @@
 # tinyBigGAMES/VindexLLM
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 79 · Pascal · NOASSERTION · 推送 2026-04-21 · [GitHub](https://github.com/tinyBigGAMES/VindexLLM) · 组织维护
 
 **纯 Delphi 编写的 GPU LLM 推理引擎，Vulkan 运行 GGUF 模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tinyBigGAMES/VindexLLM 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 74 --> 80
     line [75, 79, 79]
 ```
 
-2026-11-30 75 → 2026-12-29 79（+4）
+2026-12-01 75 → 2026-12-31 79（+4）
 
 
 ---

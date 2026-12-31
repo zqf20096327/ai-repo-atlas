@@ -1,6 +1,6 @@
 # ruvnet/midstream
 
-⭐ 154 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ruvnet/midstream) · [官网](https://ruv.io) · 个人维护
+⭐ 155 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ruvnet/midstream) · [官网](https://ruv.io) · 个人维护
 
 **Rust 实时分析 LLM 流式输出的工作区：边流式边匹配/评分/干预**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ruvnet/midstream 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-30"]
-    y-axis "stars" 151 --> 155
-    line [152, 154, 154]
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-31"]
+    y-axis "stars" 151 --> 156
+    line [152, 154, 155]
 ```
 
-2026-12-01 152 → 2026-12-30 154（+2）
+2026-12-02 152 → 2026-12-31 155（+3）
 
 
 ---

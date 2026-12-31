@@ -1,6 +1,6 @@
 # sergiomorapardo/AdvancedTopicsAnalytics
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Jupyter Notebook · GPL-3.0 · 推送 2026-09-30 · [GitHub](https://github.com/sergiomorapardo/AdvancedTopicsAnalytics) · [官网](https://sergiomorapardo.github.io/AdvancedTopicsAnalytics) · 组织维护
 
 **高校分析计算课程的教材与 Jupyter notebook 集合**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "sergiomorapardo/AdvancedTopicsAnalytics 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

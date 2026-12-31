@@ -1,6 +1,6 @@
 # FenXtD/oasis
 
-⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/FenXtD/oasis) · 个人维护
+⭐ 11 · JavaScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/FenXtD/oasis) · 个人维护
 
 **模型无关的开源 agent 平台与运行时，覆盖软件/研究/自动化**
 
@@ -47,12 +47,12 @@ OASIS 是一个开源 agent 平台与运行时，可接入托管或本地模型�
 ```mermaid
 xychart-beta
     title "FenXtD/oasis 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-30"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-25", "2026-12-31"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-12-25 12 → 2026-12-30 12（+0）
+2026-12-25 12 → 2026-12-31 11（-1）
 
 
 ---

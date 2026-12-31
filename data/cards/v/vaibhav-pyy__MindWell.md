@@ -42,6 +42,18 @@
 > L5: MindWell is a full-stack web platform for college students. It combines a Gemini-powered conversational
 > L40: |**Layered safety**|Deterministic phrase screen (English + romanized Hindi) runs *before* the model; crisis → fixed
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vaibhav-pyy/MindWell 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `66f315898d90` · [字段定义](../../DATASET.md)*

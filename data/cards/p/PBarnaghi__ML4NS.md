@@ -1,6 +1,6 @@
 # PBarnaghi/ML4NS
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 36 · Jupyter Notebook · 推送 2026-02-02 · [GitHub](https://github.com/PBarnaghi/ML4NS) · 组织维护
 
 **帝国理工神经科学机器学习课程的讲义与实验笔记合集**
 
@@ -46,12 +46,12 @@ Imperial College London 脑科学系 2023 春季 Machine Learning for Neuroscien
 ```mermaid
 xychart-beta
     title "PBarnaghi/ML4NS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-31 36（+1）
 
 
 ---

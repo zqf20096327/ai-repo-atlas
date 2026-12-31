@@ -1,6 +1,6 @@
 # nuskey8/ZenzInfer
 
-⭐ 7 · Zig · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nuskey8/ZenzInfer) · 个人维护
+⭐ 10 · Zig · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nuskey8/ZenzInfer) · 个人维护
 
 **面向日语 IME zenz 模型的专用推理引擎，多语言绑定**
 
@@ -40,6 +40,18 @@
 > L3: A fast inference engine specialized for zenz-v3.2/3.5 (a neural language model for Japanese IMEs)
 > L7: ZenzInferは日本語IME向けモデル、zenzに特化した推論エンジンです。zenz-v3.2/3.5系のモデルと日本語IME向けのユースケースに最適化されており、llama.cppに比べて1.8〜6.6倍ほど高速に動作します。
 > L9: 推論エンジン本体はゼロ依存のZigで実装されているほか、C APIやSwift/C#/Rust向けのバインディングを提供しています。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nuskey8/ZenzInfer 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 6 --> 11
+    line [7, 10]
+```
+
+2026-12-30 7 → 2026-12-31 10（+3）
 
 
 ---

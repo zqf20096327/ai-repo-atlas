@@ -1,6 +1,6 @@
 # langchain-ai/lca-langgraph-essentials
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 73 · Jupyter Notebook · MIT · 推送 2026-11-24 · [GitHub](https://github.com/langchain-ai/lca-langgraph-essentials) · 组织维护
 
 **LangGraph 精要课程仓库：配置模型访问密钥的环境教程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/lca-langgraph-essentials 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 71 --> 74
     line [72, 73, 73]
 ```
 
-2026-11-30 72 → 2026-12-29 73（+1）
+2026-12-01 72 → 2026-12-31 73（+1）
 
 
 ---

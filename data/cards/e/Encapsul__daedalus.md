@@ -1,6 +1,6 @@
 # Encapsul/daedalus
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Encapsul/daedalus) · [官网](https://encapsul.netlify.app) · 组织维护
 
 **把应用打包成单个自解压 Linux ELF 的 CLI 工具**
 
@@ -11,7 +11,7 @@ Rust 编写的 CLI，将应用目录与其运行时打包为一个自解压二�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Rust 编写的 CLI，将应用目录与其运行时打包为一个自解压二�
 ```mermaid
 xychart-beta
     title "Encapsul/daedalus 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # damminhtien/deepnet-for-semantic-labeling-photogrammetry
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 22 · Jupyter Notebook · 推送 2026-11-10 · [GitHub](https://github.com/damminhtien/deepnet-for-semantic-labeling-photogrammetry) · [官网](https://damminhtien.github.io/deepnet-for-semantic-labeling-photogrammetry/) · 个人维护
 
 **航拍影像语义分割研究项目：Potsdam/Vaihingen 配方对比与误差分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "damminhtien/deepnet-for-semantic-labeling-photogrammetry 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

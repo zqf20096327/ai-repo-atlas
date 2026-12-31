@@ -1,6 +1,6 @@
 # uhobnil/markitdown-rs
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 79 · Rust · MIT · 推送 2026-04-22 · [GitHub](https://github.com/uhobnil/markitdown-rs) · 个人维护
 
 **Rust 文档转 Markdown 库：多格式文件转 Markdown 供后续处理**
 
@@ -11,7 +11,7 @@ markitdown Python 库的 Rust 实现，将 xlsx、docx、PowerPoint、PDF、图�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ markitdown Python 库的 Rust 实现，将 xlsx、docx、PowerPoint、PDF、图�
 ```mermaid
 xychart-beta
     title "uhobnil/markitdown-rs 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
-    y-axis "stars" 76 --> 79
-    line [77, 78, 78]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
+    y-axis "stars" 76 --> 80
+    line [77, 78, 79]
 ```
 
-2026-11-30 77 → 2026-12-29 78（+1）
+2026-12-01 77 → 2026-12-31 79（+2）
 
 
 ---

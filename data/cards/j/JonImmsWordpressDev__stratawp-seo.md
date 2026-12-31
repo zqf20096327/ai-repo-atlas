@@ -1,6 +1,6 @@
 # JonImmsWordpressDev/stratawp-seo
 
-⭐ 40 · PHP · GPL-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/JonImmsWordpressDev/stratawp-seo) · [官网](https://stratawpseo.com) · 个人维护
+⭐ 40 · PHP · GPL-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/JonImmsWordpressDev/stratawp-seo) · [官网](https://stratawpseo.com) · 个人维护
 
 **WordPress 站长的 AI 内容生成与 SEO/AEO 一体化插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JonImmsWordpressDev/stratawp-seo 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-31"]
     y-axis "stars" 39 --> 42
     line [41, 40, 40]
 ```
 
-2026-12-01 41 → 2026-12-30 40（-1）
+2026-12-02 41 → 2026-12-31 40（-1）
 
 
 ---

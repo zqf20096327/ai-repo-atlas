@@ -1,6 +1,6 @@
 # Ahhmedsamehh/Bioinformatics_resources
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/Ahhmedsamehh/Bioinformatics_resources) · 个人维护
 
 **面向入门者的生物信息学学习资源策展清单（52 条）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ahhmedsamehh/Bioinformatics_resources 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

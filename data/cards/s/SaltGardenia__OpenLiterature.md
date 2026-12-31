@@ -1,6 +1,6 @@
 # SaltGardenia/OpenLiterature
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/SaltGardenia/OpenLiterature) · [官网](https://saltgardenia.github.io/OpenLiterature/) · 个人维护 · 中文 README
+⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/SaltGardenia/OpenLiterature) · [官网](https://saltgardenia.github.io/OpenLiterature/) · 个人维护 · 中文 README
 
 **融合 AI Agent 的开源文献管理器与科研工作台**
 
@@ -40,6 +40,18 @@
 > L11: #### 这是一个现代极简文献管理器，深度融合Agent能力，高效管理文献，支持配置skill & MCP。
 > L12: #### 这是一个开箱即用的科研 all in one 工作台，无需折腾插件。
 > L13: #### 这是一个基于Rust和GPUI开发的应用程序，高性能、低占用。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SaltGardenia/OpenLiterature 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
+```
+
+2026-12-30 18 → 2026-12-31 19（+1）
 
 
 ---

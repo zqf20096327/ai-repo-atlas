@@ -1,6 +1,6 @@
 # elvismdev/mem0-mcp-selfhosted
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 113 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/elvismdev/mem0-mcp-selfhosted) · 个人维护
 
 **Claude Code 的自托管 mem0 记忆 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "elvismdev/mem0-mcp-selfhosted 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 110 --> 113
-    line [112, 111, 112, 112]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 110 --> 114
+    line [112, 111, 112, 113]
 ```
 
-2026-11-30 112 → 2026-12-29 112（+0）
+2026-12-01 112 → 2026-12-31 113（+1）
 
 
 ---

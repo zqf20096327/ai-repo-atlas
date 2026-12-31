@@ -46,13 +46,13 @@ brainstorm 是 Claude Code 的上下文调试器和编辑器（beta，Windows ex
 
 ```mermaid
 xychart-beta
-    title "buggerlogger/brainstorm 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-30"]
+    title "buggerlogger/brainstorm 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-13", "2026-12-30", "2026-12-31"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13]
+    line [10, 11, 12, 13, 13]
 ```
 
-2026-12-01 10 → 2026-12-30 13（+3）
+2026-12-02 10 → 2026-12-31 13（+3）
 
 
 ---

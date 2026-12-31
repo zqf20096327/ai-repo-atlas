@@ -1,6 +1,6 @@
 # OpaceDigitalAgency/ai-scribe-chat-gpt-content-creator
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 54 · PHP · GPL-3.0 · 推送 2026-09-05 · [GitHub](https://github.com/OpaceDigitalAgency/ai-scribe-chat-gpt-content-creator) · [官网](https://opace.agency/services/web-design/wordpress-development) · 组织维护
 
 **WordPress 用户的 SEO 文章生成与拟人化写作插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OpaceDigitalAgency/ai-scribe-chat-gpt-content-creator 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-31"]
     y-axis "stars" 52 --> 55
     line [53, 54, 54]
 ```
 
-2026-11-30 53 → 2026-12-29 54（+1）
+2026-12-01 53 → 2026-12-31 54（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ayyitong888/VRCForge
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 26 · Python · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/ayyitong888/VRCForge) · [官网](https://ayyitong888.github.io/VRCForge/) · 个人维护 · 中文 README
 
 **给 VRChat/Unity 创作者的自然语言改模工具（AI Agent + MCP）**
 
@@ -11,7 +11,7 @@ VRCForge 由 Windows 桌面 App 与 Unity 插件两部分组成，二者需配�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ VRCForge 由 Windows 桌面 App 与 Unity 插件两部分组成，二者需配�
 ```mermaid
 xychart-beta
     title "ayyitong888/VRCForge 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-20", "2026-12-23", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-20", "2026-12-23", "2026-12-28", "2026-12-31"]
     y-axis "stars" 21 --> 27
     line [22, 23, 24, 25, 26, 26]
 ```
 
-2026-11-30 22 → 2026-12-29 26（+4）
+2026-12-01 22 → 2026-12-31 26（+4）
 
 
 ---

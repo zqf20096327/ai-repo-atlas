@@ -1,6 +1,6 @@
 # 0xNslabs/Awesome-AI-Deception
 
-⭐ 12 · 推送 2026-12-26 · [GitHub](https://github.com/0xNslabs/Awesome-AI-Deception) · 个人维护
+⭐ 13 · 推送 2026-12-26 · [GitHub](https://github.com/0xNslabs/Awesome-AI-Deception) · 个人维护
 
 **AI 网络欺骗资源清单：蜜罐/蜜token/数据集/论文集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "0xNslabs/Awesome-AI-Deception 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
-    y-axis "stars" 9 --> 13
-    line [10, 12]
+    title "0xNslabs/Awesome-AI-Deception 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 14
+    line [10, 12, 13]
 ```
 
-2026-12-27 10 → 2026-12-30 12（+2）
+2026-12-27 10 → 2026-12-31 13（+3）
 
 
 ---

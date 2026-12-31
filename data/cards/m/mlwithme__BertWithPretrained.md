@@ -1,6 +1,6 @@
 # mlwithme/BertWithPretrained
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 602 · Python · 推送 2026-09-08 · [GitHub](https://github.com/mlwithme/BertWithPretrained) · 个人维护 · 中文 README
 
 **BERT 模型及其下游任务的 PyTorch 教学式实现与原理解析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mlwithme/BertWithPretrained 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
     y-axis "stars" 600 --> 603
     line [601, 602, 602]
 ```
 
-2026-11-30 601 → 2026-12-29 602（+1）
+2026-12-01 601 → 2026-12-31 602（+1）
 
 
 ---

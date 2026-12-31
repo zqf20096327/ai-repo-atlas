@@ -1,6 +1,6 @@
 # pHEnoMEnoN-Cheng/deslop
 
-⭐ 3 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/pHEnoMEnoN-Cheng/deslop) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/pHEnoMEnoN-Cheng/deslop) · 个人维护 · 中文 README
 
 **给中文写作者的 AI 味文本检测与改写指令生成工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "pHEnoMEnoN-Cheng/deslop 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-02 3 → 2026-12-30 3（+0）
+2026-12-02 3 → 2026-12-31 4（+1）
 
 
 ---

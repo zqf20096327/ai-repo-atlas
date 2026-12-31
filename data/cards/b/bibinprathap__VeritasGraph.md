@@ -1,6 +1,6 @@
 # bibinprathap/VeritasGraph
 
-⭐ 327 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/bibinprathap/VeritasGraph) · [官网](https://bibinprathap.github.io/VeritasGraph/studio/) · 个人维护
+⭐ 327 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/bibinprathap/VeritasGraph) · [官网](https://bibinprathap.github.io/VeritasGraph/studio/) · 个人维护
 
 **带可验证溯源与治理的知识图谱 GraphRAG 框架**
 
@@ -46,12 +46,12 @@ Python 实现的 GraphRAG 框架：从文档构建知识图谱，答案携带 do
 ```mermaid
 xychart-beta
     title "bibinprathap/VeritasGraph 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-31"]
     y-axis "stars" 325 --> 329
     line [327, 328, 326, 327, 327]
 ```
 
-2026-12-01 327 → 2026-12-30 327（+0）
+2026-12-02 327 → 2026-12-31 327（+0）
 
 
 ---

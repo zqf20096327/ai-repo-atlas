@@ -1,6 +1,6 @@
 # predaalex/metin2-AI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · 推送 2026-08-30 · [GitHub](https://github.com/predaalex/metin2-AI) · 个人维护
 
 **Metin2 游戏自动挖矿脚本：OpenCV+Tesseract 检测拾取矿石**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "predaalex/metin2-AI 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 15（+1）
+2026-12-01 14 → 2026-12-31 15（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # saksham10arora-dotcom/ecx
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 218 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/saksham10arora-dotcom/ecx) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护
 
 **给多个编码 agent 提供统一共享记忆与命令防护的工具**
 
@@ -11,7 +11,7 @@ ECX 为多个编码 agent（Claude Code、Codex、Cursor 等）提供共享记�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ ECX 为多个编码 agent（Claude Code、Codex、Cursor 等）提供共享记�
 ```mermaid
 xychart-beta
     title "saksham10arora-dotcom/ecx 星数(近 7 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 149 --> 201
-    line [153, 155, 156, 172, 189, 197, 197]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 147 --> 224
+    line [153, 155, 156, 172, 189, 197, 218]
 ```
 
-2026-12-21 153 → 2026-12-29 197（+44）
+2026-12-21 153 → 2026-12-31 218（+65）
 
 
 ---

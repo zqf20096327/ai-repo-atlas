@@ -1,6 +1,6 @@
 # iamDecode/sklearn-pmml-model
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 78 · Python · BSD-2-Clause · 推送 2026-04-14 · [GitHub](https://github.com/iamDecode/sklearn-pmml-model) · 个人维护
 
 **将 PMML 模型文件解析为 scikit-learn 估计器的 Python 库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-2-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iamDecode/sklearn-pmml-model 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-11-30 78 → 2026-12-29 78（+0）
+2026-12-01 78 → 2026-12-31 78（+0）
 
 
 ---

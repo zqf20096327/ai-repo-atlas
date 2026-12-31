@@ -1,6 +1,6 @@
 # psySoo215/RAG-MathStar
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · 推送 2026-07-09 · [GitHub](https://github.com/psySoo215/RAG-MathStar) · [官网](http://starvii.tpddns.cn:9001/info) · 个人维护 · 中文 README
 
 **面向多学段数学问答的 RAG 智能解答系统与量化模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "psySoo215/RAG-MathStar 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # laxmimerit/Agentic-RAG-with-LangGraph-and-Ollama
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 47 · Jupyter Notebook · 推送 2026-06-18 · [GitHub](https://github.com/laxmimerit/Agentic-RAG-with-LangGraph-and-Ollama) · [官网](https://www.udemy.com/course/agentic-ai-private-agentic-rag-with-langgraph-and-ollama/?referralCode=CF5DEFA2F51FC6A3CAFE) · 组织维护
 
 **AI/ML 付费课程合集页：RAG、Agent、深度学习等方向**
 
@@ -45,12 +45,12 @@ KGP Talkie 维护的 Udemy 课程目录仓库，覆盖 LLM 与 Agent 开发（Ag
 ```mermaid
 xychart-beta
     title "laxmimerit/Agentic-RAG-with-LangGraph-and-Ollama 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
     y-axis "stars" 46 --> 49
     line [48, 47, 47]
 ```
 
-2026-11-30 48 → 2026-12-29 47（-1）
+2026-12-01 48 → 2026-12-31 47（-1）
 
 
 ---

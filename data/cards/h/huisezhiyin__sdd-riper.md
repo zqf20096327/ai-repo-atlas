@@ -1,6 +1,6 @@
 # huisezhiyin/sdd-riper
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 342 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/huisezhiyin/sdd-riper) · 个人维护
 
 **为 agentic coding 提供检查点、审批与验证的控制平面**
 
@@ -11,7 +11,7 @@ SDD-RIPER 是一个仓库原生的 AI 编码代理 harness，由四个 skill 组
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ SDD-RIPER 是一个仓库原生的 AI 编码代理 harness，由四个 skill 组
 ```mermaid
 xychart-beta
     title "huisezhiyin/sdd-riper 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-31"]
     y-axis "stars" 340 --> 345
     line [342, 343, 344, 342, 341, 342, 342]
 ```
 
-2026-11-30 342 → 2026-12-29 342（+0）
+2026-12-01 342 → 2026-12-31 342（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/vscode-tools-for-ai
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 338 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/vscode-tools-for-ai) · 组织维护
 
 **VS Code 扩展：在编辑器内用 Azure ML 构建、训练与部署模型**
 
@@ -11,7 +11,7 @@ Azure Machine Learning for Visual Studio Code 扩展（早期名称 Visual Studi
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Azure Machine Learning for Visual Studio Code 扩展（早期名称 Visual Studi
 ```mermaid
 xychart-beta
     title "microsoft/vscode-tools-for-ai 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 337 --> 340
     line [339, 338, 338]
 ```
 
-2026-11-30 339 → 2026-12-29 338（-1）
+2026-12-01 339 → 2026-12-31 338（-1）
 
 
 ---

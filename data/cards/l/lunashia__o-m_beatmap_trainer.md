@@ -1,6 +1,6 @@
 # lunashia/o-m_beatmap_trainer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 27 · Python · 推送 2026-05-06 · [GitHub](https://github.com/lunashia/o-m_beatmap_trainer) · 个人维护
 
 **训练 osu!mania 7k next-event 模型的流水线（音频驱动谱面生成上游）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lunashia/o-m_beatmap_trainer 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-13", "2026-12-31"]
     y-axis "stars" 26 --> 30
     line [29, 28, 27, 27]
 ```
 
-2026-11-30 29 → 2026-12-29 27（-2）
+2026-12-01 29 → 2026-12-31 27（-2）
 
 
 ---

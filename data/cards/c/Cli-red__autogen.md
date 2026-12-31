@@ -1,6 +1,6 @@
 # Cli-red/autogen
 
-⭐ 505 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Cli-red/autogen) · [官网](https://cli-red.github.io/autogen/) · 个人维护
+⭐ 573 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Cli-red/autogen) · [官网](https://cli-red.github.io/autogen/) · 个人维护
 
 **面向 Windows 用户的多智能体 LLM 工作流构建工具参考页**
 
@@ -45,13 +45,13 @@ README 自述为面向 Windows 10/11 的多智能体 LLM 工作流构建工具�
 
 ```mermaid
 xychart-beta
-    title "Cli-red/autogen 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 551
-    line [45, 181, 257, 376, 438, 505]
+    title "Cli-red/autogen 星数(近 7 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 625
+    line [45, 181, 257, 376, 438, 505, 573]
 ```
 
-2026-12-24 45 → 2026-12-30 505（+460）
+2026-12-24 45 → 2026-12-31 573（+528）
 
 
 ---

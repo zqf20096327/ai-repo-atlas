@@ -1,6 +1,6 @@
 # WeihongLi-ac/Awesome-Multi-Task-Learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 379 · 推送 2026-12-03 · [GitHub](https://github.com/WeihongLi-ac/Awesome-Multi-Task-Learning) · 个人维护
 
 **多任务学习研究论文与基准清单：按年份收录相关成果**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "WeihongLi-ac/Awesome-Multi-Task-Learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 378 --> 380
     line [379, 379]
 ```
 
-2026-11-30 379 → 2026-12-29 379（+0）
+2026-12-01 379 → 2026-12-31 379（+0）
 
 
 ---

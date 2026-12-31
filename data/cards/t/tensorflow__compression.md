@@ -1,6 +1,6 @@
 # tensorflow/compression
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 920 · Python · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/tensorflow/compression) · 组织维护
 
 **TensorFlow 的机器学习数据压缩工具库，构建端到端优化压缩模型**
 
@@ -11,7 +11,7 @@ Google TensorFlow 团队维护的 Python 库，提供 C++ 实现的 range coding
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Google TensorFlow 团队维护的 Python 库，提供 C++ 实现的 range coding
 ```mermaid
 xychart-beta
     title "tensorflow/compression 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-29"]
-    y-axis "stars" 920 --> 924
-    line [923, 922, 921, 921]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-31"]
+    y-axis "stars" 919 --> 924
+    line [923, 922, 921, 920]
 ```
 
-2026-11-30 923 → 2026-12-29 921（-2）
+2026-12-01 923 → 2026-12-31 920（-3）
 
 
 ---

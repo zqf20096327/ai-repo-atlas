@@ -1,6 +1,6 @@
 # lucidrains/learn-attention
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 63 · HTML · MIT · 推送 2026-12-13 · [GitHub](https://github.com/lucidrains/learn-attention) · [官网](https://lucidrains.github.io/learn-attention/) · 个人维护
 
 **面向学生讲解注意力机制的教程仓库**
 
@@ -11,7 +11,7 @@ lucidrains 维护的教学性仓库，目的在于向学生和希望理解 trans
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -42,12 +42,12 @@ lucidrains 维护的教学性仓库，目的在于向学生和希望理解 trans
 ```mermaid
 xychart-beta
     title "lucidrains/learn-attention 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-26", "2026-12-31"]
     y-axis "stars" 61 --> 64
     line [63, 62, 63, 63]
 ```
 
-2026-11-30 63 → 2026-12-29 63（+0）
+2026-12-01 63 → 2026-12-31 63（+0）
 
 
 ---

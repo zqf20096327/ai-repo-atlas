@@ -1,6 +1,6 @@
 # lonecatone23/ComfyUI_LC123_nodes
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 86 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lonecatone23/ComfyUI_LC123_nodes) · 个人维护
 
 **ComfyUI 工作流的 164 节点工具包：优化、采样与提示构建**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lonecatone23/ComfyUI_LC123_nodes 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
-    y-axis "stars" 84 --> 86
-    line [85, 85]
+    x-axis ["2026-12-26", "2026-12-31"]
+    y-axis "stars" 84 --> 87
+    line [85, 86]
 ```
 
-2026-12-26 85 → 2026-12-29 85（+0）
+2026-12-26 85 → 2026-12-31 86（+1）
 
 
 ---

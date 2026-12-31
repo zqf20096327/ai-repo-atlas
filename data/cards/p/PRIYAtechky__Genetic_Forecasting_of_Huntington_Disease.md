@@ -1,6 +1,6 @@
 # PRIYAtechky/Genetic_Forecasting_of_Huntington_Disease
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Python · 推送 2026-06-17 · [GitHub](https://github.com/PRIYAtechky/Genetic_Forecasting_of_Huntington_Disease) · [官网](https://ieeexplore.ieee.org/abstract/document/11541909) · 个人维护
 
 **多模态深度学习框架：融合MRI与基因数据预测亨廷顿病**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PRIYAtechky/Genetic_Forecasting_of_Huntington_Disease 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-30 20 → 2026-12-29 21（+1）
+2026-12-01 20 → 2026-12-31 21（+1）
 
 
 ---

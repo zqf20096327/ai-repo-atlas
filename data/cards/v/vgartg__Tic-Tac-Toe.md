@@ -41,6 +41,18 @@ Spring Boot 后端承载井字棋游戏逻辑，通过 REST API 提供对局创�
 > L22: - **Two game modes** — `SOLO` (against the robot) and `DUO` (hot-seat for two players)
 > L26:  - `IMPOSSIBLE` — full minimax (with depth discount); cannot lose, plays itself to a draw
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vgartg/Tic-Tac-Toe 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-30 17 → 2026-12-31 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0c72cb5ff4b7` · [字段定义](../../DATASET.md)*

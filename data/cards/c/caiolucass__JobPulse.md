@@ -1,6 +1,6 @@
 # caiolucass/JobPulse
 
-⭐ 5 · JavaScript · 推送 2026-12-29 · [GitHub](https://github.com/caiolucass/JobPulse) · [官网](https://www.jobpulse.com.br) · 个人维护
+⭐ 5 · JavaScript · 推送 2026-12-30 · [GitHub](https://github.com/caiolucass/JobPulse) · [官网](https://www.jobpulse.com.br) · 个人维护
 
 **求职者聚合职位、匹配简历并生成岗位定制 PDF 简历的应用**
 
@@ -40,6 +40,18 @@
 > L6: O JobPulse ajuda você a procurar emprego sem se perder no meio de tantas vagas. Ele reúne vagas, mostra o quanto cad
 > L52: 1. **Usar o career-ops — sem chave (padrão):** os mesmos botões em cada vaga — analisar, gerar o currículo e prepar
 > L93:  da candidatura são calculados no próprio aparelho, por regras, sem IA e sem
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "caiolucass/JobPulse 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-30 5 → 2026-12-31 5（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # rohan-prasen/audioreconstruction
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 38 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/rohan-prasen/audioreconstruction) · [官网](https://audioreconstruction.dev) · 个人维护
 
 **用训练模型估计 MP3 丢失细节并输出 FLAC 的音频修复 CLI**
 
@@ -11,7 +11,7 @@ audioreconstruction 提供三种使用方式：PyPI 包 audioreconstructor 在�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ audioreconstruction 提供三种使用方式：PyPI 包 audioreconstructor 在�
 ```mermaid
 xychart-beta
     title "rohan-prasen/audioreconstruction 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-12-28 38 → 2026-12-29 38（+0）
+2026-12-28 38 → 2026-12-31 38（+0）
 
 
 ---

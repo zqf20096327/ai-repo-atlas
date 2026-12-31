@@ -1,6 +1,6 @@
 # diptiman-mohanta/Radar-Based-UAV-Classification
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 24 · MATLAB · 推送 2026-06-02 · [GitHub](https://github.com/diptiman-mohanta/Radar-Based-UAV-Classification) · 组织维护
 
 **雷达回波分类无人机/鸟类/遥控飞机的 MATLAB 深度学习系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "diptiman-mohanta/Radar-Based-UAV-Classification 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

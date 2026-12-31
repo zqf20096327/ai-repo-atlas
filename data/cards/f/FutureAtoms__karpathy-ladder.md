@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "FutureAtoms/karpathy-ladder 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-12-14", "2026-12-30"]
+    title "FutureAtoms/karpathy-ladder 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-12-14", "2026-12-30", "2026-12-31"]
     y-axis "stars" 8 --> 12
-    line [9, 10, 11]
+    line [9, 10, 11, 11]
 ```
 
-2026-11-02 9 → 2026-12-30 11（+2）
+2026-11-06 9 → 2026-12-31 11（+2）
 
 
 ---

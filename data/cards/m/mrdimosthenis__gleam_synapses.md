@@ -1,6 +1,6 @@
 # mrdimosthenis/gleam_synapses
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 42 · Gleam · 推送 2026-12-17 · [GitHub](https://github.com/mrdimosthenis/gleam_synapses) · [官网](https://hexdocs.pm/gleam_synapses) · 个人维护
 
 **Gleam 语言的即插即用神经网络库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mrdimosthenis/gleam_synapses 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-12-18 42 → 2026-12-29 42（+0）
+2026-12-18 42 → 2026-12-31 42（+0）
 
 
 ---

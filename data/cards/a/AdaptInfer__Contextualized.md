@@ -1,6 +1,6 @@
 # AdaptInfer/Contextualized
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 77 · Python · GPL-3.0 · 推送 2026-03-06 · [GitHub](https://github.com/AdaptInfer/Contextualized) · [官网](http://contextualized.ml/) · 组织维护
 
 **SKLearn 风格的上下文特定参数统计建模工具箱**
 
@@ -11,7 +11,7 @@ Python 工具箱，将线性回归、逻辑回归、贝叶斯网络、相关性�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Python 工具箱，将线性回归、逻辑回归、贝叶斯网络、相关性�
 ```mermaid
 xychart-beta
     title "AdaptInfer/Contextualized 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 76 --> 78
     line [77, 77]
 ```
 
-2026-11-30 77 → 2026-12-29 77（+0）
+2026-12-01 77 → 2026-12-31 77（+0）
 
 
 ---

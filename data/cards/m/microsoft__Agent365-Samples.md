@@ -1,6 +1,6 @@
 # microsoft/Agent365-Samples
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 115 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/microsoft/Agent365-Samples) · 组织维护
 
 **面向开发者的 Microsoft Agent 365 SDK 官方示例集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Agent365-Samples 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
-    y-axis "stars" 112 --> 115
-    line [113, 114, 114]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
+    y-axis "stars" 112 --> 116
+    line [113, 114, 115]
 ```
 
-2026-11-30 113 → 2026-12-29 114（+1）
+2026-12-01 113 → 2026-12-31 115（+2）
 
 
 ---

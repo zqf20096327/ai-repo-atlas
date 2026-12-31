@@ -1,6 +1,6 @@
 # reinfer/cli
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 23 · Rust · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/reinfer/cli) · [官网](https://reinfer.io) · 组织维护
 
 **UiPath IXP 平台的 CLI 与 Rust 客户端库**
 
@@ -11,7 +11,7 @@ UiPath IXP（原 Re:infer，通信挖掘平台）的官方命令行工具，用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ UiPath IXP（原 Re:infer，通信挖掘平台）的官方命令行工具，用�
 ```mermaid
 xychart-beta
     title "reinfer/cli 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

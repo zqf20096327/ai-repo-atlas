@@ -1,6 +1,6 @@
 # Hasan8123/Mark-XLVII
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-07-10 · [GitHub](https://github.com/Hasan8123/Mark-XLVII) · 个人维护
 
 **跨平台实时语音 AI 助手：听、看并控制你的电脑**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Hasan8123/Mark-XLVII 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-13", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-13 10 → 2026-12-29 10（+0）
+2026-12-13 10 → 2026-12-31 10（+0）
 
 
 ---

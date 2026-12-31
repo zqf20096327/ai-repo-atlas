@@ -1,6 +1,6 @@
 # htsecurity/freevibe
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/htsecurity/freevibe) · [官网](https://htsecurity.github.io/freevibe/) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/htsecurity/freevibe) · [官网](https://htsecurity.github.io/freevibe/) · 个人维护
 
 **终端内免费模型编码 Agent：无账号无 key 即可写代码**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "htsecurity/freevibe 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 5 --> 8
-    line [6, 7, 7]
+    x-axis ["2026-12-10", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 8]
 ```
 
-2026-12-10 6 → 2026-12-30 7（+1）
+2026-12-10 6 → 2026-12-31 8（+2）
 
 
 ---

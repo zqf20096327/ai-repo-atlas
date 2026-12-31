@@ -1,6 +1,6 @@
 # oaf40/sd-webui-inpaint-mask-tools
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · 推送 2026-12-23 · [GitHub](https://github.com/oaf40/sd-webui-inpaint-mask-tools) · 个人维护
 
 **给 Stable Diffusion WebUI 用户的局部重绘（inpaint）蒙版尺寸自动调节扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "oaf40/sd-webui-inpaint-mask-tools 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

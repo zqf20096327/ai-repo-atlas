@@ -1,6 +1,6 @@
 # squallopen/superpowers-zh-adapters
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 39 · PowerShell · MIT · 推送 2026-11-04 · [GitHub](https://github.com/squallopen/superpowers-zh-adapters) · 组织维护 · 中文 README
 
 **为 8 款 AI 编程工具提供 superpowers 技能的中文适配安装层**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "squallopen/superpowers-zh-adapters 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-09", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-09", "2026-12-20", "2026-12-31"]
     y-axis "stars" 38 --> 41
     line [40, 39, 40, 39, 39]
 ```
 
-2026-11-30 40 → 2026-12-29 39（-1）
+2026-12-01 40 → 2026-12-31 39（-1）
 
 
 ---

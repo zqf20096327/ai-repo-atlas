@@ -1,6 +1,6 @@
 # tokenprice-cc/ai-coding-prices
 
-⭐ 15 · JavaScript · 推送 2026-12-29 · [GitHub](https://github.com/tokenprice-cc/ai-coding-prices) · [官网](https://tokenprice.cc) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · 推送 2026-12-30 · [GitHub](https://github.com/tokenprice-cc/ai-coding-prices) · [官网](https://tokenprice.cc) · 个人维护 · 中文 README
 
 **面向 AI 编程用户的中转站价格比价榜单（每日自动更新）**
 
@@ -46,12 +46,12 @@ TokenPrice 维护的比价数据仓库：对 Claude、GPT、Gemini、DeepSeek �
 ```mermaid
 xychart-beta
     title "tokenprice-cc/ai-coding-prices 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 2 --> 16
-    line [3, 5, 6, 7, 8, 10, 11, 14, 15, 15]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 2 --> 17
+    line [3, 5, 6, 7, 8, 10, 11, 14, 15, 16]
 ```
 
-2026-11-30 3 → 2026-12-30 15（+12）
+2026-12-01 3 → 2026-12-31 16（+13）
 
 
 ---

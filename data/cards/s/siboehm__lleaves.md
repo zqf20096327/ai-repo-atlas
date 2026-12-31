@@ -1,6 +1,6 @@
 # siboehm/lleaves
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 489 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/siboehm/lleaves) · [官网](https://lleaves.readthedocs.io/en/latest/) · 个人维护
 
 **将训练好的 LightGBM 模型编译为机器码以加速预测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "siboehm/lleaves 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-19", "2026-12-31"]
     y-axis "stars" 486 --> 490
     line [487, 488, 489, 489]
 ```
 
-2026-11-30 487 → 2026-12-29 489（+2）
+2026-12-01 487 → 2026-12-31 489（+2）
 
 
 ---

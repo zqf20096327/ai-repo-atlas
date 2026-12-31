@@ -1,6 +1,6 @@
 # qdrant/miniCOIL
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 41 · Python · 推送 2026-09-02 · [GitHub](https://github.com/qdrant/miniCOIL) · 组织维护
 
 **上下文相关的逐词小型嵌入模型（8d/4d）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qdrant/miniCOIL 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 39 --> 42
     line [40, 41, 41]
 ```
 
-2026-11-30 40 → 2026-12-29 41（+1）
+2026-12-01 40 → 2026-12-31 41（+1）
 
 
 ---

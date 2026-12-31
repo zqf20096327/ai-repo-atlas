@@ -1,6 +1,6 @@
 # PersonaliAI/chatty
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 31 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/PersonaliAI/chatty) · [官网](https://chatty.personaliai.com) · 组织维护 · 中文 README
 
 **自托管的 AI 客服系统：Zendesk/Intercom 开源替代**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "PersonaliAI/chatty 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 23 --> 30
-    line [24, 25, 26, 27, 28, 29, 29]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-26", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 23 --> 32
+    line [24, 25, 26, 27, 28, 29, 31]
 ```
 
-2026-11-30 24 → 2026-12-29 29（+5）
+2026-12-01 24 → 2026-12-31 31（+7）
 
 
 ---

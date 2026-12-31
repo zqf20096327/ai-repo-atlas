@@ -1,6 +1,6 @@
 # VladLerkin/family-tree-editor
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · Kotlin · 推送 2026-12-17 · [GitHub](https://github.com/VladLerkin/family-tree-editor) · 个人维护
 
 **跨平台家谱编辑器：可视化家谱管理与 AI 辅助家谱研究**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "VladLerkin/family-tree-editor 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-25", "2026-12-31"]
     y-axis "stars" 21 --> 26
     line [22, 24, 25, 25]
 ```
 
-2026-11-30 22 → 2026-12-29 25（+3）
+2026-12-01 22 → 2026-12-31 25（+3）
 
 
 ---

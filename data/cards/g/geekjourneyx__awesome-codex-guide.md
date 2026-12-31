@@ -1,6 +1,6 @@
 # geekjourneyx/awesome-codex-guide
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 26 · JavaScript · MIT · 推送 2026-06-24 · [GitHub](https://github.com/geekjourneyx/awesome-codex-guide) · 个人维护 · 中文 README
 
 **面向中文开发者的 OpenAI Codex 使用手册与资源清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "geekjourneyx/awesome-codex-guide 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

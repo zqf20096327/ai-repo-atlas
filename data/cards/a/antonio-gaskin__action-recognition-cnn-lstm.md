@@ -1,6 +1,6 @@
 # antonio-gaskin/action-recognition-cnn-lstm
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Jupyter Notebook · 推送 2026-08-06 · [GitHub](https://github.com/antonio-gaskin/action-recognition-cnn-lstm) · 个人维护
 
 **融合 ConvLSTM 与 LSTM 的骨架动作识别模型实现**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "antonio-gaskin/action-recognition-cnn-lstm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

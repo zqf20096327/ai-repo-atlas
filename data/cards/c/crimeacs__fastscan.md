@@ -1,6 +1,6 @@
 # crimeacs/fastscan
 
-⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/crimeacs/fastscan) · 个人维护
+⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/crimeacs/fastscan) · 个人维护
 
 **秒级近重复检测 CLI：代码克隆、JSONL 去重、大规模相似对**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "crimeacs/fastscan 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-30"]
+    title "crimeacs/fastscan 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-30", "2026-12-31"]
     y-axis "stars" 3 --> 8
-    line [4, 7]
+    line [4, 7, 7]
 ```
 
-2026-12-24 4 → 2026-12-30 7（+3）
+2026-12-24 4 → 2026-12-31 7（+3）
 
 
 ---

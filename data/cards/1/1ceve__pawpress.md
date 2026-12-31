@@ -1,6 +1,6 @@
 # 1ceve/pawpress
 
-⭐ 9 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/1ceve/pawpress) · 个人维护 · 中文 README
+⭐ 9 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/1ceve/pawpress) · 个人维护 · 中文 README
 
 **让服务器上的 AI agent 远程按下 Mac Xcode 的构建键并装机**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "1ceve/pawpress 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-30"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-31"]
     y-axis "stars" 4 --> 10
     line [5, 9, 9]
 ```
 
-2026-12-18 5 → 2026-12-30 9（+4）
+2026-12-18 5 → 2026-12-31 9（+4）
 
 
 ---

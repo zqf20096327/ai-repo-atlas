@@ -41,6 +41,18 @@ Dakera AI 记忆引擎服务的 Python SDK：通过客户端调用自托管的�
 > L58: Works with **LangChain**, **LlamaIndex**, **CrewAI**, **AutoGen**, and any Python agent framework.
 > L88: - **Agent Memory** — store, recall, search, and forget memories with importance scoring
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Dakera-AI/dakera-py 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `15439bad97a6` · [字段定义](../../DATASET.md)*

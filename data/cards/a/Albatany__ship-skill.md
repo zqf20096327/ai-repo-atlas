@@ -1,6 +1,6 @@
 # Albatany/ship-skill
 
-⭐ 10 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Albatany/ship-skill) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Albatany/ship-skill) · 个人维护
 
 **帮开发者把 agent skill 校验并一键发布成 GitHub 仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Albatany/ship-skill 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 5 --> 11
-    line [6, 7, 10, 10]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 5 --> 16
+    line [6, 7, 10, 15]
 ```
 
-2026-12-01 6 → 2026-12-30 10（+4）
+2026-12-02 6 → 2026-12-31 15（+9）
 
 
 ---

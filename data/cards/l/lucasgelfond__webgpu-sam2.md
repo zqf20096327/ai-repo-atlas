@@ -1,6 +1,6 @@
 # lucasgelfond/webgpu-sam2
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 185 · TypeScript · 推送 2026-11-03 · [GitHub](https://github.com/lucasgelfond/webgpu-sam2) · [官网](http://webgpu-sam2.lucasgelfond.online/) · 个人维护
 
 **在浏览器中用 WebGPU 运行 Segment Anything 2 图像分割**
 
@@ -45,12 +45,12 @@ Facebook Research Segment Anything 2 的浏览器端 WebGPU 实现，基于 ONNX
 ```mermaid
 xychart-beta
     title "lucasgelfond/webgpu-sam2 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 184 --> 186
     line [185, 185]
 ```
 
-2026-11-30 185 → 2026-12-29 185（+0）
+2026-12-01 185 → 2026-12-31 185（+0）
 
 
 ---

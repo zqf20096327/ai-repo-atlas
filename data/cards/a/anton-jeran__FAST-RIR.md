@@ -1,6 +1,6 @@
 # anton-jeran/FAST-RIR
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 185 · Python · AGPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/anton-jeran/FAST-RIR) · [官网](https://anton-jeran.github.io/FRIR/) · 组织维护
 
 **科研工具：神经网络快速生成矩形房间脉冲响应**
 
@@ -11,7 +11,7 @@ ICASSP 2022 论文的官方实现：基于受 StackGAN 启发的神经网络，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ICASSP 2022 论文的官方实现：基于受 StackGAN 启发的神经网络，�
 ```mermaid
 xychart-beta
     title "anton-jeran/FAST-RIR 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 183 --> 186
     line [184, 185, 185]
 ```
 
-2026-11-30 184 → 2026-12-29 185（+1）
+2026-12-01 184 → 2026-12-31 185（+1）
 
 
 ---

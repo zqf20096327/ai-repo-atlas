@@ -1,6 +1,6 @@
 # L-1ngg/forge-agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 21 · TypeScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/L-1ngg/forge-agent) · 个人维护 · 中文 README
 
 **面向终端与 Bun 应用的可扩展单 Agent 工具包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "L-1ngg/forge-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

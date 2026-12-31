@@ -1,6 +1,6 @@
 # MielPopsssssss/TFT_GOAT
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 16 · Python · NOASSERTION · 推送 2026-06-11 · [GitHub](https://github.com/MielPopsssssss/TFT_GOAT) · 个人维护 · 中文 README
 
 **通过自我博弈强化学习学习《云顶之弈》的开源 RL agent**
 
@@ -11,7 +11,7 @@ TFT_GOAT 按 Riot 在 GDC 2024 描述的思路构建 TFT agent：用强化学习
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ TFT_GOAT 按 Riot 在 GDC 2024 描述的思路构建 TFT agent：用强化学习
 ```mermaid
 xychart-beta
     title "MielPopsssssss/TFT_GOAT 星数(近 6 点)"
-    x-axis ["2026-12-10", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 10 --> 16
-    line [11, 12, 13, 14, 15, 15]
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 10 --> 17
+    line [11, 12, 13, 14, 15, 16]
 ```
 
-2026-12-10 11 → 2026-12-29 15（+4）
+2026-12-10 11 → 2026-12-31 16（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # voytas75/AIPSTeam
 
-⭐ 20 · PowerShell · MIT · 推送 2026-11-16 · [GitHub](https://github.com/voytas75/AIPSTeam) · [官网](https://www.powershellgallery.com/packages/AIPSTeam) · 个人维护
+⭐ 20 · PowerShell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/voytas75/AIPSTeam) · [官网](https://www.powershellgallery.com/packages/AIPSTeam) · 个人维护
 
 **为 PowerShell 开发者用多 AI Agent 协作生成脚本草稿**
 
@@ -45,12 +45,12 @@ AIPSTeam 是一个 PowerShell 脚本，把用户的项目描述或现有脚本�
 ```mermaid
 xychart-beta
     title "voytas75/AIPSTeam 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-01 20 → 2026-12-30 20（+0）
+2026-12-02 20 → 2026-12-31 20（+0）
 
 
 ---

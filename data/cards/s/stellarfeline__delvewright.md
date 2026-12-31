@@ -1,6 +1,6 @@
 # stellarfeline/delvewright
 
-⭐ 15 · Rust · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/stellarfeline/delvewright) · 个人维护
+⭐ 15 · Rust · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/stellarfeline/delvewright) · 个人维护
 
 **AI Minecraft 冒险地图生成器：提示词进，可玩 RPG 地下城数据包出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stellarfeline/delvewright 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-01 15 → 2026-12-30 15（+0）
+2026-12-02 15 → 2026-12-31 15（+0）
 
 
 ---

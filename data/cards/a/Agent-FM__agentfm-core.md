@@ -1,6 +1,6 @@
 # Agent-FM/agentfm-core
 
-⭐ 140 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Agent-FM/agentfm-core) · [官网](https://agentfm.net) · 组织维护
+⭐ 140 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Agent-FM/agentfm-core) · [官网](https://agentfm.net) · 组织维护
 
 **把自有闲置机器组成私有 P2P mesh 跑 AI agent 的运行时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Agent-FM/agentfm-core 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 139 --> 141
     line [140, 140]
 ```
 
-2026-12-01 140 → 2026-12-30 140（+0）
+2026-12-02 140 → 2026-12-31 140（+0）
 
 
 ---

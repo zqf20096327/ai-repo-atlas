@@ -1,6 +1,6 @@
 # HUNT-001/ai-chip-design-platform
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/HUNT-001/ai-chip-design-platform) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/HUNT-001/ai-chip-design-platform) · 个人维护
 
 **面向芯片开发者的多智能体 RISC-V RTL 验证与测试生成框架**
 
@@ -47,12 +47,12 @@ AVA 是一个 RISC-V RTL 验证流水线：输入 RTL 后运行语义分析、�
 ```mermaid
 xychart-beta
     title "HUNT-001/ai-chip-design-platform 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 11 --> 17
-    line [12, 13, 15, 16]
+    x-axis ["2026-12-02", "2026-12-24", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 12 --> 18
+    line [13, 15, 16, 17]
 ```
 
-2026-12-01 12 → 2026-12-30 16（+4）
+2026-12-02 13 → 2026-12-31 17（+4）
 
 
 ---

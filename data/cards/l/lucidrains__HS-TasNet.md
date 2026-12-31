@@ -1,6 +1,6 @@
 # lucidrains/HS-TasNet
 
-⭐ 115 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/lucidrains/HS-TasNet) · 个人维护
+⭐ 116 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/lucidrains/HS-TasNet) · 个人维护
 
 **HS-TasNet 音乐源分离模型的 PyTorch 实现**
 
@@ -45,12 +45,12 @@ L-Acoustics 研究团队论文 'Real-time Low-latency Music Source Separation us
 ```mermaid
 xychart-beta
     title "lucidrains/HS-TasNet 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 114 --> 116
-    line [115, 115]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 114 --> 117
+    line [115, 116]
 ```
 
-2026-12-01 115 → 2026-12-30 115（+0）
+2026-12-02 115 → 2026-12-31 116（+1）
 
 
 ---

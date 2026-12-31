@@ -1,6 +1,6 @@
 # smallnest/goclaw
 
-⭐ 602 · Go · MIT · 推送 2026-03-27 · [GitHub](https://github.com/smallnest/goclaw) · 个人维护 · 中文 README
+⭐ 601 · Go · MIT · 推送 2026-03-27 · [GitHub](https://github.com/smallnest/goclaw) · 个人维护 · 中文 README
 
 **Go 语言实现的 AI Agent 框架，含技能系统与多渠道接入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "smallnest/goclaw 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-31"]
     y-axis "stars" 600 --> 603
-    line [601, 602, 602]
+    line [601, 602, 601]
 ```
 
-2026-12-01 601 → 2026-12-30 602（+1）
+2026-12-02 601 → 2026-12-31 601（+0）
 
 
 ---

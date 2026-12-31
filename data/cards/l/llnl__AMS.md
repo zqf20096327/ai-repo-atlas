@@ -1,6 +1,6 @@
 # llnl/AMS
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/llnl/AMS) · [官网](https://software.llnl.gov/AMS/) · 组织维护
 
 **面向 HPC 代码集成 ML 代理模型的库（建设中）**
 
@@ -11,7 +11,7 @@ Lawrence Livermore 国家实验室开源项目（LDRD-SI 22-SI-004 产出），�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ Lawrence Livermore 国家实验室开源项目（LDRD-SI 22-SI-004 产出），�
 ```mermaid
 xychart-beta
     title "llnl/AMS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

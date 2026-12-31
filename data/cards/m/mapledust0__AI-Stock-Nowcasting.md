@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mapledust0/AI-Stock-Nowcasting 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "mapledust0/AI-Stock-Nowcasting 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 44 --> 47
-    line [45, 46]
+    line [45, 46, 46]
 ```
 
-2026-12-01 45 → 2026-12-30 46（+1）
+2026-12-02 45 → 2026-12-31 46（+1）
 
 
 ---

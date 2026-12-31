@@ -1,6 +1,6 @@
 # mlr-org/mlr3tuning
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 60 · R · LGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/mlr-org/mlr3tuning) · [官网](https://mlr3tuning.mlr-org.com/) · 组织维护
 
 **面向 mlr3 生态的 R 超参数优化包**
 
@@ -11,7 +11,7 @@ mlr3 生态的超参数优化 R 包：通过 paradox 包定义可配置搜索空
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ mlr3 生态的超参数优化 R 包：通过 paradox 包定义可配置搜索空
 ```mermaid
 xychart-beta
     title "mlr-org/mlr3tuning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 59 --> 61
     line [60, 60]
 ```
 
-2026-11-30 60 → 2026-12-29 60（+0）
+2026-12-01 60 → 2026-12-31 60（+0）
 
 
 ---

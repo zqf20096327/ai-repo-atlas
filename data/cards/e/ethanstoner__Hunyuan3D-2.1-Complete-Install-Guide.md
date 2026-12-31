@@ -1,6 +1,6 @@
 # ethanstoner/Hunyuan3D-2.1-Complete-Install-Guide
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · PowerShell · 推送 2026-09-12 · [GitHub](https://github.com/ethanstoner/Hunyuan3D-2.1-Complete-Install-Guide) · [官网](https://ethanstoner.dev/) · 个人维护
 
 **Windows 上为 ComfyUI 安装 Hunyuan3D-2.1 的脚本化安装指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ethanstoner/Hunyuan3D-2.1-Complete-Install-Guide 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

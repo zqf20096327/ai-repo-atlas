@@ -1,6 +1,6 @@
 # mahoneliu/KMatrix-service
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 26 · Java · NOASSERTION · 推送 2026-05-20 · [GitHub](https://github.com/mahoneliu/KMatrix-service) · [官网](http://kmatrix.kykms.cn) · 个人维护 · 中文 README
 
 **面向企业的 RAG 知识库与 LLM 工作流平台，可搭建问答助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mahoneliu/KMatrix-service 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

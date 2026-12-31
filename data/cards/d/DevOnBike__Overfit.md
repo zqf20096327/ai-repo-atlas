@@ -1,6 +1,6 @@
 # DevOnBike/Overfit
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · C# · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/DevOnBike/Overfit) · [官网](https://overfit-ml.com) · 个人维护
 
 **.NET 进程内 LLM 运行时：本地加载、微调与服务化，无需 Python/GPU/云**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DevOnBike/Overfit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

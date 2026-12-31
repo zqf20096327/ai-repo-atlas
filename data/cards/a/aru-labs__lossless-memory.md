@@ -1,6 +1,6 @@
 # aru-labs/lossless-memory
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 177 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/aru-labs/lossless-memory) · [官网](https://note.com/aru_log) · 个人维护 · 中文 README
 
 **个人 AI 的无损长期记忆层：不摘要、留全文、全加时间戳**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "aru-labs/lossless-memory 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-28", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 172 --> 177
-    line [173, 174, 175, 176, 176]
+    title "aru-labs/lossless-memory 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 173 --> 178
+    line [174, 175, 176, 177]
 ```
 
-2026-11-22 173 → 2026-12-29 176（+3）
+2026-11-23 174 → 2026-12-31 177（+3）
 
 
 ---

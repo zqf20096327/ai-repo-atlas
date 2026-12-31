@@ -1,6 +1,6 @@
 # huggingface/lerobot-annotate
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 45 · Python · 推送 2026-01-29 · [GitHub](https://github.com/huggingface/lerobot-annotate) · 组织维护
 
 **为 LeRobot 数据集添加子任务与对话标注的 Web 界面**
 
@@ -45,12 +45,12 @@ Hugging Face 维护的轻量级 Web 标注工具：连接本地或 Hub 上的任
 ```mermaid
 xychart-beta
     title "huggingface/lerobot-annotate 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 44 --> 47
     line [46, 45, 45]
 ```
 
-2026-11-30 46 → 2026-12-29 45（-1）
+2026-12-01 46 → 2026-12-31 45（-1）
 
 
 ---

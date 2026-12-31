@@ -1,6 +1,6 @@
 # ReallyFloppyPenguin/UltraDive
 
-⭐ 11 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ReallyFloppyPenguin/UltraDive) · [官网](https://reallyfloppypenguin.github.io/UltraDive/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ReallyFloppyPenguin/UltraDive) · [官网](https://reallyfloppypenguin.github.io/UltraDive/) · 个人维护
 
 **开源桌面 computer-use AI agent：语音或文字指挥它替你点击输入**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ReallyFloppyPenguin/UltraDive 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 5 --> 12
-    line [6, 7, 8, 9, 11]
+    title "ReallyFloppyPenguin/UltraDive 星数(近 6 点)"
+    x-axis ["2026-12-21", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 5 --> 13
+    line [6, 7, 8, 9, 11, 12]
 ```
 
-2026-12-21 6 → 2026-12-30 11（+5）
+2026-12-21 6 → 2026-12-31 12（+6）
 
 
 ---

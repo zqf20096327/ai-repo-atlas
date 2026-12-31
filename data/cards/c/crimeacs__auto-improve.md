@@ -1,6 +1,6 @@
 # crimeacs/auto-improve
 
-⭐ 146 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/crimeacs/auto-improve) · [官网](https://crimeacs.github.io/writing/auto-improve/) · 个人维护
+⭐ 146 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/crimeacs/auto-improve) · [官网](https://crimeacs.github.io/writing/auto-improve/) · 个人维护
 
 **用独立评审模型迭代改写文本产物的自改进循环脚本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "crimeacs/auto-improve 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 144 --> 147
-    line [145, 146, 146]
+    title "crimeacs/auto-improve 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 145 --> 147
+    line [146, 146]
 ```
 
-2026-12-01 145 → 2026-12-30 146（+1）
+2026-12-02 146 → 2026-12-31 146（+0）
 
 
 ---

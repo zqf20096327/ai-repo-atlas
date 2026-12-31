@@ -1,6 +1,6 @@
 # Alex2262/AltairChessEngine
 
-⭐ 64 · C++ · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Alex2262/AltairChessEngine) · 个人维护
+⭐ 64 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Alex2262/AltairChessEngine) · 个人维护
 
 **UCI 协议 C++ 国际象棋引擎，供对弈与局面分析**
 
@@ -45,12 +45,12 @@ Altair 是用 C++20 编写的 UCI 协议国际象棋引擎，支持标准国际�
 ```mermaid
 xychart-beta
     title "Alex2262/AltairChessEngine 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-23", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-23", "2026-12-31"]
     y-axis "stars" 61 --> 65
     line [62, 63, 64, 64]
 ```
 
-2026-12-01 62 → 2026-12-30 64（+2）
+2026-12-02 62 → 2026-12-31 64（+2）
 
 
 ---

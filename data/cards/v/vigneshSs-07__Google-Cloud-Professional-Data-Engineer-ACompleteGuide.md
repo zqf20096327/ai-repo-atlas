@@ -1,6 +1,6 @@
 # vigneshSs-07/Google-Cloud-Professional-Data-Engineer-ACompleteGuide
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · Python · 推送 2026-02-11 · [GitHub](https://github.com/vigneshSs-07/Google-Cloud-Professional-Data-Engineer-ACompleteGuide) · [官网](https://www.udemy.com/course/gcp-professional-dataengineer-certification-a-complete-guide/) · 组织维护
 
 **GCP 数据工程师认证课程配套学习与实验资料库**
 
@@ -46,12 +46,12 @@ Udemy 课程《Google Cloud Professional Data Engineer - A Complete Guide》的�
 ```mermaid
 xychart-beta
     title "vigneshSs-07/Google-Cloud-Professional-Data-Engineer-ACompleteGuide 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

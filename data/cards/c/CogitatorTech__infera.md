@@ -1,6 +1,6 @@
 # CogitatorTech/infera
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 138 · Rust · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/CogitatorTech/infera) · 组织维护
 
 **DuckDB 扩展：在 SQL 查询中直接运行 ML 模型推理**
 
@@ -11,7 +11,7 @@ Infera 是一个用 Rust 编写的 DuckDB 扩展，以 Tract 为后端推理引�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Infera 是一个用 Rust 编写的 DuckDB 扩展，以 Tract 为后端推理引�
 ```mermaid
 xychart-beta
     title "CogitatorTech/infera 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 137 --> 139
     line [138, 138]
 ```
 
-2026-11-30 138 → 2026-12-29 138（+0）
+2026-12-01 138 → 2026-12-31 138（+0）
 
 
 ---

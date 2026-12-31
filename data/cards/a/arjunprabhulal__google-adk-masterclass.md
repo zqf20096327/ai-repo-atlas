@@ -1,6 +1,6 @@
 # arjunprabhulal/google-adk-masterclass
 
-⭐ 50 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/arjunprabhulal/google-adk-masterclass) · [官网](https://arjunprabhulal.com/courses/adk-masterclass-hands-on-series/) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/arjunprabhulal/google-adk-masterclass) · [官网](https://arjunprabhulal.com/courses/adk-masterclass-hands-on-series/) · 个人维护
 
 **用 Google ADK 构建 AI agent 的 20 模块实战教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arjunprabhulal/google-adk-masterclass 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 48 --> 51
-    line [49, 50, 50]
+    x-axis ["2026-12-02", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 48 --> 52
+    line [49, 50, 51]
 ```
 
-2026-12-01 49 → 2026-12-30 50（+1）
+2026-12-02 49 → 2026-12-31 51（+2）
 
 
 ---

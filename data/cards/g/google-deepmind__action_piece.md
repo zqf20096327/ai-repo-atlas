@@ -1,6 +1,6 @@
 # google-deepmind/action_piece
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 71 · Python · Apache-2.0 · 推送 2026-07-02 · [GitHub](https://github.com/google-deepmind/action_piece) · 组织维护
 
 **生成式推荐的动作序列上下文化分词方法官方实现**
 
@@ -11,7 +11,7 @@ Google DeepMind 发布的 ICML 2025 Spotlight 论文 ActionPiece 的官方代码
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Google DeepMind 发布的 ICML 2025 Spotlight 论文 ActionPiece 的官方代码
 ```mermaid
 xychart-beta
     title "google-deepmind/action_piece 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-11-30 71 → 2026-12-29 71（+0）
+2026-12-01 71 → 2026-12-31 71（+0）
 
 
 ---

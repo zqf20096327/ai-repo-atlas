@@ -40,6 +40,18 @@
 > L107: AI Space doesn't wrap or replace your AI CLI. It runs real sessions, reads their
 > L79: |**AI CLI**|At least one on your `PATH`, picked per session: • GitHub Copilot CLI (`copilot`): supports everything 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tawfiknasser/AISpace 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-30 20 → 2026-12-31 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `950f2b273a29` · [字段定义](../../DATASET.md)*

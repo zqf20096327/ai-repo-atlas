@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "acodercat/cave-agent 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 224 --> 227
-    line [225, 226, 226]
+    title "acodercat/cave-agent 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 225 --> 227
+    line [226, 226]
 ```
 
-2026-12-01 225 → 2026-12-30 226（+1）
+2026-12-02 226 → 2026-12-31 226（+0）
 
 
 ---

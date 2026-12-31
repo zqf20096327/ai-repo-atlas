@@ -1,6 +1,6 @@
 # snrazavi/Machine_Learning_2018
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 219 · Jupyter Notebook · 推送 2026-01-26 · [GitHub](https://github.com/snrazavi/Machine_Learning_2018) · 组织维护
 
 **机器学习课程代码与讲义仓库：波斯语教学配套练习**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "snrazavi/Machine_Learning_2018 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 217 --> 219
-    line [218, 218]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 217 --> 220
+    line [218, 219]
 ```
 
-2026-11-30 218 → 2026-12-29 218（+0）
+2026-12-01 218 → 2026-12-31 219（+1）
 
 
 ---

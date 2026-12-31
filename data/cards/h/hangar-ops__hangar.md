@@ -1,6 +1,6 @@
 # hangar-ops/hangar
 
-⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/hangar-ops/hangar) · [官网](https://hangar-ops.github.io) · 组织维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/hangar-ops/hangar) · [官网](https://hangar-ops.github.io) · 组织维护
 
 **为 Claude Code/Codex 等 AI agent 提供本地化定时自动化管控**
 
@@ -40,6 +40,18 @@
 > L7: Hangar is a local-first control plane for agentic automations, running on your Mac or Linux machine. It schedules an
 > L23: - **Confinement it checks rather than assumes:** each run gets only the programs, folders, hosts and connector leve
 > L48: Runs need a signed-in AI tool (Claude Code, Codex or Antigravity); the demo needs none. More in Getting started, Us
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hangar-ops/hangar 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-30 6 → 2026-12-31 6（+0）
 
 
 ---

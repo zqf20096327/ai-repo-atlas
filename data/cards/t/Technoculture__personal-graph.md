@@ -1,6 +1,6 @@
 # Technoculture/personal-graph
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 105 · Jupyter Notebook · MIT · 推送 2026-02-23 · [GitHub](https://github.com/Technoculture/personal-graph) · 组织维护
 
 **Python 知识图谱库：为 AI 应用构建工作与长期记忆**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Technoculture/personal-graph 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 104 --> 106
     line [105, 105]
 ```
 
-2026-11-30 105 → 2026-12-29 105（+0）
+2026-12-01 105 → 2026-12-31 105（+0）
 
 
 ---

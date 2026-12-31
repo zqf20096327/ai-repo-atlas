@@ -1,6 +1,6 @@
 # kYangLi/DeepH-pack-docs
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 29 · Python · AGPL-3.0 · 推送 2026-11-02 · [GitHub](https://github.com/kYangLi/DeepH-pack-docs) · [官网](https://docs.deeph-pack.com/deeph-pack) · 组织维护
 
 **基于 JAX 的深度学习电子结构计算神经网络软件包文档**
 
@@ -11,7 +11,7 @@ DeepH-pack 是面向深度学习电子结构计算的通用神经网络软件包
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DeepH-pack 是面向深度学习电子结构计算的通用神经网络软件包
 ```mermaid
 xychart-beta
     title "kYangLi/DeepH-pack-docs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 29（+0）
 
 
 ---

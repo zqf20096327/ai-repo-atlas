@@ -1,6 +1,6 @@
 # Robin-WZQ/Awesome-Backdoor-on-LMMs
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 117 · 推送 2026-12-28 · [GitHub](https://github.com/Robin-WZQ/Awesome-Backdoor-on-LMMs) · [官网](https://www.techrxiv.org/doi/full/10.36227/techrxiv.176618816.64264497/v3) · 个人维护 · 中文 README
 
 **面向研究者的 LMM 后门攻击与防御论文清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Robin-WZQ/Awesome-Backdoor-on-LMMs 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 115 --> 125
-    line [124, 116, 116]
+    line [124, 116, 117]
 ```
 
-2026-11-30 124 → 2026-12-29 116（-8）
+2026-12-01 124 → 2026-12-31 117（-7）
 
 
 ---

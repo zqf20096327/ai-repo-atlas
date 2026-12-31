@@ -1,6 +1,6 @@
 # NVIDIA/halos-outside-in-safety
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 91 · C++ · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/NVIDIA/halos-outside-in-safety) · 组织维护
 
 **开发者参考架构：用外部摄像头与 AI 感知实时控制机器人安全行为**
 
@@ -11,7 +11,7 @@ NVIDIA Halos for Robotics 下的开源参考架构，由三部分组成：AI 感
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NVIDIA Halos for Robotics 下的开源参考架构，由三部分组成：AI 感
 ```mermaid
 xychart-beta
     title "NVIDIA/halos-outside-in-safety 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 86 --> 91
-    line [87, 89, 90, 90]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 86 --> 92
+    line [87, 89, 90, 91]
 ```
 
-2026-11-30 87 → 2026-12-29 90（+3）
+2026-12-01 87 → 2026-12-31 91（+4）
 
 
 ---

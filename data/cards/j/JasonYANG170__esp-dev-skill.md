@@ -1,6 +1,6 @@
 # JasonYANG170/esp-dev-skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 34 · Python · 推送 2026-10-02 · [GitHub](https://github.com/JasonYANG170/esp-dev-skill) · 个人维护 · 中文 README
 
 **聚合 41 个 Espressif 仓库开发知识的 AI Agent 技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JasonYANG170/esp-dev-skill 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-12", "2026-12-13", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-12", "2026-12-13", "2026-12-24", "2026-12-31"]
     y-axis "stars" 30 --> 35
     line [32, 31, 32, 33, 34, 34]
 ```
 
-2026-11-30 32 → 2026-12-29 34（+2）
+2026-12-01 32 → 2026-12-31 34（+2）
 
 
 ---

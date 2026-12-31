@@ -1,6 +1,6 @@
 # MushroomFleet/DJZ-Workflows
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 122 · Python · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/DJZ-Workflows) · [官网](http://www.scuffedepoch.com) · 个人维护
 
 **1000+ ComfyUI 工作流合集，覆盖 AI 图像与视频生成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MushroomFleet/DJZ-Workflows 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-24", "2026-12-31"]
     y-axis "stars" 119 --> 123
     line [120, 121, 122, 122]
 ```
 
-2026-11-30 120 → 2026-12-29 122（+2）
+2026-12-01 120 → 2026-12-31 122（+2）
 
 
 ---

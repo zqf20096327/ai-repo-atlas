@@ -1,6 +1,6 @@
 # GUNNN8/Obsidiary
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/GUNNN8/Obsidiary) · [官网](https://www.npmjs.com/package/@gunnn8/obsidiary) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/GUNNN8/Obsidiary) · [官网](https://www.npmjs.com/package/@gunnn8/obsidiary) · 个人维护 · 中文 README
 
 **为 AI Agent 提供基于本地 Obsidian 笔记库的长期记忆与知识图谱**
 
@@ -41,6 +41,18 @@
 > L15: **Obsidiary** turns a plain local **Obsidian Vault** (default `~/ObsidiaryVault`, plus optional 1-to-1 isolated **W
 > L24: - **Hybrid Local Retrieval + PPR + V2 Semantic Embeddings**:
 > L73: |**Antigravity**|Native plugin (`mcp_config.json`)|`SessionStart` + `PreInvocation` hooks|`Stop` hook + MCP Idle + 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GUNNN8/Obsidiary 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

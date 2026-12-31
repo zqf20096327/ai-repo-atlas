@@ -1,6 +1,6 @@
 # wildminder/ComfyUI-KEEP
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 81 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/wildminder/ComfyUI-KEEP) · 个人维护
 
 **给 ComfyUI 用户提供视频人脸超分辨率的节点包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wildminder/ComfyUI-KEEP 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-11-30 81 → 2026-12-29 81（+0）
+2026-12-01 81 → 2026-12-31 81（+0）
 
 
 ---

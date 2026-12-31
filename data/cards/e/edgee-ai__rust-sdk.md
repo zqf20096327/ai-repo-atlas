@@ -1,6 +1,6 @@
 # edgee-ai/rust-sdk
 
-⭐ 81 · Rust · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/edgee-ai/rust-sdk) · [官网](https://www.edgee.cloud) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Edgee AI Gateway 的官方 Rust SDK，提供类型安全的 LLM 请求接口**
 
@@ -11,7 +11,7 @@ Edgee 公司为其 AI Gateway 发布的官方 Rust 客户端库：通过 send() 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

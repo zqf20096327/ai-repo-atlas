@@ -1,6 +1,6 @@
 # MarinaWyss/are-you-a-cat
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 78 · HTML · 推送 2026-07-09 · [GitHub](https://github.com/MarinaWyss/are-you-a-cat) · 个人维护
 
 **判断自拍是否为猫的端到端 MLOps 练习项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MarinaWyss/are-you-a-cat 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-11-30 78 → 2026-12-29 78（+0）
+2026-12-01 78 → 2026-12-31 78（+0）
 
 
 ---

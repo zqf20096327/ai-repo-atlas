@@ -1,6 +1,6 @@
 # awelist/awesome-ai-safety-alignment
 
-⭐ 17 · Python · 推送 2026-12-29 · [GitHub](https://github.com/awelist/awesome-ai-safety-alignment) · [官网](https://lnktr.net/awesome) · 个人维护
+⭐ 17 · Python · 推送 2026-12-30 · [GitHub](https://github.com/awelist/awesome-ai-safety-alignment) · [官网](https://lnktr.net/awesome) · 个人维护
 
 **AI 安全与对齐研究资源的策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "awelist/awesome-ai-safety-alignment 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-01 17 → 2026-12-30 17（+0）
+2026-12-02 17 → 2026-12-31 17（+0）
 
 
 ---

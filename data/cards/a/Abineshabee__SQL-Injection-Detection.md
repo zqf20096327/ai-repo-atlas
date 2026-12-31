@@ -1,6 +1,6 @@
 # Abineshabee/SQL-Injection-Detection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 44 · CSS · 推送 2026-04-02 · [GitHub](https://github.com/Abineshabee/SQL-Injection-Detection) · 个人维护
 
 **机器学习检测 SQL 注入查询的 Web 与 REST API 系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Abineshabee/SQL-Injection-Detection 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-30 44 → 2026-12-29 44（+0）
+2026-12-01 44 → 2026-12-31 44（+0）
 
 
 ---

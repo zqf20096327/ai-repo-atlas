@@ -1,6 +1,6 @@
 # pixelnull/sillytavern-DeepLore
 
-⭐ 98 · JavaScript · MIT · 推送 2026-07-04 · [GitHub](https://github.com/pixelnull/sillytavern-DeepLore) · [官网](https://pixelnull.github.io/sillytavern-DeepLore/) · 个人维护
+⭐ 99 · JavaScript · MIT · 推送 2026-07-04 · [GitHub](https://github.com/pixelnull/sillytavern-DeepLore) · [官网](https://pixelnull.github.io/sillytavern-DeepLore/) · 个人维护
 
 **SillyTavern 的 Obsidian 世界书引擎：关键词+AI 检索并自动注入上下文**
 
@@ -46,12 +46,12 @@ SillyTavern 扩展，把世界书（lorebook）存放在 Obsidian vault 中，�
 ```mermaid
 xychart-beta
     title "pixelnull/sillytavern-DeepLore 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-30"]
-    y-axis "stars" 95 --> 99
-    line [96, 97, 98, 98]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-12", "2026-12-31"]
+    y-axis "stars" 95 --> 100
+    line [96, 97, 98, 99]
 ```
 
-2026-12-01 96 → 2026-12-30 98（+2）
+2026-12-02 96 → 2026-12-31 99（+3）
 
 
 ---

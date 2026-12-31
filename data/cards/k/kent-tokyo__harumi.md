@@ -1,6 +1,6 @@
 # kent-tokyo/harumi
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/kent-tokyo/harumi) · [官网](https://kent-tokyo.github.io/harumi/) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/kent-tokyo/harumi) · [官网](https://kent-tokyo.github.io/harumi/) · 个人维护
 
 **给需要读写 PDF 的开发者提供纯 Rust 的 CJK 文本回写与 Markdown 提取**
 
@@ -41,6 +41,18 @@
 > L3: **Pure-Rust PDF library: PDF to Markdown for LLM / RAG, CJK text write-back,
 > L60: |Markdown for LLM / RAG input|`extract_as_markdown`|
 > L82: `harumi-ai` provides a translation layer for digital PDFs
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kent-tokyo/harumi 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-30 11 → 2026-12-31 11（+0）
 
 
 ---

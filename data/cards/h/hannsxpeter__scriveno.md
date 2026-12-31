@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "hannsxpeter/scriveno 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "hannsxpeter/scriveno 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 13 --> 16
-    line [14, 15]
+    line [14, 15, 15]
 ```
 
-2026-12-01 14 → 2026-12-30 15（+1）
+2026-12-02 14 → 2026-12-31 15（+1）
 
 
 ---

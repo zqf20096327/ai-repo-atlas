@@ -1,6 +1,6 @@
 # thousandflowers/skillreaper
 
-⭐ 71 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/thousandflowers/skillreaper) · 个人维护
+⭐ 70 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/thousandflowers/skillreaper) · 个人维护
 
 **从会话记录测量并清理 agent 未使用的技能/MCP/子代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thousandflowers/skillreaper 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-17", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-17", "2026-12-31"]
     y-axis "stars" 68 --> 72
-    line [69, 70, 71, 71]
+    line [69, 70, 71, 70]
 ```
 
-2026-12-01 69 → 2026-12-30 71（+2）
+2026-12-02 69 → 2026-12-31 70（+1）
 
 
 ---

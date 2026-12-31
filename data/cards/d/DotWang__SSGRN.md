@@ -1,6 +1,6 @@
 # DotWang/SSGRN
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/DotWang/SSGRN) · 个人维护
 
 **面向高光谱图像分类的图卷积论文官方实现**
 
@@ -11,7 +11,7 @@ TNNLS 2023 论文 SSGRN 的官方 PyTorch 实现，基于图卷积对高光谱�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ TNNLS 2023 论文 SSGRN 的官方 PyTorch 实现，基于图卷积对高光谱�
 ```mermaid
 xychart-beta
     title "DotWang/SSGRN 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-23 18 → 2026-12-29 18（+0）
+2026-12-23 18 → 2026-12-31 18（+0）
 
 
 ---

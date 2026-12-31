@@ -1,6 +1,6 @@
 # StargazerX0/ScaleKV
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 53 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/StargazerX0/ScaleKV) · [官网](https://arxiv.org/abs/2505.19602) · 组织维护
 
 **面向视觉自回归模型的 KV Cache 压缩框架（NeurIPS 2025 论文代码）**
 
@@ -11,7 +11,7 @@ ScaleKV 是针对 VAR 下一尺度预测范式的 KV Cache 压缩框架：将 tr
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ScaleKV 是针对 VAR 下一尺度预测范式的 KV Cache 压缩框架：将 tr
 ```mermaid
 xychart-beta
     title "StargazerX0/ScaleKV 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-30 53 → 2026-12-29 53（+0）
+2026-12-01 53 → 2026-12-31 53（+0）
 
 
 ---

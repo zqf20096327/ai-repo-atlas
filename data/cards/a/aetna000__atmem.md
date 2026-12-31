@@ -1,6 +1,6 @@
 # aetna000/atmem
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/aetna000/atmem) · [官网](https://atmem.ai) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/aetna000/atmem) · [官网](https://atmem.ai) · 组织维护
 
 **给多个 AI 编码代理共享同一份可治理的本地记忆库**
 
@@ -46,12 +46,12 @@ AtMem 以 Python 包、CLI 和 MCP 服务器形式提供共享记忆层：多个
 ```mermaid
 xychart-beta
     title "aetna000/atmem 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-18", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-18", "2026-12-31"]
     y-axis "stars" 15 --> 28
     line [16, 17, 27, 27]
 ```
 
-2026-12-01 16 → 2026-12-30 27（+11）
+2026-12-02 16 → 2026-12-31 27（+11）
 
 
 ---

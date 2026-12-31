@@ -1,6 +1,6 @@
 # aws-deepracer-community/deepracer-on-the-spot
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 55 · TypeScript · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/aws-deepracer-community/deepracer-on-the-spot) · 组织维护
 
 **用 EC2/Spot 实例运行 DeepRacer 训练的 CloudFormation 模板集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aws-deepracer-community/deepracer-on-the-spot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-30 55 → 2026-12-29 55（+0）
+2026-12-01 55 → 2026-12-31 55（+0）
 
 
 ---

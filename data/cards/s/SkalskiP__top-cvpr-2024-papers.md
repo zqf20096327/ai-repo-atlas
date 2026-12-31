@@ -1,6 +1,6 @@
 # SkalskiP/top-cvpr-2024-papers
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 734 · Python · CC0-1.0 · 推送 2026-04-15 · [GitHub](https://github.com/SkalskiP/top-cvpr-2024-papers) · 个人维护
 
 **CVPR 2024 精选论文清单：按主题组织并附代码/演示链接**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SkalskiP/top-cvpr-2024-papers 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 733 --> 735
     line [734, 734]
 ```
 
-2026-11-30 734 → 2026-12-29 734（+0）
+2026-12-01 734 → 2026-12-31 734（+0）
 
 
 ---

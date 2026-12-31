@@ -1,6 +1,6 @@
 # richinsley/comfy2go
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 80 · Go · MIT · 推送 2026-01-13 · [GitHub](https://github.com/richinsley/comfy2go) · 个人维护
 
 **Go 库：桥接 ComfyUI 后端，提供工作流访问 API**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "richinsley/comfy2go 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 79 --> 81
     line [80, 80]
 ```
 
-2026-11-30 80 → 2026-12-29 80（+0）
+2026-12-01 80 → 2026-12-31 80（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ramigb/ramiwebdaw
 
-⭐ 10 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ramigb/ramiwebdaw) · [官网](https://ramigb.github.io/ramiwebdaw/) · 个人维护
+⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ramigb/ramiwebdaw) · [官网](https://ramigb.github.io/ramiwebdaw/) · 个人维护
 
 **探索式本地优先音乐工作站：保留每次尝试并支持 AI agent 协作**
 
@@ -46,13 +46,13 @@ Rust + Tauri 构建的 hip hop/电子音乐 DAW，本地优先。核心机制：
 
 ```mermaid
 xychart-beta
-    title "ramigb/ramiwebdaw 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-23", "2026-12-24", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 2 --> 11
-    line [3, 7, 8, 9, 10, 10]
+    title "ramigb/ramiwebdaw 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-23", "2026-12-24", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 6 --> 12
+    line [7, 8, 9, 10, 11]
 ```
 
-2026-12-01 3 → 2026-12-30 10（+7）
+2026-12-02 7 → 2026-12-31 11（+4）
 
 
 ---

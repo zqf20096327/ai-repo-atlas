@@ -1,6 +1,6 @@
 # RonsGit/DL4CV
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 74 · TeX · NOASSERTION · 推送 2026-02-27 · [GitHub](https://github.com/RonsGit/DL4CV) · [官网](https://ronsgit.github.io/DL4CV/) · 个人维护
 
 **面向 CV 初学者的深度学习计算机视觉开源书籍**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RonsGit/DL4CV 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-31"]
     y-axis "stars" 72 --> 75
     line [73, 74, 74]
 ```
 
-2026-11-30 73 → 2026-12-29 74（+1）
+2026-12-01 73 → 2026-12-31 74（+1）
 
 
 ---

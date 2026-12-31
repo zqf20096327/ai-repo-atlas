@@ -1,6 +1,6 @@
 # taovietducofficial/ITLR-Fullstack-Recommender-RAG
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 59 · Jupyter Notebook · NOASSERTION · 推送 2026-10-14 · [GitHub](https://github.com/taovietducofficial/ITLR-Fullstack-Recommender-RAG) · [官网](https://www.facebook.com/CODE4LIFEOFFICIAL) · 个人维护
 
 **越南语 IT 学习平台：混合推荐 + RAG 聊天 + 数据湖仓全栈项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "taovietducofficial/ITLR-Fullstack-Recommender-RAG 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-30 59 → 2026-12-29 59（+0）
+2026-12-01 59 → 2026-12-31 59（+0）
 
 
 ---

@@ -45,13 +45,13 @@ PhonePe 开源的自托管代码评审平台，面向 GitLab 与 GitHub 的 MR/P
 
 ```mermaid
 xychart-beta
-    title "PhonePe/arnold 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "PhonePe/arnold 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 48 --> 51
-    line [49, 50]
+    line [49, 50, 50]
 ```
 
-2026-12-01 49 → 2026-12-30 50（+1）
+2026-12-02 49 → 2026-12-31 50（+1）
 
 
 ---

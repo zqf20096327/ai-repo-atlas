@@ -1,6 +1,6 @@
 # HorizunGroup/naviscoord-mcp
 
-⭐ 26 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/HorizunGroup/naviscoord-mcp) · [官网](https://horizunhub.com/apps/naviscoord-pro/) · 组织维护
+⭐ 26 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/HorizunGroup/naviscoord-mcp) · [官网](https://horizunhub.com/apps/naviscoord-pro/) · 组织维护
 
 **连接 Navisworks 与 AI 客户端的 BIM 协调 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HorizunGroup/naviscoord-mcp 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-20", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-20", "2026-12-31"]
     y-axis "stars" 22 --> 27
     line [23, 24, 25, 26, 26]
 ```
 
-2026-12-01 23 → 2026-12-30 26（+3）
+2026-12-02 23 → 2026-12-31 26（+3）
 
 
 ---

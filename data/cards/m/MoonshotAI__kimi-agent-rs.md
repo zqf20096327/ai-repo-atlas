@@ -1,6 +1,6 @@
 # MoonshotAI/kimi-agent-rs
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 77 · Rust · Apache-2.0 · 推送 2026-02-06 · [GitHub](https://github.com/MoonshotAI/kimi-agent-rs) · 组织维护
 
 **Kimi Code CLI 的 Rust 实现：基于 JSON-RPC 的 wire-only agent 服务器**
 
@@ -11,7 +11,7 @@ MoonshotAI 维护的 Rust 工作区，实现 Kimi Code CLI 的 Wire 模式兼容
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ MoonshotAI 维护的 Rust 工作区，实现 Kimi Code CLI 的 Wire 模式兼容
 ```mermaid
 xychart-beta
     title "MoonshotAI/kimi-agent-rs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 76 --> 78
     line [77, 77]
 ```
 
-2026-11-30 77 → 2026-12-29 77（+0）
+2026-12-01 77 → 2026-12-31 77（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # utcsilab/score-based-channels
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 146 · Python · NOASSERTION · 推送 2026-05-11 · [GitHub](https://github.com/utcsilab/score-based-channels) · 组织维护
 
 **基于扩散模型的 MIMO 信道估计论文源码，供科研复现**
 
@@ -11,7 +11,7 @@ IEEE TWC 论文 "MIMO Channel Estimation using Score-Based Generative Models" �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ IEEE TWC 论文 "MIMO Channel Estimation using Score-Based Generative Models" �
 ```mermaid
 xychart-beta
     title "utcsilab/score-based-channels 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-18", "2026-12-31"]
     y-axis "stars" 143 --> 147
     line [144, 145, 146, 146]
 ```
 
-2026-11-30 144 → 2026-12-29 146（+2）
+2026-12-01 144 → 2026-12-31 146（+2）
 
 
 ---

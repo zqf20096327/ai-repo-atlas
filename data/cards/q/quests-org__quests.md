@@ -1,6 +1,6 @@
 # quests-org/quests
 
-⭐ 470 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/quests-org/quests) · [官网](https://quests.dev) · 组织维护
+⭐ 471 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/quests-org/quests) · [官网](https://quests.dev) · 组织维护
 
 **用任意 LLM 在本地构建并运行应用的开源桌面应用构建器**
 
@@ -46,12 +46,12 @@ Quests 是开源的 app builder，在用户本机上构建并运行应用，可�
 ```mermaid
 xychart-beta
     title "quests-org/quests 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-21", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-21", "2026-12-31"]
     y-axis "stars" 469 --> 472
-    line [470, 471, 470, 470]
+    line [470, 471, 470, 471]
 ```
 
-2026-12-01 470 → 2026-12-30 470（+0）
+2026-12-02 470 → 2026-12-31 471（+1）
 
 
 ---

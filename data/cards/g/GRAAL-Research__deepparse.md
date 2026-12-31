@@ -1,6 +1,6 @@
 # GRAAL-Research/deepparse
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 363 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/GRAAL-Research/deepparse) · [官网](https://deepparse.org/) · 组织维护
 
 **深度学习地址解析库：解析多国街道地址成分**
 
@@ -11,7 +11,7 @@ Deepparse 是一个用深度学习解析多国街道地址的 Python 库，基�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Deepparse 是一个用深度学习解析多国街道地址的 Python 库，基�
 ```mermaid
 xychart-beta
     title "GRAAL-Research/deepparse 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-26", "2026-12-31"]
     y-axis "stars" 360 --> 364
     line [361, 362, 363, 363]
 ```
 
-2026-11-30 361 → 2026-12-29 363（+2）
+2026-12-01 361 → 2026-12-31 363（+2）
 
 
 ---

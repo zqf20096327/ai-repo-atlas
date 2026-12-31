@@ -1,6 +1,6 @@
 # BerryUIKI/Omera
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 105 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/BerryUIKI/Omera) · [官网](https://omera.berryuiki.com) · 个人维护 · 中文 README
 
 **本地 AI 生成图像的素材库与提示词管理工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BerryUIKI/Omera 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 101 --> 104
-    line [103, 102, 103, 103]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 101 --> 106
+    line [103, 102, 103, 105]
 ```
 
-2026-12-19 103 → 2026-12-29 103（+0）
+2026-12-19 103 → 2026-12-31 105（+2）
 
 
 ---

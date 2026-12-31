@@ -1,6 +1,6 @@
 # Molkaat/road-to-kaust
 
-⭐ 18 · HTML · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Molkaat/road-to-kaust) · [官网](https://molkaat.github.io/road-to-kaust/) · 个人维护
+⭐ 18 · HTML · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Molkaat/road-to-kaust) · [官网](https://molkaat.github.io/road-to-kaust/) · 个人维护
 
 **面向 KAUST 申请者的官方来源入学路线指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Molkaat/road-to-kaust 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-09", "2026-12-21", "2026-12-30"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-09", "2026-12-21", "2026-12-31"]
     y-axis "stars" 11 --> 19
     line [12, 16, 17, 18, 18]
 ```
 
-2026-12-05 12 → 2026-12-30 18（+6）
+2026-12-05 12 → 2026-12-31 18（+6）
 
 
 ---

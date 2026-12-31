@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "weauratech/pi-memctx 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 22 --> 25
-    line [24, 23, 23]
+    title "weauratech/pi-memctx 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
 ```
 
-2026-12-01 24 → 2026-12-30 23（-1）
+2026-12-02 23 → 2026-12-31 23（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # harshaljanjani/taskschedulingdqn
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-18 · [GitHub](https://github.com/harshaljanjani/taskschedulingdqn) · 个人维护
 
 **云环境节能任务调度与分配的强化学习算法研究代码**
 
@@ -11,7 +11,7 @@ IEEE TCSS 2024 论文的配套仓库，提出面向云环境的能耗感知任�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ IEEE TCSS 2024 论文的配套仓库，提出面向云环境的能耗感知任�
 ```mermaid
 xychart-beta
     title "harshaljanjani/taskschedulingdqn 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

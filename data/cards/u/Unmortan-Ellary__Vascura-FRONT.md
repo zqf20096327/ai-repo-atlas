@@ -1,6 +1,6 @@
 # Unmortan-Ellary/Vascura-FRONT
 
-⭐ 23 · HTML · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Unmortan-Ellary/Vascura-FRONT) · [官网](https://unmortan-ellary.github.io/Vascura-FRONT/) · 个人维护
+⭐ 23 · HTML · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Unmortan-Ellary/Vascura-FRONT) · [官网](https://unmortan-ellary.github.io/Vascura-FRONT/) · 个人维护
 
 **单文件浏览器端 LLM 聊天前端，面向本地/兼容 API 用户**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Unmortan-Ellary/Vascura-FRONT 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-01 23 → 2026-12-30 23（+0）
+2026-12-02 23 → 2026-12-31 23（+0）
 
 
 ---

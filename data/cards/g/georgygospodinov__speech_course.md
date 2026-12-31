@@ -1,6 +1,6 @@
 # georgygospodinov/speech_course
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 117 · Jupyter Notebook · 推送 2026-12-04 · [GitHub](https://github.com/georgygospodinov/speech_course) · 组织维护
 
 **MIPT 2025 秋季语音深度学习课程大纲仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "georgygospodinov/speech_course 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 116 --> 118
     line [117, 117]
 ```
 
-2026-11-30 117 → 2026-12-29 117（+0）
+2026-12-01 117 → 2026-12-31 117（+0）
 
 
 ---

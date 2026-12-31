@@ -1,6 +1,6 @@
 # freud14/poutyne
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 577 · Python · LGPL-3.0 · 推送 2026-06-07 · [GitHub](https://github.com/freud14/poutyne) · [官网](https://poutyne.org/) · 组织维护
 
 **PyTorch 简化训练框架：省去训练神经网络的样板代码**
 
@@ -11,7 +11,7 @@ Poutyne 是基于 PyTorch 的深度学习训练框架，定位与 Keras 类似�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Poutyne 是基于 PyTorch 的深度学习训练框架，定位与 Keras 类似�
 ```mermaid
 xychart-beta
     title "freud14/poutyne 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 576 --> 578
     line [577, 577]
 ```
 
-2026-11-30 577 → 2026-12-29 577（+0）
+2026-12-01 577 → 2026-12-31 577（+0）
 
 
 ---

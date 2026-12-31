@@ -1,6 +1,6 @@
 # kalenmike/clara
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/kalenmike/clara) · [官网](https://clara.kalenmichael.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多编码 Agent 的工作区聚合：统一接入、远程访问与自托管**
 
@@ -11,7 +11,7 @@ Clara 是面向多 harness 编码 Agent 的模块化工作区：把 OpenCode、C
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

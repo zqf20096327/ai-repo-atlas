@@ -1,6 +1,6 @@
 # dingodb/dingo-store
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 163 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/dingodb/dingo-store) · [官网](https://www.dingodb.com) · 组织维护
 
 **基于多 Raft 组的分布式 KV 存储层，支撑 DingoDB**
 
@@ -11,7 +11,7 @@ DingoDB 的存储集群组件，采用多 Raft 复制组保证数据一致性，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ DingoDB 的存储集群组件，采用多 Raft 复制组保证数据一致性，
 ```mermaid
 xychart-beta
     title "dingodb/dingo-store 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 162 --> 164
     line [163, 163]
 ```
 
-2026-11-30 163 → 2026-12-29 163（+0）
+2026-12-01 163 → 2026-12-31 163（+0）
 
 
 ---

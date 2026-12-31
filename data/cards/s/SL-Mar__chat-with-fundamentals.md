@@ -42,6 +42,18 @@
 > L53: These three prompts work without a language model. The first two use local daily data. The third needs EODHD access
 > L111: **OpenRouter** for **AI View** receives one prompt plus the active market and existing block settings, including s
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SL-Mar/chat-with-fundamentals 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-30 19 → 2026-12-31 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c14cc9c10277` · [字段定义](../../DATASET.md)*

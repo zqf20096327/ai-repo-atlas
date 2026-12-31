@@ -1,6 +1,6 @@
 # lashbrookauda-design/coregold-cursor-ai-coding-card-opening-tutorial
 
-⭐ 19 · 推送 2026-12-28 · [GitHub](https://github.com/lashbrookauda-design/coregold-cursor-ai-coding-card-opening-tutorial) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 24 · 推送 2026-12-28 · [GitHub](https://github.com/lashbrookauda-design/coregold-cursor-ai-coding-card-opening-tutorial) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **用 CoreGold 虚拟卡为 AI 编程工具订阅与 API 付费的教程**
 
@@ -38,6 +38,18 @@
 
 > L2: 用 Cursor、GitHub Copilot、Windsurf 写代码越来越香，但一旦开启高并发或接入按量 API 就容易账单失控。教你用 CoreGold 搭一套“编辑器会员卡 + API 保险丝卡”，安心写代码不踩雷。
 > L7: ### 一、AI 编程工具最推荐的“双卡搭配”
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lashbrookauda-design/coregold-cursor-ai-coding-card-opening-tutorial 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 18 --> 25
+    line [19, 24]
+```
+
+2026-12-30 19 → 2026-12-31 24（+5）
 
 
 ---

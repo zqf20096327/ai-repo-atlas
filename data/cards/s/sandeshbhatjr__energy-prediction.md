@@ -1,6 +1,6 @@
 # sandeshbhatjr/energy-prediction
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 39 · Python · GPL-3.0 · 推送 2026-03-21 · [GitHub](https://github.com/sandeshbhatjr/energy-prediction) · 个人维护
 
 **德国电力日前/日内市场价格预测项目：统计与深度模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sandeshbhatjr/energy-prediction 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
     y-axis "stars" 38 --> 41
     line [40, 39, 39]
 ```
 
-2026-11-30 40 → 2026-12-29 39（-1）
+2026-12-01 40 → 2026-12-31 39（-1）
 
 
 ---

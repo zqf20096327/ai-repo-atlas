@@ -1,6 +1,6 @@
 # kanaworksai-hue/harappa
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 10 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/kanaworksai-hue/harappa) · [官网](https://x.com/KanaWorks_AI) · 组织维护 · 中文 README
 
 **一键生成动漫风草原场景的免费 Blender 插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kanaworksai-hue/harappa 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 7 --> 11
-    line [8, 9, 10, 10]
+    title "kanaworksai-hue/harappa 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 8 --> 11
+    line [9, 10, 10]
 ```
 
-2026-11-29 8 → 2026-12-29 10（+2）
+2026-11-30 9 → 2026-12-31 10（+1）
 
 
 ---

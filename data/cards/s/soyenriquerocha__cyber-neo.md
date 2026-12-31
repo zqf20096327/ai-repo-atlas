@@ -1,6 +1,6 @@
 # soyenriquerocha/cyber-neo
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 307 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/soyenriquerocha/cyber-neo) · [官网](https://tododeia.com) · 个人维护
 
 **Claude Code 内运行的网络安全审计 agent，扫描项目漏洞并生成报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "soyenriquerocha/cyber-neo 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-17", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 303 --> 307
-    line [304, 305, 306, 306]
+    x-axis ["2026-12-12", "2026-12-17", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 303 --> 308
+    line [304, 305, 306, 307]
 ```
 
-2026-12-12 304 → 2026-12-29 306（+2）
+2026-12-12 304 → 2026-12-31 307（+3）
 
 
 ---

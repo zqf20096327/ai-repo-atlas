@@ -1,6 +1,6 @@
 # nttcslab/msm-mae
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 99 · Jupyter Notebook · NOASSERTION · 推送 2026-02-20 · [GitHub](https://github.com/nttcslab/msm-mae) · [官网](https://proceedings.mlr.press/v166/niizumi22a.html) · 组织维护
 
 **音频自监督表征学习 MSM-MAE 的参考实现与预训练权重**
 
@@ -11,7 +11,7 @@ NTT CS Lab 发布的 Masked Spectrogram Modeling using Masked Autoencoders（MSM
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NTT CS Lab 发布的 Masked Spectrogram Modeling using Masked Autoencoders（MSM
 ```mermaid
 xychart-beta
     title "nttcslab/msm-mae 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 98 --> 100
     line [99, 99]
 ```
 
-2026-11-30 99 → 2026-12-29 99（+0）
+2026-12-01 99 → 2026-12-31 99（+0）
 
 
 ---

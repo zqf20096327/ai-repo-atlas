@@ -1,6 +1,6 @@
 # microsoft/project-oagents
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 314 · C# · CC-BY-4.0 · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/project-oagents) · 组织维护
 
 **构建事件驱动 AI Agent 的 .NET 框架**
 
@@ -11,7 +11,7 @@ Microsoft 维护的实验性 .NET 框架，基于 Semantic Kernel 与 Orleans �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ Microsoft 维护的实验性 .NET 框架，基于 Semantic Kernel 与 Orleans �
 ```mermaid
 xychart-beta
     title "microsoft/project-oagents 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-07", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-07", "2026-12-14", "2026-12-31"]
     y-axis "stars" 309 --> 315
     line [310, 311, 313, 314, 314]
 ```
 
-2026-11-30 310 → 2026-12-29 314（+4）
+2026-12-01 310 → 2026-12-31 314（+4）
 
 
 ---

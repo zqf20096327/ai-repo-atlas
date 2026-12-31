@@ -1,6 +1,6 @@
 # Devinterview-io/mlops-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 55 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/mlops-interview-questions) · 组织维护
 
 **面向求职者的 MLOps 面试题与答案集合（50 题）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Devinterview-io/mlops-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-30 55 → 2026-12-29 55（+0）
+2026-12-01 55 → 2026-12-31 55（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # BinaryBananaLLC/WhipDesk
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/BinaryBananaLLC/WhipDesk) · [官网](https://WhipDesk.com) · 组织维护
 
 **从手机浏览器远程监控控制开发机上 AI 编码代理的工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `dual` | — |
+| 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "BinaryBananaLLC/WhipDesk 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-18", "2026-12-31"]
     y-axis "stars" 34 --> 37
     line [36, 35, 36, 36]
 ```
 
-2026-11-30 36 → 2026-12-29 36（+0）
+2026-12-01 36 → 2026-12-31 36（+0）
 
 
 ---

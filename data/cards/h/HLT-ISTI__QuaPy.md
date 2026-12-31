@@ -1,6 +1,6 @@
 # HLT-ISTI/QuaPy
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 73 · Python · BSD-3-Clause · 推送 2026-12-27 · [GitHub](https://github.com/HLT-ISTI/QuaPy) · 组织维护
 
 **Python 量化估计框架：估计测试集类 prevalence**
 
@@ -11,7 +11,7 @@ QuaPy 是面向量化学习（supervised prevalence estimation）的开源 Pytho
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ QuaPy 是面向量化学习（supervised prevalence estimation）的开源 Pytho
 ```mermaid
 xychart-beta
     title "HLT-ISTI/QuaPy 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-11-30 73 → 2026-12-29 73（+0）
+2026-12-01 73 → 2026-12-31 73（+0）
 
 
 ---

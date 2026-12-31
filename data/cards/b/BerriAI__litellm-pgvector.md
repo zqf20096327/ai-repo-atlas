@@ -1,6 +1,6 @@
 # BerriAI/litellm-pgvector
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 94 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/BerriAI/litellm-pgvector) · 组织维护
 
 **基于 PGVector 的 OpenAI 兼容向量存储 API 服务，供开发者自建向量库**
 
@@ -11,7 +11,7 @@ FastAPI 应用，提供 OpenAI Vector Stores 兼容的 HTTP 端点：创建/列�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ FastAPI 应用，提供 OpenAI Vector Stores 兼容的 HTTP 端点：创建/列�
 ```mermaid
 xychart-beta
     title "BerriAI/litellm-pgvector 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 92 --> 95
     line [93, 94, 94]
 ```
 
-2026-11-30 93 → 2026-12-29 94（+1）
+2026-12-01 93 → 2026-12-31 94（+1）
 
 
 ---

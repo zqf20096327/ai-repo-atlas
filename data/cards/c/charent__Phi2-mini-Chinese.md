@@ -1,6 +1,6 @@
 # charent/Phi2-mini-Chinese
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 587 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/charent/Phi2-mini-Chinese) · 个人维护 · 中文 README
 
 **从零预训练 0.2B 中文小模型并支持 RAG 的实验项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "charent/Phi2-mini-Chinese 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-28", "2026-12-31"]
     y-axis "stars" 586 --> 589
-    line [588, 587, 588, 588]
+    line [588, 587, 588, 587]
 ```
 
-2026-11-30 588 → 2026-12-29 588（+0）
+2026-12-01 588 → 2026-12-31 587（-1）
 
 
 ---

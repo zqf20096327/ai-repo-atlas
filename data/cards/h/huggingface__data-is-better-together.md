@@ -1,6 +1,6 @@
 # huggingface/data-is-better-together
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 278 · Jupyter Notebook · 推送 2026-11-03 · [GitHub](https://github.com/huggingface/data-is-better-together) · 组织维护
 
 **社区共建数据集协作计划：共同构建高质量数据集与指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/data-is-better-together 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 276 --> 279
     line [277, 278, 278]
 ```
 
-2026-11-30 277 → 2026-12-29 278（+1）
+2026-12-01 277 → 2026-12-31 278（+1）
 
 
 ---

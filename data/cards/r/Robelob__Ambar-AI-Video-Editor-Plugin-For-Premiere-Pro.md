@@ -46,12 +46,12 @@ Ambar 是 Premiere Pro 的 UXP+CEP 混合插件，面向口播/vlog 剪辑流程
 ```mermaid
 xychart-beta
     title "Robelob/Ambar-AI-Video-Editor-Plugin-For-Premiere-Pro 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-19", "2026-12-31"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-12-01 21 → 2026-12-30 22（+1）
+2026-12-02 21 → 2026-12-31 22（+1）
 
 
 ---

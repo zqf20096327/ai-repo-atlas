@@ -1,6 +1,6 @@
 # linny006/skills-tracker
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 34 · Python · 推送 2026-11-02 · [GitHub](https://github.com/linny006/skills-tracker) · 个人维护 · 中文 README
 
 **实时追踪 GitHub 上新增 'skills' 仓库的自动化榜单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "linny006/skills-tracker 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-19", "2026-12-31"]
     y-axis "stars" 31 --> 35
     line [32, 33, 34, 34]
 ```
 
-2026-11-30 32 → 2026-12-29 34（+2）
+2026-12-01 32 → 2026-12-31 34（+2）
 
 
 ---

@@ -42,6 +42,18 @@
 > L99: OneClick Harness builds on the same clean **control-plane philosophy** popularized by **AWS Strands Agents** (a mod
 > L112: |**8. Model Layer, Router & FinOps**|Wraps official `openai`, `anthropic`, and `google-genai` SDKs at `max_retries
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lxb12123/oneclick-harness 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-30 5 → 2026-12-31 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6f596fa99a7e` · [字段定义](../../DATASET.md)*

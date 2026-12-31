@@ -1,6 +1,6 @@
 # designproart/awesome-ai-food-scanner
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · 推送 2026-09-14 · [GitHub](https://github.com/designproart/awesome-ai-food-scanner) · 个人维护
 
 **AI 食物拍照识别与热量分析工具的策展介绍页**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "designproart/awesome-ai-food-scanner 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-31 25（+0）
 
 
 ---

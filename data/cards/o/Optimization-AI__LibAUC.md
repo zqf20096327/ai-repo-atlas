@@ -1,6 +1,6 @@
 # Optimization-AI/LibAUC
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 325 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Optimization-AI/LibAUC) · [官网](https://libauc.org/) · 组织维护
 
 **面向 X-Risk 优化的深度学习损失与优化器库**
 
@@ -11,7 +11,7 @@ LibAUC 是基于 PyTorch 的深度学习库，围绕 X-Risk 优化提供统一�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ LibAUC 是基于 PyTorch 的深度学习库，围绕 X-Risk 优化提供统一�
 ```mermaid
 xychart-beta
     title "Optimization-AI/LibAUC 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-18", "2026-12-31"]
     y-axis "stars" 322 --> 326
     line [323, 324, 325, 325]
 ```
 
-2026-11-30 323 → 2026-12-29 325（+2）
+2026-12-01 323 → 2026-12-31 325（+2）
 
 
 ---

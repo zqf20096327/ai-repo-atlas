@@ -1,6 +1,6 @@
 # Steph-ux/web-design-enhancer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · 推送 2026-09-11 · [GitHub](https://github.com/Steph-ux/web-design-enhancer) · 个人维护
 
 **为 AI 编码 agent 强制执行网页设计质量门禁的编排器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Steph-ux/web-design-enhancer 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-18", "2026-12-31"]
     y-axis "stars" 13 --> 16
     line [15, 14, 15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

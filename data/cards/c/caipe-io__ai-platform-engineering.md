@@ -1,6 +1,6 @@
 # caipe-io/ai-platform-engineering
 
-⭐ 462 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/caipe-io/ai-platform-engineering) · [官网](https://caipe.io) · 组织维护
+⭐ 462 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/caipe-io/ai-platform-engineering) · [官网](https://caipe.io) · 组织维护
 
 **构建/治理/运营 AI agent 与工作流的开源平台**
 
@@ -45,12 +45,12 @@ CAIPE 是一个用于构建、部署与管理 AI agent 及工作流的平台：�
 ```mermaid
 xychart-beta
     title "caipe-io/ai-platform-engineering 星数(近 11 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-24", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-24", "2026-12-25", "2026-12-31"]
     y-axis "stars" 452 --> 463
     line [453, 454, 455, 456, 455, 458, 459, 460, 461, 462, 462]
 ```
 
-2026-12-01 453 → 2026-12-30 462（+9）
+2026-12-02 453 → 2026-12-31 462（+9）
 
 
 ---

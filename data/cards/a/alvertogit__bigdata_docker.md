@@ -1,6 +1,6 @@
 # alvertogit/bigdata_docker
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · Python · 推送 2026-12-20 · [GitHub](https://github.com/alvertogit/bigdata_docker) · 个人维护
 
 **给数据科学场景的 Spark/Hadoop 容器化集群模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alvertogit/bigdata_docker 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

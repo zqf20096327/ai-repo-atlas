@@ -1,6 +1,6 @@
 # ineedbots/t4_bot_warfare
 
-⭐ 58 · GSC · 推送 2026-12-13 · [GitHub](https://github.com/ineedbots/t4_bot_warfare) · [官网](https://www.moddb.com/mods/bot-warfare) · 个人维护
+⭐ 59 · GSC · 推送 2026-12-13 · [GitHub](https://github.com/ineedbots/t4_bot_warfare) · [官网](https://www.moddb.com/mods/bot-warfare) · 个人维护
 
 **给使命召唤5多人游戏添加可玩 AI 机器人的 GSC 模组**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ineedbots/t4_bot_warfare 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 56 --> 59
-    line [57, 58, 58]
+    x-axis ["2026-12-12", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 56 --> 60
+    line [57, 58, 59]
 ```
 
-2026-12-12 57 → 2026-12-30 58（+1）
+2026-12-12 57 → 2026-12-31 59（+2）
 
 
 ---

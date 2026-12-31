@@ -1,6 +1,6 @@
 # deepfates/imp
 
-⭐ 263 · Elixir · MIT · 推送 2026-12-07 · [GitHub](https://github.com/deepfates/imp) · [官网](https://hex.pm/packages/imp) · 个人维护
+⭐ 263 · Elixir · MIT · 推送 2026-12-30 · [GitHub](https://github.com/deepfates/imp) · [官网](https://hex.pm/packages/imp) · 个人维护
 
 **Elixir 版 DSPy 移植：声明式可优化的 LLM 程序框架**
 
@@ -47,12 +47,12 @@ Imp 将 DSPy 完整移植到 BEAM，供 Elixir 开发者构建语言模型程序
 ```mermaid
 xychart-beta
     title "deepfates/imp 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-19", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-19", "2026-12-31"]
     y-axis "stars" 260 --> 264
     line [261, 262, 263, 263]
 ```
 
-2026-12-01 261 → 2026-12-30 263（+2）
+2026-12-02 261 → 2026-12-31 263（+2）
 
 
 ---

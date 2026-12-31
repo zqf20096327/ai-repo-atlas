@@ -1,6 +1,6 @@
 # Breeze/temphire.angular
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 31 · TypeScript · 推送 2026-12-29 · [GitHub](https://github.com/Breeze/temphire.angular) · 组织维护
 
 **Angular+Breeze+.NET 业务应用参考实现，内置 MCP AI 助手 Quinn**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Breeze/temphire.angular 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

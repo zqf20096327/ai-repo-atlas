@@ -1,6 +1,6 @@
 # YigitEkin/CLIPAway
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 106 · Python · MIT · 推送 2026-03-19 · [GitHub](https://github.com/YigitEkin/CLIPAway) · [官网](https://yigitekin.github.io/CLIPAway/) · 个人维护
 
 **NeurIPS 2024 论文官方实现：扩散模型图像物体擦除**
 
@@ -11,7 +11,7 @@ CLIPAway 论文（NeurIPS 2024）的官方 PyTorch 实现：通过投影操纵 C
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ CLIPAway 论文（NeurIPS 2024）的官方 PyTorch 实现：通过投影操纵 C
 ```mermaid
 xychart-beta
     title "YigitEkin/CLIPAway 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 105 --> 107
     line [106, 106]
 ```
 
-2026-11-30 106 → 2026-12-29 106（+0）
+2026-12-01 106 → 2026-12-31 106（+0）
 
 
 ---

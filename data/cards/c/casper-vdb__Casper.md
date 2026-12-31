@@ -1,6 +1,6 @@
 # casper-vdb/Casper
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 19 · 推送 2026-12-27 · [GitHub](https://github.com/casper-vdb/Casper) · [官网](https://casper-frontend.pages.dev/) · 组织维护
 
 **面向 AI 与 RAG 应用的向量搜索数据库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "casper-vdb/Casper 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-30 18 → 2026-12-29 19（+1）
+2026-12-01 18 → 2026-12-31 19（+1）
 
 
 ---

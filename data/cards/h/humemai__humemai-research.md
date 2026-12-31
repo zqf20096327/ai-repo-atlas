@@ -1,6 +1,6 @@
 # humemai/humemai-research
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/humemai/humemai-research) · [官网](https://humemai.github.io/humemai-research/) · 组织维护
 
 **AI 类人记忆研究库：情景与语义记忆的图存储与推理**
 
@@ -11,7 +11,7 @@ HumemAI 的研究代码库，探索 AI 的人类式记忆机制：将对话与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ HumemAI 的研究代码库，探索 AI 的人类式记忆机制：将对话与�
 ```mermaid
 xychart-beta
     title "humemai/humemai-research 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

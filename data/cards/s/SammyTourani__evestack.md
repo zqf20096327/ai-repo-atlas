@@ -1,6 +1,6 @@
 # SammyTourani/evestack
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/SammyTourani/evestack) · [官网](https://evestack.vercel.app) · 个人维护
 
 **本地自托管的 AI agent 运行栈：会话、沙箱、审批与仪表盘**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SammyTourani/evestack 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

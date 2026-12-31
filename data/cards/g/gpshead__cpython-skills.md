@@ -1,6 +1,6 @@
 # gpshead/cpython-skills
 
-⭐ 21 · Shell · CC0-1.0 · 推送 2026-11-01 · [GitHub](https://github.com/gpshead/cpython-skills) · 个人维护
+⭐ 20 · Shell · CC0-1.0 · 推送 2026-11-01 · [GitHub](https://github.com/gpshead/cpython-skills) · 个人维护
 
 **为 CPython 仓库开发提供 Claude Code 技能插件市场**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gpshead/cpython-skills 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 19 --> 22
+    line [21, 20]
 ```
 
-2026-12-01 21 → 2026-12-30 21（+0）
+2026-12-02 21 → 2026-12-31 20（-1）
 
 
 ---

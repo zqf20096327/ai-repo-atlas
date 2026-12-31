@@ -1,6 +1,6 @@
 # Bin-Cao/awesome-xrd2crystal
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 27 · HTML · MIT · 推送 2026-07-14 · [GitHub](https://github.com/Bin-Cao/awesome-xrd2crystal) · [官网](https://bin-cao.github.io/awesome-xrd2crystal/) · 组织维护 · 中文 README
 
 **PXRD→晶体结构方向的论文/代码/数据集策展清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Bin-Cao/awesome-xrd2crystal 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 27（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # sdv-dev/SDGym
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 316 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/sdv-dev/SDGym) · 组织维护
 
 **合成数据生成方法基准评测框架，测性能/内存/质量**
 
@@ -11,7 +11,7 @@ DataCebo 维护的 Synthetic Data Vault 生态组成部分，用于对多种合�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ DataCebo 维护的 Synthetic Data Vault 生态组成部分，用于对多种合�
 ```mermaid
 xychart-beta
     title "sdv-dev/SDGym 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-13", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-13", "2026-12-24", "2026-12-31"]
     y-axis "stars" 312 --> 317
     line [313, 314, 315, 316, 316]
 ```
 
-2026-11-30 313 → 2026-12-29 316（+3）
+2026-12-01 313 → 2026-12-31 316（+3）
 
 
 ---

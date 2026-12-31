@@ -1,6 +1,6 @@
 # chuanqisun/iter
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/chuanqisun/iter) · [官网](https://chuanqisun.github.io/iter/) · 个人维护
 
 **面向提示词工程师的生成式 AI 聊天前端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chuanqisun/iter 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-24", "2026-12-31"]
     y-axis "stars" 15 --> 19
     line [17, 16, 18, 18]
 ```
 
-2026-11-30 17 → 2026-12-29 18（+1）
+2026-12-01 17 → 2026-12-31 18（+1）
 
 
 ---

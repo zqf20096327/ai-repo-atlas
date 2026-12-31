@@ -1,6 +1,6 @@
 # weeform/agent-harness
 
-⭐ 6 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/weeform/agent-harness) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/weeform/agent-harness) · 个人维护 · 中文 README
 
 **为四个编码 Agent 统一渲染规则、技能与命令的配置框架**
 
@@ -40,6 +40,18 @@
 > L7: **A cross-agent framework for context engineering, behavioral governance and workflow
 > L16: device values leak, and nothing is verifiable. This repository keeps **one source of truth** for
 > L18: `adapters/`, built, checked and deployed by `bin/harness` — and renders it for four agents:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "weeform/agent-harness 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-30 6 → 2026-12-31 8（+2）
 
 
 ---

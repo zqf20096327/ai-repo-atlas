@@ -1,6 +1,6 @@
 # RAMshades/AcousticsML
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 146 · Jupyter Notebook · 推送 2026-04-17 · [GitHub](https://github.com/RAMshades/AcousticsML) · 组织维护
 
 **声学机器学习教程仓库：覆盖信号处理到深度学习的示例 notebooks**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RAMshades/AcousticsML 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-24", "2026-12-31"]
     y-axis "stars" 143 --> 147
     line [144, 145, 146, 146]
 ```
 
-2026-11-30 144 → 2026-12-29 146（+2）
+2026-12-01 144 → 2026-12-31 146（+2）
 
 
 ---

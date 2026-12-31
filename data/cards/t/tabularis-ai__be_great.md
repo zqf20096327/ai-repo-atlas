@@ -1,6 +1,6 @@
 # tabularis-ai/be_great
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 377 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tabularis-ai/be_great) · 组织维护
 
 **用预训练语言模型生成合成表格数据的 Python 库**
 
@@ -11,7 +11,7 @@ GReaT 框架基于预训练 Transformer 语言模型生成合成表格数据，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ GReaT 框架基于预训练 Transformer 语言模型生成合成表格数据，�
 ```mermaid
 xychart-beta
     title "tabularis-ai/be_great 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 376 --> 378
     line [377, 377]
 ```
 
-2026-11-30 377 → 2026-12-29 377（+0）
+2026-12-01 377 → 2026-12-31 377（+0）
 
 
 ---

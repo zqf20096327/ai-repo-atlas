@@ -1,6 +1,6 @@
 # Evolutionary-Intelligence/EvolutionaryComputation-A-Modern-Perspective-ECAMP
 
-⭐ 64 · CC0-1.0 · 推送 2026-03-19 · [GitHub](https://github.com/Evolutionary-Intelligence/EvolutionaryComputation-A-Modern-Perspective-ECAMP) · 个人维护
+⭐ 65 · CC0-1.0 · 推送 2026-03-19 · [GitHub](https://github.com/Evolutionary-Intelligence/EvolutionaryComputation-A-Modern-Perspective-ECAMP) · 个人维护
 
 **免费在线教材《演化计算：现代视角》，面向学习与研究者**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Evolutionary-Intelligence/EvolutionaryComputation-A-Modern-Perspective-ECAMP 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
-    y-axis "stars" 62 --> 65
-    line [63, 64, 64]
+    x-axis ["2026-12-02", "2026-12-19", "2026-12-31"]
+    y-axis "stars" 62 --> 66
+    line [63, 64, 65]
 ```
 
-2026-12-01 63 → 2026-12-30 64（+1）
+2026-12-02 63 → 2026-12-31 65（+2）
 
 
 ---

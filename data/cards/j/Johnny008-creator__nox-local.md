@@ -45,13 +45,13 @@ Go 编写的终端 TUI 编码 agent，直接驱动 llama.cpp（Vulkan）运行�
 
 ```mermaid
 xychart-beta
-    title "Johnny008-creator/nox-local 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 5 --> 8
-    line [6, 7, 7]
+    title "Johnny008-creator/nox-local 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
 ```
 
-2026-12-01 6 → 2026-12-30 7（+1）
+2026-12-02 7 → 2026-12-31 7（+0）
 
 
 ---

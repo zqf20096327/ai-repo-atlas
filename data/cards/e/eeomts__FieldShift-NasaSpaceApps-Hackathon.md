@@ -1,6 +1,6 @@
 # eeomts/FieldShift-NasaSpaceApps-Hackathon
 
-⭐ 3 · Python · 推送 2026-11-16 · [GitHub](https://github.com/eeomts/FieldShift-NasaSpaceApps-Hackathon) · [官网](https://agroai.mateusmoreira.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向巴西与美国中小农户的轮作决策支持网站**
 

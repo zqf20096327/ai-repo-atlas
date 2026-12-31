@@ -1,6 +1,6 @@
 # Doriandarko/texts-to-transformer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 474 · Python · MIT · 推送 2026-07-08 · [GitHub](https://github.com/Doriandarko/texts-to-transformer) · 个人维护
 
 **在 Mac 上用 iMessage 记录从零训练个人风格小 Transformer**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Doriandarko/texts-to-transformer 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-13", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-13", "2026-12-15", "2026-12-31"]
     y-axis "stars" 473 --> 477
     line [475, 476, 475, 474, 474]
 ```
 
-2026-11-30 475 → 2026-12-29 474（-1）
+2026-12-01 475 → 2026-12-31 474（-1）
 
 
 ---

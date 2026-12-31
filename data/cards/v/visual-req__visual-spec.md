@@ -1,6 +1,6 @@
 # visual-req/visual-spec
 
-⭐ 52 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/visual-req/visual-spec) · 组织维护 · 中文 README
+⭐ 52 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/visual-req/visual-spec) · 组织维护 · 中文 README
 
 **把一句话需求转成可运行原型与可追溯规格的 AI 编辑器技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "visual-req/visual-spec 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-12-01 52 → 2026-12-30 52（+0）
+2026-12-02 52 → 2026-12-31 52（+0）
 
 
 ---

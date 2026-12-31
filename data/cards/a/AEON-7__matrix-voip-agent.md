@@ -1,6 +1,6 @@
 # AEON-7/matrix-voip-agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/AEON-7/matrix-voip-agent) · 个人维护
 
 **Matrix 用户可通过 WebRTC 语音/视频通话直接与 AI 对话**
 
@@ -11,7 +11,7 @@ Headless 的 Matrix VoIP 代理：自动接听并发起 Matrix WebRTC 语音与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Headless 的 Matrix VoIP 代理：自动接听并发起 Matrix WebRTC 语音与�
 ```mermaid
 xychart-beta
     title "AEON-7/matrix-voip-agent 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-14", "2026-12-31"]
     y-axis "stars" 19 --> 23
     line [20, 21, 22, 22]
 ```
 
-2026-11-30 20 → 2026-12-29 22（+2）
+2026-12-01 20 → 2026-12-31 22（+2）
 
 
 ---

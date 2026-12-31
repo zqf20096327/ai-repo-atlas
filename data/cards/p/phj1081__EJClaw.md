@@ -1,6 +1,6 @@
 # phj1081/EJClaw
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 45 · TypeScript · 推送 2026-07-25 · [GitHub](https://github.com/phj1081/EJClaw) · 个人维护
 
 **基于上游 NanoClaw 的 agent 栈 carry 补丁镜像与重建手册**
 
@@ -45,12 +45,12 @@ EJClaw v2 不再是独立应用，而是 EYEJOKER agent 栈在 upstream NanoClaw
 ```mermaid
 xychart-beta
     title "phj1081/EJClaw 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-30 45 → 2026-12-29 45（+0）
+2026-12-01 45 → 2026-12-31 45（+0）
 
 
 ---

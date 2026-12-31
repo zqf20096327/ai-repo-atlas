@@ -1,6 +1,6 @@
 # kazuyaseki/code-transformer-for-Figma
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 71 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/kazuyaseki/code-transformer-for-Figma) · 个人维护
 
 **Figma 插件：用 OpenAI API 从设计稿生成代码**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "kazuyaseki/code-transformer-for-Figma 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-11-30 71 → 2026-12-29 71（+0）
+2026-12-01 71 → 2026-12-31 71（+0）
 
 
 ---

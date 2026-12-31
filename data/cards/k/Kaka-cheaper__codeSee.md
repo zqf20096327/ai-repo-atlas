@@ -1,6 +1,6 @@
 # Kaka-cheaper/codeSee
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 64 · TypeScript · MIT · 推送 2026-07-17 · [GitHub](https://github.com/Kaka-cheaper/codeSee) · 个人维护 · 中文 README
 
 **AI 维护的项目功能语义流程图查看器：让 AI 写图，人看故事**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kaka-cheaper/codeSee 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-11-30 64 → 2026-12-29 64（+0）
+2026-12-01 64 → 2026-12-31 64（+0）
 
 
 ---

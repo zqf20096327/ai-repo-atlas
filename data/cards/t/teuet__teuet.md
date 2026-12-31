@@ -1,6 +1,6 @@
 # teuet/teuet
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/teuet/teuet) · 个人维护
+⭐ 3 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/teuet/teuet) · 个人维护
 
 **多编码代理编排器：给定目标自动规划、验证、合并并全程可视**
 
@@ -40,6 +40,18 @@
 > L5: `teuet` turns a fleet of coding agents — Claude, Codex, Grok, Agy, or any CLI agent — into one superagent: give it a
 > L11: - **Superagent:** Humans set OKRs and priorities, L3 supervisors break KRs into dossiers, stateless L2 coordinators
 > L118: Real adapters launch a vendor CLI (claude, codex, grok, agy) instead of the
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "teuet/teuet 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

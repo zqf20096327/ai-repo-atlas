@@ -1,6 +1,6 @@
 # wzdavid/ThinkWiki
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 40 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/wzdavid/ThinkWiki) · 个人维护 · 中文 README
 
 **面向 agent 的本地知识库技能：把文档笔记变成 Markdown wiki**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wzdavid/ThinkWiki 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-31"]
     y-axis "stars" 37 --> 41
     line [38, 39, 40, 40]
 ```
 
-2026-11-30 38 → 2026-12-29 40（+2）
+2026-12-01 38 → 2026-12-31 40（+2）
 
 
 ---

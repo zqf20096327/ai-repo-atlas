@@ -40,6 +40,18 @@
 > L3: Localnet is an inference engine for Apple Silicon Mac, It loads a model, runs it on the Mac's GPU through Metal and 
 > L31: `lnet run tigin` does the same. To serve it as an OpenAI-compatible API at `http://127.0.0.1:8080/v1`:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "antinet-ai/localnet 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-30 7 → 2026-12-31 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ee7b68518287` · [字段定义](../../DATASET.md)*

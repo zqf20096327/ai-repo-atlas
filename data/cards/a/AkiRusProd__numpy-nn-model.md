@@ -1,6 +1,6 @@
 # AkiRusProd/numpy-nn-model
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 81 · Python · 推送 2026-02-28 · [GitHub](https://github.com/AkiRusProd/numpy-nn-model) · 个人维护
 
 **基于 NumPy/CuPy 的 torch 风格神经网络框架，含磁带自动微分**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AkiRusProd/numpy-nn-model 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 81 --> 83
-    line [82, 82]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 80 --> 83
+    line [82, 81]
 ```
 
-2026-11-30 82 → 2026-12-29 82（+0）
+2026-12-01 82 → 2026-12-31 81（-1）
 
 
 ---

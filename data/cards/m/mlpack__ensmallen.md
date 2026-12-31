@@ -1,6 +1,6 @@
 # mlpack/ensmallen
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 818 · C++ · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/mlpack/ensmallen) · [官网](http://ensmallen.org) · 组织维护
 
 **给 C++ 开发者的头文件数值优化函数库**
 
@@ -11,7 +11,7 @@ ensmallen 是 header-only 的 C++ 非线性数值优化库，提供梯度下降�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ ensmallen 是 header-only 的 C++ 非线性数值优化库，提供梯度下降�
 ```mermaid
 xychart-beta
     title "mlpack/ensmallen 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-10", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-22", "2026-12-31"]
     y-axis "stars" 814 --> 819
     line [815, 816, 817, 818, 818]
 ```
 
-2026-11-30 815 → 2026-12-29 818（+3）
+2026-12-01 815 → 2026-12-31 818（+3）
 
 
 ---

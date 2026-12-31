@@ -1,6 +1,6 @@
 # 0937BOY/minimax-h3-8gb-benchmark
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · Python · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/0937BOY/minimax-h3-8gb-benchmark) · 个人维护 · 中文 README
 
 **8GB 显存跑 MiniMax-H3 视频生成的基准测试报告与工作流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0937BOY/minimax-h3-8gb-benchmark 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-31 11（+1）
 
 
 ---

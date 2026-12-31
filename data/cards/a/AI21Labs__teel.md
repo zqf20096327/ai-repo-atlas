@@ -1,6 +1,6 @@
 # AI21Labs/teel
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 19 · Python · 推送 2026-11-05 · [GitHub](https://github.com/AI21Labs/teel) · 组织维护
 
 **通过前瞻投机并行加速同步 Python 的字节码库**
 
@@ -46,12 +46,12 @@ AI21Labs 开发的 Python 执行优化库：通过影子字节码解释器复制
 ```mermaid
 xychart-beta
     title "AI21Labs/teel 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

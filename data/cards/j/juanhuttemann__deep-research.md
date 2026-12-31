@@ -1,6 +1,6 @@
 # juanhuttemann/deep-research
 
-⭐ 10 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/juanhuttemann/deep-research) · [官网](https://drsh.app) · 个人维护
+⭐ 11 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/juanhuttemann/deep-research) · [官网](https://drsh.app) · 个人维护
 
 **终端与浏览器中的深度研究 CLI：生成可核查的引用报告**
 
@@ -41,6 +41,18 @@
 > L3: drsh is a free, open-source deep research CLI for people who need answers they
 > L31: How a run works: the question is planned into sub-topics, which you can refine, each a thread of pages read in para
 > L138: The same configured model writes the analysis, checks claims against bounded
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "juanhuttemann/deep-research 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-30 10 → 2026-12-31 11（+1）
 
 
 ---

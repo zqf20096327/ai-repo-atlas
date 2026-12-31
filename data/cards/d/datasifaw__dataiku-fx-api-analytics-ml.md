@@ -1,6 +1,6 @@
 # datasifaw/dataiku-fx-api-analytics-ml
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · 推送 2026-10-25 · [GitHub](https://github.com/datasifaw/dataiku-fx-api-analytics-ml) · 个人维护
 
 **Dataiku 端到端汇率数据项目：摄取、分析、仪表盘与机器学习**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "datasifaw/dataiku-fx-api-analytics-ml 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

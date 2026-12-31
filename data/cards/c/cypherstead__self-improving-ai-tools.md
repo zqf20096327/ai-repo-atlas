@@ -41,6 +41,18 @@ Grove 是一个开源工作区，覆盖 scam 检测、信件解读、回复撰�
 > L15: - **Evolve.** Learns from corrections, with an exam before any new version goes live. Every version can be read and
 > L19: - **Your own key.** The Claude API key stays in the browser and is never written to the database.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cypherstead/self-improving-ai-tools 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 115 --> 117
+    line [116, 116]
+```
+
+2026-12-30 116 → 2026-12-31 116（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2656d08c52a9` · [字段定义](../../DATASET.md)*

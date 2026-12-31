@@ -1,6 +1,6 @@
 # upgini/upgini
 
-⭐ 362 · Python · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/upgini/upgini) · [官网](https://upgini.com) · 组织维护
+⭐ 363 · Python · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/upgini/upgini) · [官网](https://upgini.com) · 组织维护
 
 **为 ML 管线从外部数据源检索并生成相关特征的 Python 库**
 
@@ -47,12 +47,12 @@ Python 库形态的数据搜索与特征增强引擎：以标注训练集为输�
 ```mermaid
 xychart-beta
     title "upgini/upgini 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-30"]
-    y-axis "stars" 359 --> 363
-    line [360, 361, 362, 362]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-12", "2026-12-31"]
+    y-axis "stars" 359 --> 364
+    line [360, 361, 362, 363]
 ```
 
-2026-12-01 360 → 2026-12-30 362（+2）
+2026-12-02 360 → 2026-12-31 363（+3）
 
 
 ---

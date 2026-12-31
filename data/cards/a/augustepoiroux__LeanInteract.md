@@ -1,6 +1,6 @@
 # augustepoiroux/LeanInteract
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 140 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/augustepoiroux/LeanInteract) · [官网](https://augustepoiroux.github.io/LeanInteract/) · 组织维护
 
 **通过 Lean REPL 从 Python 交互执行 Lean 4 的接口库**
 
@@ -11,7 +11,7 @@ LeanInteract 是一个 Python 包，封装 Lean REPL，支持从 Python 执行 L
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ LeanInteract 是一个 Python 包，封装 Lean REPL，支持从 Python 执行 L
 ```mermaid
 xychart-beta
     title "augustepoiroux/LeanInteract 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 138 --> 141
     line [139, 140, 140]
 ```
 
-2026-11-30 139 → 2026-12-29 140（+1）
+2026-12-01 139 → 2026-12-31 140（+1）
 
 
 ---

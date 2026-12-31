@@ -1,6 +1,6 @@
 # claimed-framework/claimed
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 2,302 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/claimed-framework/claimed) · 组织维护
 
 **将脚本/笔记本编译为可部署 AI 组件的低代码工具链**
 
@@ -11,7 +11,7 @@ CLAIMED 框架的核心项目 C3：以 Jupyter notebook、Python 或 R 脚本为
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ CLAIMED 框架的核心项目 C3：以 Jupyter notebook、Python 或 R 脚本为
 ```mermaid
 xychart-beta
     title "claimed-framework/claimed 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 2301 --> 2303
     line [2302, 2302]
 ```
 
-2026-11-30 2,302 → 2026-12-29 2,302（+0）
+2026-12-01 2,302 → 2026-12-31 2,302（+0）
 
 
 ---

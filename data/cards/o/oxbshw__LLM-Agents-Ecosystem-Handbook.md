@@ -1,6 +1,6 @@
 # oxbshw/LLM-Agents-Ecosystem-Handbook
 
-⭐ 567 · Python · MIT · 推送 2026-06-30 · [GitHub](https://github.com/oxbshw/LLM-Agents-Ecosystem-Handbook) · 个人维护
+⭐ 568 · Python · MIT · 推送 2026-06-30 · [GitHub](https://github.com/oxbshw/LLM-Agents-Ecosystem-Handbook) · 个人维护
 
 **面向 LLM Agent 构建者的实战手册：教程、模板与策展清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "oxbshw/LLM-Agents-Ecosystem-Handbook 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-07", "2026-12-22", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 562 --> 568
-    line [564, 563, 564, 565, 566, 567]
+    title "oxbshw/LLM-Agents-Ecosystem-Handbook 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-07", "2026-12-22", "2026-12-25", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 562 --> 569
+    line [564, 563, 564, 565, 566, 567, 568]
 ```
 
-2026-12-01 564 → 2026-12-30 567（+3）
+2026-12-02 564 → 2026-12-31 568（+4）
 
 
 ---

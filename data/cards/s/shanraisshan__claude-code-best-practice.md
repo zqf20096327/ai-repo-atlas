@@ -1,10 +1,10 @@
 # shanraisshan/claude-code-best-practice
 
-⭐ 76,897 · HTML · MIT · 推送 2026-12-29 · [GitHub](https://github.com/shanraisshan/claude-code-best-practice) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
+⭐ 77,090 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/shanraisshan/claude-code-best-practice) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
 
-**Claude Code 最佳实践与工作流编目仓库，面向 agentic 编码用户**
+**面向 Claude Code 用户的最佳实践与工作流知识库**
 
-该仓库以清单形式整理 Claude Code 的使用资料：概念表（Subagents、Commands、Skills、Hooks、MCP、Memory、Sessions 等）给出对应的配置文件位置；提供 Command → Agent → Skill 编排工作流的实现与演示；汇总十余个开发工作流方法论（如 Matt Pocock Skills、Superpowers、BMAD-METHOD）及跨模型协作的三种机制（Plugin、MCP、Router）；另收录技能集合仓库、子代理集合仓库和 84 条来自 Boris Cherny 等人的使用技巧。以链接与表格为主，本身不含可安装软件。
+围绕 Claude Code 的用法知识仓库：整理 Subagents、Commands、Skills、Hooks、MCP、内存与上下文管理等概念的文件位置与配置方法，收录 Command→Agent→Skill 编排工作流示例，汇总十余个社区开发工作流方法论、跨模型协作机制（Plugin/MCP/Router）、技能与子代理集合清单，以及 84 条提示与技巧（含上下文窗口用量控制、计划模式等），并跟踪 Claude Code 新增功能。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -26,26 +26,25 @@
 
 ## 能力要点
 
-- 概念到配置位置的映射表（agents/commands/skills/hooks/MCP/memory）
-- Command → Agent → Skill 编排工作流及演示
+- Command→Agent→Skill 编排工作流及实现示例
+- 汇总社区开发工作流（Research→Plan→Execute→Review→Ship 模式）
 - 跨模型协作三机制：Plugin、MCP、Router
-- 84 条使用技巧按提示/规划/上下文等分类
+- 84 条分类技巧，覆盖提示、规划、上下文、会话管理等
 
 ## 适用场景
 
-- 查找 Claude Code 各功能的官方配置位置与用法
-- 为团队挑选一套 agentic 开发工作流方法论
-- 将 Claude Code 与 Codex、Gemini 等其他模型配合使用
-- 按类别查阅社区使用技巧
+- 为团队制定 Claude Code 使用规范时查阅参考
+- 查找适用于自己项目的社区工作流与技能集合
+- 学习控制上下文窗口、会话与子代理的实操技巧
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: # claude-code-best-practice
 > L20: ## 🧠 CONCEPTS
+> L180: ## 💡 TIPS AND TRICKS (84)
 > L102: All major workflows converge on the same architectural pattern: **Research → Plan → Execute → Review → Ship**
 
 ## 星数曲线
@@ -53,13 +52,13 @@
 ```mermaid
 xychart-beta
     title "shanraisshan/claude-code-best-practice 星数(近 27 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 68772 --> 77635
-    line [69510, 69557, 69607, 69634, 69657, 69677, 69708, 69735, 69790, 69817, 69834, 69846, 69865, 69910, 70559, 72257, 73310, 74010, 74338, 74806, 75133, 75400, 75645, 75858, 76087, 76370, 76897]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 68804 --> 77843
+    line [69557, 69607, 69634, 69657, 69677, 69708, 69735, 69790, 69817, 69834, 69846, 69865, 69910, 70559, 72257, 73310, 74010, 74338, 74806, 75133, 75400, 75645, 75858, 76087, 76370, 76897, 77090]
 ```
 
-2026-12-01 69,510 → 2026-12-30 76,897（+7,387）
+2026-12-02 69,557 → 2026-12-31 77,090（+7,533）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `dcdf89ee85c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a1a89a5b31e0` · [字段定义](../../DATASET.md)*

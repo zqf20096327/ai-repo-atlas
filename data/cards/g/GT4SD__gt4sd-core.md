@@ -1,6 +1,6 @@
 # GT4SD/gt4sd-core
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 379 · Jupyter Notebook · MIT · 推送 2026-09-10 · [GitHub](https://github.com/GT4SD/gt4sd-core) · [官网](https://gt4sd.github.io/gt4sd-core/) · 组织维护
 
 **科学发现生成式模型工具库：统一推理/训练/属性预测流程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GT4SD/gt4sd-core 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 378 --> 380
     line [379, 379]
 ```
 
-2026-11-30 379 → 2026-12-29 379（+0）
+2026-12-01 379 → 2026-12-31 379（+0）
 
 
 ---

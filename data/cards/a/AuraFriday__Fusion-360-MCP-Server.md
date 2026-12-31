@@ -46,13 +46,13 @@ Autodesk Fusion 插件，通过连接 Aura Friday MCP-Link 服务器将 Fusion �
 
 ```mermaid
 xychart-beta
-    title "AuraFriday/Fusion-360-MCP-Server 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-18", "2026-12-30"]
+    title "AuraFriday/Fusion-360-MCP-Server 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-18", "2026-12-30", "2026-12-31"]
     y-axis "stars" 129 --> 133
-    line [130, 131, 132, 131]
+    line [130, 131, 132, 131, 131]
 ```
 
-2026-12-01 130 → 2026-12-30 131（+1）
+2026-12-02 130 → 2026-12-31 131（+1）
 
 
 ---

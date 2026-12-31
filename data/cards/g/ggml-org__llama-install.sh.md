@@ -1,6 +1,6 @@
 # ggml-org/llama-install.sh
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 41 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ggml-org/llama-install.sh) · 组织维护
 
 **一键安装预编译 llama.cpp 二进制的跨平台安装脚本**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ggml-org/llama-install.sh 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-18", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-18", "2026-12-24", "2026-12-31"]
     y-axis "stars" 36 --> 42
     line [37, 38, 39, 41, 41]
 ```
 
-2026-11-30 37 → 2026-12-29 41（+4）
+2026-12-01 37 → 2026-12-31 41（+4）
 
 
 ---

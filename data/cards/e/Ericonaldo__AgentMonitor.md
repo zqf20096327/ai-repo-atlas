@@ -1,6 +1,6 @@
 # Ericonaldo/AgentMonitor
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 36 · TypeScript · 推送 2026-05-22 · [GitHub](https://github.com/Ericonaldo/AgentMonitor) · [官网](https://ericonaldo.github.io/AgentMonitor/) · 个人维护 · 中文 README
 
 **浏览器中运行与监控多个 Claude Code/Codex agent 的 Web 仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ericonaldo/AgentMonitor 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 35 --> 38
     line [37, 36, 36]
 ```
 
-2026-11-30 37 → 2026-12-29 36（-1）
+2026-12-01 37 → 2026-12-31 36（-1）
 
 
 ---

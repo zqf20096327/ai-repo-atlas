@@ -41,6 +41,18 @@
 > L63: Needs Linux, an sm_61 card (GTX 10xx / P102 / P40), PyTorch 2.1-2.14 with CUDA (2.15 drops Pascal), and `nvcc` +
 > L73: Workflow: Checkpoint -> (LoRAs) -> **Pascal's Layer** -> KSampler -> **Fast Decode** (TAESDXL), or the normal VAE D
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "stuckdrew/pascal-speedup 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f8775cc4fb5c` · [字段定义](../../DATASET.md)*

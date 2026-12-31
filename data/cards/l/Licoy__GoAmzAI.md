@@ -1,6 +1,6 @@
 # Licoy/GoAmzAI
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 487 · 推送 2026-07-14 · [GitHub](https://github.com/Licoy/GoAmzAI) · [官网](https://d.goamzai.com) · 组织维护 · 中文 README
 
 **私有化部署的多用户 AIGC 平台：AI 对话/绘画/视频/音乐/PPT**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Licoy/GoAmzAI 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 485 --> 488
     line [486, 487, 487]
 ```
 
-2026-11-30 486 → 2026-12-29 487（+1）
+2026-12-01 486 → 2026-12-31 487（+1）
 
 
 ---

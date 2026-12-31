@@ -1,6 +1,6 @@
 # 2233admin/qqcli-rs
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 15 · Rust · MIT · 推送 2026-10-22 · [GitHub](https://github.com/2233admin/qqcli-rs) · 个人维护 · 中文 README
 
 **为用户与 AI Agent 提供 QQ NT 聊天记录本地搜索、导出与备份的 CLI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "2233admin/qqcli-rs 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-30 13 → 2026-12-29 14（+1）
+2026-12-01 13 → 2026-12-31 15（+2）
 
 
 ---

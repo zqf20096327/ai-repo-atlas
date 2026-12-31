@@ -1,6 +1,6 @@
 # xiaobei930/cc-best
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 53 · JavaScript · MIT · 推送 2026-06-12 · [GitHub](https://github.com/xiaobei930/cc-best) · [官网](https://xiaobei930.github.io/cc-best/) · 个人维护 · 中文 README
 
 **Claude Code 插件：提供 PM→Lead→Dev→QA 角色化开发工作流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xiaobei930/cc-best 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-18", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-18", "2026-12-27", "2026-12-31"]
     y-axis "stars" 49 --> 54
     line [50, 51, 52, 53, 53]
 ```
 
-2026-11-30 50 → 2026-12-29 53（+3）
+2026-12-01 50 → 2026-12-31 53（+3）
 
 
 ---

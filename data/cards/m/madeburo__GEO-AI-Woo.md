@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "madeburo/GEO-AI-Woo 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 27 --> 30
-    line [29, 28, 28]
+    title "madeburo/GEO-AI-Woo 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
 ```
 
-2026-12-01 29 → 2026-12-30 28（-1）
+2026-12-02 28 → 2026-12-31 28（+0）
 
 
 ---

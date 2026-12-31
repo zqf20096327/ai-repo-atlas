@@ -1,6 +1,6 @@
 # mxyhi/token_proxy
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 96 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mxyhi/token_proxy) · 个人维护 · 中文 README
 
 **本地 AI API 网关：让任意 agent 共用你所有订阅与 API key**
 
@@ -11,7 +11,7 @@ TPX 是基于 yetone/magpie 的本地网关桌面应用（macOS/Windows/Linux �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ TPX 是基于 yetone/magpie 的本地网关桌面应用（macOS/Windows/Linux �
 ```mermaid
 xychart-beta
     title "mxyhi/token_proxy 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-23", "2026-12-31"]
     y-axis "stars" 93 --> 97
     line [94, 95, 96, 96]
 ```
 
-2026-11-30 94 → 2026-12-29 96（+2）
+2026-12-01 94 → 2026-12-31 96（+2）
 
 
 ---

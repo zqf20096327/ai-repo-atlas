@@ -1,6 +1,6 @@
 # huggingface/hf-discover
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 56 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/huggingface/hf-discover) · 组织维护
 
 **给用户与其 Agent 搜索发现 ARD 兼容资源目录的客户端与服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/hf-discover 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 49 --> 55
-    line [50, 51, 52, 54, 54]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 49 --> 57
+    line [50, 51, 52, 54, 56]
 ```
 
-2026-11-30 50 → 2026-12-29 54（+4）
+2026-12-01 50 → 2026-12-31 56（+6）
 
 
 ---

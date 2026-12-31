@@ -1,6 +1,6 @@
 # vinodbavage31/ITSM-dataset-ML
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Jupyter Notebook · 推送 2026-01-23 · [GitHub](https://github.com/vinodbavage31/ITSM-dataset-ML) · [官网](https://itsm-project-ui.vercel.app/) · 个人维护
 
 **面向 ITSM 运营的事故分类与预测 ML 流水线**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "vinodbavage31/ITSM-dataset-ML 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

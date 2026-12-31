@@ -1,6 +1,6 @@
 # huggingface/physics-intern
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 37 · Shell · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/physics-intern) · 组织维护
 
 **驱动 AI 编码代理执行理论物理研究的方法论包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/physics-intern 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-16", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 31 --> 37
-    line [32, 33, 35, 36, 36]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-16", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 31 --> 38
+    line [32, 33, 35, 36, 37]
 ```
 
-2026-11-30 32 → 2026-12-29 36（+4）
+2026-12-01 32 → 2026-12-31 37（+5）
 
 
 ---

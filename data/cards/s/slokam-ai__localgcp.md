@@ -1,6 +1,6 @@
 # slokam-ai/localgcp
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 100 · Go · MIT · 推送 2026-04-16 · [GitHub](https://github.com/slokam-ai/localgcp) · [官网](https://localgcp.com) · 组织维护
 
 **本地模拟 14 个 GCP 服务的 Go 单二进制模拟器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "slokam-ai/localgcp 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-13", "2026-12-31"]
     y-axis "stars" 97 --> 101
     line [98, 99, 100, 100]
 ```
 
-2026-11-30 98 → 2026-12-29 100（+2）
+2026-12-01 98 → 2026-12-31 100（+2）
 
 
 ---

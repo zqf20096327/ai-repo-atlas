@@ -1,6 +1,6 @@
 # flaw0-security/mythosharness
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · TypeScript · 推送 2026-05-25 · [GitHub](https://github.com/flaw0-security/mythosharness) · 个人维护
 
 **让任意强编码模型执行长期自主漏洞挖掘的自进化 harness**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "flaw0-security/mythosharness 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

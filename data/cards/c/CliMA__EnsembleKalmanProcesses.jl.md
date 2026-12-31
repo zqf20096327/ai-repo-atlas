@@ -1,6 +1,6 @@
 # CliMA/EnsembleKalmanProcesses.jl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 136 · Julia · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/CliMA/EnsembleKalmanProcesses.jl) · [官网](https://clima.github.io/EnsembleKalmanProcesses.jl/dev) · 组织维护
 
 **面向昂贵模型的免导数参数校准与不确定性量化 Julia 库**
 
@@ -11,7 +11,7 @@ EnsembleKalmanProcesses.jl (EKP) 用于求解逆问题：为计算机模型 G �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ EnsembleKalmanProcesses.jl (EKP) 用于求解逆问题：为计算机模型 G �
 ```mermaid
 xychart-beta
     title "CliMA/EnsembleKalmanProcesses.jl 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-24", "2026-12-31"]
     y-axis "stars" 131 --> 137
     line [132, 133, 134, 135, 136, 136]
 ```
 
-2026-11-30 132 → 2026-12-29 136（+4）
+2026-12-01 132 → 2026-12-31 136（+4）
 
 
 ---

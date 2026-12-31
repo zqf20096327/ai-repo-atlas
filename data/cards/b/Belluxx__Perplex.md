@@ -1,6 +1,6 @@
 # Belluxx/Perplex
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · Rust · 推送 2026-08-03 · [GitHub](https://github.com/Belluxx/Perplex) · 个人维护
 
 **离线查看 LLM 对文本的 logprobs 与困惑度的桌面工具**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Belluxx/Perplex 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "thearnavrustagi/marketmenow 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-15", "2026-12-30"]
-    y-axis "stars" 136 --> 140
-    line [137, 138, 139, 139]
+    title "thearnavrustagi/marketmenow 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-31"]
+    y-axis "stars" 137 --> 140
+    line [138, 139, 139]
 ```
 
-2026-12-01 137 → 2026-12-30 139（+2）
+2026-12-02 138 → 2026-12-31 139（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # KruxAI/ragbuilder
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,545 · Python · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/KruxAI/ragbuilder) · [官网](https://ragbuilder.pages.dev) · 组织维护
 
 **自动调优并生成生产级 RAG 管线的 Python 工具包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KruxAI/ragbuilder 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-29"]
-    y-axis "stars" 1540 --> 1545
-    line [1541, 1543, 1544, 1544]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-31"]
+    y-axis "stars" 1540 --> 1546
+    line [1541, 1543, 1544, 1545]
 ```
 
-2026-11-30 1,541 → 2026-12-29 1,544（+3）
+2026-12-01 1,541 → 2026-12-31 1,545（+4）
 
 
 ---

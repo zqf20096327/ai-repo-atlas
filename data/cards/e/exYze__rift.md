@@ -1,6 +1,6 @@
 # exYze/rift
 
-⭐ 14 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/exYze/rift) · 个人维护
+⭐ 14 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/exYze/rift) · 个人维护
 
 **面向本地模型的 Rust 终端编程 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "exYze/rift 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-25 14 → 2026-12-30 14（+0）
+2026-12-25 14 → 2026-12-31 14（+0）
 
 
 ---

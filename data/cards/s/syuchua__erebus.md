@@ -45,13 +45,13 @@ Erebus 是部署在 Cloudflare Workers 与 SQLite Durable Objects 上的自主�
 
 ```mermaid
 xychart-beta
-    title "syuchua/erebus 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-25", "2026-12-30"]
+    title "syuchua/erebus 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-12-23 3 → 2026-12-30 5（+2）
+2026-12-23 3 → 2026-12-31 5（+2）
 
 
 ---

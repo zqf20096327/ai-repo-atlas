@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "deancourse/agent-skill-lecture-builder 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "deancourse/agent-skill-lecture-builder 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 74 --> 77
-    line [75, 76]
+    line [75, 76, 76]
 ```
 
-2026-12-01 75 → 2026-12-30 76（+1）
+2026-12-02 75 → 2026-12-31 76（+1）
 
 
 ---

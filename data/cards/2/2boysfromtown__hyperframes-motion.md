@@ -1,6 +1,6 @@
 # 2boysfromtown/hyperframes-motion
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · HTML · MIT · 推送 2026-11-23 · [GitHub](https://github.com/2boysfromtown/hyperframes-motion) · [官网](https://2bft.in) · 个人维护
 
 **用 HTML+GSAP 做 AE 风格动效与 9:16 视频模板的资源库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "2boysfromtown/hyperframes-motion 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-11-23", "2026-12-14", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-23 10 → 2026-12-29 11（+1）
+2026-11-23 10 → 2026-12-31 11（+1）
 
 
 ---

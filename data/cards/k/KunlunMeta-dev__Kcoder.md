@@ -1,6 +1,6 @@
 # KunlunMeta-dev/Kcoder
 
-⭐ 32 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/KunlunMeta-dev/Kcoder) · [官网](https://github.com/KunlunMeta-dev/Kcoder/releases) · 组织维护 · 中文 README
+⭐ 32 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/KunlunMeta-dev/Kcoder) · [官网](https://github.com/KunlunMeta-dev/Kcoder/releases) · 组织维护 · 中文 README
 
 **面向开发者的 agentic 编码平台：CLI/TUI 与桌面端运行多步任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "KunlunMeta-dev/Kcoder 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-20", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-20", "2026-12-31"]
     y-axis "stars" 30 --> 33
     line [32, 31, 32, 32]
 ```
 
-2026-12-01 32 → 2026-12-30 32（+0）
+2026-12-02 32 → 2026-12-31 32（+0）
 
 
 ---

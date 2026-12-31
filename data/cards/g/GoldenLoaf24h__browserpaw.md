@@ -1,6 +1,6 @@
 # GoldenLoaf24h/browserpaw
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 46 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/GoldenLoaf24h/browserpaw) · [官网](https://chromewebstore.google.com/detail/browserpaw/kdghgnagnmhiajodpddfjelnfcdmdkac) · 个人维护 · 中文 README
 
 **把 AI agent 接入现有 Chrome/Edge 浏览器的本地桥接扩展与 CLI**
 
@@ -11,7 +11,7 @@ BrowserPaw 由浏览器扩展与本地 CLI 组成，通过 Native Messaging 把�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ BrowserPaw 由浏览器扩展与本地 CLI 组成，通过 Native Messaging 把�
 ```mermaid
 xychart-beta
     title "GoldenLoaf24h/browserpaw 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-20", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-20", "2026-12-21", "2026-12-31"]
     y-axis "stars" 42 --> 47
     line [43, 44, 45, 46, 46]
 ```
 
-2026-11-30 43 → 2026-12-29 46（+3）
+2026-12-01 43 → 2026-12-31 46（+3）
 
 
 ---

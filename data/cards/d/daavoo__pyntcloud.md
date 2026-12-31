@@ -1,6 +1,6 @@
 # daavoo/pyntcloud
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 1,508 · Python · MIT · 推送 2026-07-10 · [GitHub](https://github.com/daavoo/pyntcloud) · [官网](http://pyntcloud.readthedocs.io) · 个人维护
 
 **Python 3D 点云处理库：读取、处理、转换点云数据**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "daavoo/pyntcloud 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 1505 --> 1508
-    line [1507, 1506, 1507, 1507]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 1505 --> 1509
+    line [1507, 1506, 1507, 1508]
 ```
 
-2026-11-30 1,507 → 2026-12-29 1,507（+0）
+2026-12-01 1,507 → 2026-12-31 1,508（+1）
 
 
 ---

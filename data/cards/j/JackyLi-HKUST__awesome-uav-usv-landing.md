@@ -1,6 +1,6 @@
 # JackyLi-HKUST/awesome-uav-usv-landing
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · CC0-1.0 · 推送 2026-11-28 · [GitHub](https://github.com/JackyLi-HKUST/awesome-uav-usv-landing) · 组织维护
 
 **科研人员快速梳理 UAV 在 USV 动平台上着陆研究的论文清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JackyLi-HKUST/awesome-uav-usv-landing 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

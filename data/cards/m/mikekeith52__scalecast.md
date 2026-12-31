@@ -1,6 +1,6 @@
 # mikekeith52/scalecast
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 357 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mikekeith52/scalecast) · 个人维护
 
 **面向实践者的 Python 时间序列预测库，统一多库模型接口**
 
@@ -11,7 +11,7 @@ Scalecast 通过 Forecaster 与 MVForecaster 两个接口，将 scikit-learn、s
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Scalecast 通过 Forecaster 与 MVForecaster 两个接口，将 scikit-learn、s
 ```mermaid
 xychart-beta
     title "mikekeith52/scalecast 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-19", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-19", "2026-12-26", "2026-12-31"]
     y-axis "stars" 353 --> 358
     line [354, 355, 356, 357, 357]
 ```
 
-2026-11-30 354 → 2026-12-29 357（+3）
+2026-12-01 354 → 2026-12-31 357（+3）
 
 
 ---

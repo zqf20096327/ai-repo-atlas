@@ -1,6 +1,6 @@
 # markswendsen-code/mcp-instacart
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · TypeScript · 推送 2026-06-11 · [GitHub](https://github.com/markswendsen-code/mcp-instacart) · [官网](https://www.npmjs.com/package/@striderlabs/mcp-instacart) · 组织维护
 
 **让 AI agent 通过 MCP 在 Instacart 下单买菜的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "markswendsen-code/mcp-instacart 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-31 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # NEGIAO/NEGIAO.github.io
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · HTML · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/NEGIAO/NEGIAO.github.io) · [官网](http://www.negiao.cn/) · 个人维护 · 中文 README
 
 **个人主页与作品集：WebGIS 可视化、笔记系统与边缘 API**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NEGIAO/NEGIAO.github.io 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-24 10 → 2026-12-29 11（+1）
+2026-12-24 10 → 2026-12-31 12（+2）
 
 
 ---

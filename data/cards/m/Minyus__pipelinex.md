@@ -1,6 +1,6 @@
 # Minyus/pipelinex
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 229 · Python · NOASSERTION · 推送 2026-04-15 · [GitHub](https://github.com/Minyus/pipelinex) · [官网](https://pipelinex.readthedocs.io/) · 个人维护
 
 **构建 ML 实验流水线的 Python 包：Kedro 插件集 + YAML 配置扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Minyus/pipelinex 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 227 --> 230
     line [228, 229, 229]
 ```
 
-2026-11-30 228 → 2026-12-29 229（+1）
+2026-12-01 228 → 2026-12-31 229（+1）
 
 
 ---

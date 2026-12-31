@@ -1,6 +1,6 @@
 # meta-prompting/meta-prompting
 
-⭐ 335 · Python · MIT · 推送 2026-08-02 · [GitHub](https://github.com/meta-prompting/meta-prompting) · [官网](https://meta-prompting.github.io) · 组织维护
+⭐ 336 · Python · MIT · 推送 2026-08-02 · [GitHub](https://github.com/meta-prompting/meta-prompting) · [官网](https://meta-prompting.github.io) · 组织维护
 
 **论文官方实现：提供元提示（Meta Prompting）提示模板与在线演示**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "meta-prompting/meta-prompting 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-30"]
-    y-axis "stars" 332 --> 336
-    line [333, 334, 335]
+    title "meta-prompting/meta-prompting 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 332 --> 337
+    line [333, 334, 335, 336]
 ```
 
-2026-12-01 333 → 2026-12-30 335（+2）
+2026-12-02 333 → 2026-12-31 336（+3）
 
 
 ---

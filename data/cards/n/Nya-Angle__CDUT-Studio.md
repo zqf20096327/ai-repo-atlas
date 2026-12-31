@@ -1,6 +1,6 @@
 # Nya-Angle/CDUT-Studio
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/Nya-Angle/CDUT-Studio) · [官网](https://cdut-studio.work) · 组织维护 · 中文 README
 
 **面向高校师生的端侧本地优先 AI 智能体工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Nya-Angle/CDUT-Studio 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 15（+1）
 
 
 ---

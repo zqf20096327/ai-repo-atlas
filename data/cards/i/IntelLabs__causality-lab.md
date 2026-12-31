@@ -1,6 +1,6 @@
 # IntelLabs/causality-lab
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 256 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/IntelLabs/causality-lab) · 组织维护
 
 **Intel Labs 因果发现与因果推理算法研究代码库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IntelLabs/causality-lab 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 253 --> 257
     line [254, 256, 256]
 ```
 
-2026-11-30 254 → 2026-12-29 256（+2）
+2026-12-01 254 → 2026-12-31 256（+2）
 
 
 ---

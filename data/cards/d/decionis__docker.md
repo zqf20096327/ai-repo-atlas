@@ -1,6 +1,6 @@
 # decionis/docker
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 143 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/decionis/docker) · [官网](https://www.decionis.com) · 组织维护
 
 **给 AI agent 敏感操作加策略门控与人工审批的 Docker 集成层**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "decionis/docker 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-18", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-18", "2026-12-23", "2026-12-31"]
     y-axis "stars" 141 --> 145
-    line [143, 142, 143, 144, 144]
+    line [143, 142, 143, 144, 143]
 ```
 
-2026-11-30 143 → 2026-12-29 144（+1）
+2026-12-01 143 → 2026-12-31 143（+0）
 
 
 ---

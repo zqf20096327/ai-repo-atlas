@@ -1,6 +1,6 @@
 # hongwei1-c/RF-AIagent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 17 · Python · 推送 2026-08-31 · [GitHub](https://github.com/hongwei1-c/RF-AIagent) · 个人维护 · 中文 README
 
 **AI-Agent 驱动的射频设计系统，自动完成 HFSS 仿真闭环**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hongwei1-c/RF-AIagent 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-30 16 → 2026-12-29 17（+1）
+2026-12-01 16 → 2026-12-31 17（+1）
 
 
 ---

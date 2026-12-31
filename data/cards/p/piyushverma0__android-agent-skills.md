@@ -1,6 +1,6 @@
 # piyushverma0/android-agent-skills
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · MIT · 推送 2026-04-27 · [GitHub](https://github.com/piyushverma0/android-agent-skills) · [官网](https://android-agent-skills.vercel.app) · 个人维护
 
 **面向 AI agent 的 27 个 Android 开发技能包，规范生成行为**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "piyushverma0/android-agent-skills 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

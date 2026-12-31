@@ -1,6 +1,6 @@
 # airtasystems/DVAIA-Damn-Vulnerable-AI-Application
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 50 · Python · 推送 2026-07-21 · [GitHub](https://github.com/airtasystems/DVAIA-Damn-Vulnerable-AI-Application) · 组织维护
 
 **面向 LLM 红队训练的漏洞靶场 Web 应用**
 
@@ -46,12 +46,12 @@ DVWA 风格的 AI 安全训练平台：Flask Web 应用运行在 127.0.0.1:5000�
 ```mermaid
 xychart-beta
     title "airtasystems/DVAIA-Damn-Vulnerable-AI-Application 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-30 50 → 2026-12-29 50（+0）
+2026-12-01 50 → 2026-12-31 50（+0）
 
 
 ---

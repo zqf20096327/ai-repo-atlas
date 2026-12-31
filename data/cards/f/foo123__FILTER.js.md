@@ -1,6 +1,6 @@
 # foo123/FILTER.js
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 401 · JavaScript · 推送 2026-11-27 · [GitHub](https://github.com/foo123/FILTER.js) · [官网](https://foo123.github.io/examples/filter/) · 个人维护
 
 **浏览器/Node.js 纯 JS 图像视频处理与计算机视觉库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "foo123/FILTER.js 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 400 --> 403
     line [402, 401, 401]
 ```
 
-2026-11-30 402 → 2026-12-29 401（-1）
+2026-12-01 402 → 2026-12-31 401（-1）
 
 
 ---

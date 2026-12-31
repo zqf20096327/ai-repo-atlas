@@ -1,6 +1,6 @@
 # ziggy-data/Brazilian-Real-Estate-Intelligence
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 42 · Python · 推送 2026-04-19 · [GitHub](https://github.com/ziggy-data/Brazilian-Real-Estate-Intelligence) · 个人维护
 
 **巴西 Zap 房产网站爬取、ETL 与房价线性回归分析项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ziggy-data/Brazilian-Real-Estate-Intelligence 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 42（+0）
 
 
 ---

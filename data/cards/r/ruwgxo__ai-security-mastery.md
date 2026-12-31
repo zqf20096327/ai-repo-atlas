@@ -1,6 +1,6 @@
 # ruwgxo/ai-security-mastery
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ruwgxo/ai-security-mastery) · 个人维护
 
 **面向安全从业者的 90 天 AI 安全学习路径（18 章开源书）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ruwgxo/ai-security-mastery 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 15（+1）
 
 
 ---

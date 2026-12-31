@@ -1,6 +1,6 @@
 # andycungkrinx91/konoha
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 208 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/andycungkrinx91/konoha) · [官网](https://github.com/andycungkrinx91/konoha#readme) · 个人维护 · 中文 README
 
 **为 8 款 AI 编程客户端提供本地 MCP 工具编排与上下文节省**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "andycungkrinx91/konoha 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-21", "2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 178 --> 205
-    line [180, 181, 201, 203, 203]
+    x-axis ["2026-12-19", "2026-12-21", "2026-12-26", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 178 --> 210
+    line [180, 181, 201, 203, 208]
 ```
 
-2026-12-19 180 → 2026-12-29 203（+23）
+2026-12-19 180 → 2026-12-31 208（+28）
 
 
 ---

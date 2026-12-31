@@ -44,12 +44,12 @@ CloudCV 组织的 Google Summer of Code 项目创意集合：以 Jekyll + Bootst
 ```mermaid
 xychart-beta
     title "Cloud-CV/GSoC-Ideas 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 129 --> 131
     line [130, 130]
 ```
 
-2026-12-01 130 → 2026-12-30 130（+0）
+2026-12-02 130 → 2026-12-31 130（+0）
 
 
 ---

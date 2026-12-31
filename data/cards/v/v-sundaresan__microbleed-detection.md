@@ -1,6 +1,6 @@
 # v-sundaresan/microbleed-detection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · 推送 2026-03-19 · [GitHub](https://github.com/v-sundaresan/microbleed-detection) · 个人维护
 
 **基于知识蒸馏的脑微出血 MRI 自动检测工具**
 
@@ -45,12 +45,12 @@ PyTorch 实现的脑微出血（CMB）检测工具 MicrobleedNet，采用两阶�
 ```mermaid
 xychart-beta
     title "v-sundaresan/microbleed-detection 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

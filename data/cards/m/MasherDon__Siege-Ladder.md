@@ -1,6 +1,6 @@
 # MasherDon/Siege-Ladder
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · MIT-0 · 推送 2026-11-09 · [GitHub](https://github.com/MasherDon/Siege-Ladder) · 个人维护
 
 **让 DeepSeek-V4.1-Flash 在 16 GB 显卡 + NVMe 流式专家上本地运行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT-0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MasherDon/Siege-Ladder 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-16", "2026-12-31"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-30 13 → 2026-12-29 15（+2）
+2026-12-01 13 → 2026-12-31 15（+2）
 
 
 ---

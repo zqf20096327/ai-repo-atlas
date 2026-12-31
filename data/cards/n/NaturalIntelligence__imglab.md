@@ -1,6 +1,6 @@
 # NaturalIntelligence/imglab
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 1,021 · HTML · MIT · 推送 2026-08-18 · [GitHub](https://github.com/NaturalIntelligence/imglab) · [官网](https://solothought.com/imglab/) · 个人维护
 
 **浏览器端图像标注工具，产出 dlib/COCO 等训练数据格式**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NaturalIntelligence/imglab 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-16", "2026-12-31"]
     y-axis "stars" 1019 --> 1022
     line [1021, 1020, 1021, 1021]
 ```
 
-2026-11-30 1,021 → 2026-12-29 1,021（+0）
+2026-12-01 1,021 → 2026-12-31 1,021（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ArmaniGustafsson016225/coregold-usdt-vcc-frontier-model-forum-nvidia-spacexsi-usdt-trc20-guide
 
-⭐ 28 · 推送 2026-12-22 · [GitHub](https://github.com/ArmaniGustafsson016225/coregold-usdt-vcc-frontier-model-forum-nvidia-spacexsi-usdt-trc20-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 34 · 推送 2026-12-22 · [GitHub](https://github.com/ArmaniGustafsson016225/coregold-usdt-vcc-frontier-model-forum-nvidia-spacexsi-usdt-trc20-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **用 USDT(TRC20) 给 CoreGold 虚拟卡充值的新手步骤指南**
 
@@ -42,13 +42,13 @@ README 为一篇操作教程：以 NVIDIA 与 SpaceXSI 加入 Frontier Model For
 
 ```mermaid
 xychart-beta
-    title "ArmaniGustafsson016225/coregold-usdt-vcc-frontier-model-forum-nvidia-spacexsi-usdt-trc20-guide 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 15 --> 29
-    line [16, 17, 28]
+    title "ArmaniGustafsson016225/coregold-usdt-vcc-frontier-model-forum-nvidia-spacexsi-usdt-trc20-guide 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 15 --> 35
+    line [16, 17, 28, 34]
 ```
 
-2026-12-24 16 → 2026-12-30 28（+12）
+2026-12-24 16 → 2026-12-31 34（+18）
 
 
 ---

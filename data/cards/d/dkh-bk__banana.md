@@ -1,6 +1,6 @@
 # dkh-bk/banana
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/dkh-bk/banana) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dkh-bk/banana) · 个人维护
 
 **自托管的编码 agent 协作工作区，网页/手机管理会话**
 
@@ -39,6 +39,18 @@
 
 > L10:  A self-hosted workspace for coding agents, with Claude Code as the lead. Bring in other agents as backends or revi
 > L20: Your own Claude Code, with its settings, plugins, skills and MCP servers, driven through the Claude Agent SDK. Stre
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dkh-bk/banana 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
 
 
 ---

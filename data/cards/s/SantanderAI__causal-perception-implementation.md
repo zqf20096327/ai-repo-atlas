@@ -1,6 +1,6 @@
 # SantanderAI/causal-perception-implementation
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 42 · Python · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/SantanderAI/causal-perception-implementation) · [官网](https://github.com/SantanderAI) · 组织维护
 
 **因果推断研究代码：在德国信贷数据上比较竞争 SCM 模型**
 
@@ -11,7 +11,7 @@ Santander AI Lab 开源、José M. Álvarez 著作的机器学习研究代码，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Santander AI Lab 开源、José M. Álvarez 著作的机器学习研究代码，
 ```mermaid
 xychart-beta
     title "SantanderAI/causal-perception-implementation 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 42（+0）
 
 
 ---

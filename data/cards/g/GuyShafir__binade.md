@@ -1,6 +1,6 @@
 # GuyShafir/binade
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/GuyShafir/binade) · [官网](https://huggingface.co/Binade) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/GuyShafir/binade) · [官网](https://huggingface.co/Binade) · 个人维护
 
 **BF16 LLM 权重无损压缩与加载运行库，输出逐位一致**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GuyShafir/binade 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-01 10 → 2026-12-30 11（+1）
+2026-12-02 10 → 2026-12-31 11（+1）
 
 
 ---

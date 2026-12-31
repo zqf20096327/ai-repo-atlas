@@ -1,6 +1,6 @@
 # ege-erdogan/awesome-weight-space-learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 44 · 推送 2026-01-16 · [GitHub](https://github.com/ege-erdogan/awesome-weight-space-learning) · 个人维护
 
 **权重空间学习论文清单：面向ML研究者汇集领域文献**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ege-erdogan/awesome-weight-space-learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-30 44 → 2026-12-29 44（+0）
+2026-12-01 44 → 2026-12-31 44（+0）
 
 
 ---

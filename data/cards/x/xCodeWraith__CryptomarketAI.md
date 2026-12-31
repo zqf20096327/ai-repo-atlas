@@ -1,6 +1,6 @@
 # xCodeWraith/CryptomarketAI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · 推送 2026-11-19 · [GitHub](https://github.com/xCodeWraith/CryptomarketAI) · 个人维护
 
 **给交易者：Telegram 上的 GPT-4o 图表技术分析 Agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xCodeWraith/CryptomarketAI 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

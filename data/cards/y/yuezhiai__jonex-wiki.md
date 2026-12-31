@@ -1,6 +1,6 @@
 # yuezhiai/jonex-wiki
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/yuezhiai/jonex-wiki) · [官网](https://jonex.ai) · 组织维护 · 中文 README
 
 **企业知识库的 LLM-Wiki 编译与可溯源问答服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yuezhiai/jonex-wiki 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-19", "2026-11-28"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-10", "2026-11-15", "2026-11-19", "2026-12-31"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 5, 10]
 ```
 
-2026-11-10 3 → 2026-11-28 5（+2）
+2026-11-10 3 → 2026-12-31 10（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # Devinterview-io/k-means-clustering-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/k-means-clustering-interview-questions) · 组织维护
 
 **K-Means 聚类面试题集（50 题含答案）**
 
@@ -44,12 +44,12 @@ Devinterview.io 维护的机器学习/数据科学面试准备资料仓库，以
 ```mermaid
 xychart-beta
     title "Devinterview-io/k-means-clustering-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

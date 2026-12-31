@@ -1,6 +1,6 @@
 # Kivy-CN/ml-for-humans-zh
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 256 · CSS · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Kivy-CN/ml-for-humans-zh) · [官网](https://www.gitbook.com/book/wizardforcel/ml-for-humans/details) · 个人维护 · 中文 README
 
 **《写给人类的机器学习》中文翻译电子书**
 
@@ -11,7 +11,7 @@ Machine Learning for Humans 一书的中文翻译项目，由飞龙等译者完�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ Machine Learning for Humans 一书的中文翻译项目，由飞龙等译者完�
 ```mermaid
 xychart-beta
     title "Kivy-CN/ml-for-humans-zh 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-31"]
     y-axis "stars" 254 --> 257
     line [255, 256, 256]
 ```
 
-2026-12-23 255 → 2026-12-29 256（+1）
+2026-12-23 255 → 2026-12-31 256（+1）
 
 
 ---

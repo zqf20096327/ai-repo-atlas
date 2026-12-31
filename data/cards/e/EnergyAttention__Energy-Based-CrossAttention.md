@@ -1,6 +1,6 @@
 # EnergyAttention/Energy-Based-CrossAttention
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 51 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/EnergyAttention/Energy-Based-CrossAttention) · 组织维护
 
 **扩散模型文生图的能量交叉注意力论文官方实现**
 
@@ -11,7 +11,7 @@ NeurIPS 2023 论文 Energy-Based Cross Attention 的官方实现：在 UNet2DCon
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NeurIPS 2023 论文 Energy-Based Cross Attention 的官方实现：在 UNet2DCon
 ```mermaid
 xychart-beta
     title "EnergyAttention/Energy-Based-CrossAttention 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-03", "2026-12-31"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-12-03 51 → 2026-12-29 51（+0）
+2026-12-03 51 → 2026-12-31 51（+0）
 
 
 ---

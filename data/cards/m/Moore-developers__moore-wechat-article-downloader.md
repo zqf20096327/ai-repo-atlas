@@ -1,6 +1,6 @@
 # Moore-developers/moore-wechat-article-downloader
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 298 · Python · MIT · 推送 2026-08-01 · [GitHub](https://github.com/Moore-developers/moore-wechat-article-downloader) · 个人维护 · 中文 README
 
 **本地微信公众号文章同步与归档工具，供 Codex/Claude Code 做内容研究**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Moore-developers/moore-wechat-article-downloader 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 296 --> 298
-    line [297, 297]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 296 --> 299
+    line [297, 298]
 ```
 
-2026-11-30 297 → 2026-12-29 297（+0）
+2026-12-01 297 → 2026-12-31 298（+1）
 
 
 ---

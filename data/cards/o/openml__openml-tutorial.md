@@ -1,6 +1,6 @@
 # openml/openml-tutorial
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · HTML · 推送 2026-10-08 · [GitHub](https://github.com/openml/openml-tutorial) · [官网](https://openml.github.io/openml-tutorial/) · 组织维护
 
 **学习 OpenML 做可复现协作机器学习项目的教程**
 
@@ -44,12 +44,12 @@ OpenML 官方维护的教程仓库，介绍如何使用 OpenML 平台开展可�
 ```mermaid
 xychart-beta
     title "openml/openml-tutorial 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

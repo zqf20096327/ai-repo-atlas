@@ -1,6 +1,6 @@
 # HTMA2024/NeuralIrradianceCache_NIC
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · C# · 推送 2026-03-07 · [GitHub](https://github.com/HTMA2024/NeuralIrradianceCache_NIC) · 个人维护
 
 **为 Unity URP 提供基于神经网络缓存的实时全局光照**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HTMA2024/NeuralIrradianceCache_NIC 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-29 10（+0）
+2026-12-10 10 → 2026-12-31 10（+0）
 
 
 ---

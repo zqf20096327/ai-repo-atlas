@@ -1,6 +1,6 @@
 # RMeli/gnina-torch
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 83 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/RMeli/gnina-torch) · [官网](https://gnina-torch.rtfd.io) · 个人维护
 
 **GNINA 分子对接评分函数的 PyTorch 实现，供训练与推理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "RMeli/gnina-torch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 82 --> 84
     line [83, 83]
 ```
 
-2026-11-30 83 → 2026-12-29 83（+0）
+2026-12-01 83 → 2026-12-31 83（+0）
 
 
 ---

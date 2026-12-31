@@ -1,6 +1,6 @@
 # robmarkcole/coral-pi-rest-server
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 70 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/robmarkcole/coral-pi-rest-server) · [官网](https://coral.ai/products/accelerator) · 个人维护
 
 **树莓派上经 Coral 加速运行 tflite 模型并暴露 REST 检测接口**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "robmarkcole/coral-pi-rest-server 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-19", "2026-12-31"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-12-19 70 → 2026-12-29 70（+0）
+2026-12-19 70 → 2026-12-31 70（+0）
 
 
 ---

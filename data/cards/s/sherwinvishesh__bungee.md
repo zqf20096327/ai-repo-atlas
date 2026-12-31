@@ -1,6 +1,6 @@
 # sherwinvishesh/bungee
 
-⭐ 707 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/sherwinvishesh/bungee) · [官网](https://sherwinvishesh.github.io/bungee/) · 个人维护
+⭐ 857 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/sherwinvishesh/bungee) · [官网](https://sherwinvishesh.github.io/bungee/) · 个人维护
 
 **可回退的桌面 AI 智能体：说话即自动操作你的应用**
 
@@ -41,6 +41,18 @@
 > L9: Bungee is an open-source desktop agent for macOS and Linux. Hold a key and say what you want, or type it. It
 > L10: reads the window you are working in, then clicks and types in your apps while you watch. Every step is
 > L162: 2. **Ask.** The model replies with actions in a strict format, streamed, and Bungee runs each complete line in ord
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sherwinvishesh/bungee 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 692 --> 872
+    line [707, 857]
+```
+
+2026-12-30 707 → 2026-12-31 857（+150）
 
 
 ---

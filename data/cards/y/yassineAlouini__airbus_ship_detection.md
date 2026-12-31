@@ -1,6 +1,6 @@
 # yassineAlouini/airbus_ship_detection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · 推送 2026-10-04 · [GitHub](https://github.com/yassineAlouini/airbus_ship_detection) · 个人维护
 
 **Kaggle Airbus 船只检测竞赛的个人解决方案代码**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "yassineAlouini/airbus_ship_detection 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

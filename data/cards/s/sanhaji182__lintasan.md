@@ -1,6 +1,6 @@
 # sanhaji182/lintasan
 
-⭐ 13 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/sanhaji182/lintasan) · [官网](https://sanhaji182.github.io/lintasan/) · 个人维护
+⭐ 13 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sanhaji182/lintasan) · [官网](https://sanhaji182.github.io/lintasan/) · 个人维护
 
 **Go 编写的自托管 LLM 网关：单一 OpenAI 兼容端点接入多家 AI 提供商**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sanhaji182/lintasan 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-23", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-23", "2026-12-31"]
     y-axis "stars" 12 --> 19
     line [18, 13, 13]
 ```
 
-2026-12-01 18 → 2026-12-30 13（-5）
+2026-12-02 18 → 2026-12-31 13（-5）
 
 
 ---

@@ -1,6 +1,6 @@
 # overflowofedge/ComfyUI-Qwen-Watermark
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/overflowofedge/ComfyUI-Qwen-Watermark) · 个人维护 · 中文 README
 
 **本机 ComfyUI 去水印工作流：识别水印/马赛克/贴纸并局部修复**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "overflowofedge/ComfyUI-Qwen-Watermark 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-31"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-30 27 → 2026-12-29 28（+1）
+2026-12-01 27 → 2026-12-31 28（+1）
 
 
 ---

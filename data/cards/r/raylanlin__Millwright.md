@@ -1,6 +1,6 @@
 # raylanlin/Millwright
 
-⭐ 51 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/raylanlin/Millwright) · 个人维护 · 中文 README
+⭐ 52 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/raylanlin/Millwright) · 个人维护 · 中文 README
 
 **让 AI Agent 直接操作 SolidWorks 的开源桌面工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raylanlin/Millwright 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-17", "2026-12-19", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 43 --> 52
-    line [44, 45, 46, 47, 49, 50, 51, 51]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-17", "2026-12-19", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 43 --> 53
+    line [44, 45, 46, 47, 49, 50, 51, 52]
 ```
 
-2026-12-01 44 → 2026-12-30 51（+7）
+2026-12-02 44 → 2026-12-31 52（+8）
 
 
 ---

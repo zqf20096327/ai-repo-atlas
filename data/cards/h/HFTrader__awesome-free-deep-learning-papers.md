@@ -1,6 +1,6 @@
 # HFTrader/awesome-free-deep-learning-papers
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 358 · 推送 2026-03-03 · [GitHub](https://github.com/HFTrader/awesome-free-deep-learning-papers) · 个人维护
 
 **免费深度学习论文 PDF 清单，供研究者按主题查阅**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HFTrader/awesome-free-deep-learning-papers 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 357 --> 359
     line [358, 358]
 ```
 
-2026-11-30 358 → 2026-12-29 358（+0）
+2026-12-01 358 → 2026-12-31 358（+0）
 
 
 ---

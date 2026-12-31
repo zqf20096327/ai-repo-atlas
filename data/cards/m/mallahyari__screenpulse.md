@@ -1,6 +1,6 @@
 # mallahyari/screenpulse
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/mallahyari/screenpulse) · 个人维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/mallahyari/screenpulse) · 个人维护
 
 **把 Mac 屏幕与编码 agent 状态经 Telegram 推送到手机的工具**
 
@@ -41,6 +41,18 @@
 > L7: Keep an eye on long-running work from your phone. ScreenPulse captures your Mac's screen, a window or a
 > L12: You control it from a **local web dashboard**, a **two-way Telegram bot**, and an **agent-friendly CLI**
 > L87: - Optional: Claude Code or pi, for the agent features
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mallahyari/screenpulse 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-30 7 → 2026-12-31 8（+1）
 
 
 ---

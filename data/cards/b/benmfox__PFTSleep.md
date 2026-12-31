@@ -1,6 +1,6 @@
 # benmfox/PFTSleep
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-14 · [GitHub](https://github.com/benmfox/PFTSleep) · [官网](https://benmfox.github.io/PFTSleep/) · 个人维护
 
 **基于基础 Transformer 的整夜多导睡眠图睡眠分期分类 Python 包**
 
@@ -11,7 +11,7 @@ PFTSleep 提供预训练基础 Transformer 模型，对整夜多通道睡眠研�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ PFTSleep 提供预训练基础 Transformer 模型，对整夜多通道睡眠研�
 ```mermaid
 xychart-beta
     title "benmfox/PFTSleep 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

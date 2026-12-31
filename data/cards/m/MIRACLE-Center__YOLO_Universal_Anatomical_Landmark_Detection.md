@@ -1,6 +1,6 @@
 # MIRACLE-Center/YOLO_Universal_Anatomical_Landmark_Detection
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 100 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/MIRACLE-Center/YOLO_Universal_Anatomical_Landmark_Detection) · 组织维护 · 中文 README
 
 **医学影像解剖标志点检测的通用模型 PyTorch 实现**
 
@@ -11,7 +11,7 @@ MICCAI 2021 论文 You Only Learn Once 的官方 PyTorch 实现：在混合数�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ MICCAI 2021 论文 You Only Learn Once 的官方 PyTorch 实现：在混合数�
 ```mermaid
 xychart-beta
     title "MIRACLE-Center/YOLO_Universal_Anatomical_Landmark_Detection 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 99 --> 101
     line [100, 100]
 ```
 
-2026-11-30 100 → 2026-12-29 100（+0）
+2026-12-01 100 → 2026-12-31 100（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # MelihGulum/Comprehensive-Data-Science-AI-Project-Portfolio
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 353 · Jupyter Notebook · 推送 2026-12-28 · [GitHub](https://github.com/MelihGulum/Comprehensive-Data-Science-AI-Project-Portfolio) · 个人维护
 
 **个人数据科学与 AI 项目合集：ML/DL/数据工程/教程策展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MelihGulum/Comprehensive-Data-Science-AI-Project-Portfolio 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-22", "2026-12-31"]
     y-axis "stars" 348 --> 355
-    line [349, 350, 352, 353, 354, 352, 352]
+    line [349, 350, 352, 353, 354, 352, 353]
 ```
 
-2026-11-30 349 → 2026-12-29 352（+3）
+2026-12-01 349 → 2026-12-31 353（+4）
 
 
 ---

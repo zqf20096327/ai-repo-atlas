@@ -1,6 +1,6 @@
 # MoonshotAI/TCSExam
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 50 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/MoonshotAI/TCSExam) · [官网](https://moonshotai.github.io/TCSExam/) · 组织维护 · 中文 README
 
 **评测模型-代理系统在理论计算机科研任务上的基准**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MoonshotAI/TCSExam 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 48 --> 51
     line [49, 50, 50]
 ```
 
-2026-11-30 49 → 2026-12-29 50（+1）
+2026-12-01 49 → 2026-12-31 50（+1）
 
 
 ---

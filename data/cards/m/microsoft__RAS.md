@@ -1,6 +1,6 @@
 # microsoft/RAS
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 157 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/microsoft/RAS) · [官网](https://aka.ms/ras-dit) · 组织维护
 
 **扩散 Transformer 的区域自适应采样库：加速推理**
 
@@ -11,7 +11,7 @@ CVPR 2026 论文 Region-Adaptive Sampling 的开源实现。它不再对图像�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ CVPR 2026 论文 Region-Adaptive Sampling 的开源实现。它不再对图像�
 ```mermaid
 xychart-beta
     title "microsoft/RAS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 156 --> 158
     line [157, 157]
 ```
 
-2026-11-30 157 → 2026-12-29 157（+0）
+2026-12-01 157 → 2026-12-31 157（+0）
 
 
 ---

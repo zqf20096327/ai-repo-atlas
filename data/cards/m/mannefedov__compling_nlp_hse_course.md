@@ -1,6 +1,6 @@
 # mannefedov/compling_nlp_hse_course
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 191 · Jupyter Notebook · 推送 2026-12-17 · [GitHub](https://github.com/mannefedov/compling_nlp_hse_course) · 组织维护
 
 **HSE 计算语言学课程的教学材料合集（Jupyter 笔记本）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mannefedov/compling_nlp_hse_course 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 190 --> 192
     line [191, 191]
 ```
 
-2026-11-30 191 → 2026-12-29 191（+0）
+2026-12-01 191 → 2026-12-31 191（+0）
 
 
 ---

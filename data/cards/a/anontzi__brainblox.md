@@ -1,6 +1,6 @@
 # anontzi/brainblox
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/anontzi/brainblox) · [官网](https://brainblox.world) · 个人维护
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/anontzi/brainblox) · [官网](https://brainblox.world) · 个人维护
 
 **把 AI 模型逐字节存上 Solana 并可在浏览器/终端离线对话的游戏**
 
@@ -39,6 +39,18 @@ Brainblox 将 GGUF 模型切成 130,010 个片段上传至 Solana Edgenet，每�
 
 > L14: What if every block had a brain cell? In Brainblox it does: every block is one byte of a real AI, stored on Solana 
 > L25: world where one block is one byte. The chat model runs on your own computer.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anontzi/brainblox 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

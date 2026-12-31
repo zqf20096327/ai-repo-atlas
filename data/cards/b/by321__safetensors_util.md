@@ -1,6 +1,6 @@
 # by321/safetensors_util
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 102 · Python · 推送 2026-12-14 · [GitHub](https://github.com/by321/safetensors_util) · 个人维护
 
 **读取/校验/压缩 safetensors 模型文件元数据的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "by321/safetensors_util 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-31"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-12-16 102 → 2026-12-29 102（+0）
+2026-12-16 102 → 2026-12-31 102（+0）
 
 
 ---

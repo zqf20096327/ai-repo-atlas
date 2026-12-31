@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "erikcik/cad-print-lora 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-30"]
+    title "erikcik/cad-print-lora 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-30", "2026-12-31"]
     y-axis "stars" 4 --> 16
-    line [5, 15]
+    line [5, 15, 15]
 ```
 
-2026-12-20 5 → 2026-12-30 15（+10）
+2026-12-20 5 → 2026-12-31 15（+10）
 
 
 ---

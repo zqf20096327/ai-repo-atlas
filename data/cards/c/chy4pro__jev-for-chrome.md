@@ -1,6 +1,6 @@
 # chy4pro/jev-for-chrome
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 47 · TypeScript · MIT · 推送 2026-10-01 · [GitHub](https://github.com/chy4pro/jev-for-chrome) · 个人维护 · 中文 README
 
 **在当前 Chrome 标签页内由 Jev 决策模型自动操作网页的扩展**
 
@@ -11,7 +11,7 @@ Manifest V3 Chrome 扩展，把 browser-use/jev-ultrafast 移植到用户自己�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Manifest V3 Chrome 扩展，把 browser-use/jev-ultrafast 移植到用户自己�
 ```mermaid
 xychart-beta
     title "chy4pro/jev-for-chrome 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-11-30 46 → 2026-12-29 47（+1）
+2026-12-01 46 → 2026-12-31 47（+1）
 
 
 ---

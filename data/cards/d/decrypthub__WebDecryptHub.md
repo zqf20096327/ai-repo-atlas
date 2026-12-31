@@ -1,6 +1,6 @@
 # decrypthub/WebDecryptHub
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 29 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/decrypthub/WebDecryptHub) · [官网](https://decrypthub.com/) · 组织维护 · 中文 README
 
 **给 AI Agent 提供浏览器取证与 Web 逆向分析的 MCP/CLI 运行时**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "decrypthub/WebDecryptHub 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-12-28", "2026-12-31"]
+    y-axis "stars" 15 --> 30
+    line [16, 29]
 ```
 
-2026-12-28 16 → 2026-12-29 16（+0）
+2026-12-28 16 → 2026-12-31 29（+13）
 
 
 ---

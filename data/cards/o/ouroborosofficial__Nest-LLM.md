@@ -1,6 +1,6 @@
 # ouroborosofficial/Nest-LLM
 
-⭐ 11 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ouroborosofficial/Nest-LLM) · 组织维护
+⭐ 12 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ouroborosofficial/Nest-LLM) · 组织维护
 
 **面向 Blackwell 16 GB GPU 的本地 LLM 推理引擎与配比分支集**
 
@@ -40,6 +40,18 @@
 > L3:  Ouroboros's customized NVIDIA Blackwell (<code>sm_120</code>) local LLM inference engine &amp; hardware-matched 16 
 > L33: Every recipe branch shares the exact same unified **Nest-LLM** engine on `main` (requires NVIDIA Blackwell `sm_120`
 > L63: ./bin/basalt serve --config recipe/basalt_config.json
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ouroborosofficial/Nest-LLM 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
+```
+
+2026-12-30 11 → 2026-12-31 12（+1）
 
 
 ---

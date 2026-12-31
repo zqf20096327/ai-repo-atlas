@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "EdAn-EdAn/llm-council-orchestrator 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
+    title "EdAn-EdAn/llm-council-orchestrator 星数(近 4 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
     y-axis "stars" 10 --> 24
-    line [11, 22, 23]
+    line [11, 22, 23, 23]
 ```
 
-2026-12-26 11 → 2026-12-30 23（+12）
+2026-12-26 11 → 2026-12-31 23（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # nextpyp/cet_pick
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/nextpyp/cet_pick) · [官网](https://nextpyp.app/milopyp/) · 组织维护
 
 **冷冻电镜断层成像的蛋白颗粒定位挖掘框架**
 
@@ -11,7 +11,7 @@ MiLoPYP 是面向冷冻电子显微镜断层成像（cryo-ET）数据的对比�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ MiLoPYP 是面向冷冻电子显微镜断层成像（cryo-ET）数据的对比�
 ```mermaid
 xychart-beta
     title "nextpyp/cet_pick 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-12", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2026-12-29 10（+0）
+2026-12-12 10 → 2026-12-31 10（+0）
 
 
 ---

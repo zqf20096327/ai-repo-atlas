@@ -1,6 +1,6 @@
 # huggingface/AIFS-single-2.0-on-all-GPUs
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · Jupyter Notebook · 推送 2026-07-24 · [GitHub](https://github.com/huggingface/AIFS-single-2.0-on-all-GPUs) · 组织维护
 
 **让 AIFS 气象预报模型在任意 GPU/CPU 上本地运行的补丁与教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/AIFS-single-2.0-on-all-GPUs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 15（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # AOSSIE-Org/Social-Street-Smart
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 55 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/AOSSIE-Org/Social-Street-Smart) · [官网](https://chromewebstore.google.com/detail/social-street-smart/ddjcjpfkmcgpgpjhlmdenmionhbnpagm?hl=ml) · 组织维护
 
 **检测标题党/仇恨言论/假新闻的 Chrome 扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AOSSIE-Org/Social-Street-Smart 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
     y-axis "stars" 53 --> 56
     line [54, 55, 55]
 ```
 
-2026-11-30 54 → 2026-12-29 55（+1）
+2026-12-01 54 → 2026-12-31 55（+1）
 
 
 ---

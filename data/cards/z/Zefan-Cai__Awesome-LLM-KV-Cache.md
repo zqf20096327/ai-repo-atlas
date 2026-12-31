@@ -1,6 +1,6 @@
 # Zefan-Cai/Awesome-LLM-KV-Cache
 
-⭐ 483 · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Zefan-Cai/Awesome-LLM-KV-Cache) · 个人维护
+⭐ 484 · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Zefan-Cai/Awesome-LLM-KV-Cache) · 个人维护
 
 **LLM KV Cache 相关论文的分类汇编清单**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Zefan-Cai/Awesome-LLM-KV-Cache 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-20", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 476 --> 484
-    line [477, 478, 479, 482, 483]
+    title "Zefan-Cai/Awesome-LLM-KV-Cache 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-20", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 476 --> 485
+    line [477, 478, 479, 482, 483, 484]
 ```
 
-2026-12-01 477 → 2026-12-30 483（+6）
+2026-12-02 477 → 2026-12-31 484（+7）
 
 
 ---

@@ -40,6 +40,18 @@
 > L5: **LLMSurver** is an automatic structured literature review creation tool for filtering a paper corpus through a text
 > L23: *Note*: You require OpenAI-compatible endpoint(s) (i.e. either a public endpoint with auth secret, e.g. `OpenAI`, `
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dbvis-ukon/LLMSurver 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-30 19 → 2026-12-31 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `48a550035cd2` · [字段定义](../../DATASET.md)*

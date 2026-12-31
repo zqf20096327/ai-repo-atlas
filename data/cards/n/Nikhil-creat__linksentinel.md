@@ -1,6 +1,6 @@
 # Nikhil-creat/linksentinel
 
-⭐ 4 · HTML · 推送 2026-11-15 · [GitHub](https://github.com/Nikhil-creat/linksentinel) · [官网](https://linksentinel-frontend.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 驱动的短链接服务 + RAG 对话式分析系统**
 

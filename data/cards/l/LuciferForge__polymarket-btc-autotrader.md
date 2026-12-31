@@ -1,6 +1,6 @@
 # LuciferForge/polymarket-btc-autotrader
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Python · 推送 2026-03-14 · [GitHub](https://github.com/LuciferForge/polymarket-btc-autotrader) · [官网](https://protodex.io) · 个人维护
 
 **面向 Polymarket 的 BTC/SOL 15 分钟自动交易机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LuciferForge/polymarket-btc-autotrader 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

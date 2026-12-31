@@ -1,6 +1,6 @@
 # opendatalab/mineru-tutorials
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 37 · NOASSERTION · 推送 2026-05-11 · [GitHub](https://github.com/opendatalab/mineru-tutorials) · [官网](https://aicarrier.feishu.cn/wiki/Bv0GwrC26iCp5LkqBjHcM8mjnOe) · 组织维护 · 中文 README
 
 **MinerU 训练营课程资料仓库：文档解析教学与实战教程**
 
@@ -11,7 +11,7 @@ OpenDataLab 维护的 MinerU 训练营课程材料合集，内容覆盖 MinerU �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ OpenDataLab 维护的 MinerU 训练营课程材料合集，内容覆盖 MinerU �
 ```mermaid
 xychart-beta
     title "opendatalab/mineru-tutorials 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-11-30 36 → 2026-12-29 37（+1）
+2026-12-01 36 → 2026-12-31 37（+1）
 
 
 ---

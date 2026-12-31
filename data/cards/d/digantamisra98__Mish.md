@@ -1,6 +1,6 @@
 # digantamisra98/Mish
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 1,301 · Jupyter Notebook · MIT · 推送 2026-07-20 · [GitHub](https://github.com/digantamisra98/Mish) · [官网](https://www.bmva-archive.org.uk/bmvc/2020/assets/papers/0928.pdf) · 个人维护
 
 **自正则非单调神经网络激活函数，BMVC 2020 官方仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "digantamisra98/Mish 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-21", "2026-12-31"]
     y-axis "stars" 1298 --> 1302
     line [1299, 1300, 1301, 1301]
 ```
 
-2026-11-30 1,299 → 2026-12-29 1,301（+2）
+2026-12-01 1,299 → 2026-12-31 1,301（+2）
 
 
 ---

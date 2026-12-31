@@ -1,6 +1,6 @@
 # salespeak-ai/buyer-eval-skill
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 72 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/salespeak-ai/buyer-eval-skill) · 组织维护
 
 **给采购者用的 Claude Code 技能：调查 B2B 供应商声明并评分**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "salespeak-ai/buyer-eval-skill 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 70 --> 73
     line [71, 72, 72]
 ```
 
-2026-11-30 71 → 2026-12-29 72（+1）
+2026-12-01 71 → 2026-12-31 72（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ManiraM-1/spacejump
 
-⭐ 42 · Kotlin · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ManiraM-1/spacejump) · [官网](https://github.com/ManiraM-1/spacejump/releases/latest) · 个人维护
+⭐ 43 · Kotlin · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ManiraM-1/spacejump) · [官网](https://github.com/ManiraM-1/spacejump/releases/latest) · 个人维护
 
 **语音操控 Android 手机的开源 GUI 代理应用**
 
@@ -45,13 +45,13 @@ SpaceJump 是一个 Android 应用：用户说一句话，它读取屏幕并代�
 
 ```mermaid
 xychart-beta
-    title "ManiraM-1/spacejump 星数(近 8 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 17 --> 44
-    line [19, 25, 32, 34, 36, 37, 39, 42]
+    title "ManiraM-1/spacejump 星数(近 9 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 17 --> 45
+    line [19, 25, 32, 34, 36, 37, 39, 42, 43]
 ```
 
-2026-12-21 19 → 2026-12-30 42（+23）
+2026-12-21 19 → 2026-12-31 43（+24）
 
 
 ---

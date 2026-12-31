@@ -1,6 +1,6 @@
 # sunkencity999/blasphemer
 
-⭐ 47 · Python · AGPL-3.0 · 推送 2026-07-22 · [GitHub](https://github.com/sunkencity999/blasphemer) · 个人维护
+⭐ 48 · Python · AGPL-3.0 · 推送 2026-07-22 · [GitHub](https://github.com/sunkencity999/blasphemer) · 个人维护
 
 **macOS 优化版 LLM 去审查工具：abliteration+LoRA+断点续跑**
 
@@ -45,13 +45,13 @@ Heretic 的增强分支，面向 macOS（Apple Silicon）用户：通过方向�
 
 ```mermaid
 xychart-beta
-    title "sunkencity999/blasphemer 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-15", "2026-12-20", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 40 --> 48
-    line [41, 42, 45, 44, 45, 46, 47, 47]
+    title "sunkencity999/blasphemer 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-13", "2026-12-15", "2026-12-20", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 41 --> 49
+    line [42, 45, 44, 45, 46, 47, 48]
 ```
 
-2026-12-01 41 → 2026-12-30 47（+6）
+2026-12-02 42 → 2026-12-31 48（+6）
 
 
 ---

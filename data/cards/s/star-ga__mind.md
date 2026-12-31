@@ -1,6 +1,6 @@
 # star-ga/mind
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/star-ga/mind) · [官网](https://mindlang.dev) · 个人维护
 
 **面向智能系统的确定性张量编程语言与编译器工具链**
 
@@ -11,7 +11,7 @@ MIND 是一种编程语言加编译器工具链：提供声明式张量代数、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ MIND 是一种编程语言加编译器工具链：提供声明式张量代数、
 ```mermaid
 xychart-beta
     title "star-ga/mind 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-20 10 → 2026-12-29 10（+0）
+2026-12-20 10 → 2026-12-31 10（+0）
 
 
 ---

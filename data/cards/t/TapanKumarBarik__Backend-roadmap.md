@@ -1,6 +1,6 @@
 # TapanKumarBarik/Backend-roadmap
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · JavaScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/TapanKumarBarik/Backend-roadmap) · [官网](https://backendroadmap.com) · 个人维护
 
 **面向工程师的后端/系统设计/GenAI 免费课程站**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TapanKumarBarik/Backend-roadmap 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-10", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-10 10 → 2026-12-29 11（+1）
+2026-12-10 10 → 2026-12-31 12（+2）
 
 
 ---

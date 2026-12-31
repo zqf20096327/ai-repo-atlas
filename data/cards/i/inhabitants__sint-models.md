@@ -1,6 +1,6 @@
 # inhabitants/sint-models
 
-⭐ 9 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/inhabitants/sint-models) · [官网](https://huggingface.co/Sapiensinteticos) · 组织维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/inhabitants/sint-models) · [官网](https://huggingface.co/Sapiensinteticos) · 组织维护
 
 **面向 ComfyUI 用户的开源 LoRA/模型目录，一键下载安装**
 
@@ -45,13 +45,13 @@ Sint.fyi 的模型目录仓库：收录运行于 Krea 2、MiniMax H3、Z-Image T
 
 ```mermaid
 xychart-beta
-    title "inhabitants/sint-models 星数(近 4 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 4 --> 10
-    line [5, 6, 7, 9]
+    title "inhabitants/sint-models 星数(近 5 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 11
+    line [5, 6, 7, 9, 10]
 ```
 
-2026-12-25 5 → 2026-12-30 9（+4）
+2026-12-25 5 → 2026-12-31 10（+5）
 
 
 ---

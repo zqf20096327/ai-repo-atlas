@@ -1,6 +1,6 @@
 # AnnaVi11arrea1/job_seeker
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 81 · JavaScript · 推送 2026-07-12 · [GitHub](https://github.com/AnnaVi11arrea1/job_seeker) · 个人维护
 
 **本地 AI 帮求职者跟踪与按简历匹配排序职位的 Chrome 扩展**
 
@@ -45,12 +45,12 @@ Chrome 浏览器扩展（Manifest V3），用于求职过程管理：手动添�
 ```mermaid
 xychart-beta
     title "AnnaVi11arrea1/job_seeker 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 79 --> 81
-    line [80, 80]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 79 --> 82
+    line [80, 81]
 ```
 
-2026-11-30 80 → 2026-12-29 80（+0）
+2026-12-01 80 → 2026-12-31 81（+1）
 
 
 ---

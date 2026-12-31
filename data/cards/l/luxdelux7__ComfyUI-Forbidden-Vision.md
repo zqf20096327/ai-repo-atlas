@@ -1,6 +1,6 @@
 # luxdelux7/ComfyUI-Forbidden-Vision
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 108 · Python · AGPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/luxdelux7/ComfyUI-Forbidden-Vision) · [官网](https://ko-fi.com/luxdelux) · 个人维护
 
 **ComfyUI 人脸检测/分割/修复自定义节点套件**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点集，含 Fixer（人脸检测、修复与上下文感知
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ComfyUI 自定义节点集，含 Fixer（人脸检测、修复与上下文感知
 ```mermaid
 xychart-beta
     title "luxdelux7/ComfyUI-Forbidden-Vision 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
-    y-axis "stars" 105 --> 108
-    line [106, 107, 107]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
+    y-axis "stars" 105 --> 109
+    line [106, 107, 108]
 ```
 
-2026-11-30 106 → 2026-12-29 107（+1）
+2026-12-01 106 → 2026-12-31 108（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # uzyn/aimx
 
-⭐ 38 · Rust · MIT · 推送 2026-11-04 · [GitHub](https://github.com/uzyn/aimx) · [官网](https://aimx.email) · 个人维护
+⭐ 37 · Rust · MIT · 推送 2026-11-04 · [GitHub](https://github.com/uzyn/aimx) · [官网](https://aimx.email) · 个人维护
 
 **给 AI agent 用的自托管 SMTP 邮件服务器与 MCP stdio 服务**
 
@@ -45,13 +45,13 @@ AIMX 是单一二进制的 Linux 自托管邮件服务器（SMTP），同时内�
 
 ```mermaid
 xychart-beta
-    title "uzyn/aimx 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-30"]
-    y-axis "stars" 35 --> 39
-    line [36, 37, 38, 38]
+    title "uzyn/aimx 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 36 --> 39
+    line [37, 38, 37]
 ```
 
-2026-12-01 36 → 2026-12-30 38（+2）
+2026-12-02 37 → 2026-12-31 37（+0）
 
 
 ---

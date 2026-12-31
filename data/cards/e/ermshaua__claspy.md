@@ -1,6 +1,6 @@
 # ermshaua/claspy
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 150 · Jupyter Notebook · BSD-3-Clause · 推送 2026-03-19 · [GitHub](https://github.com/ermshaua/claspy) · 组织维护
 
 **时间序列分割 Python 库：无参数变点检测与状态识别**
 
@@ -11,7 +11,7 @@ ClaSP 算法的官方 Python 实现，提供时间序列分割能力：BinaryCla
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ ClaSP 算法的官方 Python 实现，提供时间序列分割能力：BinaryCla
 ```mermaid
 xychart-beta
     title "ermshaua/claspy 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-20", "2026-12-31"]
     y-axis "stars" 147 --> 151
     line [148, 149, 150, 150]
 ```
 
-2026-11-30 148 → 2026-12-29 150（+2）
+2026-12-01 148 → 2026-12-31 150（+2）
 
 
 ---

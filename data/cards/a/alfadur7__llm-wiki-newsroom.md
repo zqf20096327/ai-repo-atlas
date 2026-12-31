@@ -1,6 +1,6 @@
 # alfadur7/llm-wiki-newsroom
 
-⭐ 180 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/alfadur7/llm-wiki-newsroom) · [官网](https://alfadur7.github.io/llm-wiki-newsroom/) · 个人维护
+⭐ 180 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/alfadur7/llm-wiki-newsroom) · [官网](https://alfadur7.github.io/llm-wiki-newsroom/) · 个人维护
 
 **多智能体新闻编辑部框架：把文档转成自维护的交叉链接 Markdown wiki**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alfadur7/llm-wiki-newsroom 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-31"]
     y-axis "stars" 176 --> 181
     line [177, 178, 179, 180, 180]
 ```
 
-2026-12-01 177 → 2026-12-30 180（+3）
+2026-12-02 177 → 2026-12-31 180（+3）
 
 
 ---

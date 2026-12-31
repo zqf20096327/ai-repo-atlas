@@ -1,6 +1,6 @@
 # yhanottv/vinuscli
 
-⭐ 22 · NOASSERTION · 推送 2026-07-16 · [GitHub](https://github.com/yhanottv/vinuscli) · [官网](https://vinuscli.dev) · 个人维护
+⭐ 23 · NOASSERTION · 推送 2026-07-16 · [GitHub](https://github.com/yhanottv/vinuscli) · [官网](https://vinuscli.dev) · 个人维护
 
 **终端 AI 编程 agent：读写文件、跑命令、自动迭代**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yhanottv/vinuscli 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-12-01 22 → 2026-12-30 22（+0）
+2026-12-02 22 → 2026-12-31 23（+1）
 
 
 ---

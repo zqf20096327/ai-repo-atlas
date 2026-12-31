@@ -1,6 +1,6 @@
 # azukds/tubular
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 109 · Python · BSD-3-Clause · 推送 2026-12-29 · [GitHub](https://github.com/azukds/tubular) · [官网](https://tubular.readthedocs.io/en/latest/index.html) · 组织维护
 
 **面向 pandas/polars 数据框的表格数据 ML 预处理库**
 
@@ -11,7 +11,7 @@ tubular 是一个 Python 包，为表格数据的机器学习流程提供预处�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ tubular 是一个 Python 包，为表格数据的机器学习流程提供预处�
 ```mermaid
 xychart-beta
     title "azukds/tubular 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-13", "2026-12-31"]
     y-axis "stars" 108 --> 111
     line [109, 110, 109, 109]
 ```
 
-2026-11-30 109 → 2026-12-29 109（+0）
+2026-12-01 109 → 2026-12-31 109（+0）
 
 
 ---

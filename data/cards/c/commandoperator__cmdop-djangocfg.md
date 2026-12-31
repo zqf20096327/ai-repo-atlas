@@ -1,6 +1,6 @@
 # commandoperator/cmdop-djangocfg
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/commandoperator/cmdop-djangocfg) · [官网](https://djangocfg.cmdop.ai) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/commandoperator/cmdop-djangocfg) · [官网](https://djangocfg.cmdop.ai) · 组织维护
 
 **一条命令启动 SaaS 开发栈的 Django 配置框架**
 
@@ -47,12 +47,12 @@ Django CFG 是可复用的 Python 库，提供类型化 Pydantic 配置、内置
 ```mermaid
 xychart-beta
     title "commandoperator/cmdop-djangocfg 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-02 23 → 2026-12-30 23（+0）
+2026-12-02 23 → 2026-12-31 23（+0）
 
 
 ---

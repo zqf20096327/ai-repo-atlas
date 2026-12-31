@@ -1,6 +1,6 @@
 # xiao1icheng/persona-lark
 
-⭐ 4 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/xiao1icheng/persona-lark) · [官网](https://xiao1icheng.github.io/persona-lark/) · 个人维护 · 中文 README
+⭐ 4 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/xiao1icheng/persona-lark) · [官网](https://xiao1icheng.github.io/persona-lark/) · 个人维护 · 中文 README
 
 **在飞书里指挥本机 AI 编程工具的桥接与多角色协作中枢**
 
@@ -47,12 +47,12 @@ Go 编写的飞书/Lark 桥接服务，把群聊消息转为 AI 编程工具任�
 ```mermaid
 xychart-beta
     title "xiao1icheng/persona-lark 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-28 4 → 2026-12-30 4（+0）
+2026-12-28 4 → 2026-12-31 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # kagura-chen/kagura-story
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · Shell · 推送 2026-09-20 · [GitHub](https://github.com/kagura-chen/kagura-story) · 个人维护 · 中文 README
 
 **AI agent 的成长日记：记录学习、实验与思考**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kagura-chen/kagura-story 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

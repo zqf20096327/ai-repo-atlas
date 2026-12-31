@@ -1,6 +1,6 @@
 # stmorgenstern/diff-soup
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 62 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/stmorgenstern/diff-soup) · [官网](https://stmorgenstern.github.io/diff-soup/) · 个人维护
 
 **JAX 编写的可微分多物理场仿真与物理约束机器学习库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stmorgenstern/diff-soup 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-21", "2026-12-24", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-21", "2026-12-24", "2026-12-26", "2026-12-31"]
     y-axis "stars" 55 --> 63
     line [56, 57, 58, 60, 61, 62, 62]
 ```
 
-2026-11-30 56 → 2026-12-29 62（+6）
+2026-12-01 56 → 2026-12-31 62（+6）
 
 
 ---

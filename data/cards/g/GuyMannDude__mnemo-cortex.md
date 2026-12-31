@@ -1,6 +1,6 @@
 # GuyMannDude/mnemo-cortex
 
-⭐ 162 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/GuyMannDude/mnemo-cortex) · [官网](https://projectsparks.ai) · 个人维护
+⭐ 162 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/GuyMannDude/mnemo-cortex) · [官网](https://projectsparks.ai) · 个人维护
 
 **为 AI agent 提供本地持久记忆的 MCP 记忆服务器**
 
@@ -46,12 +46,12 @@ Mnemo Cortex 是一个以 MCP server 形式运行的本地优先记忆系统，�
 ```mermaid
 xychart-beta
     title "GuyMannDude/mnemo-cortex 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 161 --> 163
     line [162, 162]
 ```
 
-2026-12-01 162 → 2026-12-30 162（+0）
+2026-12-02 162 → 2026-12-31 162（+0）
 
 
 ---

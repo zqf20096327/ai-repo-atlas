@@ -1,6 +1,6 @@
 # yashmahajan10/llm-differential-privacy-gateway
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-08-02 · [GitHub](https://github.com/yashmahajan10/llm-differential-privacy-gateway) · 个人维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-08-02 · [GitHub](https://github.com/yashmahajan10/llm-differential-privacy-gateway) · 个人维护
 
 **差分隐私网关：让不可信 LLM agent 安全查询敏感数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yashmahajan10/llm-differential-privacy-gateway 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 30 --> 33
+    line [31, 32]
 ```
 
-2026-12-01 31 → 2026-12-30 31（+0）
+2026-12-02 31 → 2026-12-31 32（+1）
 
 
 ---

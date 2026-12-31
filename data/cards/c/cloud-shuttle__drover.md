@@ -1,6 +1,6 @@
 # cloud-shuttle/drover
 
-⭐ 56 · Go · MIT · 推送 2026-11-21 · [GitHub](https://github.com/cloud-shuttle/drover) · 组织维护
+⭐ 56 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/cloud-shuttle/drover) · 组织维护
 
 **面向开发者的多 AI 编码 Agent 并行任务编排器**
 
@@ -45,12 +45,12 @@ Drover 是基于 Go 的持久化工作流编排器，将项目任务拆解为依
 ```mermaid
 xychart-beta
     title "cloud-shuttle/drover 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
     y-axis "stars" 54 --> 57
     line [55, 56, 56]
 ```
 
-2026-12-01 55 → 2026-12-30 56（+1）
+2026-12-02 55 → 2026-12-31 56（+1）
 
 
 ---

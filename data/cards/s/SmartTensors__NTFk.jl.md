@@ -1,6 +1,6 @@
 # SmartTensors/NTFk.jl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Julia · GPL-3.0 · 推送 2026-09-15 · [GitHub](https://github.com/SmartTensors/NTFk.jl) · [官网](https://smarttensors.github.io) · 组织维护
 
 **科研用户的张量分解与秩估计 Julia 机器学习库**
 
@@ -11,7 +11,7 @@ NTFk.jl 是 Julia 包，结合非负张量分解、稀疏与物理约束、重�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ NTFk.jl 是 Julia 包，结合非负张量分解、稀疏与物理约束、重�
 ```mermaid
 xychart-beta
     title "SmartTensors/NTFk.jl 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

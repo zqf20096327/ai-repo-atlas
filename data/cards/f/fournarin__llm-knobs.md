@@ -1,6 +1,6 @@
 # fournarin/llm-knobs
 
-⭐ 3 · HTML · MIT · 推送 2026-12-28 · [GitHub](https://github.com/fournarin/llm-knobs) · [官网](https://fournarin.github.io/llm-knobs/) · 个人维护 · 中文 README
+⭐ 4 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/fournarin/llm-knobs) · [官网](https://fournarin.github.io/llm-knobs/) · 个人维护 · 中文 README
 
 **浏览器里交互式学 LLM 推理原理的教学站**
 
@@ -40,6 +40,18 @@
 > L3: Interactive lessons on how LLMs actually run. Turn a knob, watch the real numbers move.
 > L13: Each lesson is one page: a short explanation, a bench you can play with, and the interview questions the topic tend
 > L54: Plain HTML, CSS and JavaScript. No install, no build step, no network requests, no tracking. It works offline. The 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fournarin/llm-knobs 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Qengineering/RPi-image
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 138 · BSD-3-Clause · 推送 2026-07-23 · [GitHub](https://github.com/Qengineering/RPi-image) · [官网](https://qengineering.eu/deep-learning-examples-on-raspberry-32-64-os.html) · 个人维护
 
 **预装深度学习框架与示例的树莓派 4 64 位系统镜像**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Qengineering/RPi-image 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 136 --> 139
     line [137, 138, 138]
 ```
 
-2026-11-30 137 → 2026-12-29 138（+1）
+2026-12-01 137 → 2026-12-31 138（+1）
 
 
 ---

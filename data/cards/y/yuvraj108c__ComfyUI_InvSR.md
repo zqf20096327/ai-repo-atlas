@@ -1,6 +1,6 @@
 # yuvraj108c/ComfyUI_InvSR
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 264 · Python · NOASSERTION · 推送 2026-06-05 · [GitHub](https://github.com/yuvraj108c/ComfyUI_InvSR) · 个人维护
 
 **ComfyUI 图像超分节点：封装 InvSR 扩散反演超分模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yuvraj108c/ComfyUI_InvSR 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 263 --> 265
     line [264, 264]
 ```
 
-2026-11-30 264 → 2026-12-29 264（+0）
+2026-12-01 264 → 2026-12-31 264（+0）
 
 
 ---

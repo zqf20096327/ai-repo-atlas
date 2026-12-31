@@ -1,6 +1,6 @@
 # Soul-XuYang/PgoAgent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-04-24 · [GitHub](https://github.com/Soul-XuYang/PgoAgent) · 个人维护 · 中文 README
 
 **面向开发者的多智能体系统：长短期记忆+MCP+Agentic RAG**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Soul-XuYang/PgoAgent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

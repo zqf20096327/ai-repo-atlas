@@ -1,6 +1,6 @@
 # aws-samples/rag-with-amazon-opensearch-and-sagemaker
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 31 · Python · MIT-0 · 推送 2026-03-26 · [GitHub](https://github.com/aws-samples/rag-with-amazon-opensearch-and-sagemaker) · 组织维护
 
 **基于 SageMaker 与 OpenSearch 的 RAG 问答应用示例**
 
@@ -11,7 +11,7 @@ AWS 官方示例项目：以 Amazon OpenSearch Service 作向量知识库存储 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT-0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ AWS 官方示例项目：以 Amazon OpenSearch Service 作向量知识库存储 
 ```mermaid
 xychart-beta
     title "aws-samples/rag-with-amazon-opensearch-and-sagemaker 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

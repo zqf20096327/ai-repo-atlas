@@ -1,10 +1,10 @@
 # clusterzx/paperless-ai
 
-⭐ 6,353 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/clusterzx/paperless-ai) · [官网](https://clusterzx.github.io/paperless-ai/) · 个人维护
+⭐ 6,352 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/clusterzx/paperless-ai) · [官网](https://clusterzx.github.io/paperless-ai/) · 个人维护
 
-**为 Paperless-ngx 文档库自动补全元数据并支持对话问答的 AI 工具**
+**为 Paperless-ngx 或独立档案库自动补全文档元数据并支持全库问答**
 
-文档管理系统工具，分析文档并自动填写标题、标签、往来方、文档类型、日期和自定义字段；支持通过自然语言询问整个档案库并给出带来源引用的回答。可作为 Paperless-ngx 2.x/3.x 的扩展运行，也可用内置档案库独立运行。OCR 部分使用本地 PaddleOCR（CPU 或 NVIDIA GPU）处理扫描件；提供 MCP 服务器供 Claude 等 agent 调用文档操作。通过 Docker Compose 部署，Web 界面在 3000 端口，README 提示需在本地网络或认证代理后运行。
+Paperless-AI 分析文档，自动填写标题、标签、往来方、文档类型、日期与自定义字段，并支持以自然语言对整个档案提问、答案附带来源引用。可扩展 Paperless-ngx（2.x/3.x），也可脱离其独立运行内置档案库（支持上传、文件夹监视、邮件、WebDAV 等入口）。OCR 用本地 PaddleOCR（CPU 或 NVIDIA GPU），AI 提供方包括 OpenAI、Claude、Ollama、Azure 及 OpenAI 兼容 API；另提供 MCP server 供 Claude 等 agent 调用。部署以 docker compose 为主，README 提示勿将实例直接暴露到公网。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 自动为文档填写标题、标签、往来方、类型、日期等元数据
-- 自然语言问答档案库，答案附来源引用，支持混合关键词与向量搜索
-- 本地 PaddleOCR（CPU/NVIDIA GPU）读取扫描件并生成可搜索 PDF
-- 提供 MCP 服务器接口供外部 agent 搜索、读取、修改文档
+- 自动处理新文档的标题、标签、类型、日期与自定义字段元数据
+- 混合关键词与向量检索的全库问答，答案带来源引用
+- 本地 PaddleOCR（CPU/NVIDIA GPU）读取扫描件，可生成可搜索 PDF
+- 内置 MCP server，供 Claude、Hermes、OpenCode 等 agent 检索与操作文档
 
 ## 适用场景
 
-- 自动整理 Paperless-ngx 中新文档的元数据分类
-- 用自然语言查询个人/家庭文档档案（合同、账单、保险）
-- 扫描件本地 OCR 转为可搜索 PDF
-- 让外部 AI agent 通过 MCP 操作文档库
+- 自动为扫描文档补全标题、标签与元数据，减少手工整理
+- 用自然语言查询如'最近一次电费金额是多少'并查看出处
+- 在完全本地（Ollama）环境下处理含敏感信息的档案
+- 将损坏的扫描件通过本地 OCR 修复为可搜索 PDF
 
 ## 场景标签
 
-`OCR` `文档问答` `文档解析` · 领域:知识与检索
+`OCR` `文档解析` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L8: **Paperless-AI** analyzes your documents and fills in title, tags, correspondent, document type, date and custom fie
 > L13: AI providers: OpenAI, Anthropic (Claude), **Ollama (fully local)**, Azure OpenAI and every OpenAI-compatible API (D
-> L24: - **Built-in archive** – run without Paperless-ngx: upload, watch folders, e-mail, WebDAV, phone; PDFs, images, tex
+> L23: - **OCR** – reads scans and photos locally with PaddleOCR (CPU or NVIDIA GPU) before the analysis; optionally lays 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "clusterzx/paperless-ai 星数(近 27 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 6165 --> 6370
-    line [6182, 6189, 6195, 6205, 6209, 6211, 6213, 6220, 6234, 6244, 6249, 6257, 6265, 6272, 6276, 6283, 6285, 6291, 6295, 6302, 6306, 6313, 6320, 6322, 6328, 6343, 6353]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 6173 --> 6369
+    line [6189, 6195, 6205, 6209, 6211, 6213, 6220, 6234, 6244, 6249, 6257, 6265, 6272, 6276, 6283, 6285, 6291, 6295, 6302, 6306, 6313, 6320, 6322, 6328, 6343, 6353, 6352]
 ```
 
-2026-12-01 6,182 → 2026-12-30 6,353（+171）
+2026-12-02 6,189 → 2026-12-31 6,352（+163）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `437eacc0002a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f3bc6e6b20b2` · [字段定义](../../DATASET.md)*

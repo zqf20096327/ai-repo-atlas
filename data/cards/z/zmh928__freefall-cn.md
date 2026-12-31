@@ -42,6 +42,18 @@
 > L17: Freefall 是一个开源桌面助手：你用语音或文字描述目标，它读取屏幕画面，由 AI 规划操作，再通过鼠标和键盘执行。它既可以独立使用，也能通过命令行和 MCP 接入 Codex、Claude Code、Cursor 等 AI 
 > L31: |**模型不绑定一家**|支持 OpenAI、Anthropic、Google Gemini、OpenRouter，以及本地或自托管模型；还可添加兼容常见协议的中转服务。|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zmh928/freefall-cn 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `05d64706994c` · [字段定义](../../DATASET.md)*

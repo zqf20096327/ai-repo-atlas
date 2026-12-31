@@ -1,6 +1,6 @@
 # ScalaConsultants/Aspect-Based-Sentiment-Analysis
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 586 · Python · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/ScalaConsultants/Aspect-Based-Sentiment-Analysis) · 组织维护
 
 **基于 Transformer 的方面级情感分析 Python 包，附带预测解释**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ScalaConsultants/Aspect-Based-Sentiment-Analysis 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
-    y-axis "stars" 583 --> 586
-    line [584, 585, 585]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
+    y-axis "stars" 583 --> 587
+    line [584, 585, 586]
 ```
 
-2026-11-30 584 → 2026-12-29 585（+1）
+2026-12-01 584 → 2026-12-31 586（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # madebypan/deep-clean-ai-skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 21 · JavaScript · MIT · 推送 2026-08-09 · [GitHub](https://github.com/madebypan/deep-clean-ai-skill) · 个人维护 · 中文 README
 
 **macOS 存储审计 Codex 技能：只读扫描并生成交互报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "madebypan/deep-clean-ai-skill 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
     y-axis "stars" 20 --> 23
     line [22, 21, 21]
 ```
 
-2026-11-30 22 → 2026-12-29 21（-1）
+2026-12-01 22 → 2026-12-31 21（-1）
 
 
 ---

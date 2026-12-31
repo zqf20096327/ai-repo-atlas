@@ -1,6 +1,6 @@
 # madderscientist/WebAI2API
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 38 · TypeScript · 推送 2026-10-31 · [GitHub](https://github.com/madderscientist/WebAI2API) · 个人维护 · 中文 README
 
 **将 DeepSeek 网页版封装为 OpenAI 兼容 API 的个人自用工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "madderscientist/WebAI2API 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-30 38 → 2026-12-29 38（+0）
+2026-12-01 38 → 2026-12-31 38（+0）
 
 
 ---

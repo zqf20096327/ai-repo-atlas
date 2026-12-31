@@ -1,6 +1,6 @@
 # edgeandnode/ampersend-sdk
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/edgeandnode/ampersend-sdk) · 组织维护
 
 **面向开发者的 x402 支付多语言 SDK：为 AI 应用加支付能力**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "edgeandnode/ampersend-sdk 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

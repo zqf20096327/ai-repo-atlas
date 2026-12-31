@@ -1,6 +1,6 @@
 # oliverhees/paibot
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/oliverhees/paibot) · [官网](https://paibot.de) · 组织维护
+⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/oliverhees/paibot) · [官网](https://paibot.de) · 组织维护
 
 **自托管的个人 AI 团队：多 bot 分工协作并自主操作电脑**
 
@@ -47,12 +47,12 @@ PaiBot 是自托管的开源个人 AI 团队平台（Apache 2.0），由 HR Code
 ```mermaid
 xychart-beta
     title "oliverhees/paibot 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-31"]
     y-axis "stars" 21 --> 25
     line [22, 23, 24, 24]
 ```
 
-2026-12-01 22 → 2026-12-30 24（+2）
+2026-12-02 22 → 2026-12-31 24（+2）
 
 
 ---

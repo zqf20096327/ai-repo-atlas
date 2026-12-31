@@ -1,6 +1,6 @@
 # bcmi/DreamCom-Image-Composition
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 23 · Python · 推送 2026-11-10 · [GitHub](https://github.com/bcmi/DreamCom-Image-Composition) · 组织维护
 
 **研究基线：微调文本引导修复模型实现主体插入合成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bcmi/DreamCom-Image-Composition 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

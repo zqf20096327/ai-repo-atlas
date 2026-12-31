@@ -43,6 +43,18 @@ Naftiko Fleet 是面向企业自动化自动化的 agentic capability 平台，�
 > L11:  - Crafter is an **extension for VS Code** compatible IDEs to edit Ikanos specs and lint them with Polychro,
 > L13:  - Skipper is a **Kubernetes integration** to deploy and operate a fleet of capabilities.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "naftiko/fleet-capability-platform 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-30 14 → 2026-12-31 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3b2bf9caab29` · [字段定义](../../DATASET.md)*

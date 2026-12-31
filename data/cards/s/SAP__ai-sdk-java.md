@@ -1,6 +1,6 @@
 # SAP/ai-sdk-java
 
-⭐ 45 · Java · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/SAP/ai-sdk-java) · 组织维护
+⭐ 45 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/SAP/ai-sdk-java) · 组织维护
 
 **面向 Java 应用接入 SAP AI Core 的官方 SDK**
 
@@ -45,12 +45,12 @@ SAP 官方的 Java SDK，用于将 SAP AI Core、Generative AI Hub 与 Orchestra
 ```mermaid
 xychart-beta
     title "SAP/ai-sdk-java 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-12-01 45 → 2026-12-30 45（+0）
+2026-12-02 45 → 2026-12-31 45（+0）
 
 
 ---

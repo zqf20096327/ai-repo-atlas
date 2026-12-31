@@ -1,6 +1,6 @@
 # bedovyy/chibi-client
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · Vue · MIT · 推送 2026-03-02 · [GitHub](https://github.com/bedovyy/chibi-client) · [官网](https://bedovyy.github.io/chibi-client) · 个人维护
 
 **Vue3 编写的 txt2img 前端客户端，连接 ComfyUI 与 SD WebUI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bedovyy/chibi-client 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

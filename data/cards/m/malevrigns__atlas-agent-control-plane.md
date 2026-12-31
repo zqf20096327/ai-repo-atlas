@@ -1,6 +1,6 @@
 # malevrigns/atlas-agent-control-plane
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 93 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/malevrigns/atlas-agent-control-plane) · [官网](https://github.com/malevrigns/atlas-agent-control-plane/blob/main/README.md) · 个人维护 · 中文 README
 
 **可审计 AI agent 控制平面：证据记忆、工具门禁与检查点恢复**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "malevrigns/atlas-agent-control-plane 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 91 --> 100
-    line [99, 93, 92, 92]
+    line [99, 93, 92, 93]
 ```
 
-2026-11-30 99 → 2026-12-29 92（-7）
+2026-12-01 99 → 2026-12-31 93（-6）
 
 
 ---

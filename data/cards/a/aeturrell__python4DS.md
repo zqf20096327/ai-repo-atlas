@@ -1,6 +1,6 @@
 # aeturrell/python4DS
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 172 · Jupyter Notebook · MIT · 推送 2026-10-30 · [GitHub](https://github.com/aeturrell/python4DS) · [官网](https://aeturrell.github.io/python4DS) · 个人维护
 
 **教你用 Python 做数据科学的在线图书（含代码仓库）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aeturrell/python4DS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 170 --> 172
-    line [171, 171]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 170 --> 173
+    line [171, 172]
 ```
 
-2026-11-30 171 → 2026-12-29 171（+0）
+2026-12-01 171 → 2026-12-31 172（+1）
 
 
 ---

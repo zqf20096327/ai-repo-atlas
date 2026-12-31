@@ -1,6 +1,6 @@
 # ashuiGordon/stata-cli
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 61 · Python · 推送 2026-12-29 · [GitHub](https://github.com/ashuiGordon/stata-cli) · [官网](https://ashuigordon.github.io/stata-cli/) · 个人维护 · 中文 README
 
 **让 AI 编码代理运行 Stata 并返回 JSON 结果的 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ashuiGordon/stata-cli 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 59 --> 62
-    line [61, 60, 60]
+    line [61, 60, 61]
 ```
 
-2026-11-30 61 → 2026-12-29 60（-1）
+2026-12-01 61 → 2026-12-31 61（+0）
 
 
 ---

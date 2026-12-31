@@ -1,6 +1,6 @@
 # CaptCanadaMan/pi-ollama
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/CaptCanadaMan/pi-ollama) · 个人维护
 
 **为 pi 编码代理提供 Ollama 本地模型的一等接入扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -49,12 +49,12 @@
 ```mermaid
 xychart-beta
     title "CaptCanadaMan/pi-ollama 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

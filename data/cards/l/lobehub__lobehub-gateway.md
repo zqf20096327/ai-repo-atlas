@@ -1,6 +1,6 @@
 # lobehub/lobehub-gateway
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · Go · 推送 2026-12-14 · [GitHub](https://github.com/lobehub/lobehub-gateway) · 组织维护
 
 **给自托管 LobeHub 的 Go 版网关：替代 Cloudflare 依赖**
 
@@ -46,12 +46,12 @@ LobeHub 网关服务的 Go 重实现，面向自托管部署，包含设备网�
 ```mermaid
 xychart-beta
     title "lobehub/lobehub-gateway 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-31"]
     y-axis "stars" 27 --> 30
     line [28, 29, 28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

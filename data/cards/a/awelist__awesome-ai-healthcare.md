@@ -1,6 +1,6 @@
 # awelist/awesome-ai-healthcare
 
-⭐ 11 · Python · 推送 2026-12-29 · [GitHub](https://github.com/awelist/awesome-ai-healthcare) · [官网](https://lnktr.net/awesome) · 个人维护
+⭐ 11 · Python · 推送 2026-12-30 · [GitHub](https://github.com/awelist/awesome-ai-healthcare) · [官网](https://lnktr.net/awesome) · 个人维护
 
 **医疗 AI 的工具、数据集与资源清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "awelist/awesome-ai-healthcare 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-01 11 → 2026-12-30 11（+0）
+2026-12-02 11 → 2026-12-31 11（+0）
 
 
 ---

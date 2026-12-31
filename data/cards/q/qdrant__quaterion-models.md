@@ -1,6 +1,6 @@
 # qdrant/quaterion-models
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/qdrant/quaterion-models) · [官网](https://quaterion-models.qdrant.tech/) · 组织维护
 
 **度量学习模型的推理构件库：轻量加载与编码**
 
@@ -11,7 +11,7 @@ Quaterion 相似度学习框架的独立子包，剥离训练依赖，用于已�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ Quaterion 相似度学习框架的独立子包，剥离训练依赖，用于已�
 ```mermaid
 xychart-beta
     title "qdrant/quaterion-models 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-31 35（+0）
 
 
 ---

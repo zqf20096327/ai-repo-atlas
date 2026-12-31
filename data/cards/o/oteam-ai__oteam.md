@@ -1,6 +1,6 @@
 # oteam-ai/oteam
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/oteam-ai/oteam) · [官网](oteam.ai) · 组织维护 · 中文 README
+⭐ 34 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/oteam-ai/oteam) · [官网](oteam.ai) · 组织维护 · 中文 README
 
 **团队自托管多 Agent 工作台：共享技能、MCP 与知识库**
 
@@ -47,12 +47,12 @@ oteam 是一个可自托管的多用户多 Agent 工作平台：管理员统一�
 ```mermaid
 xychart-beta
     title "oteam-ai/oteam 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-22", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 28 --> 34
-    line [29, 31, 32, 33, 33]
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-22", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 28 --> 35
+    line [29, 31, 32, 33, 34]
 ```
 
-2026-12-16 29 → 2026-12-30 33（+4）
+2026-12-16 29 → 2026-12-31 34（+5）
 
 
 ---

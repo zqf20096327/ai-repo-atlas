@@ -1,6 +1,6 @@
 # Hafiz-Muhammad-Umar-dev/Agentic-Playground
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Python · 推送 2026-08-02 · [GitHub](https://github.com/Hafiz-Muhammad-Umar-dev/Agentic-Playground) · 个人维护
 
 **个人 Agentic AI 项目合集：多智能体、RAG 与自动化实验**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "Hafiz-Muhammad-Umar-dev/Agentic-Playground 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-30 17 → 2026-12-29 18（+1）
+2026-12-01 17 → 2026-12-31 18（+1）
 
 
 ---

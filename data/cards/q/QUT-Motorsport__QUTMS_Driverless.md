@@ -1,6 +1,6 @@
 # QUT-Motorsport/QUTMS_Driverless
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 71 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/QUT-Motorsport/QUTMS_Driverless) · 组织维护
 
 **面向 FSAE 无人赛车的 ROS2 感知规划控制软件栈**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "QUT-Motorsport/QUTMS_Driverless 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-11-30 71 → 2026-12-29 71（+0）
+2026-12-01 71 → 2026-12-31 71（+0）
 
 
 ---

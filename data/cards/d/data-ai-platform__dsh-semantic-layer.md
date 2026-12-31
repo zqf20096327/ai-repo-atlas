@@ -47,12 +47,12 @@ DSH Web 端插件，将指标定义、表关系与业务规则存入本地语义
 ```mermaid
 xychart-beta
     title "data-ai-platform/dsh-semantic-layer 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-26", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-26 3 → 2026-12-30 3（+0）
+2026-12-26 3 → 2026-12-31 3（+0）
 
 
 ---

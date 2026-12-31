@@ -1,6 +1,6 @@
 # RudrenduPaul/Python-Ecommerce-recommendation-system-using-machine-learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 96 · Jupyter Notebook · 推送 2026-08-10 · [GitHub](https://github.com/RudrenduPaul/Python-Ecommerce-recommendation-system-using-machine-learning) · 个人维护
 
 **电商推荐系统 Notebook：冷启动到协同过滤三阶段方案**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "RudrenduPaul/Python-Ecommerce-recommendation-system-using-machine-learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 95 --> 97
     line [96, 96]
 ```
 
-2026-11-30 96 → 2026-12-29 96（+0）
+2026-12-01 96 → 2026-12-31 96（+0）
 
 
 ---

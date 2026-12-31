@@ -1,6 +1,6 @@
 # oorestisime/type-o
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/oorestisime/type-o) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/oorestisime/type-o) · 个人维护
 
 **Blood 语言的 AI 模型调用库：一套接口覆盖多家提供商**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "oorestisime/type-o 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
-    y-axis "stars" 2 --> 7
-    line [3, 6]
+    title "oorestisime/type-o 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 8
+    line [3, 6, 7]
 ```
 
-2026-12-27 3 → 2026-12-30 6（+3）
+2026-12-27 3 → 2026-12-31 7（+4）
 
 
 ---

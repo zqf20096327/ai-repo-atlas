@@ -1,6 +1,6 @@
 # pytorch/extension-cpp
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,204 · Python · 推送 2026-11-10 · [GitHub](https://github.com/pytorch/extension-cpp) · 组织维护
 
 **PyTorch 官方 C++/CUDA 扩展编写示例仓库**
 
@@ -45,12 +45,12 @@ pytorch 组织维护的示例工程，含两个 C++/CUDA 扩展示例：extensio
 ```mermaid
 xychart-beta
     title "pytorch/extension-cpp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 1203 --> 1205
     line [1204, 1204]
 ```
 
-2026-11-30 1,204 → 2026-12-29 1,204（+0）
+2026-12-01 1,204 → 2026-12-31 1,204（+0）
 
 
 ---

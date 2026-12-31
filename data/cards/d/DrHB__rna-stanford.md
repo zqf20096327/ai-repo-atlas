@@ -1,6 +1,6 @@
 # DrHB/rna-stanford
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Jupyter Notebook · 推送 2026-01-28 · [GitHub](https://github.com/DrHB/rna-stanford) · 个人维护
 
 **面向生物信息科研者的 RNA 反应性预测模型代码**
 
@@ -45,12 +45,12 @@ Stanford Ribonanza 竞赛（第 7 名金牌）方案的源码：用 Transformer 
 ```mermaid
 xychart-beta
     title "DrHB/rna-stanford 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

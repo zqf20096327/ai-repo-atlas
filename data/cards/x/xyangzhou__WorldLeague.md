@@ -45,13 +45,13 @@ WorldLeague 是一个具身 AI 基准，在 60 个交互式家庭场景任务上
 
 ```mermaid
 xychart-beta
-    title "xyangzhou/WorldLeague 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-30"]
-    y-axis "stars" 21 --> 28
-    line [22, 26, 27, 27]
+    title "xyangzhou/WorldLeague 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
+    y-axis "stars" 25 --> 28
+    line [26, 27, 27]
 ```
 
-2026-12-01 22 → 2026-12-30 27（+5）
+2026-12-02 26 → 2026-12-31 27（+1）
 
 
 ---

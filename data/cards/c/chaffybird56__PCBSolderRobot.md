@@ -1,6 +1,6 @@
 # chaffybird56/PCBSolderRobot
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · C · MIT · 推送 2026-06-10 · [GitHub](https://github.com/chaffybird56/PCBSolderRobot) · 组织维护
 
 **面向 PCB 焊点质检的自主焊接机器人（本科毕设项目）**
 
@@ -11,7 +11,7 @@ McMaster University 团队的毕业设计项目：3 轴 CoreXY 定位平台配�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ McMaster University 团队的毕业设计项目：3 轴 CoreXY 定位平台配�
 ```mermaid
 xychart-beta
     title "chaffybird56/PCBSolderRobot 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-31 12（+1）
 
 
 ---

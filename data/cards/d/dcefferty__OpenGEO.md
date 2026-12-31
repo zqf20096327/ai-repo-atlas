@@ -1,6 +1,6 @@
 # dcefferty/OpenGEO
 
-⭐ 173 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/dcefferty/OpenGEO) · [官网](https://dcefferty.github.io/OpenGEO/) · 个人维护
+⭐ 201 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/dcefferty/OpenGEO) · [官网](https://dcefferty.github.io/OpenGEO/) · 个人维护
 
 **可复现因果基准：测试页面改动是否提高 AI 答案引用率**
 
@@ -45,13 +45,13 @@ OpenGEO 是生成式引擎优化（GEO/AEO）的开源实验框架：对页面�
 
 ```mermaid
 xychart-beta
-    title "dcefferty/OpenGEO 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 45 --> 184
-    line [56, 69, 97, 173]
+    title "dcefferty/OpenGEO 星数(近 5 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 42 --> 215
+    line [56, 69, 97, 173, 201]
 ```
 
-2026-12-26 56 → 2026-12-30 173（+117）
+2026-12-26 56 → 2026-12-31 201（+145）
 
 
 ---

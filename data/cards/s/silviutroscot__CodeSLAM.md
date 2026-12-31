@@ -1,6 +1,6 @@
 # silviutroscot/CodeSLAM
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 209 · Python · 推送 2026-03-26 · [GitHub](https://github.com/silviutroscot/CodeSLAM) · 个人维护
 
 **CodeSLAM 论文 PyTorch 实现：紧凑深度表示的单目稠密 SLAM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "silviutroscot/CodeSLAM 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 208 --> 210
     line [209, 209]
 ```
 
-2026-11-30 209 → 2026-12-29 209（+0）
+2026-12-01 209 → 2026-12-31 209（+0）
 
 
 ---

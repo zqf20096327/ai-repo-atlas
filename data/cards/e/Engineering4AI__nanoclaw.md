@@ -1,6 +1,6 @@
 # Engineering4AI/nanoclaw
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · TypeScript · 推送 2026-06-02 · [GitHub](https://github.com/Engineering4AI/nanoclaw) · 组织维护
 
 **极简个人 AI 助手：约 2000 行 TS 的聊天平台 agent 网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Engineering4AI/nanoclaw 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

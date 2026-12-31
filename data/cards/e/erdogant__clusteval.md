@@ -1,6 +1,6 @@
 # erdogant/clusteval
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 71 · Jupyter Notebook · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/erdogant/clusteval) · [官网](https://erdogant.github.io/clusteval) · 个人维护
 
 **Python 无监督聚类评估库：给出最优聚类数与标签**
 
@@ -11,7 +11,7 @@ clusteval 是一个用于无监督聚类验证的 Python 包：评估检测到�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ clusteval 是一个用于无监督聚类验证的 Python 包：评估检测到�
 ```mermaid
 xychart-beta
     title "erdogant/clusteval 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-31"]
     y-axis "stars" 69 --> 72
     line [70, 71, 71]
 ```
 
-2026-11-30 70 → 2026-12-29 71（+1）
+2026-12-01 70 → 2026-12-31 71（+1）
 
 
 ---

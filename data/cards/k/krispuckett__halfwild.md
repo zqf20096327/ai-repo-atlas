@@ -1,6 +1,6 @@
 # krispuckett/halfwild
 
-⭐ 29 · Swift · MIT · 推送 2026-12-29 · [GitHub](https://github.com/krispuckett/halfwild) · [官网](https://www.krispuckett.com/halfwild) · 个人维护
+⭐ 30 · Swift · MIT · 推送 2026-12-29 · [GitHub](https://github.com/krispuckett/halfwild) · [官网](https://www.krispuckett.com/halfwild) · 个人维护
 
 **在自己 Mac 上运行所选编码 agent 的 iOS 客户端应用**
 
@@ -44,13 +44,13 @@ Halfwild 是开源 iOS 应用（MIT 许可），通过 SwiftUl 构建界面，�
 
 ```mermaid
 xychart-beta
-    title "krispuckett/halfwild 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 19 --> 30
-    line [20, 29]
+    title "krispuckett/halfwild 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 19 --> 31
+    line [20, 29, 30]
 ```
 
-2026-12-28 20 → 2026-12-30 29（+9）
+2026-12-28 20 → 2026-12-31 30（+10）
 
 
 ---

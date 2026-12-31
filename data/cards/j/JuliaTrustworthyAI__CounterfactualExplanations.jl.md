@@ -1,6 +1,6 @@
 # JuliaTrustworthyAI/CounterfactualExplanations.jl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 131 · Julia · MIT · 推送 2026-08-12 · [GitHub](https://github.com/JuliaTrustworthyAI/CounterfactualExplanations.jl) · [官网](https://www.taija.org/CounterfactualExplanations.jl/) · 组织维护
 
 **Julia 反事实解释与算法追索库：解释黑盒模型决策**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JuliaTrustworthyAI/CounterfactualExplanations.jl 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 130 --> 132
     line [131, 131]
 ```
 
-2026-11-30 131 → 2026-12-29 131（+0）
+2026-12-01 131 → 2026-12-31 131（+0）
 
 
 ---

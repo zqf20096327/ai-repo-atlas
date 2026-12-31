@@ -1,6 +1,6 @@
 # tattle-made/Uli
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 58 · Elixir · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/tattle-made/Uli) · [官网](https://uli.tattle.co.in) · 组织维护
 
 **缓解印度网络性别暴力的浏览器插件：检测辱骂并提供响应工具**
 
@@ -11,7 +11,7 @@ Tattle 制作的 Chrome 浏览器插件，面向印度边缘化性别群体的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Tattle 制作的 Chrome 浏览器插件，面向印度边缘化性别群体的�
 ```mermaid
 xychart-beta
     title "tattle-made/Uli 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-30 58 → 2026-12-29 58（+0）
+2026-12-01 58 → 2026-12-31 58（+0）
 
 
 ---

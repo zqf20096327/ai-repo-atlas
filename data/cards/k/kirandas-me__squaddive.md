@@ -1,6 +1,6 @@
 # kirandas-me/squaddive
 
-⭐ 5 · Swift · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kirandas-me/squaddive) · [官网](https://squaddive.com) · 个人维护
+⭐ 19 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kirandas-me/squaddive) · [官网](https://squaddive.com) · 个人维护
 
 **macOS 上多 AI agent 并行操作应用的桌面工具**
 
@@ -40,6 +40,18 @@
 > L10: Open-source AI agents for macOS.
 > L25: Tell your Mac what you need. Create a team of AI agents that work in parallel across your apps, each with its own l
 > L28: It's a native Swift app, free and open source, and it runs on **the model you choose**: Claude, OpenAI, Gemini or O
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kirandas-me/squaddive 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 20
+    line [5, 19]
+```
+
+2026-12-30 5 → 2026-12-31 19（+14）
 
 
 ---

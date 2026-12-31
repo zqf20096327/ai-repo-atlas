@@ -1,6 +1,6 @@
 # alzayats/UDnet
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 74 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/alzayats/UDnet) · [官网](https://alzayats.github.io/UDnet/) · 组织维护
 
 **水下图像增强模型：无需参考图去除蓝绿偏色与雾感**
 
@@ -11,7 +11,7 @@ PyTorch 实现的水下图像/视频增强模型，出自 Expert Systems with Ap
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ PyTorch 实现的水下图像/视频增强模型，出自 Expert Systems with Ap
 ```mermaid
 xychart-beta
     title "alzayats/UDnet 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 71 --> 75
     line [72, 74, 74]
 ```
 
-2026-11-30 72 → 2026-12-29 74（+2）
+2026-12-01 72 → 2026-12-31 74（+2）
 
 
 ---

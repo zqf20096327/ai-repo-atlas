@@ -45,12 +45,12 @@ Exmergo 发布的开放研究项目：通过 OpenAI Responses API 以固定 syst
 ```mermaid
 xychart-beta
     title "exmergo/research-chatgpt-guesses-between-1-and-100 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-12-01 48 → 2026-12-30 48（+0）
+2026-12-02 48 → 2026-12-31 48（+0）
 
 
 ---

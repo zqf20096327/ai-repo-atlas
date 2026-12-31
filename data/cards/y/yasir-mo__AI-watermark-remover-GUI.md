@@ -1,6 +1,6 @@
 # yasir-mo/AI-watermark-remover-GUI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 95 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/yasir-mo/AI-watermark-remover-GUI) · [官网](https://yasir-mo.github.io/AI-watermark-remover-GUI/) · 个人维护
 
 **检测并清除 AI 文本水印与文档元数据的研究工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yasir-mo/AI-watermark-remover-GUI 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
     y-axis "stars" 93 --> 96
     line [94, 95, 95]
 ```
 
-2026-11-30 94 → 2026-12-29 95（+1）
+2026-12-01 94 → 2026-12-31 95（+1）
 
 
 ---

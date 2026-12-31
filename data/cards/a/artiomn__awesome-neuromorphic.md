@@ -1,6 +1,6 @@
 # artiomn/awesome-neuromorphic
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 62 · CC0-1.0 · 推送 2026-08-20 · [GitHub](https://github.com/artiomn/awesome-neuromorphic) · 个人维护
 
 **神经形态/脉冲神经网络框架、数据集与硬件的策展清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "artiomn/awesome-neuromorphic 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-11-30 62 → 2026-12-29 62（+0）
+2026-12-01 62 → 2026-12-31 62（+0）
 
 
 ---

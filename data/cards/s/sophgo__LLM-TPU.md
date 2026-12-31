@@ -1,6 +1,6 @@
 # sophgo/LLM-TPU
 
-⭐ 325 · C++ · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/sophgo/LLM-TPU) · 组织维护 · 中文 README
+⭐ 325 · C++ · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/sophgo/LLM-TPU) · 组织维护 · 中文 README
 
 **在 SOPHGO TPU 芯片上一键部署主流 LLM/VLM 的开源工程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sophgo/LLM-TPU 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-22", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-12", "2026-12-22", "2026-12-31"]
     y-axis "stars" 321 --> 326
     line [322, 323, 324, 325, 325]
 ```
 
-2026-12-01 322 → 2026-12-30 325（+3）
+2026-12-02 322 → 2026-12-31 325（+3）
 
 
 ---

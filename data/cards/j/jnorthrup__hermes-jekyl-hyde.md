@@ -1,6 +1,6 @@
 # jnorthrup/hermes-jekyl-hyde
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Python · 推送 2026-08-17 · [GitHub](https://github.com/jnorthrup/hermes-jekyl-hyde) · 个人维护
 
 **Hermes agent 插件：审计会话完成度缺口并生成可验证下一步行动**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jnorthrup/hermes-jekyl-hyde 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

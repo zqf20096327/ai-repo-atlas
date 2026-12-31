@@ -1,6 +1,6 @@
 # Kaiz3n-M/hippo-mem
 
-⭐ 3 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Kaiz3n-M/hippo-mem) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Kaiz3n-M/hippo-mem) · 个人维护
 
 **为 AI 编码代理提供跨会话本地长期记忆的 MCP 服务**
 
@@ -40,6 +40,18 @@
 > L5:  hippo-mem gives your AI coding agent a memory that lasts between sessions, stored on your own machine.
 > L95: - **Local.** Memories are one SQLite file on your machine. No account, no API
 > L145: "Via tools" means the agent calls `recall` itself. Any other MCP client works
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kaiz3n-M/hippo-mem 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

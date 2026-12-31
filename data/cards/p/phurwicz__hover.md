@@ -1,6 +1,6 @@
 # phurwicz/hover
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 329 · Python · MIT · 推送 2026-03-17 · [GitHub](https://github.com/phurwicz/hover) · [官网](https://phurwicz.github.io/hover) · 个人维护
 
 **面向向量化数据的批量标注工具：在散点图上圈选打标**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "phurwicz/hover 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 328 --> 331
     line [330, 329, 329]
 ```
 
-2026-11-30 330 → 2026-12-29 329（-1）
+2026-12-01 330 → 2026-12-31 329（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # echo-kevin04/AgentEval-Lite
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/echo-kevin04/AgentEval-Lite) · [官网](https://echo-kevin04.github.io/AgentEval-Lite/) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/echo-kevin04/AgentEval-Lite) · [官网](https://echo-kevin04.github.io/AgentEval-Lite/) · 个人维护 · 中文 README
 
 **零依赖的 LLM/智能体自动化评测工作台，含发版门禁**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "echo-kevin04/AgentEval-Lite 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-30 3（+0）
+2026-12-21 3 → 2026-12-31 4（+1）
 
 
 ---

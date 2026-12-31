@@ -1,6 +1,6 @@
 # Nero-Dark/basalt-hub
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Nero-Dark/basalt-hub) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Nero-Dark/basalt-hub) · 个人维护 · 中文 README
 
 **本地 LLM 引擎 Basalt 的桌面管理器：安装引擎、下模型、本地聊天**
 
@@ -47,12 +47,12 @@ Basalt 本地推理引擎的桌面伴侣应用：一键安装引擎（含 uv 与
 ```mermaid
 xychart-beta
     title "Nero-Dark/basalt-hub 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2026-12-30 3（+0）
+2026-12-28 3 → 2026-12-31 3（+0）
 
 
 ---

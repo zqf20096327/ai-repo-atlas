@@ -1,6 +1,6 @@
 # TSPstudio/kotensor
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Kotlin · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/TSPstudio/kotensor) · [官网](https://tspstudio.github.io/kotensor/) · 个人维护
 
 **在 JVM/Android 上纯 Kotlin 训练、微调并运行 Transformer LLM**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TSPstudio/kotensor 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 15（+1）
+2026-12-01 14 → 2026-12-31 15（+1）
 
 
 ---

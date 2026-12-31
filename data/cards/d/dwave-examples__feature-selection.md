@@ -1,6 +1,6 @@
 # dwave-examples/feature-selection
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-04-24 · [GitHub](https://github.com/dwave-examples/feature-selection) · 组织维护
 
 **D-Wave 混合量子求解器做机器学习特征选择的演示应用**
 
@@ -11,7 +11,7 @@ D-Wave 官方示例仓库：基于 Stride 混合求解器或 CQM 求解器，通
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ D-Wave 官方示例仓库：基于 Stride 混合求解器或 CQM 求解器，通
 ```mermaid
 xychart-beta
     title "dwave-examples/feature-selection 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

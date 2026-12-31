@@ -1,6 +1,6 @@
 # shreyaskamathkm/FTNet
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-04-03 · [GitHub](https://github.com/shreyaskamathkm/FTNet) · 个人维护
 
 **FTNet 热成像语义分割网络的 PyTorch 官方实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shreyaskamathkm/FTNet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

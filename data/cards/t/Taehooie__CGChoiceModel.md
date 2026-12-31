@@ -1,6 +1,6 @@
 # Taehooie/CGChoiceModel
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Python · 推送 2026-03-17 · [GitHub](https://github.com/Taehooie/CGChoiceModel) · 个人维护
 
 **基于计算图与自动微分的离散选择模型实现框架**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Taehooie/CGChoiceModel 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

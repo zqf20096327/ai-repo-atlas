@@ -1,6 +1,6 @@
 # QwenLM/qwenlm.github.io
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 109 · HTML · 推送 2026-01-21 · [GitHub](https://github.com/QwenLM/qwenlm.github.io) · [官网](https://qwen.ai/research) · 组织维护 · 中文 README
 
 **Qwen 团队博客仓库：已停止更新，转向 qwen.ai**
 
@@ -43,12 +43,12 @@ QwenLM 组织托管的 Qwen 博客静态站点仓库，内容为团队研究动�
 ```mermaid
 xychart-beta
     title "QwenLM/qwenlm.github.io 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 108 --> 110
     line [109, 109]
 ```
 
-2026-11-30 109 → 2026-12-29 109（+0）
+2026-12-01 109 → 2026-12-31 109（+0）
 
 
 ---

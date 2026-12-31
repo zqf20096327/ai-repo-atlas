@@ -1,6 +1,6 @@
 # shisa-ai/hipEngine
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 110 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/shisa-ai/hipEngine) · 组织维护
 
 **面向 AMD Radeon GPU 的 ROCm 本地 LLM 推理引擎**
 
@@ -11,7 +11,7 @@ ROCm 原生的本地推理引擎，由 Python 宿主加自研 HIP 内核构成�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ ROCm 原生的本地推理引擎，由 Python 宿主加自研 HIP 内核构成�
 ```mermaid
 xychart-beta
     title "shisa-ai/hipEngine 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 104 --> 107
-    line [105, 106, 106]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 104 --> 111
+    line [105, 106, 110]
 ```
 
-2026-12-27 105 → 2026-12-29 106（+1）
+2026-12-27 105 → 2026-12-31 110（+5）
 
 
 ---

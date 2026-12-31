@@ -1,6 +1,6 @@
 # cashfree/agent-tools-js
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · TypeScript · 推送 2026-07-09 · [GitHub](https://github.com/cashfree/agent-tools-js) · [官网](https://www.cashfree.com/docs/tools-ai/cashfree-agent-toolkit) · 组织维护
 
 **让 agent 框架通过函数调用接入 Cashfree 支付与 KYC API 的 TS 工具包**
 
@@ -45,12 +45,12 @@ Cashfree 官方发布的 TypeScript 工具包，将支付网关订单/退款/支
 ```mermaid
 xychart-beta
     title "cashfree/agent-tools-js 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # calderbuild/agentcut
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 72 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/calderbuild/agentcut) · [官网](https://calderbuild.github.io/projects/) · 个人维护 · 中文 README
 
 **多智能体文本生成视频流水线：一条提示产出带配音字幕的 MP4**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "calderbuild/agentcut 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-31"]
     y-axis "stars" 70 --> 73
     line [71, 72, 72]
 ```
 
-2026-12-16 71 → 2026-12-29 72（+1）
+2026-12-16 71 → 2026-12-31 72（+1）
 
 
 ---

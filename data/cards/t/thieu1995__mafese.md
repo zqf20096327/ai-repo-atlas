@@ -1,6 +1,6 @@
 # thieu1995/mafese
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 96 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/thieu1995/mafese) · [官网](https://mafese.readthedocs.io) · 个人维护
 
 **面向机器学习用户的元启发式特征选择 Python 库**
 
@@ -11,7 +11,7 @@ MAFESE 是一个专注特征选择（FS）问题的开源 Python 库，使用元
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ MAFESE 是一个专注特征选择（FS）问题的开源 Python 库，使用元
 ```mermaid
 xychart-beta
     title "thieu1995/mafese 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 95 --> 97
     line [96, 96]
 ```
 
-2026-12-28 96 → 2026-12-29 96（+0）
+2026-12-28 96 → 2026-12-31 96（+0）
 
 
 ---

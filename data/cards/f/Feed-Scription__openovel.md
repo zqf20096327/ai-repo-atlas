@@ -1,6 +1,6 @@
 # Feed-Scription/openovel
 
-⭐ 16 · JavaScript · Apache-2.0 · 推送 2026-06-17 · [GitHub](https://github.com/Feed-Scription/openovel) · 个人维护
+⭐ 17 · JavaScript · Apache-2.0 · 推送 2026-06-17 · [GitHub](https://github.com/Feed-Scription/openovel) · 个人维护
 
 **本地优先的 AI 互动小说桌面应用：前台叙述流式生成，后台 agent 维护故事文件**
 
@@ -45,12 +45,12 @@ Electron 桌面应用：读者输入主角行动，前台叙述模型流式产�
 ```mermaid
 xychart-beta
     title "Feed-Scription/openovel 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-12-01 16 → 2026-12-30 16（+0）
+2026-12-02 16 → 2026-12-31 17（+1）
 
 
 ---

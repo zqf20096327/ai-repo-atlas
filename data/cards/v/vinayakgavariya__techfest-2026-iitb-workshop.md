@@ -1,6 +1,6 @@
 # vinayakgavariya/techfest-2026-iitb-workshop
 
-⭐ 17 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vinayakgavariya/techfest-2026-iitb-workshop) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vinayakgavariya/techfest-2026-iitb-workshop) · 个人维护
 
 **IIT 孟买 TechFest 工作坊教程：纯 Python 从零构建 RAG/MCP/Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vinayakgavariya/techfest-2026-iitb-workshop 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 13 --> 18
-    line [14, 16, 17, 17]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 13 --> 19
+    line [14, 16, 17, 18]
 ```
 
-2026-12-17 14 → 2026-12-30 17（+3）
+2026-12-17 14 → 2026-12-31 18（+4）
 
 
 ---

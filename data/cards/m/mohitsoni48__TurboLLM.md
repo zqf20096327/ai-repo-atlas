@@ -1,6 +1,6 @@
 # mohitsoni48/TurboLLM
 
-⭐ 309 · TypeScript · 推送 2026-12-29 · [GitHub](https://github.com/mohitsoni48/TurboLLM) · [官网](https://turbollm.dev) · 个人维护
+⭐ 310 · TypeScript · 推送 2026-12-29 · [GitHub](https://github.com/mohitsoni48/TurboLLM) · [官网](https://turbollm.dev) · 个人维护
 
 **在本地 PC 运行 LLM 的全功能工作区：聊天、编码 agent、兼容 API**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mohitsoni48/TurboLLM 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-17", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 297 --> 310
-    line [298, 300, 301, 304, 305, 306, 307, 309]
+    title "mohitsoni48/TurboLLM 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-17", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 297 --> 311
+    line [298, 300, 301, 304, 305, 306, 307, 309, 310]
 ```
 
-2026-12-01 298 → 2026-12-30 309（+11）
+2026-12-02 298 → 2026-12-31 310（+12）
 
 
 ---

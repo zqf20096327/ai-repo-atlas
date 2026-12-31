@@ -1,6 +1,6 @@
 # ykdojo/safeclaw
 
-⭐ 189 · HTML · MIT · 推送 2026-09-27 · [GitHub](https://github.com/ykdojo/safeclaw) · 个人维护
+⭐ 190 · HTML · MIT · 推送 2026-09-27 · [GitHub](https://github.com/ykdojo/safeclaw) · 个人维护
 
 **容器化运行多个 Claude Code 会话并提供 Web 管理面板的工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ykdojo/safeclaw 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 186 --> 190
-    line [187, 188, 189, 189]
+    title "ykdojo/safeclaw 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 187 --> 191
+    line [188, 189, 190]
 ```
 
-2026-12-01 187 → 2026-12-30 189（+2）
+2026-12-02 188 → 2026-12-31 190（+2）
 
 
 ---

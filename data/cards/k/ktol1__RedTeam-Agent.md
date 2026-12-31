@@ -1,6 +1,6 @@
 # ktol1/RedTeam-Agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 84 · C · 推送 2026-04-24 · [GitHub](https://github.com/ktol1/RedTeam-Agent) · [官网](https://github.com/ktol1/RedTeam-MCP) · 个人维护 · 中文 README
 
 **AI 驱动的自动化红队/内网渗透框架，经 MCP 与技能文件编排 15+ 渗透工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ktol1/RedTeam-Agent 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-31"]
     y-axis "stars" 83 --> 86
-    line [84, 85, 85]
+    line [84, 85, 84]
 ```
 
-2026-11-30 84 → 2026-12-29 85（+1）
+2026-12-01 84 → 2026-12-31 84（+0）
 
 
 ---

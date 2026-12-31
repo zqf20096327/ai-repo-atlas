@@ -1,6 +1,6 @@
 # xavier34s/ai-token
 
-⭐ 562 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/xavier34s/ai-token) · [官网](https://xavier34s.github.io/ai-token/) · 个人维护
+⭐ 561 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/xavier34s/ai-token) · [官网](https://xavier34s.github.io/ai-token/) · 个人维护
 
 **为 AI 模型消费提供统一计价单位 AIT 与本地预算网关**
 
@@ -39,6 +39,18 @@
 
 > L86: The gateway speaks the OpenAI chat format, with streaming and function tools. Give each app or agent its own budget
 > L44: You never sign a blank cheque. A **hold** names one request, one model and the most it may cost. The gateway can on
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xavier34s/ai-token 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 560 --> 563
+    line [562, 561]
+```
+
+2026-12-30 562 → 2026-12-31 561（-1）
 
 
 ---

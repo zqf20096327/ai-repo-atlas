@@ -1,6 +1,6 @@
 # openkim/kliff
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 41 · Python · LGPL-2.1 · 推送 2026-11-01 · [GitHub](https://github.com/openkim/kliff) · [官网](https://kliff.readthedocs.io) · 组织维护
 
 **面向材料模拟的原子间势拟合框架（物理势与神经网络势）**
 
@@ -11,7 +11,7 @@ KLIFF 是基于 KIM 的原子间势拟合软件包，可拟合物理动机（PM�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-2.1 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ KLIFF 是基于 KIM 的原子间势拟合软件包，可拟合物理动机（PM�
 ```mermaid
 xychart-beta
     title "openkim/kliff 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

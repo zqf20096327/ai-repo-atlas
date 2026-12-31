@@ -1,6 +1,6 @@
 # showlab/videogui
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 55 · JavaScript · 推送 2026-02-22 · [GitHub](https://github.com/showlab/videogui) · [官网](https://showlab.github.io/videogui/) · 组织维护
 
 **基于教学视频的 GUI 自动化多模态评测基准数据集**
 
@@ -46,12 +46,12 @@ NeurIPS 2024 D&B 接收的多模态基准：从专业软件（PR/AE/DaVinci、St
 ```mermaid
 xychart-beta
     title "showlab/videogui 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-30 55 → 2026-12-29 55（+0）
+2026-12-01 55 → 2026-12-31 55（+0）
 
 
 ---

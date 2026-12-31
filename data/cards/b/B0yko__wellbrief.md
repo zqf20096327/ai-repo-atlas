@@ -1,6 +1,6 @@
 # B0yko/wellbrief
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/B0yko/wellbrief) · [官网](https://boiko.ai/work/wellbrief/) · 个人维护
 
 **给钻井工程师的离线问答工具：引用逐字核验**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "B0yko/wellbrief 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-17", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [12, 13, 12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

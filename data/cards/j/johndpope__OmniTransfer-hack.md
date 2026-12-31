@@ -1,6 +1,6 @@
 # johndpope/OmniTransfer-hack
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-07-19 · [GitHub](https://github.com/johndpope/OmniTransfer-hack) · [官网](https://pangzecheung.github.io/OmniTransfer/) · 个人维护
 
 **单张肖像生成身份保持视频的 LTX-2.3 训练与推理工具集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "johndpope/OmniTransfer-hack 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
     y-axis "stars" 14 --> 17
     line [16, 15, 15]
 ```
 
-2026-11-30 16 → 2026-12-29 15（-1）
+2026-12-01 16 → 2026-12-31 15（-1）
 
 
 ---

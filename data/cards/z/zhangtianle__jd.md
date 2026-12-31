@@ -1,6 +1,6 @@
 # zhangtianle/jd
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 79 · Python · 推送 2026-08-11 · [GitHub](https://github.com/zhangtianle/jd) · [官网](http://jddjr.joybuy.com/) · 个人维护 · 中文 README
 
 **京东金融2017信贷需求预测大赛的参赛方案总结文档**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zhangtianle/jd 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 78 --> 80
     line [79, 79]
 ```
 
-2026-11-30 79 → 2026-12-29 79（+0）
+2026-12-01 79 → 2026-12-31 79（+0）
 
 
 ---

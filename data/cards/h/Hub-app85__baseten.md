@@ -1,6 +1,6 @@
 # Hub-app85/baseten
 
-⭐ 496 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Hub-app85/baseten) · [官网](https://hub-app85.github.io/baseten/) · 个人维护
+⭐ 553 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Hub-app85/baseten) · [官网](https://hub-app85.github.io/baseten/) · 个人维护
 
 **Baseten 模型推理平台的 Windows 参考页与使用访谈**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hub-app85/baseten 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 541
-    line [43, 184, 256, 368, 433, 496]
+    title "Hub-app85/baseten 星数(近 7 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 604
+    line [43, 184, 256, 368, 433, 496, 553]
 ```
 
-2026-12-24 43 → 2026-12-30 496（+453）
+2026-12-24 43 → 2026-12-31 553（+510）
 
 
 ---

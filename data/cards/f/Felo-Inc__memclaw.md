@@ -1,6 +1,6 @@
 # Felo-Inc/memclaw
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 44 · JavaScript · MIT · 推送 2026-04-23 · [GitHub](https://github.com/Felo-Inc/memclaw) · [官网](https://memclaw.me) · 组织维护
 
 **给 AI 编码 agent 的持久化项目记忆系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Felo-Inc/memclaw 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 42 --> 44
-    line [43, 43]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 42 --> 45
+    line [43, 44]
 ```
 
-2026-11-30 43 → 2026-12-29 43（+0）
+2026-12-01 43 → 2026-12-31 44（+1）
 
 
 ---

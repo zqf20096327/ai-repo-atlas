@@ -1,6 +1,6 @@
 # mithilai/stair-toc-retrieval
 
-⭐ 16 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/mithilai/stair-toc-retrieval) · [官网](https://medium.com/@mithilmaske/i-built-stair-from-scratch-a-retriever-that-returns-section-names-not-chunk-ids-22882a7b4cd8) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/mithilai/stair-toc-retrieval) · [官网](https://medium.com/@mithilmaske/i-built-stair-from-scratch-a-retriever-that-returns-section-names-not-chunk-ids-22882a7b4cd8) · 个人维护
 
 **给检索研究者的 STAIR 开源复现：返回章节标题而非 chunk ID**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mithilai/stair-toc-retrieval 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-21", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16, 16]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-21", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 12 --> 18
+    line [13, 14, 15, 16, 17]
 ```
 
-2026-12-01 13 → 2026-12-30 16（+3）
+2026-12-02 13 → 2026-12-31 17（+4）
 
 
 ---

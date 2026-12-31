@@ -1,6 +1,6 @@
 # vfaner/intelligent-customer-service
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/vfaner/intelligent-customer-service) · [官网](https://kefu.qqmu.com) · 个人维护 · 中文 README
 
 **FastAPI+RAG 多模型智能客服平台，全网页配置**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vfaner/intelligent-customer-service 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-31"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-30 14 → 2026-12-29 16（+2）
+2026-12-01 14 → 2026-12-31 16（+2）
 
 
 ---

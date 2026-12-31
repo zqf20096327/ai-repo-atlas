@@ -1,6 +1,6 @@
 # UKGovernmentBEIS/hibayes
 
-⭐ 67 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/UKGovernmentBEIS/hibayes) · [官网](https://ukgovernmentbeis.github.io/hibayes/) · 组织维护
+⭐ 67 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/UKGovernmentBEIS/hibayes) · [官网](https://ukgovernmentbeis.github.io/hibayes/) · 组织维护
 
 **面向 AI 评测者的层级贝叶斯统计分析库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "UKGovernmentBEIS/hibayes 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-25", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-25", "2026-12-28", "2026-12-31"]
     y-axis "stars" 61 --> 68
     line [62, 63, 64, 65, 67, 67]
 ```
 
-2026-12-03 62 → 2026-12-30 67（+5）
+2026-12-03 62 → 2026-12-31 67（+5）
 
 
 ---

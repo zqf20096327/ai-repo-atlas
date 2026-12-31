@@ -1,6 +1,6 @@
 # littleshell112/MemDock
 
-⭐ 51 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/littleshell112/MemDock) · [官网](https://pypi.org/project/memdock/) · 个人维护 · 中文 README
+⭐ 67 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/littleshell112/MemDock) · [官网](https://pypi.org/project/memdock/) · 个人维护 · 中文 README
 
 **给 AI 编码客户端提供本地 Markdown 记忆的 MCP 服务器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "littleshell112/MemDock 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 1 --> 55
-    line [5, 7, 22, 29, 51]
+    title "littleshell112/MemDock 星数(近 6 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 73
+    line [5, 7, 22, 29, 51, 67]
 ```
 
-2026-12-25 5 → 2026-12-30 51（+46）
+2026-12-25 5 → 2026-12-31 67（+62）
 
 
 ---

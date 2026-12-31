@@ -1,6 +1,6 @@
 # huggingface/hf-mcp-server
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 335 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/huggingface/hf-mcp-server) · [官网](https://huggingface.co/mcp) · 组织维护
 
 **将 LLM 客户端接入 Hugging Face Hub 的官方 MCP 服务器**
 
@@ -11,7 +11,7 @@ Hugging Face 官方 MCP Server，让 Claude Desktop/Code、Gemini CLI、VSCode�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Hugging Face 官方 MCP Server，让 Claude Desktop/Code、Gemini CLI、VSCode�
 ```mermaid
 xychart-beta
     title "huggingface/hf-mcp-server 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 325 --> 334
-    line [326, 329, 331, 330, 331, 332, 333, 333]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 325 --> 336
+    line [326, 329, 331, 330, 331, 332, 333, 335]
 ```
 
-2026-11-30 326 → 2026-12-29 333（+7）
+2026-12-01 326 → 2026-12-31 335（+9）
 
 
 ---

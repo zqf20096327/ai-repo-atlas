@@ -1,6 +1,6 @@
 # LingFengGold/TimeDistill
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 40 · Python · Apache-2.0 · 推送 2026-03-22 · [GitHub](https://github.com/LingFengGold/TimeDistill) · [官网](https://arxiv.org/abs/2502.15016) · 组织维护 · 中文 README
 
 **KDD'26 论文官方实现：跨架构蒸馏让 MLP 做长期时序预测**
 
@@ -11,7 +11,7 @@ TimeDistill 的官方代码实现（KDD'26，arXiv:2502.15016）。它是一个�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ TimeDistill 的官方代码实现（KDD'26，arXiv:2502.15016）。它是一个�
 ```mermaid
 xychart-beta
     title "LingFengGold/TimeDistill 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

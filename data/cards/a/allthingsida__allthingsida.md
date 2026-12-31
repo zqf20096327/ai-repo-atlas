@@ -1,6 +1,6 @@
 # allthingsida/allthingsida
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 193 · Assembly · NOASSERTION · 推送 2026-07-20 · [GitHub](https://github.com/allthingsida/allthingsida) · [官网](https://www.youtube.com/@allthingsida) · 个人维护
 
 **IDA Pro 逆向工程视频频道的配套代码片段合集**
 
@@ -11,7 +11,7 @@ All Things IDA YouTube 频道与 X 账号的官方代码仓库，收录视频中
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ All Things IDA YouTube 频道与 X 账号的官方代码仓库，收录视频中
 ```mermaid
 xychart-beta
     title "allthingsida/allthingsida 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-23", "2026-12-31"]
     y-axis "stars" 191 --> 194
     line [193, 192, 193, 193]
 ```
 
-2026-11-30 193 → 2026-12-29 193（+0）
+2026-12-01 193 → 2026-12-31 193（+0）
 
 
 ---

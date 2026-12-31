@@ -1,6 +1,6 @@
 # microsoft/msrgamut
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/msrgamut) · [官网](https://microsoft.github.io/msrgamut/) · 组织维护
 
 **交互式可视化广义可加模型（GAM）以理解机器学习模型的原型工具**
 
@@ -11,7 +11,7 @@ Microsoft 发布的设计探针（design probe）原型，用于研究数据科�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Microsoft 发布的设计探针（design probe）原型，用于研究数据科�
 ```mermaid
 xychart-beta
     title "microsoft/msrgamut 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

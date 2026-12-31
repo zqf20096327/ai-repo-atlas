@@ -1,6 +1,6 @@
 # finiking/model-lab
 
-⭐ 17 · HTML · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/finiking/model-lab) · [官网](https://lab.finiyang.com/) · 个人维护 · 中文 README
+⭐ 17 · HTML · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/finiking/model-lab) · [官网](https://lab.finiyang.com/) · 个人维护 · 中文 README
 
 **个人维护的 LLM 3D 生成基准作品集：同提示词对比各模型产出**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "finiking/model-lab 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    title "finiking/model-lab 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 14 --> 18
-    line [15, 17]
+    line [15, 17, 17]
 ```
 
-2026-12-28 15 → 2026-12-30 17（+2）
+2026-12-28 15 → 2026-12-31 17（+2）
 
 
 ---

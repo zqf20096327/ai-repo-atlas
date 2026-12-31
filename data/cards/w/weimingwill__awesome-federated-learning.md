@@ -1,6 +1,6 @@
 # weimingwill/awesome-federated-learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 738 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/weimingwill/awesome-federated-learning) · [官网](https://github.com/EasyFL-AI/EasyFL) · 个人维护
 
 **联邦学习学习资料策展清单：论文/综述/博客/视频/框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "weimingwill/awesome-federated-learning 星数(近 5 点)"
-    x-axis ["2026-11-07", "2026-11-11", "2026-12-04", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-11-08", "2026-11-11", "2026-12-04", "2026-12-24", "2026-12-31"]
     y-axis "stars" 736 --> 739
     line [737, 738, 737, 738, 738]
 ```
 
-2026-11-07 737 → 2026-12-29 738（+1）
+2026-11-08 737 → 2026-12-31 738（+1）
 
 
 ---

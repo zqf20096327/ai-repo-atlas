@@ -1,6 +1,6 @@
 # maojueshi008-cyber/maojueshi-relationship-mcp
 
-⭐ 17 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/maojueshi008-cyber/maojueshi-relationship-mcp) · [官网](https://fsdyj.cc/knowledge/theories) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/maojueshi008-cyber/maojueshi-relationship-mcp) · [官网](https://fsdyj.cc/knowledge/theories) · 个人维护 · 中文 README
 
 **面向恋爱/人际困惑者的关系分析与回复建议 MCP 服务**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "maojueshi008-cyber/maojueshi-relationship-mcp 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 4 --> 18
-    line [5, 8, 9, 11, 13, 14, 15, 16, 17]
+    title "maojueshi008-cyber/maojueshi-relationship-mcp 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 19
+    line [5, 8, 9, 11, 13, 14, 15, 16, 17, 18]
 ```
 
-2026-12-01 5 → 2026-12-30 17（+12）
+2026-12-02 5 → 2026-12-31 18（+13）
 
 
 ---

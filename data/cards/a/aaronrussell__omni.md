@@ -1,6 +1,6 @@
 # aaronrussell/omni
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Elixir · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/aaronrussell/omni) · [官网](https://omni.hexdocs.pm) · 个人维护
 
 **面向 Elixir 开发者的多 LLM API 统一客户端库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aaronrussell/omni 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-29"]
+    x-axis ["2026-11-11", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-10 17 → 2026-12-29 17（+0）
+2026-11-11 17 → 2026-12-31 17（+0）
 
 
 ---

@@ -42,6 +42,18 @@ ECE 在本地运行一个引擎，把用户的决策、偏好与事实以纯 Mar
 > L153: |**MCP on the same computer**|Claude, Grok, Gemini CLI, Codex, Cursor, Zed|One command, below. The AI program star
 > L157: MCP is an open protocol for giving tools to an AI. Any program that speaks it gets your vault, with the tools list
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KCommader/eternal-context-engine 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-30 5 → 2026-12-31 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `36aa8e9c0510` · [字段定义](../../DATASET.md)*

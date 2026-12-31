@@ -1,6 +1,6 @@
 # anshul-dying/books
 
-⭐ 6 · HTML · 推送 2026-12-22 · [GitHub](https://github.com/anshul-dying/books) · [官网](https://anshul-dying.github.io/books/) · 个人维护
+⭐ 7 · HTML · 推送 2026-12-22 · [GitHub](https://github.com/anshul-dying/books) · [官网](https://anshul-dying.github.io/books/) · 个人维护
 
 **139 本技术与非虚构书籍的个人整理书库（15 类）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "anshul-dying/books 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    title "anshul-dying/books 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 6, 7]
 ```
 
-2026-12-01 3 → 2026-12-30 6（+3）
+2026-12-02 4 → 2026-12-31 7（+3）
 
 
 ---

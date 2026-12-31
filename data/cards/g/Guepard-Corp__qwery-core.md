@@ -1,6 +1,6 @@
 # Guepard-Corp/qwery-core
 
-⭐ 136 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Guepard-Corp/qwery-core) · [官网](https://agent.qwery.run) · 组织维护
+⭐ 135 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Guepard-Corp/qwery-core) · [官网](https://agent.qwery.run) · 组织维护
 
 **终端里的 AI 数据分析代理：自然语言查询多种数据源**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Guepard-Corp/qwery-core 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 135 --> 137
-    line [136, 136]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 134 --> 137
+    line [136, 135]
 ```
 
-2026-12-01 136 → 2026-12-30 136（+0）
+2026-12-02 136 → 2026-12-31 135（-1）
 
 
 ---

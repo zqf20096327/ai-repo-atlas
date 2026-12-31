@@ -43,6 +43,18 @@ hookcut 是一款完全在本地运行的视频剪辑工具：粘贴 YouTube 链
 > L130: 1. **Transcribe** with Whisper (word-level timestamps), grouped into sentences.
 > L45: - **🤖 29 open models, one click.** Qwen, Gemma, Llama, Nemotron, GLM, DeepSeek, Mistral,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "abhay-error/hookcut 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d867b4df7d9f` · [字段定义](../../DATASET.md)*

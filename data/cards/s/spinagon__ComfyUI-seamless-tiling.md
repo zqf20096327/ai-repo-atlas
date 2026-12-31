@@ -1,6 +1,6 @@
 # spinagon/ComfyUI-seamless-tiling
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 299 · Python · GPL-3.0 · 推送 2026-02-12 · [GitHub](https://github.com/spinagon/ComfyUI-seamless-tiling) · 个人维护
 
 **ComfyUI 无缝贴图节点：生成可平铺纹理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "spinagon/ComfyUI-seamless-tiling 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-23", "2026-12-31"]
     y-axis "stars" 296 --> 300
     line [297, 298, 299, 299]
 ```
 
-2026-11-30 297 → 2026-12-29 299（+2）
+2026-12-01 297 → 2026-12-31 299（+2）
 
 
 ---

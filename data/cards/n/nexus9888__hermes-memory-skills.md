@@ -1,6 +1,6 @@
 # nexus9888/hermes-memory-skills
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 53 · Python · 推送 2026-11-19 · [GitHub](https://github.com/nexus9888/hermes-memory-skills) · 个人维护
 
 **为 Hermes Agent 提供跨后端的记忆整理技能（三阶段 consolidation）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nexus9888/hermes-memory-skills 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-09", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-09", "2026-12-25", "2026-12-31"]
     y-axis "stars" 49 --> 54
     line [50, 51, 52, 53, 53]
 ```
 
-2026-11-30 50 → 2026-12-29 53（+3）
+2026-12-01 50 → 2026-12-31 53（+3）
 
 
 ---

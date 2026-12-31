@@ -1,6 +1,6 @@
 # sheeki03/analystOS
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 27 · Python · 推送 2026-07-07 · [GitHub](https://github.com/sheeki03/analystOS) · 个人维护
 
 **面向股票与加密货币的 AI 研究平台，含 Web UI 与 Notion 自动化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sheeki03/analystOS 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-31"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-30 26 → 2026-12-29 27（+1）
+2026-12-01 26 → 2026-12-31 27（+1）
 
 
 ---

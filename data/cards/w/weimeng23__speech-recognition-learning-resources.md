@@ -1,6 +1,6 @@
 # weimeng23/speech-recognition-learning-resources
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 80 · CC-BY-SA-4.0 · 推送 2026-04-01 · [GitHub](https://github.com/weimeng23/speech-recognition-learning-resources) · [官网](https://github.com/weimeng23/speech-recognition-learning-resources) · 个人维护 · 中文 README
 
 **语音识别学习资源清单：课程、书籍、论文、模型与工具包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC-BY-SA-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "weimeng23/speech-recognition-learning-resources 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 79 --> 81
     line [80, 80]
 ```
 
-2026-11-30 80 → 2026-12-29 80（+0）
+2026-12-01 80 → 2026-12-31 80（+0）
 
 
 ---

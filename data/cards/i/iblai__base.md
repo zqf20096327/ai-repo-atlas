@@ -1,6 +1,6 @@
 # iblai/base
 
-⭐ 218 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/iblai/base) · [官网](https://ibl.ai/join) · 组织维护
+⭐ 218 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/iblai/base) · [官网](https://ibl.ai/join) · 组织维护
 
 **开发者工具包：用 AI 编码代理在 ibl.ai 平台上搭建 AI 应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "iblai/base 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-18", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 216 --> 223
-    line [222, 221, 218, 217, 218, 218]
+    title "iblai/base 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-18", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 216 --> 222
+    line [221, 218, 217, 218, 218]
 ```
 
-2026-12-01 222 → 2026-12-30 218（-4）
+2026-12-02 221 → 2026-12-31 218（-3）
 
 
 ---

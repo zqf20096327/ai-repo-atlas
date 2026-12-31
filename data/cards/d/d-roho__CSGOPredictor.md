@@ -1,6 +1,6 @@
 # d-roho/CSGOPredictor
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Python · 推送 2026-05-05 · [GitHub](https://github.com/d-roho/CSGOPredictor) · 个人维护
 
 **为 CS:GO 观赛生成实时回合胜负概率预测的 Python 程序**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "d-roho/CSGOPredictor 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # bmacbuilds/instagram-skill
 
-⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/bmacbuilds/instagram-skill) · [官网](https://www.bmacbuilds.us/instagram-skill) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/bmacbuilds/instagram-skill) · [官网](https://www.bmacbuilds.us/instagram-skill) · 个人维护
 
 **为 Instagram 创作者用 Claude/ChatGPT 撰写内容的技能集**
 
@@ -40,6 +40,18 @@
 
 > L3: Write Instagram reels, captions, carousels and stories with Claude or ChatGPT. These 14 free Instagram skills also p
 > L48: **Does it post to Instagram for me?** No. It writes each reel, caption, reply and DM, and you post it yourself.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bmacbuilds/instagram-skill 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

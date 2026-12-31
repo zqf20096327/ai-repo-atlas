@@ -1,6 +1,6 @@
 # DevnorsAI/devnors-data-mcp
 
-⭐ 1,024 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DevnorsAI/devnors-data-mcp) · [官网](https://data.devnors.com/docs/sdk) · 组织维护 · 中文 README
+⭐ 1,028 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DevnorsAI/devnors-data-mcp) · [官网](https://data.devnors.com/docs/sdk) · 组织维护 · 中文 README
 
 **MCP Server：让 AI Agent 用一个 API Key 调用中国法律/企业/科研等数据**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "DevnorsAI/devnors-data-mcp 星数(近 7 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 967 --> 1029
-    line [972, 978, 988, 994, 997, 1002, 1024]
+    title "DevnorsAI/devnors-data-mcp 星数(近 8 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 967 --> 1033
+    line [972, 978, 988, 994, 997, 1002, 1024, 1028]
 ```
 
-2026-12-23 972 → 2026-12-30 1,024（+52）
+2026-12-23 972 → 2026-12-31 1,028（+56）
 
 
 ---

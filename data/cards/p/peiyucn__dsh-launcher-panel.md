@@ -46,12 +46,12 @@ VS Code 扩展，通过 dsh 的公共入口（pnpm 托管安装或源码 checkou
 ```mermaid
 xychart-beta
     title "peiyucn/dsh-launcher-panel 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-01 18 → 2026-12-30 18（+0）
+2026-12-02 18 → 2026-12-31 18（+0）
 
 
 ---

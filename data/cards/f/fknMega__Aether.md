@@ -1,6 +1,6 @@
 # fknMega/Aether
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 190 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/fknMega/Aether) · [官网](https://aetheria.tools) · 个人维护
 
 **桌面 AI OSINT agent：输入线索自动侦查并构建知识图谱**
 
@@ -11,7 +11,7 @@ Electron 桌面应用，接收姓名、邮箱、用户名、域名或照片作�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Electron 桌面应用，接收姓名、邮箱、用户名、域名或照片作�
 ```mermaid
 xychart-beta
     title "fknMega/Aether 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 188 --> 191
     line [189, 190, 190]
 ```
 
-2026-12-16 189 → 2026-12-29 190（+1）
+2026-12-16 189 → 2026-12-31 190（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # leeguooooo/shikigami
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/leeguooooo/shikigami) · [官网](https://shikigami.leeguoo.com) · 个人维护 · 中文 README
+⭐ 25 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/leeguooooo/shikigami) · [官网](https://shikigami.leeguoo.com) · 个人维护 · 中文 README
 
 **飞书/Lark 个人 AI 代答与编码任务交接助手**
 
@@ -41,6 +41,18 @@
 > L29: - **Light to run.** One program on your own computer. It brings no model: replies and code are written by the AI to
 > L87: - **Platforms handle conversation.** Each one is an adapter over the platform's own CLI, signed in as you: lark-cli
 > L88: - **Shikigami tracks the handoff.** Local SQLite records events, approvals, runs, outgoing messages and audit histo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "leeguooooo/shikigami 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 22 --> 26
+    line [23, 25]
+```
+
+2026-12-30 23 → 2026-12-31 25（+2）
 
 
 ---

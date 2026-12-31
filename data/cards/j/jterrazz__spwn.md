@@ -1,6 +1,6 @@
 # jterrazz/spwn
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/jterrazz/spwn) · [官网](https://spwn.sh) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 AI agent 配置专属机器的声明式管理工具（macOS）**
 
@@ -11,7 +11,7 @@ Spwn 将一个 Machinefile 声明转换为可工作的机器（本机 Mac 或其
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

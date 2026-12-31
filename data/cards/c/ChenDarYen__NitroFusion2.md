@@ -1,6 +1,6 @@
 # ChenDarYen/NitroFusion2
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 75 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/ChenDarYen/NitroFusion2) · [官网](https://chendaryen.github.io/NitroFusion2.github.io/) · 组织维护
 
 **1–2 步文生图扩散模型，将对抗损失施加于 MMDiT 文本流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ChenDarYen/NitroFusion2 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-31"]
     y-axis "stars" 70 --> 76
     line [71, 72, 75, 75]
 ```
 
-2026-11-30 71 → 2026-12-29 75（+4）
+2026-12-01 71 → 2026-12-31 75（+4）
 
 
 ---

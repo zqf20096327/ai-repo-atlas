@@ -1,6 +1,6 @@
 # niazoys/PlatonicTransformers
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 67 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/niazoys/PlatonicTransformers) · 组织维护
 
 **给科研人员提供具几何等变性的 Transformer 研究实现**
 
@@ -11,7 +11,7 @@ ICML 2026 论文的配套研究代码，实现 Platonic Transformer：通过 fra
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ ICML 2026 论文的配套研究代码，实现 Platonic Transformer：通过 fra
 ```mermaid
 xychart-beta
     title "niazoys/PlatonicTransformers 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-19", "2026-12-31"]
     y-axis "stars" 64 --> 68
     line [65, 66, 67, 67]
 ```
 
-2026-11-30 65 → 2026-12-29 67（+2）
+2026-12-01 65 → 2026-12-31 67（+2）
 
 
 ---

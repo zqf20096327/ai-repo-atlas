@@ -1,6 +1,6 @@
 # leduckhai/Wearable_LDF-FS
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · Jupyter Notebook · NOASSERTION · 推送 2026-07-09 · [GitHub](https://github.com/leduckhai/Wearable_LDF-FS) · [官网](https://arxiv.org/abs/2502.00973) · 组织维护
 
 **面向科研的 LDF+FS 可穿戴心理健康评估多模态数据集与基准**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "leduckhai/Wearable_LDF-FS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

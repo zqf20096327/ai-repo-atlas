@@ -1,6 +1,6 @@
 # linjian-ufo/comfyui-speed-minimaxH3
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 14 · Python · GPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/linjian-ufo/comfyui-speed-minimaxH3) · 个人维护 · 中文 README
 
 **MiniMax H3 视频生成专用的 ComfyUI 残差缓存加速节点**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "linjian-ufo/comfyui-speed-minimaxH3 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

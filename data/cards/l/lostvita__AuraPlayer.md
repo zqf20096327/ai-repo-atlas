@@ -1,6 +1,6 @@
 # lostvita/AuraPlayer
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 100 · TypeScript · NOASSERTION · 推送 2026-08-19 · [GitHub](https://github.com/lostvita/AuraPlayer) · 个人维护 · 中文 README
 
 **AI Agent 驱动的 B站音频播放器，支持云端搜索转 MP3**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lostvita/AuraPlayer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 99 --> 102
     line [101, 100, 100]
 ```
 
-2026-11-30 101 → 2026-12-29 100（-1）
+2026-12-01 101 → 2026-12-31 100（-1）
 
 
 ---

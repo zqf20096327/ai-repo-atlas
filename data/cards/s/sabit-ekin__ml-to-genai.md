@@ -1,6 +1,6 @@
 # sabit-ekin/ml-to-genai
 
-⭐ 4 · HTML · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/sabit-ekin/ml-to-genai) · [官网](https://sabit-ekin.github.io/ml-to-genai/) · 组织维护
+⭐ 4 · HTML · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/sabit-ekin/ml-to-genai) · [官网](https://sabit-ekin.github.io/ml-to-genai/) · 组织维护
 
 **机器学习到生成式 AI 的开源互动课程笔记与幻灯片**
 
@@ -46,12 +46,12 @@ Texas A&M 大学 ENTC 689 / ESET 489 课程的开源教材网站：覆盖线性�
 ```mermaid
 xychart-beta
     title "sabit-ekin/ml-to-genai 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-14", "2026-12-25", "2026-12-31"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-14 3 → 2026-12-30 4（+1）
+2026-12-14 3 → 2026-12-31 4（+1）
 
 
 ---

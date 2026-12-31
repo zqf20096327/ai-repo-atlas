@@ -1,6 +1,6 @@
 # fundwotsai2001/MIDI-SAG
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 33 · Python · Apache-2.0 · 推送 2026-05-30 · [GitHub](https://github.com/fundwotsai2001/MIDI-SAG) · 组织维护 · 中文 README
 
 **论文官方代码：由人声旋律生成全曲伴奏轨的生成管线**
 
@@ -11,7 +11,7 @@ MIDI-SAG 论文的官方代码：以人声旋律 MIDI 为条件生成伴奏轨�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ MIDI-SAG 论文的官方代码：以人声旋律 MIDI 为条件生成伴奏轨�
 ```mermaid
 xychart-beta
     title "fundwotsai2001/MIDI-SAG 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-30 33 → 2026-12-29 33（+0）
+2026-12-01 33 → 2026-12-31 33（+0）
 
 
 ---

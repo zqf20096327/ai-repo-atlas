@@ -1,6 +1,6 @@
 # jangviktor-web/wujutong
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 33 · HTML · MIT · 推送 2026-08-23 · [GitHub](https://github.com/jangviktor-web/wujutong) · [官网](https://jangviktor-web.github.io/wujutong/) · 个人维护 · 中文 README
 
 **温病学派吴鞠通中医知识 Skill：供 AI 角色扮演与辨证参考**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jangviktor-web/wujutong 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-12", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 26 --> 33
-    line [27, 28, 29, 30, 31, 32, 32]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-12", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 26 --> 34
+    line [27, 28, 29, 30, 31, 32, 33]
 ```
 
-2026-11-30 27 → 2026-12-29 32（+5）
+2026-12-01 27 → 2026-12-31 33（+6）
 
 
 ---

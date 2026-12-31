@@ -1,6 +1,6 @@
 # kylezhu88/TriDrake
 
-⭐ 3 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kylezhu88/TriDrake) · [官网](https://x.com/KylezResearch) · 个人维护
+⭐ 10 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kylezhu88/TriDrake) · [官网](https://x.com/KylezResearch) · 个人维护
 
 **骁龙 X2 笔记本上 NPU+GPU+CPU 协同运行 Qwen 35B 本地模型**
 
@@ -39,6 +39,18 @@
 
 > L5: An inference engine currently optimized for one model on one family of chips: **Qwen4-35B-A3B on the Snapdragon X2 E
 > L94: |**OpenAI API,** for chat programs and coding tools|`http://127.0.0.1:8484/v1`|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kylezhu88/TriDrake 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 11
+    line [3, 10]
+```
+
+2026-12-30 3 → 2026-12-31 10（+7）
 
 
 ---

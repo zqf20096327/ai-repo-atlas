@@ -1,6 +1,6 @@
 # Ta0p1/ResolveLab
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 104 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Ta0p1/ResolveLab) · 个人维护 · 中文 README
 
 **为 LLM agent 提供带故障注入与副作用判分的评估环境**
 
@@ -11,7 +11,7 @@ ResolveLab 向真实 HTTP 服务注入丢失确认、412 冲突、429 限流、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ ResolveLab 向真实 HTTP 服务注入丢失确认、412 冲突、429 限流、�
 ```mermaid
 xychart-beta
     title "Ta0p1/ResolveLab 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-11-30 104 → 2026-12-29 104（+0）
+2026-12-01 104 → 2026-12-31 104（+0）
 
 
 ---

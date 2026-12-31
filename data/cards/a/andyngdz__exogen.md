@@ -41,6 +41,18 @@ ExoGen 是一个隐私导向的桌面应用，用户从 HuggingFace 浏览并下
 > L11: ExoGen is a privacy-focused desktop application that lets you generate AI images completely offline on your own mac
 > L23: - 🎨 **AI Image Generation** - Create images from text prompts using Stable Diffusion models
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "andyngdz/exogen 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b85373d77489` · [字段定义](../../DATASET.md)*

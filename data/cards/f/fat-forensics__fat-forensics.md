@@ -1,6 +1,6 @@
 # fat-forensics/fat-forensics
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 77 · Python · BSD-3-Clause · 推送 2026-04-13 · [GitHub](https://github.com/fat-forensics/fat-forensics) · [官网](https://fat-forensics.org) · 组织维护
 
 **评估预测系统公平性、问责性与透明度的 Python 工具箱**
 
@@ -11,7 +11,7 @@ FAT Forensics（fatf）是基于 SciPy/NumPy 的 Python 工具箱，针对数据
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ FAT Forensics（fatf）是基于 SciPy/NumPy 的 Python 工具箱，针对数据
 ```mermaid
 xychart-beta
     title "fat-forensics/fat-forensics 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 76 --> 79
-    line [77, 78, 78]
+    line [77, 78, 77]
 ```
 
-2026-11-30 77 → 2026-12-29 78（+1）
+2026-12-01 77 → 2026-12-31 77（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # torvexlabs/lynxtsr
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/torvexlabs/lynxtsr) · [官网](https://torvexlabs-lynxtsr.static.hf.space/) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/torvexlabs/lynxtsr) · [官网](https://torvexlabs-lynxtsr.static.hf.space/) · 个人维护
 
 **从表格图片一次推理出行列与合并单元格结构的轻量模型库**
 
@@ -44,13 +44,13 @@ LynxTSR 是表格结构识别库：一次前向预测行线与列线并合并跨
 
 ```mermaid
 xychart-beta
-    title "torvexlabs/lynxtsr 星数(近 7 点)"
-    x-axis ["2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 4 --> 15
-    line [5, 6, 8, 9, 10, 11, 14]
+    title "torvexlabs/lynxtsr 星数(近 8 点)"
+    x-axis ["2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 16
+    line [5, 6, 8, 9, 10, 11, 14, 15]
 ```
 
-2026-12-10 5 → 2026-12-30 14（+9）
+2026-12-10 5 → 2026-12-31 15（+10）
 
 
 ---

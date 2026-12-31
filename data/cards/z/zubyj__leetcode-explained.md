@@ -45,12 +45,12 @@ Chrome/Firefox 浏览器扩展，在 LeetCode 题目页注入功能：Python/Jav
 ```mermaid
 xychart-beta
     title "zubyj/leetcode-explained 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
     y-axis "stars" 113 --> 116
     line [115, 114, 114]
 ```
 
-2026-12-01 115 → 2026-12-30 114（-1）
+2026-12-02 115 → 2026-12-31 114（-1）
 
 
 ---

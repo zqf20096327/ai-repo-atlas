@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "bassrehab/ISO8583-Simulator 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "bassrehab/ISO8583-Simulator 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 58 --> 61
-    line [60, 59]
+    line [60, 59, 59]
 ```
 
-2026-12-01 60 → 2026-12-30 59（-1）
+2026-12-02 60 → 2026-12-31 59（-1）
 
 
 ---

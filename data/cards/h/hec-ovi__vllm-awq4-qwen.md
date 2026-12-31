@@ -1,6 +1,6 @@
 # hec-ovi/vllm-awq4-qwen
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 53 · Python · Unlicense · 推送 2026-05-10 · [GitHub](https://github.com/hec-ovi/vllm-awq4-qwen) · 组织维护
 
 **在 AMD Strix Halo iGPU 上以 AWQ-INT4+DFlash 部署 Qwen 3.6-27B 的 vLLM 配置**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Unlicense |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hec-ovi/vllm-awq4-qwen 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-30 53 → 2026-12-29 53（+0）
+2026-12-01 53 → 2026-12-31 53（+0）
 
 
 ---

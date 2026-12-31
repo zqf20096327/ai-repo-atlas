@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "jamesmurdza/awesome-ai-sandboxes 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-30"]
+    title "jamesmurdza/awesome-ai-sandboxes 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 8
-    line [3, 5, 7]
+    line [3, 5, 7, 7]
 ```
 
-2026-12-19 3 → 2026-12-30 7（+4）
+2026-12-19 3 → 2026-12-31 7（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # henrykbrzoska/bebok
 
-⭐ 17 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/henrykbrzoska/bebok) · 个人维护
+⭐ 17 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/henrykbrzoska/bebok) · 个人维护
 
 **本地优先的 AI 编程 Agent 与内置 IDE（Rust 引擎 + Tauri 桌面壳）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "henrykbrzoska/bebok 星数(近 6 点)"
-    x-axis ["2026-12-07", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-30"]
+    x-axis ["2026-12-07", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-31"]
     y-axis "stars" 9 --> 18
     line [10, 12, 14, 16, 17, 17]
 ```
 
-2026-12-07 10 → 2026-12-30 17（+7）
+2026-12-07 10 → 2026-12-31 17（+7）
 
 
 ---

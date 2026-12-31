@@ -1,6 +1,6 @@
 # Heman10x-NGU/bloodgate
 
-⭐ 4 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Heman10x-NGU/bloodgate) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Heman10x-NGU/bloodgate) · 个人维护
 
 **读取 LiteLLM 配置的 LLM 网关，以单二进制提供 OpenAI/Anthropic API**
 
@@ -39,6 +39,18 @@
 
 > L3: bloodgate is an LLM gateway that reads a LiteLLM config and serves the OpenAI and Anthropic APIs in
 > L4: front of your providers, as one 1.5 MB binary. It is written in
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Heman10x-NGU/bloodgate 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-30 4 → 2026-12-31 6（+2）
 
 
 ---

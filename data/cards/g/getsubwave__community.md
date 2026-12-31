@@ -1,6 +1,6 @@
 # getsubwave/community
 
-⭐ 10 · JavaScript · 推送 2026-12-29 · [GitHub](https://github.com/getsubwave/community) · [官网](https://www.getsubwave.com/skills) · 组织维护
+⭐ 11 · JavaScript · 推送 2026-12-30 · [GitHub](https://github.com/getsubwave/community) · [官网](https://www.getsubwave.com/skills) · 组织维护
 
 **SUB/WAVE AI 电台社区目录：技能、人设、节目与电台索引**
 
@@ -46,12 +46,12 @@ SUB/WAVE（带 AI DJ 的个人网络电台）的社区内容仓库，收录五�
 ```mermaid
 xychart-beta
     title "getsubwave/community 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-01 10 → 2026-12-30 10（+0）
+2026-12-02 10 → 2026-12-31 11（+1）
 
 
 ---

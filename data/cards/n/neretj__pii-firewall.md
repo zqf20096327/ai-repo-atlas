@@ -40,6 +40,18 @@ Python 库，在消息发送给 LLM 提供商前拦截敏感数据（姓名、�
 > L9: **Stop leaking PII into LLM APIs without breaking conversation context.**
 > L11: PII Firewall intercepts sensitive data before it reaches OpenAI, Anthropic, or any model provider, then restores it
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "neretj/pii-firewall 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-30 11 → 2026-12-31 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `54440548f80d` · [字段定义](../../DATASET.md)*

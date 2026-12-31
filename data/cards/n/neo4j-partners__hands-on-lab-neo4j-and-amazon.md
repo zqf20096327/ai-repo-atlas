@@ -1,6 +1,6 @@
 # neo4j-partners/hands-on-lab-neo4j-and-amazon
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 61 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/neo4j-partners/hands-on-lab-neo4j-and-amazon) · 组织维护
 
 **面向数据科学家的 Neo4j 与 Amazon Bedrock GraphRAG 实操教程**
 
@@ -11,7 +11,7 @@ Neo4j 合作方维护的动手实验（Hands-On Lab）教程仓库，主题为�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Neo4j 合作方维护的动手实验（Hands-On Lab）教程仓库，主题为�
 ```mermaid
 xychart-beta
     title "neo4j-partners/hands-on-lab-neo4j-and-amazon 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 59 --> 62
     line [60, 61, 61]
 ```
 
-2026-11-30 60 → 2026-12-29 61（+1）
+2026-12-01 60 → 2026-12-31 61（+1）
 
 
 ---

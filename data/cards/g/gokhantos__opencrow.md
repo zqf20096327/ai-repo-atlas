@@ -1,6 +1,6 @@
 # gokhantos/opencrow
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/gokhantos/opencrow) · 个人维护
 
 **自托管多 agent 平台：在 Telegram/WhatsApp/Web 运行专属 AI agent**
 
@@ -11,7 +11,7 @@ OpenCrow 是自托管的多 agent AI 平台，核心编排器以隔离子进程�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ OpenCrow 是自托管的多 agent AI 平台，核心编排器以隔离子进程�
 ```mermaid
 xychart-beta
     title "gokhantos/opencrow 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 24 --> 27
     line [26, 25, 25]
 ```
 
-2026-11-30 26 → 2026-12-29 25（-1）
+2026-12-01 26 → 2026-12-31 25（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # openai/openai-imagegen-demo
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 102 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/openai/openai-imagegen-demo) · 组织维护
 
 **拍照生成多风格人像图的 Next.js 演示应用，调用 OpenAI Image API**
 
@@ -11,7 +11,7 @@ OpenAI 官方提供的 Next.js 照相亭示例应用：用户拍摄或上传人�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ OpenAI 官方提供的 Next.js 照相亭示例应用：用户拍摄或上传人�
 ```mermaid
 xychart-beta
     title "openai/openai-imagegen-demo 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-31"]
     y-axis "stars" 96 --> 103
     line [97, 98, 100, 101, 102, 102]
 ```
 
-2026-11-30 97 → 2026-12-29 102（+5）
+2026-12-01 97 → 2026-12-31 102（+5）
 
 
 ---

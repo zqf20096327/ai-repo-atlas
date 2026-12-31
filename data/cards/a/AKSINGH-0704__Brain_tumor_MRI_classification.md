@@ -1,6 +1,6 @@
 # AKSINGH-0704/Brain_tumor_MRI_classification
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Jupyter Notebook · 推送 2026-05-18 · [GitHub](https://github.com/AKSINGH-0704/Brain_tumor_MRI_classification) · 个人维护
 
 **脑瘤 MRI 四分类的 CNN vs ResNet50 对比实验管线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AKSINGH-0704/Brain_tumor_MRI_classification 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-30 16 → 2026-12-29 17（+1）
+2026-12-01 16 → 2026-12-31 17（+1）
 
 
 ---

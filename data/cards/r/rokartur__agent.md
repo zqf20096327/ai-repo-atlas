@@ -1,6 +1,6 @@
 # rokartur/agent
 
-⭐ 30 · Rust · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/rokartur/agent) · [官网](https://agent.rokartur.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **单二进制 Rust 编码 agent CLI：复用已购订阅并支持回滚**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

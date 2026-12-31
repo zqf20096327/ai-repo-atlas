@@ -1,6 +1,6 @@
 # Lichfa0405/cyrene-mind
 
-⭐ 3 · Python · 推送 2026-12-29 · [GitHub](https://github.com/Lichfa0405/cyrene-mind) · 个人维护 · 中文 README
+⭐ 3 · Python · 推送 2026-12-30 · [GitHub](https://github.com/Lichfa0405/cyrene-mind) · 个人维护 · 中文 README
 
 **给长期陪伴 Agent 提供记忆召回与认知推理的框架**
 
@@ -39,6 +39,18 @@ Cyrene Mind 是一个面向长期陪伴与任务协作场景的认知框架，�
 
 > L11: 我们希望更换模型、会话或交互入口后，这些经历仍能延续。**Mind 负责理解、检索、推理、规划和复核。** 代码开发、浏览器操作和部署等具体工作由获得授权的外部 Agent 或工具执行。长期目标还包括稳定的人格、关系延续，以及从经
 > L18: |Mind Core · 认知内核|处理记忆召回、画像版本、来源追溯和承诺确认|Python 包独立于模型与宿主，实际身份映射由宿主提供|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lichfa0405/cyrene-mind 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # daviddwlee84/MachineLearningPractice
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 48 · Python · 推送 2026-11-23 · [GitHub](https://github.com/daviddwlee84/MachineLearningPractice) · 个人维护 · 中文 README
 
 **统计机器学习实践笔记：从零实现算法并配套资源清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "daviddwlee84/MachineLearningPractice 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-30 48 → 2026-12-29 48（+0）
+2026-12-01 48 → 2026-12-31 48（+0）
 
 
 ---

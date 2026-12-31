@@ -1,6 +1,6 @@
 # Mnstanchev/pi-codemode-kit
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Mnstanchev/pi-codemode-kit) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Mnstanchev/pi-codemode-kit) · 个人维护
 
 **为 pi 编码代理提供 Code Mode 工具包，解决 MCP 上下文膨胀**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mnstanchev/pi-codemode-kit 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-22", "2026-12-24", "2026-12-30"]
+    title "Mnstanchev/pi-codemode-kit 星数(近 5 点)"
+    x-axis ["2026-12-13", "2026-12-22", "2026-12-24", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 3, 4]
+    line [3, 4, 3, 4, 4]
 ```
 
-2026-12-13 3 → 2026-12-30 4（+1）
+2026-12-13 3 → 2026-12-31 4（+1）
 
 
 ---

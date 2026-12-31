@@ -1,6 +1,6 @@
 # drakestapleton/omega-helix
 
-⭐ 4 · Shell · MIT · 推送 2026-12-26 · [GitHub](https://github.com/drakestapleton/omega-helix) · 个人维护
+⭐ 4 · Shell · MIT · 推送 2026-12-29 · [GitHub](https://github.com/drakestapleton/omega-helix) · 个人维护
 
 **零 CUDA 依赖的 LLM 训练与推理引擎，运行于 Blackwell 硬件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "drakestapleton/omega-helix 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-30"]
+    x-axis ["2026-12-21", "2026-12-31"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-21 4 → 2026-12-30 4（+0）
+2026-12-21 4 → 2026-12-31 4（+0）
 
 
 ---

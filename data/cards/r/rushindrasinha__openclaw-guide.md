@@ -1,6 +1,6 @@
 # rushindrasinha/openclaw-guide
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 28 · CSS · 推送 2026-10-14 · [GitHub](https://github.com/rushindrasinha/openclaw-guide) · 个人维护
 
 **OpenClaw 自托管 AI agent 的实践指南与工具链手册**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rushindrasinha/openclaw-guide 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-29"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 27]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-31"]
+    y-axis "stars" 24 --> 29
+    line [25, 26, 27, 28]
 ```
 
-2026-11-30 25 → 2026-12-29 27（+2）
+2026-12-01 25 → 2026-12-31 28（+3）
 
 
 ---

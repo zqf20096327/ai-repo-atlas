@@ -1,6 +1,6 @@
 # iur33/daybites
 
-⭐ 8 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/iur33/daybites) · 个人维护 · 中文 README
+⭐ 49 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/iur33/daybites) · 个人维护 · 中文 README
 
 **中文对话式饮食记录 Agent：拍照语音记餐，确认后入账**
 
@@ -40,6 +40,18 @@
 > L13: 食迹是一个支持文字、照片和语音的开源饮食记录 Agent。你可以拍下餐前和餐后的盘子，补一句「米饭只吃了一半」，核对食物、份量和营养估算，再把这顿饭记进账本。网页和 Android 客户端连接同一服务时共享账号和账本。
 > L116: Next.js 提供网页和同源 API 转发。FastAPI 负责组装上下文、调用模型和校验结果。模型可以提出改动，服务端负责检查用户确认的是哪一版、原记录是否仍然有效。
 > L62: |① 在终端回放一次改餐|Python 3.12|不需要，示例已包含模型响应|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iur33/daybites 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 53
+    line [8, 49]
+```
+
+2026-12-30 8 → 2026-12-31 49（+41）
 
 
 ---

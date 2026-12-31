@@ -1,6 +1,6 @@
 # flatland-association/flatland-rl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 80 · Jupyter Notebook · MIT · 推送 2026-12-30 · [GitHub](https://github.com/flatland-association/flatland-rl) · [官网](https://flatland-association.github.io/flatland-book/) · 组织维护
 
 **多智能体强化学习算法开发与比较的网格世界环境工具包**
 
@@ -11,7 +11,7 @@ Flatland 是开源的强化学习环境工具包，用于在网格世界（含�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Flatland 是开源的强化学习环境工具包，用于在网格世界（含�
 ```mermaid
 xychart-beta
     title "flatland-association/flatland-rl 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
     y-axis "stars" 78 --> 81
     line [79, 80, 80]
 ```
 
-2026-11-30 79 → 2026-12-29 80（+1）
+2026-12-01 79 → 2026-12-31 80（+1）
 
 
 ---

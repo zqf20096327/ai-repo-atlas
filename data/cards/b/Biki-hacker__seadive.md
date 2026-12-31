@@ -1,6 +1,6 @@
 # Biki-hacker/seadive
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Biki-hacker/seadive) · [官网](https://biki-hacker.github.io/seadive/) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Biki-hacker/seadive) · [官网](https://biki-hacker.github.io/seadive/) · 个人维护
 
 **Windows 原生 computer-use agent：观察桌面、AI 规划、本地执行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Biki-hacker/seadive 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-25", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-25 3 → 2026-12-30 4（+1）
+2026-12-25 3 → 2026-12-31 5（+2）
 
 
 ---

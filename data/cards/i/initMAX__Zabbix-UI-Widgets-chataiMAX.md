@@ -41,6 +41,18 @@ chataiMAX 是 Zabbix 前端的 AI 聊天小部件，让运维人员在仪表盘�
 > L8: Ask about your infrastructure without leaving the board - a server-proxied chat with OpenAI, Gemini, Claude or your 
 > L99: |AI chat on the dashboard (server-proxied, key never in browser)|✅|✅|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "initMAX/Zabbix-UI-Widgets-chataiMAX 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-30 13 → 2026-12-31 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `00b457097da1` · [字段定义](../../DATASET.md)*

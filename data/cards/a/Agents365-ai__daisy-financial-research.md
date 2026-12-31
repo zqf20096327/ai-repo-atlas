@@ -1,6 +1,6 @@
 # Agents365-ai/daisy-financial-research
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 29 · Python · 推送 2026-05-17 · [GitHub](https://github.com/Agents365-ai/daisy-financial-research) · 个人维护 · 中文 README
 
 **面向 AI agent 的股票研究技能：计划→取数→校验→报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Agents365-ai/daisy-financial-research 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 29（+0）
 
 
 ---

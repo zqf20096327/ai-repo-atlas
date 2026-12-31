@@ -1,6 +1,6 @@
 # FrancescoXX/rustcrab
 
-⭐ 538 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/FrancescoXX/rustcrab) · [官网](https://rustcrab.com) · 个人维护
+⭐ 539 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/FrancescoXX/rustcrab) · [官网](https://rustcrab.com) · 个人维护
 
 **面向 Rust 学习者的开源资源网站（Next.js 应用）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "FrancescoXX/rustcrab 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 533 --> 539
-    line [534, 535, 536, 535, 536, 537, 538]
+    title "FrancescoXX/rustcrab 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-24", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 533 --> 540
+    line [534, 535, 536, 535, 536, 537, 538, 539]
 ```
 
-2026-12-01 534 → 2026-12-30 538（+4）
+2026-12-02 534 → 2026-12-31 539（+5）
 
 
 ---

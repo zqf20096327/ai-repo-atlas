@@ -1,6 +1,6 @@
 # u-Kuro/Kanshi-Anime-Recommender
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 41 · Svelte · 推送 2026-12-22 · [GitHub](https://github.com/u-Kuro/Kanshi-Anime-Recommender) · [官网](https://kanshi-alpha.vercel.app) · 个人维护
 
 **面向动漫画轻小说爱好者的个性化推荐系统（网页与安卓应用）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "u-Kuro/Kanshi-Anime-Recommender 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-19", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-12-19 41 → 2026-12-29 41（+0）
+2026-12-19 41 → 2026-12-31 41（+0）
 
 
 ---

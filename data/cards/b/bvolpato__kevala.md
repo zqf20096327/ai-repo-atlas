@@ -1,6 +1,6 @@
 # bvolpato/kevala
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/bvolpato/kevala) · [官网](https://bvolpato.github.io/kevala/) · 个人维护
 
 **让网页在用户本地运行决策模型的 Rust/WASM 引擎**
 
@@ -11,7 +11,7 @@ kevala 是一个零依赖的 Rust 引擎，编译为 WebAssembly 并附带 WebGP
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ kevala 是一个零依赖的 Rust 引擎，编译为 WebAssembly 并附带 WebGP
 ```mermaid
 xychart-beta
     title "bvolpato/kevala 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-10-18", "2026-12-21", "2026-12-31"]
     y-axis "stars" 8 --> 11
     line [9, 10, 10]
 ```
 
-2026-10-18 9 → 2026-12-29 10（+1）
+2026-10-18 9 → 2026-12-31 10（+1）
 
 
 ---

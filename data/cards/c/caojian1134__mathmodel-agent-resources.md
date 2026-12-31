@@ -1,6 +1,6 @@
 # caojian1134/mathmodel-agent-resources
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/caojian1134/mathmodel-agent-resources) · 个人维护 · 中文 README
 
 **数学建模 AI agent/技能/工具的分类目录（32 个项目）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "caojian1134/mathmodel-agent-resources 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_Kronos
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 44 · Python · 推送 2026-07-28 · [GitHub](https://github.com/47thtechcorner/RayCodes_Kronos) · [官网](https://youtu.be/AdtyZJ7rxsk) · 个人维护
 
 **面向印度散户的 K 线预测与本地 LLM 解读顾问**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "47thtechcorner/RayCodes_Kronos 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-25", "2026-12-31"]
     y-axis "stars" 41 --> 45
     line [42, 43, 44, 44]
 ```
 
-2026-11-30 42 → 2026-12-29 44（+2）
+2026-12-01 42 → 2026-12-31 44（+2）
 
 
 ---

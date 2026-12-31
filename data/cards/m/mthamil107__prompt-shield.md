@@ -1,6 +1,6 @@
 # mthamil107/prompt-shield
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mthamil107/prompt-shield) · [官网](https://mthamil107.github.io/prompt-shield/) · 个人维护
 
 **为 LLM 应用拦截提示注入攻击的开源检测层**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mthamil107/prompt-shield 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-24", "2026-12-31"]
     y-axis "stars" 20 --> 26
     line [21, 22, 23, 24, 25, 25]
 ```
 
-2026-11-30 21 → 2026-12-29 25（+4）
+2026-12-01 21 → 2026-12-31 25（+4）
 
 
 ---

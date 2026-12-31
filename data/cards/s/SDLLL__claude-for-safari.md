@@ -1,6 +1,6 @@
 # SDLLL/claude-for-safari
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 117 · JavaScript · MIT · 推送 2026-08-04 · [GitHub](https://github.com/SDLLL/claude-for-safari) · [官网](https://safari.skilljam.dev) · 个人维护 · 中文 README
 
 **让 AI Agent 通过 AppleScript 直接控制 macOS Safari 的技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SDLLL/claude-for-safari 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-20", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-20", "2026-12-28", "2026-12-31"]
     y-axis "stars" 114 --> 120
-    line [115, 116, 117, 118, 119, 118, 118]
+    line [115, 116, 117, 118, 119, 118, 117]
 ```
 
-2026-11-30 115 → 2026-12-29 118（+3）
+2026-12-01 115 → 2026-12-31 117（+2）
 
 
 ---

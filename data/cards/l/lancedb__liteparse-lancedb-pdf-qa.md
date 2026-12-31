@@ -1,6 +1,6 @@
 # lancedb/liteparse-lancedb-pdf-qa
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · 推送 2026-06-30 · [GitHub](https://github.com/lancedb/liteparse-lancedb-pdf-qa) · 组织维护
 
 **把视觉型 PDF 报告解析为本地 LanceDB 多模态证据库并评测检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lancedb/liteparse-lancedb-pdf-qa 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

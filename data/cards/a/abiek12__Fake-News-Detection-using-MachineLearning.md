@@ -1,6 +1,6 @@
 # abiek12/Fake-News-Detection-using-MachineLearning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 48 · Jupyter Notebook · 推送 2026-08-05 · [GitHub](https://github.com/abiek12/Fake-News-Detection-using-MachineLearning) · 个人维护
 
 **基于机器学习的假新闻检测项目，含 Flask 实时预测 Web 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "abiek12/Fake-News-Detection-using-MachineLearning 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
-    y-axis "stars" 45 --> 48
-    line [46, 47, 47]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-31"]
+    y-axis "stars" 45 --> 49
+    line [46, 47, 48]
 ```
 
-2026-11-30 46 → 2026-12-29 47（+1）
+2026-12-01 46 → 2026-12-31 48（+2）
 
 
 ---

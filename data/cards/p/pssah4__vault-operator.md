@@ -1,6 +1,6 @@
 # pssah4/vault-operator
 
-⭐ 269 · TypeScript · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/pssah4/vault-operator) · [官网](https://pssah4.github.io/vault-operator/) · 个人维护 · 中文 README
+⭐ 270 · TypeScript · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/pssah4/vault-operator) · [官网](https://pssah4.github.io/vault-operator/) · 个人维护 · 中文 README
 
 **Obsidian 知识库内的智能体 AI 操作层插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "pssah4/vault-operator 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 266 --> 270
-    line [267, 268, 269, 269]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 266 --> 271
+    line [267, 268, 269, 270]
 ```
 
-2026-12-01 267 → 2026-12-30 269（+2）
+2026-12-02 267 → 2026-12-31 270（+3）
 
 
 ---

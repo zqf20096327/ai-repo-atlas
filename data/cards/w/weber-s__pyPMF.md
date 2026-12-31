@@ -1,6 +1,6 @@
 # weber-s/pyPMF
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Python · 推送 2026-03-06 · [GitHub](https://github.com/weber-s/pyPMF) · 个人维护
 
 **读取 EPA PMF5 输出并做后处理与绘图的 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "weber-s/pyPMF 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

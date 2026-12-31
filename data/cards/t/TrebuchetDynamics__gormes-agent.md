@@ -1,6 +1,6 @@
 # TrebuchetDynamics/gormes-agent
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Go · 推送 2026-11-05 · [GitHub](https://github.com/TrebuchetDynamics/gormes-agent) · [官网](https://gormes.ai) · 组织维护
 
 **Go 单二进制 agent 运行时，便携运行 Hermes 兼容代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TrebuchetDynamics/gormes-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

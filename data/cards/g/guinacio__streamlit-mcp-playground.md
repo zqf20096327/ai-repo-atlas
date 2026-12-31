@@ -1,6 +1,6 @@
 # guinacio/streamlit-mcp-playground
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/guinacio/streamlit-mcp-playground) · 个人维护
 
 **本地 MCP 服务器试用工具：运行工具、读资源、逐步查看模型调用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "guinacio/streamlit-mcp-playground 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-31"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-12-26 50 → 2026-12-29 50（+0）
+2026-12-26 50 → 2026-12-31 50（+0）
 
 
 ---

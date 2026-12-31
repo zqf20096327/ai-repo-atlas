@@ -1,6 +1,6 @@
 # hec-ovi/vllm-qwen
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · Python · Unlicense · 推送 2026-04-26 · [GitHub](https://github.com/hec-ovi/vllm-qwen) · 个人维护
 
 **AMD Strix Halo 上用 vLLM 提供 Qwen3.6-27B BF16 推理服务的 Docker 方案**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Unlicense |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hec-ovi/vllm-qwen 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

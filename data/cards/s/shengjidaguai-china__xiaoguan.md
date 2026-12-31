@@ -1,6 +1,6 @@
 # shengjidaguai-china/xiaoguan
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 50 · Python · NOASSERTION · 推送 2026-09-01 · [GitHub](https://github.com/shengjidaguai-china/xiaoguan) · 个人维护 · 中文 README
 
 **面向 B 端销售的 Codex Skill：客户心理判断与成交策略助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shengjidaguai-china/xiaoguan 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-10", "2026-12-31"]
     y-axis "stars" 47 --> 51
     line [48, 49, 50, 50]
 ```
 
-2026-11-30 48 → 2026-12-29 50（+2）
+2026-12-01 48 → 2026-12-31 50（+2）
 
 
 ---

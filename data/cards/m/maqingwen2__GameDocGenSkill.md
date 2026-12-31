@@ -1,6 +1,6 @@
 # maqingwen2/GameDocGenSkill
 
-⭐ 12 · Python · 推送 2026-04-23 · [GitHub](https://github.com/maqingwen2/GameDocGenSkill) · 个人维护 · 中文 README
+⭐ 13 · Python · 推送 2026-04-23 · [GitHub](https://github.com/maqingwen2/GameDocGenSkill) · 个人维护 · 中文 README
 
 **游戏策划的 AI 技能：截图/视频自动仿写策划案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "maqingwen2/GameDocGenSkill 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-31"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-12-01 11 → 2026-12-30 12（+1）
+2026-12-02 11 → 2026-12-31 13（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # tysonchamp/Small-AI-Agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/tysonchamp/Small-AI-Agent) · 个人维护
 
 **自托管个人 AI 助手：Telegram 机器人 + Web 面板，本地 Ollama 驱动**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tysonchamp/Small-AI-Agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 25 --> 28
+    line [27, 26]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 26（-1）
 
 
 ---

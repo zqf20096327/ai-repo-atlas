@@ -1,6 +1,6 @@
 # audeering/audformat
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/audeering/audformat) · [官网](https://audeering.github.io/audformat/) · 组织维护
 
 **媒体文件与标注的存储格式规范及 Python 参考实现**
 
@@ -11,7 +11,7 @@ audformat 定义音频、视频、文本等媒体数据与对应标注的统一�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ audformat 定义音频、视频、文本等媒体数据与对应标注的统一�
 ```mermaid
 xychart-beta
     title "audeering/audformat 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-30 13 → 2026-12-29 14（+1）
+2026-12-01 13 → 2026-12-31 14（+1）
 
 
 ---

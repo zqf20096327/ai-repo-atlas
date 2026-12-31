@@ -1,6 +1,6 @@
 # legostin/jev-mcp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/legostin/jev-mcp) · [官网](https://legostin.github.io/jev-mcp/) · 个人维护
 
 **MCP 服务器：让 Claude Code 等 agent 用 JEV 模型驱动真实 Chrome**
 
@@ -11,7 +11,7 @@ jev-mcp 是一个 Model Context Protocol 服务器，配合 JEV（TypeSafe Syste
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ jev-mcp 是一个 Model Context Protocol 服务器，配合 JEV（TypeSafe Syste
 ```mermaid
 xychart-beta
     title "legostin/jev-mcp 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-10-28", "2026-12-09", "2026-12-31"]
     y-axis "stars" 4 --> 11
     line [5, 10, 10]
 ```
 
-2026-10-27 5 → 2026-12-29 10（+5）
+2026-10-28 5 → 2026-12-31 10（+5）
 
 
 ---

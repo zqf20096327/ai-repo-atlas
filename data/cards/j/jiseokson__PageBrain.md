@@ -1,6 +1,6 @@
 # jiseokson/PageBrain
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · 推送 2026-12-12 · [GitHub](https://github.com/jiseokson/PageBrain) · [官网](https://www.youtube.com/watch?v=OtP-kwvESks&t=379s) · 个人维护
 
 **单 GPU 上轻量 LLM 推理服务系统，自研 PagedAttention 与分页 KV 缓存**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jiseokson/PageBrain 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

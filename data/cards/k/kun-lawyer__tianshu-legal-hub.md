@@ -1,6 +1,6 @@
 # kun-lawyer/tianshu-legal-hub
 
-⭐ 21 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kun-lawyer/tianshu-legal-hub) · 个人维护 · 中文 README
+⭐ 22 · HTML · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kun-lawyer/tianshu-legal-hub) · 个人维护 · 中文 README
 
 **律师自用的后台自动化中台：杂务交给 Agent，拍板时点一下**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kun-lawyer/tianshu-legal-hub 星数(近 7 点)"
-    x-axis ["2026-12-14", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-26", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 11 --> 22
-    line [12, 13, 14, 15, 20, 21, 21]
+    x-axis ["2026-12-14", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-26", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 11 --> 23
+    line [12, 13, 14, 15, 20, 21, 22]
 ```
 
-2026-12-14 12 → 2026-12-30 21（+9）
+2026-12-14 12 → 2026-12-31 22（+10）
 
 
 ---

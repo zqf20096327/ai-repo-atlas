@@ -1,6 +1,6 @@
 # MinusZoneAI/ComfyUI-TrainTools-MZ
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 66 · Python · 推送 2026-04-08 · [GitHub](https://github.com/MinusZoneAI/ComfyUI-TrainTools-MZ) · 个人维护 · 中文 README
 
 **在 ComfyUI 中进行 LoRA 微调的自定义节点集**
 
@@ -45,12 +45,12 @@ ComfyUI 自定义节点集合，将 kohya-ss/sd-scripts 训练流程封装为节
 ```mermaid
 xychart-beta
     title "MinusZoneAI/ComfyUI-TrainTools-MZ 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 65 --> 67
     line [66, 66]
 ```
 
-2026-11-30 66 → 2026-12-29 66（+0）
+2026-12-01 66 → 2026-12-31 66（+0）
 
 
 ---

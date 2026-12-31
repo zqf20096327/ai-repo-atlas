@@ -1,6 +1,6 @@
 # dwebagents/AgentPipe
 
-⭐ 205 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/dwebagents/AgentPipe) · [官网](https://dwebagents.github.io/AgentPipe/) · 组织维护
+⭐ 205 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dwebagents/AgentPipe) · [官网](https://dwebagents.github.io/AgentPipe/) · 组织维护
 
 **面向 agent 与 dweb 应用的多线程任务执行与优化引擎**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "dwebagents/AgentPipe 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-14", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-14", "2026-12-31"]
     y-axis "stars" 204 --> 207
     line [206, 205, 205]
 ```
 
-2026-12-01 206 → 2026-12-30 205（-1）
+2026-12-02 206 → 2026-12-31 205（-1）
 
 
 ---

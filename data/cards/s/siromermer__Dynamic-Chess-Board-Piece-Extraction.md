@@ -1,6 +1,6 @@
 # siromermer/Dynamic-Chess-Board-Piece-Extraction
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 65 · Jupyter Notebook · 推送 2026-05-05 · [GitHub](https://github.com/siromermer/Dynamic-Chess-Board-Piece-Extraction) · [官网](https://visionbrick.com/how-to-extract-chess-positions-from-any-photo/) · 个人维护
 
 **从照片/实时视频提取棋盘局面并转为 FEN 的视觉管线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "siromermer/Dynamic-Chess-Board-Piece-Extraction 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-11-30 65 → 2026-12-29 65（+0）
+2026-12-01 65 → 2026-12-31 65（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Carl-McBride-Ellis/TOBoML
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 63 · 推送 2026-08-18 · [GitHub](https://github.com/Carl-McBride-Ellis/TOBoML) · [官网](https://carl-mcbride-ellis.github.io/TOBoML/) · 个人维护
 
 **机器学习免费电子书（238页，含代码与实践资源链接）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Carl-McBride-Ellis/TOBoML 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-26", "2026-12-31"]
     y-axis "stars" 60 --> 64
     line [61, 62, 63, 63]
 ```
 
-2026-11-30 61 → 2026-12-29 63（+2）
+2026-12-01 61 → 2026-12-31 63（+2）
 
 
 ---

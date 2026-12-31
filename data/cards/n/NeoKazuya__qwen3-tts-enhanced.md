@@ -1,6 +1,6 @@
 # NeoKazuya/qwen3-tts-enhanced
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-02-02 · [GitHub](https://github.com/NeoKazuya/qwen3-tts-enhanced) · 个人维护
 
 **Qwen3-TTS 语音克隆增强图形界面，多参考样本与变体生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NeoKazuya/qwen3-tts-enhanced 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

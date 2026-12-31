@@ -1,6 +1,6 @@
 # mutablelogic/go-llm
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/mutablelogic/go-llm) · [官网](https://djthorpe.gitbook.io/go-llm) · 个人维护
+⭐ 14 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/mutablelogic/go-llm) · [官网](https://djthorpe.gitbook.io/go-llm) · 个人维护
 
 **Go 语言多供应商 LLM 工具与 SDK，统一 CLI/API/SDK 访问大模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mutablelogic/go-llm 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-01 14 → 2026-12-30 14（+0）
+2026-12-02 14 → 2026-12-31 14（+0）
 
 
 ---

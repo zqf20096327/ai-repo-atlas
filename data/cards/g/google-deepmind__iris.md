@@ -1,6 +1,6 @@
 # google-deepmind/iris
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/google-deepmind/iris) · 组织维护
 
 **分布式黑盒优化库：大规模进化方法训练神经网络**
 
@@ -11,7 +11,7 @@ Google DeepMind 开源的同步分布式零阶（黑盒）优化库，主要用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Google DeepMind 开源的同步分布式零阶（黑盒）优化库，主要用�
 ```mermaid
 xychart-beta
     title "google-deepmind/iris 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-30 26 → 2026-12-29 27（+1）
+2026-12-01 26 → 2026-12-31 27（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # calderbuild/MeetSpot
 
-⭐ 542 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/calderbuild/MeetSpot) · [官网](https://meetspot-irq2.onrender.com/) · 个人维护 · 中文 README
+⭐ 541 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/calderbuild/MeetSpot) · [官网](https://meetspot-irq2.onrender.com/) · 个人维护 · 中文 README
 
 **为多人聚会计算公平会面点并推荐场所的 AI Agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "calderbuild/MeetSpot 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-20", "2026-12-30"]
+    title "calderbuild/MeetSpot 星数(近 4 点)"
+    x-axis ["2026-12-16", "2026-12-20", "2026-12-30", "2026-12-31"]
     y-axis "stars" 540 --> 543
-    line [542, 541, 542]
+    line [542, 541, 542, 541]
 ```
 
-2026-12-16 542 → 2026-12-30 542（+0）
+2026-12-16 542 → 2026-12-31 541（-1）
 
 
 ---

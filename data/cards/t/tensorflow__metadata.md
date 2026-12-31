@@ -1,6 +1,6 @@
 # tensorflow/metadata
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 111 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/tensorflow/metadata) · 组织维护
 
 **为 TensorFlow 机器学习训练提供标准元数据表示的 Python 库**
 
@@ -11,7 +11,7 @@ TensorFlow Metadata 定义用于 TensorFlow 模型训练的元数据标准序列
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ TensorFlow Metadata 定义用于 TensorFlow 模型训练的元数据标准序列
 ```mermaid
 xychart-beta
     title "tensorflow/metadata 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 110 --> 112
     line [111, 111]
 ```
 
-2026-11-30 111 → 2026-12-29 111（+0）
+2026-12-01 111 → 2026-12-31 111（+0）
 
 
 ---

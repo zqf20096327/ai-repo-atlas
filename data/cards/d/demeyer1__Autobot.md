@@ -1,6 +1,6 @@
 # demeyer1/Autobot
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · Shell · MIT · 推送 2026-12-15 · [GitHub](https://github.com/demeyer1/Autobot) · [官网](https://demeyer1.github.io/Autobot/) · 个人维护
 
 **面向 Mac 用户的 ChatGPT/Codex 语音代理框架**
 
@@ -11,7 +11,7 @@ AutoBot 是一个 MIT 许可的开源 agent harness，运行在本机 ChatGPT �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ AutoBot 是一个 MIT 许可的开源 agent harness，运行在本机 ChatGPT �
 ```mermaid
 xychart-beta
     title "demeyer1/Autobot 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-30 25 → 2026-12-29 26（+1）
+2026-12-01 25 → 2026-12-31 26（+1）
 
 
 ---

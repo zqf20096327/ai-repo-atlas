@@ -1,6 +1,6 @@
 # robin111828/openclaw-control-center
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 22 · TypeScript · NOASSERTION · 推送 2026-03-08 · [GitHub](https://github.com/robin111828/openclaw-control-center) · 个人维护 · 中文 README
 
 **OpenClaw 跨设备控制中心：引导式安装配置与可视化管理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "robin111828/openclaw-control-center 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

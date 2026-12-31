@@ -1,6 +1,6 @@
 # Nexuist/seeV
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 35 · Swift · 推送 2026-08-12 · [GitHub](https://github.com/Nexuist/seeV) · 个人维护
 
 **macOS 命令行工具：在 shell 中调用 Apple Vision 做图像/视频识别**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nexuist/seeV 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-31 35（+0）
 
 
 ---

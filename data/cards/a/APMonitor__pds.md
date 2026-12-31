@@ -1,6 +1,6 @@
 # APMonitor/pds
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 89 · Jupyter Notebook · MIT · 推送 2026-09-01 · [GitHub](https://github.com/APMonitor/pds) · [官网](https://apmonitor.com/pds) · 组织维护
 
 **面向工程师的机器学习课程材料库（Python）**
 
@@ -11,7 +11,7 @@ APMonitor 维护的机器学习工程课程仓库：覆盖有监督与无监督�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ APMonitor 维护的机器学习工程课程仓库：覆盖有监督与无监督�
 ```mermaid
 xychart-beta
     title "APMonitor/pds 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-24", "2026-12-31"]
     y-axis "stars" 86 --> 90
     line [87, 88, 89, 89]
 ```
 
-2026-11-30 87 → 2026-12-29 89（+2）
+2026-12-01 87 → 2026-12-31 89（+2）
 
 
 ---

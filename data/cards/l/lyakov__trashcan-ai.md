@@ -1,6 +1,6 @@
 # lyakov/trashcan-ai
 
-⭐ 4 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lyakov/trashcan-ai) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lyakov/trashcan-ai) · 个人维护
 
 **把 2013 Mac Pro 改造成家用本地 LLM 助手的完整搭建指南**
 
@@ -40,6 +40,18 @@
 > L7: This project turns a 2013 Mac Pro, the computer people call the "trash can", into a private AI assistant. You type a
 > L17: A 2013 Mac Pro ("trash can", MacPro6,1) repurposed as a local LLM machine running Omarchy Linux, with llama.cpp on 
 > L19: **Use:** desktop and LAN model server, powered on when needed. Workloads: best-possible answer quality, document Q&
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lyakov/trashcan-ai 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
 
 
 ---

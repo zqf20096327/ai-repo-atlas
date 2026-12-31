@@ -1,6 +1,6 @@
 # Will-hxw/QQLore
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 22 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Will-hxw/QQLore) · [官网](https://github.com/Will-hxw/QQLore/tree/main/docs) · 个人维护 · 中文 README
 
 **把 QQ 群聊蒸馏为可追溯知识的检索与简报引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Will-hxw/QQLore 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

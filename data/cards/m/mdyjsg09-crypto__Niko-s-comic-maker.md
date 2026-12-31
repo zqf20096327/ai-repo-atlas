@@ -1,6 +1,6 @@
 # mdyjsg09-crypto/Niko-s-comic-maker
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 46 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/mdyjsg09-crypto/Niko-s-comic-maker) · 个人维护
 
 **用本地 ComfyUI 从一句话生成日式彩色页漫画的个人工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mdyjsg09-crypto/Niko-s-comic-maker 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 44 --> 47
     line [45, 46, 46]
 ```
 
-2026-11-30 45 → 2026-12-29 46（+1）
+2026-12-01 45 → 2026-12-31 46（+1）
 
 
 ---

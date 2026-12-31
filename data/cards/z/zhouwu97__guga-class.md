@@ -1,6 +1,6 @@
 # zhouwu97/guga-class
 
-⭐ 10 · Dart · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/zhouwu97/guga-class) · [官网](https://zhouwu97.github.io/guga-class/) · 个人维护 · 中文 README
+⭐ 10 · Dart · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/zhouwu97/guga-class) · [官网](https://zhouwu97.github.io/guga-class/) · 个人维护 · 中文 README
 
 **大学生课程表 App，完整版带自备 API Key 的 AI 学习助手**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhouwu97/guga-class 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
+    title "zhouwu97/guga-class 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-30", "2026-12-31"]
     y-axis "stars" 8 --> 11
-    line [9, 10]
+    line [9, 10, 10]
 ```
 
-2026-12-27 9 → 2026-12-30 10（+1）
+2026-12-27 9 → 2026-12-31 10（+1）
 
 
 ---

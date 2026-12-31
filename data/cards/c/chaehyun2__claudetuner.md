@@ -1,6 +1,6 @@
 # chaehyun2/claudetuner
 
-⭐ 35 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/chaehyun2/claudetuner) · [官网](https://claudetuner.com) · 个人维护 · 中文 README
+⭐ 35 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/chaehyun2/claudetuner) · [官网](https://claudetuner.com) · 个人维护 · 中文 README
 
 **监控 Claude/ChatGPT/Gemini 用量上限与重置预测的浏览器扩展**
 
@@ -46,12 +46,12 @@ Chrome 扩展加网页仪表盘：读取用户已登录的 Claude、ChatGPT（Co
 ```mermaid
 xychart-beta
     title "chaehyun2/claudetuner 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-12-01 35 → 2026-12-30 35（+0）
+2026-12-02 35 → 2026-12-31 35（+0）
 
 
 ---

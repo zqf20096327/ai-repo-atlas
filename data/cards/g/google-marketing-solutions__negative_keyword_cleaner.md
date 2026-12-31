@@ -1,6 +1,6 @@
 # google-marketing-solutions/negative_keyword_cleaner
 
-⭐ 36 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/google-marketing-solutions/negative_keyword_cleaner) · 组织维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/google-marketing-solutions/negative_keyword_cleaner) · 组织维护
 
 **用 LLM 识别并清理 Google Ads 账户中的否定关键词**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "google-marketing-solutions/negative_keyword_cleaner 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-19", "2026-12-31"]
     y-axis "stars" 34 --> 37
-    line [35, 36, 36]
+    line [35, 36, 35]
 ```
 
-2026-12-01 35 → 2026-12-30 36（+1）
+2026-12-02 35 → 2026-12-31 35（+0）
 
 
 ---

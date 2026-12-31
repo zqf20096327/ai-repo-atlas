@@ -1,6 +1,6 @@
 # sanscript-tech/hacking-tools-scripts
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 72 · Jupyter Notebook · GPL-3.0 · 推送 2026-03-02 · [GitHub](https://github.com/sanscript-tech/hacking-tools-scripts) · 组织维护
 
 **面向初学者的黑客工具与脚本合集（开源活动项目）**
 
@@ -11,7 +11,7 @@ Sanscript India 主办的 Autumn of Open Source 2020 活动旗下仓库，收集
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Sanscript India 主办的 Autumn of Open Source 2020 活动旗下仓库，收集
 ```mermaid
 xychart-beta
     title "sanscript-tech/hacking-tools-scripts 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-18", "2026-12-31"]
     y-axis "stars" 71 --> 74
     line [72, 73, 72, 72]
 ```
 
-2026-11-30 72 → 2026-12-29 72（+0）
+2026-12-01 72 → 2026-12-31 72（+0）
 
 
 ---

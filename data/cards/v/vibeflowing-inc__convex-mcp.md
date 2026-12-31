@@ -1,6 +1,6 @@
 # vibeflowing-inc/convex-mcp
 
-⭐ 14 · TypeScript · MIT · 推送 2026-05-26 · [GitHub](https://github.com/vibeflowing-inc/convex-mcp) · [官网](https://vibeflow.ai/) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/vibeflowing-inc/convex-mcp) · [官网](https://vibeflow.ai/) · 组织维护
 
 **把 Convex 后端函数封装为无状态 MCP 服务器的适配器**
 
@@ -43,12 +43,12 @@ npm 包，将 Convex 后端函数自动翻译为标准 MCP 服务器，使 Claud
 ```mermaid
 xychart-beta
     title "vibeflowing-inc/convex-mcp 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-17", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-17", "2026-12-31"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-01 13 → 2026-12-30 14（+1）
+2026-12-02 13 → 2026-12-31 14（+1）
 
 
 ---

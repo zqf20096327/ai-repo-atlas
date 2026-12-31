@@ -45,13 +45,13 @@ Kangaroo 是一款跨平台（Windows/macOS/Linux，另有 iOS/Android/Harmony �
 
 ```mermaid
 xychart-beta
-    title "dbkangaroo/kangaroo 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-30"]
+    title "dbkangaroo/kangaroo 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
     y-axis "stars" 517 --> 520
-    line [518, 519, 518, 518]
+    line [519, 518, 518]
 ```
 
-2026-12-01 518 → 2026-12-30 518（+0）
+2026-12-02 519 → 2026-12-31 518（-1）
 
 
 ---

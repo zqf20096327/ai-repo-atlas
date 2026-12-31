@@ -1,6 +1,6 @@
 # Levi-Ackman/Leddam
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 90 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/Levi-Ackman/Leddam) · [官网](https://openreview.net/forum?id=87CYNyCGOo) · 个人维护
 
 **ICML 2024 多变量时间序列预测模型 Leddam 官方实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Levi-Ackman/Leddam 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 89 --> 91
     line [90, 90]
 ```
 
-2026-11-30 90 → 2026-12-29 90（+0）
+2026-12-01 90 → 2026-12-31 90（+0）
 
 
 ---

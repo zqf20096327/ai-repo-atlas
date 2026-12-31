@@ -1,6 +1,6 @@
 # False-Positive-Community/open-malicious-code-benchmark
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · Python · BSD-2-Clause · 推送 2026-06-09 · [GitHub](https://github.com/False-Positive-Community/open-malicious-code-benchmark) · 组织维护
 
 **恶意代码检测评测基准：800 个带标签的 Python/JS 包数据集**
 
@@ -11,7 +11,7 @@ OMCBench 是一个评测恶意代码检测能力的基准套件：包含 800 个
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-2-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ OMCBench 是一个评测恶意代码检测能力的基准套件：包含 800 个
 ```mermaid
 xychart-beta
     title "False-Positive-Community/open-malicious-code-benchmark 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 17 --> 20
     line [19, 18, 18]
 ```
 
-2026-11-30 19 → 2026-12-29 18（-1）
+2026-12-01 19 → 2026-12-31 18（-1）
 
 
 ---

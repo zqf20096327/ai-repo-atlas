@@ -1,6 +1,6 @@
 # cshjin/awesome-nonconvex-optimization
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · 推送 2026-03-26 · [GitHub](https://github.com/cshjin/awesome-nonconvex-optimization) · 个人维护
 
 **非凸优化论文阅读清单：按年份收录 2004-2024 经典论文**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "cshjin/awesome-nonconvex-optimization 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

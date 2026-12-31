@@ -1,6 +1,6 @@
 # LING-6150/whitescroll
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/LING-6150/whitescroll) · [官网](https://ling-6150.github.io/whitescroll/) · 组织维护 · 中文 README
+⭐ 25 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/LING-6150/whitescroll) · [官网](https://ling-6150.github.io/whitescroll/) · 组织维护 · 中文 README
 
 **数学/物理教学 AI 白板，学生做预测、模型生成课程与讲解**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "LING-6150/whitescroll 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 4 --> 18
-    line [5, 17]
+    title "LING-6150/whitescroll 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 27
+    line [5, 17, 25]
 ```
 
-2026-12-28 5 → 2026-12-30 17（+12）
+2026-12-28 5 → 2026-12-31 25（+20）
 
 
 ---

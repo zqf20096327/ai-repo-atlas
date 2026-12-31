@@ -1,6 +1,6 @@
 # hamzashafiq28/CardioState-Jepa
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Python · 推送 2026-12-02 · [GitHub](https://github.com/hamzashafiq28/CardioState-Jepa) · [官网](https://hamzashafiq28.github.io/projects/cardiostate-jepa/) · 个人维护
 
 **面向心血管研究者的 ECG/PPG/PCG 多模态自监督基础模型**
 
@@ -46,12 +46,12 @@ CardioState-JEPA 是一个自监督多模态心脏基础模型：以延迟感知
 ```mermaid
 xychart-beta
     title "hamzashafiq28/CardioState-Jepa 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-19", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 11 --> 17
-    line [12, 13, 14, 15, 16, 16]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-19", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 11 --> 18
+    line [12, 13, 14, 15, 16, 17]
 ```
 
-2026-11-30 12 → 2026-12-29 16（+4）
+2026-12-01 12 → 2026-12-31 17（+5）
 
 
 ---

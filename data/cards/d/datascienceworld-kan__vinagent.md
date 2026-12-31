@@ -1,6 +1,6 @@
 # datascienceworld-kan/vinagent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 82 · Jupyter Notebook · MIT · 推送 2026-12-20 · [GitHub](https://github.com/datascienceworld-kan/vinagent) · [官网](https://datascienceworld-kan.github.io/vinagent) · 个人维护
 
 **构建智能 Agent 助手的 Python 库：工具注册、记忆与可观测性**
 
@@ -11,7 +11,7 @@ Vinagent 是用于构建 Agent 助手的 Python 库，提供三类工具注册�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Vinagent 是用于构建 Agent 助手的 Python 库，提供三类工具注册�
 ```mermaid
 xychart-beta
     title "datascienceworld-kan/vinagent 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-12", "2026-12-21", "2026-12-27", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-12", "2026-12-21", "2026-12-27", "2026-12-28", "2026-12-31"]
     y-axis "stars" 76 --> 83
     line [77, 78, 79, 80, 81, 82, 82]
 ```
 
-2026-11-30 77 → 2026-12-29 82（+5）
+2026-12-01 77 → 2026-12-31 82（+5）
 
 
 ---

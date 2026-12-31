@@ -1,6 +1,6 @@
 # srebroa/awesome-yolo
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 111 · 推送 2026-02-14 · [GitHub](https://github.com/srebroa/awesome-yolo) · 个人维护
 
 **YOLO 系列目标检测算法的策展清单与基准对比**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "srebroa/awesome-yolo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 110 --> 112
     line [111, 111]
 ```
 
-2026-11-30 111 → 2026-12-29 111（+0）
+2026-12-01 111 → 2026-12-31 111（+0）
 
 
 ---

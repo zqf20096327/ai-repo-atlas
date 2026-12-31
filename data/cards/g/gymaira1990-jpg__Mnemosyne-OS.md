@@ -1,6 +1,6 @@
 # gymaira1990-jpg/Mnemosyne-OS
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 32 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/gymaira1990-jpg/Mnemosyne-OS) · [官网](https://g-cat.cn) · 个人维护 · 中文 README
 
 **给 AI agent 提供可溯源长期记忆的自托管记忆系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gymaira1990-jpg/Mnemosyne-OS 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-20", "2026-12-31"]
     y-axis "stars" 30 --> 33
-    line [31, 32, 31, 31]
+    line [31, 32, 31, 32]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 32（+1）
 
 
 ---

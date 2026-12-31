@@ -1,6 +1,6 @@
 # ihorkhamuliak/focus-ai-library
 
-⭐ 15 · 推送 2026-12-29 · [GitHub](https://github.com/ihorkhamuliak/focus-ai-library)
+⭐ 16 · 推送 2026-12-29 · [GitHub](https://github.com/ihorkhamuliak/focus-ai-library)
 
 **Focus 社区 AI 分支的资源库：带'何时不该用'判定的课程/技能/工具清单**
 
@@ -46,12 +46,12 @@ Focus 社区 AI 分支维护的库，收录成员试用或验证过的指南、�
 ```mermaid
 xychart-beta
     title "ihorkhamuliak/focus-ai-library 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 15, 16]
 ```
 
-2026-12-01 13 → 2026-12-30 15（+2）
+2026-12-02 13 → 2026-12-31 16（+3）
 
 
 ---

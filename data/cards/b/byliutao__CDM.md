@@ -1,6 +1,6 @@
 # byliutao/CDM
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 156 · Python · MIT · 推送 2026-05-11 · [GitHub](https://github.com/byliutao/CDM) · 个人维护
 
 **少步扩散蒸馏方法：4 NFE 高质量文生图（NeurIPS 2026）**
 
@@ -11,7 +11,7 @@ NeurIPS 2026 论文 Continuous-Time Distribution Matching (CDM) 的官方代码�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NeurIPS 2026 论文 Continuous-Time Distribution Matching (CDM) 的官方代码�
 ```mermaid
 xychart-beta
     title "byliutao/CDM 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-31"]
     y-axis "stars" 154 --> 157
     line [156, 155, 156, 156]
 ```
 
-2026-11-30 156 → 2026-12-29 156（+0）
+2026-12-01 156 → 2026-12-31 156（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # fatiando/verde
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 680 · Python · BSD-3-Clause · 推送 2026-12-28 · [GitHub](https://github.com/fatiando/verde) · [官网](https://www.fatiando.org/verde) · 组织维护
 
 **面向地球科学的空间数据处理与网格化 Python 库**
 
@@ -11,7 +11,7 @@ Verde 是 Fatiando a Terra 项目下的 Python 库，用于处理地形、点云
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Verde 是 Fatiando a Terra 项目下的 Python 库，用于处理地形、点云
 ```mermaid
 xychart-beta
     title "fatiando/verde 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 676 --> 680
-    line [677, 678, 679, 679]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 676 --> 681
+    line [677, 678, 679, 680]
 ```
 
-2026-11-30 677 → 2026-12-29 679（+2）
+2026-12-01 677 → 2026-12-31 680（+3）
 
 
 ---

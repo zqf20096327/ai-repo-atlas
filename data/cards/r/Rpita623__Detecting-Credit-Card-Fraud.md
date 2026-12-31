@@ -1,6 +1,6 @@
 # Rpita623/Detecting-Credit-Card-Fraud
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 22 · R · 推送 2026-06-10 · [GitHub](https://github.com/Rpita623/Detecting-Credit-Card-Fraud) · 个人维护
 
 **用 R 与多种机器学习算法构建信用卡欺诈分类器**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Rpita623/Detecting-Credit-Card-Fraud 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

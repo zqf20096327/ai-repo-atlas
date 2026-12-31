@@ -1,6 +1,6 @@
 # mlr-org/mlr3extralearners
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 116 · R · LGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/mlr-org/mlr3extralearners) · [官网](https://mlr3extralearners.mlr-org.com/) · 组织维护
 
 **mlr3 的额外机器学习学习器集合，供 R 用户扩展模型种类**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mlr-org/mlr3extralearners 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 114 --> 117
     line [115, 116, 116]
 ```
 
-2026-11-30 115 → 2026-12-29 116（+1）
+2026-12-01 115 → 2026-12-31 116（+1）
 
 
 ---

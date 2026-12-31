@@ -1,6 +1,6 @@
 # rooneyrulz/agentic-stock-research-system
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 128 · Python · 推送 2026-09-15 · [GitHub](https://github.com/rooneyrulz/agentic-stock-research-system) · 个人维护
 
 **面向印度 NSE 股票的多 Agent AI 研究与买卖推荐系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rooneyrulz/agentic-stock-research-system 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-31"]
     y-axis "stars" 125 --> 129
     line [126, 127, 128, 128]
 ```
 
-2026-11-30 126 → 2026-12-29 128（+2）
+2026-12-01 126 → 2026-12-31 128（+2）
 
 
 ---

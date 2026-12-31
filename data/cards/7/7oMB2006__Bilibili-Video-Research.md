@@ -1,6 +1,6 @@
 # 7oMB2006/Bilibili-Video-Research
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/7oMB2006/Bilibili-Video-Research) · 个人维护 · 中文 README
 
 **为 MCP 客户端把 B 站视频链接转成带证据溯源的研究报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "7oMB2006/Bilibili-Video-Research 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-30 19 → 2026-12-29 20（+1）
+2026-12-01 19 → 2026-12-31 20（+1）
 
 
 ---

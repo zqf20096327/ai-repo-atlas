@@ -1,6 +1,6 @@
 # totocaster/arrowhead
 
-⭐ 45 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/totocaster/arrowhead) · [官网](https://ttvl.co/arrowhead) · 个人维护
+⭐ 44 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/totocaster/arrowhead) · [官网](https://ttvl.co/arrowhead) · 个人维护
 
 **Obsidian 知识库的常驻索引守护进程，供人与 AI agent 快速检索**
 
@@ -46,12 +46,12 @@ Rust 编写的跨平台 CLI 与守护进程，持续监视 Obsidian vault 或任
 ```mermaid
 xychart-beta
     title "totocaster/arrowhead 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-31"]
     y-axis "stars" 43 --> 46
-    line [44, 45, 45]
+    line [44, 45, 44]
 ```
 
-2026-12-01 44 → 2026-12-30 45（+1）
+2026-12-02 44 → 2026-12-31 44（+0）
 
 
 ---

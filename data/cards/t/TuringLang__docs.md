@@ -1,6 +1,6 @@
 # TuringLang/docs
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 238 · Markdown · MIT · 推送 2026-11-24 · [GitHub](https://github.com/TuringLang/docs) · [官网](https://turinglang.org/docs/) · 组织维护
 
 **Turing.jl 概率编程语言的官方文档与教程仓库**
 
@@ -11,7 +11,7 @@ Turing.jl（Julia 生态的贝叶斯推断概率编程语言）的文档与教�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Turing.jl（Julia 生态的贝叶斯推断概率编程语言）的文档与教�
 ```mermaid
 xychart-beta
     title "TuringLang/docs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 237 --> 239
     line [238, 238]
 ```
 
-2026-11-30 238 → 2026-12-29 238（+0）
+2026-12-01 238 → 2026-12-31 238（+0）
 
 
 ---

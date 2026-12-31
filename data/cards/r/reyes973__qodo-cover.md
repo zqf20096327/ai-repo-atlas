@@ -1,6 +1,6 @@
 # reyes973/qodo-cover
 
-⭐ 498 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/reyes973/qodo-cover) · [官网](https://reyes973.github.io/qodo-cover/) · 个人维护
+⭐ 569 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/reyes973/qodo-cover) · [官网](https://reyes973.github.io/qodo-cover/) · 个人维护
 
 **为代码生成单元测试并验证覆盖率提升的开发者工具**
 
@@ -45,13 +45,13 @@ Qodo Cover 是一个单元测试生成与覆盖率验证工具：针对代码（
 
 ```mermaid
 xychart-beta
-    title "reyes973/qodo-cover 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 543
-    line [40, 187, 252, 370, 434, 498]
+    title "reyes973/qodo-cover 星数(近 7 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 621
+    line [40, 187, 252, 370, 434, 498, 569]
 ```
 
-2026-12-24 40 → 2026-12-30 498（+458）
+2026-12-24 40 → 2026-12-31 569（+529）
 
 
 ---

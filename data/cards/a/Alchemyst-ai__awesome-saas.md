@@ -1,6 +1,6 @@
 # Alchemyst-ai/awesome-saas
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 425 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Alchemyst-ai/awesome-saas) · [官网](https://alchemyst-ai.github.io/awesome-saas/) · 组织维护
 
 **Alchemyst AI 平台的模板与社区 agent 合集清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Alchemyst-ai/awesome-saas 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-31"]
     y-axis "stars" 420 --> 427
     line [421, 422, 423, 425, 426, 425, 425]
 ```
 
-2026-11-30 421 → 2026-12-29 425（+4）
+2026-12-01 421 → 2026-12-31 425（+4）
 
 
 ---

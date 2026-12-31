@@ -1,6 +1,6 @@
 # ZhenyuanPAN822/relationship-candlestick-lab
 
-⭐ 85 · Python · MIT · 推送 2026-05-07 · [GitHub](https://github.com/ZhenyuanPAN822/relationship-candlestick-lab) · 个人维护 · 中文 README
+⭐ 86 · Python · MIT · 推送 2026-05-07 · [GitHub](https://github.com/ZhenyuanPAN822/relationship-candlestick-lab) · 个人维护 · 中文 README
 
 **把两人的聊天记录量化成关系K线走势图的分析工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZhenyuanPAN822/relationship-candlestick-lab 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-27", "2026-12-31"]
     y-axis "stars" 84 --> 87
-    line [85, 86, 85, 85]
+    line [85, 86, 85, 86]
 ```
 
-2026-12-01 85 → 2026-12-30 85（+0）
+2026-12-02 85 → 2026-12-31 86（+1）
 
 
 ---

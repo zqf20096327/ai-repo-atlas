@@ -1,6 +1,6 @@
 # Vinay0905/Fish-Detection-YOLOv8
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 63 · Python · 推送 2026-03-31 · [GitHub](https://github.com/Vinay0905/Fish-Detection-YOLOv8) · 个人维护
 
 **基于 YOLOv8 的鱼类目标检测项目，面向海洋生物研究**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Vinay0905/Fish-Detection-YOLOv8 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-30 63 → 2026-12-29 63（+0）
+2026-12-01 63 → 2026-12-31 63（+0）
 
 
 ---

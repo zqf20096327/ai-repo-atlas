@@ -1,6 +1,6 @@
 # IBM/READI
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/IBM/READI) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/IBM/READI) · 组织维护
 
 **面向 AI 数据管线的隐私引擎：检测 PII/PHI 并去标识化与风险评估**
 
@@ -46,13 +46,13 @@ READI 是一个 pip 可安装的 Python 隐私引擎，嵌入数据与 ML 管线
 
 ```mermaid
 xychart-beta
-    title "IBM/READI 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-30"]
+    title "IBM/READI 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-30", "2026-12-31"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-12-23 11 → 2026-12-30 12（+1）
+2026-12-23 11 → 2026-12-31 12（+1）
 
 
 ---

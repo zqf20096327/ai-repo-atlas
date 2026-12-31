@@ -1,6 +1,6 @@
 # 42potatohead/shotcache
 
-⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/42potatohead/shotcache) · [官网](https://pypi.org/project/shotcache/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/42potatohead/shotcache) · [官网](https://pypi.org/project/shotcache/) · 个人维护
 
 **创意媒体与 AI 流水线的本地增量构建缓存工具**
 
@@ -41,6 +41,18 @@
 > L7: ShotCache is a local-first build tool for creative media and AI
 > L22: - Reuse an existing ComfyUI API export with different prompts and seeds per shot.
 > L24: - Generate and cache local Piper voiceovers or use your own Gemini/ElevenLabs
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "42potatohead/shotcache 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

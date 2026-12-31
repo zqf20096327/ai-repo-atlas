@@ -1,6 +1,6 @@
 # RMA-MUN/oa-brain
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-06-19 · [GitHub](https://github.com/RMA-MUN/oa-brain) · 组织维护 · 中文 README
 
 **前后端分离的 AI 办公系统：多Agent协作+RAG知识库问答**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RMA-MUN/oa-brain 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

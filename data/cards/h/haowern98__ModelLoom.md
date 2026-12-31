@@ -1,6 +1,6 @@
 # haowern98/ModelLoom
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · TypeScript · 推送 2026-11-28 · [GitHub](https://github.com/haowern98/ModelLoom) · 个人维护
 
 **本地多机多 GPU 分发运行 GGUF 模型的 Windows 桌面应用**
 
@@ -45,12 +45,12 @@ ModelLoom 是一个 Windows 桌面应用，用于在单 GPU、单机多 GPU 或�
 ```mermaid
 xychart-beta
     title "haowern98/ModelLoom 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-31 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # sdadas/polish-nlp-resources
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 379 · LGPL-3.0 · 推送 2026-03-02 · [GitHub](https://github.com/sdadas/polish-nlp-resources) · 个人维护
 
 **波兰语 NLP 预训练模型与语言资源合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sdadas/polish-nlp-resources 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 378 --> 380
     line [379, 379]
 ```
 
-2026-11-30 379 → 2026-12-29 379（+0）
+2026-12-01 379 → 2026-12-31 379（+0）
 
 
 ---

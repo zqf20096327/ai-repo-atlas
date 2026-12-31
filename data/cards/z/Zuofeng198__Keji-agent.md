@@ -1,6 +1,6 @@
 # Zuofeng198/Keji-agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 33 · Python · NOASSERTION · 推送 2026-06-03 · [GitHub](https://github.com/Zuofeng198/Keji-agent) · [官网](https://github.com/Zuofeng198/keji#readme) · 个人维护 · 中文 README
 
 **Windows 本地/局域网多用户 AI 助手：网页对话与团队文件工作区**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Zuofeng198/Keji-agent 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 32 --> 35
     line [34, 33, 33]
 ```
 
-2026-11-30 34 → 2026-12-29 33（-1）
+2026-12-01 34 → 2026-12-31 33（-1）
 
 
 ---

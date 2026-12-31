@@ -1,6 +1,6 @@
 # nickzsche21/AirClaw
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 122 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/nickzsche21/AirClaw) · [官网](https://pypi.org/project/airclaw/) · 个人维护
 
 **让 OpenClaw agent 跑在本地模型上的 OpenAI 兼容网关**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nickzsche21/AirClaw 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-13", "2026-12-31"]
     y-axis "stars" 119 --> 123
     line [120, 121, 122, 122]
 ```
 
-2026-11-30 120 → 2026-12-29 122（+2）
+2026-12-01 120 → 2026-12-31 122（+2）
 
 
 ---

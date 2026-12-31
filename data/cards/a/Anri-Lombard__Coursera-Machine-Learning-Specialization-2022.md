@@ -1,6 +1,6 @@
 # Anri-Lombard/Coursera-Machine-Learning-Specialization-2022
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 55 · Jupyter Notebook · 推送 2026-12-04 · [GitHub](https://github.com/Anri-Lombard/Coursera-Machine-Learning-Specialization-2022) · 个人维护
 
 **面向学习者的吴恩达 2022 机器学习专项课程笔记**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Anri-Lombard/Coursera-Machine-Learning-Specialization-2022 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-05", "2026-12-31"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-12-05 55 → 2026-12-29 55（+0）
+2026-12-05 55 → 2026-12-31 55（+0）
 
 
 ---

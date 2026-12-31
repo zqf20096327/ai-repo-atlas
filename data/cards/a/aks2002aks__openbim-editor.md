@@ -1,6 +1,6 @@
 # aks2002aks/openbim-editor
 
-⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/aks2002aks/openbim-editor) · 个人维护
+⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/aks2002aks/openbim-editor) · 个人维护
 
 **浏览器端开源 BIM 建模器，内置 MCP 服务器供 AI 客户端操作**
 
@@ -41,6 +41,18 @@
 > L7:  The open-source BIM editor with an AI door built in.
 > L46: OpenBIM Editor is an original building-modelling program for the web. It aims to cover what architects and engineer
 > L67: |AI (MCP server)|18 tools for any MCP client to read and change a project, with a live link that shows each change 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aks2002aks/openbim-editor 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-30 7 → 2026-12-31 8（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # google-deepmind/dm_env_rpc
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 115 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/google-deepmind/dm_env_rpc) · 组织维护
 
 **智能体与环境间的 gRPC 通信协议库，用于 RL 环境标准化交互**
 
@@ -11,7 +11,7 @@ DeepMind 维护的 Python 包，提供基于 gRPC 双向流 RPC 的智能体-环
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DeepMind 维护的 Python 包，提供基于 gRPC 双向流 RPC 的智能体-环
 ```mermaid
 xychart-beta
     title "google-deepmind/dm_env_rpc 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-09", "2026-12-31"]
     y-axis "stars" 113 --> 116
-    line [114, 115, 114, 114]
+    line [114, 115, 114, 115]
 ```
 
-2026-11-30 114 → 2026-12-29 114（+0）
+2026-12-01 114 → 2026-12-31 115（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # dillondaudert/UMAP.jl
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 144 · Julia · MIT · 推送 2026-08-19 · [GitHub](https://github.com/dillondaudert/UMAP.jl) · 个人维护
 
 **UMAP 降维算法的纯 Julia 实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dillondaudert/UMAP.jl 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 143 --> 146
     line [145, 144, 144]
 ```
 
-2026-11-30 145 → 2026-12-29 144（-1）
+2026-12-01 145 → 2026-12-31 144（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # azakharo/quiz-factory
 
-⭐ 13 · TypeScript · 推送 2026-12-25 · [GitHub](https://github.com/azakharo/quiz-factory) · 个人维护
+⭐ 14 · TypeScript · 推送 2026-12-25 · [GitHub](https://github.com/azakharo/quiz-factory) · 个人维护
 
 **面向编辑部的 LLM 测验生成 Web 应用：抓趋势、生成 5 种测验**
 
@@ -40,6 +40,18 @@
 > L26: - **Генерация пяти опросников** одним действием. Пять независимых фоновых задач создают:
 > L92:  `fetching_context` → `llm_generating` → `validating_media` → `saving`.
 > L96: 5. LLM возвращает строго типизированный JSON (Structured Outputs). Каждый вопрос содержит
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "azakharo/quiz-factory 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
+```
+
+2026-12-30 13 → 2026-12-31 14（+1）
 
 
 ---

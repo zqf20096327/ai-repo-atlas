@@ -1,6 +1,6 @@
 # zmy15/DeepSeek-for-VisualStudio
 
-⭐ 164 · C# · MIT · 推送 2026-12-28 · [GitHub](https://github.com/zmy15/DeepSeek-for-VisualStudio) · [官网](https://marketplace.visualstudio.com/items?itemName=zmy15.DS4-VS) · 个人维护 · 中文 README
+⭐ 165 · C# · MIT · 推送 2026-12-28 · [GitHub](https://github.com/zmy15/DeepSeek-for-VisualStudio) · [官网](https://marketplace.visualstudio.com/items?itemName=zmy15.DS4-VS) · 个人维护 · 中文 README
 
 **面向 Visual Studio 用户的 DeepSeek 编码助手扩展**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zmy15/DeepSeek-for-VisualStudio 星数(近 12 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 147 --> 165
-    line [148, 153, 154, 155, 156, 157, 159, 160, 162, 161, 162, 164]
+    title "zmy15/DeepSeek-for-VisualStudio 星数(近 13 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 147 --> 166
+    line [148, 153, 154, 155, 156, 157, 159, 160, 162, 161, 162, 164, 165]
 ```
 
-2026-12-01 148 → 2026-12-30 164（+16）
+2026-12-02 148 → 2026-12-31 165（+17）
 
 
 ---

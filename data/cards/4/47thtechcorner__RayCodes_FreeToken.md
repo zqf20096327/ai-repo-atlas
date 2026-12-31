@@ -46,12 +46,12 @@ FreeToken 是一个边缘端 Mixture-of-Experts 推理服务引擎，用于在�
 ```mermaid
 xychart-beta
     title "47thtechcorner/RayCodes_FreeToken 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-14", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-14", "2026-12-31"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-12-01 17 → 2026-12-30 18（+1）
+2026-12-02 17 → 2026-12-31 18（+1）
 
 
 ---

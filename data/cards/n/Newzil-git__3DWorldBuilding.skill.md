@@ -1,6 +1,6 @@
 # Newzil-git/3DWorldBuilding.skill
 
-⭐ 210 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Newzil-git/3DWorldBuilding.skill) · 个人维护 · 中文 README
+⭐ 214 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Newzil-git/3DWorldBuilding.skill) · 个人维护 · 中文 README
 
 **指导 AI agent 在 Blender 中搭建并渲染 3D 世界的工作流技能包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Newzil-git/3DWorldBuilding.skill 星数(近 11 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 11 --> 228
-    line [29, 72, 87, 97, 103, 109, 144, 155, 178, 189, 210]
+    title "Newzil-git/3DWorldBuilding.skill 星数(近 12 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 11 --> 232
+    line [29, 72, 87, 97, 103, 109, 144, 155, 178, 189, 210, 214]
 ```
 
-2026-12-19 29 → 2026-12-30 210（+181）
+2026-12-19 29 → 2026-12-31 214（+185）
 
 
 ---

@@ -1,6 +1,6 @@
 # joshuaswarren/omarchy-cluster
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/joshuaswarren/omarchy-cluster) · 个人维护
 
 **把一个本地模型分片跑在多台 Mac/Linux 上，聚合为一个 OpenAI 兼容端点**
 
@@ -11,7 +11,7 @@ omarchy-cluster 在局域网内多台机器（macOS、Omarchy Linux 乃至 iPhon
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ omarchy-cluster 在局域网内多台机器（macOS、Omarchy Linux 乃至 iPhon
 ```mermaid
 xychart-beta
     title "joshuaswarren/omarchy-cluster 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-10", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-10", "2026-12-24", "2026-12-31"]
     y-axis "stars" 26 --> 32
     line [27, 29, 30, 31, 31]
 ```
 
-2026-11-30 27 → 2026-12-29 31（+4）
+2026-12-01 27 → 2026-12-31 31（+4）
 
 
 ---

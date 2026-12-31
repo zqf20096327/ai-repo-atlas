@@ -1,6 +1,6 @@
 # HUBioDataLab/SELFormer
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 117 · Python · 推送 2026-12-21 · [GitHub](https://github.com/HUBioDataLab/SELFormer) · 组织维护
 
 **基于 SELFIES 的化学语言模型，用于分子表示学习与性质预测**
 
@@ -45,12 +45,12 @@ SELFormer 是基于 RoBERTa 架构的化学语言模型，以 SELFIES 分子字�
 ```mermaid
 xychart-beta
     title "HUBioDataLab/SELFormer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 116 --> 119
     line [118, 117, 117]
 ```
 
-2026-11-30 118 → 2026-12-29 117（-1）
+2026-12-01 118 → 2026-12-31 117（-1）
 
 
 ---

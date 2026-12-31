@@ -1,6 +1,6 @@
 # LiteObject/Local-AI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 69 · 推送 2026-08-01 · [GitHub](https://github.com/LiteObject/Local-AI) · 个人维护
 
 **本地运行 LLM 的入门教程：选工具、查硬件、装模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LiteObject/Local-AI 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-30 69 → 2026-12-29 69（+0）
+2026-12-01 69 → 2026-12-31 69（+0）
 
 
 ---

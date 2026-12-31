@@ -1,6 +1,6 @@
 # GarethRichards/Machine-Learning-CPP
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 130 · C++ · Unlicense · 推送 2026-08-09 · [GitHub](https://github.com/GarethRichards/Machine-Learning-CPP) · 个人维护
 
 **用现代 C++17 复现 Nielsen 深度学习书的神经网络代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Unlicense |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GarethRichards/Machine-Learning-CPP 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 129 --> 131
     line [130, 130]
 ```
 
-2026-11-30 130 → 2026-12-29 130（+0）
+2026-12-01 130 → 2026-12-31 130（+0）
 
 
 ---

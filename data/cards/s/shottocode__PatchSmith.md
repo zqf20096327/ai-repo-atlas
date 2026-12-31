@@ -1,6 +1,6 @@
 # shottocode/PatchSmith
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/shottocode/PatchSmith) · [官网](https://shottocode.github.io/PatchSmith/) · 个人维护
 
 **面向 Windows 玩家的游戏文本原生翻译工具**
 
@@ -11,7 +11,7 @@ PatchSmith 自动识别游戏引擎（Unity/Unreal/GameMaker/Godot 等），定�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ PatchSmith 自动识别游戏引擎（Unity/Unreal/GameMaker/Godot 等），定�
 ```mermaid
 xychart-beta
     title "shottocode/PatchSmith 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # jtrackingai/analytics-tracking-automation
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 146 · TypeScript · Apache-2.0 · 推送 2026-04-29 · [GitHub](https://github.com/jtrackingai/analytics-tracking-automation) · [官网](https://www.jtracking.ai/skills) · 组织维护
 
 **让 AI agent 规划并交付 GA4+GTM 埋点方案的技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jtrackingai/analytics-tracking-automation 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 144 --> 147
-    line [146, 145, 145]
+    line [146, 145, 146]
 ```
 
-2026-11-30 146 → 2026-12-29 145（-1）
+2026-12-01 146 → 2026-12-31 146（+0）
 
 
 ---

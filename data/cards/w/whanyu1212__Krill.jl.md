@@ -1,6 +1,6 @@
 # whanyu1212/Krill.jl
 
-⭐ 30 · Julia · MIT · 推送 2026-12-29 · [GitHub](https://github.com/whanyu1212/Krill.jl) · [官网](https://whanyu1212.github.io/Krill.jl/) · 个人维护
+⭐ 30 · Julia · MIT · 推送 2026-12-30 · [GitHub](https://github.com/whanyu1212/Krill.jl) · [官网](https://whanyu1212.github.io/Krill.jl/) · 个人维护
 
 **Julia 编写的 AI agent 运行时，把 LLM 接入 Telegram/Discord**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "whanyu1212/Krill.jl 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "whanyu1212/Krill.jl 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 28 --> 31
-    line [29, 30]
+    line [29, 30, 30]
 ```
 
-2026-12-01 29 → 2026-12-30 30（+1）
+2026-12-02 29 → 2026-12-31 30（+1）
 
 
 ---

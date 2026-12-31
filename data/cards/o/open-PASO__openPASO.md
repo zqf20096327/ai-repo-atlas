@@ -1,6 +1,6 @@
 # open-PASO/openPASO
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 33 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/open-PASO/openPASO) · [官网](https://open-paso.github.io/openPASO/) · 组织维护
 
 **让 AI 模型运行九种有限元/多物理场求解器的 MCP 服务器**
 
@@ -11,7 +11,7 @@ openPASO（前身为 OASiS）是一个 MCP 服务器，将 scikit-fem、NGSolve�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ openPASO（前身为 OASiS）是一个 MCP 服务器，将 scikit-fem、NGSolve�
 ```mermaid
 xychart-beta
     title "open-PASO/openPASO 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-31"]
     y-axis "stars" 30 --> 34
     line [31, 32, 33, 33]
 ```
 
-2026-11-30 31 → 2026-12-29 33（+2）
+2026-12-01 31 → 2026-12-31 33（+2）
 
 
 ---

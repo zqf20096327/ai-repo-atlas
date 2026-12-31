@@ -1,6 +1,6 @@
 # openmm/NNPOps
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 102 · C++ · NOASSERTION · 推送 2026-06-09 · [GitHub](https://github.com/openmm/NNPOps) · 组织维护
 
 **神经网络势能瓶颈算子的高性能实现库，面向分子模拟推理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openmm/NNPOps 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-30 102 → 2026-12-29 102（+0）
+2026-12-01 102 → 2026-12-31 102（+0）
 
 
 ---

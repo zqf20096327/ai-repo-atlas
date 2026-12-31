@@ -1,6 +1,6 @@
 # FangKuaiAAA/DSDiveX
 
-⭐ 80 · JavaScript · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/FangKuaiAAA/DSDiveX) · 个人维护 · 中文 README
+⭐ 86 · JavaScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/FangKuaiAAA/DSDiveX) · 个人维护 · 中文 README
 
 **语音驱动的 GUI 电脑操作 Agent，说话即操作桌面**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FangKuaiAAA/DSDiveX 星数(近 8 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 20 --> 85
-    line [25, 39, 41, 46, 50, 55, 61, 80]
+    title "FangKuaiAAA/DSDiveX 星数(近 9 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 19 --> 92
+    line [25, 39, 41, 46, 50, 55, 61, 80, 86]
 ```
 
-2026-12-21 25 → 2026-12-30 80（+55）
+2026-12-21 25 → 2026-12-31 86（+61）
 
 
 ---

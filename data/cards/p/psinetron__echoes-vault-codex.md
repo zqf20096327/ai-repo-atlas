@@ -1,6 +1,6 @@
 # psinetron/echoes-vault-codex
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 84 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/psinetron/echoes-vault-codex) · 个人维护
 
 **给编码 agent 的仓库本地持久记忆插件与可移植协议**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "psinetron/echoes-vault-codex 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 83 --> 86
     line [85, 84, 84]
 ```
 
-2026-11-30 85 → 2026-12-29 84（-1）
+2026-12-01 85 → 2026-12-31 84（-1）
 
 
 ---

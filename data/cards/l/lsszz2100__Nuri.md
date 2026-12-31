@@ -1,6 +1,6 @@
 # lsszz2100/Nuri
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lsszz2100/Nuri) · 个人维护 · 中文 README
 
 **Windows 桌面 AI 浏览器：Agent 代你操作网页与 Windows 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lsszz2100/Nuri 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-25", "2026-12-31"]
     y-axis "stars" 17 --> 20
     line [19, 18, 18]
 ```
 
-2026-12-18 19 → 2026-12-29 18（-1）
+2026-12-18 19 → 2026-12-31 18（-1）
 
 
 ---

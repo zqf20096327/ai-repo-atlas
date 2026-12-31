@@ -45,12 +45,12 @@ Node.js 单进程应用：UDP 监听 UniFi 控制台/网关 syslog，自动解�
 ```mermaid
 xychart-beta
     title "Ward-Software-Defined-Systems/UniFI-Network-SIEM 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-24", "2026-12-31"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-12-01 21 → 2026-12-30 22（+1）
+2026-12-02 21 → 2026-12-31 22（+1）
 
 
 ---

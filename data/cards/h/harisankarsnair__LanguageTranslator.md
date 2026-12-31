@@ -1,6 +1,6 @@
 # harisankarsnair/LanguageTranslator
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Python · 推送 2026-02-19 · [GitHub](https://github.com/harisankarsnair/LanguageTranslator) · 个人维护
 
 **网页翻译应用：多语言互译并生成可下载的语音**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "harisankarsnair/LanguageTranslator 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

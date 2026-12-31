@@ -1,6 +1,6 @@
 # VerwimpEli/CLAD
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 35 · Python · 推送 2026-05-27 · [GitHub](https://github.com/VerwimpEli/CLAD) · 组织维护
 
 **自动驾驶持续学习基准：分类与检测两条评测赛道**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VerwimpEli/CLAD 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-31 35（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # flashvenom/quickfire
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 49 · HTML · NOASSERTION · 推送 2026-09-24 · [GitHub](https://github.com/flashvenom/quickfire) · [官网](https://quickfireams.com) · 组织维护
 
 **面向独立财产险经纪团队的保险代理管理系统（含 AI 功能）**
 
@@ -11,7 +11,7 @@ Quickfire 是面向独立 P&C 经纪人、批发商与代理团队的保险代�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Quickfire 是面向独立 P&C 经纪人、批发商与代理团队的保险代�
 ```mermaid
 xychart-beta
     title "flashvenom/quickfire 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 47 --> 50
-    line [49, 48, 48]
+    line [49, 48, 49]
 ```
 
-2026-11-30 49 → 2026-12-29 48（-1）
+2026-12-01 49 → 2026-12-31 49（+0）
 
 
 ---

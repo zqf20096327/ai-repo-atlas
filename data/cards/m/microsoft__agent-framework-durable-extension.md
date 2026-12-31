@@ -1,6 +1,6 @@
 # microsoft/agent-framework-durable-extension
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/microsoft/agent-framework-durable-extension) · 组织维护
 
 **为 Microsoft Agent Framework 提供 .NET/Python 持久任务扩展**
 
@@ -11,7 +11,7 @@ Microsoft Agent Framework 的 Durable Task 扩展源码仓库，覆盖 .NET 与 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Microsoft Agent Framework 的 Durable Task 扩展源码仓库，覆盖 .NET 与 
 ```mermaid
 xychart-beta
     title "microsoft/agent-framework-durable-extension 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-31"]
     y-axis "stars" 24 --> 29
     line [25, 26, 27, 26, 27, 28, 28]
 ```
 
-2026-11-30 25 → 2026-12-29 28（+3）
+2026-12-01 25 → 2026-12-31 28（+3）
 
 
 ---

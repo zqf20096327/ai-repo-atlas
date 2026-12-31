@@ -1,6 +1,6 @@
 # NathanNT/AI-play-clash
 
-⭐ 5 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/NathanNT/AI-play-clash) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/NathanNT/AI-play-clash) · 个人维护
 
 **神经网络学习在部落冲突中进攻的研究论文与配套工具**
 
@@ -40,6 +40,18 @@
 > L3:  One small neural network learns to attack in Clash of Clans: first by copying, then from its own battles. It attack
 > L10:  The network learns to attack with Clash Battle Engine : its battles are simulated offline by the game's own combat
 > L83: ## Try the tools in a minute
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NathanNT/AI-play-clash 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-30 5 → 2026-12-31 6（+1）
 
 
 ---

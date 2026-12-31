@@ -41,6 +41,18 @@
 > L20: - **Ranking stays on your machine.** Tool output, your task and the command are sent only to `127.0.0.1`, and from 
 > L129: The server reads the output with the first 21 of 28 layers of Qwen3 1.7B (33 of 40 for Granite 4.0 1B, 16 of 24 fo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Snazzie/omp-local-spotlight-ranking 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `4b868e3c0321` · [字段定义](../../DATASET.md)*

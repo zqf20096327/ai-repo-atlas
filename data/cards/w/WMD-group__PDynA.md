@@ -1,6 +1,6 @@
 # WMD-group/PDynA
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 57 · Python · MIT · 推送 2026-08-15 · [GitHub](https://github.com/WMD-group/PDynA) · 组织维护
 
 **分析钙钛矿分子动力学轨迹结构动力学的 Python 包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "WMD-group/PDynA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-30 57 → 2026-12-29 57（+0）
+2026-12-01 57 → 2026-12-31 57（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # VultureProject/vulture-base
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 40 · Shell · LGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/VultureProject/vulture-base) · 组织维护
 
 **Vulture 4 操作系统的基础包与引导脚本**
 
@@ -11,7 +11,7 @@ Vulture4 项目的根软件包：用于加固操作系统、安装 Vulture 所�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Vulture4 项目的根软件包：用于加固操作系统、安装 Vulture 所�
 ```mermaid
 xychart-beta
     title "VultureProject/vulture-base 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

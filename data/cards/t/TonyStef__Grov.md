@@ -1,6 +1,6 @@
 # TonyStef/Grov
 
-⭐ 192 · TypeScript · Apache-2.0 · 推送 2026-01-29 · [GitHub](https://github.com/TonyStef/Grov) · [官网](https://grov.dev/) · 个人维护
+⭐ 191 · TypeScript · Apache-2.0 · 推送 2026-01-29 · [GitHub](https://github.com/TonyStef/Grov) · [官网](https://grov.dev/) · 个人维护
 
 **工程团队的共享 AI 记忆工具：捕获并同步 AI 会话上下文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TonyStef/Grov 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-28", "2026-12-31"]
     y-axis "stars" 190 --> 193
-    line [191, 192, 192]
+    line [191, 192, 191]
 ```
 
-2026-12-01 191 → 2026-12-30 192（+1）
+2026-12-02 191 → 2026-12-31 191（+0）
 
 
 ---

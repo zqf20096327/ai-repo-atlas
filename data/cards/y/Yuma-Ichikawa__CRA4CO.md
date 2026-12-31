@@ -1,6 +1,6 @@
 # Yuma-Ichikawa/CRA4CO
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Jupyter Notebook · BSD-3-Clause-Clear · 推送 2026-04-18 · [GitHub](https://github.com/Yuma-Ichikawa/CRA4CO) · [官网](https://proceedings.neurips.cc/paper_files/paper/2024/hash/54191f424e9013fc1d7b923f6e45dff4-Abstract-Conference.html) · 个人维护
 
 **组合优化的无监督神经求解方法 CRA 的 PyTorch 复现库**
 
@@ -11,7 +11,7 @@ NeurIPS 2024 论文 Controlling Continuous Relaxation for Combinatorial Optimiza
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | BSD-3-Clause-Clear |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ NeurIPS 2024 论文 Controlling Continuous Relaxation for Combinatorial Optimiza
 ```mermaid
 xychart-beta
     title "Yuma-Ichikawa/CRA4CO 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

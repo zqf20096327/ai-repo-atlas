@@ -1,6 +1,6 @@
 # chickadee-project/chickadee_studio
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/chickadee-project/chickadee_studio) · 组织维护
 
 **检测公共网站隐藏广告的桌面应用：OCR+本地ML+DOM分析**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chickadee-project/chickadee_studio 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

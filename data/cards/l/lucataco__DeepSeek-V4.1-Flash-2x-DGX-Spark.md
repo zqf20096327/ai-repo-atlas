@@ -1,6 +1,6 @@
 # lucataco/DeepSeek-V4.1-Flash-2x-DGX-Spark
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/lucataco/DeepSeek-V4.1-Flash-2x-DGX-Spark) · 个人维护
 
 **在两台 DGX Spark 上部署 DeepSeek-V4.1-Flash 的脚本与实测记录**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucataco/DeepSeek-V4.1-Flash-2x-DGX-Spark 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-31 13（+1）
 
 
 ---

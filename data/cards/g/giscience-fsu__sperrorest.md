@@ -1,6 +1,6 @@
 # giscience-fsu/sperrorest
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · R · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/giscience-fsu/sperrorest) · [官网](https://giscience-fsu.github.io/sperrorest/) · 组织维护
 
 **R 包：面向部署场景的空间交叉验证与模型评估**
 
@@ -11,7 +11,7 @@ R 语言包，用于预测模型的空间与部署导向验证：支持非空间
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ R 语言包，用于预测模型的空间与部署导向验证：支持非空间
 ```mermaid
 xychart-beta
     title "giscience-fsu/sperrorest 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-12-21 21 → 2026-12-29 21（+0）
+2026-12-21 21 → 2026-12-31 21（+0）
 
 
 ---

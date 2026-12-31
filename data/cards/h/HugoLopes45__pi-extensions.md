@@ -1,6 +1,6 @@
 # HugoLopes45/pi-extensions
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/HugoLopes45/pi-extensions) · [官网](https://pi.dev) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/HugoLopes45/pi-extensions) · [官网](https://pi.dev) · 个人维护
 
 **Pi 编码 agent 的个人扩展集，各扩展可独立安装**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HugoLopes45/pi-extensions 星数(近 6 点)"
-    x-axis ["2026-12-04", "2026-12-10", "2026-12-19", "2026-12-24", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-19", "2026-12-24", "2026-12-28", "2026-12-31"]
     y-axis "stars" 2 --> 9
     line [3, 5, 6, 7, 8, 8]
 ```
 
-2026-12-04 3 → 2026-12-30 8（+5）
+2026-12-04 3 → 2026-12-31 8（+5）
 
 
 ---

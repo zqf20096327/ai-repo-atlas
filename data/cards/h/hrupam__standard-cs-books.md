@@ -1,6 +1,6 @@
 # hrupam/standard-cs-books
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · 推送 2026-12-23 · [GitHub](https://github.com/hrupam/standard-cs-books) · 个人维护
 
 **按学科分类的 CS 标准教科书 PDF 合集（39 本/13 类）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hrupam/standard-cs-books 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-24 18 → 2026-12-29 18（+0）
+2026-12-24 18 → 2026-12-31 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Sstobo/Claude-Code-Game-Master
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 166 · Python · NOASSERTION · 推送 2026-08-16 · [GitHub](https://github.com/Sstobo/Claude-Code-Game-Master) · 个人维护
 
 **把 Claude Code 变成持久跑团游戏主持人的运行框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sstobo/Claude-Code-Game-Master 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-31"]
     y-axis "stars" 163 --> 167
     line [165, 164, 165, 166, 166]
 ```
 
-2026-11-22 165 → 2026-12-29 166（+1）
+2026-11-23 165 → 2026-12-31 166（+1）
 
 
 ---

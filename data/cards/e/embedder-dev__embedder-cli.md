@@ -1,6 +1,6 @@
 # embedder-dev/embedder-cli
 
-⭐ 29 · Shell · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/embedder-dev/embedder-cli) · [官网](https://embedder.com/) · 组织维护
+⭐ 30 · Shell · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/embedder-dev/embedder-cli) · [官网](https://embedder.com/) · 组织维护
 
 **给嵌入式固件工程师的 AI 代理：规划、编码、烧录并在真实硬件上验证**
 
@@ -46,12 +46,12 @@ Embedder 是面向嵌入式软件开发的自主 AI 代理，运行于 VS Code/C
 ```mermaid
 xychart-beta
     title "embedder-dev/embedder-cli 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
-    y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
+    y-axis "stars" 27 --> 31
+    line [28, 29, 30]
 ```
 
-2026-12-01 28 → 2026-12-30 29（+1）
+2026-12-02 28 → 2026-12-31 30（+2）
 
 
 ---

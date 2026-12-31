@@ -1,6 +1,6 @@
 # freetryMyleft/ashare-ai-quant
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/freetryMyleft/ashare-ai-quant) · [官网](https://freetrymyleft.github.io/ashare-ai-quant/) · 个人维护 · 中文 README
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/freetryMyleft/ashare-ai-quant) · [官网](https://freetrymyleft.github.io/ashare-ai-quant/) · 个人维护 · 中文 README
 
 **给 A 股个人投资者的本地量化看盘与复盘工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "freetryMyleft/ashare-ai-quant 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-30"]
+    title "freetryMyleft/ashare-ai-quant 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 7
-    line [3, 6]
+    line [3, 6, 6]
 ```
 
-2026-12-26 3 → 2026-12-30 6（+3）
+2026-12-26 3 → 2026-12-31 6（+3）
 
 
 ---

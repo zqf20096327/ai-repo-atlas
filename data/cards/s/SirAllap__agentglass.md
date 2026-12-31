@@ -1,6 +1,6 @@
 # SirAllap/agentglass
 
-⭐ 351 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/SirAllap/agentglass) · [官网](https://sirallap.github.io/agentglass/) · 个人维护
+⭐ 351 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/SirAllap/agentglass) · [官网](https://sirallap.github.io/agentglass/) · 个人维护
 
 **把多个编码 agent 的终端、成本与审批集中到一个桌面窗口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SirAllap/agentglass 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
     y-axis "stars" 349 --> 352
     line [350, 351, 351]
 ```
 
-2026-12-01 350 → 2026-12-30 351（+1）
+2026-12-02 350 → 2026-12-31 351（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # jtyszkiew/ImageSmith
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · Python · 推送 2026-02-25 · [GitHub](https://github.com/jtyszkiew/ImageSmith) · 个人维护
 
 **通过 Discord 斜杠命令执行 ComfyUI 工作流的机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jtyszkiew/ImageSmith 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 16（+1）
+2026-12-01 15 → 2026-12-31 16（+1）
 
 
 ---

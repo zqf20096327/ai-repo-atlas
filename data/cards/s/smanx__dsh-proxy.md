@@ -1,6 +1,6 @@
 # smanx/dsh-proxy
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 33 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/smanx/dsh-proxy) · [官网](https://github.com/smanx/dsh-proxy/releases) · 个人维护 · 中文 README
 
 **把本地 DSH 服务转发到局域网的 HTTP/WebSocket 反向代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "smanx/dsh-proxy 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-25", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-25", "2026-12-28", "2026-12-31"]
     y-axis "stars" 31 --> 35
     line [32, 33, 34, 33, 33]
 ```
 
-2026-11-30 32 → 2026-12-29 33（+1）
+2026-12-01 32 → 2026-12-31 33（+1）
 
 
 ---

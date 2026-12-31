@@ -40,6 +40,18 @@
 > L7: **Record Android calls through Shizuku — no root needed**
 > L20: - Record calls via Shizuku/ADB
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zeeekh35k/call-recorder 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 153 --> 155
+    line [154, 154]
+```
+
+2026-12-30 154 → 2026-12-31 154（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `539222a9f4e3` · [字段定义](../../DATASET.md)*

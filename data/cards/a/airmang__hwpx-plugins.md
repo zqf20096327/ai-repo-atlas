@@ -1,6 +1,6 @@
 # airmang/hwpx-plugins
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 39 · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/airmang/hwpx-plugins) · [官网](https://airmang.github.io/python-hwpx/) · 个人维护
 
 **让 AI 代理用自然语言处理 HWPX 文档的技能插件包**
 
@@ -11,7 +11,7 @@ python-hwpx 项目官方维护的第一方代理技能（skill）仓库：通过
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ python-hwpx 项目官方维护的第一方代理技能（skill）仓库：通过
 ```mermaid
 xychart-beta
     title "airmang/hwpx-plugins 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 37 --> 40
     line [38, 39, 39]
 ```
 
-2026-11-30 38 → 2026-12-29 39（+1）
+2026-12-01 38 → 2026-12-31 39（+1）
 
 
 ---

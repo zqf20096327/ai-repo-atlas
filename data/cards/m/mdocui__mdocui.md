@@ -1,6 +1,6 @@
 # mdocui/mdocui
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mdocui/mdocui) · [官网](https://mdocui.dev) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mdocui/mdocui) · [官网](https://mdocui.dev) · 个人维护
 
 **让 LLM 输出流中嵌入交互式 UI 组件的 React 渲染库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mdocui/mdocui 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-12-01 46 → 2026-12-30 46（+0）
+2026-12-02 46 → 2026-12-31 46（+0）
 
 
 ---

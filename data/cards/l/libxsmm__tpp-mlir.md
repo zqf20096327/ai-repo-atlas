@@ -1,6 +1,6 @@
 # libxsmm/tpp-mlir
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 167 · MLIR · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/libxsmm/tpp-mlir) · [官网](https://arxiv.org/abs/2404.15204) · 组织维护
 
 **用 MLIR 为线性代数自动选择张量处理原语的实验项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "libxsmm/tpp-mlir 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 165 --> 168
     line [166, 167, 167]
 ```
 
-2026-11-30 166 → 2026-12-29 167（+1）
+2026-12-01 166 → 2026-12-31 167（+1）
 
 
 ---

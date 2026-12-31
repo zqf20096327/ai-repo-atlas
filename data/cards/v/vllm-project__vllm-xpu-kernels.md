@@ -1,6 +1,6 @@
 # vllm-project/vllm-xpu-kernels
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 93 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/vllm-project/vllm-xpu-kernels) · 组织维护
 
 **vLLM 的 Intel GPU(XPU) 自定义内核组件**
 
@@ -11,7 +11,7 @@ vLLM 项目的 XPU 后端组件，为 Intel GPU 提供 SYCL/DPC++ 编写、基�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ vLLM 项目的 XPU 后端组件，为 Intel GPU 提供 SYCL/DPC++ 编写、基�
 ```mermaid
 xychart-beta
     title "vllm-project/vllm-xpu-kernels 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 86 --> 93
-    line [87, 88, 89, 90, 91, 92, 92]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 86 --> 94
+    line [87, 88, 89, 90, 91, 92, 93]
 ```
 
-2026-11-30 87 → 2026-12-29 92（+5）
+2026-12-01 87 → 2026-12-31 93（+6）
 
 
 ---

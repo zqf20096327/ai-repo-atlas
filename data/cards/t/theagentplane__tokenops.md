@@ -1,6 +1,6 @@
 # theagentplane/tokenops
 
-⭐ 86 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/theagentplane/tokenops) · [官网](https://tokenops.theagentplane.org) · 组织维护
+⭐ 86 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/theagentplane/tokenops) · [官网](https://tokenops.theagentplane.org) · 组织维护
 
 **给编码 agent 做单次运行 token 预算管控与费用诊断的本地插件**
 
@@ -46,12 +46,12 @@ TokenOps 以插件形式嵌入九个编码 agent（Claude Code、Codex、Gemini 
 ```mermaid
 xychart-beta
     title "theagentplane/tokenops 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-24", "2026-12-31"]
     y-axis "stars" 83 --> 87
     line [84, 85, 86, 86]
 ```
 
-2026-12-01 84 → 2026-12-30 86（+2）
+2026-12-02 84 → 2026-12-31 86（+2）
 
 
 ---

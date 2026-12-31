@@ -1,6 +1,6 @@
 # danieltan1517/chess-jai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 52 · Jai · 推送 2026-06-19 · [GitHub](https://github.com/danieltan1517/chess-jai) · 个人维护
 
 **Jai 语言编写的国际象棋引擎与图形界面（含 NNUE 评估）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "danieltan1517/chess-jai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-30 52 → 2026-12-29 52（+0）
+2026-12-01 52 → 2026-12-31 52（+0）
 
 
 ---

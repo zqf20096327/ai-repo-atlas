@@ -1,6 +1,6 @@
 # kunwar-shah/claudex
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 97 · JavaScript · MIT · 推送 2026-06-20 · [GitHub](https://github.com/kunwar-shah/claudex) · [官网](https://kunwar-shah.github.io/claudex/) · 个人维护
 
 **Claude Code 对话历史查看器与持久记忆 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kunwar-shah/claudex 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 96 --> 98
     line [97, 97]
 ```
 
-2026-11-30 97 → 2026-12-29 97（+0）
+2026-12-01 97 → 2026-12-31 97（+0）
 
 
 ---

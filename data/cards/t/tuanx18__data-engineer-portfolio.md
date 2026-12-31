@@ -1,6 +1,6 @@
 # tuanx18/data-engineer-portfolio
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 159 · 推送 2026-04-14 · [GitHub](https://github.com/tuanx18/data-engineer-portfolio) · 个人维护
 
 **个人数据工程作品集：展示技能、项目与职业进展**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "tuanx18/data-engineer-portfolio 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-24", "2026-12-31"]
     y-axis "stars" 156 --> 160
     line [157, 158, 159, 159]
 ```
 
-2026-11-30 157 → 2026-12-29 159（+2）
+2026-12-01 157 → 2026-12-31 159（+2）
 
 
 ---

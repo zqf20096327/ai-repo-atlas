@@ -1,6 +1,6 @@
 # braedonsaunders/commandarr
 
-⭐ 15 · TypeScript · 推送 2026-04-28 · [GitHub](https://github.com/braedonsaunders/commandarr) · 个人维护
+⭐ 16 · TypeScript · 推送 2026-04-28 · [GitHub](https://github.com/braedonsaunders/commandarr) · 个人维护
 
 **面向 Plex/*arr 自托管媒体栈的 LLM agent 统一控制台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "braedonsaunders/commandarr 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-12-01 14 → 2026-12-30 15（+1）
+2026-12-02 14 → 2026-12-31 16（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Denis2054/Building-Business-Ready-Generative-AI-Systems
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 178 · Jupyter Notebook · MIT · 推送 2026-02-11 · [GitHub](https://github.com/Denis2054/Building-Business-Ready-Generative-AI-Systems) · 个人维护
 
 **生成式 AI 系统构建教程的配套代码库（书籍 notebooks）**
 
@@ -11,7 +11,7 @@ Packt 出版书籍《Building Business-Ready Generative AI Systems》的官方�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Packt 出版书籍《Building Business-Ready Generative AI Systems》的官方�
 ```mermaid
 xychart-beta
     title "Denis2054/Building-Business-Ready-Generative-AI-Systems 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-11-23", "2026-12-26", "2026-12-31"]
     y-axis "stars" 176 --> 179
     line [177, 178, 178]
 ```
 
-2026-11-22 177 → 2026-12-29 178（+1）
+2026-11-23 177 → 2026-12-31 178（+1）
 
 
 ---

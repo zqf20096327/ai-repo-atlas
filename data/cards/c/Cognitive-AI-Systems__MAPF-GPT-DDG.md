@@ -1,6 +1,6 @@
 # Cognitive-AI-Systems/MAPF-GPT-DDG
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 68 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/Cognitive-AI-Systems/MAPF-GPT-DDG) · [官网](https://sites.google.com/view/mapf-gpt-ddg) · 组织维护
 
 **基于模仿学习的去中心化多智能体路径规划求解器（IROS-2025）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Cognitive-AI-Systems/MAPF-GPT-DDG 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-25", "2026-12-31"]
     y-axis "stars" 66 --> 69
     line [68, 67, 68, 68]
 ```
 
-2026-11-30 68 → 2026-12-29 68（+0）
+2026-12-01 68 → 2026-12-31 68（+0）
 
 
 ---

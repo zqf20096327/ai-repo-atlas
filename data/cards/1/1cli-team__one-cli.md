@@ -1,6 +1,6 @@
 # 1cli-team/one-cli
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 12 · Go · 推送 2026-12-17 · [GitHub](https://github.com/1cli-team/one-cli) · [官网](https://www.1cli.dev) · 组织维护 · 中文 README
 
 **面向 AI 编程时代的多语言工作区管理与零落盘密钥 CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "1cli-team/one-cli 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-19", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-19 12 → 2026-12-29 12（+0）
+2026-12-19 12 → 2026-12-31 12（+0）
 
 
 ---

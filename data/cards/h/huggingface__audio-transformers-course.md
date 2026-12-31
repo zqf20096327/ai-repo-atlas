@@ -1,6 +1,6 @@
 # huggingface/audio-transformers-course
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 542 · MDX · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/audio-transformers-course) · 组织维护 · 中文 README
 
 **面向学习者的 Transformers 音频处理免费开源课程**
 
@@ -11,7 +11,7 @@ Hugging Face 官方维护的音频 Transformers 课程内容仓库：讲解将 T
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Hugging Face 官方维护的音频 Transformers 课程内容仓库：讲解将 T
 ```mermaid
 xychart-beta
     title "huggingface/audio-transformers-course 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-13", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-13", "2026-12-18", "2026-12-31"]
     y-axis "stars" 538 --> 543
     line [539, 540, 541, 542, 542]
 ```
 
-2026-11-30 539 → 2026-12-29 542（+3）
+2026-12-01 539 → 2026-12-31 542（+3）
 
 
 ---

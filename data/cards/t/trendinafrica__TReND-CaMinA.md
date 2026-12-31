@@ -1,6 +1,6 @@
 # trendinafrica/TReND-CaMinA
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 37 · Jupyter Notebook · MIT · 推送 2026-07-06 · [GitHub](https://github.com/trendinafrica/TReND-CaMinA) · [官网](https://trendinafrica.org/trend-camina/) · 组织维护
 
 **面向非洲学生的计算神经科学与机器学习课程代码练习库**
 
@@ -11,7 +11,7 @@ TReND-CaMinA 入门级密集课程的配套仓库，存放课程编码练习；�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ TReND-CaMinA 入门级密集课程的配套仓库，存放课程编码练习；�
 ```mermaid
 xychart-beta
     title "trendinafrica/TReND-CaMinA 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-19", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 32 --> 37
-    line [33, 34, 35, 36, 36]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-19", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 32 --> 38
+    line [33, 34, 35, 36, 37]
 ```
 
-2026-11-30 33 → 2026-12-29 36（+3）
+2026-12-01 33 → 2026-12-31 37（+4）
 
 
 ---

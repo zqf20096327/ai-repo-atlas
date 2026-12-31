@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Suraj1235/open-dynamic-workflows 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "Suraj1235/open-dynamic-workflows 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 48 --> 51
-    line [50, 49]
+    line [50, 49, 49]
 ```
 
-2026-12-01 50 → 2026-12-30 49（-1）
+2026-12-02 50 → 2026-12-31 49（-1）
 
 
 ---

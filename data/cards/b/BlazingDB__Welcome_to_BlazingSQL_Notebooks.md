@@ -1,6 +1,6 @@
 # BlazingDB/Welcome_to_BlazingSQL_Notebooks
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/BlazingDB/Welcome_to_BlazingSQL_Notebooks) · [官网](https://app.blazingsql.com) · 组织维护
 
 **面向数据科学者的 GPU JupyterLab 托管环境示例笔记本集**
 
@@ -11,7 +11,7 @@ BlazingSQL Notebooks 的官方笔记本集合：每个环境提供带 GPU 的 Ju
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ BlazingSQL Notebooks 的官方笔记本集合：每个环境提供带 GPU 的 Ju
 ```mermaid
 xychart-beta
     title "BlazingDB/Welcome_to_BlazingSQL_Notebooks 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-26 22 → 2026-12-29 22（+0）
+2026-12-26 22 → 2026-12-31 22（+0）
 
 
 ---

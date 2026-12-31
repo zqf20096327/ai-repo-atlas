@@ -1,6 +1,6 @@
 # litmers-dev/litpage
 
-⭐ 109 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/litmers-dev/litpage) · 组织维护 · 中文 README
+⭐ 109 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/litmers-dev/litpage) · 组织维护 · 中文 README
 
 **自托管的一体化页面/数据库/AI 工作区**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "litmers-dev/litpage 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-18", "2026-12-30"]
+    title "litmers-dev/litpage 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-18", "2026-12-30", "2026-12-31"]
     y-axis "stars" 104 --> 110
-    line [105, 106, 108, 109]
+    line [105, 106, 108, 109, 109]
 ```
 
-2026-12-01 105 → 2026-12-30 109（+4）
+2026-12-02 105 → 2026-12-31 109（+4）
 
 
 ---

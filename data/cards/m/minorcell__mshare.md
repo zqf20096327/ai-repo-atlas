@@ -1,6 +1,6 @@
 # minorcell/mshare
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/minorcell/mshare) · [官网](https://share.minorcell.dev/mshare/) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/minorcell/mshare) · [官网](https://share.minorcell.dev/mshare/) · 个人维护
 
 **把 AI agent 生成的 HTML 静态内容一键变为可分享的私有链接**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "minorcell/mshare 星数(近 7 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 3 --> 24
-    line [4, 7, 11, 20, 21, 22, 23]
+    title "minorcell/mshare 星数(近 8 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 26
+    line [4, 7, 11, 20, 21, 22, 23, 24]
 ```
 
-2026-12-14 4 → 2026-12-30 23（+19）
+2026-12-14 4 → 2026-12-31 24（+20）
 
 
 ---

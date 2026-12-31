@@ -1,6 +1,6 @@
 # nekocode/filetree-skill
 
-⭐ 162 · Python · 推送 2026-07-20 · [GitHub](https://github.com/nekocode/filetree-skill) · [官网](https://nekocode.github.io/filetree-skill/) · 个人维护 · 中文 README
+⭐ 163 · Python · 推送 2026-07-20 · [GitHub](https://github.com/nekocode/filetree-skill) · [官网](https://nekocode.github.io/filetree-skill/) · 个人维护 · 中文 README
 
 **Claude Code 插件：用 FILETREE.md 维护文件级索引供 LLM 快速理解仓库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nekocode/filetree-skill 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-31"]
     y-axis "stars" 161 --> 164
-    line [163, 162, 162]
+    line [163, 162, 163]
 ```
 
-2026-12-01 163 → 2026-12-30 162（-1）
+2026-12-02 163 → 2026-12-31 163（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: A modular, production-ready **1-to-3 language (`EN` / `TR` / `AR`)** voice agent core featuring **6-provider LLM fai
 > L69: |`/api/v1/voice-agent/chat`|`POST`|Security pre-guard, FAQ fast-path, 6-provider tool-calling agent, `X-Voice-Provi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mohammed-Darrige/multilingual-voice-agent 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-30 6 → 2026-12-31 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0d9d7df089b0` · [字段定义](../../DATASET.md)*

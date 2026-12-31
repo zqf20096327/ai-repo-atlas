@@ -1,6 +1,6 @@
 # diillson/chatcli
 
-⭐ 94 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/diillson/chatcli) · [官网](https://chatcli.edilsonfreitas.com/) · 个人维护
+⭐ 94 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/diillson/chatcli) · [官网](https://chatcli.edilsonfreitas.com/) · 个人维护
 
 **终端里的多模型 LLM 客户端：单一二进制接入 15 家提供商**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "diillson/chatcli 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 93 --> 95
     line [94, 94]
 ```
 
-2026-12-01 94 → 2026-12-30 94（+0）
+2026-12-02 94 → 2026-12-31 94（+0）
 
 
 ---

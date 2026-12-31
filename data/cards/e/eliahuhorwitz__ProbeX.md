@@ -1,6 +1,6 @@
 # eliahuhorwitz/ProbeX
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Python · 推送 2026-02-11 · [GitHub](https://github.com/eliahuhorwitz/ProbeX) · [官网](https://horwitz.ai/probex) · 组织维护
 
 **CVPR 2025 论文官方实现：从模型权重预测训练类别**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eliahuhorwitz/ProbeX 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-30 16 → 2026-12-29 17（+1）
+2026-12-01 16 → 2026-12-31 17（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # moveroot7-code/ai-video-editor-api
 
-⭐ 121 · HTML · MIT · 推送 2026-12-29 · [GitHub](https://github.com/moveroot7-code/ai-video-editor-api) · 组织维护
+⭐ 121 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/moveroot7-code/ai-video-editor-api) · 组织维护
 
 **面向开发者的云端视频剪辑 API：自动裁剪、字幕生成与批处理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "moveroot7-code/ai-video-editor-api 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-30"]
+    title "moveroot7-code/ai-video-editor-api 星数(近 4 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-30", "2026-12-31"]
     y-axis "stars" 33 --> 129
-    line [41, 120, 121]
+    line [41, 120, 121, 121]
 ```
 
-2026-12-05 41 → 2026-12-30 121（+80）
+2026-12-05 41 → 2026-12-31 121（+80）
 
 
 ---

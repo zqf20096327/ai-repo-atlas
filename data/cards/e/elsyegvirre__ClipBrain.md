@@ -1,6 +1,6 @@
 # elsyegvirre/ClipBrain
 
-⭐ 138 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/elsyegvirre/ClipBrain) · 个人维护
+⭐ 281 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/elsyegvirre/ClipBrain) · 个人维护
 
 **本地离线 AI 剪贴板管理器，一键清洗与改写文本**
 
@@ -40,6 +40,18 @@
 
 > L4: Press `Ctrl + Shift + V` to search everything you've copied, strip formatting, extract emails/JSON, or rewrite text 
 > L22: - 🤖 **One-Click Local AI Actions:** Summarize, fix grammar, translate, or convert messy tables to Markdown/JSON off
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "elsyegvirre/ClipBrain 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 124 --> 295
+    line [138, 281]
+```
+
+2026-12-30 138 → 2026-12-31 281（+143）
 
 
 ---

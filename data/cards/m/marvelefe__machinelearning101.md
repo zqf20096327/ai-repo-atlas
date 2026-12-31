@@ -1,6 +1,6 @@
 # marvelefe/machinelearning101
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/marvelefe/machinelearning101) · [官网](https://machinelearning101.com) · 个人维护
 
 **浏览器内交互式机器学习入门教学平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "marvelefe/machinelearning101 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-02", "2026-11-08", "2026-11-10", "2026-12-29"]
+    x-axis ["2026-10-26", "2026-10-28", "2026-11-02", "2026-11-08", "2026-11-10", "2026-12-31"]
     y-axis "stars" 8 --> 33
     line [30, 31, 30, 11, 10, 10]
 ```
 
-2026-10-26 30 → 2026-12-29 10（-20）
+2026-10-26 30 → 2026-12-31 10（-20）
 
 
 ---

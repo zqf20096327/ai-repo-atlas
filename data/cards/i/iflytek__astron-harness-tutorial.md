@@ -1,6 +1,6 @@
 # iflytek/astron-harness-tutorial
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 365 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/iflytek/astron-harness-tutorial) · [官网](https://astronclaw-tutorial.space/) · 组织维护 · 中文 README
 
 **讯飞 Astron 三产品的中英文图文教程站**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "iflytek/astron-harness-tutorial 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-25", "2026-12-31"]
     y-axis "stars" 363 --> 366
     line [365, 364, 365, 365]
 ```
 
-2026-11-30 365 → 2026-12-29 365（+0）
+2026-12-01 365 → 2026-12-31 365（+0）
 
 
 ---

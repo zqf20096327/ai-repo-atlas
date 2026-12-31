@@ -1,6 +1,6 @@
 # ThinkFlowLab/openSkydive
 
-⭐ 512 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ThinkFlowLab/openSkydive) · [官网](https://thinkflowlab.ai/openskydive/) · 组织维护 · 中文 README
+⭐ 536 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ThinkFlowLab/openSkydive) · [官网](https://thinkflowlab.ai/openskydive/) · 组织维护 · 中文 README
 
 **开源桌面 Agent：语音/文字/MCP 指挥电脑操作**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThinkFlowLab/openSkydive 星数(近 13 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 562
-    line [12, 91, 126, 142, 166, 214, 244, 277, 326, 370, 412, 437, 512]
+    title "ThinkFlowLab/openSkydive 星数(近 14 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 588
+    line [12, 91, 126, 142, 166, 214, 244, 277, 326, 370, 412, 437, 512, 536]
 ```
 
-2026-12-17 12 → 2026-12-30 512（+500）
+2026-12-17 12 → 2026-12-31 536（+524）
 
 
 ---

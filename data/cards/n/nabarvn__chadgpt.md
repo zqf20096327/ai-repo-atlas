@@ -1,6 +1,6 @@
 # nabarvn/chadgpt
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · TypeScript · 推送 2026-11-05 · [GitHub](https://github.com/nabarvn/chadgpt) · [官网](https://gpt.nabarun.app) · 个人维护
 
 **全栈网页应用：展示 2023 年 1 月版 ChatGPT 交互体验**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nabarvn/chadgpt 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

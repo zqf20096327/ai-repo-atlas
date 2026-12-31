@@ -1,6 +1,6 @@
 # sophtang/Awesome-Continuous-Language-Models
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 48 · 推送 2026-12-22 · [GitHub](https://github.com/sophtang/Awesome-Continuous-Language-Models) · [官网](https://continuous-lm.github.io/) · 组织维护
 
 **连续扩散与流语言模型领域的论文策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sophtang/Awesome-Continuous-Language-Models 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-24", "2026-12-31"]
     y-axis "stars" 40 --> 49
     line [41, 42, 43, 44, 45, 47, 48, 48]
 ```
 
-2026-11-30 41 → 2026-12-29 48（+7）
+2026-12-01 41 → 2026-12-31 48（+7）
 
 
 ---

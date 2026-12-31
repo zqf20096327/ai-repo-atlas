@@ -1,6 +1,6 @@
 # xCirno1/applyer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/xCirno1/applyer) · 个人维护
 
 **把编码 agent 变成求职助手的本地桌面工作台**
 
@@ -11,7 +11,7 @@ Electron 桌面应用，将嵌入式终端与求职看板结合：连接 Claude 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Electron 桌面应用，将嵌入式终端与求职看板结合：连接 Claude 
 ```mermaid
 xychart-beta
     title "xCirno1/applyer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

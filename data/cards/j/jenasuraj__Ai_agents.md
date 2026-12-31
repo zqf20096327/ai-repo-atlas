@@ -1,6 +1,6 @@
 # jenasuraj/Ai_agents
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · 推送 2026-06-10 · [GitHub](https://github.com/jenasuraj/Ai_agents) · 个人维护
 
 **基于 LangGraph/MCP 的多智能体实验集合（10 个 agent）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jenasuraj/Ai_agents 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Deepank308/hermes-swe-agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-04-09 · [GitHub](https://github.com/Deepank308/hermes-swe-agent) · [官网](https://deepwiki.com/Deepank308/hermes-swe-agent) · 个人维护
 
 **由 Linear 工单触发的自主 AI 编码代理：自动写码测试开 PR**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Deepank308/hermes-swe-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

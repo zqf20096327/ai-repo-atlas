@@ -1,6 +1,6 @@
 # V1ki/zero
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 20 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/V1ki/zero) · 个人维护 · 中文 README
 
 **给开发者的持久化 agent 运行时：工具、记忆、可观测与多渠道接入**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "V1ki/zero 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

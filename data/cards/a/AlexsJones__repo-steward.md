@@ -1,6 +1,6 @@
 # AlexsJones/repo-steward
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/AlexsJones/repo-steward) · 个人维护
 
 **开源仓库维护的自主 agent：分诊 issue、审 PR、盯站点，仅升级关键决策**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AlexsJones/repo-steward 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34]
 ```
 
-2026-11-30 32 → 2026-12-29 33（+1）
+2026-12-01 32 → 2026-12-31 34（+2）
 
 
 ---

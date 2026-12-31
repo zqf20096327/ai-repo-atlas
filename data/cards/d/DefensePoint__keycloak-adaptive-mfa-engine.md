@@ -1,6 +1,6 @@
 # DefensePoint/keycloak-adaptive-mfa-engine
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/DefensePoint/keycloak-adaptive-mfa-engine) · 组织维护
 
 **Keycloak 本地化风险评估引擎：实时评分登录风险并返回分级 MFA 决策**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DefensePoint/keycloak-adaptive-mfa-engine 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-12-05", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-11-08", "2026-12-05", "2026-12-10", "2026-12-31"]
     y-axis "stars" 7 --> 12
     line [8, 10, 11, 11]
 ```
 
-2026-11-07 8 → 2026-12-29 11（+3）
+2026-11-08 8 → 2026-12-31 11（+3）
 
 
 ---

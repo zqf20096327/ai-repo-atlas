@@ -1,6 +1,6 @@
 # Rocketgraph/rocketgraph
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 176 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Rocketgraph/rocketgraph) · [官网](https://rocketgraph.sh) · 组织维护
 
 **自托管日志聚类与流式异常检测层，运行在现有可观测性栈旁**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rocketgraph/rocketgraph 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 175 --> 178
     line [177, 176, 176]
 ```
 
-2026-11-30 177 → 2026-12-29 176（-1）
+2026-12-01 177 → 2026-12-31 176（-1）
 
 
 ---

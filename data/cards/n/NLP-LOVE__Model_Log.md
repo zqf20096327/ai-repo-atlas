@@ -1,6 +1,6 @@
 # NLP-LOVE/Model_Log
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 146 · Python · Apache-2.0 · 推送 2026-01-09 · [GitHub](https://github.com/NLP-LOVE/Model_Log) · [官网](http://era.dx3906.info) · 个人维护 · 中文 README
 
 **机器学习训练指标记录与曲线可视化的轻量工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NLP-LOVE/Model_Log 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 145 --> 148
     line [147, 146, 146]
 ```
 
-2026-11-30 147 → 2026-12-29 146（-1）
+2026-12-01 147 → 2026-12-31 146（-1）
 
 
 ---

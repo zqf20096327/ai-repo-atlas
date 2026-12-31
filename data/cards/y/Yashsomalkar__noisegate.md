@@ -1,6 +1,6 @@
 # Yashsomalkar/noisegate
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Rust · NOASSERTION · 推送 2026-04-25 · [GitHub](https://github.com/Yashsomalkar/noisegate) · [官网](https://github.com/Yashsomalkar/noisegate) · 个人维护
 
 **Windows 实时麦克风降噪工具：Rust 运行 RNNoise/ONNX 模型**
 
@@ -11,7 +11,7 @@ Windows 系统托盘应用，经 WASAPI 低延迟采集麦克风音频，用降�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Windows 系统托盘应用，经 WASAPI 低延迟采集麦克风音频，用降�
 ```mermaid
 xychart-beta
     title "Yashsomalkar/noisegate 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

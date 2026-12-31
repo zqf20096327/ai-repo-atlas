@@ -1,6 +1,6 @@
 # ViTAE-Transformer/MTP
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 253 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/ViTAE-Transformer/MTP) · 组织维护 · 中文 README
 
 **遥感基础模型 MTP 论文官方代码库：多任务预训练与下游微调**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ViTAE-Transformer/MTP 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
-    y-axis "stars" 251 --> 253
-    line [252, 252]
+    x-axis ["2026-12-23", "2026-12-31"]
+    y-axis "stars" 251 --> 254
+    line [252, 253]
 ```
 
-2026-12-23 252 → 2026-12-29 252（+0）
+2026-12-23 252 → 2026-12-31 253（+1）
 
 
 ---

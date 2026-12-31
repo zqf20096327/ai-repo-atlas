@@ -1,6 +1,6 @@
 # yousefkotp/Egyptian-Arabic-ASR-and-Diarization
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · Jupyter Notebook · MIT · 推送 2026-03-09 · [GitHub](https://github.com/yousefkotp/Egyptian-Arabic-ASR-and-Diarization) · 组织维护
 
 **面向埃及阿拉伯方言的语音识别模型与训练管线**
 
@@ -11,7 +11,7 @@ Speech Squad 团队参加 MTC-AIC 2 挑战的提交代码：基于 3200 万参�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Speech Squad 团队参加 MTC-AIC 2 挑战的提交代码：基于 3200 万参�
 ```mermaid
 xychart-beta
     title "yousefkotp/Egyptian-Arabic-ASR-and-Diarization 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

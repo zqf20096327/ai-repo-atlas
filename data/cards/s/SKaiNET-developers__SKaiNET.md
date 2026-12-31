@@ -1,6 +1,6 @@
 # SKaiNET-developers/SKaiNET
 
-⭐ 61 · Kotlin · MIT · 推送 2026-12-29 · [GitHub](https://github.com/SKaiNET-developers/SKaiNET) · [官网](https://skainet-developers.github.io/SKaiNET/) · 组织维护
+⭐ 61 · Kotlin · MIT · 推送 2026-12-30 · [GitHub](https://github.com/SKaiNET-developers/SKaiNET) · [官网](https://skainet-developers.github.io/SKaiNET/) · 组织维护
 
 **Kotlin Multiplatform 神经网络引擎：张量、DSL、编译器与 CPU 后端**
 
@@ -45,13 +45,13 @@ SKaiNET Core 是 Kotlin Multiplatform 库，提供张量运算、神经网络 DS
 
 ```mermaid
 xychart-beta
-    title "SKaiNET-developers/SKaiNET 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-17", "2026-12-30"]
+    title "SKaiNET-developers/SKaiNET 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-17", "2026-12-30", "2026-12-31"]
     y-axis "stars" 58 --> 62
-    line [59, 60, 61]
+    line [59, 60, 61, 61]
 ```
 
-2026-12-01 59 → 2026-12-30 61（+2）
+2026-12-02 59 → 2026-12-31 61（+2）
 
 
 ---

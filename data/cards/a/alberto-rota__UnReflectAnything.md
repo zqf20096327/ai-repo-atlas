@@ -1,6 +1,6 @@
 # alberto-rota/UnReflectAnything
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 46 · Jupyter Notebook · 推送 2026-12-09 · [GitHub](https://github.com/alberto-rota/UnReflectAnything) · [官网](https://alberto-rota.github.io/UnReflectAnything/) · 组织维护
 
 **研究者与开发者：移除 RGB 图像高光的模型库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alberto-rota/UnReflectAnything 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-24", "2026-12-31"]
     y-axis "stars" 42 --> 47
     line [44, 43, 44, 45, 46, 46]
 ```
 
-2026-11-30 44 → 2026-12-29 46（+2）
+2026-12-01 44 → 2026-12-31 46（+2）
 
 
 ---

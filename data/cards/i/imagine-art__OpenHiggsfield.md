@@ -1,6 +1,6 @@
 # imagine-art/OpenHiggsfield
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/imagine-art/OpenHiggsfield) · [官网](https://imagine-art.github.io/OpenHiggsfield/) · 组织维护
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/imagine-art/OpenHiggsfield) · [官网](https://imagine-art.github.io/OpenHiggsfield/) · 组织维护
 
 **浏览器开源影像工作室：分镜、运镜与时间线剪辑**
 
@@ -41,6 +41,18 @@ ImagineArt 开发的开源浏览器工作室，用于规划镜头、编辑图片
 > L34: |In your browser|Cut a video, retouch a photo, draw pixel art or generate a voiceover with Kokoro.|
 > L35: |With a local model|Pair ComfyUI to generate images with Z-Image Turbo or run a video workflow on your GPU.|
 > L63: ImagineArt makes OpenHiggsfield. Browser tools and local models have no per-request service fee. To use a paid mode
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "imagine-art/OpenHiggsfield 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-30 23 → 2026-12-31 23（+0）
 
 
 ---

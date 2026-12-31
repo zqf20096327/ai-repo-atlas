@@ -1,6 +1,6 @@
 # BKHMSI/mixture-of-cognitive-reasoners
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 48 · Python · 推送 2026-02-07 · [GitHub](https://github.com/BKHMSI/mixture-of-cognitive-reasoners) · [官网](https://cognitive-reasoners.epfl.ch) · 组织维护
 
 **脑功能特化专家模块的模块化推理模型（论文代码）**
 
@@ -45,12 +45,12 @@ EPFL 团队论文 MiCRo 的官方代码库：将预训练语言模型的层划�
 ```mermaid
 xychart-beta
     title "BKHMSI/mixture-of-cognitive-reasoners 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-30 48 → 2026-12-29 48（+0）
+2026-12-01 48 → 2026-12-31 48（+0）
 
 
 ---

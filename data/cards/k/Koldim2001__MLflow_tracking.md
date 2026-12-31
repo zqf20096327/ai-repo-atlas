@@ -1,6 +1,6 @@
 # Koldim2001/MLflow_tracking
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 34 · Jupyter Notebook · 推送 2026-12-08 · [GitHub](https://github.com/Koldim2001/MLflow_tracking) · 个人维护
 
 **用 Docker 部署 MLflow 追踪 PyTorch 与 Sklearn 实验的示例工程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Koldim2001/MLflow_tracking 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-31 34（+0）
 
 
 ---

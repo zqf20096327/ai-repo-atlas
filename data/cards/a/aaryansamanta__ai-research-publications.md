@@ -1,6 +1,6 @@
 # aaryansamanta/ai-research-publications
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 650 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/aaryansamanta/ai-research-publications) · [官网](https://aaryansamanta.github.io/) · 个人维护
 
 **高中生研究作品集：2 篇发表论文与多个 AI 研究项目索引**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aaryansamanta/ai-research-publications 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-25", "2026-12-31"]
     y-axis "stars" 649 --> 665
     line [664, 651, 650, 650]
 ```
 
-2026-11-30 664 → 2026-12-29 650（-14）
+2026-12-01 664 → 2026-12-31 650（-14）
 
 
 ---

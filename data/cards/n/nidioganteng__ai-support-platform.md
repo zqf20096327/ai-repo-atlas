@@ -1,6 +1,6 @@
 # nidioganteng/ai-support-platform
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · TypeScript · 推送 2026-08-05 · [GitHub](https://github.com/nidioganteng/ai-support-platform) · 个人维护
 
 **多租户 AI 客服平台：企业上传文档即得 RAG 应答助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nidioganteng/ai-support-platform 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

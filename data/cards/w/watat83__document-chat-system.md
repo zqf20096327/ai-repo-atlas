@@ -1,6 +1,6 @@
 # watat83/document-chat-system
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 149 · TypeScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/watat83/document-chat-system) · [官网](https://document-chat-system.vercel.app) · 个人维护
 
 **自部署的文档 AI 对话平台：上传文档做 RAG 问答**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "watat83/document-chat-system 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-29"]
+    x-axis ["2026-11-23", "2026-12-31"]
     y-axis "stars" 148 --> 150
     line [149, 149]
 ```
 
-2026-11-22 149 → 2026-12-29 149（+0）
+2026-11-23 149 → 2026-12-31 149（+0）
 
 
 ---

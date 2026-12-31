@@ -1,6 +1,6 @@
 # kieranmrhunt/teaching-notebooks
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · Jupyter Notebook · 推送 2026-11-24 · [GitHub](https://github.com/kieranmrhunt/teaching-notebooks) · 组织维护
 
 **气象学与机器学习教学的可运行 Jupyter 笔记本集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kieranmrhunt/teaching-notebooks 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

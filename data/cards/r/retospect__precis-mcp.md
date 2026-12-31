@@ -1,6 +1,6 @@
 # retospect/precis-mcp
 
-⭐ 15 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/retospect/precis-mcp) · [官网](https://pypi.org/project/precis-mcp/) · 个人维护
+⭐ 15 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/retospect/precis-mcp) · [官网](https://pypi.org/project/precis-mcp/) · 个人维护
 
 **面向运维者的 worker 服务主机：任务队列与记忆的部署与检查工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "retospect/precis-mcp 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-19", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-19", "2026-12-31"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-12-01 13 → 2026-12-30 15（+2）
+2026-12-02 13 → 2026-12-31 15（+2）
 
 
 ---

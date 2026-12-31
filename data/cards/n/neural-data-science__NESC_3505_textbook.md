@@ -1,6 +1,6 @@
 # neural-data-science/NESC_3505_textbook
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 141 · Jupyter Notebook · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/neural-data-science/NESC_3505_textbook) · [官网](https://neural-data-science.github.io/NESC_3505_textbook/) · 组织维护
 
 **达尔豪斯大学神经数据科学课程的开源教材（Jupyter Book）**
 
@@ -11,7 +11,7 @@ NESC 3505《Neural Data Science》课程的教科书源码仓库，内容覆盖�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ NESC 3505《Neural Data Science》课程的教科书源码仓库，内容覆盖�
 ```mermaid
 xychart-beta
     title "neural-data-science/NESC_3505_textbook 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 140 --> 142
     line [141, 141]
 ```
 
-2026-11-30 141 → 2026-12-29 141（+0）
+2026-12-01 141 → 2026-12-31 141（+0）
 
 
 ---

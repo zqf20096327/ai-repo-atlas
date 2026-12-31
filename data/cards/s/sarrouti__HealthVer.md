@@ -1,6 +1,6 @@
 # sarrouti/HealthVer
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 23 · Python · 推送 2026-10-21 · [GitHub](https://github.com/sarrouti/HealthVer) · 组织维护
 
 **健康声明的循证事实核查数据集（14,330 对证据-声明）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "sarrouti/HealthVer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

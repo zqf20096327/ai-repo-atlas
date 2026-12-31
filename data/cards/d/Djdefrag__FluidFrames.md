@@ -1,6 +1,6 @@
 # Djdefrag/FluidFrames
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 284 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/Djdefrag/FluidFrames) · 个人维护
 
 **Windows 视频补帧与慢动作 AI 应用（RIFE）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Djdefrag/FluidFrames 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-19", "2026-12-31"]
     y-axis "stars" 281 --> 285
     line [282, 283, 284, 284]
 ```
 
-2026-11-30 282 → 2026-12-29 284（+2）
+2026-12-01 282 → 2026-12-31 284（+2）
 
 
 ---

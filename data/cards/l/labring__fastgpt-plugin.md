@@ -1,6 +1,6 @@
 # labring/fastgpt-plugin
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 51 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/labring/fastgpt-plugin) · 组织维护 · 中文 README
 
 **FastGPT 插件系统：模型预设、系统工具与扩展功能**
 
@@ -11,7 +11,7 @@ FastGPT 团队将原系统工具迁移至本仓库并在此开发新工具，目
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ FastGPT 团队将原系统工具迁移至本仓库并在此开发新工具，目
 ```mermaid
 xychart-beta
     title "labring/fastgpt-plugin 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 49 --> 51
-    line [50, 50]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 49 --> 52
+    line [50, 51]
 ```
 
-2026-11-30 50 → 2026-12-29 50（+0）
+2026-12-01 50 → 2026-12-31 51（+1）
 
 
 ---

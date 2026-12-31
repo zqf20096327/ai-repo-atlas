@@ -1,6 +1,6 @@
 # maximtrp/tmplot
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/maximtrp/tmplot) · [官网](https://tmplot.readthedocs.org) · 个人维护
 
 **主题模型分析与可视化 Python 库，供数据科学家使用**
 
@@ -11,7 +11,7 @@ tmplot 是一个 Python 包，用于主题模型的分析、可视化与比较�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ tmplot 是一个 Python 包，用于主题模型的分析、可视化与比较�
 ```mermaid
 xychart-beta
     title "maximtrp/tmplot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

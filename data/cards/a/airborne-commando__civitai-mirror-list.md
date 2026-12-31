@@ -1,6 +1,6 @@
 # airborne-commando/civitai-mirror-list
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 59 · Unlicense · 推送 2026-01-27 · [GitHub](https://github.com/airborne-commando/civitai-mirror-list) · 个人维护 · 中文 README
 
 **Civitai 替代站与被删模型镜像/归档资源清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Unlicense |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "airborne-commando/civitai-mirror-list 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
     y-axis "stars" 57 --> 60
     line [58, 59, 59]
 ```
 
-2026-11-30 58 → 2026-12-29 59（+1）
+2026-12-01 58 → 2026-12-31 59（+1）
 
 
 ---

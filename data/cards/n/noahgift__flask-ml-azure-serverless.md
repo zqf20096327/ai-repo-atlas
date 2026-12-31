@@ -1,6 +1,6 @@
 # noahgift/flask-ml-azure-serverless
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 123 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/noahgift/flask-ml-azure-serverless) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=flask-ml-azure-serverless) · 个人维护
 
 **在 Azure App Services 上部署 Flask 机器学习应用的教程项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "noahgift/flask-ml-azure-serverless 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 122 --> 124
     line [123, 123]
 ```
 
-2026-11-30 123 → 2026-12-29 123（+0）
+2026-12-01 123 → 2026-12-31 123（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # BernhoferM/TMbed
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 60 · Python · Apache-2.0 · 推送 2026-02-24 · [GitHub](https://github.com/BernhoferM/TMbed) · 个人维护
 
 **预测跨膜蛋白及其区段与信号肽的生物信息学工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BernhoferM/TMbed 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 58 --> 60
-    line [59, 59]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 58 --> 61
+    line [59, 60]
 ```
 
-2026-11-30 59 → 2026-12-29 59（+0）
+2026-12-01 59 → 2026-12-31 60（+1）
 
 
 ---

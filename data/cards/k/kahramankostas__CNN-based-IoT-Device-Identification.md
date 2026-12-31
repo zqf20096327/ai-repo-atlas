@@ -1,6 +1,6 @@
 # kahramankostas/CNN-based-IoT-Device-Identification
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Jupyter Notebook · 推送 2026-09-02 · [GitHub](https://github.com/kahramankostas/CNN-based-IoT-Device-Identification) · 个人维护 · 中文 README
 
 **用 CNN 从流量指纹识别 IoT 设备的论文代码实现**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "kahramankostas/CNN-based-IoT-Device-Identification 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

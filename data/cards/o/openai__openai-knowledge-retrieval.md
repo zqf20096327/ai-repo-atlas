@@ -1,6 +1,6 @@
 # openai/openai-knowledge-retrieval
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 109 · Python · MIT · 推送 2026-01-13 · [GitHub](https://github.com/openai/openai-knowledge-retrieval) · 组织维护
 
 **OpenAI 官方知识检索 RAG 起步套件：几条命令搭起问答应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openai/openai-knowledge-retrieval 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 107 --> 110
     line [108, 109, 109]
 ```
 
-2026-11-30 108 → 2026-12-29 109（+1）
+2026-12-01 108 → 2026-12-31 109（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # PacktPublishing/Hands-On-Python-Deep-Learning-for-Web
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 79 · Jupyter Notebook · MIT · 推送 2026-03-02 · [GitHub](https://github.com/PacktPublishing/Hands-On-Python-Deep-Learning-for-Web) · [官网](https://www.packtpub.com/product/hands-on-python-deep-learning-for-the-web/9781789956085) · 组织维护
 
 **《Hands-On Python Deep Learning for Web》一书配套代码仓库**
 
@@ -11,7 +11,7 @@ Packt 出版书籍的代码仓库，内容按章节组织为文件夹（如 Chap
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Packt 出版书籍的代码仓库，内容按章节组织为文件夹（如 Chap
 ```mermaid
 xychart-beta
     title "PacktPublishing/Hands-On-Python-Deep-Learning-for-Web 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 78 --> 80
     line [79, 79]
 ```
 
-2026-11-30 79 → 2026-12-29 79（+0）
+2026-12-01 79 → 2026-12-31 79（+0）
 
 
 ---

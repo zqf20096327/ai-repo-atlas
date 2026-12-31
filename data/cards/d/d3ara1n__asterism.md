@@ -1,6 +1,6 @@
 # d3ara1n/asterism
 
-⭐ 69 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/d3ara1n/asterism) · [官网](https://asterism.dearain.dev) · 个人维护 · 中文 README
+⭐ 70 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/d3ara1n/asterism) · [官网](https://asterism.dearain.dev) · 个人维护 · 中文 README
 
 **桌面 agent 工作台：在画布上链接资源并编排多 agent 协作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "d3ara1n/asterism 星数(近 8 点)"
-    x-axis ["2026-12-20", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 5 --> 74
-    line [10, 13, 61, 66, 67, 68, 69, 69]
+    x-axis ["2026-12-20", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 4 --> 76
+    line [10, 13, 61, 66, 67, 68, 69, 70]
 ```
 
-2026-12-20 10 → 2026-12-30 69（+59）
+2026-12-20 10 → 2026-12-31 70（+60）
 
 
 ---

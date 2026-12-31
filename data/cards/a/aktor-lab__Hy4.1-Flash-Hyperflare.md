@@ -1,6 +1,6 @@
 # aktor-lab/Hy4.1-Flash-Hyperflare
 
-⭐ 3 · Shell · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/aktor-lab/Hy4.1-Flash-Hyperflare) · [官网](https://aktorlab.com) · 组织维护
+⭐ 4 · Shell · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/aktor-lab/Hy4.1-Flash-Hyperflare) · [官网](https://aktorlab.com) · 组织维护
 
 **在 Blackwell GPU 上部署腾讯 Hy4.1-Flash 模型的服务化安装脚本与配置**
 
@@ -40,6 +40,18 @@
 > L9: # Hy4.1-Flash EXL3 on Hyperflare (v1.3.1)
 > L13: Serve Tencent Hy4.1-flash on one RTX PRO 6000 Blackwell or DGX Spark GB10. Candidate B keeps the language backbone,
 > L40: The installer checks the GPU, clones the public upstream engine and recipes bases, verifies each bundled patch dige
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aktor-lab/Hy4.1-Flash-Hyperflare 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

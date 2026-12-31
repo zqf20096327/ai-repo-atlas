@@ -1,6 +1,6 @@
 # circuitnet/CircuitNet
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 528 · Python · BSD-3-Clause · 推送 2026-05-17 · [GitHub](https://github.com/circuitnet/CircuitNet) · [官网](https://circuitnet.github.io/) · 组织维护 · 中文 README
 
 **面向 EDA 机器学习的开源数据集与基准代码库**
 
@@ -11,7 +11,7 @@ CircuitNet 提供电子设计自动化（EDA）领域的开源数据集及配套
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ CircuitNet 提供电子设计自动化（EDA）领域的开源数据集及配套
 ```mermaid
 xychart-beta
     title "circuitnet/CircuitNet 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 521 --> 528
-    line [522, 523, 524, 525, 527, 527]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 521 --> 529
+    line [522, 523, 524, 525, 527, 528]
 ```
 
-2026-11-30 522 → 2026-12-29 527（+5）
+2026-12-01 522 → 2026-12-31 528（+6）
 
 
 ---

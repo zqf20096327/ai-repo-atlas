@@ -1,6 +1,6 @@
 # Zar-Manah/opencode-android-apk
 
-⭐ 28 · Java · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Zar-Manah/opencode-android-apk) · [官网](https://github.com/Zar-Manah/opencode-android-apk/releases/latest) · 个人维护
+⭐ 30 · Java · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Zar-Manah/opencode-android-apk) · [官网](https://github.com/Zar-Manah/opencode-android-apk/releases/latest) · 个人维护
 
 **在 Android 手机本地运行 OpenCode 编码代理的非官方移植**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Zar-Manah/opencode-android-apk 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-19", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 11 --> 29
-    line [17, 18, 19, 20, 21, 12, 26, 28, 28]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-19", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 11 --> 31
+    line [17, 18, 19, 20, 21, 12, 26, 28, 30]
 ```
 
-2026-10-30 17 → 2026-12-30 28（+11）
+2026-10-31 17 → 2026-12-31 30（+13）
 
 
 ---

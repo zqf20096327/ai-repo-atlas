@@ -1,6 +1,6 @@
 # parisi-labs/forecastops
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/parisi-labs/forecastops) · [官网](https://pypi.org/project/forecastops/) · 组织维护
 
 **本地优先的预测（forecast）评测与可观测层：捕获、验证、比对预测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "parisi-labs/forecastops 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 16 --> 19
     line [18, 17, 17]
 ```
 
-2026-11-30 18 → 2026-12-29 17（-1）
+2026-12-01 18 → 2026-12-31 17（-1）
 
 
 ---

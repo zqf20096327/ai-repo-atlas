@@ -1,6 +1,6 @@
 # NITISH-027/briefready
 
-⭐ 5 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/NITISH-027/briefready) · [官网](https://briefready-fbpi.onrender.com) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/NITISH-027/briefready) · [官网](https://briefready-fbpi.onrender.com) · 个人维护
 
 **把客户原始消息核对成已确认/待澄清/缺失决策清单的工具**
 
@@ -40,6 +40,18 @@
 > L14: BriefReady takes an unedited client email, Slack message, or screenshot and checks it against one of 18 project che
 > L93: 3. **Model contract:** `api/gemini.py` sends one batched call containing the checklist and the client message at `M
 > L95: 5. **Deterministic status engine:** `api/status_engine.py` verifies each span is verbatim in the source message (up
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NITISH-027/briefready 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-30 5 → 2026-12-31 7（+2）
 
 
 ---

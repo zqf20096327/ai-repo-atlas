@@ -1,6 +1,6 @@
 # cbib/TrialMatchAI
 
-⭐ 45 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/cbib/TrialMatchAI) · [官网](https://cbib.github.io/TrialMatchAI/) · 组织维护
+⭐ 46 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/cbib/TrialMatchAI) · [官网](https://cbib.github.io/TrialMatchAI/) · 组织维护
 
 **患者与临床试验匹配的 CLI：检索、入组资格评估与报告生成**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cbib/TrialMatchAI 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
-    y-axis "stars" 42 --> 46
-    line [43, 44, 45]
+    title "cbib/TrialMatchAI 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 42 --> 47
+    line [43, 44, 45, 46]
 ```
 
-2026-12-01 43 → 2026-12-30 45（+2）
+2026-12-02 43 → 2026-12-31 46（+3）
 
 
 ---

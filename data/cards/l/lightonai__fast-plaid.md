@@ -1,6 +1,6 @@
 # lightonai/fast-plaid
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 288 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/lightonai/fast-plaid) · [官网](https://github.com/lightonai/fast-plaid) · 组织维护
 
 **面向 ColBERT/ColPali 的多向量检索引擎（Rust/GPU）**
 
@@ -11,7 +11,7 @@ FastPlaid 是用 Rust 编写、通过 PyO3 提供 Python 接口的多向量（pe
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ FastPlaid 是用 Rust 编写、通过 PyO3 提供 Python 接口的多向量（pe
 ```mermaid
 xychart-beta
     title "lightonai/fast-plaid 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-20", "2026-12-31"]
     y-axis "stars" 285 --> 289
     line [286, 287, 288, 288]
 ```
 
-2026-11-30 286 → 2026-12-29 288（+2）
+2026-12-01 286 → 2026-12-31 288（+2）
 
 
 ---

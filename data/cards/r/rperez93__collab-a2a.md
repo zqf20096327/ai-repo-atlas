@@ -1,6 +1,6 @@
 # rperez93/collab-a2a
 
-⭐ 19 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/rperez93/collab-a2a) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/rperez93/collab-a2a) · 个人维护
 
 **让不同机器上的编码代理实时互聊协作的自托管 A2A hub**
 
@@ -46,12 +46,12 @@ collab 是一个自托管 hub，替代人工在两个编码代理终端间复制
 ```mermaid
 xychart-beta
     title "rperez93/collab-a2a 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-31"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-12-01 18 → 2026-12-30 19（+1）
+2026-12-02 18 → 2026-12-31 19（+1）
 
 
 ---

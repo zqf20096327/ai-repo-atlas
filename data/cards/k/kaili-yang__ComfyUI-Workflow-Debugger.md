@@ -1,6 +1,6 @@
 # kaili-yang/ComfyUI-Workflow-Debugger
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 21 · Python · 推送 2026-08-06 · [GitHub](https://github.com/kaili-yang/ComfyUI-Workflow-Debugger) · [官网](https://comfy-workflow-debugger.netlify.app/) · 个人维护 · 中文 README
 
 **浏览器端离线静态分析工具：诊断并修复 ComfyUI 工作流 JSON**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kaili-yang/ComfyUI-Workflow-Debugger 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

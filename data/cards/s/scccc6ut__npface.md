@@ -1,6 +1,6 @@
 # scccc6ut/npface
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 84 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/scccc6ut/npface) · [官网](https://scccc6ut.github.io/npface/) · 个人维护 · 中文 README
 
 **给 AI Agent 用的可表情 SVG 头盔头像组件库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "scccc6ut/npface 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 83 --> 93
     line [92, 86, 84, 84]
 ```
 
-2026-11-30 92 → 2026-12-29 84（-8）
+2026-12-01 92 → 2026-12-31 84（-8）
 
 
 ---

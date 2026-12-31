@@ -1,6 +1,6 @@
 # S-Driscoll/SparseProjectionPursuit
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · MATLAB · 推送 2026-06-08 · [GitHub](https://github.com/S-Driscoll/SparseProjectionPursuit) · 个人维护
 
 **MATLAB 实现的稀疏投影寻踪算法，用于高维化学数据探索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "S-Driscoll/SparseProjectionPursuit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 13（+1）
 
 
 ---

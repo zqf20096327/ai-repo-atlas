@@ -1,6 +1,6 @@
 # kenneth-bhatt/audio-imperia-chorus
 
-⭐ 465 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/kenneth-bhatt/audio-imperia-chorus) · [官网](https://kenneth-bhatt.github.io/audio-imperia-chorus/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向作曲家与声音设计师的人声合唱采样库（Windows 插件）**
 
@@ -11,7 +11,7 @@ Audio Imperia Chorus 的 Windows 10/11 参考页与发布说明：一个以 VST3
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

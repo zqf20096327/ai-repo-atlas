@@ -1,6 +1,6 @@
 # aiconnai/agentshield
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 25 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/aiconnai/agentshield) · [官网](https://aiconnai.github.io/agentshield/) · 组织维护
 
 **给 AI Agent 工具与 MCP 服务器的离线安全扫描器**
 
@@ -11,7 +11,7 @@ Rust 编写的离线静态安全扫描引擎，扫描 MCP 服务器、CrewAI、L
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Rust 编写的离线静态安全扫描引擎，扫描 MCP 服务器、CrewAI、L
 ```mermaid
 xychart-beta
     title "aiconnai/agentshield 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-30 24 → 2026-12-29 25（+1）
+2026-12-01 24 → 2026-12-31 25（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # hitlic/deepepochs
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 39 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/hitlic/deepepochs) · 个人维护 · 中文 README
 
 **PyTorch 模型训练工具：用 Trainer 组织训练验证测试流程**
 
@@ -11,7 +11,7 @@ DeepEpochs 是一个 PyTorch 深度学习模型训练工具：将模型、损失
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ DeepEpochs 是一个 PyTorch 深度学习模型训练工具：将模型、损失
 ```mermaid
 xychart-beta
     title "hitlic/deepepochs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 39（+0）
 
 
 ---

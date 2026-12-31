@@ -1,6 +1,6 @@
 # SekeunKim/EchoFM
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 54 · Jupyter Notebook · 推送 2026-08-15 · [GitHub](https://github.com/SekeunKim/EchoFM) · [官网](https://sekeunkim.github.io) · 组织维护
 
 **给医学AI研究者：超声心动图视频基础模型，产出跨任务表征**
 
@@ -46,12 +46,12 @@ EchoFM 是一个 ViT-L 视频基础模型，在 29 万条超声心动图片段�
 ```mermaid
 xychart-beta
     title "SekeunKim/EchoFM 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-24", "2026-12-31"]
     y-axis "stars" 50 --> 55
     line [51, 53, 54, 54]
 ```
 
-2026-11-30 51 → 2026-12-29 54（+3）
+2026-12-01 51 → 2026-12-31 54（+3）
 
 
 ---

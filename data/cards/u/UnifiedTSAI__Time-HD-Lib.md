@@ -1,6 +1,6 @@
 # UnifiedTSAI/Time-HD-Lib
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 55 · Python · MIT · 推送 2026-01-26 · [GitHub](https://github.com/UnifiedTSAI/Time-HD-Lib) · 组织维护
 
 **面向科研者的高维时间序列预测框架：20+模型统一接口**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "UnifiedTSAI/Time-HD-Lib 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 53 --> 56
     line [54, 55, 55]
 ```
 
-2026-11-30 54 → 2026-12-29 55（+1）
+2026-12-01 54 → 2026-12-31 55（+1）
 
 
 ---

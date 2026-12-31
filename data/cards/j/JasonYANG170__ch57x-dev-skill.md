@@ -1,6 +1,6 @@
 # JasonYANG170/ch57x-dev-skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · C · 推送 2026-10-02 · [GitHub](https://github.com/JasonYANG170/ch57x-dev-skill) · 个人维护 · 中文 README
 
 **沁恒 CH57x 系列 BLE 单片机开发的 AI Agent 技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JasonYANG170/ch57x-dev-skill 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-17", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [12, 11, 12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

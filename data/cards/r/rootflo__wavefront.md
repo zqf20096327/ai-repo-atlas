@@ -1,6 +1,6 @@
 # rootflo/wavefront
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 204 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/rootflo/wavefront) · [官网](https://rootflo.ai) · 组织维护
 
 **企业自建 AI agent 工厂：集中构建、治理与运行代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rootflo/wavefront 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-28", "2026-12-31"]
     y-axis "stars" 201 --> 205
     line [202, 203, 204, 204]
 ```
 
-2026-11-30 202 → 2026-12-29 204（+2）
+2026-12-01 202 → 2026-12-31 204（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # awelist/awesome-ai
 
-⭐ 25 · Python · 推送 2026-12-29 · [GitHub](https://github.com/awelist/awesome-ai) · [官网](https://lnktr.net/awesome) · 个人维护
+⭐ 25 · Python · 推送 2026-12-30 · [GitHub](https://github.com/awelist/awesome-ai) · [官网](https://lnktr.net/awesome) · 个人维护
 
 **AI 框架、库、工具与学习资源的分类清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "awelist/awesome-ai 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-12-01 24 → 2026-12-30 25（+1）
+2026-12-02 24 → 2026-12-31 25（+1）
 
 
 ---

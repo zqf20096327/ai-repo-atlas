@@ -1,6 +1,6 @@
 # noahgift/Python-MLOps-Cookbook
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 440 · Jupyter Notebook · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/Python-MLOps-Cookbook) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=Python-MLOps-Cookbook) · 个人维护
 
 **MLOps 教程示例：容器化 Flask 预测服务部署到多家云**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "noahgift/Python-MLOps-Cookbook 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 439 --> 441
     line [440, 440]
 ```
 
-2026-11-30 440 → 2026-12-29 440（+0）
+2026-12-01 440 → 2026-12-31 440（+0）
 
 
 ---

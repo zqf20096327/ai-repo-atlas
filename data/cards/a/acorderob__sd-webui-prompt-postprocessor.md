@@ -1,6 +1,6 @@
 # acorderob/sd-webui-prompt-postprocessor
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 54 · Python · MIT · 推送 2026-08-14 · [GitHub](https://github.com/acorderob/sd-webui-prompt-postprocessor) · 个人维护
 
 **SD WebUI/ComfyUI 的提示词后处理扩展：通配符、变量、负迁移等**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "acorderob/sd-webui-prompt-postprocessor 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-30 54 → 2026-12-29 54（+0）
+2026-12-01 54 → 2026-12-31 54（+0）
 
 
 ---

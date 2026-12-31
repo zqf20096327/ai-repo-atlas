@@ -1,6 +1,6 @@
 # PandoroML/LOAF
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/PandoroML/LOAF) · [官网](https://pandoroml.github.io/LOAF/) · 组织维护
 
 **给 DIY 硬件爱好者与科研用户：开源超本地天气预测工具**
 
@@ -11,7 +11,7 @@ LOAF 将 NOAA GFS/HRRR/ERA5 等区域格点预报与本地气象站观测融合�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ LOAF 将 NOAA GFS/HRRR/ERA5 等区域格点预报与本地气象站观测融合�
 ```mermaid
 xychart-beta
     title "PandoroML/LOAF 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

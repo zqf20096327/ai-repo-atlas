@@ -1,6 +1,6 @@
 # cdslaborg/paramonte
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 308 · Fortran · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/cdslaborg/paramonte) · [官网](https://www.cdslab.org/paramonte) · 组织维护
 
 **多语言串行/并行 Monte Carlo 采样与机器学习科学推断库**
 
@@ -11,7 +11,7 @@ ParaMonte 是面向科学推断的 Monte Carlo 采样与机器学习库，提供
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ParaMonte 是面向科学推断的 Monte Carlo 采样与机器学习库，提供
 ```mermaid
 xychart-beta
     title "cdslaborg/paramonte 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 306 --> 309
     line [307, 308, 308]
 ```
 
-2026-11-30 307 → 2026-12-29 308（+1）
+2026-12-01 307 → 2026-12-31 308（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ProjectRecon/awesome-ai-agents-security
 
-⭐ 84 · NOASSERTION · 推送 2026-06-12 · [GitHub](https://github.com/ProjectRecon/awesome-ai-agents-security) · 组织维护
+⭐ 85 · NOASSERTION · 推送 2026-06-12 · [GitHub](https://github.com/ProjectRecon/awesome-ai-agents-security) · 组织维护
 
 **AI agent 安全工具与资源的策展清单（awesome list）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ProjectRecon/awesome-ai-agents-security 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-30"]
-    y-axis "stars" 80 --> 85
-    line [81, 82, 83, 84, 84]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 80 --> 86
+    line [81, 82, 83, 84, 85]
 ```
 
-2026-12-01 81 → 2026-12-30 84（+3）
+2026-12-02 81 → 2026-12-31 85（+4）
 
 
 ---

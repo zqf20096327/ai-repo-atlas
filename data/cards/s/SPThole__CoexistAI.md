@@ -1,6 +1,6 @@
 # SPThole/CoexistAI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 536 · Jupyter Notebook · NOASSERTION · 推送 2026-03-10 · [GitHub](https://github.com/SPThole/CoexistAI) · 个人维护
 
 **面向开发者的研究助手框架：LLM 驱动的多源搜索与自动化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SPThole/CoexistAI 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
-    y-axis "stars" 533 --> 536
-    line [534, 535, 535]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
+    y-axis "stars" 533 --> 537
+    line [534, 535, 536]
 ```
 
-2026-11-30 534 → 2026-12-29 535（+1）
+2026-12-01 534 → 2026-12-31 536（+2）
 
 
 ---

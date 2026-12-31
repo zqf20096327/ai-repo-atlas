@@ -1,6 +1,6 @@
 # Amin7410/Project-Andrzej
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Rust · MIT · 推送 2026-07-02 · [GitHub](https://github.com/Amin7410/Project-Andrzej) · 个人维护
 
 **Rust/Python 符号回归库：从数据中发现闭式数学公式**
 
@@ -11,7 +11,7 @@ eml_sr 是一个用 Rust 编写、经 PyO3 提供 Python 接口的符号回归�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ eml_sr 是一个用 Rust 编写、经 PyO3 提供 Python 接口的符号回归�
 ```mermaid
 xychart-beta
     title "Amin7410/Project-Andrzej 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

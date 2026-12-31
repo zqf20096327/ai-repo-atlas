@@ -1,6 +1,6 @@
 # raydeStar/framewright
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · C# · MIT · 推送 2026-12-29 · [GitHub](https://github.com/raydeStar/framewright) · [官网](https://github.com/raydeStar/framewright/releases/latest) · 个人维护
 
 **给导演和小团队的本地优先分镜与电影前期制作工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "raydeStar/framewright 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    x-axis ["2026-12-10", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 13, 14, 15]
 ```
 
-2026-12-10 11 → 2026-12-29 14（+3）
+2026-12-10 11 → 2026-12-31 15（+4）
 
 
 ---

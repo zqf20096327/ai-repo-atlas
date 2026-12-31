@@ -1,6 +1,6 @@
 # huggingface/frp
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 183 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/huggingface/frp) · 组织维护
 
 **为 Gradio Share 链接提供服务的 FRP 分支与自建 Share Server 指南**
 
@@ -11,7 +11,7 @@ FRP（Fast Reverse Proxy）的分支仓库，运行在 Gradio 的 Share Server �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ FRP（Fast Reverse Proxy）的分支仓库，运行在 Gradio 的 Share Server �
 ```mermaid
 xychart-beta
     title "huggingface/frp 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-04", "2026-12-31"]
     y-axis "stars" 182 --> 184
     line [183, 183]
 ```
 
-2026-12-04 183 → 2026-12-29 183（+0）
+2026-12-04 183 → 2026-12-31 183（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Saganaki22/ComfyUI-Hyperflow
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 70 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/Saganaki22/ComfyUI-Hyperflow) · [官网](https://huggingface.co/drbaph/Hyperflow-Comfyui) · 个人维护 · 中文 README
 
 **在 ComfyUI 中原生加载 HyperFlow 8 步 MiniMax-H3 LoRA 的节点包**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点包，将 HyperFlow（Video Rebirth 的 8 步 MiniMax-H3 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ComfyUI 自定义节点包，将 HyperFlow（Video Rebirth 的 8 步 MiniMax-H3 
 ```mermaid
 xychart-beta
     title "Saganaki22/ComfyUI-Hyperflow 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-27", "2026-12-31"]
     y-axis "stars" 68 --> 71
     line [70, 69, 70, 70]
 ```
 
-2026-11-30 70 → 2026-12-29 70（+0）
+2026-12-01 70 → 2026-12-31 70（+0）
 
 
 ---

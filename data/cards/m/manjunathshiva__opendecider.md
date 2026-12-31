@@ -1,6 +1,6 @@
 # manjunathshiva/opendecider
 
-⭐ 48 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/manjunathshiva/opendecider) · [官网](https://manjunathshiva.github.io/opendecider/) · 个人维护
+⭐ 48 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/manjunathshiva/opendecider) · [官网](https://manjunathshiva.github.io/opendecider/) · 个人维护
 
 **开放校准的 System 1 决策模型：为每个选项输出概率**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "manjunathshiva/opendecider 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-31"]
     y-axis "stars" 42 --> 49
     line [43, 46, 47, 48, 48]
 ```
 
-2026-12-01 43 → 2026-12-30 48（+5）
+2026-12-02 43 → 2026-12-31 48（+5）
 
 
 ---

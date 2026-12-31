@@ -1,6 +1,6 @@
 # blueprints-for-text-analytics-python/blueprints-text
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 275 · Jupyter Notebook · Apache-2.0 · 推送 2026-05-28 · [GitHub](https://github.com/blueprints-for-text-analytics-python/blueprints-text) · 组织维护
 
 **O'Reilly《Blueprints for Text Analytics Using Python》配套代码 notebook 集**
 
@@ -11,7 +11,7 @@ O'Reilly 2020 年出版的 Python 文本分析书籍的官方代码仓库：按 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ O'Reilly 2020 年出版的 Python 文本分析书籍的官方代码仓库：按 
 ```mermaid
 xychart-beta
     title "blueprints-for-text-analytics-python/blueprints-text 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-31"]
     y-axis "stars" 273 --> 276
     line [274, 275, 275]
 ```
 
-2026-11-30 274 → 2026-12-29 275（+1）
+2026-12-01 274 → 2026-12-31 275（+1）
 
 
 ---

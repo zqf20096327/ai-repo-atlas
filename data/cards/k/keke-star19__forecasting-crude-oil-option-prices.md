@@ -1,6 +1,6 @@
 # keke-star19/forecasting-crude-oil-option-prices
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Jupyter Notebook · 推送 2026-09-01 · [GitHub](https://github.com/keke-star19/forecasting-crude-oil-option-prices) · [官网](https://doi.org/10.1016/j.cnsns.2025.108879) · 个人维护
 
 **原油期权价格预测论文的代码与数据配套仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "keke-star19/forecasting-crude-oil-option-prices 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

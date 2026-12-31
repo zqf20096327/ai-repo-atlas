@@ -1,6 +1,6 @@
 # georg-wolflein/pathology-foundation-models
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 210 · Makefile · 推送 2026-02-15 · [GitHub](https://github.com/georg-wolflein/pathology-foundation-models) · 个人维护
 
 **病理学基础模型与特征提取器清单（含 patch 级与切片级）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "georg-wolflein/pathology-foundation-models 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 208 --> 210
-    line [209, 209]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 208 --> 211
+    line [209, 210]
 ```
 
-2026-11-30 209 → 2026-12-29 209（+0）
+2026-12-01 209 → 2026-12-31 210（+1）
 
 
 ---

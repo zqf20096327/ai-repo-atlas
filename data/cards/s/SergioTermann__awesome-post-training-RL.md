@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "SergioTermann/awesome-post-training-RL 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-16", "2026-12-30"]
+    title "SergioTermann/awesome-post-training-RL 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-16", "2026-12-30", "2026-12-31"]
     y-axis "stars" 52 --> 57
-    line [53, 54, 55, 56]
+    line [53, 54, 55, 56, 56]
 ```
 
-2026-12-01 53 → 2026-12-30 56（+3）
+2026-12-02 53 → 2026-12-31 56（+3）
 
 
 ---

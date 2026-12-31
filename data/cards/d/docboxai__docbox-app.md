@@ -1,6 +1,6 @@
 # docboxai/docbox-app
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/docboxai/docbox-app) · [官网](https://docbox-iota.vercel.app/) · 组织维护
 
 **本地运行的桌面 OCR 应用：从图片和 PDF 读取文字**
 
@@ -11,7 +11,7 @@ DocBox 是面向 Windows、macOS（Apple Silicon）和 Linux 的桌面应用，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DocBox 是面向 Windows、macOS（Apple Silicon）和 Linux 的桌面应用，�
 ```mermaid
 xychart-beta
     title "docboxai/docbox-app 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-31"]
     y-axis "stars" 13 --> 16
-    line [14, 15, 14, 15, 15]
+    line [14, 15, 14, 15, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 15（+1）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # cesium-ml/cesium_web
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 45 · Python · NOASSERTION · 推送 2026-01-06 · [GitHub](https://github.com/cesium-ml/cesium_web) · 组织维护
 
 **cesium 时间序列机器学习库的 Web 前端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cesium-ml/cesium_web 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 44 --> 47
     line [46, 45, 45]
 ```
 
-2026-11-30 46 → 2026-12-29 45（-1）
+2026-12-01 46 → 2026-12-31 45（-1）
 
 
 ---

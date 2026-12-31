@@ -1,6 +1,6 @@
 # RichardScottOZ/Geoscience-Data-Quality-for-Machine-Learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Jupyter Notebook · 推送 2026-03-10 · [GitHub](https://github.com/RichardScottOZ/Geoscience-Data-Quality-for-Machine-Learning) · 个人维护
 
 **地球科学数据质量评估 Python 库：为 ML 流水线量化数据质量**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RichardScottOZ/Geoscience-Data-Quality-for-Machine-Learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # matifali/dockerdl
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 86 · Dockerfile · MIT · 推送 2026-09-13 · [GitHub](https://github.com/matifali/dockerdl) · [官网](https://hub.docker.com/r/matifali/dockerdl) · 个人维护
 
 **预装深度学习环境的 Docker 镜像，免去自行搭建**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "matifali/dockerdl 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 85 --> 87
     line [86, 86]
 ```
 
-2026-11-30 86 → 2026-12-29 86（+0）
+2026-12-01 86 → 2026-12-31 86（+0）
 
 
 ---

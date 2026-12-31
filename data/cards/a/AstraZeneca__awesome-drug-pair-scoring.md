@@ -1,6 +1,6 @@
 # AstraZeneca/awesome-drug-pair-scoring
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 102 · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/AstraZeneca/awesome-drug-pair-scoring) · 组织维护
 
 **药物对评分关系深度学习综述的配套论文阅读清单**
 
@@ -11,7 +11,7 @@ AstraZeneca 团队维护的 awesome 清单，作为 IJCAI 2022 综述论文《A 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ AstraZeneca 团队维护的 awesome 清单，作为 IJCAI 2022 综述论文《A 
 ```mermaid
 xychart-beta
     title "AstraZeneca/awesome-drug-pair-scoring 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 100 --> 103
     line [101, 102, 102]
 ```
 
-2026-11-30 101 → 2026-12-29 102（+1）
+2026-12-01 101 → 2026-12-31 102（+1）
 
 
 ---

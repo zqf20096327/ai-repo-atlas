@@ -1,6 +1,6 @@
 # catastropiyush/RAG-dataset-gen
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Jupyter Notebook · 推送 2026-06-04 · [GitHub](https://github.com/catastropiyush/RAG-dataset-gen) · [官网](https://iopscience.iop.org/article/10.1088/2515-7639/ade1fa) · 个人维护
 
 **用 RAG/LLM 从文献摘要提取储氢材料数据集的科研 notebook 集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "catastropiyush/RAG-dataset-gen 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # lubelang/lube
 
-⭐ 5 · C · MIT · 推送 2026-12-28 · [GitHub](https://github.com/lubelang/lube) · 个人维护
+⭐ 5 · C · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lubelang/lube) · 个人维护
 
 **纯 C99 实现的通用系统编程语言，带 llm/nn 等插件**
 
@@ -46,13 +46,13 @@ Lube 是从零用纯 C99 编写的通用与系统编程语言：无 GC、无借�
 
 ```mermaid
 xychart-beta
-    title "lubelang/lube 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    title "lubelang/lube 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-28 4 → 2026-12-30 5（+1）
+2026-12-28 4 → 2026-12-31 5（+1）
 
 
 ---

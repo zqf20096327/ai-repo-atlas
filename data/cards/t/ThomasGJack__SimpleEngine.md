@@ -1,6 +1,6 @@
 # ThomasGJack/SimpleEngine
 
-⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/ThomasGJack/SimpleEngine) · [官网](https://se.simplegames.fr) · 个人维护
+⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/ThomasGJack/SimpleEngine) · [官网](https://se.simplegames.fr) · 个人维护
 
 **面向游戏开发者的免费开源 2D/3D Rust 游戏引擎，带 AI 助手**
 
@@ -41,6 +41,18 @@
 > L10: **SimpleEngine est un moteur de jeu 2D et 3D, libre et gratuit, écrit en Rust.** On y crée un jeu dans un éditeur, 
 > L25:  L Travailler avec une IA. Plus de 700 outils MCP lui permettent de construire une scène, d'écrire un script, de re
 > L83: L'éditeur, l'IA et les scripts passent par les mêmes commandes ; ce que font l'éditeur et l'IA s'annule avec Ctrl+Z
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ThomasGJack/SimpleEngine 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

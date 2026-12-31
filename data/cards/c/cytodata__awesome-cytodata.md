@@ -1,6 +1,6 @@
 # cytodata/awesome-cytodata
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 99 · TypeScript · CC0-1.0 · 推送 2026-11-12 · [GitHub](https://github.com/cytodata/awesome-cytodata) · 组织维护
 
 **图像分析表型（cytodata）领域的论文/软件/数据集策展网站**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cytodata/awesome-cytodata 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 98 --> 100
     line [99, 99]
 ```
 
-2026-11-30 99 → 2026-12-29 99（+0）
+2026-12-01 99 → 2026-12-31 99（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # NVIDIA/sop-monitoring-blueprints
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 69 · Python · NOASSERTION · 推送 2026-08-28 · [GitHub](https://github.com/NVIDIA/sop-monitoring-blueprints) · 组织维护
 
 **工业 SOP 视频监控系统的训练与推理微服务及 agentic 技能包**
 
@@ -11,7 +11,7 @@ NVIDIA 维护的标准作业程序（SOP）监控蓝图：包含训练微服务�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NVIDIA 维护的标准作业程序（SOP）监控蓝图：包含训练微服务�
 ```mermaid
 xychart-beta
     title "NVIDIA/sop-monitoring-blueprints 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-17", "2026-12-31"]
     y-axis "stars" 66 --> 70
     line [67, 68, 69, 69]
 ```
 
-2026-11-30 67 → 2026-12-29 69（+2）
+2026-12-01 67 → 2026-12-31 69（+2）
 
 
 ---

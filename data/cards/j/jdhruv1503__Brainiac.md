@@ -1,6 +1,6 @@
 # jdhruv1503/Brainiac
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 67 · Python · 推送 2026-07-25 · [GitHub](https://github.com/jdhruv1503/Brainiac) · 个人维护
 
 **AI 代理驱动的量化 alpha 生成器：自动研读论文、生成并回测 alpha**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jdhruv1503/Brainiac 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
     y-axis "stars" 65 --> 68
     line [66, 67, 67]
 ```
 
-2026-11-30 66 → 2026-12-29 67（+1）
+2026-12-01 66 → 2026-12-31 67（+1）
 
 
 ---

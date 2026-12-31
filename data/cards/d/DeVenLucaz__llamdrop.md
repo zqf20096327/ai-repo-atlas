@@ -1,6 +1,6 @@
 # DeVenLucaz/llamdrop
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/DeVenLucaz/llamdrop) · [官网](https://devenlucaz.github.io/DevLuz/llamdrop/) · 个人维护
 
 **面向低端设备的一键运行本地 AI 模型工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -49,12 +49,12 @@
 ```mermaid
 xychart-beta
     title "DeVenLucaz/llamdrop 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 13 --> 19
-    line [14, 15, 16, 17, 18, 18]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 13 --> 20
+    line [14, 15, 16, 17, 18, 19]
 ```
 
-2026-11-30 14 → 2026-12-29 18（+4）
+2026-12-01 14 → 2026-12-31 19（+5）
 
 
 ---

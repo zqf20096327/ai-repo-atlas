@@ -1,6 +1,6 @@
 # AlexKenbo/codex-harness-internals
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 14 · 推送 2026-04-20 · [GitHub](https://github.com/AlexKenbo/codex-harness-internals) · 个人维护 · 中文 README
 
 **逆向整理的 OpenAI Codex CLI harness 内部机制规格知识库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AlexKenbo/codex-harness-internals 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

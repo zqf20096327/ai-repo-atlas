@@ -1,6 +1,6 @@
 # Feloguarin/ai-fluency
 
-⭐ 87 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Feloguarin/ai-fluency) · [官网](https://feloguarin.github.io/ai-fluency/) · 个人维护
+⭐ 88 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Feloguarin/ai-fluency) · [官网](https://feloguarin.github.io/ai-fluency/) · 个人维护
 
 **本地分析 AI 编码工具使用记录，生成习惯报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Feloguarin/ai-fluency 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-18", "2026-12-30"]
-    y-axis "stars" 84 --> 88
-    line [85, 87, 87]
+    x-axis ["2026-12-12", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 84 --> 89
+    line [85, 87, 88]
 ```
 
-2026-12-12 85 → 2026-12-30 87（+2）
+2026-12-12 85 → 2026-12-31 88（+3）
 
 
 ---

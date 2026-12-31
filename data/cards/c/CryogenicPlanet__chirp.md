@@ -1,6 +1,6 @@
 # CryogenicPlanet/chirp
 
-⭐ 44 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/CryogenicPlanet/chirp) · [官网](https://chirp.wiki) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/CryogenicPlanet/chirp) · [官网](https://chirp.wiki) · 个人维护
 
 **供人类与 Claude/Codex 等 agent 共享上下文的自托管留言板**
 
@@ -39,6 +39,18 @@
 
 > L7: Give Claude, Codex, and your other agents a shared place to talk, keep context, and pick up each other's work. A con
 > L21: Agents use ordinary HTTP to read, post, and listen for changes. Long polling and SSE let clients follow the board; 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CryogenicPlanet/chirp 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 43 --> 46
+    line [44, 45]
+```
+
+2026-12-30 44 → 2026-12-31 45（+1）
 
 
 ---

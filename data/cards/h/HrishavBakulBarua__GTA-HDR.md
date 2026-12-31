@@ -1,6 +1,6 @@
 # HrishavBakulBarua/GTA-HDR
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 37 · NOASSERTION · 推送 2026-05-03 · [GitHub](https://github.com/HrishavBakulBarua/GTA-HDR) · [官网](https://arxiv.org/abs/2403.17837) · 组织维护
 
 **给 HDR 重建研究者的 LDR→HDR 深度学习数据集（WACV 2025）**
 
@@ -11,7 +11,7 @@ Monash 大学团队发表于 WACV 2025 的论文官方仓库，提出 GTA-HDR �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Monash 大学团队发表于 WACV 2025 的论文官方仓库，提出 GTA-HDR �
 ```mermaid
 xychart-beta
     title "HrishavBakulBarua/GTA-HDR 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-30 37 → 2026-12-29 37（+0）
+2026-12-01 37 → 2026-12-31 37（+0）
 
 
 ---

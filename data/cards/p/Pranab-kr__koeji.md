@@ -40,6 +40,18 @@ Rust/GPUI 编写的桌面听写应用，按 Ctrl+Alt+K 开始/停止录音并将
 > L5: Dictate into the app you’re using. Press **Ctrl+Alt+K**, speak, and press it again to paste the transcript. Koeji ca
 > L36: Choose local transcription and either **Raw** or a local rewriter. Local inference targets x86_64 processors with A
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Pranab-kr/koeji 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `60ac380246b1` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Healer-18/city-arc-vibecoding-film 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-27", "2026-12-31"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-12-27 9 → 2026-12-30 9（+0）
+2026-12-27 9 → 2026-12-31 9（+0）
 
 
 ---

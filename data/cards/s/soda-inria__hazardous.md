@@ -1,6 +1,6 @@
 # soda-inria/hazardous
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 123 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/soda-inria/hazardous) · [官网](https://soda-inria.github.io/hazardous/) · 组织维护
 
 **竞争风险与生存分析的预测建模库**
 
@@ -11,7 +11,7 @@ Inria soda 团队维护的 Python 库，提供竞争风险（competing risks）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Inria soda 团队维护的 Python 库，提供竞争风险（competing risks）�
 ```mermaid
 xychart-beta
     title "soda-inria/hazardous 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 121 --> 124
     line [122, 123, 123]
 ```
 
-2026-11-30 122 → 2026-12-29 123（+1）
+2026-12-01 122 → 2026-12-31 123（+1）
 
 
 ---

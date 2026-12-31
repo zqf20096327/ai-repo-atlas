@@ -1,6 +1,6 @@
 # mayank953/meridian-ai-learner
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · TypeScript · 推送 2026-10-31 · [GitHub](https://github.com/mayank953/meridian-ai-learner) · 个人维护
 
 **学习型多智能体采购审计与 RAG 文档问答演示应用**
 
@@ -47,12 +47,12 @@ FastAPI + React 构建的示例应用，含两个功能：上传 PDF 后以自�
 ```mermaid
 xychart-beta
     title "mayank953/meridian-ai-learner 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-30 18 → 2026-12-29 19（+1）
+2026-12-01 18 → 2026-12-31 19（+1）
 
 
 ---

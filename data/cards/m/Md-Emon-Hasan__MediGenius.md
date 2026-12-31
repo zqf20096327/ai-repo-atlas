@@ -1,6 +1,6 @@
 # Md-Emon-Hasan/MediGenius
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 54 · Jupyter Notebook · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Md-Emon-Hasan/MediGenius) · [官网](https://medigenius.onrender.com) · 个人维护
 
 **面向普通人的多智能体医疗信息问答助手，带确定性安全层**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Md-Emon-Hasan/MediGenius 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-30 54 → 2026-12-29 54（+0）
+2026-12-01 54 → 2026-12-31 54（+0）
 
 
 ---

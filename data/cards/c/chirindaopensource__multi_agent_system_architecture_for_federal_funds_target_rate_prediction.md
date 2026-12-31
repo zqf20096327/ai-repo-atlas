@@ -1,6 +1,6 @@
 # chirindaopensource/multi_agent_system_architecture_for_federal_funds_target_rate_prediction
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-01-03 · [GitHub](https://github.com/chirindaopensource/multi_agent_system_architecture_for_federal_funds_target_rate_prediction) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **复现 FedSight AI 论文：LLM 多智能体预测美联储联邦基金目标利率**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

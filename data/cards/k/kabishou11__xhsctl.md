@@ -41,6 +41,18 @@
 > L66: `xhsctl` 同时提供 **stdio MCP** 与 **Streamable HTTP MCP**，运行 `xhsctl mcp install --client auto` 即可自动检测并备份写入本地配置：
 > L141: - **49 个只读 MCP 工具**：写操作（点赞、评论、关注、私信发送、发布提交、蒲公英邀请）**刻意不在 MCP 暴露**，彻底隔离 Agent 误写风险。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kabishou11/xhsctl 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-30 15 → 2026-12-31 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `575ebd14d7b0` · [字段定义](../../DATASET.md)*

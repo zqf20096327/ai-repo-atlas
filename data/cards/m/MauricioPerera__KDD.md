@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MauricioPerera/KDD 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 11 --> 15
-    line [12, 14, 14]
+    title "MauricioPerera/KDD 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-12-01 12 → 2026-12-30 14（+2）
+2026-12-02 14 → 2026-12-31 14（+0）
 
 
 ---

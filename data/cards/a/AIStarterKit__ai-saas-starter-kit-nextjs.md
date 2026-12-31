@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AIStarterKit/ai-saas-starter-kit-nextjs 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "AIStarterKit/ai-saas-starter-kit-nextjs 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 45 --> 48
-    line [46, 47]
+    line [46, 47, 47]
 ```
 
-2026-12-01 46 → 2026-12-30 47（+1）
+2026-12-02 46 → 2026-12-31 47（+1）
 
 
 ---

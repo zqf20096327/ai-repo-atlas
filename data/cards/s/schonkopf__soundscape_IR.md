@@ -1,6 +1,6 @@
 # schonkopf/soundscape_IR
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 48 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/schonkopf/soundscape_IR) · [官网](https://meil-brcas-org.github.io/V1.1/index.html) · 组织维护
 
 **声景信息检索工具箱：声景音频可视化与非负矩阵分解源分离**
 
@@ -11,7 +11,7 @@ Python 工具箱 soundscape_IR，面向声学生态学研究者，提供两大�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Python 工具箱 soundscape_IR，面向声学生态学研究者，提供两大�
 ```mermaid
 xychart-beta
     title "schonkopf/soundscape_IR 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-30 48 → 2026-12-29 48（+0）
+2026-12-01 48 → 2026-12-31 48（+0）
 
 
 ---

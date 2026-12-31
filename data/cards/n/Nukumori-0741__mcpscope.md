@@ -41,6 +41,18 @@
 > L25: It launches every server, handshakes over the real MCP protocol, and tells you
 > L93: `mcpscope proxy` sits between your agent and the server. It records every frame
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nukumori-0741/mcpscope 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `fc32147c304f` · [字段定义](../../DATASET.md)*

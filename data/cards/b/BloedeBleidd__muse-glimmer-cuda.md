@@ -1,6 +1,6 @@
 # BloedeBleidd/muse-glimmer-cuda
 
-⭐ 4 · C++ · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/BloedeBleidd/muse-glimmer-cuda) · 个人维护
+⭐ 5 · C++ · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/BloedeBleidd/muse-glimmer-cuda) · 个人维护
 
 **面向 16GB Blackwell GPU 的 30B 多模态模型裸机 CUDA 推理服务器**
 
@@ -41,6 +41,18 @@
 > L3: A bare-metal C++20/CUDA (`sm_120a`) inference server built specifically for **Meta Muse Glimmer 1.5 30B** on a singl
 > L7: Rather than wrapping PyTorch, `cuBLAS`/`cuBLASLt`, or `ggml`, every memory pool and hot CUDA kernel is written direc
 > L84: ## Quick Start & API
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BloedeBleidd/muse-glimmer-cuda 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-30 4 → 2026-12-31 5（+1）
 
 
 ---

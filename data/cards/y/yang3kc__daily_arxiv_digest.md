@@ -1,6 +1,6 @@
 # yang3kc/daily_arxiv_digest
 
-⭐ 22 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/yang3kc/daily_arxiv_digest) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yang3kc/daily_arxiv_digest) · 个人维护
 
 **每日自动生成 arXiv 论文摘要的工具：LLM 筛选并评分**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yang3kc/daily_arxiv_digest 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-01 22 → 2026-12-30 22（+0）
+2026-12-02 22 → 2026-12-31 22（+0）
 
 
 ---

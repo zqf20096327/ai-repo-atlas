@@ -1,6 +1,6 @@
 # gagolews/clustering-benchmarks
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 47 · Python · NOASSERTION · 推送 2026-10-22 · [GitHub](https://github.com/gagolews/clustering-benchmarks) · [官网](http://clustering-benchmarks.gagolewski.com/) · 个人维护
 
 **聚类算法基准数据集聚合与评测方法框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gagolews/clustering-benchmarks 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 44 --> 48
     line [45, 47, 47]
 ```
 
-2026-11-30 45 → 2026-12-29 47（+2）
+2026-12-01 45 → 2026-12-31 47（+2）
 
 
 ---

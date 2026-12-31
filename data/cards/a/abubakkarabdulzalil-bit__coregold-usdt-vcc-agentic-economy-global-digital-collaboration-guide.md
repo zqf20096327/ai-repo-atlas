@@ -1,6 +1,6 @@
 # abubakkarabdulzalil-bit/coregold-usdt-vcc-agentic-economy-global-digital-collaboration-guide
 
-⭐ 102 · 推送 2026-11-28 · [GitHub](https://github.com/abubakkarabdulzalil-bit/coregold-usdt-vcc-agentic-economy-global-digital-collaboration-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 104 · 推送 2026-11-28 · [GitHub](https://github.com/abubakkarabdulzalil-bit/coregold-usdt-vcc-agentic-economy-global-digital-collaboration-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向个人与小团队的虚拟卡开通与绑定操作指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "abubakkarabdulzalil-bit/coregold-usdt-vcc-agentic-economy-global-digital-collaboration-guide 星数(近 15 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 2 --> 111
-    line [11, 27, 58, 73, 82, 92, 93, 94, 93, 88, 87, 94, 99, 98, 102]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 20 --> 111
+    line [27, 58, 73, 82, 92, 93, 94, 93, 88, 87, 94, 99, 98, 102, 104]
 ```
 
-2026-12-01 11 → 2026-12-30 102（+91）
+2026-12-02 27 → 2026-12-31 104（+77）
 
 
 ---

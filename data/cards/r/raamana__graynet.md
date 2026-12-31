@@ -1,6 +1,6 @@
 # raamana/graynet
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 38 · Jupyter Notebook · MIT · 推送 2026-04-04 · [GitHub](https://github.com/raamana/graynet) · [官网](https://raamana.github.io/graynet/) · 个人维护
 
 **从结构 MRI 构建单被试脑形态测量网络的科研工具**
 
@@ -11,7 +11,7 @@ Python 库 graynet，读取 FreeSurfer 皮层特征（厚度、曲率）与 CAT1
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Python 库 graynet，读取 FreeSurfer 皮层特征（厚度、曲率）与 CAT1
 ```mermaid
 xychart-beta
     title "raamana/graynet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-30 38 → 2026-12-29 38（+0）
+2026-12-01 38 → 2026-12-31 38（+0）
 
 
 ---

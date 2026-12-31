@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "woodx9/build-your-claude-code-from-scratch 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-21", "2026-12-30"]
+    title "woodx9/build-your-claude-code-from-scratch 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-21", "2026-12-30", "2026-12-31"]
     y-axis "stars" 190 --> 193
-    line [192, 191, 192]
+    line [192, 191, 192, 192]
 ```
 
-2026-12-01 192 → 2026-12-30 192（+0）
+2026-12-02 192 → 2026-12-31 192（+0）
 
 
 ---

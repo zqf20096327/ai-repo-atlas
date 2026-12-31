@@ -1,6 +1,6 @@
 # kurrent-io/kcap
 
-⭐ 42 · C# · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/kurrent-io/kcap) · [官网](https://kcap.ai) · 组织维护
+⭐ 42 · C# · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/kurrent-io/kcap) · [官网](https://kcap.ai) · 组织维护
 
 **为工程团队记录并编排 AI 编码代理会话的工具**
 
@@ -46,12 +46,12 @@ kcap 以后台守护进程形式记录现有编码代理的会话内容（转录
 ```mermaid
 xychart-beta
     title "kurrent-io/kcap 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-18", "2026-12-28", "2026-12-31"]
     y-axis "stars" 40 --> 43
     line [41, 42, 42]
 ```
 
-2026-12-18 41 → 2026-12-30 42（+1）
+2026-12-18 41 → 2026-12-31 42（+1）
 
 
 ---

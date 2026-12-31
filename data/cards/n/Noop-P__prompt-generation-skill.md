@@ -1,6 +1,6 @@
 # Noop-P/prompt-generation-skill
 
-⭐ 6 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Noop-P/prompt-generation-skill) · 个人维护
+⭐ 7 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Noop-P/prompt-generation-skill) · 个人维护
 
 **给 agent 用户生成结构化 XML 提示词的技能包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Noop-P/prompt-generation-skill 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 2 --> 7
-    line [3, 6]
+    title "Noop-P/prompt-generation-skill 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 8
+    line [3, 6, 7]
 ```
 
-2026-12-28 3 → 2026-12-30 6（+3）
+2026-12-28 3 → 2026-12-31 7（+4）
 
 
 ---

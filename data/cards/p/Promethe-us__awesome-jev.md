@@ -1,6 +1,6 @@
 # Promethe-us/awesome-jev
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 138 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Promethe-us/awesome-jev) · [官网](https://promethe-us.github.io/awesome-jev/) · 个人维护 · 中文 README
 
 **面向研究者和开发者的 Jev/System One 资源知识地图**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Promethe-us/awesome-jev 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 137 --> 151
     line [150, 144, 138, 138]
 ```
 
-2026-11-30 150 → 2026-12-29 138（-12）
+2026-12-01 150 → 2026-12-31 138（-12）
 
 
 ---

@@ -1,6 +1,6 @@
 # amanning3390/flowstate-qmd
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 53 · TypeScript · MIT · 推送 2026-03-15 · [GitHub](https://github.com/amanning3390/flowstate-qmd) · 个人维护
 
 **面向编码 agent 的本地先行项目记忆层（MCP）**
 
@@ -11,7 +11,7 @@ Hermes 2026 黑客松作品，基于 QMD：把本地 markdown 知识（文档/AD
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |
@@ -46,12 +46,12 @@ Hermes 2026 黑客松作品，基于 QMD：把本地 markdown 知识（文档/AD
 ```mermaid
 xychart-beta
     title "amanning3390/flowstate-qmd 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 51 --> 54
     line [52, 53, 53]
 ```
 
-2026-11-30 52 → 2026-12-29 53（+1）
+2026-12-01 52 → 2026-12-31 53（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # bulatko/vk-mcp-server
 
-⭐ 20 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/bulatko/vk-mcp-server) · [官网](https://www.npmjs.com/package/vk-mcp-server) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/bulatko/vk-mcp-server) · [官网](https://www.npmjs.com/package/vk-mcp-server) · 个人维护
 
 **让 Claude 等 AI 助手通过 MCP 接口操作 VK 社交网络的工具服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bulatko/vk-mcp-server 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-12-01 20 → 2026-12-30 20（+0）
+2026-12-02 20 → 2026-12-31 21（+1）
 
 
 ---

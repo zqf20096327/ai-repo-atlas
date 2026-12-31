@@ -1,6 +1,6 @@
 # valenovo/ai-agent-skills
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 60 · Python · 推送 2026-06-01 · [GitHub](https://github.com/valenovo/ai-agent-skills) · 个人维护 · 中文 README
 
 **面向 AI Agent 的 Skills 合集仓库，集中发布分类能力包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "valenovo/ai-agent-skills 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 59 --> 66
     line [65, 60, 60]
 ```
 
-2026-11-30 65 → 2026-12-29 60（-5）
+2026-12-01 65 → 2026-12-31 60（-5）
 
 
 ---

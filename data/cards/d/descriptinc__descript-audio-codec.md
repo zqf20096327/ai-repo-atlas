@@ -1,6 +1,6 @@
 # descriptinc/descript-audio-codec
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,905 · Python · MIT · 推送 2026-07-16 · [GitHub](https://github.com/descriptinc/descript-audio-codec) · [官网](https://descript.notion.site/Descript-Audio-Codec-11389fce0ce2419891d6591a68f814d5) · 组织维护
 
 **神经音频编解码器：44.1kHz 音频压缩至 8kbps 离散码**
 
@@ -11,7 +11,7 @@ Descript 开源的通用神经音频编解码器（Improved RVQGAN），提供�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Descript 开源的通用神经音频编解码器（Improved RVQGAN），提供�
 ```mermaid
 xychart-beta
     title "descriptinc/descript-audio-codec 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-19", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-19", "2026-12-25", "2026-12-31"]
     y-axis "stars" 1897 --> 1906
     line [1898, 1899, 1898, 1899, 1901, 1904, 1905, 1905]
 ```
 
-2026-11-30 1,898 → 2026-12-29 1,905（+7）
+2026-12-01 1,898 → 2026-12-31 1,905（+7）
 
 
 ---

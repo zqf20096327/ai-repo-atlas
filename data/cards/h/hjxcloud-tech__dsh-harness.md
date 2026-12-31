@@ -1,6 +1,6 @@
 # hjxcloud-tech/dsh-harness
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 46 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/hjxcloud-tech/dsh-harness) · [官网](https://community.obsidian.md/plugins/dsh-harness) · 个人维护 · 中文 README
 
 **在 Obsidian 中嵌入并管理 DeepSeek Harness 的桌面插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hjxcloud-tech/dsh-harness 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 42 --> 46
-    line [43, 45, 45]
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 42 --> 47
+    line [43, 45, 46]
 ```
 
-2026-12-21 43 → 2026-12-29 45（+2）
+2026-12-21 43 → 2026-12-31 46（+3）
 
 
 ---

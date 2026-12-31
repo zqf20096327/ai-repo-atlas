@@ -1,6 +1,6 @@
 # 1yefuwang1/vectorlite
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 362 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/1yefuwang1/vectorlite) · [官网](https://1yefuwang1.github.io/vectorlite/) · 个人维护
 
 **SQLite 可加载扩展：为任意语言提供 SQL 接口的进程内向量检索**
 
@@ -11,7 +11,7 @@ Vectorlite 是基于 hnswlib 的 SQLite 运行时加载扩展，通过虚拟表�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Vectorlite 是基于 hnswlib 的 SQLite 运行时加载扩展，通过虚拟表�
 ```mermaid
 xychart-beta
     title "1yefuwang1/vectorlite 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-24", "2026-12-31"]
     y-axis "stars" 359 --> 363
     line [360, 361, 362, 362]
 ```
 
-2026-11-30 360 → 2026-12-29 362（+2）
+2026-12-01 360 → 2026-12-31 362（+2）
 
 
 ---

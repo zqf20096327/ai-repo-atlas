@@ -1,6 +1,6 @@
 # Silakge/arxiv-radar
 
-⭐ 10 · HTML · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Silakge/arxiv-radar) · 个人维护
+⭐ 10 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Silakge/arxiv-radar) · 个人维护
 
 **科研人员的 arXiv 日报自动化工具：抓取、评分并生成订阅摘要**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "Silakge/arxiv-radar 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-01 10 → 2026-12-30 10（+0）
+2026-12-02 10 → 2026-12-31 10（+0）
 
 
 ---

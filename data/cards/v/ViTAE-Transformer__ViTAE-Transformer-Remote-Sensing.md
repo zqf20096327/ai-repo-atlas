@@ -1,6 +1,6 @@
 # ViTAE-Transformer/ViTAE-Transformer-Remote-Sensing
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 484 · TeX · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/ViTAE-Transformer/ViTAE-Transformer-Remote-Sensing) · 组织维护 · 中文 README
 
 **面向科研的遥感视觉论文与代码索引清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ViTAE-Transformer/ViTAE-Transformer-Remote-Sensing 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
-    y-axis "stars" 482 --> 484
-    line [483, 483]
+    x-axis ["2026-12-23", "2026-12-31"]
+    y-axis "stars" 482 --> 485
+    line [483, 484]
 ```
 
-2026-12-23 483 → 2026-12-29 483（+0）
+2026-12-23 483 → 2026-12-31 484（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # sebastianhaba/book-to-course-skill
 
-⭐ 95 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/sebastianhaba/book-to-course-skill) · 个人维护
+⭐ 96 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/sebastianhaba/book-to-course-skill) · 个人维护
 
 **把书籍文档转成交互式课程的 Claude 技能（含 APK/AppImage 打包）**
 
@@ -46,12 +46,12 @@ Claude Code 插件市场中的技能集：读取 EPUB/PDF/HTML/DOCX/Markdown 等
 ```mermaid
 xychart-beta
     title "sebastianhaba/book-to-course-skill 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 84 --> 96
-    line [85, 86, 87, 89, 90, 92, 93, 94, 95, 95]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 84 --> 97
+    line [85, 86, 87, 89, 90, 92, 93, 94, 95, 96]
 ```
 
-2026-12-01 85 → 2026-12-30 95（+10）
+2026-12-02 85 → 2026-12-31 96（+11）
 
 
 ---

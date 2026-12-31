@@ -1,6 +1,6 @@
 # dingodb/dingo
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 1,707 · Java · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/dingodb/dingo) · [官网](https://www.dingodb.com) · 组织维护 · 中文 README
 
 **DataCanvas 开源的分布式多模态向量数据库，SQL 与向量统一检索**
 
@@ -11,7 +11,7 @@ DingoDB 是 DataCanvas 自研的开源分布式多模态向量数据库，把关
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ DingoDB 是 DataCanvas 自研的开源分布式多模态向量数据库，把关
 ```mermaid
 xychart-beta
     title "dingodb/dingo 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-18", "2026-12-31"]
     y-axis "stars" 1705 --> 1709
     line [1706, 1707, 1708, 1707, 1707]
 ```
 
-2026-11-30 1,706 → 2026-12-29 1,707（+1）
+2026-12-01 1,706 → 2026-12-31 1,707（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # openai/openai-chatkit-advanced-samples
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 681 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/openai/openai-chatkit-advanced-samples) · [官网](https://platform.openai.com/docs/guides/chatkit) · 组织维护
 
 **开发者用 ChatKit SDK 构建对话式应用的高级示例集**
 
@@ -11,7 +11,7 @@ OpenAI 官方的 ChatKit 高级示例仓库，含 Cat Lounge、Customer Support�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ OpenAI 官方的 ChatKit 高级示例仓库，含 Cat Lounge、Customer Support�
 ```mermaid
 xychart-beta
     title "openai/openai-chatkit-advanced-samples 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-25", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 671 --> 681
-    line [672, 673, 674, 675, 676, 678, 679, 677, 679, 680, 680]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-25", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 671 --> 682
+    line [672, 673, 674, 675, 676, 678, 679, 677, 679, 680, 681]
 ```
 
-2026-11-30 672 → 2026-12-29 680（+8）
+2026-12-01 672 → 2026-12-31 681（+9）
 
 
 ---

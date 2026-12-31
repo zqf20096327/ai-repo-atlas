@@ -1,6 +1,6 @@
 # KordingLab/PrimateFace
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/KordingLab/PrimateFace) · [官网](https://kordinglab.com/PrimateFace/) · 组织维护
 
 **灵长类面部自动分析工具包：检测、68点关键点与属级分类**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KordingLab/PrimateFace 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-09", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-09 17 → 2026-12-29 17（+0）
+2026-12-09 17 → 2026-12-31 17（+0）
 
 
 ---

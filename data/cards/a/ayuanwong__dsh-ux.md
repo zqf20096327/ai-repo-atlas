@@ -1,6 +1,6 @@
 # ayuanwong/dsh-ux
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 16 · TypeScript · BSD-3-Clause · 推送 2026-08-16 · [GitHub](https://github.com/ayuanwong/dsh-ux) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的社区 Web UX 版：长任务进度清晰、完成后自动折叠**
 
@@ -11,7 +11,7 @@ DeepSeek Harness 的非官方社区源码分支，不改变 Agent Loop、模型�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ DeepSeek Harness 的非官方社区源码分支，不改变 Agent Loop、模型�
 ```mermaid
 xychart-beta
     title "ayuanwong/dsh-ux 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-31"]
     y-axis "stars" 13 --> 17
     line [15, 14, 15, 16, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 16（+1）
+2026-12-01 15 → 2026-12-31 16（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # SunnyLich/OpenWand
 
-⭐ 17 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/SunnyLich/OpenWand) · [官网](https://sunnylich.github.io/OpenWand/) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/SunnyLich/OpenWand) · [官网](https://sunnylich.github.io/OpenWand/) · 个人维护 · 中文 README
 
 **桌面端 AI 协作工具：快捷键唤起，自动取上下文问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SunnyLich/OpenWand 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-31"]
     y-axis "stars" 16 --> 19
-    line [18, 17, 17]
+    line [18, 17, 18]
 ```
 
-2026-12-01 18 → 2026-12-30 17（-1）
+2026-12-02 18 → 2026-12-31 18（+0）
 
 
 ---

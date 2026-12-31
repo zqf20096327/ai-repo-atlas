@@ -42,6 +42,18 @@
 > L87: |Inkloom ML|BAD, GOOD and NEEDS_CONTEXT probabilities for each sentence|An unchanged MiniLM-L6-v2 encoder feeds the
 > L88: |Hybrid RAG|Ranked source passages and similarity scores|Combines lexical TF-IDF cosine with dense MiniLM similarit
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RishitNegi036/Tech-Fusions 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7878d4d51875` · [字段定义](../../DATASET.md)*

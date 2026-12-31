@@ -1,6 +1,6 @@
 # LudicDynamics/WorldLines
 
-⭐ 124 · Python · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/LudicDynamics/WorldLines) · [官网](https://worldlines.gg) · 组织维护 · 中文 README
+⭐ 126 · Python · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/LudicDynamics/WorldLines) · [官网](https://worldlines.gg) · 组织维护 · 中文 README
 
 **面向 AIRP 玩家的多智能体世界模拟/角色扮演引擎**
 
@@ -46,13 +46,13 @@ NeonRP 引擎 + WorldLines 产品：用多智能体编排运行 TRPG 式世界�
 
 ```mermaid
 xychart-beta
-    title "LudicDynamics/WorldLines 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-30"]
-    y-axis "stars" 120 --> 125
-    line [121, 123, 124, 123, 124]
+    title "LudicDynamics/WorldLines 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 120 --> 127
+    line [121, 123, 124, 123, 124, 126]
 ```
 
-2026-12-01 121 → 2026-12-30 124（+3）
+2026-12-02 121 → 2026-12-31 126（+5）
 
 
 ---

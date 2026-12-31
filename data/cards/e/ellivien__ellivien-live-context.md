@@ -1,6 +1,6 @@
 # ellivien/ellivien-live-context
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ellivien/ellivien-live-context) · 个人维护
+⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ellivien/ellivien-live-context) · 个人维护
 
 **为 AI 伴侣提供可编辑的会话线程上下文笔记的 JS 模块**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ellivien/ellivien-live-context 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-24", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-24 3 → 2026-12-30 3（+0）
+2026-12-24 3 → 2026-12-31 4（+1）
 
 
 ---

@@ -40,6 +40,18 @@ Pocket OMR 的核心服务，提供 REST API：生成带二维码与对齐标记
 > L3: **Grade multiple-choice exams from smartphone photos. A teacher photographs the filled answer sheets, and the system
 > L17: - **Computer vision pipeline:** page detection and perspective correction, a YOLOv8 bubble detector, a CNN bubble c
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soummarin/pocket-omr-backend 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0b9a63eace35` · [字段定义](../../DATASET.md)*

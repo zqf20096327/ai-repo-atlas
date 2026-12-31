@@ -1,6 +1,6 @@
 # NTUYWANG103/GenColor
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Jupyter Notebook · 推送 2026-01-23 · [GitHub](https://github.com/NTUYWANG103/GenColor) · 组织维护
 
 **图像颜色增强模型的 PyTorch 官方实现（NeurIPS 2025）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "NTUYWANG103/GenColor 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

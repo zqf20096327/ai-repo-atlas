@@ -1,6 +1,6 @@
 # 3R3BOS/ComfyUI-3R3BOS-Pack
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/3R3BOS/ComfyUI-3R3BOS-Pack) · 个人维护
 
 **ComfyUI 工作流控制与可视化自定义节点包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "3R3BOS/ComfyUI-3R3BOS-Pack 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-20 10 → 2026-12-29 10（+0）
+2026-12-20 10 → 2026-12-31 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # tobecwb/stable-diffusion-regularization-images
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 162 · 推送 2026-10-09 · [GitHub](https://github.com/tobecwb/stable-diffusion-regularization-images) · 个人维护
 
 **预生成的 Stable Diffusion 正则化图像数据集（512/768/1024px）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "tobecwb/stable-diffusion-regularization-images 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 161 --> 163
     line [162, 162]
 ```
 
-2026-11-30 162 → 2026-12-29 162（+0）
+2026-12-01 162 → 2026-12-31 162（+0）
 
 
 ---

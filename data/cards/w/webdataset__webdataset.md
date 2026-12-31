@@ -1,6 +1,6 @@
 # webdataset/webdataset
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 3,231 · Python · BSD-3-Clause · 推送 2026-02-09 · [GitHub](https://github.com/webdataset/webdataset) · 个人维护
 
 **面向深度学习训练的顺序 I/O 数据加载库（tar 分片格式）**
 
@@ -11,7 +11,7 @@ WebDataset 是基于 tar 分片的 Python I/O 库，实现 PyTorch IterableDatas
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ WebDataset 是基于 tar 分片的 Python I/O 库，实现 PyTorch IterableDatas
 ```mermaid
 xychart-beta
     title "webdataset/webdataset 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-15", "2026-12-21", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 3222 --> 3227
-    line [3223, 3224, 3223, 3224, 3226, 3226]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-15", "2026-12-21", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 3222 --> 3232
+    line [3223, 3224, 3223, 3224, 3226, 3231]
 ```
 
-2026-11-30 3,223 → 2026-12-29 3,226（+3）
+2026-12-01 3,223 → 2026-12-31 3,231（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # Clara-Vale-Studio/3d-stickman-animation
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Clara-Vale-Studio/3d-stickman-animation) · [官网](https://claravale.studio/skills/3d-stickman-animation) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Clara-Vale-Studio/3d-stickman-animation) · [官网](https://claravale.studio/skills/3d-stickman-animation) · 组织维护
 
 **供 Agent 使用的 3D 火柴人短片生成技能包**
 
@@ -45,13 +45,13 @@ Clara Vale Studio 发布的开源 Agent Skill：将短故事转换为竖版动�
 
 ```mermaid
 xychart-beta
-    title "Clara-Vale-Studio/3d-stickman-animation 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 7 --> 16
-    line [8, 10, 12, 13, 15]
+    title "Clara-Vale-Studio/3d-stickman-animation 星数(近 6 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 7 --> 19
+    line [8, 10, 12, 13, 15, 18]
 ```
 
-2026-12-25 8 → 2026-12-30 15（+7）
+2026-12-25 8 → 2026-12-31 18（+10）
 
 
 ---

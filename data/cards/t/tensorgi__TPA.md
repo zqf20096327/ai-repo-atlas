@@ -1,6 +1,6 @@
 # tensorgi/TPA
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 467 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tensorgi/TPA) · [官网](https://tensorgi.github.io/TPA) · 组织维护
 
 **Tensor Product Attention Transformer (T6) 官方预训练代码**
 
@@ -11,7 +11,7 @@ NeurIPS 2025 Spotlight 论文 "Tensor Product Attention Is All You Need" 的官�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |
@@ -45,12 +45,12 @@ NeurIPS 2025 Spotlight 论文 "Tensor Product Attention Is All You Need" 的官�
 ```mermaid
 xychart-beta
     title "tensorgi/TPA 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 463 --> 467
-    line [465, 464, 465, 466, 466]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 463 --> 468
+    line [465, 464, 465, 466, 467]
 ```
 
-2026-11-30 465 → 2026-12-29 466（+1）
+2026-12-01 465 → 2026-12-31 467（+2）
 
 
 ---

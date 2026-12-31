@@ -1,6 +1,6 @@
 # SamBroomy/is-it-slop
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/SamBroomy/is-it-slop) · 个人维护
 
 **检测 AI 生成文本的 Rust/Python 文本分类器**
 
@@ -11,7 +11,7 @@ is-it-slop 是一个检测 AI 生成文本的文本分类器，基于 BPE 分词
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@ is-it-slop 是一个检测 AI 生成文本的文本分类器，基于 BPE 分词
 ```mermaid
 xychart-beta
     title "SamBroomy/is-it-slop 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

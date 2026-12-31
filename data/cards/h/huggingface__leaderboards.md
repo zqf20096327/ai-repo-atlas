@@ -1,6 +1,6 @@
 # huggingface/leaderboards
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 26 · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/leaderboards) · 组织维护
 
 **Hugging Face leaderboards 文档仓库：构建与预览文档**
 
@@ -43,12 +43,12 @@ huggingface 组织下的 leaderboards 仓库，README 仅包含文档构建说�
 ```mermaid
 xychart-beta
     title "huggingface/leaderboards 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

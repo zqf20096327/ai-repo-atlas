@@ -1,6 +1,6 @@
 # lunkerchen/li-chiada-perspective
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · MIT · 推送 2026-06-20 · [GitHub](https://github.com/lunkerchen/li-chiada-perspective) · 个人维护 · 中文 README
 
 **为 Hermes Agent 提供李佳達决策框架与 78 个思考习惯的技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lunkerchen/li-chiada-perspective 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-28", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-28 10 → 2026-12-29 10（+0）
+2026-12-28 10 → 2026-12-31 11（+1）
 
 
 ---

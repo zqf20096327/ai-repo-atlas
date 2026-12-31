@@ -1,6 +1,6 @@
 # wuwenjie1992/StarryDivineSky
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 960 · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/wuwenjie1992/StarryDivineSky) · [官网](https://www.wuwenjie.xyz) · 个人维护 · 中文 README
 
 **收录10K+开源项目的AI/ML精选清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wuwenjie1992/StarryDivineSky 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-31"]
     y-axis "stars" 955 --> 961
     line [956, 958, 959, 960, 960]
 ```
 
-2026-11-30 956 → 2026-12-29 960（+4）
+2026-12-01 956 → 2026-12-31 960（+4）
 
 
 ---

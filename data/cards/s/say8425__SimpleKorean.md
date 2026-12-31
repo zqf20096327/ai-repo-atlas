@@ -1,6 +1,6 @@
 # say8425/SimpleKorean
 
-⭐ 12 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/say8425/SimpleKorean) · [官网](https://say8425.github.io/SimpleKorean/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/say8425/SimpleKorean) · [官网](https://say8425.github.io/SimpleKorean/) · 个人维护
 
 **让 LLM 用简明韩语写技术文档与聊天回复的 agent 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "say8425/SimpleKorean 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-12-23", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-12-23 11 → 2026-12-30 12（+1）
+2026-12-23 11 → 2026-12-31 13（+2）
 
 
 ---

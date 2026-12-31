@@ -45,13 +45,13 @@ piqc 是面向 Kubernetes 集群的只读推理事实采集器（Apache 2.0）�
 
 ```mermaid
 xychart-beta
-    title "paralleliq/piqc 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 30 --> 33
-    line [32, 31, 31]
+    title "paralleliq/piqc 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 30 --> 32
+    line [31, 31]
 ```
 
-2026-12-01 32 → 2026-12-30 31（-1）
+2026-12-02 31 → 2026-12-31 31（+0）
 
 
 ---

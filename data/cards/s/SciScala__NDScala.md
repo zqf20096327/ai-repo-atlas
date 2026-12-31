@@ -1,6 +1,6 @@
 # SciScala/NDScala
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 48 · Scala · AGPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/SciScala/NDScala) · 组织维护
 
 **Scala 3 的形状/类型安全 N 维数组（张量）库**
 
@@ -11,7 +11,7 @@ NDScala 是 Scala 3 下的 N 维/多维数组（张量）库，定位类似 NumP
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ NDScala 是 Scala 3 下的 N 维/多维数组（张量）库，定位类似 NumP
 ```mermaid
 xychart-beta
     title "SciScala/NDScala 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-30 48 → 2026-12-29 48（+0）
+2026-12-01 48 → 2026-12-31 48（+0）
 
 
 ---

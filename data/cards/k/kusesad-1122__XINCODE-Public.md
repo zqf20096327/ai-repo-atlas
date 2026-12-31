@@ -1,6 +1,6 @@
 # kusesad-1122/XINCODE-Public
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 26 · C · GPL-3.0 · 推送 2026-09-22 · [GitHub](https://github.com/kusesad-1122/XINCODE-Public) · 个人维护 · 中文 README
 
 **运行在 Android 手机上的纯 Kotlin 原生 AI 智能体应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kusesad-1122/XINCODE-Public 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-30 25 → 2026-12-29 26（+1）
+2026-12-01 25 → 2026-12-31 26（+1）
 
 
 ---

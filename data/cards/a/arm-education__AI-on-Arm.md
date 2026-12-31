@@ -1,6 +1,6 @@
 # arm-education/AI-on-Arm
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 36 · Jupyter Notebook · NOASSERTION · 推送 2026-03-06 · [GitHub](https://github.com/arm-education/AI-on-Arm) · [官网](https://github.com/arm-education/AI-on-Arm/tree/main?tab=readme-ov-file#optimizing-generative-ai-on-arm-processors) · 组织维护
 
 **Arm 处理器上生成式 AI 优化部署的实操课程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arm-education/AI-on-Arm 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-22", "2026-12-31"]
     y-axis "stars" 33 --> 37
     line [34, 35, 36, 36]
 ```
 
-2026-11-30 34 → 2026-12-29 36（+2）
+2026-12-01 34 → 2026-12-31 36（+2）
 
 
 ---

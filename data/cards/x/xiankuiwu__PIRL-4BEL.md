@@ -1,6 +1,6 @@
 # xiankuiwu/PIRL-4BEL
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 16 · Python · 推送 2026-12-30 · [GitHub](https://github.com/xiankuiwu/PIRL-4BEL) · 个人维护 · 中文 README
 
 **面向科研：物理信息可微策略梯度优化电动车快充策略**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xiankuiwu/PIRL-4BEL 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-28", "2026-12-31"]
+    y-axis "stars" 9 --> 17
+    line [10, 16]
 ```
 
-2026-12-28 10 → 2026-12-29 10（+0）
+2026-12-28 10 → 2026-12-31 16（+6）
 
 
 ---

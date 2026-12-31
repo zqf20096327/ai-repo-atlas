@@ -1,6 +1,6 @@
 # pengshuang/Awesome-Agent-Projects
 
-⭐ 62 · Python · MIT · 推送 2026-01-03 · [GitHub](https://github.com/pengshuang/Awesome-Agent-Projects) · [官网](https://www.zhihu.com/people/pengshuang92) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **作者自建的 7 个 LLM Agent 项目合集（论文问答/数据分析等）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

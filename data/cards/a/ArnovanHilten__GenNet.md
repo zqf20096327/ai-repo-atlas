@@ -1,6 +1,6 @@
 # ArnovanHilten/GenNet
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 117 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/ArnovanHilten/GenNet) · 个人维护
 
 **面向遗传学的可解释神经网络框架：用生物学知识定义网络连接**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ArnovanHilten/GenNet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 116 --> 118
     line [117, 117]
 ```
 
-2026-11-30 117 → 2026-12-29 117（+0）
+2026-12-01 117 → 2026-12-31 117（+0）
 
 
 ---

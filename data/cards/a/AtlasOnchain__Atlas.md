@@ -1,6 +1,6 @@
 # AtlasOnchain/Atlas
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 37 · TypeScript · 推送 2026-06-22 · [GitHub](https://github.com/AtlasOnchain/Atlas) · 组织维护
 
 **Solana 链上资金流追踪器：定位先手钱包与跟风传播**
 
@@ -45,12 +45,12 @@ TypeScript 编写的 Solana 链上资金流分析工具：维护一组受关注�
 ```mermaid
 xychart-beta
     title "AtlasOnchain/Atlas 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-30 37 → 2026-12-29 37（+0）
+2026-12-01 37 → 2026-12-31 37（+0）
 
 
 ---

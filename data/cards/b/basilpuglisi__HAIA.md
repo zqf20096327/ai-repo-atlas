@@ -1,6 +1,6 @@
 # basilpuglisi/HAIA
 
-⭐ 46 · Python · NOASSERTION · 推送 2026-10-17 · [GitHub](https://github.com/basilpuglisi/HAIA) · [官网](https://basilpuglisi.com) · 个人维护
+⭐ 46 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/basilpuglisi/HAIA) · [官网](https://basilpuglisi.com) · 个人维护
 
 **多 AI 工作流的治理基础设施：调度、审计与人工检查点**
 
@@ -46,12 +46,12 @@ GOPEL（治理编排策略执行层）的参考实现 v0.6.1：向多个 AI 平�
 ```mermaid
 xychart-beta
     title "basilpuglisi/HAIA 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-12-01 46 → 2026-12-30 46（+0）
+2026-12-02 46 → 2026-12-31 46（+0）
 
 
 ---

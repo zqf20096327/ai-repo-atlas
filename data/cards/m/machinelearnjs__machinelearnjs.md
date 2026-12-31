@@ -1,6 +1,6 @@
 # machinelearnjs/machinelearnjs
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 541 · TypeScript · MIT · 推送 2026-02-07 · [GitHub](https://github.com/machinelearnjs/machinelearnjs) · [官网](https://machinelearnjs.github.io/) · 组织维护
 
 **面向浏览器与 Node.js 的 TypeScript 机器学习库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "machinelearnjs/machinelearnjs 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 539 --> 542
-    line [541, 540, 540]
+    line [541, 540, 541]
 ```
 
-2026-11-30 541 → 2026-12-29 540（-1）
+2026-12-01 541 → 2026-12-31 541（+0）
 
 
 ---

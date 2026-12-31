@@ -45,13 +45,13 @@ Motifcode 是一个 TypeScript 编写的终端编码 agent，交互形态对齐 
 
 ```mermaid
 xychart-beta
-    title "TaewoooPark/Motifcode 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-30"]
-    y-axis "stars" 77 --> 83
-    line [78, 80, 81, 82, 82]
+    title "TaewoooPark/Motifcode 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-31"]
+    y-axis "stars" 79 --> 83
+    line [80, 81, 82, 82]
 ```
 
-2026-12-01 78 → 2026-12-30 82（+4）
+2026-12-02 80 → 2026-12-31 82（+2）
 
 
 ---

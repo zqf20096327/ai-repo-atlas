@@ -1,6 +1,6 @@
 # huggingface/wikirace-llms
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 27 · TypeScript · 推送 2026-10-22 · [GitHub](https://github.com/huggingface/wikirace-llms) · 组织维护
 
 **与 LLM 竞速 Wikirace 的 Hugging Face Space 演示**
 
@@ -43,12 +43,12 @@ Hugging Face 官方仓库的互动演示：用户在维基百科链接图中与 
 ```mermaid
 xychart-beta
     title "huggingface/wikirace-llms 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 27（+0）
 
 
 ---

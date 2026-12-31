@@ -1,6 +1,6 @@
 # zeek-flowmeter/zeek-flowmeter
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 62 · Zeek · MIT · 推送 2026-12-11 · [GitHub](https://github.com/zeek-flowmeter/zeek-flowmeter) · 组织维护
 
 **Zeek 插件：为每条连接计算 CICFlowMeter 风格的流特征**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zeek-flowmeter/zeek-flowmeter 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-31"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-12-10 62 → 2026-12-29 62（+0）
+2026-12-10 62 → 2026-12-31 62（+0）
 
 
 ---

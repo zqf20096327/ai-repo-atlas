@@ -1,6 +1,6 @@
 # Tech-in-Schools-Initiative/pixio-community-lite-edition
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · TypeScript · GPL-3.0 · 推送 2026-06-27 · [GitHub](https://github.com/Tech-in-Schools-Initiative/pixio-community-lite-edition) · [官网](https://beta.pixio.myapps.ai/) · 组织维护
 
 **基于 Prodia API 的开源 AI 媒体生成工作室（图像/视频/音频）**
 
@@ -11,7 +11,7 @@ Pixio Studio 是一个 Next.js 网页应用，通过 Prodia v2 API 提供 txt2im
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Pixio Studio 是一个 Next.js 网页应用，通过 Prodia v2 API 提供 txt2im
 ```mermaid
 xychart-beta
     title "Tech-in-Schools-Initiative/pixio-community-lite-edition 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

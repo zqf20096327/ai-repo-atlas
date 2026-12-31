@@ -1,6 +1,6 @@
 # Y-Xiang-hub/Bitcoin-Address-Behavior-Analysis
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-03-03 · [GitHub](https://github.com/Y-Xiang-hub/Bitcoin-Address-Behavior-Analysis) · [官网](https://doi.org/10.1109/TIFS.2023.3347894) · 组织维护
 
 **比特币地址行为数据集 BABD-13 的构建与分析代码**
 
@@ -11,7 +11,7 @@ IEEE TIFS 论文 BABD 的配套源码：从 BTC.com 采集比特币账本数据�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ IEEE TIFS 论文 BABD 的配套源码：从 BTC.com 采集比特币账本数据�
 ```mermaid
 xychart-beta
     title "Y-Xiang-hub/Bitcoin-Address-Behavior-Analysis 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # devwhodevs/engraph
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 176 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/devwhodevs/engraph) · 个人维护
 
 **把 Obsidian 库变成本地知识 API 供 AI agent 查询的 MCP 服务器**
 
@@ -11,7 +11,7 @@ Rust 编写的本地优先工具：将 Markdown 库索引为知识图（语义�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Rust 编写的本地优先工具：将 Markdown 库索引为知识图（语义�
 ```mermaid
 xychart-beta
     title "devwhodevs/engraph 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-11-23", "2026-12-25", "2026-12-31"]
     y-axis "stars" 174 --> 177
     line [175, 176, 176]
 ```
 
-2026-11-22 175 → 2026-12-29 176（+1）
+2026-11-23 175 → 2026-12-31 176（+1）
 
 
 ---

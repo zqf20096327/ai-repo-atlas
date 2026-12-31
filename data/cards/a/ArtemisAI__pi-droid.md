@@ -1,6 +1,6 @@
 # ArtemisAI/pi-droid
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-04-17 · [GitHub](https://github.com/ArtemisAI/pi-droid) · [官网](https://www.npmjs.com/package/@artemisai/pi-droid) · 组织维护
 
 **让 AI agent 通过 ADB 控制安卓手机的 36 工具扩展**
 
@@ -11,7 +11,7 @@ pi-agent 的扩展包，通过 ADB 向 AI agent 提供安卓设备的实时操�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ pi-agent 的扩展包，通过 ADB 向 AI agent 提供安卓设备的实时操�
 ```mermaid
 xychart-beta
     title "ArtemisAI/pi-droid 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

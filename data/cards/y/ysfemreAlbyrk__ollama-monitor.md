@@ -1,6 +1,6 @@
 # ysfemreAlbyrk/ollama-monitor
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · Go · 推送 2026-06-03 · [GitHub](https://github.com/ysfemreAlbyrk/ollama-monitor) · 个人维护
 
 **系统托盘应用：实时监控本机 Ollama 模型运行状态**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ysfemreAlbyrk/ollama-monitor 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

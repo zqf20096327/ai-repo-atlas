@@ -1,6 +1,6 @@
 # surmeliugur/VeloceRS
 
-⭐ 5 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/surmeliugur/VeloceRS) · [官网](https://github.com/surmeliugur/VeloceRS) · 个人维护
+⭐ 8 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/surmeliugur/VeloceRS) · [官网](https://github.com/surmeliugur/VeloceRS) · 个人维护
 
 **纯 Rust 本地 LLM 编排器：低显存硬件上运行大模型并接入编码 Agent**
 
@@ -40,6 +40,18 @@
 > L9: Run 12B–30B+ parameter models on consumer hardware (e.g., 4 GB VRAM + 32 GB RAM + Gen4 NVMe) by profiling real disk 
 > L22: - **🤖 Dual-Protocol Coding Agent Bridge (`velocers serve`):** Concurrent OpenAI (`/v1/models`, `/v1/chat/completion
 > L81: |**`--backend candle`** *(embedded single-binary)*|**No** — runs inside `velocers` (requires local `--weights` `.gg
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "surmeliugur/VeloceRS 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 9
+    line [5, 8]
+```
+
+2026-12-30 5 → 2026-12-31 8（+3）
 
 
 ---

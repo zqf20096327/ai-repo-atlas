@@ -1,6 +1,6 @@
 # cOkieeman/ComfyUI-Soda-Storyboard
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 14 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/cOkieeman/ComfyUI-Soda-Storyboard) · 个人维护 · 中文 README
 
 **ComfyUI 节点包：导入分镜包并出整页漫画图**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cOkieeman/ComfyUI-Soda-Storyboard 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-27 14 → 2026-12-29 14（+0）
+2026-12-27 14 → 2026-12-31 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # HeyMulight/human-social-copy
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 37 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/HeyMulight/human-social-copy) · 个人维护 · 中文 README
 
 **中文社交文案写作规则库：让AI生成更像真人的短帖**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HeyMulight/human-social-copy 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-12-25 37 → 2026-12-29 37（+0）
+2026-12-25 37 → 2026-12-31 37（+0）
 
 
 ---

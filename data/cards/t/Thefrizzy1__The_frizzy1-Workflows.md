@@ -1,6 +1,6 @@
 # Thefrizzy1/The_frizzy1-Workflows
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 200 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Thefrizzy1/The_frizzy1-Workflows) · [官网](https://civitai.com/user/The_frizzy1) · 个人维护
 
 **面向普通 GPU 用户的低显存 ComfyUI 工作流文档合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Thefrizzy1/The_frizzy1-Workflows 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 181 --> 189
-    line [182, 188, 188]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 181 --> 201
+    line [182, 188, 200]
 ```
 
-2026-12-27 182 → 2026-12-29 188（+6）
+2026-12-27 182 → 2026-12-31 200（+18）
 
 
 ---

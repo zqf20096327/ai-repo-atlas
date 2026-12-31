@@ -1,6 +1,6 @@
 # EasyMetaAu/helm-api
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/EasyMetaAu/helm-api) · 组织维护 · 中文 README
+⭐ 36 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/EasyMetaAu/helm-api) · 组织维护 · 中文 README
 
 **自托管 LLM 网关：用配置为多模型流量做路由与回退**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "EasyMetaAu/helm-api 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 31 --> 36
-    line [32, 33, 34, 35]
+    title "EasyMetaAu/helm-api 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 31 --> 37
+    line [32, 33, 34, 35, 36]
 ```
 
-2026-12-01 32 → 2026-12-30 35（+3）
+2026-12-02 32 → 2026-12-31 36（+4）
 
 
 ---

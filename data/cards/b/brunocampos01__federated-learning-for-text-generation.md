@@ -1,6 +1,6 @@
 # brunocampos01/federated-learning-for-text-generation
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/brunocampos01/federated-learning-for-text-generation) · 个人维护
 
 **基于联邦学习的下一词预测与文本生成实验项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "brunocampos01/federated-learning-for-text-generation 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-13", "2026-12-22", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-13 11 → 2026-12-29 12（+1）
+2026-12-13 11 → 2026-12-31 12（+1）
 
 
 ---

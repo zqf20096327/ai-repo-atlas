@@ -1,6 +1,6 @@
 # PycKamil/skyfall
 
-⭐ 3,323 · Swift · MIT · 推送 2026-12-29 · [GitHub](https://github.com/PycKamil/skyfall) · [官网](https://skyfallmac.github.io/) · 个人维护
+⭐ 3,400 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/PycKamil/skyfall) · [官网](https://skyfallmac.github.io/) · 个人维护
 
 **macOS 本地运行的 computer-use agent：读屏规划操作**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PycKamil/skyfall 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 3118 --> 3341
-    line [3136, 3323]
+    title "PycKamil/skyfall 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 3110 --> 3426
+    line [3136, 3323, 3400]
 ```
 
-2026-12-28 3,136 → 2026-12-30 3,323（+187）
+2026-12-28 3,136 → 2026-12-31 3,400（+264）
 
 
 ---

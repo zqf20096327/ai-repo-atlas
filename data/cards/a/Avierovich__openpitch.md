@@ -1,6 +1,6 @@
 # Avierovich/openpitch
 
-⭐ 15 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Avierovich/openpitch) · [官网](https://avierovich.github.io/openpitch/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Avierovich/openpitch) · [官网](https://avierovich.github.io/openpitch/) · 个人维护
 
 **给 AI agent 读取的开源 AI 初创公司实时情报数据库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Avierovich/openpitch 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-31"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-12-01 14 → 2026-12-30 15（+1）
+2026-12-02 14 → 2026-12-31 15（+1）
 
 
 ---

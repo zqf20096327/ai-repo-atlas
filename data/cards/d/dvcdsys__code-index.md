@@ -1,6 +1,6 @@
 # dvcdsys/code-index
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 31 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dvcdsys/code-index) · [官网](https://codeindex.app) · 组织维护
 
 **自托管语义代码搜索平台，供开发者与 AI agent 按含义检索代码**
 
@@ -11,7 +11,7 @@ cix 是自托管的语义代码搜索平台：Go 服务器内嵌 llama.cpp sidec
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ cix 是自托管的语义代码搜索平台：Go 服务器内嵌 llama.cpp sidec
 ```mermaid
 xychart-beta
     title "dvcdsys/code-index 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-18", "2026-12-31"]
     y-axis "stars" 30 --> 33
     line [31, 32, 31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

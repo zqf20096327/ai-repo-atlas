@@ -1,6 +1,6 @@
 # XiangpengHao/pq-vector
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 64 · Rust · 推送 2026-02-11 · [GitHub](https://github.com/XiangpengHao/pq-vector) · 个人维护
 
 **Rust 向量检索库：索引存于 Parquet 文件内并用 DataFusion SQL 查询**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "XiangpengHao/pq-vector 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 62 --> 64
-    line [63, 63]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 62 --> 65
+    line [63, 64]
 ```
 
-2026-11-30 63 → 2026-12-29 63（+0）
+2026-12-01 63 → 2026-12-31 64（+1）
 
 
 ---

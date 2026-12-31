@@ -1,6 +1,6 @@
 # Jane-o-O-o-O/grok-build-desktop
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 31 · Rust · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/Jane-o-O-o-O/grok-build-desktop) · [官网](https://github.com/Jane-o-O-o-O/grok-build-desktop/releases/latest) · 个人维护 · 中文 README
 
 **xAI Grok Build / grok CLI 的开源 Electron 桌面客户端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Jane-o-O-o-O/grok-build-desktop 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-31"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-11-30 30 → 2026-12-29 31（+1）
+2026-12-01 30 → 2026-12-31 31（+1）
 
 
 ---

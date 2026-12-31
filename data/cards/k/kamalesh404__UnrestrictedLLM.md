@@ -1,6 +1,6 @@
 # kamalesh404/UnrestrictedLLM
 
-⭐ 11 · Python · MIT · 推送 2026-09-20 · [GitHub](https://github.com/kamalesh404/UnrestrictedLLM) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-09-20 · [GitHub](https://github.com/kamalesh404/UnrestrictedLLM) · 个人维护
 
 **本地或云端运行无审查开源 LLM 的推理管理工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kamalesh404/UnrestrictedLLM 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-30"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-31"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-01 10 → 2026-12-30 11（+1）
+2026-12-02 10 → 2026-12-31 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # megamen32/bezhands
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · Go · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/megamen32/bezhands) · [官网](https://became.bezrabotnyi.com) · 个人维护
 
 **自托管 MCP 枢纽：让 AI 客户端控制已授权机器**
 
@@ -11,7 +11,7 @@ BezHands 提供 Server、Client 和 Full 三种组件：AI 客户端经 Server �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ BezHands 提供 Server、Client 和 Full 三种组件：AI 客户端经 Server �
 ```mermaid
 xychart-beta
     title "megamen32/bezhands 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-27", "2026-12-31"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-12-25 15 → 2026-12-29 16（+1）
+2026-12-25 15 → 2026-12-31 16（+1）
 
 
 ---

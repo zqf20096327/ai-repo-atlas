@@ -1,6 +1,6 @@
 # guan-ops/Agent-Signal-Bar
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 75 · Swift · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/guan-ops/Agent-Signal-Bar) · [官网](https://agentsignalbar.app) · 个人维护 · 中文 README
 
 **给 AI Agent 加状态灯：菜单栏/桌面实时显示 Codex/Claude 运行状态**
 
@@ -11,7 +11,7 @@ macOS 状态栏与桌面悬浮信号灯工具，把本地 AI Agent 活动转为�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ macOS 状态栏与桌面悬浮信号灯工具，把本地 AI Agent 活动转为�
 ```mermaid
 xychart-beta
     title "guan-ops/Agent-Signal-Bar 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-12", "2026-12-17", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-17", "2026-12-28", "2026-12-31"]
     y-axis "stars" 70 --> 76
     line [71, 72, 73, 74, 75, 75]
 ```
 
-2026-11-30 71 → 2026-12-29 75（+4）
+2026-12-01 71 → 2026-12-31 75（+4）
 
 
 ---

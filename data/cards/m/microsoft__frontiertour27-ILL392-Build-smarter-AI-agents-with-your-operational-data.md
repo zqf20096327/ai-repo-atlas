@@ -1,6 +1,6 @@
 # microsoft/frontiertour27-ILL392-Build-smarter-AI-agents-with-your-operational-data
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/frontiertour27-ILL392-Build-smarter-AI-agents-with-your-operational-data) · 组织维护
 
 **面向开发者的动手实验课：用运营数据构建智能体**
 
@@ -11,7 +11,7 @@ Microsoft Frontier Tour 2027 的实验课程仓库（ILL392），通过现场演
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Microsoft Frontier Tour 2027 的实验课程仓库（ILL392），通过现场演
 ```mermaid
 xychart-beta
     title "microsoft/frontiertour27-ILL392-Build-smarter-AI-agents-with-your-operational-data 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-12", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2026-12-29 10（+0）
+2026-12-12 10 → 2026-12-31 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # KavinduLaX/LibertyWing-Airline-Delay-Prediction-System
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · CSS · MIT · 推送 2026-10-30 · [GitHub](https://github.com/KavinduLaX/LibertyWing-Airline-Delay-Prediction-System) · 组织维护
 
 **大学课程项目：预测航班是否延误超15分钟的全栈 Web 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KavinduLaX/LibertyWing-Airline-Delay-Prediction-System 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

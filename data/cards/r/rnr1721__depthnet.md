@@ -1,6 +1,6 @@
 # rnr1721/depthnet
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 44 · PHP · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rnr1721/depthnet) · 个人维护
 
 **自托管 AI Agent 平台：记忆、工具、调度与消息渠道一体化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rnr1721/depthnet 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-14", "2026-12-31"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-12-14 44 → 2026-12-29 44（+0）
+2026-12-14 44 → 2026-12-31 44（+0）
 
 
 ---

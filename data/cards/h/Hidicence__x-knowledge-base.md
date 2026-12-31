@@ -1,6 +1,6 @@
 # Hidicence/x-knowledge-base
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · Python · NOASSERTION · 推送 2026-10-07 · [GitHub](https://github.com/Hidicence/x-knowledge-base) · 个人维护 · 中文 README
 
 **自托管 AI agent 记忆库：把卡片、wiki 与历史对话召回进对话**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Hidicence/x-knowledge-base 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

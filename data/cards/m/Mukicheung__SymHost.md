@@ -1,6 +1,6 @@
 # Mukicheung/SymHost
 
-⭐ 314 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Mukicheung/SymHost) · 个人维护 · 中文 README
+⭐ 330 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Mukicheung/SymHost) · 个人维护 · 中文 README
 
 **个人 AI 系统：多机总控、三栏工作台与本地记忆库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mukicheung/SymHost 星数(近 7 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 344
-    line [9, 83, 160, 196, 233, 267, 314]
+    title "Mukicheung/SymHost 星数(近 8 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 362
+    line [9, 83, 160, 196, 233, 267, 314, 330]
 ```
 
-2026-12-23 9 → 2026-12-30 314（+305）
+2026-12-23 9 → 2026-12-31 330（+321）
 
 
 ---

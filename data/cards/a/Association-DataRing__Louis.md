@@ -1,6 +1,6 @@
 # Association-DataRing/Louis
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 32 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Association-DataRing/Louis) · [官网](https://louis.data-ring.net) · 组织维护 · 中文 README
 
 **面向法律职业的自托管开源 AI 编排平台（BYOK）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Association-DataRing/Louis 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 28 --> 32
-    line [29, 30, 31, 31]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 28 --> 33
+    line [29, 30, 31, 32]
 ```
 
-2026-11-30 29 → 2026-12-29 31（+2）
+2026-12-01 29 → 2026-12-31 32（+3）
 
 
 ---

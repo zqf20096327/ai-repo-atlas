@@ -1,6 +1,6 @@
 # nitrosend/mcp
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 168 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/nitrosend/mcp) · [官网](https://nitrosend.com) · 组织维护
 
 **为无 HTTP 传输的 MCP 客户端提供 Nitrosend 邮件营销远程服务器的 stdio 桥**
 
@@ -11,7 +11,7 @@ Nitrosend 是面向 AI agent 的邮件营销平台，远程 MCP 服务器地址�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Nitrosend 是面向 AI agent 的邮件营销平台，远程 MCP 服务器地址�
 ```mermaid
 xychart-beta
     title "nitrosend/mcp 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-10", "2026-12-15", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-15", "2026-12-27", "2026-12-31"]
     y-axis "stars" 167 --> 173
     line [172, 171, 170, 169, 168, 168]
 ```
 
-2026-11-30 172 → 2026-12-29 168（-4）
+2026-12-01 172 → 2026-12-31 168（-4）
 
 
 ---

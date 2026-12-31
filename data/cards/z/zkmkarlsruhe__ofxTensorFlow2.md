@@ -1,6 +1,6 @@
 # zkmkarlsruhe/ofxTensorFlow2
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 119 · C++ · NOASSERTION · 推送 2026-02-04 · [GitHub](https://github.com/zkmkarlsruhe/ofxTensorFlow2) · 组织维护
 
 **在 openFrameworks 中加载运行 TensorFlow 2 模型的 C++ 插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zkmkarlsruhe/ofxTensorFlow2 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 118 --> 120
     line [119, 119]
 ```
 
-2026-11-30 119 → 2026-12-29 119（+0）
+2026-12-01 119 → 2026-12-31 119（+0）
 
 
 ---

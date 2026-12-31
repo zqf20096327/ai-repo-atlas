@@ -40,6 +40,18 @@
 > L5: **A 股 1 分钟双引擎融合日内做 T（T+0）量化信号模型 · 严格因果零未来函数（TypeScript + Python）**
 > L51:  - **Layer-3（盘中 1 分钟微观波形 + 双头决策）**：208 维特征（128 维 V6 盘中特征 + 39 维 L1 + 15 维 L2 + 26 维因果 ZigZag/N 字/W 底/收敛突破/反 T 形态），配
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kaipanjian/a-share-intraday-t0-m2 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-30 13 → 2026-12-31 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f68cdc118d6b` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # spirosmaggioros/AlgoPlus
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 184 · C++ · Apache-2.0 · 推送 2026-02-09 · [GitHub](https://github.com/spirosmaggioros/AlgoPlus) · [官网](https://spirosmaggioros.github.io/AlgoPlus) · 个人维护
 
 **C++17 数据结构与算法实现库，含机器学习与图像处理模块**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "spirosmaggioros/AlgoPlus 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 183 --> 186
     line [185, 184, 184]
 ```
 
-2026-11-30 185 → 2026-12-29 184（-1）
+2026-12-01 185 → 2026-12-31 184（-1）
 
 
 ---

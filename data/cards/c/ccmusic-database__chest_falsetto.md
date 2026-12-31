@@ -1,6 +1,6 @@
 # ccmusic-database/chest_falsetto
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ccmusic-database/chest_falsetto) · [官网](https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_b925c7f0-5df1-4d84-8eea-e531146e61f0.png) · 组织维护 · 中文 README
 
 **歌唱真假声四分类识别模型的 WebUI 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ccmusic-database/chest_falsetto 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-29"]
+    x-axis ["2026-11-24", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-23 25 → 2026-12-29 25（+0）
+2026-11-24 25 → 2026-12-31 25（+0）
 
 
 ---

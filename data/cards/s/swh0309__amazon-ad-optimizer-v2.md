@@ -40,6 +40,18 @@
 > L5: > 以「转化率是否达标」为唯一核心判据的亚马逊广告优化流程：先定目标、立参考线，判清是不是广告的问题，最后才动钱。
 > L111: - 主体流程：纯 Markdown，任意支持 `SKILL.md` 的 Agent 可读
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "swh0309/amazon-ad-optimizer-v2 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `bd3fe777b0b2` · [字段定义](../../DATASET.md)*

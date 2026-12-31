@@ -1,6 +1,6 @@
 # apphp/awesome-php-ml
 
-⭐ 117 · PHP · MIT · 推送 2026-11-12 · [GitHub](https://github.com/apphp/awesome-php-ml) · [官网](https://apphp.github.io/awesome-php-ml/) · 组织维护
+⭐ 117 · PHP · MIT · 推送 2026-12-30 · [GitHub](https://github.com/apphp/awesome-php-ml) · [官网](https://apphp.github.io/awesome-php-ml/) · 组织维护
 
 **PHP 开发者的机器学习与 AI 库策展清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "apphp/awesome-php-ml 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-13", "2026-12-30"]
+    title "apphp/awesome-php-ml 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-31"]
     y-axis "stars" 115 --> 118
-    line [117, 116, 117, 117]
+    line [116, 117, 117]
 ```
 
-2026-12-01 117 → 2026-12-30 117（+0）
+2026-12-02 116 → 2026-12-31 117（+1）
 
 
 ---

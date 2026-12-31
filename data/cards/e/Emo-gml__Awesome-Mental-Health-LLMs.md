@@ -1,6 +1,6 @@
 # Emo-gml/Awesome-Mental-Health-LLMs
 
-⭐ 146 · Vue · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Emo-gml/Awesome-Mental-Health-LLMs) · [官网](https://arxiv.org/abs/2609.25186) · 组织维护 · 中文 README
+⭐ 147 · Vue · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Emo-gml/Awesome-Mental-Health-LLMs) · [官网](https://arxiv.org/abs/2609.25186) · 组织维护 · 中文 README
 
 **心理健康领域 LLM 论文日更策展清单（配套综述）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Emo-gml/Awesome-Mental-Health-LLMs 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-20", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 144 --> 147
-    line [146, 145, 146, 146]
+    x-axis ["2026-12-02", "2026-12-20", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 144 --> 148
+    line [146, 145, 146, 147]
 ```
 
-2026-12-01 146 → 2026-12-30 146（+0）
+2026-12-02 146 → 2026-12-31 147（+1）
 
 
 ---

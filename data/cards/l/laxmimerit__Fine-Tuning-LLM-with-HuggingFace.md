@@ -1,6 +1,6 @@
 # laxmimerit/Fine-Tuning-LLM-with-HuggingFace
 
-⭐ 73 · Jupyter Notebook · 推送 2026-06-18 · [GitHub](https://github.com/laxmimerit/Fine-Tuning-LLM-with-HuggingFace) · [官网](https://kgptalkie.com/fine-tuning-llm) · 个人维护
+⭐ 74 · Jupyter Notebook · 推送 2026-06-18 · [GitHub](https://github.com/laxmimerit/Fine-Tuning-LLM-with-HuggingFace) · [官网](https://kgptalkie.com/fine-tuning-llm) · 个人维护
 
 **机器学习课程资源清单仓库，含 HuggingFace LLM 微调教程**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "laxmimerit/Fine-Tuning-LLM-with-HuggingFace 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-09", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 68 --> 74
-    line [69, 70, 71, 73, 73]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-09", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 68 --> 75
+    line [69, 70, 71, 73, 74]
 ```
 
-2026-12-01 69 → 2026-12-30 73（+4）
+2026-12-02 69 → 2026-12-31 74（+5）
 
 
 ---

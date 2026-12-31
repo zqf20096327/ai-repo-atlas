@@ -42,6 +42,18 @@
 > L40:  Hand a long job to Claude Code, Codex or Grok. The conversation never stops for it.
 > L61:  You reach one Conscious Mind through the Mac app, the iPhone app or Telegram, by typing or by voice. On a Mac that
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ProjectViventium/viventium-ai 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b0c831bc8161` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # simpx/loopat
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 84 · TypeScript · Apache-2.0 · 推送 2026-06-10 · [GitHub](https://github.com/simpx/loopat) · 个人维护
 
 **自托管 AI 工作区：围绕上下文管理单人/团队协作的 agent 平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "simpx/loopat 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 83 --> 85
     line [84, 84]
 ```
 
-2026-11-30 84 → 2026-12-29 84（+0）
+2026-12-01 84 → 2026-12-31 84（+0）
 
 
 ---

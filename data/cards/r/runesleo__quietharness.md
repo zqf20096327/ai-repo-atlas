@@ -1,6 +1,6 @@
 # runesleo/quietharness
 
-⭐ 718 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/runesleo/quietharness) · [官网](https://leolabs.me) · 个人维护 · 中文 README
+⭐ 718 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/runesleo/quietharness) · [官网](https://leolabs.me) · 个人维护 · 中文 README
 
 **给 AI 编程 Agent 加可靠边界的开源工作流与工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "runesleo/quietharness 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-18", "2026-12-19", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 712 --> 719
-    line [713, 714, 715, 716, 717, 718, 717, 718]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-07", "2026-12-18", "2026-12-19", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 713 --> 719
+    line [714, 715, 716, 717, 718, 717, 718, 718]
 ```
 
-2026-12-01 713 → 2026-12-30 718（+5）
+2026-12-02 714 → 2026-12-31 718（+4）
 
 
 ---

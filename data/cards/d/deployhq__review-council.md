@@ -1,6 +1,6 @@
 # deployhq/review-council
 
-⭐ 11 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/deployhq/review-council) · [官网](https://www.deployhq.com/free-tools/review-council) · 组织维护
+⭐ 12 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/deployhq/review-council) · [官网](https://www.deployhq.com/free-tools/review-council) · 组织维护
 
 **多模型交叉复核的 AI 代码审查插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "deployhq/review-council 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-17", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-17 10 → 2026-12-30 11（+1）
+2026-12-17 10 → 2026-12-31 12（+2）
 
 
 ---

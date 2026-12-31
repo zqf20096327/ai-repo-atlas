@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhangxq0606-ctrl/PodDesk 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "zhangxq0606-ctrl/PodDesk 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 5 --> 8
-    line [7, 6]
+    line [7, 6, 6]
 ```
 
-2026-12-01 7 → 2026-12-30 6（-1）
+2026-12-02 7 → 2026-12-31 6（-1）
 
 
 ---

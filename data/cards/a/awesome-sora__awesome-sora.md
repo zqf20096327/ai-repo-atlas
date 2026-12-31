@@ -1,6 +1,6 @@
 # awesome-sora/awesome-sora
 
-⭐ 22 · CC0-1.0 · 推送 2026-11-03 · [GitHub](https://github.com/awesome-sora/awesome-sora) · 个人维护 · 中文 README
+⭐ 22 · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/awesome-sora/awesome-sora) · 个人维护 · 中文 README
 
 **Sora 相关主题的 awesome 策展清单**
 
@@ -41,12 +41,12 @@
 ```mermaid
 xychart-beta
     title "awesome-sora/awesome-sora 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-01 22 → 2026-12-30 22（+0）
+2026-12-02 22 → 2026-12-31 22（+0）
 
 
 ---

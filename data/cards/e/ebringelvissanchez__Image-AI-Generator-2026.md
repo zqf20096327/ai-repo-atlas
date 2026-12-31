@@ -1,6 +1,6 @@
 # ebringelvissanchez/Image-AI-Generator-2026
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 53 · MIT · 推送 2026-04-06 · [GitHub](https://github.com/ebringelvissanchez/Image-AI-Generator-2026) · 个人维护
 
 **本地运行的 AI 图像生成桌面应用：文生图/图生图/放大/修补**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ebringelvissanchez/Image-AI-Generator-2026 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-30 53 → 2026-12-29 53（+0）
+2026-12-01 53 → 2026-12-31 53（+0）
 
 
 ---

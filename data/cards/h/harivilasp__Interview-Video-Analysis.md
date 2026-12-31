@@ -1,6 +1,6 @@
 # harivilasp/Interview-Video-Analysis
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 58 · JavaScript · 推送 2026-05-10 · [GitHub](https://github.com/harivilasp/Interview-Video-Analysis) · 个人维护
 
 **开源视频面试评估平台：情绪检测、语音分析与简历匹配打分**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "harivilasp/Interview-Video-Analysis 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-30 58 → 2026-12-29 58（+0）
+2026-12-01 58 → 2026-12-31 58（+0）
 
 
 ---

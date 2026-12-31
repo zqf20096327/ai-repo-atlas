@@ -1,6 +1,6 @@
 # VincentGranville/Machine-Learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 123 · Python · 推送 2026-09-23 · [GitHub](https://github.com/VincentGranville/Machine-Learning) · [官网](https://mltechniques.com/product/intuitive-machine-learning/) · 个人维护
 
 **《Intuitive Machine Learning》书籍配套的 Python 代码与电子表格**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "VincentGranville/Machine-Learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 122 --> 124
     line [123, 123]
 ```
 
-2026-11-30 123 → 2026-12-29 123（+0）
+2026-12-01 123 → 2026-12-31 123（+0）
 
 
 ---

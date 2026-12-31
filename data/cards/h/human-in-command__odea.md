@@ -1,6 +1,6 @@
 # human-in-command/odea
 
-⭐ 5 · Go · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/human-in-command/odea) · [官网](https://human-in-command.github.io/odea/) · 组织维护 · 中文 README
+⭐ 6 · Go · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/human-in-command/odea) · [官网](https://human-in-command.github.io/odea/) · 组织维护 · 中文 README
 
 **自托管的协作工作区：让人类与 AI agent 共享线程协作**
 
@@ -41,6 +41,18 @@ Odea 定位为编排器（orchestrator）而非 agent：运行用户机器上已
 > L4:  Odea is an orchestrator, not an AI agent: it sits above yours and gets them working together. It runs the official 
 > L80: Odea runs the **official unmodified CLI binaries** installed on your machines with your own login, plus local model
 > L86: |**Custom & third-party agents**|Any agent that can run a shell command (`odea` CLI) or poll the `/api/v3/*` HTTP A
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "human-in-command/odea 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-30 5 → 2026-12-31 6（+1）
 
 
 ---

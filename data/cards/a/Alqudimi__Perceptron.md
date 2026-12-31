@@ -1,6 +1,6 @@
 # Alqudimi/Perceptron
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Alqudimi/Perceptron) · 个人维护 · 中文 README
 
 **零依赖纯 Python 单层感知机教学库，供学习神经网络原理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Alqudimi/Perceptron 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-04", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-04 18 → 2026-12-29 18（+0）
+2026-12-04 18 → 2026-12-31 18（+0）
 
 
 ---

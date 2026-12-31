@@ -1,6 +1,6 @@
 # Perry2004/project-alice
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Perry2004/project-alice) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Perry2004/project-alice) · [官网](https://alice.perryz.net) · 个人维护 · 中文 README
 
 **把 AI agent 放入可编排仿真世界进行评测的沙箱平台**
 
@@ -40,6 +40,18 @@ Project ALICE 提供基于 microVM 的隔离 Linux 客户机环境，其中所�
 > L5:  Drop an AI agent into a world you composed. Real environment, fake information.
 > L20:  All DNS, TLS, and web traffic is intercepted and generated on the fly from <code>world.yaml</code>.
 > L31: > **Requires:** Apple Silicon macOS ( darwin/arm64 ) and Node 24 + `pnpm`. Support for other OSes and architectures
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Perry2004/project-alice 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-30 4 → 2026-12-31 6（+2）
 
 
 ---

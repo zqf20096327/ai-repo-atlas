@@ -1,6 +1,6 @@
 # geekjourneyx/ai-daily-skill
 
-⭐ 244 · Python · 推送 2026-12-29 · [GitHub](https://github.com/geekjourneyx/ai-daily-skill) · [官网](https://geekjourney.dev) · 个人维护 · 中文 README
+⭐ 244 · Python · 推送 2026-12-30 · [GitHub](https://github.com/geekjourneyx/ai-daily-skill) · [官网](https://geekjourney.dev) · 个人维护 · 中文 README
 
 **在 Claude Code 中获取并归类 AI 资讯日报的 Skill**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "geekjourneyx/ai-daily-skill 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 238 --> 246
-    line [239, 240, 241, 242, 243, 244, 245, 244, 244]
+    title "geekjourneyx/ai-daily-skill 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 239 --> 246
+    line [240, 241, 242, 243, 244, 245, 244, 244]
 ```
 
-2026-12-01 239 → 2026-12-30 244（+5）
+2026-12-02 240 → 2026-12-31 244（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # timbmg/VAE-CVAE-MNIST
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 664 · Python · 推送 2026-07-17 · [GitHub](https://github.com/timbmg/VAE-CVAE-MNIST) · 个人维护
 
 **PyTorch 实现的 MNIST 变分自编码器与条件变分自编码器**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "timbmg/VAE-CVAE-MNIST 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 663 --> 665
     line [664, 664]
 ```
 
-2026-11-30 664 → 2026-12-29 664（+0）
+2026-12-01 664 → 2026-12-31 664（+0）
 
 
 ---

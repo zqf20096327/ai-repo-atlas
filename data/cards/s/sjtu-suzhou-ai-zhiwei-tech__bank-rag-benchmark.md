@@ -1,6 +1,6 @@
 # sjtu-suzhou-ai-zhiwei-tech/bank-rag-benchmark
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 16 · CC-BY-4.0 · 推送 2026-08-11 · [GitHub](https://github.com/sjtu-suzhou-ai-zhiwei-tech/bank-rag-benchmark) · 组织维护 · 中文 README
 
 **面向中文银行知识库 RAG 系统的评测基准数据集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sjtu-suzhou-ai-zhiwei-tech/bank-rag-benchmark 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-25", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-25", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 11 --> 17
+    line [12, 13, 14, 15, 16]
 ```
 
-2026-11-30 12 → 2026-12-29 15（+3）
+2026-12-01 12 → 2026-12-31 16（+4）
 
 
 ---

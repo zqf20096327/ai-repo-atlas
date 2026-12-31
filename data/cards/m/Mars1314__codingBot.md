@@ -41,6 +41,18 @@
 > L3: > **班头（前沿模型）负责拆解需求、写工单、按真实 diff 验收；工人（便宜模型）在隔离 Git worktree 里并行写代码。**
 > L4: > 一个能真正省下 API 费用、看得见进度的本地 AI 编程桌面工作台（Electron + Node.js + MCP）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mars1314/codingBot 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `de2d0b427e20` · [字段定义](../../DATASET.md)*

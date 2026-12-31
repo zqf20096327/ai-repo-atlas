@@ -1,6 +1,6 @@
 # starhunt/star-cliproxy
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 48 · TypeScript · 推送 2026-11-30 · [GitHub](https://github.com/starhunt/star-cliproxy) · 组织维护 · 中文 README
 
 **把已订阅的 AI 编程 CLI 封装成本地 OpenAI/Anthropic 兼容 API 的代理网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "starhunt/star-cliproxy 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 43 --> 48
-    line [44, 45, 47, 47]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-15", "2026-12-31"]
+    y-axis "stars" 43 --> 49
+    line [44, 45, 47, 48]
 ```
 
-2026-11-30 44 → 2026-12-29 47（+3）
+2026-12-01 44 → 2026-12-31 48（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # denishark333/SerialClipPRO-Local-AI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 127 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/denishark333/SerialClipPRO-Local-AI) · [官网](https://www.serialclip.pro/) · 个人维护
 
 **本地 AI 自动把长 VOD 切成竖版字幕短视频，供主播发布**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "denishark333/SerialClipPRO-Local-AI 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 112 --> 124
-    line [113, 115, 117, 121, 123, 123]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 112 --> 128
+    line [113, 115, 117, 121, 123, 127]
 ```
 
-2026-12-23 113 → 2026-12-29 123（+10）
+2026-12-23 113 → 2026-12-31 127（+14）
 
 
 ---

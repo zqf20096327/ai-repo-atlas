@@ -1,6 +1,6 @@
 # Flinco666/visible-git
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Flinco666/visible-git) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Flinco666/visible-git) · 个人维护 · 中文 README
 
 **DSH 插件：把自然语言需求拆成 Git 分支路线图并行开发**
 
@@ -39,6 +39,18 @@ DeepSeek Harness（DSH）的 AI 开发路线图与 Git 分支协作插件：将�
 
 > L19: DeepSeek Harness（DSH）的 AI 开发路线图与 Git 分支协作插件。将自然语言需求拆解为可验收的分支，通过独立 worktree 开发，在主对话接收阶段成果，经用户确认后逐步合并。
 > L37: 1. 使用 DSH 0.4.0-rc.1、Node.js 24 或以上及 Git。本版在 Windows Web 宿主中进行实机验证，清单保留 0.3.0-rc.3 兼容声明，旧宿主与其他平台仍需独立实机验证。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Flinco666/visible-git 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-30 5 → 2026-12-31 5（+0）
 
 
 ---

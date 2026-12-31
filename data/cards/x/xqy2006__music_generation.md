@@ -1,6 +1,6 @@
 # xqy2006/music_generation
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · Python · 推送 2026-02-05 · [GitHub](https://github.com/xqy2006/music_generation) · [官网](https://xqy2006.github.io/music_generation) · 个人维护 · 中文 README
 
 **在 GitHub Issues 提交中文歌词、由 Actions 自动谱曲的 AI 应用**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "xqy2006/music_generation 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

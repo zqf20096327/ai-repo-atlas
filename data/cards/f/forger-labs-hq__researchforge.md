@@ -1,6 +1,6 @@
 # forger-labs-hq/researchforge
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/forger-labs-hq/researchforge) · [官网](https://www.researchforgehq.com/) · 组织维护
 
 **过夜自动跑 ML 实验的 agent：只保留超过基线的改动**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "forger-labs-hq/researchforge 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 11 --> 19
-    line [12, 13, 16, 17, 18, 18]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 11 --> 21
+    line [12, 13, 16, 17, 18, 20]
 ```
 
-2026-11-30 12 → 2026-12-29 18（+6）
+2026-12-01 12 → 2026-12-31 20（+8）
 
 
 ---

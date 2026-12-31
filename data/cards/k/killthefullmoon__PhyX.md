@@ -1,6 +1,6 @@
 # killthefullmoon/PhyX
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 55 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/killthefullmoon/PhyX) · [官网](https://phyx-bench.github.io/) · 组织维护 · 中文 README
 
 **评测多模态模型物理推理能力的 3,000 题基准**
 
@@ -11,7 +11,7 @@ PhyX 提供一个大规模多模态物理推理基准，包含 testmini（1,000 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ PhyX 提供一个大规模多模态物理推理基准，包含 testmini（1,000 
 ```mermaid
 xychart-beta
     title "killthefullmoon/PhyX 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-30 55 → 2026-12-29 55（+0）
+2026-12-01 55 → 2026-12-31 55（+0）
 
 
 ---

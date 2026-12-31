@@ -1,6 +1,6 @@
 # NVIDIA/Quantum-Calibration-Agent-Blueprint
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 77 · TypeScript · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/NVIDIA/Quantum-Calibration-Agent-Blueprint) · 组织维护
 
 **面向量子器件校准实验的 AI agent 参考蓝图**
 
@@ -11,7 +11,7 @@ NVIDIA Ising 项目下的量子器件校准 agent 蓝图：通过自然语言或
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ NVIDIA Ising 项目下的量子器件校准 agent 蓝图：通过自然语言或
 ```mermaid
 xychart-beta
     title "NVIDIA/Quantum-Calibration-Agent-Blueprint 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-31"]
     y-axis "stars" 74 --> 78
     line [75, 76, 77, 77]
 ```
 
-2026-11-30 75 → 2026-12-29 77（+2）
+2026-12-01 75 → 2026-12-31 77（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # CorentinGuerrero/local-ai-team
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/CorentinGuerrero/local-ai-team) · [官网](https://corentinguerrero.github.io/local-ai-team/) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/CorentinGuerrero/local-ai-team) · [官网](https://corentinguerrero.github.io/local-ai-team/) · 个人维护
 
 **本地运行的 AI 编码智能体团队，带可管控的项目记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CorentinGuerrero/local-ai-team 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-24", "2026-12-31"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-24 7 → 2026-12-30 7（+0）
+2026-12-24 7 → 2026-12-31 7（+0）
 
 
 ---

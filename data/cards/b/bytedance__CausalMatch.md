@@ -1,6 +1,6 @@
 # bytedance/CausalMatch
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 112 · Jupyter Notebook · Apache-2.0 · 推送 2026-03-17 · [GitHub](https://github.com/bytedance/CausalMatch) · 组织维护 · 中文 README
 
 **估计观测数据平均处理效应的 Python 匹配库（PSM/CEM）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bytedance/CausalMatch 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
     y-axis "stars" 111 --> 114
     line [113, 112, 112]
 ```
 
-2026-11-30 113 → 2026-12-29 112（-1）
+2026-12-01 113 → 2026-12-31 112（-1）
 
 
 ---

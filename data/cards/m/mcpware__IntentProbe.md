@@ -1,6 +1,6 @@
 # mcpware/IntentProbe
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/mcpware/IntentProbe) · [官网](https://mcpware.github.io/IntentProbe/) · 个人维护
 
 **为 AI agent 提供基于激活探针的安全检测与分类工具**
 
@@ -11,7 +11,7 @@ IntentProbe 在 CPU 上运行一次冻结的小型语言模型（0.5B/1B），�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ IntentProbe 在 CPU 上运行一次冻结的小型语言模型（0.5B/1B），�
 ```mermaid
 xychart-beta
     title "mcpware/IntentProbe 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-18 10 → 2026-12-29 10（+0）
+2026-12-18 10 → 2026-12-31 10（+0）
 
 
 ---

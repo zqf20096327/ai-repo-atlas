@@ -1,6 +1,6 @@
 # krabblab/krabb
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/krabblab/krabb) · [官网](https://krabb.sh) · 个人维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/krabblab/krabb) · [官网](https://krabb.sh) · 个人维护
 
 **可自托管的 agent 运行时/OS：插件化组合智能体并接入已有应用**
 
@@ -40,6 +40,18 @@
 > L11: Krabb: a self-hostable, open-source agent runtime and OS
 > L21: Krabb keeps its core provider-neutral and adds capabilities through isolated
 > L95: |Intelligence|Connects Krabb to the models it thinks with.|OpenAI, Anthropic, Gemini, OpenRouter, Codex, Ollama, Lo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "krabblab/krabb 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
 
 
 ---

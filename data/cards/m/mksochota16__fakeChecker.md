@@ -1,6 +1,6 @@
 # mksochota16/fakeChecker
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Python · 推送 2026-05-07 · [GitHub](https://github.com/mksochota16/fakeChecker) · 个人维护
 
 **自托管 FastAPI 服务：检测 Google Maps 波兰语评论可信度**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mksochota16/fakeChecker 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # qingpingwang/remote-claude-code
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 34 · Python · 推送 2026-01-28 · [GitHub](https://github.com/qingpingwang/remote-claude-code) · [官网](https://wangqingping.top/blog/post/remoteClaudeCode) · 个人维护 · 中文 README
 
 **将 Claude Code 接入飞书的本地电脑操作机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qingpingwang/remote-claude-code 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 33 --> 36
     line [35, 34, 34]
 ```
 
-2026-11-30 35 → 2026-12-29 34（-1）
+2026-12-01 35 → 2026-12-31 34（-1）
 
 
 ---

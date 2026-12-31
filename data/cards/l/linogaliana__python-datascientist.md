@@ -1,6 +1,6 @@
 # linogaliana/python-datascientist
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 187 · Python · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/linogaliana/python-datascientist) · [官网](https://pythonds.linogaliana.fr/) · 个人维护
 
 **面向 ENSAE/ENSAI 学生的 Python 数据科学课程（含 NLP）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "linogaliana/python-datascientist 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-23", "2026-12-31"]
     y-axis "stars" 185 --> 188
     line [187, 186, 187, 187]
 ```
 
-2026-11-30 187 → 2026-12-29 187（+0）
+2026-12-01 187 → 2026-12-31 187（+0）
 
 
 ---

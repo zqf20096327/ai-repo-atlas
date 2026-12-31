@@ -1,6 +1,6 @@
 # kuraneko1/qwen21-fast-comfyui
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/kuraneko1/qwen21-fast-comfyui) · 个人维护
 
 **在 RTX 4070 12GB 的 ComfyUI 上运行 Qwen-Image-2.1 的设置备忘录与脚本集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kuraneko1/qwen21-fast-comfyui 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

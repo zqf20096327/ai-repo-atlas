@@ -1,6 +1,6 @@
 # xih512750-cmd/ComfyUI-RefStyleLoRA
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/xih512750-cmd/ComfyUI-RefStyleLoRA) · 个人维护 · 中文 README
+⭐ 25 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/xih512750-cmd/ComfyUI-RefStyleLoRA) · 个人维护 · 中文 README
 
 **ComfyUI 多底模参考图画风识别与 LoRA 管理插件**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "xih512750-cmd/ComfyUI-RefStyleLoRA 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 9 --> 22
-    line [10, 21]
+    title "xih512750-cmd/ComfyUI-RefStyleLoRA 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 26
+    line [10, 21, 25]
 ```
 
-2026-12-28 10 → 2026-12-30 21（+11）
+2026-12-28 10 → 2026-12-31 25（+15）
 
 
 ---

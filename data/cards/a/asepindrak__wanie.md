@@ -1,6 +1,6 @@
 # asepindrak/wanie
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-10-06 · [GitHub](https://github.com/asepindrak/wanie) · 个人维护
 
 **自托管 WhatsApp/Telegram 消息 CRM，带 AI 自动回复**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "asepindrak/wanie 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-25", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-25 10 → 2026-12-29 10（+0）
+2026-12-25 10 → 2026-12-31 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Algolzw/FoD
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/Algolzw/FoD) · [官网](https://algolzw.github.io/fod) · 个人维护
 
 **FoD：状态相关前向扩散模型的图像修复与无条件生成官方实现**
 
@@ -11,7 +11,7 @@ TMLR 2026 论文 FoD（State-Dependent Forward Diffusion）的官方 PyTorch 实
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ TMLR 2026 论文 FoD（State-Dependent Forward Diffusion）的官方 PyTorch 实
 ```mermaid
 xychart-beta
     title "Algolzw/FoD 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-11-30 32 → 2026-12-29 33（+1）
+2026-12-01 32 → 2026-12-31 33（+1）
 
 
 ---

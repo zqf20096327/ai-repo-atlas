@@ -1,6 +1,6 @@
 # bot-learner/RunAtlas
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/bot-learner/RunAtlas) · [官网](https://bot-learner.github.io/RunAtlas/) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/bot-learner/RunAtlas) · [官网](https://bot-learner.github.io/RunAtlas/) · 个人维护 · 中文 README
 
 **给 ML 研究者的本地实验跟踪与可视化工具**
 
@@ -41,6 +41,18 @@
 > L3:  Track and compare ML runs locally.
 > L22: RunAtlas supports multi-seed statistics, interactive offline HTML reports and adaptive smoothing. Each chart has it
 > L35: > **Using Codex?** Install the RunAtlas skill and describe what you want to track. Codex can choose the API calls a
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bot-learner/RunAtlas 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
 
 
 ---

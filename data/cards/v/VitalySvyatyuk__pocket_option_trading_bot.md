@@ -1,6 +1,6 @@
 # VitalySvyatyuk/pocket_option_trading_bot
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 153 · Python · 推送 2026-12-24 · [GitHub](https://github.com/VitalySvyatyuk/pocket_option_trading_bot) · [官网](https://policensor.com/pocket-option-bot/) · 个人维护
 
 **Pocket Option 二元期权交易机器人与历史回测脚本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "VitalySvyatyuk/pocket_option_trading_bot 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 152 --> 154
     line [153, 153]
 ```
 
-2026-12-25 153 → 2026-12-29 153（+0）
+2026-12-25 153 → 2026-12-31 153（+0）
 
 
 ---

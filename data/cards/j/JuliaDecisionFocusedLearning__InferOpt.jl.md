@@ -1,6 +1,6 @@
 # JuliaDecisionFocusedLearning/InferOpt.jl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 136 · Julia · MIT · 推送 2026-11-16 · [GitHub](https://github.com/JuliaDecisionFocusedLearning/InferOpt.jl) · [官网](https://juliadecisionfocusedlearning.github.io/InferOpt.jl/) · 组织维护
 
 **Julia 工具箱：将组合优化算法封装为可微分层接入 ML 流水线**
 
@@ -11,7 +11,7 @@ InferOpt.jl 是 Julia 语言工具箱，用于在机器学习流水线中使用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ InferOpt.jl 是 Julia 语言工具箱，用于在机器学习流水线中使用�
 ```mermaid
 xychart-beta
     title "JuliaDecisionFocusedLearning/InferOpt.jl 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 135 --> 137
     line [136, 136]
 ```
 
-2026-11-30 136 → 2026-12-29 136（+0）
+2026-12-01 136 → 2026-12-31 136（+0）
 
 
 ---

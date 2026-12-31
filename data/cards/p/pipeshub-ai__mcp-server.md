@@ -1,6 +1,6 @@
 # pipeshub-ai/mcp-server
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/pipeshub-ai/mcp-server) · [官网](https://docs.pipeshub.com/mcp/overview) · 组织维护
 
 **让 MCP 客户端接入 PipesHub 企业搜索的远程服务器与 CLI**
 
@@ -11,7 +11,7 @@ PipesHub 提供的 MCP 服务器组件：通过 Streamable HTTP 暴露远程 MCP
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ PipesHub 提供的 MCP 服务器组件：通过 Streamable HTTP 暴露远程 MCP
 ```mermaid
 xychart-beta
     title "pipeshub-ai/mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

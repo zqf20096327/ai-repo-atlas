@@ -1,6 +1,6 @@
 # sdslabs/VortexDB
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 46 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/sdslabs/VortexDB) · [官网](https://vortex-db.sdslabs.co/) · 组织维护
 
 **Rust 编写的轻量向量数据库，为 AI 应用提供相似度检索**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sdslabs/VortexDB 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-30 46 → 2026-12-29 46（+0）
+2026-12-01 46 → 2026-12-31 46（+0）
 
 
 ---

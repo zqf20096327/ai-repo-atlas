@@ -1,6 +1,6 @@
 # keith-yan/vibe-service-guardian
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 93 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/keith-yan/vibe-service-guardian) · 个人维护 · 中文 README
 
 **本机开发服务溯源与本地 AI 运行时监控/容量规划工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "keith-yan/vibe-service-guardian 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 92 --> 109
     line [108, 93, 93]
 ```
 
-2026-11-30 108 → 2026-12-29 93（-15）
+2026-12-01 108 → 2026-12-31 93（-15）
 
 
 ---

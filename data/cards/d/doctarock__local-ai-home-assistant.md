@@ -1,6 +1,6 @@
 # doctarock/local-ai-home-assistant
 
-⭐ 22 · JavaScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/doctarock/local-ai-home-assistant) · [官网](https://derek.net.au) · 个人维护
+⭐ 23 · JavaScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/doctarock/local-ai-home-assistant) · [官网](https://derek.net.au) · 个人维护
 
 **自托管的本地模型 AI 助手，可接入 Home Assistant 控制设备**
 
@@ -46,12 +46,12 @@ Nova 是运行在本机、使用本地模型的自托管 AI 助手与操作器�
 ```mermaid
 xychart-beta
     title "doctarock/local-ai-home-assistant 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 19 --> 23
-    line [20, 21, 22, 22]
+    x-axis ["2026-12-02", "2026-12-25", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 19 --> 24
+    line [20, 21, 22, 23]
 ```
 
-2026-12-01 20 → 2026-12-30 22（+2）
+2026-12-02 20 → 2026-12-31 23（+3）
 
 
 ---

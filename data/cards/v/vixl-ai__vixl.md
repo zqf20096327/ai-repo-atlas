@@ -1,6 +1,6 @@
 # vixl-ai/vixl
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vixl-ai/vixl) · [官网](https://vixl.app/) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/vixl-ai/vixl) · [官网](https://vixl.app/) · 个人维护
 
 **本地优先桌面编码 Agent：自带编辑器、BYOK 与 MCP**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vixl-ai/vixl 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-01 22 → 2026-12-30 22（+0）
+2026-12-02 22 → 2026-12-31 22（+0）
 
 
 ---

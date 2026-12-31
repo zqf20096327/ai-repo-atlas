@@ -1,6 +1,6 @@
 # zulip/zulipmcp
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/zulip/zulipmcp) · 组织维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/zulip/zulipmcp) · 组织维护
 
 **让 AI agent 以 @mention 机器人形式运行在 Zulip 中**
 
@@ -45,13 +45,13 @@ zulipmcp 将 Zulip 的消息读写能力封装为 MCP 服务器：提供读取�
 
 ```mermaid
 xychart-beta
-    title "zulip/zulipmcp 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-30"]
-    y-axis "stars" 33 --> 39
-    line [34, 36, 37, 38]
+    title "zulip/zulipmcp 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 33 --> 40
+    line [34, 36, 37, 38, 39]
 ```
 
-2026-12-01 34 → 2026-12-30 38（+4）
+2026-12-02 34 → 2026-12-31 39（+5）
 
 
 ---

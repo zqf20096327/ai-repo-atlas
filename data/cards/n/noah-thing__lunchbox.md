@@ -1,6 +1,6 @@
 # noah-thing/lunchbox
 
-⭐ 30 · TypeScript · 推送 2026-11-27 · [GitHub](https://github.com/noah-thing/lunchbox) · [官网](https://mylunchbox.dev) · 个人维护
+⭐ 30 · TypeScript · 推送 2026-12-30 · [GitHub](https://github.com/noah-thing/lunchbox) · [官网](https://mylunchbox.dev) · 个人维护
 
 **桌面共享 agent 房间：多厂商 CLI agent 协作同一任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "noah-thing/lunchbox 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-28", "2026-12-30"]
+    title "noah-thing/lunchbox 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 18 --> 31
-    line [19, 20, 21, 22, 25, 26, 27, 28, 30]
+    line [19, 20, 21, 22, 25, 26, 27, 28, 30, 30]
 ```
 
-2026-12-01 19 → 2026-12-30 30（+11）
+2026-12-02 19 → 2026-12-31 30（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # rookiestar28/ComfyUI-OpenClaw
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 562 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/rookiestar28/ComfyUI-OpenClaw) · 个人维护
 
 **ComfyUI 的安全自动化编排层，支持8大消息平台触发**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rookiestar28/ComfyUI-OpenClaw 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-26", "2026-12-31"]
     y-axis "stars" 561 --> 564
-    line [562, 563, 562, 563, 563]
+    line [562, 563, 562, 563, 562]
 ```
 
-2026-11-30 562 → 2026-12-29 563（+1）
+2026-12-01 562 → 2026-12-31 562（+0）
 
 
 ---

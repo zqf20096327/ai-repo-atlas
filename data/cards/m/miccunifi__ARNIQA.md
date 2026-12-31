@@ -1,6 +1,6 @@
 # miccunifi/ARNIQA
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 159 · Python · Apache-2.0 · 推送 2026-06-18 · [GitHub](https://github.com/miccunifi/ARNIQA) · 组织维护
 
 **自监督无参考图像质量评估模型（WACV 2024 论文官方实现）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "miccunifi/ARNIQA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 158 --> 160
     line [159, 159]
 ```
 
-2026-11-30 159 → 2026-12-29 159（+0）
+2026-12-01 159 → 2026-12-31 159（+0）
 
 
 ---

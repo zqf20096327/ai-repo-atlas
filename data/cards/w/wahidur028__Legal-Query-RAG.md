@@ -1,6 +1,6 @@
 # wahidur028/Legal-Query-RAG
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · Python · 推送 2026-09-01 · [GitHub](https://github.com/wahidur028/Legal-Query-RAG) · [官网](https://doi.org/10.1109/ACCESS.2025.3542125) · 组织维护
 
 **法律问答 RAG 研究代码：混合检索加评测引导的迭代精炼**
 
@@ -46,12 +46,12 @@ IEEE Access 2025 论文 Legal Query RAG 的研究代码仓库：对法律 PDF �
 ```mermaid
 xychart-beta
     title "wahidur028/Legal-Query-RAG 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 15（+1）
+2026-12-01 14 → 2026-12-31 15（+1）
 
 
 ---

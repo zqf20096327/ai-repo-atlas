@@ -1,6 +1,6 @@
 # Saint1010-arch/agent-design-system
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 90 · MIT · 推送 2026-04-01 · [GitHub](https://github.com/Saint1010-arch/agent-design-system) · 个人维护 · 中文 README
 
 **AI Agent 角色配置的设计方法论与模板体系（五层架构）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Saint1010-arch/agent-design-system 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 88 --> 91
     line [89, 90, 90]
 ```
 
-2026-11-30 89 → 2026-12-29 90（+1）
+2026-12-01 89 → 2026-12-31 90（+1）
 
 
 ---

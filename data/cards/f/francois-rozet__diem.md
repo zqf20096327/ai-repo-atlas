@@ -1,6 +1,6 @@
 # francois-rozet/diem
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-03-19 · [GitHub](https://github.com/francois-rozet/diem) · [官网](https://arxiv.org/abs/2405.13712) · 个人维护
 
 **论文官方实现：仅从不完整噪声观测训练扩散先验（EM 算法）**
 
@@ -11,7 +11,7 @@ DiEM 论文（Learning Diffusion Priors from Observations by Expectation Maximiz
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ DiEM 论文（Learning Diffusion Priors from Observations by Expectation Maximiz
 ```mermaid
 xychart-beta
     title "francois-rozet/diem 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-30 38 → 2026-12-29 38（+0）
+2026-12-01 38 → 2026-12-31 38（+0）
 
 
 ---

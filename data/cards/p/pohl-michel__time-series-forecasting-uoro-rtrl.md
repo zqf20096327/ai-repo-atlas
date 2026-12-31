@@ -1,6 +1,6 @@
 # pohl-michel/time-series-forecasting-uoro-rtrl
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · MATLAB · BSD-3-Clause · 推送 2026-07-04 · [GitHub](https://github.com/pohl-michel/time-series-forecasting-uoro-rtrl) · [官网](https://doi.org/10.48550/arXiv.2106.01100) · 个人维护
 
 **MATLAB RNN 呼吸运动时间序列预测代码（UORO/RTRL）**
 
@@ -11,7 +11,7 @@ MATLAB 实现的多变量时间序列预测研究代码：用 UORO 或 RTRL 在�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ MATLAB 实现的多变量时间序列预测研究代码：用 UORO 或 RTRL 在�
 ```mermaid
 xychart-beta
     title "pohl-michel/time-series-forecasting-uoro-rtrl 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

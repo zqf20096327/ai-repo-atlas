@@ -1,6 +1,6 @@
 # ramphias/universal-ontology-definition
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/ramphias/universal-ontology-definition) · [官网](https://ramphias.github.io/universal-ontology-definition/) · 个人维护 · 中文 README
 
 **开放的四层企业本体框架：统一建模供知识图谱与 AI Agent 知识库复用**
 
@@ -11,7 +11,7 @@ UOD 是一个开放的四层企业本体框架（L0 平台绑定、L1 核心本�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ UOD 是一个开放的四层企业本体框架（L0 平台绑定、L1 核心本�
 ```mermaid
 xychart-beta
     title "ramphias/universal-ontology-definition 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

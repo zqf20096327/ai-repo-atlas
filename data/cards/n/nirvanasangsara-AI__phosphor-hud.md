@@ -1,6 +1,6 @@
 # nirvanasangsara-AI/phosphor-hud
 
-⭐ 21 · Swift · MIT · 推送 2026-12-09 · [GitHub](https://github.com/nirvanasangsara-AI/phosphor-hud) · 个人维护 · 中文 README
+⭐ 21 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nirvanasangsara-AI/phosphor-hud) · 个人维护 · 中文 README
 
 **macOS 菜单栏 HUD：汇总 AI 编码订阅用量与消耗速率**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nirvanasangsara-AI/phosphor-hud 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-20", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-20", "2026-12-31"]
     y-axis "stars" 17 --> 22
     line [18, 19, 20, 21, 21]
 ```
 
-2026-12-01 18 → 2026-12-30 21（+3）
+2026-12-02 18 → 2026-12-31 21（+3）
 
 
 ---

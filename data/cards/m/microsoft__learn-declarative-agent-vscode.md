@@ -1,6 +1,6 @@
 # microsoft/learn-declarative-agent-vscode
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 34 · MIT · 推送 2026-07-10 · [GitHub](https://github.com/microsoft/learn-declarative-agent-vscode) · 组织维护
 
 **Microsoft 365 Copilot 声明式代理的入门模板项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/learn-declarative-agent-vscode 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-31 34（+0）
 
 
 ---

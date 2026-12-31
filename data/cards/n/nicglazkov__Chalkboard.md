@@ -1,6 +1,6 @@
 # nicglazkov/Chalkboard
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nicglazkov/Chalkboard) · [官网](https://chalkboard.studio/) · 个人维护
 
 **自托管管线：一个主题生成带旁白的 Manim 数学讲解视频**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nicglazkov/Chalkboard 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 23 --> 29
-    line [24, 25, 26, 27, 28, 28]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 23 --> 30
+    line [24, 25, 26, 27, 28, 29]
 ```
 
-2026-11-30 24 → 2026-12-29 28（+4）
+2026-12-01 24 → 2026-12-31 29（+5）
 
 
 ---

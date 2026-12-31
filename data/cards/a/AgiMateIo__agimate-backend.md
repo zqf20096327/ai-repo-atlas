@@ -1,6 +1,6 @@
 # AgiMateIo/agimate-backend
 
-⭐ 14 · Java · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/AgiMateIo/agimate-backend) · [官网](https://agimate.io) · 组织维护 · 中文 README
+⭐ 14 · Java · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/AgiMateIo/agimate-backend) · [官网](https://agimate.io) · 组织维护 · 中文 README
 
 **自托管多 agent 平台后端：凭证不出平台、出站调用逐次校验留痕**
 
@@ -46,12 +46,12 @@ AgiMate 平台的后端服务，按 Gradle 多模块组织：user-api 提供账�
 ```mermaid
 xychart-beta
     title "AgiMateIo/agimate-backend 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-01 14 → 2026-12-30 14（+0）
+2026-12-02 14 → 2026-12-31 14（+0）
 
 
 ---

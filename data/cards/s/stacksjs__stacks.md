@@ -1,6 +1,6 @@
 # stacksjs/stacks
 
-⭐ 641 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/stacksjs/stacks) · [官网](https://stacksjs.com) · 组织维护
+⭐ 641 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/stacksjs/stacks) · [官网](https://stacksjs.com) · 组织维护
 
 **全栈开发框架：一站式开发 Web、桌面、移动应用与云基础设施**
 
@@ -46,12 +46,12 @@ Stacks 是一个约定优于配置的全栈开发框架，通过 Buddy CLI 统�
 ```mermaid
 xychart-beta
     title "stacksjs/stacks 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-20", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-20", "2026-12-27", "2026-12-31"]
     y-axis "stars" 637 --> 642
     line [638, 639, 640, 639, 640, 641, 641]
 ```
 
-2026-12-01 638 → 2026-12-30 641（+3）
+2026-12-02 638 → 2026-12-31 641（+3）
 
 
 ---

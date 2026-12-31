@@ -46,12 +46,12 @@ Dyn2IDA 是面向 IDA Pro 的插件集合，连接 x64dbg 或 Cheat Engine 采�
 ```mermaid
 xychart-beta
     title "SlowlyRIP/Dyn2IDA 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-25 3 → 2026-12-30 3（+0）
+2026-12-25 3 → 2026-12-31 3（+0）
 
 
 ---

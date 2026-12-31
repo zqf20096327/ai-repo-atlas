@@ -1,6 +1,6 @@
 # SteamedBread2333/imprint
 
-⭐ 12 · Go · MIT · 推送 2026-11-12 · [GitHub](https://github.com/SteamedBread2333/imprint) · [官网](https://steamedbread2333.github.io/imprint-online-test) · 个人维护 · 中文 README
+⭐ 12 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/SteamedBread2333/imprint) · [官网](https://steamedbread2333.github.io/imprint-online-test) · 个人维护 · 中文 README
 
 **为 AI 编码代理持久化项目规则的 CLI+MCP 记忆库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SteamedBread2333/imprint 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-12-09", "2026-12-19", "2026-12-30"]
+    title "SteamedBread2333/imprint 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-12-09", "2026-12-19", "2026-12-30", "2026-12-31"]
     y-axis "stars" 8 --> 13
-    line [9, 10, 11, 12]
+    line [9, 10, 11, 12, 12]
 ```
 
-2026-10-27 9 → 2026-12-30 12（+3）
+2026-10-28 9 → 2026-12-31 12（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # bharatrameshwar/commonplace
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/bharatrameshwar/commonplace) · 个人维护
 
 **macOS 本地活动追踪器：AI 分类活动并生成每日 commonplace book**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bharatrameshwar/commonplace 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

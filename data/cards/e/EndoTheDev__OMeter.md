@@ -1,6 +1,6 @@
 # EndoTheDev/OMeter
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/EndoTheDev/OMeter) · 个人维护
 
 **Ollama 模型性能基准测试 CLI：跨本地与云端测 TTFT/TPS**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EndoTheDev/OMeter 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 25 --> 29
-    line [28, 27, 26, 26]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 24 --> 29
+    line [28, 27, 26, 25]
 ```
 
-2026-11-30 28 → 2026-12-29 26（-2）
+2026-12-01 28 → 2026-12-31 25（-3）
 
 
 ---

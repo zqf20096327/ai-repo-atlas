@@ -40,6 +40,18 @@
 > L3: Code, tasks and results for the
 > L6: This is a benchmark of 25 models, among them 13 open-weight and 12 API, on a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hhilbig/polsci-open-bench 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-30 17 → 2026-12-31 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9be42bb2d954` · [字段定义](../../DATASET.md)*

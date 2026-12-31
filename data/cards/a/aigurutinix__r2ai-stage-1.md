@@ -1,6 +1,6 @@
 # aigurutinix/r2ai-stage-1
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 41 · HTML · 推送 2026-07-14 · [GitHub](https://github.com/aigurutinix/r2ai-stage-1) · [官网](https://r2ai.aiguru.com.vn/) · 组织维护
 
 **越南法律 AI 助手竞赛（R2AI Stage 1）赛题与获奖代码合集**
 
@@ -45,12 +45,12 @@ AI Guru 主办的 Road to AI Stage 1 竞赛仓库：任务是构建越南语法�
 ```mermaid
 xychart-beta
     title "aigurutinix/r2ai-stage-1 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-31"]
     y-axis "stars" 40 --> 43
     line [42, 41, 41]
 ```
 
-2026-11-30 42 → 2026-12-29 41（-1）
+2026-12-01 42 → 2026-12-31 41（-1）
 
 
 ---

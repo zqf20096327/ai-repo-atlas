@@ -1,6 +1,6 @@
 # AgriciDaniel/claude-email
 
-⭐ 152 · Python · MIT · 推送 2026-05-23 · [GitHub](https://github.com/AgriciDaniel/claude-email) · [官网](https://www.skool.com/ai-marketing-hub-pro/) · 个人维护
+⭐ 153 · Python · MIT · 推送 2026-05-23 · [GitHub](https://github.com/AgriciDaniel/claude-email) · [官网](https://www.skool.com/ai-marketing-hub-pro/) · 个人维护
 
 **面向 Claude Code 的邮件管理与营销技能包（6 子技能/4 agent）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AgriciDaniel/claude-email 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-19", "2026-12-30"]
-    y-axis "stars" 147 --> 153
-    line [148, 149, 151, 152, 152]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-19", "2026-12-31"]
+    y-axis "stars" 147 --> 154
+    line [148, 149, 151, 152, 153]
 ```
 
-2026-12-01 148 → 2026-12-30 152（+4）
+2026-12-02 148 → 2026-12-31 153（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # AirtonLira/boostprompt
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/AirtonLira/boostprompt) · [官网](https://airtonlira.github.io/boostprompt) · 个人维护
 
 **通过 LLM 自适应访谈把需求整理为实现用 Markdown 提示词**
 
@@ -11,7 +11,7 @@ BoostPrompt 以 LLM 驱动的结构化需求发现为核心：通过 30-50 个�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ BoostPrompt 以 LLM 驱动的结构化需求发现为核心：通过 30-50 个�
 ```mermaid
 xychart-beta
     title "AirtonLira/boostprompt 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

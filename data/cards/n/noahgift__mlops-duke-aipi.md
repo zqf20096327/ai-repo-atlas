@@ -1,6 +1,6 @@
 # noahgift/mlops-duke-aipi
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 34 · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/mlops-duke-aipi) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=mlops-duke-aipi) · 个人维护
 
 **杜克大学 MLOps 课程教学大纲（AIPI 561）**
 
@@ -11,7 +11,7 @@ Duke 工程硕士 AIPI 561《Operationalizing AI (MLOps)》课程的大纲仓库
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Duke 工程硕士 AIPI 561《Operationalizing AI (MLOps)》课程的大纲仓库
 ```mermaid
 xychart-beta
     title "noahgift/mlops-duke-aipi 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-11-30 33 → 2026-12-29 34（+1）
+2026-12-01 33 → 2026-12-31 34（+1）
 
 
 ---

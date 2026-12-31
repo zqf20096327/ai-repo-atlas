@@ -1,6 +1,6 @@
 # sclMAX/MaxFCAgent
 
-⭐ 4 · Python · LGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/sclMAX/MaxFCAgent) · 个人维护 · 中文 README
+⭐ 4 · Python · LGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/sclMAX/MaxFCAgent) · 个人维护 · 中文 README
 
 **FreeCAD 内的 AI Agent 插件：对话生成可编辑参数化模型**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sclMAX/MaxFCAgent 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    title "sclMAX/MaxFCAgent 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-28 3 → 2026-12-30 4（+1）
+2026-12-28 3 → 2026-12-31 4（+1）
 
 
 ---

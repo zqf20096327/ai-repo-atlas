@@ -1,6 +1,6 @@
 # code-forge-temple/scribe-pal
 
-⭐ 22 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/code-forge-temple/scribe-pal) · 个人维护
+⭐ 22 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/code-forge-temple/scribe-pal) · 个人维护
 
 **面向浏览器的本地 Ollama AI 聊天侧边栏扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "code-forge-temple/scribe-pal 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-01 22 → 2026-12-30 22（+0）
+2026-12-02 22 → 2026-12-31 22（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Changroro/llmux
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Changroro/llmux) · [官网](https://changroro.github.io/llmux/) · 个人维护
 
 **统一终端管理 vLLM 与 llama.cpp 推理服务器的 TUI+CLI 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Changroro/llmux 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

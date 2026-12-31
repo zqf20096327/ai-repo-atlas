@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "openwt-vn/owlet-lens 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 32 --> 42
-    line [33, 41, 41]
+    title "openwt-vn/owlet-lens 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
 ```
 
-2026-12-01 33 → 2026-12-30 41（+8）
+2026-12-02 41 → 2026-12-31 41（+0）
 
 
 ---

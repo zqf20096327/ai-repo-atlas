@@ -1,6 +1,6 @@
 # chukwudir63/huggingface-trl
 
-⭐ 501 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/chukwudir63/huggingface-trl) · [官网](https://chukwudir63.github.io/huggingface-trl/) · 个人维护
+⭐ 567 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/chukwudir63/huggingface-trl) · [官网](https://chukwudir63.github.io/huggingface-trl/) · 个人维护
 
 **面向 ML 工程师的 Huggingface TRL Windows 参考页**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chukwudir63/huggingface-trl 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 546
-    line [45, 175, 270, 375, 436, 501]
+    title "chukwudir63/huggingface-trl 星数(近 7 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 619
+    line [45, 175, 270, 375, 436, 501, 567]
 ```
 
-2026-12-24 45 → 2026-12-30 501（+456）
+2026-12-24 45 → 2026-12-31 567（+522）
 
 
 ---

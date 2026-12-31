@@ -1,6 +1,6 @@
 # omgits0mar/ai-engineer-jobs
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 78 · HTML · MIT · 推送 2026-07-06 · [GitHub](https://github.com/omgits0mar/ai-engineer-jobs) · [官网](https://omgits0mar.github.io/ai-engineer-jobs/) · 个人维护
 
 **社区维护的 AI/ML/数据岗位公司目录（213 家，直链招聘页）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "omgits0mar/ai-engineer-jobs 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 77 --> 80
     line [79, 78, 78]
 ```
 
-2026-11-30 79 → 2026-12-29 78（-1）
+2026-12-01 79 → 2026-12-31 78（-1）
 
 
 ---

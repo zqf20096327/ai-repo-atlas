@@ -1,6 +1,6 @@
 # Masoudjafaripour/nanochat-VLM
 
-⭐ 29 · Rust · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Masoudjafaripour/nanochat-VLM) · [官网](https://masoudjafaripour.github.io/projects/nanochat-vlm/) · 个人维护
+⭐ 29 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Masoudjafaripour/nanochat-VLM) · [官网](https://masoudjafaripour.github.io/projects/nanochat-vlm/) · 个人维护
 
 **面向学习者的低成本端到端视觉语言模型训练实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Masoudjafaripour/nanochat-VLM 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-12-01 29 → 2026-12-30 29（+0）
+2026-12-02 29 → 2026-12-31 29（+0）
 
 
 ---

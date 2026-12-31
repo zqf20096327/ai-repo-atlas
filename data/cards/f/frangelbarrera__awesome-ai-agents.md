@@ -1,6 +1,6 @@
 # frangelbarrera/awesome-ai-agents
 
-⭐ 23 · CC0-1.0 · 推送 2026-12-07 · [GitHub](https://github.com/frangelbarrera/awesome-ai-agents) · 个人维护
+⭐ 23 · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/frangelbarrera/awesome-ai-agents) · 个人维护
 
 **AI agent 框架与工具的策展索引：22 类分类清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "frangelbarrera/awesome-ai-agents 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-31"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-12-01 22 → 2026-12-30 23（+1）
+2026-12-02 22 → 2026-12-31 23（+1）
 
 
 ---

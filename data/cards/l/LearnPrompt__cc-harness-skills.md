@@ -1,6 +1,6 @@
 # LearnPrompt/cc-harness-skills
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 239 · Python · MIT · 推送 2026-07-10 · [GitHub](https://github.com/LearnPrompt/cc-harness-skills) · 组织维护 · 中文 README
 
 **面向编码 Agent 的六件套便携技能包：记忆/压缩/验证/路由**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LearnPrompt/cc-harness-skills 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 239 --> 241
-    line [240, 240]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 238 --> 241
+    line [240, 239]
 ```
 
-2026-11-30 240 → 2026-12-29 240（+0）
+2026-12-01 240 → 2026-12-31 239（-1）
 
 
 ---

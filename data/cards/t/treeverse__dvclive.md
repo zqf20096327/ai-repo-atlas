@@ -1,6 +1,6 @@
 # treeverse/dvclive
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 195 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/treeverse/dvclive) · [官网](https://dvc.org/doc/dvclive) · 组织维护
 
 **Python 库：以文件格式记录并跟踪 ML 指标、参数与模型**
 
@@ -11,7 +11,7 @@ DVCLive 是一个 Python 的 ML 实验记录库，将训练指标、参数、模
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ DVCLive 是一个 Python 的 ML 实验记录库，将训练指标、参数、模
 ```mermaid
 xychart-beta
     title "treeverse/dvclive 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 194 --> 196
     line [195, 195]
 ```
 
-2026-11-30 195 → 2026-12-29 195（+0）
+2026-12-01 195 → 2026-12-31 195（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # hoangsonww/Post-Analyzer-Webserver
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Go · MIT · 推送 2026-09-27 · [GitHub](https://github.com/hoangsonww/Post-Analyzer-Webserver) · [官网](https://hoangsonww.github.io/Post-Analyzer-Webserver/) · 个人维护
 
 **Go 微服务后端：存储并分析帖子的 CRUD 与情感分类**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hoangsonww/Post-Analyzer-Webserver 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

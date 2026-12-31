@@ -1,6 +1,6 @@
 # microsoft/copilot-intellij-feedback
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 144 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/copilot-intellij-feedback) · 组织维护
 
 **GitHub Copilot JetBrains 插件的官方反馈 issue 仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/copilot-intellij-feedback 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 139 --> 143
-    line [140, 141, 142, 142]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 139 --> 145
+    line [140, 141, 142, 144]
 ```
 
-2026-11-30 140 → 2026-12-29 142（+2）
+2026-12-01 140 → 2026-12-31 144（+4）
 
 
 ---

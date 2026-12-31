@@ -1,6 +1,6 @@
 # genn-team/ml_genn
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 46 · Python · LGPL-2.1 · 推送 2026-12-15 · [GitHub](https://github.com/genn-team/ml_genn) · [官网](https://ml-genn.readthedocs.io) · 组织维护
 
 **基于 GeNN 的脉冲神经网络深度学习库，支持 ANN 转换与训练**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-2.1 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "genn-team/ml_genn 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 44 --> 47
     line [45, 46, 46]
 ```
 
-2026-11-30 45 → 2026-12-29 46（+1）
+2026-12-01 45 → 2026-12-31 46（+1）
 
 
 ---

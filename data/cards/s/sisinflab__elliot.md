@@ -1,6 +1,6 @@
 # sisinflab/elliot
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 300 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/sisinflab/elliot) · 组织维护
 
 **面向科研的推荐系统实验评测框架：从数据到统计报告全流程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sisinflab/elliot 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-31"]
     y-axis "stars" 297 --> 301
     line [298, 300, 300]
 ```
 
-2026-11-30 298 → 2026-12-29 300（+2）
+2026-12-01 298 → 2026-12-31 300（+2）
 
 
 ---

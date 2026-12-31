@@ -1,6 +1,6 @@
 # trailofbits/awesome-ml-security
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 171 · CC-BY-4.0 · 推送 2026-02-06 · [GitHub](https://github.com/trailofbits/awesome-ml-security) · 组织维护
 
 **机器学习安全参考资源策展清单：文献/工具/标准/事件汇总**
 
@@ -11,7 +11,7 @@ Trail of Bits 维护的机器学习安全主题聚合清单，按 CIA（机密�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Trail of Bits 维护的机器学习安全主题聚合清单，按 CIA（机密�
 ```mermaid
 xychart-beta
     title "trailofbits/awesome-ml-security 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 170 --> 172
     line [171, 171]
 ```
 
-2026-11-30 171 → 2026-12-29 171（+0）
+2026-12-01 171 → 2026-12-31 171（+0）
 
 
 ---

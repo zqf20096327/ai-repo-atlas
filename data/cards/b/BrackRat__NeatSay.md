@@ -1,6 +1,6 @@
 # BrackRat/NeatSay
 
-⭐ 28 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/BrackRat/NeatSay) · [官网](https://neatsay.app) · 个人维护 · 中文 README
+⭐ 33 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/BrackRat/NeatSay) · [官网](https://neatsay.app) · 个人维护 · 中文 README
 
 **给 Windows/macOS 用户的语音输入与本地 Agent 任务分发工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "BrackRat/NeatSay 星数(近 9 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 6 --> 30
-    line [8, 16, 17, 20, 21, 22, 24, 25, 28]
+    title "BrackRat/NeatSay 星数(近 10 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 6 --> 35
+    line [8, 16, 17, 20, 21, 22, 24, 25, 28, 33]
 ```
 
-2026-12-14 8 → 2026-12-30 28（+20）
+2026-12-14 8 → 2026-12-31 33（+25）
 
 
 ---

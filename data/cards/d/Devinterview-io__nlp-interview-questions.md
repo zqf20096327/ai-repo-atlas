@@ -1,6 +1,6 @@
 # Devinterview-io/nlp-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 116 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/nlp-interview-questions) · 组织维护
 
 **面向求职者的 50 道 NLP 面试题与答案知识库**
 
@@ -44,12 +44,12 @@ Devinterview.io 维护的 NLP 面试准备资料库，收录 2026 年 50 道核�
 ```mermaid
 xychart-beta
     title "Devinterview-io/nlp-interview-questions 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-31"]
     y-axis "stars" 114 --> 117
     line [115, 116, 116]
 ```
 
-2026-11-30 115 → 2026-12-29 116（+1）
+2026-12-01 115 → 2026-12-31 116（+1）
 
 
 ---

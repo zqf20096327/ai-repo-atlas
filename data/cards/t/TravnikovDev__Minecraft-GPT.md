@@ -1,6 +1,6 @@
 # TravnikovDev/Minecraft-GPT
 
-⭐ 15 · TypeScript · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/TravnikovDev/Minecraft-GPT) · [官网](https://minecraft-gpt.com) · 个人维护
+⭐ 15 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/TravnikovDev/Minecraft-GPT) · [官网](https://minecraft-gpt.com) · 个人维护
 
 **Minecraft Java 版的自主 AI 伴侣：自己玩 Minecraft 并听主人指令**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TravnikovDev/Minecraft-GPT 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-19", "2026-12-30"]
+    title "TravnikovDev/Minecraft-GPT 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-19", "2026-12-30", "2026-12-31"]
     y-axis "stars" 11 --> 16
-    line [12, 14, 13, 15]
+    line [12, 14, 13, 15, 15]
 ```
 
-2026-12-10 12 → 2026-12-30 15（+3）
+2026-12-10 12 → 2026-12-31 15（+3）
 
 
 ---

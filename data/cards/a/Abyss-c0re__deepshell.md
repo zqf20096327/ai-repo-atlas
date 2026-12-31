@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Abyss-c0re/deepshell 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 37 --> 40
-    line [38, 39, 39]
+    title "Abyss-c0re/deepshell 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 38 --> 40
+    line [39, 39]
 ```
 
-2026-12-01 38 → 2026-12-30 39（+1）
+2026-12-02 39 → 2026-12-31 39（+0）
 
 
 ---

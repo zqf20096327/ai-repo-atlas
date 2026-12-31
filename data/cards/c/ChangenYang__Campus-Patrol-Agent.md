@@ -41,6 +41,18 @@
 > L26: |**双核解耦编排**|**Gemini 原生 Function Calling** 编排 7 个标准工具 + 后端 **R01–R07 确定性规则/FSM** 硬拦截|大模型专注理解与编排；质量门控、几何越界、电量锁与授权关单 
 > L27: |**三级 Token 漏斗**|端/边侧 **ACSR RGB-D / RGB-T 多模态感知** + R01–R03 规则过滤 >99% 正常与重复帧|仅在真实夜间异常触发时向 LLM 发送结构化 JSON 摘要（不喂逐帧视频
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ChangenYang/Campus-Patrol-Agent 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1d60ebe50e21` · [字段定义](../../DATASET.md)*

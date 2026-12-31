@@ -1,6 +1,6 @@
 # Icecubesaad/OpenLLM-Studio
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 71 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Icecubesaad/OpenLLM-Studio) · [官网](https://openllm-studio.vercel.app/) · 个人维护
 
 **给合规场景用户的本地模型桌面端：链式签名的调用凭证与验证**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Icecubesaad/OpenLLM-Studio 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 62 --> 72
     line [63, 71, 71]
 ```
 
-2026-11-30 63 → 2026-12-29 71（+8）
+2026-12-01 63 → 2026-12-31 71（+8）
 
 
 ---

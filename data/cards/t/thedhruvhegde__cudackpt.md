@@ -1,6 +1,6 @@
 # thedhruvhegde/cudackpt
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Go · NOASSERTION · 推送 2026-07-09 · [GitHub](https://github.com/thedhruvhegde/cudackpt) · [官网](https://github.com/DDVHegde100/cudackpt#readme) · 个人维护
 
 **Linux 上单 GPU CUDA 进程的检查点与恢复工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thedhruvhegde/cudackpt 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

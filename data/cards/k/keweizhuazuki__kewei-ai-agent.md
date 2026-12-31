@@ -1,6 +1,6 @@
 # keweizhuazuki/kewei-ai-agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 23 · Java · 推送 2026-10-10 · [GitHub](https://github.com/keweizhuazuki/kewei-ai-agent) · 个人维护 · 中文 README
 
 **Spring Boot + Spring AI + Vue 的 AI Agent 实践项目：聊天/RAG/工具/记忆**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "keweizhuazuki/kewei-ai-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 23（+1）
 
 
 ---

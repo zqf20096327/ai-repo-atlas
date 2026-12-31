@@ -1,6 +1,6 @@
 # albrateanu/ModalFormer
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 30 · Python · MIT · 推送 2026-04-14 · [GitHub](https://github.com/albrateanu/ModalFormer) · [官网](https://arxiv.org/abs/2507.20388) · 组织维护
 
 **多模态 Transformer 低光照图像增强模型，论文官方代码与预训练权重**
 
@@ -11,7 +11,7 @@ ModalFormer 是低光照图像增强（LLIE）的多模态 Transformer 框架官
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ModalFormer 是低光照图像增强（LLIE）的多模态 Transformer 框架官
 ```mermaid
 xychart-beta
     title "albrateanu/ModalFormer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

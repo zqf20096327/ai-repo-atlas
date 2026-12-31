@@ -1,6 +1,6 @@
 # lucidrains/perceiver-pytorch
 
-⭐ 1,226 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/lucidrains/perceiver-pytorch) · 个人维护
+⭐ 1,225 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/lucidrains/perceiver-pytorch) · 个人维护
 
 **Perceiver 迭代注意力架构的 PyTorch 实现库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/perceiver-pytorch 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-31"]
     y-axis "stars" 1222 --> 1227
-    line [1223, 1224, 1225, 1226, 1226]
+    line [1223, 1224, 1225, 1226, 1225]
 ```
 
-2026-12-01 1,223 → 2026-12-30 1,226（+3）
+2026-12-02 1,223 → 2026-12-31 1,225（+2）
 
 
 ---

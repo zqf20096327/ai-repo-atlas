@@ -1,6 +1,6 @@
 # seqi781/kaipai-app
 
-⭐ 3 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/seqi781/kaipai-app) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/seqi781/kaipai-app) · 个人维护 · 中文 README
 
 **本地运行的 AI 剪辑智能体：一句话自动剪出成片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "seqi781/kaipai-app 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-30"]
+    x-axis ["2026-12-23", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-30 3（+0）
+2026-12-23 3 → 2026-12-31 3（+0）
 
 
 ---

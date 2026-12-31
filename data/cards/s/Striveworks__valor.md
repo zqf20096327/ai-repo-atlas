@@ -1,6 +1,6 @@
 # Striveworks/valor
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 40 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/Striveworks/valor) · [官网](https://striveworks.github.io/valor/) · 组织维护
 
 **轻量 numpy 机器学习模型评测库，覆盖分类/检测/分割**
 
@@ -11,7 +11,7 @@ valor-lite 是基于 numpy 的轻量评测库，为数据科学家和工程师�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ valor-lite 是基于 numpy 的轻量评测库，为数据科学家和工程师�
 ```mermaid
 xychart-beta
     title "Striveworks/valor 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

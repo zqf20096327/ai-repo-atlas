@@ -1,6 +1,6 @@
 # tum-pbs/sparse-reconstruction
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · Jupyter Notebook · 推送 2026-01-20 · [GitHub](https://github.com/tum-pbs/sparse-reconstruction) · 组织维护
 
 **用引导扩散模型从稀疏数据重建流场的论文参考实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tum-pbs/sparse-reconstruction 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-30 21 → 2026-12-29 22（+1）
+2026-12-01 21 → 2026-12-31 22（+1）
 
 
 ---

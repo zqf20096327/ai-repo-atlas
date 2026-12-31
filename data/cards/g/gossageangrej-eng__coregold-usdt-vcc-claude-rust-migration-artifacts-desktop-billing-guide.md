@@ -1,6 +1,6 @@
 # gossageangrej-eng/coregold-usdt-vcc-claude-rust-migration-artifacts-desktop-billing-guide
 
-⭐ 106 · 推送 2026-11-27 · [GitHub](https://github.com/gossageangrej-eng/coregold-usdt-vcc-claude-rust-migration-artifacts-desktop-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 107 · 推送 2026-11-27 · [GitHub](https://github.com/gossageangrej-eng/coregold-usdt-vcc-claude-rust-migration-artifacts-desktop-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 AI 开发者的 CoreGold 虚拟卡开卡与订阅账单管理教程**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "gossageangrej-eng/coregold-usdt-vcc-claude-rust-migration-artifacts-desktop-billing-guide 星数(近 16 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 10 --> 114
-    line [18, 35, 64, 77, 86, 96, 97, 100, 98, 94, 93, 94, 98, 103, 102, 106]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 28 --> 114
+    line [35, 64, 77, 86, 96, 97, 100, 98, 94, 93, 94, 98, 103, 102, 106, 107]
 ```
 
-2026-12-01 18 → 2026-12-30 106（+88）
+2026-12-02 35 → 2026-12-31 107（+72）
 
 
 ---

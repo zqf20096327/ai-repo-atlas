@@ -1,6 +1,6 @@
 # jaeyk/comp_thinking_social_science
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 73 · TeX · CC0-1.0 · 推送 2026-02-01 · [GitHub](https://github.com/jaeyk/comp_thinking_social_science) · [官网](https://jaeyk.github.io/comp_thinking_social_science/) · 个人维护
 
 **面向社会科学家的计算思维开源教材项目**
 
@@ -11,7 +11,7 @@ Jekyll 静态站点形式的在线书籍仓库，帮助社会科学家建立计�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Jekyll 静态站点形式的在线书籍仓库，帮助社会科学家建立计�
 ```mermaid
 xychart-beta
     title "jaeyk/comp_thinking_social_science 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 71 --> 74
     line [72, 73, 73]
 ```
 
-2026-11-30 72 → 2026-12-29 73（+1）
+2026-12-01 72 → 2026-12-31 73（+1）
 
 
 ---

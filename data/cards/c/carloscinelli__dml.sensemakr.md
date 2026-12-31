@@ -1,6 +1,6 @@
 # carloscinelli/dml.sensemakr
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · R · 推送 2026-10-23 · [GitHub](https://github.com/carloscinelli/dml.sensemakr) · [官网](http://carloscinelli.com/dml.sensemakr/) · 个人维护
 
 **R 包：因果机器学习估计的敏感性分析工具套件**
 
@@ -45,12 +45,12 @@ R 语言包 dml.sensemakr，实现 Chernozhukov、Cinelli 等人（2026，Review
 ```mermaid
 xychart-beta
     title "carloscinelli/dml.sensemakr 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

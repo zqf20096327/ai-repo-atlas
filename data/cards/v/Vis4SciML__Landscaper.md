@@ -1,6 +1,6 @@
 # Vis4SciML/Landscaper
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 47 · Python · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/Vis4SciML/Landscaper) · [官网](https://vis4sciml.github.io/Landscaper/) · 组织维护
 
 **深度学习模型损失景观的构建、量化与可视化 Python 框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Vis4SciML/Landscaper 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-30 47 → 2026-12-29 47（+0）
+2026-12-01 47 → 2026-12-31 47（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # zeiss-microscopy/OAD
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 175 · HTML · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/zeiss-microscopy/OAD) · 组织维护
 
 **蔡司 ZEN Blue 显微成像自动化脚本与工具集合**
 
@@ -11,7 +11,7 @@ Carl Zeiss Microscopy 维护的开源工具集，用于在 ZEN Blue 显微成像
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Carl Zeiss Microscopy 维护的开源工具集，用于在 ZEN Blue 显微成像
 ```mermaid
 xychart-beta
     title "zeiss-microscopy/OAD 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 174 --> 176
     line [175, 175]
 ```
 
-2026-11-30 175 → 2026-12-29 175（+0）
+2026-12-01 175 → 2026-12-31 175（+0）
 
 
 ---

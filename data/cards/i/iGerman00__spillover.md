@@ -1,6 +1,6 @@
 # iGerman00/spillover
 
-⭐ 23 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/iGerman00/spillover) · [官网](https://spillover.igerman.cc) · 个人维护
+⭐ 70 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/iGerman00/spillover) · [官网](https://spillover.igerman.cc) · 个人维护
 
 **本地歌曲分离为人声/鼓/贝斯/其余四轨的 Rust 桌面应用**
 
@@ -39,6 +39,18 @@
 
 > L2:  Splits songs into vocals, drums, bass and the rest.
 > L11: Drop a song and get four WAV files to drag into your DAW. Everything runs on your computer. The networks are Stem F
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iGerman00/spillover 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 19 --> 74
+    line [23, 70]
+```
+
+2026-12-30 23 → 2026-12-31 70（+47）
 
 
 ---

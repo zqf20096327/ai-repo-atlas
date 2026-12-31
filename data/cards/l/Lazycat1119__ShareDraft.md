@@ -1,6 +1,6 @@
 # Lazycat1119/ShareDraft
 
-⭐ 9 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Lazycat1119/ShareDraft) · [官网](https://lazycat1119.github.io/posts/sharedraft/) · 个人维护 · 中文 README
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Lazycat1119/ShareDraft) · [官网](https://lazycat1119.github.io/posts/sharedraft/) · 个人维护 · 中文 README
 
 **复用同一草稿模型适配多目标 LLM 的推测解码训练框架**
 
@@ -40,6 +40,18 @@ ShareDraft 提供跨目标 LLM 复用预训练推测解码草稿器的训练工�
 > L28: **ShareDraft** lets you reuse a single pretrained speculative drafter across new target LLMs—without retraining fro
 > L69: ShareDraft builds on **SGLang** (`>=0.5.14`) and **SpecForge** (`v0.2.x`, with `specforge/modeling/draft/dflash.py`
 > L217: Load any exported ShareDraft checkpoint directly with SGLang—no custom serving wrapper required:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lazycat1119/ShareDraft 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 8 --> 16
+    line [9, 15]
+```
+
+2026-12-30 9 → 2026-12-31 15（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # Catherineparker9921/huggingface-autotrain
 
-⭐ 506 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Catherineparker9921/huggingface-autotrain) · [官网](https://catherineparker9921.github.io/huggingface-autotrain/) · 个人维护
+⭐ 572 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Catherineparker9921/huggingface-autotrain) · [官网](https://catherineparker9921.github.io/huggingface-autotrain/) · 个人维护
 
 **Windows 桌面端无代码模型微调 CLI，供 ML 实践者上传数据集并训练推送模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Catherineparker9921/huggingface-autotrain 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 552
-    line [41, 180, 264, 376, 433, 506]
+    title "Catherineparker9921/huggingface-autotrain 星数(近 7 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 625
+    line [41, 180, 264, 376, 433, 506, 572]
 ```
 
-2026-12-24 41 → 2026-12-30 506（+465）
+2026-12-24 41 → 2026-12-31 572（+531）
 
 
 ---

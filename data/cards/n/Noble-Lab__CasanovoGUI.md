@@ -1,6 +1,6 @@
 # Noble-Lab/CasanovoGUI
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Java · GPL-3.0 · 推送 2026-10-20 · [GitHub](https://github.com/Noble-Lab/CasanovoGUI) · 组织维护
 
 **为质谱从头测序工具 Casanovo 提供跨平台图形界面**
 
@@ -11,7 +11,7 @@ CasanovoGUI 是 Casanovo 的桌面图形界面，封装其命令行子命令—�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ CasanovoGUI 是 Casanovo 的桌面图形界面，封装其命令行子命令—�
 ```mermaid
 xychart-beta
     title "Noble-Lab/CasanovoGUI 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

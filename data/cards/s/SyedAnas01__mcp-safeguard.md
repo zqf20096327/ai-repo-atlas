@@ -1,6 +1,6 @@
 # SyedAnas01/mcp-safeguard
 
-⭐ 11 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SyedAnas01/mcp-safeguard) · [官网](https://syedanas01.github.io/mcp-safeguard) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/SyedAnas01/mcp-safeguard) · [官网](https://syedanas01.github.io/mcp-safeguard) · 组织维护
 
 **MCP 服务器安全扫描器：检测注入与凭据泄露**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SyedAnas01/mcp-safeguard 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-01 11 → 2026-12-30 11（+0）
+2026-12-02 11 → 2026-12-31 11（+0）
 
 
 ---

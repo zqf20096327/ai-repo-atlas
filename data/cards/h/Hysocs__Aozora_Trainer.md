@@ -1,6 +1,6 @@
 # Hysocs/Aozora_Trainer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/Hysocs/Aozora_Trainer) · 个人维护
 
 **面向 12GB 显卡消费级 GPU 的 SDXL/Anima 微调训练 GUI 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hysocs/Aozora_Trainer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-31 35（+0）
 
 
 ---

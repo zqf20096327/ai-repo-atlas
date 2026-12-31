@@ -1,6 +1,6 @@
 # thinkingmachines/unicef-ai4d-poverty-mapping
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 25 · Jupyter Notebook · MIT · 推送 2026-02-24 · [GitHub](https://github.com/thinkingmachines/unicef-ai4d-poverty-mapping) · [官网](https://thinkingmachines.github.io/unicef-ai4d-poverty-mapping) · 组织维护
 
 **东南亚九国相对财富（贫困）预测的开源数据集与机器学习模型**
 
@@ -11,7 +11,7 @@ Thinking Machines 与 UNICEF AI4D 合作的贫困制图项目：开放数据集�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Thinking Machines 与 UNICEF AI4D 合作的贫困制图项目：开放数据集�
 ```mermaid
 xychart-beta
     title "thinkingmachines/unicef-ai4d-poverty-mapping 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-31 25（+0）
 
 
 ---

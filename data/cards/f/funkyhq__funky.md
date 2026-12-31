@@ -1,6 +1,6 @@
 # funkyhq/funky
 
-⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/funkyhq/funky) · [官网](https://funky.dev) · 组织维护
+⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/funkyhq/funky) · [官网](https://funky.dev) · 组织维护
 
 **给 AI agent 的大规模并行批处理运行引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "funkyhq/funky 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 27 --> 30
+    line [29, 28]
 ```
 
-2026-12-01 29 → 2026-12-30 29（+0）
+2026-12-02 29 → 2026-12-31 28（-1）
 
 
 ---

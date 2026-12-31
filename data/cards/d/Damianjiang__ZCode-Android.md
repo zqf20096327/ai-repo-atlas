@@ -1,6 +1,6 @@
 # Damianjiang/ZCode-Android
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · Kotlin · 推送 2026-10-03 · [GitHub](https://github.com/Damianjiang/ZCode-Android) · [官网](https://damianjiang.github.io/ZCode-Android/) · 个人维护 · 中文 README
 
 **非官方 Android 客户端：手机远程查看和操控桌面 ZCode 会话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Damianjiang/ZCode-Android 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-31 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # bearlike/Assistant
 
-⭐ 45 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/bearlike/Assistant) · [官网](https://docs.mewbo.com/) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/bearlike/Assistant) · [官网](https://docs.mewbo.com/) · 个人维护
 
 **开源 agent 工作栈：长任务自动化、代码库 wiki 问答与跨工具搜索**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bearlike/Assistant 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    title "bearlike/Assistant 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-30", "2026-12-31"]
     y-axis "stars" 42 --> 46
-    line [43, 44, 45]
+    line [43, 44, 45, 45]
 ```
 
-2026-12-01 43 → 2026-12-30 45（+2）
+2026-12-02 43 → 2026-12-31 45（+2）
 
 
 ---

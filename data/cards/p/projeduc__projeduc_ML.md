@@ -1,6 +1,6 @@
 # projeduc/projeduc_ML
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 34 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-10-11 · [GitHub](https://github.com/projeduc/projeduc_ML) · 组织维护
 
 **面向阿尔及利亚 ESI 学生的机器学习课程讲义与实验材料**
 
@@ -11,7 +11,7 @@ ESI（阿尔及尔高等信息学院）的机器学习配套课程仓库，由 A
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ ESI（阿尔及尔高等信息学院）的机器学习配套课程仓库，由 A
 ```mermaid
 xychart-beta
     title "projeduc/projeduc_ML 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-31 34（+0）
 
 
 ---

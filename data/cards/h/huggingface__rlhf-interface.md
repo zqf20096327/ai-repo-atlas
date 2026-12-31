@@ -1,6 +1,6 @@
 # huggingface/rlhf-interface
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 36 · Python · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/rlhf-interface) · 组织维护
 
 **面向 Amazon Mechanical Turk 的 RLHF 数据收集界面**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/rlhf-interface 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-30 36 → 2026-12-29 36（+0）
+2026-12-01 36 → 2026-12-31 36（+0）
 
 
 ---

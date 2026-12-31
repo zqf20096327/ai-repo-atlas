@@ -1,6 +1,6 @@
 # COM6012/ScalableML
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 100 · HTML · 推送 2026-05-12 · [GitHub](https://github.com/COM6012/ScalableML) · 组织维护
 
 **谢菲尔德大学可扩展机器学习课程资料（Spark/HPC）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "COM6012/ScalableML 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 99 --> 101
     line [100, 100]
 ```
 
-2026-11-30 100 → 2026-12-29 100（+0）
+2026-12-01 100 → 2026-12-31 100（+0）
 
 
 ---

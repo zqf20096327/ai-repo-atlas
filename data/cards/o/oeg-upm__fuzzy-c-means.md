@@ -1,6 +1,6 @@
 # oeg-upm/fuzzy-c-means
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 44 · Python · Apache-2.0 · 推送 2026-01-06 · [GitHub](https://github.com/oeg-upm/fuzzy-c-means) · 组织维护
 
 **模糊 c-means 聚类的 Python 实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "oeg-upm/fuzzy-c-means 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 43 --> 46
     line [45, 44, 44]
 ```
 
-2026-11-30 45 → 2026-12-29 44（-1）
+2026-12-01 45 → 2026-12-31 44（-1）
 
 
 ---

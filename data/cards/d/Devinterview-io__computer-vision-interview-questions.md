@@ -1,6 +1,6 @@
 # Devinterview-io/computer-vision-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 131 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/computer-vision-interview-questions) · 组织维护
 
 **面向求职者的 54 道计算机视觉面试问答集（2026）**
 
@@ -46,12 +46,12 @@ Devinterview.io 维护的计算机视觉面试题合集，收录 54 道基础问
 ```mermaid
 xychart-beta
     title "Devinterview-io/computer-vision-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 130 --> 132
     line [131, 131]
 ```
 
-2026-11-30 131 → 2026-12-29 131（+0）
+2026-12-01 131 → 2026-12-31 131（+0）
 
 
 ---

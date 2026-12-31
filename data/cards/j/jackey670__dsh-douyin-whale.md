@@ -1,6 +1,6 @@
 # jackey670/dsh-douyin-whale
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jackey670/dsh-douyin-whale) · 个人维护 · 中文 README
 
 **给 DSH agent 接入抖音的工具层：热榜/搜索/抽帧/私信**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jackey670/dsh-douyin-whale 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-09"]
-    y-axis "stars" 6 --> 9
-    line [7, 8, 8]
+    x-axis ["2026-11-11", "2026-11-26", "2026-12-31"]
+    y-axis "stars" 6 --> 11
+    line [7, 8, 10]
 ```
 
-2026-11-10 7 → 2026-12-09 8（+1）
+2026-11-11 7 → 2026-12-31 10（+3）
 
 
 ---

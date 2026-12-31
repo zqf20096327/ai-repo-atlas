@@ -1,6 +1,6 @@
 # fastmachinelearning/qonnx
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 199 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/fastmachinelearning/qonnx) · [官网](https://qonnx.readthedocs.io/) · 组织维护
 
 **在 ONNX 中表示任意精度量化神经网络的算子与 Python 工具库**
 
@@ -11,7 +11,7 @@ QONNX 定义 IntQuant、FloatQuant、BipolarQuant、Trunc 等自定义算子，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ QONNX 定义 IntQuant、FloatQuant、BipolarQuant、Trunc 等自定义算子，�
 ```mermaid
 xychart-beta
     title "fastmachinelearning/qonnx 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-24", "2026-12-31"]
     y-axis "stars" 196 --> 200
     line [197, 198, 199, 199]
 ```
 
-2026-11-30 197 → 2026-12-29 199（+2）
+2026-12-01 197 → 2026-12-31 199（+2）
 
 
 ---

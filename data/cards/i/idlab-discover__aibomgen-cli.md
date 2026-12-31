@@ -45,13 +45,13 @@ Go 编写的命令行工具，扫描代码仓库中的 Hugging Face 模型与数
 
 ```mermaid
 xychart-beta
-    title "idlab-discover/aibomgen-cli 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-18", "2026-12-30"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    title "idlab-discover/aibomgen-cli 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 13 --> 16
+    line [14, 15, 15]
 ```
 
-2026-12-01 13 → 2026-12-30 15（+2）
+2026-12-02 14 → 2026-12-31 15（+1）
 
 
 ---

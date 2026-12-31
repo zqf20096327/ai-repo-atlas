@@ -1,6 +1,6 @@
 # jeecgboot/skills
 
-⭐ 262 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/jeecgboot/skills) · [官网](https://jeecg.com) · 组织维护 · 中文 README
+⭐ 263 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/jeecgboot/skills) · [官网](https://jeecg.com) · 组织维护 · 中文 README
 
 **给 JeecgBoot 开发者的 Claude Code 技能集：一句话生成全套低代码工件**
 
@@ -47,12 +47,12 @@ JeecgBoot 官方维护的 12 个 Claude Code Skills，覆盖 JeecgBoot 低代码
 ```mermaid
 xychart-beta
     title "jeecgboot/skills 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 254 --> 263
-    line [255, 256, 258, 259, 260, 262, 262]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 254 --> 264
+    line [255, 256, 258, 259, 260, 262, 263]
 ```
 
-2026-12-01 255 → 2026-12-30 262（+7）
+2026-12-02 255 → 2026-12-31 263（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # jeecgboot/jeecg-ai
 
-⭐ 103 · Java · Apache-2.0 · 推送 2026-03-20 · [GitHub](https://github.com/jeecgboot/jeecg-ai) · [官网](https://jeecg.com/aigcIndex) · 组织维护 · 中文 README
+⭐ 104 · Java · Apache-2.0 · 推送 2026-03-20 · [GitHub](https://github.com/jeecgboot/jeecg-ai) · [官网](https://jeecg.com/aigcIndex) · 组织维护 · 中文 README
 
 **面向企业的 AI 应用平台 + 零代码搭建平台（Java/Vue3）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jeecgboot/jeecg-ai 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 102 --> 104
-    line [103, 103]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 102 --> 105
+    line [103, 104]
 ```
 
-2026-12-01 103 → 2026-12-30 103（+0）
+2026-12-02 103 → 2026-12-31 104（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # openspyrit/spyrit
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 71 · Python · LGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/openspyrit/spyrit) · [官网](https://spyrit.readthedocs.io/en/) · 组织维护
 
 **单像素成像的 PyTorch 深度图像重建工具箱**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openspyrit/spyrit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 69 --> 71
-    line [70, 70]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 69 --> 72
+    line [70, 71]
 ```
 
-2026-11-30 70 → 2026-12-29 70（+0）
+2026-12-01 70 → 2026-12-31 71（+1）
 
 
 ---

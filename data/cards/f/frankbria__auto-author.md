@@ -1,6 +1,6 @@
 # frankbria/auto-author
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/frankbria/auto-author) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/frankbria/auto-author) · 个人维护
 
 **面向非虚构作者的分章节访谈式 AI 写书平台**
 
@@ -45,12 +45,12 @@ Auto Author 针对熟悉主题但难以下笔的非虚构长篇作者：先根�
 ```mermaid
 xychart-beta
     title "frankbria/auto-author 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-22", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-22", "2026-12-27", "2026-12-31"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-12-01 13 → 2026-12-30 15（+2）
+2026-12-02 13 → 2026-12-31 15（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Johanson-colab/Archimedes
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 27 · JavaScript · 推送 2026-12-04 · [GitHub](https://github.com/Johanson-colab/Archimedes) · 组织维护 · 中文 README
 
 **本地优先的科研 agent 工作台：文献发现、代码复现到写作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Johanson-colab/Archimedes 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-31"]
     y-axis "stars" 24 --> 28
     line [25, 26, 27, 27]
 ```
 
-2026-11-30 25 → 2026-12-29 27（+2）
+2026-12-01 25 → 2026-12-31 27（+2）
 
 
 ---

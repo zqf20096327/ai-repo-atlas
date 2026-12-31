@@ -1,6 +1,6 @@
 # Boom-Vitt/local-ai-gpt6-privacy-guide
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/Boom-Vitt/local-ai-gpt6-privacy-guide) · 个人维护
 
 **泰语优先的本地 AI 隐私工作流指南：本地处理+掩码后经批准上云**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Boom-Vitt/local-ai-gpt6-privacy-guide 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-31 11（+1）
 
 
 ---

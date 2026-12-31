@@ -1,6 +1,6 @@
 # nipreps/mriqc
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 383 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/nipreps/mriqc) · [官网](http://mriqc.readthedocs.io) · 组织维护
 
 **为科研人员自动提取脑 MRI 影像质量指标并生成质控报告**
 
@@ -11,7 +11,7 @@ MRIQC 从结构像（T1w/T2w/FLAIR）、功能像和扩散 MRI 数据中提取�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ MRIQC 从结构像（T1w/T2w/FLAIR）、功能像和扩散 MRI 数据中提取�
 ```mermaid
 xychart-beta
     title "nipreps/mriqc 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 382 --> 384
     line [383, 383]
 ```
 
-2026-11-30 383 → 2026-12-29 383（+0）
+2026-12-01 383 → 2026-12-31 383（+0）
 
 
 ---

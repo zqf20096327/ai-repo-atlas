@@ -1,6 +1,6 @@
 # Renumics/mesh2vec
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · KFramework · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Renumics/mesh2vec) · 组织维护
 
 **将 LS-DYNA CAE 网格数据转为等长单元特征向量供机器学习使用**
 
@@ -11,7 +11,7 @@ Python 库，读取 LS-DYNA 的 CAE 网格数据（经由 ANSA 接口），计�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -42,12 +42,12 @@ Python 库，读取 LS-DYNA 的 CAE 网格数据（经由 ANSA 接口），计�
 ```mermaid
 xychart-beta
     title "Renumics/mesh2vec 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

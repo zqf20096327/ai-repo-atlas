@@ -1,6 +1,6 @@
 # AFan4724/clone-chat
 
-⭐ 10 · JavaScript · MIT · 推送 2026-08-01 · [GitHub](https://github.com/AFan4724/clone-chat) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-08-01 · [GitHub](https://github.com/AFan4724/clone-chat) · 个人维护 · 中文 README
 
 **复刻聊天对象说话风格的本地对话 Agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AFan4724/clone-chat 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-30"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-06", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-06 10 → 2026-12-30 10（+0）
+2026-12-06 10 → 2026-12-31 11（+1）
 
 
 ---

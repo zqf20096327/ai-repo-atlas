@@ -1,6 +1,6 @@
 # strikersam/autonomous-ai-agency
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/strikersam/autonomous-ai-agency) · [官网](https://autonomous-ai-agency.strikersam.workers.dev/home/) · 个人维护
 
 **自托管多 Agent 自治公司平台：本地模型优先、带审批护栏**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "strikersam/autonomous-ai-agency 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 12 --> 18
+    line [13, 14, 15, 17]
 ```
 
-2026-11-30 13 → 2026-12-29 15（+2）
+2026-12-01 13 → 2026-12-31 17（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Particle1904/DatasetHelpers
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 228 · C# · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Particle1904/DatasetHelpers) · 个人维护
 
 **图像-文本数据集预处理桌面工具：选图、裁剪、打标一体化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Particle1904/DatasetHelpers 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 227 --> 229
     line [228, 228]
 ```
 
-2026-11-30 228 → 2026-12-29 228（+0）
+2026-12-01 228 → 2026-12-31 228（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hello-QM/catgo-LRG
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 212 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/Hello-QM/catgo-LRG) · 组织维护 · 中文 README
 
 **面向计算材料科学研究者的 AI 工作台：建模、工作流与 HPC 一体化**
 
@@ -11,7 +11,7 @@ Tauri+SvelteKit 前端、FastAPI 后端的科研工作台，整合 3D 结构编�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Tauri+SvelteKit 前端、FastAPI 后端的科研工作台，整合 3D 结构编�
 ```mermaid
 xychart-beta
     title "Hello-QM/catgo-LRG 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 209 --> 213
     line [210, 212, 212]
 ```
 
-2026-11-30 210 → 2026-12-29 212（+2）
+2026-12-01 210 → 2026-12-31 212（+2）
 
 
 ---

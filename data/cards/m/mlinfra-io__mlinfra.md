@@ -1,6 +1,6 @@
 # mlinfra-io/mlinfra
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 112 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mlinfra-io/mlinfra) · [官网](https://mlinfra.io/) · 组织维护
 
 **一条命令在多云与本地部署 MLOps 基础设施的工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mlinfra-io/mlinfra 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
     y-axis "stars" 111 --> 114
     line [113, 112, 112]
 ```
 
-2026-11-30 113 → 2026-12-29 112（-1）
+2026-12-01 113 → 2026-12-31 112（-1）
 
 
 ---

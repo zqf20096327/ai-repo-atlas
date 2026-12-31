@@ -1,6 +1,6 @@
 # antonio-gaskin/avocado-price-prediction
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Jupyter Notebook · 推送 2026-08-06 · [GitHub](https://github.com/antonio-gaskin/avocado-price-prediction) · 个人维护
 
 **用 FbProphet 预测牛油果零售价格的数据分析项目**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "antonio-gaskin/avocado-price-prediction 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # hailo-ai/hailort-drivers
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 102 · C · GPL-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/hailo-ai/hailort-drivers) · [官网](https://hailo.ai/) · 组织维护
 
 **供开发者通过 PCIe 接口与 Hailo AI 加速设备通信的内核驱动**
 
@@ -11,7 +11,7 @@ Hailo 官方维护的 Linux PCIe 驱动，负责管理 Hailo 设备、将 HailoR
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Hailo 官方维护的 Linux PCIe 驱动，负责管理 Hailo 设备、将 HailoR
 ```mermaid
 xychart-beta
     title "hailo-ai/hailort-drivers 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-20", "2026-12-31"]
     y-axis "stars" 99 --> 103
     line [100, 101, 102, 102]
 ```
 
-2026-11-30 100 → 2026-12-29 102（+2）
+2026-12-01 100 → 2026-12-31 102（+2）
 
 
 ---

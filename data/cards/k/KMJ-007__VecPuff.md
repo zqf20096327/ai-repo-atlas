@@ -1,6 +1,6 @@
 # KMJ-007/VecPuff
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · Rust · MIT · 推送 2026-03-07 · [GitHub](https://github.com/KMJ-007/VecPuff) · [官网](https://blog.karanjanthe.me/posts/vecpuff/) · 个人维护
 
 **基于 S3 的 Rust 向量数据库，供学习可扩展向量检索架构**
 
@@ -11,7 +11,7 @@ VecPuff 是用 Rust 编写的向量数据库，存储层构建在 S3 之上，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ VecPuff 是用 Rust 编写的向量数据库，存储层构建在 S3 之上，�
 ```mermaid
 xychart-beta
     title "KMJ-007/VecPuff 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-27", "2026-12-31"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-30 14 → 2026-12-29 16（+2）
+2026-12-01 14 → 2026-12-31 16（+2）
 
 
 ---

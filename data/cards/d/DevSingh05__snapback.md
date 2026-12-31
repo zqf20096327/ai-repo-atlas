@@ -1,6 +1,6 @@
 # DevSingh05/snapback
 
-⭐ 3 · Python · 推送 2026-11-15 · [GitHub](https://github.com/DevSingh05/snapback) · [官网](https://snapback-navy.vercel.app) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给租户核验租房广告真伪并推荐合适房源的 agent**
 

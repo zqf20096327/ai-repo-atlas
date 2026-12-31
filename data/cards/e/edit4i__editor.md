@@ -1,6 +1,6 @@
 # edit4i/editor
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 149 · Svelte · 推送 2026-01-24 · [GitHub](https://github.com/edit4i/editor) · [官网](https://edit4i.com) · 个人维护
 
 **Go/Wails 编写的 AI 代码编辑器，自带 LLM 与本地 RAG**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "edit4i/editor 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-29"]
+    x-axis ["2026-11-23", "2026-12-31"]
     y-axis "stars" 148 --> 150
     line [149, 149]
 ```
 
-2026-11-22 149 → 2026-12-29 149（+0）
+2026-11-23 149 → 2026-12-31 149（+0）
 
 
 ---

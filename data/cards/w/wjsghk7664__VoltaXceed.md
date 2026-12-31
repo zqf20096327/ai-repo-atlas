@@ -1,6 +1,6 @@
 # wjsghk7664/VoltaXceed
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 27 · Cuda · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wjsghk7664/VoltaXceed) · [官网](https://wjsghk7664.github.io/CUDAXceed/) · 个人维护 · 中文 README
 
 **面向 NVIDIA Volta sm_70（V100/Titan V）的三层卸载 LLM 推理引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wjsghk7664/VoltaXceed 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 9 --> 21
-    line [10, 14, 18, 20, 20]
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 9 --> 28
+    line [10, 14, 18, 20, 27]
 ```
 
-2026-12-21 10 → 2026-12-27 20（+10）
+2026-12-21 10 → 2026-12-31 27（+17）
 
 
 ---

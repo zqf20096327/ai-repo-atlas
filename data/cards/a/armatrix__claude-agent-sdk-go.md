@@ -1,6 +1,6 @@
 # armatrix/claude-agent-sdk-go
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Go · 推送 2026-02-08 · [GitHub](https://github.com/armatrix/claude-agent-sdk-go) · [官网](https://pkg.go.dev/github.com/armatrix/claude-agent-sdk-go) · 个人维护
 
 **Go 语言 Claude Agent SDK：单/多智能体编排**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "armatrix/claude-agent-sdk-go 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

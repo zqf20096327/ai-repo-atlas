@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-dream
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/STARDUSTLC666/dsh-dream) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
 **DSH 插件：把会话经验整理入库供后续任务召回**
 
@@ -11,7 +11,7 @@ DeepSeek Harness 的插件，将任务复盘产出候选经验，经人工审阅
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ DeepSeek Harness 的插件，将任务复盘产出候选经验，经人工审阅
 ```mermaid
 xychart-beta
     title "STARDUSTLC666/dsh-dream 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-31"]
     y-axis "stars" 13 --> 17
-    line [14, 15, 16, 15, 14, 14]
+    line [14, 15, 16, 15, 14, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 15（+1）
 
 
 ---

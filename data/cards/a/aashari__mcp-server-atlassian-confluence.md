@@ -45,12 +45,12 @@ Node.js/TypeScript 实现的 MCP 服务器，提供 5 个通用工具（conf_get
 ```mermaid
 xychart-beta
     title "aashari/mcp-server-atlassian-confluence 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-12-01 63 → 2026-12-30 63（+0）
+2026-12-02 63 → 2026-12-31 63（+0）
 
 
 ---

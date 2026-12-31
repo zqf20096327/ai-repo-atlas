@@ -1,6 +1,6 @@
 # xintrace/piweb
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/xintrace/piweb) · [官网](https://xintrace.github.io/piweb/) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/xintrace/piweb) · [官网](https://xintrace.github.io/piweb/) · 个人维护 · 中文 README
 
 **pi coding agent 的本地轻量 Web 客户端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xintrace/piweb 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
+    title "xintrace/piweb 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-27 3 → 2026-12-30 4（+1）
+2026-12-27 3 → 2026-12-31 4（+1）
 
 
 ---

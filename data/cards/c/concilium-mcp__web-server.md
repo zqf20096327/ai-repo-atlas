@@ -1,6 +1,6 @@
 # concilium-mcp/web-server
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 38 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/concilium-mcp/web-server) · 组织维护
 
 **自托管知识库：供 Claude 等 AI agent 经 MCP 读写团队笔记与记忆**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "concilium-mcp/web-server 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-31"]
     y-axis "stars" 29 --> 39
     line [30, 31, 32, 37, 38, 38]
 ```
 
-2026-11-30 30 → 2026-12-29 38（+8）
+2026-12-01 30 → 2026-12-31 38（+8）
 
 
 ---

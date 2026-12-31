@@ -1,6 +1,6 @@
 # ndif-team/ndif
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 50 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ndif-team/ndif) · 组织维护
 
 **nnsight 的远程深度推理服务端：研究者在大模型上运行干预实验**
 
@@ -11,7 +11,7 @@ NDIF 是 nnsight 客户端的服务端后端：接收用户提交的干预代码
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NDIF 是 nnsight 客户端的服务端后端：接收用户提交的干预代码
 ```mermaid
 xychart-beta
     title "ndif-team/ndif 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 49 --> 52
     line [51, 50, 50]
 ```
 
-2026-11-30 51 → 2026-12-29 50（-1）
+2026-12-01 51 → 2026-12-31 50（-1）
 
 
 ---

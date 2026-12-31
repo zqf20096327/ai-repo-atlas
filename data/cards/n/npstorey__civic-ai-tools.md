@@ -1,6 +1,6 @@
 # npstorey/civic-ai-tools
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/npstorey/civic-ai-tools) · [官网](https://civicaitools.org) · 个人维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/npstorey/civic-ai-tools) · [官网](https://civicaitools.org) · 个人维护
 
 **通过 MCP 把 AI 助手接入政府开放数据的平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "npstorey/civic-ai-tools 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-12-01 50 → 2026-12-30 50（+0）
+2026-12-02 50 → 2026-12-31 50（+0）
 
 
 ---

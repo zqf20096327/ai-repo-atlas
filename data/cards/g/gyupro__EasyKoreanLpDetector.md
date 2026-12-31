@@ -1,6 +1,6 @@
 # gyupro/EasyKoreanLpDetector
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 59 · Python · 推送 2026-04-27 · [GitHub](https://github.com/gyupro/EasyKoreanLpDetector) · 个人维护
 
 **韩国车牌识别系统：车辆检测+车牌检测+OCR 三步流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gyupro/EasyKoreanLpDetector 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-30 59 → 2026-12-29 59（+0）
+2026-12-01 59 → 2026-12-31 59（+0）
 
 
 ---

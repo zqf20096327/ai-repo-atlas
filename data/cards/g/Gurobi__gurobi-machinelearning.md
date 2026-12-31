@@ -1,6 +1,6 @@
 # Gurobi/gurobi-machinelearning
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 262 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Gurobi/gurobi-machinelearning) · [官网](https://gurobi-machinelearning.readthedocs.io/) · 组织维护
 
 **把训练好的回归模型嵌入 Gurobi 优化模型的 Python 包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Gurobi/gurobi-machinelearning 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-31"]
     y-axis "stars" 257 --> 263
     line [258, 259, 261, 262, 262]
 ```
 
-2026-11-30 258 → 2026-12-29 262（+4）
+2026-12-01 258 → 2026-12-31 262（+4）
 
 
 ---

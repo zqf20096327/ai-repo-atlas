@@ -1,6 +1,6 @@
 # EpicStaff/EpicStaff
 
-⭐ 513 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/EpicStaff/EpicStaff) · [官网](https://www.epicstaff.com/) · 组织维护
+⭐ 513 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/EpicStaff/EpicStaff) · [官网](https://www.epicstaff.com/) · 组织维护
 
 **给运营团队自托管的 AI Agent 流程编排平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "EpicStaff/EpicStaff 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-27", "2026-12-31"]
     y-axis "stars" 511 --> 515
     line [513, 514, 513, 512, 513, 513]
 ```
 
-2026-12-01 513 → 2026-12-30 513（+0）
+2026-12-02 513 → 2026-12-31 513（+0）
 
 
 ---

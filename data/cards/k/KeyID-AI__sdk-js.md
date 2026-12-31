@@ -1,6 +1,6 @@
 # KeyID-AI/sdk-js
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 351 · TypeScript · 推送 2026-06-19 · [GitHub](https://github.com/KeyID-AI/sdk-js) · [官网](https://keyid.ai) · 组织维护
 
 **为 AI agent 提供免注册真实邮箱地址的 TypeScript SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KeyID-AI/sdk-js 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 350 --> 354
     line [353, 351, 351]
 ```
 
-2026-11-30 353 → 2026-12-29 351（-2）
+2026-12-01 353 → 2026-12-31 351（-2）
 
 
 ---

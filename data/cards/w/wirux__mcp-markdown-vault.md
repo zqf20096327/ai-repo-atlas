@@ -1,6 +1,6 @@
 # wirux/mcp-markdown-vault
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/wirux/mcp-markdown-vault) · [官网](https://www.npmjs.com/package/@wirux/mcp-markdown-vault) · 个人维护
 
 **面向 AI agent 的 Markdown 笔记库 MCP 服务器：语义检索与精准编辑**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wirux/mcp-markdown-vault 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

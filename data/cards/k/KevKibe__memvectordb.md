@@ -1,6 +1,6 @@
 # KevKibe/memvectordb
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · Rust · 推送 2026-09-07 · [GitHub](https://github.com/KevKibe/memvectordb) · 个人维护
 
 **Rust 编写的内存向量数据库，支持元数据存储与日志恢复**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KevKibe/memvectordb 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

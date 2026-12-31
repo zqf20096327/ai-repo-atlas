@@ -1,6 +1,6 @@
 # x-pai/AlphaBot
 
-⭐ 412 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/x-pai/AlphaBot) · [官网](https://alphabot.x-pai.com) · 组织维护 · 中文 README
+⭐ 411 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/x-pai/AlphaBot) · [官网](https://alphabot.x-pai.com) · 组织维护 · 中文 README
 
 **面向个人投资者的 AI 股票分析助手应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "x-pai/AlphaBot 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-12", "2026-12-21", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 409 --> 414
-    line [410, 411, 412, 413, 412, 412]
+    title "x-pai/AlphaBot 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-21", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 410 --> 414
+    line [411, 412, 413, 412, 411]
 ```
 
-2026-12-01 410 → 2026-12-30 412（+2）
+2026-12-02 411 → 2026-12-31 411（+0）
 
 
 ---

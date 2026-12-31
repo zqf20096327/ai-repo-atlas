@@ -1,6 +1,6 @@
 # RobinaMirbahar/Comic-Studio-Ai
 
-⭐ 18 · HTML · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/RobinaMirbahar/Comic-Studio-Ai) · [官网](https://dev.to/gde/comic-studio-ai-turning-voice-text-prompts-into-4-panel-comics-with-google-ai-studio-gemini--2npc) · 个人维护
+⭐ 19 · HTML · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/RobinaMirbahar/Comic-Studio-Ai) · [官网](https://dev.to/gde/comic-studio-ai-turning-voice-text-prompts-into-4-panel-comics-with-google-ai-studio-gemini--2npc) · 个人维护
 
 **为创作者和教育者生成多面板漫画的多 Agent 漫画生成器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RobinaMirbahar/Comic-Studio-Ai 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-12-01 18 → 2026-12-30 18（+0）
+2026-12-02 18 → 2026-12-31 19（+1）
 
 
 ---

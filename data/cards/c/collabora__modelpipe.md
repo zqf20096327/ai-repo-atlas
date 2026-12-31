@@ -1,6 +1,6 @@
 # collabora/modelpipe
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 47 · Python · MPL-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/collabora/modelpipe) · [官网](https://collabora.github.io/modelpipe/) · 组织维护
 
 **在 GStreamer/Glass2Glass 管线中运行多种 ML 模型的 Python 元素库**
 
@@ -11,7 +11,7 @@ Collabora 维护的媒体管线库：为检测、跟踪、姿态、深度、分�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MPL-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Collabora 维护的媒体管线库：为检测、跟踪、姿态、深度、分�
 ```mermaid
 xychart-beta
     title "collabora/modelpipe 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-13", "2026-12-31"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-12-13 47 → 2026-12-29 47（+0）
+2026-12-13 47 → 2026-12-31 47（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hearmeman24/ComfyUI-LoRAPlotNode
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 44 · Python · 推送 2026-07-08 · [GitHub](https://github.com/Hearmeman24/ComfyUI-LoRAPlotNode) · 个人维护
 
 **ComfyUI 节点：批量测试 LoRA 不同强度并生成对比图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Hearmeman24/ComfyUI-LoRAPlotNode 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-31"]
     y-axis "stars" 42 --> 45
     line [43, 44, 44]
 ```
 
-2026-12-21 43 → 2026-12-29 44（+1）
+2026-12-21 43 → 2026-12-31 44（+1）
 
 
 ---

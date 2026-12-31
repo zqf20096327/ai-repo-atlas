@@ -1,6 +1,6 @@
 # jelni/craiyon-bot
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 51 · Rust · AGPL-3.0 · 推送 2026-06-20 · [GitHub](https://github.com/jelni/craiyon-bot) · [官网](https://t.me/CraiyonArtBot) · 个人维护
 
 **多用途 Telegram 机器人，提供文本与图像生成等命令**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "jelni/craiyon-bot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-30 51 → 2026-12-29 51（+0）
+2026-12-01 51 → 2026-12-31 51（+0）
 
 
 ---

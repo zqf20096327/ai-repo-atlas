@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Alice5412/wechat-message-completion 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    title "Alice5412/wechat-message-completion 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
 ```
 
-2026-12-01 3 → 2026-12-30 4（+1）
+2026-12-02 4 → 2026-12-31 4（+0）
 
 
 ---

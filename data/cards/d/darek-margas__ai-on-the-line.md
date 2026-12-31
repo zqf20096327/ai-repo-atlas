@@ -1,6 +1,6 @@
 # darek-margas/ai-on-the-line
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/darek-margas/ai-on-the-line) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管语音代理：替你打电话问事、代接并甄别来电**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # pytorch/benchmark
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,062 · Python · BSD-3-Clause · 推送 2026-12-29 · [GitHub](https://github.com/pytorch/benchmark) · 组织维护
 
 **PyTorch 官方模型基准测试套件：评估 PyTorch 性能**
 
@@ -11,7 +11,7 @@ TorchBench 收集开源基准工作负载用于评估 PyTorch 性能：torchbenc
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ TorchBench 收集开源基准工作负载用于评估 PyTorch 性能：torchbenc
 ```mermaid
 xychart-beta
     title "pytorch/benchmark 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-24", "2026-12-31"]
     y-axis "stars" 1057 --> 1063
     line [1058, 1059, 1060, 1061, 1062, 1062]
 ```
 
-2026-11-30 1,058 → 2026-12-29 1,062（+4）
+2026-12-01 1,058 → 2026-12-31 1,062（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # ebrahimpichka/DeepRL-trade
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Jupyter Notebook · 推送 2026-02-13 · [GitHub](https://github.com/ebrahimpichka/DeepRL-trade) · 个人维护
 
 **用 PPO/DQN 深度强化学习做 GOOG 股票算法交易的项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ebrahimpichka/DeepRL-trade 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

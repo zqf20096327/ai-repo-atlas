@@ -1,6 +1,6 @@
 # drpwchen/ask-your-library
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/drpwchen/ask-your-library) · [官网](https://drpwchen.com/posts/obsidian-vault-search/) · 个人维护 · 中文 README
 
 **本地优先的个人笔记库语义搜索，回答附页码引用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "drpwchen/ask-your-library 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-12", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2026-12-29 10（+0）
+2026-12-12 10 → 2026-12-31 10（+0）
 
 
 ---

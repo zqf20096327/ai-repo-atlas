@@ -1,6 +1,6 @@
 # mpi-astronomy/awesome-astro-datascience
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 66 · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/mpi-astronomy/awesome-astro-datascience) · 组织维护
 
 **面向天文学家的数据科学资源清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mpi-astronomy/awesome-astro-datascience 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-28", "2026-12-31"]
     y-axis "stars" 64 --> 67
     line [65, 66, 66]
 ```
 
-2026-12-21 65 → 2026-12-29 66（+1）
+2026-12-21 65 → 2026-12-31 66（+1）
 
 
 ---

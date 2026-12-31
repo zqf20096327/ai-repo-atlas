@@ -1,6 +1,6 @@
 # ruijayfeng/velvet-ascent-skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 40 · HTML · MIT · 推送 2026-07-13 · [GitHub](https://github.com/ruijayfeng/velvet-ascent-skill) · [官网](https://www.npmjs.com/package/@ruizhefeng/velvet-ascent-skill) · 个人维护 · 中文 README
 
 **给 AI Agent 装的中文成人向文字 GalGame GM 技能**
 
@@ -11,7 +11,7 @@ Velvet Ascent 是一个安装到支持 skills 的 AI Agent 中的中文文字游
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Velvet Ascent 是一个安装到支持 skills 的 AI Agent 中的中文文字游
 ```mermaid
 xychart-beta
     title "ruijayfeng/velvet-ascent-skill 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-22", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-22", "2026-12-26", "2026-12-31"]
     y-axis "stars" 35 --> 41
     line [36, 38, 39, 40, 40]
 ```
 
-2026-11-30 36 → 2026-12-29 40（+4）
+2026-12-01 36 → 2026-12-31 40（+4）
 
 
 ---

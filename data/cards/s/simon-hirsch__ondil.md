@@ -1,6 +1,6 @@
 # simon-hirsch/ondil
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 39 · Python · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/simon-hirsch/ondil) · [官网](https://simon-hirsch.github.io/ondil/) · 个人维护
 
 **Python 在线分布回归库：流式增量估计 GAMLSS 等模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "simon-hirsch/ondil 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 39（+0）
 
 
 ---

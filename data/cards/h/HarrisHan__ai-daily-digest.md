@@ -1,6 +1,6 @@
 # HarrisHan/ai-daily-digest
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · JavaScript · 推送 2026-02-25 · [GitHub](https://github.com/HarrisHan/ai-daily-digest) · 个人维护
 
 **OpenClaw 技能：抓取 92 个博客 RSS 生成 AI 每日摘要**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HarrisHan/ai-daily-digest 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

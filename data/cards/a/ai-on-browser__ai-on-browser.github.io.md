@@ -1,6 +1,6 @@
 # ai-on-browser/ai-on-browser.github.io
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ai-on-browser/ai-on-browser.github.io) · [官网](https://ai-on-browser.github.io/) · 个人维护
 
 **给开发者与学生的浏览器端纯 JS 教学版机器学习算法库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ai-on-browser/ai-on-browser.github.io 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

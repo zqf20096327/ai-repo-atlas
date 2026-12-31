@@ -1,6 +1,6 @@
 # verygoodplugins/automem
 
-⭐ 839 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/verygoodplugins/automem) · [官网](https://automem.ai/) · 组织维护
+⭐ 840 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/verygoodplugins/automem) · [官网](https://automem.ai/) · 组织维护
 
 **为 AI 助手提供跨会话长期记忆的图+向量存储服务**
 
@@ -45,13 +45,13 @@ AutoMem 是面向 AI 助手的长期记忆服务：以 FalkorDB 图数据库存�
 
 ```mermaid
 xychart-beta
-    title "verygoodplugins/automem 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-30"]
-    y-axis "stars" 830 --> 840
-    line [831, 832, 834, 835, 836, 838, 839]
+    title "verygoodplugins/automem 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 830 --> 841
+    line [831, 832, 834, 835, 836, 838, 839, 840]
 ```
 
-2026-12-01 831 → 2026-12-30 839（+8）
+2026-12-02 831 → 2026-12-31 840（+9）
 
 
 ---

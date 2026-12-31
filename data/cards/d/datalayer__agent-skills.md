@@ -46,12 +46,12 @@ agent-skills 是一个 Python 库，用于创建、管理和执行供 AI agent �
 ```mermaid
 xychart-beta
     title "datalayer/agent-skills 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-01 18 → 2026-12-30 18（+0）
+2026-12-02 18 → 2026-12-31 18（+0）
 
 
 ---

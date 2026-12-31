@@ -1,6 +1,6 @@
 # mingyu-hkustgz/RESQ
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · C++ · 推送 2026-02-03 · [GitHub](https://github.com/mingyu-hkustgz/RESQ) · 个人维护
 
 **面向高压缩比向量量化的近似最近邻搜索方法（MRQ）官方实现**
 
@@ -44,12 +44,12 @@ VLDB 2026 论文 Quantization Meets Projection 的官方 C++/Python 实现：MRQ
 ```mermaid
 xychart-beta
     title "mingyu-hkustgz/RESQ 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

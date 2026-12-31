@@ -1,6 +1,6 @@
 # fracpete/python-weka-wrapper3
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 149 · Python · GPL-3.0 · 推送 2026-04-12 · [GitHub](https://github.com/fracpete/python-weka-wrapper3) · [官网](https://fracpete.github.io/python-weka-wrapper3/) · 个人维护
 
 **通过 JPype 在 Python 3 中调用 Java 机器学习工具箱 Weka 的封装库**
 
@@ -11,7 +11,7 @@ Python 3 封装库，经由 jpype 桥接在 Python 中调用 Java 机器学习�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Python 3 封装库，经由 jpype 桥接在 Python 中调用 Java 机器学习�
 ```mermaid
 xychart-beta
     title "fracpete/python-weka-wrapper3 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 148 --> 150
     line [149, 149]
 ```
 
-2026-11-30 149 → 2026-12-29 149（+0）
+2026-12-01 149 → 2026-12-31 149（+0）
 
 
 ---

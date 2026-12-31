@@ -1,6 +1,6 @@
 # zb614433612/CodeCraft
 
-⭐ 12 · Java · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zb614433612/CodeCraft) · 个人维护 · 中文 README
+⭐ 12 · Java · MIT · 推送 2026-12-30 · [GitHub](https://github.com/zb614433612/CodeCraft) · 个人维护 · 中文 README
 
 **多 LLM 驱动的桌面 AI 编程 Agent，自然语言驱动终端编码**
 
@@ -47,12 +47,12 @@ Electron 桌面应用，内含 Spring Boot 后端，通过自然语言对话执�
 ```mermaid
 xychart-beta
     title "zb614433612/CodeCraft 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-01 12 → 2026-12-30 12（+0）
+2026-12-02 12 → 2026-12-31 12（+0）
 
 
 ---

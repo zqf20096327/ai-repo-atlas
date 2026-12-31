@@ -46,12 +46,12 @@ ACL'24 Findings 论文 Teaching Large Language Models an Unseen Language on the 
 ```mermaid
 xychart-beta
     title "luciusssss/ZhuangBench 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-12-01 31 → 2026-12-30 31（+0）
+2026-12-02 31 → 2026-12-31 31（+0）
 
 
 ---

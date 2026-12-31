@@ -1,6 +1,6 @@
 # vbgate/learn-opencode
 
-⭐ 1,779 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/vbgate/learn-opencode) · [官网](https://learnopencode.com/) · 个人维护 · 中文 README
+⭐ 1,780 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/vbgate/learn-opencode) · [官网](https://learnopencode.com/) · 个人维护 · 中文 README
 
 **OpenCode 中文实战教程：零基础学 AI 编程工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vbgate/learn-opencode 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-31"]
     y-axis "stars" 1778 --> 1782
-    line [1781, 1779, 1779]
+    line [1781, 1779, 1780]
 ```
 
-2026-12-25 1,781 → 2026-12-30 1,779（-2）
+2026-12-25 1,781 → 2026-12-31 1,780（-1）
 
 
 ---

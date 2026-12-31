@@ -41,6 +41,18 @@
 > L101: ### 1. Install as an AI Agent Skill (Antigravity / Claude Code / Cursor / Codex)
 > L137: blender --background --python your_asset_build_script.py --python-exit-code 1
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AwenAINotes/stylized-2d-to-3d-fbx 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b01f7afdd276` · [字段定义](../../DATASET.md)*

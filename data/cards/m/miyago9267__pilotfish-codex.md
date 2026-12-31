@@ -1,6 +1,6 @@
 # miyago9267/pilotfish-codex
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 55 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/miyago9267/pilotfish-codex) · 个人维护 · 中文 README
 
 **Codex CLI 的多模型编排层：按意图路由请求并分配受界角色**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "miyago9267/pilotfish-codex 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 53 --> 56
     line [54, 55, 55]
 ```
 
-2026-11-30 54 → 2026-12-29 55（+1）
+2026-12-01 54 → 2026-12-31 55（+1）
 
 
 ---

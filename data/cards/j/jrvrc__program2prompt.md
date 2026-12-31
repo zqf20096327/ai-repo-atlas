@@ -1,6 +1,6 @@
 # jrvrc/program2prompt
 
-⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/jrvrc/program2prompt) · 个人维护
+⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/jrvrc/program2prompt) · 个人维护
 
 **把二进制编译成 token 预算内 LLM 提示词的逆向分析工具**
 
@@ -39,6 +39,18 @@
 
 > L8: **Deterministic binary-to-prompt compiler.** `program2prompt` turns compiled
 > L167: rendering**. It does not call an LLM API itself; feed the generated Markdown to
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jrvrc/program2prompt 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-30 7 → 2026-12-31 7（+0）
 
 
 ---

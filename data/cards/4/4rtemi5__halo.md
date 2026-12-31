@@ -1,6 +1,6 @@
 # 4rtemi5/halo
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 52 · Python · 推送 2026-04-06 · [GitHub](https://github.com/4rtemi5/halo) · [官网](https://pisoni.ai/posts/halo/) · 个人维护
 
 **替换交叉熵的 PyTorch 损失函数：改进 OOD 检测与校准**
 
@@ -45,12 +45,12 @@ HALO-Loss 是一个可替换标准 Categorical Cross-Entropy 的 PyTorch 损失�
 ```mermaid
 xychart-beta
     title "4rtemi5/halo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-30 52 → 2026-12-29 52（+0）
+2026-12-01 52 → 2026-12-31 52（+0）
 
 
 ---

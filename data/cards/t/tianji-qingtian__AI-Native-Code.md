@@ -1,6 +1,6 @@
 # tianji-qingtian/AI-Native-Code
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 31 · 推送 2026-05-06 · [GitHub](https://github.com/tianji-qingtian/AI-Native-Code) · 个人维护 · 中文 README
 
 **面向 Claude Code 用户的 AI-native 开发工作流方法论文档集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tianji-qingtian/AI-Native-Code 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-25", "2026-12-31"]
     y-axis "stars" 30 --> 38
     line [37, 32, 31, 31]
 ```
 
-2026-11-30 37 → 2026-12-29 31（-6）
+2026-12-01 37 → 2026-12-31 31（-6）
 
 
 ---

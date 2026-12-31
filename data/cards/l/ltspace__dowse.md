@@ -1,6 +1,6 @@
 # ltspace/dowse
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 55 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ltspace/dowse) · [官网](https://lter.space/dowse/) · 个人维护 · 中文 README
 
 **Windows 离线全文搜索工具：搜 PDF、Office、代码与截图内容并接入 AI agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ltspace/dowse 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 51 --> 55
-    line [52, 53, 54, 54]
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 51 --> 56
+    line [52, 53, 54, 55]
 ```
 
-2026-12-21 52 → 2026-12-29 54（+2）
+2026-12-21 52 → 2026-12-31 55（+3）
 
 
 ---

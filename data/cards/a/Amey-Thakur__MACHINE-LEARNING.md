@@ -1,6 +1,6 @@
 # Amey-Thakur/MACHINE-LEARNING
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · Rich Text Format · CC-BY-4.0 · 推送 2026-09-05 · [GitHub](https://github.com/Amey-Thakur/MACHINE-LEARNING) · [官网](https://github.com/Amey-Thakur/COMPUTER-ENGINEERING) · 个人维护
 
 **孟买大学机器学习课程的学习资料归档库**
 
@@ -11,7 +11,7 @@ Amey Thakur 维护的 University of Mumbai 计算机工程第六学期机器学�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Amey Thakur 维护的 University of Mumbai 计算机工程第六学期机器学�
 ```mermaid
 xychart-beta
     title "Amey-Thakur/MACHINE-LEARNING 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

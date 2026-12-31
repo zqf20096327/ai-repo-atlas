@@ -1,6 +1,6 @@
 # rockbenben/img-prompt
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 381 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/rockbenben/img-prompt) · [官网](https://prompt.newzone.top) · 个人维护 · 中文 README
 
 **给非英语用户的 AI 绘图/视频提示词标签编辑器**
 
@@ -11,7 +11,7 @@ IMGPrompt 是面向 AI 图像与视频生成的提示词编辑器，针对不习
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ IMGPrompt 是面向 AI 图像与视频生成的提示词编辑器，针对不习
 ```mermaid
 xychart-beta
     title "rockbenben/img-prompt 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-16", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 376 --> 381
-    line [377, 378, 379, 380, 380]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-16", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 376 --> 382
+    line [377, 378, 379, 380, 381]
 ```
 
-2026-11-30 377 → 2026-12-29 380（+3）
+2026-12-01 377 → 2026-12-31 381（+4）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "whoisqwerz/pocket_disasm 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-30"]
-    y-axis "stars" 41 --> 45
-    line [44, 43, 42, 42]
+    title "whoisqwerz/pocket_disasm 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 41 --> 44
+    line [43, 42, 42]
 ```
 
-2026-12-01 44 → 2026-12-30 42（-2）
+2026-12-02 43 → 2026-12-31 42（-1）
 
 
 ---

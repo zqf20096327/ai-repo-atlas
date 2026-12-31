@@ -1,6 +1,6 @@
 # peg/rampart
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 94 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/peg/rampart) · [官网](https://rampart.sh) · 个人维护
 
 **本地模型 AI 编码 agent 的操作守门工具，先检查再放行**
 
@@ -11,7 +11,7 @@ Rampart 面向运行在本地模型上的编码 agent：在 agent 执行读文�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Rampart 面向运行在本地模型上的编码 agent：在 agent 执行读文�
 ```mermaid
 xychart-beta
     title "peg/rampart 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 92 --> 95
     line [93, 94, 94]
 ```
 
-2026-11-30 93 → 2026-12-29 94（+1）
+2026-12-01 93 → 2026-12-31 94（+1）
 
 
 ---

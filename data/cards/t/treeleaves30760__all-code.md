@@ -1,6 +1,6 @@
 # treeleaves30760/all-code
 
-⭐ 13 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/treeleaves30760/all-code) · [官网](https://treeleaves30760.github.io/all-code/) · 个人维护 · 中文 README
+⭐ 13 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/treeleaves30760/all-code) · [官网](https://treeleaves30760.github.io/all-code/) · 个人维护 · 中文 README
 
 **为 19 个编码 agent 统一配置 LLM 提供方的 CLI 启动器**
 
@@ -47,12 +47,12 @@ alc 是一个 Rust 编写的命令行工具：一次配置各 LLM 提供方后�
 ```mermaid
 xychart-beta
     title "treeleaves30760/all-code 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-06", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-31"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-12-01 11 → 2026-12-30 13（+2）
+2026-12-02 11 → 2026-12-31 13（+2）
 
 
 ---

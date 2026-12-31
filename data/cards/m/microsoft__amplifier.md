@@ -1,6 +1,6 @@
 # microsoft/amplifier
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 3,129 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/amplifier) · [官网](https://microsoft.github.io/amplifier/) · 组织维护
 
 **面向个人创意、项目与日常工作的 AI 工作区**
 
@@ -11,7 +11,7 @@ Microsoft 出品的 AI 工作区应用，定位为承载用户想法、项目与
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ Microsoft 出品的 AI 工作区应用，定位为承载用户想法、项目与
 ```mermaid
 xychart-beta
     title "microsoft/amplifier 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-07", "2026-12-20", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-20", "2026-12-21", "2026-12-31"]
     y-axis "stars" 3124 --> 3131
-    line [3125, 3128, 3129, 3130, 3130]
+    line [3125, 3128, 3129, 3130, 3129]
 ```
 
-2026-12-04 3,125 → 2026-12-29 3,130（+5）
+2026-12-04 3,125 → 2026-12-31 3,129（+4）
 
 
 ---

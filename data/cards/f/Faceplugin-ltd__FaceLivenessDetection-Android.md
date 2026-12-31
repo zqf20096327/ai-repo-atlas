@@ -1,6 +1,6 @@
 # Faceplugin-ltd/FaceLivenessDetection-Android
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 49 · Kotlin · 推送 2026-11-27 · [GitHub](https://github.com/Faceplugin-ltd/FaceLivenessDetection-Android) · [官网](https://faceplugin.com/face-liveness-detection/) · 组织维护
 
 **面向 Android 开发者的设备端人脸活体检测与防伪 SDK**
 
@@ -45,12 +45,12 @@ FacePlugin 提供的全离线 Android 活体检测 SDK 仓库，包含引擎 AAR
 ```mermaid
 xychart-beta
     title "Faceplugin-ltd/FaceLivenessDetection-Android 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
-    y-axis "stars" 46 --> 49
-    line [47, 48, 48]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
+    y-axis "stars" 46 --> 50
+    line [47, 48, 49]
 ```
 
-2026-11-30 47 → 2026-12-29 48（+1）
+2026-12-01 47 → 2026-12-31 49（+2）
 
 
 ---

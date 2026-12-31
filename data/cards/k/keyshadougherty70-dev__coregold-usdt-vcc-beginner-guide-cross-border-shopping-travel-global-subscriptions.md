@@ -1,6 +1,6 @@
 # keyshadougherty70-dev/coregold-usdt-vcc-beginner-guide-cross-border-shopping-travel-global-subscriptions
 
-⭐ 69 · 推送 2026-12-16 · [GitHub](https://github.com/keyshadougherty70-dev/coregold-usdt-vcc-beginner-guide-cross-border-shopping-travel-global-subscriptions) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 70 · 推送 2026-12-16 · [GitHub](https://github.com/keyshadougherty70-dev/coregold-usdt-vcc-beginner-guide-cross-border-shopping-travel-global-subscriptions) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向跨境消费者的 USDT 虚拟卡（CoreGold）使用教程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "keyshadougherty70-dev/coregold-usdt-vcc-beginner-guide-cross-border-shopping-travel-global-subscriptions 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 17 --> 73
-    line [21, 27, 36, 42, 58, 59, 69]
+    title "keyshadougherty70-dev/coregold-usdt-vcc-beginner-guide-cross-border-shopping-travel-global-subscriptions 星数(近 8 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 17 --> 74
+    line [21, 27, 36, 42, 58, 59, 69, 70]
 ```
 
-2026-12-18 21 → 2026-12-30 69（+48）
+2026-12-18 21 → 2026-12-31 70（+49）
 
 
 ---

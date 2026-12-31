@@ -1,6 +1,6 @@
 # Merserk/Caption-Creator
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 35 · JavaScript · MIT · 推送 2026-08-20 · [GitHub](https://github.com/Merserk/Caption-Creator) · 个人维护
 
 **Windows 桌面应用：本地生成图像打标与描述，用于数据集制作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Merserk/Caption-Creator 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-30 34 → 2026-12-29 35（+1）
+2026-12-01 34 → 2026-12-31 35（+1）
 
 
 ---

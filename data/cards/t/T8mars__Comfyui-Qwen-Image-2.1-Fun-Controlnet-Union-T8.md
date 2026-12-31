@@ -1,6 +1,6 @@
 # T8mars/Comfyui-Qwen-Image-2.1-Fun-Controlnet-Union-T8
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/T8mars/Comfyui-Qwen-Image-2.1-Fun-Controlnet-Union-T8) · [官网](https://registry.comfy.org/nodes/qwen-image-2-1-fun-controlnet-union-t8) · 个人维护 · 中文 README
 
 **ComfyUI 原生节点：为 Qwen Image 2.1 提供 Union ControlNet 控制生图**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "T8mars/Comfyui-Qwen-Image-2.1-Fun-Controlnet-Union-T8 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-21", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-21", "2026-12-24", "2026-12-31"]
     y-axis "stars" 23 --> 29
     line [24, 25, 26, 27, 28, 28]
 ```
 
-2026-11-30 24 → 2026-12-29 28（+4）
+2026-12-01 24 → 2026-12-31 28（+4）
 
 
 ---

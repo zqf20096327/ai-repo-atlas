@@ -1,6 +1,6 @@
 # deepmodeling/DeePTB
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 127 · Python · LGPL-3.0 · 推送 2026-10-12 · [GitHub](https://github.com/deepmodeling/DeePTB) · [官网](https://deepmodeling.github.io/DeePTB/) · 组织维护 · 中文 README
 
 **深度学习预测紧束缚哈密顿量的第一性原理精度模拟包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "deepmodeling/DeePTB 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 125 --> 128
     line [126, 127, 127]
 ```
 
-2026-11-30 126 → 2026-12-29 127（+1）
+2026-12-01 126 → 2026-12-31 127（+1）
 
 
 ---

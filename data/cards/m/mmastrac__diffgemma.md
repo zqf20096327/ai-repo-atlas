@@ -1,6 +1,6 @@
 # mmastrac/diffgemma
 
-⭐ 37 · Rust · 推送 2026-09-18 · [GitHub](https://github.com/mmastrac/diffgemma) · 个人维护
+⭐ 38 · Rust · 推送 2026-09-18 · [GitHub](https://github.com/mmastrac/diffgemma) · 个人维护
 
 **Rust+Metal 实现的 DiffusionGemma 26B 文本扩散推理引擎，面向 Apple Silicon**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mmastrac/diffgemma 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-12-01 37 → 2026-12-30 37（+0）
+2026-12-02 37 → 2026-12-31 38（+1）
 
 
 ---

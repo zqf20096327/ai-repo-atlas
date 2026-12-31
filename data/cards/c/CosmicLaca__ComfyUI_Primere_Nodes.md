@@ -1,6 +1,6 @@
 # CosmicLaca/ComfyUI_Primere_Nodes
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 155 · Python · GPL-3.0 · 推送 2026-06-23 · [GitHub](https://github.com/CosmicLaca/ComfyUI_Primere_Nodes) · 个人维护
 
 **ComfyUI 全系统节点包：按模型架构自动配置生图参数**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CosmicLaca/ComfyUI_Primere_Nodes 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-15", "2026-12-31"]
     y-axis "stars" 152 --> 156
     line [153, 154, 155, 155]
 ```
 
-2026-11-30 153 → 2026-12-29 155（+2）
+2026-12-01 153 → 2026-12-31 155（+2）
 
 
 ---

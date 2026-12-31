@@ -1,6 +1,6 @@
 # instadeepai/InstaGeo-E2E-Geospatial-ML
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 90 · Python · NOASSERTION · 推送 2026-08-22 · [GitHub](https://github.com/instadeepai/InstaGeo-E2E-Geospatial-ML) · 组织维护
 
 **端到端地理空间机器学习框架：卫星影像的预处理、训练与部署**
 
@@ -11,7 +11,7 @@ Python 框架，面向基于多光谱卫星影像（NASA HLS、Sentinel-2/1）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Python 框架，面向基于多光谱卫星影像（NASA HLS、Sentinel-2/1）�
 ```mermaid
 xychart-beta
     title "instadeepai/InstaGeo-E2E-Geospatial-ML 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 88 --> 91
     line [89, 90, 90]
 ```
 
-2026-11-30 89 → 2026-12-29 90（+1）
+2026-12-01 89 → 2026-12-31 90（+1）
 
 
 ---

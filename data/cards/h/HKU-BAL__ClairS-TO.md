@@ -1,6 +1,6 @@
 # HKU-BAL/ClairS-TO
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 102 · Python · BSD-3-Clause · 推送 2026-11-16 · [GitHub](https://github.com/HKU-BAL/ClairS-TO) · 组织维护 · 中文 README
 
 **面向肿瘤无配对样本的长读长体细胞变异深度学习检测工具**
 
@@ -11,7 +11,7 @@ Clair 系列（Clair3/ClairS 的姊妹工具）中的肿瘤-only 体细胞小变
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Clair 系列（Clair3/ClairS 的姊妹工具）中的肿瘤-only 体细胞小变
 ```mermaid
 xychart-beta
     title "HKU-BAL/ClairS-TO 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 99 --> 102
-    line [100, 101, 101]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 99 --> 103
+    line [100, 101, 102]
 ```
 
-2026-11-30 100 → 2026-12-29 101（+1）
+2026-12-01 100 → 2026-12-31 102（+2）
 
 
 ---

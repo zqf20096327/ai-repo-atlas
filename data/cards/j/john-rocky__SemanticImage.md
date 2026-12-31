@@ -1,6 +1,6 @@
 # john-rocky/SemanticImage
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 165 · Swift · MIT · 推送 2026-05-28 · [GitHub](https://github.com/john-rocky/SemanticImage) · [官网](https://john-rocky.github.io/) · 个人维护
 
 **iOS 开发者用的 Swift 图像/视频语义滤镜库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "john-rocky/SemanticImage 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 164 --> 166
     line [165, 165]
 ```
 
-2026-11-30 165 → 2026-12-29 165（+0）
+2026-12-01 165 → 2026-12-31 165（+0）
 
 
 ---

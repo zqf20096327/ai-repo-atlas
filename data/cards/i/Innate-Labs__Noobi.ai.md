@@ -1,6 +1,6 @@
 # Innate-Labs/Noobi.ai
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 63 · TypeScript · 推送 2026-09-26 · [GitHub](https://github.com/Innate-Labs/Noobi.ai) · 组织维护 · 中文 README
 
 **macOS 桌面 agent：用 Codex 从一句话生成可玩的网页/Godot 游戏**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Innate-Labs/Noobi.ai 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-22", "2026-12-31"]
     y-axis "stars" 43 --> 275
     line [256, 62, 63, 63]
 ```
 
-2026-11-30 256 → 2026-12-29 63（-193）
+2026-12-01 256 → 2026-12-31 63（-193）
 
 
 ---

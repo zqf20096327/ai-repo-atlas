@@ -1,6 +1,6 @@
 # DomaAI/Codo
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/DomaAI/Codo) · [官网](https://domaai.pl/en/codo) · 组织维护
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/DomaAI/Codo) · [官网](https://domaai.pl/en/codo) · 组织维护
 
 **给已有付费 coding agent 与 API 的开发者：一个终端里接通所有模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DomaAI/Codo 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-13", "2026-12-20", "2026-12-21", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-13", "2026-12-20", "2026-12-21", "2026-12-31"]
     y-axis "stars" 4 --> 10
     line [5, 6, 7, 8, 9, 9]
 ```
 
-2026-12-01 5 → 2026-12-30 9（+4）
+2026-12-02 5 → 2026-12-31 9（+4）
 
 
 ---

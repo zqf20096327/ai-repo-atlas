@@ -1,6 +1,6 @@
 # sulioppa/ChineseChess
 
-⭐ 104 · Swift · 推送 2026-10-12 · [GitHub](https://github.com/sulioppa/ChineseChess) · 个人维护 · 中文 README
+⭐ 103 · Swift · 推送 2026-10-12 · [GitHub](https://github.com/sulioppa/ChineseChess) · 个人维护 · 中文 README
 
 **iOS 中国象棋 App，内置 PVS 搜索 AI 引擎**
 
@@ -45,12 +45,12 @@ iOS 平台的中国象棋应用（C & Obj-C & Swift），功能含人机对弈�
 ```mermaid
 xychart-beta
     title "sulioppa/ChineseChess 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 103 --> 105
-    line [104, 104]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 102 --> 105
+    line [104, 103]
 ```
 
-2026-12-01 104 → 2026-12-30 104（+0）
+2026-12-02 104 → 2026-12-31 103（-1）
 
 
 ---

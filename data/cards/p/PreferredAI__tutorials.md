@@ -1,6 +1,6 @@
 # PreferredAI/tutorials
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 184 · Jupyter Notebook · 推送 2026-06-06 · [GitHub](https://github.com/PreferredAI/tutorials) · [官网](https://preferred.ai) · 组织维护
 
 **Preferred.AI 的深度学习与推荐系统教程合集**
 
@@ -41,12 +41,12 @@
 ```mermaid
 xychart-beta
     title "PreferredAI/tutorials 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 183 --> 185
     line [184, 184]
 ```
 
-2026-11-30 184 → 2026-12-29 184（+0）
+2026-12-01 184 → 2026-12-31 184（+0）
 
 
 ---

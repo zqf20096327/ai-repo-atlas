@@ -1,6 +1,6 @@
 # scikit-learn-contrib/scikit-matter
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 99 · Python · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/scikit-learn-contrib/scikit-matter) · [官网](https://scikit-matter.readthedocs.io/en/latest) · 组织维护
 
 **面向材料科学与化学领域的 scikit-learn 兼容机器学习方法集**
 
@@ -11,7 +11,7 @@ scikit-matter 提供 scikit-learn 兼容的工具集合，实现源自材料科�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ scikit-matter 提供 scikit-learn 兼容的工具集合，实现源自材料科�
 ```mermaid
 xychart-beta
     title "scikit-learn-contrib/scikit-matter 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 98 --> 100
     line [99, 99]
 ```
 
-2026-11-30 99 → 2026-12-29 99（+0）
+2026-12-01 99 → 2026-12-31 99（+0）
 
 
 ---

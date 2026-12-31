@@ -1,6 +1,6 @@
 # AICodeLion/agent-pack-n-go
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 92 · Shell · 推送 2026-03-08 · [GitHub](https://github.com/AICodeLion/agent-pack-n-go) · [官网](https://clawhub.com) · 个人维护 · 中文 README
 
 **把 OpenClaw AI Agent 一句话克隆到新 Linux 设备的 Skill**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AICodeLion/agent-pack-n-go 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-30 92 → 2026-12-29 92（+0）
+2026-12-01 92 → 2026-12-31 92（+0）
 
 
 ---

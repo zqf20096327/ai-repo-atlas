@@ -1,6 +1,6 @@
 # weaviate/spark-connector
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 35 · Scala · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/weaviate/spark-connector) · [官网](https://weaviate.io/developers/weaviate/tutorials/spark-connector) · 组织维护
 
 **向 Weaviate 向量数据库写入 Spark 数据的连接器**
 
@@ -11,7 +11,7 @@ Apache Spark 与 Weaviate 向量数据库之间的官方连接器：在 Spark �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Apache Spark 与 Weaviate 向量数据库之间的官方连接器：在 Spark �
 ```mermaid
 xychart-beta
     title "weaviate/spark-connector 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-29"]
+    x-axis ["2026-11-26", "2026-12-31"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-25 35 → 2026-12-29 35（+0）
+2026-11-26 35 → 2026-12-31 35（+0）
 
 
 ---

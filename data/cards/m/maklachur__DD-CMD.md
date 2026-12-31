@@ -1,6 +1,6 @@
 # maklachur/DD-CMD
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Python · 推送 2026-08-13 · [GitHub](https://github.com/maklachur/DD-CMD) · [官网](https://arxiv.org/abs/2608.11335) · 个人维护
 
 **临床文本引导的医学图像分割模型实现**
 
@@ -45,12 +45,12 @@ DD-CMD 是 MICCAI 2026 论文的官方实现，围绕双域跨模态解码构建
 ```mermaid
 xychart-beta
     title "maklachur/DD-CMD 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

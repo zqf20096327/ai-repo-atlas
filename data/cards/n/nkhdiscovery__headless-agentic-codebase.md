@@ -1,6 +1,6 @@
 # nkhdiscovery/headless-agentic-codebase
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Shell · MIT · 推送 2026-05-03 · [GitHub](https://github.com/nkhdiscovery/headless-agentic-codebase) · [官网](https://github.com/nkhdiscovery/headless-agentic-codebase/blob/main/GETTING_STARTED.md) · 个人维护
 
 **让 coding agent 7x24 容器隔离运行并自动开 PR 的项目模板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nkhdiscovery/headless-agentic-codebase 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

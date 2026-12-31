@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "YingqingHe/Awesome-LLMs-meet-Multimodal-Generation 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-27", "2026-12-31"]
     y-axis "stars" 550 --> 553
     line [551, 552, 552]
 ```
 
-2026-12-01 551 → 2026-12-30 552（+1）
+2026-12-02 551 → 2026-12-31 552（+1）
 
 
 ---

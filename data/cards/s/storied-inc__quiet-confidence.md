@@ -1,6 +1,6 @@
 # storied-inc/quiet-confidence
 
-⭐ 29 · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/storied-inc/quiet-confidence) · [官网](https://www.storiedinc.com/storied-ai) · 组织维护
+⭐ 29 · CC-BY-4.0 · 推送 2026-12-29 · [GitHub](https://github.com/storied-inc/quiet-confidence) · [官网](https://www.storiedinc.com/storied-ai) · 组织维护
 
 **高风险沟通的语气改写系统：在 Claude/ChatGPT 中运行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "storied-inc/quiet-confidence 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-31"]
     y-axis "stars" 11 --> 30
     line [12, 13, 14, 27, 29, 29]
 ```
 
-2026-12-01 12 → 2026-12-30 29（+17）
+2026-12-02 12 → 2026-12-31 29（+17）
 
 
 ---

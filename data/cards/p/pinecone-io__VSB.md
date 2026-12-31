@@ -1,6 +1,6 @@
 # pinecone-io/VSB
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-08-14 · [GitHub](https://github.com/pinecone-io/VSB) · 组织维护
 
 **向量数据库性能基准测试 CLI：多负载测吞吐/延迟/召回**
 
@@ -11,7 +11,7 @@ Pinecone 维护的向量检索基准测试套件，以 CLI 工具形式对向量
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Pinecone 维护的向量检索基准测试套件，以 CLI 工具形式对向量
 ```mermaid
 xychart-beta
     title "pinecone-io/VSB 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # bdmdakash348-crypto/coregold-usdt-vcc-one-com-askaida-smb-ai-assistant-ecommerce-website-guide
 
-⭐ 80 · 推送 2026-12-15 · [GitHub](https://github.com/bdmdakash348-crypto/coregold-usdt-vcc-one-com-askaida-smb-ai-assistant-ecommerce-website-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 83 · 推送 2026-12-15 · [GitHub](https://github.com/bdmdakash348-crypto/coregold-usdt-vcc-one-com-askaida-smb-ai-assistant-ecommerce-website-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **跨境独立站卖家用 CoreGold 虚拟卡支付海外建站与 AI 工具账单的指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bdmdakash348-crypto/coregold-usdt-vcc-one-com-askaida-smb-ai-assistant-ecommerce-website-guide 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 24 --> 85
-    line [29, 36, 44, 52, 68, 70, 80]
+    title "bdmdakash348-crypto/coregold-usdt-vcc-one-com-askaida-smb-ai-assistant-ecommerce-website-guide 星数(近 8 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 24 --> 88
+    line [29, 36, 44, 52, 68, 70, 80, 83]
 ```
 
-2026-12-18 29 → 2026-12-30 80（+51）
+2026-12-18 29 → 2026-12-31 83（+54）
 
 
 ---

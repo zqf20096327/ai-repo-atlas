@@ -1,6 +1,6 @@
 # Entangld/use_my_llm
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Entangld/use_my_llm) · [官网](https://www.usemyllm.dev) · 组织维护
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Entangld/use_my_llm) · [官网](https://www.usemyllm.dev) · 组织维护
 
 **让用户为自己的 AI 应用接入自有模型端点的网关**
 
@@ -45,13 +45,13 @@ Use My LLM 在第三方应用与用户自选模型之间提供一层网关：用
 
 ```mermaid
 xychart-beta
-    title "Entangld/use_my_llm 星数(近 6 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-30"]
+    title "Entangld/use_my_llm 星数(近 7 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-30", "2026-12-31"]
     y-axis "stars" 9 --> 19
-    line [10, 11, 14, 15, 17, 18]
+    line [10, 11, 14, 15, 17, 18, 18]
 ```
 
-2026-12-19 10 → 2026-12-30 18（+8）
+2026-12-19 10 → 2026-12-31 18（+8）
 
 
 ---

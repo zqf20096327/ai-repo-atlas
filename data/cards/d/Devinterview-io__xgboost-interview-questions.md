@@ -1,6 +1,6 @@
 # Devinterview-io/xgboost-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/xgboost-interview-questions) · 组织维护
 
 **面向求职者的 XGBoost 面试问答集（36 题）**
 
@@ -44,12 +44,12 @@ Devinterview.io 维护的 XGBoost 面试准备知识库：以 36 个问答条目
 ```mermaid
 xychart-beta
     title "Devinterview-io/xgboost-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

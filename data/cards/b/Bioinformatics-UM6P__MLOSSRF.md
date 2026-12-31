@@ -1,6 +1,6 @@
 # Bioinformatics-UM6P/MLOSSRF
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 38 · Jupyter Notebook · 推送 2026-03-17 · [GitHub](https://github.com/Bioinformatics-UM6P/MLOSSRF) · [官网](https://doi.org/10.1016/j.atech.2026.101823) · 组织维护
 
 **论文伴生代码：ML 优化摩洛哥麦田氮磷钾施肥推荐**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Bioinformatics-UM6P/MLOSSRF 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 37 --> 40
     line [39, 38, 38]
 ```
 
-2026-11-30 39 → 2026-12-29 38（-1）
+2026-12-01 39 → 2026-12-31 38（-1）
 
 
 ---

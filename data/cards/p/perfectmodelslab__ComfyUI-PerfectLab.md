@@ -1,6 +1,6 @@
 # perfectmodelslab/ComfyUI-PerfectLab
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 29 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/perfectmodelslab/ComfyUI-PerfectLab) · [官网](https://registry.comfy.org/publishers/perfectmodelslab/nodes/comfyui-perfectlab) · 组织维护
 
 **ComfyUI 单节点摄影棚提示词构建器：一键生成多镜头拍摄提示词**
 
@@ -11,7 +11,7 @@ PerfectLab Studio 是一个 ComfyUI 自定义节点：在单一节点面板内�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ PerfectLab Studio 是一个 ComfyUI 自定义节点：在单一节点面板内�
 ```mermaid
 xychart-beta
     title "perfectmodelslab/ComfyUI-PerfectLab 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-28", "2026-12-31"]
     y-axis "stars" 26 --> 30
     line [27, 28, 29, 29]
 ```
 
-2026-11-30 27 → 2026-12-29 29（+2）
+2026-12-01 27 → 2026-12-31 29（+2）
 
 
 ---

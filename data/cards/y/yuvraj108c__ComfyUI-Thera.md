@@ -1,6 +1,6 @@
 # yuvraj108c/ComfyUI-Thera
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 37 · Python · 推送 2026-07-30 · [GitHub](https://github.com/yuvraj108c/ComfyUI-Thera) · 个人维护
 
 **ComfyUI 的 Thera 任意尺度超分辨率节点（非官方实现）**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "yuvraj108c/ComfyUI-Thera 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-30 37 → 2026-12-29 37（+0）
+2026-12-01 37 → 2026-12-31 37（+0）
 
 
 ---

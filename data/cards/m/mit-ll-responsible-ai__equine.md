@@ -1,6 +1,6 @@
 # mit-ll-responsible-ai/equine
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mit-ll-responsible-ai/equine) · [官网](https://mit-ll-responsible-ai.github.io/equine/) · 组织维护
 
 **PyTorch 神经网络不确定性量化库：输出校准概率与 OOD 分数**
 
@@ -11,7 +11,7 @@ MIT 林肯实验室维护的 Python 库，面向有监督标注任务中的深�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ MIT 林肯实验室维护的 Python 库，面向有监督标注任务中的深�
 ```mermaid
 xychart-beta
     title "mit-ll-responsible-ai/equine 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-30 20 → 2026-12-29 21（+1）
+2026-12-01 20 → 2026-12-31 21（+1）
 
 
 ---

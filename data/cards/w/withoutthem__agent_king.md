@@ -1,6 +1,6 @@
 # withoutthem/agent_king
 
-⭐ 5 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/withoutthem/agent_king) · 个人维护
+⭐ 5 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/withoutthem/agent_king) · 个人维护
 
 **macOS 桌面应用：编排 Claude Code/Codex 工人并行完成 TODO 任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "withoutthem/agent_king 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-30"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-31"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-12 4 → 2026-12-30 5（+1）
+2026-12-12 4 → 2026-12-31 5（+1）
 
 
 ---

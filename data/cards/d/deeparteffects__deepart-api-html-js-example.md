@@ -1,6 +1,6 @@
 # deeparteffects/deepart-api-html-js-example
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 34 · JavaScript · 推送 2026-04-01 · [GitHub](https://github.com/deeparteffects/deepart-api-html-js-example) · [官网](https://developer.deeparteffects.com) · 组织维护
 
 **Deep Art Effects 风格迁移 API 的 JavaScript 网页示例**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "deeparteffects/deepart-api-html-js-example 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-31 34（+0）
 
 
 ---

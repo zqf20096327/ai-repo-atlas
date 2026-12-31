@@ -1,6 +1,6 @@
 # williamjinq/naiwa
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/williamjinq/naiwa) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/williamjinq/naiwa) · 个人维护 · 中文 README
 
 **自托管在个人 Mac 上的开源助理，用 iPhone 指挥它干活**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "williamjinq/naiwa 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2026-12-30 3（+0）
+2026-12-28 3 → 2026-12-31 3（+0）
 
 
 ---

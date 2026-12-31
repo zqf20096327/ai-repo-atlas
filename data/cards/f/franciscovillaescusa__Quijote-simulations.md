@@ -1,6 +1,6 @@
 # franciscovillaescusa/Quijote-simulations
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 107 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/franciscovillaescusa/Quijote-simulations) · 个人维护
 
 **宇宙学 N 体模拟大型套件（README 迁移中）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "franciscovillaescusa/Quijote-simulations 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 106 --> 108
     line [107, 107]
 ```
 
-2026-11-30 107 → 2026-12-29 107（+0）
+2026-12-01 107 → 2026-12-31 107（+0）
 
 
 ---

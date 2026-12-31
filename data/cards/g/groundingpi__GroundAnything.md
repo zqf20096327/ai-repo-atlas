@@ -1,6 +1,6 @@
 # groundingpi/GroundAnything
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 133 · Python · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/groundingpi/GroundAnything) · [官网](https://groundingpi.github.io/groundanything/) · 组织维护 · 中文 README
 
 **4B 扩散视觉定位模型，输出框/点坐标与 OCR/GUI 定位**
 
@@ -11,7 +11,7 @@ GroundAnything 是一个 4B 参数的扩散式视觉定位模型，通过统一�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ GroundAnything 是一个 4B 参数的扩散式视觉定位模型，通过统一�
 ```mermaid
 xychart-beta
     title "groundingpi/GroundAnything 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-29"]
-    y-axis "stars" 126 --> 133
-    line [127, 128, 129, 130, 132, 132]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-31"]
+    y-axis "stars" 126 --> 134
+    line [127, 128, 129, 130, 132, 133]
 ```
 
-2026-11-30 127 → 2026-12-29 132（+5）
+2026-12-01 127 → 2026-12-31 133（+6）
 
 
 ---

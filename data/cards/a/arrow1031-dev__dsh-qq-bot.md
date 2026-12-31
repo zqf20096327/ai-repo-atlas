@@ -1,6 +1,6 @@
 # arrow1031-dev/dsh-qq-bot
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/arrow1031-dev/dsh-qq-bot) · 组织维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/arrow1031-dev/dsh-qq-bot) · 组织维护 · 中文 README
 
 **把 QQ 消息接入 DSH Agent 的 Cordis 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arrow1031-dev/dsh-qq-bot 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-18", "2026-12-21", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-18", "2026-12-21", "2026-12-31"]
     y-axis "stars" 10 --> 16
     line [11, 12, 13, 14, 15, 15]
 ```
 
-2026-12-01 11 → 2026-12-30 15（+4）
+2026-12-02 11 → 2026-12-31 15（+4）
 
 
 ---

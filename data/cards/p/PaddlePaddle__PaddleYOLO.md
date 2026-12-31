@@ -1,6 +1,6 @@
 # PaddlePaddle/PaddleYOLO
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 667 · Python · GPL-3.0 · 推送 2026-01-14 · [GitHub](https://github.com/PaddlePaddle/PaddleYOLO) · [官网](https://github.com/PaddlePaddle/PaddleYOLO) · 组织维护 · 中文 README
 
 **面向开发者的飞桨 YOLO 系列目标检测模型库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PaddlePaddle/PaddleYOLO 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 665 --> 668
     line [666, 667, 667]
 ```
 
-2026-11-30 666 → 2026-12-29 667（+1）
+2026-12-01 666 → 2026-12-31 667（+1）
 
 
 ---

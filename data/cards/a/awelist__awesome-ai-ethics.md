@@ -1,6 +1,6 @@
 # awelist/awesome-ai-ethics
 
-⭐ 16 · Python · 推送 2026-12-29 · [GitHub](https://github.com/awelist/awesome-ai-ethics) · [官网](https://lnktr.net/awesome) · 个人维护
+⭐ 16 · Python · 推送 2026-12-30 · [GitHub](https://github.com/awelist/awesome-ai-ethics) · [官网](https://lnktr.net/awesome) · 个人维护
 
 **AI 伦理资源清单：框架、工具、论文与学习资料策展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "awelist/awesome-ai-ethics 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-01 16 → 2026-12-30 16（+0）
+2026-12-02 16 → 2026-12-31 16（+0）
 
 
 ---

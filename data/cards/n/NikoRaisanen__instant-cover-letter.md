@@ -1,6 +1,6 @@
 # NikoRaisanen/instant-cover-letter
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 50 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/NikoRaisanen/instant-cover-letter) · [官网](https://instantcoverletter.dev/get-started) · 个人维护
 
 **求职者粘贴职位描述与技能摘要生成求职信的 Web 工具**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "NikoRaisanen/instant-cover-letter 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-30 50 → 2026-12-29 50（+0）
+2026-12-01 50 → 2026-12-31 50（+0）
 
 
 ---

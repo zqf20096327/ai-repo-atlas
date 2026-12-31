@@ -1,6 +1,6 @@
 # leandromineti/ml-feynman-experience
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 219 · Jupyter Notebook · MIT · 推送 2026-08-28 · [GitHub](https://github.com/leandromineti/ml-feynman-experience) · 个人维护
 
 **用 Python/NumPy/SciPy 从零实现统计与机器学习概念的笔记本合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "leandromineti/ml-feynman-experience 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 218 --> 220
     line [219, 219]
 ```
 
-2026-11-30 219 → 2026-12-29 219（+0）
+2026-12-01 219 → 2026-12-31 219（+0）
 
 
 ---

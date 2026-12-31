@@ -46,12 +46,12 @@ AML 是一个 TypeScript/JSX 框架，用于构建 AI agent 与多 agent 应用�
 ```mermaid
 xychart-beta
     title "we-are-singular/aml 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-30"]
+    x-axis ["2026-12-09", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-09 15 → 2026-12-30 15（+0）
+2026-12-09 15 → 2026-12-31 15（+0）
 
 
 ---

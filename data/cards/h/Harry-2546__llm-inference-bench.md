@@ -1,6 +1,6 @@
 # Harry-2546/llm-inference-bench
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Harry-2546/llm-inference-bench) · 个人维护
 
 **多 GPU LLM 推理服务基准测试工具集与方法论**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Harry-2546/llm-inference-bench 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 10 --> 18
-    line [11, 13, 17, 17]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 10 --> 22
+    line [11, 13, 17, 21]
 ```
 
-2026-12-26 11 → 2026-12-29 17（+6）
+2026-12-26 11 → 2026-12-31 21（+10）
 
 
 ---

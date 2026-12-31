@@ -1,6 +1,6 @@
 # KyujinHan/DBL-Diffusion
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · Python · 推送 2026-12-27 · [GitHub](https://github.com/KyujinHan/DBL-Diffusion) · 组织维护
 
 **视频对象插入与视频图层分解的扩散模型（ICLR 2027）**
 
@@ -46,12 +46,12 @@ POSTECH 计算机图形实验室提出的研究项目，用显式图层表示（
 ```mermaid
 xychart-beta
     title "KyujinHan/DBL-Diffusion 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-26", "2026-12-31"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-30 13 → 2026-12-29 15（+2）
+2026-12-01 13 → 2026-12-31 15（+2）
 
 
 ---

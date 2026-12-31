@@ -1,6 +1,6 @@
 # yuanshengbo8-sketch/douyin-fav-study
 
-⭐ 176 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/yuanshengbo8-sketch/douyin-fav-study) · [官网](https://github.com/yuanshengbo8-sketch/douyin-fav-study/releases/latest) · 个人维护 · 中文 README
+⭐ 177 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/yuanshengbo8-sketch/douyin-fav-study) · [官网](https://github.com/yuanshengbo8-sketch/douyin-fav-study/releases/latest) · 个人维护 · 中文 README
 
 **把抖音收藏视频/图文转为本地 AI 学习笔记的桌面工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yuanshengbo8-sketch/douyin-fav-study 星数(近 13 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 159 --> 177
-    line [160, 162, 165, 166, 168, 169, 170, 172, 173, 174, 175, 176, 176]
+    title "yuanshengbo8-sketch/douyin-fav-study 星数(近 12 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 161 --> 178
+    line [162, 165, 166, 168, 169, 170, 172, 173, 174, 175, 176, 177]
 ```
 
-2026-12-01 160 → 2026-12-30 176（+16）
+2026-12-02 162 → 2026-12-31 177（+15）
 
 
 ---

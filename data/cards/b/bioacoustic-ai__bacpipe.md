@@ -1,6 +1,6 @@
 # bioacoustic-ai/bacpipe
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 85 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/bioacoustic-ai/bacpipe) · [官网](bacpipe.siriusly.me) · 组织维护
 
 **给生物声学研究者一键运行深度学习模型生成嵌入与预测**
 
@@ -11,7 +11,7 @@ bacpipe 是一个生物声学深度学习流水线：输入音频数据集，运
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -47,12 +47,12 @@ bacpipe 是一个生物声学深度学习流水线：输入音频数据集，运
 ```mermaid
 xychart-beta
     title "bioacoustic-ai/bacpipe 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-12", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-12", "2026-12-17", "2026-12-31"]
     y-axis "stars" 80 --> 86
     line [81, 83, 84, 85, 85]
 ```
 
-2026-11-30 81 → 2026-12-29 85（+4）
+2026-12-01 81 → 2026-12-31 85（+4）
 
 
 ---

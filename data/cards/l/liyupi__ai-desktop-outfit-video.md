@@ -1,6 +1,6 @@
 # liyupi/ai-desktop-outfit-video
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 58 · Python · MIT · 推送 2026-09-20 · [GitHub](https://github.com/liyupi/ai-desktop-outfit-video) · 个人维护 · 中文 README
 
 **AI 桌面换装视频的提示词模板与 Agent Skill 教程仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "liyupi/ai-desktop-outfit-video 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 56 --> 59
     line [57, 58, 58]
 ```
 
-2026-11-30 57 → 2026-12-29 58（+1）
+2026-12-01 57 → 2026-12-31 58（+1）
 
 
 ---

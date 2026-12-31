@@ -1,6 +1,6 @@
 # qingchencloud/openclaw-standalone
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 37 · Shell · NOASSERTION · 推送 2026-07-14 · [GitHub](https://github.com/qingchencloud/openclaw-standalone) · [官网](https://github.com/qingchencloud/openclaw-standalone/releases) · 组织维护 · 中文 README
 
 **OpenClaw 零依赖跨平台预编译安装包分发器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | — |
+| 许可风险 | `dual` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qingchencloud/openclaw-standalone 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-30 37 → 2026-12-29 37（+0）
+2026-12-01 37 → 2026-12-31 37（+0）
 
 
 ---

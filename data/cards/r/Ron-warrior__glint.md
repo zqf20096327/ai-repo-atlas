@@ -1,6 +1,6 @@
 # Ron-warrior/glint
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Ron-warrior/glint) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Ron-warrior/glint) · 个人维护
 
 **在 Poco F6 手机上本地运行 Muse Glimmer 1.5 30B 的 Rust 推理引擎与 Android 应用**
 
@@ -40,6 +40,18 @@
 > L3: A from-scratch Rust inference engine and Android app for **Meta's Muse Glimmer 1.5 30B**,
 > L39: - `crates/glint-core` — engine: `q4.rs` kernels, `model.rs` forward pass, `store.rs`
 > L42: - `crates/glint` — CLI + OpenAI-compatible local server (`/v1/chat/completions`, SSE).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ron-warrior/glint 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

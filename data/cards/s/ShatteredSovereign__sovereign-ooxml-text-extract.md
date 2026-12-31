@@ -1,6 +1,6 @@
 # ShatteredSovereign/sovereign-ooxml-text-extract
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ShatteredSovereign/sovereign-ooxml-text-extract) · [官网](https://www.npmjs.com/package/sovereign-ooxml-text-extract) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ShatteredSovereign/sovereign-ooxml-text-extract) · [官网](https://www.npmjs.com/package/sovereign-ooxml-text-extract) · 个人维护
 
 **给 RAG/检索管线的 Node.js OOXML 文本抽取库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ShatteredSovereign/sovereign-ooxml-text-extract 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-24", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-30 3（+0）
+2026-12-24 3 → 2026-12-31 3（+0）
 
 
 ---

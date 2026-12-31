@@ -1,6 +1,6 @@
 # Co-Messi/supercut
 
-⭐ 29 · TypeScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/Co-Messi/supercut) · [官网](https://supercut-five.vercel.app) · 组织维护
+⭐ 30 · TypeScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/Co-Messi/supercut) · [官网](https://supercut-five.vercel.app) · 组织维护
 
 **AI 导演自动拍摄真实 Web 应用并生成产品发布视频的 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Co-Messi/supercut 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-30"]
-    y-axis "stars" 24 --> 30
-    line [25, 26, 27, 28, 29]
+    title "Co-Messi/supercut 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 24 --> 31
+    line [25, 26, 27, 28, 29, 30]
 ```
 
-2026-12-01 25 → 2026-12-30 29（+4）
+2026-12-02 25 → 2026-12-31 30（+5）
 
 
 ---

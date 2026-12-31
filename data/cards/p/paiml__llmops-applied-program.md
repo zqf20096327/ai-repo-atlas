@@ -40,6 +40,18 @@
 > L7: An 8-week, project-based, portfolio-first program on operationalizing Large Language Models (LLMOps). Build a real L
 > L58: ## 8-Week Syllabus
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "paiml/llmops-applied-program 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-30 14 → 2026-12-31 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `05aab3e1194b` · [字段定义](../../DATASET.md)*

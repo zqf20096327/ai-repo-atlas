@@ -1,6 +1,6 @@
 # OsamaAtiq12/ComfyUI-H3-Face-Editor
 
-⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/OsamaAtiq12/ComfyUI-H3-Face-Editor) · 组织维护
+⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/OsamaAtiq12/ComfyUI-H3-Face-Editor) · 组织维护
 
 **为 ComfyUI 用户提供 3D 面部编辑与 MiniMax H3 说话人视频生成节点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OsamaAtiq12/ComfyUI-H3-Face-Editor 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-30"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-26", "2026-12-31"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-26 4 → 2026-12-30 4（+0）
+2026-12-26 4 → 2026-12-31 5（+1）
 
 
 ---

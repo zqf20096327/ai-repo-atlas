@@ -45,12 +45,12 @@ lucidrains 对 NvidiaAI nGPT 论文的 PyTorch 实现，将表征学习置于超
 ```mermaid
 xychart-beta
     title "lucidrains/nGPT-pytorch 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-30"]
+    x-axis ["2026-12-23", "2026-12-31"]
     y-axis "stars" 298 --> 300
     line [299, 299]
 ```
 
-2026-12-23 299 → 2026-12-30 299（+0）
+2026-12-23 299 → 2026-12-31 299（+0）
 
 
 ---

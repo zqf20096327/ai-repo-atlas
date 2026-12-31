@@ -1,6 +1,6 @@
 # mertkayacs/tholos
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/mertkayacs/tholos) · [官网](https://tholos.mertkayacs.com) · 组织维护
 
 **本地 AI 助手共享工作区：定时任务、共享表格与逐操作审批**
 
@@ -11,7 +11,7 @@ Tholos 是运行在本地的一个 Python 进程加 SQLite 数据库的应用，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Tholos 是运行在本地的一个 Python 进程加 SQLite 数据库的应用，
 ```mermaid
 xychart-beta
     title "mertkayacs/tholos 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-28", "2026-12-31"]
+    y-axis "stars" 10 --> 20
+    line [11, 19]
 ```
 
-2026-12-28 11 → 2026-12-29 11（+0）
+2026-12-28 11 → 2026-12-31 19（+8）
 
 
 ---

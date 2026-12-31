@@ -1,6 +1,6 @@
 # meilisearch/meilisearch-dotnet
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 345 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/meilisearch/meilisearch-dotnet) · [官网](https://meilisearch.com) · 组织维护
 
 **Meilisearch 搜索引擎的 .NET/C# API 客户端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "meilisearch/meilisearch-dotnet 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-31"]
     y-axis "stars" 343 --> 346
-    line [344, 345, 344, 344]
+    line [344, 345, 344, 345]
 ```
 
-2026-11-30 344 → 2026-12-29 344（+0）
+2026-12-01 344 → 2026-12-31 345（+1）
 
 
 ---

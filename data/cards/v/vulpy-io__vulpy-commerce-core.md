@@ -1,6 +1,6 @@
 # vulpy-io/vulpy-commerce-core
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 127 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/vulpy-io/vulpy-commerce-core) · [官网](https://vulpy.io/commerce) · 组织维护
 
 **AI 助手 Fox 运营的开源电商全栈（Medusa v2 + Next.js + Payload CMS）**
 
@@ -11,7 +11,7 @@ Medusa v2 后端、Next.js 店面、Payload CMS 与自托管 Matomo 分析组成
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Medusa v2 后端、Next.js 店面、Payload CMS 与自托管 Matomo 分析组成
 ```mermaid
 xychart-beta
     title "vulpy-io/vulpy-commerce-core 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
     y-axis "stars" 125 --> 128
     line [126, 127, 127]
 ```
 
-2026-11-30 126 → 2026-12-29 127（+1）
+2026-12-01 126 → 2026-12-31 127（+1）
 
 
 ---

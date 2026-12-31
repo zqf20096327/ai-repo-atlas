@@ -1,6 +1,6 @@
 # No-Country-simulation/g9-br-team-09
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Jupyter Notebook · 推送 2026-08-18 · [GitHub](https://github.com/No-Country-simulation/g9-br-team-09) · [官网](https://energiai.vercel.app) · 组织维护
 
 **全栈能源消费分析 MVP：五项输入输出效率分类与建议**
 
@@ -46,12 +46,12 @@ Hackathon ONE G9-BR 团队交付的全栈 MVP：用户填写五项用电特征�
 ```mermaid
 xychart-beta
     title "No-Country-simulation/g9-br-team-09 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

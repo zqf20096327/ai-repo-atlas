@@ -1,6 +1,6 @@
 # Shrouk-Sharaf/car-price-analysis
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Jupyter Notebook · 推送 2026-01-30 · [GitHub](https://github.com/Shrouk-Sharaf/car-price-analysis) · 个人维护
 
 **11,914 辆车的价格探索性分析与市场细分项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Shrouk-Sharaf/car-price-analysis 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

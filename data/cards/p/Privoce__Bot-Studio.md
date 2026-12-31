@@ -1,6 +1,6 @@
 # Privoce/Bot-Studio
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 299 · TypeScript · 推送 2026-11-12 · [GitHub](https://github.com/Privoce/Bot-Studio) · [官网](https://bot-studio.com) · 组织维护
 
 **测试 OpenAI GPT 模型的开源聊天界面仪表盘**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "Privoce/Bot-Studio 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 298 --> 300
     line [299, 299]
 ```
 
-2026-11-30 299 → 2026-12-29 299（+0）
+2026-12-01 299 → 2026-12-31 299（+0）
 
 
 ---

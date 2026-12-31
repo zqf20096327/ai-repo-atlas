@@ -1,6 +1,6 @@
 # OutSystems/outsystems11-mcp
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 47 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/OutSystems/outsystems11-mcp) · 组织维护
 
 **让编程 Agent 读取和演化 OutSystems 11 应用的 MCP 技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OutSystems/outsystems11-mcp 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 37 --> 46
-    line [38, 40, 42, 44, 45, 45]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-31"]
+    y-axis "stars" 37 --> 48
+    line [38, 40, 42, 44, 45, 47]
 ```
 
-2026-11-30 38 → 2026-12-29 45（+7）
+2026-12-01 38 → 2026-12-31 47（+9）
 
 
 ---

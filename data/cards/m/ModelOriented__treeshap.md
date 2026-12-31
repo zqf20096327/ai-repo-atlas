@@ -1,6 +1,6 @@
 # ModelOriented/treeshap
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 106 · R · GPL-3.0 · 推送 2026-05-13 · [GitHub](https://github.com/ModelOriented/treeshap) · [官网](https://modeloriented.github.io/treeshap/) · 组织维护
 
 **R 包：用 TreeSHAP 算法为树集成模型计算 SHAP 值**
 
@@ -11,7 +11,7 @@ R 语言包，实现 TreeSHAP 算法为树集成模型计算 SHAP 值与交互�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ R 语言包，实现 TreeSHAP 算法为树集成模型计算 SHAP 值与交互�
 ```mermaid
 xychart-beta
     title "ModelOriented/treeshap 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-26", "2026-12-31"]
     y-axis "stars" 105 --> 108
     line [106, 107, 106, 106]
 ```
 
-2026-11-30 106 → 2026-12-29 106（+0）
+2026-12-01 106 → 2026-12-31 106（+0）
 
 
 ---

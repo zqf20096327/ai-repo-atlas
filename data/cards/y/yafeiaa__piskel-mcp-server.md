@@ -1,6 +1,6 @@
 # yafeiaa/piskel-mcp-server
 
-⭐ 39 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/yafeiaa/piskel-mcp-server) · [官网](https://yafeiaa.github.io/piskel-mcp-server/) · 个人维护 · 中文 README
+⭐ 39 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/yafeiaa/piskel-mcp-server) · [官网](https://yafeiaa.github.io/piskel-mcp-server/) · 个人维护 · 中文 README
 
 **让 AI 助手经 MCP 协议创建与操作像素画的 Piskel 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yafeiaa/piskel-mcp-server 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-26", "2026-12-31"]
     y-axis "stars" 17 --> 41
     line [19, 20, 35, 36, 37, 38, 39, 39]
 ```
 
-2026-12-01 19 → 2026-12-30 39（+20）
+2026-12-02 19 → 2026-12-31 39（+20）
 
 
 ---

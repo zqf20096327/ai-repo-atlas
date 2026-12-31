@@ -1,6 +1,6 @@
 # midea-ai/Aidget
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 186 · Python · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/midea-ai/Aidget) · 组织维护 · 中文 README
 
 **面向边端 MCU/RTOS 的推理引擎与模型转换工具链**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "midea-ai/Aidget 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 185 --> 187
     line [186, 186]
 ```
 
-2026-11-30 186 → 2026-12-29 186（+0）
+2026-12-01 186 → 2026-12-31 186（+0）
 
 
 ---

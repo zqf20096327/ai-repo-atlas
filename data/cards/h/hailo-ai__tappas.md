@@ -1,6 +1,6 @@
 # hailo-ai/tappas
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 205 · C++ · LGPL-2.1 · 推送 2026-12-08 · [GitHub](https://github.com/hailo-ai/tappas) · [官网](http://hailo.ai/) · 组织维护
 
 **为使用 Hailo 硬件的系统提供视频 AI 流水线构建基础设施**
 
@@ -11,7 +11,7 @@ TAPPAS 是 Hailo 面向视频处理的流水线基础设施，提供 GStreamer �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-2.1 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ TAPPAS 是 Hailo 面向视频处理的流水线基础设施，提供 GStreamer �
 ```mermaid
 xychart-beta
     title "hailo-ai/tappas 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 204 --> 206
     line [205, 205]
 ```
 
-2026-11-30 205 → 2026-12-29 205（+0）
+2026-12-01 205 → 2026-12-31 205（+0）
 
 
 ---

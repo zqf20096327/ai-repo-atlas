@@ -1,6 +1,6 @@
 # apogex/corbase
 
-⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/apogex/corbase) · [官网](https://corbase.app) · 个人维护
+⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/apogex/corbase) · [官网](https://corbase.app) · 个人维护
 
 **给 Apple Watch 用户的本地化健康/训练数据分析桌面应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "apogex/corbase 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    title "apogex/corbase 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 4 --> 18
-    line [5, 17]
+    line [5, 17, 17]
 ```
 
-2026-12-28 5 → 2026-12-30 17（+12）
+2026-12-28 5 → 2026-12-31 17（+12）
 
 
 ---

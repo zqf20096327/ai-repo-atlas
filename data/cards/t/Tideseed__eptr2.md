@@ -1,6 +1,6 @@
 # Tideseed/eptr2
 
-⭐ 40 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Tideseed/eptr2) · [官网](https://robokami.com) · 组织维护
+⭐ 40 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Tideseed/eptr2) · [官网](https://robokami.com) · 组织维护
 
 **土耳其电力/天然气市场数据的 Python API 客户端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Tideseed/eptr2 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
     y-axis "stars" 38 --> 41
     line [39, 40, 40]
 ```
 
-2026-12-01 39 → 2026-12-30 40（+1）
+2026-12-02 39 → 2026-12-31 40（+1）
 
 
 ---

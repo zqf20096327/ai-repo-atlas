@@ -1,6 +1,6 @@
 # tarkven/inkpair
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/tarkven/inkpair) · [官网](https://tryinkpair.pages.dev) · 个人维护
+⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/tarkven/inkpair) · [官网](https://tryinkpair.pages.dev) · 个人维护
 
 **面向学习者的实时语音白板，AI 边讲解边同步作画**
 
@@ -41,6 +41,18 @@
 > L3:  Open-source voice &amp; text AI whiteboard where an AI teammate draws in sync as it explains.
 > L20: - **Synced Story (Plan-then-Speak Lockstep):** For typed prompts, walkthroughs, and explanations, Inkpair plans a m
 > L24: - **BYOK & 100% Local Stack:** Save your own `GEMINI_API_KEY` or `OPENAI_API_KEY` locally in the browser, or point 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tarkven/inkpair 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # andreasMazur/geoconv
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 38 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/andreasMazur/geoconv) · 个人维护
 
 **给研究者在3D曲面上做端到端深度学习的Python库**
 
@@ -11,7 +11,7 @@ GeoConv 提供在 3D 弯曲曲面上做深度学习的端到端工具，分为�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ GeoConv 提供在 3D 弯曲曲面上做深度学习的端到端工具，分为�
 ```mermaid
 xychart-beta
     title "andreasMazur/geoconv 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-30 38 → 2026-12-29 38（+0）
+2026-12-01 38 → 2026-12-31 38（+0）
 
 
 ---

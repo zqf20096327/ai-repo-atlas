@@ -1,6 +1,6 @@
 # Shishir-ip/ModelBridge
 
-⭐ 3 · Kotlin · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Shishir-ip/ModelBridge) · 个人维护
+⭐ 4 · Kotlin · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Shishir-ip/ModelBridge) · 个人维护
 
 **把 Android 手机变成本地 AI API 网关：多密钥池自动限流切换**
 
@@ -41,6 +41,18 @@
 > L23: ModelBridge keeps **all your keys from all your providers** on your phone and serves them through **one local endpo
 > L54: - **15 provider presets + custom** — Gemini, Groq, OpenRouter, OpenAI, Anthropic, Mistral, DeepSeek, Together, Cere
 > L58: - **Speaks 3 client protocols** — OpenAI, Anthropic and Gemini request/response formats, with streaming (SSE) and t
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Shishir-ip/ModelBridge 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

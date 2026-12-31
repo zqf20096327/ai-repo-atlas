@@ -1,6 +1,6 @@
 # open-rollout/tokin
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 164 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/open-rollout/tokin) · 组织维护
 
 **让任意 agent harness 以 token 级会话接入推理引擎**
 
@@ -11,7 +11,7 @@ tokin 是一个位于 agent harness 与推理引擎之间的网关服务：harne
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ tokin 是一个位于 agent harness 与推理引擎之间的网关服务：harne
 ```mermaid
 xychart-beta
     title "open-rollout/tokin 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 162 --> 165
     line [163, 164, 164]
 ```
 
-2026-11-30 163 → 2026-12-29 164（+1）
+2026-12-01 163 → 2026-12-31 164（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mlalma/MisakiSwift
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 36 · Swift · Apache-2.0 · 推送 2026-06-30 · [GitHub](https://github.com/mlalma/MisakiSwift) · 个人维护
 
 **Apple 平台的英语 G2P 库，为 Kokoro TTS 生成音素**
 
@@ -11,7 +11,7 @@ Misaki G2P 的 Swift 移植库，将英文文本转换为音素表示，供 Koko
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Misaki G2P 的 Swift 移植库，将英文文本转换为音素表示，供 Koko
 ```mermaid
 xychart-beta
     title "mlalma/MisakiSwift 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36]
 ```
 
-2026-11-30 34 → 2026-12-29 35（+1）
+2026-12-01 34 → 2026-12-31 36（+2）
 
 
 ---

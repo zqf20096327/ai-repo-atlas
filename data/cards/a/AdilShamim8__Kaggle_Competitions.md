@@ -1,6 +1,6 @@
 # AdilShamim8/Kaggle_Competitions
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Jupyter Notebook · MIT · 推送 2026-08-21 · [GitHub](https://github.com/AdilShamim8/Kaggle_Competitions) · [官网](https://www.kaggle.com/adilshamim8/competitions) · 个人维护
 
 **Kaggle 竞赛解法与笔记本集合，供数据科学学习者参考**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "AdilShamim8/Kaggle_Competitions 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-24 10 → 2026-12-29 10（+0）
+2026-12-24 10 → 2026-12-31 10（+0）
 
 
 ---

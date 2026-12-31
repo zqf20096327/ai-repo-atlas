@@ -1,6 +1,6 @@
 # microsoft/Mnemis
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 108 · Python · MIT · 推送 2026-04-14 · [GitHub](https://github.com/microsoft/Mnemis) · 组织维护
 
 **论文官方仓库：面向 LLM 长期记忆的双路检索框架**
 
@@ -11,7 +11,7 @@ ACL 2026 论文 Mnemis 的官方代码仓库，作者来自 Microsoft。框架�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ ACL 2026 论文 Mnemis 的官方代码仓库，作者来自 Microsoft。框架�
 ```mermaid
 xychart-beta
     title "microsoft/Mnemis 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 107 --> 109
     line [108, 108]
 ```
 
-2026-11-30 108 → 2026-12-29 108（+0）
+2026-12-01 108 → 2026-12-31 108（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Reh1t/reel-pipeline
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/Reh1t/reel-pipeline) · [官网](https://reh1t.github.io/reel-pipeline/) · 个人维护
+⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Reh1t/reel-pipeline) · [官网](https://reh1t.github.io/reel-pipeline/) · 个人维护
 
 **本地运行的产 品发布视频生成流水线：写稿、配音并动画化**
 
@@ -39,6 +39,18 @@
 
 > L13:  Made start to finish by reel-pipeline. It read the product page, wrote the story, voiced and
 > L31: - **$0 per video.** Everything runs on your computer. No subscriptions, no accounts, no API keys.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Reh1t/reel-pipeline 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
 
 
 ---

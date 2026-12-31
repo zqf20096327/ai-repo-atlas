@@ -1,6 +1,6 @@
 # Grupo-OpenCV-BR/tutoriais-tecnologia
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 155 · 推送 2026-10-26 · [GitHub](https://github.com/Grupo-OpenCV-BR/tutoriais-tecnologia) · 组织维护
 
 **计算机视觉与图像处理学习教程站（巴西社区）**
 
@@ -44,12 +44,12 @@ OpenCVismo 巴西社区维护的 MkDocs 文档站点，收录计算机视觉与�
 ```mermaid
 xychart-beta
     title "Grupo-OpenCV-BR/tutoriais-tecnologia 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 153 --> 156
     line [154, 155, 155]
 ```
 
-2026-11-30 154 → 2026-12-29 155（+1）
+2026-12-01 154 → 2026-12-31 155（+1）
 
 
 ---

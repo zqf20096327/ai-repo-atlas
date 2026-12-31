@@ -1,6 +1,6 @@
 # veyralabsgroup/webcloner
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · JavaScript · 推送 2026-06-08 · [GitHub](https://github.com/veyralabsgroup/webcloner) · 组织维护
 
 **给 Claude Code 等 AI 编码 agent 用的网页视觉克隆技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "veyralabsgroup/webcloner 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-28 10 → 2026-12-29 10（+0）
+2026-12-28 10 → 2026-12-31 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # imkoushal/fake-news-detector-ai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-08-31 · [GitHub](https://github.com/imkoushal/fake-news-detector-ai) · 个人维护
 
 **面向普通用户的多渠道假新闻检测系统（Web/Telegram/Android）**
 
@@ -11,7 +11,7 @@ VerifAI 通过两层机制检测虚假新闻：一是 5 模型投票集成（LR/
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ VerifAI 通过两层机制检测虚假新闻：一是 5 模型投票集成（LR/
 ```mermaid
 xychart-beta
     title "imkoushal/fake-news-detector-ai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

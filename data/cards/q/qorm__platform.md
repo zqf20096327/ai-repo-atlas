@@ -1,6 +1,6 @@
 # qorm/platform
 
-⭐ 40 · Go · MIT · 推送 2026-08-21 · [GitHub](https://github.com/qorm/platform) · [官网](https://qorm.com) · 组织维护 · 中文 README
+⭐ 39 · Go · MIT · 推送 2026-08-21 · [GitHub](https://github.com/qorm/platform) · [官网](https://qorm.com) · 组织维护 · 中文 README
 
 **面向 AI agent 的声明式 JSON UI 跨平台应用运行时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "qorm/platform 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 39 --> 42
-    line [40, 41, 40, 40]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 38 --> 42
+    line [40, 41, 40, 39]
 ```
 
-2026-12-01 40 → 2026-12-30 40（+0）
+2026-12-02 40 → 2026-12-31 39（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # seasonjs/stable-diffusion
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 72 · Go · MIT · 推送 2026-06-08 · [GitHub](https://github.com/seasonjs/stable-diffusion) · [官网](https://pkg.go.dev/github.com/seasonjs/stable-diffusion) · 个人维护
 
 **纯 Go 封装 stable-diffusion.cpp，跨平台文生图/图生图推理**
 
@@ -11,7 +11,7 @@ sd.go 是 stable-diffusion.cpp（基于 ggml）的纯 Go（无 cgo）封装库�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ sd.go 是 stable-diffusion.cpp（基于 ggml）的纯 Go（无 cgo）封装库�
 ```mermaid
 xychart-beta
     title "seasonjs/stable-diffusion 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 71 --> 73
     line [72, 72]
 ```
 
-2026-11-30 72 → 2026-12-29 72（+0）
+2026-12-01 72 → 2026-12-31 72（+0）
 
 
 ---

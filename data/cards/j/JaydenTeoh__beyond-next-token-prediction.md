@@ -1,6 +1,6 @@
 # JaydenTeoh/beyond-next-token-prediction
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 44 · 推送 2026-11-22 · [GitHub](https://github.com/JaydenTeoh/beyond-next-token-prediction) · 个人维护
 
 **超越下一词预测的语言模型研究论文策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JaydenTeoh/beyond-next-token-prediction 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
     y-axis "stars" 42 --> 45
     line [43, 44, 44]
 ```
 
-2026-11-30 43 → 2026-12-29 44（+1）
+2026-12-01 43 → 2026-12-31 44（+1）
 
 
 ---

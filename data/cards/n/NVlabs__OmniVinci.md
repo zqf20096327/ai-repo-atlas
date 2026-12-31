@@ -1,6 +1,6 @@
 # NVlabs/OmniVinci
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 682 · Python · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/NVlabs/OmniVinci) · [官网](https://nvlabs.github.io/OmniVinci/) · 组织维护
 
 **NVIDIA 开源全模态 LLM：视觉、音频、语言联合理解**
 
@@ -11,7 +11,7 @@ NVIDIA 研究团队发布的全模态大语言模型（ICLR 2026 投稿，arXiv:
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NVIDIA 研究团队发布的全模态大语言模型（ICLR 2026 投稿，arXiv:
 ```mermaid
 xychart-beta
     title "NVlabs/OmniVinci 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-17", "2026-12-31"]
     y-axis "stars" 680 --> 683
-    line [681, 682, 681, 681]
+    line [681, 682, 681, 682]
 ```
 
-2026-11-30 681 → 2026-12-29 681（+0）
+2026-12-01 681 → 2026-12-31 682（+1）
 
 
 ---

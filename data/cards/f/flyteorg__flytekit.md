@@ -1,6 +1,6 @@
 # flyteorg/flytekit
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 323 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/flyteorg/flytekit) · [官网](https://docs.flyte.org/en/latest/api/flytekit/docs_index.html) · 组织维护
 
 **Flyte 工作流的 Python SDK：编写、测试、部署任务与工作流**
 
@@ -11,7 +11,7 @@ Flytekit 是构建在 Flyte 之上的 Python SDK，用于编写、测试、部�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Flytekit 是构建在 Flyte 之上的 Python SDK，用于编写、测试、部�
 ```mermaid
 xychart-beta
     title "flyteorg/flytekit 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 321 --> 324
     line [322, 323, 323]
 ```
 
-2026-11-30 322 → 2026-12-29 323（+1）
+2026-12-01 322 → 2026-12-31 323（+1）
 
 
 ---

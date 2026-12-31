@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zongmin-yu/semantic-scholar-fastmcp-mcp-server 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
+    title "zongmin-yu/semantic-scholar-fastmcp-mcp-server 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-30", "2026-12-31"]
     y-axis "stars" 165 --> 169
-    line [166, 167, 168]
+    line [166, 167, 168, 168]
 ```
 
-2026-12-01 166 → 2026-12-30 168（+2）
+2026-12-02 166 → 2026-12-31 168（+2）
 
 
 ---

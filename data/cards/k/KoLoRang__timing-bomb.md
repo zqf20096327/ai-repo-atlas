@@ -1,6 +1,6 @@
 # KoLoRang/timing-bomb
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · Swift · 推送 2026-12-14 · [GitHub](https://github.com/KoLoRang/timing-bomb) · [官网](https://kolorang.github.io/timing-bomb/) · 个人维护 · 中文 README
 
 **macOS 本地自动化编排器，可视化流程+定时+文件监听+AI Agent 接入**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "KoLoRang/timing-bomb 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # awelist/awesome-prompt-engineering
 
-⭐ 257 · Python · 推送 2026-12-29 · [GitHub](https://github.com/awelist/awesome-prompt-engineering) · [官网](https://lnktr.net/awesome) · 个人维护
+⭐ 257 · Python · 推送 2026-12-30 · [GitHub](https://github.com/awelist/awesome-prompt-engineering) · [官网](https://lnktr.net/awesome) · 个人维护
 
 **大模型提示工程资源的策展清单：指南/课程/工具/论文**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "awelist/awesome-prompt-engineering 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-26", "2026-12-30"]
+    title "awelist/awesome-prompt-engineering 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-12", "2026-12-26", "2026-12-30", "2026-12-31"]
     y-axis "stars" 254 --> 258
-    line [255, 256, 257, 256, 257]
+    line [255, 256, 257, 256, 257, 257]
 ```
 
-2026-12-01 255 → 2026-12-30 257（+2）
+2026-12-02 255 → 2026-12-31 257（+2）
 
 
 ---

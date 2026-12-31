@@ -1,6 +1,6 @@
 # DerwenAI/strwythura
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 235 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/DerwenAI/strwythura) · [官网](https://blog.derwen.ai/strwythura-2a8007af3682?source=friends_link&sk=93eb7dcce1f48206162e1f69a0f57661) · 组织维护
 
 **教程与 Python 库：从结构化/非结构化来源构建实体消解知识图谱**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DerwenAI/strwythura 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 233 --> 235
-    line [234, 234]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 233 --> 236
+    line [234, 235]
 ```
 
-2026-11-30 234 → 2026-12-29 234（+0）
+2026-12-01 234 → 2026-12-31 235（+1）
 
 
 ---

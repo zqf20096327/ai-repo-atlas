@@ -1,6 +1,6 @@
 # sunmughan/Conzyx
 
-⭐ 10 · Kotlin · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sunmughan/Conzyx) · [官网](https://codeair.tech) · 个人维护
+⭐ 10 · Kotlin · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sunmughan/Conzyx) · [官网](https://codeair.tech) · 个人维护
 
 **Android 上的 AI 移动 IDE：手机端 Linux 终端+多智能体编码团队**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sunmughan/Conzyx 星数(近 4 点)"
-    x-axis ["2026-10-18", "2026-10-19", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-10-18", "2026-10-19", "2026-12-27", "2026-12-31"]
     y-axis "stars" 3 --> 11
     line [4, 5, 10, 10]
 ```
 
-2026-10-18 4 → 2026-12-30 10（+6）
+2026-10-18 4 → 2026-12-31 10（+6）
 
 
 ---

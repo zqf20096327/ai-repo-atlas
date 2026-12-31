@@ -1,6 +1,6 @@
 # nanofatdog/video-to-prompt
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-05-26 · [GitHub](https://github.com/nanofatdog/video-to-prompt) · 个人维护
 
 **从视频抽取帧并生成 AI 绘图提示词的 WebUI/CLI 工具**
 
@@ -11,7 +11,7 @@ Gradio Web 应用 + CLI：从上传视频中抽帧，发送到 llama.cpp 视觉�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Gradio Web 应用 + CLI：从上传视频中抽帧，发送到 llama.cpp 视觉�
 ```mermaid
 xychart-beta
     title "nanofatdog/video-to-prompt 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

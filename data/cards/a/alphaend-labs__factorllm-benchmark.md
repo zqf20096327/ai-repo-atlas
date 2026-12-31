@@ -41,6 +41,18 @@
 > L21: |**Hard**|50|Open-ended factor mining: 22 questions derived from research reports, 28 combining factors from public
 > L23: Both **OpenAI-compatible APIs** and **local Hugging Face / ModelScope weights**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alphaend-labs/factorllm-benchmark 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5561853b499f` · [字段定义](../../DATASET.md)*

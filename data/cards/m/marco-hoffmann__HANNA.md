@@ -1,6 +1,6 @@
 # marco-hoffmann/HANNA
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-05-07 · [GitHub](https://github.com/marco-hoffmann/HANNA) · 组织维护
 
 **预测多元混合物相平衡（VLE/LLE）的机器学习过量吉布斯能模型**
 
@@ -11,7 +11,7 @@ HANNA 是一个基于机器学习的过量吉布斯能（excess Gibbs energy）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ HANNA 是一个基于机器学习的过量吉布斯能（excess Gibbs energy）�
 ```mermaid
 xychart-beta
     title "marco-hoffmann/HANNA 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-30 21 → 2026-12-29 22（+1）
+2026-12-01 21 → 2026-12-31 22（+1）
 
 
 ---

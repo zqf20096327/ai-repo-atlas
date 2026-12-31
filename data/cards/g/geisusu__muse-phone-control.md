@@ -1,6 +1,6 @@
 # geisusu/muse-phone-control
 
-⭐ 18 · Kotlin · MIT · 推送 2026-12-05 · [GitHub](https://github.com/geisusu/muse-phone-control) · 个人维护 · 中文 README
+⭐ 19 · Kotlin · MIT · 推送 2026-12-05 · [GitHub](https://github.com/geisusu/muse-phone-control) · 个人维护 · 中文 README
 
 **让 Muse agent 经隧道操控用户自有手机/电脑的 Skill+安装器**
 
@@ -46,12 +46,12 @@ muse-phone-control 提供一个 Skill（仓库根目录即 SKILL.md）与一键�
 ```mermaid
 xychart-beta
     title "geisusu/muse-phone-control 星数(近 10 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 2 --> 19
-    line [3, 5, 6, 8, 11, 15, 16, 17, 18, 18]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 2 --> 20
+    line [3, 5, 6, 8, 11, 15, 16, 17, 18, 19]
 ```
 
-2026-12-05 3 → 2026-12-30 18（+15）
+2026-12-05 3 → 2026-12-31 19（+16）
 
 
 ---

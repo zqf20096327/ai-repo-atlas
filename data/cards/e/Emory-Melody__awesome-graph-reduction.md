@@ -1,6 +1,6 @@
 # Emory-Melody/awesome-graph-reduction
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 189 · 推送 2026-11-19 · [GitHub](https://github.com/Emory-Melody/awesome-graph-reduction) · [官网](https://arxiv.org/abs/2402.03358) · 组织维护
 
 **图缩减（浓缩/粗化/稀疏化）论文清单，服务 GNN 研究者**
 
@@ -45,12 +45,12 @@ IJCAI 2024 综述配套的论文清单，收录图缩减领域论文，按图浓
 ```mermaid
 xychart-beta
     title "Emory-Melody/awesome-graph-reduction 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
     y-axis "stars" 188 --> 191
     line [190, 189, 189]
 ```
 
-2026-11-30 190 → 2026-12-29 189（-1）
+2026-12-01 190 → 2026-12-31 189（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # hnaymyh123-henry/claude-dev-skill
 
-⭐ 106 · MIT · 推送 2026-05-27 · [GitHub](https://github.com/hnaymyh123-henry/claude-dev-skill) · [官网](https://github.com/hnaymyh123-henry/claude-dev-skill) · 个人维护 · 中文 README
+⭐ 105 · MIT · 推送 2026-05-27 · [GitHub](https://github.com/hnaymyh123-henry/claude-dev-skill) · [官网](https://github.com/hnaymyh123-henry/claude-dev-skill) · 个人维护 · 中文 README
 
 **让 Claude Code 扮演 Tech Lead 的多 Agent 开发 SOP 技能**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hnaymyh123-henry/claude-dev-skill 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "hnaymyh123-henry/claude-dev-skill 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 104 --> 107
-    line [105, 106]
+    line [105, 106, 105]
 ```
 
-2026-12-01 105 → 2026-12-30 106（+1）
+2026-12-02 105 → 2026-12-31 105（+0）
 
 
 ---

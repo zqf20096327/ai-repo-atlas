@@ -1,6 +1,6 @@
 # ilsilfverskiold/Awesome-LLM-Resources-List
 
-⭐ 563 · Python · 推送 2026-10-28 · [GitHub](https://github.com/ilsilfverskiold/Awesome-LLM-Resources-List) · 个人维护
+⭐ 562 · Python · 推送 2026-10-28 · [GitHub](https://github.com/ilsilfverskiold/Awesome-LLM-Resources-List) · 个人维护
 
 **面向应用 AI 工程的 LLM 工具与资源策展对比清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ilsilfverskiold/Awesome-LLM-Resources-List 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
+    title "ilsilfverskiold/Awesome-LLM-Resources-List 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-30", "2026-12-31"]
     y-axis "stars" 560 --> 564
-    line [561, 562, 563]
+    line [561, 562, 563, 562]
 ```
 
-2026-12-01 561 → 2026-12-30 563（+2）
+2026-12-02 561 → 2026-12-31 562（+1）
 
 
 ---

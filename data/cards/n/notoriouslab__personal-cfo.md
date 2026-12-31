@@ -1,6 +1,6 @@
 # notoriouslab/personal-cfo
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-04-02 · [GitHub](https://github.com/notoriouslab/personal-cfo) · 组织维护 · 中文 README
 
 **给非专业投资人的本地确定性退休轨道监控工具**
 
@@ -11,7 +11,7 @@ Python CLI 参考实现：读取银行账单（CSV / Markdown+JSON / 手写 pipe
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Python CLI 参考实现：读取银行账单（CSV / Markdown+JSON / 手写 pipe
 ```mermaid
 xychart-beta
     title "notoriouslab/personal-cfo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

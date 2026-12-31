@@ -1,6 +1,6 @@
 # intelligentnode/Intelli
 
-⭐ 55 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/intelligentnode/Intelli) · [官网](https://intellinode.ai) · 组织维护
+⭐ 56 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/intelligentnode/Intelli) · [官网](https://intellinode.ai) · 组织维护
 
 **统一接入多模型的聊天机器人与 AI Agent 工作流框架**
 
@@ -47,12 +47,12 @@ Python 框架，用于创建聊天机器人与 AI agent 工作流：通过统一
 ```mermaid
 xychart-beta
     title "intelligentnode/Intelli 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 54 --> 56
-    line [55, 55]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 54 --> 57
+    line [55, 56]
 ```
 
-2026-12-01 55 → 2026-12-30 55（+0）
+2026-12-02 55 → 2026-12-31 56（+1）
 
 
 ---

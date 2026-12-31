@@ -1,6 +1,6 @@
 # operand/agency
 
-⭐ 492 · Python · MIT · 推送 2026-06-10 · [GitHub](https://github.com/operand/agency) · [官网](https://createwith.agency) · 组织维护
+⭐ 493 · Python · MIT · 推送 2026-06-10 · [GitHub](https://github.com/operand/agency) · [官网](https://createwith.agency) · 组织维护
 
 **Python Actor 模型框架：构建 agent 集成系统**
 
@@ -45,12 +45,12 @@ Agency 是一个 Python 库，提供基于 Actor 模型的框架，用于创建 
 ```mermaid
 xychart-beta
     title "operand/agency 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-30"]
-    y-axis "stars" 489 --> 493
-    line [490, 491, 492, 492]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-31"]
+    y-axis "stars" 489 --> 494
+    line [490, 491, 492, 493]
 ```
 
-2026-12-01 490 → 2026-12-30 492（+2）
+2026-12-02 490 → 2026-12-31 493（+3）
 
 
 ---

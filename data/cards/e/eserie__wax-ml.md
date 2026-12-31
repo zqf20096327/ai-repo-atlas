@@ -1,6 +1,6 @@
 # eserie/wax-ml
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 64 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/eserie/wax-ml) · [官网](https://eserie.github.io/wax-ml/) · 个人维护
 
 **面向流数据与时间序列的 JAX 机器学习研究库**
 
@@ -11,7 +11,7 @@ WAX-ML 是研究导向的 Python 库，基于 JAX 与 Haiku 函数式范式，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ WAX-ML 是研究导向的 Python 库，基于 JAX 与 Haiku 函数式范式，�
 ```mermaid
 xychart-beta
     title "eserie/wax-ml 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-11-30 64 → 2026-12-29 64（+0）
+2026-12-01 64 → 2026-12-31 64（+0）
 
 
 ---

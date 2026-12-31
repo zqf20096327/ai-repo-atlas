@@ -1,6 +1,6 @@
 # PassByYou888/LingoFuse-pasAgent
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 14 · Pascal · MIT · 推送 2026-12-27 · [GitHub](https://github.com/PassByYou888/LingoFuse-pasAgent) · [官网](https://github.com/PassByYou888/Z-AgentHub) · 组织维护 · 中文 README
 
 **Z-AgentHub 的 Pascal 官方客户端：让存量 Pascal 桌面工具接入 Agent 能力**
 
@@ -11,7 +11,7 @@ Pascal（Delphi/Free Pascal）v1 线的 Z-AgentHub 官方客户端与原生工�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Pascal（Delphi/Free Pascal）v1 线的 Z-AgentHub 官方客户端与原生工�
 ```mermaid
 xychart-beta
     title "PassByYou888/LingoFuse-pasAgent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # dapinderk-2408/YOLOBirDrone
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 25 · 推送 2026-10-26 · [GitHub](https://github.com/dapinderk-2408/YOLOBirDrone) · 组织维护
 
 **鸟类 vs 无人机检测数据集与 YOLO 框架论文配套仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "dapinderk-2408/YOLOBirDrone 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-30 24 → 2026-12-29 25（+1）
+2026-12-01 24 → 2026-12-31 25（+1）
 
 
 ---

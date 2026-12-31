@@ -1,6 +1,6 @@
 # doubletwisted/ComfyUI-Spool
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · JavaScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/doubletwisted/ComfyUI-Spool) · 个人维护
 
 **给 ComfyUI 用户加视频时间线的生成式影片工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "doubletwisted/ComfyUI-Spool 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-28", "2026-12-31"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-30 14 → 2026-12-29 16（+2）
+2026-12-01 14 → 2026-12-31 16（+2）
 
 
 ---

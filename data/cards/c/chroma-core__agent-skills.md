@@ -1,6 +1,6 @@
 # chroma-core/agent-skills
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 24 · TypeScript · MIT · 推送 2026-04-20 · [GitHub](https://github.com/chroma-core/agent-skills) · 组织维护
 
 **Chroma 官方 AI Agent 技能包：指导 agent 接入 Chroma**
 
@@ -11,7 +11,7 @@ Chroma 团队发布的官方 Agent 技能仓库，含 chroma-local 与 chroma-cl
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Chroma 团队发布的官方 Agent 技能仓库，含 chroma-local 与 chroma-cl
 ```mermaid
 xychart-beta
     title "chroma-core/agent-skills 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

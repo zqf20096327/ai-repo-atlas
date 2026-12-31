@@ -1,6 +1,6 @@
 # leggedrobotics/wild_visual_navigation
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 339 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/leggedrobotics/wild_visual_navigation) · [官网](https://sites.google.com/leggedrobotics.com/wild-visual-navigation) · 组织维护
 
 **移动机器人视觉可通行性自监督在线学习系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "leggedrobotics/wild_visual_navigation 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-12", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-12", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-27", "2026-12-31"]
     y-axis "stars" 333 --> 340
-    line [334, 335, 336, 337, 338, 339, 338, 338]
+    line [334, 335, 336, 337, 338, 339, 338, 339]
 ```
 
-2026-11-30 334 → 2026-12-29 338（+4）
+2026-12-01 334 → 2026-12-31 339（+5）
 
 
 ---

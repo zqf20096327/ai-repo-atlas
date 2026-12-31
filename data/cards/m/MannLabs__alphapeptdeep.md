@@ -1,6 +1,6 @@
 # MannLabs/alphapeptdeep
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 161 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/MannLabs/alphapeptdeep) · 组织维护
 
 **蛋白质组学深度学习框架：预测肽段 RT/CCS/MS2 并生成谱库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MannLabs/alphapeptdeep 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 160 --> 162
     line [161, 161]
 ```
 
-2026-11-30 161 → 2026-12-29 161（+0）
+2026-12-01 161 → 2026-12-31 161（+0）
 
 
 ---

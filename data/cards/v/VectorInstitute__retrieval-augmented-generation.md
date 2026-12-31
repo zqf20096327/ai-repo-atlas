@@ -1,6 +1,6 @@
 # VectorInstitute/retrieval-augmented-generation
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 39 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/VectorInstitute/retrieval-augmented-generation) · 组织维护
 
 **RAG 训练营参考实现集合：笔记本演示 RAG 各环节方法**
 
@@ -11,7 +11,7 @@ Vector Institute RAG Bootcamp（2024.11–2025.01）的参考实现合集，以 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Vector Institute RAG Bootcamp（2024.11–2025.01）的参考实现合集，以 
 ```mermaid
 xychart-beta
     title "VectorInstitute/retrieval-augmented-generation 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 37 --> 40
     line [38, 39, 39]
 ```
 
-2026-11-30 38 → 2026-12-29 39（+1）
+2026-12-01 38 → 2026-12-31 39（+1）
 
 
 ---

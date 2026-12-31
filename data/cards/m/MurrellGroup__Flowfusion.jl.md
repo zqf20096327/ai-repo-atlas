@@ -1,6 +1,6 @@
 # MurrellGroup/Flowfusion.jl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 40 · Julia · MIT · 推送 2026-05-29 · [GitHub](https://github.com/MurrellGroup/Flowfusion.jl) · [官网](https://murrellgroup.github.io/Flowfusion.jl/) · 组织维护
 
 **Julia 生成式模型库：统一训练与采样扩散/流匹配模型**
 
@@ -11,7 +11,7 @@ Julia 语言包，在单一框架与接口内提供扩散模型与流匹配模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Julia 语言包，在单一框架与接口内提供扩散模型与流匹配模�
 ```mermaid
 xychart-beta
     title "MurrellGroup/Flowfusion.jl 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

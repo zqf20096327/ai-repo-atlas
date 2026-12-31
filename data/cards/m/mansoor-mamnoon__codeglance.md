@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "mansoor-mamnoon/codeglance 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "mansoor-mamnoon/codeglance 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 72 --> 75
-    line [73, 74]
+    line [73, 74, 74]
 ```
 
-2026-12-01 73 → 2026-12-30 74（+1）
+2026-12-02 73 → 2026-12-31 74（+1）
 
 
 ---

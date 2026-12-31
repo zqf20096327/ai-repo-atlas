@@ -1,6 +1,6 @@
 # jason201385-commits/positioning-companion
 
-⭐ 24 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/jason201385-commits/positioning-companion) · [官网](https://easyknowai.com) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/jason201385-commits/positioning-companion) · [官网](https://easyknowai.com) · 个人维护 · 中文 README
 
 **AI 時代自助職業定位工具：用訪談與反向 gate 釐清方向**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jason201385-commits/positioning-companion 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-30"]
+    title "jason201385-commits/positioning-companion 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-30", "2026-12-31"]
     y-axis "stars" 21 --> 25
-    line [22, 23, 24]
+    line [22, 23, 24, 24]
 ```
 
-2026-12-01 22 → 2026-12-30 24（+2）
+2026-12-02 22 → 2026-12-31 24（+2）
 
 
 ---

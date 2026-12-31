@@ -1,6 +1,6 @@
 # Devinterview-io/pytorch-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 367 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/pytorch-interview-questions) · 组织维护
 
 **PyTorch 面试题与答案合集（50 题，2026 版）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Devinterview-io/pytorch-interview-questions 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-18", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-18", "2026-12-23", "2026-12-31"]
     y-axis "stars" 363 --> 368
     line [365, 364, 365, 367, 367]
 ```
 
-2026-11-30 365 → 2026-12-29 367（+2）
+2026-12-01 365 → 2026-12-31 367（+2）
 
 
 ---

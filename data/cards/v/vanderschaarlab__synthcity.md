@@ -1,6 +1,6 @@
 # vanderschaarlab/synthcity
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 703 · Python · Apache-2.0 · 推送 2026-04-21 · [GitHub](https://github.com/vanderschaarlab/synthcity) · [官网](https://www.vanderschaar-lab.com/) · 组织维护
 
 **面向隐私与公平的合成表格数据生成与评估库**
 
@@ -11,7 +11,7 @@ synthcity 是一个 Python 库（要求 Python 3.8+），用于生成和评估�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ synthcity 是一个 Python 库（要求 Python 3.8+），用于生成和评估�
 ```mermaid
 xychart-beta
     title "vanderschaarlab/synthcity 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-27", "2026-12-31"]
     y-axis "stars" 702 --> 705
     line [703, 704, 703, 703]
 ```
 
-2026-11-30 703 → 2026-12-29 703（+0）
+2026-12-01 703 → 2026-12-31 703（+0）
 
 
 ---

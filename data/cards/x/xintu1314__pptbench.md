@@ -1,6 +1,6 @@
 # xintu1314/pptbench
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/xintu1314/pptbench) · [官网](https://pptbench.dev) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/xintu1314/pptbench) · [官网](https://pptbench.dev) · 个人维护 · 中文 README
 
 **面向 AI 编码 agent 的 HTML PPT 设计系统库与可编辑 PPTX 导出工作台**
 
@@ -39,6 +39,18 @@
 
 > L4: Pick a design system. Hand it to your AI coding agent. Ship editable HTML & PowerPoint decks.
 > L22: - **Zero-Install Remote MCP + 14-Tool Local MCP** — works out of the box with Claude Code, Cursor, Codex, Windsurf,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xintu1314/pptbench 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
+```
+
+2026-12-30 11 → 2026-12-31 12（+1）
 
 
 ---

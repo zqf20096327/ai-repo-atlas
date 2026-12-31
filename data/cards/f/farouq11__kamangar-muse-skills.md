@@ -1,6 +1,6 @@
 # farouq11/kamangar-muse-skills
 
-⭐ 7 · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/farouq11/kamangar-muse-skills) · 个人维护 · 中文 README
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/farouq11/kamangar-muse-skills) · 个人维护 · 中文 README
 
 **Muse agent 技能的人工审计选集：采纳、候选与拒绝清单**
 
@@ -40,6 +40,18 @@
 > L5: **An honest, hand-audited selection of Muse agent skills — what actually helps, what is only a good idea, and what t
 > L22: I found a large catalog of agent skills for Muse; its own numbers disagreed with each other and I could not verify 
 > L59: - Audited on **26–27 December 2026**: 6 skills read in full (2 adopted, 4 rejected) — see docs/AUDIT.md.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "farouq11/kamangar-muse-skills 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-30 7 → 2026-12-31 8（+1）
 
 
 ---

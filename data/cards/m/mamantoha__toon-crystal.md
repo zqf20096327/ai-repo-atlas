@@ -44,12 +44,12 @@ TOON（Token-Oriented Object Notation）序列化格式在 Crystal 语言的参�
 ```mermaid
 xychart-beta
     title "mamantoha/toon-crystal 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-01 10 → 2026-12-30 10（+0）
+2026-12-02 10 → 2026-12-31 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # bnediction/scBoolSeq
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 16 · Python · 推送 2026-09-03 · [GitHub](https://github.com/bnediction/scBoolSeq) · 组织维护
 
 **单细胞 RNA 数据二值化与布尔动力学合成生成库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "bnediction/scBoolSeq 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

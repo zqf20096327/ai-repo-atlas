@@ -1,6 +1,6 @@
 # siddzzzz/empirical-admissible-neural-heuristics
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · Python · 推送 2026-07-30 · [GitHub](https://github.com/siddzzzz/empirical-admissible-neural-heuristics) · 个人维护
 
 **学习可采纳神经启发式以引导最优 A* 搜索的研究框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "siddzzzz/empirical-admissible-neural-heuristics 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-31 25（+0）
 
 
 ---

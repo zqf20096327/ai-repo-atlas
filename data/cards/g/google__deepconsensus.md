@@ -1,6 +1,6 @@
 # google/deepconsensus
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 266 · Python · BSD-3-Clause · 推送 2026-04-07 · [GitHub](https://github.com/google/deepconsensus) · 组织维护
 
 **用 gap-aware transformer 纠正 PacBio CCS 测序错误的工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "google/deepconsensus 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 264 --> 267
     line [265, 266, 266]
 ```
 
-2026-11-30 265 → 2026-12-29 266（+1）
+2026-12-01 265 → 2026-12-31 266（+1）
 
 
 ---

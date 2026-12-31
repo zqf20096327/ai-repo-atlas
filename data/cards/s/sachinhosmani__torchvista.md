@@ -1,6 +1,6 @@
 # sachinhosmani/torchvista
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 773 · Python · GPL-3.0 · 推送 2026-09-05 · [GitHub](https://github.com/sachinhosmani/torchvista) · [官网](https://sachinhosmani.github.io/torchvista/) · 个人维护
 
 **给 PyTorch 开发者的 notebook 前向传播交互可视化工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sachinhosmani/torchvista 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-25", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-25", "2026-12-26", "2026-12-31"]
     y-axis "stars" 770 --> 774
     line [771, 773, 772, 773, 773]
 ```
 
-2026-11-30 771 → 2026-12-29 773（+2）
+2026-12-01 771 → 2026-12-31 773（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # JasonHoku/ComfyUI-Ultimate-Auto-Sampler-Config-Grid-Testing-Suite
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 110 · Python · 推送 2026-12-06 · [GitHub](https://github.com/JasonHoku/ComfyUI-Ultimate-Auto-Sampler-Config-Grid-Testing-Suite) · 个人维护
 
 **ComfyUI 采样参数网格测试套件：一次跑完批量对比**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "JasonHoku/ComfyUI-Ultimate-Auto-Sampler-Config-Grid-Testing-Suite 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-27", "2026-12-31"]
     y-axis "stars" 105 --> 111
     line [106, 107, 108, 109, 110, 110]
 ```
 
-2026-11-30 106 → 2026-12-29 110（+4）
+2026-12-01 106 → 2026-12-31 110（+4）
 
 
 ---

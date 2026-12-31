@@ -1,6 +1,6 @@
 # ke4nec/CodexSwitch
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · Go · 推送 2026-04-02 · [GitHub](https://github.com/ke4nec/CodexSwitch) · [官网](https://github.com/ke4nec/CodexSwitch/releases) · 个人维护 · 中文 README
 
 **跨平台桌面工具：管理并一键切换 Codex 账号与 OpenAI API 配置**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ke4nec/CodexSwitch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

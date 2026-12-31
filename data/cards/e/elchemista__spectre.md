@@ -47,12 +47,12 @@ Spectre 是用于构建和运行企业级 AI agent 的 Elixir 库生态：应用
 ```mermaid
 xychart-beta
     title "elchemista/spectre 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-01 13 → 2026-12-30 13（+0）
+2026-12-02 13 → 2026-12-31 13（+0）
 
 
 ---

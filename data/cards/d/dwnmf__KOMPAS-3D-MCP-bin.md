@@ -1,6 +1,6 @@
 # dwnmf/KOMPAS-3D-MCP-bin
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 53 · Python · 推送 2026-11-25 · [GitHub](https://github.com/dwnmf/KOMPAS-3D-MCP-bin) · 个人维护
 
 **通过 MCP 将 KOMPAS-3D 接入 AI 客户端的 Windows 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dwnmf/KOMPAS-3D-MCP-bin 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-31"]
     y-axis "stars" 49 --> 54
     line [50, 51, 52, 53, 53]
 ```
 
-2026-11-30 50 → 2026-12-29 53（+3）
+2026-12-01 50 → 2026-12-31 53（+3）
 
 
 ---

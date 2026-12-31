@@ -1,6 +1,6 @@
 # Devinterview-io/reinforcement-learning-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 70 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/reinforcement-learning-interview-questions) · 组织维护
 
 **强化学习面试题库：70 道问答备考 ML/DS 面试**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Devinterview-io/reinforcement-learning-interview-questions 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 68 --> 71
     line [69, 70, 70]
 ```
 
-2026-11-30 69 → 2026-12-29 70（+1）
+2026-12-01 69 → 2026-12-31 70（+1）
 
 
 ---

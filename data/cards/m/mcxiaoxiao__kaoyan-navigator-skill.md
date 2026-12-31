@@ -1,6 +1,6 @@
 # mcxiaoxiao/kaoyan-navigator-skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 42 · Python · MIT · 推送 2026-10-07 · [GitHub](https://github.com/mcxiaoxiao/kaoyan-navigator-skill) · 个人维护 · 中文 README
 
 **给 Codex/Claude Code 的考研择校导航 Skill：联网调研数据并出冲稳保建议**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mcxiaoxiao/kaoyan-navigator-skill 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 39 --> 42
-    line [40, 41, 41]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 39 --> 43
+    line [40, 41, 42]
 ```
 
-2026-11-30 40 → 2026-12-29 41（+1）
+2026-12-01 40 → 2026-12-31 42（+2）
 
 
 ---

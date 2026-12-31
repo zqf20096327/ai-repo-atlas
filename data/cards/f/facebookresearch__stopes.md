@@ -1,6 +1,6 @@
 # facebookresearch/stopes
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 316 · Python · MIT · 推送 2026-08-16 · [GitHub](https://github.com/facebookresearch/stopes) · [官网](https://facebookresearch.github.io/stopes/) · 组织维护
 
 **机器翻译研究的数据准备库：清洗单语数据、挖掘双语平行句对**
 
@@ -11,7 +11,7 @@ FAIR NLLB 团队构建的机器翻译数据处理库，提供可扩展流水线�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ FAIR NLLB 团队构建的机器翻译数据处理库，提供可扩展流水线�
 ```mermaid
 xychart-beta
     title "facebookresearch/stopes 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 314 --> 317
     line [315, 316, 316]
 ```
 
-2026-11-30 315 → 2026-12-29 316（+1）
+2026-12-01 315 → 2026-12-31 316（+1）
 
 
 ---

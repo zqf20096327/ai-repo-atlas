@@ -1,6 +1,6 @@
 # tidy-finance/website
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 125 · HTML · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/tidy-finance/website) · [官网](https://tidy-finance.org) · 组织维护
 
 **Tidy Finance 两本量化金融书籍与博客的网站源码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tidy-finance/website 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-19", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-19", "2026-12-26", "2026-12-31"]
     y-axis "stars" 120 --> 126
     line [121, 123, 124, 125, 125]
 ```
 
-2026-11-30 121 → 2026-12-29 125（+4）
+2026-12-01 121 → 2026-12-31 125（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # coq-tactician/coq-tactician
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 88 · OCaml · MIT · 推送 2026-11-07 · [GitHub](https://github.com/coq-tactician/coq-tactician) · [官网](https://coq-tactician.github.io) · 组织维护
 
 **Coq 定理证明器的战术学习与证明合成插件**
 
@@ -11,7 +11,7 @@ Coq 证明助手的插件，通过机器学习从既有 tactic 脚本中学习�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Coq 证明助手的插件，通过机器学习从既有 tactic 脚本中学习�
 ```mermaid
 xychart-beta
     title "coq-tactician/coq-tactician 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 87 --> 89
     line [88, 88]
 ```
 
-2026-11-30 88 → 2026-12-29 88（+0）
+2026-12-01 88 → 2026-12-31 88（+0）
 
 
 ---

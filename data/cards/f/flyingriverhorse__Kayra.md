@@ -1,6 +1,6 @@
 # flyingriverhorse/Kayra
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 49 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/flyingriverhorse/Kayra) · [官网](http://kayra.skyulf.com/) · 个人维护
 
 **自托管的可视化 MLOps 平台：数据到训练、部署、监控一站完成**
 
@@ -11,7 +11,7 @@ Kayra 是 Skyulf 项目的自托管 Web 应用：上传数据后在节点画布�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Kayra 是 Skyulf 项目的自托管 Web 应用：上传数据后在节点画布�
 ```mermaid
 xychart-beta
     title "flyingriverhorse/Kayra 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-31"]
     y-axis "stars" 47 --> 50
     line [48, 49, 49]
 ```
 
-2026-11-30 48 → 2026-12-29 49（+1）
+2026-12-01 48 → 2026-12-31 49（+1）
 
 
 ---

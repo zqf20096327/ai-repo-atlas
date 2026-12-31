@@ -1,6 +1,6 @@
 # Will-hxw/drawio-diagram-builder
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 436 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Will-hxw/drawio-diagram-builder) · 个人维护 · 中文 README
 
 **给科研论文生成可编辑 .drawio 插图与矢量 PDF 的 agent 技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Will-hxw/drawio-diagram-builder 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
-    y-axis "stars" 432 --> 434
-    line [433, 433]
+    x-axis ["2026-12-23", "2026-12-31"]
+    y-axis "stars" 432 --> 437
+    line [433, 436]
 ```
 
-2026-12-23 433 → 2026-12-29 433（+0）
+2026-12-23 433 → 2026-12-31 436（+3）
 
 
 ---

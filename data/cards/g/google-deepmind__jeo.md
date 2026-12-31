@@ -1,6 +1,6 @@
 # google-deepmind/jeo
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 179 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/google-deepmind/jeo) · [官网](https://google-deepmind.github.io/jeo/) · 组织维护
 
 **JAX 地球观测/遥感模型训练与推理框架**
 
@@ -11,7 +11,7 @@ Google DeepMind 开源的基于 JAX/Flax 的地理空间遥感与地球观测模
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Google DeepMind 开源的基于 JAX/Flax 的地理空间遥感与地球观测模
 ```mermaid
 xychart-beta
     title "google-deepmind/jeo 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-14", "2026-12-31"]
     y-axis "stars" 174 --> 180
     line [175, 176, 179, 179]
 ```
 
-2026-11-30 175 → 2026-12-29 179（+4）
+2026-12-01 175 → 2026-12-31 179（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # opengeos/geospatial-ml
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 157 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/opengeos/geospatial-ml) · [官网](https://ml.gishub.org) · 个人维护
 
 **一条命令安装地理空间分析与机器学习常用包的 Python 元包**
 
@@ -11,7 +11,7 @@ opengeos 维护的 Python 元包，将地理空间分析与机器学习常用依
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -42,12 +42,12 @@ opengeos 维护的 Python 元包，将地理空间分析与机器学习常用依
 ```mermaid
 xychart-beta
     title "opengeos/geospatial-ml 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-31"]
     y-axis "stars" 155 --> 158
     line [156, 157, 157]
 ```
 
-2026-11-30 156 → 2026-12-29 157（+1）
+2026-12-01 156 → 2026-12-31 157（+1）
 
 
 ---

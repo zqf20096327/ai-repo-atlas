@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "truthofmatthew/persian-license-plate-recognition 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-12", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 450 --> 455
-    line [451, 452, 453, 454, 454]
+    title "truthofmatthew/persian-license-plate-recognition 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 451 --> 455
+    line [452, 453, 454, 454]
 ```
 
-2026-12-01 451 → 2026-12-30 454（+3）
+2026-12-02 452 → 2026-12-31 454（+2）
 
 
 ---

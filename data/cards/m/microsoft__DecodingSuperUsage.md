@@ -1,6 +1,6 @@
 # microsoft/DecodingSuperUsage
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 49 · MIT · 推送 2026-10-20 · [GitHub](https://github.com/microsoft/DecodingSuperUsage) · 组织维护
 
 **分析 Microsoft 365 Copilot 超级用户行为模式的 Power BI 模板工具包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/DecodingSuperUsage 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 47 --> 50
     line [48, 49, 49]
 ```
 
-2026-11-30 48 → 2026-12-29 49（+1）
+2026-12-01 48 → 2026-12-31 49（+1）
 
 
 ---

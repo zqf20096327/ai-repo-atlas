@@ -1,6 +1,6 @@
 # elchemista/vettore
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · Elixir · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/elchemista/vettore) · [官网](https://hex.pm/packages/vettore) · 个人维护
 
 **Elixir 开发者的向量检索工具库，数据存 ETS、Rust 加速**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "elchemista/vettore 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

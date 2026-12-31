@@ -1,6 +1,6 @@
 # microsoft/github-copilot-vibe-coding-workshop
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 148 · JavaScript · MIT · 推送 2026-02-11 · [GitHub](https://github.com/microsoft/github-copilot-vibe-coding-workshop) · [官网](https://aka.ms/ghcp/workshop) · 组织维护 · 中文 README
 
 **用 GitHub Copilot 构建社交媒体网站的实践教程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/github-copilot-vibe-coding-workshop 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-31"]
     y-axis "stars" 146 --> 149
     line [147, 148, 148]
 ```
 
-2026-11-30 147 → 2026-12-29 148（+1）
+2026-12-01 147 → 2026-12-31 148（+1）
 
 
 ---

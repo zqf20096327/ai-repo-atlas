@@ -1,6 +1,6 @@
 # AntonGuan/TimeOmni-1
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 53 · Python · Apache-2.0 · 推送 2026-06-12 · [GitHub](https://github.com/AntonGuan/TimeOmni-1) · [官网](https://arxiv.org/abs/2509.24803) · 组织维护
 
 **时间序列推理大模型：在 LLM 中激励复杂时序推理**
 
@@ -11,7 +11,7 @@ ICLR 2026 论文 TimeOmni-1 的官方实现仓库，提供安装、模型下载�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ ICLR 2026 论文 TimeOmni-1 的官方实现仓库，提供安装、模型下载�
 ```mermaid
 xychart-beta
     title "AntonGuan/TimeOmni-1 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-31"]
     y-axis "stars" 51 --> 54
     line [52, 53, 53]
 ```
 
-2026-11-30 52 → 2026-12-29 53（+1）
+2026-12-01 52 → 2026-12-31 53（+1）
 
 
 ---

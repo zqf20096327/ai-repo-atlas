@@ -1,6 +1,6 @@
 # omartood/Chat-yourself
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · TypeScript · 推送 2026-01-22 · [GitHub](https://github.com/omartood/Chat-yourself) · 个人维护
 
 **面向终端用户的文档问答聊天应用：上传 PDF/DOCX 基于内容对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "omartood/Chat-yourself 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

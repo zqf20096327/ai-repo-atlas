@@ -1,6 +1,6 @@
 # nagameTW/formosa-humanizer
 
-⭐ 30 · Markdown · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nagameTW/formosa-humanizer) · 个人维护 · 中文 README
+⭐ 31 · Markdown · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nagameTW/formosa-humanizer) · 个人维护 · 中文 README
 
 **把 AI 生成中文改写成台湾用语风格的 agent 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nagameTW/formosa-humanizer 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-16", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-16", "2026-12-31"]
     y-axis "stars" 27 --> 32
-    line [28, 29, 30, 31, 30, 30]
+    line [28, 29, 30, 31, 30, 31]
 ```
 
-2026-12-01 28 → 2026-12-30 30（+2）
+2026-12-02 28 → 2026-12-31 31（+3）
 
 
 ---

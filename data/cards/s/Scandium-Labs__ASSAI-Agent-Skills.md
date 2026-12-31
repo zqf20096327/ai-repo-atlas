@@ -1,6 +1,6 @@
 # Scandium-Labs/ASSAI-Agent-Skills
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Scandium-Labs/ASSAI-Agent-Skills) · [官网](https://www.skills.sh/scandium-labs/assai-agent-skills) · 组织维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Scandium-Labs/ASSAI-Agent-Skills) · [官网](https://www.skills.sh/scandium-labs/assai-agent-skills) · 组织维护
 
 **面向 AI 安全/对齐/工程团队的 28 个开源 Agent 技能库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Scandium-Labs/ASSAI-Agent-Skills 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-30"]
+    x-axis ["2026-12-19", "2026-12-31"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-19 5 → 2026-12-30 5（+0）
+2026-12-19 5 → 2026-12-31 5（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # antgroup/Agentar-Scale-SQL
 
-⭐ 484 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/antgroup/Agentar-Scale-SQL) · 组织维护 · 中文 README
+⭐ 485 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/antgroup/Agentar-Scale-SQL) · 组织维护 · 中文 README
 
 **蚂蚁集团的 Text-to-SQL 测试时扩展框架，在 BIRD 榜单达 81.67%**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "antgroup/Agentar-Scale-SQL 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-30"]
-    y-axis "stars" 479 --> 485
-    line [480, 481, 482, 483, 484, 484]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 479 --> 486
+    line [480, 481, 482, 483, 484, 485]
 ```
 
-2026-12-01 480 → 2026-12-30 484（+4）
+2026-12-02 480 → 2026-12-31 485（+5）
 
 
 ---

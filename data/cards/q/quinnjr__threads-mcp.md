@@ -1,6 +1,6 @@
 # quinnjr/threads-mcp
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/quinnjr/threads-mcp) · [官网](https://quinnjr.github.io/threads-mcp/) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/quinnjr/threads-mcp) · [官网](https://quinnjr.github.io/threads-mcp/) · 个人维护
 
 **Threads.com API 的 MCP 服务器：让 AI 助手读写 Threads 内容**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "quinnjr/threads-mcp 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
+    title "quinnjr/threads-mcp 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
     y-axis "stars" 18 --> 28
-    line [19, 20, 21, 22, 23, 25, 26, 27]
+    line [19, 20, 21, 22, 23, 25, 26, 27, 27]
 ```
 
-2026-12-01 19 → 2026-12-30 27（+8）
+2026-12-02 19 → 2026-12-31 27（+8）
 
 
 ---

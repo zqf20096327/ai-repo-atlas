@@ -1,6 +1,6 @@
 # MrFadiAi/kino-seedance-studio
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MrFadiAi/kino-seedance-studio) · 个人维护
 
 **自托管 AI 导演工作室：把房源照片编排生成多镜头视频导览**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MrFadiAi/kino-seedance-studio 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-03", "2026-12-19", "2026-12-31"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-03 13 → 2026-12-29 14（+1）
+2026-12-03 13 → 2026-12-31 14（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # jonathanpeppers/inclusive-code-reviews-browser
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 35 · JavaScript · LGPL-2.1 · 推送 2026-12-04 · [GitHub](https://github.com/jonathanpeppers/inclusive-code-reviews-browser) · 个人维护
 
 **浏览器扩展：发评论前提示改写不包容措辞**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-2.1 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jonathanpeppers/inclusive-code-reviews-browser 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-31 35（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ebimsv/Facial_Age_estimation_PyTorch
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 90 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/Ebimsv/Facial_Age_estimation_PyTorch) · 个人维护 · 中文 README
 
 **基于 PyTorch 的人脸图像年龄估计训练与部署流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Ebimsv/Facial_Age_estimation_PyTorch 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 88 --> 91
     line [89, 90, 90]
 ```
 
-2026-11-30 89 → 2026-12-29 90（+1）
+2026-12-01 89 → 2026-12-31 90（+1）
 
 
 ---

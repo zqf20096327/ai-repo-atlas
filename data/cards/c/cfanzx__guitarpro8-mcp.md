@@ -1,6 +1,6 @@
 # cfanzx/guitarpro8-mcp
 
-⭐ 3 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/cfanzx/guitarpro8-mcp) · 个人维护 · 中文 README
+⭐ 3 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/cfanzx/guitarpro8-mcp) · 个人维护 · 中文 README
 
 **让 MCP AI Agent 直接读写 Guitar Pro 8 乐谱与导出音频的服务端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cfanzx/guitarpro8-mcp 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2026-12-30 3（+0）
+2026-12-28 3 → 2026-12-31 3（+0）
 
 
 ---

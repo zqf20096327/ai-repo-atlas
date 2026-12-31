@@ -1,6 +1,6 @@
 # M1ndSmith/ASPC
 
-⭐ 15 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/M1ndSmith/ASPC) · [官网](https://aspc-web.vercel.app/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/M1ndSmith/ASPC) · [官网](https://aspc-web.vercel.app/) · 个人维护
 
 **AI 驱动的制造业 SPC/MSA/过程能力分析平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "M1ndSmith/ASPC 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-01 15 → 2026-12-30 15（+0）
+2026-12-02 15 → 2026-12-31 15（+0）
 
 
 ---

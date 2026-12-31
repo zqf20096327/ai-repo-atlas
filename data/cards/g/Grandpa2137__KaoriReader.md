@@ -1,6 +1,6 @@
 # Grandpa2137/KaoriReader
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 3 · Kotlin · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Grandpa2137/KaoriReader) · [官网](https://github.com/Grandpa2137/KaoriReader/releases/latest) · 个人维护 · 中文 README
 
 **Android EPUB 阅读器，AI 伴读不剧透、自备 API key 翻译**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Grandpa2137/KaoriReader 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-08"]
+    x-axis ["2026-12-03", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-08 3（+0）
+2026-12-03 3 → 2026-12-31 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Portkey-AI/portkey-python-sdk
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 119 · Python · MIT · 推送 2026-07-23 · [GitHub](https://github.com/Portkey-AI/portkey-python-sdk) · [官网](https://portkey.ai/docs) · 组织维护
 
 **Portkey AI 网关的 Python SDK：统一接口接入多 LLM 提供商**
 
@@ -11,7 +11,7 @@ Portkey 官方 Python SDK，构建在 OpenAI SDK 之上，保持 OpenAI 方法�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Portkey 官方 Python SDK，构建在 OpenAI SDK 之上，保持 OpenAI 方法�
 ```mermaid
 xychart-beta
     title "Portkey-AI/portkey-python-sdk 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
     y-axis "stars" 118 --> 121
     line [120, 119, 119]
 ```
 
-2026-11-30 120 → 2026-12-29 119（-1）
+2026-12-01 120 → 2026-12-31 119（-1）
 
 
 ---

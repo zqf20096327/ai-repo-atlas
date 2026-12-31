@@ -1,6 +1,6 @@
 # 0xyjad/cssneuralnets
 
-⭐ 4 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/0xyjad/cssneuralnets) · [官网](https://0xyjad.github.io/cssneuralnets/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/0xyjad/cssneuralnets) · [官网](https://0xyjad.github.io/cssneuralnets/) · 个人维护
 
 **把 PyTorch 神经网络编译成纯 CSS 的实验编译器**
 
@@ -40,6 +40,18 @@
 > L3: I compiled a neural network into CSS.
 > L5: The resulting stylesheet correctly classified 9,752 of 10,000 handwritten digits from the official MNIST test set. E
 > L78: Install from the repository root with `python -m pip install .` in a Python environment. This example writes a stan
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "0xyjad/cssneuralnets 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-30 4 → 2026-12-31 5（+1）
 
 
 ---

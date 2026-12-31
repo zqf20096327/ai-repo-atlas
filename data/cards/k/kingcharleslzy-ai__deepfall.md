@@ -1,6 +1,6 @@
 # kingcharleslzy-ai/deepfall
 
-⭐ 47 · Swift · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kingcharleslzy-ai/deepfall) · [官网](https://github.com/kingcharleslzy-ai/deepfall/releases/latest) · 个人维护 · 中文 README
+⭐ 48 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kingcharleslzy-ai/deepfall) · [官网](https://github.com/kingcharleslzy-ai/deepfall/releases/latest) · 个人维护 · 中文 README
 
 **Mac/Windows 双端开源桌面 AI 助手，看屏幕替你操作电脑**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "kingcharleslzy-ai/deepfall 星数(近 11 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 3 --> 51
-    line [7, 12, 15, 27, 28, 31, 33, 35, 36, 41, 47]
+    title "kingcharleslzy-ai/deepfall 星数(近 12 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 52
+    line [7, 12, 15, 27, 28, 31, 33, 35, 36, 41, 47, 48]
 ```
 
-2026-12-19 7 → 2026-12-30 47（+40）
+2026-12-19 7 → 2026-12-31 48（+41）
 
 
 ---

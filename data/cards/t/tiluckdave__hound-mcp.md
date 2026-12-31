@@ -1,6 +1,6 @@
 # tiluckdave/hound-mcp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/tiluckdave/hound-mcp) · [官网](https://npmjs.com/package/hound-mcp) · 个人维护
 
 **面向 AI 编码 agent 的 MCP 依赖安全扫描服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tiluckdave/hound-mcp 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-30 17 → 2026-12-29 18（+1）
+2026-12-01 17 → 2026-12-31 18（+1）
 
 
 ---

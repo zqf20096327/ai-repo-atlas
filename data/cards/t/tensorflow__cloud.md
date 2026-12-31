@@ -1,6 +1,6 @@
 # tensorflow/cloud
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 382 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/tensorflow/cloud) · [官网](https://github.com/tensorflow/cloud) · 组织维护
 
 **把本地 Keras/TF 训练代码一键转为 GCP 分布式云训练的 API**
 
@@ -11,7 +11,7 @@ TensorFlow 官方仓库（已声明 DEPRECATED）提供的 Python API：通过 r
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ TensorFlow 官方仓库（已声明 DEPRECATED）提供的 Python API：通过 r
 ```mermaid
 xychart-beta
     title "tensorflow/cloud 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
-    y-axis "stars" 379 --> 382
-    line [380, 381, 381]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
+    y-axis "stars" 379 --> 383
+    line [380, 381, 382]
 ```
 
-2026-11-30 380 → 2026-12-29 381（+1）
+2026-12-01 380 → 2026-12-31 382（+2）
 
 
 ---

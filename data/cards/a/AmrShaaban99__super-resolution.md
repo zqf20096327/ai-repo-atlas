@@ -1,6 +1,6 @@
 # AmrShaaban99/super-resolution
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 37 · Jupyter Notebook · 推送 2026-04-06 · [GitHub](https://github.com/AmrShaaban99/super-resolution) · 组织维护
 
 **七个深度学习超分辨率模型的实现与 Tkinter GUI**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "AmrShaaban99/super-resolution 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-30 37 → 2026-12-29 37（+0）
+2026-12-01 37 → 2026-12-31 37（+0）
 
 
 ---

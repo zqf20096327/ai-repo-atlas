@@ -1,6 +1,6 @@
 # Shizheng-Wen/flashslice
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Shizheng-Wen/flashslice) · 个人维护 · 中文 README
 
 **为 Transolver 物理注意力提供融合 Triton 核的 PDE 求解加速库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Shizheng-Wen/flashslice 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-05", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-05 10 → 2026-12-29 10（+0）
+2026-12-05 10 → 2026-12-31 11（+1）
 
 
 ---

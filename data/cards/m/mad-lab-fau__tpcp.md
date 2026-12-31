@@ -1,6 +1,6 @@
 # mad-lab-fau/tpcp
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/mad-lab-fau/tpcp) · [官网](https://tpcp.readthedocs.io/en/latest/) · 组织维护
 
 **面向科研人员的复杂算法评估流水线与数据集工具库**
 
@@ -11,7 +11,7 @@ tpcp 是一个 Python 库，提供面向对象的数据集类和算法/流水线
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ tpcp 是一个 Python 库，提供面向对象的数据集类和算法/流水线
 ```mermaid
 xychart-beta
     title "mad-lab-fau/tpcp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

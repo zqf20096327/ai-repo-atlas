@@ -1,6 +1,6 @@
 # janus-llm/janus-llm
 
-⭐ 45 · Python · Apache-2.0 · 推送 2026-03-03 · [GitHub](https://github.com/janus-llm/janus-llm) · [官网](https://janus-llm.github.io/janus-llm/) · 组织维护
+⭐ 46 · Python · Apache-2.0 · 推送 2026-03-03 · [GitHub](https://github.com/janus-llm/janus-llm) · [官网](https://janus-llm.github.io/janus-llm/) · 组织维护
 
 **用 LLM 辅助遗留 IT 系统现代化的代码翻译与分析工具**
 
@@ -46,12 +46,12 @@ MITRE 维护的 Python 包与 CLI 工具（janus），用 LLM 辅助遗留系统
 ```mermaid
 xychart-beta
     title "janus-llm/janus-llm 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-22", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 41 --> 46
-    line [42, 43, 44, 45, 45]
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-22", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 41 --> 47
+    line [42, 43, 44, 45, 46]
 ```
 
-2026-12-01 42 → 2026-12-30 45（+3）
+2026-12-02 42 → 2026-12-31 46（+4）
 
 
 ---

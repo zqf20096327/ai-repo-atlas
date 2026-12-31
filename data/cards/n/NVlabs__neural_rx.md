@@ -1,6 +1,6 @@
 # NVlabs/neural_rx
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 114 · Jupyter Notebook · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/NVlabs/neural_rx) · 组织维护
 
 **5G NR 多用户 MIMO 神经接收机的 PyTorch 训练与部署库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NVlabs/neural_rx 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 111 --> 114
-    line [112, 113, 113]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 111 --> 115
+    line [112, 113, 114]
 ```
 
-2026-11-30 112 → 2026-12-29 113（+1）
+2026-12-01 112 → 2026-12-31 114（+2）
 
 
 ---

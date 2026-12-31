@@ -1,6 +1,6 @@
 # amoree-code/ocean
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/amoree-code/ocean) · [官网](https://amoree-code.github.io/ocean/) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/amoree-code/ocean) · [官网](https://amoree-code.github.io/ocean/) · 个人维护
 
 **为多个 AI 编码客户端提供共享记忆、任务与上下文的本地运行层**
 
@@ -45,13 +45,13 @@ Ocean 是一个本地优先的 AI 工作运行层：将项目、任务、决策�
 
 ```mermaid
 xychart-beta
-    title "amoree-code/ocean 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-28", "2026-12-30"]
+    title "amoree-code/ocean 星数(近 5 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13]
+    line [10, 11, 12, 13, 13]
 ```
 
-2026-12-24 10 → 2026-12-30 13（+3）
+2026-12-24 10 → 2026-12-31 13（+3）
 
 
 ---

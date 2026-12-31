@@ -1,6 +1,6 @@
 # huggingface/flux-fast
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 174 · Python · 推送 2026-01-05 · [GitHub](https://github.com/huggingface/flux-fast) · [官网](https://pytorch.org/blog/presenting-flux-fast-making-flux-go-brrr-on-h100s/) · 组织维护
 
 **Flux 图像生成管线的 GPU 加速配方集合（约 2.5x 提速）**
 
@@ -45,12 +45,12 @@ Hugging Face 维护的 Flux.1（Schnell/Dev/Kontext Dev）推理加速配方仓�
 ```mermaid
 xychart-beta
     title "huggingface/flux-fast 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 173 --> 175
     line [174, 174]
 ```
 
-2026-11-30 174 → 2026-12-29 174（+0）
+2026-12-01 174 → 2026-12-31 174（+0）
 
 
 ---

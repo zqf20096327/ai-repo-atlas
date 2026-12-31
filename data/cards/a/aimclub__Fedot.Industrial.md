@@ -1,6 +1,6 @@
 # aimclub/Fedot.Industrial
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 88 · Python · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/aimclub/Fedot.Industrial) · [官网](https://github.com/aimclub/Fedot.Industrial/wiki) · 组织维护 · 中文 README
 
 **面向工业时序任务的 AutoML 框架：分类/回归/预测/异常检测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aimclub/Fedot.Industrial 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 87 --> 89
     line [88, 88]
 ```
 
-2026-11-30 88 → 2026-12-29 88（+0）
+2026-12-01 88 → 2026-12-31 88（+0）
 
 
 ---

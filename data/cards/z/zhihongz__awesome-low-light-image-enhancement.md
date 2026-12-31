@@ -1,6 +1,6 @@
 # zhihongz/awesome-low-light-image-enhancement
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 1,862 · MATLAB · 推送 2026-11-02 · [GitHub](https://github.com/zhihongz/awesome-low-light-image-enhancement) · 个人维护
 
 **低光照图像增强研究资源清单：数据集/论文/代码/指标**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zhihongz/awesome-low-light-image-enhancement 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-15", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-15", "2026-12-25", "2026-12-31"]
     y-axis "stars" 1859 --> 1863
-    line [1860, 1861, 1862, 1861, 1861]
+    line [1860, 1861, 1862, 1861, 1862]
 ```
 
-2026-11-30 1,860 → 2026-12-29 1,861（+1）
+2026-12-01 1,860 → 2026-12-31 1,862（+2）
 
 
 ---

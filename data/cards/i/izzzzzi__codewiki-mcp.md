@@ -46,12 +46,12 @@ TypeScript 实现的 Model Context Protocol 服务器，向 AI 助手开放 code
 ```mermaid
 xychart-beta
     title "izzzzzi/codewiki-mcp 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-01 19 → 2026-12-30 19（+0）
+2026-12-02 19 → 2026-12-31 19（+0）
 
 
 ---

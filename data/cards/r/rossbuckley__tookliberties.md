@@ -1,6 +1,6 @@
 # rossbuckley/tookliberties
 
-⭐ 15 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rossbuckley/tookliberties) · [官网](https://tookliberties.com) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rossbuckley/tookliberties) · [官网](https://tookliberties.com) · 个人维护
 
 **审查 AI 生成的 PR：捕捉未经要求的测试改写与 CI 关闭**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rossbuckley/tookliberties 星数(近 4 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 5 --> 16
-    line [6, 10, 13, 15]
+    title "rossbuckley/tookliberties 星数(近 5 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 5 --> 17
+    line [6, 10, 13, 15, 16]
 ```
 
-2026-12-25 6 → 2026-12-30 15（+9）
+2026-12-25 6 → 2026-12-31 16（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # nshkrdotcom/ASKA
 
-⭐ 12 · Shell · CC-BY-4.0 · 推送 2026-11-25 · [GitHub](https://github.com/nshkrdotcom/ASKA) · 组织维护
+⭐ 12 · Shell · CC-BY-4.0 · 推送 2026-12-30 · [GitHub](https://github.com/nshkrdotcom/ASKA) · 组织维护
 
 **AI 时代的权限契约计算架构规范（ASKA v5），面向安全研究**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nshkrdotcom/ASKA 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [13, 12, 12]
 ```
 
-2026-12-01 13 → 2026-12-30 12（-1）
+2026-12-02 13 → 2026-12-31 12（-1）
 
 
 ---

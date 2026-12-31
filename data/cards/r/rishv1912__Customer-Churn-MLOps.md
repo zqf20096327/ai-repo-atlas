@@ -1,6 +1,6 @@
 # rishv1912/Customer-Churn-MLOps
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Jupyter Notebook · 推送 2026-07-24 · [GitHub](https://github.com/rishv1912/Customer-Churn-MLOps) · 个人维护
 
 **电信客户流失预测的端到端 ML 工程与 MLOps 项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rishv1912/Customer-Churn-MLOps 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

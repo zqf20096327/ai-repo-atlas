@@ -1,6 +1,6 @@
 # geoalgo/slurmpilot
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 34 · Python · 推送 2026-06-29 · [GitHub](https://github.com/geoalgo/slurmpilot) · 个人维护
 
 **从本地机器向 Slurm 集群提交并管理实验的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "geoalgo/slurmpilot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-31 34（+0）
 
 
 ---

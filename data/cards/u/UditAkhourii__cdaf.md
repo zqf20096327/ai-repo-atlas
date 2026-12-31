@@ -1,6 +1,6 @@
 # UditAkhourii/cdaf
 
-⭐ 225 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/UditAkhourii/cdaf) · [官网](https://zenodo.org/records/22110594) · 个人维护
+⭐ 226 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/UditAkhourii/cdaf) · [官网](https://zenodo.org/records/22110594) · 个人维护
 
 **视频旁车描述格式与工具链：让 AI 代理读文本代替重复看视频**
 
@@ -45,12 +45,12 @@ CDAF 是一个开放的视频旁车（sidecar）文件格式：在视频旁生�
 ```mermaid
 xychart-beta
     title "UditAkhourii/cdaf 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-30"]
-    y-axis "stars" 223 --> 226
-    line [224, 225, 225]
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-31"]
+    y-axis "stars" 223 --> 227
+    line [224, 225, 226]
 ```
 
-2026-12-01 224 → 2026-12-30 225（+1）
+2026-12-02 224 → 2026-12-31 226（+2）
 
 
 ---

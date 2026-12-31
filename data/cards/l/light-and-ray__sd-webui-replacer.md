@@ -1,6 +1,6 @@
 # light-and-ray/sd-webui-replacer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 241 · Python · 推送 2026-01-08 · [GitHub](https://github.com/light-and-ray/sd-webui-replacer) · 个人维护
 
 **sd-webui 扩展：按检测提示词自动遮罩并替换图片/视频中的物体**
 
@@ -45,12 +45,12 @@ AUTOMATIC1111/stable-diffusion-webui 的扩展标签页，也兼容 reForge 与 
 ```mermaid
 xychart-beta
     title "light-and-ray/sd-webui-replacer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 240 --> 242
     line [241, 241]
 ```
 
-2026-11-30 241 → 2026-12-29 241（+0）
+2026-12-01 241 → 2026-12-31 241（+0）
 
 
 ---

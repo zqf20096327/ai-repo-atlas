@@ -1,6 +1,6 @@
 # mlr-org/mlr3tuningspaces
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · R · 推送 2026-07-25 · [GitHub](https://github.com/mlr-org/mlr3tuningspaces) · [官网](https://mlr3tuningspaces.mlr-org.com) · 组织维护
 
 **mlr3 生态的超参数优化搜索空间集合，供 R 用户调参**
 
@@ -46,12 +46,12 @@ mlr3 生态的 R 包，收录来自四篇科学论文的机器学习算法超参
 ```mermaid
 xychart-beta
     title "mlr-org/mlr3tuningspaces 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

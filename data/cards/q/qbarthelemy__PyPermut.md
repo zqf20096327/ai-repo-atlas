@@ -1,6 +1,6 @@
 # qbarthelemy/PyPermut
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 28 · Python · 推送 2026-12-30 · [GitHub](https://github.com/qbarthelemy/PyPermut) · 个人维护
 
 **为统计与机器学习提供置换检验的 Python 包**
 
@@ -46,12 +46,12 @@ PyPermut 是实现置换检验的 Python 包，服务于统计学与机器学习
 ```mermaid
 xychart-beta
     title "qbarthelemy/PyPermut 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-12-16 28 → 2026-12-29 28（+0）
+2026-12-16 28 → 2026-12-31 28（+0）
 
 
 ---

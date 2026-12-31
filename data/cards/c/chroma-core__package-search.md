@@ -1,6 +1,6 @@
 # chroma-core/package-search
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 56 · 推送 2026-11-27 · [GitHub](https://github.com/chroma-core/package-search) · [官网](https://trychroma.com/package-search) · 组织维护
 
 **Chroma 索引的公开代码包策展清单，供 MCP 代码检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chroma-core/package-search 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-30 56 → 2026-12-29 56（+0）
+2026-12-01 56 → 2026-12-31 56（+0）
 
 
 ---

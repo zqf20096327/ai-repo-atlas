@@ -1,6 +1,6 @@
 # hjl2004-10/Agent-Worlds
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/hjl2004-10/Agent-Worlds) · 个人维护 · 中文 README
 
 **让 LLM 驱动的 NPC 在像素世界中自主生活与协作的多智能体 OS**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hjl2004-10/Agent-Worlds 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-20 10 → 2026-12-29 10（+0）
+2026-12-20 10 → 2026-12-31 10（+0）
 
 
 ---

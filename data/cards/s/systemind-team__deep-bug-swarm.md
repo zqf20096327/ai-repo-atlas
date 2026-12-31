@@ -1,6 +1,6 @@
 # systemind-team/deep-bug-swarm
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/systemind-team/deep-bug-swarm) · [官网](https://www.sharednet.ai/code-review) · 组织维护
+⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/systemind-team/deep-bug-swarm) · [官网](https://www.sharednet.ai/code-review) · 组织维护
 
 **多智能体群组代码审查工具：全仓扫描并以失败测试证实隐藏 bug**
 
@@ -41,6 +41,18 @@ Deep Bug Swarm 是运行在 SharedNet Swarm 上的多智能体代码审查产品
 > L9:  A swarm of agents hunting for the worst hidden bugs.
 > L23: Deep Bug Swarm runs on SharedNet Swarm, where many agents share one Room and divide the work as they go. This repos
 > L78:  How a review works. 1, read all of it: clone the repository at one commit; areas.md cuts the source into areas of 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "systemind-team/deep-bug-swarm 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

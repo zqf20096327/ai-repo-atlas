@@ -1,6 +1,6 @@
 # milvus-io/milvus-storage
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 58 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/milvus-io/milvus-storage) · 组织维护 · 中文 README
 
 **面向向量数据库的列式存储引擎，供开发者嵌入使用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "milvus-io/milvus-storage 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-16", "2026-12-31"]
     y-axis "stars" 55 --> 59
     line [56, 57, 58, 58]
 ```
 
-2026-11-30 56 → 2026-12-29 58（+2）
+2026-12-01 56 → 2026-12-31 58（+2）
 
 
 ---

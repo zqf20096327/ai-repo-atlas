@@ -1,6 +1,6 @@
 # InternLM/RNGBench
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 42 · Python · 推送 2026-10-26 · [GitHub](https://github.com/InternLM/RNGBench) · [官网](https://internlm.github.io/RNGBench/) · 组织维护 · 中文 README
 
 **面向研究者的多模态大模型 Non-Markov 游戏评测基准**
 
@@ -46,12 +46,12 @@ EMNLP 2026 论文 RNGBench 的官方实现：通过 Matching Pairs 与 3D Maze �
 ```mermaid
 xychart-beta
     title "InternLM/RNGBench 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 42（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # bhansconnect/alphazero-pybind11
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 22 · Python · BSD-3-Clause · 推送 2026-07-28 · [GitHub](https://github.com/bhansconnect/alphazero-pybind11) · 个人维护
 
 **C++ 加速核心的 AlphaZero 修改实现，面向强化学习开发者**
 
@@ -11,7 +11,7 @@ AlphaZero 的修改版实现：游戏主循环与 MCTS 搜索用 C++（pybind11 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ AlphaZero 的修改版实现：游戏主循环与 MCTS 搜索用 C++（pybind11 
 ```mermaid
 xychart-beta
     title "bhansconnect/alphazero-pybind11 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

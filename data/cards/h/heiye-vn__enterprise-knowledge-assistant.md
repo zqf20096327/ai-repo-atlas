@@ -1,6 +1,6 @@
 # heiye-vn/enterprise-knowledge-assistant
 
-⭐ 3 · Python · 推送 2026-11-24 · [GitHub](https://github.com/heiye-vn/enterprise-knowledge-assistant) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **企业制度文档 RAG 问答系统：上传文档、溯源回答、拒答无据问题**
 

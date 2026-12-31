@@ -1,6 +1,6 @@
 # SJTU-DMTai/awesome-ml-data-quality-papers
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 133 · 推送 2026-06-13 · [GitHub](https://github.com/SJTU-DMTai/awesome-ml-data-quality-papers) · 组织维护 · 中文 README
 
 **ML 训练数据质量论文清单（数据归因 DA 与数据雕塑 DS）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SJTU-DMTai/awesome-ml-data-quality-papers 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 131 --> 134
     line [132, 133, 133]
 ```
 
-2026-11-30 132 → 2026-12-29 133（+1）
+2026-12-01 132 → 2026-12-31 133（+1）
 
 
 ---

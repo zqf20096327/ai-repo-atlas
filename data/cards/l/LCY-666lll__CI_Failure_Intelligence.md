@@ -1,6 +1,6 @@
 # LCY-666lll/CI_Failure_Intelligence
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 128 · Python · 推送 2026-11-15 · [GitHub](https://github.com/LCY-666lll/CI_Failure_Intelligence) · [官网](https://cifailure.xyz) · 个人维护 · 中文 README
 
 **给研发团队：CI 失败证据检索与 AI 诊断工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LCY-666lll/CI_Failure_Intelligence 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-29"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-31"]
     y-axis "stars" 126 --> 129
     line [127, 128, 128]
 ```
 
-2026-11-22 127 → 2026-12-29 128（+1）
+2026-11-23 127 → 2026-12-31 128（+1）
 
 
 ---

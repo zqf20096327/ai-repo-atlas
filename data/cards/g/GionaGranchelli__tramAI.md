@@ -1,6 +1,6 @@
 # GionaGranchelli/tramAI
 
-⭐ 35 · Kotlin · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/GionaGranchelli/tramAI) · [官网](https://tramai.dev) · 个人维护
+⭐ 35 · Kotlin · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/GionaGranchelli/tramAI) · [官网](https://tramai.dev) · 个人维护
 
 **面向开发团队的 JVM 受治理 AI 工作流运行时**
 
@@ -47,12 +47,12 @@ Kotlin-first 的 JVM 运行时，把模型调用、工具使用、审批、数�
 ```mermaid
 xychart-beta
     title "GionaGranchelli/tramAI 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-31"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-12-01 34 → 2026-12-30 35（+1）
+2026-12-02 34 → 2026-12-31 35（+1）
 
 
 ---

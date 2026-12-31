@@ -1,6 +1,6 @@
 # SOLRICKS/comfyui-solricks
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/SOLRICKS/comfyui-solricks) · [官网](https://solricks.com/en) · 组织维护
 
 **给 ComfyUI 用户的 AI 视频生产与 GPU 优化节点包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SOLRICKS/comfyui-solricks 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-14", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 13 --> 25
-    line [14, 15, 16, 24, 24]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-14", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 13 --> 27
+    line [14, 15, 16, 24, 26]
 ```
 
-2026-11-30 14 → 2026-12-29 24（+10）
+2026-12-01 14 → 2026-12-31 26（+12）
 
 
 ---

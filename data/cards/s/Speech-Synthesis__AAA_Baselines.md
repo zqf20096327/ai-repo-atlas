@@ -1,6 +1,6 @@
 # Speech-Synthesis/AAA_Baselines
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Speech-Synthesis/AAA_Baselines) · 组织维护
 
 **多层语音生物识别认证系统，含深度伪造检测与说话人验证**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Speech-Synthesis/AAA_Baselines 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 17 --> 20
     line [19, 18, 18]
 ```
 
-2026-11-30 19 → 2026-12-29 18（-1）
+2026-12-01 19 → 2026-12-31 18（-1）
 
 
 ---

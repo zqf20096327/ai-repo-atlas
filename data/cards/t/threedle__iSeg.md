@@ -1,6 +1,6 @@
 # threedle/iSeg
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 39 · Jupyter Notebook · MIT · 推送 2026-05-28 · [GitHub](https://github.com/threedle/iSeg) · [官网](https://threedle.github.io/iSeg/) · 组织维护
 
 **面向研究者：基于用户点击的交互式 3D 形状分割方法**
 
@@ -11,7 +11,7 @@ SIGGRAPH 论文配套的 3D 分割研究代码：用户直接在形状表面点�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ SIGGRAPH 论文配套的 3D 分割研究代码：用户直接在形状表面点�
 ```mermaid
 xychart-beta
     title "threedle/iSeg 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 39（+0）
 
 
 ---

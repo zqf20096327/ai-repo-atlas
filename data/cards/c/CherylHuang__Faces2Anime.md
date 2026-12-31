@@ -1,6 +1,6 @@
 # CherylHuang/Faces2Anime
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 108 · Jupyter Notebook · 推送 2026-03-04 · [GitHub](https://github.com/CherylHuang/Faces2Anime) · 个人维护 · 中文 README
 
 **人脸转动漫/卡通风格的 GAN 风格迁移模型（硕士论文项目）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CherylHuang/Faces2Anime 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 107 --> 109
     line [108, 108]
 ```
 
-2026-11-30 108 → 2026-12-29 108（+0）
+2026-12-01 108 → 2026-12-31 108（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # baymax-teams/peekide
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/baymax-teams/peekide) · 组织维护 · 中文 README
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/baymax-teams/peekide) · 组织维护 · 中文 README
 
 **为审查 AI 写的代码提供的轻量 IDE，看改动、跑服务、断点调试**
 
@@ -41,6 +41,18 @@
 > L3:  AI 负责写，你负责看一眼。
 > L47: - **AI 审查**：让 AI 动手前开始一轮，之后它改过什么一目了然，提交过的也算；在某一行写下意见，一次交还给它
 > L50: - **给 AI 用**：可选的本机 MCP 服务，让 Claude Code 等客户端启动你保存的配置、读取输出、查看改动、领取你的审查意见、搜索代码。默认关闭
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "baymax-teams/peekide 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-30 23 → 2026-12-31 23（+0）
 
 
 ---

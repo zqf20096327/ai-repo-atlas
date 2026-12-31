@@ -45,12 +45,12 @@ DeFi 流动性管理框架，含 Solidity 智能合约（DexterMVP/BinRebalancer
 ```mermaid
 xychart-beta
     title "MeltedMindz/Dexter 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-01 14 → 2026-12-30 14（+0）
+2026-12-02 14 → 2026-12-31 14（+0）
 
 
 ---

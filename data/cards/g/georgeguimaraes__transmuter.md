@@ -1,6 +1,6 @@
 # georgeguimaraes/transmuter
 
-⭐ 30 · Elixir · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/georgeguimaraes/transmuter) · 个人维护
+⭐ 31 · Elixir · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/georgeguimaraes/transmuter) · 个人维护
 
 **让 Elixir 开发者在 Nx 后端上运行 Hugging Face ONNX 模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "georgeguimaraes/transmuter 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 25 --> 31
-    line [26, 27, 28, 29, 30, 30]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 25 --> 32
+    line [26, 27, 28, 29, 30, 31]
 ```
 
-2026-12-01 26 → 2026-12-30 30（+4）
+2026-12-02 26 → 2026-12-31 31（+5）
 
 
 ---

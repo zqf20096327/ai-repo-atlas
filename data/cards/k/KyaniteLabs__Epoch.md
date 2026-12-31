@@ -1,6 +1,6 @@
 # KyaniteLabs/Epoch
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/KyaniteLabs/Epoch) · [官网](https://kyanitelabs.tech/projects/epoch) · 组织维护
 
 **给 AI agent 提供时间估算工具的 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "KyaniteLabs/Epoch 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-03", "2026-12-18", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-03 10 → 2026-12-29 11（+1）
+2026-12-03 10 → 2026-12-31 11（+1）
 
 
 ---

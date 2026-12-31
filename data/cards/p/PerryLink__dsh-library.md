@@ -1,6 +1,6 @@
 # PerryLink/dsh-library
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 37 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/PerryLink/dsh-library) · [官网](https://www.npmjs.com/package/dsh-library) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的本地文档知识库插件：带引用可核验的检索**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-library 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-13", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 32 --> 37
-    line [33, 34, 35, 36, 35, 36, 36]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-13", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 32 --> 38
+    line [33, 34, 35, 36, 35, 36, 37]
 ```
 
-2026-11-30 33 → 2026-12-29 36（+3）
+2026-12-01 33 → 2026-12-31 37（+4）
 
 
 ---

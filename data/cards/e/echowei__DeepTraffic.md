@@ -1,6 +1,6 @@
 # echowei/DeepTraffic
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 771 · Python · MPL-2.0 · 推送 2026-01-30 · [GitHub](https://github.com/echowei/DeepTraffic) · 个人维护 · 中文 README
 
 **用深度学习做网络流量分类与入侵检测的模型代码库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MPL-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "echowei/DeepTraffic 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 770 --> 772
     line [771, 771]
 ```
 
-2026-11-30 771 → 2026-12-29 771（+0）
+2026-12-01 771 → 2026-12-31 771（+0）
 
 
 ---

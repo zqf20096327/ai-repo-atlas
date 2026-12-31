@@ -41,6 +41,18 @@
 > L16: Use any model you want — OpenRouter, OpenAI, Anthropic, Google, Nous Portal, your own endpoint, and 18+ others. Swi
 > L22:  Acts with tools 70+ built-in tools across ~28 toolsets: terminal with 6 backends (local, Docker, SSH, Modal, Dayto
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lw-xiong/raphael-agent 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `92275bb1e2c6` · [字段定义](../../DATASET.md)*

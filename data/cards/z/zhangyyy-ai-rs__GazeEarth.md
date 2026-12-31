@@ -1,6 +1,6 @@
 # zhangyyy-ai-rs/GazeEarth
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/zhangyyy-ai-rs/GazeEarth) · [官网](https://zhangyyy-ai-rs.github.io/GazeEarth/) · 组织维护 · 中文 README
 
 **训练-free 的超高分辨率遥感影像理解框架，服务科研评测**
 
@@ -11,7 +11,7 @@ GazeEarth 是一个免训练的遥感影像理解框架：冻结的多模态大�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ GazeEarth 是一个免训练的遥感影像理解框架：冻结的多模态大�
 ```mermaid
 xychart-beta
     title "zhangyyy-ai-rs/GazeEarth 星数(近 6 点)"
-    x-axis ["2026-10-18", "2026-10-29", "2026-11-06", "2026-11-08", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-10-18", "2026-10-29", "2026-11-06", "2026-11-08", "2026-12-26", "2026-12-31"]
     y-axis "stars" 5 --> 11
     line [7, 6, 7, 6, 10, 10]
 ```
 
-2026-10-18 7 → 2026-12-29 10（+3）
+2026-10-18 7 → 2026-12-31 10（+3）
 
 
 ---

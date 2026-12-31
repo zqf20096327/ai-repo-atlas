@@ -1,6 +1,6 @@
 # xoryouyou/bsi-technical-guidelines-markdown
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · Python · 推送 2026-12-30 · [GitHub](https://github.com/xoryouyou/bsi-technical-guidelines-markdown) · 个人维护
 
 **BSI 技术指南 PDF 转 Markdown 的文档库与同步转换工具**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "xoryouyou/bsi-technical-guidelines-markdown 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

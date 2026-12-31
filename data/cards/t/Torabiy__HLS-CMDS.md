@@ -1,6 +1,6 @@
 # Torabiy/HLS-CMDS
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · Jupyter Notebook · MIT · 推送 2026-05-13 · [GitHub](https://github.com/Torabiy/HLS-CMDS) · [官网](https://doi.org/10.1109/IEEEDATA.2025.3566012) · 组织维护
 
 **数字听诊器录制的心肺音数据集（HLS-CMDS）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Torabiy/HLS-CMDS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

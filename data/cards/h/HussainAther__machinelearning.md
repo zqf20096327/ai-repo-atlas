@@ -1,6 +1,6 @@
 # HussainAther/machinelearning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Jupyter Notebook · 推送 2026-10-13 · [GitHub](https://github.com/HussainAther/machinelearning) · 个人维护
 
 **机器学习课程的作业、笔记与示例代码目录**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "HussainAther/machinelearning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

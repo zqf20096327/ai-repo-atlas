@@ -1,6 +1,6 @@
 # sniklaus/pytorch-hed
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 524 · Python · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/sniklaus/pytorch-hed) · 个人维护
 
 **研究者的 HED 边缘检测 PyTorch 复现实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "sniklaus/pytorch-hed 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 523 --> 525
     line [524, 524]
 ```
 
-2026-11-30 524 → 2026-12-29 524（+0）
+2026-12-01 524 → 2026-12-31 524（+0）
 
 
 ---

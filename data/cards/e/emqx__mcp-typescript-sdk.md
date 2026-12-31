@@ -1,6 +1,6 @@
 # emqx/mcp-typescript-sdk
 
-⭐ 97 · TypeScript · Apache-2.0 · 推送 2026-02-25 · [GitHub](https://github.com/emqx/mcp-typescript-sdk) · 组织维护
+⭐ 96 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/emqx/mcp-typescript-sdk) · 组织维护
 
 **TypeScript SDK：通过 MQTT 实现 MCP 协议的服务端与客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "emqx/mcp-typescript-sdk 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 96 --> 98
-    line [97, 97]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 95 --> 98
+    line [97, 96]
 ```
 
-2026-12-01 97 → 2026-12-30 97（+0）
+2026-12-02 97 → 2026-12-31 96（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # qdrant/ann-filtering-benchmark-datasets
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 65 · Python · 推送 2026-08-08 · [GitHub](https://github.com/qdrant/ann-filtering-benchmark-datasets) · [官网](https://qdrant.tech/benchmarks/#filtered-search-benchmark) · 组织维护
 
 **带过滤条件的向量相似检索基准数据集集合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qdrant/ann-filtering-benchmark-datasets 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-11-30 65 → 2026-12-29 65（+0）
+2026-12-01 65 → 2026-12-31 65（+0）
 
 
 ---

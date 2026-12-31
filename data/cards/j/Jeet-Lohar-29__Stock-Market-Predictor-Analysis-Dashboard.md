@@ -1,6 +1,6 @@
 # Jeet-Lohar-29/Stock-Market-Predictor-Analysis-Dashboard
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Python · 推送 2026-02-26 · [GitHub](https://github.com/Jeet-Lohar-29/Stock-Market-Predictor-Analysis-Dashboard) · 个人维护
 
 **面向股票分析的 ML/LSTM 预测与 Power BI 仪表板项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jeet-Lohar-29/Stock-Market-Predictor-Analysis-Dashboard 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [12, 11, 11]
 ```
 
-2026-11-30 12 → 2026-12-29 11（-1）
+2026-12-01 12 → 2026-12-31 11（-1）
 
 
 ---

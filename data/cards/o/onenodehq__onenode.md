@@ -46,12 +46,12 @@ OneNode Community Edition（MIT，公测阶段）是语义搜索框架，作为�
 ```mermaid
 xychart-beta
     title "onenodehq/onenode 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-01 17 → 2026-12-30 17（+0）
+2026-12-02 17 → 2026-12-31 17（+0）
 
 
 ---

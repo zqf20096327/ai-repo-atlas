@@ -1,6 +1,6 @@
 # AnCarsenat/minecode-mcp
 
-⭐ 16 · Python · GPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/AnCarsenat/minecode-mcp) · [官网](https://pypi.org/project/minecode-mcp/) · 个人维护
+⭐ 17 · Python · GPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/AnCarsenat/minecode-mcp) · [官网](https://pypi.org/project/minecode-mcp/) · 个人维护
 
 **为 Minecraft 数据包/模组开发 AI 助手提供版本精确数据的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AnCarsenat/minecode-mcp 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-12-02", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-12-01 15 → 2026-12-30 16（+1）
+2026-12-02 15 → 2026-12-31 17（+2）
 
 
 ---

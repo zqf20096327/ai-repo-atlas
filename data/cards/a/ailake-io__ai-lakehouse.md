@@ -1,6 +1,6 @@
 # ailake-io/ai-lakehouse
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 47 · Rust · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/ailake-io/ai-lakehouse) · 组织维护
 
 **向量原生 Lakehouse 文件格式：单文件统一表格数据、嵌入与向量检索**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ailake-io/ai-lakehouse 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
 ```
 
-2026-11-30 46 → 2026-12-29 46（+0）
+2026-12-01 46 → 2026-12-31 47（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # xieyuschen/gopls-mcp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 62 · Go · BSD-3-Clause · 推送 2026-11-10 · [GitHub](https://github.com/xieyuschen/gopls-mcp) · [官网](https://gopls-mcp.org) · 个人维护
 
 **为 AI 编码代理提供 Go 语义分析能力的 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "xieyuschen/gopls-mcp 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-19", "2026-12-31"]
     y-axis "stars" 59 --> 63
     line [60, 61, 62, 62]
 ```
 
-2026-11-30 60 → 2026-12-29 62（+2）
+2026-12-01 60 → 2026-12-31 62（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # tier4/autoware-ml
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/tier4/autoware-ml) · [官网](https://tier4.github.io/autoware-ml/) · 组织维护
 
 **面向 Autoware 的机器学习框架：覆盖训练到部署全流程**
 
@@ -11,7 +11,7 @@ Autoware-ML 是 Autoware 自动驾驶开源栈配套的机器学习框架，支�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ Autoware-ML 是 Autoware 自动驾驶开源栈配套的机器学习框架，支�
 ```mermaid
 xychart-beta
     title "tier4/autoware-ml 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

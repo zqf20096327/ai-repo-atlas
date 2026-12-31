@@ -1,6 +1,6 @@
 # Ignema/youtube-music-remover
 
-⭐ 81 · Kotlin · MIT · 推送 2026-11-07 · [GitHub](https://github.com/Ignema/youtube-music-remover) · [官网](https://f-droid.org/packages/com.musicremover.app/) · 个人维护
+⭐ 82 · Kotlin · MIT · 推送 2026-11-07 · [GitHub](https://github.com/Ignema/youtube-music-remover) · [官网](https://f-droid.org/packages/com.musicremover.app/) · 个人维护
 
 **从视频/音频中分离并去除背景音乐、保留人声的工具**
 
@@ -45,12 +45,12 @@ Murem 通过 AI 人声分离模型（MDX-NET、RoFormer 等）从视频或音频
 ```mermaid
 xychart-beta
     title "Ignema/youtube-music-remover 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-16", "2026-12-30"]
-    y-axis "stars" 78 --> 82
-    line [79, 80, 81, 81]
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 78 --> 83
+    line [79, 80, 81, 82]
 ```
 
-2026-12-01 79 → 2026-12-30 81（+2）
+2026-12-02 79 → 2026-12-31 82（+3）
 
 
 ---

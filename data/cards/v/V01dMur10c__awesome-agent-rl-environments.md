@@ -1,6 +1,6 @@
 # V01dMur10c/awesome-agent-rl-environments
 
-⭐ 13 · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/V01dMur10c/awesome-agent-rl-environments) · 个人维护
+⭐ 13 · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/V01dMur10c/awesome-agent-rl-environments) · 个人维护
 
 **面向 LLM/VLM agent 研究者的 RL 训练与评测环境清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "V01dMur10c/awesome-agent-rl-environments 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-14", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-14", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-12-01 12 → 2026-12-30 13（+1）
+2026-12-02 12 → 2026-12-31 13（+1）
 
 
 ---

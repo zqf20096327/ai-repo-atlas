@@ -1,6 +1,6 @@
 # olaflaitinen/citysense
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · EUPL-1.2 · 推送 2026-08-01 · [GitHub](https://github.com/olaflaitinen/citysense) · [官网](https://pypi.org/project/citysense) · 个人维护
 
 **面向城市分析的开源地理空间 RAG 与 MCP 工具库**
 
@@ -11,7 +11,7 @@ Python 库，将地理空间城市数据接入 LLM 工具链：提供自然语�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | EUPL-1.2 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Python 库，将地理空间城市数据接入 LLM 工具链：提供自然语�
 ```mermaid
 xychart-beta
     title "olaflaitinen/citysense 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

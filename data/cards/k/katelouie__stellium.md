@@ -1,6 +1,6 @@
 # katelouie/stellium
 
-⭐ 79 · Python · AGPL-3.0 · 推送 2026-10-13 · [GitHub](https://github.com/katelouie/stellium) · [官网](https://stelliumastro.app) · 个人维护 · 中文 README
+⭐ 80 · Python · AGPL-3.0 · 推送 2026-10-13 · [GitHub](https://github.com/katelouie/stellium) · [官网](https://stelliumastro.app) · 个人维护 · 中文 README
 
 **Python 占星计算库：星盘计算、可视化与报告生成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "katelouie/stellium 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 76 --> 80
-    line [77, 78, 79, 79]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 76 --> 81
+    line [77, 78, 79, 80]
 ```
 
-2026-12-01 77 → 2026-12-30 79（+2）
+2026-12-02 77 → 2026-12-31 80（+3）
 
 
 ---

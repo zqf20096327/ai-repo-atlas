@@ -1,6 +1,6 @@
 # RMANOV/sqlite-memory-mcp
 
-⭐ 20 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/RMANOV/sqlite-memory-mcp) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/RMANOV/sqlite-memory-mcp) · 个人维护
 
 **给 Claude Code 等编码代理的本地 SQLite 知识图谱记忆服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RMANOV/sqlite-memory-mcp 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-28", "2026-12-31"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-12-01 18 → 2026-12-30 20（+2）
+2026-12-02 18 → 2026-12-31 20（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # PixelpathStudio/fasty
 
-⭐ 9 · Swift · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/PixelpathStudio/fasty) · [官网](https://fasty.pixelpathstudio.in) · 组织维护
+⭐ 10 · Swift · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/PixelpathStudio/fasty) · [官网](https://fasty.pixelpathstudio.in) · 组织维护
 
 **语音驱动操作 Mac 的开源桌面 agent，自带密钥**
 
@@ -40,6 +40,18 @@
 > L5: Fasty works your Mac while you talk. Say what you want done and it reads the screen, clicks, types, searches and exp
 > L7: It is a free, open-source app for macOS. You bring your own OpenAI API key; there is no Fasty account and no Fasty s
 > L13: - **Works in your own apps.** It opens, reads, clicks and types in the apps and pages you already use.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PixelpathStudio/fasty 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 8 --> 11
+    line [9, 10]
+```
+
+2026-12-30 9 → 2026-12-31 10（+1）
 
 
 ---

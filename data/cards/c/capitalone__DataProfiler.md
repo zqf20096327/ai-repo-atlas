@@ -1,6 +1,6 @@
 # capitalone/DataProfiler
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,603 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/capitalone/DataProfiler) · [官网](https://capitalone.github.io/DataProfiler) · 组织维护
 
 **Python 数据画像库：分析数据集结构、统计信息并检测敏感数据**
 
@@ -11,7 +11,7 @@ DataProfiler 是由 Capital One 维护的 Python 库，用单条命令加载 CSV
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ DataProfiler 是由 Capital One 维护的 Python 库，用单条命令加载 CSV
 ```mermaid
 xychart-beta
     title "capitalone/DataProfiler 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-25", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-25", "2026-12-27", "2026-12-31"]
     y-axis "stars" 1600 --> 1604
-    line [1601, 1602, 1603, 1602, 1602]
+    line [1601, 1602, 1603, 1602, 1603]
 ```
 
-2026-11-30 1,601 → 2026-12-29 1,602（+1）
+2026-12-01 1,601 → 2026-12-31 1,603（+2）
 
 
 ---

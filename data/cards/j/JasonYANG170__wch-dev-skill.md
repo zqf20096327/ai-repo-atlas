@@ -1,6 +1,6 @@
 # JasonYANG170/wch-dev-skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 28 · C · 推送 2026-10-04 · [GitHub](https://github.com/JasonYANG170/wch-dev-skill) · 个人维护 · 中文 README
 
 **WCH 全系列 MCU 固件开发 AI Skill：让 Agent 生成规范嵌入式代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JasonYANG170/wch-dev-skill 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 28（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Avci-farai413/openrouter-sdk
 
-⭐ 504 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Avci-farai413/openrouter-sdk) · [官网](https://avci-farai413.github.io/openrouter-sdk/) · 个人维护
+⭐ 568 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Avci-farai413/openrouter-sdk) · [官网](https://avci-farai413.github.io/openrouter-sdk/) · 个人维护
 
 **面向集成工程师的 OpenRouter 类型化流式聊天客户端 SDK**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Avci-farai413/openrouter-sdk 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 4 --> 549
-    line [49, 188, 264, 373, 435, 504]
+    title "Avci-farai413/openrouter-sdk 星数(近 7 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 619
+    line [49, 188, 264, 373, 435, 504, 568]
 ```
 
-2026-12-24 49 → 2026-12-30 504（+455）
+2026-12-24 49 → 2026-12-31 568（+519）
 
 
 ---

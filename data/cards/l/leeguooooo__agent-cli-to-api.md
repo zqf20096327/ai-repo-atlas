@@ -1,6 +1,6 @@
 # leeguooooo/agent-cli-to-api
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 87 · Python · 推送 2026-12-23 · [GitHub](https://github.com/leeguooooo/agent-cli-to-api) · 个人维护 · 中文 README
 
 **本地网关：把 Codex/Cursor/Claude/Gemini 等 CLI 暴露为 OpenAI 兼容 API**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "leeguooooo/agent-cli-to-api 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 84 --> 87
-    line [85, 86, 86]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
+    y-axis "stars" 84 --> 88
+    line [85, 86, 87]
 ```
 
-2026-11-30 85 → 2026-12-29 86（+1）
+2026-12-01 85 → 2026-12-31 87（+2）
 
 
 ---

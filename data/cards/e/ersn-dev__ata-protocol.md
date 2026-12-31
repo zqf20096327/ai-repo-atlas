@@ -1,6 +1,6 @@
 # ersn-dev/ata-protocol
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ersn-dev/ata-protocol) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ersn-dev/ata-protocol) · 个人维护
 
 **给编码 agent 的迁移做行为等价验证的 CLI 工具**
 
@@ -40,6 +40,18 @@ ATA 位于迁移工具与编码 agent 之间：记录旧程序基线输入，运
 > L3:  Your coding agent writes the new program. ATA checks that it behaves like the old one.
 > L18: ATA does that part. It runs the old and the new program itself, compares what they do, and shows the difference on 
 > L223: ```json
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ersn-dev/ata-protocol 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

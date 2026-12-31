@@ -1,6 +1,6 @@
 # CrayLabs/SmartRedis
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 60 · C++ · BSD-2-Clause · 推送 2026-03-25 · [GitHub](https://github.com/CrayLabs/SmartRedis) · 组织维护
 
 **面向 HPC 的多语言 RedisAI 客户端库：连接模拟与 ML 模型**
 
@@ -11,7 +11,7 @@ SmartRedis 是一组支持 RedisAI 能力的 Redis 客户端库，提供 Python�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-2-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ SmartRedis 是一组支持 RedisAI 能力的 Redis 客户端库，提供 Python�
 ```mermaid
 xychart-beta
     title "CrayLabs/SmartRedis 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-31"]
     y-axis "stars" 59 --> 62
     line [60, 61, 60, 60]
 ```
 
-2026-11-30 60 → 2026-12-29 60（+0）
+2026-12-01 60 → 2026-12-31 60（+0）
 
 
 ---

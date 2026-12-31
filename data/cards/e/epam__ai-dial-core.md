@@ -1,6 +1,6 @@
 # epam/ai-dial-core
 
-⭐ 663 · Java · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/epam/ai-dial-core) · [官网](https://dialx.ai) · 组织维护
+⭐ 663 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/epam/ai-dial-core) · [官网](https://dialx.ai) · 组织维护
 
 **DIAL 平台核心组件：为聊天补全、嵌入模型与应用提供统一 API 的 HTTP 代理**
 
@@ -45,13 +45,13 @@ AI DIAL 的主组件，以 HTTP Proxy 形式向不同 chat completion 与 embedd
 
 ```mermaid
 xychart-beta
-    title "epam/ai-dial-core 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-18", "2026-12-24", "2026-12-30"]
+    title "epam/ai-dial-core 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-18", "2026-12-24", "2026-12-31"]
     y-axis "stars" 661 --> 665
-    line [663, 664, 663, 662, 663, 663]
+    line [664, 663, 662, 663, 663]
 ```
 
-2026-12-01 663 → 2026-12-30 663（+0）
+2026-12-02 664 → 2026-12-31 663（-1）
 
 
 ---

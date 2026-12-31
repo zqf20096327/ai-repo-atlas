@@ -1,6 +1,6 @@
 # boost-R/gamboostLSS
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · R · 推送 2026-09-17 · [GitHub](https://github.com/boost-R/gamboostLSS) · 组织维护
 
 **R 包：用梯度提升拟合 GAMLSS 分布回归模型**
 
@@ -45,12 +45,12 @@ gamboostLSS 是一个 R 语言包，实现基于梯度提升的算法，用于�
 ```mermaid
 xychart-beta
     title "boost-R/gamboostLSS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

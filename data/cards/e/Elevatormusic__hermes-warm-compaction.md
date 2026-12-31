@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Elevatormusic/hermes-warm-compaction 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-19", "2026-12-30"]
-    y-axis "stars" 77 --> 82
-    line [78, 79, 80, 81, 81]
+    title "Elevatormusic/hermes-warm-compaction 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-19", "2026-12-31"]
+    y-axis "stars" 78 --> 82
+    line [79, 80, 81, 81]
 ```
 
-2026-12-01 78 → 2026-12-30 81（+3）
+2026-12-02 79 → 2026-12-31 81（+2）
 
 
 ---

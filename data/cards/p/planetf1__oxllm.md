@@ -1,6 +1,6 @@
 # planetf1/oxllm
 
-⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/planetf1/oxllm) · 个人维护
+⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/planetf1/oxllm) · 个人维护
 
 **资源受限设备上的 Rust LLM 路由网关，兼容 OpenAI/Anthropic 接口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "planetf1/oxllm 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-12-01 14 → 2026-12-30 15（+1）
+2026-12-02 14 → 2026-12-31 16（+2）
 
 
 ---

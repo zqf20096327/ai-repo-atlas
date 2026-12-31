@@ -1,6 +1,6 @@
 # lufox-digital/typo3-extension-upgrade-skill
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Shell · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/lufox-digital/typo3-extension-upgrade-skill) · 组织维护
 
 **为 Claude Code 等 agent 提供 TYPO3 扩展升级到新 LTS 的操作技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/typo3-extension-upgrade-skill 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-05", "2026-12-18", "2026-12-31"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-05 13 → 2026-12-29 14（+1）
+2026-12-05 13 → 2026-12-31 14（+1）
 
 
 ---

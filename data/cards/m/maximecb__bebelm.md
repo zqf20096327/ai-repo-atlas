@@ -1,6 +1,6 @@
 # maximecb/bebelm
 
-⭐ 71 · Rust · MIT · 推送 2026-06-16 · [GitHub](https://github.com/maximecb/bebelm) · 个人维护
+⭐ 72 · Rust · MIT · 推送 2026-06-16 · [GitHub](https://github.com/maximecb/bebelm) · 个人维护
 
 **纯 Rust CPU 推理库：本地运行 LFM2.5-8B-A1B 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "maximecb/bebelm 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 70 --> 72
-    line [71, 71]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 70 --> 73
+    line [71, 72]
 ```
 
-2026-12-01 71 → 2026-12-30 71（+0）
+2026-12-02 71 → 2026-12-31 72（+1）
 
 
 ---

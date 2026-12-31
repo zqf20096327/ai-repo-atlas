@@ -1,6 +1,6 @@
 # landedjobs/ai-engineer-resume-examples
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · TeX · MIT · 推送 2026-11-26 · [GitHub](https://github.com/landedjobs/ai-engineer-resume-examples) · [官网](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-resume-examples&utm_content=repo-about) · 组织维护
 
 **AI 工程师简历示例集：按级别给出模板与要点写法**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "landedjobs/ai-engineer-resume-examples 星数(近 7 点)"
-    x-axis ["2026-12-10", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 2 --> 10
-    line [3, 4, 6, 7, 8, 9, 9]
+    x-axis ["2026-12-10", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-26", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 6, 7, 8, 9, 10]
 ```
 
-2026-12-10 3 → 2026-12-29 9（+6）
+2026-12-10 3 → 2026-12-31 10（+7）
 
 
 ---

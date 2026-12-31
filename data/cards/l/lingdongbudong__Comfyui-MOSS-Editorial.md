@@ -1,6 +1,6 @@
 # lingdongbudong/Comfyui-MOSS-Editorial
 
-⭐ 8 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/lingdongbudong/Comfyui-MOSS-Editorial) · [官网](https://space.bilibili.com/516891894) · 个人维护 · 中文 README
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/lingdongbudong/Comfyui-MOSS-Editorial) · [官网](https://space.bilibili.com/516891894) · 个人维护 · 中文 README
 
 **ComfyUI 节点：MOSS-Image 中文提示词与画框深度图自动装配**
 
@@ -40,6 +40,18 @@
 > L24: > 1. 本插件仅负责本地组装 **MOSS-Image 提示词** 与 **姿势深度图**，不内置大模型、不上传任何用户数据；所有图像由你本地的 ComfyUI 与模型生成，请自行确认生成内容符合所在地法律法规与平台规范。
 > L43: **MOSS-Image**（基于 Qwen3.5-9B 文本编码器与 5B 单流 DiT）原生支持高质量中文长文描写与 `abs_centralized / yxyx` 结构化画框 JSON 控制，但手工编写中心化像素坐标、管理
 > L67: - **节点位置**：右键菜单 → `MOSS/提示词` → **★ MOSS 提示词 · 场景换装**（类名 `MOSSEditorialBuilder`）。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lingdongbudong/Comfyui-MOSS-Editorial 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 7 --> 16
+    line [8, 15]
+```
+
+2026-12-30 8 → 2026-12-31 15（+7）
 
 
 ---

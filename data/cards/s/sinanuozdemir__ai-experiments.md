@@ -1,6 +1,6 @@
 # sinanuozdemir/ai-experiments
 
-⭐ 16 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/sinanuozdemir/ai-experiments) · 个人维护
+⭐ 16 · Jupyter Notebook · 推送 2026-12-30 · [GitHub](https://github.com/sinanuozdemir/ai-experiments) · 个人维护
 
 **作者个人 AI/ML 实验的合集仓库，以可复现 notebook 呈现**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "sinanuozdemir/ai-experiments 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-01 16 → 2026-12-30 16（+0）
+2026-12-02 16 → 2026-12-31 16（+0）
 
 
 ---

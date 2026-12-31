@@ -1,6 +1,6 @@
 # aw3703/batchin-public
 
-⭐ 73 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 个人维护
+⭐ 73 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 个人维护
 
 **为编码 agent 提供开源模型统一 API 网关及 SDK、收据、评测工具**
 
@@ -47,12 +47,12 @@ BatchIn 是一个兼容 OpenAI 与 Anthropic 协议的 API 网关，聚焦按美
 ```mermaid
 xychart-beta
     title "aw3703/batchin-public 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 72 --> 90
     line [89, 81, 73, 73]
 ```
 
-2026-12-01 89 → 2026-12-30 73（-16）
+2026-12-02 89 → 2026-12-31 73（-16）
 
 
 ---

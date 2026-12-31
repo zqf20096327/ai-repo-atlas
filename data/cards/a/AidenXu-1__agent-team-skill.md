@@ -1,6 +1,6 @@
 # AidenXu-1/agent-team-skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · Python · 推送 2026-09-16 · [GitHub](https://github.com/AidenXu-1/agent-team-skill) · [官网](https://github.com/AidenXu-1/agent-team-skill/releases/latest) · 个人维护 · 中文 README
 
 **给 Codex 类 AI 的多会话部门制团队协作 Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AidenXu-1/agent-team-skill 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

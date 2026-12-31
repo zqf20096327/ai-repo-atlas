@@ -41,6 +41,18 @@
 > L59: 1. **Detection and tracking.** A YOLO model detects players, referees, the ball and the hoop, and ByteTrack follows
 > L64: 6. **Events.** Passes and turnovers come from the order of ball holders. Shots, makes and rebounds come from the ba
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ROBERT-ADDO-ASANTE-DARKO/basketball_analysis 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2ae784cf86bc` · [字段定义](../../DATASET.md)*

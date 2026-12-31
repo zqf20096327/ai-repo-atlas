@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "aircrushin/promptMinder 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 116 --> 119
-    line [118, 117, 117]
+    title "aircrushin/promptMinder 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 116 --> 118
+    line [117, 117]
 ```
 
-2026-12-01 118 → 2026-12-30 117（-1）
+2026-12-02 117 → 2026-12-31 117（+0）
 
 
 ---

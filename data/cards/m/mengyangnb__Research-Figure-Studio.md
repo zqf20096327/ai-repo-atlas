@@ -1,6 +1,6 @@
 # mengyangnb/Research-Figure-Studio
 
-⭐ 30 · Python · 推送 2026-12-26 · [GitHub](https://github.com/mengyangnb/Research-Figure-Studio) · 个人维护 · 中文 README
+⭐ 31 · Python · 推送 2026-12-26 · [GitHub](https://github.com/mengyangnb/Research-Figure-Studio) · 个人维护 · 中文 README
 
 **为科研人员提供论文框架图生成与离线逐格编辑的 Codex skill**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mengyangnb/Research-Figure-Studio 星数(近 8 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 13 --> 31
-    line [14, 20, 21, 23, 24, 26, 27, 30]
+    title "mengyangnb/Research-Figure-Studio 星数(近 9 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 13 --> 32
+    line [14, 20, 21, 23, 24, 26, 27, 30, 31]
 ```
 
-2026-12-21 14 → 2026-12-30 30（+16）
+2026-12-21 14 → 2026-12-31 31（+17）
 
 
 ---

@@ -1,6 +1,6 @@
 # jieliu2000/anyi
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 37 · Go · Apache-2.0 · 推送 2026-03-10 · [GitHub](https://github.com/jieliu2000/anyi) · 个人维护 · 中文 README
 
 **Go 语言自主 AI agent 框架：统一接口接入多家 LLM 构建工作流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jieliu2000/anyi 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-30 37 → 2026-12-29 37（+0）
+2026-12-01 37 → 2026-12-31 37（+0）
 
 
 ---

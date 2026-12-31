@@ -41,6 +41,18 @@ Bonepoke 是一套以提示词形式交付的「认知脚手架」：约 300 行
 > L22:  basic/ – The Seed Crystal: The original BonepokeOS (~300 lines). The proof-of-concept that measuring contradiction
 > L26:  papers/ – The Cartography: The formal coordinates (ICCC submission, etc.) and the philosophical terrain.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "utharian-code/Bonepoke 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `f9d21ae79417` · [字段定义](../../DATASET.md)*

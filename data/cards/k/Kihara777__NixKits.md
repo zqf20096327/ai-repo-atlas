@@ -1,6 +1,6 @@
 # Kihara777/NixKits
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 29 · Nix · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Kihara777/NixKits) · 个人维护 · 中文 README
 
 **Nix/NixOS 用户与 AI 编码助手的软件、补丁与技能合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kihara777/NixKits 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 28 --> 31
     line [30, 29, 29]
 ```
 
-2026-11-30 30 → 2026-12-29 29（-1）
+2026-12-01 30 → 2026-12-31 29（-1）
 
 
 ---

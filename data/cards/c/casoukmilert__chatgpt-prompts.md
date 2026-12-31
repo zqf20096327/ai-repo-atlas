@@ -40,6 +40,18 @@
 > L7: **A searchable library of 5,000+ Chinese AI prompts**
 > L18: A searchable library of 5,000+ Chinese AI prompts — ChatGPT提示词 工具。5,000+ categorized Chinese prompts；Full-text sear
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "casoukmilert/chatgpt-prompts 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 332 --> 334
+    line [333, 333]
+```
+
+2026-12-30 333 → 2026-12-31 333（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a5c698bc3f59` · [字段定义](../../DATASET.md)*

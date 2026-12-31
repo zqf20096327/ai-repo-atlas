@@ -1,6 +1,6 @@
 # hoanghadhpt/qa-pilot
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/hoanghadhpt/qa-pilot) · 个人维护 · 中文 README
 
 **MCP 服务器：让 AI 编码助手执行 Web 自动化测试**
 
@@ -11,7 +11,7 @@ QA Pilot 通过 MCP 协议将 Antigravity IDE、Claude Code、Cursor 等 AI 编�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ QA Pilot 通过 MCP 协议将 Antigravity IDE、Claude Code、Cursor 等 AI 编�
 ```mermaid
 xychart-beta
     title "hoanghadhpt/qa-pilot 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-31 12（+1）
 
 
 ---

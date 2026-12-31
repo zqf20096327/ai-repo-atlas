@@ -1,6 +1,6 @@
 # AngeloUNIMI/FusionNet
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · MATLAB · GPL-3.0 · 推送 2026-05-31 · [GitHub](https://github.com/AngeloUNIMI/FusionNet) · [官网](http://iebil.di.unimi.it/fusionnet/index.htm) · 组织维护
 
 **非接触掌纹与指内侧纹理识别的深度特征融合代码（MATLAB）**
 
@@ -11,7 +11,7 @@ IEEE CIVEMSA 2019 论文的 MATLAB 源码：从单次非接触手掌图像中提
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ IEEE CIVEMSA 2019 论文的 MATLAB 源码：从单次非接触手掌图像中提
 ```mermaid
 xychart-beta
     title "AngeloUNIMI/FusionNet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

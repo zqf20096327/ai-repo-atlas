@@ -1,6 +1,6 @@
 # ashleykleynhans/runpod-worker-comfyui
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · Python · GPL-3.0 · 推送 2026-05-23 · [GitHub](https://github.com/ashleykleynhans/runpod-worker-comfyui) · 个人维护
 
 **在 RunPod Serverless 上运行 ComfyUI 推理的 worker**
 
@@ -11,7 +11,7 @@ RunPod Serverless worker 源码，通过 ComfyUI API 执行 Stable Diffusion 推
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ RunPod Serverless worker 源码，通过 ComfyUI API 执行 Stable Diffusion 推
 ```mermaid
 xychart-beta
     title "ashleykleynhans/runpod-worker-comfyui 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

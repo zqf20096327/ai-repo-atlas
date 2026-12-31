@@ -1,6 +1,6 @@
 # circleLZY/JL1-CD
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 133 · Python · 推送 2026-07-04 · [GitHub](https://github.com/circleLZY/JL1-CD) · 组织维护 · 中文 README
 
 **遥感变化检测基准数据集与多教师知识蒸馏框架官方实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "circleLZY/JL1-CD 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 132 --> 134
     line [133, 133]
 ```
 
-2026-11-30 133 → 2026-12-29 133（+0）
+2026-12-01 133 → 2026-12-31 133（+0）
 
 
 ---

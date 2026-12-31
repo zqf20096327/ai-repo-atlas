@@ -1,6 +1,6 @@
 # BjornMelin/docmind-ai-llm
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 157 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/BjornMelin/docmind-ai-llm) · [官网](https://github.com/BjornMelin/docmind-ai-llm) · 个人维护
 
 **本地优先的文档分析应用：本地 LLM 加持的解析、检索与多智能体问答**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BjornMelin/docmind-ai-llm 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-12", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-12", "2026-12-21", "2026-12-31"]
     y-axis "stars" 153 --> 158
     line [154, 155, 156, 157, 157]
 ```
 
-2026-11-30 154 → 2026-12-29 157（+3）
+2026-12-01 154 → 2026-12-31 157（+3）
 
 
 ---

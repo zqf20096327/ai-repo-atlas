@@ -1,6 +1,6 @@
 # muelea/buddi
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 175 · Python · MIT · 推送 2026-05-07 · [GitHub](https://github.com/muelea/buddi) · [官网](https://muelea.github.io/buddi/) · 组织维护
 
 **生成两人交互 3D 人体网格的扩散模型（CVPR 2024）**
 
@@ -11,7 +11,7 @@ BUDDI 是一个学习近距离双人交互联合分布的扩散模型，直接�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ BUDDI 是一个学习近距离双人交互联合分布的扩散模型，直接�
 ```mermaid
 xychart-beta
     title "muelea/buddi 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 174 --> 176
     line [175, 175]
 ```
 
-2026-11-30 175 → 2026-12-29 175（+0）
+2026-12-01 175 → 2026-12-31 175（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "waitdeadai/llm-dark-patterns 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-22", "2026-12-30"]
+    title "waitdeadai/llm-dark-patterns 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-22", "2026-12-31"]
     y-axis "stars" 22 --> 25
-    line [23, 24, 23, 23]
+    line [24, 23, 23]
 ```
 
-2026-12-01 23 → 2026-12-30 23（+0）
+2026-12-02 24 → 2026-12-31 23（-1）
 
 
 ---

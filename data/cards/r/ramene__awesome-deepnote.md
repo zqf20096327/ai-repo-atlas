@@ -1,6 +1,6 @@
 # ramene/awesome-deepnote
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 58 · 推送 2026-06-15 · [GitHub](https://github.com/ramene/awesome-deepnote) · [官网](https://ramene.github.io/awesome-deepnote/) · 个人维护
 
 **Deepnote 平台笔记本与数据科学资源的策展清单**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "ramene/awesome-deepnote 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-22", "2026-12-31"]
     y-axis "stars" 57 --> 60
     line [58, 59, 58, 58]
 ```
 
-2026-11-30 58 → 2026-12-29 58（+0）
+2026-12-01 58 → 2026-12-31 58（+0）
 
 
 ---

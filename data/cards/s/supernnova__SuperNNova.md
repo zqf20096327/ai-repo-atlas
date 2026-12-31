@@ -1,6 +1,6 @@
 # supernnova/SuperNNova
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 38 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/supernnova/SuperNNova) · 组织维护
 
 **天体物理研究者用的超新星测光时序分类深度学习框架**
 
@@ -11,7 +11,7 @@ SuperNNova 是开源的光度时序分类框架，面向超新星巡天数据分
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ SuperNNova 是开源的光度时序分类框架，面向超新星巡天数据分
 ```mermaid
 xychart-beta
     title "supernnova/SuperNNova 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 36 --> 39
     line [37, 38, 38]
 ```
 
-2026-11-30 37 → 2026-12-29 38（+1）
+2026-12-01 37 → 2026-12-31 38（+1）
 
 
 ---

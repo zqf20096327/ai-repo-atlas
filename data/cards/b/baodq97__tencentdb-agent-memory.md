@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "baodq97/tencentdb-agent-memory 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "baodq97/tencentdb-agent-memory 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 11 --> 14
-    line [12, 13]
+    line [12, 13, 13]
 ```
 
-2026-12-01 12 → 2026-12-30 13（+1）
+2026-12-02 12 → 2026-12-31 13（+1）
 
 
 ---

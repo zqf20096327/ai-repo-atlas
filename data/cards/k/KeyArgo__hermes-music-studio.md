@@ -1,6 +1,6 @@
 # KeyArgo/hermes-music-studio
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/KeyArgo/hermes-music-studio) · [官网](https://keyargo.github.io/hermes-suite/music-studio.html) · 个人维护
 
 **Hermes 插件：描述歌曲，草拟歌词与风格，经批准后本地渲染成曲**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KeyArgo/hermes-music-studio 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-20", "2026-12-31"]
     y-axis "stars" 7 --> 11
     line [8, 9, 10, 10]
 ```
 
-2026-11-30 8 → 2026-12-29 10（+2）
+2026-12-01 8 → 2026-12-31 10（+2）
 
 
 ---

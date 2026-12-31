@@ -1,6 +1,6 @@
 # alex-sokolov2011/pet-projects
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 110 · Jupyter Notebook · 推送 2026-03-01 · [GitHub](https://github.com/alex-sokolov2011/pet-projects) · 个人维护
 
 **个人 Data Science 项目集：竞赛与 MLOps 作品集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "alex-sokolov2011/pet-projects 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-31"]
     y-axis "stars" 108 --> 111
     line [109, 110, 110]
 ```
 
-2026-11-30 109 → 2026-12-29 110（+1）
+2026-12-01 109 → 2026-12-31 110（+1）
 
 
 ---

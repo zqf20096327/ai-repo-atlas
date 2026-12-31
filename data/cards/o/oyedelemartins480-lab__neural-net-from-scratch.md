@@ -1,6 +1,6 @@
 # oyedelemartins480-lab/neural-net-from-scratch
 
-⭐ 4 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/oyedelemartins480-lab/neural-net-from-scratch) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/oyedelemartins480-lab/neural-net-from-scratch) · 个人维护
 
 **NumPy 从零实现的前馈神经网络：学习识别手写数字**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oyedelemartins480-lab/neural-net-from-scratch 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-30"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-18", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [4, 3]
 ```
 
-2026-12-18 4 → 2026-12-30 4（+0）
+2026-12-18 4 → 2026-12-31 3（-1）
 
 
 ---

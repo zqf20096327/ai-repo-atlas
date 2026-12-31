@@ -1,6 +1,6 @@
 # epogrebnyak/mlmw
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · 推送 2026-05-22 · [GitHub](https://github.com/epogrebnyak/mlmw) · [官网](https://trics.me) · 个人维护
 
 **概率统计与机器学习自学指南（trics.me 站点源码）**
 
@@ -44,12 +44,12 @@ Machine Learning My Way (MLMW) 是 trics.me 网站的源码仓库，内容为概
 ```mermaid
 xychart-beta
     title "epogrebnyak/mlmw 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

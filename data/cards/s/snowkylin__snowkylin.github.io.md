@@ -1,6 +1,6 @@
 # snowkylin/snowkylin.github.io
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 14 · HTML · 推送 2026-08-31 · [GitHub](https://github.com/snowkylin/snowkylin.github.io) · [官网](https://snowkylin.github.io) · 个人维护 · 中文 README
 
 **个人技术博客网站，主题涉及深度学习与机器学习**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "snowkylin/snowkylin.github.io 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

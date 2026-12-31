@@ -1,6 +1,6 @@
 # synsense/sinabs
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 127 · Python · Apache-2.0 · 推送 2026-02-05 · [GitHub](https://github.com/synsense/sinabs) · [官网](https://sinabs.readthedocs.io) · 组织维护
 
 **基于 PyTorch 的脉冲神经网络库，支持神经形态硬件部署**
 
@@ -11,7 +11,7 @@ Sinabs 是一个用于开发与实现脉冲卷积神经网络（SCNN）的 Pytho
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Sinabs 是一个用于开发与实现脉冲卷积神经网络（SCNN）的 Pytho
 ```mermaid
 xychart-beta
     title "synsense/sinabs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 126 --> 128
     line [127, 127]
 ```
 
-2026-11-30 127 → 2026-12-29 127（+0）
+2026-12-01 127 → 2026-12-31 127（+0）
 
 
 ---

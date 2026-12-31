@@ -1,6 +1,6 @@
 # superfang-119/DirectCut
 
-⭐ 21 · C++ · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/superfang-119/DirectCut) · [官网](https://github.com/superfang-119/DirectCut/releases/tag/v1.0.0) · 组织维护 · 中文 README
+⭐ 22 · C++ · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/superfang-119/DirectCut) · [官网](https://github.com/superfang-119/DirectCut/releases/tag/v1.0.0) · 组织维护 · 中文 README
 
 **本地优先的 AI 视频制作与 4K60 剪辑统一桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "superfang-119/DirectCut 星数(近 9 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 5 --> 22
-    line [6, 11, 13, 16, 18, 19, 20, 21, 21]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 5 --> 23
+    line [6, 11, 13, 16, 18, 19, 20, 21, 22]
 ```
 
-2026-12-18 6 → 2026-12-30 21（+15）
+2026-12-18 6 → 2026-12-31 22（+16）
 
 
 ---

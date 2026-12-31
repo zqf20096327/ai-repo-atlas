@@ -1,6 +1,6 @@
 # Chris-hughes10/pytorch-accelerated
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 191 · Python · Apache-2.0 · 推送 2026-02-27 · [GitHub](https://github.com/Chris-hughes10/pytorch-accelerated) · 个人维护
 
 **轻量 PyTorch 训练循环库：免写样板代码，多硬件无需改代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Chris-hughes10/pytorch-accelerated 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 190 --> 194
     line [193, 191, 191]
 ```
 
-2026-11-30 193 → 2026-12-29 191（-2）
+2026-12-01 193 → 2026-12-31 191（-2）
 
 
 ---

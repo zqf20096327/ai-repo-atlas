@@ -1,6 +1,6 @@
 # Aadithya-kl/tinyinfer
 
-⭐ 10 · C++ · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Aadithya-kl/tinyinfer) · 个人维护
+⭐ 11 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Aadithya-kl/tinyinfer) · 个人维护
 
 **从零手写 CUDA 内核的 Llama 系推理引擎，可在笔记本 GPU 上本地运行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Aadithya-kl/tinyinfer 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-16", "2026-12-18", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 4 --> 11
-    line [5, 6, 7, 8, 9, 10]
+    title "Aadithya-kl/tinyinfer 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-16", "2026-12-18", "2026-12-25", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 12
+    line [5, 6, 7, 8, 9, 10, 11]
 ```
 
-2026-12-01 5 → 2026-12-30 10（+5）
+2026-12-02 5 → 2026-12-31 11（+6）
 
 
 ---

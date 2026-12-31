@@ -1,6 +1,6 @@
 # Songzhi-lab/chinese-font-selector
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 87 · MIT · 推送 2026-08-18 · [GitHub](https://github.com/Songzhi-lab/chinese-font-selector) · 个人维护 · 中文 README
 
 **给 AI Agent 的中文字体选配知识包：授权分级+选字矩阵+混排规则**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Songzhi-lab/chinese-font-selector 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-12", "2026-12-29"]
-    y-axis "stars" 83 --> 87
-    line [84, 85, 86, 86]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-31"]
+    y-axis "stars" 83 --> 88
+    line [84, 85, 86, 87]
 ```
 
-2026-11-30 84 → 2026-12-29 86（+2）
+2026-12-01 84 → 2026-12-31 87（+3）
 
 
 ---

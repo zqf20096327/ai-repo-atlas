@@ -1,6 +1,6 @@
 # wangxin6x/AutoVideo-Agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 81 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/wangxin6x/AutoVideo-Agent) · 个人维护 · 中文 README
 
 **给编码 Agent 用的 Markdown 转视频流水线工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wangxin6x/AutoVideo-Agent 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-16", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-16", "2026-12-22", "2026-12-31"]
     y-axis "stars" 80 --> 89
     line [88, 87, 82, 81, 81]
 ```
 
-2026-11-30 88 → 2026-12-29 81（-7）
+2026-12-01 88 → 2026-12-31 81（-7）
 
 
 ---

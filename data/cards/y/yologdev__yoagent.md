@@ -1,6 +1,6 @@
 # yologdev/yoagent
 
-⭐ 391 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/yologdev/yoagent) · [官网](https://yologdev.github.io/yoagent/) · 组织维护 · 中文 README
+⭐ 391 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yologdev/yoagent) · [官网](https://yologdev.github.io/yoagent/) · 组织维护 · 中文 README
 
 **Rust 的 agent 循环库：流式调用 7 种 LLM 协议并循环执行工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "yologdev/yoagent 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-27", "2026-12-30"]
+    title "yologdev/yoagent 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-27", "2026-12-31"]
     y-axis "stars" 379 --> 392
-    line [381, 380, 382, 385, 387, 388, 389, 391, 391]
+    line [380, 382, 385, 387, 388, 389, 391, 391]
 ```
 
-2026-12-01 381 → 2026-12-30 391（+10）
+2026-12-02 380 → 2026-12-31 391（+11）
 
 
 ---

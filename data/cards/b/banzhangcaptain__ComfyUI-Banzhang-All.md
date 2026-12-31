@@ -1,6 +1,6 @@
 # banzhangcaptain/ComfyUI-Banzhang-All
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 295 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/banzhangcaptain/ComfyUI-Banzhang-All) · [官网](https://space.bilibili.com/15838129) · 个人维护 · 中文 README
 
 **面向 ComfyUI 用户的 MiniMax H3 视频生成节点包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | — |
+| 许可风险 | `dual` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "banzhangcaptain/ComfyUI-Banzhang-All 星数(近 7 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 238 --> 293
-    line [242, 275, 283, 284, 287, 289, 289]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 237 --> 300
+    line [242, 275, 283, 284, 287, 289, 295]
 ```
 
-2026-12-23 242 → 2026-12-29 289（+47）
+2026-12-23 242 → 2026-12-31 295（+53）
 
 
 ---

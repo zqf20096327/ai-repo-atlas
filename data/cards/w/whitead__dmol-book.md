@@ -1,6 +1,6 @@
 # whitead/dmol-book
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 762 · Jupyter Notebook · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/whitead/dmol-book) · [官网](https://dmol.pub) · 个人维护
 
 **分子与材料深度学习开放教科书，可在线阅读或本地构建**
 
@@ -11,7 +11,7 @@ Andrew White 编写的 Deep Learning for Molecules and Materials 在线书籍（
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Andrew White 编写的 Deep Learning for Molecules and Materials 在线书籍（
 ```mermaid
 xychart-beta
     title "whitead/dmol-book 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-09", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-20", "2026-12-31"]
     y-axis "stars" 758 --> 763
     line [759, 760, 761, 762, 762]
 ```
 
-2026-11-30 759 → 2026-12-29 762（+3）
+2026-12-01 759 → 2026-12-31 762（+3）
 
 
 ---

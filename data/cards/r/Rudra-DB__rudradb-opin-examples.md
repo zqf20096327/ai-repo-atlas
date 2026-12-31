@@ -1,6 +1,6 @@
 # Rudra-DB/rudradb-opin-examples
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 30 · 推送 2026-03-03 · [GitHub](https://github.com/Rudra-DB/rudradb-opin-examples) · [官网](https://rudradb.com) · 组织维护
 
 **关系感知向量数据库 RudraDB-Opin 免费版的示例代码仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rudra-DB/rudradb-opin-examples 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

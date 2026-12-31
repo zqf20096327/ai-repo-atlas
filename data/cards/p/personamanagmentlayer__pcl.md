@@ -1,6 +1,6 @@
 # personamanagmentlayer/pcl
 
-⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/personamanagmentlayer/pcl) · [官网](https://pclang.org) · 组织维护
+⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/personamanagmentlayer/pcl) · [官网](https://pclang.org) · 组织维护
 
 **声明式 .pcl 语言：为应用中 LLM persona 编排提供治理与运行时**
 
@@ -47,12 +47,12 @@ PCL 是一套用于 AI persona 编排的声明式语言与工具链：.pcl 文�
 ```mermaid
 xychart-beta
     title "personamanagmentlayer/pcl 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-07", "2026-12-28", "2026-12-31"]
     y-axis "stars" 45 --> 49
-    line [46, 47, 48, 47, 47]
+    line [46, 47, 48, 47, 48]
 ```
 
-2026-12-01 46 → 2026-12-30 47（+1）
+2026-12-02 46 → 2026-12-31 48（+2）
 
 
 ---

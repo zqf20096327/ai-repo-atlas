@@ -1,6 +1,6 @@
 # nicolasmelo1/logion
 
-⭐ 40 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/nicolasmelo1/logion) · [官网](https://logion.sh) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nicolasmelo1/logion) · [官网](https://logion.sh) · 个人维护
 
 **AI agent 制品行为度量与注册层：验证技能/插件是否真的能用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nicolasmelo1/logion 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-31"]
     y-axis "stars" 38 --> 41
     line [39, 40, 40]
 ```
 
-2026-12-01 39 → 2026-12-30 40（+1）
+2026-12-02 39 → 2026-12-31 40（+1）
 
 
 ---

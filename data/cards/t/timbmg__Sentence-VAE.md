@@ -1,6 +1,6 @@
 # timbmg/Sentence-VAE
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 594 · Python · 推送 2026-06-10 · [GitHub](https://github.com/timbmg/Sentence-VAE) · 个人维护
 
 **Bowman 等 2015 句子 VAE 论文的 PyTorch 复现实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "timbmg/Sentence-VAE 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 593 --> 595
     line [594, 594]
 ```
 
-2026-11-30 594 → 2026-12-29 594（+0）
+2026-12-01 594 → 2026-12-31 594（+0）
 
 
 ---

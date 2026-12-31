@@ -44,13 +44,13 @@ lucidrains 维护的注意力机制实现库：提供基于注意力的快速权
 
 ```mermaid
 xychart-beta
-    title "lucidrains/fast-weight-attention 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 34 --> 38
-    line [35, 37, 37]
+    title "lucidrains/fast-weight-attention 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
 ```
 
-2026-12-01 35 → 2026-12-30 37（+2）
+2026-12-02 37 → 2026-12-31 37（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # treeverse/vscode-dvc
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 218 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/treeverse/vscode-dvc) · [官网](https://marketplace.visualstudio.com/items?itemName=lakefs.lakefs-dvc) · 组织维护
 
 **VS Code 扩展：在 IDE 内追踪与可视化 DVC 管理的 ML 实验**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "treeverse/vscode-dvc 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
     y-axis "stars" 217 --> 220
     line [219, 218, 218]
 ```
 
-2026-11-30 219 → 2026-12-29 218（-1）
+2026-12-01 219 → 2026-12-31 218（-1）
 
 
 ---

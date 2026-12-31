@@ -1,6 +1,6 @@
 # open-webui/scripts
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · Python · AGPL-3.0 · 推送 2026-02-23 · [GitHub](https://github.com/open-webui/scripts) · 组织维护
 
 **Open WebUI 的辅助与工具脚本集合**
 
@@ -11,7 +11,7 @@ open-webui 组织下的辅助仓库：收录被 Open WebUI 使用或与之相关
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ open-webui 组织下的辅助仓库：收录被 Open WebUI 使用或与之相关
 ```mermaid
 xychart-beta
     title "open-webui/scripts 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

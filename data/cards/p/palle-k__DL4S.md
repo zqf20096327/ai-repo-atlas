@@ -1,6 +1,6 @@
 # palle-k/DL4S
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 109 · Swift · MIT · 推送 2026-10-12 · [GitHub](https://github.com/palle-k/DL4S) · [官网](https://palle-k.github.io/DL4S/) · 个人维护
 
 **Swift 深度学习库：自动微分与张量运算，跨苹果平台与 Linux**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "palle-k/DL4S 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 108 --> 110
     line [109, 109]
 ```
 
-2026-11-30 109 → 2026-12-29 109（+0）
+2026-12-01 109 → 2026-12-31 109（+0）
 
 
 ---

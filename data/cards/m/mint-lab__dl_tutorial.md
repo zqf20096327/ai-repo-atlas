@@ -1,6 +1,6 @@
 # mint-lab/dl_tutorial
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · 推送 2026-11-26 · [GitHub](https://github.com/mint-lab/dl_tutorial) · 个人维护
 
 **面向本科生的机器学习与深度学习教学教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mint-lab/dl_tutorial 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

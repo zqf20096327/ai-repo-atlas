@@ -1,6 +1,6 @@
 # aws-samples/rag-with-amazon-bedrock-and-opensearch
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 61 · Python · MIT-0 · 推送 2026-04-05 · [GitHub](https://github.com/aws-samples/rag-with-amazon-bedrock-and-opensearch) · 组织维护
 
 **用 Amazon Bedrock 和 OpenSearch 部署 RAG 应用的 AWS 示例项目**
 
@@ -11,7 +11,7 @@ AWS 官方 samples 仓库下的参考实现：以 Amazon Bedrock 托管基础模
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT-0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ AWS 官方 samples 仓库下的参考实现：以 Amazon Bedrock 托管基础模
 ```mermaid
 xychart-beta
     title "aws-samples/rag-with-amazon-bedrock-and-opensearch 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
     y-axis "stars" 59 --> 62
     line [60, 61, 61]
 ```
 
-2026-11-30 60 → 2026-12-29 61（+1）
+2026-12-01 60 → 2026-12-31 61（+1）
 
 
 ---

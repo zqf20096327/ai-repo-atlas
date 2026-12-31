@@ -1,6 +1,6 @@
 # justinkay/coda
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · Python · 推送 2026-11-16 · [GitHub](https://github.com/justinkay/coda) · 个人维护
 
 **面向科研的主动模型选择方法 CODA 的官方实现**
 
@@ -46,12 +46,12 @@ CODA（ICCV 2025）的官方代码库：从候选模型池出发，利用模型�
 ```mermaid
 xychart-beta
     title "justinkay/coda 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

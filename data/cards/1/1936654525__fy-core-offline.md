@@ -41,6 +41,18 @@
 > L26: - **一键接入**：Codex / Claude 双面板，执行接入、重启客户端
 > L33: 客户端支持：Codex、Claude、DeepSeek、Hermes、ZCode、WorkBuddy。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "1936654525/fy-core-offline 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-30 16 → 2026-12-31 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6c2c7475ee7c` · [字段定义](../../DATASET.md)*

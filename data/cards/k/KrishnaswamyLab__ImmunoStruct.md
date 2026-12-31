@@ -1,6 +1,6 @@
 # KrishnaswamyLab/ImmunoStruct
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 56 · Python · NOASSERTION · 推送 2026-10-05 · [GitHub](https://github.com/KrishnaswamyLab/ImmunoStruct) · [官网](https://www.nature.com/articles/s42256-025-01163-y) · 组织维护
 
 **多模态深度学习框架：预测多等位基因 class-I pMHC 免疫原性**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KrishnaswamyLab/ImmunoStruct 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-15", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-15", "2026-12-19", "2026-12-31"]
     y-axis "stars" 52 --> 57
     line [53, 54, 55, 56, 56]
 ```
 
-2026-11-30 53 → 2026-12-29 56（+3）
+2026-12-01 53 → 2026-12-31 56（+3）
 
 
 ---

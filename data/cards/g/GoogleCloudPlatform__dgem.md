@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/dgem
 
-⭐ 26 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/GoogleCloudPlatform/dgem) · [官网](https://googlecloudplatform.github.io/dgem/) · 组织维护
+⭐ 26 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/GoogleCloudPlatform/dgem) · [官网](https://googlecloudplatform.github.io/dgem/) · 组织维护
 
 **把 DiffusionGemma 变为零样本决策引擎，供开发者输出策略判定**
 
@@ -46,13 +46,13 @@ dgem 将离散扩散模型 DiffusionGemma（26B-A4B-it）转化为决策引擎�
 
 ```mermaid
 xychart-beta
-    title "GoogleCloudPlatform/dgem 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-25", "2026-12-30"]
+    title "GoogleCloudPlatform/dgem 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-25", "2026-12-30", "2026-12-31"]
     y-axis "stars" 15 --> 27
-    line [16, 17, 18, 24, 25, 26]
+    line [16, 17, 18, 24, 25, 26, 26]
 ```
 
-2026-12-01 16 → 2026-12-30 26（+10）
+2026-12-02 16 → 2026-12-31 26（+10）
 
 
 ---

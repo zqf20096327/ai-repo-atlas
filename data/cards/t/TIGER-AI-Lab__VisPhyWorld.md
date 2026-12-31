@@ -45,13 +45,13 @@ VisPhyWorld 是一套执行式物理推理评测框架：给定视频观测，�
 
 ```mermaid
 xychart-beta
-    title "TIGER-AI-Lab/VisPhyWorld 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 14 --> 17
-    line [16, 15, 15]
+    title "TIGER-AI-Lab/VisPhyWorld 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
 ```
 
-2026-12-01 16 → 2026-12-30 15（-1）
+2026-12-02 15 → 2026-12-31 15（+0）
 
 
 ---

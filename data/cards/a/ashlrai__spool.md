@@ -1,6 +1,6 @@
 # ashlrai/spool
 
-⭐ 22 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ashlrai/spool) · [官网](https://spoolsf.com) · 个人维护
+⭐ 89 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ashlrai/spool) · [官网](https://spoolsf.com) · 个人维护
 
 **将现有 coding agent、模型与多台计算机编排为一个团队的任务调度工具**
 
@@ -46,13 +46,13 @@ Spool 是一个本地优先的开源工具（Rust 编写，Tauri 桌面应用）
 
 ```mermaid
 xychart-beta
-    title "ashlrai/spool 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 7 --> 23
-    line [8, 22]
+    title "ashlrai/spool 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 97
+    line [8, 22, 89]
 ```
 
-2026-12-28 8 → 2026-12-30 22（+14）
+2026-12-28 8 → 2026-12-31 89（+81）
 
 
 ---

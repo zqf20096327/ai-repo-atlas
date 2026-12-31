@@ -1,6 +1,6 @@
 # leo123-tto/case-board
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 72 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/leo123-tto/case-board) · [官网](https://lawtools.top/?utm_source=github&utm_medium=repo&utm_campaign=caseboard) · 个人维护 · 中文 README
 
 **给中国律师的本地优先案件管理桌面应用与法律 AI 工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "leo123-tto/case-board 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 61 --> 67
-    line [62, 63, 64, 65, 66, 66]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 61 --> 73
+    line [62, 63, 64, 65, 66, 72]
 ```
 
-2026-11-30 62 → 2026-12-29 66（+4）
+2026-12-01 62 → 2026-12-31 72（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # devemberx/mcp-server-polarion
 
-⭐ 20 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/devemberx/mcp-server-polarion) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/devemberx/mcp-server-polarion) · 个人维护
 
 **连接 Polarion ALM 的 MCP 服务器：AI 助手读写其文档与工作项**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "devemberx/mcp-server-polarion 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-16", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-16", "2026-12-24", "2026-12-31"]
     y-axis "stars" 16 --> 21
     line [17, 18, 19, 20, 20]
 ```
 
-2026-12-01 17 → 2026-12-30 20（+3）
+2026-12-02 17 → 2026-12-31 20（+3）
 
 
 ---

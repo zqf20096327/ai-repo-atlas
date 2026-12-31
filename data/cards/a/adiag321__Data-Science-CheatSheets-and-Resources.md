@@ -1,6 +1,6 @@
 # adiag321/Data-Science-CheatSheets-and-Resources
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 47 · MIT · 推送 2026-09-15 · [GitHub](https://github.com/adiag321/Data-Science-CheatSheets-and-Resources) · 个人维护
 
 **数据科学学习资源清单：SQL/Python/ML/MLOps 等教程与面试资料**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "adiag321/Data-Science-CheatSheets-and-Resources 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-18", "2026-12-31"]
     y-axis "stars" 44 --> 48
     line [45, 46, 47, 47]
 ```
 
-2026-11-30 45 → 2026-12-29 47（+2）
+2026-12-01 45 → 2026-12-31 47（+2）
 
 
 ---

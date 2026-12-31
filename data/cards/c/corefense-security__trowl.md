@@ -1,6 +1,6 @@
 # corefense-security/trowl
 
-⭐ 22 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/corefense-security/trowl) · 组织维护
+⭐ 23 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/corefense-security/trowl) · 组织维护
 
 **嵌入式 Linux 镜像构建后安全扫描器：检测加固缺口与 CVE**
 
@@ -46,12 +46,12 @@ Trowl 是面向嵌入式 Linux 镜像的构建后安全扫描工具：解包镜�
 ```mermaid
 xychart-beta
     title "corefense-security/trowl 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-21", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 17 --> 23
-    line [18, 21, 22, 21, 22, 22]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-21", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 17 --> 24
+    line [18, 21, 22, 21, 22, 23]
 ```
 
-2026-12-01 18 → 2026-12-30 22（+4）
+2026-12-02 18 → 2026-12-31 23（+5）
 
 
 ---

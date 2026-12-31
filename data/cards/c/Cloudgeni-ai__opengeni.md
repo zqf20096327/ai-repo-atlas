@@ -1,6 +1,6 @@
 # Cloudgeni-ai/opengeni
 
-⭐ 233 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Cloudgeni-ai/opengeni) · [官网](https://opengeni.ai/) · 组织维护
+⭐ 233 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Cloudgeni-ai/opengeni) · [官网](https://opengeni.ai/) · 组织维护
 
 **给团队自托管共享 AI Agent 的运行时平台：审批、预算与持久会话**
 
@@ -47,12 +47,12 @@ Opengeni 是一个可在自有基础设施上部署的开源 agent 服务：为�
 ```mermaid
 xychart-beta
     title "Cloudgeni-ai/opengeni 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-31"]
     y-axis "stars" 228 --> 234
     line [229, 230, 229, 230, 231, 230, 232, 233, 233]
 ```
 
-2026-12-01 229 → 2026-12-30 233（+4）
+2026-12-02 229 → 2026-12-31 233（+4）
 
 
 ---

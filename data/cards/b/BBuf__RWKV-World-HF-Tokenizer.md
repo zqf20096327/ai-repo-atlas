@@ -1,6 +1,6 @@
 # BBuf/RWKV-World-HF-Tokenizer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 34 · Python · 推送 2026-12-12 · [GitHub](https://github.com/BBuf/RWKV-World-HF-Tokenizer) · 个人维护
 
 **RWKV World 词表的 Hugging Face tokenizer 适配与转换示例库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BBuf/RWKV-World-HF-Tokenizer 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-31"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-12-10 34 → 2026-12-29 34（+0）
+2026-12-10 34 → 2026-12-31 34（+0）
 
 
 ---

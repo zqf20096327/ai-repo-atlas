@@ -1,6 +1,6 @@
 # clyote/clyote
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/clyote/clyote) · [官网](https://clyote.com) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/clyote/clyote) · [官网](https://clyote.com) · 个人维护
 
 **给开发者用 YAML 声明式 ETL：加载 API/数据库/文件并进行 CDC 与 LLM 富化**
 
@@ -41,6 +41,18 @@ Rust 编写的命令行数据加载工具：从 API、数据库和文件读取�
 > L21: Clyote is a command-line tool, written in Rust, that loads data from APIs, databases and files into storage you own
 > L29: - **Made for AI agents.** Through its MCP server an agent writes the source, writes the pipeline and answers your q
 > L144: Delivery is at-least-once: data and state are committed together, a run that stops resumes from the last commit, a
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "clyote/clyote 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

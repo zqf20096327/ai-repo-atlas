@@ -1,6 +1,6 @@
 # BurakErguvn/colab-serve
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/BurakErguvn/colab-serve) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/BurakErguvn/colab-serve) · 个人维护
 
 **在 Google Colab GPU 上按需启停的 OpenAI 兼容 LLM 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BurakErguvn/colab-serve 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-26", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-26 3 → 2026-12-30 3（+0）
+2026-12-26 3 → 2026-12-31 3（+0）
 
 
 ---

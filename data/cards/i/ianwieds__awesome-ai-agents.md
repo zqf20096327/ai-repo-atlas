@@ -1,6 +1,6 @@
 # ianwieds/awesome-ai-agents
 
-⭐ 12 · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/ianwieds/awesome-ai-agents) · 个人维护
+⭐ 12 · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/ianwieds/awesome-ai-agents) · 个人维护
 
 **AI agent 框架、编码智能体与研究资源的策展清单**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "ianwieds/awesome-ai-agents 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-12-09", "2026-12-15", "2026-12-30"]
+    title "ianwieds/awesome-ai-agents 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-12-09", "2026-12-15", "2026-12-30", "2026-12-31"]
     y-axis "stars" 6 --> 13
-    line [7, 10, 11, 12]
+    line [7, 10, 11, 12, 12]
 ```
 
-2026-11-11 7 → 2026-12-30 12（+5）
+2026-11-12 7 → 2026-12-31 12（+5）
 
 
 ---

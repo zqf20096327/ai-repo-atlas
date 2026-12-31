@@ -1,6 +1,6 @@
 # srpadmanabhuni/agentest
 
-⭐ 137 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/srpadmanabhuni/agentest) · [官网](https://srpadmanabhuni.github.io/agentest/) · 个人维护
+⭐ 138 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/srpadmanabhuni/agentest) · [官网](https://srpadmanabhuni.github.io/agentest/) · 个人维护
 
 **AI Agent 行为的离线确定性测试框架：从记录轨迹核验真实行为**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "srpadmanabhuni/agentest 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-12-30"]
-    y-axis "stars" 0 --> 150
-    line [5, 14, 15, 137]
+    title "srpadmanabhuni/agentest 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-18", "2026-11-19", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 151
+    line [5, 14, 15, 137, 138]
 ```
 
-2026-11-15 5 → 2026-12-30 137（+132）
+2026-11-15 5 → 2026-12-31 138（+133）
 
 
 ---

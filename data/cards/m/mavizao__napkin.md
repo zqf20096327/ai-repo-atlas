@@ -1,6 +1,6 @@
 # mavizao/napkin
 
-⭐ 46 · C++ · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/mavizao/napkin) · [官网](https://huggingface.co/maviga/napkin) · 个人维护
+⭐ 50 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/mavizao/napkin) · [官网](https://huggingface.co/maviga/napkin) · 个人维护
 
 **在 AMD Ryzen AI Max+ 395 上本地运行大模型的推理引擎**
 
@@ -45,13 +45,13 @@ NAPKIN 是针对 AMD Ryzen AI Max+ 395（gfx1151 GPU + XDNA 2 NPU，128 GB 共�
 
 ```mermaid
 xychart-beta
-    title "mavizao/napkin 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 13 --> 49
-    line [16, 18, 46]
+    title "mavizao/napkin 星数(近 4 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 13 --> 53
+    line [16, 18, 46, 50]
 ```
 
-2026-12-26 16 → 2026-12-30 46（+30）
+2026-12-26 16 → 2026-12-31 50（+34）
 
 
 ---

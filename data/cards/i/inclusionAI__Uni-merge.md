@@ -1,6 +1,6 @@
 # inclusionAI/Uni-merge
 
-⭐ 60 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/inclusionAI/Uni-merge) · [官网](https://www.inclusion-ai.org/Uni-merge/) · 组织维护 · 中文 README
+⭐ 64 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/inclusionAI/Uni-merge) · [官网](https://www.inclusion-ai.org/Uni-merge/) · 组织维护 · 中文 README
 
 **面向 LLM/MLLM 的免训练模型合并工具包**
 
@@ -45,13 +45,13 @@ Uni-merge 是一个开源、免训练的模型合并工具包，通过 CLI 将�
 
 ```mermaid
 xychart-beta
-    title "inclusionAI/Uni-merge 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 65
-    line [3, 30, 38, 47, 60]
+    title "inclusionAI/Uni-merge 星数(近 6 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 70
+    line [3, 30, 38, 47, 60, 64]
 ```
 
-2026-12-25 3 → 2026-12-30 60（+57）
+2026-12-25 3 → 2026-12-31 64（+61）
 
 
 ---

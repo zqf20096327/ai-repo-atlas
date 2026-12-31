@@ -1,6 +1,6 @@
 # Corporationakht/LocalCodeCli
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/Corporationakht/LocalCodeCli) · [官网](https://github.com/Corporationakht/LocalCodeCli) · 个人维护 · 中文 README
 
 **本地代理：让 Claude Code/Codex CLI 接入自选 AI 提供商**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Corporationakht/LocalCodeCli 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-21", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-21", "2026-12-24", "2026-12-31"]
     y-axis "stars" 33 --> 38
     line [34, 35, 36, 37, 37]
 ```
 
-2026-11-30 34 → 2026-12-29 37（+3）
+2026-12-01 34 → 2026-12-31 37（+3）
 
 
 ---

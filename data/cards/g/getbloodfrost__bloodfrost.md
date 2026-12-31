@@ -1,6 +1,6 @@
 # getbloodfrost/bloodfrost
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/getbloodfrost/bloodfrost) · [官网](https://www.bloodfrost.ai) · 组织维护
+⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/getbloodfrost/bloodfrost) · [官网](https://www.bloodfrost.ai) · 组织维护
 
 **单二进制 OpenAI 兼容 LLM 网关：代理、鉴权与用量治理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "getbloodfrost/bloodfrost 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    title "getbloodfrost/bloodfrost 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 8
-    line [3, 7]
+    line [3, 7, 7]
 ```
 
-2026-12-28 3 → 2026-12-30 7（+4）
+2026-12-28 3 → 2026-12-31 7（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # tlverse/origami
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · R · GPL-3.0 · 推送 2026-05-23 · [GitHub](https://github.com/tlverse/origami) · [官网](https://tlverse.org/origami) · 组织维护
 
 **R 语言通用交叉验证框架：把任意函数套上 CV 方案**
 
@@ -11,7 +11,7 @@ origami 是一个 R 包，提供将交叉验证方案应用于任意函数的通
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ origami 是一个 R 包，提供将交叉验证方案应用于任意函数的通
 ```mermaid
 xychart-beta
     title "tlverse/origami 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

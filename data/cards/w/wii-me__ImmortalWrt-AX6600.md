@@ -1,6 +1,6 @@
 # wii-me/ImmortalWrt-AX6600
 
-⭐ 4 · Shell · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wii-me/ImmortalWrt-AX6600) · 个人维护 · 中文 README
+⭐ 5 · Shell · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wii-me/ImmortalWrt-AX6600) · 个人维护 · 中文 README
 
 **AI 自动维护的京东云雅典娜 AX6600 路由器 ImmortalWrt 定制固件**
 
@@ -40,6 +40,18 @@
 > L14: > **本项目由 AI 全流程托管与智能判断升级**
 > L70: - **Honk 透明代理**：内置外置 `vmlinux-btf`（兼顾 6 MiB 内核分区限制与完整 eBPF CO-RE 支持）、`honk` + `luci-app-honk` + `v2ray-geoip`/`geos
 > L72: - **Docker、Samba4 与存储**：`dockerd` + `docker-compose` + `luci-app-dockerman`（仅 **有 Docker 版** 内置）+ `samba4-server` +
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wii-me/ImmortalWrt-AX6600 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-30 4 → 2026-12-31 5（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # m-clark/models-by-example
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 76 · R · 推送 2026-09-01 · [GitHub](https://github.com/m-clark/models-by-example) · [官网](https://m-clark.github.io/models-by-example/) · 个人维护
 
 **统计模型与算法的手写代码演示集，供学习对照**
 
@@ -44,12 +44,12 @@ Miscellaneous R Code 仓库的更新版，以教程形式提供多种统计模�
 ```mermaid
 xychart-beta
     title "m-clark/models-by-example 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 75 --> 77
     line [76, 76]
 ```
 
-2026-11-30 76 → 2026-12-29 76（+0）
+2026-12-01 76 → 2026-12-31 76（+0）
 
 
 ---

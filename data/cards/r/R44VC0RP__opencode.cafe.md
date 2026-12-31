@@ -1,6 +1,6 @@
 # R44VC0RP/opencode.cafe
 
-⭐ 208 · TypeScript · 推送 2026-05-21 · [GitHub](https://github.com/R44VC0RP/opencode.cafe) · [官网](https://opencode.cafe) · 个人维护
+⭐ 209 · TypeScript · 推送 2026-05-21 · [GitHub](https://github.com/R44VC0RP/opencode.cafe) · [官网](https://opencode.cafe) · 个人维护
 
 **OpenCode 扩展与插件的社区市集网站**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "R44VC0RP/opencode.cafe 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-12", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 205 --> 209
-    line [207, 206, 207, 208, 208]
+    title "R44VC0RP/opencode.cafe 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 205 --> 210
+    line [206, 207, 208, 209]
 ```
 
-2026-12-01 207 → 2026-12-30 208（+1）
+2026-12-02 206 → 2026-12-31 209（+3）
 
 
 ---

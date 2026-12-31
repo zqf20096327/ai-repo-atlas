@@ -1,6 +1,6 @@
 # TomSchimansky/eyeCare
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Python · 推送 2026-02-08 · [GitHub](https://github.com/TomSchimansky/eyeCare) · 个人维护
 
 **用摄像头检测眨眼并提醒休息的护眼概念程序**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TomSchimansky/eyeCare 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-30 17 → 2026-12-29 18（+1）
+2026-12-01 17 → 2026-12-31 18（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # elcukro/bank-mcp
 
-⭐ 57 · TypeScript · MIT · 推送 2026-05-23 · [GitHub](https://github.com/elcukro/bank-mcp) · 个人维护
+⭐ 58 · TypeScript · MIT · 推送 2026-05-23 · [GitHub](https://github.com/elcukro/bank-mcp) · 个人维护
 
 **让 AI 助手安全只读访问银行账户的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "elcukro/bank-mcp 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-19", "2026-12-30"]
-    y-axis "stars" 54 --> 58
-    line [55, 56, 57, 57]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-19", "2026-12-31"]
+    y-axis "stars" 54 --> 59
+    line [55, 56, 57, 58]
 ```
 
-2026-12-01 55 → 2026-12-30 57（+2）
+2026-12-02 55 → 2026-12-31 58（+3）
 
 
 ---

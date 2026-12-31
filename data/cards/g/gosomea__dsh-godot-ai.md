@@ -1,6 +1,6 @@
 # gosomea/dsh-godot-ai
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 25 · TypeScript · MIT · 推送 2026-10-07 · [GitHub](https://github.com/gosomea/dsh-godot-ai) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 加 Godot Creator 模式，AI 搭建并验证 Godot 游戏**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）的插件包，新增一个 Godot Creator 预设：用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）的插件包，新增一个 Godot Creator 预设：用�
 ```mermaid
 xychart-beta
     title "gosomea/dsh-godot-ai 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-11-30 23 → 2026-12-29 24（+1）
+2026-12-01 23 → 2026-12-31 25（+2）
 
 
 ---

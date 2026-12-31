@@ -1,6 +1,6 @@
 # codehuang0717/OpenAlfred
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 26 · Python · 推送 2026-11-18 · [GitHub](https://github.com/codehuang0717/OpenAlfred) · 个人维护 · 中文 README
 
 **面向学生与自学者的自托管 AI 学习助手：笔记问答、主动提醒与长期记忆**
 
@@ -47,12 +47,12 @@ OpenAlfred 是一个自托管的个人 AI 学习助理，后端为 Python + Fast
 ```mermaid
 xychart-beta
     title "codehuang0717/OpenAlfred 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25, 25]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 22 --> 27
+    line [23, 24, 25, 26]
 ```
 
-2026-11-30 23 → 2026-12-29 25（+2）
+2026-12-01 23 → 2026-12-31 26（+3）
 
 
 ---

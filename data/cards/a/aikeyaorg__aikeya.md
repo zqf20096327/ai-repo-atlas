@@ -1,6 +1,6 @@
 # aikeyaorg/aikeya
 
-⭐ 31 · Svelte · MIT · 推送 2026-02-14 · [GitHub](https://github.com/aikeyaorg/aikeya) · [官网](https://aikeya.org) · 组织维护
+⭐ 32 · Svelte · MIT · 推送 2026-02-14 · [GitHub](https://github.com/aikeyaorg/aikeya) · [官网](https://aikeya.org) · 组织维护
 
 **开源 AI 虚拟伴侣平台：VRM 形象+记忆成长+恋爱模拟机制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aikeyaorg/aikeya 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-30"]
-    y-axis "stars" 29 --> 32
-    line [30, 31, 31]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-31"]
+    y-axis "stars" 29 --> 33
+    line [30, 31, 32]
 ```
 
-2026-12-01 30 → 2026-12-30 31（+1）
+2026-12-02 30 → 2026-12-31 32（+2）
 
 
 ---

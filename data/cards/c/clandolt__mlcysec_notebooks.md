@@ -1,6 +1,6 @@
 # clandolt/mlcysec_notebooks
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-01-16 · [GitHub](https://github.com/clandolt/mlcysec_notebooks) · [官网](https://christophlandolt.com/mlcysec_notebooks/) · 组织维护
 
 **萨尔大学机器学习与网络安全课程的 Jupyter 教程仓库**
 
@@ -11,7 +11,7 @@ CISPA/萨尔兰大学 2025/26 冬季学期《Machine Learning in Cybersecurity�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -44,12 +44,12 @@ CISPA/萨尔兰大学 2025/26 冬季学期《Machine Learning in Cybersecurity�
 ```mermaid
 xychart-beta
     title "clandolt/mlcysec_notebooks 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

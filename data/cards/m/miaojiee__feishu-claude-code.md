@@ -1,6 +1,6 @@
 # miaojiee/feishu-claude-code
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 23 · Shell · MIT · 推送 2026-05-24 · [GitHub](https://github.com/miaojiee/feishu-claude-code) · 个人维护 · 中文 README
 
 **把 Claude Code 接入飞书聊天的部署方案：手机指挥云服务器写代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "miaojiee/feishu-claude-code 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 22 --> 26
     line [25, 23, 23]
 ```
 
-2026-11-30 25 → 2026-12-29 23（-2）
+2026-12-01 25 → 2026-12-31 23（-2）
 
 
 ---

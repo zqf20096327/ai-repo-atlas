@@ -1,6 +1,6 @@
 # repo2nb/repo2nb-cli
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/repo2nb/repo2nb-cli) · 个人维护
 
 **把本地训练代码仓转成 notebook 并上传 Kaggle/Colab 运行的 CLI**
 
@@ -11,7 +11,7 @@ repo2nb 是一个 Python 命令行工具：将本地代码仓库转换为自包�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ repo2nb 是一个 Python 命令行工具：将本地代码仓库转换为自包�
 ```mermaid
 xychart-beta
     title "repo2nb/repo2nb-cli 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

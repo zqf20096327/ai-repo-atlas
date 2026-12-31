@@ -42,6 +42,18 @@
 > L108: Copy `.env.example` to `.env` and fill in the values for any AI integrations you want to enable:
 > L145: - **No external API calls** by default — all AI responses are simulated locally, keeping the app safe to open-sour
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RhythrosaLabs/labelflow 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ffe1afe7a061` · [字段定义](../../DATASET.md)*

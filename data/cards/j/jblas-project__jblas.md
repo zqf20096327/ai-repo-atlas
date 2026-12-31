@@ -1,6 +1,6 @@
 # jblas-project/jblas
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 605 · Java · BSD-3-Clause · 推送 2026-11-04 · [GitHub](https://github.com/jblas-project/jblas) · [官网](http://jblas.org) · 组织维护
 
 **Java 线性代数矩阵库：封装 BLAS/LAPACK 原生库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jblas-project/jblas 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 604 --> 606
     line [605, 605]
 ```
 
-2026-11-30 605 → 2026-12-29 605（+0）
+2026-12-01 605 → 2026-12-31 605（+0）
 
 
 ---

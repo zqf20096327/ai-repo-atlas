@@ -41,6 +41,18 @@
 > L11: **AI Help Chat（efHelpme）** 是由 202.TM 打造的开源本地隐私优先 **微信与 QQ** AI 聊天养成与回复助手，提供 **Windows 桌面端（纯 PySide6）** 与 **独立 Andro
 > L87: 不需要，Android APK 可完全独立运行（通过通知监听获取选中好友上下文并直连你配置的模型 API）。只有想把电脑上的多天历史补齐到手机时才需要局域网临时配对。若 Android 13–16 系统通知授权开关呈灰色，在应用弹
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "202-TM/ai_help_chat 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `65288b5dbccd` · [字段定义](../../DATASET.md)*

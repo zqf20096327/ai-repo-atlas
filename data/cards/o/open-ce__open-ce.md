@@ -1,6 +1,6 @@
 # open-ce/open-ce
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 97 · Apache-2.0 · 推送 2026-05-08 · [GitHub](https://github.com/open-ce/open-ce) · [官网](https://github.com/open-ce) · 组织维护
 
 **为机器学习/深度学习框架构建 conda 包的环境定义与 feedstock 集合**
 
@@ -11,7 +11,7 @@ Open-CE 项目提供 feedstock 收集、环境数据与构建脚本，用于为�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Open-CE 项目提供 feedstock 收集、环境数据与构建脚本，用于为�
 ```mermaid
 xychart-beta
     title "open-ce/open-ce 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 96 --> 98
     line [97, 97]
 ```
 
-2026-11-30 97 → 2026-12-29 97（+0）
+2026-12-01 97 → 2026-12-31 97（+0）
 
 
 ---

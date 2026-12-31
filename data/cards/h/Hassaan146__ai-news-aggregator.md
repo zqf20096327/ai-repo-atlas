@@ -41,6 +41,18 @@
 > L9: summaries with an LLM, ranks them against user priorities, and exposes the
 > L21: - Ranks digest rows according to each user's selected sources, content types,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hassaan146/ai-news-aggregator 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-30 17 → 2026-12-31 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3bf5a075e978` · [字段定义](../../DATASET.md)*

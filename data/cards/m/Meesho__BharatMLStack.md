@@ -1,6 +1,6 @@
 # Meesho/BharatMLStack
 
-⭐ 716 · Go · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Meesho/BharatMLStack) · 组织维护 · 中文 README
+⭐ 716 · Go · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Meesho/BharatMLStack) · 组织维护 · 中文 README
 
 **企业级端到端 ML 基础设施栈：实时特征、推理与向量检索**
 
@@ -46,12 +46,12 @@ Meesho 开源的云无关 ML 基础设施平台，覆盖实时特征服务、模
 ```mermaid
 xychart-beta
     title "Meesho/BharatMLStack 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-24", "2026-12-31"]
     y-axis "stars" 713 --> 717
     line [715, 714, 715, 716, 716]
 ```
 
-2026-12-01 715 → 2026-12-30 716（+1）
+2026-12-02 715 → 2026-12-31 716（+1）
 
 
 ---

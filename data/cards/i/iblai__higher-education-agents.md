@@ -45,12 +45,12 @@ ibl.ai 维护的高等教育 agent 配置目录：包含一个 Campus Assistant 
 ```mermaid
 xychart-beta
     title "iblai/higher-education-agents 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-01 15 → 2026-12-30 15（+0）
+2026-12-02 15 → 2026-12-31 15（+0）
 
 
 ---

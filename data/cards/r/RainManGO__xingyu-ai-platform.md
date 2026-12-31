@@ -1,6 +1,6 @@
 # RainManGO/xingyu-ai-platform
 
-⭐ 3,231 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/RainManGO/xingyu-ai-platform) · [官网](https://rainmango.github.io/xingyu-ai-platform/) · 个人维护 · 中文 README
+⭐ 3,230 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/RainManGO/xingyu-ai-platform) · [官网](https://rainmango.github.io/xingyu-ai-platform/) · 个人维护 · 中文 README
 
 **面向中小企业的开源 AI 开发底座，对话生成应用并一键部署**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RainManGO/xingyu-ai-platform 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 3230 --> 3234
-    line [3233, 3232, 3233, 3232, 3231]
+    title "RainManGO/xingyu-ai-platform 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 3229 --> 3234
+    line [3233, 3232, 3233, 3232, 3231, 3230]
 ```
 
-2026-12-18 3,233 → 2026-12-30 3,231（-2）
+2026-12-18 3,233 → 2026-12-31 3,230（-3）
 
 
 ---

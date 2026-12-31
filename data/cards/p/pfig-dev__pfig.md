@@ -1,6 +1,6 @@
 # pfig-dev/pfig
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/pfig-dev/pfig) · [官网](https://pfig.dev) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/pfig-dev/pfig) · [官网](https://pfig.dev) · 个人维护
 
 **面向 ML 工作流的声明式 Python 对象配置 DSL**
 
@@ -46,12 +46,12 @@ pfig 用一个小型严格 DSL 分离构建什么（算法）与如何运行（�
 ```mermaid
 xychart-beta
     title "pfig-dev/pfig 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-24", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-30 3（+0）
+2026-12-24 3 → 2026-12-31 3（+0）
 
 
 ---

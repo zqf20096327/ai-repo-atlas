@@ -1,6 +1,6 @@
 # WYSTAF/polaris-comfyui-zluda
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-10-10 · [GitHub](https://github.com/WYSTAF/polaris-comfyui-zluda) · 个人维护
 
 **在 Windows 老款 AMD GPU（Polaris/Vega）上运行 ComfyUI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WYSTAF/polaris-comfyui-zluda 星数(近 7 点)"
-    x-axis ["2026-10-18", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-10-18", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-26", "2026-12-31"]
     y-axis "stars" 2 --> 11
     line [3, 4, 3, 7, 8, 10, 10]
 ```
 
-2026-10-18 3 → 2026-12-29 10（+7）
+2026-10-18 3 → 2026-12-31 10（+7）
 
 
 ---

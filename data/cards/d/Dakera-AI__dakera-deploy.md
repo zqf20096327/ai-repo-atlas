@@ -46,13 +46,13 @@ Dakera agent 记忆平台的官方部署仓库，提供 Docker Compose、Kuberne
 
 ```mermaid
 xychart-beta
-    title "Dakera-AI/dakera-deploy 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
+    title "Dakera-AI/dakera-deploy 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-30", "2026-12-31"]
     y-axis "stars" 18 --> 22
-    line [19, 20, 21]
+    line [19, 20, 21, 21]
 ```
 
-2026-12-01 19 → 2026-12-30 21（+2）
+2026-12-02 19 → 2026-12-31 21（+2）
 
 
 ---

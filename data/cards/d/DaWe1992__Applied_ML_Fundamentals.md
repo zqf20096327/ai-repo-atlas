@@ -1,6 +1,6 @@
 # DaWe1992/Applied_ML_Fundamentals
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 70 · 推送 2026-04-27 · [GitHub](https://github.com/DaWe1992/Applied_ML_Fundamentals) · 组织维护
 
 **DHBW 人工智能与机器学习课程讲义笔记仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DaWe1992/Applied_ML_Fundamentals 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 68 --> 71
     line [69, 70, 70]
 ```
 
-2026-11-30 69 → 2026-12-29 70（+1）
+2026-12-01 69 → 2026-12-31 70（+1）
 
 
 ---

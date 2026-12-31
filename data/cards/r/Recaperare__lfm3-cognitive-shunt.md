@@ -1,6 +1,6 @@
 # Recaperare/lfm3-cognitive-shunt
 
-⭐ 3 · Python · 推送 2026-12-12 · [GitHub](https://github.com/Recaperare/lfm3-cognitive-shunt) · 个人维护
+⭐ 4 · Python · 推送 2026-12-12 · [GitHub](https://github.com/Recaperare/lfm3-cognitive-shunt) · 个人维护
 
 **16GB 单卡的本地多模态语音助手：Talker/Reasoner 双模型架构**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Recaperare/lfm3-cognitive-shunt 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-16", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-16 3 → 2026-12-30 3（+0）
+2026-12-16 3 → 2026-12-31 4（+1）
 
 
 ---

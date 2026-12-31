@@ -1,6 +1,6 @@
 # Dj0ulo/OptiSearch
 
-⭐ 105 · JavaScript · GPL-3.0 · 推送 2026-04-12 · [GitHub](https://github.com/Dj0ulo/OptiSearch) · [官网](http://www.optisearch.io/) · 个人维护
+⭐ 106 · JavaScript · GPL-3.0 · 推送 2026-04-12 · [GitHub](https://github.com/Dj0ulo/OptiSearch) · [官网](http://www.optisearch.io/) · 个人维护
 
 **在搜索结果旁展示 AI 回答与结果信息的浏览器扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Dj0ulo/OptiSearch 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
-    y-axis "stars" 103 --> 106
-    line [104, 105, 105]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
+    y-axis "stars" 103 --> 107
+    line [104, 105, 106]
 ```
 
-2026-12-01 104 → 2026-12-30 105（+1）
+2026-12-02 104 → 2026-12-31 106（+2）
 
 
 ---

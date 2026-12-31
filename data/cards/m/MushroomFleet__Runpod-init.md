@@ -1,6 +1,6 @@
 # MushroomFleet/Runpod-init
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Shell · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/Runpod-init) · 个人维护
 
 **RunPod GPU 实例的一键部署模板与初始化脚本合集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "MushroomFleet/Runpod-init 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-30 13 → 2026-12-29 14（+1）
+2026-12-01 13 → 2026-12-31 14（+1）
 
 
 ---

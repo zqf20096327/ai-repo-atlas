@@ -1,6 +1,6 @@
 # infracv/rf-detr-cpp
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 218 · C++ · Apache-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/infracv/rf-detr-cpp) · [官网](https://infracv.com) · 组织维护
 
 **面向生产部署的 RF-DETR C++/TensorRT 推理引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "infracv/rf-detr-cpp 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 215 --> 218
-    line [217, 216, 217, 217]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 215 --> 219
+    line [217, 216, 217, 218]
 ```
 
-2026-11-30 217 → 2026-12-29 217（+0）
+2026-12-01 217 → 2026-12-31 218（+1）
 
 
 ---

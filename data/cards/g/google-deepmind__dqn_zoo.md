@@ -1,6 +1,6 @@
 # google-deepmind/dqn_zoo
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 513 · Python · Apache-2.0 · 推送 2026-07-20 · [GitHub](https://github.com/google-deepmind/dqn_zoo) · 组织维护
 
 **DeepMind DQN 系列强化学习 agent 的参考实现集合，供研究复现与二次开发**
 
@@ -11,7 +11,7 @@ DeepMind 维护的 DQN 变体参考实现集合，收录 DQN、Double Q、优先
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DeepMind 维护的 DQN 变体参考实现集合，收录 DQN、Double Q、优先
 ```mermaid
 xychart-beta
     title "google-deepmind/dqn_zoo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 512 --> 514
     line [513, 513]
 ```
 
-2026-11-30 513 → 2026-12-29 513（+0）
+2026-12-01 513 → 2026-12-31 513（+0）
 
 
 ---

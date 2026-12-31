@@ -1,6 +1,6 @@
 # osmarluiz/sam-mosaic
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-08-07 · [GitHub](https://github.com/osmarluiz/sam-mosaic) · [官网](https://arxiv.org/abs/2605.00256) · 个人维护
 
 **用 SAM2 对超大遥感影像做零样本分块的分割工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "osmarluiz/sam-mosaic 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 39（+0）
 
 
 ---

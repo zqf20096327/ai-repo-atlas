@@ -1,6 +1,6 @@
 # tobecwb/facial-features-yolo8x-seg
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · 推送 2026-10-09 · [GitHub](https://github.com/tobecwb/facial-features-yolo8x-seg) · 个人维护
 
 **女性面部五官分割模型：为修图生成眼睛/眉毛/鼻子/嘴部掩码**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "tobecwb/facial-features-yolo8x-seg 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

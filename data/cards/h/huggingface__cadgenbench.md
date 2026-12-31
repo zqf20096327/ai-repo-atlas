@@ -1,6 +1,6 @@
 # huggingface/cadgenbench
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 166 · Python · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/huggingface/cadgenbench) · [官网](https://huggingface.co/spaces/HuggingAI4Engineering/cadgenbench-leaderboard) · 组织维护
 
 **评测 AI 生成与编辑 CAD 机械零件能力的基准**
 
@@ -11,7 +11,7 @@ HuggingFace 维护的 CAD 生成基准：包含从工程图生成几何正确的
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ HuggingFace 维护的 CAD 生成基准：包含从工程图生成几何正确的
 ```mermaid
 xychart-beta
     title "huggingface/cadgenbench 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-31"]
     y-axis "stars" 158 --> 167
     line [159, 160, 161, 162, 163, 165, 166, 166]
 ```
 
-2026-11-30 159 → 2026-12-29 166（+7）
+2026-12-01 159 → 2026-12-31 166（+7）
 
 
 ---

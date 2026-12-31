@@ -1,6 +1,6 @@
 # robbin/wanda
 
-⭐ 146 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/robbin/wanda) · [官网](https://wandabot.app) · 个人维护 · 中文 README
+⭐ 149 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/robbin/wanda) · [官网](https://wandabot.app) · 个人维护 · 中文 README
 
 **本地个人 AI Bot 中枢：让 agent CLI 通过 Telegram/Paseo 记住你**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "robbin/wanda 星数(近 5 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-26", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 136 --> 147
-    line [137, 140, 142, 143, 146]
+    title "robbin/wanda 星数(近 6 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 136 --> 150
+    line [137, 140, 142, 143, 146, 149]
 ```
 
-2026-12-23 137 → 2026-12-30 146（+9）
+2026-12-23 137 → 2026-12-31 149（+12）
 
 
 ---

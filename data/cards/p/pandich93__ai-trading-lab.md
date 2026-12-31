@@ -1,6 +1,6 @@
 # pandich93/ai-trading-lab
 
-⭐ 8 · JavaScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/pandich93/ai-trading-lab) · 个人维护
+⭐ 9 · JavaScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/pandich93/ai-trading-lab) · 个人维护
 
 **给交易者的 AI 实验室：自然语言生成 Pine Script 并验证回测**
 
@@ -41,6 +41,18 @@
 > L5: Panda (Claude) writes Pine Script® v6 and draws it on a live chart · an honest validator tells you whether the backt
 > L115: - **The Desk:** panda agents run your strategy on several markets, or 14 built-in scouts (liquidity sweep, FVG, or
 > L140: The project ships no credentials; every user brings their own. Claude writes strategies and reads headlines. It de
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pandich93/ai-trading-lab 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
+```
+
+2026-12-30 8 → 2026-12-31 9（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # SummerGift/EmbeddedSystem
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 720 · Jupyter Notebook · MIT · 推送 2026-05-05 · [GitHub](https://github.com/SummerGift/EmbeddedSystem) · 个人维护 · 中文 README
 
 **嵌入式系统与计算机体系架构的学习笔记知识库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SummerGift/EmbeddedSystem 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
     y-axis "stars" 718 --> 721
     line [719, 720, 720]
 ```
 
-2026-11-30 719 → 2026-12-29 720（+1）
+2026-12-01 719 → 2026-12-31 720（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # qdrant/workshop-improving-r-in-rag
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Jupyter Notebook · 推送 2026-06-23 · [GitHub](https://github.com/qdrant/workshop-improving-r-in-rag) · 组织维护
 
 **Qdrant 检索增强实操工坊：用 HackerNews 数据优化 RAG 的检索环节**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qdrant/workshop-improving-r-in-rag 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

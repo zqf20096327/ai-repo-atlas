@@ -1,6 +1,6 @@
 # HodeTech/ForgeLM
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/HodeTech/ForgeLM) · [官网](https://hodetech.github.io/ForgeLM/) · 组织维护 · 中文 README
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/HodeTech/ForgeLM) · [官网](https://hodetech.github.io/ForgeLM/) · 组织维护 · 中文 README
 
 **配置驱动的 LLM 微调工具，附审计证据与合规导出**
 
@@ -47,12 +47,12 @@ ForgeLM 将经校验的 YAML 配置转换为微调运行、保存的模型和审
 ```mermaid
 xychart-beta
     title "HodeTech/ForgeLM 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-28 10 → 2026-12-30 10（+0）
+2026-12-28 10 → 2026-12-31 10（+0）
 
 
 ---

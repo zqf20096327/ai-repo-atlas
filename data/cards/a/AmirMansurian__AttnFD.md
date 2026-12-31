@@ -1,6 +1,6 @@
 # AmirMansurian/AttnFD
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 43 · Python · 推送 2026-06-08 · [GitHub](https://github.com/AmirMansurian/AttnFD) · 个人维护
 
 **语义分割的特征蒸馏方法官方实现（WACV26 论文）**
 
@@ -45,12 +45,12 @@ WACV26 LENS Workshop 论文 Attention as Geometric Transformation 的 PyTorch �
 ```mermaid
 xychart-beta
     title "AmirMansurian/AttnFD 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-30 43 → 2026-12-29 43（+0）
+2026-12-01 43 → 2026-12-31 43（+0）
 
 
 ---

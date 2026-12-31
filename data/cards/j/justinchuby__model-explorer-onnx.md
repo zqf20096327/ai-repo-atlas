@@ -1,6 +1,6 @@
 # justinchuby/model-explorer-onnx
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 73 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/justinchuby/model-explorer-onnx) · [官网](http://onnxvis.justinchuby.com/) · 个人维护
 
 **为 ONNX 模型提供 model-explorer 可视化的适配器**
 
@@ -11,7 +11,7 @@ google-ai-edge/model-explorer 的 ONNX 适配器，读取 ONNX 模型并生成�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ google-ai-edge/model-explorer 的 ONNX 适配器，读取 ONNX 模型并生成�
 ```mermaid
 xychart-beta
     title "justinchuby/model-explorer-onnx 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-11-30 73 → 2026-12-29 73（+0）
+2026-12-01 73 → 2026-12-31 73（+0）
 
 
 ---

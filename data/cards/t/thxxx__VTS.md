@@ -1,6 +1,6 @@
 # thxxx/VTS
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 146 · Python · MIT · 推送 2026-06-18 · [GitHub](https://github.com/thxxx/VTS) · [官网](https://spicy-pufferfish-699.notion.site/VTS-347cf95761f480f19dc0eb790e1467af?source=copy_link) · 个人维护
 
 **用口述拟声草稿加文本提示生成音效的推理包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thxxx/VTS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 145 --> 147
     line [146, 146]
 ```
 
-2026-11-30 146 → 2026-12-29 146（+0）
+2026-12-01 146 → 2026-12-31 146（+0）
 
 
 ---

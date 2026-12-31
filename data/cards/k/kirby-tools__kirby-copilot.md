@@ -1,6 +1,6 @@
 # kirby-tools/kirby-copilot
 
-⭐ 11 · PHP · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/kirby-tools/kirby-copilot) · [官网](https://kirby.tools/copilot) · 个人维护
+⭐ 11 · PHP · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/kirby-tools/kirby-copilot) · [官网](https://kirby.tools/copilot) · 个人维护
 
 **Kirby CMS 的 AI 辅助插件，支持面板生成与 MCP 接入**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kirby-tools/kirby-copilot 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-19", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-01 10 → 2026-12-30 11（+1）
+2026-12-02 10 → 2026-12-31 11（+1）
 
 
 ---

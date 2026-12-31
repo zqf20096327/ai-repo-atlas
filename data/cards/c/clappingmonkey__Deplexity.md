@@ -1,6 +1,6 @@
 # clappingmonkey/Deplexity
 
-⭐ 35 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/clappingmonkey/Deplexity) · 个人维护
+⭐ 35 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/clappingmonkey/Deplexity) · 个人维护
 
 **给 Perplexity 用户离线导出对话/空间/档案的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "clappingmonkey/Deplexity 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
     y-axis "stars" 26 --> 36
     line [27, 28, 30, 31, 32, 33, 35, 35]
 ```
 
-2026-12-01 27 → 2026-12-30 35（+8）
+2026-12-02 27 → 2026-12-31 35（+8）
 
 
 ---

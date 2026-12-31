@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mintahandrews/Low-Code-No-Code-Platforms 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-16", "2026-12-30"]
+    title "Mintahandrews/Low-Code-No-Code-Platforms 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-16", "2026-12-30", "2026-12-31"]
     y-axis "stars" 38 --> 42
-    line [39, 40, 41, 40]
+    line [39, 40, 41, 40, 40]
 ```
 
-2026-12-01 39 → 2026-12-30 40（+1）
+2026-12-02 39 → 2026-12-31 40（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # QishuaiWen/CBSA
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-04-03 · [GitHub](https://github.com/QishuaiWen/CBSA) · 个人维护
 
 **CBSA 可解释高效自注意力的官方 PyTorch 实现，供研究者复现**
 
@@ -11,7 +11,7 @@ NeurIPS 2025 Spotlight 论文 CBSA（Contract-and-Broadcast Self-Attention）的
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NeurIPS 2025 Spotlight 论文 CBSA（Contract-and-Broadcast Self-Attention）的
 ```mermaid
 xychart-beta
     title "QishuaiWen/CBSA 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-03", "2026-12-31"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-12-03 37 → 2026-12-29 37（+0）
+2026-12-03 37 → 2026-12-31 37（+0）
 
 
 ---

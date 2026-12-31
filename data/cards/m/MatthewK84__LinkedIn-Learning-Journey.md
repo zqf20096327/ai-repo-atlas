@@ -1,6 +1,6 @@
 # MatthewK84/LinkedIn-Learning-Journey
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · Jupyter Notebook · 推送 2026-02-14 · [GitHub](https://github.com/MatthewK84/LinkedIn-Learning-Journey) · 个人维护
 
 **个人学习历程仓库：时间序列、机器学习、系统工程方向文章**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "MatthewK84/LinkedIn-Learning-Journey 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

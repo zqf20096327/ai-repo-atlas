@@ -40,6 +40,18 @@ npm 分发的 CLI 工具，用于将 50+ 可复用的 AI agent 技能（覆盖 R
 > L3: **v1.8.0** - A modular CLI for distributing reusable AI agent skills across multiple coding assistants.
 > L20: 11 agents across two tiers. Install once — all agents stay in sync automatically.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "joabgonzalez/ai-agents-skills 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `8a2be9a74b81` · [字段定义](../../DATASET.md)*

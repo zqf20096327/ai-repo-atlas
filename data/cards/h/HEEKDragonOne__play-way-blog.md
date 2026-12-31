@@ -46,12 +46,12 @@ Material Design 风格的个人博客系统，前台博客与管理后台为两�
 ```mermaid
 xychart-beta
     title "HEEKDragonOne/play-way-blog 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-24", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-30 3（+0）
+2026-12-24 3 → 2026-12-31 3（+0）
 
 
 ---

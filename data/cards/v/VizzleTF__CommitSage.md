@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "VizzleTF/CommitSage 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "VizzleTF/CommitSage 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 52 --> 57
-    line [53, 56]
+    line [53, 56, 56]
 ```
 
-2026-12-01 53 → 2026-12-30 56（+3）
+2026-12-02 53 → 2026-12-31 56（+3）
 
 
 ---

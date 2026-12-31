@@ -1,6 +1,6 @@
 # Harmix/open-stanley
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Harmix/open-stanley) · [官网](https://harmix.github.io/open-stanley/) · 组织维护
 
 **为创始人/运营者从会议笔记生成 LinkedIn/X 帖子的 Claude 插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Harmix/open-stanley 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-19", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-19 10 → 2026-12-29 11（+1）
+2026-12-19 10 → 2026-12-31 12（+2）
 
 
 ---

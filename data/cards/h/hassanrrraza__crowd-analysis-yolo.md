@@ -1,6 +1,6 @@
 # hassanrrraza/crowd-analysis-yolo
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Jupyter Notebook · 推送 2026-05-14 · [GitHub](https://github.com/hassanrrraza/crowd-analysis-yolo) · [官网](https://ieeexplore.ieee.org/document/11204071) · 个人维护
 
 **基于 YOLOv8 的公交站人群检测计数系统，附论文**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hassanrrraza/crowd-analysis-yolo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

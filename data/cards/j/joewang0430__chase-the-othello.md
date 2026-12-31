@@ -1,6 +1,6 @@
 # joewang0430/chase-the-othello
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/joewang0430/chase-the-othello) · [官网](https://chase.wangjue.me) · 个人维护
 
 **监督学习训练的黑白棋 AI：残差策略价值网络 + PUCT 搜索**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joewang0430/chase-the-othello 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-09", "2026-12-18", "2026-12-31"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-12-09 15 → 2026-12-29 16（+1）
+2026-12-09 15 → 2026-12-31 16（+1）
 
 
 ---

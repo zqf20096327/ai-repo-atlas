@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jsoned/autowealth-ai 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 25 --> 28
-    line [27, 26, 26]
+    title "Jsoned/autowealth-ai 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
 ```
 
-2026-12-01 27 → 2026-12-30 26（-1）
+2026-12-02 26 → 2026-12-31 26（+0）
 
 
 ---

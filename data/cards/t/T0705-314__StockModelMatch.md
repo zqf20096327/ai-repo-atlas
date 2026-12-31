@@ -1,6 +1,6 @@
 # T0705-314/StockModelMatch
 
-⭐ 25 · R · 推送 2026-12-27 · [GitHub](https://github.com/T0705-314/StockModelMatch) · [官网](https://t0705-314.github.io/StockModelMatch/report.html) · 个人维护 · 中文 README
+⭐ 70 · R · 推送 2026-12-27 · [GitHub](https://github.com/T0705-314/StockModelMatch) · [官网](https://t0705-314.github.io/StockModelMatch/report.html) · 个人维护 · 中文 README
 
 **新能源股票的分类模型比较与逐股选模推荐研究**
 
@@ -39,6 +39,18 @@
 
 > L3: **能否根据一只股票的量价特征，提前为它选出更合适的分类模型？** StockModelMatch 以中证新能源指数和 55 只股票为样本，比较随机森林、XGBoost 和正则化逻辑回归，再用马氏距离与 K 近邻方法做模型选择。
 > L11: - **指数分类。** 从 51 个技术指标中筛选出 41 个用于随机森林。论文表 5 记录的测试准确率从 61.82% 上升到 70.00%，提高 8.18 个百分点。测试集为 110 个交易日。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "T0705-314/StockModelMatch 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 21 --> 74
+    line [25, 70]
+```
+
+2026-12-30 25 → 2026-12-31 70（+45）
 
 
 ---

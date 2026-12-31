@@ -1,6 +1,6 @@
 # theaniketgiri/create-llm
 
-⭐ 378 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/theaniketgiri/create-llm) · [官网](https://www.npmjs.com/package/create-llm) · 个人维护
+⭐ 380 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/theaniketgiri/create-llm) · [官网](https://www.npmjs.com/package/create-llm) · 个人维护
 
 **脚手架 CLI：一条命令生成并训练自定义 LLM 的 PyTorch 工程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "theaniketgiri/create-llm 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-22", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 374 --> 379
-    line [375, 376, 377, 378, 378]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-22", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 374 --> 381
+    line [375, 376, 377, 378, 380]
 ```
 
-2026-12-01 375 → 2026-12-30 378（+3）
+2026-12-02 375 → 2026-12-31 380（+5）
 
 
 ---

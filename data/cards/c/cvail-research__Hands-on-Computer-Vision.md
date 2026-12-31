@@ -1,6 +1,6 @@
 # cvail-research/Hands-on-Computer-Vision
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 61 · Jupyter Notebook · 推送 2026-09-08 · [GitHub](https://github.com/cvail-research/Hands-on-Computer-Vision) · [官网](https://semillerocv.github.io/) · 组织维护
 
 **西班牙语计算机视觉实践教学课程仓库（12 个主题）**
 
@@ -45,12 +45,12 @@ Hands-on Computer Vision 是一个由学生研究小组（semillero）维护的�
 ```mermaid
 xychart-beta
     title "cvail-research/Hands-on-Computer-Vision 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-30 61 → 2026-12-29 61（+0）
+2026-12-01 61 → 2026-12-31 61（+0）
 
 
 ---

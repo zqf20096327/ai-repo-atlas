@@ -41,6 +41,18 @@ Python+Blender 命令行管线：从 Poly Haven/Sketchfab 抓取 CC0/CC-BY 模�
 > L15: Works with **Antigravity, Claude Code, Codex, Cursor, Windsurf**, or any AI coding agent. Just paste this:
 > L25: You only need **Python 3.10+** and **Blender 4.x or 5.x** (free at blender.org).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YaeBuilds/yaeskills-3d-bake 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9f1daffc5229` · [字段定义](../../DATASET.md)*

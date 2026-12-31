@@ -1,6 +1,6 @@
 # pielas-activy/humanizer-pl
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-06-15 · [GitHub](https://github.com/pielas-activy/humanizer-pl) · 个人维护
 
 **波兰语+英语双语的去 AI 痕迹改写技能，供 Claude Code 使用**
 
@@ -11,7 +11,7 @@ blader/humanizer 的 fork，作为 Claude Code/Cowork 的 skill 安装：检测�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ blader/humanizer 的 fork，作为 Claude Code/Cowork 的 skill 安装：检测�
 ```mermaid
 xychart-beta
     title "pielas-activy/humanizer-pl 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-13", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17, 17]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-13", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 13 --> 19
+    line [14, 15, 16, 17, 18]
 ```
 
-2026-11-30 14 → 2026-12-29 17（+3）
+2026-12-01 14 → 2026-12-31 18（+4）
 
 
 ---

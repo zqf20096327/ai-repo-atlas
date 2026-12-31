@@ -1,6 +1,6 @@
 # microsoft/windows-ai-studio-templates
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 54 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/microsoft/windows-ai-studio-templates) · [官网](https://github.com/microsoft/windows-ai-studio) · 组织维护
 
 **Windows AI Studio 的生成式 AI 应用开发模板库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/windows-ai-studio-templates 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-30 54 → 2026-12-29 54（+0）
+2026-12-01 54 → 2026-12-31 54（+0）
 
 
 ---

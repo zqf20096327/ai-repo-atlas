@@ -45,12 +45,12 @@ AdapTQ 是用于 CPU 环境 LLM 推理的 KV-cache 量化引擎：每 token 经�
 ```mermaid
 xychart-beta
     title "l3tchupkt/adaptq 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-12-01 31 → 2026-12-30 31（+0）
+2026-12-02 31 → 2026-12-31 31（+0）
 
 
 ---

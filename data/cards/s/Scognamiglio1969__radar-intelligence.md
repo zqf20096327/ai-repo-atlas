@@ -1,6 +1,6 @@
 # Scognamiglio1969/radar-intelligence
 
-⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-09-17 · [GitHub](https://github.com/Scognamiglio1969/radar-intelligence) · 个人维护 · 中文 README
+⭐ 34 · TypeScript · AGPL-3.0 · 推送 2026-09-17 · [GitHub](https://github.com/Scognamiglio1969/radar-intelligence) · 个人维护 · 中文 README
 
 **可自托管的开源媒体情报与社媒监听平台，替代 Talkwalker/Brandwatch**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Scognamiglio1969/radar-intelligence 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-21", "2026-12-30"]
-    y-axis "stars" 28 --> 34
-    line [29, 30, 31, 32, 33, 33]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 28 --> 35
+    line [29, 30, 31, 32, 33, 34]
 ```
 
-2026-12-01 29 → 2026-12-30 33（+4）
+2026-12-02 29 → 2026-12-31 34（+5）
 
 
 ---

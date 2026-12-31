@@ -1,6 +1,6 @@
 # iamtushara/Machine-Learning-Reference
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · Jupyter Notebook · GPL-3.0 · 推送 2026-11-02 · [GitHub](https://github.com/iamtushara/Machine-Learning-Reference) · 个人维护
 
 **机器学习学习资料库：课件演示文稿与配套 Python 代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "iamtushara/Machine-Learning-Reference 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

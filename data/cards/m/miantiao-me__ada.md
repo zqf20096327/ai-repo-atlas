@@ -1,6 +1,6 @@
 # miantiao-me/ada
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 383 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/miantiao-me/ada) · [官网](https://ada.agi.li) · 个人维护
 
 **给开发者的无头编码 agent：CLI/CI/ACP 一体运行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "miantiao-me/ada 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 377 --> 379
-    line [378, 378]
+    x-axis ["2026-12-28", "2026-12-31"]
+    y-axis "stars" 377 --> 384
+    line [378, 383]
 ```
 
-2026-12-28 378 → 2026-12-29 378（+0）
+2026-12-28 378 → 2026-12-31 383（+5）
 
 
 ---

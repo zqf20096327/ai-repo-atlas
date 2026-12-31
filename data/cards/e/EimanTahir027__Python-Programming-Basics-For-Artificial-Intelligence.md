@@ -1,6 +1,6 @@
 # EimanTahir027/Python-Programming-Basics-For-Artificial-Intelligence
 
-⭐ 155 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/EimanTahir027/Python-Programming-Basics-For-Artificial-Intelligence) · [官网](https://eimantahir027.github.io/Python-Programming-Basics-For-Artificial-Intelligence/) · 个人维护
+⭐ 156 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/EimanTahir027/Python-Programming-Basics-For-Artificial-Intelligence) · [官网](https://eimantahir027.github.io/Python-Programming-Basics-For-Artificial-Intelligence/) · 个人维护
 
 **面向 AI 方向初学者的 Python 编程结构化学习课程仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "EimanTahir027/Python-Programming-Basics-For-Artificial-Intelligence 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 154 --> 156
-    line [155, 155]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 154 --> 157
+    line [155, 156]
 ```
 
-2026-12-01 155 → 2026-12-30 155（+0）
+2026-12-02 155 → 2026-12-31 156（+1）
 
 
 ---

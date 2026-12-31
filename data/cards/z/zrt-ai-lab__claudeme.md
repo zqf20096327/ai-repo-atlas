@@ -1,6 +1,6 @@
 # zrt-ai-lab/claudeme
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 14 · TypeScript · 推送 2026-07-06 · [GitHub](https://github.com/zrt-ai-lab/claudeme) · 组织维护 · 中文 README
 
 **终端 AI 编程助手：Claude Code 分支，接任意 OpenAI 兼容 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zrt-ai-lab/claudeme 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

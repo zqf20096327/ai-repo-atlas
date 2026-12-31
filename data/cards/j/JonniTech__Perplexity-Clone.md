@@ -1,6 +1,6 @@
 # JonniTech/Perplexity-Clone
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 13 · TypeScript · 推送 2026-01-30 · [GitHub](https://github.com/JonniTech/Perplexity-Clone) · [官网](https://perplexityclone-zeta.vercel.app) · 个人维护 · 中文 README
 
 **复刻 Perplexity 界面的 Web 搜索问答应用（RAG）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JonniTech/Perplexity-Clone 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

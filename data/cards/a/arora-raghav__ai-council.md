@@ -40,6 +40,18 @@
 > L3: **Bounded, read-only multi-model council to stress-test decisions, propositions, and code with blind rotated peer cr
 > L11: Single LLMs often agree with whichever way you frame a question. AI Council sends any proposition, tradeoff, or cod
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arora-raghav/ai-council 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `4080ae0aae5b` · [字段定义](../../DATASET.md)*

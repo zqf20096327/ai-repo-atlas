@@ -1,6 +1,6 @@
 # BIGPPWONG/EdgeBox
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 213 · TypeScript · GPL-3.0 · 推送 2026-04-22 · [GitHub](https://github.com/BIGPPWONG/EdgeBox) · 个人维护 · 中文 README
 
 **本地运行的 LLM Agent 桌面沙箱：GUI+CLI，MCP 协议全支持**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BIGPPWONG/EdgeBox 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-31"]
     y-axis "stars" 210 --> 214
     line [211, 212, 213, 213]
 ```
 
-2026-11-30 211 → 2026-12-29 213（+2）
+2026-12-01 211 → 2026-12-31 213（+2）
 
 
 ---

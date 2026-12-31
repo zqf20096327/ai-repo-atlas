@@ -1,6 +1,6 @@
 # LuD1161/agentjail
 
-⭐ 108 · Go · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/LuD1161/agentjail) · [官网](https://agentjail.io) · 个人维护
+⭐ 109 · Go · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/LuD1161/agentjail) · [官网](https://agentjail.io) · 个人维护
 
 **给开发者的编码 agent 策略防护与 OS 沙箱工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "LuD1161/agentjail 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-15", "2026-12-30"]
-    y-axis "stars" 104 --> 109
-    line [105, 106, 107, 108]
+    title "LuD1161/agentjail 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-15", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 104 --> 110
+    line [105, 106, 107, 108, 109]
 ```
 
-2026-12-01 105 → 2026-12-30 108（+3）
+2026-12-02 105 → 2026-12-31 109（+4）
 
 
 ---

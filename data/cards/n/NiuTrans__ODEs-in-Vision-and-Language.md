@@ -1,6 +1,6 @@
 # NiuTrans/ODEs-in-Vision-and-Language
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 15 · HTML · 推送 2026-02-26 · [GitHub](https://github.com/NiuTrans/ODEs-in-Vision-and-Language) · 组织维护 · 中文 README
 
 **介绍 ODE 及其在视觉与语言深度学习中应用的教程文章**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NiuTrans/ODEs-in-Vision-and-Language 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # llnl/merlin
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 153 · Python · NOASSERTION · 推送 2026-05-29 · [GitHub](https://github.com/llnl/merlin) · 组织维护
 
 **面向 HPC 的分布式机器学习工作流编排与任务队列系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "llnl/merlin 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 152 --> 154
     line [153, 153]
 ```
 
-2026-11-30 153 → 2026-12-29 153（+0）
+2026-12-01 153 → 2026-12-31 153（+0）
 
 
 ---

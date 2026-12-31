@@ -1,6 +1,6 @@
 # bhimrazy/receipt-ocr
 
-⭐ 777 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bhimrazy/receipt-ocr) · [官网](https://receipt-ocr.bhimraj.com.np/?utm_source=github&utm_medium=referral&utm_campaign=receipt-ocr-oss) · 个人维护
+⭐ 778 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bhimrazy/receipt-ocr) · [官网](https://receipt-ocr.bhimraj.com.np/?utm_source=github&utm_medium=referral&utm_campaign=receipt-ocr-oss) · 个人维护
 
 **开发者用视觉 LLM 将收据照片转结构化 JSON 的库/CLI/API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bhimrazy/receipt-ocr 星数(近 12 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-20", "2026-12-21", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 763 --> 778
-    line [764, 766, 767, 768, 769, 771, 772, 773, 774, 776, 777, 777]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-20", "2026-12-21", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 763 --> 779
+    line [764, 766, 767, 768, 769, 771, 772, 773, 774, 776, 777, 778]
 ```
 
-2026-12-01 764 → 2026-12-30 777（+13）
+2026-12-02 764 → 2026-12-31 778（+14）
 
 
 ---

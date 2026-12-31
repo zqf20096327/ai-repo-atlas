@@ -1,6 +1,6 @@
 # arafatro/IntroToDS
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · Jupyter Notebook · 推送 2026-10-22 · [GitHub](https://github.com/arafatro/IntroToDS) · 个人维护
 
 **数据科学导论课程资源：Python 环境到建模全流程大纲**
 
@@ -45,12 +45,12 @@ Eötvös Loránd 大学（ELTE）讲师 Arafat Md Easin 维护的数据科学实
 ```mermaid
 xychart-beta
     title "arafatro/IntroToDS 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-30 18 → 2026-12-29 19（+1）
+2026-12-01 18 → 2026-12-31 19（+1）
 
 
 ---

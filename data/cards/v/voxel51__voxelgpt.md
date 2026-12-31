@@ -45,13 +45,13 @@ Voxel51 团队开发的 FiftyOne 插件，结合 LLM/LMM 与 FiftyOne 计算机�
 
 ```mermaid
 xychart-beta
-    title "voxel51/voxelgpt 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "voxel51/voxelgpt 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 254 --> 257
-    line [255, 256]
+    line [255, 256, 256]
 ```
 
-2026-12-01 255 → 2026-12-30 256（+1）
+2026-12-02 255 → 2026-12-31 256（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # febbhav/signs-of-ai-design
 
-⭐ 51 · NOASSERTION · 推送 2026-07-31 · [GitHub](https://github.com/febbhav/signs-of-ai-design) · [官网](http://www.febian.com) · 个人维护
+⭐ 54 · NOASSERTION · 推送 2026-07-31 · [GitHub](https://github.com/febbhav/signs-of-ai-design) · [官网](http://www.febian.com) · 个人维护
 
 **AI 生成设计视觉特征指南：帮助识别与规避 AI 味设计**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "febbhav/signs-of-ai-design 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 39 --> 52
-    line [40, 41, 43, 44, 43, 45, 46, 51]
+    title "febbhav/signs-of-ai-design 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 39 --> 55
+    line [40, 41, 43, 44, 43, 45, 46, 51, 54]
 ```
 
-2026-12-01 40 → 2026-12-30 51（+11）
+2026-12-02 40 → 2026-12-31 54（+14）
 
 
 ---

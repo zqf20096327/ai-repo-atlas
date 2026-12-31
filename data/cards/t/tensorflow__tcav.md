@@ -1,6 +1,6 @@
 # tensorflow/tcav
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 653 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/tensorflow/tcav) · 组织维护
 
 **神经网络可解释性方法库：用概念激活向量量化概念对预测的重要性**
 
@@ -11,7 +11,7 @@ TensorFlow 团队的 TCAV（Testing with Concept Activation Vectors）实现：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ TensorFlow 团队的 TCAV（Testing with Concept Activation Vectors）实现：�
 ```mermaid
 xychart-beta
     title "tensorflow/tcav 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-31"]
     y-axis "stars" 652 --> 655
     line [654, 653, 653]
 ```
 
-2026-11-30 654 → 2026-12-29 653（-1）
+2026-12-01 654 → 2026-12-31 653（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # compnew2006/MetaAI-Free-Hermes-Agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 47 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/compnew2006/MetaAI-Free-Hermes-Agent) · [官网](https://github.com/compnew2006/SMART_Studio_meta.ai_free) · 个人维护
 
 **自托管 Go API：免 API key 封装 Meta AI 供 Hermes Agent 等调用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "compnew2006/MetaAI-Free-Hermes-Agent 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-31"]
     y-axis "stars" 41 --> 48
     line [42, 43, 44, 45, 46, 47, 47]
 ```
 
-2026-11-30 42 → 2026-12-29 47（+5）
+2026-12-01 42 → 2026-12-31 47（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # Sergey-Dubinin/Neural-Networks
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Jupyter Notebook · 推送 2026-06-07 · [GitHub](https://github.com/Sergey-Dubinin/Neural-Networks) · 个人维护
 
 **面向 ML 初学者的神经网络与深度学习俄语课程（Jupyter 教程）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sergey-Dubinin/Neural-Networks 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-07", "2026-12-27", "2026-12-31"]
     y-axis "stars" 9 --> 13
     line [10, 12, 12]
 ```
 
-2026-12-07 10 → 2026-12-29 12（+2）
+2026-12-07 10 → 2026-12-31 12（+2）
 
 
 ---

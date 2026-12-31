@@ -1,6 +1,6 @@
 # erhanmeydan/kilnframe
 
-⭐ 134 · HTML · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/erhanmeydan/kilnframe) · [官网](https://kilnframe.com) · 个人维护
+⭐ 135 · HTML · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/erhanmeydan/kilnframe) · [官网](https://kilnframe.com) · 个人维护
 
 **为 Premiere/Resolve 生成动态插图与配乐的插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "erhanmeydan/kilnframe 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 125 --> 135
-    line [126, 127, 129, 130, 131, 132, 134, 134]
+    title "erhanmeydan/kilnframe 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-07", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 126 --> 136
+    line [127, 129, 130, 131, 132, 134, 135]
 ```
 
-2026-12-01 126 → 2026-12-30 134（+8）
+2026-12-02 127 → 2026-12-31 135（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # AwesomeHou/dsh-plugin-marketplace
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 35 · JavaScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/AwesomeHou/dsh-plugin-marketplace) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：把 GitHub dsh-plugin 话题变成插件市场**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AwesomeHou/dsh-plugin-marketplace 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-31 35（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # fuzhengwei/wali-skydive
 
-⭐ 4 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/fuzhengwei/wali-skydive) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/fuzhengwei/wali-skydive) · 个人维护
 
 **macOS 桌面智能体：语音与一句话驱动电脑操作，本地优先**
 
@@ -39,6 +39,18 @@ Rust 单进程实现的 macOS 原生 AI 桌面智能体：悬浮岛常驻交互�
 
 > L14: WaLi-Skydive 是一个 macOS 原生的 AI 桌面智能体：悬浮岛常驻屏幕一角，用一句话或一段语音描述目标，它就会观察窗口、点击控件、读取网页、生成 Office 文档，并在每一步核验结果后才继续。带哪个模型的 API
 > L49: 2. 模型决定回答、追问澄清，或调用一个工具（打开应用、浏览器搜索、写 Excel、点击控件……）。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fuzhengwei/wali-skydive 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-30 4 → 2026-12-31 5（+1）
 
 
 ---

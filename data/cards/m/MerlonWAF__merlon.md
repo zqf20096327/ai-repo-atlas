@@ -40,6 +40,18 @@
 > L4: reverse proxy. A fast Rust rules layer checks every request. A machine-learning classifier judges
 > L96: 4. **Tier 2** (`merlon-judge`). A fine-tuned ModernBERT model with three heads answers three
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MerlonWAF/merlon 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c1cd0cc2fdd6` · [字段定义](../../DATASET.md)*

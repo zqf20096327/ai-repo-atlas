@@ -1,6 +1,6 @@
 # cosmoplat-opensource/cosmo-datamind
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/cosmoplat-opensource/cosmo-datamind) · [官网](https://cosmoplat-opensource.github.io/cosmo-datamind/) · 组织维护 · 中文 README
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/cosmoplat-opensource/cosmo-datamind) · [官网](https://cosmoplat-opensource.github.io/cosmo-datamind/) · 组织维护 · 中文 README
 
 **面向工业数据的本体建模与中文问数工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cosmoplat-opensource/cosmo-datamind 星数(近 5 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30"]
+    title "cosmoplat-opensource/cosmo-datamind 星数(近 6 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
     y-axis "stars" 12 --> 19
-    line [13, 15, 17, 18, 17]
+    line [13, 15, 17, 18, 17, 17]
 ```
 
-2026-12-24 13 → 2026-12-30 17（+4）
+2026-12-24 13 → 2026-12-31 17（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # rindow/rindow-neuralnetworks
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 86 · PHP · BSD-3-Clause · 推送 2026-09-03 · [GitHub](https://github.com/rindow/rindow-neuralnetworks) · [官网](https://rindow.github.io/neuralnetworks) · 组织维护
 
 **PHP 深度学习神经网络库，类 Keras 写法并支持 OpenCL GPU 加速**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rindow/rindow-neuralnetworks 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 85 --> 87
     line [86, 86]
 ```
 
-2026-11-30 86 → 2026-12-29 86（+0）
+2026-12-01 86 → 2026-12-31 86（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # TravisWheelerLab/DIPLOMAT
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · BSD-3-Clause · 推送 2026-10-06 · [GitHub](https://github.com/TravisWheelerLab/DIPLOMAT) · 组织维护
 
 **多动物行为视频的追踪与姿态校正工具**
 
@@ -11,7 +11,7 @@ DIPLOMAT 提供多动物追踪与姿态估计接口：输入视频和由 SLEAP �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ DIPLOMAT 提供多动物追踪与姿态估计接口：输入视频和由 SLEAP �
 ```mermaid
 xychart-beta
     title "TravisWheelerLab/DIPLOMAT 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # quarkiverse/quarkus-flow
 
-⭐ 127 · Java · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/quarkiverse/quarkus-flow) · [官网](https://docs.quarkiverse.io/quarkus-flow/dev) · 组织维护
+⭐ 127 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/quarkiverse/quarkus-flow) · [官网](https://docs.quarkiverse.io/quarkus-flow/dev) · 组织维护
 
 **给 Quarkus 开发者的 OpenWorkflow 工作流引擎，可编排 Agentic AI**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "quarkiverse/quarkus-flow 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-13", "2026-12-16", "2026-12-30"]
+    title "quarkiverse/quarkus-flow 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-16", "2026-12-31"]
     y-axis "stars" 125 --> 128
-    line [126, 127, 126, 127, 127]
+    line [127, 126, 127, 127]
 ```
 
-2026-12-01 126 → 2026-12-30 127（+1）
+2026-12-02 127 → 2026-12-31 127（+0）
 
 
 ---

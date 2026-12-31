@@ -1,6 +1,6 @@
 # takeshy/obsidian-gemini-helper
 
-⭐ 123 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/takeshy/obsidian-gemini-helper) · 个人维护
+⭐ 122 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/takeshy/obsidian-gemini-helper) · 个人维护
 
 **Obsidian 的 Gemini AI 插件：聊天、工作流自动化与 RAG**
 
@@ -47,12 +47,12 @@ Obsidian 插件，提供基于 Google Gemini API 的 AI 聊天、可视化节点
 ```mermaid
 xychart-beta
     title "takeshy/obsidian-gemini-helper 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-31"]
     y-axis "stars" 116 --> 124
-    line [117, 119, 120, 121, 122, 123, 123]
+    line [117, 119, 120, 121, 122, 123, 122]
 ```
 
-2026-12-01 117 → 2026-12-30 123（+6）
+2026-12-02 117 → 2026-12-31 122（+5）
 
 
 ---

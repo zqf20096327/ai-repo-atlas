@@ -1,6 +1,6 @@
 # langchain-ai/python-langraph-monorepo-example
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · Python · 推送 2026-07-15 · [GitHub](https://github.com/langchain-ai/python-langraph-monorepo-example) · 组织维护
 
 **LangGraph Platform 部署的 Python monorepo 示例工程**
 
@@ -44,12 +44,12 @@ langchain-ai 维护的示例仓库，演示如何以 Python monorepo 结构组�
 ```mermaid
 xychart-beta
     title "langchain-ai/python-langraph-monorepo-example 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # insidelearningmachines/Blog
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 30 · Jupyter Notebook · 推送 2026-12-19 · [GitHub](https://github.com/insidelearningmachines/Blog) · [官网](https://www.insidelearningmachines.com) · 个人维护
 
 **博客文章配套的 Python/Jupyter 代码示例集**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "insidelearningmachines/Blog 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 30（+1）
 
 
 ---

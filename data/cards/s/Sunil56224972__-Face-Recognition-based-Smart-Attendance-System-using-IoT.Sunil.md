@@ -1,6 +1,6 @@
 # Sunil56224972/-Face-Recognition-based-Smart-Attendance-System-using-IoT.Sunil
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · C · 推送 2026-05-09 · [GitHub](https://github.com/Sunil56224972/-Face-Recognition-based-Smart-Attendance-System-using-IoT.Sunil) · 个人维护
 
 **ESP32-CAM+OpenCV 实时人脸识别考勤系统**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Sunil56224972/-Face-Recognition-based-Smart-Attendance-System-using-IoT.Sunil 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

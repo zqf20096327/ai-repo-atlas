@@ -1,6 +1,6 @@
 # dilpreet92/coldtrail
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/dilpreet92/coldtrail) · [官网](https://trycanonical.ai) · 个人维护
 
 **面向独立创始人的本地优先冷邮件外联工具，从发现到起草发送**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dilpreet92/coldtrail 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

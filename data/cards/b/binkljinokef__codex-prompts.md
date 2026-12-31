@@ -41,6 +41,18 @@
 > L18: Codex提示词：A curated library of Codex CLI prompts, AGENTS.md recipes and config snippets。收集可直接粘贴的 Codex CLI 提示词、AGENT
 > L20: - Ready-to-paste Codex prompts by task
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "binkljinokef/codex-prompts 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 218 --> 220
+    line [219, 219]
+```
+
+2026-12-30 219 → 2026-12-31 219（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6260df8880f7` · [字段定义](../../DATASET.md)*

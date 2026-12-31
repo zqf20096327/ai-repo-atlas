@@ -1,6 +1,6 @@
 # timmzak/ReText
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · Python · 推送 2026-10-28 · [GitHub](https://github.com/timmzak/ReText) · [官网](https://arxiv.org/abs/2602.05785) · 组织维护
 
 **面向科研人员的跨域行人重识别训练方法与发布资源**
 
@@ -46,12 +46,12 @@ WACV 论文 ReText 的官方仓库：该方法在训练阶段用描述性自然�
 ```mermaid
 xychart-beta
     title "timmzak/ReText 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # msradam/kassi
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-06-16 · [GitHub](https://github.com/msradam/kassi) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/msradam/kassi) · 个人维护
 
 **AI agent：对代码改动做 k6 压测并在 Splunk 中定位回归与修复**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "msradam/kassi 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-01 17 → 2026-12-30 17（+0）
+2026-12-02 17 → 2026-12-31 17（+0）
 
 
 ---

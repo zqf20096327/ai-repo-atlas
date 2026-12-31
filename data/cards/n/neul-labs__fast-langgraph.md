@@ -1,6 +1,6 @@
 # neul-labs/fast-langgraph
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 31 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/neul-labs/fast-langgraph) · [官网](https://fast-langgraph.neullabs.com) · 组织维护
 
 **给 LangGraph 用户的 Rust 加速组件库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "neul-labs/fast-langgraph 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-18", "2026-12-26", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-18", "2026-12-26", "2026-12-27", "2026-12-31"]
     y-axis "stars" 27 --> 32
     line [28, 29, 30, 29, 30, 31, 31]
 ```
 
-2026-11-30 28 → 2026-12-29 31（+3）
+2026-12-01 28 → 2026-12-31 31（+3）
 
 
 ---

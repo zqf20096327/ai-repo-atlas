@@ -1,6 +1,6 @@
 # huggingface/chat-template-playground
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · TypeScript · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/chat-template-playground) · [官网](https://huggingface.co/spaces/huggingfacejs/chat-template-playground) · 组织维护
 
 **试验聊天 UI 与聊天模板的 SvelteKit 在线 Playgroun**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/chat-template-playground 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

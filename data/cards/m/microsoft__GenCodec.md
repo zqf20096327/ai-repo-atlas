@@ -1,6 +1,6 @@
 # microsoft/GenCodec
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 67 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/GenCodec) · 组织维护
 
 **微软亚洲研究院生成式图像视频压缩研究项目集合**
 
@@ -11,7 +11,7 @@ Microsoft Research Asia 的研究计划仓库，托管生成式与实用神经�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Microsoft Research Asia 的研究计划仓库，托管生成式与实用神经�
 ```mermaid
 xychart-beta
     title "microsoft/GenCodec 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 63 --> 67
-    line [64, 65, 66, 66]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 63 --> 68
+    line [64, 65, 66, 67]
 ```
 
-2026-11-30 64 → 2026-12-29 66（+2）
+2026-12-01 64 → 2026-12-31 67（+3）
 
 
 ---

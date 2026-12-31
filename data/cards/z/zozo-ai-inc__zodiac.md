@@ -1,6 +1,6 @@
 # zozo-ai-inc/zodiac
 
-⭐ 137 · TypeScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/zozo-ai-inc/zodiac) · [官网](https://chat.zozo.sh) · 组织维护
+⭐ 136 · TypeScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/zozo-ai-inc/zodiac) · [官网](https://chat.zozo.sh) · 组织维护
 
 **面向创作者的 AI 角色扮演聊天前端**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "zozo-ai-inc/zodiac 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-15", "2026-12-30"]
-    y-axis "stars" 133 --> 138
-    line [134, 135, 136, 137, 137]
+    title "zozo-ai-inc/zodiac 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-15", "2026-12-31"]
+    y-axis "stars" 134 --> 138
+    line [135, 136, 137, 136]
 ```
 
-2026-12-01 134 → 2026-12-30 137（+3）
+2026-12-02 135 → 2026-12-31 136（+1）
 
 
 ---

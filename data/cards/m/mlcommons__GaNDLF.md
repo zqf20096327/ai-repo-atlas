@@ -1,6 +1,6 @@
 # mlcommons/GaNDLF
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 191 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/mlcommons/GaNDLF) · [官网](https://gandlf.org) · 组织维护
 
 **医学影像分割/回归/分类的深度学习应用框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mlcommons/GaNDLF 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-31"]
     y-axis "stars" 190 --> 192
     line [191, 191]
 ```
 
-2026-12-16 191 → 2026-12-29 191（+0）
+2026-12-16 191 → 2026-12-31 191（+0）
 
 
 ---

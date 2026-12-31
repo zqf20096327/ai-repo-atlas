@@ -1,6 +1,6 @@
 # jutsuhq/swapjutsu-seedance-character-swap
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 19 · Swift · MIT · 推送 2026-11-23 · [GitHub](https://github.com/jutsuhq/swapjutsu-seedance-character-swap) · [官网](https://jutsustudio.com/swapjutsu/) · 组织维护
 
 **Mac 上的开源视频角色替换应用：本地分析+云端渲染，无水印**
 
@@ -11,7 +11,7 @@ Swift 编写的 macOS 原生应用，输入 4–30 秒视频片段与每人一�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Swift 编写的 macOS 原生应用，输入 4–30 秒视频片段与每人一�
 ```mermaid
 xychart-beta
     title "jutsuhq/swapjutsu-seedance-character-swap 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 10 --> 18
-    line [11, 12, 13, 14, 15, 16, 17, 17]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 10 --> 20
+    line [11, 12, 13, 14, 15, 16, 17, 19]
 ```
 
-2026-11-30 11 → 2026-12-29 17（+6）
+2026-12-01 11 → 2026-12-31 19（+8）
 
 
 ---

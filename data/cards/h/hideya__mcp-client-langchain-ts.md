@@ -1,6 +1,6 @@
 # hideya/mcp-client-langchain-ts
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-08-23 · [GitHub](https://github.com/hideya/mcp-client-langchain-ts) · 个人维护
 
 **命令行 MCP 客户端：用 LangChain ReAct 测试探索 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hideya/mcp-client-langchain-ts 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

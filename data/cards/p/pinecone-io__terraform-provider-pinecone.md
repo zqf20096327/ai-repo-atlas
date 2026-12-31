@@ -1,6 +1,6 @@
 # pinecone-io/terraform-provider-pinecone
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 32 · Go · MPL-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/pinecone-io/terraform-provider-pinecone) · 组织维护
 
 **用 Terraform 管理 Pinecone 向量数据库资源的官方 Provider**
 
@@ -11,7 +11,7 @@ Pinecone 官方发布的 Terraform Provider，使 Terraform 能够以基础设�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MPL-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Pinecone 官方发布的 Terraform Provider，使 Terraform 能够以基础设�
 ```mermaid
 xychart-beta
     title "pinecone-io/terraform-provider-pinecone 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-30 32 → 2026-12-29 32（+0）
+2026-12-01 32 → 2026-12-31 32（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Silentzx2/ForMesh3D
 
-⭐ 17 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Silentzx2/ForMesh3D) · [官网](https://silentzx2.github.io/ForMesh3D/) · 个人维护
+⭐ 17 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Silentzx2/ForMesh3D) · [官网](https://silentzx2.github.io/ForMesh3D/) · 个人维护
 
 **自托管 AI 3D 资产工作台：生成、处理、绑定并导出 3D 模型**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Silentzx2/ForMesh3D 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-30"]
+    title "Silentzx2/ForMesh3D 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-30", "2026-12-31"]
     y-axis "stars" 10 --> 18
-    line [11, 12, 14, 15, 16, 17]
+    line [11, 12, 14, 15, 16, 17, 17]
 ```
 
-2026-12-01 11 → 2026-12-30 17（+6）
+2026-12-02 11 → 2026-12-31 17（+6）
 
 
 ---

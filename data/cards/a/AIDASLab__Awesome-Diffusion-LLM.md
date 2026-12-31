@@ -1,6 +1,6 @@
 # AIDASLab/Awesome-Diffusion-LLM
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 113 · JavaScript · 推送 2026-12-22 · [GitHub](https://github.com/AIDASLab/Awesome-Diffusion-LLM) · 组织维护
 
 **扩散大语言模型（dLLM）研究论文分类清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AIDASLab/Awesome-Diffusion-LLM 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-28", "2026-12-31"]
     y-axis "stars" 111 --> 114
     line [113, 112, 113, 113]
 ```
 
-2026-11-30 113 → 2026-12-29 113（+0）
+2026-12-01 113 → 2026-12-31 113（+0）
 
 
 ---

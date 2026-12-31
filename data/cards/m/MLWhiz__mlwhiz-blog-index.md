@@ -1,6 +1,6 @@
 # MLWhiz/mlwhiz-blog-index
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 253 · Jupyter Notebook · 推送 2026-10-14 · [GitHub](https://github.com/MLWhiz/mlwhiz-blog-index) · [官网](https://medium.com/@rahul_agarwal) · 个人维护
 
 **MLWhiz 博客文章配套代码索引仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MLWhiz/mlwhiz-blog-index 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 252 --> 254
     line [253, 253]
 ```
 
-2026-11-30 253 → 2026-12-29 253（+0）
+2026-12-01 253 → 2026-12-31 253（+0）
 
 
 ---

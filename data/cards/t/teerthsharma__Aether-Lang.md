@@ -1,6 +1,6 @@
 # teerthsharma/Aether-Lang
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Rust · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/teerthsharma/Aether-Lang) · [官网](https://teerthsharma.github.io/Aether-Lang/) · 个人维护
 
 **以拓扑为决策机制的编程语言：持久同调内置、带证明输出**
 
@@ -11,7 +11,7 @@ Rust 实现的领域编程语言 Aether，将持久同调（Betti 数）作为�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Rust 实现的领域编程语言 Aether，将持久同调（Betti 数）作为�
 ```mermaid
 xychart-beta
     title "teerthsharma/Aether-Lang 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

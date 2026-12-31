@@ -1,6 +1,6 @@
 # JRufer/VoxCtrl
 
-⭐ 32 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/JRufer/VoxCtrl) · [官网](https://jrufer.com/voxctrl/) · 个人维护
+⭐ 32 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/JRufer/VoxCtrl) · [官网](https://jrufer.com/voxctrl/) · 个人维护
 
 **Linux/Windows 本地语音输入网关：语音转文字并路由到任意应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "JRufer/VoxCtrl 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-22", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-22", "2026-12-31"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-12-01 31 → 2026-12-30 32（+1）
+2026-12-02 31 → 2026-12-31 32（+1）
 
 
 ---

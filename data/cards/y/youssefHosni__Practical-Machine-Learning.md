@@ -1,6 +1,6 @@
 # youssefHosni/Practical-Machine-Learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 945 · Jupyter Notebook · 推送 2026-12-25 · [GitHub](https://github.com/youssefHosni/Practical-Machine-Learning) · [官网](https://todatabeyond.com) · 个人维护
 
 **覆盖机器学习全生命周期的教程与文章集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "youssefHosni/Practical-Machine-Learning 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-31"]
     y-axis "stars" 944 --> 946
     line [945, 945]
 ```
 
-2026-12-26 945 → 2026-12-29 945（+0）
+2026-12-26 945 → 2026-12-31 945（+0）
 
 
 ---

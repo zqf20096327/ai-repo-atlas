@@ -1,6 +1,6 @@
 # TechNickAI/openclaw-config
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 75 · Python · 推送 2026-08-04 · [GitHub](https://github.com/TechNickAI/openclaw-config) · 个人维护
 
 **把 Claude Code 变成有记忆、技能和自主工作流的个人 AI 配置层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TechNickAI/openclaw-config 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 74 --> 77
     line [76, 75, 75]
 ```
 
-2026-11-30 76 → 2026-12-29 75（-1）
+2026-12-01 76 → 2026-12-31 75（-1）
 
 
 ---

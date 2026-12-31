@@ -1,6 +1,6 @@
 # google-deepmind/recurrentgemma
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 688 · Python · Apache-2.0 · 推送 2026-02-06 · [GitHub](https://github.com/google-deepmind/recurrentgemma) · 组织维护
 
 **Google DeepMind 开放权重的语言模型，基于 Griffin 架构**
 
@@ -11,7 +11,7 @@ Google DeepMind 发布的开放权重语言模型系列 RecurrentGemma，基于 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Google DeepMind 发布的开放权重语言模型系列 RecurrentGemma，基于 
 ```mermaid
 xychart-beta
     title "google-deepmind/recurrentgemma 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-21", "2026-12-31"]
     y-axis "stars" 685 --> 689
     line [686, 687, 688, 688]
 ```
 
-2026-11-30 686 → 2026-12-29 688（+2）
+2026-12-01 686 → 2026-12-31 688（+2）
 
 
 ---

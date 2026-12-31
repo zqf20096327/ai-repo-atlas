@@ -1,6 +1,6 @@
 # huggingface/smol-swarm
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 60 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/huggingface/smol-swarm) · [官网](https://huggingface.co/HuggingFaceSwarms) · 组织维护
 
 **在 Hugging Face 上训练与评估多智能体 swarm 的配方**
 
@@ -11,7 +11,7 @@ SmolSwarm 提供一套三阶段流程：用 Legion 在 HF Sandboxes 中以基座
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ SmolSwarm 提供一套三阶段流程：用 Legion 在 HF Sandboxes 中以基座
 ```mermaid
 xychart-beta
     title "huggingface/smol-swarm 星数(近 10 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 11 --> 61
-    line [15, 31, 36, 47, 51, 52, 55, 56, 57, 57]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 11 --> 64
+    line [15, 31, 36, 47, 51, 52, 55, 56, 57, 60]
 ```
 
-2026-12-19 15 → 2026-12-29 57（+42）
+2026-12-19 15 → 2026-12-31 60（+45）
 
 
 ---

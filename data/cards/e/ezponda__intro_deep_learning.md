@@ -1,6 +1,6 @@
 # ezponda/intro_deep_learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 71 · Jupyter Notebook · 推送 2026-07-05 · [GitHub](https://github.com/ezponda/intro_deep_learning) · 个人维护
 
 **深度学习实战课程仓库：四模块 Jupyter 教学笔记本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ezponda/intro_deep_learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-11-30 71 → 2026-12-29 71（+0）
+2026-12-01 71 → 2026-12-31 71（+0）
 
 
 ---

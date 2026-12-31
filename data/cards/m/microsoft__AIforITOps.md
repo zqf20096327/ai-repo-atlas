@@ -1,6 +1,6 @@
 # microsoft/AIforITOps
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 157 · C# · MIT · 推送 2026-08-19 · [GitHub](https://github.com/microsoft/AIforITOps) · 组织维护
 
 **面向 IT/Ops 团队的 Azure AI 应用管理实战工作坊材料**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/AIforITOps 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
     y-axis "stars" 156 --> 159
     line [158, 157, 157]
 ```
 
-2026-11-30 158 → 2026-12-29 157（-1）
+2026-12-01 158 → 2026-12-31 157（-1）
 
 
 ---

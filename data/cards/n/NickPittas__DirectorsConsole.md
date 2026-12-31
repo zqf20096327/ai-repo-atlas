@@ -1,6 +1,6 @@
 # NickPittas/DirectorsConsole
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 380 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/NickPittas/DirectorsConsole) · 个人维护
 
 **面向影像创作者的 ComfyUI 提示词设计与并行生成工作台**
 
@@ -11,7 +11,7 @@ Web 应用，将电影感提示词工程（CPE）、Storyboard 无限画布与 G
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Web 应用，将电影感提示词工程（CPE）、Storyboard 无限画布与 G
 ```mermaid
 xychart-beta
     title "NickPittas/DirectorsConsole 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 373 --> 380
-    line [374, 375, 376, 377, 378, 379, 379]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 373 --> 381
+    line [374, 375, 376, 377, 378, 379, 380]
 ```
 
-2026-11-30 374 → 2026-12-29 379（+5）
+2026-12-01 374 → 2026-12-31 380（+6）
 
 
 ---

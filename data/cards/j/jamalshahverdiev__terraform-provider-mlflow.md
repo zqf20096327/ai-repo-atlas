@@ -41,6 +41,18 @@
 > L5: definitions, endpoints and budget policies of the AI Gateway, and workspaces,
 > L44: |Endpoints of the AI Gateway|`mlflow_gateway_endpoint`|`mlflow_gateway_endpoint`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jamalshahverdiev/terraform-provider-mlflow 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9ee12ce3a21b` · [字段定义](../../DATASET.md)*

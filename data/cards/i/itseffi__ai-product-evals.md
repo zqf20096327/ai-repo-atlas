@@ -1,6 +1,6 @@
 # itseffi/ai-product-evals
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 60 · JavaScript · 推送 2026-05-24 · [GitHub](https://github.com/itseffi/ai-product-evals) · 个人维护
 
 **面向 AI 产品的端到端 LLM 评测框架，Provider 无关、Agent 友好**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "itseffi/ai-product-evals 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-20", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-20", "2026-12-25", "2026-12-31"]
     y-axis "stars" 59 --> 64
     line [63, 62, 61, 60, 60]
 ```
 
-2026-12-05 63 → 2026-12-29 60（-3）
+2026-12-05 63 → 2026-12-31 60（-3）
 
 
 ---

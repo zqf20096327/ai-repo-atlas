@@ -1,6 +1,6 @@
 # aware-aeco/aware
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/aware-aeco/aware) · 组织维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/aware-aeco/aware) · 组织维护
 
 **AECO 领域的开源 agentic 框架：把软件变成纯文本 agent**
 
@@ -40,6 +40,18 @@ AWARE 提供一个框架，将任意软件转化为 agent——由技能（skill
 > L9: AWARE is the open framework that turns any software into an **agent** — skills + commands your existing AI can compo
 > L27: ├── 10-core/                # agent-spec · app-spec · cli-spec · cli-roadmap · runtime contracts
 > L46: The `aware` CLI is live at **v 0.194.0 ** (Rust), published to npm as **`@aware-aeco/cli`**, with curl + PowerShell
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aware-aeco/aware 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
 
 
 ---

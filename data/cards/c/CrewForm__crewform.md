@@ -1,6 +1,6 @@
 # CrewForm/crewform
 
-⭐ 50 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/CrewForm/crewform) · [官网](https://crewform.vercel.app) · 组织维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/CrewForm/crewform) · [官网](https://crewform.vercel.app) · 组织维护
 
 **开发者用的自托管多 Agent 编排运行时，支持 MCP/A2A/AG-UI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CrewForm/crewform 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-12-01 50 → 2026-12-30 50（+0）
+2026-12-02 50 → 2026-12-31 50（+0）
 
 
 ---

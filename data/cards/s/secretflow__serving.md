@@ -1,6 +1,6 @@
 # secretflow/serving
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/secretflow/serving) · [官网](https://www.secretflow.org.cn/en/docs/serving) · 组织维护
 
 **面向隐私计算机器学习模型的隐私保护推理服务系统**
 
@@ -11,7 +11,7 @@ SecretFlow 生态的模型服务系统，用于部署和提供隐私保护机器
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ SecretFlow 生态的模型服务系统，用于部署和提供隐私保护机器
 ```mermaid
 xychart-beta
     title "secretflow/serving 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-30 17 → 2026-12-29 18（+1）
+2026-12-01 17 → 2026-12-31 18（+1）
 
 
 ---

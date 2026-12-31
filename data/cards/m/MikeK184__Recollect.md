@@ -1,6 +1,6 @@
 # MikeK184/Recollect
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/MikeK184/Recollect) · [官网](https://recollecthub.com) · 个人维护
 
 **自托管的编码 agent 记忆与 MCP 协调系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MikeK184/Recollect 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 21（+1）
 
 
 ---

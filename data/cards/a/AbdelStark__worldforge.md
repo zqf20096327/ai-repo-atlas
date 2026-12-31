@@ -1,6 +1,6 @@
 # AbdelStark/worldforge
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 111 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/AbdelStark/worldforge) · [官网](https://abdelstark.github.io/worldforge/) · 个人维护 · 中文 README
 
 **面向机器人学的世界模型规划工作流编排与评测框架**
 
@@ -11,7 +11,7 @@ Python 编写的物理 AI 世界模型规划集成层：以行动条件预测世
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Python 编写的物理 AI 世界模型规划集成层：以行动条件预测世
 ```mermaid
 xychart-beta
     title "AbdelStark/worldforge 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 109 --> 112
     line [110, 111, 111]
 ```
 
-2026-11-30 110 → 2026-12-29 111（+1）
+2026-12-01 110 → 2026-12-31 111（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # anakhas771/AI-Incident-Response-Platform
 
-⭐ 69 · TypeScript · NOASSERTION · 推送 2026-08-25 · [GitHub](https://github.com/anakhas771/AI-Incident-Response-Platform) · 个人维护
+⭐ 68 · TypeScript · NOASSERTION · 推送 2026-08-25 · [GitHub](https://github.com/anakhas771/AI-Incident-Response-Platform) · 个人维护
 
 **面向工程团队的 AI 事件响应平台：RAG 分析生产事故**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "anakhas771/AI-Incident-Response-Platform 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-30"]
-    y-axis "stars" 63 --> 71
-    line [64, 65, 66, 67, 69, 70, 69, 69]
+    title "anakhas771/AI-Incident-Response-Platform 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 64 --> 71
+    line [65, 66, 67, 69, 70, 69, 68]
 ```
 
-2026-12-01 64 → 2026-12-30 69（+5）
+2026-12-02 65 → 2026-12-31 68（+3）
 
 
 ---

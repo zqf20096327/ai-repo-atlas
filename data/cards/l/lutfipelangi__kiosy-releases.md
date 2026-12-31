@@ -1,6 +1,6 @@
 # lutfipelangi/kiosy-releases
 
-⭐ 3 · 推送 2026-12-29 · [GitHub](https://github.com/lutfipelangi/kiosy-releases) · [官网](https://kiosy.my.id) · 个人维护 · 中文 README
+⭐ 3 · 推送 2026-12-30 · [GitHub](https://github.com/lutfipelangi/kiosy-releases) · [官网](https://kiosy.my.id) · 个人维护 · 中文 README
 
 **把多个 AI 助手/编码 Agent 协调进一个桌面工作区**
 
@@ -40,6 +40,18 @@ Kiosy 是一款多 Agent AI 桌面应用：用户可将已使用的 AI 助手与
 > L41: Kiosy is a multi-agent AI desktop application designed to bring multiple AI assistants and specialist agents into o
 > L50:  Connect the AI assistants and coding agents you already use, including Claude Code, Codex, Gemini, Cursor, GitHub 
 > L61:  05 · Local First
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lutfipelangi/kiosy-releases 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

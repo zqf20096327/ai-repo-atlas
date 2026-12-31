@@ -1,6 +1,6 @@
 # dondetir/CodeGrok_mcp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-03-15 · [GitHub](https://github.com/dondetir/CodeGrok_mcp) · 个人维护
 
 **让 AI 助手语义检索代码库的 MCP 服务器**
 
@@ -11,7 +11,7 @@ CodeGrok MCP 是一个 Model Context Protocol 服务器，供 Claude、Cursor、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ CodeGrok MCP 是一个 Model Context Protocol 服务器，供 Claude、Cursor、
 ```mermaid
 xychart-beta
     title "dondetir/CodeGrok_mcp 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 13 --> 16
     line [15, 14, 14]
 ```
 
-2026-11-30 15 → 2026-12-29 14（-1）
+2026-12-01 15 → 2026-12-31 14（-1）
 
 
 ---

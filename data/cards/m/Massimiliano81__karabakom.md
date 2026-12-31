@@ -1,6 +1,6 @@
 # Massimiliano81/karabakom
 
-⭐ 4 · Java · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Massimiliano81/karabakom) · 个人维护
+⭐ 4 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Massimiliano81/karabakom) · [官网](https://massimiliano81.github.io/karabakom/) · 个人维护
 
 **面向 AI 代理的企业语义注册中心：发现业务能力与契约**
 
@@ -40,6 +40,18 @@
 > L9: Karabakom is an open-source registry that helps AI agents and applications find
 > L111: All three consumer SDKs support REST and MCP searches. The optional Python agent example
 > L166: and requires no language model.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Massimiliano81/karabakom 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
 
 
 ---

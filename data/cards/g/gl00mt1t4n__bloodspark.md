@@ -1,6 +1,6 @@
 # gl00mt1t4n/bloodspark
 
-⭐ 30 · Quint · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gl00mt1t4n/bloodspark) · 个人维护
+⭐ 51 · Quint · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gl00mt1t4n/bloodspark) · 个人维护
 
 **Blood 语言的张量、自动微分与神经网络库**
 
@@ -40,6 +40,18 @@
 > L7: A tensor, autograd, and neural network library written in Blood, with no Python, C, or external BLAS dependencies.
 > L11: - **Reverse-mode autograd & SIMD.** Pre-allocated Wengert tape and gradient store backed by `std.simd` AVX2 kernels
 > L78: `v0.1.0` covers single-threaded CPU (`f32` / `f64`) dense tensor operations and MLPs. It does not yet include `Conv
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gl00mt1t4n/bloodspark 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 28 --> 53
+    line [30, 51]
+```
+
+2026-12-30 30 → 2026-12-31 51（+21）
 
 
 ---

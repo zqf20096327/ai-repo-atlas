@@ -1,6 +1,6 @@
 # sc117-labs/plinth
 
-⭐ 263 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/sc117-labs/plinth) · [官网](https://plinth.sc117.org/) · 组织维护 · 中文 README
+⭐ 271 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/sc117-labs/plinth) · [官网](https://plinth.sc117.org/) · 组织维护 · 中文 README
 
 **给 Windows/Linux 用户在本机一键运行本地 LLM 的推理服务**
 
@@ -45,13 +45,13 @@ Plinth 是一个本地 LLM 运行应用：用户从 Hugging Face 选模型，应
 
 ```mermaid
 xychart-beta
-    title "sc117-labs/plinth 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 237 --> 265
-    line [239, 242, 263]
+    title "sc117-labs/plinth 星数(近 4 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 236 --> 274
+    line [239, 242, 263, 271]
 ```
 
-2026-12-27 239 → 2026-12-30 263（+24）
+2026-12-27 239 → 2026-12-31 271（+32）
 
 
 ---

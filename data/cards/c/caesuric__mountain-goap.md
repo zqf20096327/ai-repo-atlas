@@ -40,6 +40,18 @@
 > L5: Generic C# GOAP (Goal Oriented Action Planning) library for creating AI agents to be used in games. GOAP is a type o
 > L7: Mountain GOAP favors composition over inheritance, allowing you to create agents from a series of callbacks. In addi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "caesuric/mountain-goap 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 128 --> 130
+    line [129, 129]
+```
+
+2026-12-30 129 → 2026-12-31 129（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2425667c8181` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # k8ssandra/k8ssandra-operator
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 248 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/k8ssandra/k8ssandra-operator) · [官网](https://k8ssandra.io/) · 组织维护
 
 **在 Kubernetes 上部署管理多集群 Apache Cassandra/DSE 的 Operator**
 
@@ -11,7 +11,7 @@ K8ssandra Operator 是管理 Apache Cassandra 与 DataStax Enterprise（DSE）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ K8ssandra Operator 是管理 Apache Cassandra 与 DataStax Enterprise（DSE）�
 ```mermaid
 xychart-beta
     title "k8ssandra/k8ssandra-operator 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-23", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-23", "2026-12-27", "2026-12-31"]
     y-axis "stars" 243 --> 249
     line [244, 245, 246, 247, 248, 248]
 ```
 
-2026-11-30 244 → 2026-12-29 248（+4）
+2026-12-01 244 → 2026-12-31 248（+4）
 
 
 ---

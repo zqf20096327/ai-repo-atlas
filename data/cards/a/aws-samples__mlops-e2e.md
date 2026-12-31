@@ -1,6 +1,6 @@
 # aws-samples/mlops-e2e
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 166 · TypeScript · MIT-0 · 推送 2026-04-15 · [GitHub](https://github.com/aws-samples/mlops-e2e) · 组织维护
 
 **AWS 上的端到端 MLOps 示例：SageMaker+CodePipeline+CDK 实现 ML CI/CD**
 
@@ -11,7 +11,7 @@ aws-samples 维护的示例工程，演示如何用 Amazon SageMaker Pipeline、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT-0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ aws-samples 维护的示例工程，演示如何用 Amazon SageMaker Pipeline、
 ```mermaid
 xychart-beta
     title "aws-samples/mlops-e2e 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 164 --> 167
     line [165, 166, 166]
 ```
 
-2026-11-30 165 → 2026-12-29 166（+1）
+2026-12-01 165 → 2026-12-31 166（+1）
 
 
 ---

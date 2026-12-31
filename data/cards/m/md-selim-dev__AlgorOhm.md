@@ -1,6 +1,6 @@
 # md-selim-dev/AlgorOhm
 
-⭐ 4 · HTML · 推送 2026-11-14 · [GitHub](https://github.com/md-selim-dev/AlgorOhm) · [官网](https://algorohm.pages.dev/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AlgorOhm Robotics 的机器人与具身 AI 项目主页仓库**
 

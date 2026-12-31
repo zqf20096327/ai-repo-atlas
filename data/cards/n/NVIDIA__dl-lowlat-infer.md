@@ -1,6 +1,6 @@
 # NVIDIA/dl-lowlat-infer
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · Cuda · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA/dl-lowlat-infer) · 组织维护
 
 **NVIDIA 提供的滑动窗口 LSTM 低延迟推理基准与推理运行工具**
 
@@ -11,7 +11,7 @@ NVIDIA 维护的开源项目，实现基于 CUDA 的滑动窗口 LSTM 低延迟�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NVIDIA 维护的开源项目，实现基于 CUDA 的滑动窗口 LSTM 低延迟�
 ```mermaid
 xychart-beta
     title "NVIDIA/dl-lowlat-infer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

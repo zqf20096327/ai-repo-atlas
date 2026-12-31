@@ -1,6 +1,6 @@
 # SquirrelSong5/travel-planner-skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-08-24 · [GitHub](https://github.com/SquirrelSong5/travel-planner-skill) · [官网](https://squirrelsong5.github.io/travel-plans/chengdu-2026-09-18.html) · 个人维护 · 中文 README
 
 **面向中国大陆行程的 AI Agent 旅行规划 Skill**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SquirrelSong5/travel-planner-skill 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ctxinf/mitmproxy-llm-better-view
 
-⭐ 14 · TypeScript · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/ctxinf/mitmproxy-llm-better-view) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/ctxinf/mitmproxy-llm-better-view) · 个人维护 · 中文 README
 
 **在 mitmweb 中可视化 LLM API 请求/响应的油猴脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ctxinf/mitmproxy-llm-better-view 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-01 14 → 2026-12-30 14（+0）
+2026-12-02 14 → 2026-12-31 14（+0）
 
 
 ---

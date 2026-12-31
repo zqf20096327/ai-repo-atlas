@@ -1,6 +1,6 @@
 # rgoerwit/ai-investment-agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 72 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/rgoerwit/ai-investment-agent) · [官网](https://medium.com/p/172783ed6961) · 个人维护
 
 **面向美股以外小中盘价值股的多 agent 股票研究系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rgoerwit/ai-investment-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 71 --> 73
     line [72, 72]
 ```
 
-2026-11-30 72 → 2026-12-29 72（+0）
+2026-12-01 72 → 2026-12-31 72（+0）
 
 
 ---

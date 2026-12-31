@@ -44,13 +44,13 @@ Chrome 扩展，在浏览器侧边栏中聚合打开 Gemini、ChatGPT、Claude�
 
 ```mermaid
 xychart-beta
-    title "creosB/AI-Side-Panel-Extension 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 79 --> 82
-    line [81, 80, 80]
+    title "creosB/AI-Side-Panel-Extension 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 79 --> 81
+    line [80, 80]
 ```
 
-2026-12-01 81 → 2026-12-30 80（-1）
+2026-12-02 80 → 2026-12-31 80（+0）
 
 
 ---

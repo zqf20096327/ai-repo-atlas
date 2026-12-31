@@ -1,6 +1,6 @@
 # Nikelroid/multimodal-sentiment-classification
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Jupyter Notebook · 推送 2026-08-17 · [GitHub](https://github.com/Nikelroid/multimodal-sentiment-classification) · [官网](https://kelidari.com/multimodal-sentiment-classification/#playground) · 个人维护
 
 **多模态情感分类：融合文本/图像/语音的端到端训练与服务仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Nikelroid/multimodal-sentiment-classification 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

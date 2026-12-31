@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "hoangquan-ai/ML-Foundations 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-25", "2026-12-30"]
+    title "hoangquan-ai/ML-Foundations 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-25", "2026-12-30", "2026-12-31"]
     y-axis "stars" 5 --> 9
-    line [6, 7, 8]
+    line [6, 7, 8, 8]
 ```
 
-2026-12-21 6 → 2026-12-30 8（+2）
+2026-12-21 6 → 2026-12-31 8（+2）
 
 
 ---

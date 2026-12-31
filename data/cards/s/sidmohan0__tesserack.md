@@ -1,6 +1,6 @@
 # sidmohan0/tesserack
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 41 · JavaScript · 推送 2026-01-30 · [GitHub](https://github.com/sidmohan0/tesserack) · [官网](https://tesserack.ai) · 个人维护
 
 **用 LLM 从游戏攻略编译 RL 奖励函数，训练游戏智能体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sidmohan0/tesserack 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 39 --> 42
+    line [40, 41]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 41（+1）
 
 
 ---

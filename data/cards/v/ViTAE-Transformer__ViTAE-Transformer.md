@@ -1,6 +1,6 @@
 # ViTAE-Transformer/ViTAE-Transformer
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 281 · Python · 推送 2026-04-15 · [GitHub](https://github.com/ViTAE-Transformer/ViTAE-Transformer) · 组织维护
 
 **ViTAE/ViTAEv2 视觉 Transformer 论文官方代码库**
 
@@ -45,12 +45,12 @@ NeurIPS'21 与 IJCV'22 论文的官方仓库，提供 ViTAE 与 ViTAEv2 的代�
 ```mermaid
 xychart-beta
     title "ViTAE-Transformer/ViTAE-Transformer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 280 --> 282
     line [281, 281]
 ```
 
-2026-11-30 281 → 2026-12-29 281（+0）
+2026-12-01 281 → 2026-12-31 281（+0）
 
 
 ---

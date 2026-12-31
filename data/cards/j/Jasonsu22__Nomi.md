@@ -45,13 +45,13 @@ macOS 原生应用（SwiftUI 界面 + Rust 引擎），将课堂语音实时转�
 
 ```mermaid
 xychart-beta
-    title "Jasonsu22/Nomi 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    title "Jasonsu22/Nomi 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-12-01 9 → 2026-12-30 10（+1）
+2026-12-02 10 → 2026-12-31 10（+0）
 
 
 ---

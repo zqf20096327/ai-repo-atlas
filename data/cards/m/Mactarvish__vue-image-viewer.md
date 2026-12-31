@@ -1,6 +1,6 @@
 # Mactarvish/vue-image-viewer
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 42 · Vue · 推送 2026-12-25 · [GitHub](https://github.com/Mactarvish/vue-image-viewer) · 个人维护 · 中文 README
 
 **给深度学习从业者用的 web 看图工具，可本地或远程部署**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mactarvish/vue-image-viewer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 42（+0）
 
 
 ---

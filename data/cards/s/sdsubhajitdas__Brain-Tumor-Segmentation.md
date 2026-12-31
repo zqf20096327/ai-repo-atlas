@@ -1,6 +1,6 @@
 # sdsubhajitdas/Brain-Tumor-Segmentation
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 298 · Jupyter Notebook · MIT · 推送 2026-10-25 · [GitHub](https://github.com/sdsubhajitdas/Brain-Tumor-Segmentation) · [官网](https://bts.subhajitdas.me/) · 个人维护
 
 **用 U-Net 对脑肿瘤 MRI 图像生成分割掩码的 PyTorch 项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sdsubhajitdas/Brain-Tumor-Segmentation 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 297 --> 299
     line [298, 298]
 ```
 
-2026-11-30 298 → 2026-12-29 298（+0）
+2026-12-01 298 → 2026-12-31 298（+0）
 
 
 ---

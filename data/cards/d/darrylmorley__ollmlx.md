@@ -1,6 +1,6 @@
 # darrylmorley/ollmlx
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Swift · 推送 2026-05-20 · [GitHub](https://github.com/darrylmorley/ollmlx) · 个人维护
 
 **Apple Silicon 上通过 mlx-lm 运行本地 LLM 的菜单栏应用与 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "darrylmorley/ollmlx 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

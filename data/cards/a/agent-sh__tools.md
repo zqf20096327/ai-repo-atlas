@@ -1,6 +1,6 @@
 # agent-sh/tools
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/agent-sh/tools) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/agent-sh/tools) · 个人维护
 
 **为 LLM agent 设计的文件/搜索/网络工具集（npm+Rust 双发布）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agent-sh/tools 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-01 11 → 2026-12-30 11（+0）
+2026-12-02 11 → 2026-12-31 11（+0）
 
 
 ---

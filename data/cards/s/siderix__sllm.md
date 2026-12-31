@@ -1,6 +1,6 @@
 # siderix/sllm
 
-⭐ 5 · Verilog · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/siderix/sllm) · [官网](https://siderix.github.io/sllm/) · 组织维护
+⭐ 6 · Verilog · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/siderix/sllm) · [官网](https://siderix.github.io/sllm/) · 组织维护
 
 **面向 RFSoC 4x2 开发板的 FPGA LLM 推理加速器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "siderix/sllm 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    title "siderix/sllm 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-26", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-21 3 → 2026-12-30 5（+2）
+2026-12-21 3 → 2026-12-31 6（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # AmirhosseinHonardoust/Image-Captioning-CNN-LSTM
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-07-01 · [GitHub](https://github.com/AmirhosseinHonardoust/Image-Captioning-CNN-LSTM) · 个人维护
 
 **教育级 CNN-LSTM 图像描述生成基线项目（PyTorch）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AmirhosseinHonardoust/Image-Captioning-CNN-LSTM 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 42 --> 45
     line [44, 43, 43]
 ```
 
-2026-11-30 44 → 2026-12-29 43（-1）
+2026-12-01 44 → 2026-12-31 43（-1）
 
 
 ---

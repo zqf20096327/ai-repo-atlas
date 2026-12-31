@@ -1,6 +1,6 @@
 # 0000005/WeAgentChat
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 65 · Python · 推送 2026-07-27 · [GitHub](https://github.com/0000005/WeAgentChat) · [官网](https://weagentchat.pages.dev/) · 组织维护 · 中文 README
 
 **本地优先的 AI 陪伴聊天应用，AI 好友带长期记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0000005/WeAgentChat 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-11-30 65 → 2026-12-29 65（+0）
+2026-12-01 65 → 2026-12-31 65（+0）
 
 
 ---

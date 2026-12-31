@@ -40,6 +40,18 @@ Rabbit Hole 提供两个面向 Claude Code 与 Codex 的技能包，各为几页
 > L7: Two skills for Claude Code and Codex. Each is a few pages of instructions, and each works without the other.
 > L13: |**It keeps**|`IDEA.md`, so you can carry on another day|A notebook you read, practise and review in: `Overview.md`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ashkanRmk/rabbit-hole 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `70228cd14423` · [字段定义](../../DATASET.md)*

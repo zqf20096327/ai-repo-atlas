@@ -1,6 +1,6 @@
 # ultralytics/wave
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 97 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/wave) · [官网](https://ultralytics.com) · 组织维护
 
 **粒子物理探测器的深度学习波形信号读出与重建库**
 
@@ -11,7 +11,7 @@ Ultralytics WAVE（Waveform Vector Exploitation）为全波形飞行时间粒子
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | — |
+| 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Ultralytics WAVE（Waveform Vector Exploitation）为全波形飞行时间粒子
 ```mermaid
 xychart-beta
     title "ultralytics/wave 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-31"]
     y-axis "stars" 90 --> 98
     line [91, 94, 95, 97, 97]
 ```
 
-2026-11-30 91 → 2026-12-29 97（+6）
+2026-12-01 91 → 2026-12-31 97（+6）
 
 
 ---

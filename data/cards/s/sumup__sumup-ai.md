@@ -1,6 +1,6 @@
 # sumup/sumup-ai
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sumup/sumup-ai) · [官网](https://developer.sumup.com/) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/sumup/sumup-ai) · [官网](https://developer.sumup.com/) · 组织维护
 
 **让 AI 助手接入 SumUp 支付 API 的技能包与托管 MCP 服务**
 
@@ -45,12 +45,12 @@ SumUp 官方发布的 AI 集成资源包：提供 agent skills 与两个托管 M
 ```mermaid
 xychart-beta
     title "sumup/sumup-ai 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-30"]
+    x-axis ["2026-12-10", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-10 14 → 2026-12-30 14（+0）
+2026-12-10 14 → 2026-12-31 14（+0）
 
 
 ---

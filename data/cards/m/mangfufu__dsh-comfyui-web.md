@@ -1,6 +1,6 @@
 # mangfufu/dsh-comfyui-web
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 26 · JavaScript · 推送 2026-11-27 · [GitHub](https://github.com/mangfufu/dsh-comfyui-web) · 个人维护 · 中文 README
 
 **dsh 插件：网页内编辑 ComfyUI 并让 AI 操作工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mangfufu/dsh-comfyui-web 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

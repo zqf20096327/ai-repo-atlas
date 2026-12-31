@@ -44,13 +44,13 @@ Ghidra 逆向工程平台的扩展插件：嵌入聊天面板，针对当前打�
 
 ```mermaid
 xychart-beta
-    title "knifeyspoony/ghidra-copilot 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "knifeyspoony/ghidra-copilot 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 39 --> 42
-    line [40, 41]
+    line [40, 41, 41]
 ```
 
-2026-12-01 40 → 2026-12-30 41（+1）
+2026-12-02 40 → 2026-12-31 41（+1）
 
 
 ---

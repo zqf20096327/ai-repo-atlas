@@ -1,6 +1,6 @@
 # annatchijova/vigia-intent-analysis
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/annatchijova/vigia-intent-analysis) · [官网](https://annatchijova.github.io/vigia/vigia.html) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/annatchijova/vigia-intent-analysis) · [官网](https://annatchijova.github.io/vigia/vigia.html) · 个人维护
 
 **面向 DFIR 取证调查者的 AI 辅助意图与证据分析环境**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "annatchijova/vigia-intent-analysis 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-01 18 → 2026-12-30 18（+0）
+2026-12-02 18 → 2026-12-31 18（+0）
 
 
 ---

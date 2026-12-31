@@ -1,6 +1,6 @@
 # SkyNotSilent/awesome-MiniMax-H3-cases
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 210 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SkyNotSilent/awesome-MiniMax-H3-cases) · [官网](https://awesome-minimax-h3-cases.zzskysilent.com) · 个人维护 · 中文 README
 
 **MiniMax H3 视频案例与提示词双语编目库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SkyNotSilent/awesome-MiniMax-H3-cases 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-31"]
     y-axis "stars" 206 --> 225
-    line [223, 224, 222, 224, 211, 207, 208, 209, 209]
+    line [223, 224, 222, 224, 211, 207, 208, 209, 210]
 ```
 
-2026-11-30 223 → 2026-12-29 209（-14）
+2026-12-01 223 → 2026-12-31 210（-13）
 
 
 ---

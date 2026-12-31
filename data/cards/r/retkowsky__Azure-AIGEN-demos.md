@@ -1,6 +1,6 @@
 # retkowsky/Azure-AIGEN-demos
 
-⭐ 759 · Jupyter Notebook · MIT · 推送 2026-10-27 · [GitHub](https://github.com/retkowsky/Azure-AIGEN-demos) · [官网](https://azure.microsoft.com/en-us/products/ai-foundry/) · 个人维护
+⭐ 758 · Jupyter Notebook · MIT · 推送 2026-10-27 · [GitHub](https://github.com/retkowsky/Azure-AIGEN-demos) · [官网](https://azure.microsoft.com/en-us/products/ai-foundry/) · 个人维护
 
 **Microsoft Foundry 示例与加速器集合：面向 Azure AI 开发者**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "retkowsky/Azure-AIGEN-demos 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 758 --> 760
-    line [759, 759]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 757 --> 760
+    line [759, 758]
 ```
 
-2026-12-01 759 → 2026-12-30 759（+0）
+2026-12-02 759 → 2026-12-31 758（-1）
 
 
 ---

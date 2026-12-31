@@ -1,6 +1,6 @@
 # christopherkarani/Swarm
 
-⭐ 591 · Swift · MIT · 推送 2026-12-28 · [GitHub](https://github.com/christopherkarani/Swarm) · [官网](https://christopherkarani.github.io/Swarm/) · 个人维护
+⭐ 590 · Swift · MIT · 推送 2026-12-28 · [GitHub](https://github.com/christopherkarani/Swarm) · [官网](https://christopherkarani.github.io/Swarm/) · 个人维护
 
 **Swift 原生 agent 运行时：类型安全工具、端侧推理与多智能体工作流**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "christopherkarani/Swarm 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    title "christopherkarani/Swarm 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-30", "2026-12-31"]
     y-axis "stars" 588 --> 592
-    line [589, 590, 591]
+    line [589, 590, 591, 590]
 ```
 
-2026-12-01 589 → 2026-12-30 591（+2）
+2026-12-02 589 → 2026-12-31 590（+1）
 
 
 ---

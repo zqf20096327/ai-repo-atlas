@@ -1,6 +1,6 @@
 # PaddlePaddle/PaddleSleeve
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 78 · Python · Apache-2.0 · 推送 2026-02-03 · [GitHub](https://github.com/PaddlePaddle/PaddleSleeve) · 组织维护 · 中文 README
 
 **飞桨模型安全与隐私评测及防护工具集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PaddlePaddle/PaddleSleeve 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-11-30 78 → 2026-12-29 78（+0）
+2026-12-01 78 → 2026-12-31 78（+0）
 
 
 ---

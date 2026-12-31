@@ -1,6 +1,6 @@
 # wnstify/hermes-agent
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Shell · 推送 2026-05-23 · [GitHub](https://github.com/wnstify/hermes-agent) · [官网](https://webnestify.cloud/insights/cybersecurity-hardening/hermes-agent-deployment/) · 组织维护
 
 **企业自托管 AI Agent 技术栈的安全加固参考配置**
 
@@ -46,12 +46,12 @@ Webnestify 博客文章《安全 AI Agent 基础设施部署》的配套代码�
 ```mermaid
 xychart-beta
     title "wnstify/hermes-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

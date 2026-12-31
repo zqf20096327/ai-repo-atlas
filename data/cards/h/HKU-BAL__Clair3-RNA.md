@@ -1,6 +1,6 @@
 # HKU-BAL/Clair3-RNA
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 44 · Python · BSD-3-Clause · 推送 2026-04-16 · [GitHub](https://github.com/HKU-BAL/Clair3-RNA) · 组织维护
 
 **面向长读长 RNA 测序数据的深度学习小变异检测工具**
 
@@ -11,7 +11,7 @@ HKU-BAL 团队开发的 RNA 测序小变异（SNV/Indel）检测工具：读取�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ HKU-BAL 团队开发的 RNA 测序小变异（SNV/Indel）检测工具：读取�
 ```mermaid
 xychart-beta
     title "HKU-BAL/Clair3-RNA 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
     y-axis "stars" 43 --> 46
     line [45, 44, 44]
 ```
 
-2026-11-30 45 → 2026-12-29 44（-1）
+2026-12-01 45 → 2026-12-31 44（-1）
 
 
 ---

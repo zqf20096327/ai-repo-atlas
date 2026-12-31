@@ -1,6 +1,6 @@
 # EnzymeAD/Enzyme.jl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 597 · Julia · MIT · 推送 2026-12-30 · [GitHub](https://github.com/EnzymeAD/Enzyme.jl) · [官网](https://enzymead.github.io/Enzyme.jl/) · 组织维护
 
 **Julia 语言的 LLVM 级自动微分绑定库**
 
@@ -11,7 +11,7 @@ Enzyme.jl 提供 Enzyme（LLVM 自动微分编译器插件）的 Julia 绑定。
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Enzyme.jl 提供 Enzyme（LLVM 自动微分编译器插件）的 Julia 绑定。
 ```mermaid
 xychart-beta
     title "EnzymeAD/Enzyme.jl 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-31"]
     y-axis "stars" 594 --> 599
     line [595, 596, 597, 598, 597, 597]
 ```
 
-2026-11-30 595 → 2026-12-29 597（+2）
+2026-12-01 595 → 2026-12-31 597（+2）
 
 
 ---

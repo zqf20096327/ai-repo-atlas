@@ -1,6 +1,6 @@
 # HeBtcd/zvera
 
-⭐ 4 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/HeBtcd/zvera) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 选中即译桌面工具，含 OCR 与本地/云 LLM 翻译**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

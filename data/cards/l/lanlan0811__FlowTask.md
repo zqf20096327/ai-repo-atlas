@@ -1,6 +1,6 @@
 # lanlan0811/FlowTask
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lanlan0811/FlowTask) · [官网](https://lanlan0811.github.io/FlowTask-Web) · 个人维护 · 中文 README
+⭐ 9 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lanlan0811/FlowTask) · [官网](https://lanlan0811.github.io/FlowTask-Web) · 个人维护 · 中文 README
 
 **给 AI 编程开发者：本地优先的多 Agent 任务调度与验收交付中心**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lanlan0811/FlowTask 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 6 --> 9
-    line [7, 8, 8]
+    x-axis ["2026-12-25", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 6 --> 10
+    line [7, 8, 9]
 ```
 
-2026-12-25 7 → 2026-12-30 8（+1）
+2026-12-25 7 → 2026-12-31 9（+2）
 
 
 ---

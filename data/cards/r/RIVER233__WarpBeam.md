@@ -1,6 +1,6 @@
 # RIVER233/WarpBeam
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/RIVER233/WarpBeam) · 个人维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/RIVER233/WarpBeam) · 个人维护 · 中文 README
 
 **本地 SQLite 证据数据库：让 AI 引用可溯源到版本化原文**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "RIVER233/WarpBeam 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-24", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-30 3（+0）
+2026-12-24 3 → 2026-12-31 3（+0）
 
 
 ---

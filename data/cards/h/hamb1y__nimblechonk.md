@@ -1,6 +1,6 @@
 # hamb1y/nimblechonk
 
-⭐ 4 · C++ · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/hamb1y/nimblechonk) · 个人维护
+⭐ 53 · C++ · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/hamb1y/nimblechonk) · 个人维护
 
 **面向 Blackwell GPU 的 Linux 原生 MXFP4 MoE 推理引擎与 OpenAI 兼容服务器**
 
@@ -39,6 +39,18 @@ C++20/CUDA/AVX-512/io_uring 编写的本地推理引擎，目标是让 95B-A7B �
 
 > L15: **NimbleChonk** (`v1.2.1`) is a native Linux **C++20 / CUDA / AVX-512 / `io_uring`** inference engine and OpenAI-co
 > L30: Start the server (`nimblechonk serve`) and open `http://127.0.0.1:4001/` for the built-in SvelteKit 5 console (Tele
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hamb1y/nimblechonk 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 57
+    line [4, 53]
+```
+
+2026-12-30 4 → 2026-12-31 53（+49）
 
 
 ---

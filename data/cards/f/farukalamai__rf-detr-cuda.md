@@ -1,6 +1,6 @@
 # farukalamai/rf-detr-cuda
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Cuda · 推送 2026-07-24 · [GitHub](https://github.com/farukalamai/rf-detr-cuda) · 个人维护
 
 **RF-DETR 计算关键内核的从零 CUDA 实现与教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "farukalamai/rf-detr-cuda 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-29 10（+0）
+2026-12-10 10 → 2026-12-31 10（+0）
 
 
 ---

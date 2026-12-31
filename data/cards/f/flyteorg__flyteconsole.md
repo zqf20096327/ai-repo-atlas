@@ -1,6 +1,6 @@
 # flyteorg/flyteconsole
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/flyteorg/flyteconsole) · [官网](https://github.com/flyteorg/flyte) · 组织维护
 
 **Flyte 机器学习工作流平台的 Web 管理界面**
 
@@ -11,7 +11,7 @@ Flyte 平台的 Web 前端控制台：从 FlyteAdmin API 读取数据，展示�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Flyte 平台的 Web 前端控制台：从 FlyteAdmin API 读取数据，展示�
 ```mermaid
 xychart-beta
     title "flyteorg/flyteconsole 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-30 45 → 2026-12-29 45（+0）
+2026-12-01 45 → 2026-12-31 45（+0）
 
 
 ---

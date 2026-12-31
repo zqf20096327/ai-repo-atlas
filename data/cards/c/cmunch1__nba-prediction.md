@@ -1,6 +1,6 @@
 # cmunch1/nba-prediction
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 314 · Jupyter Notebook · 推送 2026-04-01 · [GitHub](https://github.com/cmunch1/nba-prediction) · [官网](https://cmunch1.github.io/nba-prediction/) · 个人维护
 
 **预测 NBA 每日比赛主队胜率的端到端机器学习项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cmunch1/nba-prediction 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
-    y-axis "stars" 311 --> 314
-    line [312, 313, 313]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
+    y-axis "stars" 311 --> 315
+    line [312, 313, 314]
 ```
 
-2026-11-30 312 → 2026-12-29 313（+1）
+2026-12-01 312 → 2026-12-31 314（+2）
 
 
 ---

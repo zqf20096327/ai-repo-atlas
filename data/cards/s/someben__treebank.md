@@ -1,6 +1,6 @@
 # someben/treebank
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 40 · Ruby · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/someben/treebank) · [官网](https://blog.someben.com/) · 个人维护
 
 **Ruby 加载 SST 情感树库与 word2vec 索引的科研工具库**
 
@@ -11,7 +11,7 @@ Ruby 工具库，读取斯坦福情感树库（SST）的五个管道分隔文件
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Ruby 工具库，读取斯坦福情感树库（SST）的五个管道分隔文件
 ```mermaid
 xychart-beta
     title "someben/treebank 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

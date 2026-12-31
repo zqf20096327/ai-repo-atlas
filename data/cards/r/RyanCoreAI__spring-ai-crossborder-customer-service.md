@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RyanCoreAI/spring-ai-crossborder-customer-service 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-13", "2026-12-19", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 32 --> 37
-    line [33, 34, 35, 36, 35, 35]
+    title "RyanCoreAI/spring-ai-crossborder-customer-service 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-19", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36, 35, 35]
 ```
 
-2026-12-01 33 → 2026-12-30 35（+2）
+2026-12-02 34 → 2026-12-31 35（+1）
 
 
 ---

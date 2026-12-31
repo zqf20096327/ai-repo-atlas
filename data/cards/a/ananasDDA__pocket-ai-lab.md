@@ -1,6 +1,6 @@
 # ananasDDA/pocket-ai-lab
 
-⭐ 16 · Swift · MIT · 推送 2026-11-04 · [GitHub](https://github.com/ananasDDA/pocket-ai-lab) · [官网](https://ananasdda.github.io/pocket-ai-lab/) · 个人维护
+⭐ 17 · Swift · MIT · 推送 2026-11-04 · [GitHub](https://github.com/ananasDDA/pocket-ai-lab) · [官网](https://ananasdda.github.io/pocket-ai-lab/) · 个人维护
 
 **iPhone 端离线运行 LLM 的应用：多后端推理与模型适配检测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ananasDDA/pocket-ai-lab 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-12-01 16 → 2026-12-30 16（+0）
+2026-12-02 16 → 2026-12-31 17（+1）
 
 
 ---

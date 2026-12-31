@@ -1,6 +1,6 @@
 # NodeNestor/claude-rolling-context
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/NodeNestor/claude-rolling-context) · 个人维护
 
 **Claude Code 滚动上下文压缩代理，避免长会话撞上下文墙**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NodeNestor/claude-rolling-context 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-18", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-18", "2026-12-21", "2026-12-31"]
     y-axis "stars" 34 --> 39
     line [35, 36, 37, 38, 38]
 ```
 
-2026-11-30 35 → 2026-12-29 38（+3）
+2026-12-01 35 → 2026-12-31 38（+3）
 
 
 ---

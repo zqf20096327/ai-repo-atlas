@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "inmve/agentic-coding-practices 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-17", "2026-12-30"]
-    y-axis "stars" 354 --> 358
-    line [355, 356, 357, 357]
+    title "inmve/agentic-coding-practices 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-17", "2026-12-31"]
+    y-axis "stars" 355 --> 358
+    line [356, 357, 357]
 ```
 
-2026-12-01 355 → 2026-12-30 357（+2）
+2026-12-02 356 → 2026-12-31 357（+1）
 
 
 ---

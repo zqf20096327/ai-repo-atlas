@@ -1,6 +1,6 @@
 # microsoft/vscode-jupyter
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,551 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/microsoft/vscode-jupyter) · [官网](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter) · 组织维护
 
 **VS Code 的 Jupyter 笔记本扩展：编辑与运行多语言内核笔记本**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/vscode-jupyter 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-12", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-12", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-28", "2026-12-31"]
     y-axis "stars" 1545 --> 1553
     line [1547, 1546, 1547, 1548, 1549, 1552, 1551, 1551]
 ```
 
-2026-11-30 1,547 → 2026-12-29 1,551（+4）
+2026-12-01 1,547 → 2026-12-31 1,551（+4）
 
 
 ---

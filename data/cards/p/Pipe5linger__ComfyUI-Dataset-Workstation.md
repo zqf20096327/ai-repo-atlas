@@ -1,6 +1,6 @@
 # Pipe5linger/ComfyUI-Dataset-Workstation
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Pipe5linger/ComfyUI-Dataset-Workstation) · [官网](https://registry.comfy.org/nodes/comfyui-dataset-workstation) · 个人维护
 
 **为角色 LoRA 训练提供姿态矩阵数据集生成与筛选的 ComfyUI 节点套件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Pipe5linger/ComfyUI-Dataset-Workstation 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-31"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 21]
 ```
 
-2026-12-18 19 → 2026-12-29 21（+2）
+2026-12-18 19 → 2026-12-31 21（+2）
 
 
 ---

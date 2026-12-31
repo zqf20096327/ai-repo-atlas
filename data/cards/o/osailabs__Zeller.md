@@ -1,6 +1,6 @@
 # osailabs/Zeller
 
-⭐ 3 · Cuda · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/osailabs/Zeller) · [官网](https://huggingface.co/OSAILABS) · 组织维护
+⭐ 3 · Cuda · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/osailabs/Zeller) · [官网](https://huggingface.co/OSAILABS) · 组织维护
 
 **面向开发者的 Zig 编写 transformer 训练与推理引擎**
 
@@ -40,6 +40,18 @@ OSAI Labs 用 Zig 实现的 transformer 训练与推理引擎，训练、分词�
 
 > L10: Zeller is a transformer training & inference engine written in Zig by OSAI Labs. It plans GPU memory before the fir
 > L12: The CUDA backend targets NVIDIA Hopper (`sm_90a`, H200/H100) and Blackwell (`sm_100a`/`sm_120a`, B200/RTX 50-series
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "osailabs/Zeller 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # LLYSH-HANNARI/antigravity-Codex-Claude-effort-slider
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/LLYSH-HANNARI/antigravity-Codex-Claude-effort-slider) · 个人维护 · 中文 README
+⭐ 27 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/LLYSH-HANNARI/antigravity-Codex-Claude-effort-slider) · 个人维护 · 中文 README
 
 **给 Antigravity 桌面端/IDE 加 Codex&Claude 风格推理等级滑条的插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LLYSH-HANNARI/antigravity-Codex-Claude-effort-slider 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 14 --> 27
-    line [15, 16, 17, 21, 22, 23, 25, 26, 26]
+    title "LLYSH-HANNARI/antigravity-Codex-Claude-effort-slider 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 15 --> 28
+    line [16, 17, 21, 22, 23, 25, 26, 27]
 ```
 
-2026-12-01 15 → 2026-12-30 26（+11）
+2026-12-02 16 → 2026-12-31 27（+11）
 
 
 ---

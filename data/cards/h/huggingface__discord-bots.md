@@ -1,6 +1,6 @@
 # huggingface/discord-bots
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 55 · Python · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/discord-bots) · 组织维护
 
 **Hugging Face 官方 Discord 机器人代码集，用 Gradio Space 做 ML 后端**
 
@@ -44,12 +44,12 @@ Hugging Face 维护的 Discord 机器人代码合集，涵盖 CodeLlama 13B、De
 ```mermaid
 xychart-beta
     title "huggingface/discord-bots 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 53 --> 55
-    line [54, 54]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 53 --> 56
+    line [54, 55]
 ```
 
-2026-11-30 54 → 2026-12-29 54（+0）
+2026-12-01 54 → 2026-12-31 55（+1）
 
 
 ---

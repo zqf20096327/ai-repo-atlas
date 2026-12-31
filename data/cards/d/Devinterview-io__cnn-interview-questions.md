@@ -1,6 +1,6 @@
 # Devinterview-io/cnn-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 43 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/cnn-interview-questions) · 组织维护
 
 **面向求职者的 CNN 面试题与答案集合（50 题）**
 
@@ -45,12 +45,12 @@ Devinterview.io 维护的卷积神经网络（CNN）面试题仓库：以问答�
 ```mermaid
 xychart-beta
     title "Devinterview-io/cnn-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 41 --> 43
-    line [42, 42]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 41 --> 44
+    line [42, 43]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 43（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # m-kortas/Sound-based-bird-species-detection
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 102 · Jupyter Notebook · 推送 2026-04-14 · [GitHub](https://github.com/m-kortas/Sound-based-bird-species-detection) · [官网](https://wimlds.voicelab.ai/) · 组织维护
 
 **基于声音的中欧鸟类物种识别 Web 应用与训练流程**
 
@@ -45,12 +45,12 @@ WiMLDS 波兰分部成员于 2020 年创建的训练项目：从 xeno-canto.org 
 ```mermaid
 xychart-beta
     title "m-kortas/Sound-based-bird-species-detection 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-30 102 → 2026-12-29 102（+0）
+2026-12-01 102 → 2026-12-31 102（+0）
 
 
 ---

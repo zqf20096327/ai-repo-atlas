@@ -1,6 +1,6 @@
 # WeizhenLiuBioinform/Fish-Phenotype-Detect
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 14 · Python · 推送 2026-01-29 · [GitHub](https://github.com/WeizhenLiuBioinform/Fish-Phenotype-Detect) · 组织维护 · 中文 README
 
 **鱼类表型关键点检测基准：23,331 张图像数据集与评测代码**
 
@@ -46,12 +46,12 @@ IJCAI 2024 论文的代码与数据集仓库：发布 FishPhenoKey 数据集，�
 ```mermaid
 xychart-beta
     title "WeizhenLiuBioinform/Fish-Phenotype-Detect 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

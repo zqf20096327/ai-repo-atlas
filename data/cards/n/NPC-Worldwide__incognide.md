@@ -1,6 +1,6 @@
 # NPC-Worldwide/incognide
 
-⭐ 533 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/NPC-Worldwide/incognide) · [官网](https://incognide.com) · 组织维护
+⭐ 533 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/NPC-Worldwide/incognide) · [官网](https://incognide.com) · 组织维护
 
 **统一聊天、代码、文档、浏览与媒体的可平铺 AI 工作区**
 
@@ -46,12 +46,12 @@ Incognide 是一款跨 Linux/macOS/Windows 的桌面工作区应用，将聊天�
 ```mermaid
 xychart-beta
     title "NPC-Worldwide/incognide 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-30"]
-    y-axis "stars" 525 --> 534
-    line [526, 528, 530, 531, 532, 533]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 527 --> 534
+    line [528, 530, 531, 532, 533, 533]
 ```
 
-2026-12-01 526 → 2026-12-30 533（+7）
+2026-12-02 528 → 2026-12-31 533（+5）
 
 
 ---

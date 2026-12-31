@@ -1,6 +1,6 @@
 # sbslee/streamlit-openai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-01-15 · [GitHub](https://github.com/sbslee/streamlit-openai) · 个人维护
 
 **Streamlit 组件：为开发者快速搭建 OpenAI 驱动的聊天界面**
 
@@ -11,7 +11,7 @@ Python 包，提供 Streamlit 聊天组件封装 OpenAI Responses API：流式�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Python 包，提供 Streamlit 聊天组件封装 OpenAI Responses API：流式�
 ```mermaid
 xychart-beta
     title "sbslee/streamlit-openai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

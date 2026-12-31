@@ -1,6 +1,6 @@
 # Samuel-Shek/prompt-optimizer-skill
 
-⭐ 13 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Samuel-Shek/prompt-optimizer-skill) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Samuel-Shek/prompt-optimizer-skill) · 个人维护 · 中文 README
 
 **给 AI agent 的提示词优化 Skill：把粗略请求变成可直接复制的提示词**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Samuel-Shek/prompt-optimizer-skill 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21", "2026-12-30"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-12-18 11 → 2026-12-30 13（+2）
+2026-12-18 11 → 2026-12-31 14（+3）
 
 
 ---

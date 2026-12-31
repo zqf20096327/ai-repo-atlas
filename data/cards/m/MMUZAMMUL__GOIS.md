@@ -1,6 +1,6 @@
 # MMUZAMMUL/GOIS
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 22 · Python · NOASSERTION · 推送 2026-03-03 · [GitHub](https://github.com/MMUZAMMUL/GOIS) · 个人维护 · 中文 README
 
 **微小目标检测增强框架：动态自适应切片推理**
 
@@ -11,7 +11,7 @@ Guided Object Inference Slicing（GOIS）研究代码，发表于 Neurocomputing
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Guided Object Inference Slicing（GOIS）研究代码，发表于 Neurocomputing
 ```mermaid
 xychart-beta
     title "MMUZAMMUL/GOIS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

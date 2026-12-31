@@ -1,6 +1,6 @@
 # ythx-101/autoloop-old
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · Shell · 推送 2026-11-12 · [GitHub](https://github.com/ythx-101/autoloop-old) · 个人维护 · 中文 README
 
 **运维自修复管线：cron 轮询 issue 让 Claude Code 修复并验证**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ythx-101/autoloop-old 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

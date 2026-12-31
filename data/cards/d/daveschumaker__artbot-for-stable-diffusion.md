@@ -1,6 +1,6 @@
 # daveschumaker/artbot-for-stable-diffusion
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 187 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/daveschumaker/artbot-for-stable-diffusion) · [官网](https://tinybots.net/artbot) · 个人维护
 
 **AI Horde 分布式图像生成集群的网页前端客户端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "daveschumaker/artbot-for-stable-diffusion 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 186 --> 188
     line [187, 187]
 ```
 
-2026-11-30 187 → 2026-12-29 187（+0）
+2026-12-01 187 → 2026-12-31 187（+0）
 
 
 ---

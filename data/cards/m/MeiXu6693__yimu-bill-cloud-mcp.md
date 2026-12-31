@@ -41,6 +41,18 @@
 > L13: > 这是 MCP 协议层；DSH 宿主侧的扫码登录插件见 `MeiXu6693/dsh-yimu-bill`。
 > L66: ### 作为 MCP 服务注册（Claude Desktop、其他 MCP 客户端）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MeiXu6693/yimu-bill-cloud-mcp 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a1ee18b93872` · [字段定义](../../DATASET.md)*

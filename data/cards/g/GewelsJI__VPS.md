@@ -1,6 +1,6 @@
 # GewelsJI/VPS
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 224 · Python · Apache-2.0 · 推送 2026-01-12 · [GitHub](https://github.com/GewelsJI/VPS) · 组织维护 · 中文 README
 
 **面向研究者的视频息肉分割数据集、基线与评测工具**
 
@@ -11,7 +11,7 @@ MIR 2022 论文『Video Polyp Segmentation: A Deep Learning Perspective』的官
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ MIR 2022 论文『Video Polyp Segmentation: A Deep Learning Perspective』的官
 ```mermaid
 xychart-beta
     title "GewelsJI/VPS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 223 --> 225
     line [224, 224]
 ```
 
-2026-11-30 224 → 2026-12-29 224（+0）
+2026-12-01 224 → 2026-12-31 224（+0）
 
 
 ---

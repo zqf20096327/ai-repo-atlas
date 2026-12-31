@@ -40,6 +40,18 @@ Picsart 官方开发者文档仓库，覆盖 Picsart 生成式 AI CLI、MCP 服�
 > L3: Public developer documentation for the **Picsart gen-ai CLI**, the **Picsart MCP server**, and drop-in **Skills** wi
 > L48: **Or let CI do it — fully hands-off.** `.github/workflows/refresh-catalog.yml` runs the whole chain
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PicsArt/picsart-mcp-cli-docs 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `618a879e798c` · [字段定义](../../DATASET.md)*

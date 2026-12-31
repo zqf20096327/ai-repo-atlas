@@ -1,6 +1,6 @@
 # yuanmaoxun/Awesome-RGBT-Fusion
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 785 · 推送 2026-10-15 · [GitHub](https://github.com/yuanmaoxun/Awesome-RGBT-Fusion) · 个人维护
 
 **RGB-T 融合方向的论文/代码/数据集策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yuanmaoxun/Awesome-RGBT-Fusion 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-15", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-15", "2026-12-22", "2026-12-31"]
     y-axis "stars" 781 --> 786
     line [782, 783, 784, 785, 785]
 ```
 
-2026-11-30 782 → 2026-12-29 785（+3）
+2026-12-01 782 → 2026-12-31 785（+3）
 
 
 ---

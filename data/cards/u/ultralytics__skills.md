@@ -1,6 +1,6 @@
 # ultralytics/skills
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 52 · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/ultralytics/skills) · [官网](https://docs.ultralytics.com/integrations/agent-skills) · 组织维护
 
 **教 AI 编码代理使用 Ultralytics YOLO 全流程的技能包与 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `dual` | — |
+| 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ultralytics/skills 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-15", "2026-12-31"]
     y-axis "stars" 41 --> 53
     line [42, 46, 47, 50, 51, 52, 52]
 ```
 
-2026-11-30 42 → 2026-12-29 52（+10）
+2026-12-01 42 → 2026-12-31 52（+10）
 
 
 ---

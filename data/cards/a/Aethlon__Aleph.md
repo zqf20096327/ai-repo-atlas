@@ -41,6 +41,18 @@ Aleph 是一个桌面编码环境，AI agent 与用户共享同一终端、文�
 > L20: **Rust owns execution and durable state; the frontend owns presentation.** The agent loop is
 > L35: |**Agent Desktop first**|Aleph opens on the **ADE** (Agent Desktop Experience): threads, runs, sub-agent DAGs, supe
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Aethlon/Aleph 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `9dbf4a942748` · [字段定义](../../DATASET.md)*

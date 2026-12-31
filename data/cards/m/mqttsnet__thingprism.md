@@ -1,6 +1,6 @@
 # mqttsnet/thingprism
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/mqttsnet/thingprism) · 组织维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/mqttsnet/thingprism) · 组织维护 · 中文 README
 
 **自托管的 AI 账号集中管理器与网关：配额、账号池、代理统一管理**
 
@@ -40,6 +40,18 @@
 
 > L44: |What for|Let AI do things on your computer: code, documents, files|Ask and talk, as on the vendor's website|Give A
 > L74: |**Gateway**|One address and one key for your other apps, speaking the OpenAI and Anthropic protocols, with a fallb
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mqttsnet/thingprism 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
 
 
 ---

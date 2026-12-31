@@ -1,6 +1,6 @@
 # dragonknightk/windows-cleanup
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · PowerShell · MIT · 推送 2026-11-07 · [GitHub](https://github.com/dragonknightk/windows-cleanup) · 个人维护 · 中文 README
 
 **给 AI Agent 用的 Windows 软件审查、卸载与残留清理 Skill**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dragonknightk/windows-cleanup 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

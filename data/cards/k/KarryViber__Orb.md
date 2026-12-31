@@ -1,6 +1,6 @@
 # KarryViber/Orb
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 67 · JavaScript · MIT · 推送 2026-05-14 · [GitHub](https://github.com/KarryViber/Orb) · 个人维护
 
 **包裹 Claude Code CLI 的多配置消息外壳：路由、记忆与 Slack 集成**
 
@@ -11,7 +11,7 @@ Orb 是围绕 Claude Code CLI 的消息路由层：从平台适配器（当前�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Orb 是围绕 Claude Code CLI 的消息路由层：从平台适配器（当前�
 ```mermaid
 xychart-beta
     title "KarryViber/Orb 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 65 --> 68
     line [66, 67, 67]
 ```
 
-2026-11-30 66 → 2026-12-29 67（+1）
+2026-12-01 66 → 2026-12-31 67（+1）
 
 
 ---

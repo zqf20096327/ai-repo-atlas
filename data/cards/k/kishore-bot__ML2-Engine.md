@@ -1,6 +1,6 @@
 # kishore-bot/ML2-Engine
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/kishore-bot/ML2-Engine) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/kishore-bot/ML2-Engine) · 个人维护
 
 **在 Android ARM64 手机上快速运行 GGUF 语言模型的 Rust 推理引擎**
 
@@ -40,6 +40,18 @@
 > L3:  ML2 Engine. Fast language models on Android ARM64, written in Rust
 > L19: ML2 runs GGUF models on an Android phone or tablet. The processor does the work, and on the Snapdragon SM7675 and s
 > L130: |Architectures|`qwen3`, `lfm2`, `lfm2moe` (LFM2-8B-A1B), `llama` (Llama 3.2 and SmolLM2), `qwen2` (Qwen 2.5), `gem
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kishore-bot/ML2-Engine 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

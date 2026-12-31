@@ -1,6 +1,6 @@
 # toastmanAu/trellis-2-rocm-comfyui
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/toastmanAu/trellis-2-rocm-comfyui) · 个人维护
 
 **AMD ROCm 上在 ComfyUI 运行 TRELLIS 2 图生 3D 的安装指南与补丁集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "toastmanAu/trellis-2-rocm-comfyui 星数(近 5 点)"
-    x-axis ["2026-12-13", "2026-12-16", "2026-12-18", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-18", "2026-12-27", "2026-12-31"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-12-13 10 → 2026-12-29 13（+3）
+2026-12-13 10 → 2026-12-31 13（+3）
 
 
 ---

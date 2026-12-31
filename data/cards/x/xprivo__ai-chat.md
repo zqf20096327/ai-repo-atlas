@@ -1,6 +1,6 @@
 # xprivo/ai-chat
 
-⭐ 143 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/xprivo/ai-chat) · [官网](https://www.xprivo.com/) · 组织维护
+⭐ 144 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/xprivo/ai-chat) · [官网](https://www.xprivo.com/) · 组织维护
 
 **自托管的隐私优先 AI 聊天与搜索界面**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "xprivo/ai-chat 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-14", "2026-12-19", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 137 --> 144
-    line [138, 139, 140, 141, 142, 143]
+    title "xprivo/ai-chat 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-14", "2026-12-19", "2026-12-20", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 137 --> 145
+    line [138, 139, 140, 141, 142, 143, 144]
 ```
 
-2026-12-01 138 → 2026-12-30 143（+5）
+2026-12-02 138 → 2026-12-31 144（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # joylarkin/Awesome-AI-Market-Maps
 
-⭐ 359 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/joylarkin/Awesome-AI-Market-Maps) · 个人维护
+⭐ 359 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/joylarkin/Awesome-AI-Market-Maps) · 个人维护
 
 **面向 AI 行业关注者的 500+ 市场图谱策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joylarkin/Awesome-AI-Market-Maps 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-26", "2026-12-31"]
     y-axis "stars" 355 --> 360
     line [356, 357, 358, 359, 359]
 ```
 
-2026-12-01 356 → 2026-12-30 359（+3）
+2026-12-02 356 → 2026-12-31 359（+3）
 
 
 ---

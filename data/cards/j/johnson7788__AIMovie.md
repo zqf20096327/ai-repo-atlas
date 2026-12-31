@@ -1,6 +1,6 @@
 # johnson7788/AIMovie
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 14 · Vue · 推送 2026-07-29 · [GitHub](https://github.com/johnson7788/AIMovie) · 个人维护 · 中文 README
 
 **面向创作者的开源 AI 视频生成平台：创意到成片全流程**
 
@@ -46,12 +46,12 @@ AIMovie 是开源 AI 视频生成平台，提供连续剧模式（提示词自�
 ```mermaid
 xychart-beta
     title "johnson7788/AIMovie 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # google-research/morph-net
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,042 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/google-research/morph-net) · 组织维护
 
 **训练期学习深度网络结构的正则化剪枝框架**
 
@@ -11,7 +11,7 @@ Google Research 开源的神经网络结构学习方法：在训练过程中对�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Google Research 开源的神经网络结构学习方法：在训练过程中对�
 ```mermaid
 xychart-beta
     title "google-research/morph-net 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-18", "2026-12-31"]
     y-axis "stars" 1041 --> 1044
-    line [1043, 1042, 1043, 1043]
+    line [1043, 1042, 1043, 1042]
 ```
 
-2026-11-30 1,043 → 2026-12-29 1,043（+0）
+2026-12-01 1,043 → 2026-12-31 1,042（-1）
 
 
 ---

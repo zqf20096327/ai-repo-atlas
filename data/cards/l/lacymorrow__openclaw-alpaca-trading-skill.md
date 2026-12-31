@@ -1,6 +1,6 @@
 # lacymorrow/openclaw-alpaca-trading-skill
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · 推送 2026-02-24 · [GitHub](https://github.com/lacymorrow/openclaw-alpaca-trading-skill) · [官网](https://clawhub.ai/lacymorrow/alpaca-trading) · 个人维护
 
 **OpenClaw 技能：通过 apcacli CLI 用 Alpaca API 交易股票与加密资产**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lacymorrow/openclaw-alpaca-trading-skill 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

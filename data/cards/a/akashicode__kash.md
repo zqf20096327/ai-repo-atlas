@@ -46,12 +46,12 @@ Kash 是用 Go 编写的命令行工具：用 `kash build` 将 PDF、Markdown、
 ```mermaid
 xychart-beta
     title "akashicode/kash 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-01 16 → 2026-12-30 16（+0）
+2026-12-02 16 → 2026-12-31 16（+0）
 
 
 ---

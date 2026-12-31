@@ -1,6 +1,6 @@
 # nullclaw/nullboiler
 
-⭐ 167 · Zig · MIT · 推送 2026-10-04 · [GitHub](https://github.com/nullclaw/nullboiler) · 组织维护
+⭐ 168 · Zig · MIT · 推送 2026-10-04 · [GitHub](https://github.com/nullclaw/nullboiler) · 组织维护
 
 **AI agent 多步工作流编排引擎（Zig 实现），负责任务调度与分发**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nullclaw/nullboiler 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-31"]
     y-axis "stars" 166 --> 169
-    line [168, 167, 167]
+    line [168, 167, 168]
 ```
 
-2026-12-01 168 → 2026-12-30 167（-1）
+2026-12-02 168 → 2026-12-31 168（+0）
 
 
 ---

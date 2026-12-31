@@ -1,6 +1,6 @@
 # calderbuild/WeFinance
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 132 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/calderbuild/WeFinance) · [官网](https://anna.partners/store/@calderbuild/wefinance) · 个人维护 · 中文 README
 
 **面向个人与小微商户的票据识别与理财助手**
 
@@ -11,7 +11,7 @@ WeFinance 是一个 AI 个人理财助手：用户拍摄账单照片，GPT-4o Vi
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ WeFinance 是一个 AI 个人理财助手：用户拍摄账单照片，GPT-4o Vi
 ```mermaid
 xychart-beta
     title "calderbuild/WeFinance 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-21", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-21", "2026-12-25", "2026-12-31"]
     y-axis "stars" 130 --> 134
-    line [131, 132, 133, 133]
+    line [131, 132, 133, 132]
 ```
 
-2026-12-16 131 → 2026-12-29 133（+2）
+2026-12-16 131 → 2026-12-31 132（+1）
 
 
 ---

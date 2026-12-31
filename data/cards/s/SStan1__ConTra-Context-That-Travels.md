@@ -1,6 +1,6 @@
 # SStan1/ConTra-Context-That-Travels
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-12-13 · [GitHub](https://github.com/SStan1/ConTra-Context-That-Travels) · [官网](https://sstan1.github.io/ConTra-Context-That-Travels/) · 个人维护
 
 **为 RAG 检索生成上下文前缀的 RL 训练框架**
 
@@ -45,12 +45,12 @@ ConTra 用强化学习训练 Qwen3.5 系列小模型（0.8B–4B），在索引�
 ```mermaid
 xychart-beta
     title "SStan1/ConTra-Context-That-Travels 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-14", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-14 10 → 2026-12-29 10（+0）
+2026-12-14 10 → 2026-12-31 10（+0）
 
 
 ---

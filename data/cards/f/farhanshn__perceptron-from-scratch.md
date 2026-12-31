@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "farhanshn/perceptron-from-scratch 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 54 --> 61
-    line [55, 57, 59, 60, 60]
+    title "farhanshn/perceptron-from-scratch 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 56 --> 61
+    line [57, 59, 60, 60]
 ```
 
-2026-12-01 55 → 2026-12-30 60（+5）
+2026-12-02 57 → 2026-12-31 60（+3）
 
 
 ---

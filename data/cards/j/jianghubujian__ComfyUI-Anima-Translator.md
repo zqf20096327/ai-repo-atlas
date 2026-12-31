@@ -1,6 +1,6 @@
 # jianghubujian/ComfyUI-Anima-Translator
 
-⭐ 12 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/jianghubujian/ComfyUI-Anima-Translator) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/jianghubujian/ComfyUI-Anima-Translator) · 个人维护 · 中文 README
 
 **ComfyUI 中文→Danbooru 标签离线翻译节点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jianghubujian/ComfyUI-Anima-Translator 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-12-16 10 → 2026-12-30 12（+2）
+2026-12-16 10 → 2026-12-31 13（+3）
 
 
 ---

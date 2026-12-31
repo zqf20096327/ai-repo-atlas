@@ -1,6 +1,6 @@
 # XXm222/shop-pulse
 
-⭐ 14 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/XXm222/shop-pulse) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/XXm222/shop-pulse) · 个人维护 · 中文 README
 
 **给多平台电商团队做多店经营监控与客服聊天质检**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "XXm222/shop-pulse 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 4 --> 15
-    line [5, 6, 8, 12, 14]
+    title "XXm222/shop-pulse 星数(近 6 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 16
+    line [5, 6, 8, 12, 14, 15]
 ```
 
-2026-12-25 5 → 2026-12-30 14（+9）
+2026-12-25 5 → 2026-12-31 15（+10）
 
 
 ---

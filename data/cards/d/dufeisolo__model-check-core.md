@@ -1,6 +1,6 @@
 # dufeisolo/model-check-core
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/dufeisolo/model-check-core) · [官网](https://model-check.org) · 个人维护 · 中文 README
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/dufeisolo/model-check-core) · [官网](https://model-check.org) · 个人维护 · 中文 README
 
 **验真 LLM API 中转是否真为所声明模型的指纹检测工具**
 
@@ -39,6 +39,18 @@
 
 > L15: **Model Check Core** is an open-source, lightweight **L2 black-box LLM behavioral fingerprinting engine and bank-bu
 > L32: - **Multi-Protocol Transport**: Auto-detects **OpenAI Chat Completions**, **OpenAI Responses**, **Anthropic Message
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dufeisolo/model-check-core 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
+```
+
+2026-12-30 20 → 2026-12-31 21（+1）
 
 
 ---

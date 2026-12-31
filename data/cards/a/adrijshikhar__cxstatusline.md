@@ -1,6 +1,6 @@
 # adrijshikhar/cxstatusline
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/adrijshikhar/cxstatusline) · [官网](https://cxstatusline.adrijshikhar.dev/) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/adrijshikhar/cxstatusline) · [官网](https://cxstatusline.adrijshikhar.dev/) · 个人维护
 
 **为 OpenAI Codex CLI 提供可定制的状态栏与状态行**
 
@@ -46,12 +46,12 @@ cxstatusline 通过注册为 Codex 自带的 status line provider，在其终端
 ```mermaid
 xychart-beta
     title "adrijshikhar/cxstatusline 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-18", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-18", "2026-12-31"]
     y-axis "stars" 15 --> 20
     line [16, 18, 19, 19]
 ```
 
-2026-12-01 16 → 2026-12-30 19（+3）
+2026-12-02 16 → 2026-12-31 19（+3）
 
 
 ---

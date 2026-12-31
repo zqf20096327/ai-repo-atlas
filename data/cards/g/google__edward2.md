@@ -1,6 +1,6 @@
 # google/edward2
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 719 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/google/edward2) · 组织维护
 
 **给研究者的轻量级概率编程语言，支持 TensorFlow/JAX/NumPy 后端**
 
@@ -11,7 +11,7 @@ Google 维护的 Python 概率编程库：用 RandomVariables 将概率模型写
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Google 维护的 Python 概率编程库：用 RandomVariables 将概率模型写
 ```mermaid
 xychart-beta
     title "google/edward2 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-23", "2026-12-31"]
     y-axis "stars" 716 --> 720
     line [717, 718, 719, 719]
 ```
 
-2026-11-30 717 → 2026-12-29 719（+2）
+2026-12-01 717 → 2026-12-31 719（+2）
 
 
 ---

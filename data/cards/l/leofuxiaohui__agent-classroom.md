@@ -1,6 +1,6 @@
 # leofuxiaohui/agent-classroom
 
-⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/leofuxiaohui/agent-classroom) · [官网](https://agentclassroom.dev) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/leofuxiaohui/agent-classroom) · [官网](https://agentclassroom.dev) · 个人维护
 
 **免费实操课程：用纯 Python 构建并验证一个 AI 客服 agent**
 
@@ -41,6 +41,18 @@
 > L5: A free, hands-on course: 25 units, no agent framework, and an agent small enough to read in one sitting.
 > L30: **Who it's for:** people who want to build and test AI agents (builders, PMs, developers, solution engineers, solo 
 > L43: ## The course
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "leofuxiaohui/agent-classroom 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 8
+    line [3, 7]
+```
+
+2026-12-30 3 → 2026-12-31 7（+4）
 
 
 ---

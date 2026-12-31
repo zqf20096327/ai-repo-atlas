@@ -1,6 +1,6 @@
 # Rodgervvv/OpenMail
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Rodgervvv/OpenMail) · [官网](https://openmail.rodger.top/) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Rodgervvv/OpenMail) · [官网](https://openmail.rodger.top/) · 个人维护 · 中文 README
 
 **开源桌面邮件客户端，本地缓存，可选自带 AI 模型自动分类邮件**
 
@@ -46,12 +46,12 @@ OpenMail 是一款面向 macOS 和 Windows 的开源桌面邮件客户端，通�
 ```mermaid
 xychart-beta
     title "Rodgervvv/OpenMail 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-27", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-30 3（+0）
+2026-12-27 3 → 2026-12-31 3（+0）
 
 
 ---

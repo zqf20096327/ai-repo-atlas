@@ -1,6 +1,6 @@
 # TomStog/Infrared-BP
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Python · 推送 2026-12-19 · [GitHub](https://github.com/TomStog/Infrared-BP) · 个人维护
 
 **非接触红外视频血压估算研究的数据集与拟合代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TomStog/Infrared-BP 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-20 13 → 2026-12-29 13（+0）
+2026-12-20 13 → 2026-12-31 13（+0）
 
 
 ---

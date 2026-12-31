@@ -1,6 +1,6 @@
 # douglasiyer32/unsloth
 
-⭐ 500 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/douglasiyer32/unsloth) · [官网](https://douglasiyer32.github.io/unsloth/) · 个人维护
+⭐ 571 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/douglasiyer32/unsloth) · [官网](https://douglasiyer32.github.io/unsloth/) · 个人维护
 
 **Windows 低显存环境微调 LLM 的参考文档页**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "douglasiyer32/unsloth 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 545
-    line [45, 182, 258, 367, 433, 500]
+    title "douglasiyer32/unsloth 星数(近 7 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 623
+    line [45, 182, 258, 367, 433, 500, 571]
 ```
 
-2026-12-24 45 → 2026-12-30 500（+455）
+2026-12-24 45 → 2026-12-31 571（+526）
 
 
 ---

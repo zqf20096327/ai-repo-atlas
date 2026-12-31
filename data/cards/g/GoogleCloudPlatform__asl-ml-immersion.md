@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/asl-ml-immersion
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 2,625 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/GoogleCloudPlatform/asl-ml-immersion) · 组织维护
 
 **Google Cloud 上的机器学习与生成式 AI 训练课程资源库**
 
@@ -11,7 +11,7 @@ Google Cloud Advanced Solutions Lab (ASL) 团队维护的教学仓库，包含�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Google Cloud Advanced Solutions Lab (ASL) 团队维护的教学仓库，包含�
 ```mermaid
 xychart-beta
     title "GoogleCloudPlatform/asl-ml-immersion 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-27", "2026-12-31"]
     y-axis "stars" 2620 --> 2628
-    line [2621, 2622, 2623, 2624, 2625, 2626, 2627, 2626, 2626]
+    line [2621, 2622, 2623, 2624, 2625, 2626, 2627, 2626, 2625]
 ```
 
-2026-11-30 2,621 → 2026-12-29 2,626（+5）
+2026-12-01 2,621 → 2026-12-31 2,625（+4）
 
 
 ---

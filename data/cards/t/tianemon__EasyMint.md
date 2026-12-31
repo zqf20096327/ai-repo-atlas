@@ -1,6 +1,6 @@
 # tianemon/EasyMint
 
-⭐ 110 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/tianemon/EasyMint) · [官网](https://tianemon.github.io/EasyMint/) · 个人维护 · 中文 README
+⭐ 111 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/tianemon/EasyMint) · [官网](https://tianemon.github.io/EasyMint/) · 个人维护 · 中文 README
 
 **给非技术用户的桌面 AI 编程工作台，全程图形化驱动 AI 开发**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "tianemon/EasyMint 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-17", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 100 --> 111
-    line [101, 102, 103, 104, 107, 106, 107, 109, 110, 110]
+    title "tianemon/EasyMint 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-17", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 101 --> 112
+    line [102, 103, 104, 107, 106, 107, 109, 110, 111]
 ```
 
-2026-12-01 101 → 2026-12-30 110（+9）
+2026-12-02 102 → 2026-12-31 111（+9）
 
 
 ---

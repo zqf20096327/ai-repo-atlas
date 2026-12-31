@@ -1,6 +1,6 @@
 # SENATOROVAI/Normal-equations-scalar-form-solver-simple-linear-regression-course
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 36 · Jupyter Notebook · MIT · 推送 2026-03-17 · [GitHub](https://github.com/SENATOROVAI/Normal-equations-scalar-form-solver-simple-linear-regression-course) · [官网](https://SenatorovAI.com) · 个人维护
 
 **教学用：一元线性回归正规方程闭式解的 NumPy 求解器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "SENATOROVAI/Normal-equations-scalar-form-solver-simple-linear-regression-course 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-30 36 → 2026-12-29 36（+0）
+2026-12-01 36 → 2026-12-31 36（+0）
 
 
 ---

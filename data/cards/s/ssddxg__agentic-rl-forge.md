@@ -1,6 +1,6 @@
 # ssddxg/agentic-rl-forge
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/ssddxg/agentic-rl-forge) · 个人维护 · 中文 README
 
 **本地 Agent RL 工作台：Search-R1 轨迹采集与训练数据交付**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ssddxg/agentic-rl-forge 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 20 --> 23
     line [22, 21, 21]
 ```
 
-2026-11-30 22 → 2026-12-29 21（-1）
+2026-12-01 22 → 2026-12-31 21（-1）
 
 
 ---

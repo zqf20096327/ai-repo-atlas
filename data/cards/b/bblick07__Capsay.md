@@ -1,6 +1,6 @@
 # bblick07/Capsay
 
-⭐ 3 · C# · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/bblick07/Capsay) · 个人维护
+⭐ 3 · C# · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/bblick07/Capsay) · 个人维护
 
 **按住 Caps Lock 说话即输入的本地语音打字与语音助手**
 
@@ -41,6 +41,18 @@
 > L4:  Voice typing and a voice assistant that run on your own computer.
 > L25: Capsay turns Caps Lock into a voice key for your whole computer. Hold it and speak, and your words are typed, clean
 > L29: **Offline by default, your own AI if you want it:** Capsay runs on your computer. If you want a different or strong
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bblick07/Capsay 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

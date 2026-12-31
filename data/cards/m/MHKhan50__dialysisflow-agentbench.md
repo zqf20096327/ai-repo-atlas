@@ -1,6 +1,6 @@
 # MHKhan50/dialysisflow-agentbench
 
-⭐ 9 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/dialysisflow-agentbench) · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/MHKhan50/dialysisflow-agentbench) · 个人维护
 
 **面向医疗调度研究者的透析服务中断多智能体基准（1,200 场景）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MHKhan50/dialysisflow-agentbench 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 6 --> 10
-    line [7, 9, 9]
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 6 --> 11
+    line [7, 9, 10]
 ```
 
-2026-12-26 7 → 2026-12-30 9（+2）
+2026-12-26 7 → 2026-12-31 10（+3）
 
 
 ---

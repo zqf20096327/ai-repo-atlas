@@ -1,6 +1,6 @@
 # jordenyt/stable_diffusion_sketch
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 131 · Java · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/jordenyt/stable_diffusion_sketch) · 个人维护
 
 **Android 平板/手机上的绘图转 AI 图像客户端，连接自建 ComfyUI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jordenyt/stable_diffusion_sketch 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-15", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-15", "2026-12-25", "2026-12-31"]
     y-axis "stars" 127 --> 132
     line [128, 129, 130, 131, 131]
 ```
 
-2026-11-30 128 → 2026-12-29 131（+3）
+2026-12-01 128 → 2026-12-31 131（+3）
 
 
 ---

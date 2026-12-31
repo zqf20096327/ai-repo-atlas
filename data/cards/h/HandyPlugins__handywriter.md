@@ -45,12 +45,12 @@ WordPress 插件，面向 WordPress 站点使用者：输入标题即可生成�
 ```mermaid
 xychart-beta
     title "HandyPlugins/handywriter 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-01 18 → 2026-12-30 18（+0）
+2026-12-02 18 → 2026-12-31 18（+0）
 
 
 ---

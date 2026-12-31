@@ -1,6 +1,6 @@
 # xiaoliu07-sudo/xiaoliu-pojia
 
-⭐ 70 · Python · 推送 2026-08-04 · [GitHub](https://github.com/xiaoliu07-sudo/xiaoliu-pojia) · 个人维护 · 中文 README
+⭐ 71 · Python · 推送 2026-08-04 · [GitHub](https://github.com/xiaoliu07-sudo/xiaoliu-pojia) · 个人维护 · 中文 README
 
 **Codex CLI 破甲提示词与一键部署工具，解除安全拒绝**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiaoliu07-sudo/xiaoliu-pojia 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-30"]
-    y-axis "stars" 67 --> 71
-    line [68, 69, 70, 70]
+    title "xiaoliu07-sudo/xiaoliu-pojia 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
+    y-axis "stars" 68 --> 72
+    line [69, 70, 71]
 ```
 
-2026-12-01 68 → 2026-12-30 70（+2）
+2026-12-02 69 → 2026-12-31 71（+2）
 
 
 ---

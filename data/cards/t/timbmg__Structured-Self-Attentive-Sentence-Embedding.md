@@ -1,6 +1,6 @@
 # timbmg/Structured-Self-Attentive-Sentence-Embedding
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · Python · 推送 2026-06-10 · [GitHub](https://github.com/timbmg/Structured-Self-Attentive-Sentence-Embedding) · [官网](https://arxiv.org/pdf/1703.03130.pdf) · 个人维护
 
 **Lin et al. 2017 自注意力句子嵌入论文的 PyTorch 复现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "timbmg/Structured-Self-Attentive-Sentence-Embedding 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # apple/pfl-research
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 360 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/apple/pfl-research) · [官网](http://apple.github.io/pfl-research/) · 组织维护
 
 **Apple 出品的隐私保护联邦学习仿真研究框架**
 
@@ -11,7 +11,7 @@ Python 框架 pfl，供研究人员在隐私保护联邦学习（PFL）场景下
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Python 框架 pfl，供研究人员在隐私保护联邦学习（PFL）场景下
 ```mermaid
 xychart-beta
     title "apple/pfl-research 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-26", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-26", "2026-12-27", "2026-12-31"]
     y-axis "stars" 356 --> 361
     line [357, 358, 359, 360, 360]
 ```
 
-2026-11-30 357 → 2026-12-29 360（+3）
+2026-12-01 357 → 2026-12-31 360（+3）
 
 
 ---

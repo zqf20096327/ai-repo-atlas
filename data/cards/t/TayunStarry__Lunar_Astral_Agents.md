@@ -1,6 +1,6 @@
 # TayunStarry/Lunar_Astral_Agents
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 35 · C++ · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/TayunStarry/Lunar_Astral_Agents) · 个人维护 · 中文 README
 
 **纯本地化桌面 AI 智能体平台，多模态推理全在本地**
 
@@ -11,7 +11,7 @@ README 内容以架构图占位为主（架构分层、请求流程、显存时�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ README 内容以架构图占位为主（架构分层、请求流程、显存时�
 ```mermaid
 xychart-beta
     title "TayunStarry/Lunar_Astral_Agents 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 33 --> 36
+    line [34, 35]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-31 35（+1）
 
 
 ---

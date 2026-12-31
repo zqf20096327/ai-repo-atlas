@@ -1,6 +1,6 @@
 # storyicon/comfyui_segment_anything
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 1,126 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/storyicon/comfyui_segment_anything) · 个人维护
 
 **ComfyUI 节点：用语义文本描述分割图像任意元素**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "storyicon/comfyui_segment_anything 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 1121 --> 1124
-    line [1122, 1123, 1123]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 1121 --> 1127
+    line [1122, 1123, 1126]
 ```
 
-2026-12-21 1,122 → 2026-12-29 1,123（+1）
+2026-12-21 1,122 → 2026-12-31 1,126（+4）
 
 
 ---

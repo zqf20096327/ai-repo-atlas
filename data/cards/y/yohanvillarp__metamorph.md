@@ -1,6 +1,6 @@
 # yohanvillarp/metamorph
 
-⭐ 21 · TypeScript · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/yohanvillarp/metamorph) · [官网](https://metamorph.nikelyh.com) · 个人维护
+⭐ 21 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/yohanvillarp/metamorph) · [官网](https://metamorph.nikelyh.com) · 个人维护
 
 **多 Agent 编排的代码/框架自动迁移 CLI 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yohanvillarp/metamorph 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
     y-axis "stars" 20 --> 23
     line [22, 21, 21]
 ```
 
-2026-11-30 22 → 2026-12-30 21（-1）
+2026-12-01 22 → 2026-12-31 21（-1）
 
 
 ---

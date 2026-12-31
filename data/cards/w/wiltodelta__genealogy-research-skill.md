@@ -1,6 +1,6 @@
 # wiltodelta/genealogy-research-skill
 
-⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wiltodelta/genealogy-research-skill) · [官网](https://wiltodelta.com/projects/genealogy-research-skill/) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/wiltodelta/genealogy-research-skill) · [官网](https://wiltodelta.com/projects/genealogy-research-skill/) · 个人维护 · 中文 README
 
 **面向编码 Agent 的家谱研究技能：证据优先地查证家族史**
 
@@ -41,6 +41,18 @@
 > L151: - **`SKILL.md`** - progressive-disclosure instructions loaded by AI assistants.
 > L29: A plain AI chat readily merges two people who share a name and forgets where a date came from. When an 1892 parish 
 > L136: - **Local tools vs. cloud AI chats:** tree validation, DNA calculations, backups, and atlas building run locally o
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wiltodelta/genealogy-research-skill 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

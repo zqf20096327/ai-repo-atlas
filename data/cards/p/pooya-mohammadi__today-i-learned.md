@@ -1,6 +1,6 @@
 # pooya-mohammadi/today-i-learned
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · 推送 2026-07-31 · [GitHub](https://github.com/pooya-mohammadi/today-i-learned) · 个人维护
 
 **个人学习笔记仓库：Python/深度学习/Docker/Git/Linux 等 Q&A**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "pooya-mohammadi/today-i-learned 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

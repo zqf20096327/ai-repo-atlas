@@ -1,6 +1,6 @@
 # Sega757/Fast-AtomRAG-Core
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 85 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/Sega757/Fast-AtomRAG-Core) · 个人维护
 
 **为 RAG 提供低延迟混合检索服务：向量+图检索+路由**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sega757/Fast-AtomRAG-Core 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 84 --> 86
     line [85, 85]
 ```
 
-2026-11-30 85 → 2026-12-29 85（+0）
+2026-12-01 85 → 2026-12-31 85（+0）
 
 
 ---

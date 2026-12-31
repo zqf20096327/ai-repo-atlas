@@ -1,6 +1,6 @@
 # Rowe1104/Octact
 
-⭐ 29 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Rowe1104/Octact) · 个人维护 · 中文 README
+⭐ 40 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Rowe1104/Octact) · 个人维护 · 中文 README
 
 **让 AI agent 远程操控多台 Windows/Linux 主机的 MCP 服务器**
 
@@ -40,6 +40,18 @@
 
 > L36: **MCP** lets an assistant query hosts, transfer files and operate available windows. The **CLI** lets you check the
 > L105:  Current main branch · 23 tools, 3 resources, 1 resource template, 4 prompts and 5 optional Skills
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rowe1104/Octact 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 28 --> 41
+    line [29, 40]
+```
+
+2026-12-30 29 → 2026-12-31 40（+11）
 
 
 ---

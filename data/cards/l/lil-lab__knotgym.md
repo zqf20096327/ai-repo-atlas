@@ -1,6 +1,6 @@
 # lil-lab/knotgym
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 20 · Python · 推送 2026-06-09 · [GitHub](https://github.com/lil-lab/knotgym) · [官网](https://lil-lab.github.io/knotgym/) · 组织维护
 
 **视觉空间推理（打结）研究的极简强化学习环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lil-lab/knotgym 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

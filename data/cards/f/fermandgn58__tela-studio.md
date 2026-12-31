@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "fermandgn58/tela-studio 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-30"]
+    title "fermandgn58/tela-studio 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-24 3 → 2026-12-30 4（+1）
+2026-12-24 3 → 2026-12-31 4（+1）
 
 
 ---

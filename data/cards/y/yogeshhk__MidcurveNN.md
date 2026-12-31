@@ -1,6 +1,6 @@
 # yogeshhk/MidcurveNN
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 45 · TeX · MIT · 推送 2026-12-28 · [GitHub](https://github.com/yogeshhk/MidcurveNN) · 个人维护
 
 **研究者项目：用神经网络求 2D 闭合多边形的中线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yogeshhk/MidcurveNN 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 43 --> 46
     line [44, 45, 45]
 ```
 
-2026-11-30 44 → 2026-12-29 45（+1）
+2026-12-01 44 → 2026-12-31 45（+1）
 
 
 ---

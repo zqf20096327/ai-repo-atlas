@@ -1,6 +1,6 @@
 # stefmolin/Hands-On-Data-Analysis-with-Pandas-2nd-edition
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 743 · Jupyter Notebook · MIT · 推送 2026-04-11 · [GitHub](https://github.com/stefmolin/Hands-On-Data-Analysis-with-Pandas-2nd-edition) · [官网](https://www.amazon.com/Hands-Data-Analysis-Pandas-visualization/dp/1800563450) · 个人维护
 
 **《Hands-On Data Analysis with Pandas》第二版配套代码仓库**
 
@@ -11,7 +11,7 @@ Packt 出版图书的官方代码仓库，提供全部章节的 Jupyter notebook
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Packt 出版图书的官方代码仓库，提供全部章节的 Jupyter notebook
 ```mermaid
 xychart-beta
     title "stefmolin/Hands-On-Data-Analysis-with-Pandas-2nd-edition 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-20", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 738 --> 743
-    line [739, 740, 741, 742, 742]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-20", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 738 --> 744
+    line [739, 740, 741, 742, 743]
 ```
 
-2026-11-30 739 → 2026-12-29 742（+3）
+2026-12-01 739 → 2026-12-31 743（+4）
 
 
 ---

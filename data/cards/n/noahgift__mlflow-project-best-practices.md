@@ -1,6 +1,6 @@
 # noahgift/mlflow-project-best-practices
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 54 · Jupyter Notebook · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/mlflow-project-best-practices) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=mlflow-project-best-practices) · 个人维护
 
 **MLflow 端到端 MLOps 示例项目与教学材料**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "noahgift/mlflow-project-best-practices 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-30 54 → 2026-12-29 54（+0）
+2026-12-01 54 → 2026-12-31 54（+0）
 
 
 ---

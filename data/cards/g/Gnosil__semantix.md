@@ -1,6 +1,6 @@
 # Gnosil/semantix
 
-⭐ 813 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Gnosil/semantix) · [官网](https://semantix.ensureok.ai) · 个人维护 · 中文 README
+⭐ 813 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Gnosil/semantix) · [官网](https://semantix.ensureok.ai) · 个人维护 · 中文 README
 
 **为 AI 编码代理提供跨会话记忆复用与缓存优化的内核**
 
@@ -45,13 +45,13 @@ Semantix 由两部分组成：内置记忆内核的 CLI 编码代理（semantix-
 
 ```mermaid
 xychart-beta
-    title "Gnosil/semantix 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-12", "2026-12-13", "2026-12-30"]
-    y-axis "stars" 812 --> 817
-    line [816, 815, 814, 813, 813]
+    title "Gnosil/semantix 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-13", "2026-12-31"]
+    y-axis "stars" 812 --> 816
+    line [815, 814, 813, 813]
 ```
 
-2026-12-01 816 → 2026-12-30 813（-3）
+2026-12-02 815 → 2026-12-31 813（-2）
 
 
 ---

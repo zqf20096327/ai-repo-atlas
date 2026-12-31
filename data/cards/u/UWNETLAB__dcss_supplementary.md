@@ -1,6 +1,6 @@
 # UWNETLAB/dcss_supplementary
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 29 · HTML · MIT · 推送 2026-07-18 · [GitHub](https://github.com/UWNETLAB/dcss_supplementary) · 组织维护
 
 **《Doing Computational Social Science》一书的配套代码与数据集**
 
@@ -11,7 +11,7 @@ John McLevey 2021 年著作的在线补充材料仓库：包含各章节与模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ John McLevey 2021 年著作的在线补充材料仓库：包含各章节与模�
 ```mermaid
 xychart-beta
     title "UWNETLAB/dcss_supplementary 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 29（+0）
 
 
 ---

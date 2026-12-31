@@ -1,6 +1,6 @@
 # senithkuruvitage/sentimind-ai
 
-⭐ 3 · Jupyter Notebook · 推送 2026-12-27 · [GitHub](https://github.com/senithkuruvitage/sentimind-ai) · 个人维护
+⭐ 4 · Jupyter Notebook · 推送 2026-12-27 · [GitHub](https://github.com/senithkuruvitage/sentimind-ai) · 个人维护
 
 **用 Python 做情感分析的实践项目：文本预处理与情感分类**
 
@@ -35,6 +35,18 @@
 ## 证据(README 行号)
 
 > L2: A sentiment analysis project exploring machine learning, natural language processing, text preprocessing, and sentim
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "senithkuruvitage/sentimind-ai 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

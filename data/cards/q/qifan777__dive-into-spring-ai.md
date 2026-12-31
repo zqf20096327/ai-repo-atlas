@@ -1,6 +1,6 @@
 # qifan777/dive-into-spring-ai
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 424 · Java · 推送 2026-11-05 · [GitHub](https://github.com/qifan777/dive-into-spring-ai) · [官网](https://www.jarcheng.top/blog/project/spring-ai/intro.html) · 个人维护 · 中文 README
 
 **SpringAI 教学项目：覆盖 SSE/RAG/Agent 等知识点的配套代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qifan777/dive-into-spring-ai 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 423 --> 426
     line [425, 424, 424]
 ```
 
-2026-11-30 425 → 2026-12-29 424（-1）
+2026-12-01 425 → 2026-12-31 424（-1）
 
 
 ---

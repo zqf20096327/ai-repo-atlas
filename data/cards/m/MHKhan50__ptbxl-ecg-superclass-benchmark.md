@@ -1,6 +1,6 @@
 # MHKhan50/ptbxl-ecg-superclass-benchmark
 
-⭐ 9 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/MHKhan50/ptbxl-ecg-superclass-benchmark) · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/MHKhan50/ptbxl-ecg-superclass-benchmark) · 个人维护
 
 **PTB-XL 心电五超类多标签分类的 1D CNN/ResNet 基线基准**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MHKhan50/ptbxl-ecg-superclass-benchmark 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 6 --> 10
-    line [7, 9, 9]
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 6 --> 11
+    line [7, 9, 10]
 ```
 
-2026-12-26 7 → 2026-12-30 9（+2）
+2026-12-26 7 → 2026-12-31 10（+3）
 
 
 ---

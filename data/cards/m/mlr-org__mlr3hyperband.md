@@ -1,6 +1,6 @@
 # mlr-org/mlr3hyperband
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 19 · R · LGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/mlr-org/mlr3hyperband) · [官网](https://mlr3hyperband.mlr-org.com) · 组织维护
 
 **R 包：为 mlr3 生态提供 Successive Halving 与 Hyperband 超参数优化算法**
 
@@ -11,7 +11,7 @@ mlr3 生态的 R 扩展包，实现 Successive Halving 与 Hyperband 两种多�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ mlr3 生态的 R 扩展包，实现 Successive Halving 与 Hyperband 两种多�
 ```mermaid
 xychart-beta
     title "mlr-org/mlr3hyperband 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

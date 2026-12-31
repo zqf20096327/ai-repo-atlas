@@ -1,6 +1,6 @@
 # awslabs/aiops-modules
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 105 · Python · Apache-2.0 · 推送 2026-05-11 · [GitHub](https://github.com/awslabs/aiops-modules) · 组织维护
 
 **AWS 上 ML/LLM/GenAI 开发运维的可复用 IaC 模块集**
 
@@ -11,7 +11,7 @@ awslabs 维护的基础设施即代码模块集合，配合 SeedFarmer CLI 使�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ awslabs 维护的基础设施即代码模块集合，配合 SeedFarmer CLI 使�
 ```mermaid
 xychart-beta
     title "awslabs/aiops-modules 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 103 --> 106
     line [104, 105, 105]
 ```
 
-2026-11-30 104 → 2026-12-29 105（+1）
+2026-12-01 104 → 2026-12-31 105（+1）
 
 
 ---

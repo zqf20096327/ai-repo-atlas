@@ -1,6 +1,6 @@
 # tachyonmcp/tachyon
 
-⭐ 42 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/tachyonmcp/tachyon) · [官网](https://tachyonmcp.dev) · 组织维护
+⭐ 42 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/tachyonmcp/tachyon) · [官网](https://tachyonmcp.dev) · 组织维护
 
 **面向 Java/Kotlin 开发者的 MCP 服务器运行时**
 
@@ -45,12 +45,12 @@ Tachyon MCP 是 Java 21+ 的 Model Context Protocol 服务器运行时，实现 
 ```mermaid
 xychart-beta
     title "tachyonmcp/tachyon 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-16", "2026-12-23", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-16", "2026-12-23", "2026-12-31"]
     y-axis "stars" 39 --> 43
     line [41, 40, 41, 42, 42]
 ```
 
-2026-12-01 41 → 2026-12-30 42（+1）
+2026-12-02 41 → 2026-12-31 42（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # LebToki/Chat-with-Ollama
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · PHP · 推送 2026-12-23 · [GitHub](https://github.com/LebToki/Chat-with-Ollama) · 组织维护
 
 **对接 Ollama 本地模型的 PHP RAG 聊天应用，可上传文档问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LebToki/Chat-with-Ollama 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

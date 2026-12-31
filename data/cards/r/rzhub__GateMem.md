@@ -1,6 +1,6 @@
 # rzhub/GateMem
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 133 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/rzhub/GateMem) · [官网](https://rzhub.github.io/GateMem/project.html) · 组织维护
 
 **多主体共享记忆 LLM Agent 的记忆治理评测基准与工具包**
 
@@ -11,7 +11,7 @@ GateMem 是一个基准数据集与评测工具包，用于测试记忆增强 LL
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ GateMem 是一个基准数据集与评测工具包，用于测试记忆增强 LL
 ```mermaid
 xychart-beta
     title "rzhub/GateMem 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-31"]
     y-axis "stars" 132 --> 137
     line [136, 135, 133, 133]
 ```
 
-2026-11-30 136 → 2026-12-29 133（-3）
+2026-12-01 136 → 2026-12-31 133（-3）
 
 
 ---

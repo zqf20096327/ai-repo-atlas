@@ -1,6 +1,6 @@
 # yonatantussa/chainofexperience
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/yonatantussa/chainofexperience) · 个人维护
 
 **从人机交互轨迹学习预测 AI agent 何时需人工介入的研究框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yonatantussa/chainofexperience 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-31"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 10, 10]
 ```
 
-2026-12-05 10 → 2026-12-29 10（+0）
+2026-12-05 10 → 2026-12-31 10（+0）
 
 
 ---

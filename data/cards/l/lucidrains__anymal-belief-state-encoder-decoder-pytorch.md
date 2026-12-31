@@ -1,6 +1,6 @@
 # lucidrains/anymal-belief-state-encoder-decoder-pytorch
 
-⭐ 88 · Python · MIT · 推送 2026-08-16 · [GitHub](https://github.com/lucidrains/anymal-belief-state-encoder-decoder-pytorch) · 个人维护
+⭐ 89 · Python · MIT · 推送 2026-08-16 · [GitHub](https://github.com/lucidrains/anymal-belief-state-encoder-decoder-pytorch) · 个人维护
 
 **ETH Zürich 四足机器人论文信念状态编解码器的 PyTorch 实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/anymal-belief-state-encoder-decoder-pytorch 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-25", "2026-12-31"]
     y-axis "stars" 87 --> 90
-    line [89, 88, 88]
+    line [89, 88, 89]
 ```
 
-2026-12-01 89 → 2026-12-30 88（-1）
+2026-12-02 89 → 2026-12-31 89（+0）
 
 
 ---

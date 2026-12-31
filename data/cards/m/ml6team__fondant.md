@@ -1,6 +1,6 @@
 # ml6team/fondant
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 361 · Python · Apache-2.0 · 推送 2026-02-20 · [GitHub](https://github.com/ml6team/fondant) · [官网](https://fondant.ai/en/stable/) · 组织维护
 
 **构建与共享可复用数据处理流水线的 Python 数据框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ml6team/fondant 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 359 --> 362
     line [360, 361, 361]
 ```
 
-2026-11-30 360 → 2026-12-29 361（+1）
+2026-12-01 360 → 2026-12-31 361（+1）
 
 
 ---

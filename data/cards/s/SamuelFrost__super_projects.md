@@ -1,6 +1,6 @@
 # SamuelFrost/super_projects
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/SamuelFrost/super_projects) · 个人维护
 
 **团队共享的容器化开发环境模板，内置 AI 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SamuelFrost/super_projects 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-18", "2026-12-31"]
     y-axis "stars" 23 --> 27
-    line [24, 25, 26, 26]
+    line [24, 25, 26, 25]
 ```
 
-2026-11-30 24 → 2026-12-29 26（+2）
+2026-12-01 24 → 2026-12-31 25（+1）
 
 
 ---

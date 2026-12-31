@@ -1,6 +1,6 @@
 # cristobalmitchell/pokedex
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Jupyter Notebook · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/cristobalmitchell/pokedex) · [官网](https://www.kaggle.com/cristobalmitchell/pokedex) · 个人维护
 
 **覆盖全部 1,025 只宝可梦的结构化数据集与可复现构建管线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cristobalmitchell/pokedex 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 19, 20, 20]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 19, 20, 21]
 ```
 
-2026-11-30 18 → 2026-12-29 20（+2）
+2026-12-01 18 → 2026-12-31 21（+3）
 
 
 ---

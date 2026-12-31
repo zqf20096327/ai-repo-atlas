@@ -1,6 +1,6 @@
 # luiscleto/shepherdr
 
-⭐ 28 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/luiscleto/shepherdr) · 个人维护
+⭐ 28 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/luiscleto/shepherdr) · 个人维护
 
 **手机端监控与控制 Herdr 工作区和 AI agent 的 Web 界面**
 
@@ -46,12 +46,12 @@ Shepherdr 是 Herdr 的配套 Web 界面，在本地机器上运行并通过私�
 ```mermaid
 xychart-beta
     title "luiscleto/shepherdr 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-27", "2026-12-31"]
     y-axis "stars" 25 --> 29
     line [26, 27, 28, 28]
 ```
 
-2026-12-01 26 → 2026-12-30 28（+2）
+2026-12-02 26 → 2026-12-31 28（+2）
 
 
 ---

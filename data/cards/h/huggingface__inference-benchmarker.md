@@ -1,6 +1,6 @@
 # huggingface/inference-benchmarker
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 180 · Rust · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/inference-benchmarker) · 组织维护
 
 **给部署者的 LLM 推理服务器基准测试工具**
 
@@ -11,7 +11,7 @@ Hugging Face 维护的 Rust 命令行基准测试工具，面向暴露 OpenAI �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Hugging Face 维护的 Rust 命令行基准测试工具，面向暴露 OpenAI �
 ```mermaid
 xychart-beta
     title "huggingface/inference-benchmarker 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 177 --> 181
     line [178, 180, 180]
 ```
 
-2026-11-30 178 → 2026-12-29 180（+2）
+2026-12-01 178 → 2026-12-31 180（+2）
 
 
 ---

@@ -40,6 +40,18 @@
 > L10: A list of 3,516 recommender systems papers published at RecSys, SIGIR, KDD, WWW, CIKM, WSDM, AAAI, IJCAI, NeurIPS a
 > L76: Topics are assigned from words in the title, so a paper can appear in several or in none.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ceo21ckim/Awesome-Recsys 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 258 --> 260
+    line [259, 259]
+```
+
+2026-12-30 259 → 2026-12-31 259（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d636c9bbac8c` · [字段定义](../../DATASET.md)*

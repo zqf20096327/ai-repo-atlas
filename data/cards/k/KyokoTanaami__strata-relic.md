@@ -1,6 +1,6 @@
 # KyokoTanaami/strata-relic
 
-⭐ 90 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/KyokoTanaami/strata-relic) · 个人维护
+⭐ 97 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/KyokoTanaami/strata-relic) · 个人维护
 
 **在 12 GB RTX 3060 上高吞吐运行 Qwen4-35B-A3B 的 Strata CUDA 补丁**
 
@@ -40,6 +40,18 @@
 > L5: A custom CUDA fork of Strata built to run Qwen4-35B-A3B at high throughput across GPU VRAM, system RAM, and a regula
 > L11: 1. Extract `strata-relic-v0.2.0-windows-x64-cuda13.zip` from GitHub Releases v0.2.0 to a writable folder. Requires 
 > L27: The patch compiles and runs on Linux as well using the 1-line GCC template fix contributed by muazkadan. See patche
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KyokoTanaami/strata-relic 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 89 --> 98
+    line [90, 97]
+```
+
+2026-12-30 90 → 2026-12-31 97（+7）
 
 
 ---

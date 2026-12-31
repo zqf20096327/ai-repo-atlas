@@ -1,6 +1,6 @@
 # Code4Delphi/ia-na-pratica
 
-⭐ 21 · 推送 2026-11-13 · [GitHub](https://github.com/Code4Delphi/ia-na-pratica) · [官网](https://github.com/Code4Delphi/ia-na-pratica) · 个人维护
+⭐ 20 · 推送 2026-11-13 · [GitHub](https://github.com/Code4Delphi/ia-na-pratica) · [官网](https://github.com/Code4Delphi/ia-na-pratica) · 个人维护
 
 **面向 Delphi 开发者的 AI 集成实践视频系列与示例源码合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Code4Delphi/ia-na-pratica 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 19 --> 22
+    line [21, 20]
 ```
 
-2026-12-01 21 → 2026-12-30 21（+0）
+2026-12-02 21 → 2026-12-31 20（-1）
 
 
 ---

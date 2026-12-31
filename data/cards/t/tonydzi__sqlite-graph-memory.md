@@ -1,6 +1,6 @@
 # tonydzi/sqlite-graph-memory
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/tonydzi/sqlite-graph-memory) · [官网](https://pypi.org/project/sqlite-graph-memory/) · 个人维护 · 中文 README
 
 **为 Claude Code/Cursor/Codex 提供 markdown 笔记图谱记忆的 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tonydzi/sqlite-graph-memory 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-12-06", "2026-12-10", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-11-29", "2026-12-06", "2026-12-10", "2026-12-26", "2026-12-31"]
     y-axis "stars" 17 --> 22
-    line [18, 20, 21, 20, 20]
+    line [18, 20, 21, 20, 21]
 ```
 
-2026-11-28 18 → 2026-12-29 20（+2）
+2026-11-29 18 → 2026-12-31 21（+3）
 
 
 ---

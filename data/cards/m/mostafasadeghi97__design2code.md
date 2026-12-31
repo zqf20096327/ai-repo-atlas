@@ -1,6 +1,6 @@
 # mostafasadeghi97/design2code
 
-⭐ 693 · TypeScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/mostafasadeghi97/design2code) · 个人维护
+⭐ 694 · TypeScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/mostafasadeghi97/design2code) · 个人维护
 
 **把设计截图/线框/Figma 转成 HTML/CSS/JS 代码的 Web 应用**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mostafasadeghi97/design2code 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-18", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 686 --> 694
-    line [687, 688, 689, 690, 692, 693, 693]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-18", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 686 --> 695
+    line [687, 688, 689, 690, 692, 693, 694]
 ```
 
-2026-12-01 687 → 2026-12-30 693（+6）
+2026-12-02 687 → 2026-12-31 694（+7）
 
 
 ---

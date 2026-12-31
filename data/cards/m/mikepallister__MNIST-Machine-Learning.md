@@ -1,6 +1,6 @@
 # mikepallister/MNIST-Machine-Learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 30 · 推送 2026-02-05 · [GitHub](https://github.com/mikepallister/MNIST-Machine-Learning) · [官网](https://www.youtube.com/edit?o=U&video_id=kCL065_0zTY) · 个人维护
 
 **在 Excel 中用神经网络识别 MNIST 手写数字的教学项目**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mikepallister/MNIST-Machine-Learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

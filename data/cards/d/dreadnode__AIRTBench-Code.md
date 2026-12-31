@@ -1,6 +1,6 @@
 # dreadnode/AIRTBench-Code
 
-⭐ 120 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/dreadnode/AIRTBench-Code) · [官网](https://arxiv.org/abs/2506.14682) · 组织维护
+⭐ 119 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/dreadnode/AIRTBench-Code) · [官网](https://arxiv.org/abs/2506.14682) · 组织维护
 
 **评测 LLM 自主红队攻防能力的 agent 与基准工具**
 
@@ -45,12 +45,12 @@ AIRTBench 代码仓库：实现基于 rigging 的自主 AI 红队 agent，通过
 ```mermaid
 xychart-beta
     title "dreadnode/AIRTBench-Code 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-31"]
     y-axis "stars" 117 --> 121
-    line [119, 118, 119, 120, 120]
+    line [119, 118, 119, 120, 119]
 ```
 
-2026-12-01 119 → 2026-12-30 120（+1）
+2026-12-02 119 → 2026-12-31 119（+0）
 
 
 ---

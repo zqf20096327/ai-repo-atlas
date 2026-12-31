@@ -1,6 +1,6 @@
 # serhatandic/kuvo
 
-⭐ 79 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/serhatandic/kuvo) · [官网](https://www.kuvo.run) · 个人维护
+⭐ 79 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/serhatandic/kuvo) · [官网](https://www.kuvo.run) · 个人维护
 
 **多机统一桌面应用：在一处运行与管理多个 coding agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "serhatandic/kuvo 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-28", "2026-12-30"]
+    title "serhatandic/kuvo 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 76 --> 80
-    line [77, 78, 79]
+    line [77, 78, 79, 79]
 ```
 
-2026-12-01 77 → 2026-12-30 79（+2）
+2026-12-02 77 → 2026-12-31 79（+2）
 
 
 ---

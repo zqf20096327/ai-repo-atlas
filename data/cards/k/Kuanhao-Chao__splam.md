@@ -1,6 +1,6 @@
 # Kuanhao-Chao/splam
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 63 · C++ · 推送 2026-07-29 · [GitHub](https://github.com/Kuanhao-Chao/splam) · [官网](https://khchao.com/splam/) · 组织维护
 
 **深度学习剪接位点预测器，评估并清理 RNA-Seq 剪接比对**
 
@@ -45,12 +45,12 @@ Splam 利用深度残差卷积神经网络，仅基于剪接供体/受体位点�
 ```mermaid
 xychart-beta
     title "Kuanhao-Chao/splam 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-30 63 → 2026-12-29 63（+0）
+2026-12-01 63 → 2026-12-31 63（+0）
 
 
 ---

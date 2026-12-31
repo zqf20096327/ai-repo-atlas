@@ -1,6 +1,6 @@
 # arogozhnikov/arogozhnikov.github.io
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 133 · HTML · 推送 2026-10-10 · [GitHub](https://github.com/arogozhnikov/arogozhnikov.github.io) · [官网](http://arogozhnikov.github.io) · 个人维护
 
 **个人科学编程博客，含机器学习可视化文章**
 
@@ -43,12 +43,12 @@ Alex Rogozhnikov 的个人博客（'Brilliantly Wrong'），主题覆盖科学�
 ```mermaid
 xychart-beta
     title "arogozhnikov/arogozhnikov.github.io 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 132 --> 134
     line [133, 133]
 ```
 
-2026-11-30 133 → 2026-12-29 133（+0）
+2026-12-01 133 → 2026-12-31 133（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # awrshift/agent-memory-kit
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/awrshift/agent-memory-kit) · 个人维护
 
 **给 Claude Code 加可读记忆的插件：纯文本文件+用户审批**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "awrshift/agent-memory-kit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-30 33 → 2026-12-29 33（+0）
+2026-12-01 33 → 2026-12-31 33（+0）
 
 
 ---

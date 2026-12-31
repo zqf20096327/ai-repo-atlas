@@ -1,6 +1,6 @@
 # issol14/paper2code-skill
 
-⭐ 48 · MIT · 推送 2026-01-08 · [GitHub](https://github.com/issol14/paper2code-skill) · 个人维护 · 中文 README
+⭐ 49 · MIT · 推送 2026-01-08 · [GitHub](https://github.com/issol14/paper2code-skill) · 个人维护 · 中文 README
 
 **把研究论文转为可执行代码的 Claude Code 技能（免额外 API 费用）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "issol14/paper2code-skill 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-22", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-22", "2026-12-25", "2026-12-31"]
     y-axis "stars" 46 --> 50
-    line [47, 48, 49, 48, 48]
+    line [47, 48, 49, 48, 49]
 ```
 
-2026-12-01 47 → 2026-12-30 48（+1）
+2026-12-02 47 → 2026-12-31 49（+2）
 
 
 ---

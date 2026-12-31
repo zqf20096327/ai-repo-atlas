@@ -1,6 +1,6 @@
 # manor-os/minutes
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/manor-os/minutes) · [官网](https://minutes.manorai.xyz) · 组织维护 · 中文 README
 
 **面向创始人和小团队的会议记录转写与行动项提取工具**
 
@@ -11,7 +11,7 @@ Minutes 将会议录音转为转写文本、摘要、要点与行动项，支持
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Minutes 将会议录音转为转写文本、摘要、要点与行动项，支持
 ```mermaid
 xychart-beta
     title "manor-os/minutes 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-18", "2026-12-31"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-30 11 → 2026-12-29 13（+2）
+2026-12-01 11 → 2026-12-31 13（+2）
 
 
 ---

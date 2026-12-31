@@ -1,6 +1,6 @@
 # mindspore-ai/mindquantum
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 105 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/mindspore-ai/mindquantum) · [官网](https://gitee.com/mindspore/mindquantum) · 组织维护 · 中文 README
 
 **面向科研与教学的量子机器学习框架：构建与训练量子神经网络**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mindspore-ai/mindquantum 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-28", "2026-12-31"]
     y-axis "stars" 103 --> 106
     line [105, 104, 105, 105]
 ```
 
-2026-11-30 105 → 2026-12-29 105（+0）
+2026-12-01 105 → 2026-12-31 105（+0）
 
 
 ---

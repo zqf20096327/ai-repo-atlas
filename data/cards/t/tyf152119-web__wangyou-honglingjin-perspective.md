@@ -1,6 +1,6 @@
 # tyf152119-web/wangyou-honglingjin-perspective
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-07-23 · [GitHub](https://github.com/tyf152119-web/wangyou-honglingjin-perspective) · 个人维护 · 中文 README
 
 **公考做题、复盘与选岗决策的人物视角 Codex Skill**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tyf152119-web/wangyou-honglingjin-perspective 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-19", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21, 21]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-19", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 20, 21, 22]
 ```
 
-2026-11-30 18 → 2026-12-29 21（+3）
+2026-12-01 18 → 2026-12-31 22（+4）
 
 
 ---

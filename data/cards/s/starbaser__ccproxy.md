@@ -1,6 +1,6 @@
 # starbaser/ccproxy
 
-⭐ 359 · Python · NOASSERTION · 推送 2026-08-10 · [GitHub](https://github.com/starbaser/ccproxy) · 个人维护
+⭐ 360 · Python · NOASSERTION · 推送 2026-08-10 · [GitHub](https://github.com/starbaser/ccproxy) · 个人维护
 
 **面向 Claude Code 等 LLM 客户端的网络层代理与模型路由工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "starbaser/ccproxy 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-31"]
     y-axis "stars" 358 --> 363
-    line [362, 360, 359, 359]
+    line [362, 360, 359, 360]
 ```
 
-2026-12-01 362 → 2026-12-30 359（-3）
+2026-12-02 362 → 2026-12-31 360（-2）
 
 
 ---

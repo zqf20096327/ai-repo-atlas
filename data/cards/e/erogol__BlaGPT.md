@@ -1,6 +1,6 @@
 # erogol/BlaGPT
 
-⭐ 125 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/erogol/BlaGPT) · 个人维护
+⭐ 125 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/erogol/BlaGPT) · 个人维护
 
 **小预算下测试语言模型架构、层与训练技巧的实验场**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "erogol/BlaGPT 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 122 --> 126
-    line [123, 124, 125, 125]
+    title "erogol/BlaGPT 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 123 --> 126
+    line [124, 125, 125]
 ```
 
-2026-12-01 123 → 2026-12-30 125（+2）
+2026-12-02 124 → 2026-12-31 125（+1）
 
 
 ---

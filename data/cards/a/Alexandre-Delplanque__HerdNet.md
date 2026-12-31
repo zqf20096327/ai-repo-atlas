@@ -1,6 +1,6 @@
 # Alexandre-Delplanque/HerdNet
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 60 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Alexandre-Delplanque/HerdNet) · 个人维护
 
 **面向非洲哺乳动物的航拍图像检测与计数深度学习模型**
 
@@ -11,7 +11,7 @@ ISPRS 论文 "From Crowd to Herd Counting" 的官方代码：实现 HerdNet 模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ISPRS 论文 "From Crowd to Herd Counting" 的官方代码：实现 HerdNet 模�
 ```mermaid
 xychart-beta
     title "Alexandre-Delplanque/HerdNet 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 57 --> 60
-    line [58, 59, 59]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 57 --> 61
+    line [58, 59, 60]
 ```
 
-2026-11-30 58 → 2026-12-29 59（+1）
+2026-12-01 58 → 2026-12-31 60（+2）
 
 
 ---

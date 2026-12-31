@@ -1,6 +1,6 @@
 # elsyegvirre/TokenPulse
 
-⭐ 148 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/elsyegvirre/TokenPulse) · 个人维护
+⭐ 277 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/elsyegvirre/TokenPulse) · 个人维护
 
 **给 AI API 用户提供的系统托盘实时开销追踪与预算熔断工具**
 
@@ -40,6 +40,18 @@
 > L19: Autonomous coding agents can burn \$50 in 10 minutes if stuck in an infinite loop. **TokenPulse** acts as a local p
 > L22: - 🛑 **Hard Budget Kill-Switch:** Automatically blocks outbound API requests once your hourly or daily dollar cap is
 > L23: - 🔌 **Zero-Code Proxy:** Works with Cursor, Claude Code, Open Interpreter, LangChain, and custom scripts via `local
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "elsyegvirre/TokenPulse 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 136 --> 289
+    line [148, 277]
+```
+
+2026-12-30 148 → 2026-12-31 277（+129）
 
 
 ---

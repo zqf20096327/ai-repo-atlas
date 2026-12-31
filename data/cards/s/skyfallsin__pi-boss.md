@@ -1,6 +1,6 @@
 # skyfallsin/pi-boss
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-04-25 · [GitHub](https://github.com/skyfallsin/pi-boss) · [官网](https://www.npmjs.com/package/@jo-inc/pi-boss) · 个人维护
 
 **pi 编码 agent 的多子 agent 编排扩展：tmux 分屏并行派活**
 
@@ -11,7 +11,7 @@ pi coding agent 的扩展：通过系统提示注入的 Boss Mode，将任务拆
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ pi coding agent 的扩展：通过系统提示注入的 Boss Mode，将任务拆
 ```mermaid
 xychart-beta
     title "skyfallsin/pi-boss 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

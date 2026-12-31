@@ -1,6 +1,6 @@
 # eriktonon/ollama-uncensored-llm-benchmarks
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/eriktonon/ollama-uncensored-llm-benchmarks) · [官网](https://eriktonon.github.io/ollama-uncensored-llm-benchmarks/) · 个人维护
 
 **52 个去审查化 Ollama 本地模型的基准评测与本地 Agent 配置套件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "eriktonon/ollama-uncensored-llm-benchmarks 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-12-27", "2026-12-31"]
+    y-axis "stars" 24 --> 32
+    line [25, 31]
 ```
 
-2026-12-27 25 → 2026-12-29 25（+0）
+2026-12-27 25 → 2026-12-31 31（+6）
 
 
 ---

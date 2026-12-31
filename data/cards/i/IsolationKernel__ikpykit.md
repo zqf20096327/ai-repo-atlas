@@ -1,6 +1,6 @@
 # IsolationKernel/ikpykit
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/IsolationKernel/ikpykit) · [官网](https://isolationkernel.github.io/ikpykit/) · 组织维护
 
 **面向 ML 任务的 Isolation Kernel Python 算法库**
 
@@ -11,7 +11,7 @@ IKPyKit 是实现 Isolation Kernel 的 Python 库，提供核相似度计算、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ IKPyKit 是实现 Isolation Kernel 的 Python 库，提供核相似度计算、�
 ```mermaid
 xychart-beta
     title "IsolationKernel/ikpykit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

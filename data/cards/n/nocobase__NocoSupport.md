@@ -1,6 +1,6 @@
 # nocobase/NocoSupport
 
-⭐ 21 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/nocobase/NocoSupport) · [官网](https://www.nocobase.com/solution-support) · 组织维护 · 中文 README
+⭐ 37 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/nocobase/NocoSupport) · [官网](https://www.nocobase.com/solution-support) · 组织维护 · 中文 README
 
 **开源 B2B 客服工单系统，AI agent 分诊、调查并起草回复**
 
@@ -41,6 +41,18 @@
 > L12: NocoSupport is an open-source customer support system for companies whose customers are businesses, built on NocoBa
 > L27: - **Self-hosted.** Your data stays on your servers, with the models of your choice: DeepSeek, OpenAI, Claude, Gemin
 > L83: Add a model service with its key in **System settings → AI → Models**, such as DeepSeek, OpenAI, Claude, Gemini or 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nocobase/NocoSupport 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 20 --> 38
+    line [21, 37]
+```
+
+2026-12-30 21 → 2026-12-31 37（+16）
 
 
 ---

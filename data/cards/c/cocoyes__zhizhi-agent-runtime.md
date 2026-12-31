@@ -1,6 +1,6 @@
 # cocoyes/zhizhi-agent-runtime
 
-⭐ 181 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/cocoyes/zhizhi-agent-runtime) · [官网](https://deepyou.top) · 个人维护 · 中文 README
+⭐ 181 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/cocoyes/zhizhi-agent-runtime) · [官网](https://deepyou.top) · 个人维护 · 中文 README
 
 **给 Go 开发者的 Agent 运行时：接模型+注册工具即可构建**
 
@@ -47,12 +47,12 @@ zhizhi 是一个 Go 语言 AI Agent 运行时库：接入模型端点后将业�
 ```mermaid
 xychart-beta
     title "cocoyes/zhizhi-agent-runtime 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-14", "2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-14", "2026-12-26", "2026-12-31"]
     y-axis "stars" 179 --> 187
     line [186, 185, 184, 183, 181, 180, 181, 181]
 ```
 
-2026-12-01 186 → 2026-12-30 181（-5）
+2026-12-02 186 → 2026-12-31 181（-5）
 
 
 ---

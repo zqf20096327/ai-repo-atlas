@@ -1,6 +1,6 @@
 # giusmarci/openwhisp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 153 · TypeScript · 推送 2026-04-11 · [GitHub](https://github.com/giusmarci/openwhisp) · 个人维护
 
 **macOS 本地语音转文字听写工具：按住 Fn 说话即转写润色粘贴**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "giusmarci/openwhisp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 152 --> 154
     line [153, 153]
 ```
 
-2026-11-30 153 → 2026-12-29 153（+0）
+2026-12-01 153 → 2026-12-31 153（+0）
 
 
 ---

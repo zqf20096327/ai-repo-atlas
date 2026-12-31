@@ -41,6 +41,18 @@
 > L10: This repository is frozen against commit `149f564`. Patches are split into 6 sequential files so individual changes
 > L64: Set `CMAKE_CUDA_ARCHITECTURES` to your GPU compute capability (`52` for Maxwell GTX 9xx / Tesla M40/M60, `60` for T
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sacroferno/llama-cpp-nodp4a-opt 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c6e2222cba12` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # hegongshan/Storage-for-AI-Paper
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 67 · 推送 2026-12-28 · [GitHub](https://github.com/hegongshan/Storage-for-AI-Paper) · 个人维护
 
 **面向系统与存储研究者的 AI 存储方向论文清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "hegongshan/Storage-for-AI-Paper 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 66 --> 68
     line [67, 67]
 ```
 
-2026-11-30 67 → 2026-12-29 67（+0）
+2026-12-01 67 → 2026-12-31 67（+0）
 
 
 ---

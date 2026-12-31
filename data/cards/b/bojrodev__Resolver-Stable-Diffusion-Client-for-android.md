@@ -1,6 +1,6 @@
 # bojrodev/Resolver-Stable-Diffusion-Client-for-android
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · JavaScript · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/bojrodev/Resolver-Stable-Diffusion-Client-for-android) · [官网](https://bojrodev.github.io/Resolver-Stable-Diffusion-Client-for-android/) · 个人维护
 
 **手机端控制 Forge Neo/ComfyUI 出图的 Android 客户端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bojrodev/Resolver-Stable-Diffusion-Client-for-android 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-30 16 → 2026-12-29 17（+1）
+2026-12-01 16 → 2026-12-31 18（+2）
 
 
 ---

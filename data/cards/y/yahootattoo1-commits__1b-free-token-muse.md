@@ -1,6 +1,6 @@
 # yahootattoo1-commits/1b-free-token-muse
 
-⭐ 6 · 推送 2026-11-24 · [GitHub](https://github.com/yahootattoo1-commits/1b-free-token-muse) · [官网](https://muse.ai/join) · 个人维护
+⭐ 7 · 推送 2026-11-24 · [GitHub](https://github.com/yahootattoo1-commits/1b-free-token-muse) · [官网](https://muse.ai/join) · 个人维护
 
 **Muse AI 邀请码兑换教程：新用户领取 10 亿免费 tokens**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yahootattoo1-commits/1b-free-token-muse 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-06", "2026-12-14", "2026-12-30"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    title "yahootattoo1-commits/1b-free-token-muse 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-14", "2026-12-31"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 6, 7]
 ```
 
-2026-12-01 3 → 2026-12-30 6（+3）
+2026-12-02 4 → 2026-12-31 7（+3）
 
 
 ---

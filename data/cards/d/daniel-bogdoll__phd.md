@@ -1,6 +1,6 @@
 # daniel-bogdoll/phd
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 45 · 推送 2026-09-17 · [GitHub](https://github.com/daniel-bogdoll/phd) · [官网](https://publikationen.bibliothek.kit.edu/1000189348) · 个人维护
 
 **自动驾驶异常检测博士论文的论著/专利汇总仓库**
 
@@ -45,12 +45,12 @@ Daniel Bogdoll 在 KIT 完成的博士论文《Anomaly Detection for Autonomous 
 ```mermaid
 xychart-beta
     title "daniel-bogdoll/phd 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-30 45 → 2026-12-29 45（+0）
+2026-12-01 45 → 2026-12-31 45（+0）
 
 
 ---

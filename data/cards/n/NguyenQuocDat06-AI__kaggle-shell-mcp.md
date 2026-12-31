@@ -1,6 +1,6 @@
 # NguyenQuocDat06-AI/kaggle-shell-mcp
 
-⭐ 49 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/NguyenQuocDat06-AI/kaggle-shell-mcp) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/NguyenQuocDat06-AI/kaggle-shell-mcp) · 个人维护
 
 **把 Kaggle 免费 GPU 变成 AI Agent 可用的远程终端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NguyenQuocDat06-AI/kaggle-shell-mcp 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-26", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 43 --> 50
-    line [44, 45, 46, 47, 48, 49, 49]
+    title "NguyenQuocDat06-AI/kaggle-shell-mcp 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-26", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 44 --> 50
+    line [45, 46, 47, 48, 49, 48]
 ```
 
-2026-12-01 44 → 2026-12-30 49（+5）
+2026-12-02 45 → 2026-12-31 48（+3）
 
 
 ---

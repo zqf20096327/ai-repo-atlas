@@ -1,6 +1,6 @@
 # neochoon/agenthud
 
-⭐ 21 · TypeScript · 推送 2026-10-30 · [GitHub](https://github.com/neochoon/agenthud) · [官网](https://www.npmjs.com/package/agenthud) · 个人维护
+⭐ 22 · TypeScript · 推送 2026-10-30 · [GitHub](https://github.com/neochoon/agenthud) · [官网](https://www.npmjs.com/package/agenthud) · 个人维护
 
 **AI 编码 agent 的 TUI 监控面板：实时查看多 agent 会话与子 agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "neochoon/agenthud 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-14", "2026-12-30"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-14", "2026-12-31"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22]
 ```
 
-2026-12-01 19 → 2026-12-30 21（+2）
+2026-12-02 19 → 2026-12-31 22（+3）
 
 
 ---

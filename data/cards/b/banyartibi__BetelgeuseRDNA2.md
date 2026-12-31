@@ -41,6 +41,18 @@
 > L23: Betelgeuse is a C++ inference engine based on llama.cpp, tuned to squeeze real throughput and very long context out
 > L174: betelgeuse serve <model> # OpenAI-compatible server + dashboard on 127.0.0.1:8080
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "banyartibi/BetelgeuseRDNA2 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `88ced6f74b23` · [字段定义](../../DATASET.md)*

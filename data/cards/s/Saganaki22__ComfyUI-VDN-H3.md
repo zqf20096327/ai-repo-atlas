@@ -1,6 +1,6 @@
 # Saganaki22/ComfyUI-VDN-H3
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 246 · Python · Apache-2.0 · 推送 2026-09-12 · [GitHub](https://github.com/Saganaki22/ComfyUI-VDN-H3) · [官网](https://huggingface.co/drbaph/vdn-minimax-h3-int8-convrot-comfyui) · 个人维护 · 中文 README
 
 **把 MiniMax-H3 的 Video Delta Net 混合注意力移植为 ComfyUI 原生节点**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Saganaki22/ComfyUI-VDN-H3 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-16", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-16", "2026-12-27", "2026-12-31"]
     y-axis "stars" 244 --> 248
     line [246, 247, 245, 246, 246]
 ```
 
-2026-11-30 246 → 2026-12-29 246（+0）
+2026-12-01 246 → 2026-12-31 246（+0）
 
 
 ---

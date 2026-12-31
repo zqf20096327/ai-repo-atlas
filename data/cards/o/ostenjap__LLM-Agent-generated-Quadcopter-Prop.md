@@ -1,6 +1,6 @@
 # ostenjap/LLM-Agent-generated-Quadcopter-Prop
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-06-26 · [GitHub](https://github.com/ostenjap/LLM-Agent-generated-Quadcopter-Prop) · 个人维护
 
 **用本地 LLM 多智能体自动设计并优化四轴无人机螺旋桨**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ostenjap/LLM-Agent-generated-Quadcopter-Prop 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-22", "2026-12-31"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-30 10 → 2026-12-29 12（+2）
+2026-12-01 10 → 2026-12-31 12（+2）
 
 
 ---

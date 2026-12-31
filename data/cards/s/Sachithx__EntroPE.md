@@ -1,6 +1,6 @@
 # Sachithx/EntroPE
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 55 · Python · 推送 2026-11-19 · [GitHub](https://github.com/Sachithx/EntroPE) · [官网](https://arxiv.org/pdf/2509.26157) · 个人维护
 
 **时间序列预测模型的官方论文复现实现（NeurIPS 2026）**
 
@@ -45,12 +45,12 @@ NeurIPS 2026 论文 EntroPE 的参考实现：用冻结的预训练因果 GPT �
 ```mermaid
 xychart-beta
     title "Sachithx/EntroPE 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-31"]
     y-axis "stars" 52 --> 56
     line [53, 54, 55, 55]
 ```
 
-2026-11-30 53 → 2026-12-29 55（+2）
+2026-12-01 53 → 2026-12-31 55（+2）
 
 
 ---

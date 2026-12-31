@@ -1,6 +1,6 @@
 # xiaofuqing13/chinese-license-plate-recognition
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 16 · Python · 推送 2026-03-01 · [GitHub](https://github.com/xiaofuqing13/chinese-license-plate-recognition) · 个人维护 · 中文 README
 
 **面向中文车牌的两阶段检测识别系统：YOLOv5定位+PlateNet识别**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xiaofuqing13/chinese-license-plate-recognition 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

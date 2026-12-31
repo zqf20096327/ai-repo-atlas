@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bitsky-tech/bridgic-browser 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 73 --> 76
-    line [75, 74, 74]
+    title "bitsky-tech/bridgic-browser 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 73 --> 75
+    line [74, 74]
 ```
 
-2026-12-01 75 → 2026-12-30 74（-1）
+2026-12-02 74 → 2026-12-31 74（+0）
 
 
 ---

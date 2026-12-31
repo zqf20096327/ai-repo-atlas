@@ -1,6 +1,6 @@
 # eduardoabreu81/visage-forge-neo
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/eduardoabreu81/visage-forge-neo) · 个人维护
 
 **Forge Neo 的换脸/修脸/精修扩展，纯 ONNX 无需编译**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | — |
+| 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "eduardoabreu81/visage-forge-neo 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-03"]
-    y-axis "stars" 2 --> 9
-    line [4, 3, 7, 8, 8]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-31"]
+    y-axis "stars" 2 --> 11
+    line [4, 3, 7, 8, 10]
 ```
 
-2026-10-31 4 → 2026-12-03 8（+4）
+2026-11-01 4 → 2026-12-31 10（+6）
 
 
 ---

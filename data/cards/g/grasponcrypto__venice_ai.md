@@ -1,6 +1,6 @@
 # grasponcrypto/venice_ai
 
-⭐ 17 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/grasponcrypto/venice_ai) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/grasponcrypto/venice_ai) · 个人维护
 
 **Home Assistant 对话代理集成：用 Venice AI 控制智能家居**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "grasponcrypto/venice_ai 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-19", "2026-12-31"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-12-01 16 → 2026-12-30 17（+1）
+2026-12-02 16 → 2026-12-31 17（+1）
 
 
 ---

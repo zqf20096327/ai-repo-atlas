@@ -1,6 +1,6 @@
 # null-void-Q/real-time-violence-detection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · 推送 2026-01-06 · [GitHub](https://github.com/null-void-Q/real-time-violence-detection) · 个人维护
 
 **基于 I3D 的实时视频暴力检测演示（Gradio Web 界面）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "null-void-Q/real-time-violence-detection 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-31 12（+1）
 
 
 ---

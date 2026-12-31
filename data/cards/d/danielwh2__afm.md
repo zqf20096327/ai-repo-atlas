@@ -1,6 +1,6 @@
 # danielwh2/afm
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/danielwh2/afm) · [官网](https://www.npmjs.com/package/afm-md) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/danielwh2/afm) · [官网](https://www.npmjs.com/package/afm-md) · 个人维护
 
 **给 coding agent 的 Markdown 数据/指令边界规范与编译工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "danielwh2/afm 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-18", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-18 3 → 2026-12-30 3（+0）
+2026-12-18 3 → 2026-12-31 4（+1）
 
 
 ---

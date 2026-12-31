@@ -1,6 +1,6 @@
 # bnovik0v/portable-agent-usb
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Shell · MIT · 推送 2026-03-05 · [GitHub](https://github.com/bnovik0v/portable-agent-usb) · 个人维护
 
 **U 盘便携运行 Claude Code 与 Codex 的零安装启动器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bnovik0v/portable-agent-usb 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-11-30 15 → 2026-12-29 16（+1）
+2026-12-01 15 → 2026-12-31 17（+2）
 
 
 ---

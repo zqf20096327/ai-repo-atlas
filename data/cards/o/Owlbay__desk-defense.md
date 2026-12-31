@@ -1,6 +1,6 @@
 # Owlbay/desk-defense
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Owlbay/desk-defense) · [官网](https://jjjj.games) · 个人维护 · 中文 README
+⭐ 8 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Owlbay/desk-defense) · [官网](https://jjjj.games) · 个人维护 · 中文 README
 
 **用文具摆迷宫的塔防游戏，支持大模型代玩或对战**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Owlbay/desk-defense 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-25", "2026-12-31"]
     y-axis "stars" 6 --> 9
     line [7, 8, 8]
 ```
 
-2026-12-01 7 → 2026-12-30 8（+1）
+2026-12-02 7 → 2026-12-31 8（+1）
 
 
 ---

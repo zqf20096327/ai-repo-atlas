@@ -1,6 +1,6 @@
 # lydiayan/ecommerce-order-agent-platform
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 14 · Java · MIT · 推送 2026-11-09 · [GitHub](https://github.com/lydiayan/ecommerce-order-agent-platform) · 个人维护 · 中文 README
 
 **面向电商订单场景的可观测 AI Agent 平台，带 RAG 与人工审批**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lydiayan/ecommerce-order-agent-platform 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

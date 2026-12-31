@@ -1,6 +1,6 @@
 # eth-lre/mathtutorbench
 
-⭐ 53 · Python · 推送 2026-08-27 · [GitHub](https://github.com/eth-lre/mathtutorbench) · [官网](https://eth-lre.github.io/mathtutorbench/) · 组织维护
+⭐ 54 · Python · 推送 2026-08-27 · [GitHub](https://github.com/eth-lre/mathtutorbench) · [官网](https://eth-lre.github.io/mathtutorbench/) · 组织维护
 
 **评测 LLM 数学导师开放教学能力的基准（EMNLP 2025）**
 
@@ -45,12 +45,12 @@ ETH 维护的基准框架，用 3 项教师技能与 7 个具体任务（解题�
 ```mermaid
 xychart-beta
     title "eth-lre/mathtutorbench 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-18", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 49 --> 54
-    line [50, 51, 52, 53, 53]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-18", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 49 --> 55
+    line [50, 51, 52, 53, 54]
 ```
 
-2026-12-01 50 → 2026-12-30 53（+3）
+2026-12-02 50 → 2026-12-31 54（+4）
 
 
 ---

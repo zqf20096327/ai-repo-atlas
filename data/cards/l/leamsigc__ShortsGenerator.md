@@ -1,6 +1,6 @@
 # leamsigc/ShortsGenerator
 
-⭐ 362 · Vue · MIT · 推送 2026-10-11 · [GitHub](https://github.com/leamsigc/ShortsGenerator) · 个人维护
+⭐ 363 · Vue · MIT · 推送 2026-10-11 · [GitHub](https://github.com/leamsigc/ShortsGenerator) · 个人维护
 
 **本地自动化生成 YouTube Shorts 视频的自托管工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "leamsigc/ShortsGenerator 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
-    y-axis "stars" 360 --> 363
-    line [362, 361, 362]
+    title "leamsigc/ShortsGenerator 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 360 --> 364
+    line [362, 361, 362, 363]
 ```
 
-2026-12-01 362 → 2026-12-30 362（+0）
+2026-12-02 362 → 2026-12-31 363（+1）
 
 
 ---

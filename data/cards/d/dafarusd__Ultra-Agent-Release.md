@@ -1,6 +1,6 @@
 # dafarusd/Ultra-Agent-Release
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · HTML · 推送 2026-09-26 · [GitHub](https://github.com/dafarusd/Ultra-Agent-Release) · [官网](https://dafarusd.github.io/Ultra-Agent-Release/) · 个人维护
 
 **在手机本地跑 LLM 的 Android agent，驱动真实应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dafarusd/Ultra-Agent-Release 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-26 10 → 2026-12-29 10（+0）
+2026-12-26 10 → 2026-12-31 10（+0）
 
 
 ---

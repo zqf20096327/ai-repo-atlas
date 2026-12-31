@@ -1,6 +1,6 @@
 # laurentkempe/aspirePlayground
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 64 · C# · MIT · 推送 2026-01-21 · [GitHub](https://github.com/laurentkempe/aspirePlayground) · [官网](https://laurentkempe.com) · 个人维护
 
 **.NET Aspire 学习实验集合：含 Ollama/OpenAI/Dapr 等示例项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "laurentkempe/aspirePlayground 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-11-30 64 → 2026-12-29 64（+0）
+2026-12-01 64 → 2026-12-31 64（+0）
 
 
 ---

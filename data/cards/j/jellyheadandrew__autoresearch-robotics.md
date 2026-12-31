@@ -1,6 +1,6 @@
 # jellyheadandrew/autoresearch-robotics
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Python · 推送 2026-03-10 · [GitHub](https://github.com/jellyheadandrew/autoresearch-robotics) · [官网](https://jellyheadandrew.github.io) · 个人维护
 
 **让编码 agent 自主迭代机器人 RL 实验的实验框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jellyheadandrew/autoresearch-robotics 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-30 19 → 2026-12-29 20（+1）
+2026-12-01 19 → 2026-12-31 20（+1）
 
 
 ---

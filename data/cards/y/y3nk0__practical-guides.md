@@ -1,6 +1,6 @@
 # y3nk0/practical-guides
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 99 · TeX · 推送 2026-10-29 · [GitHub](https://github.com/y3nk0/practical-guides) · 组织维护
 
 **ML/NLP 学位论文实用指南合集：博士/硕士/本科三套 PDF**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "y3nk0/practical-guides 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 97 --> 100
     line [98, 99, 99]
 ```
 
-2026-11-30 98 → 2026-12-29 99（+1）
+2026-12-01 98 → 2026-12-31 99（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # NACLab/self-revising-active-inference
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 65 · Python · 推送 2026-08-05 · [GitHub](https://github.com/NACLab/self-revising-active-inference) · [官网](https://shorturl.at/bEBTn) · 组织维护
 
 **稀疏奖励机器人任务的主动推断智能体官方实现（论文代码）**
 
@@ -45,12 +45,12 @@ ICRA 2025 论文 SR-AIF 的官方实现：在部分可观测、连续动作、�
 ```mermaid
 xychart-beta
     title "NACLab/self-revising-active-inference 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-11-30 65 → 2026-12-29 65（+0）
+2026-12-01 65 → 2026-12-31 65（+0）
 
 
 ---

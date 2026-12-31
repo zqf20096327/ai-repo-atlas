@@ -45,12 +45,12 @@ Swift 编写的命令行工具 afm，用于在终端、脚本和 agent 工作流
 ```mermaid
 xychart-beta
     title "rudrankriyam/Foundation-Models-Framework-CLI 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 66 --> 68
     line [67, 67]
 ```
 
-2026-12-01 67 → 2026-12-30 67（+0）
+2026-12-02 67 → 2026-12-31 67（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # zjykzj/crnn-ctc
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 29 · Python · Apache-2.0 · 推送 2026-07-19 · [GitHub](https://github.com/zjykzj/crnn-ctc) · [官网](https://arxiv.org/abs/1507.05717) · 个人维护 · 中文 README
 
 **CRNN/LPRNet+CTC 车牌与数字识别训练框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zjykzj/crnn-ctc 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 29（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Fancazista/colab-run-llm
 
-⭐ 3 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Fancazista/colab-run-llm) · [官网](https://samuele.lol/writing/colab-run-llm/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Fancazista/colab-run-llm) · [官网](https://samuele.lol/writing/colab-run-llm/) · 个人维护
 
 **在免费 Colab GPU 上以一行命令跑 GGUF 大模型并对外提供 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Fancazista/colab-run-llm 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-25", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-25 3 → 2026-12-30 3（+0）
+2026-12-25 3 → 2026-12-31 4（+1）
 
 
 ---

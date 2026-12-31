@@ -1,6 +1,6 @@
 # inngest/utah
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 139 · TypeScript · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/inngest/utah) · 组织维护
 
 **基于 Inngest 的持久化个人 AI agent，多渠道触发自扩展技能**
 
@@ -11,7 +11,7 @@ TypeScript 实现的个人 AI agent：think/act/observe 循环中每次 LLM 调�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ TypeScript 实现的个人 AI agent：think/act/observe 循环中每次 LLM 调�
 ```mermaid
 xychart-beta
     title "inngest/utah 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 138 --> 140
     line [139, 139]
 ```
 
-2026-11-30 139 → 2026-12-29 139（+0）
+2026-12-01 139 → 2026-12-31 139（+0）
 
 
 ---

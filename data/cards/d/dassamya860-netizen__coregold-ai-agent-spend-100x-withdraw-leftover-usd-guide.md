@@ -1,6 +1,6 @@
 # dassamya860-netizen/coregold-ai-agent-spend-100x-withdraw-leftover-usd-guide
 
-⭐ 24 · 推送 2026-12-23 · [GitHub](https://github.com/dassamya860-netizen/coregold-ai-agent-spend-100x-withdraw-leftover-usd-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 30 · 推送 2026-12-23 · [GitHub](https://github.com/dassamya860-netizen/coregold-ai-agent-spend-100x-withdraw-leftover-usd-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **AI agent 支出封顶后余额提回 CoreGold 钱包的操作教程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dassamya860-netizen/coregold-ai-agent-spend-100x-withdraw-leftover-usd-guide 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 4 --> 25
-    line [5, 8, 24]
+    title "dassamya860-netizen/coregold-ai-agent-spend-100x-withdraw-leftover-usd-guide 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 32
+    line [5, 8, 24, 30]
 ```
 
-2026-12-24 5 → 2026-12-30 24（+19）
+2026-12-24 5 → 2026-12-31 30（+25）
 
 
 ---

@@ -1,6 +1,6 @@
 # ma-pony/ssq-predictor
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 17 · Python · 推送 2026-02-07 · [GitHub](https://github.com/ma-pony/ssq-predictor) · 个人维护 · 中文 README
 
 **双色球彩票预测 Agent Skill：统计/物理/易经多维选号分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ma-pony/ssq-predictor 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-30 16 → 2026-12-29 17（+1）
+2026-12-01 16 → 2026-12-31 17（+1）
 
 
 ---

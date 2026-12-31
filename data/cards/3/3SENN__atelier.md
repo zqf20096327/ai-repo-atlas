@@ -1,6 +1,6 @@
 # 3SENN/atelier
 
-⭐ 3 · TypeScript · MPL-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/3SENN/atelier) · [官网](https://atelierbrowser.eu) · 组织维护
+⭐ 3 · TypeScript · MPL-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/3SENN/atelier) · [官网](https://atelierbrowser.eu) · 组织维护
 
 **开源 AI 浏览器： companion 在真实标签页中替你操作网页**
 
@@ -39,6 +39,18 @@
 
 > L12: Atelier is a Chromium-based browser (Electron) with a companion that works in your real tabs while you watch. It re
 > L39: - **Private by design.** Your data stays on your computer. There is no Atelier account and no analytics; besides th
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "3SENN/atelier 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

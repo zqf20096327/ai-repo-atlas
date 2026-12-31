@@ -46,13 +46,13 @@ rasa.community 的配套代码仓库，收录 84 个可运行资源：4 个银�
 
 ```mermaid
 xychart-beta
-    title "RasaHQ/rasa-community-resources 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-18", "2026-12-30"]
-    y-axis "stars" 43 --> 47
-    line [44, 45, 46, 46]
+    title "RasaHQ/rasa-community-resources 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 44 --> 47
+    line [45, 46, 46]
 ```
 
-2026-12-01 44 → 2026-12-30 46（+2）
+2026-12-02 45 → 2026-12-31 46（+1）
 
 
 ---

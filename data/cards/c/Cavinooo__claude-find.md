@@ -1,6 +1,6 @@
 # Cavinooo/claude-find
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-06-10 · [GitHub](https://github.com/Cavinooo/claude-find) · [官网](https://www.npmjs.com/package/claude-find) · 个人维护
 
 **对历史 Claude Code 会话做语义检索的 MCP 记忆工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Cavinooo/claude-find 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

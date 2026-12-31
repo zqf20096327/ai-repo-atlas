@@ -1,6 +1,6 @@
 # microsoft/Memora
 
-⭐ 269 · Python · MIT · 推送 2026-06-16 · [GitHub](https://github.com/microsoft/Memora) · 组织维护
+⭐ 268 · Python · MIT · 推送 2026-06-16 · [GitHub](https://github.com/microsoft/Memora) · 组织维护
 
 **给 AI agent 的记忆管理框架：统一存储、组织与检索记忆**
 
@@ -44,13 +44,13 @@ Microsoft 开源的 agent 记忆管理库，配套论文。核心机制是调和
 
 ```mermaid
 xychart-beta
-    title "microsoft/Memora 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-25", "2026-12-30"]
+    title "microsoft/Memora 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-25", "2026-12-31"]
     y-axis "stars" 266 --> 270
-    line [268, 269, 268, 267, 268, 269, 269]
+    line [269, 268, 267, 268, 269, 268]
 ```
 
-2026-12-01 268 → 2026-12-30 269（+1）
+2026-12-02 269 → 2026-12-31 268（-1）
 
 
 ---

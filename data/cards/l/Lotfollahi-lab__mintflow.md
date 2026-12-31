@@ -1,6 +1,6 @@
 # Lotfollahi-lab/mintflow
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 30 · Python · BSD-3-Clause · 推送 2026-12-26 · [GitHub](https://github.com/Lotfollahi-lab/mintflow) · [官网](https://mintflow.readthedocs.io) · 组织维护
 
 **从空间转录组数据生成微环境诱导与内源基因表达向量**
 
@@ -11,7 +11,7 @@ MintFlow 是一个 Python 包，基于流匹配与图神经网络，从空间转
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ MintFlow 是一个 Python 包，基于流匹配与图神经网络，从空间转
 ```mermaid
 xychart-beta
     title "Lotfollahi-lab/mintflow 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

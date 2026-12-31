@@ -1,6 +1,6 @@
 # SsisyphusTao/Object-Detection-Knowledge-Distillation
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 227 · Python · GPL-3.0 · 推送 2026-10-10 · [GitHub](https://github.com/SsisyphusTao/Object-Detection-Knowledge-Distillation) · 个人维护
 
 **基于 PyTorch 的目标检测知识蒸馏框架（SSD/YOLOv5）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "SsisyphusTao/Object-Detection-Knowledge-Distillation 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 226 --> 228
     line [227, 227]
 ```
 
-2026-11-30 227 → 2026-12-29 227（+0）
+2026-12-01 227 → 2026-12-31 227（+0）
 
 
 ---

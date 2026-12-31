@@ -1,6 +1,6 @@
 # Xqqqskye/wuhan-smart-city-digital-twin
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 49 · Python · 推送 2026-12-23 · [GitHub](https://github.com/Xqqqskye/wuhan-smart-city-digital-twin) · 个人维护 · 中文 README
 
 **武汉 3D 数字孪生多智能体平台：B 端选址与出行决策**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Xqqqskye/wuhan-smart-city-digital-twin 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-27", "2026-12-31"]
     y-axis "stars" 48 --> 51
     line [50, 49, 49]
 ```
 
-2026-12-21 50 → 2026-12-29 49（-1）
+2026-12-21 50 → 2026-12-31 49（-1）
 
 
 ---

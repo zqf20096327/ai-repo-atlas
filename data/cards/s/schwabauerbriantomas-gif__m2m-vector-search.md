@@ -1,6 +1,6 @@
 # schwabauerbriantomas-gif/m2m-vector-search
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/schwabauerbriantomas-gif/m2m-vector-search) · 个人维护
 
 **边缘设备上的向量搜索引擎：Gaussian splat 索引与 Vulkan/CUDA 加速**
 
@@ -11,7 +11,7 @@ Machine-to-Memory：一个纯 Python/NumPy 实现的向量搜索引擎，每个�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Machine-to-Memory：一个纯 Python/NumPy 实现的向量搜索引擎，每个�
 ```mermaid
 xychart-beta
     title "schwabauerbriantomas-gif/m2m-vector-search 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

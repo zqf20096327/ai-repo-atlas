@@ -1,6 +1,6 @@
 # Mr-remon219/pi-search-boost
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-08-30 · [GitHub](https://github.com/Mr-remon219/pi-search-boost) · 个人维护 · 中文 README
 
 **pi 编码代理的搜索增强扩展：多引擎融合检索与深度研究**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mr-remon219/pi-search-boost 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

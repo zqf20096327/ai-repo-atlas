@@ -1,6 +1,6 @@
 # MINNNNNNN9/no-bluff-muse-skills
 
-⭐ 7 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MINNNNNNN9/no-bluff-muse-skills) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/MINNNNNNN9/no-bluff-muse-skills) · 个人维护 · 中文 README
 
 **为 Muse agent 提供完成验证、证据审查与根因调试的技能包**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "MINNNNNNN9/no-bluff-muse-skills 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 2 --> 8
-    line [3, 5, 7]
+    title "MINNNNNNN9/no-bluff-muse-skills 星数(近 4 点)"
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 9
+    line [3, 5, 7, 8]
 ```
 
-2026-12-26 3 → 2026-12-30 7（+4）
+2026-12-26 3 → 2026-12-31 8（+5）
 
 
 ---

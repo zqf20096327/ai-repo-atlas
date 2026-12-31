@@ -1,6 +1,6 @@
 # Xnurta/Xnurta-MCP
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Python · 推送 2026-12-29 · [GitHub](https://github.com/Xnurta/Xnurta-MCP) · 组织维护
 
 **将亚马逊广告数据接入 AI 助手的 MCP 服务器**
 
@@ -47,12 +47,12 @@ Xnurta MCP 通过 MCP 协议把亚马逊广告数据与操作能力接入 AI 助
 ```mermaid
 xychart-beta
     title "Xnurta/Xnurta-MCP 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

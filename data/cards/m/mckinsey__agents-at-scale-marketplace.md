@@ -1,6 +1,6 @@
 # mckinsey/agents-at-scale-marketplace
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/mckinsey/agents-at-scale-marketplace) · [官网](https://mckinsey.github.io/agents-at-scale-marketplace/) · 组织维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/mckinsey/agents-at-scale-marketplace) · [官网](https://mckinsey.github.io/agents-at-scale-marketplace/) · 组织维护
 
 **面向 Ark 平台的 AI 服务 Helm 应用市场：一键部署代理相关服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mckinsey/agents-at-scale-marketplace 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-12-01 21 → 2026-12-30 21（+0）
+2026-12-02 21 → 2026-12-31 22（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # weaviate/retrieve-dspy
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 100 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/weaviate/retrieve-dspy) · 组织维护
 
 **基于 DSPy 与 Weaviate 的复合检索系统集合**
 
@@ -11,7 +11,7 @@ Weaviate 组织维护的代码集合，提供用 DSPy 框架与 Weaviate 向量�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -41,12 +41,12 @@ Weaviate 组织维护的代码集合，提供用 DSPy 框架与 Weaviate 向量�
 ```mermaid
 xychart-beta
     title "weaviate/retrieve-dspy 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 99 --> 101
     line [100, 100]
 ```
 
-2026-11-30 100 → 2026-12-29 100（+0）
+2026-12-01 100 → 2026-12-31 100（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # plainerman/DiffDock-Pocket
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 47 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/plainerman/DiffDock-Pocket) · 组织维护
 
 **口袋级全原子分子对接扩散模型，支持侧链柔性**
 
@@ -11,7 +11,7 @@ DiffDock-Pocket 是在口袋（pocket）级别运行的全原子分子对接模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ DiffDock-Pocket 是在口袋（pocket）级别运行的全原子分子对接模�
 ```mermaid
 xychart-beta
     title "plainerman/DiffDock-Pocket 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-11-30 46 → 2026-12-29 47（+1）
+2026-12-01 46 → 2026-12-31 47（+1）
 
 
 ---

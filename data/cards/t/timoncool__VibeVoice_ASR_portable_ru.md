@@ -1,6 +1,6 @@
 # timoncool/VibeVoice_ASR_portable_ru
 
-⭐ 40 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/timoncool/VibeVoice_ASR_portable_ru) · [官网](https://github.com/timoncool/speech-studio) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/timoncool/VibeVoice_ASR_portable_ru) · [官网](https://github.com/timoncool/speech-studio) · 个人维护
 
 **Windows 离线语音识别便携包：一键运行 Microsoft VibeVoice ASR**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "timoncool/VibeVoice_ASR_portable_ru 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "timoncool/VibeVoice_ASR_portable_ru 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 39 --> 42
-    line [41, 40]
+    line [41, 40, 41]
 ```
 
-2026-12-01 41 → 2026-12-30 40（-1）
+2026-12-02 41 → 2026-12-31 41（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # google-deepmind/orbit_sfm
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 38 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/google-deepmind/orbit_sfm) · 组织维护
 
 **基于 360° 视频的 SfM 重建管线评测基准（ORBIT）**
 
@@ -11,7 +11,7 @@ DeepMind 发布的运动恢复结构（SfM）评测基准：提供从预处理�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DeepMind 发布的运动恢复结构（SfM）评测基准：提供从预处理�
 ```mermaid
 xychart-beta
     title "google-deepmind/orbit_sfm 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
     y-axis "stars" 36 --> 39
     line [37, 38, 38]
 ```
 
-2026-11-30 37 → 2026-12-29 38（+1）
+2026-12-01 37 → 2026-12-31 38（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # pinecone-io/go-pinecone
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 68 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/pinecone-io/go-pinecone) · [官网](https://pkg.go.dev/github.com/pinecone-io/go-pinecone/v5/pinecone) · 组织维护
 
 **Pinecone 向量数据库的 Go 官方客户端 SDK**
 
@@ -11,7 +11,7 @@ Pinecone 数据库的官方 Go 客户端，面向使用 Pinecone 云端向量数
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Pinecone 数据库的官方 Go 客户端，面向使用 Pinecone 云端向量数
 ```mermaid
 xychart-beta
     title "pinecone-io/go-pinecone 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-13", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-13", "2026-12-18", "2026-12-31"]
     y-axis "stars" 67 --> 71
     line [68, 70, 69, 68, 68]
 ```
 
-2026-11-30 68 → 2026-12-29 68（+0）
+2026-12-01 68 → 2026-12-31 68（+0）
 
 
 ---

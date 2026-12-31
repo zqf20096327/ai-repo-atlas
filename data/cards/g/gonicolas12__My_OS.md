@@ -1,6 +1,6 @@
 # gonicolas12/My_OS
 
-⭐ 11 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gonicolas12/My_OS) · [官网](https://github.com/gonicolas12/My_OS/releases/latest) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gonicolas12/My_OS) · [官网](https://github.com/gonicolas12/My_OS/releases/latest) · 个人维护
 
 **Arch 系 AI 发行版：快捷键唤起本地助手以自然语言操作电脑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gonicolas12/My_OS 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-19", "2026-12-30"]
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-16 10 → 2026-12-30 11（+1）
+2026-12-16 10 → 2026-12-31 11（+1）
 
 
 ---

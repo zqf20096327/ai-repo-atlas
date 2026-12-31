@@ -1,6 +1,6 @@
 # farukalamai/rf-detr-feature-visualization
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · 推送 2026-07-10 · [GitHub](https://github.com/farukalamai/rf-detr-feature-visualization) · 个人维护
 
 **可视化 RF-DETR 主干网络推理时特征图的脚本工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "farukalamai/rf-detr-feature-visualization 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 15（+1）
 
 
 ---

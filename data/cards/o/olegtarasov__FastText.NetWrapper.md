@@ -1,6 +1,6 @@
 # olegtarasov/FastText.NetWrapper
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 79 · C# · MIT · 推送 2026-03-16 · [GitHub](https://github.com/olegtarasov/FastText.NetWrapper) · 个人维护
 
 **fastText 的 .NET Standard 跨平台封装库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "olegtarasov/FastText.NetWrapper 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 78 --> 80
     line [79, 79]
 ```
 
-2026-11-30 79 → 2026-12-29 79（+0）
+2026-12-01 79 → 2026-12-31 79（+0）
 
 
 ---

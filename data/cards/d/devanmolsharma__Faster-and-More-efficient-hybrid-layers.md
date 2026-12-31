@@ -1,6 +1,6 @@
 # devanmolsharma/Faster-and-More-efficient-hybrid-layers
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Python · 推送 2026-10-14 · [GitHub](https://github.com/devanmolsharma/Faster-and-More-efficient-hybrid-layers) · [官网](https://devanmolsharma.github.io/mind_your_own_kernel/) · 个人维护
 
 **PyTorch 动态卷积层实现：按图像 patch 预测卷积核**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "devanmolsharma/Faster-and-More-efficient-hybrid-layers 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

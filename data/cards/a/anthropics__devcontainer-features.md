@@ -1,6 +1,6 @@
 # anthropics/devcontainer-features
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 328 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/anthropics/devcontainer-features) · 组织维护
 
 **开发者用：在 Dev Container 中安装 Claude Code CLI 的功能包**
 
@@ -11,7 +11,7 @@ Anthropic 维护的 Dev Container Features 仓库，提供一个安装 Claude Co
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ Anthropic 维护的 Dev Container Features 仓库，提供一个安装 Claude Co
 ```mermaid
 xychart-beta
     title "anthropics/devcontainer-features 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 315 --> 326
-    line [317, 316, 317, 318, 321, 322, 324, 325, 324, 324]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 315 --> 329
+    line [317, 316, 317, 318, 321, 322, 324, 325, 324, 328]
 ```
 
-2026-11-24 317 → 2026-12-29 324（+7）
+2026-11-25 317 → 2026-12-31 328（+11）
 
 
 ---

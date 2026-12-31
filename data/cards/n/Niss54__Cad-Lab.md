@@ -1,6 +1,6 @@
 # Niss54/Cad-Lab
 
-⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Niss54/Cad-Lab) · [官网](https://cad-lab-gamma.vercel.app) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Niss54/Cad-Lab) · [官网](https://cad-lab-gamma.vercel.app) · 个人维护
 
 **离线 CAD 工作站：2D/3D 制图并内置 AI 参数化设计**
 
@@ -40,6 +40,18 @@
 > L5: Blank-canvas 2D/3D drafting with AutoCAD-style workflow, Dynamic Input HUD, live 2D + 3D split viewports, Hatch & Gr
 > L128: - **AI Web Studio (`ui/src/stitch/`):** Prompt-driven 2D/3D floor-plan generator with Google OAuth 2.0, inline dou
 > L139: |`CHECK` / `LIST` / `ID` / `DIST` / `AREA`|Drawing audit & measurement|`AI 3BHK 36x24`|Generate parametric floor p
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Niss54/Cad-Lab 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

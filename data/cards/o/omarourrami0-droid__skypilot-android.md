@@ -1,6 +1,6 @@
 # omarourrami0-droid/skypilot-android
 
-⭐ 4 · Kotlin · MIT · 推送 2026-12-25 · [GitHub](https://github.com/omarourrami0-droid/skypilot-android) · [官网](https://omarourrami0-droid.github.io/skypilot-android/) · 个人维护
+⭐ 5 · Kotlin · MIT · 推送 2026-12-25 · [GitHub](https://github.com/omarourrami0-droid/skypilot-android) · [官网](https://omarourrami0-droid.github.io/skypilot-android/) · 个人维护
 
 **语音操控安卓手机的无障碍 AI Agent，免 PC 免 root**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "omarourrami0-droid/skypilot-android 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-25", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-25 3 → 2026-12-30 4（+1）
+2026-12-25 3 → 2026-12-31 5（+2）
 
 
 ---

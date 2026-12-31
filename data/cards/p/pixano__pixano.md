@@ -1,6 +1,6 @@
 # pixano/pixano
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 65 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/pixano/pixano) · [官网](https://pixano.github.io/) · 组织维护
 
 **计算机视觉数据集的 AI 辅助探索与标注工具**
 
@@ -11,7 +11,7 @@ Pixano 是 CEA List 开发的数据为中心的计算机视觉数据集探索与
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Pixano 是 CEA List 开发的数据为中心的计算机视觉数据集探索与
 ```mermaid
 xychart-beta
     title "pixano/pixano 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-11-30 65 → 2026-12-29 65（+0）
+2026-12-01 65 → 2026-12-31 65（+0）
 
 
 ---

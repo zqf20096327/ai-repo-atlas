@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aapatel09/handson-unsupervised-learning 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 703 --> 705
     line [704, 704]
 ```
 
-2026-12-01 704 → 2026-12-30 704（+0）
+2026-12-02 704 → 2026-12-31 704（+0）
 
 
 ---

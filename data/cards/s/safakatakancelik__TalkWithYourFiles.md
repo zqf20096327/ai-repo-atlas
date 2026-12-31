@@ -1,6 +1,6 @@
 # safakatakancelik/TalkWithYourFiles
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 95 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/safakatakancelik/TalkWithYourFiles) · 个人维护
 
 **上传文档并提问的开源 RAG 问答应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "safakatakancelik/TalkWithYourFiles 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 93 --> 96
     line [94, 95, 95]
 ```
 
-2026-11-30 94 → 2026-12-29 95（+1）
+2026-12-01 94 → 2026-12-31 95（+1）
 
 
 ---

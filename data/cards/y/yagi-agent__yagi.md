@@ -1,6 +1,6 @@
 # yagi-agent/yagi
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 45 · Go · 推送 2026-09-01 · [GitHub](https://github.com/yagi-agent/yagi) · 个人维护
 
 **多 LLM 供应商的 CLI 聊天客户端，支持运行时 Go 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yagi-agent/yagi 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-30 45 → 2026-12-29 45（+0）
+2026-12-01 45 → 2026-12-31 45（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aktor-lab/Muse-Glimmer-1.5-30B-Hyperflare 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-30"]
+    title "aktor-lab/Muse-Glimmer-1.5-30B-Hyperflare 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
     y-axis "stars" 13 --> 17
-    line [15, 14, 16]
+    line [15, 14, 16, 16]
 ```
 
-2026-12-24 15 → 2026-12-30 16（+1）
+2026-12-24 15 → 2026-12-31 16（+1）
 
 
 ---

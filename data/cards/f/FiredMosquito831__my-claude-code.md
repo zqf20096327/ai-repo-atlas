@@ -1,6 +1,6 @@
 # FiredMosquito831/my-claude-code
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/FiredMosquito831/my-claude-code) · [官网](https://myclaudecode.danubelabs.net/) · 个人维护
 
 **本地 LLM 网关与模型路由器：为编码代理统一管理多提供商接入**
 
@@ -11,7 +11,7 @@ MCC 运行在本机，作为 AI 编码代理（Claude Code、Codex、OpenCode、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ MCC 运行在本机，作为 AI 编码代理（Claude Code、Codex、OpenCode、
 ```mermaid
 xychart-beta
     title "FiredMosquito831/my-claude-code 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-30 19 → 2026-12-29 20（+1）
+2026-12-01 19 → 2026-12-31 20（+1）
 
 
 ---

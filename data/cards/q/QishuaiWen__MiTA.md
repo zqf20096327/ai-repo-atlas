@@ -1,6 +1,6 @@
 # QishuaiWen/MiTA
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 81 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/QishuaiWen/MiTA) · 组织维护
 
 **给视觉研究者的 Top-k 混合高效注意力机制 PyTorch 实现**
 
@@ -11,7 +11,7 @@ NeurIPS 2026 论文 Mixture-of-Top-k Attention 的官方 PyTorch 实现。MiTA �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NeurIPS 2026 论文 Mixture-of-Top-k Attention 的官方 PyTorch 实现。MiTA �
 ```mermaid
 xychart-beta
     title "QishuaiWen/MiTA 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-14", "2026-12-31"]
     y-axis "stars" 78 --> 82
     line [79, 80, 81, 81]
 ```
 
-2026-12-03 79 → 2026-12-29 81（+2）
+2026-12-03 79 → 2026-12-31 81（+2）
 
 
 ---

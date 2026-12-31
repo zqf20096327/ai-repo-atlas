@@ -1,6 +1,6 @@
 # Tiledesk/design-studio
 
-⭐ 475 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Tiledesk/design-studio) · [官网](https://www.tiledesk.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **无代码可视化对话流设计器，用图方式构建聊天机器人**
 
@@ -11,7 +11,7 @@ Tiledesk 开源无代码平台的对话设计器：提供拖拽式界面、图�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

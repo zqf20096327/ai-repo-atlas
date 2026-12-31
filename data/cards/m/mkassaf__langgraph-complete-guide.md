@@ -1,6 +1,6 @@
 # mkassaf/langgraph-complete-guide
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/mkassaf/langgraph-complete-guide) · 个人维护
 
 **面向博士生与研究者的 LangGraph 从零到多智能体教程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mkassaf/langgraph-complete-guide 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-16", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-16", "2026-12-24", "2026-12-31"]
     y-axis "stars" 43 --> 48
     line [44, 45, 46, 47, 47]
 ```
 
-2026-11-30 44 → 2026-12-29 47（+3）
+2026-12-01 44 → 2026-12-31 47（+3）
 
 
 ---

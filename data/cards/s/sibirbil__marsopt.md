@@ -1,6 +1,6 @@
 # sibirbil/marsopt
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · Cython · MIT · 推送 2026-05-22 · [GitHub](https://github.com/sibirbil/marsopt) · [官网](https://marsopt.readthedocs.io/en/latest/) · 个人维护
 
 **混合自适应随机搜索（MARS）黑盒与超参数优化 Python 库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sibirbil/marsopt 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

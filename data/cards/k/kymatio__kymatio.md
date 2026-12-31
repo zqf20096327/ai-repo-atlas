@@ -1,6 +1,6 @@
 # kymatio/kymatio
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 858 · Python · BSD-3-Clause · 推送 2026-06-09 · [GitHub](https://github.com/kymatio/kymatio) · [官网](https://kymat.io) · 组织维护
 
 **Python 小波散射变换库：1/2/3D 小波，CPU/GPU 运行**
 
@@ -11,7 +11,7 @@ Kymatio 是小波散射变换的 Python 实现，提供 1D/2D/3D 小波散射系
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Kymatio 是小波散射变换的 Python 实现，提供 1D/2D/3D 小波散射系
 ```mermaid
 xychart-beta
     title "kymatio/kymatio 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 857 --> 860
     line [859, 858, 858]
 ```
 
-2026-11-30 859 → 2026-12-29 858（-1）
+2026-12-01 859 → 2026-12-31 858（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # huggingface/pyo3-special-method-derive
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 26 · Rust · MIT · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/pyo3-special-method-derive) · [官网](https://docs.rs/pyo3_special_method_derive/) · 组织维护
 
 **Rust 过程宏：为 PyO3 类型自动派生 Python 魔术方法**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/pyo3-special-method-derive 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-30 25 → 2026-12-29 26（+1）
+2026-12-01 25 → 2026-12-31 26（+1）
 
 
 ---

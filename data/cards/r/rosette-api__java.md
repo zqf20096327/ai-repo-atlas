@@ -1,6 +1,6 @@
 # rosette-api/java
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/rosette-api/java) · 组织维护
 
 **面向 Java 开发者的 Babel Street Analytics API 客户端绑定库**
 
@@ -11,7 +11,7 @@ Babel Street（原 Rosette）Text Analytics 服务的官方 Java 客户端绑定
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Babel Street（原 Rosette）Text Analytics 服务的官方 Java 客户端绑定
 ```mermaid
 xychart-beta
     title "rosette-api/java 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

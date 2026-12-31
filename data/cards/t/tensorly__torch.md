@@ -1,6 +1,6 @@
 # tensorly/torch
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 84 · Python · BSD-3-Clause · 推送 2026-08-12 · [GitHub](https://github.com/tensorly/torch) · [官网](http://tensorly.org/torch/) · 组织维护
 
 **基于 PyTorch 的张量深度学习库：提供张量分解与分解化网络层**
 
@@ -11,7 +11,7 @@ TensorLy-Torch 是构建于 TensorLy 与 PyTorch 之上的 Python 库，面向�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ TensorLy-Torch 是构建于 TensorLy 与 PyTorch 之上的 Python 库，面向�
 ```mermaid
 xychart-beta
     title "tensorly/torch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 83 --> 85
     line [84, 84]
 ```
 
-2026-11-30 84 → 2026-12-29 84（+0）
+2026-12-01 84 → 2026-12-31 84（+0）
 
 
 ---

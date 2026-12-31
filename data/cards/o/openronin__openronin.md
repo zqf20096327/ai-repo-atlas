@@ -1,6 +1,6 @@
 # openronin/openronin
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-10-20 · [GitHub](https://github.com/openronin/openronin) · [官网](https://github.com/openronin/openronin) · 个人维护
 
 **自托管 GitHub AI 开发队友：认领 issue、提交 PR、回复评审并自动合并**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openronin/openronin 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # huggingface/huggingface-gemma-recipes
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 305 · Jupyter Notebook · MIT · 推送 2026-08-25 · [GitHub](https://github.com/huggingface/huggingface-gemma-recipes) · 组织维护
 
 **Gemma 系列模型的推理与微调示例笔记本集合**
 
@@ -11,7 +11,7 @@ Hugging Face 维护的 Gemma 模型食谱仓库：提供最小化上手示例，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Hugging Face 维护的 Gemma 模型食谱仓库：提供最小化上手示例，
 ```mermaid
 xychart-beta
     title "huggingface/huggingface-gemma-recipes 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 303 --> 306
     line [304, 305, 305]
 ```
 
-2026-11-30 304 → 2026-12-29 305（+1）
+2026-12-01 304 → 2026-12-31 305（+1）
 
 
 ---

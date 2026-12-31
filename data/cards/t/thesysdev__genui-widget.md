@@ -1,6 +1,6 @@
 # thesysdev/genui-widget
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · TypeScript · 推送 2026-01-16 · [GitHub](https://github.com/thesysdev/genui-widget) · [官网](https://www.thesys.dev/) · 组织维护
 
 **可嵌入网页的生成式 UI 聊天组件，连接 LangGraph/n8n 后端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thesysdev/genui-widget 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

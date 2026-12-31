@@ -1,6 +1,6 @@
 # ketthub/clawUI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-04-04 · [GitHub](https://github.com/ketthub/clawUI) · 个人维护
 
 **已归档的 OpenClaw Gateway 桌面/网页聊天客户端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ketthub/clawUI 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 18 --> 21
     line [20, 19, 19]
 ```
 
-2026-11-30 20 → 2026-12-29 19（-1）
+2026-12-01 20 → 2026-12-31 19（-1）
 
 
 ---

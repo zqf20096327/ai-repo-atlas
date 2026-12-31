@@ -1,6 +1,6 @@
 # zhao62/Deep-Residual-Shrinkage-Networks
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 506 · Python · 推送 2026-12-08 · [GitHub](https://github.com/zhao62/Deep-Residual-Shrinkage-Networks) · [官网](https://zhao62.github.io/Deep-Residual-Shrinkage-Networks/) · 组织维护 · 中文 README
 
 **面向故障诊断的噪声鲁棒残差收缩网络（DRSN）论文与实现**
 
@@ -45,12 +45,12 @@ DRSN 论文（IEEE TII 2020）的官方代码与免费作者手稿仓库：在 R
 ```mermaid
 xychart-beta
     title "zhao62/Deep-Residual-Shrinkage-Networks 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-05", "2026-12-26", "2026-12-31"]
     y-axis "stars" 504 --> 507
     line [505, 506, 506]
 ```
 
-2026-12-05 505 → 2026-12-29 506（+1）
+2026-12-05 505 → 2026-12-31 506（+1）
 
 
 ---

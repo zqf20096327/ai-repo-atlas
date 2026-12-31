@@ -1,6 +1,6 @@
 # UPC-ViRVIG/SparsePoser
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 53 · C# · MIT · 推送 2026-06-06 · [GitHub](https://github.com/UPC-ViRVIG/SparsePoser) · [官网](https://upc-virvig.github.io/SparsePoser) · 组织维护
 
 **稀疏传感器实时全身动作重建方法（TOG 论文官方代码）**
 
@@ -11,7 +11,7 @@ ACM TOG 论文 SparsePoser 的官方实现：用 PyTorch 网络从稀疏追踪�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ACM TOG 论文 SparsePoser 的官方实现：用 PyTorch 网络从稀疏追踪�
 ```mermaid
 xychart-beta
     title "UPC-ViRVIG/SparsePoser 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 51 --> 54
     line [52, 53, 53]
 ```
 
-2026-11-30 52 → 2026-12-29 53（+1）
+2026-12-01 52 → 2026-12-31 53（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Deep7285/PoroDet
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Jupyter Notebook · MIT · 推送 2026-03-31 · [GitHub](https://github.com/Deep7285/PoroDet) · 组织维护
 
 **材料科研者检测 TEM 图像纳米孔隙的 U-Net 分割工具**
 
@@ -11,7 +11,7 @@ Python 包 PoroDet：用 U-Net CNN 对 Fresnel 衬度透射电镜（TEM）图像
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Python 包 PoroDet：用 U-Net CNN 对 Fresnel 衬度透射电镜（TEM）图像
 ```mermaid
 xychart-beta
     title "Deep7285/PoroDet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

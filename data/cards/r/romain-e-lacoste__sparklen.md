@@ -1,6 +1,6 @@
 # romain-e-lacoste/sparklen
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Python · BSD-3-Clause · 推送 2026-11-08 · [GitHub](https://github.com/romain-e-lacoste/sparklen) · [官网](https://arxiv.org/pdf/2502.18979) · 个人维护
 
 **为 Python 用户提供高维指数 Hawkes 过程统计学习工具集**
 
@@ -11,7 +11,7 @@ Sparklen 是面向指数 Hawkes 过程的 Python 统计学习工具包，聚焦�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Sparklen 是面向指数 Hawkes 过程的 Python 统计学习工具包，聚焦�
 ```mermaid
 xychart-beta
     title "romain-e-lacoste/sparklen 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 20 --> 23
     line [22, 21, 21]
 ```
 
-2026-11-30 22 → 2026-12-29 21（-1）
+2026-12-01 22 → 2026-12-31 21（-1）
 
 
 ---

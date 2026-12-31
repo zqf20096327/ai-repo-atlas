@@ -1,6 +1,6 @@
 # google-deepmind/videoprism
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 404 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/google-deepmind/videoprism) · [官网](https://arxiv.org/abs/2402.13217) · 组织维护
 
 **通用视频基础编码器：为分类、检索、问答等视频理解任务提供嵌入**
 
@@ -11,7 +11,7 @@ DeepMind 发布的视频基础模型仓库，提供 VideoPrism 视频/视频-文
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ DeepMind 发布的视频基础模型仓库，提供 VideoPrism 视频/视频-文
 ```mermaid
 xychart-beta
     title "google-deepmind/videoprism 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 403 --> 405
     line [404, 404]
 ```
 
-2026-11-30 404 → 2026-12-29 404（+0）
+2026-12-01 404 → 2026-12-31 404（+0）
 
 
 ---

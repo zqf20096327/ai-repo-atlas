@@ -1,6 +1,6 @@
 # kiharalab/DiffModeler
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 59 · Python · 推送 2026-01-12 · [GitHub](https://github.com/kiharalab/DiffModeler) · [官网](https://em.kiharalab.org/algorithm/DiffModeler) · 组织维护
 
 **从 cryo-EM 密度图自动构建蛋白质复合物结构的扩散模型工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kiharalab/DiffModeler 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-30 59 → 2026-12-29 59（+0）
+2026-12-01 59 → 2026-12-31 59（+0）
 
 
 ---

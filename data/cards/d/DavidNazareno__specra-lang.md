@@ -46,12 +46,12 @@ Specra 是一种 intent-first 的规范语言（.scl.md），让人与 AI agent 
 ```mermaid
 xychart-beta
     title "DavidNazareno/specra-lang 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-01 10 → 2026-12-30 11（+1）
+2026-12-02 10 → 2026-12-31 11（+1）
 
 
 ---

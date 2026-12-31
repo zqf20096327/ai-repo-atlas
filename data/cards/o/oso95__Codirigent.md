@@ -1,6 +1,6 @@
 # oso95/Codirigent
 
-⭐ 110 · Rust · GPL-3.0 · 推送 2026-07-09 · [GitHub](https://github.com/oso95/Codirigent) · [官网](https://codirigent.dev/) · 个人维护 · 中文 README
+⭐ 111 · Rust · GPL-3.0 · 推送 2026-07-09 · [GitHub](https://github.com/oso95/Codirigent) · [官网](https://codirigent.dev/) · 个人维护 · 中文 README
 
 **并排运行多个 AI 编码 CLI 的终端工作区（Rust/TUI）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oso95/Codirigent 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-17", "2026-12-30"]
-    y-axis "stars" 108 --> 111
-    line [109, 110, 110]
+    x-axis ["2026-12-02", "2026-12-17", "2026-12-31"]
+    y-axis "stars" 108 --> 112
+    line [109, 110, 111]
 ```
 
-2026-12-01 109 → 2026-12-30 110（+1）
+2026-12-02 109 → 2026-12-31 111（+2）
 
 
 ---

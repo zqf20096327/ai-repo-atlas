@@ -1,6 +1,6 @@
 # DamaizLabs/lanternist
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/DamaizLabs/lanternist) · [官网](https://www.damaizlabs.com/portfolio/automatizar-videos-con-ia/) · 组织维护 · 中文 README
 
 **在自家 PC 上用 Claude Code 生成无人出镜 YouTube 视频的引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DamaizLabs/lanternist 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-30 25 → 2026-12-29 26（+1）
+2026-12-01 25 → 2026-12-31 26（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # imedslab/KNEEL
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 52 · Python · 推送 2026-06-15 · [GitHub](https://github.com/imedslab/KNEEL) · 组织维护
 
 **膝关节X光片解剖标志点定位模型推理包（论文KNEEL）**
 
@@ -46,12 +46,12 @@ KNEEL 论文的 PyTorch 推理实现：用 Hourglass 网络架构检测膝关节
 ```mermaid
 xychart-beta
     title "imedslab/KNEEL 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-30 52 → 2026-12-29 52（+0）
+2026-12-01 52 → 2026-12-31 52（+0）
 
 
 ---

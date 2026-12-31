@@ -1,6 +1,6 @@
 # Martha-dev-2745/griptape
 
-⭐ 505 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Martha-dev-2745/griptape) · [官网](https://martha-dev-2745.github.io/griptape/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Windows 10/11 开发者的 Python AI agent 与工作流框架**
 
@@ -11,7 +11,7 @@ Griptape 为开发者提供 Python 框架用于构建 AI agent 与工作流，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

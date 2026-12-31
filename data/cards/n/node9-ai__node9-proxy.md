@@ -1,6 +1,6 @@
 # node9-ai/node9-proxy
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 233 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/node9-ai/node9-proxy) · [官网](https://node9.ai/) · 组织维护
 
 **给 AI coding agent 工具调用加访问控制与审计的安全网关**
 
@@ -11,7 +11,7 @@ node9 以 CLI 形式插入 agent（Claude Code、Codex、Gemini CLI、Cursor、M
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ node9 以 CLI 形式插入 agent（Claude Code、Codex、Gemini CLI、Cursor、M
 ```mermaid
 xychart-beta
     title "node9-ai/node9-proxy 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-31"]
     y-axis "stars" 225 --> 234
     line [226, 227, 228, 229, 230, 231, 232, 233, 233]
 ```
 
-2026-11-30 226 → 2026-12-29 233（+7）
+2026-12-01 226 → 2026-12-31 233（+7）
 
 
 ---

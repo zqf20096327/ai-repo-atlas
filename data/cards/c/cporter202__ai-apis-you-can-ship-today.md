@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cporter202/ai-apis-you-can-ship-today 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
+    title "cporter202/ai-apis-you-can-ship-today 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-19", "2026-12-30", "2026-12-31"]
     y-axis "stars" 70 --> 74
-    line [71, 72, 73]
+    line [71, 72, 73, 73]
 ```
 
-2026-12-01 71 → 2026-12-30 73（+2）
+2026-12-02 71 → 2026-12-31 73（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # TKGEKKOU/charactoid
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/TKGEKKOU/charactoid) · [官网](https://tkgekkou.github.io/charactoid/) · 个人维护 · 中文 README
 
 **本地优先的角色 Agent 工作台：对话中管理资源、语音与知识任务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TKGEKKOU/charactoid 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 18 --> 22
     line [21, 20, 19, 19]
 ```
 
-2026-11-30 21 → 2026-12-29 19（-2）
+2026-12-01 21 → 2026-12-31 19（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # lbnmahs/quadrrl
 
-⭐ 19 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/lbnmahs/quadrrl) · 个人维护
+⭐ 19 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/lbnmahs/quadrrl) · 个人维护
 
 **面向研究者的四足机器人强化学习训练与基准评测库**
 
@@ -45,12 +45,12 @@ Quadrrl 是一个面向足式与轮足混合四足机器人的训练与基准评
 ```mermaid
 xychart-beta
     title "lbnmahs/quadrrl 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-01 19 → 2026-12-30 19（+0）
+2026-12-02 19 → 2026-12-31 19（+0）
 
 
 ---

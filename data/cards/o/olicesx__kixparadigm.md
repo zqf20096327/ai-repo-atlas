@@ -1,6 +1,6 @@
 # olicesx/kixparadigm
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 30 · JavaScript · MIT · 推送 2026-10-02 · [GitHub](https://github.com/olicesx/kixparadigm) · 个人维护 · 中文 README
 
 **面向 DeepSeek Harness 的 AI 编码 Agent 预设与多智能体编排范式**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "olicesx/kixparadigm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

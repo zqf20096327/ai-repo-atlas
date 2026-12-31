@@ -46,12 +46,12 @@ Python 库（3.10+，MIT），在已有 Postgres+pgvector 或 Qdrant 上实现�
 ```mermaid
 xychart-beta
     title "samadpls/BestRAG 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-01 22 → 2026-12-30 22（+0）
+2026-12-02 22 → 2026-12-31 22（+0）
 
 
 ---

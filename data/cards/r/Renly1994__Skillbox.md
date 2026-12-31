@@ -1,6 +1,6 @@
 # Renly1994/Skillbox
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 64 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Renly1994/Skillbox) · 个人维护 · 中文 README
 
 **统一管理 Claude Code、Codex、Cursor 等 Agent 的 Skill 与 MCP**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Renly1994/Skillbox 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-15", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 57 --> 64
-    line [58, 59, 61, 62, 63, 63]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-15", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 57 --> 65
+    line [58, 59, 61, 62, 63, 64]
 ```
 
-2026-11-30 58 → 2026-12-29 63（+5）
+2026-12-01 58 → 2026-12-31 64（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # tankfnmb-droid/coregold-usdt-vcc-netbox-labs-85m-series-c-ai-infrastructure-devops-finops-guide
 
-⭐ 81 · 推送 2026-12-15 · [GitHub](https://github.com/tankfnmb-droid/coregold-usdt-vcc-netbox-labs-85m-series-c-ai-infrastructure-devops-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 84 · 推送 2026-12-15 · [GitHub](https://github.com/tankfnmb-droid/coregold-usdt-vcc-netbox-labs-85m-series-c-ai-infrastructure-devops-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 DevOps 与运维团队的云服务支出分级控费指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tankfnmb-droid/coregold-usdt-vcc-netbox-labs-85m-series-c-ai-infrastructure-devops-finops-guide 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 28 --> 85
-    line [32, 40, 50, 55, 70, 71, 81]
+    title "tankfnmb-droid/coregold-usdt-vcc-netbox-labs-85m-series-c-ai-infrastructure-devops-finops-guide 星数(近 8 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 27 --> 89
+    line [32, 40, 50, 55, 70, 71, 81, 84]
 ```
 
-2026-12-18 32 → 2026-12-30 81（+49）
+2026-12-18 32 → 2026-12-31 84（+52）
 
 
 ---

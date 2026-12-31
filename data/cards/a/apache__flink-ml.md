@@ -1,6 +1,6 @@
 # apache/flink-ml
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 333 · Java · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/apache/flink-ml) · [官网](https://flink.apache.org/) · 组织维护
 
 **Apache Flink 的机器学习库：提供构建 ML 流水线的 API 与基础设施**
 
@@ -11,7 +11,7 @@ Apache Flink 旗下的机器学习库，提供标准 ML API 与基础设施，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Apache Flink 旗下的机器学习库，提供标准 ML API 与基础设施，�
 ```mermaid
 xychart-beta
     title "apache/flink-ml 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 332 --> 334
     line [333, 333]
 ```
 
-2026-11-30 333 → 2026-12-29 333（+0）
+2026-12-01 333 → 2026-12-31 333（+0）
 
 
 ---

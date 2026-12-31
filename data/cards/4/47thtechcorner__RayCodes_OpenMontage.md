@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_OpenMontage
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 89 · Python · 推送 2026-06-22 · [GitHub](https://github.com/47thtechcorner/RayCodes_OpenMontage) · [官网](https://youtu.be/FyM-0sJYIR8) · 个人维护
 
 **本地 AI 视频生成系统：用 Ollama 与 FFmpeg 自动剪辑成片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "47thtechcorner/RayCodes_OpenMontage 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 80 --> 88
-    line [81, 83, 85, 84, 85, 86, 87, 87]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 80 --> 90
+    line [81, 83, 85, 84, 85, 86, 87, 89]
 ```
 
-2026-11-30 81 → 2026-12-29 87（+6）
+2026-12-01 81 → 2026-12-31 89（+8）
 
 
 ---

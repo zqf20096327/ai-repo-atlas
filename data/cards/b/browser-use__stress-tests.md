@@ -1,6 +1,6 @@
 # browser-use/stress-tests
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 31 · HTML · 推送 2026-05-15 · [GitHub](https://github.com/browser-use/stress-tests) · [官网](https://browser-use.github.io/stress-tests/challenge.html) · 组织维护
 
 **用于评测 browser-use 的困难 Web 表单测试场景集合**
 
@@ -45,12 +45,12 @@ browser-use 官方组织的压力测试场景库：收录 27 种主流前端技�
 ```mermaid
 xychart-beta
     title "browser-use/stress-tests 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
+    y-axis "stars" 28 --> 32
+    line [29, 30, 31]
 ```
 
-2026-11-30 29 → 2026-12-29 30（+1）
+2026-12-01 29 → 2026-12-31 31（+2）
 
 
 ---

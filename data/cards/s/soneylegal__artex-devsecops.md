@@ -41,6 +41,18 @@
 > L176: |`gw-llm`|Governed model gateway: sole holder of the LLM key, profiles/fallback, classification, redaction, and bu
 > L181: An execution flows as: **manifest → signed policy → provisioning → human approvals → isolated worker/egress → LLM 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soneylegal/artex-devsecops 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-30 8 → 2026-12-31 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `609d48a2dfe8` · [字段定义](../../DATASET.md)*

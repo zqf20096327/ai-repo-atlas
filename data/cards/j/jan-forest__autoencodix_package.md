@@ -1,6 +1,6 @@
 # jan-forest/autoencodix_package
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · Jupyter Notebook · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/jan-forest/autoencodix_package) · [官网](https://jan-forest.github.io/autoencodix_package/) · 组织维护
 
 **面向生信研究者的自编码器训练与多组学数据整合框架**
 
@@ -11,7 +11,7 @@ AUTOENCODIX 是一个用于表示学习的 Python 框架，围绕自编码器提
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ AUTOENCODIX 是一个用于表示学习的 Python 框架，围绕自编码器提
 ```mermaid
 xychart-beta
     title "jan-forest/autoencodix_package 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-31"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-30 11 → 2026-12-29 13（+2）
+2026-12-01 11 → 2026-12-31 13（+2）
 
 
 ---

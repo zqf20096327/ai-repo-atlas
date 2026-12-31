@@ -1,6 +1,6 @@
 # Zenon-Chen/Quma
 
-⭐ 7 · C · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Zenon-Chen/Quma) · 个人维护 · 中文 README
+⭐ 8 · C · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Zenon-Chen/Quma) · 个人维护 · 中文 README
 
 **面向桌面核显（UMA）平台的本地 LLM 推理服务引擎**
 
@@ -40,6 +40,18 @@
 > L3:  面向桌面端 UMA 架构平台的高性能开箱即用 AI 服务引擎
 > L24: - **三层解耦的开箱即用架构**：零外部依赖的启动器（`quma.exe`）、完整 OpenAI 兼容服务壳层（`quma-server.exe`）与纯裸金属推理引擎（`quma_engine.dll`）彻底解耦，零外部 GPU
 > L81: **Cherry Studio · Open WebUI · SillyTavern · Cursor · Cline · OpenCode · Python OpenAI SDK**，以及任何支持标准 OpenAI API（`/
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Zenon-Chen/Quma 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-30 7 → 2026-12-31 8（+1）
 
 
 ---

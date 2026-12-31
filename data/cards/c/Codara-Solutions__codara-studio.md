@@ -1,6 +1,6 @@
 # Codara-Solutions/codara-studio
 
-⭐ 98 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Codara-Solutions/codara-studio) · [官网](https://studio.codarasolutions.com) · 组织维护
+⭐ 98 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Codara-Solutions/codara-studio) · [官网](https://studio.codarasolutions.com) · 组织维护
 
 **开发者的 AI 编码 agent 桌面统一控制台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Codara-Solutions/codara-studio 星数(近 7 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-25", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-25", "2026-12-28", "2026-12-31"]
     y-axis "stars" 69 --> 100
     line [71, 84, 97, 96, 97, 98, 98]
 ```
 
-2026-12-16 71 → 2026-12-30 98（+27）
+2026-12-16 71 → 2026-12-31 98（+27）
 
 
 ---

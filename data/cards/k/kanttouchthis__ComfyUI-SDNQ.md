@@ -1,6 +1,6 @@
 # kanttouchthis/ComfyUI-SDNQ
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Python · 推送 2026-01-06 · [GitHub](https://github.com/kanttouchthis/ComfyUI-SDNQ) · 个人维护
 
 **为 ComfyUI 提供 SDNQ 量化支持的插件节点**
 
@@ -44,12 +44,12 @@ ComfyUI 的自定义节点扩展，将 SDNQ 量化能力接入 ComfyUI 工作流
 ```mermaid
 xychart-beta
     title "kanttouchthis/ComfyUI-SDNQ 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

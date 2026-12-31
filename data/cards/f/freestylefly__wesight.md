@@ -1,6 +1,6 @@
 # freestylefly/wesight
 
-⭐ 990 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/freestylefly/wesight) · [官网](https://wesight.ai) · 个人维护 · 中文 README
+⭐ 991 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/freestylefly/wesight) · [官网](https://wesight.ai) · 个人维护 · 中文 README
 
 **桌面 AI agent 工作台：统一安装、运行与监控本地编码 agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "freestylefly/wesight 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 976 --> 991
-    line [977, 979, 982, 984, 983, 984, 985, 987, 989, 990]
+    title "freestylefly/wesight 星数(近 11 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-24", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 976 --> 992
+    line [977, 979, 982, 984, 983, 984, 985, 987, 989, 990, 991]
 ```
 
-2026-12-01 977 → 2026-12-30 990（+13）
+2026-12-02 977 → 2026-12-31 991（+14）
 
 
 ---

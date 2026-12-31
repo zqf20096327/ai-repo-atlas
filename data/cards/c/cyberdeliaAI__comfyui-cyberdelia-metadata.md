@@ -1,6 +1,6 @@
 # cyberdeliaAI/comfyui-cyberdelia-metadata
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/cyberdeliaAI/comfyui-cyberdelia-metadata) · 组织维护
 
 **ComfyUI 图像保存节点：写入 Civitai 兼容的 PNG/JPG/WebP 元数据**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点扩展，替换原生 Save Image 节点后，将 seed、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ComfyUI 自定义节点扩展，替换原生 Save Image 节点后，将 seed、�
 ```mermaid
 xychart-beta
     title "cyberdeliaAI/comfyui-cyberdelia-metadata 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-31 11（+1）
 
 
 ---

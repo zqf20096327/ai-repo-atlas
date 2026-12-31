@@ -1,6 +1,6 @@
 # yataobian/awesome-ebm
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 402 · Shell · MIT · 推送 2026-04-22 · [GitHub](https://github.com/yataobian/awesome-ebm) · 个人维护
 
 **能量模型（EBM）研究论文与资料聚合清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yataobian/awesome-ebm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 401 --> 403
     line [402, 402]
 ```
 
-2026-11-30 402 → 2026-12-29 402（+0）
+2026-12-01 402 → 2026-12-31 402（+0）
 
 
 ---

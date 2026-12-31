@@ -1,6 +1,6 @@
 # onereality-ai/Miko
 
-⭐ 302 · C# · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/onereality-ai/Miko) · [官网](https://www.youtube.com/@0neReality) · 组织维护
+⭐ 303 · C# · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/onereality-ai/Miko) · [官网](https://www.youtube.com/@0neReality) · 组织维护
 
 **Windows 桌面 3D AI 伴侣：本地大模型对话+双语音合成+口型同步**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "onereality-ai/Miko 星数(近 7 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 296 --> 303
-    line [297, 298, 299, 300, 301, 302, 302]
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 296 --> 304
+    line [297, 298, 299, 300, 301, 302, 303]
 ```
 
-2026-12-05 297 → 2026-12-30 302（+5）
+2026-12-05 297 → 2026-12-31 303（+6）
 
 
 ---

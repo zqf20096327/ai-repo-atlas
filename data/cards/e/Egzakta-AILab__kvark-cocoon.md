@@ -40,6 +40,18 @@
 > L5: Kvark Cocoon is a ~19.7 MiB native Rust inference binary (Apache-2.0) with built-in NVIDIA GPU kernels designed to p
 > L29: *All 18 workspace crates ship under Apache-2.0: single-user and multi-user batching (up to 64 concurrent sessions o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Egzakta-AILab/kvark-cocoon 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-30 7 → 2026-12-31 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a9f7f9a276e8` · [字段定义](../../DATASET.md)*

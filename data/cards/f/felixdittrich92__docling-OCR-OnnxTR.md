@@ -1,6 +1,6 @@
 # felixdittrich92/docling-OCR-OnnxTR
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/felixdittrich92/docling-OCR-OnnxTR) · [官网](https://github.com/felixdittrich92/OnnxTR) · 个人维护
 
 **Docling 的 OnnxTR OCR 插件：文档转换中接入文本识别**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "felixdittrich92/docling-OCR-OnnxTR 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

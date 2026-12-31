@@ -1,6 +1,6 @@
 # Unstructured-IO/unstructured-inference
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 211 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Unstructured-IO/unstructured-inference) · 组织维护
 
 **为开发者提供文档版面解析模型的推理代码库**
 
@@ -11,7 +11,7 @@ unstructured-inference 是 Unstructured 的版面解析模型托管推理代码�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ unstructured-inference 是 Unstructured 的版面解析模型托管推理代码�
 ```mermaid
 xychart-beta
     title "Unstructured-IO/unstructured-inference 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-25", "2026-12-31"]
     y-axis "stars" 209 --> 213
     line [211, 210, 212, 211, 211]
 ```
 
-2026-11-30 211 → 2026-12-29 211（+0）
+2026-12-01 211 → 2026-12-31 211（+0）
 
 
 ---

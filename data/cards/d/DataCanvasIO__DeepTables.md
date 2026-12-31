@@ -1,6 +1,6 @@
 # DataCanvasIO/DeepTables
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 706 · Python · Apache-2.0 · 推送 2026-04-20 · [GitHub](https://github.com/DataCanvasIO/DeepTables) · [官网](https://deeptables.readthedocs.io) · 组织维护
 
 **面向表格数据的深度学习工具包，覆盖 CTR 预测模型族**
 
@@ -11,7 +11,7 @@ DataCanvas 开源的 Python 工具包，将 FM、DeepFM、Wide&Deep、DCN、PNN 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DataCanvas 开源的 Python 工具包，将 FM、DeepFM、Wide&Deep、DCN、PNN 
 ```mermaid
 xychart-beta
     title "DataCanvasIO/DeepTables 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 704 --> 707
-    line [706, 705, 705]
+    line [706, 705, 706]
 ```
 
-2026-11-30 706 → 2026-12-29 705（-1）
+2026-12-01 706 → 2026-12-31 706（+0）
 
 
 ---

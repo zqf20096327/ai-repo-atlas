@@ -1,6 +1,6 @@
 # ai-decentralized/BloomBee
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 139 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/ai-decentralized/BloomBee) · 组织维护
 
 **P2P 网络上分片托管大模型，用闲置 GPU 协作推理与微调**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | `gpu-8g` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ai-decentralized/BloomBee 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 136 --> 140
     line [137, 139, 139]
 ```
 
-2026-11-30 137 → 2026-12-29 139（+2）
+2026-12-01 137 → 2026-12-31 139（+2）
 
 
 ---

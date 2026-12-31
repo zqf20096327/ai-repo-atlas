@@ -1,6 +1,6 @@
 # 0xkaka/home-egress-skill
 
-⭐ 46 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/0xkaka/home-egress-skill) · [官网](https://vpsding.com/ip/) · 个人维护 · 中文 README
+⭐ 47 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/0xkaka/home-egress-skill) · [官网](https://vpsding.com/ip/) · 个人维护 · 中文 README
 
 **住宅出口 IP 核验 CLI 与 Agent 技能：验证出口 IP、审计 VPN 配置并导出代理路由**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "0xkaka/home-egress-skill 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-21", "2026-12-25", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 13 --> 49
-    line [16, 22, 24, 25, 46]
+    title "0xkaka/home-egress-skill 星数(近 6 点)"
+    x-axis ["2026-12-16", "2026-12-21", "2026-12-25", "2026-12-26", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 13 --> 50
+    line [16, 22, 24, 25, 46, 47]
 ```
 
-2026-12-16 16 → 2026-12-30 46（+30）
+2026-12-16 16 → 2026-12-31 47（+31）
 
 
 ---

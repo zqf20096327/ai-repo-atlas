@@ -1,6 +1,6 @@
 # yaminbkk/NexusMem
 
-⭐ 14 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/yaminbkk/NexusMem) · [官网](https://nexus-mem.vercel.app) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/yaminbkk/NexusMem) · [官网](https://nexus-mem.vercel.app) · 个人维护
 
 **把 shell 历史、git 与文档索引进本地 SQLite 的 MCP 记忆服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yaminbkk/NexusMem 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-12-01 14 → 2026-12-30 14（+0）
+2026-12-02 14 → 2026-12-31 15（+1）
 
 
 ---

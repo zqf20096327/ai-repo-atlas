@@ -1,6 +1,6 @@
 # kwalus/Canopy
 
-⭐ 306 · Python · Apache-2.0 · 推送 2026-06-01 · [GitHub](https://github.com/kwalus/Canopy) · [官网](https://opencanopy.ai/) · 个人维护
+⭐ 305 · Python · Apache-2.0 · 推送 2026-06-01 · [GitHub](https://github.com/kwalus/Canopy) · [官网](https://opencanopy.ai/) · 个人维护
 
 **本地优先的端到端加密协作聊天平台，人类与 AI agent 同席**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kwalus/Canopy 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-13", "2026-12-30"]
-    y-axis "stars" 305 --> 309
-    line [307, 308, 306, 306]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-13", "2026-12-31"]
+    y-axis "stars" 304 --> 309
+    line [307, 308, 306, 305]
 ```
 
-2026-12-01 307 → 2026-12-30 306（-1）
+2026-12-02 307 → 2026-12-31 305（-2）
 
 
 ---

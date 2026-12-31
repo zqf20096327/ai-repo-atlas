@@ -1,6 +1,6 @@
 # ray-project/enhancements
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 68 · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ray-project/enhancements) · 组织维护
 
 **Ray 项目的功能提案（REP）流程与决策跟踪仓库**
 
@@ -11,7 +11,7 @@ Ray 项目的治理类仓库，跟踪 Ray Enhancement Proposals（REP）：提�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Ray 项目的治理类仓库，跟踪 Ray Enhancement Proposals（REP）：提�
 ```mermaid
 xychart-beta
     title "ray-project/enhancements 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-11-30 68 → 2026-12-29 68（+0）
+2026-12-01 68 → 2026-12-31 68（+0）
 
 
 ---

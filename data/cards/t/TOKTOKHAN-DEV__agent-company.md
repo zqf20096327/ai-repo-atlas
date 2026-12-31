@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TOKTOKHAN-DEV/agent-company 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 86 --> 89
-    line [87, 88, 88]
+    title "TOKTOKHAN-DEV/agent-company 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 87 --> 89
+    line [88, 88]
 ```
 
-2026-12-01 87 → 2026-12-30 88（+1）
+2026-12-02 88 → 2026-12-31 88（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # agenticlinux/agenticlinux
 
-⭐ 64 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/agenticlinux/agenticlinux) · [官网](https://agenticlinux.github.io/) · 个人维护
+⭐ 64 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/agenticlinux/agenticlinux) · [官网](https://agenticlinux.github.io/) · 个人维护
 
 **为运行 AI agent 预装工具的 Linux 桌面发行版**
 
@@ -40,6 +40,18 @@
 > L5: A Linux desktop built for working with AI agents. Everything is there on
 > L9: Chrome, llmman to run models locally or
 > L22: AgenticLinux is a bootc image: the whole
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "agenticlinux/agenticlinux 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 63 --> 65
+    line [64, 64]
+```
+
+2026-12-30 64 → 2026-12-31 64（+0）
 
 
 ---

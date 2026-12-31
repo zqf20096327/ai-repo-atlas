@@ -1,6 +1,6 @@
 # itmo-mbss-lab/sr_labs_book
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 16 · Jupyter Notebook · 推送 2026-12-27 · [GitHub](https://github.com/itmo-mbss-lab/sr_labs_book) · 组织维护
 
 **ITMO 免费说话人识别在线课程：视频讲座与 7 个实验**
 
@@ -45,12 +45,12 @@ ITMO 大学发布的免费说话人识别在线课程资料库，覆盖经典与
 ```mermaid
 xychart-beta
     title "itmo-mbss-lab/sr_labs_book 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

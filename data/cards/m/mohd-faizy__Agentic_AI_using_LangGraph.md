@@ -1,6 +1,6 @@
 # mohd-faizy/Agentic_AI_using_LangGraph
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 51 · Jupyter Notebook · MIT · 推送 2026-07-18 · [GitHub](https://github.com/mohd-faizy/Agentic_AI_using_LangGraph) · 个人维护
 
 **基于 LangGraph 的 Agentic AI 学习课程与笔记本合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mohd-faizy/Agentic_AI_using_LangGraph 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-30 51 → 2026-12-29 51（+0）
+2026-12-01 51 → 2026-12-31 51（+0）
 
 
 ---

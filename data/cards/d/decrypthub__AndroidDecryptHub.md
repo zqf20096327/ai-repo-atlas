@@ -1,6 +1,6 @@
 # decrypthub/AndroidDecryptHub
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 302 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/decrypthub/AndroidDecryptHub) · [官网](https://decrypthub.com/) · 组织维护 · 中文 README
 
 **面向 AI Agent 的 Android 运行时分析与 MCP 工具平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "decrypthub/AndroidDecryptHub 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
-    y-axis "stars" 148 --> 150
-    line [149, 149]
+    x-axis ["2026-12-28", "2026-12-31"]
+    y-axis "stars" 134 --> 317
+    line [149, 302]
 ```
 
-2026-12-28 149 → 2026-12-29 149（+0）
+2026-12-28 149 → 2026-12-31 302（+153）
 
 
 ---

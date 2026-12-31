@@ -1,6 +1,6 @@
 # jameslamb/talks
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 27 · CSS · BSD-3-Clause · 推送 2026-09-01 · [GitHub](https://github.com/jameslamb/talks) · 个人维护
 
 **个人演讲与文章存档：会议/聚会谈及播客博客链接清单**
 
@@ -11,7 +11,7 @@ James Lamb 的个人仓库，收录其在会议与聚会上所做演讲的标题
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ James Lamb 的个人仓库，收录其在会议与聚会上所做演讲的标题
 ```mermaid
 xychart-beta
     title "jameslamb/talks 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 27（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # saezlab/mistyR
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 77 · R · GPL-3.0 · 推送 2026-01-15 · [GitHub](https://github.com/saezlab/mistyR) · [官网](https://saezlab.github.io/mistyR/) · 组织维护
 
 **分析空间组学数据的可解释多视角机器学习框架（R 包）**
 
@@ -11,7 +11,7 @@ mistyR 是实现 MISTy 框架的 R/Bioconductor 包，面向单细胞高多重�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ mistyR 是实现 MISTy 框架的 R/Bioconductor 包，面向单细胞高多重�
 ```mermaid
 xychart-beta
     title "saezlab/mistyR 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 75 --> 77
-    line [76, 76]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 75 --> 78
+    line [76, 77]
 ```
 
-2026-11-30 76 → 2026-12-29 76（+0）
+2026-12-01 76 → 2026-12-31 77（+1）
 
 
 ---

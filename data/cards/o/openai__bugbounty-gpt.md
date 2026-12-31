@@ -1,6 +1,6 @@
 # openai/bugbounty-gpt
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 62 · Python · MIT · 推送 2026-03-26 · [GitHub](https://github.com/openai/bugbounty-gpt) · 组织维护
 
 **用 GPT 自动分类与处理 BugCrowd 漏洞赏金提交的系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openai/bugbounty-gpt 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-18", "2026-12-31"]
     y-axis "stars" 59 --> 63
     line [60, 61, 62, 62]
 ```
 
-2026-11-30 60 → 2026-12-29 62（+2）
+2026-12-01 60 → 2026-12-31 62（+2）
 
 
 ---

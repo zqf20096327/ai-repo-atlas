@@ -1,6 +1,6 @@
 # agrawal-priyank/machine-learning-regression
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 96 · Jupyter Notebook · 推送 2026-08-18 · [GitHub](https://github.com/agrawal-priyank/machine-learning-regression) · 个人维护
 
 **用多种回归算法预测西雅图房价的学习项目代码集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "agrawal-priyank/machine-learning-regression 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 95 --> 97
     line [96, 96]
 ```
 
-2026-11-30 96 → 2026-12-29 96（+0）
+2026-12-01 96 → 2026-12-31 96（+0）
 
 
 ---

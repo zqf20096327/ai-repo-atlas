@@ -1,6 +1,6 @@
 # Praveenkottari/BD3-Dataset
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 41 · Jupyter Notebook · 推送 2026-10-25 · [GitHub](https://github.com/Praveenkottari/BD3-Dataset) · 组织维护
 
 **给 CV 研究者提供建筑缺陷检测标注数据集**
 
@@ -46,12 +46,12 @@ BD3 是一个面向自动建筑巡检的公开图像数据集：包含 3,965 张
 ```mermaid
 xychart-beta
     title "Praveenkottari/BD3-Dataset 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-31"]
     y-axis "stars" 39 --> 42
     line [40, 41, 41]
 ```
 
-2026-11-30 40 → 2026-12-29 41（+1）
+2026-12-01 40 → 2026-12-31 41（+1）
 
 
 ---

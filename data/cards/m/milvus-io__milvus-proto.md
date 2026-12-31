@@ -1,6 +1,6 @@
 # milvus-io/milvus-proto
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 50 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/milvus-io/milvus-proto) · 组织维护
 
 **Milvus 各 SDK 间共享 protobuf 接口定义的仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "milvus-io/milvus-proto 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 48 --> 51
     line [49, 50, 50]
 ```
 
-2026-11-30 49 → 2026-12-29 50（+1）
+2026-12-01 49 → 2026-12-31 50（+1）
 
 
 ---

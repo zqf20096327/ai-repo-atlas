@@ -1,6 +1,6 @@
 # Jaasssoooonnnnn/FirstLight-Zero
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 50 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/Jaasssoooonnnnn/FirstLight-Zero) · 个人维护 · 中文 README
 
 **纯自博弈训练的 Clash Royale PPO 模型，胜过模仿学习模型**
 
@@ -11,7 +11,7 @@ AlphaZero 风格的 Clash Royale AI 项目：1.17M 参数的 PPO 模型完全通
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ AlphaZero 风格的 Clash Royale AI 项目：1.17M 参数的 PPO 模型完全通
 ```mermaid
 xychart-beta
     title "Jaasssoooonnnnn/FirstLight-Zero 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-20", "2026-12-25", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 39 --> 50
-    line [40, 42, 43, 44, 45, 46, 47, 48, 49, 49]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-20", "2026-12-25", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 39 --> 51
+    line [40, 42, 43, 44, 45, 46, 47, 48, 49, 50]
 ```
 
-2026-11-30 40 → 2026-12-29 49（+9）
+2026-12-01 40 → 2026-12-31 50（+10）
 
 
 ---

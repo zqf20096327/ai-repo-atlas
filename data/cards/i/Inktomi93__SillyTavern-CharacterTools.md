@@ -1,6 +1,6 @@
 # Inktomi93/SillyTavern-CharacterTools
 
-⭐ 29 · TypeScript · AGPL-3.0 · 推送 2026-01-03 · [GitHub](https://github.com/Inktomi93/SillyTavern-CharacterTools) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 SillyTavern 用户的角色卡 AI 评分/改写/比对扩展**
 
@@ -11,7 +11,7 @@ SillyTavern 第三方扩展，用 LLM 对角色卡执行 Score→Rewrite→Analy
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

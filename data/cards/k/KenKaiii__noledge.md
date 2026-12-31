@@ -1,6 +1,6 @@
 # KenKaiii/noledge
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/KenKaiii/noledge) · [官网](https://www.kenkais.com) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/KenKaiii/noledge) · [官网](https://www.kenkais.com) · 个人维护
 
 **本地运行的第二大脑：导入文档视频后直接问答**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "KenKaiii/noledge 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-01 11 → 2026-12-30 11（+0）
+2026-12-02 11 → 2026-12-31 12（+1）
 
 
 ---

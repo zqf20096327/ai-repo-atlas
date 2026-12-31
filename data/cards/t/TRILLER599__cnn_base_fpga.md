@@ -1,6 +1,6 @@
 # TRILLER599/cnn_base_fpga
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · SystemVerilog · MIT · 推送 2026-09-01 · [GitHub](https://github.com/TRILLER599/cnn_base_fpga) · [官网](https://medium.com/@timuritalia87/training-large-neural-networks-on-fpgas-utopia-or-5907b4868415) · 个人维护
 
 **在 FPGA 上实现 CNN 前向与反向传播训练的研究原型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TRILLER599/cnn_base_fpga 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

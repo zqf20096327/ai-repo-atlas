@@ -1,6 +1,6 @@
 # MissiaL/avito-api
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/MissiaL/avito-api) · 个人维护 · 中文 README
 
 **让 AI agent 操作 Avito Business API 的技能包（SKILL.md+OpenAPI 快照）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MissiaL/avito-api 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-20", "2026-12-31"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-30 18 → 2026-12-29 20（+2）
+2026-12-01 18 → 2026-12-31 20（+2）
 
 
 ---

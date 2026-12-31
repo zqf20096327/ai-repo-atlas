@@ -1,6 +1,6 @@
 # qdrant/qdrant_demo
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 195 · TypeScript · 推送 2026-09-04 · [GitHub](https://github.com/qdrant/qdrant_demo) · 组织维护
 
 **Qdrant 混合检索演示：对创业公司数据做语义/关键词/混合搜索**
 
@@ -45,12 +45,12 @@ Qdrant 官方演示项目，对创业公司目录（startups_demo.json）构建�
 ```mermaid
 xychart-beta
     title "qdrant/qdrant_demo 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 194 --> 197
     line [196, 195, 195]
 ```
 
-2026-11-30 196 → 2026-12-29 195（-1）
+2026-12-01 196 → 2026-12-31 195（-1）
 
 
 ---

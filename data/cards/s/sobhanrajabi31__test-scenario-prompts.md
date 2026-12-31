@@ -1,6 +1,6 @@
 # sobhanrajabi31/test-scenario-prompts
 
-⭐ 39 · HTML · MIT · 推送 2026-12-26 · [GitHub](https://github.com/sobhanrajabi31/test-scenario-prompts) · 个人维护
+⭐ 39 · HTML · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sobhanrajabi31/test-scenario-prompts) · [官网](https://sobhanrajabi31.github.io/test-scenario-prompts/) · 个人维护
 
 **让 AI agent 从代码库生成可判定手动测试场景书的提示词套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sobhanrajabi31/test-scenario-prompts 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-26", "2026-12-31"]
     y-axis "stars" 37 --> 40
     line [38, 39, 39]
 ```
 
-2026-12-01 38 → 2026-12-30 39（+1）
+2026-12-02 38 → 2026-12-31 39（+1）
 
 
 ---

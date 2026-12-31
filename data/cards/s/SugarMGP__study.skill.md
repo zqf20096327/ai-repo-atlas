@@ -1,6 +1,6 @@
 # SugarMGP/study.skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 22 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/SugarMGP/study.skill) · 个人维护 · 中文 README
 
 **把教材做成可交互课件的 Agent 技能：备课、做题、导出分享**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SugarMGP/study.skill 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-16", "2026-12-31"]
     y-axis "stars" 19 --> 23
     line [20, 21, 22, 22]
 ```
 
-2026-11-30 20 → 2026-12-29 22（+2）
+2026-12-01 20 → 2026-12-31 22（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # nieve-consulting/lumi
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/nieve-consulting/lumi) · [官网](https://lumi.nieve.ai) · 组织维护
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/nieve-consulting/lumi) · [官网](https://lumi.nieve.ai) · 组织维护
 
 **面向服务型企业的开源 AI 网站接待员：答疑、留资、约会议**
 
@@ -45,12 +45,12 @@ Lumi 是一个部署在企业网站上的 AI 对话组件：从企业自有知�
 ```mermaid
 xychart-beta
     title "nieve-consulting/lumi 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-30"]
+    x-axis ["2026-12-19", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-19 3 → 2026-12-30 3（+0）
+2026-12-19 3 → 2026-12-31 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # parkpow/deep-license-plate-recognition
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 671 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/parkpow/deep-license-plate-recognition) · [官网](https://platerecognizer.com/) · 组织维护
 
 **车牌识别服务的示例客户端与运维工具集（不含模型本体）**
 
@@ -11,7 +11,7 @@ ParkPow/Plate Recognizer 官方维护的示例与工具仓库：围绕 Snapshot�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ ParkPow/Plate Recognizer 官方维护的示例与工具仓库：围绕 Snapshot�
 ```mermaid
 xychart-beta
     title "parkpow/deep-license-plate-recognition 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-16", "2026-12-31"]
     y-axis "stars" 670 --> 674
     line [672, 673, 671, 671]
 ```
 
-2026-11-30 672 → 2026-12-29 671（-1）
+2026-12-01 672 → 2026-12-31 671（-1）
 
 
 ---

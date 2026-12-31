@@ -1,6 +1,6 @@
 # tang-vu/social-posting-skills
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/tang-vu/social-posting-skills) · [官网](https://www.npmjs.com/package/social-posting-skills) · 个人维护
 
 **面向 AI agent 的 12 平台社媒发帖技能与发布流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tang-vu/social-posting-skills 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-31 14（+2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Agentic-AI-Coach/AgenticAICoach 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-21", "2026-12-30"]
+    title "Agentic-AI-Coach/AgenticAICoach 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-21", "2026-12-30", "2026-12-31"]
     y-axis "stars" 32 --> 36
-    line [33, 34, 35]
+    line [33, 34, 35, 35]
 ```
 
-2026-12-01 33 → 2026-12-30 35（+2）
+2026-12-02 33 → 2026-12-31 35（+2）
 
 
 ---

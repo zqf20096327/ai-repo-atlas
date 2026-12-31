@@ -41,6 +41,18 @@
 > L5: **Fast local MoE LLMs on cards from 2015 and 2017.** m40forge runs Qwen3.6-35B-A3B-class models at **106 tok/s with 
 > L117: **3. Serve** (OpenAI-compatible API on 127.0.0.1:8080, no web page, 32k context):
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kn0sti/m40forge 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `248c1c3e3c1e` · [字段定义](../../DATASET.md)*

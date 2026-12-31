@@ -1,6 +1,6 @@
 # Jevon-Zhong/agent-trip-planner
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-02-04 · [GitHub](https://github.com/Jevon-Zhong/agent-trip-planner) · 个人维护 · 中文 README
 
 **面向用户的 AI 旅行规划助手（微信小程序+FastAPI）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Jevon-Zhong/agent-trip-planner 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

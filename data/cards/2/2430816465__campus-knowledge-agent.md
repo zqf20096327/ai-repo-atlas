@@ -1,6 +1,6 @@
 # 2430816465/campus-knowledge-agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 99 · Python · 推送 2026-10-14 · [GitHub](https://github.com/2430816465/campus-knowledge-agent) · [官网](https://zlyb.cloud) · 个人维护 · 中文 README
 
 **校园通知与办事资料的 RAG 问答平台，含证据溯源与人工审核**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "2430816465/campus-knowledge-agent 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 98 --> 101
     line [100, 99, 99]
 ```
 
-2026-11-30 100 → 2026-12-29 99（-1）
+2026-12-01 100 → 2026-12-31 99（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Gunnarguy/OpenIntelligence
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 39 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Gunnarguy/OpenIntelligence) · [官网](https://apps.apple.com/app/apple-store/id6756559175?pt=127101782&ct=GitHub_Repo&mt=8) · 个人维护
 
 **iPhone/iPad/Mac 本地文档问答应用，答案附出处引用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Gunnarguy/OpenIntelligence 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 28 --> 37
-    line [30, 29, 34, 35, 36, 36]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 28 --> 40
+    line [30, 29, 34, 35, 36, 39]
 ```
 
-2026-11-30 30 → 2026-12-29 36（+6）
+2026-12-01 30 → 2026-12-31 39（+9）
 
 
 ---

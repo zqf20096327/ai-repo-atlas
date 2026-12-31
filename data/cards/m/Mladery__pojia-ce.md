@@ -1,6 +1,6 @@
 # Mladery/pojia-ce
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 33 · 推送 2026-11-07 · [GitHub](https://github.com/Mladery/pojia-ce) · [官网](https://github.com/Mladery/pojia-modifier) · 个人维护 · 中文 README
 
 **已停用仓库：仅保留跳转到新项目的转移说明**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "Mladery/pojia-ce 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 32 --> 35
     line [34, 33, 33]
 ```
 
-2026-11-30 34 → 2026-12-29 33（-1）
+2026-12-01 34 → 2026-12-31 33（-1）
 
 
 ---

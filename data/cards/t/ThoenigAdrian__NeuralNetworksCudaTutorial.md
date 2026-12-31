@@ -1,6 +1,6 @@
 # ThoenigAdrian/NeuralNetworksCudaTutorial
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · Cuda · 推送 2026-12-20 · [GitHub](https://github.com/ThoenigAdrian/NeuralNetworksCudaTutorial) · [官网](https://www.youtube.com/playlist?list=PLdVoL2No_-X9OK8-20KOyVRki5tBMrGGG) · 个人维护
 
 **用 CUDA 从零实现神经网络的系列教程**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ThoenigAdrian/NeuralNetworksCudaTutorial 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

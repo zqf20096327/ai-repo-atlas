@@ -1,6 +1,6 @@
 # banmu123/LoomFlow
 
-⭐ 133 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/banmu123/LoomFlow) · [官网](https://loom-flow-ashen.vercel.app) · 个人维护 · 中文 README
+⭐ 134 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/banmu123/LoomFlow) · [官网](https://loom-flow-ashen.vercel.app) · 个人维护 · 中文 README
 
 **面向个人与小团队的 AI 原生工作流构建器：自然语言生成可发布为 API 的工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "banmu123/LoomFlow 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-23", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-23", "2026-12-24", "2026-12-31"]
     y-axis "stars" 130 --> 140
-    line [139, 131, 132, 133, 133]
+    line [139, 131, 132, 133, 134]
 ```
 
-2026-12-01 139 → 2026-12-30 133（-6）
+2026-12-02 139 → 2026-12-31 134（-5）
 
 
 ---

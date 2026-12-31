@@ -1,6 +1,6 @@
 # dog-last/E-mem
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-05-03 · [GitHub](https://github.com/dog-last/E-mem) · 组织维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-05-03 · [GitHub](https://github.com/dog-last/E-mem) · 组织维护
 
 **面向 LLM Agent 的情景记忆重建框架（ICML 2026）**
 
@@ -46,12 +46,12 @@ E-mem 是为 LLM Agent 提供记忆管理的框架，针对 RAG 与长上下文�
 ```mermaid
 xychart-beta
     title "dog-last/E-mem 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34]
 ```
 
-2026-12-01 32 → 2026-12-30 33（+1）
+2026-12-02 32 → 2026-12-31 34（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # zhao62/Adaptively-Parametric-ReLU
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 16 · Python · 推送 2026-12-08 · [GitHub](https://github.com/zhao62/Adaptively-Parametric-ReLU) · [官网](https://zhao62.github.io/Adaptively-Parametric-ReLU/) · 组织维护 · 中文 README
 
 **故障诊断论文 ResNet-APReLU 的官方实现：给研究者复现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zhao62/Adaptively-Parametric-ReLU 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

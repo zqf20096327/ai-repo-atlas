@@ -1,6 +1,6 @@
 # alesha-pro/4x3090-llm-benchmarks
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 22 · Python · 推送 2026-08-15 · [GitHub](https://github.com/alesha-pro/4x3090-llm-benchmarks) · 个人维护
 
 **4x3090 家庭主机上的本地 LLM 推理基准数据集（1064 条测量）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alesha-pro/4x3090-llm-benchmarks 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-14", "2026-12-31"]
     y-axis "stars" 19 --> 23
     line [20, 21, 22, 22]
 ```
 
-2026-11-30 20 → 2026-12-29 22（+2）
+2026-12-01 20 → 2026-12-31 22（+2）
 
 
 ---

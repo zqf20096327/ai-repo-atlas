@@ -1,6 +1,6 @@
 # OpenRaiser/CoW-Bench
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · HTML · 推送 2026-03-26 · [GitHub](https://github.com/OpenRaiser/CoW-Bench) · [官网](https://openraiser.github.io/CoW-Bench/) · 组织维护
 
 **通用世界模型一致性评测基准：提示集与各模型输出展示**
 
@@ -45,12 +45,12 @@ CoW-Bench 是一个针对通用世界模型的评测基准与排行榜仓库，�
 ```mermaid
 xychart-beta
     title "OpenRaiser/CoW-Bench 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

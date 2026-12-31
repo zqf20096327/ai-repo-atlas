@@ -1,6 +1,6 @@
 # smartcai87/agent-interview-guide
 
-⭐ 85 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/smartcai87/agent-interview-guide) · [官网](https://smartcai87.github.io/agent-interview-guide/) · 个人维护 · 中文 README
+⭐ 86 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/smartcai87/agent-interview-guide) · [官网](https://smartcai87.github.io/agent-interview-guide/) · 个人维护 · 中文 README
 
 **Agent 岗位求职者的高频面试题整理与逐题工程详解**
 
@@ -41,6 +41,18 @@
 > L7: 这份指南把牛客网上两个月（2026-08-18 至 10-18）的 Agent / AI 应用开发一手面经整理成了一份高频题单，再把 **29 道高频题**一题一篇展开写成 **28 篇工程详解**（第 25 题并入第 02 篇）。
 > L12: - **在线阅读站**：<https://smartcai87.github.io/agent-interview-guide/>（支持主题侧边栏、暗色模式与跨篇全文搜索）
 > L141: ## 本地启动在线文档站（VitePress）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "smartcai87/agent-interview-guide 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 84 --> 87
+    line [85, 86]
+```
+
+2026-12-30 85 → 2026-12-31 86（+1）
 
 
 ---

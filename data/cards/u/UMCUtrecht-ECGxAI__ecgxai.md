@@ -1,6 +1,6 @@
 # UMCUtrecht-ECGxAI/ecgxai
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 102 · Python · AGPL-3.0 · 推送 2026-07-02 · [GitHub](https://github.com/UMCUtrecht-ECGxAI/ecgxai) · 组织维护
 
 **面向科研的 12 导联心电图可解释深度学习训练与评估 Python 库**
 
@@ -11,7 +11,7 @@ UMC Utrecht ECGxAI 研究组发布的可安装 Python 包，基于 PyTorch Light
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ UMC Utrecht ECGxAI 研究组发布的可安装 Python 包，基于 PyTorch Light
 ```mermaid
 xychart-beta
     title "UMCUtrecht-ECGxAI/ecgxai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-30 102 → 2026-12-29 102（+0）
+2026-12-01 102 → 2026-12-31 102（+0）
 
 
 ---

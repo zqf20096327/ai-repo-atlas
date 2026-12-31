@@ -1,6 +1,6 @@
 # peers-labs/peers-touch
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 53 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/peers-labs/peers-touch) · [官网](https://peers-touch.vercel.app) · 组织维护
 
 **自托管的去中心化社交网络，内置个人 AI 助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "peers-labs/peers-touch 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-14", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-14", "2026-12-24", "2026-12-31"]
     y-axis "stars" 46 --> 54
     line [47, 50, 51, 53, 53]
 ```
 
-2026-11-30 47 → 2026-12-29 53（+6）
+2026-12-01 47 → 2026-12-31 53（+6）
 
 
 ---

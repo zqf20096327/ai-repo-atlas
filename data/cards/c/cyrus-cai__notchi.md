@@ -1,6 +1,6 @@
 # cyrus-cai/notchi
 
-⭐ 42 · Swift · MIT · 推送 2026-12-28 · [GitHub](https://github.com/cyrus-cai/notchi) · [官网](https://notch.website/) · 个人维护
+⭐ 43 · Swift · MIT · 推送 2026-12-28 · [GitHub](https://github.com/cyrus-cai/notchi) · [官网](https://notch.website/) · 个人维护
 
 **Mac 用户在刘海/菜单栏使用的个人 AI 助手应用**
 
@@ -47,12 +47,12 @@ Notchi 是一款开源 macOS 应用，驻留在菜单栏/刘海位置，用户�
 ```mermaid
 xychart-beta
     title "cyrus-cai/notchi 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-21", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 38 --> 43
-    line [39, 40, 41, 42, 42]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-21", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 38 --> 44
+    line [39, 40, 41, 42, 43]
 ```
 
-2026-12-01 39 → 2026-12-30 42（+3）
+2026-12-02 39 → 2026-12-31 43（+4）
 
 
 ---

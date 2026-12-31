@@ -1,6 +1,6 @@
 # radiukpavlo/intelligent-data-analysis
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · Jupyter Notebook · 推送 2026-12-22 · [GitHub](https://github.com/radiukpavlo/intelligent-data-analysis) · 组织维护
 
 **计算机科学专业本科智能数据分析课程资料**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "radiukpavlo/intelligent-data-analysis 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

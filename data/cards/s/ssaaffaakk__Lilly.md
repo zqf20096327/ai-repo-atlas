@@ -1,6 +1,6 @@
 # ssaaffaakk/Lilly
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 94 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/ssaaffaakk/Lilly) · [官网](https://github.com/ssaaffaakk/Lilly) · 个人维护
 
 **离线波斯尼亚语–英语双向翻译助手：打字/语音/拍照输入**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ssaaffaakk/Lilly 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
     y-axis "stars" 93 --> 96
     line [95, 94, 94]
 ```
 
-2026-11-30 95 → 2026-12-29 94（-1）
+2026-12-01 95 → 2026-12-31 94（-1）
 
 
 ---

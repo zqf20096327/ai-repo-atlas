@@ -1,6 +1,6 @@
 # ChrisCummins/ProGraML
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 335 · C++ · NOASSERTION · 推送 2026-10-01 · [GitHub](https://github.com/ChrisCummins/ProGraML) · 个人维护
 
 **将程序表示为图供机器学习模型使用的 Python 库**
 
@@ -11,7 +11,7 @@ ProGraML 提供语言无关的程序图表示，把 C、C++、LLVM-IR（3.8/6.0/
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ProGraML 提供语言无关的程序图表示，把 C、C++、LLVM-IR（3.8/6.0/
 ```mermaid
 xychart-beta
     title "ChrisCummins/ProGraML 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 331 --> 335
-    line [332, 333, 334, 334]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 331 --> 336
+    line [332, 333, 334, 335]
 ```
 
-2026-11-30 332 → 2026-12-29 334（+2）
+2026-12-01 332 → 2026-12-31 335（+3）
 
 
 ---

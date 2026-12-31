@@ -1,6 +1,6 @@
 # arnor-sigurdsson/EIR
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 48 · Python · AGPL-3.0 · 推送 2026-10-09 · [GitHub](https://github.com/arnor-sigurdsson/EIR) · [官网](https://eir.readthedocs.io/) · 个人维护
 
 **多模态深度学习训练工具包，覆盖基因型到图像等多种数据**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "arnor-sigurdsson/EIR 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-30 48 → 2026-12-29 48（+0）
+2026-12-01 48 → 2026-12-31 48（+0）
 
 
 ---

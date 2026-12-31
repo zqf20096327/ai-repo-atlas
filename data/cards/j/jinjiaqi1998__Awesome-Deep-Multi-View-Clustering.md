@@ -1,6 +1,6 @@
 # jinjiaqi1998/Awesome-Deep-Multi-View-Clustering
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 31 · 推送 2026-09-10 · [GitHub](https://github.com/jinjiaqi1998/Awesome-Deep-Multi-View-Clustering) · 个人维护 · 中文 README
 
 **深度多视图聚类论文与代码的策展清单（面向科研人员）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jinjiaqi1998/Awesome-Deep-Multi-View-Clustering 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-18", "2026-12-31"]
     y-axis "stars" 26 --> 32
     line [27, 28, 29, 31, 31]
 ```
 
-2026-11-30 27 → 2026-12-29 31（+4）
+2026-12-01 27 → 2026-12-31 31（+4）
 
 
 ---

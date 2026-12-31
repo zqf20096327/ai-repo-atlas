@@ -1,6 +1,6 @@
 # Aarhus-Psychiatry-Research/psycop-ml-utils
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Python · 推送 2026-12-28 · [GitHub](https://github.com/Aarhus-Psychiatry-Research/psycop-ml-utils) · [官网](https://aarhus-psychiatry-research.github.io/psycop-ml-utils/) · 组织维护
 
 **PSYCOP 精神病学机器学习项目的工具函数库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Aarhus-Psychiatry-Research/psycop-ml-utils 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-31 11（+1）
 
 
 ---

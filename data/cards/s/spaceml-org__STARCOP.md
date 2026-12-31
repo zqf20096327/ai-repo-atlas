@@ -1,6 +1,6 @@
 # spaceml-org/STARCOP
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 74 · Jupyter Notebook · GPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/spaceml-org/STARCOP) · 组织维护
 
 **遥感甲烷羽流分割模型：高光谱/多光谱数据语义分割检测甲烷泄漏**
 
@@ -11,7 +11,7 @@ STARCOP 是用于高光谱（AVIRIS-NG、EMIT）与多光谱（WorldView-3 模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ STARCOP 是用于高光谱（AVIRIS-NG、EMIT）与多光谱（WorldView-3 模�
 ```mermaid
 xychart-beta
     title "spaceml-org/STARCOP 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-11-30 74 → 2026-12-29 74（+0）
+2026-12-01 74 → 2026-12-31 74（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # LaoBro/ComfyUI-GPU-Tuning
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/LaoBro/ComfyUI-GPU-Tuning) · 个人维护 · 中文 README
 
 **为 ComfyUI 推理做实测调优的自定义节点（gfx906 一等支持）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LaoBro/ComfyUI-GPU-Tuning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 12（+1）
 
 
 ---

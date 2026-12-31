@@ -1,6 +1,6 @@
 # yigitkonur/cli-batch-requester
 
-⭐ 19 · Rust · MIT · 推送 2026-02-21 · [GitHub](https://github.com/yigitkonur/cli-batch-requester) · 个人维护
+⭐ 19 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yigitkonur/cli-batch-requester) · 个人维护
 
 **面向 LLM 端点的高吞吐批量请求 CLI 客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yigitkonur/cli-batch-requester 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-01 19 → 2026-12-30 19（+0）
+2026-12-02 19 → 2026-12-31 19（+0）
 
 
 ---

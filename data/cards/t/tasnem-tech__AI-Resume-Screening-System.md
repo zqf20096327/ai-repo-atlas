@@ -1,6 +1,6 @@
 # tasnem-tech/AI-Resume-Screening-System
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Python · 推送 2026-06-27 · [GitHub](https://github.com/tasnem-tech/AI-Resume-Screening-System) · [官网](https://ai-resume-screening-system.streamlit.app) · 个人维护
 
 **面向招聘方：用 NLP 计算简历与职位描述匹配度**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "tasnem-tech/AI-Resume-Screening-System 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-30 20 → 2026-12-29 21（+1）
+2026-12-01 20 → 2026-12-31 21（+1）
 
 
 ---

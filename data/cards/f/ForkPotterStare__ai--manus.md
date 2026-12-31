@@ -45,12 +45,12 @@ README 描述的 Manus 是一个自主 AI Agent，用户以自然语言下达指
 ```mermaid
 xychart-beta
     title "ForkPotterStare/ai--manus 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-12-01 27 → 2026-12-30 27（+0）
+2026-12-02 27 → 2026-12-31 27（+0）
 
 
 ---

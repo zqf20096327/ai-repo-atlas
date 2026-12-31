@@ -1,6 +1,6 @@
 # FilTheo/stockcast
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/FilTheo/stockcast) · [官网](https://filotastheodosiou.com/stockcast/) · 组织维护
 
 **给库存管理者的预测→补货决策模拟与评估库**
 
@@ -11,7 +11,7 @@ Stockcast 定位于预测与补货决策之间的接口层：将任意预测模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Stockcast 定位于预测与补货决策之间的接口层：将任意预测模�
 ```mermaid
 xychart-beta
     title "FilTheo/stockcast 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-02 13 → 2026-12-29 14（+1）
+2026-12-02 13 → 2026-12-31 14（+1）
 
 
 ---

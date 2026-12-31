@@ -1,6 +1,6 @@
 # zain-mirza-1060/ai-appointment-booking-assistant
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/zain-mirza-1060/ai-appointment-booking-assistant) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/zain-mirza-1060/ai-appointment-booking-assistant) · 个人维护
 
 **对话式预约聊天机器人：登录后与 AI 聊天完成预约**
 
@@ -39,6 +39,18 @@
 
 > L18: TeraLeads is a multi-service appointment-booking system. Users sign in through a Next.js frontend and chat with an 
 > L20: The Express backend owns authentication, appointments, and rate limiting, and forwards chat messages to a Python Fa
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zain-mirza-1060/ai-appointment-booking-assistant 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 10 --> 14
+    line [11, 13]
+```
+
+2026-12-30 11 → 2026-12-31 13（+2）
 
 
 ---

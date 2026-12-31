@@ -1,6 +1,6 @@
 # AgentaOS/agentaos
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/AgentaOS/agentaos) · [官网](https://agentaos.ai) · 组织维护
 
 **为 AI agent 提供收款、订阅与税务发票的 MoR 服务**
 
@@ -11,7 +11,7 @@ AgentaOS 以 merchant of record 身份作为法律卖方销售产品：代收卡
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ AgentaOS 以 merchant of record 身份作为法律卖方销售产品：代收卡
 ```mermaid
 xychart-beta
     title "AgentaOS/agentaos 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-07", "2026-12-26", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-07 10 → 2026-12-29 11（+1）
+2026-12-07 10 → 2026-12-31 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mohsengh/SCFS
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · 推送 2026-06-10 · [GitHub](https://github.com/mohsengh/SCFS) · 个人维护
 
 **论文官方实现：无监督特征选择，联合子空间聚类与自适应相似度学习**
 
@@ -46,12 +46,12 @@ SCFS 是 2020 年发表于 Engineering Applications of Artificial Intelligence �
 ```mermaid
 xychart-beta
     title "mohsengh/SCFS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # bio-ontology-research-group/deepgo
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 89 · Python · 推送 2026-10-01 · [GitHub](https://github.com/bio-ontology-research-group/deepgo) · [官网](http://deepgo.bio2vec.net) · 组织维护
 
 **蛋白质功能预测模型：从序列与 PPI 网络预测 GO 功能**
 
@@ -45,12 +45,12 @@ DeepGO 通过深度神经网络从蛋白质序列和蛋白质-蛋白质交互（
 ```mermaid
 xychart-beta
     title "bio-ontology-research-group/deepgo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 88 --> 90
     line [89, 89]
 ```
 
-2026-11-30 89 → 2026-12-29 89（+0）
+2026-12-01 89 → 2026-12-31 89（+0）
 
 
 ---

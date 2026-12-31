@@ -1,6 +1,6 @@
 # phcp-tech/toolmaker-agent
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 92 · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/phcp-tech/toolmaker-agent) · [官网](https://toolmaker.io) · 组织维护 · 中文 README
 
 **人机协作的 AI SDLC 平台：把需求/设计等沉淀为结构化记录**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "phcp-tech/toolmaker-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-30 92 → 2026-12-29 92（+0）
+2026-12-01 92 → 2026-12-31 92（+0）
 
 
 ---

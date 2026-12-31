@@ -1,6 +1,6 @@
 # hojiahao/cinefoundry
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-10-19 · [GitHub](https://github.com/hojiahao/cinefoundry) · 个人维护 · 中文 README
 
 **在单台 DGX Spark 上运行的 agent 电影制片厂：一句话生成成片**
 
@@ -11,7 +11,7 @@ Cinefoundry 在单台 NVIDIA DGX Spark 上以 26 个角色 agent（创意总监�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Cinefoundry 在单台 NVIDIA DGX Spark 上以 26 个角色 agent（创意总监�
 ```mermaid
 xychart-beta
     title "hojiahao/cinefoundry 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # AtlasOmnia/EMH-A-Hermes-Diagnostic-Profile
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 62 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/AtlasOmnia/EMH-A-Hermes-Diagnostic-Profile) · [官网](https://hermesagenttools.com/) · 组织维护
 
 **Hermes Agent 诊断配置档：检查、答疑、监控与救援**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AtlasOmnia/EMH-A-Hermes-Diagnostic-Profile 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-22", "2026-12-31"]
     y-axis "stars" 51 --> 63
     line [52, 57, 60, 61, 62, 62]
 ```
 
-2026-11-30 52 → 2026-12-29 62（+10）
+2026-12-01 52 → 2026-12-31 62（+10）
 
 
 ---

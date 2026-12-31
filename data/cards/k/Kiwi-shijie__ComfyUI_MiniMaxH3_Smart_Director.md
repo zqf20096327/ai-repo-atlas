@@ -1,6 +1,6 @@
 # Kiwi-shijie/ComfyUI_MiniMaxH3_Smart_Director
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-08-27 · [GitHub](https://github.com/Kiwi-shijie/ComfyUI_MiniMaxH3_Smart_Director) · 个人维护 · 中文 README
 
 **ComfyUI 中文节点：MiniMax H3 视频分镜规划与一体化生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kiwi-shijie/ComfyUI_MiniMaxH3_Smart_Director 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-17", "2026-12-31"]
     y-axis "stars" 20 --> 23
-    line [21, 22, 21, 21]
+    line [21, 22, 21, 22]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 22（+1）
 
 
 ---

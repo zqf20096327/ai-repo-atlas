@@ -1,6 +1,6 @@
 # freddy-schuetz/n8n-claw
 
-⭐ 566 · Shell · 推送 2026-11-17 · [GitHub](https://github.com/freddy-schuetz/n8n-claw) · [官网](https://n8n-claw.com) · 个人维护
+⭐ 566 · Shell · 推送 2026-12-30 · [GitHub](https://github.com/freddy-schuetz/n8n-claw) · [官网](https://n8n-claw.com) · 个人维护
 
 **自托管个人 AI agent：n8n 上运行，经 Telegram/HTTP 对话**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "freddy-schuetz/n8n-claw 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-30"]
-    y-axis "stars" 563 --> 567
-    line [564, 565, 566, 565, 566, 566]
+    title "freddy-schuetz/n8n-claw 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-31"]
+    y-axis "stars" 564 --> 567
+    line [565, 566, 565, 566, 566]
 ```
 
-2026-12-01 564 → 2026-12-30 566（+2）
+2026-12-02 565 → 2026-12-31 566（+1）
 
 
 ---

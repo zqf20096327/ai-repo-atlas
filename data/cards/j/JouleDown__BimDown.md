@@ -1,6 +1,6 @@
 # JouleDown/BimDown
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/JouleDown/BimDown) · [官网](https://bim.jouledown.com) · 组织维护 · 中文 README
+⭐ 21 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/JouleDown/BimDown) · [官网](https://bim.jouledown.com) · 组织维护 · 中文 README
 
 **给建筑师与 AI agent 的开放纯文本 BIM 文件格式及配套工具链**
 
@@ -47,12 +47,12 @@ BimDown 定义一种开放纯文本 BIM 格式：建筑模型为按楼层组织�
 ```mermaid
 xychart-beta
     title "JouleDown/BimDown 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-30"]
+    x-axis ["2026-12-18", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-12-18 21 → 2026-12-30 21（+0）
+2026-12-18 21 → 2026-12-31 21（+0）
 
 
 ---

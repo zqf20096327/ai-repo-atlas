@@ -1,6 +1,6 @@
 # joybro/obsidian-similar-notes
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 109 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/joybro/obsidian-similar-notes) · 个人维护
 
 **Obsidian 插件：在笔记底部显示语义相似笔记并提供语义搜索**
 
@@ -11,7 +11,7 @@ Obsidian 插件，打开笔记时在其底部展示语义相似笔记（编辑�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Obsidian 插件，打开笔记时在其底部展示语义相似笔记（编辑�
 ```mermaid
 xychart-beta
     title "joybro/obsidian-similar-notes 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 108 --> 110
     line [109, 109]
 ```
 
-2026-11-30 109 → 2026-12-29 109（+0）
+2026-12-01 109 → 2026-12-31 109（+0）
 
 
 ---

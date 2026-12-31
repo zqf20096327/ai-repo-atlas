@@ -1,6 +1,6 @@
 # mufans/AppSmartInspector
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 19 · Python · 推送 2026-06-04 · [GitHub](https://github.com/mufans/AppSmartInspector) · 个人维护 · 中文 README
 
 **AI 驱动的移动端性能分析 CLI：自然语言采集 trace 并归因到源码**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mufans/AppSmartInspector 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

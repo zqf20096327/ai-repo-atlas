@@ -1,6 +1,6 @@
 # PerryLink/dsh-checkpoint-rewind
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 37 · JavaScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/PerryLink/dsh-checkpoint-rewind) · [官网](https://www.npmjs.com/package/dsh-checkpoint-rewind) · 组织维护 · 中文 README
 
 **给 DeepSeek Harness 用的三态检查点回滚插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-checkpoint-rewind 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-13", "2026-12-19", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 33 --> 37
-    line [34, 35, 34, 35, 36, 36]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-13", "2026-12-19", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 33 --> 38
+    line [34, 35, 34, 35, 36, 37]
 ```
 
-2026-11-30 34 → 2026-12-29 36（+2）
+2026-12-01 34 → 2026-12-31 37（+3）
 
 
 ---

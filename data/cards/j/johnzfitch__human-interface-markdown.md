@@ -1,6 +1,6 @@
 # johnzfitch/human-interface-markdown
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 22 · 推送 2026-03-27 · [GitHub](https://github.com/johnzfitch/human-interface-markdown) · 个人维护
 
 **Apple 人机界面指南历史档案库：35 份文档的 LLM 就绪化数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "johnzfitch/human-interface-markdown 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-29"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-31"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22]
 ```
 
-2026-11-30 19 → 2026-12-29 21（+2）
+2026-12-01 19 → 2026-12-31 22（+3）
 
 
 ---

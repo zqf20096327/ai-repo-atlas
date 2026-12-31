@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "directionally-local/autopilot 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-30"]
+    title "directionally-local/autopilot 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-30", "2026-12-31"]
     y-axis "stars" 221 --> 226
-    line [222, 223, 225]
+    line [222, 223, 225, 225]
 ```
 
-2026-12-01 222 → 2026-12-30 225（+3）
+2026-12-02 222 → 2026-12-31 225（+3）
 
 
 ---

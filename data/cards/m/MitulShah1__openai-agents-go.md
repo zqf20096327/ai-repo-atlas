@@ -1,6 +1,6 @@
 # MitulShah1/openai-agents-go
 
-⭐ 46 · Go · MIT · 推送 2026-11-23 · [GitHub](https://github.com/MitulShah1/openai-agents-go) · [官网](https://mitulshah1.github.io/openai-agents-go/) · 个人维护
+⭐ 47 · Go · MIT · 推送 2026-11-23 · [GitHub](https://github.com/MitulShah1/openai-agents-go) · [官网](https://mitulshah1.github.io/openai-agents-go/) · 个人维护
 
 **非官方 Go 版 OpenAI Agents SDK：构建多 agent 工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MitulShah1/openai-agents-go 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
 ```
 
-2026-12-01 46 → 2026-12-30 46（+0）
+2026-12-02 46 → 2026-12-31 47（+1）
 
 
 ---

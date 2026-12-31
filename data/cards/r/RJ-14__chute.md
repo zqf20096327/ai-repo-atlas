@@ -1,6 +1,6 @@
 # RJ-14/chute
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/RJ-14/chute) · [官网](https://chute.omnisyncfi.nl) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/RJ-14/chute) · [官网](https://chute.omnisyncfi.nl) · 个人维护
 
 **跨平台实时 AI 电脑操作助手：语音/文字控制桌面任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RJ-14/chute 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 5, 7]
+    title "RJ-14/chute 星数(近 5 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 5, 7, 8]
 ```
 
-2026-12-24 3 → 2026-12-30 7（+4）
+2026-12-24 3 → 2026-12-31 8（+5）
 
 
 ---

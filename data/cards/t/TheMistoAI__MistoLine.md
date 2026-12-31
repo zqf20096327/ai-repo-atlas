@@ -1,6 +1,6 @@
 # TheMistoAI/MistoLine
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 554 · NOASSERTION · 推送 2026-01-06 · [GitHub](https://github.com/TheMistoAI/MistoLine) · 组织维护 · 中文 README
 
 **SDXL-ControlNet 模型：以各类线稿为条件生成图像**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TheMistoAI/MistoLine 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 551 --> 553
-    line [552, 552]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 551 --> 555
+    line [552, 554]
 ```
 
-2026-11-30 552 → 2026-12-29 552（+0）
+2026-12-01 552 → 2026-12-31 554（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # overklassniy/ssh-mcp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 35 · Go · MIT · 推送 2026-10-28 · [GitHub](https://github.com/overklassniy/ssh-mcp) · 个人维护
 
 **给 AI 助手用的受限 SSH MCP 服务器：远程执行命令与传文件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "overklassniy/ssh-mcp 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-06", "2026-12-31"]
     y-axis "stars" 33 --> 36
     line [35, 34, 35, 35]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-31 35（+0）
 
 
 ---

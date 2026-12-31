@@ -1,6 +1,6 @@
 # Neeeophytee/awesome-ai-workflows
 
-⭐ 59 · Shell · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Neeeophytee/awesome-ai-workflows) · [官网](https://flowstacks.xyz) · 组织维护
+⭐ 59 · Shell · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Neeeophytee/awesome-ai-workflows) · [官网](https://flowstacks.xyz) · 组织维护
 
 **CI 验证的 AI 工作流配方索引：供开发者查找可复现流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Neeeophytee/awesome-ai-workflows 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-13", "2026-12-17", "2026-12-20", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-13", "2026-12-17", "2026-12-20", "2026-12-31"]
     y-axis "stars" 54 --> 60
     line [55, 56, 57, 58, 59, 59]
 ```
 
-2026-12-01 55 → 2026-12-30 59（+4）
+2026-12-02 55 → 2026-12-31 59（+4）
 
 
 ---

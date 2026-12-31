@@ -41,6 +41,18 @@
 > L20: - **Local:** inference runs through Core ML. After setup it needs no internet
 > L93: Syphon or webcam in -> 640x384 frame -> SD-Turbo (Core ML) -> temporal blend -> live motion -> transition -> Syphon
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "blank-generation/AIFilterCam 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `32ef08bde4da` · [字段定义](../../DATASET.md)*

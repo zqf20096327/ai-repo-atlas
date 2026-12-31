@@ -1,6 +1,6 @@
 # newfound-labs/SkillsAllYouNeed
 
-⭐ 26 · JavaScript · CC-BY-4.0 · 推送 2026-12-11 · [GitHub](https://github.com/newfound-labs/SkillsAllYouNeed) · [官网](https://newfound-labs.github.io/SkillsAllYouNeed/) · 组织维护
+⭐ 26 · JavaScript · CC-BY-4.0 · 推送 2026-12-30 · [GitHub](https://github.com/newfound-labs/SkillsAllYouNeed) · [官网](https://newfound-labs.github.io/SkillsAllYouNeed/) · 组织维护
 
 **13 个 AI 助手生态 229 项第一方技能的检索目录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "newfound-labs/SkillsAllYouNeed 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-30"]
+    x-axis ["2026-12-13", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-12-13 26 → 2026-12-30 26（+0）
+2026-12-13 26 → 2026-12-31 26（+0）
 
 
 ---

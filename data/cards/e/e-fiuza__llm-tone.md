@@ -1,6 +1,6 @@
 # e-fiuza/llm-tone
 
-⭐ 3 · Python · 推送 2026-12-21 · [GitHub](https://github.com/e-fiuza/llm-tone) · 个人维护
+⭐ 4 · Python · 推送 2026-12-21 · [GitHub](https://github.com/e-fiuza/llm-tone) · 个人维护
 
 **检验提示词语气是否影响 Claude 准确率的 12,000 提示评测项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "e-fiuza/llm-tone 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-23", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-23 3 → 2026-12-30 3（+0）
+2026-12-23 3 → 2026-12-31 4（+1）
 
 
 ---

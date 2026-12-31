@@ -40,6 +40,18 @@
 > L9: A pet project to practice building a real-world Telegram bot end to end: a long-running asyncio app, a SQLAlchemy-ba
 > L13: Bot that answers civil-law questions on demand. Users start with four free questions, then either buy one-off paid 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vgartg/TG-Bot-with-DeepSeek-API-Integration 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-30 11 → 2026-12-31 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5a250d3112ae` · [字段定义](../../DATASET.md)*

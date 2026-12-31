@@ -1,6 +1,6 @@
 # symmeHub/positron
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Jupyter Notebook · AGPL-3.0 · 推送 2026-04-15 · [GitHub](https://github.com/symmeHub/positron) · [官网](https://symmehub.github.io/positron/intro.html) · 组织维护
 
 **面向科研教学的 Jupyter 笔记本数字方法教程集**
 
@@ -11,7 +11,7 @@ POSITRON 仓库用于收集以 Jupyter notebook 为主的教学文档，主题�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ POSITRON 仓库用于收集以 Jupyter notebook 为主的教学文档，主题�
 ```mermaid
 xychart-beta
     title "symmeHub/positron 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

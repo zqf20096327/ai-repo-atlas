@@ -1,6 +1,6 @@
 # summerliuuu/no-no-debug
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 152 · Python · MIT · 推送 2026-05-07 · [GitHub](https://github.com/summerliuuu/no-no-debug) · 个人维护 · 中文 README
 
 **AI 编程助手的跨会话错误记忆与自我进化技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "summerliuuu/no-no-debug 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 151 --> 153
     line [152, 152]
 ```
 
-2026-11-30 152 → 2026-12-29 152（+0）
+2026-12-01 152 → 2026-12-31 152（+0）
 
 
 ---

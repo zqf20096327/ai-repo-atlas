@@ -1,6 +1,6 @@
 # hexsyro/complaint-triage
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 44 · Jupyter Notebook · 推送 2026-12-21 · [GitHub](https://github.com/hexsyro/complaint-triage) · 个人维护
 
 **将消费者投诉文本分类到产品类别的模型项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hexsyro/complaint-triage 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 43 --> 46
     line [45, 44, 44]
 ```
 
-2026-11-30 45 → 2026-12-29 44（-1）
+2026-12-01 45 → 2026-12-31 44（-1）
 
 
 ---

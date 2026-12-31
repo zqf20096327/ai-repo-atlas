@@ -41,6 +41,18 @@
 > L49: The protocol layer is aclientp's typed v2
 > L123: acptui implements the whole client side of ACP v2 (schema `v2.0.0-beta.8`): every
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "phil65/acptui 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d8d711144844` · [字段定义](../../DATASET.md)*

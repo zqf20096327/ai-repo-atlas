@@ -1,6 +1,6 @@
 # taf-society/caretForecast
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 30 · R · GPL-3.0 · 推送 2026-01-31 · [GitHub](https://github.com/taf-society/caretForecast) · [官网](https://taf-society.github.io/caretForecast) · 组织维护
 
 **R 包：用 caret 机器学习模型做时间序列预测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "taf-society/caretForecast 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # adirbenyossef/lovablood
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/adirbenyossef/lovablood) · [官网](http://lovablood.dev/) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/adirbenyossef/lovablood) · [官网](http://lovablood.dev/) · 个人维护
 
 **本地运行的开源应用生成器：描述需求即产出可用 web 应用**
 
@@ -40,6 +40,18 @@ Lovablood 是一个在本地计算机上运行的应用构建工具：用户用�
 > L5: Describe an app. Get one that works, built on your own computer with the AI you already have.
 > L72: Every change goes through the compiler, the app's own tests, a test that presses every control on the first screen,
 > L89: **Your AI.** Use what you already pay for, or a model on your own machine:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "adirbenyossef/lovablood 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 15
+    line [10, 14]
+```
+
+2026-12-30 10 → 2026-12-31 14（+4）
 
 
 ---

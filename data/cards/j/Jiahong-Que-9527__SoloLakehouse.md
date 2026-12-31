@@ -1,6 +1,6 @@
 # Jiahong-Que-9527/SoloLakehouse
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 71 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Jiahong-Que-9527/SoloLakehouse) · [官网](https://github.com/Jiahong-Que-9527) · 个人维护
 
 **个人数据与 AI 平台参考实现：六个从采集到交付的项目组合**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jiahong-Que-9527/SoloLakehouse 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
-    y-axis "stars" 69 --> 71
-    line [70, 70]
+    x-axis ["2026-12-26", "2026-12-31"]
+    y-axis "stars" 69 --> 72
+    line [70, 71]
 ```
 
-2026-12-26 70 → 2026-12-29 70（+0）
+2026-12-26 70 → 2026-12-31 71（+1）
 
 
 ---

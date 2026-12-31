@@ -1,6 +1,6 @@
 # lucidrains/env-ssl-wrapper
 
-⭐ 13 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lucidrains/env-ssl-wrapper) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lucidrains/env-ssl-wrapper) · 个人维护
 
 **将各类仿真器环境包装为统一 torch 接口的强化学习封装库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/env-ssl-wrapper 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-01 13 → 2026-12-30 13（+0）
+2026-12-02 13 → 2026-12-31 13（+0）
 
 
 ---

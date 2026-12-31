@@ -1,6 +1,6 @@
 # leeex1/Quillan-Ronin
 
-⭐ 31 · HTML · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/leeex1/Quillan-Ronin) · 个人维护
+⭐ 31 · HTML · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/leeex1/Quillan-Ronin) · 个人维护
 
 **34 专家议会架构的小型文本生成模型与认知编排层**
 
@@ -46,12 +46,12 @@ CrashOverrideX 开发的认知架构项目，包含两条轨道：作为提示�
 ```mermaid
 xychart-beta
     title "leeex1/Quillan-Ronin 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-12-01 30 → 2026-12-30 31（+1）
+2026-12-02 30 → 2026-12-31 31（+1）
 
 
 ---

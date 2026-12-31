@@ -1,6 +1,6 @@
 # pulkitsharma07/solipsist
 
-⭐ 6 · TypeScript · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/pulkitsharma07/solipsist) · [官网](https://solipsist.sh) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在本地 Markdown 文档中与 AI agent 协作写作的编辑器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

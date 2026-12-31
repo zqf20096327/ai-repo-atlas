@@ -1,6 +1,6 @@
 # jondot/mcptap
 
-⭐ 15 · Rust · 推送 2026-01-03 · [GitHub](https://github.com/jondot/mcptap) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发者的 MCP 通信诊断代理：实时拦截与监控 MCP 流量**
 

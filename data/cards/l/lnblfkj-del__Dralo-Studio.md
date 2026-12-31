@@ -1,6 +1,6 @@
 # lnblfkj-del/Dralo-Studio
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 14 · Python · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/lnblfkj-del/Dralo-Studio) · [官网](https://www.wal365.com) · 个人维护 · 中文 README
 
 **面向短剧创作者的开源 AI 短剧创作工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lnblfkj-del/Dralo-Studio 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-31"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 14]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-31 14（+3）
 
 
 ---

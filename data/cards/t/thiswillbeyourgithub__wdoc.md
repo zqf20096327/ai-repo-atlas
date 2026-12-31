@@ -1,6 +1,6 @@
 # thiswillbeyourgithub/wdoc
 
-⭐ 551 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/thiswillbeyourgithub/wdoc) · [官网](https://wdoc.readthedocs.io/en/stable/) · 个人维护
+⭐ 552 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/thiswillbeyourgithub/wdoc) · [官网](https://wdoc.readthedocs.io/en/stable/) · 个人维护
 
 **对海量异构文档做检索问答与摘要的 RAG 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thiswillbeyourgithub/wdoc 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
-    y-axis "stars" 549 --> 552
-    line [550, 551, 551]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
+    y-axis "stars" 549 --> 553
+    line [550, 551, 552]
 ```
 
-2026-12-01 550 → 2026-12-30 551（+1）
+2026-12-02 550 → 2026-12-31 552（+2）
 
 
 ---

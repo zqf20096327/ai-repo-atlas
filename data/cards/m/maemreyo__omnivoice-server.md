@@ -1,6 +1,6 @@
 # maemreyo/omnivoice-server
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 93 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/maemreyo/omnivoice-server) · 个人维护
 
 **OmniVoice TTS 模型的 OpenAI 兼容 HTTP 服务封装**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "maemreyo/omnivoice-server 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 92 --> 94
     line [93, 93]
 ```
 
-2026-11-30 93 → 2026-12-29 93（+0）
+2026-12-01 93 → 2026-12-31 93（+0）
 
 
 ---

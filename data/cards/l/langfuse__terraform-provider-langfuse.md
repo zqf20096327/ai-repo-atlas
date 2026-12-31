@@ -1,6 +1,6 @@
 # langfuse/terraform-provider-langfuse
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/langfuse/terraform-provider-langfuse) · [官网](https://langfuse.com/) · 组织维护
 
 **用 Terraform 以 IaC 方式管理 Langfuse 组织、项目与密钥**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langfuse/terraform-provider-langfuse 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

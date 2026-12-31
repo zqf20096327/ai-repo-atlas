@@ -41,6 +41,18 @@
 > L9: **This list is curated, not exhaustive, and open to anyone.** Bigger MCP lists exist. The point of this one is that 
 > L19: Those rules are enforced by CI, not by good intentions: a pull request that breaks the format, adds a dead link, or
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AT1URI/Mcp-Server-Atlas 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `286b2ceda069` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # crystal-data/num.cr
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 163 · Crystal · MIT · 推送 2026-09-03 · [GitHub](https://github.com/crystal-data/num.cr) · 组织维护
 
 **Crystal 语言的科学计算库：Tensor、线性代数与自动微分**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "crystal-data/num.cr 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-31"]
     y-axis "stars" 162 --> 164
     line [163, 163]
 ```
 
-2026-12-18 163 → 2026-12-29 163（+0）
+2026-12-18 163 → 2026-12-31 163（+0）
 
 
 ---

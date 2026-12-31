@@ -41,6 +41,18 @@
 > L113: - A **local LLM** behind an OpenAI-compatible endpoint with tool calling. Built with a 27B model on a home GPU
 > L116: - For the full pipeline, a **Jellyfin** library (the scripts borrow its ffmpeg and read `movie.nfo`). The player
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yourzero/popup-video 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6e37c6d015d3` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # mugsun/mugsun-boot
 
-⭐ 3 · Java · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mugsun/mugsun-boot) · [官网](https://docs.mugsun.com/boot/) · 组织维护 · 中文 README
+⭐ 30 · Java · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mugsun/mugsun-boot) · [官网](https://docs.mugsun.com/boot/) · 组织维护 · 中文 README
 
 **给企业开发者的 Spring Boot 4 模块化后端底座：权限、多租户、GIS、AI 一体**
 
@@ -41,6 +41,18 @@
 > L9:  基于 JDK 21、Spring Boot 4.1 与 Jackson 3 的模块化企业级后端：六库方言单基线 Flyway、SM2/SM3/SM4 国密安全底座，以及可插拔 AI / GIS / 埋点模块。
 > L149: |AI 平台（可选）|多模型接入、应用编排、pgvector 知识库与 OpenAI 兼容对话接口；业务代码可直接注入 `ChatClient.Builder`（见 Spring-AI 接入）。|
 > L51: - **单可执行 JAR 模块化单体**：全仓 **5 个 Maven 模块**（`1,001` 个主源类、`119` 个 REST 控制器、`1,964` 个测试方法）；**GIS、埋点分析、AI** 既支持打包期按 Maven
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mugsun/mugsun-boot 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 1 --> 32
+    line [3, 30]
+```
+
+2026-12-30 3 → 2026-12-31 30（+27）
 
 
 ---

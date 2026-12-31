@@ -1,6 +1,6 @@
 # huggingface/ioi
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 42 · Python · 推送 2026-10-22 · [GitHub](https://github.com/huggingface/ioi) · 组织维护
 
 **国际信息学奥赛（IOI）评测数据集与模型解题评估工具集**
 
@@ -45,12 +45,12 @@ Hugging Face 维护的 IOI 评测项目：提供 IOI'2020-2024 题面数据集�
 ```mermaid
 xychart-beta
     title "huggingface/ioi 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 42（+0）
 
 
 ---

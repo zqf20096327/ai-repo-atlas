@@ -1,6 +1,6 @@
 # qq456cvb/CanonicalVoting
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 49 · Python · 推送 2026-10-05 · [GitHub](https://github.com/qq456cvb/CanonicalVoting) · [官网](https://qq456cvb.github.io/projects/canonical-voting) · 组织维护
 
 **CVPR2022 论文官方实现：3D 点云带朝向包围框检测**
 
@@ -45,12 +45,12 @@ Canonical Voting（CVPR 2022）的官方 PyTorch 实现。方法将 Hough 投票
 ```mermaid
 xychart-beta
     title "qq456cvb/CanonicalVoting 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-30 49 → 2026-12-29 49（+0）
+2026-12-01 49 → 2026-12-31 49（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # kesimeg/awesome-turkish-language-models
 
-⭐ 106 · 推送 2026-11-15 · [GitHub](https://github.com/kesimeg/awesome-turkish-language-models) · 个人维护
+⭐ 107 · 推送 2026-11-15 · [GitHub](https://github.com/kesimeg/awesome-turkish-language-models) · 个人维护
 
 **面向土耳其语 AI 使用者的模型、数据集与论文精选清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "kesimeg/awesome-turkish-language-models 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-19", "2026-12-24", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 102 --> 107
-    line [103, 104, 105, 106, 106]
+    x-axis ["2026-12-02", "2026-12-19", "2026-12-24", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 102 --> 108
+    line [103, 104, 105, 106, 107]
 ```
 
-2026-12-01 103 → 2026-12-30 106（+3）
+2026-12-02 103 → 2026-12-31 107（+4）
 
 
 ---

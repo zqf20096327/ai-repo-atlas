@@ -1,6 +1,6 @@
 # ArgentAIOS/argentos-core
 
-⭐ 134 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ArgentAIOS/argentos-core) · [官网](https://argentos.ai) · 组织维护
+⭐ 133 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/ArgentAIOS/argentos-core) · [官网](https://argentos.ai) · 组织维护
 
 **自托管的个人 AI 操作系统：记忆、多渠道与自主代理**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ArgentAIOS/argentos-core 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-20", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 128 --> 135
-    line [129, 130, 131, 132, 134, 134]
+    title "ArgentAIOS/argentos-core 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-20", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 129 --> 135
+    line [130, 131, 132, 134, 133]
 ```
 
-2026-12-01 129 → 2026-12-30 134（+5）
+2026-12-02 130 → 2026-12-31 133（+3）
 
 
 ---

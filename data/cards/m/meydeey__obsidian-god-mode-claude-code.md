@@ -1,6 +1,6 @@
 # meydeey/obsidian-god-mode-claude-code
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 41 · MIT · 推送 2026-04-20 · [GitHub](https://github.com/meydeey/obsidian-god-mode-claude-code) · 个人维护
 
 **让 Claude Code 自动生成 Obsidian 知识库的提示词集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "meydeey/obsidian-god-mode-claude-code 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # YS0meone/Corvus
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 101 · Python · MIT · 推送 2026-02-28 · [GitHub](https://github.com/YS0meone/Corvus) · [官网](https://corvus-agent.vercel.app) · 个人维护
 
 **多智能体学术论文检索与问答系统：找论文、引文滚雪球、基于所选论文回答问题**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YS0meone/Corvus 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 100 --> 102
     line [101, 101]
 ```
 
-2026-11-30 101 → 2026-12-29 101（+0）
+2026-12-01 101 → 2026-12-31 101（+0）
 
 
 ---

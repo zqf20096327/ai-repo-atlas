@@ -1,6 +1,6 @@
 # suzumushi0/SoundObject_binary
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 64 · 推送 2026-08-13 · [GitHub](https://github.com/suzumushi0/SoundObject_binary) · [官网](https://suzumushi0.hatenablog.com/entry/SOv1/SO_EN) · 个人维护
 
 **VST 3 插件：单声道源生成 3D 定位双耳声**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "suzumushi0/SoundObject_binary 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-11-30 64 → 2026-12-29 64（+0）
+2026-12-01 64 → 2026-12-31 64（+0）
 
 
 ---

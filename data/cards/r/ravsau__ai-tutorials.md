@@ -1,6 +1,6 @@
 # ravsau/ai-tutorials
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 43 · HTML · 推送 2026-11-21 · [GitHub](https://github.com/ravsau/ai-tutorials) · [官网](https://www.youtube.com/@CloudYeti) · 组织维护
 
 **为 CloudYeti AI 教程读者提供配套代码与配置的教程集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ravsau/ai-tutorials 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-30 43 → 2026-12-29 43（+0）
+2026-12-01 43 → 2026-12-31 43（+0）
 
 
 ---

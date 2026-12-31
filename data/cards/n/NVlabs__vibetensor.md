@@ -1,6 +1,6 @@
 # NVlabs/vibetensor
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 641 · Python · Apache-2.0 · 推送 2026-02-02 · [GitHub](https://github.com/NVlabs/vibetensor) · [官网](https://arxiv.org/abs/2601.16238) · 组织维护
 
 **由 AI agent 全程生成的深度学习系统软件研究原型**
 
@@ -11,7 +11,7 @@ NVIDIA 实验室发布的研究产物：一个由 LLM 编程 agent 在高层人�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ NVIDIA 实验室发布的研究产物：一个由 LLM 编程 agent 在高层人�
 ```mermaid
 xychart-beta
     title "NVlabs/vibetensor 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 640 --> 642
     line [641, 641]
 ```
 
-2026-11-30 641 → 2026-12-29 641（+0）
+2026-12-01 641 → 2026-12-31 641（+0）
 
 
 ---

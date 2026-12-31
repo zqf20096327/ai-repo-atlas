@@ -1,6 +1,6 @@
 # Under-Research-Labs/SNAGLINE
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Under-Research-Labs/SNAGLINE) · [官网](https://cyrax321.github.io/SNAGLINE/) · 组织维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Under-Research-Labs/SNAGLINE) · [官网](https://cyrax321.github.io/SNAGLINE/) · 组织维护
 
 **给 AI Agent 执行流做实时故障检测的监控库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Under-Research-Labs/SNAGLINE 星数(近 9 点)"
-    x-axis ["2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-20", "2026-12-28", "2026-12-30"]
+    title "Under-Research-Labs/SNAGLINE 星数(近 10 点)"
+    x-axis ["2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-20", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 13 --> 21
-    line [14, 15, 16, 15, 16, 17, 18, 19, 20]
+    line [14, 15, 16, 15, 16, 17, 18, 19, 20, 20]
 ```
 
-2026-12-06 14 → 2026-12-30 20（+6）
+2026-12-06 14 → 2026-12-31 20（+6）
 
 
 ---

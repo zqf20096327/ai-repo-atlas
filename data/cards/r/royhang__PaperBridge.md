@@ -1,6 +1,6 @@
 # royhang/PaperBridge
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/royhang/PaperBridge) · [官网](https://royhang.github.io/PaperBridge/) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/royhang/PaperBridge) · [官网](https://royhang.github.io/PaperBridge/) · 个人维护 · 中文 README
 
 **面向研究生与科研人员的开源保版式双语论文阅读与文献库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "royhang/PaperBridge 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-27", "2026-12-30"]
+    title "royhang/PaperBridge 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-27", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 13
-    line [3, 4, 5, 6, 8, 9, 10, 11, 12]
+    line [3, 4, 5, 6, 8, 9, 10, 11, 12, 12]
 ```
 
-2026-12-01 3 → 2026-12-30 12（+9）
+2026-12-02 3 → 2026-12-31 12（+9）
 
 
 ---

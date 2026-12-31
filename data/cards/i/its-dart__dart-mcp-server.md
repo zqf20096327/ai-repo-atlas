@@ -44,13 +44,13 @@ Dart（AI 驱动的项目管理产品）的官方 Model Context Protocol 服务�
 
 ```mermaid
 xychart-beta
-    title "its-dart/dart-mcp-server 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-30"]
+    title "its-dart/dart-mcp-server 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
     y-axis "stars" 127 --> 130
-    line [129, 128, 129, 129]
+    line [128, 129, 129]
 ```
 
-2026-12-01 129 → 2026-12-30 129（+0）
+2026-12-02 128 → 2026-12-31 129（+1）
 
 
 ---

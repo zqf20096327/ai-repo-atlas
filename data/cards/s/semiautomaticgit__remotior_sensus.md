@@ -1,6 +1,6 @@
 # semiautomaticgit/remotior_sensus
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 40 · Python · NOASSERTION · 推送 2026-10-07 · [GitHub](https://github.com/semiautomaticgit/remotior_sensus) · [官网](https://fromgistors.blogspot.com/p/remotior-sensus.html) · 个人维护
 
 **遥感影像与 GIS 数据处理的 Python 包，支持机器学习分类**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "semiautomaticgit/remotior_sensus 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

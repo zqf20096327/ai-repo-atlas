@@ -1,6 +1,6 @@
 # lucifer-ux/Contextcore
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 22 · Python · AGPL-3.0 · 推送 2026-07-22 · [GitHub](https://github.com/lucifer-ux/Contextcore) · [官网](https://4bits.co/documentation) · 个人维护
 
 **本地文件混合检索 MCP 服务器，为 AI 工具按需注入检索片段**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucifer-ux/Contextcore 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

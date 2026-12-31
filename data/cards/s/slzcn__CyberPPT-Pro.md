@@ -1,6 +1,6 @@
 # slzcn/CyberPPT-Pro
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 21 · MIT · 推送 2026-07-07 · [GitHub](https://github.com/slzcn/CyberPPT-Pro) · [官网](https://slzcn.github.io/CyberPPT-Pro/examples/sample-preview.html) · 个人维护 · 中文 README
 
 **面向 Claude/Codex 的咨询风格 PPT 生成 Skill**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "slzcn/CyberPPT-Pro 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

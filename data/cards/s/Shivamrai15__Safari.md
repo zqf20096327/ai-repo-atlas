@@ -1,6 +1,6 @@
 # Shivamrai15/Safari
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · TypeScript · 推送 2026-09-25 · [GitHub](https://github.com/Shivamrai15/Safari) · [官网](https://safari-music.vercel.app) · 个人维护
 
 **开源音乐流媒体应用：播放歌单与好友共听**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Shivamrai15/Safari 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-31 25（+0）
 
 
 ---

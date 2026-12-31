@@ -1,6 +1,6 @@
 # VeriSilicon/acuity-models
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 165 · JavaScript · 推送 2026-12-11 · [GitHub](https://github.com/VeriSilicon/acuity-models) · [官网](https://verisilicon.github.io/acuity-models/) · 组织维护
 
 **面向 Vivante NPU 部署的 Acuity 神经网络模型库**
 
@@ -46,12 +46,12 @@ Acuity model zoo 收录由 Acuity 工具链创建或从 Caffe/TensorFlow/PyTorch
 ```mermaid
 xychart-beta
     title "VeriSilicon/acuity-models 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
-    y-axis "stars" 162 --> 165
-    line [163, 164, 164]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
+    y-axis "stars" 162 --> 166
+    line [163, 164, 165]
 ```
 
-2026-11-30 163 → 2026-12-29 164（+1）
+2026-12-01 163 → 2026-12-31 165（+2）
 
 
 ---

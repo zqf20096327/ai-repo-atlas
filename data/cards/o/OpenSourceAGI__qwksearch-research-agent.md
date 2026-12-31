@@ -1,6 +1,6 @@
 # OpenSourceAGI/qwksearch-research-agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 83 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/OpenSourceAGI/qwksearch-research-agent) · [官网](https://qwksearch.com) · 个人维护
 
 **研究型搜索代理套件：检索、摘要、引用与写作辅助**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OpenSourceAGI/qwksearch-research-agent 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 78 --> 82
-    line [79, 80, 81, 81]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 78 --> 84
+    line [79, 80, 81, 83]
 ```
 
-2026-11-30 79 → 2026-12-29 81（+2）
+2026-12-01 79 → 2026-12-31 83（+4）
 
 
 ---

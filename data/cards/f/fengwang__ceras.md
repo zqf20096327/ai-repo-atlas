@@ -1,6 +1,6 @@
 # fengwang/ceras
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 128 · C++ · 推送 2026-10-03 · [GitHub](https://github.com/fengwang/ceras) · 个人维护
 
 **C++20 header-only 深度学习引擎：以类 Keras 语法构建训练神经网络**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fengwang/ceras 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 127 --> 129
     line [128, 128]
 ```
 
-2026-11-30 128 → 2026-12-29 128（+0）
+2026-12-01 128 → 2026-12-31 128（+0）
 
 
 ---

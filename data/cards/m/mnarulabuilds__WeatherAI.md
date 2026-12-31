@@ -1,6 +1,6 @@
 # mnarulabuilds/WeatherAI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 30 · Python · 推送 2026-12-20 · [GitHub](https://github.com/mnarulabuilds/WeatherAI) · 个人维护
 
 **神经网络天气分类与特征预测的桌面应用**
 
@@ -45,12 +45,12 @@ Python 应用，用神经网络对天气做四分类（雷暴/雨/雾/晴），�
 ```mermaid
 xychart-beta
     title "mnarulabuilds/WeatherAI 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

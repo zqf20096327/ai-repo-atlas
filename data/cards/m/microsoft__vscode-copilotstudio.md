@@ -1,6 +1,6 @@
 # microsoft/vscode-copilotstudio
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 121 · C# · MIT · 推送 2026-12-25 · [GitHub](https://github.com/microsoft/vscode-copilotstudio) · 组织维护
 
 **VS Code 扩展：在本地编辑与同步 Copilot Studio 智能体**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/vscode-copilotstudio 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-19", "2026-12-31"]
     y-axis "stars" 118 --> 122
     line [119, 120, 121, 121]
 ```
 
-2026-11-30 119 → 2026-12-29 121（+2）
+2026-12-01 119 → 2026-12-31 121（+2）
 
 
 ---

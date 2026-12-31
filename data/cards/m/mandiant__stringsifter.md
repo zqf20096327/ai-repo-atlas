@@ -1,6 +1,6 @@
 # mandiant/stringsifter
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 767 · Python · Apache-2.0 · 推送 2026-07-24 · [GitHub](https://github.com/mandiant/stringsifter) · 组织维护
 
 **按恶意软件分析相关性对字符串排序的机器学习工具**
 
@@ -11,7 +11,7 @@ Mandiant（FireEye）开源的排序工具：内置 flarestrings 从二进制中
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Mandiant（FireEye）开源的排序工具：内置 flarestrings 从二进制中
 ```mermaid
 xychart-beta
     title "mandiant/stringsifter 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 766 --> 768
     line [767, 767]
 ```
 
-2026-11-30 767 → 2026-12-29 767（+0）
+2026-12-01 767 → 2026-12-31 767（+0）
 
 
 ---

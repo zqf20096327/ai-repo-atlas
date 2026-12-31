@@ -1,6 +1,6 @@
 # KeyID-AI/agent-kit
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 649 · JavaScript · 推送 2026-03-13 · [GitHub](https://github.com/KeyID-AI/agent-kit) · [官网](https://keyid.ai) · 组织维护
 
 **给 Claude/Cursor 等 MCP 客户端接入真实邮箱的 27 个工具服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KeyID-AI/agent-kit 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-17", "2026-12-31"]
     y-axis "stars" 648 --> 653
     line [652, 651, 649, 649]
 ```
 
-2026-11-30 652 → 2026-12-29 649（-3）
+2026-12-01 652 → 2026-12-31 649（-3）
 
 
 ---

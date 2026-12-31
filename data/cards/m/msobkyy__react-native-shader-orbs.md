@@ -45,12 +45,12 @@ React Native 与 Expo 的 GPU shader 球组件库，提供 33 个 WebGPU shader�
 ```mermaid
 xychart-beta
     title "msobkyy/react-native-shader-orbs 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-23", "2026-12-30"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-23", "2026-12-31"]
     y-axis "stars" 5 --> 11
     line [6, 7, 10, 10]
 ```
 
-2026-11-26 6 → 2026-12-30 10（+4）
+2026-11-27 6 → 2026-12-31 10（+4）
 
 
 ---

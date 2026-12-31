@@ -1,6 +1,6 @@
 # huggingface/nfsserve
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 779 · Rust · BSD-3-Clause · 推送 2026-10-20 · [GitHub](https://github.com/huggingface/nfsserve) · 组织维护
 
 **给开发者：Rust 用户态 NFSv3 服务器库，实现跨平台挂载**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/nfsserve 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-18", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-18", "2026-12-20", "2026-12-31"]
     y-axis "stars" 775 --> 780
     line [776, 777, 778, 779, 779]
 ```
 
-2026-11-30 776 → 2026-12-29 779（+3）
+2026-12-01 776 → 2026-12-31 779（+3）
 
 
 ---

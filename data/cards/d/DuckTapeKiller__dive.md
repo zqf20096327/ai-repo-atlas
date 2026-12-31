@@ -1,6 +1,6 @@
 # DuckTapeKiller/dive
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 34 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/DuckTapeKiller/dive) · 个人维护
 
 **本地优先的多后端 LLM 桌面聊天与 Agent 客户端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DuckTapeKiller/dive 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-11-30 33 → 2026-12-29 34（+1）
+2026-12-01 33 → 2026-12-31 34（+1）
 
 
 ---

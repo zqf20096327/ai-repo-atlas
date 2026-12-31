@@ -1,6 +1,6 @@
 # xiaokaige1130-maker/grok-desktop
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 23 · JavaScript · 推送 2026-07-24 · [GitHub](https://github.com/xiaokaige1130-maker/grok-desktop) · [官网](https://github.com/xiaokaige1130-maker/grok-desktop/releases/latest) · 个人维护 · 中文 README
 
 **官方 Grok CLI 的跨平台桌面工作区客户端**
 
@@ -46,12 +46,12 @@ Electron 桌面应用，将已安装并登录的官方 Grok CLI 的 agent 能力
 ```mermaid
 xychart-beta
     title "xiaokaige1130-maker/grok-desktop 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

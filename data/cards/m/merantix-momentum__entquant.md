@@ -1,6 +1,6 @@
 # merantix-momentum/entquant
 
-⭐ 30 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/merantix-momentum/entquant) · [官网](https://arxiv.org/abs/2601.22787) · 组织维护
+⭐ 30 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/merantix-momentum/entquant) · [官网](https://arxiv.org/abs/2601.22787) · 组织维护
 
 **给开发者的 LLM 无数据量化压缩库：8 位精度存 2 位体积**
 
@@ -46,12 +46,12 @@ EntQuant 是面向 LLM 的后训练压缩库：权重保持 Float8/Int8 高精�
 ```mermaid
 xychart-beta
     title "merantix-momentum/entquant 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-12-01 29 → 2026-12-30 30（+1）
+2026-12-02 29 → 2026-12-31 30（+1）
 
 
 ---

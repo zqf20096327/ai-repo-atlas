@@ -1,6 +1,6 @@
 # Juanpacol/Ether
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 46 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/Juanpacol/Ether) · [官网](https://ether-self-five.vercel.app) · 个人维护
 
 **给放射科医生的脑瘤 MRI AI 辅助第二意见原型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Juanpacol/Ether 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-14", "2026-12-31"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-12-14 46 → 2026-12-29 46（+0）
+2026-12-14 46 → 2026-12-31 46（+0）
 
 
 ---

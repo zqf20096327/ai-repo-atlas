@@ -1,6 +1,6 @@
 # jianqingzheng/def_diff_rec
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-02-20 · [GitHub](https://github.com/jianqingzheng/def_diff_rec) · [官网](https://jianqingzheng.github.io/def_diff_rec/) · 个人维护
 
 **医学图像的形变扩散生成模型：单图生成多样解剖形变**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jianqingzheng/def_diff_rec 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-30 32 → 2026-12-29 32（+0）
+2026-12-01 32 → 2026-12-31 32（+0）
 
 
 ---

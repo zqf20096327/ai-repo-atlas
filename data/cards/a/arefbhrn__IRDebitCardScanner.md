@@ -1,6 +1,6 @@
 # arefbhrn/IRDebitCardScanner
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Kotlin · 推送 2026-02-23 · [GitHub](https://github.com/arefbhrn/IRDebitCardScanner) · 个人维护
 
 **Android 库：实时扫描伊朗借记卡卡号并校验**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "arefbhrn/IRDebitCardScanner 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

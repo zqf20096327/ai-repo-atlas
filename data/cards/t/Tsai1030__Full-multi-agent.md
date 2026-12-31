@@ -1,6 +1,6 @@
 # Tsai1030/Full-multi-agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 25 · Python · 推送 2026-06-10 · [GitHub](https://github.com/Tsai1030/Full-multi-agent) · 个人维护 · 中文 README
 
 **紫微斗數 AI 算命 SaaS：真實排盤+LangGraph 多代理解盤**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Tsai1030/Full-multi-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-31 25（+0）
 
 
 ---

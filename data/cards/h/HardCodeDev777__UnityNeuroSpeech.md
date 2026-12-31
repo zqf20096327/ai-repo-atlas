@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HardCodeDev777/UnityNeuroSpeech 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 51 --> 54
-    line [52, 53, 53]
+    title "HardCodeDev777/UnityNeuroSpeech 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 52 --> 54
+    line [53, 53]
 ```
 
-2026-12-01 52 → 2026-12-30 53（+1）
+2026-12-02 53 → 2026-12-31 53（+0）
 
 
 ---

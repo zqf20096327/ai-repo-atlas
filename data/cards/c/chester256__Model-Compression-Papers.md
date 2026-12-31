@@ -1,6 +1,6 @@
 # chester256/Model-Compression-Papers
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 403 · 推送 2026-11-02 · [GitHub](https://github.com/chester256/Model-Compression-Papers) · 个人维护
 
 **神经网络压缩与加速方向的论文清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chester256/Model-Compression-Papers 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 401 --> 404
     line [402, 403, 403]
 ```
 
-2026-11-30 402 → 2026-12-29 403（+1）
+2026-12-01 402 → 2026-12-31 403（+1）
 
 
 ---

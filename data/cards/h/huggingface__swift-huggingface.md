@@ -1,6 +1,6 @@
 # huggingface/swift-huggingface
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 181 · Swift · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/huggingface/swift-huggingface) · [官网](https://huggingface.co/docs/hub/index) · 组织维护
 
 **Hugging Face Hub 与 Inference Providers 的 Swift 客户端库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/swift-huggingface 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 179 --> 182
-    line [181, 180, 180]
+    line [181, 180, 181]
 ```
 
-2026-11-30 181 → 2026-12-29 180（-1）
+2026-12-01 181 → 2026-12-31 181（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # sxueck/open-translate
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 26 · JavaScript · 推送 2026-04-10 · [GitHub](https://github.com/sxueck/open-translate) · 个人维护 · 中文 README
 
 **调用 OpenAI 兼容 API 做网页翻译的 Chrome 扩展**
 
@@ -44,12 +44,12 @@ Chrome 浏览器扩展：通过用户配置的 OpenAI 兼容 API 端点（GPT、
 ```mermaid
 xychart-beta
     title "sxueck/open-translate 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

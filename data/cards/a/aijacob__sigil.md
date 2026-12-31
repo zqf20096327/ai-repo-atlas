@@ -41,6 +41,18 @@ sigil 是一个 CLI 工具（Claude Code 插件），把一个目标拆解为由
 > L80: Requirements: Node.js 20+, git, and the Claude Code CLI
 > L167: **Integrations**: Claude Code plugin and MCP server · GitHub issues, failing CI runs, PR review comments and PRs (
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aijacob/sigil 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `1f8a513f37ed` · [字段定义](../../DATASET.md)*

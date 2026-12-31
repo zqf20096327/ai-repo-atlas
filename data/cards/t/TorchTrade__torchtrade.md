@@ -1,6 +1,6 @@
 # TorchTrade/torchtrade
 
-⭐ 432 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/TorchTrade/torchtrade) · [官网](https://torchtrade.github.io/torchtrade.io/) · 组织维护
+⭐ 433 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/TorchTrade/torchtrade) · [官网](https://torchtrade.github.io/torchtrade.io/) · 组织维护
 
 **量化交易者/研究者用 RL 训练算法交易策略的模块化框架**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "TorchTrade/torchtrade 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-13", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 428 --> 433
-    line [430, 429, 430, 431, 432, 431, 432, 432]
+    title "TorchTrade/torchtrade 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 428 --> 434
+    line [429, 430, 431, 432, 431, 432, 433]
 ```
 
-2026-12-01 430 → 2026-12-30 432（+2）
+2026-12-02 429 → 2026-12-31 433（+4）
 
 
 ---

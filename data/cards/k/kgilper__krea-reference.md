@@ -1,6 +1,6 @@
 # kgilper/krea-reference
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/kgilper/krea-reference) · 个人维护
 
 **ComfyUI 节点：用参考图引导 Krea 2 图像生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kgilper/krea-reference 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 22 --> 26
     line [23, 25, 25]
 ```
 
-2026-11-30 23 → 2026-12-29 25（+2）
+2026-12-01 23 → 2026-12-31 25（+2）
 
 
 ---

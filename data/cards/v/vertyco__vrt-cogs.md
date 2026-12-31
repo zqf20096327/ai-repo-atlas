@@ -1,6 +1,6 @@
 # vertyco/vrt-cogs
 
-⭐ 86 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vertyco/vrt-cogs) · 个人维护
+⭐ 86 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/vertyco/vrt-cogs) · 个人维护
 
 **Red-DiscordBot 的实用与娱乐功能插件集（cogs）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vertyco/vrt-cogs 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 85 --> 87
     line [86, 86]
 ```
 
-2026-12-01 86 → 2026-12-30 86（+0）
+2026-12-02 86 → 2026-12-31 86（+0）
 
 
 ---

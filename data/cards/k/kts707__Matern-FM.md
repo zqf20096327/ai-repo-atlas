@@ -1,6 +1,6 @@
 # kts707/Matern-FM
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 34 · Python · MIT · 推送 2026-07-09 · [GitHub](https://github.com/kts707/Matern-FM) · [官网](https://matern-fm.github.io/) · 组织维护
 
 **SIGGRAPH 2026 论文官方代码：三角网格上的 Matérn 噪声流匹配生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kts707/Matern-FM 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-31 34（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Qengineering/Qengineering
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 44 · 推送 2026-07-23 · [GitHub](https://github.com/Qengineering/Qengineering) · [官网](https://qengineering.eu/) · 个人维护
 
 **树莓派等边缘设备上的独立 AI 视觉应用合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Qengineering/Qengineering 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 42 --> 45
     line [43, 44, 44]
 ```
 
-2026-11-30 43 → 2026-12-29 44（+1）
+2026-12-01 43 → 2026-12-31 44（+1）
 
 
 ---

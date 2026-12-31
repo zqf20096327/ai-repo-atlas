@@ -1,6 +1,6 @@
 # mouadb0101/License_Plates_of_Algeria_Dataset
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · 推送 2026-11-29 · [GitHub](https://github.com/mouadb0101/License_Plates_of_Algeria_Dataset) · 个人维护
 
 **阿尔及利亚车牌检测与识别数据集（含引用）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mouadb0101/License_Plates_of_Algeria_Dataset 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-04", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-04 20 → 2026-12-29 20（+0）
+2026-12-04 20 → 2026-12-31 20（+0）
 
 
 ---

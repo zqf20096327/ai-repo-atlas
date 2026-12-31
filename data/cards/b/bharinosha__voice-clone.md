@@ -40,6 +40,18 @@
 > L18: Local open-source voice cloning studio — 声音克隆 工具。Clone a voice from a short sample；Runs fully local；Multi-language 
 > L30: python -m voice_clone clone sample.wav
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bharinosha/voice-clone 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 330 --> 332
+    line [331, 331]
+```
+
+2026-12-30 331 → 2026-12-31 331（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1083b6e1f7c9` · [字段定义](../../DATASET.md)*

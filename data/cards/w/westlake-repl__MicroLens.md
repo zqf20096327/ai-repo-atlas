@@ -1,6 +1,6 @@
 # westlake-repl/MicroLens
 
-⭐ 318 · Python · 推送 2026-03-19 · [GitHub](https://github.com/westlake-repl/MicroLens) · 组织维护 · 中文 README
+⭐ 319 · Python · 推送 2026-03-19 · [GitHub](https://github.com/westlake-repl/MicroLens) · 组织维护 · 中文 README
 
 **大规模短视频多模态推荐数据集，含原始文本/图像/音频/视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "westlake-repl/MicroLens 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-30"]
-    y-axis "stars" 316 --> 319
-    line [317, 318, 318]
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-31"]
+    y-axis "stars" 316 --> 320
+    line [317, 318, 319]
 ```
 
-2026-12-01 317 → 2026-12-30 318（+1）
+2026-12-02 317 → 2026-12-31 319（+2）
 
 
 ---

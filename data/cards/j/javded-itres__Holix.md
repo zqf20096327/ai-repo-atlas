@@ -1,6 +1,6 @@
 # javded-itres/Holix
 
-⭐ 20 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/javded-itres/Holix) · [官网](https://holix-agent.ru) · 组织维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/javded-itres/Holix) · [官网](https://holix-agent.ru) · 组织维护 · 中文 README
 
 **自学习 AI 代理运行时：持久记忆、技能复用、MCP、CLI/TUI 与消息渠道**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "javded-itres/Holix 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-01 20 → 2026-12-30 20（+0）
+2026-12-02 20 → 2026-12-31 20（+0）
 
 
 ---

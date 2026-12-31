@@ -1,6 +1,6 @@
 # Alqudimi/ml101-assignments
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Alqudimi/ml101-assignments) · 个人维护
 
 **机器学习课程作业集：以 pandas 为核心的练习与数据流程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Alqudimi/ml101-assignments 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-04", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-04 19 → 2026-12-29 19（+0）
+2026-12-04 19 → 2026-12-31 19（+0）
 
 
 ---

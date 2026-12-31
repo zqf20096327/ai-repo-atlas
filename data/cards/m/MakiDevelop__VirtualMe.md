@@ -1,6 +1,6 @@
 # MakiDevelop/VirtualMe
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 29 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/MakiDevelop/VirtualMe) · 个人维护 · 中文 README
 
 **把一個人萃取成 AI 代理人：8 週治療師式訪談取代填表**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MakiDevelop/VirtualMe 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-30 28 → 2026-12-29 29（+1）
+2026-12-01 28 → 2026-12-31 29（+1）
 
 
 ---

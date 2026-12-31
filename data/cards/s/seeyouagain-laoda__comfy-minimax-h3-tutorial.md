@@ -1,6 +1,6 @@
 # seeyouagain-laoda/comfy-minimax-h3-tutorial
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/seeyouagain-laoda/comfy-minimax-h3-tutorial) · 个人维护 · 中文 README
 
 **面向 AI Agent 的 MiniMax-H3 本地视频短剧生成教程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "seeyouagain-laoda/comfy-minimax-h3-tutorial 星数(近 7 点)"
-    x-axis ["2026-11-07", "2026-11-10", "2026-11-19", "2026-12-12", "2026-12-23", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-19", "2026-12-12", "2026-12-23", "2026-12-24", "2026-12-31"]
     y-axis "stars" 5 --> 13
     line [6, 7, 8, 10, 11, 12, 12]
 ```
 
-2026-11-07 6 → 2026-12-29 12（+6）
+2026-11-08 6 → 2026-12-31 12（+6）
 
 
 ---

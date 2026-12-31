@@ -1,6 +1,6 @@
 # baojudezeze/RMP-Adapter
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 20 · Python · 推送 2026-03-13 · [GitHub](https://github.com/baojudezeze/RMP-Adapter) · 组织维护
 
 **文本生成图像扩散模型的多概念定制适配器（推理代码+权重）**
 
@@ -45,12 +45,12 @@ RMP-Adapter 是面向文生图扩散模型（SD1.5 系列）的多概念定制�
 ```mermaid
 xychart-beta
     title "baojudezeze/RMP-Adapter 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

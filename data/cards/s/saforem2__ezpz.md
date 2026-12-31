@@ -47,12 +47,12 @@ ezpz 提供 `ezpz launch` 等 CLI 工具，自动检测设备（NVIDIA/AMD/Intel
 ```mermaid
 xychart-beta
     title "saforem2/ezpz 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-12-01 43 → 2026-12-30 43（+0）
+2026-12-02 43 → 2026-12-31 43（+0）
 
 
 ---

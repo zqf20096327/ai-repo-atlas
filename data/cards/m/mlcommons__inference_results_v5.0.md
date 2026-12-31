@@ -1,6 +1,6 @@
 # mlcommons/inference_results_v5.0
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · HTML · 推送 2026-02-12 · [GitHub](https://github.com/mlcommons/inference_results_v5.0) · [官网](https://docs.mlcommons.org/inference_results_v5.0/) · 组织维护
 
 **MLPerf Inference v5.0 基准测试的结果与代码仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mlcommons/inference_results_v5.0 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

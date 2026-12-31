@@ -1,6 +1,6 @@
 # wiltodelta/raiw-source-classify
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/wiltodelta/raiw-source-classify) · [官网](https://huggingface.co/wiltodelta/raiw-source-classify) · 个人维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/wiltodelta/raiw-source-classify) · [官网](https://huggingface.co/wiltodelta/raiw-source-classify) · 个人维护
 
 **给开发者检测 AI 生成图像并分类 10 家来源管线的 CPU 模型库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wiltodelta/raiw-source-classify 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-31"]
     y-axis "stars" 2 --> 9
     line [3, 6, 7, 8, 8]
 ```
 
-2026-12-18 3 → 2026-12-30 8（+5）
+2026-12-18 3 → 2026-12-31 8（+5）
 
 
 ---

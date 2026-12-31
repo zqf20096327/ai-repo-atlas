@@ -1,6 +1,6 @@
 # unbody-io/unbody
 
-⭐ 526 · TypeScript · Apache-2.0 · 推送 2026-04-14 · [GitHub](https://github.com/unbody-io/unbody) · [官网](https://unbody.io) · 组织维护
+⭐ 527 · TypeScript · Apache-2.0 · 推送 2026-04-14 · [GitHub](https://github.com/unbody-io/unbody) · [官网](https://unbody.io) · 组织维护
 
 **构建 AI 原生软件的模块化开源后端（已归档，未维护）**
 
@@ -43,13 +43,13 @@ Unbody 是面向 AI 原生软件的开源模块化后端，自称 'AI 时代的 
 
 ```mermaid
 xychart-beta
-    title "unbody-io/unbody 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 523 --> 527
-    line [524, 525, 526]
+    title "unbody-io/unbody 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 523 --> 528
+    line [524, 525, 526, 527]
 ```
 
-2026-12-01 524 → 2026-12-30 526（+2）
+2026-12-02 524 → 2026-12-31 527（+3）
 
 
 ---

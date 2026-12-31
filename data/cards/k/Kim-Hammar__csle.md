@@ -1,6 +1,6 @@
 # Kim-Hammar/csle
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 162 · Python · NOASSERTION · 推送 2026-09-14 · [GitHub](https://github.com/Kim-Hammar/csle) · [官网](https://kim-hammar.github.io/csle/) · 个人维护
 
 **面向网络安全强化学习研究的仿真与仿真环境平台**
 
@@ -11,7 +11,7 @@ CSLE（Cyber Security Learning Environment）是用于在网络安全控制问�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ CSLE（Cyber Security Learning Environment）是用于在网络安全控制问�
 ```mermaid
 xychart-beta
     title "Kim-Hammar/csle 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 161 --> 163
     line [162, 162]
 ```
 
-2026-11-30 162 → 2026-12-29 162（+0）
+2026-12-01 162 → 2026-12-31 162（+0）
 
 
 ---

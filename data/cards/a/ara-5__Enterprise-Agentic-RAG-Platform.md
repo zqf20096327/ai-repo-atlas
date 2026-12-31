@@ -1,6 +1,6 @@
 # ara-5/Enterprise-Agentic-RAG-Platform
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · 推送 2026-10-05 · [GitHub](https://github.com/ara-5/Enterprise-Agentic-RAG-Platform) · 个人维护
 
 **面向开发者的 Agentic RAG 系统，带纠错检索与评测门**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ara-5/Enterprise-Agentic-RAG-Platform 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-20", "2026-12-31"]
     y-axis "stars" 11 --> 16
     line [12, 13, 14, 15, 15]
 ```
 
-2026-11-30 12 → 2026-12-29 15（+3）
+2026-12-01 12 → 2026-12-31 15（+3）
 
 
 ---

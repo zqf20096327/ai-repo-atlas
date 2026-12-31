@@ -1,6 +1,6 @@
 # ncchung/jackstraw
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · R · 推送 2026-04-07 · [GitHub](https://github.com/ncchung/jackstraw) · 个人维护
 
 **R 包：对 PCA、聚类等无监督学习结果做统计显著性检验**
 
@@ -46,12 +46,12 @@ R 语言统计包，针对无监督学习中的循环分析问题提供重采样
 ```mermaid
 xychart-beta
     title "ncchung/jackstraw 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

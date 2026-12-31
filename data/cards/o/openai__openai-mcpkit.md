@@ -1,6 +1,6 @@
 # openai/openai-mcpkit
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 88 · Python · 推送 2026-08-07 · [GitHub](https://github.com/openai/openai-mcpkit) · 组织维护
 
 **企业级带认证 MCP 服务器脚手架，向 ChatGPT 接入专有数据**
 
@@ -45,12 +45,12 @@ OpenAI 维护的 Model Context Protocol 服务器构建蓝图：提供 Python �
 ```mermaid
 xychart-beta
     title "openai/openai-mcpkit 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-21", "2026-12-31"]
     y-axis "stars" 87 --> 91
     line [89, 90, 88, 88]
 ```
 
-2026-11-30 89 → 2026-12-29 88（-1）
+2026-12-01 89 → 2026-12-31 88（-1）
 
 
 ---

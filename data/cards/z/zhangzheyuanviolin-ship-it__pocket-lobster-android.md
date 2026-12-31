@@ -1,6 +1,6 @@
 # zhangzheyuanviolin-ship-it/pocket-lobster-android
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 27 · Kotlin · GPL-3.0 · 推送 2026-10-12 · [GitHub](https://github.com/zhangzheyuanviolin-ship-it/pocket-lobster-android) · 个人维护 · 中文 README
 
 **非 root Android 手机上的多智能体工作平台（四智能体协作）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhangzheyuanviolin-ship-it/pocket-lobster-android 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-30 26 → 2026-12-29 27（+1）
+2026-12-01 26 → 2026-12-31 27（+1）
 
 
 ---

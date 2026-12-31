@@ -1,6 +1,6 @@
 # srtab/daiv
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/srtab/daiv) · [官网](https://daivagent.com) · 个人维护
+⭐ 41 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/srtab/daiv) · [官网](https://daivagent.com) · 个人维护
 
 **自托管的 GitLab/GitHub 编码 agent：issue 变 merge request**
 
@@ -46,13 +46,13 @@ DAIV 是一个开源、可自托管的 AI 编码 agent，接入 GitLab 与 GitHu
 
 ```mermaid
 xychart-beta
-    title "srtab/daiv 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30"]
+    title "srtab/daiv 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
     y-axis "stars" 31 --> 42
-    line [32, 33, 34, 35, 37, 38, 39, 40, 41]
+    line [32, 33, 34, 35, 37, 38, 39, 40, 41, 41]
 ```
 
-2026-12-01 32 → 2026-12-30 41（+9）
+2026-12-02 32 → 2026-12-31 41（+9）
 
 
 ---

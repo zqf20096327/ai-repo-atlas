@@ -1,6 +1,6 @@
 # ray-project/kuberay-helm
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 68 · Mustache · 推送 2026-11-26 · [GitHub](https://github.com/ray-project/kuberay-helm) · 组织维护
 
 **KubeRay 项目的 Helm charts 仓库，用于在 Kubernetes 部署 KubeRay**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "ray-project/kuberay-helm 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-22", "2026-12-31"]
     y-axis "stars" 65 --> 69
     line [66, 67, 68, 68]
 ```
 
-2026-11-30 66 → 2026-12-29 68（+2）
+2026-12-01 66 → 2026-12-31 68（+2）
 
 
 ---

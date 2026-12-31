@@ -1,6 +1,6 @@
 # AH64-dll/OrcaEdit
 
-⭐ 64 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AH64-dll/OrcaEdit) · [官网](https://ah64-dll.github.io/OrcaEdit/) · 个人维护
+⭐ 64 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/AH64-dll/OrcaEdit) · [官网](https://ah64-dll.github.io/OrcaEdit/) · 个人维护
 
 **本地 MCP 服务器驱动的 AI 视频编辑器，Linux/Windows 可用**
 
@@ -40,6 +40,18 @@
 > L17: ## Work with an agent
 > L19: Open **Guide & review** in Aero or **Agent** in Minimal. Copy the Codex TOML, OpenCode JSON or generic MCP JSON int
 > L21: **Mark for AI** saves a timestamped instruction. In Aero, **Skills & project memory** opens persistent project guid
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AH64-dll/OrcaEdit 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 63 --> 65
+    line [64, 64]
+```
+
+2026-12-30 64 → 2026-12-31 64（+0）
 
 
 ---

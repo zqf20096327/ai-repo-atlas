@@ -1,6 +1,6 @@
 # juniorrojas/ff-net
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 57 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/juniorrojas/ff-net) · [官网](http://juniorrojas.com/ff-net) · 个人维护
 
 **实时展示前馈神经网络学习过程的可视化演示**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "juniorrojas/ff-net 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-30 57 → 2026-12-29 57（+0）
+2026-12-01 57 → 2026-12-31 57（+0）
 
 
 ---

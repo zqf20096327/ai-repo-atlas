@@ -1,6 +1,6 @@
 # obsTR/Sherlock
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · TypeScript · 推送 2026-02-20 · [GitHub](https://github.com/obsTR/Sherlock) · [官网](https://obstr.github.io/Sherlock/) · 个人维护
 
 **多模态深度伪造检测系统：视频+音频真伪分析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "obsTR/Sherlock 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [12, 11, 11]
 ```
 
-2026-11-30 12 → 2026-12-29 11（-1）
+2026-12-01 12 → 2026-12-31 11（-1）
 
 
 ---

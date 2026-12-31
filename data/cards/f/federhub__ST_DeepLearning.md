@@ -1,6 +1,6 @@
 # federhub/ST_DeepLearning
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 33 · Jupyter Notebook · 推送 2026-06-24 · [GitHub](https://github.com/federhub/ST_DeepLearning) · 组织维护
 
 **环境数据时空预测框架：EOF 分解+深度网络重建时间序列**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "federhub/ST_DeepLearning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-30 33 → 2026-12-29 33（+0）
+2026-12-01 33 → 2026-12-31 33（+0）
 
 
 ---

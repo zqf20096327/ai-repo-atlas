@@ -1,6 +1,6 @@
 # rapidrabbit76/GPTMock
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/rapidrabbit76/GPTMock) · 个人维护
 
 **用 ChatGPT 账号提供 OpenAI/Ollama 兼容本地 API 代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rapidrabbit76/GPTMock 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-17", "2026-12-26", "2026-12-31"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-12-17 34 → 2026-12-29 35（+1）
+2026-12-17 34 → 2026-12-31 35（+1）
 
 
 ---

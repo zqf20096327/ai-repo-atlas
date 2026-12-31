@@ -1,6 +1,6 @@
 # yuseferi/token-defrag
 
-⭐ 30 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/yuseferi/token-defrag) · [官网](https://github.com/yuseferi/token-defrag) · 个人维护
+⭐ 31 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yuseferi/token-defrag) · [官网](https://github.com/yuseferi/token-defrag) · 个人维护
 
 **压缩编码 agent 工具输出的 CLI，减少发给模型的重复上下文**
 
@@ -45,13 +45,13 @@ TokenDefrag 是一个本地运行的命令行与桌面工具，在编码 agent�
 
 ```mermaid
 xychart-beta
-    title "yuseferi/token-defrag 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-26", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 7 --> 32
-    line [9, 21, 20, 22, 23, 24, 29, 30]
+    title "yuseferi/token-defrag 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 7 --> 33
+    line [9, 21, 20, 22, 23, 24, 29, 30, 31]
 ```
 
-2026-12-01 9 → 2026-12-30 30（+21）
+2026-12-02 9 → 2026-12-31 31（+22）
 
 
 ---

@@ -1,6 +1,6 @@
 # geekplux/markvis
 
-⭐ 1,601 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/geekplux/markvis) · [官网](https://markvis.js.org/) · 个人维护
+⭐ 1,600 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/geekplux/markvis) · [官网](https://markvis.js.org/) · 个人维护
 
 **在 Markdown 中以文本块绘制图表的渲染库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "geekplux/markvis 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-25", "2026-12-31"]
     y-axis "stars" 1598 --> 1602
-    line [1599, 1600, 1601, 1600, 1601, 1601]
+    line [1599, 1600, 1601, 1600, 1601, 1600]
 ```
 
-2026-12-01 1,599 → 2026-12-30 1,601（+2）
+2026-12-02 1,599 → 2026-12-31 1,600（+1）
 
 
 ---

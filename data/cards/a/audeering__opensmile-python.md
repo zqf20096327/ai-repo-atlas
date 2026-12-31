@@ -1,6 +1,6 @@
 # audeering/opensmile-python
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 338 · BitBake · NOASSERTION · 推送 2026-09-15 · [GitHub](https://github.com/audeering/opensmile-python) · [官网](https://audeering.github.io/opensmile-python/) · 组织维护
 
 **openSMILE 音频特征提取工具的 Python 接口，面向语音研究**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "audeering/opensmile-python 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 335 --> 339
     line [336, 337, 338, 338]
 ```
 
-2026-11-30 336 → 2026-12-29 338（+2）
+2026-12-01 336 → 2026-12-31 338（+2）
 
 
 ---

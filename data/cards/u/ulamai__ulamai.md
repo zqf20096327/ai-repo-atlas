@@ -1,6 +1,6 @@
 # ulamai/ulamai
 
-⭐ 163 · Python · 推送 2026-08-09 · [GitHub](https://github.com/ulamai/ulamai) · [官网](https://ulam.ai) · 组织维护
+⭐ 162 · Python · 推送 2026-08-09 · [GitHub](https://github.com/ulamai/ulamai) · [官网](https://ulam.ai) · 组织维护
 
 **LLM 引导的 Lean 4 定理证明与形式化 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ulamai/ulamai 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-30"]
-    y-axis "stars" 162 --> 165
-    line [163, 164, 163]
+    title "ulamai/ulamai 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 161 --> 165
+    line [163, 164, 163, 162]
 ```
 
-2026-12-01 163 → 2026-12-30 163（+0）
+2026-12-02 163 → 2026-12-31 162（-1）
 
 
 ---

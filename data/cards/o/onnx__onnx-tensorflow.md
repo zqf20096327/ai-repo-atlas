@@ -1,6 +1,6 @@
 # onnx/onnx-tensorflow
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,327 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/onnx/onnx-tensorflow) · 组织维护
 
 **将 ONNX 模型转换为 TensorFlow 运行的后端（已归档）**
 
@@ -11,7 +11,7 @@ ONNX-TF 提供 ONNX 模型到 TensorFlow 的转换，并作为 ONNX backend 通�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ONNX-TF 提供 ONNX 模型到 TensorFlow 的转换，并作为 ONNX backend 通�
 ```mermaid
 xychart-beta
     title "onnx/onnx-tensorflow 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-31"]
     y-axis "stars" 1325 --> 1329
     line [1328, 1327, 1326, 1327, 1327]
 ```
 
-2026-11-30 1,328 → 2026-12-29 1,327（-1）
+2026-12-01 1,328 → 2026-12-31 1,327（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # cookiespiggy/spring-ai-recipes-learning
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · Java · 推送 2026-07-12 · [GitHub](https://github.com/cookiespiggy/spring-ai-recipes-learning) · 个人维护 · 中文 README
 
 **Spring AI 中文实战教程：24 个模块覆盖 ChatClient 到 A2A**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cookiespiggy/spring-ai-recipes-learning 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-24", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-16 10 → 2026-12-29 11（+1）
+2026-12-16 10 → 2026-12-31 11（+1）
 
 
 ---

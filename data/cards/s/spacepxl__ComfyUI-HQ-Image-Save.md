@@ -1,6 +1,6 @@
 # spacepxl/ComfyUI-HQ-Image-Save
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 104 · Python · MIT · 推送 2026-03-09 · [GitHub](https://github.com/spacepxl/ComfyUI-HQ-Image-Save) · 个人维护
 
 **ComfyUI 自定义节点：以 32bit EXR 存取图像与 latents**
 
@@ -11,7 +11,7 @@ ComfyUI 功能节点集，提供图像与 latent 的 EXR 高精度读写节点�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ComfyUI 功能节点集，提供图像与 latent 的 EXR 高精度读写节点�
 ```mermaid
 xychart-beta
     title "spacepxl/ComfyUI-HQ-Image-Save 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-11-30 104 → 2026-12-29 104（+0）
+2026-12-01 104 → 2026-12-31 104（+0）
 
 
 ---

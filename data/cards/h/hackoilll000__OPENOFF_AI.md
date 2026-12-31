@@ -1,6 +1,6 @@
 # hackoilll000/OPENOFF_AI
 
-⭐ 6 · Kotlin · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hackoilll000/OPENOFF_AI) · 个人维护
+⭐ 7 · Kotlin · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hackoilll000/OPENOFF_AI) · 个人维护
 
 **Android 离线运行本地量化 LLM 的隐私应用**
 
@@ -46,12 +46,12 @@ LocalVault（OPENOFF AI）是离线优先的 Android 应用，直接在设备端
 ```mermaid
 xychart-beta
     title "hackoilll000/OPENOFF_AI 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 3 --> 7
-    line [4, 6, 6]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 3 --> 8
+    line [4, 6, 7]
 ```
 
-2026-12-24 4 → 2026-12-30 6（+2）
+2026-12-24 4 → 2026-12-31 7（+3）
 
 
 ---

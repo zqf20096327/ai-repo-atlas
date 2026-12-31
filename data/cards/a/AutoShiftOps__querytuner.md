@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AutoShiftOps/querytuner 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 39 --> 42
-    line [41, 40, 40]
+    title "AutoShiftOps/querytuner 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
 ```
 
-2026-12-01 41 → 2026-12-30 40（-1）
+2026-12-02 40 → 2026-12-31 40（+0）
 
 
 ---

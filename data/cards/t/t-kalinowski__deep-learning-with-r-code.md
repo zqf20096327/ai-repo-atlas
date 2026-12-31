@@ -1,6 +1,6 @@
 # t-kalinowski/deep-learning-with-r-code
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 68 · R · 推送 2026-02-10 · [GitHub](https://github.com/t-kalinowski/deep-learning-with-r-code) · [官网](https://blogs.rstudio.com/ai/posts/2022-05-31-deep-learning-with-r-2e/) · 个人维护
 
 **《Deep Learning with R》图书配套代码仓库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "t-kalinowski/deep-learning-with-r-code 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-11-30 68 → 2026-12-29 68（+0）
+2026-12-01 68 → 2026-12-31 68（+0）
 
 
 ---

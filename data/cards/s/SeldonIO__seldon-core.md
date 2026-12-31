@@ -1,6 +1,6 @@
 # SeldonIO/seldon-core
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 4,786 · Go · NOASSERTION · 推送 2026-03-23 · [GitHub](https://github.com/SeldonIO/seldon-core) · [官网](https://www.seldon.io/solutions/core/) · 组织维护
 
 **Kubernetes 上部署、管理与扩缩 ML/LLM 模型的 MLOps 框架**
 
@@ -11,7 +11,7 @@ Seldon Core 2 是面向 Kubernetes 的 MLOps/LLMOps 框架，用于以标准化�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Seldon Core 2 是面向 Kubernetes 的 MLOps/LLMOps 框架，用于以标准化�
 ```mermaid
 xychart-beta
     title "SeldonIO/seldon-core 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-22", "2026-12-25", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-22", "2026-12-25", "2026-12-27", "2026-12-31"]
     y-axis "stars" 4781 --> 4790
     line [4782, 4784, 4785, 4787, 4788, 4787, 4789, 4787, 4786, 4786]
 ```
 
-2026-11-30 4,782 → 2026-12-29 4,786（+4）
+2026-12-01 4,782 → 2026-12-31 4,786（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # PaddlePaddle/Paddle2ONNX
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 948 · C++ · Apache-2.0 · 推送 2026-03-18 · [GitHub](https://github.com/PaddlePaddle/Paddle2ONNX) · 组织维护 · 中文 README
 
 **将 PaddlePaddle 模型转换为 ONNX 格式的部署工具**
 
@@ -11,7 +11,7 @@ Paddle2ONNX 提供将 PaddlePaddle 部署模型（json 结构文件 + pdiparams 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Paddle2ONNX 提供将 PaddlePaddle 部署模型（json 结构文件 + pdiparams 
 ```mermaid
 xychart-beta
     title "PaddlePaddle/Paddle2ONNX 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-13", "2026-12-31"]
     y-axis "stars" 946 --> 950
-    line [948, 949, 947, 947]
+    line [948, 949, 947, 948]
 ```
 
-2026-11-30 948 → 2026-12-29 947（-1）
+2026-12-01 948 → 2026-12-31 948（+0）
 
 
 ---

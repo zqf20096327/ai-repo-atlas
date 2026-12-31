@@ -41,6 +41,18 @@ Go + Flutter 构建的桌面 AI 助手，所有对话嵌入本地向量库（SQL
 > L42:  Every chat is embedded into a local vector database. Mention a project from three weeks ago and the context is alr
 > L118: **Immortal RAG memory.** Every exchange is embedded into a vector and stored in SQLite with `sqlite-vec` ANN index
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BugraAkdemir/memo 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6746252e0f34` · [字段定义](../../DATASET.md)*

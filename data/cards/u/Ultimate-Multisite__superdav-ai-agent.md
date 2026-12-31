@@ -1,6 +1,6 @@
 # Ultimate-Multisite/superdav-ai-agent
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 33 · PHP · GPL-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Ultimate-Multisite/superdav-ai-agent) · [官网](https://sdaiagent.com/) · 组织维护
 
 **WordPress 站点的 AI Agent 插件：对话生成与管理站点内容**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Ultimate-Multisite/superdav-ai-agent 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-10", "2026-12-31"]
     y-axis "stars" 30 --> 34
     line [31, 32, 33, 33]
 ```
 
-2026-11-30 31 → 2026-12-29 33（+2）
+2026-12-01 31 → 2026-12-31 33（+2）
 
 
 ---

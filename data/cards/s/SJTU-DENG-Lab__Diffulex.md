@@ -1,6 +1,6 @@
 # SJTU-DENG-Lab/Diffulex
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 159 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/SJTU-DENG-Lab/Diffulex) · [官网](https://sjtu-deng-lab.github.io/Diffulex/) · 组织维护 · 中文 README
 
 **扩散语言模型的推理服务引擎，面向研究者**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SJTU-DENG-Lab/Diffulex 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 157 --> 160
     line [158, 159, 159]
 ```
 
-2026-11-30 158 → 2026-12-29 159（+1）
+2026-12-01 158 → 2026-12-31 159（+1）
 
 
 ---

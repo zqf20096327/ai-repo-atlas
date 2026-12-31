@@ -1,6 +1,6 @@
 # JostQQ/tradingview-mcp
 
-⭐ 24 · JavaScript · NOASSERTION · 推送 2026-10-10 · [GitHub](https://github.com/JostQQ/tradingview-mcp) · 个人维护
+⭐ 24 · JavaScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/JostQQ/tradingview-mcp) · 个人维护
 
 **给 agent 提供 TradingView Desktop 自动化能力的 MCP 服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "JostQQ/tradingview-mcp 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
+    title "JostQQ/tradingview-mcp 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-25", "2026-12-30", "2026-12-31"]
     y-axis "stars" 21 --> 25
-    line [22, 23, 24]
+    line [22, 23, 24, 24]
 ```
 
-2026-12-01 22 → 2026-12-30 24（+2）
+2026-12-02 22 → 2026-12-31 24（+2）
 
 
 ---

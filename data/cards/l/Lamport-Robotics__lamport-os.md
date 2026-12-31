@@ -1,6 +1,6 @@
 # Lamport-Robotics/lamport-os
 
-⭐ 3 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Lamport-Robotics/lamport-os) · 组织维护
+⭐ 4 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Lamport-Robotics/lamport-os) · 组织维护
 
 **让机器人通过运动与深度相机自学习身体模型的工具库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Lamport-Robotics/lamport-os 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-23", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-23 3 → 2026-12-30 3（+0）
+2026-12-23 3 → 2026-12-31 4（+1）
 
 
 ---

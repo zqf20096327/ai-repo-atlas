@@ -1,6 +1,6 @@
 # mbzuai-oryx/groundingLMM
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 971 · Python · Apache-2.0 · 推送 2026-09-05 · [GitHub](https://github.com/mbzuai-oryx/groundingLMM) · [官网](https://grounding-anything.com) · 组织维护
 
 **像素级视觉定位大模型：生成对话并输出分割掩码**
 
@@ -11,7 +11,7 @@ CVPR 2024 论文 GLaMM 的官方代码库，由 MBZUAI 等机构团队维护。G
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ CVPR 2024 论文 GLaMM 的官方代码库，由 MBZUAI 等机构团队维护。G
 ```mermaid
 xychart-beta
     title "mbzuai-oryx/groundingLMM 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 968 --> 973
     line [970, 969, 971, 972, 971, 971]
 ```
 
-2026-11-30 970 → 2026-12-29 971（+1）
+2026-12-01 970 → 2026-12-31 971（+1）
 
 
 ---

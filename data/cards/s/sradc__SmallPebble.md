@@ -1,6 +1,6 @@
 # sradc/SmallPebble
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 134 · Python · Apache-2.0 · 推送 2026-01-19 · [GitHub](https://github.com/sradc/SmallPebble) · 个人维护
 
 **极简自动微分与深度学习教学库，纯 Python/NumPy 实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sradc/SmallPebble 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 133 --> 136
     line [135, 134, 134]
 ```
 
-2026-11-30 135 → 2026-12-29 134（-1）
+2026-12-01 135 → 2026-12-31 134（-1）
 
 
 ---

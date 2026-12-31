@@ -1,6 +1,6 @@
 # tatwan/ASAC_Data_Science
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 22 · HTML · 推送 2026-11-26 · [GitHub](https://github.com/tatwan/ASAC_Data_Science) · 个人维护
 
 **面向分析师新手的 BigQuery/Power BI 数据分析课程资料库**
 
@@ -46,12 +46,12 @@ ASAC 2026/2027 数据科学与分析训练营的课程内容仓库：8 个模块
 ```mermaid
 xychart-beta
     title "tatwan/ASAC_Data_Science 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-30 21 → 2026-12-29 22（+1）
+2026-12-01 21 → 2026-12-31 22（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # North-hub32/confident-ai
 
-⭐ 506 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/North-hub32/confident-ai) · [官网](https://north-hub32.github.io/confident-ai/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 ML 工程师的模型置信度校准与阈值调优工具页**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

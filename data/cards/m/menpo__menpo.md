@@ -1,6 +1,6 @@
 # menpo/menpo
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 328 · Python · BSD-3-Clause · 推送 2026-12-10 · [GitHub](https://github.com/menpo/menpo) · [官网](http://menpo.github.io) · 组织维护
 
 **面向 ML/CV 研究者的标注图像与网格数据处理工具库**
 
@@ -11,7 +11,7 @@ Menpo 是 Menpo Project 的核心 Python 包，用于导入、操作与可视化
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Menpo 是 Menpo Project 的核心 Python 包，用于导入、操作与可视化
 ```mermaid
 xychart-beta
     title "menpo/menpo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 327 --> 329
     line [328, 328]
 ```
 
-2026-11-30 328 → 2026-12-29 328（+0）
+2026-12-01 328 → 2026-12-31 328（+0）
 
 
 ---

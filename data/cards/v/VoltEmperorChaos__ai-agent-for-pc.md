@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "VoltEmperorChaos/ai-agent-for-pc 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "VoltEmperorChaos/ai-agent-for-pc 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 45 --> 48
-    line [47, 46]
+    line [47, 46, 46]
 ```
 
-2026-12-01 47 → 2026-12-30 46（-1）
+2026-12-02 47 → 2026-12-31 46（-1）
 
 
 ---

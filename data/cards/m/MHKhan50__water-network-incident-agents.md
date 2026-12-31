@@ -1,6 +1,6 @@
 # MHKhan50/water-network-incident-agents
 
-⭐ 8 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/MHKhan50/water-network-incident-agents) · 个人维护
+⭐ 9 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/MHKhan50/water-network-incident-agents) · 个人维护
 
 **城市供水管网事件处置的多智能体决策支持模拟器**
 
@@ -46,12 +46,12 @@ AquaSentinel 是面向供水管网事件（漏水、水压损失、污染警报�
 ```mermaid
 xychart-beta
     title "MHKhan50/water-network-incident-agents 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 5 --> 9
-    line [6, 8, 8]
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 5 --> 10
+    line [6, 8, 9]
 ```
 
-2026-12-26 6 → 2026-12-30 8（+2）
+2026-12-26 6 → 2026-12-31 9（+3）
 
 
 ---

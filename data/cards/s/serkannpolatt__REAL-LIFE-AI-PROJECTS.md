@@ -1,6 +1,6 @@
 # serkannpolatt/REAL-LIFE-AI-PROJECTS
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Jupyter Notebook · 推送 2026-09-19 · [GitHub](https://github.com/serkannpolatt/REAL-LIFE-AI-PROJECTS) · 个人维护
 
 **面向现实问题的实用 AI 项目集合（仓库自述）**
 
@@ -38,12 +38,12 @@
 ```mermaid
 xychart-beta
     title "serkannpolatt/REAL-LIFE-AI-PROJECTS 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 15（+1）
+2026-12-01 14 → 2026-12-31 15（+1）
 
 
 ---

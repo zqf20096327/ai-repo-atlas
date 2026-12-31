@@ -1,6 +1,6 @@
 # ohernandezdev/pdfblood
 
-⭐ 50 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ohernandezdev/pdfblood) · [官网](https://ohernandezdev.github.io/pdfblood/) · 个人维护
+⭐ 61 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ohernandezdev/pdfblood) · [官网](https://pdfblood.com) · 个人维护
 
 **给开发者与 AI agent 的单二进制 PDF 读取、编辑、生成 CLI**
 
@@ -41,6 +41,18 @@
 > L15: **Read, edit and make PDFs: one small program instead of several packages.**
 > L18: For people, pipelines and AI agents. Written in Blood, our own code, MIT.
 > L26: **With your agent.** Copy this and paste it to Claude Code, Codex, Cursor or the one you use:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ohernandezdev/pdfblood 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 49 --> 62
+    line [50, 61]
+```
+
+2026-12-30 50 → 2026-12-31 61（+11）
 
 
 ---

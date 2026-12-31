@@ -42,6 +42,18 @@
 > L83: - **环境要求**：Google Antigravity Desktop App / CLI、Python `3.10+`（**零第三方依赖**）、Git
 > L145: 不同于简单的 Prompt 模板，AGY PDD 通过确定性 Python 状态机 + MCP 协议把“省额度”和“保质量”做成了硬约束：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "carrot1991/agy-pdd 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-30 12 → 2026-12-31 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f9a8082043b8` · [字段定义](../../DATASET.md)*

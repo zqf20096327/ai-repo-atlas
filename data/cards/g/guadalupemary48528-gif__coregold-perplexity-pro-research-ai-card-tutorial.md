@@ -1,6 +1,6 @@
 # guadalupemary48528-gif/coregold-perplexity-pro-research-ai-card-tutorial
 
-⭐ 16 · 推送 2026-12-28 · [GitHub](https://github.com/guadalupemary48528-gif/coregold-perplexity-pro-research-ai-card-tutorial) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 22 · 推送 2026-12-28 · [GitHub](https://github.com/guadalupemary48528-gif/coregold-perplexity-pro-research-ai-card-tutorial) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **无外币卡学生开通 Perplexity Pro 等海外研究工具的虚拟卡教程**
 
@@ -40,6 +40,18 @@
 > L2: 没有外币信用卡的大学生、硕博生和行业分析师，怎么自己开通 Perplexity Pro、Consensus、Grammarly、Overleaf 等海外研究工具？这份零门槛纯干货指南直接照着做就行。
 > L3: # ⚡ Perplexity Pro 与海外科研 AI 工具开通教程：学生与研究员零门槛上手
 > L7: ### 一、为什么自己开 CoreGold 虚拟卡更适合学习与研究？
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "guadalupemary48528-gif/coregold-perplexity-pro-research-ai-card-tutorial 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 15 --> 23
+    line [16, 22]
+```
+
+2026-12-30 16 → 2026-12-31 22（+6）
 
 
 ---

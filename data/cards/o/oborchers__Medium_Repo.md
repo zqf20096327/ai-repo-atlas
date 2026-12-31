@@ -1,6 +1,6 @@
 # oborchers/Medium_Repo
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 52 · Jupyter Notebook · GPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/oborchers/Medium_Repo) · [官网](https://medium.com/@oliverbor) · 个人维护
 
 **Medium 博文配套代码示例集（深度学习/数据科学）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "oborchers/Medium_Repo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-30 52 → 2026-12-29 52（+0）
+2026-12-01 52 → 2026-12-31 52（+0）
 
 
 ---

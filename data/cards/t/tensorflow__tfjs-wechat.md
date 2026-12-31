@@ -1,6 +1,6 @@
 # tensorflow/tfjs-wechat
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 577 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/tensorflow/tfjs-wechat) · [官网](https://tensorflow.org/js) · 组织维护 · 中文 README
 
 **微信小程序调用 TensorFlow.js 的插件封装**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tensorflow/tfjs-wechat 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 576 --> 578
     line [577, 577]
 ```
 
-2026-11-30 577 → 2026-12-29 577（+0）
+2026-12-01 577 → 2026-12-31 577（+0）
 
 
 ---

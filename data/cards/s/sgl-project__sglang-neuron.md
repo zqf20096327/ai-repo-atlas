@@ -1,6 +1,6 @@
 # sgl-project/sglang-neuron
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/sgl-project/sglang-neuron) · 组织维护
 
 **SGLang 在 AWS Trainium 上运行 LLM 与扩散模型的平台插件**
 
@@ -11,7 +11,7 @@ sglang-neuron 是 SGLang 的平台插件，通过 pyproject.toml 入口点被 SG
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ sglang-neuron 是 SGLang 的平台插件，通过 pyproject.toml 入口点被 SG
 ```mermaid
 xychart-beta
     title "sgl-project/sglang-neuron 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-23", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-23", "2026-12-25", "2026-12-31"]
     y-axis "stars" 17 --> 27
     line [18, 19, 20, 21, 22, 23, 24, 25, 26, 26]
 ```
 
-2026-11-30 18 → 2026-12-29 26（+8）
+2026-12-01 18 → 2026-12-31 26（+8）
 
 
 ---

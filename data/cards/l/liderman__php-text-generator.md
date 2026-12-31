@@ -1,6 +1,6 @@
 # liderman/php-text-generator
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · PHP · MIT · 推送 2026-11-10 · [GitHub](https://github.com/liderman/php-text-generator) · 个人维护
 
 **PHP 按模板掩码生成 SEO 文本的库**
 
@@ -11,7 +11,7 @@ PHP 编写的文本生成库：按掩码模板在花括号选项中随机取值�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ PHP 编写的文本生成库：按掩码模板在花括号选项中随机取值�
 ```mermaid
 xychart-beta
     title "liderman/php-text-generator 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

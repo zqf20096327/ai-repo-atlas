@@ -1,6 +1,6 @@
 # samuel325365/Tellcut
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/samuel325365/Tellcut) · [官网](https://samuel325365.github.io/Tellcut/) · 个人维护 · 中文 README
 
 **对话式本地视频剪辑器：AI agent 看素材、写分镜并剪初稿**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "samuel325365/Tellcut 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

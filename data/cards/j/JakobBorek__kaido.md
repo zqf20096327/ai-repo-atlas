@@ -42,6 +42,18 @@
 > L12: - **Software, built while you do something else.** "Build me a website for my bakery." Kaido makes a plan and gives
 > L21: Needs Apple silicon, macOS 26 or later, and something to think with: a ChatGPT plan, your own key from Claude, Open
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JakobBorek/kaido 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `873448407eba` · [字段定义](../../DATASET.md)*

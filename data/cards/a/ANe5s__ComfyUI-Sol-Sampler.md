@@ -1,6 +1,6 @@
 # ANe5s/ComfyUI-Sol-Sampler
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 16 · Python · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/ANe5s/ComfyUI-Sol-Sampler) · 个人维护 · 中文 README
 
 **ComfyUI 采样节点：MiniMax H3 高分辨率长视频一次采样生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ANe5s/ComfyUI-Sol-Sampler 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-21", "2026-12-31"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-30 14 → 2026-12-29 16（+2）
+2026-12-01 14 → 2026-12-31 16（+2）
 
 
 ---

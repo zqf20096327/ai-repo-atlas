@@ -1,6 +1,6 @@
 # openai/openai-developers-for-claude
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 55 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/openai/openai-developers-for-claude) · 组织维护
 
 **面向 Claude Code 的 OpenAI 开发者工作流插件包**
 
@@ -11,7 +11,7 @@ OpenAI 官方发布的 Claude Code 插件：捆绑公开的 OpenAI Docs MCP 服�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ OpenAI 官方发布的 Claude Code 插件：捆绑公开的 OpenAI Docs MCP 服�
 ```mermaid
 xychart-beta
     title "openai/openai-developers-for-claude 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 43 --> 55
-    line [44, 45, 46, 47, 49, 50, 51, 52, 53, 54, 54]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 43 --> 56
+    line [44, 45, 46, 47, 49, 50, 51, 52, 53, 54, 55]
 ```
 
-2026-11-30 44 → 2026-12-29 54（+10）
+2026-12-01 44 → 2026-12-31 55（+11）
 
 
 ---

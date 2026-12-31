@@ -1,6 +1,6 @@
 # AndrewZhou924/Awesome-model-inversion-attack
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 225 · 推送 2026-12-27 · [GitHub](https://github.com/AndrewZhou924/Awesome-model-inversion-attack) · [官网](https://arxiv.org/pdf/2411.10023) · 组织维护
 
 **面向安全/隐私研究者的模型反演攻击论文清单与综述**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AndrewZhou924/Awesome-model-inversion-attack 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 224 --> 226
     line [225, 225]
 ```
 
-2026-11-30 225 → 2026-12-29 225（+0）
+2026-12-01 225 → 2026-12-31 225（+0）
 
 
 ---

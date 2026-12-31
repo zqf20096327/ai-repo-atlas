@@ -44,13 +44,13 @@ MemoryOS 提供开源记忆 API：保存来自对话与服务的信息更新，�
 
 ```mermaid
 xychart-beta
-    title "memengine/memory-api 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "memengine/memory-api 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 12 --> 16
-    line [13, 15]
+    line [13, 15, 15]
 ```
 
-2026-12-01 13 → 2026-12-30 15（+2）
+2026-12-02 13 → 2026-12-31 15（+2）
 
 
 ---

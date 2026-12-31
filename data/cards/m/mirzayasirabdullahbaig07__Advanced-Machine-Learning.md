@@ -1,6 +1,6 @@
 # mirzayasirabdullahbaig07/Advanced-Machine-Learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 46 · Python · 推送 2026-01-12 · [GitHub](https://github.com/mirzayasirabdullahbaig07/Advanced-Machine-Learning) · 个人维护
 
 **机器学习学习路径仓库：从基础到进阶的笔记与代码实现**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mirzayasirabdullahbaig07/Advanced-Machine-Learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-30 46 → 2026-12-29 46（+0）
+2026-12-01 46 → 2026-12-31 46（+0）
 
 
 ---

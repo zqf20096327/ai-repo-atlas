@@ -42,6 +42,18 @@ VIGNA 是自托管的节点式工作流自动化平台：将自然语言提示�
 > L68: Configure AI providers in `.env` (see `.env.example`). `NVIDIA_API_KEY` is the primary cloud model (Nemotron 3.5 Bo
 > L118: - Disable cloud providers; workflow generation falls back to deterministic rule-based generation.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "loshithnaidu/VIGNA 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `738448c4f58b` · [字段定义](../../DATASET.md)*

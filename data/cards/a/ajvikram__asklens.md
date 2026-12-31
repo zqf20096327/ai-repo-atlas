@@ -41,6 +41,18 @@
 > L9: The glasses send your words to AskLens on the phone, which asks your LLM over https and streams the answer back
 > L24: It is an rApp: it runs inside the official RayNeo app and uses RayNeo's SDK. This project is not made or
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ajvikram/asklens 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `364426b6eedf` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # alaintural/synctile-h3
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/alaintural/synctile-h3) · [官网](https://pixedi.com/lab/minimax-h3-4k-synctile) · 个人维护
 
 **ComfyUI 节点：将 MiniMax H3 视频分块精修升格至 1080p/2K/4K**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alaintural/synctile-h3 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-31"]
     y-axis "stars" 28 --> 33
     line [29, 30, 31, 32, 32]
 ```
 
-2026-11-30 29 → 2026-12-29 32（+3）
+2026-12-01 29 → 2026-12-31 32（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # matlab/matlab-local-agent-quickstart
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · MATLAB · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/matlab/matlab-local-agent-quickstart) · [官网](https://mathworks.com/matlabcentral/discussions/ai) · 组织维护
 
 **在本地运行 AI 编码代理操作 MATLAB 的快速起步指南**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "matlab/matlab-local-agent-quickstart 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-12-09", "2026-12-16", "2026-12-23", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-12-09", "2026-12-16", "2026-12-23", "2026-12-25", "2026-12-31"]
     y-axis "stars" 5 --> 14
     line [6, 7, 8, 10, 11, 12, 13, 13]
 ```
 
-2026-11-01 6 → 2026-12-29 13（+7）
+2026-11-02 6 → 2026-12-31 13（+7）
 
 
 ---

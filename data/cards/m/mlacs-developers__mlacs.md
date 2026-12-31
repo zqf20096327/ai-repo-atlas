@@ -1,6 +1,6 @@
 # mlacs-developers/mlacs
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-03-04 · [GitHub](https://github.com/mlacs-developers/mlacs) · [官网](https://mlacs.readthedocs.io/) · 组织维护
 
 **机器学习辅助的原子体系有限温度模拟 Python 库，面向热力学性质计算**
 
@@ -11,7 +11,7 @@ MLACS 是一个 Python 包，将机器学习势与原子体系的量子模拟结
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ MLACS 是一个 Python 包，将机器学习势与原子体系的量子模拟结
 ```mermaid
 xychart-beta
     title "mlacs-developers/mlacs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

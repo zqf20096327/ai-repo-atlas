@@ -1,6 +1,6 @@
 # Haruhiyuki/DesignCode
 
-⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-06-28 · [GitHub](https://github.com/Haruhiyuki/DesignCode) · [官网](http://designcode.cc/) · 组织维护 · 中文 README
+⭐ 39 · JavaScript · Apache-2.0 · 推送 2026-06-28 · [GitHub](https://github.com/Haruhiyuki/DesignCode) · [官网](http://designcode.cc/) · 组织维护 · 中文 README
 
 **Agent 驱动的平面设计工作台，对话生成可编辑设计稿**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Haruhiyuki/DesignCode 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-21", "2026-12-30"]
-    y-axis "stars" 35 --> 39
-    line [36, 37, 38, 38]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 35 --> 40
+    line [36, 37, 38, 39]
 ```
 
-2026-12-01 36 → 2026-12-30 38（+2）
+2026-12-02 36 → 2026-12-31 39（+3）
 
 
 ---

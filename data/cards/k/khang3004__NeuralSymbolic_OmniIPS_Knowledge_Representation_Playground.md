@@ -1,6 +1,6 @@
 # khang3004/NeuralSymbolic_OmniIPS_Knowledge_Representation_Playground
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · 推送 2026-08-24 · [GitHub](https://github.com/khang3004/NeuralSymbolic_OmniIPS_Knowledge_Representation_Playground) · 个人维护 · 中文 README
 
 **欧氏几何定理证明的神经符号推理系统，供科研与教学使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "khang3004/NeuralSymbolic_OmniIPS_Knowledge_Representation_Playground 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

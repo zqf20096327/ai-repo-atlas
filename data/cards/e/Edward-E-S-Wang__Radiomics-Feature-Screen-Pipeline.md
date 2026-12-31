@@ -1,6 +1,6 @@
 # Edward-E-S-Wang/Radiomics-Feature-Screen-Pipeline
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · Python · 推送 2026-03-10 · [GitHub](https://github.com/Edward-E-S-Wang/Radiomics-Feature-Screen-Pipeline) · 个人维护 · 中文 README
 
 **面向医学影像研究的放射组学特征三阶段筛选流水线**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Edward-E-S-Wang/Radiomics-Feature-Screen-Pipeline 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

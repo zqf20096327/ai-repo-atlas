@@ -1,6 +1,6 @@
 # Devinterview-io/supervised-learning-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 26 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/supervised-learning-interview-questions) · 组织维护
 
 **监督学习面试题库：70 道题与答案助你准备 ML 面试**
 
@@ -44,12 +44,12 @@ Devinterview.io 维护的监督学习面试问答集合，收录 70 道基础题
 ```mermaid
 xychart-beta
     title "Devinterview-io/supervised-learning-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

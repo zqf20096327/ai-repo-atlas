@@ -1,6 +1,6 @@
 # Aditya-00a/Instaply
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-07-01 · [GitHub](https://github.com/Aditya-00a/Instaply) · [官网](https://instaply-web.vercel.app) · 个人维护
 
 **本地优先的求职自动投递 agent，用 Ollama 在你电脑上跑**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Aditya-00a/Instaply 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-30 18 → 2026-12-29 19（+1）
+2026-12-01 18 → 2026-12-31 20（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # hugoavmedeiros/ciencia_politica_com_r
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 27 · R · 推送 2026-08-02 · [GitHub](https://github.com/hugoavmedeiros/ciencia_politica_com_r) · 组织维护
 
 **R 语言政治学与公共政策数据分析教学资料库**
 
@@ -44,12 +44,12 @@ Hugo Medeiros 教授整理的课程材料仓库：以 R 语言为工具，将数
 ```mermaid
 xychart-beta
     title "hugoavmedeiros/ciencia_politica_com_r 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 27（+0）
 
 
 ---

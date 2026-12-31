@@ -1,6 +1,6 @@
 # mftnakrsu/Machine-Learning-Algorithm
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Jupyter Notebook · 推送 2026-11-18 · [GitHub](https://github.com/mftnakrsu/Machine-Learning-Algorithm) · 个人维护
 
 **回归与分类算法的机器学习代码集**
 
@@ -41,12 +41,12 @@
 ```mermaid
 xychart-beta
     title "mftnakrsu/Machine-Learning-Algorithm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # slimeball2026/DSH-Coach-mode
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 29 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/slimeball2026/DSH-Coach-mode) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件包：让 AI 以状态机方式带用户动手学工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "slimeball2026/DSH-Coach-mode 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 23 --> 28
-    line [24, 25, 26, 27, 27]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 23 --> 30
+    line [24, 25, 26, 27, 29]
 ```
 
-2026-11-30 24 → 2026-12-29 27（+3）
+2026-12-01 24 → 2026-12-31 29（+5）
 
 
 ---

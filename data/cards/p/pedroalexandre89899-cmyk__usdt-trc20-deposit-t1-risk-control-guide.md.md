@@ -1,6 +1,6 @@
 # pedroalexandre89899-cmyk/usdt-trc20-deposit-t1-risk-control-guide.md
 
-⭐ 14 · 推送 2026-12-28 · [GitHub](https://github.com/pedroalexandre89899-cmyk/usdt-trc20-deposit-t1-risk-control-guide.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 21 · 推送 2026-12-28 · [GitHub](https://github.com/pedroalexandre89899-cmyk/usdt-trc20-deposit-t1-risk-control-guide.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **USDT TRC20 虚拟卡充值的避坑排查指南**
 
@@ -39,6 +39,18 @@
 
 > L1: # usdt-trc20-deposit-t1-risk-control-guide.md
 > L3: # USDT（TRC20）充币避坑指南：解决 T+1 冻结 24 小时、选错网络与超时未到账
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pedroalexandre89899-cmyk/usdt-trc20-deposit-t1-risk-control-guide.md 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 13 --> 22
+    line [14, 21]
+```
+
+2026-12-30 14 → 2026-12-31 21（+7）
 
 
 ---

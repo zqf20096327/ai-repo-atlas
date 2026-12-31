@@ -40,6 +40,18 @@
 > L7: **Scan AI agent skills and prompts for prompt-injection holes**
 > L18: Scan AI agent skills and prompts for prompt-injection holes — 提示词注入 工具。Scans SKILL.md and prompt files for injectio
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yyexee/prompt-injection 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 256 --> 258
+    line [257, 257]
+```
+
+2026-12-30 257 → 2026-12-31 257（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `4420be68a4ab` · [字段定义](../../DATASET.md)*

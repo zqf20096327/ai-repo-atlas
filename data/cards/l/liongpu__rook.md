@@ -1,6 +1,6 @@
 # liongpu/rook
 
-⭐ 4 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/liongpu/rook) · 组织维护 · 中文 README
+⭐ 4 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/liongpu/rook) · 组织维护 · 中文 README
 
 **面向 AI agent 的 Rust 沙箱无头浏览器引擎**
 
@@ -40,6 +40,18 @@ Rook 是从零用 Rust 实现的无头浏览器引擎（HTML5 解析器、DOM、
 
 > L30: **Rook** is a headless, OS-sandboxed browser engine built from scratch in Rust with V8 for JavaScript and WebAssemb
 > L191: Rook ships with a built-in stdio MCP server supporting both **`2025-11-25` (32 tools)** and legacy **`2024-11-05` 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "liongpu/rook 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
 
 
 ---

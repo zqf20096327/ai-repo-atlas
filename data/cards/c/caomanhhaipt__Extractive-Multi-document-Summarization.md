@@ -1,6 +1,6 @@
 # caomanhhaipt/Extractive-Multi-document-Summarization
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Perl · 推送 2026-04-18 · [GitHub](https://github.com/caomanhhaipt/Extractive-Multi-document-Summarization) · 个人维护
 
 **多文档抽取式摘要研究代码：K-means+质心+MMR+句位置**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "caomanhhaipt/Extractive-Multi-document-Summarization 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

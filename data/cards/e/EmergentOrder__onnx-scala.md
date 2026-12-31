@@ -1,6 +1,6 @@
 # EmergentOrder/onnx-scala
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 151 · Scala · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/EmergentOrder/onnx-scala) · 个人维护
 
 **Scala 3 的 ONNX API 与推理后端库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "EmergentOrder/onnx-scala 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 150 --> 152
     line [151, 151]
 ```
 
-2026-11-30 151 → 2026-12-29 151（+0）
+2026-12-01 151 → 2026-12-31 151（+0）
 
 
 ---

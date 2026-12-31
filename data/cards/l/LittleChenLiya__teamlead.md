@@ -1,6 +1,6 @@
 # LittleChenLiya/teamlead
 
-⭐ 72 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/LittleChenLiya/teamlead) · [官网](https://www.npmjs.com/package/@xiangyixie/teamlead) · 个人维护 · 中文 README
+⭐ 74 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/LittleChenLiya/teamlead) · [官网](https://www.npmjs.com/package/@xiangyixie/teamlead) · 个人维护 · 中文 README
 
 **为 Claude Code/Codex 等编程 agent 提供并行任务编排与可恢复运行记录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LittleChenLiya/teamlead 星数(近 12 点)"
-    x-axis ["2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-27", "2026-12-31"]
     y-axis "stars" 67 --> 76
-    line [68, 70, 72, 71, 72, 75, 74, 73, 74, 73, 72, 72]
+    line [68, 70, 72, 71, 72, 75, 74, 73, 74, 73, 72, 74]
 ```
 
-2026-12-05 68 → 2026-12-30 72（+4）
+2026-12-05 68 → 2026-12-31 74（+6）
 
 
 ---

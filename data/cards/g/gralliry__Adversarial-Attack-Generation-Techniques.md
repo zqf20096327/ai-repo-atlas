@@ -1,6 +1,6 @@
 # gralliry/Adversarial-Attack-Generation-Techniques
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/gralliry/Adversarial-Attack-Generation-Techniques) · 个人维护
 
 **面向 CIFAR-10 的 9 种对抗攻击生成算法 PyTorch 实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gralliry/Adversarial-Attack-Generation-Techniques 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-14", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-14 10 → 2026-12-29 10（+0）
+2026-12-14 10 → 2026-12-31 10（+0）
 
 
 ---

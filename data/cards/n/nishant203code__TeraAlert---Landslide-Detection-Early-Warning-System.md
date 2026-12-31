@@ -1,6 +1,6 @@
 # nishant203code/TeraAlert---Landslide-Detection-Early-Warning-System
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Python · 推送 2026-07-20 · [GitHub](https://github.com/nishant203code/TeraAlert---Landslide-Detection-Early-Warning-System) · 个人维护
 
 **基于卫星影像的滑坡检测与早期预警系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nishant203code/TeraAlert---Landslide-Detection-Early-Warning-System 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 13 --> 17
-    line [14, 16, 16]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 13 --> 18
+    line [14, 16, 17]
 ```
 
-2026-12-17 14 → 2026-12-29 16（+2）
+2026-12-17 14 → 2026-12-31 17（+3）
 
 
 ---

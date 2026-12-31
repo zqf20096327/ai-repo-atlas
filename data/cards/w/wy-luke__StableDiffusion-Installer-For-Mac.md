@@ -1,6 +1,6 @@
 # wy-luke/StableDiffusion-Installer-For-Mac
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 48 · Shell · 推送 2026-09-25 · [GitHub](https://github.com/wy-luke/StableDiffusion-Installer-For-Mac) · 个人维护 · 中文 README
 
 **一条命令在 Mac 上安装 Stable Diffusion WebUI 的脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wy-luke/StableDiffusion-Installer-For-Mac 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-30 48 → 2026-12-29 48（+0）
+2026-12-01 48 → 2026-12-31 48（+0）
 
 
 ---

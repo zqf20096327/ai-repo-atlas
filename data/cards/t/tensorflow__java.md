@@ -1,6 +1,6 @@
 # tensorflow/java
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 927 · Java · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/tensorflow/java) · 组织维护
 
 **在 JVM 上构建、训练与运行 TensorFlow 模型的 Java 绑定**
 
@@ -11,7 +11,7 @@ TensorFlow 官方 Java 语言绑定，独立于核心库发布，供 Java/Scala/
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ TensorFlow 官方 Java 语言绑定，独立于核心库发布，供 Java/Scala/
 ```mermaid
 xychart-beta
     title "tensorflow/java 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-15", "2026-12-31"]
     y-axis "stars" 924 --> 928
     line [925, 926, 927, 927]
 ```
 
-2026-11-30 925 → 2026-12-29 927（+2）
+2026-12-01 925 → 2026-12-31 927（+2）
 
 
 ---

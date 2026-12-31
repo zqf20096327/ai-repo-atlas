@@ -1,6 +1,6 @@
 # OthmanAdi/openui-forge
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 30 · PowerShell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/OthmanAdi/openui-forge) · [官网](https://spruce-prism-8yya.here.now/) · 个人维护 · 中文 README
 
 **为编码 agent 提供 OpenUI 生成式 UI 集成技能**
 
@@ -11,7 +11,7 @@ OpenUI Forge 是面向 Codex、Claude Code、Cursor 等编码 agent 的生成式
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ OpenUI Forge 是面向 Codex、Claude Code、Cursor 等编码 agent 的生成式
 ```mermaid
 xychart-beta
     title "OthmanAdi/openui-forge 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-18", "2026-12-31"]
     y-axis "stars" 25 --> 31
     line [26, 27, 28, 29, 30, 30]
 ```
 
-2026-11-30 26 → 2026-12-29 30（+4）
+2026-12-01 26 → 2026-12-31 30（+4）
 
 
 ---

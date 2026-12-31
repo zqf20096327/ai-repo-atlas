@@ -1,6 +1,6 @@
 # shengchaochen82/Awesome-Foundation-Models-for-Weather-and-Climate
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 302 · Python · 推送 2026-12-28 · [GitHub](https://github.com/shengchaochen82/Awesome-Foundation-Models-for-Weather-and-Climate) · 组织维护
 
 **天气与气候基础模型研究资源清单：论文、数据集与基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shengchaochen82/Awesome-Foundation-Models-for-Weather-and-Climate 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-31"]
     y-axis "stars" 301 --> 303
     line [302, 302]
 ```
 
-2026-12-27 302 → 2026-12-29 302（+0）
+2026-12-27 302 → 2026-12-31 302（+0）
 
 
 ---

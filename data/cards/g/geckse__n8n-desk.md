@@ -1,6 +1,6 @@
 # geckse/n8n-desk
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 84 · TypeScript · NOASSERTION · 推送 2026-07-08 · [GitHub](https://github.com/geckse/n8n-desk) · [官网](https://n8n-desk.app) · 个人维护
 
 **n8n 的桌面/移动伴侣应用：对话式触发与编排 n8n 工作流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "geckse/n8n-desk 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 82 --> 85
     line [83, 84, 84]
 ```
 
-2026-11-30 83 → 2026-12-29 84（+1）
+2026-12-01 83 → 2026-12-31 84（+1）
 
 
 ---

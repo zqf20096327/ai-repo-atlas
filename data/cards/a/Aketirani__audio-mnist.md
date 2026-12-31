@@ -1,6 +1,6 @@
 # Aketirani/audio-mnist
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · 推送 2026-12-27 · [GitHub](https://github.com/Aketirani/audio-mnist) · 个人维护
 
 **从音频特征识别说话人性别的机器学习项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Aketirani/audio-mnist 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-26 12 → 2026-12-29 12（+0）
+2026-12-26 12 → 2026-12-31 12（+0）
 
 
 ---

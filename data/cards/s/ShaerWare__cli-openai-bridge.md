@@ -1,6 +1,6 @@
 # ShaerWare/cli-openai-bridge
 
-⭐ 5 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ShaerWare/cli-openai-bridge) · [官网](https://ai-sekretar24.ru/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ShaerWare/cli-openai-bridge) · [官网](https://ai-sekretar24.ru/) · 个人维护
 
 **把 Claude Code/Gemini CLI 等封装为 OpenAI 兼容 API 的桥接服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ShaerWare/cli-openai-bridge 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-31"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-26 4 → 2026-12-30 5（+1）
+2026-12-26 4 → 2026-12-31 5（+1）
 
 
 ---

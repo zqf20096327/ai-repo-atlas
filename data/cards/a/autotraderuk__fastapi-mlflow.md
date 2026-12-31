@@ -1,6 +1,6 @@
 # autotraderuk/fastapi-mlflow
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/autotraderuk/fastapi-mlflow) · 组织维护
 
 **给开发者提供 MLflow 模型的 FastAPI JSON API 封装**
 
@@ -11,7 +11,7 @@ Python 库，用 build_app 将本地或远程加载的 MLflow pyfunc 模型包�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Python 库，用 build_app 将本地或远程加载的 MLflow pyfunc 模型包�
 ```mermaid
 xychart-beta
     title "autotraderuk/fastapi-mlflow 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

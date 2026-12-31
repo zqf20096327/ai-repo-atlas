@@ -47,12 +47,12 @@ openRocode 是一个开源 agent harness，把机器人控制转化为'3D comput
 ```mermaid
 xychart-beta
     title "wrencanfly/openRocode 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-26", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-12-01 12 → 2026-12-30 13（+1）
+2026-12-02 12 → 2026-12-31 13（+1）
 
 
 ---

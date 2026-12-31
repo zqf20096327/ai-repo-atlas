@@ -1,6 +1,6 @@
 # microsoft/deepRAG
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 105 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/deepRAG) · 组织维护
 
 **扩展经典向量检索 RAG 的实验性检索增强项目**
 
@@ -11,7 +11,7 @@ deepRAG 项目在经典基于向量数据库的检索之外，引入其他搜索
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ deepRAG 项目在经典基于向量数据库的检索之外，引入其他搜索
 ```mermaid
 xychart-beta
     title "microsoft/deepRAG 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 104 --> 106
     line [105, 105]
 ```
 
-2026-11-30 105 → 2026-12-29 105（+0）
+2026-12-01 105 → 2026-12-31 105（+0）
 
 
 ---

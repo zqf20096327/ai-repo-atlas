@@ -1,6 +1,6 @@
 # microsoft/crap4csharp
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · C# · CC0-1.0 · 推送 2026-09-09 · [GitHub](https://github.com/microsoft/crap4csharp) · 组织维护
 
 **C# 项目的 CRAP 代码质量度量工具（复杂度×覆盖率）**
 
@@ -11,7 +11,7 @@ crap4java 的 C# 独立移植版，计算 C# 代码成员（方法、属性访�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ crap4java 的 C# 独立移植版，计算 C# 代码成员（方法、属性访�
 ```mermaid
 xychart-beta
     title "microsoft/crap4csharp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

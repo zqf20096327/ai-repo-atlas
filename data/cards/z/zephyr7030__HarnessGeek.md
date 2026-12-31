@@ -1,6 +1,6 @@
 # zephyr7030/HarnessGeek
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/zephyr7030/HarnessGeek) · 个人维护 · 中文 README
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/zephyr7030/HarnessGeek) · 个人维护 · 中文 README
 
 **给刷机用户的 root AI 智能体：手机上执行脚本/操作应用/改 APK**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zephyr7030/HarnessGeek 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    title "zephyr7030/HarnessGeek 星数(近 4 点)"
+    x-axis ["2026-12-06", "2026-12-20", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-06 3 → 2026-12-30 5（+2）
+2026-12-06 3 → 2026-12-31 6（+3）
 
 
 ---

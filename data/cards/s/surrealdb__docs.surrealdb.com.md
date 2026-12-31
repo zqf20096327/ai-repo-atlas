@@ -1,6 +1,6 @@
 # surrealdb/docs.surrealdb.com
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 124 · MDX · 推送 2026-12-30 · [GitHub](https://github.com/surrealdb/docs.surrealdb.com) · [官网](https://surrealdb.com/docs/surrealdb) · 组织维护
 
 **SurrealDB 官方文档站点的源码仓库，供开发者查阅与贡献文档**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "surrealdb/docs.surrealdb.com 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 122 --> 125
     line [123, 124, 124]
 ```
 
-2026-11-30 123 → 2026-12-29 124（+1）
+2026-12-01 123 → 2026-12-31 124（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # luttje/mermaid-gpt
 
-⭐ 18 · Svelte · MIT · 推送 2026-12-07 · [GitHub](https://github.com/luttje/mermaid-gpt) · [官网](https://luttje.github.io/mermaid-gpt/) · 个人维护
+⭐ 18 · Svelte · MIT · 推送 2026-12-30 · [GitHub](https://github.com/luttje/mermaid-gpt) · [官网](https://luttje.github.io/mermaid-gpt/) · 个人维护
 
 **用自然语言描述生成 Mermaid ER 图与类图的网页工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "luttje/mermaid-gpt 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-01 18 → 2026-12-30 18（+0）
+2026-12-02 18 → 2026-12-31 18（+0）
 
 
 ---

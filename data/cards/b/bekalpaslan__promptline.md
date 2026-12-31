@@ -1,6 +1,6 @@
 # bekalpaslan/promptline
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/bekalpaslan/promptline) · [官网](https://promptline.cc) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/bekalpaslan/promptline) · [官网](https://promptline.cc) · 个人维护
 
 **全局热键提示词库：开发者一键向 AI 工具粘贴常用 prompt**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bekalpaslan/promptline 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-30"]
+    x-axis ["2026-12-07", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-07 15 → 2026-12-30 15（+0）
+2026-12-07 15 → 2026-12-31 15（+0）
 
 
 ---

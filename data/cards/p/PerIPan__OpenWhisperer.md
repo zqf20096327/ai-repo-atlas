@@ -41,6 +41,18 @@
 > L22: You use your coding agent — **Claude Code, Codex, Antigravity, or Pi** — normally. After a turn you dictated by voi
 > L24: Everything runs on your Mac — no cloud APIs; nothing you say or type leaves your machine. The only network traffic 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PerIPan/OpenWhisperer 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `63085006e6bc` · [字段定义](../../DATASET.md)*

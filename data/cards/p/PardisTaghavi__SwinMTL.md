@@ -1,6 +1,6 @@
 # PardisTaghavi/SwinMTL
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 50 · Jupyter Notebook · GPL-3.0 · 推送 2026-09-13 · [GitHub](https://github.com/PardisTaghavi/SwinMTL) · [官网](https://pardistaghavi.github.io/#swinmtl) · 组织维护
 
 **单目图像同时做深度估计与语义分割的多任务学习框架**
 
@@ -11,7 +11,7 @@ IROS 2024 论文的官方代码库：基于 Swin Transformer 的共享架构多�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ IROS 2024 论文的官方代码库：基于 Swin Transformer 的共享架构多�
 ```mermaid
 xychart-beta
     title "PardisTaghavi/SwinMTL 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-30 50 → 2026-12-29 50（+0）
+2026-12-01 50 → 2026-12-31 50（+0）
 
 
 ---

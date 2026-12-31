@@ -1,6 +1,6 @@
 # ing-bank/popmon
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 514 · Python · MIT · 推送 2026-01-09 · [GitHub](https://github.com/ing-bank/popmon) · [官网](https://popmon.readthedocs.io/) · 组织维护
 
 **监测 Pandas/Spark 数据集稳定性的 Python 库，检测数据漂移并告警**
 
@@ -11,7 +11,7 @@ popmon 按时间切片对特征生成分箱直方图，用统计检验比较各�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ popmon 按时间切片对特征生成分箱直方图，用统计检验比较各�
 ```mermaid
 xychart-beta
     title "ing-bank/popmon 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 511 --> 514
-    line [512, 513, 513]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
+    y-axis "stars" 511 --> 515
+    line [512, 513, 514]
 ```
 
-2026-11-30 512 → 2026-12-29 513（+1）
+2026-12-01 512 → 2026-12-31 514（+2）
 
 
 ---

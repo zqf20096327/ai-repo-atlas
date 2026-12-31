@@ -1,6 +1,6 @@
 # microsoft/Aion-Instruct-Preview-Sample
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 52 · PowerShell · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/microsoft/Aion-Instruct-Preview-Sample) · 组织维护
 
 **Windows Copilot+ PC 上运行 Aion Instruct 端侧模型的示例聊天应用**
 
@@ -11,7 +11,7 @@ WinUI 3 桌面示例应用，在 ARM64 Snapdragon、x64 Intel Lunar Lake 与 x64
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ WinUI 3 桌面示例应用，在 ARM64 Snapdragon、x64 Intel Lunar Lake 与 x64
 ```mermaid
 xychart-beta
     title "microsoft/Aion-Instruct-Preview-Sample 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-24", "2026-12-31"]
     y-axis "stars" 47 --> 53
     line [48, 51, 52, 52]
 ```
 
-2026-11-30 48 → 2026-12-29 52（+4）
+2026-12-01 48 → 2026-12-31 52（+4）
 
 
 ---

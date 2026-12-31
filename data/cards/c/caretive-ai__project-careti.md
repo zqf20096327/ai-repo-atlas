@@ -1,6 +1,6 @@
 # caretive-ai/project-careti
 
-⭐ 48 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/caretive-ai/project-careti) · [官网](https://careti.ai) · 组织维护 · 中文 README
+⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/caretive-ai/project-careti) · [官网](https://careti.ai) · 组织维护 · 中文 README
 
 **兼容 Cline 设置的 VS Code AI 编程 Agent 扩展**
 
@@ -45,12 +45,12 @@ VS Code 扩展形式的 AI 编程代理，兼容 Cline 的设置与账号，用�
 ```mermaid
 xychart-beta
     title "caretive-ai/project-careti 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-31"]
     y-axis "stars" 46 --> 49
     line [47, 48, 48]
 ```
 
-2026-12-01 47 → 2026-12-30 48（+1）
+2026-12-02 47 → 2026-12-31 48（+1）
 
 
 ---

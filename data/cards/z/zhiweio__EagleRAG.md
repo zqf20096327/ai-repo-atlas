@@ -1,6 +1,6 @@
 # zhiweio/EagleRAG
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 31 · Python · Apache-2.0 · 推送 2026-07-25 · [GitHub](https://github.com/zhiweio/EagleRAG) · [官网](https://zhiweio.github.io/EagleRAG/) · 组织维护 · 中文 README
 
 **给企业的多租户多模态 RAG 平台：语义+视觉双路检索并带引用生成**
 
@@ -11,7 +11,7 @@ Eagle-RAG 是面向企业场景的 RAG 平台：接入 PDF、Office、扫描件�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Eagle-RAG 是面向企业场景的 RAG 平台：接入 PDF、Office、扫描件�
 ```mermaid
 xychart-beta
     title "zhiweio/EagleRAG 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

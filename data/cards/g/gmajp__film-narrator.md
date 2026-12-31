@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gmajp/film-narrator 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
+    title "gmajp/film-narrator 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 7
-    line [3, 6]
+    line [3, 6, 6]
 ```
 
-2026-12-27 3 → 2026-12-30 6（+3）
+2026-12-27 3 → 2026-12-31 6（+3）
 
 
 ---

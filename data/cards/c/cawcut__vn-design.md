@@ -1,6 +1,6 @@
 # cawcut/vn-design
 
-⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/cawcut/vn-design) · [官网](https://www.vlognow.me) · 个人维护
+⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/cawcut/vn-design) · [官网](https://www.vlognow.me) · 个人维护
 
 **让 AI agent 在 VN 剪辑软件中生成可编辑视频项目的开源技能**
 
@@ -46,13 +46,13 @@ VN-Design 是一个开放源码的 agent 技能（Apache-2.0），通过 VN（Vl
 
 ```mermaid
 xychart-beta
-    title "cawcut/vn-design 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 2 --> 9
-    line [3, 4, 5, 6, 8]
+    title "cawcut/vn-design 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 10
+    line [3, 4, 5, 6, 8, 9]
 ```
 
-2026-12-18 3 → 2026-12-30 8（+5）
+2026-12-18 3 → 2026-12-31 9（+6）
 
 
 ---

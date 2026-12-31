@@ -1,6 +1,6 @@
 # demo112/yunqu-ai-skills
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 62 · HTML · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/demo112/yunqu-ai-skills) · [官网](https://demo112.github.io/yunqu-ai-skills/) · 个人维护 · 中文 README
 
 **面向中国开发者与营销人员的 15 个付费 Claude 技能包目录**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "demo112/yunqu-ai-skills 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 55 --> 62
-    line [56, 57, 59, 60, 61, 61]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 55 --> 63
+    line [56, 57, 59, 60, 61, 62]
 ```
 
-2026-11-30 56 → 2026-12-29 61（+5）
+2026-12-01 56 → 2026-12-31 62（+6）
 
 
 ---

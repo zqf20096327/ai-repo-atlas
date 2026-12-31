@@ -1,6 +1,6 @@
 # Bokichoy/BananaFlow-ZHO
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · TypeScript · 推送 2026-10-14 · [GitHub](https://github.com/Bokichoy/BananaFlow-ZHO) · 个人维护
 
 **面向普通用户的任务自动化桌面应用，基于 Nano Banana 与 Veo3 模型**
 
@@ -43,12 +43,12 @@ README 自述为跨平台桌面应用，运行于 Windows 10+、macOS 10.15+ 与
 ```mermaid
 xychart-beta
     title "Bokichoy/BananaFlow-ZHO 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # nintendoitsaso-wq/coregold-agentic-shopping-amazon-instinct-3ds-fx-guide
 
-⭐ 25 · 推送 2026-12-23 · [GitHub](https://github.com/nintendoitsaso-wq/coregold-agentic-shopping-amazon-instinct-3ds-fx-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 31 · 推送 2026-12-23 · [GitHub](https://github.com/nintendoitsaso-wq/coregold-agentic-shopping-amazon-instinct-3ds-fx-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向海淘新手讲解 3DS 验证与多币种折算的 CoreGold 使用教程文章**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nintendoitsaso-wq/coregold-agentic-shopping-amazon-instinct-3ds-fx-guide 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 10 --> 26
-    line [11, 15, 25]
+    title "nintendoitsaso-wq/coregold-agentic-shopping-amazon-instinct-3ds-fx-guide 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 33
+    line [11, 15, 25, 31]
 ```
 
-2026-12-24 11 → 2026-12-30 25（+14）
+2026-12-24 11 → 2026-12-31 31（+20）
 
 
 ---

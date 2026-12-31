@@ -1,6 +1,6 @@
 # undertheseanlp/underthesea
 
-⭐ 1,833 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/undertheseanlp/underthesea) · [官网](http://undertheseanlp.com) · 组织维护
+⭐ 1,836 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/undertheseanlp/underthesea) · [官网](http://undertheseanlp.com) · 组织维护
 
 **面向开发者的越南语 NLP 与多供应商 AI Agent 工具包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "undertheseanlp/underthesea 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 1821 --> 1834
-    line [1822, 1823, 1824, 1828, 1830, 1831, 1833, 1833]
+    title "undertheseanlp/underthesea 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 1822 --> 1837
+    line [1823, 1824, 1828, 1830, 1831, 1833, 1836]
 ```
 
-2026-12-01 1,822 → 2026-12-30 1,833（+11）
+2026-12-02 1,823 → 2026-12-31 1,836（+13）
 
 
 ---

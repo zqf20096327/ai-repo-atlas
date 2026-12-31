@@ -1,6 +1,6 @@
 # laxmimerit/RAGWire
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-08-14 · [GitHub](https://github.com/laxmimerit/RAGWire) · [官网](https://laxmimerit.github.io/RAGWire/) · 个人维护
 
 **面向开发者的生产级 RAG 工具包：文档摄取、Qdrant 存储与检索**
 
@@ -11,7 +11,7 @@ Python 工具包，用几行代码构建 RAG 管线：经 MarkItDown 摄取 PDF/
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Python 工具包，用几行代码构建 RAG 管线：经 MarkItDown 摄取 PDF/
 ```mermaid
 xychart-beta
     title "laxmimerit/RAGWire 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-30 51 → 2026-12-29 51（+0）
+2026-12-01 51 → 2026-12-31 51（+0）
 
 
 ---

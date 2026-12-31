@@ -1,6 +1,6 @@
 # rxavier/poniard
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 143 · Python · MIT · 推送 2026-08-03 · [GitHub](https://github.com/rxavier/poniard) · [官网](https://rxavier.github.io/poniard/) · 个人维护
 
 **scikit-learn 多模型诊断与基准对比的配套库**
 
@@ -11,7 +11,7 @@ Poniard 是围绕 scikit-learn 的多模型诊断库：同一折上交叉验证�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Poniard 是围绕 scikit-learn 的多模型诊断库：同一折上交叉验证�
 ```mermaid
 xychart-beta
     title "rxavier/poniard 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 142 --> 144
     line [143, 143]
 ```
 
-2026-11-30 143 → 2026-12-29 143（+0）
+2026-12-01 143 → 2026-12-31 143（+0）
 
 
 ---

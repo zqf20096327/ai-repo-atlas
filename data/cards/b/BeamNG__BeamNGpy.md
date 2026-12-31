@@ -1,6 +1,6 @@
 # BeamNG/BeamNGpy
 
-⭐ 414 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/BeamNG/BeamNGpy) · [官网](https://beamng.tech) · 组织维护
+⭐ 415 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/BeamNG/BeamNGpy) · [官网](https://beamng.tech) · 组织维护
 
 **为 BeamNG.tech 仿真器提供 Python 远程控制接口的官方库**
 
@@ -45,13 +45,13 @@ BeamNGpy 是 BeamNG 公司提供的官方 Python 库，通过客户端-服务器
 
 ```mermaid
 xychart-beta
-    title "BeamNG/BeamNGpy 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 407 --> 415
-    line [408, 409, 410, 409, 410, 411, 413, 414, 414]
+    title "BeamNG/BeamNGpy 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 408 --> 416
+    line [409, 410, 409, 410, 411, 413, 414, 415]
 ```
 
-2026-12-01 408 → 2026-12-30 414（+6）
+2026-12-02 409 → 2026-12-31 415（+6）
 
 
 ---

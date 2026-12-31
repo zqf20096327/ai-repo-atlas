@@ -1,6 +1,6 @@
 # Miragon/design-iq
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Miragon/design-iq) · [官网](https://design.miragon.ai) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Miragon/design-iq) · [官网](https://design.miragon.ai) · 组织维护
 
 **给团队提供基于 Git 的实时协作建模工作区，AI 经 MCP 参与编辑**
 
@@ -46,13 +46,13 @@ designIQ 是一个 Git-native 协作建模平台：BPMN、DMN、Wardley Maps、T
 
 ```mermaid
 xychart-beta
-    title "Miragon/design-iq 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-20", "2026-12-30"]
+    title "Miragon/design-iq 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-20", "2026-12-30", "2026-12-31"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12, 11]
+    line [10, 11, 12, 11, 11]
 ```
 
-2026-12-01 10 → 2026-12-30 11（+1）
+2026-12-02 10 → 2026-12-31 11（+1）
 
 
 ---

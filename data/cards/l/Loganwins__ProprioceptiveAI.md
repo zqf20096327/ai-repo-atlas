@@ -1,6 +1,6 @@
 # Loganwins/ProprioceptiveAI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Loganwins/ProprioceptiveAI) · [官网](https://www.proprioceptiveai.com) · 个人维护
 
 **本地 LLM 置信度可视化与行为探测工具：查看模型内部并转向**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Loganwins/ProprioceptiveAI 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-07", "2026-12-31"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-12-07 36 → 2026-12-29 36（+0）
+2026-12-07 36 → 2026-12-31 36（+0）
 
 
 ---

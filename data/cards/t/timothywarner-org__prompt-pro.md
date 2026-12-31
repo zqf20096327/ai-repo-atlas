@@ -1,6 +1,6 @@
 # timothywarner-org/prompt-pro
 
-⭐ 51 · PowerShell · MIT · 推送 2026-06-16 · [GitHub](https://github.com/timothywarner-org/prompt-pro) · [官网](https://techtrainertim.com) · 个人维护
+⭐ 50 · PowerShell · MIT · 推送 2026-06-16 · [GitHub](https://github.com/timothywarner-org/prompt-pro) · [官网](https://techtrainertim.com) · 个人维护
 
 **面向商业人士的 AI 提示词工程课程讲义（O'Reilly）**
 
@@ -44,12 +44,12 @@ O'Reilly Live Learning 课程 "How to Prompt Like a Pro" 的配套仓库，讲�
 ```mermaid
 xychart-beta
     title "timothywarner-org/prompt-pro 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-19", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-19", "2026-12-31"]
     y-axis "stars" 49 --> 52
-    line [50, 51, 51]
+    line [50, 51, 50]
 ```
 
-2026-12-01 50 → 2026-12-30 51（+1）
+2026-12-02 50 → 2026-12-31 50（+0）
 
 
 ---

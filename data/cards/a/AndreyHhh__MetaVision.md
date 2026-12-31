@@ -1,6 +1,6 @@
 # AndreyHhh/MetaVision
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 78 · Java · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AndreyHhh/MetaVision) · [官网](https://lycurg.com/page_soft_MetaVisionAI_start.htm) · 组织维护
 
 **内嵌桌面的 1C AI 代理：读取配置后写代码、审计与改 СКД**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AndreyHhh/MetaVision 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-10", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-05", "2026-12-10", "2026-12-25", "2026-12-31"]
     y-axis "stars" 73 --> 79
     line [74, 77, 78, 78]
 ```
 
-2026-12-05 74 → 2026-12-29 78（+4）
+2026-12-05 74 → 2026-12-31 78（+4）
 
 
 ---

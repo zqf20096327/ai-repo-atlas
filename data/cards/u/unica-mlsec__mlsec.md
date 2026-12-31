@@ -1,6 +1,6 @@
 # unica-mlsec/mlsec
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 237 · Jupyter Notebook · 推送 2026-12-11 · [GitHub](https://github.com/unica-mlsec/mlsec) · [官网](https://unica-mlsec.github.io/mlsec/) · 组织维护
 
 **卡利亚里大学机器学习安全课程资料库（PhD/MSc）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "unica-mlsec/mlsec 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-31"]
     y-axis "stars" 233 --> 238
     line [234, 235, 236, 237, 237]
 ```
 
-2026-11-30 234 → 2026-12-29 237（+3）
+2026-12-01 234 → 2026-12-31 237（+3）
 
 
 ---

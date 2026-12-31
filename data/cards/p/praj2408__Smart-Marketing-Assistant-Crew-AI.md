@@ -1,6 +1,6 @@
 # praj2408/Smart-Marketing-Assistant-Crew-AI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 36 · Python · 推送 2026-06-29 · [GitHub](https://github.com/praj2408/Smart-Marketing-Assistant-Crew-AI) · 个人维护
 
 **用 CrewAI 多智能体自动化 Instagram 营销流程的项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "praj2408/Smart-Marketing-Assistant-Crew-AI 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-30 36 → 2026-12-29 36（+0）
+2026-12-01 36 → 2026-12-31 36（+0）
 
 
 ---

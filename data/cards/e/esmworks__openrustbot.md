@@ -1,6 +1,6 @@
 # esmworks/openrustbot
 
-⭐ 16 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/esmworks/openrustbot) · [官网](https://www.openrustbot.com) · 个人维护
+⭐ 19 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/esmworks/openrustbot) · [官网](https://www.openrustbot.com) · 个人维护
 
 **自托管 AI 机器人团队应用：多端触达、Claude Code 等驱动**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "esmworks/openrustbot 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 11 --> 17
-    line [12, 16]
+    title "esmworks/openrustbot 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 11 --> 20
+    line [12, 16, 19]
 ```
 
-2026-12-28 12 → 2026-12-30 16（+4）
+2026-12-28 12 → 2026-12-31 19（+7）
 
 
 ---

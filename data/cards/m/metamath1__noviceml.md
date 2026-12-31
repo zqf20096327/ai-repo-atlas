@@ -1,6 +1,6 @@
 # metamath1/noviceml
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 41 · Jupyter Notebook · 推送 2026-05-22 · [GitHub](https://github.com/metamath1/noviceml) · 个人维护
 
 **机器学习/深度学习基础数学书籍的示例代码与网页演示仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "metamath1/noviceml 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

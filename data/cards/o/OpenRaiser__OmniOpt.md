@@ -1,6 +1,6 @@
 # OpenRaiser/OmniOpt
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 39 · Python · 推送 2026-07-07 · [GitHub](https://github.com/OpenRaiser/OmniOpt) · [官网](https://openraiser.github.io/OmniOpt/) · 组织维护 · 中文 README
 
 **面向 LLM 预训练的现代优化器两阶段评测基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OpenRaiser/OmniOpt 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 39（+0）
 
 
 ---

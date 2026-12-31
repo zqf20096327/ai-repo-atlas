@@ -1,6 +1,6 @@
 # samuelstjean/nlsam
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/samuelstjean/nlsam) · 个人维护
 
 **扩散 MRI 去噪算法 NLSAM 的参考实现**
 
@@ -11,7 +11,7 @@ Non Local Spatial and Angular Matching (NLSAM) 去噪算法的参考实现，面
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Non Local Spatial and Angular Matching (NLSAM) 去噪算法的参考实现，面
 ```mermaid
 xychart-beta
     title "samuelstjean/nlsam 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-31 25（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # imdeepmind/NeuralPy
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 78 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/imdeepmind/NeuralPy) · [官网](https://neuralpy.imdeepmind.com/) · 个人维护
 
 **基于 PyTorch 的类 Keras 高层深度学习库**
 
@@ -11,7 +11,7 @@ NeuralPy 是一个纯 Python 编写的深度学习库，在 PyTorch 之上提供
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NeuralPy 是一个纯 Python 编写的深度学习库，在 PyTorch 之上提供
 ```mermaid
 xychart-beta
     title "imdeepmind/NeuralPy 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-11-30 78 → 2026-12-29 78（+0）
+2026-12-01 78 → 2026-12-31 78（+0）
 
 
 ---

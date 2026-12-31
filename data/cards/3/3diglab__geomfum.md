@@ -1,6 +1,6 @@
 # 3diglab/geomfum
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 70 · Python · MIT · 推送 2026-06-26 · [GitHub](https://github.com/3diglab/geomfum) · [官网](https://3diglab.github.io/geomfum.github.io/index.html) · 组织维护
 
 **面向科研的函数映射几何处理与机器学习 Python 库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "3diglab/geomfum 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-11-30 70 → 2026-12-29 70（+0）
+2026-12-01 70 → 2026-12-31 70（+0）
 
 
 ---

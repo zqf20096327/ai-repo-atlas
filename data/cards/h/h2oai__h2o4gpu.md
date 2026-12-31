@@ -1,6 +1,6 @@
 # h2oai/h2o4gpu
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 466 · C++ · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/h2oai/h2o4gpu) · 组织维护
 
 **H2O.ai 的 GPU 机器学习求解器库，可替换 scikit-learn**
 
@@ -11,7 +11,7 @@ H2O4GPU 是 H2O.ai 维护的 GPU 求解器集合，提供 Python 与 R 两种 AP
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ H2O4GPU 是 H2O.ai 维护的 GPU 求解器集合，提供 Python 与 R 两种 AP
 ```mermaid
 xychart-beta
     title "h2oai/h2o4gpu 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 465 --> 468
     line [467, 466, 466]
 ```
 
-2026-11-30 467 → 2026-12-29 466（-1）
+2026-12-01 467 → 2026-12-31 466（-1）
 
 
 ---

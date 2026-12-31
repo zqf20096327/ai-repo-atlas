@@ -1,6 +1,6 @@
 # rexleimo/aios
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 64 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/rexleimo/aios) · [官网](https://cli.rexai.top/) · 个人维护 · 中文 README
 
 **给 AI 编码 agent 加跨会话记忆与多 agent 协调的本地控制层**
 
@@ -11,7 +11,7 @@ AIOS 是本地运行的 agent 控制平面，构建在用户已有的编码 CLI�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ AIOS 是本地运行的 agent 控制平面，构建在用户已有的编码 CLI�
 ```mermaid
 xychart-beta
     title "rexleimo/aios 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-16", "2026-12-31"]
     y-axis "stars" 61 --> 65
     line [62, 63, 64, 64]
 ```
 
-2026-11-30 62 → 2026-12-29 64（+2）
+2026-12-01 62 → 2026-12-31 64（+2）
 
 
 ---

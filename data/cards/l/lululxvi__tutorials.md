@@ -1,6 +1,6 @@
 # lululxvi/tutorials
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 232 · Jupyter Notebook · 推送 2026-03-21 · [GitHub](https://github.com/lululxvi/tutorials) · 个人维护 · 中文 README
 
 **深度学习/Python/DPD 教程讲稿清单，供学习者查阅**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lululxvi/tutorials 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 231 --> 233
     line [232, 232]
 ```
 
-2026-11-30 232 → 2026-12-29 232（+0）
+2026-12-01 232 → 2026-12-31 232（+0）
 
 
 ---

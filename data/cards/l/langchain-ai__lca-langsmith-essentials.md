@@ -1,6 +1,6 @@
 # langchain-ai/lca-langsmith-essentials
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Python · 推送 2026-12-02 · [GitHub](https://github.com/langchain-ai/lca-langsmith-essentials) · 组织维护
 
 **LangSmith Essentials 课程仓库：用披萨店 Agent 学链路追踪与评测**
 
@@ -45,12 +45,12 @@ LangChain Academy 的 LangSmith Essentials 课程配套练习仓库，围绕一�
 ```mermaid
 xychart-beta
     title "langchain-ai/lca-langsmith-essentials 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-02", "2026-12-20", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-02 10 → 2026-12-29 11（+1）
+2026-12-02 10 → 2026-12-31 11（+1）
 
 
 ---

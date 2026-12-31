@@ -1,6 +1,6 @@
 # Cheng-Lin-Li/MachineLearning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Jupyter Notebook · GPL-3.0 · 推送 2026-10-16 · [GitHub](https://github.com/Cheng-Lin-Li/MachineLearning) · [官网](https://cheng-lin-li.github.io/MachineLearning) · 个人维护
 
 **Python 3 实现的基础机器学习算法演示程序集合**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Cheng-Lin-Li/MachineLearning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

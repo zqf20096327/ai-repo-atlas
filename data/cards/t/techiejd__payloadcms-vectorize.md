@@ -1,6 +1,6 @@
 # techiejd/payloadcms-vectorize
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 98 · TypeScript · MIT · 推送 2026-06-22 · [GitHub](https://github.com/techiejd/payloadcms-vectorize) · [官网](http://npmjs.com/package/payloadcms-vectorize) · 个人维护
 
 **为 Payload CMS 3.0 集合提供向量搜索的插件，用于构建 RAG**
 
@@ -11,7 +11,7 @@ Payload CMS 3.x 的插件，将集合内容向量化以支持语义搜索与 RAG
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Payload CMS 3.x 的插件，将集合内容向量化以支持语义搜索与 RAG
 ```mermaid
 xychart-beta
     title "techiejd/payloadcms-vectorize 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 97 --> 99
     line [98, 98]
 ```
 
-2026-11-30 98 → 2026-12-29 98（+0）
+2026-12-01 98 → 2026-12-31 98（+0）
 
 
 ---

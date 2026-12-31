@@ -1,6 +1,6 @@
 # Mxbonn/MLRF
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 96 · Python · 推送 2026-05-12 · [GitHub](https://github.com/Mxbonn/MLRF) · [官网](https://mlrf.pages.dev) · 个人维护
 
 **机器学习论文记忆闪卡合集，配合 Anki/Obsidian 使用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mxbonn/MLRF 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 95 --> 97
     line [96, 96]
 ```
 
-2026-11-30 96 → 2026-12-29 96（+0）
+2026-12-01 96 → 2026-12-31 96（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # kyegomez/tree-of-thoughts
 
-⭐ 4,595 · Python · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/kyegomez/tree-of-thoughts) · [官网](https://discord.gg/qUtxnK2NMf) · 个人维护
+⭐ 4,592 · Python · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/kyegomez/tree-of-thoughts) · [官网](https://discord.gg/qUtxnK2NMf) · 个人维护
 
 **Tree of Thoughts 推理搜索的即插即用实现**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kyegomez/tree-of-thoughts 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 4592 --> 4596
-    line [4594, 4593, 4595, 4594, 4595, 4594, 4595, 4594, 4595, 4595]
+    title "kyegomez/tree-of-thoughts 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 4591 --> 4596
+    line [4593, 4595, 4594, 4595, 4594, 4595, 4594, 4595, 4592]
 ```
 
-2026-12-01 4,594 → 2026-12-30 4,595（+1）
+2026-12-02 4,593 → 2026-12-31 4,592（-1）
 
 
 ---

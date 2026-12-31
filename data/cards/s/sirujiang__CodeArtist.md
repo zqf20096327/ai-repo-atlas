@@ -1,6 +1,6 @@
 # sirujiang/CodeArtist
 
-⭐ 58 · Python · 推送 2026-12-28 · [GitHub](https://github.com/sirujiang/CodeArtist) · [官网](https://sirujiang.github.io/CodeArtist/) · 组织维护
+⭐ 69 · Python · 推送 2026-12-28 · [GitHub](https://github.com/sirujiang/CodeArtist) · [官网](https://sirujiang.github.io/CodeArtist/) · 组织维护
 
 **将绘画风格转为可复用 Python 代码的绘制引擎，供 AI agent 生成插画与动画**
 
@@ -45,13 +45,13 @@ CodeArtist 把绘画风格编码为可复用的 Python 渲染代码：场景定�
 
 ```mermaid
 xychart-beta
-    title "sirujiang/CodeArtist 星数(近 6 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 63
-    line [4, 5, 7, 11, 12, 58]
+    title "sirujiang/CodeArtist 星数(近 7 点)"
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 75
+    line [4, 5, 7, 11, 12, 58, 69]
 ```
 
-2026-12-18 4 → 2026-12-30 58（+54）
+2026-12-18 4 → 2026-12-31 69（+65）
 
 
 ---

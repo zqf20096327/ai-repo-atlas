@@ -1,6 +1,6 @@
 # lab-emi/OpenDPD
 
-⭐ 187 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/lab-emi/OpenDPD) · [官网](https://www.tudemi.com) · 组织维护
+⭐ 187 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/lab-emi/OpenDPD) · [官网](https://www.tudemi.com) · 组织维护
 
 **面向射频工程师的功放建模与数字预失真 PyTorch 训练框架**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "lab-emi/OpenDPD 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
+    title "lab-emi/OpenDPD 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-30", "2026-12-31"]
     y-axis "stars" 184 --> 188
-    line [185, 186, 187]
+    line [185, 186, 187, 187]
 ```
 
-2026-12-01 185 → 2026-12-30 187（+2）
+2026-12-02 185 → 2026-12-31 187（+2）
 
 
 ---

@@ -40,6 +40,18 @@ Pi 的 Go 移植：读取代码、编辑文件并运行测试，可在终端聊�
 > L3: **pi-go** is a Go port of Pi. It reads your code, edits files and runs tests. Use it in the terminal, open a Windows
 > L9: Download the binary for Windows, Linux or macOS. Extract it, put `pi` on your `PATH` and run `pi` in a trusted proje
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gonnafaraway/pi-go 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e57d4e8b3e78` · [字段定义](../../DATASET.md)*

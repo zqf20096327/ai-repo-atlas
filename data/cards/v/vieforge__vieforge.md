@@ -1,6 +1,6 @@
 # vieforge/vieforge
 
-⭐ 12 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/vieforge/vieforge) · [官网](https://vieforge.dev) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/vieforge/vieforge) · [官网](https://vieforge.dev) · 个人维护 · 中文 README
 
 **三层混合 Agent Harness：本地运行时压缩云 Agent Token 消耗**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "vieforge/vieforge 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    title "vieforge/vieforge 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
 ```
 
-2026-12-01 11 → 2026-12-30 12（+1）
+2026-12-02 12 → 2026-12-31 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ali-hey-0/audio-ai-field-guide
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 148 · MIT · 推送 2026-07-16 · [GitHub](https://github.com/Ali-hey-0/audio-ai-field-guide) · [官网](https://huggingface.co/learn/audio-course) · 个人维护
 
 **音频 AI 心智模型参考指南：从波形到语音系统全流程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ali-hey-0/audio-ai-field-guide 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-09", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-09", "2026-12-18", "2026-12-31"]
     y-axis "stars" 144 --> 149
     line [145, 146, 147, 148, 148]
 ```
 
-2026-11-30 145 → 2026-12-29 148（+3）
+2026-12-01 145 → 2026-12-31 148（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # MyOwnClone/nr_pong
 
-⭐ 4 · Jupyter Notebook · MIT · 推送 2026-12-26 · [GitHub](https://github.com/MyOwnClone/nr_pong) · [官网](https://myownclone.github.io/nr_pong/paper.html) · 个人维护
+⭐ 5 · Jupyter Notebook · MIT · 推送 2026-12-26 · [GitHub](https://github.com/MyOwnClone/nr_pong) · [官网](https://myownclone.github.io/nr_pong/paper.html) · 个人维护
 
 **用神经网络复刻 Pong 街机游戏的端到端研究与演示项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MyOwnClone/nr_pong 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-27 3 → 2026-12-30 4（+1）
+2026-12-27 3 → 2026-12-31 5（+2）
 
 
 ---

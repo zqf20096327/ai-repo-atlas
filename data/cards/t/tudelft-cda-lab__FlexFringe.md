@@ -1,6 +1,6 @@
 # tudelft-cda-lab/FlexFringe
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · C++ · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/tudelft-cda-lab/FlexFringe) · 组织维护
 
 **从轨迹学习确定性状态机的 C++ 状态合并框架**
 
@@ -11,7 +11,7 @@ FlexFringe（原 DFASAT）是 C++ 编写的灵活状态合并框架，用于从�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ FlexFringe（原 DFASAT）是 C++ 编写的灵活状态合并框架，用于从�
 ```mermaid
 xychart-beta
     title "tudelft-cda-lab/FlexFringe 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

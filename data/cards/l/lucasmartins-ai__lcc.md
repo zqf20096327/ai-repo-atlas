@@ -46,12 +46,12 @@ lcc（Local Context Compiler）针对 Claude Code、Codex CLI 等 coding agent �
 ```mermaid
 xychart-beta
     title "lucasmartins-ai/lcc 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-26", "2026-12-31"]
     y-axis "stars" 19 --> 23
     line [20, 21, 22, 22]
 ```
 
-2026-12-01 20 → 2026-12-30 22（+2）
+2026-12-02 20 → 2026-12-31 22（+2）
 
 
 ---

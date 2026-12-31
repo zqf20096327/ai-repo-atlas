@@ -1,6 +1,6 @@
 # tangkai-RS/AnytimeFormer
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 54 · Jupyter Notebook · 推送 2026-01-13 · [GitHub](https://github.com/tangkai-RS/AnytimeFormer) · [官网](https://doi.org/10.1016/j.rse.2025.115120) · 组织维护
 
 **融合不规则 SAR-光学时序、重建任意时刻地表反射率的深度学习模型**
 
@@ -46,12 +46,12 @@ AnytimeFormer 是发表于 Remote Sensing of Environment 的遥感时序重建�
 ```mermaid
 xychart-beta
     title "tangkai-RS/AnytimeFormer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 52 --> 55
     line [53, 54, 54]
 ```
 
-2026-11-30 53 → 2026-12-29 54（+1）
+2026-12-01 53 → 2026-12-31 54（+1）
 
 
 ---

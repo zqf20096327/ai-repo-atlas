@@ -1,6 +1,6 @@
 # sonsuzdongu/qutai
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/sonsuzdongu/qutai) · [官网](https://qutai.sonsuzdongu.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向手机用户的代理型 AI 浏览器：代填表、购物、预订与调研**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

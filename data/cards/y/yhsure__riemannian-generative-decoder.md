@@ -1,6 +1,6 @@
 # yhsure/riemannian-generative-decoder
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 24 · Jupyter Notebook · MIT · 推送 2026-04-28 · [GitHub](https://github.com/yhsure/riemannian-generative-decoder) · [官网](https://openreview.net/forum?id=vuPMXg1FDT) · 组织维护
 
 **流形上表示学习研究代码：仅用解码器学习流形值隐变量**
 
@@ -11,7 +11,7 @@ TMLR 2026 论文 Riemannian Generative Decoder 的官方代码库。方法：去
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ TMLR 2026 论文 Riemannian Generative Decoder 的官方代码库。方法：去
 ```mermaid
 xychart-beta
     title "yhsure/riemannian-generative-decoder 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-30 23 → 2026-12-29 24（+1）
+2026-12-01 23 → 2026-12-31 24（+1）
 
 
 ---

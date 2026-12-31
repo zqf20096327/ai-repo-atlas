@@ -1,6 +1,6 @@
 # dinoDanic/diny
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 134 · Go · MIT · 推送 2026-05-12 · [GitHub](https://github.com/dinoDanic/diny) · [官网](https://diny.run) · 个人维护
 
 **从暂存 diff 生成 git 提交信息的 CLI，无需 API key**
 
@@ -11,7 +11,7 @@ Go 编写的开源终端工具：读取 `git diff` 暂存变更，过滤 lockfil
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Go 编写的开源终端工具：读取 `git diff` 暂存变更，过滤 lockfil
 ```mermaid
 xychart-beta
     title "dinoDanic/diny 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 133 --> 135
     line [134, 134]
 ```
 
-2026-11-30 134 → 2026-12-29 134（+0）
+2026-12-01 134 → 2026-12-31 134（+0）
 
 
 ---

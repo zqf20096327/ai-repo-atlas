@@ -1,6 +1,6 @@
 # shumanhi/nullion
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/shumanhi/nullion) · [官网](https://www.nullion.ai) · 个人维护
 
 **在本地电脑运行的个人 AI 助手，代办网上研究、表单与定时任务**
 
@@ -11,7 +11,7 @@ Nullion 是一个跑在用户自己电脑上的开源 AI 助手（Apache 2.0，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Nullion 是一个跑在用户自己电脑上的开源 AI 助手（Apache 2.0，�
 ```mermaid
 xychart-beta
     title "shumanhi/nullion 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

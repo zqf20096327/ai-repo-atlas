@@ -1,6 +1,6 @@
 # Oscar-Williams/dsh-deepcanary
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 152 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Oscar-Williams/dsh-deepcanary) · [官网](https://www.npmjs.com/package/dsh-deepcanary) · 个人维护 · 中文 README
 
 **DeepSeek Harness 任务提醒插件：待办收件箱+本地/离席通知**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）的第三方插件，监视会话、子代理、审批/
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ DeepSeek Harness（DSH）的第三方插件，监视会话、子代理、审批/
 ```mermaid
 xychart-beta
     title "Oscar-Williams/dsh-deepcanary 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-16", "2026-12-20", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-16", "2026-12-20", "2026-12-25", "2026-12-31"]
     y-axis "stars" 149 --> 186
     line [183, 182, 161, 153, 152, 152]
 ```
 
-2026-11-30 183 → 2026-12-29 152（-31）
+2026-12-01 183 → 2026-12-31 152（-31）
 
 
 ---

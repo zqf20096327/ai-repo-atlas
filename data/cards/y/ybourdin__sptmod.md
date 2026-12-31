@@ -1,6 +1,6 @@
 # ybourdin/sptmod
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · 推送 2026-04-23 · [GitHub](https://github.com/ybourdin/sptmod) · [官网](https://ybourdin.github.io/sptmod/) · 个人维护
 
 **动态范围压缩建模的 PyTorch 深度学习模型（DAFx25 论文代码）**
 
@@ -45,12 +45,12 @@ DAFx 2025 论文《Empirical Results for Adjusting Truncated Backpropagation Thr
 ```mermaid
 xychart-beta
     title "ybourdin/sptmod 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

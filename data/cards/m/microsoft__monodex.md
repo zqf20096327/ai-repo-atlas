@@ -1,6 +1,6 @@
 # microsoft/monodex
 
-⭐ 19 · Rust · NOASSERTION · 推送 2026-07-30 · [GitHub](https://github.com/microsoft/monodex) · 组织维护
+⭐ 18 · Rust · NOASSERTION · 推送 2026-07-30 · [GitHub](https://github.com/microsoft/monodex) · 组织维护
 
 **面向 agent 的大型 monorepo 代码检索索引 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/monodex 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-31"]
     y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    line [18, 19, 18]
 ```
 
-2026-12-01 18 → 2026-12-30 19（+1）
+2026-12-02 18 → 2026-12-31 18（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "InternLM/Visual-ERM 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 66 --> 69
-    line [68, 67, 67]
+    title "InternLM/Visual-ERM 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 66 --> 68
+    line [67, 67]
 ```
 
-2026-12-01 68 → 2026-12-30 67（-1）
+2026-12-02 67 → 2026-12-31 67（+0）
 
 
 ---

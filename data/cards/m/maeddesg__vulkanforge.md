@@ -1,6 +1,6 @@
 # maeddesg/vulkanforge
 
-⭐ 28 · Rust · GPL-3.0 · 推送 2026-06-20 · [GitHub](https://github.com/maeddesg/vulkanforge) · 个人维护
+⭐ 29 · Rust · GPL-3.0 · 推送 2026-06-20 · [GitHub](https://github.com/maeddesg/vulkanforge) · 个人维护
 
 **面向 AMD RDNA4 GPU 的 Rust+Vulkan LLM 推理引擎，支持 GGUF 与原生 FP8**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "maeddesg/vulkanforge 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-19", "2026-12-30"]
-    y-axis "stars" 24 --> 29
-    line [25, 26, 27, 28]
+    title "maeddesg/vulkanforge 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-19", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 24 --> 30
+    line [25, 26, 27, 28, 29]
 ```
 
-2026-12-01 25 → 2026-12-30 28（+3）
+2026-12-02 25 → 2026-12-31 29（+4）
 
 
 ---

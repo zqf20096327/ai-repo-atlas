@@ -1,6 +1,6 @@
 # Futureppo/grokcli2api-go
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 30 · Go · AGPL-3.0 · 推送 2026-08-01 · [GitHub](https://github.com/Futureppo/grokcli2api-go) · 个人维护 · 中文 README
 
 **将 Grok CLI 上游转为 OpenAI/Anthropic 兼容 API 的 Go 网关**
 
@@ -11,7 +11,7 @@ Go 编写的非官方 API 兼容服务：把 Grok CLI 使用的上游接口转�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Go 编写的非官方 API 兼容服务：把 Grok CLI 使用的上游接口转�
 ```mermaid
 xychart-beta
     title "Futureppo/grokcli2api-go 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

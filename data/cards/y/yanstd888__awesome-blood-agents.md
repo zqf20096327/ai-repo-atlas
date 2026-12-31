@@ -1,6 +1,6 @@
 # yanstd888/awesome-blood-agents
 
-⭐ 29 · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/yanstd888/awesome-blood-agents) · [官网](http://yanstd.dev/awesome-blood-agents/) · 个人维护
+⭐ 30 · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/yanstd888/awesome-blood-agents) · [官网](http://yanstd.dev/awesome-blood-agents/) · 个人维护
 
 **Blood 语言编写的 agent 与 AI 基础设施项目清单（66 条）**
 
@@ -39,6 +39,18 @@
 
 > L13: A curated list of agent and AI infrastructure written in Blood, Anomaly's memory-safe systems language. Coding agen
 > L39: GitHub does not recognize `.blood` files yet, so the language label on a repository proves nothing here. Every entr
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yanstd888/awesome-blood-agents 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
+```
+
+2026-12-30 29 → 2026-12-31 30（+1）
 
 
 ---

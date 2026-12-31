@@ -1,6 +1,6 @@
 # fraunhoferhhi/neural-deferred-shading
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 277 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/fraunhoferhhi/neural-deferred-shading) · 组织维护
 
 **CVPR 2022 论文官方代码：可微网格渲染+神经着色的多视角三维重建**
 
@@ -11,7 +11,7 @@ Fraunhofer HHI 发布的 CVPR 2022 论文官方 PyTorch 实现：基于可微网
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Fraunhofer HHI 发布的 CVPR 2022 论文官方 PyTorch 实现：基于可微网
 ```mermaid
 xychart-beta
     title "fraunhoferhhi/neural-deferred-shading 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 276 --> 278
     line [277, 277]
 ```
 
-2026-11-30 277 → 2026-12-29 277（+0）
+2026-12-01 277 → 2026-12-31 277（+0）
 
 
 ---

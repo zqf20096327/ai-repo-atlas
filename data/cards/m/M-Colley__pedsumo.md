@@ -1,6 +1,6 @@
 # M-Colley/pedsumo
 
-⭐ 47 · HTML · MIT · 推送 2026-12-26 · [GitHub](https://github.com/M-Colley/pedsumo) · 组织维护
+⭐ 47 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/M-Colley/pedsumo) · 组织维护
 
 **科研用交通仿真库：模拟自动驾驶车与行人过街交互**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "M-Colley/pedsumo 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-12-01 47 → 2026-12-30 47（+0）
+2026-12-02 47 → 2026-12-31 47（+0）
 
 
 ---

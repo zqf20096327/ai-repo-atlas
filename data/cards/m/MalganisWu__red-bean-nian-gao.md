@@ -1,6 +1,6 @@
 # MalganisWu/red-bean-nian-gao
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 91 · TypeScript · MIT · 推送 2026-10-15 · [GitHub](https://github.com/MalganisWu/red-bean-nian-gao) · 个人维护 · 中文 README
 
 **AI Agent 对话平台：流式对话、工具调用与完整运行审计轨迹**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MalganisWu/red-bean-nian-gao 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 90 --> 98
     line [97, 95, 91, 91]
 ```
 
-2026-11-30 97 → 2026-12-29 91（-6）
+2026-12-01 97 → 2026-12-31 91（-6）
 
 
 ---

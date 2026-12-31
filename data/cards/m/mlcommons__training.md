@@ -1,6 +1,6 @@
 # mlcommons/training
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,783 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/mlcommons/training) · [官网](https://mlcommons.org/en/groups/training) · 组织维护
 
 **MLPerf Training 基准测试的参考实现集合**
 
@@ -11,7 +11,7 @@ MLCommons 维护的 MLPerf Training 基准参考实现仓库，覆盖 v4.0 至 v
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ MLCommons 维护的 MLPerf Training 基准参考实现仓库，覆盖 v4.0 至 v
 ```mermaid
 xychart-beta
     title "mlcommons/training 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-31"]
     y-axis "stars" 1780 --> 1785
     line [1781, 1782, 1783, 1784, 1783, 1783]
 ```
 
-2026-11-30 1,781 → 2026-12-29 1,783（+2）
+2026-12-01 1,781 → 2026-12-31 1,783（+2）
 
 
 ---

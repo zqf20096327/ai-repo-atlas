@@ -1,6 +1,6 @@
 # Qengineering/Jetson-Nano-image
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 157 · BSD-3-Clause · 推送 2026-07-23 · [GitHub](https://github.com/Qengineering/Jetson-Nano-image) · [官网](https://qengineering.eu/install-tensorflow-2.4.0-on-jetson-nano.html) · 个人维护
 
 **Jetson Nano 预装深度学习框架的 SD 卡系统镜像**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Qengineering/Jetson-Nano-image 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 155 --> 158
     line [156, 157, 157]
 ```
 
-2026-11-30 156 → 2026-12-29 157（+1）
+2026-12-01 156 → 2026-12-31 157（+1）
 
 
 ---

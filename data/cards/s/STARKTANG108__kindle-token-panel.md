@@ -1,6 +1,6 @@
 # STARKTANG108/kindle-token-panel
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/STARKTANG108/kindle-token-panel) · 个人维护 · 中文 README
 
 **将闲置 Kindle 改造成 AI Token 用量与 Agent 任务进度墨水屏看板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "STARKTANG108/kindle-token-panel 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
     y-axis "stars" 10 --> 14
     line [11, 13, 13]
 ```
 
-2026-11-30 11 → 2026-12-29 13（+2）
+2026-12-01 11 → 2026-12-31 13（+2）
 
 
 ---

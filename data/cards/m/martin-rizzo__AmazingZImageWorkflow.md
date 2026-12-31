@@ -1,6 +1,6 @@
 # martin-rizzo/AmazingZImageWorkflow
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 508 · Python · Unlicense · 推送 2026-01-15 · [GitHub](https://github.com/martin-rizzo/AmazingZImageWorkflow) · [官网](https://civitai.com/models/2181458/amazing-z-image-workflow) · 个人维护
 
 **ComfyUI 的 Z-Image-Turbo 出图工作流：18 种预设样式+精修放大**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Unlicense |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "martin-rizzo/AmazingZImageWorkflow 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-21", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-21", "2026-12-24", "2026-12-31"]
     y-axis "stars" 506 --> 510
     line [509, 508, 507, 508, 508]
 ```
 
-2026-11-30 509 → 2026-12-29 508（-1）
+2026-12-01 509 → 2026-12-31 508（-1）
 
 
 ---

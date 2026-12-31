@@ -1,6 +1,6 @@
 # jfirma1/ComfyUI-6DOF-Camera
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · JavaScript · 推送 2026-05-26 · [GitHub](https://github.com/jfirma1/ComfyUI-6DOF-Camera) · 个人维护
 
 **ComfyUI 插件：360° 全景内 6DOF 相机控制与角色摆放**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jfirma1/ComfyUI-6DOF-Camera 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-06", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-06 10 → 2026-12-29 10（+0）
+2026-12-06 10 → 2026-12-31 10（+0）
 
 
 ---

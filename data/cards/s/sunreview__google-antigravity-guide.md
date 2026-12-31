@@ -1,6 +1,6 @@
 # sunreview/google-antigravity-guide
 
-⭐ 3 · 推送 2026-12-29 · [GitHub](https://github.com/sunreview/google-antigravity-guide) · [官网](https://oksub.net/gemini) · 组织维护 · 中文 README
+⭐ 9 · 推送 2026-12-29 · [GitHub](https://github.com/sunreview/google-antigravity-guide) · [官网](https://oksub.net/gemini) · 组织维护 · 中文 README
 
 **国内用户使用与充值 Gemini / Antigravity 的图文教程**
 
@@ -40,6 +40,18 @@
 > L5: # 🪐 2026 Gemini 充值 & Gemini 使用完全指南：Google Antigravity（反重力）上手、自拍过验证与 Google AI Pro 开通教程
 > L15: > **国内 Gemini 使用入门 · 美区谷歌账号准备（改区 / 成品号） · 手机自拍一次过 Antigravity 验证 · Gemini 充值（Google AI Pro / Ultra 支付宝/微信免密码自助开通）**
 > L17: 想在国内顺畅完成 **Gemini 使用**、**Gemini 充值（Google AI Pro / Ultra）**，并用上 Google 最新 AI Agent 开发平台 **Google Antigravity**（国内开发
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sunreview/google-antigravity-guide 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 10
+    line [3, 9]
+```
+
+2026-12-30 3 → 2026-12-31 9（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # ziyingzhishang/resido
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ziyingzhishang/resido) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ziyingzhishang/resido) · 个人维护 · 中文 README
 
 **给长会话 AI 清理上下文噪声的 DeepSeek Harness 插件**
 
@@ -40,6 +40,18 @@ Resido 是 DeepSeek Harness（DSH）的上下文插件：自动折叠低信号�
 > L15: **Resido is a context plugin for DeepSeek Harness (DSH).** It automatically clears irrelevant context noise and kee
 > L54: ## Using Resido with Claude Code & other agents (MCP)
 > L56: Not on DSH? Use the zero-dependency **`@resido/mcp`** server to keep hard constraints intact across **`/compact`** 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ziyingzhishang/resido 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

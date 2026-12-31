@@ -1,6 +1,6 @@
 # rumantic/chaos-destroyer-ai
 
-⭐ 98 · Python · 推送 2026-12-18 · [GitHub](https://github.com/rumantic/chaos-destroyer-ai) · 个人维护
+⭐ 98 · Python · 推送 2026-12-30 · [GitHub](https://github.com/rumantic/chaos-destroyer-ai) · [官网](https://chaos.sitebill.site/) · 个人维护
 
 **开源『活体』AI 角色平台：日程、心情、动态与自拍**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rumantic/chaos-destroyer-ai 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-25", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-19", "2026-12-25", "2026-12-27", "2026-12-31"]
     y-axis "stars" 97 --> 101
     line [100, 99, 98, 98]
 ```
 
-2026-12-19 100 → 2026-12-30 98（-2）
+2026-12-19 100 → 2026-12-31 98（-2）
 
 
 ---

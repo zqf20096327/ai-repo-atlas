@@ -1,6 +1,6 @@
 # dnotitia/akb
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 172 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/dnotitia/akb) · 组织维护
 
 **供 AI agent 读写组织知识的 MCP 知识库**
 
@@ -11,7 +11,7 @@ AKB 是一个 PostgreSQL 原生的知识库服务，通过 Model Context Protoco
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@ AKB 是一个 PostgreSQL 原生的知识库服务，通过 Model Context Protoco
 
 ```mermaid
 xychart-beta
-    title "dnotitia/akb 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-03", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 167 --> 172
-    line [168, 169, 170, 171, 171]
+    title "dnotitia/akb 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 168 --> 173
+    line [169, 170, 171, 172]
 ```
 
-2026-11-22 168 → 2026-12-29 171（+3）
+2026-11-23 169 → 2026-12-31 172（+3）
 
 
 ---

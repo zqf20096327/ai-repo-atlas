@@ -1,6 +1,6 @@
 # lomi-dev/lomi
 
-⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/lomi-dev/lomi) · [官网](https://lomi.dev/) · 个人维护
+⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/lomi-dev/lomi) · [官网](https://lomi.dev/) · 个人维护
 
 **面向终端驱动开发的开源桌面工作区**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lomi-dev/lomi 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-30"]
-    y-axis "stars" 21 --> 27
-    line [22, 23, 24, 25, 26, 26]
+    title "lomi-dev/lomi 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 22 --> 27
+    line [23, 24, 25, 26, 26]
 ```
 
-2026-12-01 22 → 2026-12-30 26（+4）
+2026-12-02 23 → 2026-12-31 26（+3）
 
 
 ---

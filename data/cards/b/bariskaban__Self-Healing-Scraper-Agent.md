@@ -41,6 +41,18 @@ Watchtower 挂接到一个公共采购门户后，由模型带工具探索一次
 > L112: 1. **Attach.** `POST /portals` stores the portal and starts a first read. A model explores the portal with tools a
 > L115: 4. **Repair.** If the portal's layout changed, a model gets the old recipe and the failed checks and changes as li
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bariskaban/Self-Healing-Scraper-Agent 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-30 7 → 2026-12-31 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `da5f9b11e671` · [字段定义](../../DATASET.md)*

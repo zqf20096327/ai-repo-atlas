@@ -1,6 +1,6 @@
 # StatMixedML/LightGBMLSS
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 400 · Python · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/StatMixedML/LightGBMLSS) · [官网](https://statmixedml.github.io/LightGBMLSS/) · 个人维护
 
 **LightGBM 的概率建模扩展：预测完整条件分布**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "StatMixedML/LightGBMLSS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 398 --> 400
-    line [399, 399]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 398 --> 401
+    line [399, 400]
 ```
 
-2026-11-30 399 → 2026-12-29 399（+0）
+2026-12-01 399 → 2026-12-31 400（+1）
 
 
 ---

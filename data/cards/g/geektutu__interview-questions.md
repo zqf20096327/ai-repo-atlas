@@ -1,6 +1,6 @@
 # geektutu/interview-questions
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 1,150 · Jupyter Notebook · 推送 2026-09-05 · [GitHub](https://github.com/geektutu/interview-questions) · [官网](https://geektutu.com/post/qa-ml.html) · 个人维护 · 中文 README
 
 **机器学习/深度学习/Python/Go 面试笔试题整理仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "geektutu/interview-questions 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-17", "2026-12-27", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-17", "2026-12-27", "2026-12-28", "2026-12-31"]
     y-axis "stars" 1148 --> 1152
-    line [1151, 1150, 1149, 1150, 1149, 1149]
+    line [1151, 1150, 1149, 1150, 1149, 1150]
 ```
 
-2026-11-30 1,151 → 2026-12-29 1,149（-2）
+2026-12-01 1,151 → 2026-12-31 1,150（-1）
 
 
 ---

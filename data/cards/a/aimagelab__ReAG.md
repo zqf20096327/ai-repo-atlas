@@ -1,6 +1,6 @@
 # aimagelab/ReAG
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 33 · Python · 推送 2026-07-13 · [GitHub](https://github.com/aimagelab/ReAG) · [官网](https://aimagelab.github.io/ReAG/) · 组织维护
 
 **面向知识型视觉问答的推理增强多模态 RAG 方法（CVPR 2026）**
 
@@ -45,12 +45,12 @@ ReAG 是针对知识型视觉问答（KB-VQA）的推理增强多模态 RAG 方�
 ```mermaid
 xychart-beta
     title "aimagelab/ReAG 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-30 33 → 2026-12-29 33（+0）
+2026-12-01 33 → 2026-12-31 33（+0）
 
 
 ---

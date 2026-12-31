@@ -1,6 +1,6 @@
 # MashedP/dlip-pytorch-DL-good-practises
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Jupyter Notebook · GPL-3.0 · 推送 2026-01-22 · [GitHub](https://github.com/MashedP/dlip-pytorch-DL-good-practises) · [官网](https://www.lri.fr/~gcharpia/deeppractice/) · 组织维护
 
 **深度学习课程配套模板：PyTorch 工程化最佳实践**
 
@@ -11,7 +11,7 @@ DLiP 课程第一个实践环节的配套仓库，同时可作为深度学习/�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ DLiP 课程第一个实践环节的配套仓库，同时可作为深度学习/�
 ```mermaid
 xychart-beta
     title "MashedP/dlip-pytorch-DL-good-practises 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # simpleclub/startup_teens_machine_learning
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 24 · Jupyter Notebook · 推送 2026-06-02 · [GitHub](https://github.com/simpleclub/startup_teens_machine_learning) · [官网](https://www.startupteens.de) · 组织维护
 
 **面向青少年的 Python 与机器学习视频课程配套代码集**
 
@@ -43,12 +43,12 @@ StartUp Teens 与 simpleclub 合作的德语视频系列《Wie du deine eigne KI
 ```mermaid
 xychart-beta
     title "simpleclub/startup_teens_machine_learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L52: For GRPO training, we provide the script located at `scripts/grpo.sh`. Before using it, simply fill in the necessar
 > L85: Our code is build on trl and verl. Thanks to their great works!
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zjunlp/ReCode 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-30 26 → 2026-12-31 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `11c0b85607bc` · [字段定义](../../DATASET.md)*

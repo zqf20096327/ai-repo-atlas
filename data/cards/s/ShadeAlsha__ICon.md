@@ -1,6 +1,6 @@
 # ShadeAlsha/ICon
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 138 · Jupyter Notebook · 推送 2026-02-18 · [GitHub](https://github.com/ShadeAlsha/ICon) · [官网](https://aka.ms/i-con) · 组织维护
 
 **统一表示学习框架：一个方程覆盖 20+ 种 ML 方法**
 
@@ -46,12 +46,12 @@ ICLR 2025 论文 "I-Con: A Unifying Framework for Representation Learning" 的�
 ```mermaid
 xychart-beta
     title "ShadeAlsha/ICon 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
     y-axis "stars" 136 --> 139
     line [137, 138, 138]
 ```
 
-2026-11-30 137 → 2026-12-29 138（+1）
+2026-12-01 137 → 2026-12-31 138（+1）
 
 
 ---

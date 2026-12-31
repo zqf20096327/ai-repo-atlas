@@ -1,6 +1,6 @@
 # sammcj/mcp-devtools
 
-⭐ 167 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/sammcj/mcp-devtools) · [官网](https://smcleod.net) · 个人维护
+⭐ 167 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/sammcj/mcp-devtools) · [官网](https://smcleod.net) · 个人维护
 
 **面向 AI 编程 agent 的 Go 单二进制 MCP 服务器，聚合常用开发工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sammcj/mcp-devtools 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 164 --> 168
-    line [166, 165, 166, 167]
+    line [165, 166, 167, 167]
 ```
 
-2026-12-01 166 → 2026-12-30 167（+1）
+2026-12-02 165 → 2026-12-31 167（+2）
 
 
 ---

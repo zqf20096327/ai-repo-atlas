@@ -1,6 +1,6 @@
 # carpentries-lab/deep-learning-intro
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 40 · Jupyter Notebook · NOASSERTION · 推送 2026-09-23 · [GitHub](https://github.com/carpentries-lab/deep-learning-intro) · [官网](https://carpentries-lab.github.io/deep-learning-intro/) · 组织维护
 
 **面向初学者的深度学习开源教学课程材料**
 
@@ -11,7 +11,7 @@ The Carpentries Lab 的开源课程仓库，提供用 Python（Keras）讲授深
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ The Carpentries Lab 的开源课程仓库，提供用 Python（Keras）讲授深
 ```mermaid
 xychart-beta
     title "carpentries-lab/deep-learning-intro 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

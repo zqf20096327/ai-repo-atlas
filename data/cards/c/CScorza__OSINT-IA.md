@@ -1,6 +1,6 @@
 # CScorza/OSINT-IA
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 103 · 推送 2026-11-14 · [GitHub](https://github.com/CScorza/OSINT-IA) · [官网](https://cscorza.github.io/CScorza/) · 个人维护
 
 **面向 OSINT 分析师的 AI 工具清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "CScorza/OSINT-IA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 101 --> 103
-    line [102, 102]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 101 --> 104
+    line [102, 103]
 ```
 
-2026-11-30 102 → 2026-12-29 102（+0）
+2026-12-01 102 → 2026-12-31 103（+1）
 
 
 ---

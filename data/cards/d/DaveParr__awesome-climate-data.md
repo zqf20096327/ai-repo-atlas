@@ -1,6 +1,6 @@
 # DaveParr/awesome-climate-data
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 30 · 推送 2026-06-27 · [GitHub](https://github.com/DaveParr/awesome-climate-data) · 个人维护
 
 **人工策展的气候数据源、库与组织索引清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "DaveParr/awesome-climate-data 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

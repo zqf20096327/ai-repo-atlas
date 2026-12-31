@@ -1,6 +1,6 @@
 # divelab/GOOD
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 214 · Python · GPL-3.0 · 推送 2026-10-15 · [GitHub](https://github.com/divelab/GOOD) · [官网](https://good.readthedocs.io/) · 组织维护
 
 **图分布外（OOD）算法基准库：供科研者开发评测图 OOD 算法**
 
@@ -11,7 +11,7 @@ NeurIPS 2022 Datasets and Benchmarks Track 收录的图分布外基准库，基�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ NeurIPS 2022 Datasets and Benchmarks Track 收录的图分布外基准库，基�
 ```mermaid
 xychart-beta
     title "divelab/GOOD 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-16", "2026-12-31"]
     y-axis "stars" 211 --> 215
     line [212, 213, 214, 214]
 ```
 
-2026-11-30 212 → 2026-12-29 214（+2）
+2026-12-01 212 → 2026-12-31 214（+2）
 
 
 ---

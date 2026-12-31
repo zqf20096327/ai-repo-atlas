@@ -1,6 +1,6 @@
 # impossibleG/phorminx
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 116 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/impossibleG/phorminx) · [官网](phorminx.net) · 个人维护
 
 **Windows 本地优先的听写与会议转录、笔记应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "impossibleG/phorminx 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-31"]
     y-axis "stars" 113 --> 117
     line [114, 115, 116, 116]
 ```
 
-2026-11-30 114 → 2026-12-29 116（+2）
+2026-12-01 114 → 2026-12-31 116（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # google-deepmind/csuite
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 49 · Python · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/google-deepmind/csuite) · 组织维护
 
 **持续强化学习研究的合成环境集合**
 
@@ -11,7 +11,7 @@ DeepMind 维护的开源 Python 库，提供一组经过挑选的合成环境，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ DeepMind 维护的开源 Python 库，提供一组经过挑选的合成环境，
 ```mermaid
 xychart-beta
     title "google-deepmind/csuite 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-30 49 → 2026-12-29 49（+0）
+2026-12-01 49 → 2026-12-31 49（+0）
 
 
 ---

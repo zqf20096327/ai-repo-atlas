@@ -45,13 +45,13 @@ T5Gemma-TTS 是基于 Encoder-Decoder LLM 架构的英文/中文/日文文本转
 
 ```mermaid
 xychart-beta
-    title "Aratako/T5Gemma-TTS 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 312 --> 315
-    line [314, 313, 313]
+    title "Aratako/T5Gemma-TTS 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 312 --> 314
+    line [313, 313]
 ```
 
-2026-12-01 314 → 2026-12-30 313（-1）
+2026-12-02 313 → 2026-12-31 313（+0）
 
 
 ---

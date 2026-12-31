@@ -1,6 +1,6 @@
 # inoue0426/awesome-computational-biology
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 164 · Python · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/inoue0426/awesome-computational-biology) · 个人维护
 
 **计算生物学数据库、软件与论文的资源清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "inoue0426/awesome-computational-biology 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 161 --> 164
-    line [162, 163, 163]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
+    y-axis "stars" 161 --> 165
+    line [162, 163, 164]
 ```
 
-2026-11-30 162 → 2026-12-29 163（+1）
+2026-12-01 162 → 2026-12-31 164（+2）
 
 
 ---

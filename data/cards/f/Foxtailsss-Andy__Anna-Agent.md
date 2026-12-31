@@ -1,6 +1,6 @@
 # Foxtailsss-Andy/Anna-Agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 115 · TypeScript · MIT · 推送 2026-10-09 · [GitHub](https://github.com/Foxtailsss-Andy/Anna-Agent) · [官网](https://foxtailsss-andy.github.io/Anna/) · 个人维护 · 中文 README
 
 **本地优先的桌面 AI agent，管理个人任务与团队项目协作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Foxtailsss-Andy/Anna-Agent 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 114 --> 131
     line [130, 121, 115, 115]
 ```
 
-2026-11-30 130 → 2026-12-29 115（-15）
+2026-12-01 130 → 2026-12-31 115（-15）
 
 
 ---

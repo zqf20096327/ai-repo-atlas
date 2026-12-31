@@ -1,6 +1,6 @@
 # onebrain-ai/onebrain
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/onebrain-ai/onebrain) · [官网](https://onebrain.run) · 组织维护
 
 **为 AI 编码代理提供持久记忆与技能层的开源 AI OS**
 
@@ -11,7 +11,7 @@ OneBrain 是运行在本地的 AI OS 层，扩展 Claude Code、Gemini CLI、Cod
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ OneBrain 是运行在本地的 AI OS 层，扩展 Claude Code、Gemini CLI、Cod
 ```mermaid
 xychart-beta
     title "onebrain-ai/onebrain 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

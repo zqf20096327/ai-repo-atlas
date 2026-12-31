@@ -1,6 +1,6 @@
 # Abeshith/RAG-FundaMentals
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Jupyter Notebook · 推送 2026-04-09 · [GitHub](https://github.com/Abeshith/RAG-FundaMentals) · 个人维护
 
 **RAG 技术教程仓库：从基础到 Agentic/Graph RAG 的实践 notebook 合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Abeshith/RAG-FundaMentals 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # KubeRocketCI/kuberocketai
 
-⭐ 33 · Go · Apache-2.0 · 推送 2026-01-15 · [GitHub](https://github.com/KubeRocketCI/kuberocketai) · [官网](https://krci-ai.kuberocketci.io) · 组织维护
+⭐ 34 · Go · Apache-2.0 · 推送 2026-01-15 · [GitHub](https://github.com/KubeRocketCI/kuberocketai) · [官网](https://krci-ai.kuberocketci.io) · 组织维护
 
 **AI-as-Code 框架：以版本化 Markdown 定义、校验并分发 AI agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KubeRocketCI/kuberocketai 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-21", "2026-12-30"]
-    y-axis "stars" 31 --> 34
-    line [33, 32, 33, 33]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 31 --> 35
+    line [33, 32, 33, 34]
 ```
 
-2026-12-01 33 → 2026-12-30 33（+0）
+2026-12-02 33 → 2026-12-31 34（+1）
 
 
 ---

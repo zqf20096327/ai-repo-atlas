@@ -1,6 +1,6 @@
 # xiaonancs/openclaw-study
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 24 · JavaScript · NOASSERTION · 推送 2026-05-27 · [GitHub](https://github.com/xiaonancs/openclaw-study) · 个人维护 · 中文 README
 
 **OpenClaw 源码深度研究：27 章技术分析与生态调研文档**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xiaonancs/openclaw-study 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-27", "2026-12-31"]
     y-axis "stars" 23 --> 26
     line [24, 25, 24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

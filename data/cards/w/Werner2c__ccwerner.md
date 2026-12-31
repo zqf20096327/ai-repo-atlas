@@ -41,6 +41,18 @@
 > L88: - `create_agent` 工具循环、OpenAI 兼容模型（DeepSeek / 通义兼容网关 / Ollama 等）、流式文本事件
 > L104: - 本地 LLM 与 ComfyUI 共用全局 GPU 仲裁器：每次 LLM 调用持有租约；ComfyUI 生图前等待 LLM 调用结束、
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Werner2c/ccwerner 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7686f0def3a5` · [字段定义](../../DATASET.md)*

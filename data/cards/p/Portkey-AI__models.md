@@ -1,6 +1,6 @@
 # Portkey-AI/models
 
-⭐ 149 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Portkey-AI/models) · [官网](https://portkey.ai/models) · 组织维护
+⭐ 149 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Portkey-AI/models) · [官网](https://portkey.ai/models) · 组织维护
 
 **社区维护的 LLM 价格与配置数据库：2,000+ 模型免费 API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Portkey-AI/models 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-24", "2026-12-31"]
     y-axis "stars" 146 --> 150
     line [147, 148, 149, 149]
 ```
 
-2026-12-01 147 → 2026-12-30 149（+2）
+2026-12-02 147 → 2026-12-31 149（+2）
 
 
 ---

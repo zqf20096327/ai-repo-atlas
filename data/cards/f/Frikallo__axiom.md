@@ -1,6 +1,6 @@
 # Frikallo/axiom
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 116 · C++ · MIT · 推送 2026-05-29 · [GitHub](https://github.com/Frikallo/axiom) · [官网](https://axiom-cpp.readthedocs.io) · 个人维护
 
 **C++ 张量库：为 C++ 提供 NumPy/PyTorch 风格 API**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Frikallo/axiom 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 115 --> 118
     line [117, 116, 116]
 ```
 
-2026-11-30 117 → 2026-12-29 116（-1）
+2026-12-01 117 → 2026-12-31 116（-1）
 
 
 ---

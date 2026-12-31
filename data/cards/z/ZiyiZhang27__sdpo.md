@@ -1,6 +1,6 @@
 # ZiyiZhang27/sdpo
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-02-25 · [GitHub](https://github.com/ZiyiZhang27/sdpo) · [官网](https://arxiv.org/abs/2411.11727) · 组织维护
 
 **少步扩散模型对齐的强化学习训练框架（TPAMI 论文代码）**
 
@@ -11,7 +11,7 @@ SDPO 的 PyTorch 官方实现，论文发表于 IEEE TPAMI。面向少步扩散�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ SDPO 的 PyTorch 官方实现，论文发表于 IEEE TPAMI。面向少步扩散�
 ```mermaid
 xychart-beta
     title "ZiyiZhang27/sdpo 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-31"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-30 22 → 2026-12-29 23（+1）
+2026-12-01 22 → 2026-12-31 23（+1）
 
 
 ---

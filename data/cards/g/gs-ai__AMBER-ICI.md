@@ -1,6 +1,6 @@
 # gs-ai/AMBER-ICI
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 19 · HTML · MIT · 推送 2026-11-11 · [GitHub](https://github.com/gs-ai/AMBER-ICI) · 组织维护
 
 **本地优先的调查分析工作台：基于 Ollama 的案件证据与 agent 链界面**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gs-ai/AMBER-ICI 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

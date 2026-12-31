@@ -1,6 +1,6 @@
 # ApocData/ApocData-skill
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 105 · Shell · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/ApocData/ApocData-skill) · [官网](http://www.apocdata.com) · 组织维护 · 中文 README
 
 **A股金融数据服务：供 AI agent 调用的公告解析与行情 API Skill/MCP**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ApocData/ApocData-skill 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 104 --> 106
     line [105, 105]
 ```
 
-2026-11-30 105 → 2026-12-29 105（+0）
+2026-12-01 105 → 2026-12-31 105（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # jihadkhawaja/Egroo
 
-⭐ 181 · C# · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/jihadkhawaja/Egroo) · 个人维护
+⭐ 179 · C# · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/jihadkhawaja/Egroo) · 个人维护
 
 **自托管端到端加密聊天平台，支持人与 AI agent 同聊**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jihadkhawaja/Egroo 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 179 --> 182
-    line [180, 181, 181]
+    x-axis ["2026-12-02", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 178 --> 182
+    line [180, 181, 179]
 ```
 
-2026-12-01 180 → 2026-12-30 181（+1）
+2026-12-02 180 → 2026-12-31 179（-1）
 
 
 ---

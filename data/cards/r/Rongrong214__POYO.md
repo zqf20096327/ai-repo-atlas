@@ -1,6 +1,6 @@
 # Rongrong214/POYO
 
-⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Rongrong214/POYO) · [官网](https://rongrong214.github.io/POYO/) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Rongrong214/POYO) · [官网](https://rongrong214.github.io/POYO/) · 个人维护 · 中文 README
 
 **给 Windows 用户的桌面 AI 语音/视觉伴侣，支持安全电脑操作**
 
@@ -41,6 +41,18 @@
 > L5:  A Minimalist AI Voice, Vision & Desktop Companion for Windows
 > L6:  Talk naturally · Read your screen with Smart Scroll-Read · Doodle/box anything to ask · Safe hybrid UIA computer-us
 > L58: - **Hot-Swappable Providers**: Switch between Google Gemini (`gemini-2.5-flash` / `gemini-2.5-pro`), DeepSeek, Open
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rongrong214/POYO 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

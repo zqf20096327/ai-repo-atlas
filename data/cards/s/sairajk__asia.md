@@ -1,6 +1,6 @@
 # sairajk/asia
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 27 · 推送 2026-02-14 · [GitHub](https://github.com/sairajk/asia) · [官网](https://sairajk.github.io/asia/) · 组织维护
 
 **少样本图像标注驱动的自适应 3D 网格分割框架（SIGGRAPH Asia 2025 论文）**
 
@@ -43,12 +43,12 @@ SIGGRAPH Asia 2025 论文项目的官方仓库。ASIA 框架利用文本到图�
 ```mermaid
 xychart-beta
     title "sairajk/asia 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 27（+0）
 
 
 ---

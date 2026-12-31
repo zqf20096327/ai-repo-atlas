@@ -1,6 +1,6 @@
 # qdrant/goods_categorization_demo
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 32 · Jupyter Notebook · 推送 2026-09-07 · [GitHub](https://github.com/qdrant/goods_categorization_demo) · 组织维护
 
 **电商商品名称分类演示：文本编码+向量检索归类**
 
@@ -45,12 +45,12 @@ Qdrant 官方演示项目：用神经文本编码器对真实电商商品名称�
 ```mermaid
 xychart-beta
     title "qdrant/goods_categorization_demo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-30 32 → 2026-12-29 32（+0）
+2026-12-01 32 → 2026-12-31 32（+0）
 
 
 ---

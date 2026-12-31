@@ -1,6 +1,6 @@
 # qdrant/block-embeddings
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · Python · 推送 2026-06-23 · [GitHub](https://github.com/qdrant/block-embeddings) · 组织维护
 
 **稠密向量到块向量的可训练变换：置信度估计与稀疏化**
 
@@ -46,12 +46,12 @@ Qdrant 维护的概念验证项目：将稠密嵌入切分为多个块，对每�
 ```mermaid
 xychart-beta
     title "qdrant/block-embeddings 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

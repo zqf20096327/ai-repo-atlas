@@ -1,6 +1,6 @@
 # AdgaiWalker/gefei-agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/AdgaiWalker/gefei-agent) · 个人维护 · 中文 README
 
 **把哥流出海 SEO/GEO 方法论蒸馏成 AI Agent 可用的技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AdgaiWalker/gefei-agent 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-25", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 4 --> 12
-    line [5, 10, 11, 11]
+    x-axis ["2026-12-09", "2026-12-25", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 4 --> 13
+    line [5, 10, 11, 12]
 ```
 
-2026-12-09 5 → 2026-12-29 11（+6）
+2026-12-09 5 → 2026-12-31 12（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # BelalC/sign2text
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 164 · Jupyter Notebook · 推送 2026-07-06 · [GitHub](https://github.com/BelalC/sign2text) · 个人维护
 
 **实时识别 ASL 手语字母（A-Z）并转成文本的视觉模型项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BelalC/sign2text 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 163 --> 165
     line [164, 164]
 ```
 
-2026-11-30 164 → 2026-12-29 164（+0）
+2026-12-01 164 → 2026-12-31 164（+0）
 
 
 ---

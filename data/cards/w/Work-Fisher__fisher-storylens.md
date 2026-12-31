@@ -1,6 +1,6 @@
 # Work-Fisher/fisher-storylens
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 59 · 推送 2026-10-15 · [GitHub](https://github.com/Work-Fisher/fisher-storylens) · 个人维护 · 中文 README
 
 **短剧制作提示词 Skill：串联 Z-Image/Qwen-Image/MiniMax H3 三阶段流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Work-Fisher/fisher-storylens 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-20", "2026-12-31"]
     y-axis "stars" 51 --> 60
     line [52, 53, 55, 56, 58, 59, 59]
 ```
 
-2026-11-30 52 → 2026-12-29 59（+7）
+2026-12-01 52 → 2026-12-31 59（+7）
 
 
 ---

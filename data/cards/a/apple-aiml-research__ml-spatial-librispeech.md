@@ -1,6 +1,6 @@
 # apple-aiml-research/ml-spatial-librispeech
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 131 · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/apple-aiml-research/ml-spatial-librispeech) · 组织维护
 
 **650+ 小时一阶 ambisonics 空间音频数据集，供机器学习训练**
 
@@ -11,7 +11,7 @@ Apple ML Research 发布的空间音频合成数据集：基于 LibriSpeech 语�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Apple ML Research 发布的空间音频合成数据集：基于 LibriSpeech 语�
 ```mermaid
 xychart-beta
     title "apple-aiml-research/ml-spatial-librispeech 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 130 --> 132
     line [131, 131]
 ```
 
-2026-11-30 131 → 2026-12-29 131（+0）
+2026-12-01 131 → 2026-12-31 131（+0）
 
 
 ---

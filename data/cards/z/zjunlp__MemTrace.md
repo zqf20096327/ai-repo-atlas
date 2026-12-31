@@ -45,13 +45,13 @@ MemTrace 面向开发者，用于追踪并归因 LLM 记忆系统给出错误答
 
 ```mermaid
 xychart-beta
-    title "zjunlp/MemTrace 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 90 --> 93
-    line [91, 92, 92]
+    title "zjunlp/MemTrace 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 91 --> 93
+    line [92, 92]
 ```
 
-2026-12-01 91 → 2026-12-30 92（+1）
+2026-12-02 92 → 2026-12-31 92（+0）
 
 
 ---

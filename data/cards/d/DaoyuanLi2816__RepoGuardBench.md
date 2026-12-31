@@ -1,6 +1,6 @@
 # DaoyuanLi2816/RepoGuardBench
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 77 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/DaoyuanLi2816/RepoGuardBench) · [官网](https://openreview.net/forum?id=58AGMTgU3L) · 个人维护
 
 **评测本地编码 agent 抗仓库内提示注入能力的基准**
 
@@ -11,7 +11,7 @@ ICML 2026 DL4C 工作坊论文配套基准：在 README、issue 文本、代码�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |
@@ -46,12 +46,12 @@ ICML 2026 DL4C 工作坊论文配套基准：在 README、issue 文本、代码�
 ```mermaid
 xychart-beta
     title "DaoyuanLi2816/RepoGuardBench 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-16", "2026-12-31"]
     y-axis "stars" 74 --> 78
     line [75, 76, 77, 77]
 ```
 
-2026-11-30 75 → 2026-12-29 77（+2）
+2026-12-01 75 → 2026-12-31 77（+2）
 
 
 ---

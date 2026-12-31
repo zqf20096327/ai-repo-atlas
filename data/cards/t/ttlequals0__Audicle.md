@@ -1,6 +1,6 @@
 # ttlequals0/Audicle
 
-⭐ 114 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/ttlequals0/Audicle) · 个人维护
+⭐ 114 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/ttlequals0/Audicle) · 个人维护
 
 **自托管服务：把文章转成可订阅的个人播客**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ttlequals0/Audicle 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-23", "2026-12-30"]
+    title "ttlequals0/Audicle 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-23", "2026-12-30", "2026-12-31"]
     y-axis "stars" 108 --> 115
-    line [110, 109, 110, 112, 113, 114]
+    line [110, 109, 110, 112, 113, 114, 114]
 ```
 
-2026-12-01 110 → 2026-12-30 114（+4）
+2026-12-02 110 → 2026-12-31 114（+4）
 
 
 ---

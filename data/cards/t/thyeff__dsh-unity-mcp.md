@@ -1,6 +1,6 @@
 # thyeff/dsh-unity-mcp
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 23 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/thyeff/dsh-unity-mcp) · 个人维护 · 中文 README
 
 **DSH 插件：让 AI Agent 通过 MCP 操控 Unity 编辑器**
 
@@ -11,7 +11,7 @@ CorderGamester/mcp-unity 在 DeepSeek Harness 上的封装插件：内置 mcp-un
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ CorderGamester/mcp-unity 在 DeepSeek Harness 上的封装插件：内置 mcp-un
 ```mermaid
 xychart-beta
     title "thyeff/dsh-unity-mcp 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-14", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-14", "2026-12-19", "2026-12-31"]
     y-axis "stars" 21 --> 24
     line [22, 23, 22, 23, 23]
 ```
 
-2026-11-30 22 → 2026-12-29 23（+1）
+2026-12-01 22 → 2026-12-31 23（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # yhzhu99/pyehr
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-05-24 · [GitHub](https://github.com/yhzhu99/pyehr) · [官网](https://www.cell.com/patterns/fulltext/S2666-3899(24)00050-3) · 组织维护 · 中文 README
 
 **面向 COVID-19 ICU EHR 数据的预测建模基准工具包**
 
@@ -11,7 +11,7 @@ Patterns 论文的官方实现，提供可复现的电子健康记录（EHR）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Patterns 论文的官方实现，提供可复现的电子健康记录（EHR）�
 ```mermaid
 xychart-beta
     title "yhzhu99/pyehr 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-30 32 → 2026-12-29 32（+0）
+2026-12-01 32 → 2026-12-31 32（+0）
 
 
 ---

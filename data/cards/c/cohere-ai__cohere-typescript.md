@@ -1,6 +1,6 @@
 # cohere-ai/cohere-typescript
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 172 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/cohere-ai/cohere-typescript) · [官网](https://docs.cohere.ai) · 组织维护
 
 **Cohere 官方 TypeScript SDK：在 Node.js 中调用 Cohere 模型**
 
@@ -11,7 +11,7 @@ Cohere 官方维护的 TypeScript/JavaScript SDK，提供 CohereClientV2 客户�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Cohere 官方维护的 TypeScript/JavaScript SDK，提供 CohereClientV2 客户�
 ```mermaid
 xychart-beta
     title "cohere-ai/cohere-typescript 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
     y-axis "stars" 170 --> 173
     line [171, 172, 172]
 ```
 
-2026-11-30 171 → 2026-12-29 172（+1）
+2026-12-01 171 → 2026-12-31 172（+1）
 
 
 ---

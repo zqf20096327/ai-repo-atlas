@@ -1,6 +1,6 @@
 # zenml-io/vscode-zenml
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/zenml-io/vscode-zenml) · [官网](https://marketplace.visualstudio.com/items?itemName=ZenML.zenml-vscode) · 组织维护
 
 **ZenML 的 VSCode 扩展：在 IDE 内管理 MLOps 栈与流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zenml-io/vscode-zenml 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

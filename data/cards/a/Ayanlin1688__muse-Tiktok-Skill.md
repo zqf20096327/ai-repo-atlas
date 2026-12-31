@@ -1,6 +1,6 @@
 # Ayanlin1688/muse-Tiktok-Skill
 
-⭐ 77 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Ayanlin1688/muse-Tiktok-Skill) · 个人维护 · 中文 README
+⭐ 78 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Ayanlin1688/muse-Tiktok-Skill) · 个人维护 · 中文 README
 
 **给电商卖家把产品图+Listing 变成合规带货视频提示词的 Agent Skill**
 
@@ -40,6 +40,18 @@
 > L7:  把「产品图 + Listing + 一句话需求」变成可直接粘贴的提示词；只产提示词，不生成视频。
 > L27: > **本 Skill 只产提示词。** 生成、剪辑、拼接、配音由你自己的工具完成。
 > L34: - 你想要一个 **能装进本地 Agent、带校验脚本、可审计** 的开源 Skill，而不是再收藏一堆零散提示词模板？
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ayanlin1688/muse-Tiktok-Skill 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 76 --> 79
+    line [77, 78]
+```
+
+2026-12-30 77 → 2026-12-31 78（+1）
 
 
 ---

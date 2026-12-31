@@ -1,6 +1,6 @@
 # sachinsharma9780/memweave
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 59 · Python · MIT · 推送 2026-05-10 · [GitHub](https://github.com/sachinsharma9780/memweave) · 个人维护
 
 **给 AI agent 的持久化可检索记忆库，Markdown 文件存储**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sachinsharma9780/memweave 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 56 --> 59
-    line [57, 58, 58]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 56 --> 60
+    line [57, 58, 59]
 ```
 
-2026-11-30 57 → 2026-12-29 58（+1）
+2026-12-01 57 → 2026-12-31 59（+2）
 
 
 ---

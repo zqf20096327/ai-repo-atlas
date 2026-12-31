@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/eureka-ml-insights 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "microsoft/eureka-ml-insights 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 186 --> 189
-    line [187, 188]
+    line [187, 188, 188]
 ```
 
-2026-12-01 187 → 2026-12-30 188（+1）
+2026-12-02 187 → 2026-12-31 188（+1）
 
 
 ---

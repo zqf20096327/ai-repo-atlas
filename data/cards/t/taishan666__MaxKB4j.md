@@ -1,6 +1,6 @@
 # taishan666/MaxKB4j
 
-⭐ 150 · Java · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/taishan666/MaxKB4j) · [官网](http://tarzan.blog.csdn.net/) · 个人维护 · 中文 README
+⭐ 150 · Java · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/taishan666/MaxKB4j) · [官网](http://tarzan.blog.csdn.net/) · 个人维护 · 中文 README
 
 **面向 Java 团队的开箱即用 RAG 与 LLM 工作流平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "taishan666/MaxKB4j 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-17", "2026-12-30"]
+    title "taishan666/MaxKB4j 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-17", "2026-12-30", "2026-12-31"]
     y-axis "stars" 146 --> 151
-    line [147, 148, 149, 150]
+    line [147, 148, 149, 150, 150]
 ```
 
-2026-12-01 147 → 2026-12-30 150（+3）
+2026-12-02 147 → 2026-12-31 150（+3）
 
 
 ---

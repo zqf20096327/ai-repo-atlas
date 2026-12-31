@@ -1,6 +1,6 @@
 # Devildonia/HaDeS-MOSS-Suite
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Devildonia/HaDeS-MOSS-Suite) · 个人维护
 
 **面向 MOSS-Image 模型的 ComfyUI 节点套件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Devildonia/HaDeS-MOSS-Suite 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-20", "2026-12-24", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 13 --> 20
-    line [14, 16, 17, 18, 19, 19]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-20", "2026-12-24", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 13 --> 21
+    line [14, 16, 17, 18, 19, 20]
 ```
 
-2026-11-30 14 → 2026-12-29 19（+5）
+2026-12-01 14 → 2026-12-31 20（+6）
 
 
 ---

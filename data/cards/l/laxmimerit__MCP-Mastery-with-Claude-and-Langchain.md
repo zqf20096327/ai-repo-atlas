@@ -1,6 +1,6 @@
 # laxmimerit/MCP-Mastery-with-Claude-and-Langchain
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 32 · HTML · 推送 2026-04-16 · [GitHub](https://github.com/laxmimerit/MCP-Mastery-with-Claude-and-Langchain) · [官网](https://www.udemy.com/course/mcp-mastery-build-ai-apps-with-claude-langchain-and-ollama/?referralCode=31C17C306A59601B8689) · 组织维护
 
 **AI/ML 付费课程合集目录：MCP、LangChain、RAG、深度学习等**
 
@@ -44,12 +44,12 @@ KGP Talkie 维护的 AI 与机器学习课程推广目录，列出 MCP 服务器
 ```mermaid
 xychart-beta
     title "laxmimerit/MCP-Mastery-with-Claude-and-Langchain 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-24", "2026-12-31"]
     y-axis "stars" 31 --> 35
     line [34, 33, 32, 32]
 ```
 
-2026-11-30 34 → 2026-12-29 32（-2）
+2026-12-01 34 → 2026-12-31 32（-2）
 
 
 ---

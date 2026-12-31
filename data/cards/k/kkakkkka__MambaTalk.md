@@ -1,6 +1,6 @@
 # kkakkkka/MambaTalk
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 105 · Python · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/kkakkkka/MambaTalk) · 组织维护
 
 **语音驱动全身手势与面部动作合成的 PyTorch 研究代码（NeurIPS 2024）**
 
@@ -11,7 +11,7 @@ MambaTalk 论文的官方 PyTorch 实现，基于选择性状态空间模型（M
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ MambaTalk 论文的官方 PyTorch 实现，基于选择性状态空间模型（M
 ```mermaid
 xychart-beta
     title "kkakkkka/MambaTalk 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
-    y-axis "stars" 102 --> 105
-    line [103, 104, 104]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
+    y-axis "stars" 102 --> 106
+    line [103, 104, 105]
 ```
 
-2026-11-30 103 → 2026-12-29 104（+1）
+2026-12-01 103 → 2026-12-31 105（+2）
 
 
 ---

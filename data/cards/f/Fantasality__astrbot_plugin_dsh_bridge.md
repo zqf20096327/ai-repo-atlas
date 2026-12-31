@@ -1,6 +1,6 @@
 # Fantasality/astrbot_plugin_dsh_bridge
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-08-15 · [GitHub](https://github.com/Fantasality/astrbot_plugin_dsh_bridge) · 个人维护 · 中文 README
 
 **让 AstrBot 智能体调用本机 DeepSeek Harness 智能体的桥接插件**
 
@@ -11,7 +11,7 @@ AstrBot 插件，为主智能体提供 `dsh_ask`/`dsh_ping` 两个函数工具�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ AstrBot 插件，为主智能体提供 `dsh_ask`/`dsh_ping` 两个函数工具�
 ```mermaid
 xychart-beta
     title "Fantasality/astrbot_plugin_dsh_bridge 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

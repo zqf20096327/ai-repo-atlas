@@ -1,6 +1,6 @@
 # Zzz1phyrf/ComfyUI-H3-LongVideo
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 209 · Python · 推送 2026-12-16 · [GitHub](https://github.com/Zzz1phyrf/ComfyUI-H3-LongVideo) · 个人维护 · 中文 README
 
 **ComfyUI 长视频分段生成插件：MV 与数字人口播**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Zzz1phyrf/ComfyUI-H3-LongVideo 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-15", "2026-12-31"]
     y-axis "stars" 206 --> 210
     line [207, 208, 209, 209]
 ```
 
-2026-11-30 207 → 2026-12-29 209（+2）
+2026-12-01 207 → 2026-12-31 209（+2）
 
 
 ---

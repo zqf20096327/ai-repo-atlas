@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ruvnet/agentic-robotics 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "ruvnet/agentic-robotics 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 43 --> 46
-    line [44, 45]
+    line [44, 45, 45]
 ```
 
-2026-12-01 44 → 2026-12-30 45（+1）
+2026-12-02 44 → 2026-12-31 45（+1）
 
 
 ---

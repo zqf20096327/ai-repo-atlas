@@ -1,6 +1,6 @@
 # bentoml/yatai-image-builder
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Go · 推送 2026-11-19 · [GitHub](https://github.com/bentoml/yatai-image-builder) · 组织维护
 
 **在 k8s 中为 Bento 构建 OCI 镜像的 Yatai 组件**
 
@@ -44,12 +44,12 @@ BentoML Yatai 生态的 Kubernetes 组件：作为 BentoRequest CRD 的 operator
 ```mermaid
 xychart-beta
     title "bentoml/yatai-image-builder 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

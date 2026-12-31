@@ -1,6 +1,6 @@
 # Leostrange/DeepSeek-Harness-Android
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Kotlin · 推送 2026-11-13 · [GitHub](https://github.com/Leostrange/DeepSeek-Harness-Android) · 个人维护
 
 **DeepSeek Harness Android 的俄语化分支：安卓端 AI Agent 客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Leostrange/DeepSeek-Harness-Android 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16, 16]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 12 --> 19
+    line [13, 14, 15, 16, 18]
 ```
 
-2026-11-30 13 → 2026-12-29 16（+3）
+2026-12-01 13 → 2026-12-31 18（+5）
 
 
 ---

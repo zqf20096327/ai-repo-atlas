@@ -1,6 +1,6 @@
 # r2hu1/skate
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · TypeScript · 推送 2026-07-24 · [GitHub](https://github.com/r2hu1/skate) · 个人维护
 
 **本地化 CLI：把长视频自动切成竖屏爆款短视频，全程离线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "r2hu1/skate 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-31 26（+1）
 
 
 ---

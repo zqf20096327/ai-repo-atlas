@@ -1,6 +1,6 @@
 # IcecreamAgent/CoverDrive
 
-⭐ 10 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/IcecreamAgent/CoverDrive) · [官网](https://coverdrive.icecream.xin) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/IcecreamAgent/CoverDrive) · [官网](https://coverdrive.icecream.xin) · 个人维护 · 中文 README
 
 **面向开发者的实时语音 Agent：语音对话可打断，后台任务不中断**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IcecreamAgent/CoverDrive 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-25", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 7 --> 11
-    line [8, 9, 8, 9, 10, 10]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-25", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 7 --> 12
+    line [8, 9, 8, 9, 10, 11]
 ```
 
-2026-12-16 8 → 2026-12-30 10（+2）
+2026-12-16 8 → 2026-12-31 11（+3）
 
 
 ---

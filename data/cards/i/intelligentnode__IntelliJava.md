@@ -1,6 +1,6 @@
 # intelligentnode/IntelliJava
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 64 · Java · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/intelligentnode/IntelliJava) · [官网](https://show.intellinode.ai/) · 个人维护
 
 **Java 库：用少量代码接入文本/图像/语音生成模型**
 
@@ -11,7 +11,7 @@ IntelliJava 是一个 Java 库，提供 RemoteLanguageModel、RemoteImageModel�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ IntelliJava 是一个 Java 库，提供 RemoteLanguageModel、RemoteImageModel�
 ```mermaid
 xychart-beta
     title "intelligentnode/IntelliJava 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-31"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-12-21 64 → 2026-12-29 64（+0）
+2026-12-21 64 → 2026-12-31 64（+0）
 
 
 ---

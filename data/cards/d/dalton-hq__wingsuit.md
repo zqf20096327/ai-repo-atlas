@@ -42,6 +42,18 @@ macOS 桌面代理应用（Swift 前端 + Rust 核心），可同时在 Safari�
 > L13: The venue changed. **One agent updates the event page in Chromium. Another drafts an email to 64 guests in TextEdit
 > L147: The Swift app handles speech, shortcuts and overlays. It talks over a local Unix socket to the Rust core, which co
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dalton-hq/wingsuit 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3eb6dad4a96e` · [字段定义](../../DATASET.md)*

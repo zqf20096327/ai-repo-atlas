@@ -1,6 +1,6 @@
 # Kinggoz18/armature
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Kinggoz18/armature) · 个人维护
+⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Kinggoz18/armature) · 个人维护
 
 **帮助 LLM 构建并修复 three.js 三维场景的工具**
 
@@ -45,13 +45,13 @@ Armature 为语言模型提供构建 three.js 三维场景的执行与校验环�
 
 ```mermaid
 xychart-beta
-    title "Kinggoz18/armature 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 7 --> 14
-    line [8, 13]
+    title "Kinggoz18/armature 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 7 --> 18
+    line [8, 13, 17]
 ```
 
-2026-12-28 8 → 2026-12-30 13（+5）
+2026-12-28 8 → 2026-12-31 17（+9）
 
 
 ---

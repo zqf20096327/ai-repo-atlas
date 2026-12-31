@@ -1,6 +1,6 @@
 # microsoft/superbenchmark
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 401 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/superbenchmark) · [官网](https://aka.ms/superbench) · 组织维护
 
 **面向 AI 基础设施的验证与性能剖析工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/superbenchmark 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-28", "2026-12-31"]
     y-axis "stars" 400 --> 403
     line [401, 402, 401, 401]
 ```
 
-2026-11-30 401 → 2026-12-29 401（+0）
+2026-12-01 401 → 2026-12-31 401（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # PointCloudYC/se-pseudogrid
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Jupyter Notebook · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/PointCloudYC/se-pseudogrid) · 个人维护
 
 **管道点云分类论文 SE-PseudoGrid 的官方 PyTorch 实现**
 
@@ -11,7 +11,7 @@ Automation in Construction 论文的官方实现仓库：基于 SENet 的 squeez
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Automation in Construction 论文的官方实现仓库：基于 SENet 的 squeez
 ```mermaid
 xychart-beta
     title "PointCloudYC/se-pseudogrid 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-26 10 → 2026-12-29 10（+0）
+2026-12-26 10 → 2026-12-31 10（+0）
 
 
 ---

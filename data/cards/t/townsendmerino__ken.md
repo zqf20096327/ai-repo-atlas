@@ -1,6 +1,6 @@
 # townsendmerino/ken
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 34 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/townsendmerino/ken) · [官网](https://goinfer.dev) · 个人维护
 
 **为编码 agent 提供本地混合代码搜索的 MCP 服务器**
 
@@ -11,7 +11,7 @@ ken 是一个用纯 Go 实现的本地代码搜索引擎，以单个静态二进
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ ken 是一个用纯 Go 实现的本地代码搜索引擎，以单个静态二进
 ```mermaid
 xychart-beta
     title "townsendmerino/ken 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-27", "2026-12-31"]
     y-axis "stars" 33 --> 36
     line [35, 34, 34]
 ```
 
-2026-12-23 35 → 2026-12-29 34（-1）
+2026-12-23 35 → 2026-12-31 34（-1）
 
 
 ---

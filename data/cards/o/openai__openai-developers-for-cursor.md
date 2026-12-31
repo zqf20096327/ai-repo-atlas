@@ -1,6 +1,6 @@
 # openai/openai-developers-for-cursor
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/openai/openai-developers-for-cursor) · 组织维护
 
 **面向 Cursor 的 OpenAI 开发者工作流插件包（MCP+技能）**
 
@@ -11,7 +11,7 @@ OpenAI 官方发布的 Cursor 插件：捆绑公开的 OpenAI Docs MCP server �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ OpenAI 官方发布的 Cursor 插件：捆绑公开的 OpenAI Docs MCP server �
 ```mermaid
 xychart-beta
     title "openai/openai-developers-for-cursor 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-17", "2026-12-31"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-30 13 → 2026-12-29 15（+2）
+2026-12-01 13 → 2026-12-31 15（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # youbai1995/ai-agent-mirrors
 
-⭐ 3 · 推送 2026-12-29 · [GitHub](https://github.com/youbai1995/ai-agent-mirrors) · [官网](https://github.com/youbai1995/wireloom) · 个人维护 · 中文 README
+⭐ 3 · 推送 2026-12-30 · [GitHub](https://github.com/youbai1995/ai-agent-mirrors) · [官网](https://github.com/youbai1995/wireloom) · 个人维护 · 中文 README
 
 **面向国内用户的 AI 编码工具官方安装包镜像与校验源**
 
@@ -40,6 +40,18 @@
 > L3: > **Automated Official Installer Mirror for AI Coding Agents** — **Google Antigravity (Desktop & `agy` CLI)**, **Cla
 > L5: > 每 6 小时自动从官方源同步最新原版安装包（保留 Anthropic / Google / OpenAI 原始数字签名，零修改），提供 GitHub Release 直链与中国大陆加速下载链接。
 > L55: 本仓库完全由 GitHub Actions 自动化脚本从 Google、Anthropic、OpenAI 官方分发端点拉取并原样上传，不做任何解包或重打包。所有安装包均保留原厂商数字签名（Windows Authenticode 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "youbai1995/ai-agent-mirrors 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

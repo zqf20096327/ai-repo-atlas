@@ -1,6 +1,6 @@
 # awslabs/project-lakechain
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 191 · TypeScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/awslabs/project-lakechain) · [官网](https://awslabs.github.io/project-lakechain/) · 组织维护
 
 **AWS 上构建可扩展文档处理管线的 CDK 框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "awslabs/project-lakechain 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 189 --> 191
-    line [190, 190]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 189 --> 192
+    line [190, 191]
 ```
 
-2026-11-30 190 → 2026-12-29 190（+0）
+2026-12-01 190 → 2026-12-31 191（+1）
 
 
 ---

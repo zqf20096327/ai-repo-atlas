@@ -1,6 +1,6 @@
 # google-deepmind/c3_neural_compression
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 105 · Python · Apache-2.0 · 推送 2026-06-11 · [GitHub](https://github.com/google-deepmind/c3_neural_compression) · 组织维护
 
 **DeepMind C3 神经压缩论文官方代码：单图/视频过拟合压缩**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "google-deepmind/c3_neural_compression 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 104 --> 106
     line [105, 105]
 ```
 
-2026-11-30 105 → 2026-12-29 105（+0）
+2026-12-01 105 → 2026-12-31 105（+0）
 
 
 ---

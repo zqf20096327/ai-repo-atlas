@@ -1,6 +1,6 @@
 # julymetodiev/post-cortex
 
-⭐ 23 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/julymetodiev/post-cortex) · [官网](https://pcx.is) · 个人维护
+⭐ 23 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/julymetodiev/post-cortex) · [官网](https://pcx.is) · 个人维护
 
 **AI agent 的持久记忆模块与运行 harness**
 
@@ -45,12 +45,12 @@ Post-Cortex（现为 PCX）将 agent 的决策、修复与学习内容转为类�
 ```mermaid
 xychart-beta
     title "julymetodiev/post-cortex 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-01 23 → 2026-12-30 23（+0）
+2026-12-02 23 → 2026-12-31 23（+0）
 
 
 ---

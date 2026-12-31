@@ -1,6 +1,6 @@
 # joshuagemvicente/habi
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/joshuagemvicente/habi) · [官网](https://habicli.cc) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/joshuagemvicente/habi) · [官网](https://habicli.cc) · 个人维护
 
 **给开发者的终端编码 agent 编排器：线程、审批与委托集中管理**
 
@@ -45,13 +45,13 @@ habi 是一个终端 TUI 工具，把用户已安装并登录的编码 agent CLI
 
 ```mermaid
 xychart-beta
-    title "joshuagemvicente/habi 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-30"]
+    title "joshuagemvicente/habi 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-24 3 → 2026-12-30 4（+1）
+2026-12-24 3 → 2026-12-31 4（+1）
 
 
 ---

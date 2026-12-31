@@ -1,6 +1,6 @@
 # Aatmaj-Zephyr/Machine-Learning-notes
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Python · 推送 2026-01-04 · [GitHub](https://github.com/Aatmaj-Zephyr/Machine-Learning-notes) · 个人维护
 
 **手写机器学习学习笔记及配套课程资源清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Aatmaj-Zephyr/Machine-Learning-notes 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

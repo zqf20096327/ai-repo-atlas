@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RhythrosaLabs/DuoGPT 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "RhythrosaLabs/DuoGPT 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 19 --> 25
-    line [20, 24]
+    line [20, 24, 24]
 ```
 
-2026-12-01 20 → 2026-12-30 24（+4）
+2026-12-02 20 → 2026-12-31 24（+4）
 
 
 ---

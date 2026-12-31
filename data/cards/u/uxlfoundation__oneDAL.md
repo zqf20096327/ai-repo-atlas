@@ -1,6 +1,6 @@
 # uxlfoundation/oneDAL
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 656 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/uxlfoundation/oneDAL) · [官网](http://uxlfoundation.github.io/oneDAL/) · 组织维护
 
 **C++/DPC++ 机器学习库：为表格数据提供 CPU/GPU 加速算法**
 
@@ -11,7 +11,7 @@ UXL Foundation 治理的 oneAPI 规范实现，提供面向表格数据的机器
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ UXL Foundation 治理的 oneAPI 规范实现，提供面向表格数据的机器
 ```mermaid
 xychart-beta
     title "uxlfoundation/oneDAL 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-31"]
     y-axis "stars" 653 --> 657
     line [654, 655, 656, 656]
 ```
 
-2026-11-30 654 → 2026-12-29 656（+2）
+2026-12-01 654 → 2026-12-31 656（+2）
 
 
 ---

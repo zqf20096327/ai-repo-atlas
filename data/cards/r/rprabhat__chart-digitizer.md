@@ -1,6 +1,6 @@
 # rprabhat/chart-digitizer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-04-03 · [GitHub](https://github.com/rprabhat/chart-digitizer) · 个人维护
 
 **从图表图像提取数据点的机器学习工具（Jupyter Notebook）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "rprabhat/chart-digitizer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

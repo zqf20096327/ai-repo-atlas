@@ -1,6 +1,6 @@
 # ignfab/geocontext
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ignfab/geocontext) · 组织维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ignfab/geocontext) · 组织维护
 
 **让 AI 助手查询法国 IGN 地理数据的 MCP 服务器**
 
@@ -46,13 +46,13 @@ Geocontext 是一个 MCP 服务器，作为 AI 助手与法国 IGN Géoplateform
 
 ```mermaid
 xychart-beta
-    title "ignfab/geocontext 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-30"]
-    y-axis "stars" 33 --> 37
-    line [34, 35, 36, 36]
+    title "ignfab/geocontext 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 34 --> 38
+    line [35, 36, 37]
 ```
 
-2026-12-01 34 → 2026-12-30 36（+2）
+2026-12-02 35 → 2026-12-31 37（+2）
 
 
 ---

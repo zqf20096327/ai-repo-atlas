@@ -1,6 +1,6 @@
 # LanyXiaosheng/bookflow-agent-skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 14 · MIT · 推送 2026-09-17 · [GitHub](https://github.com/LanyXiaosheng/bookflow-agent-skill) · 个人维护 · 中文 README
 
 **让 AI 代理按 HTTP/SSE 驱动 Bookflow 番茄短篇生产管线的技能文档**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LanyXiaosheng/bookflow-agent-skill 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-28 14 → 2026-12-29 14（+0）
+2026-12-28 14 → 2026-12-31 14（+0）
 
 
 ---

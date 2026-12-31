@@ -1,6 +1,6 @@
 # dinhgia2106/VIMEK
 
-⭐ 20 · HTML · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/dinhgia2106/VIMEK) · [官网](https://vimek.vn) · 个人维护
+⭐ 20 · HTML · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/dinhgia2106/VIMEK) · [官网](https://vimek.vn) · 个人维护
 
 **面向越南语用户的轻量离线 AI 输入法（Win/Android/iOS）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "dinhgia2106/VIMEK 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-10", "2026-12-30"]
+    title "dinhgia2106/VIMEK 星数(近 5 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-10", "2026-12-30", "2026-12-31"]
     y-axis "stars" 15 --> 21
-    line [16, 18, 19, 20]
+    line [16, 18, 19, 20, 20]
 ```
 
-2026-12-06 16 → 2026-12-30 20（+4）
+2026-12-06 16 → 2026-12-31 20（+4）
 
 
 ---

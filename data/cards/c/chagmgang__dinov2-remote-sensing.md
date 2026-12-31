@@ -1,6 +1,6 @@
 # chagmgang/dinov2-remote-sensing
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 43 · Jupyter Notebook · 推送 2026-12-23 · [GitHub](https://github.com/chagmgang/dinov2-remote-sensing) · 个人维护
 
 **遥感领域 DINOv2 自监督模型训练与评估复现库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chagmgang/dinov2-remote-sensing 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-31"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-12-24 43 → 2026-12-29 43（+0）
+2026-12-24 43 → 2026-12-31 43（+0）
 
 
 ---

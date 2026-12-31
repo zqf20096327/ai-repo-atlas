@@ -1,6 +1,6 @@
 # kieranjwood/slow-momentum-fast-reversion
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 283 · Python · MIT · 推送 2026-03-19 · [GitHub](https://github.com/kieranjwood/slow-momentum-fast-reversion) · [官网](https://kieranjwood.github.io/publication/slow-momentum-fast-reversion/) · 组织维护
 
 **论文配套代码：深度学习+变点检测的动量交易策略**
 
@@ -11,7 +11,7 @@ Oxford 研究者论文《Slow Momentum with Fast Reversion: A Trading Strategy U
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Oxford 研究者论文《Slow Momentum with Fast Reversion: A Trading Strategy U
 ```mermaid
 xychart-beta
     title "kieranjwood/slow-momentum-fast-reversion 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-25", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-25", "2026-12-26", "2026-12-31"]
     y-axis "stars" 279 --> 284
     line [280, 281, 282, 283, 283]
 ```
 
-2026-11-30 280 → 2026-12-29 283（+3）
+2026-12-01 280 → 2026-12-31 283（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # KwanWaiPang/Awesome-Diffusion-based-SLAM
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 36 · 推送 2026-05-02 · [GitHub](https://github.com/KwanWaiPang/Awesome-Diffusion-based-SLAM) · [官网](https://kwanwaipang.github.io/Diffusion_SLAM/) · 个人维护 · 中文 README
 
 **扩散模型 SLAM 论文策展清单：匹配/深度/位姿估计**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "KwanWaiPang/Awesome-Diffusion-based-SLAM 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-30 36 → 2026-12-29 36（+0）
+2026-12-01 36 → 2026-12-31 36（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # LukasZahradnik/PyNeuraLogic
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 314 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/LukasZahradnik/PyNeuraLogic) · [官网](https://pyneuralogic.readthedocs.io/) · 个人维护
 
 **用 Python 编写可微分逻辑程序的关系学习框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LukasZahradnik/PyNeuraLogic 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-18", "2026-12-31"]
     y-axis "stars" 312 --> 315
     line [314, 313, 314, 314]
 ```
 
-2026-11-30 314 → 2026-12-29 314（+0）
+2026-12-01 314 → 2026-12-31 314（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # nihui/ncnn-android-squeezenet
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 189 · C++ · 推送 2026-10-27 · [GitHub](https://github.com/nihui/ncnn-android-squeezenet) · 个人维护
 
 **基于 ncnn 的 Android 端 SqueezeNet 图像分类示例项目**
 
@@ -46,12 +46,12 @@ ncnn 库官方示例工程：在 Android 上运行 SqueezeNet 卷积神经网络
 ```mermaid
 xychart-beta
     title "nihui/ncnn-android-squeezenet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 188 --> 190
     line [189, 189]
 ```
 
-2026-11-30 189 → 2026-12-29 189（+0）
+2026-12-01 189 → 2026-12-31 189（+0）
 
 
 ---

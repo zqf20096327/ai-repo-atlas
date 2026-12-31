@@ -1,6 +1,6 @@
 # LIU42/Surveillance
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 16 · Vue · 推送 2026-08-24 · [GitHub](https://github.com/LIU42/Surveillance) · 个人维护 · 中文 README
 
 **面向监控视频的视频异常行为检测系统（模型+前后端）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LIU42/Surveillance 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 16（+1）
+2026-12-01 15 → 2026-12-31 16（+1）
 
 
 ---

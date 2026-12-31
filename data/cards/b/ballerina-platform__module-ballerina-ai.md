@@ -44,12 +44,12 @@ Ballerina 平台下的 ai 模块源码仓库，提供用 Ballerina 语言构建�
 ```mermaid
 xychart-beta
     title "ballerina-platform/module-ballerina-ai 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-22", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-22", "2026-12-31"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-12-01 24 → 2026-12-30 25（+1）
+2026-12-02 24 → 2026-12-31 25（+1）
 
 
 ---

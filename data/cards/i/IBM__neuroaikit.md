@@ -1,6 +1,6 @@
 # IBM/neuroaikit
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/IBM/neuroaikit) · 组织维护
 
 **面向生物学启发 AI 的 SNN 工具库：构建 SNU 神经网络**
 
@@ -11,7 +11,7 @@ IBM 维护的 TensorFlow 2.x 生物启发 AI 工具库，用于构建基于 SNU�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ IBM 维护的 TensorFlow 2.x 生物启发 AI 工具库，用于构建基于 SNU�
 ```mermaid
 xychart-beta
     title "IBM/neuroaikit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

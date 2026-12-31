@@ -41,6 +41,18 @@
 > L6:  Built with Rust, GPUI and GPUI Kit — instant selection translation, local Windows OCR, concurrent engines, and offl
 > L34: - **Settings & Updates**: What's New is available from Settings. Most preferences apply instantly, LLM endpoints ha
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pastchais/glosyn 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5c93e993e177` · [字段定义](../../DATASET.md)*

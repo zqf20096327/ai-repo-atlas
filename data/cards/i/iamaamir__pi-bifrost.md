@@ -1,6 +1,6 @@
 # iamaamir/pi-bifrost
 
-⭐ 86 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/iamaamir/pi-bifrost) · [官网](https://iamaamir.github.io/pi-bifrost/) · 个人维护
+⭐ 86 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/iamaamir/pi-bifrost) · [官网](https://iamaamir.github.io/pi-bifrost/) · 个人维护
 
 **为 Pi 编码助手按任务复杂度/价格/速度自动选择模型的扩展**
 
@@ -45,13 +45,13 @@ Pi-Bifrost 是 Pi 的模型路由扩展：在用户发送消息前，从允许�
 
 ```mermaid
 xychart-beta
-    title "iamaamir/pi-bifrost 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-30"]
+    title "iamaamir/pi-bifrost 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-30", "2026-12-31"]
     y-axis "stars" 81 --> 87
-    line [83, 84, 83, 84, 82, 83, 84, 85, 86]
+    line [83, 84, 83, 84, 82, 83, 84, 85, 86, 86]
 ```
 
-2026-12-01 83 → 2026-12-30 86（+3）
+2026-12-02 83 → 2026-12-31 86（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # ali-faraz-py/Picassify
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · Python · 推送 2026-09-17 · [GitHub](https://github.com/ali-faraz-py/Picassify) · [官网](https://picassify-art.streamlit.app/) · 个人维护
 
 **给普通用户的神经风格迁移图像生成 Web 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ali-faraz-py/Picassify 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # sebuzdugan/frai
 
-⭐ 54 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sebuzdugan/frai) · [官网](https://frai.cc) · 个人维护
+⭐ 54 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sebuzdugan/frai) · [官网](https://frai.cc) · 个人维护
 
 **为 AI agent 承诺做自动化测试并签名结果的 CLI 工具**
 
@@ -46,12 +46,12 @@ FRAI 通过伪造客户对 agent 运行 100 次测试，记录其全部工具调
 ```mermaid
 xychart-beta
     title "sebuzdugan/frai 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-12-01 54 → 2026-12-30 54（+0）
+2026-12-02 54 → 2026-12-31 54（+0）
 
 
 ---

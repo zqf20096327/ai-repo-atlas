@@ -1,6 +1,6 @@
 # softcite/software-mentions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 86 · JavaScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/softcite/software-mentions) · 组织维护
 
 **从学术文献 PDF/XML 中识别软件提及与引用的服务**
 
@@ -11,7 +11,7 @@ GROBID 模块形式的服务，识别学术文本、出版商 XML 和 PDF 中的
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ GROBID 模块形式的服务，识别学术文本、出版商 XML 和 PDF 中的
 ```mermaid
 xychart-beta
     title "softcite/software-mentions 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-23", "2026-12-31"]
     y-axis "stars" 83 --> 87
     line [84, 85, 86, 86]
 ```
 
-2026-11-30 84 → 2026-12-29 86（+2）
+2026-12-01 84 → 2026-12-31 86（+2）
 
 
 ---

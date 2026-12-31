@@ -1,17 +1,17 @@
 # weaviate/weaviate
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17,023 · Go · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/weaviate/weaviate) · [官网](https://weaviate.io/developers/weaviate/) · 组织维护
 
-**面向开发者的开源向量数据库，支持语义搜索与 RAG**
+**云原生向量数据库：面向 AI 应用的向量检索与 RAG 存储**
 
-用 Go 编写的云原生向量数据库，同时存储对象与向量，将向量相似搜索、关键词过滤、检索增强生成（RAG）与重排序整合在单一查询接口。支持导入时用集成模型自动向量化，或直接导入预计算向量；生产部署内置多租户、复制、RBAC 与向量压缩。通过 REST/gRPC/GraphQL API 访问，提供 Python、JavaScript/TypeScript、Java、Go、C# 等客户端库。许可为 BSD 3-Clause 加 wl/ 目录下的商业许可，企业功能需许可证密钥。
+以 Go 编写的开源向量数据库，同时存储对象与向量，在单一查询接口中组合向量相似检索、BM25 关键词过滤、RAG 生成检索与重排序。支持导入时用集成模型自动向量化，或直接写入预计算向量；内置多租户、副本、RBAC 授权与向量压缩。提供 REST/gRPC/GraphQL API 与 Python/JS/Java/Go/C# 客户端库；通过 Docker、Kubernetes 或 Weaviate Cloud 部署，wl/ 目录下文件需商业许可密钥。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -26,39 +26,38 @@
 
 ## 能力要点
 
-- 向量搜索、关键词过滤、RAG 与重排序在单一查询接口
-- 导入时自动向量化（集成 OpenAI、Cohere、HuggingFace 等模型）或导入自有向量
-- 内置多租户、复制、RBAC、向量压缩等生产特性
-- 提供面向 Claude Code、Cursor 等 coding agent 的 Weaviate Agent Skills
+- 向量检索 + BM25 关键词过滤 + 图像搜索的组合查询
+- 内置生成检索（RAG）与重排序能力
+- 多租户、副本、RBAC、水平扩展与向量压缩
+- REST、gRPC、GraphQL 三种 API，五种语言的官方客户端库
 
 ## 适用场景
 
-- 搭建 RAG 系统与问答机器人
-- 对十亿级向量做语义搜索与混合搜索
-- 构建推荐引擎与内容分类应用
+- 为 RAG 系统提供向量存储与混合检索
+- 构建语义搜索、图像搜索与推荐引擎
+- 为聊天机器人与内容分类应用提供检索后端
 
 ## 场景标签
 
-`向量数据库` `语义搜索` `推荐系统` · 领域:知识与检索
+`向量数据库` `语义搜索` `RAG` `推荐系统` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L9: **Weaviate** is a cloud-native vector database that stores both objects and vectors, enabling semantic search at sca
-> L75: Weaviate exposes REST API, gRPC API, and GraphQL API to communicate with the database server.
-> L146: |**LLM and Agent Frameworks**|Build agents and generative AI applications|Agno, Composio, CrewAI, DSPy, Dynamiq, H
+> L8: **Weaviate** is a cloud-native vector database that stores both objects and vectors, enabling semantic search at sca
+> L74: Weaviate exposes REST API, gRPC API, and GraphQL API to communicate with the database server.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "weaviate/weaviate 星数(近 25 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 16968 --> 17025
-    line [16972, 16973, 16980, 16982, 16984, 16983, 16985, 16987, 16992, 16994, 16993, 16996, 16998, 17000, 16999, 17003, 17002, 17004, 17005, 17010, 17013, 17014, 17018, 17021, 17021]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 16967 --> 17028
+    line [16972, 16973, 16980, 16982, 16984, 16983, 16985, 16987, 16992, 16994, 16993, 16996, 16998, 17000, 16999, 17003, 17002, 17004, 17005, 17010, 17013, 17014, 17018, 17021, 17023]
 ```
 
-2026-11-30 16,972 → 2026-12-29 17,021（+49）
+2026-12-01 16,972 → 2026-12-31 17,023（+51）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 mid · 依据 README sha `a58a49eea174` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `263f260b54e8` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # lufox-digital/github-project-skill
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · Shell · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/lufox-digital/github-project-skill) · 组织维护
 
 **给 AI agent 提供 GitHub 仓库配置与管理流程知识的技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/github-project-skill 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-05", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-05 13 → 2026-12-29 13（+0）
+2026-12-05 13 → 2026-12-31 13（+0）
 
 
 ---

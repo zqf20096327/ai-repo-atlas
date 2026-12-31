@@ -1,6 +1,6 @@
 # backpropagation6/claude-linkedin-automation
 
-⭐ 37 · Shell · MIT · 推送 2026-04-07 · [GitHub](https://github.com/backpropagation6/claude-linkedin-automation) · [官网](https://giovanniliguori.it) · 个人维护
+⭐ 38 · Shell · MIT · 推送 2026-04-07 · [GitHub](https://github.com/backpropagation6/claude-linkedin-automation) · [官网](https://giovanniliguori.it) · 个人维护
 
 **让 Claude 自主运营 LinkedIn 主页的 agent 技能（含反检测体系）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "backpropagation6/claude-linkedin-automation 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-17", "2026-12-30"]
-    y-axis "stars" 34 --> 38
-    line [35, 36, 37, 37]
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-17", "2026-12-31"]
+    y-axis "stars" 34 --> 39
+    line [35, 36, 37, 38]
 ```
 
-2026-12-01 35 → 2026-12-30 37（+2）
+2026-12-02 35 → 2026-12-31 38（+3）
 
 
 ---

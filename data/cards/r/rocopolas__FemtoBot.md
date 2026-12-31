@@ -1,6 +1,6 @@
 # rocopolas/FemtoBot
 
-⭐ 25 · Python · 推送 2026-03-04 · [GitHub](https://github.com/rocopolas/FemtoBot) · 个人维护
+⭐ 24 · Python · 推送 2026-03-04 · [GitHub](https://github.com/rocopolas/FemtoBot) · 个人维护
 
 **面向小型本地模型的个人 AI 助手，提供 Telegram 机器人与 TUI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rocopolas/FemtoBot 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 23 --> 26
+    line [25, 24]
 ```
 
-2026-12-01 25 → 2026-12-30 25（+0）
+2026-12-02 25 → 2026-12-31 24（-1）
 
 
 ---

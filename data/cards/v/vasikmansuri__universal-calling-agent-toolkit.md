@@ -1,6 +1,6 @@
 # vasikmansuri/universal-calling-agent-toolkit
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/vasikmansuri/universal-calling-agent-toolkit) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/vasikmansuri/universal-calling-agent-toolkit) · 个人维护
 
 **为既有 AI 电话呼叫代理提供电话适配、音频管线、邮箱采集与 RAG 组件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vasikmansuri/universal-calling-agent-toolkit 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-01 13 → 2026-12-30 13（+0）
+2026-12-02 13 → 2026-12-31 14（+1）
 
 
 ---

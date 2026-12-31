@@ -1,6 +1,6 @@
 # FriendsOfREDAXO/insert_text
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · PHP · MIT · 推送 2026-11-11 · [GitHub](https://github.com/FriendsOfREDAXO/insert_text) · 组织维护
 
 **REDAXO 媒体管理器插件：在图片上叠加文字（如水印/日期）**
 
@@ -11,7 +11,7 @@ Friends Of REDAXO 维护的 REDAXO CMS 插件，为媒体管理器（Media Manag
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Friends Of REDAXO 维护的 REDAXO CMS 插件，为媒体管理器（Media Manag
 ```mermaid
 xychart-beta
     title "FriendsOfREDAXO/insert_text 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

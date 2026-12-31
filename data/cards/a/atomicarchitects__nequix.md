@@ -1,6 +1,6 @@
 # atomicarchitects/nequix
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 82 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/atomicarchitects/nequix) · [官网](https://arxiv.org/abs/2601.07742) · 组织维护
 
 **面向材料科研的低成本训练原子间势基础模型**
 
@@ -11,7 +11,7 @@ Nequix 提供材料科学领域的机器学习原子间势基础模型源码与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -50,12 +50,12 @@ Nequix 提供材料科学领域的机器学习原子间势基础模型源码与�
 ```mermaid
 xychart-beta
     title "atomicarchitects/nequix 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
     y-axis "stars" 80 --> 83
     line [81, 82, 82]
 ```
 
-2026-11-30 81 → 2026-12-29 82（+1）
+2026-12-01 81 → 2026-12-31 82（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # portdeveloper/docusaurus-plugin-copy-page-button
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/portdeveloper/docusaurus-plugin-copy-page-button) · [官网](https://www.npmjs.com/package/docusaurus-plugin-copy-page-button) · 个人维护
+⭐ 20 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/portdeveloper/docusaurus-plugin-copy-page-button) · [官网](https://www.npmjs.com/package/docusaurus-plugin-copy-page-button) · 个人维护
 
 **给 Docusaurus 文档站加“复制页面”按钮，一键提取 Markdown 供 AI 工具使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "portdeveloper/docusaurus-plugin-copy-page-button 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-12-01 19 → 2026-12-30 19（+0）
+2026-12-02 19 → 2026-12-31 20（+1）
 
 
 ---

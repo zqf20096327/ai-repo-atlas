@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_Humanizer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Python · 推送 2026-09-15 · [GitHub](https://github.com/47thtechcorner/RayCodes_Humanizer) · [官网](https://youtu.be/A5Z7XJpZLWI) · 个人维护
 
 **本地运行的人工智能文本人性化处理 skill：将 AI 生成的技术文档改写为开发者博客文体**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "47thtechcorner/RayCodes_Humanizer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

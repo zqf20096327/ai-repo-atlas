@@ -1,6 +1,6 @@
 # berkayturanci/voicebridge
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · JavaScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/berkayturanci/voicebridge) · [官网](https://berkayturanci.github.io/voicebridge/) · 个人维护
 
 **用手机语音远程对话和操控 Claude Code 等编码代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "berkayturanci/voicebridge 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 16 --> 23
-    line [17, 18, 19, 20, 21, 22, 22]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 16 --> 24
+    line [17, 18, 19, 20, 21, 22, 23]
 ```
 
-2026-11-30 17 → 2026-12-29 22（+5）
+2026-12-01 17 → 2026-12-31 23（+6）
 
 
 ---

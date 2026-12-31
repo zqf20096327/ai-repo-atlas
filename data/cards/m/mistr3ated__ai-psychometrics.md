@@ -1,6 +1,6 @@
 # mistr3ated/ai-psychometrics
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mistr3ated/ai-psychometrics) · [官网](https://psychometrics.ai) · 个人维护
 
 **心理学测量 AI 在线书的配套代码库（含 Seedling 模型套件）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mistr3ated/ai-psychometrics 星数(近 5 点)"
-    x-axis ["2026-12-07", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 11 --> 25
-    line [12, 21, 23, 24, 24]
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 11 --> 26
+    line [12, 21, 23, 24, 25]
 ```
 
-2026-12-07 12 → 2026-12-29 24（+12）
+2026-12-07 12 → 2026-12-31 25（+13）
 
 
 ---

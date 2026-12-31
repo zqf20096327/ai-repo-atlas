@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cadamcat/llms-on-apple-neural-engine 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-12-30"]
+    title "cadamcat/llms-on-apple-neural-engine 星数(近 3 点)"
+    x-axis ["2026-10-26", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 11
-    line [3, 10]
+    line [3, 10, 10]
 ```
 
-2026-10-26 3 → 2026-12-30 10（+7）
+2026-10-26 3 → 2026-12-31 10（+7）
 
 
 ---

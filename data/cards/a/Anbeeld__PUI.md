@@ -1,6 +1,6 @@
 # Anbeeld/PUI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Anbeeld/PUI) · [官网](https://anbeeld.com/projects/pui) · 个人维护
 
 **给 Pi 编码 agent 装上桌面/Web 工作区界面的一键组装层**
 
@@ -11,7 +11,7 @@ PUI 是围绕 Pi coding agent 的安装与组装层：一条命令在 Windows/ma
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ PUI 是围绕 Pi coding agent 的安装与组装层：一条命令在 Windows/ma
 ```mermaid
 xychart-beta
     title "Anbeeld/PUI 星数(近 4 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-31"]
     y-axis "stars" 13 --> 20
     line [14, 18, 19, 19]
 ```
 
-2026-12-25 14 → 2026-12-29 19（+5）
+2026-12-25 14 → 2026-12-31 19（+5）
 
 
 ---

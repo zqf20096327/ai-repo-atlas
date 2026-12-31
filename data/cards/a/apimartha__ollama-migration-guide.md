@@ -1,6 +1,6 @@
 # apimartha/ollama-migration-guide
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 92 · Python · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/apimartha/ollama-migration-guide) · [官网](https://go.apimart.ai/k-a6d50e) · 组织维护 · 中文 README
 
 **通过 APIMart 网关调用 SkyReels V4 视频模型的接口文档**
 
@@ -11,7 +11,7 @@ APIMart 维护的模型调用文档仓库：说明如何经 OpenAI 兼容端点 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ APIMart 维护的模型调用文档仓库：说明如何经 OpenAI 兼容端点 
 ```mermaid
 xychart-beta
     title "apimartha/ollama-migration-guide 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 91 --> 94
     line [93, 92, 92]
 ```
 
-2026-11-30 93 → 2026-12-29 92（-1）
+2026-12-01 93 → 2026-12-31 92（-1）
 
 
 ---

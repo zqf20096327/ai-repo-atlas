@@ -1,6 +1,6 @@
 # smhassanerfani/atlantis
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 50 · Python · 推送 2026-07-22 · [GitHub](https://github.com/smhassanerfani/atlantis) · 组织维护
 
 **水体图像语义分割基准数据集（5,195 张，56 类标签）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "smhassanerfani/atlantis 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-30 50 → 2026-12-29 50（+0）
+2026-12-01 50 → 2026-12-31 50（+0）
 
 
 ---

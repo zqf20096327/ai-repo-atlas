@@ -1,6 +1,6 @@
 # google-deepmind/forest_typology
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 121 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/google-deepmind/forest_typology) · 组织维护
 
 **森林类型与栖息地制图的基准数据集与地图层集合**
 
@@ -11,7 +11,7 @@ Google DeepMind 联合世界资源研究所等伙伴发布的森林研究资源�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Google DeepMind 联合世界资源研究所等伙伴发布的森林研究资源�
 ```mermaid
 xychart-beta
     title "google-deepmind/forest_typology 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 120 --> 122
     line [121, 121]
 ```
 
-2026-11-30 121 → 2026-12-29 121（+0）
+2026-12-01 121 → 2026-12-31 121（+0）
 
 
 ---

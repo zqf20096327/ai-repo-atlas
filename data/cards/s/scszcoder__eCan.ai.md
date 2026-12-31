@@ -1,6 +1,6 @@
 # scszcoder/eCan.ai
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/scszcoder/eCan.ai) · [官网](https://www.ecan.ai) · 个人维护 · 中文 README
 
 **面向跨境电商卖家的隐私优先 AI agent 应用：低代码编排与网络化运行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "scszcoder/eCan.ai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

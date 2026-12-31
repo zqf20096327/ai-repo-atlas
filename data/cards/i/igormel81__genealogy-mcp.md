@@ -1,6 +1,6 @@
 # igormel81/genealogy-mcp
 
-⭐ 32 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/igormel81/genealogy-mcp) · [官网](https://github.com/igormel81/genealogy-mcp#readme) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/igormel81/genealogy-mcp) · [官网](https://github.com/igormel81/genealogy-mcp#readme) · 个人维护
 
 **把任意 MCP 助手变成家谱研究员的工具集：档案检索+GEDCOM 编辑**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "igormel81/genealogy-mcp 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 14 --> 33
-    line [15, 16, 17, 19, 20, 21, 22, 27, 28, 32]
+    title "igormel81/genealogy-mcp 星数(近 11 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 14 --> 35
+    line [15, 16, 17, 19, 20, 21, 22, 27, 28, 32, 34]
 ```
 
-2026-12-01 15 → 2026-12-30 32（+17）
+2026-12-02 15 → 2026-12-31 34（+19）
 
 
 ---

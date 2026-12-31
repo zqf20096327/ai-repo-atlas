@@ -1,6 +1,6 @@
 # google-deepmind/multi_object_datasets
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 290 · Python · Apache-2.0 · 推送 2026-03-03 · [GitHub](https://github.com/google-deepmind/multi_object_datasets) · 组织维护
 
 **多物体场景表示学习数据集：带真值分割掩码与生成因子**
 
@@ -11,7 +11,7 @@ DeepMind 发布的多物体表示学习数据集合集，含 Multi-dSprites、Ob
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ DeepMind 发布的多物体表示学习数据集合集，含 Multi-dSprites、Ob
 ```mermaid
 xychart-beta
     title "google-deepmind/multi_object_datasets 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-07", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-07", "2026-12-13", "2026-12-31"]
     y-axis "stars" 288 --> 292
-    line [289, 290, 291, 289, 289]
+    line [289, 290, 291, 289, 290]
 ```
 
-2026-11-30 289 → 2026-12-29 289（+0）
+2026-12-01 289 → 2026-12-31 290（+1）
 
 
 ---

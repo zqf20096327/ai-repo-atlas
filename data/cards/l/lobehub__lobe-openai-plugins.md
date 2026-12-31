@@ -1,6 +1,6 @@
 # lobehub/lobe-openai-plugins
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 24 · TypeScript · MIT · 推送 2026-10-15 · [GitHub](https://github.com/lobehub/lobe-openai-plugins) · [官网](https://openai-collections.chat-plugin.lobehub.com) · 组织维护
 
 **LobeChat 的社区 ChatGPT 插件聚合目录（含代理）**
 
@@ -11,7 +11,7 @@ LobeHub 维护的 OpenAI/ChatGPT 插件聚合仓库：从社区筛选插件清�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ LobeHub 维护的 OpenAI/ChatGPT 插件聚合仓库：从社区筛选插件清�
 ```mermaid
 xychart-beta
     title "lobehub/lobe-openai-plugins 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

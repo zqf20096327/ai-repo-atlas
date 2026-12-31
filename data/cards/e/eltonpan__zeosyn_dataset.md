@@ -1,6 +1,6 @@
 # eltonpan/zeosyn_dataset
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 40 · Jupyter Notebook · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/eltonpan/zeosyn_dataset) · [官网](https://doi.org/10.1021/acscentsci.3c01615) · 组织维护
 
 **面向科研人员的沸石合成数据集，支持机器学习分析水热参数**
 
@@ -11,7 +11,7 @@ ACS Central Science 2024 论文的官方仓库，发布包含 23,961 条沸石�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ACS Central Science 2024 论文的官方仓库，发布包含 23,961 条沸石�
 ```mermaid
 xychart-beta
     title "eltonpan/zeosyn_dataset 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-19", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-12-19 40 → 2026-12-29 40（+0）
+2026-12-19 40 → 2026-12-31 40（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # shanananana/deepticket
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 51 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/shanananana/deepticket) · 个人维护 · 中文 README
 
 **自托管 AI 工单分诊与 Agent 编排平台，连接内部系统做首轮排查**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shanananana/deepticket 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-20", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-27", "2026-12-31"]
     y-axis "stars" 47 --> 72
     line [70, 54, 49, 51, 51]
 ```
 
-2026-11-30 70 → 2026-12-29 51（-19）
+2026-12-01 70 → 2026-12-31 51（-19）
 
 
 ---

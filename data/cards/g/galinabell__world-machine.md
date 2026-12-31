@@ -1,6 +1,6 @@
 # galinabell/world-machine
 
-⭐ 696 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/galinabell/world-machine) · [官网](https://galinabell.github.io/world-machine/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给环境美术与游戏工作室的地形生成工具参考页**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

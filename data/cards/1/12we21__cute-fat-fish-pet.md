@@ -1,6 +1,6 @@
 # 12we21/cute-fat-fish-pet
 
-⭐ 46 · JavaScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/12we21/cute-fat-fish-pet) · 个人维护 · 中文 README
+⭐ 47 · JavaScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/12we21/cute-fat-fish-pet) · 个人维护 · 中文 README
 
 **Windows 桌面宠物：蓝发小女仆，支持本地/在线模型陪聊与语音**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "12we21/cute-fat-fish-pet 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-22", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 41 --> 47
-    line [42, 43, 44, 45, 46]
+    title "12we21/cute-fat-fish-pet 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-22", "2026-12-25", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 41 --> 48
+    line [42, 43, 44, 45, 46, 47]
 ```
 
-2026-12-01 42 → 2026-12-30 46（+4）
+2026-12-02 42 → 2026-12-31 47（+5）
 
 
 ---

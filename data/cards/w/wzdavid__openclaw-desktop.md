@@ -1,6 +1,6 @@
 # wzdavid/openclaw-desktop
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 43 · TypeScript · MIT · 推送 2026-06-19 · [GitHub](https://github.com/wzdavid/openclaw-desktop) · [官网](https://bluedigit.ai) · 个人维护 · 中文 README
 
 **OpenClaw 的跨平台桌面工作台：聊天、配置与多 Agent 管理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wzdavid/openclaw-desktop 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-30 43 → 2026-12-29 43（+0）
+2026-12-01 43 → 2026-12-31 43（+0）
 
 
 ---

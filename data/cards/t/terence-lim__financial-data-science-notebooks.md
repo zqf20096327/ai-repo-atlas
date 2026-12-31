@@ -1,6 +1,6 @@
 # terence-lim/financial-data-science-notebooks
 
-⭐ 79 · Jupyter Notebook · MIT · 推送 2026-06-20 · [GitHub](https://github.com/terence-lim/financial-data-science-notebooks) · [官网](https://terence-lim.github.io/docs/financial-data-science-notebooks/) · 个人维护
+⭐ 80 · Jupyter Notebook · MIT · 推送 2026-06-20 · [GitHub](https://github.com/terence-lim/financial-data-science-notebooks) · [官网](https://terence-lim.github.io/docs/financial-data-science-notebooks/) · 个人维护
 
 **金融数据科学 Python 笔记本教程：统计、时序、图分析与机器学习示例**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "terence-lim/financial-data-science-notebooks 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-19", "2026-12-30"]
-    y-axis "stars" 76 --> 80
-    line [77, 78, 79, 79]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-19", "2026-12-31"]
+    y-axis "stars" 76 --> 81
+    line [77, 78, 79, 80]
 ```
 
-2026-12-01 77 → 2026-12-30 79（+2）
+2026-12-02 77 → 2026-12-31 80（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # okdalto/siljangnim
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 32 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/okdalto/siljangnim) · [官网](https://siljangnim.vercel.app) · 个人维护 · 中文 README
 
 **由 AI agent 驱动的创意编码工作室：对话生成与表演实时视觉**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "okdalto/siljangnim 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-31"]
     y-axis "stars" 30 --> 33
-    line [32, 31, 31]
+    line [32, 31, 32]
 ```
 
-2026-11-30 32 → 2026-12-29 31（-1）
+2026-12-01 32 → 2026-12-31 32（+0）
 
 
 ---

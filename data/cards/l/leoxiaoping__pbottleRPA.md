@@ -44,13 +44,13 @@ Pbottle RPA 是一款轻量级桌面 RPA 软件，支持浏览器网页应用与
 
 ```mermaid
 xychart-beta
-    title "leoxiaoping/pbottleRPA 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "leoxiaoping/pbottleRPA 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 152 --> 155
-    line [154, 153]
+    line [154, 153, 153]
 ```
 
-2026-12-01 154 → 2026-12-30 153（-1）
+2026-12-02 154 → 2026-12-31 153（-1）
 
 
 ---

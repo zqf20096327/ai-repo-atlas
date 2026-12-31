@@ -1,6 +1,6 @@
 # Smile-SA/palindrome.js
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 33 · JavaScript · NOASSERTION · 推送 2026-08-26 · [GitHub](https://github.com/Smile-SA/palindrome.js) · [官网](https://smile-sa.github.io/palindrome.js/storybook) · 组织维护
 
 **给系统监控场景的 three.js 3D 可视化探针库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Smile-SA/palindrome.js 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-30 33 → 2026-12-29 33（+0）
+2026-12-01 33 → 2026-12-31 33（+0）
 
 
 ---

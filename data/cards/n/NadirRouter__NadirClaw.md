@@ -1,6 +1,6 @@
 # NadirRouter/NadirClaw
 
-⭐ 667 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/NadirRouter/NadirClaw) · [官网](https://getnadir.com) · 组织维护
+⭐ 668 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/NadirRouter/NadirClaw) · [官网](https://getnadir.com) · 组织维护
 
 **自托管 LLM 路由器：按提示复杂度分流到廉价/昂贵模型**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "NadirRouter/NadirClaw 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-21", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 663 --> 668
-    line [667, 666, 665, 664, 665, 666, 667]
+    title "NadirRouter/NadirClaw 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-21", "2026-12-24", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 663 --> 669
+    line [667, 666, 665, 664, 665, 666, 667, 668]
 ```
 
-2026-12-01 667 → 2026-12-30 667（+0）
+2026-12-02 667 → 2026-12-31 668（+1）
 
 
 ---

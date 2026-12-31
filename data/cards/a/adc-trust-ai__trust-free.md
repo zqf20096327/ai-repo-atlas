@@ -1,6 +1,6 @@
 # adc-trust-ai/trust-free
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · Jupyter Notebook · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/adc-trust-ai/trust-free) · [官网](https://whiteboxlab.ai/) · 个人维护
 
 **可解释线性模型树回归/分类库，附自动解释报告**
 
@@ -11,7 +11,7 @@ TRUST 算法的官方 Python 实现：基于稀疏线性模型树（叶节点拟
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ TRUST 算法的官方 Python 实现：基于稀疏线性模型树（叶节点拟
 ```mermaid
 xychart-beta
     title "adc-trust-ai/trust-free 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # wingsky-1/dsh-plugin-hub
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 33 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/wingsky-1/dsh-plugin-hub) · 个人维护 · 中文 README
 
 **DSH（DeepSeek Harness）Web GUI 插件集：通知/用量/MCP 管理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wingsky-1/dsh-plugin-hub 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 31 --> 34
-    line [33, 32, 32]
+    line [33, 32, 33]
 ```
 
-2026-11-30 33 → 2026-12-29 32（-1）
+2026-12-01 33 → 2026-12-31 33（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # mmprotest/villani-code
 
-⭐ 125 · Python · 推送 2026-08-08 · [GitHub](https://github.com/mmprotest/villani-code) · 个人维护
+⭐ 126 · Python · 推送 2026-08-08 · [GitHub](https://github.com/mmprotest/villani-code) · 个人维护
 
 **面向小模型的本地优先终端编码代理运行时**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mmprotest/villani-code 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
-    y-axis "stars" 123 --> 126
-    line [124, 125, 125]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
+    y-axis "stars" 123 --> 127
+    line [124, 125, 126]
 ```
 
-2026-12-01 124 → 2026-12-30 125（+1）
+2026-12-02 124 → 2026-12-31 126（+2）
 
 
 ---

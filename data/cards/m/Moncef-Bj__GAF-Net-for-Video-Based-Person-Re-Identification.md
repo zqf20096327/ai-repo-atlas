@@ -1,6 +1,6 @@
 # Moncef-Bj/GAF-Net-for-Video-Based-Person-Re-Identification
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/Moncef-Bj/GAF-Net-for-Video-Based-Person-Re-Identification) · 组织维护
 
 **论文官方实现：融合外观与步态特征的视频行人重识别**
 
@@ -11,7 +11,7 @@ GAF-Net（VISAPP 2024）论文的官方 PyTorch 实现，将 RGB tracklet 提取
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ GAF-Net（VISAPP 2024）论文的官方 PyTorch 实现，将 RGB tracklet 提取
 ```mermaid
 xychart-beta
     title "Moncef-Bj/GAF-Net-for-Video-Based-Person-Re-Identification 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

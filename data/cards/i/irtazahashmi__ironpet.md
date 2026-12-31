@@ -1,6 +1,6 @@
 # irtazahashmi/ironpet
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/irtazahashmi/ironpet) · [官网](https://ironpet.ai) · 个人维护
 
 **Mac/iPhone/Watch 上监控与审批编码 agent 的桌面伴侣应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "irtazahashmi/ironpet 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-12-21 15 → 2026-12-29 16（+1）
+2026-12-21 15 → 2026-12-31 17（+2）
 
 
 ---

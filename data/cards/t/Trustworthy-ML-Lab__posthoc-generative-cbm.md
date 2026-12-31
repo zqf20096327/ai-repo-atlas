@@ -1,6 +1,6 @@
 # Trustworthy-ML-Lab/posthoc-generative-cbm
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · Jupyter Notebook · 推送 2026-07-13 · [GitHub](https://github.com/Trustworthy-ML-Lab/posthoc-generative-cbm) · [官网](https://lilywenglab.github.io/posthoc-generative-cbm/) · 组织维护
 
 **CVPR 2025 论文官方代码：将预训练生成模型事后改造为可解释概念瓶颈模型**
 
@@ -45,12 +45,12 @@ Trustworthy ML Lab 发布的 CVPR 2025 论文官方仓库，实现 CB-AE 与 Con
 ```mermaid
 xychart-beta
     title "Trustworthy-ML-Lab/posthoc-generative-cbm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

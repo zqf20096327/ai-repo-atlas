@@ -1,6 +1,6 @@
 # Shishir435/ollama-client
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 75 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Shishir435/ollama-client) · [官网](https://www.ollamaclient.in) · 个人维护
 
 **本地优先的浏览器 AI 侧边栏扩展，连接本地模型服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Shishir435/ollama-client 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 74 --> 76
     line [75, 75]
 ```
 
-2026-11-30 75 → 2026-12-29 75（+0）
+2026-12-01 75 → 2026-12-31 75（+0）
 
 
 ---

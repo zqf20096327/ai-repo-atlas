@@ -1,6 +1,6 @@
 # Devinterview-io/gradient-descent-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/gradient-descent-interview-questions) · 组织维护
 
 **梯度下降机器学习面试题与答案合集（50 题）**
 
@@ -45,12 +45,12 @@ Devinterview.io 维护的面试题清单仓库，收录 50 道梯度下降相关
 ```mermaid
 xychart-beta
     title "Devinterview-io/gradient-descent-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

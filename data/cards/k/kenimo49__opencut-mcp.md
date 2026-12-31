@@ -1,6 +1,6 @@
 # kenimo49/opencut-mcp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kenimo49/opencut-mcp) · 个人维护
 
 **让 LLM agent 通过 MCP 操控 OpenCut 视频编辑器时间线的服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kenimo49/opencut-mcp 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-07", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-07 10 → 2026-12-29 10（+0）
+2026-12-07 10 → 2026-12-31 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # codename-zen/RustyStrata
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/codename-zen/RustyStrata) · 个人维护
+⭐ 4 · Rust · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/codename-zen/RustyStrata) · 个人维护
 
 **在显存装不下时运行大 GGUF 模型的 Rust 推理引擎**
 
@@ -40,6 +40,18 @@ RustingStrata 的修改分支，用 Rust 实现的 GGUF 推理引擎，提供本
 
 > L4:  A Rust engine for GGUF files, with a chat page and an API server.
 > L186: The server speaks the OpenAI and Anthropic APIs.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "codename-zen/RustyStrata 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # PedroMarinhoDev/ComfyUI-Hy-Nomas
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · Python · GPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/PedroMarinhoDev/ComfyUI-Hy-Nomas) · [官网](https://huggingface.co/PedroMarinhoDev/Hy-Nomas-ComfyUI) · 个人维护
 
 **在 ComfyUI 中原生运行腾讯 Hy-Nomas 视频世界模型的节点集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PedroMarinhoDev/ComfyUI-Hy-Nomas 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

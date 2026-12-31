@@ -1,6 +1,6 @@
 # labomics/midas
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 76 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/labomics/midas) · 组织维护
 
 **单细胞多模态数据整合库：马赛克数据转补全批次校正矩阵**
 
@@ -11,7 +11,7 @@ MIDAS 算法的 PyTorch 实现（Nature Biotechnology 2024），将原始马赛�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ MIDAS 算法的 PyTorch 实现（Nature Biotechnology 2024），将原始马赛�
 ```mermaid
 xychart-beta
     title "labomics/midas 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 74 --> 77
     line [75, 76, 76]
 ```
 
-2026-11-30 75 → 2026-12-29 76（+1）
+2026-12-01 75 → 2026-12-31 76（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # westonkl/InterviewPrep
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · 推送 2026-12-24 · [GitHub](https://github.com/westonkl/InterviewPrep) · 个人维护
 
 **面向求职者的编程面试准备知识清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "westonkl/InterviewPrep 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-25 18 → 2026-12-29 18（+0）
+2026-12-25 18 → 2026-12-31 18（+0）
 
 
 ---

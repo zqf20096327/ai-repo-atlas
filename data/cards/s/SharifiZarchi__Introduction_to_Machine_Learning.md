@@ -1,6 +1,6 @@
 # SharifiZarchi/Introduction_to_Machine_Learning
 
-⭐ 2,186 · Jupyter Notebook · 推送 2026-05-18 · [GitHub](https://github.com/SharifiZarchi/Introduction_to_Machine_Learning) · [官网](https://SharifML.ir) · 组织维护
+⭐ 2,187 · Jupyter Notebook · 推送 2026-05-18 · [GitHub](https://github.com/SharifiZarchi/Introduction_to_Machine_Learning) · [官网](https://SharifML.ir) · 组织维护
 
 **谢里夫理工大学机器学习课程：讲义、笔记与练习**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SharifiZarchi/Introduction_to_Machine_Learning 星数(近 12 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-23", "2026-12-25", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 2172 --> 2187
-    line [2173, 2175, 2176, 2178, 2179, 2180, 2181, 2182, 2181, 2183, 2184, 2186]
+    title "SharifiZarchi/Introduction_to_Machine_Learning 星数(近 13 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-23", "2026-12-25", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 2172 --> 2188
+    line [2173, 2175, 2176, 2178, 2179, 2180, 2181, 2182, 2181, 2183, 2184, 2186, 2187]
 ```
 
-2026-12-01 2,173 → 2026-12-30 2,186（+13）
+2026-12-02 2,173 → 2026-12-31 2,187（+14）
 
 
 ---

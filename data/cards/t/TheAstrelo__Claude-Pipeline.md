@@ -1,6 +1,6 @@
 # TheAstrelo/Claude-Pipeline
 
-⭐ 51 · Shell · MIT · 推送 2026-09-04 · [GitHub](https://github.com/TheAstrelo/Claude-Pipeline) · 个人维护
+⭐ 52 · Shell · MIT · 推送 2026-09-04 · [GitHub](https://github.com/TheAstrelo/Claude-Pipeline) · 个人维护
 
 **面向 Codex/Claude Code 的 13 阶段自动化 AI 开发流水线**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TheAstrelo/Claude-Pipeline 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-14", "2026-12-18", "2026-12-30"]
-    y-axis "stars" 47 --> 52
-    line [48, 49, 50, 51, 51]
+    title "TheAstrelo/Claude-Pipeline 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-14", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 48 --> 53
+    line [49, 50, 51, 52]
 ```
 
-2026-12-01 48 → 2026-12-30 51（+3）
+2026-12-02 49 → 2026-12-31 52（+3）
 
 
 ---

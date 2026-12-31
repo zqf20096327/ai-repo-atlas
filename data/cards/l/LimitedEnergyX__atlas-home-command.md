@@ -1,6 +1,6 @@
 # LimitedEnergyX/atlas-home-command
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/LimitedEnergyX/atlas-home-command) · [官网](https://limitedenergy.net/atlas) · 个人维护
 
 **本地自托管的家庭状态与受控操作平台，含本地 AI 助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LimitedEnergyX/atlas-home-command 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-10-18", "2026-12-07", "2026-12-31"]
     y-axis "stars" 8 --> 11
     line [9, 10, 10]
 ```
 
-2026-10-18 9 → 2026-12-29 10（+1）
+2026-10-18 9 → 2026-12-31 10（+1）
 
 
 ---

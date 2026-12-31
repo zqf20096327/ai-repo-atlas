@@ -1,6 +1,6 @@
 # quanliew28/baremetal.llm
 
-⭐ 351 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/quanliew28/baremetal.llm) · 个人维护
+⭐ 366 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/quanliew28/baremetal.llm) · 个人维护
 
 **用 Rust 内核在无操作系统手机上直接运行 GGUF 语言模型**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "quanliew28/baremetal.llm 星数(近 7 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 383
-    line [29, 182, 231, 246, 253, 266, 351]
+    title "quanliew28/baremetal.llm 星数(近 8 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 399
+    line [29, 182, 231, 246, 253, 266, 351, 366]
 ```
 
-2026-12-23 29 → 2026-12-30 351（+322）
+2026-12-23 29 → 2026-12-31 366（+337）
 
 
 ---

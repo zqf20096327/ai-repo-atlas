@@ -1,6 +1,6 @@
 # vSkyfall/sky
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · HTML · MIT · 推送 2026-11-06 · [GitHub](https://github.com/vSkyfall/sky) · 个人维护
 
 **面向 Claude Code 的土耳其语一体化开发者插件：技能+agent+命令+hook**
 
@@ -11,7 +11,7 @@ Claude Code 的插件：提供 214 个 skill（其中 17 个针对土耳其本�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Claude Code 的插件：提供 214 个 skill（其中 17 个针对土耳其本�
 ```mermaid
 xychart-beta
     title "vSkyfall/sky 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-25", "2026-12-31"]
     y-axis "stars" 15 --> 20
     line [16, 17, 19, 19]
 ```
 
-2026-11-30 16 → 2026-12-29 19（+3）
+2026-12-01 16 → 2026-12-31 19（+3）
 
 
 ---

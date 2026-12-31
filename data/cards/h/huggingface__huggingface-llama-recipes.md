@@ -1,6 +1,6 @@
 # huggingface/huggingface-llama-recipes
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 715 · Jupyter Notebook · 推送 2026-08-24 · [GitHub](https://github.com/huggingface/huggingface-llama-recipes) · 组织维护
 
 **Hugging Face 官方 Llama 3.x 模型上手示例与教程合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/huggingface-llama-recipes 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 713 --> 715
-    line [714, 714]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 713 --> 716
+    line [714, 715]
 ```
 
-2026-11-30 714 → 2026-12-29 714（+0）
+2026-12-01 714 → 2026-12-31 715（+1）
 
 
 ---

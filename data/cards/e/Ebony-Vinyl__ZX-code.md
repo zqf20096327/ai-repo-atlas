@@ -1,6 +1,6 @@
 # Ebony-Vinyl/ZX-code
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 29 · TypeScript · NOASSERTION · 推送 2026-10-05 · [GitHub](https://github.com/Ebony-Vinyl/ZX-code) · 个人维护 · 中文 README
 
 **Windows 桌面 AI 编程 Agent，免 API Key 用国产大模型并带 3D 桌宠**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ebony-Vinyl/ZX-code 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 29（+0）
 
 
 ---

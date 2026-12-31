@@ -1,6 +1,6 @@
 # eduardperreca/undoc
 
-⭐ 7 · Elixir · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/eduardperreca/undoc) · 个人维护
+⭐ 15 · Elixir · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/eduardperreca/undoc) · 个人维护
 
 **供 LLM 读取的文档转 Markdown 的纯 Elixir 库**
 
@@ -39,6 +39,18 @@
 
 > L7: Markdown that an LLM can read. A port of Microsoft's
 > L78: - Documents for RAG
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eduardperreca/undoc 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 6 --> 16
+    line [7, 15]
+```
+
+2026-12-30 7 → 2026-12-31 15（+8）
 
 
 ---

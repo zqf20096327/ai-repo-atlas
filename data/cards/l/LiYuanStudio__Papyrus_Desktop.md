@@ -46,12 +46,12 @@ Electron 桌面端（Fastify 后端 + React 19 前端）的间隔重复（SRS）
 ```mermaid
 xychart-beta
     title "LiYuanStudio/Papyrus_Desktop 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-01 15 → 2026-12-30 15（+0）
+2026-12-02 15 → 2026-12-31 15（+0）
 
 
 ---

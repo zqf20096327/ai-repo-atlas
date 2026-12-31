@@ -1,6 +1,6 @@
 # AndyDu0921/wc26-predict
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/AndyDu0921/wc26-predict) · 个人维护 · 中文 README
 
 **2026 世界杯预测研究系统：7 级融合模型与无泄漏回测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AndyDu0921/wc26-predict 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-30 32 → 2026-12-29 32（+0）
+2026-12-01 32 → 2026-12-31 32（+0）
 
 
 ---

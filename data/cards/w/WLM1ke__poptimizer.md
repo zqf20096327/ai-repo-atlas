@@ -1,6 +1,6 @@
 # WLM1ke/poptimizer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 163 · Python · Unlicense · 推送 2026-12-29 · [GitHub](https://github.com/WLM1ke/poptimizer) · 个人维护
 
 **莫斯科交易所股票长期投资组合的自动化优化与推荐系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Unlicense |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "WLM1ke/poptimizer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 162 --> 164
     line [163, 163]
 ```
 
-2026-11-30 163 → 2026-12-29 163（+0）
+2026-12-01 163 → 2026-12-31 163（+0）
 
 
 ---

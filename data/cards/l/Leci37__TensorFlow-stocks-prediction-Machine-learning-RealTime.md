@@ -1,6 +1,6 @@
 # Leci37/TensorFlow-stocks-prediction-Machine-learning-RealTime
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 315 · Python · 推送 2026-10-05 · [GitHub](https://github.com/Leci37/TensorFlow-stocks-prediction-Machine-learning-RealTime) · 个人维护
 
 **用 TensorFlow/Sklearn/XGBoost 从技术指标预测股票买卖点的框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Leci37/TensorFlow-stocks-prediction-Machine-learning-RealTime 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 314 --> 316
     line [315, 315]
 ```
 
-2026-11-30 315 → 2026-12-29 315（+0）
+2026-12-01 315 → 2026-12-31 315（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # rogervinas/spring-boot-ai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Kotlin · 推送 2026-10-27 · [GitHub](https://github.com/rogervinas/spring-boot-ai) · [官网](https://dev.to/rogervinas/spring-boot-ai-evaluation-testing-2ijk) · 个人维护
 
 **Spring AI 示例工程：MCP+RAG 构建 AI agent 及评估测试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rogervinas/spring-boot-ai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

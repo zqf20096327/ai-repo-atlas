@@ -1,6 +1,6 @@
 # vearch/vearch
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 2,333 · Python · Apache-2.0 · 推送 2026-07-27 · [GitHub](https://github.com/vearch/vearch) · [官网](https://vearch.github.io) · 组织维护 · 中文 README
 
 **面向 AI 应用的云原生分布式向量数据库，支持混合检索**
 
@@ -11,7 +11,7 @@ Vearch 是用于 embedding 向量相似度检索的分布式向量数据库，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Vearch 是用于 embedding 向量相似度检索的分布式向量数据库，�
 ```mermaid
 xychart-beta
     title "vearch/vearch 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
-    y-axis "stars" 2333 --> 2336
-    line [2335, 2334, 2334]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
+    y-axis "stars" 2332 --> 2336
+    line [2335, 2334, 2333]
 ```
 
-2026-11-30 2,335 → 2026-12-29 2,334（-1）
+2026-12-01 2,335 → 2026-12-31 2,333（-2）
 
 
 ---

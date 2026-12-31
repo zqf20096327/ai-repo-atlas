@@ -1,6 +1,6 @@
 # tryvinci/vinci-clips
 
-⭐ 173 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/tryvinci/vinci-clips) · [官网](https://tryvinci.com/clips) · 个人维护
+⭐ 172 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/tryvinci/vinci-clips) · [官网](https://tryvinci.com/clips) · 个人维护
 
 **自托管平台：把长视频自动切成带字幕的社交媒体竖屏短片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tryvinci/vinci-clips 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-19", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-19", "2026-12-27", "2026-12-31"]
     y-axis "stars" 170 --> 174
-    line [171, 172, 173, 173]
+    line [171, 172, 173, 172]
 ```
 
-2026-12-01 171 → 2026-12-30 173（+2）
+2026-12-02 171 → 2026-12-31 172（+1）
 
 
 ---

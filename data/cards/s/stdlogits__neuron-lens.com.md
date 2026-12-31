@@ -1,6 +1,6 @@
 # stdlogits/neuron-lens.com
 
-⭐ 26 · TypeScript · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/stdlogits/neuron-lens.com) · [官网](https://neuron-lens.com) · 个人维护
+⭐ 27 · TypeScript · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/stdlogits/neuron-lens.com) · [官网](https://neuron-lens.com) · 个人维护
 
 **为研究者提供开源 LLM 神经元与注意力头的响应解释浏览站**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stdlogits/neuron-lens.com 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-12-01 26 → 2026-12-30 26（+0）
+2026-12-02 26 → 2026-12-31 27（+1）
 
 
 ---

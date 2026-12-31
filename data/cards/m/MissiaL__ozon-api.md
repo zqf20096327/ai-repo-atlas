@@ -1,6 +1,6 @@
 # MissiaL/ozon-api
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Python · 推送 2026-12-29 · [GitHub](https://github.com/MissiaL/ozon-api) · 个人维护
 
 **为 AI 代理提供 Ozon 卖家与广告 API 的完整 OpenAPI 规格及检索 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MissiaL/ozon-api 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-31 13（+1）
 
 
 ---

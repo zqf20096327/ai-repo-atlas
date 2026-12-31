@@ -1,6 +1,6 @@
 # Thinklab-SJTU/ML4TSPBench
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 47 · C · 推送 2026-12-23 · [GitHub](https://github.com/Thinklab-SJTU/ML4TSPBench) · 组织维护
 
 **TSP 机器学习求解方法的统一基准与模块化工具库**
 
@@ -47,12 +47,12 @@ ICLR 2025 论文 ML4TSP 的官方实现：将主流学习与搜索算法整合�
 ```mermaid
 xychart-beta
     title "Thinklab-SJTU/ML4TSPBench 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-31"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-12-24 47 → 2026-12-29 47（+0）
+2026-12-24 47 → 2026-12-31 47（+0）
 
 
 ---

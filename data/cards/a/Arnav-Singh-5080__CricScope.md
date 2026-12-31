@@ -1,6 +1,6 @@
 # Arnav-Singh-5080/CricScope
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/Arnav-Singh-5080/CricScope) · [官网](https://cricscope-live.streamlit.app/) · 个人维护
 
 **IPL 板球比赛胜率预测与分析仪表盘**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Arnav-Singh-5080/CricScope 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-31 25（+0）
 
 
 ---

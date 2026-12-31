@@ -1,6 +1,6 @@
 # xhs-lab1327/tapkite
 
-⭐ 15 · Swift · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/xhs-lab1327/tapkite) · [官网](https://xhs-lab1327.github.io/tapkite/) · 组织维护 · 中文 README
+⭐ 16 · Swift · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/xhs-lab1327/tapkite) · [官网](https://xhs-lab1327.github.io/tapkite/) · 组织维护 · 中文 README
 
 **macOS 按住说话的 AI 桌面助手，复用本机 Claude Code/Codex 账号**
 
@@ -41,6 +41,18 @@ TapKite 是一款开源 macOS 应用：通过按住手势（单指/黑白胶囊�
 > L7: TapKite 是一个 macOS 应用：按住屏幕上的东西，说一句话或打几个字，它就去办。
 > L14: 前三种不经过 AI。第四种用你本机已经登录的 Claude Code 或 Codex，TapKite 不另外要 API Key。
 > L132: Agent 是一个完整的 Claude Code 或 Codex 会话。它知道你按在哪：按在选中的文字上，带的是选区；否则是手指下面那一段和前后文。回答出现在手边的对话卡片里：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xhs-lab1327/tapkite 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
+```
+
+2026-12-30 15 → 2026-12-31 16（+1）
 
 
 ---

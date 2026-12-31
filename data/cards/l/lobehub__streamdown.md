@@ -45,13 +45,13 @@ LobeHub 维护的无头 React 组件库，用于渲染 LLM 持续流式到达的
 
 ```mermaid
 xychart-beta
-    title "lobehub/streamdown 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    title "lobehub/streamdown 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
 ```
 
-2026-12-01 24 → 2026-12-30 25（+1）
+2026-12-02 25 → 2026-12-31 25（+0）
 
 
 ---

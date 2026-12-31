@@ -1,6 +1,6 @@
 # johannesulf/nautilus
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 123 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/johannesulf/nautilus) · [官网](https://nautilus-sampler.readthedocs.io) · 个人维护
 
 **神经网络加速的贝叶斯后验与证据估计 Python 库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "johannesulf/nautilus 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-13", "2026-12-31"]
     y-axis "stars" 120 --> 124
     line [121, 122, 123, 123]
 ```
 
-2026-11-30 121 → 2026-12-29 123（+2）
+2026-12-01 121 → 2026-12-31 123（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # momentic-ai/cli
 
-⭐ 15 · 推送 2026-12-26 · [GitHub](https://github.com/momentic-ai/cli) · [官网](https://momentic.ai/docs) · 组织维护
+⭐ 15 · 推送 2026-12-30 · [GitHub](https://github.com/momentic-ai/cli) · [官网](https://momentic.ai/docs) · 组织维护
 
 **Momentic 官方 CLI：自然语言构建与运行端到端测试**
 
@@ -46,12 +46,12 @@ Momentic 官方命令行工具，用于通过自然语言提示构建、运行�
 ```mermaid
 xychart-beta
     title "momentic-ai/cli 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-12-01 14 → 2026-12-30 15（+1）
+2026-12-02 14 → 2026-12-31 15（+1）
 
 
 ---

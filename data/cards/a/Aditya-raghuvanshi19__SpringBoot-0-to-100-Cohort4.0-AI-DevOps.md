@@ -1,6 +1,6 @@
 # Aditya-raghuvanshi19/SpringBoot-0-to-100-Cohort4.0-AI-DevOps
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 35 · Java · 推送 2026-12-28 · [GitHub](https://github.com/Aditya-raghuvanshi19/SpringBoot-0-to-100-Cohort4.0-AI-DevOps) · 个人维护
 
 **Spring Boot 后端学习课程仓库：从基础到微服务、DevOps 与 AI 集成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Aditya-raghuvanshi19/SpringBoot-0-to-100-Cohort4.0-AI-DevOps 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-31 35（+0）
 
 
 ---

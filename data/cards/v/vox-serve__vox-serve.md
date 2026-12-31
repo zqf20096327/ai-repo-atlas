@@ -1,6 +1,6 @@
 # vox-serve/vox-serve
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 82 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/vox-serve/vox-serve) · [官网](https://vox-serve.github.io/) · 组织维护
 
 **为开发者提供 TTS/STS 语音模型的低延迟流式推理服务引擎**
 
@@ -11,7 +11,7 @@ VoxServe 是面向 SpeechLM（TTS/STS 模型）的推理服务系统，以 HTTP 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ VoxServe 是面向 SpeechLM（TTS/STS 模型）的推理服务系统，以 HTTP 
 ```mermaid
 xychart-beta
     title "vox-serve/vox-serve 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-31"]
     y-axis "stars" 77 --> 83
     line [79, 78, 79, 80, 81, 82, 82]
 ```
 
-2026-11-30 79 → 2026-12-29 82（+3）
+2026-12-01 79 → 2026-12-31 82（+3）
 
 
 ---

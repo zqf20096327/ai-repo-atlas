@@ -1,6 +1,6 @@
 # NaiveSteven/transformer
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 14 · TypeScript · 推送 2026-04-10 · [GitHub](https://github.com/NaiveSteven/transformer) · 个人维护 · 中文 README
 
 **本地 AI 实时对话翻译桌面应用：离线语音转写与互译**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NaiveSteven/transformer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
     y-axis "stars" 13 --> 21
     line [20, 14, 14]
 ```
 
-2026-11-30 20 → 2026-12-29 14（-6）
+2026-12-01 20 → 2026-12-31 14（-6）
 
 
 ---

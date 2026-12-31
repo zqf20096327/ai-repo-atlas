@@ -1,6 +1,6 @@
 # yushan777/ComfyUI-Y7-SBS-2Dto3D
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/yushan777/ComfyUI-Y7-SBS-2Dto3D) · 个人维护
 
 **将 2D 图像/视频转为 SBS 立3D 格式的 ComfyUI 自定义节点**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yushan777/ComfyUI-Y7-SBS-2Dto3D 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-18", "2026-12-31"]
     y-axis "stars" 51 --> 54
     line [52, 53, 52, 52]
 ```
 
-2026-11-30 52 → 2026-12-29 52（+0）
+2026-12-01 52 → 2026-12-31 52（+0）
 
 
 ---

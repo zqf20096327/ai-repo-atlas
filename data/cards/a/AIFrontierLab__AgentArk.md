@@ -1,6 +1,6 @@
 # AIFrontierLab/AgentArk
 
-⭐ 283 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/AIFrontierLab/AgentArk) · [官网](https://aifrontierlab.github.io/AgentArk/) · 组织维护
+⭐ 282 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/AIFrontierLab/AgentArk) · [官网](https://aifrontierlab.github.io/AgentArk/) · 组织维护
 
 **将多智能体辩论蒸馏进单一 LLM 的研究框架（NeurIPS'26 论文官方实现）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AIFrontierLab/AgentArk 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-13", "2026-12-19", "2026-12-30"]
+    title "AIFrontierLab/AgentArk 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-19", "2026-12-31"]
     y-axis "stars" 280 --> 284
-    line [283, 282, 281, 283, 283]
+    line [282, 281, 283, 282]
 ```
 
-2026-12-01 283 → 2026-12-30 283（+0）
+2026-12-02 282 → 2026-12-31 282（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Vortx-AI/emem
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 94 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Vortx-AI/emem) · [官网](https://emem.dev/) · 组织维护
 
 **给 AI agent 提供物理世界可验证记忆的 MCP 服务器与 API**
 
@@ -11,7 +11,7 @@ emem 是对物理世界的只读签名记忆层：按地点（cell64）与时间
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ emem 是对物理世界的只读签名记忆层：按地点（cell64）与时间
 ```mermaid
 xychart-beta
     title "Vortx-AI/emem 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 91 --> 94
-    line [92, 93, 93]
+    x-axis ["2026-12-25", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 91 --> 95
+    line [92, 93, 94]
 ```
 
-2026-12-25 92 → 2026-12-29 93（+1）
+2026-12-25 92 → 2026-12-31 94（+2）
 
 
 ---

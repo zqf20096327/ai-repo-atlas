@@ -1,6 +1,6 @@
 # ostrium-labs/loams
 
-⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ostrium-labs/loams) · [官网](https://loams.dev) · 组织维护
+⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ostrium-labs/loams) · [官网](https://loams.dev) · 组织维护
 
 **自托管混合检索引擎：对象存储上的关键词+向量+图检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ostrium-labs/loams 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-12-01 39 → 2026-12-30 39（+0）
+2026-12-02 39 → 2026-12-31 39（+0）
 
 
 ---

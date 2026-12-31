@@ -1,6 +1,6 @@
 # ghaiszaher/Foggy-CycleGAN
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 82 · Python · GPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/ghaiszaher/Foggy-CycleGAN) · [官网](http://ghaiszaher.me/Foggy-CycleGAN/) · 个人维护
 
 **用修改版 CycleGAN 为清晰图像合成雾效的研究实现**
 
@@ -11,7 +11,7 @@ Debrecen 大学计算机硕士论文《Simulating Weather Conditions on Digital 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Debrecen 大学计算机硕士论文《Simulating Weather Conditions on Digital 
 ```mermaid
 xychart-beta
     title "ghaiszaher/Foggy-CycleGAN 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-12", "2026-12-31"]
     y-axis "stars" 81 --> 83
     line [82, 82]
 ```
 
-2026-12-12 82 → 2026-12-29 82（+0）
+2026-12-12 82 → 2026-12-31 82（+0）
 
 
 ---

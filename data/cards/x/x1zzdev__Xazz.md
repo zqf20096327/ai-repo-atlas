@@ -1,6 +1,6 @@
 # x1zzdev/Xazz
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 22 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/x1zzdev/Xazz) · 个人维护 · 中文 README
 
 **Rust 编写的 AI 数据管线 DSL：编译期治理与隐私审计**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "x1zzdev/Xazz 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 22（+1）
 
 
 ---

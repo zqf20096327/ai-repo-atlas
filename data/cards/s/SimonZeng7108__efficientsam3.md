@@ -1,6 +1,6 @@
 # SimonZeng7108/efficientsam3
 
-⭐ 726 · Jupyter Notebook · 推送 2026-08-11 · [GitHub](https://github.com/SimonZeng7108/efficientsam3) · [官网](https://simonzeng7108.github.io/efficientsam3/) · 组织维护
+⭐ 726 · Jupyter Notebook · 推送 2026-12-30 · [GitHub](https://github.com/SimonZeng7108/efficientsam3) · [官网](https://simonzeng7108.github.io/efficientsam3/) · 组织维护
 
 **将 SAM3 蒸馏为轻量模型，用于边缘端概念分割与跟踪**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SimonZeng7108/efficientsam3 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-31"]
     y-axis "stars" 716 --> 727
     line [717, 718, 719, 722, 723, 725, 726, 726]
 ```
 
-2026-12-01 717 → 2026-12-30 726（+9）
+2026-12-02 717 → 2026-12-31 726（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # cxhernandez/molencoder
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 94 · Python · MIT · 推送 2026-01-16 · [GitHub](https://github.com/cxhernandez/molencoder) · 个人维护
 
 **PyTorch 实现的分子自编码器：训练/加载化学分子表征模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cxhernandez/molencoder 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 93 --> 95
     line [94, 94]
 ```
 
-2026-11-30 94 → 2026-12-29 94（+0）
+2026-12-01 94 → 2026-12-31 94（+0）
 
 
 ---

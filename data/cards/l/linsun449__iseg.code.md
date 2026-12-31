@@ -1,6 +1,6 @@
 # linsun449/iseg.code
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 42 · Python · 推送 2026-05-25 · [GitHub](https://github.com/linsun449/iseg.code) · [官网](https://linsun449.github.io/iSeg/) · 个人维护 · 中文 README
 
 **基于 Stable Diffusion 自注意力的免训练图像分割框架**
 
@@ -46,12 +46,12 @@ T-PAMI2026 论文 iSeg 的官方实现：利用 Stable Diffusion 2.1-base 的自
 ```mermaid
 xychart-beta
     title "linsun449/iseg.code 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 42（+0）
 
 
 ---

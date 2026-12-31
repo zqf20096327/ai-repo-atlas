@@ -1,6 +1,6 @@
 # handsomeng/LJHskill
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 19 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/handsomeng/LJHskill) · 组织维护 · 中文 README
 
 **内容电商增长 skill 工具箱：30 个业务工具跑在 Claude Code 等编程工具里**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "handsomeng/LJHskill 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 16 --> 20
     line [17, 19, 19]
 ```
 
-2026-11-30 17 → 2026-12-29 19（+2）
+2026-12-01 17 → 2026-12-31 19（+2）
 
 
 ---

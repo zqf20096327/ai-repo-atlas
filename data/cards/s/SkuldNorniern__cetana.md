@@ -1,6 +1,6 @@
 # SkuldNorniern/cetana
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/SkuldNorniern/cetana) · 个人维护
 
 **Rust 神经网络训练与运行库，提供 PyTorch 风格 API**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SkuldNorniern/cetana 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

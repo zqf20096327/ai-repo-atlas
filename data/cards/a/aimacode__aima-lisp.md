@@ -1,6 +1,6 @@
 # aimacode/aima-lisp
 
-⭐ 443 · Common Lisp · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aimacode/aima-lisp) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 444 · Common Lisp · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aimacode/aima-lisp) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **AIMA 教材算法的 Common Lisp 实现，供学习配套使用**
 
@@ -45,12 +45,12 @@ Russell 与 Norvig《人工智能：一种现代方法》一书的 Common Lisp �
 ```mermaid
 xychart-beta
     title "aimacode/aima-lisp 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-23", "2026-12-24", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-23", "2026-12-24", "2026-12-28", "2026-12-31"]
     y-axis "stars" 442 --> 446
-    line [444, 445, 444, 443, 443]
+    line [444, 445, 444, 443, 444]
 ```
 
-2026-12-01 444 → 2026-12-30 443（-1）
+2026-12-02 444 → 2026-12-31 444（+0）
 
 
 ---

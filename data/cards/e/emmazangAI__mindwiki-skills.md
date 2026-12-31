@@ -1,6 +1,6 @@
 # emmazangAI/mindwiki-skills
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 22 · 推送 2026-05-29 · [GitHub](https://github.com/emmazangAI/mindwiki-skills) · 个人维护 · 中文 README
 
 **10 位专家思维模型封装的 Agent Skills 决策追问包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "emmazangAI/mindwiki-skills 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-30 21 → 2026-12-29 22（+1）
+2026-12-01 21 → 2026-12-31 22（+1）
 
 
 ---

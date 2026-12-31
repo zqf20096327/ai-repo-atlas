@@ -1,6 +1,6 @@
 # xi-zhao/OpenQuantum
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 75 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/xi-zhao/OpenQuantum) · [官网](https://xi-zhao.github.io/OpenQuantum/) · 个人维护 · 中文 README
 
 **给量子科研者的 AI Agent 工作台：Skill 套件+桌面客户端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xi-zhao/OpenQuantum 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-16", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-16", "2026-12-21", "2026-12-31"]
     y-axis "stars" 73 --> 77
     line [75, 76, 74, 75, 75]
 ```
 
-2026-11-30 75 → 2026-12-29 75（+0）
+2026-12-01 75 → 2026-12-31 75（+0）
 
 
 ---

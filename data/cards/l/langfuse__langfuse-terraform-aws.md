@@ -1,6 +1,6 @@
 # langfuse/langfuse-terraform-aws
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 69 · HCL · MIT · 推送 2026-12-28 · [GitHub](https://github.com/langfuse/langfuse-terraform-aws) · 组织维护
 
 **在 AWS 上一键部署 Langfuse 可观测平台的 Terraform 模块**
 
@@ -11,7 +11,7 @@ Terraform 模块，在 AWS 上通过 EKS Fargate、Helm 部署开源 LLM 可观�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Terraform 模块，在 AWS 上通过 EKS Fargate、Helm 部署开源 LLM 可观�
 ```mermaid
 xychart-beta
     title "langfuse/langfuse-terraform-aws 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-07", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-18", "2026-12-31"]
     y-axis "stars" 65 --> 70
     line [66, 67, 68, 69, 69]
 ```
 
-2026-11-30 66 → 2026-12-29 69（+3）
+2026-12-01 66 → 2026-12-31 69（+3）
 
 
 ---

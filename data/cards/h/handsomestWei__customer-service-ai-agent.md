@@ -1,6 +1,6 @@
 # handsomestWei/customer-service-ai-agent
 
-⭐ 143 · Python · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/handsomestWei/customer-service-ai-agent) · 个人维护 · 中文 README
+⭐ 144 · Python · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/handsomestWei/customer-service-ai-agent) · 个人维护 · 中文 README
 
 **基于 LangGraph 的多智能体客服系统：多业务专家路由应答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "handsomestWei/customer-service-ai-agent 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-19", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-19", "2026-12-31"]
     y-axis "stars" 141 --> 145
-    line [142, 143, 144, 143, 143]
+    line [142, 143, 144, 143, 144]
 ```
 
-2026-12-01 142 → 2026-12-30 143（+1）
+2026-12-02 142 → 2026-12-31 144（+2）
 
 
 ---

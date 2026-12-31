@@ -1,6 +1,6 @@
 # qdrant/mcp-code-snippets
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · Python · 推送 2026-09-04 · [GitHub](https://github.com/qdrant/mcp-code-snippets) · 组织维护
 
 **本地 MCP 适配器：让 Agent 在项目中查询代码片段**
 
@@ -45,12 +45,12 @@ Qdrant 维护的本地 MCP server 适配器，使 Agent（如 MCP 客户端）�
 ```mermaid
 xychart-beta
     title "qdrant/mcp-code-snippets 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

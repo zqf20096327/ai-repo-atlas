@@ -1,6 +1,6 @@
 # dadwadw233/PaperAgent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 16 · Python · 推送 2026-03-16 · [GitHub](https://github.com/dadwadw233/PaperAgent) · 个人维护 · 中文 README
 
 **本地论文库管理与 AI 辅助阅读工具，支持 RAG 聊天检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dadwadw233/PaperAgent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # IoannisNasios/HarmfulAlgalBloomDetection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Jupyter Notebook · 推送 2026-05-07 · [GitHub](https://github.com/IoannisNasios/HarmfulAlgalBloomDetection) · [官网](https://www.drivendata.org/competitions/143/tick-tick-bloom/) · 个人维护
 
 **用多源数据融合的 ML 分类内陆水体蓝藻水华严重程度**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IoannisNasios/HarmfulAlgalBloomDetection 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

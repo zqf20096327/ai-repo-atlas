@@ -1,6 +1,6 @@
 # XRSec/Yance
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 15 · Swift · 推送 2026-11-26 · [GitHub](https://github.com/XRSec/Yance) · 个人维护 · 中文 README
 
 **本地优先的多平台个人关系与沟通辅助大脑（MCP 驱动）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "XRSec/Yance 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 15（+1）
 
 
 ---

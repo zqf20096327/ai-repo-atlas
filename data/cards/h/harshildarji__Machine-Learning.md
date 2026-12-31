@@ -1,6 +1,6 @@
 # harshildarji/Machine-Learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Jupyter Notebook · 推送 2026-11-14 · [GitHub](https://github.com/harshildarji/Machine-Learning) · 个人维护
 
 **机器学习练习集：Jupyter notebook 实现的分类/识别/预测教程合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "harshildarji/Machine-Learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

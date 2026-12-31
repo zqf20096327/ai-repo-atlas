@@ -1,6 +1,6 @@
 # erikzeng2008-del/mcd-dual-budget-coach
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 109 · HTML · MIT · 推送 2026-11-03 · [GitHub](https://github.com/erikzeng2008-del/mcd-dual-budget-coach) · [官网](https://erikzeng2008-del.github.io/mcd-dual-budget-coach/) · 个人维护 · 中文 README
 
 **给想吃麦当劳的人按预算和热量双闸门配出三档点餐组合**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "erikzeng2008-del/mcd-dual-budget-coach 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
     y-axis "stars" 107 --> 110
     line [108, 109, 109]
 ```
 
-2026-11-30 108 → 2026-12-29 109（+1）
+2026-12-01 108 → 2026-12-31 109（+1）
 
 
 ---

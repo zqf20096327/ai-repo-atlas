@@ -1,6 +1,6 @@
 # mlalma/KokoroTestApp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 52 · Swift · Apache-2.0 · 推送 2026-02-01 · [GitHub](https://github.com/mlalma/KokoroTestApp) · 个人维护
 
 **在 macOS/iOS 上运行 Kokoro TTS 模型的 SwiftUI 测试应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mlalma/KokoroTestApp 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 50 --> 53
     line [51, 52, 52]
 ```
 
-2026-11-30 51 → 2026-12-29 52（+1）
+2026-12-01 51 → 2026-12-31 52（+1）
 
 
 ---

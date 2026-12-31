@@ -1,6 +1,6 @@
 # DevSkillsIT/Skills-MCP-Sankhya-Ajuda
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-05-28 · [GitHub](https://github.com/DevSkillsIT/Skills-MCP-Sankhya-Ajuda) · [官网](https://www.skillsit.com.br) · 组织维护 · 中文 README
 
 **将 Sankhya ERP 帮助中心与社区问答库变为 MCP 可检索资源的检索服务**
 
@@ -11,7 +11,7 @@ Skills IT 开发的 MCP 服务器，索引 Sankhya ERP 的两个公开知识库�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Skills IT 开发的 MCP 服务器，索引 Sankhya ERP 的两个公开知识库�
 ```mermaid
 xychart-beta
     title "DevSkillsIT/Skills-MCP-Sankhya-Ajuda 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-13", "2026-12-17", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-13 10 → 2026-12-29 11（+1）
+2026-12-13 10 → 2026-12-31 11（+1）
 
 
 ---

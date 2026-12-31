@@ -1,6 +1,6 @@
 # Jian-app-90/anthropic-sdk
 
-⭐ 502 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Jian-app-90/anthropic-sdk) · [官网](https://jian-app-90.github.io/anthropic-sdk/) · 个人维护
+⭐ 566 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Jian-app-90/anthropic-sdk) · [官网](https://jian-app-90.github.io/anthropic-sdk/) · 个人维护
 
 **面向后端开发者的 Claude Messages API 类型化客户端介绍页**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jian-app-90/anthropic-sdk 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 548
-    line [41, 185, 264, 380, 435, 502]
+    title "Jian-app-90/anthropic-sdk 星数(近 7 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 618
+    line [41, 185, 264, 380, 435, 502, 566]
 ```
 
-2026-12-24 41 → 2026-12-30 502（+461）
+2026-12-24 41 → 2026-12-31 566（+525）
 
 
 ---

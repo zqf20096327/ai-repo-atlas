@@ -1,6 +1,6 @@
 # wjh1547485653-max/minicpm-vision-mcp
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 17 · JavaScript · MIT · 推送 2026-06-26 · [GitHub](https://github.com/wjh1547485653-max/minicpm-vision-mcp) · 个人维护 · 中文 README
 
 **本地视觉+音频 MCP 服务器：给纯文本模型加图片/视频/音频理解**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wjh1547485653-max/minicpm-vision-mcp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L16: ## Simple Vibe Coding Process
 > L18: Here is a simple 5-step process for building software.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EdwardAThomson/vibe-coding-101 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0aa6a8e596f3` · [字段定义](../../DATASET.md)*

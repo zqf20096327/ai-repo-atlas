@@ -1,6 +1,6 @@
 # CUG-EMI/EFDO
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 77 · Jupyter Notebook · Apache-2.0 · 推送 2026-01-06 · [GitHub](https://github.com/CUG-EMI/EFDO) · 组织维护
 
 **大地电磁快速正演的神经网络算子，面向地球物理科研**
 
@@ -11,7 +11,7 @@ EFDO 是扩展 Fourier DeepONet 神经算子网络，用于复杂连续介质中
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -45,12 +45,12 @@ EFDO 是扩展 Fourier DeepONet 神经算子网络，用于复杂连续介质中
 ```mermaid
 xychart-beta
     title "CUG-EMI/EFDO 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 76 --> 78
     line [77, 77]
 ```
 
-2026-11-30 77 → 2026-12-29 77（+0）
+2026-12-01 77 → 2026-12-31 77（+0）
 
 
 ---

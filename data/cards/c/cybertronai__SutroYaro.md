@@ -1,6 +1,6 @@
 # cybertronai/SutroYaro
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 16 · Python · Unlicense · 推送 2026-05-29 · [GitHub](https://github.com/cybertronai/SutroYaro) · [官网](https://cybertronai.github.io/SutroYaro/) · 组织维护
 
 **能源高效 AI 训练研究工作区：编码 agent 实验调度与评测环境**
 
@@ -11,7 +11,7 @@ Sutro Group 的研究工作区仓库，定位为实验室记忆与调度中心�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Unlicense |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Sutro Group 的研究工作区仓库，定位为实验室记忆与调度中心�
 ```mermaid
 xychart-beta
     title "cybertronai/SutroYaro 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 15 --> 18
+    line [17, 16]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 16（-1）
 
 
 ---

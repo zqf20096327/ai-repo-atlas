@@ -1,6 +1,6 @@
 # Digital-Dermatology/SelfClean
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 38 · Python · NOASSERTION · 推送 2026-04-28 · [GitHub](https://github.com/Digital-Dermatology/SelfClean) · [官网](https://selfclean.github.io/) · 组织维护
 
 **自监督数据清洗库：检测离题样本、近重复与标签错误**
 
@@ -11,7 +11,7 @@ NeurIPS 2024 论文配套的 Python 库，用自监督学习方法对图像数�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ NeurIPS 2024 论文配套的 Python 库，用自监督学习方法对图像数�
 ```mermaid
 xychart-beta
     title "Digital-Dermatology/SelfClean 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-30 38 → 2026-12-29 38（+0）
+2026-12-01 38 → 2026-12-31 38（+0）
 
 
 ---

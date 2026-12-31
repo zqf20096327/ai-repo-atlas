@@ -1,6 +1,6 @@
 # Yaromir-Anokhin/MeshForge3D
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-08-23 · [GitHub](https://github.com/Yaromir-Anokhin/MeshForge3D) · [官网](https://github.com/Yaromir-Anokhin/MeshForge3D#readme) · 个人维护
 
 **离线照片/文本生成 3D 网格模型（GLB/OBJ/STL）的桌面工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Yaromir-Anokhin/MeshForge3D 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-31 11（+1）
 
 
 ---

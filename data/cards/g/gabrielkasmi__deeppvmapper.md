@@ -1,6 +1,6 @@
 # gabrielkasmi/deeppvmapper
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/gabrielkasmi/deeppvmapper) · 个人维护
 
 **从法国航拍影像大规模检测屋顶光伏并登记建库的流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gabrielkasmi/deeppvmapper 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-18", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 39 --> 45
-    line [40, 41, 43, 44, 44]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-18", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 39 --> 46
+    line [40, 41, 43, 44, 45]
 ```
 
-2026-11-30 40 → 2026-12-29 44（+4）
+2026-12-01 40 → 2026-12-31 45（+5）
 
 
 ---

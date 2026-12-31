@@ -1,6 +1,6 @@
 # digitaldemocracy2030/idobata
 
-⭐ 94 · TypeScript · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/digitaldemocracy2030/idobata) · 组织维护
+⭐ 94 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/digitaldemocracy2030/idobata) · 组织维护
 
 **面向政党与自治体的 AI 意见收集与论点整理开源系统**
 
@@ -46,12 +46,12 @@ idobata 是由「数字民主主义 2030」主导开发的 OSS，用于支持民
 ```mermaid
 xychart-beta
     title "digitaldemocracy2030/idobata 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 93 --> 95
     line [94, 94]
 ```
 
-2026-12-28 94 → 2026-12-30 94（+0）
+2026-12-28 94 → 2026-12-31 94（+0）
 
 
 ---

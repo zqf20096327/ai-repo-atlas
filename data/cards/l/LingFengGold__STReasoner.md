@@ -1,6 +1,6 @@
 # LingFengGold/STReasoner
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 61 · Python · MIT · 推送 2026-05-21 · [GitHub](https://github.com/LingFengGold/STReasoner) · [官网](https://arxiv.org/pdf/2601.03248) · 组织维护
 
 **面向时序时空推理的 LLM 训练框架（SFT+RL 三阶段）**
 
@@ -11,7 +11,7 @@ ACL 2026 Oral 论文的官方实现：通过三阶段流程（时序对齐 SFT�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ACL 2026 Oral 论文的官方实现：通过三阶段流程（时序对齐 SFT�
 ```mermaid
 xychart-beta
     title "LingFengGold/STReasoner 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-30 61 → 2026-12-29 61（+0）
+2026-12-01 61 → 2026-12-31 61（+0）
 
 
 ---

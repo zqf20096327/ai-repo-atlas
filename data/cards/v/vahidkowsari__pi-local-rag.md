@@ -1,6 +1,6 @@
 # vahidkowsari/pi-local-rag
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 38 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/vahidkowsari/pi-local-rag) · 个人维护
 
 **Pi coding agent 的本地混合 RAG 扩展：索引本地文件供检索**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vahidkowsari/pi-local-rag 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-19", "2026-12-31"]
     y-axis "stars" 34 --> 39
     line [35, 37, 38, 38]
 ```
 
-2026-11-30 35 → 2026-12-29 38（+3）
+2026-12-01 35 → 2026-12-31 38（+3）
 
 
 ---

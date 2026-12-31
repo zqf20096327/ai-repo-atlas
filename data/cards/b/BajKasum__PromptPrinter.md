@@ -1,6 +1,6 @@
 # BajKasum/PromptPrinter
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/BajKasum/PromptPrinter) · [官网](https://promptprinter.app) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/BajKasum/PromptPrinter) · [官网](https://promptprinter.app) · 个人维护
 
 **给开发者把粗想法加工成一条完整提示词的工具**
 
@@ -40,6 +40,18 @@
 > L5: Open-source tool for your AI workflow: a web app, a terminal CLI and an MCP server. Self-host it with your own model
 > L22: PromptPrinter adds one step before that. You tell Finn, the dolphin, what you need. Finn asks **one** bundled
 > L59: **Inside your AI client (MCP).** `promptprinter mcp` is an MCP server over stdio: it writes prompts and reads the
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BajKasum/PromptPrinter 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
 
 
 ---

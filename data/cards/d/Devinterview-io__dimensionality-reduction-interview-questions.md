@@ -1,6 +1,6 @@
 # Devinterview-io/dimensionality-reduction-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/dimensionality-reduction-interview-questions) · 组织维护
 
 **降维（Dimensionality Reduction）机器学习面试题与答案合集（50 题）**
 
@@ -44,12 +44,12 @@ Devinterview.io 维护的面试准备知识库：收录 50 道降维主题的机
 ```mermaid
 xychart-beta
     title "Devinterview-io/dimensionality-reduction-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

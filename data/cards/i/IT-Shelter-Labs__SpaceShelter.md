@@ -1,6 +1,6 @@
 # IT-Shelter-Labs/SpaceShelter
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 27 · Rust · MIT · 推送 2026-10-25 · [GitHub](https://github.com/IT-Shelter-Labs/SpaceShelter) · 组织维护
 
 **带本地 AI 辅助的磁盘空间分析与清理工具**
 
@@ -11,7 +11,7 @@ Rust 编写的 Windows/Linux 桌面磁盘分析工具：生成占用地图与文
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Rust 编写的 Windows/Linux 桌面磁盘分析工具：生成占用地图与文
 ```mermaid
 xychart-beta
     title "IT-Shelter-Labs/SpaceShelter 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-13", "2026-12-31"]
     y-axis "stars" 25 --> 28
     line [27, 26, 27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 27（+0）
 
 
 ---

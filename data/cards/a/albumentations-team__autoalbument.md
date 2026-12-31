@@ -1,6 +1,6 @@
 # albumentations-team/autoalbument
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 205 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/albumentations-team/autoalbument) · [官网](https://albumentations.ai/docs/autoalbument/) · 组织维护
 
 **为图像分类/分割任务自动搜索增强策略的 AutoML 工具**
 
@@ -11,7 +11,7 @@ AutoAlbument 是基于 Faster AutoAugment 算法的 AutoML 工具，从数据中
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ AutoAlbument 是基于 Faster AutoAugment 算法的 AutoML 工具，从数据中
 ```mermaid
 xychart-beta
     title "albumentations-team/autoalbument 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-09", "2026-12-13", "2026-12-31"]
     y-axis "stars" 204 --> 207
     line [206, 205, 205]
 ```
 
-2026-12-09 206 → 2026-12-29 205（-1）
+2026-12-09 206 → 2026-12-31 205（-1）
 
 
 ---

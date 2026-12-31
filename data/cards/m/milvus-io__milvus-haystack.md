@@ -1,6 +1,6 @@
 # milvus-io/milvus-haystack
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/milvus-io/milvus-haystack) · 组织维护
 
 **为 Haystack 提供 Milvus 向量数据库文档存储集成**
 
@@ -11,7 +11,7 @@ Milvus 官方维护的 Haystack Document Store 集成包：以 MilvusDocumentSto
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Milvus 官方维护的 Haystack Document Store 集成包：以 MilvusDocumentSto
 ```mermaid
 xychart-beta
     title "milvus-io/milvus-haystack 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

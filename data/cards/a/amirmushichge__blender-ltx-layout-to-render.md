@@ -1,6 +1,6 @@
 # amirmushichge/blender-ltx-layout-to-render
 
-⭐ 17 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/amirmushichge/blender-ltx-layout-to-render) · [官网](https://amirmushich.com) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/amirmushichge/blender-ltx-layout-to-render) · [官网](https://amirmushich.com) · 个人维护
 
 **让 agent 把 Blender 灰盒布局渲染成成品视频镜头的技能**
 
@@ -40,6 +40,18 @@
 > L3: Block out a scene in Blender with gray boxes, paint one frame in the look you want, and LTX Layout to Render
 > L6: Your agent (Claude Code, Codex or another) runs all of it from this repo: it builds the blockout, renders it,
 > L51: 4. **LTX Layout to Render.** LTX-2.5 with the Layout to Render IC-LoRA follows the gray video for shape and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "amirmushichge/blender-ltx-layout-to-render 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 16 --> 31
+    line [17, 30]
+```
+
+2026-12-30 17 → 2026-12-31 30（+13）
 
 
 ---

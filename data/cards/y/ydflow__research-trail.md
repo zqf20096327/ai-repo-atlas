@@ -1,6 +1,6 @@
 # ydflow/research-trail
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 30 · Python · 推送 2026-10-16 · [GitHub](https://github.com/ydflow/research-trail) · [官网](https://github.com/ydflow/research-trail/releases/tag/v1.0.0) · 组织维护 · 中文 README
 
 **给个人投资研究者的本地 AI 研究工作台，研究有据、判断留痕**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ydflow/research-trail 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 29 --> 35
     line [34, 32, 30, 30]
 ```
 
-2026-11-30 34 → 2026-12-29 30（-4）
+2026-12-01 34 → 2026-12-31 30（-4）
 
 
 ---

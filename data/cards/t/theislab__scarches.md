@@ -1,6 +1,6 @@
 # theislab/scarches
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 416 · Jupyter Notebook · BSD-3-Clause · 推送 2026-06-26 · [GitHub](https://github.com/theislab/scarches) · [官网](https://docs.scarches.org/en/latest/) · 组织维护
 
 **将单细胞查询数据映射整合到参考图谱的迁移学习分析包**
 
@@ -11,7 +11,7 @@ scArches 是面向单细胞基因组学研究的 Python 包，提供基于参考
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ scArches 是面向单细胞基因组学研究的 Python 包，提供基于参考
 ```mermaid
 xychart-beta
     title "theislab/scarches 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 415 --> 417
     line [416, 416]
 ```
 
-2026-11-30 416 → 2026-12-29 416（+0）
+2026-12-01 416 → 2026-12-31 416（+0）
 
 
 ---

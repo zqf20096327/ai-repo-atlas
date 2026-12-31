@@ -1,6 +1,6 @@
 # mlnomadpy/nmn
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-09-14 · [GitHub](https://github.com/mlnomadpy/nmn) · [官网](https://pypi.org/project/nmn/) · 组织维护
 
 **免激活函数的几何神经网络层库，支持六大框架**
 
@@ -11,7 +11,7 @@ NMN 提供 Yat 系列神经网络层（Dense、Conv、Attention、Embedding）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ NMN 提供 Yat 系列神经网络层（Dense、Conv、Attention、Embedding）�
 ```mermaid
 xychart-beta
     title "mlnomadpy/nmn 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-30 20 → 2026-12-29 21（+1）
+2026-12-01 20 → 2026-12-31 21（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # duburcqa/jiminy
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 302 · Jupyter Notebook · MIT · 推送 2026-11-04 · [GitHub](https://github.com/duburcqa/jiminy) · [官网](https://duburcqa.github.io/jiminy) · 个人维护
 
 **面向机器人强化学习的快速多体动力学仿真器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "duburcqa/jiminy 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-31"]
     y-axis "stars" 300 --> 303
     line [301, 302, 301, 302, 302]
 ```
 
-2026-11-30 301 → 2026-12-29 302（+1）
+2026-12-01 301 → 2026-12-31 302（+1）
 
 
 ---

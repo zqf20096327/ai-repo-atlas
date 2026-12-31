@@ -1,6 +1,6 @@
 # Gitstar-OC/Mindect
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · Jupyter Notebook · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/Gitstar-OC/Mindect) · [官网](https://mindect.vercel.app) · 组织维护
 
 **面向所有人的 AI/ML/深度学习教学文档站**
 
@@ -11,7 +11,7 @@ Mindect 是一个基于 Next.js/MDX 构建的学习文档站点，内容覆盖 A
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -42,12 +42,12 @@ Mindect 是一个基于 Next.js/MDX 构建的学习文档站点，内容覆盖 A
 ```mermaid
 xychart-beta
     title "Gitstar-OC/Mindect 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

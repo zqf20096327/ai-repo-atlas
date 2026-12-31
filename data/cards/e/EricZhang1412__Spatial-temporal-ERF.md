@@ -1,6 +1,6 @@
 # EricZhang1412/Spatial-temporal-ERF
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Python · 推送 2026-07-30 · [GitHub](https://github.com/EricZhang1412/Spatial-temporal-ERF) · 组织维护
 
 **NeurIPS 2025 论文官方实现：SNN 时空有效感受野分析与实验代码**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "EricZhang1412/Spatial-temporal-ERF 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

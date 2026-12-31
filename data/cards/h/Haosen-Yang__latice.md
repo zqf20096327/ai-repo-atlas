@@ -1,6 +1,6 @@
 # Haosen-Yang/latice
 
-⭐ 6 · TypeScript · 推送 2026-12-29 · [GitHub](https://github.com/Haosen-Yang/latice) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · 推送 2026-12-30 · [GitHub](https://github.com/Haosen-Yang/latice) · 个人维护 · 中文 README
 
 **本地优先的 EPUB/PDF 阅读器，支持原页手写与跨设备续读**
 
@@ -40,6 +40,18 @@
 
 > L13: latice 是一款本地优先的阅读器。你可以离线读书、查字、写笔记。哪怕过了几个月，点开当时的摘录，仍能回到那句话的上下文。
 > L31: - **带着问题读**　为 AI 阅读助手 配置兼容 Chat Completions 的服务。可以让它只读到当前章节、对读几本书，或为一次提问开启联网检索。授权的内容和检索词会发往相应服务，可能产生费用。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Haosen-Yang/latice 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-30 6 → 2026-12-31 6（+0）
 
 
 ---

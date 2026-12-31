@@ -1,6 +1,6 @@
 # theappfoundryco/personal-homelab-server
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/theappfoundryco/personal-homelab-server) · [官网](https://theappfoundry.co/homelab) · 组织维护
 
 **自托管个人助理套件：仪表盘+Telegram机器人+本地AI可选应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "theappfoundryco/personal-homelab-server 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

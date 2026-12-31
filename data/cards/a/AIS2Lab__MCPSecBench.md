@@ -1,6 +1,6 @@
 # AIS2Lab/MCPSecBench
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 41 · Python · MIT · 推送 2026-03-04 · [GitHub](https://github.com/AIS2Lab/MCPSecBench) · [官网](https://arxiv.org/abs/2508.13220) · 组织维护
 
 **MCP 安全基准测试套件：测试模型上下文协议的攻击与防护**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AIS2Lab/MCPSecBench 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

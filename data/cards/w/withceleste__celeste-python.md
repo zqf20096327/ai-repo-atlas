@@ -1,6 +1,6 @@
 # withceleste/celeste-python
 
-⭐ 229 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/withceleste/celeste-python) · [官网](https://withceleste.ai/) · 组织维护
+⭐ 229 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/withceleste/celeste-python) · [官网](https://withceleste.ai/) · 组织维护
 
 **多模态 AI 的 Python SDK：一套接口接入 15+ 提供商**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "withceleste/celeste-python 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 228 --> 230
     line [229, 229]
 ```
 
-2026-12-01 229 → 2026-12-30 229（+0）
+2026-12-02 229 → 2026-12-31 229（+0）
 
 
 ---

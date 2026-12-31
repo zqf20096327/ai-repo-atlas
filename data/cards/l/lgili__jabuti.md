@@ -1,6 +1,6 @@
 # lgili/jabuti
 
-⭐ 3 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lgili/jabuti) · [官网](https://lgili.github.io/jabuti/) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lgili/jabuti) · [官网](https://lgili.github.io/jabuti/) · 个人维护
 
 **本地优先的个人财务与投资记账应用，数据留在自己设备上**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lgili/jabuti 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-24", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-30 3（+0）
+2026-12-24 3 → 2026-12-31 3（+0）
 
 
 ---

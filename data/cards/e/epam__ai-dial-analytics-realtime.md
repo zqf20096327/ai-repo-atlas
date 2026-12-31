@@ -1,6 +1,6 @@
 # epam/ai-dial-analytics-realtime
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/epam/ai-dial-analytics-realtime) · [官网](https://dialx.ai) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/epam/ai-dial-analytics-realtime) · [官网](https://dialx.ai) · 组织维护
 
 **AI DIAL 平台的实时分析服务：消费日志流写入 InfluxDB**
 
@@ -45,12 +45,12 @@ EPAM AI DIAL 生态的实时分析服务端：消费 AI DIAL Core 经 Vector 转
 ```mermaid
 xychart-beta
     title "epam/ai-dial-analytics-realtime 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-25", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-01 11 → 2026-12-30 12（+1）
+2026-12-02 11 → 2026-12-31 12（+1）
 
 
 ---

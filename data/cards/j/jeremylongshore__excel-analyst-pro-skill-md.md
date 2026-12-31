@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jeremylongshore/excel-analyst-pro-skill-md 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-30"]
+    title "jeremylongshore/excel-analyst-pro-skill-md 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-20", "2026-12-30", "2026-12-31"]
     y-axis "stars" 65 --> 70
-    line [66, 67, 68, 69]
+    line [66, 67, 68, 69, 69]
 ```
 
-2026-12-01 66 → 2026-12-30 69（+3）
+2026-12-02 66 → 2026-12-31 69（+3）
 
 
 ---

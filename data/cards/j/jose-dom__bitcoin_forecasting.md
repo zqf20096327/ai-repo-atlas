@@ -1,6 +1,6 @@
 # jose-dom/bitcoin_forecasting
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Jupyter Notebook · 推送 2026-02-22 · [GitHub](https://github.com/jose-dom/bitcoin_forecasting) · [官网](https://jose-dom.com/post/67/) · 个人维护
 
 **用 VAR/XGBoost/Prophet 预测比特币价格的 Jupyter 笔记本项目**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "jose-dom/bitcoin_forecasting 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

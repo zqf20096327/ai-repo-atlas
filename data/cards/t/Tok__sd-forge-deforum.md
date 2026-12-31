@@ -1,6 +1,6 @@
 # Tok/sd-forge-deforum
 
-⭐ 67 · Python · NOASSERTION · 推送 2026-06-14 · [GitHub](https://github.com/Tok/sd-forge-deforum) · [官网](https://tok.github.io/sd-forge-deforum/) · 个人维护
+⭐ 66 · Python · NOASSERTION · 推送 2026-06-14 · [GitHub](https://github.com/Tok/sd-forge-deforum) · [官网](https://tok.github.io/sd-forge-deforum/) · 个人维护
 
 **Deforum 动画扩展的 Flux 适配 fork，支持 Wan 2.1 视频生成**
 
@@ -46,12 +46,12 @@ Deforum 扩展（面向 Stable Diffusion WebUI Forge）的实验性分支：适�
 ```mermaid
 xychart-beta
     title "Tok/sd-forge-deforum 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 66 --> 68
-    line [67, 67]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 65 --> 68
+    line [67, 66]
 ```
 
-2026-12-01 67 → 2026-12-30 67（+0）
+2026-12-02 67 → 2026-12-31 66（-1）
 
 
 ---

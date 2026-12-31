@@ -1,6 +1,6 @@
 # langchain-ai/lca-deepagents
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 58 · TypeScript · 推送 2026-12-15 · [GitHub](https://github.com/langchain-ai/lca-deepagents) · 组织维护
 
 **LangChain Academy 深度 Agent 课程配套材料**
 
@@ -40,12 +40,12 @@ LangChain Academy 发布的 Deep Agents 课程配套材料仓库。README 仅说
 ```mermaid
 xychart-beta
     title "langchain-ai/lca-deepagents 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 48 --> 57
-    line [49, 50, 51, 52, 54, 55, 56, 56]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 48 --> 59
+    line [49, 50, 51, 52, 54, 55, 56, 58]
 ```
 
-2026-11-30 49 → 2026-12-29 56（+7）
+2026-12-01 49 → 2026-12-31 58（+9）
 
 
 ---

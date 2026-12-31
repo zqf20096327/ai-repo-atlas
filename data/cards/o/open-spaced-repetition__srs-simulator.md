@@ -1,6 +1,6 @@
 # open-spaced-repetition/srs-simulator
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · Python · 推送 2026-07-18 · [GitHub](https://github.com/open-spaced-repetition/srs-simulator) · 组织维护
 
 **间隔重复调度器的双引擎模拟器，供大规模比较研究**
 
@@ -45,12 +45,12 @@ Python 实现的间隔重复模拟器，包含事件驱动的单用户引擎与�
 ```mermaid
 xychart-beta
     title "open-spaced-repetition/srs-simulator 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

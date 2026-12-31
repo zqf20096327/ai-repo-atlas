@@ -1,6 +1,6 @@
 # Gitmaxd/field-theory-ui
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Gitmaxd/field-theory-ui) · 个人维护
 
 **本地优先的 X/Twitter 书签浏览 Web UI，含自然语言问答**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Gitmaxd/field-theory-ui 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

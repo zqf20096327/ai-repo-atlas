@@ -1,6 +1,6 @@
 # DaniSaFernandes/onyx
 
-⭐ 3 · PowerShell · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/DaniSaFernandes/onyx) · 个人维护 · 中文 README
+⭐ 4 · PowerShell · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/DaniSaFernandes/onyx) · 个人维护 · 中文 README
 
 **面向 Windows 用户的零 Docker 本地 AI 工作室，搭配 Ollama 使用**
 
@@ -39,6 +39,18 @@ Onyx 是一个在 Windows 10/11 上原生运行的本地 AI 工作室，仅需 P
 
 > L18: Most self-hosted LLM UIs require Docker, Python virtual environments, Node build steps, or databases. **Onyx** runs
 > L66:  - Per-chat atomic storage (`data/chats/<id>.json`), `GET /api/chats?meta=1` & `GET /api/chat?id=...`, `POST /api/b
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DaniSaFernandes/onyx 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "qusaismael/localllm 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "qusaismael/localllm 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 90 --> 93
-    line [92, 91]
+    line [92, 91, 91]
 ```
 
-2026-12-01 92 → 2026-12-30 91（-1）
+2026-12-02 92 → 2026-12-31 91（-1）
 
 
 ---

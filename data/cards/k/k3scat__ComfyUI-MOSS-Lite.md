@@ -1,6 +1,6 @@
 # k3scat/ComfyUI-MOSS-Lite
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/k3scat/ComfyUI-MOSS-Lite) · [官网](https://huggingface.co/k3scat/MOSS-Image-Lite-Encoder-2B-4B) · 个人维护 · 中文 README
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/k3scat/ComfyUI-MOSS-Lite) · [官网](https://huggingface.co/k3scat/MOSS-Image-Lite-Encoder-2B-4B) · 个人维护 · 中文 README
 
 **ComfyUI 插件：用 2B/4B 编码器运行 MOSS-Image 以降显存**
 
@@ -39,6 +39,18 @@
 
 > L5: Run MOSS-Image with a 2B or 4B text encoder instead of the original 9B, at nearly the same image quality.
 > L7: This replaces only the text encoder. You still need the MOSS-Image model, which is unchanged. Unofficial project, no
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "k3scat/ComfyUI-MOSS-Lite 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-30 5 → 2026-12-31 7（+2）
 
 
 ---

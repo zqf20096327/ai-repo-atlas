@@ -1,6 +1,6 @@
 # unkeyn/oh-my-pi-gui
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · TypeScript · NOASSERTION · 推送 2026-08-16 · [GitHub](https://github.com/unkeyn/oh-my-pi-gui) · 个人维护
 
 **Oh My Pi 编码 agent 的原生 Windows 桌面图形界面**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "unkeyn/oh-my-pi-gui 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

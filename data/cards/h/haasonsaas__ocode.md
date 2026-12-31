@@ -1,6 +1,6 @@
 # haasonsaas/ocode
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 129 · Python · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/haasonsaas/ocode) · 个人维护
 
 **终端 AI 编程助手：基于本地 Ollama 模型执行开发任务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "haasonsaas/ocode 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
     y-axis "stars" 128 --> 131
-    line [129, 130, 130]
+    line [129, 130, 129]
 ```
 
-2026-11-30 129 → 2026-12-29 130（+1）
+2026-12-01 129 → 2026-12-31 129（+0）
 
 
 ---

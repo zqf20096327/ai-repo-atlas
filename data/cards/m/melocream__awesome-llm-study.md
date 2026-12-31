@@ -1,6 +1,6 @@
 # melocream/awesome-llm-study
 
-⭐ 84 · NOASSERTION · 推送 2026-08-24 · [GitHub](https://github.com/melocream/awesome-llm-study) · [官网](https://marblo.app) · 个人维护
+⭐ 85 · NOASSERTION · 推送 2026-08-24 · [GitHub](https://github.com/melocream/awesome-llm-study) · [官网](https://marblo.app) · 个人维护
 
 **韩语 LLM 学习资源策展清单：验证过的课程·论文·文档链接**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "melocream/awesome-llm-study 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-21", "2026-12-30"]
-    y-axis "stars" 80 --> 85
-    line [81, 82, 83, 84]
+    title "melocream/awesome-llm-study 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-21", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 80 --> 86
+    line [81, 82, 83, 84, 85]
 ```
 
-2026-12-01 81 → 2026-12-30 84（+3）
+2026-12-02 81 → 2026-12-31 85（+4）
 
 
 ---

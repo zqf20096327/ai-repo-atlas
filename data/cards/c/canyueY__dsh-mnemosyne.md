@@ -1,6 +1,6 @@
 # canyueY/dsh-mnemosyne
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/canyueY/dsh-mnemosyne) · [官网](https://github.com/canyueY/dsh-mnemosyne) · 个人维护 · 中文 README
 
 **为 AI Agent 提供可演化长期记忆的独立基础设施**
 
@@ -11,7 +11,7 @@ Mnemosyne 是面向 AI Agent 的模块化记忆基础设施，将经历转化为
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Mnemosyne 是面向 AI Agent 的模块化记忆基础设施，将经历转化为
 ```mermaid
 xychart-beta
     title "canyueY/dsh-mnemosyne 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-27", "2026-12-31"]
     y-axis "stars" 22 --> 28
     line [23, 25, 26, 27, 26, 26]
 ```
 
-2026-11-30 23 → 2026-12-29 26（+3）
+2026-12-01 23 → 2026-12-31 26（+3）
 
 
 ---

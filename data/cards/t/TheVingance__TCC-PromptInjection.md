@@ -1,6 +1,6 @@
 # TheVingance/TCC-PromptInjection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Python · 推送 2026-12-21 · [GitHub](https://github.com/TheVingance/TCC-PromptInjection) · 个人维护
 
 **金融 LLM agent 提示注入安全测试平台（TCC 学术项目）**
 
@@ -46,12 +46,12 @@ FinSecAI 是一个以 Docker Compose 微服务隔离的虚构网上银行系统�
 ```mermaid
 xychart-beta
     title "TheVingance/TCC-PromptInjection 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

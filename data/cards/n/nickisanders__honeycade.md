@@ -1,6 +1,6 @@
 # nickisanders/honeycade
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nickisanders/honeycade) · [官网](https://www.npmjs.com/package/honeycade) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nickisanders/honeycade) · [官网](https://www.npmjs.com/package/honeycade) · 个人维护
 
 **为 Web 应用布置诱饵游戏与假记录，捕获并封禁 AI 攻击 agent**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nickisanders/honeycade 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    title "nickisanders/honeycade 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-12-28 3 → 2026-12-30 5（+2）
+2026-12-28 3 → 2026-12-31 5（+2）
 
 
 ---

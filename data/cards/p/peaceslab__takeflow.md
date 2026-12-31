@@ -1,6 +1,6 @@
 # peaceslab/takeflow
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/peaceslab/takeflow) · [官网](https://www.takeflow.ai) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/peaceslab/takeflow) · [官网](https://www.takeflow.ai) · 个人维护 · 中文 README
 
 **开源 AI 无限画布：本机生成图片视频与分镜创作**
 
@@ -40,6 +40,18 @@ TakeFlow 是在本机运行的 AI 无限画布工作区，覆盖脚本编写、�
 > L5:  开源 AI 无限画布。在同一张画布上写脚本、排分镜，用自己的模型生成图片和视频。
 > L35: - **智能体对话**：按需调用生图、生视频，支持技能和远程 MCP
 > L40: - **自备渠道**：自定义 OpenAI 兼容接口，以及 Token75、漫剧猫、火山方舟、阿里云百炼、可灵、Google Gemini、Ollama
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "peaceslab/takeflow 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

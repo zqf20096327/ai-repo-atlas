@@ -1,6 +1,6 @@
 # Stability-AI/stable-codec
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 449 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/Stability-AI/stable-codec) · [官网](https://stability-ai.github.io/stable-codec-demo/) · 组织维护
 
 **低码率高音质语音编解码 Transformer 模型的训练与推理代码库**
 
@@ -11,7 +11,7 @@ Stability AI 的 Stable Codec 系列模型官方仓库，提供 stable-codec-spe
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Stability AI 的 Stable Codec 系列模型官方仓库，提供 stable-codec-spe
 ```mermaid
 xychart-beta
     title "Stability-AI/stable-codec 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-28", "2026-12-31"]
     y-axis "stars" 446 --> 450
     line [447, 448, 449, 449]
 ```
 
-2026-11-30 447 → 2026-12-29 449（+2）
+2026-12-01 447 → 2026-12-31 449（+2）
 
 
 ---

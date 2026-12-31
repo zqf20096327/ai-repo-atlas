@@ -1,6 +1,6 @@
 # aomi-labs/aomi
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/aomi-labs/aomi) · [官网](https://aomi.dev/) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/aomi-labs/aomi) · [官网](https://aomi.dev/) · 组织维护
 
 **给开发者提供 AI 链上操作的前端组件与 SDK**
 
@@ -46,12 +46,12 @@ Aomi 是一个区块链 agentic AI 工具集，提供 React 聊天组件、无�
 ```mermaid
 xychart-beta
     title "aomi-labs/aomi 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-27", "2026-12-31"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-12-01 15 → 2026-12-30 16（+1）
+2026-12-02 15 → 2026-12-31 16（+1）
 
 
 ---

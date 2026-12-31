@@ -1,6 +1,6 @@
 # flowline-io/flowbot
 
-⭐ 10 · Go · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/flowline-io/flowbot) · [官网](https://flowline-io.github.io) · 组织维护
+⭐ 10 · Go · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/flowline-io/flowbot) · [官网](https://flowline-io.github.io) · 组织维护
 
 **自托管应用数据枢纽：统一调用各应用能力并跨应用自动化**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "flowline-io/flowbot 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-01 10 → 2026-12-30 10（+0）
+2026-12-02 10 → 2026-12-31 10（+0）
 
 
 ---

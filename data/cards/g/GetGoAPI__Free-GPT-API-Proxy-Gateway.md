@@ -1,6 +1,6 @@
 # GetGoAPI/Free-GPT-API-Proxy-Gateway
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 44 · HTML · 推送 2026-03-14 · [GitHub](https://github.com/GetGoAPI/Free-GPT-API-Proxy-Gateway) · [官网](https://getgoapi.com) · 组织维护 · 中文 README
 
 **面向中国用户的 OpenAI/Claude API 转发网关服务**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "GetGoAPI/Free-GPT-API-Proxy-Gateway 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-30 44 → 2026-12-29 44（+0）
+2026-12-01 44 → 2026-12-31 44（+0）
 
 
 ---

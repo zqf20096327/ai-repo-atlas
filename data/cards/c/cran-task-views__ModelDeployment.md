@@ -1,6 +1,6 @@
 # cran-task-views/ModelDeployment
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 20 · 推送 2026-04-24 · [GitHub](https://github.com/cran-task-views/ModelDeployment) · [官网](https://CRAN.R-project.org/view=ModelDeployment) · 组织维护
 
 **R 模型部署的 CRAN 任务视图：包清单与维护信息**
 
@@ -43,12 +43,12 @@ CRAN 官方任务视图之一，聚焦用 R 进行模型部署（model deploymen
 ```mermaid
 xychart-beta
     title "cran-task-views/ModelDeployment 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

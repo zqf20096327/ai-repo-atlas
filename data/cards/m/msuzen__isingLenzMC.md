@@ -1,6 +1,6 @@
 # msuzen/isingLenzMC
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 53 · Jupyter Notebook · NOASSERTION · 推送 2026-05-12 · [GitHub](https://github.com/msuzen/isingLenzMC) · 个人维护
 
 **一维 Ising 模型蒙特卡洛模拟的 R 包（含 C 核心）**
 
@@ -11,7 +11,7 @@ R 语言科学计算包，提供 Metropolis 与 Glauber 单自旋翻转动力学
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ R 语言科学计算包，提供 Metropolis 与 Glauber 单自旋翻转动力学
 ```mermaid
 xychart-beta
     title "msuzen/isingLenzMC 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-30 53 → 2026-12-29 53（+0）
+2026-12-01 53 → 2026-12-31 53（+0）
 
 
 ---

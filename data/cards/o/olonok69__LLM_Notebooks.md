@@ -1,6 +1,6 @@
 # olonok69/LLM_Notebooks
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 139 · Jupyter Notebook · 推送 2026-10-18 · [GitHub](https://github.com/olonok69/LLM_Notebooks) · [官网](https://www.youtube.com/channel/UCqAi1lTsd2wj7p05-Oos4ug) · 个人维护
 
 **生成式 AI/LLM/MLOps 教学 notebook 集合，配套 YouTube 频道视频**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "olonok69/LLM_Notebooks 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 138 --> 140
     line [139, 139]
 ```
 
-2026-11-30 139 → 2026-12-29 139（+0）
+2026-12-01 139 → 2026-12-31 139（+0）
 
 
 ---

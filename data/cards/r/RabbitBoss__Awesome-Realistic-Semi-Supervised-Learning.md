@@ -1,6 +1,6 @@
 # RabbitBoss/Awesome-Realistic-Semi-Supervised-Learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 126 · Shell · 推送 2026-06-04 · [GitHub](https://github.com/RabbitBoss/Awesome-Realistic-Semi-Supervised-Learning) · 个人维护
 
 **面向真实场景的半监督学习论文清单（类别不平衡/开集/开放世界）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "RabbitBoss/Awesome-Realistic-Semi-Supervised-Learning 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 124 --> 127
     line [125, 126, 126]
 ```
 
-2026-11-30 125 → 2026-12-29 126（+1）
+2026-12-01 125 → 2026-12-31 126（+1）
 
 
 ---

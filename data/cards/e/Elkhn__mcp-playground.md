@@ -1,6 +1,6 @@
 # Elkhn/mcp-playground
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 47 · Python · 推送 2026-03-05 · [GitHub](https://github.com/Elkhn/mcp-playground) · 个人维护
 
 **基于 Streamlit 的多 MCP 工具 LLM 对话应用，Docker 编排**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Elkhn/mcp-playground 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-30 47 → 2026-12-29 47（+0）
+2026-12-01 47 → 2026-12-31 47（+0）
 
 
 ---

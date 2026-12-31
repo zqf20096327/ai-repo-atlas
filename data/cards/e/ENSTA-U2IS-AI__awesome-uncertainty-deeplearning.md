@@ -1,6 +1,6 @@
 # ENSTA-U2IS-AI/awesome-uncertainty-deeplearning
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 832 · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ENSTA-U2IS-AI/awesome-uncertainty-deeplearning) · 组织维护
 
 **深度学习不确定性估计的论文与资源清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ENSTA-U2IS-AI/awesome-uncertainty-deeplearning 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-13", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-26", "2026-12-31"]
     y-axis "stars" 828 --> 833
     line [829, 830, 831, 832, 832]
 ```
 
-2026-11-30 829 → 2026-12-29 832（+3）
+2026-12-01 829 → 2026-12-31 832（+3）
 
 
 ---

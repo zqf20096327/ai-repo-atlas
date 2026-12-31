@@ -1,6 +1,6 @@
 # OtterMind/Chat2DB-CLI
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/OtterMind/Chat2DB-CLI) · [官网](https://chat2db.ai) · 组织维护
 
 **Chat2DB 官方 CLI 与 Agent Skill 工具集：管理应用、数据源、SQL 与 MCP**
 
@@ -11,7 +11,7 @@ Rust 编写的命令行工具，配套同仓库发布的 Chat2DB Agent Skill（�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Rust 编写的命令行工具，配套同仓库发布的 Chat2DB Agent Skill（�
 ```mermaid
 xychart-beta
     title "OtterMind/Chat2DB-CLI 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-23", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-23 10 → 2026-12-29 10（+0）
+2026-12-23 10 → 2026-12-31 11（+1）
 
 
 ---

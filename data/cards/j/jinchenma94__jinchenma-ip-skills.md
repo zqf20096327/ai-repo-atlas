@@ -1,6 +1,6 @@
 # jinchenma94/jinchenma-ip-skills
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 74 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jinchenma94/jinchenma-ip-skills) · 个人维护 · 中文 README
 
 **为文章生成统一画风人物 IP 插图的 Agent Skills**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jinchenma94/jinchenma-ip-skills 星数(近 5 点)"
-    x-axis ["2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-31"]
     y-axis "stars" 73 --> 76
     line [75, 74, 75, 74, 74]
 ```
 
-2026-12-06 75 → 2026-12-29 74（-1）
+2026-12-06 75 → 2026-12-31 74（-1）
 
 
 ---

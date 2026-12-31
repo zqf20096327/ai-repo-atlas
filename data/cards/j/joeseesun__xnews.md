@@ -1,6 +1,6 @@
 # joeseesun/xnews
 
-⭐ 149 · HTML · 推送 2026-12-29 · [GitHub](https://github.com/joeseesun/xnews) · [官网](https://xnews.qiaomu.ai) · 个人维护 · 中文 README
+⭐ 149 · HTML · 推送 2026-12-30 · [GitHub](https://github.com/joeseesun/xnews) · [官网](https://xnews.qiaomu.ai) · 个人维护 · 中文 README
 
 **将海外创始人帖文与 AI 视频改写为中文的内容站点**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "joeseesun/xnews 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-30"]
-    y-axis "stars" 143 --> 150
-    line [144, 146, 148, 147, 148, 149, 149]
+    title "joeseesun/xnews 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 145 --> 150
+    line [146, 148, 147, 148, 149, 149]
 ```
 
-2026-12-01 144 → 2026-12-30 149（+5）
+2026-12-02 146 → 2026-12-31 149（+3）
 
 
 ---

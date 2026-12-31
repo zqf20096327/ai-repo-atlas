@@ -40,6 +40,18 @@ PRiTE 是一门新编程语言，1.8MB 体积，语法为 let/print/if 等简单
 > L11: PRiTE is a new programming language. Light, fast, easy, and powerful.
 > L42:  cargo build --release
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kaptenamv/PRiTE 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `75146aa30673` · [字段定义](../../DATASET.md)*

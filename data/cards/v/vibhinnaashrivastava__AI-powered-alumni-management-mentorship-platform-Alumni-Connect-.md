@@ -46,12 +46,12 @@ AlumniConnect 是连接学生、校友、教师和管理员的全栈平台：校
 ```mermaid
 xychart-beta
     title "vibhinnaashrivastava/AI-powered-alumni-management-mentorship-platform-Alumni-Connect- 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-28 4 → 2026-12-30 4（+0）
+2026-12-28 4 → 2026-12-31 4（+0）
 
 
 ---

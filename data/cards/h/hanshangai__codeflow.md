@@ -1,6 +1,6 @@
 # hanshangai/codeflow
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/hanshangai/codeflow) · [官网](https://codeflowai.cn) · 组织维护 · 中文 README
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/hanshangai/codeflow) · [官网](https://codeflowai.cn) · 组织维护 · 中文 README
 
 **开发者可用的 AI 多智能体编码工作台，从需求推进到交付**
 
@@ -40,6 +40,18 @@
 > L10: **开源的 AI Native 开发工作台**
 > L12: 它的 Super Agent 是“总调度”，协调产品经理、技术专家、评审专家、测试专家、交付专员等专家 Agent，从需求澄清一路自主推进到可验收交付。你也可以自定义专家和协作模式，让 Super Agent 按团队的研发方法组织
 > L30: Super Agent 按团队协作模式分派任务。专家使用项目规格、技能、MCP 和工具，通过 Codex 或 Claude 引擎执行。可选模型取决于所用引擎、渠道和配置。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hanshangai/codeflow 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-30 13 → 2026-12-31 13（+0）
 
 
 ---

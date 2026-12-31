@@ -1,6 +1,6 @@
 # DarK-ram/ZeroDRAM
 
-⭐ 3 · C++ · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/DarK-ram/ZeroDRAM) · [官网](https://huggingface.co/dgjy) · 个人维护
+⭐ 4 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/DarK-ram/ZeroDRAM) · [官网](https://github.com/zerodram/zerodram) · 个人维护
 
 **低内存运行大语言模型的本地推理程序，附带 Mac 应用**
 
@@ -40,6 +40,18 @@
 > L5: **Qwen4 35B, a chat model with 35 billion weights, in 4 GB of memory, or in 2. DeepSeek V4 Flash, with 284 billion, 
 > L17: is less than 5 MB of C++ without dependencies.
 > L45: git clone https://github.com/andreaaaaaaaaa11111/ZeroDRAM && cd ZeroDRAM && ./build.sh
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DarK-ram/ZeroDRAM 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

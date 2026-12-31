@@ -1,6 +1,6 @@
 # yazinsai/localgpt
 
-⭐ 69 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yazinsai/localgpt) · 个人维护
+⭐ 70 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yazinsai/localgpt) · 个人维护
 
 **iOS/Android 客户端：连接自托管模型服务器进行本地 LLM 对话**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yazinsai/localgpt 星数(近 8 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 43 --> 71
-    line [45, 50, 53, 56, 61, 65, 67, 69]
+    title "yazinsai/localgpt 星数(近 9 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 43 --> 72
+    line [45, 50, 53, 56, 61, 65, 67, 69, 70]
 ```
 
-2026-12-18 45 → 2026-12-30 69（+24）
+2026-12-18 45 → 2026-12-31 70（+25）
 
 
 ---

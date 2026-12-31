@@ -41,6 +41,18 @@
 > L19: * **Production SDK:** Supports binary index serialization (`.htree`), LLM context formatting, and Function Calling 
 > L56: * **Drop-in Replacement in LocalGPT (max337-228/localGPT):** Replaced the heavy `LanceDB` / `PyMuPDF` ephemeral ind
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "max337-228/HyperTreeSearch 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-30 12 → 2026-12-31 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `c04e8527fd64` · [字段定义](../../DATASET.md)*

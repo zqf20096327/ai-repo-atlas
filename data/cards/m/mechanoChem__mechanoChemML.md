@@ -1,6 +1,6 @@
 # mechanoChem/mechanoChemML
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Python · BSD-4-Clause · 推送 2026-01-16 · [GitHub](https://github.com/mechanoChem/mechanoChemML) · 组织维护
 
 **计算材料物理的科学机器学习库：连接 ML 平台与偏微分方程求解器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | BSD-4-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mechanoChem/mechanoChemML 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

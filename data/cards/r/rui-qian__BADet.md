@@ -1,6 +1,6 @@
 # rui-qian/BADet
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 28 · Python · 推送 2026-02-05 · [GitHub](https://github.com/rui-qian/BADet) · [官网](https://github.com/rui-qian/BADet) · 个人维护
 
 **基于点云的边界感知 3D 目标检测研究代码（Pattern Recognition 2022）**
 
@@ -45,12 +45,12 @@ BADet 是论文配套的 3D 目标检测 PyTorch 实现，面向自动驾驶点�
 ```mermaid
 xychart-beta
     title "rui-qian/BADet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

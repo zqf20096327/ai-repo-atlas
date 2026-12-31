@@ -1,6 +1,6 @@
 # iamgooold/malicious-url-detection-using-ml
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-05-15 · [GitHub](https://github.com/iamgooold/malicious-url-detection-using-ml) · 个人维护
 
 **机器学习恶意 URL 检测系统：判定 URL 安全或恶意**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iamgooold/malicious-url-detection-using-ml 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

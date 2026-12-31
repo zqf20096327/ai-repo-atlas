@@ -1,6 +1,6 @@
 # saksham10arora-dotcom/Margin
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 81 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/saksham10arora-dotcom/Margin) · [官网](https://saksham.digital/margin) · 个人维护
 
 **给在线课程学习者：旁听视频自动生成 Obsidian 学习笔记**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "saksham10arora-dotcom/Margin 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 79 --> 83
-    line [82, 80, 80]
+    line [82, 80, 81]
 ```
 
-2026-11-30 82 → 2026-12-29 80（-2）
+2026-12-01 82 → 2026-12-31 81（-1）
 
 
 ---

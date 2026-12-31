@@ -1,6 +1,6 @@
 # junkyard22/Orca
 
-⭐ 44 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/junkyard22/Orca) · 个人维护
+⭐ 44 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/junkyard22/Orca) · 个人维护
 
 **多角色 AI agent 编排运行时，用于编码任务的分解与质检**
 
@@ -45,12 +45,12 @@ TypeScript/Node.js monorepo，面向 Windows 的多角色 AI 编排运行时：B
 ```mermaid
 xychart-beta
     title "junkyard22/Orca 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-31"]
     y-axis "stars" 42 --> 45
     line [43, 44, 44]
 ```
 
-2026-12-01 43 → 2026-12-30 44（+1）
+2026-12-02 43 → 2026-12-31 44（+1）
 
 
 ---

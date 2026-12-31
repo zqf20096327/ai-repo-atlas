@@ -1,6 +1,6 @@
 # Yhoanes/hermes-android
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Yhoanes/hermes-android) · [官网](https://yhoanes.github.io/hermes-android/) · 个人维护
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Yhoanes/hermes-android) · [官网](https://yhoanes.github.io/hermes-android/) · 个人维护
 
 **把 Nous Hermes 自治 AI Agent 以原生 ARM64 APK 跑在 Android 手机上**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Yhoanes/hermes-android 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-16", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-12", "2026-12-16", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-12 3 → 2026-12-30 5（+2）
+2026-12-12 3 → 2026-12-31 6（+3）
 
 
 ---

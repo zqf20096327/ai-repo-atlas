@@ -1,6 +1,6 @@
 # evinism/mistql
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 393 · Rust · MIT · 推送 2026-02-23 · [GitHub](https://github.com/evinism/mistql) · [官网](https://mistql.com) · 个人维护
 
 **面向 JSON 类数据的嵌入式查询/表达式语言，供应用集成**
 
@@ -11,7 +11,7 @@ MistQL 是一种针对 JSON 类结构的查询与表达式语言，定位为嵌�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ MistQL 是一种针对 JSON 类结构的查询与表达式语言，定位为嵌�
 ```mermaid
 xychart-beta
     title "evinism/mistql 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 392 --> 394
     line [393, 393]
 ```
 
-2026-11-30 393 → 2026-12-29 393（+0）
+2026-12-01 393 → 2026-12-31 393（+0）
 
 
 ---

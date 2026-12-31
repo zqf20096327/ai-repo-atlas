@@ -1,6 +1,6 @@
 # howardpen9/hermes-gbrain-bridge
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 70 · TypeScript · MIT · 推送 2026-04-13 · [GitHub](https://github.com/howardpen9/hermes-gbrain-bridge) · 个人维护 · 中文 README
 
 **把各类 AI agent 记忆转换为 markdown 供 gBrain 导入的桥接工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "howardpen9/hermes-gbrain-bridge 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-11-30 70 → 2026-12-29 70（+0）
+2026-12-01 70 → 2026-12-31 70（+0）
 
 
 ---

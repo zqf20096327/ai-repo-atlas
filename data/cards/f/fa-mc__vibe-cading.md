@@ -1,6 +1,6 @@
 # fa-mc/vibe-cading
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/fa-mc/vibe-cading) · [官网](https://vibe-cading.ai) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/fa-mc/vibe-cading) · [官网](https://vibe-cading.ai) · 个人维护
 
 **面向 AI agent 的参数化 Code-CAD 零件生成库**
 
@@ -41,6 +41,18 @@
 > L3:  Engineering-grade parametric Code-CAD built for AI agents.
 > L43: - **Compose verified B-Rep primitives, don't hallucinate from scratch.** 100+ typed classes built from real size ta
 > L67: pip install "vibe-cading[mcp]"     # + stdio MCP server for AI agents
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fa-mc/vibe-cading 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-30 11 → 2026-12-31 11（+0）
 
 
 ---

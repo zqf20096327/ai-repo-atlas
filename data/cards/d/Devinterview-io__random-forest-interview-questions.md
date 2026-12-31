@@ -1,6 +1,6 @@
 # Devinterview-io/random-forest-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/random-forest-interview-questions) · 组织维护
 
 **随机森林面试题库：50 道机器学习面试问答**
 
@@ -44,12 +44,12 @@ Devinterview.io 维护的 Random Forest 主题面试题问答集合，覆盖 202
 ```mermaid
 xychart-beta
     title "Devinterview-io/random-forest-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

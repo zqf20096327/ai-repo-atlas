@@ -1,10 +1,10 @@
 # melgarafael/DeskcommCRM
 
-⭐ 5,864 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/melgarafael/DeskcommCRM) · [官网](https://deskcomm.com.br) · 个人维护
+⭐ 5,878 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/melgarafael/DeskcommCRM) · [官网](https://deskcomm.com.br) · 个人维护
 
-**自托管开源 CRM，内嵌 AI 代理经 WhatsApp 接待与销售**
+**开源自托管 AI 销售 CRM：AI 代理在 WhatsApp 上接待与销售**
 
-以 Next.js/TypeScript/Supabase 构建的自托管 CRM，核心机制为在 WhatsApp 渠道（经 WAHA 连接）中运行 AI 代理，执行接待、资格判定与销售对话，配合销售漏斗与自动化规则（WHEN/IF/THEN，由 cron 驱动）。安装以 VPS 上的 shell 脚本为主路径，使用预构建镜像，无需手动装 Node 或编译；支持外部 Supabase 或同机部署两种数据库方式，多租户，面向按聊天销售的企业。自述为 Kommo、Octadesk、Intercom 的开源替代，遵循 LGPD。
+面向通过聊天销售的商业用户，将 AI 客服/销售代理嵌入自托管 CRM：代理在 WhatsApp（经 WAHA 网关）接待、资质筛选并推进销售，配套销售漏斗、收件箱与 WHEN/IF/THEN 自动化。技术栈为 Next.js/TypeScript/Supabase，MIT 许可，声明多租户、MCP-ready 与 LGPD 合规。提供一键 VPS 安装器（自动装 Docker、生成密钥、配置 HTTPS 与更新代理）、ARM64 镜像、屏幕内更新流程及面向 Claude Code 等助手的安装向导。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- AI 代理在 WhatsApp 内完成接待、资格判定与销售
-- 一键安装脚本生成密钥、建库、起栈并自动配置 HTTPS
-- 界面内更新代理：自动备份、失败回滚到上一镜像、支持维护时间窗
-- 支持 ARM64（如 Oracle Ampere A1）与 Hostinger/Coolify/Dokploy/CapRover 等环境
+- AI 代理通过 WhatsApp（WAHA）接待、资质筛选并完成销售
+- 一键 VPS 安装器：自动装 Docker、生成密钥、HTTPS、幂等重装
+- 屏幕内更新：自动备份数据库、失败回滚镜像、可设维护时间窗
+- 提供 Claude Code/Codex/Cursor 等 AI 助手的安装与使用向导
 
 ## 适用场景
 
-- 把 WhatsApp 咨询交给 AI 代理自动接待并推进成交
-- 自托管 CRM 管理销售漏斗与客户数据
-- 为不同行业客户批量搭建带 AI 客服的聊天销售系统
+- 把 WhatsApp 客服与销售交给 AI 代理托管，数据自持
+- 寻找 Kommo/Octadesk/Intercom 的开源替代方案
+- 在 VPS 上一条命令部署带 AI 客服的 CRM 并保持自动更新
 
 ## 场景标签
 
@@ -38,21 +38,20 @@
 ## 证据(README 行号)
 
 > L7: **Agentes de IA que atendem, qualificam e vendem no WhatsApp — dentro de um CRM open source rodando no seu servidor.
-> L87: |**IA**|Uma chave de **OpenRouter**, **Anthropic** ou **OpenAI** — o instalador pergunta qual você quer|
-> L145: O repositório traz **guias do assistente** que carregam sozinhos no Claude Code, Codex, Cursor,
+> L95: |**IA**|Uma chave de **OpenRouter**, **Anthropic** ou **OpenAI** — o instalador pergunta qual você quer|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "melgarafael/DeskcommCRM 星数(近 27 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 5585 --> 5889
-    line [5610, 5625, 5636, 5653, 5662, 5673, 5682, 5691, 5714, 5717, 5726, 5735, 5744, 5752, 5756, 5764, 5770, 5778, 5781, 5789, 5791, 5798, 5813, 5819, 5833, 5842, 5864]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 5600 --> 5903
+    line [5625, 5636, 5653, 5662, 5673, 5682, 5691, 5714, 5717, 5726, 5735, 5744, 5752, 5756, 5764, 5770, 5778, 5781, 5789, 5791, 5798, 5813, 5819, 5833, 5842, 5864, 5878]
 ```
 
-2026-12-01 5,610 → 2026-12-30 5,864（+254）
+2026-12-02 5,625 → 2026-12-31 5,878（+253）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3501ee2fc7eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `e0291ee52ae5` · [字段定义](../../DATASET.md)*

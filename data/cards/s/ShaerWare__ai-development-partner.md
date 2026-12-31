@@ -1,6 +1,6 @@
 # ShaerWare/ai-development-partner
 
-⭐ 19 · MIT · 推送 2026-01-20 · [GitHub](https://github.com/ShaerWare/ai-development-partner) · [官网](https://shaerware.github.io/) · 组织维护
+⭐ 21 · MIT · 推送 2026-01-20 · [GitHub](https://github.com/ShaerWare/ai-development-partner) · [官网](https://shaerware.github.io/) · 组织维护
 
 **把 Claude/GPT 配置为全栈开发伙伴的系统提示词模板**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ShaerWare/ai-development-partner 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 18 --> 22
+    line [19, 21]
 ```
 
-2026-12-01 19 → 2026-12-30 19（+0）
+2026-12-02 19 → 2026-12-31 21（+2）
 
 
 ---

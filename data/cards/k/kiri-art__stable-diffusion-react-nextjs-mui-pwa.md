@@ -1,6 +1,6 @@
 # kiri-art/stable-diffusion-react-nextjs-mui-pwa
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 134 · TypeScript · MIT · 推送 2026-08-11 · [GitHub](https://github.com/kiri-art/stable-diffusion-react-nextjs-mui-pwa) · [官网](https://kiri.art/) · 个人维护
 
 **面向 Web 开发者的 Stable Diffusion PWA 前端（React/NextJS/MUI）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kiri-art/stable-diffusion-react-nextjs-mui-pwa 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
     y-axis "stars" 132 --> 135
     line [133, 134, 134]
 ```
 
-2026-11-30 133 → 2026-12-29 134（+1）
+2026-12-01 133 → 2026-12-31 134（+1）
 
 
 ---

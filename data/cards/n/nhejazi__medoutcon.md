@@ -1,6 +1,6 @@
 # nhejazi/medoutcon
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · R · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/nhejazi/medoutcon) · [官网](https://codex.nimahejazi.org/medoutcon) · 个人维护
 
 **R 因果中介分析包：高效估计自然/干预(不)直接效应**
 
@@ -11,7 +11,7 @@ R 语言统计包，估计处理变量 A 对结局 Y 的路径特异性直接与
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ R 语言统计包，估计处理变量 A 对结局 Y 的路径特异性直接与
 ```mermaid
 xychart-beta
     title "nhejazi/medoutcon 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # theunstopabble/SwadKart
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · JavaScript · 推送 2026-10-16 · [GitHub](https://github.com/theunstopabble/SwadKart) · [官网](https://swadkart.vercel.app) · 个人维护
 
 **多商户外卖平台（MERN），含 AI 聊天机器人等 AI 功能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "theunstopabble/SwadKart 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-30 18 → 2026-12-29 19（+1）
+2026-12-01 18 → 2026-12-31 19（+1）
 
 
 ---

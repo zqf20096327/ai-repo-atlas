@@ -1,6 +1,6 @@
 # matthias-wright/flaxmodels
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 268 · Python · 推送 2026-09-04 · [GitHub](https://github.com/matthias-wright/flaxmodels) · [官网](https://github.com/matthias-wright/flaxmodels) · 个人维护
 
 **Jax/Flax 预训练模型集合：GPT2/StyleGAN2/VGG/ResNet 等**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "matthias-wright/flaxmodels 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 267 --> 269
     line [268, 268]
 ```
 
-2026-11-30 268 → 2026-12-29 268（+0）
+2026-12-01 268 → 2026-12-31 268（+0）
 
 
 ---

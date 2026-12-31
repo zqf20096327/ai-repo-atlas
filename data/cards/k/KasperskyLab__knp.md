@@ -1,6 +1,6 @@
 # KasperskyLab/knp
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 61 · C++ · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/KasperskyLab/knp) · 组织维护
 
 **给开发者在多种硬件上构建、训练和执行脉冲神经网络**
 
@@ -11,7 +11,7 @@ Kaspersky Neuromorphic Platform 是一个用于开发、训练和执行脉冲神
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Kaspersky Neuromorphic Platform 是一个用于开发、训练和执行脉冲神
 ```mermaid
 xychart-beta
     title "KasperskyLab/knp 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-15", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 56 --> 61
-    line [57, 58, 59, 60, 60]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-15", "2026-12-17", "2026-12-31"]
+    y-axis "stars" 56 --> 62
+    line [57, 58, 59, 60, 61]
 ```
 
-2026-11-30 57 → 2026-12-29 60（+3）
+2026-12-01 57 → 2026-12-31 61（+4）
 
 
 ---

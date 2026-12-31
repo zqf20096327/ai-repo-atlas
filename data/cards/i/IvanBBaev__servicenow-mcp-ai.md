@@ -1,6 +1,6 @@
 # IvanBBaev/servicenow-mcp-ai
 
-⭐ 14 · JavaScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/IvanBBaev/servicenow-mcp-ai) · [官网](https://ivanbbaev.github.io/servicenow-mcp-ai/) · 个人维护
+⭐ 14 · JavaScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/IvanBBaev/servicenow-mcp-ai) · [官网](https://ivanbbaev.github.io/servicenow-mcp-ai/) · 个人维护
 
 **面向 MCP 客户端的 ServiceNow 服务器：安全写入、溯源与漂移检查**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "IvanBBaev/servicenow-mcp-ai 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-31"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-01 13 → 2026-12-30 14（+1）
+2026-12-02 13 → 2026-12-31 14（+1）
 
 
 ---

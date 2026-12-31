@@ -1,6 +1,6 @@
 # google-deepmind/dm_env
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 414 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/google-deepmind/dm_env) · 组织维护
 
 **给 RL 环境实现者的 Python 环境接口规范**
 
@@ -11,7 +11,7 @@ DeepMind 发布的 Python 强化学习环境接口包：定义 Environment 抽�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ DeepMind 发布的 Python 强化学习环境接口包：定义 Environment 抽�
 ```mermaid
 xychart-beta
     title "google-deepmind/dm_env 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-17", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-17", "2026-12-22", "2026-12-31"]
     y-axis "stars" 410 --> 415
     line [411, 412, 413, 414, 414]
 ```
 
-2026-11-30 411 → 2026-12-29 414（+3）
+2026-12-01 411 → 2026-12-31 414（+3）
 
 
 ---

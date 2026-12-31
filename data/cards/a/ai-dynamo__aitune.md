@@ -1,6 +1,6 @@
 # ai-dynamo/aitune
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 295 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ai-dynamo/aitune) · [官网](https://docs.nvidia.com/aitune) · 组织维护
 
 **NVIDIA 出品的 PyTorch 推理调优工具包，面向 NVIDIA GPU 自动选后端**
 
@@ -11,7 +11,7 @@ NVIDIA AITune 面向 NVIDIA GPU 上的 PyTorch 模型与流水线做推理调优
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NVIDIA AITune 面向 NVIDIA GPU 上的 PyTorch 模型与流水线做推理调优
 ```mermaid
 xychart-beta
     title "ai-dynamo/aitune 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 289 --> 295
-    line [290, 291, 292, 293, 292, 294, 294]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 289 --> 296
+    line [290, 291, 292, 293, 292, 294, 295]
 ```
 
-2026-11-30 290 → 2026-12-29 294（+4）
+2026-12-01 290 → 2026-12-31 295（+5）
 
 
 ---

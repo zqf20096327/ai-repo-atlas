@@ -1,6 +1,6 @@
 # jespb/Python-M3GP
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · 推送 2026-06-02 · [GitHub](https://github.com/jespb/Python-M3GP) · 个人维护
 
 **M3GP 遗传规划多分类算法的 scikit-learn 风格 Python 实现**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jespb/Python-M3GP 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

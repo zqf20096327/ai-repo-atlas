@@ -1,6 +1,6 @@
 # anthropics/terraform-provider-anthropic
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 84 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/terraform-provider-anthropic) · 组织维护
 
 **以代码方式管理 Anthropic 组织与 Claude 托管 Agent 的 Terraform 提供者**
 
@@ -11,7 +11,7 @@ Anthropic 官方 Terraform 提供者，将 Anthropic 组织与 Claude Managed Ag
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Anthropic 官方 Terraform 提供者，将 Anthropic 组织与 Claude Managed Ag
 ```mermaid
 xychart-beta
     title "anthropics/terraform-provider-anthropic 星数(近 16 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 29 --> 86
-    line [33, 52, 57, 60, 66, 68, 69, 71, 72, 74, 76, 77, 79, 80, 82, 82]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 28 --> 89
+    line [33, 52, 57, 60, 66, 68, 69, 71, 72, 74, 76, 77, 79, 80, 82, 84]
 ```
 
-2026-12-05 33 → 2026-12-29 82（+49）
+2026-12-05 33 → 2026-12-31 84（+51）
 
 
 ---

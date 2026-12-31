@@ -1,6 +1,6 @@
 # NeuroDMRI/DDSurfer
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/NeuroDMRI/DDSurfer) · 组织维护 · 中文 README
 
 **从扩散 MRI 重建皮层表面的弱监督深度学习管线**
 
@@ -11,7 +11,7 @@ DDSurfer 提供从扩散 MRI 重建白质与软膜皮层表面的完整工作流
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DDSurfer 提供从扩散 MRI 重建白质与软膜皮层表面的完整工作流
 ```mermaid
 xychart-beta
     title "NeuroDMRI/DDSurfer 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-31 11（+1）
 
 
 ---

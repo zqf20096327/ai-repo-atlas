@@ -1,6 +1,6 @@
 # Kapilesh-T/jax-model-inference-benchmark
 
-⭐ 3 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Kapilesh-T/jax-model-inference-benchmark) · [官网](https://kapilesh-t.github.io/jax-model-inference-benchmark/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Kapilesh-T/jax-model-inference-benchmark) · [官网](https://kapilesh-t.github.io/jax-model-inference-benchmark/) · 个人维护
 
 **CPU 推理基准测试库，附教学性对抗鲁棒性实验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kapilesh-T/jax-model-inference-benchmark 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-27", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-30 3（+0）
+2026-12-27 3 → 2026-12-31 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # heizaheiza/Charles-mcp
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 338 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/heizaheiza/Charles-mcp) · [官网](https://pypi.org/project/charles-mcp/) · 个人维护 · 中文 README
 
 **把 Charles Proxy 抓包接入 MCP 客户端的流量分析服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "heizaheiza/Charles-mcp 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-23", "2026-12-31"]
     y-axis "stars" 333 --> 339
     line [335, 336, 334, 335, 336, 337, 338, 338]
 ```
 
-2026-11-30 335 → 2026-12-29 338（+3）
+2026-12-01 335 → 2026-12-31 338（+3）
 
 
 ---

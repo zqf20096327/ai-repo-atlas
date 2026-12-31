@@ -1,6 +1,6 @@
 # freema/codeforge
 
-⭐ 15 · Go · MIT · 推送 2026-12-28 · [GitHub](https://github.com/freema/codeforge) · [官网](https://codeforge.tomasgrasl.cz) · 个人维护
+⭐ 15 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/freema/codeforge) · [官网](https://codeforge.tomasgrasl.cz) · 个人维护
 
 **自托管编排后端：在 git 仓库上远程运行 AI CLI 会话并开 PR**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "freema/codeforge 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-01 15 → 2026-12-30 15（+0）
+2026-12-02 15 → 2026-12-31 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ReactiveBayes/RxInfer.jl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 430 · Jupyter Notebook · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ReactiveBayes/RxInfer.jl) · [官网](https://rxinfer.com/) · 组织维护
 
 **科研用 Julia 贝叶斯推断库：因子图上自动消息传递**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ReactiveBayes/RxInfer.jl 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 425 --> 430
-    line [426, 428, 429, 429]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 425 --> 431
+    line [426, 428, 429, 430]
 ```
 
-2026-11-30 426 → 2026-12-29 429（+3）
+2026-12-01 426 → 2026-12-31 430（+4）
 
 
 ---

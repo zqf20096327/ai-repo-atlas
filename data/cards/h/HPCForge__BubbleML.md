@@ -1,6 +1,6 @@
 # HPCForge/BubbleML
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 57 · Python · 推送 2026-02-02 · [GitHub](https://github.com/HPCForge/BubbleML) · [官网](https://openreview.net/forum?id=0Wmglu8zak) · 组织维护
 
 **沸腾多相多物理场仿真数据集与科学机器学习基准（NeurIPS 2023）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HPCForge/BubbleML 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-30 57 → 2026-12-29 57（+0）
+2026-12-01 57 → 2026-12-31 57（+0）
 
 
 ---

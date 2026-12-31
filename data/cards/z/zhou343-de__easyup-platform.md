@@ -1,6 +1,6 @@
 # zhou343-de/easyup-platform
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 57 · Python · 推送 2026-05-08 · [GitHub](https://github.com/zhou343-de/easyup-platform) · 个人维护 · 中文 README
 
 **A 股 AI 模拟量化交易系统：Agent 选股·风控·盯盘·数据大屏**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zhou343-de/easyup-platform 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-30 57 → 2026-12-29 57（+0）
+2026-12-01 57 → 2026-12-31 57（+0）
 
 
 ---

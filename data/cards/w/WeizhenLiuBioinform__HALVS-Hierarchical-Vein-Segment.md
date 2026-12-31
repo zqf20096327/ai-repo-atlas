@@ -1,6 +1,6 @@
 # WeizhenLiuBioinform/HALVS-Hierarchical-Vein-Segment
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 18 · Python · 推送 2026-01-29 · [GitHub](https://github.com/WeizhenLiuBioinform/HALVS-Hierarchical-Vein-Segment) · 组织维护 · 中文 README
 
 **叶脉层级分割数据集与半监督分割方法（IJCAI2024 论文）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "WeizhenLiuBioinform/HALVS-Hierarchical-Vein-Segment 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

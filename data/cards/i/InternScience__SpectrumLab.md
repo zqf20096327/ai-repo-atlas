@@ -1,6 +1,6 @@
 # InternScience/SpectrumLab
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 39 · Python · 推送 2026-08-08 · [GitHub](https://github.com/InternScience/SpectrumLab) · [官网](https://migo-chem.intern-ai.org.cn/spectrumlab/) · 组织维护
 
 **光谱学深度学习研究的统一评测平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "InternScience/SpectrumLab 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 39（+0）
 
 
 ---

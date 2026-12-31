@@ -1,6 +1,6 @@
 # AnubhavChaturvedi-GitHub/PC-Automation
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 41 · Python · 推送 2026-12-25 · [GitHub](https://github.com/AnubhavChaturvedi-GitHub/PC-Automation) · [官网](https://www.youtube.com/@NetHyTech) · 个人维护
 
 **让 AI agent 控制 macOS 的单文件 Python 自动化 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AnubhavChaturvedi-GitHub/PC-Automation 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

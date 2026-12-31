@@ -1,6 +1,6 @@
 # ioi-studio/IOI-LottoLab
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-07-19 · [GitHub](https://github.com/ioi-studio/IOI-LottoLab) · 组织维护 · 中文 README
 
 **双色球/大乐透量化研究与回测审计平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ioi-studio/IOI-LottoLab 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-09", "2026-12-12", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-09 10 → 2026-12-29 11（+1）
+2026-12-09 10 → 2026-12-31 11（+1）
 
 
 ---

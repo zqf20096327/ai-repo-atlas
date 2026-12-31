@@ -1,6 +1,6 @@
 # hancao97/hanai-investment-dsh
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 132 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hancao97/hanai-investment-dsh) · 个人维护 · 中文 README
 
 **本地优先的 A 股研究工作台：从行情到大师研判的完整链路**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hancao97/hanai-investment-dsh 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-09", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 127 --> 132
-    line [128, 129, 130, 131, 131]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 127 --> 133
+    line [128, 129, 130, 131, 132]
 ```
 
-2026-11-30 128 → 2026-12-29 131（+3）
+2026-12-01 128 → 2026-12-31 132（+4）
 
 
 ---

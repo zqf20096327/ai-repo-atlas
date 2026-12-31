@@ -1,6 +1,6 @@
 # AgaMiko/data-augmentation-review
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 1,635 · 推送 2026-11-03 · [GitHub](https://github.com/AgaMiko/data-augmentation-review) · 个人维护
 
 **数据增强方法与资源策展清单：覆盖图像/音频/NLP/时序等**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AgaMiko/data-augmentation-review 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 1633 --> 1636
     line [1635, 1634, 1635, 1635]
 ```
 
-2026-11-30 1,635 → 2026-12-29 1,635（+0）
+2026-12-01 1,635 → 2026-12-31 1,635（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # x64vbhv/stormbreaker
 
-⭐ 6 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/x64vbhv/stormbreaker) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/x64vbhv/stormbreaker) · 个人维护
 
 **给代码分析 agent 用的反混淆技能包：执行取证恢复受保护代码逻辑**
 
@@ -40,6 +40,18 @@
 > L7: Stormbreaker is an agent skill for recovering logic from protected code
 > L107: It works with agents that read the `SKILL.md` format, including Muse,
 > L109: has no runtime dependency, but analyzing an artifact may need local tools
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "x64vbhv/stormbreaker 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-30 6 → 2026-12-31 7（+1）
 
 
 ---

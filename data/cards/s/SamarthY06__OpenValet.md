@@ -1,6 +1,6 @@
 # SamarthY06/OpenValet
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/SamarthY06/OpenValet) · 个人维护
 
 **用自己的 Claude 登录在 Mac 上运行的语音/WhatsApp 智能助手**
 
@@ -11,7 +11,7 @@ OpenValet 是一个开源的 macOS 语音助手：唤醒词、语音识别、结
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ OpenValet 是一个开源的 macOS 语音助手：唤醒词、语音识别、结
 ```mermaid
 xychart-beta
     title "SamarthY06/OpenValet 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-28", "2026-12-31"]
     y-axis "stars" 9 --> 18
     line [10, 16, 17, 17]
 ```
 
-2026-11-30 10 → 2026-12-29 17（+7）
+2026-12-01 10 → 2026-12-31 17（+7）
 
 
 ---

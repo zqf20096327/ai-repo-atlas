@@ -41,6 +41,18 @@ guessproof 提供 6 个 SKILL.md 格式的 agent 技能：wellasked 将粗略需
 > L24: Plain SKILL.md files. They work in Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI and 70+ other agents thro
 > L83: |wellasked|Turns a rough request into a ready-to-run prompt, build spec or system prompt for any model. Asks at mos
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shashikantdev3/guessproof 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d2f1102df49a` · [字段定义](../../DATASET.md)*

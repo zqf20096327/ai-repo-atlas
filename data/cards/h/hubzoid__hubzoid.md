@@ -1,6 +1,6 @@
 # hubzoid/hubzoid
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/hubzoid/hubzoid) · [官网](https://hubzoid.com) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/hubzoid/hubzoid) · [官网](https://hubzoid.com) · 组织维护
 
 **团队内部 AI agent 平台：知识规则文件化，一次定义多端复用**
 
@@ -47,12 +47,12 @@ Hubzoid 把一个文件夹中的知识、规则与工具（Markdown 文件）构
 ```mermaid
 xychart-beta
     title "hubzoid/hubzoid 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
     y-axis "stars" 19 --> 23
     line [20, 22, 22]
 ```
 
-2026-12-01 20 → 2026-12-30 22（+2）
+2026-12-02 20 → 2026-12-31 22（+2）
 
 
 ---

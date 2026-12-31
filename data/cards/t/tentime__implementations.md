@@ -1,6 +1,6 @@
 # tentime/implementations
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · Python · 推送 2026-04-09 · [GitHub](https://github.com/tentime/implementations) · 个人维护
 
 **机器学习里程碑的从零实现合集：12 个独立教学实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tentime/implementations 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

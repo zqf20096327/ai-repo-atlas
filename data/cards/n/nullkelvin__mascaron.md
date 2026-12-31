@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nullkelvin/mascaron 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    title "nullkelvin/mascaron 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 7 --> 18
-    line [8, 17]
+    line [8, 17, 17]
 ```
 
-2026-12-28 8 → 2026-12-30 17（+9）
+2026-12-28 8 → 2026-12-31 17（+9）
 
 
 ---

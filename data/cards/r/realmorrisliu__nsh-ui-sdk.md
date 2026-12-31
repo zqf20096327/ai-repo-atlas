@@ -1,6 +1,6 @@
 # realmorrisliu/nsh-ui-sdk
 
-⭐ 31 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/realmorrisliu/nsh-ui-sdk) · [官网](https://realmorrisliu.github.io/nsh-ui-sdk/) · 个人维护
+⭐ 31 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/realmorrisliu/nsh-ui-sdk) · [官网](https://realmorrisliu.github.io/nsh-ui-sdk/) · 个人维护
 
 **为 Native Shell 应用提供的 Headless UI 组件库与语义 Agent 桥接**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "realmorrisliu/nsh-ui-sdk 星数(近 10 点)"
-    x-axis ["2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-30"]
+    title "realmorrisliu/nsh-ui-sdk 星数(近 11 点)"
+    x-axis ["2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-30", "2026-12-31"]
     y-axis "stars" 6 --> 33
-    line [8, 21, 23, 27, 26, 27, 28, 29, 30, 31]
+    line [8, 21, 23, 27, 26, 27, 28, 29, 30, 31, 31]
 ```
 
-2026-12-10 8 → 2026-12-30 31（+23）
+2026-12-10 8 → 2026-12-31 31（+23）
 
 
 ---

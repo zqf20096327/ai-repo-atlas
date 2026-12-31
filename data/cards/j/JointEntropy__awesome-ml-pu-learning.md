@@ -1,6 +1,6 @@
 # JointEntropy/awesome-ml-pu-learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 39 · 推送 2026-01-27 · [GitHub](https://github.com/JointEntropy/awesome-ml-pu-learning) · 个人维护
 
 **正例-未标注（PU）学习方法的论文与实现策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JointEntropy/awesome-ml-pu-learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 39（+0）
 
 
 ---

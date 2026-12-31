@@ -1,6 +1,6 @@
 # Sector-F-Labs/reservoir
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Rust · BSD-3-Clause · 推送 2026-10-29 · [GitHub](https://github.com/Sector-F-Labs/reservoir) · [官网](http://sectorflabs.com/reservoir/) · 组织维护
 
 **面向 LLM 对话的 CLI 记忆存储：Neo4j 图库与语义检索**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sector-F-Labs/reservoir 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

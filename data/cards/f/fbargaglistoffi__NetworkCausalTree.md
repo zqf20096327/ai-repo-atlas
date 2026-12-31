@@ -1,6 +1,6 @@
 # fbargaglistoffi/NetworkCausalTree
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · R · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/fbargaglistoffi/NetworkCausalTree) · 组织维护
 
 **面向科研人员的网络干扰下异质处理效应 R 分析包**
 
@@ -11,7 +11,7 @@ R 语言包，用树算法结合 Horvitz-Thompson 估计量，在聚类网络干
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ R 语言包，用树算法结合 Horvitz-Thompson 估计量，在聚类网络干
 ```mermaid
 xychart-beta
     title "fbargaglistoffi/NetworkCausalTree 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

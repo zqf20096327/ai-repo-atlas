@@ -1,6 +1,6 @@
 # bytedance/OpsHarness
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/bytedance/OpsHarness) · [官网](https://opsharness.org/) · 组织维护
 
 **给编码 agent 做微服务故障根因分析的自进化插件**
 
@@ -11,7 +11,7 @@ OpsHarness 为通用编码 agent（Codex、Claude Code）提供 SRE 排查微服
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ OpsHarness 为通用编码 agent（Codex、Claude Code）提供 SRE 排查微服
 ```mermaid
 xychart-beta
     title "bytedance/OpsHarness 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-23", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16, 16]
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-23", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 12 --> 23
+    line [13, 14, 15, 16, 22]
 ```
 
-2026-12-18 13 → 2026-12-29 16（+3）
+2026-12-18 13 → 2026-12-31 22（+9）
 
 
 ---

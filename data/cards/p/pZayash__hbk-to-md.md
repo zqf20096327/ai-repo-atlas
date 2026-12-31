@@ -1,6 +1,6 @@
 # pZayash/hbk-to-md
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-06-19 · [GitHub](https://github.com/pZayash/hbk-to-md) · 个人维护
 
 **1C .hbk 帮助档案转 Markdown vault 的 CLI 转换器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pZayash/hbk-to-md 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

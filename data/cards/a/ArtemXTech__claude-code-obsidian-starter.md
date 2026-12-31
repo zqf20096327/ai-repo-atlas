@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ArtemXTech/claude-code-obsidian-starter 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-21", "2026-12-30"]
+    title "ArtemXTech/claude-code-obsidian-starter 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-21", "2026-12-31"]
     y-axis "stars" 230 --> 233
-    line [232, 231, 232, 232]
+    line [231, 232, 232]
 ```
 
-2026-12-01 232 → 2026-12-30 232（+0）
+2026-12-02 231 → 2026-12-31 232（+1）
 
 
 ---

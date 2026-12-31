@@ -1,6 +1,6 @@
 # jarvist0254/herizon-linux
 
-⭐ 7 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jarvist0254/herizon-linux) · [官网](https://jehorizon.com/herizon-linux/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地离线私有 AI 助手的 Debian 发行版**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

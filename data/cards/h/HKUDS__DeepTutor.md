@@ -1,18 +1,18 @@
 # HKUDS/DeepTutor
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 70,037 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/HKUDS/DeepTutor) · [官网](http://arxiv.org/abs/2604.26962) · 组织维护 · 中文 README
 
-**开源个性化 AI 辅导系统：文档、RAG 与多智能体驱动的终身学习**
+**面向学习者的终身个性化 AI 辅导工作区**
 
-由港大数据智能实验室（HKUDS）维护的开源个性化辅导应用，围绕知识库（RAG 检索、GraphRAG/LightRAG/PageIndex 引擎）、Guided Learning 掌握度路径、Books/阅读/视频课、练习题库与 Anki/日历导出组织学习流程，支持 My Agents 接入 Claude Code/Codex 等编码 CLI 与自定义 Partner 智能体，提供桌面安装包、Docker 部署、CLI 与 20+ 语言界面，并有 deeptutor skill install 社区技能安装机制。
+DeepTutor 定位为 agent 原生的学习工作区，将辅导、研究与练习置于同一上下文中，知识库、记忆与个人 Partners 在用户侧持续保留。桌面端提供 macOS/Windows/Linux 安装包，支持 Docker 与源码部署；检索侧集成 GraphRAG、LightRAG、PageIndex 等引擎与 FAISS 向量后端，支持 MCP、Zotero、Obsidian、GitHub 仓库等知识源；可连接 Claude Code/Codex 等本地编码代理作为 My Agents 成员，提供图书生成、题库练习、视频课程、Anki/日历导出等功能，界面支持十余种语言。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 许可风险 | `permissive` | Apache-2.0 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -27,39 +27,39 @@
 
 ## 能力要点
 
-- 知识中心支持 GraphRAG / LightRAG / PageIndex / Obsidian 等检索引擎
-- Guided Learning 带按类型掌握度门控的 /learning 仪表盘
-- My Agents 可接入本地 Claude Code / Codex 等编码 CLI 实时问询
-- 桌面安装包覆盖 macOS（双架构）/ Windows / Linux x64，另有 Docker 与 CLI
+- 辅导/研究/练习共享上下文的 agent 原生学习工作区
+- 多 RAG 引擎（GraphRAG/LightRAG/PageIndex）与 FAISS 向量后端
+- 可连接本地 Claude Code / Codex 作为 My Agents 的 Partners
+- 桌面安装包覆盖 macOS/Windows/Linux，另有 Docker 与源码部署
 
 ## 适用场景
 
-- 把自己的文档/PDF/EPUB 导入知识库，边读边向 AI 提问
-- 用掌握度门控的引导学习路径做题并追踪进度
-- 接入自有编码 CLI 或自定义 Partner 智能体辅助学习
+- 为学生提供跨学科的个性化辅导与题库练习
+- 把论文、教材、GitHub 仓库导入知识库后进行带引用的问答
+- 通过个人 Partners 保持长期记忆的持续学习
 
 ## 场景标签
 
-`多智能体` `RAG` `文档问答` · 领域:Agent 开发
+`文档问答` `多智能体` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L2:  DeepTutor: Lifelong Personalized Tutoring
-> L158: > **[2026.6.17]** v1.4.6 — Four-surface consolidation: a Space learning dashboard with importable **My Agents** an
-> L160: > **[2026.6.14]** v1.4.5 — Guided Learning rebuilt on the chat agent loop with a hard per-type mastery gate and a 
+> L35: DeepTutor is an **agent-native learning workspace** where tutoring, research, and practice share one context. Your 
+> L104: - **2026-06-18** v1.4.8 — Connect your own **Partners** under **My Agents** and consult them live in chat — answer
+> L106: - **2026-06-17** v1.4.6 — Four-surface consolidation: a Space learning dashboard with importable **My Agents** and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "HKUDS/DeepTutor 星数(近 27 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 63744 --> 69988
-    line [64264, 64612, 65055, 65381, 65596, 65766, 65946, 66266, 66662, 66850, 66981, 67101, 67285, 67569, 67730, 68028, 68150, 68260, 68406, 68595, 68766, 68912, 69066, 69208, 69318, 69468, 69468]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 63687 --> 70614
+    line [64264, 64612, 65055, 65381, 65596, 65766, 65946, 66266, 66662, 66850, 66981, 67101, 67285, 67569, 67730, 68028, 68150, 68260, 68406, 68595, 68766, 68912, 69066, 69208, 69318, 69468, 70037]
 ```
 
-2026-11-30 64,264 → 2026-12-29 69,468（+5,204）
+2026-12-01 64,264 → 2026-12-31 70,037（+5,773）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `d2a7f16704c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e4da24b00eed` · [字段定义](../../DATASET.md)*

@@ -43,13 +43,13 @@ OpenRouter 将内部基准评测工具外部化发布的 TypeScript harness，�
 
 ```mermaid
 xychart-beta
-    title "OpenRouterTeam/benchmark-harness 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-28", "2026-12-30"]
+    title "OpenRouterTeam/benchmark-harness 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 27 --> 33
-    line [28, 29, 30, 32]
+    line [28, 29, 30, 32, 32]
 ```
 
-2026-12-01 28 → 2026-12-30 32（+4）
+2026-12-02 28 → 2026-12-31 32（+4）
 
 
 ---

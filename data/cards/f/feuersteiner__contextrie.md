@@ -1,6 +1,6 @@
 # feuersteiner/contextrie
 
-⭐ 63 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/feuersteiner/contextrie) · [官网](https://discord.gg/2xS7TEzGvc) · 个人维护
+⭐ 62 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/feuersteiner/contextrie) · [官网](https://discord.gg/2xS7TEzGvc) · 个人维护
 
 **给长跑 Agent 开发者的上下文筛选与编排工具包**
 
@@ -46,12 +46,12 @@ Contextrie 是面向长期运行 agent 工作流的上下文工程工具包：�
 ```mermaid
 xychart-beta
     title "feuersteiner/contextrie 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-25", "2026-12-31"]
     y-axis "stars" 61 --> 64
-    line [62, 63, 63]
+    line [62, 63, 62]
 ```
 
-2026-12-01 62 → 2026-12-30 63（+1）
+2026-12-02 62 → 2026-12-31 62（+0）
 
 
 ---

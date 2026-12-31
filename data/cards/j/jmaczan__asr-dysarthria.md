@@ -1,6 +1,6 @@
 # jmaczan/asr-dysarthria
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Jupyter Notebook · 推送 2026-11-15 · [GitHub](https://github.com/jmaczan/asr-dysarthria) · [官网](https://huggingface.co/jmaczan/wav2vec2-large-xls-r-300m-dysarthria) · 个人维护
 
 **针对构音障碍语音的 wav2vec2 语音识别研究与训练代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jmaczan/asr-dysarthria 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

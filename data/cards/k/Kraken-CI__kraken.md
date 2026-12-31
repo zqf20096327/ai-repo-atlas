@@ -1,6 +1,6 @@
 # Kraken-CI/kraken
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 159 · Python · Apache-2.0 · 推送 2026-01-15 · [GitHub](https://github.com/Kraken-CI/kraken) · [官网](https://kraken.ci/) · 组织维护
 
 **开源、可本地部署、面向测试的 CI/CD 持续集成系统**
 
@@ -11,7 +11,7 @@ Kraken CI 是一个开源自托管的 CI/CD 系统，定位为高可扩展并聚
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -42,12 +42,12 @@ Kraken CI 是一个开源自托管的 CI/CD 系统，定位为高可扩展并聚
 ```mermaid
 xychart-beta
     title "Kraken-CI/kraken 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 158 --> 160
     line [159, 159]
 ```
 
-2026-11-30 159 → 2026-12-29 159（+0）
+2026-12-01 159 → 2026-12-31 159（+0）
 
 
 ---

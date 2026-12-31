@@ -1,6 +1,6 @@
 # MushroomFleet/djz-Aesthetic-Embeddings
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/djz-Aesthetic-Embeddings) · 个人维护
 
 **Stable Diffusion 美学梯度嵌入合集，供 A1111 WebUI 使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MushroomFleet/djz-Aesthetic-Embeddings 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-31 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # RimantasZ/contextspy
 
-⭐ 104 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/RimantasZ/contextspy) · 个人维护
+⭐ 104 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/RimantasZ/contextspy) · 个人维护
 
 **为 LLM 与 AI 编码代理做上下文剖析、降低 token 成本的工具**
 
@@ -45,13 +45,13 @@ ContextSpy 是一个上下文窗口剖析器：通过 HTTPS 正向代理（云 A
 
 ```mermaid
 xychart-beta
-    title "RimantasZ/contextspy 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 92 --> 105
-    line [93, 95, 101, 102, 103, 104, 104]
+    title "RimantasZ/contextspy 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 94 --> 105
+    line [95, 101, 102, 103, 104, 104]
 ```
 
-2026-12-01 93 → 2026-12-30 104（+11）
+2026-12-02 95 → 2026-12-31 104（+9）
 
 
 ---

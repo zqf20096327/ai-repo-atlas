@@ -1,6 +1,6 @@
 # Ajay150313/agentsre-langchain
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 103 · Python · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/Ajay150313/agentsre-langchain) · 个人维护
 
 **LangChain agent 的语义 SLI 监控库：量化决策质量与工具效率**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ajay150313/agentsre-langchain 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 102 --> 104
     line [103, 103]
 ```
 
-2026-11-30 103 → 2026-12-29 103（+0）
+2026-12-01 103 → 2026-12-31 103（+0）
 
 
 ---

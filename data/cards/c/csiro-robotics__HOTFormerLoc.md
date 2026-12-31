@@ -1,6 +1,6 @@
 # csiro-robotics/HOTFormerLoc
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 32 · Python · NOASSERTION · 推送 2026-08-11 · [GitHub](https://github.com/csiro-robotics/HOTFormerLoc) · [官网](https://openaccess.thecvf.com/content/CVPR2025/papers/Griffiths_HOTFormerLoc_Hierarchical_Octree_Transformer_for_Versatile_Lidar_Place_Recognition_Across_CVPR_2025_paper.pdf) · 组织维护
 
 **CVPR 2025 论文官方代码：激光雷达位置识别的八叉树 Transformer 网络**
 
@@ -11,7 +11,7 @@ CVPR 2025 论文 HOTFormerLoc 的官方 PyTorch 实现：基于层次八叉树�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ CVPR 2025 论文 HOTFormerLoc 的官方 PyTorch 实现：基于层次八叉树�
 ```mermaid
 xychart-beta
     title "csiro-robotics/HOTFormerLoc 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-30 32 → 2026-12-29 32（+0）
+2026-12-01 32 → 2026-12-31 32（+0）
 
 
 ---

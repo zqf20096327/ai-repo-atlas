@@ -1,6 +1,6 @@
 # gosomea/dsh-bigfish
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 35 · TypeScript · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/gosomea/dsh-bigfish) · [官网](https://www.npmjs.com/package/dsh-bigfish) · 个人维护 · 中文 README
 
 **DeepSeek Harness Web 的桌面宠物插件：陪伴等待中的用户**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gosomea/dsh-bigfish 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-16", "2026-12-24", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 30 --> 35
-    line [31, 32, 33, 32, 33, 34, 34]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-16", "2026-12-24", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 30 --> 36
+    line [31, 32, 33, 32, 33, 34, 35]
 ```
 
-2026-11-30 31 → 2026-12-29 34（+3）
+2026-12-01 31 → 2026-12-31 35（+4）
 
 
 ---

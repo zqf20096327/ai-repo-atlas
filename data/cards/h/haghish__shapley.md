@@ -1,6 +1,6 @@
 # haghish/shapley
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · R · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/haghish/shapley) · 个人维护
 
 **R 包：为多模型与集成学习计算加权 SHAP 特征重要性**
 
@@ -11,7 +11,7 @@ shapley 是一个 R 包，计算 WMSHAP（加权平均 SHAP 值）及其 95% 置
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ shapley 是一个 R 包，计算 WMSHAP（加权平均 SHAP 值）及其 95% 置
 ```mermaid
 xychart-beta
     title "haghish/shapley 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

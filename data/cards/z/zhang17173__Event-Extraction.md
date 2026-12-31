@@ -1,6 +1,6 @@
 # zhang17173/Event-Extraction
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 609 · Python · 推送 2026-03-07 · [GitHub](https://github.com/zhang17173/Event-Extraction) · 个人维护 · 中文 README
 
 **交通肇事裁判文书的事件要素抽取与判决结果预测项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zhang17173/Event-Extraction 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 608 --> 610
     line [609, 609]
 ```
 
-2026-11-30 609 → 2026-12-29 609（+0）
+2026-12-01 609 → 2026-12-31 609（+0）
 
 
 ---

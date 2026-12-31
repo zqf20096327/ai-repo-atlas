@@ -1,6 +1,6 @@
 # nahid-sparktales/locus
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · Swift · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/nahid-sparktales/locus) · [官网](https://locushost.co) · 组织维护
 
 **macOS 原生 AI 工作区：本地/托管模型、代理、浏览器与终端合一**
 
@@ -11,7 +11,7 @@ SwiftUI 编写的 macOS 桌面应用，把对话、项目文件、终端、浏�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ SwiftUI 编写的 macOS 桌面应用，把对话、项目文件、终端、浏�
 ```mermaid
 xychart-beta
     title "nahid-sparktales/locus 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 21 --> 24
     line [23, 22, 22]
 ```
 
-2026-11-30 23 → 2026-12-29 22（-1）
+2026-12-01 23 → 2026-12-31 22（-1）
 
 
 ---

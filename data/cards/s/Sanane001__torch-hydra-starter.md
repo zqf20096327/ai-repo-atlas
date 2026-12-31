@@ -1,6 +1,6 @@
 # Sanane001/torch-hydra-starter
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 55 · HTML · 推送 2026-12-29 · [GitHub](https://github.com/Sanane001/torch-hydra-starter) · 个人维护 · 中文 README
 
 **面向研究者的 PyTorch+Hydra 深度学习实验模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sanane001/torch-hydra-starter 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-30 55 → 2026-12-29 55（+0）
+2026-12-01 55 → 2026-12-31 55（+0）
 
 
 ---

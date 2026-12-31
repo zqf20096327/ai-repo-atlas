@@ -44,12 +44,12 @@ JigsawStack 官方 Python SDK，封装翻译、摘要、情感分析、AI 网页
 ```mermaid
 xychart-beta
     title "InterfazeAI/jigsawstack-python 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-01 20 → 2026-12-30 20（+0）
+2026-12-02 20 → 2026-12-31 20（+0）
 
 
 ---

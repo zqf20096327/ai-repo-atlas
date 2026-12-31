@@ -1,6 +1,6 @@
 # Dereje1/Pinboard
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 92 · TypeScript · MIT · 推送 2026-07-22 · [GitHub](https://github.com/Dereje1/Pinboard) · [官网](https://pclone.derejegetahun.com/) · 个人维护
 
 **教学用途的 Pinterest 风格全栈图片收藏与分享应用（MERN）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Dereje1/Pinboard 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-30 92 → 2026-12-29 92（+0）
+2026-12-01 92 → 2026-12-31 92（+0）
 
 
 ---

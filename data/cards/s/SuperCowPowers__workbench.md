@@ -1,6 +1,6 @@
 # SuperCowPowers/workbench
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 56 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SuperCowPowers/workbench) · [官网](https://www.supercowpowers.com) · 组织维护
 
 **面向 AWS SageMaker 的 Python ML 流水线 API 与部署框架**
 
@@ -11,7 +11,7 @@ SuperCowPowers 团队维护的 Python 框架，在 AWS Glue、Athena、Feature S
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ SuperCowPowers 团队维护的 Python 框架，在 AWS Glue、Athena、Feature S
 ```mermaid
 xychart-beta
     title "SuperCowPowers/workbench 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-24", "2026-12-31"]
     y-axis "stars" 54 --> 58
     line [57, 55, 56, 56]
 ```
 
-2026-11-30 57 → 2026-12-29 56（-1）
+2026-12-01 57 → 2026-12-31 56（-1）
 
 
 ---

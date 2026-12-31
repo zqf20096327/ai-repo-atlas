@@ -1,6 +1,6 @@
 # HelioML/HelioML
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 81 · Jupyter Notebook · BSD-3-Clause · 推送 2026-03-26 · [GitHub](https://github.com/HelioML/HelioML) · [官网](http://helioml.org) · 个人维护
 
 **日球物理领域的机器学习与数据挖掘教程书（Jupyter 笔记本）**
 
@@ -11,7 +11,7 @@ HelioML 是一本关于机器学习、统计学与数据挖掘在日球物理学
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ HelioML 是一本关于机器学习、统计学与数据挖掘在日球物理学
 ```mermaid
 xychart-beta
     title "HelioML/HelioML 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-11-30 81 → 2026-12-29 81（+0）
+2026-12-01 81 → 2026-12-31 81（+0）
 
 
 ---

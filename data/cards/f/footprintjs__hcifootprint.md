@@ -1,6 +1,6 @@
 # footprintjs/hcifootprint
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/footprintjs/hcifootprint) · [官网](https://footprintjs.github.io/hcifootprint/) · 组织维护
 
 **为 Web 应用声明 agent 可操作的动作与旅程图谱的 TypeScript 库**
 
@@ -11,7 +11,7 @@ hcifootprint 是一个 TypeScript 库，用于声明 Web 应用的动作（actio
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ hcifootprint 是一个 TypeScript 库，用于声明 Web 应用的动作（actio
 ```mermaid
 xychart-beta
     title "footprintjs/hcifootprint 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

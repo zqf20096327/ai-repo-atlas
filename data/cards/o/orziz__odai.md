@@ -1,6 +1,6 @@
 # orziz/odai
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 131 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/orziz/odai) · 个人维护 · 中文 README
 
 **给 AI agent 提供任务治理框架：核验事实、守住授权边界到验收交付**
 
@@ -11,7 +11,7 @@ odai 以 skill 形式为 AI 助手提供共享的工作规范：用户定义目�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ odai 以 skill 形式为 AI 助手提供共享的工作规范：用户定义目�
 ```mermaid
 xychart-beta
     title "orziz/odai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 130 --> 132
     line [131, 131]
 ```
 
-2026-11-30 131 → 2026-12-29 131（+0）
+2026-12-01 131 → 2026-12-31 131（+0）
 
 
 ---

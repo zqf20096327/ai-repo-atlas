@@ -1,6 +1,6 @@
 # ali-faraz-py/SentimentSense
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · Python · 推送 2026-07-25 · [GitHub](https://github.com/ali-faraz-py/SentimentSense) · [官网](https://sentiment-sense-ai.streamlit.app/) · 个人维护
 
 **面向企业反馈的 ABSA 情感分析 Streamlit 仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ali-faraz-py/SentimentSense 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

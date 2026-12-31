@@ -1,6 +1,6 @@
 # Valentinetemi/asl-sign-detection-mediapipe-rf
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Jupyter Notebook · 推送 2026-03-27 · [GitHub](https://github.com/Valentinetemi/asl-sign-detection-mediapipe-rf) · 个人维护
 
 **面向尼日利亚聋人群体的 ASL 字母手语实时检测系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Valentinetemi/asl-sign-detection-mediapipe-rf 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

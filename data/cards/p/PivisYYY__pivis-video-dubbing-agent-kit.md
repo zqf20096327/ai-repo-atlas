@@ -1,6 +1,6 @@
 # PivisYYY/pivis-video-dubbing-agent-kit
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 101 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/PivisYYY/pivis-video-dubbing-agent-kit) · 个人维护 · 中文 README
 
 **供 Agent 操作的本地英文视频→中文译配管线（Apple Silicon）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PivisYYY/pivis-video-dubbing-agent-kit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 100 --> 102
     line [101, 101]
 ```
 
-2026-11-30 101 → 2026-12-29 101（+0）
+2026-12-01 101 → 2026-12-31 101（+0）
 
 
 ---

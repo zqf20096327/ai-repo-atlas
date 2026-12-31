@@ -1,6 +1,6 @@
 # ridelink0/ultimate-frontend-skills
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ridelink0/ultimate-frontend-skills) · 个人维护
 
 **面向 Claude Code/Codex 的电影感网页前端技能插件包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ridelink0/ultimate-frontend-skills 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-10-18", "2026-12-13", "2026-12-31"]
     y-axis "stars" 6 --> 11
     line [7, 10, 10]
 ```
 
-2026-10-18 7 → 2026-12-29 10（+3）
+2026-10-18 7 → 2026-12-31 10（+3）
 
 
 ---

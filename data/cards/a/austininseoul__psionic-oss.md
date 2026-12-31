@@ -40,6 +40,18 @@
 > L6: Psionic is a single-file SQLite WAL memory engine (**1.6 ms** local 5-lane hybrid search, **99.20%** LongMemEval-S s
 > L29: |**Psionic CLI & Self-Hosted Daemon**|`crates/psionic-cli`|Local single-file SQLite WAL CLI, 9-tool stdio MCP serve
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "austininseoul/psionic-oss 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ef56c28e8a8e` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # zhanghang1989/PyTorch-Encoding
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 2,041 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/zhanghang1989/PyTorch-Encoding) · [官网](https://hangzhang.org/PyTorch-Encoding/) · 个人维护
 
 **PyTorch 计算机视觉工具包：论文模型与同步 BatchNorm 等层**
 
@@ -11,7 +11,7 @@ Hang Zhang 维护的 PyTorch 扩展工具包，收录其系列论文的实现：
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Hang Zhang 维护的 PyTorch 扩展工具包，收录其系列论文的实现：
 ```mermaid
 xychart-beta
     title "zhanghang1989/PyTorch-Encoding 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-10", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 2041 --> 2044
-    line [2043, 2042, 2043, 2042, 2042]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-10", "2026-12-15", "2026-12-31"]
+    y-axis "stars" 2040 --> 2044
+    line [2043, 2042, 2043, 2042, 2041]
 ```
 
-2026-11-30 2,043 → 2026-12-29 2,042（-1）
+2026-12-01 2,043 → 2026-12-31 2,041（-2）
 
 
 ---

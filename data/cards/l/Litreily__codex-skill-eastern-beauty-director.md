@@ -1,6 +1,6 @@
 # Litreily/codex-skill-eastern-beauty-director
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-07-03 · [GitHub](https://github.com/Litreily/codex-skill-eastern-beauty-director) · 个人维护 · 中文 README
 
 **Codex 东方美人系列 AI 绘画提示词 Skill 包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Litreily/codex-skill-eastern-beauty-director 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-31"]
     y-axis "stars" 33 --> 37
     line [34, 35, 36, 36]
 ```
 
-2026-11-30 34 → 2026-12-29 36（+2）
+2026-12-01 34 → 2026-12-31 36（+2）
 
 
 ---

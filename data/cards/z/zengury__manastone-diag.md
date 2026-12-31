@@ -1,6 +1,6 @@
 # zengury/manastone-diag
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 25 · Python · Apache-2.0 · 推送 2026-07-03 · [GitHub](https://github.com/zengury/manastone-diag) · [官网](https://pypi.org/project/manastone-diag/) · 个人维护 · 中文 README
 
 **人形机器人离线日志故障诊断助手，LLM agent 三轮复核出报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zengury/manastone-diag 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 25（+1）
 
 
 ---

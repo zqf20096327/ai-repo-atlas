@@ -1,6 +1,6 @@
 # soyenriquerocha/claude-banana
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 123 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/soyenriquerocha/claude-banana) · [官网](https://www.tododeia.com) · 个人维护
 
 **面向图像生成者的 Claude Code agent，把粗略想法转成图像生成提示词**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "soyenriquerocha/claude-banana 星数(近 6 点)"
-    x-axis ["2026-12-12", "2026-12-14", "2026-12-17", "2026-12-22", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 116 --> 122
-    line [117, 118, 119, 120, 121, 121]
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-17", "2026-12-22", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 116 --> 124
+    line [117, 118, 119, 120, 121, 123]
 ```
 
-2026-12-12 117 → 2026-12-29 121（+4）
+2026-12-12 117 → 2026-12-31 123（+6）
 
 
 ---

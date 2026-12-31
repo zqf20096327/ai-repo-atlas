@@ -1,6 +1,6 @@
 # lucapohl-angel/ATLAS_OS
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 68 · TypeScript · MIT · 推送 2026-05-15 · [GitHub](https://github.com/lucapohl-angel/ATLAS_OS) · [官网](https://atlas-os.dev) · 个人维护
 
 **多 agent 终端工程 CLI：一个提示从需求到发布全流程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucapohl-angel/ATLAS_OS 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-31"]
     y-axis "stars" 67 --> 70
     line [69, 68, 68]
 ```
 
-2026-11-30 69 → 2026-12-29 68（-1）
+2026-12-01 69 → 2026-12-31 68（-1）
 
 
 ---

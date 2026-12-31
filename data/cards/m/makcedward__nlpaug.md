@@ -1,6 +1,6 @@
 # makcedward/nlpaug
 
-⭐ 4,664 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/makcedward/nlpaug) · [官网](https://makcedward.github.io/) · 个人维护
+⭐ 4,664 · Jupyter Notebook · MIT · 推送 2026-12-30 · [GitHub](https://github.com/makcedward/nlpaug) · [官网](https://makcedward.github.io/) · 个人维护
 
 **NLP/音频/频谱数据增强的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "makcedward/nlpaug 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-22", "2026-12-25", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-22", "2026-12-25", "2026-12-28", "2026-12-31"]
     y-axis "stars" 4663 --> 4667
     line [4665, 4666, 4665, 4664, 4665, 4664, 4665, 4664, 4664]
 ```
 
-2026-12-01 4,665 → 2026-12-30 4,664（-1）
+2026-12-02 4,665 → 2026-12-31 4,664（-1）
 
 
 ---

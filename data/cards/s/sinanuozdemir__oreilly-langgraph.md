@@ -1,6 +1,6 @@
 # sinanuozdemir/oreilly-langgraph
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Jupyter Notebook · 推送 2026-05-22 · [GitHub](https://github.com/sinanuozdemir/oreilly-langgraph) · [官网](https://www.oreilly.com/live-events/building-ai-agents-and-workflows-with-langgraph/0642572283223) · 个人维护
 
 **LangGraph 构建 AI Agent 与工作流的 O'Reilly 课程配套代码**
 
@@ -45,12 +45,12 @@ Sinan Ozdemir 的 O'Reilly 在线课程《Building AI Agents and Workflows with 
 ```mermaid
 xychart-beta
     title "sinanuozdemir/oreilly-langgraph 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

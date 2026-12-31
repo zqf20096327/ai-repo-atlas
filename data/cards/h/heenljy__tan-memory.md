@@ -1,6 +1,6 @@
 # heenljy/tan-memory
 
-⭐ 14 · JavaScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/heenljy/tan-memory) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/heenljy/tan-memory) · 个人维护 · 中文 README
 
 **AI Agent 的本地长期记忆引擎：零依赖、可审计**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "heenljy/tan-memory 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-30"]
-    y-axis "stars" 2 --> 15
-    line [3, 14]
+    title "heenljy/tan-memory 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 18
+    line [3, 14, 17]
 ```
 
-2026-12-09 3 → 2026-12-30 14（+11）
+2026-12-09 3 → 2026-12-31 17（+14）
 
 
 ---

@@ -1,6 +1,6 @@
 # ROCm/Tensile
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 263 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ROCm/Tensile) · [官网](https://github.com/ROCm/rocm-libraries) · 组织维护
 
 **已弃用：GPU 上 GEMM/张量收缩基准驱动后端库生成工具**
 
@@ -11,7 +11,7 @@ Tensile 用于创建面向 GPU 的基准驱动后端库，覆盖 GEMM、类 GEMM
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ Tensile 用于创建面向 GPU 的基准驱动后端库，覆盖 GEMM、类 GEMM
 ```mermaid
 xychart-beta
     title "ROCm/Tensile 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 262 --> 264
     line [263, 263]
 ```
 
-2026-11-30 263 → 2026-12-29 263（+0）
+2026-12-01 263 → 2026-12-31 263（+0）
 
 
 ---

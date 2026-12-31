@@ -1,6 +1,6 @@
 # bytedance/GUI-ReWalk
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 42 · Python · Apache-2.0 · 推送 2026-05-01 · [GitHub](https://github.com/bytedance/GUI-ReWalk) · [官网](https://gui-rewalk.github.io/) · 组织维护 · 中文 README
 
 **为 GUI Agent 合成大规模操作轨迹数据的多阶段框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bytedance/GUI-ReWalk 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 42（+0）
 
 
 ---

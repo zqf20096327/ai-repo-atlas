@@ -1,6 +1,6 @@
 # openyida/openyida
 
-⭐ 237 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/openyida/openyida) · [官网](https://demo.aliwork.com/o/openyida/helpCenter) · 个人维护 · 中文 README
+⭐ 237 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/openyida/openyida) · [官网](https://demo.aliwork.com/o/openyida/helpCenter) · 个人维护 · 中文 README
 
 **面向开发者的 CLI：通过 AI 编码代理构建宜搭应用**
 
@@ -45,13 +45,13 @@ OpenYida 是连接 AI 编码代理与阿里宜搭（Yida）的命令行工具，
 
 ```mermaid
 xychart-beta
-    title "openyida/openyida 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-17", "2026-12-25", "2026-12-26", "2026-12-30"]
+    title "openyida/openyida 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-17", "2026-12-25", "2026-12-26", "2026-12-30", "2026-12-31"]
     y-axis "stars" 233 --> 239
-    line [234, 236, 237, 238, 237, 238, 237]
+    line [234, 236, 237, 238, 237, 238, 237, 237]
 ```
 
-2026-12-01 234 → 2026-12-30 237（+3）
+2026-12-02 234 → 2026-12-31 237（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # nuwax-ai/nuwax-backend
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 40 · Java · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/nuwax-ai/nuwax-backend) · [官网](https://nuwax.com) · 组织维护 · 中文 README
 
 **企业级 AI Agent 开发运营平台的后端服务**
 
@@ -11,7 +11,7 @@ Java 17 / Spring Boot 3.3.8 实现的 AI Agent 平台后端，提供可视化拖
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Java 17 / Spring Boot 3.3.8 实现的 AI Agent 平台后端，提供可视化拖
 ```mermaid
 xychart-beta
     title "nuwax-ai/nuwax-backend 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-10", "2026-12-22", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-10", "2026-12-22", "2026-12-24", "2026-12-31"]
     y-axis "stars" 37 --> 41
     line [38, 39, 40, 39, 40, 40]
 ```
 
-2026-11-30 38 → 2026-12-29 40（+2）
+2026-12-01 38 → 2026-12-31 40（+2）
 
 
 ---

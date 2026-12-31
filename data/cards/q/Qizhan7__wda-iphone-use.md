@@ -1,6 +1,6 @@
 # Qizhan7/wda-iphone-use
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 40 · Python · 推送 2026-12-18 · [GitHub](https://github.com/Qizhan7/wda-iphone-use) · 个人维护 · 中文 README
 
 **让 AI 通过 MCP 操控真实 iPhone 的服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Qizhan7/wda-iphone-use 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-22", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 34 --> 40
-    line [35, 36, 38, 39, 39]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-22", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 34 --> 41
+    line [35, 36, 38, 39, 40]
 ```
 
-2026-11-30 35 → 2026-12-29 39（+4）
+2026-12-01 35 → 2026-12-31 40（+5）
 
 
 ---

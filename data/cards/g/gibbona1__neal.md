@@ -1,6 +1,6 @@
 # gibbona1/neal
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 20 · R · NOASSERTION · 推送 2026-07-12 · [GitHub](https://github.com/gibbona1/neal) · 组织维护
 
 **面向专家与公民科学家的交互式音频标注工具（R/Shiny）**
 
@@ -11,7 +11,7 @@ NEAL 是基于 R 与 Shiny 框架构建的开源交互式音频标注工具，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NEAL 是基于 R 与 Shiny 框架构建的开源交互式音频标注工具，�
 ```mermaid
 xychart-beta
     title "gibbona1/neal 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

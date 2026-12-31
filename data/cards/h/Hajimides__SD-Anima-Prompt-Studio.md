@@ -1,6 +1,6 @@
 # Hajimides/SD-Anima-Prompt-Studio
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 124 · HTML · NOASSERTION · 推送 2026-07-16 · [GitHub](https://github.com/Hajimides/SD-Anima-Prompt-Studio) · [官网](https://hajimides.github.io/SD-Anima-Prompt-Studio/) · 个人维护 · 中文 README
 
 **Stable Diffusion / Anima 提示词构建器：浏览器内直接使用的纯前端工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Hajimides/SD-Anima-Prompt-Studio 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 119 --> 124
-    line [121, 120, 121, 122, 123, 123]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 119 --> 125
+    line [121, 120, 121, 122, 123, 124]
 ```
 
-2026-11-30 121 → 2026-12-29 123（+2）
+2026-12-01 121 → 2026-12-31 124（+3）
 
 
 ---

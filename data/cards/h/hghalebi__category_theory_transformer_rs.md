@@ -1,6 +1,6 @@
 # hghalebi/category_theory_transformer_rs
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 115 · Rust · NOASSERTION · 推送 2026-05-20 · [GitHub](https://github.com/hghalebi/category_theory_transformer_rs) · [官网](https://hghalebi.github.io/category_theory_transformer_rs/) · 个人维护
 
 **用 Rust 类型与范畴论讲解微型 ML 结构的可执行教程书**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hghalebi/category_theory_transformer_rs 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 114 --> 117
     line [116, 115, 115]
 ```
 
-2026-11-30 116 → 2026-12-29 115（-1）
+2026-12-01 116 → 2026-12-31 115（-1）
 
 
 ---

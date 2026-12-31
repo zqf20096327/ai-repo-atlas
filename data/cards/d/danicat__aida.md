@@ -1,6 +1,6 @@
 # danicat/aida
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/danicat/aida) · [官网](https://danicat.dev) · 个人维护
 
 **本地隐私优先的系统故障诊断 Agent：用 osquery 与 RAG 排查问题**
 
@@ -11,7 +11,7 @@ AIDA 是运行在本机的应急诊断 Agent，通过 osquery 检查系统状态
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ AIDA 是运行在本机的应急诊断 Agent，通过 osquery 检查系统状态
 ```mermaid
 xychart-beta
     title "danicat/aida 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

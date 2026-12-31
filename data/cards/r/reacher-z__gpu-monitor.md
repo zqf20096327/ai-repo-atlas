@@ -1,6 +1,6 @@
 # reacher-z/gpu-monitor
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/reacher-z/gpu-monitor) · [官网](https://reacher-z.github.io/gpu-monitor/) · 个人维护 · 中文 README
 
 **给 ML 工程师的 GPU 崩溃/过热多渠道告警监控脚本**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "reacher-z/gpu-monitor 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-20", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-27", "2026-12-31"]
     y-axis "stars" 19 --> 34
     line [33, 21, 20, 21, 21]
 ```
 
-2026-11-30 33 → 2026-12-29 21（-12）
+2026-12-01 33 → 2026-12-31 21（-12）
 
 
 ---

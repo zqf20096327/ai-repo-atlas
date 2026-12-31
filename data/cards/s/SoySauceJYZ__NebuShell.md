@@ -1,6 +1,6 @@
 # SoySauceJYZ/NebuShell
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SoySauceJYZ/NebuShell) · [官网](https://soysaucejyz.github.io/NebuShell/) · 组织维护 · 中文 README
 
 **给 DevOps 的 AI SSH 客户端：内置可确认执行的运维 Agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SoySauceJYZ/NebuShell 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-14", "2026-12-31"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-11-30 12 → 2026-12-29 14（+2）
+2026-12-01 12 → 2026-12-31 14（+2）
 
 
 ---

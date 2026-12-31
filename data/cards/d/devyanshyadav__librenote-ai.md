@@ -1,6 +1,6 @@
 # devyanshyadav/librenote-ai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/devyanshyadav/librenote-ai) · [官网](https://librenote-ai.vercel.app) · 个人维护
 
 **自托管的 NotebookLM 开源替代：上传资料、引文问答、生成学习产出**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "devyanshyadav/librenote-ai 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-13", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-13", "2026-12-18", "2026-12-31"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 20, 20]
 ```
 
-2026-11-30 19 → 2026-12-29 20（+1）
+2026-12-01 19 → 2026-12-31 20（+1）
 
 
 ---

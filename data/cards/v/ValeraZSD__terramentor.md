@@ -1,6 +1,6 @@
 # ValeraZSD/terramentor
 
-⭐ 13 · JavaScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/ValeraZSD/terramentor) · [官网](https://terramentor.com) · 个人维护
+⭐ 13 · JavaScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/ValeraZSD/terramentor) · [官网](https://terramentor.com) · 个人维护
 
 **开源 AI 导师桌面应用：按目标或资料生成课程并安排复习**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ValeraZSD/terramentor 星数(近 5 点)"
-    x-axis ["2026-10-23", "2026-12-14", "2026-12-23", "2026-12-25", "2026-12-30"]
+    title "ValeraZSD/terramentor 星数(近 6 点)"
+    x-axis ["2026-10-24", "2026-12-14", "2026-12-23", "2026-12-25", "2026-12-30", "2026-12-31"]
     y-axis "stars" 3 --> 14
-    line [4, 10, 11, 12, 13]
+    line [4, 10, 11, 12, 13, 13]
 ```
 
-2026-10-23 4 → 2026-12-30 13（+9）
+2026-10-24 4 → 2026-12-31 13（+9）
 
 
 ---

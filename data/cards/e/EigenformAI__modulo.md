@@ -1,6 +1,6 @@
 # EigenformAI/modulo
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 42 · Python · 推送 2026-11-28 · [GitHub](https://github.com/EigenformAI/modulo) · [官网](https://www.eigenform.ai/ ) · 组织维护
 
 **让本地模型用工具自行调整自身激活态的库**
 
@@ -46,12 +46,12 @@ Modulo 是一个 Python 库，向运行本地开源权重模型的 agent 暴露 
 ```mermaid
 xychart-beta
     title "EigenformAI/modulo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 42（+0）
 
 
 ---

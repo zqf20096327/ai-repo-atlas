@@ -1,6 +1,6 @@
 # aws/sagemaker-python-sdk
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 2,275 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/aws/sagemaker-python-sdk) · [官网](https://sagemaker.readthedocs.io/) · 组织维护
 
 **AWS 官方 Python 库：在 Amazon SageMaker 上训练与部署 ML 模型**
 
@@ -11,7 +11,7 @@ Amazon 维护的开源 Python SDK，用于在 Amazon SageMaker 托管服务上�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Amazon 维护的开源 Python SDK，用于在 Amazon SageMaker 托管服务上�
 ```mermaid
 xychart-beta
     title "aws/sagemaker-python-sdk 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-31"]
     y-axis "stars" 2270 --> 2276
     line [2272, 2271, 2272, 2271, 2272, 2271, 2272, 2273, 2274, 2275, 2275]
 ```
 
-2026-11-30 2,272 → 2026-12-29 2,275（+3）
+2026-12-01 2,272 → 2026-12-31 2,275（+3）
 
 
 ---

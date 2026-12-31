@@ -1,6 +1,6 @@
 # microsoft/MMdnn
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 5,798 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/microsoft/MMdnn) · 组织维护 · 中文 README
 
 **深度学习模型跨框架转换与可视化工具集**
 
@@ -11,7 +11,7 @@ MMdnn（model management + deep neural network）是微软发布的跨框架深�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ MMdnn（model management + deep neural network）是微软发布的跨框架深�
 ```mermaid
 xychart-beta
     title "microsoft/MMdnn 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-25", "2026-12-31"]
     y-axis "stars" 5797 --> 5801
     line [5800, 5799, 5798, 5798]
 ```
 
-2026-12-16 5,800 → 2026-12-29 5,798（-2）
+2026-12-16 5,800 → 2026-12-31 5,798（-2）
 
 
 ---

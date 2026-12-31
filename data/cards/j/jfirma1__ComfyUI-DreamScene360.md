@@ -1,6 +1,6 @@
 # jfirma1/ComfyUI-DreamScene360
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Python · 推送 2026-07-23 · [GitHub](https://github.com/jfirma1/ComfyUI-DreamScene360) · 个人维护
 
 **将 360° 全景图转为 3D Gaussian Splat 点云的 ComfyUI 节点**
 
@@ -46,12 +46,12 @@ ComfyUI 自定义节点，封装 DreamScene360（ECCV 2024）的全景转 3D 路
 ```mermaid
 xychart-beta
     title "jfirma1/ComfyUI-DreamScene360 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

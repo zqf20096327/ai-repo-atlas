@@ -1,6 +1,6 @@
 # MikkoParkkola/nab
 
-⭐ 21 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/MikkoParkkola/nab) · [官网](https://mikkoparkkola.github.io/nab/) · 个人维护
+⭐ 21 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/MikkoParkkola/nab) · [官网](https://mikkoparkkola.github.io/nab/) · 个人维护
 
 **给 AI 助手用的本地网页/音视频内容转 LLM 可读文本工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MikkoParkkola/nab 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-30"]
+    title "MikkoParkkola/nab 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-30", "2026-12-31"]
     y-axis "stars" 18 --> 22
-    line [19, 20, 21]
+    line [19, 20, 21, 21]
 ```
 
-2026-12-01 19 → 2026-12-30 21（+2）
+2026-12-02 19 → 2026-12-31 21（+2）
 
 
 ---

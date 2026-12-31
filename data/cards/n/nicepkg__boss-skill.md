@@ -1,6 +1,6 @@
 # nicepkg/boss-skill
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 149 · Python · MIT · 推送 2026-04-01 · [GitHub](https://github.com/nicepkg/boss-skill) · 组织维护 · 中文 README
 
 **生成 AI 老板替身的 Claude Code Skill：PUA 检测、反击话术、劳动法速查**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nicepkg/boss-skill 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-14", "2026-12-31"]
     y-axis "stars" 146 --> 150
     line [147, 148, 149, 149]
 ```
 
-2026-11-30 147 → 2026-12-29 149（+2）
+2026-12-01 147 → 2026-12-31 149（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # terrytangyuan/autoplotly
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 94 · R · 推送 2026-08-23 · [GitHub](https://github.com/terrytangyuan/autoplotly) · 个人维护
 
 **R 包：将统计结果自动生成为 plotly.js 交互式可视化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "terrytangyuan/autoplotly 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 93 --> 95
     line [94, 94]
 ```
 
-2026-11-30 94 → 2026-12-29 94（+0）
+2026-12-01 94 → 2026-12-31 94（+0）
 
 
 ---

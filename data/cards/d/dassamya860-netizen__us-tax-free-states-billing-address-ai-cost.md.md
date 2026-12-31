@@ -1,6 +1,6 @@
 # dassamya860-netizen/us-tax-free-states-billing-address-ai-cost.md
 
-⭐ 15 · 推送 2026-12-28 · [GitHub](https://github.com/dassamya860-netizen/us-tax-free-states-billing-address-ai-cost.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 22 · 推送 2026-12-28 · [GitHub](https://github.com/dassamya860-netizen/us-tax-free-states-billing-address-ai-cost.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **美国免税州账单地址参考与 AI 订阅提币成本测算文档**
 
@@ -39,6 +39,18 @@
 
 > L3: # 美国 5 个免税州账单地址邮编段对照 + AI 订阅真实成本测算表
 > L5: > 适用场景：订阅 ChatGPT Plus/Pro、Claude、Midjourney、Cursor 或购买海外域名/云服务时，核对账单地址与预估实际扣款金额。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dassamya860-netizen/us-tax-free-states-billing-address-ai-cost.md 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 14 --> 23
+    line [15, 22]
+```
+
+2026-12-30 15 → 2026-12-31 22（+7）
 
 
 ---

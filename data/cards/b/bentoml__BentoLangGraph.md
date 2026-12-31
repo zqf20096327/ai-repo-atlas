@@ -1,6 +1,6 @@
 # bentoml/BentoLangGraph
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · Python · 推送 2026-12-10 · [GitHub](https://github.com/bentoml/BentoLangGraph) · 组织维护
 
 **用 BentoML 将 LangGraph Agent 部署为 REST API 的参考实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bentoml/BentoLangGraph 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

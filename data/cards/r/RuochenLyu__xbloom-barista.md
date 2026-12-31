@@ -1,6 +1,6 @@
 # RuochenLyu/xbloom-barista
 
-⭐ 4 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/RuochenLyu/xbloom-barista) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/RuochenLyu/xbloom-barista) · 个人维护 · 中文 README
 
 **给 xBloom Studio 用户的 AI 咖啡师：拍豆袋生成冲煮方案并蓝牙下发**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RuochenLyu/xbloom-barista 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-25 4 → 2026-12-30 4（+0）
+2026-12-25 4 → 2026-12-31 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ktulu-Analog/promethee
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · AGPL-3.0 · 推送 2026-05-29 · [GitHub](https://github.com/Ktulu-Analog/promethee) · 组织维护
 
 **自托管企业级 AI 助手：RAG+工具调用+法国法律API**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ktulu-Analog/promethee 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [11, 10, 10]
 ```
 
-2026-11-30 11 → 2026-12-29 10（-1）
+2026-12-01 11 → 2026-12-31 10（-1）
 
 
 ---

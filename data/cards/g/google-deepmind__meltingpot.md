@@ -1,6 +1,6 @@
 # google-deepmind/meltingpot
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 917 · Python · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/google-deepmind/meltingpot) · 组织维护
 
 **多智能体强化学习评测基准：50+ substrates、256+ 测试场景**
 
@@ -11,7 +11,7 @@ DeepMind 维护的多智能体强化学习（MARL）评测套件，提供 50 余
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DeepMind 维护的多智能体强化学习（MARL）评测套件，提供 50 余
 ```mermaid
 xychart-beta
     title "google-deepmind/meltingpot 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-31"]
     y-axis "stars" 914 --> 918
     line [915, 916, 917, 917]
 ```
 
-2026-11-30 915 → 2026-12-29 917（+2）
+2026-12-01 915 → 2026-12-31 917（+2）
 
 
 ---

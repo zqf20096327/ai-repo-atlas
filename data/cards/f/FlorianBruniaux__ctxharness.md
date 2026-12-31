@@ -1,6 +1,6 @@
 # FlorianBruniaux/ctxharness
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/FlorianBruniaux/ctxharness) · [官网](https://ctxharness.bruniaux.com/) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/FlorianBruniaux/ctxharness) · [官网](https://ctxharness.bruniaux.com/) · 个人维护
 
 **为开发者检测 AI 指令文件漂移并审计 agent 配置的 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FlorianBruniaux/ctxharness 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-12-01 32 → 2026-12-30 32（+0）
+2026-12-02 32 → 2026-12-31 33（+1）
 
 
 ---

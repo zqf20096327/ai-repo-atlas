@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-hyperframes
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 48 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/STARDUSTLC666/dsh-hyperframes) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的 HTML/GSAP 视频制作插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "STARDUSTLC666/dsh-hyperframes 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 39 --> 48
-    line [40, 42, 43, 44, 46, 47, 47]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 39 --> 49
+    line [40, 42, 43, 44, 46, 47, 48]
 ```
 
-2026-11-30 40 → 2026-12-29 47（+7）
+2026-12-01 40 → 2026-12-31 48（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # vincenzo-afk/SHADOWGHOST
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-08-24 · [GitHub](https://github.com/vincenzo-afk/SHADOWGHOST) · 个人维护
 
 **本地 WiFi CSI 感知应用：无摄像头的人体存在/区域/活动检测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vincenzo-afk/SHADOWGHOST 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-11-30 36 → 2026-12-29 37（+1）
+2026-12-01 36 → 2026-12-31 37（+1）
 
 
 ---

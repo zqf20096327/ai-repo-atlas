@@ -1,6 +1,6 @@
 # woctezuma/stable-diffusion-colab
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 323 · Jupyter Notebook · MIT · 推送 2026-12-29 · [GitHub](https://github.com/woctezuma/stable-diffusion-colab) · [官网](https://github.com/Stability-AI/generative-models) · 个人维护
 
 **在 Google Colab 上运行 SANA-Sprint 文生图模型的 notebook**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "woctezuma/stable-diffusion-colab 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
-    y-axis "stars" 320 --> 322
-    line [321, 321]
+    x-axis ["2026-12-23", "2026-12-31"]
+    y-axis "stars" 320 --> 324
+    line [321, 323]
 ```
 
-2026-12-23 321 → 2026-12-29 321（+0）
+2026-12-23 321 → 2026-12-31 323（+2）
 
 
 ---

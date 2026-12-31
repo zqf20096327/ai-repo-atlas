@@ -1,6 +1,6 @@
 # KutalVolkan/ai_recruiter
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · 推送 2026-06-16 · [GitHub](https://github.com/KutalVolkan/ai_recruiter) · 个人维护
 
 **演示 RAG 简历匹配系统 XPIA 漏洞的测试管线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KutalVolkan/ai_recruiter 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # AbdullahShiraz/AYUCARE
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Jupyter Notebook · 推送 2026-12-24 · [GitHub](https://github.com/AbdullahShiraz/AYUCARE) · 个人维护
 
 **症状预测疾病并推荐阿育吠陀药物的 Flask Web 应用**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "AbdullahShiraz/AYUCARE 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-26 18 → 2026-12-29 18（+0）
+2026-12-26 18 → 2026-12-31 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ClayPulse/ClawScale
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · TypeScript · 推送 2026-04-10 · [GitHub](https://github.com/ClayPulse/ClawScale) · [官网](https://clawscale.org) · 个人维护
 
 **多租户 IM 网关：让 AI 机器人跨 14+ 聊天平台规模化服务**
 
@@ -46,12 +46,12 @@ ClawScale 是一个自托管的即时通讯网关，将消息渠道层与 AI 后
 ```mermaid
 xychart-beta
     title "ClayPulse/ClawScale 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

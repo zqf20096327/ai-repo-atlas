@@ -1,6 +1,6 @@
 # AI4Science-WestlakeU/EqCollide
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-06-15 · [GitHub](https://github.com/AI4Science-WestlakeU/EqCollide) · 组织维护
 
 **面向科研人员的可形变物体碰撞等变神经模拟器官方实现**
 
@@ -11,7 +11,7 @@ KDD 2026 AI4Science Track Oral 论文 EqCollide 的官方代码库。流程为�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ KDD 2026 AI4Science Track Oral 论文 EqCollide 的官方代码库。流程为�
 ```mermaid
 xychart-beta
     title "AI4Science-WestlakeU/EqCollide 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

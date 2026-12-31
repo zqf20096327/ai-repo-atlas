@@ -1,6 +1,6 @@
 # lkopf/prism
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Jupyter Notebook · 推送 2026-06-26 · [GitHub](https://github.com/lkopf/prism) · 组织维护
 
 **多概念特征描述框架：识别并评分神经网络多义特征**
 
@@ -45,12 +45,12 @@ NeurIPS 2025 论文的官方代码仓库。PRISM 从最高激活百分位采样�
 ```mermaid
 xychart-beta
     title "lkopf/prism 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

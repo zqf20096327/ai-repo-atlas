@@ -42,6 +42,18 @@
 > L24: 1. **六合一全要素沉浸系统**：世界书、写作素材库、角色卡、文档 RAG、动态记忆、状态栏六大子系统协同运作，按需动态装配。
 > L43: - **Python**: `>= 3.10`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nana7mi0721/astrbot_plugin_quillplus 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `9cabaaba3f5b` · [字段定义](../../DATASET.md)*

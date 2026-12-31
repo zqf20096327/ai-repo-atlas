@@ -1,6 +1,6 @@
 # cookiengineer/exocomp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 29 · Go · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/cookiengineer/exocomp) · [官网](https://cookie.engineer/projects/agentic-research/exocomp.html) · 个人维护
 
 **自托管多 Agent 沙箱环境，用于 Go 开发与授权渗透测试**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | — |
+| 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cookiengineer/exocomp 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-31"]
     y-axis "stars" 24 --> 30
     line [25, 26, 28, 29, 29]
 ```
 
-2026-11-30 25 → 2026-12-29 29（+4）
+2026-12-01 25 → 2026-12-31 29（+4）
 
 
 ---

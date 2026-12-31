@@ -1,6 +1,6 @@
 # qdrant/quaterion
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 664 · Python · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/qdrant/quaterion) · [官网](https://quaterion.qdrant.tech/) · 组织维护
 
 **面向语义搜索等任务的相似度学习模型微调框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qdrant/quaterion 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 663 --> 666
     line [665, 664, 664]
 ```
 
-2026-11-30 665 → 2026-12-29 664（-1）
+2026-12-01 665 → 2026-12-31 664（-1）
 
 
 ---

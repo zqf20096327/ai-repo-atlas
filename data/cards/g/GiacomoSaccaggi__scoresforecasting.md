@@ -1,6 +1,6 @@
 # GiacomoSaccaggi/scoresforecasting
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · HTML · 推送 2026-08-25 · [GitHub](https://github.com/GiacomoSaccaggi/scoresforecasting) · 个人维护
 
 **用统计与机器学习模型预测体育比赛比分**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "GiacomoSaccaggi/scoresforecasting 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

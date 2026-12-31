@@ -1,6 +1,6 @@
 # nao1215/rosier
 
-⭐ 41 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nao1215/rosier) · [官网](https://rosierviewer.com/) · 个人维护 · 中文 README
+⭐ 42 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nao1215/rosier) · [官网](https://rosierviewer.com/) · 个人维护 · 中文 README
 
 **面向消费者的海量图片/视频/漫画四窗格查看器**
 
@@ -41,6 +41,18 @@
 > L18: A fast viewer for huge folders of pictures and videos. Watch up to four at once, or read a comic.
 > L150: |Search|By file name as you type. A setting adds the prompts, models and seeds of AI-generated pictures (AUTOMATIC
 > L176: ## Install
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nao1215/rosier 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 40 --> 43
+    line [41, 42]
+```
+
+2026-12-30 41 → 2026-12-31 42（+1）
 
 
 ---

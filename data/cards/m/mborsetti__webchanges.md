@@ -1,6 +1,6 @@
 # mborsetti/webchanges
 
-⭐ 53 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/mborsetti/webchanges) · [官网](https://pypi.org/project/webchanges/) · 个人维护
+⭐ 54 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/mborsetti/webchanges) · [官网](https://pypi.org/project/webchanges/) · 个人维护
 
 **匿名监测网页/文件/命令变化并用 AI 生成摘要通知**
 
@@ -47,12 +47,12 @@ webchanges 是一个在本地运行的变更检测工具：监测网页（必要
 ```mermaid
 xychart-beta
     title "mborsetti/webchanges 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-07", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 51 --> 54
-    line [52, 53, 52, 53, 53]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-07", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 51 --> 55
+    line [52, 53, 52, 53, 54]
 ```
 
-2026-12-01 52 → 2026-12-30 53（+1）
+2026-12-02 52 → 2026-12-31 54（+2）
 
 
 ---

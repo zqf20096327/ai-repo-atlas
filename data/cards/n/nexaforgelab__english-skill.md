@@ -1,6 +1,6 @@
 # nexaforgelab/english-skill
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/nexaforgelab/english-skill) · 组织维护 · 中文 README
 
 **面向 AI Agent/提示工程的 100 个开源英语学习技能库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nexaforgelab/english-skill 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-15", "2026-12-31"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-30 11 → 2026-12-29 13（+2）
+2026-12-01 11 → 2026-12-31 13（+2）
 
 
 ---

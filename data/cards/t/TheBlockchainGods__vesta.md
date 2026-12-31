@@ -42,6 +42,18 @@
 > L83: Vesta saves your chats on your own device and shows an estimated cost for each reply. If you want uncensored AI cha
 > L94: - You bought Venice API credits and want a simple Venice API chat window for them.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TheBlockchainGods/vesta 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `73775df81389` · [字段定义](../../DATASET.md)*

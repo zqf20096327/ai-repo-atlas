@@ -1,6 +1,6 @@
 # Bosnian-frangipanni945/locally-uncensored
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · 推送 2026-10-13 · [GitHub](https://github.com/Bosnian-frangipanni945/locally-uncensored) · 个人维护
 
 **本地运行文本/图像/视频 AI，无需云端与 API key**
 
@@ -42,12 +42,12 @@ README 可见内容仅一行标题，无法验证具体功能细节。仓库描�
 ```mermaid
 xychart-beta
     title "Bosnian-frangipanni945/locally-uncensored 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Akunda123/SVIXAGENT
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 45 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Akunda123/SVIXAGENT) · 个人维护 · 中文 README
 
 **用对话操作 Synthesizer V / Instrument X 工程的 AI 助手**
 
@@ -11,7 +11,7 @@ AKDAgent 是以 DSH（DeepSeek Harness）为底层的桌面助手（Electron 客
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ AKDAgent 是以 DSH（DeepSeek Harness）为底层的桌面助手（Electron 客
 ```mermaid
 xychart-beta
     title "Akunda123/SVIXAGENT 星数(近 10 点)"
-    x-axis ["2026-11-08", "2026-12-06", "2026-12-15", "2026-12-17", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 32 --> 44
-    line [33, 34, 35, 36, 37, 39, 41, 42, 43, 43]
+    x-axis ["2026-11-10", "2026-12-06", "2026-12-15", "2026-12-17", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 32 --> 46
+    line [33, 34, 35, 36, 37, 39, 41, 42, 43, 45]
 ```
 
-2026-11-08 33 → 2026-12-29 43（+10）
+2026-11-10 33 → 2026-12-31 45（+12）
 
 
 ---

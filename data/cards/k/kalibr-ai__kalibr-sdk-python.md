@@ -1,6 +1,6 @@
 # kalibr-ai/kalibr-sdk-python
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-06-03 · [GitHub](https://github.com/kalibr-ai/kalibr-sdk-python) · [官网](https://kalibr.systems) · 组织维护
 
 **面向开发者：为 agent 管道做模型/执行路径路由与自动修复的 Python SDK**
 
@@ -11,7 +11,7 @@ Kalibr Python SDK 在应用与 LLM 提供商之间提供路由层：按目标（
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Kalibr Python SDK 在应用与 LLM 提供商之间提供路由层：按目标（
 ```mermaid
 xychart-beta
     title "kalibr-ai/kalibr-sdk-python 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-30 34 → 2026-12-29 35（+1）
+2026-12-01 34 → 2026-12-31 35（+1）
 
 
 ---

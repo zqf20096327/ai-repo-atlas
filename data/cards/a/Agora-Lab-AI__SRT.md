@@ -45,12 +45,12 @@ Surgical Robot Transformer (SRT) 论文的非官方社区 PyTorch 实现：SRT �
 ```mermaid
 xychart-beta
     title "Agora-Lab-AI/SRT 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-01 14 → 2026-12-30 14（+0）
+2026-12-02 14 → 2026-12-31 14（+0）
 
 
 ---

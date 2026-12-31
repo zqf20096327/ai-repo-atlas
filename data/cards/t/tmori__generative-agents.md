@@ -1,6 +1,6 @@
 # tmori/generative-agents
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/tmori/generative-agents) · 个人维护 · 中文 README
 
 **多文档问答实验项目：反复检索文档并反思生成答案**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tmori/generative-agents 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-21 19 → 2026-12-29 19（+0）
+2026-12-21 19 → 2026-12-31 19（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # pillumina/ascend-sleuth
 
-⭐ 96 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/pillumina/ascend-sleuth) · [官网](https://pillumina.github.io/ascend-sleuth/) · 组织维护 · 中文 README
+⭐ 109 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/pillumina/ascend-sleuth) · [官网](https://pillumina.github.io/ascend-sleuth/) · 组织维护 · 中文 README
 
 **面向昇腾 NPU 开发者的训练/推理故障诊断知识库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "pillumina/ascend-sleuth 星数(近 11 点)"
-    x-axis ["2026-12-16", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 2 --> 104
-    line [10, 11, 21, 25, 30, 39, 53, 60, 71, 76, 96]
+    title "pillumina/ascend-sleuth 星数(近 12 点)"
+    x-axis ["2026-12-16", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 1 --> 118
+    line [10, 11, 21, 25, 30, 39, 53, 60, 71, 76, 96, 109]
 ```
 
-2026-12-16 10 → 2026-12-30 96（+86）
+2026-12-16 10 → 2026-12-31 109（+99）
 
 
 ---

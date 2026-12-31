@@ -1,6 +1,6 @@
 # Himkush1414/nr-industries-site
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · TypeScript · 推送 2026-09-27 · [GitHub](https://github.com/Himkush1414/nr-industries-site) · [官网](https://nrpower.in) · 个人维护
 
 **变压器制造商 N R Industries 的企业官网源码（React+Supabase）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Himkush1414/nr-industries-site 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

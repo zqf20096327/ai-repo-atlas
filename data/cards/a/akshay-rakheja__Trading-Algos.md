@@ -1,6 +1,6 @@
 # akshay-rakheja/Trading-Algos
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-06-05 · [GitHub](https://github.com/akshay-rakheja/Trading-Algos) · 个人维护
 
 **交易算法集合：在 Alpaca 上运行的多策略仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "akshay-rakheja/Trading-Algos 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

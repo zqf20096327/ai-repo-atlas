@@ -1,6 +1,6 @@
 # NadirAliOfficial/Data-Science-Course-IBA
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Jupyter Notebook · MIT · 推送 2026-11-03 · [GitHub](https://github.com/NadirAliOfficial/Data-Science-Course-IBA) · 组织维护
 
 **IBA 数据科学课程的讲义、作业与项目资料集**
 
@@ -11,7 +11,7 @@ IBA 数据科学课程的教学材料仓库，包含课程讲义 Jupyter noteboo
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ IBA 数据科学课程的教学材料仓库，包含课程讲义 Jupyter noteboo
 ```mermaid
 xychart-beta
     title "NadirAliOfficial/Data-Science-Course-IBA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

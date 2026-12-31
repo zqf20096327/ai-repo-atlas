@@ -1,6 +1,6 @@
 # stefanDeveloper/heiFIP
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 29 · C++ · EUPL-1.2 · 推送 2026-03-27 · [GitHub](https://github.com/stefanDeveloper/heiFIP) · 组织维护
 
 **将网络流量 pcap 转为图像的深度学习数据预处理工具**
 
@@ -11,7 +11,7 @@ Heidelberg Flow Image Processor（heiFIP）以 C++ 实现，读取离线 pcap �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | EUPL-1.2 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Heidelberg Flow Image Processor（heiFIP）以 C++ 实现，读取离线 pcap �
 ```mermaid
 xychart-beta
     title "stefanDeveloper/heiFIP 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 29（+0）
 
 
 ---

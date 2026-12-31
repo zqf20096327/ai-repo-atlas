@@ -1,6 +1,6 @@
 # caraml-dev/merlin
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 184 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/caraml-dev/merlin) · 组织维护
 
 **Kubernetes 上 ML 模型部署与 serving 平台**
 
@@ -11,7 +11,7 @@ Merlin 是面向机器学习模型部署与线上服务的平台，以 Project/M
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Merlin 是面向机器学习模型部署与线上服务的平台，以 Project/M
 ```mermaid
 xychart-beta
     title "caraml-dev/merlin 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 183 --> 185
     line [184, 184]
 ```
 
-2026-11-30 184 → 2026-12-29 184（+0）
+2026-12-01 184 → 2026-12-31 184（+0）
 
 
 ---

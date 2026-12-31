@@ -1,6 +1,6 @@
 # bozbuilds/AIngram
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-04-27 · [GitHub](https://github.com/bozbuilds/AIngram) · [官网](https://aingram.dev) · 个人维护
 
 **单 SQLite 文件的本地 agent 记忆存储：三路混合检索+知识图谱**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bozbuilds/AIngram 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

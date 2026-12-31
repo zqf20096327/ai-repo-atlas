@@ -1,6 +1,6 @@
 # FreeCreateApp/awesome-ai-video-prompts
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/FreeCreateApp/awesome-ai-video-prompts) · [官网](https://freecreateapp.github.io/awesome-ai-video-prompts/) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/FreeCreateApp/awesome-ai-video-prompts) · [官网](https://freecreateapp.github.io/awesome-ai-video-prompts/) · 个人维护 · 中文 README
 
 **为 AI 视频生成者整理多模型提示词库与格式转换 CLI**
 
@@ -40,6 +40,18 @@
 > L5: **Two layers: 90 hand-written prompts that diff the same scene across nine models, and 2509 attributed prompts impor
 > L45: **Layer 2 — imported.** 2509 prompts pulled from ten MIT-licensed open-source
 > L49: > **No API keys. No accounts. No build step to consume the data. `node >= 18`.**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FreeCreateApp/awesome-ai-video-prompts 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 15 --> 24
+    line [16, 23]
+```
+
+2026-12-30 16 → 2026-12-31 23（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # langchain-ai/lca-tutors
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · 推送 2026-11-24 · [GitHub](https://github.com/langchain-ai/lca-tutors) · 组织维护
 
 **LangChain Academy 课程的 Claude Code 辅导技能合集**
 
@@ -43,12 +43,12 @@ langchain-ai 维护的仓库，为 LangChain Academy 课程提供基于技能（
 ```mermaid
 xychart-beta
     title "langchain-ai/lca-tutors 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

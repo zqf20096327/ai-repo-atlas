@@ -1,6 +1,6 @@
 # guanyilun/agent-sh
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 68 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/guanyilun/agent-sh) · [官网](https://agent-sh.dev) · 个人维护
 
 **可组合 agent 运行时：终端里一键接入任意 agent 后端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "guanyilun/agent-sh 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 66 --> 69
     line [67, 68, 68]
 ```
 
-2026-11-30 67 → 2026-12-29 68（+1）
+2026-12-01 67 → 2026-12-31 68（+1）
 
 
 ---

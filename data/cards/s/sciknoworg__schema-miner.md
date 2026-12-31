@@ -1,6 +1,6 @@
 # sciknoworg/schema-miner
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 41 · Jupyter Notebook · MIT · 推送 2026-08-14 · [GitHub](https://github.com/sciknoworg/schema-miner) · [官网](https://sciknoworg.github.io/schema-miner/) · 组织维护
 
 **科研者用 LLM 三阶段人机回环挖掘科学 JSON Schema 的工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sciknoworg/schema-miner 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

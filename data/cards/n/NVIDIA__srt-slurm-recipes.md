@@ -1,6 +1,6 @@
 # NVIDIA/srt-slurm-recipes
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-09-18 · [GitHub](https://github.com/NVIDIA/srt-slurm-recipes) · 组织维护
 
 **为 Slurm 集群 LLM 基准测试提供官方 sweep 配置仓库**
 
@@ -11,7 +11,7 @@ NVIDIA 官方维护的 srt-slurm sweep 配置源仓库：基准执行逻辑在�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NVIDIA 官方维护的 srt-slurm sweep 配置源仓库：基准执行逻辑在�
 ```mermaid
 xychart-beta
     title "NVIDIA/srt-slurm-recipes 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

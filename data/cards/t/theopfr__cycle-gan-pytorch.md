@@ -1,6 +1,6 @@
 # theopfr/cycle-gan-pytorch
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · 推送 2026-07-21 · [GitHub](https://github.com/theopfr/cycle-gan-pytorch) · 个人维护
 
 **PyTorch 实现的 Cycle-GAN：训练模型做图像风格迁移**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "theopfr/cycle-gan-pytorch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

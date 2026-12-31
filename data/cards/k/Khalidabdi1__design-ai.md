@@ -1,6 +1,6 @@
 # Khalidabdi1/design-ai
 
-⭐ 257 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Khalidabdi1/design-ai) · 个人维护
+⭐ 257 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Khalidabdi1/design-ai) · 个人维护
 
 **给 AI 编码代理用的网站 DESIGN.md 设计规范库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Khalidabdi1/design-ai 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-22", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-22", "2026-12-31"]
     y-axis "stars" 253 --> 258
     line [254, 255, 257, 257]
 ```
 
-2026-12-01 254 → 2026-12-30 257（+3）
+2026-12-02 254 → 2026-12-31 257（+3）
 
 
 ---

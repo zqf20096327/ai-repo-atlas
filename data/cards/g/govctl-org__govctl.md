@@ -1,6 +1,6 @@
 # govctl-org/govctl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 283 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/govctl-org/govctl) · [官网](https://govctl-org.github.io/govctl/) · 组织维护
 
 **面向 AI 编码的治理即代码 CLI：把提示与补丁转为 RFC/ADR/工作项**
 
@@ -11,7 +11,7 @@ Rust 编写的治理即代码 CLI，在仓库内建立 gov/ 目录下的 TOML �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Rust 编写的治理即代码 CLI，在仓库内建立 gov/ 目录下的 TOML �
 ```mermaid
 xychart-beta
     title "govctl-org/govctl 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-14", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-14", "2026-12-18", "2026-12-31"]
     y-axis "stars" 278 --> 284
     line [279, 280, 281, 282, 283, 283]
 ```
 
-2026-11-30 279 → 2026-12-29 283（+4）
+2026-12-01 279 → 2026-12-31 283（+4）
 
 
 ---

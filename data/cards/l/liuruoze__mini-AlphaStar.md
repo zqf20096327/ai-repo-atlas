@@ -1,6 +1,6 @@
 # liuruoze/mini-AlphaStar
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 371 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/liuruoze/mini-AlphaStar) · 个人维护 · 中文 README
 
 **AlphaStar 的小规模复现：单机训练 StarCraft II 智能体**
 
@@ -11,7 +11,7 @@ DeepMind AlphaStar 的 mini-scale 复现研究项目，将超参数调整为可�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DeepMind AlphaStar 的 mini-scale 复现研究项目，将超参数调整为可�
 ```mermaid
 xychart-beta
     title "liuruoze/mini-AlphaStar 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 370 --> 372
     line [371, 371]
 ```
 
-2026-11-30 371 → 2026-12-29 371（+0）
+2026-12-01 371 → 2026-12-31 371（+0）
 
 
 ---

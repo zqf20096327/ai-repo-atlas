@@ -1,6 +1,6 @@
 # adarshM84/TextLLaMA
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · HTML · 推送 2026-01-14 · [GitHub](https://github.com/adarshM84/TextLLaMA) · 个人维护
 
 **浏览器写作辅助扩展：本地 Ollama 驱动的语法纠正与翻译**
 
@@ -46,12 +46,12 @@ Chrome 扩展，面向需要写作辅助的普通用户：选中文本后经右�
 ```mermaid
 xychart-beta
     title "adarshM84/TextLLaMA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

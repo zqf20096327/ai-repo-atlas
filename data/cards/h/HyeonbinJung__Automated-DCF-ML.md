@@ -1,6 +1,6 @@
 # HyeonbinJung/Automated-DCF-ML
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · Python · 推送 2026-10-13 · [GitHub](https://github.com/HyeonbinJung/Automated-DCF-ML) · 个人维护
 
 **ML 驱动的 DCF 估值管线：预测六大价值驱动因子并算公平价值**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HyeonbinJung/Automated-DCF-ML 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

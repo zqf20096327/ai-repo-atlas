@@ -1,6 +1,6 @@
 # lightpanda-io/zenai
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Zig · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/lightpanda-io/zenai) · 组织维护
 
 **Zig 开发者的 AI API 客户端库：统一接入多家 LLM 与搜索 API**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lightpanda-io/zenai 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-31"]
     y-axis "stars" 13 --> 18
     line [14, 15, 16, 17, 17]
 ```
 
-2026-11-30 14 → 2026-12-29 17（+3）
+2026-12-01 14 → 2026-12-31 17（+3）
 
 
 ---

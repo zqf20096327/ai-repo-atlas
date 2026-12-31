@@ -1,6 +1,6 @@
 # uxlfoundation/scikit-learn-intelex
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,360 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/uxlfoundation/scikit-learn-intelex) · [官网](https://uxlfoundation.github.io/scikit-learn-intelex/) · 组织维护
 
 **scikit-learn 加速扩展：为 CPU/GPU 提速训练与推理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "uxlfoundation/scikit-learn-intelex 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-17", "2026-12-19", "2026-12-25", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-17", "2026-12-19", "2026-12-25", "2026-12-28", "2026-12-31"]
     y-axis "stars" 1358 --> 1362
     line [1359, 1360, 1361, 1360, 1359, 1360, 1359, 1360, 1360]
 ```
 
-2026-11-30 1,359 → 2026-12-29 1,360（+1）
+2026-12-01 1,359 → 2026-12-31 1,360（+1）
 
 
 ---

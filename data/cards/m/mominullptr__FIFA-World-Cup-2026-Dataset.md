@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mominullptr/FIFA-World-Cup-2026-Dataset 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-28", "2026-12-30"]
+    title "mominullptr/FIFA-World-Cup-2026-Dataset 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 74 --> 78
-    line [75, 76, 77]
+    line [75, 76, 77, 77]
 ```
 
-2026-12-01 75 → 2026-12-30 77（+2）
+2026-12-02 75 → 2026-12-31 77（+2）
 
 
 ---

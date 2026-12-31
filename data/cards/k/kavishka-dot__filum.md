@@ -1,6 +1,6 @@
 # kavishka-dot/filum
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 29 · C · 推送 2026-05-10 · [GitHub](https://github.com/kavishka-dot/filum) · 个人维护
 
 **面向 MCU 边缘设备的纯 C99 LoRa 联邦学习库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kavishka-dot/filum 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 29（+0）
 
 
 ---

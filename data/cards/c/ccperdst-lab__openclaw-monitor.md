@@ -1,6 +1,6 @@
 # ccperdst-lab/openclaw-monitor
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 12 · JavaScript · 推送 2026-04-11 · [GitHub](https://github.com/ccperdst-lab/openclaw-monitor) · [官网](https://github.com/ccperdst-lab/openclaw-monitor) · 组织维护 · 中文 README
 
 **OpenClaw AI agent 的实时 3D 可视化监控面板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ccperdst-lab/openclaw-monitor 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

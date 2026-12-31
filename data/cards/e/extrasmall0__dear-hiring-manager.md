@@ -1,6 +1,6 @@
 # extrasmall0/dear-hiring-manager
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 114 · MIT · 推送 2026-07-15 · [GitHub](https://github.com/extrasmall0/dear-hiring-manager) · 个人维护
 
 **本地运行的任务申请自动填写插件：按简历填表并起草求职信**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "extrasmall0/dear-hiring-manager 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
     y-axis "stars" 112 --> 115
     line [113, 114, 114]
 ```
 
-2026-11-30 113 → 2026-12-29 114（+1）
+2026-12-01 113 → 2026-12-31 114（+1）
 
 
 ---

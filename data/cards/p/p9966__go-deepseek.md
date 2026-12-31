@@ -1,6 +1,6 @@
 # p9966/go-deepseek
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Go · MIT · 推送 2026-04-24 · [GitHub](https://github.com/p9966/go-deepseek) · [官网](https://pkg.go.dev/github.com/p9966/go-deepseek) · 个人维护
 
 **面向 Go 开发者的 DeepSeek 兼容 API 客户端库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "p9966/go-deepseek 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

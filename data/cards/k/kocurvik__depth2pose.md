@@ -1,6 +1,6 @@
 # kocurvik/depth2pose
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Python · 推送 2026-11-18 · [GitHub](https://github.com/kocurvik/depth2pose) · [官网](https://kocurvik.github.io/depth2pose/) · 组织维护
 
 **科研评测基准：无需深度真值即可评估单目深度估计模型**
 
@@ -46,12 +46,12 @@ NeurIPS 2026 论文的评测代码库，提供 D2P 基准：借助 RePoseD 框�
 ```mermaid
 xychart-beta
     title "kocurvik/depth2pose 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

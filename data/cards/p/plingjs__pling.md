@@ -1,6 +1,6 @@
 # plingjs/pling
 
-⭐ 122 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/plingjs/pling) · [官网](https://plingjs.dev) · 组织维护 · 中文 README
+⭐ 122 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/plingjs/pling) · [官网](https://plingjs.dev) · 组织维护 · 中文 README
 
 **给现有 Web 应用声明式接入 AI 助手的框架**
 
@@ -46,12 +46,12 @@ Pling 通过声明式方式向既有 Web 应用添加 AI 助手：开发者声�
 ```mermaid
 xychart-beta
     title "plingjs/pling 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-20", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 121 --> 127
     line [126, 123, 122, 122]
 ```
 
-2026-12-01 126 → 2026-12-30 122（-4）
+2026-12-02 126 → 2026-12-31 122（-4）
 
 
 ---

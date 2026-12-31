@@ -1,6 +1,6 @@
 # PRoX2011/PRoX-AI
 
-⭐ 160 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/PRoX2011/PRoX-AI) · 个人维护
+⭐ 185 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/PRoX2011/PRoX-AI) · 个人维护
 
 **在单张消费级 GPU 上从零训练小型 LLM 的训练与推理代码库**
 
@@ -40,6 +40,18 @@
 > L3: Minimal PyTorch training and inference codebase for small LLMs trained from scratch on a single consumer GPU (8 GB+ 
 > L9: |Fluorite|151M|1,024|Base chat model (very dumb)|docs/FLUORITE.md|
 > L16: Requires Python 3.10+. Training needs an 8 GB+ CUDA GPU; inference runs on GPU or CPU.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PRoX2011/PRoX-AI 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 158 --> 187
+    line [160, 185]
+```
+
+2026-12-30 160 → 2026-12-31 185（+25）
 
 
 ---

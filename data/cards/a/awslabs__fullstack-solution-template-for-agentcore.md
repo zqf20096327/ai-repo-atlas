@@ -1,6 +1,6 @@
 # awslabs/fullstack-solution-template-for-agentcore
 
-⭐ 617 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/awslabs/fullstack-solution-template-for-agentcore) · [官网](https://aws.amazon.com/bedrock/agentcore/) · 组织维护
+⭐ 618 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/awslabs/fullstack-solution-template-for-agentcore) · [官网](https://aws.amazon.com/bedrock/agentcore/) · 组织维护
 
 **在 AWS Bedrock AgentCore 上快速部署全栈 agent 应用的模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "awslabs/fullstack-solution-template-for-agentcore 星数(近 11 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-25", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 610 --> 618
-    line [611, 612, 613, 614, 615, 614, 613, 615, 616, 617, 617]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-25", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 610 --> 619
+    line [611, 612, 613, 614, 615, 614, 613, 615, 616, 617, 618]
 ```
 
-2026-12-01 611 → 2026-12-30 617（+6）
+2026-12-02 611 → 2026-12-31 618（+7）
 
 
 ---

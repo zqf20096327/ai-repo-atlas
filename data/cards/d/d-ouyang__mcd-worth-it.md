@@ -1,6 +1,6 @@
 # d-ouyang/mcd-worth-it
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 97 · HTML · MIT · 推送 2026-10-13 · [GitHub](https://github.com/d-ouyang/mcd-worth-it) · [官网](https://github.com/d-ouyang/mcd-worth-it/) · 个人维护 · 中文 README
 
 **麦当劳 MCP 权益精算 Skill：按档口与账户权益实时核价点单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "d-ouyang/mcd-worth-it 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 96 --> 107
     line [105, 106, 99, 97, 97]
 ```
 
-2026-11-30 105 → 2026-12-29 97（-8）
+2026-12-01 105 → 2026-12-31 97（-8）
 
 
 ---

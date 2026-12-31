@@ -1,6 +1,6 @@
 # keishihara/flow-matching
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 133 · Python · NOASSERTION · 推送 2026-01-18 · [GitHub](https://github.com/keishihara/flow-matching) · 个人维护
 
 **Flow Matching 论文的 PyTorch 实现，含 CFM 与 Reflow 训练**
 
@@ -11,7 +11,7 @@ PyTorch 实现 Flow Matching for Generative Modeling 论文的方法：支持 Co
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ PyTorch 实现 Flow Matching for Generative Modeling 论文的方法：支持 Co
 ```mermaid
 xychart-beta
     title "keishihara/flow-matching 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 130 --> 133
-    line [131, 132, 131, 132, 132]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 130 --> 134
+    line [131, 132, 131, 132, 133]
 ```
 
-2026-11-30 131 → 2026-12-29 132（+1）
+2026-12-01 131 → 2026-12-31 133（+2）
 
 
 ---

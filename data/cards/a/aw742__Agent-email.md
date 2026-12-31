@@ -1,6 +1,6 @@
 # aw742/Agent-email
 
-⭐ 3 · Python · MIT-0 · 推送 2026-12-16 · [GitHub](https://github.com/aw742/Agent-email) · [官网](https://axelwinter.com/) · 个人维护
+⭐ 4 · Python · MIT-0 · 推送 2026-12-16 · [GitHub](https://github.com/aw742/Agent-email) · [官网](https://axelwinter.com/) · 个人维护
 
 **给 AI agent 配独立邮箱的零依赖 Python 邮件客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aw742/Agent-email 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-19", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-19 3 → 2026-12-30 3（+0）
+2026-12-19 3 → 2026-12-31 4（+1）
 
 
 ---

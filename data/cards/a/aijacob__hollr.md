@@ -1,6 +1,6 @@
 # aijacob/hollr
 
-⭐ 5 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aijacob/hollr) · 个人维护
+⭐ 5 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/aijacob/hollr) · 个人维护
 
 **自托管全渠道客服工单台，内置可执行操作的 AI 助手**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aijacob/hollr 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-30"]
+    title "aijacob/hollr 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-12-24 3 → 2026-12-30 5（+2）
+2026-12-24 3 → 2026-12-31 5（+2）
 
 
 ---

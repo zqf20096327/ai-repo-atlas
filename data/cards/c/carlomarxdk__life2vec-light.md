@@ -1,6 +1,6 @@
 # carlomarxdk/life2vec-light
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 60 · Python · MIT · 推送 2026-04-03 · [GitHub](https://github.com/carlomarxdk/life2vec-light) · [官网](https://life2vec.dk) · 个人维护
 
 **life2vec 生命轨迹 Transformer 模型的轻量实现与示例**
 
@@ -11,7 +11,7 @@ life2vec 论文（Using Sequences of Life-events to Predict Human Lives）模型
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ life2vec 论文（Using Sequences of Life-events to Predict Human Lives）模型
 ```mermaid
 xychart-beta
     title "carlomarxdk/life2vec-light 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 59 --> 61
     line [60, 60]
 ```
 
-2026-11-30 60 → 2026-12-29 60（+0）
+2026-12-01 60 → 2026-12-31 60（+0）
 
 
 ---

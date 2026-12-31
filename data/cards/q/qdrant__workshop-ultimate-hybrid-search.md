@@ -1,6 +1,6 @@
 # qdrant/workshop-ultimate-hybrid-search
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 50 · Jupyter Notebook · 推送 2026-09-02 · [GitHub](https://github.com/qdrant/workshop-ultimate-hybrid-search) · 组织维护
 
 **Qdrant 混合检索实战教程：用 Query API 构建并评测混合搜索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qdrant/workshop-ultimate-hybrid-search 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-30 50 → 2026-12-29 50（+0）
+2026-12-01 50 → 2026-12-31 50（+0）
 
 
 ---

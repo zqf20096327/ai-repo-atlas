@@ -1,6 +1,6 @@
 # zhengxinlan1995-code/Atelier-Canvas
 
-⭐ 74 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zhengxinlan1995-code/Atelier-Canvas) · 个人维护 · 中文 README
+⭐ 140 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/zhengxinlan1995-code/Atelier-Canvas) · 个人维护 · 中文 README
 
 **面向 AIGC 创作者的 AI 无限画布桌面创作工作室**
 
@@ -41,6 +41,18 @@
 > L64: **Atelier Canvas**（Atelier 1.4）是一款基于 **Tauri 2 + React + TypeScript + Three.js** 构建的跨平台桌面端多模态创作工作室。它将**无限节点画布**、**内
 > L99: - **对话与推理**：OpenAI、Anthropic Claude、Google Gemini、DeepSeek、Kimi、GLM、Qwen、Grok、Xiaomi MiMo、OpenRouter、Runware、Runnin
 > L124: - **Rust** >= 1.77.2（桌面端 Tauri 编译需要，可通过 rustup 安装）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhengxinlan1995-code/Atelier-Canvas 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 68 --> 146
+    line [74, 140]
+```
+
+2026-12-30 74 → 2026-12-31 140（+66）
 
 
 ---

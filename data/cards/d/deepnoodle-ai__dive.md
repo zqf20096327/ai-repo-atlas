@@ -1,6 +1,6 @@
 # deepnoodle-ai/dive
 
-⭐ 133 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/deepnoodle-ai/dive) · [官网](https://deepnoodle.ai) · 组织维护
+⭐ 133 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/deepnoodle-ai/dive) · [官网](https://deepnoodle.ai) · 组织维护
 
 **Go 开发者的 AI agent 构建库：多模型接入与工具调用循环**
 
@@ -46,12 +46,12 @@ Go 语言 agent 构建库，提供三层能力：统一接入 8+ LLM 提供商�
 ```mermaid
 xychart-beta
     title "deepnoodle-ai/dive 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-31"]
     y-axis "stars" 131 --> 134
     line [133, 132, 133, 132, 133, 133]
 ```
 
-2026-12-01 133 → 2026-12-30 133（+0）
+2026-12-02 133 → 2026-12-31 133（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # masterleopold/book-capture
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-07-26 · [GitHub](https://github.com/masterleopold/book-capture) · [官网](https://github.com/masterleopold/book-capture) · 个人维护
 
 **Claude Code 插件：从 Kindle/Apple Books/PDF 截图取书并生成结构化 Markdown**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "masterleopold/book-capture 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-25", "2026-12-31"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-11-30 15 → 2026-12-29 17（+2）
+2026-12-01 15 → 2026-12-31 17（+2）
 
 
 ---

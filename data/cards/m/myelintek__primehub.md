@@ -1,6 +1,6 @@
 # myelintek/primehub
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 411 · Shell · Apache-2.0 · 推送 2026-01-13 · [GitHub](https://github.com/myelintek/primehub) · [官网](https://docs.primehub.io) · 组织维护
 
 **Kubernetes 上的开源 MLOps 平台，面向团队提供 ML 基础设施**
 
@@ -11,7 +11,7 @@ PrimeHub Community Edition 是构建在 Kubernetes 之上的机器学习基础�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ PrimeHub Community Edition 是构建在 Kubernetes 之上的机器学习基础�
 ```mermaid
 xychart-beta
     title "myelintek/primehub 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 409 --> 412
     line [410, 411, 411]
 ```
 
-2026-11-30 410 → 2026-12-29 411（+1）
+2026-12-01 410 → 2026-12-31 411（+1）
 
 
 ---

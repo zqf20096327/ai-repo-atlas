@@ -1,6 +1,6 @@
 # ThomasBury/arfs
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 146 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ThomasBury/arfs) · 个人维护
 
 **Python 特征选择库：为 ML 建模筛出全部相关特征**
 
@@ -11,7 +11,7 @@ ARFS 是一个 Python 特征选择库，实现 All Relevant Feature Selection �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ ARFS 是一个 Python 特征选择库，实现 All Relevant Feature Selection �
 ```mermaid
 xychart-beta
     title "ThomasBury/arfs 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 144 --> 147
     line [145, 146, 146]
 ```
 
-2026-11-30 145 → 2026-12-29 146（+1）
+2026-12-01 145 → 2026-12-31 146（+1）
 
 
 ---

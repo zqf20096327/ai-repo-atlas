@@ -1,6 +1,6 @@
 # liuyanqun0815/langgraph_fly_base
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 46 · Python · Apache-2.0 · 推送 2026-09-20 · [GitHub](https://github.com/liuyanqun0815/langgraph_fly_base) · 个人维护 · 中文 README
 
 **基于 LangGraph 的智能贷款销售客服工作流应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liuyanqun0815/langgraph_fly_base 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 44 --> 47
     line [45, 46, 46]
 ```
 
-2026-11-30 45 → 2026-12-29 46（+1）
+2026-12-01 45 → 2026-12-31 46（+1）
 
 
 ---

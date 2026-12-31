@@ -42,6 +42,18 @@ C++/OpenGL 实现的实时桌面伴侣：卡通着色 3D 角色通过本地语�
 > L113: Voice chat uses two services: DeepSeek for replies and Fish Audio for her voice. Get keys at platform.deepseek.com
 > L11: 1. Download `compAInion-Setup-<version>.exe` from the release and run it. It installs for your user only (no admini
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hindsighttt/compAInion 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3cf1f6883ca1` · [字段定义](../../DATASET.md)*

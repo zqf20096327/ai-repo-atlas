@@ -1,6 +1,6 @@
 # erans/navaris
 
-⭐ 12 · Go · Apache-2.0 · 推送 2026-08-07 · [GitHub](https://github.com/erans/navaris) · 个人维护
+⭐ 12 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/erans/navaris) · 个人维护
 
 **沙箱控制平面：统一 API 管理 Incus 容器与 Firecracker microVM**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "erans/navaris 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-01 11 → 2026-12-30 12（+1）
+2026-12-02 11 → 2026-12-31 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # unitagain/WenShape
 
-⭐ 420 · Python · NOASSERTION · 推送 2026-10-03 · [GitHub](https://github.com/unitagain/WenShape) · [官网](https://wenshape.cn) · 个人维护 · 中文 README
+⭐ 421 · Python · NOASSERTION · 推送 2026-10-03 · [GitHub](https://github.com/unitagain/WenShape) · [官网](https://wenshape.cn) · 个人维护 · 中文 README
 
 **面向中长篇小说创作的智能体写作系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "unitagain/WenShape 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-18", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-18", "2026-12-31"]
     y-axis "stars" 419 --> 423
-    line [420, 421, 422, 421, 420, 420]
+    line [420, 421, 422, 421, 420, 421]
 ```
 
-2026-12-01 420 → 2026-12-30 420（+0）
+2026-12-02 420 → 2026-12-31 421（+1）
 
 
 ---

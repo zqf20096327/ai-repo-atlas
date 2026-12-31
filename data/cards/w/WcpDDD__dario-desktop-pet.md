@@ -1,6 +1,6 @@
 # WcpDDD/dario-desktop-pet
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/WcpDDD/dario-desktop-pet) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/WcpDDD/dario-desktop-pet) · 个人维护 · 中文 README
 
 **macOS/Windows Live2D 桌宠：可视化监听本机 AI Coding Agent 任务并秒切会话**
 
@@ -40,6 +40,18 @@
 > L3: > 一款基于 **Tauri v2 + Live2D + Rust** 的 **macOS & Windows** AI Agent 桌面宠物：统一监听本机所有主流 AI Coding Agent 的任务开始与完成，用“吞进西瓜肚 
 > L29: ### 3. 插件化接入 9 大主流 Agent + 自定义扩展
 > L22: - **🥁 达里奥太鼓达人摸鱼模式（v0.5.0 新增）**：点脚下 **`🥁 太鼓`** 或托盘菜单随时开启！支持 **`F/J`（咚·敲屁股）/`D/K`（咔·敲鼓边）** 四键音游手感与**纯鼠标敲屁股/右键敲边**防社死伪
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "WcpDDD/dario-desktop-pet 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

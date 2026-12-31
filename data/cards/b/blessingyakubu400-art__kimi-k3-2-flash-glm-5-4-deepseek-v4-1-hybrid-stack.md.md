@@ -1,6 +1,6 @@
 # blessingyakubu400-art/kimi-k3-2-flash-glm-5-4-deepseek-v4-1-hybrid-stack.md
 
-⭐ 6 · 推送 2026-12-29 · [GitHub](https://github.com/blessingyakubu400-art/kimi-k3-2-flash-glm-5-4-deepseek-v4-1-hybrid-stack.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 13 · 推送 2026-12-29 · [GitHub](https://github.com/blessingyakubu400-art/kimi-k3-2-flash-glm-5-4-deepseek-v4-1-hybrid-stack.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向小白的国内外 AI 模型混搭省钱工作流教程与预算账本**
 
@@ -39,6 +39,18 @@
 > L2: 国产低价长文本模型（Kimi K3.2 Flash、GLM-5.4、DeepSeek-V4.1）和海外旗舰 AI（ChatGPT、Claude、Midjourney）各自擅长什么？用一张真实场景对照表和月度预算算账，教小白搭一套最省
 > L3: # 国产模型这么便宜，还要开海外 AI 会员吗？2026 混搭省钱工作流与预算账本
 > L15: ## 一、任务怎么拆？国内外模型分工对照表
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "blessingyakubu400-art/kimi-k3-2-flash-glm-5-4-deepseek-v4-1-hybrid-stack.md 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 5 --> 14
+    line [6, 13]
+```
+
+2026-12-30 6 → 2026-12-31 13（+7）
 
 
 ---

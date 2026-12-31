@@ -1,6 +1,6 @@
 # Nathanw1014/strix-halo-llamacpp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 233 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/Nathanw1014/strix-halo-llamacpp) · 个人维护
 
 **面向 AMD Strix Halo 的 llama.cpp 优化构建：FA 与 MoE-prefill 修复**
 
@@ -11,7 +11,7 @@ llama.cpp 的下游分叉，为 AMD Strix Halo（Ryzen AI Max+ 395 / gfx1151）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ llama.cpp 的下游分叉，为 AMD Strix Halo（Ryzen AI Max+ 395 / gfx1151）�
 ```mermaid
 xychart-beta
     title "Nathanw1014/strix-halo-llamacpp 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-18", "2026-12-24", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-18", "2026-12-24", "2026-12-25", "2026-12-31"]
     y-axis "stars" 228 --> 234
     line [229, 230, 231, 230, 231, 232, 233, 233]
 ```
 
-2026-11-30 229 → 2026-12-29 233（+4）
+2026-12-01 229 → 2026-12-31 233（+4）
 
 
 ---

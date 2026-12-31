@@ -1,6 +1,6 @@
 # 09Catho/axon
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · JavaScript · 推送 2026-05-19 · [GitHub](https://github.com/09Catho/axon) · 个人维护
 
 **GPT-2 生成过程的实时 3D 可视化：逐 token 呈现 SAE 特征激活**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "09Catho/axon 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

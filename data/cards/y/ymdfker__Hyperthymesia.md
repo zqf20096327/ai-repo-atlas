@@ -1,6 +1,6 @@
 # ymdfker/Hyperthymesia
 
-⭐ 4 · Python · 推送 2026-11-24 · [GitHub](https://github.com/ymdfker/Hyperthymesia) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 AI agent 的跨会话长期记忆工具（MCP+钩子）**
 

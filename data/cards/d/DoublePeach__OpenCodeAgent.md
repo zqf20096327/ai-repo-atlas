@@ -1,6 +1,6 @@
 # DoublePeach/OpenCodeAgent
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 11 · TypeScript · 推送 2026-04-03 · [GitHub](https://github.com/DoublePeach/OpenCodeAgent) · 组织维护 · 中文 README
 
 **开源终端 AI 编程助手 CLI，可接多厂商模型与本地部署**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DoublePeach/OpenCodeAgent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

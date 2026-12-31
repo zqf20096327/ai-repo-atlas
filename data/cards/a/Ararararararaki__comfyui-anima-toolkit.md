@@ -1,6 +1,6 @@
 # Ararararararaki/comfyui-anima-toolkit
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 47 · JavaScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Ararararararaki/comfyui-anima-toolkit) · [官网](https://ararararararaki.github.io/comfyui-anima-toolkit/) · 个人维护 · 中文 README
 
 **ComfyUI 的 Anima/SD 一体化工具包：LoRA 管理与出图辅助**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点包加内置网页面板，覆盖五类日常操作：批
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ ComfyUI 自定义节点包加内置网页面板，覆盖五类日常操作：批
 ```mermaid
 xychart-beta
     title "Ararararararaki/comfyui-anima-toolkit 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-18", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 41 --> 47
-    line [42, 43, 44, 45, 46, 46]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-18", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 41 --> 48
+    line [42, 43, 44, 45, 46, 47]
 ```
 
-2026-11-30 42 → 2026-12-29 46（+4）
+2026-12-01 42 → 2026-12-31 47（+5）
 
 
 ---

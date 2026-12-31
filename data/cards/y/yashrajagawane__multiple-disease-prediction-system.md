@@ -1,6 +1,6 @@
 # yashrajagawane/multiple-disease-prediction-system
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · 推送 2026-07-28 · [GitHub](https://github.com/yashrajagawane/multiple-disease-prediction-system) · [官网](https://medical-risk-analyzer-yash.streamlit.app) · 个人维护
 
 **预测 5 种疾病风险的 Streamlit 医疗 Web 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yashrajagawane/multiple-disease-prediction-system 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

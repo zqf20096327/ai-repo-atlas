@@ -1,6 +1,6 @@
 # google-deepmind/long-form-factuality
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 701 · Python · NOASSERTION · 推送 2026-06-18 · [GitHub](https://github.com/google-deepmind/long-form-factuality) · [官网](https://arxiv.org/abs/2403.18802) · 组织维护
 
 **LLM 长文本事实性基准：LongFact 提示集与 SAFE 评估器**
 
@@ -11,7 +11,7 @@ Google DeepMind 论文 Long-form factuality in large language models 的官方�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Google DeepMind 论文 Long-form factuality in large language models 的官方�
 ```mermaid
 xychart-beta
     title "google-deepmind/long-form-factuality 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 697 --> 701
-    line [699, 700, 699, 698, 699, 699]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 697 --> 702
+    line [699, 700, 699, 698, 699, 701]
 ```
 
-2026-11-30 699 → 2026-12-29 699（+0）
+2026-12-01 699 → 2026-12-31 701（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # neokrasav4ik/aibrush
 
-⭐ 191 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/neokrasav4ik/aibrush) · 个人维护 · 中文 README
+⭐ 190 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/neokrasav4ik/aibrush) · 个人维护 · 中文 README
 
 **供 AI 模型逐笔作画的 Python 绘画引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "neokrasav4ik/aibrush 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-24", "2026-12-28", "2026-12-30"]
+    title "neokrasav4ik/aibrush 星数(近 6 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-24", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 186 --> 192
-    line [187, 188, 189, 190, 191]
+    line [187, 188, 189, 190, 191, 190]
 ```
 
-2026-12-21 187 → 2026-12-30 191（+4）
+2026-12-21 187 → 2026-12-31 190（+3）
 
 
 ---

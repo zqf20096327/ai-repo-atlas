@@ -41,6 +41,18 @@
 > L72: > **想按自己的需求深度魔改？**（如新增飞书/企微推送、改打分权重、换行业监测或接入个人 Obsidian 笔记去重）请直接查看 **二次改造与 AI 魔改指南（CUSTOMIZE.md）**，内含文件地图和 5 段开箱即用的
 > L126: 让 Claude Code、Codex、Antigravity 或 WorkBuddy 读取 SKILL.md，并指定雷达目录。例如：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wangge-dev/github-radar 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ffeafa2387b8` · [字段定义](../../DATASET.md)*

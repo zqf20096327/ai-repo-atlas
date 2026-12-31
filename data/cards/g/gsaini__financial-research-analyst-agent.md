@@ -1,6 +1,6 @@
 # gsaini/financial-research-analyst-agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 70 · Python · NOASSERTION · 推送 2026-05-13 · [GitHub](https://github.com/gsaini/financial-research-analyst-agent) · [官网](https://financial-agents-ai.streamlit.app) · 个人维护
 
 **多智能体股票研究系统：11 个分析 agent 生成投资分析报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gsaini/financial-research-analyst-agent 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
-    y-axis "stars" 67 --> 70
-    line [68, 69, 69]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
+    y-axis "stars" 67 --> 71
+    line [68, 69, 70]
 ```
 
-2026-11-30 68 → 2026-12-29 69（+1）
+2026-12-01 68 → 2026-12-31 70（+2）
 
 
 ---

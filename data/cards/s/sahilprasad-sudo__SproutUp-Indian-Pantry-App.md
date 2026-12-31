@@ -1,6 +1,6 @@
 # sahilprasad-sudo/SproutUp-Indian-Pantry-App
 
-⭐ 12 · Swift · 推送 2026-12-29 · [GitHub](https://github.com/sahilprasad-sudo/SproutUp-Indian-Pantry-App) · [官网](https://apps.apple.com/us/app/sproutup/id6834938763) · 个人维护
+⭐ 14 · Swift · 推送 2026-12-29 · [GitHub](https://github.com/sahilprasad-sudo/SproutUp-Indian-Pantry-App) · [官网](https://apps.apple.com/us/app/sproutup/id6834938763) · 个人维护
 
 **面向印度家庭的 AI iOS 厨房与储物清单应用**
 
@@ -41,6 +41,18 @@ SwiftUI 原生 iOS 应用，面向印度家庭：以对话方式输入 Hinglish 
 > L3: **AI-powered kitchen, pantry, and social cooking app for Indian households, built natively for iOS.**
 > L18: - **AI Prompt-Chaining Layer (`Sprout/AI/`):**
 > L47: |AI|OpenAI (`gpt-4o-mini`) and Gemini via a custom LangChain-style chain|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sahilprasad-sudo/SproutUp-Indian-Pantry-App 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 11 --> 15
+    line [12, 14]
+```
+
+2026-12-30 12 → 2026-12-31 14（+2）
 
 
 ---

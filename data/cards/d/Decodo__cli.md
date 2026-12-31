@@ -1,6 +1,6 @@
 # Decodo/cli
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Decodo/cli) · [官网](https://decodo.com/scraping/web) · 组织维护
 
 **开发者用 CLI：在终端抓取网页与搜索数据供自动化与 AI agent 调用**
 
@@ -11,7 +11,7 @@ Decodo Web Data API 的官方命令行客户端：把 scrape、search、map、cr
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Decodo Web Data API 的官方命令行客户端：把 scrape、search、map、cr
 ```mermaid
 xychart-beta
     title "Decodo/cli 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-10", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-20", "2026-12-31"]
     y-axis "stars" 12 --> 17
     line [13, 14, 15, 16, 16]
 ```
 
-2026-11-30 13 → 2026-12-29 16（+3）
+2026-12-01 13 → 2026-12-31 16（+3）
 
 
 ---

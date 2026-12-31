@@ -1,6 +1,6 @@
 # Devinterview-io/decision-tree-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 16 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/decision-tree-interview-questions) · 组织维护
 
 **决策树机器学习面试题与答案合集（60 题）**
 
@@ -45,12 +45,12 @@ Devinterview.io 维护的决策树主题面试题仓库，以问答形式覆盖�
 ```mermaid
 xychart-beta
     title "Devinterview-io/decision-tree-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

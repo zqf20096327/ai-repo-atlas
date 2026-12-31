@@ -1,6 +1,6 @@
 # SaptakBhoumik/TinyVision
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · Jupyter Notebook · CC-BY-SA-4.0 · 推送 2026-05-04 · [GitHub](https://github.com/SaptakBhoumik/TinyVision) · 个人维护
 
 **超轻量图像分类模型研究项目：极小参数量CNN实验**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC-BY-SA-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SaptakBhoumik/TinyVision 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L5:  An open-source AI presentation maker, and a free alternative to Gamma.
 > L44: On Windows, Mac or Linux, with Docker:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Deepnar/forge 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-30 18 → 2026-12-31 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ab1279a0eca1` · [字段定义](../../DATASET.md)*

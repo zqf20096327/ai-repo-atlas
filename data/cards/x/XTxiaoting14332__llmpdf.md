@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "XTxiaoting14332/llmpdf 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 3 --> 8
-    line [4, 7, 7]
+    title "XTxiaoting14332/llmpdf 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
 ```
 
-2026-12-01 4 → 2026-12-30 7（+3）
+2026-12-02 7 → 2026-12-31 7（+0）
 
 
 ---

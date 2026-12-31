@@ -1,6 +1,6 @@
 # davanstrien/saturate
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 63 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/davanstrien/saturate) · 个人维护
 
 **面向数据集的批量推理库：输入行，经 OpenAI 兼容端点，输出可断点续写的 Parquet**
 
@@ -11,7 +11,7 @@ Python 库，提供对任意 OpenAI 兼容端点的批量推理：自适应并�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Python 库，提供对任意 OpenAI 兼容端点的批量推理：自适应并�
 ```mermaid
 xychart-beta
     title "davanstrien/saturate 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-19", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 58 --> 63
-    line [59, 60, 61, 62, 62]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-19", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 58 --> 64
+    line [59, 60, 61, 62, 63]
 ```
 
-2026-11-30 59 → 2026-12-29 62（+3）
+2026-12-01 59 → 2026-12-31 63（+4）
 
 
 ---

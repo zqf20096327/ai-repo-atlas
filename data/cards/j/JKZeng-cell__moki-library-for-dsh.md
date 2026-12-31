@@ -1,6 +1,6 @@
 # JKZeng-cell/moki-library-for-dsh
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 37 · JavaScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/JKZeng-cell/moki-library-for-dsh) · [官网](https://github.com/JKZeng-cell/moki-library-for-dsh#readme) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 的本地文件库插件：文件管理与 AI 选区协同编辑**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）桌面端的社区插件，在对话旁提供本地文�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）桌面端的社区插件，在对话旁提供本地文�
 ```mermaid
 xychart-beta
     title "JKZeng-cell/moki-library-for-dsh 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-31"]
     y-axis "stars" 33 --> 39
     line [34, 35, 36, 38, 37, 37]
 ```
 
-2026-11-30 34 → 2026-12-29 37（+3）
+2026-12-01 34 → 2026-12-31 37（+3）
 
 
 ---

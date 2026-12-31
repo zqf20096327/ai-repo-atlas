@@ -1,6 +1,6 @@
 # lias-laboratory/biogitom
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 16 · Jupyter Notebook · MIT · 推送 2026-07-09 · [GitHub](https://github.com/lias-laboratory/biogitom) · 组织维护
 
 **生物医学本体匹配系统：GIT 混合模型生成概念映射**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lias-laboratory/biogitom 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

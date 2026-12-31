@@ -1,6 +1,6 @@
 # yyexee/pyrit
 
-⭐ 207 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/yyexee/pyrit) · [官网](https://yyexee.github.io/pyrit/) · 组织维护
+⭐ 206 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/yyexee/pyrit) · [官网](https://yyexee.github.io/pyrit/) · 组织维护
 
 **给安全团队的生成式 AI 红队测试工具包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yyexee/pyrit 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    title "yyexee/pyrit 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 0 --> 226
-    line [11, 207]
+    line [11, 207, 206]
 ```
 
-2026-12-28 11 → 2026-12-30 207（+196）
+2026-12-28 11 → 2026-12-31 206（+195）
 
 
 ---

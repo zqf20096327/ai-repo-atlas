@@ -1,6 +1,6 @@
 # vllm-project/vvm
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/vllm-project/vvm) · 组织维护
 
 **为 vLLM 用户管理多版本隔离环境并即时切换的版本管理器**
 
@@ -11,7 +11,7 @@ vvm 是 vLLM 的版本管理工具：为每个版本创建独立 Python venv（�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ vvm 是 vLLM 的版本管理工具：为每个版本创建独立 Python venv（�
 ```mermaid
 xychart-beta
     title "vllm-project/vvm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # tinyfizz/fizzjs
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/tinyfizz/fizzjs) · [官网](https://fizzjs.tinyfizz.com) · 组织维护 · 中文 README
+⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/tinyfizz/fizzjs) · [官网](https://fizzjs.tinyfizz.com) · 组织维护 · 中文 README
 
 **面向 AI 编码代理与 H5/小游戏团队的轻量 2D 游戏引擎**
 
@@ -40,6 +40,18 @@
 > L27: 1. **AI Coding Agents & AI-Driven Creators (Claude, Cursor, Antigravity, ChatGPT)**
 > L36:  - **Contract-safe zero-DOM core**: `fizzjs/core`, `fizzjs/2d`, and `fizzjs/juice` never touch `window`, `document`
 > L37:  - **Portable host architecture**: Swap `HostAdapter` without rewriting gameplay logic — from browsers and headless
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tinyfizz/fizzjs 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

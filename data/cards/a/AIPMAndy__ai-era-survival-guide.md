@@ -1,6 +1,6 @@
 # AIPMAndy/ai-era-survival-guide
 
-⭐ 16 · HTML · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AIPMAndy/ai-era-survival-guide) · [官网](https://aipmandy.github.io/ai-era-survival-guide/) · 个人维护 · 中文 README
+⭐ 16 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/AIPMAndy/ai-era-survival-guide) · [官网](https://aipmandy.github.io/ai-era-survival-guide/) · 个人维护 · 中文 README
 
 **给中国职场人的 2027—2029 AI 生存攻略与岗位 AI 用法指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AIPMAndy/ai-era-survival-guide 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-31"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-12-01 15 → 2026-12-30 16（+1）
+2026-12-02 15 → 2026-12-31 16（+1）
 
 
 ---

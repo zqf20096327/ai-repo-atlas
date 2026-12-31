@@ -1,6 +1,6 @@
 # probabl-ai/skore-skills
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 156 · Python · BSD-3-Clause · 推送 2026-12-28 · [GitHub](https://github.com/probabl-ai/skore-skills) · [官网](https://probabl-ai.github.io/skore-skills/) · 组织维护
 
 **为 AI agent 提供表格数据科学方法论技能集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "probabl-ai/skore-skills 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 149 --> 156
-    line [150, 151, 153, 154, 155, 155]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 149 --> 157
+    line [150, 151, 153, 154, 155, 156]
 ```
 
-2026-11-30 150 → 2026-12-29 155（+5）
+2026-12-01 150 → 2026-12-31 156（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # eulogik/TinyDoc-VLM
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/eulogik/TinyDoc-VLM) · [官网](https://huggingface.co/spaces/eulogik/TinyDoc-VLM) · 个人维护
 
 **本地运行的收据/发票抽取 SDK，输出带证据引文的 JSON**
 
@@ -11,7 +11,7 @@ TinyDoc 是开源 Python SDK 与 CLI，将收据和发票图像转换为 schema 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ TinyDoc 是开源 Python SDK 与 CLI，将收据和发票图像转换为 schema 
 ```mermaid
 xychart-beta
     title "eulogik/TinyDoc-VLM 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

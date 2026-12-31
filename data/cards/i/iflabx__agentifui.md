@@ -1,6 +1,6 @@
 # iflabx/agentifui
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/iflabx/agentifui) · [官网](https://www.agentifui.com) · 组织维护
 
 **面向企业的 Dify/LangChain 应用统一 Web UI**
 
@@ -11,7 +11,7 @@ AgentifUI 是一个面向企业场景的开源 Agent 前端 UI，服务于已有
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ AgentifUI 是一个面向企业场景的开源 Agent 前端 UI，服务于已有
 ```mermaid
 xychart-beta
     title "iflabx/agentifui 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-30 36 → 2026-12-29 36（+0）
+2026-12-01 36 → 2026-12-31 36（+0）
 
 
 ---

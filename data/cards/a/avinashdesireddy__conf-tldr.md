@@ -1,6 +1,6 @@
 # avinashdesireddy/conf-tldr
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/avinashdesireddy/conf-tldr) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/avinashdesireddy/conf-tldr) · 个人维护
 
 **KubeCon 等 AI 演讲摘要数据集，可经 MCP 供 agent 查询**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "avinashdesireddy/conf-tldr 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-30"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-19", "2026-12-31"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-19 4 → 2026-12-30 4（+0）
+2026-12-19 4 → 2026-12-31 5（+1）
 
 
 ---

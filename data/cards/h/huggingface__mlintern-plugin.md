@@ -1,6 +1,6 @@
 # huggingface/mlintern-plugin
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · JavaScript · 推送 2026-04-26 · [GitHub](https://github.com/huggingface/mlintern-plugin) · 组织维护
 
 **在 Claude Code 中调用 HF ML Intern agent 的插件**
 
@@ -45,12 +45,12 @@ Hugging Face 的 Claude Code 插件，把开源 ML 工程师 agent「ML Intern�
 ```mermaid
 xychart-beta
     title "huggingface/mlintern-plugin 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-31 12（+1）
 
 
 ---

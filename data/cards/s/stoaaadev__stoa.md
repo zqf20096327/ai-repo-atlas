@@ -1,6 +1,6 @@
 # stoaaadev/stoa
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-05-20 · [GitHub](https://github.com/stoaaadev/stoa) · [官网](https://x.com/stoaframework) · 个人维护
 
 **面向自主运行的多智能体群体框架，7 个 agent 共享 mesh 通信**
 
@@ -11,7 +11,7 @@ TypeScript 实现的多智能体群体框架：7 个分工 agent（侦察、分�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ TypeScript 实现的多智能体群体框架：7 个分工 agent（侦察、分�
 ```mermaid
 xychart-beta
     title "stoaaadev/stoa 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

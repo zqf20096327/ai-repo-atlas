@@ -1,6 +1,6 @@
 # GEJ1/Recursos-neuro
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 254 · MIT · 推送 2026-03-23 · [GitHub](https://github.com/GEJ1/Recursos-neuro) · 个人维护
 
 **认知/计算神经科学免费学习资源清单（西英双语）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GEJ1/Recursos-neuro 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 252 --> 254
-    line [253, 253]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 252 --> 255
+    line [253, 254]
 ```
 
-2026-11-30 253 → 2026-12-29 253（+0）
+2026-12-01 253 → 2026-12-31 254（+1）
 
 
 ---

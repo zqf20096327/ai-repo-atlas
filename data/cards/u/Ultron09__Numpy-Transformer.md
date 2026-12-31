@@ -1,6 +1,6 @@
 # Ultron09/Numpy-Transformer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Python · 推送 2026-10-13 · [GitHub](https://github.com/Ultron09/Numpy-Transformer) · [官网](https://docs.airbornehrs.in/) · 个人维护
 
 **纯 NumPy 从零实现 GPT 的教学项目**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Ultron09/Numpy-Transformer 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-23 10 → 2026-12-29 11（+1）
+2026-12-23 10 → 2026-12-31 11（+1）
 
 
 ---

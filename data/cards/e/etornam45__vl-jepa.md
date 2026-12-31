@@ -1,6 +1,6 @@
 # etornam45/vl-jepa
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Python · 推送 2026-01-18 · [GitHub](https://github.com/etornam45/vl-jepa) · 个人维护
 
 **VL-JEPA 自监督学习架构的复现实现（DINOv3+EmbeddingGemma）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "etornam45/vl-jepa 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

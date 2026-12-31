@@ -1,6 +1,6 @@
 # HuszarosMark/flintbox
 
-⭐ 4 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/HuszarosMark/flintbox) · [官网](https://github.com/HuszarosMark/flintbox/releases/latest) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/HuszarosMark/flintbox) · [官网](https://github.com/HuszarosMark/flintbox/releases/latest) · 个人维护
 
 **Windows 本地运行/微调/构建开源大模型的桌面套件**
 
@@ -41,6 +41,18 @@
 > L36: |**Flintbox**|*Use.* An agent for local models that works on your files: tool calling, MCP connectors, skills, suba
 > L39: |**Flintbox Model Builder**|*Adapt and build.* QLoRA, LoRA, DoRA, full fine-tuning, continued pretraining, DPO, ORP
 > L40: |**Flintbox Serve**|*Serve.* A model server for the other computers on the network: access keys with limits, a fair
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HuszarosMark/flintbox 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
 
 
 ---

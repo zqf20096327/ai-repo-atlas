@@ -46,12 +46,12 @@ Erlang/OTP 实现通信层（每个实体是 Cowboy HTTP 服务），worker 通�
 ```mermaid
 xychart-beta
     title "leondavi/NErlNet 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-12-01 54 → 2026-12-30 54（+0）
+2026-12-02 54 → 2026-12-31 54（+0）
 
 
 ---

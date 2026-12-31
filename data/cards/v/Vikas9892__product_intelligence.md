@@ -1,6 +1,6 @@
 # Vikas9892/product_intelligence
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-10-08 · [GitHub](https://github.com/Vikas9892/product_intelligence) · [官网](https://youtu.be/VIphj8Worjw) · 个人维护
 
 **多模态商品编目平台：图+文嵌入入库、查重、检索与可解释定价**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Vikas9892/product_intelligence 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ctu-vras/monoforce
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 97 · Jupyter Notebook · BSD-3-Clause · 推送 2026-04-11 · [GitHub](https://github.com/ctu-vras/monoforce) · 组织维护
 
 **从 RGB 图像学习机器人-地形交互的可微物理引擎（科研代码）**
 
@@ -11,7 +11,7 @@ MonoForce 是 IROS 2024 论文的配套研究代码：由 Terrain Encoder 与可
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ MonoForce 是 IROS 2024 论文的配套研究代码：由 Terrain Encoder 与可
 ```mermaid
 xychart-beta
     title "ctu-vras/monoforce 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-24", "2026-12-31"]
     y-axis "stars" 94 --> 98
     line [95, 96, 97, 97]
 ```
 
-2026-11-30 95 → 2026-12-29 97（+2）
+2026-12-01 95 → 2026-12-31 97（+2）
 
 
 ---

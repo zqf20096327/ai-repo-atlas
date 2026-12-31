@@ -1,6 +1,6 @@
 # hawkinslabdev/mealie-planner
 
-⭐ 42 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/hawkinslabdev/mealie-planner) · 组织维护
+⭐ 43 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/hawkinslabdev/mealie-planner) · 组织维护
 
 **为 Mealie 用户提供自托管周视图膳食计划应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hawkinslabdev/mealie-planner 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 41 --> 43
-    line [42, 42]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 41 --> 44
+    line [42, 43]
 ```
 
-2026-12-01 42 → 2026-12-30 42（+0）
+2026-12-02 42 → 2026-12-31 43（+1）
 
 
 ---

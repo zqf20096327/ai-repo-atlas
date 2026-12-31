@@ -1,6 +1,6 @@
 # marcho78/offgrid-os
 
-⭐ 16 · C · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/marcho78/offgrid-os) · [官网](https://offgrid.devsecai.sh) · 组织维护
+⭐ 17 · C · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/marcho78/offgrid-os) · [官网](https://offgrid.devsecai.sh) · 组织维护
 
 **ESP32-S3 双协议 LoRa Mesh 固件与手持操作系统，含 AI Agent 模式**
 
@@ -40,6 +40,18 @@
 
 > L3: **Unified dual-protocol LoRa mesh firmware & handheld operating system for ESP32-S3** — supporting both **MeshCore**
 > L81: - **T-Deck Plus Handheld OS:** Native LVGL 9 UI (25+ screens, 376-glyph Noto Emoji font, trackball + touch + backli
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "marcho78/offgrid-os 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
+```
+
+2026-12-30 16 → 2026-12-31 17（+1）
 
 
 ---

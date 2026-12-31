@@ -1,6 +1,6 @@
 # yzhao062/pytod
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 188 · Python · BSD-2-Clause · 推送 2026-09-08 · [GitHub](https://github.com/yzhao062/pytod) · [官网](https://arxiv.org/abs/2110.14007) · 个人维护
 
 **给数据分析开发者的 GPU 加速离群点检测 Python 库**
 
@@ -11,7 +11,7 @@ PyTOD 将离群点检测算法分解为基础张量代数运算以实现 GPU 加
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-2-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ PyTOD 将离群点检测算法分解为基础张量代数运算以实现 GPU 加
 ```mermaid
 xychart-beta
     title "yzhao062/pytod 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 187 --> 189
     line [188, 188]
 ```
 
-2026-11-30 188 → 2026-12-29 188（+0）
+2026-12-01 188 → 2026-12-31 188（+0）
 
 
 ---

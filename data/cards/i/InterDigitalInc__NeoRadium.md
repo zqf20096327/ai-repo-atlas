@@ -1,6 +1,6 @@
 # InterDigitalInc/NeoRadium
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · Jupyter Notebook · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/InterDigitalInc/NeoRadium) · [官网](https://interdigitalinc.github.io/NeoRadium/) · 组织维护
 
 **3GPP 5G NR 物理层端到端仿真 Python 库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "InterDigitalInc/NeoRadium 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Tricolor-XH/Ohwhale_ale
 
-⭐ 3 · Kotlin · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Tricolor-XH/Ohwhale_ale) · 个人维护 · 中文 README
+⭐ 4 · Kotlin · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Tricolor-XH/Ohwhale_ale) · 个人维护 · 中文 README
 
 **Android 第三方 LLM 聊天客户端：自带 API Key 接多家服务商**
 
@@ -47,12 +47,12 @@ Android 原生（Kotlin/Jetpack Compose）的 LLM 聊天客户端，BYOK 模式�
 ```mermaid
 xychart-beta
     title "Tricolor-XH/Ohwhale_ale 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-06", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-06 3 → 2026-12-30 3（+0）
+2026-12-06 3 → 2026-12-31 4（+1）
 
 
 ---

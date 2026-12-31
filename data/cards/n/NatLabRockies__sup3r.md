@@ -1,6 +1,6 @@
 # NatLabRockies/sup3r
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 145 · Python · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/NatLabRockies/sup3r) · [官网](https://natlabrockies.github.io/sup3r/) · 组织维护
 
 **用 GAN 将粗分辨率气候数据降尺度为高时空分辨率数据**
 
@@ -11,7 +11,7 @@ NLR 开发的开源 Python 软件，基于生成对抗网络（生成器+判别�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ NLR 开发的开源 Python 软件，基于生成对抗网络（生成器+判别�
 ```mermaid
 xychart-beta
     title "NatLabRockies/sup3r 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-31"]
     y-axis "stars" 143 --> 146
     line [144, 145, 145]
 ```
 
-2026-11-30 144 → 2026-12-29 145（+1）
+2026-12-01 144 → 2026-12-31 145（+1）
 
 
 ---

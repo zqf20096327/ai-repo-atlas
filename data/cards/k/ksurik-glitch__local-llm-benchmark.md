@@ -40,6 +40,18 @@
 > L3: Zero-dependency (pure HTML/CSS/JavaScript) web dashboard for benchmarking local models served by LM Studio (`http://
 > L8: - Measure TTFT (ms), total elapsed time (s), and estimated throughput (`chars/s`)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ksurik-glitch/local-llm-benchmark 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-30 8 → 2026-12-31 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0aef3d93d6ac` · [字段定义](../../DATASET.md)*

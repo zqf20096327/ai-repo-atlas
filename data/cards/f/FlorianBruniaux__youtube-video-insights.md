@@ -1,6 +1,6 @@
 # FlorianBruniaux/youtube-video-insights
 
-⭐ 26 · Python · 推送 2026-12-01 · [GitHub](https://github.com/FlorianBruniaux/youtube-video-insights) · 个人维护
+⭐ 27 · Python · 推送 2026-12-01 · [GitHub](https://github.com/FlorianBruniaux/youtube-video-insights) · 个人维护
 
 **本地优先的 YouTube 转录研究工具：采集、检索、人工把关式研究**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "FlorianBruniaux/youtube-video-insights 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 24 --> 28
+    line [25, 26, 27]
 ```
 
-2026-12-01 25 → 2026-12-30 26（+1）
+2026-12-02 25 → 2026-12-31 27（+2）
 
 
 ---

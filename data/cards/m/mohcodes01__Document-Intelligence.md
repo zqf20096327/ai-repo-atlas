@@ -1,6 +1,6 @@
 # mohcodes01/Document-Intelligence
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · 推送 2026-07-10 · [GitHub](https://github.com/mohcodes01/Document-Intelligence) · 个人维护
 
 **多文档问答平台：上传文档后获得带引用的回答与主题洞察**
 
@@ -45,12 +45,12 @@ DocMind 是一个基于 RAG 的文档问答平台：用户上传 PDF、图片、
 ```mermaid
 xychart-beta
     title "mohcodes01/Document-Intelligence 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

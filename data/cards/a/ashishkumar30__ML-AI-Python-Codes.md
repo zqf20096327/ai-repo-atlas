@@ -1,6 +1,6 @@
 # ashishkumar30/ML-AI-Python-Codes
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 35 · Jupyter Notebook · 推送 2026-12-02 · [GitHub](https://github.com/ashishkumar30/ML-AI-Python-Codes) · 个人维护
 
 **ML/NLP/密码学等 Python 示例代码合集，供学习研究**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ashishkumar30/ML-AI-Python-Codes 星数(近 2 点)"
-    x-axis ["2026-10-24", "2026-12-29"]
+    x-axis ["2026-10-25", "2026-12-31"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-10-24 35 → 2026-12-29 35（+0）
+2026-10-25 35 → 2026-12-31 35（+0）
 
 
 ---

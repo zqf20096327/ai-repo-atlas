@@ -1,6 +1,6 @@
 # mx-Liu123/AgentCommander
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 41 · HTML · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/mx-Liu123/AgentCommander) · 个人维护
 
 **编排 LLM CLI 的图结构工作流引擎，用于 ML 实验迭代**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mx-Liu123/AgentCommander 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

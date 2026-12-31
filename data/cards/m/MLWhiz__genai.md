@@ -1,6 +1,6 @@
 # MLWhiz/genai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Jupyter Notebook · 推送 2026-10-14 · [GitHub](https://github.com/MLWhiz/genai) · 个人维护
 
 **生成式 AI 系列博文的配套资源库：论文、代码与书籍清单**
 
@@ -45,12 +45,12 @@ MLWhiz 作者的 Generative AI 系列博文配套仓库：收录 15 篇博文的
 ```mermaid
 xychart-beta
     title "MLWhiz/genai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

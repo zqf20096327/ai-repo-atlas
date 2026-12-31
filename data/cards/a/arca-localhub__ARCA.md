@@ -1,6 +1,6 @@
 # arca-localhub/ARCA
 
-⭐ 10 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/arca-localhub/ARCA) · [官网](https://arca-localhub.github.io/ARCA/) · 组织维护
+⭐ 12 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/arca-localhub/ARCA) · [官网](https://arca-localhub.github.io/ARCA/) · 组织维护
 
 **给本地运行环境的离线 AI 模型/数据集/git 归档服务器**
 
@@ -40,6 +40,18 @@
 > L17: **An offline archive for AI models, datasets, and git repositories.**
 > L22: Arca is a single Rust binary that runs a local HTTP archive. It starts empty:
 > L26: read the public side over HTTP and copy files to their own disks. Arca does not
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arca-localhub/ARCA 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-12-30 10 → 2026-12-31 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # nodemode-dev/formAT
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/nodemode-dev/formAT) · [官网](https://formai.tools/download/?utm_source=github) · 组织维护
 
 **用自有 API Key 运行的本地聊天与 agent 工作台，替代 Claude Desktop**
 
@@ -11,7 +11,7 @@ FormAT 是 FormAI 系列中的聊天与 agent 工作台应用：以用户自己�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ FormAT 是 FormAI 系列中的聊天与 agent 工作台应用：以用户自己�
 ```mermaid
 xychart-beta
     title "nodemode-dev/formAT 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-07", "2026-12-14", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-14", "2026-12-25", "2026-12-31"]
     y-axis "stars" 7 --> 13
     line [8, 10, 11, 12, 12]
 ```
 
-2026-12-03 8 → 2026-12-29 12（+4）
+2026-12-03 8 → 2026-12-31 12（+4）
 
 
 ---

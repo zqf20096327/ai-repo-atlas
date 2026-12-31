@@ -1,6 +1,6 @@
 # sayantan-2/comfyui_colab_Flux
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · Jupyter Notebook · 推送 2026-01-04 · [GitHub](https://github.com/sayantan-2/comfyui_colab_Flux) · 个人维护
 
 **在 Google Colab 免费版上运行 ComfyUI/Flux 出图的笔记本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sayantan-2/comfyui_colab_Flux 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

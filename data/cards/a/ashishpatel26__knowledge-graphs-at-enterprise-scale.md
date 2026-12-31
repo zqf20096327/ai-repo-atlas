@@ -42,6 +42,18 @@ stratakg 是书籍《Knowledge Graphs at Enterprise Scale》的配套代码包�
 > L9: with provenance, a vector index, GraphRAG, a REST API and an MCP server for AI agents come out.
 > L14:           format)  PII)      Claude)    log)      vectors)  MCP for agents)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ashishpatel26/knowledge-graphs-at-enterprise-scale 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `da2402a3ad17` · [字段定义](../../DATASET.md)*

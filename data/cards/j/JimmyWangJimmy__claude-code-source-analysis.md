@@ -1,6 +1,6 @@
 # JimmyWangJimmy/claude-code-source-analysis
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 17 · 推送 2026-12-23 · [GitHub](https://github.com/JimmyWangJimmy/claude-code-source-analysis) · [官网](https://jimmywangjimmy.github.io/claude-code-source-analysis/) · 个人维护 · 中文 README
 
 **解析 Claude Code 泄露源码的中文架构分析手册**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JimmyWangJimmy/claude-code-source-analysis 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-21 17 → 2026-12-29 17（+0）
+2026-12-21 17 → 2026-12-31 17（+0）
 
 
 ---

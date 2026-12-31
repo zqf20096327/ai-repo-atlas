@@ -1,6 +1,6 @@
 # tomohiro-owada/devrag
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 65 · Go · 推送 2026-04-15 · [GitHub](https://github.com/tomohiro-owada/devrag) · 个人维护 · 中文 README
 
 **面向 Claude Code 开发者的本地 Markdown 向量检索 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tomohiro-owada/devrag 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 63 --> 66
     line [64, 65, 65]
 ```
 
-2026-11-30 64 → 2026-12-29 65（+1）
+2026-12-01 64 → 2026-12-31 65（+1）
 
 
 ---

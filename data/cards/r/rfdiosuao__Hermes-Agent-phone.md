@@ -1,6 +1,6 @@
 # rfdiosuao/Hermes-Agent-phone
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 11 · Kotlin · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/rfdiosuao/Hermes-Agent-phone) · 组织维护 · 中文 README
 
 **通过 HTTP API 让 AI Agent 控制 Android 设备的自动化应用**
 
@@ -11,7 +11,7 @@ Android APK 形式的自动化服务：内置 LLM Agent，接收自然语言任�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Android APK 形式的自动化服务：内置 LLM Agent，接收自然语言任�
 ```mermaid
 xychart-beta
     title "rfdiosuao/Hermes-Agent-phone 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-18", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [11, 10, 11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

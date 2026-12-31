@@ -1,6 +1,6 @@
 # buptlg/fireagent
 
-⭐ 75 · Python · MIT · 推送 2026-06-18 · [GitHub](https://github.com/buptlg/fireagent) · 组织维护 · 中文 README
+⭐ 74 · Python · MIT · 推送 2026-06-18 · [GitHub](https://github.com/buptlg/fireagent) · 组织维护 · 中文 README
 
 **消防隐患图像分析多模态智能体：证据约束的风险判断**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "buptlg/fireagent 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 74 --> 76
-    line [75, 75]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 73 --> 76
+    line [75, 74]
 ```
 
-2026-12-01 75 → 2026-12-30 75（+0）
+2026-12-02 75 → 2026-12-31 74（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mohcodes01/Data-Research-Analysis
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-07-10 · [GitHub](https://github.com/mohcodes01/Data-Research-Analysis) · 个人维护
 
 **自助数据研究分析平台：上传数据集做可视化与分析**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mohcodes01/Data-Research-Analysis 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

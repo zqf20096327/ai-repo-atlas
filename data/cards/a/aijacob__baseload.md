@@ -40,6 +40,18 @@
 > L24: baseload measures that total for Claude Code, Codex, Cursor and GitHub Copilot, shows which sections weigh the most
 > L44: Each agent loads some files at the start of every session and others only when they become relevant. baseload sorts
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aijacob/baseload 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d84c784cb9aa` · [字段定义](../../DATASET.md)*

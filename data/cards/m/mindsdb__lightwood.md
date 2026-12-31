@@ -1,6 +1,6 @@
 # mindsdb/lightwood
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 516 · Python · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/mindsdb/lightwood) · 组织维护
 
 **面向开发者的 AutoML 框架：用 JSON-AI 声明式生成 ML 流水线**
 
@@ -11,7 +11,7 @@ Lightwood 是 MindsDB 维护的 AutoML 框架，用户通过 JSON-AI 声明式�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Lightwood 是 MindsDB 维护的 AutoML 框架，用户通过 JSON-AI 声明式�
 ```mermaid
 xychart-beta
     title "mindsdb/lightwood 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-29"]
-    y-axis "stars" 513 --> 516
-    line [515, 514, 515, 515]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-31"]
+    y-axis "stars" 513 --> 517
+    line [515, 514, 515, 516]
 ```
 
-2026-11-30 515 → 2026-12-29 515（+0）
+2026-12-01 515 → 2026-12-31 516（+1）
 
 
 ---

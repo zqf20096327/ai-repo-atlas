@@ -1,6 +1,6 @@
 # amazon-science/text_generation_diffusion_llm_topic
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/amazon-science/text_generation_diffusion_llm_topic) · 组织维护
 
 **EMNLP 2023 论文 DeTiME 官方实现：扩散增强的主题建模与文本生成**
 
@@ -11,7 +11,7 @@ amazon-science 发布的 DeTiME（Accepted by EMNLP 2023 Findings）官方代码
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ amazon-science 发布的 DeTiME（Accepted by EMNLP 2023 Findings）官方代码
 ```mermaid
 xychart-beta
     title "amazon-science/text_generation_diffusion_llm_topic 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

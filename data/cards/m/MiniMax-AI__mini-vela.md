@@ -1,6 +1,6 @@
 # MiniMax-AI/mini-vela
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 45 · Python · 推送 2026-04-02 · [GitHub](https://github.com/MiniMax-AI/mini-vela) · 组织维护 · 中文 README
 
 **评测 AI 编程 Agent 指令遵循能力的基准框架（OctoBench）**
 
@@ -45,12 +45,12 @@ MiniMax 发布的 OctoBench 基准框架：通过在宿主机运行 LiteLLM Prox
 ```mermaid
 xychart-beta
     title "MiniMax-AI/mini-vela 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-25", "2026-12-31"]
     y-axis "stars" 42 --> 46
     line [43, 44, 45, 45]
 ```
 
-2026-11-30 43 → 2026-12-29 45（+2）
+2026-12-01 43 → 2026-12-31 45（+2）
 
 
 ---

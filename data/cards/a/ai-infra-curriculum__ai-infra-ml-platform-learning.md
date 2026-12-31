@@ -1,6 +1,6 @@
 # ai-infra-curriculum/ai-infra-ml-platform-learning
 
-⭐ 16 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-ml-platform-learning) · 组织维护
+⭐ 16 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-ml-platform-learning) · 组织维护
 
 **面向工程师的 ML 平台工程师职业学习课程与实战项目集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ai-infra-curriculum/ai-infra-ml-platform-learning 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-01 16 → 2026-12-30 16（+0）
+2026-12-02 16 → 2026-12-31 16（+0）
 
 
 ---

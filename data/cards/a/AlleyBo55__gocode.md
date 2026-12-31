@@ -1,6 +1,6 @@
 # AlleyBo55/gocode
 
-⭐ 50 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AlleyBo55/gocode) · 个人维护
+⭐ 50 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/AlleyBo55/gocode) · 个人维护
 
 **Go 编写的开源终端 AI 编码 agent：单二进制、任意模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AlleyBo55/gocode 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-22", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-22", "2026-12-31"]
     y-axis "stars" 47 --> 51
     line [48, 49, 50, 50]
 ```
 
-2026-12-01 48 → 2026-12-30 50（+2）
+2026-12-02 48 → 2026-12-31 50（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # RuojinCai/ShapeGF
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 205 · Python · MIT · 推送 2026-04-04 · [GitHub](https://github.com/RuojinCai/ShapeGF) · [官网](http://www.cs.cornell.edu/~ruojin/ShapeGF/) · 组织维护
 
 **论文实现：学习梯度场从点云生成三维形状**
 
@@ -11,7 +11,7 @@ ECCV 2020 论文 Learning Gradient Fields for Shape Generation 的 PyTorch 官�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ECCV 2020 论文 Learning Gradient Fields for Shape Generation 的 PyTorch 官�
 ```mermaid
 xychart-beta
     title "RuojinCai/ShapeGF 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 203 --> 206
     line [204, 205, 205]
 ```
 
-2026-11-30 204 → 2026-12-29 205（+1）
+2026-12-01 204 → 2026-12-31 205（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # little1d/NMRTrans
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-08-10 · [GitHub](https://github.com/little1d/NMRTrans) · [官网](https://arxiv.org/pdf/2602.10158) · 组织维护
 
 **从实验 NMR 谱解析分子结构的 Set Transformer 框架**
 
@@ -11,7 +11,7 @@ KDD 2026 论文官方代码：基于 Set Transformer（ISAB/PMA）将无序 NMR 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ KDD 2026 论文官方代码：基于 Set Transformer（ISAB/PMA）将无序 NMR 
 ```mermaid
 xychart-beta
     title "little1d/NMRTrans 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-30 18 → 2026-12-29 19（+1）
+2026-12-01 18 → 2026-12-31 19（+1）
 
 
 ---

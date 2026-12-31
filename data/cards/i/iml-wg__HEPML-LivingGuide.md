@@ -1,6 +1,6 @@
 # iml-wg/HEPML-LivingGuide
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/iml-wg/HEPML-LivingGuide) · [官网](https://iml-wg.github.io/HEPML-LivingGuide/) · 组织维护
 
 **粒子物理机器学习文献社区策展指南（活文档）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "iml-wg/HEPML-LivingGuide 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-30 17 → 2026-12-29 18（+1）
+2026-12-01 17 → 2026-12-31 18（+1）
 
 
 ---

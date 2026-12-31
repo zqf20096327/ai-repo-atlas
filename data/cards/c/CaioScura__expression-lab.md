@@ -1,6 +1,6 @@
 # CaioScura/expression-lab
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · Python · 推送 2026-10-10 · [GitHub](https://github.com/CaioScura/expression-lab) · 个人维护
 
 **实时识别手势与面部表情并显示对应梗图的摄像头应用**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "CaioScura/expression-lab 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

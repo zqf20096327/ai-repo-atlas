@@ -1,6 +1,6 @@
 # falcoschaefer99-eng/michael-security-agent
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/falcoschaefer99-eng/michael-security-agent) · 组织维护
 
 **面向 Claude Code 的安全审计 agent，含持久记忆与框架映射**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "falcoschaefer99-eng/michael-security-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

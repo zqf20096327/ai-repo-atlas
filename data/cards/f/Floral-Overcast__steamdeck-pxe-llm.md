@@ -1,6 +1,6 @@
 # Floral-Overcast/steamdeck-pxe-llm
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 51 · Shell · MIT · 推送 2026-09-26 · [GitHub](https://github.com/Floral-Overcast/steamdeck-pxe-llm) · 个人维护
 
 **将 Steam Deck 主板改为无盘 PXE 启动的本地 LLM 推理节点集群**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Floral-Overcast/steamdeck-pxe-llm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-30 51 → 2026-12-29 51（+0）
+2026-12-01 51 → 2026-12-31 51（+0）
 
 
 ---

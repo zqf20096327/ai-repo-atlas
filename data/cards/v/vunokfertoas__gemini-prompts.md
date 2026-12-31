@@ -1,6 +1,6 @@
 # vunokfertoas/gemini-prompts
 
-⭐ 202 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/vunokfertoas/gemini-prompts) · [官网](https://vunokfertoas.github.io/gemini-prompts/) · 个人维护 · 中文 README
+⭐ 203 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/vunokfertoas/gemini-prompts) · [官网](https://vunokfertoas.github.io/gemini-prompts/) · 个人维护 · 中文 README
 
 **面向 Gemini 视频与代码生成场景的提示词与技能包**
 
@@ -39,6 +39,18 @@
 > L7: **Prompt and skill pack for Gemini video and code generation**
 > L18: Prompt and skill pack for Gemini video and code generation — Gemini提示词 工具。Video/code prompt templates；Works with Ge
 > L22: - Skill library format
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vunokfertoas/gemini-prompts 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 201 --> 204
+    line [202, 203]
+```
+
+2026-12-30 202 → 2026-12-31 203（+1）
 
 
 ---

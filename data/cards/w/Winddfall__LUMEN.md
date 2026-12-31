@@ -1,6 +1,6 @@
 # Winddfall/LUMEN
 
-⭐ 8 · Kotlin · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Winddfall/LUMEN) · 个人维护 · 中文 README
+⭐ 11 · Kotlin · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Winddfall/LUMEN) · 个人维护 · 中文 README
 
 **电脑端扫描手机端侧大模型并施加可回滚后台限制的审计工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Winddfall/LUMEN 星数(近 6 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 2 --> 9
-    line [3, 5, 6, 7, 8, 8]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 2 --> 12
+    line [3, 5, 6, 7, 8, 11]
 ```
 
-2026-12-21 3 → 2026-12-30 8（+5）
+2026-12-21 3 → 2026-12-31 11（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # forge-town/ordine
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/forge-town/ordine) · [官网](https://ordine.ai) · 组织维护 · 中文 README
+⭐ 28 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/forge-town/ordine) · [官网](https://ordine.ai) · 组织维护 · 中文 README
 
 **多智能体工作流编排框架：DAG 流水线+任意 agent 执行器**
 
@@ -45,12 +45,12 @@ TypeScript 编写的 AI Agent 优先工作编排框架：将类型化操作组�
 ```mermaid
 xychart-beta
     title "forge-town/ordine 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-12-01 28 → 2026-12-30 28（+0）
+2026-12-02 28 → 2026-12-31 28（+0）
 
 
 ---

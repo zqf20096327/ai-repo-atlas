@@ -1,6 +1,6 @@
 # ahmedfgad/KivyAndroidClassification
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · Python · 推送 2026-10-17 · [GitHub](https://github.com/ahmedfgad/KivyAndroidClassification) · 个人维护
 
 **在 Android 上用 NumPy ANN 做图像分类的 Kivy 应用示例项目**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ahmedfgad/KivyAndroidClassification 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

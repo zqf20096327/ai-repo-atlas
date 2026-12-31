@@ -1,6 +1,6 @@
 # ericmil87/hnbcrm
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ericmil87/hnbcrm) · [官网](https://hnbcrm.com) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ericmil87/hnbcrm) · [官网](https://hnbcrm.com) · 个人维护
 
 **人机协作的多租户 CRM：AI 坐席与人工同管线工作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ericmil87/hnbcrm 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-01 13 → 2026-12-30 13（+0）
+2026-12-02 13 → 2026-12-31 13（+0）
 
 
 ---

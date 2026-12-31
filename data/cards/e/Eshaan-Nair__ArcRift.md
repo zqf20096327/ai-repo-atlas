@@ -1,6 +1,6 @@
 # Eshaan-Nair/ArcRift
 
-⭐ 252 · TypeScript · MIT · 推送 2026-07-07 · [GitHub](https://github.com/Eshaan-Nair/ArcRift) · [官网](https://arcrift.vercel.app/) · 个人维护
+⭐ 251 · TypeScript · MIT · 推送 2026-07-07 · [GitHub](https://github.com/Eshaan-Nair/ArcRift) · [官网](https://arcrift.vercel.app/) · 个人维护
 
 **给 AI 编程工具与浏览器聊天的本地持久记忆层**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Eshaan-Nair/ArcRift 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-14", "2026-12-15", "2026-12-24", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-14", "2026-12-15", "2026-12-24", "2026-12-28", "2026-12-31"]
     y-axis "stars" 248 --> 253
-    line [249, 250, 251, 252, 251, 252, 252]
+    line [249, 250, 251, 252, 251, 252, 251]
 ```
 
-2026-12-01 249 → 2026-12-30 252（+3）
+2026-12-02 249 → 2026-12-31 251（+2）
 
 
 ---

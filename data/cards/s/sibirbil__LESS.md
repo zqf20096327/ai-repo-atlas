@@ -1,6 +1,6 @@
 # sibirbil/LESS
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/sibirbil/LESS) · [官网](https://less.readthedocs.io/en/latest/getting_started.html) · 组织维护
 
 **在子集上训练局部估计器并堆叠的监督学习算法库**
 
@@ -11,7 +11,7 @@ LESS（Learning with Subset Stacking）是一个监督学习算法：在给定�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ LESS（Learning with Subset Stacking）是一个监督学习算法：在给定�
 ```mermaid
 xychart-beta
     title "sibirbil/LESS 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

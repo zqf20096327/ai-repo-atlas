@@ -1,6 +1,6 @@
 # tenson-dev/tenson
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tenson-dev/tenson) · [官网](https://tenson.dev) · 组织维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/tenson-dev/tenson) · [官网](https://tenson.dev) · 组织维护 · 中文 README
 
 **企业级 RBAC 后台与 AI Agent 共享权限的通用开发底座**
 
@@ -40,6 +40,18 @@
 > L2:  业务无关的通用开发底座，集成企业级 RBAC 后台与 AI Agent 平台
 > L18: Tenson 让后台操作和 AI 智能体共用一套权限规则。智能体调用工具时，仍受发起人的权限和数据范围约束。团队可以独立开发业务模块，再把其中的能力开放给智能体。
 > L49: - **智能体定义** — 在 `/agent/definitions` 为多个智能体分别设置指令、工具和可见角色。子智能体只能在发起人的权限内执行只读任务，委派深度和次数均受限。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tenson-dev/tenson 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ahmedfgad/NumPyANN
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 106 · Python · 推送 2026-10-17 · [GitHub](https://github.com/ahmedfgad/NumPyANN) · [官网](https://pygad.readthedocs.io) · 个人维护
 
 **用 NumPy 从零实现神经网络的 Python 库（PyGAD 的 pygad.nn 模块源码）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ahmedfgad/NumPyANN 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 105 --> 107
     line [106, 106]
 ```
 
-2026-11-30 106 → 2026-12-29 106（+0）
+2026-12-01 106 → 2026-12-31 106（+0）
 
 
 ---

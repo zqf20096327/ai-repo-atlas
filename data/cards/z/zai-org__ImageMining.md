@@ -1,6 +1,6 @@
 # zai-org/ImageMining
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 14 · 推送 2026-05-16 · [GitHub](https://github.com/zai-org/ImageMining) · 组织维护 · 中文 README
 
 **多模态 agent 视觉深度搜索评测基准数据集（217 题）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zai-org/ImageMining 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

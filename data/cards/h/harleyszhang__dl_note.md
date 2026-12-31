@@ -1,6 +1,6 @@
 # harleyszhang/dl_note
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 536 · Python · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/harleyszhang/dl_note) · 个人维护 · 中文 README
 
 **个人深度学习系统学习笔记库：数学基础到模型压缩、推理部署**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "harleyszhang/dl_note 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 535 --> 537
     line [536, 536]
 ```
 
-2026-11-30 536 → 2026-12-29 536（+0）
+2026-12-01 536 → 2026-12-31 536（+0）
 
 
 ---

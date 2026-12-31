@@ -1,6 +1,6 @@
 # 2dogsandanerd/Knowledge-Base-Self-Hosting-Kit
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 356 · Python · NOASSERTION · 推送 2026-03-14 · [GitHub](https://github.com/2dogsandanerd/Knowledge-Base-Self-Hosting-Kit) · 个人维护
 
 **自托管 RAG 知识库套件：本地摄取文档与代码并语义查询**
 
@@ -11,7 +11,7 @@ Docker Compose 部署的自托管 RAG 系统：通过 ChromaDB 与 Docling 摄�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Docker Compose 部署的自托管 RAG 系统：通过 ChromaDB 与 Docling 摄�
 ```mermaid
 xychart-beta
     title "2dogsandanerd/Knowledge-Base-Self-Hosting-Kit 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-09", "2026-12-31"]
     y-axis "stars" 354 --> 357
     line [356, 355, 356, 356]
 ```
 
-2026-11-30 356 → 2026-12-29 356（+0）
+2026-12-01 356 → 2026-12-31 356（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # rashidrashiii/BuildMyResume
 
-⭐ 13 · TypeScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/rashidrashiii/BuildMyResume) · [官网](https://build-my-resume-nu.vercel.app/) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/rashidrashiii/BuildMyResume) · [官网](https://build-my-resume-nu.vercel.app/) · 个人维护
 
 **无需注册、端到端加密的开源 AI 简历构建器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rashidrashiii/BuildMyResume 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-01 13 → 2026-12-30 13（+0）
+2026-12-02 13 → 2026-12-31 14（+1）
 
 
 ---

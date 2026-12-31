@@ -1,6 +1,6 @@
 # h1papc11/healthcare-ai-agent-vault
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 141 · TypeScript · MIT · 推送 2026-09-14 · [GitHub](https://github.com/h1papc11/healthcare-ai-agent-vault) · 个人维护 · 中文 README
 
 **家庭健康档案库：Obsidian 模板+AI 提示词+Apple Health 预处理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "h1papc11/healthcare-ai-agent-vault 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 140 --> 142
     line [141, 141]
 ```
 
-2026-11-30 141 → 2026-12-29 141（+0）
+2026-12-01 141 → 2026-12-31 141（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # waterwater123/wintalk
 
-⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/waterwater123/wintalk) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/waterwater123/wintalk) · 个人维护 · 中文 README
 
 **给 macOS 用户的实时谈话副驾驶：转写+识问+给可念话术**
 
@@ -41,6 +41,18 @@
 > L3: **Win this conversation.** 实时谈话副驾驶：听懂对方在质疑你 / 问你 → 抓出论证漏洞 → 给出带证据的回答和可直接说出口的话术。
 > L40: - **实时转写（全本地）**：流式 ASR 增量出字 + SenseVoice 闭段终稿复认——术语碎片大幅减少、补回吞字、带回标点。
 > L195: - **文本会上云**：会中对话转写与你的资料片段会作为 prompt 发给答案模型（默认 DeepSeek）。如不接受，用 `--no-llm` 关闭应答卡。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "waterwater123/wintalk 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-30 3 → 2026-12-31 5（+2）
 
 
 ---

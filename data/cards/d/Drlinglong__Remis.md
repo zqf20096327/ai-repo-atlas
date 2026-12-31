@@ -1,6 +1,6 @@
 # Drlinglong/Remis
 
-⭐ 31 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Drlinglong/Remis) · [官网](https://drlinglong.github.io/Remis/) · 个人维护 · 中文 README
+⭐ 32 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Drlinglong/Remis) · [官网](https://drlinglong.github.io/Remis/) · 个人维护 · 中文 README
 
 **面向游戏 mod 翻译者的 AI 桌面本地化工作站**
 
@@ -46,13 +46,13 @@ Remis 是一款 Windows 桌面应用（Tauri 2 + React + FastAPI + SQLite），�
 
 ```mermaid
 xychart-beta
-    title "Drlinglong/Remis 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-30"]
-    y-axis "stars" 28 --> 32
-    line [29, 30, 31, 31]
+    title "Drlinglong/Remis 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
+    y-axis "stars" 29 --> 33
+    line [30, 31, 32]
 ```
 
-2026-12-01 29 → 2026-12-30 31（+2）
+2026-12-02 30 → 2026-12-31 32（+2）
 
 
 ---

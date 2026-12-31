@@ -1,6 +1,6 @@
 # kwatcharasupat/latte
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-08-02 · [GitHub](https://github.com/kwatcharasupat/latte) · [官网](https://latte.readthedocs.io/en/latest) · 个人维护
 
 **面向研究者的潜变量生成模型评测 Python 库**
 
@@ -11,7 +11,7 @@ Latte（LATent Tensor Evaluation）是跨框架的 Python 评测包，用于计�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Latte（LATent Tensor Evaluation）是跨框架的 Python 评测包，用于计�
 ```mermaid
 xychart-beta
     title "kwatcharasupat/latte 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-30 38 → 2026-12-29 38（+0）
+2026-12-01 38 → 2026-12-31 38（+0）
 
 
 ---

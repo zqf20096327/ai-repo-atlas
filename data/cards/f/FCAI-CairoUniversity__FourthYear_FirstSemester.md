@@ -1,6 +1,6 @@
 # FCAI-CairoUniversity/FourthYear_FirstSemester
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 16 · 推送 2026-12-23 · [GitHub](https://github.com/FCAI-CairoUniversity/FourthYear_FirstSemester) · 组织维护
 
 **FCAI-CU 大四上学期课程资料的学生共建中枢仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FCAI-CairoUniversity/FourthYear_FirstSemester 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-30 15 → 2026-12-29 16（+1）
+2026-12-01 15 → 2026-12-31 16（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # francescolorussi/Nukomfy
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/francescolorussi/Nukomfy) · 个人维护
 
 **把 ComfyUI 工作流封装为 Nuke gizmo 的 Foundry Nuke 插件**
 
@@ -11,7 +11,7 @@ Foundry Nuke 的 Python 插件：将 ComfyUI 工作流转换为可复用的 Nuke
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Foundry Nuke 的 Python 插件：将 ComfyUI 工作流转换为可复用的 Nuke
 ```mermaid
 xychart-beta
     title "francescolorussi/Nukomfy 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-11-30 36 → 2026-12-29 37（+1）
+2026-12-01 36 → 2026-12-31 37（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # U4RASD/auto-scraper
 
-⭐ 5 · Python · 推送 2026-12-14 · [GitHub](https://github.com/U4RASD/auto-scraper) · 个人维护
+⭐ 6 · Python · 推送 2026-12-14 · [GitHub](https://github.com/U4RASD/auto-scraper) · 个人维护
 
 **为开发者学习并复用网页抓取策略的智能爬虫**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "U4RASD/auto-scraper 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-22", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-17", "2026-12-22", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-17 3 → 2026-12-30 5（+2）
+2026-12-17 3 → 2026-12-31 6（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # myofficeyura/tokendeck
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/myofficeyura/tokendeck) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/myofficeyura/tokendeck) · 个人维护
 
 **本地优先的 AI 订阅额度仪表盘：实时跟踪用量**
 
@@ -40,6 +40,18 @@
 > L3: **100% local-first live quota dashboard for Claude Code, Codex, and Antigravity — calm, clutter-free, zero guesswork
 > L51: |Agent|Source|What Updates Automatically|
 > L53: |**Claude Code**|Official `claude` CLI, the same data as its `/usage` screen (no prompt sent, no quota used). Optio
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "myofficeyura/tokendeck 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
 
 
 ---

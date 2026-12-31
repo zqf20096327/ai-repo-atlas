@@ -1,6 +1,6 @@
 # anshk1234/docV-ai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/anshk1234/docV-ai) · [官网](https://docv-ai.vercel.app) · 个人维护
 
 **多文档调查问答引擎：跨文档矛盾检测与引用溯源**
 
@@ -11,7 +11,7 @@ docV.ai 是 ALGOTHON 26 参赛项目：摄取 PDF（pypdf）、图像（Gemini V
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ docV.ai 是 ALGOTHON 26 参赛项目：摄取 PDF（pypdf）、图像（Gemini V
 ```mermaid
 xychart-beta
     title "anshk1234/docV-ai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

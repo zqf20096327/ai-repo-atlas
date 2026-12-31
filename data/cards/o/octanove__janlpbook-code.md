@@ -1,6 +1,6 @@
 # octanove/janlpbook-code
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Jupyter Notebook · 推送 2026-01-28 · [GitHub](https://github.com/octanove/janlpbook-code) · [官网](https://www.japanesenlp.com/) · 组织维护
 
 **《日语自然语言处理导论》书籍示例代码集**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "octanove/janlpbook-code 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

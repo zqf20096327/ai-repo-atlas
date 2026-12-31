@@ -1,6 +1,6 @@
 # QuantiusBenignus/voluble
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · JavaScript · GPL-3.0 · 推送 2026-07-16 · [GitHub](https://github.com/QuantiusBenignus/voluble) · [官网](https://extensions.gnome.org/extension/6849/voluble/) · 个人维护
 
 **朗读 GNOME 通知与选中文本的扩展，附本地 LLM 摘要/翻译/校对**
 
@@ -11,7 +11,7 @@ GNOME Shell 扩展加配套 zsh 脚本：拦截桌面通知或鼠标选中文本
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ GNOME Shell 扩展加配套 zsh 脚本：拦截桌面通知或鼠标选中文本
 ```mermaid
 xychart-beta
     title "QuantiusBenignus/voluble 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

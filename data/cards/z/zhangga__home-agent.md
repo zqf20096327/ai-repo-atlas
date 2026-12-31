@@ -1,6 +1,6 @@
 # zhangga/home-agent
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/zhangga/home-agent) · [官网](https://zhangga.github.io/home-agent/) · 个人维护 · 中文 README
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/zhangga/home-agent) · [官网](https://zhangga.github.io/home-agent/) · 个人维护 · 中文 README
 
 **家庭语音+微信协同助理：免唤醒记忆、双向传话与到点提醒**
 
@@ -39,6 +39,18 @@
 
 > L7: Home Agent 是家庭内部使用的语音与微信协同助理，坚持**体验优先、标准实例、零正则**原则：
 > L12: - **客厅语音服务**由 Mac 负责语音 I/O 和本地快指令。收音可在 XVF3800 无线阵列和 Mac 本机麦克风或耳机之间热切换。MLX/FunASR 在本地转写，声纹提供个性化标签，Kokoro MLX 或 Mac 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhangga/home-agent 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-30 5 → 2026-12-31 6（+1）
 
 
 ---

@@ -41,6 +41,18 @@ colab-llm 是一个命令行工具，用付费 Colab 算力在 Google Colab 上�
 > L16: 模型跑起来以后，在这台电脑上的地址固定是 `http://127.0.0.1:3428`。浏览器打开就能对话，`/v1` 是 OpenAI 兼容接口。以后换机器、换模型，地址不变。
 > L85: 每条命令都能加 `--json`：标准输出只有一个 JSON 对象，过程写到标准错误，失败时带 `code` 和 `error`。退出码 0 成功，1 失败，2 用法不对，3 需要本人登录，4 Colab 没有空位。命令从不停下来
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "incredible404-rgb/colab-gpu-llm-service 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `74e505369958` · [字段定义](../../DATASET.md)*

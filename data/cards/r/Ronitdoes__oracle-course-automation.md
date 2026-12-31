@@ -1,6 +1,6 @@
 # Ronitdoes/oracle-course-automation
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · 推送 2026-10-12 · [GitHub](https://github.com/Ronitdoes/oracle-course-automation) · 个人维护
 
 **Windows 桌面应用：AI 自动完成 Oracle Academy 课程到 100%**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ronitdoes/oracle-course-automation 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-21 14 → 2026-12-29 14（+0）
+2026-12-21 14 → 2026-12-31 14（+0）
 
 
 ---

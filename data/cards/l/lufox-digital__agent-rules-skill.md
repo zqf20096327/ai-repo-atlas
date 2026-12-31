@@ -1,6 +1,6 @@
 # lufox-digital/agent-rules-skill
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 96 · Shell · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/lufox-digital/agent-rules-skill) · 组织维护
 
 **为 AI 编码代理生成并维护 AGENTS.md 规范文件的 Claude 技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/agent-rules-skill 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-12", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-05", "2026-12-12", "2026-12-25", "2026-12-31"]
     y-axis "stars" 93 --> 97
     line [94, 95, 96, 96]
 ```
 
-2026-12-05 94 → 2026-12-29 96（+2）
+2026-12-05 94 → 2026-12-31 96（+2）
 
 
 ---

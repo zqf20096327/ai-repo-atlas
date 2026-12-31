@@ -46,13 +46,13 @@ Codeep 是一个运行在终端（TUI）与 macOS 原生应用中的自主 AI �
 
 ```mermaid
 xychart-beta
-    title "VladoIvankovic/Codeep 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    title "VladoIvankovic/Codeep 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-30", "2026-12-31"]
     y-axis "stars" 19 --> 23
-    line [22, 21, 20]
+    line [22, 21, 20, 20]
 ```
 
-2026-12-01 22 → 2026-12-30 20（-2）
+2026-12-02 22 → 2026-12-31 20（-2）
 
 
 ---

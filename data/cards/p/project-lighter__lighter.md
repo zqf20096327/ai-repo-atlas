@@ -1,6 +1,6 @@
 # project-lighter/lighter
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 73 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/project-lighter/lighter) · [官网](https://project-lighter.github.io/lighter) · 组织维护
 
 **用 YAML 配置驱动 PyTorch Lightning 深度学习实验的框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "project-lighter/lighter 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-11-30 73 → 2026-12-29 73（+0）
+2026-12-01 73 → 2026-12-31 73（+0）
 
 
 ---

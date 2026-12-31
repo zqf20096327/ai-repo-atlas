@@ -1,6 +1,6 @@
 # Boulea7/agy-mcp
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 29 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Boulea7/agy-mcp) · [官网](https://pypi.org/project/agy-mcp/) · 个人维护 · 中文 README
 
 **把 Google Antigravity CLI 作为后端接入 MCP 客户端的桥接服务器**
 
@@ -11,7 +11,7 @@ MCP 服务器，向 Claude Code、Codex、Cursor 等 MCP 客户端转发代码�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ MCP 服务器，向 Claude Code、Codex、Cursor 等 MCP 客户端转发代码�
 ```mermaid
 xychart-beta
     title "Boulea7/agy-mcp 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-22", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 24 --> 29
-    line [25, 26, 27, 28, 28]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-22", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 24 --> 30
+    line [25, 26, 27, 28, 29]
 ```
 
-2026-11-30 25 → 2026-12-29 28（+3）
+2026-12-01 25 → 2026-12-31 29（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # codecliff/PhotoGlimmer
 
-⭐ 64 · Python · LGPL-2.1 · 推送 2026-10-02 · [GitHub](https://github.com/codecliff/PhotoGlimmer) · [官网](https://github.com/codecliff/PhotoGlimmer) · 个人维护
+⭐ 65 · Python · LGPL-2.1 · 推送 2026-10-02 · [GitHub](https://github.com/codecliff/PhotoGlimmer) · [官网](https://github.com/codecliff/PhotoGlimmer) · 个人维护
 
 **面向 Linux 桌面的本地 AI 人像补光图像编辑器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "codecliff/PhotoGlimmer 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 63 --> 65
-    line [64, 64]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 63 --> 66
+    line [64, 65]
 ```
 
-2026-12-01 64 → 2026-12-30 64（+0）
+2026-12-02 64 → 2026-12-31 65（+1）
 
 
 ---

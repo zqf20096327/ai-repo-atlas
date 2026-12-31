@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "subhi229/self-updating-model-router 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-28", "2026-12-30"]
+    title "subhi229/self-updating-model-router 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 3 --> 10
-    line [4, 5, 9]
+    line [4, 5, 9, 9]
 ```
 
-2026-12-10 4 → 2026-12-30 9（+5）
+2026-12-10 4 → 2026-12-31 9（+5）
 
 
 ---

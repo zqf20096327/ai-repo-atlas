@@ -1,6 +1,6 @@
 # qdrant/webinar-vibe-coding-rag
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 19 · JavaScript · 推送 2026-08-08 · [GitHub](https://github.com/qdrant/webinar-vibe-coding-rag) · 组织维护
 
 **webinar 演示项目：YouTube 视频转录的 RAG 站内搜索应用**
 
@@ -45,12 +45,12 @@ Qdrant 网络研讨会（Letting LLMs Write RAG Applications）的配套实践�
 ```mermaid
 xychart-beta
     title "qdrant/webinar-vibe-coding-rag 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

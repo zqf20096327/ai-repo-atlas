@@ -1,6 +1,6 @@
 # GameTechDev/IntelAIGamingAssistantLibrary
 
-⭐ 14 · 推送 2026-09-17 · [GitHub](https://github.com/GameTechDev/IntelAIGamingAssistantLibrary) · 组织维护 · 中文 README
+⭐ 15 · 推送 2026-09-17 · [GitHub](https://github.com/GameTechDev/IntelAIGamingAssistantLibrary) · 组织维护 · 中文 README
 
 **游戏内 AI 助手的本地推理后端服务，含视觉/RAG/ASR/OCR**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GameTechDev/IntelAIGamingAssistantLibrary 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-17", "2026-12-30"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-12-02", "2026-12-17", "2026-12-31"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-12-01 13 → 2026-12-30 14（+1）
+2026-12-02 13 → 2026-12-31 15（+2）
 
 
 ---

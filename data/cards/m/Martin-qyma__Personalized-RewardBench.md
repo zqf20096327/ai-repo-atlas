@@ -44,13 +44,13 @@ COLM 2026 论文配套的基准代码库：基于用户专属评分准则构建 
 
 ```mermaid
 xychart-beta
-    title "Martin-qyma/Personalized-RewardBench 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 11 --> 14
-    line [13, 12, 12]
+    title "Martin-qyma/Personalized-RewardBench 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
 ```
 
-2026-12-01 13 → 2026-12-30 12（-1）
+2026-12-02 12 → 2026-12-31 12（+0）
 
 
 ---

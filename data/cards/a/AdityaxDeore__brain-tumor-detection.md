@@ -1,6 +1,6 @@
 # AdityaxDeore/brain-tumor-detection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · Jupyter Notebook · 推送 2026-06-23 · [GitHub](https://github.com/AdityaxDeore/brain-tumor-detection) · 个人维护
 
 **教程：用 sklearn 传统 ML 做脑肿瘤影像检测分类**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AdityaxDeore/brain-tumor-detection 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-20", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-12-20 31 → 2026-12-29 31（+0）
+2026-12-20 31 → 2026-12-31 31（+0）
 
 
 ---

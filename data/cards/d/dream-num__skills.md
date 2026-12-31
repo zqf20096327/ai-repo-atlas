@@ -1,6 +1,6 @@
 # dream-num/skills
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 85 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/dream-num/skills) · [官网](https://univer.ai) · 组织维护 · 中文 README
 
 **指导编码 agent 使用 Univer Office SDK 的 agent 技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "dream-num/skills 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
-    y-axis "stars" 82 --> 85
-    line [83, 84, 84]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
+    y-axis "stars" 82 --> 86
+    line [83, 84, 85]
 ```
 
-2026-11-30 83 → 2026-12-29 84（+1）
+2026-12-01 83 → 2026-12-31 85（+2）
 
 
 ---

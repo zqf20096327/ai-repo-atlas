@@ -1,6 +1,6 @@
 # Health-Yang/MineEcho
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 200 · TypeScript · NOASSERTION · 推送 2026-06-05 · [GitHub](https://github.com/Health-Yang/MineEcho) · 个人维护 · 中文 README
 
 **本地优先的个人 AI 助手记忆操作系统：记忆分层、知识库、技能路由**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Health-Yang/MineEcho 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-18", "2026-12-31"]
     y-axis "stars" 199 --> 217
     line [216, 201, 200, 200]
 ```
 
-2026-11-30 216 → 2026-12-29 200（-16）
+2026-12-01 216 → 2026-12-31 200（-16）
 
 
 ---

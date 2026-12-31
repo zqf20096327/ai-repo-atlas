@@ -1,6 +1,6 @@
 # OpenChara/OpenCharaAgent
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/OpenChara/OpenCharaAgent) · 组织维护 · 中文 README
+⭐ 19 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/OpenChara/OpenCharaAgent) · 组织维护 · 中文 README
 
 **开源 AI 角色扮演 agent 运行框架，一键创建可持续协作的角色**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OpenChara/OpenCharaAgent 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-21", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 14 --> 19
-    line [15, 16, 17, 18, 18]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-21", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 14 --> 20
+    line [15, 16, 17, 18, 19]
 ```
 
-2026-12-01 15 → 2026-12-30 18（+3）
+2026-12-02 15 → 2026-12-31 19（+4）
 
 
 ---

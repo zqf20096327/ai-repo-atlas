@@ -1,6 +1,6 @@
 # wiseria-ai-labs/pie-ai-agent
 
-⭐ 101 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/wiseria-ai-labs/pie-ai-agent) · [官网](https://pie.chat) · 组织维护 · 中文 README
+⭐ 101 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/wiseria-ai-labs/pie-ai-agent) · [官网](https://pie.chat) · 组织维护 · 中文 README
 
 **Chrome 侧边栏 AI 浏览器 agent：读页面/填表单/自动执行任务**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wiseria-ai-labs/pie-ai-agent 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-16", "2026-12-30"]
-    y-axis "stars" 96 --> 102
-    line [97, 98, 99, 101, 101]
+    title "wiseria-ai-labs/pie-ai-agent 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 97 --> 102
+    line [98, 99, 101, 101]
 ```
 
-2026-12-01 97 → 2026-12-30 101（+4）
+2026-12-02 98 → 2026-12-31 101（+3）
 
 
 ---

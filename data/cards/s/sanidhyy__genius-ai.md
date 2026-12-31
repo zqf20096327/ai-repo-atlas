@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sanidhyy/genius-ai 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 84 --> 87
-    line [85, 86, 86]
+    title "sanidhyy/genius-ai 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 85 --> 87
+    line [86, 86]
 ```
 
-2026-12-01 85 → 2026-12-30 86（+1）
+2026-12-02 86 → 2026-12-31 86（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Samopal88/nextlevel
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 28 · Python · 推送 2026-09-20 · [GitHub](https://github.com/Samopal88/nextlevel) · [官网](https://t.me/nextlvlgm) · 个人维护
 
 **自托管的 Telegram 游戏动漫 RSS 自动发布器，可选 LLM 改写**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Samopal88/nextlevel 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ratschlab/aestetik
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 29 · Jupyter Notebook · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ratschlab/aestetik) · [官网](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag316/8692433) · 组织维护
 
 **为生物医学研究者从空间转录组与形态学数据学习点级表征**
 
@@ -11,7 +11,7 @@ AESTETIK 是一个卷积自编码器模型，在点（spot）水平联合整合�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ AESTETIK 是一个卷积自编码器模型，在点（spot）水平联合整合�
 ```mermaid
 xychart-beta
     title "ratschlab/aestetik 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-30 28 → 2026-12-29 29（+1）
+2026-12-01 28 → 2026-12-31 29（+1）
 
 
 ---

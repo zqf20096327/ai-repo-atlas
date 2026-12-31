@@ -1,6 +1,6 @@
 # CyberTofue/Superintelligence-1
 
-⭐ 416 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/CyberTofue/Superintelligence-1) · 个人维护
+⭐ 430 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/CyberTofue/Superintelligence-1) · 个人维护
 
 **72.9M 参数小规模推理语言模型的训练与推理套件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CyberTofue/Superintelligence-1 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 96 --> 445
-    line [125, 282, 416]
+    title "CyberTofue/Superintelligence-1 星数(近 4 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 95 --> 460
+    line [125, 282, 416, 430]
 ```
 
-2026-12-27 125 → 2026-12-30 416（+291）
+2026-12-27 125 → 2026-12-31 430（+305）
 
 
 ---

@@ -1,6 +1,6 @@
 # langchain-ai/quickjs-rs
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/langchain-ai/quickjs-rs) · 组织维护
 
 **让 Python 在沙箱中安全运行 LLM 生成 JS 脚本的库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/quickjs-rs 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-18", "2026-12-31"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-11-30 16 → 2026-12-29 18（+2）
+2026-12-01 16 → 2026-12-31 18（+2）
 
 
 ---

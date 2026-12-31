@@ -1,6 +1,6 @@
 # zen-builds/DeskPincer
 
-⭐ 3 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zen-builds/DeskPincer) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/zen-builds/DeskPincer) · 个人维护
 
 **开源桌面 computer-use agent：语音/文字让 AI 操作你的电脑**
 
@@ -40,6 +40,18 @@
 > L20: DeskPincer is a computer-use agent for your desktop: it reads the screen, moves the mouse and types, by voice or by
 > L28: - **Any AI.** Use the plan you already have through Claude Code, Codex, Copilot and others, your own API key, or a 
 > L46: |AI|Claude, ChatGPT, Gemini, Copilot, OpenRouter, Ollama and others|OpenAI's models|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zen-builds/DeskPincer 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

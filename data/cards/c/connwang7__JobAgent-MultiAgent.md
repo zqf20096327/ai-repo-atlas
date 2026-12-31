@@ -1,6 +1,6 @@
 # connwang7/JobAgent-MultiAgent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · Python · 推送 2026-09-26 · [GitHub](https://github.com/connwang7/JobAgent-MultiAgent) · 个人维护 · 中文 README
 
 **面向求职者的多智能体求职助手：简历分析、岗位搜索、求职信生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "connwang7/JobAgent-MultiAgent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

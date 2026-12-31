@@ -1,6 +1,6 @@
 # brian-j-smith/MachineShop
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 61 · R · 推送 2026-04-08 · [GitHub](https://github.com/brian-j-smith/MachineShop) · [官网](https://brian-j-smith.github.io/MachineShop/) · 个人维护
 
 **R 语言机器学习元包：统一接口做模型拟合与预测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "brian-j-smith/MachineShop 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-30 61 → 2026-12-29 61（+0）
+2026-12-01 61 → 2026-12-31 61（+0）
 
 
 ---

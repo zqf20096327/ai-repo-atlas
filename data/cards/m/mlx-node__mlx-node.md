@@ -1,6 +1,6 @@
 # mlx-node/mlx-node
 
-⭐ 179 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mlx-node/mlx-node) · [官网](https://portato.si) · 组织维护
+⭐ 180 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mlx-node/mlx-node) · [官网](https://portato.si) · 组织维护
 
 **在 Apple Silicon 上用 Node.js 运行本地 MLX 模型的引擎**
 
@@ -46,13 +46,13 @@ mlx-node 提供在 Node.js 中运行 MLX 模型的能力，包含 CLI、HTTP 服
 
 ```mermaid
 xychart-beta
-    title "mlx-node/mlx-node 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-19", "2026-12-21", "2026-12-30"]
-    y-axis "stars" 170 --> 180
-    line [171, 173, 174, 175, 176, 177, 178, 179]
+    title "mlx-node/mlx-node 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-19", "2026-12-21", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 170 --> 181
+    line [171, 173, 174, 175, 176, 177, 178, 179, 180]
 ```
 
-2026-12-01 171 → 2026-12-30 179（+8）
+2026-12-02 171 → 2026-12-31 180（+9）
 
 
 ---

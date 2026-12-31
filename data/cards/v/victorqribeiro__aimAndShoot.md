@@ -1,6 +1,6 @@
 # victorqribeiro/aimAndShoot
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 235 · JavaScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/victorqribeiro/aimAndShoot) · [官网](https://victorribeiro.com/aimAndShoot) · 个人维护
 
 **神经进化射击小游戏：敌人由遗传算法进化的神经网络控制**
 
@@ -11,7 +11,7 @@ JavaScript/Canvas 编写的浏览器射击游戏与神经进化实验：每个�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ JavaScript/Canvas 编写的浏览器射击游戏与神经进化实验：每个�
 ```mermaid
 xychart-beta
     title "victorqribeiro/aimAndShoot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 234 --> 236
     line [235, 235]
 ```
 
-2026-11-30 235 → 2026-12-29 235（+0）
+2026-12-01 235 → 2026-12-31 235（+0）
 
 
 ---

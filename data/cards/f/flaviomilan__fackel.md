@@ -1,6 +1,6 @@
 # flaviomilan/fackel
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/flaviomilan/fackel) · 个人维护
 
 **面向安全测试人员的 LLM 多代理渗透测试框架**
 
@@ -11,7 +11,7 @@ Fackel 是一个由 ReAct 代理驱动的多代理渗透测试框架，按 OSINT
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Fackel 是一个由 ReAct 代理驱动的多代理渗透测试框架，按 OSINT
 ```mermaid
 xychart-beta
     title "flaviomilan/fackel 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

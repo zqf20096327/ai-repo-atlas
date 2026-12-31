@@ -1,6 +1,6 @@
 # milad1378yz/EvoCut
 
-⭐ 11 · Python · 推送 2026-09-01 · [GitHub](https://github.com/milad1378yz/EvoCut) · 个人维护
+⭐ 11 · Python · 推送 2026-12-30 · [GitHub](https://github.com/milad1378yz/EvoCut) · 个人维护
 
 **用进化搜索与 LLM 为 MILP 自动生成加速割平面的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "milad1378yz/EvoCut 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-01 11 → 2026-12-30 11（+0）
+2026-12-02 11 → 2026-12-31 11（+0）
 
 
 ---

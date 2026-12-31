@@ -1,6 +1,6 @@
 # camthink-ai/NeoMind
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 72 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/camthink-ai/NeoMind) · [官网](https://www.camthink.ai/product/neomind/) · 组织维护 · 中文 README
 
 **在自有边缘硬件上离线运行 AI Agent 的 IoT 平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "camthink-ai/NeoMind 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-31"]
     y-axis "stars" 70 --> 73
     line [71, 72, 72]
 ```
 
-2026-12-26 71 → 2026-12-29 72（+1）
+2026-12-26 71 → 2026-12-31 72（+1）
 
 
 ---

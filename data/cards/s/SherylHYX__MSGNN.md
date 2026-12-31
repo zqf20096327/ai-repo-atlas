@@ -1,6 +1,6 @@
 # SherylHYX/MSGNN
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/SherylHYX/MSGNN) · 组织维护
 
 **符号有向图神经网络 MSGNN 论文官方代码，做节点聚类与链接预测**
 
@@ -11,7 +11,7 @@ LoG 2022 论文 MSGNN 的官方 PyTorch 实现：基于磁性符号拉普拉斯�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ LoG 2022 论文 MSGNN 的官方 PyTorch 实现：基于磁性符号拉普拉斯�
 ```mermaid
 xychart-beta
     title "SherylHYX/MSGNN 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

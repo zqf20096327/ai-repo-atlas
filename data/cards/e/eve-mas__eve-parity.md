@@ -45,12 +45,12 @@ EVE（Equilibrium Verification Environment）是面向并发与多智能体系�
 ```mermaid
 xychart-beta
     title "eve-mas/eve-parity 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-01 22 → 2026-12-30 22（+0）
+2026-12-02 22 → 2026-12-31 22（+0）
 
 
 ---

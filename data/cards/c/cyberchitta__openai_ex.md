@@ -1,6 +1,6 @@
 # cyberchitta/openai_ex
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 217 · Elixir · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/cyberchitta/openai_ex) · [官网](https://hexdocs.pm/openai_ex) · 组织维护
 
 **Elixir 语言的 OpenAI API 客户端库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cyberchitta/openai_ex 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 216 --> 219
     line [218, 217, 217]
 ```
 
-2026-11-30 218 → 2026-12-29 217（-1）
+2026-12-01 218 → 2026-12-31 217（-1）
 
 
 ---

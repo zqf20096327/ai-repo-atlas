@@ -1,6 +1,6 @@
 # mesutpiskin/computer-vision-guide
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 426 · Python · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/mesutpiskin/computer-vision-guide) · 个人维护
 
 **土耳其语计算机视觉教程：31 章，从 OpenCV 到 ViT/扩散模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mesutpiskin/computer-vision-guide 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-13", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-13", "2026-12-28", "2026-12-31"]
     y-axis "stars" 425 --> 429
     line [427, 428, 427, 426, 426]
 ```
 
-2026-11-30 427 → 2026-12-29 426（-1）
+2026-12-01 427 → 2026-12-31 426（-1）
 
 
 ---

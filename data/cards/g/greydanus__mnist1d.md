@@ -1,6 +1,6 @@
 # greydanus/mnist1d
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 266 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/greydanus/mnist1d) · 个人维护
 
 **MNIST 的 1D 类比数据集，用于测量空间归纳偏置**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "greydanus/mnist1d 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 264 --> 267
     line [265, 266, 266]
 ```
 
-2026-11-30 265 → 2026-12-29 266（+1）
+2026-12-01 265 → 2026-12-31 266（+1）
 
 
 ---

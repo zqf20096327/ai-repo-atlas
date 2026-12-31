@@ -1,6 +1,6 @@
 # molmod/psiflow
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 145 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/molmod/psiflow) · [官网](https://molmod.github.io/psiflow/) · 组织维护
 
 **面向化学与材料科学的可扩展分子模拟引擎**
 
@@ -11,7 +11,7 @@ psiflow 是用于化学和材料科学应用的分子模拟 Python 库：支持�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ psiflow 是用于化学和材料科学应用的分子模拟 Python 库：支持�
 ```mermaid
 xychart-beta
     title "molmod/psiflow 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 144 --> 146
     line [145, 145]
 ```
 
-2026-11-30 145 → 2026-12-29 145（+0）
+2026-12-01 145 → 2026-12-31 145（+0）
 
 
 ---

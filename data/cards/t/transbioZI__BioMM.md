@@ -1,6 +1,6 @@
 # transbioZI/BioMM
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · HTML · 推送 2026-06-14 · [GitHub](https://github.com/transbioZI/BioMM) · 组织维护
 
 **面向组学表型预测的生物信息引导两阶段机器学习框架（R 包）**
 
@@ -45,12 +45,12 @@ BioMM 是一个 R 语言实现的生物信息引导多阶段机器学习框架�
 ```mermaid
 xychart-beta
     title "transbioZI/BioMM 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ParallelDots/ParallelDots-Python-API
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 45 · Python · 推送 2026-01-19 · [GitHub](https://github.com/ParallelDots/ParallelDots-Python-API) · 组织维护
 
 **ParallelDots AI API 的 Python 封装客户端**
 
@@ -45,12 +45,12 @@ ParallelDots 云端 NLP 与图像分析 API 的 Python 封装库：注册账号�
 ```mermaid
 xychart-beta
     title "ParallelDots/ParallelDots-Python-API 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-30 45 → 2026-12-29 45（+0）
+2026-12-01 45 → 2026-12-31 45（+0）
 
 
 ---

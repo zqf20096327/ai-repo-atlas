@@ -1,6 +1,6 @@
 # aws/sagemaker-training-toolkit
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 531 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/aws/sagemaker-training-toolkit) · 组织维护
 
 **让任意 Docker 容器接入 SageMaker 训练的 Python 工具库**
 
@@ -11,7 +11,7 @@ AWS 官方库，可将训练脚本与依赖封装进 Docker 容器并使其兼�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ AWS 官方库，可将训练脚本与依赖封装进 Docker 容器并使其兼�
 ```mermaid
 xychart-beta
     title "aws/sagemaker-training-toolkit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 530 --> 532
     line [531, 531]
 ```
 
-2026-11-30 531 → 2026-12-29 531（+0）
+2026-12-01 531 → 2026-12-31 531（+0）
 
 
 ---

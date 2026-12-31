@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/cortex-framework
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 20 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/GoogleCloudPlatform/cortex-framework) · [官网](https://docs.cloud.google.com/cortex/docs/overview) · 组织维护
 
 **帮助企业在 Google Cloud 上构建与治理数据产品的部署框架**
 
@@ -11,7 +11,7 @@ Google Cloud 官方维护的数据云解决方案框架，包含编排框架与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Google Cloud 官方维护的数据云解决方案框架，包含编排框架与�
 ```mermaid
 xychart-beta
     title "GoogleCloudPlatform/cortex-framework 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-14", "2026-12-31"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-30 18 → 2026-12-29 20（+2）
+2026-12-01 18 → 2026-12-31 20（+2）
 
 
 ---

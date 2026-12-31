@@ -1,6 +1,6 @@
 # tianji-qingtian/AI-Native
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 46 · 推送 2026-05-07 · [GitHub](https://github.com/tianji-qingtian/AI-Native) · 个人维护 · 中文 README
 
 **创建领域特定 AI-native 工作流 skill 的方法论元框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tianji-qingtian/AI-Native 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 45 --> 49
     line [48, 46, 46]
 ```
 
-2026-11-30 48 → 2026-12-29 46（-2）
+2026-12-01 48 → 2026-12-31 46（-2）
 
 
 ---

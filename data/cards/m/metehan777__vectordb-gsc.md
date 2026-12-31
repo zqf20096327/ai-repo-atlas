@@ -1,6 +1,6 @@
 # metehan777/vectordb-gsc
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Python · 推送 2026-03-18 · [GitHub](https://github.com/metehan777/vectordb-gsc) · [官网](https://metehan.ai/blog/i-turned-16-months-of-google-search-console-data-into-a-vector-database-heres-what-i-learned/) · 个人维护
 
 **把 Google Search Console 数据转为本地向量库并用 AI 做 SEO 分析的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "metehan777/vectordb-gsc 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-30 20 → 2026-12-29 21（+1）
+2026-12-01 20 → 2026-12-31 21（+1）
 
 
 ---

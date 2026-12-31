@@ -1,6 +1,6 @@
 # Runtime-weekly/runtime-tutorials
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Runtime-weekly/runtime-tutorials) · [官网](https://www.youtube.com/@runtime-weekly) · 组织维护
 
 **为 RUNTIME 观众提供可本地运行的 LLM 教程示例合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Runtime-weekly/runtime-tutorials 星数(近 4 点)"
-    x-axis ["2026-10-18", "2026-10-19", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-10-18", "2026-10-19", "2026-12-23", "2026-12-31"]
     y-axis "stars" 4 --> 11
     line [5, 6, 10, 10]
 ```
 
-2026-10-18 5 → 2026-12-29 10（+5）
+2026-10-18 5 → 2026-12-31 10（+5）
 
 
 ---

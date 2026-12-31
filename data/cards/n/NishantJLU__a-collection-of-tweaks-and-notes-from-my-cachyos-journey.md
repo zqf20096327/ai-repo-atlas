@@ -1,6 +1,6 @@
 # NishantJLU/a-collection-of-tweaks-and-notes-from-my-cachyos-journey
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 29 · Shell · MIT · 推送 2026-06-26 · [GitHub](https://github.com/NishantJLU/a-collection-of-tweaks-and-notes-from-my-cachyos-journey) · [官网](https://cachyos.org) · 个人维护
 
 **CachyOS 本地 AI Agent 环境搭建与系统调优指南**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NishantJLU/a-collection-of-tweaks-and-notes-from-my-cachyos-journey 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-14", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-14", "2026-12-25", "2026-12-31"]
     y-axis "stars" 24 --> 30
     line [25, 27, 28, 29, 29]
 ```
 
-2026-11-30 25 → 2026-12-29 29（+4）
+2026-12-01 25 → 2026-12-31 29（+4）
 
 
 ---

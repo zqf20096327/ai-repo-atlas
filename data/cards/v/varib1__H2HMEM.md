@@ -1,6 +1,6 @@
 # varib1/H2HMEM
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Python · 推送 2026-06-21 · [GitHub](https://github.com/varib1/H2HMEM) · [官网](https://h2hmemprojectpage.vercel.app/) · 组织维护
 
 **评测人人对话中多模态 LLM 记忆能力的基准（25 对话/2236 QA）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "varib1/H2HMEM 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

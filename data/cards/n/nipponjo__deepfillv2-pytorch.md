@@ -1,6 +1,6 @@
 # nipponjo/deepfillv2-pytorch
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 220 · Python · 推送 2026-06-14 · [GitHub](https://github.com/nipponjo/deepfillv2-pytorch) · 个人维护
 
 **DeepFill v2 图像修复的 PyTorch 复现实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nipponjo/deepfillv2-pytorch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 219 --> 221
     line [220, 220]
 ```
 
-2026-11-30 220 → 2026-12-29 220（+0）
+2026-12-01 220 → 2026-12-31 220（+0）
 
 
 ---

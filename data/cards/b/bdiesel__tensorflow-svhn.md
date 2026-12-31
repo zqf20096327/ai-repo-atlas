@@ -1,6 +1,6 @@
 # bdiesel/tensorflow-svhn
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 28 · Python · 推送 2026-11-23 · [GitHub](https://github.com/bdiesel/tensorflow-svhn) · 个人维护
 
 **基于 SVHN 数据集识别真实照片中多位数字序列的 TensorFlow 模型**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "bdiesel/tensorflow-svhn 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

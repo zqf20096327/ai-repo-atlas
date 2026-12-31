@@ -1,10 +1,10 @@
 # yamadashy/repomix
 
-⭐ 30,215 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/yamadashy/repomix) · [官网](https://repomix.com) · 个人维护
+⭐ 30,225 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yamadashy/repomix) · [官网](https://repomix.com) · 个人维护
 
-**把整个仓库打包成单个 AI 友好文件供 LLM 使用**
+**把整个代码仓库打包成单个 AI 友好文件的开发者工具**
 
-将代码库打包为单个 AI 友好格式文件的工具，输出支持 XML（默认）、Markdown、JSON、纯文本，附带文件级与全仓库 token 计数。内置 Secretlint 排除匹配已知凭证格式的文件，`--compress` 用 Tree-sitter 抽取关键代码元素降低 token 数。可通过 CLI（npx/npm 全局安装）、repomix.com 网页、Chrome/Firefox 浏览器扩展、社区 VSCode 扩展运行，支持打包远程仓库、stdin 文件列表、包含 git 日志，Docker 镜像可隔离运行。面向需将代码库交给 LLM 分析的开发者。
+Repomix 将整个仓库合并为一个 AI 可读格式的文件，用于将代码库交给 LLM 处理。提供 npm CLI 与 repomix.com 网页、Chrome/Firefox 浏览器扩展、社区维护的 VSCode 扩展四种使用途径。支持 XML/Markdown/JSON/纯文本输出格式、逐文件与整库 token 计数、--compress 选项用 Tree-sitter 抽取关键代码元素以减少 token、遵循 .gitignore 等忽略规则，并内置 Secretlint 检测凭据格式文件并从输出中排除。支持 --remote 打包远程仓库与 --stdin 管道输入文件列表。
 
 ## 筛选速览
 
@@ -27,16 +27,17 @@
 
 ## 能力要点
 
-- 单命令打包整个仓库为 XML/Markdown/JSON/纯文本文件
-- 文件级与全仓库 token 计数，Tree-sitter 代码压缩选项
-- Secretlint 凭证格式检测并从输出中排除
-- 支持远程仓库打包、stdin 文件列表与 git 日志包含
+- 一条命令将仓库打包为单文件，支持 XML/Markdown/JSON/纯文本格式
+- 逐文件与整库 token 计数，用于评估 LLM 上下文限制
+- --compress 基于 Tree-sitter 抽取关键代码元素降低 token 量
+- 集成 Secretlint 检测并排除含凭据的文件，遵循 .gitignore/.repomixignore
 
 ## 适用场景
 
-- 把代码库打包后交给 ChatGPT/Claude 做代码审查与重构建议
-- 基于全仓库上下文生成文档或测试用例
-- 在浏览器中直接打包 GitHub 仓库获取 AI 可读文件
+- 把代码库打包后交给 AI 做代码评审与重构建议
+- 基于打包文件让 AI 生成项目文档或单元测试
+- 远程打包 GitHub 仓库以供 AI 工具分析
+- 通过压缩输出适配 LLM 的上下文窗口限制
 
 ## 场景标签
 
@@ -46,20 +47,20 @@
 
 > L41: 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file.
 > L66: - **AI-Optimized**: Formats your codebase in a way that's easy for AI to understand and process.
-> L233: Once you have generated the packed file, you can use it with Generative AI tools like ChatGPT, DeepSeek, Perplexit
+> L93: That's it! Repomix will generate a `repomix-output.xml` file in your current directory, containing your entire
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yamadashy/repomix 星数(近 27 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 29439 --> 30285
-    line [29509, 29542, 29569, 29592, 29618, 29631, 29667, 29720, 29774, 29819, 29838, 29862, 29889, 29917, 29942, 29988, 30006, 30014, 30038, 30058, 30073, 30087, 30106, 30131, 30150, 30174, 30215]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 29474 --> 30293
+    line [29542, 29569, 29592, 29618, 29631, 29667, 29720, 29774, 29819, 29838, 29862, 29889, 29917, 29942, 29988, 30006, 30014, 30038, 30058, 30073, 30087, 30106, 30131, 30150, 30174, 30215, 30225]
 ```
 
-2026-12-01 29,509 → 2026-12-30 30,215（+706）
+2026-12-02 29,542 → 2026-12-31 30,225（+683）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c1fb4ef5d271` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ab02dfce00b1` · [字段定义](../../DATASET.md)*

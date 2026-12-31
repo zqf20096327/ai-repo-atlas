@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Verzeta/Verzeta-Studio 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    title "Verzeta/Verzeta-Studio 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
 ```
 
-2026-12-01 20 → 2026-12-30 21（+1）
+2026-12-02 21 → 2026-12-31 21（+0）
 
 
 ---

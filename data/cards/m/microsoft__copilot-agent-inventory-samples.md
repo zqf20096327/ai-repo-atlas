@@ -1,6 +1,6 @@
 # microsoft/copilot-agent-inventory-samples
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 30 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/copilot-agent-inventory-samples) · 组织维护
 
 **给租户管理员盘点 Microsoft 365 租户内 Copilot 代理的示例方案集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/copilot-agent-inventory-samples 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-19", "2026-12-31"]
     y-axis "stars" 27 --> 31
     line [28, 29, 30, 30]
 ```
 
-2026-11-30 28 → 2026-12-29 30（+2）
+2026-12-01 28 → 2026-12-31 30（+2）
 
 
 ---

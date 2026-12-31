@@ -1,6 +1,6 @@
 # Abhiindigloo/EvalHarness
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Abhiindigloo/EvalHarness) · [官网](https://indigloo.co) · 组织维护
 
 **帮开发者找到通过自定测试的最便宜 AI 模型的 MCP 工具**
 
@@ -11,7 +11,7 @@ Model Finder 由五个 Agent Skills 加一个本地 MCP server 组成（Python 3
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Model Finder 由五个 Agent Skills 加一个本地 MCP server 组成（Python 3
 ```mermaid
 xychart-beta
     title "Abhiindigloo/EvalHarness 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-07", "2026-12-12", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-11-23", "2026-12-07", "2026-12-12", "2026-12-23", "2026-12-31"]
     y-axis "stars" 6 --> 14
     line [7, 11, 12, 13, 13]
 ```
 
-2026-11-22 7 → 2026-12-29 13（+6）
+2026-11-23 7 → 2026-12-31 13（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # rebelthor/warble
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 42 · Go · MIT · 推送 2026-06-16 · [GitHub](https://github.com/rebelthor/warble) · 个人维护 · 中文 README
 
 **M5Stack StackChan 机器人的全本地 AI 语音后端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rebelthor/warble 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-26", "2026-12-29"]
-    y-axis "stars" 36 --> 42
-    line [37, 38, 39, 41, 41]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 36 --> 43
+    line [37, 38, 39, 41, 42]
 ```
 
-2026-11-30 37 → 2026-12-29 41（+4）
+2026-12-01 37 → 2026-12-31 42（+5）
 
 
 ---

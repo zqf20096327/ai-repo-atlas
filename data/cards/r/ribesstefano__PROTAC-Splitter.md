@@ -1,6 +1,6 @@
 # ribesstefano/PROTAC-Splitter
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 32 · Jupyter Notebook · MIT · 推送 2026-11-02 · [GitHub](https://github.com/ribesstefano/PROTAC-Splitter) · [官网](https://huggingface.co/spaces/ailab-bio/PROTAC-Splitter-App) · 组织维护
 
 **将 PROTAC 分子自动拆分为 E3 配体/连接子/POI 弹头的 ML 框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ribesstefano/PROTAC-Splitter 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-11-30 31 → 2026-12-29 32（+1）
+2026-12-01 31 → 2026-12-31 32（+1）
 
 
 ---

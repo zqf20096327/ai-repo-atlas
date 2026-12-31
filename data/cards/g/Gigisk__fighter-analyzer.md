@@ -1,6 +1,6 @@
 # Gigisk/fighter-analyzer
 
-⭐ 3 · 推送 2026-12-22 · [GitHub](https://github.com/Gigisk/fighter-analyzer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 UFC 单机位转播的视觉分析：识别、3D 重建与统计**
 

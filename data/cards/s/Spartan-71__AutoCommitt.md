@@ -1,6 +1,6 @@
 # Spartan-71/AutoCommitt
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 43 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Spartan-71/AutoCommitt) · [官网](https://pypi.org/project/autocommitt/) · 个人维护
 
 **为开发者用本地 Ollama 模型生成 Git 提交信息的 CLI 工具**
 
@@ -11,7 +11,7 @@ AutoCommitt 是一个 FOSS 的命令行工具：读取用户已暂存（git add�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ AutoCommitt 是一个 FOSS 的命令行工具：读取用户已暂存（git add�
 ```mermaid
 xychart-beta
     title "Spartan-71/AutoCommitt 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-04", "2026-12-31"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-12-04 43 → 2026-12-29 43（+0）
+2026-12-04 43 → 2026-12-31 43（+0）
 
 
 ---

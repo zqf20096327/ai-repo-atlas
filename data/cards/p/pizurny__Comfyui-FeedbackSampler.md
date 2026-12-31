@@ -1,6 +1,6 @@
 # pizurny/Comfyui-FeedbackSampler
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-02-08 · [GitHub](https://github.com/pizurny/Comfyui-FeedbackSampler) · 个人维护
 
 **ComfyUI 自定义采样器：迭代反馈循环生成 Deforum 风格缩放动画**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pizurny/Comfyui-FeedbackSampler 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 34 --> 37
     line [35, 36, 36]
 ```
 
-2026-11-30 35 → 2026-12-29 36（+1）
+2026-12-01 35 → 2026-12-31 36（+1）
 
 
 ---

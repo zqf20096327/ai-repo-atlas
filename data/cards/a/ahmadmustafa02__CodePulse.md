@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ahmadmustafa02/CodePulse 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    title "ahmadmustafa02/CodePulse 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 17 --> 43
-    line [19, 41]
+    line [19, 41, 41]
 ```
 
-2026-12-28 19 → 2026-12-30 41（+22）
+2026-12-28 19 → 2026-12-31 41（+22）
 
 
 ---

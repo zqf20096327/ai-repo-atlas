@@ -1,6 +1,6 @@
 # kOlapsis/palier
 
-⭐ 32 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/kOlapsis/palier) · [官网](https://kolapsis.github.io/palier/) · 个人维护
+⭐ 33 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/kOlapsis/palier) · [官网](https://kolapsis.github.io/palier/) · 个人维护
 
 **AI 规划升级路径的 Docker Compose 自动更新工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "kOlapsis/palier 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-22", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 17 --> 33
-    line [18, 21, 22, 25, 26, 27, 29, 32]
+    title "kOlapsis/palier 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-22", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 17 --> 34
+    line [18, 21, 22, 25, 26, 27, 29, 32, 33]
 ```
 
-2026-12-01 18 → 2026-12-30 32（+14）
+2026-12-02 18 → 2026-12-31 33（+15）
 
 
 ---

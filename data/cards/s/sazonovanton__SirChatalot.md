@@ -1,6 +1,6 @@
 # sazonovanton/SirChatalot
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 74 · Python · GPL-3.0 · 推送 2026-08-07 · [GitHub](https://github.com/sazonovanton/SirChatalot) · 个人维护
 
 **面向 Telegram 用户的 AI 对话机器人：多模型接入与代理工具**
 
@@ -11,7 +11,7 @@ Python 实现的 Telegram 聊天机器人，连接任意 OpenAI 兼容 API（Ope
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Python 实现的 Telegram 聊天机器人，连接任意 OpenAI 兼容 API（Ope
 ```mermaid
 xychart-beta
     title "sazonovanton/SirChatalot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-11-30 74 → 2026-12-29 74（+0）
+2026-12-01 74 → 2026-12-31 74（+0）
 
 
 ---

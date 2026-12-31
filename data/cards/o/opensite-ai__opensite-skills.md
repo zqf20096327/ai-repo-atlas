@@ -1,6 +1,6 @@
 # opensite-ai/opensite-skills
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · Python · 推送 2026-12-03 · [GitHub](https://github.com/opensite-ai/opensite-skills) · [官网](https://opensite.ai) · 组织维护
 
 **为多平台 AI 编程 agent 提供同步技能库与持久记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "opensite-ai/opensite-skills 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # zh-plus/openlrc
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 686 · Python · MIT · 推送 2026-08-10 · [GitHub](https://github.com/zh-plus/openlrc) · [官网](https://zh-plus.github.io/openlrc/) · 个人维护 · 中文 README
 
 **用 Whisper+LLM 将音频转录翻译为 LRC 字幕的 Python 库**
 
@@ -11,7 +11,7 @@ Python 库 Open-Lyrics：用 faster-whisper 转录音频，再调用 OpenAI/Anth
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Python 库 Open-Lyrics：用 faster-whisper 转录音频，再调用 OpenAI/Anth
 ```mermaid
 xychart-beta
     title "zh-plus/openlrc 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-16", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-16", "2026-12-22", "2026-12-31"]
     y-axis "stars" 683 --> 688
-    line [684, 685, 686, 687, 687]
+    line [684, 685, 686, 687, 686]
 ```
 
-2026-11-30 684 → 2026-12-29 687（+3）
+2026-12-01 684 → 2026-12-31 686（+2）
 
 
 ---

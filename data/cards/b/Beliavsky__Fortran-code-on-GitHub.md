@@ -1,6 +1,6 @@
 # Beliavsky/Fortran-code-on-GitHub
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 393 · Python · Unlicense · 推送 2026-12-29 · [GitHub](https://github.com/Beliavsky/Fortran-code-on-GitHub) · [官网](https://beliavsky.github.io/Fortran-code-on-GitHub/) · 个人维护
 
 **按主题分类的 GitHub Fortran 代码目录清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Unlicense |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "Beliavsky/Fortran-code-on-GitHub 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-16", "2026-12-24", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-16", "2026-12-24", "2026-12-28", "2026-12-31"]
     y-axis "stars" 389 --> 394
     line [391, 390, 391, 392, 393, 393]
 ```
 
-2026-11-30 391 → 2026-12-29 393（+2）
+2026-12-01 391 → 2026-12-31 393（+2）
 
 
 ---

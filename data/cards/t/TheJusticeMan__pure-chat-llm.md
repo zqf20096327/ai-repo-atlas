@@ -1,6 +1,6 @@
 # TheJusticeMan/pure-chat-llm
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-08-11 · [GitHub](https://github.com/TheJusticeMan/pure-chat-llm) · 个人维护
 
 **把 Obsidian 笔记变成 AI 对话界面的插件，带 Agent 工具**
 
@@ -11,7 +11,7 @@ Obsidian 社区插件，将任意笔记转为内联 AI 聊天界面，支持 Ope
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Obsidian 社区插件，将任意笔记转为内联 AI 聊天界面，支持 Ope
 ```mermaid
 xychart-beta
     title "TheJusticeMan/pure-chat-llm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

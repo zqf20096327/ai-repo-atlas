@@ -1,6 +1,6 @@
 # MuhammedM294/waterseg
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/MuhammedM294/waterseg) · 个人维护
 
 **用 U-Net 从 Sentinel-1 SAR 影像分割埃及 Toushka 湖水体**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MuhammedM294/waterseg 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [13, 12, 12]
 ```
 
-2026-11-30 13 → 2026-12-29 12（-1）
+2026-12-01 13 → 2026-12-31 12（-1）
 
 
 ---

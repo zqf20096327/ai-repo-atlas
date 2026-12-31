@@ -1,6 +1,6 @@
 # The-Incredible-Gamma-Man/HomeLab_Dashboard_MCP_Integrated
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Shell · MIT · 推送 2026-04-01 · [GitHub](https://github.com/The-Incredible-Gamma-Man/HomeLab_Dashboard_MCP_Integrated) · 个人维护
 
 **可完全离线运行的自托管 Homelab 仪表盘，内置 MCP Agent AI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "The-Incredible-Gamma-Man/HomeLab_Dashboard_MCP_Integrated 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

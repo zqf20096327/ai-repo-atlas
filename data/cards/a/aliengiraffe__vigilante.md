@@ -1,6 +1,6 @@
 # aliengiraffe/vigilante
 
-⭐ 43 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/aliengiraffe/vigilante) · 个人维护
+⭐ 44 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/aliengiraffe/vigilante) · 个人维护
 
 **为编码 agent 提供沙箱化 issue-to-PR 编排的本地控制面**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aliengiraffe/vigilante 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-30"]
-    y-axis "stars" 41 --> 44
-    line [42, 43, 43]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-31"]
+    y-axis "stars" 41 --> 45
+    line [42, 43, 44]
 ```
 
-2026-12-01 42 → 2026-12-30 43（+1）
+2026-12-02 42 → 2026-12-31 44（+2）
 
 
 ---

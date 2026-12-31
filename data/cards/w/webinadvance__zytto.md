@@ -1,6 +1,6 @@
 # webinadvance/zytto
 
-⭐ 5 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/webinadvance/zytto) · [官网](https://pypi.org/project/zytto/) · 组织维护
+⭐ 6 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/webinadvance/zytto) · [官网](https://pypi.org/project/zytto/) · 组织维护
 
 **在 Claude Code 等编程 CLI 发送前遮蔽本机隐私数据的工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "webinadvance/zytto 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 2 --> 6
-    line [3, 5]
+    title "webinadvance/zytto 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-28 3 → 2026-12-30 5（+2）
+2026-12-28 3 → 2026-12-31 6（+3）
 
 
 ---

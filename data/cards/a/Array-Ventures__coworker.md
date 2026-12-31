@@ -1,6 +1,6 @@
 # Array-Ventures/coworker
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-02-25 · [GitHub](https://github.com/Array-Ventures/coworker) · [官网](https://railway.com/deploy/coworker) · 组织维护
 
 **开源 AI agent 桌面应用：聊天助手、MCP 管理与应用构建**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Array-Ventures/coworker 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 43 --> 46
     line [44, 45, 45]
 ```
 
-2026-11-30 44 → 2026-12-29 45（+1）
+2026-12-01 44 → 2026-12-31 45（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # SarodYatawatta/federated-pytorch-test
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 42 · Python · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/SarodYatawatta/federated-pytorch-test) · 个人维护
 
 **面向研究者的 PyTorch 联邦学习实验代码集（CIFAR10）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SarodYatawatta/federated-pytorch-test 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 42（+0）
 
 
 ---

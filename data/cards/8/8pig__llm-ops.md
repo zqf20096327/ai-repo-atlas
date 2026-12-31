@@ -1,6 +1,6 @@
 # 8pig/llm-ops
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 13 · Python · 推送 2026-11-28 · [GitHub](https://github.com/8pig/llm-ops) · 个人维护 · 中文 README
 
 **面向开发者的 AI 应用可视化编排开发平台（Agent/工作流/RAG）**
 
@@ -47,12 +47,12 @@ LLMOps 是一个 AI 原生应用开发平台：通过可视化方式编排单/�
 ```mermaid
 xychart-beta
     title "8pig/llm-ops 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

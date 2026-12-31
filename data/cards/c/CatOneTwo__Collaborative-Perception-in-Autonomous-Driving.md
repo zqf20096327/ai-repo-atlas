@@ -1,6 +1,6 @@
 # CatOneTwo/Collaborative-Perception-in-Autonomous-Driving
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 69 · 推送 2026-06-01 · [GitHub](https://github.com/CatOneTwo/Collaborative-Perception-in-Autonomous-Driving) · 组织维护 · 中文 README
 
 **自动驾驶协同感知综述论文的论文/数据集收集清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "CatOneTwo/Collaborative-Perception-in-Autonomous-Driving 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-30 69 → 2026-12-29 69（+0）
+2026-12-01 69 → 2026-12-31 69（+0）
 
 
 ---

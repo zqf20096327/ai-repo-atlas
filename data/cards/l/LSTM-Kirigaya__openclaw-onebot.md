@@ -1,6 +1,6 @@
 # LSTM-Kirigaya/openclaw-onebot
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 143 · TypeScript · MIT · 推送 2026-05-07 · [GitHub](https://github.com/LSTM-Kirigaya/openclaw-onebot) · 个人维护 · 中文 README
 
 **OpenClaw 的 OneBot v11 渠道插件，用于 QQ 接入 AI 助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LSTM-Kirigaya/openclaw-onebot 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 142 --> 145
     line [144, 143, 143]
 ```
 
-2026-11-30 144 → 2026-12-29 143（-1）
+2026-12-01 144 → 2026-12-31 143（-1）
 
 
 ---

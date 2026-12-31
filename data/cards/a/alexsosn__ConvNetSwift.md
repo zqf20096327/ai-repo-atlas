@@ -1,6 +1,6 @@
 # alexsosn/ConvNetSwift
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 42 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/alexsosn/ConvNetSwift) · 个人维护
 
 **ConvnetJS 的 Swift 移植版：在 Swift 中训练神经网络**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "alexsosn/ConvNetSwift 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-27", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-12-27 42 → 2026-12-29 42（+0）
+2026-12-27 42 → 2026-12-31 42（+0）
 
 
 ---

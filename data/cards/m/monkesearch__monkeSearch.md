@@ -1,6 +1,6 @@
 # monkesearch/monkeSearch
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 207 · Python · Apache-2.0 · 推送 2026-06-19 · [GitHub](https://github.com/monkesearch/monkeSearch) · 个人维护
 
 **本地离线的自然语言文件搜索：为 AI 代理桥接 macOS Spotlight**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "monkesearch/monkeSearch 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 204 --> 207
-    line [205, 206, 206]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
+    y-axis "stars" 204 --> 208
+    line [205, 206, 207]
 ```
 
-2026-11-30 205 → 2026-12-29 206（+1）
+2026-12-01 205 → 2026-12-31 207（+2）
 
 
 ---

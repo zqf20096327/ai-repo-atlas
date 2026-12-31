@@ -1,6 +1,6 @@
 # junkunyuan/Awesome-Domain-Generalization
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 548 · 推送 2026-11-07 · [GitHub](https://github.com/junkunyuan/Awesome-Domain-Generalization) · 个人维护
 
 **领域泛化（Domain Generalization）论文与代码策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "junkunyuan/Awesome-Domain-Generalization 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-06", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 543 --> 548
-    line [544, 545, 546, 547, 547]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-06", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 543 --> 549
+    line [544, 545, 546, 547, 548]
 ```
 
-2026-11-30 544 → 2026-12-29 547（+3）
+2026-12-01 544 → 2026-12-31 548（+4）
 
 
 ---

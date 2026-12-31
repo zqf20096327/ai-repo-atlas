@@ -1,6 +1,6 @@
 # AadiXD200/polymarket-weather-bot
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Python · 推送 2026-04-05 · [GitHub](https://github.com/AadiXD200/polymarket-weather-bot) · 个人维护
 
 **Polymarket 天气衍生品市场的自动量化交易机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AadiXD200/polymarket-weather-bot 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-17", "2026-12-31"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-11-30 15 → 2026-12-29 17（+2）
+2026-12-01 15 → 2026-12-31 18（+3）
 
 
 ---

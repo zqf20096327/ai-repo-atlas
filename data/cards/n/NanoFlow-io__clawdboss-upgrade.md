@@ -1,6 +1,6 @@
 # NanoFlow-io/clawdboss-upgrade
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 46 · Shell · 推送 2026-03-11 · [GitHub](https://github.com/NanoFlow-io/clawdboss-upgrade) · [官网](https://github.com/NanoFlow-io/clawdboss) · 组织维护
 
 **已有 OpenClaw 安装的非破坏性升级脚本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NanoFlow-io/clawdboss-upgrade 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-30 46 → 2026-12-29 46（+0）
+2026-12-01 46 → 2026-12-31 46（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # purshottamrakesh/Class-Snap
 
-⭐ 6 · Dart · 推送 2026-12-13 · [GitHub](https://github.com/purshottamrakesh/Class-Snap) · 个人维护
+⭐ 6 · Dart · 推送 2026-12-30 · [GitHub](https://github.com/purshottamrakesh/Class-Snap) · 个人维护
 
 **离线优先的课件库与端上 RAG 学习助手应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "purshottamrakesh/Class-Snap 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-30"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-31"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-12-12 5 → 2026-12-30 6（+1）
+2026-12-12 5 → 2026-12-31 6（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # gradion-ai/freeact
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 131 · Python · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/gradion-ai/freeact) · [官网](https://gradion-ai.github.io/freeact/) · 组织维护
 
 **通过代码动作执行的通用 AI agent，支持 CLI 与 Python SDK**
 
@@ -11,7 +11,7 @@ Freeact 是一个通用 AI agent，在 ipybox 提供的有状态执行环境中�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Freeact 是一个通用 AI agent，在 ipybox 提供的有状态执行环境中�
 ```mermaid
 xychart-beta
     title "gradion-ai/freeact 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 130 --> 132
     line [131, 131]
 ```
 
-2026-11-30 131 → 2026-12-29 131（+0）
+2026-12-01 131 → 2026-12-31 131（+0）
 
 
 ---

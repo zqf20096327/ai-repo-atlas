@@ -1,6 +1,6 @@
 # htqin/BiFSMNv2
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 37 · Python · 推送 2026-09-11 · [GitHub](https://github.com/htqin/BiFSMNv2) · 组织维护 · 中文 README
 
 **二值神经网络关键词检出模型 BiFSMNv2 的 PyTorch 实现**
 
@@ -46,12 +46,12 @@ IEEE TNNLS 2024 论文的官方 PyTorch 实现：BiFSMNv2 是用于关键词检�
 ```mermaid
 xychart-beta
     title "htqin/BiFSMNv2 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-30 37 → 2026-12-29 37（+0）
+2026-12-01 37 → 2026-12-31 37（+0）
 
 
 ---

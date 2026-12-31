@@ -1,6 +1,6 @@
 # tvcn/local-ai-video-production
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/tvcn/local-ai-video-production) · [官网](https://ai.tvcn.org/) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/tvcn/local-ai-video-production) · [官网](https://ai.tvcn.org/) · 个人维护 · 中文 README
 
 **面向视频创作者的本地 AI 视频制作中英双语开放课程与片场**
 
@@ -41,6 +41,18 @@ TVCN 维护的开源内容仓，收录 152 篇中英双语 Markdown（76 对，1
 > L1: # 本地 AI 做视频开放课程与实战片场 / Local AI Video Production
 > L3: > TVCN 的开源 AI 视频内容仓，只对应 **AI 做视频站**（ai.tvcn.org）：**152 篇中英双语 Markdown（76 对，18 个栏目）**，覆盖本地优先的 AI 视频生产、AI 短剧、短视频、工作流、模
 > L36: - **按任务查找**：短剧看 `drama/`，短视频看 `short/`，模型看 `models/`，工具看 `tools/`，排障与交付看 `fix/`、`deliver/`，知识与技巧看 `knowledge/`。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tvcn/local-ai-video-production 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

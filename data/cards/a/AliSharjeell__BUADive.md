@@ -1,6 +1,6 @@
 # AliSharjeell/BUADive
 
-⭐ 967 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AliSharjeell/BUADive) · 个人维护
+⭐ 1,277 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AliSharjeell/BUADive) · 个人维护
 
 **给电脑用户一个用语音驱动、可中途改口的桌面自动化 Agent**
 
@@ -47,13 +47,13 @@ Rust 编写的 Computer Use Agent，支持 Windows/macOS/Linux。用户按 Alt+S
 
 ```mermaid
 xychart-beta
-    title "AliSharjeell/BUADive 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
-    y-axis "stars" 179 --> 1038
-    line [250, 967]
+    title "AliSharjeell/BUADive 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 148 --> 1379
+    line [250, 967, 1277]
 ```
 
-2026-12-28 250 → 2026-12-30 967（+717）
+2026-12-28 250 → 2026-12-31 1,277（+1,027）
 
 
 ---

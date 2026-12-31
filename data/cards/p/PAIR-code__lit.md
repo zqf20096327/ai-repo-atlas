@@ -1,6 +1,6 @@
 # PAIR-code/lit
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 3,680 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/PAIR-code/lit) · [官网](https://pair-code.github.io/lit) · 组织维护
 
 **可视化交互式 ML 模型理解与调试工具，支持文本/图像/表格数据**
 
@@ -11,7 +11,7 @@ LIT（Learning Interpretability Tool，前身为 Language Interpretability Tool�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ LIT（Learning Interpretability Tool，前身为 Language Interpretability Tool�
 ```mermaid
 xychart-beta
     title "PAIR-code/lit 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-27", "2026-12-31"]
     y-axis "stars" 3674 --> 3681
     line [3675, 3676, 3677, 3678, 3679, 3680, 3680]
 ```
 
-2026-11-30 3,675 → 2026-12-29 3,680（+5）
+2026-12-01 3,675 → 2026-12-31 3,680（+5）
 
 
 ---

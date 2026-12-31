@@ -1,6 +1,6 @@
 # cvarley/Nev
 
-⭐ 3 · C# · MIT · 推送 2026-12-07 · [GitHub](https://github.com/cvarley/Nev) · [官网](https://www.nev-ai.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 .NET/C# 开发者的本地语义决策引擎**
 
@@ -11,7 +11,7 @@ Nev 是面向 .NET 的开源语义决策引擎，在本地 CPU 上运行，受 T
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

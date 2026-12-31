@@ -1,6 +1,6 @@
 # NeuromatchAcademy/course-content-dl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 823 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-11-15 · [GitHub](https://github.com/NeuromatchAcademy/course-content-dl) · [官网](https://deeplearning.neuromatch.io/) · 组织维护
 
 **Neuromatch Academy 深度学习课程内容库：代码优先的教学大纲与教程**
 
@@ -11,7 +11,7 @@ Neuromatch Academy（NMA-DL）深度学习课程的公开内容仓库，覆盖�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Neuromatch Academy（NMA-DL）深度学习课程的公开内容仓库，覆盖�
 ```mermaid
 xychart-beta
     title "NeuromatchAcademy/course-content-dl 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 821 --> 824
     line [822, 823, 823]
 ```
 
-2026-11-30 822 → 2026-12-29 823（+1）
+2026-12-01 822 → 2026-12-31 823（+1）
 
 
 ---

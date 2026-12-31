@@ -40,6 +40,18 @@
 > L3: **Differential testing and spec-gap audit of Anthropic's Rattle language and its AnTT proof checker.**
 > L18: Rattle is Anthropic's formally verified, Rust-like systems language, released on 17 December 2026 as a research pre
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mukkandi-Sridhar/rattle-specgap 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `7b4a6381f0fa` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # calebevans/cordon
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 165 · Python · Apache-2.0 · 推送 2026-07-20 · [GitHub](https://github.com/calebevans/cordon) · [官网](https://pypi.org/project/cordon/) · 个人维护
 
 **用嵌入与密度评分从海量日志中提取语义异常段的工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "calebevans/cordon 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 164 --> 167
-    line [165, 166, 166]
+    line [165, 166, 165]
 ```
 
-2026-11-30 165 → 2026-12-29 166（+1）
+2026-12-01 165 → 2026-12-31 165（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # lingyzhu0101/Awesome_GLC
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 15 · 推送 2026-05-09 · [GitHub](https://github.com/lingyzhu0101/Awesome_GLC) · 组织维护 · 中文 README
 
 **生成式学习压缩（GLC）论文清单：图像/视频生成压缩与评测条件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lingyzhu0101/Awesome_GLC 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

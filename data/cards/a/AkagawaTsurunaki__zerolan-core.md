@@ -1,6 +1,6 @@
 # AkagawaTsurunaki/zerolan-core
 
-⭐ 122 · Python · MIT · 推送 2026-04-14 · [GitHub](https://github.com/AkagawaTsurunaki/zerolan-core) · [官网](https://github.com/AkagawaTsurunaki/zerolan-core) · 个人维护 · 中文 README
+⭐ 121 · Python · MIT · 推送 2026-04-14 · [GitHub](https://github.com/AkagawaTsurunaki/zerolan-core) · [官网](https://github.com/AkagawaTsurunaki/zerolan-core) · 个人维护 · 中文 README
 
 **本地 AI 模型统一部署与推理服务封装层，供配套机器人等项目调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AkagawaTsurunaki/zerolan-core 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 121 --> 123
-    line [122, 122]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 120 --> 123
+    line [122, 121]
 ```
 
-2026-12-01 122 → 2026-12-30 122（+0）
+2026-12-02 122 → 2026-12-31 121（-1）
 
 
 ---

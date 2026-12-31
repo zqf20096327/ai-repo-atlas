@@ -1,6 +1,6 @@
 # NVIDIA/elements
 
-⭐ 127 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/NVIDIA/elements) · [官网](https://nvidia.github.io/elements/) · 组织维护
+⭐ 128 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/NVIDIA/elements) · [官网](https://nvidia.github.io/elements/) · 组织维护
 
 **面向 AI 工厂/机器人/自动驾驶的 UI SDK 与 agent 工具包**
 
@@ -44,13 +44,13 @@ NVIDIA Elements 是一套 UI SDK 与面向 agent 的开发者工具集：以 Web
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/elements 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-21", "2026-12-30"]
-    y-axis "stars" 121 --> 128
-    line [122, 124, 125, 126, 127]
+    title "NVIDIA/elements 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-10", "2026-12-21", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 121 --> 129
+    line [122, 124, 125, 126, 127, 128]
 ```
 
-2026-12-01 122 → 2026-12-30 127（+5）
+2026-12-02 122 → 2026-12-31 128（+6）
 
 
 ---

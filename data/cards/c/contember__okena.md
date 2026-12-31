@@ -1,6 +1,6 @@
 # contember/okena
 
-⭐ 110 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/contember/okena) · [官网](https://www.okena.dev) · 组织维护
+⭐ 110 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/contember/okena) · [官网](https://www.okena.dev) · 组织维护
 
 **面向开发者的 Rust 原生终端复用器，含工作区与 AI 工具集成**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "contember/okena 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 104 --> 111
-    line [105, 106, 107, 108, 109, 110, 110]
+    title "contember/okena 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 105 --> 111
+    line [106, 107, 108, 109, 110, 110]
 ```
 
-2026-12-01 105 → 2026-12-30 110（+5）
+2026-12-02 106 → 2026-12-31 110（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Azure-Samples/eShopLite
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 173 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Azure-Samples/eShopLite) · [官网](https://aka.ms/eshoplite/repo) · 组织维护
 
 **.NET 电商参考应用集：演示语义搜索、MCP 等场景**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Azure-Samples/eShopLite 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-18", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-18", "2026-12-24", "2026-12-31"]
     y-axis "stars" 171 --> 175
-    line [173, 174, 173, 172, 172]
+    line [173, 174, 173, 172, 173]
 ```
 
-2026-11-22 173 → 2026-12-29 172（-1）
+2026-11-23 173 → 2026-12-31 173（+0）
 
 
 ---

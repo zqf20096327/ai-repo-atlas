@@ -1,6 +1,6 @@
 # iridia-ulb/references
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · TeX · 推送 2026-12-18 · [GitHub](https://github.com/iridia-ulb/references) · [官网](https://iridia-ulb.github.io/references/) · 组织维护
 
 **IRIDIA 实验室共享的 BibTeX 参考文献库：供论文引用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iridia-ulb/references 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

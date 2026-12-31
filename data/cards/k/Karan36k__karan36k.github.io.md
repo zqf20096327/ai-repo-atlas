@@ -1,6 +1,6 @@
 # Karan36k/karan36k.github.io
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · HTML · 推送 2026-03-11 · [GitHub](https://github.com/Karan36k/karan36k.github.io) · [官网](https://massivefile.com) · 个人维护
 
 **个人数据科学与编程学习文章的网站源码仓库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "Karan36k/karan36k.github.io 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # lsszz2100/Claude_100
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 69 · PowerShell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lsszz2100/Claude_100) · 个人维护
 
 **面向入门到进阶学习者的 Claude Code 中文教程书原稿（韩语）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lsszz2100/Claude_100 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-29"]
-    y-axis "stars" 67 --> 69
-    line [68, 68]
+    x-axis ["2026-12-18", "2026-12-31"]
+    y-axis "stars" 67 --> 70
+    line [68, 69]
 ```
 
-2026-12-18 68 → 2026-12-29 68（+0）
+2026-12-18 68 → 2026-12-31 69（+1）
 
 
 ---

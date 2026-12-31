@@ -1,6 +1,6 @@
 # ODINN-SciML/MassBalanceMachine
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 42 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ODINN-SciML/MassBalanceMachine) · [官网](https://massbalancemachine.readthedocs.io/en/latest/) · 组织维护
 
 **机器学习冰川物质平衡建模框架，融合观测与遥感数据**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "ODINN-SciML/MassBalanceMachine 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 42（+0）
 
 
 ---

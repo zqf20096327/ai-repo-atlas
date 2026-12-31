@@ -1,6 +1,6 @@
 # d3d0n/better-lavka-mcp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 51 · Python · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/d3d0n/better-lavka-mcp) · [官网](https://pypi.org/project/better-lavka-mcp/) · 个人维护
 
 **让 AI 助手代用户下单 Yandex Lavka（乌兹别克斯坦）生鲜的 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "d3d0n/better-lavka-mcp 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-31"]
     y-axis "stars" 50 --> 55
     line [54, 53, 52, 51, 51]
 ```
 
-2026-11-30 54 → 2026-12-29 51（-3）
+2026-12-01 54 → 2026-12-31 51（-3）
 
 
 ---

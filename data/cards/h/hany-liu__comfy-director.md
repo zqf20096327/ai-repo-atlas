@@ -1,6 +1,6 @@
 # hany-liu/comfy-director
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · JavaScript · 推送 2026-09-02 · [GitHub](https://github.com/hany-liu/comfy-director) · 个人维护 · 中文 README
 
 **给本地 ComfyUI 用户的浏览器长视频导演台：故事拆段生成拼接成片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hany-liu/comfy-director 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

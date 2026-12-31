@@ -1,6 +1,6 @@
 # qimingfan10/SAM-VMNet
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-01-12 · [GitHub](https://github.com/qimingfan10/SAM-VMNet) · [官网](https://qimingfan10-sam-vmne-7xdv.bolt.host/) · 组织维护
 
 **冠脉血管分割与狭窄检测的深度学习研究代码（Medical Physics 论文官方仓库）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "qimingfan10/SAM-VMNet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-31 34（+0）
 
 
 ---

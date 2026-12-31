@@ -1,6 +1,6 @@
 # ismailuddin/gradcam-tensorflow-2
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 48 · Python · 推送 2026-02-21 · [GitHub](https://github.com/ismailuddin/gradcam-tensorflow-2) · [官网](https://ismailuddin.github.io/gradcam-tensorflow-2/) · 个人维护
 
 **TensorFlow 2.X 的 Grad-CAM 实现：生成热力图解释模型**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ismailuddin/gradcam-tensorflow-2 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-30 48 → 2026-12-29 48（+0）
+2026-12-01 48 → 2026-12-31 48（+0）
 
 
 ---

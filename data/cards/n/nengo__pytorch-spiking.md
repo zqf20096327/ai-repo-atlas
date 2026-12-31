@@ -1,6 +1,6 @@
 # nengo/pytorch-spiking
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 43 · Python · NOASSERTION · 推送 2026-08-02 · [GitHub](https://github.com/nengo/pytorch-spiking) · [官网](https://www.nengo.ai/pytorch-spiking/) · 组织维护
 
 **PyTorch 脉冲神经网络训练与运行库**
 
@@ -11,7 +11,7 @@ PyTorchSpiking 提供 SpikingActivation 等工具，将任意激活函数转换�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ PyTorchSpiking 提供 SpikingActivation 等工具，将任意激活函数转换�
 ```mermaid
 xychart-beta
     title "nengo/pytorch-spiking 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 42 --> 45
     line [44, 43, 43]
 ```
 
-2026-11-30 44 → 2026-12-29 43（-1）
+2026-12-01 44 → 2026-12-31 43（-1）
 
 
 ---

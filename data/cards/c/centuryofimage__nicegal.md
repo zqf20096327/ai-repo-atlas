@@ -1,6 +1,6 @@
 # centuryofimage/nicegal
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/centuryofimage/nicegal) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/centuryofimage/nicegal) · 个人维护
 
 **桌面照片视频浏览器：用 CLIP/DINOv3 在杂乱文件夹中视觉搜索**
 
@@ -46,12 +46,12 @@ Electron 桌面图库应用，浏览本地照片与视频，支持三种手机�
 ```mermaid
 xychart-beta
     title "centuryofimage/nicegal 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-28", "2026-12-31"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-12-01 16 → 2026-12-30 18（+2）
+2026-12-02 16 → 2026-12-31 18（+2）
 
 
 ---

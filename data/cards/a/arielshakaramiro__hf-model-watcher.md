@@ -1,6 +1,6 @@
 # arielshakaramiro/hf-model-watcher
 
-⭐ 13 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/arielshakaramiro/hf-model-watcher) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/arielshakaramiro/hf-model-watcher) · 个人维护
 
 **为追踪 HF 新模型的人提供每日自动更新的分类模型目录**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "arielshakaramiro/hf-model-watcher 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-14", "2026-12-17", "2026-12-28", "2026-12-30"]
+    title "arielshakaramiro/hf-model-watcher 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-14", "2026-12-17", "2026-12-28", "2026-12-31"]
     y-axis "stars" 3 --> 14
-    line [4, 6, 7, 4, 8, 11, 12, 13, 13]
+    line [6, 7, 4, 8, 11, 12, 13, 13]
 ```
 
-2026-10-30 4 → 2026-12-30 13（+9）
+2026-10-31 6 → 2026-12-31 13（+7）
 
 
 ---

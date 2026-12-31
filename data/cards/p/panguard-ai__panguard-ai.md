@@ -1,6 +1,6 @@
 # panguard-ai/panguard-ai
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 71 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/panguard-ai/panguard-ai) · [官网](https://panguard.ai) · 个人维护 · 中文 README
 
 **给 AI agent 的本地防火墙：安装前扫描 skill 与 MCP，运行时拦截工具调用**
 
@@ -11,7 +11,7 @@ PanGuard 是运行在用户机器上的 AI agent 安全防护工具：pga up 检
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ PanGuard 是运行在用户机器上的 AI agent 安全防护工具：pga up 检
 ```mermaid
 xychart-beta
     title "panguard-ai/panguard-ai 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
-    y-axis "stars" 68 --> 71
-    line [69, 70, 70]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
+    y-axis "stars" 68 --> 72
+    line [69, 70, 71]
 ```
 
-2026-11-30 69 → 2026-12-29 70（+1）
+2026-12-01 69 → 2026-12-31 71（+2）
 
 
 ---

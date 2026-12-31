@@ -1,6 +1,6 @@
 # aeonfun/diel-cloud-aeon
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/aeonfun/diel-cloud-aeon) · [官网](https://t.me/aeon_agent) · 组织维护
 
 **在 GitHub Actions 上 24/7 定时运行技能的自主 agent 框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aeonfun/diel-cloud-aeon 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-20", "2026-12-31"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-16 13 → 2026-12-29 14（+1）
+2026-12-16 13 → 2026-12-31 14（+1）
 
 
 ---

@@ -45,13 +45,13 @@ LoopMate 是一个 Web 端音视频循环播放器，面向语言学习者、音
 
 ```mermaid
 xychart-beta
-    title "mxggle/ModernABLoopPlayer 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-30"]
+    title "mxggle/ModernABLoopPlayer 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-25", "2026-12-30", "2026-12-31"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-12-01 10 → 2026-12-30 12（+2）
+2026-12-02 10 → 2026-12-31 12（+2）
 
 
 ---

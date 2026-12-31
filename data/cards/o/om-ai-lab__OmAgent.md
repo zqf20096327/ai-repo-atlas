@@ -1,6 +1,6 @@
 # om-ai-lab/OmAgent
 
-⭐ 2,671 · Python · Apache-2.0 · 推送 2026-10-16 · [GitHub](https://github.com/om-ai-lab/OmAgent) · [官网](https://om-agent.com) · 组织维护
+⭐ 2,670 · Python · Apache-2.0 · 推送 2026-10-16 · [GitHub](https://github.com/om-ai-lab/OmAgent) · [官网](https://om-agent.com) · 组织维护
 
 **构建多模态语言 Agent 的 Python 框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "om-ai-lab/OmAgent 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-13", "2026-12-30"]
+    title "om-ai-lab/OmAgent 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-13", "2026-12-31"]
     y-axis "stars" 2669 --> 2673
-    line [2670, 2671, 2672, 2671, 2671]
+    line [2671, 2672, 2671, 2670]
 ```
 
-2026-12-01 2,670 → 2026-12-30 2,671（+1）
+2026-12-02 2,671 → 2026-12-31 2,670（-1）
 
 
 ---

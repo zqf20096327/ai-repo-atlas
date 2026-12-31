@@ -43,13 +43,13 @@ EMNLP 2026 论文 OptiSet 的代码仓库，作者来自哈尔滨工业大学。
 
 ```mermaid
 xychart-beta
-    title "liunian-Jay/OptiSet 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "liunian-Jay/OptiSet 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-12-01 11 → 2026-12-30 12（+1）
+2026-12-02 11 → 2026-12-31 12（+1）
 
 
 ---

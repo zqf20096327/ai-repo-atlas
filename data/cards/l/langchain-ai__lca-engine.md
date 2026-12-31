@@ -1,6 +1,6 @@
 # langchain-ai/lca-engine
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · Python · 推送 2026-11-24 · [GitHub](https://github.com/langchain-ai/lca-engine) · 组织维护
 
 **招聘 agent 课程工程：配 LangSmith 评测与 CI 工作流**
 
@@ -46,12 +46,12 @@ LangChain Academy 课程配套仓库，实现一个招聘助理 agent（职位�
 ```mermaid
 xychart-beta
     title "langchain-ai/lca-engine 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

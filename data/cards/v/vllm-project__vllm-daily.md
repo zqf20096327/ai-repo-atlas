@@ -1,6 +1,6 @@
 # vllm-project/vllm-daily
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 57 · 推送 2026-12-29 · [GitHub](https://github.com/vllm-project/vllm-daily) · 组织维护
 
 **vLLM 已合并 PR 的每日汇总仓库，可订阅 RSS**
 
@@ -43,12 +43,12 @@ vllm-project 维护的自动化仓库，按日汇总 vLLM 主仓库中已合并 
 ```mermaid
 xychart-beta
     title "vllm-project/vllm-daily 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 55 --> 58
     line [56, 57, 57]
 ```
 
-2026-11-30 56 → 2026-12-29 57（+1）
+2026-12-01 56 → 2026-12-31 57（+1）
 
 
 ---

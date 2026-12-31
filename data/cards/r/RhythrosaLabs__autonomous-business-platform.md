@@ -42,6 +42,18 @@
 > L31: - **100+ AI models** from Replicate, OpenAI, Anthropic, and more
 > L347: - Anthropic API - For Claude/Otto AI
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RhythrosaLabs/autonomous-business-platform 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `172d8b0a2d4e` · [字段定义](../../DATASET.md)*

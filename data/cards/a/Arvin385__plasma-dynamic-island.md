@@ -1,6 +1,6 @@
 # Arvin385/plasma-dynamic-island
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · QML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Arvin385/plasma-dynamic-island) · 个人维护
 
 **KDE Plasma 6 面板的灵动岛式状态组件，可显示本地 LLM 等活动**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Arvin385/plasma-dynamic-island 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-28", "2026-12-31"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-30 11 → 2026-12-29 13（+2）
+2026-12-01 11 → 2026-12-31 13（+2）
 
 
 ---

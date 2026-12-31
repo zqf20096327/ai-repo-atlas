@@ -1,6 +1,6 @@
 # openai/ads-measurement-pixel-gtm-template
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · Smarty · Apache-2.0 · 推送 2026-06-17 · [GitHub](https://github.com/openai/ads-measurement-pixel-gtm-template) · 组织维护
 
 **OpenAI 广告度量像素的 GTM 标签模板：免代码安装配置**
 
@@ -11,7 +11,7 @@ Google Tag Manager 网页标签模板，供广告主安装和配置 OpenAI Ads M
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Google Tag Manager 网页标签模板，供广告主安装和配置 OpenAI Ads M
 ```mermaid
 xychart-beta
     title "openai/ads-measurement-pixel-gtm-template 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

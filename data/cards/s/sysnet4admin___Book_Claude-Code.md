@@ -1,6 +1,6 @@
 # sysnet4admin/_Book_Claude-Code
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 84 · TypeScript · 推送 2026-11-20 · [GitHub](https://github.com/sysnet4admin/_Book_Claude-Code) · [官网](https://product.kyobobook.co.kr/detail/S000217402731) · 个人维护
 
 **面向开发者的 Claude Code 图书配套实代码库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "sysnet4admin/_Book_Claude-Code 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 82 --> 85
     line [83, 84, 84]
 ```
 
-2026-11-30 83 → 2026-12-29 84（+1）
+2026-12-01 83 → 2026-12-31 84（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Guljaca/RPG-AI-Assistant
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Python · 推送 2026-05-02 · [GitHub](https://github.com/Guljaca/RPG-AI-Assistant) · 个人维护
 
 **用本地 LLM（LM Studio）玩文字 RPG 的 Python 程序**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Guljaca/RPG-AI-Assistant 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-30 19 → 2026-12-29 20（+1）
+2026-12-01 19 → 2026-12-31 21（+2）
 
 
 ---

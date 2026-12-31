@@ -1,6 +1,6 @@
 # srwi/PyCharm-PixelLens
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 101 · Kotlin · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/srwi/PyCharm-PixelLens) · [官网](https://plugins.jetbrains.com/plugin/25039-pixellens) · 个人维护
 
 **PyCharm 调试图像可视化插件：查看多维数组为图像**
 
@@ -11,7 +11,7 @@ JetBrains Marketplace 分发的 PyCharm 插件，在调试器中右键将 NumPy�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ JetBrains Marketplace 分发的 PyCharm 插件，在调试器中右键将 NumPy�
 ```mermaid
 xychart-beta
     title "srwi/PyCharm-PixelLens 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-22", "2026-12-31"]
     y-axis "stars" 100 --> 104
     line [102, 103, 101, 101]
 ```
 
-2026-11-30 102 → 2026-12-29 101（-1）
+2026-12-01 102 → 2026-12-31 101（-1）
 
 
 ---

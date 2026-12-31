@@ -1,6 +1,6 @@
 # zhengjim/WhisprRT
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 96 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/zhengjim/WhisprRT) · 个人维护 · 中文 README
 
 **本地离线实时语音转写与 AI 会议纪要工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhengjim/WhisprRT 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-04", "2026-12-20", "2026-12-31"]
     y-axis "stars" 94 --> 97
     line [95, 96, 96]
 ```
 
-2026-12-04 95 → 2026-12-29 96（+1）
+2026-12-04 95 → 2026-12-31 96（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # hzwer/WritingAIPaper
 
-⭐ 4,283 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/hzwer/WritingAIPaper) · 个人维护 · 中文 README
+⭐ 4,295 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/hzwer/WritingAIPaper) · 个人维护 · 中文 README
 
 **给科研人员的 17 个 AI 科研写作与审稿 agent 技能文件**
 
@@ -40,6 +40,18 @@
 
 > L41: Pick the task you need. These 17 skills are standalone Markdown files in English. Use one in a reading group, with 
 > L88: - **In an agent that discovers `SKILL.md`:** Copy the entire file, including its header, to `<skills-directory>/<sk
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hzwer/WritingAIPaper 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4282 --> 4296
+    line [4283, 4295]
+```
+
+2026-12-30 4,283 → 2026-12-31 4,295（+12）
 
 
 ---

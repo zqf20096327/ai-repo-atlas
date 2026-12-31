@@ -45,13 +45,13 @@ Citewell 是一个文档问答 Web 应用：上传 PDF/DOCX/TXT 后用 RAG 提�
 
 ```mermaid
 xychart-beta
-    title "nischalk17/Citewell 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-30"]
+    title "nischalk17/Citewell 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-30", "2026-12-31"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-12 4 → 2026-12-30 5（+1）
+2026-12-12 4 → 2026-12-31 5（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # aws-samples/mlops-multi-account-terraform
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 51 · Jupyter Notebook · MIT-0 · 推送 2026-03-11 · [GitHub](https://github.com/aws-samples/mlops-multi-account-terraform) · 组织维护
 
 **用 Terraform 与 GitHub 在 AWS 上构建企业级 MLOps 平台的参考方案**
 
@@ -11,7 +11,7 @@ AWS 官方示例仓库，演示如何用 Terraform 与 GitHub Actions 构建多�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT-0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ AWS 官方示例仓库，演示如何用 Terraform 与 GitHub Actions 构建多�
 ```mermaid
 xychart-beta
     title "aws-samples/mlops-multi-account-terraform 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-16", "2026-12-31"]
     y-axis "stars" 47 --> 52
     line [48, 50, 51, 51]
 ```
 
-2026-11-30 48 → 2026-12-29 51（+3）
+2026-12-01 48 → 2026-12-31 51（+3）
 
 
 ---

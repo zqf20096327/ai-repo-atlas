@@ -1,6 +1,6 @@
 # chinaykc/atm
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · Go · MIT · 推送 2026-06-10 · [GitHub](https://github.com/chinaykc/atm) · 个人维护 · 中文 README
 
 **用 Markdown 运行手册组织多个 coding agent 工作流的 CLI**
 
@@ -11,7 +11,7 @@ ATM（Agent Task Markdown）定义一种 Markdown 运行手册格式与配套 Go
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ATM（Agent Task Markdown）定义一种 Markdown 运行手册格式与配套 Go
 ```mermaid
 xychart-beta
     title "chinaykc/atm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # MasterAgentAI/QuantPath
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 22 · Python · NOASSERTION · 推送 2026-04-03 · [GitHub](https://github.com/MasterAgentAI/QuantPath) · 个人维护 · 中文 README
 
 **给 MFE 申请者的录取概率预测与选校 CLI 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MasterAgentAI/QuantPath 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-30 21 → 2026-12-29 22（+1）
+2026-12-01 21 → 2026-12-31 22（+1）
 
 
 ---

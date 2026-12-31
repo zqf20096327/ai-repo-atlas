@@ -41,6 +41,18 @@ Roder 提供两部分：一个在终端运行的编码 agent（TUI），可对�
 > L78: The terminal talks to a local app server. Your own client can use that server to start a thread, stream tool calls,
 > L82: To add a provider or tool in Rust, implement `RoderExtension`. You can package it with the providers and tools your
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RoderAI/roder 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2b660dcd4a5d` · [字段定义](../../DATASET.md)*

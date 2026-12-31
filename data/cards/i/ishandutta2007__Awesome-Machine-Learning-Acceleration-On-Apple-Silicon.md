@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ishandutta2007/Awesome-Machine-Learning-Acceleration-On-Apple-Silicon 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-16", "2026-12-19", "2026-12-30"]
-    y-axis "stars" 8 --> 14
-    line [9, 10, 11, 12, 13, 13]
+    title "ishandutta2007/Awesome-Machine-Learning-Acceleration-On-Apple-Silicon 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-16", "2026-12-19", "2026-12-31"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13, 13]
 ```
 
-2026-12-01 9 → 2026-12-30 13（+4）
+2026-12-02 10 → 2026-12-31 13（+3）
 
 
 ---

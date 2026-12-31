@@ -1,6 +1,6 @@
 # hao-lh/the-books-making-you-better
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 188 · 推送 2026-02-28 · [GitHub](https://github.com/hao-lh/the-books-making-you-better) · 个人维护
 
 **面向学习者的 ML/AI 与计算机科学书籍策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hao-lh/the-books-making-you-better 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-31"]
     y-axis "stars" 187 --> 190
     line [189, 188, 188]
 ```
 
-2026-11-30 189 → 2026-12-29 188（-1）
+2026-12-01 189 → 2026-12-31 188（-1）
 
 
 ---

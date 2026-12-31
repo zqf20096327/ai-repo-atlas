@@ -41,6 +41,18 @@
 > L68: 1. **接入层**：`server.py` 起标准库 HTTP 服务（默认 `127.0.0.1:18765`，只绑本地），`mcp_server.py` 起 MCP stdio 服务给 Codex / Antigravity 
 > L144: 它不绑定 Hermes，也不要求客户端用同一套人格。**任何能发 HTTP 或说 MCP 的东西**都可以把它当自己的长期记忆：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ghoststarz/agentbrain 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `02d5b044c467` · [字段定义](../../DATASET.md)*

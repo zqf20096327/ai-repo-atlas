@@ -1,6 +1,6 @@
 # boundflow/charter
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/boundflow/charter) · 组织维护
 
 **自托管环境下运行与治理 AI agent 的开源平台**
 
@@ -11,7 +11,7 @@ Charter 是一个在生产环境运行 AI agent 的开源平台：以 YAML 定�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Charter 是一个在生产环境运行 AI agent 的开源平台：以 YAML 定�
 ```mermaid
 xychart-beta
     title "boundflow/charter 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

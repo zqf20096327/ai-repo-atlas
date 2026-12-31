@@ -1,6 +1,6 @@
 # JokerJohn/openclaw-autotrader
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 49 · JavaScript · 推送 2026-10-29 · [GitHub](https://github.com/JokerJohn/openclaw-autotrader) · 个人维护 · 中文 README
 
 **一只 AI claw 用 10000 港币公开挑战 30 天美股的交易日志仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JokerJohn/openclaw-autotrader 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-28", "2026-12-31"]
     y-axis "stars" 46 --> 50
     line [47, 48, 49, 49]
 ```
 
-2026-11-30 47 → 2026-12-29 49（+2）
+2026-12-01 47 → 2026-12-31 49（+2）
 
 
 ---

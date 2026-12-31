@@ -41,6 +41,18 @@
 > L32: **Any agent, any model.** Claude Code, Codex, Gemini CLI, OpenCode, Cursor and GitHub Copilot show up
 > L34: Agent Client Protocol. The built-in agent is
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AadiXC0DE/graphe 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5d40a8686814` · [字段定义](../../DATASET.md)*

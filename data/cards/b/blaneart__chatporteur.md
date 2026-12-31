@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "blaneart/chatporteur 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    title "blaneart/chatporteur 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 9
-    line [3, 8]
+    line [3, 8, 8]
 ```
 
-2026-12-28 3 → 2026-12-30 8（+5）
+2026-12-28 3 → 2026-12-31 8（+5）
 
 
 ---

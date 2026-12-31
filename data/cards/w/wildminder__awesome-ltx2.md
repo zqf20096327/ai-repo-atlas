@@ -1,6 +1,6 @@
 # wildminder/awesome-ltx2
 
-⭐ 608 · 推送 2026-12-20 · [GitHub](https://github.com/wildminder/awesome-ltx2) · 个人维护
+⭐ 609 · 推送 2026-12-20 · [GitHub](https://github.com/wildminder/awesome-ltx2) · 个人维护
 
 **面向 ComfyUI 用户的 LTX-2 模型、编码器与 LoRA 资源清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wildminder/awesome-ltx2 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-16", "2026-12-17", "2026-12-30"]
-    y-axis "stars" 604 --> 609
-    line [605, 607, 606, 608, 608]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-16", "2026-12-17", "2026-12-31"]
+    y-axis "stars" 604 --> 610
+    line [605, 607, 606, 608, 609]
 ```
 
-2026-12-01 605 → 2026-12-30 608（+3）
+2026-12-02 605 → 2026-12-31 609（+4）
 
 
 ---

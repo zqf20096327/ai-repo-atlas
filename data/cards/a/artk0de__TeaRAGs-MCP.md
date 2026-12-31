@@ -1,6 +1,6 @@
 # artk0de/TeaRAGs-MCP
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/artk0de/TeaRAGs-MCP) · [官网](https://artk0de.github.io/TeaRAGs-MCP/) · 个人维护
 
 **为 AI 编码 agent 提供代码库语义索引与图导航的 MCP 服务**
 
@@ -11,7 +11,7 @@ TeaRAGs 以 MCP 接口向编码 agent 提供代码库情报层：语义索引按
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ TeaRAGs 以 MCP 接口向编码 agent 提供代码库情报层：语义索引按
 ```mermaid
 xychart-beta
     title "artk0de/TeaRAGs-MCP 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-11-30 33 → 2026-12-29 34（+1）
+2026-12-01 33 → 2026-12-31 34（+1）
 
 
 ---

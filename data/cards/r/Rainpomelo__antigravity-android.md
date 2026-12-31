@@ -1,6 +1,6 @@
 # Rainpomelo/antigravity-android
 
-⭐ 25 · Kotlin · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Rainpomelo/antigravity-android) · 个人维护 · 中文 README
+⭐ 25 · Kotlin · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Rainpomelo/antigravity-android) · 个人维护 · 中文 README
 
 **在 Android 手机上运行 Antigravity CLI AI 代理的原生客户端**
 
@@ -44,13 +44,13 @@ Antigravity CLI 的原生 Android 客户端，用 Kotlin 与 Jetpack Compose 构
 
 ```mermaid
 xychart-beta
-    title "Rainpomelo/antigravity-android 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-30"]
+    title "Rainpomelo/antigravity-android 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 22 --> 26
-    line [23, 25]
+    line [23, 25, 25]
 ```
 
-2026-12-28 23 → 2026-12-30 25（+2）
+2026-12-28 23 → 2026-12-31 25（+2）
 
 
 ---

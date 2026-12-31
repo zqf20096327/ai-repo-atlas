@@ -1,6 +1,6 @@
 # ruvnet/rupixel
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 50 · Rust · MIT · 推送 2026-06-26 · [GitHub](https://github.com/ruvnet/rupixel) · [官网](https://ruv.io) · 个人维护 · 中文 README
 
 **面向开发者的像素级视觉 RAG 检索引擎（Rust 版 PixelRAG）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ruvnet/rupixel 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 48 --> 51
     line [49, 50, 50]
 ```
 
-2026-11-30 49 → 2026-12-29 50（+1）
+2026-12-01 49 → 2026-12-31 50（+1）
 
 
 ---

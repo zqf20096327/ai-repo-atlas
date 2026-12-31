@@ -1,6 +1,6 @@
 # Fantasality/dsh-origin-plugin
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 60 · Python · MIT · 推送 2026-10-17 · [GitHub](https://github.com/Fantasality/dsh-origin-plugin) · 个人维护 · 中文 README
 
 **通过 MCP 让 AI 对话驱动本机 OriginLab Origin 科学绘图**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Fantasality/dsh-origin-plugin 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-31"]
     y-axis "stars" 50 --> 61
     line [51, 52, 53, 54, 57, 58, 59, 60, 60]
 ```
 
-2026-11-30 51 → 2026-12-29 60（+9）
+2026-12-01 51 → 2026-12-31 60（+9）
 
 
 ---

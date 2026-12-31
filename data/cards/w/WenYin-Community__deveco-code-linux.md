@@ -1,6 +1,6 @@
 # WenYin-Community/deveco-code-linux
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/WenYin-Community/deveco-code-linux) · 组织维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/WenYin-Community/deveco-code-linux) · 组织维护 · 中文 README
 
 **HarmonyOS 开发的终端 AI Agent，免 IDE 完成构建调试**
 
@@ -40,6 +40,18 @@
 > L3:  面向 HarmonyOS 开发场景的 AI Agent 工具。
 > L62: DevEco Code 是一款面向 HarmonyOS 开发场景的 AI Agent 工具，支持代码编写、编译构建、设备运行、文档查阅、运行时调试及 ArkTS 问题修复等能力。
 > L64: DevEco Code 基于开源项目 OpenCode 扩展开发，保留了 OpenCode 的终端交互、配置体系、 Provider / MCP / Skill / Plugin 等能力，并针对 HarmonyOS 工程增加了 C
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "WenYin-Community/deveco-code-linux 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

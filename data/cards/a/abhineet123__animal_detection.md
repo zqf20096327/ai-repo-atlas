@@ -1,6 +1,6 @@
 # abhineet123/animal_detection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 44 · Python · 推送 2026-05-19 · [GitHub](https://github.com/abhineet123/animal_detection) · [官网](https://ieeexplore.ieee.org/document/9093504) · 个人维护
 
 **论文配套代码：深度学习检测人造环境中的动物**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "abhineet123/animal_detection 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-30 44 → 2026-12-29 44（+0）
+2026-12-01 44 → 2026-12-31 44（+0）
 
 
 ---

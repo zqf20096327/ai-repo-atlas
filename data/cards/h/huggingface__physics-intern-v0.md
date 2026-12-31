@@ -1,6 +1,6 @@
 # huggingface/physics-intern-v0
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 50 · Python · 推送 2026-10-14 · [GitHub](https://github.com/huggingface/physics-intern-v0) · [官网](https://huggingface.co/spaces/huggingface/physics-intern) · 组织维护
 
 **多智能体框架：自主求解数学与理论物理研究问题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/physics-intern-v0 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-30 50 → 2026-12-29 50（+0）
+2026-12-01 50 → 2026-12-31 50（+0）
 
 
 ---

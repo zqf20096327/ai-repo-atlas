@@ -1,6 +1,6 @@
 # zain-mirza-1060/claude-agent-swarm-orchestrator
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/zain-mirza-1060/claude-agent-swarm-orchestrator) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/zain-mirza-1060/claude-agent-swarm-orchestrator) · 个人维护
 
 **面向 Claude Code 开发者的多智能体集群编排平台**
 
@@ -40,6 +40,18 @@
 > L17: Ruflo (formerly Claude Flow) turns Claude Code into a multi-agent development platform. It ships a CLI and an MCP s
 > L24: - **MCP server and tools.** Orchestration capabilities are exposed as MCP tools over multiple transports (`v3/@clau
 > L25: - **CLI.** The `claude-flow` command covers init, agents, swarms, hooks and memory (`bin/cli.js`, `v3/@claude-flow/
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zain-mirza-1060/claude-agent-swarm-orchestrator 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 11 --> 15
+    line [12, 14]
+```
+
+2026-12-30 12 → 2026-12-31 14（+2）
 
 
 ---

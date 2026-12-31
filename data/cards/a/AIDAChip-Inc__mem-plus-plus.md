@@ -1,6 +1,6 @@
 # AIDAChip-Inc/mem-plus-plus
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/AIDAChip-Inc/mem-plus-plus) · 组织维护
 
 **为 LLM agent 提供非破坏性长期组织记忆的存储与检索引擎**
 
@@ -11,7 +11,7 @@ Mem++ 是面向处理组织记录（Slack、邮件、会议纪要、工单、文
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -47,12 +47,12 @@ Mem++ 是面向处理组织记录（Slack、邮件、会议纪要、工单、文
 ```mermaid
 xychart-beta
     title "AIDAChip-Inc/mem-plus-plus 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Badim41/network_tools
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 31 · Jupyter Notebook · 推送 2026-11-24 · [GitHub](https://github.com/Badim41/network_tools) · 个人维护
 
 **统一 API 封装库：多模型文本/图像/视频/音频/嵌入调用**
 
@@ -46,12 +46,12 @@ Python 库，通过第三方 OpenAI 兼容端点调用多家供应商的模型�
 ```mermaid
 xychart-beta
     title "Badim41/network_tools 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

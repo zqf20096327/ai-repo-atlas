@@ -1,6 +1,6 @@
 # wandb/wandbot
 
-⭐ 312 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/wandb/wandbot) · [官网](https://www.wandb.ai/site) · 组织维护
+⭐ 311 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/wandb/wandbot) · [官网](https://www.wandb.ai/site) · 组织维护
 
 **Weights & Biases 官方的 RAG 技术支持问答机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wandb/wandbot 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 311 --> 313
-    line [312, 312]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 310 --> 313
+    line [312, 311]
 ```
 
-2026-12-01 312 → 2026-12-30 312（+0）
+2026-12-02 312 → 2026-12-31 311（-1）
 
 
 ---

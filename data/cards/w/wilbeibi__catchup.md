@@ -1,6 +1,6 @@
 # wilbeibi/catchup
 
-⭐ 95 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wilbeibi/catchup) · [官网](https://catchup.pages.dev/) · 个人维护
+⭐ 95 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/wilbeibi/catchup) · [官网](https://catchup.pages.dev/) · 个人维护
 
 **跨编码 Agent 的会话上下文交接 CLI 工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wilbeibi/catchup 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-24", "2026-12-27", "2026-12-30"]
+    title "wilbeibi/catchup 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
     y-axis "stars" 84 --> 96
-    line [85, 86, 87, 88, 92, 93, 95]
+    line [85, 86, 87, 88, 92, 93, 95, 95]
 ```
 
-2026-12-01 85 → 2026-12-30 95（+10）
+2026-12-02 85 → 2026-12-31 95（+10）
 
 
 ---

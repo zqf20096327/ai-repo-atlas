@@ -1,6 +1,6 @@
 # LucaAngioloni/ProteinSecondaryStructure-CNN
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 113 · Python · MIT · 推送 2026-04-14 · [GitHub](https://github.com/LucaAngioloni/ProteinSecondaryStructure-CNN) · 个人维护
 
 **用 CNN 从氨基酸序列预测蛋白质二级结构的科研项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LucaAngioloni/ProteinSecondaryStructure-CNN 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-06", "2026-12-31"]
     y-axis "stars" 111 --> 114
     line [113, 112, 113, 113]
 ```
 
-2026-11-30 113 → 2026-12-29 113（+0）
+2026-12-01 113 → 2026-12-31 113（+0）
 
 
 ---

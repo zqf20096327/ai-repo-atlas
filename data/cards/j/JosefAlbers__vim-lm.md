@@ -1,6 +1,6 @@
 # JosefAlbers/vim-lm
 
-⭐ 269 · Python · Apache-2.0 · 推送 2026-07-31 · [GitHub](https://github.com/JosefAlbers/vim-lm) · 个人维护
+⭐ 268 · Python · Apache-2.0 · 推送 2026-07-31 · [GitHub](https://github.com/JosefAlbers/vim-lm) · 个人维护
 
 **Vim/NeoVim 的本地 AI 编码助手插件（MLX 离线运行）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JosefAlbers/vim-lm 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-23", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-23", "2026-12-31"]
     y-axis "stars" 267 --> 270
-    line [268, 269, 269]
+    line [268, 269, 268]
 ```
 
-2026-12-01 268 → 2026-12-30 269（+1）
+2026-12-02 268 → 2026-12-31 268（+0）
 
 
 ---

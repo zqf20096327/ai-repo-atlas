@@ -1,6 +1,6 @@
 # Rpita623/Movie-Recommendation-System-using-R_Project
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 45 · R · 推送 2026-06-08 · [GitHub](https://github.com/Rpita623/Movie-Recommendation-System-using-R_Project) · 个人维护
 
 **R 实现的电影推荐系统：基于 MovieLens 的物品协同过滤**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rpita623/Movie-Recommendation-System-using-R_Project 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-30 45 → 2026-12-29 45（+0）
+2026-12-01 45 → 2026-12-31 45（+0）
 
 
 ---

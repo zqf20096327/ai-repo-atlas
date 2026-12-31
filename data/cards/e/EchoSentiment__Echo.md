@@ -1,6 +1,6 @@
 # EchoSentiment/Echo
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 25 · TypeScript · 推送 2026-06-22 · [GitHub](https://github.com/EchoSentiment/Echo) · 组织维护
 
 **扫描 Crypto Twitter、按叙事持久度打分的 Solana 交易信号工具**
 
@@ -45,12 +45,12 @@ Echo 追踪 Solana 代币的 Crypto Twitter 提及，将相似声明聚类为叙
 ```mermaid
 xychart-beta
     title "EchoSentiment/Echo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-31 25（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # very-good-science/data-ethics-club
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 89 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/very-good-science/data-ethics-club) · [官网](https://dataethicsclub.com) · 组织维护
 
 **数据伦理双周读书会：阅读清单与会议材料库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "very-good-science/data-ethics-club 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
     y-axis "stars" 87 --> 90
     line [88, 89, 89]
 ```
 
-2026-11-30 88 → 2026-12-29 89（+1）
+2026-12-01 88 → 2026-12-31 89（+1）
 
 
 ---

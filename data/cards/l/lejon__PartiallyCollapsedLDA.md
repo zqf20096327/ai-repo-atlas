@@ -1,6 +1,6 @@
 # lejon/PartiallyCollapsedLDA
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · Java · 推送 2026-06-30 · [GitHub](https://github.com/lejon/PartiallyCollapsedLDA) · 组织维护
 
 **面向科研的主题模型（LDA）并行采样器 Java 工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lejon/PartiallyCollapsedLDA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # JianFeiGan/agent_part
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/JianFeiGan/agent_part) · 个人维护 · 中文 README
 
 **跨境电商多 Agent 系统：商品分析到 AI 文案/图/视频生成并刊登**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JianFeiGan/agent_part 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 25 --> 29
-    line [26, 28, 28]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 25 --> 31
+    line [26, 28, 30]
 ```
 
-2026-11-30 26 → 2026-12-29 28（+2）
+2026-12-01 26 → 2026-12-31 30（+4）
 
 
 ---

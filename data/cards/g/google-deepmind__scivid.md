@@ -1,6 +1,6 @@
 # google-deepmind/scivid
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-03-02 · [GitHub](https://github.com/google-deepmind/scivid) · 组织维护
 
 **科研视频基础模型评测基准：五项跨领域视频任务**
 
@@ -11,7 +11,7 @@ Google DeepMind 发布的 ViFM（视频基础模型）评测基准：覆盖 FlyV
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Google DeepMind 发布的 ViFM（视频基础模型）评测基准：覆盖 FlyV
 ```mermaid
 xychart-beta
     title "google-deepmind/scivid 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

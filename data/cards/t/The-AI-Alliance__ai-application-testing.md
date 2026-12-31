@@ -46,12 +46,12 @@ AI Alliance 发布的用户指南与配套工具仓库，探讨当生成式 AI �
 ```mermaid
 xychart-beta
     title "The-AI-Alliance/ai-application-testing 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-01 15 → 2026-12-30 15（+0）
+2026-12-02 15 → 2026-12-31 15（+0）
 
 
 ---

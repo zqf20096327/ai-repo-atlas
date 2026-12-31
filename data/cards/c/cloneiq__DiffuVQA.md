@@ -1,6 +1,6 @@
 # cloneiq/DiffuVQA
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Python · 推送 2026-07-15 · [GitHub](https://github.com/cloneiq/DiffuVQA) · [官网](https://github.com/cloneiq/DiffuVQA) · 组织维护
 
 **扩散模型做医学图像问答，生成开放式临床答案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cloneiq/DiffuVQA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

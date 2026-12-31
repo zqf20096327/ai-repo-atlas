@@ -1,6 +1,6 @@
 # fabiocolor/experimental-film-restoration-ml
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · 推送 2026-12-27 · [GitHub](https://github.com/fabiocolor/experimental-film-restoration-ml) · [官网](https://fabiocolor.github.io/experimental-film-restoration-ml/) · 个人维护
 
 **面向胶片修复者的 ML 修复研究与工作流文档站**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fabiocolor/experimental-film-restoration-ml 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-28 14 → 2026-12-29 14（+0）
+2026-12-28 14 → 2026-12-31 14（+0）
 
 
 ---

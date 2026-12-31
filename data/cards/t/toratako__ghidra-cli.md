@@ -1,6 +1,6 @@
 # toratako/ghidra-cli
 
-⭐ 18 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/toratako/ghidra-cli) · 个人维护
+⭐ 18 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/toratako/ghidra-cli) · 个人维护
 
 **为 AI agent 自动化 Ghidra 逆向工程的 Rust CLI**
 
@@ -46,12 +46,12 @@ Rust 编写的命令行工具，让 AI agent 调用 Ghidra 完成原生二进制
 ```mermaid
 xychart-beta
     title "toratako/ghidra-cli 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-19", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-19", "2026-12-27", "2026-12-31"]
     y-axis "stars" 16 --> 19
     line [18, 17, 18, 18]
 ```
 
-2026-12-01 18 → 2026-12-30 18（+0）
+2026-12-02 18 → 2026-12-31 18（+0）
 
 
 ---

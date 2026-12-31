@@ -1,6 +1,6 @@
 # breath57/dingtalk-skills
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 104 · Python · 推送 2026-06-26 · [GitHub](https://github.com/breath57/dingtalk-skills) · 个人维护 · 中文 README
 
 **让 AI Agent 用对话操作钉钉的技能库（8 个技能）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "breath57/dingtalk-skills 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-15", "2026-12-31"]
     y-axis "stars" 101 --> 105
     line [102, 103, 104, 104]
 ```
 
-2026-11-30 102 → 2026-12-29 104（+2）
+2026-12-01 102 → 2026-12-31 104（+2）
 
 
 ---

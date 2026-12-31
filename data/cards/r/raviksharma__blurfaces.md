@@ -1,6 +1,6 @@
 # raviksharma/blurfaces
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 78 · Python · AGPL-3.0 · 推送 2026-05-11 · [GitHub](https://github.com/raviksharma/blurfaces) · 个人维护
 
 **视频人脸检测与打码工具，支持模糊/黑条/像素化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "raviksharma/blurfaces 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
     y-axis "stars" 76 --> 79
     line [77, 78, 78]
 ```
 
-2026-11-30 77 → 2026-12-29 78（+1）
+2026-12-01 77 → 2026-12-31 78（+1）
 
 
 ---

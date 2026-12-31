@@ -1,6 +1,6 @@
 # 2vin/yolo_annotation_tool
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 56 · C++ · GPL-3.0 · 推送 2026-04-12 · [GitHub](https://github.com/2vin/yolo_annotation_tool) · 个人维护
 
 **供研究者快速标注 YOLO 数据集的 OpenCV C++ 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "2vin/yolo_annotation_tool 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 54 --> 57
     line [55, 56, 56]
 ```
 
-2026-11-30 55 → 2026-12-29 56（+1）
+2026-12-01 55 → 2026-12-31 56（+1）
 
 
 ---

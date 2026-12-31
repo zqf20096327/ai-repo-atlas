@@ -1,6 +1,6 @@
 # dvdobrovolskiy/AutoGAD
 
-⭐ 10 · C# · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/dvdobrovolskiy/AutoGAD) · [官网](https://dobrovolskiy.com/ru/work/autogad?utm_source=github&utm_medium=referral&utm_campaign=autogad-mcp&utm_content=about) · 个人维护 · 中文 README
+⭐ 11 · C# · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/dvdobrovolskiy/AutoGAD) · [官网](https://dobrovolskiy.com/ru/work/autogad?utm_source=github&utm_medium=referral&utm_campaign=autogad-mcp&utm_content=about) · 个人维护 · 中文 README
 
 **AutoCAD 插件：让 AI agent 通过 MCP 检查并绘制 DWG 图纸**
 
@@ -41,6 +41,18 @@
 > L4: 2. Use any ai agent, claude, codex, deepseek, whatever. Prompt - connect to autocad with autogad`s local mcp server
 > L29: To get started, install AutoGAD, open AutoCAD 2025 or 2026, and enable **Settings → Local MCP server**. The docked 
 > L37: - **See the drawing** — a compact snapshot (meta, units, extents, layers, layouts, entity counts,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dvdobrovolskiy/AutoGAD 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-30 10 → 2026-12-31 11（+1）
 
 
 ---

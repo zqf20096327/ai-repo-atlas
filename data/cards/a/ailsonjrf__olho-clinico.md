@@ -1,6 +1,6 @@
 # ailsonjrf/olho-clinico
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ailsonjrf/olho-clinico) · [官网](https://ailsonjrf.github.io/olho-clinico/) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ailsonjrf/olho-clinico) · [官网](https://ailsonjrf.github.io/olho-clinico/) · 个人维护
 
 **给开发者的页面 UI 标注与改进预览按钮，生成给 AI 的修改请求**
 
@@ -39,6 +39,18 @@
 
 > L67: - **Não usa IA por dentro.** Ele mede a página. Quem faz a mudança é a IA que você já usa.
 > L19: O Olho Clínico é um botão que fica no canto do seu projeto enquanto você trabalha. Ele ensina o nome certo, aponta 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ailsonjrf/olho-clinico 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 6 --> 17
+    line [7, 16]
+```
+
+2026-12-30 7 → 2026-12-31 16（+9）
 
 
 ---

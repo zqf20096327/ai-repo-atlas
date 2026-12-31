@@ -1,6 +1,6 @@
 # PeakScripter/Neural-Visualizer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · TypeScript · GPL-3.0 · 推送 2026-04-26 · [GitHub](https://github.com/PeakScripter/Neural-Visualizer) · [官网](https://neural-visualizer-ruby.vercel.app/) · 个人维护
 
 **在浏览器中构建、训练并可视化神经网络的教学 Web 应用**
 
@@ -11,7 +11,7 @@ React + FastAPI 架构的交互式深度学习可视化 Web 应用：支持搭�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ React + FastAPI 架构的交互式深度学习可视化 Web 应用：支持搭�
 ```mermaid
 xychart-beta
     title "PeakScripter/Neural-Visualizer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # umpordez/pitjob
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/umpordez/pitjob) · [官网](https://www.npmjs.com/package/pitjob) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/umpordez/pitjob) · [官网](https://www.npmjs.com/package/pitjob) · 个人维护
 
 **本机运行的求职助手：抓取约140个招聘站并按简历打分**
 
@@ -41,6 +41,18 @@ pitjob 是一个在本机运行的求职管理工具：抓取约 140 个招聘�
 > L5: You give it your resume. It reads around 140 job sites and company pages, an AI
 > L106: 3. It scores. The AI reads the new jobs against your profile and gives
 > L30:  it. If not, you pick one. No AI works too, you just get no scores.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "umpordez/pitjob 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

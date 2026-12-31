@@ -1,6 +1,6 @@
 # pyg-team/pytorch-frame
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 802 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/pyg-team/pytorch-frame) · [官网](https://pytorch-frame.readthedocs.io) · 组织维护
 
 **面向异构表格数据的 PyTorch 深度学习框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pyg-team/pytorch-frame 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 800 --> 802
-    line [801, 801]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 800 --> 803
+    line [801, 802]
 ```
 
-2026-11-30 801 → 2026-12-29 801（+0）
+2026-12-01 801 → 2026-12-31 802（+1）
 
 
 ---

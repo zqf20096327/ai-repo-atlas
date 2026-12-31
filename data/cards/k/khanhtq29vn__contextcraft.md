@@ -1,6 +1,6 @@
 # khanhtq29vn/contextcraft
 
-⭐ 65 · Zig · MIT · 推送 2026-12-24 · [GitHub](https://github.com/khanhtq29vn/contextcraft) · [官网](https://khanhtq29vn.github.io/contextcraft/) · 个人维护
+⭐ 66 · Zig · MIT · 推送 2026-12-24 · [GitHub](https://github.com/khanhtq29vn/contextcraft) · [官网](https://khanhtq29vn.github.io/contextcraft/) · 个人维护
 
 **为 LLM 生成预算内代码库上下文的压缩工具**
 
@@ -45,12 +45,12 @@ ContextCraft 按任务相关性与依赖关系对仓库文件排序，在给定 
 ```mermaid
 xychart-beta
     title "khanhtq29vn/contextcraft 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-31"]
     y-axis "stars" 64 --> 67
-    line [66, 65, 65]
+    line [66, 65, 66]
 ```
 
-2026-12-01 66 → 2026-12-30 65（-1）
+2026-12-02 66 → 2026-12-31 66（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # zzyzek/PunchOutModelSynthesis
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · JavaScript · CC0-1.0 · 推送 2026-02-01 · [GitHub](https://github.com/zzyzek/PunchOutModelSynthesis) · 个人维护
 
 **基于约束的贴图生成算法（POMS），供关卡/关卡集生成**
 
@@ -11,7 +11,7 @@ Punch Out Model Synthesis 是一种基于约束的贴图生成（CBTG）算法�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Punch Out Model Synthesis 是一种基于约束的贴图生成（CBTG）算法�
 ```mermaid
 xychart-beta
     title "zzyzek/PunchOutModelSynthesis 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # PsChina/deepseek-as-subagent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 70 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/PsChina/deepseek-as-subagent) · 个人维护
 
 **把 DeepSeek 作为子代理接入 Claude Code/Codex CLI 的 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PsChina/deepseek-as-subagent 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-31"]
     y-axis "stars" 61 --> 71
     line [62, 63, 64, 65, 66, 67, 70, 70]
 ```
 
-2026-11-30 62 → 2026-12-29 70（+8）
+2026-12-01 62 → 2026-12-31 70（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # DURGESH716/Fake-Instagram-Profile-Detection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 52 · Python · 推送 2026-10-23 · [GitHub](https://github.com/DURGESH716/Fake-Instagram-Profile-Detection) · 个人维护
 
 **用 11 项档案元数据分类 Instagram 账号真假的神经网络**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DURGESH716/Fake-Instagram-Profile-Detection 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
     y-axis "stars" 51 --> 54
     line [53, 52, 52]
 ```
 
-2026-11-30 53 → 2026-12-29 52（-1）
+2026-12-01 53 → 2026-12-31 52（-1）
 
 
 ---

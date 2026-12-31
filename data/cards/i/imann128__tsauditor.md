@@ -1,6 +1,6 @@
 # imann128/tsauditor
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/imann128/tsauditor) · [官网](https://tsauditor.readthedocs.io/en/stable/) · 个人维护
 
 **时序表格数据质量审计库：检测特征泄漏与异常**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "imann128/tsauditor 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

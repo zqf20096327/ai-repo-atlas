@@ -1,6 +1,6 @@
 # microsoft/vscode-copilot-vision
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 78 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/microsoft/vscode-copilot-vision) · 组织维护
 
 **VS Code 扩展：让 GitHub Copilot 聊天支持图像输入与视觉问答**
 
@@ -11,7 +11,7 @@ Microsoft 维护的 VS Code 预览扩展（Copilot Vision Preview），在聊天
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Microsoft 维护的 VS Code 预览扩展（Copilot Vision Preview），在聊天
 ```mermaid
 xychart-beta
     title "microsoft/vscode-copilot-vision 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-11-30 78 → 2026-12-29 78（+0）
+2026-12-01 78 → 2026-12-31 78（+0）
 
 
 ---

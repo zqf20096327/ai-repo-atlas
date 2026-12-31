@@ -1,6 +1,6 @@
 # owllogiclong07/deepeval
 
-⭐ 488 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/owllogiclong07/deepeval) · [官网](https://owllogiclong07.github.io/deepeval/) · 个人维护
+⭐ 567 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/owllogiclong07/deepeval) · [官网](https://owllogiclong07.github.io/deepeval/) · 个人维护
 
 **面向 LLM 工程师的 Deepeval 输出评估参考页**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "owllogiclong07/deepeval 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 532
-    line [41, 182, 256, 368, 434, 488]
+    title "owllogiclong07/deepeval 星数(近 7 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 619
+    line [41, 182, 256, 368, 434, 488, 567]
 ```
 
-2026-12-24 41 → 2026-12-30 488（+447）
+2026-12-24 41 → 2026-12-31 567（+526）
 
 
 ---

@@ -1,6 +1,6 @@
 # cyberdeliaAI/comfyui-cyberdelia-z-engineer
 
-⭐ 18 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/cyberdeliaAI/comfyui-cyberdelia-z-engineer) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/cyberdeliaAI/comfyui-cyberdelia-z-engineer) · 组织维护
 
 **ComfyUI 节点：用 LLM 生成与校验图像提示词**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cyberdeliaAI/comfyui-cyberdelia-z-engineer 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-24", "2026-12-31"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-12-01 17 → 2026-12-30 18（+1）
+2026-12-02 17 → 2026-12-31 18（+1）
 
 
 ---

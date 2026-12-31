@@ -1,6 +1,6 @@
 # kishormorol/cli-faq-shortcuts
 
-⭐ 136 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/kishormorol/cli-faq-shortcuts) · [官网](https://kishormorol.github.io/cli-faq-shortcuts/) · 个人维护
+⭐ 136 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/kishormorol/cli-faq-shortcuts) · [官网](https://kishormorol.github.io/cli-faq-shortcuts/) · 个人维护
 
 **把重复的编码 agent 提问转成斜杠命令的本地历史提取技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kishormorol/cli-faq-shortcuts 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-15", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-15", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
     y-axis "stars" 133 --> 138
     line [135, 134, 135, 136, 137, 136, 136]
 ```
 
-2026-12-01 135 → 2026-12-30 136（+1）
+2026-12-02 135 → 2026-12-31 136（+1）
 
 
 ---

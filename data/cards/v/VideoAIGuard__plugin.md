@@ -1,6 +1,6 @@
 # VideoAIGuard/plugin
 
-⭐ 858 · TypeScript · GPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/VideoAIGuard/plugin) · [官网](https://vag.xiaobaozi.cn/) · 组织维护 · 中文 README
+⭐ 857 · TypeScript · GPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/VideoAIGuard/plugin) · [官网](https://vag.xiaobaozi.cn/) · 组织维护 · 中文 README
 
 **B站/抖音/小红书的AI内容标注与评论区治理浏览器扩展**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "VideoAIGuard/plugin 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-28", "2026-12-30"]
+    title "VideoAIGuard/plugin 星数(近 5 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 854 --> 859
-    line [857, 856, 855, 858]
+    line [857, 856, 855, 858, 857]
 ```
 
-2026-12-24 857 → 2026-12-30 858（+1）
+2026-12-24 857 → 2026-12-31 857（+0）
 
 
 ---

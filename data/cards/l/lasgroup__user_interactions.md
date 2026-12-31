@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lasgroup/user_interactions 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "lasgroup/user_interactions 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 30 --> 33
-    line [31, 32]
+    line [31, 32, 32]
 ```
 
-2026-12-01 31 → 2026-12-30 32（+1）
+2026-12-02 31 → 2026-12-31 32（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hakubisual/pase-omo
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 39 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Hakubisual/pase-omo) · [官网](https://github.com/code-yeongyu/omo) · 个人维护
 
 **在 Paseo 中原生运行 OmO agent 的插件：DAG 工作流看板与移动端 UI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hakubisual/pase-omo 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-15", "2026-12-31"]
     y-axis "stars" 37 --> 40
     line [39, 38, 39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 39（+0）
 
 
 ---

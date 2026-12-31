@@ -1,6 +1,6 @@
 # hivementality-ai/hivemind
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 95 · Ruby · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/hivementality-ai/hivemind) · [官网](https://hivementality.ai) · 组织维护
 
 **自托管多智能体团队平台：让 AI agent 协作、用工具、接入消息渠道**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hivementality-ai/hivemind 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-31"]
     y-axis "stars" 90 --> 96
     line [91, 92, 93, 94, 95, 95]
 ```
 
-2026-11-30 91 → 2026-12-29 95（+4）
+2026-12-01 91 → 2026-12-31 95（+4）
 
 
 ---

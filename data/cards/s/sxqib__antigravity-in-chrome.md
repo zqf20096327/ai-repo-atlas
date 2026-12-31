@@ -1,6 +1,6 @@
 # sxqib/antigravity-in-chrome
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/sxqib/antigravity-in-chrome) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/sxqib/antigravity-in-chrome) · 个人维护
 
 **让 Antigravity 操控用户真实 Chrome 浏览器的 MCP 插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sxqib/antigravity-in-chrome 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-25", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-25 3 → 2026-12-30 3（+0）
+2026-12-25 3 → 2026-12-31 4（+1）
 
 
 ---

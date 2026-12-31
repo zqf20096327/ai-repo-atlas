@@ -1,6 +1,6 @@
 # Sharan-Kumar-R/Voice-Chat-Bot
 
-⭐ 81 · Python · 推送 2026-06-05 · [GitHub](https://github.com/Sharan-Kumar-R/Voice-Chat-Bot) · 个人维护
+⭐ 80 · Python · 推送 2026-06-05 · [GitHub](https://github.com/Sharan-Kumar-R/Voice-Chat-Bot) · 个人维护
 
 **实时语音对话机器人：Deepgram 语音 + Groq LLaMA3 对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sharan-Kumar-R/Voice-Chat-Bot 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-31"]
     y-axis "stars" 79 --> 82
-    line [80, 81, 81]
+    line [80, 81, 80]
 ```
 
-2026-12-01 80 → 2026-12-30 81（+1）
+2026-12-02 80 → 2026-12-31 80（+0）
 
 
 ---

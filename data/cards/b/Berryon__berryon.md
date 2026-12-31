@@ -1,6 +1,6 @@
 # Berryon/berryon
 
-⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Berryon/berryon) · [官网](https://berryon.ai) · 组织维护 · 中文 README
+⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Berryon/berryon) · [官网](https://berryon.ai) · 组织维护 · 中文 README
 
 **自托管 AI 设计工具：无限画布设计 Agent 与节点式视频创作**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Berryon/berryon 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-30"]
+    title "Berryon/berryon 星数(近 4 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 12
-    line [3, 9, 11]
+    line [3, 9, 11, 11]
 ```
 
-2026-12-25 3 → 2026-12-30 11（+8）
+2026-12-25 3 → 2026-12-31 11（+8）
 
 
 ---

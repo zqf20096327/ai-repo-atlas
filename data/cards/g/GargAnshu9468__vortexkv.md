@@ -1,6 +1,6 @@
 # GargAnshu9468/vortexkv
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Go · MIT · 推送 2026-10-11 · [GitHub](https://github.com/GargAnshu9468/vortexkv) · [官网](https://garganshu9468.github.io/vortexkv/) · 个人维护
 
 **纯 Go 内存键值数据库：Redis 协议兼容并带 HNSW 向量检索**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GargAnshu9468/vortexkv 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-23", "2026-12-31"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-30 19 → 2026-12-29 20（+1）
+2026-12-01 19 → 2026-12-31 20（+1）
 
 
 ---

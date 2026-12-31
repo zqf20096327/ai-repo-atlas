@@ -1,6 +1,6 @@
 # aimclub/FEDOT.Web
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 40 · Python · BSD-3-Clause · 推送 2026-08-19 · [GitHub](https://github.com/aimclub/FEDOT.Web) · [官网](https://fedot.onti.actcognitive.org) · 组织维护
 
 **FEDOT AutoML 复合模型的交互式编辑与演化可视化 Web 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aimclub/FEDOT.Web 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

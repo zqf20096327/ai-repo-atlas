@@ -1,6 +1,6 @@
 # openkfw/TruSpace
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 27 · TypeScript · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/openkfw/TruSpace) · [官网](https://web.truspace.dev) · 组织维护
 
 **去中心化的主权文档协作工作区，内置本地 AI 解读**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openkfw/TruSpace 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-30 27 → 2026-12-29 27（+0）
+2026-12-01 27 → 2026-12-31 27（+0）
 
 
 ---

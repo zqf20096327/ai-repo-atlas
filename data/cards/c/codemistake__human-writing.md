@@ -1,6 +1,6 @@
 # codemistake/human-writing
 
-⭐ 40 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/codemistake/human-writing) · [官网](https://apexs.tech) · 个人维护 · 中文 README
+⭐ 41 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/codemistake/human-writing) · [官网](https://apexs.tech) · 个人维护 · 中文 README
 
 **面向 AI agent 的俄语优先写作技能，去除 chatbot 腔与官腔**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "codemistake/human-writing 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 32 --> 41
-    line [33, 34, 35, 36, 37, 38, 39, 40, 40]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 32 --> 42
+    line [33, 34, 35, 36, 37, 38, 39, 40, 41]
 ```
 
-2026-12-01 33 → 2026-12-30 40（+7）
+2026-12-02 33 → 2026-12-31 41（+8）
 
 
 ---

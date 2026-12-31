@@ -1,6 +1,6 @@
 # HariSekhon/SQL-scripts
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 493 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HariSekhon/SQL-scripts) · 个人维护
 
 **给 DBA/DevOps 的 100+ 条多数据库 SQL 脚本集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "HariSekhon/SQL-scripts 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-28", "2026-12-31"]
     y-axis "stars" 491 --> 494
     line [493, 492, 493, 493]
 ```
 
-2026-11-30 493 → 2026-12-29 493（+0）
+2026-12-01 493 → 2026-12-31 493（+0）
 
 
 ---

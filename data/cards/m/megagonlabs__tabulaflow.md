@@ -1,6 +1,6 @@
 # megagonlabs/tabulaflow
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/megagonlabs/tabulaflow) · [官网](https://megagonlabs.github.io/tabulaflow/) · 组织维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/megagonlabs/tabulaflow) · [官网](https://megagonlabs.github.io/tabulaflow/) · 组织维护
 
 **面向数据分析场景的数据 agent 应用与构建库**
 
@@ -46,12 +46,12 @@ TabulaFlow 是一个开源数据 agent 应用与 Python 库：用户用自然语
 ```mermaid
 xychart-beta
     title "megagonlabs/tabulaflow 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-26", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-26", "2026-12-31"]
     y-axis "stars" 10 --> 14
     line [11, 13, 13]
 ```
 
-2026-12-01 11 → 2026-12-30 13（+2）
+2026-12-02 11 → 2026-12-31 13（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # bodanLabs/deepagents-showcase
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Python · 推送 2026-02-05 · [GitHub](https://github.com/bodanLabs/deepagents-showcase) · 组织维护
 
 **演示如何用 LangChain Deep Agents 构建分层多步 AI 系统的全栈示例**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bodanLabs/deepagents-showcase 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-02 10 → 2026-12-29 10（+0）
+2026-12-02 10 → 2026-12-31 11（+1）
 
 
 ---

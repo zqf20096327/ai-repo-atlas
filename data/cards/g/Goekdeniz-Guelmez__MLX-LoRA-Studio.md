@@ -1,6 +1,6 @@
 # Goekdeniz-Guelmez/MLX-LoRA-Studio
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 300 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Goekdeniz-Guelmez/MLX-LoRA-Studio) · [官网](https://goekdeniz-guelmez.github.io/MLX-LoRA-Studio/) · 个人维护
 
 **Apple Silicon 上的本地 Mac 应用：图形化 LLM 微调训练**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Goekdeniz-Guelmez/MLX-LoRA-Studio 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-29"]
-    y-axis "stars" 294 --> 298
-    line [295, 296, 297, 297]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 294 --> 301
+    line [295, 296, 297, 300]
 ```
 
-2026-11-30 295 → 2026-12-29 297（+2）
+2026-12-01 295 → 2026-12-31 300（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # ZhijieXiong/pyedmine
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 86 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/ZhijieXiong/pyedmine) · [官网](https://zhijiexiong.github.io/sub-page/pyedmine/document/site/index.html) · 个人维护 · 中文 README
 
 **教育数据挖掘代码库：知识追踪等四类模型的复现与评测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZhijieXiong/pyedmine 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-31"]
     y-axis "stars" 84 --> 87
     line [85, 86, 86]
 ```
 
-2026-11-30 85 → 2026-12-29 86（+1）
+2026-12-01 85 → 2026-12-31 86（+1）
 
 
 ---

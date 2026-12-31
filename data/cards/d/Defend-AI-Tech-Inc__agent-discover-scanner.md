@@ -1,6 +1,6 @@
 # Defend-AI-Tech-Inc/agent-discover-scanner
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-07-28 · [GitHub](https://github.com/Defend-AI-Tech-Inc/agent-discover-scanner) · [官网](https://defendai.ai/scanner) · 组织维护
 
 **企业 AI Agent 资产清点与 GHOST 检测扫描器**
 
@@ -11,7 +11,7 @@ DefendAI 平台的开源组件，用于自动发现与清点企业内运行的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DefendAI 平台的开源组件，用于自动发现与清点企业内运行的�
 ```mermaid
 xychart-beta
     title "Defend-AI-Tech-Inc/agent-discover-scanner 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-31"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-30 23 → 2026-12-29 24（+1）
+2026-12-01 23 → 2026-12-31 24（+1）
 
 
 ---

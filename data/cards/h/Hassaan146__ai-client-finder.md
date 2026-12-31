@@ -40,6 +40,18 @@
 > L7: Niche-agnostic AI agent that **finds a business → diagnoses its problems → maps solutions with %-impact → drafts the
 > L1: Client Finder searches 18 sources and drafts the first message
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hassaan146/ai-client-finder 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-30 18 → 2026-12-31 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d030876f4639` · [字段定义](../../DATASET.md)*

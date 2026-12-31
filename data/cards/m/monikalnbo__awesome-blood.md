@@ -1,6 +1,6 @@
 # monikalnbo/awesome-blood
 
-⭐ 9 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/monikalnbo/awesome-blood) · 个人维护 · 中文 README
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/monikalnbo/awesome-blood) · 个人维护 · 中文 README
 
 **Blood 语言生态的机器可读编目索引（4452 条），供 AI agent 检索**
 
@@ -39,6 +39,18 @@
 
 > L13: The whole-web index of the Blood
 > L16: for the language AI agents write. Machine-readable version:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "monikalnbo/awesome-blood 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 8 --> 12
+    line [9, 11]
+```
+
+2026-12-30 9 → 2026-12-31 11（+2）
 
 
 ---

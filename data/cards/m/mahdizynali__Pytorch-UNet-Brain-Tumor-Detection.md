@@ -1,6 +1,6 @@
 # mahdizynali/Pytorch-UNet-Brain-Tumor-Detection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · 推送 2026-05-14 · [GitHub](https://github.com/mahdizynali/Pytorch-UNet-Brain-Tumor-Detection) · 个人维护
 
 **给研究/学习者的 PyTorch U-Net 脑肿瘤 MRI 分割训练流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mahdizynali/Pytorch-UNet-Brain-Tumor-Detection 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

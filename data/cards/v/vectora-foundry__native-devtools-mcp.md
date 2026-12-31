@@ -1,6 +1,6 @@
 # vectora-foundry/native-devtools-mcp
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 144 · Rust · MIT · 推送 2026-09-24 · [GitHub](https://github.com/vectora-foundry/native-devtools-mcp) · [官网](https://www.npmjs.com/package/native-devtools-mcp) · 组织维护
 
 **本地 MCP 服务器：让 AI agent 操控桌面、浏览器与安卓设备**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vectora-foundry/native-devtools-mcp 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-22", "2026-12-27", "2026-12-31"]
     y-axis "stars" 141 --> 145
     line [142, 143, 144, 144]
 ```
 
-2026-11-30 142 → 2026-12-29 144（+2）
+2026-12-01 142 → 2026-12-31 144（+2）
 
 
 ---

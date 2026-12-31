@@ -1,6 +1,6 @@
 # wwu-mmll/deepbet
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 57 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wwu-mmll/deepbet) · [官网](https://wwu-mmll.github.io/deepbet/) · 组织维护
 
 **神经网络的 T1w MRI 脑提取工具**
 
@@ -11,7 +11,7 @@ deepbet 是基于神经网络（卷积网络）的脑提取（颅骨剥离）工
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ deepbet 是基于神经网络（卷积网络）的脑提取（颅骨剥离）工
 ```mermaid
 xychart-beta
     title "wwu-mmll/deepbet 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 54 --> 57
-    line [55, 56, 56]
+    x-axis ["2026-12-05", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 54 --> 58
+    line [55, 56, 57]
 ```
 
-2026-12-05 55 → 2026-12-29 56（+1）
+2026-12-05 55 → 2026-12-31 57（+2）
 
 
 ---

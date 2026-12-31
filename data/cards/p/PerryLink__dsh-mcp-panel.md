@@ -1,6 +1,6 @@
 # PerryLink/dsh-mcp-panel
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 103 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/PerryLink/dsh-mcp-panel) · [官网](https://www.npmjs.com/package/dsh-mcp-panel) · 组织维护 · 中文 README
 
 **给 DeepSeek Harness 用户的 MCP 服务器管理控制台插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-mcp-panel 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-28", "2026-12-31"]
     y-axis "stars" 99 --> 104
     line [101, 100, 101, 100, 101, 100, 102, 103, 103]
 ```
 
-2026-11-30 101 → 2026-12-29 103（+2）
+2026-12-01 101 → 2026-12-31 103（+2）
 
 
 ---

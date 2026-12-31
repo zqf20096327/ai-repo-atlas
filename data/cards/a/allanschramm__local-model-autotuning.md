@@ -1,6 +1,6 @@
 # allanschramm/local-model-autotuning
 
-⭐ 27 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/allanschramm/local-model-autotuning) · [官网](https://ailocal.com.br/) · 个人维护
+⭐ 27 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/allanschramm/local-model-autotuning) · [官网](https://ailocal.com.br/) · 个人维护
 
 **本地 GGUF 模型运行时参数自动调优工具，附 SQLite 证据存档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "allanschramm/local-model-autotuning 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-12-01 27 → 2026-12-30 27（+0）
+2026-12-02 27 → 2026-12-31 27（+0）
 
 
 ---

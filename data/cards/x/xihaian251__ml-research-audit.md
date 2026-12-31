@@ -1,6 +1,6 @@
 # xihaian251/ml-research-audit
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 29 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/xihaian251/ml-research-audit) · 个人维护 · 中文 README
 
 **面向 ML 科研的端到端溯源审计工具栈门户（四个 Doctor CLI）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xihaian251/ml-research-audit 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-18", "2026-12-31"]
     y-axis "stars" 26 --> 30
     line [27, 28, 29, 29]
 ```
 
-2026-11-30 27 → 2026-12-29 29（+2）
+2026-12-01 27 → 2026-12-31 29（+2）
 
 
 ---

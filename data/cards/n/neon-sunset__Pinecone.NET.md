@@ -40,6 +40,18 @@
 > L3: Pinecone.NET is a fully-fledged C# library for the Pinecone vector database.
 > L9: - gRPC and REST transports for vector operations
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "neon-sunset/Pinecone.NET 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 55 --> 57
+    line [56, 56]
+```
+
+2026-12-30 56 → 2026-12-31 56（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `96fa6e80b4fa` · [字段定义](../../DATASET.md)*

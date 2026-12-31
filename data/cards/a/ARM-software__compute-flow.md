@@ -1,6 +1,6 @@
 # ARM-software/compute-flow
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 19 · C++ · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/ARM-software/compute-flow) · 组织维护
 
 **Arm 边缘设备端 AI 应用的 SDK：跨运行时的可复用积木式构建**
 
@@ -11,7 +11,7 @@ Arm 官方的端侧 AI/GenAI 应用 SDK：将 LiteRT、ExecuTorch、ONNX Runtime
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Arm 官方的端侧 AI/GenAI 应用 SDK：将 LiteRT、ExecuTorch、ONNX Runtime
 ```mermaid
 xychart-beta
     title "ARM-software/compute-flow 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-28", "2026-12-31"]
     y-axis "stars" 16 --> 20
     line [17, 18, 19, 19]
 ```
 
-2026-11-30 17 → 2026-12-29 19（+2）
+2026-12-01 17 → 2026-12-31 19（+2）
 
 
 ---

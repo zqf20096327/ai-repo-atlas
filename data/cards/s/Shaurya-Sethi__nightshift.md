@@ -46,12 +46,12 @@ Rust 编写的命令行工具，围绕一个 GitHub 父 issue 的子 issue 依�
 ```mermaid
 xychart-beta
     title "Shaurya-Sethi/nightshift 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-01 14 → 2026-12-30 14（+0）
+2026-12-02 14 → 2026-12-31 14（+0）
 
 
 ---

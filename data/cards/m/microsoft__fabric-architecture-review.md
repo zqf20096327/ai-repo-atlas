@@ -1,6 +1,6 @@
 # microsoft/fabric-architecture-review
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 36 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/microsoft/fabric-architecture-review) · 组织维护
 
 **对 Microsoft Fabric 租户做元数据级架构与安全评审的加速器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/fabric-architecture-review 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-22", "2026-12-31"]
     y-axis "stars" 28 --> 37
     line [29, 31, 34, 35, 36, 36]
 ```
 
-2026-11-30 29 → 2026-12-29 36（+7）
+2026-12-01 29 → 2026-12-31 36（+7）
 
 
 ---

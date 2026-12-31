@@ -1,6 +1,6 @@
 # mrsladoje/sweet-search
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 129 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/mrsladoje/sweet-search) · [官网](https://www.npmjs.com/package/sweet-search) · 个人维护
 
 **为 AI 编码 agent 提供本地代码检索的 CLI/MCP 工具集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mrsladoje/sweet-search 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-13", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 120 --> 129
-    line [121, 127, 128, 128]
+    x-axis ["2026-11-23", "2026-12-13", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 120 --> 130
+    line [121, 127, 128, 129]
 ```
 
-2026-11-22 121 → 2026-12-29 128（+7）
+2026-11-23 121 → 2026-12-31 129（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # IvenKooLab/comfy-agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 39 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/IvenKooLab/comfy-agent) · [官网](https://github.com/IvenKooLab/comfy-agent/releases/latest) · 个人维护 · 中文 README
 
 **面向短剧创作者的 ComfyUI 创作台：提示词、工作流、任务与成片一站式操作**
 
@@ -11,7 +11,7 @@ ComfyAgent 是一个连接 ComfyUI 的创作台，提供浏览器版与 Windows 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ ComfyAgent 是一个连接 ComfyUI 的创作台，提供浏览器版与 Windows 
 ```mermaid
 xychart-beta
     title "IvenKooLab/comfy-agent 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-12", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 34 --> 39
-    line [35, 36, 37, 38, 38]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-12", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 34 --> 40
+    line [35, 36, 37, 38, 39]
 ```
 
-2026-11-30 35 → 2026-12-29 38（+3）
+2026-12-01 35 → 2026-12-31 39（+4）
 
 
 ---

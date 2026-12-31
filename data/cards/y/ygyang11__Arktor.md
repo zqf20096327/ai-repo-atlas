@@ -1,6 +1,6 @@
 # ygyang11/Arktor
 
-⭐ 142 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ygyang11/Arktor) · [官网](https://ygyang11.github.io/Arktor/) · 个人维护 · 中文 README
+⭐ 158 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ygyang11/Arktor) · [官网](https://ygyang11.github.io/Arktor/) · 个人维护 · 中文 README
 
 **可扩展的终端 Agent Harness，提供 CLI 与 Python SDK**
 
@@ -40,6 +40,18 @@ Arktor 是一个运行于终端的 Agent 工具及其底层 Harness 框架：内
 > L16: - **Build on the harness.** Develop your own agents and experiment with harness designs using the Python SDK.
 > L63: Arktor is intentionally organized into three layers so you can modify and extend the core harness, built-in tools, 
 > L67: |`agent_harness`|Agent loop, context management, tool execution, permissions, …|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ygyang11/Arktor 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 141 --> 159
+    line [142, 158]
+```
+
+2026-12-30 142 → 2026-12-31 158（+16）
 
 
 ---

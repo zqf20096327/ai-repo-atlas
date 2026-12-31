@@ -46,12 +46,12 @@ MockLoop MCP 是面向 AI 辅助 API 开发工作流的 Model Context Protocol (
 ```mermaid
 xychart-beta
     title "MockLoop/mockloop-mcp 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-01 18 → 2026-12-30 18（+0）
+2026-12-02 18 → 2026-12-31 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # kapillamba4/code-memory
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-05-20 · [GitHub](https://github.com/kapillamba4/code-memory) · [官网](https://pypi.org/project/code-memory/) · 个人维护
 
 **本地离线的代码库语义检索 MCP server，供 AI 编码助手调用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kapillamba4/code-memory 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-30 50 → 2026-12-29 50（+0）
+2026-12-01 50 → 2026-12-31 50（+0）
 
 
 ---

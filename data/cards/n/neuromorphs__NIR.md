@@ -1,6 +1,6 @@
 # neuromorphs/NIR
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 202 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/neuromorphs/NIR) · [官网](https://neuroir.org/docs) · 组织维护
 
 **给神经形态开发者提供跨框架/硬件迁移模型的中间表示**
 
@@ -11,7 +11,7 @@ NIR 是一套跨神经形态框架与技术栈共享的计算原语参考实现�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ NIR 是一套跨神经形态框架与技术栈共享的计算原语参考实现�
 ```mermaid
 xychart-beta
     title "neuromorphs/NIR 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 197 --> 201
-    line [198, 199, 200, 200]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 197 --> 203
+    line [198, 199, 200, 202]
 ```
 
-2026-11-30 198 → 2026-12-29 200（+2）
+2026-12-01 198 → 2026-12-31 202（+4）
 
 
 ---

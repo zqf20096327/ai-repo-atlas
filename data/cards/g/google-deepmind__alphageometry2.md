@@ -1,6 +1,6 @@
 # google-deepmind/alphageometry2
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 114 · Python · Apache-2.0 · 推送 2026-01-07 · [GitHub](https://github.com/google-deepmind/alphageometry2) · 组织维护
 
 **DeepMind 奥数几何求解系统 AlphaGeometry2 的符号引擎 DDAR 复现代码**
 
@@ -11,7 +11,7 @@ Google DeepMind 发布的 AlphaGeometry2 符号引擎 DDAR 的复现代码库。
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Google DeepMind 发布的 AlphaGeometry2 符号引擎 DDAR 的复现代码库。
 ```mermaid
 xychart-beta
     title "google-deepmind/alphageometry2 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-31"]
     y-axis "stars" 111 --> 115
     line [112, 113, 114, 114]
 ```
 
-2026-11-30 112 → 2026-12-29 114（+2）
+2026-12-01 112 → 2026-12-31 114（+2）
 
 
 ---

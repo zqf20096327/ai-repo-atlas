@@ -1,6 +1,6 @@
 # shyuan/writing-humanizer
 
-⭐ 33 · JavaScript · MIT · 推送 2026-06-21 · [GitHub](https://github.com/shyuan/writing-humanizer) · 个人维护 · 中文 README
+⭐ 34 · JavaScript · MIT · 推送 2026-06-21 · [GitHub](https://github.com/shyuan/writing-humanizer) · 个人维护 · 中文 README
 
 **去除中文文章 AI 寫作痕跡的 agent skill，供七種 CLI host 使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shyuan/writing-humanizer 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34]
 ```
 
-2026-12-01 32 → 2026-12-30 33（+1）
+2026-12-02 32 → 2026-12-31 34（+2）
 
 
 ---

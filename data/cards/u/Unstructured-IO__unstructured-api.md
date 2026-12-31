@@ -1,6 +1,6 @@
 # Unstructured-IO/unstructured-api
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 965 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Unstructured-IO/unstructured-api) · 组织维护
 
 **文档分区 REST API：上传文件返回结构化文档元素**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Unstructured-IO/unstructured-api 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-27", "2026-12-31"]
     y-axis "stars" 962 --> 966
     line [963, 965, 964, 965, 965]
 ```
 
-2026-11-30 963 → 2026-12-29 965（+2）
+2026-12-01 963 → 2026-12-31 965（+2）
 
 
 ---

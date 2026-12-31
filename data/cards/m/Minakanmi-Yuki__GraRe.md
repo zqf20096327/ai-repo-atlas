@@ -1,6 +1,6 @@
 # Minakanmi-Yuki/GraRe
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Minakanmi-Yuki/GraRe) · [官网](https://minakanmi-yuki.github.io/GraRe/) · 组织维护 · 中文 README
 
 **给科研人员的冻结 6-DoF 抓取检测器即插即用候选重排序模型**
 
@@ -11,7 +11,7 @@ GraRe 是 AAAI 2027 论文的开源实现（MIT 许可），对五个冻结的 6
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ GraRe 是 AAAI 2027 论文的开源实现（MIT 许可），对五个冻结的 6
 ```mermaid
 xychart-beta
     title "Minakanmi-Yuki/GraRe 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-25", "2026-12-31"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-25 13 → 2026-12-29 13（+0）
+2026-12-25 13 → 2026-12-31 14（+1）
 
 
 ---

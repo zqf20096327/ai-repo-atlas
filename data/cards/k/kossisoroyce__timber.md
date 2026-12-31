@@ -1,6 +1,6 @@
 # kossisoroyce/timber
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 691 · Python · NOASSERTION · 推送 2026-04-16 · [GitHub](https://github.com/kossisoroyce/timber) · [官网](https://kossisoroyce.github.io/timber/) · 个人维护
 
 **将经典 ML 模型 AOT 编译为 C99 推理代码的工具链与服务**
 
@@ -11,7 +11,7 @@ Timber 读取 XGBoost、LightGBM、scikit-learn、CatBoost、ONNX 模型或 URDF
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Timber 读取 XGBoost、LightGBM、scikit-learn、CatBoost、ONNX 模型或 URDF
 ```mermaid
 xychart-beta
     title "kossisoroyce/timber 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-18", "2026-12-31"]
     y-axis "stars" 690 --> 694
     line [692, 693, 691, 691]
 ```
 
-2026-11-30 692 → 2026-12-29 691（-1）
+2026-12-01 692 → 2026-12-31 691（-1）
 
 
 ---

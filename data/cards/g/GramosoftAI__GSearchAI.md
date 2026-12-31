@@ -1,6 +1,6 @@
 # GramosoftAI/GSearchAI
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 30 · Python · 推送 2026-12-30 · [GitHub](https://github.com/GramosoftAI/GSearchAI) · [官网](https://gsearchai.com/) · 组织维护
 
 **自托管企业 AI 搜索与 Graph RAG 平台，面向多租户场景**
 
@@ -46,12 +46,12 @@ MIT 许可的开源后端框架，把 PDF、Excel、网页等非结构化数据�
 ```mermaid
 xychart-beta
     title "GramosoftAI/GSearchAI 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 26 --> 30
-    line [27, 28, 29, 28, 29, 29]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 26 --> 31
+    line [27, 28, 29, 28, 29, 30]
 ```
 
-2026-11-30 27 → 2026-12-29 29（+2）
+2026-12-01 27 → 2026-12-31 30（+3）
 
 
 ---

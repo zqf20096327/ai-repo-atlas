@@ -44,13 +44,13 @@ aiondemand 是 AI-on-Demand（AIoD）平台的 Python SDK：通过 `aiod.get(id)
 
 ```mermaid
 xychart-beta
-    title "aiondemand/aiondemand 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "aiondemand/aiondemand 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 37 --> 42
-    line [38, 41]
+    line [38, 41, 41]
 ```
 
-2026-12-01 38 → 2026-12-30 41（+3）
+2026-12-02 38 → 2026-12-31 41（+3）
 
 
 ---

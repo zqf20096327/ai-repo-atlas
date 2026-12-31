@@ -1,6 +1,6 @@
 # edujbarrios/trainlens
 
-⭐ 58 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/edujbarrios/trainlens) · 个人维护
+⭐ 59 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/edujbarrios/trainlens) · 个人维护
 
 **本地分析 ML 训练过程的诊断与报告库**
 
@@ -46,13 +46,13 @@ TrainLens 读取训练历史、notebook 状态与已保存的运行记录，在�
 
 ```mermaid
 xychart-beta
-    title "edujbarrios/trainlens 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-16", "2026-12-30"]
-    y-axis "stars" 23 --> 61
-    line [26, 27, 32, 58, 58]
+    title "edujbarrios/trainlens 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 24 --> 62
+    line [27, 32, 58, 59]
 ```
 
-2026-12-01 26 → 2026-12-30 58（+32）
+2026-12-02 27 → 2026-12-31 59（+32）
 
 
 ---

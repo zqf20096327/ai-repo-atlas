@@ -1,6 +1,6 @@
 # acheAIsuiyimen/ache-life-to-comic-skill
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 81 · JavaScript · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/acheAIsuiyimen/ache-life-to-comic-skill) · [官网](https://ai-suiyimen-site.openai.site) · 个人维护 · 中文 README
 
 **把日常、照片、会议与长文收进按月成册的漫画手帐 AI skill**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "acheAIsuiyimen/ache-life-to-comic-skill 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-28", "2026-12-31"]
     y-axis "stars" 78 --> 82
     line [79, 80, 81, 81]
 ```
 
-2026-11-30 79 → 2026-12-29 81（+2）
+2026-12-01 79 → 2026-12-31 81（+2）
 
 
 ---

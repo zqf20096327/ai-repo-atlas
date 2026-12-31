@@ -1,6 +1,6 @@
 # SylphAI-Inc/adal-cli
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 113 · HTML · 推送 2026-11-17 · [GitHub](https://github.com/SylphAI-Inc/adal-cli) · [官网](https://adalagent.ai/docs) · 组织维护
 
 **终端里的视频 AI agent CLI：生成宣传片、产品演示与 UGC 广告**
 
@@ -45,12 +45,12 @@ AdaL 的终端版本，将 agents、模型与工具编排为端到端工作流�
 ```mermaid
 xychart-beta
     title "SylphAI-Inc/adal-cli 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 111 --> 113
-    line [112, 112]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 111 --> 114
+    line [112, 113]
 ```
 
-2026-11-30 112 → 2026-12-29 112（+0）
+2026-12-01 112 → 2026-12-31 113（+1）
 
 
 ---

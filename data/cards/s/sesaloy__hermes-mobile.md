@@ -1,6 +1,6 @@
 # sesaloy/hermes-mobile
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/sesaloy/hermes-mobile) · 个人维护
 
 **在 Android 上本地运行 Hermes Agent 的自包含移动应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sesaloy/hermes-mobile 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-31"]
     y-axis "stars" 51 --> 54
     line [53, 52, 52]
 ```
 
-2026-11-30 53 → 2026-12-29 52（-1）
+2026-12-01 53 → 2026-12-31 52（-1）
 
 
 ---

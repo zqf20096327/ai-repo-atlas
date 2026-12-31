@@ -1,6 +1,6 @@
 # bfateen/leapstacks2
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 60 · 推送 2026-02-22 · [GitHub](https://github.com/bfateen/leapstacks2) · 个人维护
 
 **向自有 AWS 账号一键部署 AI agent/RAG/聊天应用的模板集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bfateen/leapstacks2 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 59 --> 61
     line [60, 60]
 ```
 
-2026-11-30 60 → 2026-12-29 60（+0）
+2026-12-01 60 → 2026-12-31 60（+0）
 
 
 ---

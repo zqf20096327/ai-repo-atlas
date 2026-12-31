@@ -1,6 +1,6 @@
 # huggingface/Megatron-LM-Carbon
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Python · 推送 2026-05-19 · [GitHub](https://github.com/huggingface/Megatron-LM-Carbon) · 组织维护
 
 **Carbon DNA 语言模型的两阶段训练代码，基于 Megatron-LM**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/Megatron-LM-Carbon 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-31 11（+1）
 
 
 ---

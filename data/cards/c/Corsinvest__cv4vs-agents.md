@@ -1,6 +1,6 @@
 # Corsinvest/cv4vs-agents
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 19 · C# · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/Corsinvest/cv4vs-agents) · [官网](https://marketplace.visualstudio.com/items?itemName=Corsinvest.cv4vs-agents) · 组织维护
 
 **在 Visual Studio 内使用 Claude Code 的 IDE 扩展**
 
@@ -11,7 +11,7 @@ Visual Studio 2022/2026 扩展，将 Claude Code CLI 嵌入 IDE：提供富聊�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Visual Studio 2022/2026 扩展，将 Claude Code CLI 嵌入 IDE：提供富聊�
 ```mermaid
 xychart-beta
     title "Corsinvest/cv4vs-agents 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-30 18 → 2026-12-29 19（+1）
+2026-12-01 18 → 2026-12-31 19（+1）
 
 
 ---

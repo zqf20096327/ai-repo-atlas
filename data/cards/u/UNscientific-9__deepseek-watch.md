@@ -1,6 +1,6 @@
 # UNscientific-9/deepseek-watch
 
-⭐ 4 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/UNscientific-9/deepseek-watch) · [官网](https://deepseek-watch.pages.dev) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/UNscientific-9/deepseek-watch) · [官网](https://deepseek-watch.pages.dev) · 个人维护 · 中文 README
 
 **面向 DeepSeek 用户的官方页面变化观测站，输出网页与 RSS**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "UNscientific-9/deepseek-watch 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-03", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-03 3 → 2026-12-30 4（+1）
+2026-12-03 3 → 2026-12-31 5（+2）
 
 
 ---

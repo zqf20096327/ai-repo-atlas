@@ -1,6 +1,6 @@
 # bdmdakash348-crypto/meta-muse-video-2-image-2-voice-project-budget-guide.md
 
-⭐ 3 · 推送 2026-12-29 · [GitHub](https://github.com/bdmdakash348-crypto/meta-muse-video-2-image-2-voice-project-budget-guide.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 10 · 推送 2026-12-29 · [GitHub](https://github.com/bdmdakash348-crypto/meta-muse-video-2-image-2-voice-project-budget-guide.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **AI 视频/配音创作者按单项目核算成本的记账教程**
 
@@ -40,6 +40,18 @@
 > L2: 结合 Meta 发布的 Muse Video 2、Muse Image 2 与 Realtime Voice API，详解短视频、自媒体与接单创作者在面对“月费 + 按秒/按字符积分包”时，如何按单个项目核算真实成本，并用 Core
 > L3: # AI 视频与配音创作者记账教程：按“单个项目”管好 Muse Video 2 / Runway / ElevenLabs 成本
 > L18: ## 二、最适合创作者的“底盘卡 + 项目卡”两层管账法
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bdmdakash348-crypto/meta-muse-video-2-image-2-voice-project-budget-guide.md 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 11
+    line [3, 10]
+```
+
+2026-12-30 3 → 2026-12-31 10（+7）
 
 
 ---

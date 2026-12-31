@@ -1,6 +1,6 @@
 # tokensafe-dev/tokensafe
 
-⭐ 49 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/tokensafe-dev/tokensafe) · [官网](https://tokensafe.dev) · 组织维护
+⭐ 49 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/tokensafe-dev/tokensafe) · [官网](https://tokensafe.dev) · 组织维护
 
 **AI 编码代理的上下文裁剪、运行时验证与代码审查分流基础设施**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tokensafe-dev/tokensafe 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-19", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-19", "2026-12-31"]
     y-axis "stars" 46 --> 50
     line [47, 48, 49, 49]
 ```
 
-2026-12-01 47 → 2026-12-30 49（+2）
+2026-12-02 47 → 2026-12-31 49（+2）
 
 
 ---

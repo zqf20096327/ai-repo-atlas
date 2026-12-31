@@ -1,6 +1,6 @@
 # Clhikari/astrbot_plugin_office_assistant
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 41 · Python · AGPL-3.0 · 推送 2026-09-30 · [GitHub](https://github.com/Clhikari/astrbot_plugin_office_assistant) · 个人维护 · 中文 README
 
 **AstrBot 插件：让聊天 LLM 读取、生成 Office 文档并互转 PDF**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -50,12 +50,12 @@
 ```mermaid
 xychart-beta
     title "Clhikari/astrbot_plugin_office_assistant 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

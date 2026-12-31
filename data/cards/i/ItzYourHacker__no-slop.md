@@ -1,6 +1,6 @@
 # ItzYourHacker/no-slop
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ItzYourHacker/no-slop) · 个人维护
+⭐ 9 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ItzYourHacker/no-slop) · 个人维护
 
 **给 AI 编程 agent 装的规则技能：压缩回复、限制改动范围**
 
@@ -40,6 +40,18 @@
 > L5:  One short skill for Claude Code, Codex, Antigravity, Cursor, Gemini CLI and other AI coding agents.
 > L23: **AI slop** is everything your agent adds that you didn't ask for: long recaps, surprise refactors, extra buttons, 
 > L103: Needs Node.js. It asks which agents to install for.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ItzYourHacker/no-slop 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 6 --> 10
+    line [7, 9]
+```
+
+2026-12-30 7 → 2026-12-31 9（+2）
 
 
 ---

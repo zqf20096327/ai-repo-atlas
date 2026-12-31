@@ -1,6 +1,6 @@
 # dreadnode/agent-lens
 
-⭐ 117 · Python · MIT · 推送 2026-06-19 · [GitHub](https://github.com/dreadnode/agent-lens) · [官网](https://dreadnode.github.io/agent-lens/) · 组织维护
+⭐ 116 · Python · MIT · 推送 2026-06-19 · [GitHub](https://github.com/dreadnode/agent-lens) · [官网](https://dreadnode.github.io/agent-lens/) · 组织维护
 
 **AI 安全研究用的多会话 agent 轨迹采集与重放工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dreadnode/agent-lens 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 116 --> 118
-    line [117, 117]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 115 --> 118
+    line [117, 116]
 ```
 
-2026-12-01 117 → 2026-12-30 117（+0）
+2026-12-02 117 → 2026-12-31 116（-1）
 
 
 ---

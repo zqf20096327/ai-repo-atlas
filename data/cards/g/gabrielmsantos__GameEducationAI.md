@@ -1,6 +1,6 @@
 # gabrielmsantos/GameEducationAI
 
-⭐ 4 · C# · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/gabrielmsantos/GameEducationAI) · [官网](https://github.com/gabrielmsantos/GameEducationAI) · 个人维护
+⭐ 5 · C# · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/gabrielmsantos/GameEducationAI) · [官网](https://github.com/gabrielmsantos/GameEducationAI) · 个人维护
 
 **Unity+ASP.NET Core 自适应教育游戏框架**
 
@@ -40,6 +40,18 @@
 > L3: Framework extensível para jogos educacionais adaptativos em Unity. O SDK Unity
 > L4: publica observações do jogo; um backend ASP.NET Core avalia evidências,
 > L15: - `src/GameEducationAI.Infrastructure`: LLM plugins e stores em memória
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gabrielmsantos/GameEducationAI 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-30 4 → 2026-12-31 5（+1）
 
 
 ---

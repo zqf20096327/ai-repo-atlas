@@ -41,6 +41,18 @@
 > L6: One command installs the nodes, the models and a ready workflow.
 > L16: You need ComfyUI `0.46.0` or newer, an NVIDIA GPU and about 20 GB of free disk space. All files are public.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lepetitprince716-prog/comfyui-moss-accel 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ce2d5aeb5e54` · [字段定义](../../DATASET.md)*

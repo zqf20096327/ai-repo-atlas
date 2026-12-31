@@ -1,6 +1,6 @@
 # getyourguide/DDataFlow
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · HTML · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/getyourguide/DDataFlow) · [官网](https://code.getyourguide.com/DDataFlow/) · 组织维护
 
 **PySpark ML 数据管道的端到端测试与本地开发采样工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "getyourguide/DDataFlow 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

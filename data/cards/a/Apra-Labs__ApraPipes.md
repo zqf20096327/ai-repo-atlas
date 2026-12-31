@@ -1,6 +1,6 @@
 # Apra-Labs/ApraPipes
 
-⭐ 37 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Apra-Labs/ApraPipes) · 组织维护
+⭐ 37 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Apra-Labs/ApraPipes) · 组织维护
 
 **面向视频/图像处理应用的 C++ 流水线框架，含 AI 推理模块**
 
@@ -45,12 +45,12 @@ ApraPipes 是用于开发视频与图像处理应用的流水线框架，支持�
 ```mermaid
 xychart-beta
     title "Apra-Labs/ApraPipes 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-31"]
     y-axis "stars" 36 --> 39
     line [38, 37, 37]
 ```
 
-2026-12-01 38 → 2026-12-30 37（-1）
+2026-12-02 38 → 2026-12-31 37（-1）
 
 
 ---

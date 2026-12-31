@@ -1,6 +1,6 @@
 # TurboFiXXX/my-ai-assistant
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/TurboFiXXX/my-ai-assistant) · [官网](https://github.com/TurboFiXXX/my-ai-assistant/releases/latest) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/TurboFiXXX/my-ai-assistant) · [官网](https://github.com/TurboFiXXX/my-ai-assistant/releases/latest) · 个人维护
 
 **Windows 本地个人 AI 助手：本地模型+记忆+文档+语音**
 
@@ -40,6 +40,18 @@
 
 > L9: **My AI Assistant (Алекс)** — открытый персональный ИИ-ассистент для Windows. Локальная работа на вашем компьютере, 
 > L43: - **Локальный чат** с Qwen3:8B через Ollama (или облачной моделью через API-ключ), потоковый ответ, история диалого
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TurboFiXXX/my-ai-assistant 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

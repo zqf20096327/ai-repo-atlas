@@ -1,6 +1,6 @@
 # jason-lequyer/SpillOT
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/jason-lequyer/SpillOT) · [官网](https://jason-lequyer.github.io/SpillOT/) · 个人维护
 
 **给高维复用成像研究者去除通道串扰与噪声的工具包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jason-lequyer/SpillOT 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-31"]
     y-axis "stars" 11 --> 16
     line [13, 12, 13, 15, 15]
 ```
 
-2026-11-30 13 → 2026-12-29 15（+2）
+2026-12-01 13 → 2026-12-31 15（+2）
 
 
 ---

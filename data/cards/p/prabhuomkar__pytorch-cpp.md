@@ -1,6 +1,6 @@
 # prabhuomkar/pytorch-cpp
 
-⭐ 2,141 · C++ · MIT · 推送 2026-11-03 · [GitHub](https://github.com/prabhuomkar/pytorch-cpp) · 个人维护
+⭐ 2,140 · C++ · MIT · 推送 2026-11-03 · [GitHub](https://github.com/prabhuomkar/pytorch-cpp) · 个人维护
 
 **PyTorch 官方教程的 C++/LibTorch 实现合集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "prabhuomkar/pytorch-cpp 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-14", "2026-12-15", "2026-12-30"]
-    y-axis "stars" 2138 --> 2143
-    line [2139, 2140, 2141, 2142, 2141, 2141]
+    title "prabhuomkar/pytorch-cpp 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-14", "2026-12-15", "2026-12-31"]
+    y-axis "stars" 2139 --> 2143
+    line [2140, 2141, 2142, 2141, 2140]
 ```
 
-2026-12-01 2,139 → 2026-12-30 2,141（+2）
+2026-12-02 2,140 → 2026-12-31 2,140（+0）
 
 
 ---

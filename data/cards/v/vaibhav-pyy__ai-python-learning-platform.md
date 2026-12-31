@@ -41,6 +41,18 @@
 > L62: |LLM|`Qwen/Qwen2.5-Coder-7B-Instruct` through Hugging Face Inference Providers (`huggingface_hub.InferenceClient`)|
 > L85: ## How the AI is used
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vaibhav-pyy/ai-python-learning-platform 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `673665174450` · [字段定义](../../DATASET.md)*

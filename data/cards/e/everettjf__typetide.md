@@ -1,6 +1,6 @@
 # everettjf/typetide
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 41 · C++ · MIT · 推送 2026-11-13 · [GitHub](https://github.com/everettjf/typetide) · [官网](https://atomsprout.com/typetide/) · 个人维护 · 中文 README
 
 **macOS/Windows 全局快捷键调用 AI 翻译与就地改写工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "everettjf/typetide 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 39 --> 42
     line [40, 41, 41]
 ```
 
-2026-11-30 40 → 2026-12-29 41（+1）
+2026-12-01 40 → 2026-12-31 41（+1）
 
 
 ---

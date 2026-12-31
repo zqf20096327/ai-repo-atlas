@@ -1,6 +1,6 @@
 # InternLM/JanusCoder
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 81 · Jupyter Notebook · Apache-2.0 · 推送 2026-05-09 · [GitHub](https://github.com/InternLM/JanusCoder) · 组织维护 · 中文 README
 
 **开源模型套件：统一视觉-程序接口处理多模态代码任务**
 
@@ -11,7 +11,7 @@ ICLR 2026 论文的公开实现，包含 JanusCoder（文本侧，基于 Qwen3-8
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ ICLR 2026 论文的公开实现，包含 JanusCoder（文本侧，基于 Qwen3-8
 ```mermaid
 xychart-beta
     title "InternLM/JanusCoder 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-11-30 81 → 2026-12-29 81（+0）
+2026-12-01 81 → 2026-12-31 81（+0）
 
 
 ---

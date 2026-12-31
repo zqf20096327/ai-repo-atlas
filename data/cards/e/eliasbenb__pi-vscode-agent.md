@@ -40,6 +40,18 @@
 > L5: This extension integrates Pi with VS Code's native Chat functionality. VS Code shows the conversation, tool calls, a
 > L16: |-----------------------------------|:-----:|----------------------------------------------------------------------
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eliasbenb/pi-vscode-agent 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `7d80c0224189` · [字段定义](../../DATASET.md)*

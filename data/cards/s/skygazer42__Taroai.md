@@ -1,6 +1,6 @@
 # skygazer42/Taroai
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · 推送 2026-07-27 · [GitHub](https://github.com/skygazer42/Taroai) · 个人维护 · 中文 README
 
 **面向知识工作者和小团队的多租户 Agent 工作空间平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "skygazer42/Taroai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

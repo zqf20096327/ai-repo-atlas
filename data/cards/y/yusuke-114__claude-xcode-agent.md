@@ -1,6 +1,6 @@
 # yusuke-114/claude-xcode-agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 80 · Shell · MIT · 推送 2026-11-09 · [GitHub](https://github.com/yusuke-114/claude-xcode-agent) · 个人维护
 
 **让 Claude Code 作为 Xcode 27 内置编码 Agent 的桥接脚本**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yusuke-114/claude-xcode-agent 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-25", "2026-12-31"]
     y-axis "stars" 79 --> 83
     line [80, 81, 82, 80, 80]
 ```
 
-2026-11-30 80 → 2026-12-29 80（+0）
+2026-12-01 80 → 2026-12-31 80（+0）
 
 
 ---

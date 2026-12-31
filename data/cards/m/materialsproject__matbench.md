@@ -1,6 +1,6 @@
 # materialsproject/matbench
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 234 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/materialsproject/matbench) · [官网](https://matbench.materialsproject.org) · 组织维护
 
 **材料科学性质预测的基准任务集与排行榜**
 
@@ -11,7 +11,7 @@ Matbench 提供一组经过整理的材料科学机器学习基准任务（13 �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Matbench 提供一组经过整理的材料科学机器学习基准任务（13 �
 ```mermaid
 xychart-beta
     title "materialsproject/matbench 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-13", "2026-12-21", "2026-12-29"]
-    y-axis "stars" 229 --> 233
-    line [230, 231, 230, 232, 232]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-13", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 229 --> 235
+    line [230, 231, 230, 232, 234]
 ```
 
-2026-11-30 230 → 2026-12-29 232（+2）
+2026-12-01 230 → 2026-12-31 234（+4）
 
 
 ---

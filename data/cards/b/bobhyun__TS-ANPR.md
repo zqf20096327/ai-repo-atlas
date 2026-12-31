@@ -1,6 +1,6 @@
 # bobhyun/TS-ANPR
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 47 · NOASSERTION · 推送 2026-03-22 · [GitHub](https://github.com/bobhyun/TS-ANPR) · [官网](https://bobhyun.github.io/TS-ANPR/) · 个人维护
 
 **面向韩日越车牌的深度学习识别引擎 SDK**
 
@@ -11,7 +11,7 @@ TS-ANPR 是基于深度学习的车辆牌照识别引擎，以通用库接口（
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ TS-ANPR 是基于深度学习的车辆牌照识别引擎，以通用库接口（
 ```mermaid
 xychart-beta
     title "bobhyun/TS-ANPR 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-31"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-12-10 47 → 2026-12-29 47（+0）
+2026-12-10 47 → 2026-12-31 47（+0）
 
 
 ---

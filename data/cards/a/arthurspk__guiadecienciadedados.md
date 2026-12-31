@@ -1,6 +1,6 @@
 # arthurspk/guiadecienciadedados
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 39 · MIT · 推送 2026-09-02 · [GitHub](https://github.com/arthurspk/guiadecienciadedados) · [官网](https://github.com/arthurspk/guiadevbrasil) · 个人维护
 
 **葡萄牙语数据科学学习路径与资源策展指南**
 
@@ -11,7 +11,7 @@ Guia de Ciência de Dados 是面向巴西葡语读者的数据科学学习资源
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Guia de Ciência de Dados 是面向巴西葡语读者的数据科学学习资源
 ```mermaid
 xychart-beta
     title "arthurspk/guiadecienciadedados 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 39（+0）
 
 
 ---

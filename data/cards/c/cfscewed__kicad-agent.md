@@ -40,6 +40,18 @@
 > L3: Turns a board description into a KiCad 9 schematic and PCB, using a local LLM (Qwen through llama.cpp). It splits th
 > L11: |`agent/`|LLM-Machine|The agent: planning, module design, board rules, layout step, saving|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cfscewed/kicad-agent 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-30 11 → 2026-12-31 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `84d3c8946366` · [字段定义](../../DATASET.md)*

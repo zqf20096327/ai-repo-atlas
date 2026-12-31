@@ -1,6 +1,6 @@
 # OpenNMT/OpenNMT-py
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 7,022 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/OpenNMT/OpenNMT-py) · [官网](https://opennmt.net/) · 组织维护
 
 **给研究者的开源神经机器翻译与 LLM 微调框架**
 
@@ -11,7 +11,7 @@ OpenNMT 项目的 PyTorch 实现，MIT 许可的神经机器翻译框架，支�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ OpenNMT 项目的 PyTorch 实现，MIT 许可的神经机器翻译框架，支�
 ```mermaid
 xychart-beta
     title "OpenNMT/OpenNMT-py 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-31"]
     y-axis "stars" 7020 --> 7023
-    line [7022, 7021, 7021]
+    line [7022, 7021, 7022]
 ```
 
-2026-12-24 7,022 → 2026-12-29 7,021（-1）
+2026-12-24 7,022 → 2026-12-31 7,022（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # SheepSeb/tinyworldformer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 382 · Rust · 推送 2026-10-27 · [GitHub](https://github.com/SheepSeb/tinyworldformer) · [官网](https://sheepseb.github.io/stealth/posts/tinyworldformer.html) · 个人维护
 
 **在树莓派 Pico 2W 上生成并游玩游戏的微型世界模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SheepSeb/tinyworldformer 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 376 --> 382
-    line [377, 378, 379, 380, 381, 381]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 376 --> 383
+    line [377, 378, 379, 380, 381, 382]
 ```
 
-2026-11-30 377 → 2026-12-29 381（+4）
+2026-12-01 377 → 2026-12-31 382（+5）
 
 
 ---

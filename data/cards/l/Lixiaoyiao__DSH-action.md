@@ -1,6 +1,6 @@
 # Lixiaoyiao/DSH-action
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 78 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Lixiaoyiao/DSH-action) · 个人维护 · 中文 README
 
 **在 GitHub PR/Issue/CI 中运行 DeepSeek Harness 的社区 Action**
 
@@ -11,7 +11,7 @@ GitHub Action 形式的社区项目，通过 @dsh 提及在 PR、Issue、失败 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ GitHub Action 形式的社区项目，通过 @dsh 提及在 PR、Issue、失败 
 ```mermaid
 xychart-beta
     title "Lixiaoyiao/DSH-action 星数(近 11 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 66 --> 78
-    line [67, 69, 70, 71, 72, 73, 74, 75, 76, 77, 77]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 66 --> 79
+    line [67, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78]
 ```
 
-2026-11-30 67 → 2026-12-29 77（+10）
+2026-12-01 67 → 2026-12-31 78（+11）
 
 
 ---

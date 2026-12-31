@@ -1,6 +1,6 @@
 # CleanSlice/ranch
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/CleanSlice/ranch) · [官网](https://ranch.cleanslice.org) · 组织维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/CleanSlice/ranch) · [官网](https://ranch.cleanslice.org) · 组织维护
 
 **自托管 Kubernetes 平台：为产品部署并管控 AI agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CleanSlice/ranch 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-31"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-12-21 16 → 2026-12-30 17（+1）
+2026-12-21 16 → 2026-12-31 17（+1）
 
 
 ---

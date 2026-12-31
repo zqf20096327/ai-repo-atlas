@@ -1,6 +1,6 @@
 # fstech-digital/operational-ontology-framework
 
-⭐ 17 · NOASSERTION · 推送 2026-08-06 · [GitHub](https://github.com/fstech-digital/operational-ontology-framework) · [官网](https://fstech.digital/operational-ontology-kit/) · 组织维护
+⭐ 16 · NOASSERTION · 推送 2026-08-06 · [GitHub](https://github.com/fstech-digital/operational-ontology-framework) · [官网](https://fstech.digital/operational-ontology-kit/) · 组织维护
 
 **有状态 AI 运营的概念框架公开参考：D+L+A 分层与治理模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fstech-digital/operational-ontology-framework 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 15 --> 18
+    line [17, 16]
 ```
 
-2026-12-01 17 → 2026-12-30 17（+0）
+2026-12-02 17 → 2026-12-31 16（-1）
 
 
 ---

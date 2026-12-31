@@ -1,6 +1,6 @@
 # IT-Shelter-Labs/Shelter-Humanizer
 
-⭐ 70 · Python · MIT · 推送 2026-10-16 · [GitHub](https://github.com/IT-Shelter-Labs/Shelter-Humanizer) · [官网](https://t.me/+ihTcvubt-_BhZTQ6) · 组织维护
+⭐ 72 · Python · MIT · 推送 2026-10-16 · [GitHub](https://github.com/IT-Shelter-Labs/Shelter-Humanizer) · [官网](https://t.me/+ihTcvubt-_BhZTQ6) · 组织维护
 
 **面向俄语文本改写的 Windows 桌面编辑器，支持本地 LLM**
 
@@ -46,12 +46,12 @@ Windows 桌面应用（Tk/ttk + Python 标准库，无 PyPI 运行时依赖）�
 ```mermaid
 xychart-beta
     title "IT-Shelter-Labs/Shelter-Humanizer 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-30"]
-    y-axis "stars" 66 --> 71
-    line [67, 68, 70, 70]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 66 --> 73
+    line [67, 68, 70, 72]
 ```
 
-2026-12-01 67 → 2026-12-30 70（+3）
+2026-12-02 67 → 2026-12-31 72（+5）
 
 
 ---

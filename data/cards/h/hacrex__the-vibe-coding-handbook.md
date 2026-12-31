@@ -1,6 +1,6 @@
 # hacrex/the-vibe-coding-handbook
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 91 · HTML · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/hacrex/the-vibe-coding-handbook) · [官网](https://vibingcode.vercel.app/) · 组织维护
 
 **面向开发者的 AI 辅助软件开发开源教学手册**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hacrex/the-vibe-coding-handbook 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 86 --> 91
-    line [88, 87, 88, 89, 90, 90]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 86 --> 92
+    line [88, 87, 88, 89, 90, 91]
 ```
 
-2026-11-30 88 → 2026-12-29 90（+2）
+2026-12-01 88 → 2026-12-31 91（+3）
 
 
 ---

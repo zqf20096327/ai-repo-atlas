@@ -1,6 +1,6 @@
 # BerriAI/ai-gateway-bench
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · Go · MIT · 推送 2026-12-28 · [GitHub](https://github.com/BerriAI/ai-gateway-bench) · 组织维护
 
 **评测 AI 网关开销的可复现基准工具集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BerriAI/ai-gateway-bench 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 23 --> 27
-    line [24, 25, 26, 26]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 23 --> 29
+    line [24, 25, 26, 28]
 ```
 
-2026-11-30 24 → 2026-12-29 26（+2）
+2026-12-01 24 → 2026-12-31 28（+4）
 
 
 ---

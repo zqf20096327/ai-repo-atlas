@@ -1,6 +1,6 @@
 # wilson040829/ai-coding-free-api
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wilson040829/ai-coding-free-api) · [官网](https://wilson040829.github.io/ai-coding-free-api/) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/wilson040829/ai-coding-free-api) · [官网](https://wilson040829.github.io/ai-coding-free-api/) · 个人维护 · 中文 README
 
 **面向 AI Coding 用户的免费 API 公益中转站精选导航清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wilson040829/ai-coding-free-api 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-16", "2026-12-24", "2026-12-30"]
+    title "wilson040829/ai-coding-free-api 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-16", "2026-12-24", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6]
+    line [3, 4, 5, 6, 6]
 ```
 
-2026-12-04 3 → 2026-12-30 6（+3）
+2026-12-04 3 → 2026-12-31 6（+3）
 
 
 ---

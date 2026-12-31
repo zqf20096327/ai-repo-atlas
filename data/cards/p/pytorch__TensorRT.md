@@ -1,6 +1,6 @@
 # pytorch/TensorRT
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 3,027 · Python · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/pytorch/TensorRT) · [官网](https://pytorch.org/TensorRT) · 组织维护
 
 **将 PyTorch 模型编译为 TensorRT 以加速 NVIDIA GPU 推理**
 
@@ -11,7 +11,7 @@ Torch-TensorRT 是 PyTorch 的编译器扩展，把 PyTorch/TorchScript/FX 模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Torch-TensorRT 是 PyTorch 的编译器扩展，把 PyTorch/TorchScript/FX 模�
 ```mermaid
 xychart-beta
     title "pytorch/TensorRT 星数(近 9 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-23", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-23", "2026-12-28", "2026-12-31"]
     y-axis "stars" 3022 --> 3028
     line [3023, 3025, 3026, 3027, 3026, 3025, 3026, 3027, 3027]
 ```
 
-2026-11-30 3,023 → 2026-12-29 3,027（+4）
+2026-12-01 3,023 → 2026-12-31 3,027（+4）
 
 
 ---

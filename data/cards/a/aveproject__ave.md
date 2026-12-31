@@ -1,6 +1,6 @@
 # aveproject/ave
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/aveproject/ave) · [官网](https://aveproject.org/) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/aveproject/ave) · [官网](https://aveproject.org/) · 组织维护
 
 **面向 agentic AI 组件的行为漏洞分类标准与记录目录**
 
@@ -50,12 +50,12 @@ AVE 为 agentic AI 组件（skill 文件、MCP server、系统提示词、agent 
 ```mermaid
 xychart-beta
     title "aveproject/ave 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-14", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-14", "2026-12-31"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-12-01 26 → 2026-12-30 27（+1）
+2026-12-02 26 → 2026-12-31 27（+1）
 
 
 ---

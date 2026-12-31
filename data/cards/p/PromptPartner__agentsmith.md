@@ -45,13 +45,13 @@ AgentSmith 是套在 Claude Code、Codex 等 agent 工具之上的规则与校�
 
 ```mermaid
 xychart-beta
-    title "PromptPartner/agentsmith 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-12", "2026-12-30"]
+    title "PromptPartner/agentsmith 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-12", "2026-12-30", "2026-12-31"]
     y-axis "stars" 143 --> 147
-    line [144, 145, 146, 145]
+    line [144, 145, 146, 145, 145]
 ```
 
-2026-12-01 144 → 2026-12-30 145（+1）
+2026-12-02 144 → 2026-12-31 145（+1）
 
 
 ---

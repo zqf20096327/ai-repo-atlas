@@ -1,6 +1,6 @@
 # beuve/waterlo
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-08-15 · [GitHub](https://github.com/beuve/waterlo) · 个人维护
 
 **面向深度伪造检测的图像水印研究代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "beuve/waterlo 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

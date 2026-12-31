@@ -1,6 +1,6 @@
 # amilkh/cs230-fer
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 67 · Jupyter Notebook · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/amilkh/cs230-fer) · [官网](https://cs230-fer.web.app) · 组织维护
 
 **基于深度学习的面部表情识别模型与实时 Web 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "amilkh/cs230-fer 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-31"]
     y-axis "stars" 66 --> 68
     line [67, 67]
 ```
 
-2026-12-23 67 → 2026-12-29 67（+0）
+2026-12-23 67 → 2026-12-31 67（+0）
 
 
 ---

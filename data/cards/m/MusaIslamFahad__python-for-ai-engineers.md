@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MusaIslamFahad/python-for-ai-engineers 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-14", "2026-12-25", "2026-12-30"]
+    title "MusaIslamFahad/python-for-ai-engineers 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-14", "2026-12-25", "2026-12-30", "2026-12-31"]
     y-axis "stars" 33 --> 38
-    line [34, 35, 36, 37]
+    line [34, 35, 36, 37, 37]
 ```
 
-2026-12-01 34 → 2026-12-30 37（+3）
+2026-12-02 34 → 2026-12-31 37（+3）
 
 
 ---

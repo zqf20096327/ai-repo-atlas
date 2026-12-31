@@ -1,6 +1,6 @@
 # Teboho66/SentinelPay
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 28 · Python · NOASSERTION · 推送 2026-06-08 · [GitHub](https://github.com/Teboho66/SentinelPay) · [官网](https://teboho66.github.io/SentinelPay) · 个人维护
 
 **面向金融支付场景的实时欺诈检测引擎（FastAPI + ML 集成）**
 
@@ -11,7 +11,7 @@ CPUT 软件工程研究生课程项目：以 FastAPI 提供 REST API 的欺诈�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ CPUT 软件工程研究生课程项目：以 FastAPI 提供 REST API 的欺诈�
 ```mermaid
 xychart-beta
     title "Teboho66/SentinelPay 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

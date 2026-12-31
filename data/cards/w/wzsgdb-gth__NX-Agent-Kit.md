@@ -1,6 +1,6 @@
 # wzsgdb-gth/NX-Agent-Kit
 
-⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wzsgdb-gth/NX-Agent-Kit) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/wzsgdb-gth/NX-Agent-Kit) · 个人维护 · 中文 README
 
 **让 AI Agent 通过 MCP 接入 Siemens NX 进行机械建模的框架**
 
@@ -40,6 +40,18 @@
 > L26: 旧版 UG 已经提供了 NXOpen 二次开发接口。NX-Agent-Kit 用 Python 和本地 MCP 服务把这些接口接给 Agent。以 NX 1872 为例，你可以保留现有版本，先试一个能用尺寸验收的小任务。
 > L130: **核心框架怎样连接 UG？** 外部 Python 运行两个 MCP 服务。`nx_api` 检索本机 NXOpen 文档，`nx_runtime` 调度可用工具。后台 Journal 通过 `run_journal.exe`
 > L46: > 运行环境为 Windows x64、已安装并获得许可的 Siemens NX，以及能执行本机命令并支持 MCP 的 Agent，例如 WorkBuddy、Codex、Claude Code 或 Cursor。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wzsgdb-gth/NX-Agent-Kit 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 13
+    line [3, 12]
+```
+
+2026-12-30 3 → 2026-12-31 12（+9）
 
 
 ---

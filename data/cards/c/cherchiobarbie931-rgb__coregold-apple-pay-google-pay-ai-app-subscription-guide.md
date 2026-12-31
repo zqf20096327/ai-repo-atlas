@@ -1,6 +1,6 @@
 # cherchiobarbie931-rgb/coregold-apple-pay-google-pay-ai-app-subscription-guide
 
-⭐ 20 · 推送 2026-12-28 · [GitHub](https://github.com/cherchiobarbie931-rgb/coregold-apple-pay-google-pay-ai-app-subscription-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 26 · 推送 2026-12-28 · [GitHub](https://github.com/cherchiobarbie931-rgb/coregold-apple-pay-google-pay-ai-app-subscription-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **将 CoreGold 虚拟卡绑定 Apple Pay/Google Pay 的教程**
 
@@ -38,6 +38,18 @@
 
 > L2: 不想在电脑网页端一个个填 16 位卡号和美国地址？把 CoreGold 虚拟卡绑进手机的 Apple Pay 或 Google Pay，一键搞定手机端 AI App 内购、流媒体会员和出国刷手机。
 > L31: * **手机端 AI App 内购**：ChatGPT、Claude、Gemini、剪辑与修图 App 一键续费；
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cherchiobarbie931-rgb/coregold-apple-pay-google-pay-ai-app-subscription-guide 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 19 --> 27
+    line [20, 26]
+```
+
+2026-12-30 20 → 2026-12-31 26（+6）
 
 
 ---

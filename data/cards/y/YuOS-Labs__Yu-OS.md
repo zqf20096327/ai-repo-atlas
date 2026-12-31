@@ -1,6 +1,6 @@
 # YuOS-Labs/Yu-OS
 
-⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/YuOS-Labs/Yu-OS) · [官网](https://yuos.io) · 组织维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/YuOS-Labs/Yu-OS) · [官网](https://yuos.io) · 组织维护
 
 **面向消费者的 agent 原生 Linux 操作系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YuOS-Labs/Yu-OS 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-24", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-16", "2026-12-24", "2026-12-28", "2026-12-31"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-12-16 13 → 2026-12-30 15（+2）
+2026-12-16 13 → 2026-12-31 15（+2）
 
 
 ---

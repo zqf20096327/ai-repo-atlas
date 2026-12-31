@@ -1,6 +1,6 @@
 # etemcankvrc/AI-Local-Image-Studio
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/etemcankvrc/AI-Local-Image-Studio) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/etemcankvrc/AI-Local-Image-Studio) · 个人维护
 
 **本地图像生成与 LoRA 训练一体化的 Windows 桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "etemcankvrc/AI-Local-Image-Studio 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-21", "2026-12-30"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-06", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-06 3 → 2026-12-30 4（+1）
+2026-12-06 3 → 2026-12-31 5（+2）
 
 
 ---

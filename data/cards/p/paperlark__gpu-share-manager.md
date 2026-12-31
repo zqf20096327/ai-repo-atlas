@@ -1,6 +1,6 @@
 # paperlark/gpu-share-manager
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/paperlark/gpu-share-manager) · 个人维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/paperlark/gpu-share-manager) · 个人维护 · 中文 README
 
 **零 root 的 Windows/Linux GPU 临时共享与沙箱隔离工具**
 
@@ -40,6 +40,18 @@
 > L14: **零 root、跨平台（Windows / Linux 互通）的 GPU 安全临时共享工具**：不改服务器 `sshd`、不开公网端口，直接给对方发一串加密连接码，即可用原生终端或 **VS Code Remote-SSH** 
 > L83: - **文件全隔离**：`bubblewrap` 零 root 沙箱，借用人只能读写本次授权目录，完全看不到机主代码、数据与 `.ssh`。
 > L135: MIT + No Claude (MITNC-1.0)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "paperlark/gpu-share-manager 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-30 5 → 2026-12-31 5（+0）
 
 
 ---

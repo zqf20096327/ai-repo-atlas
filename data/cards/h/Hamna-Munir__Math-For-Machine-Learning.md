@@ -1,6 +1,6 @@
 # Hamna-Munir/Math-For-Machine-Learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · Jupyter Notebook · MIT · 推送 2026-03-24 · [GitHub](https://github.com/Hamna-Munir/Math-For-Machine-Learning) · 个人维护
 
 **机器学习数学基础的结构化教程仓库：讲解+Python实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Hamna-Munir/Math-For-Machine-Learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-31 25（+0）
 
 
 ---

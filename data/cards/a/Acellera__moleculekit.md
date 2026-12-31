@@ -1,6 +1,6 @@
 # Acellera/moleculekit
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 250 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Acellera/moleculekit) · 组织维护
 
 **分子操作 Python 库：读取、查看与处理蛋白质等分子结构**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Acellera/moleculekit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 249 --> 251
     line [250, 250]
 ```
 
-2026-11-30 250 → 2026-12-29 250（+0）
+2026-12-01 250 → 2026-12-31 250（+0）
 
 
 ---

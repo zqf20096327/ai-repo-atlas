@@ -1,6 +1,6 @@
 # Rukafuu/LiraVtuber
 
-⭐ 30 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Rukafuu/LiraVtuber) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Rukafuu/LiraVtuber) · 个人维护
 
 **Windows 桌面端开源 AI VTuber 助手：语音对话、记忆与工具控制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rukafuu/LiraVtuber 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
+    y-axis "stars" 28 --> 32
+    line [29, 30, 31]
 ```
 
-2026-12-01 29 → 2026-12-30 30（+1）
+2026-12-02 29 → 2026-12-31 31（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # intel/npu-nn-cost-model
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 35 · C++ · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/intel/npu-nn-cost-model) · 组织维护
 
 **面向开发者的 NPU 神经网络负载性能开销建模库**
 
@@ -11,7 +11,7 @@ VPUNN 是一个基于神经网络的开销模型库，用于对 VPU/NPU 设备�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ VPUNN 是一个基于神经网络的开销模型库，用于对 VPU/NPU 设备�
 ```mermaid
 xychart-beta
     title "intel/npu-nn-cost-model 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-31 35（+0）
 
 
 ---

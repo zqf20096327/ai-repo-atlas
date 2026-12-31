@@ -1,6 +1,6 @@
 # decisionintelligence/DUET
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 309 · Shell · MIT · 推送 2026-05-12 · [GitHub](https://github.com/decisionintelligence/DUET) · [官网](https://arxiv.org/pdf/2412.10859) · 组织维护 · 中文 README
 
 **KDD'25 论文 DUET 的官方 PyTorch 实现：多变量时序预测模型**
 
@@ -11,7 +11,7 @@ DUET 是 KDD 2025 论文《Dual Clustering Enhanced Multivariate Time Series For
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ DUET 是 KDD 2025 论文《Dual Clustering Enhanced Multivariate Time Series For
 ```mermaid
 xychart-beta
     title "decisionintelligence/DUET 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-23", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 302 --> 309
-    line [304, 303, 304, 305, 304, 305, 306, 307, 308, 308]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-23", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 302 --> 310
+    line [304, 303, 304, 305, 304, 305, 306, 307, 308, 309]
 ```
 
-2026-11-30 304 → 2026-12-29 308（+4）
+2026-12-01 304 → 2026-12-31 309（+5）
 
 
 ---

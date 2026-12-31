@@ -1,6 +1,6 @@
 # LX-ComfyUI/VisualBrowserNodes-by-LX
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · JavaScript · 推送 2026-08-16 · [GitHub](https://github.com/LX-ComfyUI/VisualBrowserNodes-by-LX) · 个人维护
 
 **ComfyUI 可视化浏览器节点：网格浏览与加载本地模型和 LoRA**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LX-ComfyUI/VisualBrowserNodes-by-LX 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-31 11（+1）
 
 
 ---

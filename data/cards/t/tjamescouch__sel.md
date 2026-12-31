@@ -1,6 +1,6 @@
 # tjamescouch/sel
 
-⭐ 10 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tjamescouch/sel) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/tjamescouch/sel) · 个人维护
 
 **让开发者以数学写法表达优化与机器学习程序的 DSL**
 
@@ -46,12 +46,12 @@ SEL（Selection Calculus）是一门小型语言，程序以声明式写出"选�
 ```mermaid
 xychart-beta
     title "tjamescouch/sel 星数(近 5 点)"
-    x-axis ["2026-12-20", "2026-12-22", "2026-12-26", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 3 --> 11
-    line [4, 6, 9, 10, 10]
+    x-axis ["2026-12-20", "2026-12-22", "2026-12-26", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 3 --> 12
+    line [4, 6, 9, 10, 11]
 ```
 
-2026-12-20 4 → 2026-12-30 10（+6）
+2026-12-20 4 → 2026-12-31 11（+7）
 
 
 ---

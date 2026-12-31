@@ -1,6 +1,6 @@
 # TJR181/Cruiser-Agent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 29 · 推送 2026-11-23 · [GitHub](https://github.com/TJR181/Cruiser-Agent) · 个人维护 · 中文 README
 
 **CTF 评测平台上的自动化 Web/逻辑漏洞挖掘 Agent（筹备开源）**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "TJR181/Cruiser-Agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 29（+0）
 
 
 ---

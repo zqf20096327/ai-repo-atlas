@@ -1,6 +1,6 @@
 # study8677/rename
 
-⭐ 20 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/study8677/rename) · [官网](https://github.com/study8677/rename) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/study8677/rename) · [官网](https://github.com/study8677/rename) · 个人维护 · 中文 README
 
 **自动改写 AI 编码会话标题并跨 8 工具搜索历史**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "study8677/rename 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-01 20 → 2026-12-30 20（+0）
+2026-12-02 20 → 2026-12-31 20（+0）
 
 
 ---

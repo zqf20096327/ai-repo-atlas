@@ -1,6 +1,6 @@
 # worklyn-ai/worklyn
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/worklyn-ai/worklyn) · [官网](https://www.worklyn.team) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/worklyn-ai/worklyn) · [官网](https://www.worklyn.team) · 组织维护
 
 **自托管平台：让 AI 代理团队规划、构建、审查代码，人做最终批准**
 
@@ -46,12 +46,12 @@ TypeScript 编写的自托管开源平台，将 Claude Code、Codex、Gemini CLI
 ```mermaid
 xychart-beta
     title "worklyn-ai/worklyn 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-18", "2026-12-30"]
+    x-axis ["2026-12-12", "2026-12-18", "2026-12-31"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-12-12 12 → 2026-12-30 13（+1）
+2026-12-12 12 → 2026-12-31 13（+1）
 
 
 ---

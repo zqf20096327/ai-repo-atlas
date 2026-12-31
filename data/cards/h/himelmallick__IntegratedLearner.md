@@ -1,6 +1,6 @@
 # himelmallick/IntegratedLearner
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 35 · R · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/himelmallick/IntegratedLearner) · 个人维护
 
 **多组学分类与预测的 R 机器学习包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "himelmallick/IntegratedLearner 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-30 34 → 2026-12-29 35（+1）
+2026-12-01 34 → 2026-12-31 35（+1）
 
 
 ---

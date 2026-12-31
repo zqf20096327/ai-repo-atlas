@@ -1,6 +1,6 @@
 # arnavprabhu/MacSeek
 
-⭐ 17 · C++ · MIT · 推送 2026-12-28 · [GitHub](https://github.com/arnavprabhu/MacSeek) · [官网](https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF) · 个人维护
+⭐ 19 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/arnavprabhu/MacSeek) · [官网](https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF) · 个人维护
 
 **面向 64GB Mac 从零编写的 DeepSeek Metal 推理引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "arnavprabhu/MacSeek 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 9 --> 18
-    line [10, 13, 16, 17]
+    title "arnavprabhu/MacSeek 星数(近 5 点)"
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-26", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 20
+    line [10, 13, 16, 17, 19]
 ```
 
-2026-12-21 10 → 2026-12-30 17（+7）
+2026-12-21 10 → 2026-12-31 19（+9）
 
 
 ---

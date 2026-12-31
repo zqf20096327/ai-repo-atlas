@@ -40,6 +40,18 @@
 > L9: FoodWise is a Django and scikit-learn operations platform combining **chronological meal demand forecasting** (train
 > L13: - **Chronological Demand Forecasting & 7-Day Projection:** Forecasts weekly order volume and recommended daily prep
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Akshay-M-Gupta/-Food-Demand-Prediction-and-Waste-Management- 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `11f20e3100e5` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # AIStoryBuilders/AIStoryBuilders
 
-⭐ 73 · C# · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AIStoryBuilders/AIStoryBuilders) · [官网](https://aistorybuilders.com/) · 组织维护
+⭐ 73 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/AIStoryBuilders/AIStoryBuilders) · [官网](https://aistorybuilders.com/) · 组织维护
 
 **帮助小说作者用 AI 辅助写作的 Windows/浏览器应用**
 
@@ -46,12 +46,12 @@ AIStoryBuilders V2 是一个 .NET 11 小说写作应用，含 Windows MAUI Blazo
 ```mermaid
 xychart-beta
     title "AIStoryBuilders/AIStoryBuilders 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-12-01 73 → 2026-12-30 73（+0）
+2026-12-02 73 → 2026-12-31 73（+0）
 
 
 ---

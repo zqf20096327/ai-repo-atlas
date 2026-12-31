@@ -1,6 +1,6 @@
 # mifunedev/orchestra
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/mifunedev/orchestra) · [官网](https://mifune.dev) · 组织维护
 
 **给开发者的开源 AI agent 编排平台，基于 LangGraph 与 MCP/A2A**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mifunedev/orchestra 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

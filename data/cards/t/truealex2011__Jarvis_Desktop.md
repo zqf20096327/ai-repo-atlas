@@ -1,6 +1,6 @@
 # truealex2011/Jarvis_Desktop
 
-⭐ 12 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/truealex2011/Jarvis_Desktop) · [官网](https://truealex2011.github.io/Jarvis_Desktop/demo/) · 个人维护
+⭐ 13 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/truealex2011/Jarvis_Desktop) · [官网](https://truealex2011.github.io/Jarvis_Desktop/demo/) · 个人维护
 
 **Windows 语音 AI 助手：语音操作生成演示文稿、文档、表格、视频与网站**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "truealex2011/Jarvis_Desktop 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-27", "2026-12-31"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-12-27 12 → 2026-12-30 12（+0）
+2026-12-27 12 → 2026-12-31 13（+1）
 
 
 ---

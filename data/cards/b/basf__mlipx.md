@@ -1,6 +1,6 @@
 # basf/mlipx
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 108 · Python · MIT · 推送 2026-01-28 · [GitHub](https://github.com/basf/mlipx) · [官网](https://mlipx.readthedocs.io) · 组织维护
 
 **机器学习原子间势（MLIP）评测与对比库，面向材料模拟科研**
 
@@ -11,7 +11,7 @@ BASF 开发的 Python 库，用于评测机器学习原子间势（MLIP）：内
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ BASF 开发的 Python 库，用于评测机器学习原子间势（MLIP）：内
 ```mermaid
 xychart-beta
     title "basf/mlipx 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 107 --> 109
     line [108, 108]
 ```
 
-2026-11-30 108 → 2026-12-29 108（+0）
+2026-12-01 108 → 2026-12-31 108（+0）
 
 
 ---

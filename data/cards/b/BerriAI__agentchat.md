@@ -1,6 +1,6 @@
 # BerriAI/agentchat
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 161 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/BerriAI/agentchat) · 组织维护
 
 **将 AI agent 连接到 Slack/Teams 等聊天渠道的 Python SDK**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BerriAI/agentchat 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 160 --> 162
     line [161, 161]
 ```
 
-2026-11-30 161 → 2026-12-29 161（+0）
+2026-12-01 161 → 2026-12-31 161（+0）
 
 
 ---

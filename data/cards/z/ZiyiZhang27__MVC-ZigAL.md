@@ -1,6 +1,6 @@
 # ZiyiZhang27/MVC-ZigAL
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · 推送 2026-02-25 · [GitHub](https://github.com/ZiyiZhang27/MVC-ZigAL) · 组织维护
 
 **少步文本到多视角扩散模型的 RL 微调研究代码（CVPR 2026）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZiyiZhang27/MVC-ZigAL 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

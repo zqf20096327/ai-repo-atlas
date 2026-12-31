@@ -1,6 +1,6 @@
 # KayvanShah1/VirtuTA
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-03-03 · [GitHub](https://github.com/KayvanShah1/VirtuTA) · 组织维护
 
 **面向大学课程的 AI 助教：自动回答 Piazza 学生提问**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KayvanShah1/VirtuTA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

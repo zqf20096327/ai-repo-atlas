@@ -1,6 +1,6 @@
 # bruha/prwarden
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/bruha/prwarden) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/bruha/prwarden) · 个人维护
 
 **自托管 PR 审查工具：AI 引擎审查、第二个模型复核后回帖**
 
@@ -40,6 +40,18 @@
 > L3: A self-hosted pull-request reviewer with pluggable AI CLI engines. It discovers
 > L33: and delivery are plain code, the same for every engine. Kiro, Claude Code, Codex,
 > L220: - An authenticated supported review CLI: Antigravity, Codex, Claude Code, Kiro,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bruha/prwarden 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-30 13 → 2026-12-31 13（+0）
 
 
 ---

@@ -46,13 +46,13 @@ DroidPilot 由两部分组成：Android 端 APK（Kotlin 编写）通过系统�
 
 ```mermaid
 xychart-beta
-    title "youichi-uda/droidpilot 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-30"]
+    title "youichi-uda/droidpilot 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-30", "2026-12-31"]
     y-axis "stars" 11 --> 15
-    line [12, 13, 14]
+    line [12, 13, 14, 14]
 ```
 
-2026-12-01 12 → 2026-12-30 14（+2）
+2026-12-02 12 → 2026-12-31 14（+2）
 
 
 ---

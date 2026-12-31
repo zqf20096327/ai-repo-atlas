@@ -1,6 +1,6 @@
 # BelloneLab/lisbet
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/BelloneLab/lisbet) · 组织维护
 
 **自监督 Transformer 模型：社会行为自动分割与分类**
 
@@ -11,7 +11,7 @@ LISBET 是面向社会行为发现与分类的机器学习模型，基于 Transf
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ LISBET 是面向社会行为发现与分类的机器学习模型，基于 Transf
 ```mermaid
 xychart-beta
     title "BelloneLab/lisbet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

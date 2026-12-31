@@ -1,6 +1,6 @@
 # lamenting-hawthorn/SkillLoop
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-07-15 · [GitHub](https://github.com/lamenting-hawthorn/SkillLoop) · [官网](https://github.com/lamenting-hawthorn/skillloop) · 个人维护
 
 **把 agent 执行轨迹治理为记忆、技能与训练数据的本地工具**
 
@@ -11,7 +11,7 @@ SkillLoop 是面向 AI agent 的本地学习治理层，以 sidecar 形式运行
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ SkillLoop 是面向 AI agent 的本地学习治理层，以 sidecar 形式运行
 ```mermaid
 xychart-beta
     title "lamenting-hawthorn/SkillLoop 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-26 10 → 2026-12-29 10（+0）
+2026-12-26 10 → 2026-12-31 10（+0）
 
 
 ---

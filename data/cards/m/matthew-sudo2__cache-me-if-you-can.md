@@ -1,6 +1,6 @@
 # matthew-sudo2/cache-me-if-you-can
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/matthew-sudo2/cache-me-if-you-can) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/matthew-sudo2/cache-me-if-you-can) · 个人维护
 
 **从零实现的迷你 LLM 推理服务实验项目**
 
@@ -40,6 +40,18 @@
 > L30: Cache Me If You Can is an experimental LLM inference server built around Qwen2.5-0.5B and a 6 GB RTX 4050 Laptop GP
 > L44: Modern LLM serving engines like vLLM, SGLang, and TensorRT-LLM solve problems that aren't immediately visible when 
 > L211: This is an educational systems engineering project, not a production inference framework.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "matthew-sudo2/cache-me-if-you-can 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
+```
+
+2026-12-30 13 → 2026-12-31 14（+1）
 
 
 ---

@@ -46,13 +46,13 @@ Synap 是面向 AI agent 的记忆与上下文管理层，提供 Python 与 JS S
 
 ```mermaid
 xychart-beta
-    title "maximem-ai/maximem_synap_sdk 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "maximem-ai/maximem_synap_sdk 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 82 --> 85
-    line [83, 84]
+    line [83, 84, 84]
 ```
 
-2026-12-01 83 → 2026-12-30 84（+1）
+2026-12-02 83 → 2026-12-31 84（+1）
 
 
 ---

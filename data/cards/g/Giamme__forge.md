@@ -1,6 +1,6 @@
 # Giamme/forge
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Giamme/forge) · [官网](https://giamme.github.io/forge/) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Giamme/forge) · [官网](https://giamme.github.io/forge/) · 个人维护
 
 **多模型编码编排工具：一个模型实现、另一个模型审查真实 diff**
 
@@ -40,6 +40,18 @@ forge 是一个可装进多种 agent CLI 的技能与命令行工具：接收编
 > L5:  A skill for Claude Code, Codex, OpenCode, OpenClaude, Antigravity and Grok, with an app of its own.
 > L25: You hand forge a coding goal and pick the models. **Dwarves** implement it. A **qa** reviewer
 > L82: git, Python 3.9 or later, and the agent CLIs you route models through;
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Giamme/forge 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 15
+    line [10, 14]
+```
+
+2026-12-30 10 → 2026-12-31 14（+4）
 
 
 ---

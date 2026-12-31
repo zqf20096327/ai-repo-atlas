@@ -1,6 +1,6 @@
 # williamgilpin/fnn
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 139 · Jupyter Notebook · 推送 2026-11-23 · [GitHub](https://github.com/williamgilpin/fnn) · 个人维护
 
 **为科研人员提供基于 FNN 正则化的时间序列相空间嵌入工具**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "williamgilpin/fnn 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
     y-axis "stars" 137 --> 140
     line [138, 139, 139]
 ```
 
-2026-11-30 138 → 2026-12-29 139（+1）
+2026-12-01 138 → 2026-12-31 139（+1）
 
 
 ---

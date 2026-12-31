@@ -1,6 +1,6 @@
 # jaehyunnn/DeepAerialMatching_pytorch
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 92 · Python · 推送 2026-01-13 · [GitHub](https://github.com/jaehyunnn/DeepAerialMatching_pytorch) · 个人维护
 
 **航拍图像匹配的 PyTorch 官方实现：两流对称网络**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jaehyunnn/DeepAerialMatching_pytorch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-30 92 → 2026-12-29 92（+0）
+2026-12-01 92 → 2026-12-31 92（+0）
 
 
 ---

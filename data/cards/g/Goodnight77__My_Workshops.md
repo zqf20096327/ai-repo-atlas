@@ -1,6 +1,6 @@
 # Goodnight77/My_Workshops
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · HTML · 推送 2026-03-28 · [GitHub](https://github.com/Goodnight77/My_Workshops) · 个人维护
 
 **NLP/RAG/GenAI 实战工作坊的教学资料库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Goodnight77/My_Workshops 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # alexamirejibi/awesome-ka-nlp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 28 · 推送 2026-02-19 · [GitHub](https://github.com/alexamirejibi/awesome-ka-nlp) · 个人维护
 
 **格鲁吉亚语 NLP 资源策展清单：数据集、模型、基准一站式索引**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alexamirejibi/awesome-ka-nlp 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
     y-axis "stars" 27 --> 30
     line [29, 28, 28]
 ```
 
-2026-11-30 29 → 2026-12-29 28（-1）
+2026-12-01 29 → 2026-12-31 28（-1）
 
 
 ---

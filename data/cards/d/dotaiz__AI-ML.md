@@ -1,6 +1,6 @@
 # dotaiz/AI-ML
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 77 · Jupyter Notebook · 推送 2026-12-19 · [GitHub](https://github.com/dotaiz/AI-ML) · [官网](https://www.dotaiz.com) · 个人维护
 
 **AI/ML/GenAI 学习资源与实践 notebook 策展库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dotaiz/AI-ML 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-31"]
     y-axis "stars" 75 --> 78
     line [76, 77, 77]
 ```
 
-2026-11-30 76 → 2026-12-29 77（+1）
+2026-12-01 76 → 2026-12-31 77（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # shootthesound/comfyui-mesh
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 126 · Python · 推送 2026-05-17 · [GitHub](https://github.com/shootthesound/comfyui-mesh) · 个人维护
 
 **ComfyUI 双 GPU 分布式推理组件：拆分 FLUX.2/LTX 2.3 跨机运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shootthesound/comfyui-mesh 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 125 --> 128
     line [127, 126, 126]
 ```
 
-2026-11-30 127 → 2026-12-29 126（-1）
+2026-12-01 127 → 2026-12-31 126（-1）
 
 
 ---

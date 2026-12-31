@@ -1,6 +1,6 @@
 # telunyang/python_machine_learning
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 14 · Jupyter Notebook · 推送 2026-06-11 · [GitHub](https://github.com/telunyang/python_machine_learning) · 个人维护 · 中文 README
 
 **機器學習教學範例庫：配合 TQC+ 認證課程的 Python 實作教材**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "telunyang/python_machine_learning 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

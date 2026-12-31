@@ -1,6 +1,6 @@
 # B0yko/taskdistill
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/B0yko/taskdistill) · [官网](https://boiko.ai/work/taskdistill/) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/B0yko/taskdistill) · [官网](https://boiko.ai/work/taskdistill/) · 个人维护
 
 **把重复性 API 调用蒸馏成本地小模型的级联流水线工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "B0yko/taskdistill 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-01 15 → 2026-12-30 15（+0）
+2026-12-02 15 → 2026-12-31 15（+0）
 
 
 ---

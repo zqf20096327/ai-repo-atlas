@@ -1,6 +1,6 @@
 # jiwei-dot/yumibot
 
-⭐ 3 · Go · 推送 2026-12-29 · [GitHub](https://github.com/jiwei-dot/yumibot) · 个人维护 · 中文 README
+⭐ 3 · Go · 推送 2026-12-30 · [GitHub](https://github.com/jiwei-dot/yumibot) · 个人维护 · 中文 README
 
 **给小团队的自托管 AI 云电脑与统一模型网关**
 
@@ -40,6 +40,18 @@
 > L3: YumiBot 是面向小团队的自托管 AI 云电脑。每位用户有独立的 Linux 桌面、浏览器、工作区和多条会话，可以在网页里交给 Agent 执行任务，也可以通过 noVNC 接管桌面。管理员集中管理模型账号、访问策略和额度。
 > L5: 一台 Linux 服务器就能运行完整服务。内置的 `gatewayd` 直接连接模型供应商，无需 `new-api`、个人电脑上的 CLI 登录态、外部数据库或出口代理。实际使用模型需要可用的供应商账号和网络连接。
 > L7: 原生支持五种引擎：**Claude Code**、**Codex**、**Grok**、**Antigravity**（隔离的 ACP worker 运行订阅会话，也支持 Gemini API Key）和 **DeepSeek / 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jiwei-dot/yumibot 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "PacktPublishing/Mastering-NLP-from-Foundations-to-LLMs 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-24", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-24", "2026-12-31"]
     y-axis "stars" 128 --> 131
     line [130, 129, 129]
 ```
 
-2026-12-01 130 → 2026-12-30 129（-1）
+2026-12-02 130 → 2026-12-31 129（-1）
 
 
 ---

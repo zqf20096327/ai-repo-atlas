@@ -1,6 +1,6 @@
 # Microck/font-mcp
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · TypeScript · 推送 2026-11-18 · [GitHub](https://github.com/Microck/font-mcp) · 个人维护
 
 **MCP 字体设计顾问服务器：研究并推荐适配项目的字体**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Microck/font-mcp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

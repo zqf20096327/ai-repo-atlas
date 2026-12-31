@@ -1,6 +1,6 @@
 # rui-qian/BANet
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 13 · 推送 2026-02-12 · [GitHub](https://github.com/rui-qian/BANet) · 个人维护 · 中文 README
 
 **点云边界感知 3D 目标检测方法 BADet 的论文主页**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "rui-qian/BANet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

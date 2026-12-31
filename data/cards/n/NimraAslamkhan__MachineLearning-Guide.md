@@ -1,6 +1,6 @@
 # NimraAslamkhan/MachineLearning-Guide
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Jupyter Notebook · 推送 2026-04-08 · [GitHub](https://github.com/NimraAslamkhan/MachineLearning-Guide) · 个人维护
 
 **基于《Hands-On ML》一书的机器学习学习笔记仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "NimraAslamkhan/MachineLearning-Guide 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 13 --> 16
+    line [15, 14]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 14（-1）
 
 
 ---

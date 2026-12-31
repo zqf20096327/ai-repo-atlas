@@ -1,6 +1,6 @@
 # Kamal-Panchal98/Smart-Traffic-Light-Management-System
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 26 · Python · 推送 2026-09-20 · [GitHub](https://github.com/Kamal-Panchal98/Smart-Traffic-Light-Management-System) · 个人维护
 
 **用强化学习在 SUMO 仿真中优化交通信号配时的项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kamal-Panchal98/Smart-Traffic-Light-Management-System 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

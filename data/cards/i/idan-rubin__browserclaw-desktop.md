@@ -1,6 +1,6 @@
 # idan-rubin/browserclaw-desktop
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/idan-rubin/browserclaw-desktop) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/idan-rubin/browserclaw-desktop) · 个人维护
 
 **给编码 agent 的桌面浏览器：共享登录页或独立窗口受控操作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "idan-rubin/browserclaw-desktop 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-30"]
+    x-axis ["2026-12-18", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-18 3 → 2026-12-30 3（+0）
+2026-12-18 3 → 2026-12-31 3（+0）
 
 
 ---

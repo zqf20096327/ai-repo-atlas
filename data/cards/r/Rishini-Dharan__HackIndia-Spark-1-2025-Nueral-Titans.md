@@ -1,6 +1,6 @@
 # Rishini-Dharan/HackIndia-Spark-1-2025-Nueral-Titans
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 66 · HTML · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/Rishini-Dharan/HackIndia-Spark-1-2025-Nueral-Titans) · [官网](https://rishini-dharan.github.io/HackIndia-Spark-1-2025-Nueral-Titans/) · 个人维护
 
 **采矿排放与设备故障预测工具的静态前端站点**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Rishini-Dharan/HackIndia-Spark-1-2025-Nueral-Titans 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 65 --> 67
     line [66, 66]
 ```
 
-2026-11-30 66 → 2026-12-29 66（+0）
+2026-12-01 66 → 2026-12-31 66（+0）
 
 
 ---

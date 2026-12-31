@@ -41,6 +41,18 @@
 > L18: A pack of Claude Code skills for AI drama and comic production — claude code skills 工具。Skill pack for script → stor
 > L21: - Drop SKILL.md into Claude Code
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "binkljinokef/claude-code-skills 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 329 --> 331
+    line [330, 330]
+```
+
+2026-12-30 330 → 2026-12-31 330（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1d28f56488b9` · [字段定义](../../DATASET.md)*

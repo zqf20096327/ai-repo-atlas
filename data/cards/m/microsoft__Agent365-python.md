@@ -1,6 +1,6 @@
 # microsoft/Agent365-python
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 44 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/microsoft/Agent365-python) · 组织维护
 
 **面向企业开发者的 M365/Teams Agent 构建 Python SDK**
 
@@ -11,7 +11,7 @@ Microsoft Agent 365 SDK 的 Python 实现，在 Microsoft 365 Agents SDK 之上�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Microsoft Agent 365 SDK 的 Python 实现，在 Microsoft 365 Agents SDK 之上�
 ```mermaid
 xychart-beta
     title "microsoft/Agent365-python 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
     y-axis "stars" 42 --> 45
     line [43, 44, 44]
 ```
 
-2026-11-30 43 → 2026-12-29 44（+1）
+2026-12-01 43 → 2026-12-31 44（+1）
 
 
 ---

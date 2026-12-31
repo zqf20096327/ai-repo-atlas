@@ -1,6 +1,6 @@
 # abdullahalsaidi16/wsn-localization-tracking
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · GPL-3.0 · 推送 2026-11-01 · [GitHub](https://github.com/abdullahalsaidi16/wsn-localization-tracking) · 个人维护
 
 **无线传感网络中基于 RSSI 的目标定位与跟踪毕业设计项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "abdullahalsaidi16/wsn-localization-tracking 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

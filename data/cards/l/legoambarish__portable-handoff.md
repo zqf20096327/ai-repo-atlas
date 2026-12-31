@@ -1,6 +1,6 @@
 # legoambarish/portable-handoff
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/legoambarish/portable-handoff) · 个人维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/legoambarish/portable-handoff) · 个人维护
 
 **在 AI 编码代理与会话间携带项目上下文的胶囊工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "legoambarish/portable-handoff 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-12-02", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-12-01 23 → 2026-12-30 24（+1）
+2026-12-02 23 → 2026-12-31 25（+2）
 
 
 ---

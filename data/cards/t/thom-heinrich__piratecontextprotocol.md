@@ -1,6 +1,6 @@
 # thom-heinrich/piratecontextprotocol
 
-⭐ 1,932 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/thom-heinrich/piratecontextprotocol) · [官网](https://pcp.cx/) · 个人维护
+⭐ 2,078 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/thom-heinrich/piratecontextprotocol) · [官网](https://pcp.cx/) · 个人维护
 
 **给免费网页聊天机器人接入本机数据与操作的开源链接协议及桌面应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "thom-heinrich/piratecontextprotocol 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 321 --> 2078
-    line [467, 753, 887, 1050, 1161, 1932]
+    title "thom-heinrich/piratecontextprotocol 星数(近 7 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 306 --> 2239
+    line [467, 753, 887, 1050, 1161, 1932, 2078]
 ```
 
-2026-12-24 467 → 2026-12-30 1,932（+1,465）
+2026-12-24 467 → 2026-12-31 2,078（+1,611）
 
 
 ---

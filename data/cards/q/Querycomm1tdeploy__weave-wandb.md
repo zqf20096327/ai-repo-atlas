@@ -1,6 +1,6 @@
 # Querycomm1tdeploy/weave-wandb
 
-⭐ 504 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Querycomm1tdeploy/weave-wandb) · [官网](https://querycomm1tdeploy.github.io/weave-wandb/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 ML 团队的实验跟踪仪表盘参考页面：记录指标、比较训练运行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

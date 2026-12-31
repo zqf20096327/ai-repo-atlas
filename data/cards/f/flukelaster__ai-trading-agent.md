@@ -1,6 +1,6 @@
 # flukelaster/ai-trading-agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 81 · Python · 推送 2026-05-03 · [GitHub](https://github.com/flukelaster/ai-trading-agent) · 个人维护
 
 **多品种自动交易平台：8 个 Claude 智能体经 MetaTrader 5 交易**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "flukelaster/ai-trading-agent 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 79 --> 82
     line [80, 81, 81]
 ```
 
-2026-11-30 80 → 2026-12-29 81（+1）
+2026-12-01 80 → 2026-12-31 81（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # alkhatibdev/dpolens
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/alkhatibdev/dpolens) · [官网](https://dpolens.com) · 个人维护
 
 **自托管 MCP 服务器：为 AI 编码助手提供隐私政策与法律的精确版本化引用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "alkhatibdev/dpolens 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-31"]
     y-axis "stars" 9 --> 19
     line [10, 11, 17, 18, 18]
 ```
 
-2026-11-30 10 → 2026-12-29 18（+8）
+2026-12-01 10 → 2026-12-31 18（+8）
 
 
 ---

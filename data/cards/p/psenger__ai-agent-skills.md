@@ -1,6 +1,6 @@
 # psenger/ai-agent-skills
 
-⭐ 16 · Python · MIT · 推送 2026-05-24 · [GitHub](https://github.com/psenger/ai-agent-skills) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/psenger/ai-agent-skills) · 个人维护
 
 **面向 Claude Code/Codex/Cursor 的生产级 AI agent 技能库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "psenger/ai-agent-skills 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-30"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16]
+    title "psenger/ai-agent-skills 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 13 --> 18
+    line [14, 15, 16, 17]
 ```
 
-2026-12-01 14 → 2026-12-30 16（+2）
+2026-12-02 14 → 2026-12-31 17（+3）
 
 
 ---

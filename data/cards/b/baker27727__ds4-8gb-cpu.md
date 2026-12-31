@@ -1,6 +1,6 @@
 # baker27727/ds4-8gb-cpu
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 42 · C · MIT · 推送 2026-08-18 · [GitHub](https://github.com/baker27727/ds4-8gb-cpu) · 个人维护
 
 **在 8GB RAM 无 GPU 的 Linux 上跑 78.62 GiB DeepSeek V4 Flash 的研究性推理 fork**
 
@@ -11,7 +11,7 @@ antirez/ds4（DwarfStar）的研究分支，验证在 7.7 GiB 物理内存、纯
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | `cpu-ok` | |
@@ -45,12 +45,12 @@ antirez/ds4（DwarfStar）的研究分支，验证在 7.7 GiB 物理内存、纯
 ```mermaid
 xychart-beta
     title "baker27727/ds4-8gb-cpu 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 42（+0）
 
 
 ---

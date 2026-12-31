@@ -1,6 +1,6 @@
 # cohere-ai/cohere-java
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 30 · Java · MIT · 推送 2026-12-15 · [GitHub](https://github.com/cohere-ai/cohere-java) · 组织维护
 
 **Cohere 官方 Java SDK：在 Java 应用中调用 Cohere API**
 
@@ -11,7 +11,7 @@ Cohere 官方发布的 Java SDK，提供 ChatRequest、ChatMessage 等类供 Jav
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Cohere 官方发布的 Java SDK，提供 ChatRequest、ChatMessage 等类供 Jav
 ```mermaid
 xychart-beta
     title "cohere-ai/cohere-java 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

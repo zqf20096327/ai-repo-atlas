@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jakecyr/chatgpt-voice-assistant 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-22", "2026-12-30"]
+    title "jakecyr/chatgpt-voice-assistant 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-22", "2026-12-30", "2026-12-31"]
     y-axis "stars" 136 --> 139
-    line [138, 137, 138]
+    line [138, 137, 138, 138]
 ```
 
-2026-12-01 138 → 2026-12-30 138（+0）
+2026-12-02 138 → 2026-12-31 138（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Marker-Inc-Korea/KO-VLM-Benchmark
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 33 · Python · 推送 2026-07-28 · [GitHub](https://github.com/Marker-Inc-Korea/KO-VLM-Benchmark) · 组织维护
 
 **韩语文档 VLM 评测基准数据集（3 套，KO-VQA/VDC/OCRAG）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Marker-Inc-Korea/KO-VLM-Benchmark 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-11-30 32 → 2026-12-29 33（+1）
+2026-12-01 32 → 2026-12-31 33（+1）
 
 
 ---

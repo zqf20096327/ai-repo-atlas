@@ -1,6 +1,6 @@
 # renatogalera/ai-commit
 
-⭐ 22 · Go · MIT · 推送 2026-03-25 · [GitHub](https://github.com/renatogalera/ai-commit) · [官网](https://renatogalera.github.io/ai-commit/) · 个人维护
+⭐ 22 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/renatogalera/ai-commit) · [官网](https://renatogalera.github.io/ai-commit/) · 个人维护
 
 **用 AI 生成 Conventional Commits 提交信息的 Git CLI 工具**
 
@@ -46,12 +46,12 @@ Go 编写的终端工具，围绕 Git 工作流提供三项核心功能：生成
 ```mermaid
 xychart-beta
     title "renatogalera/ai-commit 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-01 22 → 2026-12-30 22（+0）
+2026-12-02 22 → 2026-12-31 22（+0）
 
 
 ---

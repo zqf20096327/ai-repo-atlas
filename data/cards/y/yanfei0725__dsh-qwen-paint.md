@@ -1,6 +1,6 @@
 # yanfei0725/dsh-qwen-paint
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 54 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/yanfei0725/dsh-qwen-paint) · [官网](https://yanfei0725.github.io/dsh-qwen-paint/) · 个人维护 · 中文 README
 
 **DSH 助手插件：经本机 ComfyUI 生图/视频/TTS，无需 API 密钥**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yanfei0725/dsh-qwen-paint 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-14", "2026-12-29"]
-    y-axis "stars" 48 --> 54
-    line [49, 51, 52, 53, 53]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-14", "2026-12-31"]
+    y-axis "stars" 48 --> 55
+    line [49, 51, 52, 53, 54]
 ```
 
-2026-11-30 49 → 2026-12-29 53（+4）
+2026-12-01 49 → 2026-12-31 54（+5）
 
 
 ---

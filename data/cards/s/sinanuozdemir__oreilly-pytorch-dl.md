@@ -1,6 +1,6 @@
 # sinanuozdemir/oreilly-pytorch-dl
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 52 · Jupyter Notebook · 推送 2026-04-23 · [GitHub](https://github.com/sinanuozdemir/oreilly-pytorch-dl) · [官网](https://learning.oreilly.com/live-events/deep-learning-for-modern-ai/0642572005084/) · 个人维护
 
 **O'Reilly 深度学习培训课程配套代码与 notebook 集合**
 
@@ -45,12 +45,12 @@ Sinan Ozdemir 的 O'Reilly Live Online Training《Deep Learning for Modern AI》
 ```mermaid
 xychart-beta
     title "sinanuozdemir/oreilly-pytorch-dl 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-30 52 → 2026-12-29 52（+0）
+2026-12-01 52 → 2026-12-31 52（+0）
 
 
 ---

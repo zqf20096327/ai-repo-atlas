@@ -40,6 +40,18 @@
 > L3: **Task Memory Engine (TME)** is a structured memory framework for LLM-based agents, enabling **multi-step task plann
 > L7: This repository contains prototype code for two research versions of TME:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "biubiutomato/TME-Agent 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 38 --> 40
+    line [39, 39]
+```
+
+2026-12-30 39 → 2026-12-31 39（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `8bb1b58db172` · [字段定义](../../DATASET.md)*

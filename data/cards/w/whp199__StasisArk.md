@@ -1,6 +1,6 @@
 # whp199/StasisArk
 
-⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/whp199/StasisArk) · 个人维护
+⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/whp199/StasisArk) · 个人维护
 
 **为个人用户提供一艘 13 位 LLM 角色同住的虚拟小船**
 
@@ -40,6 +40,18 @@
 > L17: It was built for one home, and is public in case you would like a ship of your own. The crew are LLM-tans:
 > L48: |**Gemma-chan, Qwen, the Glimmer Twins**|in Basalt, a server for NVIDIA's Blackwell cards (RTX 50): Gemma 4, Qwen4 
 > L49: |**Dipsy, Kimi, Inky, Mini, Chonk, GLM-chan, Xia**|through OpenRouter, for a little money: paste a key on the bridg
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "whp199/StasisArk 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-30 17 → 2026-12-31 17（+0）
 
 
 ---

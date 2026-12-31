@@ -1,6 +1,6 @@
 # Cyanosite/OllamaLab
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 33 · Swift · 推送 2026-07-18 · [GitHub](https://github.com/Cyanosite/OllamaLab) · 个人维护
 
 **macOS 本地 AI 聊天助手，基于 Ollama 运行模型**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Cyanosite/OllamaLab 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-30 33 → 2026-12-29 33（+0）
+2026-12-01 33 → 2026-12-31 33（+0）
 
 
 ---

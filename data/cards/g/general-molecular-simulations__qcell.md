@@ -1,6 +1,6 @@
 # general-molecular-simulations/qcell
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-10-16 · [GitHub](https://github.com/general-molecular-simulations/qcell) · [官网](https://doi.org/10.1088/3050-287X/ae5267) · 组织维护
 
 **面向生物分子的量子力学数据集：训练与基准测试机器学习力场**
 
@@ -11,7 +11,7 @@ QCell 收录 525,881 个量子力学计算结果，覆盖核酸、脂质、碳�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ QCell 收录 525,881 个量子力学计算结果，覆盖核酸、脂质、碳�
 ```mermaid
 xychart-beta
     title "general-molecular-simulations/qcell 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # huggingface/lerobot-dataset-visualizer
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 143 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/huggingface/lerobot-dataset-visualizer) · [官网](https://huggingface.co/spaces/lerobot/visualize_dataset) · 组织维护
 
 **给机器人研究者可视化浏览 LeRobot 格式数据集的 Web 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/lerobot-dataset-visualizer 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 138 --> 143
-    line [139, 140, 141, 142, 142]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 138 --> 144
+    line [139, 140, 141, 142, 143]
 ```
 
-2026-11-30 139 → 2026-12-29 142（+3）
+2026-12-01 139 → 2026-12-31 143（+4）
 
 
 ---

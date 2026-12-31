@@ -1,6 +1,6 @@
 # frankluise5220/ComfyUI-Lorahelper
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 14 · Python · NOASSERTION · 推送 2026-03-17 · [GitHub](https://github.com/frankluise5220/ComfyUI-Lorahelper) · 个人维护 · 中文 README
 
 **ComfyUI 插件：用本地 GGUF/Ollama 模型生成 Prompt 并整理 LoRA 训练数据**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "frankluise5220/ComfyUI-Lorahelper 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

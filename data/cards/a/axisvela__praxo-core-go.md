@@ -1,6 +1,6 @@
 # axisvela/praxo-core-go
 
-⭐ 5 · Go · MIT · 推送 2026-12-28 · [GitHub](https://github.com/axisvela/praxo-core-go) · [官网](https://axisvela.github.io/praxo-core/languages/go/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 Go 开发者的可嵌入 AI Agent 执行内核：策略控制+工具调用+检查点**
 
@@ -11,7 +11,7 @@ PRAXO-CORE 的 Go 参考实现，以 Go 模块形式分发，进程内运行、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

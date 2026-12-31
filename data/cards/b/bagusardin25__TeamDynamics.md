@@ -1,6 +1,6 @@
 # bagusardin25/TeamDynamics
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · 推送 2026-12-15 · [GitHub](https://github.com/bagusardin25/TeamDynamics) · [官网](https://teamdynamics.vercel.app) · 个人维护
 
 **多智能体模拟平台：预演团队危机与决策后果**
 
@@ -46,12 +46,12 @@ TeamDynamics 是一个多智能体 AI 模拟平台：用户构建带有 5 维人
 ```mermaid
 xychart-beta
     title "bagusardin25/TeamDynamics 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-30 11 → 2026-12-29 12（+1）
+2026-12-01 11 → 2026-12-31 12（+1）
 
 
 ---

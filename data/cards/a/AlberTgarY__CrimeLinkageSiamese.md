@@ -1,6 +1,6 @@
 # AlberTgarY/CrimeLinkageSiamese
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Python · 推送 2026-03-21 · [GitHub](https://github.com/AlberTgarY/CrimeLinkageSiamese) · [官网](https://ojs.aaai.org/index.php/AAAI/article/view/41309) · 组织维护
 
 **AAAI 2026 论文的犯罪串并案 Siamese 网络实现**
 
@@ -45,12 +45,12 @@ AAAI 2026 论文《Enhancing Binary Encoded Crime Linkage Analysis Using Siamese
 ```mermaid
 xychart-beta
     title "AlberTgarY/CrimeLinkageSiamese 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-31 11（+1）
 
 
 ---

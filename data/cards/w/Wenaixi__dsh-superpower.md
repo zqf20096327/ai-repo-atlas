@@ -1,6 +1,6 @@
 # Wenaixi/dsh-superpower
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 37 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Wenaixi/dsh-superpower) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-superpower) · 个人维护 · 中文 README
 
 **DSH 插件：15 个工程纪律技能，双语描述与逐项开关**
 
@@ -11,7 +11,7 @@ obra/superpowers 的 DSH 移植版：将 15 个工程方法论技能注入 DSH �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ obra/superpowers 的 DSH 移植版：将 15 个工程方法论技能注入 DSH �
 ```mermaid
 xychart-beta
     title "Wenaixi/dsh-superpower 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-31"]
     y-axis "stars" 30 --> 38
     line [31, 33, 34, 35, 36, 37, 37]
 ```
 
-2026-11-30 31 → 2026-12-29 37（+6）
+2026-12-01 31 → 2026-12-31 37（+6）
 
 
 ---

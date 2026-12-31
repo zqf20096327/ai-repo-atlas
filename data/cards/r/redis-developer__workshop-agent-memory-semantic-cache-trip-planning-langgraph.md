@@ -44,13 +44,13 @@ Redis 官方的动手教程仓库：围绕一个行程规划 Agent，通过 7 �
 
 ```mermaid
 xychart-beta
-    title "redis-developer/workshop-agent-memory-semantic-cache-trip-planning-langgraph 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "redis-developer/workshop-agent-memory-semantic-cache-trip-planning-langgraph 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-01 3 → 2026-12-30 4（+1）
+2026-12-02 3 → 2026-12-31 4（+1）
 
 
 ---

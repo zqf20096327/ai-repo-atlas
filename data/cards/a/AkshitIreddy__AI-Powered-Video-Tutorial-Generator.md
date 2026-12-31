@@ -1,6 +1,6 @@
 # AkshitIreddy/AI-Powered-Video-Tutorial-Generator
 
-⭐ 323 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/AkshitIreddy/AI-Powered-Video-Tutorial-Generator) · [官网](https://www.linkedin.com/company/alystria-ai) · 个人维护
+⭐ 324 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/AkshitIreddy/AI-Powered-Video-Tutorial-Generator) · [官网](https://www.linkedin.com/company/alystria-ai) · 个人维护
 
 **Windows 桌面 AI 视频教程生成器：从主题到可编辑成片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AkshitIreddy/AI-Powered-Video-Tutorial-Generator 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-18", "2026-12-22", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-18", "2026-12-22", "2026-12-31"]
     y-axis "stars" 321 --> 325
-    line [322, 323, 324, 323, 323]
+    line [322, 323, 324, 323, 324]
 ```
 
-2026-12-01 322 → 2026-12-30 323（+1）
+2026-12-02 322 → 2026-12-31 324（+2）
 
 
 ---

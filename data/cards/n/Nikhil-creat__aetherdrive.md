@@ -1,6 +1,6 @@
 # Nikhil-creat/aetherdrive
 
-⭐ 4 · HTML · 推送 2026-11-15 · [GitHub](https://github.com/Nikhil-creat/aetherdrive) · [官网](https://nikhil-creat.github.io/aetherdrive/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI-native 云工作区示例：带引用回答的 agentic RAG 协作助手**
 

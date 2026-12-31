@@ -1,6 +1,6 @@
 # chengyansen-ai/cys-portrait-prompts
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 41 · Python · MIT · 推送 2026-08-27 · [GitHub](https://github.com/chengyansen-ai/cys-portrait-prompts) · 个人维护 · 中文 README
 
 **中文 9 段式人像提示词模板库与批量生成器，面向文生图用户**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chengyansen-ai/cys-portrait-prompts 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-24", "2026-12-31"]
     y-axis "stars" 39 --> 42
     line [41, 40, 41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

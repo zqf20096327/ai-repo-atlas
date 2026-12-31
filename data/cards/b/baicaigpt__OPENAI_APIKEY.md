@@ -1,6 +1,6 @@
 # baicaigpt/OPENAI_APIKEY
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 18 · Python · 推送 2026-07-29 · [GitHub](https://github.com/baicaigpt/OPENAI_APIKEY) · [官网](https://BaiCaiGPT.com) · 组织维护 · 中文 README
 
 **面向国内用户的 OpenAI 中转 API KEY 售卖服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "baicaigpt/OPENAI_APIKEY 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

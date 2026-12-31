@@ -1,6 +1,6 @@
 # Iamsdt/chess
 
-⭐ 41 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Iamsdt/chess) · [官网](https://iamsdt.github.io/chess/) · 个人维护
+⭐ 43 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Iamsdt/chess) · [官网](https://iamsdt.github.io/chess/) · 个人维护
 
 **面向国际象棋学习者的浏览器内 AI 教练与引擎分析平台**
 
@@ -45,13 +45,13 @@ Chess King 是一个完全运行在浏览器中的国际象棋训练平台：集
 
 ```mermaid
 xychart-beta
-    title "Iamsdt/chess 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-18", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 36 --> 42
-    line [37, 38, 39, 38, 39, 41]
+    title "Iamsdt/chess 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-18", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 36 --> 44
+    line [37, 38, 39, 38, 39, 41, 43]
 ```
 
-2026-12-01 37 → 2026-12-30 41（+4）
+2026-12-02 37 → 2026-12-31 43（+6）
 
 
 ---

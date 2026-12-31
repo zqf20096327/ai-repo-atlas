@@ -1,6 +1,6 @@
 # ARM-software/armnn
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,320 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ARM-software/armnn) · [官网](https://developer.arm.com/products/processors/machine-learning/arm-nn) · 组织维护
 
 **面向 Arm CPU/GPU/NPU 的开源 ML 推理引擎 SDK（已停止维护）**
 
@@ -11,7 +11,7 @@ Arm 官方开源的 C++ 机器学习推理引擎 SDK，用于在 Arm Cortex-A CP
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Arm 官方开源的 C++ 机器学习推理引擎 SDK，用于在 Arm Cortex-A CP
 ```mermaid
 xychart-beta
     title "ARM-software/armnn 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-19", "2026-12-22", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-19", "2026-12-22", "2026-12-28", "2026-12-31"]
     y-axis "stars" 1317 --> 1321
     line [1318, 1319, 1318, 1319, 1320, 1320]
 ```
 
-2026-11-30 1,318 → 2026-12-29 1,320（+2）
+2026-12-01 1,318 → 2026-12-31 1,320（+2）
 
 
 ---

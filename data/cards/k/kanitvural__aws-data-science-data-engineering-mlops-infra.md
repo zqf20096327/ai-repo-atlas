@@ -1,6 +1,6 @@
 # kanitvural/aws-data-science-data-engineering-mlops-infra
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 59 · Jupyter Notebook · MIT · 推送 2026-06-28 · [GitHub](https://github.com/kanitvural/aws-data-science-data-engineering-mlops-infra) · 个人维护
 
 **AWS 端到端数据与 AI 平台：实时航班延误预测 + 多 Agent 聊天**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kanitvural/aws-data-science-data-engineering-mlops-infra 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-30 59 → 2026-12-29 59（+0）
+2026-12-01 59 → 2026-12-31 59（+0）
 
 
 ---

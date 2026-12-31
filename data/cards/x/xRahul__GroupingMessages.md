@@ -1,6 +1,6 @@
 # xRahul/GroupingMessages
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/xRahul/GroupingMessages) · [官网](https://github.com/xRahul/GroupingMessages/releases/latest) · 个人维护
 
 **Android 短信应用：按用户自定义类别自动分类 SMS**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xRahul/GroupingMessages 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # GrayArashiAI/eku-pi
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/GrayArashiAI/eku-pi) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/GrayArashiAI/eku-pi) · 个人维护 · 中文 README
 
 **把 AI 角色变成 QQ 群友的自托管聊天机器人**
 
@@ -39,6 +39,18 @@
 
 > L27: - 💬 **自己决定要不要说话**：不用每句都 @。角色会判断一句话是不是对自己说的、要不要插话，也会看自己最近是不是说得太多。每条消息为什么回、为什么没回，后台都能查到。这项功能需要一个判断模型。
 > L63: - **聊天模型**的 API 密钥，任意语言模型都可以。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GrayArashiAI/eku-pi 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # noahgift/aws-ml-guide
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 123 · Jupyter Notebook · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/aws-ml-guide) · [官网](https://noahgift.github.io/aws-ml-guide/) · 个人维护
 
 **AWS 机器学习专业认证视频课程的 Jupyter/Colab 配套学习材料**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "noahgift/aws-ml-guide 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 122 --> 124
     line [123, 123]
 ```
 
-2026-11-30 123 → 2026-12-29 123（+0）
+2026-12-01 123 → 2026-12-31 123（+0）
 
 
 ---

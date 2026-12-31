@@ -1,6 +1,6 @@
 # Data-Sapien/awesome-on-device-mobile-llms
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · 推送 2026-06-22 · [GitHub](https://github.com/Data-Sapien/awesome-on-device-mobile-llms) · [官网](https://datasapien.com/) · 组织维护
 
 **移动端本地 LLM 落地资源清单：运行时对比与选型实践**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Data-Sapien/awesome-on-device-mobile-llms 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-31 11（+1）
 
 
 ---

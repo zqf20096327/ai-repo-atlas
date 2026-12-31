@@ -1,6 +1,6 @@
 # wachawo/text-to-speech
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/wachawo/text-to-speech) · 个人维护
 
 **多 TTS 引擎统一接口：CLI/Python API/HTTP 服务与 Web UI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wachawo/text-to-speech 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-29"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-12-16", "2026-12-31"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-12-16 37 → 2026-12-29 37（+0）
+2026-12-16 37 → 2026-12-31 38（+1）
 
 
 ---

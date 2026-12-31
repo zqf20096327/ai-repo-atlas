@@ -1,6 +1,6 @@
 # Scofy0123/Destiny-job-scout
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 11 · Python · 推送 2026-04-08 · [GitHub](https://github.com/Scofy0123/Destiny-job-scout) · 个人维护 · 中文 README
 
 **面向求职者的 AI 岗位筛选推送工具，对接 Boss直聘与飞书**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Scofy0123/Destiny-job-scout 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

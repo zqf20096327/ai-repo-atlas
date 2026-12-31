@@ -1,6 +1,6 @@
 # nantonzhang/Awesome-Crack-Detection
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 101 · 推送 2026-10-29 · [GitHub](https://github.com/nantonzhang/Awesome-Crack-Detection) · [官网](https://arxiv.org/abs/2508.10256) · 组织维护
 
 **面向科研人员的深度学习裂缝检测论文综述清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nantonzhang/Awesome-Crack-Detection 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-09", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-09", "2026-12-16", "2026-12-31"]
     y-axis "stars" 97 --> 102
     line [98, 99, 100, 101, 101]
 ```
 
-2026-11-30 98 → 2026-12-29 101（+3）
+2026-12-01 98 → 2026-12-31 101（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Lordymine/piloto
 
-⭐ 7 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Lordymine/piloto) · 个人维护 · 中文 README
+⭐ 8 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Lordymine/piloto) · 个人维护 · 中文 README
 
 **语音/文本操控 Windows 电脑的开源 AI 代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lordymine/piloto 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 3 --> 8
-    line [4, 7, 7]
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 3 --> 9
+    line [4, 7, 8]
 ```
 
-2026-12-19 4 → 2026-12-30 7（+3）
+2026-12-19 4 → 2026-12-31 8（+4）
 
 
 ---

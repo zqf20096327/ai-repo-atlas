@@ -1,6 +1,6 @@
 # FangKuaiAAA/intelligentSTUDIO
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 17 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/FangKuaiAAA/intelligentSTUDIO) · 个人维护 · 中文 README
 
 **Windows 系统级 AI 助手：Agent 操控系统 + 图像/写作/通知功能集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "FangKuaiAAA/intelligentSTUDIO 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-31"]
     y-axis "stars" 13 --> 18
     line [14, 15, 16, 17, 17]
 ```
 
-2026-11-30 14 → 2026-12-29 17（+3）
+2026-12-01 14 → 2026-12-31 17（+3）
 
 
 ---

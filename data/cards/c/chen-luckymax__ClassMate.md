@@ -1,6 +1,6 @@
 # chen-luckymax/ClassMate
 
-⭐ 186 · Python · 推送 2026-12-25 · [GitHub](https://github.com/chen-luckymax/ClassMate) · 个人维护 · 中文 README
+⭐ 219 · Python · 推送 2026-12-25 · [GitHub](https://github.com/chen-luckymax/ClassMate) · 个人维护 · 中文 README
 
 **本地优先的 AI 陪学工具：桌宠陪看课、做溯源笔记与错题复盘**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chen-luckymax/ClassMate 星数(近 6 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 61 --> 197
-    line [86, 72, 79, 108, 176, 186]
+    title "chen-luckymax/ClassMate 星数(近 7 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 58 --> 233
+    line [86, 72, 79, 108, 176, 186, 219]
 ```
 
-2026-12-21 86 → 2026-12-30 186（+100）
+2026-12-21 86 → 2026-12-31 219（+133）
 
 
 ---

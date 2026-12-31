@@ -1,6 +1,6 @@
 # HakamShams/RiverMamba_code
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · Jupyter Notebook · BSD-3-Clause · 推送 2026-09-02 · [GitHub](https://github.com/HakamShams/RiverMamba_code) · [官网](https://hakamshams.github.io/RiverMamba/) · 组织维护
 
 **全球河流径流与洪水预报的状态空间模型官方代码**
 
@@ -11,7 +11,7 @@ NeurIPS'25 论文 RiverMamba 的复现代码，由波恩大学计算机视觉组
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ NeurIPS'25 论文 RiverMamba 的复现代码，由波恩大学计算机视觉组
 ```mermaid
 xychart-beta
     title "HakamShams/RiverMamba_code 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

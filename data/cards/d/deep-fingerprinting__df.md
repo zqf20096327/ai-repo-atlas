@@ -1,6 +1,6 @@
 # deep-fingerprinting/df
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 206 · Python · 推送 2026-12-15 · [GitHub](https://github.com/deep-fingerprinting/df) · [官网](https://github.com/deep-fingerprinting/df) · 组织维护
 
 **复现 ACM CCS2018 网站指纹攻击论文的代码与数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "deep-fingerprinting/df 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-16", "2026-12-28", "2026-12-31"]
     y-axis "stars" 205 --> 208
     line [207, 206, 206]
 ```
 
-2026-12-16 207 → 2026-12-29 206（-1）
+2026-12-16 207 → 2026-12-31 206（-1）
 
 
 ---

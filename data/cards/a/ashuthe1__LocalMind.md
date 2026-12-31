@@ -1,6 +1,6 @@
 # ashuthe1/LocalMind
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/ashuthe1/LocalMind) · 个人维护
 
 **自托管的多 LLM 私密聊天界面，对话数据本地存储**
 
@@ -11,7 +11,7 @@ Go 单二进制同时提供 API 与 Web UI 的自托管聊天应用，可连接�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Go 单二进制同时提供 API 与 Web UI 的自托管聊天应用，可连接�
 ```mermaid
 xychart-beta
     title "ashuthe1/LocalMind 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-28", "2026-12-31"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-30 18 → 2026-12-29 20（+2）
+2026-12-01 18 → 2026-12-31 20（+2）
 
 
 ---

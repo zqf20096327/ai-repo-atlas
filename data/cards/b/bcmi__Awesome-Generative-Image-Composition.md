@@ -1,6 +1,6 @@
 # bcmi/Awesome-Generative-Image-Composition
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 154 · Python · 推送 2026-11-10 · [GitHub](https://github.com/bcmi/Awesome-Generative-Image-Composition) · 组织维护
 
 **生成式图像合成（物体插入）论文与数据集清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bcmi/Awesome-Generative-Image-Composition 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
     y-axis "stars" 152 --> 155
-    line [154, 153, 153]
+    line [154, 153, 154]
 ```
 
-2026-11-30 154 → 2026-12-29 153（-1）
+2026-12-01 154 → 2026-12-31 154（+0）
 
 
 ---

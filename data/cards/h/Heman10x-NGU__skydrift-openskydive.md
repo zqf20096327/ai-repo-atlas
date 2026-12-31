@@ -1,6 +1,6 @@
 # Heman10x-NGU/skydrift-openskydive
 
-⭐ 22 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Heman10x-NGU/skydrift-openskydive) · [官网](https://getskydrift.pages.dev) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Heman10x-NGU/skydrift-openskydive) · [官网](https://getskydrift.pages.dev) · 个人维护
 
 **macOS 语音与屏幕 Agent：说话即可操作 Mac 应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Heman10x-NGU/skydrift-openskydive 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 2 --> 23
-    line [3, 13, 19, 20, 21, 22, 22]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 1 --> 25
+    line [3, 13, 19, 20, 21, 22, 23]
 ```
 
-2026-12-18 3 → 2026-12-30 22（+19）
+2026-12-18 3 → 2026-12-31 23（+20）
 
 
 ---

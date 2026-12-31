@@ -1,6 +1,6 @@
 # yannsouetre/cof
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/yannsouetre/cof) · [官网](https://yannsouetre.github.io/cof/) · 个人维护
 
 **把 AI 角色的形象、语音、记忆、心理与权利打包为单一 .cof 开放文件格式**
 
@@ -11,7 +11,7 @@ COF 是一个开放文件格式规范及配套工具集：.cof 为 ZIP 容器，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ COF 是一个开放文件格式规范及配套工具集：.cof 为 ZIP 容器，
 ```mermaid
 xychart-beta
     title "yannsouetre/cof 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-12-24", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-11-10", "2026-12-24", "2026-12-25", "2026-12-31"]
     y-axis "stars" 3 --> 12
     line [4, 10, 11, 11]
 ```
 
-2026-11-10 4 → 2026-12-29 11（+7）
+2026-11-10 4 → 2026-12-31 11（+7）
 
 
 ---

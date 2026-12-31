@@ -1,6 +1,6 @@
 # HPE/torch-hammer
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/HPE/torch-hammer) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/HPE/torch-hammer) · 组织维护
 
 **基于 PyTorch 的 CPU/GPU/APU 微基准压测套件**
 
@@ -47,12 +47,12 @@ HPE 开源的便携式 PyTorch 微基准工具，用 9 种内核（GEMM、卷积
 ```mermaid
 xychart-beta
     title "HPE/torch-hammer 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-19", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-19", "2026-12-28", "2026-12-31"]
     y-axis "stars" 17 --> 23
     line [18, 20, 21, 22, 22]
 ```
 
-2026-12-01 18 → 2026-12-30 22（+4）
+2026-12-02 18 → 2026-12-31 22（+4）
 
 
 ---

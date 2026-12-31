@@ -1,6 +1,6 @@
 # NidAll/comfyui-ming-image-prompt-builder
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · Python · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/NidAll/comfyui-ming-image-prompt-builder) · 个人维护
 
 **ComfyUI 中为 Ming-Image 文生图构建结构化 JSON 提示词的可视化节点**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NidAll/comfyui-ming-image-prompt-builder 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-30 18 → 2026-12-29 19（+1）
+2026-12-01 18 → 2026-12-31 19（+1）
 
 
 ---

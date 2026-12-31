@@ -1,6 +1,6 @@
 # pink-qink/ComfyUI-Pink-Peach
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · JavaScript · 推送 2026-10-28 · [GitHub](https://github.com/pink-qink/ComfyUI-Pink-Peach) · 个人维护
 
 **面向 Krea 2 Turbo 的 ComfyUI 节点包：补齐生成全流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pink-qink/ComfyUI-Pink-Peach 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-31"]
     y-axis "stars" 16 --> 19
     line [18, 17, 17]
 ```
 
-2026-11-30 18 → 2026-12-29 17（-1）
+2026-12-01 18 → 2026-12-31 17（-1）
 
 
 ---

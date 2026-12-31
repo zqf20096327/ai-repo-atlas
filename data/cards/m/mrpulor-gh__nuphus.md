@@ -1,6 +1,6 @@
 # mrpulor-gh/nuphus
 
-⭐ 112 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/mrpulor-gh/nuphus) · [官网](https://github.com/mrpulor-gh/nuphus) · 组织维护 · 中文 README
+⭐ 113 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/mrpulor-gh/nuphus) · [官网](https://github.com/mrpulor-gh/nuphus) · 组织维护 · 中文 README
 
 **本地优先的桌面 AI Agent：识别屏幕、操作鼠标键盘完成自动化**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mrpulor-gh/nuphus 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-12", "2026-12-18", "2026-12-21", "2026-12-30"]
-    y-axis "stars" 103 --> 113
-    line [104, 105, 106, 110, 111, 112, 112]
+    title "mrpulor-gh/nuphus 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-12", "2026-12-18", "2026-12-21", "2026-12-31"]
+    y-axis "stars" 104 --> 114
+    line [105, 106, 110, 111, 112, 113]
 ```
 
-2026-12-01 104 → 2026-12-30 112（+8）
+2026-12-02 105 → 2026-12-31 113（+8）
 
 
 ---

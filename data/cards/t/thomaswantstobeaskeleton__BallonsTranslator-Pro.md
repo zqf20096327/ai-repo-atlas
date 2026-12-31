@@ -1,6 +1,6 @@
 # thomaswantstobeaskeleton/BallonsTranslator-Pro
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 108 · Python · GPL-3.0 · 推送 2026-07-31 · [GitHub](https://github.com/thomaswantstobeaskeleton/BallonsTranslator-Pro) · 个人维护 · 中文 README
 
 **面向漫画汉化/翻译工作流的 AI 辅助翻译工具（BallonsTranslator 分支）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thomaswantstobeaskeleton/BallonsTranslator-Pro 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 102 --> 108
-    line [103, 104, 105, 106, 107, 107]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 102 --> 109
+    line [103, 104, 105, 106, 107, 108]
 ```
 
-2026-11-30 103 → 2026-12-29 107（+4）
+2026-12-01 103 → 2026-12-31 108（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # RubixML/MNIST
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 41 · PHP · MIT · 推送 2026-10-08 · [GitHub](https://github.com/RubixML/MNIST) · [官网](https://rubixml.github.io/ML) · 组织维护
 
 **用 Rubix ML 训练多层感知机识别 MNIST 手写数字的教程项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RubixML/MNIST 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # adriannoes/awesome-agentic-ai
 
-⭐ 117 · Jupyter Notebook · MIT · 推送 2026-12-28 · [GitHub](https://github.com/adriannoes/awesome-agentic-ai) · 个人维护
+⭐ 118 · Jupyter Notebook · MIT · 推送 2026-12-28 · [GitHub](https://github.com/adriannoes/awesome-agentic-ai) · 个人维护
 
 **面向产品构建者的 Agentic AI 资源知识库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "adriannoes/awesome-agentic-ai 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 106 --> 118
-    line [108, 107, 108, 110, 111, 112, 113, 114, 116, 117]
+    title "adriannoes/awesome-agentic-ai 星数(近 11 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 106 --> 119
+    line [108, 107, 108, 110, 111, 112, 113, 114, 116, 117, 118]
 ```
 
-2026-12-01 108 → 2026-12-30 117（+9）
+2026-12-02 108 → 2026-12-31 118（+10）
 
 
 ---

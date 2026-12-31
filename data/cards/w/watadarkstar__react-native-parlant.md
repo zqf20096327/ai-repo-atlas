@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "watadarkstar/react-native-parlant 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-12-01 56 → 2026-12-30 56（+0）
+2026-12-02 56 → 2026-12-31 56（+0）
 
 
 ---

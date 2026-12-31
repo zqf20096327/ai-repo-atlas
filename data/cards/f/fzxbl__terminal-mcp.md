@@ -46,12 +46,12 @@ Go 编写的 Model Context Protocol 服务器，为 Agent 提供持久 PTY 会�
 ```mermaid
 xychart-beta
     title "fzxbl/terminal-mcp 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-01 14 → 2026-12-30 14（+0）
+2026-12-02 14 → 2026-12-31 14（+0）
 
 
 ---

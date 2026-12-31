@@ -1,6 +1,6 @@
 # Gilbert09/talyn
 
-⭐ 30 · TypeScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Gilbert09/talyn) · [官网](https://talyn.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为开发者并行运行云端编码 agent 并托管 PR 到合并**
 
@@ -11,7 +11,7 @@ Talyn 是桌面与网页应用，面向把任务交给编码 agent 并负责落�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

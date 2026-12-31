@@ -1,6 +1,6 @@
 # mmis1000/asmr-ai-translator-ja2zh
 
-⭐ 23 · TypeScript · 推送 2026-04-13 · [GitHub](https://github.com/mmis1000/asmr-ai-translator-ja2zh) · 个人维护 · 中文 README
+⭐ 24 · TypeScript · 推送 2026-04-13 · [GitHub](https://github.com/mmis1000/asmr-ai-translator-ja2zh) · 个人维护 · 中文 README
 
 **将日语 ASMR 音频转录并翻译为中文的 CLI 流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mmis1000/asmr-ai-translator-ja2zh 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    x-axis ["2026-12-02", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24]
 ```
 
-2026-12-01 22 → 2026-12-30 23（+1）
+2026-12-02 22 → 2026-12-31 24（+2）
 
 
 ---

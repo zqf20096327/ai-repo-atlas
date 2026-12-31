@@ -1,6 +1,6 @@
 # TarsLab/obsidian-tars
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 338 · TypeScript · MIT · 推送 2026-08-28 · [GitHub](https://github.com/TarsLab/obsidian-tars) · 个人维护 · 中文 README
 
 **Obsidian 标签触发多模型对话插件：#标签即问 AI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TarsLab/obsidian-tars 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 336 --> 339
     line [337, 338, 338]
 ```
 
-2026-11-30 337 → 2026-12-29 338（+1）
+2026-12-01 337 → 2026-12-31 338（+1）
 
 
 ---

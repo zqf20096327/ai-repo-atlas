@@ -1,6 +1,6 @@
 # edshkim98/LocalDiffusion-Hallucination
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 28 · Python · 推送 2026-07-03 · [GitHub](https://github.com/edshkim98/LocalDiffusion-Hallucination) · 个人维护
 
 **科研代码：免训练的局部扩散框架，降低图像翻译中的结构幻觉**
 
@@ -46,12 +46,12 @@ ECCV 2024 Oral 论文 'Tackling Structural Hallucination in Image Translation wi
 ```mermaid
 xychart-beta
     title "edshkim98/LocalDiffusion-Hallucination 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

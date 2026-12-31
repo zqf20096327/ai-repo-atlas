@@ -1,6 +1,6 @@
 # simeronAI/marlin
 
-⭐ 157 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/simeronAI/marlin) · [官网](https://arxiv.org/abs/2612.39723) · 组织维护
+⭐ 396 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/simeronAI/marlin) · [官网](https://arxiv.org/abs/2612.39723) · 组织维护
 
 **面向 looped LLM 的免参数循环 KV 记忆库与开源模型家族**
 
@@ -41,6 +41,18 @@
 > L14: **Marlin** (`marlin-kv`) is the official PyTorch library, evaluation suite, and open-weight model family for Marlin
 > L143: Intermediate hidden states in looped language models drift off the input embedding manifold `E_in` and overwrite t
 > L105: ### Install `marlin-kv` PyTorch primitives
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "simeronAI/marlin 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 134 --> 419
+    line [157, 396]
+```
+
+2026-12-30 157 → 2026-12-31 396（+239）
 
 
 ---

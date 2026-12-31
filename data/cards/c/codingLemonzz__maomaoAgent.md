@@ -42,6 +42,18 @@
 > L19: - **企业级控制面（Java / Spring Boot）**：基于成熟的开源企业级框架 **RuoYi-Vue-Plus 6.x** 构建，天然复用完善的组织架构（部门/岗位/角色/用户）、Sa-Token 认证鉴权、OSS 
 > L20: - **自主编排执行面（Node.js / TypeScript）**：基于 **DeepSeek Harness (DSH)** 协议理念与自主编排模式构建企业级执行网关 `dsh-enterprise-gateway`，兼容 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "codingLemonzz/maomaoAgent 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-30 8 → 2026-12-31 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `17effc959a82` · [字段定义](../../DATASET.md)*

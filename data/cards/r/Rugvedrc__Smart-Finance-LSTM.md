@@ -1,6 +1,6 @@
 # Rugvedrc/Smart-Finance-LSTM
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Rugvedrc/Smart-Finance-LSTM) · 个人维护
 
 **个人理财 web 应用：LSTM 预测月度开销并检测异常**
 
@@ -11,7 +11,7 @@ Flask 构建的个人理财应用，用 TensorFlow/Keras 的 LSTM 按类别预�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Flask 构建的个人理财应用，用 TensorFlow/Keras 的 LSTM 按类别预�
 ```mermaid
 xychart-beta
     title "Rugvedrc/Smart-Finance-LSTM 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-04", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-04 15 → 2026-12-29 15（+0）
+2026-12-04 15 → 2026-12-31 15（+0）
 
 
 ---

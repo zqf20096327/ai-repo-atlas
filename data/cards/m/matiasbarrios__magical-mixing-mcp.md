@@ -1,6 +1,6 @@
 # matiasbarrios/magical-mixing-mcp
 
-⭐ 17 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/matiasbarrios/magical-mixing-mcp) · 个人维护
+⭐ 18 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/matiasbarrios/magical-mixing-mcp) · 个人维护
 
 **让 AI agent 配置 Behringer/Midas 数字调音台的 MCP server**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "matiasbarrios/magical-mixing-mcp 星数(近 5 点)"
-    x-axis ["2026-12-12", "2026-12-15", "2026-12-17", "2026-12-20", "2026-12-30"]
-    y-axis "stars" 10 --> 18
-    line [11, 15, 16, 17, 17]
+    x-axis ["2026-12-12", "2026-12-15", "2026-12-17", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 10 --> 19
+    line [11, 15, 16, 17, 18]
 ```
 
-2026-12-12 11 → 2026-12-30 17（+6）
+2026-12-12 11 → 2026-12-31 18（+7）
 
 
 ---

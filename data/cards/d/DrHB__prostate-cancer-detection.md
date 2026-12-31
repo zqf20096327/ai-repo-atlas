@@ -1,6 +1,6 @@
 # DrHB/prostate-cancer-detection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-01-28 · [GitHub](https://github.com/DrHB/prostate-cancer-detection) · 个人维护
 
 **PANDA 挑战亚军方案：CNN 集成做前列腺癌 Gleason 分级**
 
@@ -11,7 +11,7 @@ Kaggle PANDA 挑战（10,616 张数字化前列腺穿刺切片）第二名解决
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Kaggle PANDA 挑战（10,616 张数字化前列腺穿刺切片）第二名解决
 ```mermaid
 xychart-beta
     title "DrHB/prostate-cancer-detection 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

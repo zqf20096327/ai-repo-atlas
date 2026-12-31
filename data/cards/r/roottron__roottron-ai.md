@@ -1,6 +1,6 @@
 # roottron/roottron-ai
 
-⭐ 15 · 推送 2026-12-27 · [GitHub](https://github.com/roottron/roottron-ai) · [官网](https://www.roottron.com) · 个人维护
+⭐ 15 · 推送 2026-12-30 · [GitHub](https://github.com/roottron/roottron-ai) · [官网](https://www.roottron.com) · 个人维护
 
 **面向安全研究者的多 agent 网络安全 AI 助手平台**
 
@@ -46,12 +46,12 @@ RootTron 是一个面向安全研究人员、渗透测试者与数字取证调�
 ```mermaid
 xychart-beta
     title "roottron/roottron-ai 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-01 15 → 2026-12-30 15（+0）
+2026-12-02 15 → 2026-12-31 15（+0）
 
 
 ---

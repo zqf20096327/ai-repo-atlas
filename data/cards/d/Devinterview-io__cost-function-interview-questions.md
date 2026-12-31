@@ -1,6 +1,6 @@
 # Devinterview-io/cost-function-interview-questions
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/cost-function-interview-questions) · 组织维护
 
 **机器学习代价函数面试题集合（43 题，2026）**
 
@@ -45,12 +45,12 @@ Devinterview.io 维护的代价函数主题面试问答集，收录 43 道机器
 ```mermaid
 xychart-beta
     title "Devinterview-io/cost-function-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # XiangyunHuang/data-analysis-in-action
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 95 · TeX · 推送 2026-05-10 · [GitHub](https://github.com/XiangyunHuang/data-analysis-in-action) · [官网](https://xiangyunhuang.github.io/data-analysis-in-action/) · 个人维护 · 中文 README
 
 **《R 语言数据分析实战》书稿源码仓库（写作中）**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "XiangyunHuang/data-analysis-in-action 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 93 --> 96
     line [94, 95, 95]
 ```
 
-2026-11-30 94 → 2026-12-29 95（+1）
+2026-12-01 94 → 2026-12-31 95（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Suraj-G-Rao/Ml_lab_programs
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 45 · Jupyter Notebook · 推送 2026-04-16 · [GitHub](https://github.com/Suraj-G-Rao/Ml_lab_programs) · 个人维护
 
 **机器学习实验室算法的 Jupyter Notebook 代码集合**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Suraj-G-Rao/Ml_lab_programs 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-30 45 → 2026-12-29 45（+0）
+2026-12-01 45 → 2026-12-31 45（+0）
 
 
 ---

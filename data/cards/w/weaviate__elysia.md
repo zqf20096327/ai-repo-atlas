@@ -1,6 +1,6 @@
 # weaviate/elysia
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,926 · Python · BSD-3-Clause · 推送 2026-02-06 · [GitHub](https://github.com/weaviate/elysia) · 组织维护
 
 **决策树式 agentic 框架：动态选择工具检索 Weaviate 数据**
 
@@ -11,7 +11,7 @@ Weaviate 维护的开源 agentic 平台：以预定义决策树组织节点，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Weaviate 维护的开源 agentic 平台：以预定义决策树组织节点，�
 ```mermaid
 xychart-beta
     title "weaviate/elysia 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-19", "2026-12-29"]
-    y-axis "stars" 1921 --> 1926
-    line [1922, 1924, 1925, 1925]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-19", "2026-12-31"]
+    y-axis "stars" 1921 --> 1927
+    line [1922, 1924, 1925, 1926]
 ```
 
-2026-11-30 1,922 → 2026-12-29 1,925（+3）
+2026-12-01 1,922 → 2026-12-31 1,926（+4）
 
 
 ---

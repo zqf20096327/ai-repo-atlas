@@ -1,6 +1,6 @@
 # boost-R/mboost
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 76 · HTML · 推送 2026-12-11 · [GitHub](https://github.com/boost-R/mboost) · 组织维护
 
 **R 包：用 boosting 拟合广义线性/可加/交互模型**
 
@@ -45,12 +45,12 @@ mboost 是一个 R 语言包，实现 boosting 算法，用于拟合广义线性
 ```mermaid
 xychart-beta
     title "boost-R/mboost 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 75 --> 78
     line [77, 76, 76]
 ```
 
-2026-11-30 77 → 2026-12-29 76（-1）
+2026-12-01 77 → 2026-12-31 76（-1）
 
 
 ---

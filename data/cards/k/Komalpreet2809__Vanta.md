@@ -1,6 +1,6 @@
 # Komalpreet2809/Vanta
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-09-05 · [GitHub](https://github.com/Komalpreet2809/Vanta) · [官网](https://vanta.komalpreet.me/) · 个人维护
 
 **从嘈杂录音中按参考片段提取目标说话人语音**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Komalpreet2809/Vanta 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-17", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-17 10 → 2026-12-29 10（+0）
+2026-12-17 10 → 2026-12-31 10（+0）
 
 
 ---

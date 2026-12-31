@@ -1,6 +1,6 @@
 # jezxx/Slay-the-Spire-2-Agent-ModDev-Workspace
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 12 · C# · 推送 2026-10-10 · [GitHub](https://github.com/jezxx/Slay-the-Spire-2-Agent-ModDev-Workspace) · 个人维护 · 中文 README
 
 **让 AI Agent 直接上手制作《杀戮尖塔2》模组的工作区资料包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jezxx/Slay-the-Spire-2-Agent-ModDev-Workspace 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-16", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 5 --> 12
-    line [8, 6, 8, 10, 11, 11]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-16", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 5 --> 13
+    line [8, 6, 8, 10, 11, 12]
 ```
 
-2026-10-30 8 → 2026-12-29 11（+3）
+2026-10-31 8 → 2026-12-31 12（+4）
 
 
 ---

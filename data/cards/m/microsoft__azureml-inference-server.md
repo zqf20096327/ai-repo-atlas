@@ -1,6 +1,6 @@
 # microsoft/azureml-inference-server
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/microsoft/azureml-inference-server) · 组织维护
 
 **将机器学习模型暴露为 HTTP 端点的 Python 推理服务器**
 
@@ -11,7 +11,7 @@ azureml-inference-server-http 是一个 Python 包，封装 Flask/Sanic 服务�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ azureml-inference-server-http 是一个 Python 包，封装 Flask/Sanic 服务�
 ```mermaid
 xychart-beta
     title "microsoft/azureml-inference-server 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

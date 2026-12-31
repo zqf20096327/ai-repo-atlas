@@ -1,6 +1,6 @@
 # Agentic-Systems-Lab/Agentic-AutoRAG
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/Agentic-Systems-Lab/Agentic-AutoRAG) · [官网](https://arxiv.org/abs/2610.08452) · 组织维护
 
 **LLM agent 驱动的 RAG 流水线配置优化器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Agentic-Systems-Lab/Agentic-AutoRAG 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 19, 19]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 16 --> 21
+    line [17, 18, 19, 20]
 ```
 
-2026-11-30 17 → 2026-12-29 19（+2）
+2026-12-01 17 → 2026-12-31 20（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # ViTAE-Transformer/Remote-Sensing-RVSA
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 472 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/ViTAE-Transformer/Remote-Sensing-RVSA) · 组织维护 · 中文 README
 
 **面向遥感任务的开源 RVSA 视觉 Transformer 模型与代码库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ViTAE-Transformer/Remote-Sensing-RVSA 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
-    y-axis "stars" 470 --> 472
-    line [471, 471]
+    x-axis ["2026-12-23", "2026-12-31"]
+    y-axis "stars" 470 --> 473
+    line [471, 472]
 ```
 
-2026-12-23 471 → 2026-12-29 471（+0）
+2026-12-23 471 → 2026-12-31 472（+1）
 
 
 ---

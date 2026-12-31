@@ -1,6 +1,6 @@
 # MXINGXXX/aftereffects-tutorial-skills
 
-⭐ 146 · JavaScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/MXINGXXX/aftereffects-tutorial-skills) · 个人维护 · 中文 README
+⭐ 166 · JavaScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/MXINGXXX/aftereffects-tutorial-skills) · 个人维护 · 中文 README
 
 **教 AI Agent 操作 AE 制作动效的教程技能库**
 
@@ -40,6 +40,18 @@
 > L3: **从老胡（将来会增加更多视频主）的教程中提炼的面向 AI 的丹药**
 > L12: **AE九转还魂丹skills** 把 AE胡老师 的教程整理成智能体可以检索、操作和核验的步骤。每份教程都含中文说明与配图。读者可以按界面手工操作，也可以用现有的 AE 接口实现同一套图层关系。
 > L59: - **v0.2.0（2026-12-24）**：新增第二批 **44 份** After Effects 实战 Skills（316 张高清标注图 + 4 份长教程全量参数表）；全部 **51 份** Skills 统一补充顶部
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MXINGXXX/aftereffects-tutorial-skills 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 144 --> 168
+    line [146, 166]
+```
+
+2026-12-30 146 → 2026-12-31 166（+20）
 
 
 ---

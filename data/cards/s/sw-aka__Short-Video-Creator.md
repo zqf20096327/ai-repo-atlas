@@ -1,6 +1,6 @@
 # sw-aka/Short-Video-Creator
 
-⭐ 195 · Python · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/sw-aka/Short-Video-Creator) · 个人维护
+⭐ 196 · Python · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/sw-aka/Short-Video-Creator) · 个人维护
 
 **本地生成带 AI 字幕与背景视频的短视频剪辑工具**
 
@@ -45,13 +45,13 @@ Python CLI 工具，将输入视频自动剪辑为带背景视频与 AI 生成�
 
 ```mermaid
 xychart-beta
-    title "sw-aka/Short-Video-Creator 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
-    y-axis "stars" 192 --> 196
-    line [193, 194, 195]
+    title "sw-aka/Short-Video-Creator 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 192 --> 197
+    line [193, 194, 195, 196]
 ```
 
-2026-12-01 193 → 2026-12-30 195（+2）
+2026-12-02 193 → 2026-12-31 196（+3）
 
 
 ---

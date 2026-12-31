@@ -1,6 +1,6 @@
 # microsoft/MultiAgent-Accelerator
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/MultiAgent-Accelerator) · 组织维护
 
 **面向开发者的 Azure 多智能体编排参考架构**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/MultiAgent-Accelerator 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-19", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-19 10 → 2026-12-29 10（+0）
+2026-12-19 10 → 2026-12-31 10（+0）
 
 
 ---

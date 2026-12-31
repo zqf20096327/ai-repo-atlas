@@ -1,6 +1,6 @@
 # lijunzh/koda
 
-⭐ 18 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lijunzh/koda) · [官网](https://lijunzh.github.io/koda/) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lijunzh/koda) · [官网](https://lijunzh.github.io/koda/) · 个人维护
 
 **沙盒默认开启的开源 AI 编码 agent，支持多模型与本地模型**
 
@@ -44,13 +44,13 @@ Rust 编写的 CLI 编码 agent，读取并编辑项目文件、运行命令，�
 
 ```mermaid
 xychart-beta
-    title "lijunzh/koda 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-30"]
+    title "lijunzh/koda 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-30", "2026-12-31"]
     y-axis "stars" 16 --> 19
-    line [17, 18]
+    line [17, 18, 18]
 ```
 
-2026-12-25 17 → 2026-12-30 18（+1）
+2026-12-25 17 → 2026-12-31 18（+1）
 
 
 ---

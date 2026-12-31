@@ -1,6 +1,6 @@
 # HaoyueQin/dsh-better-reasoning-effort
 
-⭐ 75 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/HaoyueQin/dsh-better-reasoning-effort) · [官网](https://awesome-dsh-plugin.com/p/HaoyueQin/dsh-better-reasoning-effort) · 个人维护 · 中文 README
+⭐ 76 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/HaoyueQin/dsh-better-reasoning-effort) · [官网](https://awesome-dsh-plugin.com/p/HaoyueQin/dsh-better-reasoning-effort) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 第三方模型配置推理等级与输入类型**
 
@@ -45,12 +45,12 @@ DeepSeek Harness 的插件：第三方模型默认缺少思考等级选择器，
 ```mermaid
 xychart-beta
     title "HaoyueQin/dsh-better-reasoning-effort 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-30"]
-    y-axis "stars" 70 --> 76
-    line [71, 72, 73, 74, 75, 74, 75, 75]
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 70 --> 77
+    line [71, 72, 73, 74, 75, 74, 75, 76]
 ```
 
-2026-12-01 71 → 2026-12-30 75（+4）
+2026-12-02 71 → 2026-12-31 76（+5）
 
 
 ---

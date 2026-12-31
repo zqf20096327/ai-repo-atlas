@@ -1,6 +1,6 @@
 # FasterAI-Labs/fasterai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 270 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-25 · [GitHub](https://github.com/FasterAI-Labs/fasterai) · [官网](https://fasterai-labs.github.io/fasterai/) · 个人维护
 
 **基于 PyTorch/FastAI 的模型压缩库：剪枝、蒸馏、量化、稀疏化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FasterAI-Labs/fasterai 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 269 --> 271
     line [270, 270]
 ```
 
-2026-11-30 270 → 2026-12-29 270（+0）
+2026-12-01 270 → 2026-12-31 270（+0）
 
 
 ---

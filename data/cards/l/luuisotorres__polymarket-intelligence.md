@@ -1,6 +1,6 @@
 # luuisotorres/polymarket-intelligence
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 40 · Python · 推送 2026-02-10 · [GitHub](https://github.com/luuisotorres/polymarket-intelligence) · 个人维护
 
 **Polymarket 实时追踪面板：行情、新闻、鲸鱼订单与多智能体辩论分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "luuisotorres/polymarket-intelligence 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-30 40 → 2026-12-29 40（+0）
+2026-12-01 40 → 2026-12-31 40（+0）
 
 
 ---

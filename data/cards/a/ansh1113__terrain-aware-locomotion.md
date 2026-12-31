@@ -1,6 +1,6 @@
 # ansh1113/terrain-aware-locomotion
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-04-09 · [GitHub](https://github.com/ansh1113/terrain-aware-locomotion) · 个人维护
 
 **四足机器人地形感知运动管线：感知分类与自适应足步规划**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ansh1113/terrain-aware-locomotion 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

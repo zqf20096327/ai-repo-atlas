@@ -1,6 +1,6 @@
 # AniketTati/draft-legal
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 27 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/AniketTati/draft-legal) · [官网](https://github.com/AniketTati/draft-legal) · 个人维护
 
 **自托管 AI 合同全生命周期管理平台，面向企业法务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AniketTati/draft-legal 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 22 --> 27
-    line [23, 24, 26, 26]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 22 --> 28
+    line [23, 24, 26, 27]
 ```
 
-2026-11-30 23 → 2026-12-29 26（+3）
+2026-12-01 23 → 2026-12-31 27（+4）
 
 
 ---

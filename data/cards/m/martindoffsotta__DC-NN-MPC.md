@@ -1,6 +1,6 @@
 # martindoffsotta/DC-NN-MPC
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Python · 推送 2026-09-08 · [GitHub](https://github.com/martindoffsotta/DC-NN-MPC) · 个人维护
 
 **基于 DC 神经网络的鲁棒 tube MPC 研究代码，用于 PVTOL 飞行器控制**
 
@@ -45,12 +45,12 @@ Martin Doff-Sotta 维护的研究代码，实现基于学习的非线性鲁棒 t
 ```mermaid
 xychart-beta
     title "martindoffsotta/DC-NN-MPC 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

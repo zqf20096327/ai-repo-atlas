@@ -1,6 +1,6 @@
 # xling001/dsh-gemini-ccflash
 
-⭐ 4 · MIT · 推送 2026-12-26 · [GitHub](https://github.com/xling001/dsh-gemini-ccflash) · 个人维护 · 中文 README
+⭐ 3 · MIT · 推送 2026-12-26 · [GitHub](https://github.com/xling001/dsh-gemini-ccflash) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 提供三套零代码智能体底板预设**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xling001/dsh-gemini-ccflash 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-06", "2026-12-25", "2026-12-31"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    line [3, 4, 3]
 ```
 
-2026-12-06 3 → 2026-12-30 4（+1）
+2026-12-06 3 → 2026-12-31 3（+0）
 
 
 ---

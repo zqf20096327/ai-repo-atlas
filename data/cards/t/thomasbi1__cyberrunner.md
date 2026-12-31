@@ -1,6 +1,6 @@
 # thomasbi1/cyberrunner
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 131 · Python · AGPL-3.0 · 推送 2026-04-07 · [GitHub](https://github.com/thomasbi1/cyberrunner) · [官网](https://cyberrunner.readthedocs.io/) · 个人维护
 
 **自主学习玩迷宫滚珠游戏的实体 AI 机器人项目**
 
@@ -11,7 +11,7 @@ CyberRunner 是一个 AI 机器人项目：通过相机俯视迷宫盘面采集�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ CyberRunner 是一个 AI 机器人项目：通过相机俯视迷宫盘面采集�
 ```mermaid
 xychart-beta
     title "thomasbi1/cyberrunner 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 129 --> 132
     line [130, 131, 131]
 ```
 
-2026-11-30 130 → 2026-12-29 131（+1）
+2026-12-01 130 → 2026-12-31 131（+1）
 
 
 ---

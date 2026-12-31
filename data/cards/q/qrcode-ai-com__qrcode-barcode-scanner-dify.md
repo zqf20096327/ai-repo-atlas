@@ -40,6 +40,18 @@
 > L9: Read the QR codes and barcodes in an image from a Dify workflow or agent. The plugin adds one tool: give it the imag
 > L15: In Dify, open **Plugins › Marketplace**, search for **QR Code & Barcode Scanner** and select **Install**. It is on 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qrcode-ai-com/qrcode-barcode-scanner-dify 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `864bd20f4d3e` · [字段定义](../../DATASET.md)*

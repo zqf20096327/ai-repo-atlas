@@ -1,6 +1,6 @@
 # Song-Nhat/CRM-Knowledge-and-Policy-Assistant
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · 推送 2026-12-30 · [GitHub](https://github.com/Song-Nhat/CRM-Knowledge-and-Policy-Assistant) · 组织维护
 
 **面向企业内部员工的 CRM 知识与政策检索问答系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Song-Nhat/CRM-Knowledge-and-Policy-Assistant 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-25 10 → 2026-12-29 10（+0）
+2026-12-25 10 → 2026-12-31 10（+0）
 
 
 ---

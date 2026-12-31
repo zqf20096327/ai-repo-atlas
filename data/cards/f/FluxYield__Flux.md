@@ -1,6 +1,6 @@
 # FluxYield/Flux
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 22 · TypeScript · 推送 2026-06-22 · [GitHub](https://github.com/FluxYield/Flux) · 组织维护
 
 **Solana DeFi 收益自动优化器：轮询借贷协议并用 Claude 决策再平衡**
 
@@ -45,12 +45,12 @@ TypeScript 编写的 Solana 收益优化机器人，每小时轮询 Kamino、Mar
 ```mermaid
 xychart-beta
     title "FluxYield/Flux 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-29 22（+0）
+2026-12-01 22 → 2026-12-31 22（+0）
 
 
 ---

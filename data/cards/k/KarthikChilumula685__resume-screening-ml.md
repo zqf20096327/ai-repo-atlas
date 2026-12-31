@@ -1,6 +1,6 @@
 # KarthikChilumula685/resume-screening-ml
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · Python · 推送 2026-03-08 · [GitHub](https://github.com/KarthikChilumula685/resume-screening-ml) · [官网](https://resume-screening-ml-rkwj.onrender.com) · 个人维护
 
 **上传简历 PDF 预测最适配岗位的 ML 网页应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KarthikChilumula685/resume-screening-ml 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # phkhanhtrinh23/spelling_correction_project
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Python · 推送 2026-09-13 · [GitHub](https://github.com/phkhanhtrinh23/spelling_correction_project) · [官网](https://youtu.be/J-JnNqeN9zU) · 个人维护
 
 **英文拼写纠错模型项目：Transformer 与 GPT-2 两种实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "phkhanhtrinh23/spelling_correction_project 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

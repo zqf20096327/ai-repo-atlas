@@ -1,6 +1,6 @@
 # yashvikram30/bharatlegal
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · TypeScript · 推送 2026-10-04 · [GitHub](https://github.com/yashvikram30/bharatlegal) · [官网](https://bharatlegal.vercel.app) · 个人维护
 
 **面向印度公民的 AI 法律咨询平台：问答、文书分析与案件追踪**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yashvikram30/bharatlegal 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

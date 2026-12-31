@@ -1,6 +1,6 @@
 # Chen-Suyi/PointRegGPT
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 69 · Python · Apache-2.0 · 推送 2026-02-24 · [GitHub](https://github.com/Chen-Suyi/PointRegGPT) · 个人维护
 
 **用生成式点云对增强 3D 点云配准训练的 ECCV 2024 方法（PyTorch 实现）**
 
@@ -11,7 +11,7 @@ ECCV 2024 论文 PointRegGPT 的 PyTorch 实现：从单张深度图出发，施
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ECCV 2024 论文 PointRegGPT 的 PyTorch 实现：从单张深度图出发，施
 ```mermaid
 xychart-beta
     title "Chen-Suyi/PointRegGPT 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-30 69 → 2026-12-29 69（+0）
+2026-12-01 69 → 2026-12-31 69（+0）
 
 
 ---

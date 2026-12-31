@@ -1,6 +1,6 @@
 # ahmedfgad/TorchGA
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 102 · Python · 推送 2026-10-17 · [GitHub](https://github.com/ahmedfgad/TorchGA) · [官网](https://pygad.readthedocs.io) · 个人维护
 
 **用遗传算法训练 PyTorch 模型的 PyGAD 子模块**
 
@@ -45,12 +45,12 @@ PyGAD 库（2.10.0 起）的 torchga 子模块，核心为单个 torchga.py 模�
 ```mermaid
 xychart-beta
     title "ahmedfgad/TorchGA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-30 102 → 2026-12-29 102（+0）
+2026-12-01 102 → 2026-12-31 102（+0）
 
 
 ---

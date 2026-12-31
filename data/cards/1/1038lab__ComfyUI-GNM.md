@@ -1,6 +1,6 @@
 # 1038lab/ComfyUI-GNM
 
-⭐ 48 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/1038lab/ComfyUI-GNM) · 组织维护 · 中文 README
+⭐ 61 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/1038lab/ComfyUI-GNM) · 组织维护 · 中文 README
 
 **ComfyUI 节点套件：把 Google GNM v4 引入 3D 面部捕捉与动捕工作流**
 
@@ -41,6 +41,18 @@
 > L12: **ComfyUI-GNM** brings **Google GNM v4** (Generative Anthropometric Model) natively into ComfyUI for high-precision
 > L16: Built for modern AI video motion control and portrait animation workflows (**MiniMax H3 FaceMotion**, Wan, Kling, H
 > L64: ### 1. `GNM` (`AILab_GNM_Capture`)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "1038lab/ComfyUI-GNM 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 47 --> 62
+    line [48, 61]
+```
+
+2026-12-30 48 → 2026-12-31 61（+13）
 
 
 ---

@@ -1,6 +1,6 @@
 # EdinburghAI/workshops
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 26 · Jupyter Notebook · 推送 2026-11-26 · [GitHub](https://github.com/EdinburghAI/workshops) · [官网](https://www.edinburghai.org) · 组织维护
 
 **爱丁堡大学 AI 社团的工作坊教学笔记本与数据集合集**
 
@@ -46,12 +46,12 @@ Edinburgh AI 面向爱丁堡大学学生的入门友好工作坊资源库，包�
 ```mermaid
 xychart-beta
     title "EdinburghAI/workshops 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

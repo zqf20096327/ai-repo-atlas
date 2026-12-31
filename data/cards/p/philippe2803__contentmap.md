@@ -1,6 +1,6 @@
 # philippe2803/contentmap
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 49 · Python · 推送 2026-10-16 · [GitHub](https://github.com/philippe2803/contentmap) · [官网](https://philippeoger.com/pages/can-we-rag-the-whole-web) · 个人维护
 
 **用网站 XML sitemap 生成 SQLite 内容数据集（RAG 用）的 Python 库**
 
@@ -44,12 +44,12 @@ Python 库 contentmap：以网站 XML sitemap 为起点抓取页面内容，生�
 ```mermaid
 xychart-beta
     title "philippe2803/contentmap 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-30 49 → 2026-12-29 49（+0）
+2026-12-01 49 → 2026-12-31 49（+0）
 
 
 ---

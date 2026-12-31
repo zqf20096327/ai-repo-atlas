@@ -1,6 +1,6 @@
 # fursonek/wingmode
 
-⭐ 85 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/fursonek/wingmode) · [官网](https://fursonek.github.io/wingmode/) · 个人维护
+⭐ 89 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/fursonek/wingmode) · [官网](https://fursonek.github.io/wingmode/) · 个人维护
 
 **Windows 桌面语音/视觉 computer-use agent，本地优先**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fursonek/wingmode 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 4 --> 92
-    line [11, 33, 51, 61, 85]
+    title "fursonek/wingmode 星数(近 6 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 96
+    line [11, 33, 51, 61, 85, 89]
 ```
 
-2026-12-25 11 → 2026-12-30 85（+74）
+2026-12-25 11 → 2026-12-31 89（+78）
 
 
 ---

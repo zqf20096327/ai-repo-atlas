@@ -1,6 +1,6 @@
 # polyaxon/charts
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 34 · Go Template · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/polyaxon/charts) · [官网](https://charts.polyaxon.com) · 组织维护
 
 **在 Kubernetes 上部署 Polyaxon 及训练算子的 Helm charts 集合**
 
@@ -11,7 +11,7 @@ Polyaxon 官方维护的 Helm charts 仓库，提供三类 chart：自托管 Pol
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ Polyaxon 官方维护的 Helm charts 仓库，提供三类 chart：自托管 Pol
 ```mermaid
 xychart-beta
     title "polyaxon/charts 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 33 --> 36
     line [35, 34, 34]
 ```
 
-2026-11-30 35 → 2026-12-29 34（-1）
+2026-12-01 35 → 2026-12-31 34（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # awaithumans/awaithumans-human-in-the-loop-ai-agents
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/awaithumans/awaithumans-human-in-the-loop-ai-agents) · [官网](https://awaithumans.dev) · 组织维护
 
 **为生产级 AI agent 提供人机协同审批的开源 HITL 基础设施库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "awaithumans/awaithumans-human-in-the-loop-ai-agents 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 29（+0）
 
 
 ---

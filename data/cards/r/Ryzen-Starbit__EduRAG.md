@@ -1,6 +1,6 @@
 # Ryzen-Starbit/EduRAG
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Python · 推送 2026-11-09 · [GitHub](https://github.com/Ryzen-Starbit/EduRAG) · 个人维护
 
 **面向印度学生的多语言 NCERT 课本问答 RAG 系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ryzen-Starbit/EduRAG 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-30 11 → 2026-12-29 11（+0）
+2026-12-01 11 → 2026-12-31 11（+0）
 
 
 ---

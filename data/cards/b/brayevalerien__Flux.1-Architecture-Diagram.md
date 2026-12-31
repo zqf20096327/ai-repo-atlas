@@ -1,6 +1,6 @@
 # brayevalerien/Flux.1-Architecture-Diagram
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 88 · Typst · MIT · 推送 2026-10-19 · [GitHub](https://github.com/brayevalerien/Flux.1-Architecture-Diagram) · 个人维护
 
 **Flux.1 [dev] 模型架构的详细图解（分解到单个 ML 模块）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "brayevalerien/Flux.1-Architecture-Diagram 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 87 --> 89
     line [88, 88]
 ```
 
-2026-11-30 88 → 2026-12-29 88（+0）
+2026-12-01 88 → 2026-12-31 88（+0）
 
 
 ---

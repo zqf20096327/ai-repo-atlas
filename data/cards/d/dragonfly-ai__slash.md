@@ -1,6 +1,6 @@
 # dragonfly-ai/slash
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 41 · Scala · Apache-2.0 · 推送 2026-07-03 · [GitHub](https://github.com/dragonfly-ai/slash) · [官网](https://dragonfly-ai.github.io/slash/) · 个人维护
 
 **Scala 线性代数与统计库，跨 JVM/Native/JS 平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dragonfly-ai/slash 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-30 41 → 2026-12-29 41（+0）
+2026-12-01 41 → 2026-12-31 41（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Prot10/boldflow
 
-⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Prot10/boldflow) · [官网](https://prot10.github.io/boldflow/) · 组织维护
+⭐ 4 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Prot10/boldflow) · [官网](https://prot10.github.io/boldflow/) · 组织维护
 
 **从 EEG 生成式重建 fMRI 功能连接的 PyTorch 模型**
 
@@ -40,6 +40,18 @@ BOLDFlow 的官方 PyTorch 实现，为 ICLR 2027 论文代码。模型以条件
 > L19: Official PyTorch implementation of BOLDFlow. One EEG window is compatible with many fMRI signals, and their average
 > L26:  A velocity field moves the starting points until the two regions are correlated 3. Let the regions shape each othe
 > L34: git clone https://github.com/Prot10/boldflow.git
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Prot10/boldflow 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

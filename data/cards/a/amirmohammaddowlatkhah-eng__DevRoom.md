@@ -42,6 +42,18 @@
 > L34: - a fast Python editor with completion, terminal and debugging,
 > L36: - an **autonomous agent** that can read/write files, run commands, search your code and search the web,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "amirmohammaddowlatkhah-eng/DevRoom 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 low · 依据 README sha `163f06bda4e7` · [字段定义](../../DATASET.md)*

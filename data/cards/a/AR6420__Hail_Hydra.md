@@ -1,6 +1,6 @@
 # AR6420/Hail_Hydra
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 53 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AR6420/Hail_Hydra) · [官网](https://www.npmjs.com/package/hail-hydra-cc) · 个人维护
 
 **为 Claude Code 等 AI 编码 CLI 提供 10 个分级 agent 的推测执行框架**
 
@@ -11,7 +11,7 @@ Hail Hydra 是面向 Claude Code、Gemini CLI、Codex CLI 和 GitHub Copilot CLI
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Hail Hydra 是面向 Claude Code、Gemini CLI、Codex CLI 和 GitHub Copilot CLI
 ```mermaid
 xychart-beta
     title "AR6420/Hail_Hydra 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-18", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-18", "2026-12-27", "2026-12-31"]
     y-axis "stars" 51 --> 55
     line [52, 53, 54, 53, 53]
 ```
 
-2026-11-30 52 → 2026-12-29 53（+1）
+2026-12-01 52 → 2026-12-31 53（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Wyatt-Happy/mcp-rag-agent
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Wyatt-Happy/mcp-rag-agent) · 个人维护 · 中文 README
+⭐ 48 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Wyatt-Happy/mcp-rag-agent) · 个人维护 · 中文 README
 
 **面向个人与研发团队的自托管 RAG+MCP 智能知识工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Wyatt-Happy/mcp-rag-agent 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 31 --> 48
-    line [32, 38, 41, 44, 45, 47]
+    title "Wyatt-Happy/mcp-rag-agent 星数(近 7 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 31 --> 49
+    line [32, 38, 41, 44, 45, 47, 48]
 ```
 
-2026-12-23 32 → 2026-12-30 47（+15）
+2026-12-23 32 → 2026-12-31 48（+16）
 
 
 ---

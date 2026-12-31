@@ -1,6 +1,6 @@
 # raminmohammadi/MLOps
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 308 · Jupyter Notebook · CC0-1.0 · 推送 2026-10-11 · [GitHub](https://github.com/raminmohammadi/MLOps) · [官网](https://www.mlwithramin.com/) · 组织维护
 
 **东北大学 MLOps 课程的实验与阅读材料仓库**
 
@@ -11,7 +11,7 @@ Northeastern University DADS 7305 MLOps 课程的教学资源仓库，收录课�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Northeastern University DADS 7305 MLOps 课程的教学资源仓库，收录课�
 ```mermaid
 xychart-beta
     title "raminmohammadi/MLOps 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 306 --> 309
     line [307, 308, 308]
 ```
 
-2026-11-30 307 → 2026-12-29 308（+1）
+2026-12-01 307 → 2026-12-31 308（+1）
 
 
 ---

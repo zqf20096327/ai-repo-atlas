@@ -1,6 +1,6 @@
 # AyeshAbuLehyeh/GeoFlow
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · Python · 推送 2026-10-13 · [GitHub](https://github.com/AyeshAbuLehyeh/GeoFlow) · 组织维护
 
 **CVPR'26 论文官方实现：细粒度跨视角地理定位框架**
 
@@ -45,12 +45,12 @@ GeoFlow（CVPR 2026）的官方训练与评估代码，将定位建模为迭代�
 ```mermaid
 xychart-beta
     title "AyeshAbuLehyeh/GeoFlow 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-30 14 → 2026-12-29 15（+1）
+2026-12-01 14 → 2026-12-31 15（+1）
 
 
 ---

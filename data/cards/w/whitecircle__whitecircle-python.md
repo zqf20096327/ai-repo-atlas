@@ -44,13 +44,13 @@ White Circle API 的官方 Python 客户端，同步与异步双客户端、类�
 
 ```mermaid
 xychart-beta
-    title "whitecircle/whitecircle-python 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 12 --> 16
-    line [13, 15, 15]
+    title "whitecircle/whitecircle-python 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
 ```
 
-2026-12-01 13 → 2026-12-30 15（+2）
+2026-12-02 15 → 2026-12-31 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ndnci/bragnan
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ndnci/bragnan) · [官网](https://www.bragnan.com) · 组织维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ndnci/bragnan) · [官网](https://www.bragnan.com) · 组织维护
 
 **自托管的私人 AI 助手：记忆、文件、任务、邮件、语音一站式**
 
@@ -39,6 +39,18 @@
 
 > L39: Bragnan is an assistant you host yourself. It remembers what matters to you, works with your
 > L42: to the model providers you connect: hosted ones with your own keys, or Ollama on your own
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ndnci/bragnan 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-30 3 → 2026-12-31 5（+2）
 
 
 ---

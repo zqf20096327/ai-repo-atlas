@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Simple-Attention-Sparsification
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 69 · Python · 推送 2026-09-14 · [GitHub](https://github.com/Tencent-Hunyuan/Simple-Attention-Sparsification) · 组织维护 · 中文 README
 
 **论文代码：可端到端优化上下文排序的门控稀疏注意力方法 SAS**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/Simple-Attention-Sparsification 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-30 69 → 2026-12-29 69（+0）
+2026-12-01 69 → 2026-12-31 69（+0）
 
 
 ---

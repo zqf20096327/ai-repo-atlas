@@ -1,6 +1,6 @@
 # Tahirpathan-AiLab/Machine_Learning_Model
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 25 · Python · 推送 2026-10-18 · [GitHub](https://github.com/Tahirpathan-AiLab/Machine_Learning_Model) · [官网](https://www.linkedin.com/in/tahirpathan/) · 个人维护
 
 **杠铃动作可穿戴传感器数据的特征工程流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Tahirpathan-AiLab/Machine_Learning_Model 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-30 24 → 2026-12-29 25（+1）
+2026-12-01 24 → 2026-12-31 25（+1）
 
 
 ---

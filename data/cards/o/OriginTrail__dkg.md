@@ -1,6 +1,6 @@
 # OriginTrail/dkg
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 142 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/OriginTrail/dkg) · [官网](https://origintrail.io) · 组织维护
 
 **给 AI agent 提供可共享、可验证的知识图谱记忆的节点软件**
 
@@ -11,7 +11,7 @@ OriginTrail DKG 以 Edge Node 形式为 agent 提供跨会话的知识图谱记�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ OriginTrail DKG 以 Edge Node 形式为 agent 提供跨会话的知识图谱记�
 ```mermaid
 xychart-beta
     title "OriginTrail/dkg 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-13", "2026-12-18", "2026-12-29"]
-    y-axis "stars" 132 --> 142
-    line [133, 134, 140, 141, 141]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-13", "2026-12-18", "2026-12-31"]
+    y-axis "stars" 132 --> 143
+    line [133, 134, 140, 141, 142]
 ```
 
-2026-11-22 133 → 2026-12-29 141（+8）
+2026-11-23 133 → 2026-12-31 142（+9）
 
 
 ---

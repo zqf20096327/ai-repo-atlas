@@ -1,6 +1,6 @@
 # google-deepmind/formal-imo
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 40 · Lean · Apache-2.0 · 推送 2026-04-23 · [GitHub](https://github.com/google-deepmind/formal-imo) · 组织维护
 
 **Google DeepMind 的 IMO 题目 Lean 形式化基准数据集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "google-deepmind/formal-imo 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 36 --> 40
-    line [37, 38, 39, 39]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-15", "2026-12-31"]
+    y-axis "stars" 36 --> 41
+    line [37, 38, 39, 40]
 ```
 
-2026-11-30 37 → 2026-12-29 39（+2）
+2026-12-01 37 → 2026-12-31 40（+3）
 
 
 ---

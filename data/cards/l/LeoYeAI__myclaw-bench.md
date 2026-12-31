@@ -1,6 +1,6 @@
 # LeoYeAI/myclaw-bench
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 224 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/LeoYeAI/myclaw-bench) · [官网](https://myclaw.ai) · 组织维护
 
 **评测哪些 LLM 运行 OpenClaw 表现最好的基准测试套件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LeoYeAI/myclaw-bench 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-31"]
     y-axis "stars" 222 --> 225
     line [223, 224, 224]
 ```
 
-2026-11-30 223 → 2026-12-29 224（+1）
+2026-12-01 223 → 2026-12-31 224（+1）
 
 
 ---

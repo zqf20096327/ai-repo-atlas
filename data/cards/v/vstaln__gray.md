@@ -1,6 +1,6 @@
 # vstaln/gray
 
-⭐ 32 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/vstaln/gray) · [官网](https://gray.alignment.id) · 个人维护
+⭐ 32 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/vstaln/gray) · [官网](https://gray.alignment.id) · 个人维护
 
 **终端编码 Agent：单 Rust 二进制，自选模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vstaln/gray 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-23", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-23", "2026-12-27", "2026-12-31"]
     y-axis "stars" 27 --> 33
     line [28, 29, 30, 32, 32]
 ```
 
-2026-12-01 28 → 2026-12-30 32（+4）
+2026-12-02 28 → 2026-12-31 32（+4）
 
 
 ---

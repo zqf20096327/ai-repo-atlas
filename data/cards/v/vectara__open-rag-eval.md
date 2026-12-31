@@ -1,6 +1,6 @@
 # vectara/open-rag-eval
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 428 · Python · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/vectara/open-rag-eval) · [官网](https://github.com/vectara/open-rag-eval) · 组织维护
 
 **开源 RAG 评测工具包：无需标准答案评估 RAG 质量**
 
@@ -11,7 +11,7 @@ Vectara 开源的 Python RAG 评测工具包，核心指标 UMBRELA 与 AutoNugg
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Vectara 开源的 Python RAG 评测工具包，核心指标 UMBRELA 与 AutoNugg
 ```mermaid
 xychart-beta
     title "vectara/open-rag-eval 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 427 --> 429
     line [428, 428]
 ```
 
-2026-11-30 428 → 2026-12-29 428（+0）
+2026-12-01 428 → 2026-12-31 428（+0）
 
 
 ---

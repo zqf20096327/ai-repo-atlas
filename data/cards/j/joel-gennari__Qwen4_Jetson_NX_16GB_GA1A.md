@@ -45,13 +45,13 @@ GA1A 是在无头 NVIDIA Jetson Orin NX 16 GB 上本地运行 Qwen4-35B-A3B IQ1_
 
 ```mermaid
 xychart-beta
-    title "joel-gennari/Qwen4_Jetson_NX_16GB_GA1A 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-30"]
+    title "joel-gennari/Qwen4_Jetson_NX_16GB_GA1A 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-12-18 3 → 2026-12-30 5（+2）
+2026-12-18 3 → 2026-12-31 5（+2）
 
 
 ---

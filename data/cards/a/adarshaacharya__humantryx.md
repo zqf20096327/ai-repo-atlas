@@ -1,6 +1,6 @@
 # adarshaacharya/humantryx
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 33 · TypeScript · MIT · 推送 2026-04-03 · [GitHub](https://github.com/adarshaacharya/humantryx) · [官网](https://humantryx.vercel.app) · 组织维护
 
 **AI 增强的开源人力资源管理系统：员工/考勤/假勤/薪酬一体化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "adarshaacharya/humantryx 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-31"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-11-30 32 → 2026-12-29 33（+1）
+2026-12-01 32 → 2026-12-31 33（+1）
 
 
 ---

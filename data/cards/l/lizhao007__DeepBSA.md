@@ -1,6 +1,6 @@
 # lizhao007/DeepBSA
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 24 · 推送 2026-05-15 · [GitHub](https://github.com/lizhao007/DeepBSA) · 组织维护 · 中文 README
 
 **混池分离分析（BSA）软件：用深度学习等7种算法定位复杂性状QTL**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lizhao007/DeepBSA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

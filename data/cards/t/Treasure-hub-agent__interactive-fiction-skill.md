@@ -1,6 +1,6 @@
 # Treasure-hub-agent/interactive-fiction-skill
 
-⭐ 46 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/Treasure-hub-agent/interactive-fiction-skill) · [官网](https://github.com/Treasure-hub-agent/interactive-fiction-skill) · 组织维护 · 中文 README
+⭐ 47 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/Treasure-hub-agent/interactive-fiction-skill) · [官网](https://github.com/Treasure-hub-agent/interactive-fiction-skill) · 组织维护 · 中文 README
 
 **装进 AI 助手的中文互动小说创作技能：你选，它写**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Treasure-hub-agent/interactive-fiction-skill 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 41 --> 47
-    line [42, 43, 44, 45, 46]
+    title "Treasure-hub-agent/interactive-fiction-skill 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-07", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 41 --> 48
+    line [42, 43, 44, 45, 46, 47]
 ```
 
-2026-12-01 42 → 2026-12-30 46（+4）
+2026-12-02 42 → 2026-12-31 47（+5）
 
 
 ---

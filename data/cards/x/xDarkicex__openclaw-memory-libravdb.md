@@ -1,6 +1,6 @@
 # xDarkicex/openclaw-memory-libravdb
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/xDarkicex/openclaw-memory-libravdb) · 个人维护
 
 **为 OpenClaw 提供本地持久记忆内核与上下文生命周期管理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xDarkicex/openclaw-memory-libravdb 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

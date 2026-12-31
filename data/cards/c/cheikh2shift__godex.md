@@ -1,6 +1,6 @@
 # cheikh2shift/godex
 
-⭐ 48 · Go · GPL-3.0 · 推送 2026-09-02 · [GitHub](https://github.com/cheikh2shift/godex) · 个人维护
+⭐ 47 · Go · GPL-3.0 · 推送 2026-09-02 · [GitHub](https://github.com/cheikh2shift/godex) · 个人维护
 
 **TUI 终端 AI 编程代理，接入多种 LLM 提供商**
 
@@ -46,12 +46,12 @@ GoDex 是用 Go 编写的终端 AI 编程代理，以 TUI 形式运行，支持�
 ```mermaid
 xychart-beta
     title "cheikh2shift/godex 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 47 --> 49
-    line [48, 48]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 46 --> 49
+    line [48, 47]
 ```
 
-2026-12-01 48 → 2026-12-30 48（+0）
+2026-12-02 48 → 2026-12-31 47（-1）
 
 
 ---

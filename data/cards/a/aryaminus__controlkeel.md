@@ -1,6 +1,6 @@
 # aryaminus/controlkeel
 
-⭐ 11 · Elixir · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/aryaminus/controlkeel) · [官网](https://controlkeel.com) · 个人维护
+⭐ 11 · Elixir · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/aryaminus/controlkeel) · [官网](https://controlkeel.com) · 个人维护
 
 **给 AI 编码 agent 提供治理控制面：校验输出、执行策略门禁**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aryaminus/controlkeel 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-01 11 → 2026-12-30 11（+0）
+2026-12-02 11 → 2026-12-31 11（+0）
 
 
 ---

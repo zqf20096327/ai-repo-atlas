@@ -1,6 +1,6 @@
 # NVIDIA/rumpelpod
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/NVIDIA/rumpelpod) · 组织维护
 
 **在容器中编排多个 LLM 编码 agent 并行工作的工具**
 
@@ -11,7 +11,7 @@ NVIDIA 维护的编排工具：在 Docker/Podman 容器或 Kubernetes pod 中管
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ NVIDIA 维护的编排工具：在 Docker/Podman 容器或 Kubernetes pod 中管
 ```mermaid
 xychart-beta
     title "NVIDIA/rumpelpod 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-30 25 → 2026-12-29 25（+0）
+2026-12-01 25 → 2026-12-31 25（+0）
 
 
 ---

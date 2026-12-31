@@ -1,6 +1,6 @@
 # ronitgupta138/Aero-Linux
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 76 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ronitgupta138/Aero-Linux) · [官网](https://ronitgupta138.github.io/Aero-Linux/) · 个人维护
 
 **面向系统与本地 AI 开发者的轻量 Linux 发行版**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ronitgupta138/Aero-Linux 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-23", "2026-12-31"]
     y-axis "stars" 73 --> 77
     line [74, 75, 76, 76]
 ```
 
-2026-11-30 74 → 2026-12-29 76（+2）
+2026-12-01 74 → 2026-12-31 76（+2）
 
 
 ---

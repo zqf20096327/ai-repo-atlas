@@ -1,6 +1,6 @@
 # WisdomShell/ADG
 
-⭐ 25 · Python · 推送 2026-04-14 · [GitHub](https://github.com/WisdomShell/ADG) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向科研的指令数据选择流水线：按答案散度给指令打分选子集**
 

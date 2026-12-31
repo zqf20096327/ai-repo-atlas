@@ -1,6 +1,6 @@
 # CrowKing63/ToastBar
 
-⭐ 54 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/CrowKing63/ToastBar) · [官网](https://crowking63.github.io/ToastBar/) · 个人维护
+⭐ 55 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/CrowKing63/ToastBar) · [官网](https://crowking63.github.io/ToastBar/) · 个人维护
 
 **Windows 划词弹出 AI 动作条：翻译/总结/改写/搜索**
 
@@ -47,12 +47,12 @@ Windows 托盘应用：全局监听鼠标与键盘，检测到文本选中后在
 ```mermaid
 xychart-beta
     title "CrowKing63/ToastBar 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-18", "2026-12-25", "2026-12-30"]
-    y-axis "stars" 51 --> 55
-    line [52, 53, 54, 54]
+    x-axis ["2026-12-05", "2026-12-18", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 51 --> 56
+    line [52, 53, 54, 55]
 ```
 
-2026-12-05 52 → 2026-12-30 54（+2）
+2026-12-05 52 → 2026-12-31 55（+3）
 
 
 ---

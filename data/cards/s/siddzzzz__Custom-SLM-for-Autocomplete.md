@@ -1,6 +1,6 @@
 # siddzzzz/Custom-SLM-for-Autocomplete
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/siddzzzz/Custom-SLM-for-Autocomplete) · 个人维护
 
 **从零实现的小型语言模型，用于句子自动补全**
 
@@ -11,7 +11,7 @@ Velocitext 是用 PyTorch 从零实现的 GPT 风格 Transformer decoder 小型�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -45,12 +45,12 @@ Velocitext 是用 PyTorch 从零实现的 GPT 风格 Transformer decoder 小型�
 ```mermaid
 xychart-beta
     title "siddzzzz/Custom-SLM-for-Autocomplete 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

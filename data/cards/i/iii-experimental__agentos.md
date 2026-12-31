@@ -45,13 +45,13 @@ AgentOS 是运行在 iii 引擎之上的 agent 系统：65 个窄域 worker（64
 
 ```mermaid
 xychart-beta
-    title "iii-experimental/agentos 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "iii-experimental/agentos 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 164 --> 167
-    line [165, 166]
+    line [165, 166, 166]
 ```
 
-2026-12-01 165 → 2026-12-30 166（+1）
+2026-12-02 165 → 2026-12-31 166（+1）
 
 
 ---

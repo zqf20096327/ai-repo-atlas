@@ -1,6 +1,6 @@
 # ddmms/ml-peg
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 75 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/ddmms/ml-peg) · [官网](https://ddmms.github.io/ml-peg/) · 组织维护
 
 **机器学习原子间势（MLIP）性能与外推能力的基准测试套件**
 
@@ -11,7 +11,7 @@ ML-PEG 提供 MLIP 基准测试工具链：通过 `ml_peg` CLI 运行 calc（计
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ ML-PEG 提供 MLIP 基准测试工具链：通过 `ml_peg` CLI 运行 calc（计
 ```mermaid
 xychart-beta
     title "ddmms/ml-peg 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
-    y-axis "stars" 72 --> 75
-    line [73, 74, 74]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
+    y-axis "stars" 72 --> 76
+    line [73, 74, 75]
 ```
 
-2026-11-30 73 → 2026-12-29 74（+1）
+2026-12-01 73 → 2026-12-31 75（+2）
 
 
 ---

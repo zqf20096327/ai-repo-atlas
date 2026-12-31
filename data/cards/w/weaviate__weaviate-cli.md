@@ -1,6 +1,6 @@
 # weaviate/weaviate-cli
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 32 · Python · BSD-3-Clause · 推送 2026-12-29 · [GitHub](https://github.com/weaviate/weaviate-cli) · 组织维护
 
 **Weaviate 向量数据库的命令行管理工具**
 
@@ -11,7 +11,7 @@ Python 编写的 CLI，用于从终端管理 Weaviate 向量数据库实例：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Python 编写的 CLI，用于从终端管理 Weaviate 向量数据库实例：�
 ```mermaid
 xychart-beta
     title "weaviate/weaviate-cli 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-30 32 → 2026-12-29 32（+0）
+2026-12-01 32 → 2026-12-31 32（+0）
 
 
 ---

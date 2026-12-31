@@ -1,6 +1,6 @@
 # torchsynth/torchsynth
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 388 · Python · Apache-2.0 · 推送 2026-02-16 · [GitHub](https://github.com/torchsynth/torchsynth) · [官网](https://torchsynth.rtfd.io/) · 组织维护
 
 **给音频 ML 研究者的 PyTorch 模块化合成器，GPU 可选、可微分**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "torchsynth/torchsynth 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 387 --> 389
     line [388, 388]
 ```
 
-2026-11-30 388 → 2026-12-29 388（+0）
+2026-12-01 388 → 2026-12-31 388（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # carey-bk/LiveCopilot
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 93 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/carey-bk/LiveCopilot) · [官网](https://carey-bk.github.io/LiveCopilot/) · 个人维护 · 中文 README
 
 **macOS 会议助手：实时转写、检索文档并流式给出建议回答**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "carey-bk/LiveCopilot 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-31"]
     y-axis "stars" 88 --> 94
     line [89, 91, 92, 93, 93]
 ```
 
-2026-11-30 89 → 2026-12-29 93（+4）
+2026-12-01 89 → 2026-12-31 93（+4）
 
 
 ---

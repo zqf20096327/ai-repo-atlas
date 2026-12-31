@@ -1,6 +1,6 @@
 # freakyflow/garminskill
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · Python · 推送 2026-02-11 · [GitHub](https://github.com/freakyflow/garminskill) · 个人维护
 
 **将 Garmin Connect 健康数据同步为 markdown 的 OpenClaw 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "freakyflow/garminskill 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 19（+0）
 
 
 ---

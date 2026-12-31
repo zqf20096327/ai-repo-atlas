@@ -1,6 +1,6 @@
 # dominikamann/ha-machine-learning-based-pv-forecast
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dominikamann/ha-machine-learning-based-pv-forecast) · 个人维护
 
 **让 Home Assistant 用自家历史学习光伏发电预测的集成**
 
@@ -11,7 +11,7 @@ Home Assistant 集成：读取用户已有的产量传感器历史（recorder �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Home Assistant 集成：读取用户已有的产量传感器历史（recorder �
 ```mermaid
 xychart-beta
     title "dominikamann/ha-machine-learning-based-pv-forecast 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 15]
 ```
 
-2026-11-30 12 → 2026-12-29 13（+1）
+2026-12-01 12 → 2026-12-31 15（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # GEEKOMOfficial/geekom-a9-mega-local-llm-benchmarks
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/GEEKOMOfficial/geekom-a9-mega-local-llm-benchmarks) · [官网](https://www.geekompc.com/geekom-a9-mega-mini-pc/) · 组织维护
 
 **GEEKOM A9 Mega 迷你主机的本地 LLM 实测基准数据集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GEEKOMOfficial/geekom-a9-mega-local-llm-benchmarks 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 9 --> 20
-    line [10, 12, 15, 16, 17, 18, 19, 19]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 9 --> 22
+    line [10, 12, 15, 16, 17, 18, 19, 21]
 ```
 
-2026-12-02 10 → 2026-12-29 19（+9）
+2026-12-02 10 → 2026-12-31 21（+11）
 
 
 ---

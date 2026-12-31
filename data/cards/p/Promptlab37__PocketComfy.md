@@ -1,6 +1,6 @@
 # Promptlab37/PocketComfy
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Kotlin · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/Promptlab37/PocketComfy) · 组织维护
 
 **自托管 ComfyUI 的 Android/网页客户端：文生视频、图像、音乐与 3D**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Promptlab37/PocketComfy 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-31"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-07 10 → 2026-12-29 11（+1）
+2026-12-07 10 → 2026-12-31 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # zhouchunpong/multi-view-3DGPR
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · Python · GPL-3.0 · 推送 2026-09-18 · [GitHub](https://github.com/zhouchunpong/multi-view-3DGPR) · [官网](https://arxiv.org/abs/2308.04779) · 个人维护
 
 **3D 探地雷达路基病害检测的多视图融合蒸馏框架与数据集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zhouchunpong/multi-view-3DGPR 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-30 23 → 2026-12-29 24（+1）
+2026-12-01 23 → 2026-12-31 24（+1）
 
 
 ---

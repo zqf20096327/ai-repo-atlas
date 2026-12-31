@@ -1,6 +1,6 @@
 # zhjai/agent-arena
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/zhjai/agent-arena) · [官网](https://github.com/zhjai/agent-arena) · 个人维护 · 中文 README
 
 **多智能体辩论技能：让 Codex 与 Claude Code 交叉评审代码决策**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhjai/agent-arena 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-16", "2026-12-22", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-16", "2026-12-22", "2026-12-26", "2026-12-31"]
     y-axis "stars" 20 --> 27
-    line [25, 26, 21, 22, 23, 23]
+    line [25, 26, 21, 22, 23, 24]
 ```
 
-2026-11-30 25 → 2026-12-29 23（-2）
+2026-12-01 25 → 2026-12-31 24（-1）
 
 
 ---

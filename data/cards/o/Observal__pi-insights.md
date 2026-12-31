@@ -1,6 +1,6 @@
 # Observal/pi-insights
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 63 · TypeScript · AGPL-3.0 · 推送 2026-05-27 · [GitHub](https://github.com/Observal/pi-insights) · [官网](https://www.npmjs.com/package/@observal/pi-insights) · 组织维护
 
 **Pi 编码代理的个人使用分析扩展：扫描会话生成洞察报告**
 
@@ -11,7 +11,7 @@ Observal 团队开发的 Pi coding agent 扩展，扫描用户的会话历史日
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Observal 团队开发的 Pi coding agent 扩展，扫描用户的会话历史日
 ```mermaid
 xychart-beta
     title "Observal/pi-insights 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-18", "2026-12-31"]
     y-axis "stars" 61 --> 64
     line [63, 62, 63, 63]
 ```
 
-2026-11-30 63 → 2026-12-29 63（+0）
+2026-12-01 63 → 2026-12-31 63（+0）
 
 
 ---

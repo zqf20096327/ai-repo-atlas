@@ -1,6 +1,6 @@
 # iammrduncan/thermite
 
-⭐ 128 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/iammrduncan/thermite) · [官网](https://usethermite.com) · 个人维护
+⭐ 130 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/iammrduncan/thermite) · [官网](https://usethermite.com) · 个人维护
 
 **在自有硬件上运行自主 agent 研究与优化的开源 harness**
 
@@ -46,12 +46,12 @@ Thermite 是一个自主研究 harness，由中心 Control 平台（账本、调
 ```mermaid
 xychart-beta
     title "iammrduncan/thermite 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-14", "2026-12-25", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 112 --> 129
-    line [113, 114, 119, 120, 121, 122, 123, 128]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-14", "2026-12-25", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 113 --> 131
+    line [114, 119, 120, 121, 122, 123, 128, 130]
 ```
 
-2026-12-01 113 → 2026-12-30 128（+15）
+2026-12-02 114 → 2026-12-31 130（+16）
 
 
 ---

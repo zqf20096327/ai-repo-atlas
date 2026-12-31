@@ -1,6 +1,6 @@
 # Stability-AI/SemanTok
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-10-01 · [GitHub](https://github.com/Stability-AI/SemanTok) · 组织维护
 
 **视频语义 tokenizer 推理与评测库：自回归视频生成研究者使用**
 
@@ -11,7 +11,7 @@ Stability AI 发布的 SemanTok 推理与评测代码库：提供 tokenizer 重�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Stability AI 发布的 SemanTok 推理与评测代码库：提供 tokenizer 重�
 ```mermaid
 xychart-beta
     title "Stability-AI/SemanTok 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-12", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2026-12-29 10（+0）
+2026-12-12 10 → 2026-12-31 10（+0）
 
 
 ---

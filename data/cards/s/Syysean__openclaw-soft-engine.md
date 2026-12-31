@@ -1,6 +1,6 @@
 # Syysean/openclaw-soft-engine
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-05-22 · [GitHub](https://github.com/Syysean/openclaw-soft-engine) · [官网](https://syysean.github.io/openclaw-soft-engine/) · 个人维护 · 中文 README
 
 **OpenClaw 的生产化部署模板：多专家模型路由与执行加固层**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Syysean/openclaw-soft-engine 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

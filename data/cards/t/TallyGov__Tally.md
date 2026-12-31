@@ -1,6 +1,6 @@
 # TallyGov/Tally
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 23 · TypeScript · 推送 2026-06-22 · [GitHub](https://github.com/TallyGov/Tally) · 组织维护
 
 **面向代币持有者的 Solana/DeFi 治理提案信号看板**
 
@@ -45,12 +45,12 @@ Tally 监听 Snapshot 与 Realms 上的治理提案，将提案文本与元数�
 ```mermaid
 xychart-beta
     title "TallyGov/Tally 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

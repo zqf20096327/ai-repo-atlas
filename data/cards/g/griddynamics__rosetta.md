@@ -1,6 +1,6 @@
 # griddynamics/rosetta
 
-⭐ 386 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/griddynamics/rosetta) · [官网](https://griddynamics.github.io/rosetta/) · 组织维护
+⭐ 386 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/griddynamics/rosetta) · [官网](https://griddynamics.github.io/rosetta/) · 组织维护
 
 **为 AI 编码 agent 提供团队级工程治理与上下文的框架**
 
@@ -45,13 +45,13 @@ Grid Dynamics 开源的工程治理与上下文框架：将团队的共享指令
 
 ```mermaid
 xychart-beta
-    title "griddynamics/rosetta 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-15", "2026-12-23", "2026-12-25", "2026-12-30"]
+    title "griddynamics/rosetta 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-15", "2026-12-23", "2026-12-25", "2026-12-30", "2026-12-31"]
     y-axis "stars" 381 --> 388
-    line [382, 383, 384, 385, 386, 385, 386, 387, 386]
+    line [382, 383, 384, 385, 386, 385, 386, 387, 386, 386]
 ```
 
-2026-12-01 382 → 2026-12-30 386（+4）
+2026-12-02 382 → 2026-12-31 386（+4）
 
 
 ---

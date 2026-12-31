@@ -1,6 +1,6 @@
 # brodysmith1/dylan-ipsum
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Svelte · 推送 2026-06-25 · [GitHub](https://github.com/brodysmith1/dylan-ipsum) · [官网](https://brody.fyi/tools/dylan-ipsum) · 个人维护
 
 **生成 Bob Dylan 歌词随机文本的占位文本生成器**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "brodysmith1/dylan-ipsum 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # mlsa-book/MLSA
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 24 · TeX · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mlsa-book/MLSA) · [官网](https://www.mlsabook.com) · 个人维护
 
 **生存分析机器学习的电子版教科书（免费开放阅读）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mlsa-book/MLSA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

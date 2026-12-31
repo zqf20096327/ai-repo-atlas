@@ -1,6 +1,6 @@
 # aasimansari1/market-regime-detection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 72 · Python · 推送 2026-12-27 · [GitHub](https://github.com/aasimansari1/market-regime-detection) · [官网](https://aasimansari1.github.io/market-regime-detection/) · 个人维护
 
 **用 NumPy 手写 HMM 检测 Nifty 50 市场波动状态的量化研究项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aasimansari1/market-regime-detection 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 71 --> 73
     line [72, 72]
 ```
 
-2026-12-28 72 → 2026-12-29 72（+0）
+2026-12-28 72 → 2026-12-31 72（+0）
 
 
 ---

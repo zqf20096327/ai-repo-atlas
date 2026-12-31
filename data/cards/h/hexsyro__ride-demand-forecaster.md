@@ -1,6 +1,6 @@
 # hexsyro/ride-demand-forecaster
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 32 · Jupyter Notebook · 推送 2026-12-21 · [GitHub](https://github.com/hexsyro/ride-demand-forecaster) · 个人维护
 
 **共享单车需求预测项目：对比四阶段特征工程的 RMSE**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hexsyro/ride-demand-forecaster 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
     y-axis "stars" 31 --> 34
     line [33, 32, 32]
 ```
 
-2026-11-30 33 → 2026-12-29 32（-1）
+2026-12-01 33 → 2026-12-31 32（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # aetna000/recall-relay
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/aetna000/recall-relay) · [官网](https://huggingface.co/datasets/atmem/recall-relay-leaderboard) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/aetna000/recall-relay) · [官网](https://huggingface.co/datasets/atmem/recall-relay-leaderboard) · 组织维护
 
 **AI 记忆系统开放排行榜：统一 50 题测准确性、速度与成本**
 
@@ -40,6 +40,18 @@
 > L3: **The open leaderboard for AI memory systems**
 > L22: ## Leaderboard
 > L57: ## The standard
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aetna000/recall-relay 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

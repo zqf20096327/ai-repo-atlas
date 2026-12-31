@@ -1,6 +1,6 @@
 # xiaohang007/SLICES
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 147 · Python · LGPL-2.1 · 推送 2026-11-09 · [GitHub](https://github.com/xiaohang007/SLICES) · [官网](https://www.nature.com/articles/s41467-023-42870-7) · 组织维护 · 中文 README
 
 **晶体结构字符串编码与逆设计材料生成工具**
 
@@ -11,7 +11,7 @@ SLICES 是一种可逆且不变的晶体结构字符串表示工具，支持晶�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | LGPL-2.1 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ SLICES 是一种可逆且不变的晶体结构字符串表示工具，支持晶�
 ```mermaid
 xychart-beta
     title "xiaohang007/SLICES 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 146 --> 148
     line [147, 147]
 ```
 
-2026-11-30 147 → 2026-12-29 147（+0）
+2026-12-01 147 → 2026-12-31 147（+0）
 
 
 ---

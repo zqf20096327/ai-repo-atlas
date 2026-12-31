@@ -42,6 +42,18 @@
 > L76: 面板 → 设置 → **聊天通道**，两条路：
 > L78: **① 本地 Ollama（默认，离线免费）**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qianqu99/whale-pet 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `11cc342c89b8` · [字段定义](../../DATASET.md)*

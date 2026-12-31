@@ -1,6 +1,6 @@
 # DaoyuanLi2816/delta-mfp-local-agents
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/DaoyuanLi2816/delta-mfp-local-agents) · [官网](https://openreview.net/forum?id=KAA8FR6fEq) · 个人维护
 
 **本地工具型 agent 失败轨迹的反事实重放诊断方法与工件**
 
@@ -11,7 +11,7 @@ ICML 2026 FAGEN workshop 论文配套仓库：给定失败轨迹，恢复已保�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ ICML 2026 FAGEN workshop 论文配套仓库：给定失败轨迹，恢复已保�
 ```mermaid
 xychart-beta
     title "DaoyuanLi2816/delta-mfp-local-agents 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-30 51 → 2026-12-29 51（+0）
+2026-12-01 51 → 2026-12-31 51（+0）
 
 
 ---

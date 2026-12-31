@@ -1,6 +1,6 @@
 # EC-DIGIT-CSIRC/openai-cti-summarizer
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 59 · Python · EUPL-1.2 · 推送 2026-08-03 · [GitHub](https://github.com/EC-DIGIT-CSIRC/openai-cti-summarizer) · 组织维护
 
 **将网络威胁情报报告摘要为结构化 schema 的 FastAPI 服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | EUPL-1.2 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "EC-DIGIT-CSIRC/openai-cti-summarizer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-30 59 → 2026-12-29 59（+0）
+2026-12-01 59 → 2026-12-31 59（+0）
 
 
 ---

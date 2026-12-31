@@ -1,6 +1,6 @@
 # burrellka/MyStrixHaloSetup
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 37 · 推送 2026-07-25 · [GitHub](https://github.com/burrellka/MyStrixHaloSetup) · 个人维护
 
 **面向非 ML 工程师的 Strix Halo 本地 LLM 搭建指南（8 步）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "burrellka/MyStrixHaloSetup 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-28", "2026-12-31"]
     y-axis "stars" 34 --> 38
     line [35, 36, 37, 37]
 ```
 
-2026-11-30 35 → 2026-12-29 37（+2）
+2026-12-01 35 → 2026-12-31 37（+2）
 
 
 ---

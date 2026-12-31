@@ -1,6 +1,6 @@
 # aws-samples/sample-deep-research-bedrock-agentcore
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 30 · Python · MIT-0 · 推送 2026-06-30 · [GitHub](https://github.com/aws-samples/sample-deep-research-bedrock-agentcore) · 组织维护
 
 **部署到 AWS 的深度研究 agent，产出多维研究报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT-0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aws-samples/sample-deep-research-bedrock-agentcore 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

@@ -39,6 +39,18 @@
 > L10: > :corn: 本项目专注于**人工智能大模型**及其在**工业领域**的应用，尤其是**功率预测**（风电/光伏/负荷预测）和 **AI+ 工业制造**（质量检测、设备预测性维护、智能排产等）。整理了大量学习笔记、论文、代码和
 > L16: > :sweet_potato: 欢迎 PR 和 issue，一起构建工业AI知识库。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "QInzhengk/Artificial-Intelligence-Large-Models 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `63da7c0abcff` · [字段定义](../../DATASET.md)*

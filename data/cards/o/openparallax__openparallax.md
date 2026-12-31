@@ -45,12 +45,12 @@ Go 实现的本地个人 AI agent，宣称遵循 Parallax 范式：LLM 推理进
 ```mermaid
 xychart-beta
     title "openparallax/openparallax 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-01 15 → 2026-12-30 15（+0）
+2026-12-02 15 → 2026-12-31 15（+0）
 
 
 ---

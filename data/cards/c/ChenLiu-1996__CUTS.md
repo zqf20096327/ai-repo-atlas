@@ -1,6 +1,6 @@
 # ChenLiu-1996/CUTS
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 45 · Python · NOASSERTION · 推送 2026-05-02 · [GitHub](https://github.com/ChenLiu-1996/CUTS) · [官网](https://arxiv.org/abs/2209.11359) · 组织维护
 
 **多粒度无监督医学图像分割的 PyTorch 框架（MICCAI 2024）**
 
@@ -11,7 +11,7 @@ Krishnaswamy Lab（Yale）发布的 CUTS 官方 PyTorch 实现，MICCAI 2024 论
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Krishnaswamy Lab（Yale）发布的 CUTS 官方 PyTorch 实现，MICCAI 2024 论
 ```mermaid
 xychart-beta
     title "ChenLiu-1996/CUTS 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 43 --> 46
     line [44, 45, 45]
 ```
 
-2026-11-30 44 → 2026-12-29 45（+1）
+2026-12-01 44 → 2026-12-31 45（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # liguge/Fault-diagnosis-for-small-samples-based-on-attention-mechanism
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 299 · Python · 推送 2026-05-25 · [GitHub](https://github.com/liguge/Fault-diagnosis-for-small-samples-based-on-attention-mechanism) · 个人维护 · 中文 README
 
 **论文代码：注意力机制的小样本旋转机械故障诊断（PyTorch）**
 
@@ -46,12 +46,12 @@ PyTorch 实现的论文代码库 DCA-BiGRU，对应论文《基于注意力机�
 ```mermaid
 xychart-beta
     title "liguge/Fault-diagnosis-for-small-samples-based-on-attention-mechanism 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-31"]
     y-axis "stars" 295 --> 300
     line [296, 297, 298, 299, 299]
 ```
 
-2026-11-30 296 → 2026-12-29 299（+3）
+2026-12-01 296 → 2026-12-31 299（+3）
 
 
 ---

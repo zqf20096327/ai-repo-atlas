@@ -1,6 +1,6 @@
 # yan-stone-computer/Nexcode
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/yan-stone-computer/Nexcode) · [官网](https://yan-stone-computer.github.io/nexcorework-site/) · 个人维护 · 中文 README
 
 **本地优先的智能体工作台：整合模型路由、记忆、工具审批**
 
@@ -11,7 +11,7 @@ NexCode 是本地优先的智能体工作台，将模型路由、文件与知识
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ NexCode 是本地优先的智能体工作台，将模型路由、文件与知识
 ```mermaid
 xychart-beta
     title "yan-stone-computer/Nexcode 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-28", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-28 17 → 2026-12-29 17（+0）
+2026-12-28 17 → 2026-12-31 17（+0）
 
 
 ---

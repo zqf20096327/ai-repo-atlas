@@ -1,6 +1,6 @@
 # jonathan-laurent/AlphaZero.jl
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 1,342 · Julia · MIT · 推送 2026-09-09 · [GitHub](https://github.com/jonathan-laurent/AlphaZero.jl) · [官网](https://jonathan-laurent.github.io/AlphaZero.jl/stable/) · 个人维护
 
 **Julia 编写的通用 AlphaZero 算法实现，供研究与教学训练游戏智能体**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jonathan-laurent/AlphaZero.jl 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-19", "2026-12-31"]
     y-axis "stars" 1339 --> 1343
     line [1340, 1341, 1342, 1342]
 ```
 
-2026-11-30 1,340 → 2026-12-29 1,342（+2）
+2026-12-01 1,340 → 2026-12-31 1,342（+2）
 
 
 ---

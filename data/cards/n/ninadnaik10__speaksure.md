@@ -1,6 +1,6 @@
 # ninadnaik10/speaksure
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/ninadnaik10/speaksure) · [官网](https://speaksure.ninadnaik.me) · 个人维护
 
 **给招聘者的 AI 行为面试系统：实时分析语音自信度并生成反馈**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ninadnaik10/speaksure 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-09", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-09 23 → 2026-12-29 23（+0）
+2026-12-09 23 → 2026-12-31 23（+0）
 
 
 ---

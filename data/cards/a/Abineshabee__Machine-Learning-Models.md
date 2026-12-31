@@ -1,6 +1,6 @@
 # Abineshabee/Machine-Learning-Models
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 46 · Jupyter Notebook · 推送 2026-03-08 · [GitHub](https://github.com/Abineshabee/Machine-Learning-Models) · 个人维护
 
 **机器学习练习仓库：多数据集的分类与预测实验集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Abineshabee/Machine-Learning-Models 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 44 --> 47
     line [45, 46, 46]
 ```
 
-2026-11-30 45 → 2026-12-29 46（+1）
+2026-12-01 45 → 2026-12-31 46（+1）
 
 
 ---

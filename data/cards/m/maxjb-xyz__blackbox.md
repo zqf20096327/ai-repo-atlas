@@ -1,6 +1,6 @@
 # maxjb-xyz/blackbox
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 75 · Go · AGPL-3.0 · 推送 2026-08-09 · [GitHub](https://github.com/maxjb-xyz/blackbox) · [官网](https://blackboxd.dev) · 个人维护
 
 **面向家庭实验室的自托管事件时间线与故障取证平台**
 
@@ -11,7 +11,7 @@ Go 编写的自托管事件关联平台：从 Docker 事件、配置文件变更
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Go 编写的自托管事件关联平台：从 Docker 事件、配置文件变更
 ```mermaid
 xychart-beta
     title "maxjb-xyz/blackbox 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
     y-axis "stars" 73 --> 76
     line [74, 75, 75]
 ```
 
-2026-11-30 74 → 2026-12-29 75（+1）
+2026-12-01 74 → 2026-12-31 75（+1）
 
 
 ---

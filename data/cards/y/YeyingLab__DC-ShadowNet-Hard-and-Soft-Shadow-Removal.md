@@ -1,6 +1,6 @@
 # YeyingLab/DC-ShadowNet-Hard-and-Soft-Shadow-Removal
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 256 · Python · 推送 2026-12-22 · [GitHub](https://github.com/YeyingLab/DC-ShadowNet-Hard-and-Soft-Shadow-Removal) · [官网](https://arxiv.org/abs/2207.10434) · 个人维护 · 中文 README
 
 **给研究者用的单图像硬/软阴影去除模型（ICCV 2021）**
 
@@ -46,12 +46,12 @@ ICCV 2021 论文 DC-ShadowNet 的官方代码库，从单张图像去除硬阴�
 ```mermaid
 xychart-beta
     title "YeyingLab/DC-ShadowNet-Hard-and-Soft-Shadow-Removal 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-31"]
     y-axis "stars" 255 --> 257
     line [256, 256]
 ```
 
-2026-12-23 256 → 2026-12-29 256（+0）
+2026-12-23 256 → 2026-12-31 256（+0）
 
 
 ---

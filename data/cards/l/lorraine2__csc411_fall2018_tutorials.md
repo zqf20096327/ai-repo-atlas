@@ -1,6 +1,6 @@
 # lorraine2/csc411_fall2018_tutorials
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 16 · Jupyter Notebook · MIT · 推送 2026-06-10 · [GitHub](https://github.com/lorraine2/csc411_fall2018_tutorials) · 组织维护
 
 **多伦多大学机器学习课程（CSC411/2515）教程资料合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "lorraine2/csc411_fall2018_tutorials 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

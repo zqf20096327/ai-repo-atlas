@@ -1,6 +1,6 @@
 # ppjian19/PhoreGen
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 42 · Python · MIT · 推送 2026-01-26 · [GitHub](https://github.com/ppjian19/PhoreGen) · [官网](https://phoregen.ddtmlab.org/) · 组织维护
 
 **面向药效团约束的 3D 分子生成框架，用于药物发现**
 
@@ -11,7 +11,7 @@ PhoreGen 是基于扩散去噪的药效团导向 3D 分子生成框架：给定�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ PhoreGen 是基于扩散去噪的药效团导向 3D 分子生成框架：给定�
 ```mermaid
 xychart-beta
     title "ppjian19/PhoreGen 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-30 42 → 2026-12-29 42（+0）
+2026-12-01 42 → 2026-12-31 42（+0）
 
 
 ---

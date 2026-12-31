@@ -1,6 +1,6 @@
 # CallmeTruong/Comic_Studio
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · 推送 2026-11-10 · [GitHub](https://github.com/CallmeTruong/Comic_Studio) · 个人维护
 
 **基于 LangGraph 与本地 Stable Diffusion 的自主漫画生成 agent**
 
@@ -46,12 +46,12 @@ ComicStudio 将一个创意转化为可编辑的漫画页：agent 工作流依�
 ```mermaid
 xychart-beta
     title "CallmeTruong/Comic_Studio 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 14（+1）
 
 
 ---

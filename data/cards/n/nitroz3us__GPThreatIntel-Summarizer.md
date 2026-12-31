@@ -1,6 +1,6 @@
 # nitroz3us/GPThreatIntel-Summarizer
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · HTML · 推送 2026-10-31 · [GitHub](https://github.com/nitroz3us/GPThreatIntel-Summarizer) · [官网](https://gp-threat-intel-summarizer.vercel.app/) · 个人维护
 
 **用 OpenAI GPT 自动摘要网络威胁情报（CTI）报告的工具**
 
@@ -45,12 +45,12 @@ Python 编写的 CTI 报告摘要工具：通过 BeautifulSoup 与 pdfplumber �
 ```mermaid
 xychart-beta
     title "nitroz3us/GPThreatIntel-Summarizer 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-30 21 → 2026-12-29 21（+0）
+2026-12-01 21 → 2026-12-31 21（+0）
 
 
 ---

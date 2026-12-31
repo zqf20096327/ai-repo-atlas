@@ -1,6 +1,6 @@
 # sandialabs/PyRIID
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · Python · BSD-3-Clause · 推送 2026-12-11 · [GitHub](https://github.com/sandialabs/PyRIID) · [官网](https://sandialabs.github.io/PyRIID/) · 组织维护
 
 **面向 ML 研究者的伽马光谱放射性同位素识别建模库**
 
@@ -11,7 +11,7 @@ Python 包，为基于机器学习的放射性同位素相关检测、识别与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Python 包，为基于机器学习的放射性同位素相关检测、识别与�
 ```mermaid
 xychart-beta
     title "sandialabs/PyRIID 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-12", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-12 18 → 2026-12-29 18（+0）
+2026-12-12 18 → 2026-12-31 18（+0）
 
 
 ---

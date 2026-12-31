@@ -1,6 +1,6 @@
 # gquthier/autonomous-shortform-facecam-editing
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/gquthier/autonomous-shortform-facecam-editing) · 个人维护
 
 **Claude Code 技能：把一段口播视频自动做成成片广告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gquthier/autonomous-shortform-facecam-editing 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-11-30 17 → 2026-12-29 18（+1）
+2026-12-01 17 → 2026-12-31 19（+2）
 
 
 ---

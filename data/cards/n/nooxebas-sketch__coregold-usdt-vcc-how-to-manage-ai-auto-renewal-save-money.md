@@ -1,6 +1,6 @@
 # nooxebas-sketch/coregold-usdt-vcc-how-to-manage-ai-auto-renewal-save-money
 
-⭐ 41 · 推送 2026-12-21 · [GitHub](https://github.com/nooxebas-sketch/coregold-usdt-vcc-how-to-manage-ai-auto-renewal-save-money) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 46 · 推送 2026-12-21 · [GitHub](https://github.com/nooxebas-sketch/coregold-usdt-vcc-how-to-manage-ai-auto-renewal-save-money) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 AI 工具订阅者的虚拟卡自动续费管理教程**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "nooxebas-sketch/coregold-usdt-vcc-how-to-manage-ai-auto-renewal-save-money 星数(近 4 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 7 --> 44
-    line [10, 25, 26, 41]
+    title "nooxebas-sketch/coregold-usdt-vcc-how-to-manage-ai-auto-renewal-save-money 星数(近 5 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 7 --> 49
+    line [10, 25, 26, 41, 46]
 ```
 
-2026-12-23 10 → 2026-12-30 41（+31）
+2026-12-23 10 → 2026-12-31 46（+36）
 
 
 ---

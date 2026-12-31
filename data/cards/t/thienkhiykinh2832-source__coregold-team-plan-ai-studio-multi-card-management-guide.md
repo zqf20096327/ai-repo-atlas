@@ -1,6 +1,6 @@
 # thienkhiykinh2832-source/coregold-team-plan-ai-studio-multi-card-management-guide
 
-⭐ 14 · 推送 2026-12-28 · [GitHub](https://github.com/thienkhiykinh2832-source/coregold-team-plan-ai-studio-multi-card-management-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 20 · 推送 2026-12-28 · [GitHub](https://github.com/thienkhiykinh2832-source/coregold-team-plan-ai-studio-multi-card-management-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 AI 工作室/跨境团队的 CoreGold 团队计划多卡管理教程**
 
@@ -40,6 +40,18 @@
 
 > L2: 3~10 人以上的 AI 工作室、研发团队或跨境电商公司，最怕员工拿个人卡垫付、月底报销混乱、一卡多用引发连坐。这篇教程教你用 CoreGold「团队计划」 搭起一套干净透明的多卡财务体系。
 > L12: ### 二、CoreGold 团队多卡搭建 4 步实操
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thienkhiykinh2832-source/coregold-team-plan-ai-studio-multi-card-management-guide 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 13 --> 21
+    line [14, 20]
+```
+
+2026-12-30 14 → 2026-12-31 20（+6）
 
 
 ---

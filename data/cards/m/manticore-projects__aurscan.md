@@ -1,6 +1,6 @@
 # manticore-projects/aurscan
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 166 · Go · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/manticore-projects/aurscan) · [官网](https://manticore-projects.com/aurscan/README.html) · 组织维护
 
 **AUR 包安装前的恶意 PKGBUILD 扫描器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "manticore-projects/aurscan 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-19", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-19", "2026-12-25", "2026-12-31"]
     y-axis "stars" 163 --> 168
-    line [166, 165, 164, 165, 166, 167, 167]
+    line [166, 165, 164, 165, 166, 167, 166]
 ```
 
-2026-11-30 166 → 2026-12-29 167（+1）
+2026-12-01 166 → 2026-12-31 166（+0）
 
 
 ---

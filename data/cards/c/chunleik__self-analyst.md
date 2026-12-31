@@ -1,6 +1,6 @@
 # chunleik/self-analyst
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 14 · Java · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/chunleik/self-analyst) · [官网](https://chunleik.github.io/self-analyst/) · 个人维护 · 中文 README
 
 **本地优先的个人活动记录分析桌面应用，接模型总结提问**
 
@@ -11,7 +11,7 @@ Tauri/Java 桌面应用，本地记录前台应用、窗口标题与活动时间
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Tauri/Java 桌面应用，本地记录前台应用、窗口标题与活动时间
 ```mermaid
 xychart-beta
     title "chunleik/self-analyst 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-12-16", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-12-16 12 → 2026-12-29 13（+1）
+2026-12-16 12 → 2026-12-31 14（+2）
 
 
 ---

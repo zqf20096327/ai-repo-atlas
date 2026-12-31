@@ -1,6 +1,6 @@
 # juliennonin/variational-gaussian-mixture
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 16 · Python · 推送 2026-12-05 · [GitHub](https://github.com/juliennonin/variational-gaussian-mixture) · 个人维护
 
 **变分贝叶斯高斯混合模型的Python实现与对比**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "juliennonin/variational-gaussian-mixture 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-29"]
+    x-axis ["2026-12-06", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-06 16 → 2026-12-29 16（+0）
+2026-12-06 16 → 2026-12-31 16（+0）
 
 
 ---

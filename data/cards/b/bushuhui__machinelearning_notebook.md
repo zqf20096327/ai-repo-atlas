@@ -1,6 +1,6 @@
 # bushuhui/machinelearning_notebook
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 15 · Jupyter Notebook · GPL-2.0 · 推送 2026-03-20 · [GitHub](https://github.com/bushuhui/machinelearning_notebook) · 个人维护 · 中文 README
 
 **机器学习课程教学笔记库：Python 到深度学习全覆盖**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "bushuhui/machinelearning_notebook 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # kanaworksai-hue/kirapaint
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/kanaworksai-hue/kirapaint) · [官网](https://x.com/KanaWorks_AI) · 组织维护
 
 **Blender 插件：把任意 3D 模型转为闪亮绘画风 2.5D**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kanaworksai-hue/kirapaint 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-28", "2026-12-31"]
     y-axis "stars" 8 --> 12
     line [9, 10, 11, 11]
 ```
 
-2026-11-30 9 → 2026-12-29 11（+2）
+2026-12-01 9 → 2026-12-31 11（+2）
 
 
 ---

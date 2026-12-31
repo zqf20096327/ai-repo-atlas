@@ -1,6 +1,6 @@
 # andrew-shwetzer/recruiter-plugin
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Python · 推送 2026-04-28 · [GitHub](https://github.com/andrew-shwetzer/recruiter-plugin) · 个人维护
 
 **面向招聘者的 Claude Code 插件：22 个招聘技能装进终端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "andrew-shwetzer/recruiter-plugin 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-19", "2026-12-31"]
     y-axis "stars" 17 --> 22
     line [18, 19, 20, 21, 21]
 ```
 
-2026-11-30 18 → 2026-12-29 21（+3）
+2026-12-01 18 → 2026-12-31 21（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # MHKhan50/medical-document-explainer-agents
 
-⭐ 8 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/MHKhan50/medical-document-explainer-agents) · 个人维护
+⭐ 9 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/MHKhan50/medical-document-explainer-agents) · 个人维护
 
 **本地多智能体助手：用通俗语言解释医疗文档并准备问诊问题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MHKhan50/medical-document-explainer-agents 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 5 --> 9
-    line [6, 8, 8]
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 5 --> 10
+    line [6, 8, 9]
 ```
 
-2026-12-26 6 → 2026-12-30 8（+2）
+2026-12-26 6 → 2026-12-31 9（+3）
 
 
 ---

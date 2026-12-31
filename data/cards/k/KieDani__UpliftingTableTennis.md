@@ -1,6 +1,6 @@
 # KieDani/UpliftingTableTennis
 
-⭐ 55 · Python · GPL-3.0 · 推送 2026-02-06 · [GitHub](https://github.com/KieDani/UpliftingTableTennis) · [官网](https://kiedani.github.io/WACV2026/) · 组织维护
+⭐ 56 · Python · GPL-3.0 · 推送 2026-02-06 · [GitHub](https://github.com/KieDani/UpliftingTableTennis) · [官网](https://kiedani.github.io/WACV2026/) · 组织维护
 
 **乒乓球 3D 轨迹与旋转估计的论文官方实现**
 
@@ -46,12 +46,12 @@ WACV 2026 论文 Uplifting Table Tennis 的官方代码：从单目视频出发�
 ```mermaid
 xychart-beta
     title "KieDani/UpliftingTableTennis 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-17", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 51 --> 56
-    line [52, 53, 54, 55, 55]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-17", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 51 --> 57
+    line [52, 53, 54, 55, 56]
 ```
 
-2026-12-01 52 → 2026-12-30 55（+3）
+2026-12-02 52 → 2026-12-31 56（+4）
 
 
 ---

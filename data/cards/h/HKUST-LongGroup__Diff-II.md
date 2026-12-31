@@ -1,6 +1,6 @@
 # HKUST-LongGroup/Diff-II
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 31 · Python · 推送 2026-08-22 · [GitHub](https://github.com/HKUST-LongGroup/Diff-II) · [官网](https://arxiv.org/pdf/2408.16266) · 组织维护
 
 **CVPR 2025 扩散模型图像增广方法的 PyTorch 实现**
 
@@ -45,12 +45,12 @@ Diff-II（Inversion Circle Interpolation）的官方 PyTorch 实现，为 CVPR 2
 ```mermaid
 xychart-beta
     title "HKUST-LongGroup/Diff-II 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-30 31 → 2026-12-29 31（+0）
+2026-12-01 31 → 2026-12-31 31（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/OMS-Auditd-Plugin
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 29 · C++ · NOASSERTION · 推送 2026-08-20 · [GitHub](https://github.com/microsoft/OMS-Auditd-Plugin) · 组织维护
 
 **将 Linux auditd 审计事件转发至 OMS Agent 的插件**
 
@@ -11,7 +11,7 @@ Auditd 插件，读取 Linux 审计事件并转发给 OMS Agent for Linux，用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ Auditd 插件，读取 Linux 审计事件并转发给 OMS Agent for Linux，用�
 ```mermaid
 xychart-beta
     title "microsoft/OMS-Auditd-Plugin 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-30 29 → 2026-12-29 29（+0）
+2026-12-01 29 → 2026-12-31 29（+0）
 
 
 ---

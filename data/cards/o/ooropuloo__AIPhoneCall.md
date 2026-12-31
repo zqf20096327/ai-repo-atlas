@@ -1,6 +1,6 @@
 # ooropuloo/AIPhoneCall
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/ooropuloo/AIPhoneCall) · 个人维护 · 中文 README
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/ooropuloo/AIPhoneCall) · 个人维护 · 中文 README
 
 **给手机用户：让 AI 经蓝牙免持代打电话与代接来电**
 
@@ -40,6 +40,18 @@
 > L5: 把一台小裝置當成手機的藍牙免持裝置（HFP），通話聲音即時接到雲端語音 AI，讓 AI：
 > L46:   pi <-- "WebSocket 即時語音" --> ai["☁️ 雲端語音 AI"]
 > L7: - **代打電話**：你說「幫我打給 XXX 問明天幾點開門」，AI 撥號、對話、掛斷，整理結果給你。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ooropuloo/AIPhoneCall 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 12
+    line [5, 11]
+```
+
+2026-12-30 5 → 2026-12-31 11（+6）
 
 
 ---

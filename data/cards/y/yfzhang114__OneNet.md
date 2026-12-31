@@ -1,6 +1,6 @@
 # yfzhang114/OneNet
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 129 · Python · 推送 2026-05-25 · [GitHub](https://github.com/yfzhang114/OneNet) · 个人维护
 
 **面向概念漂移的在线时间序列预测模型（NeurIPS 2023 官方实现）**
 
@@ -45,12 +45,12 @@ OneNet 论文的 PyTorch 官方实现，同时包含 Detect-then-Adapt（D3A）�
 ```mermaid
 xychart-beta
     title "yfzhang114/OneNet 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 127 --> 129
-    line [128, 128]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 127 --> 130
+    line [128, 129]
 ```
 
-2026-11-30 128 → 2026-12-29 128（+0）
+2026-12-01 128 → 2026-12-31 129（+1）
 
 
 ---

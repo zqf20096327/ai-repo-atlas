@@ -1,6 +1,6 @@
 # CezaryChodun/FreeLLM
 
-⭐ 35 · Go · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/CezaryChodun/FreeLLM) · 个人维护
+⭐ 35 · Go · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/CezaryChodun/FreeLLM) · 个人维护
 
 **在多家 LLM 免费额度间自动路由请求的 LiteLLM 代理**
 
@@ -40,6 +40,18 @@
 > L13: FreeLLM is an open-source proxy that lets you use large language models **completely free** by leveraging the free 
 > L18: - **OpenAI-compatible API** – FreeLLM exposes standard OpenAI-compatible endpoints. Any tool, library, or agent tha
 > L88: - **litellm** – LLM gateway (port 4000)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CezaryChodun/FreeLLM 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
+```
+
+2026-12-30 35 → 2026-12-31 35（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Adashuai5/awesome-financial-freedom 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    title "Adashuai5/awesome-financial-freedom 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
     y-axis "stars" 17 --> 20
-    line [19, 18]
+    line [19, 18, 18]
 ```
 
-2026-12-01 19 → 2026-12-30 18（-1）
+2026-12-02 19 → 2026-12-31 18（-1）
 
 
 ---

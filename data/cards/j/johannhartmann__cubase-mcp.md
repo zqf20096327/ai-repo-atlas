@@ -1,6 +1,6 @@
 # johannhartmann/cubase-mcp
 
-⭐ 20 · C++ · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/johannhartmann/cubase-mcp) · [官网](https://johannhartmann.github.io/cubase-mcp/) · 组织维护
+⭐ 23 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/johannhartmann/cubase-mcp) · [官网](https://johannhartmann.github.io/cubase-mcp/) · 组织维护
 
 **让 AI 助手直接编辑 Cubase 工程的 MCP 扩展**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "johannhartmann/cubase-mcp 星数(近 8 点)"
-    x-axis ["2026-12-17", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 3 --> 21
-    line [4, 5, 6, 8, 9, 12, 13, 20]
+    title "johannhartmann/cubase-mcp 星数(近 9 点)"
+    x-axis ["2026-12-17", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 24
+    line [4, 5, 6, 8, 9, 12, 13, 20, 23]
 ```
 
-2026-12-17 4 → 2026-12-30 20（+16）
+2026-12-17 4 → 2026-12-31 23（+19）
 
 
 ---

@@ -1,6 +1,6 @@
 # MakazhanAlpamys/NASA-Exoplanet-Detection-AI
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · 推送 2026-12-24 · [GitHub](https://github.com/MakazhanAlpamys/NASA-Exoplanet-Detection-AI) · 个人维护
 
 **从 NASA 开普勒/K2/TESS 数据中检测系外行星候选的 ML 系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MakazhanAlpamys/NASA-Exoplanet-Detection-AI 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-25", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-25 10 → 2026-12-29 10（+0）
+2026-12-25 10 → 2026-12-31 10（+0）
 
 
 ---

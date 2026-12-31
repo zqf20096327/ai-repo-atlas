@@ -1,6 +1,6 @@
 # PrzemekSkw/imagemagick-webui
 
-⭐ 143 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/PrzemekSkw/imagemagick-webui) · 个人维护
+⭐ 142 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/PrzemekSkw/imagemagick-webui) · 个人维护
 
 **ImageMagick 的 Web 图形界面，含 AI 抠图与批量处理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PrzemekSkw/imagemagick-webui 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 142 --> 144
-    line [143, 143]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 141 --> 144
+    line [143, 142]
 ```
 
-2026-12-01 143 → 2026-12-30 143（+0）
+2026-12-02 143 → 2026-12-31 142（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # jordan-jakisa/blogger
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 83 · Python · MIT · 推送 2026-06-16 · [GitHub](https://github.com/jordan-jakisa/blogger) · [官网](https://ai-blog-post-generator.streamlit.app/) · 个人维护
 
 **基于搜索与 LLM 自动生成 SEO 博客文章的 agent 应用**
 
@@ -11,7 +11,7 @@ Python 脚本加 Streamlit 界面的博客写作 agent：按关键词调用 Duck
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Python 脚本加 Streamlit 界面的博客写作 agent：按关键词调用 Duck
 ```mermaid
 xychart-beta
     title "jordan-jakisa/blogger 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 82 --> 85
     line [84, 83, 83]
 ```
 
-2026-11-30 84 → 2026-12-29 83（-1）
+2026-12-01 84 → 2026-12-31 83（-1）
 
 
 ---

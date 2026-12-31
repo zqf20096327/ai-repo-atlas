@@ -1,6 +1,6 @@
 # MoTahaAboHeiba/EduMate-RAG
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · 推送 2026-09-06 · [GitHub](https://github.com/MoTahaAboHeiba/EduMate-RAG) · [官网](https://mo-taha-aboheiba-edumate-rag.hf.space) · 个人维护
 
 **面向大学课程教材的 RAG 问答微服务，回答带来源归属**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MoTahaAboHeiba/EduMate-RAG 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-31"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-30 13 → 2026-12-29 14（+1）
+2026-12-01 13 → 2026-12-31 14（+1）
 
 
 ---

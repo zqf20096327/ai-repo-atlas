@@ -1,6 +1,6 @@
 # hu-haibin/ComfyUI-ModelFinder
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 46 · Python · 推送 2026-07-19 · [GitHub](https://github.com/hu-haibin/ComfyUI-ModelFinder) · 个人维护 · 中文 README
 
 **扫描 ComfyUI 工作流查找缺失模型的旧版 Python 工具**
 
@@ -43,12 +43,12 @@ Python/Tkinter 编写的独立工具：扫描 ComfyUI 工作流 JSON 提取引�
 ```mermaid
 xychart-beta
     title "hu-haibin/ComfyUI-ModelFinder 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-30 46 → 2026-12-29 46（+0）
+2026-12-01 46 → 2026-12-31 46（+0）
 
 
 ---

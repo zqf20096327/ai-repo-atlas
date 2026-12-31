@@ -1,6 +1,6 @@
 # seba2390/pistachio
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/seba2390/pistachio) · [官网](https://seba2390.github.io/pistachio/) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/seba2390/pistachio) · [官网](https://seba2390.github.io/pistachio/) · 个人维护
 
 **pi 编码代理的原生桌面客户端：一键部署本地模型与语音/图像/文档功能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "seba2390/pistachio 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-25", "2026-12-30"]
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-31"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-23 3 → 2026-12-30 4（+1）
+2026-12-23 3 → 2026-12-31 4（+1）
 
 
 ---

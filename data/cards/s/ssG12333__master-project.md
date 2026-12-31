@@ -1,6 +1,6 @@
 # ssG12333/master-project
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · 推送 2026-06-25 · [GitHub](https://github.com/ssG12333/master-project) · 个人维护 · 中文 README
 
 **研究生个人作品集：整理 CV/RL/NLP 等方向的项目源码与文档**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ssG12333/master-project 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-24", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-24 10 → 2026-12-29 10（+0）
+2026-12-24 10 → 2026-12-31 10（+0）
 
 
 ---

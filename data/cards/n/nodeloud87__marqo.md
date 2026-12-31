@@ -1,6 +1,6 @@
 # nodeloud87/marqo
 
-⭐ 500 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/nodeloud87/marqo) · [官网](https://nodeloud87.github.io/marqo/) · 组织维护
+⭐ 567 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/nodeloud87/marqo) · [官网](https://nodeloud87.github.io/marqo/) · 组织维护
 
 **为文本与图像搜索场景提供向量与混合检索的 tensor 搜索引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nodeloud87/marqo 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 0 --> 545
-    line [44, 174, 251, 367, 433, 500]
+    title "nodeloud87/marqo 星数(近 7 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 619
+    line [44, 174, 251, 367, 433, 500, 567]
 ```
 
-2026-12-24 44 → 2026-12-30 500（+456）
+2026-12-24 44 → 2026-12-31 567（+523）
 
 
 ---

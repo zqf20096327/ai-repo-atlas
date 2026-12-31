@@ -1,6 +1,6 @@
 # dsers/dsers-mcp-server
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 23 · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/dsers/dsers-mcp-server) · [官网](https://smithery.ai/servers/dsers/mcp-server) · 组织维护 · 中文 README
 
 **DSers 官方 MCP 服务器：让 AI 助手代管铺货与订单**
 
@@ -11,7 +11,7 @@ DSers 官方提供的远程 MCP 服务器文档与元数据仓库（不含后端
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ DSers 官方提供的远程 MCP 服务器文档与元数据仓库（不含后端
 ```mermaid
 xychart-beta
     title "dsers/dsers-mcp-server 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-16", "2026-12-31"]
     y-axis "stars" 19 --> 24
     line [20, 22, 23, 23]
 ```
 
-2026-11-30 20 → 2026-12-29 23（+3）
+2026-12-01 20 → 2026-12-31 23（+3）
 
 
 ---

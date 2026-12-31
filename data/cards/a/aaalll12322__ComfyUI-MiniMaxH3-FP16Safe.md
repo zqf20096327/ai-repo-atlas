@@ -1,6 +1,6 @@
 # aaalll12322/ComfyUI-MiniMaxH3-FP16Safe
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/aaalll12322/ComfyUI-MiniMaxH3-FP16Safe) · 个人维护 · 中文 README
 
 **让 MiniMax H3 在 V100 等 fp16 硬件上稳定快速出图/出视频的 ComfyUI 插件**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点，针对官方仅支持 bf16/fp32 的 MiniMax H3 视频�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ ComfyUI 自定义节点，针对官方仅支持 bf16/fp32 的 MiniMax H3 视频�
 ```mermaid
 xychart-beta
     title "aaalll12322/ComfyUI-MiniMaxH3-FP16Safe 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-12", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-12", "2026-12-16", "2026-12-31"]
     y-axis "stars" 23 --> 26
     line [24, 25, 24, 24]
 ```
 
-2026-11-30 24 → 2026-12-29 24（+0）
+2026-12-01 24 → 2026-12-31 24（+0）
 
 
 ---

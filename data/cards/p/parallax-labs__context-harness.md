@@ -1,6 +1,6 @@
 # parallax-labs/context-harness
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 45 · Rust · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/parallax-labs/context-harness) · 组织维护
 
 **本地优先的知识摄取与检索运行时，服务 Cursor/Claude 等 AI 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "parallax-labs/context-harness 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
     y-axis "stars" 43 --> 46
     line [44, 45, 45]
 ```
 
-2026-11-30 44 → 2026-12-29 45（+1）
+2026-12-01 44 → 2026-12-31 45（+1）
 
 
 ---

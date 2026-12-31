@@ -1,6 +1,6 @@
 # EndlessBlueWJL/schengen-visa-guide
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 34 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/EndlessBlueWJL/schengen-visa-guide) · 个人维护 · 中文 README
 
 **面向中国护照持有者的申根签证 AI Agent 技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EndlessBlueWJL/schengen-visa-guide 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-17", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-17", "2026-12-31"]
     y-axis "stars" 33 --> 36
     line [34, 35, 34, 34]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-31 34（+0）
 
 
 ---

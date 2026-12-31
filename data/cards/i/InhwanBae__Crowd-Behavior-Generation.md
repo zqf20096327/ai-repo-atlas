@@ -1,6 +1,6 @@
 # InhwanBae/Crowd-Behavior-Generation
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 54 · Python · MIT · 推送 2026-07-21 · [GitHub](https://github.com/InhwanBae/Crowd-Behavior-Generation) · [官网](https://ihbae.com/publication/crowdes/) · 组织维护
 
 **CVPR 2025 论文代码：从单张场景图生成持续人群轨迹**
 
@@ -11,7 +11,7 @@ Continuous Locomotive Crowd Behavior Generation（CVPR 2025）官方实现，含
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Continuous Locomotive Crowd Behavior Generation（CVPR 2025）官方实现，含
 ```mermaid
 xychart-beta
     title "InhwanBae/Crowd-Behavior-Generation 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-30 54 → 2026-12-29 54（+0）
+2026-12-01 54 → 2026-12-31 54（+0）
 
 
 ---

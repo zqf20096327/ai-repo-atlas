@@ -1,6 +1,6 @@
 # edtpui/essayharness
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/edtpui/essayharness) · 个人维护
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/edtpui/essayharness) · 个人维护
 
 **为申请者从本地经历库起草有依据的文书**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "edtpui/essayharness 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-30"]
+    x-axis ["2026-12-04", "2026-12-31"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-30 3（+0）
+2026-12-04 3 → 2026-12-31 3（+0）
 
 
 ---

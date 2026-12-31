@@ -1,6 +1,6 @@
 # Vvkmnn/claude-historian-mcp
 
-⭐ 182 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/Vvkmnn/claude-historian-mcp) · [官网](https://www.npmjs.com/package/claude-historian-mcp) · 个人维护
+⭐ 183 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/Vvkmnn/claude-historian-mcp) · [官网](https://www.npmjs.com/package/claude-historian-mcp) · 个人维护
 
 **搜索 Claude Code 对话历史的 MCP 服务器，本地零依赖**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Vvkmnn/claude-historian-mcp 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-21", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 179 --> 183
-    line [180, 181, 182, 182]
+    x-axis ["2026-12-02", "2026-12-21", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 179 --> 184
+    line [180, 181, 182, 183]
 ```
 
-2026-12-01 180 → 2026-12-30 182（+2）
+2026-12-02 180 → 2026-12-31 183（+3）
 
 
 ---

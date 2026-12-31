@@ -1,6 +1,6 @@
 # rishabhsingh971/Virtual-Eye
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 33 · Java · 推送 2026-05-17 · [GitHub](https://github.com/rishabhsingh971/Virtual-Eye) · 个人维护
 
 **帮助视障人士的安卓应用：文字/货币识别与翻译**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rishabhsingh971/Virtual-Eye 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-11-30 32 → 2026-12-29 33（+1）
+2026-12-01 32 → 2026-12-31 33（+1）
 
 
 ---

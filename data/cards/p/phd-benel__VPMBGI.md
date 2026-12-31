@@ -1,6 +1,6 @@
 # phd-benel/VPMBGI
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 10 · 推送 2026-12-16 · [GitHub](https://github.com/phd-benel/VPMBGI) · [官网](https://link.springer.com/chapter/10.1007/978-3-031-54318-0_27) · 组织维护 · 中文 README
 
 **给输电线路巡检研究者提供越南公开破损玻璃绝缘子检测数据集**
 
@@ -45,12 +45,12 @@ VPMBGI 是面向高压输电线路巡检的公开数据集，从多个越南公�
 ```mermaid
 xychart-beta
     title "phd-benel/VPMBGI 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-18", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-18 10 → 2026-12-29 10（+0）
+2026-12-18 10 → 2026-12-31 10（+0）
 
 
 ---

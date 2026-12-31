@@ -1,6 +1,6 @@
 # business-science/modeltime
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 587 · R · NOASSERTION · 推送 2026-01-30 · [GitHub](https://github.com/business-science/modeltime) · [官网](https://business-science.github.io/modeltime/) · 组织维护
 
 **R 语言时间序列预测统一框架：机器学习与经典模型并用**
 
@@ -11,7 +11,7 @@ R 包，为时间序列建模与预测提供统一基础设施：在 tidymodels 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ R 包，为时间序列建模与预测提供统一基础设施：在 tidymodels 
 ```mermaid
 xychart-beta
     title "business-science/modeltime 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-31"]
     y-axis "stars" 585 --> 588
     line [586, 587, 587]
 ```
 
-2026-11-30 586 → 2026-12-29 587（+1）
+2026-12-01 586 → 2026-12-31 587（+1）
 
 
 ---

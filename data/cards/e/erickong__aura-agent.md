@@ -1,6 +1,6 @@
 # erickong/aura-agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 48 · Python · 推送 2026-05-25 · [GitHub](https://github.com/erickong/aura-agent) · 个人维护
 
 **面向长时任务的自主任务编排器，Docker 隔离执行子任务**
 
@@ -45,12 +45,12 @@ Aura 是一个自主任务编排器：将 Markdown 目标分解为子任务树�
 ```mermaid
 xychart-beta
     title "erickong/aura-agent 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 47 --> 50
     line [49, 48, 48]
 ```
 
-2026-11-30 49 → 2026-12-29 48（-1）
+2026-12-01 49 → 2026-12-31 48（-1）
 
 
 ---

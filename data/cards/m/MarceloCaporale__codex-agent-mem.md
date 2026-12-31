@@ -1,6 +1,6 @@
 # MarceloCaporale/codex-agent-mem
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 43 · Python · Apache-2.0 · 推送 2026-05-07 · [GitHub](https://github.com/MarceloCaporale/codex-agent-mem) · [官网](https://marcelocaporale.github.io/codex-agent-mem/) · 个人维护 · 中文 README
 
 **本地优先的 MCP 记忆层：为 AI 编码代理保存可审计项目记忆**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MarceloCaporale/codex-agent-mem 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-31"]
     y-axis "stars" 41 --> 44
     line [42, 43, 43]
 ```
 
-2026-11-30 42 → 2026-12-29 43（+1）
+2026-12-01 42 → 2026-12-31 43（+1）
 
 
 ---

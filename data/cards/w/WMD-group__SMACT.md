@@ -1,6 +1,6 @@
 # WMD-group/SMACT
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 151 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/WMD-group/SMACT) · [官网](https://smact.readthedocs.io) · 组织维护
 
 **面向材料设计的快速筛选与信息学 Python 库**
 
@@ -11,7 +11,7 @@ SMACT（Semiconducting Materials by Analogy and Chemical Theory）是基于化�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ SMACT（Semiconducting Materials by Analogy and Chemical Theory）是基于化�
 ```mermaid
 xychart-beta
     title "WMD-group/SMACT 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-28", "2026-12-31"]
     y-axis "stars" 148 --> 152
     line [149, 150, 151, 151]
 ```
 
-2026-11-30 149 → 2026-12-29 151（+2）
+2026-12-01 149 → 2026-12-31 151（+2）
 
 
 ---

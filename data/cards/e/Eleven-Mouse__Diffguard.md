@@ -1,6 +1,6 @@
 # Eleven-Mouse/Diffguard
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 20 · Java · MIT · 推送 2026-09-28 · [GitHub](https://github.com/Eleven-Mouse/Diffguard) · 个人维护 · 中文 README
 
 **LLM 驱动的多 Pipeline PR 代码审查工具，覆盖安全/逻辑/质量**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Eleven-Mouse/Diffguard 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

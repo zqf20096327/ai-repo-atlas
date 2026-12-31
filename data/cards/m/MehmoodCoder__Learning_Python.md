@@ -1,6 +1,6 @@
 # MehmoodCoder/Learning_Python
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · Python · 推送 2026-09-10 · [GitHub](https://github.com/MehmoodCoder/Learning_Python) · 个人维护
 
 **个人 Python 与 Django 学习代码仓库（≤30字）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "MehmoodCoder/Learning_Python 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-24", "2026-12-31"]
     y-axis "stars" 20 --> 24
     line [21, 22, 23, 23]
 ```
 
-2026-11-30 21 → 2026-12-29 23（+2）
+2026-12-01 21 → 2026-12-31 23（+2）
 
 
 ---

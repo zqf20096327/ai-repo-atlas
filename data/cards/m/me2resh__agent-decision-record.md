@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "me2resh/agent-decision-record 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-30"]
+    title "me2resh/agent-decision-record 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-30", "2026-12-31"]
     y-axis "stars" 54 --> 58
-    line [56, 55, 57]
+    line [56, 55, 57, 57]
 ```
 
-2026-12-01 56 → 2026-12-30 57（+1）
+2026-12-02 56 → 2026-12-31 57（+1）
 
 
 ---

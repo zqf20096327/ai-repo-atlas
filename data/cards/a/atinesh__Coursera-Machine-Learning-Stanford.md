@@ -1,6 +1,6 @@
 # atinesh/Coursera-Machine-Learning-Stanford
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 1,185 · MATLAB · 推送 2026-06-06 · [GitHub](https://github.com/atinesh/Coursera-Machine-Learning-Stanford) · 个人维护
 
 **Andrew Ng 机器学习课程的作业与测验个人解答集**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "atinesh/Coursera-Machine-Learning-Stanford 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
     y-axis "stars" 1184 --> 1187
     line [1186, 1185, 1185]
 ```
 
-2026-11-30 1,186 → 2026-12-29 1,185（-1）
+2026-12-01 1,186 → 2026-12-31 1,185（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # prevalentWare/opencode-goal-plugin
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 535 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/prevalentWare/opencode-goal-plugin) · [官网](https://www.npmjs.com/package/@prevalentware/opencode-goal-plugin) · 组织维护 · 中文 README
 
 **给 OpenCode 编码代理加持久化目标模式的插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "prevalentWare/opencode-goal-plugin 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-25", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-25", "2026-12-27", "2026-12-31"]
     y-axis "stars" 532 --> 536
     line [535, 534, 535, 534, 533, 534, 535, 534, 535, 535]
 ```
 
-2026-11-30 535 → 2026-12-29 535（+0）
+2026-12-01 535 → 2026-12-31 535（+0）
 
 
 ---

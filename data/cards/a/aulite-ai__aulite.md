@@ -1,6 +1,6 @@
 # aulite-ai/aulite
 
-⭐ 250 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/aulite-ai/aulite) · 个人维护
+⭐ 254 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/aulite-ai/aulite) · 个人维护
 
 **自托管 LLM 代理：审计日志+EU AI Act/GDPR 风险筛查**
 
@@ -40,6 +40,18 @@
 > L21: Aulite is a transparent HTTP proxy that sits between your application and any AI provider. It screens every request
 > L116: **Provider Support**
 > L143: Self-hosted. Single Docker container. The audit log stays on your infrastructure. Requests go to the AI provider y
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aulite-ai/aulite 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 249 --> 255
+    line [250, 254]
+```
+
+2026-12-30 250 → 2026-12-31 254（+4）
 
 
 ---

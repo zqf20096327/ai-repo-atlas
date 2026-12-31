@@ -1,6 +1,6 @@
 # uhysejitareco/deepseek-v4-pro-0813-api
 
-⭐ 50 · 推送 2026-12-26 · [GitHub](https://github.com/uhysejitareco/deepseek-v4-pro-0813-api) · [官网](https://nano-gpt.com/r/jJTHbNpp) · 个人维护
+⭐ 51 · 推送 2026-12-26 · [GitHub](https://github.com/uhysejitareco/deepseek-v4-pro-0813-api) · [官网](https://nano-gpt.com/r/jJTHbNpp) · 个人维护
 
 **在 NanoGPT 上调用 DeepSeek V4 Pro 0813 API 的接入示例集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "uhysejitareco/deepseek-v4-pro-0813-api 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-30"]
-    y-axis "stars" 49 --> 51
-    line [50, 50]
+    x-axis ["2026-12-27", "2026-12-31"]
+    y-axis "stars" 49 --> 52
+    line [50, 51]
 ```
 
-2026-12-27 50 → 2026-12-30 50（+0）
+2026-12-27 50 → 2026-12-31 51（+1）
 
 
 ---

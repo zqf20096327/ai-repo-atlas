@@ -1,6 +1,6 @@
 # kayas881/comfyui-kaggle
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 18 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kayas881/comfyui-kaggle) · 个人维护
 
 **在 Kaggle 免费 T4 GPU 上运行 ComfyUI 的笔记本**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kayas881/comfyui-kaggle 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-07", "2026-12-27", "2026-12-29"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17, 17]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-27", "2026-12-31"]
+    y-axis "stars" 13 --> 19
+    line [14, 15, 16, 17, 18]
 ```
 
-2026-11-30 14 → 2026-12-29 17（+3）
+2026-12-01 14 → 2026-12-31 18（+4）
 
 
 ---

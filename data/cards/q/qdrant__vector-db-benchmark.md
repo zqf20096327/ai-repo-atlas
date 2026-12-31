@@ -1,6 +1,6 @@
 # qdrant/vector-db-benchmark
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 377 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/qdrant/vector-db-benchmark) · [官网](https://qdrant.tech/benchmarks/) · 组织维护
 
 **向量搜索引擎性能基准测试框架：统一硬件下对比多种引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qdrant/vector-db-benchmark 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-26", "2026-12-31"]
     y-axis "stars" 376 --> 379
     line [377, 378, 377, 377]
 ```
 
-2026-11-30 377 → 2026-12-29 377（+0）
+2026-12-01 377 → 2026-12-31 377（+0）
 
 
 ---

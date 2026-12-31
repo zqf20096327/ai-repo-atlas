@@ -1,6 +1,6 @@
 # YuriyKolesnikov/diffquant
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · Python · 推送 2026-04-15 · [GitHub](https://github.com/YuriyKolesnikov/diffquant) · 个人维护
 
 **端到端可微交易研究管线：用反向传播直接优化交易策略**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YuriyKolesnikov/diffquant 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

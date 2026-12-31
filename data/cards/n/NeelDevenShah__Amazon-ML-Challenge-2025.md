@@ -1,6 +1,6 @@
 # NeelDevenShah/Amazon-ML-Challenge-2025
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Jupyter Notebook · 推送 2026-01-04 · [GitHub](https://github.com/NeelDevenShah/Amazon-ML-Challenge-2025) · 组织维护
 
 **Amazon ML Challenge 2025 价格预测竞赛的高排名解决方案集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NeelDevenShah/Amazon-ML-Challenge-2025 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

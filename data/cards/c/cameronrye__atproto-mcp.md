@@ -1,6 +1,6 @@
 # cameronrye/atproto-mcp
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/cameronrye/atproto-mcp) · [官网](https://cameronrye.github.io/atproto-mcp/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/cameronrye/atproto-mcp) · [官网](https://cameronrye.github.io/atproto-mcp/) · 个人维护
 
 **让 LLM 客户端访问 AT Protocol/Bluesky 的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cameronrye/atproto-mcp 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-24", "2026-12-30"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-12-01 10 → 2026-12-30 12（+2）
+2026-12-02 10 → 2026-12-31 13（+3）
 
 
 ---

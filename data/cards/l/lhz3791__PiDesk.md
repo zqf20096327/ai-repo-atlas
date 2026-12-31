@@ -1,6 +1,6 @@
 # lhz3791/PiDesk
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lhz3791/PiDesk) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lhz3791/PiDesk) · 个人维护 · 中文 README
 
 **在单一桌面/手机应用中运行并切换 Pi、Codex CLI、OpenCode 编码代理**
 
@@ -40,6 +40,18 @@
 > L2:  Pi, Codex CLI and OpenCode in one app
 > L38: **You only need one CLI.** PiDesk uses your local installation, including its models, credentials, extensions and h
 > L99: Open **Settings → Kernel manager** to change the default, install another CLI, open its configuration folder or upd
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lhz3791/PiDesk 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
 
 
 ---

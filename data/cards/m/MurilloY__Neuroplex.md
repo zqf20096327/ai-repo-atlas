@@ -46,13 +46,13 @@ Neuroplex 将任意代码库解析为独立的知识图谱仓库（brain repo）
 
 ```mermaid
 xychart-beta
-    title "MurilloY/Neuroplex 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    title "MurilloY/Neuroplex 星数(近 4 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 2 --> 10
-    line [3, 7, 9]
+    line [3, 7, 9, 9]
 ```
 
-2026-12-27 3 → 2026-12-30 9（+6）
+2026-12-27 3 → 2026-12-31 9（+6）
 
 
 ---

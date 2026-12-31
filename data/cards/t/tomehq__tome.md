@@ -1,6 +1,6 @@
 # tomehq/tome
 
-⭐ 380 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tomehq/tome) · [官网](https://tome.center) · 组织维护
+⭐ 380 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/tomehq/tome) · [官网](https://tome.center) · 组织维护
 
 **面向开发者的开源文档平台：写 Markdown 生成文档站点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tomehq/tome 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 379 --> 381
     line [380, 380]
 ```
 
-2026-12-01 380 → 2026-12-30 380（+0）
+2026-12-02 380 → 2026-12-31 380（+0）
 
 
 ---

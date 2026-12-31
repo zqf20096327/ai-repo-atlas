@@ -1,6 +1,6 @@
 # enesakar/sayitbetter
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 30 · JavaScript · 推送 2026-02-06 · [GitHub](https://github.com/enesakar/sayitbetter) · [官网](https://say-it-better.vercel.app/) · 个人维护
 
 **调用 ChatGPT 改写选中文本的 Chrome 扩展**
 
@@ -43,12 +43,12 @@ Chrome 浏览器扩展：用户选中文本后通过右键菜单调用 ChatGPT�
 ```mermaid
 xychart-beta
     title "enesakar/sayitbetter 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-30 30 → 2026-12-29 30（+0）
+2026-12-01 30 → 2026-12-31 30（+0）
 
 
 ---

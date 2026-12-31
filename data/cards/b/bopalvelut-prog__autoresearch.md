@@ -45,13 +45,13 @@ karpathy/autoresearch 的分支，面向无 GPU 环境：由小型本地 LLM（Q
 
 ```mermaid
 xychart-beta
-    title "bopalvelut-prog/autoresearch 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-26", "2026-12-30"]
+    title "bopalvelut-prog/autoresearch 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-26", "2026-12-30", "2026-12-31"]
     y-axis "stars" 18 --> 22
-    line [19, 20, 21]
+    line [19, 20, 21, 21]
 ```
 
-2026-12-01 19 → 2026-12-30 21（+2）
+2026-12-02 19 → 2026-12-31 21（+2）
 
 
 ---

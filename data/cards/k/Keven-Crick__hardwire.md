@@ -1,6 +1,6 @@
 # Keven-Crick/hardwire
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Keven-Crick/hardwire) · [官网](https://kevencrick.com/p/hardwire/) · 个人维护
+⭐ 247 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Keven-Crick/hardwire) · [官网](https://kevencrick.com/p/hardwire/) · 个人维护
 
 **本地 AI agent 电子制作工作台：从自有元件规划接线、写固件并烧录**
 
@@ -41,6 +41,18 @@
 > L3: **Say what you want to build. The AI agent you already use picks the parts, wires them in 3D, writes the firmware, f
 > L131: |A program you already use|Codex, Claude, Antigravity or Grok Build, with its own sign-in|
 > L168: Hardwire runs locally and connects to whatever CLI tools, API keys, or local models you configure on your own mach
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Keven-Crick/hardwire 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 0 --> 269
+    line [19, 247]
+```
+
+2026-12-30 19 → 2026-12-31 247（+228）
 
 
 ---

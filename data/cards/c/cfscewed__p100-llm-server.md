@@ -40,6 +40,18 @@
 > L83: |3|llama.cpp fork tuned for two P100s, built for `sm_60` at a pinned commit|`~/llama.cpp-p100`|
 > L85: |5|`llama-server` service with an API key and MTP, a unit per model, and `llm-switch`|`127.0.0.1:8090`, `/etc/llm-m
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cfscewed/p100-llm-server 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-30 7 → 2026-12-31 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `24e2dd956813` · [字段定义](../../DATASET.md)*

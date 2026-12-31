@@ -44,13 +44,13 @@ HEARTS 是一个面向真实健康时间序列数据的 LLM agent 推理评测�
 
 ```mermaid
 xychart-beta
-    title "yang-ai-lab/HEARTS 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 54 --> 57
-    line [55, 56, 56]
+    title "yang-ai-lab/HEARTS 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 55 --> 57
+    line [56, 56]
 ```
 
-2026-12-01 55 → 2026-12-30 56（+1）
+2026-12-02 56 → 2026-12-31 56（+0）
 
 
 ---

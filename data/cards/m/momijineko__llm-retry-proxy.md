@@ -1,6 +1,6 @@
 # momijineko/llm-retry-proxy
 
-⭐ 22 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/momijineko/llm-retry-proxy) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/momijineko/llm-retry-proxy) · 个人维护 · 中文 README
 
 **面向 LLM API 的本地反向代理：上游过载自动重试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "momijineko/llm-retry-proxy 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-01 22 → 2026-12-30 22（+0）
+2026-12-02 22 → 2026-12-31 22（+0）
 
 
 ---

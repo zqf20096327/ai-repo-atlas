@@ -1,6 +1,6 @@
 # tonykipkemboi/ollama_pdf_rag
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 551 · TypeScript · MIT · 推送 2026-04-16 · [GitHub](https://github.com/tonykipkemboi/ollama_pdf_rag) · [官网](https://tonykipkemboi.github.io/ollama_pdf_rag/) · 个人维护
 
 **本地 PDF 问答 RAG 全栈演示：用 Ollama 与 LangChain 对话文档**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tonykipkemboi/ollama_pdf_rag 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-26", "2026-12-31"]
     y-axis "stars" 550 --> 553
     line [552, 551, 551]
 ```
 
-2026-11-30 552 → 2026-12-29 551（-1）
+2026-12-01 552 → 2026-12-31 551（-1）
 
 
 ---

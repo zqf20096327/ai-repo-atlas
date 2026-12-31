@@ -1,6 +1,6 @@
 # aramis-lab/clinicadl
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 193 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aramis-lab/clinicadl) · [官网](https://clinicadl.readthedocs.io/en/stable/) · 组织维护
 
 **神经影像研究的可复现深度学习 Python 库**
 
@@ -11,7 +11,7 @@ ClinicaDL 是一个用于构建神经影像研究端到端可复现深度学习�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ ClinicaDL 是一个用于构建神经影像研究端到端可复现深度学习�
 ```mermaid
 xychart-beta
     title "aramis-lab/clinicadl 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
     y-axis "stars" 191 --> 194
     line [192, 193, 193]
 ```
 
-2026-11-30 192 → 2026-12-29 193（+1）
+2026-12-01 192 → 2026-12-31 193（+1）
 
 
 ---

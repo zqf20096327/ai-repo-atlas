@@ -1,6 +1,6 @@
 # oscar-defelice/DeepLearning-lectures
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Jupyter Notebook · 推送 2026-04-18 · [GitHub](https://github.com/oscar-defelice/DeepLearning-lectures) · [官网](https://oscar-defelice.github.io/DeepLearning-lectures/) · 个人维护
 
 **深度学习两周课程的讲义与 notebook 教学材料**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "oscar-defelice/DeepLearning-lectures 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

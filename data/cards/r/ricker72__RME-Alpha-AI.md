@@ -1,6 +1,6 @@
 # ricker72/RME-Alpha-AI
 
-⭐ 13 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ricker72/RME-Alpha-AI) · [官网](https://ricker72.github.io/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ricker72/RME-Alpha-AI) · [官网](https://ricker72.github.io/) · 个人维护
 
 **面向 OpenTibia 的桌面地图编辑器，带 AI 辅助地图提案与校验**
 
@@ -47,12 +47,12 @@ Windows 桌面版 OpenTibia 地图编辑器：提供地图查看、笔刷、生�
 ```mermaid
 xychart-beta
     title "ricker72/RME-Alpha-AI 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-13", "2026-12-17", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-17", "2026-12-28", "2026-12-31"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-12-10 10 → 2026-12-30 13（+3）
+2026-12-10 10 → 2026-12-31 13（+3）
 
 
 ---

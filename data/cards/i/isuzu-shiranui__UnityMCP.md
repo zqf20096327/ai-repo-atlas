@@ -1,6 +1,6 @@
 # isuzu-shiranui/UnityMCP
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 387 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/isuzu-shiranui/UnityMCP) · [官网](https://unity-mcp.shiranui-isuzu.dev/en/) · 个人维护
 
 **让 AI 代理或终端通过 MCP 直接驱动 Unity Editor 的框架**
 
@@ -11,7 +11,7 @@ Unity Editor 自身作为 MCP 服务器，通过 Streamable HTTP 端点（仅绑
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Unity Editor 自身作为 MCP 服务器，通过 Streamable HTTP 端点（仅绑
 ```mermaid
 xychart-beta
     title "isuzu-shiranui/UnityMCP 星数(近 7 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 346 --> 355
-    line [347, 348, 350, 351, 352, 354, 354]
+    x-axis ["2026-12-01", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 343 --> 391
+    line [347, 348, 350, 351, 352, 354, 387]
 ```
 
-2026-11-30 347 → 2026-12-29 354（+7）
+2026-12-01 347 → 2026-12-31 387（+40）
 
 
 ---

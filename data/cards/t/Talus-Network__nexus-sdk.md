@@ -46,12 +46,12 @@ Nexus SDK 是一组帮助开发者基于 Nexus（Agentic Workflow Engine）构�
 ```mermaid
 xychart-beta
     title "Talus-Network/nexus-sdk 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 176 --> 178
     line [177, 177]
 ```
 
-2026-12-01 177 → 2026-12-30 177（+0）
+2026-12-02 177 → 2026-12-31 177（+0）
 
 
 ---

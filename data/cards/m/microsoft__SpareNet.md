@@ -1,6 +1,6 @@
 # microsoft/SpareNet
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 152 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/SpareNet) · [官网](https://arxiv.org/abs/2103.02535) · 组织维护
 
 **点云补全模型 SpareNet 的 PyTorch 官方实现（CVPR 2021）**
 
@@ -11,7 +11,7 @@ SpareNet 是 CVPR 2021 论文的 PyTorch 实现，针对点云补全任务：生
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ SpareNet 是 CVPR 2021 论文的 PyTorch 实现，针对点云补全任务：生
 ```mermaid
 xychart-beta
     title "microsoft/SpareNet 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-29"]
+    x-axis ["2026-12-23", "2026-12-31"]
     y-axis "stars" 151 --> 153
     line [152, 152]
 ```
 
-2026-12-23 152 → 2026-12-29 152（+0）
+2026-12-23 152 → 2026-12-31 152（+0）
 
 
 ---

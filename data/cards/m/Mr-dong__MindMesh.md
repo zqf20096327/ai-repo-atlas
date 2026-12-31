@@ -1,6 +1,6 @@
 # Mr-dong/MindMesh
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Mr-dong/MindMesh) · 个人维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Mr-dong/MindMesh) · 个人维护 · 中文 README
 
 **为个人 AI 代理提供自托管本地长期记忆的 SQLite 存储层**
 
@@ -40,6 +40,18 @@ MindMesh 是面向个人 AI 代理的自托管长期记忆层，以本地 SQLite
 
 > L21: MindMesh is a self-hosted long-term memory layer for personal AI agents. It gives LLM assistants persistent prefere
 > L31: |MCP|Native tool discovery in MCP hosts|MCP setup|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mr-dong/MindMesh 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

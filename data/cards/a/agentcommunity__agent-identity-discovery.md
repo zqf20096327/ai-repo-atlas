@@ -1,6 +1,6 @@
 # agentcommunity/agent-identity-discovery
 
-⭐ 49 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/agentcommunity/agent-identity-discovery) · [官网](https://aid.agentcommunity.org/) · 组织维护
+⭐ 50 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/agentcommunity/agent-identity-discovery) · [官网](https://aid.agentcommunity.org/) · 组织维护
 
 **为 agent 服务提供基于 DNS TXT 记录的发现标准与多语言解析库**
 
@@ -45,13 +45,13 @@ AID 是一个开放协议与配套工具集：通过在 `_agent.<domain>` 发布
 
 ```mermaid
 xychart-beta
-    title "agentcommunity/agent-identity-discovery 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 47 --> 50
-    line [48, 49]
+    title "agentcommunity/agent-identity-discovery 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 47 --> 51
+    line [48, 49, 50]
 ```
 
-2026-12-01 48 → 2026-12-30 49（+1）
+2026-12-02 48 → 2026-12-31 50（+2）
 
 
 ---

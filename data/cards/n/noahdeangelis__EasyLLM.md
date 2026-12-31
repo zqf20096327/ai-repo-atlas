@@ -1,6 +1,6 @@
 # noahdeangelis/EasyLLM
 
-⭐ 5 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/noahdeangelis/EasyLLM) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/noahdeangelis/EasyLLM) · 个人维护
 
 **用 3 个 YAML 文件从零预训练 LLM 的框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "noahdeangelis/EasyLLM 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-30"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-14", "2026-12-31"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-14 5 → 2026-12-30 5（+0）
+2026-12-14 5 → 2026-12-31 6（+1）
 
 
 ---

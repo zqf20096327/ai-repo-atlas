@@ -1,6 +1,6 @@
 # julienlucas/agentic-rag-with-tools
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/julienlucas/agentic-rag-with-tools) · [官网](https://agentic-rag-search.vercel.app) · 个人维护
 
 **面向金融财报问答的多智能体 RAG 系统（附评测）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "julienlucas/agentic-rag-with-tools 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-30 19 → 2026-12-29 19（+0）
+2026-12-01 19 → 2026-12-31 20（+1）
 
 
 ---

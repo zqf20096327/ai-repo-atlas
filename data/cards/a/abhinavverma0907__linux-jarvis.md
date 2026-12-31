@@ -1,6 +1,6 @@
 # abhinavverma0907/linux-jarvis
 
-⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/abhinavverma0907/linux-jarvis) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/abhinavverma0907/linux-jarvis) · 个人维护
 
 **Linux Hyprland 桌面的语音助手：唤醒后用语音控制桌面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "abhinavverma0907/linux-jarvis 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-30"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-25", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-25 3 → 2026-12-30 3（+0）
+2026-12-25 3 → 2026-12-31 4（+1）
 
 
 ---

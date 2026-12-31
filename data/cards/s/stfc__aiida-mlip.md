@@ -1,6 +1,6 @@
 # stfc/aiida-mlip
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 26 · Python · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/stfc/aiida-mlip) · [官网](https://stfc.github.io/aiida-mlip/) · 组织维护
 
 **AiiDA 插件：在工作流中运行机器学习原子间势计算与训练**
 
@@ -11,7 +11,7 @@ stfc 维护的 AiiDA 插件，将机器学习原子间势（MLIP）计算接入 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ stfc 维护的 AiiDA 插件，将机器学习原子间势（MLIP）计算接入 
 ```mermaid
 xychart-beta
     title "stfc/aiida-mlip 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-30 26 → 2026-12-29 26（+0）
+2026-12-01 26 → 2026-12-31 26（+0）
 
 
 ---

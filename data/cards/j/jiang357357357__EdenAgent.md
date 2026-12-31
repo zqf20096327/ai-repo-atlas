@@ -1,6 +1,6 @@
 # jiang357357357/EdenAgent
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/jiang357357357/EdenAgent) · 个人维护 · 中文 README
 
 **让 AI 角色住在桌面上的本地优先 Agent 运行时**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jiang357357357/EdenAgent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-30 18 → 2026-12-29 18（+0）
+2026-12-01 18 → 2026-12-31 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hesper-Labs/owly
 
-⭐ 159 · TypeScript · MIT · 推送 2026-04-14 · [GitHub](https://github.com/Hesper-Labs/owly) · [官网](https://github.com/hsperus/owly/wiki) · 组织维护
+⭐ 161 · TypeScript · MIT · 推送 2026-04-14 · [GitHub](https://github.com/Hesper-Labs/owly) · [官网](https://github.com/hsperus/owly/wiki) · 组织维护
 
 **自托管 AI 客服 agent：统一 WhatsApp/邮件/电话渠道**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hesper-Labs/owly 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-30"]
-    y-axis "stars" 148 --> 160
-    line [149, 150, 151, 153, 154, 155, 157, 159]
+    title "Hesper-Labs/owly 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 148 --> 162
+    line [149, 150, 151, 153, 154, 155, 157, 159, 161]
 ```
 
-2026-12-01 149 → 2026-12-30 159（+10）
+2026-12-02 149 → 2026-12-31 161（+12）
 
 
 ---

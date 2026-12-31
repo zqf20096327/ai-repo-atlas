@@ -1,6 +1,6 @@
 # ctxflow-sh/ctxflow-edge
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ctxflow-sh/ctxflow-edge) · [官网](https://ctxflow.sh) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ctxflow-sh/ctxflow-edge) · [官网](https://ctxflow.sh) · 组织维护
 
 **给 AI agent 上下文链路做可观测性的 OpenTelemetry SDK**
 
@@ -40,6 +40,18 @@ ctxflow 的客户端 SDK 仓库：面向使用检索上下文的 agent（RAG、�
 
 > L24: ctxflow is an observability product for AI agents that work with retrieved context: RAG, tools and MCP servers. You
 > L74: - **OpenTelemetry end to end.** OTLP/HTTP, standard `OTEL_*` variables, no proprietary protocol.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ctxflow-sh/ctxflow-edge 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-30 3 → 2026-12-31 3（+0）
 
 
 ---

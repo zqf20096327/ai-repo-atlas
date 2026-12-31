@@ -41,6 +41,18 @@
 > L5: It reads the files in one folder you choose, answers from them, writes files after you say yes, remembers what you a
 > L16: 2. For a private model, install Ollama and open it.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cypherstead/private-ai-agent 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-30 6 → 2026-12-31 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `182742aa76ec` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # microsoft/Sparbliterate
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/Sparbliterate) · 组织维护
 
 **对开源权重 LLM 做免训练稀疏编辑以移除拒绝行为的工具包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Sparbliterate 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-25", "2026-12-29"]
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-25", "2026-12-31"]
     y-axis "stars" 9 --> 14
     line [10, 11, 13, 13]
 ```
 
-2026-12-21 10 → 2026-12-29 13（+3）
+2026-12-21 10 → 2026-12-31 13（+3）
 
 
 ---

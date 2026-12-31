@@ -1,6 +1,6 @@
 # pungme/superagent-desktop
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 46 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/pungme/superagent-desktop) · [官网](https://superagent.computer) · 组织维护
 
 **运行 Claude Code/Codex 的 Mac/Windows 多 agent 桌面客户端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pungme/superagent-desktop 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-20", "2026-12-29"]
-    y-axis "stars" 38 --> 42
-    line [39, 40, 41, 41]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-20", "2026-12-31"]
+    y-axis "stars" 38 --> 47
+    line [39, 40, 41, 46]
 ```
 
-2026-11-30 39 → 2026-12-29 41（+2）
+2026-12-01 39 → 2026-12-31 46（+7）
 
 
 ---

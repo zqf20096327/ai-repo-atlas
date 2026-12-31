@@ -1,6 +1,6 @@
 # opentrace/opentrace
 
-⭐ 115 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/opentrace/opentrace) · [官网](https://opentrace.ai) · 组织维护
+⭐ 118 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/opentrace/opentrace) · [官网](https://opentrace.ai) · 组织维护
 
 **把代码库索引自建知识图谱并通过 MCP 暴露给 AI 工具的平台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "opentrace/opentrace 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-30"]
-    y-axis "stars" 110 --> 116
-    line [111, 113, 115]
+    title "opentrace/opentrace 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 110 --> 119
+    line [111, 113, 115, 118]
 ```
 
-2026-12-01 111 → 2026-12-30 115（+4）
+2026-12-02 111 → 2026-12-31 118（+7）
 
 
 ---

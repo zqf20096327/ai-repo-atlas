@@ -1,6 +1,6 @@
 # aijacob/vesyra
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/aijacob/vesyra) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/aijacob/vesyra) · 个人维护
 
 **给 coding agent 的控制平面：从桌面/手机统一驱动、审批与省 token**
 
@@ -41,6 +41,18 @@ VESYRA 是一个自托管的 Web 控制平面，把本机已登录的 coding age
 > L4: The frugal, secure control plane for coding agents. Drive Claude Code, Codex, free local models and any ACP agent fr
 > L16: VESYRA runs the agents already signed in on your machine and puts them behind one fast web app you can open on your
 > L39: |**Auto-switch**|Optional router sends each message to the right agent, model and effort using rules you control (t
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aijacob/vesyra 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
 
 
 ---

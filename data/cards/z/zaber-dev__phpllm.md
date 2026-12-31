@@ -1,6 +1,6 @@
 # zaber-dev/phpllm
 
-⭐ 26 · PHP · MIT · 推送 2026-12-27 · [GitHub](https://github.com/zaber-dev/phpllm) · [官网](https://phpllm.zaber.dev) · 组织维护
+⭐ 27 · PHP · MIT · 推送 2026-12-27 · [GitHub](https://github.com/zaber-dev/phpllm) · [官网](https://phpllm.zaber.dev) · 组织维护
 
 **在 PHP 应用内运行开源 LLM 的推理库，支持共享主机**
 
@@ -41,6 +41,18 @@ PHP-LLM 是一个 Composer 包，用于在 PHP 应用内直接运行 Qwen、Llam
 > L19: PHP-LLM runs open AI models such as Qwen, Llama and Gemma inside your PHP application. The model works on your own 
 > L82: - **Fast.** The work is done by llama.cpp, which PHP-LLM installs, starts, shares between requests and stops when i
 > L124: |HTTP API|Ollama and OpenAI compatible endpoints|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zaber-dev/phpllm 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
+```
+
+2026-12-30 26 → 2026-12-31 27（+1）
 
 
 ---

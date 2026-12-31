@@ -1,6 +1,6 @@
 # python-adaptive/adaptive
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,233 · Python · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/python-adaptive/adaptive) · [官网](http://adaptive.readthedocs.io/) · 组织维护
 
 **数学函数的自适应并行采样 Python 库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "python-adaptive/adaptive 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-22", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-22", "2026-12-31"]
     y-axis "stars" 1231 --> 1235
     line [1233, 1234, 1233, 1232, 1233, 1233]
 ```
 
-2026-11-30 1,233 → 2026-12-29 1,233（+0）
+2026-12-01 1,233 → 2026-12-31 1,233（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # RizwanMunawar/sima-vision
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/RizwanMunawar/sima-vision) · [官网](https://rizwanai.com) · 个人维护
 
 **SiMa Modalix 开发板上运行 YOLO 视觉应用的 CLI 工具集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RizwanMunawar/sima-vision 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-31"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-30 20 → 2026-12-29 21（+1）
+2026-12-01 20 → 2026-12-31 21（+1）
 
 
 ---

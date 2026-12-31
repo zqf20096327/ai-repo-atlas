@@ -1,6 +1,6 @@
 # Devfusion009/yolov8-multiple-vehicle-detection
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 34 · Python · 推送 2026-07-10 · [GitHub](https://github.com/Devfusion009/yolov8-multiple-vehicle-detection) · 个人维护
 
 **基于 YOLOv8 的视频车辆检测与桥梁载荷控制演示**
 
@@ -45,12 +45,12 @@ Python 项目：用 YOLOv8 检测并跟踪视频中的汽车、公交与卡车�
 ```mermaid
 xychart-beta
     title "Devfusion009/yolov8-multiple-vehicle-detection 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-31 34（+0）
 
 
 ---

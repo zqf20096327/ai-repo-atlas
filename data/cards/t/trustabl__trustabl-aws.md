@@ -1,6 +1,6 @@
 # trustabl/trustabl-aws
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 52 · Shell · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/trustabl/trustabl-aws) · 组织维护
 
 **在 AWS CI/CD 中扫描 AI agent 仓库可靠性的工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "trustabl/trustabl-aws 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-30 52 → 2026-12-29 52（+0）
+2026-12-01 52 → 2026-12-31 52（+0）
 
 
 ---

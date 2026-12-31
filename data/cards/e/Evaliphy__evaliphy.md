@@ -1,6 +1,6 @@
 # Evaliphy/evaliphy
 
-⭐ 18 · TypeScript · MIT · 推送 2026-05-07 · [GitHub](https://github.com/Evaliphy/evaliphy) · [官网](https://evaliphy.com) · 组织维护
+⭐ 19 · TypeScript · MIT · 推送 2026-05-07 · [GitHub](https://github.com/Evaliphy/evaliphy) · [官网](https://evaliphy.com) · 组织维护
 
 **面向开发者的 E2E AI 系统测试工具：LLM-as-Judge 断言+CI 回归检测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Evaliphy/evaliphy 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-12-01 18 → 2026-12-30 18（+0）
+2026-12-02 18 → 2026-12-31 19（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/kascade
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-07-02 · [GitHub](https://github.com/microsoft/kascade) · [官网](https://arxiv.org/abs/2512.16391) · 组织维护
 
 **长上下文 LLM 推理的无训练稀疏注意力加速方法**
 
@@ -11,7 +11,7 @@ Kascade 是一种 training-free 的稀疏注意力方法，针对长上下文 LL
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Kascade 是一种 training-free 的稀疏注意力方法，针对长上下文 LL
 ```mermaid
 xychart-beta
     title "microsoft/kascade 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-03", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-03 10 → 2026-12-29 10（+0）
+2026-12-03 10 → 2026-12-31 10（+0）
 
 
 ---

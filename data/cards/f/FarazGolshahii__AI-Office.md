@@ -1,6 +1,6 @@
 # FarazGolshahii/AI-Office
 
-⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/FarazGolshahii/AI-Office) · 个人维护
+⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/FarazGolshahii/AI-Office) · 个人维护
 
 **AI agent 团队在本地 2D 虚拟办公室协作开发软件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FarazGolshahii/AI-Office 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
+    title "FarazGolshahii/AI-Office 星数(近 4 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
     y-axis "stars" 3 --> 8
-    line [4, 6, 7]
+    line [4, 6, 7, 7]
 ```
 
-2026-12-27 4 → 2026-12-30 7（+3）
+2026-12-27 4 → 2026-12-31 7（+3）
 
 
 ---

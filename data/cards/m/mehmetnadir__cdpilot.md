@@ -1,6 +1,6 @@
 # mehmetnadir/cdpilot
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/mehmetnadir/cdpilot) · [官网](https://cdpilot.ndr.ist) · 个人维护
 
 **终端里的纯 CDP 浏览器自动化 CLI，附带 MCP 服务器供 AI 编码代理使用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mehmetnadir/cdpilot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-30 34 → 2026-12-29 34（+0）
+2026-12-01 34 → 2026-12-31 34（+0）
 
 
 ---

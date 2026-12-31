@@ -1,6 +1,6 @@
 # Flame-Code-VLM/Flame-Code-VLM
 
-⭐ 563 · Python · Apache-2.0 · 推送 2026-02-11 · [GitHub](https://github.com/Flame-Code-VLM/Flame-Code-VLM) · 组织维护 · 中文 README
+⭐ 564 · Python · Apache-2.0 · 推送 2026-02-11 · [GitHub](https://github.com/Flame-Code-VLM/Flame-Code-VLM) · 组织维护 · 中文 README
 
 **将 UI 设计图转为 React 代码的视觉-语言模型及训练评测框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Flame-Code-VLM/Flame-Code-VLM 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
     y-axis "stars" 562 --> 565
-    line [564, 563, 563]
+    line [564, 563, 564]
 ```
 
-2026-12-01 564 → 2026-12-30 563（-1）
+2026-12-02 564 → 2026-12-31 564（+0）
 
 
 ---

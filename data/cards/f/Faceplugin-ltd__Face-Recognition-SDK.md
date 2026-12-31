@@ -1,6 +1,6 @@
 # Faceplugin-ltd/Face-Recognition-SDK
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 60 · 推送 2026-11-27 · [GitHub](https://github.com/Faceplugin-ltd/Face-Recognition-SDK) · [官网](https://faceplugin.com/face-recognition/) · 组织维护
 
 **全离线人脸识别 SDK：1:1 核验、1:N 识别与活体检测**
 
@@ -47,12 +47,12 @@ FacePlugin 人脸识别 SDK 的产品入口仓库，覆盖人脸检测（边界�
 ```mermaid
 xychart-beta
     title "Faceplugin-ltd/Face-Recognition-SDK 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
     y-axis "stars" 58 --> 61
     line [59, 60, 60]
 ```
 
-2026-11-30 59 → 2026-12-29 60（+1）
+2026-12-01 59 → 2026-12-31 60（+1）
 
 
 ---

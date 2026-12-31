@@ -1,6 +1,6 @@
 # wish44165/YOLOv12-BoT-SORT-ReID
 
-⭐ 219 · Python · AGPL-3.0 · 推送 2026-10-01 · [GitHub](https://github.com/wish44165/YOLOv12-BoT-SORT-ReID) · [官网](https://anti-uav.github.io/) · 个人维护 · 中文 README
+⭐ 220 · Python · AGPL-3.0 · 推送 2026-10-01 · [GitHub](https://github.com/wish44165/YOLOv12-BoT-SORT-ReID) · [官网](https://anti-uav.github.io/) · 个人维护 · 中文 README
 
 **热红外视频中多无人机检测与跟踪的基线框架（YOLOv12+BoT-SORT-ReID）**
 
@@ -45,12 +45,12 @@ CVPR 2025 第 4 届 Anti-UAV Workshop & Challenge Track 3 季军方案：以 YOL
 ```mermaid
 xychart-beta
     title "wish44165/YOLOv12-BoT-SORT-ReID 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-30"]
-    y-axis "stars" 217 --> 220
-    line [218, 219, 219]
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-31"]
+    y-axis "stars" 217 --> 221
+    line [218, 219, 220]
 ```
 
-2026-12-01 218 → 2026-12-30 219（+1）
+2026-12-02 218 → 2026-12-31 220（+2）
 
 
 ---

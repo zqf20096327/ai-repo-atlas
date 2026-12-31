@@ -1,6 +1,6 @@
 # madarco/ragrabbit
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 135 · TypeScript · MIT · 推送 2026-01-05 · [GitHub](https://github.com/madarco/ragrabbit) · [官网](https://ragrabbit.com) · 个人维护
 
 **自托管网站 AI 搜索与 LLMs.txt 生成应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "madarco/ragrabbit 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-13", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-11-23", "2026-12-13", "2026-12-18", "2026-12-31"]
     y-axis "stars" 134 --> 137
     line [135, 136, 135, 135]
 ```
 
-2026-11-22 135 → 2026-12-29 135（+0）
+2026-11-23 135 → 2026-12-31 135（+0）
 
 
 ---

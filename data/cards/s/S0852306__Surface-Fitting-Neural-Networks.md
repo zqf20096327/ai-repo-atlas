@@ -1,6 +1,6 @@
 # S0852306/Surface-Fitting-Neural-Networks
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · MATLAB · MIT · 推送 2026-05-20 · [GitHub](https://github.com/S0852306/Surface-Fitting-Neural-Networks) · 个人维护
 
 **纯 MATLAB 实现的 N 维曲面拟合与非线性回归神经网络工具箱**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "S0852306/Surface-Fitting-Neural-Networks 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 13（+0）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

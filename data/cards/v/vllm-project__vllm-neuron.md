@@ -1,6 +1,6 @@
 # vllm-project/vllm-neuron
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 79 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/vllm-project/vllm-neuron) · 组织维护
 
 **vLLM 的 AWS Neuron 硬件插件：在 Trainium/Inferentia 上提供 LLM 推理服务**
 
@@ -11,7 +11,7 @@ vLLM 的 Neuron 后端插件，为 AWS Trainium/Inferentia 实例上的大模型
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ vLLM 的 Neuron 后端插件，为 AWS Trainium/Inferentia 实例上的大模型
 ```mermaid
 xychart-beta
     title "vllm-project/vllm-neuron 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-23", "2026-12-29"]
-    y-axis "stars" 69 --> 78
-    line [70, 71, 72, 73, 75, 76, 77, 77]
+    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 69 --> 80
+    line [70, 71, 72, 73, 75, 76, 77, 79]
 ```
 
-2026-11-30 70 → 2026-12-29 77（+7）
+2026-12-01 70 → 2026-12-31 79（+9）
 
 
 ---

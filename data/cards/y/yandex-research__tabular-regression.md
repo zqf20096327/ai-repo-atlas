@@ -1,6 +1,6 @@
 # yandex-research/tabular-regression
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 28 · Python · 推送 2026-10-07 · [GitHub](https://github.com/yandex-research/tabular-regression) · [官网](https://arxiv.org/abs/2610.13909) · 组织维护
 
 **表格深度回归论文代码：18 种回归目标与早停研究复现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yandex-research/tabular-regression 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-30 28 → 2026-12-29 28（+0）
+2026-12-01 28 → 2026-12-31 28（+0）
 
 
 ---

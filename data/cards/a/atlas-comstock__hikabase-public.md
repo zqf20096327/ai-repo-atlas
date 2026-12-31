@@ -1,6 +1,6 @@
 # atlas-comstock/hikabase-public
 
-⭐ 6 · 推送 2026-12-29 · [GitHub](https://github.com/atlas-comstock/hikabase-public) · [官网](https://hikabase.hika.fyi) · 组织维护 · 中文 README
+⭐ 6 · 推送 2026-12-30 · [GitHub](https://github.com/atlas-comstock/hikabase-public) · [官网](https://hikabase.hika.fyi) · 组织维护 · 中文 README
 
 **本地优先的 AI 笔记、白板与阅读应用，面向知识工作者**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "atlas-comstock/hikabase-public 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-28", "2026-12-31"]
     y-axis "stars" 3 --> 7
     line [4, 5, 6, 6]
 ```
 
-2026-12-24 4 → 2026-12-30 6（+2）
+2026-12-24 4 → 2026-12-31 6（+2）
 
 
 ---

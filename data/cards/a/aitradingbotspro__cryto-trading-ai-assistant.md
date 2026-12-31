@@ -1,6 +1,6 @@
 # aitradingbotspro/cryto-trading-ai-assistant
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 105 · Python · 推送 2026-03-14 · [GitHub](https://github.com/aitradingbotspro/cryto-trading-ai-assistant) · 个人维护
 
 **面向手动加密交易者的 AI 风控守卫：监测风险与情绪化交易**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aitradingbotspro/cryto-trading-ai-assistant 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 104 --> 106
     line [105, 105]
 ```
 
-2026-11-30 105 → 2026-12-29 105（+0）
+2026-12-01 105 → 2026-12-31 105（+0）
 
 
 ---

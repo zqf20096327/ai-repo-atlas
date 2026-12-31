@@ -1,6 +1,6 @@
 # afreedy/kestrel-ios
 
-⭐ 7 · Swift · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/afreedy/kestrel-ios) · [官网](https://kestrel-lyart-ten.vercel.app) · 个人维护
+⭐ 13 · Swift · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/afreedy/kestrel-ios) · [官网](https://kestrel-lyart-ten.vercel.app) · 个人维护
 
 **语音控制 iPhone/iPad 的开源 iOS 智能体应用**
 
@@ -44,13 +44,13 @@ Kestrel 是一个 iOS/iPadOS 应用，用户以语音下达指令，应用截取
 
 ```mermaid
 xychart-beta
-    title "afreedy/kestrel-ios 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 7]
+    title "afreedy/kestrel-ios 星数(近 4 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 14
+    line [3, 4, 7, 13]
 ```
 
-2026-12-27 3 → 2026-12-30 7（+4）
+2026-12-27 3 → 2026-12-31 13（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # EvolvingLMMs-Lab/engram
 
-⭐ 23 · TypeScript · NOASSERTION · 推送 2026-06-12 · [GitHub](https://github.com/EvolvingLMMs-Lab/engram) · 组织维护
+⭐ 22 · TypeScript · NOASSERTION · 推送 2026-06-12 · [GitHub](https://github.com/EvolvingLMMs-Lab/engram) · 组织维护
 
 **端到端加密的本地优先 AI 记忆层，经 MCP 接入各类 AI 客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EvolvingLMMs-Lab/engram 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 21 --> 24
+    line [23, 22]
 ```
 
-2026-12-01 23 → 2026-12-30 23（+0）
+2026-12-02 23 → 2026-12-31 22（-1）
 
 
 ---

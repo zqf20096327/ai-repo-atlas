@@ -1,6 +1,6 @@
 # Cadogy/opencode-sidecar
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Cadogy/opencode-sidecar) · [官网](https://www.opencodesidecar.com/) · 个人维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Cadogy/opencode-sidecar) · [官网](https://www.opencodesidecar.com/) · 个人维护
 
 **OpenCode 编程 agent 的 VS Code/Cursor 聊天侧栏 GUI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Cadogy/opencode-sidecar 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-12", "2026-12-15", "2026-12-30"]
-    y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8, 8]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-12", "2026-12-15", "2026-12-31"]
+    y-axis "stars" 4 --> 10
+    line [5, 6, 7, 8, 9]
 ```
 
-2026-12-02 5 → 2026-12-30 8（+3）
+2026-12-02 5 → 2026-12-31 9（+4）
 
 
 ---

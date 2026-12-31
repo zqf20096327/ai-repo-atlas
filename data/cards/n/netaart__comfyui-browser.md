@@ -1,6 +1,6 @@
 # netaart/comfyui-browser
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 679 · Svelte · 推送 2026-08-09 · [GitHub](https://github.com/netaart/comfyui-browser) · 个人维护 · 中文 README
 
 **ComfyUI 的图像/视频/工作流浏览器与管理插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "netaart/comfyui-browser 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-18", "2026-12-31"]
     y-axis "stars" 678 --> 681
     line [679, 680, 679, 679]
 ```
 
-2026-11-30 679 → 2026-12-29 679（+0）
+2026-12-01 679 → 2026-12-31 679（+0）
 
 
 ---

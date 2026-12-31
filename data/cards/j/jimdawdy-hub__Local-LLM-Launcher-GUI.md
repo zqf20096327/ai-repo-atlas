@@ -1,6 +1,6 @@
 # jimdawdy-hub/Local-LLM-Launcher-GUI
 
-⭐ 54 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/jimdawdy-hub/Local-LLM-Launcher-GUI) · 个人维护
+⭐ 54 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/jimdawdy-hub/Local-LLM-Launcher-GUI) · 个人维护
 
 **本地 LLM 运行的硬件感知 GUI 启动面板**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jimdawdy-hub/Local-LLM-Launcher-GUI 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-24", "2026-12-28", "2026-12-30"]
+    x-axis ["2026-12-12", "2026-12-24", "2026-12-28", "2026-12-31"]
     y-axis "stars" 50 --> 55
     line [51, 52, 54, 54]
 ```
 
-2026-12-12 51 → 2026-12-30 54（+3）
+2026-12-12 51 → 2026-12-31 54（+3）
 
 
 ---

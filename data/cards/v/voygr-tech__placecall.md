@@ -1,6 +1,6 @@
 # voygr-tech/placecall
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 128 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/voygr-tech/placecall) · [官网](https://voygr.tech/placecall/) · 组织维护
 
 **给 AI agent 提供电话外呼能力的 MCP 连接器**
 
@@ -11,7 +11,7 @@ PlaceCall 是一个 MCP 服务器与 agent 技能：agent 提供电话号码或�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ PlaceCall 是一个 MCP 服务器与 agent 技能：agent 提供电话号码或�
 ```mermaid
 xychart-beta
     title "voygr-tech/placecall 星数(近 8 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-26", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 121 --> 128
-    line [123, 122, 123, 124, 125, 126, 127, 127]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-26", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 121 --> 129
+    line [123, 122, 123, 124, 125, 126, 127, 128]
 ```
 
-2026-11-30 123 → 2026-12-29 127（+4）
+2026-12-01 123 → 2026-12-31 128（+5）
 
 
 ---

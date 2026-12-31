@@ -1,6 +1,6 @@
 # bsobkowicz1096/Football-xG-Predictor
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 22 · Jupyter Notebook · 推送 2026-07-19 · [GitHub](https://github.com/bsobkowicz1096/Football-xG-Predictor) · 个人维护
 
 **基于 StatsBomb 数据的足球 xG 概率预测模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bsobkowicz1096/Football-xG-Predictor 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-30 21 → 2026-12-29 22（+1）
+2026-12-01 21 → 2026-12-31 22（+1）
 
 
 ---

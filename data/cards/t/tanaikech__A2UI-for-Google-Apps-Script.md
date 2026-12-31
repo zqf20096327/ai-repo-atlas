@@ -1,6 +1,6 @@
 # tanaikech/A2UI-for-Google-Apps-Script
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · MIT · 推送 2026-02-07 · [GitHub](https://github.com/tanaikech/A2UI-for-Google-Apps-Script) · [官网](https://medium.com/google-cloud/a2ui-for-google-apps-script-bcd0f37a3774) · 个人维护
 
 **在 Google Apps Script 中实现 Google A2UI 协议的示例项目集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tanaikech/A2UI-for-Google-Apps-Script 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

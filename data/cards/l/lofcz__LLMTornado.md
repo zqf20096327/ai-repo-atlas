@@ -1,6 +1,6 @@
 # lofcz/LLMTornado
 
-⭐ 654 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lofcz/LLMTornado) · [官网](https://llmtornado.ai) · 组织维护
+⭐ 654 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lofcz/LLMTornado) · [官网](https://llmtornado.ai) · 组织维护
 
 **.NET 的 AI agent/工作流构建 SDK，内置 30+ 提供商连接器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lofcz/LLMTornado 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-22", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-22", "2026-12-31"]
     y-axis "stars" 653 --> 657
     line [656, 655, 654, 654]
 ```
 
-2026-12-01 656 → 2026-12-30 654（-2）
+2026-12-02 656 → 2026-12-31 654（-2）
 
 
 ---

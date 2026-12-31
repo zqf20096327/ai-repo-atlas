@@ -1,6 +1,6 @@
 # 5663015/segment_anything_webui
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 81 · Python · 推送 2026-08-02 · [GitHub](https://github.com/5663015/segment_anything_webui) · 个人维护
 
 **基于 Gradio 的 Segment Anything 分割模型网页界面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "5663015/segment_anything_webui 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-11-30 81 → 2026-12-29 81（+0）
+2026-12-01 81 → 2026-12-31 81（+0）
 
 
 ---

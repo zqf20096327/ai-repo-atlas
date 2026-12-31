@@ -1,6 +1,6 @@
 # AstralBeamAI/astralbeam
 
-⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/AstralBeamAI/astralbeam) · [官网](https://astralbeam.ai) · 组织维护
+⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/AstralBeamAI/astralbeam) · [官网](https://astralbeam.ai) · 组织维护
 
 **为应用快速嵌入 AI 助手的开源 SDK 与可自托管服务**
 
@@ -45,12 +45,12 @@ AstralBeam 提供在应用中嵌入 AI 助手的能力：回答问题、通过�
 ```mermaid
 xychart-beta
     title "AstralBeamAI/astralbeam 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-31"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-12-01 32 → 2026-12-30 33（+1）
+2026-12-02 32 → 2026-12-31 33（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # OscarKjell/text
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 161 · R · 推送 2026-12-29 · [GitHub](https://github.com/OscarKjell/text) · [官网](https://r-text.org) · 个人维护
 
 **让 R 用户用 Hugging Face transformers 做文本嵌入与分析**
 
@@ -46,12 +46,12 @@ R 语言分析套件中的核心包：第一目标是作为 point solution，将
 ```mermaid
 xychart-beta
     title "OscarKjell/text 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 159 --> 161
-    line [160, 160]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 159 --> 162
+    line [160, 161]
 ```
 
-2026-11-30 160 → 2026-12-29 160（+0）
+2026-12-01 160 → 2026-12-31 161（+1）
 
 
 ---

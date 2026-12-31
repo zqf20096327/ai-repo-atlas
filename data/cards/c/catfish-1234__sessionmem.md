@@ -1,6 +1,6 @@
 # catfish-1234/sessionmem
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/catfish-1234/sessionmem) · [官网](https://www.npmjs.com/package/sessionmem) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/catfish-1234/sessionmem) · [官网](https://www.npmjs.com/package/sessionmem) · 个人维护
 
 **给 AI 编码助手提供本地跨会话记忆的 MCP 服务器**
 
@@ -40,6 +40,18 @@ sessionmem 是一个 MCP 服务器，在会话间存储决策、警告与项目�
 > L20: `sessionmem` is an MCP server that stores decisions, warnings, and project context across sessions. Claude Code hoo
 > L22: Default retrieval uses SQLite FTS5 BM25 and entity overlap. An optional
 > L30: ## Quickstart
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "catfish-1234/sessionmem 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
 
 
 ---

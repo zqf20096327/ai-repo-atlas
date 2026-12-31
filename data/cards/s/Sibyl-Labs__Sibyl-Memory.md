@@ -1,6 +1,6 @@
 # Sibyl-Labs/Sibyl-Memory
 
-⭐ 201 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Sibyl-Labs/Sibyl-Memory) · [官网](https://sibyllabs.org/products/memory) · 组织维护
+⭐ 202 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Sibyl-Labs/Sibyl-Memory) · [官网](https://sibyllabs.org/products/memory) · 组织维护
 
 **给 AI agent 提供基于文件的长期记忆基础设施（五件套）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sibyl-Labs/Sibyl-Memory 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-13", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 196 --> 202
-    line [197, 198, 199, 200, 201, 200, 201]
+    title "Sibyl-Labs/Sibyl-Memory 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-13", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 196 --> 203
+    line [197, 198, 199, 200, 201, 200, 201, 202]
 ```
 
-2026-12-01 197 → 2026-12-30 201（+4）
+2026-12-02 197 → 2026-12-31 202（+5）
 
 
 ---

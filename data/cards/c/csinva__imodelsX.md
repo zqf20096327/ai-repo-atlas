@@ -1,6 +1,6 @@
 # csinva/imodelsX
 
-⭐ 177 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/csinva/imodelsX) · [官网](https://csinva.io/imodelsX/) · 个人维护
+⭐ 178 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/csinva/imodelsX) · [官网](https://csinva.io/imodelsX/) · 个人维护
 
 **sklearn 兼容的文本可解释建模库，用 LLM 解释与预测文本数据**
 
@@ -46,12 +46,12 @@ scikit-learn 兼容的 Python 库，提供多种用 LLM 解释和预测文本数
 ```mermaid
 xychart-beta
     title "csinva/imodelsX 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
-    y-axis "stars" 176 --> 178
-    line [177, 177]
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 176 --> 179
+    line [177, 178]
 ```
 
-2026-12-01 177 → 2026-12-30 177（+0）
+2026-12-02 177 → 2026-12-31 178（+1）
 
 
 ---

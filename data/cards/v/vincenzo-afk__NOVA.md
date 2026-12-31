@@ -1,6 +1,6 @@
 # vincenzo-afk/NOVA
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 44 · Python · 推送 2026-09-19 · [GitHub](https://github.com/vincenzo-afk/NOVA) · 个人维护
 
 **本地优先的 Python 个人 AI 助手：推理、记忆、语音、视觉与设备控制**
 
@@ -46,12 +46,12 @@ Python 编写的桌面个人助手：以单一编排层整合 LLM 路由（云�
 ```mermaid
 xychart-beta
     title "vincenzo-afk/NOVA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-30 44 → 2026-12-29 44（+0）
+2026-12-01 44 → 2026-12-31 44（+0）
 
 
 ---

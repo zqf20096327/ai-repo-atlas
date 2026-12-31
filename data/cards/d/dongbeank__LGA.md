@@ -1,6 +1,6 @@
 # dongbeank/LGA
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · Python · 推送 2026-02-24 · [GitHub](https://github.com/dongbeank/LGA) · [官网](https://openreview.net/forum?id=NCQPCxN7ds) · 组织维护
 
 **论文官方实现：面向现实噪声的时间序列局部几何注意力模型**
 
@@ -45,12 +45,12 @@ ICLR 2026 论文 Local Geometry Attention (LGA) 的官方 PyTorch 实现。LGA �
 ```mermaid
 xychart-beta
     title "dongbeank/LGA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # trillion-labs/trida-stack
 
-⭐ 50 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/trillion-labs/trida-stack) · 组织维护 · 中文 README
+⭐ 51 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/trillion-labs/trida-stack) · 组织维护 · 中文 README
 
 **把自回归 LLM 转为块扩散模型并训练、部署的仓库**
 
@@ -40,6 +40,18 @@
 > L7:  Turn an LLM into a diffusion LLM.
 > L8:  Train it, serve it on a GPU, or run it on your Mac with no internet. One open source repo.
 > L78: |⚡|**`inference/<model>/`**|**nano-inference: one small, nanoGPT-style serving stack per model.** `inference/zoro-1
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "trillion-labs/trida-stack 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 49 --> 52
+    line [50, 51]
+```
+
+2026-12-30 50 → 2026-12-31 51（+1）
 
 
 ---

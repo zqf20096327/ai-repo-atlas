@@ -1,6 +1,6 @@
 # andrewbrereton/claude-sidekick
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · TypeScript · 推送 2026-10-23 · [GitHub](https://github.com/andrewbrereton/claude-sidekick) · 个人维护
 
 **连接 Claude 与本地 Ollama 的 MCP 服务器，分流简单任务省 token**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "andrewbrereton/claude-sidekick 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

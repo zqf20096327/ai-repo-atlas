@@ -1,6 +1,6 @@
 # john-carroll-sw/coffee-chat-voice-assistant
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 32 · Jupyter Notebook · MIT · 推送 2026-06-22 · [GitHub](https://github.com/john-carroll-sw/coffee-chat-voice-assistant) · 个人维护
 
 **模拟咖啡馆点单的语音助手：GPT-4o 实时 API 驱动对话点单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "john-carroll-sw/coffee-chat-voice-assistant 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-30 32 → 2026-12-29 32（+0）
+2026-12-01 32 → 2026-12-31 32（+0）
 
 
 ---

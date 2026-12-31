@@ -1,6 +1,6 @@
 # hibalos/magi2-single-gpu-bench
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/hibalos/magi2-single-gpu-bench) · 个人维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/hibalos/magi2-single-gpu-bench) · 个人维护
 
 **面向单卡用户的 482B MAGI-2 视频模型优化与基准复现套件**
 
@@ -40,6 +40,18 @@
 > L11: Sand AI's **482B** joint video+audio model **MAGI-2** officially specifies **8× ~240GB GPUs** for BF16 inference. U
 > L33: 1. **Verify AB2/paired-`u` solver, Win32 `v1`–`v5` guards, prompt hashes & CPU test suite** (no GPU required, <2 se
 > L50:  - **Linux 96GB** (see docs/LINUX_96GB_GUIDE.md for SageAttention 2++ `sm_120` build):
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hibalos/magi2-single-gpu-bench 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-30 6 → 2026-12-31 8（+2）
 
 
 ---

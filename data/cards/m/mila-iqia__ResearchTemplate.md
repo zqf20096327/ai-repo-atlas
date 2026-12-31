@@ -1,6 +1,6 @@
 # mila-iqia/ResearchTemplate
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 56 · Python · 推送 2026-05-06 · [GitHub](https://github.com/mila-iqia/ResearchTemplate) · [官网](https://mila-iqia.github.io/ResearchTemplate/) · 组织维护
 
 **Mila 出品的 ML 研究项目模板：快速搭建规范研究代码库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mila-iqia/ResearchTemplate 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
-    y-axis "stars" 53 --> 56
-    line [54, 55, 55]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
+    y-axis "stars" 53 --> 57
+    line [54, 55, 56]
 ```
 
-2026-11-30 54 → 2026-12-29 55（+1）
+2026-12-01 54 → 2026-12-31 56（+2）
 
 
 ---

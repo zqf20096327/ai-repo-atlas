@@ -1,6 +1,6 @@
 # crazyxw6/NoriLess
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/crazyxw6/NoriLess) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/crazyxw6/NoriLess) · [官网](https://noriless.thevibehosting.com/) · 个人维护 · 中文 README
 
 **BYOK 用户的本地多模型聊天客户端，带隐私脱敏**
 
@@ -40,6 +40,18 @@
 > L27: **NoriLess**（*Nori* 如海苔般轻薄纯净，*Less* 取意少即是多）是一款专为自带 API Key（BYOK）用户打造的**轻盈、安静、隐私优先**的本地多模型 AI 聊天客户端。
 > L61: - **三协议原生支持**：OpenAI 兼容格式（DeepSeek、硅基流动、OpenRouter、OpenAI、Ollama 及自定义中转）、Anthropic Claude 原生协议、Google Gemini 原生协议
 > L66: - 自动识别并遮蔽：**API Key、私钥、数据库连接串、JWT、Bearer 令牌、UUID、手机号、邮箱、身份证（校验位）、银行卡（Luhn）、统一社会信用代码（GB 32100）、IPv4/IPv6/MAC、实体地址**，
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "crazyxw6/NoriLess 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

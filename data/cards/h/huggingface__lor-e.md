@@ -1,6 +1,6 @@
 # huggingface/lor-e
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14 · Rust · 推送 2026-09-29 · [GitHub](https://github.com/huggingface/lor-e) · 组织维护
 
 **帮助 transformers 贡献者查找相关 issue 的机器人**
 
@@ -40,12 +40,12 @@ huggingface 维护的 issue 机器人：当贡献者提交问题时，机器人�
 ```mermaid
 xychart-beta
     title "huggingface/lor-e 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-30 14 → 2026-12-29 14（+0）
+2026-12-01 14 → 2026-12-31 14（+0）
 
 
 ---

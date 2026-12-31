@@ -42,6 +42,18 @@
 > L28: - ⚡ **Two-tier routing** — trivial exchanges hit a local 3B model in under a second; anything that reasons goes to 
 > L139: Claude Code headless runs every agent call — `ANTHROPIC_API_KEY` is stripped from the child environment, so there 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EuanSmith2/NZT-48 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-30 11 → 2026-12-31 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b059e1cebea0` · [字段定义](../../DATASET.md)*

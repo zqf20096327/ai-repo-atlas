@@ -1,6 +1,6 @@
 # PAIR-code/lumi
 
-⭐ 211 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PAIR-code/lumi) · [官网](https://lumi.withgoogle.com) · 组织维护
+⭐ 211 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/PAIR-code/lumi) · [官网](https://lumi.withgoogle.com) · 组织维护
 
 **帮助读者快速阅读理解 arXiv 论文的 AI 辅助阅读应用**
 
@@ -45,12 +45,12 @@ Lumi 是一个基于 Web 的论文阅读应用：针对 arXiv 论文提供多粒
 ```mermaid
 xychart-beta
     title "PAIR-code/lumi 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 210 --> 212
     line [211, 211]
 ```
 
-2026-12-01 211 → 2026-12-30 211（+0）
+2026-12-02 211 → 2026-12-31 211（+0）
 
 
 ---

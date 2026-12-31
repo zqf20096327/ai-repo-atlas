@@ -1,6 +1,6 @@
 # awslabs/fast-differential-privacy
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 146 · Python · Apache-2.0 · 推送 2026-01-22 · [GitHub](https://github.com/awslabs/fast-differential-privacy) · 组织维护
 
 **面向 PyTorch 模型的差分隐私训练优化库**
 
@@ -11,7 +11,7 @@ fastDP 是 awslabs 维护的 Python 库，通过创建 PrivacyEngine 接入标�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ fastDP 是 awslabs 维护的 Python 库，通过创建 PrivacyEngine 接入标�
 ```mermaid
 xychart-beta
     title "awslabs/fast-differential-privacy 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
     y-axis "stars" 143 --> 147
     line [144, 146, 146]
 ```
 
-2026-11-30 144 → 2026-12-29 146（+2）
+2026-12-01 144 → 2026-12-31 146（+2）
 
 
 ---

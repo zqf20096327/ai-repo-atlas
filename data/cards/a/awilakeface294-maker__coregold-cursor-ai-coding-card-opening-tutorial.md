@@ -1,6 +1,6 @@
 # awilakeface294-maker/coregold-cursor-ai-coding-card-opening-tutorial
 
-⭐ 22 · 推送 2026-12-28 · [GitHub](https://github.com/awilakeface294-maker/coregold-cursor-ai-coding-card-opening-tutorial) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 27 · 推送 2026-12-28 · [GitHub](https://github.com/awilakeface294-maker/coregold-cursor-ai-coding-card-opening-tutorial) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教 AI 编程用户用 CoreGold 虚拟卡订阅工具并限制 API 支出的教程**
 
@@ -39,6 +39,18 @@
 > L3: # ⚡ Cursor 等 AI 编程工具开通教程：用 CoreGold 稳过订阅并防 API 跑飞
 > L7: ### 一、AI 编程工具最推荐的“双卡搭配”
 > L13: #### 第一步：注册 CoreGold 账号
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "awilakeface294-maker/coregold-cursor-ai-coding-card-opening-tutorial 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 21 --> 28
+    line [22, 27]
+```
+
+2026-12-30 22 → 2026-12-31 27（+5）
 
 
 ---

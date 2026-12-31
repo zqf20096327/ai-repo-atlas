@@ -1,6 +1,6 @@
 # goblinmode2700/claude-md-generator
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · 推送 2026-03-12 · [GitHub](https://github.com/goblinmode2700/claude-md-generator) · [官网](https://necessitaslabs.vercel.app) · 个人维护
 
 **GitHub Action：为 Claude Code 项目自动生成 CLAUDE.md 治理文件**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "goblinmode2700/claude-md-generator 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-29"]
+    x-axis ["2026-12-10", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-29 10（+0）
+2026-12-10 10 → 2026-12-31 10（+0）
 
 
 ---

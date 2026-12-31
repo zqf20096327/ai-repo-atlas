@@ -1,6 +1,6 @@
 # PStarH/LLM-boost-recognition
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 63 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/PStarH/LLM-boost-recognition) · 个人维护
 
 **本地 OCR 与语音转写文本清洗工具链，含可选后端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PStarH/LLM-boost-recognition 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-29"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-12-02 63 → 2026-12-29 63（+0）
+2026-12-02 63 → 2026-12-31 63（+0）
 
 
 ---

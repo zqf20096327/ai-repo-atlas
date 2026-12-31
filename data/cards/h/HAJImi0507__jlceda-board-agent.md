@@ -1,6 +1,6 @@
 # HAJImi0507/jlceda-board-agent
 
-⭐ 5 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/HAJImi0507/jlceda-board-agent) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/HAJImi0507/jlceda-board-agent) · 个人维护 · 中文 README
 
 **首板故障反推与软硬联合诊断 Agent，面向硬件工程师**
 
@@ -41,6 +41,18 @@
 > L1: # 首板故障反推与软硬物理联合诊断 Agent（Board Agent）
 > L38: 直接把 **嘉立创 EDA 专业版工程（`.epro`/`.epro2`/`.eprj3`/`.esch2`/`.epcb2`）** + **主流示波器/逻辑分析仪原生 CSV（Rigol / Siglent / Tektroni
 > L135: Board Agent 提供零第三方依赖启动的标准 **MCP Server**（JSON-RPC 2.0 over stdio，支持换行分隔与 `Content-Length` 两种帧格式；注：仅图片 ROI 裁剪工具 `in
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HAJImi0507/jlceda-board-agent 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-30 5 → 2026-12-31 5（+0）
 
 
 ---

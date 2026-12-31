@@ -1,6 +1,6 @@
 # scrutifai/scrutifai
 
-⭐ 7 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/scrutifai/scrutifai) · [官网](https://scrutifai.com) · 组织维护
+⭐ 7 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/scrutifai/scrutifai) · [官网](https://scrutifai.com) · 组织维护
 
 **给 AI agent 各配 Linux 桌面的多 agent 编排与观察平台**
 
@@ -40,6 +40,18 @@
 > L13: You need a Windows PC with Docker Desktop and Node 20.3 or newer. If Docker Desktop is missing, the command offers 
 > L15: **ScrutifAI is free on your own PC.** You bring your own AI agent and its account: Claude Code, Codex, Gemini CLI, 
 > L21: - **A computer for each agent.** A Linux desktop in Docker, with a browser, LibreOffice, Python and the programs yo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "scrutifai/scrutifai 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-30 7 → 2026-12-31 7（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Vecshield/VecShield
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Vecshield/VecShield) · [官网](https://vecshield.org/) · 组织维护
 
 **为向量库与 RAG 管线提供安全合规扫描的开源工具**
 
@@ -11,7 +11,7 @@ VecShield 由两部分组成：一个可在自有代码中调用的检测库（v
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ VecShield 由两部分组成：一个可在自有代码中调用的检测库（v
 ```mermaid
 xychart-beta
     title "Vecshield/VecShield 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-30 20 → 2026-12-29 20（+0）
+2026-12-01 20 → 2026-12-31 20（+0）
 
 
 ---

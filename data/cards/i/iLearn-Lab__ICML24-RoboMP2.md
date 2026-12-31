@@ -1,6 +1,6 @@
 # iLearn-Lab/ICML24-RoboMP2
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 12 · Python · Apache-2.0 · 推送 2026-04-04 · [GitHub](https://github.com/iLearn-Lab/ICML24-RoboMP2) · [官网](https://aopolin-lv.github.io/RoboMP2.github.io/) · 组织维护 · 中文 README
 
 **ICML 2024 机器人操作任务的多模态感知-规划框架论文代码**
 
@@ -11,7 +11,7 @@ RoboMP2 的官方代码库：将 VIMABench 任务描述与场景观测转化为�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ RoboMP2 的官方代码库：将 VIMABench 任务描述与场景观测转化为�
 ```mermaid
 xychart-beta
     title "iLearn-Lab/ICML24-RoboMP2 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-30 12 → 2026-12-29 12（+0）
+2026-12-01 12 → 2026-12-31 12（+0）
 
 
 ---

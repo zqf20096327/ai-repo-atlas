@@ -1,6 +1,6 @@
 # codelibs/search-ann-benchmark
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · 推送 2026-12-23 · [GitHub](https://github.com/codelibs/search-ann-benchmark) · 组织维护
 
 **对多平台 ANN 搜索算法做性能评测比较的 Python CLI 基准套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "codelibs/search-ann-benchmark 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-29"]
+    x-axis ["2026-12-26", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-26 10 → 2026-12-29 10（+0）
+2026-12-26 10 → 2026-12-31 10（+0）
 
 
 ---

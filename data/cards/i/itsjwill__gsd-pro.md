@@ -1,6 +1,6 @@
 # itsjwill/gsd-pro
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 86 · JavaScript · MIT · 推送 2026-03-15 · [GitHub](https://github.com/itsjwill/gsd-pro) · [官网](https://github.com/glittercowboy/get-shit-done) · 个人维护 · 中文 README
 
 **面向 Claude Code 等编码 Agent 的规格驱动开发工作流系统**
 
@@ -11,7 +11,7 @@ GSD 原项目（TÂCHES）的 fork，本版本增加回滚/恢复、自适应上
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ GSD 原项目（TÂCHES）的 fork，本版本增加回滚/恢复、自适应上
 ```mermaid
 xychart-beta
     title "itsjwill/gsd-pro 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 85 --> 87
     line [86, 86]
 ```
 
-2026-11-30 86 → 2026-12-29 86（+0）
+2026-12-01 86 → 2026-12-31 86（+0）
 
 
 ---

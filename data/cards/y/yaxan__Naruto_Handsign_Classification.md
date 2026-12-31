@@ -1,6 +1,6 @@
 # yaxan/Naruto_Handsign_Classification
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 39 · Python · 推送 2026-10-13 · [GitHub](https://github.com/yaxan/Naruto_Handsign_Classification) · 个人维护
 
 **识别火影忍者结印手势的迁移学习图像分类项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yaxan/Naruto_Handsign_Classification 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-30 39 → 2026-12-29 39（+0）
+2026-12-01 39 → 2026-12-31 39（+0）
 
 
 ---

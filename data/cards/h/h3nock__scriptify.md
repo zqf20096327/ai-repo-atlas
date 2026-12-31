@@ -1,6 +1,6 @@
 # h3nock/scriptify
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 13 · Python · 推送 2026-12-24 · [GitHub](https://github.com/h3nock/scriptify) · [官网](https://scriptify.h3nok.dev/) · 个人维护
 
 **给开发者的手写笔迹生成模型：文本转笔尖轨迹序列**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "h3nock/scriptify 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
     y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    line [13, 14, 13]
 ```
 
-2026-11-30 13 → 2026-12-29 14（+1）
+2026-12-01 13 → 2026-12-31 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # alexgreensh/10x-oracle
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 12 · Python · 推送 2026-12-21 · [GitHub](https://github.com/alexgreensh/10x-oracle) · [官网](the10xcompany.ai) · 组织维护
 
 **让 AI 智能体检索 10x Marketers 社区 WhatsApp 历史并带引用作答**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "alexgreensh/10x-oracle 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-30 10 → 2026-12-29 11（+1）
+2026-12-01 10 → 2026-12-31 12（+2）
 
 
 ---

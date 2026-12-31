@@ -1,6 +1,6 @@
 # gabipintea/ha-ai-brain
 
-⭐ 17 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/gabipintea/ha-ai-brain) · [官网](https://github.com/gabipintea/ha-ai-brain) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gabipintea/ha-ai-brain) · [官网](https://github.com/gabipintea/ha-ai-brain) · 个人维护
 
 **Home Assistant 的自学习自动化大脑：本地习惯挖掘 + 多智能体 LLM 辅助**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gabipintea/ha-ai-brain 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-12-01 16 → 2026-12-30 17（+1）
+2026-12-02 16 → 2026-12-31 17（+1）
 
 
 ---

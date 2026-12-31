@@ -47,12 +47,12 @@ Orla 是哈佛大学 SEAS 实验室开源的 agent 执行层：agent harness 经
 ```mermaid
 xychart-beta
     title "harvard-cns/orla 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 263 --> 265
     line [264, 264]
 ```
 
-2026-12-01 264 → 2026-12-30 264（+0）
+2026-12-02 264 → 2026-12-31 264（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # cpj-dev/dsh-plugin-cc
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 106 · JavaScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/cpj-dev/dsh-plugin-cc) · 个人维护 · 中文 README
 
 **在 Claude Code 中运行 DeepSeek Harness 的斜杠命令插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cpj-dev/dsh-plugin-cc 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-21", "2026-12-31"]
     y-axis "stars" 104 --> 107
     line [105, 106, 106]
 ```
 
-2026-11-30 105 → 2026-12-29 106（+1）
+2026-12-01 105 → 2026-12-31 106（+1）
 
 
 ---

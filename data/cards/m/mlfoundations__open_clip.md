@@ -1,17 +1,17 @@
 # mlfoundations/open_clip
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 14,347 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/mlfoundations/open_clip) · 组织维护
 
-**给 CV/多模态研究者的 CLIP 类对比学习模型开源实现与训练库**
+**CLIP 对比语言-图像预训练的开源实现与预训练模型库**
 
-OpenAI CLIP 的开源 PyTorch 实现，除图像-文本对比模型外还包含语言-音频（CLAP 2）模型与生成式模型。用该代码库在 LAION-400M、LAION-2B、DataComp-1B 等数据集上训练了多种规模模型，提供预训练权重加载、零样本评估、线性探针脚本，以及从单进程到 FSDP2 的训练栈。需要 Python 3.9+ 与 PyTorch 2.6+，pip 安装；训练另有 extras 依赖。微调已训练模型需转用其 WiSE-FT 仓库。
+OpenAI CLIP 的开源实现，用 PyTorch 提供预训练与未训练模型的实例化接口、加载（本地路径与 Hugging Face checkpoint）、零样本评估与线性探测脚本，并包含 CLAP 2 音频-文本模型与生成式 GenLIP/GenLAP 训练配置。仓库本身可用于训练 CLIP 模型，提供 webdataset 格式数据准备说明与多进程训练脚本；下游分类任务的微调被引导至独立的 WiSE-FT 仓库。要求 Python 3.9+ 与 PyTorch 2.6+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -26,40 +26,39 @@ OpenAI CLIP 的开源 PyTorch 实现，除图像-文本对比模型外还包含�
 
 ## 能力要点
 
-- CLIP 类对比模型的 PyTorch 开源实现，含训练与推理代码
-- 提供多组预训练权重（LAION/DataComp/DFN/SigLIP/MetaCLIP 等）与零样本评估
-- 4.x 新增 CLAP 2 变长音频-文本模型与 NaFlex 变分辨率图像塔
-- 零样本多标签评估与线性探针的辅助脚本
+- 提供预训练模型接口 create_model_and_transforms，支持本地路径与 Hugging Face checkpoint 加载
+- 训练过 LAION-400M/2B、DataComp-1B 等数据集上的多组模型并给出零样本 ImageNet 精度表
+- 包含 CLAP 2 音频-文本模型（5 个规模）与多标签零样本评估、线性探测脚本
+- 提供 pip 训练扩展（open_clip_torch[training]）与 FSDP2、torch.compile 等训练栈
 
 ## 适用场景
 
-- 加载预训练 CLIP 模型做零样本图像分类
-- 在自己的图文/音频-文本数据上训练对比学习模型
-- 计算图像与文本嵌入用于检索下游系统
-- 复现对比学习 scaling laws 相关研究
+- 加载预训练 CLIP 模型做图像-文本嵌入与零样本分类
+- 在自建图文数据集上从头或继续训练对比学习模型
+- 将音频与文本映射到共享嵌入空间（CLAP 2）
 
 ## 场景标签
 
-`多模态` `模型训练` · 领域:感知与多模态
+`模型训练` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L12: Welcome to an open source implementation of OpenAI's CLIP (Contrastive Language-Image Pre-training). OpenCLIP also 
-> L14: Using this codebase, we have trained several models on a variety of data sources and compute budgets, ranging from 
-> L71: OpenCLIP requires Python 3.9+ and PyTorch 2.6+. Python 3.14 and 3.15 have been validated with PyTorch 2.15 for infe
+> L96: We offer a simple model interface to instantiate both pre-trained and untrained models.
+> L154: This repository is focused on training CLIP models. To fine-tune a *trained* zero-shot model on a downstream class
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mlfoundations/open_clip 星数(近 24 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29"]
-    y-axis "stars" 14292 --> 14349
-    line [14296, 14299, 14305, 14304, 14307, 14309, 14313, 14323, 14325, 14328, 14331, 14332, 14334, 14336, 14338, 14340, 14339, 14340, 14338, 14342, 14343, 14344, 14345, 14345]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-31"]
+    y-axis "stars" 14291 --> 14352
+    line [14296, 14299, 14305, 14304, 14307, 14309, 14313, 14323, 14325, 14328, 14331, 14332, 14334, 14336, 14338, 14340, 14339, 14340, 14338, 14342, 14343, 14344, 14345, 14347]
 ```
 
-2026-11-30 14,296 → 2026-12-29 14,345（+49）
+2026-12-01 14,296 → 2026-12-31 14,347（+51）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a5cc4852711c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6af90e27a053` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # SirhanMacx/Claw-ED
 
-⭐ 78 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/SirhanMacx/Claw-ED) · [官网](https://sirhanmacx.github.io/Claw-ED) · 组织维护
+⭐ 77 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/SirhanMacx/Claw-ED) · [官网](https://sirhanmacx.github.io/Claw-ED) · 组织维护
 
 **本地优先的 AI 教学助手：用教师自有课件生成可编辑教案与课件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SirhanMacx/Claw-ED 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-15", "2026-12-16", "2026-12-26", "2026-12-27", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-15", "2026-12-16", "2026-12-26", "2026-12-27", "2026-12-31"]
     y-axis "stars" 66 --> 79
-    line [67, 68, 73, 76, 77, 78, 78]
+    line [67, 68, 73, 76, 77, 78, 77]
 ```
 
-2026-12-01 67 → 2026-12-30 78（+11）
+2026-12-02 67 → 2026-12-31 77（+10）
 
 
 ---

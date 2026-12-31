@@ -1,6 +1,6 @@
 # awilakeface294-maker/coregold-ai-agent-runaway-spend-prepaid-card-circuit
 
-⭐ 26 · 推送 2026-12-23 · [GitHub](https://github.com/awilakeface294-maker/coregold-ai-agent-runaway-spend-prepaid-card-circuit) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 31 · 推送 2026-12-23 · [GitHub](https://github.com/awilakeface294-maker/coregold-ai-agent-runaway-spend-prepaid-card-circuit) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教开发者用 CoreGold 预付虚拟卡为 AI Agent API 支出设余额上限**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "awilakeface294-maker/coregold-ai-agent-runaway-spend-prepaid-card-circuit 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 10 --> 27
-    line [11, 14, 26]
+    title "awilakeface294-maker/coregold-ai-agent-runaway-spend-prepaid-card-circuit 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 33
+    line [11, 14, 26, 31]
 ```
 
-2026-12-24 11 → 2026-12-30 26（+15）
+2026-12-24 11 → 2026-12-31 31（+20）
 
 
 ---

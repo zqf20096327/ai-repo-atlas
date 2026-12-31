@@ -1,6 +1,6 @@
 # chizkidd/mnielsen-neural-networks-and-deep-learning
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Jupyter Notebook · MIT · 推送 2026-10-03 · [GitHub](https://github.com/chizkidd/mnielsen-neural-networks-and-deep-learning) · [官网](https://chizkidd.github.io/mnielsen-neural-networks-and-deep-learning/) · 个人维护
 
 **Nielsen《神经网络与深度学习》在线书的 Notebook 实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "chizkidd/mnielsen-neural-networks-and-deep-learning 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-29"]
+    x-axis ["2026-12-12", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2026-12-29 10（+0）
+2026-12-12 10 → 2026-12-31 10（+0）
 
 
 ---

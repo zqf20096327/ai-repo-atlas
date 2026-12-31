@@ -1,6 +1,6 @@
 # jina-ai/embedding-fingerprints
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 23 · Python · 推送 2026-03-07 · [GitHub](https://github.com/jina-ai/embedding-fingerprints) · [官网](https://embedding-inversion-demo.jina.ai) · 组织维护
 
 **识别嵌入向量来自哪个嵌入模型的分类工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jina-ai/embedding-fingerprints 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-30 23 → 2026-12-29 23（+0）
+2026-12-01 23 → 2026-12-31 23（+0）
 
 
 ---

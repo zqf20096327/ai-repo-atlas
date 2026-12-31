@@ -1,6 +1,6 @@
 # kobaltgit/StatCraft
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 71 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/kobaltgit/StatCraft) · [官网](https://statcraft-mu.vercel.app/) · 组织维护
 
 **给研究人员/统计学者：Safe Rust 编写的 SPSS 风格统计分析软件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kobaltgit/StatCraft 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-31"]
     y-axis "stars" 67 --> 72
     line [68, 70, 71, 71]
 ```
 
-2026-11-30 68 → 2026-12-29 71（+3）
+2026-12-01 68 → 2026-12-31 71（+3）
 
 
 ---

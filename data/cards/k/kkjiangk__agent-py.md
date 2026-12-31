@@ -1,6 +1,6 @@
 # kkjiangk/agent-py
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 101 · Python · 推送 2026-10-04 · [GitHub](https://github.com/kkjiangk/agent-py) · 个人维护 · 中文 README
 
 **个人 AIOps 工程：用 agent 诊断告警并生成带证据的处置报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kkjiangk/agent-py 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-31"]
     y-axis "stars" 99 --> 102
     line [100, 101, 101]
 ```
 
-2026-11-22 100 → 2026-12-29 101（+1）
+2026-11-23 100 → 2026-12-31 101（+1）
 
 
 ---

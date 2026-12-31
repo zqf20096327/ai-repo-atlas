@@ -46,12 +46,12 @@ MCP 服务器，通过 stdio 为 AI 客户端提供 Docker 容器内的完整 Ub
 ```mermaid
 xychart-beta
     title "tawgroup/taw-computer 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-31"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-01 14 → 2026-12-30 14（+0）
+2026-12-02 14 → 2026-12-31 14（+0）
 
 
 ---

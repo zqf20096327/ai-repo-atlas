@@ -1,6 +1,6 @@
 # mcatoms-xyz/mycapsul
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · HTML · 推送 2026-09-04 · [GitHub](https://github.com/mcatoms-xyz/mycapsul) · [官网](https://mycapsul.com) · 个人维护
 
 **给 Claude Desktop 用户的个人生活仪表盘插件**
 
@@ -46,12 +46,12 @@ MyCapsul 是一个安装于 Claude Desktop（Cowork 模式）的插件：Agent �
 ```mermaid
 xychart-beta
     title "mcatoms-xyz/mycapsul 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-29 10（+0）
+2026-12-01 10 → 2026-12-31 10（+0）
 
 
 ---

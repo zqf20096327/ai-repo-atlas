@@ -45,13 +45,13 @@ e3d-pilot 让多个已配置的 AI 模型（Claude、Codex、Grok、Devin 等适
 
 ```mermaid
 xychart-beta
-    title "spacepacket1/e3d-pilot 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    title "spacepacket1/e3d-pilot 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
 ```
 
-2026-12-01 11 → 2026-12-30 12（+1）
+2026-12-02 12 → 2026-12-31 12（+0）
 
 
 ---

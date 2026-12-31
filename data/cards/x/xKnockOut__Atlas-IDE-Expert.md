@@ -1,6 +1,6 @@
 # xKnockOut/Atlas-IDE-Expert
 
-⭐ 18 · Pascal · MIT · 推送 2026-12-28 · [GitHub](https://github.com/xKnockOut/Atlas-IDE-Expert) · 个人维护
+⭐ 20 · Pascal · MIT · 推送 2026-12-28 · [GitHub](https://github.com/xKnockOut/Atlas-IDE-Expert) · 个人维护
 
 **RAD Studio 插件：代码分析重构增强，MCP 让 AI 助手接入 IDE**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xKnockOut/Atlas-IDE-Expert 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-30"]
-    y-axis "stars" 10 --> 19
-    line [11, 13, 16, 17, 18, 18]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-31"]
+    y-axis "stars" 10 --> 21
+    line [11, 13, 16, 17, 18, 20]
 ```
 
-2026-12-01 11 → 2026-12-30 18（+7）
+2026-12-02 11 → 2026-12-31 20（+9）
 
 
 ---

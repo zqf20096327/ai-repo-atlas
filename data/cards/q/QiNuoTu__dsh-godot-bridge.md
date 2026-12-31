@@ -1,6 +1,6 @@
 # QiNuoTu/dsh-godot-bridge
 
-⭐ 8 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/QiNuoTu/dsh-godot-bridge) · [官网](https://github.com/QiNuoTu/dsh-godot-bridge#readme) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/QiNuoTu/dsh-godot-bridge) · [官网](https://github.com/QiNuoTu/dsh-godot-bridge#readme) · 个人维护 · 中文 README
 
 **DSH 插件：让 AI 通过 TCP 操作 Godot 引擎做全栈游戏开发**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "QiNuoTu/dsh-godot-bridge 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-26", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 2 --> 9
-    line [3, 5, 6, 8]
+    title "QiNuoTu/dsh-godot-bridge 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 10
+    line [3, 5, 6, 8, 9]
 ```
 
-2026-12-18 3 → 2026-12-30 8（+5）
+2026-12-18 3 → 2026-12-31 9（+6）
 
 
 ---

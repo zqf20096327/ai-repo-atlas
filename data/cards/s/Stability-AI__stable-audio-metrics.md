@@ -1,6 +1,6 @@
 # Stability-AI/stable-audio-metrics
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 307 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Stability-AI/stable-audio-metrics) · 组织维护
 
 **面向长篇全频段立体声生成模型的音频评测指标集**
 
@@ -11,7 +11,7 @@ Stability-AI 维护的音乐/音频生成模型评测工具：将既有序列适
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Stability-AI 维护的音乐/音频生成模型评测工具：将既有序列适
 ```mermaid
 xychart-beta
     title "Stability-AI/stable-audio-metrics 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 306 --> 308
     line [307, 307]
 ```
 
-2026-11-30 307 → 2026-12-29 307（+0）
+2026-12-01 307 → 2026-12-31 307（+0）
 
 
 ---

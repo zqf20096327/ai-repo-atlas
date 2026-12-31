@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "lebsral/DSPy-Programming-not-prompting-LMs-skills 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-30"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    title "lebsral/DSPy-Programming-not-prompting-LMs-skills 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-31"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-12-01 12 → 2026-12-30 13（+1）
+2026-12-02 13 → 2026-12-31 13（+0）
 
 
 ---

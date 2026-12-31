@@ -1,6 +1,6 @@
 # SD-inst/cozyui
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/SD-inst/cozyui) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/SD-inst/cozyui) · 个人维护 · 中文 README
 
 **为 ComfyUI 提供图像/视频/音频生成的易用前端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SD-inst/cozyui 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-26", "2026-12-30"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    title "SD-inst/cozyui 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-26", "2026-12-31"]
+    y-axis "stars" 16 --> 19
+    line [17, 18, 18]
 ```
 
-2026-12-01 16 → 2026-12-30 18（+2）
+2026-12-02 17 → 2026-12-31 18（+1）
 
 
 ---

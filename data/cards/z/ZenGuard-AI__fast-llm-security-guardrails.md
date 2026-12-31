@@ -1,6 +1,6 @@
 # ZenGuard-AI/fast-llm-security-guardrails
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 154 · Python · MIT · 推送 2026-02-03 · [GitHub](https://github.com/ZenGuard-AI/fast-llm-security-guardrails) · [官网](https://zenguard.ai/) · 组织维护
 
 **面向 AI Agent 的实时安全防护层：检测提示注入/越狱/PII 泄露**
 
@@ -11,7 +11,7 @@ ZenGuard 提供面向 AI Agent 运行时的信任层 SDK，通过检测器在运
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ ZenGuard 提供面向 AI Agent 运行时的信任层 SDK，通过检测器在运
 ```mermaid
 xychart-beta
     title "ZenGuard-AI/fast-llm-security-guardrails 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 153 --> 155
     line [154, 154]
 ```
 
-2026-11-30 154 → 2026-12-29 154（+0）
+2026-12-01 154 → 2026-12-31 154（+0）
 
 
 ---

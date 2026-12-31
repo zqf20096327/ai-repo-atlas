@@ -1,6 +1,6 @@
 # dripston/hackathon-winners
 
-⭐ 29 · 推送 2026-11-04 · [GitHub](https://github.com/dripston/hackathon-winners) · 个人维护
+⭐ 30 · 推送 2026-11-04 · [GitHub](https://github.com/dripston/hackathon-winners) · 个人维护
 
 **软件黑客松获奖项目链接策展清单（AI/Web3/学生/全球赛事）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dripston/hackathon-winners 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-23", "2026-12-30"]
-    y-axis "stars" 25 --> 30
-    line [26, 27, 26, 27, 28, 29, 29]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-23", "2026-12-31"]
+    y-axis "stars" 25 --> 31
+    line [26, 27, 26, 27, 28, 29, 30]
 ```
 
-2026-12-01 26 → 2026-12-30 29（+3）
+2026-12-02 26 → 2026-12-31 30（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # ChensirJ/FaceFusionMac
 
-⭐ 9 · Swift · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/ChensirJ/FaceFusionMac) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 Mac 用户的开箱即用本地离线换脸/换头工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

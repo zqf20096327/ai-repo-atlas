@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/SRPO
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 1,278 · Python · NOASSERTION · 推送 2026-05-11 · [GitHub](https://github.com/Tencent-Hunyuan/SRPO) · [官网](https://tencent.github.io/srpo-project-page/) · 组织维护 · 中文 README
 
 **按细粒度人类偏好对齐扩散模型全轨迹的训练方法与代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/SRPO 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-31"]
     y-axis "stars" 1277 --> 1280
     line [1278, 1279, 1278, 1278]
 ```
 
-2026-11-30 1,278 → 2026-12-29 1,278（+0）
+2026-12-01 1,278 → 2026-12-31 1,278（+0）
 
 
 ---

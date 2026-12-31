@@ -1,6 +1,6 @@
 # ErdemOzgen/blackdagger
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 120 · Go · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/ErdemOzgen/blackdagger) · [官网](https://blackdagger.readthedocs.io/) · 个人维护
 
 **面向 DevOps/DevSecOps/CART 的 YAML DAG 工作流编排工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ErdemOzgen/blackdagger 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
     y-axis "stars" 119 --> 122
     line [121, 120, 120]
 ```
 
-2026-11-30 121 → 2026-12-29 120（-1）
+2026-12-01 121 → 2026-12-31 120（-1）
 
 
 ---

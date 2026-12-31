@@ -42,6 +42,18 @@
 > L17: Instead, it audits **five 100% deterministic, wire-level engineering signals** that directly affect whether your co
 > L30: Requires **Node.js >= 18** (uses built-in `fetch`, `node:crypto`, `node:perf_hooks`; zero npm dependencies).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gogoapi-dev/llm-relay-doctor 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-30 5 → 2026-12-31 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5c9232edf84c` · [字段定义](../../DATASET.md)*

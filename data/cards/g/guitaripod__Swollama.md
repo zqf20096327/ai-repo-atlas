@@ -1,6 +1,6 @@
 # guitaripod/Swollama
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Swift · NOASSERTION · 推送 2026-07-20 · [GitHub](https://github.com/guitaripod/Swollama) · [官网](https://guitaripod.github.io/Swollama/) · 个人维护
 
 **Swift 开发者访问 Ollama API 的类型安全 SDK 与 CLI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "guitaripod/Swollama 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-30 17 → 2026-12-29 17（+0）
+2026-12-01 17 → 2026-12-31 17（+0）
 
 
 ---

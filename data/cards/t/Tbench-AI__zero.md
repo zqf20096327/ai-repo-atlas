@@ -42,6 +42,18 @@ Tbench Zero 是一个面向 AI/GPU 计算的源到源 AOT 编译器与语言：�
 > L45: |**1. `zero-core` Multi-Vendor Compiler**|`zero check --json`, `zero build`, `zero test`, `native/zeroc`, `compiler
 > L90: ## Quickstart (1-Command Install or Offline Source Build, Zero GPU Required)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Tbench-AI/zero 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-30 4 → 2026-12-31 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `61906267544a` · [字段定义](../../DATASET.md)*

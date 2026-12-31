@@ -40,6 +40,18 @@
 > L5: Implementation of 2-simplicial attention proposed by Clift et al. (2019) and the recent attempt to make practical in
 > L23: from simplicial_attention import SlidingWindowTwoSimplicialMHA
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lucidrains/simplicial-attention 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 48 --> 50
+    line [49, 49]
+```
+
+2026-12-30 49 → 2026-12-31 49（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `034807942566` · [字段定义](../../DATASET.md)*

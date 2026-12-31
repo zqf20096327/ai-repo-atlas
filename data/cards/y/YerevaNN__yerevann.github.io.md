@@ -1,6 +1,6 @@
 # YerevaNN/yerevann.github.io
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 15 · SCSS · NOASSERTION · 推送 2026-02-26 · [GitHub](https://github.com/YerevaNN/yerevann.github.io) · 组织维护
 
 **基于 Jekyll/Poole 主题的机器学习研究博客站点**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YerevaNN/yerevann.github.io 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-29 15（+0）
+2026-12-01 15 → 2026-12-31 15（+0）
 
 
 ---

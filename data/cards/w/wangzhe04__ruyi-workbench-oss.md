@@ -1,6 +1,6 @@
 # wangzhe04/ruyi-workbench-oss
 
-⭐ 54 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/wangzhe04/ruyi-workbench-oss) · [官网](https://github.com/wangzhe04/ruyi-workbench-oss/releases) · 个人维护 · 中文 README
+⭐ 54 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/wangzhe04/ruyi-workbench-oss) · [官网](https://github.com/wangzhe04/ruyi-workbench-oss/releases) · 个人维护 · 中文 README
 
 **Windows 本地 AI 工作台：让模型动手办事、可撤销、可离线**
 
@@ -47,12 +47,12 @@ clean-room 实现的 Windows 本地 AI 工作台，面向不写代码的知识�
 ```mermaid
 xychart-beta
     title "wangzhe04/ruyi-workbench-oss 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-12", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-12", "2026-12-31"]
     y-axis "stars" 51 --> 55
     line [52, 53, 54, 54]
 ```
 
-2026-12-01 52 → 2026-12-30 54（+2）
+2026-12-02 52 → 2026-12-31 54（+2）
 
 
 ---

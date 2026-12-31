@@ -1,6 +1,6 @@
 # haoran-zha/Awesome-Spiking-Neural-Networks-Hub
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 111 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/haoran-zha/Awesome-Spiking-Neural-Networks-Hub) · 个人维护 · 中文 README
 
 **脉冲神经网络领域双语资源总目录：论文/模型/硬件/数据集/研究组**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "haoran-zha/Awesome-Spiking-Neural-Networks-Hub 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-16", "2026-12-18", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-16", "2026-12-18", "2026-12-31"]
     y-axis "stars" 110 --> 120
     line [119, 112, 111, 111]
 ```
 
-2026-11-30 119 → 2026-12-29 111（-8）
+2026-12-01 119 → 2026-12-31 111（-8）
 
 
 ---

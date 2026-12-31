@@ -1,6 +1,6 @@
 # ali-kamali/Axon.MCP.Server
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 167 · Python · NOASSERTION · 推送 2026-06-30 · [GitHub](https://github.com/ali-kamali/Axon.MCP.Server) · [官网](https://ali-kamali.github.io/Axon.MCP.Server/) · 个人维护
 
 **把代码库变成 MCP 知识库，为 AI IDE 提供代码智能上下文**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ali-kamali/Axon.MCP.Server 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-16", "2026-12-29"]
+    x-axis ["2026-11-23", "2026-12-16", "2026-12-31"]
     y-axis "stars" 165 --> 168
     line [166, 167, 167]
 ```
 
-2026-11-22 166 → 2026-12-29 167（+1）
+2026-11-23 166 → 2026-12-31 167（+1）
 
 
 ---

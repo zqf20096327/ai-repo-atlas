@@ -1,6 +1,6 @@
 # EricFeng9/whoami
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/EricFeng9/whoami) · 个人维护 · 中文 README
+⭐ 21 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/EricFeng9/whoami) · 个人维护 · 中文 README
 
 **给个人用户跨 AI 平台共享同一份个人上下文的 Markdown 记忆框架**
 
@@ -46,13 +46,13 @@ Who-am-I 提供一套通用的文件结构与读写规则（AGENTS.md、INDEX.md
 
 ```mermaid
 xychart-beta
-    title "EricFeng9/whoami 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-26", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 3 --> 19
-    line [4, 5, 13, 18]
+    title "EricFeng9/whoami 星数(近 5 点)"
+    x-axis ["2026-12-16", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 3 --> 22
+    line [4, 5, 13, 18, 21]
 ```
 
-2026-12-16 4 → 2026-12-30 18（+14）
+2026-12-16 4 → 2026-12-31 21（+17）
 
 
 ---

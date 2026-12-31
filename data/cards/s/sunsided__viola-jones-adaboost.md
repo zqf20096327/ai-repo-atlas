@@ -1,6 +1,6 @@
 # sunsided/viola-jones-adaboost
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 57 · Jupyter Notebook · 推送 2026-05-16 · [GitHub](https://github.com/sunsided/viola-jones-adaboost) · 个人维护
 
 **用 AdaBoost 训练 Viola-Jones 人脸检测级联的 Jupyter 实现**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "sunsided/viola-jones-adaboost 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-30 57 → 2026-12-29 57（+0）
+2026-12-01 57 → 2026-12-31 57（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ellivien/ellivien-pulsetap
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 21 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ellivien/ellivien-pulsetap) · 个人维护
 
 **AI 伴侣主动推送通知的参考实现：由模型决定是否联系用户**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ellivien/ellivien-pulsetap 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-22", "2026-12-29"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-22", "2026-12-31"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21]
 ```
 
-2026-12-10 18 → 2026-12-29 20（+2）
+2026-12-10 18 → 2026-12-31 21（+3）
 
 
 ---

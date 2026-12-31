@@ -1,6 +1,6 @@
 # RxAi-Aus/amp
 
-⭐ 40 · JavaScript · NOASSERTION · 推送 2026-10-16 · [GitHub](https://github.com/RxAi-Aus/amp) · [官网](https://amp.rxai.com.au/) · 组织维护
+⭐ 41 · JavaScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/RxAi-Aus/amp) · [官网](https://amp.rxai.com.au/) · 组织维护
 
 **基于 GitHub 仓库的 AI agent 共享记忆系统**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RxAi-Aus/amp 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-27", "2026-12-30"]
-    y-axis "stars" 30 --> 41
-    line [31, 32, 33, 34, 37, 39, 40]
+    title "RxAi-Aus/amp 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-27", "2026-12-30", "2026-12-31"]
+    y-axis "stars" 30 --> 42
+    line [31, 32, 33, 34, 37, 39, 40, 41]
 ```
 
-2026-12-01 31 → 2026-12-30 40（+9）
+2026-12-02 31 → 2026-12-31 41（+10）
 
 
 ---

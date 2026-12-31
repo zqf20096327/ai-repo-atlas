@@ -1,6 +1,6 @@
 # google-deepmind/liveav_bench
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/google-deepmind/liveav_bench) · 组织维护
 
 **评测实时看视频对话助手的基准：流式送视频并按三大支柱打分**
 
@@ -11,7 +11,7 @@ Google DeepMind 发布的评测基准，用数分钟真实第一人称/屏幕共
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Google DeepMind 发布的评测基准，用数分钟真实第一人称/屏幕共
 ```mermaid
 xychart-beta
     title "google-deepmind/liveav_bench 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-24", "2026-12-31"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-24 10 → 2026-12-29 10（+0）
+2026-12-24 10 → 2026-12-31 11（+1）
 
 
 ---

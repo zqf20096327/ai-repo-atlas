@@ -1,6 +1,6 @@
 # jrcalgo/generative-mouse-trajectories
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-08-01 · [GitHub](https://github.com/jrcalgo/generative-mouse-trajectories) · [官网](https://crates.io/crates/mouse-collection-environment) · 个人维护
 
 **采集并生成拟真鼠标轨迹的 GAN 系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jrcalgo/generative-mouse-trajectories 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
     y-axis "stars" 14 --> 17
     line [16, 15, 15]
 ```
 
-2026-11-30 16 → 2026-12-29 15（-1）
+2026-12-01 16 → 2026-12-31 15（-1）
 
 
 ---

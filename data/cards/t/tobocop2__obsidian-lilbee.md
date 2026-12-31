@@ -1,6 +1,6 @@
 # tobocop2/obsidian-lilbee
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/tobocop2/obsidian-lilbee) · [官网](https://obsidian.lilbee.sh) · 个人维护
 
 **Obsidian 插件：把笔记库变成可对话的本地自托管知识引擎**
 
@@ -11,7 +11,7 @@ lilbee 是一个 Obsidian 社区插件，在 Obsidian 内运行同名的本地�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ lilbee 是一个 Obsidian 社区插件，在 Obsidian 内运行同名的本地�
 ```mermaid
 xychart-beta
     title "tobocop2/obsidian-lilbee 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-19", "2026-12-31"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-30 13 → 2026-12-29 14（+1）
+2026-12-01 13 → 2026-12-31 14（+1）
 
 
 ---

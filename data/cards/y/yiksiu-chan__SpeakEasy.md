@@ -1,6 +1,6 @@
 # yiksiu-chan/SpeakEasy
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-03-07 · [GitHub](https://github.com/yiksiu-chan/SpeakEasy) · [官网](https://arxiv.org/abs/2502.04322) · 组织维护
 
 **LLM 越狱攻击研究框架：多轮/多语言诱导攻击与危害评分**
 
@@ -11,7 +11,7 @@ ICML 2025 论文 Speak Easy 的官方代码库。提供基于多步、多语言�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ ICML 2025 论文 Speak Easy 的官方代码库。提供基于多步、多语言�
 ```mermaid
 xychart-beta
     title "yiksiu-chan/SpeakEasy 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-29 16（+0）
+2026-12-01 16 → 2026-12-31 16（+0）
 
 
 ---

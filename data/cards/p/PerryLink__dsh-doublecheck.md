@@ -1,6 +1,6 @@
 # PerryLink/dsh-doublecheck
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 64 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/PerryLink/dsh-doublecheck) · [官网](https://www.npmjs.com/package/dsh-doublecheck) · 组织维护 · 中文 README
 
 **DeepSeek Harness 的交付质量门禁插件：验需求、测实现、裁决交付**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-doublecheck 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-06", "2026-12-28", "2026-12-31"]
     y-axis "stars" 61 --> 65
     line [62, 63, 64, 64]
 ```
 
-2026-11-30 62 → 2026-12-29 64（+2）
+2026-12-01 62 → 2026-12-31 64（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # mindspore-ai/community
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 68 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/mindspore-ai/community) · 组织维护 · 中文 README
 
 **MindSpore 社区治理资料仓库：章程、CLA、行为准则等**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mindspore-ai/community 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-11-30 68 → 2026-12-29 68（+0）
+2026-12-01 68 → 2026-12-31 68（+0）
 
 
 ---

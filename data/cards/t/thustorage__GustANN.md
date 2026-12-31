@@ -1,6 +1,6 @@
 # thustorage/GustANN
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 33 · Cuda · 推送 2026-12-18 · [GitHub](https://github.com/thustorage/GustANN) · 组织维护 · 中文 README
 
 **单 GPU 十亿级向量检索引擎：SSD/内存/显存多模式**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thustorage/GustANN 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-30 33 → 2026-12-29 33（+0）
+2026-12-01 33 → 2026-12-31 33（+0）
 
 
 ---

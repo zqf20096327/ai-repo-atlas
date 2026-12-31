@@ -1,6 +1,6 @@
 # hadagaga/FinalHalo
 
-⭐ 17 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/hadagaga/FinalHalo) · 个人维护 · 中文 README
+⭐ 19 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/hadagaga/FinalHalo) · 个人维护 · 中文 README
 
 **面向开发者的 Go 长时自主任务 agent 运行框架**
 
@@ -39,6 +39,18 @@
 
 > L3:  A thin, KV-cache-first Go agent harness for long-running autonomous tasks.
 > L23: |**Thin Harness**|Single static Go binary (zero CGO, pure-Go SQLite). Minimal prompt overhead—let the model drive t
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hadagaga/FinalHalo 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 16 --> 20
+    line [17, 19]
+```
+
+2026-12-30 17 → 2026-12-31 19（+2）
 
 
 ---

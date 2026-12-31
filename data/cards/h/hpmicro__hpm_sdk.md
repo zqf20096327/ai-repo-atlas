@@ -1,6 +1,6 @@
 # hpmicro/hpm_sdk
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 257 · C · BSD-3-Clause · 推送 2026-09-29 · [GitHub](https://github.com/hpmicro/hpm_sdk) · [官网](https://hpm-sdk.readthedocs.io/) · 组织维护 · 中文 README
 
 **HPMicro MCU 的嵌入式软件开发套件（驱动/中间件/RTOS）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "hpmicro/hpm_sdk 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-24", "2026-12-29"]
-    y-axis "stars" 253 --> 257
-    line [254, 255, 256, 256]
+    x-axis ["2026-12-01", "2026-12-13", "2026-12-24", "2026-12-31"]
+    y-axis "stars" 253 --> 258
+    line [254, 255, 256, 257]
 ```
 
-2026-11-30 254 → 2026-12-29 256（+2）
+2026-12-01 254 → 2026-12-31 257（+3）
 
 
 ---

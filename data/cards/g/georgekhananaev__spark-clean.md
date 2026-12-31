@@ -1,6 +1,6 @@
 # georgekhananaev/spark-clean
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 53 · Swift · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/georgekhananaev/spark-clean) · [官网](https://github.com/georgekhananaev/spark-clean/releases) · 个人维护 · 中文 README
 
 **面向开发者的 macOS 磁盘清理与存储分析应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "georgekhananaev/spark-clean 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-31"]
     y-axis "stars" 50 --> 54
     line [51, 52, 53, 53]
 ```
 
-2026-11-30 51 → 2026-12-29 53（+2）
+2026-12-01 51 → 2026-12-31 53（+2）
 
 
 ---

@@ -41,6 +41,18 @@
 > L6: interface for custom studies and automated trading systems, converted from HTML to Markdown that is
 > L7: easy to search and ready for coding agents.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "power-shift/sierrachart-acsil-docs 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-30 15 → 2026-12-31 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e8c35c96e1dc` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # upb-lea/reinforcement_learning_course_materials
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 1,201 · Jupyter Notebook · NOASSERTION · 推送 2026-01-05 · [GitHub](https://github.com/upb-lea/reinforcement_learning_course_materials) · 组织维护
 
 **帕德博恩大学强化学习课程讲义与习题集（含视频）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "upb-lea/reinforcement_learning_course_materials 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-14", "2026-12-28", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-14", "2026-12-28", "2026-12-31"]
     y-axis "stars" 1198 --> 1202
     line [1199, 1200, 1201, 1201]
 ```
 
-2026-11-30 1,199 → 2026-12-29 1,201（+2）
+2026-12-01 1,199 → 2026-12-31 1,201（+2）
 
 
 ---

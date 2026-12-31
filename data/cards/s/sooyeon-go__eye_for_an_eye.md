@@ -1,6 +1,6 @@
 # sooyeon-go/eye_for_an_eye
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 36 · Jupyter Notebook · 推送 2026-03-09 · [GitHub](https://github.com/sooyeon-go/eye_for_an_eye) · 个人维护
 
 **论文官方实现：扩散模型中按语义对应做外观迁移**
 
@@ -45,12 +45,12 @@ WACV 2026 论文 Eye-for-an-eye 的官方代码实现：在文本到图像扩散
 ```mermaid
 xychart-beta
     title "sooyeon-go/eye_for_an_eye 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-12-01", "2026-12-31"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
 ```
 
-2026-11-30 35 → 2026-12-29 35（+0）
+2026-12-01 35 → 2026-12-31 36（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # carbongotfound/hench
 
-⭐ 3 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/carbongotfound/hench) · 个人维护
+⭐ 4 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/carbongotfound/hench) · 个人维护
 
 **在本地电脑上执行实际任务的 AI bot 团队桌面应用**
 
@@ -41,6 +41,18 @@
 > L3: Hench is a small desktop app with a crew of AI bots in it. You tell one what you need, it does the work on your own 
 > L61: - **Real work on your computer.** Files, commands, documents, spreadsheets, web research.
 > L87: Chats, memory, routines and files sit in a folder on your computer, and keys are locked with your Windows account o
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "carbongotfound/hench 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-30 3 → 2026-12-31 4（+1）
 
 
 ---

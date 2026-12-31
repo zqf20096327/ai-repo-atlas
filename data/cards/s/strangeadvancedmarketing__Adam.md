@@ -1,6 +1,6 @@
 # strangeadvancedmarketing/Adam
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-07-12 · [GitHub](https://github.com/strangeadvancedmarketing/Adam) · [官网](https://strangeadvancedmarketing.github.io/Adam/) · 个人维护
 
 **给本地 AI 助手的 5 层持久记忆与身份架构（基于 OpenClaw）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "strangeadvancedmarketing/Adam 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-29"]
+    x-axis ["2026-12-01", "2026-12-31"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-30 45 → 2026-12-29 45（+0）
+2026-12-01 45 → 2026-12-31 45（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # onnx/onnx-r
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 50 · R · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/onnx/onnx-r) · [官网](https://onnx.ai/onnx-r/) · 个人维护
 
 **在 R 语言中运行 ONNX 模型推理的接口包**
 
@@ -11,7 +11,7 @@ ONNX 的 R 语言接口，提供对 ONNX 开放模型格式（深度学习与传
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,12 +43,12 @@ ONNX 的 R 语言接口，提供对 ONNX 开放模型格式（深度学习与传
 ```mermaid
 xychart-beta
     title "onnx/onnx-r 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-29"]
-    y-axis "stars" 48 --> 50
-    line [49, 49]
+    x-axis ["2026-12-19", "2026-12-31"]
+    y-axis "stars" 48 --> 51
+    line [49, 50]
 ```
 
-2026-12-19 49 → 2026-12-29 49（+0）
+2026-12-19 49 → 2026-12-31 50（+1）
 
 
 ---

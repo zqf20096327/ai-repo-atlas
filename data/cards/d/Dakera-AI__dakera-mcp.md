@@ -41,6 +41,18 @@ MCP server 形式的记忆引擎，将任何 MCP 兼容 agent 的对话记忆持
 > L7: Works with Claude, Claude Code, and any MCP-compatible framework.
 > L9: Part of Dakera AI — the memory engine for AI agents.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Dakera-AI/dakera-mcp 星数(近 2 点)"
+    x-axis ["2026-12-30", "2026-12-31"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-30 10 → 2026-12-31 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `93035ec490df` · [字段定义](../../DATASET.md)*

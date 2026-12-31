@@ -1,6 +1,6 @@
 # ashlrai/phantom-secrets
 
-⭐ 20 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ashlrai/phantom-secrets) · [官网](https://phm.dev/secrets) · 个人维护
+⭐ 21 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ashlrai/phantom-secrets) · [官网](https://phm.dev/secrets) · 个人维护
 
 **防 AI 编码代理泄露 API 密钥的本地保险库与代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ashlrai/phantom-secrets 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-30"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-31"]
     y-axis "stars" 19 --> 22
-    line [20, 21, 20, 20]
+    line [20, 21, 20, 21]
 ```
 
-2026-12-01 20 → 2026-12-30 20（+0）
+2026-12-02 20 → 2026-12-31 21（+1）
 
 
 ---
