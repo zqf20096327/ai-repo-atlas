@@ -1,10 +1,10 @@
 # ahpxex/read-aware
 
-⭐ 560 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/ahpxex/read-aware) · [官网](https://readaware.app/) · 组织维护 · 中文 README
+⭐ 560 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/ahpxex/read-aware) · [官网](https://readaware.app/) · 个人维护 · 中文 README
 
-**面向读者的多端电子书阅读器，内置带记忆的阅读 agent**
+**面向读者的跨平台电子书阅读器，带可扩展阅读 agent 与记忆**
 
-跨 macOS/Windows/Linux/Android/iOS 的开源电子书阅读与管理应用，支持 EPUB、MOBI、PDF、漫画等十余种格式，无格式转换统一阅读与批注模型，可导入 Calibre 书库并迁移 Kindle/KOReader/Kobo 批注。核心是一个可调用工具、按上下文回答、跨书构建长期记忆的阅读 agent，配沙箱插件系统扩展 TTS、词典、主题等；同步采用设备端加密，走官方 relay 或自建 WebDAV；本地优先可完全离线使用，AI 推理为可选项。
+跨 macOS、Windows、Linux、Android、iOS 的开源阅读器，支持 EPUB/MOBI/AZW3/PDF/DOCX/漫画等十余种格式的统一阅读、批注与进度模型，可导入 Calibre 库并迁移 Kindle/KOReader/Kobo 批注。核心机制为单一 agent 编排检索、上下文组装、工具调用与记忆更新；检索基于 SQLite FTS 与范围/时近/重要性信号，不依赖向量数据库。数据本地优先，跨设备同步经端到端加密，可用官方 relay 或自建 WebDAV。AI 推理可选，离线亦可完整使用阅读功能。
 
 ## 筛选速览
 
@@ -21,26 +21,26 @@
 ## 能力要点
 
 - 单一 agent 编排检索、上下文组装、工具调用与记忆更新
-- 支持 12+ 阅读格式与 Calibre metadata.db 整库导入
-- 设备端加密的端到端同步（官方 relay 或自建 WebDAV）
-- 沙箱插件市场：词典、TTS、主题、RSS、新 agent 工具
+- 十余种电子书与漫画格式共享同一阅读/批注/进度模型，无需格式转换
+- 沙盒化插件市场：TTS、词典、主题、RSS、同步与 agent 工具扩展
+- 端到端加密同步：官方 relay 或自有 WebDAV，本地优先可离线
 
 ## 适用场景
 
-- 统一管理 EPUB/PDF/漫画等多格式书库与阅读进度
-- 阅读中就生僻段落向 AI 提问而不离开当前书页
-- 把 Kindle/KOReader 上的批注迁移过来继续阅读
-- 用自己的 WebDAV 存储加密同步多设备数据
+- 在一个应用里管理 Calibre 书库并跨手机/平板/电脑接续阅读
+- 阅读中对生僻段落直接向 AI 提问或查词
+- 通过 WebDAV 自建服务器保存加密的书籍与笔记
+- 积累生词与批注并转化为复习材料
 
 ## 场景标签
 
- · 领域:阅读/知识管理
+`知识库管理` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5:  A modern Calibre, an elegant ebook reader, and an extensible reading agent
-> L23: ReadAware is a free and open-source reader for macOS, Windows, Linux, Android,
-> L33: - **Ask from the page.** Chat with AI about an unfamiliar passage, follow an
+> L6:  with memory. It opens EPUB, MOBI, AZW3, FB2, PDF, and more, and works fully
+> L59: Most apps bolt AI onto a sidebar. ReadAware is built the other way around: one
+> L109: AI inference is separate from sync encryption: relevant reading context is sent
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a2f65a3c0ab4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3370df6bf409` · [字段定义](../../DATASET.md)*

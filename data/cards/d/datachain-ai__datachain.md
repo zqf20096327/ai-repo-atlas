@@ -2,9 +2,9 @@
 
 ⭐ 2,834 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/datachain-ai/datachain) · [官网](https://docs.datachain.ai) · 组织维护
 
-**为 S3/GCS/Azure 非结构化数据提供类型化、版本化数据集的 Python 库**
+**给 AI 团队处理 S3/GCS/Azure 非结构化数据并生成版本化数据集**
 
-Python 库，用于处理 S3、GCS、Azure 与本地存储中的大规模文件集合：对图像、视频、音频与传感器记录运行读取器和模型，结果保存为类型化、版本化数据集（自有 Parquet/Lance/CSV 或本地 SQLite Dataset DB）。支持增量更新与断点续跑，提供 LeRobot、ROS 2/MCAP、HDF5、RLDS、WebDataset 等 API，并可通过 skill 供 Claude Code、Codex 等编码代理在会话中查询保存的元数据并续写代码。可选 DataChain Studio 提供团队共享与集群作业。
+DataChain 是一个 Python 库，用于处理 S3、GCS、Azure 与本地存储中的大规模文件集合，将读取器与模型的输出保存为带类型、可版本化的数据集，可落盘为 Parquet/Lance/CSV 或存入内置 Dataset DB（本地基于 DuckDB+SQLite）。支持 LeRobot、ROS 2/MCAP、HDF5、RLDS、WebDataset 等机器人与多模态格式，提供 delta 增量更新、断点续跑与并行处理，并附带可安装到 Claude Code、Codex、Cursor 等 coding agent 的技能包供 agent 驱动数据处理流程。Apache-2.0 许可，本地使用无需账号或服务器。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Python 库，用于处理 S3、GCS、Azure 与本地存储中的大规模文件�
 
 ## 能力要点
 
-- 支持 LeRobot、ROS 2/MCAP、HDF5、RLDS、WebDataset 等机器人与多模态格式的读取 API
-- 类型化、版本化数据集，支持零拷贝注册 Parquet/Lance/CSV 湖
-- delta 更新只处理变更文件并复用已保存结果；含并行、下载重叠与 checkpoint
-- 提供 skill 安装命令，供编码代理（claude/codex/cursor 等目标）查询与续写
+- 将文件集合与模型输出保存为带类型、版本化的数据集
+- 支持 LeRobot、ROS 2/MCAP、HDF5、RLDS、WebDataset 等格式读取
+- delta 增量更新与 checkpoint 续跑，无需重读未变更文件
+- 提供可安装到多种 coding agent 的 skill（agents/claude/codex/cursor/copilot/pi）
 
 ## 适用场景
 
-- 从机器人演示录制中筛选与导出训练数据选择
-- 调查模型失败案例、寻找数据覆盖缺口
-- 读取存储元数据先盘点百万级对象再决定读取内容
-- 跨会话保存元数据并由编码代理继续分析
+- 为机器人学习从传感器录制中筛选和整理训练数据
+- 结合元数据与模型输出挑选训练样本并导出到训练工具
+- 在 agent 会话中用自然语言驱动数据准备任务并跨会话延续
+- 通过存储元数据盘点数百万对象而无需先读取内容
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ Python 库，用于处理 S3、GCS、Azure 与本地存储中的大规模文件�
 
 > L7: DataChain is a Python library for processing large file collections in S3, GCS, Azure and local storage.
 > L8: Run your readers and models over images, video, audio and sensor recordings, then save the results as typed, version
-> L14: - **Training and evaluation:** combine metadata and model outputs, select useful examples, and export datasets to t
+> L76: # Targets: agents (.agents/skills), claude, codex, cursor, copilot, pi
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `11b2d484ed7d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d9cf23fdeb61` · [字段定义](../../DATASET.md)*

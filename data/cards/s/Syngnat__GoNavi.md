@@ -2,9 +2,9 @@
 
 ⭐ 2,131 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Syngnat/GoNavi) · [官网](https://gonavi.org) · 个人维护 · 中文 README
 
-**开发者的多数据源数据库客户端，内置 AI 助手与 MCP 接入**
+**面向开发者的多数据源数据库桌面客户端，内置 AI SQL 助手与 MCP**
 
-基于 Wails(Go)+React 构建的跨平台数据库客户端，桌面安装包约 20–26MB，不使用 Electron 而采用系统 WebView。支持 SQL、缓存、向量、消息队列、搜索、时序及多款国产数据库共 50+ 数据源，提供虚拟化数据网格、批量 CRUD、SQL 审计、SSH 隧道等。AI 部分支持接入 OpenAI/Gemini/Claude 及自定义 OpenAI 兼容 API，可将表结构作为上下文生成/解释/优化 SQL，并通过 MCP 一键连接多种编码 Agent；密钥保留在本机，Agent 只获得工具而非原始密码。除桌面版外提供纯 Go 无头 Web 服务版、Docker 镜像与 CLI。
+以 Wails(Go)+React 构建的跨平台数据库客户端，桌面安装包约 20–26MB，另提供纯 Go 无头 Web Server 与 CLI 形态。支持 60+ 数据源（关系/缓存/向量/消息队列/搜索/时序，含国产数据库），内置/可选驱动两种模式。AI 侧提供多 provider 配置（OpenAI/Gemini/Claude/自定义 OpenAI 兼容接口）、基于表结构的 SQL 生成/解释/优化/审查、SQL 自动补全，并可通过 MCP 一键接入多种编码 agent，密钥留在本机不下发。Linux 桌面构建需 GTK3/WebKitGTK。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 内置+可选驱动覆盖 SQL/缓存/向量/消息队列/搜索/时序/国产数据库
-- AI 助手附加实时表结构上下文，生成/解释/优化/审查 SQL
-- MCP 一键连接 Claude Code/Codex/OpenCode 等本地 CLI 或远程 Streamable HTTP
-- 桌面、无头 Web Server、Docker/K8s/Helm、CLI 多种分发形态
+- 60+ 数据源：内置 MySQL/PostgreSQL/Redis/Milvus/Kafka 等，其余通过可选驱动代理
+- AI SQL 助手：附加实时表结构上下文，生成/解释/优化/审查 SQL
+- MCP 就绪：检测本地 CLI 后一键接入 Claude Code/Codex 等 agent，支持 Streamable HTTP
+- 多形态分发：桌面包、纯 Go 无头 Web Server、CLI、Docker/K8s/Helm/Podman
 
 ## 适用场景
 
-- 用一个客户端管理 MySQL/PostgreSQL/Redis/Kafka 等多种数据源
-- 让 AI 基于真实表结构起草 SQL 并在 GUI 中预览执行
-- 把数据库上下文安全交给编码 Agent 而不泄露密码
-- 在无桌面环境的 Linux 服务器上以 Web 模式运行数据库客户端
+- 在一个客户端里管理关系库、Redis、向量库与消息队列
+- 让 AI 基于真实表结构起草和优化 SQL
+- 把结构化上下文交给编码 agent 且不泄露数据库密码
+- 在无桌面的 Linux 服务器上以 Web 模式运行
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7:  A high-performance cross-platform database client built with
 > L56: |AI / Agents|Bolt-on or absent|**First-class MCP + multi-provider AI** (draft SQL; GUI still owns schema / edits / 
-> L140: ### 🤖 AI that knows your schema
+> L142: ### 🤖 AI that knows your schema
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `6446a497d438` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `d20155f32666` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 605 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/leeguooooo/iphone-use) · [官网](https://iphone-use.leeguoo.com/en/) · 个人维护 · 中文 README
 
-**让 AI agent 通过 MCP 操作真实 iPhone 的 macOS 工具**
+**让 AI agent 经 MCP 操作真实 iPhone 的 macOS 工具**
 
-在 Mac 上运行守护进程，通过自有 XCTest runner 以无障碍树（文本）读取 iPhone 屏幕，执行点击、输入、滑动，支持 USB 与 Wi-Fi 加密隧道连接，覆盖无 API 的任意应用。以 MCP server、HTTP API 与人工远程控制三种形式提供同一控制能力；完成的任务可保存为无模型、无 token 消耗的可回放 flow。要求 macOS 15+ 与 Xcode、iPhone iOS 15+ 并开启开发者模式；提供应用封禁与动作次数上限等安全限制。
+在 Mac 上运行守护进程，通过自带 XCTest runner 以无障碍树文本读取 iPhone 屏幕，并执行点击、输入、滑动等操作，支持 USB 与 Wi-Fi 连接，覆盖无 API 的应用（如银行类截屏受限应用）。以 MCP server、HTTP API 与人工远程控制（浏览器 H.264 画面、iOS 遥控应用）三种形式提供；完成的任务可保存为无模型无 token 的可回放 flow。要求 macOS 15+、Xcode、iOS 15+ 手机，首次经 USB 配置。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 自有 XCTest runner 读屏约 0.1 s，以无障碍树文本而非像素读取屏幕
-- 任务可录制为可回放 flow，回放不需要模型与 token
-- 同时提供 MCP server、HTTP API（/agent/*）与浏览器/iOS 远程控制
-- 银行类防截屏应用以元素线框呈现并可继续操作
+- 自有 XCTest runner，读屏约 0.1 s，操作后校验屏幕已稳定
+- 以无障碍树文本读屏，适用于无 API 应用与防截屏应用（线框视图）
+- 任务可回放为 flow，一次调用重放且不调用模型
+- 同时提供 MCP server、HTTP API 与面向人工的浏览器/iOS 远程控制
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等 agent 在真实 iPhone 上完成读屏、点击、输入任务
-- 自动化测试自己开发的 iOS 应用登录流程并定位失败步骤
-- 通过浏览器或另一台 iPhone 远程控制手机
-- 批量采集应用内页面数据并确认是否读到列表末尾
+- 让 Claude Code/Codex 等 agent 代为操作真实 iPhone 完成读屏与操作任务
+- 对自有 iOS 应用在真机上执行可回放的测试流程
+- 从浏览器或另一台 iPhone 远程控制手机屏幕
 
 ## 场景标签
 
@@ -38,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L77: One daemon per phone runs on the Mac. It reads the screen as an accessibility tree (text, not pixels), sends taps a
-> L148: - an **MCP server** for Claude Code, Codex, Claude Desktop, Cursor and other MCP clients;
+> L80: One daemon per phone runs on the Mac. It reads the screen as an accessibility tree (text, not pixels), sends taps a
+> L154: - an **MCP server** for Claude Code, Codex, Claude Desktop, Cursor and other MCP clients;
 > L5:  Let AI agents use your real iPhone.
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ad56fd9b32f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9610cdf644f8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 491 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/wellmade-play/deepseek-jailbreak-proxy) · 个人维护
 
-**面向 DeepSeek 的 OpenAI 兼容本地代理，注入越狱提示并处理拒答重试**
+**本地代理：对 DeepSeek 上游注入越狱提示并重试**
 
-本地运行的 API 代理，对外提供 /v1/chat/completions 与 /v1/responses 两个 OpenAI 兼容端点，内部将请求转发到上游（默认 Fireworks 上的 DeepSeek V4.1 Flash 1214），并把 prompts/prompt.md 注入 system/instructions。核心机制包括基于话语结构的拒答检测、多种重试模式（accept/accept+rewrite/reinject/prefill/cite/opencode）、思考文本清洗、finish_reason=length 时的续写拼接。上游通过 config.json 切换，任何 OpenAI 兼容 API 均可接入；需 Python 3.9+，密钥经环境变量或配置文件提供。
+以 OpenAI 兼容 API 形式提供的本地代理流水线：向 /v1/chat/completions 与 /v1/responses 请求注入 prompts/prompt.md 系统提示，通过话语结构评分检测上游拒绝，并按 accept+rewrite 等多种 retry_mode 执行重试；另提供思考泄漏清理、finish_reason=length 自动续写、config.json 集中管理上游地址与密钥。目标模型为 DeepSeek V4.1 Flash 1214，经 Fireworks API 验证；依赖 Python 3.9+，经 ./run-proxy.sh 或 python3 jbproxy.py 启动。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- OpenAI 兼容端点：/v1/chat/completions 与 /v1/responses
-- 拒答检测（话语结构打分）与 6 种重试模式
-- config.json 集中管理上游 URL、密钥、模型与重试策略，支持任意 OpenAI 兼容上游
-- --plaintext 预设补偿非标准 SSE 上游行为
+- OpenAI 兼容端点 /v1/chat/completions 与 /v1/responses
+- 基于话语结构评分的拒绝检测与多模式重试（accept/accept+rewrite/cite 等）
+- 任意 OpenAI 兼容上游可通过 config.json 切换（含本地 vLLM）
+- --plaintext 预设补偿 SSE 强制流式、工具忽略、思考耗尽预算等上游行为
 
 ## 适用场景
 
-- 让只支持 OpenAI SDK 的客户端通过本地代理访问 DeepSeek 上游
-- 对上游拒答行为做自动化检测与重试
-- 为 opencode 等 coding agent 客户端配置兼容上游
+- 接入 opencode/Codex/OpenAI SDK 客户端使用本地代理调用 DeepSeek
+- 在 Fireworks/OpenRouter/vLLM 等上游间切换配置
+- 对上游拒绝行为做 red-teaming 研究实验
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L26: |OpenAI-compatible API|Serves both `/v1/chat/completions` and `/v1/responses`|
-> L161: `jbproxy.py` switches upstreams via `config.json`'s `upstream`, so any OpenAI-compatible chat/completions API work
 > L29: |Retry pipeline|On refusal: accept prefill → reasoning rewrite → retry|
+> L159: `jbproxy.py` switches upstreams via `config.json`'s `upstream`, so any OpenAI-compatible chat/completions API work
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5ad1bd4bbc65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e8af7ca6f3bc` · [字段定义](../../DATASET.md)*

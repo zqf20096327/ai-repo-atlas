@@ -2,9 +2,9 @@
 
 ⭐ 812 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kitfunso/hippo-memory) · [官网](https://hippo-memory.com) · 个人维护
 
-**为多个编码 agent 提供共享的本地记忆存储库**
+**为编程 agent 提供跨工具共享的本地记忆存储**
 
-在项目仓库内维护一个记忆存储（SQLite 加 markdown 镜像），把你在某个编码 agent 中纠正过的规则保存下来，其他 agent 在新会话中读取同一存储，规则在首条提示前加载。默认路径零 LLM 调用保存记忆；通过 hooks、插件或 MCP server 接入约 15 种编码工具；提供召回、弱化、取代、合并（sleep）、仪表盘等 CLI 命令。需 Node.js 22.16+，本地嵌入器约 480 MB，可选 API 嵌入器。
+Hippo 是一个编码 agent 记忆工具：当你在某个 agent（如 Claude Code、Codex、Cursor）中纠正一次错误，它通过 hooks 捕获该教训写入项目内 `.hippo/` 存储（SQLite + markdown 镜像），其他 agent 后续读取同一存储。默认路径零模型调用存储记忆，支持关键词与本地嵌入语义召回、错误记忆弱化、新旧替换、每日 git 学习与合并（sleep）。npm 全局安装，Node.js 22.16+，零运行时依赖；嵌入器约 480 MB 可跳过。提供 MCP 服务器（13 个工具）与本地 dashboard。MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多 agent 共读一个仓库内存储（SQLite + markdown 镜像可提交评审）
-- 默认路径零模型调用保存记忆；可选本地 Transformers.js 嵌入器按语义召回
-- MCP server 暴露 13 个记忆工具，支持任意 MCP 客户端
-- 自带 bench 数据对比内置记忆与手写规则的重复错误率
+- 一处纠正、所有 agent 共享：hooks 捕获教训写入 repo 内统一存储
+- 默认路径零模型调用存储记忆；本地 Transformers.js 嵌入器支持语义召回
+- MCP 服务器暴露 13 个记忆工具，兼容任意 MCP 客户端
+- markdown 镜像可 commit/PR 审查，dashboard 本地查看记忆健康
 
 ## 适用场景
 
-- 在 Claude Code、Codex、Cursor 等工具间切换时保留已纠正的经验
-- 团队将 markdown 记忆提交到 pull request 共同评审规则
-- 用 `hippo outcome --bad` 弱化错误记忆、`supersede` 更新过时事实
+- 在多个编码 agent 之间切换时保留已纠正的错误与规则
+- 团队将记忆 markdown 镜像提交到仓库并在 PR 中审查规则
+- 从 CLAUDE.md/.cursorrules/Slack 导入已有的 agent 笔记
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L27: Works with:    Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, Pi, OpenClaw, OpenCode,
-> L64: ### MCP server for Claude Code, Codex and Cursor
-> L105: |**Capture**|Rules and errors from each session, found by word patterns.|`SessionEnd` hook|
+> L3: **One memory for every agent you'll ever use.**
+> L29: Works with:    Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, Pi, OpenClaw, OpenCode,
+> L219: |Any MCP client|`hippo mcp`, 13 tools|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ca1a76061732` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `817f3fd7caf9` · [字段定义](../../DATASET.md)*

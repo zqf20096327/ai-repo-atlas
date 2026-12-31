@@ -2,44 +2,44 @@
 
 ⭐ 3,038 · Kotlin · MIT · 推送 2026-12-29 · [GitHub](https://github.com/freestylefly/WeChatBridge) · [官网](https://render.qmuse.pub/p/muse/2413870555736078/index.html) · 组织维护 · 中文 README
 
-**把微信聊天记录转发到 AI Agent 与 Obsidian 的 macOS 分享扩展工具**
+**把微信聊天记录一键转发给 AI Agent 与 Obsidian 的 macOS 工具**
 
-基于 macOS 微信 4.1.13 的「合并转发到其他应用」能力，提供 Share Extension 作为转发入口：聊天记录以 ZIP 归档形式送到 Codex、Claude、豆包、千问办公等 Agent（自动附加场景提示词并粘贴），或生成 Markdown 笔记存入 Obsidian/文件夹。提供十二个内置入口、自定义目标、按群聊配置场景提示词、SKILL.md 技能管理、超 100 条消息分批收集与本地批次记录。不读微信数据库、不注入微信进程，归档默认存本地。提供 macOS/Windows/Android/iOS 安装包，macOS 源码可用 Xcode 构建。
+基于 macOS 微信 4.1.13 的「合并转发到第三方应用」Share Extension 机制，提供十二个原生转发入口：激活目标应用并自动粘贴聊天归档，或生成 Markdown 笔记存入 Obsidian/任意文件夹。支持为不同群聊保存场景提示词、分批收集超过 100 条消息、安装 SKILL.md 技能包。不读取微信数据库、不注入微信进程，Share Extension 在沙盒中运行且无网络权限，聊天内容默认留在本地。除 macOS 安装包外还提供 Windows、iOS（TestFlight）、Android 公测版。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 十二个原生分享入口，含六个 Agent 目标与 Obsidian/文件夹/剪贴板等
-- 按群聊配置场景提示词，管理 Agent 兼容的 SKILL.md 技能
-- 微信单次 100 条上限的分批收集与合并发送
-- 不读数据库、不注入微信，Share Extension 运行于沙盒且无网络权限
+- 十二个内置 Share Extension 入口，支持添加任意自定义目标应用
+- 分批收集机制突破微信单次 100 条转发上限
+- 为不同群聊保存场景提示词并管理 SKILL.md 技能包
+- 隐私设计：沙盒运行、无网络权限、聊天归档默认本地保存
 
 ## 适用场景
 
-- 把几百条群聊消息一键转给 AI 出总结、待办和纪要
-- 把群聊记录和附件按聊天名归档进 Obsidian 知识库
-- 给不同群配置各自的提示词场景，转发时直接选用
+- 群聊几百条消息一键交给 AI Agent 生成总结、待办和纪要
+- 把微信群聊记录连同图片附件归档成 Obsidian 笔记沉淀进知识库
+- 给不同群聊配置各自的总结提示词，转发时按需选用
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`知识库管理` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L4:  在微信「转发到其他应用」里直接选 Codex、Claude、豆包、千问、Obsidian……不读数据库、不注入微信，聊天记录默认留在本地，可选接入云端技能。
-> L92: 但系统的「转发到其他应用」列表只显示带有 Share Extension 的应用，大多数 AI 工具并不在里面。微信流补上了这层入口，让一次转发直接到达你常用的 Agent、Obsidian、剪贴板或你指定的任何应用。
-> L111: |场景与技能|为不同群聊保留场景提示词，并管理兼容 Agent 的 `SKILL.md`|
+> L32:  转发到 Codex、Claude、豆包、千问办公、WorkBuddy 等，自动带上提示词并粘贴好聊天记录，回车就出总结、待办和纪要。
+> L98: 但系统的「转发到其他应用」列表只显示带有 Share Extension 的应用，大多数 AI 工具并不在里面。微信流补上了这层入口，让一次转发直接到达你常用的 Agent、Obsidian、剪贴板或你指定的任何应用。
+> L117: |场景与技能|为不同群聊保留场景提示词，并管理兼容 Agent 的 `SKILL.md`|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c551d3aab978` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9175b1584673` · [字段定义](../../DATASET.md)*

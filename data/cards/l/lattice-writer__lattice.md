@@ -2,9 +2,9 @@
 
 ⭐ 640 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/lattice-writer/lattice) · [官网](https://lattice-writer.github.io/lattice/) · 组织维护 · 中文 README
 
-**macOS 本地优先 LaTeX/Typst 写作应用：集成文献库、Overleaf 同步与 AI agent**
+**面向 macOS 学术写作者的本地优先 LaTeX/Typst 工作区，内置 AI Agent**
 
-基于 GPUI 与 Zed 编辑器的 macOS 原生学术写作工作区，支持 LaTeX 实时编译预览、LuaLaTeX 实时段落渲染、Typst 即时排版，内置文献库（arXiv/DOI/Zotero 导入与参考文献核验）、双向 Overleaf 同步、批注修订流程与版本时间线。AI 部分通过 Agent 面板运行 Claude Code、Codex 等本地 agent CLI 或自定义模型端点，对每次修改生成可审查的 diff；应用自身不附模型或订阅。另提供实验性 Linux（AppImage）与 Windows 版本。
+基于 GPUI 与 Zed 编辑器的原生 macOS 应用，将 LaTeX/Typst 源码编辑、实时 PDF 预览、文献库（arXiv/DOI/Zotero 导入与参考文献核查）、批注修订、双向 Overleaf 同步、版本历史与 Git 放在同一窗口。AI 部分为 Agent 面板：运行 Claude Code、Codex 等本地 Agent CLI 或自定义模型端点，读取项目并生成带 diff 的文件修改；应用本身不附带模型或订阅。提供 DMG、Homebrew 安装，另有实验性 Linux/Windows 构建，LaTeX 编译依赖用户自备的 TeX Live/MacTeX。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- LaTeX/Typst 实时预览与 SyncTeX 双向跳转，arXiv 一键导出
-- Agent 面板接入 Claude Code/Codex 等 CLI 或自定义 API 端点，改动以 diff 呈现
-- 文献库支持 arXiv/DOI/Zotero 导入与基于 Semantic Scholar 的参考文献核验
-- 双向 Overleaf 同步（在线协作、评论、tracked changes）
+- Agent 面板接入 Claude Code/Codex 等 CLI 或自定义模型端点，改动以 diff 呈现
+- LuaLaTeX 实时段落级预览（rtex）与 Typst 即输即编译
+- 参考文献批量核查（Semantic Scholar 等来源）并支持逐条或批量修复
+- 双向 Overleaf 同步，含在线状态、聊天、评论与 tracked changes
 
 ## 适用场景
 
-- 在 Mac 上本地写作并编译 LaTeX 论文，用模板起步（NeurIPS/ICML/ACL 等）
-- 通过 agent 批注逐条修订论文段落并审查每处改动
-- 与留在 Overleaf 的合作者双向同步稿件
-- 管理引用文献并核验参考文献条目准确性
+- 在本地离线写论文并保留与 Overleaf 双向同步
+- 用 AI Agent 按批注逐条修订稿件并审查改动
+- 管理引用文献并批量核查参考文献记录
+- 从 NeurIPS/ICML/ACL 等会议模板快速开稿并导出 arXiv ZIP
 
 ## 场景标签
 
-`科研工具` `AI 写作` · 领域:内容生成
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: A local-first native LaTeX and Typst workspace for macOS, with your papers, your co-authors and an AI agent in the s
 > L48: The Agent panel runs Claude Code or Codex, or another agent CLI on your Mac such as Cursor, Antigravity (`agy`), Op
-> L50: Lattice comes with no model and no AI subscription of its own.
+> L91: Lattice's native Mac app runs on macOS 14 or later, Apple silicon or Intel, and builds LaTeX with your own MacTeX o
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `450afc6a3555` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3cfbd446c9e1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 390 · Lean · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/google-deepmind/code-verification) · [官网](https://google-deepmind.github.io/code-verification/) · 组织维护
 
-**为密码学与形式化验证研究者提供 Signal libsignal 机器码级 Lean 4 安全证明**
+**对 libsignal 编译机器码的 Lean 4 形式化安全证明库**
 
-仓库包含两套独立机器验证的 Lean 4 安全证明：对象是 libsignal v0.105.4 + spqr v1.6.0 编译生成的 AArch64 机器码（封装为 libsignal-cli），分别在符号（Dolev–Yao）模型与计算（博弈）模型下验证，共 23 个头条定理、零 sorry。附 comparator 工具做独立内核重放，BugInjection 目录含 75 个漏洞注入反证。构建需锁定版本的 Lean 4、Rust、LLVM、Zig 及对应 libsignal 源码检出，运行 comparator 需 Linux 的 bwrap 沙箱。面向形式化验证与密码学研究者。
+包含两套独立机器检查的 Lean 4 安全证明，针对 libsignal v0.105.4（含 spqr v1.6.0）编译出的 AArch64 机器码：分别基于符号（Dolev–Yao）模型与计算（game-based）模型，共 24 个核心定理、零 sorry，并附带 CLI 验证工具（comparator）与可信基审计脚本。证明覆盖密码原语、protobuf 编解码、内存分配与 Rust panic 路径。目标用户为形式化验证与安全研究者，构建需 Lean 4、Rust 等固定版本工具链。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 23 个头条定理（9 计算 + 14 符号），零 sorry，仅依赖 Lean 三个标准公理
-- 端到端验证链接后的 AArch64 二进制，覆盖密码原语、protobuf 编解码、mallocng 分配与 Rust panic 路径
-- comparator 支持 Lean 4.35 内核重放与可选的 con-ron 快速预筛
-- BugInjection 提供 33 符号 + 42 计算共 75 个漏洞注入反证
+- 24 个核心定理（10 计算模型 + 14 符号模型）机器检查通过，零 sorry
+- 对链接后的二进制端到端验证，无外部钩子与指令覆盖
+- comparator 独立核验定理与可信挑战声明的一致性
+- scripts/trusted-closure.sh 计算定理声明闭包并报告公理
 
 ## 适用场景
 
-- 审查 Signal 协议安全证明的规格与定理陈述
-- 复现或审计二进制精化证明的可信基
-- 研究符号模型到具体机器码的精化保持方法
+- 审计 libsignal 编译产物的端到端安全证明
+- 研究符号模型与计算模型证明在二进制层的衔接
+- 复现或核验论文对应的 Lean 形式化声明
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`科研工具` `网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: This repository contains two independent, machine-checked Lean 4 security proofs for compiled AArch64 machine code o
-> L11: All **23 headline theorems** (9 computational and 14 symbolic) are proved with zero `sorry`s and only Lean's three 
+> L11: All **24 headline theorems** (10 computational and 14 symbolic) are proved with zero `sorry`s and only Lean's three
+> L49: - **Lean 4** via `elan` (`lean-toolchain` pins `leanprover/lean4:v4.37.0`).
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9dc845f60e5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `194117ff6bfa` · [字段定义](../../DATASET.md)*

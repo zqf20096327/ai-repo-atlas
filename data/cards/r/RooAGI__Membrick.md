@@ -2,9 +2,9 @@
 
 ⭐ 603 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/RooAGI/Membrick) · [官网](https://rooagi.github.io/Membrick/) · 组织维护
 
-**AI 编码 agent 的本地持久记忆层，跨会话保留当前有效事实**
+**为 AI 编码 agent 提供本地持久记忆层，检索当前仍为真的信息**
 
-本地优先的 AI agent 记忆存储：将项目的决策、会话、文档与代码跨会话保存到项目内 `.membrick/memory/` 目录，检索时按证据时间排序，返回当前有效答案而非被取代的旧内容，并检测矛盾、过期声明与术语漂移。以关键词加实体与图信号检索，不使用嵌入、向量库或 LLM。提供 CLI、Python/Rust SDK、本地 HTTP 服务器与只读仪表盘，通过 MCP 工具与 8 个编码 agent 共享同一存储。安装用 cargo 从源码编译，当前为 v0.14.0，查询路径为启发式后端，模型支持语义尚在实验分支。
+Membrick 是面向编码 agent 的本地优先持久记忆层：将项目的决策、会话、文档与代码跨会话存储在项目内 `.membrick/memory/` 目录，检索时按 supersession 机制把当前证据排在被替代信息之前并附带来源，且不使用嵌入、向量数据库或 LLM。支持 Claude Code、Codex、Gemini CLI 等九个 agent 共享同一存储，提供 MCP 工具、20 个 skills、本地只读 dashboard，并发布 CLI、Python、Rust 与 HTTP 接口。检索路径当前使用启发式后端，模型支持的查询语义为实验性。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 8 个 agent 共享同一项目记忆存储，跨工具可见
-- 关键词+实体+图信号检索，无嵌入、无向量库、无 LLM 调用
-- 区分当前答案与历史版本，标记被取代的过期声明
-- 会话逐字捕获为可搜索文档，附带只读本地仪表盘
+- 九个 agent 共享同一项目记忆存储，一处记录多方可见
+- 基于 supersession 排序：区分当前答案与历史信息并附来源
+- 关键词+实体+图信号检索，无嵌入/向量库/神经重排器，LongMemEval-S Recall@5 97.8%（自报）
+- 本地 dashboard 展示记忆内容，支持搜索反馈复核
 
 ## 适用场景
 
-- 让 Claude Code/Codex/Gemini CLI 跨会话记住项目决策与配置
-- 检索'当前仍然成立'的架构决定而非旧文档内容
-- 本地环境保存 agent 会话记录并随时审查记忆内容
+- 让编码 agent 跨会话记住项目决策与配置的最新值
+- 多个 agent 工具间共享同一份项目记忆
+- 排查仓库中相互矛盾或过时的文档描述
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L17: # Membrick: persistent memory for AI coding agents
-> L24: Membrick is open-source, local-first **AI agent memory** for Claude Code,
-> L137: Search is keyword-based plus entity and graph signals. No embeddings, no
+> L21: 9 agent harnesses. 1 shared project memory. No embedding, database, or
+> L138: Search is keyword-based plus entity and graph signals. No embeddings, no
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `1d928fc014b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `064c5f55fe0e` · [字段定义](../../DATASET.md)*

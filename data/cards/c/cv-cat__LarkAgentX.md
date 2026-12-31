@@ -2,15 +2,15 @@
 
 ⭐ 455 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/cv-cat/LarkAgentX) · [官网](https://larkagentx.cvcat.site) · 个人维护 · 中文 README
 
-**让飞书账号直连本地 coding agent 的消息桥**
+**把你的飞书/Lark 账号接入本地 coding agent 收发消息**
 
-LarkAgentX 通过飞书网页版内部协议（来自 OpenFeiShuApis）登录用户自己的飞书/Lark 账号，将收到的消息转发给本机已安装的 Claude Code 或 Codex 处理，回复以原账号发出，无需创建飞书机器人。提供 Web 控制台（聊天记录、账号、回复方式、触发规则管理）与 CLI（登录/监听/发送）。agent 以免确认模式运行，可执行任意命令，仅建议对信任的会话开启；采用 PolyForm Noncommercial 许可，禁止商业用途。
+LarkAgentX 通过飞书网页版内部协议（来自 OpenFeiShuApis）让用户扫码登录自己的飞书或 Lark 账号，收到的消息转发给本机已安装的 Claude Code、Codex 或 Antigravity CLI 处理，回复以用户本人账号发出，无需创建飞书机器人应用。提供 Web 控制台管理账号、聊天记录、回复方式、agent 绑定与触发规则，数据存于本地 ~/.larkx/。限制：仅限个人非商业用途（PolyForm Noncommercial 许可），为非官方接口，自动收发消息存在账号风控风险。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ LarkAgentX 通过飞书网页版内部协议（来自 OpenFeiShuApis）登录用
 
 ## 能力要点
 
-- 扫码登录个人飞书/Lark 账号收发消息，无需配置机器人
-- 消息转交本机 Claude Code 或 Codex，每会话独立上下文
-- 支持多账号同时在线，数据存储于本地 ~/.larkx/
-- 提供 lark web 控制台与 auth/listen/send 命令行
+- 无需建机器人，直接用个人飞书/Lark 账号扫码登录收发消息
+- 接入本机 Claude Code、Codex 或 Antigravity CLI，每个会话独立上下文
+- 支持飞书与 Lark 多账号同时在线
+- Web 控制台管理账号、聊天记录、agent 与触发规则
 
 ## 适用场景
 
-- 在飞书里直接指挥本地 coding agent 干活
-- 多飞书账号统一接入一个 agent 网关
-- 不用申请机器人应用即可让 AI 回复消息
+- 用自己的飞书账号远程调用本机 coding agent 处理消息
+- 在飞书会话里直接让 Claude Code/Codex 执行编码任务
+- 个人非商业场景下同时管理多个飞书/Lark 账号
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ LarkAgentX 通过飞书网页版内部协议（来自 OpenFeiShuApis）登录用
 
 ## 证据(README 行号)
 
-> L14: LarkAgentX 让你的飞书账号直连本地的 coding agent。扫码登录后，收到的消息交给本机的 Claude Code 或 Codex 处理，回复以你的账号发出。无需配置飞书机器人，飞书和 Lark 都支持。
-> L48: - **接本地的 agent。** Claude Code 或 Codex 都行，每个会话有自己的上下文。
-> L34: 本机需要装好 Claude Code 或 Codex。扫码用飞书 App 里的「扫一扫」。
+> L14: LarkAgentX 让你的飞书账号直连本地的 coding agent。扫码登录后，收到的消息交给本机的 Claude Code、Codex 或 Antigravity CLI (`agy`) 处理，回复以你的账号发出。无需配置
+> L48: - **接本地的 agent。** Claude Code、Codex 或 Antigravity CLI (`agy`) 都行，每个会话有自己的上下文。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `37584cd3ffe7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `34aec23e323a` · [字段定义](../../DATASET.md)*

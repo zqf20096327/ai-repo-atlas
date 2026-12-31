@@ -2,9 +2,9 @@
 
 ⭐ 313 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ewhacc/tandem.cpp) · 个人维护
 
-**llama.cpp fork：让远超显存与内存的 MoE 模型在单机上本地运行**
+**本地运行超显存/内存 MoE 模型的 llama.cpp fork**
 
-基于 llama.cpp 0a069810e 的独立 fork，通过专家缓存机制运行超出 GPU 与 RAM 容量的 MoE 模型：高频专家驻留 VRAM 缓存，CPU 计算部分缺失专家，其余从 RAM 或 SSD 读取。支持 llama.cpp 兼容的任何 MoE 模型，面向单用户场景；提供 tandem-run.py 启动器与 tandem-server（llama-server 加默认参数），服务 OpenAI 兼容 API。需源码编译，支持 NVIDIA CUDA 与 AMD ROCm；多并发流服务场景引导改用 Tandem-vLLM。
+llama.cpp 的独立 fork（MIT），面向单用户在本地运行超出显存与内存容量的 MoE 模型：常用专家驻留 VRAM，其余由 CPU 部分计算，放不进 RAM 的权重从 SSD 读取。提供 tandem-server（自动按 GPU/RAM/CPU 选择参数）与 tandem-run.py 启动器（Linux+NVIDIA，可下载模型），同时提供 llama-server，均暴露 OpenAI 兼容 API 与网页界面。限制：单用户、大于 RAM 的模型依赖 NVMe SSD，调优主要针对 NVIDIA 卡。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- VRAM 专家缓存 + CPU/RAM/SSD 分层读取，运行超过显存与内存容量的 MoE 模型
-- tandem-server 读取模型文件与 GPU/RAM/核心数自动补全 llama-server 参数
-- 模型超出 RAM 时逐层处理 prompt（layer-major），每个专家约只读一次
-- 同时提供 CUDA 与 HIP/ROCm 构建，AMD 上由 tandem-server 自动命名 GPU
+- 运行超出 VRAM 与 RAM 的 MoE 模型，专家分层驻留 VRAM/CPU/SSD
+- 兼容任何 llama.cpp 支持的 MoE 模型（GGUF 格式）
+- 提供 OpenAI 兼容 API（/v1）与本地网页界面
+- 支持 MTP/EAGLE3 草稿头，并附基准对比数据
 
 ## 适用场景
 
-- 在消费级显卡 + 有限内存的 PC 上本地运行 22–300+ GB 的 MoE 模型
-- 单用户本地推理，通过 OpenAI 兼容 API 调用
-- 在 RTX 5050/5060 等 8 GB 卡上运行量化 MoE 模型
+- 在单张消费级显卡加普通内存的 PC 上本地运行大型 MoE 模型
+- 内存不足以装下整个模型时从 NVMe SSD 分层读取权重推理
+- 需要本地 OpenAI 兼容 API 服务单个用户
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: tandem.cpp is a fork of llama.cpp that runs MoE models much larger than your
-> L4: GPU, and larger than your RAM too. The most-used experts sit in a VRAM cache, the CPU computes a share of the misses
-> L62: For a big card serving many concurrent streams, use Tandem-vLLM instead.
+> L3: tandem.cpp is a fork of llama.cpp that runs MoE models larger than your GPU, and larger
+> L25: Both serve a web page and an OpenAI-compatible API at `http://127.0.0.1:8080` (API under `/v1`).
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `aac24e24215e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `92d47d49cce4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 676 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/molly554/whiteboard-ai-tutor) · [官网](https://molly554.github.io/whiteboard-ai-tutor/) · 个人维护 · 中文 README
 
-**AI 导师在交互白板上逐步画图讲解数学与科学**
+**在交互白板上逐步绘图讲解数理的 AI 导师与模型评测**
 
-以浏览器播放器为核心的教学项目：LLM 按「冻结协议」输出叙述行与 JSON 绘图指令（write/line/rect/ellipse/path/erase 六种操作），浏览器逐步动画呈现白板课程，支持学生打断后模型基于当前板面继续绘制。附带 288 次、6 模型（Claude/Gemini/DeepSeek 家族）的盲评基准、64 块板的人工评审排行榜与成本/延迟数据，以及可拖拽交互组件实验和 PDF 导出。示例使用录播课程，无需 API key；生成新课程需 OpenRouter key。桌面端需 Chrome/Edge。
+该项目以浏览器播放器呈现 LLM 生成的白板课程：模型按冻结的绘图协议输出叙述文本加 JSON 绘图指令（write/line/rect/ellipse/path/erase 六种操作），前端逐步动画绘制，支持学生打断追问（发送当前画板对象 id 与坐标，模型续绘）。演示使用录制课程，无需 API key；自建课程需经 OpenRouter 调用模型。附带 288 次 run、6 个模型的基准评测（盲审 64 块画板）与排行榜、课程 PDF 导出、32 个脚本化输入的回归测试。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 开放绘图协议：LLM 输出叙述+JSON 绘图指令，浏览器逐笔动画
-- 打断续讲：把当前板面对象发给模型，仅生成增量步骤
-- 288 次运行、6 模型基准与盲评排行榜（含首笔延迟与单课成本）
-- 本地答案检查与 PDF 导出，无 API key 或服务端 PDF 服务
+- 开放绘图协议：LLM 输出叙述与 JSON 绘图指令，浏览器流式动画
+- 打断续绘：发送画板对象清单，模型仅生成新步骤并可按 id 修改
+- 288 runs × 6 模型基准，64 块画板盲审与排行榜（首笔延迟、成本）
+- 可拖拽交互组件实验（供需曲线、四季）与课程 PDF 导出
 
 ## 适用场景
 
-- 给学生学习数学、科学、经济学的逐步白板讲解
-- 对比不同模型在同一问题上讲解与作图的表现
-- 离线回放录播课程并导出每一步的讲义 PDF
+- 回放数学/科学/经济学的白板动画课程
+- 对比不同模型对同一问题的画板讲解质量
+- 学生拖动曲线图检验预测并继续课程
+- 以 PDF 打印每一步画板内容做讲义
 
 ## 场景标签
 
-`模型评测` `AI 助手` · 领域:对话与助手
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
+> L3: **An open-source AI tutor that teaches math and science by drawing each step on an interactive whiteboard.**
 > L89: The open drawing protocol pairs a line of explanation with JSON drawing commands. The browser animates each step. A
-> L163: The original LLM benchmark covers **288 runs** across **6 models** in the Claude, Gemini and DeepSeek families. We
-> L19: - **AI tutor** · Why is the Northern Hemisphere warmer in July when Earth is farther from the Sun? Replay a student
+> L95:   Q([Student question]) --> M[LLM + frozen protocol]
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f6bc537bd527` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5940c667b900` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 5,824 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/potpie-ai/potpie) · [官网](https://potpie.ai) · 组织维护
 
-**为编码 Agent 提供本地项目上下文图的 CLI**
+**为编码 agent 存储项目上下文图谱的本地 CLI 工具**
 
-Potpie 是一个本地 CLI，为每个项目存储上下文图（context graph），把代码与其背后的决策、历史修复、负责人和约定链接起来，每条事实保留来源引用。工作流：运行 setup 选择编码 Agent（claude/codex/cursor/opencode），自动下载嵌入模型、启动守护进程、注册仓库并安装对应 skills；Agent 在任务前读取图、任务后记录所学。架构为两个原生程序（无需 Python），图存储在 ~/.potpie 下的 LMDB，本地使用无需账号，可通过托管主机共享图。
+Potpie 是一个 Rust 编写的 CLI，在本机为每个项目保存上下文图谱，将代码与背后的决策、历史修复、负责人和约定关联，每条事实保留来源引用。通过 potpie setup 向 Claude Code、Codex、Cursor、OpenCode 等编码 agent 安装技能，agent 在任务前读取图谱、任务后记录所学；数据存于 ~/.potpie 下的 LMDB 数据库，并提供图谱可视化 UI 与 GitHub/Linear/Jira/Confluence 集成。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Potpie 是一个本地 CLI，为每个项目存储上下文图（context graph�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@ Potpie 是一个本地 CLI，为每个项目存储上下文图（context graph�
 
 ## 能力要点
 
-- 本地上下文图：代码关联决策、修复历史、负责人与约定，每条事实带来源引用
-- 一条 setup 命令为 Claude Code/Codex/Cursor/OpenCode 安装 skills 并启动本地守护进程
-- graph explorer UI 浏览项目实体与链接，支持图快照导入导出
-- 集成 GitHub/Linear/Jira/Confluence 作为 Agent 可读的事实来源
+- 本地 CLI + 守护进程架构，图谱存储在 ~/.potpie 的 LMDB 数据库
+- 向 Claude Code、Codex、Cursor、OpenCode 安装技能并写入配置块
+- potpie ui 提供图谱浏览器可视化项目实体与链接
+- 支持 GitHub、Linear、Jira、Confluence 数据源集成
 
 ## 适用场景
 
-- 让编码 Agent 在动手前了解仓库的历史决策与约定
-- 团队共享项目知识图供多个 Agent 与成员读取
-- 记录并检索开发过程中的决定与修复经验
+- 让编码 agent 在改代码前了解项目决策与历史修复
+- 团队通过托管主机共享项目上下文图谱
+- 检索任务相关的代码约定与负责人信息
 
 ## 场景标签
 
-`知识图谱` · 领域:知识与检索
+`知识图谱` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: Potpie is a CLI that stores a context graph for each project on your machine. The graph links code to the decisions
-> L37: Setup creates the Potpie home directory (`~/.potpie`), downloads the embedding model, and starts the daemon. It the
-> L107: People and coding agents use the same `potpie` commands. The CLI sends graph reads and writes to the local daemon 
+> L79: Potpie signs in to the following project tools and installs skills into the following coding agents. To request ano
+> L103: People and coding agents use the same `potpie` commands. The CLI sends graph reads and writes to the local daemon 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2615e0f09c1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ebd82e455907` · [字段定义](../../DATASET.md)*

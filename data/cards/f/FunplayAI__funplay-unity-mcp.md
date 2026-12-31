@@ -2,9 +2,9 @@
 
 ⭐ 338 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/FunplayAI/funplay-unity-mcp) · 组织维护 · 中文 README
 
-**让 AI 助手直接操作 Unity Editor 的 MCP 服务器**
+**让 AI 编码助手直接操作 Unity 编辑器的 MCP 服务器**
 
-Unity Editor 的 MCP 服务器（Unity Package Manager 包），通过 execute_code、场景创建、脚本生成、输入模拟、截图、运行时校验与 Play Mode 自动化等工具，让 Claude Code、Cursor、Kimi Code、LM Studio 等客户端在运行中的 Unity 项目内执行操作。支持每项目独立端口、Core/Lite/Full 三档工具暴露、一键客户端配置写入与内置项目 Skills。仅限 Editor 内运行，MIT 许可。安装方式为 UPM Git URL 或 OpenUPM。
+以 Unity 包形式（UPM Git URL / OpenUPM）安装到 Unity 2022.3+ 编辑器内的 MCP 服务器，提供 execute_code、场景创建、脚本生成、输入模拟、截图、Play Mode 自动化等工具（Core/Full 列表 40/185 个，随 Input System 配置变化），供 Claude Code、Cursor、VS Code Copilot 等 AI 客户端在运行中的 Unity 项目内执行操作。内置一键客户端配置写入各客户端的 MCP 配置文件，按项目路径派生端口支持多编辑器并行，默认进程内 HTTP 传输，可选实验性 Broker 模式应对域重载。仅限编辑器使用，MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ Unity Editor 的 MCP 服务器（Unity Package Manager 包），通过 execute_c
 
 ## 能力要点
 
-- 为 AI 客户端提供 execute_code、输入模拟、截图、Play Mode 自动化等编辑器工具
-- 一键为 Claude Code、Cursor、VS Code、Kimi、Trae 等客户端写入 MCP 配置
-- Core/Lite/Full 三档工具暴露与 token 成本估算
-- 每项目独立端口与 Experimental Broker Mode 保持重编译期间连接
+- 面向 AI 客户端暴露 execute_code、输入模拟、截图、Play Mode 自动化等工具（Core/Full 40/185 个）
+- 内置一键客户端配置，写入选定客户端的 MCP 配置文件并可安装项目 Skills
+- 按项目路径派生端口，支持多个 Unity 编辑器并行运行服务器
+- Tool Exposure 支持 Core/Lite/Full 三档并估算工具定义的 token 开销
 
 ## 适用场景
 
-- 用一句自然语言让 AI 在 Unity 中搭建完整游戏场景与脚本
-- 让 AI 助手执行编辑器自动化与运行时校验
-- 多 Unity 项目并行开发时分别接入 MCP 客户端
+- 用一句话让 AI 助手在 Unity 中搭建场景、生成脚本与 UI
+- 让 AI 客户端在运行中的 Unity 项目里执行代码与编辑器自动化
+- 在多个 Unity 编辑器项目上同时接入 MCP 客户端
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L16: Funplay MCP for Unity is an MIT-licensed Unity Editor MCP server that lets AI assistants like Claude Code, Cursor, 
-> L69: **Menu: Funplay → MCP Server** to start the server.
 > L87: Tool counts depend on the project. With the Input System enabled, the standard Core/Full lists have 40/185 tools. L
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `33af414c7a69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d128a06c235c` · [字段定义](../../DATASET.md)*

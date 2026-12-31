@@ -1,10 +1,10 @@
 # google/budoux
 
-⭐ 1,829 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/google/budoux) · [官网](https://google.github.io/budoux/) · 个人维护
+⭐ 1,829 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/google/budoux) · [官网](https://google.github.io/budoux/) · 组织维护
 
-**为网页排版提供小型 ML 日文/中文/泰语断句的库**
+**网页排版用的轻量 CJK 断句分词工具（含 ML 模型）**
 
-BudouX 是一个基于机器学习的换行整理工具，前身是 Budou。它内置独立的分词引擎，将 CJK 语句切分为词组并用不可断行标记包裹 HTML，以控制网页排版中的换行位置。模型仅约 15 KB，可在客户端 JavaScript 中运行；提供 Python/JavaScript/Java 模块与 CLI，支持 HTML 输入，并允许用户用训练脚本为任意语言构建自定义模型。README 说明不进行 HTML 消毒，需自行配合 sanitizer 使用，且非 Google 官方支持产品。
+BudouX 是 Budou 的后继版本，一个机器学习驱动的断行整理工具：将 CJK 句子切分为语义短语并包裹不可断行标记，解决中日韩泰文本在 Web 上随机断行导致的可读性问题。自带分词引擎与模型，无第三方分词器依赖，整体约 15 KB 可用于客户端；支持 HTML 输入，提供 Python、JavaScript、Java 三种模块及 CLI。基于 LogitBoost 训练模型，可用自备语料训练任意语言的模型。注意它不做 HTML 消毒，不可当 sanitizer 使用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ BudouX 是一个基于机器学习的换行整理工具，前身是 Budou。它�
 
 ## 能力要点
 
-- 独立运行，无第三方分词服务依赖，含模型仅约 15 KB
-- 提供 Python、JavaScript、Java 三种语言模块及 CLI
-- 预置日语、简体中文、繁体中文、泰语模型
-- 支持用训练脚本为任意语言构建自定义模型
+- 独立运行，不依赖第三方分词器或云服务
+- 含模型约 15 KB，可用于客户端 JavaScript
+- 预置日语/简中/繁中/泰语模型，支持自定义语言训练
+- 提供 pip/npm/Maven 分发与 CLI、HTML 输入支持
 
 ## 适用场景
 
-- 网页中日韩泰文本的自动断行排版
-- 在客户端 JavaScript 中集成轻量分句能力
-- 为其他语言训练自定义断句模型
+- 为中日文网页标题和正文控制语义断行
+- 在客户端 JS 中嵌入轻量分词能力
+- 用自备语料训练其他语言的断句模型
+- 在终端里快速给 CJK 文本分短语
 
 ## 场景标签
 
- · 领域:自然语言处理/Web 排版
+ · 领域:自然语言处理/Web 排版工具
 
 ## 证据(README 行号)
 
-> L203: BudouX uses the LogitBoost algorithm
-> L62: You can get a list of phrases by feeding a sentence to the parser.
+> L10: the machine learning powered line break organizer tool.
+> L208: BudouX uses the LogitBoost algorithm
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `98a14f7a882c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5e0237db789a` · [字段定义](../../DATASET.md)*

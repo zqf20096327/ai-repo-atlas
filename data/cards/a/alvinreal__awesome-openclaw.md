@@ -2,9 +2,9 @@
 
 ⭐ 768 · Python · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/alvinreal/awesome-openclaw) · [官网](https://clawisthelaw.com) · 个人维护
 
-**OpenClaw 生态资源清单：官方项目、面板、部署工具聚合**
+**OpenClaw 生态资源策展清单：官方项目、技能、面板与部署工具**
 
-以 awesome-list 形式编目 OpenClaw 生态的第三方与官方资源，按官方资源、技能注册表、仪表盘与控制中心、部署与运维等章节组织。收录对象包括核心仓库、各类 CLI 工具、agent 编排面板、Kubernetes/Helm/Nix/Docker 等部署方案，以及云上托管样例。每条为链接加一句话描述，清单本体以 CC0 许可发布，提供贡献指南与站点入口。
+按官方资源、技能注册表、仪表盘/控制中心、部署运维四类组织 OpenClaw 生态项目条目：收录官方核心仓库与数十个官方 CLI/伴生工具、社区技能注册平台、桌面/移动端管理面板、可观测性工具，以及 Ansible/Nix/Docker/Kubernetes/云平台等部署方案。以 CC0 许可发布，声明欢迎贡献，另有独立清单收录单个技能。
 
 ## 筛选速览
 
@@ -20,17 +20,15 @@
 
 ## 能力要点
 
-- 按官方资源/技能注册表/仪表盘/部署运维分类组织条目
-- 收录 30+ 官方 OpenClaw 系仓库条目
-- 包含 Kubernetes operator、Helm chart、Docker 镜像等部署工具条目
-- 附技能注册表章节，含企业自托管注册表与中文技能商店条目
+- 收录 40+ 官方 OpenClaw 仓库（CLI、伴生套件、SDK 示例）
+- 按官方资源/技能注册/面板/部署运维四类组织条目
+- 部署条目覆盖 Ansible、Nix、Homebrew、Docker、Kubernetes、Cloudflare Workers、AWS
 
 ## 适用场景
 
-- 查找 OpenClaw 的官方配套工具与文档入口
-- 为自托管 OpenClaw 选择部署方案（Docker/K8s/Nix/云）
-- 为 agent 集群挑选管理面板或监控工具
-- 寻找技能注册表托管自己的 agent 技能
+- 为 OpenClaw 查找官方工具与配套 CLI
+- 寻找管理 OpenClaw agent 的面板与可观测性工具
+- 选择 OpenClaw 自托管部署方案（Docker/K8s/云平台）
 
 ## 场景标签
 
@@ -38,9 +36,8 @@
 
 ## 证据(README 行号)
 
+> L1: Awesome OpenClaw — projects, memory, dashboards, security and runtimes for OpenClaw
 > L3:  A curated list of projects for the OpenClaw ecosystem. Individual skills are listed separately.
-> L14: ## 📋 Contents
-> L61: ## 🧰 Skill Registries
 
 ## 星数曲线
 
@@ -56,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `7abbc142c402` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `3d6ce04493e5` · [字段定义](../../DATASET.md)*

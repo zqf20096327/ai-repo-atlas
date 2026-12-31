@@ -2,9 +2,9 @@
 
 ⭐ 1,788 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/RustXNG/RustXNG) · [官网](https://xng.sahen.site/) · 个人维护
 
-**基于 SearXNG 设计的自托管元搜索服务器，为 AI agent 提供搜索与网页抓取**
+**给 AI agent 用的自托管元搜索与网页抓取服务器**
 
-用 Rust 实现的自托管元搜索与网页抽取服务器，单二进制内含 HTTP API、Web UI 与 MCP 服务。提供 /search（JSON/CSV/RSS/HTML 合并结果）、/scrape（Markdown 抓取）、/crawl、/extract 与多阶段 /research 端点，向外暴露 search、read_page、scrape_page、research 四个只读 MCP 工具。默认无需 API key 与外部索引，可选 BYOK 接入 Exa、Perplexity、Tavily 等付费搜索 API；抓取遵循 robots.txt 并校验重定向避免访问内网地址。安装支持 Release 二进制、Cargo 与 Docker；PDF 抽取依赖 Poppler，JS 渲染需可选 Firefox 渲染器。
+基于 SearXNG 设计的 Rust 单二进制自托管元搜索服务器，提供 HTTP API、Web UI 与 MCP 三种接入方式。内置统一引擎集合（含开发者/学术/参考 API、内置文档目录、可选本地 Tantivy 索引），无需 API key 或外部索引即可运行，支持 BYOK 可选搜索 API。提供 /search、/scrape、/crawl、/research 等端点，MCP 暴露 search/read_page/scrape_page/research 四个只读工具，带 token 预算与 robots.txt 遵循等安全限制，并提供 Rust/Python/TypeScript SDK。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 单二进制提供 HTTP API、Web UI 与 MCP（Stdio 与 Streamable HTTP）
-- 四个只读 MCP 工具：search、read_page、scrape_page、research
-- 默认无 API key 运行，可选 BYOK 接入 Exa/Perplexity/Tavily 等搜索 API
-- 抓取遵循 robots.txt 并对重定向做非公网 IP 校验
+- 单二进制包含 HTTP API、Web UI 与 MCP（stdio 与 Streamable HTTP 传输）
+- 无 API key 或外部索引即可运行，默认绑定 127.0.0.1:29483
+- MCP 四个只读工具：search、read_page、scrape_page、research
+- BYOK 可选接入 Exa、Perplexity、Tavily、Serper 等，未设 key 时自动跳过
 
 ## 适用场景
 
-- 给本地 AI agent 或 MCP 客户端提供搜索与网页读取工具
-- 为 RAG 流程抓取并抽取网页正文（Markdown/records）
-- 自托管隐私搜索，不向外部搜索服务发送请求（clean 档位）
+- 给支持 MCP 的 AI agent 提供本地搜索与网页阅读工具
+- RAG 流水线中批量抓取页面为 Markdown 并抽取记录
+- 对多阶段研究任务做去重的多查询检索并流式返回证据
 
 ## 场景标签
 
-`网页抓取` `RAG` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3:  Self-hosted metasearch and web extraction server in Rust. HTTP API, web UI, and MCP in one binary.
 > L111: ## MCP
-> L122: Four read-only tools are exposed:
-> L177: - **Default (`rustxng`)**: Shipped web engines, specialist developer/academic/reference APIs, built-in documentati
+> L24: 2. Run `rustxng setup --json` to validate readiness and generate the exact serve command, optional BYOK API key sta
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `37b55f90fb4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ee5e2c7612bf` · [字段定义](../../DATASET.md)*

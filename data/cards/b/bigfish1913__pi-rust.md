@@ -2,9 +2,9 @@
 
 ⭐ 474 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/bigfish1913/pi-rust) · [官网](https://rpi.bigfisharc.cn/) · 个人维护 · 中文 README
 
-**Rust 编写的编码 agent 运行时库与终端 CLI，可嵌入或直接运行**
+**Rust 编写的编码 Agent 运行时与终端 CLI，供开发者嵌入或直接运行**
 
-rpi 是一个 Rust 实现的 library-first 编码 agent 运行时，附带基于其上的终端 agent。由 11 个可组合 crate 组成，覆盖 provider 适配器、可崩溃恢复的 agent 循环、可复用运行时、终端 UI 与稳定插件 ABI；同一实现可作嵌入式 SDK 或独立 rpi 命令使用。项目起自对 Pi TypeScript SDK 的 Rust 重实现，提供 Web 服务器模式、宿主进程模式与 JSONL 持久会话（崩溃后从最近提交帧恢复）。安装途径含预编译脚本、npm、crates.io、Homebrew/Scoop 及源码构建。
+library-first 的 Rust 编码 Agent 运行时，由 11 个可组合 crate 构成，覆盖 provider 适配器、崩溃可恢复的持久化 Agent 循环、可复用运行时、终端 UI 与稳定插件 ABI，同一实现可作为嵌入式 SDK 或 `rpi` 命令使用。提供三种使用方式：直接运行终端编码 Agent、在自有进程中嵌入 Agent、通过 rpi-plugin-sdk 编写可被全局加载的扩展插件。会话以 JSONL 持久化并在崩溃后从最后提交帧恢复；支持 TUI、console、Web（rpi-web）与 GPUI 桌面预览。项目起始于 Pi TypeScript SDK 的 Rust 重实现。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ rpi 是一个 Rust 实现的 library-first 编码 agent 运行时，附带基于
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 11 个 crate 组成的库优先架构，含稳定插件 ABI，可作嵌入式 SDK 或 CLI
-- JSONL 持久会话，崩溃后从最近提交帧恢复，非重放整轮
-- 支持 OpenAI 兼容网关与 Anthropic 兼容网关，models.json 自定义 provider
-- 离线 faux provider 支持无 API key、无网络的确定性 agent 循环测试
+- 11 个可组合 crate：provider 适配器、可恢复 Agent 循环、插件 ABI
+- 会话以 JSONL 持久化，崩溃后从最后提交帧恢复
+- 三种使用方式：终端 Agent、进程内嵌入 SDK、cdylib 插件
+- 离线 faux provider 支持 demo 与测试，无需 API key
 
 ## 适用场景
 
-- 在终端中运行编码 agent 读取项目、执行读写工具调用
-- 在自己的 Rust 进程内嵌入 agent 循环与工具
-- 编写插件或自定义 provider 扩展每个 rpi 会话
-- 通过自定义网关接入自有模型端点
+- 在项目目录中运行终端编码 Agent 读取与修改代码
+- 在自己的 Rust 进程中嵌入 Agent 循环与工具调用
+- 编写工具/provider 插件扩展每个 rpi 会话
+- 配置 OpenAI 兼容网关接入自有模型
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ rpi 是一个 Rust 实现的 library-first 编码 agent 运行时，附带基于
 
 > L18: `rpi` is a library-first coding-agent runtime written in Rust, plus a terminal
 > L21: stable plugin ABI — so the same code works as an embedded SDK or as a ready-to-run
-> L284: Build an agent against a deterministic in-process provider — no API key, no
+> L24: rpi began as a Rust reimplementation of the Pi TypeScript SDK
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e40741b1d04a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `72f03d753e9f` · [字段定义](../../DATASET.md)*

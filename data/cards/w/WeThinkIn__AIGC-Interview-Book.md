@@ -1,10 +1,10 @@
 # WeThinkIn/AIGC-Interview-Book
 
-⭐ 5,511 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/WeThinkIn/AIGC-Interview-Book) · [官网](https://wethinkin.github.io/AIGC-Interview-Book/) · 个人维护 · 中文 README
+⭐ 5,511 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/WeThinkIn/AIGC-Interview-Book) · [官网](https://wethinkin.github.io/AIGC-Interview-Book/) · 组织维护 · 中文 README
 
-**面向 AIGC/LLM/AI Agent 求职者的面试知识与职业成长平台**
+**面向AI求职者的AIGC/LLM/Agent面试知识资源平台**
 
-以知识聚合与教程形式组织的 AI 行业面试资源平台，内容覆盖 AIGC、大模型、AI Agent、具身智能、深度学习、CV/NLP、自动驾驶、机器学习等方向，按算法岗、开发岗、应用岗分类。核心板块包括面试经验指南、大厂高频面试题、AI 学习教程路线（Agent 工程实战、多模态、部署推理优化、校招社招路线等）、技术价值判断专题。配套 AIGCmagic 知识星球社区提供答疑、内推、模拟面试等进阶服务，并设有贡献者共建机制与季度面试趋势报告。
+以GitHub仓库形式维护的AI行业面试与职业成长内容平台，由Rocky Ding主编及多位副主编共建。内容覆盖AIGC、LLM、AI Agent、深度学习、CV、NLP等算法岗与开发岗方向，组织为核心知识板块、学习教程路线（如30天/60天复习计划）、大厂高频面试题等。接受PR/Issue投稿面经与题库，设有月度贡献者榜单、季度面试趋势报告，并通过AIGCmagic社区提供答疑、内推、模拟面试等进阶服务。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 按算法岗/开发岗/应用岗三类 AI 岗位组织面试知识内容
-- 提供多个学习路线教程：Agent 工程实战 80 问、大模型高频 100 问、30/60 天复习路线等
-- 通过 PR/Issue 接受面经投稿、题库共建、章节纠错等六类共创方向
-- 季度发布 AIGC 面试趋势报告，月度整理贡献者榜单
+- 覆盖AIGC/LLM/AI Agent等方向的面试题与知识体系
+- 提供校招/社招/转岗等多条学习路线教程
+- 六类共创方向（面经、题库、纠错、更新等）与贡献者榜单
+- 季度发布AIGC面试趋势报告
 
 ## 适用场景
 
-- 准备 AIGC/LLM/AI Agent 算法岗的校招或社招面试
-- 从传统 CV/NLP 转向大模型方向时查找学习路线
-- 查找大厂高频面试题与简历、求职攻略等资料
-- 分享面试面经与公司题库参与社区共建
+- 准备AIGC/LLM/Agent算法岗的校招或社招面试
+- 查找大模型、Agent方向的系统复习路线
+- 从传统CV/NLP转向大模型方向补齐知识主干
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L1: # 🔥【三年面试五年模拟】AIGC/LLM/AI Agent算法岗/开发岗的面试求职和职业生涯成长平台
-> L37: ## 📖目录
-> L189: |共创方向|可以贡献什么|推荐产出形式|
+> L5: **AI行业最前沿、最全面、最本质、最跨周期的学习、研究、面试、职业生涯成长平台**，涵盖AIGC面试、LLM大模型面试、AI Agent面试、传统深度学习AI岗位面试、AI应用开发面试、AI应用商业化落地、AI实战课程&教程、AI
+> L27: - :star: AI行业面试求职经验指南（包含简历模版、求职攻略、面试经验、面试技巧等通用AI岗位面试技巧）
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `cf67d99c4be9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ac80fcda6ec8` · [字段定义](../../DATASET.md)*

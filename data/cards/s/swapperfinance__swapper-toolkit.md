@@ -2,9 +2,9 @@
 
 ⭐ 852 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/swapperfinance/swapper-toolkit) · [官网](https://swapper.finance) · 组织维护
 
-**为 AI agent 提供加密资金入金技能的 DeFi 工具包**
+**为 AI agent 提供充值入金技能的 DeFi 工具包**
 
-一套面向 AI agent 与编码助手的开源技能（skills）工具包：核心能力是生成 Swapper 入金链接，经用户确认后向任意钱包或交易账户充值，支持法币入金（卡支付 170+ 国家）、跨链桥（Chainlink CCIP）与加密转账，覆盖 Ethereum、Base、Solana、Bitcoin 等 60+ 链。兼容支持开放 skills 标准的 agent 框架。每个交易需用户明确批准，私钥不被存储。Token Swap 与钱包管理技能标注为 Coming Soon。另提供 TypeScript SDK 用于在应用中嵌入入金组件。
+面向 AI agent 与编程助手的技能包：包含两个技能——swapper-deposit 让 agent 生成 Swapper 充值链接（含目标网络、代币与钱包地址），由用户在浏览器中确认完成入金；swapper-deposit-sdk 指导 agent 在项目中安装 npm SDK 并编写展示充值组件的代码。无插件代码、无 MCP 服务器、无后台进程、无需 API key，不索取私钥。支持法币入金（Mastercard/Visa/Apple Pay/Google Pay，170+ 国家）与经 Chainlink CCIP 的跨链桥。交易与 swap/钱包管理技能标注为即将推出。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- /swapper-deposit 技能：法币入金、加密转账、跨链桥接与账户充值
-- 支持 Ethereum、Base、Arbitrum、Solana、Bitcoin、Tron 等多链，Bitcoin/Tron 可作支付来源
-- 安全机制：交易需用户批准、费用透明、私钥不被存储或访问
-- 提供 @swapper-finance/deposit-sdk 供开发者嵌入入金流程
+- 两个技能：生成充值链接 + 指导集成 deposit-sdk（无代码、无后台进程、无需 API key）
+- 每笔交易需用户显式确认，不存储或访问私钥
+- 支持 14+ 网络（Ethereum、Base、Solana、Bitcoin 等），Bitcoin/Tron 可作支付来源
+- 支持 open skills 标准，兼容 Claude Code/Cursor/Windsurf/CrewAI/AutoGPT 等框架
 
 ## 适用场景
 
-- agent 执行交易前检测到钱包余额不足，自动生成入金链接补足资金
-- 用户想用信用卡法币入金并转入 DeFi 钱包
-- 在自建应用中嵌入支持多种支付方式的入金组件
+- agent 执行交易前钱包余额不足时自动发起充值
+- 用户让 agent 帮忙把法币换成加密货币并存入 DeFi 钱包
+- 开发者让编程 agent 在 Next.js 应用中加入充值按钮组件
 
 ## 场景标签
 
- · 领域:区块链/DeFi 基础设施
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a7aa09a4fc4b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9ef7443c510a` · [字段定义](../../DATASET.md)*

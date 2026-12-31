@@ -1,10 +1,10 @@
 # b-editor/beutl
 
-⭐ 1,268 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/b-editor/beutl) · [官网](https://beutl.beditor.net) · 个人维护
+⭐ 1,268 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/b-editor/beutl) · [官网](https://beutl.beditor.net) · 个人维护 · 中文 README
 
-**人类与 AI agent 共同编辑同一时间线的视频合成软件**
+**人与 AI agent 共用一条时间线的视频合成软件**
 
-开源的动态图形与视频合成软件，支持 Windows/macOS/Linux：分层时间线、节点图、关键帧缓动、SKSL/GLSL 着色器与 C# 脚本、音频混音与可视化器、文字排版、3D 场景。AI 部分：AI agent 可在已打开的项目中构建剪辑，产物落为普通图层、关键帧与效果，与人工编辑共享同一撤销历史；通过 MCP 注册 `beutl-agent` 到外部客户端，支持 Skills 发现。还提供扩展商店与基于 Git 的版本控制，导出支持 MP4/MOV/MKV/WebM。
+开源（MIT）的动态图形与视频合成软件，覆盖 Windows/macOS/Linux。核心功能：分层时间线、节点图程序化视觉、关键帧与缓动曲线、SKSL/GLSL 着色器与 C# 脚本、音频混音与可视化器、GPU 渲染导出（MP4/MOV/MKV/WebM）、扩展商店与基于 Git 的版本控制。AI 部分：Agent 可在打开的项目中自动搭建剪辑，产出以普通图层/关键帧/特效落在时间线上，与人手编辑共享同一撤销历史；通过 MCP 注册 beutl-agent 供外部客户端调用。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- AI agent 与人工编辑共享同一时间线与撤销历史
-- 节点图程序化视觉与关键帧缓动（Back/Bounce/Elastic/样条曲线）
-- Vulkan GPU 渲染（macOS 经 MoltenVK，含软件回退）与超采样导出
-- 通过 MCP Skills 连接外部 agent 客户端，注册 beutl-agent
+- AI agent 与人共用同一时间线与撤销历史的协同剪辑
+- 基于 MCP 的外部 agent 客户端接入（beutl-agent 注册）
+- 节点图 + 关键帧 + SKSL/GLSL 着色器 + C# 脚本的自定义能力
+- Vulkan GPU 渲染（macOS 走 MoltenVK）与扩展商店
 
 ## 适用场景
 
-- 制作动态图形动画并用关键帧精细调整
-- 让 AI agent 先搭出剪辑骨架，再人工接手细化
-- 通过节点图与着色器构建程序化视觉效果
-- 用 Git 追踪项目编辑历史并回滚到早期版本
+- 制作动态图形与排版动画
+- 让 agent 搭建初剪后由人工继续精修
+- 用节点图与着色器构建程序化视觉效果
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b8edcd32e0b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4c0c2597ce7a` · [字段定义](../../DATASET.md)*

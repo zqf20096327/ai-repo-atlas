@@ -2,9 +2,9 @@
 
 ⭐ 1,027 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/nomily-ai/nomily-app) · [官网](https://geekis.com) · 组织维护 · 中文 README
 
-**BYOK 的手机端语音第二大脑：录音转写、总结并接入 AI Agent**
+**零订阅 BYOK 语音记忆 App：本地转写录音并接入 AI Agent**
 
-面向 iPhone/Apple Watch/Android 与 BLE 录音设备的语音记录应用：内置 SenseVoice 离线转写，或接入用户自备的 Azure/OpenAI/Anthropic/Gemini/Ollama 密钥生成摘要、思维导图、待办与问答。可选 Node+Fastify+Postgres 自托管服务器提供跨设备同步、HTTP 音频流、52 个 MCP 工具与 HMAC webhook，供 Claude Desktop/Cursor 等 agent 读取录音记忆。移动端应用可独立运行、无需服务器与账号；许可为 10 人以下团队免费。
+面向 iPhone、Apple Watch、Android 与 BLE 录音设备的原生语音记录应用：内置 SenseVoice 端侧离线 ASR，无需账号与后端；可选接入自有 Azure/OpenAI/Anthropic/Gemini/Ollama key 生成纪要、思维导图、待办与问答。仓库附带可选 Docker 自托管服务器（Node 22 + Fastify + Postgres），通过 52 个 MCP 工具把录音记忆暴露给 Claude Desktop、Cursor 等 agent，并提供 HMAC webhook、过期分享链接。许可为源码可用（10 人以下团队免费）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- SenseVoice 端侧离线 ASR，无密钥无服务器可独立使用
-- 52 个 MCP 工具（POST /v1/mcp）+ 作用域 API key 将录音记忆接入 agent
-- 可选 Docker 自托管服务器（2 vCPU/2GB 规格即可），支持 Caddy+MinIO 或 nginx 两种 compose 栈
-- BLE 直连 Vobot V05E 录音与 Apple Watch 录制
+- 端侧 SenseVoice 离线转写，无 API key、无服务器、零费用
+- BYOK 接入 OpenAI/Anthropic/Gemini/OpenRouter/Ollama 或任意 OpenAI 兼容端点
+- 52 个标准 JSON-RPC MCP 工具连接 Claude Desktop/Cursor/Codex
+- 可选 Docker 自托管服务器与 HMAC 签名 webhook
 
 ## 适用场景
 
-- 会议/通话录音离线转写并生成结构化纪要与思维导图
-- 把个人录音库作为上下文供 Claude Desktop/Cursor 查询
-- 在内网用 faster-whisper+Ollama 搭建完全本地的转写与摘要链路
+- 会议录音离线转写并生成纪要与思维导图
+- 把语音记录接入 Claude/Cursor 作为 agent 上下文
+- 局域网内用 faster-whisper 与 Ollama 本地处理语音
+- 管理 BLE 录音笔与 Apple Watch 录音库
 
 ## 场景标签
 
-`语音识别` `AI 助手` · 领域:对话与助手
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L20: **Nomily AI** is a native, zero-subscription voice second brain for iPhone, Apple Watch, Android, and BLE voice rec
-> L80: - **On-Device Offline Transcription**: built-in **SenseVoice** on-device ASR runs offline on your phone at \$0 cost
-> L82: - **BYOK AI Summaries, Mind Maps & Q&A**: connect **OpenAI, Anthropic, Gemini, OpenRouter, Ollama**, or any OpenAI-
+> L25: **Nomily AI** is a native, zero-subscription voice second brain for iPhone, Apple Watch, Android, and BLE voice rec
+> L103: - **On-Device Offline Transcription**: built-in **SenseVoice** on-device ASR runs offline on your phone at \$0 cos
+> L77: - **52 standard JSON-RPC tools** (`gateway-tools.json`): list recordings by day (`list_day`), search transcripts, r
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `3f1063b49970` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `07bd9262f1d9` · [字段定义](../../DATASET.md)*

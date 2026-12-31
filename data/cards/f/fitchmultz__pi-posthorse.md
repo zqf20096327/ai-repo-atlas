@@ -2,9 +2,9 @@
 
 ⭐ 327 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/fitchmultz/pi-posthorse) · 个人维护
 
-**Pi 编码代理的长任务上下文滚动扩展：跨窗口延续任务**
+**为 Pi 编码 agent 跨上下文窗口延续长任务**
 
-为 Pi 编码代理提供的上下文窗口管理扩展：长任务填满上下文时自动或通过 /rollover 开启新窗口，保留最近消息、任务笔记与恢复记录，用户或代理可事后检索原始会话（含工具结果与图片）而非依赖模型摘要。提供 Worker-safe Durable 入口、版本化能力契约与 Pi Roam 插件。要求 Node.js 26.13.1+ 与 Pi 1.9.0+，仅允许一个压缩扩展共存；上下文过小时回退到 Pi 原生压缩。
+一个 Pi 扩展：当长任务填满 Pi 的上下文窗口时，自动或经 /rollover 命令开启新窗口，保留近期消息与任务笔记，并使完整会话记录（含工具结果与图片）可通过查询恢复，而非依赖模型摘要。需 Pi 1.9.0+ 或 Fitch Pi、Node.js 26.13.1+，经 npm 包安装；另有 Durable 扩展入口与 Roam 插件（Pi 1.12.0+）。注意：仅一个 compaction 扩展可用，上下文过小时回退 Pi 原生 compaction；macOS/Linux 经测试，Windows/Termux 为尽力支持。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 自动 rollover：保留可容纳的最近消息与早期输入/工具结果简录
-- 任务笔记（明文 .pi/notes/）与会话全文可检索、非自动注入
-- /rollover 本身不调用模型，已容纳时直接发送消息
-- 同时支持官方 Pi 与 Fitch Pi 宿主
+- 自动 rollover：保留近期消息与此前输入/工具结果简录，无需用户操作
+- 完整历史可检索查询（错误、决策、截图），笔记明文存于 .pi/notes/
+- /rollover 本身不调用模型；/new-context 可带 handoff 清空历史
+- 提供 Worker-safe Durable 扩展入口与带版本的能力契约
 
 ## 适用场景
 
-- 长调试会话跨多个上下文窗口继续推进
-- 在新窗口中按任务笔记恢复排障进度
-- 检索早期会话中的报错、决策或截图
+- 跨多次上下文窗口的长时间调试会话保持任务连续
+- 让 agent 通过任务笔记与历史检索接续此前排查进度
+- 在 linked worktree 间共享任务笔记
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: When a long task fills Pi’s context window, Posthorse starts a fresh window with recent messages and pointers to tas
+> L9: For the coding agent, use official Pi or Fitch Pi 1.9.0 or later on Node.js 26.13.1+. Node.js 24 installs are allowe
 > L16: `pi-posthorse` also ships a Worker-safe Pi Durable extension entrypoint (`pi-posthorse/durable`), a versioned peer 
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a537ed28a586` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0c7f3be9fc30` · [字段定义](../../DATASET.md)*

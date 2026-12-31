@@ -2,9 +2,9 @@
 
 ⭐ 3,368 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/blazickjp/arxiv-mcp-server) · [官网](https://www.pulsemcp.com/servers/blazickjp-arxiv-mcp-server) · 个人维护
 
-**为 agent 提供本地 arXiv 文献工作的 MCP 服务器**
+**给 AI agent 提供本地 arXiv 文献工作流的 MCP 服务器**
 
-以 stdio 方式本地运行的 MCP 服务器，围绕论文 ID → 大纲 → 单节阅读 → 引文的文献工作流提供 19 个工具：arXiv 搜索、论文下载转 Markdown、LaTeX 原文分节读取、从 arXiv 元数据导出 BibTeX、引文图谱（Semantic Scholar）与主题订阅警报。论文保存在本地磁盘，搜索为可选项；语义搜索与索引需 [pro]。默认经 uvx 安装，支持 Claude Code、Codex、Kiro 等客户端的插件集成。
+本地运行的 MCP 服务器，默认经 stdio 与 MCP 客户端连接，暴露 19 个工具覆盖文献工作闭环：检索 arXiv、下载并转换为本地 Markdown、按大纲逐节读取作者提交的原始 LaTeX、从 arXiv 元数据导出 BibTeX、获取引用图谱、以及在磁盘上保存主题订阅并轮询新论文。论文文件保留在本地目录，搜索为可选环节。通过 uvx 安装，也可作为 Claude Desktop 扩展包安装，需要 CPython 3.11.x。语义检索与本地索引需 [pro] 附加功能。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 19 个 MCP 工具覆盖搜索、下载、分节阅读、引文导出与主题订阅
-- author-submitted LaTeX 分节读取与本地 Markdown 转换
-- 主题订阅存储在本地，check_alerts 增量检查新论文
-- 同时打包 Claude Code 与 Codex 插件清单及研究技能 SKILL.md
+- 19 个工具覆盖 paper ID → 大纲 → 单节读取 → 引用的工作流
+- 读取作者提交的原始 LaTeX 分节内容（bouded 读取）
+- 从 arXiv 权威元数据导出 BibTeX 与引用图谱
+- 本地主题订阅 watch/check 轮询新论文
 
 ## 适用场景
 
-- 让 MCP 客户端搜索并分节精读 arXiv 论文
-- 批量导出 arXiv 论文的 BibTeX 引文
-- 持续监控某研究主题的新论文并生成警报
-- 在本地磁盘维护个人论文库并做语义检索
+- 让 MCP 客户端帮我检索并逐节精读 arXiv 论文
+- 写综述时批量导出论文的 BibTeX 引用
+- 订阅研究主题并定期检查新论文
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `b4296f5b420e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `ff9fc25b2ccc` · [字段定义](../../DATASET.md)*

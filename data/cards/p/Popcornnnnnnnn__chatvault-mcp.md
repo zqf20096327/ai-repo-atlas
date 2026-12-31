@@ -2,9 +2,9 @@
 
 ⭐ 559 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Popcornnnnnnnn/chatvault-mcp) · 个人维护 · 中文 README
 
-**为桌面聊天 4.x 本地记录提供 MCP 检索与搜索的工具**
+**本地索引微信桌面 4.x 聊天记录，经 MCP 供 AI 客户端检索**
 
-非官方工具，为本机桌面聊天客户端 4.x 的 SQLCipher 4 本地数据库建立可读副本并索引，通过 MCP（默认 50 个工具，支持 stdio/HTTP/SSE）、REST API 与 CLI 提供搜索、时间线、未读整理、图片/语音/文件内容提取、导出（Obsidian/HTML/CSV/JSONL）等能力。数据留在本机，默认只读、无遥测；发送消息、防撤回等写功能需显式开启。主要支持 macOS，Windows/Linux 处于测试阶段。
+非官方的本地聊天记录检索工具：用本机已有密钥或自备密钥读取桌面聊天客户端 4.x 的 SQLCipher 4 数据库，同步为本地可读副本并建索引，通过 MCP（50/40 个工具）、REST API 和命令行提供搜索、语义搜索、未读整理、时间线、媒体读取与导出。默认只读、无遥测，发送消息与自动回复等功能需显式开启。主要支持 macOS，Windows/Linux 处于测试阶段，仅验证活体取钥与核心库同步。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 读取本地 SQLCipher 4 数据库，索引与搜索在本机完成，无遥测，默认只读
-- 提供 50/40 个 MCP 工具，支持 stdio、HTTP、SSE，另有 REST API 与 CLI
-- 支持全局搜索、语义搜索（可由本机 Ollama 生成向量）、图片 OCR 与语音转写
-- 多账号隔离、脱敏、防提示词注入等隐私机制
+- 通过 MCP/REST/CLI 三种方式提供本地聊天记录检索
+- 语义搜索向量可由本机 Ollama 或兼容服务生成
+- 图片 OCR、语音转写（本机 Whisper）、文件正文提取
+- 隐藏名单、脱敏、只读模式与防提示词注入
 
 ## 适用场景
 
-- 让 Claude、Codex 或 Cursor 从聊天记录里找原话、整理群聊、列出待办
-- 用演示数据先体验 MCP 接入，无需提供真实记录
-- 跨会话检索历史消息并导出为 Obsidian/HTML/CSV/JSONL
-- 多账号分别配置独立的同步与 MCP 服务实例
+- 让 Claude、Codex 或 Cursor 从聊天记录里找原话、总结群聊
+- 汇总未回消息和群里 @我 的待办事项
+- 导出聊天记录为 Obsidian、HTML、CSV 或 JSONL
+- 用演示数据先试用再接入真实记录
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`语义搜索` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0ec52c530098` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9e8a14508c26` · [字段定义](../../DATASET.md)*

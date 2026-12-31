@@ -4,7 +4,7 @@
 
 **vLLM 大规模部署的请求路由器：负载均衡与 P/D 分离**
 
-面向 vLLM 大规模部署的请求转发系统：提供多种负载均衡策略（kv-aware、cache-aware、consistent_hash、power_of_two、round_robin、random），支持 prefill/decode 分离路由、Kubernetes 服务发现、重试与熔断、Prometheus 指标、请求 ID 追踪，以及可选的 WASM 中间件插件。Rust 实现，附 Axum HTTP API，Python 包经 PyPI 分发；gRPC worker 通过 grpc:// URL 路由到 vLLM Rust Inference 后端。为 vLLM 生态的运维与接入层提供组件。
+面向 vLLM 大规模部署的请求转发系统，用 Rust 实现（Axum HTTP API），提供多种负载均衡算法（kv-aware、cache-aware、一致性哈希、round robin 等）、prefill/decode 分离路由、Kubernetes 服务发现、熔断与重试、Prometheus 指标和请求 ID 追踪，另支持 gRPC worker 后端与可选 WASM 中间件。安装途径为 PyPI 包或从源码构建（需 Rust/Cargo）。目标用户是运行和维护 vLLM 推理集群的工程团队。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 六种负载均衡策略，含会话亲和与 KV 缓存感知路由
-- prefill/decode 分离的专用路由与 Kubernetes 服务发现
-- 熔断、重试（408/429/5xx）与 Prometheus 指标端点
-- 可选 WASM OnRequest 中间件，默认 fail-closed
+- 6 种负载均衡策略，含会话亲和与 KV 缓存感知路由
+- Prefill-Decode 分离部署的专用路由与 KV 传输
+- Kubernetes 原生服务发现与健康监测
+- 熔断器状态机、指数退避重试与 Prometheus 指标
 
 ## 适用场景
 
-- 在 Kubernetes 中为多副本 vLLM worker 做负载均衡
-- prefill 与 decode 阶段分离部署时的请求路由
-- 需要熔断、重试与请求追踪的推理网关层
+- 大规模 vLLM 部署中在多 worker 间分发推理请求
+- prefill/decode 分离架构下按阶段路由请求
+- Kubernetes 环境中自动发现和管理 vLLM worker
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+ · 领域:LLM 基础设施/推理部署
 
 ## 证据(README 行号)
 
 > L5: A high-performance and light-weight request forwarding system for vLLM large scale deployments, providing advanced l
 > L10: - **Load Balancing**: Multiple algorithms (kv-aware, cache-aware, power of two, consistent hashing, random, round r
-> L13: - **Service Discovery**: Kubernetes-native worker management and health monitoring
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `53afc8f8d1ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `23ab61c70509` · [字段定义](../../DATASET.md)*

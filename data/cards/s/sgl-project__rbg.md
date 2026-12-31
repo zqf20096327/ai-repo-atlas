@@ -2,9 +2,9 @@
 
 ⭐ 326 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/sgl-project/rbg) · [官网](https://rolebasedgroup.github.io/) · 组织维护 · 中文 README
 
-**在 Kubernetes 上编排多角色 LLM 推理服务的 CRD 框架**
+**在 Kubernetes 上编排多角色 LLM 推理服务的 CRD 工作负载**
 
-RoleBasedGroup (RBG) 是一个 Kubernetes 自定义 API，用于以单一单元编排分布式、有状态的 LLM 推理工作负载。它把推理服务抽象为基于角色的组（gateway→router→prefill→decode 等多角色拓扑），每个角色拥有独立 spec、生命周期与策略，通过 RoleInstance 支持原地更新，CoordinatedPolicy 控制跨角色滚动升级与扩缩容，并提供拓扑感知服务发现与 GPU-NVLink→PCIe→RDMA→VPC 的硬件亲和调度。提供 Helm 安装、kubectl-rbg CLI 及 SGLang/vLLM/Dynamo/Mooncake 的示例配置。
+RBG 是一个 Kubernetes 自定义 API，将 LLM 推理服务建模为按角色（如 prefill、decode）组织的有状态工作组，作为单一单元管理部署、升级、扩缩容与故障恢复。提供跨角色的 CoordinatedPolicy 策略 CRD、拓扑感知服务发现、GPU-NVLink→PCIe→RDMA→VPC 硬件亲和调度、gang scheduling 与原地更新。附带 kubectl-rbg CLI 与 SGLang 聚合/PD 分离推理示例，并与 NVIDIA Dynamo、Mooncake 提供集成示例。要求 Kubernetes >= v1.22，通过 Helm 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ RoleBasedGroup (RBG) 是一个 Kubernetes 自定义 API，用于以单一单元�
 
 ## 能力要点
 
-- 将多角色推理服务（prefill/decode 分离）作为单一有状态单元管理
-- CoordinatedPolicy 跨角色协调滚动更新与扩缩容（maxSkew/progression）
-- 硬件亲和调度：GPU-NVLink→PCIe→RDMA→VPC 拓扑感知
-- 提供 kubectl-rbg CLI 与 standalone/leader-worker 部署模式
+- 将多角色推理拓扑（gateway→router→prefill→decode）作为单一有状态单元管理
+- CoordinatedPolicy CRD 控制跨角色滚动更新与扩缩容的 maxSkew 与 progression
+- 硬件亲和调度：GPU-NVLink→PCIe→RDMA→VPC，支持 gang scheduling
+- 提供 Dynamo、Mooncake、SGLang PD 分离与聚合推理的示例配置
 
 ## 适用场景
 
-- 在 Kubernetes 上部署 SGLang 的 prefill/decode 分离推理服务
-- 多节点张量并行推理的 leader-worker 编排部署
-- 对多角色推理服务做原子化的升级、扩缩容与故障恢复
+- 在 K8s 集群部署 SGLang prefill/decode 分离式推理服务
+- 多节点张量并行推理的原子化升级与扩缩容
+- 需要跨角色协调滚动更新与故障恢复的推理服务运维
 
 ## 场景标签
 
- · 领域:AI 基础设施/云原生编排
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L10: > 🎯 A Kubernetes API for orchestrating distributed, stateful AI inference workloads with **multi-role collaboration
 > L37: **RBG** treats an inference service as a **role-based group** — a topologized, stateful, coordinated multi-role org
-> L144: SGLang PD-disaggregated examples in `examples/inference/`:
+> L166: NVIDIA Dynamo is an open-source, datacenter-scale inference stack that orchestrates multi-node AI workloads above 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7c03e310d3e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a76f5c09df64` · [字段定义](../../DATASET.md)*

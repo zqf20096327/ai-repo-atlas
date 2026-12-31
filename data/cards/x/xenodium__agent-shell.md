@@ -2,9 +2,9 @@
 
 ⭐ 2,212 · Emacs Lisp · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/xenodium/agent-shell) · [官网](https://xenodium.com) · 个人维护
 
-**在 Emacs 中运行 AI coding agent 的客户端，基于 ACP 协议**
+**在 Emacs 中运行 27 种 AI 编码 agent 的客户端**
 
-一个 Emacs 包（MELPA 提供），通过 Agent Client Protocol（ACP）把外部 AI agent 接入 Emacs 环境，用户在熟悉的 buffer 与按键绑定中使用 agent，不依赖终端模拟。当前声明支持 27 个 agent 及任何讲 ACP 的 agent，包括 Claude Agent、Codex、Gemini CLI、Goose 等；依赖 acp.el 完成与 agent 的通信。各 agent 需按 README 单独安装外部依赖（如 claude-agent-acp、codex-acp），并由大量社区扩展包提供侧边栏、通知、会话管理等功能。
+基于 Agent Client Protocol（ACP）的 Emacs 包：把支持 ACP 的 AI agent（Claude Agent、Codex、Gemini CLI、Goose 等 27 个）接入 Emacs 缓冲区，沿用既有按键绑定，不经过终端模拟。通过作者维护的 acp.el 与 agent 通信，经 MELPA 分发。运行各 agent 需在其外部安装对应 CLI/适配器（如全局 npm 安装 claude-agent-acp、codex-acp），部分需要订阅登录。另有 skills、通知、会话管理等 20 余个第三方扩展包。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过 ACP 协议接入任意兼容 agent，声明支持 27 个
-- 在 Emacs 原生 buffer 与按键绑定中操作，无需终端模拟
-- 依赖 acp.el 与 agent 通信
-- 拥有 30 余个社区扩展包（侧边栏、通知、多 agent 协作等）
+- 通过 ACP 协议接入 27 个 AI agent
+- 原生 Emacs 缓冲区与按键绑定，无终端模拟
+- 依赖 acp.el 处理与 agent 的通信
+- 提供 20 余个社区扩展包生态
 
 ## 适用场景
 
-- 在 Emacs 工作流中调用 Claude Agent、Codex 等 coding agent
-- 统一入口管理多个支持 ACP 的 AI agent 会话
-- 借助扩展包在沙盒 Docker 容器中运行 agent
+- 在 Emacs 内直接与 Claude Agent、Codex 等 agent 会话
+- 统一界面管理多个 agent 编码会话
+- 结合 Org Babel 或 org-mode 记录 agent 会话过程
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `757e1012fd21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `4b8584a3b3cd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 3,199 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lightseekorg/tokenspeed) · [官网](https://lightseek.org/tokenspeed/) · 组织维护
 
-**面向 agentic 工作负载的开源 LLM 推理引擎**
+**面向 agentic 负载的 LLM 推理引擎**
 
-TokenSpeed 是由非营利 LightSeek Foundation 维护的开源 LLM 推理引擎，面向生产环境的 agentic 工作负载。架构上分离控制平面（C++ 有限状态机，编译期用类型系统保证请求生命周期与 KV 缓存安全）与执行平面（Python）；内核作为模块化子系统提供可移植 API、集中注册表与插件机制，支持异构加速器；请求路径经 Rust 驱动、无 Python。采用 MIT 单一许可，提供 nightly wheel 与源码安装途径，已加入 PyTorch Ecosystem。
+TokenSpeed 是开源 LLM 推理引擎，面向生产环境的 agentic 工作负载。核心组件包括：C++ 控制平面与 Python 执行平面分离的调度器，请求生命周期与 KV 缓存以有限状态机编码并在编译期强制安全复用；可插拔分层内核系统，含 Blackwell 上的 MLA 实现；Rust 驱动的入口点，请求路径无 Python。由非营利 LightSeek Foundation 维护，获 NVIDIA 与 AMD 硬件与工程支持，MIT 许可发布，提供 nightly wheel 与源码安装路径。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ TokenSpeed 是由非营利 LightSeek Foundation 维护的开源 LLM 推理引擎
 
 ## 能力要点
 
-- 控制平面（C++ 状态机）与执行平面（Python）分离架构
-- 可插拔分层内核系统，含 Blackwell 上的 MLA 实现
-- 请求路径无 Python，由 Rust 经 msg wire 驱动
-- MIT 许可，由非营利基金会维护
+- 控制平面（C++ 状态机）与执行平面（Python）分离的调度架构
+- 可插拔内核系统与集中注册表，含 Blackwell 上的 MLA 实现
+- 请求路径无 Python，由 Rust 经 msgpack wire 驱动
+- MIT 许可，加入 PyTorch Ecosystem Landscape
 
 ## 适用场景
 
-- 生产环境部署 agentic 工作负载的 LLM 推理服务
-- 在 NVIDIA/AMD 加速器上运行 Kimi、GLM、Qwen 等模型的推理
-- 需要内核级定制与插件扩展的推理引擎二次开发
+- 为生产环境 agentic 应用部署 LLM 推理服务
+- 在 NVIDIA/AMD GPU 上运行模型并做 Day 0 支持
+- 研究推理引擎的调度与内核架构
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L7: TokenSpeed is a speed-of-light LLM inference engine designed for **agentic workloads**, with TensorRT-LLM-level perf
 > L24: > TokenSpeed is an open source LLM inference engine and the first to separate the control plane from the execution 
+> L28: More importantly, TokenSpeed is the **Switzerland** of open-source LLM inference engines: neutral because it's back
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2d8396eb3faf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2e85d6dadac8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,371 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ix-infrastructure/Ix) · [官网](https://ix-infra.com/) · 组织维护
 
-**把代码库解析成持久图，供人与 AI agent 查询结构**
+**代码库系统图构建与查询 CLI：供人类与 AI 编码代理读取代码结构**
 
-Ix 用 tree-sitter 解析仓库，把符号、调用、导入关系存为本地持久化图（ArangoDB 后端经 Docker 运行）。提供 CLI、MCP 服务器和 Compass 可视化三类客户端：ix map 建图，ix explain/trace/impact 查询单个符号或流程的有限范围答案，图跨会话存活。支持 27 种语言及配置格式解析；ix mcp install 可向 Claude Code、Codex、Cursor 等客户端注册。自述内部测量 token 用量降低 30–99.7%，声明非公开基准。
+Ix 用 tree-sitter 将仓库解析为包含符号、调用、导入关系的持久图，本地以 Docker 后端（ArangoDB + memory 层）存储。用户通过 CLI（ix map/explain/trace/impact 等）、MCP 服务器和 Compass 可视化工具读取图结构，代理以有界结构切片替代整文件输入。`ix mcp install` 可检测并注册 Claude Code、Codex、Cursor 等客户端，另提供按 Claude Code skill 格式的 agent 技能安装器。支持 27 种语言符号提取，提供 macOS/Linux/Windows 安装脚本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Ix 用 tree-sitter 解析仓库，把符号、调用、导入关系存为本地�
 
 ## 能力要点
 
-- tree-sitter 解析 27 种语言为持久化符号/调用/导入图
-- stdio MCP 服务器，附带向 7 种 AI 客户端的自动注册工具
-- 查询输出 --format llm 为 token 最小化格式
-- 图存于本地 Docker 后端，跨会话持久
+- 用 tree-sitter 将仓库解析为持久符号/调用/导入图，本地存储跨会话保留
+- stdio MCP 服务器 + 自动检测注册 7 种 AI 客户端（Claude Code、Codex、Cursor 等）
+- 27 种语言符号提取，含 CUDA 与配置/数据格式解析
+- 查询输出支持 text/json/llm 三种格式，llm 格式为 token 最小化输出
 
 ## 适用场景
 
-- 让编码 agent 通过 MCP 查询代码结构而非整文件粘贴
-- 追踪某个符号或调用流的上下游影响
-- 可视化浏览仓库架构与结构问题
+- 让编码代理通过 MCP 查询代码结构而非反复搜索文件
+- 追溯某个符号的调用链与修改影响范围
+- 多会话间保持代码库架构记忆
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Ix 用 tree-sitter 解析仓库，把符号、调用、导入关系存为本地�
 
 ## 证据(README 行号)
 
-> L6:  Ix parses your repository into a persistent system graph of symbols, calls, imports and relationships
+> L65: `ix map` parses your repository with tree-sitter, extracts symbols, calls and
 > L86: Ix ships a stdio MCP server, so any MCP-capable client can use the same graph tools.
-> L94: `install` knows **Claude Code, Codex, Cursor, VS Code, Gemini CLI, OpenClaw and
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `d370bae0e3e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `03c4af9ee319` · [字段定义](../../DATASET.md)*

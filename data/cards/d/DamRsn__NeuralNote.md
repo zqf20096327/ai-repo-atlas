@@ -2,9 +2,9 @@
 
 ⭐ 3,797 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/DamRsn/NeuralNote) · [官网](https://neuralnote.co/) · 个人维护
 
-**音乐人可用的音频转 MIDI 音频插件（VST3/AU/独立应用）**
+**将音频转录为 MIDI 的本地深度学习音频插件（VST3/AU）**
 
-运行在 DAW 中的音频插件，将录音或拖入的音频文件转录为 MIDI，转录在本地 GPU/CPU 上执行，音频不上传。内置两个转录模型（MuScriptor、Dettato），支持多乐器转录并按乐器分组音符，带多乐器合成器试听与流式播放，结果可拖入 MIDI 轨或保存为文件。提供 macOS/Windows/Linux 安装包，也支持 CMake 从源码构建；模型以 GGUF 文件从 Hugging Face 下载，首次启动时在应用内获取。
+NeuralNote 是一个音频插件（VST3/AU/Standalone），可在 DAW 中将音频转录为 MIDI。v2 使用 Kyutai/Mirelo 的 MuScriptor 模型（103M-1.4B 参数）和 KobiMusic 的 Dettato 模型，支持多乐器转录、按乐器分组的音符输出以及内置的多乐器合成器。转录完全在本地运行（通过 Metal/Vulkan 在 GPU 上，或在 CPU 上），模型以 GGUF 文件形式从 Hugging Face 下载。仅对整体混音进行转录（与仅对单个乐器进行转录不同）。该插件可以录制或接受拖入的音频文件，并将 MIDI 拖入 DAW 轨道或保存。
 
 ## 筛选速览
 
@@ -14,26 +14,26 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地运行音频到 MIDI 转录，GPU（Metal/Vulkan）或 CPU 均可
-- 多乐器转录，音符按乐器分组，内置每乐器增益/静音/独奏合成器
-- MuScriptor 支持流式转录与暂停续转，边解码边播放
-- 作为 VST3/AU/Standalone 三种形式分发
+- 使用 MuScriptor 或 Dettato 模型进行多乐器音频转 MIDI 转录
+- 完全本地转录（Metal/Vulkan GPU 或 CPU），音频不离开本机
+- 转录可暂停/恢复（MuScriptor），支持流式解码进入钢琴卷帘
+- 提供 macOS/Windows/Linux 安装程序以及从源码构建说明
 
 ## 适用场景
 
-- 在 DAW 中把录音或音频文件转录成 MIDI 轨
-- 转录整段混音并为各乐器生成独立音符
-- 不联网使用，音频保留在本机处理
+- 在 DAW 轨道中录制音频，并将转录的 MIDI 拖入 MIDI 轨道
+- 拖入音频文件（wav/aiff/flac/mp3/ogg/m4a）并进行转录
+- 使用内置合成器监听每个转录的乐器，并单独控制增益/静音/独奏
 
 ## 场景标签
 
- · 领域:音乐制作/AI 音频工具
+ · 领域:音频/音乐制作
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b052284eaf71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b95a0b4162e0` · [字段定义](../../DATASET.md)*

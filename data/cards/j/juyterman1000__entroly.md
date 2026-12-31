@@ -2,9 +2,9 @@
 
 ⭐ 500 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/juyterman1000/entroly) · [官网](https://juyterman1000.github.io/entroly/docs/index.html) · 个人维护
 
-**面向编码 agent 与 LLM 应用的本地上下文压缩与核验层**
+**给编码 agent 与 LLM 应用做上下文管理与输出核验的本地工具层**
 
-Entroly 为 AI 编码 agent 和 LLM 应用提供 token 效率工具：Context Assurance 层在 token 预算内选取证据，Context Receipts 记录保留/省略内容及原因，并可从内容寻址的本地存储恢复被省略的原始字节；WITNESS 用于核对回答是否被源码支持；entroly-work resume 可在切换 agent 时重建未完成工作。通过本地代理、MCP 服务器或编辑器 prompt hook 接入，无需改代码，本地运行无需 API key。注意：答案质量评估、代理账单节省等不在此工具证明范围内，原生引擎缺失时查询条件选择不可用。
+Entroly 是本地优先的上下文与可靠性工具：在 token 预算内选取证据片段，生成 Context Receipts 记录保留与省略的内容，支持从本地存储按字节恢复被省略的源码；WITNESS 将回答与源证据对照标记待核验声明；entroly-work resume 可在更换 agent 后从仓库证据重建未完成工作。通过 MCP、prompt hook 或本地代理接入多种编辑器与 CLI，另提供 SDK 供应用内调用。Apache-2.0，本地运行无需 API key。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Entroly 为 AI 编码 agent 和 LLM 应用提供 token 效率工具：Context As
 
 ## 能力要点
 
-- token 预算内证据选择 + receipt 记录省略原因并可精确恢复原文
-- WITNESS 核对回答与源码，输出 fail-closed 验证可接入 GitHub Actions
-- entroly-work resume 从仓库证据重建跨 agent 的未完成工作
-- 多途径接入：代理、MCP、VS Code/Claude Code/Cursor/Kiro 插件
+- token 预算内的上下文选取与省略内容按字节精确恢复
+- Context Receipts 记录保留/省略内容及原因
+- WITNESS 对照源证据核验声明，支持 CI 中 fail-closed 验证
+- 跨 agent 任务续接（entroly-work resume）与多 host 状态汇总
 
 ## 适用场景
 
-- 压缩发给模型的上下文并保留可恢复证据
-- 检查 agent 回答是否被源码支持
-- 任务中途切换编码 agent 时接续未完成工作
-- 通过代理检查并优化 API 输入 token 成本
+- 为编码 agent 压缩上下文并找回被预算省略的代码行
+- 核验 agent 产出是否符合规则与源文件
+- 中途更换 agent 时恢复未完成的工作状态
+- 通过本地代理管理模型输入 token 开销
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Entroly 为 AI 编码 agent 和 LLM 应用提供 token 效率工具：Context As
 
 ## 证据(README 行号)
 
-> L44:  Open source. Works through VS Code, Claude Code, Cursor, Codex, OpenClaw, GitHub Copilot, Aider, and OpenAI/Anthro
-> L65: Entroly provides token-efficiency tooling for AI coding agents and LLM apps.
-> L66: Its Context Assurance layer selects evidence within a token budget. Context Receipts
+> L54:  Open source. Works through VS Code, Claude Code, Cursor, Codex, OpenClaw, GitHub Copilot, Aider, and OpenAI/Anthro
+> L96: **How does it connect?** Verified prompt hooks run before the model plans.
+> L193: |**"I use Node, not Python."** *(npm user)*|`npm install -g entroly && entroly init`|Node/WASM CLI, dual ESM/CJS +
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a0001e967a39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b9e6899c3ea8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 339 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/codersauce/red) · [官网](https://rededitor.app) · 个人维护
 
-**面向编码者的 Vim 风格终端编辑器，内置编码 agent 协作**
+**给编码 agent 使用的 Vim 风格终端模态编辑器**
 
-用 Rust 编写的模态终端编辑器，打开文件即可编辑、无需配置。核心 AI 机制：Codex 与 Claude Code 可通过编辑器自身 buffer 进行修改，编辑即时显示、可撤销、可回放（AgentHistory）；Agent 可在编辑器内终端运行构建与测试；Flare 功能允许用自然语言指挥编辑器执行操作，依赖 Codex 或 Claude Code 且可用 disable_ai 关闭。另提供 Vim/Helix 双键位、Git 工作区、tree-sitter 高亮与 Lua 插件系统；Flare 与桌面版 Revide 在部分平台有限制。
+Rust 编写的 Vim 风格终端模态编辑器，零配置打开文件即编辑。核心机制是让 Codex/Claude Code 等 CLI agent 通过编辑器自身的 buffer 修改文件，改动进入 undo 历史，支持截图粘贴与 agent 对话、终端内运行构建与测试。编辑器本体提供 Vim/Helix 键位、tree-sitter 高亮、LSP 默认配置、Lua 插件系统、Git 工作区与 Markdown 渲染；AI 功能可通过 disable_ai 配置关闭。跨 macOS/Windows/Linux 提供 Homebrew、Nix、Scoop、DEB/RPM 安装器，另有 Revide 桌面版。
 
 ## 筛选速览
 
@@ -13,27 +13,28 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Codex/Claude Code 通过编辑器 buffer 直接编辑，支持撤销与历史回放
-- Flare 自然语言操作编辑器，可用 disable_ai 关闭
-- Git 工作区支持分支对比、暂存、rebase 与 stash 管理
-- Vim/Helix 双编辑模型及 15 种 Mermaid 图渲染
+- Codex 与 Claude Code 通过编辑器 buffer 编辑文件，改动可撤销与回溯
+- Flare 自然语言控制编辑器（依赖 Codex 或 Claude Code，可关闭）
+- Vim/Helix 双键位、tree-sitter 高亮与多语言 LSP 默认配置
+- Git 工作区分支对比、暂存、rebase 与 Lua 插件 SDK
 
 ## 适用场景
 
-- 在终端里用 Vim 键位写代码并让 agent 在同一编辑器内改代码、跑测试
-- 用自然语言让编辑器完成布局调整或批量注释等操作
-- 不离开编辑器完成分支审查与提交
+- 在终端里用 Vim 键位编辑并让 agent 在同一编辑器内改代码
+- 在 agent 修改代码时保持光标位置并逐条回看/回退改动
+- 在编辑器内完成分支 diff 审查与提交管理
+- 在终端中阅读渲染后的 Markdown 与 Mermaid 图
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `faf2227576a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `730890fdd06e` · [字段定义](../../DATASET.md)*

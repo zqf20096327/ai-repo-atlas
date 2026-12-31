@@ -2,9 +2,9 @@
 
 ⭐ 358 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/jasonacox/TinyLLM) · 个人维护
 
-**在消费级硬件上搭建本地 LLM 与聊天机器人网页界面**
+**在消费级硬件上搭建本地 LLM 与 Chatbot 网页界面**
 
-该项目指导用户在消费级硬件上部署本地 LLM 推理服务，并提供类 ChatGPT 的聊天网页界面。核心机制：通过 Ollama、llama.cpp 或 vLLM 三种推理服务器建立 OpenAI 兼容 API，聊天端为 FastAPI 应用，支持多会话、对话历史、URL/PDF 摘要、新闻/股票/天气查询及向量数据库 RAG。限制：Ollama 与 llama-cpp-python 服务器单次仅处理一个会话；vLLM 需较大显存的 GPU。
+TinyLLM 提供一套搭建本地大语言模型服务与类 ChatGPT 网页聊天界面的配置与脚本。推理服务端可选 Ollama、llama-cpp-python 或 vLLM 三种方案，均通过 OpenAI 兼容 API 接入，并用 TinyLLM Router 统一多服务端地址与故障切换。聊天应用基于 FastAPI，支持多会话历史、URL/PDF 摘要、新闻、股票、天气查询及向量数据库 RAG。README 给出硬件要求（8GB+ 内存、GPU 或 Apple M1/M2）、Docker 快速启动与手动安装步骤，并列出适配各服务端的推荐模型清单。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 Ollama/llama.cpp/vLLM 三种后端提供 OpenAI 兼容 API
+- 支持 Ollama、llama-cpp-python、vLLM 三种 OpenAI 兼容推理服务端
+- TinyLLM Router 为多 LLM 服务端提供统一地址与故障切换
 - 聊天界面支持 URL/PDF 摘要、新闻、股票、天气与向量库 RAG
-- 给出 llama-cpp-python（GGUF 量化）与 vLLM 的推荐模型清单
-- 提供 Ollama 模型常驻内存的环境变量配置方法
+- Ollama 模型常驻配置（KEEP_ALIVE/最大加载数/上下文上限）
 
 ## 适用场景
 
-- 在没有云端 API 的机器上本地运行 LLM 并通过网页对话
-- 用消费级 GPU 搭建 OpenAI 兼容的本地推理服务
-- 给本地 LLM 接入网页摘要、新闻和向量库检索能力
+- 用消费级显卡或 Apple Silicon 在本地跑大模型聊天服务
+- 为家庭/小型环境搭建类 ChatGPT 的私有网页聊天界面
+- 在本地模型上叠加网页摘要、新闻、行情等 RAG 查询
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: This project helps you build a small locally hosted LLM with a ChatGPT-like web interface using consumer grade hardw
 > L12: * Builds a local OpenAI API web service via Ollama, llama.cpp or vLLM.
-> L38: To run a local LLM, you will need an inference server for the model. This project recommends these options: vLLM, l
+> L49: To run a local LLM, you will need an inference server for the model. This project recommends these options: vLLM, l
+> L126: The TinyLLM Chatbot is a simple web based python FastAPI app that allows you to chat with an LLM using the OpenAI 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5808a0e6da54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8233015e8e45` · [字段定义](../../DATASET.md)*

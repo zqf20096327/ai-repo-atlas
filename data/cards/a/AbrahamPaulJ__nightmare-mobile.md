@@ -2,9 +2,9 @@
 
 ⭐ 590 · Kotlin · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · [官网](https://abrahampaulj.github.io/nightmare-mobile/) · 个人维护
 
-**在手机端离线生成 AI 图像、视频和音乐的 Android 应用**
+**Android 端离线 AI 图像/视频/音乐生成应用**
 
-面向 Android 用户的应用：模型下载一次后即可离线运行，无服务器、无账号、无云端上传。以 ComfyUI 风格的触控节点图组织生成流程，基于高通骁龙 Hexagon NPU 运行文本生图、图生图、局部重绘、视频与音乐生成模型，含 50 多个模型（FLUX.2 Klein、SDXL、Wan 2.2、ACE-Step 等）。支持导入 CivitAI/Hugging Face 的 safetensors 与 GGUF 微调权重，提供本地 AUTOMATIC1111 兼容 API。要求 Android 12+ 且需骁龙 NPU 芯片；无骁龙芯片时仅支持部分 SDXL 功能。
+面向 Android 手机的本地生成应用：在 Snapdragon Hexagon NPU 上离线运行文生图、图像编辑、重绘、视频与音乐生成，内置 110 余个可下载模型，支持从 CivitAI 导入 FLUX.2/Z-Image/Qwen Image 等家族的 checkpoint 与 LoRA，无需转换；提供触摸版 ComfyUI 风格节点图、ControlNet/IP-Adapter/ADetailer 等编辑工具，并暴露兼容 AUTOMATIC1111 的本地 API。要求 Android 12+ 且为指定 Snapdragon 芯片，模型不随 APK 分发，构建需 NDK/Rust/CMake。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- ComfyUI 风格触控节点图，模型下载一次后完全离线运行
-- 在骁龙 Hexagon NPU 上运行 50 多个图像/视频/音乐模型
-- 支持 CivitAI 与 Hugging Face 的 safetensors/GGUF 微调直接导入
-- 本地 API 兼容 AUTOMATIC1111 /sdapi/v1/txt2img 接口
+- 在 Snapdragon NPU 上离线运行图像、视频与音乐生成，模型按需下载
+- 支持 CivitAI checkpoint（.safetensors/GGUF）与 LoRA 免转换导入
+- 触摸版节点图与一键 Default 视图，结果可回溯为生成流程
+- 本地 API 兼容 AUTOMATIC1111 /sdapi/v1/txt2img
 
 ## 适用场景
 
-- 在没有网络的手机上离线生成 AI 图像和视频
-- 用节点图自由组合模型搭建个人生成流程
-- 在手机上直接下载和运行 CivitAI 社区微调模型
+- 在没有网络时用手机离线生成图片、短视频和歌曲
+- 用 ComfyUI 风格节点在手机上搭建自己的生成流程
+- 把 CivitAI 下载的微调模型直接导入手机运行
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: **A free Android app that makes AI pictures, video and music on the phone itself.** Download a model once, then it
-> L4: works offline: no server, no account, no cloud. ComfyUI-style nodes made for touch, running on the Snapdragon NPU, w
-> L27: - **A real node graph, made for fingers**: ComfyUI's nodes and wires, with a one-step Default view when you just
+> L3: **A free Android app for on-device AI image generation, video and music, fully offline.** Run Stable Diffusion 1.5, 
+> L91: Android 12 or newer and a Snapdragon with a Hexagon NPU. Models are not in the APK: each one downloads when you
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `deb19dacf3b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `06a8160fbb4a` · [字段定义](../../DATASET.md)*

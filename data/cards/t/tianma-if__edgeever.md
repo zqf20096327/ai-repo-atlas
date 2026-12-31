@@ -2,9 +2,9 @@
 
 ⭐ 4,775 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
 
-**个人知识库笔记应用：自托管云同步 + AI 生成图表/表格**
+**开源 AI 笔记与知识库应用：三栏工作流+全端同步+自托管**
 
-开源三栏式笔记与知识库工作区，支持树形目录、富文本/Markdown 编辑、多维表格（6 种视图）、Excalidraw 白板、思维导图与 Mermaid 图表。可在 Cloudflare 免费额度内无服务器部署，也可用 Docker 自托管于 VPS/NAS。AI 部分：通过 MCP/ACP 让跨设备 Agent 读写笔记，对话式生成思维导图、Mermaid 图表与信息图/海报，提示词生成多维表格。提供 macOS/Windows/Linux/Android/iOS 客户端与浏览器剪藏扩展，支持从 Evernote/Obsidian/Notion 等迁移。
+EdgeEver 是开源的笔记与个人知识库工作区，保留树视图·笔记列表·编辑器的三栏工作流，支持多端即时同步、多维表格（6 种视图、公式、自动化）、Excalidraw 白板、AI 生成思维导图/Mermaid 图表/信息图，以及浏览器剪藏（20+ 平台解析）与 MCP 外部连接。提供 macOS/Windows/Linux/Android/iOS 客户端；可直接使用云端，或在自有 Cloudflare 账户或 VPS/NAS 上以 Docker 自托管。提供年费订阅方案（README 中标注早鸟折扣），自托管版本完全开源。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Cloudflare 免费额度无服务器部署或 Docker 自托管
-- 全平台客户端 + Chrome/Edge/Firefox 剪藏扩展（20+ 平台结构化解析）
-- 对话式 AI 生成思维导图、Mermaid 图表、信息图与海报
-- MCP/ACP 开放协议供 AI Agent 读写笔记
+- 三栏工作流（树视图·笔记列表·编辑器）+ 全平台客户端与浏览器剪藏扩展
+- 原生多维表格：6 种视图、公式与自动化、免登录公开表单
+- AI 会话式生成思维导图、Mermaid 图表与信息图；支持 MCP 供跨设备 Agent 读写笔记
+- 支持 Cloudflare 或 Docker 自托管；提供 Evernote/Obsidian/Notion/Word 等一键迁移
 
 ## 适用场景
 
-- 自托管一个多设备即时同步的个人知识库
-- 从 Evernote/Obsidian/Notion 一键迁移笔记与附件
-- 用浏览器剪藏收集微信/知乎/B站等内容到笔记
-- 对话生成思维导图、架构图与信息图海报
+- 搭建可自托管的个人知识库并多设备同步
+- 从 Evernote/Obsidian/Notion 迁移现有笔记
+- 通过浏览器剪藏收集文章并做结构化整理
+- 用对话方式生成思维导图、流程图与信息图
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L27: EdgeEver is a modern, open-source notes and knowledge base workspace. It preserves the classic, high-efficiency thr
+> L33: > **Prefer to self-host?** Fully open source — deploy on your own Cloudflare account or VPS / NAS via Docker (Deplo
 > L3:  AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, wh
-> L26: EdgeEver is a modern, open-source notes and knowledge base workspace. It preserves the classic, high-efficiency thr
-> L29: > EdgeEver can run within Cloudflare's free quotas with no server purchase or VPS maintenance. Users who prefer a V
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `3cc2784d1759` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `4ec26a5062ce` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 517 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/bpx03/QEngine) · 个人维护
 
-**面向 RTX 30/40/50 系显卡的本地 LLM 推理引擎**
+**在消费级 NVIDIA RTX 卡上本地运行 LLM 的推理引擎**
 
-QEngine 是在自有 NVIDIA RTX 3000/4000/5000 系显卡（1–3 张 24 GB）上运行大语言模型的本地推理引擎，支持 Linux 与 Windows。提供 OpenAI 与 Anthropic 兼容 API（含流式、工具调用、结构化输出），按显卡数量组织可用模型，启动时自动适配上下文长度、并发数与内存占用；支持投机解码、prompt 缓存、最长 1M 上下文、部分模型的图像/视频输入与 steering vectors。Windows 提供安装器，Linux 支持 Docker 与源码构建。
+从零编写的本地 LLM 推理引擎（MIT 许可），面向在家庭机器上持有 RTX 3000/4000/5000 系列 NVIDIA 显卡的用户，支持 Linux 与 Windows。自有 GPU 实现，支持 1–3 张 24 GB 卡的张量并行、最多 32 路并发会话、长上下文（可达 1M tokens）、RAM/磁盘 KV 缓存、内置 steering vectors 与自适应 draft 解码。通过 OpenAI 或 Anthropic API 对外提供服务；start.sh 交互式引导下载模型并在本机编译构建；Linux 另提供 Docker 镜像，Windows 提供安装包。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ QEngine 是在自有 NVIDIA RTX 3000/4000/5000 系显卡（1–3 张 24 GB）上
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- OpenAI 与 Anthropic 兼容 API，含流式、工具调用与结构化输出
-- 启动时自动按显卡数量、互联与空闲内存适配上下文与并发
-- 所有模型支持投机解码，多数模型最长 1M token 上下文
-- Windows 安装器带聊天页面与模型下载
+- 1–3 张 24 GB RTX 卡的张量并行，普通 PCIe 即可，无需 NVLink
+- 同时提供 OpenAI 与 Anthropic 两种 API 接口
+- 交互式 start.sh 逐项问答配置，在本机编译引擎
+- 内置 steering vectors 与自适应 draft 解码加速
 
 ## 适用场景
 
-- 在自己的 RTX 显卡上本地运行 Qwen、DeepSeek、GLM 等模型
-- 为本地应用提供 OpenAI/Anthropic 兼容的推理 API
-- 在多张消费级显卡间分配运行大参数模型
+- 在家里 2–3 张 RTX 3090 上搭建本地 LLM 服务
+- 给本地的编码 agent 或应用提供 OpenAI/Anthropic 兼容 API
+- 在无 NVLink 的普通主板上实现多卡并行推理
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ QEngine 是在自有 NVIDIA RTX 3000/4000/5000 系显卡（1–3 张 24 GB）上
 ## 证据(README 行号)
 
 > L15: QEngine runs large language models on your own NVIDIA cards (RTX 3000, 4000 and 5000 series), on Linux and Windows.
-> L37: - **OpenAI and Anthropic APIs,** with streaming, tool calls and, on most models, structured output
-> L101: docker run -d --name qengine --restart unless-stopped \
+> L24: **Not just another inference engine.** QEngine is not a fork, and it is not a shell around somebody else's engine. 
+> L66: `start.sh` looks at your computer, asks which model you want, downloads it, builds the engine for your cards and st
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `54b9b6fb87fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `53ffb2e23ebf` · [字段定义](../../DATASET.md)*

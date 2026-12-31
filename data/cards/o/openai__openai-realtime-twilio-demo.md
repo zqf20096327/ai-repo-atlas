@@ -2,9 +2,9 @@
 
 ⭐ 540 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/openai/openai-realtime-twilio-demo) · 组织维护
 
-**用 OpenAI Realtime API + Twilio 搭建电话语音 AI 助手的示例工程**
+**把 OpenAI 实时语音 API 接入 Twilio 电话的示例应用**
 
-官方示例仓库，演示将 OpenAI Realtime API 与 Twilio 电话呼叫结合，构建可接打电话的 AI 语音助手。包含两部分：NextJS 前端 webapp 用于通话配置与转录展示；Express websocket-server 接收 Twilio 双向音频流并转发至 Realtime API。通过 TwiML webhook 与 ngrok 隧道打通呼叫链路，含 function calling 的 mock 示例。README 明确说明该项目未做完善打磨，安全实践存在不足，仅作参考使用，部署前需自行进行安全审计。
+OpenAI 官方提供的快速入门示例，展示如何将 Twilio 电话通话桥接到 Realtime API：Twilio 通过 TwiML webhook 发起双向音频流，Express 后端在通话与 gpt-realtime-2.1 的 Realtime WebSocket 之间转发 8 kHz G.711 μ-law 音频，Next.js 前端提供通话配置与转录面板。支持服务器端语音活动检测与打断、函数调用工具、离线模拟器（无需电话/账号/密钥）与 Playwright CI 测试。限制：单通话单操作员，实时通话需 ngrok 隧道与付费服务。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- webapp（NextJS）+ websocket-server（Express）双端架构
-- Twilio 双向音频流与 Realtime API 间转发消息
-- 含 function calling 的 mock 演示
-- 提供 ngrok 隧道配置与 webhook 全流程说明
+- Twilio↔Realtime API 双向 G.711 μ-law 音频桥接
+- 服务器端语音活动检测与打断播放
+- 函数调用工具（含天气工具与面板手动回复）
+- 离线模拟器无需电话、账号、麦克风或 API key
 
 ## 适用场景
 
-- 搭建接听电话的 AI 语音助手原型
-- 学习 Realtime API 与 Twilio 音频流的对接方式
-- 参考实现通话转录的前端展示
+- 构建接听电话的 AI 语音助手原型
+- 本地离线验证实时音频桥接与事件处理逻辑
+- 学习 Twilio 双向媒体流与 Realtime WebSocket 的对接方式
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: Combine OpenAI's Realtime API and Twilio's phone calling capability to build an AI calling assistant.
-> L21: This repo implements a phone calling assistant with the Realtime API and Twilio, and had two main parts: the `webap
+> L45: The demo connects Twilio to `gpt-realtime-2.1` over a Realtime WebSocket. It forwards 8 kHz mono G.711 μ-law audio 
+> L49: 1. `webapp`: NextJS app to serve as a frontend for call configuration and transcripts
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d324675a7c00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `7556f5c108d0` · [字段定义](../../DATASET.md)*

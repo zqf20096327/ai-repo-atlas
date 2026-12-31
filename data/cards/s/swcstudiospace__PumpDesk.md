@@ -2,9 +2,9 @@
 
 ⭐ 364 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/swcstudiospace/PumpDesk) · 组织维护
 
-**面向交易者的 AI 多智能体加密货币与 memecoin 风控交易台**
+**面向交易者的 AI 多智能体加密货币对冲交易台**
 
-PumpDesk 是由十个专职 agent 席位（CHIEF、RISK、SCOUT 等）协作运行的加密货币交易台：每笔交易经侦察、风控否决、入场/出场与记录，决策对照已记录证据与硬性亏损限制定价。策略按 BACKTEST→PAPER→LIVE_ELIGIBLE 阶段依据分级证据晋升，实盘路径被九项前置条件的 live gate 锁定，当前版本下退出码 3 保持关闭。以 Python CLI（uv）与 agent 插件清单形式提供，支持多种 agent 宿主加载指令树；明确声明不提供收益承诺，实盘需人工创建带名义上限的 arm 记录。
+以 AI 智能体团队运营的 Solana memecoin 与加密货币交易台：十个专职席位（CHIEF/RISK/SNIPER 等）负责侦察、定仓、否决、进出场与交易记录。核心机制是分阶段晋级——策略仅在可回放、分级评定的证据上从回测晋级到纸面交易再到实盘资格，实盘被九项前置条件的闸门锁住（当前版本强制关闭），纸面优先、人工按票据 ID 审批、私钥永不采集。面向交易者而非程序员，可经 Claude Code、Cursor、Muse 等 agent 宿主加载运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ PumpDesk 是由十个专职 agent 席位（CHIEF、RISK、SCOUT 等）协作运�
 
 ## 能力要点
 
-- 十个专职 agent 席位分工执行侦察、风控否决与交易记录
-- 策略依分级证据从回测到模拟盘逐级晋升，不可跳级
-- 实盘路径受九项前置条件 gate 约束，当前版本默认关闭
-- RISK 席位持绝对否决权，交易需人工按工单 ID 批准
+- 十个专职智能体席位分工完成侦察、定仓、否决、进出场与交易记录
+- 策略按分级证据从 BACKTEST→PAPER→LIVE_ELIGIBLE 分阶段晋级，不跳级
+- 实盘闸门强制关闭：九项前置条件未满足时 --mode live 以退出码 3 拒绝
+- 为 Grok Bot/Claude Code/Cursor/Grok Build/Muse/Dot 提供插件清单或适配器
 
 ## 适用场景
 
-- 在模拟盘上检验自己的交易策略再决定是否实盘
-- 以自然语言让已有 agent 宿主代为运行交易台
-- 按精算/风控视角审查模型的数据、验证与亏损限制
+- 在纸面模式验证自己的 memecoin 交易策略后再考虑实盘
+- 通过对话式 agent 宿主驱动交易台而无需命令行操作
+- 以精算视角评估模型数据质量、损失限额与验证流程
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ PumpDesk 是由十个专职 agent 席位（CHIEF、RISK、SCOUT 等）协作运�
 ## 证据(README 行号)
 
 > L14: PumpDesk is a self-learning, self-improving trading desk for Solana memecoins and crypto, run by AI agents. Ten spe
-> L34: - **Real money only through the live gate.** The live path is built (a gate-first live adapter and a segregated sig
 > L125: - Ten specialist seats: CHIEF, SCOUT, RISK, WHALE, SNIPER, RUG, EXIT, SHILL, SIGNAL, JOURNAL (`agents/`)
+> L134: The desk starts in **research** mode. **paper** is the simulated-fill level: `pumpgrok run --mode paper --once --r
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `445ba37a4cb6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `367e3ab1dd9b` · [字段定义](../../DATASET.md)*

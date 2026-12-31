@@ -2,9 +2,9 @@
 
 ⭐ 1,590 · Kotlin · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/openai/openai-java) · 组织维护
 
-**OpenAI API 的官方 Java SDK，供 Java 应用接入调用**
+**Java 应用访问 OpenAI REST API 的官方 SDK**
 
-OpenAI 官方发布的 Java 库，通过 REST API 访问 OpenAI 服务。经 Gradle 或 Maven 依赖引入，要求 Java 8 及以上。主要交互接口为 Responses API，支持文本生成、SSE/JSONL 流式响应、ResponseAccumulator 流累积、JSON schema 结构化输出（可从 Java 类自动派生 schema）、同步与异步客户端、会话历史规范化。客户端支持系统属性与环境变量配置（apiKey/orgId/baseUrl 等），提供 Kubernetes、Azure、GCP 的工作负载身份短令牌认证与 X.509 证书交换，另有可选 artifact 接入 Amazon Bedrock 上的 OpenAI 兼容 API。
+OpenAI 官方发布的 Java 库，封装对 OpenAI REST API 的访问：提供同步与异步客户端、SSE 流式响应处理、结构化输出（JSON schema 映射到 Java 类）、Responses 历史归一化与响应事件累积器。客户端支持系统属性/环境变量/手动配置，含云环境 workload identity 认证（X.509、Kubernetes 服务账号、Azure Managed Identity、GCP ID token）。通过 Gradle/Maven 从 Maven Central 引入，需 Java 8+。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ OpenAI 官方发布的 Java 库，通过 REST API 访问 OpenAI 服务。经 Gra
 
 ## 能力要点
 
-- 提供 Responses API 客户端，支持流式与非流式文本生成
-- 支持从 Java 类派生 JSON schema 的结构化输出
-- 支持 Kubernetes/Azure/GCP 工作负载身份与 X.509 证书认证
-- 可选 openai-java-bedrock artifact 调用 Amazon Bedrock 上的 OpenAI 兼容 API
+- 同步与异步客户端，流式响应通过 StreamResponse/AsyncStreamResponse 处理
+- 结构化输出：由 Java 类自动派生 JSON schema 并反序列化响应
+- workload identity 认证：X.509 证书、K8s 服务账号、Azure/GCP 短期令牌
+- 可选 openai-java-bedrock 工件调用 Amazon Bedrock 上的 OpenAI 兼容 API
 
 ## 适用场景
 
-- 在 Java 应用中调用 OpenAI 模型生成文本
-- 对模型输出按 JSON schema 做结构化解析
-- 在云环境（K8s/Azure/GCP）用短期令牌而非长期 API key 认证
-- 通过 AWS 凭证调用 Bedrock 上的 OpenAI 兼容模型
+- 在 Java 后端应用中调用 OpenAI 模型生成文本
+- 对模型响应做流式处理并累积为完整 Response
+- 用 JSON schema 保证模型输出符合自定义 Java 类结构
+- 在云环境（K8s/Azure/GCP）用短期令牌认证访问 API
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `806e7136138b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `202ea307e33b` · [字段定义](../../DATASET.md)*

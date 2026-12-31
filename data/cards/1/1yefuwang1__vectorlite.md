@@ -2,34 +2,35 @@
 
 ⭐ 362 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/1yefuwang1/vectorlite) · [官网](https://1yefuwang1.github.io/vectorlite/) · 个人维护
 
-**SQLite 可加载扩展：为任意语言提供 SQL 接口的进程内向量检索**
+**SQLite 可加载扩展：用 SQL 接口做进程内向量搜索**
 
-Vectorlite 是基于 hnswlib 的 SQLite 运行时加载扩展，通过虚拟表与 SQL 标量函数提供近似最近邻（ANN）向量检索，可在任何带 SQLite 驱动的语言中使用。支持 l2/cosine/ip 距离、HNSW 参数调优、rowid 元数据谓词下推过滤、索引保存/加载（含 hnswlib 索引文件）、向量 JSON 序列化；实验性提供 SQLite 存储的 DiskANN 索引。当前为 beta，存在不兼容变更；新版要求显式 save/load 持久化。官方发布覆盖 Linux x64、Windows x64、macOS Apple Silicon。
+Vectorlite 是一个 SQLite 运行时可加载扩展，基于 hnswlib 提供近似最近邻搜索，任何带 SQLite 驱动的语言均可通过 SQL 接口调用。主实现为 Rust，保留 hnswlib 与 Google Highway 的原生 C++ SIMD 部分；支持 l2/cosine/内积距离、HNSW 参数调优、rowid 元数据过滤（需 SQLite ≥3.38）、索引持久化与 JSON 向量序列化。另有实验性的 SQLite-backed DiskANN 模式。当前处于 beta，可能存在破坏性变更。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 基于 hnswlib 的 SQL 接口 ANN 检索，任何有 SQLite 驱动的语言可用
-- 支持索引保存/加载，可加载 hnswlib 创建的索引文件
-- 实验性 SQLite-backed DiskANN：事务性写入、显式维护任务、量化选项
-- SIMD 加速的向量距离计算（Google Highway），支持 float32/float16/bfloat16 存储
+- 基于 hnswlib 的 ANN 搜索，通过 SQL 虚拟表与标量函数提供
+- Highway SIMD 加速的向量距离实现，支持 l2/cosine/ip 距离
+- 索引可保存/加载（含 hnswlib 旧格式兼容），向量支持 JSON 序列化
+- 提供 Python wheel 与 npm 包，覆盖 Linux x64/aarch64、Windows x64、macOS arm64
 
 ## 适用场景
 
-- 在已用 SQLite 的应用中直接加入向量相似度检索
-- 为 RAG 等场景存储与查询 embedding
-- 跨语言进程内向量检索，无需独立向量数据库服务
+- 在已有 SQLite 应用中加入向量检索能力
+- 为多语言项目提供进程内向量搜索
+- 用 SQL 完成 kNN 查询与向量元数据过滤
+- 将 hnswlib 索引持久化并在 SQLite 中复用
 
 ## 场景标签
 
@@ -38,8 +39,7 @@ Vectorlite 是基于 hnswlib 的 SQLite 运行时加载扩展，通过虚拟表�
 ## 证据(README 行号)
 
 > L5: Vectorlite is a Runtime-loadable extension for SQLite that enables fast vector search based on hnswlib and works on 
-> L31: 1. Fast ANN(approximate nearest neighbors) search backed by hnswlib. Vector query is significantly faster than simi
-> L125: ### Virtual Table
+> L37: 1. Fast ANN(approximate nearest neighbors) search backed by hnswlib. Vector query is significantly faster than simi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `646dcb733567` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `7de915c07f42` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 5,343 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/arxhr007/Aliens_eye) · [官网](https://arxhr007.github.io/aliens-eye) · 个人维护
 
-**给调查者的 AI 用户名侦查引擎：扫描 7,600+ 平台定位社交账号**
+**面向 OSINT 调查者的跨 8000+ 平台用户名扫描器**
 
-命令行 OSINT 工具，输入用户名后在 7,600+ 平台上异步探测账号是否存在。检测采用 30 维页面特征向量，由启发式打分与随包发布的 logistic regression 模型加权融合（0.9 ML + 0.1 heuristic），输出 Found/Maybe/Not Found 及置信度；命中再经控制用户名对照、错误码降级、浏览器级重试等校验。支持画像信息提取、跨站关联聚类、监视模式与断点续扫，报告可输出 JSON/CSV/HTML/PDF 等格式。README 提示结果仅是待核实线索，模型基于 1,455 个样本训练。
+基于 Python 的命令行 OSINT 工具，输入用户名后异步扫描 8,000+ 社交平台并汇总同名账号。检测环节由 30 维特征上的启发式评分与随包分发的逻辑回归模型加权混合，输出 Found/Maybe/Not Found 与置信度；辅以控制账号对照、浏览器指纹重试、可选 Playwright 渲染等反误报机制。支持跨站画像关联、递归追踪关联账号、多格式报告，并提供 Python API 与 MCP server。开发者需自行核验结果，Found 仅作线索。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- ML 与 30 项启发式信号融合判定，带置信度输出
-- 跨站画像关联聚类（头像哈希、bio、共享链接）
-- MCP server 模式允许 LLM agent 调起扫描
-- 提供 Python API（aliens_eye.api）供二次开发
+- ML 模型与 30 项结构信号混合判定，带控制用户名对照校验
+- 支持跨站画像关联（头像哈希/bio/链接聚类）与递归追踪关联账号
+- 自检命令输出 precision/recall/F1/FPR，支持录制语料复现评估
+- 提供 Python API 与 MCP server，可被 LLM agent 调用
 
 ## 适用场景
 
-- 排查某用户名在数百个平台上是否被注册
-- 为调查收集同一人名下的跨平台账号画像
-- 定期监视目标用户名在新平台的出现
+- 排查某个用户名在各社交平台上的占用情况
+- 汇总同一人在多个站点的公开画像并做关联
+- 定期重扫监控目标用户名变化并推送通知
+- 把扫描能力通过 MCP 接入自己的 agent 工作流
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:网络安全/OSINT 信息收集
 
 ## 证据(README 行号)
 
-> L10:  Scan 7,600+ platforms with ML-blended detection
+> L7:  AI-OSINT Username Scanner
 > L44: - **ML + heuristic detection** — a trained model blended with 30 structural signals (HTTP status, DOM shape, keywor
-> L121: 2. **ML model** — logistic regression trained on labeled scans of real (and deliberately fake) accounts, shipped w
+> L122: 2. **ML model** — logistic regression trained on labeled scans of real (and deliberately fake) accounts, shipped w
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b80cc444696a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b2f16ba8f5a1` · [字段定义](../../DATASET.md)*

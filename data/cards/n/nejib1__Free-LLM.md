@@ -1,10 +1,10 @@
 # nejib1/Free-LLM
 
-⭐ 1,510 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护 · 中文 README
+⭐ 1,510 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护
 
-**为开发者聚合 92 家免费 LLM API 与 570+ 模型的目录及路由器**
+**免费 LLM API 目录+本地路由器：聚合92家免费渠道**
 
-目录与路由器二合一：仓库基于 free-llm.com 数据库每晚重建免费 LLM API 清单，覆盖 92 家 provider 与 570+ 免费模型，标注各家是否需要信用卡/电话/邮箱、速率限制与免费层变动，并每日检测可用性。Free-LLM Router 在本机提供一个 OpenAI/Anthropic 兼容端点，把多个免费 key 堆叠并在配额用尽或故障时切换到下一个 provider。另提供 15 个框架启动模板、Agent Skill、JSON 数据集与 Claude Code/Codex/Cursor 接入指南，面向想零成本接入 LLM 的开发者。
+以目录与路由器两部分组成的资源项目：目录部分每晚从 free-llm.com 数据库重建，收录 92 家提供免费额度的 API 提供商与 570+ 免费模型，标注限流、是否需信用卡/手机号/邮箱，并每日自动检测可用性；路由器部分在本机暴露一个 OpenAI/Anthropic 兼容端点，将多个免费 key 聚合并做故障切换，可为 Claude Code、Codex、Cursor 等编码工具一键配置。另提供 JSON 数据集、Agent Skill 与 15 个框架的接入示例。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 92 家 provider、570+ 免费模型的清单，每日验证可用性
-- 每条标注卡片/电话/邮箱要求与速率限制
-- Free-LLM Router：单一 OpenAI/Anthropic 兼容地址，故障转移
-- JSON feed、Agent Skill 与 15 个框架启动模板
+- 92 家免费 API 提供商与 570+ 免费模型的每日验证目录
+- Free-LLM Router：单一 OpenAI/Anthropic 兼容端点聚合多 key 并 failover
+- free-llm setup 命令一键配置 Claude Code/Codex/OpenCode/aider
+- JSON feed 与面向 agent 的 Agent Skill 数据分发
 
 ## 适用场景
 
-- 为 Claude Code 或 Cursor 配置免费模型端点
-- 比较各免费 LLM API 的限制与注册门槛
-- 用路由器合并多个免费配额并自动切换
+- 为零预算项目寻找无需信用卡的免费模型 API
+- 把多个小额免费额度聚合成一个稳定端点供编码 agent 使用
+- 跟踪各提供商免费额度的开通与下线动态
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L23: Free LLM APIs come and go every week: a model is retired, a free tier starts asking for a card, a trial quietly end
 > L97: Every provider above gives a *small* free plan, each with its own key and limits. The router stacks them: your app 
-> L110: - **One address, every free key**: OpenAI, Anthropic Messages, Codex Responses, Ollama and MCP APIs
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `142c7da0fab5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2e91854e4d20` · [字段定义](../../DATASET.md)*

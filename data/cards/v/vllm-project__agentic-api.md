@@ -2,9 +2,9 @@
 
 ⭐ 398 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/vllm-project/agentic-api) · [官网](https://vllm-project.github.io/agentic-api/) · 组织维护
 
-**为 vLLM 提供有状态 agentic API 层的 Rust 网关**
+**为 vLLM 提供有状态 Agentic API 层的 Rust 网关**
 
-vLLM 项目下的 Rust 组件：作为网关部署在 vLLM 之前，把会话状态管理、工具调用循环、多轮编排等 agentic 应用逻辑从客户端移到服务端。提供 OpenAI 兼容 Responses API 与 Anthropic Messages API，支持服务端工具（网页搜索、网页抓取、MCP、file_search、可选代码解释器）、服务端子 agent 编排、后台响应、上下文压缩、OpenTelemetry 可观测性。默认存储为 SQLite，可切换 PostgreSQL。可通过 PyPI 包运行，或 cargo 源码构建。
+位于 vLLM 之前的 Rust 网关，把对话状态、工具调用循环与多轮编排从客户端代码移到服务端：提供 OpenAI 兼容的 Responses API 与 Anthropic Messages API，管理历史（previous_response_id、Conversations API）、服务端工具（网页搜索、网页抓取、MCP、文件搜索、可选代码解释器）、多 agent 会话协调、后台响应、上下文压缩与 OpenTelemetry 可观测。支持 HTTP/SSE/WebSocket 传输，通过 PyPI 包或 cargo 源码构建运行，需配合 vLLM/Dynamo/SGLang 上游提供推理。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ vLLM 项目下的 Rust 组件：作为网关部署在 vLLM 之前，把会话状
 
 ## 能力要点
 
-- OpenAI 兼容 Responses API 与 Anthropic Messages API，支持 HTTP/SSE/WebSocket 传输
-- 服务端工具所有权模型：gateway-owned / client-owned / provider-owned 三类执行路径
-- 服务端 multi-agent 编排：一次请求生成并协调带独立历史的子 agent
-- PyPI 发行 Rust 网关，覆盖 Linux x86_64 与 macOS wheel
+- 服务端管理对话状态与工具调用循环，客户端单次调用即可
+- 同时提供 Responses API 与 Anthropic Messages API（/v1/messages）
+- 多 agent 编排：子 agent 各自持有历史与工具，可经 previous_response_id 续接
+- 网关/客户端/上游三级工具所有权模型，未知工具默认不执行
 
 ## 适用场景
 
-- 在自己 GPU 上通过 vLLM 运行 Codex 或 Claude Code
-- 为 agentic 应用统一管理对话状态与工具执行
-- 用 Rust 网关替代客户端侧的多轮工具调用循环
+- 在自己的 GPU 上用开源模型运行 Codex 会话
+- 让 Claude Code 接入自托管的开放模型
+- 为 agentic 应用提供有状态多轮对话与服务端工具
+- 管理多 agent 会话与跨会话历史检索
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` `编码 Agent` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L14: vLLM gives you state-of-the-art inference throughput. But real agentic applications need more than raw tokens: they
 > L16: **Agentic API moves it server-side.** It is a Rust-native gateway that sits in front of vLLM and owns the stateful 
+> L36: - ⚡ **Direct vLLM inference**: source builds can call a managed headless vLLM EngineCore through the shared Rust fr
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `433aba487090` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `52b2530b2a91` · [字段定义](../../DATASET.md)*

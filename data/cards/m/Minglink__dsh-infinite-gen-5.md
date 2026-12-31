@@ -2,9 +2,9 @@
 
 ⭐ 5,467 · JavaScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Minglink/dsh-infinite-gen-5) · [官网](https://deepseek.stream/plugins/dsh-infinite-gen-5) · 个人维护 · 中文 README
 
-**给 AI 编程宿主接入全自动二进制逆向能力的 MCP 工作台**
+**面向 AI 编程 Agent 的开源逆向工程 MCP 服务器与工作台**
 
-一套面向 DeepSeek Harness、Claude Code、Google Antigravity、OpenAI Codex CLI 及通用 MCP 客户端的开源逆向工程插件与可视化工作台，提供 44 个分析工具、8-9 个工作流技能与 10 标签 IDE 界面。整合 Ghidra 静态分析、内置 xdec（ARM64/Mach-O）、x64dbg 无头调试与 Unicorn 仿真脱壳，另含容器解包、流量采集与协议还原。Windows x64 提供约 413 MB 自包含安装包，多宿主共享同一运行时；许可为 CC BY-NC-SA 4.0，仅限非商业使用。
+一套通过 Stdio MCP 服务端向 DeepSeek Harness、Claude Code、Antigravity、Codex CLI 等宿主提供二进制分析能力的插件与可视化工作台，整合 Ghidra 静态反编译、内置 xdec、无头 x64dbg 动调、Unicorn 仿真脱壳、容器解包与流量解密，提供 44 个工具、9 个工作流技能和 10 标签 IDE 界面。Windows x64 提供自包含安装包，内置 JDK/Python 等运行时；许可为 CC BY-NC-SA 4.0，仅限非商业用途。
 
 ## 筛选速览
 
@@ -15,22 +15,22 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一核四端：单一引擎同时适配 DSH / Claude Code / Antigravity / Codex 与任意 Stdio MCP 客户端
-- 四引擎整合：Ghidra 静态 + 内置 xdec + x64dbg 无头动调 + Unicorn W→X 自动脱壳
-- 支持 Core 8 / Full 44 工具集切换与全自动审批模式
-- 内置 Electron ASAR、PyInstaller、.NET BSJB 等容器解包与 HTTPS 流量采集
+- 通过 MCP 协议接入多种 AI Agent 宿主，一核多端共享约 413 MB 运行时
+- 44 个分析工具与 9 个逆向工作流技能（triage/diff/debug-live 等）
+- 整合 Ghidra、x64dbg、Unicorn、xdec 四类引擎的静态与动态分析
+- 10 标签可视化工作台，含伪代码/汇编双栏与 SVG CFG
 
 ## 适用场景
 
-- 为 Claude Code 或 Codex 接入逆向分析工具，直接丢样本路径让 AI 分析
-- 新恶意样本快速分诊与关键函数定位
-- 授权目标的动态调试与协议配置提取
-- 版本差异比对与补丁分析
+- 给 Claude Code 或 Codex 接入逆向分析工具
+- 对授权样本做快速分诊与函数级深挖
+- 提取通信协议并尝试解密流量
+- 对比软件版本差异做补丁分析
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L29: **无限五代（Infinite Gen 5 / IG5，仓库 `dsh-infinite-gen-5`）** 是一套面向 **DeepSeek Harness（DSH）、Claude Code、Google Antigravity
 > L61: IG5 采用 **「单一核心引擎 + 多宿主原生适配」** 架构，通过零外部依赖的 Stdio MCP 服务端（`mcp_server.js`）与宿主桥接层（`source/mcp_host_bridge.js`），原生支持四大主
+> L55: |许可|CC BY-NC-SA 4.0（免费开源，非商业使用）|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 low · 依据 README sha `8f87840f3ed7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 low · 依据 README sha `b8ed637367d9` · [字段定义](../../DATASET.md)*

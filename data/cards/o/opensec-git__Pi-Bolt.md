@@ -2,9 +2,9 @@
 
 ⭐ 1,365 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/opensec-git/Pi-Bolt) · [官网](https://pi-bolt.opensec.in) · 组织维护
 
-**给 Pi 编码代理用户的原生 AOT 编译版可执行文件**
+**为开发者提供 Pi 编码代理的 AOT 原生可执行版本**
 
-将 Pi 编码代理预先编译为单个原生可执行文件的发行版：通过 Bun 打包为字节码，再由 AOT 编译器将函数编译为 x86-64/ARM64 机器码，并内嵌预构建堆。现有 Pi 的命令、会话、设置、providers 与登录配置直接沿用，扩展无需改动即可运行。提供 curl/powershell 脚本、Homebrew、npm、Scoop 等多平台安装途径，覆盖 macOS、Linux、Windows、ARM64 与 Android（Termux）。README 中的启动速度、CPU 与内存数据为该项目自行给出的对比结果。
+将 Pi 编码代理预编译为单一原生可执行文件：Bun 打包为 JavaScriptCore 字节码，AOT 编译器将全部函数转为机器码，配合预构建堆与训练配置文件降低启动触页。命令、会话、设置、provider 登录与 Pi 扩展沿用原配置。提供子代理并行、扩展编译进二进制、内置 grep/find、ACP/MCP 接入编辑器与其他代理、Android 应用远程控制、可回滚更新。覆盖 macOS/Linux/Windows/ARM64/Android(Termux)。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 整体 AOT 编译为单个原生可执行文件，启动时无需解析或 JIT 编译
-- 支持子代理并行、扩展编译进二进制、进程内 grep/find（无需安装 ripgrep/fd）
-- 通过 ACP 接入 Zed/JetBrains/VS Code/Neovim，通过 MCP 服务于 Claude Code、Codex、Cursor
-- Android 应用可经 LAN/Tailscale/Cloudflare 隧道远程控制会话
+- AOT 编译为单一原生可执行文件，启动与运行指标以基准数据呈现
+- 复用 ~/.pi/agent 配置，Pi 扩展无需改动即可运行
+- pi-bolt --acp 接入 Zed/JetBrains/VS Code/Neovim，--mcp 提供 MCP 服务
+- 支持 Homebrew/Nix/npm/Scoop 与 curl 脚本多渠道安装及回滚更新
 
 ## 适用场景
 
-- 在低配置或移动设备上运行编码代理
-- 在 Zed、VS Code 等 IDE 中以 ACP 方式使用 Pi
-- 通过 MCP 让 Claude Code、Codex、Cursor 调用 Pi-Bolt
+- 在终端项目中运行编码代理并缩短启动等待
+- 在 Zed、JetBrains、VS Code 等编辑器中接入编码代理
+- 通过 Android 应用在局域网或隧道内跟随和操控会话
+- 资源受限设备（如 Termux）上运行编码代理
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5:  The Pi coding agent, compiled ahead of time to native code.
-> L62: - **The same Pi.** Commands, sessions, settings, providers and logins carry over; every Pi extension runs unchanged
-> L66: - **Editors and other agents.** `pi-bolt --acp` runs in Zed, JetBrains IDEs, VS Code and Neovim; `pi-bolt --mcp` se
+> L30: Then run `pi-bolt` in any project. New to Pi? `/login` connects a provider; your `~/.pi/agent` is used as is.
+> L67: - **Editors and other agents.** `pi-bolt --acp` runs in Zed, JetBrains IDEs, VS Code and Neovim; `pi-bolt --mcp` se
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c8a9068c4495` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d19a8deb6508` · [字段定义](../../DATASET.md)*

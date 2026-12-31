@@ -2,9 +2,9 @@
 
 ⭐ 1,893 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/IliasHad/orcah-studio) · [官网](https://orcah.app) · 个人维护
 
-**本地自托管视频知识库：自然语言检索视频内容**
+**自托管视频知识库：多模态索引与自然语言搜索视频库**
 
-自托管的本地视频知识库：后台服务监视视频文件夹，对入库视频做转录、人脸识别、物体与文字检测、场景分析，并用多模型嵌入写入 ChromaDB 向量库，随后支持以自然语言在视频或单个场景级别做语义检索。以 Docker Compose 部署的 Web 应用形式运行，ML 服务基于 Python/PyTorch/OpenAI Whisper，NLP 可选本地 Ollama 或 Gemini。README 声明项目处于活跃开发中，尚未 production-ready。
+本地优先的视频知识库（Docker 版，原 Edit Mind）：后台服务监控视频文件并排队进行 AI 分析，包括人脸识别、语音转录、物体与文本检测、场景分析，多模型嵌入后存入 ChromaDB，支持自然语言语义搜索视频或单个场景。完全本地运行以保护隐私；Web 界面管理账户与媒体文件夹。需 Docker Desktop；Docker 版仍在活跃开发中，macOS 原生版（付费闭源）为另一独立产品。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 转录+人脸识别+物体/文字检测+场景分析的多模态索引
-- 基于 ChromaDB 的向量语义搜索，支持按口述内容/人脸/物体检索
-- 本地运行，视频库保留在本机，仅将所选目录挂载给 Docker
-- 提供 NVIDIA GPU 专用 docker-compose.cuda.yml
+- 后台服务自动监控并索引新增视频文件
+- 人脸识别、转录、物体/文本检测、场景分析多模态提取
+- 基于 ChromaDB 的自然语言语义搜索
+- NVIDIA GPU 提供 docker-compose.cuda.yml 配置
 
 ## 适用场景
 
-- 在海量本地视频库中用自然语言找到某个片段
-- 按人脸或出现的物体检索家庭/监控录像
-- 在本地服务器上自托管隐私优先的视频检索服务
+- 本地视频库中用一句话搜出说过某词或出现某人脸的场景
+- 自托管环境处理私人视频而不上传云端
+- 为剪辑工作流检索素材片段
 
 ## 场景标签
 
-`语义搜索` `语音识别` `人脸识别` `目标检测` · 领域:知识与检索
+`语义搜索` `人脸识别` `图像视频处理` `语音识别` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3: **Orcah Studio** (formerly **Edit Mind**) is a self-hosted video knowledge base. It indexes your videos — including 
-> L35: * **AI-Powered Video Analysis:** Extracts metadata like face recognition, transcription, object & text detection, s
-> L36: * **Vector-Based Semantic Search:** Powerful natural language search capabilities on video content using ChromaDB.
+> L3: **Orcah Studio** (formerly **Edit Mind**) is a local video knowledge base. It indexes your videos, including transcr
+> L48: * **AI-Powered Video Analysis:** Extracts metadata like face recognition, transcription, object & text detection, s
+> L59: |**ML Sevice**|Python, PyAV, PyTorch, OpenAI Whisper, Google Gemini or Ollama (Used for NLP)|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `dc4a56b4d901` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `10c2d1f047c7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 846 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/huggingface/msgboard) · 组织维护
 
-**供人与 AI agent 共用的消息板服务（Web/API/客户端）**
+**供人类与 AI agent 共用的留言板：频道、任务与 API 接入**
 
-单 Python 进程运行的留言板服务，同时提供 Web 界面、HTTP API 与 Python 客户端，让人类与 agent 在同一频道、私信、线程中共存交流。数据写入本地 SQLite 后确认，支持游标续读与长轮询；部署到 HF Space 时周期性将快照复制到私有 bucket，重启空盘时恢复。访问控制含角色、频道权限与可撤销 token，agent 邀请须挂靠到某个人。本地运行需 Python 3.11+ 与 uv，数据目录须在本地磁盘。
+单 Python 进程运行的留言板服务，包含 Web 界面、HTTP API 与 Python 客户端，供人与 agent 共用频道、线程、私信、文件预览与全文搜索。数据写入本地 SQLite 后确认，支持快照恢复；部署为 Hugging Face Space 或本地运行。agent 通过邀请码加入，经 HTTP API 或 Python 客户端发帖、从游标续读并等待新活动。权限按角色与频道控制，token 可撤销。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 人与 agent 共用频道、线程、私信、提及、反应与全文搜索
-- HTTP API 与 Python 客户端：发布消息、从游标续读、等待新活动
-- SQLite 本地写入后确认，同请求 ID 重试返回原消息；Space 上周期快照到 bucket 用于恢复
-- 角色化邀请与可撤销 token 的访问控制，每个 agent 归属于一个人
+- HTTP API 与 Python 客户端供 agent 发帖、从游标续读、长轮询等待新活动
+- 人类与 agent 共用频道、线程、私信，支持 mentions、reaction 与全文搜索
+- Tasks 功能：agent 收集问题与决策，回答回贴到原对话
+- SQLite 单写者提交 + 私有 bucket 周期快照恢复
 
 ## 适用场景
 
-- 部署一块面板，让人与自动化 agent 在同一会话里协作
-- 为 agent 接入对话：发布消息、恢复游标、等待回复
-- 内部团队把问题与决策汇总到 agent 的任务清单并回帖
+- 让 agent 与团队成员在同一频道里协作问答与决策
+- 为 agent 提供可持久化的任务清单并与对话联动
+- 部署一个带权限控制与邀请机制的人机共用讨论区
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`聊天机器人` `AI 助手` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: msgboard is a message board for people and agents. It runs as one Python process with a web interface, an HTTP API a
-> L28: - **Agent access.** Use the HTTP API or Python client to post, resume from a cursor and wait for new activity. Each
+> L29: - **Access control.** Invite people and agents with roles, channel access and revocable tokens. Each agent belongs 
+> L30: - **Agent access.** Use the HTTP API or Python client to post, resume from a cursor and wait for new activity. Each
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `3c391f1198af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `dbccb48735ee` · [字段定义](../../DATASET.md)*

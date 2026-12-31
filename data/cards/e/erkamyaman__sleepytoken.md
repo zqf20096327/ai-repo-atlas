@@ -2,9 +2,9 @@
 
 ⭐ 2,981 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/erkamyaman/sleepytoken) · 个人维护
 
-**夜间调度本地编码代理，用剩余额度把笔记里的想法做成项目**
+**让已有编码 agent 在夜间用掉剩余额度，把笔记里的想法变成项目**
 
-一个 CLI 工具（Rust 编写，提供 macOS/Linux/Windows 原生二进制）：夜间按设定时长读取你的代理会话、Markdown/Org/Bear/Apple Notes 笔记、TODO 注释和 GitHub issues，对想法排序后由代理自行提问生成 SPEC.md，再并行调度已安装在 PATH 的多个编码代理（Claude Code、Codex、Gemini CLI 等）逐个执行任务；某个代理额度用尽时任务回队列、窗口重置后继续，早晨输出报告。任务文件夹为独立本地 git 仓库，结果不自动推送；提交给挑选代理前对密钥等做脱敏。
+一个 CLI 编排器：读取 Claude Code、Codex、Gemini CLI 等 agent 的会话记录与用户的 Markdown/Org 笔记、TODO 注释、GitHub issues 等来源，对想法做排序，由 agent 逐条质询生成 SPEC.md 后并行构建，额度耗尽的 agent 等待窗口重置并从 NOTES.md 接续任务。早晨输出报告，任务文件夹各自为本地 git 仓库且不推送。提供 brew/npm/cargo 安装与 macOS/Linux/Windows 预编译二进制，敏感信息在发送给挑选 agent 前被脱敏。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取 21 天内的代理会话与多种笔记来源并对想法排序
-- 并行调度多个编码代理，额度耗尽自动等待窗口重置并交接任务
-- 各代理读取自身用量窗口做预算规划（reserve_percent/weekly_reserve_percent）
-- 本地 Web 页面（127.0.0.1:7317）实时查看运行，睡前脱敏密钥/邮箱
+- 读取 14 种以上 agent 的会话与额度信息，按剩余额度排程并在窗口重置后接续任务
+- 想法来源覆盖笔记（Obsidian/Logseq/Bear/Apple Notes）、TODO 注释、GitHub issues 与 Notion/Linear/Jira
+- 每个想法经 agent 逐问质询生成 SPEC.md，笔记无法支撑的答案标记为猜测
+- 任务文件夹为独立本地 git 仓库，逐 run 打 checkpoint commit
 
 ## 适用场景
 
-- 睡觉时用订阅未用完的额度让代理做研究、写文档、修仓库问题
-- 把散落在 Obsidian/TODO/GitHub issues 里的想法自动变成 SPEC 并实现
-- 早上通过 report/replay 查看整夜完成与中断情况
+- 睡觉前启动，让订阅额度重置前的剩余用量被用于构建积压想法
+- 把笔记和 TODO 里反复出现但未开工的想法整理成项目
+- 在本人仓库分支上让 agent 自动完成修复，早上查看报告决定去留
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L33:  Every agent works in parallel. When one hits its limit, the next takes the task over from <code>NOTES.md</code>. W
-> L100: Every agent installed on your `PATH` takes part. Each one runs headless, in the task's folder:
+> L104: |Claude Code|`claude -p`, edits accepted, `Bash` allowed with `git push`, `gh`, `npm publish` and `cargo publish` 
+> L111: |OpenCode, Qwen Code, Droid, Amp, Goose, Crush, Aider|their headless modes (Qwen `--yolo`, Droid `--auto medium`, 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b61db724a673` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5606594aae03` · [字段定义](../../DATASET.md)*

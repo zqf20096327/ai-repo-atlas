@@ -2,9 +2,9 @@
 
 ⭐ 1,327 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/ModelCloud/GPTQModel) · [官网](https://x.com/Qubitium) · 组织维护
 
-**面向开发者的 LLM 量化压缩工具包，支持多硬件加速**
+**面向 LLM 的量化压缩工具包，支持多硬件加速与推理框架导出**
 
-GPTQModel 是一个可扩展的 LLM 量化平台，提供模型压缩、评估与运行能力，覆盖 GPU、加速器与 CPU。支持多种量化格式（GPTQ、AWQ、NVFP4、SINQ、TWLA、Tetra 等），提供校准配置、断点续跑、检查点打包为 GGUF 单文件（package API）、KV 缓存量化等机制。安装方式为 PyPI；7.x 版本起内置独立 PyTorch 运行时，可不依赖 Transformers 安装运行，但各模型的覆盖范围因架构与操作而异。
+以 PyPI 包形式发布的 LLM 量化平台，提供 GPTQ、AWQ、SignRound、OmniQuant、VPTQ、AQLM 等多种量化方法，输出 GPTQ 或自有格式检查点，并支持检查点转换与 legacy 参数名映射。运行时覆盖 CUDA、ROCm、XPU、Tenstorrent、华为昇腾 NPU 及 Intel/AMD/Apple CPU，配合 HF Transformers、vLLM、SGLang 使用；8.0 版起提供不依赖 Transformers 的独立 PyTorch 运行时，支持生成、连续批处理与 GGUF 转换。面向需要对模型做压缩、评估与部署的开发者。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ GPTQModel 是一个可扩展的 LLM 量化平台，提供模型压缩、评估�
 
 ## 能力要点
 
-- 多后端量化格式：GPTQ、AWQ、NVFP4、SINQ、TWLA、Tetra、LLVQ、FTQ 等
-- package() API 将量化检查点打包为单文件 GGUF（llama.cpp 字节级一致）
-- 硬件覆盖 Nvidia CUDA、AMD ROCm、Apple Metal/MLX、CPU，并提供校准与断点恢复机制
-- Standalone PyTorch 模式支持不安装 Transformers 进行量化与推理
+- 支持 GPTQ/AWQ/SignRound/OmniQuant/VPTQ/AQLM 等多种量化方法与格式
+- 硬件覆盖 Nvidia CUDA、AMD ROCm、Intel XPU、昇腾 NPU 与 Apple MLX/Metal
+- 配合 HF Transformers、vLLM、SGLang 使用，支持 GGUF 加载与转换
+- 原生运行时提供连续批处理、paged KV cache 与模型评估
 
 ## 适用场景
 
-- 把大模型量化到低比特以减少显存占用
-- 在 AMD/Apple/Intel 等非 CUDA 硬件上运行量化模型
-- 量化后评估困惑度等指标并生成可分发检查点
+- 将 LLM 量化到低比特以减小体积后部署到 GPU/NPU/CPU
+- 为 vLLM/SGLang 推理准备量化检查点
+- 用评估流程对比量化前后的模型质量
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L1: GPT-QModel — LLM quantization
 > L4:  An extensible platform for LLM quantization. Compress, evaluate, and run models across supported GPUs, accelerators
-> L27: - **Standalone PyTorch** now owns generation, continuous batching, paged KV caches, tokenizer and processor loading
+> L34: - **External integrations.** Install Optimum and PEFT directly for LoRA interoperability and Evalution directly for
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `900673cf18ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5cfb572dec9b` · [字段定义](../../DATASET.md)*

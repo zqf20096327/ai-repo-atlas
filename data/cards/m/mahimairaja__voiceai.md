@@ -2,9 +2,9 @@
 
 ⭐ 367 · Astro · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mahimairaja/voiceai) · [官网](https://voiceai.mahimai.ca) · 个人维护
 
-**面向开发者的实时语音 AI agent 学习资源清单**
+**构建实时语音 AI Agent 的分级学习资源清单**
 
-按学习路径组织的实时语音 agent 资源策展清单：先讲流水线基础（STT→LLM→TTS 与延迟预算、三种架构对比），再分框架、组件、电话传输、评测与生产等章节收录链接，资源按初中高级标签分类。面向从入门到上线的语音 agent 开发者。维护者另有配套书籍 Voice Agents Handbook 与基于 LiveKit 的 ShipVoice 工具包，并在清单中披露了自身商业关联。
+面向从零开始构建实时语音代理的开发者的精选学习路径：按 STT→LLM→TTS 管道、框架选择、组件（STT/TTS/VAD/turn detection）、电话传输、评测与生产化的顺序组织资源，每条标注初/中/高级难度，并提示作者商业利益关联。维护者另提供 ShipVoice 工具包、Voice Agents Handbook 书籍与 ShipVoice Pro 白标商业套件。清单 MIT 许可，接受 PR。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 资源按 Beginner/Intermediate/Advanced 三级标签分类
-- 覆盖级联流水线、speech-to-speech、全双工三种架构的对比讲解
-- 章节覆盖框架、STT/TTS/LLM/VAD、电话传输、评测与生产
+- 按学习顺序组织的分区结构：基础概念→框架→组件→电话→生产
+- 资源按 🟢🟡🔴 三级难度标签分类
+- 总结三种语音代理架构（级联管道、speech-to-speech、全双工前后端）的权衡
 - 标注资源作者的商业利益关联
 
 ## 适用场景
 
-- 从零开始学习构建实时语音 agent 的选型路径
-- 为语音 agent 项目挑选 STT/TTS/框架组件时查找对比资料
-- 了解语音 agent 生产化、评测与伦理相关资源
+- 从零入门实时语音代理开发，按路径系统学习
+- 为项目选型开源框架或托管平台时查阅对比
+- 查找 STT/TTS 各组件的学习材料
 
 ## 场景标签
 
-`语音 Agent` `精选清单` · 领域:对话与助手
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: Voice AI: a curated learning path for building real-time voice agents
 > L3: **A curated, developer-friendly learning path for building real-time voice AI agents, from your first STT call to sc
+> L5: Awesome
 > L28: Voice AI has moved from research demos into shipping product in under three years. **The modern stack is converging
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `e254a5a25546` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `0f5406de325a` · [字段定义](../../DATASET.md)*

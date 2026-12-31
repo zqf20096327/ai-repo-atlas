@@ -2,9 +2,9 @@
 
 ⭐ 516 · JavaScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/CapriChooms/CapriCore) · [官网](https://capri-core.com/) · 个人维护
 
-**跨平台开源 AI 桌面伴侣，语音/文本对话与本地模型运行**
+**开源桌面 AI 伴侣：语音对话、本地或云端模型**
 
-面向 Windows、Linux、macOS 与 Android 的桌面 AI 伴侣应用，提供 Capri 与 Johnny Silverhand 两个角色，支持语音输入、朗读回复、对话记忆、屏幕观察、文件访问、定时提醒等 28 个技能。消息经 Electron 发送到 OpenClaw 会话，再路由至本地 llama.cpp 或用户自选的 API 提供方；16 GB 内存无独显时建议 2B 模型并关闭语音，或改用在线 API。Windows 提供安装包，Linux 与 macOS 标注为实验性。
+面向 Windows、macOS、Linux 与 Android 的开源桌面 AI 伴侣应用，提供 Capri 与 Johnny Silverhand 两个角色，支持语音/文字对话、长期记忆、屏幕观察、计算机控制、剪辑、Spotify 控制等 28 个技能。架构为 Electron → OpenClaw 会话 → 本地 llama.cpp 或用户自选 API 提供商。提供各平台安装包，Android 可脱离 PC 独立运行部分离线功能；Linux 与 macOS 标注为实验性。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 本地 llama.cpp 推理与自有 API 两种模型接入方式
-- 28 个技能：语音输入、屏幕观察、剪辑、计算机控制、Local Brain 文档检索等
-- Android 可独立运行，通过 QR 配对连接 PC 模型或共享会话
-- 角色含 3×3 表情与 3D 形象，各自保留独立对话历史与记忆
+- 28 个技能：语音输入/朗读、屏幕观察、计算机控制、剪辑、文件访问、Local Brain 文档检索等
+- 本地模型经 llama.cpp 运行，或接入用户自选的 API 提供商
+- QR 码配对 Android 手机，可请求 PC 快照并远程设置提醒
+- 两个角色各有独立对话历史与记忆，支持 2D/3D 形象与表情
 
 ## 适用场景
 
-- 在桌面与本地模型进行语音或文字对话
-- 让角色执行打开应用、搜索网页、剪辑回放等桌面操作
-- 通过手机远程使用 PC 上的模型或设置提醒
+- 在桌面上与本地运行的模型进行语音对话
+- 用语音让 AI 打开应用、操作界面或剪辑刚发生的内容
+- 手机与 PC 配对，在手机上继续桌面对话或设置提醒
+- 把文档放进 Brain 文件夹，向 AI 提问并检索相关片段
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L14:  An open-source AI companion for desktop and Android. Talk to Capri or Johnny by voice or text. Run a model on your
-> L171: Electron sends each message to the active character’s OpenClaw session. The session routes the request to llama.cp
+> L177: Electron sends each message to the active character’s OpenClaw session. The session routes the request to llama.cp
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `1c41bbc8f78b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4c5ac7f16ca4` · [字段定义](../../DATASET.md)*

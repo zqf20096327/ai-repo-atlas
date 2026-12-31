@@ -2,9 +2,9 @@
 
 ⭐ 5,593 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/kirodotdev/KiroCrew) · [官网](https://kiro.dev/crew/) · 组织维护
 
-**开发者本地/远程持久化 agent 工作区，跨会话记忆并自我改进**
+**面向开发者的持久化 agent 工作区：跨会话记忆与无人值守运行**
 
-面向开发工作的持久化工作区，运行在用户自有硬件（本地或远程），跨会话保留会话、记忆、计划任务与检查点。核心机制：把纠错与失败转化为持久 lessons，从重复模式合成可复用 skills；支持无人值守的长任务、定时任务、子代理并行委派。通过桌面应用、Web 仪表盘、CLI 与 Slack/Discord 接入，Gateway 将 agent 运行时与工作界面分离。默认 agent 运行在自带的 KAS 引擎上，需 Kiro 登录或 API key。
+开源的开发工作区，在本地或远程自有硬件上持续运行：会话、记忆、计划任务与检查点跨 Gateway 重启保留；错误修正与任务失败沉淀为可编辑的 lessons，重复模式合成为可复用 skills。支持多步任务无人值守执行、定时任务、子代理并行委派，可经桌面应用、Web 仪表盘、CLI 或 Slack/Discord 访问。提供桌面安装包、一行安装脚本、Docker 镜像与源码构建四种安装方式，内置工具审批、OS 沙箱与凭据脱敏等安全控制。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 持久化会话、记忆、任务检查点，Gateway 重启后可恢复
-- 自我学习（lessons）与自我演化（从重复模式合成 skills）
-- 无人值守定时任务、长任务检查点执行与子代理并行委派
-- 桌面/Web/CLI/Slack/Discord 多界面共享同一 Gateway 状态
+- 持久化会话与记忆，跨重启恢复并保留任务检查点
+- 修正与失败转为 durable lessons，重复模式合成可编辑 skills
+- 无人值守定时任务与子代理并行委派
+- 工具审批、OS 沙箱、凭据脱敏、审计事件的多层安全控制
 
 ## 适用场景
 
-- 让多步开发任务无人值守跑完并从检查点恢复
-- 把每天的重复工作（如汇总待审事项）设为定时任务
-- 让助手记住纠错与偏好，在后续会话中沿用
-- 并行派出子代理调研多个选项后汇总结论
+- 让迁移计划等多步任务带验证与重试地自动执行
+- 定时汇总待评审工作并推送到 Slack/Discord
+- 维护一个随项目积累经验与技能的开发助手工作区
+- 在自有服务器上常驻运行 agent 并远程接入
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` `工作流自动化` · 领域:Agent 开发
+`编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9:  Kiro Crew is an open source development workspace that runs locally or remotely on
-> L182:     A["Agent sessions<br/>ACP runtime · selected harness · MCP tools · models"]
+> L178: ```mermaid
 > L186: The Gateway separates where the agent runs from where you work. Each
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2827b8271a0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5993468e6d96` · [字段定义](../../DATASET.md)*

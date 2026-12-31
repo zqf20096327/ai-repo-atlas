@@ -2,15 +2,15 @@
 
 ⭐ 334 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/GHSaiMo/antigravity-mobile) · [官网](https://multigravity.app) · 个人维护 · 中文 README
 
-**Google Antigravity 的开源移动端伴侣应用：手机上审查与审批 AI 编码任务**
+**Google Antigravity 的 iOS/Watch/Android 原生远程伴侣应用**
 
-Multigravity 是 Google Antigravity 的独立 MIT 开源原生伴侣应用，覆盖 iOS/iPadOS/Apple Watch/Android/Web。手机上通过 QR 码配对本机 `mgy` Go 网关，可在手机查看代码变更、锁屏/灵动岛审批高风险命令、查看 5h/周配额、全双工语音对话、PTY 终端与 Git Commit/Push。限制：主机需保持 Antigravity 在线，中继单文件上限 64 MiB，通知推送默认经中继处理。
+为 Google Antigravity 编码代理提供的多平台原生伴侣客户端：在手机上打开聊天会话、审查代码变更、在锁屏/Dynamic Island/Apple Watch 上批准或拒绝高风险命令，并用 5 小时/每周额度小组件跟踪配额。架构为本地 Go 编写的 mgy 网关与移动端配对，中继会话端到端加密；支持 LAN/Tailscale/IPv6/自托管中继连接，提供 App Store、Google Play、APK 与 Web/PWA 多种分发形式。使用前提是桌面端 Antigravity 保持登录在线。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ Multigravity 是 Google Antigravity 的独立 MIT 开源原生伴侣应用，覆
 
 ## 能力要点
 
-- 锁屏 Live Activity 与灵动岛一键允许/拒绝高风险命令
-- 5h/7d 配额仪表与多账号切换小组件，20 周令牌热力图
-- 本地 E2EE Go 网关（mgy），支持 LAN/Tailscale/IPv6/自建中继
-- 全双工实时语音、离线 Mermaid 流程图与代码 diff 审查
+- 锁屏、Dynamic Island、Apple Watch 与 CarPlay 上的一键命令批准
+- 5 小时/每周配额小组件、燃耗仪表与低额度推送告警
+- 本地 E2EE Go 网关（mgy），支持自托管中继
+- PTY 终端、Git Commit/Push、全双工语音与 20 种语言界面
 
 ## 适用场景
 
-- 离开电脑时在手机上审查 agent 的代码改动并批准/拒绝命令
-- 通过灵动岛与 Apple Watch 远程处理生产环境高风险命令审批
-- 用小组件监控 Antigravity 的 5 小时与每周配额消耗
-- 外出时用语音与 agent 实时对话或口述指令
+- 离开电脑时在手机上审查并批准代理的命令执行
+- 随时查看 5 小时/每周额度消耗并收到低额度提醒
+- 通过 Apple Watch 或 CarPlay 远程跟踪后台代理任务
 
 ## 场景标签
 
-`编码 Agent` `语音 Agent` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9: Multigravity is an independent, MIT-licensed native companion for Google Antigravity across iOS (App Store), iPadOS,
-> L60:  Dual-Column Gemini 4 Neon Model Picker Dual-Column Model Picker Slide-pick Gemini 4 Neon (Extra/High), Orchestrato
+> L21: **1.** Keep your computer or server online with the Antigravity desktop app open and signed in. For a headless host
+> L23: **2.** Choose one installer. Run `mgy` in the foreground and leave it running. If the service is already running, s
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `d5d9f0dfc389` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `fd1d4bfa42fd` · [字段定义](../../DATASET.md)*

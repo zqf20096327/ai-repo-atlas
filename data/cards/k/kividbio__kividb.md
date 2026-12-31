@@ -2,9 +2,9 @@
 
 ⭐ 1,103 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/kividbio/kividb) · [官网](https://kividb.io) · 组织维护 · 中文 README
 
-**为 Redis/Valkey 用户提供兼容替代的内存数据库，内置全文与向量搜索**
+**给需要 Redis 兼容与向量检索的实时/AI 应用的高性能内存数据库**
 
-用 Rust 编写的多线程内存键值数据库，讲 Redis 协议（RESP2/RESP3），现有 Redis 客户端与 redis-cli 无需改动即可连接；兼容 Redis 8.10 数据类型命令，并内置 Redis Stack 风格的 FT.* 全文、向量搜索，以及 JSON、时间序列、概率类型、Lua 脚本、复制与集群、ACL/TLS 等能力。提供 apt/dnf/brew/cargo/Docker 安装与 GitHub Actions。默认监听 6380，可与 Redis 并存运行；许可证为 AGPL-3.0。
+用 Rust 编写的多线程内存键值数据库，实现 RESP2/RESP3 协议，官方文档称现有 Redis 客户端与 redis-cli 无需改动即可连接。默认监听 6380 端口以支持与 Redis 并存，开启保护模式，默认需密码或绑定地址才能远程连接。内置 FT.* 全文/标签/数值/向量（FLAT、HNSW）搜索、JSON 与时间序列命令、概率数据类型、快照与可选 AOF 持久化、复制/集群/Sentinel、ACL 与 TLS、Lua 脚本（lua/full 构建）。提供 apt/dnf/brew/cargo/Docker 及 GitHub Actions 安装途径，另提供 Kubernetes operator。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Redis 协议兼容（RESP2/RESP3），redis-cli 与现有客户端可直接使用
-- 内置 FT.* 全文与 FLAT/HNSW 向量搜索、JSON 与时间序列命令
-- 快照加可选 AOF 持久化，支持复制、集群与 Sentinel
-- 提供 apt/dnf/brew/cargo/Docker 与 GitHub Actions 安装途径
+- 兼容 Redis 8.10 数据类型与命令，支持 RESP2/RESP3
+- 内置 Redis Stack 风格 FT.* 全文与向量（FLAT/HNSW）搜索
+- 提供快照与可选 AOF 持久化、复制、集群与 Sentinel
+- apt/dnf/brew/cargo/Docker 多渠道安装，带 systemd 服务与 K8s operator
 
 ## 适用场景
 
-- 替换现有 Redis 缓存与键值存储而无需改客户端代码
-- 为 AI 应用提供带向量搜索的内存数据库
-- 在 CI 中通过 GitHub Actions 测试与该数据库的兼容性
-- 需要 Lua 脚本、集群与 Sentinel 的生产部署
+- 替代现有 Redis 实例做缓存与键值存储
+- 为 AI/实时应用提供内置向量与全文检索
+- 需要多线程分片与持久化的高吞吐键值场景
+- 在 CI 中用 GitHub Actions 拉起测试实例
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+`向量数据库` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L16: **KiviDB** is a fast, multi-threaded alternative to Redis® and Valkey, written in Rust. It
 > L114: - **Search and vectors**: Redis Stack–style `FT.*` commands for full-text, tag, numeric,
+> L132: - **Kubernetes**: the KiviDB operator
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `01ec9ed558a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d61dfc9321a1` · [字段定义](../../DATASET.md)*

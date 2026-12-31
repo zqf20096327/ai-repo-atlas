@@ -2,9 +2,9 @@
 
 ⭐ 1,572 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/waza) · [官网](https://microsoft.github.io/waza/) · 组织维护
 
-**评测 AI agent 工作流与技能的 CLI，输出评分证据并接入 CI**
+**微软出品的 Agent 工作流评测 CLI：可重复场景+评分+证据**
 
-微软出品的 Go CLI：为 skills、prompts、agent 工作流和自定义 agent 编写可复现场景，运行带评分器的试验并留存证据，可生成 CI 回归门禁。支持 MCP 场景、runner 的 checkpoint/lineage 持久执行、OpenTelemetry 遥测导出，以及 azd 扩展形态。安装以预构建二进制脚本为主，源码构建需 Go 1.27.4+、Git LFS、Make、Node.js 与 npm，且不能用 go install。自动检查并提示新版本。
+一个用 Go 编写的 CLI 工具，用于对技能、提示词、Agent 工作流与自定义 agent 进行评测：编写仓库、CLI 与 MCP 场景，运行带评分的试验并检查证据记录。支持 CI 回归门禁、OpenTelemetry 证据追踪、检查点与持久执行恢复，可导出 Harbor 互通格式。安装方式包括预构建二进制脚本、源码构建与 azd 扩展。注意：使用 LFS 产物，无法通过 go install 安装；原生沙箱 provider 未包含。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 为 skills/prompts/agent 工作流/MCP 场景运行评分试验并留存证据
-- durable execution：checkpoint 创建/恢复与执行 lineage 记录
-- 生成 OpenTelemetry 遥测并导出为 OTLP/JSON 或发送到收集器
-- 提供预构建二进制、源码构建与 azd 扩展三种安装形态
+- 带评分的试验执行与证据记录，支持 CI 回归门禁
+- v0.41.0 起支持持久执行：逻辑尝试、检查点、恢复与血缘记录
+- runner telemetry 导出 OTLP/JSON 或发送至 OTLP/HTTP 收集器
+- 提供 azd 扩展发行渠道与后台自动更新提示
 
 ## 适用场景
 
-- 为 agent 工作流建立可复现的回归评测并接入 CI 门禁
-- 对自定义 agent 与 MCP 场景运行带评分器的试验
-- 查看每次运行的证据、checkpoint 与执行 lineage
+- 为 agent 技能与工作流编写可重复的评测场景
+- 在 CI 中设置回归门禁防止 agent 行为退化
+- 对评测运行做证据审计与 OpenTelemetry 追踪
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L3: A Go CLI for evaluating skills, prompts, agent workflows, and custom agents — author repository, CLI, and MCP scenar
 > L16: → CI regression gates.
-> L24: Install the published binary or run `waza update`; a source build is optional.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `66d2059ed137` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5123371beddc` · [字段定义](../../DATASET.md)*

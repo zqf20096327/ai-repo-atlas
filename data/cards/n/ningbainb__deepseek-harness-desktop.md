@@ -2,9 +2,9 @@
 
 ⭐ 1,010 · JavaScript · BSD-3-Clause · 推送 2026-12-29 · [GitHub](https://github.com/ningbainb/deepseek-harness-desktop) · [官网](https://1521003.xyz/) · 个人维护 · 中文 README
 
-**面向开发者的 DeepSeek Harness 桌面 AI 编程工作台**
+**基于 DeepSeek Harness 的开源 AI 桌面工作台**
 
-基于官方 DSH 内核的社区开源桌面工作台，以 Electron 打包，提供 AI 对话、代码修改、项目文件管理、Git 操作、任务看板与插件扩展。桌面宿主统一管理本地 DSH Runtime、Node.js、Git 等依赖，安装后无需手动准备环境。内置本机记忆、Pilot 定时/触发式工作流、Skills 与插件市场、多助手协作（Codex、Gemini CLI 等）、SSH 远程开发、手机远程控制、QQ Bot 接入及用量看板。按 BSD-3-Clause 许可发布，提供 Windows/macOS/Linux 安装包，macOS/Linux 为未签名预览版。
+社区维护的 Electron 桌面应用，封装官方 DSH Runtime，在 Windows/macOS/Linux 提供 AI 对话、代码修改、Git 操作、文件预览与任务看板的一体化界面。关键机制：桌面宿主统一管理 Node.js/Git/DSH 等运行组件，支持 DSH Skills、插件市场、本机记忆、定时与触发式 Pilot 工作流、SSH/手机远程接入与 QQ Bot 联动；模型经 bai 供应商或第三方 API 接入。macOS/Linux 为未签名预览版，预览版无自动更新。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 安装包含 DSH、pnpm、MinGit 等依赖，开箱即用无需手动装 Node.js 或 Git
-- 任务看板可将任务交给 DSH Agent Session 执行，支持定时与目录/网页变化触发
-- Skills 与插件生态：DSH Skills、项目 Skills、Agents Skills、插件市场
-- SSH/SFTP/Web Terminal、手机远程控制与 QQ Bot 接入
+- 封装官方 DSH Runtime，安装包内置 Node.js、Git、pnpm 等组件，开箱即用
+- 任务看板将任务交给真实 DSH Agent Session 执行并保存 Task Run 与 Evidence
+- 本机记忆管理、Browser Use / Computer Use 智能操控与定时触发工作流
+- SSH 面板、手机远程控制、QQ Bot 接入等多端联动方式
 
 ## 适用场景
 
-- 在同一桌面应用中完成 AI 对话、代码修改与 Git 操作
-- 用定时和触发式任务自动化周期性开发与维护工作
-- 通过 SSH 或手机远程连接本机 Agent 工作环境
-- 让 QQ 私聊群聊与本机 Harness 联动
+- 在一个桌面应用里完成 AI 对话、代码修改与 Git 操作
+- 用定时任务和看板管理周期性开发与维护工作
+- 通过 SSH 或手机远程操作本机 Harness 工作区
+- 让 QQ 私聊/群聊与本机 Agent 联动
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` · 领域:效率与自动化
+`GUI 自动化` `工作流自动化` `编码 Agent` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: DeepSeek Harness Desktop 是基于官方 DSH 的社区开源桌面工作台，用于对话、项目、本机记忆、插件和任务自动化。
+> L101: 支持 Windows 10 / 11 x64、macOS 13+ Apple Silicon arm64 Preview 和 Linux x64 Preview。安装包包含 Node.js 与 DSH。Windows 内置 Gi
 > L311: 桌面版直接运行 DeepSeek Harness Web Surface，并由桌面宿主管理本地 DSH Runtime。
-> L243: 无需手动准备 Node.js、Git、pnpm 或 DSH Runtime，桌面端会统一管理所需组件与运行环境。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4ef2fc140ca6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f5f5c15ff615` · [字段定义](../../DATASET.md)*

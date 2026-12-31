@@ -2,9 +2,9 @@
 
 ⭐ 825 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/bosun-ai/swiftide) · [官网](https://swiftide.rs) · 组织维护
 
-**Rust 开发者构建 LLM 应用与 RAG 流水线的框架**
+**Rust 开发者构建 LLM 应用（agent/任务图/RAG）的框架**
 
-Rust 语言的 LLM 应用构建框架，提供三部分能力：带工具循环、生命周期钩子与停止条件的 agent harness；强类型的任务图编排层（支持分支扇出、暂停恢复）；流式可组合的索引与查询流水线用于 RAG（加载、转换、嵌入、缓存、存储、检索）。集成按 feature 门控，涵盖多家 LLM 提供商、多种存储后端与数据加载源，支持 MCP 工具箱与 Langfuse 可观测性。通过 cargo add 安装，以 MIT 许可分发，目前为 pre-1.0，API 可能变动。
+Swiftide 是一个用 Rust 编写 LLM 应用的框架，包含三个核心部分：agent harness（模型调用、工具循环、生命周期钩子、停止条件、人工审批）、带类型的任务图编排层（Typed TaskNode、扇出/汇合、暂停恢复），以及流式可组合的 RAG 索引与查询流水线（加载、分块、嵌入、缓存、存储、检索、重排、评估）。集成按 feature 门控，通过 cargo 添加依赖，工具可来自本地 Rust 函数或 MCP 服务器。默认依赖保持精简，按需启用集成功能。
 
 ## 筛选速览
 
@@ -12,25 +12,25 @@ Rust 语言的 LLM 应用构建框架，提供三部分能力：带工具循环�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- agent harness 支持工具循环、生命周期钩子、人工审批与暂停恢复
-- 强类型任务图支持分支扇出与类型化 join
-- 流式可组合的 RAG 索引/查询流水线，支持混合搜索与重排模式
-- feature 门控集成：OpenAI/Anthropic/Gemini/Ollama 等、MCP 工具、Langfuse
+- agent harness：工具循环、生命周期钩子、人工审批、暂停恢复
+- 强类型任务图编排，支持扇出/汇合与类型化交接
+- 流式可组合的 RAG 索引与查询流水线
+- MCP 客户端集成（stdio 与 Streamable HTTP）
 
 ## 适用场景
 
-- 在 Rust 项目中搭建带工具调用的 LLM agent
-- 构建流式索引与检索问答的 RAG 流水线
-- 用类型化任务图编排多个模型调用与领域逻辑
-- 通过 MCP 远程工具箱让 agent 访问外部文档库
+- 用 Rust 构建 agent 应用与工具调用循环
+- 搭建 RAG 索引/检索问答流水线
+- 编排带类型约束的多步骤 LLM 任务图
+- 接入 MCP 服务器为 agent 扩展工具
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Rust 语言的 LLM 应用构建框架，提供三部分能力：带工具循环�
 ## 证据(README 行号)
 
 > L27: Swiftide is an opinionated framework for building LLM applications. It gives you
-> L219: |LLM providers|OpenAI and Azure OpenAI, Anthropic, Gemini, OpenRouter, AWS Bedrock Converse API, Groq, Ollama, Das
+> L284: |LLM providers|OpenAI and Azure OpenAI, Anthropic, Gemini, OpenRouter, AWS Bedrock Converse API, Groq, Ollama, Das
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `481e120c6db9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `5322568f503e` · [字段定义](../../DATASET.md)*

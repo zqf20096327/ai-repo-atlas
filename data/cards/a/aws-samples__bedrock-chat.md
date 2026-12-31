@@ -1,10 +1,10 @@
 # aws-samples/bedrock-chat
 
-⭐ 1,326 · TypeScript · MIT-0 · 推送 2026-12-30 · [GitHub](https://github.com/aws-samples/bedrock-chat) · 组织维护 · 中文 README
+⭐ 1,326 · TypeScript · MIT-0 · 推送 2026-12-30 · [GitHub](https://github.com/aws-samples/bedrock-chat) · 组织维护
 
-**基于 Amazon Bedrock 的多语言生成式 AI 聊天平台**
+**面向企业的 Amazon Bedrock 生成式 AI 聊天平台**
 
-构建在 AWS 托管服务上的生成式 AI 平台，提供聊天、带知识库的自定义机器人（RAG）、机器人商店共享与 Agent 任务自动化；自定义机器人可发布为独立 API，并支持导入已有的 Amazon Bedrock Knowledge Base，多租户模式绕开单账号 100 个知识库上限。通过 CloudShell 一键脚本或 CDK 部署，后端为 API Gateway+Lambda（FastAPI），前端 React，认证用 Cognito，检索后端为 OpenSearch Serverless。部署需在支持 Bedrock 与 OpenSearch Serverless 的区域进行。
+基于 Amazon Bedrock 的多语言生成式 AI 平台，提供聊天、带知识库（RAG）的自定义机器人、机器人商店分享以及 Agent 任务自动化。通过 CloudFormation/CDK 一键部署到 AWS 托管服务（DynamoDB、Lambda、Cognito、OpenSearch Serverless 等），支持多租户 Knowledge Base、API 发布、使用分析与 IP/注册管控等管理功能，V3 版本需要按迁移指南升级否则旧机器人不可用。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 自定义机器人支持指令与 RAG 知识，可经 bot store 共享或发布为独立 API
-- Agent 功能可调用外部工具并将任务拆分为多步处理
-- 知识库多租户模式以 Bot ID 元数据过滤共享知识库中的文件
-- 部署参数支持 IP 限制、邮箱域名限制、关闭自助注册等安全配置
+- 自定义机器人支持指令与知识库（RAG），可经 bot store 分享或发布为独立 API
+- 多租户模式共享 Knowledge Base，绕过单账户 100 个 KB 限制
+- Agent 功能调用外部工具、多步骤拆解复杂任务
+- 支持 Claude、Nova、Mistral、DeepSeek、Llama 等模型清单
 
 ## 适用场景
 
-- 为团队或企业搭建基于 Bedrock 模型的聊天平台
-- 让员工用自有文档创建可共享的知识问答机器人
-- 通过 Agent 自动化处理需要多步检索的复杂任务
+- 搭建企业内部生成式 AI 聊天与知识库问答平台
+- 创建并分享带私有知识（RAG）的定制机器人
+- 通过 Agent 自动化执行多步骤任务
+- 管理多租户 Knowledge Base 与机器人使用治理
 
 ## 场景标签
 
-`聊天机器人` `RAG` `文档问答` · 领域:对话与助手
+`聊天机器人` `文档问答` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L9: A multilingual generative AI platform powered by Amazon Bedrock.
 > L10: Supports chat, custom bots with knowledge (RAG), bot sharing via a bot store, and task automation using agents.
-> L158: - Amazon Bedrock Knowledge Bases: Provides a managed interface for Retrieval-Augmented Generation (RAG), offering 
+> L150: It's an architecture built on AWS managed services, eliminating the need for infrastructure management. Utilizing 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `85b87723dcf6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5e8a77f986ba` · [字段定义](../../DATASET.md)*

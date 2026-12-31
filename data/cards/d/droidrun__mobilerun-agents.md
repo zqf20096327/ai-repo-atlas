@@ -2,9 +2,9 @@
 
 ⭐ 494 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/droidrun/mobilerun-agents) · 组织维护
 
-**Mobilerun 的本地 agent 运行时：把自然语言目标转成手机操作**
+**Mobilerun 本地 agent 运行时：自然语言目标驱动安卓/iOS 手机操作**
 
-为 Mobilerun 设备提供的本地 agent 运行时，提供三类算子：AgentOperator（快速选择器）、PlanningOperator（规划器+执行器）与 MacroAgentOperator（宏回放与交接）。通过 CLI 配置 provider、模型 profile 与 setup，在 Android/iOS 真机或云手机上执行任务，默认 25 步预算、进度守卫与屏幕定格延迟；运行产生 run.json/steps.jsonl 等记录，支持屏幕脱敏、宏修复与 pyproject 入口点插件扩展。面向需要在其设备上运行与对比 agent 的开发者，需自备模型 provider API key，调用可能产生费用。
+为 Mobilerun 设备提供本地 agent 运行时的插件包：以选择器模型或规划器/执行器架构将自然语言任务转为手机动作，支持宏回放失败时的 agent 接管修复、CAPTCHA 转交人工、凭证按引用输入与屏幕遮蔽、外部操作器插件注册。默认 25 步预算、进度守卫与防循环检测；运行记录、遥测可关闭，遥测设 DO_NOT_TRACK=1 退出。以 PyPI 包分发，供开发者在本地运行与基准对比 agent。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 三类算子：快速选择器、规划/执行器、宏回放与 agent 交接
-- pyproject 入口点机制接入自定义 operator 与 memory block
-- 默认进度守卫（重复调用/同屏停留/同屏回访上限）与可配置步数预算
-- 屏幕/录制数据支持密码与保管库值的脱敏，遥测可用 DO_NOT_TRACK=1 关闭
+- 自然语言任务执行：直接选择器、planner/executor 及宏回放带 agent 接管
+- CAPTCHA 人工转交与凭证按引用输入，密码不进入模型上下文
+- 屏幕/录制遮蔽（mask_screens/mask_recordings）与进度守卫、步数预算
+- 外部操作器插件入口（PLUGIN_API_VERSION）与记忆块扩展
 
 ## 适用场景
 
-- 在 Android/iOS 手机上用自然语言驱动设置、应用等 GUI 操作
-- 在同一设备环境上运行并对比不同 agent 的表现
-- 录制操作宏并在受屏幕守卫保护下回放，必要时用模型辅助修复
-- 通过插件注册自己的 operator 实现接入运行时
+- 在本地模拟器上让 agent 完成登录、查单等手机操作任务
+- 录制宏回放失败时由 agent 自动修复继续执行
+- 在基准测试上运行并对比不同 agent 实现或模型配置
 
 ## 场景标签
 
@@ -39,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: Run model-guided tasks and guarded macro replay on Mobilerun devices.
-> L18: This version pairs with `mobilerun==1.0.0`, `mobilerun-core==2.0.0`, and `mobilerun-sdk==6.4.0`. Pass a core `Async
+> L34: The Mobilerun Framework provides `mobilerun agent run`. The add-on supplies the default `agent` operator, its optio
+> L7: Use a default agent setup, an open emulator, and an existing mailbox. Install this add-on with Framework 2.0 and Cor
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `de6592e5332d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `7f46088c4219` · [字段定义](../../DATASET.md)*

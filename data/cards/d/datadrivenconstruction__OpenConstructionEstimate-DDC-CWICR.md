@@ -2,9 +2,9 @@
 
 ⭐ 322 · HTML · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR) · [官网](https://datadrivenconstruction.io/) · 组织维护
 
-**面向 AI Agent 的多语言建筑成本数据库：55K+ 分项与语义检索**
+**面向 AI Agent 的多语言建筑成本数据库，支持语义检索与估价流程**
 
-按国家组织的建筑工项、构件与资源成本数据库：9 个国家级成本库（含 30 语言/市场版本），55,719 条工项、85 字段结构化模式，提供 parquet/xlsx/csv 格式与预计算向量快照（Qdrant，11 语言集合）。配套 4 个 n8n 工作流，从文本、照片/PDF 或 CAD/BIM 模型输入生成造价估算；另提供免费 REST 检索 API 与多语言代码示例。数据为 CC BY-NC 4.0，代码 Apache-2.0，并另有商业许可。
+DDC CWICR 是开放的多语言建筑工程成本数据库，收录 55K+ 工作项、27K+ 资源，覆盖 30 个国家/地区定额体系（GESN、SINAPI、AHSP 等），按国家源系统组织为 parquet/xlsx/csv 格式，并提供 95 列统一结构与 85 字段 schema。面向 AI Agent 与自动化工作流使用者：提供预计算嵌入与 Qdrant 向量库快照（11 种语言集合）、免费 REST 定价搜索 API、4 个 n8n 工作流（文本/照片 PDF/CAD-BIM 输入生成估价）、Telegram 示例机器人，以及与 Claude Code、Google Antigravity、Dify 等工具配合的使用指南。数据为 CC BY-NC 4.0（非商业），另有商业许可；代码 Apache-2.0。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 55,719 条工项、85 字段结构化模式，9 个国家成本库与 48 个目标市场重定价版本
-- 预计算 embeddings 与 Qdrant 预建向量快照（11 语言集合），支持语义搜索
-- 4 个 n8n 工作流：文本/照片/PDF/CAD-BIM 输入生成估算
-- 免费 REST 检索 API 与 Python/JavaScript/Rust/R/Shell 示例
+- 55K+ 工作项、27K+ 资源、30 个国家/地区的多语言成本数据
+- 预计算嵌入与 Qdrant 向量库快照，支持语义检索
+- 4 个 n8n 工作流：文本、照片/PDF、CAD/BIM 输入生成估价
+- 免费 REST 定价搜索 API 与 196 个 AI Agent 自动化技能仓库
 
 ## 适用场景
 
-- 用 Telegram 机器人从工地照片或文字描述生成造价估算
-- 从 Revit/IFC/DWG 模型导出做 4D/5D 造价分解
-- 在 AI 编码助手中用自然语言查询工项单价与材料成本
-- 为造价应用接入现成的多国价格数据库
+- 给建筑估价机器人或 AI 助手接入多地区定额数据
+- 从 Telegram 消息、现场照片或扫描 BOQ 生成成本估算
+- 从 Revit/IFC/DWG 模型导出做 4D/5D 估价流水线
+- 用自然语言在 AI 编码助手中查询和比较工程造价
 
 ## 场景标签
 
-`工作流自动化` `语义搜索` · 领域:效率与自动化
+`语义搜索` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L157: |`CIS-Russia-GESN-FER-TER/`|CIS base, 30 language and market editions, 55,719 work items|GESN / FER / TER|
+> L1: DDC CWICR - Construction Work Items, Components & Resources
 > L240: DDC CWICR is not just a database - it's **ready-to-use fuel for AI-powered applications**. Whether you're building
+> L175: Licensing: the data is CC BY-NC 4.0 (free for non-commercial use with attribution)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `c9e4d7ae8324` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `e4d77aa53e70` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # obss/sahi
 
-⭐ 5,672 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/obss/sahi) · [官网](https://obss.github.io/sahi/) · 组织维护 · 中文 README
+⭐ 5,672 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/obss/sahi) · [官网](https://obss.github.io/sahi/) · 组织维护
 
-**给检测模型做切片推理的视觉库：大图小目标不漏检**
+**面向大图小目标检测的切片推理视觉库**
 
-SAHI 提供切片辅助超推理：将大图切为重叠切片，在各切片上运行已有检测模型，再按 GREEDYNMM/NMM/NMS/LSNMS 等策略合并回全图预测，无需重新训练。通过统一的 AutoDetectionModel API 接入 Ultralytics、HuggingFace、Roboflow、MMDetection、Detectron2、TorchVision 等框架，切换仅需修改 model_type 参数。附带 COCO 数据集切片/合并/转换/评估工具、错误分析图表与 CLI（sahi predict/coco 命令），支持批量推理、GPU 加速后处理、视频与 FiftyOne 集成。
+SAHI 是一个视觉推理库，针对大尺寸图像（无人机航拍、卫星瓦片、4K 帧）中小目标易漏检的问题，将图像切成重叠切片分别推理后合并为整图预测，无需重训练模型。库本身与框架无关，通过统一的 AutoDetectionModel 接口支持 Ultralytics、HuggingFace、Roboflow、MMDetection、Detectron2、TorchVision 等检测框架，切换只需改一个 model_type 参数。提供 Python API 与 CLI（sahi predict/coco 系列命令），附带 COCO 数据集切片/合并/转换/评估工具、按目标尺寸的错误分析图表，以及 FiftyOne 集成与视频推理、批量切片推理、GPU 加速后处理。以 pip/conda 包发布，有 ICIP 2022 论文与多语言文档。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ SAHI 提供切片辅助超推理：将大图切为重叠切片，在各切片上
 
 ## 能力要点
 
-- 切片推理+多策略跨片合并，无需重训提升小目标检出
-- 统一 API 接入多个检测框架，改 model_type 即可切换
-- COCO 工具链：切片、合并、AP/AR 评估、错误分析图导出
-- CLI 支持图像/视频预测及 FiftyOne 结果浏览
+- 切片推理（sliced inference）与跨切片合并策略（GREEDYNMM、NMM、NMS、LSNMS、STITCH）
+- 统一 API 接入 Ultralytics、HuggingFace、Roboflow、MMDetection、Detectron2、TorchVision 等框架
+- CCO 工具集：数据集切片/合并/过滤/格式转换、逐类 AP/AR 评估、错误分析图表导出
+- CLI 命令行预测、FiftyOne 集成、视频推理与批量 GPU 加速后处理
 
 ## 适用场景
 
-- 对无人机/卫星影像做小目标检测
-- 4K 大图中运行已有检测模型且不漏检
-- 评估对比多个检测模型在 COCO 数据上的误检表现
-- 将 COCO 标注数据转换为 YOLO 格式
+- 对无人机航拍或卫星影像做小目标检测
+- 4K 视频帧中检测微小目标而无需重训模型
+- 在多个检测框架间切换做基准对比
+- 对 COCO 格式数据集做切片、评估与错误分析
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ SAHI 提供切片辅助超推理：将大图切为重叠切片，在各切片上
 
 > L6: A lightweight vision library for large scale object detection and instance segmentation,
 > L46: retraining**: it cuts the image into overlapping slices, runs your model on each one, and merges the results
-> L141: Every framework uses the same `AutoDetectionModel.from_pretrained()` call, only `model_type` changes.
+> L54:  Swap between YOLO26, RT-DETR, RF-DETR, GroundingDINO, MMDetection, Detectron2, TorchVision and more by
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6b8b8fe81f54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4d018e136e91` · [字段定义](../../DATASET.md)*

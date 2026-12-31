@@ -2,9 +2,9 @@
 
 ⭐ 749 · CC-BY-4.0 · 推送 2026-12-30 · [GitHub](https://github.com/fmind/mlops-coding-course) · [官网](https://mlops-coding-course.fmind.dev/) · 个人维护
 
-**MLOps 编码课程：以 Python 项目实践 ML 工程开发全流程**
+**教开发者用 Python 构建 MLOps 代码库的实践课程**
 
-面向初学者与有经验专业人士的开源课程（CC-BY 4.0），按 Initializing、Prototyping、Productionizing、Validating、Refining、Sharing、Observability 七章组织，覆盖开发环境搭建、Jupyter 原型、Python 包化、测试与静态检查、CI/CD 与模型注册、文档与可观测性。工具链使用 uv、Ruff、ty、pytest、MLflow、mise、lefthook 等。通过 mise 驱动的任务安装依赖、构建并本地服务文档站点，含两个可在本地运行的实验（合成数据，无需数据集下载或云账号），并提供付费一对一辅导与团体培训。
+一个聚焦软件开发与数据科学交汇点的开源 MLOps 编码课程，面向从初学者到有经验的专业人员。内容覆盖环境初始化、notebook 原型、代码包化、质量验证（类型/lint/测试）、CI/CD 与容器、模型注册与可观测性七个章节，每章附检查点与理解题。课程站点基于 mkdocs 类静态站点工具构建，通过 mise/uv 驱动依赖与任务管理，附两个可运行的本地实验，无需数据集下载或云账号。另提供配套示例包、Cookiecutter 模板与可加入 AI 编码助手的 Agent Skills。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 七章结构的 MLOps 编码课程，每章含可检查的 checkpoint
-- mise/uv 驱动的安装、检查、测试、构建任务链
+- 七个章节覆盖从原型到部署、可观测性的 MLOps 编码实践
+- 每章末尾附可观察检查点与理解题
 - 两个本地可运行实验，无需数据集下载或云账号
-- 配套 AI 编码助手技能指令集（Agent Skills）仓库
+- 提供配套示例包、Cookiecutter 模板与 Agent Skills
 
 ## 适用场景
 
-- 系统学习 ML 项目从原型到生产的工程实践
-- 为团队引入 uv、pytest、MLflow 等 MLOps 工具链
-- 通过本地运行的实验验证课程配置与模型选择代码
+- 系统学习用 Python 编写可维护的 MLOps 代码库
+- 了解从 notebook 原型到生产级 Python 包的转化流程
+- 掌握 CI/CD、容器、模型注册等 MLOps 工作流实践
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L5: This course is designed to dive deep into the intersection of software development and data science, focusing on the
-> L26: ## Course Content
+> L19: - **Project-Driven Learning**: Each chapter ends with an observable checkpoint and an interpretation question to he
+> L49: 1. Serve the documentation locally (from that directory) to see course material in your browser:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `c6a985779aff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `15f8d5134ab0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 327 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/frgfm/holocron) · [官网](https://frgfm.github.io/holocron) · 个人维护
 
-**研究者的计算机视觉组件 PyTorch 库：层/损失/优化器/紧凑模型**
+**面向 CV 研究者的 PyTorch 组件与紧凑视觉模型库**
 
-Holocron 以 PyTorch 库形式提供来自近期论文的计算机视觉层、损失函数、优化器与紧凑模型，覆盖图像分类、目标检测、语义分割与文本识别任务，并提供参考训练脚本、预训练 checkpoint 与延迟基准。与 timm/torchvision 配合使用但权重不互通；分类已有公开 checkpoint，检测为实验性且无预训练检测权重，分割未做基准。支持 pip 安装、Docker 部署与 Gradio 在线演示。
+以 PyTorch 类与模型构建器形式提供计算机视觉组件：层（激活/卷积/注意力/池化）、损失函数（Focal、DiceLoss、PolyLoss 等）、优化器（Muon、Lion、AdaBelief、AdEMAMix 等）及分类/检测/分割模型实现。图像分类提供已发布的 Imagenette/ImageNet-1K 检查点与延迟基准；目标检测标注为实验性且未发布预训练检查点。附 Gradio demo、Docker 部署的 FastAPI 分类服务、参考训练脚本与 Core ML 导出路径。用户为使用 PyTorch 的 CV 开发者与研究者。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Holocron 以 PyTorch 库形式提供来自近期论文的计算机视觉层、�
 
 ## 能力要点
 
-- 论文组件的 PyTorch 实现：ReXNet、RepVGG、PolyLoss、AdaBelief、AdEMAMix、Muon 等优化器
-- 提供参考训练脚本，支持分类/检测/分割/文本识别四类任务
-- Core ML 导出支持在 iPhone 离线运行 OCR 模型（需 Rust 构建依赖）
-- Gradio 演示部署在 Hugging Face Spaces，含 FastAPI REST 部署模板
+- 提供层/损失/优化器/模型四类可插入训练循环的 PyTorch 组件
+- 图像分类提供已发布检查点、指标与 CPU/MPS 延迟基准表
+- 支持 8-bit Core ML 导出以在 iPhone 离线运行紧凑 OCR 模型
+- 提供 Gradio demo、Docker 化 FastAPI 分类 API 与参考训练脚本
 
 ## 适用场景
 
-- 在自己的训练循环中加入论文里的损失函数或优化器
-- 微调紧凑分类模型并导出 Core ML 在移动端离线运行
-- 用参考脚本训练 YOLOv4 或 U-Net 系列模型
-- 通过 FastAPI 模板将分类模型部署为 REST 服务
+- 给自己的 PyTorch 训练循环换用新损失函数或优化器
+- 微调小型分类器并部署到移动端离线运行
+- 用参考脚本在公开数据集上训练分类/检测/分割模型
+- 通过 FastAPI 模板把模型包装成 REST 接口
 
 ## 场景标签
 
-`目标检测` `OCR` `微调` · 领域:感知与多模态
+`目标检测` `微调` `模型训练` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L39: Holocron is a PyTorch library of computer vision layers, losses, optimizers and compact models from recent papers.
-> L43: - **Status:** image classification has published checkpoints and metrics. Semantic segmentation is not benchmarked.
-> L147: - Image Classification: Res2Net (based on the great implementation from Ross Wightman), Darknet-24, Darknet-19, Da
+> L45: - **Alongside timm and torchvision:** use those for a wide choice of ImageNet-pretrained models. Holocron's layers,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `93cd3bb86111` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ec0000cf9baa` · [字段定义](../../DATASET.md)*

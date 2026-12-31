@@ -1,10 +1,10 @@
 # Johell1NS/browser-search
 
-⭐ 562 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Johell1NS/browser-search) · [官网](https://github.com/Johell1NS/browser-search#readme) · 个人维护 · 中文 README
+⭐ 562 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Johell1NS/browser-search) · [官网](https://github.com/Johell1NS/browser-search#readme) · 个人维护
 
-**自托管的 AI agent 联网搜索技能：搜索并读取网页**
+**给 AI agent 用的自托管网络搜索与网页阅读技能**
 
-以 agent skill 形式安装到支持 skills 的 AI agent（如 Claude Code、Cursor）中的联网检索工具。工作流为 SearXNG（Docker 聚合多搜索引擎）→ Camofox（常驻 Firefox 浏览器读取页面）→ CloakBrowser（仅在页面被拦截时用隐身 Chromium 重试）。还支持读取 PDF、RSS/Atom、sitemap、JSON/CSV。无需 API key，自托管免费，规则写在可编辑的 SKILL.md 中。限制：无法绕过登录墙/付费墙，不支持社交媒体站点，CloakBrowser 停留在 0.6 版本因其 0.7 起需 license key。
+以 skill 形式为支持 skills 的 AI agent 提供联网检索能力：SearXNG 并行查询多个搜索引擎返回结果，Camofox（Firefox 基座）读取多数页面，被拦截的页面由 CloakBrowser（隐身 Chromium）重试，同一调用内自动切换。另支持 PDF、RSS/Atom、站点地图、JSON/CSV 的读取与图片保存。完全本地运行、无需 API key，依赖 Docker 与 Node.js（约 5 GB 磁盘）。不支持社交媒体、付费墙与登录页面。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- SearXNG + Camofox + CloakBrowser 三级管道，被拦截页面自动切换隐身浏览器重试
-- 支持读取 PDF、RSS/Atom、sitemap、JSON、CSV 等非 HTML 内容
-- 无 API key、自托管，失败时返回 ok:false 与原因而非误当内容
-- 以 skill 而非 MCP server 形式提供，规则为可编辑的纯文本 SKILL.md
+- SearXNG 聚合多搜索引擎结果，多引擎共同命中的结果被标记
+- Camofox 读取失败时同调用内自动改用 CloakBrowser 重试
+- 支持 PDF、RSS/Atom、sitemap、JSON、CSV 与图片保存
+- 页面读取失败以 ok:false 与原因返回，避免误当正文
 
 ## 适用场景
 
-- 让编程 agent（Claude Code/Cursor 等）联网搜索并引用来源回答问题
-- 读取普通抓取工具无法访问的反爬网页面
-- 自托管替代付费搜索/抓取 API，数据不经第三方服务商
+- 让 agent 搜索网络并引用来源回答问题
+- 读取反爬虫拦截的网页内容
+- 作为 deep research 流程中的检索与抓取工具
 
 ## 场景标签
 
-`浏览器自动化` `网页抓取` · 领域:效率与自动化
+`网页抓取` `科研工具` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L5:  Let your AI agent search the web and read the pages it finds, including many that block bots.
 > L13:  Works with OpenCode, Claude Code, Cursor, GitHub Copilot, OpenClaw and other agents that support skills.
-> L78: question → SearXNG → Camofox → CloakBrowser → answer with sources
-> L84: |SearXNG|Finds pages by querying many search engines|Docker, port 8080|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `04ca5722aca8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `28081f20894f` · [字段定义](../../DATASET.md)*

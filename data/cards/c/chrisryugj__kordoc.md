@@ -2,9 +2,9 @@
 
 ⭐ 3,437 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/chrisryugj/kordoc) · [官网](https://pubax.org/kordoc/) · 个人维护
 
-**让 AI 读取和生成韩式公文（HWP/HWPX/PDF/扫描件）的转换库与 MCP 服务器**
+**韩国公文与 AI 之间的文档转换库：HWP/HWPX/PDF 等转 Markdown 并回写**
 
-将 HWP 3.x/5.x、HWPX、PDF、Office 文档与扫描图片解析为 Markdown 和结构化数据，并从 Markdown 生成 HWPX/HWP 公文；支持格式填充、新旧对照表、版式保留补丁、本地 OCR（含手写）、RAG 分块输出与文档校对。以 JavaScript 库、CLI（npx）、HTTP API、MCP 服务器（23 个工具）及 Python/Java SDK 形式提供，可通过 ChatGPT 插件目录、Claude 插件/skills、Cursor/VS Code 注册接入；支持 KORDOC_OFFLINE=1 离线封闭网运行，MIT 许可。
+将 HWP 3.x/5.x、HWPX、HWPML、PDF、Office 文档及扫描图像解析为 Markdown、结构化数据与 RAG 分块，并将 Markdown 生成 HWPX/HWP 公文；支持样式填充、新旧对照、保留版式的补丁编辑与公文格式校验。以库、CLI、HTTP API、MCP 服务器四种形态提供，本地 OCR 离线运行，支持 KORDOC_OFFLINE=1 封闭网环境与 gVisor 沙箱。需 Node.js 20 以上，MIT 许可。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取 HWP/HWPX/PDF/Office/扫描件为 Markdown、IR 与 RAG chunks，扫描件自动启用本地 OCR
-- Markdown → HWPX/HWP 生成，支持公文预设、模板与版式保留补丁编辑
-- MCP 服务器提供 23 个工具，已登记官方 MCP Registry 与 ChatGPT/Claude 插件目录
-- KORDOC_OFFLINE=1 封闭网运行，OCR 无需 API key
+- 读取 HWP/HWPX/PDF/Office/扫描图为 Markdown、IR、RAG chunks
+- Markdown 生成 HWPX/HWP 公文，含样式填充与印章/签名栏处理
+- MCP 服务器提供 23 个工具，已登记 ChatGPT/Claude 插件目录与官方 MCP Registry
+- KORDOC_OFFLINE=1 支持无外部通信的封闭网运行，OCR 本地执行
 
 ## 适用场景
 
-- 把政府机关的 HWP/HWPX 公文批量转成 Markdown 供 AI 使用
-- 在 ChatGPT/Claude 中用自然语言读取、填充、修改韩文公文
-- 为 RAG 系统生成带标题路径的结构化文档分块
-- 封闭网环境中离线解析含扫描件的公文
+- 把公务 HWP/HWPX 文档批量转成 Markdown 供 AI 读取
+- 给 RAG 系统生成带标题路径的结构化文档分块
+- 按机关模板批量填写公文样式并保留版式
+- 在封闭网环境中离线解析韩文公文
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L13: 한국 공문서를 AI가 읽고 쓸 수 있게 합니다. HWP 3.x·5.x, HWPX, HWPML, PDF, XLS·XLSX, DOCX, PPT·PPTX, ODT, 이미지(PNG·JPG·WebP·TIFF·GIF·
-> L45: |별도 MCP 설치|클라이언트별 설정 안내|
+> L41: ### AI 에이전트에 연결
 > L54: 클라이언트를 다시 시작하면 파싱·비교·생성·검수·렌더 등 **23개 도구**를 씁니다. 등록이 안 되면 수동 MCP 등록과 설치 문제 해결을 보세요.
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6ad5313d5782` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `cf6aa94b21de` · [字段定义](../../DATASET.md)*

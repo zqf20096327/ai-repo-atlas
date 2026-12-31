@@ -2,9 +2,9 @@
 
 ⭐ 1,182 · JavaScript · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/tommy0103/obelisk) · [官网](https://obelisk.antinomie.org) · 个人维护 · 中文 README
 
-**给 coding agent 提供可查询历史会话的本地上下文引擎**
+**为编码 agent 提供跨机器可查询的会话历史与记忆存档**
 
-Obelisk 将本地多种 coding agent（Claude Code、Codex、Devin 等 16 个来源）的会话历史索引进一个 SQLite 数据库，并提供两条使用路径：面向 agent 的 CLI 与技能文件，agent 通过编写 JS 查询（search/sql 等接口）检索自身会话历史；面向人类的 Electron 桌面应用，可浏览会话、管理记忆文件、查看使用统计与周报卡片。全文检索基于 FTS5。桌面应用运行时独占索引写入，此时 CLI 仅只读。
+本地优先的编码 agent 记忆与多机存档工具：把 17 种 harness（Claude Code、Codex、GitHub Copilot、DeepSeek Harness、Devin 等）的会话转录索引进统一 SQLite+FTS5 存储，支持经 Tailscale 或 LAN 在多台机器间同步，任何 agent 可通过 /obelisk 提问以毫秒级 JS/SQL 查询历史会话，并可注册需人工批准的持久记忆。另提供 trace 无损导出/转换/导入（USF v1、Harbor ATIF 1.8、HF STS）与 Electron 桌面查看器。CLI 需 Node.js 22.13+，桌面端提供 macOS/Linux 预编译包。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Obelisk 将本地多种 coding agent（Claude Code、Codex、Devin 等 16 个来
 
 ## 能力要点
 
-- 将 16 个 coding agent 的会话统一索引进单一 SQLite 库
-- agent 侧提供 search()/sql() 等查询接口与 /obelisk 技能
-- FTS5 全文检索覆盖会话、消息、工具调用等各层
-- Electron 桌面应用支持会话浏览、记忆管理与 recap 卡片
+- 将 17 种 harness 的会话索引进统一 SQLite+FTS5 存储
+- 多机同步：headless obelisk serve + 后台 daemon，经 Tailscale/LAN
+- agent 检索与持久记忆：/obelisk 查询、--attune 注册人工批准的记忆
+- 无损 trace 导出/转换/导入与浏览器内 trace 查看器
 
 ## 适用场景
 
-- 让 coding agent 回答'上次改了哪些文件、为什么'这类历史问题
-- 汇总一周的 agent 会话生成周报卡片
-- 集中检索分散在各 agent 目录里的会话记录
+- 让编码 agent 回答关于历史会话的问题，如上次 bug 改了哪些文件
+- 在多台机器上共享同一份 agent 会话历史
+- 导出并检视 agent 会话轨迹，或在桌面端浏览会话与活动统计
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Obelisk 将本地多种 coding agent（Claude Code、Codex、Devin 等 16 个来
 
 ## 证据(README 行号)
 
-> L12: Obelisk indexes your local coding-agent history into one SQLite database and
-> L15: - **Agents** — the `obelisk` CLI plus an agent skill that teaches coding agents
-> L17:  locally, and answers in plain language.
+> L8: Local-first coding-agent memory and multi-machine session archive — index 17 harnesses into one SQLite store, sync a
+> L20: - **Agent retrieval & memory** — give any coding agent `/obelisk <question>` to
+> L21:  run millisecond JS/SQL queries over past sessions and maintain human-approved
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `44270900ee37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b0489f911c34` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 327 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Manina-AI/manina) · [官网](https://manina.ai/cli) · 组织维护 · 中文 README
 
-**用自研手机操作模型控制真实 iPhone/Android 的 CLI 工具**
+**让 Claude Code/Codex 等 agent 控制真实 iPhone/Android 手机**
 
-Manina 提供 CLI（manina）与托管 Locate API：发送手机截图与一句自然语言目标，模型返回点击坐标（100~300 ms）。Android 通过 adb/H.264 视频流与 UHID 触控接入，iPhone 通过蓝牙配对加 AirPlay 镜像接入，也可接 iOS Simulator。模型为自研 Manina-4B 系列，其中 4B-HD 为开放权重的 4B grounding 模型（ScreenSpot-v2 mobile 96.81%）。任务按调用计费到 Manina 账户；支持 Claude Code/Codex 技能安装与 MCP 服务器，供编码 agent 调用。实验性 Skydive 功能依赖 ChatGPT 账户权限。
+Manina 是一个 CLI 工具，在 Windows/macOS/Linux 上驱动真实手机：iPhone 通过 AirPlay 镜像与蓝牙一次性配对，Android 通过视频流与 UHID 触控。任务由托管的自研 phone-use 模型 Manina-4B-Lite 执行并计入账户余额；另提供 Locate API（截图+语句返回点击坐标）与开放权重模型 Manina-4B-HD。通过 manina skill install 或 MCP 服务器接入编码 agent。使用与付费绑定 Manina 账户。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@ Manina 提供 CLI（manina）与托管 Locate API：发送手机截图与一句�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自研 phone-use 模型 Manina-4B-Lite/HD，托管 API 返回点击坐标
-- iPhone 走 AirPlay 镜像+蓝牙配对，Android 走视频流与 UHID 触控
-- manina skill install 接入 Claude Code/Codex，另提供 MCP 服务器
-- 开放权重模型 Manina-4B-HD 与 arXiv 论文、ScreenSpot-v2 成绩
+- 发送一句目标，由 Manina-4B-Lite 定位并执行手机步骤
+- iPhone 经 AirPlay+蓝牙配对，README 称无需 Mac/越狱/开发者模式
+- 开放权重 grounding 模型 Manina-4B-HD-1.0 与 Locate API
+- manina skill install / manina mcp 接入 Claude Code 与 Codex
 
 ## 适用场景
 
-- 让 AI agent 在真实手机上执行操作任务
-- 对多个 iPhone/Android 批量做自动化操作
-- 在自动化测试中定位屏幕元素坐标
+- 让编码 agent 在真机上代我操作 iPhone 或 Android
+- 用一句命令在手机上执行任务（如打开设置进 Wi-Fi）
+- 调用 Locate API 获取截图上元素的点击坐标
 
 ## 场景标签
 
-`GUI 自动化` `编码 Agent` `目标检测` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: Control one real phone or many with Manina's own phone-use model — sign in and use it yourself, or hand it to coding
-> L63: |**Manina&#8209;4B&#8209;Lite&#8209;1.0**|The model your tasks run on: Locate & Act for live phone steps, served by
-> L220: manina skill install      # for Claude Code and Codex; `manina skill install claude` for one
+> L5: **Let Claude Code, Codex or any AI agent control a real iPhone or Android phone.**
+> L7: No Mac required, no jailbreak, no board: Manina CLI runs on Windows or macOS and drives one real phone or many with 
+> L46: Manina looks at a live video of the phone's screen, not at screenshots, and acts with a model trained for phones.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `16b997c73e8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a0fd86cd3bc2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 789 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/EvotecIT/OfficeIMO) · [官网](https://officeimo.com/) · 组织维护
 
-**无需 Office/COM 的 .NET 文档处理库：创建读取编辑转换多格式**
+**给 .NET 开发者的免 Office/COM 文档创建、读取与转换库**
 
-MIT 许可的托管代码 .NET 库族，用于创建、读取、编辑、转换 Word、Excel、PowerPoint、PDF 及 Visio、OneNote、邮件、电子书、Markdown 等 102 种格式，提供 379 条转换路线并在有损转换时返回报告。按格式拆分为独立 NuGet 包，同一引擎可通过 .NET、PowerShell 模块、CLI（dotnet tool）、MCP server（供 AI agent 调用）、桌面应用和浏览器 WebAssembly 使用。不需 Microsoft Office、COM 或原生依赖，支持 NativeAOT，读取器可为搜索和 AI 管线输出文本、表格、元数据与分块，并支持隐藏内容检测与元数据清除。
+OfficeIMO 是 MIT 许可的 .NET 库族，用于创建、读取、编辑、转换 Word、Excel、PowerPoint、PDF 及 Visio、OneNote、邮件、电子书等 103 种格式，提供 380 条转换路线并返回转换损失报告。引擎为纯托管代码，不依赖 Microsoft Office、COM 或原生依赖，可在 Windows、macOS、Linux、容器与 WebAssembly 中运行。使用方式包括 NuGet 包、PowerShell 模块、CLI 工具（需 .NET 10 SDK）、面向 AI agent 的 MCP server、桌面应用与浏览器工具；读取器可将文档输出为文本、表格、元数据与分块，供索引或 AI 管线使用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ MIT 许可的托管代码 .NET 库族，用于创建、读取、编辑、转换 
 
 ## 能力要点
 
-- 102 种格式、379 条转换路线，每条路线返回转换损失报告
-- 无 Microsoft Office/COM/原生依赖，托管代码跨 Windows/macOS/Linux 运行
-- 同一引擎提供 NuGet 包、PowerShell 模块、CLI、MCP server、桌面与浏览器形态
-- OfficeDocumentReader 输出文本/表格/分块供索引或 AI 管线使用
+- 103 种格式、380 条转换路线，转换返回损失报告，可设 Fail 策略阻止有损写出
+- 免 Microsoft Office、免 COM、免原生依赖，支持 NativeAOT 与 WebAssembly
+- 读取器输出带来源位置的分块文本，适配搜索索引与 AI 管线
+- 同一 CLI 可作为 MCP server 供 AI agent 调用
 
 ## 适用场景
 
-- 在 .NET 应用中批量生成与转换 Office 文档
-- 在 CI 任务中用 CLI 做文档格式转换
-- 为搜索或 RAG 管线提取文档内容与分块
-- 让 AI agent 通过 MCP server 读写转换文档
+- 在 .NET 应用或 CI 中批量生成与转换 Office 文档
+- 为搜索或 RAG 管线批量提取文档文本与表格
+- 给 AI agent 接入文档读写与转换的 MCP 工具
+- 在无 Office 的 Linux 服务器上处理文档格式转换
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d3e1d585e653` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f4325c08a5c7` · [字段定义](../../DATASET.md)*

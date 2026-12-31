@@ -2,9 +2,9 @@
 
 ⭐ 983 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/luongnv89/asm) · [官网](https://luongnv.com/asm) · 个人维护
 
-**为 AI coding agent 统一安装与管理技能的 CLI**
+**为 AI 编码 agent 安装与管理技能的 CLI**
 
-面向 AI agent 与自动化的命令行技能管理器，跨 Claude Code、Codex、Cursor 等 21 个 provider 安装、搜索、审计与组织 skill。所有命令支持 --json 与 --yes 供非交互调用；提供驻留上下文 token 统计、重复与语义重叠审计、安装前安全扫描、暂存参考（asm get 不落地安装）及降级处置建议。依赖 Node.js 22+ 与 git 2.20+，经 npm 或 curl 脚本安装，可选 TUI 浏览。
+asm（agent-skill-manager）是一个面向 AI agent 与自动化场景的可脚本化 CLI，统一管理分散在 Claude Code、Codex、Cursor 等 21 个工具中的技能目录：提供跨工具清单（asm list）、搜索、安装校验、安全扫描、重复与语义重叠审计、token 上下文占用统计与驻留降级建议。所有命令支持 --json 与 --yes 非交互使用，另提供可选 TUI。需 Node.js 22+ 与 git，通过 npm 或 curl 脚本安装，MIT 许可、无遥测。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 跨 21 个 provider 的统一技能清单（asm list --json）
-- 驻留上下文 token 统计与 residency 审计降级建议
-- 安装前安全扫描（shell 执行、网络访问、凭据暴露）
-- asm get 无驻留读取技能正文，支持四层解析阶梯
+- 统一管理 21 个 provider 的技能，含清单、搜索、审计
+- 安装前安全扫描：shell 执行、网络访问、凭据暴露检查
+- token 上下文占用统计与驻留审计（residency demotion ladder）
+- asm get 免安装读取技能正文，支持 stdout 管道与来源分层报告
 
 ## 适用场景
 
-- 管理散落在多个 agent 工具中的已装技能与版本重复
-- 统计并降低技能对 agent 上下文窗口的常驻占用
-- 让 agent 通过 --json/--yes 非交互调用完成技能安装与审计
-- 安装前扫描技能的安全风险
+- 为多个 AI 编码工具集中盘点与去重已安装技能
+- 控制技能占用的系统提示 token 预算
+- 在 CI 或 agent 脚本中非交互式安装/审计技能
 
 ## 场景标签
 
- · 领域:AI 开发工具/agent 生态
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: # CLI to install and manage agent skills
 > L12: **agent-skill-manager** (`asm`) is a scriptable CLI built for AI agents and automation — install, search, audit, an
-> L34: |**Agent-ready CLI**|`--json`, `--yes`, `--machine` on list, search, install, audit, eval|
+> L33: |**Providers**|21 providers (Agents, Claude Code, Pi, OpenCode, Codex, …)|
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `75fe6ae41969` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `129cc17c14a6` · [字段定义](../../DATASET.md)*

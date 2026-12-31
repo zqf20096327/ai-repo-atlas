@@ -2,9 +2,9 @@
 
 ⭐ 1,912 · Swift · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/john-rocky/CoreML-Models) · [官网](https://john-rocky.github.io/) · 个人维护
 
-**iOS/macOS 开发者的 Core ML 模型库：转换好的 .mlpackage 与示例应用**
+**iOS/macOS 开发者的 Core ML 模型目录：转换好的 .mlpackage 与示例应用**
 
-面向 iOS/macOS 开发者的 Core ML 模型目录：将 PyTorch/TensorFlow 等模型转换为可直接下载的 .mlpackage，按图像分类、目标检测、分割、图像生成、语音、TTS 等类别组织。每个条目附模型体积、输出张量规格、原始项目与许可证信息，多数条目提供 Google Drive 下载链接，部分提供 Colab 转换脚本与 SwiftUI 示例工程。各模型许可沿用原始项目，仓库本身提供 Pure Swift 实现的 ByteTrack 跟踪器代码。
+由个人维护者 Daisuke Majima 维护的 Core ML 模型目录（model zoo）：将 PyTorch 等来源的模型转换为可直接使用的 .mlpackage，覆盖图像分类、目标检测、多目标跟踪、分割、图像修复、Stable Diffusion 文生图、语音分离、说话人日志、TTS、音乐生成、视觉语言与异常检测等类别。每个条目附 Google Drive 下载链接、模型大小、输出张量格式、原始项目与许可证信息，部分条目附转换脚本（Colab）与 SwiftUI 示例工程，模型许可证遵循原项目。另提供 iOS/macOS 27 Core AI 的姊妹仓库入口。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按任务类别组织的 Core ML 模型目录，含输出张量规格与体积
-- 每个模型附原始项目与许可证信息
-- 部分条目提供 Colab 转换脚本与 SwiftUI 示例工程
-- 提供 Pure Swift 的 ByteTrack 多目标跟踪实现（Kalman 滤波 + IoU 关联）
+- 提供多类别转换后的 Core ML 模型下载（.mlpackage），附大小、输出格式与许可证说明
+- 部分模型附转换脚本（Open In Colab）与 SwiftUI 示例工程
+- 目标检测条目注明输入尺寸、类别数、NMS 处理等使用细节
+- ByteTrack 提供纯 Swift 端侧实现，无需下载模型
 
 ## 适用场景
 
-- 为 iOS 应用查找可直接集成的 Core ML 检测/分割模型
-- 查看某模型转 Core ML 后的输出张量格式与输入尺寸
-- 通过 Colab 脚本自行转换模型为 .mlpackage
+- 在 iOS/macOS 应用中集成现成的目标检测或分割模型
+- 查找某个研究模型是否已有 Core ML 转换版本并下载使用
+- 参考 SwiftUI 示例工程了解模型在 Xcode 中的调用方式
 
 ## 场景标签
 
-`图像生成` `语音合成` `目标检测` `图像视频处理` · 领域:内容生成
+`图像生成` `目标检测` `语音合成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L1: # CoreML-Models
 > L9: This repository provides Core ML models and sample apps. Use the catalog below for existing Core ML integrations, ea
 > L13: Take a look this model zoo, and if you found the CoreML model you want,
-> L102: The license for each model conforms to the license for the original project.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `58af130547a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2a8636313078` · [字段定义](../../DATASET.md)*

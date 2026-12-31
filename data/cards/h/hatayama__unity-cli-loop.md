@@ -4,7 +4,7 @@
 
 **让 LLM 工具经 CLI 驱动 Unity 项目编译、测试与运行**
 
-Unity 集成工具，通过 `uloop` CLI 让 Claude Code 等 LLM 工具在 Unity 项目内自主完成编译、运行测试、读取日志、场景编辑与 PlayMode 操作等开发循环任务，无需人工介入。核心机制包括无需改代码即可在任意源码行暂停并读取变量的 `pause-point`、不重编译即可将方法体修改热重载到运行中游戏的 `hot-reload`、带 UI 元素标注的截图与视频录制、性能分析，以及鼠标/键盘/输入回放的 PlayMode 自动化。V3 起移除 Node.js 安装与端口管理，按项目自动匹配 CLI 版本。仅支持 Editor 内运行，不支持构建后的成品游戏。
+Unity 集成工具，通过 CLI 让 LLM 工具在现有 Unity 项目中自主执行编译、运行测试、读取日志、编辑场景、截图核对 UI、热重载代码、在任意源码行暂停读取变量等操作，覆盖 Edit Mode 与 Play Mode（模拟鼠标键盘输入、录制 MP4/WebM 视频）。支持与官方 Unity CLI 并用，要求 Unity 2022.3+，仅能在 Editor 内工作，不支持操作已构建的游戏。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Unity 集成工具，通过 `uloop` CLI 让 Claude Code 等 LLM 工具在 Unity 
 
 ## 能力要点
 
-- `pause-point` 无需编辑代码即可在任意源码行暂停并读取当时变量
-- `hot-reload` 无需属性标记即可热重载，可新增字段/属性/类/枚举
-- 带可点击元素标注的截图与 MP4 录屏（可直接附到 GitHub issue/PR）
-- `run-tests` 先编译再跑，支持 `--affected` 只跑受改动影响的测试
+- pause-point 可不改代码停在任意源码行读取变量定位原因
+- hot-reload 无需属性标记即可热重载方法体并新增字段/类
+- screenshot --annotate-elements 标注可点击 UI 元素并给出坐标
+- record-video 录制 Game/Editor 窗口为 MP4/WebM 可附于 PR
 
 ## 适用场景
 
-- 让 AI agent 自主完成 Unity 项目的编译-测试-修复循环
-- AI 操作游戏 UI 并截图/录屏验证实现效果
-- PlayMode 下自动化输入测试与录制回放
-- 定位慢帧对应的源码行并逐行测时
+- 让 AI agent 自主完成 Unity 项目的编译-测试-修错循环
+- AI 通过截图与输入模拟在 Play Mode 验证游戏行为
+- 录制 AI 操作游戏过程的视频用于代码审查
 
 ## 场景标签
 
@@ -40,7 +39,6 @@ Unity 集成工具，通过 `uloop` CLI 让 Claude Code 等 LLM 工具在 Unity 
 
 > L14: Let an AI agent compile, test, and operate your Unity project from popular LLM tools via CLI.
 > L23: Unity CLI Loop is a Unity integration tool designed so that **AI can drive your Unity project forward with minimal 
-> L62: The official Unity CLI (`unity`) and `uloop` are not competitors: they cover different parts of the work, so you ca
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `a0b219a45706` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6dddfd994259` · [字段定义](../../DATASET.md)*

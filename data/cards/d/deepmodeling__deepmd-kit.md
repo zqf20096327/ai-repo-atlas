@@ -2,9 +2,9 @@
 
 ⭐ 2,115 · Python · LGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/deepmodeling/deepmd-kit) · [官网](https://docs.deepmodeling.com/projects/deepmd/) · 组织维护 · 中文 README
 
-**面向分子动力学的深度势能模型训练与部署工具包**
+**面向计算化学研究者：从量子数据训练分子动力学机器学习势**
 
-DeePMD-kit 将量子力学参考数据转化为快速可扩展的原子间相互作用势：提供 DPA4/DPA4C 模型家族，支持从预训练检查点微调或从零训练（单任务/多任务/分布式），可训练能量、力、virial、Hessian、偶极矩、极化率等多种物理量。后端支持 TensorFlow、PyTorch、JAX、Paddle。训练后通过 Python、C/C++、Node.js 接口推理，并接入 LAMMPS、i-PI、ASE、GROMACS、OpenMM 等模拟引擎运行 MPI 并行分子动力学。面向计算化学与材料科学研究者。
+将量子力学参考数据训练为原子间势的深度学习包，覆盖分子、共价体系、周期固体与金属，支持单机微调到分布式训练与 MPI 并行分子动力学。提供 DPA4/DPA4C 预训练模型下载与全模型微调、从零训练工作流，可建模能量、力、维里、偶极、自旋、极化率等性质。支持 TensorFlow/PyTorch/JAX/Paddle 后端，通过 CLI、Python、C/C++、Node.js 接口接入 LAMMPS、i-PI、ASE 等模拟引擎。需 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ DeePMD-kit 将量子力学参考数据转化为快速可扩展的原子间相互
 
 ## 能力要点
 
-- 预训练 DPA4 模型下载、微调到部署的完整工作流
-- 多后端支持：TensorFlow、PyTorch、JAX、Paddle
-- 接入 LAMMPS、i-PI、ASE、GROMACS、OpenMM 等模拟引擎
-- 支持能量/力之外的性质：virial、Hessian、自旋力、偶极矩、极化率、电子态密度
+- 预训练 DPA4 模型下载与全模型微调工作流
+- 多后端训练与推理：TensorFlow、PyTorch、JAX、Paddle
+- 通过 CLI、Python、C/C++、Node.js 接口部署
+- 接入 LAMMPS、i-PI、ASE、GROMACS、OpenMM 等模拟生态
 
 ## 适用场景
 
-- 为我的材料体系微调预训练深度势模型并做分子动力学模拟
-- 从量子力学计算数据训练机器学习势并接入 LAMMPS
-- 预测偶极矩、极化率等超出常规力场的物理性质
+- 为新材料体系微调预训练的 DPA4 原子间势模型
+- 为自定义系统从头训练能量/力预测模型
+- 将机器学习势加载进 LAMMPS 跑 MPI 并行分子动力学
+- 建模自旋、偶极、态密度等非常规物理性质
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ DeePMD-kit 将量子力学参考数据转化为快速可扩展的原子间相互
 ## 证据(README 行号)
 
 > L27: DeePMD-kit turns quantum-mechanical reference data into fast, scalable
-> L44: |🧲|**More than energy and force**|Model virials, Hessians, spin and magnetic forces, dipoles, polarizabilities, ele
-> L47: |🔌|**Deploy where science happens**|Use the CLI, Python, C, C++, or Node.js, then connect models to LAMMPS, i-PI, A
+> L30: from laptop fine-tuning to distributed training and MPI-parallel molecular
+> L45: |🔄|**Backend flexibility**|Train or run supported models with [TensorFlow, PyTorch, JAX, or Paddle][backends], with
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `39e0d4ecb167` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `4a4d80fac5a3` · [字段定义](../../DATASET.md)*

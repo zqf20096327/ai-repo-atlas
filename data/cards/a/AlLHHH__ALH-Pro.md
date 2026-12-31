@@ -2,9 +2,9 @@
 
 ⭐ 577 · C# · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/AlLHHH/ALH-Pro) · [官网](https://alhpro.cn/) · 个人维护 · 中文 README
 
-**面向动画/媒体素材的本地 AI 图片、视频、音频增强工具**
+**本地运行的 AI 图片/视频/音频增强桌面工具**
 
-基于 WinUI 3 的 Windows 桌面应用，全部处理在本机完成、不上传文件。图片提供 Real-ESRGAN/Real-CUGAN/waifu2x 超分与降噪增强、BiRefNet/ISNet/U²-Net 抠图；视频提供超分、Real-RIFE 补帧、动画重复帧去除，采用内存三段并行管线与 Vulkan/DirectML 引擎自适应；音频提供 LavaSR 升采样、Demucs 分离与增强。提供约 1.80 GiB 完整版安装包（内置模型与引擎），也可从源码构建（.NET 8 SDK），构建产物需自行获取 engines 目录下的第三方引擎与模型。
+面向需要离线处理媒体文件的 Windows 用户，提供图片超分、AI 抠图、视频超分、补帧与帧级去重、音频升采样/人声分离与增强等功能，全部在本机完成，不上传文件。内置 Real-ESRGAN、Real-CUGAN、BiRefNet、RIFE、Demucs、LavaSR 等引擎与模型，按显卡走 ncnn-Vulkan 或 ONNX DirectML 回退路径。提供完整版安装包（约 1.8 GiB，含全部免费模型），也可从源码构建（.NET 8 SDK + WinUI 3），本体为 GPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 图片/视频超分、AI 抠图、视频补帧、重复帧去除、音频分离与增强全部本地处理
-- ncnn-Vulkan 主路 + ONNX DirectML 回退的显卡引擎自适应，逐功能给出显卡支持表
-- 动画「一拍二/一拍三」重复帧检测与还原内容帧率后再补帧的流程
-- 单个安装包内置全部免费引擎与模型，支持批量处理与分屏对比预览
+- 图片/视频超分：Real-ESRGAN、Real-CUGAN、Anime4K、waifu2x 多模型，支持 1x–4x
+- 视频补帧 Real-RIFE 支持 2x–16x，配合动画重复帧检测与删除（一拍二/一拍三）
+- AI 抠图内置 BiRefNet、ISNet、U²-Net 五款模型，附阈值与边缘精细控制
+- 音频 LavaSR 升采样至 48kHz、Demucs 人声/伴奏分离
 
 ## 适用场景
 
-- 放大和修复动漫图片、截图与插画
-- 给动画视频补帧或去除重复帧后再补帧
-- 从歌曲中分离人声与伴奏或提升低采样率音频
-- 离线环境批量处理图片素材且不希望文件上传
+- 在本地放大动画截图或视频而不上传云端
+- 给动画视频补帧并先去掉作画重复帧
+- 从音视频中分离人声或伴奏并做增强
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L8: 图片、视频、音频的本地 AI 增强工具。所有处理均在本机完成，不上传文件、不收集数据，断网可用。
 > L12: 主要功能覆盖 **图片超分**、**AI 抠图**、**视频超分**、**视频补帧**、**视频去除重复帧**、**音频升采样 / 增强 / 分离**。
-> L91: - **无独立显卡场景**：图片放大 / 抠图 / 音频处理会自动使用 CPU（速度明显较慢）；视频补帧优先走可用的 ncnn-Vulkan 显卡主路（能跑 Vulkan 的核显也可参与），跑不通时尝试 ONNX DirectML
+> L18: - **超分模型**：Real-ESRGAN（`animevideov3` / `x4plus-anime` / `x4plus` / `general-x4v3` / `general-wdn-x4v3`）与 Real-CUGA
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `60d26815f6f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `eb776e37a183` · [字段定义](../../DATASET.md)*

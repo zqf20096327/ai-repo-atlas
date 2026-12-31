@@ -2,9 +2,9 @@
 
 ⭐ 989 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/smartcorelib/smartcore) · [官网](https://smartcorelib.github.io) · 组织维护
 
-**Rust 机器学习与数值计算库，覆盖经典监督/无监督算法**
+**Rust 机器学习与数值计算库：监督/无监督算法与线性代数**
 
-smartcore 是面向 Rust 的机器学习库，提供线性模型、树模型与集成、SVM、KNN、朴素贝叶斯、聚类、矩阵分解、预处理与模型选择等模块，附带 CSV 读取器、数据集生成器和内置数据集。默认面向 WASM/WASI 构建，支持浏览器与嵌入式部署；通过 Cargo.toml 安装，可选 features 包括 datasets、serde、ndarray 集成与 lazy-normalization。0.7.0 起 datasets feature 不再默认启用 std_rand。提供 Jupyter Notebook 配套仓库与基准测试图表页面。
+smartcore 是面向 Rust 的机器学习库，覆盖经典监督与无监督方法：线性模型、树与集成、SVM、KNN、聚类、矩阵分解、预处理、模型选择与评估指标。采用模块化线性代数抽象，可选 ndarray 绑定；默认以 WASM/WASI 优先配置以支持浏览器与嵌入式部署，serde 与内置数据集为可选特性。通过 Cargo.toml 添加依赖安装，配套 Jupyter Notebook 仓库用于上手，并在 GitHub Pages 发布基准趋势图表。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ smartcore 是面向 Rust 的机器学习库，提供线性模型、树模型与�
 
 ## 能力要点
 
-- 覆盖线性模型、树/森林、SVM、KNN、朴素贝叶斯、聚类与矩阵分解等经典算法
-- WASM/WASI-first 默认配置，支持浏览器部署（附 wasm-bindgen K-Means 示例）
-- 模块化线性代数抽象与可选 ndarray 集成
-- 内置 CSV 读取器、数据集生成器与基准测试趋势图
+- 覆盖线性模型、树/集成、SVM、KNN、朴素贝叶斯、聚类、矩阵分解等算法模块
+- 可选 ndarray 绑定与 lazy-normalization 特性
+- WASM/WASI-first 默认配置，含 wasm-bindgen K-Means 示例
+- 内置 CSV 读取器、数据集生成器与特征门控的样例数据集
 
 ## 适用场景
 
-- 在 Rust 项目中训练分类/回归/聚类模型
-- 将机器学习编译到 WebAssembly 在浏览器中运行
-- 用内置数据集与 Jupyter（EVCXR）笔记本实验 API
+- 在 Rust 项目中训练 KNN、随机森林、SVM 等模型做分类回归
+- 编译到 WebAssembly 在浏览器中运行聚类/预测
+- 离线环境下的经典机器学习实验与教学（Notebook）
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ smartcore 是面向 Rust 的机器学习库，提供线性模型、树模型与�
 
 > L13: smartcore is a fast, ergonomic machine learning library for Rust, covering classical supervised and unsupervised me
 > L17: - Broad algorithm coverage: linear models, tree-based methods, ensembles, SVMs, neighbors, clustering, decompositio
-> L79: - Clustering: K-Means, DBSCAN, agglomerative (including single-linkage), with K-Means++ initialization and utilitie
+> L93: - Clustering: K-Means, DBSCAN, agglomerative (including single-linkage), with K-Means++ initialization and utilitie
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9774c9e424ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0d9692187117` · [字段定义](../../DATASET.md)*

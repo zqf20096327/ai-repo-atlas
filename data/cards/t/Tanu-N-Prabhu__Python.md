@@ -2,9 +2,9 @@
 
 ⭐ 2,353 · Jupyter Notebook · 推送 2026-12-30 · [GitHub](https://github.com/Tanu-N-Prabhu/Python) · [官网](https://github.com/Tanu-N-Prabhu) · 个人维护
 
-**从零学习 Python、数据科学与机器学习的教程合集**
+**从零学 Python、数据科学与机器学习的教程仓库**
 
-以 Jupyter Notebook 为主体的编程与机器学习学习资料库，内容分为 Python 编程（基础概念、内置函数、NumPy/Pandas 等库、API 调用、练习题、面试题、设计原则）、数据科学（数据探索、网页抓取、预处理与特征工程）与机器学习（回归、聚类、神经网络、模型部署）三部分，并附多个端到端实战项目示例与测验。面向初学者、数据爱好者与有经验开发者，推荐使用 VS Code、Jupyter Notebook 或 Google Colab 运行，内容按章节组织并持续更新。
+以 Jupyter Notebook 为主的教程合集，内容分三块：Python 编码（基础语法、内置函数、NumPy/Pandas 等库、API 调用、练习题、面试题、设计原则）、数据科学（数据加载、网页抓取、数据预处理、EDA）、机器学习（回归/分类/聚类、神经网络、模型部署与监控，以及 12 个端到端实战项目）。面向初学者、数据爱好者和进阶开发者，推荐配合 VS Code、Jupyter Notebook 或 Google Colab 使用，无独立可安装软件本体。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Python 编程 9 章教程：基础、内置函数、库、API、练习、测验、面试题与设计原则
-- 数据科学分级材料（Level 0–5）与 25 个数据分析问答
-- 机器学习材料覆盖回归、分类、聚类、神经网络与部署监控
-- 10 余个端到端实战项目（房价预测、欺诈检测、推荐系统、MNIST 等）
+- Python 9 章 + 数据科学 + 机器学习三线教程体系
+- 12 个端到端 ML 实战项目（房价预测、欺诈检测、MNIST 等）
+- 面试题、练习题与 Quiz 配套内容
+- 支持 Gitpod 在线打开
 
 ## 适用场景
 
-- 从零系统学习 Python 编程基础
-- 按分级路径入门数据科学与数据分析
-- 通过实战项目练习机器学习建模
-- 准备 Python 与机器学习面试
+- 零基础系统学习 Python 语法与常用库
+- 按 notebook 上手数据抓取与数据分析流程
+- 准备 Python/机器学习面试
+- 参考端到端 ML 项目代码结构
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L32: Welcome to a treasure trove of Python programming expertise, Data Science mastery, and essential survival skills fo
 > L168: * **Python Proficiency** - Elevate your Python skills from beginner to advanced levels with my curated tutorials, 
-> L443:  - Convolutional Neural Networks
+> L413: ### Machine Learning Materials
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5f58138073b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `fa26448faafc` · [字段定义](../../DATASET.md)*

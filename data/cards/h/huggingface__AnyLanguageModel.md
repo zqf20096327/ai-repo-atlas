@@ -2,9 +2,9 @@
 
 ⭐ 1,004 · Swift · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/huggingface/AnyLanguageModel) · 组织维护
 
-**Swift 包：兼容 Apple Foundation Models API、可接多家模型供应商**
+**Apple Foundation Models 的 Swift 平替包，可接入自定义模型提供商**
 
-一个 Swift 软件包，提供 Apple Foundation Models 框架的替代实现，开发者只需修改 import 语句即可切换；支持通过 traits 按需启用 Core ML、MLX、llama.cpp 等后端，从而减小二进制体积与构建时间。支持工具调用、结构化引导生成与图像输入，并给出 API 凭证的 BYO Keychain 与代理服务器两种安全管理方案。要求 Swift 6.3+/Xcode 26.4+，覆盖 iOS/macOS/tvOS/watchOS/visionOS/Linux/WASI 平台。
+一个 Swift 包，提供与 Apple Foundation Models 框架 API 兼容的直接替换实现，开发者只需修改 import 语句即可切换；在此基础上扩展了图像输入等能力（扩展在文档中单独标注）。支持 Apple Foundation Models、Core ML、MLX、llama.cpp、Ollama 及 OpenAI/Anthropic/Gemini 等云端 API。通过 Swift Package Manager traits 按需引入后端依赖以控制包体积；README 还给出 BYO 与代理服务器两种 API 凭据管理方案及其权衡。要求 Swift 6.3+/Xcode 26.4+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 更换一行 import 即兼容 Apple Foundation Models API
-- 支持 Apple、Core ML、MLX、llama.cpp、Ollama、Anthropic、Gemini、OpenAI 等多种模型后端
-- 通过 Swift traits 按需启用后端依赖，控制二进制体积与构建时间
-- 支持 @Generable/@Guide 引导生成、图像输入与工具调用
+- 与 FoundationModels API 兼容，改 import 即可替换
+- 支持 9 类模型后端：Apple/Core ML/MLX/llama.cpp/Ollama/OpenAI/Anthropic/Gemini/Open Responses
+- SPM traits 可选启用后端依赖，减小二进制体积
+- 所有设备端模型支持 @Generable 引导生成
 
 ## 适用场景
 
-- iOS/macOS 应用中把基于 Foundation Models 的代码切换到其他模型供应商
-- 在 Apple 平台上用 Swift 统一接入本地与云端语言模型
-- 需要结构化输出、图像输入或工具调用的 Swift 应用集成 LLM
+- Swift 应用在不绑定 Apple 系统模型的情况下调用本地或云端 LLM
+- 在 Foundation Models 不可用的平台（Linux/WASI/旧系统）复用同一套 API
+- 按需挑选模型后端以控制应用体积
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/推理接入
 
 ## 证据(README 行号)
 
 > L3: A Swift package that provides a drop-in replacement for
 > L34: ## Features
-> L43: - [x] Ollama HTTP API
+> L36: ### Supported Providers
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `dc2d468a87a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2d5dcebaf64e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 31,246 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/NVIDIA/SkillSpector) · [官网](https://docs.nvidia.com/skills/scanning-agent-skills) · 组织维护
 
-**安装前扫描 AI agent 技能的安全检测工具**
+**面向开发者的 agent 技能安装前安全扫描器**
 
-NVIDIA 开源的 agent 技能安全扫描器，在安装前检测 Claude Code、Codex、MCP 等技能中的漏洞与恶意模式：覆盖 17 类共 71 个漏洞模式（prompt 注入、数据外泄、越权、供应链等），两阶段分析为静态扫描加可选 LLM 语义评估，支持 Git 仓库/URL/zip/目录/单文件输入，输出 0-100 风险评分与 Terminal/JSON/Markdown/SARIF 报告。静态扫描无需模型凭据；SC4 规则实时查询 OSV.dev。该工具属 NVIDIA Verified Skills 流水线，通过扫描的技能发布至 NVIDIA skills catalog。
+SkillSpector 是 NVIDIA 开源的 AI agent 技能安全扫描工具，在安装 Claude Code、Codex CLI、Gemini CLI 及 MCP 技能前检测漏洞与恶意模式。提供 71 个漏洞模式（17 类：提示注入、数据外泄、供应链、权限提升、MCP 工具投毒等），采用静态分析加可选 LLM 语义评估的两阶段流程，查询 OSV.dev 获取实时 CVE 数据，输出 0-100 风险评分与终端/JSON/Markdown/SARIF 报告。通过 uv/pipx 从 PyPI 安装，或用 Docker 镜像运行；Python 需 3.12–3.15，YARA 依赖在部分解释器上需源码编译。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@ NVIDIA 开源的 agent 技能安全扫描器，在安装前检测 Claude Code、
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -26,17 +26,17 @@ NVIDIA 开源的 agent 技能安全扫描器，在安装前检测 Claude Code、
 
 ## 能力要点
 
-- 71 个漏洞模式覆盖 17 类：prompt 注入、数据外泄、供应链、MCP 工具投毒等
-- 两阶段分析：快速静态扫描 + 可选 LLM 语义评估
-- 支持 Git 仓库/URL/zip/目录/单文件输入与 JSON/SARIF 等多种报告格式
-- 提供 PyPI 安装、Docker 镜像与 Pi/OpenCode agent 会话内扩展
+- 71 个漏洞模式覆盖 17 类风险，含 MCP 最小权限与工具投毒检测
+- 静态分析无需模型凭证，LLM 语义评估可选（anthropic/openai 等配置）
+- SC4 实时查询 OSV.dev 的 CVE 数据，支持本地快照与回退
+- 基线/误报抑制机制，重扫只呈现新增问题
 
 ## 适用场景
 
-- 安装第三方 agent 技能前检查是否存在恶意行为
-- 企业 CI/CD 流程中对技能包做安全门禁
-- 审计 MCP 服务器配置的最小权限与工具投毒风险
-- 供应链场景下核查依赖包来源是否被篡改
+- 安装第三方 agent 技能前检查是否存在提示注入或数据外泄风险
+- 在企业流水线中设置技能安装门禁（gate installs）
+- 审计自有 MCP 服务器的权限配置与工具定义
+- 在 CI 中生成 SARIF 格式的安全扫描报告
 
 ## 场景标签
 
@@ -45,8 +45,8 @@ NVIDIA 开源的 agent 技能安全扫描器，在安装前检测 Claude Code、
 ## 证据(README 行号)
 
 > L3: **Security scanner for AI agent skills.** Detect vulnerabilities, malicious patterns, and security risks before inst
-> L15: SkillSpector helps you answer: **"Is this skill safe to install?"**
-> L17: SkillSpector is part of the NVIDIA Verified Skills pipeline, which scans, evaluates, and signs agent skills before 
+> L18: SkillSpector is part of the NVIDIA Verified Skills pipeline, which scans, evaluates, and signs agent skills before 
+> L38: - **71 vulnerability patterns** across 17 categories: prompt injection, data exfiltration, privilege escalation, su
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b7444ccb770d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `225f6119a459` · [字段定义](../../DATASET.md)*

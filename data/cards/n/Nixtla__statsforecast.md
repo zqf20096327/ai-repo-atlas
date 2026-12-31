@@ -2,9 +2,9 @@
 
 ⭐ 5,063 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Nixtla/statsforecast) · [官网](https://nixtlaverse.nixtla.io/statsforecast) · 组织维护
 
-**单变量时间序列预测库：提供统计与计量经济学模型**
+**数据科学者的统计时序预测库：自动 ARIMA/ETS 等高效预测**
 
-面向生产环境与基准测试的单变量时间序列预测 Python 库，提供 AutoARIMA、AutoETS、AutoCES、Theta 等自动建模工具，以及 ARIMA 家族、指数平滑、GARCH/ARCH、多季节性、稀疏/间歇需求与基线模型等模型集合；支持概率预测、置信区间、外生变量与异常检测，兼容 Spark、Dask、Ray 分布式执行，并采用 sklearn 风格的 .fit/.predict 接口。通过 pip 或 conda 安装。
+StatsForecast 提供一组广泛使用的单变量时间序列统计预测模型，包括自动 ARIMA、ETS、CES、Theta 与 MSTL，以及基准模型与 GARCH/ARCH、间歇性需求等模型族。开箱兼容 Spark、Dask、Ray 进行分布式计算，支持概率预测与置信区间、外生变量与静态协变量、异常检测，接口采用 sklearn 风格的 .fit/.predict。面向在生产环境做预测或基准测试的用户。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 自动预测工具（AutoARIMA/AutoETS/AutoCES/Theta 等）自动搜索参数并选模型
-- 概率预测、置信区间与外生变量支持
-- 兼容 Spark、Dask、Ray 分布式执行
-- 包含 GARCH/ARCH、间歇需求、基线等多类模型
+- 自动 ARIMA、ETS、CES、Theta、MSTL 等统计预测模型实现
+- 兼容 Spark、Dask、Ray 的分布式拟合
+- 概率预测、置信区间、外生变量与异常检测
+- sklearn 风格 .fit/.predict 接口
 
 ## 适用场景
 
-- 对大量时间序列做生产环境预测
-- 为预测任务建立基准模型并评估
-- 检测时间序列异常
-- 处理带多重季节性或间歇性需求的数据
+- 对大规模单变量时间序列批量预测
+- 电力负荷、间歇性需求等业务场景预测
+- 时序异常检测
+- 为其他预测模型建立统计基准
 
 ## 场景标签
 
- · 领域:时间序列预测/数据科学
+ · 领域:数据科学/时序预测
 
 ## 证据(README 行号)
 
 > L19: **StatsForecast** offers a collection of widely used univariate time series forecasting models, including automatic
-> L58: * Fastest and most accurate implementations of `AutoARIMA`, `AutoETS`, `AutoCES`, `MSTL` and `Theta` in Python.
+> L54: Current Python alternatives for statistical models are slow, inaccurate and don't scale well. So we created a libra
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `9b3caf9b4def` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ed04a13d429b` · [字段定义](../../DATASET.md)*

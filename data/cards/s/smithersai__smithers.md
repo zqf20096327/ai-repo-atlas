@@ -2,9 +2,9 @@
 
 ⭐ 472 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/smithersai/smithers) · [官网](https://smithers.sh) · 组织维护
 
-**给开发者提供带构建缓存语义的持久化 TypeScript 编码代理工作流引擎**
+**为开发者构建可持久化、带构建缓存机制的 coding-agent 工作流引擎**
 
-基于 Effect 4 的 TypeScript 持久化工作流引擎，将编码代理任务声明为类型化 flow，先在内存中构建可打印的步骤图再执行；步骤通过 idempotencyKey、fileBoundary SHA-256 摘要、implementationVersion 等机制识别，输入未变化的已完成步骤在重跑或新增步骤时被复用。提供 smthrs CLI、@smthrs 平台与 flows 库、smithers-ci 增量 CI 工具，以及网页端 smithers.sh。需要 Node.js 22.19+ 与模型登录（Claude Code 或 Codex 账号）。面向希望在仓库中把 issue 转为可审查变更的开发者。
+基于 TypeScript 与 Effect 4 的持久化工作流引擎，将编码 agent 的执行封装为类型化 flow：先声明纯 schema 并在内存中生成可打印的步骤图，再逐步执行。步骤通过 idempotencyKey、fileBoundary 哈希与 implementationVersion 标识，上游输出未变化时下游步骤可复用，支持崩溃后恢复与流程修改后保留已完成步骤。提供 smthrs CLI、@smthrs/* npm 库、smithers-ci 增量 CI 工具及 smithers.sh 在线浏览应用，运行需 Node.js 22.19+。
 
 ## 筛选速览
 
@@ -13,32 +13,31 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 步骤按读取内容哈希识别，输入未变的已完成步骤可复用
-- 先构建纯声明式步骤计划图，再执行，避免直接花费 token
-- 提供 smithers-ci：追踪文件输入复用未变更检查并按历史 PR 排序失败概率
-- 支持在 Claude Code/Codex 等代理上通过 BYOA MCP 接入
+- 基于构建缓存思路的步骤复用：上游输出字节未变时保留已完成步骤
+- Plan-before-run 机制：先在内存生成步骤图，可打印预览
+- 提供 CLI、npm 库、增量 CI 工具（smithers-ci）与在线应用（smithers.sh）
+- human-in-the-loop：编辑与命令执行前请求确认
 
 ## 适用场景
 
-- 把仓库 issue 交给编码代理自动产出带测试的变更后人工审查
-- 编辑代理流程后仅重跑受影响的步骤而保留已完成工作
-- 为 TypeScript 仓库做增量 CI 并预测优先运行的检查
+- 将 issue 转为经过测试的代码变更供人工 review
+- 修改编码 agent 流程时保留未受影响的步骤结果
+- 对 TypeScript 仓库做增量 CI 检查与预测性失败排序
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L22: Smithers runs coding-agent backpressure as a typed **flow** on Effect 4 built around two choices:
-> L45: Run a coding agent in a repository you already have. You need Node.js 26.15.1 or later and a model login.
 > L157: Smithers (`smithersai/smithers`, smithers.sh) is the general-purpose core of the `smithersai/*` ecosystem: durable
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0d000c7829af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `976e655030c9` · [字段定义](../../DATASET.md)*

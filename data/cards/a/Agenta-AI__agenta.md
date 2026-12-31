@@ -1,10 +1,10 @@
 # Agenta-AI/agenta
 
-⭐ 5,025 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Agenta-AI/agenta) · [官网](http://www.agenta.ai) · 组织维护 · 中文 README
+⭐ 5,025 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Agenta-AI/agenta) · [官网](http://www.agenta.ai) · 组织维护
 
-**团队协作构建与运行 AI agent 的开源工作区**
+**团队构建与运行 AI agent 的开源工作区**
 
-Agenta 是一个开源工作区，用户通过对话构建可自动执行工作的 agent，并与团队共享。关键机制包括：多用户与角色权限管理、每个 agent 的独立沙箱与工具读写权限控制、按计划或事件触发的自动化运行、每次运行的追踪与成本记录，以及 agent 的记忆与自建技能。agent 可在 Web 应用或 Slack、Telegram、WhatsApp Business 中使用，支持自托管，MIT 许可。README 未给出本地完整安装命令，提供 Cloud 试用与通过 npx 安装自托管技能的引导路径。
+开源的 agent 工作区：用户通过聊天描述工作来构建专用 agent，连接 Slack、Telegram、WhatsApp Business 等渠道，并支持定时或事件触发的自动化运行。关键机制包括每 agent 的工具权限控制、会话级沙箱隔离、运行轨迹与成本追踪、agent 间互调与技能库管理。可通过模型订阅（Claude/ChatGPT）计费或接入托管/自托管模型（含 Ollama）。支持云端使用或自托管，MIT 许可，面向技术与非技术团队成员协作。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Agenta 是一个开源工作区，用户通过对话构建可自动执行工作�
 
 ## 能力要点
 
-- 通过对话构建 agent，支持 Slack/Telegram/WhatsApp 多渠道使用
-- 定时与事件触发的自动化，运行历史与成本追踪
-- 每 agent 独立沙箱、模型凭证隔离、逐 agent 工具权限控制
-- 通过 MCP 与 Composio 连接 1,000+ 应用，支持 Ollama 自托管模型
+- 通过聊天构建 agent，支持 Slack/Telegram/WhatsApp 渠道交互
+- 定时与事件触发的自动化运行，附运行历史与轨迹审计
+- 每 agent 独立沙箱与工具读写权限控制，模型凭据对 agent 不可见
+- MCP 与 Composio 集成（1,000+ 应用），agent 可自建技能与互调协作
 
 ## 适用场景
 
-- 为 IT 运维、销售、HR 等团队工作构建共享的自动化 agent
-- 让 agent 在 Slack 中响应团队与客户的请求
-- 将周期性工作（如竞品追踪、线索筛选）配置为定时自动化
-- 自托管并用自己的模型运行团队 agent 平台
+- 为 IT 运维、GTM、HR、法务等团队构建共享的自动化 agent
+- 让 agent 在 Slack 等团队聊天工具中被直接使用
+- 定时执行竞品追踪、销售线索调研等周期性工作
+- 自托管并使用自有模型与数据运行 agent
 
 ## 场景标签
 
-`工作流自动化` `LLM 可观测性` `Agent 框架` · 领域:Agent 开发
+`工作流自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L59: Agenta is an open-source workspace where you build specialized agents that automate and augment your work.
-> L123: **Integrations.** Connect your agents through MCP, or to more than 1,000 apps through Composio, including Gmail, S
+> L103: 3. **Controllable, with you in the loop.** You set exact permissions per agent: which tools it can use, and whethe
 > L166: These coding agents provide the execution layer that plans work and uses tools. Agenta adds the shared workspace a
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `c5066ac6a19a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `aae96a83c036` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,626 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Mag1cFall/AIStudio2API) · 个人维护 · 中文 README
 
-**把 Google AI Studio 网页协议反代成多协议兼容 API 的代理服务**
+**把 Google AI Studio 网页反代成 OpenAI/Anthropic/Gemini 兼容 API**
 
-基于 Go 的代理服务，将 Google AI Studio（Playground 与 Build）网页协议转换为 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 与 Gemini GenerateContent 四套兼容 API。提供网页管理端与桌面版，支持多账户轮询、实时模型目录发现、函数调用、TTS、图片与视频生成、Deep Research 等能力。通过 SpiderMonkey 或 Camoufox 生成官方 WAA proof，账户经浏览器登录或 Cookie 导入；README 提示 -build 模型存在系统提示词注入与账户风控风险。
+基于 Go 的代理服务，将 AI Studio Playground 生成通道与 Build 代码助手对话转换为 OpenAI Chat Completions、Responses、Anthropic Messages、Gemini GenerateContent 四套兼容接口。通过 Camoufox 或进程内 SpiderMonkey 生成官方 WAA proof，支持多账户并发轮询、实时模型目录发现、函数调用、流式输出、TTS/图片/视频生成与文件上传。提供网页管理端与 Windows/macOS/Linux 桌面版、安卓 Termux 运行；Build 通道默认关闭，使用带系统提示词注入的 -build 模型有账户风控风险。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四套 API 协议兼容：OpenAI Chat Completions/Responses、Anthropic Messages、Gemini GenerateContent
-- 多账户高并发，按权益与实时模型目录轮询调度
-- 双 WAA 后端：进程内 SpiderMonkey 或 Camoufox，无需启动常规浏览器
-- 网页管理端支持账户、用量、日志、模型目录与多语言界面
+- 四套 API 协议兼容：OpenAI、Responses、Anthropic Messages、Gemini
+- 多账户高并发，识别 Free/Pro/Ultra/Plus 权益并轮询
+- SpiderMonkey 与 Camoufox 双 WAA 后端，含反指纹固定
+- 支持 Claude Code、Codex 等客户端的文件读写工具调用与联网搜索
 
 ## 适用场景
 
-- 把 AI Studio 账户的模型接入 Claude Code、Codex 等 Agent 客户端
-- 为 SillyTavern 等前端提供 OpenAI 兼容接口
-- 在本地或 Termux 安卓环境自托管 API 网关
+- 让只支持 OpenAI/Anthropic/Gemini 接口的客户端接入 AI Studio 账户
+- 在 Claude Code、Codex 等 Agent 客户端中使用 Google 模型
+- 管理多个 Google 账户的请求额度与用量统计
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `17c57207568a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `833680cda236` · [字段定义](../../DATASET.md)*

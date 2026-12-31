@@ -2,9 +2,9 @@
 
 ⭐ 5,178 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Javis603/token-monitor) · [官网](http://javis-ai.com/token-monitor/) · 个人维护 · 中文 README
 
-**给多设备开发者的 AI 编码工具 Token 用量与成本监控桌面应用**
+**给多设备开发者的 AI 编码工具 token 用量与额度监控桌面应用**
 
-本地优先的桌面应用，读取各 AI 编码工具在本机的日志与数据库，汇总展示 59+ 工具（Claude Code、Codex、Cursor 等）的 token 用量、费用、额度窗口与会话明细，支持按工具/设备/模型/项目/会话拆分。单设备无需服务器即可运行；多设备通过自托管 hub（Node CLI 或 Cloudflare Worker）经 SSE 近实时同步。以 Homebrew Cask、GitHub Releases 安装包和 npm CLI 提供，附实验性插件 API。
+本地优先的桌面应用：读取本机上各 AI 编码工具的日志与数据库，汇总展示 token 用量、费用、额度窗口、会话明细，并按工具、设备、模型、项目拆分；多设备通过自建 hub（SSE 推送）、iCloud 或 Cloudflare Worker 同步。提供菜单栏/刘海/屏幕边缘/浮动气泡/widget 多种展示面、CLI、CSV/JSON 导出与 headless agent。支持 macOS/Windows/Linux，隐私声明称提示词与源码不上传。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取本地日志追踪 59+ AI 编码工具的 token 用量、成本与额度
-- 多设备实时同步，支持自托管 hub（Node CLI / Cloudflare Worker）
-- 多种界面形态：MacBook 刘海面板、屏幕边缘停靠、菜单栏、悬浮气泡、原生 macOS 小组件
-- 本地归档已删除会话的用量历史，导出 CSV/JSON
+- 覆盖 60+ AI 编码工具的用量读取与额度检测（会话/日/周/计费窗口）
+- 实时多设备同步：in-widget hub、Node CLI hub 或 Cloudflare Worker
+- 多展示面：刘海面板、Edge Dock、菜单栏、浮动气泡、macOS 原生 widget
+- 本地归档已删除会话的用量，支持 CSV/JSON 导出
 
 ## 适用场景
 
-- 在多台机器上统一查看各 AI 编码工具的用量与额度
-- 监控多个账户的订阅额度消耗与重置时间
-- 按项目、模型、会话统计 token 花费并导出分析
+- 在多台机器上统一查看各 AI 编码工具的 token 消耗与费用
+- 监控 Claude Code、Codex 等账户的额度窗口与重置时间
+- 把服务器/SSH/WSL 上的用量汇总到桌面仪表盘
+- 导出用量数据供表格或 Grafana 分析
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 用量监控
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L7:  One live dashboard for every AI coding tool, synced across every machine.
-> L22: A desktop app that shows live token usage and AI Tool Limits across 59+ AI coding tools — Claude Code, Codex, Curso
-> L131: Most usage monitors are useful on the machine they run on. Token Monitor is built for multi-device work: each devi
+> L22: A desktop app that shows live token usage and AI Tool Limits across 60+ AI coding tools — Claude Code, Codex, Curso
+> L26: Token usage, AI Tool Limits and session details from the AI coding tools and providers you already use:
+> L132: Most usage monitors are useful on the machine they run on. Token Monitor is built for multi-device work: each devi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5494ed9423d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ec5a91c58ab1` · [字段定义](../../DATASET.md)*

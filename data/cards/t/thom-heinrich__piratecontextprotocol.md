@@ -2,9 +2,9 @@
 
 ⭐ 2,078 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/thom-heinrich/piratecontextprotocol) · [官网](https://pcp.cx/) · 个人维护
 
-**给免费网页聊天机器人接入本机数据与操作的开源链接协议及桌面应用**
+**用 HTTPS 链接把聊天机器人连接到你可控数据与操作的开源协议**
 
-包含两部分：PCP 开源协议与 Freebotter 桌面应用（macOS/Windows/Linux）。协议通过普通 HTTPS 链接将 AI agent 连到用户自己的应用、API 或服务器，聊天端无需插件或 API key；首页用 NEXT/HELP 等超媒体动作描述可用数据与操作，服务器在每次请求时校验权限，链接可随时撤销。桌面应用提供 Memory、Projects、Computer use、FileShare 等功能，支持 Docker 与源码安装，含参考服务器与 MCP 映射编辑器。
+Pirate Context Protocol 是一个开源协议及参考服务器，通过普通 HTTPS 链接把 AI agent 连接到用户自己的应用、API 或服务器，聊天侧无需插件或 API key。首页展示可用数据与操作，服务器在每次请求时校验权限，agent 跟随 NEXT/HELP 动作构建请求，链接可随时撤销。配套 Freebotter 桌面应用提供 Memory、Projects、FileShare、Computer use（终端/屏幕共享）等共享功能；支持与 MCP 互操作，可编辑 MCP 服务器映射。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 通过 HTTPS 链接接入，聊天端无需插件或 API key，免费账号甚至访客模式可用
-- 每次请求服务端校验权限，链接可随时撤销
-- 支持 MCP 结果映射与 MCP 中继（提案）
-- 原子本地批次写入、dry run、版本检查与回执
+- 通过 HTTPS 链接连接 agent 与自有应用，聊天侧无需插件或 API key
+- 服务器在每次调用时校验权限，链接可随时撤销
+- 提供 pcp cockpit 仪表盘管理应用、创建 agent 链接与访问控制
+- 支持 MCP 服务器字段映射与 PCP/MCP 对接
 
 ## 适用场景
 
-- 让网页聊天机器人读取本机文件、内存笔记并执行命令
-- 把自有 API/服务器数据以受控链接暴露给 AI agent
-- 在多个网页聊天之间通过临时只读链接交接记录
+- 让网页聊天机器人读取我电脑上的文件、记忆和项目笔记
+- 把自有 API 的数据通过可撤销链接分享给 AI agent
+- 在多个网页聊天之间通过只读链接交接已验证的记录
 
 ## 场景标签
 
-`GUI 自动化` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L63: PCP is the open protocol behind Freebotter. You can use it to connect an AI agent to your own app, API or server th
 > L142: **PCP** is for application owners who want to share access with a web-enabled agent. **Model Context Protocol (MCP
+> L100: Freebotter is the desktop app for PCP. Choose **Memory → Share memory** to give a trusted chat temporary read and 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1c84b53d7195` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `54df62e48835` · [字段定义](../../DATASET.md)*

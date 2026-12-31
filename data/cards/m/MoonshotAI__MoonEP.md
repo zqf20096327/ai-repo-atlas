@@ -2,9 +2,9 @@
 
 ⭐ 1,230 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/MoonshotAI/MoonEP) · 组织维护
 
-**MoE 专家并行通信库：通过动态冗余专家保持 token 负载均衡**
+**MoE 模型专家并行通信库：复制繁忙专家均衡 GPU 负载**
 
-面向 MoE 训练/推理框架开发者的专家并行（EP）通信库。核心机制：每个 rank 固定处理 S×K 个 token，由 GPU 规划内核在线从路由输出挑选少量冗余专家并在专家计算前预取权重，反向传播时把冗余专家梯度归约回宿主 rank；采用零拷贝与静态形状，消除逐层 host 同步。提供 Python Buffer API（dispatch/combine/prefetch_weight/reduce_grad），需 NVIDIA GPU 与 NVLink 多卡环境，pip install -e . 源码构建并运行测试。
+面向混合专家（MoE）模型的专家并行通信库，通过跨 GPU 复制繁忙专家来均衡各 rank 的工作量，默认每个 rank 处理精确的 S×K 行。提供 Buffer/ExpertPool/ExpertSpec Python API 用于 dispatch 与 combine，支持多域 RDMA、动态 per-rank token 配额、MXFP8 dispatch 与 CUDA Graph 场景下的配额更新。依赖 Linux、CUDA-enabled PyTorch、CUDA 13 工具包与 NCCL 2.32.3，在 NVLink GPU 上运行，基准测试与 DeepEP 对比。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每 rank 恒定处理 S×K token，任意路由倾斜下负载均衡
-- 在线 GPU 规划内核 + 冗余专家权重预取与梯度归约
-- 零拷贝与静态形状，消除逐层 MoE host 同步与内存碎片
-- 提供 dispatch/combine/prefetch_weight/reduce_grad 的 Python API，支持异步执行
+- 跨 GPU 复制繁忙专家以均衡工作负载
+- ExpertPool 接口与 per-rank token 配额，可在不重建 buffer/CUDA Graph 的情况下逐步更新
+- 支持多域 RDMA、MXFP8 dispatch 及不能被 EP size 整除的专家数
+- 另开源面向 PPU 设备的 MoonEP-PPU 版本
 
 ## 适用场景
 
-- 为 MoE 训练框架集成负载均衡的专家并行通信
-- 在路由高度倾斜场景下避免 OOM 与迭代时间退化
-- 对比/替换现有 EP 通信方案（如 DeepEP）做基准测试
+- MoE 大模型训练中缓解路由不均衡导致的负载倾斜
+- 异构 GPU 集群中按性能给不同 rank 分配不同 token 配额
+- 在自己的 NVLink 环境中复现并测量专家并行通信性能
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: MoonEP is an Expert Parallelism communication library that keeps token loads perfectly balanced across ranks via dyn
-> L7: 1. **Perfect balance**: every rank receives exactly `S × K` tokens, no matter how skewed the routing is. A small num
+> L3: MoonEP is a communication library for expert parallelism in mixture-of-experts
+> L4: (MoE) models. It replicates busy experts across GPUs to balance the work.
+> L31: Start with Linux, CUDA-enabled PyTorch and the CUDA 13 toolkit. From the
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `fd743e12d582` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f67eec132c9e` · [字段定义](../../DATASET.md)*

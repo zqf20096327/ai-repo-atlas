@@ -2,9 +2,9 @@
 
 ⭐ 3,888 · HTML · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ForceInjection/AI-fundamentals) · [官网](https://forceinjection.github.io) · 个人维护 · 中文 README
 
-**面向 AI 工程师的 GPU/CUDA/大模型基础设施学习资源集**
+**面向 AI 工程师的 AI 基础设施与 GPU/CUDA 学习资源集合**
 
-以文章合集形式组织的 AI 基础设施学习仓库，按六条主题线分章：硬件架构与互连、集群运维与 NCCL 通信、Kubernetes 云原生 AI 平台、CUDA/TileLang/昇腾 NPU 异构编程、LLM 应用开发与机器学习基础、LLM 理论。内容含深度求索 3FS、HAMi、vLLM 等项目的源码级拆解文章，并提供 11 处可运行 Demo 的总索引。适用人群为 AI 工程师、系统架构师与 GPU 编程开发者；本仓库为文档与教程集合，不含可安装的软件产品。
+以中文技术文章为主的学习资源仓库，按硬件互连、集群运维、云原生平台、CUDA/异构编程、LLM 应用开发、机器学习基础、LLM 理论等章节组织，含 11 处可运行 Demo 的索引。内容覆盖 PCIe/NVLink、NCCL、Kubernetes GPU 调度、GPU 虚拟化（HAMi）、TileLang/Triton 手搓 kernel 实测、昇腾 CANN 编程、LangGraph/Spring AI 等。本身不提供软件产品，不产出模型结果，属于教程与文章聚合。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- 六大主题线覆盖硬件架构、集群运维、云原生、异构编程、LLM 开发与理论
-- 2026 年度足迹记录 727 篇新增文章与 796 次提交
-- 全仓库 11 处可运行 Demo 并附依赖要求与验证状态索引
-- 含昇腾 NPU/CANN 端到端实战（RAG、LLM 推理、LoRA 微调）
+- 覆盖硬件到应用的 AI 基础设施技术栈学习路径
+- 11 处可运行 Demo 总索引（含依赖与验证状态）
+- 含手搓 FlashAttention/GEMM 的 CUDA 实测系列
+- 提供 Kueue/HAMi 等 GPU 资源管理专题
 
 ## 适用场景
 
-- 系统学习 GPU 架构、CUDA 编程与 NCCL 通信
-- 搭建 Kubernetes 上的大模型推理与 GPU 资源管理平台前查资料
-- 入门昇腾 NPU 与 CANN 软件栈开发
-- 补充机器学习数学基础与经典教材路径
+- 系统学习 GPU 架构与 CUDA 编程
+- 搭建 Kubernetes AI 集群前查阅调度与存储方案
+- 了解 NPU/昇腾工具链的开发入门
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: 本仓库是一个全面的人工智能基础设施（AI Infrastructure）学习资源集合，涵盖从硬件基础到高级应用的完整技术栈。内容包括 GPU 架构与编程、CUDA 开发、大语言模型、AI 系统设计、性能优化、企业级部署等核心领域，旨
-> L7: > - **适用人群**：AI 工程师、系统架构师、GPU 编程开发者、大模型应用开发者、技术研究人员。
 > L9: > - **想直接跑代码？** 全仓库 11 处可运行 Demo 的总索引见 **Demos 总索引**——含依赖要求、对应文章与验证状态。
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b324e52dbc5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8df30cced83c` · [字段定义](../../DATASET.md)*

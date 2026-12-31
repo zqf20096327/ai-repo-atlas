@@ -2,9 +2,9 @@
 
 ⭐ 2,814 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/boxlite-ai/boxlite) · [官网](https://boxlite.ai/) · 组织维护 · 中文 README
 
-**给 AI Agent 提供硬件隔离微虚拟机沙箱的嵌入式运行时**
+**给 AI agent 提供隔离 microVM 沙箱执行环境的嵌入库**
 
-用 Rust 编写的 micro-VM 运行时，为 AI Agent 提供硬件隔离的沙箱执行环境：每个 Box 是带独立内核的 micro-VM，可运行任意 OCI 镜像，支持跨轮次持久化（保留安装的包与文件）。以库形式嵌入应用（无守护进程、免 root），也可作为 CLI 工具单命令运行，或以 REST 服务与多租户云形态部署到 AWS/GCP。提供 Python/Node.js/Go/Rust/C 五种 SDK，默认开启遥测，可通过 BOXLITE_TELEMETRY=off 关闭。
+BoxLite 以硬件隔离 micro-VM（Box）为单元，运行任意 OCI 镜像，为 agent 提供可持久化的代码执行环境：agent 可安装包、写文件并跨轮次恢复状态。四种使用形态：作为库嵌入应用（Python/Node/Go/Rust/C）、单命令 CLI 运行、REST 服务模式、以及部署到自有 AWS/GCP 账户构建 agentic cloud。内置 egress 白名单、secret 注入等网络控制，需 KVM/Hypervisor.framework 支持硬件虚拟化。默认开启使用量上报，需显式设置环境变量关闭。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每个 Box 硬件隔离 micro-VM（KVM/Hypervisor.framework），独立内核
-- 可嵌入为库使用，无守护进程、免 root；也提供 CLI、REST API 与五种语言 SDK
-- 运行任意 OCI 镜像，支持 Box 状态持久化、QCOW2 磁盘、克隆与导入导出
-- egress allow-list 网络限制与宿主代理层密钥注入
+- 以库形式嵌入（Python/Node.js/Go/Rust/C），无需守护进程与 root 权限
+- 运行任意 OCI 镜像，Box 状态跨停止/重启持久化
+- egress 白名单与 host 代理层的 secret 注入
+- 可部署至自有 AWS/GCP 账户，多 agent 框架已提供集成
 
 ## 适用场景
 
-- 为 Agent 框架提供代码执行沙箱，运行 Agent 生成的命令与文件编辑
-- 本地笔记本或云端部署隔离执行环境
-- 在自有 AWS/GCP 账户中搭建多租户 Agent 执行云
+- 给 AI agent 提供隔离的代码执行沙箱
+- 在本地笔记本或自建云上运行 agent 的工作负载
+- 为多租户场景部署带共享控制平面的 VM 集群
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L11:  The compute substrate for AI agents — light enough to embed on your laptop, elastic enough to power an agentic clo
-> L149: - **Pydantic AI** — `BoxLiteSandbox` runs agent commands and file edits in a local micro-VM
+> L140: |**Isolation & security**|a hardware-virtualized VM per box (KVM / Hypervisor.framework) · OS sandbox (seccomp / s
+> L151: - **Pydantic AI** — `BoxLiteSandbox` runs agent commands and file edits in a local micro-VM
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `62aac270398e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5b7a6b160a56` · [字段定义](../../DATASET.md)*

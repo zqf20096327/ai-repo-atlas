@@ -1,10 +1,10 @@
 # Crokily/pi-durable-bot
 
-⭐ 498 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Crokily/pi-durable-bot) · [官网](https://pots.sh) · 个人维护
+⭐ 498 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Crokily/pi-durable-bot) · [官网](https://pots.sh) · 个人维护 · 中文 README
 
-**把个人 AI agent 装进你已在用的聊天应用的机器人**
+**开源个人 agent，接入你已有的聊天软件与订阅运行**
 
-基于 pi-durable 构建的开源个人 agent 机器人（MIT 许可），运行在用户自己的 macOS/Linux/Windows 机器上，通过 Slack、Discord、Telegram、飞书/Lark、微信、邮件等渠道收发消息，Telegram/QQ 等部分渠道为预览或规划中。用户用已有订阅（ChatGPT/Claude/Grok/Kimi 等）、40+ 提供商的 API key 或本地模型登录。机制上采用 code mode：agent 获得少量通用工具并自行编写脚本执行；支持跨渠道统一记忆、崩溃后恢复、后台子任务、以及按职责判断是否响应的 judge 分类器。需 Node 24+，可用 Claude Code/Codex/Cursor 辅助安装。
+运行在用户自己机器上的个人 AI agent（Pots），通过 Slack、Discord、Telegram、飞书、微信、邮件等渠道收发消息，并用已有订阅登录、API key 或本地模型驱动。机制上以 code mode 为核心：agent 获得少量通用工具后自写脚本完成任务，支持崩溃续跑、跨渠道共享记忆、后台子 agent 分工、judge 分类器决定是否回应，以及需要人工步骤时向用户手机发送一次性链接。MIT 许可，Node 24+，支持 macOS/Linux/Windows。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- code mode：agent 用 read/write/bash/screen 等通用工具自写脚本完成任务
-- 多渠道适配器架构：新平台只需一个 adapter，跨渠道共享一份记忆
-- 本地 SQLite 消息日志，可用 SQL 读取全部上下文
-- 崩溃恢复、后台 worker、judge 分类器控制唤醒
+- 接入 Slack、Discord、Telegram、飞书/Lark、微信、邮件等渠道，一个 bot 多渠道共享记忆
+- code mode：agent 自写 JavaScript 脚本调用工具与 MCP 工具并在沙箱执行
+- 订阅登录、40+ 提供商 API key、OpenAI 兼容端点或本地模型（Ollama/LM Studio/llama.cpp）皆可驱动
+- 崩溃续跑、定时唤醒、后台子 agent，judge 分类器过滤群聊消息
 
 ## 适用场景
 
-- 在手机聊天应用里派活给 agent，让它在你的电脑上执行并汇报
-- 在 Slack 群里当同事，只在相关消息出现时响应
-- 定时巡检网页价格、跟进事项等例行任务
+- 在手机聊天软件里给 agent 派活，让它自主完成并只在需要时通知我
+- 让 bot 监控群聊，只在与职责相关时出面处理
+- 在本地机器上运行 agent，数据不出本机
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L9: The full personal agent, right inside the chat apps you already use,
-> L89: **Any model.** Log in once with a subscription you already pay for, use an API key from any of the 40+ providers pi
 > L130: This is **code mode**: the agent gets a few general tools (`read`, `write`, `edit`, `bash`, `grep`, `find`, `scree
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `2735469ffa85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d5c89ba1b8dc` · [字段定义](../../DATASET.md)*

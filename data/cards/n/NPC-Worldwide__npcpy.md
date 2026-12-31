@@ -4,7 +4,7 @@
 
 **多模态 LLM、Agent 与知识图谱研发的 Python 库**
 
-提供面向多模态语言模型、Agent 与知识图谱研发的基础原语：NPC 人格定义、Agent/ToolAgent/CodingAgent 类、NPCArray 多智能体辩论与 Team 编排，支持 .npc/.jinx/team.ctx 文件格式与 MCP 服务器接入。LLM 调用支持本地（llama.cpp、LM Studio、ollama、omlx）与云提供商，Decision 模块返回带概率的类型化决策，知识图谱提供 sleep/dream 生命周期函数，可用 Flask 起服务。以 pip 包形式分发。
+npcpy 为多模态语言模型、代理式 AI 与知识图谱的研发提供基础原语：NPC/Agent/ToolAgent/CodingAgent 类、NPCArray 多代理辩论与并行执行、基于 .npc/.jinx/team.ctx 文件的团队编排、MCP 服务器接入、知识图谱休眠/演化生命周期函数，以及返回类型化决策结果的 decision 模块。支持本地推理后端与云提供商，可经 Flask 提供服务。通过 pip 安装，面向构建 AI 应用与多代理系统的研究与开发人员。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- NPC/Agent/ToolAgent/CodingAgent 多层 Agent 抽象与 Team 编排
-- 支持 llama.cpp、LM Studio、ollama、omlx 本地后端及多家云提供商
-- .npc/.jinx/team.ctx 文件定义团队，可直接执行，支持 MCP 服务器接入
-- Decision 模块返回 choice/noul/score 及置信度的统一结构
+- NPC/Agent/ToolAgent/CodingAgent 与多代理 Team/NPCArray 编排
+- get_decision_response 返回 choice/noul/score 类型化答案与置信度
+- 知识图谱 kg_initial/kg_evolve/kg_sleep/kg_dream 生命周期函数
+- .npc/.jinx/team.ctx 文件格式与 MCP 服务器集成
 
 ## 适用场景
 
-- 构建多智能体团队并编排任务委派
-- 用本地模型快速试验带工具调用的 Agent
-- 通过 MCP 服务器为团队扩展外部工具能力
-- 获取带概率与置信度的结构化决策结果
+- 搭建多代理团队并用文件定义角色与工作流
+- 在本地后端上快速试验类型化决策调用
+- 接入 MCP 服务器为代理扩展外部工具
+- 构建并演化知识图谱用于研究项目
 
 ## 场景标签
 
-`多智能体` `知识图谱` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` `知识图谱` `多模态` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: `npcpy` is a library that provides key primitives for research and development with multimodal language models, age
 > L131: ### Agent with tools
-> L194: ### Knowledge Graph with Sleep/Dream Lifecycle
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `fb943d3b7295` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `615d825fce32` · [字段定义](../../DATASET.md)*

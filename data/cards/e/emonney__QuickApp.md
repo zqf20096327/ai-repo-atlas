@@ -2,9 +2,9 @@
 
 ⭐ 1,352 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/emonney/QuickApp) · [官网](https://www.ebenmonney.com/quickapp) · 个人维护
 
-**给 AI 辅助开发者的 Angular/ASP.NET Core 安全全栈模板**
+**供 AI 安全扩展的全栈开发模板：Angular + ASP.NET Core 脚手架**
 
-Angular 22 + ASP.NET Core 10 的项目模板：预置 OpenIddict/JWT 认证、角色与权限管理、集中错误处理与统一分层结构（BaseEntity/BaseApiController 等模式），并附带 ai-rules/AI_RULES.md 规则文件和提示词编写指南，供 ChatGPT、Copilot、Cursor 等 AI 工具在既有约定内扩展功能。安装需 .NET 10 SDK、Node.js 与 SQL Server；提供 git clone、Visual Studio 模板两种获取方式；另有同作者的 NetForge 模板可对比选择。
+一个 Angular 22 + ASP.NET Core 10 的全栈起始项目，预置 JWT/OAuth2 认证（OpenIddict）、角色与权限管理、集中式错误处理与统一代码结构，附 ai-rules/AI_RULES.md 规则文件供 AI 工具在提示词中引用。定位为让 ChatGPT/Copilot/Claude/Cursor 等工具在既有约束内填充业务功能。安装需 .NET 10 SDK、Node.js 与 SQL Server（开发可用 LocalDB），支持 git clone 或 Visual Studio 模板两种方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Angular 22 + ASP.NET Core 10 的项目模板：预置 OpenIddict/JWT 认证、�
 
 ## 能力要点
 
-- 预置 OpenIddict/OAuth2 JWT 认证与角色权限管理体系
-- 提供 ai-rules/AI_RULES.md 供 AI 工具引用的规则文件与提示词指南
-- BaseEntity/BaseApiController/EndpointBase 等显式扩展模式
-- 内置用户/角色管理前后台界面与默认账号
+- 内置 OpenIddict/OAuth2 JWT 认证与刷新令牌处理
+- 完整用户/角色 CRUD 与基于权限、策略、资源的授权体系
+- 附 ai-rules/AI_RULES.md 供 AI 提示词引用既有模式
+- Entity Framework Core Code First 迁移与审计跟踪
 
 ## 适用场景
 
-- 让 AI 工具在既有认证授权框架内生成 CRUD 功能
-- 快速搭建带用户权限管理的 Angular + .NET 管理类应用
-- 团队需要一个结构统一、便于 AI 提示词遵循的全栈起点
+- 用 AI 工具加速全栈开发时保证认证与授权逻辑不出错
+- 团队需要可预期的架构结构来启动企业项目
+- 以既有 CRUD 模式为基础让 AI 添加新实体与界面
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ Angular 22 + ASP.NET Core 10 的项目模板：预置 OpenIddict/JWT 认证、�
 ## 证据(README 行号)
 
 > L10: QuickApp is an opinionated Angular 22 + ASP.NET Core 10 starter that solves the *boring, fragile, and security-sens
-> L160: ### Option 2: Visual Studio Template
-> L213: ```
+> L165: - .NET 10 SDK
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `99df5f11cb3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a977f93b306e` · [字段定义](../../DATASET.md)*

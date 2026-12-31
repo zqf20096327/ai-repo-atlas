@@ -2,9 +2,9 @@
 
 ⭐ 4,302 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/cvg/Hierarchical-Localization) · 组织维护
 
-**分层视觉定位工具箱：结合图像检索与特征匹配的 6-DoF 定位**
+**视觉定位工具箱：研究者做 6-DoF 位姿估计与 SfM 重建**
 
-hloc 是用于 6-DoF 视觉定位的模块化工具箱，实现结合图像检索与特征匹配的分层定位方法。用户可用它复现多个室内外视觉定位基准的结果、用 SuperPoint+SuperGlue 运行 Structure-from-Motion 在自有数据上定位、评估自定义局部特征或检索方法，并实现和调试新的定位流水线。支持多种特征提取器（SuperPoint、DISK、D2-Net、SIFT、R2D2）、匹配器（SuperGlue、LightGlue、LoFTR 等）与检索模型（NetVLAD、AP-GeM 等）。通过 git clone + pip install -e 安装，自 v1.3 起依赖 pycolmap 而无需单独安装 COLMAP，另提供 Docker 镜像与 Colab 演示笔记本。
+hloc 是模块化视觉定位工具箱，实现 Hierarchical Localization，结合图像检索与特征匹配输出 6-DoF 位姿，并支持用 SuperPoint+SuperGlue 运行 Structure-from-Motion 为自有数据生成参考位姿。面向视觉定位研究者与开发者，提供多基准数据集 pipeline 脚本、可扩展的特征提取/匹配接口、日志与可视化调试工具。依赖 Python>=3.10、PyTorch>=2.0 与 pycolmap，v1.3 起不再需要安装 COLMAP。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ hloc 是用于 6-DoF 视觉定位的模块化工具箱，实现结合图像检�
 
 ## 能力要点
 
-- 分层定位流水线：特征提取→SfM 建图→检索→匹配→定位
-- 支持多种局部特征提取器、匹配器与图像检索模型
-- 通过继承 BaseModel 接口接入自定义特征/匹配器/检索方法
-- 提供 Aachen、InLoc、7-Scenes 等多数据集的现成流水线脚本
+- 支持多种特征提取器（SuperPoint/ALIKED/DISK/SIFT 等）与匹配器（SuperGlue/LightGlue/LoFTR）
+- 提供 Aachen、InLoc 等 7 个数据集的端到端 pipeline 脚本
+- 可插入自定义局部特征、匹配器与图像检索方法
+- 提供 Colab 在线 demo 与 Docker 镜像
 
 ## 适用场景
 
-- 在室内外基准数据集上复现与评估视觉定位结果
-- 用自己的图片集做 SfM 重建并定位新查询图像
-- 评估自己开发的局部特征或图像检索方法
-- 开发和调试新的视觉定位流水线
+- 在 Aachen/InLoc 等基准上复现视觉定位结果
+- 为自有图像数据集运行 SfM 重建并定位查询图像
+- 评测自研特征或检索方法在定位任务上的表现
+- 机器人/AR 场景中估计查询图像的相机位姿
 
 ## 场景标签
 
- · 领域:计算机视觉/定位与重建
+ · 领域:计算机视觉/三维定位
 
 ## 证据(README 行号)
 
 > L3: This is `hloc`, a modular toolbox for state-of-the-art 6-DoF visual localization. It implements Hierarchical Localiz
 > L8: - Run Structure-from-Motion with SuperPoint+SuperGlue to localize with your own datasets
+> L85: - Supported local feature extractors: SuperPoint, ALIKED, DISK, and SIFT / SOSNet / HardNet.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 mid · 依据 README sha `3364cd2c0da5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bf3022f5a992` · [字段定义](../../DATASET.md)*

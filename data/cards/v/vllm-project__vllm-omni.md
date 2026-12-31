@@ -2,9 +2,9 @@
 
 ⭐ 8,727 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/vllm-project/vllm-omni) · [官网](https://docs.vllm.ai/projects/vllm-omni) · 组织维护
 
-**面向全模态模型的推理服务框架，扩展 vLLM 的多模态生成能力**
+**全模态模型推理服务框架：扩展 vLLM 支持音视频图像生成**
 
-vLLM 官方社区发布的全模态模型服务框架，将 vLLM 原本面向文本自回归生成的设计扩展到文本、图像、音频、视频与动作数据的推理与服务。支持 Diffusion Transformer 等非自回归架构，提供流水线阶段并行执行、OmniConnector 阶段间解耦与动态资源分配、张量/流水线/数据/专家并行、流式输出、全双工实时语音输入输出及 OpenAI 兼容 API 服务。覆盖 Hugging Face 上的全模态、TTS、扩散、机器人策略模型。
+由 vLLM 社区发布的框架，将 vLLM 的服务能力从文本自回归生成扩展到全模态模型：支持文本、图像、音频、视频与动作数据处理，将支持范围扩展到扩散 Transformer（DiT）等非自回归架构。提供阶段流水线执行、OmniConnector 分离式部署与跨阶段资源分配、张量/流水线/数据/专家并行、流式输出、OpenAI 兼容 API 服务器和全双工实时服务。发布节奏与上游 vLLM 版本对齐，支持 CUDA/ROCm/NPU/XPU 等硬件。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ vLLM 官方社区发布的全模态模型服务框架，将 vLLM 原本面向文
 
 ## 能力要点
 
-- 统一运行时覆盖文本、音频、图像、视频与动作生成
-- 基于 OmniConnector 的全解耦架构与跨阶段动态资源分配
-- OpenAI 兼容 API 服务器与流式、全双工实时服务
-- 支持张量、流水线、数据、专家四种并行分布式推理
+- 扩展 vLLM 支持 DiT 等非自回归生成架构
+- 阶段流水线执行与 OmniConnector 全分离式部署
+- OpenAI 兼容 API 服务器与全双工实时音视频流服务
+- 支持张量/流水线/数据/专家并行分布式推理
 
 ## 适用场景
 
-- 为 Qwen3-Omni、MiniCPM-o 等全模态模型搭建推理服务
-- 部署 TTS、图像/视频扩散模型生成服务
-- 以 OpenAI 兼容 API 对外提供多模态生成接口
-- 服务机器人策略与动作生成模型
+- 为全模态模型搭建生产级推理服务
+- 部署 TTS、语音与图像/视频生成模型的 API 服务
+- 服务机器人策略与动作模型
+- 通过 Ray 多节点进行大规模分布式推理
 
 ## 场景标签
 
-`推理引擎` `多模态` · 领域:感知与多模态
+`推理引擎` `图像生成` `视频生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L19: - [2025/11] vLLM community officially released vllm-project/vllm-omni in order to support omni-modality models serv
-> L23: vLLM was originally designed to support large language models for text-based autoregressive generation tasks. vLLM-
-> L43: - OpenAI-compatible API server
+> L25: vLLM was originally designed to support large language models for text-based autoregressive generation tasks. vLLM-
+> L45: - OpenAI-compatible API server
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `979cab24d9ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ce1a6b5f3d8e` · [字段定义](../../DATASET.md)*

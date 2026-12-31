@@ -1,10 +1,10 @@
 # cosmicstack-labs/mercury-agent
 
-⭐ 4,400 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/cosmicstack-labs/mercury-agent) · [官网](https://mercuryagent.sh/) · 组织维护 · 中文 README
+⭐ 4,400 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/cosmicstack-labs/mercury-agent) · [官网](https://mercuryagent.sh/) · 组织维护
 
-**自托管个人 AI agent：多渠道触达，带权限与预算管控**
+**运行在本机的个人 AI agent：多渠道接入、权限管控、后台常驻**
 
-运行在用户自己电脑上的常驻 AI agent：可通过 CLI、桌面应用（Tauri）、iOS/Android 应用及 Telegram、WhatsApp、Discord、Slack、Signal 等渠道访问同一 agent 与记忆。工具覆盖文件、shell、git/GitHub、网页、Gmail/Drive/Docs、MCP 服务器；内置权限模式（Auto/Ask Me/Allow All）、提示注入防御、每日 token 预算、Second Brain 记忆（SQLite 存储）、定时 Bots 与调度看板。支持 15+ 模型提供商或 Mercury Cloud，支持自动回退。
+以独立二进制或 npm 安装、在本机后台常驻运行的 AI agent，通过桌面端（Tauri）、手机应用、终端及 Telegram/WhatsApp/Discord/Slack/Signal 等渠道访问同一 agent 与记忆。工具覆盖文件、shell、git/GitHub、网页、Gmail/Drive、MCP 与屏幕操作；每次动作经权限系统，含提示注入防御、shell 黑名单与每日 token 预算。本地 Second Brain 以 SQLite 存储，可查看、编辑、清除。MIT 许可，配置与密钥留在本地 ~/.mercury。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 三种权限模式与提示注入防御、shell 黑名单、SSRF 防护等常驻安全机制
-- 15+ 模型提供商接入，含自动回退、prompt caching 与每日 token 预算
-- Second Brain 本地记忆（SQLite），可查看、编辑、清除
-- 多渠道同一 agent：CLI、桌面、手机 QR 配对、聊天应用内置接入
+- 三种权限模式（Auto/Ask Me/Allow All）与提示注入防御
+- 15+ 模型提供方接入，含 fallback、prompt caching 与每日 token 预算
+- 后台服务常驻，多渠道（桌面/手机/终端/聊天应用）共享同一 agent 与记忆
+- Mercury Bots 持久化子 agent，支持定时任务与舰队协作
 
 ## 适用场景
 
-- 在自己电脑上运行一个 24/7 常驻、可从手机和聊天软件访问的个人 agent
-- 让 agent 操作文件、shell、git 并在测试通过后才报告完成
-- 通过定时 Bots 执行研究、写作等周期性任务并控制每日 token 开销
-- 接入 MCP 服务器、Google Workspace 等工具扩展 agent 能力
+- 在本机让 agent 代替我操作文件、shell 和 git 完成编码任务
+- 通过 Telegram/WhatsApp 在手机上继续电脑上的任务
+- 让带独立预算与权限的 Bot 定时执行研究、写作流水线
+- 接入自己的 API 密钥并控制每回复的成本
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` · 领域:Agent 开发
+`AI 助手` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L11:  Your own AI agent, running on your own computer, reachable from every screen you have.
-> L42: |🖥️ **Everywhere you are**|One agent, one memory, on **Mercury Desktop** (macOS, Windows, Linux), **iPhone and Andr
+> L43: |🛠️ **Does the work, not just the talking**|Files, shell, git and GitHub, the web, Gmail/Drive/Docs, MCP servers an
 > L47: |💸 **Your models, your budget**|15+ providers (Anthropic, OpenAI, Gemini, DeepSeek, Grok, Bedrock, OpenRouter, Olla
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ec117472e994` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6a7115125d0c` · [字段定义](../../DATASET.md)*

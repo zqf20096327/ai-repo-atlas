@@ -2,15 +2,15 @@
 
 ⭐ 150,082 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps) · [官网](https://x.com/Saboo_Shubham_) · 个人维护
 
-**AI Agent、技能与 RAG 应用开源模板合集，供开发者克隆使用**
+**面向开发者的 AI Agent/RAG 应用模板与技能合集清单**
 
-收录 100+ 个可直接克隆运行的 AI 应用模板，按 Agent Skills、编码 Agent 插件、独立应用、入门 Agent、常驻 Agent、多 Agent 团队、语音 Agent、生成式 UI、游戏 Agent、MCP Agent 与 RAG 等类别组织，另附 Google ADK 与 OpenAI Agents SDK 的 Python 教程。每个模板接入选定的模型服务商或本地模型，安装方式以 npx skills add 与 git clone 加 npm install 为主。仓库以 Apache-2.0 许可发布，模板每周更新。
+按类别组织的开源 AI 应用模板库：收录 agent skills、编码代理插件、入门级与常驻 agent、多智能体团队、语音 agent、生成式 UI、MCP agent、RAG 应用及框架教程，每类含条目简介。技能通过 npx 一条命令装入编码代理；独立应用（如 ExcaliFlow Live）经 git clone 后 npm install 运行，可选配置 Gemini API key。仓库以 Apache-2.0 发布，声明每周新增模板，并提供多语言 README 入口。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -27,25 +27,26 @@
 
 ## 能力要点
 
-- 100+ 个 AI Agent / RAG 应用模板，按 11 个类别组织
-- 一条命令安装的 Agent Skills（npx skills add）
-- 支持云端模型与本地模型（Ollama、Qwen、DeepSeek）
-- 附 Google ADK 与 OpenAI Agents SDK 教程
+- 按 10+ 类别组织的 agent skills、RAG、多智能体等模板条目
+- agent skills 可通过 npx 一条命令安装到编码代理
+- 含 Google ADK 与 OpenAI Agents SDK 两套分模块教程
+- README 提供包括中文在内的多语言版本
 
 ## 适用场景
 
-- 找现成模板学习如何构建多 Agent 系统与 RAG 应用
-- 给编码 Agent 安装技能或插件提升日常工作流
-- 用本地模型跑一套带引用校验的文档问答
+- 想找现成 agent 或 RAG 应用模板作起步参考
+- 给 Claude Code/Cursor 等编码代理添加技能
+- 按教程从零学习 agent 框架到多智能体系统
 
 ## 场景标签
 
-`多智能体` `RAG` `文档问答` `教程课程` · 领域:Agent 开发
+`Agent 框架` `多智能体` `RAG` `教程课程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: AI agents, skills, and RAG apps built with Gemini, OpenAI GPT, Claude, and open-source models.
 > L52: ### 🧩 Agent Skills
+> L82: ### 🌱 Starter AI Agents
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `eb6d405cc698` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8ab1d24f9fe3` · [字段定义](../../DATASET.md)*

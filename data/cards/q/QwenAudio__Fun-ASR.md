@@ -2,9 +2,9 @@
 
 ⭐ 1,655 · C · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/QwenAudio/Fun-ASR) · [官网](https://huggingface.co/spaces/FunAudioLLM/Fun-ASR-Nano) · 组织维护 · 中文 README
 
-**面向开发者的多语言语音识别模型库：本地/服务端转录**
+**为开发者提供多语言语音识别模型及多路径部署方案**
 
-阿里通义实验室 Fun-ASR 语音识别模型系列的使用与部署仓库：提供 Fun-ASR-Nano（中英日、7 种方言、26 种口音）与 MLT-Nano（31 种语言）两个 800M 参数检查点。支持三种部署路径——FunASR/Transformers 原生推理、vLLM 高吞吐批量与实时流式服务、llama.cpp/GGUF 无 GPU 无 Python 的 CPU 运行。输出 SRT/WebVTT/JSON 字幕与时间戳；说话人分离需另行组合 fsmn-vad 与 cam++ 模型，检查点本身不输出说话人标签。
+来自通义实验室的语音识别模型家族仓库：Fun-ASR-Nano 支持中文（含粤语及 7 大方言、26 种地方口音）、英语、日语，MLT-Nano 支持 31 种语言，参数量 800M。提供多条使用与部署路径：FunASR Python 包、原生 Hugging Face Transformers（5.17.0+）、llama.cpp/GGUF CPU 离线运行（无 GPU、无 Python）、vLLM 高吞吐批量与流式推理、WebSocket 实时服务，以及 Windows 桌面应用与 Colab 微调示例。支持 token 时间戳，说话人分离需组合独立的 fsmn-vad 与 cam++ 模型，检查点本身不输出说话人标签。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Fun-ASR-Nano 支持中文 7 大方言与 26 种区域口音，MLT-Nano 覆盖 31 种语言
-- 三种部署路径：FunASR/Transformers、vLLM 批量与流式、llama.cpp/GGUF 纯 CPU
-- token 级时间戳，可导出 SRT/WebVTT/JSON
-- 音乐背景歌词识别与远场高噪场景优化
+- 中文方言与地方口音覆盖：7 大方言、26 种区域口音，MLT 版本支持 31 种语言
+- 多条部署路径：FunASR、原生 Transformers、llama.cpp/GGUF CPU、vLLM、BentoML/OpenLLM 服务
+- CPU 可运行：本地转录无需上传音频，Windows 提供 Python 无依赖的 SRT 导出包
+- 原生 token 时间戳输出；音乐背景歌词识别
 
 ## 适用场景
 
-- 把录音/视频转成多语言字幕文件
-- CPU 或边缘设备上离线转录本地音频
-- vLLM 部署批量转录与实时 WebSocket 转写服务
-- 会议、车载等远场高噪场景的语音识别
+- 将会议录音或手机录音转为字幕（SRT/WebVTT）
+- 本地离线转录中文方言与地方口音语音
+- vLLM 批量处理大规模转录与实时字幕流式服务
+- 在 Colab CPU 上微调 LoRA 适配特定场景
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`语音识别` `微调` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5: Fun-ASR is a family of speech recognition models from Tongyi Lab. Use **Nano** for Chinese (including Cantonese), En
-> L54: |Fun-ASR-Nano (⭐ HF / Transformers · HF / FunASR)|Speech recognition supports Chinese, English, and Japanese. Chine
-> L132: ### Run on CPU / edge — llama.cpp / GGUF (no GPU, no Python)
+> L58: |Fun-ASR-Nano (⭐ HF / Transformers · HF / FunASR)|Speech recognition supports Chinese, English, and Japanese. Chine
+> L64: - **Production deployment** covers realtime WebSocket serving, native vLLM batch/streaming paths, and verified llam
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `09c55b5d3cab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3ceaa944a81f` · [字段定义](../../DATASET.md)*

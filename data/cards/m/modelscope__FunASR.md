@@ -2,9 +2,9 @@
 
 ⭐ 21,522 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/modelscope/FunASR) · [官网](https://www.funasr.com/) · 组织维护 · 中文 README
 
-**语音识别工具包：训练、推理、流式 ASR 与 OpenAI 兼容服务**
+**开源语音识别工具包：离线/流式/端侧 ASR 与说话人分馏管线**
 
-覆盖离线、流式与边缘部署的开源语音识别工具包，提供 VAD、标点、说话人分离、情感与音频事件模型的 pipeline。模型、checkpoint 与运行时可分离选择：Python AutoModel、vLLM 批量推理、llama.cpp/GGUF 单二进制 CPU 路径、WebSocket 实时转写与 OpenAI 兼容/MCP 服务。模型许可与工具包 MIT 许可分离；不同 checkpoint 语言覆盖各异，需自行在目标音频与硬件上测试。
+FunASR 是一个开源语音识别工具包，支持任务、checkpoint 与运行时分离选择：覆盖离线/流式 ASR、VAD、标点、说话人分馏、情感与音频事件识别，模型来源包括 Fun-ASR-Nano、SenseVoiceSmall、Paraformer 及 Qwen3-ASR、Whisper 等第三方 checkpoint。提供 Python AutoModel、CLI、OpenAI 兼容 HTTP 服务、vLLM 批量推理与 GGUF/llama.cpp 端侧路径；Windows 提供免 Python 的 exe 应用，浏览器内可离线转录并导出 SRT/VTT。模型许可与工具包 MIT 许可相互独立。
 
 ## 筛选速览
 
@@ -27,26 +27,27 @@
 
 ## 能力要点
 
-- 提供 ASR/VAD/标点/说话人分离等 pipeline 与训练支持
-- OpenAI 兼容 API 服务与 MCP Server 部署方式
-- llama.cpp/GGUF 路径支持 CPU 与边缘设备单二进制运行
-- Model Zoo 含多语言 ASR、情感识别、音频事件等模型
+- 同一工具包覆盖 ASR/VAD/标点/说话人分馏/情感/音频事件任务
+- OpenAI 兼容 API 服务（funasr-server）与 vLLM 批量推理路径
+- GGUF 端侧 checkpoint 经 llama.cpp 运行，Windows exe 免 Python
+- CLI 面向 Agent 设计，附 MCP Server 与 Open WebUI/Ollama 配合示例
 
 ## 适用场景
 
-- 把录音或视频批量转写成文字并生成 SRT 字幕
-- 部署本地流式实时转写 WebSocket 服务
-- 在无 GPU 的边缘设备上运行语音识别
-- 为语音 Agent 提供转写后端
+- 把中文/多语种录音批量转成带时间戳与说话人标签的 SRT 字幕
+- 在 CPU 或端侧离线部署语音转写服务
+- 为 voice agent / AI 客户端提供本地语音识别后端
+- 训练或微调自有标签的音频识别模型
 
 ## 场景标签
 
-`语音识别` `模型训练` · 领域:感知与多模态
+`语音识别` `微调` `推理引擎` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5:  Open-source speech recognition toolkit for offline, streaming and edge deployment.
-> L122: FunASR is a toolkit: choose the task, checkpoint, and runtime separately.
+> L128: FunASR is a toolkit: choose the task, checkpoint, and runtime separately.
+> L133: |Answer a predefined question about a clip|Qwen-Audio-Jev / Jev-Tiny|Local Python SDK (Tiny on CPU, either model o
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a10afe05f2e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ea1531cefa35` · [字段定义](../../DATASET.md)*

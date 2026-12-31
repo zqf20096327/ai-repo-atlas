@@ -1,10 +1,10 @@
 # nyldn/claude-octopus
 
-⭐ 4,628 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nyldn/claude-octopus) · [官网](https://reddit.com/r/ClaudeOctopus/) · 个人维护
+⭐ 4,628 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nyldn/claude-octopus) · [官网](https://reddit.com/r/ClaudeOctopus/) · 个人维护 · 中文 README
 
-**多模型共识门插件：给开发者的代码审查/交付加多 LLM 交叉验证**
+**给开发者用多模型共识审查代码与任务的多 LLM 编排插件**
 
-Claude Code 插件与跨宿主 CLI：将同一任务分发到多个模型家族（内置 Claude Code 宿主 + 12 个外部 provider 集成），收集带归因的判定并以 75% 共识门决定是否通过，覆盖代码审查、PR 门禁、多模型议事会、四阶段 Double Diamond 生命周期等 49 条命令、64 项技能。默认休眠，仅手动 /octo:* 调用；支持 budget/standard/premium 成本模式与花费上限。要求 Claude Code v2.1.346+、Node 20+ 与 Git。
+Claude Code 插件与跨宿主 CLI：将同一研究、设计或编码任务分发给 Claude、Codex、Antigravity 等 3 个以上模型家族并行处理，收集带归属的判定结果并施加 75% 共识门槛，在合并前标出模型间分歧。提供 49 个命令、64 个技能与 31 个角色，覆盖对抗式代码审查、多人格议事面板、Double Diamond 四阶段交付流程与 GitHub Actions PR 共识门。默认休眠、需显式调用，预算上限与 fail-closed 归属记录每次运行的 provider 贡献情况。
 
 ## 筛选速览
 
@@ -16,25 +16,24 @@ Claude Code 插件与跨宿主 CLI：将同一任务分发到多个模型家族�
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 3+ 模型家族并行派发与 75% 共识门，分歧直接呈现在报告中
-- fail-closed 归因：记录每个 provider 的贡献/降级/超时（octopus agent-summary）
-- GitHub Actions PR 共识门 Action，可设通过阈值
-- 31 个专家 persona、49 命令、64 技能，支持 hook-free 清单
+- 12 个外部 provider 集成加内置 Claude Code 宿主，75% 共识门槛标记分歧
+- 31 个角色、49 个命令、64 个技能，覆盖审查/议事/研究/安全审计等场景
+- GitHub Actions 多模型共识 PR 门，合并前要求多家族模型一致
+- octopus agent-summary 与 usage 提供 provider 贡献与花费记录
 
 ## 适用场景
 
-- 合并前让多个模型家族交叉审查 PR 并要求共识通过
-- 用多模型议事会做架构决策与技术选型
-- 按 Double Diamond 四阶段流程跑带共识门的完整开发任务
-- 对代码做多模型 OWASP 安全审计
+- 合并 PR 前用多个模型家族交叉审查代码
+- 用多模型议事面板对架构决策做对抗式讨论
+- 对关键任务跑完整 Double Diamond 流程并设共识与预算门槛
 
 ## 场景标签
 
-`代码审查` `多智能体` · 领域:Agent 开发
+`代码审查` `编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9dc9cf2d2df7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `7d9fc562a051` · [字段定义](../../DATASET.md)*

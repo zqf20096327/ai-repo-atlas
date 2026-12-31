@@ -2,9 +2,9 @@
 
 ⭐ 383 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/miantiao-me/ada) · [官网](https://ada.agi.li) · 个人维护
 
-**给开发者的无头编码 agent：CLI/CI/ACP 一体运行**
+**无头终端/编辑器/CI 编码 Agent，单一 Go 二进制**
 
-单个 Go 二进制的无头编码 agent：可从 ADE 经 ACP 启动、在 shell 中执行任务，或向 CI 作业流式输出 JSON 事件；由同一二进制统一管理会话、工具与权限，内置 MoeJS JavaScript 插件与 Codemode。默认模型为 deepseek/deepseek-flash，可用 DEEPSEEK_API_KEY 或 --model/--model provider/model 更换，支持会话中切换模型。安全机制包括 Landlock/Seatbelt 可选沙箱、diff 预览审批与权限规则、rewind 分支回溯，并支持并行/后台/git worktree 子 agent 及 MCP、skills、hooks 扩展。
+Ada 是一个面向终端、编辑器与 CI 的无头 AI Agent，以单个 Go 二进制分发，提供 CLI 与原生 Agent Client Protocol（ACP）支持。用户自选模型、工具与权限；通过 profile 控制工具访问（tiny 无工具、research 只读、coding 可编辑文件并运行命令），支持子代理、MCP、插件、钩子，并提供 Node.js、Python、Go SDK 与 HTTP 接口。安装覆盖 Homebrew、npm/npx/mise 与独立安装脚本，凭证经环境变量或 `ada login` 配置。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单 Go 二进制覆盖 CLI、CI JSON 事件流与 ACP v1/v2 编辑器接入
-- 接入 Anthropic、OpenAI、Gemini、DeepSeek、OpenRouter、Ollama、LM Studio 及 models.dev 上的提供商，支持会话中切换
-- 可选 Landlock (Linux)/Seatbelt (macOS) 沙箱与 diff 预览、权限规则、rewind 分支
-- 支持 MCP servers、skills、自定义命令、hooks 与 JavaScript 插件扩展
+- 单一 Go 二进制，含 CLI 与原生 ACP 支持
+- profile 分级控制工具权限（tiny/research/coding）
+- 支持 MCP、子代理、插件与钩子
+- 提供 Node.js、Python、Go SDK 与 HTTP 接口
 
 ## 适用场景
 
-- 在 CI 作业中以 JSON 事件流方式自动化运行编码任务
-- 从 shell 直接执行 agent 任务或接入 ADE 编辑器
-- 用 ChatGPT/Grok 订阅登录（ada login codex/grok）替代 API key 驱动 agent
+- 在终端让 Agent 排查 bug、修复并重跑失败的测试
+- 以只读模式审查最近的代码改动
+- 在 CI 流水线中无头运行 Agent 任务
+- 通过 ACP 在编辑器中接入该 Agent
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: Ada is a headless coding agent. Launch it from an ADE over ACP, run a task from your shell, or stream JSON events to
-> L59: - **Any model.** Anthropic, OpenAI, Gemini, DeepSeek, OpenRouter, Ollama, LM Studio, and every provider on models.d
-> L66: - **Automation.** Read a prompt from stdin, stream JSON events or connect an editor over ACP v1 or v2.
+> L3: Ada is a headless agent for your terminal, editor and CI. Ask it to trace a bug, compare documents or run tests. You
+> L59: - CLI, CI and ACP · Node.js, Python and Go SDKs · HTTP
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `74f336914a6f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e5647057ba61` · [字段定义](../../DATASET.md)*

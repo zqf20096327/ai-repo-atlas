@@ -4,7 +4,7 @@
 
 **让 MCP agent 通过 iPhone Mirroring 操作真实 iPhone 的 MCP 服务器**
 
-基于 macOS iPhone Mirroring 的 MCP 服务器，向 Claude、Codex、Cursor 等 MCP 客户端暴露 47 个工具（点击、输入、滑动、读屏、监听、run_steps），手机端无需安装任何东西。探索过的操作可固化为 SKILL.md 技能，并编译为无 LLM 参与的回放用于 CI。默认本地 OCR 读屏，可选模型视觉。默认只开放 15 个只读工具，支持 permissions.json、blockedApps 与 kill switch。通过 npx 或 brew 安装，要求 macOS 15+ 与已连接的 iPhone。
+基于 macOS iPhone Mirroring 的 MCP 服务器：agent（Claude、Codex、Cursor 等 MCP 客户端）可在真机上执行点按、输入、滑动、读屏等操作，手机端无需安装任何东西。提供 47 个 MCP 工具、技能生成（generate_skill 写 SKILL.md）、可编译为无 AI 参与的回放用于 CI 测试（含 DRIFT 判定），默认本地 OCR 读屏或使用 agent 视觉模型。安全机制包括默认只读 15 个工具、permissions.json 权限控制、密码提示不响应与 kill switch。通过 npx 或 brew 安装，要求 macOS 15+。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 47 个 MCP 工具驱动真实 iPhone 的点击、输入、滑动与读屏
-- 探索生成 SKILL.md 技能，可编译为无模型的回放测试并输出 pass/fail/DRIFT
-- 读屏默认走本地 OCR，无需云调用；支持 VNC/RFB 实时查看
-- 默认只读工具集与 permissions.json 权限控制
+- 47 个 MCP 工具：点按、输入、滑动、读屏、监听与 run_steps 批量调用
+- 探索生成技能（SKILL.md），可编译为无 LLM 的回放用于 CI 测试
+- 默认只读模式与 permissions.json、blockedApps 权限控制
+- 标准 VNC 协议（RFB 3.3-3.8）实时查看器，供浏览器或 VNC 客户端接入
 
 ## 适用场景
 
-- 让编码 agent 代我在手机 App 里发消息、建日程、回邮件
-- 在 CI 中回放手机端操作流程做回归测试
-- 让 agent 在手机上玩游戏或完成跨应用的多步任务
+- 让 coding agent 代为操作手机上的应用：发消息、建日程、整理邮件
+- 对 iOS 应用登录界面等做自动化测试并在 CI 中回放
+- 跨 iPhone、浏览器与 HTTP 的场景测试并得到 DRIFT 判定
+- 从 CI 任务或另一台 Mac 远程驱动手机（经 Relay）
 
 ## 场景标签
 
-`OCR` `GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L18: Claude, Codex, Cursor or any MCP agent taps, types, swipes and reads your iPhone through macOS iPhone Mirroring, wi
+> L60: your agent ──MCP──▶ mirroir ──iPhone Mirroring──▶ your iPhone
 > L95: - **Tools.** 47 MCP tools: tap, type, swipe, read the screen, listen, and `run_steps` for a sequence in one call.
-> L97: - **Compiled replay.** `mirroir test` replays a skill with no AI in the loop.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `26b288ef42ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a9f22645127f` · [字段定义](../../DATASET.md)*

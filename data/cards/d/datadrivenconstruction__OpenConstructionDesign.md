@@ -2,9 +2,9 @@
 
 ⭐ 322 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionDesign) · [官网](https://openconstructiondesign.com) · 组织维护
 
-**开源 CAD-BIM 编辑器：人与 AI 用同一套工具共同建模**
+**人机共用 241 个工具的开源 CAD-BIM 建模编辑器**
 
-免费的桌面/浏览器 CAD-BIM 编辑器，支持 IFC 导入导出与 ERP 连接，人与 AI 代理共用同一工具目录（2.1.1 版 221 个工具：89 读模型、132 改模型）。接入 AI 有三条路径：编辑器内置助手（Ctrl+J，产出可 Apply/Reject 的草稿，变更合并为一个撤销步骤）、任意支持 MCP over HTTP 的客户端连接编辑器或无窗口 CLI 服务，以及代理直接写 Lua 脚本经 ddc run/check 迭代构建。工具也可作单条命令或经 Python 包调用。许可证为 AGPL-3.0，提供 Windows/macOS(beta)/Linux 下载。
+一个免费开源的 CAD-BIM 编辑器，支持桌面端、浏览器与 CLI 使用，提供 IFC 读写、DXF、ERP 导出（xlsx）。AI 相关机制分三条路径：编辑器内置助手（Ctrl+J，生成可 Apply/Reject 的模型草稿）、任意 MCP 客户端经 HTTP 接入同一 221 工具目录（89 读 + 132 改）、无 MCP 时 agent 写 Lua 脚本经 ddc run/ddc check 迭代构建与修复。许可证为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 编辑器、MCP 服务器、CLI 与 Lua 脚本四条途径操作同一模型
-- MCP 工具目录：2.1.1 版 221 个工具（89 读、132 改）
-- ddc check 对模型输出错误/警告，代理可据此修复脚本
-- 支持 IFC 导入导出、xlsx 导出与 ERP 连接
+- 内置 AI 助手与外部 agent 共用同一工具目录（221 个工具）
+- MCP over HTTP / stdio 服务器，支持无窗口 CLI 服务模式
+- 无 MCP 路径：agent 编写 Lua 脚本，ddc run 构建并 ddc check 校验修复
+- 提供 Windows/macOS/Linux 安装包与浏览器版本，IFC/xlsx 导出
 
 ## 适用场景
 
-- 用自然语言让 AI 在建筑模型中布置家具、标记门窗、生成门表图纸
-- 让命令行代理写 Lua 脚本生成钢构/木构节点模型并用 ddc check 验证
-- 在 BIM 工作流中做 IFC 格式的导入导出与模型检查
+- 通过自然语言在模型中生成家具布置、构件标注等草稿
+- 让自有 MCP agent 自动生成门表、防火等级等图纸内容
+- 用脚本批量建模并自动校验构件冲突与悬空
 
 ## 场景标签
 
- · 领域:建筑工程/CAD-BIM
+ · 领域:工程/AEC CAD-BIM
 
 ## 证据(README 行号)
 
 > L5:  A free, open-source CAD-BIM editor that you and your AI use with the same tools.
-> L53: Any client that speaks MCP over HTTP can connect. It gets the same catalog as the built-in
-> L98: Nothing to connect. An agent that can write a file and run a command writes a Lua script, builds
+> L42:  Three ways to work with an AI agent. In the editor: you type a request, it shows a draft, you press Apply. Your ow
+> L107: Nothing to connect. An agent that can write a file and run a command writes a Lua script, builds
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `78f657f43a18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `dfcbe104f92a` · [字段定义](../../DATASET.md)*

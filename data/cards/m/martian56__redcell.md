@@ -2,9 +2,9 @@
 
 ⭐ 565 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/martian56/redcell) · 个人维护
 
-**授权渗透测试的 LLM 多智能体自动化平台：跑完测试并写报告**
+**面向授权安全测试者的自主 LLM 渗透测试平台**
 
-REDCELL 由编排者与执行者两类 LLM agent 组成，在 Kali 容器内通过 docker exec 运行 nmap、nuclei、Metasploit 等真实工具完成渗透测试，并在控制台以聊天、活动流、agent 图、发现表与浏览器实况呈现过程。采用 LangGraph plan/act 循环，模型经 LiteLLM 可插拔，运行逐步 checkpoint 可断点恢复；支持只读/禁利用的工具级硬限制、playbook 编辑与代码审计会话，最终导出 PDF/JSON/SARIF 报告。
+REDCELL 用一组 LLM agent 在 Kali 容器内端到端执行渗透测试并生成报告：orchestrator 通过 LangGraph plan/act 循环分配目标，executor agent 运行 nmap、nuclei、Metasploit 等结构化工具并记录 findings。模型经 LiteLLM 可插拔，运行按检查点续跑；提供聊天式操作台、agent 浏览器、反向 shell 终端与网络隧道。报告导出 PDF/JSON/SARIF。架构为 FastAPI + React + PostgreSQL + Redis，仅授权测试用途。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ REDCELL 由编排者与执行者两类 LLM agent 组成，在 Kali 容器内通�
 
 ## 能力要点
 
-- LangGraph plan/act 多 agent 引擎，编排者分派目标、执行者运行 shell 工具并记录发现
-- 模型经 LiteLLM 可插拔，指向 OpenAI/Anthropic/DeepSeek/Ollama 等
-- 工具级硬限制（read-only / no exploitation 在工具门强制拦截并记录）
-- 报告导出 PDF + JSON + SARIF，含执行摘要与方法论
+- LangGraph plan/act 多 agent 引擎，orchestrator 委派 executor 在 Kali 容器内运行真实工具
+- 模型经 LiteLLM 可插拔（OpenAI/Anthropic/DeepSeek/Ollama 等）
+- 支持反向 shell 捕获、chisel SOCKS 隧道网络 pivoting 与 agent 驱动的 Chromium 浏览器
+- 报告导出 PDF/JSON/SARIF，findings 支持人工 triage
 
 ## 适用场景
 
-- 对自己拥有书面授权的系统做自动化渗透测试
-- 在本地 DVWA/Juice Shop/WebGoat 靶场练习安全测试
-- 对公开 git 仓库或本地代码做源码安全审查
+- 对自有或获书面授权的目标系统执行自动化渗透测试
+- 对公开 git 仓库或本地目录做源码安全审查
+- 在本地启动 DVWA/Juice Shop/WebGoat 作为练习靶场
 
 ## 场景标签
 
-`多智能体` `网络安全` · 领域:Agent 开发
+`网络安全` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L32: REDCELL runs a team of LLM agents through a pentest. An orchestrator plans the engagement and hands objectives to e
-> L38: - **Multi-agent engine.** A LangGraph plan/act loop. The orchestrator delegates objectives to executor agents that 
 > L34: Models are pluggable through LiteLLM, so you can point it at OpenAI, Anthropic, Google, GLM, DeepSeek, Kimi, a loca
+> L38: - **Multi-agent engine.** A LangGraph plan/act loop. The orchestrator delegates objectives to executor agents that 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0214626d973a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `184f8172fca5` · [字段定义](../../DATASET.md)*

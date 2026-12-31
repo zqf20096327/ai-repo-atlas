@@ -2,9 +2,9 @@
 
 ⭐ 462 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/lifan-builds/poe2brain) · [官网](https://poe2brain.clifan.com/) · 个人维护 · 中文 README
 
-**为 AI 助手接入 PoE2 机制计算与数据的 MCP/CLI 引擎**
+**为 PoE2 agent 提供 15 个 MCP 工具的市场与构筑伴生包**
 
-面向 Path of Exile 2 玩家与其 AI 助手的情报引擎：通过无头 LuaJIT 运行 PathOfBuilding-PoE2 计算构筑 DPS/EHP，内置离线 SQLite+FTS5 游戏数据（机制卡、宝石、基底、天赋树）与官方 trade2 价格、制造概率求解器、战利品过滤器编译器。以 148 条 JSON CLI 命令与 64 个 MCP 工具暴露，供 Claude Code/Cursor 等客户端调用；无需 POESESSID，Windows 零编译，Python 3.12+，GPL-3.0。
+与 Path-of-Agents/pob4agents 配对使用的 MCP 工具包：自身不含 PoB2 Lua 引擎，提供 15 个与 pob4agents 无命名冲突的伴随工具，覆盖构筑里程碑 diff 掉落过滤器生成与校验、poe.ninja 快照与构筑检索、实时物价与制作 EV 排名（含 hours_to_fund）、货币套利扫描、Atlas 带货策略、同步的 PoE2 1.0 SQLite 游戏数据检索与机制 combo 发现。通过 uvx 或源码安装，并以 mcp.json 配置双栈服务器；明确声明零 POESESSID、零内存读取、零输入自动化，遵循 GGG ToS。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 64 个 MCP 工具与 148 条 CLI 命令（--json 输出）
-- 无头 LuaJIT PathOfBuilding-PoE2 构筑审计与 what-if 沙盒
-- 离线 SQLite+FTS5 数据库：921 条官方关键词弹窗、158 张机制卡、中/俄/韩/日实体名
-- 战利品过滤器编译器与 Filter Doctor 校验，英文/中文语音提示
+- 15 个 MCP 工具与 pob4agents（10 工具）零命名冲突的双栈架构
+- 基于 build_profile/milestone_profile diff 的下一里程碑掉落过滤器生成与语法校验
+- 实时物价 DPS-per-Divine/EHP-per-Divine、制作 EV（mean/P63/P80/P90）与 hours_to_fund
+- 同步 PoE2 1.0 SQLite+FTS5 游戏数据（6 语言）与可执行的 pob2 验证片段
 
 ## 适用场景
 
-- 让 AI 助手准确回答 PoE2 机制与构筑数值而非混入 PoE1 规则
-- 扫描 poe.ninja 梯队寻找被低估的构筑
-- 对比购买与自制的期望成本并组队升级装备
-- 生成适配实时物价的战利品过滤器
+- 让 AI agent 端到端完成从 meta 检索、模拟到实盘升级购买的流程
+- 按构筑与里程碑自动生成并校验 PoE2 掉落过滤器
+- 查询实时物价、制作期望成本与搬砖策略并扫描套利机会
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L11:  Give Claude Code, Cursor, Antigravity, Codex, or Cherry Studio
-> L34: **`poe2brain`** replaces guesswork with a single typed Python 3.12+ engine exposing **64 MCP tools** (`poe2brain-mc
+> L1: poe2brain — 15-tool Path of Exile 2 companion MCP pack for pob4agents
+> L13: `Path-of-Agents/pob4agents` (`pob2`) runs headless PoB2 LuaJIT calculation, what-if diffs, craft odds, and Trade2 q
+> L40:     "poe2brain": { "command": "uvx", "args": ["poe2brain-mcp"] }
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 low · 依据 README sha `a0ce3b138e06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `015997e1e774` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 885 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Han-1413141/dsh-cost-meter) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的费用/余额/套餐额度统计插件**
+**DSH 的费用/余额/套餐额度统计插件**
 
-以 DSH 插件形式安装（dsh plugin 命令、Windows 脚本或 Git tag），在 DeepSeek Harness 桌面端与 Web 端显示按会话、模型、调用维度的费用与 Token 用量，并查询官方余额与多家服务商套餐额度。内置模型定价表、峰谷时段、预算提醒、历史导入与重定价，界面提供 30 种语言和中英文双语。需要 Node.js ≥ 20 与 pnpm，不同 DSH 版本有对应的 Node 版本要求。
+DeepSeek Harness（DSH）的插件，提供按会话、模型和调用维度的费用与 Token 用量统计，显示官方余额及多类套餐额度（Codex/ChatGPT、Claude、GLM、Kimi 等），支持按日/月/累计设预算与峰谷提醒、模型定价编辑与价格同步、历史导入与记录导出。需 Node.js ≥20 与 pnpm，通过 dsh plugin 命令安装到 web 或 desktop Profile，界面支持 30 种语言。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按会话/模型/调用维度的费用与 Token 统计，含缓存命中率与热图
-- 查询官方余额与多家套餐额度（Codex/ChatGPT、Claude、GLM、Kimi 等）
-- 峰谷时段定价与预算提醒，支持系统通知
-- 支持 30 种界面语言，含中英双语
+- 按会话/模型/调用统计费用与 Token 用量，支持导出记录
+- 显示 Codex/ChatGPT、Claude、GLM、Kimi 等套餐额度与官方余额
+- 预算提醒、峰谷时段倒计时与系统通知
+- 自定义余额查询接口与 CLIProxyAPI 多账号额度
 
 ## 适用场景
 
-- 追踪 DSH 各会话与模型的 API 花费
-- 监控官方余额与套餐额度并用提醒控制预算
-- 维护自己的模型价格表与峰谷计费
+- 统计 DSH 各会话和模型的花费并设预算上限
+- 在 DSH 侧栏查看各类套餐剩余额度与余额
+- 核对 API 与 Plan 分开的计费明细和历史账单
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L1: dsh-cost-meter · DeepSeek Harness 费用与额度插件
-> L4:  面向 DSH 的几乎全种类套餐额度显示、官方余额显示及费用统计插件。
 > L13:  按会话、模型和调用查看费用与 Token 用量
+> L122: - **套餐额度**：支持 Codex / ChatGPT、OpenCode Go、MiniMax、Claude、GLM、Kimi、千问、MiMo、OpenDesign 等；提供 CLIProxyAPI 多账号额度及自定义 HT
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `08dff675a1ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `63bdeb978753` · [字段定义](../../DATASET.md)*

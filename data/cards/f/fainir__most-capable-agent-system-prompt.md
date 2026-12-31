@@ -2,9 +2,9 @@
 
 ⭐ 904 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/fainir/most-capable-agent-system-prompt) · [官网](https://github.com/fainir/agent-harness) · 个人维护
 
-**一段系统提示词：让 Claude Code/Codex/Cursor 类 agent 自主规划并持续推进任务**
+**让 Claude Code/Codex/Cursor 自主规划与自查的系统提示词**
 
-以 MIT 许可发布的免费文本提示词（约 2,950 行），粘贴给 Claude Code、Codex、Cursor 等可读写文件并执行命令的 agent，使其建立任务计划文件（AGENTS.md/plan.md/tasks.md 等）、自检验证、文件记忆与自我改进循环，并在长任务中持续运行。提供 74 行短版适配 CLAUDE.md/AGENTS.md。限制：纯文本无工具专属语法，效果依赖所用模型的上下文长度与 agentic 能力；建议在 git 专用文件夹中运行并保留审批设置。
+一份约 2,950 行的纯文本系统提示词，外加 74 行的 AGENTS.md/CLAUDE.md 简版：粘贴给支持读写文件与运行命令的 agent 后，指示其检查工作区、建立文件化的任务与记忆系统（plan.md、tasks.md、knowledge.md 等），并通过验证、记忆更新与自我改进循环持续推进任务至完成。提示词本身不含工具特定语法，效果依赖所用模型的上下文长度与 agent 能力；作者提醒在受控目录并保留审批设置下运行。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 单次粘贴引导 agent 搭建文件化项目操作系统（plan/tasks/knowledge/FAILURE 等文件）
-- 支持 harness-wrapper（围绕现有 agent）与 native runtime（基于 Agent SDK）两种模式
-- 74 行短版可写入 AGENTS.md/CLAUDE.md
-- 停止规则：持续到当前里程碑实现并验证，或遇到真实阻塞
+- 一次粘贴后 agent 自动建立任务图、验证与文件化记忆
+- 支持 harness-wrapper 与 native runtime 两种实施模式
+- 提供 74 行适配 AGENTS.md/CLAUDE.md 的简版及项目模板
+- 纯文本无工具特定语法，适配多种 agent 工具
 
 ## 适用场景
 
-- 让编码 agent 在仓库内自主规划、验证并持续推进任务
-- 为多会话工作建立文件化记忆与任务队列
-- 基于 Claude Agent SDK 搭建自建运行时的起点提示词
+- 让 agent 长时间自主推进任务并持续记忆上下文
+- 为现有项目补充 AGENTS.md/CLAUDE.md 工作规范
+- 在现有代码库上由 agent 先检查再扩展
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: **One prompt that turns Claude Code, Codex or Cursor into an agent that plans, checks its own work, remembers and ke
-> L7: Left alone, most agent sessions forget everything between runs, call work done without checking it, and stall once a
 > L18: 2. Start your agent in an empty folder (or in the repo you want it to extend) and paste the prompt as your first me
+> L46: - Set up a file-based project operating system (`AGENTS.md`, `plan.md`, `tasks.md`, `knowledge.md`, `FAILURE.md`, a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a63beb30d44e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8a476ffa2af1` · [字段定义](../../DATASET.md)*

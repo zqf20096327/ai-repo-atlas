@@ -2,9 +2,9 @@
 
 ⭐ 554 · Kotlin · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dineshsoudagar/local-llms-on-android) · 个人维护
 
-**把 Android 手机变成离线本地 LLM 服务器与隐私聊天应用**
+**把 Android 手机变成本地 LLM 服务器与离线私聊助手**
 
-Pocket LLM 是一个 Android 应用：在手机本地运行 Gemma 4、Qwen、DeepSeek R1 等模型，支持离线多轮聊天、图片/PDF/音频问答（含 OCR 与 BM25 检索）、离线 Whisper 听写。可通过局域网服务器将手机模型暴露为 OpenAI 兼容 API 与 Web UI。GitHub 提供 APK（v1.7.1），Google Play 版本功能更全：GGUF/Hugging Face 导入、离线翻译 27+ 语言、图像生成等，后者以 €2.99 一次性付费解锁 Pro 工具。
+一款 Android 应用：在手机上通过 ONNX Runtime 或 LiteRT 运行 Gemma 4、Qwen3、DeepSeek R1 Distill 等模型，支持安装后完全离线的聊天、图片/PDF 问答（含 OCR）、语音听写与 Whisper 转录。内置 LAN 服务器功能，提供 Web UI 和 OpenAI 兼容 API 端点供同网设备调用，支持自定义 .litertlm 模型导入。GitHub APK 免费但缺少 GGUF 导入与翻译/图像工具；Google Play 版以 €2.99 一次性付费解锁 Pro 工具，模型不打包在 APK 内，需安装后另行下载。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@ Pocket LLM 是一个 Android 应用：在手机本地运行 Gemma 4、Qwen、Dee
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地推理支持 ONNX 与 LiteRT 双后端，安装模型后全程离线
-- 局域网服务器提供 Web UI 与 OpenAI 兼容 API（/v1 端点）
-- 文档问答：PDF OCR、BM25 检索、页码/时间戳引用
-- 离线 Whisper 听写与音频转录（tiny int8，约 100 MB 下载）
+- LAN 服务器提供 OpenAI 兼容 API 与浏览器 Web UI
+- 离线聊天、PDF/图片问答、Whisper 听写与转录
+- 支持 ONNX 与 LiteRT 双后端及 .litertlm 自定义模型导入
+- 离线翻译 27+ 语言与端侧图像生成（Google Play Pro）
 
 ## 适用场景
 
-- 在无网络环境下用手机私有聊天与读 PDF
-- 把手机当作家庭局域网的共享推理端点
-- 离线翻译和手机端图像生成（Google Play 版）
-- 用浏览器或 OpenAI 兼容客户端调用手机上的模型
+- 在手机上离线私密地与本地模型对话
+- 在飞机上翻译照片或用手机生成图片
+- 把手机作为家庭局域网的推理端点供电脑调用
+- 离线转录录音和扫描版 PDF 提问
 
 ## 场景标签
 
-`聊天机器人` `文档问答` `图像生成` · 领域:对话与助手
+`聊天机器人` `图像生成` `语音识别` `OCR` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: Turn your Android phone into a **local LLM server for your home network**, or chat privately on-device with text, im
-> L78: - 📱 **Local inference:** Run models on your phone with ONNX or LiteRT, offline after installation.
-> L107: - 🌐 **LAN server:** Serve the phone's selected model to devices on the same private network.
+> L1: # 🤖 Pocket LLM for Android (Local LLM Server, Offline & Private)
+> L79: - 📱 **Local inference:** Run models on your phone with ONNX or LiteRT, offline after installation.
+> L108: - 🌐 **LAN server:** Serve the phone's selected model to devices on the same private network.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `1f77b7f404c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `12e615932afd` · [字段定义](../../DATASET.md)*

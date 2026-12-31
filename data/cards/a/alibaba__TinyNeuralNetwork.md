@@ -2,9 +2,9 @@
 
 ⭐ 885 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/alibaba/TinyNeuralNetwork) · 组织维护 · 中文 README
 
-**深度学习模型压缩框架：剪枝、量化、TFLite 转换，面向边缘部署**
+**面向开发者的 PyTorch 模型压缩与转换框架**
 
-阿里维护的 PyTorch 模型压缩框架，包含计算图捕获、依赖自动解析、剪枝（OneShot/ADMM/NetAdapt 等）、量化感知训练（基于 PyTorch QAT，自动算子融合，支持模拟 bfloat16）与浮点/量化模型到 TFLite 的转换，用于端侧部署；官方称已在天猫精灵、海尔电视、优酷视频、人脸识别考勤机等超过千万台 IoT 设备上应用。要求 Python>=3.9、PyTorch>=1.10，通过 git clone 源码安装或 Docker 构建。因 PyTorch 更新频繁，无法保证所有用例经自动化测试覆盖。
+基于 PyTorch 的深度学习模型压缩框架，功能覆盖神经网络架构搜索、剪枝、量化与模型转换。通过 Graph Tracer 自动捕获算子连接关系以自动化剪枝与量化流程，Graph Modifier 自动处理算子修改带来的子图依赖失配；量化以 PyTorch QAT 为后端并自动化算子融合，支持模拟 bfloat16 训练；可将浮点与量化后的 PyTorch 模型转换为 TFLite 用于端侧部署。README 注明已用于天猫精灵、海尔电视、优酷等设备部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 图捕获自动驱动剪枝与量化，支持从 PyTorch 模型生成等效模型描述代码
-- 实现 OneShot(L1/L2/FPGM)、ADMM、NetAdapt 等多种剪枝算法
-- 量化感知训练自动完成算子融合与计算图量化，支持模拟 bfloat16
-- 支持浮点与量化 PyTorch 模型到 TFLite 的转换
+- Graph Tracer 自动捕获计算图以自动化剪枝与量化
+- 实现 OneShot、ADMM、NetAdapt、Gradual 等多种剪枝算法
+- 以 PyTorch QAT 为后端的量化感知训练，支持模拟 bfloat16
+- 浮点与量化 PyTorch 模型转 TFLite 的转换器
 
 ## 适用场景
 
-- 把 PyTorch 训练的模型压缩后部署到手机或 IoT 端侧设备
-- 通过剪枝和量化感知训练减小模型体积、提升推理速度
-- 将量化模型转换为 TFLite 格式用于端到端部署
+- 对 PyTorch 模型做剪枝或量化以压缩模型体积
+- 将 PyTorch 模型转换为 TFLite 做端侧部署
+- 为 IoT 设备部署轻量化模型
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L4: TinyNeuralNetwork is an efficient and easy-to-use deep learning model compression framework, which contains features
-> L31: + Model conversion: TinyNeuralNetwork supports conversion of floating-point and quantized PyTorch models to TFLite 
+> L27: + Computational graph capture: The Graph Tracer in TinyNeuralNetwork captures connectivity of PyTorch operators, wh
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `a237f930fc60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2e2f953c1bc9` · [字段定义](../../DATASET.md)*

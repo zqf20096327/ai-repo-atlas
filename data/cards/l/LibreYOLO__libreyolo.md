@@ -1,10 +1,10 @@
 # LibreYOLO/libreyolo
 
-⭐ 1,199 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/LibreYOLO/libreyolo) · [官网](https://www.libreyolo.com/) · 组织维护 · 中文 README
+⭐ 1,199 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/LibreYOLO/libreyolo) · [官网](https://www.libreyolo.com/) · 个人维护 · 中文 README
 
-**MIT 许可的计算机视觉库：训练、推理与导出 CV 模型**
+**统一接口训练/推理/导出视觉模型的 MIT 开源库**
 
-MIT 许可的开源计算机视觉库，提供训练、推理与导出三大能力，通过 pip 安装并以 Python API 和 CLI 使用。按任务组织 154 个模型家族、23 类任务，覆盖检测、实例/语义/全景分割、姿态、深度、OCR、开放词汇检测、图像与 3D 生成等。权重从 Hugging Face 下载，支持 HF_ENDPOINT 镜像变量以应对网络受限环境；训练支持多 GPU、LoRA、蒸馏、混合精度等；导出支持 14 种格式及 Triton/DeepStream 配置生成。
+LibreYOLO 是一个 MIT 许可的计算机视觉库，用统一 API 训练、推理与导出视觉模型。覆盖 155 个模型家族、23 个任务（检测、实例/语义/全景分割、姿态、深度、OCR、开放词汇 VLM、图像/3D 生成等），提供 Python API 与 CLI；支持多 GPU、LoRA、蒸馏等训练选项；模型可从 Hugging Face 按仓库名加载，并可导出为 14 种格式及 NVIDIA Triton/DeepStream 服务配置；提供 extras 分组的可选后端与权重镜像方案。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MIT 许可的开源计算机视觉库，提供训练、推理与导出三大能�
 
 ## 能力要点
 
-- 按任务组织 154 个模型家族、23 类任务的模型矩阵
-- 训练支持多 GPU、LoRA、层冻结、蒸馏、混合精度、早停
-- 导出 14 种格式（ONNX、TensorRT、OpenVINO、TFLite、RKNN 等）及 Triton/DeepStream 配置
-- 推理来源支持摄像头、RTSP 流、视频、目录、YouTube URL、屏幕捕获
+- 155 个模型家族、23 个任务的统一训练/推理/导出接口
+- 导出 14 种格式（ONNX、TensorRT、OpenVINO、CoreML 等）及 Triton/DeepStream 配置
+- 支持摄像头、RTSP、视频、屏幕、YouTube 等多种推理输入源
+- 支持 HF_ENDPOINT 镜像变量以处理 Hugging Face 访问受阻场景
 
 ## 适用场景
 
-- 训练自定义目标检测/分割模型并导出到边缘设备格式
-- 对摄像头或 RTSP 视频流做实时检测推理
-- 在中国大陆网络环境下通过 HF 镜像下载模型权重
+- 训练自定义目标检测/分割/姿态模型并导出到边缘端部署
+- 用同一套代码在多个视觉模型家族间切换推理
+- 在中国大陆网络环境下通过镜像下载模型权重
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ MIT 许可的开源计算机视觉库，提供训练、推理与导出三大能�
 ## 证据(README 行号)
 
 > L3: LibreYOLO is an MIT licensed computer vision library to train, run, and export computer vision models.
-> L144:   ROOT(["<big><big><b>LibreYOLO</b></big></big><br/><small>154 model families, 23 tasks</small>"])
+> L145:   ROOT(["<big><big><b>LibreYOLO</b></big></big><br/><small>155 model families, 23 tasks</small>"])
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `da35f3e96b35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c0b939dd50b2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,107 · Python · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/NeuroTechX/moabb) · [官网](https://moabb.neurotechx.com/docs/index.html) · 组织维护
 
-**脑机接口算法基准测试框架：统一评测 BCI 算法**
+**BCI 研究者的 EEG 算法统一基准评测框架**
 
-面向脑机接口（BCI）研究的基准测试框架：在多个公开 EEG 数据集上运行和评测流行的 BCI 算法，支持算法排名对比，代码作为后续算法开发的参考点。以 Python 包形式提供（pip install moabb），内置数据集接口与跨会话评测等评估流程。由 NeuroTechX 社区下的核心团队维护，附有基准论文（Journal of Neural Engineering 2018 与后续复现性研究）供引用。
+MOABB 是面向脑机接口研究的 Python 基准框架：在大量免费开放的 EEG 数据集上对主流 BCI 算法进行统一评测，提供数据集加载、跨会话等标准化评估流程，并以网站排行榜形式对算法排名，解决 BCI 领域可复现性差、算法对比困难的问题。代码托管于 GitHub，作为后续算法发展的参考实现；以 PyPI 包发布，由 NeuroTechX 社区维护，定位为随社区需求演进的开放科学项目。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 在多个公开 EEG 数据集上构建 BCI 算法综合基准
-- 提供数据集接口（如 BNCI2014_001）与评测流程（如 CrossSessionEvaluation）
-- 支持算法排名与结果展示，代码作为算法开发参考点
-- PyPI 发布，附软件与科学论文引用格式
+- 在大量免费 EEG 数据集上构建 BCI 算法综合基准
+- 提供 CrossSessionEvaluation 等标准化评估流程
+- 算法可在网站排名并展示对比结果
+- 以 PyPI 包发布，pip install 即可使用
 
 ## 适用场景
 
-- 在统一基准上评测自研 BCI 算法并与已有算法对比
-- 复现文献中的 BCI 算法结果
-- 查找公开 EEG 数据集并运行标准化评测流程
+- 对新提出的 BCI 解码算法在公开数据集上做可复现基准评测
+- 查看各算法在不同 EEG 数据集上的对比表现
+- 为论文报告统一的 MOABB 基准分数
 
 ## 场景标签
 
-`模型评测` `科研工具` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L9:  Build a comprehensive benchmark of popular Brain-Computer Interface (BCI) algorithms applied on an extensive list
 > L69: - Build a comprehensive benchmark of popular BCI algorithms applied on an extensive list
+> L82: This project is under the umbrella of [NeuroTechX][link_neurotechx], the international
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `471958a624b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0c7b243d27ca` · [字段定义](../../DATASET.md)*

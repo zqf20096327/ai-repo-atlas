@@ -2,9 +2,9 @@
 
 ⭐ 750 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/alexsergivan/kwant) · [官网](https://kwant.si) · 个人维护
 
-**自托管的 AI 机器人团队运行时：多 bot 协作+审批+例行任务**
+**自托管的 AI 机器人团队二进制：多账号空间、审批与例程**
 
-以单个约 50MB Rust 二进制（内嵌 React 界面）提供的自托管应用，组织多个各具角色、模型与规则的 bot：bot 间通过 @mention 移交工作，任务以 Mission board 卡片跟踪，仅在 kwant 检查、队友或用户确认后标记 Verified。支持多空间隔离、按计划的例行任务、风险步骤审批卡（支付类始终询问）、带引文校验的事实引用。桌面端提供 macOS/Linux/Windows 安装包，也可跑在服务器上。面向想在自己账号和服务器上运行 bot 团队的个人与团队。
+以单个二进制形式自托管运行的 AI 机器人团队应用：主 bot 将任务分派给其他 bot，并需通过检查才标记为 Verified；风险步骤进入 Needs you 审批队列（含支付类强制审批），Dev 模式在推送前检查密钥、虚构依赖包与被削弱的测试，并由第二个 bot 复审。支持例程定时任务、口袋应用、多空间隔离各自的 AI 账号，账号耗尽时按序切换到下一个。提供桌面应用（macOS/Linux/Windows beta）、服务器安装脚本、Docker Compose 与 Helm chart；首次启动从 PyPI 与 Hugging Face 下载 Laya 路由器及模型，可用 --no-laya 关闭。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- bot 间 @mention 移交工作，消息自动路由到合适的 bot
-- 任务仅在检查通过后标记 Verified，附证据回执
-- 风险步骤审批卡机制，支付类命令始终要求确认
-- 每引擎可配置多个账号，用量耗尽自动切换下一账号
+- 主 bot 分派任务，完成需经检查并保留证据回执
+- Needs you 审批队列，支付步骤强制询问，手机端可答复
+- 多空间多账号管理：Claude/Codex/Grok 登录、API key 或自有模型服务器
+- 浏览器操作、MCP 工具、记忆与技能、网页事实精确引用
 
 ## 适用场景
 
-- 在自己服务器上托管一个多 bot 协作团队，不依赖第三方托管服务
-- 让 bot 自动处理聊天、邮件与 GitHub 未完成事项，风险操作前人工审批
-- 按时间表运行例行检查任务并汇总到收件箱
-- 用多个 Claude/Grok/OpenAI 账号做用量故障切换
+- 在一台笔记本或服务器上运行属于自己的 bot 团队处理日常任务
+- 让 bot 自动执行改动代码的工作，关键命令与部署需人工批准
+- 用已有的 Claude/ChatGPT/Grok 账号按优先级轮换使用
+- 设置每日例程（如晨间错误检查）并生成访客可扫码加入的小应用
 
 ## 场景标签
 
-`多智能体` `AI 助手` `工作流自动化` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  A team of AI bots on your laptop or server. The lead bot hands work to the others, risky steps wait for your OK, an
-> L38: kwant gives you a team of bots that share chats, hand work to each other with an @mention and get it done on their 
-> L49: - **Every account you have.** Several accounts per engine: Claude, Codex or Grok CLI logins, Anthropic, OpenAI or x
+> L3:  A team of AI bots on your laptop or server. The lead bot hands work to the others, risky steps wait for your OK, an
+> L58: **Your spaces, your accounts.** Keep work and home apart, each with its own bots. Use the Claude, Codex or Grok log
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `19af7b69bd14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `ec1e695aeec4` · [字段定义](../../DATASET.md)*

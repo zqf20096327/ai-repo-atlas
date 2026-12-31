@@ -2,45 +2,45 @@
 
 ⭐ 347 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/7df-lab/devo) · 个人维护 · 中文 README
 
-**单 Python Kernel 架构的开源 AI Agent，面向离线企业环境**
+**面向企业内网/私有化部署环境的开源 AI Agent 运行时**
 
-轻量级开源 AI Agent，以 Python 为唯一工具：每次工具调用等价于在 Jupyter Notebook 执行一个 Cell，多次调用共享同一 Kernel，上下文压缩不影响已读取的数据与变量。Agent 能力通过 list_agents、send_message 等原子 Python 函数开放给模型，可自行封装协作逻辑并配合长期记忆实现自我改进。支持 OpenAI/Anthropic/Google 等多种接口协议，可自定义上下文长度、输入模态等参数；提供在线脚本安装与面向断网环境的完整离线安装包及依赖预设集合。
+devo 以 Python Kernel 为唯一工具机制：Agent 的每次工具调用等同在 Jupyter Notebook 中执行一个 Cell，多次调用间共享变量与对象，上下文压缩不影响 Kernel 状态。作者因企业内网无法访问外网而开发，支持 OpenAI Chat Completions / Responses / Anthropic Messages / Google Generative AI 四种接口接入，可自定义上下文长度等参数；支持多 Agent 协作、MCP、Skill、长期记忆，并可分析企业旧系统前端代码生成适配工具或用 Playwright 做浏览器自动化。提供联网脚本与离线安装包两条安装路径，含按场景的依赖预设集合。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 单 Python Kernel 共享状态，上下文压缩后仍保留工作成果
-- Harness 原子能力以 Python 函数开放，Agent 可编程扩展自身
-- 支持 OpenAI Chat Completions / Responses / Anthropic Messages / Google Generative AI 四种接口
-- 提供离线安装包与按场景的依赖预设（办公/数据分析/工程/安全等）
+- 单 Python Kernel 工具机制，工具调用间共享变量与状态
+- 支持四种模型接口，可自定义上下文长度与推理强度等参数
+- 离线安装包内含 Node.js 24 与 CPython 3.13 运行时，并提供办公/数据分析/航天/安全等依赖预设
+- 可分析企业系统前端代码生成适配工具，或经 Playwright 实现浏览器自动化
 
 ## 适用场景
 
-- 在无法访问互联网、只能用私有化部署模型的企业环境中运行 Agent
-- 对同一份 Excel 数据连续多轮提问，避免重复读取
-- 让不同模型的多个 Agent 分工协作（如看图 + 写代码）
-- 让 Agent 为无开放 API 的内部系统编写适配工具或做浏览器自动化
+- 在无法访问互联网的企业内网中接入私有化部署的模型使用 Agent
+- 让擅长不同任务的多个模型分工具协作（如识图与编码分工）
+- 让 Agent 适配缺少开放 API 的内部 OA、邮件、文件系统
+- 离线批量准备办公、数据分析或安全分析所需的依赖环境
 
 ## 场景标签
 
-`Agent 记忆` `浏览器自动化` `数据分析` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` `浏览器自动化` `数据分析` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: # 1. devo — 开源的 AI Agent
 > L11: devo 是一个轻量级、开源的 AI Agent，支持多种接口方式接入各种大语言模型。目前支持 `OpenAI Chat Completions` / `Responses` / `Anthropic Messages` / `G
-> L91: 为此，devo 可以分析已有系统的前端（客户端）代码，识别可用的 API，并自行编写适配这些系统的工具。对于缺少合适 API 的系统，devo 还可以通过 Playwright 和 Chromium 实现浏览器自动化。
+> L63: 我在一家大型企业工作。出于安全方面的考虑，我的工作环境无法访问互联网，只能使用公司内部私有化部署的大语言模型。
+> L75: 我希望 devo 尽可能少地对模型及其部署环境作出假设。为此，devo 支持多种接口，允许用户根据实际部署情况，自定义上下文长度、最大输出长度、推理强度（Reasoning Effort）、支持的输入模态等参数。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `db5d8864ba66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `a796027446b6` · [字段定义](../../DATASET.md)*

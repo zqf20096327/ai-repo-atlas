@@ -2,9 +2,9 @@
 
 ⭐ 1,610 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/agentvivekkumar/dontbemichael) · [官网](https://dontbemichael.com) · 个人维护
 
-**面向小企业的本地多 agent 办公桌面应用，复用 Claude Code 订阅**
+**给小企业的本地 AI 办公室桌面应用：多 Claude Code 代理分工协作**
 
-桌面应用（macOS/Windows/Linux），在本地运行为小企业设计的 AI 团队：按行业类型（餐饮、零售、专业服务、家庭服务、SaaS/咨询）推荐部门 agent 团队，Michael 作为办公室经理负责分配工作、汇总待决事项。每个成员是独立的 Claude Code agent，拥有自己的文件夹、记忆与邮箱权限；支持多邮箱接入（IMAP/Gmail/Workspace 等）、定时任务、审批式发信与后台记忆整理。要求已有的 Claude 订阅或 Anthropic API key，Outlook/M365 尚未支持。
+Electron 桌面应用，在本地运行一群按角色划分的 Claude Code 代理（财务、客服、销售、营销等），由办公经理 Michael 路由任务。每个成员拥有独立文件夹与记忆，可绑定各自邮箱（Gmail/IMAP 等），支持审批后发送、草稿模式、定时任务与后台记忆整理。运行依赖用户已有的 Claude 订阅或 Anthropic API key，安装 Claude Code 由向导完成；Outlook/Microsoft 365 尚不支持，许可为 MIT，状态为早期发布。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每个团队成员为独立 Claude Code agent，含专属文件夹与记忆，后台整理持续改进
-- 多邮箱按角色分发，支持 Can send / Send on approval / Draft only 三级发信权限
-- Michael 统一路由工作、每小时运行 standup，决策事项集中到 Needs you 看板
-- 本地运行，邮箱密码加密保存且对 agent 不可读
+- 按业务类型建议团队配置，每个代理有独立文件夹、记忆与角色描述
+- 每职位一个邮箱：读取/草稿/审批后发送/直接发送分级授权，附件隔离且不执行
+- Michael 统一路由任务、每小时站会、Needs you 决策看板
+- 后台整理持续记忆，循环失败的代理被暂停或重启
 
 ## 适用场景
 
-- 为小企业搭建分角色的 AI 办公室处理邮件与日常事务
-- 让客服/销售/财务 agent 各自管理对应业务邮箱
-- 通过审批流控制 AI 发出的对外邮件
+- 让多个 AI 代理分工处理小企业的客服与销售邮箱
+- 财务、营销等职能由专职代理定时打理收件箱
+- 对外发送邮件前经 Needs you 看板人工审批
 
 ## 场景标签
 
-`多智能体` `AI 助手` · 领域:Agent 开发
+`多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L37: Don't Be Michael is a desktop app that runs a small office of AI team members for your business.
+> L39: Each team member is a Claude Code agent with a specific role
 > L44: Everything runs on your computer, on the Claude plan you already have. Each team member has a
-> L15: runs on your computer.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `757975d63b6d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `2df8fc0312b6` · [字段定义](../../DATASET.md)*

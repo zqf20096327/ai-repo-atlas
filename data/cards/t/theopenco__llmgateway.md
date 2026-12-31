@@ -2,9 +2,9 @@
 
 ⭐ 1,801 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/theopenco/llmgateway) · [官网](https://llmgateway.io) · 组织维护
 
-**统一 API 网关：路由、回退并追踪多提供商 LLM 请求**
+**统一 API 接口的 LLM 网关：路由、回退与成本追踪**
 
-开源 LLM 网关：应用以 OpenAI 或 Anthropic 风格请求发往网关，由其路由到聊天、图像、视频、音频与嵌入模型。提供 drop-in 兼容 API、自动回退、每次响应附带成本、用量分析、预算与限额；可使用托管版本或自托管。自托管以统一容器运行 UI、API、网关、PostgreSQL 与 Redis 全栈，也支持 Docker Compose 或 Kubernetes 部署。核心功能采用 AGPLv3 许可。
+开源 LLM 网关：应用以 OpenAI 或 Anthropic 风格请求发送到网关，由网关路由到 chat、图像、视频、音频与嵌入模型，提供 drop-in 兼容 API、自动回退、每次响应的成本输出、用量分析、预算与限额。可使用托管版本或自托管；自托管通过统一容器运行完整栈（UI、API、网关、PostgreSQL、Redis），开发环境基于 Next.js、Node.js/pnpm 与 Docker Compose，含 Dashboard、Lounge、Worker、Prometheus 指标等组件。核心功能以 AGPLv3 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- OpenAI/Anthropic 风格兼容 API，改 base URL 即接入
-- 自动回退、每次响应返回成本、用量分析、预算与限额
-- 单容器自托管全栈（UI/API/网关/PostgreSQL/Redis）
-- 支持聊天、图像、视频、音频与嵌入模型路由
+- 统一 API 路由 chat/图像/视频/音频/嵌入模型请求
+- drop-in 兼容：OpenAI SDK 仅改 base URL，Anthropic 客户端走 /v1/messages
+- 自动回退、每响应成本输出、用量分析与预算限额
+- Docker 一容器自托管完整栈，暴露 Prometheus 指标
 
 ## 适用场景
 
-- 用一个统一 API 接入多家模型提供商
-- 为 LLM 请求配置自动回退与成本追踪
-- 统计与限制团队/应用的模型用量与预算
-- 自托管网关管理组织内的模型调用
+- 多模型请求统一入口并自动回退
+- 统计各项目 API key 的用量与成本
+- 设置预算与限额管控 LLM 支出
+- 自托管网关管理团队推理流量
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L4:  Open-source gateway to route, fall back, and track the cost of every model request.
 > L15:  Your app sends OpenAI or Anthropic style requests to LLM Gateway, which routes them to chat, image, video, audio a
+> L146: |`apps/gateway`|API gateway that routes LLM requests|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `43a85224566d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c6d52a952379` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 357 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/zhuobichen/weflow-cli) · 个人维护 · 中文 README
 
-**把微信聊天/收藏/公众号数据接入 AI Agent 的本地 CLI 与 MCP 工具箱**
+**把本地微信数据接入 AI Agent 的 CLI/MCP 工具箱**
 
-本地优先的微信数据工具箱，以 CLI、MCP（47 个工具）与 Agent Skill 三种方式对外提供能力：查询/导出聊天记录（支持增量导出与覆盖校验）、整理收藏与朋友圈、生成公众号日报并配本地阅读器、构建知识库（wiki/search/chat）、生成交付年报。微信数据库只读打开，导出与索引写入本机，默认无内置遥测；所有联网/模型调用均有 --dry-run/--yes 或 confirm 门控。需要 Node.js 22.13+ 与 Python 3.10+，README 给出 Windows/macOS/Linux 实测范围提示。
+本地优先的微信数据工具箱，提供 CLI、MCP（47 个工具）与 Agent Skill 三种接入方式，供能运行本机命令的助手查询和导出聊天记录、整理收藏与朋友圈、阅读公众号日报、构建知识库并生成交互式年度报告。微信数据库只读打开，默认无内置遥测；涉及云端模型的命令均要求先 --dry-run 预览再 --yes 确认。需 Node.js 22.13+ 与 Python 3.10+，支持 Windows/macOS/Linux。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- CLI + MCP（47 个工具）+ Agent Skill 三种接入方式，支持 JSON 数据契约
-- 聊天导出支持 html/json/md/csv/excel 等格式、增量续传与覆盖检查点
-- 公众号日报、知识库概念页与六套版式的交互式年度报告
-- 本地优先、只读打开微信数据库，云端模型调用需显式确认
+- CLI + MCP（47 个工具）+ Agent Skill 三种 Agent 接入方式
+- 聊天记录导出支持 html/json/md/csv/excel 等格式与增量续传
+- 知识库概念页、离线图谱与本地精确短语检索
+- 年度报告内置六套插画版式的单文件交互 HTML
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等助手通过 MCP 查询和导出我的微信聊天记录
-- 把订阅号文章和聊天记录整理成可检索的本地知识库
-- 生成本地公众号阅读日报和一年份的交互式聊天年报
+- 让 Claude Code、Cursor 等助手通过 MCP 查询本地微信聊天记录
+- 把订阅号文章按主题排成本地日报并做 AI 分段摘要
+- 将聊天记录、收藏与笔记整理成可检索的知识库
+- 生成一年聊天数据的交互式年度报告与海报
 
 ## 场景标签
 
-`知识库管理` `文档问答` · 领域:知识与检索
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3:  把微信数据接入你常用的 AI Agent
+> L4:  weflow-cli 是一套本地微信数据工具箱，支持 CLI、MCP 和 Agent Skill。 查询和导出聊天记录，整理收藏与朋友圈，阅读公众号日报，构建知识库，生成年度报告。
 > L9: 能运行本机命令的助手可以直接用 **CLI + JSON**。支持 MCP 的客户端可用 `weflow-cli mcp-config` 查看配置，核对启动命令为 `weflow-cli mcp`。加载 Skill 后，助手可以参考
-> L46: |MCP|✅ 47 个工具|客户端通过工具调用访问本机数据|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `08ad877e6247` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6eae6fa0cee1` · [字段定义](../../DATASET.md)*

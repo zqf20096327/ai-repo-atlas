@@ -2,9 +2,9 @@
 
 ⭐ 333 · Python · 推送 2026-12-30 · [GitHub](https://github.com/piomin/ai-software-factory) · 个人维护
 
-**在 Kubernetes/OpenShift 上把 GitHub issue 自动转为 PR 的自托管工厂**
+**在 K8s/OpenShift 上把 GitHub issue 自动转成 PR 的自托管流水线工厂**
 
-自托管的软件工厂：GitHub 事件（issue、评论、PR review）经 Tekton Triggers 触发流水线，由 OpenCode（或可选 Claude Code）编码代理实现并提交 PR，模型由集群内 GPU 节点上的 vLLM 提供，代码与 issue 文本不出集群。代理运行在 Agent Sandbox operator 创建的 OpenShell 沙箱 pod 中，通过声明式网络策略限制可访问主机。requirements issue 由每小时 CronJob 扫描并按依赖顺序拆解任务，合并的 PR 自动关闭对应任务。面向希望在自有集群运行自动化开发流水线的团队。
+自托管的软件工厂：Tekton Triggers 接收 GitHub issue、评论与 PR review 事件，触发 Tekton pipeline，由编码 agent（默认 OpenCode，可选 Claude Code）在 OpenShell 沙箱 pod 中读取需求、开分支并创建 PR，等待人工审批后自动合并。模型由集群内 vLLM 服务（OpenAI 兼容 API，张量并行 2 GPU，NVFP4 量化，面向 Blackwell GPU），代码与 issue 文本不出集群。需求扫描 CronJob 按依赖顺序拆分任务 issue，同时最多 3 个。安装依赖 OpenShift 集群、GPU 节点与多个 Operator。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 四条流水线：新 issue、@ai 评论、PR review 评论、requirements 定时扫描
-- 编码代理可选 opencode（默认）或 claude-code，连接同一本地模型
-- 每个代理运行在独立 OpenShell 沙箱 pod，网络策略限制可访问主机
-- vLLM 提供吞吐推理与 OpenAI 兼容 API，多个代理共享一份 GPU 部署
+- issue/评论/PR review 三类事件各自对应一条 Tekton pipeline，自动产出计划、分支与 PR
+- agent 默认 OpenCode，可通过 pipeline 参数切换为 claude-code，共用同一本地模型
+- 每次 agent 运行在 Agent Sandbox operator 创建的沙箱 pod 中，网络策略限定可访问主机
+- vLLM 提供连续批处理推理，多个并行 agent 共享一份 GPU 部署
 
 ## 适用场景
 
-- 让集群内代理自动实现新 issue 并提交 PR 供人审批
-- 在 PR review 中以评论方式要求代理修改代码
-- 将 requirements issue 定时拆解为带依赖顺序的任务
+- 让 GitHub issue 直接流转为实现 PR 并保留人工审批环节
+- 在内网集群中运行编码 agent 而不把代码发给外部 API
+- 按小时扫描带 requirements 标签的 issue 自动拆解为任务 issue
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `推理引擎` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: A self-hosted "software factory" that turns GitHub issues and comments into pull requests.
-> L30: The `agent` parameter of every pipeline chooses the coding agent: `opencode` (the default) or
+> L4: GitHub events are received by Tekton Triggers, executed as Tekton pipelines, and handled by a
 > L46: |**vLLM**|High-throughput inference with continuous batching, so parallel agents share one GPU deployment. It serve
+> L49: |**Agent Sandbox and OpenShell**|Optional. Agent Sandbox is the Kubernetes API (`Sandbox`) for isolated, singleton 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `1a076e02f1d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 low · 依据 README sha `a6916c3a6cfa` · [字段定义](../../DATASET.md)*

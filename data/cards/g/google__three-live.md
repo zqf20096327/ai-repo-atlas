@@ -2,9 +2,9 @@
 
 ⭐ 675 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/google/three-live) · [官网](https://google.github.io/three-live/) · 组织维护
 
-**给 AI 与移动端提供沙箱化 Three.js 执行与原生编译工具链**
+**为 AI 生成的 Three.js 提供沙箱执行与校验导出的工具集**
 
-在真实 Three.js（r171）之上提供运行与验证层：Web 端以 Worker/iframe 沙箱、原生端以 Rust Boa VM 执行不受信任或 AI 生成的 Three.js 代码；提供 CLI 与 MCP 工具做无头渲染、几何边界检查及 .glb/.usdz 导出（无需 GPU）；含 7 个参数化领域套件（机械、建筑、室内等）；支持在设备上编译为 Google Filament、Jetpack XR、Apple RealityKit 与 USDZ，并提供 <three-live> Web 组件支持运行时 LLM 编辑与语音选择。面向需要安全运行/验证 AI 生成 3D 内容的开发者。
+基于 Three.js r171 的沙箱运行时与 CLI 工具：在 Worker/iframe 或 Rust Boa VM 中执行不受信任或 AI 生成的 Three.js 代码，通过 MCP 工具提供无头渲染、几何 lint 校验与 .glb/.usdz 导出（无浏览器与 GPU），并在设备端将 Three.js 脚本编译为 Google Filament、Jetpack XR 与 Apple RealityKit 原生实体。附带 7 个参数化领域套件与 Web Component，支持运行时 LLM 编辑与语音选物。面向使用 AI 代理生成 3D 内容的前端与 XR 开发者。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- CLI/MCP 工具链：无头渲染、空间 lint、.glb/.usdz 转换，无需 Chrome 与 GPU
-- Worker/iframe 与 Rust Boa VM 双沙箱执行不受信任 Three.js
-- 7 个参数化领域套件可在标准 Three.js 与沙箱内使用
-- 设备端编译到 Filament、Jetpack XR、RealityKit 与 USDZ，无 WebView
+- 单二进制 CLI 与 MCP stdio 服务器：无头渲染、轮廓差分、几何 lint、.glb/.usdz 转换，无需 Chrome 与 GPU
+- Worker/iframe/Rust Boa VM 严格沙箱，带内存/顶点/超时配额
+- 设备端编译到 Filament/Jetpack XR/RealityKit，无需 WebView
+- 7 个参数化领域套件（mechanical/architecture/interior 等）在标准 Three.js 与沙箱内可用
 
 ## 适用场景
 
-- 让 AI 编码 agent 生成并验证可导出的 3D 资产
-- 在 Web/R3F 应用中安全运行用户生成的 Three.js 脚本
-- 在 Android/iOS/visionOS 原生应用中嵌入参数化 3D/XR 内容
-- 通过语音或图像在运行时编辑 3D 场景
+- 让 AI 编码代理生成的 Three.js 场景先经无头渲染与空间校验再交付
+- 在 Web/R3F 应用中安全运行用户提交的 3D 脚本
+- 在 Android/iOS/visionOS 原生应用中运行参数化 3D 内容
+- 构建支持语音/图片编辑的参数化 3D 配置器
 
 ## 场景标签
 
-`代码生成` `多模态` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L29: **Three-Live** solves those four problems on top of real Three.js (`r171`):
 > L32: **single-binary CLI & MCP tools** for headless visual/spatial verification and
-> L56: ### 1. Give AI coding agents visual & spatial verification (`three-live-cli` & MCP)
+> L44: |**Using an AI coding agent or CI pipeline to generate static `.glb` / `.usdz` assets**|**`three-live-cli` (CLI / M
+> L59: geometry, wrong scale, or no `.usdz` export. `three-live-cli` gives any coding
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `33afc73c11c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d1351d73f1c3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 661 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/richardr1126/openreader) · [官网](https://openreader.richardr.dev) · 个人维护
 
-**自托管 TTS 文档阅读器：EPUB/PDF 等随读高亮并导出有声书**
+**自托管多格式文档朗读阅读器：TTS 同步高亮与有声书导出**
 
-基于 Next.js 的开源文本转语音文档阅读器，支持 EPUB、PDF、TXT、MD、DOCX 五种格式的同步跟读播放与 M4B/MP3 有声书导出。核心机制包括：PP-DocLayoutV3（ONNX）做版面感知 PDF 解析以实现跨页高亮同步；Kokoro 本地音素时长生成逐词高亮，其他提供商则用 ONNX Whisper 对齐；后端为 NATS JetStream 支撑的 compute worker，配合嵌入式 SeaweedFS/S3 存储与 SQLite/Postgres。提供 macOS/Windows/Linux 桌面安装包，也支持 Docker Compose、Vercel 部署与自托管服务，内置 MCP 服务器与版本化 REST API。
+基于 Next.js 的文本转语音文档阅读器，支持 EPUB、PDF、TXT、MD、DOCX 五种格式的多语言同步跟读播放。多 TTS 提供商架构：本地 Kokoro 无需 API key，或自托管 OpenAI 兼容服务器与云端 API。PP-DocLayoutV3（ONNX）做版面感知 PDF 解析，逐词高亮依赖本地音素时长或 Whisper 对齐。提供 macOS/Windows/Linux 桌面应用安装包，也支持 Docker Compose 与 Vercel 自托管，内置 MCP 服务器与 REST API，可导出 M4B/MP3 有声书。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 五种可读格式（EPUB/PDF/TXT/MD/DOCX）同步跟读播放
-- PP-DocLayoutV3 (ONNX) 版面感知解析与逐词高亮
-- 多提供商 TTS：本地 Kokoro 无需 API key，另支持自托管 OpenAI 兼容服务器与多家云 API
-- M4B/MP3 有声书导出，及内置 MCP 服务器与 REST API
+- 本地 Kokoro TTS 无需 API key，另支持 OpenAI 兼容服务器与多家云 API
+- PP-DocLayoutV3（ONNX）版面感知 PDF 解析与跨页拼接高亮
+- 后台渐进式生成播放，缓存音频跨跳转、刷新与导出复用
+- M4B/MP3 有声书导出与内置 MCP 服务器、REST API
 
 ## 适用场景
 
-- 把 EPUB/PDF 文档转为可跟读的朗读页面并同步高亮
-- 将电子书导出为 M4B/MP3 有声书
-- 为团队自托管一个多格式文档朗读服务
-- 录制或导入短样本用自己的声音叙述文档
+- 把 EPUB/PDF 文档转成带逐词高亮的跟读阅读
+- 批量导出 M4B/MP3 格式有声书
+- 自托管给多人使用的文档朗读服务
+- 用录制的短样本语音朗读文档
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `a5c0687edfc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9a01a4c649a9` · [字段定义](../../DATASET.md)*

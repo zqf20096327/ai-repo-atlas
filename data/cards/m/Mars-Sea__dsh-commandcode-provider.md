@@ -1,10 +1,10 @@
 # Mars-Sea/dsh-commandcode-provider
 
-⭐ 530 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Mars-Sea/dsh-commandcode-provider) · [官网](https://www.npmjs.com/package/@mars-sea/dsh-commandcode-provider) · 个人维护 · 中文 README
+⭐ 530 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Mars-Sea/dsh-commandcode-provider) · [官网](https://www.npmjs.com/package/@mars-sea/dsh-commandcode-provider) · 个人维护
 
-**为 DeepSeek Harness 接入 Command Code 模型的 LLM provider 插件**
+**为 DeepSeek Harness (dsh) 接入 Command Code 模型的插件**
 
-非官方的 DeepSeek Harness（dsh）LLM provider 插件，从 pi-commandcode-provider 移植（MIT），需自备 Command Code 账号、API key 或订阅。一条 `dsh plugin add` 命令安装后提供 `commandcode` provider 路由与实时模型目录；功能包括多账号轮换（额度用尽自动切换）、浏览器登录、配额面板、会话/回合成本估算、web search 工具转发、可选 ZDR 路由、推理力度与图像输入。要求 Node.js ≥24.9 与 dsh 0.3.0/0.4.0 系列，Web 与 TUI 两个 profile 需分别安装。
+非官方的 DeepSeek Harness LLM provider 插件，从 pi-commandcode-provider 移植（MIT）。通过一条 `dsh plugin add` 安装 commandcode 模型路由与实时模型目录，提供多账号轮换、浏览器授权登录、套餐配额面板、会话/回合成本估算、用量仪表盘（/commandcode）、推理等级与图像输入、web_search 工具转发及可选 ZDR 路由。面向已有 Command Code 账号或 API key 的 dsh 用户；要求 dsh 特定版本线与 Node.js ≥24.9，未与 Command Code, Inc. 关联。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一条 dsh plugin 命令安装 commandcode provider 路由与实时模型目录
-- 多账号轮换：额度用尽自动切换到下一账号，可固定首选账号
-- 带套餐层级、FREE 标记、峰谷时段、图像支持与上下文窗口标注的模型选择器
-- /commandcode 用量面板：按账号展示 5 小时/周/月配额与成本估算
+- 一条 dsh plugin add 安装 commandcode 模型路由与实时模型目录
+- 多账号轮换：配额耗尽自动切换下一账号，可固定或路由专用账号
+- 浏览器授权登录、套餐/5 小时/周/月配额面板与成本估算
+- dsh web_search 工具经 Command Code 端点（/v1/web-search）转发
 
 ## 适用场景
 
-- 在 dsh Web 或终端 UI 中使用 Command Code 订阅调用 DeepSeek 模型
-- 多个订阅账号间自动轮换以避开用量限制
-- 在模型选择器中按套餐与费用标注挑选免费或低价模型
+- 在 dsh（Web/TUI）中通过 Command Code 订阅调用模型
+- 多订阅账号在用量超限时自动轮换
+- 查看按账号/日期的 token、成本与失败统计
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `204c441cda76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d8844759a964` · [字段定义](../../DATASET.md)*

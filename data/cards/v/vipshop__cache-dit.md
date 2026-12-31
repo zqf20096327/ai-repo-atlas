@@ -2,9 +2,9 @@
 
 ⭐ 1,332 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/vipshop/cache-dit) · [官网](https://cache-dit.readthedocs.io) · 组织维护 · 中文 README
 
-**面向 DiT 模型的 PyTorch 原生推理引擎：缓存/量化/并行/卸载**
+**DiT 模型推理引擎：缓存/并行/量化/卸载加速扩散模型**
 
-Cache-DiT 是一个 PyTorch 原生的 DiT（扩散 Transformer）推理引擎，提供缓存运行时（AutoCache V1/V2）、量化工作流（train-free 权重转换）、并行、CPU offload 与注意力后端（FA-2/3、ffpa-attn、Sage-2/3）。支持 NVIDIA GPU、华为昇腾 NPU、AMD GPU 与摩尔线程 MUSA GPU，覆盖 60+ DiT pipeline 家族。通过 generate/serve/convert 等 CLI 使用，serve 提供 OpenAI 兼容 API，并已与 ComfyUI 集成。
+面向 DiT（Diffusion Transformer）管线的 PyTorch 原生推理引擎，提供缓存运行时（V1/V2，AutoCache 默认 V2）、并行（Ulysses/TP）、训练-free 量化转换（NVFP4、FP8 权重）、CPU offload 与多种注意力后端（FA-2/3、ffpa-attn、Sage-2/3）。覆盖 60+ DiT pipeline 家族（150+ 变体），提供 generate/serve/convert 三个 CLI，serve 暴露 OpenAI 兼容 API。已集成 ComfyUI 等社区项目。支持 NVIDIA GPU、华为昇腾 NPU、AMD GPU 与摩尔线程 MUSA（经 torchada）。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Cache-DiT 是一个 PyTorch 原生的 DiT（扩散 Transformer）推理引擎，
 
 ## 能力要点
 
-- 统一缓存运行时，AutoCache 默认 V2 派发路径
-- 提供 generate/serve/convert CLI，serve 暴露 OpenAI 兼容 API
-- 跨硬件运行：NVIDIA GPU、昇腾 NPU、AMD GPU、摩尔线程 MUSA（经 torchada）
-- 覆盖 60+ DiT pipeline 家族（150+ 变体），并与 ComfyUI 集成
+- 统一缓存运行时 V1/V2，AutoCache 默认 V2
+- train-free 量化转换 CLI（31G→14G 示例）
+- OpenAI 兼容 serve API（/v1/videos、/v1/images/generations）
+- ComfyUI 集成，缓存/量化/并行在 Ray worker 内执行
 
 ## 适用场景
 
-- 为 FLUX、MiniMax-H3、Qwen-Image 等视频/图像生成模型加速推理
-- 将全精度权重转换为量化模型后以 OpenAI 兼容 API 提供服务
-- 在 ComfyUI 工作流中启用缓存、量化与并行加速
-- 在昇腾/MUSA 等国产或非 NVIDIA 硬件上运行 DiT 推理
+- 加速 FLUX、Qwen-Image、MiniMax-H3 等 DiT 模型的图像/视频生成推理
+- 多 GPU 环境下并行部署扩散模型服务
+- 将全精度 checkpoint 一次性转换为量化版本以减小体积
+- 在 ComfyUI 工作流中启用缓存与量化加速
 
 ## 场景标签
 
-`推理引擎` `模型量化` `图像生成` · 领域:内容生成
+`图像生成` `视频生成` `推理引擎` `模型量化` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L1: ⚡️🎉A PyTorch-native Inference Engine with Cache, Parallelism, Quantization and CPU Offload for DiTs
 > L5:  Cache-DiT is fast, easy to use, and flexible for various DiTs. It is a PyTorch-native inference engine with cache, 
-> L28:  Serve CLI : To serve a model through the OpenAI-compatible API, use cache_dit.serve . The MiniMax-H3 command below
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9885a946a279` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `885574db0dba` · [字段定义](../../DATASET.md)*

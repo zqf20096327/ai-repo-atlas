@@ -2,9 +2,9 @@
 
 ⭐ 1,026 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/tingaicompass/AI-Compass) · [官网](https://tingaicompass.github.io/) · 个人维护 · 中文 README
 
-**持续周更的全栈 AI 技术导航库，可挂载为 Coding Agent 本地知识库**
+**中文 AI 全栈技术导航与周更前沿速览知识库**
 
-系统策划、周更的 AI 技术导航与知识生态仓库：三层知识架构——每周前沿速览（已至第 72 期）、覆盖大模型/多模态/Agent/RAG/训推基建的 5,100+ 条长期专题条目、原创专栏与可运行实战代码。支持通过 install.sh 将仓库挂载为 Claude Code/Codex 等支持 SKILL.md 的 Coding Agent 本地知识库（软链接方式，git pull 同步更新）。面向初学者、开发者、产品经理、研究人员、企业团队与求职者，另提供双语官网与 Gitee 镜像。
+系统策划、持续周更的 AI 学习与工程实践导航仓库，以三层知识架构组织：周度前沿增量（每周一期速览）、长期沉淀专题（覆盖大模型、多模态、Agent、RAG、训推基建等 5,200+ 条精选条目）以及原创专栏与可运行实战代码。支持将仓库 clone 后通过 install.sh 挂载为 Coding Agent 的本地知识库 Skill（创建软链接，git pull 同步），面向初学者、开发者、产品经理、研究人员、企业团队与求职者。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 5,100+ 条精选条目，覆盖大模型、多模态、Agent、RAG、训推基建等专题
-- 每周前沿速览，已发布 72 期，含 14 条精选与主题归纳
-- 一键挂载为 Coding Agent 本地知识库（SKILL.md 格式，软链接安装）
-- MIT / CC BY 4.0 双协议，提供 Gitee 国内镜像
+- 覆盖 5,200+ 精选条目，按大模型、多模态、Agent、RAG 等专题组织
+- 每周发布前沿速览（已至第 72 期，双语）
+- 可通过 install.sh 一键挂载为支持 SKILL.md 的 Coding Agent 本地知识库
+- 提供 Python 算法精讲与 LLM 面试专题等学习内容
 
 ## 适用场景
 
-- 让 Coding Agent 结合最新周报提炼本周大模型与 Agent 进展
-- 按应用场景检索开源框架与产品做选型对比
-- 为 AI 学习与求职规划循序渐进的清单
-- 追踪前沿论文、开源基座与测评基准
+- 按专题查找大模型、Agent、RAG 等方向的开源项目与论文
+- 每周追踪大模型与智能体领域的前沿进展
+- 让 Coding Agent 基于本地知识库检索开源选型与学习路线
+- 准备 AI 相关岗位面试与系统学习路径
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L27: **AI Compass（开源项目 AI-Compass · 汀丶人工智能） · 全栈 AI 技术导航与知识生态系统 · 可一键接入 Coding Agent 本地知识库**
 > L33: **AI-Compass** 不只是零散的链接合集，而是一个经过系统策划、持续周更的 AI 学习与工程实践生态。无论你是刚踏入 AI 世界的初学者，还是在生产一线做选型与架构落地的开发者，都能在这里找到从基础认知到商业落地的清晰路
 > L48: ## ⚡ AI-Native 接入：一键挂载为 Coding Agent 本地知识库
-> L55: 如果本机还没有 AI-Compass，请先 clone https://github.com/tingaicompass/AI-Compass.git，然后按照 https://raw.githubusercontent.com/
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `86578601fbbc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `f1db678bda18` · [字段定义](../../DATASET.md)*

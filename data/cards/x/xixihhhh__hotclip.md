@@ -2,45 +2,44 @@
 
 ⭐ 635 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/xixihhhh/hotclip) · [官网](https://xixihhhh.github.io/hotclip/) · 个人维护 · 中文 README
 
-**面向创作者的本地优先 AI 视频切片与离线审片桌面工具**
+**本地优先的长视频 AI 切片与字幕校对工具，面向内容创作者**
 
-本地运行的视频切片应用，覆盖导入（本地文件或 YouTube/Bilibili/抖音等 URL）、字幕校对、切片候选评分与一键导出垂直 9:16 短视频。核心机制：10 信号多模态证据（ASR、直播弹幕/聊天、运动等）生成带热度分与理由的高光候选；本地 VAD 校验词级时间轴；剪点锁定式字幕修正需重新审批并生成离线 review.html；可导出 FCPXML、EDL、剪映草稿与 14 工具 MCP 服务。提供桌面安装包、CLI 与源码构建。
+本地运行的桌面/CLI 工具：从长视频（播客、直播回放、课程等）中自动提名高光片段并导出 9:16 竖版短视频，支持词级时间戳字幕校对（校正后锁定剪点）与离线审片（每版导出需重新批准）。机制包括 10 信号高光检测（ASR、直播聊天、B 站/抖音弹幕、YouTube 热度）、本地 VAD 验证词时间线、多段拼接、12 种动效字幕模板、EBU R128 响度母带，并可导出 Jianying 草稿/FCPXML/EDL。AGPL-3.0，无水印无账号；转录可选本地 ASR 或自带密钥的云服务。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 10 信号多模态高光检测（ASR+弹幕+直播聊天+运动等），候选带热度分与理由
-- 剪点锁定字幕修正：修正后需重新审批，附离线 review.html 审片流程
-- 导出剪映/CapCut 草稿、FCPXML v1.10、CMX3600 EDL 与 shot-manifest.json
-- 本地词级转录（SenseVoice/Paraformer/FireRedASR2）与零克隆 14 工具 MCP 服务器
+- 10 信号多模态高光检测（ASR + 直播聊天 + 弹幕导入 + 热度）
+- 字幕校正锁定剪点，新审片目录要求重新批准
+- 三个本地 CPU 友好 ASR 引擎（SenseVoice/Paraformer/FireRedASR2）及可选本地 Qwen3-ASR
+- 导出 Jianying/CapCut 草稿、FCPXML v1.10、CMX3600 EDL 与 shot-manifest.json
 
 ## 适用场景
 
-- 把播客、直播回放、网课长视频切成可发布的竖屏短视频
-- 校对字幕时保持剪辑点不变并按版本重新审批
-- 给剪辑代理（agent）提供 MCP 工具做无人值守切片
-- 导出剪映草稿或 FCPXML 交专业剪辑软件精修
+- 把直播回放、播客、课程自动切成竖版短视频
+- 校正字幕时不破坏已确认的剪点与帧数
+- 离线对比两版导出并核对新版批准状态
+- 导出草稿或 EDL 交给专业剪辑软件继续加工
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+ · 领域:视频创作工具
 
 ## 证据(README 行号)
 
-> L9: # HotClip · Local video clipping and cut-locked caption review
-> L24: **10-signal AI highlight detection · 12 motion caption templates · FCPXML v1.10 & offline review · multi-cam podcas
-> L91: - **Automatic cuts listen for speech first**: A sub-1MB local VAD detector independently verifies the word timeline
+> L108: 2. **Pick highlights**: Local word-level transcription (or import existing SRT/WebVTT) + 10-signal multimodal evid
+> L118:  Pick a transcription engine ② Pick an ASR engine — three local CPU-friendly tiers (SenseVoice / Paraformer / Fire
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `e06a0bfdcbcb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `52576259ffe1` · [字段定义](../../DATASET.md)*

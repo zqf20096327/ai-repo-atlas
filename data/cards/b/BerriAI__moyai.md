@@ -2,9 +2,9 @@
 
 ⭐ 386 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/BerriAI/moyai) · 组织维护
 
-**自托管后台编码代理平台：在自有集群上运行多种 coding harness**
+**自托管后台编码 Agent 运行平台：在自有集群中运行编码工具会话**
 
-在用户自己的 Kubernetes 集群中以隔离沙箱运行编码 harness（Claude Code、Codex、OpenCode、GitHub Copilot 等）的平台。会话可从 Web、Slack、Teams、webhook 或定时自动化触发；每个会话拥有独立沙箱（含 shell、git 与工作区检查点），任务通过 Temporal 在后台执行，断开后可恢复。模型调用经 LiteLLM 网关并携带用户/团队/会话归因；支持 Okta/Entra ID SSO 与工作负载身份短期凭证。部署脚本一键安装，另有 macOS 桌面应用与 CLI。
+在隔离沙箱（本地或自有 Kubernetes 集群）中运行 Claude Code、Codex、OpenCode、GitHub Copilot 等 ACP 编码 harness 的自托管平台。会话可从 Web、Slack、Teams、webhook 或定时自动化发起，由 Temporal 驱动后台执行，支持断线重连与工作区检查点恢复。模型调用经 loopback relay 或已有 LiteLLM 网关完成，并携带用户/团队/会话/trace 归因。本地模式无需 Docker、数据库与登录；本地模式不含团队、SSO、Slack/Teams 集成。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多种 harness 一平台运行，支持 !harness 与 !model 中途切换
-- 沙箱隔离、工作区检查点与基于 Temporal 的断线恢复执行
-- 模型调用经 LiteLLM 网关并带 user/team/session/trace 归因
-- Computer 功能可实时查看并接管沙箱桌面
+- 多 harness 支持，可在线程中途用 !harness/!model 切换 harness 或模型
+- 每会话独立沙箱，含 shell、git 与工作区检查点，Temporal 驱动可恢复执行
+- 每次模型调用携带用户、团队、会话、run 与 W3C traceparent 归因头
+- Computer 功能可实时查看沙箱桌面、接管控制并交还给 harness
 
 ## 适用场景
 
-- 在自有 Kubernetes 集群上运行后台编码代理任务
-- 在 Slack/Teams 中提及即可发起并同步编码会话
-- 团队按用户/团队维度归因与审计模型调用
+- 团队在 Slack/Teams 中发起后台编码任务并由平台追踪
+- 在自有 Kubernetes 集群中为编码 agent 提供隔离且可恢复的执行环境
+- 通过 webhook 或定时自动化触发编码会话
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: ### Self-hosted coding agents for background work.
 > L5: Moyai runs coding harnesses (**Claude Code, Codex, Hermes, OpenCode, Pi, GitHub Copilot, and custom ACP harnesses**)
-> L23: - **Any harness, one platform.** Run Claude Code, Codex, Hermes, OpenCode, Pi, GitHub Copilot, or your own ACP adap
+> L47: - **Models.** Your keys stay in the launcher. Harnesses get a per-run token for a loopback relay that forwards to A
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2c4585ad3bbd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `402b934f1a32` · [字段定义](../../DATASET.md)*

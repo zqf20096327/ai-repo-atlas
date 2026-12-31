@@ -2,9 +2,9 @@
 
 ⭐ 2,015 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/he-yufeng/CoreCoder) · [官网](https://pypi.org/project/corecoder/) · 个人维护 · 中文 README
 
-**约千行级可读的极简编码 agent，供学习与 fork**
+**给想读懂并魔改 coding agent 的开发者的极简 Python 参考实现**
 
-以极简 Python 实现的编码 agent，核心引擎约 2,694 行、全包 7,390 行，定位为通过阅读源码理解编码 agent 原理的可运行参考。提供 agent 循环、模型接口、上下文压缩、八种工具、子 agent、会话、MCP、plan mode 与 hooks；变更加写前需用户确认。通过环境变量对接 OpenAI/DeepSeek/Ollama 等提供方，可作 REPL、一次性命令或 Python 库使用。README 强调其非生产级助手定位，而是学习基础，配套 8 篇中英双语源码解读文章。
+用 Python 实现的极简 coding agent：核心是围绕模型的 while 循环加八个工具（bash、文件读写、glob、grep、todo、子 agent），支持三级上下文压缩、子 agent 并发与依赖编排、计划模式与 hooks，改动性调用先征求用户同意。支持 OpenAI、DeepSeek、Ollama 等任意 LLM 后端（环境变量切换）。定位为源码阅读教材：附 8 篇中英双语文章讲解每行代码的设计决策，鼓励用户 fork 出自己的 agent，自述不是与生产级 agent 竞争的产品。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 核心引擎约 2,694 行纯 Python，全部源码可在一下午读完
-- 八种工具（bash/读写文件/edit_file/glob/grep/todo/子 agent）与三级上下文压缩
-- 通过环境变量对接 OpenAI、DeepSeek、本地 Ollama 等，含 fallback 链与花费上限
-- 可作库使用（from corecoder import Agent, LLM），支持 MCP 扩展工具
+- 引擎 2,701 行、全包 7,419 行纯 Python，可在一下午通读
+- 八个内置工具 + 可选 MCP 工具扩展
+- 三级上下文压缩（50%/70%/90% 分档触发）
+- 1-8 个子 agent 并发，支持 depends_on 顺序分支
 
 ## 适用场景
 
-- 想理解编码 agent 内部实现原理并从源码学习
-- 以它为起点 fork 出自己的编码 agent
-- 在终端用一次性命令让模型完成代码修改或代码评审
+- 想从源码理解 coding agent 内部机制时逐行阅读
+- fork 一份定制成自己的编码 agent
+- 作为库用 Agent/LLM 类构建自己的工作流
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L33: Strip a coding agent down and the core is a `while` loop around a model, plus a few tools that let it act. The hard
-> L35: The engine (loop, model interface, context, tools, sessions) is 2,694 lines once you drop blank lines and comments.
-> L55: |Local Ollama|`OPENAI_API_KEY=ollama OPENAI_BASE_URL=http://localhost:11434/v1 CORECODER_MODEL=qwen2.5-coder`|
+> L27: |What it's for|understand one, then fork your own|production coding assistant|terminal pair-programming|minimal GPT
+> L48: `pip install corecoder` also works. Give it a model and a key; providers are usually just two environment variables
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1ece81d6a8c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `139f08cf962a` · [字段定义](../../DATASET.md)*

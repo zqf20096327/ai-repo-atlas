@@ -2,15 +2,15 @@
 
 ⭐ 525 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/wjluoxiao/XB_ToolBox) · [官网](https://space.bilibili.com/302329373) · 个人维护 · 中文 README
 
-**面向 ComfyUI 新手的 142 节点套件，专注显存优化与 AMD GPU**
+**面向 ComfyUI 新手的 142 节点套件，含显存优化与 AMD GPU 支持**
 
-一套 ComfyUI 自定义节点（142 个），目标用户是刚接触 ComfyUI 的 AI 初学者。机制上包含：统一参数枢纽（图像/视频参数集中设置）、可视化分块教学节点（VAE/时序分块预览）、镜像克隆控制台（把复杂工作流节点克隆为统一面板），以及显存优化（时空分块劫持、UNet/Checkpoint 动态卸载、三级清理策略），使消费级显卡可运行 14B~22B 的 3D-DiT 视频模型。节点数直接读取自 NODE_CLASS_MAPPINGS。Wan 官方模型/采样器/VAE 节点仍来自 ComfyUI-WanVideoWrapper，部分节点为图内成员。
+一套 ComfyUI 自定义节点合集（142 个），覆盖参数集中管理、时空分块可视化、分层显存清理（模型卸载到内存/全量释放）、Block Swap、SageAttention、GGUF 加载器，以及长视频分段接力（InfiniteTalk/Wan Animate/SCAIL）、Wan 节点家族重实现、音频与本地 LLM 节点等。README 称其底层内存调度针对原生 AMD GPU 生态做了实验性优化，目标用户是刚接触 ComfyUI 的 AI 新手，通过克隆控制台面板降低复杂工作流的操作门槛。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 142 个节点，覆盖参数管理、显存优化、长视频接力、音频、本地 LLM 提示等区域
-- 官方采样器/VAE 包装节点注入三级显存清理（不清理/卸载显存/卸载全量+GC）
-- Param Bus + Relay 节点将长视频任务拆为分段接力，缓解单次 OOM
-- VRAM 计算器按 FP8/GGUF 量化预测 WAN/LTX 模型显存占用
+- 142 个节点，涵盖参数管理、显存优化、长视频接力、音频等 13 个区域
+- 分层显存清理与 Block Swap，使消费级 GPU 可运行 14B~22B 视频模型
+- 时空分块双区可视化面板，辅助理解 VAE/Encoder 分块与重叠
+- 官方节点包装器注入清理逻辑且不改底层算法，并自动升级旧 ROCm 命名节点
 
 ## 适用场景
 
-- 在 AMD 消费级显卡上本地部署并运行大型视频生成模型
-- 为 ComfyUI 初学者提供参数集中设置与分块可视化学习
-- 把两分钟级别数字人/说话头视频拆段接力生成避免 OOM
-- 搭建带配音、字幕气泡、频谱图的视频工作流
+- 在显存有限的消费级 GPU 上分段运行大型视频模型工作流
+- 把复杂工作流的常用参数集中到一个面板统一调节
+- 学习理解 ComfyUI 中 VAE 分块、时间切片与重叠概念
+- 制作数字人、分镜短剧等长视频生成工作流
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `模型量化` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7: The primary goal of **XB_ToolBox** is to help AI beginners new to ComfyUI quickly master workflows, making local dep
 > L12: - **Extreme VRAM Optimization:** Through "Spatiotemporal Chunk Hijacking", "Dynamic VRAM Offloading for UNet/Checkp
-> L24: |🎥 Wan node family|24|I2V, first/last frame, VACE, Fun, Camera, Phantom, HuMo, SCAIL, Dancer, Sound, InfiniteTalk —
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `e3c44af165de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 low · 依据 README sha `f5f846d61cb8` · [字段定义](../../DATASET.md)*

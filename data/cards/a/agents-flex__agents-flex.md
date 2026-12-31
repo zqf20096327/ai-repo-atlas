@@ -2,9 +2,9 @@
 
 ⭐ 1,074 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/agents-flex/agents-flex) · [官网](https://agentsflex.com) · 组织维护
 
-**Java 开发者的轻量 AI Agent 应用开发框架**
+**Java 生态的轻量级 AI 应用开发框架，整合 LLM/RAG/Agent 模块**
 
-面向 Java 生态的 AI 应用开发框架，将 LLM 调用、Tool Calling、Agent、RAG、向量存储、Embedding、图像生成、音频、MCP、Skills、Text2SQL 等能力组织为独立 Maven 模块，按需组合。核心兼容 Java 8+，MCP 模块要求 JDK 17+；提供统一模型抽象接口、同步与流式 API、快照恢复与工具审批的持久化 Agent 运行时、OpenTelemetry 可观测性及重试/熔断/负载均衡等生产化机制。
+面向 Java 开发者的 AI 应用开发框架，将 LLM 调用、Tool Calling、Agent 运行时、RAG、向量存储、Embedding、图像/音频生成、MCP、Skills、Text2SQL 等能力组织为可按需组合的 Maven 模块。提供统一模型抽象与同步/流式 API、快照恢复与工具审批的持久化 Agent 运行时、含重试/负载均衡/熔断与 OpenTelemetry 观测的生产化设计。多数模块要求 JDK 8+，MCP 模块要求 JDK 17+，通过 Maven 依赖引入，支持纯 Java 或 Spring Boot。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 统一 ChatModel/EmbeddingModel/ImageModel/RerankModel 抽象，覆盖多模型服务商
-- 持久化 Agent 运行时：快照恢复、工具审批、中间件、事件流
-- 完整 RAG 组件链：文档解析、切分、Embedding、向量库、检索与 Rerank
-- MCP 客户端支持 stdio/http-sse/http-stream 传输并转换外部工具
+- 约 40 个 Maven 模块按需组合，兼容 Java 8+ 与 Spring Boot
+- 持久化 Agent 运行时：快照恢复、工具审批、中间件与事件流
+- 完整 RAG 组件链：解析、分割、Embedding、向量库、Rerank
+- MCP/Skills 支持：stdio/http-sse/http-stream 传输与文件系统技能加载
 
 ## 适用场景
 
 - 构建智能客服与企业知识库
-- 自然语言数据分析（Text2SQL）
-- 接入多家模型服务商的 Java 服务
-- 搭建基于插件的工具型 Agent 系统
+- 自然语言数据分析与 Text2SQL
+- 同时接入多家模型提供商的 Java 服务
+- 基于 MCP 与 Skills 的插件化工具系统
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L7: Agents-Flex is a lightweight AI application development framework for the Java ecosystem. It organizes LLM calls, To
 > L9: It is suitable for building intelligent customer service, enterprise knowledge bases, natural-language data analysis
-> L32: |`agents-flex-chat`|Chat model integrations: OpenAI-compatible APIs, Qwen, Ollama, DeepSeek, LiteLLM, llmman|
+> L14: - **Unified model abstractions**: `ChatModel`, `EmbeddingModel`, `ImageModel`, `RerankModel`, and other interfaces 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f78b9f0a64b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `58e815fdb545` · [字段定义](../../DATASET.md)*

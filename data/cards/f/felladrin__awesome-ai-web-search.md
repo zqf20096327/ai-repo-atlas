@@ -1,10 +1,10 @@
 # felladrin/awesome-ai-web-search
 
-⭐ 1,567 · HTML · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/felladrin/awesome-ai-web-search) · [官网](https://hf.co/spaces/felladrin/awesome-ai-web-search) · 个人维护 · 中文 README
+⭐ 1,567 · HTML · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/felladrin/awesome-ai-web-search) · [官网](https://hf.co/spaces/felladrin/awesome-ai-web-search) · 个人维护
 
-**AI 网页搜索软件的策展清单（开源/闭源/Agent 搜索 API）**
+**AI 网络搜索软件清单：开源/闭源/Agent 搜索 API 按时间线整理**
 
-按时间线组织的 AI 网页搜索软件清单，聚焦 LLM 与网页搜索的结合。分三部分：开源软件（Khoj、Perplexica、Morphic 等）、闭源产品（Perplexity、ChatGPT Search 等）、可接入自有 AI Agent 的网页搜索 API/构建块（SerpApi、Tavily、Exa 等），并说明领域专用搜索 API 不在收录范围。条目附 Demo/截图/主页链接，托管于 Hugging Face Space。
+以时间线形式整理可在 AI 辅助下进行网络搜索的软件清单，覆盖 LLM 与网页搜索结合的三类用例：LLM 摘要式搜索与追问、通过 function calling 进行带搜索的 LLM 对话、Agent 驱动的自动调研并生成报告。内容分三个板块：约 80 个开源软件（含 Demo/截图链接）、约 45 个闭源产品、以及可接入自有 AI Agent 的网页搜索 API/MCP 构建模块。清单同时提供 Hugging Face Spaces 在线版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按时间线整理的开源与闭源 AI 搜索软件清单
-- 收录 LLM 摘要搜索、function calling 聊天搜索、Agent 报告生成三类用例
-- 单独整理可接入 Agent 的网页搜索 API（含 MCP 服务器说明）
-- 托管于 Hugging Face Space 提供在线浏览
+- 开源软件时间线（2021 至 2026 年，含 Demo/截图/主页链接）
+- 闭源 AI 搜索产品时间线
+- 面向 AI Agent 的网页搜索 API/构建模块专表（不含独立终端应用）
+- 提供 Hugging Face Spaces 在线托管版本
 
 ## 适用场景
 
-- 为 AI 搜索类项目调研选型找参考清单
-- 为自己的 AI Agent 挑选可接入的网页搜索 API
-- 了解 LLM+搜索方向软件的时间演进
+- 为自建 Agent 挑选可接入的网页搜索 API
+- 调研 AI 搜索领域开源软件的演进脉络
+- 寻找可自部署的 LLM 网络搜索方案候选
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: A curated list of AI-powered web search software, focusing on the intersection of Large Language Models (LLMs) and w
 > L5: The list is organized as a timeline, containing software that support the following use cases:
-> L151: Web-search APIs you can wire into your own AI agents by pointing the agent at the API docs, or via an MCP server w
+> L152: Web-search APIs you can wire into your own AI agents by pointing the agent at the API docs, or via an MCP server w
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e972a8d7d475` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1e4c6d1a463a` · [字段定义](../../DATASET.md)*

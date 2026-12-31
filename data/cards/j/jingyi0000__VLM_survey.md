@@ -1,10 +1,10 @@
 # jingyi0000/VLM_survey
 
-⭐ 3,137 · 推送 2026-12-29 · [GitHub](https://github.com/jingyi0000/VLM_survey) · 组织维护
+⭐ 3,137 · 推送 2026-12-29 · [GitHub](https://github.com/jingyi0000/VLM_survey) · 组织维护 · 中文 README
 
-**面向科研者系统整理 VLM 视觉任务论文与数据集的清单**
+**视觉-语言模型论文与数据集/基准策展清单，服务研究者**
 
-配套 TPAMI 2024 综述论文《Vision-Language Models for Vision Tasks: A Survey》的论文集仓库：按 VLM 与合成数据、预训练方法、迁移学习（提示学习/测试时适配）、知识蒸馏（检测/分割等）分类收录论文条目，每条含论文链接、会议与代码/项目链接；另整理 VLM 预训练与评测数据集表格（图像分类、图文检索、动作识别、目标检测、语义分割）。接受 Pull Request 补充遗漏论文，README 给出贡献格式模板。
+维护 vision-language models 论文集合，按输出形式分为三类：CLIP 式对齐嵌入模型、多模态 LLM、视觉-语言-动作模型。仓库伴随同名综述论文（IEEE TPAMI 2024），并整理了三类模型的预训练数据集、训练语料与基准测试条目，每条含论文链接、发表会议与代码/项目链接。欢迎社区以 pull request 提交补充条目。定位为文献与资源索引，不包含代码实现或安装方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按预训练/迁移学习/知识蒸馏等类别组织的 VLM 论文清单
-- 收录 VLM 预训练与多任务评测数据集对照表
-- 配套 TPAMI 2024 综述论文并提供引用条目
-- 提供 PR 贡献格式模板，欢迎补充新论文
+- 按 CLIP 式/MLLM/VLA 三个家族组织论文条目
+- 整理三类模型对应的训练数据集与基准清单
+- 伴随 TPAMI 2024 综述论文
+- 接受社区 PR 补充收录条目
 
 ## 适用场景
 
-- 查找某类视觉任务可用的 VLM 方法论文与代码
-- 为 VLM 实验挑选预训练或评测数据集
-- 跟踪视觉语言模型领域的最新会议论文
+- 查找某类视觉-语言模型的代表论文与开源实现
+- 为多模态模型训练选择数据集或评测基准
+- 跟踪 MLLM 与 VLA 领域的最新文献
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: This is the repository of **Vision Language Models for Vision Tasks: a Survey**, a systematic survey of VLM studies 
-> L19: - b. Add the Title, Paper link, Conference, Project/Code link in `README.md` using the following format:
+> L3: A curated collection of **Vision-Language Models (VLMs)**: models that jointly process visual and textual inputs. We
+> L11: This repository originally accompanied our survey **Vision-Language Models for Vision Tasks: A Survey** [Paper], *I
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `e073cc205724` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `eed3252d5b8d` · [字段定义](../../DATASET.md)*

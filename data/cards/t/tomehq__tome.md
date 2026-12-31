@@ -2,9 +2,9 @@
 
 ⭐ 380 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/tomehq/tome) · [官网](https://tome.center) · 组织维护
 
-**面向开发者的开源文档平台：写 Markdown 生成文档站点**
+**开发者的开源文档平台：写 Markdown 生成文档站**
 
-面向开发者的开源文档平台：以 Markdown/MDX 编写内容，生成交互式文档站点，可自托管或使用官方云托管。内置 Pagefind/Algolia 搜索、OpenAPI 自动生成 API 参考、TypeDoc 支持、多语言与多版本管理、内容源对接（GitHub/Notion/API）、静态输出可部署至 Vercel/Netlify/S3 等。带完整 CLI、插件系统、CI/CD 工作流与迁移工具。AI 能力为本地开发环境下的文档对话（需用户自备 OpenAI/Anthropic key）与面向 AI 工具的 MCP 服务器输出。
+面向开发者的开源文档平台：用 Markdown/MDX 写作并构建为静态文档站，可自托管或部署到 Tome Cloud。功能包括 OpenAPI 自动生成 API 参考与交互式 playground、Pagefind/Algolia 搜索、多版本与多语言、GitHub Actions 自动部署、从 GitBook/Mintlify 一键迁移。AI 相关为可选功能：在 `tome dev` 或自建服务器上用用户自己的 OpenAI/Anthropic key 流式问答并附引用，另提供 MCP server 输出机器可读内容。MIT 许可，通过 npm 脚手架创建项目。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Markdown/MDX 编写，Shiki 语法高亮与 6 套主题预设
-- OpenAPI 自动生成 API 参考（含交互 playground）与 TypeDoc
-- 本地 Pagefind 或 Algolia DocSearch 搜索
-- MCP server 为 AI 工具提供机器可读输出；AI 聊天仅限本地开发且需自备 OpenAI/Anthropic key
+- Markdown/MDX 写作，构建为可部署任意位置的静态站点
+- 从 OpenAPI 规范自动生成带交互 playground 的 API 参考
+- AI chat 使用用户自备的 OpenAI/Anthropic key 流式输出带引用
+- 提供 MCP server，为 AI 工具输出机器可读内容
 
 ## 适用场景
 
-- 为开源项目或产品搭建自托管文档站
-- 从 OpenAPI 规范自动生成 API 参考文档
-- 管理多语言、多版本文档并自动部署
-- 从 GitBook/Mintlify 一条命令迁移文档
+- 为开源项目搭建自托管文档站
+- 从 OpenAPI 规范生成 API 参考文档
+- 从 GitBook/Mintlify 迁移现有文档
+- 在文档站中接入基于自有 API key 的问答
 
 ## 场景标签
 
- · 领域:开发者工具/文档
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L6: Tome is an open-source documentation platform for developers. Write Markdown, get a beautiful docs site. Self-host f
-> L39: - **AI chat** — Use your own OpenAI or Anthropic key in local development only
+> L39: - **AI chat** — Stream answers with citations using your OpenAI or Anthropic key in `tome dev` or on your own serve
+> L40: - **MCP server** — Machine-readable output for AI tools
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5fbe8461dec6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0924f677833e` · [字段定义](../../DATASET.md)*

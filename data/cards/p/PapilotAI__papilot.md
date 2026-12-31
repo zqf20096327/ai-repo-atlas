@@ -1,45 +1,46 @@
 # PapilotAI/papilot
 
-⭐ 612 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/PapilotAI/papilot) · [官网](https://papilot.ai) · 组织维护 · 中文 README
+⭐ 612 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/PapilotAI/papilot) · [官网](https://papilot.ai) · 组织维护
 
-**面向学术写作者的 AI LaTeX 编辑器：在 PDF 上标注并审阅 agent 修改**
+**面向学术写作者的 AI LaTeX 编辑器：在 PDF 上标注并审阅 agent 改稿**
 
-一款开源 LaTeX/文档编辑器，工作流围绕 PDF 展开：用户在 PDF 上圈选句子、公式或图并写修改意见，agent 获取对应源码行执行编辑；每次修改以排版后的前后对照呈现，需接受才落入文档。每个任务在独立 Git worktree 中运行，接受后的变更经 commit 进入 Git 历史，并可与 Overleaf 双向实时同步。提供 macOS/Windows/Linux 安装包与 npm CLI，需 Git、TeX 发行版与已登录的 agent。
+以 PDF 为工作界面的桌面 LaTeX 编辑器：用户在 PDF 上圈选句子、公式或图并附批注，agent 据此获取对应源码行进行修改；每次修改以排版后的前后对比呈现，需手动接受/拒绝/评论后才会进入文档。每次任务在独立 Git worktree 中运行，接受后可提交并保留历史；支持与 Overleaf 双向实时同步、手机端远程审阅，以及论文/期刊/会议/海报等模板库（含 Typst Universe 与 400+ 会议模板索引）。通过 Homebrew/Scoop/APT/AUR/Nix/npm 安装，需 Git、TeX 发行版与已登录的 agent。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- PDF 上圈选标注即向 agent 下达修改指令，自动定位源文件行
-- 修改以排版前后对照呈现，Accept/Reject/Comment 人工把关
-- 任务在独立 Git worktree 运行，与 Overleaf 双向实时同步
-- 支持接入 Codex、Claude、Cursor、Copilot 等多种 agent 与模型
+- PDF 圈选标注，agent 获取精确源码行
+- 改动以排版前后对比呈现，接受后才写入文档
+- 与 Overleaf 双向实时同步（约一秒延迟）
+- 每任务独立 Git worktree，改动可提交追溯
 
 ## 适用场景
 
-- 学术论文写作中让 AI 改稿并在 PDF 上逐条审阅
-- 与仍使用 Overleaf 的合作者并行协作写作
-- 从论文/期刊/会议模板创建可编译文档
+- 写作论文时在 PDF 上直接指示 AI 修改句子或公式
+- 与仍使用 Overleaf 的合作者实时协同写作
+- 从期刊/会议模板一键创建可编译文档
+- 通过手机或平板远程审阅并接受改动
 
 ## 场景标签
 
-`AI 写作` `编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 写作` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L1: PapilotPapilot **Next-Generation AI LaTeX Editor**
-> L31: Each edit comes back as a before-and-after on the PDF or rendered page. Accept, reject or comment on it; nothing re
+> L3:  Don't&nbsp;read&nbsp;or&nbsp;write&nbsp;<code>.tex</code>&emsp; Just&nbsp;work&nbsp;on&nbsp;the&nbsp;PDF
 > L117:  Free and open source. Needs Git, a TeX distribution and a signed-in agent.
+> L131:  1. Open your document: a folder, a Markdown file, an Overleaf project or a template. 2. Mark the page. 3. The age
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `7145d6f9d334` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `efb0543439c4` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 2,298 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/vasu-devs/JustHireMe) · [官网](https://www.JustHireMe.ai) · 个人维护
 
-**面向求职者的本地优先职位搜索与申请材料生成工具**
+**给求职者从雇主官网聚合职位并匹配简历的开源求职板**
 
-开源求职看板：浏览来自雇主官网的职位，或在浏览器内导入简历获得匹配推荐。匹配在浏览器本地运行，简历与收藏保存在浏览器存储中，清除站点数据即删除。可选择性接入 AI 生成定制简历与求职信，发送前可预览文本。前端使用 Node.js/npm，本地可运行职位采集器获取真实职位数据；桌面应用开发已暂停。
+开源求职板：从雇主自有招聘页面聚合职位，支持按职位、雇主、地点搜索过滤；用户上传简历或输入经历后在浏览器本地运行匹配，查看要求覆盖情况；可在 My jobs 保存候选清单，准备定制简历与求职信后跳转雇主站点投递。个人资料与保存记录存于浏览器本地，清空站点数据即删除。网站以 Node.js 24 + npm 本地运行，桌面版开发已暂停。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 简历与职位匹配在浏览器本地运行，无需账号或下载
-- 可选接入 AI 生成定制简历与求职信，发送前可预览
-- 简历与收藏数据保存在浏览器本地，清除站点数据即删除
-- 提供职位采集器，可本地抓取真实职位数据
+- 职位匹配与简历导入在浏览器本地运行，无需账号
+- 可生成针对具体职位的定制简历与求职信
+- 职位来源于雇主官方招聘页面，附带采集器写入本地数据文件
+- 提供赞助写作、雇主发现、Greenhouse 表单填写等可选功能
 
 ## 适用场景
 
-- 在浏览器中搜索职位并获得与自身经验的匹配分析
-- 针对特定职位生成定制简历与求职信
-- 本地运行采集器浏览雇主官网发布的职位
+- 不登录第三方平台直接浏览雇主官方职位
+- 上传简历查看职位要求与自身经历的匹配情况
+- 本地运行采集器获取真实职位数据
 
 ## 场景标签
 
-`语义搜索` `AI 写作` · 领域:内容生成
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: JustHireMe is a free, open-source job board. Browse openings from employers’ own careers pages, or add your résumé t
-> L15: Your profile and saved jobs stay in this browser. Clearing site data removes them. If you choose an optional AI pro
-> L44: **Desktop development is on hold.** Existing downloads, releases and the desktop guide remain available. The websit
+> L15: Your profile and saved jobs are kept in this browser. Clearing site data removes them. You can write documents loca
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `836cbf10e87d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `81ac4255669c` · [字段定义](../../DATASET.md)*

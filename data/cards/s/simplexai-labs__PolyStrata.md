@@ -1,10 +1,10 @@
 # simplexai-labs/PolyStrata
 
-⭐ 3,341 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/simplexai-labs/PolyStrata) · [官网](https://heylinger.com/docs/models/polystrata) · 个人维护 · 中文 README
+⭐ 3,341 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/simplexai-labs/PolyStrata) · [官网](https://heylinger.com/docs/models/polystrata) · 个人维护
 
-**在个人电脑上一键运行大型开源 LLM 的本地推理服务**
+**在个人电脑上运行大模型的本地推理引擎与 API 服务器**
 
-PolyStrata 在普通 PC 上运行十四个开源大模型，通过两个引擎：Qwen3.8-Flash-Next 使用 Strata 项目的引擎，其余十三个使用为其自写的引擎。支持 Windows 与 Linux（部分模型 macOS Metal），提供一键安装，在 localhost 暴露 OpenAI/Anthropic 兼容 API，可接入 Claude Code 等编码代理。运行时可在已安装模型间切换；带基准测试命令与 llama.cpp 的对比数据；多数模型需 NVIDIA 显卡，RAM/显存随模型文件大小而定，部分大文件主体驻留 RAM。
+面向普通 PC 用户的本地大模型运行方案：通过 Strata 引擎与自研 strata-poly 引擎运行多款 MoE 与稠密模型（GGUF、NVFP4 等量化格式），提供 OpenAI/Anthropic 兼容的本地 API、CLI 与模型热切换；支持 Windows/Linux/macOS 一键安装与 Docker 部署，README 给出各硬件档位的吞吐测试数据。数据不出本机。
 
 ## 筛选速览
 
@@ -12,25 +12,24 @@ PolyStrata 在普通 PC 上运行十四个开源大模型，通过两个引擎�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一键安装（Windows/Linux），localhost 提供 OpenAI/Anthropic 兼容 API
-- 两个引擎运行十四个模型，运行时可切换已安装模型
-- 支持 llama.cpp 之外的量化格式（Unsloth Dynamic GGUF、ISTA-DASLab GSQ-RCO 等）
-- 内置 benchmark 命令与专家缓存 RAM 控制（--ram-experts-mib/--lock-experts）
+- 双引擎架构：Strata 引擎运行 Qwen3.8-Flash-Next，strata-poly 运行 GLM 5.3 Flash 等十余款模型
+- 本地提供 OpenAI/Anthropic 兼容 API，支持一键启动 Claude Code/Codex/OpenCode 编码代理
+- Windows/Linux/macOS 一键安装脚本与 GHCR Docker 镜像（CUDA 12/13、ROCm）
+- README 按显卡/内存档位给出各模型 tokens/s 实测数据
 
 ## 适用场景
 
-- 在没有服务器的个人电脑上本地运行大模型对话与写代码
-- 为 Claude Code 等编码代理提供本地模型后端
-- 在 8 GB 显存笔记本上运行 30B 级 MoE 模型
-- 用自带 benchmark 在自己显卡上测量推理速度
+- 在本地 PC 上跑大模型对话与写代码，数据不出机
+- 给本地编码代理（Claude Code 等）接自托管模型后端
+- 按手头显卡与内存选型并预估推理速度
 
 ## 场景标签
 
@@ -38,9 +37,8 @@ PolyStrata 在普通 PC 上运行十四个开源大模型，通过两个引擎�
 
 ## 证据(README 行号)
 
-> L5:  Run large AI models on your own PC
-> L18: PolyStrata runs large AI models on a normal PC, models that usually need a server. They chat, write code and work
-> L26: The other thirteen run on an engine written for PolyStrata, with one NVIDIA card or two: on Linux, and all but GLM 
+> L14: |**PolyStrata**|Local MoE & dense model engine, API server, and CLI|Latest Releases (macOS / Linux / Windows)|
+> L68: PolyStrata runs large AI models on a normal PC, models that usually need a server. They chat, write code and work
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `94259be81718` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `fe9f03cca231` · [字段定义](../../DATASET.md)*

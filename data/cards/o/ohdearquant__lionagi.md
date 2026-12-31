@@ -2,9 +2,9 @@
 
 ⭐ 412 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ohdearquant/lionagi) · [官网](https://khive.ai) · 组织维护
 
-**LLM 编排 Python 库：Branch/Session 管理会话与操作流**
+**面向与语言模型协作程序的 Python 编排库**
 
-面向与语言模型协作的程序提供的 Python 库：Branch 封装一次会话，保存消息、调用模型并按模型请求执行函数；Session 持有多个 Branch 并在其上运行操作图。关键机制包括：以 pydantic 模型为答案并自动重试格式不符的回答、支持任意注解函数与 MCP 工具、按轮次/时间/成本上限运行、并发执行无依赖的操作流、将请求与调用记录存于内存或 SQLite。1.x 为默认安装版本，2.0 为 beta（计划 2027 年 3 月发布 2.0.0 正式版）。
+lionagi 提供 Branch 与 Session 两层结构：Branch 保存一段会话、向模型发问并执行模型请求的函数调用；Session 持有多个 Branch 并运行操作图。核心机制包括：以 pydantic 模型约束回答格式并对错误格式自动重问、函数/MCP/文件/Web 工具接入、按轮次/时间/成本的运行限制、可并行的 flow 图、以及保存在内存或 SQLite 的完整调用记录。支持 OpenAI 等多家服务商及自定义函数作为模型来源。2.0 版本开发中，当前默认安装 1.x。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Branch/Session 双抽象：会话管理与操作图编排
-- pydantic 模型作答案，格式不符自动重试
-- 支持 MCP 工具与任意注解函数
-- 运行上限控制：轮次、时间与成本
+- pydantic 模型约束回答格式，错误格式自动重问
+- 支持任意标注函数、MCP 服务器、文件与 Web 工具
+- branch.run 支持按轮次、时间或成本设定运行上限
+- 操作图 flow 支持无依赖操作并行执行，调用记录可存 SQLite
 
 ## 适用场景
 
-- 构建需要函数调用的多会话 LLM 程序
-- 以操作图方式并发编排多个模型调用
-- 需要把模型调用记录落盘到 SQLite 的应用
+- 构建需要函数调用与结构化输出的 LLM 程序
+- 编排多分支会话并按操作图并行执行
+- 需要留存完整模型调用记录用于回溯的场景
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L8: lionagi is a Python library for programs that work with language models. A `Branch` is one conversation: it keeps
-> L9: the messages, asks the model, and calls your functions when the model asks for them. A `Session` holds several
-> L53: - **Flows.** A graph of operations, run at the same time where they do not depend on each other.
+> L48: - **Objects as answers.** Give a pydantic model and get one back. An answer in the wrong form is asked for again.
+> L55: - **Many models.** OpenAI, Anthropic, Gemini, OpenRouter, DeepSeek, Groq, NVIDIA NIM, Perplexity, Ollama, any serve
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6c9c7f33cd40` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `70bf3c36f89e` · [字段定义](../../DATASET.md)*

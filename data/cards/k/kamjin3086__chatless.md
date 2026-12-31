@@ -2,9 +2,9 @@
 
 ⭐ 312 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kamjin3086/chatless) · [官网](https://kamjin3086.github.io/chatless) · 个人维护 · 中文 README
 
-**本地优先的桌面 AI 聊天客户端，含 RAG 知识库**
+**本地优先的多模型 AI 桌面聊天客户端，支持 RAG 与 agent**
 
-基于 Tauri 2.0 与 Next.js 的桌面聊天应用，支持接入 OpenAI、Anthropic、DeepSeek 等云端服务或 Ollama、LM Studio 本地模型；提供文档解析（PDF/Word/Markdown）、向量检索 RAG 知识库、Vision 图像理解、agent 运行时与技能系统、MCP 工具集成与 Prompt 管理；数据本地存储，并支持 WebDAV 同步提示词、技能与提供商配置（API 密钥除外）。Windows/macOS/Linux/Android 提供安装包，Windows 部分环境需 VC++ 运行库。
+基于 Tauri 2.0 与 Next.js 的桌面 AI 聊天客户端，可接入 OpenAI、Anthropic、DeepSeek 等云端服务或 Ollama、LM Studio 本地模型，数据全部存储在本地。功能覆盖 PDF/Word/Markdown 文档解析与向量检索（RAG）知识库、Vision 图像分析、agent 运行时与技能系统、MCP 工具集成、Prompt 管理及 WebDAV 多设备同步（API 密钥除外）。Windows/macOS/Linux 提供安装包，Android 提供 ARM64 预览 APK。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多提供商接入：云端服务与 Ollama、LM Studio 本地模型
-- 本地 RAG 知识库，支持 PDF、Word、Markdown 文档解析
-- 内置 agent 运行时与技能系统，可扩展 MCP 工具
-- WebDAV 多设备同步，API 密钥不参与同步
+- 接入云端与本地模型（OpenAI、Anthropic、DeepSeek、Ollama、LM Studio）
+- 本地 RAG 知识库与 PDF/Word/Markdown 文档解析
+- agent 运行时与技能系统，处理文件、知识与轻量编码任务
+- MCP 协议集成与 WebDAV 同步（API 密钥除外）
 
 ## 适用场景
 
-- 在桌面端与多种云端或本地大模型对话
-- 把本地文档建成知识库用 RAG 提升回答准确性
-- 离线或注重隐私的场景下使用本地模型聊天
-- 用技能系统和 MCP 扩展模型处理文件与轻量编码任务
+- 在本地桌面端与多种大模型对话并保存历史
+- 为 PDF、Word 等本地文档建立知识库做检索问答
+- 配置 Ollama 离线使用本地模型
+- 通过技能和 MCP 扩展模型处理文件与编码任务
 
 ## 场景标签
 
-`聊天机器人` `RAG` `文档解析` `提示工程` · 领域:Agent 开发
+`聊天机器人` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5:  基于 Tauri 2.0 与 Next.js 的本地优先 AI 聊天客户端
 > L18: chatless 是一个桌面 AI 聊天客户端，支持接入多种云端 AI 服务（OpenAI、Anthropic、DeepSeek 等）或本地模型（Ollama、LM Studio）。数据完全存储在本地，支持文档解析与向量检索（RA
 > L27: - 本地 RAG 知识库 - 向量检索提升回答准确性
+> L23: - Agent 运行时 - 模型自主处理文件、知识与轻量编码任务
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a3f2318155c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e27ce61440b3` · [字段定义](../../DATASET.md)*

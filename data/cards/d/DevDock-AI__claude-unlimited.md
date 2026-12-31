@@ -1,10 +1,10 @@
 # DevDock-AI/claude-unlimited
 
-⭐ 451 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/DevDock-AI/claude-unlimited) · [官网](https://github.com/DevDock-AI/claude-unlimited#readme) · 个人维护
+⭐ 451 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/DevDock-AI/claude-unlimited) · [官网](https://github.com/DevDock-AI/claude-unlimited#readme) · 组织维护
 
-**Claude Code CLI 订阅/API 密钥池化轮换工具**
+**本地仪表盘为 Claude Code 轮换多账号订阅与 API key，额度用完自动切换**
 
-本地运行的代理与仪表盘：将 Claude Pro/Max/Ultra、ChatGPT/Codex、Grok 订阅及 Anthropic/Gemini API 密钥汇成供应池，接入 Claude Code CLI；账户达到用量上限后在请求间自动切换，无需中断会话。通过将其他模型响应转换为 Anthropic API 形状实现路由，带用量统计、成本追踪、HUD 与活动日志。凭据存于系统密钥环，100% 本地无云端组件。macOS 测试最充分，Windows/Linux 为尽力支持。
+以本地代理形式运行的工具：把 Claude（Pro/Max/Ultra）、ChatGPT/Codex、Grok 订阅及 Anthropic、Gemini 等 API key 汇入一个池，在请求间隙自动切换到下一账号，Claude Code 会话不中断、上下文保留。请求被转换为 Anthropic API 形状，含流式输出与模型映射设置；提供本地仪表盘展示用量、费用与活动日志，凭据存于系统密钥库。源码声明 100% 本地运行、无遥测。开发者主要在 macOS 上开发测试，Windows/Linux 为尽力支持。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多订阅与 API 密钥混合池化，达到限额后在请求间自动切换
-- Codex/Grok/Gemini 账户响应转换为 Anthropic API 形状，Claude Code 无感知
-- 100% 本地：无遥测、无云端组件，凭据存 OS 密钥环
-- 本地仪表盘：实时用量、成本追踪、按项目归属与活动日志
+- 账号在请求间自动轮换，会话与上下文保持不中断
+- 将 Codex/Grok/Gemini 账号翻译为 Anthropic API 形状，含 token 级流式
+- 本地仪表盘：用量条、费用追踪、按项目归属与活动日志
+- 凭据存于系统密钥库，导出支持加密
 
 ## 适用场景
 
-- 多个 Claude 订阅轮换，避免会话因用量限额中断
-- 在 Claude Code 中使用 ChatGPT/Codex 账户的额度
-- 本地仪表盘查看各账户用量与成本
+- 多个 Claude/GPT 订阅账号轮着用，避免单一账号限额中断会话
+- 在 Claude Code 中通过 GPT/Grok 账号继续开发会话
+- 本地追踪多账号用量与费用
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 ## 证据(README 行号)
 
 > L6: Anthropic and Gemini API keys, into one continuous supply for Claude Code. When an account runs dry, the next one ta
-> L60: ||**Claude Code, powered by GPT** — a Codex account is translated to and from the Anthropic API shape, with real to
-> L89: **The rotation is invisible to Claude Code.** It sends one request, gets one answer. It is
-> L99: - **No account. No sign-up. No cloud component.** There is no Claude Unlimited server. It
+> L72: |🔒|**100% local** — no account, no telemetry, no cloud. Your credentials never leave your machine.|
+> L83:    claude  (or any Anthropic-API client)
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `4682d1ae8b75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `cf97a0055e0a` · [字段定义](../../DATASET.md)*

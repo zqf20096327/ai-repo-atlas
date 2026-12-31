@@ -2,15 +2,15 @@
 
 ⭐ 4,605 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gptme/gptme) · [官网](https://gptme.org/) · 组织维护
 
-**终端内运行的本地优先个人 AI agent，写代码、执行命令、浏览网页**
+**在终端运行的本地 AI agent，写代码、执行命令、浏览网页**
 
-在终端中运行的个人 AI agent CLI，可在笔记本、ssh、tmux、无头服务器与 CI 管道中运行。内置 shell、Python、文件读写补丁、Playwright 浏览器、视觉、computer use 等工具，输出回喂以自我纠错；支持插件、技能（Anthropic 格式）、Lessons 与 Hooks 的分层扩展，兼容 MCP 客户端/服务器与 ACP。提供 Web UI、REST API 服务器、TUI 及 Linux/macOS/Windows 桌面应用，通过 pipx 安装。
+gptme 是运行于终端的个人 AI agent，可在笔记本、ssh、tmux、无头服务器和 CI 中运行。内置 shell、Python、文件读写、Playwright 浏览器、视觉、截图、tmux、subagent、MCP 等工具，输出反馈给模型实现自我修正。支持 Anthropic、OpenAI、DeepSeek 等多家服务商，可通过现有 ChatGPT 订阅或本地 Ollama 等服务器使用。扩展体系包括插件、技能、课程与钩子；提供 TUI、Web UI、REST API 服务器，以及 Linux/macOS/Windows 桌面应用。以 pip/pipx 安装，开源免费。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 内置 shell/ipython/patch/browser/vision/computer 等工具集
-- 分层扩展：插件、Skills、Lessons、Hooks 与 gptme-contrib 社区包
-- MCP 双向支持：作为客户端加载外部服务器，也可作为 MCP 服务器暴露工具
-- 跨 harness 共享的本地 Markdown 记忆库（含 Claude Code/Codex 集成）
+- 内置 20+ 工具：shell、Python、文件 patch、Playwright 浏览器、桌面控制、subagent 等
+- 多服务商接入：Anthropic/OpenAI/DeepSeek 等，可复用 ChatGPT 订阅或经 Ollama/llama.cpp 本地运行
+- 分层扩展：插件、技能（Anthropic 格式）、课程系统、生命周期钩子、MCP 双向集成
+- 多形态交付：CLI、Textual TUI、可自托管的 Web UI 与 REST API、桌面应用
 
 ## 适用场景
 
-- 在终端里让 agent 代写并运行代码、修改文件、提交到 GitHub
-- 自托管 Web UI 在浏览器中对话并访问全部工具
-- 基于 gptme-agent-template 构建自己的持久化自主 agent
-- 通过 MCP 服务器把 shell/Python 工具暴露给 Claude Desktop 或 Cursor
+- 在终端里让 agent 写代码、跑命令并自我修正
+- 通过 ssh/tmux/CI 在无头服务器上运行自治 agent
+- 用本地模型搭建数据不出本机的 agent 工作流
+- 基于 gptme-agent-template 构建自己的持久化 agent
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` · 领域:编码与开发
+`AI 助手` `编码 Agent` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L49: 📜 A personal AI agent that runs anywhere a terminal runs — your laptop,
 > L55: Free and open-source. Works with Anthropic, OpenAI, Google, SpaceXAI, DeepSeek, OpenRouter, Requesty,
-> L194: gptme equips the AI with a rich set of built-in tools:
+> L197: |Tool|Description|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d25658443df4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `417fb171cae0` · [字段定义](../../DATASET.md)*

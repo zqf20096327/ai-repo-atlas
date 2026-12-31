@@ -2,9 +2,9 @@
 
 ⭐ 1,721 · Dockerfile · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/YanWenKun/ComfyUI-Docker) · [官网](https://hub.docker.com/r/yanwk/comfyui-boot) · 个人维护 · 中文 README
 
-**为 ComfyUI 提供 Docker 容器镜像与启动配置**
+**用 Docker 运行 ComfyUI 的镜像与启动脚本仓库**
 
-为 ComfyUI（一个模块化的内容生成引擎）提供 Docker 镜像仓库，用户通过 docker run 命令挂载缓存与输出目录即可运行。镜像按后端与打包方式分多个标签：slim 版仅含 ComfyUI 与 ComfyUI-Manager 及依赖，megapak 版额外打包开发工具链与数十个自定义节点插件，另有 nightly 测试版与归档镜像。支持 NVIDIA GPU（CUDA 12.6–13.4）、AMD GPU（ROCm 6–10）、Intel GPU（XPU）及纯 CPU 运行，采用木兰公共许可证第 2 版。
+提供一组用于运行 ComfyUI（一个模块化内容创作 AI 引擎）的 Docker 镜像与 Dockerfile，发布于 Docker Hub。镜像按 GPU 架构与 CUDA 版本划分标签：slim 系列只含 ComfyUI 与 ComfyUI-Manager 及依赖，便于后续安装自定义节点；megapak 系列为含开发工具包与数十个自定义节点的一体化镜像；另提供 AMD ROCm、Intel XPU 与纯 CPU 镜像，以及使用开发版 PyTorch 的 nightly 镜像。README 给出目录挂载的快速启动脚本。采用木兰公共许可证第 2 版。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 提供按 CUDA/ROCm/XPU/CPU 区分的多个 Docker 镜像标签
-- megapak 镜像内置开发套件与数十个自定义节点插件
-- slim 镜像预装依赖，便于后续安装自定义节点
-- 附 CUDA 版本与 GPU 架构兼容对照表
+- 多种镜像标签：slim（精简）与 megapak（含数十个自定义节点的一体化包）
+- 覆盖 NVIDIA CUDA 12.6–13.4、AMD ROCm 6–10、Intel XPU 及纯 CPU 镜像
+- 提供 nightly 镜像使用开发版 PyTorch 测试最新特性
+- 发布于 Docker Hub（yanwk/comfyui-boot）
 
 ## 适用场景
 
-- 用 Docker 在 NVIDIA/AMD/Intel GPU 上运行 ComfyUI
-- 避免本地配置 CUDA 与 Python 环境
-- 需要开箱即用的自定义节点插件集合时选 megapak 镜像
+- 在容器中快速部署 ComfyUI 而不污染宿主环境
+- 为不同 NVIDIA/AMD/Intel GPU 选择对应 CUDA/ROCm/XPU 镜像
+- 需要预装大量自定义节点的开箱即用环境
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+ · 领域:AI 图像生成/部署工具
 
 ## 证据(README 行号)
 
 > L1: # Docker images for ComfyUI
 > L8: https://github.com/Comfy-Org/ComfyUI[ComfyUI] -
-> L9: a modular AI engine for content creation.
+> L72: The `slim` images start with only ComfyUI and ComfyUI-Manager, yet include many dependencies to make future Custom 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e4701073e32d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `36b1487383a7` · [字段定义](../../DATASET.md)*

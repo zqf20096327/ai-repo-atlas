@@ -2,9 +2,9 @@
 
 ⭐ 1,506 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ENTERPILOT/GoModel) · [官网](https://gomodel.enterpilot.io/?utm_source=github_desc) · 组织维护
 
-**自托管 AI 网关：为 agent 统一多家模型 API 接入与管理**
+**面向 agent 的自托管 AI 网关：统一多提供商 API 接入**
 
-用 Go 编写的自托管 AI 网关：应用与 SDK 通过 OpenAI、Anthropic、Gemini 三种兼容端点访问多家 LLM 提供商，官方 SDK 无需改动只需改 base URL。提供按用户/密钥的预算、速率限制、模型访问控制、缓存、故障转移、会话保持、成本追踪，以及 Prometheus/OpenTelemetry 可观测性和仪表盘。含 MCP 网关聚合与插件机制；另有商业版 GoModel Pro 提供提示压缩、智能路由与 OIDC 单点登录。
+用 Go 编写的自托管 AI 网关，让 Claude Code、Codex 等编码 agent 及自建 agent 通过同一端点访问多家 LLM 提供商。提供 OpenAI、Anthropic、Gemini 三种兼容 API 格式，官方 SDK 无需改动即可使用。核心机制包括按用户/团队/key 的预算与限流、缓存、故障转移、虚拟模型负载均衡、会话粘滞、护栏与插件系统、Prometheus/OpenTelemetry 可观测性。配置支持 .env、config.yaml 与仪表盘；另有含智能路由、OIDC SSO 的商业版 Pro。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 三种兼容 API 格式（OpenAI/Anthropic/Gemini），官方 SDK 无需改动即可接入
-- 按密钥的预算、速率限制、模型访问控制与成本追踪
-- 故障转移、重试、断路器与会话保持路由
-- Prometheus 指标、OpenTelemetry 追踪与实时请求日志
+- OpenAI/Anthropic/Gemini 三种兼容 API 端点，官方 SDK 直接可用
+- 预算、限流、成本追踪、缓存、故障转移、会话粘滞等网关功能
+- MCP 网关与 Passthrough API、护栏与插件机制
+- Prometheus 指标、OpenTelemetry 追踪与实时请求流
 
 ## 适用场景
 
-- 为团队 agent 统一分配密钥、预算与模型权限
-- 多提供商间做故障转移与负载均衡
-- 追踪并分析各 agent 的 token 用量与成本
-- 把多个 MCP 服务器聚合到一个认证端点
+- 给编码 agent（Claude Code/Codex 等）统一配置模型端点与密钥
+- 企业为每个开发者和 agent 分配预算、限流与模型访问权限
+- 多提供商间做故障转移与虚拟模型负载均衡
+- 在仪表盘中追踪 token 用量与成本
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `编码 Agent` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L17:  Run coding agents like Claude Code, Codex, and T3 Code - and the agents you build yourself - through one self-host
-> L29: This year, enterprises use AI through agents more than through plain SDK calls - and that traffic is where the spen
-> L94: GoModel accepts requests in three compatible formats:
+> L96: - OpenAI-compatible at `/v1`
+> L216: GoModel Pro is the commercial build: the same gateway, configuration, and dashboard, with licensed extensions.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `7365b9ecefbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `628d3c92077f` · [字段定义](../../DATASET.md)*

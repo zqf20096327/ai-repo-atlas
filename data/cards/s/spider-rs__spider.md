@@ -2,9 +2,9 @@
 
 ⭐ 2,912 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/spider-rs/spider) · [官网](https://spider.cloud/github) · 组织维护
 
-**面向开发者的 Rust 网页爬取与抓取库，输出 markdown**
+**用 Rust/Python/Node.js 抓取整站网页并输出 markdown 的爬虫**
 
-以 Rust crate 为核心的网页爬取与抓取工具：给出 URL 即抓取整站页面并流式返回，输出 markdown 可直接供模型或向量库使用。支持纯 HTTP 抓取，带 chrome feature 时用无头 Chrome 渲染需要 JavaScript 的页面；提供页数/深度/延迟/并发/robots.txt/正则黑白名单等限制项、cron 定时与缓存、WARC 1.1 输出、spider_worker 分布式抓取、代理与截图等 Chrome 控制。本地模式免费、MIT 许可、无需 API key；另提供 Spider Cloud 托管服务与 CLI、Node.js、Python、MCP server 多端安装形式。
+Spider 提供开源爬虫与 Spider Cloud 托管两种形态，API 一致且可互换：给定 URL 后并发抓取链接，逐页流式返回内容，可输出 markdown。本地模式默认 HTTP 抓取，对需要 JavaScript 的页面调用 headless Chrome 渲染；支持页数/深度/预算限制、robots.txt、正则 allow/deny 列表、cron 定时、磁盘或内存缓存、WARC 1.1 输出、多机 spider_worker 分发、代理与远程 Chrome。开源版 MIT 许可，无需 API key；云版按站点计费（$40/月起）。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- HTTP 优先抓取，smart feature 下仅对需要 JS 的页面调用无头 Chrome
-- 流式返回：subscribe() 每页落地即交付，输出 markdown
-- 页数/深度/预算/并发/robots.txt/正则黑白名单等可配置限制
-- 多机抓取：decentralized feature 将抓取移至 spider_worker 进程
+- smart 模式：HTTP 优先抓取，仅对 JS 页面启动 Chrome
+- 流式输出（subscribe）与 cron 定时、HTTP 缓存、WARC 1.1
+- decentralized 特性可将抓取分发到 spider_worker 多机进程
+- 提供 CLI（spider_cli）与 MCP 服务器（spider_mcp）
 
 ## 适用场景
 
-- 为 LLM 或向量库抓取整站内容并转为 markdown
-- 批量抓取需要 JavaScript 渲染的站点页面
-- 定时执行带缓存的站点爬取任务
-- 通过 MCP server 让编码类 AI agent 调用爬取能力
+- 整站抓取并转换为 markdown 供后续处理
+- 为 AI agent 提供 MCP 网页抓取工具
+- 对需要登录态或 JS 渲染的站点做截图与拦截抓取
+- 多机分布式爬取大规模站点
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`网页抓取` `浏览器自动化` `文档解析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5:  Crawl and scrape the web from Rust, on Spider Cloud or your own machine.
-> L36: `Smart` mode sends each request through Spider's proxies. When that fetch fails, it hands the page to the scrape AP
-> L79: - **HTTP first, Chrome when a page needs it.** With the `smart` feature, `crawl_smart()` fetches over plain HTTP an
+> L19: Give Spider a URL and it crawls the site, handing you each page as it lands. It comes in two forms with the same AP
+> L22: - **Open source Spider** is the MIT licensed crawler you install. It runs on your machine, free and without an API 
+> L126: Spider Cloud hosts an MCP server at `https://mcp.spider.cloud/mcp`. It signs in with OAuth on the first tool call.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f57cf0003d83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `939444557157` · [字段定义](../../DATASET.md)*

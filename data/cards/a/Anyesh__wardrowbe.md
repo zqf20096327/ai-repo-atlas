@@ -2,9 +2,9 @@
 
 ⭐ 997 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Anyesh/wardrowbe) · [官网](https://wardrowbe.com) · 个人维护
 
-**自托管 AI 衣橱管理应用：拍照入库并生成穿搭建议**
+**自托管 AI 衣橱管理应用：拍照入库并按天气/场合推荐穿搭**
 
-自托管的衣橱管理应用，技术栈为 Next.js 前端 + FastAPI 后端 + PostgreSQL + Redis。用户上传衣物照片后由视觉模型自动提取颜色、款式等标签，文本模型按天气和场合生成每日穿搭建议；支持家庭成员多衣橱、穿着记录与评分、洗护跟踪、穿着分析统计，以及通过 ntfy/Mattermost/email 的定时通知。AI 通过任意 OpenAI 兼容 API 接入，支持 Ollama 本地模型；也可关闭内部 AI，改由外部 agent 或手工操作补全。提供 Docker Compose 与 Kubernetes 部署，另有 Google Play 与 App Store 移动客户端。
+基于 Next.js + FastAPI 的自托管衣橱管理应用：上传衣物照片后由视觉模型自动提取颜色、图案、款式并打标签，文本模型按天气、场合与用户偏好生成每日穿搭建议，支持家庭成员多衣橱、穿着记录与评分、洗护追踪、穿着统计分析和 ntfy/Mattermost/邮件的定时推送。AI 部分接入任意 OpenAI 兼容 API，可完全关闭内部 AI 后手动使用；通过 Docker Compose 部署，另提供 Kubernetes 清单与 iOS/Android 移动端应用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 拍照入库，AI 自动提取衣物颜色、款式标签
-- 按天气、场合匹配的每日穿搭建议与定时通知
-- 兼容任意 OpenAI API 的服务（OpenAI/Ollama/LocalAI）
-- 9 种界面语言，含简繁中文
+- AI 视觉模型自动从衣物照片提取颜色、图案、款式
+- 按天气、场合与偏好的每日穿搭推荐与定时推送
+- 兼容任意 OpenAI API，支持 Ollama 本地离线运行
+- 支持 10 种语言界面与家庭成员多衣橱
 
 ## 适用场景
 
-- 在家自托管管理全家人衣橱
-- 每天收到结合天气的穿搭推荐
-- 统计记录衣物的穿着频率与搭配偏好
+- 拍照整理自己的衣物并获取每日穿搭建议
+- 全家人的衣橱统一管理与穿着记录
+- 内网自托管部署，数据留在自己硬件上
 
 ## 场景标签
 
- · 领域:生活工具/个人管理
+ · 领域:生活/自托管应用
 
 ## 证据(README 行号)
 
 > L33: Self-hosted wardrobe management with AI-powered outfit recommendations. Take photos of your clothes, let AI tag the
-> L144: Internal AI is optional. Set `AI_INTERNAL_ENABLED=false` to run the backend with
-> L157: wearing items and building outfits by hand all keep working. If an external agent
+> L44: - **Works with any AI** - OpenAI, Ollama, LocalAI, or any OpenAI-compatible API
+> L90: Wardrowbe works with any OpenAI-compatible API. You need two types of models:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c0b2f7dbb347` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `360e2dc72f09` · [字段定义](../../DATASET.md)*

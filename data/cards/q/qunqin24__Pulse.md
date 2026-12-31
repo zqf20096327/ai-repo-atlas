@@ -2,9 +2,9 @@
 
 ⭐ 716 · Swift · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/qunqin24/Pulse) · [官网](https://qunqin24.github.io/Pulse/) · 个人维护 · 中文 README
 
-**屏幕边缘监控 AI 编码工具用量额度的 macOS 菜单栏应用**
+**在屏幕边缘显示 87+ AI 编码工具用量与重置时间的 macOS 监视器**
 
-常驻屏幕边缘浮动栏/菜单栏的用量监控工具，聚合 87 个 AI 编码服务（Claude Code、Codex、Grok Build、GitHub Copilot、Kimi Code 等）的额度余量，以圆环呈现；数值读取服务自身报告的用量端点或本机凭据，不做猜测，不设自有账号或服务器。附带燃烧率预测、token 消费计价、服务状态通知、用量回顾卡片及电池/CPU/GPU 等系统指标。提供 macOS dmg 安装包与 Windows 预览版，可用 Xcode + Rust 从源码构建。
+开源免费的桌面监视应用，运行于屏幕边缘浮轨或菜单栏，读取 Claude Code、Codex、GitHub Copilot 等 87 个 AI 编码服务的用量配额与重置时间，数据来自服务自身 API、编辑器会话、本地语言服务器或用户提供的密钥。功能包括用量环、燃尽率预测、54 个本地客户端的 token 花费统计（按公开 API 价率换算多币种）、服务状态页监测与故障通知。提供 macOS dmg 与 Windows 预览版安装包，无 Pulse 账号与服务端，凭据加密存于本地。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 87 个 AI 编码服务的用量圆环聚合，数值取自服务自身报告
-- 无自有账号/服务器，凭据留在本地并加密
-- 燃烧率预测、token 消费按公开 API 价格计价、多币种估算
-- 可从源码构建：Xcode（macOS 26 SDK）+ Rust
+- 监视 87 个 AI 编码服务的配额、重置时间与燃尽率预测
+- token 花费统计按公开 API 价率折算多币种（含人民币/新台币等）
+- 44 个服务商状态页监测与故障通知，支持 --json 脚本输出与自定义扩展
+- 无账号无服务器，密钥本地加密，6 种界面语言
 
 ## 适用场景
 
-- 同时使用多个 AI 编码订阅时盯住剩余额度，避免撞限
-- 统计本机各 AI 客户端的 token 消费与花费
-- 收到服务商故障或额度重置的通知
+- 同时使用多个 AI 编码订阅时查看各服务剩余配额
+- 预测重置周期内是否会触达用量上限
+- 统计团队或个人在 AI 工具上的 token 花费
+- 监控 AI 服务商是否出现故障
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L6:  A free, open-source macOS monitor that sits on the edge of your screen and shows every AI coding limit at a glance.
-> L24: - **Eighty-seven services at a glance** — Claude Code, Codex, Grok Build (formerly Cursor), GitHub Copilot, Antigra
-> L115: 87 services, each read the way the product itself works — its own usage endpoint, the editor's login, a local lang
+> L122: ## Supported Providers & Data Routes
+> L139: Pulse reads usage through a service’s own API, an editor session, a local language server or a key you provide. Ch
+> L143: - **No Pulse account, no Pulse server** — your Mac talks to the services you use, under your own logins.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3e8957cd4ab5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3d0e18c5e2d5` · [字段定义](../../DATASET.md)*

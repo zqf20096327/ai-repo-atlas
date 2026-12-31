@@ -2,9 +2,9 @@
 
 ⭐ 442 · MDX · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Mintplex-Labs/anythingllm-docs) · [官网](https://docs.anythingllm.com) · 组织维护
 
-**AnythingLLM 官方文档站点仓库，供本地开发与贡献**
+**为 AnythingLLM 用户与贡献者提供的官方文档站**
 
-Mintplex Labs 维护的 AnythingLLM 产品文档仓库，基于 Next.js 构建（含 Vercel 部署标签），目录含 public/images 等静态资源。README 仅给出本地开发流程：git clone 克隆、yarn 安装依赖、yarn dev 启动开发服务器；另有贡献指引章节，项目采用 MIT 许可。仓库本体为文档内容，不含 AI 运行代码。
+Mintplex Labs 维护的 AnythingLLM 官方文档仓库，基于 Next.js/MDX 构建。README 描述文档的本地开发流程：git clone 后用 yarn 安装依赖并启动开发服务器；构建时通过脚本自动从 MDX 文件生成 llms.txt（结构化索引）与 llms-full.txt（完整 Markdown 文档），供 LLM 相关用途读取，也可用 yarn llms 单独重新生成。采用 MIT 许可。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@ Mintplex Labs 维护的 AnythingLLM 产品文档仓库，基于 Next.js 构建�
 
 ## 能力要点
 
-- AnythingLLM 产品的官方文档源码
-- 提供本地开发三步流程（clone/yarn/yarn dev）
-- MIT 许可，接受社区贡献
+- MDX 文档构建时自动生成 llms.txt 与 llms-full.txt
+- 提供 yarn dev 本地开发与 yarn llms 单独再生成入口
+- MIT 许可并接受社区贡献
 
 ## 适用场景
 
-- 查阅或本地预览 AnythingLLM 的使用文档
-- 为 AnythingLLM 文档提交修正或补充
-- 了解 AnythingLLM 文档站点的组织结构
+- 查阅 AnythingLLM 的安装与使用文档
+- 以 llms.txt 形式让 LLM 读取全部文档内容
+- 为 AnythingLLM 文档提交改进
 
 ## 场景标签
 
- · 领域:LLM 应用/文档
+ · 领域:开发者文档
 
 ## 证据(README 行号)
 
-> L1: AnythingLLM logo
 > L3: ## Project Structure
+> L34: `yarn build` runs `scripts/generate-llms.mjs` before `next build` to automatically generate `public/llms.txt` (stru
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `067ee06e9e86` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4b4649d48920` · [字段定义](../../DATASET.md)*

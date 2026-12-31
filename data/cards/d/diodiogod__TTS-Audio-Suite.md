@@ -2,9 +2,9 @@
 
 ⭐ 1,323 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/diodiogod/TTS-Audio-Suite) · 个人维护
 
-**给 ComfyUI 用户提供统一节点的多引擎本地 TTS 与变声套件**
+**ComfyUI 多引擎本地 TTS/语音转换扩展：24 引擎统一节点**
 
-作为 ComfyUI 自定义节点集，通过 24 个引擎（F5-TTS、ChatterBox、Higgs Audio、VibeVoice、RVC 等）提供统一接口的文本转语音、语音转换、ASR 转写与音频后处理，并集成 RVC 模型训练流程。SRT 字幕工作流是核心功能之一：可转写生成 SRT、从编辑后的文稿重建字幕、按纯文本估算时间轴，支持分段缓存避免重复生成。架构上将脆弱引擎隔离到独立运行时，主环境运行于 Transformers 5。
+面向 ComfyUI 用户的本地语音扩展：将 24 个 TTS/ASR/VC 引擎（F5-TTS、ChatterBox、Higgs Audio、Qwen3-TTS、RVC 等）接入统一的 TTS Text、SRT、转写与变声节点，支持多语言、SRT 字幕时序同步、分段缓存、角色与语言切换、RVC 训练及音频后处理。可选接入 Audio.cpp 运行时以访问 GGUF 本地模型。采用运行时隔离架构，主环境基于 Transformers 5。部分引擎体积达数 GB 至数十 GB。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-24g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 24 个引擎统一接入：TTS、语音转换、ASR、音效生成
-- SRT 字幕工作流：转写、重建字幕、时间轴估算、分段级缓存
-- 集成 RVC 训练工作流与 VoxCPM2 LoRA 训练加载
-- 运行时隔离架构：脆弱旧引擎使用共享 legacy 运行时
+- 24 个引擎统一接入 ComfyUI 节点（TTS、ASR 转写、语音转换、RVC 训练）
+- SRT 字幕工作流：转写生成 SRT、按字幕时序合成语音、分段级缓存
+- 可选 Audio.cpp 引擎访问 113 个模型家族的 GGUF 本地模型
+- Voice Designer 声音设计与角色/语言切换
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中为视频生成分角色配音并同步 SRT 字幕
-- 用参考音频克隆声音做语音转换
-- 本地转写音频并生成带词级时间戳的字幕
+- 在 ComfyUI 工作流中本地生成多语言语音
+- 为视频生成与字幕时序同步的配音
+- 克隆声音并进行语音转换
+- 训练 RVC 模型
 
 ## 场景标签
 
-`语音合成` `语音识别` `微调` · 领域:内容生成
+`语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L11: *Universal multi-engine TTS extension for ComfyUI - evolved from the original ChatterBox Voice project.*
 > L15: A comprehensive ComfyUI extension providing unified Text-to-Speech, Voice Conversion, Audio Editing, and integrated
-> L17: Subtitle workflows are still a core focus: the suite can transcribe to SRT, rebuild subtitles from edited transcrip
+> L127: - 🎤 **Multi-Engine TTS**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3ee65df67398` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e3842e9d58e5` · [字段定义](../../DATASET.md)*

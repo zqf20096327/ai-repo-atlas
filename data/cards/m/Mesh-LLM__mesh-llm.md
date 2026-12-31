@@ -2,9 +2,9 @@
 
 ⭐ 4,438 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Mesh-LLM/mesh-llm) · [官网](http://meshllm.cloud/) · 组织维护
 
-**把多台机器的 GPU/内存聚合成一个 OpenAI 兼容 API 的分布式 LLM 运行时**
+**把多台机器算力组成分布式 LLM 推理网格，提供 OpenAI 兼容 API**
 
-Mesh 是跨机器池化 GPU 与内存的分布式推理层：多节点组成 mesh，将请求按 model 字段路由到能承载该模型的节点，聚合暴露一个 OpenAI 兼容 API（端口 9337）与 Web 控制台（3131）。推理由其姊妹仓库 Skippy 提供，包括本地推理、对超单机容量的模型做阶段拆分执行。节点间用 QUIC/Iroh 加密传输，支持 Nostr 公开发现与邀请 token 加入。面向想私有或公开共享算力、运行 agent 与聊天的开发者和自托管者。
+Mesh LLM 让用户在自有或多台机器上运行 AI 模型：安装后启动节点即可下载并运行 GGUF 模型，对外提供 OpenAI 兼容 API（localhost:9337/v1）。按模型名将请求路由到网格中的相应节点，或在单机显存不足时把一个模型分层拆分到多台机器分段执行、流式回传结果。支持私有或公共网格、邀请制与成员限制管理，另有 CLI、SDK、插件及付费推理文档。提供 macOS/Linux/Windows 安装脚本。
 
 ## 筛选速览
 
@@ -12,36 +12,33 @@ Mesh 是跨机器池化 GPU 与内存的分布式推理层：多节点组成 mes
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多节点池化算力，暴露单个 OpenAI 兼容 API（localhost:9337/v1）
-- Skippy 阶段拆分让单机放不下的大模型跨节点运行
-- QUIC+Iroh 加密点对点传输，支持 Nostr 公开发现与邀请 token 私有加入
-- 支持 GGUF、whisper.cpp、ONNX 模型及 OCR/图像等任务路由
+- OpenAI 兼容 API，应用无需改 URL 即可接入多机网格
+- 按模型路由请求到对应节点，或让 Mesh 自动选模型
+- 单模型跨机器分层拆分（分层流水线执行）
+- 支持公共网格、邀请加入与成员限制
 
 ## 适用场景
 
-- 把家里多台机器的 GPU 拼起来跑一个大模型
-- 加入公共 mesh 出借算力或按推理量收费
-- 给 Claude Code/Goose 等 agent 工具提供本地 OpenAI 接口
-- 局域网多机集群部署自托管 LLM 服务
+- 把家里多台机器的算力聚合起来跑本地模型
+- 多机环境下给编码 agent 或自建应用提供统一推理入口
+- 单机显存不够时拆分大模型跨机运行
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`模型网关` `推理引擎` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Mesh LLM pools GPUs and memory across machines and exposes the result as one
-> L6: OpenAI-compatible API at `http://localhost:9337/v1`. Start one node, add more
-> L15: adds peer discovery, transport, routing, plugins and the console around the
-> L123: - **Mesh routing.** Every node exposes the same `/v1` API. Requests are routed
+> L3:  Run AI models across your machines with one OpenAI-compatible API.
+> L47: without changing your app's API URL. Mesh routes requests to a node serving
 
 ## 星数曲线
 
@@ -57,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8484ab8d769f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b5ada91a23cd` · [字段定义](../../DATASET.md)*

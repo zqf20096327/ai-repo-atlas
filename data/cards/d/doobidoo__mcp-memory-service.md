@@ -2,9 +2,9 @@
 
 ⭐ 2,249 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/doobidoo/mcp-memory-service) · [官网](https://mcpmemory.services) · 个人维护
 
-**AI agent 管线的自托管持久记忆服务（REST/MCP/知识图谱）**
+**AI agent 管线的自托管持久记忆服务（REST+MCP+知识图谱）**
 
-自托管的 AI agent 记忆后端：agent 将决策、项目上下文存入本地 SQLite/ONNX 嵌入存储，通过 MCP 协议供 Claude Desktop/Claude Code 等 AI 客户端调用，或经 REST API 供 LangGraph、CrewAI、AutoGen 等任意 HTTP 客户端接入。提供带类型因果边的知识图谱、X-Agent-ID 按身份隔离检索、SSE 实时事件、自主整合（聚类压缩与遗忘）与矛盾检测，以及带八选项卡的 Web 管理面板。Apache 2.0 许可，可经 Cloudflare 或另一实例做多设备同步。
+面向 AI agent 管线与 AI 客户端的自托管记忆后端：通过 REST API 与 MCP 两种接口存储、检索跨会话记忆，支持 SQLite/Cloudflare/Hybrid/Milvus 四种后端；嵌入模型经 ONNX 本地运行，语义检索结合 BM25 与向量搜索，提供类型边知识图谱、自主整理（聚类/压缩/遗忘）、矛盾检测与 Web 仪表盘。默认仅绑定 127.0.0.1；可选 LLM 功能需自行配置提供方。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 框架无关的 REST API 与 MCP 双通道，5ms 检索先前决策
-- 带类型因果边（causes/fixes/contradicts）的知识图谱与实体抽取
-- 嵌入经 ONNX 本地运行，记忆不出自建基础设施
-- 自主整合：聚类压缩、关联发现、可控遗忘与矛盾检测
+- REST API 与 MCP 双通道，X-Agent-ID 头按 agent 身份做范围检索
+- ONNX 本地嵌入 + SQLite 存储，语义检索结合 BM25
+- 知识图谱带类型化因果边，支持自主整理与矛盾检测
+- 可从 mem0 导出迁移，提供 JSON 导入/导出与定时备份
 
 ## 适用场景
 
-- 为 agent 流水线（LangGraph/CrewAI/AutoGen）提供跨会话、跨 agent 的共享记忆
-- 让 Claude Desktop/Claude Code 等客户端跨会话记住项目上下文
-- 自托管替代 Redis+Pinecone 拼装的云端记忆方案
-- 通过 Remote MCP + OAuth 在浏览器端为 claude.ai/ChatGPT 提供持久记忆
+- 让 Claude Code/Cursor 等 AI 客户端跨会话保留项目决策与上下文
+- 给 LangGraph/CrewAI/AutoGen 多 agent 管线加共享记忆层
+- 在本地基础设施内管理长期知识库并跨设备同步
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` `语义搜索` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: Open-source memory backend for AI agents — **REST API, MCP, OAuth, CLI, dashboard**. One self-hosted service, every 
 > L54: - **Framework-agnostic REST API** — no MCP client library needed; the live endpoint list is at `/api/docs`
-> L183: - **Agent frameworks (REST):** LangGraph · CrewAI · AutoGen · OpenClaw/Nanobot · any HTTP client
+> L117:  Agent pipelines (REST API — LangGraph, CrewAI, AutoGen, any HTTP client)
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `23ac6cb4ffb4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `516f6a9ece76` · [字段定义](../../DATASET.md)*

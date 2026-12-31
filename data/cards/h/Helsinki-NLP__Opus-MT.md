@@ -2,9 +2,9 @@
 
 ⭐ 887 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Helsinki-NLP/Opus-MT) · 组织维护
 
-**开源神经机器翻译模型与 Web 翻译服务工具集**
+**开源神经机器翻译模型库与翻译 Web 服务**
 
-由赫尔辛基大学 Helsinki-NLP 团队维护的开源机器翻译项目：提供基于 Marian-NMT 训练、OPUS 数据训练的可下载翻译模型（CC-BY 4.0），并包含两套服务部署方式——Tornado Web 应用（提供网页界面与 API，支持多语言对）和 websocket 服务。通过 marian-server 子进程运行翻译，模型通过 services.json 配置。README 列出已知限制：模型多数未做数据过滤与领域适配、部分未在 72 小时训练限时内收敛、Tatoeba 自动评测偏乐观。训练脚本目前仅适配赫尔辛基大学与 CSC 环境。
+基于 Marian-NMT、以 OPUS 数据训练的开源神经机器翻译工具与模型资源仓库，提供可下载的预训练翻译模型（Apache 2.0 或 CC-BY 4.0）。仓库含两套服务部署方案：基于 Tornado 的 Web 应用（提供 Web UI 与多语言对 API，由 Wikimedia 团队开发）和基于 WebSocket 的服务配置。模型下载后经 services.json 配置即可运行服务，支持 CPU 与 CUDA GPU Docker 部署；README 也列出评估数据的已知局限（测试集偏简单短句、部分模型未收敛等）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 Tornado Web 应用，含网页界面与 API，支持多语言对
-- 基于 Marian-NMT 的预训练翻译模型，CC-BY 4.0 许可
-- 支持 Docker 与 CUDA GPU Docker 部署
-- 提供 websocket 服务安装方式
+- 提供可下载的预训练翻译模型，Apache 2.0 或 CC-BY 4.0 许可
+- Tornado Web 应用提供 Web UI 与多语言对翻译 API
+- 支持 Docker 与 CUDA GPU 容器部署
+- 另含 WebSocket 服务与模型训练脚本（后者依赖 Helsinki/CSC 环境）
 
 ## 适用场景
 
-- 自建多语言对机器翻译 Web 服务与 API
-- 获取 CC-BY 许可的可下载 NMT 翻译模型
-- 在 GPU 或 CPU 服务器上通过 Docker 部署翻译服务
+- 自建多语言对机器翻译 Web 服务
+- 通过 API 集成开源翻译模型到应用
+- 下载预训练模型用于翻译研究或离线部署
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L3: Tools and resources for open translation services
 > L14: * Setup 1: a Tornado-based web application providing a web UI and API to work with multiple language pairs (develop
-> L33: git clone https://github.com/Helsinki-NLP/Opus-MT.git
+> L107: ## Public MT models
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `8f85f6125583` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `966c740803a6` · [字段定义](../../DATASET.md)*

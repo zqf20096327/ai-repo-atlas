@@ -1,10 +1,10 @@
 # sangrokjung/claude-forge
 
-⭐ 912 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sangrokjung/claude-forge) · [官网](https://sangrokjung.github.io/claude-forge) · 个人维护 · 中文 README
+⭐ 912 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sangrokjung/claude-forge) · [官网](https://sangrokjung.github.io/claude-forge) · 个人维护
 
-**Claude Code 的配置增强套件：一次安装获得 16 agents、35 命令、33 技能与 22 hooks**
+**为 Claude Code 终端助手加装 agents/commands/skills/hooks 配置包**
 
-面向 Claude Code 用户的“装备包”（类比 oh-my-zsh 之于 zsh）：一次安装注入 16 个专家 agent、35 个斜杠命令、33 个技能、22 个安全 hooks、14 个规则文件与 4 个 MCP 连接（Playwright、context7、jina-reader、Chrome DevTools）。v4.0 引入对抗式验证环：独立第二 agent 不看第一 agent 的推理过程，输出 APPROVE/REQUEST_CHANGES 判定。提供 Claude Code 插件与 install.sh 两条安装路径，Windows 有 PowerShell 脚本；插件方式不含 agents/hooks/rules。
+面向终端中运行 Claude Code 的开发者的配置扩展包，一次安装提供 16 个专业 agent、35 个斜杠命令、33 个 skills、22 个 hooks（覆盖 21 个生命周期事件）、14 个规则文件与 4 个 MCP 连接。机制上通过 hooks 在 Claude 每次操作前后执行安全检查（拦截危险命令/泄密），v4.0 引入 maker≠checker 的对抗验证循环：由未见过编写者推理的独立 agent 审查变更并返回 APPROVE/REQUEST_CHANGES/UNVERIFIED。安装时可能覆盖同名已有配置文件，README 要求先备份 ~/.claude。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 16 个专家 agent（planner、adversarial-reviewer、systematic-debugger 等）+ 35 个斜杠命令
-- 对抗式验证环：maker≠checker，独立 agent 复核每个行为变更
-- 22 个后台 hooks：密钥泄漏拦截、危险命令阻断、API 错误自动恢复、doom-loop 防护
-- 4 个 MCP 外部工具连接（Playwright 浏览器自动化、context7、jina-reader、Chrome DevTools）
+- 16 个专业 agent（planner、security-reviewer、adversarial-reviewer 等）
+- 22 个 hooks 提供后台安全检查，覆盖 21 个生命周期事件
+- v4.0 对抗验证循环：独立 agent 在未见推理的前提下审查变更
+- 提供插件安装（部分功能）与 install.sh 完整安装两种方式
 
 ## 适用场景
 
-- 给 Claude Code 补齐规划、TDD、代码审查、安全扫描等预设工作流
-- 在无人值守场景靠 hooks 拦截危险命令与密钥泄漏
-- 用对抗式验证环复核 AI 生成的行为变更
+- 给 Claude Code 一键配置测试/安全/审查工作流
+- 在后台自动拦截危险命令与密钥泄露
+- 让独立 agent 对代码变更做对抗式复核
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `提示工程` · 领域:Agent 开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L41: Claude Forge is the **equipment pack** for that assistant. One install gives it:
-> L50: > **The oh-my-zsh analogy:** oh-my-zsh is a free add-on that turns a plain terminal into a colorful, plugin-packed 
-> L122: |**Agents** (specialist colleagues)|16|Each one is an AI focused on a single job — planner, architect, security ch
+> L10:  oh-my-zsh for Claude Code — one install, full professional kit
+> L44: Claude Forge is the **equipment pack** for that assistant. One install gives it:
+> L49: - 22 safety checks (hooks) that run silently in the background every time it touches your code — including an unatt
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `d38b575490f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6bce04c06bac` · [字段定义](../../DATASET.md)*

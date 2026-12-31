@@ -4,7 +4,7 @@
 
 **面向科研的缺失值时间序列分析 Python 工具箱**
 
-PyPOTS 是针对部分观测时间序列（POTS）的 Python 工具箱，提供 50+ 模型的统一 API，覆盖插补、预测、分类、聚类、异常检测与表示学习六类任务。模型含经典方法、深度网络、LLM-based 模型与时间序列基础模型；原生支持缺失值输入，内置缺失机制模拟、Optuna 调参与 HDF5 惰性加载。需 Python 3.10+，经 PyPI、Conda、Docker 或源码安装，BSD-3 许可，附 arXiv 论文与 KDD 教程。
+PyPOTS 是开源 Python 工具箱，针对部分观测（含缺失值/不规则采样）的真实时间序列，提供 50+ 模型的统一 API，覆盖插补、预测、分类、聚类、异常检测与表示学习六类任务。基于 PyTorch 构建，支持缺失值感知训练、HDF5 惰性加载、Optuna 调参与 DDP/混合精度加速；模型动物园含经典方法、深度网络、LLM 模型与时间序列基础模型。需 Python 3.10+，通过 PyPI、Conda、Docker 或源码安装，附 BSD-3 许可与 arXiv 论文。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ PyPOTS 是针对部分观测时间序列（POTS）的 Python 工具箱，提供 
 
 ## 能力要点
 
-- 50+ 模型统一 API，覆盖六类时间序列分析任务
-- 原生支持缺失值，无需预先插补
-- 支持 CPU、NVIDIA CUDA GPU 与 Ascend NPU 加速及 DDP 多卡训练
-- 提供 Optuna 超参优化与 HDF5 惰性加载
+- 50+ 模型统一 API，覆盖六类时间序列任务
+- 原生支持缺失值输入，无需先验插补
+- 支持 CPU/NVIDIA CUDA/Ascend NPU 加速与多卡训练
+- 提供 TSDB/PyGrinder/BenchPOTS 生态配套工具
 
 ## 适用场景
 
-- 对含缺失值的工业/医疗传感器数据进行插补与清洗
-- 对不规则采样时间序列做分类或聚类研究
-- 复现时间序列模型论文基准实验
-- 模拟 MCAR/MAR/BNAR 缺失机制做评估
+- 对含缺失值的工业/医疗传感器数据做插补
+- 在不完整时序数据上训练分类或聚类模型
+- 批量对比多种时序模型并做超参优化
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ PyPOTS 是针对部分观测时间序列（POTS）的 Python 工具箱，提供 
 
 ## 证据(README 行号)
 
-> L62: PyPOTS (pronounced "Pie Pots") is an open-source Python toolbox for time series analysis, offering
-> L63: **50+ models and methods with unified APIs** for imputation, forecasting, classification, clustering, anomaly detec
-> L86: - **Rich model zoo:** 50+ models and methods spanning classical approaches, deep learning, LLM-based models, and ti
+> L60: PyPOTS (pronounced "Pie Pots") is an open-source Python toolbox for time series analysis, offering
+> L61: **50+ models and methods with unified APIs** for imputation, forecasting, classification, clustering, anomaly detec
+> L86: - **Hardware acceleration:** CPU, NVIDIA CUDA GPUs, and Ascend NPUs; multi-device training via PyTorch DistributedD
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `b07dee087fb2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `68c9e1b33f8c` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 388 · JavaScript · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/micz/ThunderAI) · [官网](https://micz.it/thunderbird-addon-thunderai/) · 个人维护 · 中文 README
 
-**Thunderbird 邮件客户端的 AI 增强扩展**
+**Thunderbird 邮件客户端的 AI 增强插件，直连多家模型服务**
 
-一个 Thunderbird 扩展（Add-on），将 AI 能力接入邮箱：支持回复、校对、改写、摘要、翻译、打标签、分类邮件，并可将邮件转为日历事件或任务。可接入 ChatGPT、OpenAI API、Google Gemini、Claude API 等云服务，也可通过 Ollama 或任何 OpenAI 兼容服务器本地运行。支持自定义提示词与数据占位符，提供自动打标签、垃圾邮件过滤、自动摘要、自动翻译等 API 集成功能，并支持 Thunderbird 企业策略部署。需 Thunderbird 140.0+，GPL v3 许可。
+一个以普通 JavaScript 编写、无构建步骤的 Thunderbird 附加组件，将 AI 能力接入邮箱：回复、校对、改写、摘要、翻译、打标签、分类、提取日历事件与任务。可连接云服务（ChatGPT、OpenAI API、Gemini、Claude）或本地 Ollama 及 OpenAI 兼容服务器；支持自动处理来信（自动打标、垃圾过滤、自动摘要/翻译）、自定义提示词与数据占位符、按功能配置不同提供商，以及通过 Thunderbird Enterprise Policies 由管理员预配置。需 Thunderbird 140.0+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 邮件动作：回复/校对/改写/摘要/翻译/打标签/分类/提取日历事件与任务
-- 接入云服务（ChatGPT/OpenAI/Gemini/Claude）或本地运行（Ollama/OpenAI 兼容服务器）
-- 自动处理：自动打标签、垃圾邮件过滤、自动摘要、自动翻译
-- 支持 Thunderbird Enterprise Policies 与 policies.json 企业部署
+- 10 项邮件操作：回复/校对/改写/摘要/翻译/打标/分类/日历事件/任务/自由提示
+- 自动处理来信：自动打标、垃圾过滤（带跳过/阻止列表）、自动摘要与翻译
+- 接入 ChatGPT Web、OpenAI API、Gemini、Claude、Ollama、OpenAI 兼容及 Open Responses API
+- 企业策略支持：policies.json 预配置/强制设置，配套插件 ThunderAI Privacy 本地脱敏
 
 ## 适用场景
 
-- 在 Thunderbird 中用 AI 撰写和润色邮件回复
-- 自动为收件邮件打标签、过滤垃圾邮件
-- 将邮件内容提取为日历事件或任务
-- 企业环境通过 policies.json 统一配置 AI 连接与提示词
+- 在 Thunderbird 里不切换窗口就完成邮件回复、校对、翻译和摘要
+- 让 AI 自动给收件打标签、把垃圾邮件移入垃圾箱
+- 从邮件中提取日历事件和任务（需配套 ThunderAI Sparks 插件）
+- 企业环境用 policies.json 统一部署和强制 AI 连接配置
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L12: ThunderAI is a Thunderbird add-on that brings AI directly into your mailbox: analyse, write, correct, translate, su
 > L14: You can connect it to a **cloud provider** (ChatGPT, OpenAI, Google Gemini, Claude) or keep everything **local** wi
-> L86: |**Ollama**|optional|Runs fully locally: model, context size, temperature, reasoning level, system prompt, keep mod
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `82e3d5244974` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ebffbd7550a3` · [字段定义](../../DATASET.md)*

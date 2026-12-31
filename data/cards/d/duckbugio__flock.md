@@ -2,9 +2,9 @@
 
 ⭐ 454 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/duckbugio/flock) · [官网](https://roost.duckbug.io) · 组织维护 · 中文 README
 
-**自托管 Claude Code AI 开发团队 bot，经聊天驱动交付 PR**
+**自托管聊天驱动的 AI 开发团队机器人：对话描述需求即产出 PR**
 
-用 Go 编写的自托管机器人：在自有服务器上运行 Claude Code，通过 Telegram、VK 或 LO 聊天描述需求，由 planner→coder→tester→reviewer→arbiter 五个子代理组成团队在隔离容器工作区内建分支、构建、测试并开 PR。认证可用 Claude Pro/Max 订阅 token 或 Anthropic API key，以预构建 Docker 镜像分发，无需编译。支持自治循环（自验证、/goal 独立评审、/schedule 定时任务、CI 监视与自动合并）及 Telegram Secretary 代回消息模式。限制：需 Anthropic 支持地区，RU/CN 等被地理封锁。
+以 Go 编写、经 Docker 镜像分发的自托管机器人：在 Telegram/VK/LO 聊天中描述功能，由五个 Claude Code 子代理（planner→coder→tester→reviewer→arbiter）在分支上规划、实现、测试、评审并开出 PR，每个聊天使用独立沙箱工作区。支持 Claude Pro/Max 订阅令牌或 Anthropic API key 认证，提供运行后自检、/goal 独立评审、定时任务、CI watch 四种可选自治循环（每聊天有每日预算与成本上限），并含 Telegram Secretary Mode 代回复（需审批或自动发送）。托管区域需在 Anthropic 支持地区。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 五个子代理流水线：planner→coder→tester→reviewer→arbiter，带循环裁决者
-- 自治循环：运行后自验证、/goal 独立评审、/schedule 定时任务、CI 监视与可选自动合并
-- 预构建 Docker 镜像部署，每个聊天独立沙箱工作区
-- 三种聊天平台适配（Telegram/VK/LO），轮询 git host 回流 PR 评论
+- 五个 Claude Code 子代理组成的开发流水线（planner/coder/tester/reviewer/arbiter）
+- Telegram/VK/LO 三种传输适配器共用同一核心，每聊天独立沙箱工作区
+- 四种自治循环：运行后自检、/goal 独立评审、/schedule 定时任务、CI watch
+-  Secretary Mode 代回复，支持审批（Send/Discard）或自动发送
 
 ## 适用场景
 
-- 在聊天里描述功能，收到自动构建、测试并开好的 PR
-- 微服务多仓库场景下协调跨服务分支与关联 PR
-- 让 bot 定时执行任务或监视 CI 并自动修复红构建
+- 在聊天里描述功能，让机器人在分支上实现并开出 PR 供合并
+- 用 /goal 设定验收标准，让独立评审循环驱动团队直至达标
+- 微服务仓库中跨多个服务协调分支与 PR
+- 让 bot 代替回复私人聊天消息，并由主人审批草稿
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `代码审查` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L12: **Run a Claude Code AI dev team on your server and drive it from chat.** Describe a feature in Telegram, VK or LO; 
-> L19: It runs on your Claude **Pro/Max subscription** (no per-token billing) or an Anthropic API key, ships as **prebuilt
-> L146:   → bot's Claude (Lead) → planner → confirm scope → coder ⇄ tester → PR per repo
+> L135: - **The conversation is the task source** — describe what you want in chat and review the PR that comes back; the 
+> L152: The five subagents — **planner → coder → tester → reviewer → arbiter** — run as native Claude Code subagents in `c
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `ab2edd4e34c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ebf5003791c2` · [字段定义](../../DATASET.md)*

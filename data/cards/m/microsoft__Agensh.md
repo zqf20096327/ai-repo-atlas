@@ -2,9 +2,9 @@
 
 ⭐ 2,265 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/Agensh) · [官网](https://aka.ms/Agensh) · 组织维护
 
-**可扩展至 1,024 个 agent 的去中心化多智能体协作框架**
+**去中心化多 agent 协作框架：让 agent 团队协作完成任务**
 
-Agensh 是一个自组织的多 agent harness：agent 异步地认领子任务、共享发现、验证结果并合并进度，无需中央编排器，通过 Gitea 共享工作区、Mattermost 消息接口和改编自 DeLM 的共享上下文机制协作。支持 Copilot、Codex、Claude Code、Pi 作为底层单 agent harness。README 给出 ProgramBench 与 Pandoc 任务上的实验数据，并提供实验复现指南；代码按 core/skills/tasks 三层组织，MIT 许可。README 未给出安装命令。
+微软开源的多 agent 协作 harness，自组织扩展至 1,024 个 agent：agent 自主发现并认领子任务、共享发现、验证结果、异步合并进度，无中央编排器。通过 Gitea 提供共享工作区、Mattermost 提供消息接口、共享上下文机制（改编自 DeLM）连接团队。以 agent skill 形式安装一次后，Claude Code、Codex 或 Copilot 可启动 agent 团队协作执行任务，每项任务在 Gitea 有独立仓库供查看进度。支持 Copilot、Codex、Claude Code、Pi 作为底层单 agent harness。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Agensh 是一个自组织的多 agent harness：agent 异步地认领子任务�
 
 ## 能力要点
 
-- 去中心化协作循环：认领子任务→执行→验证→异步合并，无中央编排器
-- 规模至 1,024 agent，共享工作区/消息/上下文三项基础设施
-- 支持 Copilot、Codex、Claude Code、Pi 作为底层单 agent harness
-- 提供 Agensh 1.5 实验的端到端复现指南与引用信息
+- 自组织多 agent 协作循环：认领子任务、验证结果、异步合并
+- 扩展至 1,024 个 agent，无中央编排器
+- 支持 Copilot/Codex/Claude Code/Pi 作为底层单 agent harness
+- Gitea 共享工作区 + Mattermost 消息接口 + 共享上下文
 
 ## 适用场景
 
-- 在大量 agent 间协作完成大型程序重建任务
-- 复现论文中的多 agent 与单 agent 对比实验
-- 基于共享工作区与消息接口搭建自组织 agent 团队
+- 让 agent 团队协作完成大型编程或报告任务
+- 观察 agent 团队通过 PR/Issues 分工解决子任务的过程
+- 复现多 agent 与单 agent 的成本-性能对比实验
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L20: **Agensh is a self-organized multi-agent harness that scales to 1,024 agents.**
-> L74: We support Copilot, Codex,
-> L75: Claude Code, and Pi as underlying single-agent harnesses.
+> L58: **Agensh is a self-organized multi-agent harness that scales to 1,024 agents.**
+> L104: **Agensh defines the multi-agent cooperation loop.**
+> L121: |`agensh/`|The agent skill: the installer, the launcher and the `agensh` command|agensh/README.md|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4733c249b307` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e836e82ffef6` · [字段定义](../../DATASET.md)*

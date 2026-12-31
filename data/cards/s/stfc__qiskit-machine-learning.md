@@ -2,9 +2,9 @@
 
 ⭐ 1,117 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/stfc/qiskit-machine-learning) · [官网](https://stfc.github.io/qiskit-machine-learning/) · 组织维护
 
-**基于 Qiskit 的量子机器学习库：量子核与量子神经网络**
+**基于 Qiskit 的量子机器学习库，支持核方法与量子神经网络**
 
-Qiskit Community 生态中的机器学习库，由 IBM 与英国 STFC Hartree Centre 共同维护（自 0.7 版起）。提供量子核方法（FidelityQuantumKernel，可配合 QSVC/QSVR 做分类与回归）与两种量子神经网络原语（EstimatorQNN、SamplerQNN），并配套 NeuralNetworkClassifier/Regressor 与高层 VQC/VQR 接口；通过 TorchConnector 与 PyTorch 集成实现混合量子-经典网络的自动微分。支持在量子硬件与经典模拟器上运行，经 pip 安装。
+构建在 Qiskit SDK 之上的量子机器学习库，提供量子核（FidelityQuantumKernel，可配 QSVC/QSVR 做分类回归）与量子神经网络（EstimatorQNN/SamplerQNN，配套 NeuralNetworkClassifier/Regressor 及 VQC/VQR 高层接口）两类计算构件，可在量子硬件与经典模拟器上运行。通过 TorchConnector 与 PyTorch 集成实现自动微分。由英国 STFC 的 Hartree Centre 维护，pip 安装，PyTorch、Sparse、NLopt 为可选组件。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Qiskit Community 生态中的机器学习库，由 IBM 与英国 STFC Hartree Ce
 
 ## 能力要点
 
-- 量子核方法：FidelityQuantumKernel 计算 kernel 矩阵，配合 QSVC/QSVR
-- 两种 QNN 原语：EstimatorQNN 与 SamplerQNN，含分类/回归学习算法
-- TorchConnector 与 PyTorch 集成，支持自动微分
-- 提供 pip 安装与可选的 PyTorch/Sparse/NLopt 附加安装
+- 量子核矩阵计算，可组合 QSVC/QSVR 解决分类与回归
+- EstimatorQNN 与 SamplerQNN 两类量子神经网络原语
+- TorchConnector 与 PyTorch 集成，反向传播涵盖 QNN 梯度
+- 兼容经典核方法机器学习算法
 
 ## 适用场景
 
-- 在量子硬件或模拟器上训练量子分类与回归模型
-- 构建混合量子-经典神经网络（PyTorch）
-- 量子机器学习概念验证与研究原型
+- 在量子硬件或模拟器上做量子核分类/回归实验
+- 构建量子-经典混合神经网络并与 PyTorch 训练流程结合
+- 量子机器学习教学与概念验证原型
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:量子机器学习
 
 ## 证据(README 行号)
 
 > L16: Qiskit Machine Learning introduces fundamental computational building blocks, such as Quantum
-> L20: This library is part of the Qiskit Community ecosystem, a collection of high-level libraries that are based
+> L44: The `FidelityQuantumKernel`
+> L54: - **`EstimatorQNN`:** Leverages the `Estimator` primitive, combining parametrized quantum circuits with quantum mec
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `8b0b3d218391` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6e09ac1309da` · [字段定义](../../DATASET.md)*

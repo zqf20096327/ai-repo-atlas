@@ -2,9 +2,9 @@
 
 ⭐ 4,454 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/open-webui/mcpo) · [官网](https://docs.openwebui.com/features/plugin/tools/openapi-servers/mcp) · 组织维护
 
-**把 MCP 服务器工具转成 OpenAPI HTTP 接口的代理服务**
+**MCP 转 OpenAPI 代理服务器：让 MCP 工具以 HTTP API 暴露**
 
-mcpo 是一个 MCP 到 OpenAPI 的代理服务器：为任意 MCP server 启动进程并在其前提供标准 HTTP 服务，每个工具获得独立端点、OpenAPI schema 与 /docs 交互文档，支持 API key 鉴权。支持 stdio、SSE 与 streamable-http 三类服务器，可通过配置文件（Claude Desktop 格式）聚合多个 MCP 服务器并热重载，支持 OAuth 2.1 动态客户端注册。提供 pip/uvx 安装与 Docker 镜像，MIT 许可。
+mcpo 接收任意 MCP 服务器并把它承载的工具转换为标准 OpenAPI HTTP 服务，每个工具有独立端点、OpenAPI schema 与 /docs 交互文档，支持 API key 鉴权。默认代理本地 stdio MCP 服务器，也支持 SSE 与 Streamable HTTP 远程服务器；可通过 Claude Desktop 格式配置文件聚合多个 MCP 服务器并热重载，支持 OAuth 2.1 动态客户端注册、反向代理子路径与 HTTPS。提供 uvx/pip 与 Docker 部署，并可作为工具服务器接入 Open WebUI。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ mcpo 是一个 MCP 到 OpenAPI 的代理服务器：为任意 MCP server 启动�
 
 ## 能力要点
 
-- 将 MCP 工具转换为带交互文档的标准 OpenAPI HTTP 端点
-- 支持 stdio/SSE/streamable-http 三类 MCP 服务器代理
-- 配置文件聚合多服务器并支持热重载
-- OAuth 2.1 支持与 API key 鉴权（--strict-auth 保护文档）
+- 将任意 MCP 服务器的工具转为带 /docs 文档的 OpenAPI HTTP 端点
+- 支持 stdio、SSE、Streamable HTTP 三类 MCP 服务器
+- Claude Desktop 格式配置文件聚合多服务器并支持热重载
+- OAuth 2.1 动态客户端注册与 API key 鉴权
 
 ## 适用场景
 
-- 让浏览器或远程机器上的应用通过 HTTP 访问本地 stdio MCP 服务器
-- 在 Open WebUI 中接入仅支持 stdio/SSE 的 MCP 工具
-- 用一个实例统一管理并暴露多个 MCP 服务器
-- 为需要 OAuth 的远程 MCP 服务器做代理接入
+- 让浏览器或远程机器上的应用调用本地 stdio MCP 服务器
+- 将 MCP 工具接入只支持 OpenAPI 的客户端
+- 通过一个配置文件和端口统一暴露多个 MCP 服务器
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `6573fcb055e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `726fb8837a37` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,284 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/alisaitteke/photoshop-mcp) · [官网](https://photoshop-mcp.com) · 个人维护
 
-**用自然语言通过 AI 助手控制 Photoshop 编辑图像**
+**通过 MCP 让 Claude/Cursor 用自然语言控制 Photoshop**
 
-一个非官方社区维护的 MCP 服务器，将 Adobe Photoshop 接入 Cursor、Claude、VS Code 等 AI 客户端，提供 143 个工具（126 个原子操作 + 17 个一步式 recipe），覆盖去背景、人像修饰、批量水印、网页导出、轮播图拆分、RAW 校色等操作；每个多步 recipe 落地为 Photoshop 中的单个可撤销步骤。可选内置聊天窗口通过 npx 在浏览器打开，支持 API key 或复用 Claude Code/Gemini CLI 账号。需要 Photoshop 2012+ 与 Node.js 18+。实验性的 Jev 路由（opt-in）可将单条安全命令不经 LLM 直接执行。
+面向 Photoshop 的 MCP 服务器：将 144 个工具（127 个原子操作 + 17 个一步式配方）暴露给 MCP 客户端，用户以自然语言描述编辑意图，由 AI 读取文档状态、规划步骤并在 Photoshop 中执行，每个配方合为单个可撤销步骤，出错时 AI 读取结构化错误重试。支持内置聊天窗口或接入 Cursor、Claude、VS Code 等客户端；实验性的 Jev 路由可对 26 个安全命令免 LLM 直接执行。要求 Photoshop 2012+ 与 Node.js 18+，支持 Windows/macOS，非 Adobe 官方项目。
 
 ## 筛选速览
 
@@ -20,28 +20,27 @@
 
 ## 能力要点
 
-- 143 个工具（126 原子 + 17 recipe）经 MCP 接入 Photoshop
-- 多步 recipe 在 Photoshop 中为单个撤销步骤
-- 内置浏览器聊天窗口，可用 API key 或 Claude Code/Gemini CLI 账号
-- Jev 意图路由：单条安全命令跳过 LLM 直接执行（实验性、opt-in）
+- 144 个 Photoshop 工具（127 原子 + 17 配方）通过 MCP 协议暴露
+- Jev 路由：26 个安全命令免 LLM 调用直接执行（实验性、需 opt-in）
+- 批量处理文件夹、抠图保留/排除内容、一步撤销的配方机制
+- 多语言 README 与内置浏览器聊天窗口
 
 ## 适用场景
 
-- 批量去除产品图背景并导出透明 PNG
-- 一句话生成适配 Instagram/X 的多尺寸导出与轮播图
-- 人像修饰与 RAW 照片的光线、白平衡批量校正
-- 在 Cursor/Claude 中用自然语言驱动 Photoshop 做图层操作
+- 用自然语言让 AI 批量抠图、加水印、导出社交平台尺寸
+- 把宽图拆成 Instagram 轮播图
+- 给设计师/运营做照片修正与人像修图
+- 在千层大文件中快速列出与重命名图层
 
 ## 场景标签
 
-`AI 助手` `图像视频处理` · 领域:对话与助手
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L22: **Chat with Photoshop like a colleague.** Describe what you want in plain words —
-> L24: does the clicking for you. Works with Cursor, Claude, or the built-in chat
-> L32:  Jev routes each prompt before any LLM runs: one safe command goes straight to Photoshop with no LLM call; plans, v
-> L148: claude mcp add photoshop -- npx -y @alisaitteke/photoshop-mcp
+> L23: **Chat with Photoshop like a colleague.** Describe what you want in plain words —
+> L35:  Jev routes each prompt before any LLM runs: one safe command goes straight to Photoshop with no LLM call; plans, v
+> L152: claude mcp add photoshop -- npx -y @alisaitteke/photoshop-mcp
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `206de8e9568f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `dc8326fa68c4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,004 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Pi-in-Go/PiG) · [官网](https://pi-in-go.dev) · 个人维护
 
-**给开发者的终端编码 agent Pi 的 Go 原生二进制移植**
+**终端编码 Agent Pi 的 Go 语言移植版，单二进制无需 Node.js**
 
-将 TypeScript 编写的 Pi 终端编码 agent 以 Go 重写为单一原生二进制，无需 Node.js 运行时；以 Pi 1.10.0 为行为契约，用配对一致性场景验证移植进度。支持通过兼容运行时运行 Pi 的 TypeScript 扩展，并可用 Go/Rust/Python/Common Lisp 编写扩展，将扩展、技能与提示打包为可分享的 Piglet 可执行文件；0.8.0 起提供 Unix socket RPC 多会话服务。Windows 支持为预览状态，未实现上游的远程 Session 与遥测/评测包。
+PiG 将 TypeScript 编写的终端编码 Agent Pi 按行为对齐方式移植为 Go 单一原生二进制，以钉定的上游 Pi 1.12.0 版本为行为契约，提供配对的奇偶性测试场景与移植状态清单。支持 Node.js 22.13+ 的 TypeScript 扩展运行，并可用 Go/Rust/Python/Common Lisp 编写扩展，可将扩展、技能与提示打包为可分享的 Piglet 可执行文件。提供 RPC 模式在 Unix socket 上服务多会话。项目自述为 pre-stable 0.x，Windows 支持为预览状态，且非 Pi 官方发布。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 以 Pi 1.10.0 为 pinned 行为参照，配对一致性场景验证移植
-- TypeScript 扩展经兼容运行时可用，另支持 Go/Rust/Python/Common Lisp 扩展
-- 扩展/技能/提示可打包为 Piglet 独立可执行文件
-- RPC 模式在 Unix socket 上每连接提供一个会话（无鉴权，0600 权限）
+- 单二进制运行，无需 Node.js，TypeScript 扩展经兼容运行时模块执行
+- 支持 Go/Rust/Python/Common Lisp 多语言扩展 SDK
+- Piglet 机制：将扩展、技能、提示打包为可独立分发的组合
+- RPC 模式在 Unix socket 上每连接服务一个会话
 
 ## 适用场景
 
-- 在终端以原生二进制运行 Pi 编码 agent，无需 Node.js 环境
-- 用多语言编写扩展并打包成独立分发的 Piglet
-- 通过 RPC socket 为多个客户端提供独立 agent 会话
+- 在终端中通过编码 Agent 完成代码修改任务
+- 为 Pi 生态编写 Go/Rust/Python 扩展
+- 通过 RPC socket 在同一实例上服务多个 Agent 会话
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L21: PiG is Pi, the minimal and extensible coding agent for the terminal, rebuilt in Go as one native binary with no Nod
-> L66: Start PiG in the directory where you want it to work, run `/login` to connect a subscription or set your provider's
+> L57: > **Status:** PiG is a pre-stable 0.x release checked against Pi 1.12.0+8af3093b with paired parity scenarios (port
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `34ea599c19ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2e56ecf0051b` · [字段定义](../../DATASET.md)*

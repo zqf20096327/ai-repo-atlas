@@ -2,9 +2,9 @@
 
 ⭐ 4,040 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/EthanYoQ/Pagekin) · [官网](https://www.orz.md/ai-novel-writer/) · 个人维护 · 中文 README
 
-**长篇小说/网文作者的本地优先 AI 写作桌面软件**
+**本地优先的 AI 长篇小说写作桌面软件**
 
-面向写长篇小说与网文的作者，提供章节蓝图、按章取值的人物状态时间线、带到期提醒的伏笔追踪，以及续写、审稿、修稿和逐段对比定稿流程。作品存于本机文件夹与 SQLite 数据库，按章按需组装上下文而非整本对话。模型由用户自行配置，支持 OpenAI 兼容、OpenAI Responses、Gemini、Anthropic 协议及 Ollama 全本地运行，检索用向量或本地全文检索。提供 Windows/macOS/Linux 安装包，GPL-3.0 开源。
+基于 Electron 的开源小说写作软件，面向长篇小说与网文作者，覆盖设定、章节蓝图、人物状态时间线、伏笔到期提醒、续写、审稿与修稿流程。AI 起草但改稿逐段与原稿对比，由作者决定保留版本。作品存本机文件夹与 SQLite 数据库；模型自选，支持 OpenAI 兼容、Responses、Gemini、Anthropic 协议及 Ollama 本地运行；带知识库检索与重排模型配置。提供 Windows/macOS/Linux 安装包，未签名需自行确认来源。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 章节蓝图、人物时间线与伏笔到期提醒的长篇状态管理
-- 改稿逐段对比，作者决定保留版本，AI 不直接覆盖
-- 本地优先：作品存本机，支持 Ollama 全本地运行
-- 支持 OpenAI 兼容/Responses、Gemini、Anthropic 协议
+- 章节蓝图、按章取值的人物状态时间线与带到期章节的伏笔追踪
+- 支持 OpenAI 兼容/Responses/Gemini/Anthropic 协议，可用 Ollama 全本地运行
+- 作品存本机文件夹与 SQLite，支持导入 .txt/.md/.epub 旧稿续写
+- 知识库检索与重排模型可配，未配时退回本地全文检索
 
 ## 适用场景
 
-- 连载长篇网文时追踪人物状态和伏笔避免前后矛盾
-- 导入已写的 .txt/.md/.epub 原稿接着往下写
-- 用本机 Ollama 模型离线写作
-- 拆解参考小说做仿写练习
+- 连载长篇小说时追踪人物状态与伏笔避免前后矛盾
+- 导入已完结或半成品旧稿接着往下写
+- 断网环境下用本机 Ollama 模型离线写作
 
 ## 场景标签
 
@@ -38,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L9: 免费 · Windows / macOS / Linux（预览） · 作品存在本机 · 接你自己的模型（DeepSeek、OpenAI、Gemini，或 Ollama 本地模型）
+> L7: **作者主导的开源 AI 长篇写作软件：你主笔，书童打下手。**
 > L39: - **本地优先，模型自选：** 作品存在本机的作品文件夹和 SQLite 数据库，支持 OpenAI 兼容、OpenAI Responses、Gemini、Anthropic 协议，可以用 Ollama 全本地运行。GPL-3.
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ddc5f58c0673` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ca6342cdbff4` · [字段定义](../../DATASET.md)*

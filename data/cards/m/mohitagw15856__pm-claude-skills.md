@@ -2,9 +2,9 @@
 
 ⭐ 1,762 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mohitagw15856/pm-claude-skills) · [官网](https://mohitagw15856.github.io/pm-claude-skills/) · 个人维护 · 中文 README
 
-**面向职场人士的 1,882 个 markdown 格式 AI agent 技能清单库**
+**面向职场任务的开源 Agent 技能库（1,882 个 markdown 技能）**
 
-开源（MIT）的 Agent Skills 仓库：1,882 个技能，每个为单个 SKILL.md 文件，内容含任务框架、输出模板、质量检查与反模式，覆盖 PRD 撰写、事后复盘、租约解读、薪资核对等职业任务，按 237 个包、35 个职业组织。通过 npx 安装或在 Claude Code 插件目录获取，兼容 Claude、ChatGPT、Gemini、Cursor、Codex 等 35+ agent。CI 含 SkillCheck 结构检查、安全审计、注入测试套件；1,525 个技能带 eval 用例，399 个有模型评审分数，183 个高风险技能中 0 个有专业人员评审（README 自述）。
+免费开源的 Agent Skills 库，每个技能是一个纯 markdown SKILL.md 文件，教 AI 助手按资深标准完成一项职业任务：写 PRD、复盘、解读租约、医疗账单、发薪核对、晨报等。技能内含框架、输出模板、质量检查与反模式，按 237 个包、35 个职业组织。通过 npm 安装器分发，兼容 Claude、ChatGPT、Gemini、Cursor、Codex 等 35+ 工具，CI 中运行结构检查、安全审计、注入测试与翻译一致性检查。1,525 个技能带 eval 用例，183 个高风险技能目前 0 个有专家复核。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 1,882 个纯 markdown 技能文件，按 237 个包/35 个职业组织
-- npx pm-claude-skills add 一行安装，支持中国大陆 npm 镜像
-- CI 门禁：SkillCheck 结构检查、安全审计、15 个提示注入测试文档
-- 1,525 个技能带 eval 用例，399 个有模型盲评分数（自述数据）
+- 1,882 个纯 markdown 技能，按 237 包/35 职业组织
+- npx 一行安装，另有中国大陆 npm 镜像
+- CI 门禁：SkillCheck 结构检查、安全审计、15 个注入测试文档
+- 1,525 个技能带 eval 用例，399 个有模型评分
 
 ## 适用场景
 
-- 让 AI 助手按资深标准撰写 PRD、周报、会议纪要
-- 求职者用 AI 模拟面试与申请材料
-- 用技能让 AI 在付款前设置限额、解读合同/租约
-- 中文用户获取写周报、公务员面试模拟等入门技能
+- 让 AI 助手把用户访谈笔记整理成 PRD 和风险登记表
+- 求职、考试、周报等日常职场任务的提示技能包
+- 中文用户模拟公务员面试、写周报
+- 签署前让 AI 核查双语合同中的常见错误
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`提示工程` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: **PM Skills is a free, open-source library of 1882 Agent Skills.** Each skill is one plain-markdown `SKILL.md` file
-> L64: - **Checked on every change, in CI:** structure (SkillCheck, all 1,882 skills at the L3 gate), a security audit, a 
+> L74:  Product manager: PRDs, updates, meeting notes. 3 starter skills. Engineer: PRs, errors, code review. 3 starter ski
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5225c4fb9458` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9ff7e2fca432` · [字段定义](../../DATASET.md)*

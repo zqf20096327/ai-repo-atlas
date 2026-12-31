@@ -2,9 +2,9 @@
 
 ⭐ 431 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/labsai/EDDI) · [官网](https://eddi.technology) · 组织维护
 
-**企业自托管 AI agent 管理系统：运行、限权、审批、审计**
+**自托管 AI agent 管理服务器：运行、限制、审批、审计**
 
-一个部署在自有服务器上的 AI agent 管理服务：agent 以版本化 JSON 配置定义（模型、提示词、工具、知识、审批门槛），单个 Docker 镜像提供 REST API、管理后台与聊天 UI。支持 19 家模型提供商与本地模型、RAG（8 种嵌入、6 种向量库）、跨会话记忆、多 agent 群组讨论；工具调用需经速率限制与成本预算约束，关键步骤可设人工审批，全流程写入 HMAC 签名的只增审计账本。面向需要治理与合规的企业用户，支持 MCP/A2A/OpenAI 兼容协议接入已有助手。
+EDDI 是一个部署在自己基础设施上的 AI agent 管理服务器：agent 以版本化 JSON 配置定义（模型、提示词、工具、知识、审批门），支持 19 个 LLM 提供商、多 agent 小组讨论、持久记忆与 RAG，每一步写入 HMAC 签名的审计账本。通过一个 Docker 镜像提供 REST API、Manager 管理台与聊天 UI，可作为 MCP 服务器/客户端、A2A 对等端及 OpenAI 兼容 API。Java 25/Quarkus 实现，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- agent 即配置：模型、提示词、工具、知识均为版本化 JSON，可 diff 与导出 ZIP
-- 19 家模型提供商含本地 Ollama，外加任意 OpenAI 兼容端点
-- 审批门槛（每轮/每工具调用/群组阶段）与 HMAC 签名的只增审计账本
-- RAG：8 种嵌入提供商、6 种向量库、网页爬虫与 SharePoint/Google Shared Drives 接入
+- Agent 为版本化 JSON 配置，可 diff、导出 ZIP、同步实例
+- 审批门支持整轮、单工具调用与小组阶段，可在 Manager/Slack/Discord/MCP 中处理
+- append-only 审计账本（HMAC 签名）、GDPR/CCPA 删除导出
+- MCP 服务器（149 工具）、MCP 客户端、A2A 与 OpenAI 兼容 /v1 API
 
 ## 适用场景
 
-- 在企业自有服务器上托管可治理的 AI agent 团队
-- 为关键操作设置人工审批并保留每步审计记录
-- 通过 MCP 把 ChatGPT/Claude/Cursor 等现有助手接入受治理的 agent
-- 满足 GDPR/CCPA 数据删除导出与 HIPAA/EU AI Act 部署指引需求
+- 在自托管环境中集中管理带审批与预算限制的 agent 团队
+- 通过 Claude/Cursor 等 MCP 客户端创建、测试和修改 agent
+- 企业场景下需要审计记录与合规导出的对话系统部署
+- 多渠道（Slack/Teams/Discord/邮件）统一接入 agent
 
 ## 场景标签
 
-`多智能体` `Agent 框架` `RAG` `聊天机器人` · 领域:Agent 开发
+`多智能体` `聊天机器人` `RAG` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: **The open-source AI agent management system.** Run teams of AI agents on your own infrastructure, limit what they 
-> L21: - **Run.** Agents work alone or as a team, with any of 19 model providers, local models included, on your own serve
 > L29: - **Open protocols.** EDDI is an MCP server (149 tools) and an MCP client, speaks A2A, and can serve deployed agent
+> L31: EDDI is a service you deploy, not a library you import. If you want agent logic inside your own Java application, a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a045298b6aa8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `7723e762c1e4` · [字段定义](../../DATASET.md)*

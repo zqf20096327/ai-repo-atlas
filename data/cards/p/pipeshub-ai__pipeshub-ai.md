@@ -2,9 +2,9 @@
 
 ⭐ 4,236 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/pipeshub-ai/pipeshub-ai) · [官网](https://pipeshub.com) · 组织维护
 
-**企业知识上下文层：为人和 AI agent 提供带权限的检索与引用回答**
+**为企业与 AI agent 提供跨 50+ 数据源的权限感知搜索与引用回答**
 
-PipesHub 是开源的企业上下文层与搜索平台：通过 50+ 连接器同步 Slack、Google Drive、Jira、GitHub、Microsoft 365 等系统及其权限，构建统一索引与知识图谱；问答由 agent 循环驱动，结合混合检索、grep、图谱导航与全文阅读，每个工具调用按请求者权限过滤，回答附带块级引用。提供 MCP、Node/Python/Go SDK 供编码代理与应用接入，支持 Docker 自托管或 PipesHub Cloud。社区版之外另有 Business 与 Enterprise 付费版。默认开启使用遥测，可用环境变量关闭。
+PipesHub 是开源的企业上下文层与搜索平台：通过 50+ 连接器同步 Slack、Google Drive、Jira、GitHub、Microsoft 365 等系统及其权限，索引管线完成解析、分块、嵌入并构建知识图谱。回答由 agent 循环生成，工具包括混合检索、grep 匹配、图谱导航与全文阅读，每次工具调用按请求者权限过滤，回答附带块级引用。提供 MCP、Node.js/Python/Go SDK、无代码 agent，支持自托管（Docker 安装脚本/源码）或 PipesHub Cloud；另有 Business 许可密钥与 Enterprise Edition 付费版。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ PipesHub 是开源的企业上下文层与搜索平台：通过 50+ 连接器同
 
 ## 能力要点
 
-- 50+ 企业系统连接器，同步权限与实时/定时索引
+- 50+ 企业系统连接器，实时与定时索引并同步源权限
 - agent 循环回答：混合检索、grep、知识图谱导航、全文阅读
-- 块级引用回答，并移除编造引用；每次工具调用按用户权限过滤
-- 提供 MCP、Node.js/Python/Go SDK 与无代码 agent 构建
+- 每次工具调用按用户权限过滤，答案带块级引用
+- 提供 MCP 接入与 Node.js/Python/Go SDK，支持自托管或云版
 
 ## 适用场景
 
-- 让 Claude Code、Cursor 等编码代理检索公司内部 Jira、Slack、GitHub 知识
-- 企业内部跨 Slack/Drive/Jira/GitHub 的带权限搜索与引用问答
-- 自托管部署企业 AI 搜索并构建自动化 agent 与报表
+- 让员工跨 Slack、Drive、Jira 等系统统一搜索并获得带引用的回答
+- 给 Claude Code、Cursor 等编码 agent 接入公司内部知识
+- 在自有代码或团队搜索框中通过 SDK 集成同一套检索
+- 自托管部署并按 VPC 内自选模型运行，数据留在自有存储
 
 ## 场景标签
 
-`RAG` `语义搜索` `文档问答` · 领域:知识与检索
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a49be399737a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `de194dee9ca2` · [字段定义](../../DATASET.md)*

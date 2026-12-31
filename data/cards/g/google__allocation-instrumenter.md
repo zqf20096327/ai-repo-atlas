@@ -2,15 +2,15 @@
 
 ⭐ 491 · Java · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/google/allocation-instrumenter) · 组织维护
 
-**Java 字节码改写 agent：为每次内存分配注入回调**
+**Java 开发者：字节码改写以插桩所有内存分配点的 Java agent**
 
-基于 java.lang.instrument API 与 ASM 的 Java agent，对程序中每处分配点做字节码改写，在分配发生时调用用户自定义回调。使用方实现 Sampler 接口并注册到 AllocationRecorder，也可通过 ConstructorInstrumenter 对特定类的构造函数植入回调。以 Maven Central 依赖形式分发，当前版本 3.3.4，由 Google 维护。README 未涉及 AI 相关内容。
+基于 java.lang.instrument API 与 ASM 编写的 Java agent，通过改写字节码对程序中的每个分配点插桩，在每次分配时调用用户自定义回调。使用方式为实现 Sampler 接口并注册到 AllocationRecorder，也可通过 ConstructorCallback 与 ConstructorInstrumenter 对特定类的构造器插桩。发布于 Maven Central。README 未涉及 AI 相关内容。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 基于 java.lang.instrument API 与 ASM 改写字节码
-- Sampler 接口回调捕获每次对象分配（数量/类型/大小）
-- ConstructorInstrumenter 支持对特定类构造函数植入回调
-- 经 Maven Central 以依赖形式分发
+- 基于 java.lang.instrument API 与 ASM 实现字节码改写
+- Sampler 接口注册自定义分配回调
+- ConstructorInstrumenter 支持对特定类构造器插桩
+- 发布于 Maven Central
 
 ## 适用场景
 
-- 跟踪 Java 程序中的对象分配行为
-- 对特定类的构造调用做插桩监控
+- 编写自定义的 Java 内存分配跟踪代码
+- 监控特定类构造器的调用情况
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 
 > L1: The Allocation Instrumenter is a Java agent written using the
 > L2: [java.lang.instrument][] API and [ASM][]. Each allocation in your Java program
+> L11: In order to write your own allocation tracking code, you have to implement the
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `cc37fe359cef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6d71c27631bd` · [字段定义](../../DATASET.md)*

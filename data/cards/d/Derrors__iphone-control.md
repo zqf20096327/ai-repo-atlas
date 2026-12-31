@@ -2,9 +2,9 @@
 
 ⭐ 840 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Derrors/iphone-control) · [官网](https://derrors.github.io/iphone-control/en/) · 个人维护 · 中文 README
 
-**给 AI 代理提供 USB/Wi-Fi 控制真机 iPhone/iPad 的 MCP 服务器**
+**让 AI agent 通过 MCP 控制 USB/Wi-Fi 连接的真机 iPhone/iPad**
 
-单个 Rust 二进制，以 MCP 服务器形式把 iPhone/iPad 的原生控制能力接入 AI 客户端：提供 18 个工具（截图、读取元素、点击、输入、启动应用、批量 20 步等），支持多设备并行实例、USB/Wi-Fi 切换与无人值守自恢复。iOS 27+ 通过辅助功能服务与 HID 原生控制，无需在手机装东西；iOS 17-26 经由免费 Apple ID 签名的 WebDriverAgent。含人工接管/审批机制、浏览器控制页（约 60 fps）与 Telegram/Bark 告警。
+单个 Rust 二进制，作为 MCP server 向 AI 客户端（如 Claude Code、Codex）提供 19 个工具，用于点击、滑动、输入、启动应用等真机操作，支持批量执行最多 20 步。iOS 27+ 原生控制无需在手机上安装任何东西，iOS 17–26 经由免费 Apple ID 签名的 WebDriverAgent。提供浏览器控制页（约 60 fps 实时画面）、人工接管与支付/删除/发送前的审批机制，可无人值守自动恢复连接，支持多设备并行实例。Windows 11 为实验性支持。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 18 个 MCP 工具，iphone_batch 单次最多 20 步
-- iOS 27+ 原生控制，手机端无需安装任何东西
-- USB/Wi-Fi 切换与重插、重启后自恢复，可无人值守
-- 人工审批机制：支付/删除/发送前需用户确认
+- 19 个 MCP 工具，含按文本点选元素与 iphone_batch 最多 20 步批量执行
+- iOS 27+ 手机端零安装，USB 转 Wi-Fi 后同一 MCP 会话继续
+- 人工审批机制：支付/删除/发送前等待用户确认
+- 无人值守自恢复（重插/重启/断连）与 Telegram/Bark 告警、doctor 健康检查
 
 ## 适用场景
 
-- 让 Claude Code 或 Codex 代理操作真实 iPhone 完成设置、查询等任务
-- 无人值守场景下远程驱动多台 iOS 设备并行执行流程
-- 通过浏览器实时查看并接管手机屏幕，中途纠正代理行为
+- 让 Claude Code 操作真实 iPhone 完成设置、查地图等任务
+- 多设备并行给多个 agent 分配各自的手机实例
+- 无人值守自动化任务并在需要时通过 Telegram 接管
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L2:  iphone-control: Let AI agents operate real iPhones and iPads over USB or Wi-Fi
-> L37: - **Built for agents.** There are 18 MCP tools. Elements can be tapped by their text, and typed text is read back t
+> L37: - **Built for agents.** There are 19 MCP tools. Elements can be tapped by their text, and typed text is read back t
 > L59:  Architecture: AI clients use iphone-control mcp over stdio, and the optional control page serves browsers and remo
+> L103: - **Claude Code plugin:** `/plugin install iphone-control --marketplace Derrors/iphone-control`. It installs the b
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `747f9948ccc2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b5bd184ee6fe` · [字段定义](../../DATASET.md)*

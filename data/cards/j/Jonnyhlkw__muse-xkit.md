@@ -2,9 +2,9 @@
 
 ⭐ 876 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Jonnyhlkw/muse-xkit) · 个人维护 · 中文 README
 
-**让 AI Agent 免登录免费读取 X 数据的 CLI/MCP 工具包**
+**给 AI Agent 免密免费读取与搜索 X 的 Python CLI 技能包**
 
-面向 AI Agent 的只读 X 工具包，覆盖读帖、评论、时间线抓取、多语言搜索、趋势榜、中文平台热榜等十五条命令，每条能力建立在多通道回退链上（FxEmbed、Nitter 公开实例、本地 SearXNG、Exa、RSSHub、浏览器兜底）。零外部依赖，仅用 Python 3 标准库；所有命令支持 --json 结构化输出，并提供 stdio MCP server（15 个工具）供 Claude Code/Codex/Cursor 接入。维护者称 PyPI 发布待账号，当前以 git clone 安装。
+零依赖（Python 3 标准库）的 X (Twitter) 只读工具集：15 条 CLI 命令覆盖读帖、读评论、扒时间线、多语言搜索、趋势榜、中文平台热榜、账号搜索、涨速跟踪等，另提供 MCP server 形态（15 个工具）。每条能力建立在多通道回退链上（FxEmbed、Nitter 公开实例、本地 SearXNG、Exa、RSSHub、Tor 直连搜索腿、浏览器兜底），通道失效自动落下一条；统一 --json 信封输出，status 命令探测全部通道健康。作为 SKILL.md 技能包装入 Muse 等支持技能目录的 Agent 框架。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 无 X API 密钥、无账号 cookie 的只读访问
-- 每条命令带多通道回退链与 status 健康探针
-- 十五命令统一 --json 信封输出（v3.0）
-- 零依赖 stdio MCP server，15 个工具可接入主流 coding agent
+- 无 X API Key、无账号 cookie，纯标准库零依赖
+- 每条能力多通道回退链，status 命令一键探测通道健康
+- 15 条 CLI 命令统一 --json 信封输出，附 MCP server（15 工具）
+- 搜索支持中/英/日/韩/西五语言，含中文专项查询变体与互动数据回填
 
 ## 适用场景
 
-- 让 Agent 读指定 X 帖子与评论
-- 跟踪关键词涨速与 X 趋势榜
-- 抓取账号时间线与媒体内容
+- 让 Agent 读 X 帖子、评论与时间线并返回结构化 JSON
+- 跟踪 X 趋势榜与关键词涨速并挂定时任务持续监控
+- 多语言关键词搜索 X 内容做舆情或话题汇总
+- 抓取账号媒体帖并下载图视频
 
 ## 场景标签
 
@@ -39,7 +40,6 @@
 
 > L8: 让你的 AI Agent 免费读 X：不用 X API 密钥、不用账号 cookie。读帖全文、看评论、扒账号时间线、关键词搜索，一条命令一个入口；每条能力背后是多通道回退链（FxEmbed、Nitter 公开实例、本地 SearX
 > L45: muse-xkit 是给 Muse 用的技能包（Muse 实测可用），其他支持技能目录的 Agent 框架同样可按 SKILL.md 使用。脚本文件名为 `scripts/xkit.py`，命令名仍是 xkit。
-> L90: `mcp/server.py` 是零依赖 stdio MCP server（Python 标准库手写 JSON-RPC，不用 pip 装 mcp 包），把十五条命令包成 `xkit_read` / `xkit_search` / 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8f4a0a6b6d9f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 low · 依据 README sha `7c63ab803b5e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 3,727 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/morphik-org/morphik-core) · [官网](https://morphik.ai/docs) · 组织维护
 
-**面向开发者的多模态文档检索引擎，支撑 RAG 应用**
+**面向开发者的多模态文档检索引擎平台**
 
-Morphik Core 是一个面向视觉丰富文档与多模态数据（PDF、图片、视频等）的检索引擎，提供摄取、浅层/深层搜索、元数据提取与文档管理功能，采用 ColPali 等技术理解文档视觉内容。通过 Python SDK、REST API、Web 控制台与 MCP 接口访问，支持托管云服务（含免费层）与自托管（提供直接安装与 Docker 两种方式，但自托管不提供完整支持）。许可为 Business Source License 1.1。
+Morphik Core 是面向开发者的多模态检索引擎：支持摄入、浅层与深层检索、转换和管理非结构化与多模态文档（PDF、图片、视频等），采用 ColPali 等技术使搜索理解文档的视觉内容，并提供元数据抽取（边界框、标注、分类）。官方推荐使用 dev.morphik.ai 托管服务（含免费层与按用量计费），也支持本地部署（直接安装或 Docker），但声明对自托管不提供完整支持。接入方式包括 Python SDK、REST API、Morphik Console 与 MCP。许可证为 Business Source License 1.1（source-available）。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Morphik Core 是一个面向视觉丰富文档与多模态数据（PDF、图片�
 
 ## 能力要点
 
-- 基于 ColPali 的多模态搜索，覆盖图像、PDF、视频
-- 元数据提取：边界框、标注、分类
-- 提供 Python SDK、REST API、Web 控制台与 MCP 接入方式
-- 支持 Google Suite、Slack、Confluence 集成
+- 基于 ColPali 的多模态搜索，单一端点覆盖图片/PDF/视频
+- 元数据抽取：边界框、标注与分类
+- 提供 Python SDK、REST API、Console 与 MCP 接入
+- 支持托管服务（免费层）与自托管部署
 
 ## 适用场景
 
-- 为 AI 应用接入多模态文档检索能力
-- 对含图表、表格的技术文档做语义搜索
-- 自托管搭建多模态文档管理平台
+- 为 AI 应用接入复杂非结构化文档的检索能力
+- 搜索含图表、表格、示意图的视觉富文档
+- 统一管道替代自拼的 OCR/嵌入/向量库组合
 
 ## 场景标签
 
-`RAG` `语义搜索` · 领域:知识与检索
+`RAG` `文档解析` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L12: > open-source multimodal retrieval engine behind it, offered to developers
 > L17: ## Morphik Core is a AI-native toolset for visually rich documents and multimodal data
-> L19: We are building the best way for developers to integrate context (however complex and nuanced) into their AI applic
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `47186d404348` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `c8cdf2b54cf5` · [字段定义](../../DATASET.md)*

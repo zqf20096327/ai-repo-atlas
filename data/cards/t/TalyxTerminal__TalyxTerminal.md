@@ -2,9 +2,9 @@
 
 ⭐ 445 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/TalyxTerminal/TalyxTerminal) · 个人维护 · 中文 README
 
-**本地运行的模块化开源金融终端：图表、量化研究与 AI Agent**
+**本地运行的开源金融终端：图表、量化研究与 AI Agent**
 
-在用户自己电脑上运行的金融终端，由薄平台加一组模块构成，官方模块与第三方模块使用相同公开契约。官方模块包括：Chart（Python 指标的 TradingView 风格图表）、Quant（信号筛选、多因子、基于 Rust 引擎的多市场规则回测与组合配置）、Agent（可接入自选模型的 AI 助手，通过 MCP 与外部 AI 工具互通，按权限执行并记录成本）、Market（多市场数据工作区，数据直连来源并本地存储）和 Developer（模块开发门户）。目前支持 Windows x64，提供安装包与源码运行两种方式。
+模块化的桌面金融终端，在用户本地计算机运行，数据不经第三方服务器。由 Chart、Quant、Agent、Market、Developer 五个官方模块组成，模块间通过公开契约互操作，官方与第三方模块使用同一接口。图表支持多种类型与 Python 指标，Quant 提供因子测试、多市场回测（Rust 引擎，8 种市场规则）与组合配置，Agent 可通过 MCP 接入模型并使用与用户相同的操作。当前支持 Windows x64，macOS Apple Silicon 处于 Discord 社区测试阶段。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 模块化架构：官方与第三方模块通过同一套公开契约协作
-- 指标用 Python 编写，可在图表上直接绘制机器学习模型（scikit-learn/PyTorch）
-- Rust 回测引擎覆盖 8 种市场规则集，含 tick 级执行与前视偏差检查
-- Agent 支持自选模型、MCP 接入、按权限确认与逐回合撤销
+- 模块化架构：官方与第三方模块使用同一公开契约
+- Rust 回测引擎覆盖 8 种市场规则集，含费用、印花税、资金费率等成本模型
+- Agent 与用户使用相同操作，外部工具可经 MCP 接入同一工作区
+- 数据源直连本地存储，提供免费数据源开箱可用
 
 ## 适用场景
 
-- 在本地管理股票与加密货币的图表看盘工作区
-- 用 Python 编写自定义指标并筛选标的
-- 构建并回测跨美股/A股/港股/加密货币等市场的量化策略
-- 让 AI Agent 代为取数、画图、写指标或跑回测
+- 在本地完成加密货币与股票的图表分析与盯盘
+- 测试量化因子并对策略做参数扫描与滚动验证
+- 让 AI Agent 代为取数、建图、写指标或跑回测
+- 编写自定义模块或 Python 指标扩展终端功能
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 
 ## 证据(README 行号)
 
-> L30: TalyxTerminal is not one big application. It is a thin platform and a set of modules.
+> L22: **A financial terminal that runs on your own computer, and is open all the way down.**
 > L34: - **People and AI use the same actions.** Whatever you can do in the interface, the AI can do too, and external AI 
 > L55: **Agent: an AI that understands your workspace.** Connect the model you choose; it works with the same tools you do
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c5332c99488e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `69f2fae618b9` · [字段定义](../../DATASET.md)*

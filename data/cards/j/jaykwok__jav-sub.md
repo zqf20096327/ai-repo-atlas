@@ -2,9 +2,9 @@
 
 ⭐ 446 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/jaykwok/jav-sub) · [官网](https://github.com/jaykwok/jav-sub/releases/latest) · 个人维护 · 中文 README
 
-**为日语视频一键生成日文/中文/双语 SRT 字幕的 Windows 本地工具**
+**给日语视频一键生成本地中文/日文 SRT 字幕的 Windows 桌面工具**
 
-面向日语视频观看者与字幕制作者的桌面工具：选定视频后自动完成日语语音识别、说话人时间轴对齐、翻译与 SRT 排版导出。识别基于 GGML 运行的 MOSS-Transcribe-Diarize，翻译默认使用本地 Hy-MT3-7B Q4 模型（离线免费），可切换 OpenAI 兼容 API 翻译。提供 Windows 图形窗口与 CLI 自动化、在线一键升级、MKV 软字幕封装、任务队列与缓存复用。仅支持 Windows 10/11，需 ≥8 GB 显存的独立显卡；不支持其他操作系统。
+面向 JAV 日语视频的本地字幕生成桌面程序：选择视频或日文 SRT 后，自动完成语音识别、时间轴对齐与翻译，导出仅译文、双语或仅日文 SRT，并可零重编码封装 MKV 软字幕。识别基于 GGML 运行 MOSS-Transcribe-Diarize，翻译默认用内置 Hy-MT3-7B 离线模型，可切换任意 OpenAI 兼容 API。提供批量队列、无头 CLI 与 HTTP/SSE 接口；仅支持 Windows 10/11，需 ≥8 GB 显存的独立显卡，发布包外组件首次运行自动下载。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地翻译默认启用，零配置离线运行（Hy-MT3-7B Q4，自动下载）
-- API 翻译走 OpenAI 兼容 /chat/completions 接口，默认 OpenRouter
-- 支持 NVIDIA（CUDA 13）/AMD/Intel Arc（Vulkan，Intel 为实验性）显卡
-- 支持识别缓存复用、批量队列管理、MKV 软字幕封装与 CLI 自动化
+- 本地全链路离线生成：内置 FFmpeg，自动部署 MOSS 语音识别与 Hy-MT3-7B 翻译
+- 支持 OpenAI 兼容 /chat/completions API 翻译，可配置术语表与翻译风格
+- 提供无头 CLI 与本机 HTTP / SSE 接口，支持批量队列与缓存复用
+- 支持 NVIDIA CUDA 13、AMD/Intel Arc Vulkan 显卡与国内镜像加速下载
 
 ## 适用场景
 
-- 为日语视频批量生成中文或双语 SRT 字幕
-- 导入已有日文 SRT，跳过识别仅做翻译
-- 封装带软字幕的 MKV 且不重编码原视频
+- 给日语视频批量生成中文双语 SRT 字幕
+- 已有日文 SRT 时离线翻译成中文或双语字幕
+- 通过 CLI 或 HTTP 接口把字幕生成接入自动化流程
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **为日语视频一键生成日文、中文或双语 SRT 字幕。** 在本机桌面窗口选好视频，自动完成日语识别、时间轴对齐、翻译（本地或 API）与字幕排版导出。
-> L20: |**显卡**|NVIDIA 独立显卡（Turing 及以上支持 CUDA 13；不支持 CUDA 13 的旧款 N 卡如 GTX 10 系列自动回退 Vulkan，实验性）、AMD 独立显卡（Vulkan）或 Intel Arc
+> L3: **为日语视频一键生成日文、中文或双语 SRT 字幕。** 在本机桌面窗口选好视频，自动完成日语识别、时间轴对齐、翻译（本地或 API）与字幕导出。
+> L17: - **开箱即用本地全链路**：内置 FFmpeg，自动部署 MOSS 语音识别（支持多路并发）与 Hy-MT3-7B 本地翻译，零配置离线可用；也可随时切换任意 OpenAI 兼容 API。
+> L27: |**显卡**|NVIDIA（Turing 及以上支持 CUDA 13；GTX 10 等旧卡自动回退 Vulkan，实验性）、AMD（Vulkan）或 Intel Arc（Vulkan）独立显卡，**≥ 8 GB 显存**|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `f70ed96b935e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b8d868808b83` · [字段定义](../../DATASET.md)*

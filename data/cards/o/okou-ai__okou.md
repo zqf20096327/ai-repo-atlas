@@ -2,16 +2,16 @@
 
 ⭐ 1,172 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/okou-ai/okou) · [官网](https://www.okou.ai) · 组织维护
 
-**面向团队执行多步骤工作的 AI 协作助手**
+**AI 团队协作者：交付完成的工作而非描述**
 
-Okou 接入团队已有的工具与数据，按自然语言下达的任务自动执行多步骤工作流，交付可打开、发送和编辑的成品（演示文稿、网站、报告、图片、邮件草稿等）。内置一方研究数据（社交、公司、新闻、SEO、广告、行情等）无需 API key；提供 5,000+ 连接器与自定义 API 连接器；可保存、共享工作流并按计划触发；云端运行并可通过 Slack、Teams、Telegram 等消息渠道使用；以 Web 应用与 Slack 集成方式提供，无本地安装步骤。
+Okou 是一个 AI agent 平台，接收任务后执行多步骤工作流并交付成品（演示文稿、网站、报告、图像、草稿等）。内置第一方研究数据源（社交、公司、新闻、SEO、广告、行情、网页读取），支持 5,000+ 连接器与自定义 API/MCP 连接器接入。工作流可保存为团队资产、按成员权限运行、可定时或触发自动化。云端运行，通过 Web 应用与 Slack、Teams、Discord、Telegram、iMessage、WhatsApp 使用。核心平台开源，MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,17 @@ Okou 接入团队已有的工具与数据，按自然语言下达的任务自动
 
 ## 能力要点
 
-- 自然语言下达任务，交付成品工件（deck/网站/报告/图片/草稿）
-- 内置一方研究数据，无需 API key 与配置
-- 5,000+ 连接器，支持自定义 API 与 MCP server 连接器
-- 工作流可保存、团队共享并按计划/触发自动化
+- 交付可编辑成品：HTML/PPT 演示文稿、网站、带来源的报告、图像、待审草稿
+- 内置第一方研究数据，无需 API key 或配置
+- 5,000+ 连接器，支持自定义 API 与 MCP 服务器接入，密钥不交给 agent
+- 工作流可保存、跨成员共享并定时/触发自动化，按成员权限运行
 
 ## 适用场景
 
-- 让 AI 代为完成多步骤的市场调研与周报产出
-- 在 Slack/Telegram 里触发团队共享的自动化工作流
-- 用已有业务数据生成演示文稿、网站与跟进邮件草稿
+- 把粗略简报变成可编辑的演示文稿或上线页面
+- 跨多个已连接工具对齐数据并生成带来源的周报
+- 在 Slack 或 Telegram 中接收晨报并审核待发送的邮件草稿
+- 定时执行投放复盘、CRM 更新等重复性工作
 
 ## 场景标签
 
@@ -39,7 +40,6 @@ Okou 接入团队已有的工具与数据，按自然语言下达的任务自动
 
 > L15:  Okou is the AI teammate that gets the right data, runs the whole workflow, and delivers finished work.
 > L34: Hand Okou a job, including the long, multi-step ones nobody has time to sit through. It comes back with a **real ar
-> L108: Nothing runs on your computer. Close the laptop, get on a plane: the job keeps running and the finished work is wa
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `700de0bb32ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c5238287de90` · [字段定义](../../DATASET.md)*

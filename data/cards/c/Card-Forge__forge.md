@@ -1,10 +1,10 @@
 # Card-Forge/forge
 
-⭐ 3,015 · Java · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Card-Forge/forge) · [官网](https://card-forge.github.io/forge/) · 组织维护
+⭐ 3,015 · Java · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Card-Forge/forge) · [官网](https://card-forge.github.io/forge/) · 个人维护
 
-**非官方 MTG 规则引擎：跨平台桌面与移动端玩万智牌**
+**开源 MTG 规则引擎：在多平台游玩万智牌**
 
-由社区开发的开源 Magic: The Gathering 规则引擎，用 Java 编写，支持 Windows/Mac/Linux/Android 运行。提供冒险模式（大地图探索、收集卡牌）、Quest 模式与多种对战 AI 的格式（Sealed/Draft/Commander/Cube），支持单人或在线对战。桌面端通过 jar 安装包或启动器安装，需 Java 17+；Android 需 11 以上版本与 6GB 内存；iOS 处于早期阶段，需自行签名安装。项目与 Wizards of the Coast 无关联，采用 GPL-3.0 许可。
+Forge 是面向万智牌爱好者的开源规则引擎，用 Java 编写，支持单人模式与在线对战，覆盖冒险模式（探索地图、收集卡牌）、任务模式及多种 AI 对战格式（Sealed/Draft/Commander/Cube）。桌面端提供安装包与快照构建，Android 提供 APK，另有早期阶段的 iOS 构建（需自签）。与 Wizards of the Coast 无关联，许可证为 GPL-3.0，桌面端需 Java 17 及以上。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 跨平台支持 Windows、Mac、Linux 与 Android
-- 内置对战 AI 的多种游戏格式（Sealed/Draft/Commander/Cube）
-- 冒险模式含大地图探索与卡牌收集
-- Java 17+ 架构，鼓励社区添加新卡牌与功能
+- 跨平台支持：Windows、Mac、Linux 与 Android
+- 冒险模式：探索地图、挑战 AI 对手、收集卡牌与物品
+- 多种游戏格式：Sealed、Draft、Commander、Cube
+- Java 架构，支持开发者添加功能与卡牌
 
 ## 适用场景
 
-- 在桌面或安卓设备上离线游玩万智牌
-- 与内置 AI 进行 Sealed/Draft 等格式对战
-- 参与冒险模式探索地图并收集卡牌
+- 在电脑或 Android 上离线游玩万智牌
+- 单人冒险模式探索地图并收集卡牌
+- 与 AI 对手进行 Draft 或 Commander 等格式对战
 
 ## 场景标签
 
- · 领域:游戏
+ · 领域:游戏/娱乐
 
 ## 证据(README 行号)
 
 > L8: **Forge** is a dynamic and open-source **Rules Engine** tailored for **Magic: The Gathering** enthusiasts. Developed
+> L13: - **🌐 Cross-Platform Support:** Play on **Windows, Mac, Linux,** and **Android**.
 > L51: ### 🤖 AI Formats
-> L52: Test your skills against AI in multiple formats:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `500cbf39a049` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `453a45f36bbb` · [字段定义](../../DATASET.md)*

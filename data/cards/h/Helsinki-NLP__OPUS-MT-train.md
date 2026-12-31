@@ -2,9 +2,9 @@
 
 ⭐ 407 · Makefile · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Helsinki-NLP/OPUS-MT-train) · 组织维护
 
-**训练开源神经机器翻译模型的脚本与流水线（MarianNMT）**
+**训练 Opus-MT 开源神经翻译模型的脚本集**
 
-Helsinki-NLP 维护的 OPUS-MT 训练包：基于 MarianNMT 与 OPUS 平行语料，通过 Makefile 目标完成多语言 NMT 模型的训练、评测与发布，支持回译、微调与枢轴语言翻译。同时提供可下载的预训练模型（CC-BY 4.0）。README 自述文档尚需完善，且当前仅在芬兰 CSC HPC 集群上运行良好，本地环境需自行调整 lib/env.mk 配置。
+基于 MarianNMT 与 OPUS 语料的 NMT 训练脚本包，通过 Makefile 目标组织训练、评估、发布与回译、微调、枢轴语言翻译等任务流程。项目同时收录可下载的预训练模型信息（Apache 2.0 或 CC-BY 4.0 许可）。README 自述文档尚需完善，训练目标依赖特定环境，目前仅在芬兰 CSC HPC 集群上可良好运行；用户需自行调整 lib/env.mk 环境配置。
 
 ## 筛选速览
 
@@ -16,19 +16,20 @@ Helsinki-NLP 维护的 OPUS-MT 训练包：基于 MarianNMT 与 OPUS 平行语�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Makefile 驱动的 train/eval/release 训练流水线
-- 支持多语言模型训练、回译、微调与枢轴语言翻译
-- 提供 CC-BY 4.0 许可的预训练模型下载
+- 提供 make 命令驱动的多语言 NMT 训练/评估/发布流程
+- 文档覆盖回译、微调、枢轴语言翻译等任务
+- 附带预训练模型下载信息（Apache 2.0/CC-BY 4.0）
+- 支持低资源模型与 Tatoeba MT Challenge 训练教程
 
 ## 适用场景
 
-- 用 OPUS 平行语料训练 MarianNMT 翻译模型
-- 参与 Tatoeba MT Challenge 训练低资源语言模型
-- 获取多语言预训练翻译模型用于下游任务
+- 为特定语言对训练自定义机器翻译模型
+- 在 HPC 集群上批量训练与评估 NMT 模型
+- 查找并下载 OPUS-MT 预训练模型
 
 ## 场景标签
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `3ff246b39d6d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4513d8074e3d` · [字段定义](../../DATASET.md)*

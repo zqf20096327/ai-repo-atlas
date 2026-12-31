@@ -2,9 +2,9 @@
 
 ⭐ 2,134 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/vllm-project/vllm-metal) · [官网](https://docs.vllm.ai/projects/vllm-metal) · 组织维护
 
-**让 vLLM 在 Apple Silicon GPU 上运行的社区硬件插件**
+**让 vLLM 在 Apple Silicon GPU 上运行的硬件插件**
 
-vLLM 的硬件插件，使 vLLM 能在 Apple Silicon Mac 上以 MLX 为主计算后端运行，统一 MLX 与 PyTorch 到单一降低路径。架构上，上游 vLLM 提供 API 服务器、调度器与分页块管理器，mlx_lm 提供模型层，vllm-metal 负责请求感知注意力路径，包括分页 varlen 内核、M5 NAX prefill 与投机解码。要求 macOS 15 及以上且为 Apple Silicon；稳定版经 Homebrew 安装，开发版提供 curl 脚本安装且无需编译器。
+vLLM 的社区维护硬件插件，使 vLLM 能在 Apple Silicon Mac 上以 MLX 作为主计算后端运行，并统一 MLX 与 PyTorch 到单一 lowering 路径。架构上由上游 vLLM 提供 API server、调度器与分页块管理器，mlx_lm 提供逐 token 模型层，本插件负责请求感知的注意力路径（分页 varlen kernel、M5 NAX prefill、投机解码）。要求 macOS 15 及以上；稳定版经 Homebrew 安装，开发版提供 curl 安装脚本，贡献代码需源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ vLLM 的硬件插件，使 vLLM 能在 Apple Silicon Mac 上以 MLX 为主计算
 
 ## 能力要点
 
-- 以 MLX 为主要计算后端，统一 MLX 与 PyTorch 单一降低路径
-- 通过 vLLM-Omni 支持文生图（SDXL）与双工音视频会话
-- 睡眠模式在空闲时把内存归还给其他桌面应用
-- 开发版安装无需编译器
+- 以 MLX 为主计算后端，统一 MLX 与 PyTorch 到单一 lowering 路径
+- 自研分页 varlen Metal kernel 作为默认注意力后端，含 M5 NAX prefill 与投机解码
+- 通过 vLLM-Omni 支持文本生成图像（SDXL）与全双工语音对话
+- 睡眠模式可在空闲时将显存归还其他应用
 
 ## 适用场景
 
-- 在 Apple Silicon Mac 上以 vLLM 提供本地模型服务
-- 单台 Mac 上运行 27B 级模型
-- 桌面推理时与其他应用共享内存并按需释放
+- 在 Apple Silicon Mac 上本地部署 vLLM 服务模型
+- 在没有 NVIDIA GPU 的机器上运行 OpenAI 兼容推理服务
+- 参与 vLLM Metal 内核与 Python 代码的贡献开发
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ vLLM 的硬件插件，使 vLLM 能在 Apple Silicon Mac 上以 MLX 为主计算
 ## 证据(README 行号)
 
 > L5: vLLM Metal is a plugin that enables vLLM to run on Apple Silicon Macs using MLX as the primary compute backend. It u
-> L27: Upstream vLLM supplies the API server, scheduler, and paged block manager; mlx_lm supplies the token-wise model lay
-> L33: - macOS 15 (Sequoia) or later, on Apple Silicon
+> L28: Upstream vLLM supplies the API server, scheduler, and paged block manager; mlx_lm supplies the token-wise model lay
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b34573b06e7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f0cc892ca2ab` · [字段定义](../../DATASET.md)*

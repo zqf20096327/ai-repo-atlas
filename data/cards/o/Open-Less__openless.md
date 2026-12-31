@@ -1,10 +1,10 @@
 # Open-Less/openless
 
-⭐ 4,379 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Open-Less/openless) · [官网](https://openless.top) · 组织维护 · 中文 README
+⭐ 4,379 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Open-Less/openless) · [官网](https://openless.top) · 个人维护 · 中文 README
 
-**开源跨平台语音输入工具：按住说话，松开得结构化文字**
+**六大平台开源 AI 语音输入工具：按住说话松开即得润色文本**
 
-用 Rust/Tauri 构建的 AI 语音输入应用，覆盖 macOS、Windows、Linux、Android、iOS 与 HarmonyOS 六平台。用户按住快捷键说话，松开后经两阶段流程（ASR 转录 + LLM 润色）在光标处输出清洗后的结构化文本或可直接使用的 AI 提示词。可混搭约 30 种语音引擎与 20+ LLM（云端或本地离线），提供风格包市场、按应用自动切换风格、个人词典与纠错规则、连续听写（10-20 段排队、最长 1 小时录音）、手机远程输入、端到端加密同步等。桌面端通过 GitHub Releases 安装包或 Homebrew cask 安装。
+跨平台语音输入应用，覆盖 macOS、Windows、Linux、Android、iOS 与 HarmonyOS。按住快捷键说话、松开后在光标处插入经 LLM 后处理的文本或结构化提示词。采用 ASR + LLM 两阶段或单步多模态两种管线，支持约 30 个语音引擎与 20+ 个 LLM 的自由组合，也支持本地离线模型。内置风格包与应用感知自动切换、个人词典与纠错规则、最长 1 小时连续录音、手机局域网远程输入与端到端加密同步。应用本体免费开源，用户自配 API key 或本地模型。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 按住快捷键说话，松开后 ASR+LLM 两阶段处理，在光标处输出润色/结构化文本
-- 可混配约 30 种语音引擎（火山引擎、阿里百炼、iFlytek、本地 sherpa/MLX 等）与 20+ LLM
-- 风格包与风格市场，支持按应用/应用类别自动切换风格
-- 连续听写排队、最长 1 小时录音、手机 LAN 远程输入与加密同步
+- ASR+LLM 两阶段管线：~30 个语音引擎与 20+ LLM 可混搭，含本地离线引擎
+- 风格包与应用感知自动切换：按应用类别或具体应用自动选择润色风格
+- 10–20 段连续听写后台排队，支持最长 1 小时录音
+- 个人词典、纠错规则与可选光标上下文消歧
 
 ## 适用场景
 
-- 向 AI 编程助手口述功能需求，生成结构化长提示词
-- 在邮件、PR、文档中语音输入并实时翻译成英文
-- 免打字的长会议记录或长篇口述整理
-- 配置本地离线模型做不联网的语音听写
+- 对着 AI 编程助手口述长需求，自动整理成结构化提示词
+- 在任何应用的光标处语音输入并自动去除口水词与口头修正
+- 用母语口述、输出英文邮件或 PR 文本
+- 手机浏览器远程向电脑光标处听写
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L7:  Hold a hotkey and talk. Turn complete spoken thoughts into clean, structured text or ready-to-run AI prompts straig
-> L42: OpenLess is a cross-platform, open-source AI voice-input app covering **macOS, Windows, Linux, Android, iOS, and Ha
-> L135:  - **Two-Stage (ASR + LLM)**: Mix Volcengine (Doubao ASR), Alibaba Bailian, iFlytek RTASR, Tencent Hunyuan, Google
+> L137:  - **Two-Stage (ASR + LLM)**: Mix Volcengine (Doubao ASR), Alibaba Bailian, iFlytek RTASR, Tencent Hunyuan, Google
+> L44: OpenLess is a cross-platform, open-source AI voice-input app covering **macOS, Windows, Linux, Android, iOS, and Ha
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1ca6c65ea884` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e2e7830fd984` · [字段定义](../../DATASET.md)*

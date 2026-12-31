@@ -2,9 +2,9 @@
 
 ⭐ 1,572 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/modelgo/dsh-modelgo-provider) · [官网](https://modelgo.ai/?utm_source=dsh-market&utm_medium=sponsorship&utm_content=market_first_plugin&campaign_id=dsh-market&ad_group_id=market_first_plugin) · 组织维护 · 中文 README
 
-**DSH 插件：填一个 ModelGo Key 即可在其模型选择器使用 100+ 模型**
+**让 DSH 用户填一个 Key 即在模型选择器中使用 ModelGo 模型**
 
-DeepSeek Harness（DSH）的模型提供插件：安装后在 DSH 模型选择器中新增 ModelGo 分组，用户只需配置一个 API Key 即可调用其聚合的对话模型。提供密钥验证、连接状态显示、余额额度查看、按场景的模型推荐、用量统计与费用估算、高峰时段提示、图像生成与语音通话入口、连接自检等界面功能。数据仅在本机处理，无统计上报。支持桌面版、TUI 和 headless 三种 profile 安装，需要 DSH 0.2.1–0.4.x 与 Node.js 24.x/26+。
+DeepSeek Harness（DSH）的模型插件：填入一个 ModelGo API Key 后，DSH 的模型选择器新增 ModelGo 分组，列出 Key 可用的对话模型。插件提供连接状态显示、余额与额度查看、按服务商/模型/项目的会话用量与费用估算、模型管理与场景推荐、高峰加价提示、图像生成、语音通话、截图转文字、连接自检与插件更新等功能。用量数据仅存本机；界面支持中文和英文；需 DSH 0.2.1–0.4.x 版本，命令行版另需指定 Node.js 版本。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ DeepSeek Harness（DSH）的模型提供插件：安装后在 DSH 模型选择�
 
 ## 能力要点
 
-- 一个 Key 在 DSH 模型选择器接入 ModelGo 聚合的多家模型
-- 会话洞察按服务商、模型、项目展示本机用量与费用差额
-- 场景推荐为写代码、问答、长文档各推荐最多三个模型
+- 填一个 Key 即在 DSH 模型选择器列出 ModelGo 对话模型
+- 会话洞察按服务商、模型和项目展示本机用量、耗时和费用差额
+- 场景推荐按写代码、日常问答、长文档等场景推荐模型
 - 连接自检逐项检查网络、Key 和模型
 
 ## 适用场景
 
-- 在 DSH 里用单个 Key 切换多家上游模型
-- 查看本地会话的 Token 用量与费用估算
-- 高峰加价时寻找此刻更便宜的替代模型
+- 在 DSH 中用一个 Key 切换使用多家对话模型
+- 按天、模型和项目统计 Token 用量与估算费用
+- 高峰时段寻找更便宜的模型
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: DeepSeek Harness（DSH）的模型插件：填一个 ModelGo Key，就能在 DSH 里用 ModelGo 的模型。
-> L87: - 对话请求发往 ModelGo（默认 `https://api.modelgo.ai`），带上你的 Key、对话内容和插件与 DSH 的版本号，再由 ModelGo 转给上游模型。
+> L63: |🤖 **在 DSH 里用 ModelGo 的模型**|模型选择器里多一组 ModelGo，列出你的 Key 能用的对话模型。|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3792432b49b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d84faf50964c` · [字段定义](../../DATASET.md)*

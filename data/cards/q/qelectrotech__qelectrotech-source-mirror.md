@@ -2,9 +2,9 @@
 
 ⭐ 699 · C++ · GPL-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/qelectrotech/qelectrotech-source-mirror) · [官网](https://qelectrotech.org) · 组织维护
 
-**开源电气原理图 CAD/CAE 绘图桌面应用**
+**开源电气图纸 CAD 编辑器：绘制电气原理图与文档**
 
-QElectroTech 是一个以 GPL 许可发布的桌面应用，用于绘制电气文档图示，也可用于气动、液压、流程工业、电子等图表。提供 8,200+ 内置符号库与自定义元素编辑器、拖放绘图、自动交叉引用、CSV 元件清单导出、PDF 打印与 SVG/PNG 导出，内置基于 SQLite 的命名目录（nomenclature）工具与 2D/3D 控制柜布局及 DXF 钻孔图导出。GUI 支持 25 种语言，跨 Windows/Linux/macOS 项目文件互通。不含仿真与计算功能。
+QElectroTech 是一款自由开源的桌面 CAD/CAE 应用，主要用于绘制电气文档，也可用于气动、液压、流程工业、电子等领域的原理图。提供 8200+ 内置符号库与自建元素编辑器、拖放绘制与自动连线、交叉引用自动更新、标题栏编辑器、CSV 元件清单/接线编号导出、PDF 打印与 SVG/PNG 导出，以及基于 SQLite 查询的明细表（nomenclature）工具和 2D/3D 柜体布局图。界面翻译 25 种语言，跨 Windows/Linux/macOS 文件互通；不含仿真与计算功能。GPL 许可，Windows 提供签名 MSI 安装包与便携版。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ QElectroTech 是一个以 GPL 许可发布的桌面应用，用于绘制电气�
 
 ## 能力要点
 
-- 内置 8,200+ 电气/逻辑/气动/液压符号库与自定义元素编辑器
-- 命名目录工具基于 SQLite 数据库，支持可配置 SQL 查询与跨页表格
-- 2D/3D 控制柜布局绘制，导出 DXF R12 钻孔图与 CSV 接线清单
-- GUI 支持 25 种语言，跨平台项目文件无转换互通
+- 8200+ 电工/逻辑/气动/液压符号库与自定义元素编辑器
+- 交叉引用自动更新与 CSV 元件清单/接线编号导出
+- 基于 SQLite 查询的明细表工具与数据库 .sqlite 导出
+- 2D/3D 控制柜布局：DIN 导轨、线槽、端子排与开孔绘制
 
 ## 适用场景
 
-- 绘制电气原理图并生成专业技术文档
-- 导出元件清单/物料表到电子表格软件
-- 绘制控制柜安装布局并输出钻孔 DXF 图纸
-- 绘制气动、液压、流程工业等示意图
+- 绘制电气原理图并输出打印级技术文档
+- 生成元件清单（BOM）与接线编号表
+- 设计控制柜的安装布局与开孔图
+- 绘制气动、液压或流程工业示意图
 
 ## 场景标签
 
- · 领域:电气工程/CAD 软件
+ · 领域:工程/CAD 绘图
 
 ## 证据(README 行号)
 
 > L5: QElectroTech, or QET in short, is a libre and open source desktop application to create diagrams and schematics.
 > L7: Generally speaking, QET is a **CAD/CAE editor focusing on schematics drawing features**.
+> L9: This means that there are no embedded simulating or calculating functionalities and it is not planned to implement t
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `86d7e7aa20df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `6f4070383620` · [字段定义](../../DATASET.md)*

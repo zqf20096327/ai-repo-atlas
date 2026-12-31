@@ -2,9 +2,9 @@
 
 ⭐ 718 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/runesleo/quietharness) · [官网](https://leolabs.me) · 个人维护 · 中文 README
 
-**给 AI 编程 Agent 加可靠边界的开源工作流与工具集**
+**AI 一人公司操作系统：给编程 Agent 加可靠执行边界**
 
-面向一人公司（OPC）场景的开源体系：核心是一份 1,604 字节的共享行为规则（Core），可安装进 Claude Code、Codex 或 Cursor，为 AI 编程 Agent 提供隔离试用、dry-run、备份回滚、按风险验证等可靠性边界；另有任务记录、单 Writer 写锁、会话收尾协议与离线工作流示例。安装脚本不联网、不需 API key，仅写入配置模板文件；Windows 安装器尚未提供。
+为使用 Claude Code、Codex 或 Cursor 的单人开发者提供一套工作流与执行规则体系：Core 部分以约 1.6KB 模板写入客户端常驻配置，规定按风险验证、不可逆动作先确认、不装作读过文件等行为边界；另含 OPC First Workflow 离线实验（仅依赖 Git 与 Python 3 标准库，无需 API Key）、任务记录结构、单 Writer 写锁协议、会话收尾协议，以及聊天记录导出、注意力入口等实验模块。安装器支持 dry-run、备份与回滚。完整公司级调度与商业运营分阶段开放，当前未提供。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 1,604 字节共享 Core，三端客户端各用适配模板（合计 2,318 字节）
-- 安装器默认 dry-run 预览，--apply 才写入，覆盖前自动备份
-- per-task 权威记录与 writer lock 协议管理多 Agent 协作
-- 离线工作流示例只需 Git 和 Python 3 标准库，无需 API Key
+- 三端共享 Core 模板合计 2,318 字节，任选一个客户端即可安装
+- 安装器默认 dry-run 预览，覆盖文件前自动创建带时间戳备份，支持回滚
+- OPC First Workflow 为确定性离线实验，无需 API Key、账户或网络请求
+- 任务系统要求 artifact、validation 与 Owner writeback 作为持久状态依据
 
 ## 适用场景
 
-- 让 Claude Code/Codex/Cursor 在真实项目里更规范地执行任务
-- 多 Agent 并行工作时避免同仓双写冲突
-- 长对话结束后把关键状态归档为文件
+- 让 AI 编程 Agent 在改动文件后按风险运行验证再交付
+- 防止 Agent 在删除、发布、生产变更等不可逆动作前不确认
+- 在 Claude Code、Codex、Cursor 之间切换时保留同一组行为边界
+- 管理多任务并行时的写锁与人工验收交接
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
+> L19: |让 Claude Code、Codex 或 Cursor 更可靠地完成任务|Core：隔离试用|可独立安装|
 > L53: > 给你已经在使用的 AI 编程 Agent 装上一层极小、可回滚的工作边界：先看现状、保留无关改动、按风险验证、对不可逆动作先确认。
-> L57: QuietHarness 不会给每个请求套一层仪式，也不是要求你复制我的私人系统。它把我长期使用后仍值得保留的行为压缩成 1,604 字节共享 Core，并提供 dry-run、备份、隔离测试和可逆安装。
 > L187: Claude Code、Codex 和 Cursor 都能获得同一组核心可靠性行为，但你只需要安装自己正在使用的客户端。Codex 直接读取 shared `AGENTS.md`，Claude Code 通过薄入口引用它；Cur
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2f67c46bd5ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `466b9f69d88f` · [字段定义](../../DATASET.md)*

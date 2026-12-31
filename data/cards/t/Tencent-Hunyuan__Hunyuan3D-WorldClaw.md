@@ -1,10 +1,10 @@
 # Tencent-Hunyuan/Hunyuan3D-WorldClaw
 
-⭐ 1,515 · 推送 2026-12-30 · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw) · [官网](https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/) · 组织维护
+⭐ 1,515 · 推送 2026-12-30 · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw) · [官网](https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/) · 组织维护 · 中文 README
 
-**面向开发者的交互式 3D 世界生成流水线**
+**腾讯混元：Agent 驱动的交互式 3D 开放世界生成**
 
-腾讯混元 Hunyuan3D 团队发布的 WorldClaw 2.0 项目，README 以项目页、论文与演示链接为主体，说明其流程覆盖世界脚本、场景生成、角色动画与物理模拟。README 未提供安装命令、使用说明或依赖清单，可见内容为新闻动态、方法概述与引用条目，另有 WorldClaw 1.0 文档链接。
+WorldClaw 2.0 是腾讯混元 Hunyuan3D 团队发布的 3D 世界生成项目，管线覆盖世界脚本编写、场景生成、角色动画与物理模拟，以 agentic 方式规模化生成交府式 3D 世界。当前 README 以项目页、论文与演示链接为主，尚未提供安装与运行说明；新闻栏预告 Hy3D MCP Creative Workshop（用户可自建 3D 资产与世界）。含 1.0 版本存档链接与 BibTeX 引用信息。
 
 ## 筛选速览
 
@@ -20,19 +20,18 @@
 
 ## 能力要点
 
-- 提供 arXiv 论文、项目页与演示链接
-- 流程覆盖世界脚本、场景生成、角色动画与物理模拟
-- 保留 WorldClaw 1.0 历史文档入口
+- 管线覆盖世界脚本、场景生成、角色动画与物理模拟
+- 提供 arXiv 论文、项目主页与在线演示链接
+- 预告 Hy3D MCP Creative Workshop 支持用户自建 3D 资产与世界
 
 ## 适用场景
 
-- 了解 WorldClaw 2.0 的方法与流水线构成
-- 查阅论文引用条目以进行学术引用
-- 访问项目页查看演示
+- 通过 agent 管线批量生成交互式 3D 开放世界场景
+- 查阅论文与项目页了解 WorldClaw 技术方法
 
 ## 场景标签
 
- · 领域:3D 内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -53,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `837699f9d79b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `10f24aad93a0` · [字段定义](../../DATASET.md)*

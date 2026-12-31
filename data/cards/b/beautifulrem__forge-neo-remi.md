@@ -4,7 +4,7 @@
 
 **基于 Forge Neo 的 React 界面 AI 图像生成工作台**
 
-Forge Neo 的下游分支：保留其生成引擎、模型目录与 /sdapi/v1 API，用 FastAPI 服务和 React 前端替代 Gradio 界面。任务经磁盘队列持久化，重启后历史与待办保留。支持 Anima、Qwen-Image、FLUX 系列、SD3.5 等模型家族，提供队列编排、Recipes、Linear Pipelines、图库与 img2img 编辑、标签补全等工具，并有版本化扩展 API 与 REST/WebSocket 接口。需 Git、Python 3.13、Node.js 与 NVIDIA GPU 或 Apple Silicon，从源码克隆启动。
+Forge Neo 的下游分支，保留其生成引擎、模型目录与 /sdapi/v1 API，用 FastAPI 服务器加 React 前端替换 Gradio 界面。任务经磁盘队列持久化，重启后历史与待办保留；支持重排/暂停/编辑任务、Linear Pipelines 串联多步骤流程；内置 ADetailer、ControlNet 等扩展，提供版本化扩展 API 与 REST/WebSocket API。支持 Anima、Qwen-Image、FLUX、SD3.5 等模型家族，含 GGUF/FP8 等格式与多种加速选项。注意 Gradio 类第三方扩展需移植后才可加载。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Forge Neo 的下游分支：保留其生成引擎、模型目录与 /sdapi/v1 AP
 
 ## 能力要点
 
-- 保留 Forge Neo 生成引擎与 /sdapi/v1 API，前端替换为 FastAPI + React
-- 磁盘持久化任务队列，支持重排/暂停/编辑与重启后恢复
-- 支持 Anima、Qwen-Image、FLUX 系列、SD3.5、SDXL 等模型家族
-- GGUF、FP8、NVFP4、SVDQuant 等格式与多种加速选项
+- FastAPI + React 界面替代 Gradio，磁盘持久化任务队列
+- 支持 Anima/Qwen-Image/FLUX/SD3.5 等多模型家族，含 GGUF、FP8 格式
+- Spectrum 步跳、Sparse Attention、torch.compile 等多种加速路径
+- Apple Silicon MPS 运行，AMD GPU 经 ROCm Docker 镜像支持
 
 ## 适用场景
 
-- 在本地部署一个不依赖 Gradio 的 AI 图像生成 WebUI
-- 用队列与流水线批量编排生成、精修等多步任务
-- 在同一界面管理多种 DiT 图像模型的生成与编辑
+- 本地生图并管理持久化的生成任务历史
+- 用 ControlNet/ADetailer 等扩展做图生图与细化流程
+- 在 Apple Silicon Mac 上运行 DiT 模型生图
+- 通过 REST/WebSocket API 将生图接入自动化流程
 
 ## 场景标签
 
-`图像生成` `推理引擎` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: **A Forge Neo–based image generation web UI with a React interface, a persistent job queue, and support for current 
 > L14: Forge Neo Remi is a downstream branch of Forge Neo, which itself descends from Forge and the AUTOMATIC1111 WebUI. I
+> L3: **A Forge Neo–based image generation web UI with a React interface, a persistent job queue, and support for current 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `18fe23adf8e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `057940de1d45` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,037 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/genex-games/genex-desktop) · [官网](https://genex.games/desktop) · 组织维护
 
-**AI 原生游戏开发桌面应用：agent 搭建并试玩游戏**
+**用 AI agent 从一句话生成并可玩游戏的桌面应用**
 
-开源桌面应用，面向游戏开发：agent 自主完成引擎搭建、游戏构建与试玩。支持在 Unreal Engine、Unity、Godot、Roblox Studio、Three.js 中构建，可接入 Claude Code、Codex 等云端模型，或通过 Ollama、LM Studio、llama.cpp 使用本地模型；支持多 agent 混合模型（主 agent/worker/reviewer）。内置 Genex Tools（Blender、Tripo、Meshy、ElevenLabs 等资产工具，经 CLI 与 MCP server 路由），支持服务器权威多人游戏生成与多平台发布。macOS/Linux/Windows 提供安装包，项目自述处于早期阶段。
+Genex 是免费的 MIT 协议桌面应用：用户输入想法，AI agent 在 Unreal Engine、Unity、Godot、Roblox Studio 或 Three.js 中搭建并试玩游戏，修复问题后可一键发布到 Web/Mac/Windows/Linux。接入 Claude Code、Codex 等现有 agent 账号，或本机 Ollama/LM Studio/llama.cpp 免费模型，可混用多个模型分工。内置 Blender、Meshy、Tripo、Uthana、ElevenLabs、fal 做模型/动画/音乐，支持多人联机与插件市场。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- agent 自主设置引擎、构建游戏并试玩
-- 支持 Ollama、LM Studio、llama.cpp 本地模型
-- Genex Tools：CLI 与 MCP server 统一路由 3D/动画/音频/图像资产生成
-- 插件系统与 Marketplace，npm 脚手架创建插件
+- 支持 5 种游戏引擎的自动搭建与 agent 内部开发
+- 可用已有 Claude/ChatGPT 计划或本地模型（Ollama、LM Studio、llama.cpp）
+- 混用多模型：主 agent、worker、reviewer 各用不同模型
+- 插件系统与 Marketplace，内置 MCP 服务器入口
 
 ## 适用场景
 
-- 在多个游戏引擎中用 agent 辅助搭建游戏
-- 用本地模型离线进行 AI 辅助游戏开发
-- 一句话生成服务器权威的多人游戏
-- 为 agent 扩展自定义资产工具插件
+- 用一句话描述生成一个可玩的 boss 战游戏
+- 让 agent 自动测试并修复游戏中的问题
+- 为已有 Claude Code 工作流接上游戏开发工具
+- 要求加入多人联机并一键发布到多平台
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L8:  Open-source desktop app for AI-native game dev. Agents set up the engine, build your game and play-test it by thems
-> L14:  Genex, a desktop app for game dev with AI: Unreal Engine, Unity, Godot, Roblox and Three.js, with built-in game de
+> L9:  Genex is a free desktop app that turns your idea into a game. AI agents build and play-test it in Unreal Engine, Un
+> L103: - Or with **a free model on your own computer**: Ollama, LM Studio or llama.cpp
+> L145: Genex runs those same agents and gives them what a game needs: it sets up the engine, plays the game to test it, m
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `acfaa636bdee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `0d5582cfea96` · [字段定义](../../DATASET.md)*

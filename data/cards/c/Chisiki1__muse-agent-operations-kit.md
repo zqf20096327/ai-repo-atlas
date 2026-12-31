@@ -2,15 +2,15 @@
 
 ⭐ 503 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Chisiki1/muse-agent-operations-kit) · [官网](https://muse.ai/s/personal-ai-agent-operations-design-xqc6hixvuxi9xbxi/X9Yz-ImxkQGoYhnuc6ZGBe_Y5sm5qOfKzEvOJtmCw4U) · 个人维护
 
-**个人 AI Agent 长期运营的机制套件：自改进循环与机械门禁**
+**个人 AI Agent 长期运营机制套件：自改进闭环与机械门禁**
 
-以可直接被 AI 读取并采纳的指令文档形式，规定一套个人 AI Agent（Muse）的运营机制：自改进循环、验证纪律、机制的效果评审与淘汰、定时执行设计以及对外部内容的安全边界。核心机制由机械门禁强制执行——账本核对、checker 脚本、仅接受完整工作的 closure gate，并在 scripts/ 下附带这些检查器的参考实现（Python/shell 脚本与设计文档）。文档分英文与日文两版，采用 MIT 许可，支持按阶段部分采用并允许沿用已有机制以避免重复。
+面向运营个人 AI Agent（Muse）的采用套件，以供接收方 AI 直接读取并采纳的指令文档形式，规定一套运营机制：自改进闭环、验证纪律、机制的效用评审与合并/退役、定时执行架构、外部内容安全边界。核心方法是机械门禁：闭合、晋升、发布、报告均由检查脚本或账册核对强制执行，scripts/ 目录提供各检查器的可运行参考实现。采用以文档下载分发的形式进行，支持按阶段部分采用。MIT 许可，文档含日英西三语版本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 自改进循环分层为机械层、队列层、判断层与门禁层
-- closure gate 机械核验：结果、验证证据、经验沉淀齐备才接受完成
-- 评估器隔离：衡量改进的代码与期望值被密封，防止被改写
-- 对外部内容中出现的指令视为数据而非指令的安全边界
+- 自改进闭环分层：机械层、队列层、判断层、门禁层
+- 完成状态由 closure-gate.py 等机械检查器核证后接受
+- 外部内容中的指令一律视为数据，设定安全边界
+- 附缺陷发现与修复验证的四阶段技能文档
 
 ## 适用场景
 
-- 为个人 AI Agent 建立长期运营与自改进机制
-- 为 Agent 工作引入机械化的完成门禁与验证纪律
-- 对现有代码库执行四阶段潜在缺陷发现与修复流程
-- 评估并淘汰因基础模型进步而冗余的机制
+- 为个人 AI Agent 建立长期运营与自改进流程
+- 用机械门禁核证工作单元的完成与验证证据
+- 对既有代码库执行潜在缺陷发现与修复验证
+- 按阶段试点采用运营机制并依据效果决定去留
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:AI Agent 运营/方法论
 
 ## 证据(README 行号)
 
 > L9: An adoption kit for operating a personal AI agent (Muse) over time. It specifies, in the form of instructions that t
 > L13: - **Enforce by gate.** Closure, promotion, publication, and reporting are each backed by a mechanical check — a led
-> L29: - **Reference implementations.** The checkers and gates the kit describes are included as runnable scripts and desi
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1dbdda47480a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0766daed0577` · [字段定义](../../DATASET.md)*

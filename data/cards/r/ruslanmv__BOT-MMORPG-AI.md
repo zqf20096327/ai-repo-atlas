@@ -2,9 +2,9 @@
 
 ⭐ 335 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ruslanmv/BOT-MMORPG-AI) · [官网](https://ruslanmv.com/BOT-MMORPG-AI/) · 个人维护
 
-**观看玩家操作并学习模仿的 MMORPG 游戏自动化 AI 助手**
+**让 AI 观察并模仿你的操作，自动玩 MMORPG/RPG 游戏的助手**
 
-基于 PyTorch 的游戏自动化工具：录制玩家 10-15 分钟操作作为数据集，训练视觉模型（提供 EfficientNet-LSTM、MobileNetV3、ResNet18-LSTM 等多种架构），随后由模型实时读取画面并输出键盘/手柄动作，实现自动采集、导航与战斗。面向普通玩家提供 .exe 安装包和图形化 Launcher，面向开发者提供源码与脚本；仅支持 Windows 10/11。训练时间依赖硬件，GPU 约 30-60 分钟，CPU 需 2-4 小时。
+通过录制玩家游戏操作（屏幕画面与输入）构建数据集，用 PyTorch 训练视觉模型（EfficientNet-LSTM、MobileNetV3 等多种架构），训练后的模型实时读取屏幕画面预测按键动作，驱动角色自动采集、移动、战斗。提供 Windows .exe 与图形化 Launcher（基于 Eel），支持手柄、4 种动作空间与多档分辨率。仅支持 Windows 10/11；另需 Python 3.10+、Rust 从源码构建开发者版。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 录制玩家操作→训练→代玩的完整流程，含图形化 Launcher 一键操作
-- 支持 EfficientNet-LSTM、MobileNetV3 等多种网络架构与 4 种动作空间配置
-- 基于计算机视觉的路径识别与卡死自动逃逸
-- 提供 Releases .exe 安装包，无需编程即可使用
+- 录制-训练-运行三步流程，支持 .exe 一键安装
+- 多种网络架构可选（EfficientNet-LSTM/MobileNetV3/ResNet18-LSTM 等）
+- 4 种动作空间（9/29/48/73 动作）覆盖键盘与手柄
+- 图形化 Launcher 管理录制、训练与运行
 
 ## 适用场景
 
-- 挂机自动采集资源和刷级
-- 录制自己的路线让 AI 自动跑图导航
-- 在低配或高配机器上按 VRAM 选择不同模型架构
+- 在 Genshin Impact 等游戏中自动完成重复的资源采集
+- 录制自己的路线后让 AI 自动跑图导航
+- 在挂机时段让 AI 代打重复任务
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L20: **BOT-MMORPG-AI** is your personal gaming assistant that uses artificial intelligence to play your favorite MMORPG 
-> L53: - 🎯 **Path Recognition**: Knows where to go using computer vision
-> L114: > Windows 10/11 only.
+> L344: |**EfficientNet-LSTM**|~5M|Yes|~8ms|Best accuracy with temporal awareness|
+> L365: **Recommended**: Use `efficientnet_lstm` for all MMORPGs — it delivers the best accuracy with temporal awareness a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `28ab33b6991b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `7816bf71daa6` · [字段定义](../../DATASET.md)*

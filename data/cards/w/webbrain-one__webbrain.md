@@ -2,9 +2,9 @@
 
 ⭐ 1,976 · HTML · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护 · 中文 README
 
-**浏览器侧栏 AI agent 扩展：读页、自动化操作与多步任务**
+**浏览器侧栏 AI agent 扩展：与页面对话并自动执行任务**
 
-WebBrain 是 Chrome/Firefox/Edge 浏览器扩展，在侧栏中提供 AI agent：读取当前页面的文本、表单、表格与 PDF，并可在 Ask/Act/Dev 三种权限模式下点击、输入、导航、上传下载、填写表单，最多可配置 195 步的多步工具循环。模型由用户自选：默认托管端点 WebBrain Compass 1.0 无需配置，也可指向本地 llama.cpp/Ollama/vLLM 等 OpenAI 兼容服务器，或 166 张内置云服务商卡片。通过访问性树而非选择器读取页面，关键操作前有逐站点权限提示；支持截图视觉模式、计划审批、可复用工作流与定时任务。源码以 git clone 加载 unpacked 方式安装，GPL-3.0-or-later 许可。
+面向 Chrome、Firefox、Edge 的浏览器扩展，在侧栏中提供 AI agent：读取当前页面、回答问题，或在 Act/Dev 模式下点击、输入、导航、填表、上传下载，执行多步工作流（可配置至多 195 步）。模型可自选：内置托管默认模型（无需 key）、本地 OpenAI 兼容服务器（llama.cpp/Ollama/vLLM 等）或云 API（171 张内置 provider 卡）。通过可访问性树读取页面，含截图视觉模式、计划审批、可复用工作流与定时/轮询任务。源码以 GPL-3.0-or-later 发布，可从商店安装或加载源码。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ WebBrain 是 Chrome/Firefox/Edge 浏览器扩展，在侧栏中提供 AI agent�
 
 ## 能力要点
 
-- Ask/Act/Dev 三模式权限控制与逐站点操作确认
-- 支持本地 OpenAI 兼容服务器与 166 张内置云服务商卡片（Chromium 版）
-- 基于访问性树读取页面，提供截图驱动的 Vision 模式
-- 可保存工作流、定时任务与页面轮询（/schedule、/watch）
+- Ask/Act/Dev 三模式控制 agent 权限，支持 /ask /act /dev 前缀指定
+- 任选模型：托管默认、本地 llama.cpp/Ollama/vLLM/LM Studio 等 OpenAI 兼容服务器、171 张云 API provider 卡
+- 经可访问性树读取页面文本、表单、PDF，另有截图坐标操控的视觉模式
+- 可复用工作流、/schedule 定时任务、/watch 页面轮询、token 感知自动压缩上下文
 
 ## 适用场景
 
-- 让 agent 总结当前页面并定位引用出处
-- 自动填写表单、导航并完成多步浏览器任务
-- 本地模型环境下在浏览器内使用 AI 助手
-- 在 arXiv/PubMed 论文页生成复现清单与阅读路径
+- 让 AI 总结当前页面并高亮原文出处
+- 自动填写表单、抓取链接、跨站点导航执行任务
+- 论文阅读：arXiv/PubMed 页面总结、引用核验与文献检索
+- 本地模型离线驱动浏览器自动化，无需云 API
 
 ## 场景标签
 
-`浏览器自动化` `AI 助手` · 领域:效率与自动化
+`浏览器自动化` `聊天机器人` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L5:  Open-source AI browser agent for chatting with pages, automating tasks, and running multi-step workflows with your 
 > L24: WebBrain is a web browser extension that puts an AI agent in a side panel next to
 > L26: type, and navigate its way through. It runs on the model you choose — a local
-> L172: **Cloud APIs** — OpenAI, Anthropic Claude, Google Gemini, Azure OpenAI, AWS
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `90793b213907` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `dbf1f935d000` · [字段定义](../../DATASET.md)*

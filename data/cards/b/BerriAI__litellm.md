@@ -2,9 +2,9 @@
 
 ⭐ 66,428 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/BerriAI/litellm) · [官网](https://docs.litellm.ai/docs/) · 组织维护
 
-**给团队统一调用 100+ LLM 的开源 AI 网关与 Python SDK**
+**为团队统一调用 100+ LLM API 的开源 AI 网关**
 
-LiteLLM 是开源 AI Gateway：通过 OpenAI 格式的统一接口调用 100+ LLM 提供商，可用作 Python SDK 直接集成，或部署为 Proxy Server 供团队集中使用。提供虚拟密钥、费用追踪、护栏、负载均衡与管理界面，并支持 /chat/completions、/embeddings、/images、/audio、/rerank 等端点，含自动路由、A2A Agent 调用与 MCP 网关功能。核心以 Rust 实现，Python SDK 有独立分发 litellm-core；从源码构建需 Git、uv 与 Rust 工具链。
+LiteLLM 提供两种使用形态：Python SDK 直接集成，或以代理服务器形式部署为团队/组织的集中式 AI 网关。统一接口以 OpenAI 格式调用 100+ 提供商，覆盖 chat/completions、embeddings、images、audio、rerank 等端点；网关提供虚拟密钥、费用追踪、guardrails、负载均衡和管理后台。核心含 Rust 原生扩展，提供 litellm 与 litellm-core 两个独立分发。另有企业版分层。
 
 ## 筛选速览
 
@@ -27,16 +27,17 @@ LiteLLM 是开源 AI Gateway：通过 OpenAI 格式的统一接口调用 100+ LL
 
 ## 能力要点
 
-- 统一 OpenAI 格式接口调用 100+ LLM 提供商
-- 虚拟密钥、费用追踪、护栏、负载均衡与管理界面
-- 支持 A2A Agent 协议与 MCP 工具接入
-- 自动路由按提示选择模型
+- 统一 API 以 OpenAI 格式调用 100+ LLM 提供商
+- AI 网关内置虚拟密钥、费用追踪、guardrails、负载均衡与管理后台
+- 支持 MCP Gateway、A2A Agent 网关与 Auto Router 自动路由
+- Rust 核心运行时 + Python SDK 双分发（litellm / litellm-core）
 
 ## 适用场景
 
-- 为团队部署统一的 LLM 网关并管理密钥与花费
-- 在多家模型提供商之间切换而不改代码
-- 将 MCP 服务器与 Agent 接入统一调用入口
+- 为团队搭建统一的 LLM 调用网关，管理密钥与费用
+- 在不改代码的情况下在多个模型提供商之间切换
+- 通过网关让本地开发工具（如 Cursor）接入 MCP 服务器
+- 对多个 agent harness 与模型组合运行评测对比
 
 ## 场景标签
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6b180cb596f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `00f03172c516` · [字段定义](../../DATASET.md)*

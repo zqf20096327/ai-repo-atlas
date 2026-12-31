@@ -2,9 +2,9 @@
 
 ⭐ 594 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护
 
-**本地运行的免费开源桌面 AI 代理，Claude Cowork 的替代**
+**本机运行的桌面 AI agent，替代 Claude Cowork 处理文件/邮件/浏览器任务**
 
-面向 macOS 和 Windows 的开源桌面 AI 代理应用：在本机上以用户自选的模型（OpenAI、Anthropic、Gemini、OpenRouter API key 或 Ollama/LM Studio 本地模型）执行任务，操作文件、文档、浏览器、收件箱和定时机器人。关键机制包括行动时间线可视化、访问配置文件（Ask for approval 等）在动作离开工作区前请求批准、本地 markdown git 存储的记忆、WhatsApp/Telegram/Slack/Discord 消息接入。提供 CLI 与 Linux 服务器部署；计算机使用等功能在 Linux 上不可用。
+Electron 桌面应用（macOS/Windows/Linux），在用户本机运行 AI agent，操作文件、文档、浏览器、收件箱与定时任务；通过审批卡与访问档案控制越界动作（发送、联网、凭证）。模型可自带 API key（OpenAI、Anthropic、Gemini、OpenRouter、Groq）或经 Ollama/LM Studio 本地运行；可经 WhatsApp/Telegram/Slack/Discord 消息交互；记忆为本地 git 中的 markdown；另提供 cowork CLI、无头服务器与 Docker 自托管。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 动作时间线可见，风险操作以批准卡片等待用户确认
-- 支持 API key、OpenRouter 免费登录、ChatGPT 登录或本地 Ollama/LM Studio 模型，按会话切换
-- 记忆为本地 git 文件夹中的 markdown，可读写并与 Obsidian/Git/Notion 关联
-- 支持从 Hermes、OpenClaw、Claude Code、Cursor 导入配置
+- 工作区内自由执行、越界动作先弹审批卡，4 种访问档案+硬限制
+- 多模型接入：OpenRouter 免 key 登录、ChatGPT 登录、Ollama/LM Studio 本地、各厂商 API key
+- 生成可编辑文件（表格/文档/网页/PDF）并自检保存结果，附时间线逐步可见
+- 记忆为本地 git 中的 markdown，可编辑；支持从 Hermes/OpenClaw/Claude Code/Cursor 导入配置
 
 ## 适用场景
 
-- 让代理整理文件夹并生成电子表格等成品文件
-- 分类、摘要收件箱邮件并起草回复，发送前需人工批准
-- 运行定时 Telegram/Slack/Discord 机器人做定时汇总
-- 全程使用本地模型保持数据不出本机
+- 让 agent 把一批发票文件夹整理成带汇总的表格
+- 自然语言代管收件箱：分拣、摘要、起草回复由我确认后发送
+- 在可见浏览器窗口里做调研并回收带来源的报告
+- 给 Telegram/Slack 挂定时 bot 做晨报
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L17: CoWork OS is a free, open-source alternative to Claude Cowork: an AI agent desktop app for macOS and Windows that d
-> L54: |**Any model you choose, switch any time**|OpenRouter sign-in with free models, ChatGPT sign-in, local Ollama or LM
-> L111: 4. **Watch and approve.** The timeline shows each step. Work inside the workspace runs on its own; anything that s
+> L56: |**Any model you choose, switch any time**|OpenRouter sign-in with free models, ChatGPT sign-in, local Ollama or LM
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c4dc1607e673` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `58686fdaea10` · [字段定义](../../DATASET.md)*

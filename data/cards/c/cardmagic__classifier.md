@@ -2,9 +2,9 @@
 
 ⭐ 751 · Ruby · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/cardmagic/classifier) · [官网](https://rubyclassifier.com) · 个人维护
 
-**Ruby 开发者的文本分类库：五算法加 CLI 与预训练模型**
+**Ruby 本地文本分类库：训练并运行朴素贝叶斯/LSI/KNN 等模型**
 
-以 Ruby gem 形式提供的文本分类库，实现 Naive Bayes、LSI、k-NN、Logistic Regression 四种分类器与 TF-IDF 向量化，LSI 使用内置原生 C 扩展并在不可用时回退纯 Ruby。提供 `classifier` 与 `keywords` 两个命令行工具，可加载预训练模型（如短信垃圾过滤）或从文件训练；支持流式训练、可插拔持久化（文件/内存/Rails 数据库）、n-gram 与中日文分词器、基于 Ractor 的批量分类。Rails 集成生成器仅测试于 SQLite，无行级锁。
+一个 Ruby gem，在用户提供的样本上训练经典文本分类模型（Naive Bayes、Logistic Regression、LSI、k-NN）并提供 TF-IDF 向量化，全部本地运行，无 Python、无外部 API、无模型服务。附 classifier 与 keywords 两个命令行工具及预训练模型注册表（如 sms-spam-filter），支持流式训练多 GB 数据、可插拔持久化（文件/内存/自定义 Redis/S3/SQL 后端）、n-gram 及中日文分词器、Rails 集成生成器与 Ractor 批量并行分类。LSI 通过原生 C 扩展加速；运行仅需 Ruby 3.3+。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四种分类器加 TF-IDF 向量化，单 gem 安装
-- classifier/keywords 两个 CLI，含预训练模型直接分类
-- 流式训练支持多 GB 数据集；持久化后端可插拔（file/memory/自定义）
-- LSI 增量添加文档无需全量重建；批量分类可跨 Ractor 并行
+- 4 个分类器（Naive Bayes/LR/LSI/kNN）+ TF-IDF 向量化，纯本地推理
+- classifier 与 keywords 两个 CLI 工具及预训练模型（如 SMS 垃圾信息过滤）
+- 流式训练支持超过内存规模的数据集，可插拔持久化后端
+- LSI 增量添加（Brand 算法）与原生 C 扩展加速
 
 ## 适用场景
 
-- 在 Ruby/Rails 应用中做垃圾信息或情感分类
-- 命令行直接调用预训练模型分类文本
-- 用 TF-IDF 从语料中提取关键词权重
-- 对大语料文件做流式训练
+- 在 Ruby 项目里训练垃圾信息过滤器或文档打标器
+- 工单与意图路由的分类
+- 用 LSI 做相似文档检索与语义聚类
+- 用 keywords 命令提取关键词与词项权重
 
 ## 场景标签
 
- · 领域:机器学习/文本分类
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L9: Text classification in Ruby. Five algorithms, native performance, streaming support.
-> L44: classifier -r sms-spam-filter "You won a free iPhone"
-> L326: This one. `classifier` supports Naive Bayes, LSI, k-Nearest Neighbors, Logistic
+> L9: Need a spam filter, a document tagger, or support-ticket and intent routing in Ruby? The `classifier` gem trains cla
+> L63: |**Algorithms**|✅ 4 classifiers + TF-IDF vectorization|❌ 2 classifiers only|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `80186277c6f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b5604dc6e2a3` · [字段定义](../../DATASET.md)*

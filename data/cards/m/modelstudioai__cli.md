@@ -2,9 +2,9 @@
 
 ⭐ 393 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/modelstudioai/cli) · [官网](https://bailian.console.aliyun.com/cli) · 组织维护 · 中文 README
 
-**面向 AI Agent 框架的阿里云百炼官方 CLI**
+**面向 AI Agent 的阿里云百炼官方 CLI，一条命令调用模型能力**
 
-阿里云百炼官方命令行工具，以结构化工具调用形式向 Agent 框架暴露模型能力：覆盖文本/图像/视频/音乐/语音生成、嵌入与重排、资产理解、托管 Agent 与工作流编排、MCP 服务器注册、训练微调与部署、批量推理、账户与配额管理。通过 npm 或 macOS/Linux/Windows 安装脚本安装，部分功能仅限中国站账号。使用需 API Key 与工作空间，知识库等功能按运行时长计费。
+Aliyun Model Studio（百炼/DashScope）的官方命令行工具，以结构化工具调用形式把模型生成（文本/图像/视频/音乐/语音）、嵌入与重排、资产理解、应用编排、知识库检索、训练微调、批量推理与账号管理暴露给 AI Agent 框架；可注册为 MCP server 接入 Codex、Claude Code、Cursor 等客户端。部分功能（应用编排、训练部署、账号操作等）目前仅限中国站账号。提供 npm、macOS/Linux 与 Windows 安装方式。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 全模态生成：文本、图像、视频、音乐、语音，支持编辑与参考生成
-- 将百炼 MCP 服务器注册到 Codex、Claude Code、Cursor 等 Agent 客户端
-- 训练与部署：数据集准备、SFT/DPO/CPT 微调、强化学习沙箱、OPD 蒸馏
-- 模型评测：评测集创建、LLM-judge 维度、报告与对比
+- 全模态生成：文本/图像/视频/音乐/语音的生成、编辑与参考生成
+- 每条命令可作为结构化工具调用，为 AI Agent 框架设计
+- 原生 MCP setup：注册百炼 MCP server 到 Codex、Claude Code、Cursor 等客户端
+- 覆盖 SFT/DPO/CPT 微调、强化学习沙箱、OPD 蒸馏与专用端点部署
 
 ## 适用场景
 
-- 让 AI Agent 通过命令行调用图像、视频、语音生成能力
-- 从 CLI 管理百炼知识库、Agent 与工作流的发布与部署
-- 批量推理与模型评测的数据集管理和任务跟踪
+- 让 AI Agent 通过自然语言驱动百炼上的模型调用与应用部署
+- 用 CLI 命令管理知识库、数据集与模型评估流程
+- 批量准备 CSV/JSONL 数据并跟踪异步推理任务
+- 管理模型用量、配额、限流与团队席位
 
 ## 场景标签
 
-`Agent 框架` `图像生成` `视频生成` `模型评测` · 领域:Agent 开发
+`图像生成` `视频生成` `微调` `强化学习` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **The official command-line interface for Aliyun Model Studio (DashScope) AI Platform**
 > L16: _Built for AI Agents. Every command works as a structured tool call._
+> L25: - **Native MCP setup** — Register Bailian MCP servers in Codex, Claude Code, Cursor, Qoder, Qoder Work, QwenWork (千
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `03b68fa1917b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `364b049446cc` · [字段定义](../../DATASET.md)*

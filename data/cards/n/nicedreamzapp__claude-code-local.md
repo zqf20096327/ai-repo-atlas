@@ -2,9 +2,9 @@
 
 ⭐ 3,743 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nicedreamzapp/claude-code-local) · [官网](https://nicedreamzapp.github.io/claude-code-local/) · 个人维护
 
-**用量超限后用本地模型继续 Claude Code 会话的代理服务**
+**让 Claude Code 在用量超限后切换到本地模型继续工作**
 
-一个 Python 代理服务器（proxy/server.py），用 Apple MLX（Mac）或 llama.cpp（Linux/Windows）在本地运行开源模型，并以 Anthropic Messages API 格式直接响应 Claude Code，使 Claude Code 无需 API key、不联网即可继续工作。组件包括 MLX 服务器（流式输出、工具调用格式转换与 JSON 修复、提示缓存）、单文件终端编码 Agent（Native Engine）、`keep going` 命令（在同一终端恢复上次 Claude Code 会话，可选 OpenRouter 免费云模型）。安装脚本按内存自动选模型；支持 8GB 起步。
+一个 Python 代理服务器（proxy/server.py），以 Anthropic Messages API 格式应答 Claude Code，使其在无 API key、无云端的条件下使用 MLX（Apple Silicon）或 llama.cpp（Linux/Windows）运行的本地模型。配套 keep going 命令在同一终端续接上一次 Claude Code 会话，setup 按机器内存自动选型；含终端编码 agent、工具调用 JSON 解析与提示缓存复用、doctor 自检脚本及 voice/browser 等附加组件。需 Apple Silicon Mac 或 Linux/Windows 机器与 Claude Code。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 代理服务器直接以 Anthropic Messages API 格式响应，无需中间翻译层
-- keep going 命令在同一终端恢复上次 Claude Code 会话
-- 按 Mac 内存自动匹配模型（8GB/16GB/32GB+/64GB+/96GB+ 分档）
-- 可选 add-on：语音、浏览器 agent、iPhone 控制、故障转移
+- 代理服务器直接说 Anthropic Messages API 格式，Claude Code 无需改动
+- 8GB 起 MacBook 可运行，setup 按内存自动选择模型
+- keep going 在同一终端续接上次 Claude Code 会话（本地或 OpenRouter 免费云模型）
+- 工具调用格式转换（Gemma 4/Qwen/Llama JSON→Claude 工具调用）与 prompt 缓存复用
 
 ## 适用场景
 
-- Claude Code 用量超限或额度不足时切换到本地模型继续任务
-- 离线环境下让 Claude Code 流程在本地模型上运行
-- 小内存 Mac（16GB）上运行本地编码助手
+- Claude Code 用量达限时在本地模型上继续当前任务
+- 无网络/无 API key 环境下保持编码工作流离线可用
+- 按 Mac 内存档位自动装一个能跑的本地编码模型
 
 ## 场景标签
 
-`编码 Agent` `推理引擎` · 领域:编码与开发
+`编码 Agent` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L55: **In one sentence:** a small Python server (`proxy/server.py`) runs open AI models on your Mac's chip with Apple's 
-> L62:  01. What I built. The glue that makes local models usable inside Claude Code
-> L67: - ⚡ **`proxy/server.py`**: the MLX server. Speaks the Anthropic Messages API with streaming, turns each model's own
+> L57: **In one sentence:** a small Python server (`proxy/server.py`) runs open AI models on your Mac's chip with Apple's 
+> L64:  01. What I built. The glue that makes local models usable inside Claude Code
+> L72: - 🔋 **`bin/keepgoing`** + `bin/keepgoing.py`: finds your last Claude Code conversation in this folder and resumes i
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `3d7602d1705e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `758192fb7e85` · [字段定义](../../DATASET.md)*

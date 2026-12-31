@@ -2,9 +2,9 @@
 
 ⭐ 1,779 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionERP) · [官网](https://openconstructionerp.com) · 组织维护
 
-**给建筑估算与项目管理人员的开源自托管 ERP**
+**给建筑估算与项目管理者的开源自托管 ERP，含 AI 估价**
 
-自托管的开源建筑工程 ERP：提供 BOQ 编制、IFC/Revit/DWG/PDF 工程量提取、4D 进度、5D 成本与招投标功能，内置 12 万+ 条 40+ 市场的造价数据，UI 支持 45 种语言，按 DIN 276、NRM、MasterFormat 等规则做校验评分。278 个后端模块以插件形式组合，可自建、改配置或移除模块。提供 Windows/macOS/Linux 桌面安装包、pip 安装与 Docker 方式，AGPL-3.0 许可。
+面向估算员、计划员、项目经理、BIM 协调员等角色的开源自托管建筑 ERP：提供工程量清单（BOQ）编辑、从 IFC/Revit/DWG/PDF 提取工程量、4D 进度计划、5D 成本与招投标、规则校验（DIN 276、NRM、MasterFormat 等 30+ 地区标准）。内置 120,000+ 成本项，覆盖 40+ 市场的 9 个成本库，UI 支持 45 种语言，278 个插件式模块可增删替换。AI 部分：接入任意 LLM 提供商做智能估价、AI 提取 PDF 图纸工程量、从文本/照片/表格生成 BOQ。AGPL-3.0，提供桌面安装包、pip 与 Docker 三种安装方式。
 
 ## 筛选速览
 
@@ -21,25 +21,26 @@
 ## 能力要点
 
 - 从 IFC/Revit 模型与 DWG/PDF 图纸提取工程量并关联到构件
-- 12 万+ 造价条目覆盖 40+ 市场，含中国、土耳其、巴西等 8 个国家级造价库
-- AI 估算：文本/照片/PDF/表格生成带置信度评分的 BOQ，可接入多家 LLM 供应商
-- 278 个后端模块以插件清单形式自由组合与替换
+- 接入任意 LLM 提供商（Anthropic、OpenAI、Gemini、Mistral、Groq、DeepSeek）做智能估价
+- 内置 120,000+ 成本项，覆盖 40+ 市场的 9 个成本库与 30+ 地区标准
+- 278 个插件式模块，带模块构建器可自建/修改/移除模块
 
 ## 适用场景
 
-- 把 PDF 图纸或 BIM 模型的工程量直接提取进清单
-- 用内置地区造价库给工程量快速计价
-- 按 DIN 276 / NRM / MasterFormat 规则校验估算质量
-- 自托管管理项目财务、进度与招投标数据
+- 从 BIM 模型和图纸算量并生成带价格的工程量清单
+- 用 AI 从照片、PDF 或文字描述快速生成估价
+- 在自托管服务器上管理项目财务、招投标与跨项目分析
+- 按 DIN 276、NRM、MasterFormat 等规则校验估算质量
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`文档解析` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: OpenConstructionERP: open-source construction ERP for BOQ, BIM takeoff, DWG/PDF quantification and 5D cost modeling,
+> L7: **The open-source construction ERP.** BOQ, BIM and CAD takeoff, 4D scheduling, 5D cost and tendering in one self-hos
 > L132: |**AI-powered**|Connect any LLM provider (Anthropic, OpenAI, Gemini, Mistral, Groq, DeepSeek) for smart estimation
+> L209:  Drop a drawing, let AI extract the quantities, then push them straight into the BOQ.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0d5535aa4caf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `86fe80657e37` · [字段定义](../../DATASET.md)*

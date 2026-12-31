@@ -2,9 +2,9 @@
 
 ⭐ 3,678 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/sligter/LandPPT) · [官网](https://landppt.com) · 个人维护 · 中文 README
 
-**面向内容创作者的 LLM 文档转 PPT 生成平台**
+**给需要做 PPT 的人：文档/主题自动生成可编辑幻灯片**
 
-基于 FastAPI 的演示文稿生成平台：用户输入主题或上传 PDF/DOCX/PPTX/Markdown 等文档，经大纲编辑、模板匹配后生成可编辑的 HTML/SVG 幻灯片，并支持演讲稿生成、逐页配音、讲解视频导出与 PPTX/PDF/图片等多格式导出。生成流程按角色（大纲/幻灯片/编辑/讲稿）分别指定模型；提供标准（HTML）与快速（SVG 模板包）双模式。可通过源码、Docker Compose、单容器或 Railway 部署；MCP 服务与 OpenAI 兼容接口供智能体自动化调用。视频导出需 ffmpeg，PPTX 模板包渲染依赖 LibreOffice 渲染器。
+基于大语言模型的演示文稿生成平台，输入主题或上传文档后经需求确认、大纲编辑、并行生成等流程产出 HTML/SVG 幻灯片，并生成演讲稿、逐页配音与 1080p MP4 讲解视频。支持 PDF/DOCX/PPTX 等多格式文档解析与 Tavily/SearXNG 联网检索，可从 .pptx/.potx 创建 SVG 模板包。提供 Web 界面、REST API 与 Streamable HTTP MCP 服务，可导出 PDF、图片、DOCX 及 5 种 PPTX 方式；旧版标准 PPTX 导出需 Apryse 商业许可。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 支持 pdf/docx/pptx/md 等多格式文档解析（基于 MarkItDown）
-- 标准 HTML 模式与快速 SVG 模板包模式两种生成路径
-- 按角色路由多个 AI 模型，支持 OpenAI/Claude/Gemini/Ollama 等
-- 内置 Streamable HTTP MCP 服务与 OpenAI 兼容 API
+- 双模式生成：HTML 标准模式与 SVG 模板包快速模式
+- 按角色路由多模型：大纲/幻灯片/编辑/模板/讲稿可分别指定模型
+- 支持 Edge-TTS、Fish Audio、ComfyUI 配音并经 ffmpeg 导出视频
+- 内置 MCP 服务与 OpenAI 兼容接口供自动化接入
 
 ## 适用场景
 
-- 把一篇文档快速转成可编辑的演示文稿
-- 给生成的 PPT 逐页配讲稿和配音导出讲解视频
-- 从现有 pptx 模板复刻版式批量制作幻灯片
-- 通过 MCP 让智能体自动完成生成与导出流程
+- 把 PDF、Word 等文档自动转成演示文稿
+- 用 AI 生成讲稿并逐页配音导出讲解视频
+- 从已有 PPTX 模板视觉复刻生成新幻灯片
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`语音合成` `文档解析` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: 基于大语言模型的演示文稿生成平台：输入主题或上传文档，生成可编辑的 HTML / SVG 幻灯片，并支持演讲稿、逐页配音、讲解视频与多格式导出。
-> L55: - **多模型与按角色路由**：支持 OpenAI、Anthropic Claude、Google Gemini、Azure OpenAI、Ollama 以及兼容 OpenAI 协议的接口（DeepSeek、Moonshot、Qw
+> L68: - **多模型与按角色路由**：支持 OpenAI、Anthropic Claude、Google Gemini、Azure OpenAI、Ollama 以及兼容 OpenAI 协议的接口（DeepSeek、Moonshot、Qw
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1beb4869632a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `aabf25f912e9` · [字段定义](../../DATASET.md)*

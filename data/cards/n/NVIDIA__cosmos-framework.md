@@ -2,9 +2,9 @@
 
 ⭐ 715 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/NVIDIA/cosmos-framework) · [官网](https://nvidia.github.io/cosmos-framework/) · 组织维护
 
-**面向 Physical AI 开发者的世界模型训练与服务框架**
+**NVIDIA 世界模型训练与服务框架，供开发者训练部署 Cosmos3**
 
-Cosmos-Framework 是训练与部署世界模型（含 Cosmos3 模型家族）的端到端框架：训练侧提供 FSDP/TP/CP/PP 分布式训练、DCP 检查点与 JSONL/WebDataset/LeRobot 数据适配器；推理侧支持 Diffusers/Transformers/vLLM 后端；服务侧可通过 NGC 上的 NIM 容器部署或按 NIM Recipe 自建容器；另含策略服务管线与 SFT/DPO/GRPO/PPO 等后训练与强化学习模块。安装依赖 uv 与指定 CUDA 版本，训练示例按 8×H100 配置。
+NVIDIA Cosmos 项目家族中的训练与服务框架仓库：以 cosmos_framework Python 包为核心，提供分布式 FSDP/TP/CP/PP 训练、DCP 检查点与 safetensors 导入导出、JSONL/WebDataset/LeRobot 数据集适配；推理支持 Diffusers/Transformers/vLLM 后端的离线批量生成与在线服务（Ray+Gradio）；可通过 NGC 上的 NVIDIA NIM 容器部署，或用开源 NIM Recipe 自建服务容器；另含策略服务的 server-client 流水线与后训练/RL 模块（DPO/GRPO/PPO 等算法），模型集成覆盖 Cosmos3、GR00T-N1.7、π0.5、Qwen 系列及 Hugging Face 后端。
 
 ## 筛选速览
 
@@ -14,26 +14,27 @@ Cosmos-Framework 是训练与部署世界模型（含 Cosmos3 模型家族）的
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `gpu-24g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 分布式训练（FSDP/TP/CP/PP）与 JSONL/WebDataset/LeRobot 数据集适配
-- Diffusers/Transformers/vLLM 三种推理后端及 Ray+Gradio 在线服务
-- NIM 容器部署路径，含 FP8/NVFP4、投机解码等预配置优化
-- posttrain 模块覆盖 SFT/DPO/GRPO/PPO/蒸馏/扩散 RL 等算法
+- 分布式训练：FSDP/TP/CP/PP 并行与 DCP 检查点、safetensors 导入导出
+- 推理后端可选 Diffusers/Transformers/vLLM，支持离线批量与在线服务（Ray+Gradio）
+- 可通过 NVIDIA NIM 容器部署，含 FP8/NVFP4、投机解码等预配置优化
+- 后训练/RL 通用运行时：DPO/GRPO/PPO/OPD/扩散模型 RL 等算法
 
 ## 适用场景
 
-- 微调或后训练 Cosmos3 等世界模型用于机器人策略
-- 将模型以 NIM 容器部署为标准 API 服务
-- 在自己采集的领域数据上做传感器/域适配训练
+- 训练或后训练（SFT/DPO/GRPO 等）Cosmos3 世界模型
+- 微调 Transfer-Auto/Sim-Auto 检查点做域或传感器适配
+- 将 Cosmos3 策略以 server-client 流水线部署给机器人使用
+- 用 NIM 或自建容器提供模型推理 API 服务
 
 ## 场景标签
 
-`模型训练` `微调` `强化学习` `推理引擎` · 领域:训练与推理
+`微调` `强化学习` `推理引擎` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f90d3b65e3e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4f95effcfacf` · [字段定义](../../DATASET.md)*

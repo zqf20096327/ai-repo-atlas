@@ -1,10 +1,10 @@
 # 777genius/agent-teams-ai
 
-⭐ 2,777 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/777genius/agent-teams-ai) · [官网](https://agentteams.live) · 个人维护
+⭐ 2,777 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/777genius/agent-teams-ai) · [官网](https://agentteams.live) · 组织维护
 
-**把 AI agents 编组为团队协作的多 agent 编排桌面应用**
+**把 AI agent 编成团队协作的开源桌面工作台**
 
-Electron 桌面应用（macOS/Windows/Linux），用户设定目标后组建最多 30 个 agent 的团队，为每个成员分配角色、运行时与模型，定义沟通规则，由 lead 汇报并交付结果。功能覆盖 Kanban 任务板、实时消息图、执行日志、内置终端、token 用量与预算分析、定时自动化、团队模板与跨团队通信。可自动检测已装的 Claude Code/Codex/OpenCode 运行时，或连接 Cursor、GitHub Copilot 等服务，也支持 Ollama、LM Studio、llama.cpp 等本地端点；提供免登录免费模型入门。数据本地管理，无云端后端存储代码。
+面向 macOS/Windows/Linux 的开源桌面应用，用户以管理者身份设定目标、组建最多 30 个 agent 的团队，为每个成员分配角色、运行时与模型，并配置团队间协调与汇报规则。界面提供看板、任务详情与执行日志、组织层级、token 用量与预算分析、内置终端、定时调度等功能。无安装前置依赖，可自动检测本机 Claude Code、Codex、OpenCode 运行时，也可在 UI 内连接其他服务；支持免认证的免费模型起步。Web 版尚在开发中。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Electron 桌面应用（macOS/Windows/Linux），用户设定目标后组建最�
 
 ## 能力要点
 
-- 单团队最多 30 个 agent，支持角色分配与跨团队消息传递
-- 每个成员可选运行时与模型：自动检测 Claude Code/Codex/OpenCode，或接本地 Ollama/llama.cpp
-- token 用量分析、月度预算与告警阈值、成本估算
-- 定时自动化（含 cron）与逐条工具审批的自治度控制
+- 从提示词或模板创建最多 30 个 agent 的团队，逐成员指定模型与运行时
+- 多运行时编排：自动检测 Claude Code/Codex/OpenCode，或连接 Cursor、GitHub Copilot 等
+- 支持 Ollama、LM Studio、llama.cpp 等 OpenAI 兼容本地端点
+- token 用量/成本分析与全局或按团队/项目的预算告警
 
 ## 适用场景
 
-- 让工程与 QA 两个 agent 团队协作完成一个功能并互相验证
-- 在一个界面里管理多个编码 agent 的订阅账号与 token 开销
-- 用 cron 定时让 agent 团队执行周期性任务
-- 通过团队模板复用销售/支持/运营等非编码场景的角色配置
+- 把开发、QA 等角色组成 agent 团队协作完成项目任务
+- 在同一界面集中管理多个 AI 编码服务的订阅与用量
+- 用本地或自托管模型跑 agent 团队
+- 按 cron 计划定时自动化执行 agent 或团队任务
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `推理引擎` `工作流自动化` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L138: Agent Teams AI is a free, open-source workspace for building and running AI teams across Codex, Claude Code, OpenC
-> L156: - **Multi-provider orchestration** — choose a runtime and model for each teammate. Auto-detect installed Claude Co
+> L15:  Free, open-source desktop app for macOS, Windows and Linux. For coding and broader project work. 300+ models · 200
+> L142: Agent Teams AI is a free, open-source workspace for building and running AI teams across Codex, Claude Code, OpenC
+> L160: - **Multi-provider orchestration** — choose a runtime and model for each teammate. Auto-detect installed Claude Co
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0d41a6b48635` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `844540e5288b` · [字段定义](../../DATASET.md)*

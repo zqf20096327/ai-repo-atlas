@@ -1,10 +1,10 @@
 # zhongkaifu/TensorSharp
 
-⭐ 742 · C# · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/zhongkaifu/TensorSharp) · [官网](https://tensorsharp.ai) · 个人维护
+⭐ 742 · C# · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/zhongkaifu/TensorSharp) · [官网](https://tensorsharp.ai) · 个人维护 · 中文 README
 
-**.NET 本地 GGUF 模型推理引擎与 agent 运行时**
+**.NET 本地 GGUF 推理引擎与 Agent 运行时，提供 CLI/网页/API 多入口**
 
-面向 .NET 开发者与本地模型用户的 LLM 推理引擎，支持 GGUF 模型与部分 Safetensors 权重，提供 CLI、浏览器聊天界面、Ollama/OpenAI/Anthropic 兼容 HTTP API 及 iPhone/iPad/Mac/Windows 的 TensorAgent 应用。功能覆盖文本与推理、多模态输入、嵌入、图像/视频生成、个人知识集合（默认 BM25，可选 GGUF 语义检索）及 Agent Skills 代码工具。提供自包含二进制包与源码构建两条路径，Windows 需要 .NET 11 SDK、CMake 3.20+ 与 GPU 工具链；服务器默认无内置认证或 TLS，需置于防火墙或 HTTPS 反代之后。
+面向 .NET 开发者与本地模型使用者的推理引擎：读取 GGUF 模型与部分 Safetensors 权重，覆盖文本、多模态输入、嵌入、图像/视频生成、语音识别与合成等模态。提供 CLI、浏览器聊天、Ollama/OpenAI/Anthropic 兼容 HTTP API 四种使用方式，可嵌入 .NET 应用；后端按平台在 Metal/CUDA/Vulkan/CPU 间选择，支持连续批处理、前缀共享 KV 缓存与投机解码。附带 TensorAgent 桌面/移动应用与 17 个内置 Agent 技能；服务器默认无认证与 TLS，需自行置于反代之后。
 
 ## 筛选速览
 
@@ -21,26 +21,26 @@
 ## 能力要点
 
 - 单一引擎提供 CLI、浏览器聊天与 Ollama/OpenAI/Anthropic 兼容 API
-- CPU（C# 内核）与 CUDA/Metal/Vulkan 原生后端可选
-- 持续批处理与分页 Radix 前缀共享 KV 缓存默认开启，支持投机解码与多 GPU
-- TensorAgent 桌面/移动应用含本地聊天、附件、技能与多轨视频编辑
+- 支持 Metal/CUDA/Vulkan/CUDA 多后端与纯 C# CPU 内核（无原生依赖）
+- 连续批处理、Radix 前缀共享 KV 缓存默认开启，支持投机解码与多 GPU
+- TensorAgent 桌面应用与 17 个内置 Agent 技能（文件/shell/文档工作流）
 
 ## 适用场景
 
-- 在 Windows/macOS/Linux 本地运行 GGUF 模型进行推理与嵌入
-- 为 .NET 应用嵌入 LLM 推理能力
-- 本地管理个人文档知识集合并引用摘录
-- 通过技能与代码工具执行文件、shell 与文档工作流
+- 在 Windows/macOS/Linux 本地运行 GGUF 大模型并通过 API 接入自己的应用
+- 需要嵌入 .NET 程序的本地推理能力
+- 本地搭建多模态生成（图像/视频/语音）服务
+- 用个人知识集合做带引用定位的本地文档问答
 
 ## 场景标签
 
-`推理引擎` `聊天机器人` `视频生成` `语义搜索` · 领域:对话与助手
+`推理引擎` `文档问答` `多模态` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L10: **TensorSharp is a .NET 11 inference engine for local GGUF models and supported Safetensors checkpoints.** Run it o
-> L19: - **Local models, several interfaces.** One engine for CLI use, browser chat and Ollama/OpenAI/Anthropic-compatible
-> L27: - **Agent Skills and code tools.** `TensorSharp.AgentHost` adds file, shell and document workflows. The 17 bundled 
+> L12: Current source covers text and reasoning, multimodal input, embeddings, image generation/editing, video with audio,
+> L28: - **Agent Skills and code tools.** `TensorSharp.AgentHost` adds file, shell and document workflows. The 17 bundled 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2f787f12757a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `81f545c70c46` · [字段定义](../../DATASET.md)*

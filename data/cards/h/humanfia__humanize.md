@@ -2,9 +2,9 @@
 
 ⭐ 564 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/humanfia/humanize) · [官网](https://humanfia.ai/humanize/) · 个人维护
 
-**给 coding agent 流程做调度与预算管理的运行时基础设施**
+**调度多个 coding agent 的运行基础设施：预算、环境与记录**
 
-自称 infrastructure 而非 flow：不规定向谁问什么，而是为 flow 调度多个 nous（harness+账号+模型+effort 组合），为本机、SSH、容器或集群中的每个 agent 提供工作环境，统一预算约束，并保留可恢复与可追溯的运行记录。默认安装含 CLI、Python SDK、守护进程与运行 agent 的 coganchor，提供 TUI/Web 界面与 DeepSeek、Kimi、litellm 等 agent 后端的可选扩展；本身不带 flow，需从 flowverse 安装或自写。
+Humanize（hmz）定位为 flow 运行之上的基础设施：一个 flow（用 Python 或任意程序按 hmz.toml 清单编写）向多个 nous（harness+账户+模型+effort）发起请求，系统负责调度、重试与降级、统一预算控制，并保留可恢复、可追踪的运行记录。代理环境可分布在本机、SSH 主机、Docker 容器、Slurm 集群。提供 CLI、TUI、Web 界面与 Python SDK，附桌面安装包；自身不内置任何 flow，需从 flowverse 安装或自写。面向使用 Claude Code、Codex 等 coding agent CLI 的开发者。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 调度多个 nous（harness+账号+模型+effort），支持重试与 fallback
-- 环境可分布在本机、SSH、Docker、Slurm 等驱动上
-- 统一预算约束（如 budget.cost）与可恢复的运行记录
-- 提供 TUI/Web 界面、守护进程服务与 hmz-connector 多机连接
+- 调度多个 nous（harness/账户/模型/effort），带重试与降级链
+- 统一预算控制（budget.cost）与可恢复、可追踪的运行记录
+- 环境驱动支持本机、SSH、Docker、Slurm
+- 提供 CLI/TUI/Web/Python SDK 与 macOS、Windows 桌面安装包
 
 ## 适用场景
 
-- 让多个 coding agent 在多台机器上协作跑同一个任务
-- 给 agent 流程设置统一费用预算并追踪运行
-- 用 ralph_loop 等现成 flow 自动完成测试修复
+- 用一条 flow 编排多个 coding agent 并控制总花费
+- 把 agent 任务分布到 SSH 主机、容器或 Slurm 集群上运行
+- 为自研 agent flow 找一个带记录与恢复能力的调度层
+- 中断后从记录恢复并追踪长时间运行的 agent 任务
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: Humanize is infrastructure, not a flow. A flow is a program that says what to ask and of
-> L8: whom; Humanize is what it runs on. It schedules the many different nous a flow asks for -- a
-> L37: Humanize CLI needs Python 3.13 or newer, uv, and a coding agent
+> L9: nous is a harness, an account, a model and an effort -- gives each agent an environment to work
+> L19: done by one model in one session, so what Humanize is built around is the scheduling: many
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `55147dd227a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a6dd646a2c3d` · [字段定义](../../DATASET.md)*

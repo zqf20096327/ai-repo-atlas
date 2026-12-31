@@ -2,9 +2,9 @@
 
 ⭐ 647 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/roboflow/roboflow-python) · [官网](https://docs.roboflow.com/python) · 组织维护
 
-**Roboflow 官方 Python SDK：管理视觉数据集、训练与部署**
+**Roboflow 官方 Python SDK：管理视觉数据集、模型与部署**
 
-Roboflow 平台的官方 Python 包，用于以代码方式与托管在 Roboflow 上的模型、数据集和项目交互：创建与管理项目、上传图像/标注/数据集、发起模型训练、对托管模型或经 Roboflow Inference 自托管的模型运行推理。提供 CLI 子集、工作区/项目/版本三层对象模型，支持美国与欧盟数据驻留区域的认证。需要 Python 3.10+，完整安装约 400MB，另提供约 50MB 的轻量包用于嵌入式、CI 与 serverless 场景。
+Roboflow 官方 Python 包，用于与托管在 Roboflow 平台上的模型、数据集与项目交互：创建和管理项目、上传图像/标注/数据集、在 Roboflow 上启动训练、运行云端流式作业并读取实时预测、对托管或自托管（Roboflow Inference）的模型执行推理。支持 CLI 操作与 API key 认证，支持 EU 数据驻留区域。需 Python 3.10+，完整安装约 400MB，另提供约 50MB 的轻量版 roboflow-slim（不含推理/训练）。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ Roboflow 平台的官方 Python 包，用于以代码方式与托管在 Roboflow
 
 ## 能力要点
 
-- 项目/数据集/标注上传与托管训练一站式管理
-- 对托管模型及 Roboflow Inference 自托管模型运行推理
-- 支持 US 与 EU 数据驻留平台及 API key/登录认证
-- 提供 CLI 与 roboflow-slim 轻量安装（约 50MB）
+- 数据集/标注/项目管理与多格式数据集导出（如 COCO）
+- 云端训练启动与自托管 Roboflow Inference 模型推理
+- CLI 命令行工具支持搜索导出等免写代码操作
+- 轻量包 roboflow-slim 将安装体积从 ~400MB 降至 ~50MB
 
 ## 适用场景
 
-- 用 Python 脚本管理 Roboflow 上的数据集版本与增强配置
-- 在代码中调用托管视觉模型做推理
-- 通过 CLI 搜索图像并导出为 COCO 等格式数据集
-- 在 CI 或 serverless 环境用轻量包管理工作区
+- 在 Python 中管理 Roboflow 工作区的数据集与项目
+- 训练视觉模型并调用托管或自托管模型做推理
+- 在 CI 或嵌入式设备上用轻量包管理工作区
 
 ## 场景标签
 
-`模型训练` `目标检测` · 领域:感知与多模态
+ · 领域:计算机视觉/开发工具
 
 ## 证据(README 行号)
 
 > L17: Roboflow provides everything you need to build and deploy computer vision models. `roboflow-python` is the official
-> L23: 3. Start training vision models on Roboflow;
-> L24: 4. Run inference on models hosted on Roboflow, or Roboflow models self-hosted via Roboflow Inference, and more.
+> L25: 5. Run inference on models hosted on Roboflow, or Roboflow models self-hosted via Roboflow Inference, and more.
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2a7e798e18e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `50ce534ff290` · [字段定义](../../DATASET.md)*

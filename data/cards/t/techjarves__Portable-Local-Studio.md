@@ -2,9 +2,9 @@
 
 ⭐ 2,271 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/techjarves/Portable-Local-Studio) · [官网](https://youtu.be/u89EoYOkA6U?si=AjTHc6zO8TYaIDcP) · 个人维护
 
-**零配置离线桌面 AI 工作室：本地运行图像生成、LLM 对话、语音转写与合成**
+**零配置本地离线 AI 工作室：图像生成、LLM 对话、语音转文字与文字转语音**
 
-面向 Windows/Linux/macOS 的自包含离线 AI 桌面应用，通过浏览器访问本地 Web UI（端口 1420）。整合四类能力：基于 stable-diffusion.cpp 的图像生成（.safetensors/.gguf/.ckpt 权重）、基于 llama.cpp 的 GGUF 文本对话、whisper.cpp 语音转写、Kokoro-82M ONNX 文本转语音。运行时自带便携 Node.js 与预编译 GPU 后端，自动检测硬件加载 CUDA/ROCm/Vulkan/Metal/OpenVINO。文本与图像引擎互斥运行以避免内存耗尽。无登录、无遥测、无 API key。
+面向 Windows/Linux/macOS 的完全离线桌面 AI 工作室，整合四类本地推理能力：Stable Diffusion 图像生成（.safetensors/.gguf/.ckpt 权重）、基于 llama.cpp 的 GGUF 模型对话、whisper.cpp 语音转文字、Kokoro-82M 文字转语音。启动脚本自动下载便携 Node.js 运行时与预编译 GPU 后端，自动检测 CUDA/ROCm/Vulkan/Metal/OpenVINO 加速；内置模型管理器支持 Hugging Face URL 下载或本地拖放导入，并提供 CPU/RAM/GPU/VRAM 实时监控。文本与图像引擎默认互斥运行以避免显存耗尽。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 四合一离线工作区：Stable Diffusion 图像生成、GGUF 聊天、Whisper 转写、Kokoro 语音合成
-- 自动检测硬件并加载 CUDA/ROCm/Vulkan/Metal/OpenVINO 后端
-- 内置模型管理器：粘贴 Hugging Face URL 下载或拖入本地权重
-- 实时监控 CPU/RAM/GPU/VRAM 利用率，输出图片与 prompt 元数据一同存档
+- 四合一离线能力：Stable Diffusion 生图、GGUF 对话、Whisper 转写、Kokoro TTS
+- 自动检测硬件加载 CUDA/ROCm/Vulkan/Metal/OpenVINO 后端
+- 内置模型管理器：粘贴 Hugging Face URL 或拖放本地权重导入
+- 便携自包含运行时（Node.js、模型、GPU 后端），不改动全局系统环境
 
 ## 适用场景
 
-- 无网络环境下本地生成和编辑图片
-- 私有对话，数据不出本机
-- 本地转写语音录音为文字
-- 离线将文本转成自然语音
+- 无网络环境下本地运行图像生成与 LLM 对话
+- 本地转写语音录音并离线合成语音
+- 在一台机器上集中管理本地模型权重与生成产物
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L40: **Portable AI Studio** is a completely offline, zero-setup, self-contained AI studio for Windows, Linux, and macOS.
 > L42: It unifies four major local AI capabilities into one high-performance desktop interface:
-> L50: * **100% Offline & Private:** Run inferences locally. No internet, telemetry, cloud logging, or API keys required.
+> L44: 2. **💬 Text Chat (LLMs):** Converse privately with open-source language models (GGUF format) powered by official, h
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `ce2ff43283f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `72112917ba7c` · [字段定义](../../DATASET.md)*

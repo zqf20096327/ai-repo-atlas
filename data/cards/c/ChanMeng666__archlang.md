@@ -1,10 +1,10 @@
 # ChanMeng666/archlang
 
-⭐ 490 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ChanMeng666/archlang) · [官网](https://archlang.uk/) · 个人维护
+⭐ 490 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ChanMeng666/archlang) · [官网](https://archlang.uk/) · 个人维护 · 中文 README
 
-**户型图即代码 DSL：AI 写源码，编译器生成尺寸精确图纸**
+**给建筑师/开发者的户型图 DSL：AI 写代码，编译器出图**
 
-ArchLang 是一款 MIT 开源 DSL，将 `.arch` 源码编译为带尺寸标注的户型平面图（SVG/PNG/DXF/PDF），并执行 lint 与几何校验：房间面积与可达性为计算结果，错误带代码和可被 AI 应用的修复建议，`impact --lock` 证明改动未波及其余部分；同一源码字节级可复现、可 diff。通过 npm CLI 使用，另提供官方 MCP server（供 AI 客户端写图、编译、检查、修复）、VS Code 插件、浏览器 Playground、`<arch-plan>` Web 组件与 Markdown 站点构建插件。限制：不含 BIM/IFC，非报批图纸，不读图像，净距检查仅为建议性。
+ArchLang 是一个将 .arch 源文件编译为 SVG/DXF/PDF 户型平面图的开源 DSL（MIT），带 lint 与几何校验：面积与可达性由编译器计算，错误以错误码+修复建议返回，同源文本字节级可复现，支持 impact 分析改动影响范围。官方提供编译器 CLI、3D 预览包、MCP server、VS Code 扩展、Web 组件与 Markdown 构建插件；典型用法是通过编码 agent/MCP 由 AI 撰写源码，也可在 playground 中无安装试用。限制：仅平面图核心，无 BIM/IFFC、非许可图纸、不读取图像。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@ ArchLang 是一款 MIT 开源 DSL，将 `.arch` 源码编译为带尺寸标注�
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- `.arch` 源码编译为 SVG/PNG/DXF/PDF，带 lint 与几何校验
-- 面积与可达性为计算值，输出字节级可复现
-- 提供 MCP server 供 AI 客户端写、编译、检查并修复图纸
-- 3D 预览由独立包从同一源码生成并与平面图互校
+- .arch 源编译为 SVG/PNG/DXF/PDF，含 lint 与几何校验
+- MCP server 使 AI 客户端可写、编译、检查并修复户型图
+- 错误以错误码+可应用修复返回，expect 指令可记录有意保留的警告
+- 同一源文件支持 3D 预览（GLB）并经一致性校验
 
 ## 适用场景
 
-- 让编码代理根据房间需求描述直接生成带尺寸的户型平面图
-- 把户型源码放入仓库，CI 中编译为 SVG 供 README 或 PR 查看
-- 在 Markdown 文档站点构建时渲染 arch 代码块为图纸
-- 在浏览器 Playground 中改一个数字即时重绘平面图
+- 从房间需求简述让编码 agent 生成带尺寸标注的户型图
+- 在 Markdown 文档站/GitHub 仓库中以代码形式维护并自动绘制平面图
+- 将现场卷尺测量直接写成墙体/门窗定位源码
 
 ## 场景标签
 
- · 领域:建筑设计工具/CAD
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: ArchLang is an open-source (MIT) DSL for floor plans that compiles `.arch` source to SVG/DXF/PDF with linting and ge
-> L26: Or add the MCP server: `claude mcp add --transport http archlang https://mcp.archlang.uk/mcp` (locally, `claude mcp
-> L66: Limits: plan drawings in the core; no BIM or IFC, not permit drawings; it does not read images; clearances are advi
+> L105: |@chanmeng666/archlang-mcp|An MCP server, so an AI client can write, compile, check and fix plans.|`claude mcp add
+> L68: Limits: plan drawings in the core; no BIM or IFC, not permit drawings; it does not read images; clearances are advi
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b8676b2c5aab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3e538c06d922` · [字段定义](../../DATASET.md)*

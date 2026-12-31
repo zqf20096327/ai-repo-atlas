@@ -2,9 +2,9 @@
 
 ⭐ 4,008 · Markdown · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**AI 工程面试题库：为求职者整理问答清单**
+**AI 工程面试问答速查表，覆盖 LLM/RAG/Agent 等主题**
 
-由 Outcome School 创始人 Amit Shekhar 维护的 AI 工程面试问答清单，面向 AI Engineer、LLM Engineer、MLOps 等岗位求职者。内容按主题组织为 LLM Fundamentals、Prompt Engineering 等章节，覆盖 Transformer 架构、注意力机制、KV Cache、量化、RLHF/DPO/GRPO、Agent 等题目；每题以要点列表呈现，答案以外部视频/文章链接形式提供，README 声明会持续更新题目。
+由 Outcome School 创始人 Amit Shekhar 维护的 AI 工程面试问答清单，面向 AI Engineer、LLM Engineer、MLOps Engineer 等 11 类岗位。内容以题目列表组织，每题答案指向作者的视频或文章链接；主题覆盖 LLM 基础（Transformer、注意力机制、KV cache、MoE、采样策略）、RLHF/DPO/GRPO、量化与蒸馏、Prompt Engineering 等，作者声明会持续更新新增题目。仓库本身不含代码，纯为问答知识整理。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 覆盖 LLM Fundamentals、Prompt Engineering 等章节的面试题清单
-- 每题答案指向作者的视频/文章讲解
-- 题目覆盖注意力机制、KV Cache、RLHF/DPO/GRPO 等主题
-- README 声明持续更新新问答
+- 覆盖 11 类 AI 工程相关岗位的面试题清单
+- 题目按 LLM Fundamentals、Prompt Engineering 等主题分节组织
+- 每题答案链接到作者的视频/文章讲解
+- 涵盖 RLHF、DPO、GRPO、量化、蒸馏、KV cache 等工程主题
 
 ## 适用场景
 
-- 准备 AI Engineer / LLM Engineer 岗位面试
-- 按主题自查 AI 工程知识盲区
-- 查找特定概念（如 RoPE、Flash Attention）的讲解链接
+- 准备 AI/LLM 工程岗位的面试问答
+- 按主题查漏补缺 LLM 基础与工程知识点
+- 查找作者对特定概念（如 Mamba、Flash Attention）的讲解视频
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: # AI Engineering Interview Questions and Answers
-> L44: ### Must Know
+> L55: ### LLM Fundamentals
 > L222: ### Prompt Engineering
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ca74866c5ebb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `84769caca8bc` · [字段定义](../../DATASET.md)*

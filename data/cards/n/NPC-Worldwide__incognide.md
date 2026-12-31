@@ -2,9 +2,9 @@
 
 ⭐ 533 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/NPC-Worldwide/incognide) · [官网](https://incognide.com) · 组织维护
 
-**统一聊天、代码、文档、浏览与媒体的可平铺 AI 工作区**
+**统一聊天、代码、文档与浏览的可平铺 AI 工作区**
 
-Incognide 是一款跨 Linux/macOS/Windows 的桌面工作区应用，将聊天、代码编辑、终端、PDF 阅读、网页浏览、3D 模型查看与数据仪表盘整合进可平铺的标签界面，路径化组织与自动保存工作区支持恢复项目状态。AI 部分提供三条可选路径：无 AI 纯工作区、云端 API key 接入多厂商模型、本地接入 Ollama/LM Studio/llama.cpp/oMLX；还支持 agent 定时任务、MCP 服务器集成、知识图谱演化与记忆管理。安装为平台安装包直接下载运行。
+Incognide 是跨 Linux/macOS/Windows 的桌面工作区应用，将聊天、代码编辑、终端、PDF、浏览器、3D 查看器等整合为可平铺的 tile 界面，每个标签独立保存状态，支持路径式组织与自动保存工作区。AI 部分包括 agent 管理、定时任务、MCP 服务器集成、记忆提取与知识图谱演化；模型接入提供三条路径：无 AI（纯工作区）、云 API（OpenAI/Anthropic/Gemini 等多个兼容端点）、本地运行时（Ollama/LM Studio/llama.cpp/oMLX）。安装方式为官网下载安装包。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Incognide 是一款跨 Linux/macOS/Windows 的桌面工作区应用，将聊天�
 
 ## 能力要点
 
-- 聊天/代码/文档/浏览器/终端以独立状态标签共存于可平铺工作区
-- 本地模型接入：探测 Ollama/LM Studio/llama.cpp/oMLX 端点并可启停，GGUF/GGUF 文件可在装 llama.cpp 或 koboldcpp 时直接加载
-- 无 AI 模式可独立运行（不调用模型）
-- agent 定时任务、MCP 集成、记忆提取与知识图谱演化
+- 聊天/代码/文档/浏览器/终端整合为可平铺工作区，各标签独立状态
+- 本地模型支持 Ollama、LM Studio、llama.cpp、oMLX，自动探测端口与二进制
+- 支持 agent 定时任务、MCP 集成、记忆提取与知识图谱演化
+- 可用对话数据微调文本模型；内置番茄钟
 
 ## 适用场景
 
-- 在一个桌面工作区里同时管理代码、终端、PDF 与浏览器标签
-- 用本地模型（Ollama 等）在无云依赖的环境下使用 AI 聊天与 agent
-- 从对话数据构建知识图谱并调度记忆提取任务
+- 在单一工作区内完成编码、查资料、读 PDF 和与模型对话
+- 让 agent 按计划自动执行任务并管理团队上下文
+- 用本地运行时在无云 API 的环境下接入模型
+- 从对话与记忆中整理数据用于微调模型
 
 ## 场景标签
 
-`AI 助手` `知识图谱` · 领域:对话与助手
+`知识图谱` `微调` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `cbc08e8374a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `869ecc05d4c4` · [字段定义](../../DATASET.md)*

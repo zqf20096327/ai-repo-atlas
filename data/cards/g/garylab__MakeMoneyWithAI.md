@@ -2,9 +2,9 @@
 
 ⭐ 1,395 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/garylab/MakeMoneyWithAI) · 个人维护 · 中文 README
 
-**开源 AI 项目变现清单：按赚钱方式收录 AI 工具**
+**可变现开源 AI 项目策展清单（54 条，附盈利思路）**
 
-以表格形式收录 54 个开源 AI 项目，每条附 GitHub stars 数与该项目的变现方式说明，涵盖 agent、工作流自动化、LLM 推理、图像/视频生成、语音识别、网页抓取、RAG 等类别。仓库自带 stars/forks/issues/最近提交/License (MIT) 元数据徽标。内容为目录型清单，未提供安装与运行说明，变现描述为单句级说明。
+以表格形式收录 54 个开源 AI 项目，每条给出星数与一段
 
 ## 筛选速览
 
@@ -20,14 +20,16 @@
 
 ## 能力要点
 
-- 收录 54 个开源 AI 项目，按变现路径逐条说明
-- 附带 GitHub stars/forks/issues/最近提交徽标与 MIT 许可
-- 覆盖 agent、工作流、推理服务、图像视频生成、语音、抓取、RAG 等类别
+- 收录 54 个开源 AI 项目并附星数
+- 每条目附一段变现/盈利方式说明
+- 展示 GitHub stars/forks/issues/last commit 元数据
+- MIT 许可
 
 ## 适用场景
 
-- 浏览有哪些开源 AI 项目及其变现思路
-- 为副业方向寻找可商用的开源 AI 项目列表
+- 寻找可商用或变现的 AI 项目方向
+- 快速浏览高热度开源 AI 工具清单
+- 按主题（agent/视频/爬虫/语音等）查找项目
 
 ## 场景标签
 
@@ -52,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `bd4154454617` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8ac10a7c0c96` · [字段定义](../../DATASET.md)*

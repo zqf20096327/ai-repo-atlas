@@ -2,9 +2,9 @@
 
 ⭐ 756 · TypeScript · Unlicense · 推送 2026-12-30 · [GitHub](https://github.com/matiasbattocchia/open-bsp-api) · [官网](https://web.openbsp.dev) · 个人维护
 
-**为企业和 agent 提供统一的 WhatsApp/Instagram/TikTok 消息与发布 API**
+**给商家与 agent 提供统一收发 WhatsApp/Instagram/TikTok 消息的 API**
 
-多租户商业消息平台：通过官方 WhatsApp、Instagram API 收发消息，支持 Instagram/TikTok 发帖、评论回复、DM、定时任务与分析，数据存于 Supabase 数据库，API 即 PostgREST 表端点。交付形态包括 REST API、MCP server（Streamable HTTP，OAuth 2.1 或 API key 鉴权）、CLI（npx 安装）、n8n 社区节点与 Claude Code 插件。内置轻量 agent 可挂 MCP/SQL/HTTP 客户端与计算器工具，架构上要求高级 agent 以外部服务部署（chat-completions/responses 协议）。提供托管版（按消息量分四档收费）与自托管部署。
+开源的多租户 Business Service Provider 平台，基于 Deno 与 Postgres 构建，托管版运行在 Supabase。核心机制是把消息、帖子、评论、分析等数据存入 Postgres，通过 PostgREST 让每张表成为 REST 端点，配 webhook（Standard Webhooks 签名、失败重试 12 小时）做事件推送。同一能力以四种形态交付：REST API、MCP server（OAuth 2.1 与 API key 两种认证）、CLI 与 Claude Code 插件；内置轻量 agent 支持 chat-completions/responses 协议，高级 agent（OpenAI SDK、Google ADK）需部署为外部服务。托管版有 Free/Pro 两档计划。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- REST/MCP/CLI/n8n/Claude Code 插件五种接入方式
-- Webhook 按标准签名投递，失败重试 12 小时
-- 内置轻量 agent 支持 chat-completions/responses 协议与 MCP/SQL/HTTP 工具
-- 托管版与自托管同一代码库，免费档每月 5k 条消息
+- PostgREST 架构：每张数据库表即一个 REST 端点，可用任意 Supabase SDK 调用
+- MCP server 暴露 status/inbox/reply/publish/metrics/query/change 等 11 个工具，支持 OAuth 与 API key 认证
+- Webhook 带签名校验，失败投递重试 12 小时
+- 提供 n8n 社区节点与 Claude Code 插件
 
 ## 适用场景
 
-- 用统一 API 管理多个组织在三个社交平台的私信与评论
-- 让 Claude/ChatGPT/Cursor 通过 MCP 收发和查看消息
-- n8n 工作流里让 AI 节点带着完整会话上下文自动回复
-- 以 Meta Business Partner 方案向其他企业提供消息服务
+- 统一管理 WhatsApp、Instagram、TikTok 的私信与评论回复
+- 让 Claude/Cursor 等 MCP 客户端代读代回社媒消息
+- 通过 webhook 把消息事件接入自己的自动化流程
+- 向其他企业提供消息服务，转型 Meta Business Partner
 
 ## 场景标签
 
- · 领域:社交/消息平台集成
+ · 领域:开发者工具/API 服务
 
 ## 证据(README 行号)
 
-> L12:  Open-source Business Service Provider. Built with Deno 🦕 and Postgres 🐘, powered by Supabase ⚡.
-> L229: The `mcp` Edge Function exposes an MCP server
+> L3:  A single API, MCP, CLI or UI for WhatsApp, Instagram and TikTok
+> L180: OpenBSP API is a multi-tenant platform that connects to the official WhatsApp
+> L216: > This project prioritizes a decoupled architecture between communication and
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `437870d643cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `63cd4ee9c340` · [字段定义](../../DATASET.md)*

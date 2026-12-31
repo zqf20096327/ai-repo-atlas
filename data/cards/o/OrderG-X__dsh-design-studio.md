@@ -1,10 +1,10 @@
 # OrderG-X/dsh-design-studio
 
-⭐ 419 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/OrderG-X/dsh-design-studio) · [官网](https://orderg-x.github.io) · 个人维护 · 中文 README
+⭐ 419 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/OrderG-X/dsh-design-studio) · [官网](https://orderg-x.github.io) · 组织维护 · 中文 README
 
-**DeepSeek Harness 里的 AI 设计插件：一句话出三版设计稿并转代码**
+**给 AI Agent 用的开源设计工作台：画布生成设计并转代码**
 
-作为 DSH（DeepSeek Harness）的侧栏插件运行的 AI 设计工作台：输入需求后生成三个设计方向，画布上点选、画笔标注或手动调参修改，再转成代码并逐屏像素比对。提供 155 套模板、54 张风格卡、168 个交互组件、1,506 个图标等素材库，支持 14 种载体与 9 个代码目标（React/Vue/Flutter/uni-app/LVGL 等），可导出 PNG/PDF/HTML/PPT。安装方式为在 DSH 插件页添加，需 DSH 0.1–0.4.x 宿主，自动测量类检查依赖本机 Chrome/Edge。
+以 npm 包分发的 AI 设计工作台，可作 DSH 插件或独立应用运行，接入 Codex / Claude Code / Cursor 等 MCP 宿主。用户描述需求后从三个设计方向中选版，在画布上点选、画笔标注或手动调参（不消耗 Token），随后自动体检、按 HANDOFF.md 转成 React/Vue/Flutter/uni-app/LVGL 等 9 类代码目标，并用 compare_design 逐像素比对设计稿与实现。内置 130 模板、54 风格卡、168 组件、博物馆 CC0 素材。截图/体检功能需本地 Chrome 或 Chromium。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 一次生成三个设计方向，画布点选/画圈标注迭代
-- 转代码后用 compare_design 标出设计稿与实现的像素差异
-- 素材库含 155 套模板、168 组件、1,506 图标、199 件 CC0 博物馆素材
-- 支持网页/App/小程序/嵌入式等 14 种载体与 9 个代码目标
+- 画布上三方向对比选版，点选/画笔标注改细节，手动调参 0 Token
+- 设计稿转 9 类代码目标（React/Vue/Flutter/uni-app/LVGL 等）并逐像素比对
+- 一键接入 Codex/Claude Code/Cursor 等宿主，支持 Codex 原生插件面板与通用 MCP Apps
+- 自带 130 模板、54 风格卡、168 组件、1,506 图标与 199 件 CC0 博物馆素材
 
 ## 适用场景
 
-- 从一句话需求快速产出多版 UI 设计并挑一版深化
-- 把设计稿转成 React/Vue/Flutter 等前端代码并逐屏核对
-- 制作数据大屏、简历、海报、幻灯片等设计产出物
-- 在已有 HTML 项目基础上继续改版设计
+- 从文字描述快速产出多屏 App 设计稿并转成前端代码
+- 把本地已有 HTML 项目拖入画布改版并比对改前改后
+- 导出 PNG/PDF/可点击 PPT 直接交付设计稿
+- 为小程序、桌面、嵌入式屏幕等多种载体做界面设计
 
 ## 场景标签
 
-`代码生成` `图像生成` `AI 助手` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: **DeepSeek Harness 右侧栏里的 AI 设计工作台** 一句话看三个方向，选中一版做全套。在画布上改细节，转成代码后逐屏比对。
-> L17:  描述需求 → 三选一 → 点选、画笔标注或零 Token 调参 → 自动体检、转代码并逐像素比对
-> L69: 在 **转成代码** 里选目标、目录和页面。模型按 `HANDOFF.md` 逐屏实现，用 `compare_design` 标出设计稿和实现之间的像素差异。
+> L3: **开源 AI 设计工作台 · 支持 DSH 与 Codex / Claude Code / Cursor 等全主流 Agent** 一句话看三个方向，选中一版做全套。在画布上改细节、改现有旧项目，转成代码后逐屏比对。
+> L40: 支持 macOS / Windows / Linux（x64 与 ARM64；需 Node.js 20+）。在 Node.js 24 上已通过六种原生操作系统/架构组合的实际 npm 安装、CLI、浏览器截图与 MCP 合成客户端
+> L80: 在 **转成代码** 里选目标、目录和页面。模型按 `HANDOFF.md` 逐屏实现，用 `compare_design` 标出设计稿和实现之间的像素差异。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `046004dbb97e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `487654b74e31` · [字段定义](../../DATASET.md)*

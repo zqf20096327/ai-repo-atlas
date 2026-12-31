@@ -2,15 +2,15 @@
 
 ⭐ 3,083 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Dpro-at/Girru) · [官网](https://girru.dev) · 组织维护
 
-**本地优先的开源 Agent 工作区：多智能体团队协作桌面应用**
+**面向企业团队的本地优先多 Agent 协作工作区桌面应用**
 
-开源、本地优先的桌面工作区，把多个 AI agent、项目、工具与连接的计算机组织在一起：每个 agent 具有独立角色、性格与记忆，支持团队级 Setup 模板（诊所、营销、客服）、定时任务看板、会议协作与 MCP 应用扩展。通过已有订阅（Claude Code/Codex/Antigravity）、本地模型（Ollama/LM Studio）或 API key 接入模型；内置记忆系统支持百万级条目检索。提供 macOS/Windows/Linux 桌面版与 iPhone 伴侣应用，Android 在路线图中。
+Girru 是一个开源、本地优先的 Agent 工作区桌面应用（macOS/Windows/Linux，iOS 伴侣应用在 App Store），将多个 AI Agent、项目、工具和联网计算机整合到一处。每个 Agent 具有独立角色、性格、模型与记忆；通过 Store 提供诊所、营销机构、技术支持等预置团队（Setup），支持 MCP 接入外部工具、定时任务看板、权限管理与多机配对。模型接入方式包括订阅登录（Claude Code/Codex/Google Antigravity）、本地模型（Ollama/LM Studio）与自备 API key。附带跨项目记忆检索的基准数据；诊所电话改约等工作流尚在路线图中。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多 agent 团队协作：角色、权限、共享记忆与定时任务看板
-- 三种模型接入方式：订阅登录、本地模型（Ollama/LM Studio）、自备 API key
-- 记忆检索基准：100 万条 36–90 ms，1000 万条 0.27 s（项目自测数据）
-- Store 生态：可安装/贡献 apps、MCP servers、skills 与 Setup 模板
+- 多 Agent 团队协作：每个 Agent 具独立角色、性格、模型与记忆
+- 三种模型接入：订阅登录、本地模型（Ollama/LM Studio）、自备 API key
+- Store 提供诊所/营销/技术支持三类预置 Setup 与应用生态
+- 跨 Agent 共享的项目记忆：100 万条检索 36–90 ms，本地测试数据
 
 ## 适用场景
 
-- 为诊所/营销机构/客服团队一键安装现成的 agent 团队并按需调整
-- 在本地硬件上运行本地模型，数据与备份保留在自己电脑
-- 通过 Telegram/WhatsApp/Discord/Slack/Email 等渠道接入客户消息
-- 为企业客户搭建并维护 agent 工作区（FDE 模式）
+- 给诊所部署前台接待 Agent 团队处理日程与提醒
+- 让营销团队 Agent 做内容规划与 SEO 审查
+- 通过 MCP 把现有业务系统接入 Agent 工作流
+- 多台电脑间共享同一个 Agent 工作区
 
 ## 场景标签
 
-`多智能体` `AI 助手` · 领域:Agent 开发
+`多智能体` `AI 助手` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L19: Girru is an open-source workspace that brings your AI agents, projects, tools, and connected computers into one pla
 > L21: **An open-source, local-first Agent Operating System** — Girru works with the AI you already use (Claude, ChatGPT, 
-> L163: |🔑 **Subscriptions**|Sign in through supported versions of Claude Code, Codex or Google Antigravity. Eligible plan
+> L164: |🏠 **Local models**|Use Ollama, LM Studio or a compatible local server on your hardware. Supported local workflows
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `342e1d27ecf4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0309ff097161` · [字段定义](../../DATASET.md)*

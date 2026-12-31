@@ -2,9 +2,9 @@
 
 ⭐ 533 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/tak-bro/aicommit2) · [官网](https://tak-bro.github.io/aicommit2/) · 个人维护
 
-**多 AI 生成 Git/Jujutsu 提交信息的响应式 CLI**
+**用多个 AI 为 Git/Jujutsu 生成提交信息的 CLI**
 
-aicommit2 是一个命令行工具，读取代码改动后调用 AI 生成提交信息，自动检测 Git、YADM、Jujutsu 三类仓库。响应式机制允许同时向多个 AI 发起请求并挑选结果；还提供提交前的 AI 代码审查、改写已有提交信息、prepare-commit-msg 钩子集成、自定义系统提示词模板，以及声称减少 30-60% token 用量的 diff 压缩。可通过 Homebrew、npm、Nix、源码安装。免责声明：项目与各 API 提供方无官方关联，用户需自行遵守 API 条款。
+一个响应式命令行工具，读取暂存差异并调用多个 AI 服务自动生成提交信息，支持 Git、YADM 与 Jujutsu 三类仓库的自动检测。可同时向多个 AI 发请求并从结果中选择，提供提交前结构化代码审查、已有提交信息改写、prepare-commit-msg 钩子集成、自定义系统提示模板与差异压缩（降低 30-60% token 用量）。安装途径包括 Homebrew、npm、Nix 与源码。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ aicommit2 是一个命令行工具，读取代码改动后调用 AI 生成提交
 
 ## 能力要点
 
-- 同时向多个 AI 发请求并选择提交信息
+- 同时请求多个 AI 并择优选择提交信息
 - 支持 Git、YADM、Jujutsu 仓库自动检测
-- 兼容任何实现 OpenAI API 规范的服务
-- 提交前的结构化 AI 代码审查
+- 提交前 AI 结构化代码审查（含严重级别）
+- prepare-commit-msg 钩子集成与差异压缩
 
 ## 适用场景
 
-- 每次 git commit 自动生成规范提交信息
-- 在多个 AI 生成的候选提交信息中挑选
-- 把生成逻辑接入 prepare-commit-msg 钩子
+- 写代码时懒得手写 commit message，一键生成
+- 同时比较多个 AI 给出的提交信息并择优
+- 把生成流程接入 Git 钩子或 LazyGit 工作流
+- 管理 dotfiles（YADM）或使用 Jujutsu 时生成提交信息
 
 ## 场景标签
 
@@ -37,7 +38,7 @@ aicommit2 是一个命令行工具，读取代码改动后调用 AI 生成提交
 
 ## 证据(README 行号)
 
-> L26: _aicommit2_ automatically generates commit messages using AI. It supports Git, YADM (Yet Another Dotfiles Manager),
+> L4:  A Reactive CLI that generates commit messages for Git, YADM, and Jujutsu with Ollama, ChatGPT, Gemini, Claude, Mist
 > L31: - **Multi-AI Support**: Integrates with OpenAI, Anthropic Claude, Google Gemini, Mistral AI, Cohere, Groq, Ollama a
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4ec6539ca1bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b1fca254ac4e` · [字段定义](../../DATASET.md)*

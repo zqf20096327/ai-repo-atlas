@@ -2,9 +2,9 @@
 
 ⭐ 339 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/anycua/kalino) · [官网](https://heykalino.com) · 组织维护 · 中文 README
 
-**全双工语音桌面 Agent：说话即可点击、输入、打开应用**
+**全双工语音桌面代理：说话即可点击、输入与打开应用**
 
-Kalino 是面向 macOS/Windows/Linux 的开源语音计算机操作 Agent：语音在本地识别，模型按用户配置返回点击、输入等桌面操作，支持打断与中途改需求，发送/删除/支付前先询问。Rust 编译的单一程序，通过 uv 或安装脚本安装，语音模型约 1GB 首次下载。可用 ChatGPT 订阅、API key 或自建 OpenAI 兼容服务器（如 vLLM）作为模型后端；自建时截图与语音不上传云端。会话记录本地保存 14 天。
+开源的语音控制桌面代理，运行于 macOS、Windows 与 Linux。用户以语音或文字下达指令，程序在 GUI 中执行点击、输入与打开操作；支持中途修改请求即时重规划、说 wait 停止，发送/删除/付费前先询问。语音识别默认在本地进行，模型接入可选 ChatGPT 计划登录、API key 或自托管服务器（任意 OpenAI 兼容端点）。以 Rust 编译的单一程序分发，含桌面代理与语音识别组件；首次启动需下载约 1 GB 语音模型。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Kalino 是面向 macOS/Windows/Linux 的开源语音计算机操作 Agent：语�
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 语音始终在本机识别，自托管时数据不出本机
-- 全双工：工作同时可监听并即时改需求或说 wait 停止
-- 支持 ChatGPT 订阅登录、API key 或任意 OpenAI 兼容自建服务器
-- SkyBench 榜单 macOS 与 Linux 开源 agent 均列第一（自述）
+- 全双工语音：边执行边监听，中途可改请求或喊停
+- 接入方式三种：ChatGPT 计划、API key、自托管 OpenAI 兼容服务器
+- 语音识别默认本地执行，自托管模式下截图与控件信息不上云
+- 会话记录本地保留 14 天，API key 存于本地文件
 
 ## 适用场景
 
-- 用语音让电脑整理桌面文件、填表、发邮件
-- 自托管模型实现数据不出本地的桌面自动化
-- 中文语音指令操作电脑（--lang zh）
+- 用语音让电脑整理文件、填表、网购并确认后付款
+- 边说话边改需求，让代理中途重排会议或改写邮件
+- 自托管模型服务器上跑全离线的语音桌面操作
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Kalino 是面向 macOS/Windows/Linux 的开源语音计算机操作 Agent：语�
 ## 证据(README 行号)
 
 > L22: Kalino is the open-source Skydive: a voice agent for your computer. Say what you want, and it clicks, types and ope
-> L36: Kalino runs on **Linux** (x86_64 and arm64, in an X11 session), on **macOS** 15+ with Apple silicon, and on **Windo
-> L114: |`kalino --server http://127.0.0.1:8000/v1`|this time, your own model server, any OpenAI-compatible endpoint such 
+> L37: Kalino runs on **Linux** (x86_64 and arm64, in an X11 session, or GNOME on Wayland as a preview), on **macOS** 15+ 
+> L106: By default, speech is recognized on your computer, whichever model you use, so your voice never leaves it. If you 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0a09d74f7a88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6a3dc10c5e73` · [字段定义](../../DATASET.md)*

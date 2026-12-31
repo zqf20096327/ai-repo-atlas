@@ -2,9 +2,9 @@
 
 ⭐ 1,768 · Go · 推送 2026-12-30 · [GitHub](https://github.com/mylxsw/aidea-server) · [官网](https://aidea.gulu.ai) · 个人维护 · 中文 README
 
-**开源个人 AI Agent 应用的后端服务（Go 实现）**
+**开源个人 AI Agent 的后端服务运行时（Go）**
 
-aidea-server 是 AIdea 的服务端，Go 编写。README 说明该项目正演进为开源 Personal AI Agent 的后端运行时：V3 在 main 分支开发中且无正式发布，日常使用或自托管建议用 v2.x 分支。代码按 V2 架构组织，使用 Glacier 做依赖注入、Eloquent 做数据库访问，包含 OpenAI 兼容 API 与计费 API、客户端 API、模型适配器、支付与任务队列、配置与数据库迁移等模块，可通过 go build 从源码构建，另有 Docker 部署文档。
+AIdea 的服务端仓库，用 Go 实现，当前正演进为开源个人 AI Agent 的后端运行时。V3 处于开发中、尚未正式发布，日常使用与自托管建议使用 v2.x 分支或 2.0.1 冻结快照。服务包含 OpenAI 兼容 API 与计费 API、客户端 API、模型适配器、支付/任务队列/计费逻辑，依赖注入使用 Glacier、数据库访问使用 Eloquent，支持通过 go build 从源码构建。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ aidea-server 是 AIdea 的服务端，Go 编写。README 说明该项目正演�
 
 ## 能力要点
 
-- Go 实现的服务端，含 OpenAI 兼容 API 与计费 API
+- OpenAI 兼容 API 与计费 API（api/ 目录）
+- 模型适配器与数据访问封装（pkg/ 目录）
+- 含支付、任务队列与计费逻辑（internal/）
 - 使用 Glacier 依赖注入与 Eloquent 数据库访问
-- 提供 payments、任务队列与计费逻辑模块
-- 提供 Docker 部署文档与自托管路径
 
 ## 适用场景
 
-- 为 AIdea 客户端自托管后端服务
-- 作为个人 AI Agent 的后端运行时参考实现
-- 通过 OpenAI 兼容接口接入多个大模型
+- 自托管 AIdea 服务端为客户端提供模型 API
+- 基于源码研究个人 AI Agent 后端架构
+- 为客户端提供计费与任务队列能力
 
 ## 场景标签
 
-`AI 助手` `图像生成` · 领域:对话与助手
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `927ce69dffa9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `131a55e2c856` · [字段定义](../../DATASET.md)*

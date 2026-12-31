@@ -2,9 +2,9 @@
 
 ⭐ 436 · TypeScript · 推送 2026-12-30 · [GitHub](https://github.com/AbdoKnbGit/tau) · 个人维护
 
-**终端编码 agent 工具：内置 30 家模型接入与完整 agent 循环**
+**终端里的自适应编码 Agent，聚合 30 家模型提供商**
 
-以 npm 安装的终端编码 harness：为 30 家模型服务商提供原生 API 适配器（非路由代理），内置工具、技能、子 agent、MCP、LSP 与 hooks 构成的完整 agent 循环，支持多会话编排、快照回滚、会话内回退、终端渲染（Mermaid/LaTeX/图表）、免配置网页搜索与手机远程协作。要求 Node.js 24 LTS（或 20.19+/22.12+）、Git、Bash；可选 Go 编译原生辅助组件。
+Tau 是运行于终端的编码 Agent（harness）：内置完整 agent 循环（工具、技能、子代理、MCP、LSP、hooks），为 30 家提供商提供原生适配器并直连各自 API。支持多会话编排（--orchestrate/--peer）、终端渲染 Mermaid/LaTeX/图像、影子 git 快照与 /rewind 回溯、内置免费网页搜索、持久 Python 内核批处理，以及手机远程控制与共享会话。通过 npm 安装，需 Node.js 20.19+/Git/Bash。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 30 家 provider 原生适配器，直连各 provider API
-- --orchestrate 多会话编排，各 worker 可用不同 provider/模型
-- shadow git 快照与 /rewind 会话内回退
-- 持久 Python 内核，将多文件工作流压缩为单轮执行
+- 30 家提供商原生适配器，非路由层或代理，按提供商直连 API
+- 内置完整 agent 循环：工具、技能、子代理、MCP、LSP、hooks
+- 影子 git 快照时间旅行与 /rewind 消息级回溯
+- 持久 Python 内核将多文件工作流压缩为单回合执行
 
 ## 适用场景
 
-- 在终端用统一 CLI 接入多家模型服务商做编码任务
-- 让多个 agent 会话并行分工并集中监控
-- agent 改坏代码后通过快照或回退恢复状态
-- 通过手机远程查看和推进本机 agent 会话
+- 在终端用自然语言完成规划、编码、测试与审查
+- 编排多个 Agent 会话分头处理任务并汇总结果
+- 让 Agent 批量分析 CSV/代码库并在终端绘图
+- 通过手机远程查看并批准本机运行的 Agent 会话
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: Tau is an adaptive coding harness that is simple to use. It costs less to run, gives you higher quality output, and
-> L63: Everything a full agent loop needs is built in: tools, skills, subagents, MCP servers, LSP and hooks. It all works 
-> L71: Start one session with `tau --orchestrate` and it hands the real work to other Tau sessions on your machine: each w
+> L65: Everything a full agent loop needs is built in: tools, skills, subagents, MCP servers, LSP and hooks. It all works 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5e300df2ef78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f85372c95d7e` · [字段定义](../../DATASET.md)*

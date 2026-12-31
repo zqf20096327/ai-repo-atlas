@@ -2,9 +2,9 @@
 
 ⭐ 436 · PHP · MIT · 推送 2026-12-30 · [GitHub](https://github.com/raulfraile/ladybug) · [官网](https://packagist.org/packages/raulfraile/ladybug) · 个人维护
 
-**PHP 变量调试输出库：生成省 token 的 AI 工具粘贴格式**
+**给 PHP 开发者的可读变量转储工具，含面向 AI 工具的省 token 导出**
 
-替代 var_dump()/print_r() 的 PHP 变量导出库，按运行环境自动选择 HTML、控制台或纯文本输出，支持 JSON/XML 导出，以及面向 AI 工具的 TOON 与紧凑格式导出（后者保留类名与可见性）。通过 Composer 安装，提供 ld()/ldd() 辅助函数与 Dumper 类接口，支持自定义类检查器，无外部依赖无需配置。要求 PHP 8.4+ 及 mbstring 扩展。
+替代 var_dump()/print_r() 的 PHP 变量转储库：根据环境自动选择 HTML、控制台或纯文本输出，支持 JSON/XML 导出；提供 TOON 与紧凑记法两种 token 省用格式，便于把转储结果粘贴进 AI 工具。默认隐藏密码、token 等敏感值并截断超长值，支持为自定义类编写 inspector，无依赖、无配置。要求 PHP 8.4+ 与 mbstring 扩展，通过 Composer 安装，为 Symfony/Laravel 提供集成包。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- HTML/console/纯文本输出自动选择，JSON/XML 导出
-- TOON 与 llm 两种省 token 格式用于粘贴进 AI 工具
-- 自定义类检查器扩展
-- 无依赖、无配置，composer require --dev 安装
+- HTML/控制台/纯文本自动选择输出，支持 JSON 与 XML 导出
+- TOON 与紧凑记法两种 token 省用格式用于 AI 工具粘贴
+- 隐藏密码、token 等敏感值并截断超长值
+- Symfony/Laravel 集成包，无依赖无配置
 
 ## 适用场景
 
-- 调试 PHP 变量时获得比 var_dump 更可读的输出
-- 把变量转储粘贴给 AI 工具时减少 token 占用
-- 以 JSON/XML 格式导出变量内容
+- 调试 PHP 变量时替代 var_dump() 获得更可读输出
+- 把转储结果以 TOON 格式粘贴给 AI 工具分析
+- 转储含敏感信息的数据时避免泄露密码与 token
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: Simple PHP variable dumper: a readable replacement for `var_dump()` and `print_r()`.
-> L7: - Token-efficient exports (TOON and a compact notation) to paste dumps into AI tools
+> L8: Simple PHP variable dumper: a readable replacement for `var_dump()` and `print_r()`.
+> L12: - Token-efficient exports (TOON and a compact notation) to paste dumps into AI tools
+> L53: ## Dumping for AI tools
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ed1df0d1ae75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d8871f9426a2` · [字段定义](../../DATASET.md)*

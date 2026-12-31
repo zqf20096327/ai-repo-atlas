@@ -2,9 +2,9 @@
 
 ⭐ 5,156 · Kotlin · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/nano-muse/nanoMuse) · [官网](https://nanomuse.cn/) · 组织维护 · 中文 README
 
-**全平台个人 Agent：替你操作手机与电脑、应用关闭后仍持续执行**
+**跨设备的开源自托管个人 agent，替你执行操作**
 
-开源个人 Agent，覆盖 Android/iOS/桌面/浏览器，围绕一个账号通过自托管 relay 同步。核心机制：Linux shell、浏览器、MCP 服务器与技能作为执行手段，"Hands" 通过屏幕截图操作无 API 的手机与桌面应用；删除/发送/支付等不可撤销操作先询问；支持定时目标、应用关闭后仍运行的例程；记忆以可编辑的 Markdown 文件存放。模型可走社区 relay 免费额度、用户自备 34 家 provider 的 key 或已有订阅。GPL-3.0-or-later。
+开源个人 agent：一个有名字和形象、跨手机/桌面/浏览器共享同一账号的 agent，定位是做事而非回答问题——通过 Linux shell、浏览器、MCP 服务器与 skills 操作，开启 Hands 后可通过屏幕操作手机应用与电脑窗口。执行删除、发送、支付等不可撤销动作前先询问用户，登录与验证码交还用户输入。支持定时目标、应用关闭后继续运行的任务例程，记忆以可读可编辑的 Markdown 文件存放。模型来源为社区 relay 免费额度、35 家 provider 自备 key，或自托管 relay。GPL-3.0-or-later，含 arXiv 论文。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过屏幕操作无 API 的手机与桌面应用（iOS 除外）
-- 应用关闭后按计划运行的例程与定时目标检查
-- 记忆、人设与唤醒时机为可读可编辑的 Markdown 文件
-- 跨设备派发任务（@Mac 前缀）与审批回传
+- Android/iOS/桌面/浏览器多端一个账号，跨设备派发任务（@Mac 语法）
+- 通过截图操作无 API 的应用，登录/CAPTCHA 交还用户接管
+- 不可撤销动作先询问，询问记录可按一次性/会话/永久记忆
+- 记忆与身份为可读可编辑的 Markdown 文件，relay 可自托管
 
 ## 适用场景
 
-- 让 Agent 代为操作手机与电脑上的应用
-- 在飞书、钉钉、企业微信、Telegram 里使用个人 Agent
-- 自托管 relay 保证数据不出家门
-- 多设备共享一个账号与同一份对话
+- 在手机上说一句话让家里电脑执行任务
+- 让 agent 定时检查目标并在应用关闭后继续运行
+- 操作没有 API 的手机应用和桌面软件
+- 在飞书/钉钉/企业微信/Telegram 里直接使用 agent
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` `浏览器自动化` · 领域:效率与自动化
+`GUI 自动化` `浏览器自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L34: **nanoMuse is an open-source personal agent for every device you own.** One agent with a name and a look of its own
 > L79:  Does things. A Linux shell, a browser, MCP servers and skills, and, with Hands on, the apps on your phone and the 
-> L89:  Any model. The relay's allowance, your own key at one of thirty-four providers (Bailian, OpenRouter, OpenAI, Gemin
+> L89:  Any model. The relay's allowance, your own key at one of thirty-five providers (Bailian, OpenRouter, OpenAI, Gemin
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9fc957655b7b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `42584a6c8991` · [字段定义](../../DATASET.md)*

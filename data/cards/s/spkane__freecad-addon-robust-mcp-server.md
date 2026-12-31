@@ -2,9 +2,9 @@
 
 ⭐ 315 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/spkane/freecad-addon-robust-mcp-server) · [官网](https://spkane.github.io/freecad-addon-robust-mcp-server/) · 个人维护
 
-**把 MCP 助手接入 FreeCAD 的服务器与 Bridge 工作台插件**
+**让 MCP 助手操作 FreeCAD 建模、检查与导出的服务器**
 
-由两个组件构成：运行在 FreeCAD 内的 Robust MCP Bridge 工作台，以及由助手启动的独立 MCP Server，二者通过配对连接。默认提供 172 个工具加 5 个可选工具，支持参数化建模、文档检查、GUI 视图捕获、STEP/STL/3MF/OBJ/IGES 导入导出与 CAM 作业模拟，提供 GUI、headless、socket、XML-RPC、embedded 五种连接模式。要求 FreeCAD 1.0.2+ 与 Python 3.11+，bridge 仅监听 loopback 并需配对，README 明确说明配对无法阻止同账户下其他软件使用凭据。
+由两个组件构成：运行在 FreeCAD 内的 Robust MCP Bridge 工作台插件，与助手启动的独立 Robust MCP Server，经 stdio/loopback 配对通信。默认提供 175 个工具（含 5 个可选），支持构建 Part 实体、PartDesign 特征、约束草图与表格驱动模型，检查与验证文档、捕获 GUI 视图，导入 STEP/STL，导出 STEP/STL/3MF/OBJ/IGES，并创建 CAM 任务与模拟材料去除。要求 FreeCAD 1.0.2+ 与 Python 3.11+，配对后客户端可以当前用户权限执行 Python，需注意安全边界。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 默认 172 个工具、5 个可选工具，覆盖建模/检查/导入导出/CAM
+- 默认 175 个工具覆盖建模、检查、导入导出与 CAM
 - 支持 GUI、headless、socket、XML-RPC、embedded 五种连接模式
-- bridge 仅监听 loopback，需配对后接受 Python 执行
-- 提供 Docker 镜像（仅含 server 端）
+- bridge 监听 loopback 并需配对后才接受 Python 执行
+- 提供 PyPI 包与仅含 server 的 Docker 镜像
 
 ## 适用场景
 
-- 让 MCP 助手在 FreeCAD 中生成参数化零件和电子表格驱动模型
-- 导入 STEP/STL 并导出多种 CAD 交换格式
-- 在 CAM 中检查刀路并模拟材料去除
+- 让 MCP 助手在 FreeCAD 中构建参数化零件并诊断建模错误
+- 检查现有 FreeCAD 文档并准备 STEP/STL 等格式导出
+- 创建 CAM 任务并模拟材料去除
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:CAD/3D 建模工具
 
 ## 证据(README 行号)
 
 > L16: Connect an MCP assistant to FreeCAD
 > L21: **Robust MCP Bridge** runs inside FreeCAD. Your assistant starts the separate
+> L56: The tool reference lists **175 tools by default**
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `786853d0b6ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e303f87dad01` · [字段定义](../../DATASET.md)*

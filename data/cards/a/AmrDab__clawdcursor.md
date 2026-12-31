@@ -2,9 +2,9 @@
 
 ⭐ 415 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/AmrDab/clawdcursor) · [官网](https://clawdcursor.com) · 个人维护
 
-**MCP 服务器：让任意 AI agent 按名称操作桌面 GUI**
+**本地 MCP 服务器：让 AI 代理安全操控桌面 GUI**
 
-开源（MIT）的本地 MCP 服务器，向 Claude、Codex、Cursor 等任意 MCP 客户端暴露六个工具（accessibility/system/window/browser/computer/batch），用于操作 Windows、macOS 与 Linux 桌面。读取屏幕按四层顺序：浏览器页面、无障碍树、OCR、截图兜底，按元素名称执行动作并在每次操作后回报 confirmed/unverified/refused/failed 状态。自身无模型与 API key，决策由接入的 AI 完成；提供 Stop 按钮、暂停恢复与三种屏幕状态提示等安全机制。Realtime 子命令支持语音输入驱动本地 agent。
+一个开源（MIT）MCP 服务器，向任意 MCP 客户端（Claude、Codex、Cursor、本地模型等）提供六个工具，用于操控 Windows、macOS 和 Linux 桌面。读取屏幕的优先顺序为：浏览器页面本体（Playwright/CDP）、无障碍树、OCR 文本识别，截图为最后手段；按元素名称执行点击与输入，每次操作后回报 confirmed/unverified/refused/failed 状态。自身不含模型与 API key，所有决策由接入的 AI 完成。提供 realtime 语音交互模式，含 Stop 按钮、暂停恢复与屏幕状态提示等安全机制。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 MCP 协议向任意客户端提供六个桌面控制工具（默认 90 个细粒度工具，--compact 后 6 个）
-- 四层感知顺序：页面/无障碍树/OCR/截图，按元素名称操作而非屏幕坐标
-- 每次动作回报 confirmed/unverified/refused/failed，支持 expect 校验偏差
-- Stop 按钮全进程停止、人机协作时自动等待空闲
+- 六工具 MCP 服务器：accessibility/system/window/browser/computer/batch
+- 按优先级读屏：页面本体→无障碍树→OCR→截图，按元素名称操作
+- 每次操作回报状态，支持 expect 参数核对预期状态
+- 实时语音模式，本地语音转文本约 488 MB 一次性下载
 
 ## 适用场景
 
-- 让 Claude Code 或 Codex 等 agent 代为完成只能通过 GUI 进行的操作
-- 无 API/CLI 的桌面应用中自动化表单填写与点击
-- 语音口述指令驱动本机 agent 执行任务
+- 让 AI 代理代为操作没有 API 或 CLI 的 GUI 应用
+- 语音口述任务让桌面代理执行并随时喊停
+- 自动化需要登录、2FA 等人工介入的表单流程
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L58: Clawd Cursor is a free, open-source (MIT) MCP server. Your AI (Claude, Codex, Cursor, a local model, any MCP client
 > L64: Clawd Cursor is not an AI agent. It has no model and no API key of its own: your AI makes every decision, and Clawd
-> L145: - **MCP** (Model Context Protocol): the standard way to plug tools into an AI app. Clawd Cursor is the tool side; 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `b24ce720a7eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `95c20f34d3fa` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 383 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/schmitech/orbit) · [官网](https://schmitech.ai) · 组织维护
 
-**自托管 AI 网关：私有 RAG、自然语言数据访问与 agent 工具调用**
+**自托管 AI 网关：私有 RAG、自然语言数据访问与工具调用代理**
 
-ORBIT（Open Retrieval-Based Inference Toolkit）是一个 Apache 2.0 的自托管 AI 网关，将 RAG、agent 托管与自然语言数据访问整合到一个 OpenAI 兼容端点后。用户通过 YAML 配置适配器连接文件、SQL、NoSQL、向量库和 API，经统一端点用本地或托管模型提问；支持 MCP 工具调用、A2A 多 agent 协作、结构化决策输出。内置监控、API key、用户管理、审计日志与预算控制的 admin UI。提供多种 Docker 镜像（内置 Ollama/llama.cpp 或对接 OpenAI/Gemini 等云 API），支持气隙部署。
+ORBIT（Open Retrieval-Based Inference Toolkit）是一个自托管的 AI 网关，将数据库、文档与 API 接入统一的 OpenAI 兼容端点，提供 RAG 检索（混合检索与重排序）、MCP 工具调用代理与自然语言查询 SQL/NoSQL 能力。内置管理面板（API 密钥、用户、审计日志、SSO、配额、预算告警），支持本地（Ollama/llama.cpp）与托管模型，可空气隔离部署。自身数据可存 SQLite/PostgreSQL/MongoDB。Apache 2.0 许可，无付费分层。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ ORBIT（Open Retrieval-Based Inference Toolkit）是一个 Apache 2.0 的自托�
 
 ## 能力要点
 
-- 一个 OpenAI 兼容端点统一查询文件、SQL、NoSQL、向量库与 API，支持混合检索与重排序
-- 本地（Ollama/llama.cpp）与托管（OpenAI/Gemini/OpenRouter/Cohere）多后端可切换，支持 provider fallback 与自动模型选择
-- MCP 工具调用、技能路由、A2A 多 agent 协作
-- 内置 SSO、RBAC、PII 检测、审计日志、预算与成本告警，无付费门槛
+- 统一 OpenAI 兼容端点，支持本地或托管模型与 provider 回退
+- YAML 配置适配器接入文件、SQL、NoSQL、向量库与 API，含混合检索与重排序
+- 内置管理面板：API 密钥、用户、审计日志、SSO、PII 检测、预算告警
+- MCP 工具调用、A2A 代理协调与自动技能路由
 
 ## 适用场景
 
-- 在自己的基础设施（含气隙环境）上部署私有 RAG 问答
-- 用自然语言查询公司数据库、文档和 API
-- 为团队统一管理 LLM 接入的 key、配额、预算与审计
-- 构建调用 MCP 工具并协同执行的 agent 应用
+- 在自己的基础设施（含空气隔离环境）上运行私有 RAG 问答
+- 用自然语言查询公司 SQL/NoSQL 数据库和文档
+- 为团队部署带 SSO、审计与预算控制的 LLM 网关
+- 将 MCP 工具接入代理并按请求路由到专门技能
 
 ## 场景标签
 
-`RAG` `模型网关` `数据分析` `多智能体` · 领域:Agent 开发
+`RAG` `模型网关` `数据分析` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10:  Self-hosted AI gateway for RAG, agents, and natural-language data access. Works with local or hosted models.
 > L260: An AI gateway, retrieval engine, and agent host in one Apache 2.0 project, with no gated features.
-> L296: |**Build agents**|MCP tools · Automatic skill routing · A2A · Adapter creation|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `5729ba2671f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `74dc9d5a60fd` · [字段定义](../../DATASET.md)*

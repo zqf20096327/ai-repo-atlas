@@ -2,9 +2,9 @@
 
 ⭐ 1,369 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ZSeven-W/dsh-game-studio) · [官网](https://finiking.github.io/dsh-games/wall/) · 个人维护 · 中文 README
 
-**一句话生成小游戏并在侧栏游玩的 agent 插件**
+**一句话生成小游戏并在侧边栏试玩、发布到 Web 的 MCP 工具包**
 
-面向 DeepSeek Harness/Codex/Claude 等 agent 环境的游戏生成插件：用自然语言描述即从 2D 或 3D 体素模板构建可玩游戏，沙盒侧栏实时预览，agent 工具覆盖美术生成（OpenAI 图像 API 或 Codex CLI，消费前弹审批卡）、无头浏览器自动试玩、版本回滚、单文件 HTML 导出、微信小游戏导出与上传、GitHub Pages 发布及局域网/Cloudflare 临时分享。提供 16 个 agent 工具，游戏导出后可脱离 agent 独立游玩。
+以 MCP/DSH 工具集形式提供的游戏生成插件（包名 @zseven-w/dsh-game-studio，版本 0.1.0-rc.14）：用户用一句话描述游戏，agent 基于 2D 俯视或 3D voxel（three.js）模板生成可玩游戏，在侧边栏沙盒面板实时预览；提供 17 个 DSH 工具与 19 个 MCP 工具，覆盖素材生成（OpenAI 图像 API 或 Codex CLI，带花费确认卡）、无头浏览器自动试玩、版本历史、单文件 HTML 导出、微信小游戏（<4MB）导出与 GitHub Pages 发布。运行于 DeepSeek Harness、Codex Desktop、Claude Desktop/Code、Antigravity 等宿主。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 16 个 agent 工具：创建、构建、试玩、美术、版本、导出、分享、发布
-- OpenAI 图像 API 或本地 Codex CLI 生成美术候选，消费前需审批
-- 无头 Chrome/Edge 自动试玩并报告帧率、得分、错误与截图
-- 导出 <4MB 微信小游戏包与零网络请求的单文件 HTML
+- 17 个 DSH 工具 / 19 个 MCP 工具，覆盖创建、试玩、出图、导出、发布全流程
+- 无头 Chrome/Edge 自动试玩，报告帧率、得分、脚本错误与截图
+- 图像生成前先出花费预估确认卡，支持 OpenAI 兼容网关
+- 导出 <4MB 微信小游戏包与单文件离线 HTML，一键发布 GitHub Pages
 
 ## 适用场景
 
-- 用一句话快速生成一个可玩的 2D/3D 小游戏
-- 给生成的游戏换上 AI 美术素材
-- 一键把游戏发布到 GitHub Pages 或微信小游戏
-- 手机扫码试玩并分享给朋友
+- 用一句话让 agent 生成一个可玩的小游戏并立刻试玩
+- 给游戏换上 AI 生成的美术素材并保留版本回退
+- 把做好的游戏导出为微信小游戏或发布到 GitHub Pages 分享
 
 ## 场景标签
 
-`代码生成` `图像生成` `浏览器自动化` · 领域:效率与自动化
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5:  Describe a small game in one sentence — play it in the DeepSeek Harness sidebar or build it in Codex / Claude Code 
-> L6:  16 agent tools &bull; DSH + Codex Desktop + Claude Desktop/Code + Antigravity &bull; 2D and 3D voxel templates &bul
 > L21: Ask the agent for a game in plain words — "a 3D game: a red panda collects bamboo shoots in a forest and dodges wil
+> L62: |`game_studio_create`|Create a playable game from the `collector` (2D) or `voxel` (3D) template, build it and show 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2fa64082bf32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `2b9f5e2fa1df` · [字段定义](../../DATASET.md)*

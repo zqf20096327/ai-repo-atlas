@@ -2,9 +2,9 @@
 
 ⭐ 611 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/jagmarques/asqav-sdk) · [官网](https://asqav.com) · 组织维护
 
-**给 AI Agent 行为生成可验证合规回执的 SDK**
+**为 AI agent 动作生成可验证签收回执的 Python/TS SDK**
 
-asqav.com 的客户端 SDK（Python 与 TypeScript）：为每次 agent 动作签发带签名的哈希链合规回执，采用 ML-DSA-65（FIPS 204）后量子签名、独立见证时间戳，任何持有者可离线核验而无需注册账号。提供策略执行、审计追踪与 agent 间互签机制；适配器覆盖 OpenAI、Anthropic、LangChain、CrewAI 等多种框架。客户端源码采用 Elastic License 2.0，验证器为 Apache-2.0，签名服务为商业服务，分 Free/Pro/Enterprise 三档。
+asqav.com 客户端 SDK（Python + TypeScript），为每个 agent 动作签发哈希链式合规回执：ML-DSA-65（FIPS 204）后量子签名、独立见证时间戳，第三方无需账号即可离线验证。支持 agent 间交接回执的互相确认，通过 hook/回调/包装代理等方式接入框架并记录动作。客户端 SDK 采用 Elastic License 2.0（source-available），验证器与一致性向量为 Apache-2.0，签名服务商业化，按 Free/Pro/Enterprise 分级。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ asqav.com 的客户端 SDK（Python 与 TypeScript）：为每次 agent 动作�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每次 agent 动作签发 ML-DSA-65（FIPS 204）签名、哈希链式合规回执
-- 回执可离线验证，无需 Asqav 账号
-- 覆盖 OpenAI/Anthropic/LangChain/CrewAI 等框架的适配器与五类捕获等级
-- agent 间调用双方互留回执并绑定对方字节
+- 每个 agent 动作生成 ML-DSA-65 签名、哈希链式合规回执，可离线验证
+- 支持 agent 间交接回执：发送方附签名回执，接收方校验并签确认
+- 覆盖多类接入方式：harness hook、框架回调、调用路径包装、被动扫描
+- 提供本地无 API key 的离线 Ed25519 演示与治理仪表盘
 
 ## 适用场景
 
-- 为 agent 系统生成可交给审计方/监管方的行为证据
-- 按 EU AI Act、DORA 等合规要求留存 agent 审计追踪
-- agent 间调用时核验对方回执后再执行
+- 为 agent 动作留存可由审计方或监管方独立验证的合规回执
+- 在 LangChain/CrewAI 等框架中对工具调用做策略拦截与留痕
+- 本地体验合规回执机制而无需注册或调用云服务
 
 ## 场景标签
 
- · 领域:AI Agent 治理/合规
+ · 领域:AI agent 治理/合规
 
 ## 证据(README 行号)
 
 > L6: Client SDKs for asqav.com, the evidence layer for AI agents.
 > L8: Every agent action gets a signed, hash-chained **compliance receipt**: ML-DSA-65 (FIPS 204,
-> L12: Source-available client SDK under Elastic License 2.0; open verifier and conformance vectors under Apache-2.0; comm
+> L137: |langchain (python)|framework_callback|https://reference.langchain.com/python/langchain-core/callbacks|2026-09-21|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `cce7c1b84088` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `dff1a8a4dfef` · [字段定义](../../DATASET.md)*

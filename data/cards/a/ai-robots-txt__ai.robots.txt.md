@@ -2,9 +2,9 @@
 
 ⭐ 4,332 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ai-robots-txt/ai.robots.txt) · [官网](https://github.com/ai-robots-txt/ai.robots.txt/releases.atom) · 组织维护
 
-**屏蔽 AI 训练爬虫的 robots.txt 与服务器配置清单**
+**用于站点屏蔽 AI 训练爬虫的 robots 与服务器配置清单**
 
-维护一份用于排除 LLM 训练爬虫及 LLM 调用的 bot 的清单，仓库提供 robots.txt（实现 RFC 9309 Robots Exclusion Protocol）以及 Apache (.htaccess)、Nginx、Caddy、HAProxy、lighttpd 的拦截配置片段，站长可将其纳入自己的站点配置。不排除用于常规搜索索引的爬虫。通过 GitHub release 发布新版本，并提供 RSS/Atom 订阅更新，接受社区贡献新增 bot 条目。
+维护一份用于排除 LLM 训练爬虫及 LLM 调用 bot 的清单，不排除常规搜索引擎索引爬虫。仓库在顶层目录提供 robots.txt 以及 Apache (.htaccess)、Nginx、Caddy、HAProxy、lighttpd 五种服务器配置片段，站点管理员可直接 include 到自有配置中以拦截清单内 AI 爬虫；robots.txt 遵循 RFC 9309。另有 Traefik 插件等关联项目，清单通过 GitHub Releases 更新并支持 RSS/Atom 订阅。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 提供 robots.txt 及 Apache/Nginx/Caddy/HAProxy/lighttpd 五种服务器拦截配置文件
+- 提供 robots.txt 及 Nginx/Caddy/HAProxy/lighttpd/Apache 五种服务器拦截配置
 - robots.txt 实现 Robots Exclusion Protocol（RFC 9309）
-- 通过 GitHub release 发布并支持 RSS/Atom 订阅清单更新
-- 接受社区贡献新增 bot 条目，并有发布流程说明
+- 清单经 GitHub Releases 发布版本，支持 RSS/Atom 订阅更新
+- 配套 FAQ 与各爬虫说明信息
 
 ## 适用场景
 
-- 给个人或企业网站屏蔽 AI 训练爬虫
+- 给自己的网站配置屏蔽 AI 训练爬虫
 - 在 Nginx/HAProxy 等服务器配置中直接引入拦截规则
-- 订阅清单更新以跟进新增的 AI 爬虫
+- 通过 RSS 订阅跟踪清单新增的 AI bot
 
 ## 场景标签
 
- · 领域:网站运维/反爬虫
+ · 领域:网站运维/隐私保护
 
 ## 证据(README 行号)
 
 > L5: The goal of this project is to exclude robots ("bots") used to train AI Large Language Models (LLMs) and bots invoke
 > L15: This repository provides the following files in the top-level directory[^root]:
-> L24: `robots.txt` implements the Robots Exclusion Protocol (RFC 9309).
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `cb593855a8ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ec635a195942` · [字段定义](../../DATASET.md)*

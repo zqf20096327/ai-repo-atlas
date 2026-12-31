@@ -2,9 +2,9 @@
 
 ⭐ 2,733 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/video-db/call.md) · [官网](https://docs.videodb.io/examples-and-tutorials/ai-copilots/call-md) · 组织维护
 
-**一键录制会议并生成转录、笔记，接入 Claude/ChatGPT 查询**
+**一键录制会议并生成转录，接入 Claude/ChatGPT 追问**
 
-VideoDB 出品的桌面应用（Mac/Windows/Linux 安装包）：一键录制麦克风与系统音频，无 bot 加入通话，支持 Zoom/Google Meet/Teams 等任意通话应用；提供实时转录、实时教练提示，通话结束后在 VideoDB 账户生成私有页面（录像、转录、笔记）。通过 VideoDB 的 MCP 连接器，Claude/ChatGPT/Cursor 可读取账户中的会议记录进行问答与后续处理；摘要可由 VideoDB 或 Claude Code/Codex 生成，依赖 VideoDB 账户与额度。
+Call.md 是 VideoDB 出品的桌面会议录制应用（Mac/Windows/Linux 安装包），支持一键录制麦克风与系统音频、屏幕录制、实时转录与实时说话建议，无需机器人入会，兼容 Zoom/Google Meet/Teams 等通话应用。录制结束生成 VideoDB 页面供分享。通过 VideoDB 账号与 MCP 服务器，将会议录音接入 Claude、ChatGPT、Cursor 等 AI 应用中检索与追问；依赖 VideoDB 云账号存储。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ VideoDB 出品的桌面应用（Mac/Windows/Linux 安装包）：一键录制麦
 
 ## 能力要点
 
-- 一键录制麦克风与系统音频，无需 bot 加入通话
-- 实时转录与可引导的 AI 教练提示
-- 通过 VideoDB MCP 服务器（mcp.videodb.io）接入 Claude/ChatGPT/Cursor
-- 支持屏幕/窗口录制（Mac/Windows），Linux 仅音频
+- 一键录制系统音频与麦克风，无需机器人加入通话
+- 实时转录与实时说话提示，含可用自然语言引导的 AI 教练
+- 通过 VideoDB 连接器与远程 MCP 服务器在 Claude/ChatGPT 中检索会议内容
+- 支持 Claude Code 或 Codex 在应用内回答与生成会议摘要
 
 ## 适用场景
 
-- 开会时录制并获得实时转录和表达建议
-- 会后让 Claude 或 ChatGPT 检索通话内容、起草跟进
-- 与同事共享通话页面并查看转录与笔记
+- 录制线上会议并自动生成转录与笔记页面
+- 会中收到说话过长、提问过少的实时提示
+- 会后向 AI 助手查询某次会议达成的决定
+- 把会议录像与转录分享给团队成员查看
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ VideoDB 出品的桌面应用（Mac/Windows/Linux 安装包）：一键录制麦
 
 ## 证据(README 行号)
 
-> L12:  Record your meetings with one click. A live transcript and coaching during the call, a page for every call after i
 > L42: - **Records with one click.** Floating controls at the bottom of your screen, or a keyboard shortcut. It records yo
-> L66: VideoDB is the common place between the two. Call.md writes each call into your VideoDB account. Claude and ChatGPT
+> L46: - **Live coaching.** Short tips when you talk too much, run a long monologue or ask few questions, plus an AI coach
+> L64: Call.md saves finished videos in your VideoDB account. Connect VideoDB once, and you can find your meeting recordin
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `aaf13200b8db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bd1755c2ea45` · [字段定义](../../DATASET.md)*

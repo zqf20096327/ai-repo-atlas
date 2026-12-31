@@ -1,10 +1,10 @@
 # hooosberg/WitNote
 
-⭐ 572 · TypeScript · 推送 2026-12-28 · [GitHub](https://github.com/hooosberg/WitNote) · [官网](https://apps.apple.com/app/id6756833873) · 个人维护
+⭐ 572 · TypeScript · 推送 2026-12-28 · [GitHub](https://github.com/hooosberg/WitNote) · [官网](https://apps.apple.com/app/id6756833873) · 个人维护 · 中文 README
 
-**Apple 设备本地优先 Markdown 编辑器，内置离线 AI 写作辅助**
+**本地优先的 Markdown 笔记编辑器，内置离线 AI 写作能力**
 
-面向 iPhone/iPad/Mac 的 Markdown 编辑器，文档以纯本地 .md/.txt 文件存储，支持 iCloud 目录。AI 提供三条通道：Apple MLX 端上离线模型、本地/LAN Ollama、自带 API key 的 OpenAI 兼容云接口，用于摘要、翻译、润色与笔记问答。附带 1942 机械打字机皮肤与现代双栏工作区，导出 Desk Shot/PDF/DOCX/HTML。注意：本仓库为冻结的 v2.0.1 Electron 版（MIT），活跃的 v2.1+ Swift 版闭源上架 App Store。
+本仓库保存 WitNote v2.0.1 的 MIT 许可 Electron/TypeScript 代码，提供 macOS、Windows、Linux 预编译安装包，处于维护冻结状态；活跃的 v2.1+ 为闭源 Swift 版本，仅通过 Apple App Store 分发。编辑器将笔记保存为纯本地 .md/.txt 文件，支持 iCloud Drive 目录；AI 侧提供三条路径：Apple MLX 端上离线模型、连接本地/LAN Ollama、以及用户自填 OpenAI 兼容云端 API 密钥。核心编辑与 1942 打字机皮肤免费，Pro 为一次性 $9.99 解锁并支持家庭共享。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 三通道私有 AI：MLX 端上离线模型 + 本地 Ollama + BYOK 云 API
-- 文档 100% 为本地 .md/.txt 纯文件，无账号与遥测
-- 免费 1942 机械打字机模式，可导出 Desk Shot/PDF/DOCX/Markdown/HTML
-- v2.0.1 开源版提供 macOS/Windows/Linux 预构建安装包
+- 三条 AI 路径：Apple MLX 端上离线模型、本地 Ollama、BYOK OpenAI 兼容 API
+- 笔记为纯本地 .md/.txt 文件，无账号与专有云数据库
+- 1942 机械打字机皮肤支持导出 Desk Shot、PDF、DOCX、Markdown、HTML
+- v2.0.1 提供 macOS/Windows/Linux 预编译安装包与源码自构建
 
 ## 适用场景
 
-- 在无网络环境下对本地笔记做摘要与翻译
-- 用本地文件夹或 iCloud 管理 Markdown 知识库
-- 通过本地 Ollama 或自备 API key 接入写作辅助
-- 在 iPhone/iPad/Mac 间共享一次购买的编辑器功能
+- 在本地 Markdown 文件上做总结、翻译、润色与笔记问答
+- 通过本地或局域网 Ollama 服务器获得离线 AI 辅助
+- 在飞行模式下使用已下载的端上模型编辑笔记
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L48: **WitNote: Markdown Editor** is a **~23 MB native Swift** local-first Markdown editor and offline AI writing worksp
 > L50: Unlike 300 MB+ Electron apps or subscription-locked cloud note tools, WitNote keeps your documents as **100% plain 
-> L71:  - **On-Device Offline AI (Apple MLX)**: Base app stays **~23 MB**; download compact local LLMs on demand and summa
+> L73:  - **BYOK Cloud API**: Plug in your own OpenAI, Claude, DeepSeek, or any OpenAI-compatible API key when you want fr
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a1943c1e2cdc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c5a3b67edbeb` · [字段定义](../../DATASET.md)*

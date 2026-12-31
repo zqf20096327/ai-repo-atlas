@@ -2,9 +2,9 @@
 
 ⭐ 89,008 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mvanhorn/last30days-skill) · 个人维护
 
-**给 AI agent 用的社媒聚合搜索技能，生成近30天主题简报**
+**AI agent 技能：聚合 20+ 社交平台近30天信息生成研究简报**
 
-以 agent skill 形式分发的社交搜索工具：并行检索 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15+ 平台，按互动数据（点赞、浏览、赔率）打分，再由 AI agent 综合为一份主题简报。零配置可用 Reddit/HN/Polymarket/GitHub，其余来源通过设置向导或 bring-your-own API key 解锁；部分来源依赖本地 CLI 工具或浏览器会话。可通过 Claude Code 插件市场或 npx skills 安装到 50+ agent 宿主。
+以 /last30days 命令形式运行的 agent skill，面向需要跟踪人物、公司、话题近况的用户。并行检索 Reddit、X、YouTube、TikTok、HN、Polymarket 等 20+ 来源，按点赞、upvote、观看量、市场赔率等真实互动指标排序，再由 AI agent 综合成一份简报。零配置即可用 Reddit/HN/Polymarket/GitHub 等免费来源，其余来源通过设置向导接入，需用户自带 API key 或浏览器会话；部分中文来源（小红书、掘金、V2EX、B站、微博、知乎等）需显式 opt-in。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 并行检索 20+ 信息源并按真实互动数据打分
-- AI agent judge 将多平台结果综合为单一简报
-- 支持 Claude Code 插件市场安装及 npx skills 适配 50+ 宿主
-- 含小红书/掘金/V2EX/B站/微博/知乎等中文来源的可选接入
+- 并行检索 20+ 平台（含小红书、掘金、V2EX、B站、知乎等中文来源）
+- 按真实用户互动与 Polymarket 赔率排序，非编辑推荐
+- 零配置起步，运行一次后向导解锁 X、YouTube、TikTok 等来源
+- 支持 Claude Code 插件市场安装及 50+ Agent Skills 宿主
 
 ## 适用场景
 
-- 见面前调研某人近 30 天的动态与社区评价
-- 了解一家公司正在做什么（招聘、专利、股价）
-- 跟进 AI 社区最近讨论的实践与工具
+- 会面前了解某个人物近 30 天的动态与社区讨论
+- 考察一家公司近期在招聘、专利、股价上的动向
+- 旅行前查看社区对各景点的近期反馈
+- 跟踪 AI 领域社区最近讨论的问题与方案
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`科研工具` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L25: **The #1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.**
 > L45: Reddit upvotes. X likes. YouTube transcripts. TikTok engagement. Polymarket odds backed by real money and insider i
-> L37: npx skills add mvanhorn/last30days-skill -g
+> L108: Ask `/last30days` to include the sources you need. Availability depends on credentials, installed tools, the topic
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `715974c60235` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `fefac4f24fbe` · [字段定义](../../DATASET.md)*

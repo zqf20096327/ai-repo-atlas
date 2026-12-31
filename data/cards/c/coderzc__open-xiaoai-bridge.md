@@ -2,9 +2,9 @@
 
 ⭐ 530 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/coderzc/open-xiaoai-bridge) · 个人维护 · 中文 README
 
-**给小爱音箱接入多种外部 AI 服务的桥接器**
+**让小爱音箱接入自有 AI 服务的桥接器**
 
-本项目仅提供服务端，需先在小爱音箱上刷机并安装 Rust Client。桥接器将音箱语音路由到 OpenClaw、小智 AI、OpenAI 兼容服务、QwenPaw、T3 Code 等后端，支持自定义唤醒词路由到不同 Agent、多轮连续对话、本地 VAD+SherpaASR 或接管小爱原生 ASR 两种输入模式，TTS 可选小爱原生、豆包、OpenAI 兼容服务或 MLX-Audio。另提供 HTTP API 远程播放与控制。部署方式为 Docker Compose 或本地编译运行。
+桥接器把小爱音箱的语音链路转交给用户指定的 AI 服务。提供两个独立版本：内置版安装在刷机后的音箱（当前验证 LX06），通过网页设置；家庭服务器版运行在 NAS/小主机/Docker 上，音箱端装 Client，服务端用 docker compose 启动。按唤醒词路由到不同 Agent（T3 Code、OpenClaw、OpenAI 兼容服务、小智 AI、自定义脚本），未指定的语句仍由小爱回答。支持连续对话、更换语音、Home Assistant 设备控制，并提供 HTTP 接口供外部程序让音箱说话、播放。前提是音箱已刷机并开启 SSH。
 
 ## 筛选速览
 
@@ -12,35 +12,33 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自定义唤醒词路由到不同 AI 服务或不同 OpenClaw Agent Session
-- 连续对话支持 local_asr（VAD+SherpaASR）与 xiaoai_asr 两种输入模式
-- TTS provider 可选小爱原生、豆包、OpenAI 兼容服务、MLX-Audio
-- HTTP API 支持远程播放文字/音频、唤醒、打断与状态查询
+- 按自定义唤醒词把语音路由到不同 Agent（T3 Code/OpenClaw/OpenAI 兼容服务/脚本）
+- 内置版装在音箱内网页配置，家庭服务器版跑 NAS/Docker
+- 支持连续对话与更换语音（豆包、OpenAI 兼容语音、MLX-Audio）
+- 开放 HTTP 接口控制音箱说话、播放和停止
 
 ## 适用场景
 
-- 让小爱音箱通过语音与 OpenClaw Agent 多轮对话
-- 接入本地 Ollama/LM Studio 等 OpenAI 兼容服务作为音箱后端
-- 通过 HTTP API 远程控制音箱播放文字或音频
-- 用不同唤醒词在一台音箱上切换多个 AI 助手
+- 让刷机后的小爱音箱回答走自己的 AI 服务
+- 不同唤醒词分别唤起不同 Agent
+- 通过音箱语音控制 Home Assistant 家中设备
 
 ## 场景标签
 
-`AI 助手` `语音合成` `语音识别` · 领域:对话与助手
+`语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7: **小爱音箱与外部 AI 服务（小智 AI、OpenClaw、OpenAI 兼容服务、QwenPaw、T3 Code）的桥接器**
-> L9: 打破小爱音箱的封闭生态，灵活接入多种 AI 服务，提供 HTTP API 实现远程控制。
-> L22: |🔌 **OpenAI 兼容服务**|接入 Hermes Agent API Server、OpenAI、Ollama、LM Studio 等 `/v1/chat/completions` 服务|
+> L13:  打破小爱音箱的封闭生态，接入 T3 Code、OpenClaw、OpenAI 兼容服务等。
+> L14:  装进音箱或跑在 NAS 上，用唤醒词叫出不同的 Agent，也可以通过 HTTP API 远程控制。
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `84c036480aef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4954159a0574` · [字段定义](../../DATASET.md)*

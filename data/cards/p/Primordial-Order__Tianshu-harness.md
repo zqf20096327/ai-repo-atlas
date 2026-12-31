@@ -2,9 +2,9 @@
 
 ⭐ 1,440 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Primordial-Order/Tianshu-harness) · [官网](https://tianshuharness.com/) · 组织维护 · 中文 README
 
-**面向开发者的终端编程智能体运行时（CVM 监督）**
+**面向开发者的编程 agent 终端运行时，带 CVM 确定性监督外环**
 
-TypeScript 编写的编程 agent 运行时，终端 TUI、桌面端与 VS Code 插件共用同一内核。它在模型与真实环境之间加入认知执行环境 CVM，把目标、状态、证据、权限和终止条件从对话历史外部化，由运行时经 75 个 hook 模块、Sensorium 状态感知与交付门（RED/YELLOW/GREEN）持续管理与验证。内置 25 项服务商预设并支持 OpenAI 兼容端点，提供前缀缓存引擎、多代理编排、LSP/MCP 集成。CLI 需 Node 24.x/26.x 特定版本，桌面端无需 Node。
+TypeScript 编写的编程 agent 运行时，终端 TUI、桌面端与 VS Code 插件共用同一内核。核心机制是认知执行环境 CVM：将目标、状态、证据、权限与终止条件从对话历史外部化为 TaskContract，由 75 个运行时 hook 在五个阶段做观测与纠偏，deliver_task 交付门按验证证据给出 RED/YELLOW/GREEN。另有前缀缓存引擎、多代理编排、LSP/MCP 集成与三档权限控制。CLI 需 Node 24.22.1+ 或 26.12.1+，桌面端免 Node。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ TypeScript 编写的编程 agent 运行时，终端 TUI、桌面端与 VS Code �
 
 ## 能力要点
 
-- CVM 外环：任务契约、Sensorium 状态感知、交付门 RED/YELLOW/GREEN 判定
-- 75 个运行时 hook 模块覆盖回合五阶段，含收敛与空转检测
-- 前缀缓存引擎：5 个真实会话缓存命中率 99.3–99.6%
-- 多代理编排（/scout、/team、/council、/galaxy）与 LSP/MCP/Skills 集成
+- CVM 认知执行环境：任务契约外部化目标与终止条件，运行时持续持有
+- deliver_task 交付门：无测试证据时 RED 拒绝交付，验证/审查/提交分离
+- 前缀缓存优先设计：README 记录 5 个会话缓存命中率 99.3–99.6% 与 jq 复算命令
+- 内置 25 项服务商预设与任意 OpenAI 兼容端点接入
 
 ## 适用场景
 
-- 在终端里让 agent 读代码、改代码并跑测试交付
-- 长会话下控制 token 成本与目标漂移
-- CI 中以无头模式运行单次提示或目标驱动任务
-- 手机遥控审批与多会话并发开发
+- 在终端让 agent 完成多步修复任务并获得验证闭环的交付报告
+- 长会话下控制模型成本（前缀缓存与 Token 账本）
+- 通过无头模式 -p/--stream-json 把 agent 集成进脚本与 CI
+- 用 /scout、/team 等命令做多代理并行开发与审查
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  面向编程智能体的终端运行时，把东方的星辰带给世界的每一个开发者。
-> L38: **天枢**是一个 TypeScript 编写的编程 agent 运行时，终端 TUI、桌面端和 VS Code 插件共用同一个内核。它在模型和真实世界之间加了一层**认知执行环境 CVM**（Cognitive Virtual 
-> L225: 内置 25 项服务商预设，会话内 `/model` 随时切换，也支持任意 OpenAI 兼容端点（Ollama、vLLM、one-api 中转等）。
+> L35: **天枢**是一个 TypeScript 编写的编程 agent 运行时，终端 TUI、桌面端和 VS Code 插件共用同一个内核。它在模型和真实世界之间加了一层**认知执行环境 CVM**（Cognitive Virtual 
+> L222: 内置 25 项服务商预设，会话内 `/model` 随时切换，也支持任意 OpenAI 兼容端点（Ollama、vLLM、one-api 中转等）。
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c31ad144085a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `49e74ea3fb44` · [字段定义](../../DATASET.md)*

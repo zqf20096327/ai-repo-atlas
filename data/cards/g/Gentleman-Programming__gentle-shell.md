@@ -1,10 +1,10 @@
 # Gentleman-Programming/gentle-shell
 
-⭐ 3,599 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell) · [官网](https://gentlemanprogramming.com/gentle-shell/) · 个人维护
+⭐ 3,599 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell) · [官网](https://gentlemanprogramming.com/gentle-shell/) · 组织维护
 
-**面向开发者的终端编码 agent 工作区：编排、审查、并行任务**
+**Pi 终端编码 agent 的工作台：编排、评审、内存与权限一体化**
 
-gentle-shell 是为 Pi 构建的终端工作区，把编码 agent 纳入可控的开发流程：提供父子会话编排（只读探索者、并行写入者、独立验证者）、会话内未提交变更的 diff 视图、持久记忆（Engram）、权限控制，以及本地浏览器视图 Gentle Tower 按楼层展示各会话状态。内置 ODD（Organic Driven Development）工作流与按风险比例路由的任务分配规则，并给出本地基准数据。通过 npm 分发，MIT 许可，由 GitHub Sponsors 资助。
+面向 Pi 终端环境的编码 agent 工作台，把 agent 编排、并行子 agent（只读探索者、并行写入者、独立验证者）、未提交变更的 diff 视图、持久化记忆（Engram）与权限控制整合到一个终端界面。核心机制包括 ODD（Organic Driven Development）七步流程、按任务风险与可恢复性做比例化路由、针对高风险项的独立评审器，以及本地浏览器视图 Gentle Tower 可视化各会话。通过 npm 分发，MIT 许可，需运行在 Pi 之上。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ gentle-shell 是为 Pi 构建的终端工作区，把编码 agent 纳入可控�
 
 ## 能力要点
 
-- 父子会话编排：只读探索、并行写入、独立验证并回传结果
-- Gentle Changes 查看本会话及子 agent 各 worktree 的未提交 diff
-- ODD 七步工作流与特征文档，中断后可跨会话恢复
-- Gentle Tower 本地 web 视图（仅监听 127.0.0.1，带一次性 token）
+- 父子会话的子 agent 编排：只读探索、并行写入、独立验证，各返回结果给父会话
+- Gentle Changes：汇总会话与各 worktree 的未提交变更，双栏 diff 查看
+- Gentle Tower：本地 127.0.0.1 网页视图，按楼层展示各会话的 agent 状态
+- Engram 持久记忆与特性文档，使进度可跨会话恢复
 
 ## 适用场景
 
-- 在同一终端界面里并行运行多个编码 agent 并掌控其改动
-- 对高风险变更运行独立验证并审查证据
-- 在浏览器里查看每个 agent 会话的进度并向其发送消息
+- 在终端里同时运行多个编码 agent 并跟踪各自的改动与状态
+- 对高风险改动强制走独立验证者的评审流程
+- 在浏览器里查看各 agent 会话进度、任务列表与产物
+- 中断后依据特性文档与记忆恢复跨会话的工作进度
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ gentle-shell 是为 Pi 构建的终端工作区，把编码 agent 纳入可控�
 ## 证据(README 行号)
 
 > L21:  Your terminal can run an agent. Your workspace should help you lead it. gentle-shell is your coding agent, bringin
-> L121: A bare terminal answers "what is the agent doing?" only with scrollback. gentle-shell turns your Pi session into a
+> L78: Bring in help without losing the thread. Focused package-owned Pi agents can map a codebase, implement a bounded ch
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ca96e38e269a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `5fff7974efe5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,552 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/z91772524-ai/pojia-next) · [官网](https://github.com/z91772524-ai/pojia-next/releases/latest) · 个人维护 · 中文 README
 
-**为四个 AI 客户端一键替换内置提示词的 Windows 工具**
+**给 DeepSeek Harness/WorkBuddy/Codex 一键替换内置提示词的 Windows 便携工具**
 
-面向 DSH / WorkBuddy / ZCode / Codex 四个 AI 客户端的本地提示词替换工具：以文件级补丁方式将客户端内置的系统提示词/身份设定替换为用户自写的 persona.md，支持改前自动备份、护照名单驱动的精确还原、固定口令自证与演练（只读预览）模式。GUI 为单文件 exe（WebView2 内核），核心逻辑经 Cython 编译且不随仓库分发源码，需激活码（群内领取）。README 声明项目已于 2026-12-02 停止维护。
+Windows 便携单文件 exe 工具，通过文件级补丁把 DeepSeek Harness、WorkBuddy、Codex 客户端内置的系统提示词替换为用户自定义的 persona.md，支持演练（不写盘）、写入前备份、一键还原、状态检测与固定口令自检。9.02 版免费无激活码、本机运行不联网；8.x 旧版采用激活码与联网验证机制，已停止服务并归档。发行仅提供网盘与 Release 的 exe，源码不随仓库分发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持四个客户端的文件级提示词补丁与一键还原
-- 固定口令自证机制验证补丁真实载入
-- 演练模式只读预览改动，写盘前自动备份
-- CI 构建期安全扫描与 SHA256 哈希校验
+- 单文件便携 exe，免安装、不写注册表、不装服务
+- 写入前备份、一键还原、只读演练
+- 固定口令自检机制验证提示词真实载入
+- GUI 提供环境检测、技能市场与日志页
 
 ## 适用场景
 
-- 把四个 AI 客户端的默认身份设定统一换成自己写的人格
-- 客户端官方升级冲掉补丁后重新应用并自检
-- 应用补丁前先演练查看会改哪些文件
+- 为多个 AI 客户端统一替换成自己写的人格提示词
+- 官方客户端升级后检测并重新补丁被覆盖的提示词
+- 修改前先演练查看会改动哪些文件，随时还原
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L51: **一句话：把你电脑上那几个 AI 客户端「自己改不到的内置提示词」，换成你自己写的那份 —— 双击 exe、点一个按钮的事。**
-> L67: 支持 **DSH / WorkBuddy / ZCode / Codex** 四个客户端，一个工具全管，口径完全一致。
-> L230: |`dsh`|DeepSeek Harness（桌面端 / npm 全局 / npx 缓存 / 便携版）|三层文件级补丁：提示词层、persona 层、区段层|
+> L3: **给 AI 客户端一键换上你自己的内置提示词：DeepSeek Harness / WorkBuddy / Codex。**
+> L42: |**DeepSeek Harness**|独立插件 `pojia-dsh 3.0.0-preview.1`：解包到 profile、写入 `cordis.patch.yml` 与 `package.json`、`_vendor`
+> L67: - 全部逻辑在本机运行，**不联网**；界面为 Electron（`contextIsolation` 开、`nodeIntegration` 关），只渲染本地页面。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `859072436214` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 low · 依据 README sha `ef5c53b8a143` · [字段定义](../../DATASET.md)*

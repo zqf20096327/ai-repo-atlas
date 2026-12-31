@@ -2,9 +2,9 @@
 
 ⭐ 333 · 推送 2026-12-30 · [GitHub](https://github.com/cssmagic/Awesome-AI) · 个人维护 · 中文 README
 
-**面向开发与创作人群的 AI 模型与工具资料清单**
+**面向 AI 使用者与开发者的模型、工具与学习资料策展清单**
 
-一份人工整理的 AI 资料索引，按大语言模型、AI 编程、AI 绘画/音频/视频、AI 网站与工具四类组织。每个条目附官网、网页应用入口、API 文档与定价链接，覆盖 OpenAI、Anthropic、Google、DeepSeek、智谱、Moonshot 及多家中国模型厂商，并提供模型成本对比、免费额度目录等周边工具链接，定期更新，供读者按需检索选用。
+以英文/中文双语维护的 Awesome 类资源清单，按 LLM、AI 编程、AI 图像/音频/视频、AI 网站与工具四类组织条目。每个条目给出官网、Web 应用、API 文档、定价页等链接，覆盖 OpenAI GPT、Claude、Gemini、DeepSeek、GLM、Kimi、Qwen、文心等模型家族，以及 Codex、Claude Code 等编程工具。为无安装或运行步骤，定位为查阅参考目录，作者声明定期更新。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按 LLM、AI 编程、AI 图音视频、AI 工具四类组织的目录结构
-- 条目附官网、网页应用、API 文档与定价链接
-- 收录国内外多家模型厂商及成本对比、免费额度目录等周边工具
+- 中英双语、按 LLM / AI 编码 / 多媒体生成 / 工具站四类组织的资源清单
+- 覆盖国内外主要模型家族的官网、API 文档与定价链接
+- 收录模型成本比较、免费额度目录等第三方评测与聚合工具
 
 ## 适用场景
 
-- 为项目选型时查找各家模型 API 文档与定价入口
-- 了解国内外主流 LLM 与 AI 编程工具的生态现状
-- 查找免费额度或试用 API 的目录资源
+- 查找某家模型服务的官网与 API 文档入口
+- 对比各家 API 定价与免费额度
+- 了解 AI 编程工具的使用方式与订阅方案
 
 ## 场景标签
 
@@ -37,7 +37,8 @@
 ## 证据(README 行号)
 
 > L5: A curated guide to using and building with AI, covering large language models (LLMs), AI coding, image generation, a
-> L17: ## Large Language Models
+> L9: > * Large Language Models
+> L15: > 💡 Bookmark this guide for reference. We update it regularly.
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `19005af08ab8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `af7a12cd8dcf` · [字段定义](../../DATASET.md)*

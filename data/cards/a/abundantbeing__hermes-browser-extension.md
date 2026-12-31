@@ -2,9 +2,9 @@
 
 ⭐ 1,980 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/abundantbeing/hermes-browser-extension) · 个人维护
 
-**连接本地 Hermes Agent 运行时的浏览器侧边栏扩展**
+**连接本地 Hermes Agent 运行时的浏览器侧边栏客户端扩展**
 
-由 Jon Komet 维护的社区扩展（MIT 许可），为 Nous Research 的 Hermes Agent 提供浏览器原生侧边栏客户端：读取当前网页上下文并发送给本地网关、Hermes Cloud 或自托管远程网关。支持 Bot Mode 多智能体群聊、文件附件、标签页截图、会话跟随（Steer/Queue/Stop）、项目会话管理、上下文压缩、推理力度调节、页面元素批注、朗读及 Hermes Control 标签页操作（Chromium 完整支持点击/输入，Firefox 仅限读取/打开/切换标签）。
+由社区成员 Jon Komet 维护的 Chromium/Firefox 扩展，为 Hermes Agent 运行时提供浏览器原生侧边栏界面：读取当前页面上下文、通过本地 gateway、Hermes Cloud 或自托管远程 gateway 三种方式接入，复用 Hermes 已配置的模型、工具、技能、会话、记忆与 MCP 服务器。支持多 agent 切换、群聊、文件附件预览、截图、页面标注评论、工具调用展示、会话跟随与上下文压缩。Firefox 上 Hermes Control 受限（可读页面/管理标签但不能点击输入）。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- Hermes Control 通过 debugger 会话让 agent 点击/输入/滚动标签页（Chromium 完整，Firefox 受限）
-- Bot Mode 多 agent 群聊与 agent 资料编辑
-- 本地网关、Hermes Cloud、自托管远程网关三种连接方式
-- 运行中会话的实时跟随与 Steer/Queue/Stop 控制
+- Chromium 侧边栏与 Firefox 侧栏双支持，Manifest V3
+- 三种连接方式：本地 gateway / Hermes Cloud / 自托管远程 gateway
+- 页面截图（区域/可见/整页拼接）与页面元素评论标注
+- 工具调用、思考过程、上下文窗口环与推理力度选择的可视化
 
 ## 适用场景
 
-- 在浏览器侧边栏直接与本地 Hermes Agent 对话并附带当前页面上下文
-- 让 Hermes Agent 代为操作网页标签页（点击、输入、导航）
-- 管理多个 agent 的群聊与项目会话
+- 在浏览器侧边栏直接与本地 Hermes Agent 会话并让 agent 操作页面
+- 让 agent 携带当前网页上下文回答问题
+- 管理多个 Hermes gateway 连接与多 agent 群聊
 
 ## 场景标签
 
-`聊天机器人` `浏览器自动化` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L33: Hermes Browser Extension is not a browser chatbot. It is a Chromium side panel or Firefox sidebar for the real Herm
 > L3: Browser-native side panel for Hermes Agent — connect active web context through a local gateway, Hermes Cloud, or a 
-> L31: Hermes Browser Extension is not a browser chatbot. It is a Chromium side panel or Firefox sidebar for the real Herm
-> L68: - Node.js 20+ to build the Chromium extension from source. `npm run build:firefox` is for local/dev Firefox builds 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d87a2ab1a9ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `36b66ff9ea17` · [字段定义](../../DATASET.md)*

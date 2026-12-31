@@ -2,9 +2,9 @@
 
 ⭐ 1,301 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/test-zeus-ai/testzeus-hercules) · [官网](https://testzeus.com/hercules) · 组织维护
 
-**开源 QA 测试 agent：自然语言步骤驱动真实浏览器完成端到端验证**
+**面向开发者与测试者的开源 QA 测试 agent：自然语言跑端到端测试**
 
-TestZeus 出品的开源 QA 引擎：用户以纯语言或 JSON/Gherkin 编写测试步骤，Hercules 在本机真实 Chromium 浏览器中逐步执行，语言模型读取步骤决定点击与操作，代码执行动作并校验结果，每步输出截图与证据。支持 UI、API、数据库只读查询、移动端（Appium/BrowserStack 等）、无障碍与视觉检查及探索性测试。提供命令行、本地 Tester UI 与 MCP 接入编码 agent 三种使用方式，输出 junit.xml/run.json 供 CI 使用。需 Python 3.13+ 与模型端点。
+TestZeus 开发的开源 QA 引擎：用户以自然语言或 JSON/Gherkin 编写测试步骤，模型读取步骤并决定点击什么，代码在本地真实 Chromium 中执行动作并核对结果，每步附截图与证据。支持命令行、本地 Tester UI 两种运行方式，并可通过 MCP 接入 Claude Code、Codex、Cursor 等编码 agent。覆盖 Web UI、API、数据库只读查询、移动端（Appium/设备云）、无障碍与视觉检查及探索性测试。需 Python 3.13+ 与模型端点，本地模型路径要求 16GB 以上内存。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@ TestZeus 出品的开源 QA 引擎：用户以纯语言或 JSON/Gherkin 编写�
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 自然语言测试步骤在真实浏览器中执行，每步留存截图证据
-- 通过 OpenAI 兼容 API 接入任意端点（本地 Ollama/llama.cpp/vLLM 或托管服务）
-- 支持 CLI、Tester UI 与 MCP 三种使用方式，可被 Claude Code/Codex/Cursor 等调用
-- 覆盖 UI、API、数据库、移动端、无障碍与视觉验证
+- 自然语言测试步骤在真实浏览器中执行，输出逐步截图与证据
+- 三种使用方式：CLI（junit.xml/退出码进 CI）、Tester UI、经 MCP 由编码 agent 调用
+- 通过 OpenAI chat-completions API 兼容任意端点：本地 Ollama/llama.cpp/vLLM、OpenRouter、LiteLLM 代理
+- 覆盖 Web/API/数据库/移动端/无障碍/视觉/探索性测试，支持 BrowserStack 等测试云与自托管 Hearth 农场
 
 ## 适用场景
 
-- 不写选择器就能给 Web 应用做端到端测试
-- 让编码 agent 在改完代码后自动跑真实浏览器验证
-- 把测试结果以 junit.xml/exit code 集成进 CI 流水线
-- 对 API 和数据库做结构化断言检查
+- 为 Web 应用编写无需选择器的端到端测试并在 CI 中运行
+- 让编码 agent 在改完代码后自动跑一轮真实浏览器测试
+- 用 OpenAPI 导入生成 API 测试用例并校验状态码与 JSON Schema
+- 在模拟手机或 Appium 上测移动端 Web 与原生应用
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ TestZeus 出品的开源 QA 引擎：用户以纯语言或 JSON/Gherkin 编写�
 ## 证据(README 行号)
 
 > L10: Hercules is an open-source QA engine by TestZeus. You write test steps in plain
-> L13: read the steps and decide what to click; code carries out the actions and checks the
-> L62: - **Coding agents**: Claude Code, Codex, Cursor, GitHub Copilot and Gemini CLI call Hercules over MCP. The agent
+> L16: It is for developers and testers who want end-to-end tests without writing selectors,
+> L212: - **Web UIs**: clicks, typing, selects, checkboxes, hover, keys, waits, navigation;
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `e40e35ed594e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `d00062512796` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # cookiy-ai/user-research-skill
 
-⭐ 1,523 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/cookiy-ai/user-research-skill) · [官网](https://cookiy.ai) · 组织维护
+⭐ 1,523 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/cookiy-ai/user-research-skill) · [官网](https://cookiy.ai) · 组织维护 · 中文 README
 
-**让 AI agent 直接开展用户研究的技能：访谈、调研、招募**
+**在 AI agent 内做用户研究的技能：访谈、招募与问卷**
 
-Cookiy Labs 出品的 MIT 开源技能，安装到 Claude Code/Codex/Cursor 等 agent 中运行定性与定量用户研究：检索 1M Voices 公开访谈库（无需账号或 API key）、生成研究计划与访谈提纲、用 AI 人设做试点访谈、招募真实受访者并主持并行访谈、执行多语言分支问卷并输出可对照录音与逐字稿的研究报告。配合 Cookiy 网页端查看与分享同一研究；真实受访者服务需连接 Cookiy 账号。
+Cookiy Labs 提供的开源 MIT 技能，安装在 Claude、Codex、Cursor 等 AI agent 中运行端到端用户研究：检索 1M Voices 公共访谈库（无需账号或 API key）、生成研究计划与访谈指南、用 AI 人格做预演访谈、招募真实参与者并由 Cookiy 主持 AI 访谈，再以多语言问卷量化发现。云端部分（招募、主持访谈、报告）需连接 Cookiy 服务；本地检索功能无需安装即可用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Cookiy Labs 出品的 MIT 开源技能，安装到 Claude Code/Codex/Cursor 等 
 
 ## 能力要点
 
-- 检索 1M Voices 公开访谈库，无需登录或 API key
-- 从研究计划、筛选问卷到访谈提纲的设计流程
-- AI 主持真实受访者访谈并生成可溯源的研究报告
-- 支持分支逻辑的多语言定量问卷
+- 1M Voices 公共访谈库检索，无需登录或 API key
+- AI 人格预演访谈（synthetic interviews）用于测试指南
+- 招募真实参与者并并行主持 AI 访谈，报告可对照逐字稿与录音
+- 多语言问卷支持基于先前答案的分支问题
 
 ## 适用场景
 
-- 理解用户在引导流程后流失的原因
-- 访谈最近切换开发工具的开发者并获取记录
-- 对 200 名用户做功能满意度调查并按题统计
+- 我想理解用户在 onboarding 后流失的原因
+- 我要访谈最近切换 CI/CD 工具的开发者
+- 我需要对 200 名用户做功能满意度问卷
 
 ## 场景标签
 
- · 领域:用户研究/市场调研
+ · 领域:用户研究/UX 研究工具
 
 ## 证据(README 行号)
 
 > L39: **User Research by Cookiy Labs** is an open-source, MIT-licensed skill for running **qualitative interviews and qua
 > L43: **Need answers from your own audience?** Connect to Cookiy to put that plan into action. Recruit real participants 
-> L5: Search 1M Voices, a public library of interviews with people around the world. Plan a study, recruit participants, a
+> L53: |**Pilot**|Synthetic interviews|Test the guide with AI personas and refine your questions before recruiting real pe
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `26e290a4cd28` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `712ad9ae4304` · [字段定义](../../DATASET.md)*

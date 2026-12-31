@@ -2,9 +2,9 @@
 
 ⭐ 335 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/huggingface/hf-mcp-server) · [官网](https://huggingface.co/mcp) · 组织维护
 
-**将 LLM 客户端接入 Hugging Face Hub 的官方 MCP 服务器**
+**将 LLM 客户端接入 HF Hub 与 Gradio 应用的官方 MCP 服务器**
 
-Hugging Face 官方 MCP Server，让 Claude Desktop/Code、Gemini CLI、VSCode、Cursor 等 MCP 客户端连接 Hugging Face Hub 与 Gradio 应用。支持 STDIO 与 StreamableHTTP 两种传输，工具按 token 权限自动启用（匿名只读，认证 token 可写、建仓、运行 Jobs/Sandbox）；提供 bouquet 工具集配置（如 53 个类型化函数的 PTC 档），本地可用 npx 或 docker 运行，附带管理 Web 界面展示服务器状态、Skills/Events 活动指标，支持环境变量配置超时、主机白名单等。
+Hugging Face 官方 MCP Server，把 LLM 客户端连接到 Hugging Face Hub 与数千个 Gradio AI 应用。提供 Hub API 与搜索端点的 MCP 实现，支持 STDIO 与 StreamableHTTP 两种传输；工具按 token 权限自动启用（匿名只读发现，认证后获得写入、仓库创建与 Jobs/Sandbox 工具），提供 openai 与 ptc（53 个类型化函数）等 bouquet 配置，并带 /metrics 管理界面、Skills/Events 活动面板与 MCP Events 接口。可通过 Claude Desktop、Claude Code、Gemini CLI、VSCode、Cursor 等客户端安装，也可 npx 或 docker 本地运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Hugging Face 官方 MCP Server，让 Claude Desktop/Code、Gemini CLI、VSCode�
 
 ## 能力要点
 
-- 官方支持 Claude Desktop、Claude Code、Gemini CLI、VSCode、Cursor 接入
-- STDIO 与 StreamableHTTP（Stateless JSON）双传输，默认端口 3000
-- 工具按 token 权限与作用域自动启用，?bouquet=ptc 提供 53 个类型化函数
-- 管理界面提供 /metrics 状态与 MCP 方法指标、MCP Events（SEP-3415）轮询接口
+- 支持 STDIO 与 StreamableHTTP（无状态 JSON 模式）两种传输
+- 工具按 token 权限/scope 自动启用，匿名只读
+- ?bouquet=ptc 提供 53 个类型化函数的程序化工具调用工具集
+- 内置 /metrics 管理界面与 Skills/Events 活动面板
 
 ## 适用场景
 
-- 在 Claude Code 或 Cursor 中搜索和读取 Hugging Face Hub 上的模型与数据集
-- 通过认证 token 在对话中创建仓库、部署 Space、管理 Jobs
-- 本地 docker 部署 MCP 服务器供团队 HTTP 客户端接入
+- 在 Claude Desktop/Code 等客户端中读写 Hugging Face Hub 仓库
+- 让 LLM 客户端发现并调用 Gradio Spaces 应用
+- 本地部署 MCP 服务器并按 token 权限控制工具可见性
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:LLM 基础设施/MCP 工具接入
 
 ## 证据(README 行号)
 
+> L1: # Hugging Face Official MCP Server
 > L3: Welcome to the official Hugging Face MCP Server 🤗. Connect your LLM to the Hugging Face Hub and thousands of Gradio 
-> L69: Once installed, built-in tools are automatically enabled based on your token's permissions and scopes (anonymous ca
-> L85: The following transports are supported:
+> L84:  - (`/mcp`) MCP Implementations of Hub API and Search endpoints for integration with MCP Servers.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3c82222fe0ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0ba4a66d8fe8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 5,239 · C++ · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/0xShug0/audio.cpp) · 个人维护
 
-**纯 C++ 本地音频模型推理引擎：无需 Python 即可运行**
+**纯 C++ 本地音频推理引擎：统一运行 TTS/ASR/音乐生成等模型**
 
-基于 ggml 的 C++ 音频推理框架，通过统一的 CLI 与 server API 在本地运行 TTS、ASR、音乐生成、语音克隆、转换、分离、VAD 等任务，收录 191 个模型家族、287+ 变体，模型以 GGUF 包分发。内置 WebUI（Studio/Arena/字幕生成等应用）。支持 CPU 与 CUDA、HIP/ROCm、Vulkan、Metal、WebGPU、SYCL 后端，覆盖 Windows/Linux/macOS。限制：v0.9.10-preview 阶段模型接口与配置可能变动，稳定接口需停留在 v0.9.9；模型权重保留原发布许可。
+基于 ggml 构建的音频推理框架，为本地音频模型提供共享原生运行时，无 Python 依赖。通过统一 CLI 与 server API 运行 191 个音频模型家族、287+ 变体，覆盖 TTS、语音克隆、ASR、音乐生成、声音转换、源分离、对齐等任务。支持 CUDA、HIP/ROCm、Vulkan、Metal、WebGPU、SYCL 与 CPU 后端，提供内置 WebUI（Studio、Arena、字幕等应用）、GGUF 打包与 LoRA 加载。模型权重保留原许可，与本产品许可分离；当前为 v0.9.10-preview，接口可能变动。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
 - 191 个音频模型家族、287+ 变体，统一 CLI 与 server API 调用
-- 多后端：CUDA、HIP/ROCm、Vulkan、Metal、WebGPU、SYCL、CPU
-- WebUI 含 Studio、Arena、字幕生成、增强降噪等应用
-- GGUF 量化包（Q8 实测峰值显存降低 37%）与 LoRA 适配器加载
+- 多后端支持：CUDA/HIP/Vulkan/Metal/WebGPU/SYCL/CPU，无 Python 依赖
+- 内置 WebUI：语音生成、模型对比、模型与声音库管理、字幕应用
+- 支持 GGUF 打包、流式推理与 LoRA 适配器加载
 
 ## 适用场景
 
-- 在本地离线运行 TTS 语音合成与语音克隆
-- 批量转录多语言语音（TinyASR 支持 23 种语言）
-- 从文本提示生成音乐或分离歌曲音轨
-- 在无 Python 环境的服务器上部署音频推理服务
+- 本地运行 TTS、语音克隆与多语言语音识别
+- 从文本提示生成音乐与音效
+- 跨 NVIDIA/AMD/Apple Silicon/CPU 机器部署音频推理服务
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L5: `audio.cpp` is a high-performance C++ audio inference framework built on top of `ggml`, designed to make modern loca
 > L36: ⭐ **191 audio model families and 287+ variants.** Run TTS, ASR, music generation, voice cloning, conversion, separa
+> L42: ⭐ **Portability.** A native `ggml` runtime supporting CUDA, HIP/ROCm, Vulkan, Metal, WebGPU, SYCL, and CPU through 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `3a0a7888bd75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b0ba16e2dea3` · [字段定义](../../DATASET.md)*

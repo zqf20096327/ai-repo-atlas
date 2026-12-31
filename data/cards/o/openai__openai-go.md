@@ -2,9 +2,9 @@
 
 ⭐ 3,582 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/openai/openai-go) · 组织维护
 
-**Go 语言官方 SDK：在 Go 应用中访问 OpenAI REST API**
+**Go 应用的 OpenAI API 官方 SDK：接入 Responses/Realtime 等接口**
 
-OpenAI 官方维护的 Go 语言库，封装 REST API 的访问。安装方式为 go get 导入 GitHub 模块（当前主版本 v4，要求 Go 1.26 及以上，HTTP/2 安全修复需特定补丁版本）。README 展示 Responses API 的文本生成、多轮对话、Conversations、流式输出、工具调用、结构化输出（JSON 解码）、Responses WebSocket 连接（lane 分流、恢复、compaction）以及 Realtime WebSocket 会话等用法。完整 API 列表见 api.md。
+OpenAI 官方 Go 语言库，供 Go 应用调用 OpenAI REST API。覆盖 Responses API 文本生成、多轮对话、流式输出、工具调用与结构化输出，支持 Responses WebSocket 连接（lane 分流、增量累积快照、恢复机制、compaction）及 Realtime WebSocket 会话。要求 Go 1.26 及以上，通过 go get 安装，v4 含少量破坏性变更并附迁移指南。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ OpenAI 官方维护的 Go 语言库，封装 REST API 的访问。安装方式�
 
 ## 能力要点
 
-- 官方 Go 库，提供 OpenAI REST API 的类型化访问
-- 支持 Responses API：流式输出、工具调用、结构化输出
-- 支持 Responses 与 Realtime 的 WebSocket 连接（lane/恢复/compaction 机制）
-- 旧 Go 版本提供 SDK v3 钉版方案
+- 官方 Go SDK，支持 Responses API 文本生成与多轮对话
+- 流式输出、工具调用与结构化输出示例
+- Responses WebSocket：lane 并发、增量快照与恢复机制
+- Realtime WebSocket 会话接入
 
 ## 适用场景
 
-- 在 Go 服务端调用 OpenAI 模型生成文本
-- 构建多轮对话与工具调用应用
-- 实现流式响应的实时 UI
-- 使用 Realtime WebSocket 建立实时会话
+- 在 Go 服务端接入 OpenAI 生成文本或结构化数据
+- 构建基于工具调用的 agent 应用
+- 用 WebSocket 建立长连接的多轮流式对话
 
 ## 场景标签
 
- · 领域:LLM 基础设施/SDK
+ · 领域:LLM 基础设施/API 接入
 
 ## 证据(README 行号)
 
+> L1: # OpenAI Go API Library
 > L5: The OpenAI Go library provides convenient access to the OpenAI REST API
-> L45: The full API of this library can be found in api.md.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9730fbfafc15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `49b541822669` · [字段定义](../../DATASET.md)*

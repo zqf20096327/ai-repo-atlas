@@ -2,9 +2,9 @@
 
 ⭐ 382 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/zach0028/oxil) · [官网](https://oxil.dev) · 个人维护
 
-**给 Mac 用户的 Apple Silicon 本地 LLM 推理引擎**
+**Apple Silicon 本地 LLM 推理引擎：Mac 离线跑编码 Agent**
 
-面向 Apple Silicon（M1–M6）Mac 的本地 LLM 推理引擎，以纯 Rust 实现并使用 Direct Metal 4 后端，支持 MLX safetensors、自有 FITQ/LDLQ 格式、FP8 safetensors 与零拷贝 GGUF v3 加载。针对长上下文编码 agent 场景提供 KV 缓存压缩、SSD 分层 MoE 卸载、MTP 投机解码、HotSessionPool 多 agent 批处理，并内置基于 Apple Neural Engine 的本地语音听写（14 种语言）。提供 OpenAI 兼容 API 服务器、CLI 与基准评测工具，需 Apple Silicon Mac 本机运行。
+用 Rust 与 Direct Metal 4 编写的本地 LLM 推理引擎，读取 MLX safetensors、OXIL FITQ、FP8 与零拷贝 GGUF v3 格式模型，在 M1–M6 芯片的 Mac 上离线运行。针对长上下文编码 Agent 场景提供 HotSession 会话池、SSD 分层恢复、连续批处理与 MTP 投机解码，另含基于 Apple Neural Engine 的本地语音听写（oxil voice）与 notch 遥测 HUD。README 提供基准数据表，通过 brew 或源码安装，无安装包之外的运行时依赖声明。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Direct Metal 4 通用引擎支持 MLX、FITQ、FP8 与零拷贝 GGUF v3（19 种 GGML 量化类型）
-- HYPREX SSD 分层 MoE 卸载：95B MXFP4（57 GiB）可在 16.7 GiB RAM 中运行
-- 内置 OXIL Voice：Cohere Transcribe 2.0 Nano 跑在 Apple Neural Engine 的本地听写，支持 14 种语言
-- LoRA 适配器运行时加载（--adapter）与 oxil bench 基准评测/榜单提交
+- 支持 MLX、FITQ、FP8、GGUF v3 多种模型格式与 19 种 GGML 量化类型
+- HotSession 会话池支持 500K–1M 上下文的快速恢复与多 Agent 批处理
+- oxil voice 在 Apple Neural Engine 上做 14 语言本地听写
+- 提供 oxil bench --eval 提交社区基准到在线排行榜
 
 ## 适用场景
 
-- 在 64 GB MacBook 上本地运行长上下文编码 agent（OpenCode、Claude Code）
-- 在小内存 Mac 上通过 SSD 卸载运行大参数量 MoE 模型
-- 本地低延迟语音听写，与本地 LLM 同时运行且不占 GPU
-- 用 oxil bench 提交自己的 Mac 基准结果到榜单
+- 在 64 GB MacBook 上本地运行长上下文编码 Agent（如 Claude Code）
+- 离线环境部署本地 LLM 推理服务
+- 在 16–48 GB 内存 Mac 上运行量化大模型
+- Mac 本地语音听写转写
 
 ## 场景标签
 
-`推理引擎` `模型量化` `模型评测` · 领域:评测与运维
+`推理引擎` `模型量化` `语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L1: OXIL — Low-level LLM engine pushing Apple Silicon to its limits.
-> L5:  Pure Rust + Direct Metal 4 · MLX, OXIL FITQ &amp; Zero-Copy GGUF v3.
-> L33: > **Current scope (`v0.3.12` — OXIL Voice on Apple Neural Engine + Native Qwen 4 GGUF v3 + Gemma 4 + LoRA `oxil_zap
+> L31: **OXIL** addresses all three natively on Apple Silicon: **`114-189 tok/s`** lossless Qwen4 coding & batched decode,
+> L33: > **Current scope (`v0.3.13` — Universal HotSession + Qwen4 HYPREX Async Overlap + Inkling 2 Direct Metal + Oh My P
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f433bc4cc9f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bac403d19a47` · [字段定义](../../DATASET.md)*

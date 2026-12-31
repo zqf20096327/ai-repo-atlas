@@ -1,10 +1,10 @@
 # mybigday/llama.rn
 
-⭐ 1,095 · C · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mybigday/llama.rn) · 组织维护
+⭐ 1,095 · C · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mybigday/llama.rn) · 个人维护
 
-**React Native 开发者接入 llama.cpp 在设备端运行 LLM 的绑定库**
+**React Native 开发者在移动端本地运行 llama.cpp 推理的绑定库**
 
-llama.cpp 的 React Native 绑定，使 iOS/Android 应用在设备端运行 LLM 推理。API 对齐 llama.cpp server 接口（completion、tokenize、embedding、rerank 等），支持 Metal（iOS）与 Hexagon NPU/OpenCL（Android）加速、多模态（视觉/音频/视频、ASR、实验性 TTS）、基于 Jinja 模板的工具调用、GBNF/JSON Schema 语法约束输出、槽位式并行解码与投机解码。v0.10 起要求 React Native 新架构，预编译产物通过 postinstall 下载并做 SHA-256 校验，亦可选择从源码构建。
+将 llama.cpp 以 React Native 绑定形式接入 iOS/Android 应用，在设备端执行 LLM 推理。API 参照 llama.cpp 的 server.cpp 设计，提供 completion、tokenize、embedding、rerank 等方法；支持 Metal（iOS）与 OpenCL/Hexagon NPU（Android）加速、多模态视觉/音频输入、语音转文本、实验性端侧 TTS、基于槽位的并行解码、Jinja 模板工具调用与 GBNF/JSON Schema 约束输出。v0.10 起要求 React Native New Architecture；默认下载预构建原生库，也可配置从源码编译。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@ llama.cpp 的 React Native 绑定，使 iOS/Android 应用在设备端运行 LLM
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- API 设计对齐 llama.cpp server.cpp（completion/tokenize/embedding/rerank）
-- Metal（iOS）、OpenCL 与 Hexagon NPU（Android）设备端加速
-- 多模态支持：图像/音频/视频输入、ASR、实验性 TTS 与参考音频声音克隆
-- GBNF/JSON Schema 语法采样与槽位并行解码、自动队列管理
+- iOS Metal 与 Android OpenCL/Hexagon NPU 端侧推理加速
+- 多模态支持：图像/音频输入、ASR 转写与视频帧处理
+- 基于槽位的并行解码，自动队列管理
+- GBNF/JSON Schema 约束生成与通用工具调用
 
 ## 适用场景
 
-- 在 React Native 应用中离线运行 GGUF 大语言模型
-- 在移动端实现语音转文字或图像理解功能
-- 需要移动设备端结构化输出与工具调用的本地推理
+- 在 iOS/Android 应用中离线运行 GGUF 模型对话
+- 移动端实现图像理解与语音转文本功能
+- 在手机上利用 GPU/NPU 加速本地推理
+- React Native 应用中构建结构化输出的本地 LLM 功能
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `多模态` `语音识别` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7: React Native binding of llama.cpp - LLM inference in C/C++
-> L11: - **GPU/NPU Acceleration**: Metal (iOS), Hexagon NPU (Android, Experimental) for on-device inference
-> L117: The binding's design inspired by server.cpp example in llama.cpp:
+> L19: > **Starting with v0.10**, `llama.rn` requires React Native's **New Architecture**.
+> L304: llama.rn supports slot-based parallel request processing for concurrent completion requests, enabling multiple pro
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `56e963fce2b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1fb171054a1f` · [字段定义](../../DATASET.md)*

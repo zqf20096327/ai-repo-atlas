@@ -2,9 +2,9 @@
 
 ⭐ 327 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mrwogu/promptscript) · [官网](https://getpromptscript.dev/) · 个人维护
 
-**为团队统一编写并编译各 AI 编码工具的规则文件**
+**企业 AI 编码助手的 Prompt-as-Code 编译器与规则管理工具**
 
-PromptScript 是一个开源编译器：用 `.prs` 源文件与 `promptscript.yaml` 定义指令、技能、agents、MCP 服务器、hooks 与策略，经继承/导入解析、语言与能力校验后，编译成 Claude Code、GitHub Copilot、Cursor 等 50 个目标工具各自的原生规则文件。提供 `prs` CLI（init/validate/compile/skills/explain），远程依赖以 lockfile 固定，支持企业到项目的分层组合，目标不支持的能力被省略而非近似。
+PromptScript 是一个针对 AI 编码代理规则的开源编译器：用 .prs 源文件定义指令、项目规范、限制、技能、代理、MCP 服务器、钩子与工作流，通过 promptscript.yaml 配置目标平台与策略，编译出各工具原生文件（如 CLAUDE.md、copilot-instructions.md、.cursor/rules 等 50+ 目标）。支持继承/组合（@inherit/@use/@extend/@override）、CI 校验、确定性输出、lockfile 固定远程依赖与 vendor 离线模式。面向个人开发者到平台团队的多仓库标准分发场景。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ PromptScript 是一个开源编译器：用 `.prs` 源文件与 `promptscript.ya
 
 ## 能力要点
 
-- 一份源文件编译为 50 个 AI 工具的原生规则文件
+- 单一 .prs 源编译为 50+ AI 工具的原生规则文件
 - @inherit/@use/@extend/@override 分层组合与确定性合并
-- 远程技能与依赖以 lockfile 固定，支持离线 vendor 模式
-- 模型别名统一映射到各目标工具的命名格式
+- 远程依赖以 lockfile 固定 commit 与完整性数据，支持离线 vendor 模式
+- 模型名别名映射（如 opus 写成各目标所需名称）
 
 ## 适用场景
 
-- 团队同时使用多个 AI 编码工具时统一维护规则源
-- 平台团队通过继承向数百个仓库下发编码规范
-- 在 CI 中校验 AI 规则变更并评审生成 diff
-- 以版本化方式复用组织内的 agent skills
+- 团队在多个 AI 编码工具间维护同一份规则而不漂移
+- 平台团队通过继承层向数百个仓库分发组织标准
+- 在 CI 中校验并评审代理规则的变更 diff
+- 版本化导入和共享 skills（如安全审查技能包）
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `65307bedf88e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ba5348c884a1` · [字段定义](../../DATASET.md)*

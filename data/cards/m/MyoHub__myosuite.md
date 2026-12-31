@@ -2,9 +2,9 @@
 
 ⭐ 1,345 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/MyoHub/myosuite) · [官网](https://www.myosuite.org) · 组织维护
 
-**基于 MuJoCo 的肌肉骨骼 RL 环境套件，服务运动控制研究**
+**基于 MuJoCo 的肌肉骨骼强化学习环境套件**
 
-以 MuJoCo 物理引擎模拟肌肉骨骼模型，并封装为 Gymnasium API 的环境与任务集合，覆盖肘、指、手、臂、腿与全身等部位，含 Baoding、Relocate 等 MyoChallenge 任务。同一 env_id 支持 CPU（Gymnasium/Stable-Baselines3）与 GPU（mjlab/MJX）两种后端；运动噪声、疲劳、肌肉减少症等肌肉状态以 wrapper 形式施加。附带预训练策略检查点、训练脚本与教程 notebook，面向生物力学、神经科学与机器学习方向的研究者。
+用 MuJoCo 物理引擎模拟肌肉骨骼模型、并以 Gymnasium API 封装的环境与任务集合，面向生物力学、神经科学、机器学习、运动医学与康复领域的研究者。提供从手指/肘部控制、手部灵巧操作到全身运动跟踪的任务列表，支持 CPU（Stable-Baselines3 的 PPO/SAC/TD3）与 mjlab/MuJoCo Warp GPU 并行训练两种后端，同一 env_id 可跨后端运行；提供运动噪声、疲劳、肌少症等肌肉状态 wrapper 与预训练策略检查点，安装要求 Python 3.10–3.14。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 同一 env_id 跨 CPU 与 GPU 后端的肌肉骨骼环境
-- 肌肉状态（噪声/疲劳/肌肉减少症/传入神经再生）作为 wrapper 特征
-- MyoChallenge 全套任务以 Gymnasium 环境提供
-- Hugging Face 上的默认预训练策略与教程
+- 以 Gymnasium API 封装的肌肉骨骼环境与任务集合，支持按 ID 注册与检索
+- CPU（Gymnasium + SB3）与 GPU（mjlab/MuJoCo Warp）双后端，共享同一 env_id
+- 疲劳、肌少症、运动噪声、传入神经再生等肌肉状态以 wrapper 形式提供
+- 提供 Hugging Face 上的默认训练策略检查点与系列教程 notebook
 
 ## 适用场景
 
-- 训练和评估肌肉骨骼运动控制的 RL 策略
-- 模拟疲劳、运动噪声等神经肌肉条件做研究实验
-- 生物力学与康复方向的肌肉骨骼仿真教学
+- 训练和评估肌肉骨骼运动控制的强化学习策略
+- 在带疲劳/噪声等条件的变体环境中对比基线表现
+- 生物力学或康复研究中模拟外骨骼与假肢控制任务
 
 ## 场景标签
 
-`教程课程` `模型训练` `强化学习` · 领域:学习与行业
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L11: **MyoSuite** is a collection of musculoskeletal environments and tasks simulated with the MuJoCo physics engine. It
-> L21: - **One task, several backends.** The same `env_id` runs on your **CPU** through the standard Gymnasium interface (
-> L71: env = make_env("myoElbowPose1D6MRandom-v0")
+> L104: from stable_baselines3 import PPO
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `333a2d17444d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `dc814a437045` · [字段定义](../../DATASET.md)*

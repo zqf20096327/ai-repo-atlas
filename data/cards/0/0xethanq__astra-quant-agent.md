@@ -2,15 +2,15 @@
 
 ⭐ 436 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/0xethanq/astra-quant-agent) · [官网](https://okx.astraquant.top) · 个人维护 · 中文 README
 
-**自托管 OKX 永续合约交易终端：AI 审核信号并风控执行**
+**自托管 OKX 永续合约交易终端：AI 交易模型审查、风控与只读面板**
 
-面向量化交易者的自托管终端，覆盖 OKX 永续合约流程：定义策略设置与风控限额后，由 LLM 审核候选信号（批准/降低风险/否决），经风险检查后路由到交易所，全程在只读仪表盘上可追踪。提供 FastAPI 后端与 Vue 3 前端，Docker Compose 部署；含 8 标签策略配置、多席位 Model Council 审核、62 项风控参数、回测与影子运行、交易后复盘。另提供无需部署的公开只读站点。新装默认暂停开仓，OKX 凭证仅限读+合约交易权限。
+面向 OKX 永续合约的自托管交易系统，由三个部分构成：定时评估持仓的交易模型（可选多席位 council）、校验入场/止损/止盈价格、杠杆、敞口与日内亏损的执行层，以及用于核对决策、订单与成交的 Admin Agent。提供只读公共面板与 Docker Compose 自部署两条路径；Agent 对话不能直接下单，新安装默认暂停入场，执行为 fail-closed。技术栈为 FastAPI 后端与 Vue 3 前端，需要 Docker、Compose v2 与宿主机 Python 3.14 运行安装向导。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- AI 审核候选信号：批准/降低风险/否决，附决策记录与拒绝原因追踪
-- Model Council 多席位审核（Macro/Tech/Risk/CIO），每席位绑定模型并可回退主模型
-- 62 项风控参数与冲突检查，新装默认暂停开仓，API Key 仅限读+交易权限
-- 本地历史回放、样本外检验（Deflated Sharpe、CSCV PBO）与实盘-回放一致性审计
+- Admin Agent 核对持仓、模型调用、决策与版本差异，但不能直接开平仓
+- 执行层强制检查入场顺序、止损止盈、杠杆、敞口与日内亏损
+- 5 视图 Strategy Center 支持克隆策略版本、零 token 预检与影子评估
+- 只读公共面板无需 API key 即可浏览 AI 决策与交易台账
 
 ## 适用场景
 
-- 自托管运行 OKX 永续合约策略并让 AI 参与信号审核
-- 在只读公开仪表盘上追踪信号到成交的全过程
-- 对策略做回测、样本外检验与影子运行后再实盘
+- 自托管部署后追踪 AI 交易信号、风控拦截与订单执行全过程
+- 通过回放对比不同决策周期对订单与模型成本的影响
+- 无需接入交易所账户先浏览公共面板了解风控与复盘逻辑
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7: A self-hosted terminal for OKX perpetuals. Define the setup and risk limits, let AI review candidates, and inspect w
-> L27: Take **VWAP reclaim**. The 4h trend sets the direction. A 15m close back across the volume-weighted average on elev
-> L42: 1. **AI Assistant (`/admin/agent`)**: Inspects live positions, recent order-funnel rejections, operational insights
+> L7: AstraQuant is a self-hosted system for OKX perpetual futures. A trading model evaluates the portfolio on a schedule,
+> L148: For interactive exchange queries or order execution inside **Claude Code**, **Cursor**, **Codex**, or **Windsurf**
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `af749b166edb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `8380f63740ce` · [字段定义](../../DATASET.md)*

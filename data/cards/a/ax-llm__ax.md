@@ -2,9 +2,9 @@
 
 ⭐ 3,017 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ax-llm/ax) · [官网](http://axllm.dev) · 组织维护
 
-**多语言 LLM 应用编程框架：签名式结构化生成与 Agent**
+**面向多语言开发者的 LLM 编程框架（DSPy 的 TypeScript 实现）**
 
-TypeScript 优先的 LLM 编程模型，提供签名字符串 DSL 与 f() 构建器的类型化结构化生成、带检查点与记忆的 Agent、GEPA 等指令优化器、类型化程序图 Flows。同一核心编译生成 Python、Java、C++、Go、Rust 库。通过部署配置切换 provider，覆盖结构化抽取、工具调用（ReAct）、多模态、批量与实时音频路径。面向使用 TypeScript 等语言构建 LLM 应用的开发者。C++ 为源码构建，其余语言经各包管理器分发。
+Ax 提供一套统一的编程模型，用 Signatures（字符串 DSL、f() 构建器或 Standard Schema v1 验证器）声明类型化结构化生成，并覆盖 Agents（上下文预算、检查点、内存、技能、委派）、GEPA 优化器、few-shot 引导与类型化程序图 Flows。TypeScript 版为源实现，编译生成 Python、Java、C++、Go、Rust 库。通过部署配置名切换 provider，流式输出为默认路径。安装以各语言包管理器发布为主，C++ 端口需 CMake 源码构建。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@ TypeScript 优先的 LLM 编程模型，提供签名字符串 DSL 与 f() 构建
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 签名 DSL 与 Standard Schema v1（Zod/Valibot/ArkType）校验接入同一重试管线
-- 同一核心编译为 TypeScript/Python/Java/C++/Go/Rust 多语言库
-- Agent 支持上下文预算、检查点回放、技能与委派；AxAgent 三阶段 RLM 循环
-- ax-improve 技能配合 Codex/Claude Code 修复 agent 并保存回归测试
+- Signatures 类型化结构化生成，兼容 Zod/Valibot/ArkType
+- Agents 运行时含检查点、动作日志回放、内存与技能
+- GEPA 优化器与 few-shot 引导生成可移植优化产物
+- 同一语义核心编译为 TypeScript/Python/Java/C++/Go/Rust 库
 
 ## 适用场景
 
-- 用类型化签名做结构化信息抽取而免手写 prompt 工程
-- 构建带工具调用与流式音频的 LLM agent
-- 在多语言技术栈间复用同一套 LLM 程序模型
-- 用 GEPA 基于示例集改进 bot 指令
+- 在 TypeScript 中构建带工具调用的 LLM Agent
+- 对 LLM 应用做提示词优化与回归测试
+- 跨多种编程语言复用同一套 LLM 程序模型
+- 结构化抽取、多模态输入与音频转录/合成任务
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `提示工程` `多模态` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L21: - **Signatures** for typed structured generation: string DSL, fluent `f()`
-> L26: - **Agents** with runtime execution, context budgets, checkpoints, action-log
-> L40: - **One semantic core** compiled into TypeScript, Python, Java, C++, Go, and
+> L5: One programming model for building with LLMs across TypeScript, Python, Java,
+> L28: - **Agents** with runtime execution, context budgets, checkpoints, action-log
+> L50: |TypeScript / JavaScript|`@ax-llm/ax` `import { ai, ax, agent, flow } from "@ax-llm/ax"`|Published on npm|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7af4303c8a59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f60ffd67d2e6` · [字段定义](../../DATASET.md)*

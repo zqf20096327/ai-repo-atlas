@@ -2,9 +2,9 @@
 
 ⭐ 4,602 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mw00/project-maya) · [官网](https://mayaengine.dev) · 个人维护 · 中文 README
 
-**本地运行 26B-748B 开源 MoE 模型的推理引擎**
+**本地运行 26B-748B 开源 MoE 模型，跨 VRAM/RAM/NVMe 分层**
 
-Maya 在自有硬件上本地运行大语言模型推理，按模型将权重分布在 GPU 显存、系统内存与 NVMe SSD 之间，最低 8 GB 显存即可运行部分模型。提供浏览器聊天界面、Monitor 页面与 OpenAI/Anthropic 兼容 API（含工具调用），支持最多 8 个并发请求，覆盖 DeepSeek、GLM、MiniMax、Qwen、Ling、Mistral 等模型的 Maya 自制量化档位，附各档位与原模型 next-token 一致率数据。Linux 一键脚本安装，Windows 克隆仓库后运行 START-MAYA.bat。
+一个本地大模型推理引擎：将开源 MoE 模型的权重分层放置于 GPU 显存、系统内存与 NVMe SSD 上运行，声称从 8 GB 显卡的配置即可起步。提供浏览器聊天界面、模型页与监控页，暴露 OpenAI 与 Anthropic 兼容 API（含工具调用）。内置各模型的量化档位与内存建议表，安装时按硬件推荐档位，支持 1-16 块 NVIDIA GPU、AMD 与 Intel Arc（预览），Linux/Windows，Apple Silicon 为实验性。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Maya 在自有硬件上本地运行大语言模型推理，按模型将权重分
 
 ## 能力要点
 
-- 将 MoE 模型分布到 VRAM/RAM/NVMe，最低 8 GB 显存可运行部分模型
-- OpenAI 与 Anthropic 兼容 API，支持工具调用与最多 8 个并发请求
-- 内置浏览器聊天界面、Monitor 与 Models 页面，setup.sh 自动推荐适配档位
-- 各量化档位附与原始 FP8 模型的 next-token 一致率与准确率测量
+- 模型权重跨 VRAM、RAM 与 NVMe 分层放置，部分档位专家权重驻留 NVMe
+- 提供 OpenAI 与 Anthropic 兼容 API，支持工具调用
+- 浏览器内置聊天 UI、监控页与模型页，setup.sh 一条命令安装
+- 每个模型给出量化档位、磁盘占用与 RAM+VRAM 建议对照表
 
 ## 适用场景
 
-- 在没有大显存工作站的 PC 上本地运行超大 MoE 模型
-- 为编码 agent 提供本地 OpenAI/Anthropic 兼容 API
-- 通过浏览器界面本地聊天并监控推理状态
+- 在没有大显存工作站的家用电脑上运行 DeepSeek/GLM 等大模型
+- 给编码 Agent 提供本地 OpenAI 兼容 API 后端
+- 对比不同量化档位在自己硬件上的可行配置
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L7:  Run large language models on your own hardware.
-> L31: Maya runs inference locally. Depending on the model, it can use GPU memory, system RAM, and a fast NVMe SSD, with N
-> L35: - **APIs and tools:** OpenAI- and Anthropic-compatible APIs with tool calls, ready for coding agents.
+> L32: Maya runs inference locally. Depending on the model, it can use GPU memory, system RAM, and a fast NVMe SSD, with N
+> L36: - **APIs and tools:** OpenAI- and Anthropic-compatible APIs with tool calls, ready for coding agents.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4dc4c83232df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f5c54c7421fa` · [字段定义](../../DATASET.md)*

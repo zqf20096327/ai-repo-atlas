@@ -2,9 +2,9 @@
 
 ⭐ 2,320 · Markdown · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 组织维护
 
-**面向 AI 工程求职者的大厂面试题库（35 家公司）**
+**面向 AI 工程岗位求职者的分公司面试题清单（35 家公司）**
 
-由 Outcome School 维护的面试题清单：汇总 35 家公司公开报道的 AI 工程面试题，按公司分节组织，并设有跨公司通用题区，覆盖 LLM 架构、推理与 GPU 性能、RAG 检索、Agent 与工具调用等主题；部分问题在下方附有答案链接。README 声明题目来自公开报道、内容会持续更新，并提示各公司面试流程随团队与地区变化。适用对象为准备 AI 工程类岗位（LLM/GenAI/MLOps 等）的求职者。
+由 Outcome School 维护的面试题聚合清单，收录 35 家公司 AI 工程面试中被公开报道过的题目，按公司分节组织，另设跨公司高频题一节避免重复。覆盖 LLM 架构、推理与 GPU 性能、RAG、Agent 与工具调用等主题，部分题目下附答案链接（多为外部文章/视频）。README 说明题目来自公开面经、内容持续更新，并提示各公司面试流程随时变化，应将其作为考察方向参考而非题库脚本。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 收录 35 家公司的公开面试题，按公司分节组织
-- 跨公司高频题单独汇总并标注出题公司
-- 覆盖 LLM 架构、推理与 GPU 性能、RAG、Agent 等主题
-- 部分问题附答案链接并持续更新
+- 收录 35 家公司分节组织的真实面试题，附公开报道来源说明
+- 设跨公司高频题一节，每题标注提问公司
+- 覆盖 LLM 内部机制、推理部署、RAG、Agent 等主题
+- 部分题目附答案链接（文章/视频），持续更新
 
 ## 适用场景
 
-- 准备 OpenAI/NVIDIA/Meta 等公司的 AI 工程面试
-- 按主题系统复习 KV cache、量化、推理优化等知识点
-- 了解目标公司的面试流程与考察重点
+- 准备 AI Engineer / LLM Engineer 等岗位面试
+- 按目标公司查找其面试考察重点
+- 系统学习 LLM 推理优化、RAG、Agent 概念
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: > Real interview questions asked in AI Engineering interviews at 35 companies, organized company by company, with an
-> L40: > **Note: We will keep updating this with new questions and answers.**
 > L46: - Questions are compiled from publicly reported interview experiences. Nothing here is confidential. Interview loop
+> L51: ## Common Questions Asked Across Companies
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3d32237a60b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0f62464fcedb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 681 · Dart · MIT · 推送 2026-12-30 · [GitHub](https://github.com/DenisovAV/flutter_edge_ai) · [官网](https://flutteredge.ai) · 组织维护
 
-**为 Flutter 应用提供端侧 LLM 推理的分包生态**
+**Flutter 端侧 AI 插件集：在多平台运行 LLM、RAG 与语音**
 
-一组 Dart pub 包：核心包负责模型安装与引擎注册，推理能力通过可选引擎包接入 LiteRT-LM、MediaPipe、llama.cpp、ONNX Runtime 及操作系统内置模型（Gemini Nano、Apple Foundation Models 等），支持文本、视觉、音频、function calling、embeddings、RAG 与语音，无需服务器或云端。另有向量存储（SQLite/Qdrant）、Agent 技能、Genkit 集成包，以及 litetune 微调工具生成可加载的模型文件。架构上按需选包，应用只携带所用部分。
+面向 Flutter 开发者的端侧 AI 插件族：核心包负责模型安装、引擎注册、会话与聊天，各运行时（LiteRT-LM、MediaPipe、llama.cpp、ONNX Runtime、系统自带模型）与嵌入、RAG、SQLite/Qdrant 向量存储、语音、Agent 技能、诊断均为独立可选包，应用只打包所用部分。支持文本、视觉、音频、function calling、embeddings、RAG 与语音，不依赖服务器或云端。通过 pub.dev 分发，提供示例应用、codelabs 与文档站点。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多引擎包接入 LiteRT-LM、MediaPipe、llama.cpp、ONNX Runtime 与 OS 内置模型
-- 端侧 embeddings 与 RAG，提供 sqlite-vec、Qdrant Edge 等向量存储包
-- 语音包提供 STT、TTS 与 VoiceSession 语音循环
-- litetune 工具将 Gemma、Qwen 等小模型微调为 .litertlm 或 ONNX GenAI 格式
+- 多引擎注册机制：LiteRT-LM、llama.cpp、ONNX Runtime、MediaPipe 及系统自带模型（Gemini Nano/Apple Foundation Models 等）
+- 端侧 RAG：嵌入 profile、过滤与 sqlite-vec/Qdrant Edge 向量存储
+- Agent 技能包支持模型自动选取并运行 SKILL.md、JS、原生 intent 与 MCP 工具
+- genkit_hybrid 提供端侧与云端模型的统一路由策略
 
 ## 适用场景
 
-- 在 Flutter 应用中离线运行 LLM，无需自建服务端
-- 为移动/桌面/网页应用添加端侧 RAG 问答
-- 给 Flutter 应用加入语音对话或 Agent 工具调用能力
+- 在 Flutter 应用中离线运行本地 LLM，不依赖云服务
+- 为移动应用构建端侧 RAG 知识问答
+- 在应用内加入语音交互与 function calling 能力
+- 用 litetune 微调自有模型并导出为可加载格式
 
 ## 场景标签
 
-`推理引擎` `RAG` `语音合成` `微调` · 领域:内容生成
+`语音合成` `RAG` `推理引擎` `微调` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L6: On-device AI for Flutter on Android, iOS, Web, macOS, Windows and Linux. Run any
+> L17: The core package is small: it installs models and hands them to engines. Every
 > L26: |`flutter_edge_ai`|Core: model installation, the engine registry, sessions and chat. Required by every package exce
-> L28: |`flutter_edge_ai_litertlm`|LiteRT-LM (`.litertlm`) through `dart:ffi` on the five native platforms plus web; CPU, 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `39403e376b63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `24969f7d0529` · [字段定义](../../DATASET.md)*

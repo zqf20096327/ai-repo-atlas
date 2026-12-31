@@ -2,15 +2,15 @@
 
 ⭐ 2,183 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lessweb/deepcode-cli) · [官网](https://deepcode.vegamo.cn) · 组织维护 · 中文 README
 
-**开发者的终端 AI 编码助手，为 DeepSeek 模型调优**
+**面向开发者的 DeepSeek 专用终端 AI 编码助手**
 
-以 npm 包分发的终端 AI 编码助手（CLI），基于 deepseek-v4 系列模型运行，支持深度思考、推理强度控制、Agent Skills 与 MCP 集成。提供斜杠命令（规划模式、会话管理、上下文压缩、权限配置、Token 统计）、图片理解、联网搜索及任务完成通知脚本。通过细粒度权限控制在执行 Shell/读写文件/访问网络前确认。另提供与 CLI 共享配置文件的 VSCode 插件，以及完全可选的 DeepCode Plus 订阅服务。
+以 npm 全局安装的终端 CLI 编码助手，为 DeepSeek 模型做专门调优：支持思考模式与推理强度控制、Agent Skills（项目/用户/全局三级扫描，兼容 .agents/skills 跨客户端互操作）、MCP 外部服务集成、/plan 规划模式、子 Agent、Git worktree 会话、图片输入、联网搜索与细粒度权限确认。配置文件与官方 VSCode 插件共享。另提供可选的 DeepCode Plus 订阅（模型套餐与图片/视频生成等增强），不订阅亦可使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 专为 DeepSeek 模型调优，原生支持思考模式与思考强度控制
-- 支持 Agent Skills，按项目/用户/全局多层级扫描加载
-- 通过 MCP 连接 GitHub、浏览器、数据库等外部服务
-- 内置细粒度权限控制（始终允许/询问/拒绝三种策略）
+- 专为 DeepSeek 模型调优，支持思考模式与推理强度控制
+- Agent Skills 三级作用域扫描，兼容 .agents/skills 互操作位置
+- 支持 MCP 连接 GitHub、浏览器、数据库等外部服务
+- 细粒度权限控制：Shell/文件/网络操作可设为允许、询问或拒绝
 
 ## 适用场景
 
-- 在终端中用 DeepSeek 模型完成编码任务与规划
-- 通过 MCP 让编码助手连接数据库或浏览器等外部工具
-- 需要控制 AI 执行命令权限的团队开发环境
-- 使用 Skills 扩展助手的定制能力
+- 在终端里用 DeepSeek 完成代码编写、重构与调试
+- 通过 /plan 规划模式拆解并执行复杂编码任务
+- 用 MCP 让编码助手读写 GitHub、浏览器或数据库
+- 通过斜杠命令管理会话、压缩上下文与回退代码状态
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L12: Deep Code 是专为 `deepseek-v4` 模型优化的终端 AI 编码助手，支持深度思考、推理强度控制、Agent Skills 以及 MCP 集成。
-> L55: - 专门为 DeepSeek 模型性能调优。
+> L41: ### **Skills**
+> L136: Deep Code 支持 MCP（Model Context Protocol），可以连接 GitHub、浏览器、数据库等外部服务。在 `settings.json` 中配置 `mcpServers` 字段即可启用，启动后使用 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a4efed2f8036` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a7c1683f9847` · [字段定义](../../DATASET.md)*

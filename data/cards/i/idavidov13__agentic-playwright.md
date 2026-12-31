@@ -2,9 +2,9 @@
 
 ⭐ 330 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/idavidov13/agentic-playwright) · 个人维护
 
-**为 AI 编码助手生成 Playwright 测试的脚手架与规则集**
+**面向 AI 编码代理的 Playwright 测试脚手架**
 
-一个 Playwright + TypeScript 测试脚手架：内置页面对象、API 契约测试、数据工厂、CI 配置等完整可运行的测试框架，并附带 AI 规则文件（AGENTS.md 与 17 个技能），供 Claude Code、Codex、Cursor、GitHub Copilot 等编码助手自动读取。通过写入时钩子阻止 XPath、硬等待等违规范式，提供置信度门控工作流（低于阈值须向用户确认）、预提交漂移检查与上游技能同步机制。定位为脚手架而非成品框架，测试价值仍需人工评审。
+以 npm create 初始化的 Playwright + TypeScript 测试脚手架，自带可运行的测试框架：Page Object 模型、fixture 注入、Zod 校验的 API 测试、多浏览器配置、CI 与报告。其特色在代理规则层：一份 AGENTS.md 宪法与 17 个 skills 由 Codex/Cursor/Copilot 原生读取、Claude Code 经 CLAUDE.md 导入，并配 PreToolUse 钩子在写入时拦截 XPath、硬等待等 18 类违规模式，pre-commit 与 CI 复扫同一规则。作者声明这是脚手架而非成品框架，示例文件需替换为真实应用；规则只保证测试形态，测试价值由人工评审决定。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- AGENTS.md 宪法 + 17 个技能供多种 AI 编码助手自动加载
-- Claude Code PreToolUse 钩子在文件写入前阻止 18 类违规范式
-- 置信度门控工作流：置信度低于 5 时 agent 须停止并询问用户
-- npm create 一条命令完成脚手架、依赖安装与冒烟测试
+- AGENTS.md 宪法 + 17 个 skills 自动加载，支持 Claude Code/Codex/Cursor/Copilot
+- 写入时钩子拦截 18 类违规模式，pre-commit 与 CI 复扫
+- npm create 一条命令完成脚手架、依赖与浏览器安装并跑冒烟测试
+- 置信度门控工作流：低于 5 分时代理须停下询问用户
 
 ## 适用场景
 
-- 让 AI 编码助手按统一规范生成 Playwright 测试
-- 为已有应用搭建带契约验证的 API 与 E2E 测试框架
-- 在 CI 与预提交阶段扫描 AI 生成测试的规范漂移
+- 为 Web 项目搭建带 AI 规则约束的 E2E 与 API 测试框架
+- 让 AI 编码代理按统一规范生成 Playwright 测试
+- 在 CI 中对代理产出的测试做规范漂移扫描
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L14:  Production-grade Playwright + TypeScript Scaffold for Agentic Testing.
+> L16:  plus the AI rules your assistant picks up automatically, from the very first prompt.
 > L82: - **AI-Assisted Development** -- One orchestrator, `AGENTS.md`, holds the Constitution, the workflow and the Skills
-> L84: - **Constitution Enforcement Hook** -- `.claude/scripts/enforce_constitution.py` is wired as a Claude Code `PreTool
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `845a714b7381` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ca99de409b50` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 446 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ownpilot/OwnPilot) · [官网](http://ownpilot.dev/) · 个人维护
 
-**自托管个人 AI 助手：代理自主执行任务并管理个人数据**
+**自托管个人 AI 助手平台：自主 agent、工具编排与多模型接入**
 
-运行在用户自有电脑或服务器上的个人 AI 助手平台：通过网页及 Telegram/WhatsApp/Discord 等消息渠道对话，管理任务、笔记、日历、联系人等个人数据，并以触发器、工作流、Claws 等机制自主执行工作。接入 OpenAI/Anthropic/Google 及 Ollama、LM Studio 本地模型；工具可经 MCP 服务器、SKILL.md 技能等扩展。需要 Docker 与 AI provider API key 或本地模型；升级自 0.9 及更早版本需迁移至 PostgreSQL 18。
+运行在用户自己的电脑或服务器上的个人 AI 助手：浏览器与多消息渠道对话，管理任务、笔记、日历、目标等个人数据，并可自主执行工作。支持多 AI 提供商与本地模型，提供触发器、工作流、Claws 循环任务与 Pulse 巡检等自动化机制。安全上对邮件、删文件等操作先询问再执行，代码执行默认关闭。Docker 部署或源码运行，数据存于本地 PostgreSQL，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 支持 OpenAI/Anthropic/Google 兼容 API 与 Ollama/LM Studio 本地模型
-- 多渠道接入：Web、Telegram、WhatsApp、Discord、Slack、Matrix、邮件、短信
-- 自动化机制：定时/事件触发器、工作流、Claws 循环任务
-- MCP 服务器、SKILL.md 技能、Composio 应用扩展工具生态
+- 支持 OpenAI/Anthropic/Google 及 OpenAI 兼容 API 与本地模型（Ollama/LM Studio）
+- Web、Telegram、WhatsApp、Discord、Slack、Matrix、邮件、短信多渠道接入
+- 触发器/工作流/Claws/Pulse 四类自主运行机制与审批门控
+- 对外提供 MCP server 与 REST API，可运行 Claude Code、Codex、Gemini CLI
 
 ## 适用场景
 
-- 在自己服务器上运行数据不出本地（本地模型）的个人助手
-- 通过消息软件随时与助手对话并委托任务
-- 把工具、AI 与人工审批串联成自动化工作流
+- 在自己服务器上搭建数据不出本地的个人助手
+- 让助手按计划或事件自动执行任务与工作流
+- 通过 Telegram/Discord 等即时通讯工具与助手交互
+- 统一管理任务、笔记、日历等个人数据并让助手读写
 
 ## 场景标签
 
-`AI 助手` `工作流自动化` · 领域:效率与自动化
+`AI 助手` `工作流自动化` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: > A personal AI assistant that runs on your own computer or server. It talks to you in the browser and in your messe
 > L34: **Chat with any model.** OpenAI, Anthropic, Google and everything that speaks the OpenAI API, also local models of 
-> L42: **Work without you.**
+> L44: **Tools.** The assistant works with files, the web, email, images, speech, git, a browser and much more. More come 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `f25385e6b5b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `71bf7abbbfcb` · [字段定义](../../DATASET.md)*

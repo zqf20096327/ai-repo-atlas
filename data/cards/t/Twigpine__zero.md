@@ -1,16 +1,16 @@
 # Twigpine/zero
 
-⭐ 1,801 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Twigpine/zero) · [官网](https://zero.twigpine.com) · 组织维护 · 中文 README
+⭐ 1,801 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Twigpine/zero) · [官网](https://zero.twigpine.com) · 组织维护
 
-**本地终端 AI 编码 agent：自选模型、权限与沙箱可控**
+**终端里的本地 AI 编码代理：自选模型与权限运行**
 
-用 Go 编写的终端编码 agent，可检查仓库、编辑文件、运行命令、使用浏览器/终端辅助工具，并在本地磁盘保留可搜索、可恢复的会话。支持 25+ 模型提供方及任意 OpenAI/Anthropic 兼容端点，含 Ollama、LM Studio 等本地运行时。通过权限门控与沙箱策略限制文件写入、shell、网络访问；提供 TUI（模型/提供方选择器、图像输入、slash 命令）与可脚本化的 headless exec（stream-JSON I/O、退出码供 CI 使用），并支持 MCP、skills、plugins 与 subagents 扩展。
+运行于本地终端的 Go 编写编码代理，可检查仓库、编辑文件、执行命令、调用浏览器/终端辅助工具，并提供磁盘上的持久会话。用户可自选模型与权限级别，文件写入、shell 命令、网络访问等副作用经权限与沙箱策略管控。支持 TUI 交互与可脚本化的 zero exec（text/JSON/stream-JSON I/O、worktree 隔离、CI 退出码），并可经 MCP、skills、plugins、hooks、subagents 扩展。通过 npm、安装脚本或 Go 源码构建分发。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 支持 OpenAI/Anthropic/Gemini/Ollama 等 25+ 提供方及兼容端点
-- 权限门控与沙箱策略：文件写入、shell、网络均受控
-- 本地会话存储于磁盘，可搜索、可恢复、可 fork
-- TUI 与 headless exec 双模式，stream-JSON 供 CI 集成
+- 支持 25+ 模型提供方，含 OpenAI/Anthropic 兼容端点与本地模型检测（Ollama、LM Studio）
+- 权限与沙箱策略：写入范围限定、命令/网络 permission-gated、--add-dir 授予额外写根
+- zero exec 无头模式支持 stream-JSON 协议、隔离 worktree 与 CI 退出码
+- 会话存储于本地磁盘，可搜索、可 resume/fork
 
 ## 适用场景
 
-- 在终端里让 AI 检查仓库、修测试、重构代码
-- 本地模型（Ollama/LM Studio）驱动离线编码助手
-- 在 CI 中以 stream-JSON 方式脚本化运行编码任务
-- 按权限/沙箱策略约束 agent 的文件与网络操作
+- 在终端用自选模型让代理修复失败的测试或重构代码
+- 在 CI 中以脚本方式运行编码任务并按退出码判断结果
+- 在受限权限/沙箱下让代理执行文件编辑与 shell 命令
+- 通过 MCP、skills 与 subagents 扩展代理工具集
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L17: Zero is an AI coding agent for your local terminal. It can inspect a repository,
-> L80: - **Use the model you want.** Bring OpenAI, Anthropic, Gemini, Groq, OpenRouter,
-> L83: - **Stay in control.** File writes, shell commands, network access, and
+> L84: - **Use the model you want.** Bring OpenAI, Anthropic, Gemini, Groq, OpenRouter,
+> L100: ## Install
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f5c96e2eb96c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `655613b0fad0` · [字段定义](../../DATASET.md)*

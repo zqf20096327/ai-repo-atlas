@@ -1,10 +1,10 @@
 # hiyouga/EasyR1
 
-⭐ 5,237 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/hiyouga/EasyR1) · [官网](https://verl.readthedocs.io) · 个人维护 · 中文 README
+⭐ 5,237 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/hiyouga/EasyR1) · [官网](https://verl.readthedocs.io) · 个人维护
 
-**基于 veRL 的多模态大模型 RL 训练框架，面向开发者**
+**面向研究者的多模态 RL 训练框架（veRL 分支）**
 
-EasyR1 是 veRL 项目的 fork，面向需要强化学习训练视觉语言模型与语言模型的开发者。它基于 HybridEngine 与 vLLM 的 SPMD 模式实现训练，支持 Llama3/Qwen 系列语言模型与 Qwen2-VL 系列视觉语言模型，内置 GRPO、DAPO、Reinforce++、RLOO 等算法，并提供 padding-free 训练、LoRA 微调、断点续训与多节点 Ray 训练。硬件要求较高，7B 全量微调需 8*40GB 显存。提供 Docker 镜像与源码 pip 安装两种方式。
+基于 veRL 的 RL 训练框架，支持 Llama3/Qwen2.5/Qwen3 系列语言模型与 Qwen2-VL/Qwen2.5-VL/Qwen3-VL 视觉语言模型的 GRPO、DAPO、Reinforce++ 等算法训练，支持 LoRA、checkpoint 恢复、Wandb/SwanLab/Mlflow/Tensorboard 跟踪。依赖 vLLM 的 SPMD 模式与 HybirdEngine 设计，提供 Docker/Apptainer 镜像与源码安装，支持 Ray 多节点训练 70B+ 模型，硬件需求表给出各模型规模显存估算。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ EasyR1 是 veRL 项目的 fork，面向需要强化学习训练视觉语言模�
 
 ## 能力要点
 
-- 支持 GRPO/DAPO/Reinforce++/RLOO/GSPO 等多种 RL 算法
-- 支持 Qwen2/2.5/3-VL 等视觉语言模型与 DeepSeek-R1 蒸馏模型
-- LoRA 微调与 padding-free 训练、断点续训
-- 基于 Ray 的多节点训练与 vLLM SPMD 推理
+- 支持 GRPO/DAPO/Reinforce++/ReMax/RLOO/GSPO/CISPO 七种 RL 算法
+- 支持文本与视觉语言模型（Qwen2-VL/Qwen2.5-VL/Qwen3-VL）训练
+- 基于 vLLM SPMD 模式与 HybirdEngine 的训练设计
+- 提供 Ray 多节点训练流程与各规模显存需求表
 
 ## 适用场景
 
-- 对多模态大模型做 GRPO 强化学习训练
-- 用 LoRA 在有限显存下微调 Qwen 系列模型
-- 多节点扩展训练 70B 以上模型
+- 对视觉语言模型做 GRPO/LoRA 强化学习微调
+- 多节点环境下训练 70B+ 大模型
+- 复现 R1-V 等多模态推理项目的基线实验
 
 ## 场景标签
 
-`强化学习` `微调` · 领域:训练与推理
+`强化学习` `微调` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L1: # EasyR1: An Efficient, Scalable, Multi-Modality RL Training Framework
 > L15: This project is a clean fork of the original veRL project to support vision language models, we thank all the autho
-> L27:  - GRPO
+> L17: EasyR1 is efficient and scalable due to the design of **HybirdEngine** and the latest release of **vLLM**'s SPMD mo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `1105df14e148` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `fd96a5ead46e` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 355 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/huggingface/diffusers.js) · 组织维护
 
-**在浏览器中本地运行扩散模型生成图像/视频/音乐**
+**浏览器内本地运行扩散模型的 JS 库：图/视频/音乐/3D 生成**
 
-将 Hugging Face Diffusers API 移植到 JavaScript 的库，通过 WebGPU 在浏览器端本地运行扩散模型，支持文生图、图像编辑、图像超分、文生视频与文生音乐任务，提供按 checkpoint 选取的标准 pipeline 与可替换组件的模块化 pipeline。权重默认流式加载至 WebGPU，缺失权重经 IndexedDB 缓存校验；提供 checkAvailability 设备支持检查、cpu device_map 与 cpu offload 控制显存占用。通过 npm 安装，运行需 WebGPU 浏览器与 HTTPS/localhost 环境。
+将 Hugging Face Diffusers API 带到 JavaScript 环境的推理库，使用 WebGPU 与自定义内核在浏览器本地运行扩散模型，支持文生图、图像编辑、图生 3D、文生视频与文生音乐任务。通过 from_pretrained 从 Hub 加载 checkpoint，权重默认流式传输到 WebGPU 并缓存于 IndexedDB，支持设备支持检查、CPU offload 与显存释放。需要支持 WebGPU 的浏览器与 HTTPS/localhost 环境，Node.js 22.14+ 用于开发构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 浏览器端 WebGPU 本地推理，无需服务器后端
-- 覆盖文生图、图像编辑、超分、文生视频、文生音乐五类 pipeline
-- 权重流式加载与 IndexedDB 缓存校验，首跑可下载数 GB
-- checkAvailability 轻量检查设备支持
+- 浏览器内经 WebGPU 本地运行扩散模型，无需服务器端推理
+- 覆盖文生图、图像编辑、图生 3D、文生视频、文生音乐、超分辨率等多类 pipeline
+- 权重流式加载并经 IndexedDB 验证缓存，支持 checkAvailability 设备检查
+- 支持组件替换与模块化 pipeline（调度器、适配器、自编码器）
 
 ## 适用场景
 
-- 在网页应用中让用户本地生成图像或视频
-- 为浏览器端提供文本生成音乐功能
-- 在客户端对图像做放大超分处理
+- 在网页应用中让用户本地生成图像/视频/音乐
+- 对不想上传数据到云端的应用做本地推理
+- 为 checkpoint 加载自定义 pipeline 并与 Python 版对照验证
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # Diffusers.js: local image, video and music generation in your browser
+> L1: # Diffusers.js: local image, video, music and 3D generation in your browser
 > L3: Run diffusion models locally with WebGPU. Diffusers.js brings the
-> L37: |Text to image|Flux2KleinPipeline|Bonsai FLUX.2 Klein|
+> L42: |Text to video|WanPipeline|Wan 2.1|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `33f76343157b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0c415572dd29` · [字段定义](../../DATASET.md)*

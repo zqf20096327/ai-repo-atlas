@@ -1,10 +1,10 @@
 # Ikalus1988/MisakaNet
 
-⭐ 549 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Ikalus1988/MisakaNet) · [官网](https://misakanet.org) · 个人维护
+⭐ 549 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Ikalus1988/MisakaNet) · [官网](https://misakanet.org) · 个人维护 · 中文 README
 
-**给编程 agent 的故障记忆 MCP 服务器：检索已验证的错误修复教训**
+**给编码 agent 用的失败记忆库：检索已验证的修复经验**
 
-以 git 仓库承载的故障记忆库，通过 MCP 服务器（本地 stdio 11 个工具、托管端点 8 个工具）与 WebMCP、llms.txt 暴露检索能力。每条教训是仓库中的 Markdown 文件，按 E0–E4 证据分级并如代码般评审；检索默认用 Python 标准库实现的 BM25，托管端点在无命中时提供可关闭的语义回退。未命中的错误可通过 intake 上报，经流水线成为新教训；语料可下载、含逐文件 SHA-256 与许可声明，另有 267 查询的检索基准与 GitHub Action 形式的 CI 命中评论。
+以 git 仓库形式维护的失败记忆（failure memory）：每条 lesson 是一个 Markdown 文件，按 E0–E4 证据分级并像代码一样评审；agent 遇错时检索已有修复而非重新猜测，未命中则返回 no_match 和可上报的 intake。检索以 Python 标准库实现的 BM25 为主，本地用增量 SQLite FTS5 缓存，托管端点提供可选 bge-m3 语义回退（可关闭）。通过 MCP server（stdio 11 工具/WebMCP 8 工具）、多种编码 agent 插件、Python 库、curl 直连端点和 GitHub Action 提供。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 1.3k+ 条按 E0–E4 证据分级、如代码评审的故障教训
-- BM25 基于标准库实现，本地无向量库依赖，热查询中位延迟约 2 ms（测试预算）
-- 支持多种接入方式：MCP 端点、Claude Code 插件、DeepSeek Harness 插件、pip 库、GitHub Action
-- 语料版本化发布，附基准查询集与逐文件校验和
+- 1.5k+ 条按 E0–E4 证据分级的失败修复 lesson，E4 需两个独立客户端实际检索过
+- BM25 基于标准库实现，本地无需向量库，热查询约 2 ms 内（测试预算口径）
+- 一次 npx 安装覆盖 Claude Code、Codex、Cursor、Gemini CLI 等 18+ 宿主
+- 未命中返回可上报 intake，贡献者可获得 lesson 署名与溯源
 
 ## 适用场景
 
-- 编程 agent 遇到报错时先检索已验证的修复方案而不是自行猜测
-- CI 工作流失败时自动在 PR 上评论最接近的历史教训
-- 把团队踩过的坑沉淀为可检索、可审计的知识库
-- 用检索基准评估故障知识库的召回质量
+- 让编码 agent 遇到 sqlite 锁库、编码错误等故障时先查已验证修复
+- CI workflow 失败时自动在 PR 上评论最接近的 lesson
+- 向语料库上报新故障并跟踪其成为 lesson 的过程
 
 ## 场景标签
 
-`Agent 记忆` `RAG` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L88: MisakaNet is a git-backed failure memory for AI coding agents. When an error shows up, the agent
 > L96: |**Lessons**|failure-recovery knowledge base, open and auditable under `lessons/`|
-> L103: |❌ an agent runtime|✅ a searchable lesson database|
+> L104: |❌ a mandatory vector database / RAG stack|✅ BM25 first; optional, disable-able semantic fallback on the hosted en
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `750728825788` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8da948007169` · [字段定义](../../DATASET.md)*

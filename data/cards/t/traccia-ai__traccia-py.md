@@ -2,9 +2,9 @@
 
 ⭐ 573 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/traccia-ai/traccia-py) · [官网](https://traccia.ai/) · 组织维护
 
-**给 AI Agent 提供 OpenTelemetry 追踪、评估与运行时治理的 Python SDK**
+**给 AI Agent 提供 tracing、评估与运行时策略管控的 Python SDK**
 
-基于 OpenTelemetry 的开源 Python SDK，定位为 AI Agent 的控制平面。通过 init()/observe() 自动 patch OpenAI、Anthropic、Gemini、Groq 模型 SDK，记录每次调用的 token 与成本到 span；本地或云端运行 evaluate() 数据集评分，可在 CI 中按质量/成本/延迟阈值失败构建；提供 prompt 注册表做版本管理；@govern 装饰器在调用前执行策略检查（消费上限、循环上限、工具封锁、退款守卫等），需 Traccia 账号。不可改动代码的 agent 可改用 Gateway 方式。Apache 2.0 许可，pip 安装。
+基于 OpenTelemetry 的 Python SDK，提供四类能力：tracing（记录 OpenAI/Anthropic/Gemini/Groq 调用的 token 与成本）、评估（在数据集上打分并在 CI 中按质量/成本/延迟阈值判定）、prompt 版本管理、运行时治理（在 LLM 与工具调用前执行策略检查，如支出上限、循环上限、高风险工具拦截）。多数功能无需注册账户即可本地运行；策略执行、prompt 注册表等需账户。另提供 Gateway 模式覆盖无法修改代码的 agent。Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自动 patch OpenAI/Anthropic/Gemini/Groq SDK，span 记录 token 与成本
-- @govern 在调用前执行 Spend Cap、Loop Cap、High-Risk Tool 等策略并支持 Block/Warn/Observe 模式
-- evaluate() 本地评分，CI 中按质量/成本/延迟门槛失败任务
-- 支持导出追踪到任意 OTLP 后端（Jaeger、Grafana Tempo、Zipkin、SigNoz）
+- 自动 patch OpenAI/Anthropic/Gemini/Groq SDK 并在 span 上记录 token 与成本
+- @govern 在调用前执行策略：Spend Cap、Loop Cap、Refund Guard、High-Risk Tool 等
+- evaluate() 本地评估 agent，可在 CI 中按质量/成本/延迟阈值阻断
+- Gateway 模式通过改 base URL 接管不可修改代码的 agent 调用
 
 ## 适用场景
 
-- 为多 Agent 系统追踪每次 LLM 与工具调用的成本和耗时
-- 在 CI 中当 Agent 回答质量或成本超阈值时阻断合并
-- 限制 Agent 的消费预算、循环次数并拦截高风险工具调用
-- 为 EU AI Act / HIPAA 合规留存运行证据
+- 拦截超支、死循环或调用危险工具的 agent
+- 在 CI 中对 agent 质量与成本做回归检查
+- 为 EU AI Act / HIPAA 留存 agent 运行证据
+- 通过 OTLP 导出 trace 到 Jaeger/Grafana 等现有后端
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L3: **The AI agent control plane. Observe, evaluate, govern and prove what your agents do.**
 > L5: An open-source Python SDK for tracing, evaluations, prompt management, and runtime governance, built on OpenTelemetr
 > L17: - **Govern.** Check each LLM and tool call before it runs: stop an agent that overspends, loops or calls the wrong 
-> L143: ## Works with
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `db9c1918389f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `19eb9302952f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,058 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lumtekvn/lumreels) · [官网](https://reels.lumtek.net) · 组织维护
 
-**为内容创作者将文字生成 160+ 风格的 9:16 竖版视频**
+**文本转竖屏视频工具：AI 编写场景并渲染带配音的 9:16 MP4**
 
-本地运行的文字转视频工具：AI 依据风格描述用 HTML/SVG/WebGL 为每段内容编写新场景，自检预览帧后渲染带音乐与英文/越南语配音的 MP4（默认 9:16，支持 16:9 等比例）。音乐与音效本地合成，语音由本地 Kokoro/VieNeu 模型生成。提供 MCP server、CLI 与 REST 接口供 AI agent 调用，另有自拍素材剪辑、长视频切条、B-roll 推荐等 beta 功能。发布到 TikTok/YouTube 等通过合作方 Zernio 进行，README 披露含联盟链接。
+Node.js 桌面/本地应用：输入文字后由 AI（默认 Claude）按 160+ 种风格文本模板编写全新的 HTML/SVG/WebGL 动画场景，自检预览帧后渲染为 MP4，附带本地合成的音乐、音效与英文/越南语配音（Kokoro/VieNeu，edge-tts 兜底）。支持剪辑自拍素材（Whisper 转录）、长视频切条、B-roll 推荐、越南语商品视频。提供 MCP server、CLI 与 REST API 供 agent 调用；本地模型（Ollama/LM Studio）可替代付费 API。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- AI 为每段内容编写全新 HTML/SVG/WebGL 场景并自检预览帧
-- 音乐/音效本地合成，英语（Kokoro）与越南语（VieNeu）语音本地生成
-- 提供 MCP server、CLI 与 REST 三种接口，支持批量多风格渲染
-- 支持自拍素材剪辑、最长 4 小时长视频切条与 B-roll 建议
+- AI 为每条内容编写全新 HTML/SVG/WebGL 场景并自检预览帧
+- 音乐/音效本地合成、英文与越南语配音本地生成（edge-tts 兜底）
+- MCP server、CLI 与 REST API 三种接入方式
+- 支持自拍素材剪辑、最长 4 小时长视频切条与 B-roll 推荐
 
 ## 适用场景
 
-- 把文字内容快速做成带配音的竖版短视频
-- 把播客或直播录像切成独立成篇的 reels
-- 为越南卖家生成商品图转短视频
+- 把文章/口播稿一键做成竖屏短视频发布到 TikTok/YouTube
+- 把播客或直播录像切成独立成片的 reels
+- 越南语卖家生成带配音的商品介绍视频
+- 让 Claude Code/Codex 等 agent 通过 MCP 批量生产视频
 
 ## 场景标签
 
@@ -37,10 +38,9 @@
 
 ## 证据(README 行号)
 
-> L1: LumReels: type your content, pick a style, AI codes the scene and renders a 9:16 video
 > L12:  LumReels turns a piece of text into a video in one of 160+ styles: the AI codes a brand-new animated scene for you
-> L45: No stock footage and no drag-and-drop templates. The AI reads a written description of the style and **codes a bran
 > L53: |🤖 **Built for AI agents**|MCP server, CLI and REST. Claude, Codex or any agent can create a video, submit a scene,
+> L22: - **Local AI models if you want them.** Ollama or LM Studio can write the scenes instead of a paid API, alongside C
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `797892547834` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `898371a8303a` · [字段定义](../../DATASET.md)*

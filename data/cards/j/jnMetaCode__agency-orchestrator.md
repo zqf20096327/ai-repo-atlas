@@ -2,15 +2,15 @@
 
 ⭐ 2,604 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/jnMetaCode/agency-orchestrator) · [官网](https://ao.aiolaola.com) · 个人维护 · 中文 README
 
-**一句话组建多 AI 专家团队，自动协作交付完整方案**
+**一句话组建多 AI 角色团队的工作流编排器，产出可验收方案**
 
-npm 安装的 CLI（`ao`）与本地网页 Studio：用户输入一句话，引擎自动拆解任务、从 276 个中文/184 个英文角色库匹配专家、按 YAML 定义的 DAG 并行执行、输出到 ao-output/ 目录；内置 70 个工作流模板，关键步骤带验收标准（acceptance）。支持 20+ 家 API 与 9 个免 key 编码 CLI 通道及本地 Ollama；另有 Electron 桌面客户端与 Docker/NAS 部署镜像，产物可复跑、带意见返工、生成自包含分享页。运行依赖 Node 与 npm。
+基于 Node/npm 的多智能体工作流编排工具：解析 YAML 构建 DAG，自动检测并行步骤，从 276 个中文角色库（另有 ko/ru/pt-BR/id/ar 多语言包）匹配专家协作，支持失败重试、断点续跑与产物落盘。提供 Web Studio 图形界面、Electron 桌面客户端与 CLI 三种形态，支持 Docker/NAS 部署；通过已登录编码 CLI（Claude Code、Copilot 等 9 个）或本地 Ollama 可免 API key 运行，另接入 20+ 家 API 与任意 OpenAI 兼容接口。限制：本地小模型下多角色交接可能放大产出漂移。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,26 @@ npm 安装的 CLI（`ao`）与本地网页 Studio：用户输入一句话，引�
 
 ## 能力要点
 
-- 一句话自动组队：从 276 个角色匹配并按 DAG 并行执行
-- 10 种免 key 方式（复用已登录 CLI + 本地 Ollama）
-- Web Studio 可视化画布、角色管理、文生图/文生视频流水线
-- Docker/NAS 镜像部署与桌面客户端（Electron）
+- 一句话自动从 276 个专家角色组队，按 DAG 并行执行工作流
+- 10 种免 API key 方式：复用已登录编码 CLI 与本地 Ollama
+- 提供 Web Studio / 桌面客户端 / CLI / Docker 四种运行形态
+- 70 个内置模板，支持一键切回官方登录与配置自动备份
 
 ## 适用场景
 
-- 一句话生成创业可行性分析、商业计划书等完整方案
-- 用内置工作流做 PR 代码审查、技术选型报告
-- 方案脚手架落盘后交给编程 Agent 执行开发
-- 定时让 AI 团队把结果推送到钉钉/飞书/企业微信群
+- 用一句话生成创业可行性分析或商业计划书
+- 多专家视角分工完成深度长文或定价策略报告
+- 零代码配置工作流，跑完自动推送钉钉/飞书/企业微信
+- 本地无外网环境用 Ollama 免费跑多智能体任务
 
 ## 场景标签
 
-`多智能体` `代码审查` `图像生成` `视频生成` · 领域:Agent 开发
+`多智能体` `Agent 框架` `工作流自动化` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L103: **不用写代码，不用写配置，不用选角色。** 一句话 → AI 自动拆解任务 → 从 276 个角色中匹配 → 按 DAG 并行执行 → 输出完整方案。
-> L217: 1. 解析 YAML → 构建 **DAG**（有向无环图）
-> L232: > 统计口径（以源码为准）：**免 key** = 复用已登录订阅的 9 个编码 CLI（Claude Code / Antigravity / Copilot / Codex / OpenClaw / Hermes / Cod
+> L122: **不用写代码，不用写配置，不用选角色。** 一句话 → AI 自动拆解任务 → 从 276 个角色中匹配 → 按 DAG 并行执行 → 输出完整方案。
+> L236: 1. 解析 YAML → 构建 **DAG**（有向无环图）
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `581497759954` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b3f9e4c1939e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 4,290 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) · 组织维护 · 中文 README
 
-**VTuber 创作者的 WebGL2 Live2D 动画与本地面捕工作台**
+**开源 WebGL2 Live2D 动画与本地面捕工作台，面向 VTuber 与角色创作者**
 
-开源的 Live2D 网页工作台：自研零 SDK WebGL2 2.5D 引擎渲染分层角色，MediaPipe 在本地追踪 52 项面部信号实现摄像头面捕与口型同步，支持桌宠模式、参数编辑、造型导出与分享链接。角色图层可由 Nano Banana 3 从单张设定图自动拆出（语核酱 47 层），仓库内置可复用的 Agent Skill 供 AI Coding Agent 端到端复现角色工作台，并通过 GitHub 扩展包体系加载第三方角色与插件。pnpm 本地运行，可部署到 Cloudflare Workers。源码 AGPL-3.0，角色素材 CC BY-NC-ND。
+基于自研零 SDK WebGL2 引擎的 Live2D 网页工作台：支持角色切换、表情与图层参数编辑、Physics3 物理摆锤、MediaPipe 本地面部追踪（ARKit 52）与麦克风口型同步，含桌宠透明浮窗模式。角色图层可由 Nano Banana 3 从一张设定图四轮拆件生成；仓库内置 Agent Skill（SKILL.md）供 AI Coding Agent 端到端复刻工作台，并支持通过 GitHub 仓库以 ?pkg= 链接分发角色与插件包。源码 AGPL-3.0，美术素材 CC BY-NC-ND 4.0。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 零 SDK 自研 WebGL2 引擎，不依赖闭源 Cubism SDK
-- MediaPipe ARKit 52 纯本地隐私面捕，含口型同步
-- Nano Banana 3 单张设定图自动拆出分层角色，附可复用 Agent Skill
-- GitHub 扩展包体系（?pkg=owner/repo）加载第三方角色、配饰与沙箱插件
+- 纯本地 MediaPipe Face Landmarker（ARKit 52）面捕与麦克风口型，默认隐私模式
+- 零 SDK 自研 WebGL2 2.5D 引擎，不依赖闭源 Cubism SDK
+- 内置 Agent Skill，可被 Claude Code、Cursor 等 Agent 读取复现角色制作流程
+- 去中心化扩展包体系：任意公开 GitHub 仓库经 ?pkg= 一键加载角色/配饰/插件
 
 ## 适用场景
 
-- 为自己的虚拟主播皮套做面捕驱动和动作展示
-- 用 AI 把一张立绘设定图拆件并生成可交互的 Live2D 角色
-- 部署自己的 Live2D 角色展示站点并分享扩展包链接
+- 用摄像头驱动 Live2D 角色做虚拟主播面捕
+- 从一张立绘生成可动的分层 Live2D 角色模型
+- 制作与分享桌宠透明浮窗角色
+- 让 AI Coding Agent 按 SKILL.md 批量复刻角色工作台
 
 ## 场景标签
 
- · 领域:虚拟形象/动画工具
+`编码 Agent` `图像生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `cdfd95a6291f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `6c5ae8b6f1de` · [字段定义](../../DATASET.md)*

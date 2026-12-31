@@ -2,9 +2,9 @@
 
 ⭐ 2,253 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/shanliuling/dsh-image-gen) · [官网](https://github.com/shanliuling/dsh-image-gen#readme) · 个人维护 · 中文 README
 
-**把 DeepSeek Harness 变成对话内图像/视频生成工作台的插件**
+**把 DeepSeek Harness 变成对话式 AI 图像与视频创作工作台的插件**
 
-DeepSeek Harness 的 DSH 插件，在对话内提供图像与视频生成：一句话批量生成组图、圈选局部重绘、无限画布分镜编排短片并导出 MP4，内置 1500+ 提示词配方、图库与多模型同屏对比工作台。支持订阅账号免 API Key 登录或填 Key 接入，可由 Agent 读取接口文档自动生成新中转配置并实测连通。安装依赖 Node.js 22.19+/24，以 pnpm 命令装进 DeepSeek Harness 项目。
+面向 DeepSeek Harness 的 dsh 插件，用户在对话内批量生成图像、动图与视频，支持圈选局部重绘、1500+ 提示词配方、多模型同屏对比与按工作区隔离的图库。接入 11 路图像与 6 路视频引擎，含订阅免 Key 登录与 OpenAI 兼容中转；无限画布支持分镜编排，Agent 审片后定向重跑并导出 MP4，另支持本地 ComfyUI 工作流。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ DeepSeek Harness 的 DSH 插件，在对话内提供图像与视频生成：一�
 
 ## 能力要点
 
-- 对话内批量生图（单条消息最多 10 张）与文生/图生视频
-- 无限画布分镜编排：铺分镜、波次出片、Agent 审片、导出 MP4
-- 11 路图像 + 6 路视频引擎接入，含免 Key 订阅登录与本地 ComfyUI
-- 内置 1500+ 灵感配方与角色卡、图库按工作区隔离
+- 对话内一句话批量生成最多 10 张风格统一组图，单张失败可独立补图
+- 11 路图像 + 6 路视频引擎与本地 ComfyUI 接入，订阅免 Key 登录
+- 无限画布分镜编排：Agent 审片、仅重跑问题镜、1 秒拼接导出 MP4
+- 圈选局部重绘（圈外像素逐字节不变）与 GIF 按帧评论重绘
 
 ## 适用场景
 
-- 在对话里一句话批量生成风格统一的配图
-- 圈选草图局部重绘、GIF 逐帧精修
-- 画布上编排多镜头短片并一键导出
-- 同一提示词并发跑多个模型对比择优
+- 在对话里一句话批量出风格统一的组图或短视频
+- 同一 Prompt 并发跑多个模型同屏对比择优
+- 用无限画布铺分镜、编排并导出短片
+- 对生成图圈选局部重绘或逐帧修 GIF
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: dsh-image-gen：把 DeepSeek Harness 变成全能 AI 视觉创作工作台
-> L22: pnpm dsh plugin --profile web add dsh-image-gen@latest
-> L46: - 🖼️ **对话即画室，图、动图、视频直接出**：一句话批量生成最多 **10 张**风格统一组图（单张失败不拖累整组），也能直接在对话里文生 / 图生视频与分镜规划；内置 **1500+ 灵感配方与角色制作**，还有 **St
+> L9: **订阅免 Key 直接生图 · 11 路图像 + 6 路视频引擎全打通 · 从一句话批量出图、圈选精修，到无限画布 AI 编排短片一键成片。**
+> L46: - 🌐 **全渠道大满贯，新中转 AI 自己接**：**11 路图像 + 6 路视频引擎 + 本地 ComfyUI** 全打通（Gemini、GPT Image、Seedream、通义万相、Grok、GLM、Seedance、Kl
+> L120: |**图像引擎**|Google Gemini · OpenAI GPT Image · 字节 Seedream（支持拆图层）· 阿里通义 / Wan 2.7 · xAI Grok Imagine · 智谱 GLM-Image 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `09334405c00a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `371a3f3558a6` · [字段定义](../../DATASET.md)*

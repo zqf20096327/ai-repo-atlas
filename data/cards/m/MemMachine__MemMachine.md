@@ -2,9 +2,9 @@
 
 ⭐ 3,102 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/MemMachine/MemMachine) · [官网](https://memmachine.ai) · 组织维护
 
-**为 AI Agent 提供跨会话长期记忆存储与检索的层**
+**给 AI Agent 提供跨会话长期记忆存储与检索的基础设施**
 
-面向 AI Agent 与 LLM 应用的开源长期记忆层，提供三类记忆：基于图数据库的情景记忆（跨会话对话上下文）、SQL 存储的画像记忆（用户事实与偏好）、会话内工作记忆。通过 RESTful API、Python/TypeScript SDK 与 MCP 服务器接入，可自托管（本地/Docker/Neo4j+SQL）或使用其托管云服务，宣称与具体 LLM 无关。目标用户为构建 Agent 的开发者、研究者与团队。README 附带示例 Agent 与学术参考文献。
+面向 AI Agent 与 LLM 应用的开源长期记忆层，将对话上下文以图数据库（Neo4j）保存为情景记忆，将用户长期事实以 SQL 保存为画像记忆，通过 RESTful API、Python/TypeScript SDK 与 MCP Server 提供读写接口。支持与 LangChain、LangGraph、CrewAI、LlamaIndex、AWS Strands、n8n、Dify、FastGPT 等框架集成，可自托管、Docker 运行或使用托管服务。快速上手需先启动 MemMachine Server。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三类记忆：工作记忆、情景记忆（Neo4j 图库）、画像记忆（SQL）
-- 提供 Python SDK、RESTful API、TypeScript SDK 与 MCP 服务器接口
-- 支持与 LangChain、LangGraph、CrewAI、LlamaIndex 等框架集成
-- 可自托管（本地/Docker）或使用托管云服务
+- 情景记忆（图存储）与画像记忆（SQL）两种记忆类型
+- 提供 Python SDK、RESTful API、TypeScript SDK 与原生 MCP Server 接口
+- 与 LangChain/LangGraph/CrewAI/LlamaIndex/AWS Strands/n8n/Dify/FastGPT 集成
+- LLM 无关：可与 OpenAI、Anthropic、Bedrock、Ollama 等配合
 
 ## 适用场景
 
-- 让客服/CRM Agent 记住客户历史与沟通进度
-- 写作助手持续学习用户的风格与术语
-- 为多轮对话机器人保存跨会话的用户偏好
+- 让客服/CRM 类 Agent 跨会话记住客户历史与交易进展
+- 为个人助手保存用户偏好与长期事实实现个性化
+- 医疗、理财等需要追踪长期状态的多轮对话应用
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **The open-source memory layer for AI agents.**
 > L22: MemMachine is an open-source **long-term memory layer** for AI agents and LLM-powered applications. It enables your
-> L89: - **Developer-Friendly APIs**: Python SDK, RESTful API, TypeScript SDK, and MCP server interfaces
+> L88: - **Developer-Friendly APIs**: Python SDK, RESTful API, TypeScript SDK, and MCP server interfaces
+> L90: - **LLM Agnostic**: Works with OpenAI, Anthropic, Bedrock, Ollama, and any LLM provider
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `8c352ff06832` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `560b55cd99cd` · [字段定义](../../DATASET.md)*

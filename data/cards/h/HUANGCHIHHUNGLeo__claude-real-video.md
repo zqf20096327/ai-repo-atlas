@@ -2,15 +2,15 @@
 
 ⭐ 2,498 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/HUANGCHIHHUNGLeo/claude-real-video) · [官网](https://leoaido.com/crv-pro/) · 个人维护 · 中文 README
 
-**让 AI agent 本地读取视频：关键帧+时间戳逐字稿**
+**让 AI agent 观看视频的工具：关键帧+逐字稿，本地处理**
 
-CRV 是供 AI agent 观看视频的工具：对 URL（YouTube/Reels/TikTok，经 yt-dlp）或本地文件做场景感知关键帧提取、滑动窗口去重，并用本地 Whisper 生成带时间戳的逐字稿；agent 可通过 read_video/listen_audio 回读任意时间段的帧与音频。提供 CLI（crv）、MCP server、本地网页界面（crv-web）与 agent skill 安装。处理全部在本机运行，视频不上传；转录需 ffmpeg，[whisper] 额外提供语音转文字。MIT 许可，无需 API key。
+CRV 为 agent 提供视频理解输入：按场景变化提取关键帧、去除近似重复帧、生成带时间戳的 Whisper 逐字稿，并支持回读任意时间段的帧与音频（read/listen 命令）。输入支持 YouTube/Reels/TikTok 链接（yt-dlp）或本地文件，全部在本机处理。提供 CLI（crv）、本地 Web 界面（crv-web）、MCP server，以及一条命令安装到 Claude Code、Cursor、Codex、Copilot、Gemini CLI 等 agent 宿主的 skill。非 LLM 用途下也可作为通用关键帧提取器（无需下载模型）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@ CRV 是供 AI agent 观看视频的工具：对 URL（YouTube/Reels/TikTok，经
 
 ## 能力要点
 
-- 场景感知关键帧提取 + 滑动窗口去重，固定 1fps 采样 58 帧可压缩至 26 帧
-- 本地 Whisper 时间戳逐字稿，[fast] 额外切换 faster-whisper + Silero VAD，[mlx] 支持 Apple Silicon GPU 转录
-- 支持 --from/--to 时间窗分析、--crop 区域裁剪、--speakers 多说话人标注
-- 可通过 npx skills add 安装到 Claude Code、Cursor、Codex、Copilot、Gemini CLI 等 50+ agent 宿主
+- 场景感知关键帧提取+滑窗去重，帧均带时间戳
+- Whisper 本地转录，支持 faster-whisper 与 Apple Silicon GPU（mlx-whisper）加速
+- read/listen 可回读任意时间段的帧与原音频，支持裁剪与窗口分析
+- 一条命令安装为 skill，兼容 50+ agent 宿主；MIT 许可、无需 API key
 
 ## 适用场景
 
-- 把 YouTube 视频链接贴进 agent，让它总结或回答视频内容
-- 从长会议录像截取时间窗并回读细节片段
-- 将讲座/演示视频转为关键帧+逐字稿供 LLM 阅读
-- 作为通用视频关键帧提取器（无 ML 模型下载）
+- 让 Claude 等 agent 分析一段视频链接或本地视频
+- 长会议录像只分析指定时间段并生成逐字稿
+- 把视频关键帧与字幕整理进自己的笔记库
+- 仅作通用视频关键帧提取（不跑 ML 模型）
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ CRV 是供 AI agent 观看视频的工具：对 URL（YouTube/Reels/TikTok，经
 
 ## 证据(README 行号)
 
-> L3: **CRV: the video intelligence engine for AI agents**
-> L31: |See the video|Scene-aware keyframes, near-duplicates dropped, every frame timestamped|
-> L32: |Know what was said|A timestamped transcript from Whisper, run locally|
+> L5: Let your AI agent watch a video: see the frames, read what was said, rewind to any moment, hear the audio. Free, ope
+> L59: CRV gives an agent a first look at a video, then lets it rewind to verify a
+> L106: **Using Claude Code — or any coding agent?** One command installs the skill
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `86e17418e096` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6484a2544184` · [字段定义](../../DATASET.md)*

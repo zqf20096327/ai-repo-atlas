@@ -1,10 +1,10 @@
 # ghorbelhamdi/buddy-android
 
-⭐ 800 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ghorbelhamdi/buddy-android) · [官网](https://ghorbelhamdi.github.io/buddy-android/) · 个人维护
+⭐ 800 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ghorbelhamdi/buddy-android) · [官网](https://ghorbelhamdi.github.io/buddy-android/) · 个人维护 · 中文 README
 
-**让 AI agent 通过悬浮窗操作安卓手机的无障碍助手**
+**悬浮气泡里的 Android AI 助手：让 coding agent 替你操作手机**
 
-Android 应用（Android 11+，64-bit，无 root、无需 PC/adb），通过无障碍服务让 Claude Code、Codex、OpenCode、Antigravity、Grok、Copilot、Pi 等 agent 读取屏幕、点按与输入，代用户完成回复消息、购物、智能家居等操作；发送/发布/购买/删除前需用户批准。Agent 在应用内的 Alpine Linux（proot）中运行，经本地 MCP 服务器（127.0.0.1）调用手机工具。支持各 agent 沿用用户已有订阅，无需 API key；可选手机端 llama.cpp 本地模型或电脑端 Ollama/LM Studio/llama.cpp 服务器。
+一个 Android 应用（Android 11+、64 位、免 root、无需 PC），以悬浮聊天气泡形式承载多个 coding agent（Claude Code、Codex、OpenCode、Antigravity CLI、Grok、Copilot、Pi 等）。agent 运行在应用内的 Alpine/proot Linux 中，通过本地 MCP 服务器调用手机工具（读屏、点按、输入、滚动、打开应用），发送/购买/删除等动作前请求用户批准。支持多 agent 组队协作、后台隐形屏幕、后台浏览器、例程、记忆、语音、Wear OS 手表，以及在手机 NPU/GPU/CPU 上离线运行 Gemma、Qwen 等本地模型。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Android 应用（Android 11+，64-bit，无 root、无需 PC/adb），通过无�
 
 ## 能力要点
 
-- 悬浮气泡内运行多个 agent，无障碍服务代为读屏、点按、输入
-- 敏感动作前的 Approve/Deny/Change 审批机制，本地 127.0.0.1 + 随机令牌
-- 多 agent 团队协作（leader+workers、pipeline、doer+checker）与后台隐藏屏幕操作
-- 手机端 llama.cpp（NPU/GPU/CPU）或电脑端 Ollama/LM Studio/llama.cpp 服务器本地模型
+- 通过 accessibility service + 本地 MCP（127.0.0.1）实现读屏/点按/输入的手机操作工具
+- 在应用内 proot Linux 中运行 Claude Code、Codex、OpenCode、Grok 等多种 agent，使用用户自有账号计划
+- 本地模型路径：llama.cpp 在手机 NPU/GPU/CPU 上离线运行 Gemma/Qwen，或经 Ollama/LM Studio/llama.cpp server 连接电脑
+- 多 agent 组队（leader+workers、pipeline、doer+checker）与动作前批准机制
 
 ## 适用场景
 
-- 用自然语言让 agent 代为回复消息、加入购物车、操作应用
-- 多 agent 各自在不同应用并行比价或协作完成任务
-- 离线场景下用手机本地模型执行简单指令
-- 把手机工具作为 MCP 服务器接入自己的 Claude Code/Codex 会话
+- 用自然语言让 agent 代为回复消息、购物、设置手机
+- 在 WhatsApp 等应用上按通知自动执行回复等任务
+- 手机上离线用本地模型完成简单请求或长任务
+- 把手机工具作为本地 MCP 服务器供电脑上的 agent 会话使用
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Android 应用（Android 11+，64-bit，无 root、无需 PC/adb），通过无�
 
 ## 证据(README 行号)
 
-> L16: **A floating chat bubble that lets Claude Code, Codex, OpenCode, Antigravity, Grok, Copilot or Pi use your Android 
-> L18: Type or say what you want, like "reply to Sam that I'm running late" or "add a Switch 2 to my Amazon cart". Buddy r
-> L71: Buddy is a normal Android app with an accessibility service, the kind of permission screen readers use. The agent r
+> L18: **A floating chat bubble that lets Claude Code, Codex, OpenCode, Antigravity, Grok, Copilot or Pi use your Android 
+> L74: Buddy is a normal Android app with an accessibility service, the kind of permission screen readers use. The agent r
+> L119: **On the phone itself:** Settings → Agents and models → Add a connection → **This phone**. Download Gemma 4 or Qwe
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `bb494b714aed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `7f2bc1cac13e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 431 · C# · BSD-2-Clause · 推送 2026-12-30 · [GitHub](https://github.com/CodeAlta/CodeAlta) · [官网](https://codealta.io) · 组织维护
 
-**面向开发者的本地与分布式 AI 编码代理工作区**
+**本地与分布式的 AI 编码 agent 工作区（桌面/TUI/CLI）**
 
-开源 agentic 开发环境，把 AI 编码代理、代码、终端与 Git 集中到一个工作区，支持本地、远程机器与企业级 Fleet 分发。提供桌面应用、终端 UI、CLI 与 Node/Server 组件，覆盖 Windows/macOS/Linux。会话可在机器间迁移，机器按标签调度，自建 llama.cpp 模型服务器作为 provider。多 provider 订阅或 API key 登录，声明无遥测。还含会话分叉/回退、审查工作流、自动化触发、手机端与本地统计等功能。
+开源的 agentic 开发环境，把 AI 编码 agent、代码、终端和 Git 集到一个工作区，支持在本机、其他机器或整个组织范围内运行 agent。提供 Desktop 应用、TUI（altatui）、CLI（altacli）三种形态，并通过 CodeAlta Node/Server 组成 Fleet：会话可在机器间迁移、按标签调度、经端到端加密中继。登录 Claude、ChatGPT 或 GitHub Copilot 订阅或填 API key 即可使用；本地模型经 llama.cpp 服务器接入。支持 Windows/macOS/Linux，脚本一键安装，无遥测。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 桌面/TUI/CLI 三形态共享 profile、provider 与会话
-- Fleet：会话跨机迁移、按标签调度、机器配对与签名规则
-- 内置 llama.cpp 模型服务器（CUDA/ROCm/Vulkan/Metal）与 GGUF 下载
-- 声明不向开发者发送使用分析数据
+- Desktop/TUI/CLI 三形态共享 profile、providers 与会话
+- Fleet：会话跨机器迁移、按标签调度、Node/Server 端到端加密中继
+- 本地模型服务器按 GPU 安装 llama.cpp 构建（CUDA/ROCm/Vulkan/Metal）并下载 GGUF 模型
+- 多平台支持与本地统计、伪匿名化等本地功能
 
 ## 适用场景
 
-- 在多台机器上运行并调度 AI 编码代理会话
-- 用本地 GGUF 模型为代理会话提供推理后端
-- 按事件或计划自动启动代理处理 issue/PR
-- 从手机跟进和操控家里的代理任务
+- 在多台机器上统一管理和调度 AI 编码 agent 会话
+- 团队共享一台 Server 协调人员、机器与预算
+- 在 CI/脚本中用 CLI 无窗口运行同一批 agent
+- 用本地 GPU 运行的模型给会话提供 provider
 
 ## 场景标签
 
-`编码 Agent` `推理引擎` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: CodeAlta is an open-source agentic development environment, local and distributed: AI coding agents, your code, term
-> L53: - **Local models on your machines**: model servers install the llama.cpp build that fits each machine's GPUs (CUDA,
+> L43: For your fleet, CodeAlta Node runs sessions and automations on an always-on machine, a build machine or a cloud VM,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `75562fb49045` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4a6d7babd2e8` · [字段定义](../../DATASET.md)*

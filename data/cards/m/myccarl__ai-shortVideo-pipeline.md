@@ -2,9 +2,9 @@
 
 ⭐ 854 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/myccarl/ai-shortVideo-pipeline) · [官网](https://myccarl.github.io/ai-shortVideo-pipeline/) · 个人维护 · 中文 README
 
-**自托管 AI 短视频工作台：一个想法生成成片**
+**自托管 AI 短视频工作台：从创意/照片生成成片**
 
-自托管的短视频生成工作台：在画布上关联主角、场景与道具，逐镜头生成、审阅与局部重拍，可将产品照片转为带配音、字幕、价格卡的带货视频。流水线覆盖脚本撰写、事实收集、分镜、配音定时与逐镜头生成，支持按工作区隔离的多客户订单与移动端审阅。后端为 Python API 与 Java 网关，前端 Vue，通过 docker compose 一键启动；生成调用外部模型 API，需配置各家密钥；成本在生成前给出估算。
+自托管的 AI 短视频制作流水线：从一个想法、一张照片或商品图出发，在画布上编排主角、场景与道具并关联到每个分镜，逐镜头生成、审阅与局部重拍，最终合成含配音、字幕、音乐的成片；另提供商品带货视频（价格卡、logo、卖点）与多客户工作区、预算与用量记录。机制上采用 Drafts 480p 先审后转 1080p、视频模型可配置与故障回退、逐项计费预估。架构为 Python API + Java Gateway + Vue 前端，通过 Docker Compose 一键启动。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 画布关联主角/场景/道具，仅标记受影响镜头重拍
-- 24 个效果模板与支持时长/画幅估算
-- 模型可配置（Kling/Seedance 等），普通片段支持有序 fallback
-- 多客户工作区、逐条计费与月度限额
+- 画布统一编排主角/场景/道具，改动只标记受影响镜头重拍
+- 24 个效果模板（运镜、转场、商品镜头），4–10 秒、9:16/1:1/16:9
+- 视频模型可配置 Kling/Seedance 等，普通成片支持有序 fallback
+- 多客户工作区、逐项计费、每月限额与订单-审阅-交付流程
 
 ## 适用场景
 
-- 把产品照片做成带配音字幕的竖屏带货视频
-- 用一致角色逐镜头生成短剧或解说片
-- 以订单流程管理客户视频的审阅与交付
+- 把商品照片和卖点做成 9:16 带货短视频
+- 用固定角色批量产出有口播和字幕的短剧/解说片
+- 给多个客户分别管理工作区、预算和改稿交付
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`视频生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L43:  Click a poster to play a three-shot sample. Each film combines Kling Image 4.0 keyframes, Kling 4.0 Flash clips, C
-> L112: |🏢 **Multi-customer** Username/password sign-in, one workspace per customer, isolated data and separate limits.|🔌 
-> L149: git clone https://github.com/myccarl/ai-shortVideo-pipeline.git
+> L100: The whole film sits on one canvas. The lead, places and props are linked to each shot. Change one and the canvas f
+> L114: |🏢 **Multi-customer** Username/password sign-in, one workspace per customer, isolated data and separate limits.|🔌 
+> L174: > **Warning**: `WEB_FAKE_PIPELINE=1` replaces external LLM / Kling / TTS / BGM calls with deterministic local fake
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 low · 依据 README sha `ba6f383114be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `547abf98ef8b` · [字段定义](../../DATASET.md)*

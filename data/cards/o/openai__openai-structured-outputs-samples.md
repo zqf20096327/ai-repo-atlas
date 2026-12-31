@@ -2,15 +2,15 @@
 
 ⭐ 690 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/openai/openai-structured-outputs-samples) · 组织维护
 
-**OpenAI 结构化输出官方示例应用集（NextJS，3 个示例）**
+**面向开发者的 Structured Outputs Next.js 示例应用集**
 
-OpenAI 维护的示例代码仓库，演示 Structured Outputs API 特性：通过 JSON Schema 约束模型响应与工具调用，使输出可用于确定性工作流。包含三个 NextJS 应用：简历信息提取（结构化展示）、生成式 UI（动态生成 UI 组件）、对话助手（多轮对话+工具调用+生成式 UI组合）。使用需注册 OpenAI 账号并配置 API key，克隆仓库后进入各应用目录按其 README 本地运行，代码可作为项目起点修改复用。
+OpenAI 官方提供的三个 Next.js 示例应用，演示 Structured Outputs 的两种用法：通过 response format（text.format）让模型返回指定 JSON schema 的数据（简历抽取），以及通过 strict function calling 让模型为应用函数提供参数（Generative UI、对话助手）。三个示例均通过 Responses API 流式返回（store: false）。需要 Node.js 24 LTS 与 OpenAI API key，git clone 后按各示例内的 setup guide 安装依赖运行。MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,25 @@ OpenAI 维护的示例代码仓库，演示 Structured Outputs API 特性：通�
 
 ## 能力要点
 
-- 三个 NextJS 示例应用：简历提取、生成式 UI、对话助手
-- 演示 JSON Schema 约束模型输出与工具调用
-- 对话助手示例组合多轮对话、工具调用与生成式 UI
+- 三个示例：Resume Extraction、Generative UI、Conversational Assistant
+- 演示 response format（text.format）与 strict function calling 两种 schema 用法
+- 使用 Zod 定义 response schema，流式返回时展示部分结果
+- Generative UI 将工具参数映射为 React 组件渲染
 
 ## 适用场景
 
-- 学习如何用 Structured Outputs 构建可靠输出的应用
-- 以示例为起点搭建自己的信息提取或对话助手应用
-- 了解生成式 UI 的实现方式
+- 学习如何用 JSON schema 约束模型返回结构化数据
+- 为简历抽取类应用参考流式解析与展示方案
+- 参考 strict function calling 实现多轮工具调用助手
 
 ## 场景标签
 
-`聊天机器人` `教程课程` · 领域:对话与助手
+`教程课程` `文档解析` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L10: This repository contains a collection of sample apps showcasing the use of Structured Outputs.
-> L40: There are three sample apps in this repository:
+> L7: Structured Outputs lets you specify a JSON schema for the data a model returns. These Next.js apps show two ways to 
+> L24: 1. Install Node.js 24 LTS and get an OpenAI API key.
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `3028e499a417` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `abf78a018b06` · [字段定义](../../DATASET.md)*

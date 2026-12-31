@@ -2,9 +2,9 @@
 
 ⭐ 2,120 · C++ · 推送 2026-12-29 · [GitHub](https://github.com/Farama-Foundation/ViZDoom) · [官网](https://vizdoom.farama.org/) · 组织维护
 
-**基于 Doom 的视觉强化学习环境，供研究者训练评估智能体**
+**基于 Doom 的强化学习研究环境，供训练视觉智能体**
 
-ViZDoom 是基于 ZDoom 引擎构建的强化学习环境，智能体通过视觉观测玩 Doom。提供 Python（含 Gymnasium/Gym 包装器）与 C++ 双 API，支持单人/多人、同步/异步模式，可访问深度缓冲、音频缓冲、物体自动标注等观测，并支持自定义场景、回合录制与游戏内时间缩放。Farama 基金会维护；音频功能需系统安装 OpenAL；无兼容 wheel 时需从源码构建（C++11、CMake、Boost、SDL2）。原始 Doom 图形资源不可分发，需用户自备 WAD 文件。
+ViZDoom 是基于 ZDoom 引擎的强化学习环境，智能体通过视觉观察学习游玩 Doom，提供 Python（含 Gymnasium/Gym wrapper）与 C++ 双 API。支持单人与多人、异步/同步模式，可自定义分辨率与渲染参数，提供深度缓冲、音频缓冲、物体自动标注、屏幕外渲染、回合录制等接口，允许用脚本语言创建自定义场景。三平台可用，pip 安装提供预编译 wheel，无 wheel 时需从源码构建。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ ViZDoom 是基于 ZDoom 引擎构建的强化学习环境，智能体通过视�
 
 ## 能力要点
 
-- 提供 Python（含 Gymnasium 包装器）与 C++ 双 API
-- 支持 Linux/macOS/Windows，覆盖 x86-64 与 AArch64
-- 同步模式单线程最高每秒 7000 帧，体积数 MB
-- 自动标注画面中可见游戏物体，可访问深度/音频缓冲
+- Python（Gymnasium wrapper）与 C++ 双 API
+- 单人/多人、异步/同步模式，异步模式可缩放游戏时间
+- 深度缓冲、音频缓冲、可见物体自动标注等多模态观察接口
+- 示例含 PyTorch、TensorFlow、Theano 实现
 
 ## 适用场景
 
-- 训练基于像素输入的强化学习智能体
-- 构建自定义 Doom 场景做 RL 实验或基准
-- 开展多智能体或从示范学习研究
+- 训练以像素为输入的视觉强化学习智能体
+- 构建多智能体对战/协作实验环境
+- 创建自定义 Doom 场景做模仿学习或逆强化学习研究
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+`强化学习` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: ViZDoom lets you train and evaluate agents that play Doom using visual observations. It provides Python and C++ API
-> L22: - API for Python (including Gymnasium/Gym wrappers) and C++,
 > L38: ViZDoom API is **reinforcement learning** friendly (suitable also for learning from demonstration, apprenticeship l
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `022f1ff6297c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `441364179b1a` · [字段定义](../../DATASET.md)*

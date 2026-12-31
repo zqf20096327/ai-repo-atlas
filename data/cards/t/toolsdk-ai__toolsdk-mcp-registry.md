@@ -2,9 +2,9 @@
 
 ⭐ 949 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/toolsdk-ai/toolsdk-mcp-registry) · [官网](https://toolsdk.ai) · 组织维护
 
-**面向 AI 应用的 MCP 服务器注册表与统一网关**
+**面向 AI 应用开发者的 MCP 服务器注册表与网关**
 
-提供 MCP 服务器的结构化 JSON 注册表（收录 7110 个条目，按类别组织）与可自部署的 MCP Gateway：通过 HTTP API 检查服务器、发现工具并执行调用，将本地 STDIO 包与远程 Streamable HTTP 服务器桥接到 `/mcp/<registry-key>` 端点。支持 OAuth 2.1 代理、沙箱隔离执行（Sandock/Daytona/E2B）、联合发现（本地条目与官方 MCP Registry），以 Docker Compose 部署，内置 Meilisearch 与 OpenAPI 文档；条目提交需 Star 仓库。
+由 ToolSDK.ai 维护的 MCP 服务器注册表与自托管网关：收录 7193 个 MCP 服务器的结构化 JSON 配置与工具元数据，按类别组织；提供 Docker Compose 部署的 HTTP API 与 MCP Gateway，将本地 STDIO 包与远程 Streamable HTTP 服务器统一桥接给 MCP 客户端，内置沙箱执行（Sandock/Daytona/E2B/boxd）与 OAuth 2.1 代理。注册表数据可通过 GitHub Pages JSON 索引或 npm 包读取，社区可提交服务器条目。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 7110 个 MCP 服务器的结构化 JSON 注册表与公开索引
-- 统一网关桥接 STDIO 与 Streamable HTTP，暴露标准 MCP 端点
-- OAuth 2.1 代理与沙箱隔离工具执行
-- npm 包与公开 JSON 端点提供目录数据，含 Vercel AI SDK 工具适配
+- 收录 7193 个 MCP 服务器的结构化 JSON 配置与工具元数据
+- 自托管 MCP Gateway，经 /mcp/<registry-key> 桥接 STDIO 与 Streamable HTTP
+- 沙箱隔离执行工具，支持 Sandock、Daytona、E2B、boxd
+- 注册表索引可经 JSON 端点或 npm 包 @toolsdk.ai/registry 读取
 
 ## 适用场景
 
-- 为 AI 应用查找并接入 MCP 服务器
-- 自托管网关统一管理多个 MCP 工具的发现与调用
-- 将自己的 MCP 服务器提交到公共目录
+- 为 AI 应用查找并接入现成的 MCP 服务器
+- 自托管一个统一的 MCP 网关供开发环境客户端调用工具
+- 基于注册表 JSON 构建自己的目录或发现服务
+- 提交自己开发的 MCP 服务器以获得索引与徽章
 
 ## 场景标签
 
@@ -37,7 +38,7 @@
 
 ## 证据(README 行号)
 
-> L5: **The Enterprise MCP Registry & Gateway.**
+> L148: - **Structured Registry** - 7193 MCP servers organized by category, with reusable JSON configurations and tool met
 > L150: - **Unified Gateway** - Access local STDIO and remote Streamable HTTP tools through an HTTP API or a standard MCP 
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `5c4377a81f38` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `33363a1bd3e0` · [字段定义](../../DATASET.md)*

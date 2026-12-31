@@ -2,9 +2,9 @@
 
 ⭐ 2,308 · C · Zlib · 推送 2026-12-30 · [GitHub](https://github.com/codeplea/genann) · [官网](https://codeplea.com/genann) · 个人维护
 
-**面向 C 开发者的单文件前馈神经网络库**
+**C99 单文件前馈神经网络库：训练与预测**
 
-Genann 是用 C99 编写的极简前馈人工神经网络库，全部代码仅含 genann.c 与 genann.h 两个文件，无任何依赖。提供网络的创建、复制、释放、反向传播训练、文本格式存取与前向推理 API，默认 sigmoid 激活，可切换 tanh/relu/linear/threshold。权重存储在连续内存块中，便于配合爬山、遗传算法、模拟退火等直接搜索方法训练。附带四个示例（XOR、IRIS 数据集等）与测试套件，采用 zlib 许可。
+用 C99 编写的前馈人工神经网络库，仅由 genann.c 与 genann.h 两个文件构成，无外部依赖。提供网络创建/复制/释放、反向传播训练、文本格式的保存与读取，以及前向推理输出预测结果。权重集中存放在连续内存块中，可直接配合爬山法、遗传算法、模拟退火等直接搜索优化方法训练。支持 sigmoid/tanh/ReLU/linear/threshold 激活函数替换；genann_run() 非线程安全，多线程需使用 genann_run_r() 并传入各线程独立的 scratch 数组。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Genann 是用 C99 编写的极简前馈人工神经网络库，全部代码仅�
 
 ## 能力要点
 
-- C99 单文件实现，无依赖，直接加入项目即可使用
-- 实现反向传播训练，另兼容遗传算法等直接搜索训练方法
-- 权重存储于连续内存块，暴露 total_weights 与 weight 成员
-- 支持 sigmoid/tanh/relu/linear/threshold 激活函数切换
+- 单源文件+头文件，无依赖，加入项目即可使用
+- 提供反向传播训练，兼容遗传算法等直接搜索训练方式
+- 支持读取/保存文本格式网络，及 5 种可替换激活函数
+- genann_run_r() 提供带 scratch 数组的多线程推理接口
 
 ## 适用场景
 
-- 在 C 项目中嵌入轻量级前馈神经网络训练与推理
-- 用遗传算法等非梯度方法优化网络权重
-- 学习神经网络底层实现并按需修改源码
+- 在 C/C++ 项目中嵌入小型神经网络做预测
+- 教学或实验中演示反向传播与 XOR/IRIS 等经典任务
+- 用遗传算法等优化方法直接搜索网络权重
 
 ## 场景标签
 
- · 领域:机器学习/软件库
+ · 领域:机器学习/基础库
 
 ## 证据(README 行号)
 
 > L8: Genann is a minimal, well-tested library for training and using feedforward
-> L20: - Implements backpropagation training.
+> L116: Call `genann_run()` on a trained ANN to run a feed-forward pass on a given set of inputs. `genann_run()`
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `e756f421078c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `be83878b7694` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 878 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/daggerhashimoto/openclaw-nerve) · [官网](https://nerve.zone) · 个人维护
 
-**OpenClaw 的自托管 Web 控制台：语音、看板与运行监控**
+**为 OpenClaw 提供实时 Web 控制台的代理操作界面**
 
-以 Web 界面形式运行在 OpenClaw 网关前端的控制面板，本地或云端自托管部署。功能覆盖多 Agent 的统一控制面：会话树与子 Agent 检查、看板任务委派与审批流、cron 调度、工作区文件浏览与在线编辑、推到说话/唤醒词/本地 Whisper 转写与多 TTS 的语音交互，以及 token 用量、成本与上下文压力的可视化。前端 React 19，后端 Hono on Node.js，默认绑定 127.0.0.1，可启用密码认证后对外暴露。依赖 Node.js 22+、git 与 openclaw CLI 及一个 OpenClaw 网关。
+Nerve 是运行在 OpenClaw 网关前端的浏览器控制台：提供语音对话（按键说话、唤醒词、本地 Whisper 转写、多个 TTS 提供方）、代理看板任务流、工作区文件浏览与编辑、子代理会话树、内联图表/地图/数学渲染，以及 token 用量与成本可见性。支持本地/混合/云/Tailscale 部署模式，默认绑定 127.0.0.1，需 Node.js 22+、git 与 OpenClaw 网关，macOS/Linux 可用。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多 Agent 单一控制面：工作区、子 Agent、记忆与技能按 Agent 隔离
-- 语音输入：本地 Whisper 转写、唤醒词、多语言停止短语、四种 TTS 提供方
-- 看板工作流：任务委派、提案收件箱、审批/退回评审循环
-- 可观测性：token 用量、成本、上下文压力与 Claude Code/Codex 计划限额
+- 多代理舰队控制平面：每代理独立工作区、子代理、记忆与技能
+- 内置语音链路：本地 Whisper 转写、唤醒词、四个 TTS 提供方
+- 看板工作流、cron 调度、评审流与提案收件箱
+- token 用量、成本、上下文压力与 Claude Code/Codex 计划限额可见
 
 ## 适用场景
 
-- 在浏览器里统一管理多个 OpenClaw Agent 的会话与任务
-- 用看板给 Agent 派活并审批产出结果
-- 通过语音与 Agent 对话并实时查看富输出（图表/地图/公式）
-- 跟踪长任务运行中的 token 消耗与成本
+- 在一个界面中同时操作和观察多个 OpenClaw 代理
+- 通过语音与代理对话并让其操作工作区文件
+- 用看板给代理分派任务并审批其返回结果
+- 跟踪长任务的 token 消耗与成本
 
 ## 场景标签
 
-`工作流自动化` `LLM 可观测性` `语音 Agent` · 领域:效率与自动化
+`语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L58: Run multiple agents from one place. Each agent can have its own workspace, subagents, memory, identity, soul, and s
-> L182: Nerve sits in front of the gateway and gives you a richer operating surface in the browser.
-> L192: OpenClaw remains the engine. Nerve gives it a cockpit.
+> L183: Nerve sits in front of the gateway and gives you a richer operating surface in the browser.
+> L186: Browser ─── Nerve (:3080) ─── OpenClaw Gateway (:18789)
+> L193: OpenClaw remains the engine. Nerve gives it a cockpit.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `06a6fd980db1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c26deb4f707c` · [字段定义](../../DATASET.md)*

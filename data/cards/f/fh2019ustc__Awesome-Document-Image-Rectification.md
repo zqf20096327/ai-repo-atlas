@@ -2,9 +2,9 @@
 
 ⭐ 577 · 推送 2026-12-28 · [GitHub](https://github.com/fh2019ustc/Awesome-Document-Image-Rectification) · 个人维护
 
-**文档图像矫正领域论文、数据集与演示的论文集清单**
+**文档图像矫正领域的深度学习论文清单**
 
-按年份与发表 venue 组织的文档图像矫正（dewarping/rectification）文献清单：收录 2018–2026 年约 50 篇深度学习方法论文，部分条目附代码仓库与 DocUNet Benchmark 上的矫正结果链接；另设数据集章节区分 Real/Synthetic 类型，及在线演示章节（huggingface、self-hosted 等托管方式）。用 * 标注涉及光照校正的工作。维护者为个人，内容为静态目录，无安装或运行环节。
+按年份与发表会议组织文档图像矫正（dewarping/rectification）领域的深度学习论文列表，覆盖 2018 至 2026 年的 CVPR、ICCV、ECCV、SIGGRAPH 等会议与期刊论文，每条附代码仓库与 DocUNet Benchmark 上的矫正结果链接；另设数据集章节（区分 Real/Synthetic 类型）与在线演示章节（含 huggingface 与 self-hosted 托管入口）。面向需要检索该领域文献、代码与数据的研究者。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 收录 2018–2026 年文档图像矫正深度学习论文约 50 篇
-- 条目附代码仓库与基准结果链接
-- 数据集章节按 Real/Synthetic 分类
-- 在线演示章节列出 huggingface/self-hosted 托管入口
+- 收录 2018-2026 年文档图像矫正相关论文并附代码与结果链接
+- 数据集章节区分 Real/Synthetic 类型并提供链接
+- 在线演示章节列出 huggingface/self-hosted 托管的 demo 入口
+- 以星号标注涉及光照校正的工作
 
 ## 适用场景
 
-- 查找文档图像矫正方向的论文与开源实现
-- 为方法对比寻找公开数据集
-- 查找可在线试用的矫正模型演示
+- 查找文档矫正方向的论文与开源代码
+- 为实验挑选合适的训练/评测数据集
+- 快速试用各方法的在线 demo 对比效果
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L2: > A comprehensive list of awesome document image rectification methods based on deep learning.
 > L5: # Papers
+> L62: # Datasets
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `58f1b95976f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b43a8af00c10` · [字段定义](../../DATASET.md)*

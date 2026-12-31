@@ -2,9 +2,9 @@
 
 ⭐ 3,075 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/youssofal/MTPLX) · [官网](https://mtplx.com) · 个人维护
 
-**在 Apple Silicon Mac 上运行大模型的本地推理引擎与应用**
+**Apple Silicon 上的本地 LLM 推理引擎：Mac 应用+CLI+API**
 
-MTPLX 提供 Mac 应用与命令行工具，用多 token 预测（MTP）加速 Qwen、Mistral、Inkling 等模型在 M1–M5 芯片上的本地推理，默认不做 KV 缓存压缩、推理结果经完整模型校验，并可切换 S-Mode 降低精度换取速度。面向希望在 Mac 本地运行模型并接入编码 agent 的用户，通过 OpenAI 与 Anthropic 兼容 API 对外服务。需要 Apple Silicon 与 macOS 14 及以上，大内存模型包对内存要求高。
+面向 Apple Silicon（M1-M5，macOS 14+）的本地大模型运行工具，以 C++ 与 Metal 自研引擎实现多 token 预测（MTP）加速，配拒绝采样与残差校正保持输出无损。提供 Mac 应用、mtplx CLI、OpenAI 与 Anthropic 兼容 API 三种形态；模型按 Bare Speed / Optimized Speed / Optimized Quality 三档打包，可按内存选型，M1/M2 有专属 FP16 构建。一键启动 Claude Code、Codex、OpenCode 等编码 agent，支持多个 agent 共享与图片输入。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ MTPLX 提供 Mac 应用与命令行工具，用多 token 预测（MTP）加速 Q
 
 ## 能力要点
 
-- Mac 应用与 CLI 双形态，提供 OpenAI 与 Anthropic 兼容 API
-- 多 token 预测加速，默认无损（不压缩 KV 缓存/注意力/激活），每个推测 token 经完整模型校验
-- 按内存分三档模型包（Bare Speed / Optimized Speed / Optimized Quality），M1/M2 另有 FP16 构建
-- 一键启动 Claude Code、Codex、OpenCode 等编码 agent，多 agent 可共享同一实例
+- 多 token 预测（MTP）加速，默认无损、可切换 S-Mode
+- Mac 应用、CLI、OpenAI/Anthropic 兼容 API 三种提供形式
+- 模型按内存分三档打包，应用按芯片与内存自动推荐
+- 一键启动多个编码 agent 并支持截图输入
 
 ## 适用场景
 
-- 在 Mac 本地离线运行大模型做对话、看图与写代码
-- 把本地模型接入 Claude Code / Codex / OpenCode 等编码 agent
-- 按 Mac 内存选择合适的模型精度档位
-- 为本地模型建立 OpenAI/Anthropic 兼容的 API 端点
+- 在没有云 API 的 Mac 上本地运行 Qwen/Mistral 系列模型
+- 给 Claude Code、Codex 等编码 agent 接本地模型后端
+- 按本机内存选择速度或质量优先的模型打包
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型网关` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: **MTPLX runs large language models on your own Mac, quickly and without giving up quality.** It is a free, open-sou
+> L17: MTPLX is the project that brought this to the Mac. It runs on an engine of its own, written in C++ and Metal.
 > L37: Claude Code, Codex, OpenCode, Pi and Hermes start from the app with one click. Anything else that speaks the OpenAI
-> L104: How MTPLX compares with other Apple Silicon local inference engines, with a version, a machine and a date on every
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `578dd6ecdd65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9e0f877e1275` · [字段定义](../../DATASET.md)*

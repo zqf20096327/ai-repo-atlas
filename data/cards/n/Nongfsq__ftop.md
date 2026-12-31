@@ -2,9 +2,9 @@
 
 ⭐ 472 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Nongfsq/ftop) · [官网](https://github.com/Nongfsq/ftop/releases/latest) · 个人维护 · 中文 README
 
-**Apple Silicon Mac 的浮动玻璃面板系统监视器**
+**Apple Silicon Mac 上的悬浮玻璃面板系统监视器**
 
-面向 Apple Silicon Mac 的原生窗口系统监视器：以一块可任意缩放的浮动面板替代常驻终端监控，展示每核 CPU、内存压力、网络速率、GPU 使用与频率、整机功耗、温度及最繁忙进程（含进程卡片与结束进程操作）。布局随窗口大小自适应；支持菜单栏显示 1-3 项读数、JSON5 配置文件、每日自动更新、登录自启，以及通过 sudo 授予的辅助工具查看系统进程。要求 macOS 15+，仅支持 Apple Silicon。
+面向 Apple Silicon Mac 的原生窗口系统监视器，以一个可任意缩放的悬浮面板取代常驻终端标签页：显示每核使用率与频率、内存/压缩/swap、网络上下行、GPU 使用与显存功耗、整机功耗、温度，以及折叠辅助进程后的应用排行，仅显示当前状态、无历史曲线。支持菜单栏显示 1-3 项读数、JSON5 配置文件、隐藏时停止采集以降低占用、每日自更新与 sudo ftop grant 查看系统进程。限制：仅 Apple Silicon、需 macOS 15+，频率/温度依赖私有接口。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 单面板自适应任意窗口尺寸，布局随大小切换
-- 每核 CPU 频率与温度读数（经 IOReport/HID 私有接口）
-- 菜单栏可同时显示 CPU/内存/GPU 等 1-3 项读数
-- 隐藏或被遮挡时近乎停止读取以降低开销
+- 面板任意缩放时自动适配布局，内容不裁剪不留空
+- 每核一列显示使用率与实时频率，GPU 独立列并显示显存与瓦数
+- 隐藏或完全遮挡时停止读取，占用降至 0.0–0.1%
+- 菜单栏可并排显示最多三项读数（CPU/内存/swap/GPU/网络/功耗）
 
 ## 适用场景
 
-- 本地跑大模型或编译时一眼看清各核、GPU 与内存占用
-- 找出占用 CPU 的具体应用并直接结束其进程
-- 在菜单栏常驻监视 GPU 或功耗读数
+- 本地模型运行、agent 编译或长时间构建时一眼查看核、内存、网络占用
+- 定位哪个应用占用 CPU/GPU 资源
+- 常驻菜单栏查看系统状态而不开窗口
 
 ## 场景标签
 
- · 领域:系统工具/系统监控
+ · 领域:系统工具/桌面应用
 
 ## 证据(README 行号)
 
-> L3:  A small, quiet system monitor for Apple Silicon Macs. One floating glass panel that works at any size.
 > L13: ftop replaces the terminal monitor you keep open in a spare tab with a native window
+> L40: |**GPU**|A column of its own beside the cores. The fill is usage weighted by clock, unlike the cores' busy time, so
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `78c09b04e29f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5afcdb37f167` · [字段定义](../../DATASET.md)*

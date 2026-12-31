@@ -2,9 +2,9 @@
 
 ⭐ 326 · Python · 推送 2026-12-30 · [GitHub](https://github.com/MieMieeeee/ComfyUI-Mie-Tela) · 个人维护 · 中文 README
 
-**ComfyUI 插件：调用 Tela 运行时生成带音频的视频并编辑/放大图像视频**
+**在 ComfyUI 中调用 Tela 运行时生成 MiniMax H3 音视频**
 
-在 ComfyUI 中封装官方 Tela 运行时的自定义节点集：可生成带音频的视频（FL2VA）、从参考图/参考视频生成（Ref2VA）、替换主体、视频续接、配音替换、人脸修复（YOLO/SAM3 追踪）、ControlNet 控制（深度/姿态/边缘）以及两阶段 AV Latent 原生放大，支持加速 LoRA。插件内置运行时下载与版本管理（Check Runtime / Update Tela），推荐 Windows/Linux 使用 Tela v0.6.1（cu128 默认、cu134 可选）。无实体 32GB 内存的机器部分功能未经测试，显存与内存预算需按节点设置控制。
+ComfyUI 自定义节点插件，通过官方 Tela 运行时在 ComfyUI 内生成带音频的视频、编辑图像、替换片段中的主体并放大已有图像视频。功能覆盖 FL2VA、Ref2VA、加速 LoRA、两阶段 AV Latent 上采样、视频续写、RefMod 多参考视频/音频、FaceFix、配音等。插件管理 Tela 运行时的下载与更新（推荐 v0.6.1），支持 VRAM/RAM 预算、模型驻留、多 GPU 选择。面向使用 ComfyUI 的视频生成用户。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 在 ComfyUI 节点图中调用官方 Tela 运行时生成带音频的视频
-- 支持最多 16 个参考视频与 16 个独立音频片段的 Ref2VA References V2
-- 两阶段 AV Latent 原生放大、续接（Extend V2）与配音替换（Dub Video）
-- 内置运行时下载/更新管理，支持 GITHUB_ENDPOINT 镜像下载
+- 在 ComfyUI 内调用官方 Tela 运行时生成带音频的视频
+- Ref2VA References V2 支持最多 16 个参考视频与 16 条音频
+- 两阶段 AV Latent 原生上采样与 VRAM/RAM 预算控制
+- 多 GPU 选择与运行时诊断（Check Runtime）
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中生成带音轨的视频
-- 用参考视频提取人物动作并替换背景场景
-- 对已有视频续接、放大或替换配音
-- 低显存环境下按 VRAM Budget 运行 H3 模型
+- 在 ComfyUI 工作流中生成带音轨的 H3 视频
+- 从多个参考视频合成人物动作与场景设置
+- 低显存环境下限制 VRAM 预算运行 H3 渲染
+- 对已有视频续写、配音或放大分辨率
 
 ## 场景标签
 
-`视频生成` `图像生成` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L17: ## What this plugin implements
 > L19: Use the official Tela runtime in ComfyUI to generate videos with audio, edit images, replace a subject in a clip, o
 > L21: **Recommended runtime for Windows and Linux: Tela v0.6.1** (cu128 by default, cu134 optional). Fresh installs and *
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5f233f78f314` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9b4a13b2f365` · [字段定义](../../DATASET.md)*

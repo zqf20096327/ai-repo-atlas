@@ -2,9 +2,9 @@
 
 ⭐ 1,282 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/LocalMaxxer/LocalMaxxer) · [官网](https://LocalMaxxer.org) · 组织维护
 
-**在 8GB GPU 上离线快速运行大 MoE 模型的本地引擎**
+**本地 LLM 推理与 Agent 桌面应用：8 GB 显卡离线跑大模型**
 
-用 Rust + Vulkan 从零编写的本地 LLM 运行引擎，面向 Windows、macOS（Apple Silicon）与 Linux。核心机制是 MoE 专家分布：把每层最常用的专家留在 GPU，其余在 CPU 与 RAM 上并行运行，配合投机解码（drafter 猜 8 个 token、大模型一次校验）与 Turbo 模式（GPU 保留热点部分、其余从 SSD 流式读取），使 700B+ 参数模型可在 16GB RAM + 8GB 显存上运行。提供安装包与终端一键安装，含 Skills 系统、PC 操作代理（文本/语音）、代码生成视频（MP4 输出）等功能。
+基于 Rust 与 Vulkan 的本地推理引擎，跨 Windows/macOS/Linux 运行 Hugging Face 上的模型，宣称在 8 GB 显存上以 100 tok/s 跑 Qwen 4、30 tok/s 跑 DeepSeek V4.1 Flash。内置双引擎（针对单模型手工调优的 Turbo 与通用引擎），采用 GPU/CPU 分工与 SSD 流式读取机制容纳超显存模型。附带 MaxxBot 定时机器人流水线、PC Maxxer 桌面操作代理与计划执行工具模式。提供安装包与一键终端安装脚本。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Rust + Vulkan 引擎，无 CUDA/ROCm/Python，支持 NVIDIA 与 AMD 显卡
-- MoE 专家分配：GPU 保留高频专家，CPU 同步运行其余专家
-- Turbo 模式在 16GB RAM + 8GB 显存运行 700B+ 参数的 DeepSeek V4.1 Flash
-- Skills 系统（.md 导入，兼容 OpenClaw/Anthropic SKILL.md）与 PC Maxxer 操作代理
+- Rust + Vulkan 引擎，支持 NVIDIA/AMD/Intel/Apple Silicon
+- 双引擎：Turbo 手工调优 + General 跑 Hugging Face 全部模型，超出显存部分分流至 RAM 与 SSD
+- MaxxBot 定时机器人可组环式流水线，读取/写入文件、运行命令、联网搜索
+- PC Maxxer 以窗口元素（非截图）驱动桌面点击与输入，Esc 中止、敏感操作先询问
 
 ## 适用场景
 
-- 在 8GB 显卡的游戏 PC 上离线运行大参数 MoE 模型
-- 无网络/隐私要求场景下本地使用 LLM 对话与代码生成
-- 通过语音或文本让 AI 操作 PC 完成任务
-- 用代码生成方式制作带配音音乐的 MP4 短视频
+- 在本地离线运行 Qwen 4 / DeepSeek 等模型进行对话与写代码
+- 配置多个定时机器人自动完成检索、整理、写稿的夜间流水线
+- 用语音或文字让模型代为操作 PC/Mac 上的应用
+- 在 8 GB 显卡与 16 GB 内存上运行 700B+ 参数的量化模型
 
 ## 场景标签
 
-`推理引擎` `GUI 自动化` · 领域:效率与自动化
+`推理引擎` `AI 助手` `GUI 自动化` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L10:  Engine: Rust
-> L212: Qwen 4 has 35 billion parameters, but each token only needs about 3 billion of them. LocalMaxxer keeps the parts y
-> L222: ## How Is LocalMaxxer Different From Ollama Or LM Studio?
+> L3:  LocalMaxxer: Qwen 4 At 100 tok/s And DeepSeek V4.1 At 30 tok/s On An 8 GB GPU
+> L117: ## Run Any Model From Hugging Face
+> L136:  Turbo Tuned by hand for one model at a time, with its own drafter wherever there is one The list above
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `90a1c2f08662` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `121df097d598` · [字段定义](../../DATASET.md)*

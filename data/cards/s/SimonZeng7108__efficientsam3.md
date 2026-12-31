@@ -1,10 +1,10 @@
 # SimonZeng7108/efficientsam3
 
-⭐ 726 · Jupyter Notebook · 推送 2026-12-30 · [GitHub](https://github.com/SimonZeng7108/efficientsam3) · [官网](https://simonzeng7108.github.io/efficientsam3/) · 组织维护
+⭐ 726 · Jupyter Notebook · 推送 2026-12-30 · [GitHub](https://github.com/SimonZeng7108/efficientsam3) · [官网](https://simonzeng7108.github.io/efficientsam3/) · 个人维护
 
-**将 SAM3 蒸馏为轻量模型，用于边缘端概念分割与跟踪**
+**将 SAM3 蒸馏为轻量边缘模型，实现快速提示分割与跟踪**
 
-面向视觉研究与边缘部署的模型压缩项目：通过从 SAM1/2/3 的渐进式分层知识蒸馏，把 SAM3 的视觉与文本编码器替换为轻量学生模型（EfficientViT/RepViT/TinyViT + MobileCLIP），全量模型约 89-95M 参数（官方标注比 ImageSAM3 小约 89%）。提供权重下载（HuggingFace）、Python 接口、COCO 评估脚本与多数据集下载脚本，支持 ONNX/TensorRT 导出；训练分 Stage 1/2/3，Stage 2 权重尚未发布。要求 Python 3.10+、PyTorch 2.0+，GPU 需 CUDA 11.8+。
+EfficientSAM3 通过渐进式层次知识蒸馏，将 SAM3 的视觉编码器与文本编码器压缩为轻量学生模型（EV-M/RV-M/TV-M，89.2M-95.3M 参数，约为原模型的 10%），用于快速的可提示概念分割与跟踪；另提供仅替换文本编码器的 SAM3-LiteText 系列。面向在边缘设备部署分割模型的开发者与研究者，提供 HuggingFace 权重下载、git clone + pip 安装、COCO 等数据集评测脚本，并支持 ONNX/TensorRT 导出（CoreML 待完成）。Apache 2.0 许可，由布里斯托大学研究者主导。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 渐进式分层蒸馏压缩 SAM3 视觉+文本编码器
-- 全量模型 89.2M-95.3M 参数，官方标注比 ImageSAM3 小 89%
-- ONNX/TensorRT 导出支持跨平台部署
-- 权重发布于 HuggingFace，SAM3-LiteText 被 ICMR2026 接收
+- 轻量全模型 EV-M/RV-M/TV-M，参数量较 ImageSAM3 缩小约 90%
+- SAM3-LiteText 仅替换文本编码器为 MobileCLIP 变体
+- 提供 ONNX/TensorRT 导出以支持跨平台部署
+- 附带 COCO、DAVIS、SA-1B 等数据集下载脚本与评测脚本
 
 ## 适用场景
 
-- 在边缘设备上运行可提示的概念分割与跟踪
-- 研究知识蒸馏在分割基础模型上的应用
-- 在 COCO/DAVIS/SA-V 等数据集上评测轻量分割模型
+- 在边缘设备上运行提示式概念分割与视频目标跟踪
+- 研究视觉/文本编码器知识蒸馏方法
+- 在 COCO 等基准上评测轻量分割模型
+- 导出 ONNX/TensorRT 部署到跨平台环境
 
 ## 场景标签
 
-`目标检测` · 领域:感知与多模态
+`目标检测` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L1: # EfficientSAM3: Progressive Hierarchical Knowledge Distillation from SAM1, 2 and 3
 > L29: EfficientSAM3 compresses both SAM3's vision encoder and text encoder into lightweight student models while maintain
+> L54: ## Installation
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `a07d14753d2c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `659dce1283c0` · [字段定义](../../DATASET.md)*

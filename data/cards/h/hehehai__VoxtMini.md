@@ -2,9 +2,9 @@
 
 ⭐ 977 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/hehehai/VoxtMini) · [官网](https://actnow.dev/voxtmini) · 个人维护 · 中文 README
 
-**macOS 本地模型语音输入工具：快捷键说出即转写**
+**macOS 本地语音输入工具：任意应用中转写、翻译、改写**
 
-运行于 macOS 的语音输入应用：在任意应用中按快捷键说话，文字即出现在光标处。提供三种核心功能——转写（实时文字，可选 LLM 清理口头填充词与标点）、翻译（译为英/中/日文）、改写（口述修改所选文本），另带应用增强、自定义词典（人名与术语）和历史回放与追问。模型默认本地运行于 Apple silicon 的 MLX（Qwen3-ASR、Whisper 等），可按功能切换 Apple 或远程服务；音频与文字默认留在本机，密钥存于 Keychain。以 Go 重写自 Voxt。
+Voxt 的 Go 重写版，行为延续 Voxt 但设置更少。在任意应用中按快捷键说话，文本出现在光标处；提供转写（边说边出文本，可选语言模型清理）、翻译（英/中/日，可选中文本快捷键翻译）、改写（口述修改所选文本，答案卡片中追问）三类功能，另含按应用组配置的增强、自定义词条典与带录音的历史记录。本地模型基于 MLX 运行 Qwen3-ASR/Whisper 与语言模型，可选远程服务按功能启用。需 Apple silicon 与 macOS 15+，Apache 2.0。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 任意应用内快捷键语音输入，实时转写并可由 LLM 清理标点与填充词
-- 本地模型默认运行于 MLX（Qwen3-ASR、Whisper、Qwen3.5 等），按需下载
-- 支持端词停止录音（如"完毕"）与自定义词典纠正人名术语
-- 按功能可选远程服务，密钥存 Keychain，无账号与分析
+- 本地模型默认路径：Qwen3-ASR/Whisper 语音与 Qwen3.5、Hy-MT2 等语言模型，基于 MLX
+- 转写/翻译/改写三模式，全局快捷键在任意应用内出文本
+- 自定义词条典（分类、使用计数、按组词条）与带录音回放的历史记录
+- 中文结果固定为简体；音频文本默认留在本机，密钥存 Keychain
 
 ## 适用场景
 
-- 在任意应用中用语音代替打字输入文字
-- 口述内容实时翻译成英文、中文或日文
-- 选中文字后口述指令进行改写或提问
-- 为语音识别定制人名与专业术语词典
+- 在任意应用中口述输入替代打字
+- 口述内容直接译成英/中/日
+- 选中文本后用语音指令改写措辞或生成新文本
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`语音识别` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: Voice input for macOS on local models: press a shortcut in any app, speak, and the text appears at your cursor.
-> L22: **Transcribe — speech to text**
 > L57: - **Local** (the default): Qwen3-ASR and Whisper for speech, Qwen3.5, Hy-MT2 and more for language, on MLX. Downloa
+> L59: - **Remote** (only if you choose one, per feature): OpenAI, Gemini, Anthropic, DeepSeek, Doubao, Alibaba Cloud and 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `356fa8bd82b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bcc4ff33248c` · [字段定义](../../DATASET.md)*

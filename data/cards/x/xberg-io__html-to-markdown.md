@@ -2,9 +2,9 @@
 
 ⭐ 908 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/xberg-io/html-to-markdown) · [官网](https://docs.html-to-markdown.xberg.io) · 组织维护
 
-**多语言 HTML→Markdown 转换库，供开发者在各类语言中调用**
+**Rust 核心的 HTML→Markdown 转换库，提供 16 种语言绑定**
 
-以 Rust 为核心、通过绑定覆盖 16 种语言（含 CLI 与 WASM）的 HTML 转 Markdown 工具：一次 convert() 调用处理未闭合标签、CDATA、嵌套表格、混合编码等脏输入，输出 CommonMark 或 Djot；同一趟还可抽取页面元数据（Open Graph、JSON-LD 等）与结构化表格，并提供 Visitor API 改写转换后的 AST。面向需要在爬取、RAG 预处理、内容迁移管线中做 HTML 清洗的开发者。Rust crate 需 Rust 1.99+。
+以 Rust 为核心的 HTML→Markdown 转换引擎，通过单入口 convert() 将损坏或非规范的 HTML（未闭合标签、CDATA、嵌套表格、混合编码等）转换为 CommonMark 或 Djot，同一转换在各语言间输出一致。同一遍处理可提取页面元数据（Open Graph、Twitter、JSON-LD 等）与结构化表格，并提供 Visitor API 用于改写转换后的 AST，支持标准/严格/宽松预处理预设。README 未提供 docker 方式，Rust crate 需 Rust 1.99+，PHP 为原生扩展需用 PIE 安装。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 16 种语言绑定共享同一 Rust 核心，跨语言输出一致
-- 分层解析：字节扫描 → DOM 遍历 → html5ever 修复
-- 元数据抽取（Open Graph、Twitter、JSON-LD、microdata、RDFa）
-- 提供 CLI（html-to-markdown/h2m）与面向 AI 编码助手的 Agent Skills/插件
+- 16 种语言绑定共享同一 Rust 核心，跨语言输出字节一致
+- 处理未闭合标签、CDATA、嵌套表格等真实 HTML 输入
+- 同遍提取 Open Graph、Twitter、JSON-LD 等元数据
+- 提供 CLI（cargo/brew/scoop 安装）与 Agent Skills 插件包
 
 ## 适用场景
 
-- 为 RAG 管线把爬取到的网页转成 Markdown
-- 内容迁移时批量转换含脏标签的存量 HTML
-- 抽取网页元数据与表格供下游处理
-- 在 AI 编码助手中以插件形式调用转换工具
+- 为 RAG 流水线做网页正文抽取与文本预处理
+- 爬虫结果批量转换为 Markdown 存储
+- 在多语言技术栈中统一 HTML 内容转换逻辑
 
 ## 场景标签
 
-`RAG` `文档解析` · 领域:知识与检索
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L72: Turn messy, real-world HTML into clean Markdown — from the language you already work in.
 > L76: Feed html-to-markdown the HTML you actually have — unclosed tags, CDATA, custom elements, broken entities, nested t
-> L243: Install the html-to-markdown plugin from `xberg-io/html-to-markdown`. It ships the html-to-markdown agent skills —
+> L84: |**16 languages, one Rust core**|Rust, Python, Node.js, WASM, Java, Go, C#, PHP, Ruby, Elixir, R, Dart, Kotlin (And
+> L339: - Xberg — the open-source content-intelligence engine: text, tables, and metadata from 101 formats (115 file exten
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `be230e519f30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `762a739d9840` · [字段定义](../../DATASET.md)*

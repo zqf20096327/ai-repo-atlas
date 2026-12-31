@@ -2,9 +2,9 @@
 
 ⭐ 661 · Jupyter Notebook · MIT · 推送 2026-12-29 · [GitHub](https://github.com/CornellNLP/ConvoKit) · [官网](https://convokit.cornell.edu/documentation/) · 组织维护
 
-**对话分析工具包：为研究者和开发者提取对话特征与社会现象**
+**面向研究者的会话特征提取与社会现象分析工具包**
 
-Cornell NLP 组维护的 Python 工具包，提供统一接口（与 scikit-learn 兼容）提取对话特征并分析社会现象，如语言协调度、礼貌策略、对话走势预测（CRAFT 神经模型）、超图结构表示、关键转折点识别等。随包附带 20 余个开箱即用的对话数据集（Wikipedia、Reddit、最高法院、电影对白等），可用 convokit.download() 下载，也支持加载自定义语料。需 Python 3.10+，安装后还需下载 spaCy 英文模型与 NLTK punkt 模型。
+Cornell 团队维护的 Python 工具包，以兼容 scikit-learn 的统一接口提取会话特征并分析社会现象，涵盖语言协调、礼貌策略、期望会话上下文框架、超图会话表示、语言多样性、会话结果预测（CRAFT）、话轮转向与关键时刻等方法。随包附带 20 余个可下载语料（Wikipedia、Reddit、最高法院、电影对白等）及示例脚本，支持加载自定义语料。需 Python ≥ 3.10，并依赖 spaCy 英文模型与 NLTK punkt。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Cornell NLP 组维护的 Python 工具包，提供统一接口（与 scikit-lear
 
 ## 能力要点
 
-- 统一接口实现语言协调度、礼貌策略、转折点等多项对话分析方法
-- 附带 20 余个对话数据集，convokit.download() 一键获取
-- CRAFT 神经模型可对对话结果进行在线预测
-- 支持通过 convokit.Corpus 对象加载自定义数据集
+- 统一接口实现语言协调、礼貌策略、超图表示等会话分析方法
+- 内置 20 余个开箱即用的会话语料，通过 convokit.download() 获取
+- CRAFT 神经模型在线预测会话未来发展结果
+- 支持将自定义数据集载入 convokit.Corpus 对象使用
 
 ## 适用场景
 
-- 对 Reddit/Wikipedia 等社区对话做社会现象计算分析
-- 获取现成标注对话语料用于研究或建模
-- 预测对话走向（如是否恶化为人身攻击）
+- 分析 Wikipedia/Reddit 等平台对话中的社会现象
+- 对会话进行礼貌策略或语言多样性等特征计算
+- 预测在线讨论是否会发展为攻击性行为
+- 将自有会话数据导入 Corpus 做研究分析
 
 ## 场景标签
 
@@ -39,6 +40,7 @@ Cornell NLP 组维护的 Python 工具包，提供统一接口（与 scikit-lear
 
 > L11: This toolkit contains tools to extract conversational features and analyze social phenomena in conversations, using
 > L44: A neural model for forecasting future outcomes of conversations (e.g., derailment into personal attacks) as they de
+> L56: ConvoKit ships with several datasets ready for use "out-of-the-box".
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `8ac0d623fd0c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `169923d77460` · [字段定义](../../DATASET.md)*

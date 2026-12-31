@@ -2,9 +2,9 @@
 
 ⭐ 2,164 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/OpenOSINT/OpenOSINT) · [官网](https://openosint.tech) · 组织维护
 
-**面向调查者与安全研究员的开源 OSINT 智能体**
+**面向调查者的开源 OSINT agent：自然语言驱动 22 个公开情报工具**
 
-把 22 个公开来源查询工具（DNS/WHOIS/RDAP、泄露库、Shodan 等）封装在自然语言聊天、CLI、Web UI 与 MCP server 之后；默认仅启用被动查询，主动接触目标需 --allow-active 显式开启。工具以真实 Python 代码执行，AI 文本前先列出各检查运行情况；agent skill 要求每条发现引用其工具调用来源。启动无需 API key，部分工具需第三方 key；提供 pip/uvx 安装与 docker compose 部署。
+以自然语言界面驱动 22 个公开来源调查工具的开源 OSINT agent，面向调查人员与安全研究者。核心机制：工具以真实 Python 代码运行，执行结果在 AI 文本之前列出各项检查的状态；默认仅提供被动查询工具，触达目标的活动检测需 --allow-active 显式开启。可通过 uvx 直接运行、pip 安装或 docker compose 部署，并以 MCP server、Claude Code 插件和 Agent Skill 形式接入客户端；多数工具无需 API key，部分工具需自装 sherlock、holehe 等本地二进制。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 22 个公开来源工具经自然语言接口调用，多数无需 key
-- 默认被动模式：接触目标的工具需 --allow-active 且不出现在 MCP tools/list
+- 22 个 OSINT 工具（DNS/WHOIS/RDAP/泄露查询/子域/用户名/电话等）
 - MCP server 与 Claude Code 插件，兼容 Cursor 等客户端
-- FollowTheMoney 实体图谱与 statement 级来源追溯
+- 默认被动模式，主动检测需 --allow-active 且不进入 MCP tools/list
+- Web UI 含流式聊天、3D globe 与 FollowTheMoney 实体图
 
 ## 适用场景
 
-- 对可疑发件邮箱做被动来源核查并给出带出处的判定
-- 以自然语言批量查询域名注册、DNS 与暴露面信息
-- 在 Claude Code / MCP 客户端中直接调用 OSINT 工具链
+- 用自然语言对邮箱/域名/用户名做被动开源情报调查
+- 在 Claude Code 中生成附工具调用出处的调查报告
+- 评估域名外部暴露面并获得 A-F 分级报告
+- 通过 MCP 客户端集成 OSINT 查询能力
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L2:  OpenOSINT is an open-source OSINT agent for investigators and security researchers: 22 public-source tools behind a
-> L26: # Or one direct check, no AI involved. --allow-active lets it contact the domain (TLS, headers)
 > L97: Tools run as real Python code. In the shell, `multi` and the web chat, code lists which checks ran, failed or did n
+> L101: Agents and MCP clients are only offered tools that query third-party sources or compute locally. Anything that tou
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `88fa3b670338` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8f18ce607e7a` · [字段定义](../../DATASET.md)*

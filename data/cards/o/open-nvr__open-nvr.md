@@ -2,9 +2,9 @@
 
 ⭐ 316 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/open-nvr/open-nvr) · [官网](https://opennvr.org) · 组织维护
 
-**自托管视觉 AI 平台：为已有摄像头提供录像与 AI 检测应用**
+**自托管视频 AI 平台：让现有摄像头运行本地 AI 检测与应用**
 
-开源自托管视频基础设施：像 NVR 一样录像与直播，同时通过统一适配器契约接入任意 AI 模型，在自有硬件上运行目标检测、车牌识别、PPE、入侵检测、自然语言搜索与可对话的摄像头 agent，并提供 14 个可安装应用。通过 MQTT discovery 与 Home Assistant 集成，支持 ROS 2 供机器人读取视觉结果。运行需 Docker，两条命令启动；支持离线/气隙部署，默认拒绝云端路由，模型权重以 SHA-256 指纹审计。许可证为 AGPL v3，两个 SDK 为 Apache-2.0。
+面向无法把摄像头交给厂商的组织，提供开源视频基础设施：以 NVR 方式录制与直播 ONVIF/RTSP 摄像头流，通过统一契约把任意 AI 模型接入为检测能力，并附带车牌识别、PPE、入侵、按描述搜索、可对话摄像头 agent 等应用，支持通过 ROS 2 桥接供机器人读取。模型权重做 SHA-256 指纹登记，默认本地离线运行，双网卡模式可将摄像头网络与外网隔离。安装只需 Docker 与两条命令；许可为 AGPL v3，两个 SDK 以 Apache-2.0 发布在 PyPI。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 任意 ONVIF/RTSP 摄像头接入，录像与检测开箱即用
-- 统一适配器契约可热插拔任意模型，权重指纹审计
-- 两个 Apache-2.0 SDK（app/adapter）发布于 PyPI
-- 支持气隙部署与双网卡摄像头网络隔离
+- 统一模型契约：检测器/VLM 可热插拔替换，权重做 SHA-256 指纹与权限登记
+- 两条命令安装，仅需 Docker，默认本地运行，支持 air-gapped 与双网卡摄像头隔离
+- 14 个可安装应用（入侵、车牌、门铃、对讲 agent 等）与 App/Adapter 两个 PyPI SDK
+- 支持 Raspberry Pi 到 NVIDIA GPU 的分级硬件，Tier-0 低帧率检测唤醒重模型
 
 ## 适用场景
 
-- 在自有硬件上为园区/机构摄像头添加检测与告警
-- 气隙环境下运行本地视觉 AI 并保留审计日志
-- 通过 Home Assistant 管理摄像头设备与区域
-- 为机器人通过 ROS 2 提供视觉感知
+- 把已有 ONVIF/RTSP 摄像头接入本地 AI 检测与录像
+- 在无法外联的内网/隔离站点部署带审计的视频 AI
+- 通过 MQTT discovery 把摄像头与告警接入 Home Assistant
+- 给机器人/无人机提供 ROS 2 视觉感知输入
 
 ## 场景标签
 
-`目标检测` `语义搜索` `图像视频处理` `多模态` · 领域:知识与检索
+`目标检测` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: OpenNVR is open-source video infrastructure for organisations and people who cannot hand their cameras to a vendor. 
 > L115: |🧠|**An AI platform for cameras**|Any model behind a REST or WebSocket endpoint becomes a capability through a pub
+> L119: pip install opennvr-app-sdk        # write an application: your rule on the platform's events
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e91686e3c608` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1d95d77138b9` · [字段定义](../../DATASET.md)*

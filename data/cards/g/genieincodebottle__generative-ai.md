@@ -1,10 +1,10 @@
 # genieincodebottle/generative-ai
 
-⭐ 2,700 · Jupyter Notebook · MIT · 推送 2026-12-30 · [GitHub](https://github.com/genieincodebottle/generative-ai) · [官网](https://aimlcompanion.ai/) · 组织维护
+⭐ 2,700 · Jupyter Notebook · MIT · 推送 2026-12-30 · [GitHub](https://github.com/genieincodebottle/generative-ai) · [官网](https://aimlcompanion.ai/) · 个人维护
 
-**GenAI 学习资源库：路线图、项目、面试与编码准备**
+**生成式 AI 学习资源合集：路线图、用例项目与面试准备**
 
-以资源聚合形式组织的生成式 AI 学习仓库：提供 GenAI 与 AI/ML 学习路线图（交互式/markdown/PDF）、核心概念文档（向量嵌入、提示工程、AI 设计模式）、云平台实施指南（AWS/Azure/VertexAI）、面试问答模块与 PDF，以及 RAG、多智能体、对话式 AI、Text-to-SQL 等实践用例与项目索引。另推介配套的 AI-ML Companion 交互学习平台。仓库本身为清单型内容，无自身安装运行要求，仅提供 git clone 的贡献流程。
+面向生成式 AI 学习者的资源聚合仓库：提供 GenAI/AI-ML 学习路线图（交互式与 PDF）、向量嵌入/提示工程/AI 设计模式等核心概念资料、AWS/Azure/VertexAI 云平台实现指南、ML/GenAI/Agentic AI 面试问答模块，以及 RAG、多智能体、对话系统、Text-to-SQL 等用例项目与生产就绪清单。配套 AI-ML Companion 互动学习平台，内容以文档、PDF、notebook 形式组织，通过 fork-clone-branch 流程接受社区贡献。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- GenAI/AI-ML 学习路线图（交互式与 PDF）
-- 面试问答：ML/GenAI/Agentic AI 共 20 个模块
-- 高级 RAG 技术与多智能体（CrewAI/LangGraph）项目
-- AWS/Azure/VertexAI 云平台 GenAI 指南
+- GenAI 与 AI/ML 交互式学习路线图及 PDF 资料
+- 覆盖 ML/GenAI/Agentic AI 的 20 个面试 Q&A 模块（90+ 多智能体场景题）
+- AWS/Azure/VertexAI 三大云平台的 GenAI 实现指南
+- RAG/多智能体/Text-to-SQL 等实践项目条目
 
 ## 适用场景
 
-- 按路线图系统学习生成式 AI 与 LLM
-- 准备 GenAI/Agent 相关岗位的面试问答
-- 查找 RAG、多智能体、Text-to-SQL 等实践项目参考
-- 了解 AWS/Azure/VertexAI 上的 GenAI 实施方式
+- 按路线图系统学习生成式 AI 与大模型
+- 准备 ML/GenAI/Agent 方向的技术面试
+- 查找 RAG 与多智能体系统的实现参考
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L22: - Documentation & Learning Resources
-> L29: - **GenAI Roadmap** - Your complete learning path for GenAI (interactive) &nbsp;·&nbsp; markdown
-> L51: **Interview Q&A track** - 20 always-current Q&A modules across ML, GenAI, and Agentic AI (free preview questions, f
+> L19: Your go-to hub for end-to-end GenAI learning. ⭐ Star this repo to stay updated with the latest GenAI resources :)
+> L25: ## 📖 Documentation & Learning Resources
+> L65: ## 🛠️ Practical Use Cases & Projects
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `2317e118ca7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `bdc61f92b2f3` · [字段定义](../../DATASET.md)*

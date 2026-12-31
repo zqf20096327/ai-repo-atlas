@@ -2,15 +2,15 @@
 
 ⭐ 414 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Blave-TW/blave-agent) · [官网](https://blave.org) · 组织维护 · 中文 README
 
-**给量化交易者的 AI agent 桌面工作台：从交易想法到回测并实盘**
+**让 AI agent 把交易想法变成回测与实盘策略的桌面量化工作台**
 
-开源桌面应用（macOS/Windows，Electron），将 Claude Code、Codex、DeepSeek key 或内置 AI 接入量化交易工作流：agent 把自然语言描述的交易想法转成策略，执行回测、参数扫描、walk-forward 验证与 MCPT p-value 检查，并可对接 Binance、OKX、Bybit 等交易所及台指期货下单，支持免 key 的模拟盘。资金分配与恢复交易仅由用户操作，agent 只能停止；每笔订单与交易所核对并记录审计日志。另提供付费云托管。Apache-2.0 许可，Windows 安装包尚未签名。
+面向 macOS 与 Windows 的开源 Electron 桌面应用：用户选择 Claude Code、Codex、DeepSeek key 或内置 AI，用自然语言描述策略想法，由 agent 生成可在应用内回测的策略。提供回测、参数扫描、look-ahead 检查、MCPT p 值、walk-forward 验证，默认计入手续费；接入 Binance、OKX、Bybit 等十余家交易所与台湾期货商的自动下单，并支持无需 key 的模拟盘。资金分配与恢复交易仅由用户操作，agent 只能停止。Windows 安装包尚未代码签名。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 接入 Claude Code、Codex、DeepSeek key 或内置 AI 驱动策略生成
-- 回测链路含 look-ahead 检查、MCPT p-value、参数平台与 walk-forward
-- 对接 9 家加密货币交易所与台湾期货商，含模拟盘（无需 API key）
-- 订单经交易所核对并写入 state/audit.jsonl 审计日志
+- 自然语言描述策略，agent 生成并回测（SMA 交叉等示例）
+- look-ahead 检查、MCPT p 值、参数平台与 walk-forward 验证
+- 接入 Binance/OKX/Bybit 等 10+ 交易所与台湾期货商实盘下单，支持 paper trading
+- 订单与交易所核对并记录到 state/audit.jsonl
 
 ## 适用场景
 
-- 把一段自然语言交易想法转成可回测的策略
-- 回测通过后在加密货币交易所跑自动化交易
-- 用模拟盘在不配置 API key 的情况下验证策略
-- 多策略集中管理：回测、交易、参数扫描与版本保存
+- 把一段 BTC 突破策略想法交给 AI 生成并回测
+- 对策略做参数扫描与 walk-forward 验证后接交易所实盘
+- 用模拟盘在无需 API key 的情况下测试策略
+- 下班关机后在云端继续运行策略并经 Telegram 对话
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`编码 Agent` `金融量化` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: **Quant Infrastructure for AI Agents**
-> L24: - **Pick your AI.** Claude Code, Codex, a DeepSeek key, or Blave AI.
-> L40: macOS 13+ (universal build) or Windows 10/11 x64. The Windows installer is not code-signed yet: choose More info › 
+> L4: Use Claude Code, Codex or the built-in AI, with paper trading and live orders ready. Free and open source.
+> L21: - **Auto-trading already wired up.** Binance, OKX, Bybit, BingX, Gate.io, Bitget, StockCoin, Bitunix, CoinW, Hyperl
+> L34: 3. Describe an idea:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e8398d61e2ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e1237683f850` · [字段定义](../../DATASET.md)*

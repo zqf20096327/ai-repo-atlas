@@ -2,9 +2,9 @@
 
 ⭐ 2,472 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/knowsuchagency/mcp2cli) · [官网](https://pypi.org/project/mcp2cli/) · 个人维护
 
-**把 MCP/OpenAPI/GraphQL 服务在运行时转成 CLI 的工具**
+**运行时把 MCP/OpenAPI/GraphQL 服务转成 CLI 的开发者工具**
 
-用 Go 编写的命令行工具，在运行时把 MCP 服务器、OpenAPI 规范或 GraphQL 端点转换为可执行的 CLI 命令，无需代码生成。支持 HTTP/SSE、Streamable HTTP 与 stdio 三种 MCP 传输方式，内置 OAuth 认证（token 获取、缓存、刷新、无头主机手动回调）、secrets 的 env:/file: 前缀读取、命名会话守护进程复用连接、工具原始 schema 查看与参数补全。通过 pip/uv 或 go install 安装，wheel 内含原生 Go 可执行文件。附带可安装的 AI agent skill，供 Claude Code、Cursor、Codex 等 agent 学会调用。
+Go 编写的命令行工具，在运行时把 MCP 服务器（HTTP/SSE/stdio）、OpenAPI 规范或 GraphQL 端点转换为 CLI 命令，无需代码生成。支持 OAuth 认证（含 PKCE、client_credentials、无浏览器主机的手动回调）、env:/file: 前缀的密钥读取、命名会话守护进程复用连接、工具 schema 查看与参数补全。可安装 AI agent 技能供 Claude Code/Cursor/Codex 使用。通过 Go install、pip/uv 或 wheel 分发，wheel 内含原生 Go 可执行文件，无需 Go 编译器或 Python 依赖。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 运行时把 MCP/OpenAPI/GraphQL 端点转为 CLI，零代码生成
-- OAuth 开箱即用：token 缓存/刷新、PKCE、无头主机手动回调
-- 命名会话守护进程复用 MCP 连接，Unix socket/loopback TCP 传输
-- 附带 AI coding agent 可安装的 skill
+- 运行时转换，零代码生成，覆盖 MCP/OpenAPI/GraphQL 三类来源
+- OAuth 开箱即用：token 获取、缓存与自动刷新，支持 headless 手动回调
+- 命名会话守护进程复用 MCP 连接，带 Unix socket/loopback TCP 传输与每会话 token
+- 自带可安装的 AI agent 技能（npx skills add）
 
 ## 适用场景
 
-- 在终端或 CI 脚本中直接调用 MCP 服务器工具
-- 把现有 OpenAPI/GraphQL API 变成命令行可操作的工具
-- 让 AI coding agent 发现并调用任意 MCP 或 OpenAPI 端点
+- 在终端和脚本中直接调用 MCP 服务器的工具
+- 为需要 OAuth 的 API 快速生成命令行调用方式
+- CI/无人值守场景中复用缓存的 OAuth 登录
+- 让 AI coding agent 自动发现并调用任意 MCP 或 OpenAPI 端点
 
 ## 场景标签
 
- · 领域:开发者工具/API 基础设施
+ · 领域:开发者工具/API 工具链
 
 ## 证据(README 行号)
 
 > L3: Turn any MCP server, OpenAPI spec, or GraphQL endpoint into a CLI at runtime, without code generation.
 > L41: mcp2cli ships with an installable skill that teaches AI coding agents (Claude Code, Cursor, Codex) how to use it. O
-> L62: `--search` implies `--list` and works across all modes (`--mcp`, `--spec`, `--graphql`, `--mcp-stdio`).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ef0b7efcb15f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b063ce600aec` · [字段定义](../../DATASET.md)*

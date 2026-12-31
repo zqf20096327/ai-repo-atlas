@@ -2,9 +2,9 @@
 
 ⭐ 16,016 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/electerm/electerm) · [官网](https://electerm.org) · 个人维护 · 中文 README
 
-**开源多协议终端客户端：SSH/SFTP/RDP/VNC 等连接管理与 AI 助手**
+**开源多协议终端/SSH/SFTP 客户端，带 AI 助手**
 
-基于 Electron 的跨平台终端/远程连接客户端，支持 SSH、SFTP、FTP、Telnet、串口、RDP、VNC、Spice 协议，覆盖 Linux、macOS、Windows、Android、HarmonyOS、iOS。功能包括书签同步（GitHub/Gitee gist/WebDAV/自有服务器）、多种认证方式（公钥、密码、OTP、PKCS#11 智能卡）、Zmodem/Trzsz 传输、隧道与连接跳板、多语言界面。AI 方面内置助手（支持 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages API 格式）用于命令建议、脚本编写、终端内容解释，并提供 MCP widget 供外部工具接入。
+基于 Electron 的跨平台终端客户端，支持 SSH、SFTP、FTP、Telnet、串口、RDP、VNC、Spice 等连接，覆盖 Linux、Mac、Windows、Android、HarmonyOS、iOS。功能包括多种认证方式（公钥/密码/agent/证书/OTP/PKCS#11 智能卡）、Zmodem/Trzsz 传输、隧道与连接跳板、书签同步、全局代理、多语言界面。AI 方面集成多种 LLM API 格式（OpenAI Chat Completions/Responses、Anthropic Messages），提供命令建议、脚本编写、选中内容解释及 agent 模式直接执行终端操作，并提供 MCP 组件供外部工具接入。
 
 ## 筛选速览
 
@@ -28,16 +28,16 @@
 ## 能力要点
 
 - SSH/SFTP/FTP/Telnet/串口/RDP/VNC/Spice 多协议客户端
-- AI 助手支持 OpenAI 与 Anthropic API 格式，含可直接执行终端操作的 agent 模式
-- MCP (Model Context Protocol) widget 供 AI 助手与外部工具集成
-- 书签与数据同步到 gist/WebDAV/electerm cloud 等多种后端
+- AI 助手支持 OpenAI/Anthropic 多种 API 格式，含 agent 模式执行终端操作
+- MCP 组件供 AI 助手与外部工具集成
+- 公钥/密码/证书/OTP/PKCS#11 等多种 SSH 认证方式
 
 ## 适用场景
 
-- 统一管理多台服务器的 SSH/SFTP 连接与文件传输
-- 让 AI 助手解释终端输出或代为执行命令操作
-- 需要 RDP/VNC 远程桌面与终端合一的工具
-- 在 Windows/macOS/Linux/Android/HarmonyOS/iOS 上使用同一终端工具
+- 跨平台管理远程服务器与文件传输
+- 让 AI 助手帮忙写命令、写脚本并直接执行终端操作
+- 通过书签同步在多设备间管理连接配置
+- 需要串口/RDP/VNC 等多种连接方式的统一客户端
 
 ## 场景标签
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ea45937b66e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2ec6bf74f484` · [字段定义](../../DATASET.md)*

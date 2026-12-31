@@ -2,9 +2,9 @@
 
 ⭐ 634 · Kotlin · MIT · 推送 2026-12-30 · [GitHub](https://github.com/apoorvdarshan/fud-ai) · [官网](https://fud-ai.app) · 个人维护
 
-**说/拍/扫/打字即可记录饮食的跨平台开源卡路里追踪应用**
+**多平台开源 AI 卡路里与健身追踪应用，自带 AI key**
 
-面向个人用户的开源卡路里与锻炼追踪应用，覆盖 iPhone/iPad、Android、Mac、Windows、Linux、Chrome 与终端。核心流程：用户通过语音、拍照、扫条形码或文字描述饮食，由 AI 计算克数与营养，用户核对修正后写入本机日记；另含 877 项动作库的锻炼记录、体重趋势与目标预测、微量营养素统计、可读取日记数据的 AI Coach 多轮对话。无账号无广告，支持 20 种语言，数据本地优先，AI 可用 18 家以上自带 key 的服务商或本机模型。
+免费开源的卡路里与锻炼追踪应用，覆盖 iPhone、Android、Mac、Windows、Linux、Chrome 与终端。通过语音、拍照、扫码或文字输入记录饮食，由 AI 计算克数与营养成分，用户确认后写入本地日记；另有 AI Coach 读取日记后回答问题、881 条动作图库的锻炼记录、体重趋势与预测。隐私上无账号无广告，数据本地存储，支持 18+ 提供商的自备 key 或手机端模型，共 20 种语言。AI 估算结果需人工核对后保存。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 语音/拍照/条形码/文字四种方式录入饮食，AI 估算后需人工确认再入库
-- 支持 18+ 家 AI 服务商自带 key，含本机模型与备用模型链
-- AI Coach 多轮对话，可查询日记、体重、锻炼、饮水、步数等自身数据
-- 桌面（Mac/Windows/Linux）、浏览器扩展与终端 TUI 多形态，含 Apple Watch 应用
+- 语音/拍照/扫码/文字四种录入方式，AI 估算后需人工确认保存
+- 支持 18+ AI 提供商自备 key 或手机本地模型，可设备份模型
+- 881 条带照片的锻炼动作库，记录组数/次数/重量
+- 同一日记覆盖手机、桌面、浏览器与终端（npx/brew 安装）
 
 ## 适用场景
 
-- 不用手动搜索食物清单，说一句话或拍张照记录一餐
-- 自带 API key 让 AI 估算营养并追踪热量与宏量
-- 记录健身房训练组数、重量并计算消耗
-- 通过对话询问当日剩余热量、营养摄入与体重预测
+- 说一句话或拍张照就记录一餐的卡路里和营养
+- 用 AI 教练查询自己的体重、纤维摄入、训练情况
+- 不用账号、本地保存日记的健康追踪
+- 在终端用一行命令记录饮食
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+ · 领域:健康/健身工具
 
 ## 证据(README 行号)
 
+> L5:  A free, open-source calorie tracker for iPhone, Android, Mac, Windows, Linux and Chrome.
+> L51: |**Live Voice**|Talk to log meals, scan food and ask about your day, with an Undo for every change. Runs on Plus or
 > L147: 2. **Your AI** works out the grams and nutrients.
-> L60: |**AI Models**|Use any of 18 providers with your own key, or a model on your phone. Add backups, and see the free o
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c08f7de16880` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `51ed75582434` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # yushui2022/Moltskin-Browser
 
-⭐ 2,747 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yushui2022/Moltskin-Browser) · [官网](https://moltskin.org/zh/) · 个人维护 · 中文 README
+⭐ 2,747 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yushui2022/Moltskin-Browser) · [官网](https://moltskin.org/zh/) · 组织维护 · 中文 README
 
-**给多账号运营与 AI Agent 用的开源指纹隔离浏览器**
+**面向多账号与 AI Agent 的开源反检测指纹浏览器**
 
-基于修补版 Chromium 159 的本地优先反检测指纹浏览器：每个窗口以独立 profile 运行，拥有各自的硬件/OS 指纹、Cookie、代理与 WebRTC 防泄漏设置。提供代理池粘贴导入、前后置代理链、批量操作、加密凭据 Vault、AdsPower/BitBrowser 导入与本地 API 兼容桥。通过 MCP Server、CLI、pip/npm SDK 将隔离 profile 暴露给 Antigravity、Claude Code、Codex、Cursor、Playwright 等，共 71 个 MCP 工具。本地 FastAPI 守护进程，无云账号与遥测。
+基于修补版 Chromium 159 的本地优先指纹浏览器，每个窗口以独立 profile 运行，携带独立的硬件/OS 指纹、Cookie 与代理；提供 C++ 内核指纹隔离（10 个补丁）、SOCKS5/HTTP 代理池与前代理链、批量操作、凭据 Vault 与多窗口同步。AI 部分包括内置 Side Agent、72 个 MCP 工具、CLI 与 Python/Node SDK，可将 Antigravity、Claude Code、Codex、Playwright 等接入隔离 profile。macOS/Windows/Linux 提供安装包，源码可用 uv 运行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 基于 Chromium 159 与 10 个 C++ 补丁的每窗口指纹隔离
-- MCP Server 提供 71 个工具，覆盖 profile、代理、页面控制与社媒排期
-- 支持 Claude Code、Codex、Cursor、Playwright、browser-use 等通过 CDP 接入
-- 本地 FastAPI 守护进程 + SQLite WAL，声明无云账号、无遥测、无付费层
+- 每窗口隔离的 OS/GPU/字体/Canvas/WebAudio 指纹与代理绑定
+- 72 个内置 MCP 工具覆盖 profile、代理、页面控制、社交排程
+- Python/Node SDK 与 Playwright/browser-use/Stagehand 的 3 行 CDP 接入
+- 本地 FastAPI daemon + SQLite/OS Keychain，无云账号无遥测
 
 ## 适用场景
 
-- 为每个 AI Agent 分配独立指纹与代理的隔离浏览器环境
-- 多账号运营中批量管理指纹、代理与凭据
-- 通过 MCP 让 Claude Code/Codex 零 GUI 操控浏览器窗口
+- 多账号运营时为每个窗口维护独立指纹与出口 IP
+- 给 Claude Code/Codex 等 Agent 分配隔离浏览器 profile 执行任务
+- 通过 MCP 工具批量管理页面、Cookie 与社媒发帖排程
+- 将独立反检测内核接入 Playwright/Puppeteer 自动化脚本
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L22: **Moltskin** is a local-first, MIT open-source **anti-detect fingerprint browser** built on patched Chromium `159`.
-> L34: - **Built-In & External AI Control**: Multi-provider API switcher (`Import API-Key`) and Side Agent with human-appr
-> L35: - **100% Local-First & Permanently Free**: FastAPI local daemon on `127.0.0.1` (`23 Modular APIRouters`) backed by 
+> L30: **Moltskin** is a local-first, MIT open-source **anti-detect fingerprint browser** built on patched Chromium `159`.
+> L42: - **Built-In & External AI Control**: Multi-provider API switcher (`Import API-Key`) and Side Agent with human-appr
+> L76: Connect **Antigravity**, **Claude Code**, **Codex**, **DeepSeek Harness (`dsh`)**, **Pi**, **Oh My Pi (`omp`)**, **
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `082259400e38` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2faff4a94c3e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 3,712 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/taylorwilsdon/google_workspace_mcp) · [官网](https://workspacemcp.com) · 个人维护
 
-**通过 AI 助手控制 12 项 Google Workspace 服务的 MCP 服务器**
+**连接 AI 客户端操控 Google Workspace 十二项服务的 MCP 服务器**
 
-连接 AI 客户端与 Google Workspace 的 MCP 服务器，覆盖 Gmail、Drive、Calendar、Docs、Sheets、Slides、Forms、Tasks、Contacts、Chat、Custom Search、Apps Script，共 120+ 工具；支持 OAuth 2.1 多用户认证、三级工具分层（core/extended/complete）、只读模式、每请求工具集选择，可经 stdio 或 streamable HTTP 运行，提供无状态容器部署与外部 OAuth 网关透传。附带 workspace-cli 命令行工具与面向 Claude Code 等编码代理的 Code Mode。需自建 Google Cloud OAuth 客户端，Chat 服务需 Workspace 账号。
+以 MCP 服务器与 CLI 形式提供的 Google Workspace 接入层：单个服务器封装 120+ 工具，覆盖 Gmail、Drive、Calendar、Docs、Sheets、Slides、Forms、Tasks、Contacts、Chat、Custom Search、Apps Script 十二项服务。支持 OAuth 2.1 多用户认证、PKCE 模式、三级渐进工具分层、只读模式与逐服务权限控制；可经 stdio 本地运行或 streamable HTTP 远程部署，提供无状态容器模式与 Redis/Valkey 凭据后端。需自建 Google Cloud OAuth 客户端，另有付费托管云实例。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 12 项 Google Workspace 服务、120+ 工具接入单一 MCP 服务器
-- OAuth 2.1 多用户认证与 PKCE 客户端接入、域级委派服务账号
-- 三级工具分层与 --read-only/--tools/--disabled-tools 上下文控制
-- 无状态容器模式与 Valkey/Redis 分布式凭证存储后端
+- 单一 MCP 服务器封装 12 项服务、120+ 工具
+- OAuth 2.1 多用户认证与 PKCE 免密客户端接入
+- core/extended/complete 三级工具分层与只读模式
+- 无状态容器部署与 Docker 构建
 
 ## 适用场景
 
-- 让 Claude/ChatGPT 等 AI 客户端读写邮件、日历与文档
-- 企业自托管无遥测的 Workspace AI 接入
-- 用 CLI 脚本化调用 Gmail/Drive 工具
-- 为团队提供多用户隔离的远程 MCP 部署
+- 让 Claude Desktop / Claude Code / ChatGPT 等客户端读写 Gmail、日历与文档
+- 公司自托管、多用户共享的 Workspace AI 访问通道
+- 通过 CLI 脚本化调用 Workspace 工具
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:AI 基础设施/MCP 工具服务
 
 ## 证据(README 行号)
 
+> L10: *Full natural language control over Google Calendar, Drive, Gmail, Docs, Sheets, Slides, Forms, Tasks, Contacts, an
 > L35: Workspace MCP connects AI assistants to all twelve major Google Workspace services - 120+ tools behind a single MCP
-> L15: By leveraging native OAuth 2.1, stateless deployment capability and external auth server & gateway passthrough auth
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `948062a0fb4b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `513a7fb9c8fc` · [字段定义](../../DATASET.md)*

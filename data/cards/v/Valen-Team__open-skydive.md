@@ -2,9 +2,9 @@
 
 ⭐ 893 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Valen-Team/open-skydive) · [官网](https://valen-team.github.io/open-skydive/) · 组织维护 · 中文 README
 
-**开源跨平台语音/文本指挥的桌面 AI 操作助手**
+**开源跨平台桌面 AI 助手，语音/文本操控并审批桌面操作**
 
-基于 Electron 的桌面 AI 助手，用户以语音或文本下达指令，由视觉模型规划点击操作并在蓝色虚拟指针上逐步执行；支付、删除、终端命令等敏感步骤强制人工确认，Esc 可随时中断。内置 134 MB 中英文离线语音识别与本地 OCR，可选本地模型（Ollama/LM Studio）或云端 API key 接入，支持 Dual-Brain 双模型点击校验，并提供面向编码 agent 的本地 MCP 桥接。提供 DMG/EXE/DEB 安装包及浏览器在线试用。
+以 Electron 构建的桌面代理应用：通过 Spotlight 式输入条用语音或文本驱动鼠标、键盘与浏览器操作，内置离线中英文语音识别与本地 OCR，提供 Auto-run / Confirm Each Step / Guide Only 三级权限及支付、删除等操作的硬性确认门槛，Esc 随时中断。模型接入支持 11 个 API/本地服务商及 Codex CLI、Claude Code 等免密钥登录。提供 macOS/Windows/Linux 安装包与脚本安装、Homebrew、源码运行（Node.js 22.12+）。零遥测声明，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 语音/文本驱动桌面操作，蓝色虚拟指针预览目标并可随时 Esc 中断
-- 内置 134 MB 中英文离线流式识别与本地 OCR，无需 API key 即可试用部分功能
-- Dual-Brain 模式由 Valen-Decision 4B 独立校验点击意图与坐标
-- 本地 MCP 桥接（Unix socket/命名管道）供 Claude Code、Codex 等编码 agent 接入
+- 内置 134MB 离线中英文语音识别包，本地音频不上传
+- 三级权限（Auto-run/逐步确认/仅指导）与敏感操作强制审批
+- 11 个 API/本地服务商接入加 4 种 CLI 账号免密钥登录
+- 本地视觉与 OCR 的独立 MCP stdio 服务器，供 Claude Code/Codex/Cursor/OpenCode 调用
 
 ## 适用场景
 
-- 用语音在多个应用间比价、填表、保存草稿
-- 让 AI 高亮演示应用操作步骤而不代点（Guide only 模式）
-- 本地读取并编辑 Excel/Word/PPT/PDF 文件副本
-- 让编码 agent 通过 MCP 桥在受控区域内操作桌面
+- 跨窗口比较报价、填写表单并保存草稿
+- 语音打开应用与网页并完成导航筛选
+- 仅指导模式下学习界面操作而不代替点击
+- 保存可复用的 / 工作流一键重放任务
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3:  The interruptible open-source AI desktop assistant · macOS, Windows &amp; Linux
-> L105: 2. **Connect any model.** Click **Connect your desktop** and choose ChatGPT/Codex, an API key, local Ollama/LM Stu
-> L116: |**Dual brain (Valen 4B)**|Optional toggle in Execution mode|Unmarked screenshots and transcripts sent to hosted `
+> L35: - **100% on-device speech & instant local actions.** Native installers bundle a `134 MB` Apache-2.0 Mandarin/Englis
+> L36: - **Inline 3-tier permissions with a hard safety floor.** Switch anytime on the bar between **Auto-run** (default),
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e09091da0ddc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a712adfdb0fe` · [字段定义](../../DATASET.md)*

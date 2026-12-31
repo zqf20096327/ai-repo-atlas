@@ -2,9 +2,9 @@
 
 ⭐ 359 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mvalentsev/awesome-free-ai-coding) · [官网](https://mvalentsev.github.io/awesome-free-ai-coding/) · 个人维护
 
-**免费 LLM API 与编程 agent 清单：每周两次探测验证可用性**
+**免费 LLM API 与编程 agent 优惠清单，每周两次探活验证**
 
-以 awesome 清单形式维护的免费 AI 编程资源目录：收录 139 个有效优惠（133 个无需信用卡）、141 个免费模型，其中 96 个兼容 OpenAI API。每条记录每周由自动化探针对照供应商 API 或定价页验证两次，过期优惠移入 Archive 并保留证据链接。条目按编程 agent/CLI、API 接入、试用等类别组织，标注是否需要信用卡、数据是否用于训练，并附 Artificial Analysis 指数评分对比与客户端接入配置。
+一份持续更新的免费 AI 编程资源清单，收录 140 个免费额度/试用类 API 与编程 agent 条目，按 Coding agents & CLIs、APIs、Trials、Aggregators 等分类组织。每条目通过自动化探针每周两次访问厂商 API 或定价页验证存活，标注是否需要信用卡、数据是否用于训练、最近验证日期并链接证据；失效条目移入 Archive。提供模型索引、按需求挑选（免注册/一钥多模型）与接入客户端的 base URL、key 配置指引及连通性测试 curl 示例。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 139 条免费优惠每条每周探测验证两次，验证日期链接到证据
-- 141 个免费模型按指数评分排序，标注各免费获取渠道
-- 96 个 OpenAI 兼容端点，附 base URL、key 与客户端配置
-- 条目标注是否需信用卡、数据训练用途与临时状态
+- 每条目每周两次探针验证，标注验证日期与证据链接
+- 标注是否需信用卡、数据训练用途等条件
+- 按免费 API/免注册/无卡试用等需求维度分组
+- 提供 coding agent 接入的 base URL 与客户端配置示例
 
 ## 适用场景
 
-- 为零预算查找可用的免费编程 agent 与模型 API
-- 为 Claude Code 或 Codex CLI 配置免费路由与 profile
-- 核查某个免费优惠是否仍然有效及其使用限制
+- 查找无需信用卡的 LLM API 免费额度
+- 为编码 agent 选择免费可用的模型通道
+- 核验某个免费优惠当前是否仍有效
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: awesome-free-ai-coding — 139 live offers, 133 need no card, 141 free models, 96 OpenAI-compatible; every offer probe
-> L9: > Verified dates cover the offer. A listed model can still fail in your client. Live probes check every row against 
+> L1: awesome-free-ai-coding — 140 live offers, 134 need no card, 141 free models, 97 OpenAI-compatible; every offer probe
 > L66: ## 📋 The list
+> L9: > Verified dates cover the offer. A listed model can still fail in your client. Live probes check every row against 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `ecc675d36333` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `21619362b1be` · [字段定义](../../DATASET.md)*

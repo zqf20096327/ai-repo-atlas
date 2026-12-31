@@ -2,9 +2,9 @@
 
 ⭐ 1,058 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Peteroooooooo/remote-control) · [官网](https://peteroooooooo.github.io/remote-control/) · 个人维护 · 中文 README
 
-**免账号跨平台远程桌面/终端工具，支持 AI Agent 操控**
+**免账号跨平台远程桌面/终端，支持 AI Agent 操控**
 
-基于 Rust 与 iroh 的免账号跨平台远程控制工具，覆盖 Windows/macOS/Linux 桌面互控及 Android/iOS/HarmonyOS NEXT 主控，提供远程桌面、远程终端、双向文件传输、虚拟屏、隐私屏与手柄直通等能力。网络层采用 QUIC + BBRv3，支持局域网直连、EasyTier 组网插件与自建 rc-relay 中转。AI 部分：安装 Skill 后 Claude Code / Codex 可经 CLI 看屏、读控件树并点击打字，或远程跑命令传文件；Agent 提权默认受「我的设备」确认机制与日志限制。大版本迭代不保证向后兼容。
+基于 Rust 与 iroh 的开源远程控制工具，覆盖 Windows/macOS/Linux/Android/iOS/HarmonyOS 六端，提供远程桌面（4K 144 fps、4:4:4）、远程终端、文件传输、虚拟屏/隐私屏、手柄支持等功能。连接采用直连优先，支持 EasyTier 组网与自建 rc-relay 中转，QUIC+BBRv3+FEC 抗弱网。AI 部分为主控端一键安装 Skill 接入 Claude Code/Codex，通过 CLI 让 Agent 截屏、找窗口、操控界面与执行命令。安装包发布于 GitHub Releases，AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 原生 AI Agent 集成：一键安装 Skill 供 Claude Code / Codex 操控桌面与远程执行
-- 4K 144 fps、H.264/HEVC/4:4:4 编码与多标签会话/多屏副窗
-- QUIC + BBRv3 + 动态 FEC，支持 EasyTier 组网与自建 rc-relay 中转
-- 全 6 端双向文件传输，支持断点续传与离线队列
+- 六端互控：桌面三端互控，移动三端主控，免账号使用
+- AI Agent 集成：一键装 Skill 接 Claude Code / Codex，CLI 提供截屏/窗口/UI 操控/远程执行命令
+- 网络灵活：直连/EasyTier 组网/自建 rc-relay 中转，QUIC+BBRv3+动态 FEC
+- 双向文件传输支持断点续传、离线队列与剪贴板同步
 
 ## 适用场景
 
-- 跨平台远程办公与设备互控
-- 让 Claude Code 跨电脑看屏点按、跑命令、传文件
-- 复杂网络下通过自建中转或 EasyTier 组网远程访问
-- 手机/平板当导播台控制电脑
+- 出门在外用手机或另一台电脑控制家里/公司的电脑
+- 让 Claude Code 等 Agent 远程操作桌面软件和跑命令
+- 弱网或跨境环境下远程办公
+- 批量装机与远程运维多台设备
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:远程访问/桌面工具
 
 ## 证据(README 行号)
 
 > L12:  开源、免账号的跨平台远程桌面、终端与 AI Agent 控制工具
-> L33: - **原生 AI Agent 与命令行**：一键安装 Skill，让 Claude Code / Codex 直接**看屏幕操控桌面软件**（Windows UIA3、macOS AX、Linux AT-SPI2 + Wayla
-> L136: 主控端 **「设置 → AI 集成 → 配置 AI Skills → 安装」**，Claude Code / Codex 即可跨电脑干活：
+> L31: - **AI Agent 与命令行**：一键装 Skill 接 Claude Code / Codex，远程终端、传文件，直接看屏操控桌面软件。
+> L139: ### 4. AI Agent 与 CLI
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a272ab56fe27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ca2f01b5794f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 2,309 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/frgfm/torch-cam) · [官网](https://docs.fgfm.dev/torch-cam/) · 个人维护
 
-**为 PyTorch 模型生成类激活图的可解释性库**
+**为 PyTorch 模型生成类激活图热力图的解释库**
 
-基于 PyTorch hook 机制的可解释性工具库：对图像分类、检测、分割模型及视觉语言模型生成 13 种 CAM 类激活图，对文本分类器提供 TokenAblation 与 TokenIG 两种 token 贡献分析方法。CNN 自动解析目标层，ViT 提供 LeGrad 与 reshape 变换；内置平均下降、置信度增量的忠实性指标；explain() 可生成可核验的 evidence bundle。以 Python 包发布，运行时仅依赖 PyTorch、NumPy、Pillow、Matplotlib 四项，另提供 Streamlit 演示应用与可视化脚本。
+面向 PyTorch 的可解释性库：为图像分类、检测、分割模型及视觉语言模型生成类激活图（CAM），并为文本分类器计算 token 贡献图。提供 13 种 CAM 方法与 EigenCAM、LeGrad、TAM 等，自动解析 CNN 目标层、支持 ViT，内置 faithfulness 指标与 explain() 证据包输出。仅 4 个运行时依赖（PyTorch、NumPy、Pillow、Matplotlib），CPU 可运行；0.5.0 稳定版不含标注 * 的新方法，需从源码安装。另附 Streamlit 演示应用。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 13 种 CAM 方法覆盖 CNN、检测/分割与 VLM（EigenCAM、LeGrad、RefineCAM、TAM 等）
-- 文本决策模型分析：TokenAblation 与 TokenIG 输出带符号的 token 贡献图
-- 内置忠实性指标（average drop、increase in confidence、deletion/insertion）
-- explain() 生成 manifest 支撑的 evidence bundle，可供编码 agent 核验
+- 13 种 CAM 方法，覆盖 CNN 与 Vision Transformer（自动目标层解析）
+- 支持分类之外的检测、分割掩码与嵌入解释
+- 文本分类的 TokenAblation 与 TokenIG 带符号贡献图
+- 内置 faithfulness 指标（average drop、deletion/insertion 等）
 
 ## 适用场景
 
-- 调试分类模型为何给出某个预测结果
-- 为图像分类/检测/分割模型的输出生成可视化热力图
-- 分析文本分类器中各 token 对决策的影响
-- 对比多种 CAM 方法在同一图像上的表现
+- 排查分类模型为何给出某个预测结果
+- 为模型输出生成叠加在原图上的热力图供人检查
+- 对文本分类器的各个 token 计算对决策的贡献
+- 在 coding agent 中安装技能做预测与预期的对比调试
 
 ## 场景标签
 
- · 领域:深度学习/可解释性工具
+ · 领域:深度学习可解释性工具
 
 ## 证据(README 行号)
 
 > L39: Explain PyTorch decisions: activation maps for image classifiers, detectors, segmenters and VLMs, and token contrib
-> L50: - **13 CAM methods plus VLM token maps**: from CAM and Grad-CAM to class-independent EigenCAM, LeGrad, RefineCAM an
-> L92: TorchCAM leverages PyTorch hooking mechanisms to seamlessly retrieve all required information to produce the class 
+> L53: - **Lean**: fully typed, with only 4 runtime dependencies (PyTorch, NumPy, Pillow, Matplotlib).
+> L49: - **13 CAM methods plus VLM token maps**: from CAM and Grad-CAM to class-independent EigenCAM\*, LeGrad, RefineCAM 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f40bacceccfd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `d1cc31fa5004` · [字段定义](../../DATASET.md)*

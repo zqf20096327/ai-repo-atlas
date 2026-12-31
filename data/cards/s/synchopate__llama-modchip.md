@@ -1,10 +1,10 @@
 # synchopate/llama-modchip
 
-⭐ 1,505 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/synchopate/llama-modchip) · [官网](https://synchopate.github.io/) · 组织维护
+⭐ 1,505 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/synchopate/llama-modchip) · [官网](https://synchopate.github.io/) · 个人维护
 
-**在无 GPU 的 CPU/混合设备上运行 3B-763B MoE 大模型**
+**让普通 CPU 无 GPU 运行 30B–763B MoE 大模型的本地推理层**
 
-基于 llama.cpp 的 C/C++ 运行时优化与预编译二进制集合：提供 CPU-RAM MoE 缓存、MaxQ 量化、多 ISA SIMD/Metal 内核、RouteCrack 2.0 投机解码与多节点内存池化，统一封装为一个 CLI 与 OpenAI 兼容 SSE 网关。面向使用 16-64 GB 内存的笔记本、台式机、Mac Studio 或小型局域网集群的工程师与研究者，运行单用户交互式推理；明确不面向高并发多用户生产 API 场景，且量化带来可测的困惑度与 KL 散度损失。
+在 llama.cpp（固定版本 b13449）之上叠加的 CLI 工具层，提供有界 CPU-RAM MoE 缓存、MaxQ 无捐赠量化、RouteCrack 2.0 投机解码与多节点 LAN 内存池化，以 GGUF 权重在 16–64 GB 内存的笔记本/台式机/Mac/小型集群上运行开放权重 MoE 模型。按 RAM 档位提供预设，附带 SHA-256 校验二进制与 JSON 基准日志。明确不面向高并发多用户生产 API，量化相对 BF16 存在可测的困惑度与 KL 散度代价，763B 的 NVMe MoE 缓存需 1–2 轮预热。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 无需 GPU，在 16-64 GB 内存的机器上运行 3B-763B MoE 模型
-- 通过 --moe-cache-cpu-mib 在 <64 GiB RAM 中运行 763.2B DeepSeek-V4.1（磁盘 213.45 GiB）
-- 提供 OpenAI 兼容 SSE 网关、终端聊天与浏览器 HUD（端口 8787/8789）
-- 每个版本发布 SHA-256 校验的二进制、原始 JSON 基准日志与技术论文 PDF
+- CPU-RAM MoE 缓存（--moe-cache-cpu-mib + O_DIRECT）与 0 swap 内存上限
+- RouteCrack 2.0 投机解码，官方基准记录 +14–77%
+- 多节点 LAN 内存池化（./modchip cluster）
+- HARP 提示状态恢复 16.4–38.5 ms，社区排行榜 21 条已验证记录
 
 ## 适用场景
 
-- 在没有数据级 GPU 的工作站上以交互速度运行开源 MoE 大模型
-- 用小型局域网节点做多机内存池化推理
-- 查看附带的困惑度/KLD/SHA-256 一致性质量指标做量化评估
+- 在没有 GPU 的笔记本或迷你主机上交互式运行大型 MoE 开放权重模型
+- 多台 Linux/Mac 机器通过以太网池化内存运行单一大模型
+- 用内置 bench/eval 命令跑 CPU 速度与质量门测试并提交分数
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: High-throughput CPU and hybrid inference for 3B to 763B Sparse Mixture-of-Experts models on standard 16 GB, 24 GB, 3
-> L24: `llama-modchip` (`v4.2.0`, Apache 2.0) is a set of C/C++ runtime optimizations and prebuilt portable binaries layer
-> L26: - **Who this is for:** Engineers, researchers, and local-AI users running 16 to 64 GB laptops, desktops, Mac Studio
+> L5: Run frontier-size open models on a normal CPU, in RAM you already own. **llama-modchip** (`v4.2.0`, Apache 2.0) laye
+> L90: - **Built for:** Engineers, researchers, and local-AI users running 16 to 64 GB laptops, desktops, Mac Studios, or 
+> L44: |`./modchip start` / `stop`|Launches or stops `llama-server` (`:8789`) and fail-closed SSE gateway (`:8787`)|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `46564d710236` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `472017cc9632` · [字段定义](../../DATASET.md)*

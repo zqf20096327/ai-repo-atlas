@@ -1,10 +1,10 @@
 # askimo-ai/askimo
 
-⭐ 672 · Kotlin · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/askimo-ai/askimo) · [官网](https://askimo.chat) · 组织维护
+⭐ 672 · Kotlin · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/askimo-ai/askimo) · [官网](https://askimo.chat) · 组织维护 · 中文 README
 
-**本地优先的多模型 AI 桌面客户端：聊天、RAG、MCP 工具与 Agent**
+**本地优先的 AI 桌面应用：多模型聊天、RAG、Skills 与 Agent**
 
-跨平台桌面应用（Kotlin/Compose Multiplatform 构建），整合多模型聊天、本地文件与网页 RAG、多步 AI 工作流（Plans）、脚本执行、MCP 工具接入，并可调度 Claude Code、Codex 等自主编码 Agent CLI 与可复用 Skills。内置 Whisper/Piper 离线语音输入输出，会话与 RAG 索引存储于本地 SQLite。需自行配置 API key 或本地模型端点；AGPLv3 许可，支持 macOS/Windows/Linux 安装包及源码构建。
+面向桌面用户的 AI 工具箱，提供多模型聊天、本地文件与网页检索（RAG）、多步骤工作流（Plans）、脚本执行、MCP 工具接入及语音输入/朗读。数据（RAG 索引、会话历史、用量统计）保存在本地 SQLite，支持多 provider 切换与自定义 OpenAI 兼容端点。提供 macOS/Windows/Linux 安装包，源码构建需 JDK 25+，基于 Kotlin/Compose Multiplatform。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多 Provider 聊天：OpenAI/Claude/Gemini/Grok/Ollama 内置，兼容任意 OpenAI-compatible 端点
-- 本地 RAG：BM25 + 向量混合检索，数据不出本机
-- MCP 工具接入与多步 Plans 工作流（YAML 或自然语言定义）
-- 调度 Claude Code/Codex/Copilot CLI 等 Agent，Skills 跨 Agent 复用
+- 多 provider 接入：OpenAI、Claude、Gemini、Grok、Ollama 及任意 OpenAI 兼容端点
+- 本地 RAG：BM25 + 向量混合检索，含检索跳过分类器
+- MCP 工具集成（stdio/HTTP）与可复用 Skills
+- 本地离线语音：whisper.cpp 转写与 Piper 朗读
 
 ## 适用场景
 
-- 在同一桌面应用中切换多家模型聊天，避免浏览器多标签切换
-- 对本地文件和文件夹建索引并问答检索
-- 通过表单串联多步 AI 流水线并导出 PDF/Word
-- 在聊天中调用 MCP 服务器工具或委派编码 Agent 任务
+- 在一个桌面应用里切换使用多个 AI 模型聊天
+- 对本地文件做检索问答（RAG）
+- 编排多步骤 AI 工作流并导出为 PDF/Word/Markdown
+- 调用本地 MCP 服务器工具或委派目标给 agent CLI
 
 ## 场景标签
 
-`RAG` `编码 Agent` · 领域:编码与开发
+`AI 助手` `RAG` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L1: Askimo - AI toolkit for your workflows.
+> L5:  Chat · Search your files and the web · Run scripts · Build multi-step AI workflows · Execute AI agent skills - all 
 > L41: - **One app, every model.** Stop juggling browser tabs. Chat with OpenAI, Claude, Gemini, Grok, a local Ollama mode
-> L94: - **Local RAG** - Index local folders, files, and web URLs. Hybrid BM25 + vector retrieval with an AI classifier th
+> L48: > 🔒 **Privacy by design.** Your files, RAG index, conversation history, and telemetry all stay on your machine, not
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `378b54825ab2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e74c8e10acb0` · [字段定义](../../DATASET.md)*
