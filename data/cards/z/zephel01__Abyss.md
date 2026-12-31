@@ -2,9 +2,9 @@
 
 ⭐ 104 · Cuda · MIT · 推送 2026-12-30 · [GitHub](https://github.com/zephel01/Abyss) · [官网](https://huggingface.co/zephel01) · 个人维护
 
-**在单张消费级 GPU 上运行 50-280 GB MoE 大模型的本地推理引擎**
+**单张消费级 GPU 上分层加载运行超大 MoE 模型的本地推理引擎**
 
-面向单 PC 的 MoE 推理引擎：将高频 expert 常驻 VRAM、次级放入 pinned RAM、其余放在 NVMe SSD，按对话需要换入换出，使超过显存容量的模型可用速度运行。提供浏览器聊天界面与 OpenAI/Anthropic 兼容 API，支持 thinking 与 tool calls。通过 setup 脚本按 GPU/RAM 规格自动选择并下载 GGUF 量化文件，编译适配 GPU 的引擎，附带校准、自检与基准工具；无编译器时可下载预编译引擎。
+面向单机场景的 MoE 模型推理引擎：将常用专家置于 VRAM、次级专家置于锁页内存、其余放在 NVMe SSD，随对话按需搬运，使超出显存容量的模型可运行。提供浏览器聊天界面与 OpenAI/Anthropic 兼容 API，支持 thinking 与工具调用。配套 setup 脚本按 GPU/RAM 组合自动选量化档位、下载 GGUF 并校验 SHA-256、编译引擎，另有校准与基准测试工具。要求 Linux（Ubuntu 测试）或 Windows 11，从源码编译 llama.cpp 引擎，支持 CUDA 与 ROCm（HIP）后端及 DGX Spark。
 
 ## 筛选速览
 
@@ -14,32 +14,32 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- expert 分层放置于 VRAM/RAM/NVMe SSD 的推理引擎
-- 浏览器聊天 + OpenAI/Anthropic 兼容 API，支持 thinking 与 tool calls
-- 按 GPU VRAM 与 RAM 规格命名的自建 GGUF 仓库，一条命令完成部署
-- 支持 NVIDIA CUDA、AMD ROCm/HIP 与 DGX Spark
+- 专家分层存储于 VRAM/RAM/SSD 并按需搬运
+- 浏览器聊天 + OpenAI/Anthropic 兼容 API，支持 thinking 与工具调用
+- setup 脚本按机器配置选档、下载校验、编译引擎
+- 支持 CUDA、ROCm（--backend hip）与 DGX Spark (ARM64)
 
 ## 适用场景
 
-- 在 12-32 GB 显存的消费级 GPU 上本地运行超显存容量的 MoE 模型
-- 本地起 OpenAI 兼容 API 供其他应用调用
-- 在 DGX Spark 等统一内存设备上部署大模型
+- 在 12-32 GB 显存的单机上运行 50-280 GB 的 MoE 大模型
+- 本地提供 OpenAI/Anthropic 兼容接口给其他应用调用
+- 按显存与内存组合选择合适的 GGUF 量化档位
 
 ## 场景标签
 
-`推理引擎` `模型量化` `聊天机器人` · 领域:对话与助手
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L23: Abyss is an inference engine for large mixture-of-experts (MoE) models on one PC. It keeps the most-used experts in
 > L25: model larger than your GPU runs at usable speed. You get a browser chat and OpenAI- / Anthropic-compatible APIs, wi
-> L124: 2. installs the Python packages into `.venv` and fetches llama.cpp's source at the pinned commit
+> L133: 3. compiles the engine for your GPU (`120a` on RTX 50)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9fe58c1ef6f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5ffd711e47d3` · [字段定义](../../DATASET.md)*

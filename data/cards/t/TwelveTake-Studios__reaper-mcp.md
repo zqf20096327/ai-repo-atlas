@@ -2,9 +2,9 @@
 
 ⭐ 175 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/TwelveTake-Studios/reaper-mcp) · [官网](https://twelvetake.com) · 组织维护
 
-**让 AI 助手通过 MCP 控制 REAPER 进行混音、MIDI 与母带制作**
+**让 AI 助手控制 REAPER 完成混音、母带与 MIDI 制作**
 
-一个 MCP 服务器，将 AI 助手接入 REAPER（DAW），使其能对打开的项目执行混音调整、MIDI 编写、录音设置、剪辑、响度测量与母带渲染。工作方式为：AI 应用运行 server，REAPER 内通过 Lua bridge 脚本（配 TwelveTake MCP Analyzer 插件）通信；不发送音频本身，只发送轨道设置、MIDI 音符与测量数据。支持 Claude Desktop/Claude Code、ChatGPT 桌面版、Cursor 等 MCP 客户端。通过 uvx 运行，bridge 可由 ReaPack 或手动安装。提供文件夹访问限制与工具禁用等权限控制。
+一个 MCP 服务器加 REAPER 内运行的 Lua 桥接脚本，把支持 MCP 的 AI 应用接入用户当前打开的 REAPER 工程。AI 助手可测量轨道响度与音色后执行混音调整、编写和修整 MIDI 声部、设置录音轨道、剪辑音频片段、按流媒体标准测量并渲染母带文件，还能按 Verse/Chorus 等段落标记分区处理。每次修改在 REAPER 撤销历史中独立成步，支持文件夹白名单、工具禁用与工具分组限制，本身不发送录音内容、不建立网络连接。通过 uvx 运行，桥接可经 ReaPack 或手动安装。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- AI 助手直接操作 REAPER 项目：调音量/FX、写 MIDI、剪辑、渲染母带
-- 只发送项目元数据与测量数据，不发送录音本身，服务器不联网
-- 每次修改独立进入 REAPER 撤销历史，可逐步回退
-- 支持按文件夹限制访问范围、按名称禁用工具与工具分组
+- AI 助手在打开的 REAPER 工程中测量电平/音色/响度并执行修改
+- 每步修改独立记录于 REAPER 撤销历史，可逐步回退
+- REAPER_MCP_ALLOWED_PATHS 文件夹白名单与工具分组限制
+- 不发送录音，仅传轨道信息与测量数据，无网络连接
 
 ## 适用场景
 
-- 用自然语言让助手调整混音，如人声音量、低频冲突清理
-- 让助手按和弦写贝斯线或鼓点，并做量化与移调
-- 按流媒体响度标准检查并导出母带文件
+- 用自然语言让 AI 调整混音电平和效果器
+- 让 AI 按和弦写贝斯线、鼓型等 MIDI 声部
+- 检查母带响度是否达到 Spotify 等平台标准并渲染导出
+- 批量设置录音轨道、按歌曲速度变化加节拍器
 
 ## 场景标签
 
- · 领域:音乐制作/AI 工具
+ · 领域:音乐制作/桌面工具
 
 ## 证据(README 行号)
 
-> L7: REAPER MCP brings your AI assistant into the project you have open in REAPER. Tell it what you want
-> L17: desktop app, Codex, Gemini CLI, GitHub Copilot, Cursor and other AI apps that support MCP servers.
+> L16: Free and open source. Windows, macOS and Linux. Works with Claude Desktop, Claude Code, the ChatGPT
+> L126: You need REAPER and an AI app that supports MCP servers. If your AI app can run commands on your
+> L150: REAPER MCP has two parts: the server, which your AI app runs, and the bridge, a script that runs
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d26bbce7bf43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bf203b0d4bb4` · [字段定义](../../DATASET.md)*

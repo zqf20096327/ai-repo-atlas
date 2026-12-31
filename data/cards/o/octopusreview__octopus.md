@@ -2,9 +2,9 @@
 
 ⭐ 119 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/octopusreview/octopus) · [官网](https://mergwell.ai) · 组织维护
 
-**为团队在代码托管平台自动生成 PR AI 审查的服务**
+**面向 PR 的 AI 代码审查工具，支持四大代码托管平台**
 
-面向使用 GitHub、GitLab、Bitbucket 或 Forgejo 的开发团队，对 pull request 生成审查摘要、按严重度排序的问题清单与建议修复，并在代码托管界面内联展示。提供两种形态：Mergwell Cloud（托管服务，按用量计费）与 Self-hosted（Docker Compose 部署到自有基础设施）。支持仓库上下文索引、知识文档与规则文件读取，可配置组织级模型与自带 API key；另提供 CLI 用于终端审查工作流。许可证为 Modified MIT，含商业署名条件。
+Mergwell 为 GitHub、GitLab、Bitbucket、Forgejo 的拉取请求提供 AI 审查：生成审查摘要、按严重度排序的发现项与建议修复，可在 PR 内联展示或通过 CLI 在终端执行。索引仓库上下文并读取 `.octopus.md`、`AGENTS.md`、`CLAUDE.md` 规则文件作为团队约定。提供云托管与自托管（Docker Compose 部署）两种形态，支持组织级模型配置与自带 API key。许可为 Modified MIT（含商业署名条件），Cloud 版按用量计费。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 在 GitHub/GitLab/Bitbucket/Forgejo 内联展示严重度分级的问题与建议修复
-- 支持 Docker Compose 自托管，可配置自有模型 provider 与 API key
-- 读取仓库索引上下文及 .octopus.md/AGENTS.md/CLAUDE.md 规则文件
-- 提供 CLI 供终端工作流审查，输出类别评分与审查覆盖情况
+- 支持 GitHub/GitLab/Bitbucket/Forgejo 四平台的内联审查与 CLI 审查
+- 索引仓库上下文与知识文档，读取 .octopus.md/AGENTS.md/CLAUDE.md 规则
+- 云托管与自托管（Docker Compose）两种部署方式
+- 输出严重度分级、类别评分与明确的审查覆盖说明
 
 ## 适用场景
 
-- 团队 CI 中对每个 PR 自动生成审查意见与修复建议
-- 私有网络环境下自托管部署，审查内部 Forgejo 仓库
-- 统一配置组织级 AI provider 与模型策略
+- 团队 PR 合并前自动获得严重度分级的审查意见
+- 自托管部署以掌控代码与模型配置
+- 在终端工作流中用 CLI 对代码变更做审查
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: AI code review for your pull requests. Get a review summary, severity-ranked findings and suggested fixes in GitHub,
-> L52: Deploy Mergwell on infrastructure you manage, with control over configuration and model providers. Follow the self-
+> L58: - **Choose your AI provider:** organization-level model settings and support for your own API keys. See model disco
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `1e3087fe4f0c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a26d620b2255` · [字段定义](../../DATASET.md)*

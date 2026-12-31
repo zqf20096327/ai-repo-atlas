@@ -1,10 +1,10 @@
 # jo-inc/pi-mem
 
-⭐ 84 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/jo-inc/pi-mem) · [官网](https://www.npmjs.com/package/@jo-inc/pi-mem) · 组织维护
+⭐ 84 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/jo-inc/pi-mem) · [官网](https://www.npmjs.com/package/@jo-inc/pi-mem) · 个人维护
 
-**为 pi 编码 agent 提供纯 Markdown 持久记忆与语义检索**
+**为 pi 等 AI 编码 agent 提供纯 Markdown 持久记忆的工具**
 
-pi-mem 是 pi 编码 agent 的记忆扩展：在 `~/.pi/agent/memory/` 下以纯 Markdown 文件组织长期事实、每日追加日志、待办 scratchpad 与 LLM 自建笔记，并提供 memory_write/read/search 等模型可调用工具。通过可配置的上下文注入模式（system/bootstrap/full/off）将 MEMORY.md 压缩至约 3K token 保持提示缓存，按轮次追加检索块与近两日日志。支持环境变量与 .pi-mem.json 配置、git 自动提交（可选）、会话谱系查询（默认关闭）。通过 `pi install` 从 GitHub 安装。
+pi-mem 是面向 pi 编码 agent 的记忆扩展：在 ~/.pi/agent/memory/ 目录下以纯 Markdown 文件维护长期记忆、每日日志、便签与笔记，提供 memory_write/read/search、scratchpad 等工具供模型调用，并通过可配置的上下文注入模式（system/bootstrap/full/off）将记忆按约 3K token 的限额注入提示词，保持前缀可缓存。可选开启会话谱系追溯与仪表盘摘要。同一记忆目录可经无依赖 MCP server 供 Claude Code 读写，需 Node 23.6+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ pi-mem 是 pi 编码 agent 的记忆扩展：在 `~/.pi/agent/memory/` 下以纯
 
 ## 能力要点
 
-- MEMORY.md/daily/SCRATCHPAD/notes 的纯 Markdown 记忆布局
-- 三种上下文注入模式，system 模式压缩至约 3K token 并保持提示前缀可缓存
-- memory_search 跨根目录、notes/ 与 daily/ 的大小写不敏感关键词检索
-- 可选 git 自动提交与 opt-in 会话谱系工具
+- 纯 Markdown 文件存储长期记忆、每日日志、便签与笔记
+- 四种上下文注入模式，MEMORY.md 压缩至约 3K token 并保持提示词前缀可缓存
+- 无依赖 MCP server 使 Claude Code 读写同一记忆目录
+- 可选 git 自动提交与会话谱系追溯（默认关闭）
 
 ## 适用场景
 
-- 让编码 agent 跨会话记住决策、偏好与持久事实
-- 维护每日追加的会话日志与待办清单
-- 在长对话中按需检索历史记忆并控制上下文体积
+- 让 pi 编码 agent 跨会话记住决策、偏好与持久事实
+- 在 Claude Code 与 pi 之间共享同一份记忆文件
+- 用每日日志和便签管理待办与上下文
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ pi-mem 是 pi 编码 agent 的记忆扩展：在 `~/.pi/agent/memory/` 下以纯
 
 ## 证据(README 行号)
 
+> L7:  pi-mem
 > L8:  surprisingly useful daily memory for the pi coding agent
-> L30: |`memory_write`|Write to `long_term` (MEMORY.md), `daily` (today's log), or `note` (notes/filename). Supports `appe
-> L104: pi install git:github.com/jo-inc/pi-mem
+> L97: ## Using with Claude Code
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `49667a8fff2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `df41a01748d1` · [字段定义](../../DATASET.md)*

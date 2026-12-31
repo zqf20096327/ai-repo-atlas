@@ -2,9 +2,9 @@
 
 ⭐ 102 · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/WagnerAgent/awesome-mcp-servers-devops) · [官网](https://trywagner.dev) · 个人维护
 
-**面向 DevOps 工作流的 MCP 服务器分类清单**
+**面向 DevOps 工作流的 MCP 服务器策展清单**
 
-按 DevOps 场景组织的 Model Context Protocol 服务器聚合清单，覆盖源码托管、基础设施即代码（Terraform/Vault/Pulumi 等）、Kubernetes 与容器、命令行与本地运维、浏览器自动化等类别；每类区分官方实现（GitHub/GitLab/HashiCorp/Docker 等官方维护）与社区选项，部分条目标注安全特性（lockdown 模式、只读模式、secrets 掩码）与版本要求。为需要为 AI agent 接入 DevOps 工具链的用户提供选型索引，本身不提供可安装的服务。
+按 DevOps 领域组织的 Model Context Protocol 服务器清单，条目覆盖源码托管、基础设施即代码（Terraform/Vault/Pulumi 等）、Kubernetes 与容器、命令行与本地运维、浏览器自动化等类别。每条收录仓库名、维护方（官方/社区）、功能说明与安全特性（如防注入的 lockdown 模式、只读模式、破坏性操作默认禁用），描述称偏向收录仍在维护、可用于生产环境的集成。清单由 Wagner 维护，本身不含安装与运行说明。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按源码托管/IaC/K8s/CI-CD/可观测/安全等类别组织条目
-- 区分官方实现与社区选项，标注维护者身份
-- 标注安全相关特性：防提示注入 lockdown 模式、只读模式、非破坏模式
+- 按源码托管、IaC、K8s、CI/CD、云、可观测性、安全等 DevOps 类别组织条目
+- 区分官方维护与社区实现的条目，并标注功能与安全特性
+- 收录带安全约束的条目信息：只读模式、secrets 掩码、破坏性操作默认关闭
 
 ## 适用场景
 
-- 为 AI agent 选型接入 GitHub/Kubernetes/Terraform 的 MCP 服务器
-- 查找 DevOps 各环节官方或社区维护的 MCP 集成
-- 评估各 MCP 服务器的安全防护特性
+- 为 DevOps 工作流挑选可接入 MCP 客户端的服务器集成
+- 查找 GitHub、Terraform、Kubernetes 等工具的官方或社区 MCP 实现
+- 了解 DevOps 方向 MCP 生态的覆盖范围
 
 ## 场景标签
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `4f6ba8e3fba9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `78a39d5932e1` · [字段定义](../../DATASET.md)*

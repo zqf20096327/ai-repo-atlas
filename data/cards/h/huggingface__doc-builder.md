@@ -2,9 +2,9 @@
 
 ⭐ 147 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/huggingface/doc-builder) · 组织维护
 
-**Hugging Face 文档站构建工具：将 markdown/MDX 构建为文档页面**
+**Hugging Face 仓库文档构建工具：MDX/HTML 生成与预览**
 
-Hugging Face 用于构建其各仓库文档的 Python 包。提供 preview 本地预览、build 生成 MDX/HTML（HTML 需 Node ≥14）、--version 版本指定、页面级 HTML 构建缓存（hf://bucket 存储）。通过 mock 重量级依赖（如 torch、deepspeed）使文档构建无需安装被文档库的完整依赖树，配 light-install 子命令与 mock_deps 注册表。还支持教程转 notebook、runnable 代码块测试（DocIntegrationTest）、docstring/代码示例样式化（style 子命令与 pre-commit 钩子），以及 --html 时生成每页 Markdown 版本与 llms.txt 系列文件供 agent 读取。
+Hugging Face 用于构建其各仓库文档的 Python 包，命令行提供 preview 预览与 build 构建两个核心命令，输出 MDX 与可选 HTML（需 Node 14+）。机制包括：版本号自动推断与 --version 覆盖、页面级 HTML 缓存、通过 mock 依赖跳过 torch 等重型依赖的轻量安装、notebook 转换、runnable 代码块标记与 pytest 集成测试、docstring/mdx 格式化及 pre-commit hook。构建时同步生成 Markdown 版页面与 llms.txt 系列订阅文件供 agent 读取。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Hugging Face 用于构建其各仓库文档的 Python 包。提供 preview 本�
 
 ## 能力要点
 
-- preview/build CLI：本地预览与生成 MDX/HTML 文档
-- mock 重量级依赖机制，无 torch 等也可构建文档（附 light-install 子命令）
-- --html 页面级缓存，仅重建内容变化的页面
-- 生成每页 Markdown 版本与 llms.txt/llms-full.txt 供 agent 获取
+- preview/build 命令行，生成 MDX 与 HTML 文档
+- mock 重型依赖的轻量安装路径（light-install），无需装 torch 即可构建
+- 构建同时输出页面 Markdown 版与 llms.txt/llms-full.txt 供 agent 获取
+- doc-builder style 格式化与 pre-commit hook 集成
 
 ## 适用场景
 
-- 为 Python 库构建和预览文档站点
-- 不安装 torch 等重型依赖即可构建 transformers/accelerate 类库的文档
-- 在 CI 中用 DocIntegrationTest 执行文档中的 runnable 代码块
-- 为文档站生成 llms.txt 供 agent 按限额获取
+- 为 Python 库构建并本地预览文档站点
+- 在 CI 中只装轻量依赖完成大型库的文档构建
+- 将文档教程转换为 Colab notebook
+- 为 agent 提供按节切分的 llms.txt 文档订阅
 
 ## 场景标签
 
- · 领域:开发者工具/文档构建
+ · 领域:开发者工具/文档工程
 
 ## 证据(README 行号)
 
 > L3: This is the package we use to build the documentation of our Hugging Face repos.
+> L43: doc-builder build {package_name} {path_to_docs} --build_dir {build_dir}
 > L177: With `--html`, every page also gets a Markdown version (`<page>.md`), served by huggingface.co for "Copy page", fo
-> L187: - It splits a section longer than the limit into `llms-full/<section>-<n>.txt` files that each fit. A page longer 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `12f476094e00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9be068e87146` · [字段定义](../../DATASET.md)*

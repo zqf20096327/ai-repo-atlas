@@ -2,9 +2,9 @@
 
 ⭐ 125 · JavaScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/SonarSource/sonarqube-agent-plugins) · 组织维护
 
-**让 AI 编码 agent 接入 SonarQube 代码质量与安全检查的插件集**
+**让 AI 编码代理接入 SonarQube 代码质量与安全检查的插件集**
 
-SonarSource 官方发布的插件仓库，为 Claude Code、GitHub Copilot CLI、Codex、Antigravity、Devin、Kiro、OpenCode、Pi 等 agent 客户端提供插件包，通过 SonarQube CLI 与 SonarQube MCP Server 实现问题检测、质量门、覆盖率、重复度与依赖风险查询，并在 agent 循环内运行 secrets 扫描（部分客户端支持 Vortex 分析钩子）。前置条件为 SonarQube 账户与本机 SonarQube CLI；各客户端安装方式各异（marketplace/plugin 命令或 git 仓库），许可证为 SSAL-1.0。
+为多种 AI 编码代理（Claude Code、Copilot CLI、Codex 等）提供 SonarQube 集成插件：通过 SonarQube CLI 与 MCP Server 接入问题检测、质量门、测试覆盖率、依赖风险等检查能力，并为各代理安装 secrets 扫描与 Vortex 分析钩子。每个代理有独立插件包与安装命令，统一以 /sonarqube:sonar-integrate 技能做引导式配置，认证依赖 sonar auth login（凭据存 OS keychain）。需持有 SonarQube Cloud/Server/Community Build 账户并本机安装 SonarQube CLI。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SonarSource 官方发布的插件仓库，为 Claude Code、GitHub Copilot CLI�
 
 ## 能力要点
 
-- 为 9 种 agent 客户端提供各自的插件包与 sonar integrate 接入命令
-- 通过 CLI 与 MCP Server 提供问题检测、质量门、覆盖率、依赖风险等技能（slash commands）
-- secrets 扫描与 Vortex 分析可在 agent 编辑循环内以钩子方式运行
-- 统一入口 /sonarqube:sonar-integrate 引导式配置
+- 覆盖 9 种代理的插件包，各带 marketplace/plugin 安装命令
+- 通过 SonarQube CLI 与 MCP Server 提供问题检测、质量门、覆盖率、依赖风险查询
+- 为支持的代理安装 secrets 扫描钩子， entitled 时启用 Vortex 自动验证
+- 统一 slash 技能集：onboard/list-issues/fix-issue/quality-gate 等
 
 ## 适用场景
 
-- 在 Claude Code/Codex 等 agent 会话中直接查询 SonarQube 问题与质量门状态
-- 让 agent 每次编辑后自动执行代码分析与密钥泄露扫描
-- 用自然语言让 agent 检查覆盖率、重复度与依赖风险
+- 在 agent 编码循环内自动执行质量门与密钥泄露扫描
+- 让代理查询并修复项目中的 SonarQube 问题
+- 每次代码编辑后自动触发 Vortex 分析验证
 
 ## 场景标签
 
@@ -37,6 +37,7 @@ SonarSource 官方发布的插件仓库，为 Claude Code、GitHub Copilot CLI�
 
 ## 证据(README 行号)
 
+> L5: SonarQube is the AI code quality and security verification platform used by millions of developers to catch bugs, vu
 > L11: The Plugin helps agents connect to SonarQube CLI and SonarQube MCP Server for issue detection, checking project met
 > L13: How to use: Run `/sonarqube:sonar-integrate` after installation for guided setup: CLI integration and hooks locally
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e2897af01ff0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e26a11bae8a8` · [字段定义](../../DATASET.md)*

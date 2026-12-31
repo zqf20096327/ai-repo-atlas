@@ -1,10 +1,10 @@
 # EvoMap/awesome-agent-evolution
 
-⭐ 260 · JavaScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/EvoMap/awesome-agent-evolution) · 组织维护 · 中文 README
+⭐ 260 · JavaScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/EvoMap/awesome-agent-evolution) · 组织维护
 
-**AI Agent 自进化、记忆系统与协议的项目策展清单**
+**AI Agent 自进化、记忆系统与多智能体架构的项目清单**
 
-由 EvoMap 维护的 awesome 清单，收录 AI Agent 演化方向的开源项目，按四个类别组织：Agent 进化与自我改进、记忆系统（向量/图/情景/混合）、Agent 间协议（A2A、MCP）、Agent 开发平台。每条目含一句话描述、维护者与 star 数，顶部提供 mermaid 分类图，站外关联 evomap.ai。清单本身不包含安装或运行说明，仅做条目编目与分类。
+按分类法组织的策展清单，收录 AI Agent 进化与自我改进、记忆系统、智能体间协议和开发平台相关的开源项目，每个条目附项目名、一句话说明、维护者与星标数。覆盖单智能体优化、向量/图/情景记忆架构、A2A 与 MCP 协议、构建部署平台等类别，附 mermaid 分类图与目录导航。由 evomap.ai 维护，本身不提供代码安装或运行方式。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 四类分类法：进化/记忆/协议/开发平台
-- 每条目附维护者与 star 数
-- mermaid 图展示分类结构
-- 收录 Mem0、Letta、Google A2A 等条目
+- 按 Taxonomy 分类组织：自进化、记忆系统、A2A/MCP 协议、开发平台
+- 每个条目含项目说明、维护者与星标数
+- 收录 Mem0、Letta、Google A2A、dify、LangChain 等生态项目
 
 ## 适用场景
 
-- 查找 agent 自进化方向的开源项目
-- 调研 agent 记忆系统的技术路线
-- 了解 A2A/MCP 协议生态的项目分布
+- 调研 Agent 自进化与记忆系统的开源生态
+- 为构建有状态智能体选型记忆方案或协议
+- 跟踪 MCP/A2A 智能体协议相关项目
 
 ## 场景标签
 
@@ -37,9 +36,9 @@
 
 ## 证据(README 行号)
 
+> L1: # Awesome Agent Evolution Awesome
 > L3: > AI Agent self-evolution, memory systems, autonomous self-improvement, and the infrastructure that powers them.
 > L5: ## Contents
-> L18: Projects focused on enabling AI agents to evolve, learn, and improve autonomously.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `fe2f20a09d4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `299cc25fd5e2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 254 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Morrowmake/fitq) · 组织维护
 
-**开源 trellis 权重量化格式与 CUDA/ROCm/Metal 量化器**
+**面向推理开发者的开放模型量化格式与跨平台量化器**
 
-仓库包含两部分：FITQ 2.0 开放权重格式规范（CC BY 4.0，基于分片 safetensors，0.50–6.00 bpw 加 8-bit，支持免查找表的低指令数解码与直接 INT8 输出）及配套一致性检查套件；以及 Apache-2.0 的 fitq 参考量化器，从 Hugging Face dense 与 MoE 模型生成 FITQ 2.0 检查点，提供敏感度感知位宽分配、个性化量化、+0 B 修复、加密断点续跑与确定性评估。面向需要在 NVIDIA CUDA、AMD ROCm/HIP 与 Apple Silicon Metal 上压缩模型的开发者。
+包含两部分：FITQ 2.0 权重格式规范（CC BY 4.0，分片 safetensors、0.50–6.00 bpw + 8-bit、C99 参考解码器与一致性校验脚本）与 Apache-2.0 的 fitq 量化器，从 Hugging Face dense/MoE 模型生成 FITQ 2.0 检查点。量化器提供 Fisher 敏感度混合位宽分配、CUDA/ROCm/Metal 三平台编码内核、个性化校准、+0 B 事后修复、崩溃恢复与确定性评测；需 Python 3.10+ 及对应 GPU 工具链。
 
 ## 筛选速览
 
@@ -20,27 +20,28 @@
 
 ## 能力要点
 
-- 开放格式规范与参考量化器解耦，任何推理引擎可独立读写 FITQ 2.0 检查点
-- 支持 0.50–8.0 bpw 混合精度阶梯与直接 INT8 矩阵单元输出
-- 跨 CUDA（sm_80–sm_121）、ROCm/HIP、Apple Silicon Metal 的 trellis 编码器
-- 支持标准 Hugging Face dense 与 MoE 模型，内置 31 个模型 profile 与插件
+- 开放格式规范：分片 safetensors、0.50–6.00 bpw 阶梯、每张量 SHA-256 校验，第三方引擎可独立读写
+- 直接解码为 INT8 输出，配合 Hadamard 旋转的 block-128 动态 A8 激活
+- 覆盖 NVIDIA CUDA (sm_80–sm_121)、AMD ROCm/HIP (RDNA3/RDNA4)、Apple Silicon Metal 的编码内核
+- 31 个内置模型配置与 12+ 模型家族插件，支持 llama/qwen/deepseek/mixtral 等架构
 
 ## 适用场景
 
-- 把本地 Hugging Face 模型量化到目标显存大小以便推理
-- 为自研推理引擎接入 FITQ 2.0 格式做一致性验证
-- 按个人代码/工作流定制专家分配的个性化量化
-- 量化后做零显存增量的 KL 蒸馏修复以保持质量
+- 把 Hugging Face dense/MoE 模型压缩到目标显存尺寸（--bpw/--size）
+- 为自研推理引擎对接 FITQ 2.0 格式做 bring-up 与一致性校验
+- 按个人项目代码与工作流定制校准（--personalize）
+- 量化后保持质量：+0 B 行缩放 KL 修复与 eval-compare 对比评测
 
 ## 场景标签
 
-`模型量化` · 领域:训练与推理
+`模型量化` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
+> L12: This repository contains **two distinct but complementary projects**:
 > L14: 1. **The FITQ 2.0 Weight Format (`FORMAT.md`, `check_spec_20.py`, `reader2/`, `vectors_v2/`):** An open, engine-agn
 > L15: 2. **The `fitq` Quantizer (`fitq/`, `SKILL.md`, `docs/CONVERTING.md`):** Our open-source (`Apache-2.0`) reference c
-> L59: - **Block error-feedback LDLQ rounding across CUDA, ROCm & Metal:** Zero-spill fused trellis encoders (`V16`/`V8`/`
+> L55: The `fitq` package is our reference converter for creating, verifying, and evaluating FITQ 2.0 checkpoints. Because
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `fd9345038d66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0a2e4b638516` · [字段定义](../../DATASET.md)*

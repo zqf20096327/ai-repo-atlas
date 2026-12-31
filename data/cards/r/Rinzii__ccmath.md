@@ -2,9 +2,9 @@
 
 ⭐ 104 · C++ · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/Rinzii/ccmath) · [官网](https://ccmath.readthedocs.io/) · 个人维护
 
-**给 C++ 开发者的 constexpr 编译期数学库**
+**给 C++ 开发者的 constexpr 编译期数学库，可替代 <cmath>**
 
-CCMath 是一个 header-only 的 constexpr C++ 数学库，定位为标准库 <cmath> 的即插即用替代品，要求 C++17 及以上。核心特性包括编译期求值、可选的跨平台位级一致的确定性模式、四种舍入模式下的正确舍入目标，以及通过与 MPFR 和标准库实现的精度对比测试验证。安装方式覆盖复制头文件、CMake、MSBuild、Meson、Premake 与 Bazel，支持 x86-64、ARM64、wasm 及多种 QEMU 模拟架构。
+CCMath 是 header-only 的 C++ <cmath> 替代实现，基于 C++17，在编译期与运行时均自行实现数学函数而不调用系统 libm。提供可选的确定性模式（跨平台 float/double 位级一致结果）、x86 上的 AVX2/SSE2 与运行时 CPU 检测，并针对 MPFR 与标准库实现做精度验证，目标是在四种浮点舍入模式下正确舍入。通过复制头文件或 CMake/MSBuild/Meson/Premake/Bazel 集成，无需配置步骤；README 另给出各平台/编译器支持矩阵与基准数据。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ CCMath 是一个 header-only 的 constexpr C++ 数学库，定位为标准库 <c
 
 ## 能力要点
 
-- header-only、constexpr 的 <cmath> 即插即用替代实现
-- 可选确定性模式：float/double 跨平台位级一致
-- 提供 CMake/MSBuild/Meson/Premake/Bazel 五种构建系统集成方式
-- 支持 x86-64/ARM64/wasm 及 RISC-V、s390x、PowerPC64 等 QEMU 架构
+- header-only constexpr 实现，复制 include/ccmath 即可使用，无需配置
+- 编译期与运行时均不调用系统数学函数
+- 可选确定性模式实现跨平台位级一致结果
+- AVX2/SSE2 支持与可选的运行时 CPU 检测
 
 ## 适用场景
 
-- 在 C++ 项目中用编译期常量数学替换 <cmath> 调用
-- 需要跨平台位级一致浮点结果的数值程序
-- 嵌入式或 WASM 目标上的 C++ 数值计算
+- 在 C++ 项目中做 constexpr 编译期数学计算
+- 需要跨平台可复现浮点结果的数值程序
+- 嵌入式或跨架构（ARM64/wasm32/RISC-V 等）部署的 C++ 工程
 
 ## 场景标签
 
- · 领域:软件开发/数值计算库
+ · 领域:软件开发/数值计算基础库
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `a9ee4926d955` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ebabf3112573` · [字段定义](../../DATASET.md)*

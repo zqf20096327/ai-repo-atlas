@@ -2,9 +2,9 @@
 
 ⭐ 153 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/1mrnewton/cutlass) · [官网](https://cutlass.sh) · 个人维护
 
-**开源跨平台视频剪辑器，内置可对话的编辑助手与 MCP 服务**
+**跨平台开源时间线视频编辑器，内置可对话的 AI 助手**
 
-以 Rust 实现的时间线视频编辑器，支持轨道剪切、变速、关键帧动画、调色、294 种特效与 229 种转场、字幕与贴纸，编解码器（H.264/HEVC/AV1/ProRes 等）自研、不捆绑 FFmpeg，并提供 macOS/Windows/Linux/iOS/Android 版本。内置助手可用自然语言在时间线上执行编辑（每次变更为一步撤销），默认连接本机模型运行时，也可自配密钥使用云模型；`cutlass mcp` 以 stdio 向 Claude 等 MCP 客户端暴露项目编辑工具。机器学习功能（字幕、抠图、降噪、跟踪等）在本地运行，模型从镜像或作者处下载。
+以 Rust 编写的时间线视频编辑器，覆盖剪辑、变速关键帧、调色（LUT/HSL/曲线）、294 种特效与 229 种转场、文字/贴纸/跟踪、设备端画面与语音处理、多格式导出。编解码器为本仓库自研 Rust 代码，不捆绑 FFmpeg。AI 部分：助手以自然语言在时间线上执行编辑（本地模型运行时或自带 key 的云端模型），支持字幕生成、MCP 服务器接入与外部 agent 驱动。未实现的功能在界面中标注 Later。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 助手按自然语言在时间线上执行编辑，每步可整体撤销
-- cutlass mcp 将编辑工具通过 stdio 提供给 MCP 客户端
-- 编解码器全部为仓库内 Rust 代码，不捆绑 FFmpeg
-- 本地模型运行：默认连接 Ollama/llama.cpp 服务器/LM Studio，提示词不出本机
+- 自研 Rust 编解码器，支持 H.264/HEVC/AV1/ProRes 等，不捆绑 FFmpeg
+- AI 助手用自然语言在时间线上编辑，每次变更为一步可撤销操作
+- 助手默认连接本地模型运行时（Ollama/llama.cpp server/LM Studio）
+- 提供 `cutlass mcp`，使 Claude 等 MCP 客户端可列示与编辑项目
 
 ## 适用场景
 
-- 用自然语言描述剪辑意图，让助手在时间线上生成草稿再手工调整
-- 在本地脱机环境下剪辑并生成 Whisper/Parakeet 字幕
-- 让外部 MCP 客户端程序化创建和编辑 Cutlass 项目
+- 在桌面或手机上剪辑并导出多格式视频
+- 用自然语言描述剪辑意图，由助手在时间线上生成后再手动调整
+- 设备端离线生成字幕并翻译导出 SRT
+- 通过 MCP 让外部 agent 批量操作视频项目
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+ · 领域:视频编辑/创作工具
 
 ## 证据(README 行号)
 
 > L5:  A free, open-source video editor with an assistant you can talk to.
 > L23: Cutlass is a timeline video editor. Bring in footage, sound and pictures, cut them on tracks, add text, effects and
-> L75: ## The assistant
+> L79: - **It runs on your machine.** By default the assistant talks to a model runner on your own computer, such as Ollam
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4f7939f9514f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `cc51d5ae64bb` · [字段定义](../../DATASET.md)*

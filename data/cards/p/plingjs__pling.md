@@ -2,9 +2,9 @@
 
 ⭐ 122 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/plingjs/pling) · [官网](https://plingjs.dev) · 组织维护 · 中文 README
 
-**给现有 Web 应用声明式接入 AI 助手的框架**
+**给既有 Web 应用声明式接入 AI 助手的框架**
 
-Pling 通过声明式方式向既有 Web 应用添加 AI 助手：开发者声明动作、记录与状态，助手调用应用自身的控件与业务逻辑，应用保留校验、授权与最终结果控制。包体系拆分为核心注册/策略/执行、Agent 循环、Agent Surface（describe/invoke）、网关（MCP、会话、审计）、跨设备任务连续性及 Vue 3/Vue 2.7/React/vanilla 适配器。模型密钥要求保存在服务端网关。当前为 0.1.0-alpha 预览版，API 可能变动。不是通用浏览器自动化 agent，也不替代后端授权。
+Pling 为已有 Web 应用添加 AI 助手：开发者声明动作、记录与状态，助手调用应用自身的控件与业务逻辑，校验、授权与最终结果仍由应用持有。提供 Vue3/React/Vanilla/Vue2 适配器、Agent Surface 供外部 agent 发现并调用能力、Node 模型网关管理密钥与审计，以及跨设备任务连续性与委托机制。当前为 0.1.0-alpha 预览版，API 可能变更；不支持通用浏览器自动化，声明能力不等于授予执行权限。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Pling 通过声明式方式向既有 Web 应用添加 AI 助手：开发者声�
 
 ## 能力要点
 
-- 声明动作/记录/状态，助手复用页面既有处理逻辑与确认门
-- 多前端适配器：Vue 3、Vue 2.7、React、vanilla/jQuery
-- Node 模型网关管理密钥、认证、限额与审计
-- Agent Surface 支持外部 agent 发现与调用已授权能力
+- 声明式接入：助手复用页面既有 handler、校验与确认门控
+- Agent Surface 供授权外部 agent 发现并调用所选能力
+- 模型网关托管密钥、鉴权、限额与审计
+- 提供 Vue3/Vue2/React/Vanilla/jQuery 多框架适配器
 
 ## 适用场景
 
-- 为已有 Vue/React 应用添加页内 AI 助手
-- 让外部 agent 按授权范围调用应用能力
-- 密钥不出服务端的前提下托管助手对话
+- 在现有 Web 应用中嵌入可执行页面操作的 AI 助手
+- 让外部 agent 在授权范围内调用应用能力
+- 需要确认门控与审计的操作型助手场景
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Pling 通过声明式方式向既有 Web 应用添加 AI 助手：开发者声�
 ## 证据(README 行号)
 
 > L5: Pling adds an AI assistant to an existing web application. Declare the actions,
+> L38: - **External agent integration.** Use Pling's Agent Surface and reference gateway
 > L50: |`@plingjs/core`|Framework-neutral registry, policy, execution, and evidence primitives|
-> L56: |`@plingjs/surface-gateway`|Reference Node transport and control plane for page sessions, pairing, MCP, scope, revo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7ba1fcc01937` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ea1e0caed7f2` · [字段定义](../../DATASET.md)*

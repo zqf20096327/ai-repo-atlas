@@ -2,9 +2,9 @@
 
 ⭐ 343 · 推送 2026-12-30 · [GitHub](https://github.com/Jeryi-Sun/LLM-and-Law) · 个人维护
 
-**法律领域 LLM 论文每日追踪清单：分类收录 arXiv cs.CL 新作**
+**法律领域 LLM 论文每日追踪清单（Awesome）**
 
-追踪法律领域大语言模型相关论文与资源的 Awesome 清单。每日扫描 arXiv cs.CL 全量 dated list，按 Applications、Legal Reasoning Models、Legal Agent、Legal Problems、Data Resources、Law LLMs、Evaluation 七个类别增量收录标题去重后的论文，并附各论文适用范围与排除标准的说明（如非法律用途、通用合规议题）。MIT 许可，以条目分类维护，无安装或运行步骤。
+以 Awesome 清单形式追踪法律领域的大语言模型论文与资源：每日扫描 cs.CL 当日列表，按 Applications、Legal Reasoning Models、Legal Agent、Legal Problems、Data Resources、Law LLMs、Evaluation 等类别增量收录去重后的论文，并在每条日志中说明收录理由与排除范围（如泛隐私、合规讨论、非法律用途的legal/contract关键词命中被排除）。面向研究法律领域 LLM 的科研人员。更新依赖 arXiv 日期列表，非原始提交日期。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 每日扫描 arXiv cs.CL dated list 并增量收录去重论文
-- 按 Applications/Legal Agent/Evaluation 等 7 类组织条目
-- 每条更新附收录理由、适用范围与排除标准说明
+- 每日扫描 arXiv cs.CL 当日列表并做标题去重收录
+- 按 Applications/Legal Reasoning Models/Legal Agent/Evaluation 等类别组织
+- 每条更新附带收录标准说明与排除项说明
 
 ## 适用场景
 
-- 检索法律 LLM 方向的最新研究论文
-- 按法律推理、法律 Agent、评测等类别查找相关资源
-- 了解法律领域 LLM 研究的日常动态
+- 查找法律领域 LLM 最新论文
+- 调研法律推理模型与法律 Agent 研究进展
+- 追踪法律 NLP 数据资源与评测基准
 
 ## 场景标签
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e35b1f66a98e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2177e2f4779c` · [字段定义](../../DATASET.md)*

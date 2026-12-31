@@ -2,9 +2,9 @@
 
 ⭐ 103 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/PerryLink/dsh-mcp-panel) · [官网](https://www.npmjs.com/package/dsh-mcp-panel) · 组织维护 · 中文 README
 
-**给 DeepSeek Harness 用户的 MCP 服务器管理控制台插件**
+**DSH 官方 MCP 客户端的管理控制台插件**
 
-运行于 DSH Web GUI 的社区插件，构建在官方 dsh-mcp-manager/client 之上，提供面向人眼的 MCP 控制台：/mcp 命令输出状态摘要、健康诊断与自愈建议、连通性探测与工具试用调用；设置页支持对 config.servers 的增删改启停、OAuth 授权管理与配置导入导出。写入默认关闭且带审批、备份与回滚机制，试用结果不进入模型上下文。需要宿主 DSH 0.4.x 与 Node 24/26，经 dsh plugin 命令安装。
+构建在官方 @deepseek-ai/dsh-mcp-manager 与 dsh-mcp-client 之上的 MCP 管理控制台：提供 /mcp 命令查看实时连接状态、派生自愈诊断建议，设置页对 config.servers 做增删改（写入默认关闭、经审批与自动备份），并经官方 ctx.tools.execute() 管线提供隔离的工具试用台。面向使用 DeepSeek Harness Web GUI 的用户集中观测与管理 MCP 服务器；不取代官方传输与协议实现，面板内容不注入模型上下文。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- /mcp 命令族：状态摘要、health 自愈建议、probe 探测、隔离工具试用
-- Settings 表单 CRUD，写入带 revision 冲突检测、自动备份与失败回滚
-- 密钥经宿主 credentials 服务以 ${credential:REF} 引用，渲染前脱敏
-- 内置社区 MCP server 推荐目录与配置导入导出
+- /mcp 命令族：状态摘要、health 自愈建议、probe 连通性探测与工具试用调用
+- config.servers CRUD 走官方 Settings，支持 revision 冲突检测、自动备份与失败回滚
+- 写入默认关闭，运行 agent 时强制走宿主审批链，试用结果不进入模型上下文
+- OAuth 授权管理与 ${credential:REF} 凭据引用，渲染前统一脱敏
 
 ## 适用场景
 
-- 在 DSH Web GUI 集中查看各 MCP 服务器连接状态与故障原因
-- 用表单代替手改 cordis.yml 来增删改 MCP 服务器配置
-- 在隔离试用台里调试 MCP 工具调用而不污染模型上下文
-- 管理 MCP 服务器的 OAuth 授权与凭据引用
+- 在 DSH Web GUI 集中观测 MCP 服务器的连接健康与重连状态
+- 通过表单安全地增删改 MCP 服务器配置并管理 OAuth
+- 在不污染模型上下文的前提下试用已接入的 MCP 工具
+- 排查 MCP 连接故障并获取诊断建议
 
 ## 场景标签
 
- · 领域:开发者工具/MCP 管理
+ · 领域:AI 基础设施/MCP 管理
 
 ## 证据(README 行号)
 
-> L9: **把 MCP 服务器的增删改和工具试用收进一个设置页——状态诚实、写入可逆。**
+> L10: *MCP management console for DeepSeek Harness: live manager status, Settings-backed config.servers CRUD, OAuth actio
 > L28: 官方 `@deepseek-ai/dsh-mcp-manager`（0.3 标准 profile）与 `@deepseek-ai/dsh-mcp-client`（旧独立行）是唯一的 MCP 桥接层。`dsh-mcp-panel` 
-> L135: - **不适用边界（Non-goals）**：不取代官方 MCP client/manager 传输与协议实现；不包装工具注册表或绕过宿主审批策略；不主动暴露明文密钥。
+> L61: |**模型与上下文**|不注册常驻模型工具、不注入系统提示词；Resources 浏览与工具试用结果仅面板可见，永不进入模型上下文|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `2eba402e8597` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1ad87d7fd82d` · [字段定义](../../DATASET.md)*

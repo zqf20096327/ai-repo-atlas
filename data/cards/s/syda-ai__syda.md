@@ -2,9 +2,9 @@
 
 ⭐ 149 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/syda-ai/syda) · [官网](https://python.syda.ai/) · 组织维护
 
-**给开发者的 LLM 合成数据生成库：保持引用完整性的结构化表格与文档**
+**AI 生成带外键引用完整性的合成数据表与文档**
 
-Python 库（CLI 同步提供），调用多提供商 LLM 生成合成测试数据：结构化表格（CSV）、非结构化文本、PDF/HTML 文档，通过 SQLAlchemy 模型、YAML/JSON schema 或既有数据库连接符推断 schema。生成时维护外键引用完整性，支持自定义生成器函数处理业务规则；codegen 模式让 LLM 一次调用生成 Python 生成函数以支撑百万级行数，附带每表成本追踪与 HTML 运行报告。支持 Claude/GPT/Gemini/Grok 及任何 OpenAI 兼容 API（Ollama/vLLM 等）。需要 LLM API key 运行。
+Syda 是一个 Python 库，用大语言模型生成合成数据：相关联的结构化表（CSV/JSON）以及由这些表填充的文档（PDF/HTML）。表结构可用 Python dict、YAML、JSON、SQLAlchemy 模型或已有数据库描述；生成时按依赖顺序排列表并校验每个外键指向真实父行。1.0 版新增 ScenarioEngine 跨表生成业务流程、内置参考数据的 ready-made 生成器（地址、ICD-10、IBAN 等）、MCP server 与自托管的 Syda Studio 网页应用（Docker Compose 启动）。提供 CLI 与按表/列的 token 成本报告。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Python 库（CLI 同步提供），调用多提供商 LLM 生成合成测试数�
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,27 @@ Python 库（CLI 同步提供），调用多提供商 LLM 生成合成测试数�
 
 ## 能力要点
 
-- 外键引用完整性维护与按拓扑序写回数据库
-- codegen 模式：10,000 行约 3 次 LLM 调用，函数缓存后重跑即时
-- 支持 SQLAlchemy 模型/YAML/JSON/既有数据库作为 schema 来源
-- CLI 覆盖 validate/generate/db infer，可接入 CI 流水线
+- 外键始终指向真实父行，每次运行后校验
+- 多 Provider 支持：Claude、OpenAI、Azure OpenAI、Gemini、Grok 及 OpenAI 兼容 API
+- MCP server 使 Claude Desktop、Cursor、Windsurf 等客户端可调用生成能力
+- ready-made 生成器从捆绑参考数据填充地址、人员、ICD-10 等值
 
 ## 适用场景
 
-- 为测试环境生成不暴露敏感信息的模拟数据
-- 从现有数据库 schema 直接生成合成数据并写回
-- 生成与 CSV 数据内容一致的 PDF 产品目录等文档
-- 大规模（千到百万行）合成数据集生成与成本控制
+- 为测试与演示生成不含真实客户记录的数据
+- 从已有 SQLAlchemy 模型或数据库生成数据并写回
+- 生成与表数据关联的产品目录、收据等 PDF/HTML 文档
+- 医疗、银行等场景的研究与分析用合成数据
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:数据工程/合成数据
 
 ## 证据(README 行号)
 
-> L12: SYDA seamlessly generates realistic synthetic test
-> L52: |**Multi-AI Provider**|No vendor lock-in|Claude, GPT, Gemini, Grok, Ollama, and any OpenAI-compatible API|
+> L16: Syda generates realistic synthetic data with large language models: related
+> L62: |**Multi-AI Provider**|No vendor lock-in|Anthropic Claude, OpenAI, Azure OpenAI, Google Gemini, xAI Grok, and any O
+> L32: - **MCP server**: `pip install "syda[mcp]"` adds `syda-mcp`, so Claude Desktop, Cursor, Windsurf and other MCP clie
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `439e14b7af56` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `639ae2d60739` · [字段定义](../../DATASET.md)*

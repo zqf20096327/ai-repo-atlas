@@ -2,9 +2,9 @@
 
 ⭐ 102 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/hoornet/home-mind) · [官网](https://hoornet.github.io) · 个人维护
 
-**为 Home Assistant 用户提供带持久记忆的 AI 语音/对话助理**
+**为 Home Assistant 提供带持久记忆与语音控制的 AI 助手**
 
-以 Home Assistant add-on 或 Docker Compose 两种方式运行的服务器加 HA 集成，将 HA Assist（Wyoming 协议）的语音/文本输入接到 LLM、Shodh Memory 与 HA REST API。提供跨会话长期记忆（传感器基线、昵称、偏好、纠正）、按请求确认的定向遗忘、楼层/房间索引与灯光能力索引注入系统提示、可自定义人格提示词。需 LLM API key（Ollama 除外），仅支持 amd64，add-on 首次构建需本机编译。项目自述处于 early access，定位为日常便利助手而非可依赖系统。
+作为 Home Assistant 集成运行的自托管 AI 助手：通过 HA Assist（Wyoming 协议）接收语音或文本指令，调用 LLM 与 Shodh Memory 组件实现跨会话的长期记忆，可记住传感器基线、设备昵称、用户偏好，并支持按请求遗忘并先确认再删除。启动时构建 Home Layout Index 与 Device Capability Index 注入每次提示，使 AI 具备楼层空间与灯光色彩参数知识。提供 HA add-on 与 Docker Compose 两种部署路径，服务器另暴露 REST API。不保存门禁、报警、Wi-Fi 密码类代码。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 跨会话长期记忆与学习（Shodh Memory），拒绝保存密码/PIN 类敏感记忆
-- Home Layout Index 与 Device Capability Index 自动注入系统提示，提供空间与设备能力感知
-- 多 LLM 支持：Anthropic、OpenAI、Ollama 本地推理及任意 OpenAI 兼容端点
-- 通过 HA Assist（Wyoming 协议）接入语音控制
+- 基于 Shodh Memory 的长期记忆，支持请求式遗忘并确认后删除
+- 多 LLM 支持：Anthropic、OpenAI、Ollama 本地推理及 OpenAI 兼容端点
+- Home Layout Index 与 Device Capability Index 自动注入系统提示
+- 自定义提示词支持按请求、集成配置、环境变量三种方式
 
 ## 适用场景
 
-- 在 Home Assistant 中用语音或文本查询和控制家里的设备
-- 让家庭助理记住传感器基线、设备昵称和个人偏好
-- 自托管部署，记忆数据留在本地由 HA 备份覆盖
+- 让家庭语音助手记住我的习惯和纠正，跨会话生效
+- 在 Home Assistant 中用自然语言查询传感器并控制设备
+- 本地推理部署，不让家庭数据离开内网
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L8: AI assistant for Home Assistant with cognitive memory. Adds learning capabilities, persistent memory, and voice cont
-> L82: The short path: **HA Assist (voice or text) → Home Mind integration → Home Mind server → LLM + Shodh Memory + HA RE
 > L28: - **Multi-LLM support.** Anthropic (Claude), OpenAI, Ollama (local inference), or any OpenAI-compatible endpoint su
+> L84: The short path: **HA Assist (voice or text) → Home Mind integration → Home Mind server → LLM + Shodh Memory + HA RE
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `4d2910f79380` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `acbbfd53e521` · [字段定义](../../DATASET.md)*

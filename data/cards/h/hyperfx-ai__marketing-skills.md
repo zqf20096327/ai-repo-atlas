@@ -2,9 +2,9 @@
 
 ⭐ 156 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/hyperfx-ai/marketing-skills) · [官网](https://www.hyperfx.ai/mcp) · 组织维护
 
-**给 AI agent 提供营销领域技能的 SKILL.md 集合（24 个）**
+**面向 AI agent 的营销技能集：投广告、社媒、SEO、竞品调研等 24 个**
 
-面向营销场景的 Agent Skills 集合，含付费广告、社交媒体、SEO、竞品研究、广告素材生成、邮件与数据分析等 24 个技能，以 SKILL.md 格式描述工作流、决策规则与工具调用方式。工具执行依赖 Hyper MCP 提供的 100+ 平台集成与内置工具（爬虫、图像/视频生成、浏览器自动化等），支持 Claude Code、Cursor、Codex 等 50+ 兼容 Agent Skills 规范的 agent；通过 npx skills 命令安装，可逐个或全量安装。
+以 SKILL.md 形式打包的营销技能集合，覆盖付费广告（Google/Meta/TikTok/Amazon 等 9 个平台）、社媒发布、SEO 与竞品研究、图片/视频/博客生成、冷邮件与生命周期邮件、GA4 分析等 24 个技能。技能本身只是指导文件，工具执行依赖 Hyper MCP（200+ 集成与内置爬虫、图像/视频生成、转录等工具），通过 npx 安装到 Claude Code、Cursor、Codex 等支持 Agent Skills 规范的 agent。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 24 个营销技能，覆盖广告投放、社媒、SEO、竞品、邮件与分析
-- 技能以 SKILL.md 描述工作流，实际工具调用由 Hyper MCP 提供
-- 支持 50+ 兼容 Agent Skills 规范的 agent 与多技能组合执行
-- 提供 Hyper CLI 技能（beta）以命令行方式调用营销工具
+- 24 个营销技能，覆盖投放、社媒、SEO、创意、邮件、分析
+- 依赖 Hyper MCP 提供 200+ 集成与内置工具（爬虫、图像/视频生成、转录）
+- 技能可组合执行多步骤营销任务（如跨平台广告投放示例）
+- 支持 /google-ads 等显式调用与自动技能发现
 
 ## 适用场景
 
 - 让 agent 规划并投放 Google/Meta/TikTok 广告活动
-- 用 agent 做关键词、SERP 与竞品研究并生成周报
-- 生成符合品牌风格的图片/视频素材与博客文章
-- 从对话中查询 GA4/Search Console/BigQuery 数据
+- 通过对话抓取竞品广告与社媒趋势做竞品调研
+- 自动化 B2B 冷邮件触达与生命周期邮件运营
+- 从聊天界面查询 GA4/Search Console 数据并生成分析
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`提示工程` `数据分析` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: # Marketing Skills for AI Agents
+> L3: Agent Skills for marketing — paid ads, social media, SEO, AI search, competitor research, ad creative generation, em
 > L9: A skill is a markdown file (`SKILL.md`) with the workflows, decision rules, and example tool calls your agent needs 
-> L41: npx skills add hyperfx-ai/marketing-skills
+> L79: |Skill|What it does|Required integrations|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e27cda660228` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `873d2587ef63` · [字段定义](../../DATASET.md)*

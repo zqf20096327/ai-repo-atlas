@@ -2,9 +2,9 @@
 
 ⭐ 115 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/drpwchen/textbook-to-note) · [官网](https://drpwchen.com/posts/textbook-to-note/) · 个人维护 · 中文 README
 
-**把个人 PDF 教材转为 AI 可检索知识库并生成带引注的结构化笔记**
+**把自有 PDF 教材转成可 AI 问答、带引注的知识库与结构化笔记**
 
-本地优先的流水线工具：将 PDF 教材转换为文本并抽查校对（对比页面图像与文本，自动重做坏页），存入 corpus 知识库后由 Claude Code 依工作流生成带书名/章节/印刷页码引注、含插图提取的 Markdown 与 HTML 笔记。转换环节不经 LLM，仅校对与综合环节消耗 Claude 配额；另有免安装的 NotebookLM 提示词路线与不依赖 Claude 的纯命令转换回退。面向不想写程序的读者（Windows/Mac），需付费 Claude 计划；密码保护 PDF 不支持，扫描版处理成本更高。
+面向非程序员的本地优先工具链：本机程序将 PDF 教材转为文本并入库，AI（Claude Code）负责需要视觉与判断的环节——逐页比对文本与图像、重做错误页、抽取插图，并按模板综合生成带书名/章节/印刷页码引注的 Markdown 与 HTML 笔记。支持无安装路线（Gemini Notebook）作为替代。依赖付费 Claude 计划；页面图像与文本会发送给 Anthropic；纯图片 PDF 可选本机或在线识别。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- PDF→文本转换 + 图像抽查校对，坏页自动重做并标记
-- 笔记含书名/章节/印刷页码引注与插图提取，附 HTML 版
-- 本地优先：转换零 LLM token，仅校对与综合消耗 Claude 配额
-- 提供免安装 NotebookLM 提示词路线与纯命令回退
+- 逐页文本-图像比对与错误页自动重做（自测 42 个错页找出 38 个）
+- 笔记每条要点带书名、章节与印刷页码引注，含提取的插图
+- 发送前的患者数据本地检查流程，可指定跳过的页
+- 无安装路线：浏览器 + Google 账号 + NotebookLM 即可使用
 
 ## 适用场景
 
-- 把医学生教材转成可提问的知识库并生成复习笔记
-- 为旧扫描版 PDF 教材重建可选择的文本层
-- 零编程经验按步骤在约 30 分钟内完成第一份笔记
+- 把自己的医学/科学教材整理成可检索问答的知识库
+- 为教材章节生成带页码引注、可核查的学习笔记
+- 在不上传整本书的前提下本地转换 PDF 并逐页校验
 
 ## 场景标签
 
-`知识库管理` `RAG` `OCR` `文档解析` · 领域:知识与检索
+`知识库管理` `OCR` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: Turn your own PDF textbooks into an AI-searchable knowledge base and structured, fully-cited notes — figures include
 > L44: |**Cost**|The tool is free. Checking a book and writing notes use Claude Code, which needs a paid Claude plan (Pro 
+> L36: No programming needed. Once it is installed, one sentence to Claude ("make this book readable for you and put it in
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `bb0bda7e90e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ba3b2b1b7522` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # greekr4/rever-browser
 
-⭐ 96 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/greekr4/rever-browser) · [官网](https://github.com/greekr4/rever-browser/releases/latest) · 个人维护
+⭐ 96 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/greekr4/rever-browser) · [官网](https://github.com/greekr4/rever-browser/releases/latest) · 个人维护 · 中文 README
 
-**为编码 agent 探测网站 API 的桌面浏览器**
+**面向逆向工程的 agent 浏览器：让编码 agent 读取网页背后的 API**
 
-用 Rust 与 Servo 引擎构建的桌面浏览器，记录标签页发出的所有请求，并提供两类扫描：API Scan 驱动站点并绘制其可达的 API 地图（未拥有站点上改数据的请求只记录不发送），Red Team 对已授权主机做安全检查并输出报告。自带 agent 聊天运行 Claude Code 及任何支持 ACP 的 agent；外部 agent 通过随附的 revb CLI 驱动浏览器（开页、点击、读流量、重放请求），扫描结束时可将发现的端点导出为 CLI 或 OpenAPI 3.1。发布包仅限 macOS（Apple Silicon），Windows 需源码构建。
+用 Rust 与 Servo 引擎构建的 macOS 桌面浏览器，记录标签页发出的每个请求。提供 API Scan（驱动站点并绘制 API 地图，非自有站点上默认拦截写类请求）与 Red Team（对自有主机做安全检查并生成报告）两种扫描；扫描由 Claude Code worker 执行。内置 agent 聊天运行 Claude Code 与 ACP 协议 agent，外部 agent 通过内置 CLI `revb` 驱动浏览器。报告可导出为 CLI 与 OpenAPI 3.1。发布版仅限 macOS（Apple Silicon），Windows 需源码构建。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- API Scan 记录页面全部请求并生成 API 地图与 HTML 报告
-- revb CLI 供外部编码 agent 驱动浏览器（ACP 协议）
-- 扫描结果可导出为命令行工具或 OpenAPI 3.1 JSON，支持 diff/check
-- 改写数据的请求在未验证拥有的站点上只记录不发送
+- 记录页面全部请求并生成按主机/路径分组的 API Map
+- 扫描报告可导出为可执行 CLI 与 OpenAPI 3.1 文件
+- 支持 Claude Code 与任何 ACP 协议 agent，外部 agent 经 revb 驱动
+- 内置安全围栏：非自有站点拦截写请求，登录/上传等操作需用户确认
 
 ## 适用场景
 
-- 逆向分析网站前端背后调用的私有 API
-- 给编码 agent 提供带登录态的浏览器执行环境
-- 将抓到的请求导出成可复用的 API 客户端 CLI
-- 对已授权站点做 API 安全检查并生成修复任务
+- 逆向分析站点搜索、翻译等功能的底层 API 调用
+- 把抓包得到的 HAR 文件一键导出为可调用的 CLI
+- 授权安全研究中的 API 探测与漏洞检查
+- 让编码 agent 代为操作浏览器并基于抓到的 API 写客户端
 
 ## 场景标签
 
-`浏览器自动化` `网络安全` · 领域:效率与自动化
+`浏览器自动化` `网页抓取` `网络安全` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L25: Rever's own agent chat runs Claude Code, and Codex or any other agent that speaks ACP (Agent Client Protocol). Codi
 > L18: Rever is a desktop browser that records every request its tabs make. It has two scans.
-> L145: Releases are macOS only (Apple Silicon). On Windows, build it from source.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `db8eaea796d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b7ba538a3311` · [字段定义](../../DATASET.md)*

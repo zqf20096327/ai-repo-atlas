@@ -2,9 +2,9 @@
 
 ⭐ 138 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/willdady/platypus) · [官网](https://platypus.chat) · 组织维护
 
-**自托管 AI Agent 平台：团队在自有设施运行全天候 Agent**
+**自托管多租户 AI Agent 平台：团队在自己的基础设施上常驻运行代理**
 
-开源全栈应用（TypeScript monorepo，MIT 许可），用于构建会推理、调用工具、在服务端持续运行的 AI Agent。用户自带模型（托管、代理或本地硬件），平台提供 Agent/Skill/子 Agent 体系、内置工具集、MCP 连接、A2A 端点、每工作区隔离的沙箱、后台记忆抽取、看板、Artifacts、触发器与多租户边界。通过 Docker 安装脚本或 clone 部署，需 Linux/macOS/WSL 与 Docker Compose v2；登录仅邮箱密码，无 SSO。
+开源全栈应用，用于构建具备推理、工具调用与触发器机制的 AI Agent：代理可被 cron、工作区事件或 HTTP 调用触发，在服务端持续运行；内置看板、沙箱、MCP 连接、记忆、制品与通知等工具集，按组织/工作区做多租户隔离。用户自带模型（托管、代理或本地），经 Vercel AI SDK 支持多家云端与本地运行时。Docker Compose 一键安装，支持 Linux/macOS（Windows 经 WSL），MIT 许可，登录为邮箱密码、无 SSO。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Agents/Skills/子 Agent：一次配置模型与工具，按需加载技能并委托
-- MCP 一级支持与 A2A 端点：每个客户端令牌，对话保留为普通 Chat
-- Triggers 按 cron、一次性或工作区事件在服务端运行 Agent
-- 插件 SDK 在不 fork 前提下扩展工具集、沙箱与搜索后端
+- 代理常驻服务端，由 cron、工作区事件或 HTTP 触发运行
+- MCP 与 A2A 协议：连接本地/远程数据源并向外部代理开放端点
+- 按工作区隔离的沙箱（Docker/SSH 可插拔后端）与共享记忆
+- 插件 SDK 可扩展工具集、沙箱后端与网页搜索后端
 
 ## 适用场景
 
-- 内网数据不出基础设施的团队 Agent 部署
-- 让 Agent 定时或响应看板事件持续工作
-- 通过 A2A 协议把 Agent 暴露给外部代理与聊天平台
+- 在内部基础设施上为团队部署常驻 AI 代理
+- 让代理自动管理看板任务并推送通知与 webhook
+- 通过 MCP 让代理安全接入企业内部数据源
 
 ## 场景标签
 
-`多智能体` `AI 助手` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: Platypus is an open-source, full-stack application for building AI Agents that reason, use tools, and keep working 
 > L44: - **🌐 Provider Agnostic:** Powered by the Vercel AI SDK — OpenAI, Anthropic, Google, Bedrock, and OpenRouter, plus 
-> L85: - **`apps/frontend`**: A responsive web interface built with Next.js, ShadCN, and Tailwind. It uses the AI SDK for 
+> L56: Needs Linux or macOS (Windows via WSL) and Docker with Compose v2. The installer pins the latest release, generates
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `eff173225d94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b059b2637845` · [字段定义](../../DATASET.md)*

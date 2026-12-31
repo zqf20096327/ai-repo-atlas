@@ -1,10 +1,10 @@
 # primaprashant/awesome-voice-typing
 
-⭐ 230 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/primaprashant/awesome-voice-typing) · [官网](https://www.agenticcodingweekly.com/p/5-best-open-source-speech-to-text-tools-in-2026) · 个人维护 · 中文 README
+⭐ 230 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/primaprashant/awesome-voice-typing) · [官网](https://www.agenticcodingweekly.com/p/5-best-open-source-speech-to-text-tools-in-2026) · 个人维护
 
-**开源语音输入/语音转文字工具的跨平台策展清单**
+**开源语音输入/听写工具策展清单，覆盖桌面与移动端**
 
-收录面向 Linux、macOS、Windows、Android、iOS 的开源语音输入与听写工具，按 Local/Hybrid/Cloud 模式与所用的 ASR 引擎（Whisper、Parakeet、SenseVoice 等）在目录表中逐条列出平台、引擎与功能摘要；另提供 30 天增长排行、Hacker News 讨论收录、底层语音识别引擎（whisper.cpp、Faster Whisper、Vosk 等）的关联项目板块，并声明排除闭源产品、会议机器人与独立语音 API。
+按 MIT 许可维护的开源语音转文字与听写工具清单，收录约 50 个项目，按名称目录组织，每个条目标注平台、本地/混合/云运行模式、所用的 ASR 引擎与功能摘要。附 30 天趋势星标表、Hacker News 讨论索引、推荐入门选择，以及 Whisper、whisper.cpp、Faster Whisper、Parakeet、Vosk 等底层识别引擎的相关项目章节。范围限定开源听写工具，排除闭源产品与会议机器人。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 50+ 工具按平台/模式/引擎三列组织的目录表
-- 30 天 Star 增长排行与 HN 讨论收录
-- 关联项目板块介绍底层 ASR 引擎与模型
-- Scope 章节明确收录与排除标准
+- 约 50 个开源语音听写工具条目，按平台/模式/引擎三列标注
+- 区分 Local（离线）、Hybrid、Cloud 三种运行模式
+- 30 天趋势表与 Hacker News 讨论索引
+- Related Projects 章节列出 Whisper、whisper.cpp、Parakeet、Vosk 等底层引擎
 
 ## 适用场景
 
-- 为自己的操作系统挑选开源听写/语音输入工具
-- 对比各工具支持的本地与云端 ASR 引擎
-- 关注语音输入类项目的社区热度与增长趋势
+- 想找离线本地的语音输入工具时按平台筛选
+- 给 Linux/macOS/Android 配置按住说话的听写方案
+- 了解各听写工具支持哪些 ASR 引擎与模型
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `语音识别` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: A curated list of open-source speech-to-text tools for voice typing and dictation across desktop, mobile, and CLI.
-> L49: `Mode`: `Local` means on-device speech recognition. `Hybrid` means the tool supports both local and cloud or BYO-cl
-> L119: This list focuses on open-source apps, keyboards, and CLI tools for voice typing and dictation across desktop, mob
+> L106: Speech recognition engines, models, and APIs that power the tools listed above.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3100ce8171a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d35cd0711165` · [字段定义](../../DATASET.md)*

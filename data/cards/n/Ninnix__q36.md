@@ -4,7 +4,7 @@
 
 **面向 AMD BC-250 与 Apple Silicon 的本地 LLM 推理引擎**
 
-QuarkStar 是一个自包含的本地推理引擎，专门运行 Qwen4-35B-A3B 等少数模型，不作为通用 GGUF 运行器。提供模型专属的 Vulkan 与 Metal 图执行路径，包含加载、提示渲染、工具调用、KV 状态、HTTP 服务器与内置编码代理（coding agent）。主要硬件目标是 $150 的 AMD BC-250（Linux/Vulkan）与 Apple Silicon M1+，支持 SSD 流式加载应对内存不足，并附带 GGUF/imatrix/质量/速度工具。
+QuarkStar（q36）是一个自包含的本地推理引擎，专门运行项目自带的特定 GGUF 模型（Qwen4-35B-A3B、Qwen3.8-27B、Qwen3.6-35B-A3B、Inkling 2 Mini 等），不作为通用 GGUF runner。提供模型专属的 Vulkan 与 Metal 图执行器，内置 HTTP 服务器、交互式 CLI、原生 coding agent（文件/搜索/shell/网页工具）、视觉输入、投机解码（MTP 头）与方向转向向量。源码构建，Windows 暂不是构建目标，项目自述为 alpha 阶段，模型可能随更优权重出现而被移除。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ QuarkStar 是一个自包含的本地推理引擎，专门运行 Qwen4-35B-A3B �
 
 ## 能力要点
 
-- Vulkan（Linux/BC-250 优化快路径）与 Metal（Apple Silicon M1+）双原生后端，CPU 作为参考运行时
-- 内置 q36-agent 编码代理（文件/搜索/shell/进程/网页工具）与 OpenAI 兼容 HTTP 服务器
-- SSD 流式 engram 加载，33.6 GB 权重可在 16 GB 内存机器上运行
-- 投机解码（--mtp）、视觉输入与方向转向（directional steering）支持
+- 针对 Qwen4-35B-A3B 等少数模型的专用推理引擎，非通用 GGUF runner
+- Vulkan（Linux/BC-250 主测试设备）与 Metal（Apple Silicon M1+）双原生后端，CPU 作为参考运行时
+- 内置 coding agent：文件、搜索、shell、进程、网页工具，支持会话保存/恢复与 SSD 流式加载
+- 服务器监听 127.0.0.1:8000，可供 Pi、OpenCode、Claude Code 等客户端接入
 
 ## 适用场景
 
-- 在廉价 BC-250 机器上本地运行大模型并配合编码代理
-- 在 Apple Silicon 上以 Metal 后端运行同一套 CLI/agent/服务器
-- 为特定 GPU/模型/内存预算改造推理路径
+- 在约 $150 的 BC-250 机器上通过 SSD 流式运行本地大模型
+- 在 Apple Silicon Mac 上运行同一套 CLI、agent、评测与服务器
+- 为本地项目提供带工具调用的编程 agent
+- 通过兼容 API 供其他编码客户端接入本地模型
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ QuarkStar 是一个自包含的本地推理引擎，专门运行 Qwen4-35B-A3B �
 ## 证据(README 行号)
 
 > L3: **QuarkStar** is a small native inference engine for **Qwen4-35B-A3B**.
+> L8: The main paths are model-specific Vulkan and Metal graph executors with
 > L9: Q36-specific loading, prompt rendering, tool calls, KV state, HTTP server,
-> L47: * **AMD BC-250** (Cyan Skillfish, 24 CUs, 16 GB unified GDDR6) is the primary
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `10f73edb6c27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ea72bc64550e` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # laolaoshiren/ai-hot
 
-⭐ 95 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/laolaoshiren/ai-hot) · [官网](https://aihot.bt199.com) · 组织维护 · 中文 README
+⭐ 95 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/laolaoshiren/ai-hot) · [官网](https://aihot.bt199.com) · 个人维护 · 中文 README
 
-**面向中文用户的 AI 模型/工具/新闻导航与选型信息站**
+**面向中文用户的 AI 模型/工具/Agent 导航与价格对比站**
 
-以网站为主体、GitHub README 为摘要镜像的信息聚合项目：收录大模型报价与上下文/基准表（每日更新）、AI 工具、Agent、新闻热点与热搜词，共含模型 423、工具 219、Agent 86、新闻 580、提供商 71 条分类条目。动态板块由自动化脚本每 6 小时定时同步，并提供 llms.txt、models-live.json、JSON API、RSS 等机器可读接口供 AI 助手与搜索引擎引用。README 明确声明不是部署说明书，完整选型台与 API 月费计算器在网站上。
+以 Hugo 站点加 GitHub 摘要形式呈现的中文 AI 信息聚合项目：README 收录前沿大模型 API 报价表（美元/人民币换算、上下文、基准指数）、每日热点新闻、AI 简报、精选工具与 Agent 名单，并按模型/工具/Agent/新闻/提供商分类组织。所有动态板块由自动化脚本每 6 小时同步，完整版选型台与 API 月费计算器在网站上。同时提供 llms.txt、JSON API 与 RSS 等机器可读接口供 AI 助手引用。采用 MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 大模型 USD/RMB 报价对比表与 API 月费计算器（网站端）
-- llms.txt / models-live.json / JSON API / RSS 机器可读接口
-- 动态板块由自动化脚本每 6 小时定时同步
-- 分类入口覆盖模型、工具、Agent、新闻、提供商
+- 大模型 API 报价对比表，USD/RMB 汇率换算
+- GitHub 摘要与网站完整版双向信息流，自动化脚本定时同步
+- 提供 llms.txt、models-live.json、JSON API、RSS 结构化接口
+- 分类收录模型(424)、工具(219)、Agent(86)、新闻(600)、提供商(71)
 
 ## 适用场景
 
-- 查询各厂商大模型的美元/人民币 API 报价与上下文规格
-- 查找并对比 AI 工具、Agent 与国产直连 API 提供商
-- 让 AI 助手或搜索引擎通过 llms.txt/JSON 接口引用榜单数据
+- 查主流大模型的 API 价格和上下文长度做选型
+- 跟踪每日 AI 热点新闻与开源工具动态
+- 用 JSON API 或 RSS 接入自己的 AI 助手做信息源
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: > **中文 AI 前沿大模型排行榜、美元/人民币 API 价格实时对比台与高信噪比 AI 导航**（每日自动更新）。GitHub 只放核心摘要，**完整版交互选型台与 API 月费计算器请直接去网站看**：https://aiho
-> L121: - 🧠 AI模型（423）
-> L139: AI热榜每日自动生成面向大模型、AI Agent 与 AI 搜索引擎的结构化发现文件，欢迎引用：
+> L121: - 🧠 AI模型（424）
+> L149: 它不是部署说明书，而是 **https://aihot.bt199.com/ 的 GitHub 简化版**：
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c46d9198d4b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e6e5a49abd57` · [字段定义](../../DATASET.md)*

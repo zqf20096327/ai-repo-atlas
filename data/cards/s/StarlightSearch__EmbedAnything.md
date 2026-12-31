@@ -2,43 +2,45 @@
 
 ⭐ 1,358 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/StarlightSearch/EmbedAnything) · [官网](https://embed-anything.com/) · 组织维护
 
-**Rust 编写的多模态嵌入推理与索引流水线库**
+**Rust 构建的多源多模态 embedding 生成与向量库索引流水线**
 
-用 Rust 实现并以 Python（pyo3 绑定）提供的嵌入生成库：从文本、PDF、Markdown、图片 JPG、音频 WAV、网页、视频抽帧等多源读取数据，经内置 chunking（语义/late-chunking）后运行嵌入模型（Candle 或 ONNX 后端，支持 dense、sparse、late-interaction、model2vec 及 Cohere 云端模型），并以 vector streaming 方式写入 Elastic、Weaviate、Pinecone、Qdrant、Milvus、Chroma 等向量数据库。面向 AI 工程师做检索/RAG 数据接入，无 PyTorch 依赖，提供 Docker 服务端镜像。
+以 Rust 编写并通过 pyo3 提供 Python 绑定的嵌入流水线库：从文本、PDF、图片、音频、网页等来源生成 embedding，并以流式方式索引到向量数据库。后端支持 Candle、ONNX 及 Cohere 云模型，覆盖 dense、sparse、late-interaction 等类型，内置语义分块与 late-chunking。无需依赖 PyTorch，处理、索引与推理在不同线程分离以降低延迟。提供 Docker 镜像与 pip 安装，GPU 版本为单独包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多源多模态摄入：PDF/txt/md/图片/音频/网页/视频抽帧
-- Candle 与 ONNX 双后端，支持 Hugging Face 模型与私有 gated 模型
-- 内置语义 chunking 与 late-chunking
-- 嵌入结果流式写入 6 种向量数据库适配器
+- 多源多模态嵌入：PDF、txt、md、图片、音频、网页、视频
+- Candle/ONNX/云模型三种后端，支持任意 Hugging Face 模型
+- Vector Streaming：文件处理、索引与推理分线程运行
+- 提供向量数据库适配器接口与预构建 Docker 镜像
 
 ## 适用场景
 
-- 我想为 RAG 系统把本地文档批量嵌入并写入向量数据库
-- 我需要在不同文件类型上跑同一套嵌入流水线
-- 我想用 ONNX 后端在本地运行 BERT/ColPali/Colbert 等嵌入模型
+- 为 RAG 系统批量生成文档嵌入并写入向量库
+- 本地运行 Hugging Face 嵌入模型处理多格式文件
+- 从 AWS S3 直接读取文件建立检索索引
+- 需要稀疏或 late-interaction 嵌入的混合检索场景
 
 ## 场景标签
 
-`RAG` `多模态` · 领域:知识与检索
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L26: EmbedAnything is a minimalist, yet highly performant, modular, lightning-fast, lightweight, multisource, multimodal
-> L309: One of the aims of EmbedAnything is to allow AI engineers to easily use state of the art embedding models on typic
+> L50: - **Backend** : Supports Candle, ONNX and cloud models
+> L225: pip install embed-anything
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `3a291ce15cbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1fad311f4a77` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # Soren-ABT/dsh-knowledge
 
-⭐ 137 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Soren-ABT/dsh-knowledge) · 个人维护 · 中文 README
+⭐ 137 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Soren-ABT/dsh-knowledge) · 组织维护 · 中文 README
 
-**DSH 的本地知识库与 RAG 插件：检索自有文档并沿引用读回原文**
+**给 DeepSeek Harness 加本地知识库与 RAG 检索的插件**
 
-DeepSeek Harness（DSH）的知识库插件：将本地文件夹、网页、笔记导入为知识库，提供分块、本地嵌入、关键词与向量混合检索，SQLite FTS5 存储，默认本机运行无需模型密钥。含资料管理与预览面板、召回测试、15 个供 Agent 调用的检索/管理工具，支持按库配置模型与检索模式。依赖 Node.js 24.9+ 与 DSH 0.2.2-rc.5；通过 pnpm workspace 合并条目后以安装包或 npm 安装，AGPL-3.0 许可。
+DSH 的知识库插件：把本地文件夹、网页和笔记分块入库，默认用 SQLite FTS5 做关键词检索，无需模型密钥；需要语义检索时可选用本地嵌入模型、Ollama 或 OpenAI 兼容接口。支持持续同步目录变更、扫描件本地 OCR、混合检索与自适应排序、沿引用续读，以及带管理面板的资料管理。安装依赖 DSH 0.4.0-rc.2 与特定 Node.js 版本；可选的 Rust 向量加速需本机编译。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ DeepSeek Harness（DSH）的知识库插件：将本地文件夹、网页、笔�
 
 ## 能力要点
 
-- 关键词+向量混合检索，默认本地 SQLite，无需模型密钥
-- 15 个 Agent 工具覆盖检索、续读、证据核对与资料管理
-- 语义检索可选本地模型、Ollama 或 OpenAI 兼容接口，扫描件支持本地 OCR
-- 持续同步目录与网页，更新失败时旧版文档仍可检索
+- 默认本机 SQLite 检索，无需模型密钥；语义检索可选本地模型/Ollama/OpenAI 兼容接口
+- 15 个模型工具覆盖检索、续读、证据核验与资料管理
+- 混合检索、自适应融合排序、multiHop 同库线索追查与图排序
+- 百万向量级性能实测数据与可复现评测流程
 
 ## 适用场景
 
-- 把本地手册和资料接入 DSH 对话，问答时引用原文条款
-- 对比两版文档，找出条款变更和例外情况
-- 在中文资料库中用短词或完整型号做混合检索
-- 离线环境下本机检索敏感文档，不外发内容
+- 在 DeepSeek Harness 对话中检索自己的本地文档并读回原文
+- 对比新旧版采购手册等文档的差异条款
+- 管理多个知识库并按对话限定检索范围
+- 扫描件 PDF 的本地 OCR 检索
 
 ## 场景标签
 
-`知识库管理` `RAG` · 领域:知识与检索
+`RAG` `文档问答` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8f1fb5e42170` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `912fbca6c016` · [字段定义](../../DATASET.md)*

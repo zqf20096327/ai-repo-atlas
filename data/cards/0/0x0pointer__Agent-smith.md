@@ -1,10 +1,10 @@
 # 0x0pointer/Agent-smith
 
-⭐ 174 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/0x0pointer/Agent-smith) · [官网](https://discord.gg/Pg6gBbr2Vj) · 组织维护
+⭐ 174 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/0x0pointer/Agent-smith) · [官网](https://discord.gg/Pg6gBbr2Vj) · 个人维护
 
-**给渗透测试人员的 LLM 驱动自动化渗透框架**
+**开源 AI 渗透测试 agent 平台：编排 50+ 容器化工具执行扫描**
 
-以 Docker 隔离运行的渗透测试平台：内置 50+ 安全工具（nmap、nuclei、Kali、Metasploit）与 35+ 技能（Web、API、云、AD、AI/LLM 红队等），LLM 负责方法串联与攻击生成，输出带证据的发现、Burp PoC、PDF 报告、补丁与 CVE 请求包。平台提供仪表盘、四步扫描向导、并行扫描、人工介入或全自主模式、扫描记忆与训练数据蒸馏。需 Docker Desktop、Poetry 及一个 LLM 客户端，仅限授权测试。
+agent-smith 是一个面向授权渗透测试的 agent 平台：编排 50+ 个 Docker 容器化工具（nmap、nuclei、ffuf、Kali、Metasploit、MobSF、garak 等，经 8 个 MCP 工具驱动）与 36 个可自链的技能，覆盖侦察到报告的完整测试流程。支持黑盒/白盒扫描、四档深度、并行扫描、人工实时干预或完全自主运行，产出 Markdown/CSV/JSON/PDF 交付物。运行需 Docker Desktop、Poetry 与一个 LLM 客户端，建议在隔离的一次性 VM 中运行。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 50+ 沙箱化工具，每个扫描器运行在独立 Docker 容器
-- 35+ 可串联技能，覆盖 AI/LLM 红队、云、AD、容器等
-- 每个发现绑定存储证据并通过审核门，附覆盖矩阵
-- 支持按扫描选择 LLM，含本地 GPU 模型
+- 36 个自链技能覆盖 Web、API、云、Active Directory、移动、OSINT、AI/LLM 红队等
+- 50+ 工具以 Docker 容器沙箱运行，经 8 个 MCP 工具驱动
+- Web 仪表盘与终端两种操作方式，支持并行扫描
+- 语音红队桥：经 Twilio 对会话式语音机器人执行电话通道红队测试
 
 ## 适用场景
 
-- 对授权目标执行从侦察到报告的完整渗透测试
-- 基于 OWASP LLM Top 10 对 AI 端点做红队测试
-- 白盒审查源码并在真实目标上验证发现
-- 将扫描数据蒸馏为本地模型
+- 对自己拥有或获书面授权的系统执行自动化渗透测试
+- 通过仪表盘向导启动扫描并实时查看按严重度分组的发现
+- 对语音机器人做基于电话通道的红队测试
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: **The pentest framework built for the tester who wants to think, not babysit.**
-> L46: - **Full pentests, black-box or white-box.** Recon → exploitation → post-exploitation, at four depths from *Recon* 
-> L54: - **Sandboxed tools.** Every scanner runs in a Docker container: 50+ tools across nmap, nuclei, Kali and Metasploit
+> L51: - **36 skills that chain themselves.** Web, API, business logic, AI/LLM red-teaming, cloud, Active Directory, netwo
+> L58: - **Sandboxed tools.** Every scanner runs in a Docker container: 50+ tools across nmap, nuclei, ffuf, Kali, Metaspl
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `aa34f313d9ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1a4fe8717e4a` · [字段定义](../../DATASET.md)*

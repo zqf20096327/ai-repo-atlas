@@ -2,9 +2,9 @@
 
 ⭐ 258 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Micrurus-Ai/Corvid-lang) · [官网](https://demo.corvid-lang.org/) · 组织维护
 
-**一门语言写全栈应用：前端、后端、数据库与 AI 一体**
+**一门覆盖前后端、数据库与 AI 调用的全栈编程语言**
 
-Corvid 是一门带编译器的编程语言，用一个源文件声明数据表、校验规则、action、页面按钮与 prompt，生成数据库迁移、JSON API（含 OpenAPI spec）、类型化前端与 TypeScript/Python/Swift/Kotlin 客户端。AI 调用是语言内的类型化函数，支持 with repair 重试、运行记录与 corvid replay 精确复现、编译期 AI 成本预算检查。新项目默认用录制答案离线运行，无需 API key。pre-1.0，原生编译、组件 UI 层与包注册表仍在开发中。安装器提供预编译二进制，macOS/Linux/Windows 均有安装脚本。
+Corvid 是一种以 Rust 编译器为核心的全栈编程语言：一个源文件同时声明数据库表、动作、页面与 prompt，编译器据此生成 Web 页面、JSON API、迁移脚本、类型化客户端（TypeScript/Python/Swift/Kotlin）与测试。AI 调用以类型化 prompt 函数内置于语言中，支持录制回放（corvid replay）与编译期成本预算校验。新项目默认用录制答案离线运行、无需 API key；真实模型可接 Ollama 或多家 API。提供 macOS/Linux/Windows 安装脚本与浏览器 playground。当前为 pre-1.0，原生编译与组件 UI 层仍在开发。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Corvid 是一门带编译器的编程语言，用一个源文件声明数据表�
 
 ## 能力要点
 
-- table/action/prompt 单一声明，编译器跨数据库、API、界面、AI 各层保持同步
-- prompt 是类型化函数，with repair 可对形状错误的模型输出自动重问
-- corvid replay 记录模型/工具调用与随机性，离线精确复现 AI bug
-- 编译期计算 AI 最坏花费，超预算代码不编译
+- 单一源文件生成页面、API、数据库迁移、类型客户端与测试
+- prompt 是类型化函数，支持 with repair 重试与录制回放（corvid replay）
+- 编译期最坏情况 AI 成本预算校验
+- 默认录制答案模式，无需 API key 即可离线运行
 
 ## 适用场景
 
-- 在一个语言里搭建含 AI 调用的全栈服务，省去多套代码库的胶水
-- 为 AI 调用设置成本预算并在编译期拦截超支代码
-- 离线复现生产环境的 AI 调用 bug
-- 一键生成给前端/移动端的类型化 API 客户端
+- 用一个语言写全栈应用而不拼接多套代码库
+- 给内部工具加需要结构化 AI 输出的功能
+- 离线演示 AI 应用原型（录制答案）
+- 需要对 AI 调用做成本预算与可复现调试的项目
 
 ## 场景标签
 
- · 领域:编程语言/全栈开发框架
+ · 领域:编程语言/全栈开发
 
 ## 证据(README 行号)
 
+> L3: ### Build the whole app in one language. Interface, backend, database and AI.
 > L11: Corvid replaces all of it with one program and one compiler. You write the app once. Corvid gives you the web pages
-> L106: **AI is part of the language, not a library.** A prompt is a typed function. Ask for a `Priority` and you get a `P
+> L129: Corvid is pre-1.0 and moving fast. This README shows only what runs today. Native compilation, the component-based
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6487b532d6c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3784bbda0531` · [字段定义](../../DATASET.md)*

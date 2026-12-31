@@ -2,9 +2,9 @@
 
 ⭐ 709 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/arcships/dim) · [官网](https://dimagent.com) · 组织维护
 
-**事件驱动时间线+全插件化运行时的通用 agent 范式**
+**插件化通用 agent 运行时：事件驱动 Timeline 驱动 agent 行动**
 
-Dim 是一个通用 agent 运行时：以事件驱动的 Timeline 连接 agent 的感知与行动，运行时完全由插件构成，插件可用 Rust、TypeScript 或 Python 编写，为 agent 添加新动作与使用时机描述。Rust alpha 版支持在会话内让 agent 为自己编写 TypeScript 工具插件并在同会话加载、编辑与热重载。提供终端 CLI、Web 工作区、App Server 与 ACP/MCP 接入，支持分支会话、read-only 权限模式与从源码构建。安装依赖 Node.js 22+ 的 npm 包，贡献代码需 Rust 工具链。
+Dim 是一个通用 agent 范式的实现：事件驱动的 Timeline 连接 agent 的感知与行动，运行时完全由插件构成，插件可用 Rust、TypeScript 或 Python 编写，为 agent 提供新动作与使用时机描述。Rust alpha 版本支持在会话中让 agent 为自己编写 TypeScript 工具插件并在同会话内热加载。以 CLI 为主要客户端，支持 Web 工作区、ACP/MCP 协议接入，通过 Aimux 连接 OpenAI、Anthropic、Gemini 等模型协议。安全上提供 read-only 模式、进程隔离与默认禁用的项目级插件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Dim 是一个通用 agent 运行时：以事件驱动的 Timeline 连接 agent �
 
 ## 能力要点
 
-- 事件驱动 Timeline 与全插件化运行时，插件跨 Rust/TS/Python 三语言调用
-- 会话内自写工具插件并热重载
-- ACP 与 MCP 协议接入，read-only 权限与进程隔离
-- 提供 CLI、Web 工作区与可嵌入的 Rust harness 库
+- 事件驱动 Timeline：分支按序提交事实，重启后可恢复状态
+- 全插件运行时：Rust/TypeScript/Python 插件提供动作与跨语言服务调用
+- agent 可在会话内为自己编写并热加载工具插件
+- 支持 ACP、MCP 协议与多种模型协议（经 Aimux）
 
 ## 适用场景
 
-- 在终端里通过对话让 agent 探索与调查代码仓库
-- 为 agent 扩展自定义工具插件并即时加载
-- 将 agent harness 作为库嵌入自有应用
+- 在终端中用自然语言驱动 agent 探索和修改代码仓库
+- 通过插件为 agent 扩展新能力与领域词汇
+- 用只读模式让 agent 做安全的代码调查
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Dim 是一个通用 agent 运行时：以事件驱动的 Timeline 连接 agent �
 
 > L5: **Dim is a paradigm for general-purpose agents that grow into the environments they inhabit.**
 > L11: An event-driven Timeline connects what an agent senses to what it does next. The runtime is built entirely from plu
+> L79: |Model providers|Aimux connects the harness to OpenAI Chat Completions, OpenAI Responses, Anthropic Messages, Gemin
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8ddad1b98d36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `78a33bb5f1e5` · [字段定义](../../DATASET.md)*

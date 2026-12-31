@@ -1,10 +1,10 @@
 # dcostenco/prism-coder
 
-⭐ 156 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/dcostenco/prism-coder) · [官网](https://synalux.ai/prism-mcp) · 组织维护
+⭐ 156 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/dcostenco/prism-coder) · [官网](https://synalux.ai/prism-mcp) · 个人维护
 
-**给 AI 编码 agent 提供跨会话持久记忆的本地优先 MCP 服务器**
+**给 AI 编码代理提供本地持久会话记忆的 MCP 服务器**
 
-Prism Coder 是一个 MCP 服务器，为 Claude Code、Claude Desktop、Cursor、Gemini CLI、Codex 等 agent 主机提供共享的持久项目记忆：交接笔记、会话账本、知识图谱与搜索，一条 `prism connect` 命令完成全部主机配置。推理路径本地优先：自动从已安装的 Ollama 或 oMLX 模型中按空闲内存与上下文选择，云端仅在计划与设置允许时启用；`prism savings` 以 token 计量本地处理量。本地记忆、仪表盘与本地模型直用无需账号和 API key，托管推理需一次性 Synalux 免费登录并下载安全策略。通过 npm 全局安装，本地免费，Pro/Team 为付费档。
+以 MCP 服务器形式为 Claude Code、Cursor、Codex、Gemini CLI 等代理主机提供跨会话的项目记忆：交接笔记、会话台账、知识图谱与搜索，通过 prism connect 一条命令为多个主机完成配置。推理路由优先使用本地 Ollama/oMLX 模型（按已安装模型、可用内存与上下文选择），按计划与设置决定是否回退云端；记忆、仪表盘与本地模型直用无需账号与 API key，托管式本地推理需一次 Synalux 免费登录。提供 prism savings 统计本地 token 估算，并以对比表列出定价层级。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Prism Coder 是一个 MCP 服务器，为 Claude Code、Claude Desktop、Cursor�
 
 ## 能力要点
 
-- 跨 agent 共享会话记忆：交接、会话账本、知识图谱与搜索
-- 本地优先路由：按已装模型、空闲内存与上下文自动选 Ollama/oMLX 模型
-- 可审计的本地节省计量器（prism savings，按 token 报告）
-- 本地请求经设备上安全策略检查，图片请求留在本地
+- 为多个代理主机共享同一份项目记忆，prism connect 一键配置
+- 本地优先推理：按已装模型、空闲内存与上下文自动选择 Ollama/oMLX 模型
+- prism savings / local_savings 查看本地调用份额与合格 token 估算
+- 自带仪表盘支持模型选择、连接测试与图像模型配置
 
 ## 适用场景
 
-- 让多个编码 agent 共享同一份项目记忆与交接上下文
-- 优先用本地模型跑 agent 请求以减少云端 token 消耗
-- 重启后恢复项目现场（TODO、近期工作、交接笔记）
+- 让 Claude Code 与 Cursor 等工具共享同一份项目会话记忆
+- 在本地机器上用已安装的 Ollama 模型承载代理的工具调用
+- 统计与审查代理的本地/云端 token 使用情况
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Prism Coder 是一个 MCP 服务器，为 Claude Code、Claude Desktop、Cursor�
 
 ## 证据(README 行号)
 
-> L71: Prism is an MCP server: it adds memory, local model routing and skills to the
-> L95: Prism Coder is an MCP server that gives Claude, Cursor, and other AI tools long-term memory that survives across se
-> L105: - **Local-first inference** — local Ollama models are selected automatically
+> L69: Prism is an MCP server: it adds memory, local model routing and skills to the
+> L93: Prism Coder is an MCP server that gives Claude, Cursor, and other AI tools long-term memory that survives across se
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `fb67d2f7ecfb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `494075bfe79d` · [字段定义](../../DATASET.md)*

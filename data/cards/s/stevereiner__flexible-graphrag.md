@@ -2,9 +2,9 @@
 
 ⭐ 208 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/stevereiner/flexible-graphrag) · [官网](https://stevereiner.github.io/flexible-graphrag/) · 个人维护
 
-**面向企业的 GraphRAG/RAG 上下文平台：文档入图谱、混合检索与 AI 问答**
+**面向企业的开源 GraphRAG/RAG 文档上下文平台，接入多数据源与图/向量库**
 
-开源自托管的知识上下文平台：以 Python 后端加 LlamaIndex/LangChain 双框架构建文档处理流水线（Docling/LlamaParse/LiteParse），自动抽取实体关系构建知识图谱，支持本体与 schema。一次摄入可同时写入 15 种属性图、4 种 RDF 库、10 种向量库与 BM25 搜索；混合检索与 AI 聊天回答附带来源文档链接。14 种数据源（Alfresco、SharePoint、Box、S3 等），10 种支持增量自动同步。提供 REST FastAPI、MCP 服务器与 React/Vue/Angular 前端，Docker Compose 部署，另有 Tauri 桌面应用。
+以 Python 后端（LlamaIndex 为默认、LangChain 可选）构建的 GraphRAG/RAG 上下文平台：提供文档处理管线（Docling/LlamaParse/LiteParse）、知识图谱自动构建、本体与 schema、混合语义检索（全文/向量/属性图/RDF）、AI 查询与 AI 聊天。API 为 FastAPI REST 服务，附带 Angular/React/Vue 前端与 MCP 服务器；支持 14 种数据源（10 种增量自动同步，含 Alfresco、Nuxeo、SharePoint、Box、S3 等）、15 种属性图库、4 种 RDF 三元组库与 10 种向量库。可用 Docker Compose 部署，可选 Langflow 可视化流与 CocoIndex 管线，并提供 Tauri 桌面应用（早期版本）。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 一次摄入同时写入向量、搜索、属性图与 RDF 四类存储
-- 14 种数据源，其中 10 种支持增量自动同步
-- LlamaIndex 与 LangChain 双框架，各流水线阶段可独立配置
-- 可选 Langflow 可视化流水线与 CocoIndex Rust 摄入引擎
+- 3 种摄取管线（默认/CocoIndex/Langflow 流）共享同一数据源、目标库与 REST/MCP API
+- 14 种数据源，其中 10 种支持增量自动同步（SharePoint MS Graph delta、Nuxeo Kafka 审计流等）
+- 15 种属性图库、4 种 RDF 三元组库、10 种向量库与 OpenSearch/Elasticsearch/BM25 搜索
+- 按数据源权限感知的登录检索与 AI 问答（Alfresco、SharePoint、Box 等），MCP 服务器带权限过滤
 
 ## 适用场景
 
-- 把企业文档库（Alfresco/SharePoint/Box）建成知识图谱并保持实时同步
-- 跨向量、全文、图数据库做混合语义检索并追溯答案出处
-- 用 MCP 服务器或 REST API 向其他系统提供图检索与问答能力
+- 把企业内容库（Alfresco/Nuxeo/SharePoint/Box）接入 GraphRAG 知识图谱并做权限感知问答
+- 一次摄取同时写入向量、搜索、属性图与 RDF 多个目标库
+- 通过 MCP 服务器或 REST API 在外部客户端中调用检索与 AI 查询
+- 本地文件与文件夹的桌面端摄取、搜索与图谱浏览
 
 ## 场景标签
 
-`RAG` `知识图谱` · 领域:知识与检索
+`RAG` `知识图谱` `语义搜索` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L30: **Flexible GraphRAG** is an open source AI context platform supporting a document processing pipeline (Docling, Lla
-> L34: **New 11/10/26 — v0.10.0 release:** a **Graph tab** in the React, Vue and Angular UIs showing the entities and rela
+> L19:  Flexible GraphRAG in Langflow pipeline mode: a SharePoint auto-sync source using Microsoft Graph delta queries, a 
+> L28:  Can use 1 of 3 ingest pipelines with same configured data sources and database targets, with same UI and same REST
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0aa4266ce2bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `e124a14cb73e` · [字段定义](../../DATASET.md)*

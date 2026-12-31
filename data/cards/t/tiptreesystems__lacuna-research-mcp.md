@@ -2,9 +2,9 @@
 
 ⭐ 110 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/tiptreesystems/lacuna-research-mcp) · [官网](https://lacuna.tiptreesystems.com) · 组织维护
 
-**面向 coding agent 的 ML 论文/基准知识图谱 MCP 服务器**
+**面向编码 agent 的 2.3M ML 论文/基准知识图谱 MCP 服务**
 
-由 Tiptree Systems 构建的机器学习研究知识图谱接口：链接 2.3M 篇 ML/AI 论文（arXiv、OpenReview、各会议）、基准排行榜、GitHub 代码、Hugging Face 数据集与模型、2.8 万+研究方向、作者/机构与会议日程，并保留回溯到原始论文与页面的 source trail。以 MCP 服务器（stdio 与 Streamable HTTP）和 CLI 形式提供，无需 API key，支持 Cursor、VS Code、Claude 系列、Codex、Google Antigravity 等客户端接入，另附 9 个可选研究技能供 agent 组合工具使用。
+由 Tiptree Systems 构建的机器学习研究图谱的 MCP 服务器：以异构知识图谱链接 230 万篇 ML/AI 论文（arXiv、OpenReview、NeurIPS、ICML 等）、基准排行榜、GitHub 代码、Hugging Face 数据集与模型、研究方向、作者与会议日程，并提供溯源链接回原始论文。以 MCP stdio 与 Streamable HTTP 两种方式提供，无需 API key；支持 Claude、Cursor、VS Code、ChatGPT、Gemini 等 MCP 客户端接入，另提供独立 CLI 与九个研究技能。运行需 Python 3.11+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 2.3M ML/AI 论文 + 基准排行榜 + 代码/数据集关联，含 source trail 溯源
-- MCP stdio 与 Streamable HTTP 双传输，提供托管服务器 URL，无需 API key
-- CLI 子命令支持 search/benchmarks/leaderboard/paper/schedule 等直接查询
-- 9 个研究技能（查 SOTA、查 prior work、写综述等）经 npx skills 安装
+- 2.3M 论文的知识图谱，含代码↔论文（official_code_for）、数据集↔论文关系与溯源链
+- 基准排行榜/SOTA 查询，支持参数规模过滤与可复现性元数据
+- 支持 MCP stdio 与 Streamable HTTP，无需 API key
+- 独立 CLI 子命令（search/leaderboard/paper/schedule 等）与九个可选研究技能
 
 ## 适用场景
 
-- 让 coding agent 在实现前检索相关论文与 baseline
-- 查询带参数规模过滤和可复现性元数据的基准排行榜
-- 追溯某个 GitHub 实现对应的原始论文
-- 按机构/会议查找研究者产出与日程
+- 让编码 agent 查询某篇论文背后的官方代码仓库与数据集
+- 检索 gsm8k 等 ML 基准的 SOTA 排行榜
+- 查作者、机构、会议日程等研究元信息
 
 ## 场景标签
 
@@ -40,7 +39,6 @@
 
 > L13: Lacuna, built by Tiptree Systems, is a research map of machine learning: a heterogeneous knowledge graph linking 2.
 > L15: Lacuna Research MCP gives coding agents and terminal users:
-> L287: The MCP server provides tools. These nine optional skills teach your agent how to
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `7704e91c95b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `b651cc62686d` · [字段定义](../../DATASET.md)*

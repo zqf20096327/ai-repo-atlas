@@ -2,9 +2,9 @@
 
 ⭐ 90 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/laolarou726/Pawsh) · [官网](https://pawsh.larou.io) · 个人维护 · 中文 README
 
-**GPU 加速的跨平台终端与纯 Rust SSH 远程工作台**
+**跨平台 GPU 加速终端与一体化远程工作台**
 
-基于 Rust 与 GPUI 0.3 构建的终端模拟器，覆盖 macOS、Windows、Linux。核心终端引擎支持两级 GPU 文本渲染、多 shell 自动集成、命令历史与模糊补全；通过 36 个可热开关的内置插件扩展 SSH、SFTP、RDP/VNC 远程桌面、Docker/Podman/Kubernetes 管理、Mosh、串口、tmux 等连接方式。内置可选的 BYOK AI 助手（默认关闭），支持多家模型与 Ollama 流式输出、审批门控的 Agent 模式与 MCP 客户端。全部依赖纯 Rust 供应链，无 OpenSSL/libssh2/CMake。
+基于 Rust 与 GPUI 构建的 GPU 加速终端模拟器，支持 macOS/Windows/Linux，核心是 12 个 core crate 的两级 GPU 文本渲染终端，配 36 个可热开关的模块化内置插件。远程能力覆盖 SSH（FIDO2/TOTP/GSSAPI）、SFTP 2.0、RDP/VNC 桌面、Docker/Podman/Kubernetes、Mosh、Serial、Telnet 与 tmux。附带可选的 BYOK AI Assistant（默认关闭，支持 OpenAI/Anthropic/Gemini/Ollama 等，含 MCP 客户端与审批门控 Agent 模式）、WASM/Lua 沙盒外置插件、云同步与 Fluent 本地化。供应链 100% 纯 Rust，无 OpenSSL/libssh2/CMake 依赖。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 36 个可不停机热开关的模块化内置插件，可一键退化为纯核心终端
-- 统一侧边栏管理 SSH/SFTP/RDP/VNC/Docker/K8s/Mosh/串口/tmux 连接
-- 可选 BYOK AI 助手：流式输出、审批门控 Agent 模式、MCP 客户端
-- FIDO2 硬件密钥、TOTP 自动填充、OS 钥匙链凭证存储等安全机制
+- 两级 GPU 文本渲染终端，OSC 133 提示符导航与 redb 命令历史
+- 36 个内置插件可运行时开关，WASM/Lua 沙盒外置插件带 13 项能力审批
+- SSH/SFTP/RDP/VNC/K8s/Mosh 等多协议统一侧边栏管理
+- 可选 BYOK AI 助手支持 OpenAI/Anthropic/Gemini/Ollama 与 MCP 客户端
 
 ## 适用场景
 
-- 用单一工具统一管理 SSH 主机、容器与远程桌面会话
-- 在终端中通过可配置的 AI 助手解释或生成命令
-- 以插件开关定制轻量或全功能终端工作区
-- 从 Termius/PuTTY 等六种客户端导入已有主机配置
+- 在 macOS/Windows/Linux 上用一个终端管理 SSH、容器与远程桌面连接
+- 通过插件开关在极简核心终端与全功能远程工作台间切换
+- 接入自有 API Key 在终端内使用 AI 助手与 MCP 工具
+- 使用 FIDO2 硬件密钥与系统钥匙串管理服务器凭据
 
 ## 场景标签
 
- · 领域:开发者工具/终端
+ · 领域:开发工具/终端与远程连接
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b98951a4032a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `be39d141371a` · [字段定义](../../DATASET.md)*

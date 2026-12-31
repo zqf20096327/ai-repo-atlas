@@ -1,10 +1,10 @@
 # serhatandic/kuvo
 
-⭐ 79 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/serhatandic/kuvo) · [官网](https://www.kuvo.run) · 个人维护
+⭐ 79 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/serhatandic/kuvo) · [官网](https://www.kuvo.run) · 组织维护
 
-**多机统一桌面应用：在一处运行与管理多个 coding agent**
+**一台应用统一管理多台机器上的编码 agent 与 bot**
 
-用 Rust 编写的桌面应用（GPUI），在用户的多台 Mac/Windows/Linux 机器上后台运行 coding agent 与 bot，通过端到端加密中继在单一界面聚合。核心机制：单一职责 bot（定时唤醒、记忆、主动通知）、bot 群聊协作、统一工作队列、跨机器配对（验证码+批准）、凭据 Vault（bot 不可见密码/SSH 密钥原文）、技能与 bot 市场。当前 0.8 为 beta，源码可得但禁止商用，不接受外部 PR。
+跨 Mac、Windows、Linux 的桌面应用，把用户各台电脑上运行的编码 agent（Claude Code、Codex、Grok Build、Antigravity、OpenCode）与 bot 汇聚到一个界面。每台机器后台运行自己的 Kuvo 进程，持有会话并在应用关闭后继续工作；机器间通过端到端加密的 relay 互联。提供单职责 bot、群聊协作、统一工作队列、变更审查与终端/浏览器视图、凭据保管库（Vault）及技能/服务市场。Rust 编写，支持已有订阅计划、API key 或免费模型接入。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多台机器的 agent 会话聚合到一个桌面应用，后台常驻运行
-- bot 单一职责设计：定时自唤醒、记忆、需要时通知用户
-- Vault 凭据管理：bot 可使用网站密码与 SSH 密钥但看不到原文
-- 可接入自有订阅计划、API key 或免费模型
+- 多台电脑的 agent 汇聚于一个桌面应用，代码配对添加设备
+- 单职责 bot：定时自唤醒、记忆学习、按需通知
+- Vault 保管登录凭据与 SSH key，bot 不直接接触明文
+- skills（SKILL.md 文件夹）、导入文件与 kuvo:// 链接为公开扩展接口
 
 ## 适用场景
 
-- 在多台电脑和服务器上统一管理 Claude Code/Codex 等 coding agent
-- 用 bot 自动保持构建通过或处理支持邮件
-- 多个 bot 在群聊中分工协作完成一个任务
+- 在多台 Mac/Windows/Linux 机器上集中运行和查看编码 agent
+- 把待办工作分派给 bot 并让它们自行跟进
+- 让 agent 之间在群聊中协作并汇总结果
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5:  Kuvo runs coding agents and bots on every computer you own, and brings them together in one desktop app.
 > L22: - **The agents you already use.** Claude Code, Codex, Grok Build, Antigravity and OpenCode, as their makers built t
-> L49: Every computer runs its own Kuvo in the background. It runs the agents installed there, keeps their conversations, 
+> L63: Every computer runs its own Kuvo in the background. It runs the agents installed there, keeps their conversations, 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a949da7236ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `455671ad4947` · [字段定义](../../DATASET.md)*

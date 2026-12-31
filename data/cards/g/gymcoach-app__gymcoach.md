@@ -1,10 +1,10 @@
 # gymcoach-app/gymcoach
 
-⭐ 218 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gymcoach-app/gymcoach) · [官网](https://demo-gymcoach.mesureprivee.com) · 组织维护
+⭐ 218 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gymcoach-app/gymcoach) · [官网](https://demo-gymcoach.mesureprivee.com) · 个人维护
 
-**自托管健身训练追踪应用，接入 LLM 教练**
+**自托管健身训练追踪应用，带基于个人训练数据的 AI 教练**
 
-自托管的健身训练追踪器，覆盖力量与有氧记录：组/次数/RIR 快速记录、e1RM 与容量分析、肌肉热图、手表 FIT/TCX/GPX 文件导入、离线 PWA、多用户数据隔离与 11 种界面语言。未配置 AI key 时仍是完整追踪器；配置 ANTHROPIC_API_KEY、OpenRouter 或本地模型后启用 AI 教练、对话与训练计划生成。通过 Docker 一条命令部署，MIT 许可，仓库由 Claude Code agent 参与维护。
+自托管的体能训练记录应用：力量训练组数/次数/RIR 记录、休息计时器、渐进负荷建议、超组组间、动作替换，进度侧提供 e1RM、肌群周容量与 MEV/MRV 热力图、个人记录板与训练日历；有氧部分支持从手表文件（FIT/TCX/GPX）导入。AI 部分包括自然语言训练录入解析、AI 周教练点评、从一句话生成训练计划，以及 ChatGPT/MCP 连接器，由用户自备 API key（Anthropic、OpenRouter 或本地模型）；不配置 key 时仍是完整追踪器。通过 Docker 单命令部署，MIT 许可，含离线 PWA 与多语言界面。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 离线优先 PWA，支持自然语言录入训练组（AI 解析）
-- 接入 Claude/OpenRouter/本地模型，自带 key 运行 AI 教练
-- 无 AI key 时仍为完整可用的训练追踪器
-- 支持 ChatGPT/MCP 连接器与手表 cardio 文件导入
+- AI 教练读取用户训练数据，由用户自备 LLM key（Anthropic/OpenRouter/本地模型）
+- 自然语言训练录入解析与一句话生成训练计划
+- 离线优先 PWA 记录，多用户数据隔离
+- 自带自主开发实验：Claude Code agent 维护仓库的开发循环
 
 ## 适用场景
 
-- 在家用服务器上自托管替代云端健身订阅应用
-- 用 AI 教练基于自己的训练数据生成计划并解释建议
-- 无网络环境下离线记录健身房训练
-- 从手表文件导入有氧数据并查看力量进度图表
+- 在家用服务器上自托管健身追踪，数据不交给云服务
+- 让 AI 教练基于我的真实训练数据给出周度点评与训练计划
+- 无网络环境下离线记录训练组数并稍后同步
+- 从手表 FIT/TCX/GPX 文件导入有氧训练记录
 
 ## 场景标签
 
- · 领域:健康健身/自托管应用
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L3: **The self-hosted workout tracker with an AI coach that actually knows your training.**
 > L49: With no AI key set, GymCoach is still a clean, fast tracker. Add a key later to
-> L54: All you need is Docker on an x86_64 host (arm64 images are tracked in #411).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `3682624c6f36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `69a68ab56ded` · [字段定义](../../DATASET.md)*

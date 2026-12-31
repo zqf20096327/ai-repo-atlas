@@ -2,9 +2,9 @@
 
 ⭐ 298 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/huggingface/open_asr_leaderboard) · 组织维护
 
-**面向研究者的 ASR 模型多基准评测排行榜代码库**
+**ASR 模型公开评测排行榜：跨数据集对比语音识别准确率**
 
-托管于 hf-audio/open_asr_leaderboard Gradio Space 的评测代码库，用于在多数据集上比较 ASR 模型准确率（WER/CER 与 CTEM 实体恢复分）。评测覆盖英文短音频 9 个数据集、长音频（Earnings21/22、CORAAL）、多语言基准（FLEURS、MCV、MLS、AISHELL-1 等）与私有测试集。评测通过 Hugging Face Jobs 在固定硬件的 Docker 镜像中运行以保证可复现，每个模型家族使用独立镜像，本地可用 Docker 拉取镜像或按家族 requirements 运行。提交模型通过 PR 流程。
+维护 Open ASR Leaderboard 的评测代码：在 Hugging Face Hub 的公开基准（英语短音频、长音频、多语言、实体恢复等）上运行 ASR 模型转录并计算 WER/CER/RTFx，结果展示在托管于 hf-audio/open_asr_leaderboard 的 Gradio Space 上。评测通过 Hugging Face Jobs 在固定的 Docker 镜像与硬件（H200）上执行以保证可复现性；每个模型家族有独立镜像与 run_eval.py 入口，另含基准拟合检测脚本与私有集复评流程。使用者需具备 HF 账号、额度与存储桶。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 多基准评测：英文短/长音频、多语言、CTEM 实体恢复与私有测试集
-- 基于 Hugging Face Jobs 的可复现评测（固定硬件 Docker 镜像，每模型家族独立镜像）
-- 长音频按 Silero VAD 切块并做会话级拼接打分
-- benchmark_fitting 工具检测模型对测试集转写的过拟合
+- 覆盖英语短/长音频、多语言（含中文按 CER 计分）与实体恢复等多类基准
+- 通过 HF Jobs + 固定 Docker 镜像保证评测可复现
+- 每个模型家族有独立的容器镜像与 run_eval.py 评测入口
+- 提供 benchmark_fitting 脚本检测模型是否过拟合测试集参考文本
 
 ## 适用场景
 
-- 提交自己的 ASR 模型参与公开基准评测
-- 对比不同模型在多语言/长音频场景的 WER 表现
-- 本地复现或扩展某个模型家族的评测流程
+- 为候选 ASR 模型在各公开基准上跑统一评测并对比 WER
+- 提交模型参与排行榜并接受私有测试集评估
+- 在归一化规则变更后对已有转录清单重新评分
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `语音识别` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: This repository contains the code for the Open ASR Leaderboard. The leaderboard is a Gradio Space that allows users 
-> L30: English short-form, English long-form, and multilingual evaluations use Hugging Face Jobs to guarantee reproducibil
+> L31: English short-form, English long-form, and multilingual evaluations use Hugging Face Jobs to guarantee reproducibil
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c54af8b15bc4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `399ddcf97e16` · [字段定义](../../DATASET.md)*

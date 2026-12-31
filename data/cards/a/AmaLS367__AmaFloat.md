@@ -1,10 +1,10 @@
 # AmaLS367/AmaFloat
 
-⭐ 207 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/AmaLS367/AmaFloat) · 个人维护
+⭐ 207 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/AmaLS367/AmaFloat) · 个人维护 · 中文 README
 
-**LLM BF16 权重无损压缩编解码器与多后端推理运行时**
+**为 LLM 提供无损 BF16 权重压缩与多后端 CUDA/Vulkan/Metal 推理**
 
-用 Rust 编写的 BF16 大模型与扩散模型无损压缩及推理运行时：按指数实际所需位数编码权重并以 Huffman 存于显存、GEMV 内核内即时解码，压缩至原大小约 67%，SHA-256 回环一致，无需校准数据。支持 CUDA（sm_75+）、Vulkan、Metal、CPU 与 PyTorch/ComfyUI 后端，提供投机解码、无损 KV 缓存与 MoE 专家缓存，并以 amafloat serve 提供 OpenAI/Ollama/Anthropic 兼容 API。PyPI wheel 内置 Vulkan 引擎，CUDA 路径需源码构建。
+纯 Rust 编写的 BF16 无损压缩编解码器与多后端推理运行时：按指数实际位数对每个权重做熵编码（Huffman），权重以压缩态驻留显存、在 GEMV 内核寄存器中即时解码，输出与 BF16 位级一致（SHA-256 校验往返），权重体积约 67%，无需校准数据。支持 CUDA（sm_75+）、Vulkan 1.2、Metal 3、CPU 后端，提供投机解码、无损 KV 缓存、MoE 专家缓存，兼容 mistral.rs（--isq amaf）、diffusers/ComfyUI，并可启动 OpenAI/Ollama/Anthropic 兼容 API 服务器。面向在显存受限 GPU 上运行 LLM/扩散模型的用户。
 
 ## 筛选速览
 
@@ -14,23 +14,23 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- BF16 权重无损压缩至约 66.9–67.7%，SHA-256 位级一致回环
-- CUDA megakernel（sm_75+）、Vulkan 1.2、Metal 3、CPU 多后端
-- 投机解码（--spec/--mtp）、无损 KV 缓存（--kvz）、MoE 专家缓存
-- amafloat serve 提供 OpenAI/Ollama/Anthropic 兼容 API 服务
+- 无损 BF16 压缩至约 66.9–67.7%，SHA-256 位级一致往返，零校准数据
+- CUDA sm_75+ 持久 megakernel，支持 --spec/--mtp 投机解码与 --kvz 无损 KV 缓存
+- pip 安装即用 Vulkan 后端（Windows/Linux），无需 Rust 编译器或 CUDA toolkit
+- 提供 OpenAI/Ollama/Anthropic 兼容 API 服务器（amafloat serve）
 
 ## 适用场景
 
-- 在 4–16 GB 显存显卡上以全精度运行原本装不下的模型
-- 为已有 OpenAI 客户端提供本地推理 API 服务
-- 将 .safetensors 权重压缩为 .amaf 以节省磁盘与显存
-- 在 diffusers/ComfyUI 中对扩散模型做无损显存节省
+- 在 4 GB 显卡上无损运行原本放不下的 1.7B–2B 模型
+- 16 GB 显卡上让 8B–9B 模型全部驻留显存避免溢出到内存
+- 为已有 OpenAI 客户端提供本地推理 API 端点
+- 在 ComfyUI/diffusers 工作流中压缩扩散模型权重
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7d05232e47a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `601254c143b9` · [字段定义](../../DATASET.md)*

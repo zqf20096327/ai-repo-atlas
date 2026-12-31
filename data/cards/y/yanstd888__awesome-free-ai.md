@@ -1,10 +1,10 @@
 # yanstd888/awesome-free-ai
 
-⭐ 85 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yanstd888/awesome-free-ai) · [官网](https://awesome-free-ai.yanstd.dev/) · 组织维护
+⭐ 85 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yanstd888/awesome-free-ai) · [官网](https://awesome-free-ai.yanstd.dev/) · 组织维护 · 中文 README
 
-**免费 AI 服务清单：收录 314 项限额、限制与来源**
+**免费 AI 服务聚合清单：319 项含限额与来源核对**
 
-一份每日机器人检查的免费 AI 服务目录，收录 314 项服务，分为 LLM API、聊天应用、编程 agent、图像/视频/音频生成、GPU 与额度计划等类别，每条目标注免费内容、限制条件、来源链接与最后核验日期。核验机制包括每日自动探测（连续三次失败标记为 down）、至少每 60 天人工复核条款。提供网站搜索、JSON 数据接口、llms.txt、CLI 与 MCP server（npx awesome-free-ai）供程序化检索，支持多语言阅读，Telegram 每周更新。
+将免费 AI 服务汇成单一清单，覆盖免费 LLM API、聊天应用、编程 agent、图像/视频/音频生成、免费 GPU 与积分计划，共 319 项。每条记录免费内容、限制条件、来源链接与最后核对日期；由机器人每日自动检查可用性，连续三次失败标记为 down，人工至少每 60 天复核条款。提供网站检索、JSON 数据、llms.txt、Telegram 周更，以及 npx CLI 与 MCP server 供 agent 查询。同团队另提供 9RouterX 网关聚合其中 29 个 API。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 314 项免费 AI 服务，每条含限额、限制与来源
-- 每日机器人自动探测可用性，60 天内人工复核条款
-- 提供 CLI 与 MCP server（npx awesome-free-ai）供 agent 检索
-- 配套开源网关 9RouterX，内置 29 项 API 的 OpenAI 兼容端点
+- 319 项免费服务，每条含限额、限制条款与来源链接及核对日期
+- 机器人每日检查所有服务，人工至少每 60 天复核条款
+- npx CLI 与 stdio MCP server 供 AI agent 检索目录
+- 提供 JSON 数据、llms.txt 与 9RouterX 网关导入
 
 ## 适用场景
 
-- 寻找有免费额度的 LLM API 或图像/视频生成服务
-- 让 AI agent 通过 MCP server 查询免费服务目录
-- 跟踪免费额度条款的变动与失效情况
+- 寻找不要信用卡或不要注册的免费 LLM API
+- 查询某类服务（视频生成/免费 GPU/语音）的当前免费额度
+- 让 AI agent 通过 MCP 检索可用的免费 API
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L5: Every free AI service in one list: free LLM APIs, AI chat apps, coding agents, image, video and audio generators, fr
-> L30: The website has all 314 services on one page. Search by name, model or task, and filter to no credit card, no signu
 > L36: The `awesome-free-ai` CLI and MCP server search this catalog from a terminal or an MCP client. Run `npx awesome-fre
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b2ddb72122cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d17051da3bae` · [字段定义](../../DATASET.md)*

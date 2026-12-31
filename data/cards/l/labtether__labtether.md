@@ -1,10 +1,10 @@
 # labtether/labtether
 
-⭐ 119 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/labtether/labtether) · [官网](https://labtether.com) · 组织维护
+⭐ 119 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/labtether/labtether) · [官网](https://labtether.com) · 个人维护
 
-**自托管 homelab 统一管理中枢：聚合 Proxmox/TrueNAS/Docker**
+**homelab 自托管中枢：统一管理机器/VM/容器监控**
 
-用 Rust 编写的自托管基础设施管理中枢，将 Proxmox、TrueNAS、Docker 与主机指标聚合到统一界面，支持浏览器（WebAssembly）与 GPUI 原生桌面端访问，附 CLI、跨平台 agent、iOS 伴侣应用与 Home Assistant 集成。Hub 端基于 PostgreSQL 19，提供 REST API、WebSocket 实时推送、内置 MCP server、告警与备份恢复。连接采用 TLS 1.3 混合后量子密钥交换，静态数据用 AES-256-GCM 加密。
+用 Rust 编写的自托管基础设施中枢，将 Proxmox、TrueNAS、Docker 与主机指标汇聚到一个 Hub，通过浏览器、GPUI 原生桌面应用、CLI、iOS 伴侣应用访问，并提供跨平台 agent 采集数据与 Home Assistant 集成。Hub 后端为 SQLite（默认）或 PostgreSQL，提供 REST API、WebSocket 实时流、内置 MCP server、告警、备份恢复等。连接使用 TLS 1.3 与后量子密钥交换，静态数据用 AES-256-GCM 加密。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 统一聚合 Proxmox、TrueNAS、Docker 与主机指标
-- 内置 MCP server，供 AI agent 访问基础设施
-- 桌面（GPUI）、Web（WASM）、CLI、iOS 多端接入
-- TLS 1.3 混合后量子密钥交换与 AES-256-GCM 静态加密
+- 汇聚 Proxmox/TrueNAS/Docker 与主机指标到单一 Hub
+- 浏览器（WebAssembly）、GPUI 桌面、CLI、iOS 多端访问
+- 内置 MCP server、REST API 与 WebSocket 实时流
+- TLS 1.3 后量子密钥交换与 AES-256-GCM 静态加密
 
 ## 适用场景
 
-- 在单一界面管理 homelab 中的虚拟机、NAS 与容器
-- 通过 MCP 让 AI agent 查询和操作家庭基础设施
-- 远程查看设备拓扑、日志并接收告警推送
+- 统一监控家里的 Proxmox、TrueNAS 和 Docker 主机
+- 通过远程视图和终端管理多台设备
+- 配置告警、计划任务与 webhook 通知
 
 ## 场景标签
 
- · 领域:自托管基础设施/运维监控
+ · 领域:运维/基础设施
 
 ## 证据(README 行号)
 
 > L13: LabTether brings Proxmox, TrueNAS, Docker, and host metrics into one self-hosted
-> L21:  WebSocket realtime feed, built-in MCP server, connectors, alerting, schedules,
+> L21:  PostgreSQL 19 backend, REST API, WebSocket realtime feed, built-in MCP
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `89766c5c7547` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c25f52c29bbd` · [字段定义](../../DATASET.md)*

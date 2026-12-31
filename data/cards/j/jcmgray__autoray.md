@@ -2,9 +2,9 @@
 
 ⭐ 179 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/jcmgray/autoray) · [官网](https://autoray.readthedocs.io) · 个人维护
 
-**后端无关的张量运算抽象库：一套代码适配多个数组框架**
+**面向 ML 开发者的张量运算后端自动分派库**
 
-轻量级 Python 库，提供自动分发机制将数组运算抽象为后端无关代码，支持 numpy、pytorch、jax、cupy、mlx、dask、tensorflow、paddle 等后端，以及任何提供 numpy 风格 API 的库。核心接口 do 按函数名自动查找并缓存对应后端实现；也可导入 autoray.numpy 作为现有代码的直接替换，或用 get_namespace 获取带设备与 dtype 的命名空间对象。还支持按后端替换自定义函数、惰性追踪、中间量共享与常量折叠、统一接口编译，并可动态注册自定义后端与函数。面向需要在多个数组后端间复用代码的开发者。
+autoray 是一个轻量 Python 库，提供自动分派机制，使同一份代码可在 numpy、pytorch、jax、tensorflow 等多个 numpy 风格后端间运行。核心 API 包括 do 函数（按函数名与参数自动查找并缓存对应后端实现）、autoray.numpy 模块（可作现有代码的替代导入并设置临时默认后端）、get_namespace（获取带默认设备/数据类型的后端命名空间）。还支持延迟追踪计算、共享中间量与折叠常量、统一接口编译，以及通过 register_backend/register_function 动态注册自定义后端与函数。文档位于 autoray.readthedocs.io。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- do 接口按函数名自动分发并缓存对应后端实现
-- 支持 numpy/pytorch/jax/tensorflow/paddle 等十余种后端及任意 numpy 风格 API 库
-- autoray.numpy 模块可作为现有 numpy 代码的直接替换
-- 支持自定义后端/函数动态注册、惰性追踪与中间量共享
+- 自动分派机制使代码后端无关，覆盖 numpy/pytorch/jax/tensorflow 等
+- autoray.numpy 模块可替代导入并设置临时默认后端
+- 支持延迟追踪、中间量共享与常量折叠
+- 可动态注册自定义后端与函数
 
 ## 适用场景
 
-- 编写跨 numpy/pytorch/jax 等后端复用的数值计算代码
-- 为特定后端替换自定义函数实现
-- 以统一接口追踪或编译计算过程
+- 编写一份代码在多个张量库后端间切换运行
+- 在计算前做延迟追踪以共享中间结果、优化表达式
+- 为自有 numpy 风格 API 的库接入统一分派
 
 ## 场景标签
 
- · 领域:科学计算/机器学习基础设施
+ · 领域:科学计算/张量运算基础设施
 
 ## 证据(README 行号)
 
 > L10: `autoray` is a lightweight python AUTOmatic-arRAY library for
-> L11: abstracting your tensor operations. Primarily it provides an
+> L12: *automatic* dispatch mechanism
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `a99efbd68fa3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `e03af5f45f6c` · [字段定义](../../DATASET.md)*

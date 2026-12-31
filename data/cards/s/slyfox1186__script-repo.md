@@ -2,15 +2,15 @@
 
 ⭐ 139 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/slyfox1186/script-repo) · 个人维护
 
-**个人脚本仓库：Windows/Linux 下自动化与构建安装脚本合集**
+**个人维护的 Windows/Linux 自动化与软件构建脚本集**
 
-作者个人维护的脚本合集，覆盖 AutoHotkey、Batch、PowerShell、Python、Bash、Windows Registry、XML 等语言与技术，定位是分享常用工具脚本与自动化任务方案。可见内容以 Linux 安装/构建脚本为主：提供 Linux Build Menu 聚合菜单、从源码编译 GCC/Clang/FFmpeg/ImageMagick/OpenSSL、安装 7-Zip/aria2/GParted/构建工具链、约 180 个分类 Bash 函数库、离线机器 apt 包下载、WSL2 内核构建等，多数脚本以 curl 一行命令或 git clone 方式运行，并逐条标注支持的发行版。
+作者个人脚本仓库，收录 AutoHotkey、Batch、PowerShell、Python、Bash 等多种语言的工具脚本，覆盖 Windows 与 Linux 平台。README 重点列出一系列 Linux 安装/构建脚本：从源码编译 GCC、Clang、ImageMagick、FFmpeg、OpenSSL、aria2，安装 7-Zip、构建工具链、GParted，以及离线机 apt 包下载、Arch Linux+GNOME 一键安装、WSL2 内核构建、约 180 个 Bash 函数库。多数脚本通过 curl 远程执行或 git clone 后运行，逐条标注支持的发行版。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 提供 Linux Build Menu 聚合菜单一键运行多个安装器
-- 从源码构建 GCC、Clang、FFmpeg、ImageMagick、OpenSSL 并按本机调优
-- 13 类约 180 个 Bash 函数库，支持按类别安装与 --remove 卸载
-- 离线机器 apt 包及依赖下载流程
+- 覆盖 AHK/Bash/PowerShell/Python 等多语言的个人脚本集
+- 提供 GCC/Clang/FFmpeg/OpenSSL/aria2 等软件的源码构建脚本
+- Linux Build Menu 菜单聚合多个安装器入口
+- 离线机器 apt 包与依赖下载方案
 
 ## 适用场景
 
-- 在 Debian/Ubuntu 等发行版上快速安装或编译新版开发工具链
-- 收集常用的 Bash 函数与自动化脚本
-- 为无网络的机器准备 apt 离线安装包
+- 在 Debian/Ubuntu/Arch 等发行版上从源码安装或更新工具链
+- 为无网络的机器准备 apt 安装包与依赖
+- 一键安装 Arch Linux 与 GNOME 桌面环境
+- 快速批量安装常用 Linux 工具（7-Zip、GParted 等）
 
 ## 场景标签
 
- · 领域:开发工具/系统运维
+ · 领域:脚本工具/系统运维
 
 ## 证据(README 行号)
 
+> L1: # Sly's Script Repository
 > L3: Welcome to Sly's Script Repository! This collection is dedicated to sharing my favorite scripts for both Windows and
-> L18: ### Purpose of This Repository
+> L25: ## Featured Scripts and Installations
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `5ffcbcb52710` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `13039067b421` · [字段定义](../../DATASET.md)*

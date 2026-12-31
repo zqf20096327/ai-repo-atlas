@@ -2,9 +2,9 @@
 
 ⭐ 108 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/NHTanvir/awesome-ai-dev-tools) · 个人维护
 
-**面向开发者的 AI 开发工具精选清单：每周复查链接与新鲜度**
+**面向开发者的 AI 开发工具策展清单，含许可证与每周复核**
 
-一个由 CI 每周自动复查的 AI 开发工具目录，收录 218 个工具，覆盖编码代理、SDK、MCP、网关、本地推理、评测、可观测性与防护栏等类别。每条目注明工具定位、适用时机、许可证、可否自托管及费用，链接直达项目仓库或官网，每周检查标记已归档、迁移、失效或长期未更新的仓库，类别内按字母序排列不排名。
+按类别组织的 AI 开发工具精选清单，覆盖编码 agent、框架/SDK、MCP、网关、本地推理、评测、可观测性与防护栏，共收录 229 个工具。每个条目给出工具定位、选用时机、许可证、能否自托管与费用信息，链接直达项目仓库或官网。清单声明为厂商中立、按字母排序不排名，并由每周自动检查标记已归档、迁移、失效或停滞的仓库。面向选择 AI 开发工具的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 218 个工具，按类别组织并每周复查链接有效性
-- 每条目标注许可证、自托管支持与费用信息
-- 自动标记 archived、moved、broken 和 stale 仓库
-- 声明 vendor-neutral 且条目不排名
+- 229 个工具，覆盖编码 agent、SDK、MCP、推理、评测、可观测性等类别
+- 每条目含许可证、自托管可能性与费用信息
+- 每周自动复核链接，标记归档/失效/停滞仓库
+- 声明厂商中立，按字母排列不排名
 
 ## 适用场景
 
-- 为项目选型编码代理或 agent 框架时查找候选
-- 按许可证与自托管条件筛选可用工具
-- 了解 MCP 服务器与 LLM 工具生态的覆盖范围
+- 为编码 agent 工具链选型时查找候选并核对许可证与费用
+- 查找 MCP 服务器、agent 框架或本地推理工具
+- 检查某个 AI 开发工具仓库是否仍维护活跃
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: > A focused, vendor-neutral list of AI developer tools where every link is direct, licensed, dated and re-checked ev
 > L5: A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local inference, evals, observability and 
-> L11: **218 tools.** Links last checked on 2026-12-14.
+> L11: **229 tools.** Links last checked on 2026-12-14.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `09c05c301c30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `00b789e02bdd` · [字段定义](../../DATASET.md)*

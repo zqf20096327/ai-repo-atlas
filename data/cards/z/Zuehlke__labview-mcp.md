@@ -2,45 +2,45 @@
 
 ⭐ 271 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Zuehlke/labview-mcp) · 组织维护
 
-**让 AI 助手读取、编写并运行本机 LabVIEW 代码的 MCP 服务器**
+**让 AI 客户端读取、编写并运行本机 LabVIEW 代码的 MCP 服务器**
 
-一个把本机运行的 LabVIEW 暴露为 MCP 工具的服务器，适用于 2019 及以上版本。AI 客户端通过它把 .vi 作为文本读取与生成：读写项目文件、就地编辑框图、运行顶层 VI、执行构建规范、检索已安装的调色板与示例，并附带文档生成等八个 agent。文件读写由内置的 pylabview 处理，无需运行 LabVIEW；运行类操作通过 ActiveX 驱动 LabVIEW。声明为研究级，写入工具会覆盖原文件，LabVIEW 升级可能改变内部文件格式。仅支持 Windows x64。
+以 MCP 服务器形式运行于 Windows 本机，将运行中的 LabVIEW（2019 及更新版本）暴露给支持 MCP 的 AI 客户端：VI 可作为文本被读取与生成，支持读取框图、生成并保存 .vi、就地编辑、作为顶层 VI 运行并读回输出、执行构建规范、检索已安装选板与示例，以及把库/项目导出为带结构图的 Word 文档。文件级读写由内置的 pylabview 处理，无需运行 LabVIEW；仅运行类操作调用 LabVIEW。写操作带 destructiveHint 并每次要求确认。另提供 CLI 直接调用同一套工具，并附 8 个 LabVIEW 专用 agent。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 将 .vi 以文本形式读取与生成，支持 .lvproj/.lvlib
-- 读写文件无需运行 LabVIEW，由内置 pylabview 完成
-- 写操作带 destructiveHint 每次确认，读操作带 readOnlyHint 可放行
-- 附 CLI 模式，客户端不能跑 MCP 时可直接执行工具
+- VI 读写无需运行 LabVIEW，由内置 pylabview 解析 .vi 容器
+- 运行/单元测试/项目工具类操作驱动本机 LabVIEW 完成
+- 读操作带 readOnlyHint 可允许列表，写操作每次提示确认
+- 支持 MCP 服务器之外的同功能 CLI（LabVIEWMCP.exe）
 
 ## 适用场景
 
-- 让 AI 助手读懂现有 VI 的框图并解释功能
-- 用自然语言生成一个读取并排序文件的 VI
-- 给已有 VI 就地添加错误处理
-- 把 LabVIEW 库或项目导出为带结构图的 Word 文档
+- 让 AI 助手为数据文件生成并验证一个 LabVIEW VI
+- 让助手解释现有 VI 的框图功能并补充错误处理
+- 把 LabVIEW 库或项目自动生成带结构图的 Word 文档
+- 在 MCP 被策略禁止时通过 shell 让 agent 调用同一工具集
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`代码生成` `文档解析` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L15: **An AI assistant that can read, write and run the LabVIEW code on your machine.**
 > L56: LabVIEW MCP borrows the IDE's own hands. It drives a running LabVIEW, any version from 2019 on, and exposes it over
 > L57: MCP, so a VI becomes something an assistant can read as text and
-> L138: **You need:** Windows x64, an MCP-capable AI client, and **LabVIEW 2019 or newer**. No
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `93956b6131b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `36ab84e93d20` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 223 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sgl-project/sgl-kernel-npu) · 组织维护 · 中文 README
 
-**为 SGLang 提供 NPU 算子的推理内核库**
+**为 SGLang 提供 NPU 推理算子的内核库**
 
-SGLang-Kernel-NPU 为 SGLang 在 NPU 上运行提供推理算子库，覆盖 attention、MoE 路由、归一化与采样，按域从 sgl_kernel_npu.operators 导入公开算子。构建依赖 Linux 上的 CANN 开发工具、CMake≥3.20 与匹配的 PyTorch/torch_npu，按 arch 2201/3510 出 wheel；预编译包发布于 releases 页；另提供 DeepEP 与 Torch Memory Saver 两个独立组件的构建，并保留旧版 kernel 打包路径。
+面向华为 Ascend NPU 的 SGLang 推理算子库，提供注意力、MoE 路由、归一化与采样等算子，通过 sgl_kernel_npu.operators 按领域导入 Python API。需在 Linux 上配合 CANN 工具链、CMake 与 torch_npu 从源码编译 wheel，支持按架构版本（2201/3510）、单算子编译、并行构建与 ccache 缓存；releases 页提供预编译包，另含 DeepEP、Torch Memory Saver 组件。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@ SGLang-Kernel-NPU 为 SGLang 在 NPU 上运行提供推理算子库，覆盖 att
 ## 能力要点
 
 - 提供 attention、MoE 路由、归一化、采样等 NPU 推理算子
-- 支持 arch 2201 与 3510 两种目标架构的 wheel 构建
-- 预编译包按 NPU/CPU 架构、CANN、PyTorch、Python 版本发布于 releases
-- 支持并行构建、ccache 缓存与第三方二进制依赖（--bin_deps）
+- 支持按目标架构选择 arch-version（2201/3510）与单算子编译
+- 并行构建、--bin_deps 预编译三方库、ccache 缓存加速构建
+- 仓库另含 DeepEP 与 Torch Memory Saver 组件的独立 wheel
 
 ## 适用场景
 
-- 在 Ascend NPU 上为 SGLang 构建推理算子环境
-- 为 MoE 模型构建 DeepEP token dispatch/combine 组件
-- 开发者编译单个算子并运行公开 API 测试
+- 在 Ascend NPU 上为 SGLang 部署推理算子
+- 为特定 NPU 架构自行编译匹配的 wheel 包
+- 开发与贡献新的 NPU 算子
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3de09ea06363` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `264dafc77a03` · [字段定义](../../DATASET.md)*

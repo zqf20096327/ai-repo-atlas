@@ -2,9 +2,9 @@
 
 ⭐ 246 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/OpenBMB/CPM-o-Desktop) · [官网](https://openbmb.cn/en/application/cpm-o-desktop) · 组织维护 · 中文 README
 
-**面向 MiniCPM-o 5.5 等全双工多模态模型的桌面 Agent 运行框架**
+**为 MiniCPM-o 5.5 提供全双工多模态 agent 的桌面运行时与客户端**
 
-为 MiniCPM-o 5.5 及其他全双工 omni 模型提供的开源桌面 Agent harness，包含本地运行时与桌面客户端：前台语音模型持续听/说并处理打断，后台任务模型拆解步骤、调用工具并协调本地子 Agent，两者经异步消息总线通信。支持音频/视频/文本/事件混合输入、插件与 MCP 工具接入、SQLite 记忆检索、权限审批与请求链路追踪。可自定义模型端点，桌面安装包从 Releases 下载，也可 Node.js/pnpm 从源码运行。
+开源的桌面 agent harness，包含本地运行时与桌面客户端，面向 MiniCPM-o 5.5 及其他全双工全模态模型。前景模型持续听、说并处理音频/视频/文本，后台模型分解任务、调用工具并委派给本地子 agent，异步消息总线分离实时对话与任务执行。支持通过插件与 MCP 接入工具、经 ACP 连接 CLI agent、SQLite 记忆与检索、权限审批与请求追踪。桌面版提供安装包，也可用 Node.js 22 与 pnpm 从源码运行。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 前台全双工对话与后台任务执行分离的异步消息总线架构
-- 支持 MiniCPM-o、OpenAI GPT-Live、MOSS Live、Gemini Live、Qwen-Omni Realtime 五种语音协议适配
-- 工具经 Cordia 插件、MCP 服务器或运行时注册接入，新工具启用前可审查
-- 长会话记忆：本地归档、L1/L2 压缩摘要与关键词+向量检索
+- 全双工对话：边听边说，可随时打断并追问
+- LivePilot 全双工计算机操作（macOS，需辅助功能权限）
+- 通过 Cordis 插件、MCP 服务器与运行时注册接入工具
+- SQLite 记忆档案：原始媒体归档、L1/L2 压缩与关键词/向量检索
 
 ## 适用场景
 
-- 与桌面 AI 助手全双工语音对话并随时打断
-- 对话中委托后台执行多步任务并语音追问进度
-- 通过语音指挥本地编码 Agent 修改代码
-- 连接机器人等硬件展示全双工交互
+- 共享摄像头或屏幕，语音打断并追加指令进行多模态对话
+- 语音指挥 AI 操作 Mac 并在过程中追加或纠正步骤
+- 接入自有模型端点与 MCP 工具构建可追踪的多 agent 任务流
+- 在机器人等硬件上演示全双工多模态交互
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` · 领域:对话与助手
+`语音 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L17: **CPM-o Desktop** is an open-source agent harness for MiniCPM-o 5.5. It includes a local runtime and a desktop clie
-> L19: Developers can connect their own model endpoints, add tools through plugins and MCP, and use the built-in task mana
-> L68:  Voice model support · MiniCPM-o 5.5, GPT-Live, MOSS Live, Gemini Live and Qwen-Omni Realtime
+> L7:  A desktop agent harness for MiniCPM-o 5.5, a full-duplex, omni-modal model.
+> L23: **CPM-o Desktop** is an open-source agent harness for MiniCPM-o 5.5. It includes a local runtime and a desktop clie
+> L143: Download a desktop build from Releases or run the web interface from source. See platform support for macOS and Li
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f3b17e757daf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4c9b0bd86328` · [字段定义](../../DATASET.md)*

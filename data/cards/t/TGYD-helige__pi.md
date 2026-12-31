@@ -1,10 +1,10 @@
 # TGYD-helige/pi
 
-⭐ 100 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/TGYD-helige/pi) · 组织维护
+⭐ 100 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/TGYD-helige/pi) · 组织维护 · 中文 README
 
-**Pi AI-agent 运行时的可插拔 MCP 工具扩展包集合**
+**为 Pi AI-agent 运行时提供 MCP 工具扩展包**
 
-面向 Pi 运行时应用的共享 TypeScript 包 monorepo，包含核心包（类型契约、JSON/MySQL 持久化适配器）与扩展包：以 MCP 形式向 LLM 暴露可调用工具，覆盖飞书/企微/钉钉工作区集成、浏览器与桌面自动化、持久记忆、遥测（Langfuse/OpenTelemetry）、定时任务、图像/视频生成、Web 访问、安全策略与团队协作。包为 ESM-only，发布于 @amaster.ai npm scope；宿主应用需自行提供 HTTP 路由、认证与模型运行时配置。要求 Node.js >=24 与 pnpm。
+面向 Pi Agent 运行时的 TypeScript 包集合（@amaster.ai npm scope，ESM-only，monorepo）：核心包提供运行时类型契约与 JSON/MySQL-Prisma 持久化适配器，扩展包通过 MCP 暴露 LLM 可调用工具，覆盖 Lark/WeCom/钉钉工作台集成、浏览器与桌面自动化、持久记忆（含 Mem0）、任务调度、图像与视频生成、Web 访问、遥测（Langfuse/Phoenix/OpenTelemetry）及安全策略。宿主应用负责路由、认证与模型运行时配置。要求 Node.js >=24 与 pnpm，通过 pi install 或 npm/pnpm 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 17 个扩展包经 MCP 暴露 LLM 可调用工具，经 pi.extensions 字段被 Pi 加载
-- 覆盖飞书/企微/钉钉工作区集成与浏览器/桌面自动化
-- pi-telemetry 提供 Langfuse、Arize Phoenix、OpenTelemetry 导出器
-- pi-image-gen 支持多图像生成提供方及自定义提供方
+- 通过 MCP 暴露 LLM 可调用工具的 17 个扩展包
+- Lark/WeCom/钉钉工作台 CLI 集成（日历、文档、表格、审批等）
+- 遥测导出支持 Langfuse、Arize Phoenix 与 OpenTelemetry
+- 图像生成支持多家 provider 与自定义接入
 
 ## 适用场景
 
-- 为 Pi Agent 添加飞书/企微/钉钉等 IM 工作区工具
-- 给 agent 配置持久记忆、定时任务与安全策略
-- 通过遥测包追踪 agent 的 token/成本与链路
+- 为 Pi Agent 接入飞书/企微/钉钉工作台工具
+- 给 agent 添加持久记忆与定时任务能力
+- 为 agent 运行时接入成本与链路遥测
 
 ## 场景标签
 
-`浏览器自动化` `GUI 自动化` `图像生成` `视频生成` · 领域:效率与自动化
+`浏览器自动化` `GUI 自动化` `LLM 可观测性` `图像生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L9: This repository contains the open-source runtime contracts, adapters, and orchestration helpers that are consumed by
 > L34: Core packages provide types and persistence used by every host application. Extension packages declare their Pi run
-> L36: Every package is ESM-only and published under the `@amaster.ai` npm scope.
+> L9: This repository contains the open-source runtime contracts, adapters, and orchestration helpers that are consumed by
+> L34: Core packages provide types and persistence used by every host application. Extension packages declare their Pi run
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `56c97112344d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `05377d770a80` · [字段定义](../../DATASET.md)*

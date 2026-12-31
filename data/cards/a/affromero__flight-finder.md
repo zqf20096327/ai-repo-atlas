@@ -2,9 +2,9 @@
 
 ⭐ 202 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/affromero/flight-finder) · [官网](https://flight-finder.org) · 个人维护
 
-**自托管机票/酒店/租车价格追踪器，支持降价提醒与历史曲线**
+**自托管的机票酒店租车价格追踪应用，带提醒与历史**
 
-自托管应用，聚合航班、酒店（Google Hotels/Booking.com）、租车（DiscoverCars/Auto Europe）三类价格追踪：结构化表单搜索、价格历史图表、目标价与新低提醒（Pushover 等通知渠道）、多用户家庭成员权限。AI 为可选能力：自带 API key 的自然语言请求生成草稿供确认，CLI 可通过 Claude Code/Codex 订阅执行搜索；酒店结构化表单不使用 AI。无头 Chromium 抓取，提供安装脚本、Docker 部署与桌面启动器（macOS/Windows/Linux），支持 PWA 手机访问。
+自托管应用，可独立追踪机票、酒店与租车三类价格，提供 Web、CLI、桌面启动器与 PWA 多种界面。核心机制：以无头 Chromium 抓取 Google Hotels、Booking.com、DiscoverCars、Auto Europe 等来源，记录价格历史并触发目标价/新低提醒（Pushover、Telegram 等通知渠道）。自然语言请求需自备 AI provider（BYOK，声明可 100% 本地），结构化表单搜索不依赖 AI；未验证价格不能触发提醒，预订仍在供应商处完成。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 航班/酒店/租车三类独立价格追踪与历史记录
-- Pushover 提醒渠道与目标价、新低告警
-- BYOK 自然语言搜索生成草稿，结构化表单可完全不用 AI
-- 安装脚本一键部署，桌面启动器可一键拉起 Docker 栈，CLI 支持无头 VPS
+- Web、CLI、桌面启动器与 PWA 手机访问四种界面
+- BYOK：自备 AI provider，声明可 100% 本地运行 LLM
+- 酒店与租车结构化表单搜索无需 AI；自然语言请求生成可审阅草稿
+- MCP 接口 /api/mcp，可连接 Hermes 等 MCP 客户端管理追踪器
 
 ## 适用场景
 
-- 长期盯着某条航线或租车报价，降价时收到推送
-- 家庭多人各自管理自己的旅行追踪器
-- 在无 GUI 的 VPS 上通过 SSH 跑价格监控并在手机查看
+- 追踪某条航线的机票价格并在降价时收到提醒
+- 自托管记录酒店与租车的价格历史并设目标价
+- 在终端用自然语言搜索 NYC 到 Tokyo 7 月低于 $800 的机票
+- 通过 MCP 客户端查询和变更已有价格追踪器
 
 ## 场景标签
 
-`浏览器自动化` `网页抓取` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: Track flights, hotels, and car rentals independently in one self-hosted app.
 > L68:  alert and inspect the recorded history. The structured hotel form does not use AI.
-> L154: The structured form works without AI. An optional natural-language request
+> L166: The structured form works without AI. An optional natural-language request
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `7562695cff13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `a7f923f32366` · [字段定义](../../DATASET.md)*

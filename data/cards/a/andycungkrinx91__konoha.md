@@ -2,9 +2,9 @@
 
 ⭐ 208 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/andycungkrinx91/konoha) · [官网](https://github.com/andycungkrinx91/konoha#readme) · 个人维护 · 中文 README
 
-**为 8 款 AI 编程客户端提供本地 MCP 工具编排与上下文节省**
+**为 AI 编码客户端提供本地 MCP 工具与多 agent 编排的平台**
 
-本地运行的 MCP 编排平台，与用户现有 AI 编程客户端（Cursor、Claude Code、Codex、Antigravity 等 8 款）协作而非替代：通过 LangGraph 状态机调度 9 个专项 agent，提供 60 个 MCP 工具，包括有界代码索引检索（只读匹配行并给出文件与行号）、SQLite FTS5 技能索引、按任务加载专项指南、本地 Playwright 测试执行，以及拦截 .env/SSH 私钥直读的常驻 guardrail。需 Node.js >= 24.0.0，npm 全局安装，另含只读防御安全与后量子密码评估模式。
+Konoha 是一个本地运行的 MCP 服务器平台，与用户已有的 AI 编码客户端（Cursor、Claude Code、Codex、Antigravity 等 8 个）配合使用：提供 60 个只读 MCP 工具、9 个专项 agent，基于 LangGraph 状态机路由任务，用 SQLite FTS5 索引项目代码与技能指南，按需加载片段以减少上下文占用（README 称检索节省 60–90%，仅限有界检索）。附带密钥防护钩子、命令拦截与只读安全审查模式。通过 npm 全局安装，要求 Node.js >= 24。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 60 个 MCP 工具与 9 个专项 agent，经 LangGraph 状态机调度
-- 有界检索声称节省 60–90% 查询 token（仅限检索，非整会话）
-- 8 款客户端配置写入与备份/恢复，常驻密钥与破坏性命令 guardrail
-- 本地 SQLite FTS5 索引与加密凭据 vault
+- 60 个 MCP 工具与 9 个专项 agent，LangGraph 状态机路由
+- SQLite FTS5 本地代码/技能索引，有界检索
+- 8 个 AI 客户端的一键 MCP 配置与备份/恢复
+- 始终开启的密钥读取拦截与破坏性命令防护钩子
 
 ## 适用场景
 
-- 让 AI 编程助手在大项目中精确检索代码而非整文件读取
-- 避免在每次新会话重复粘贴项目规范规则
-- 为安全审查与后量子密码就绪检查提供只读评估
+- 让 Cursor/Claude Code 等客户端可靠检索大型项目代码而非整文件阅读
+- 统一维护项目规则指南，避免每个新会话重复粘贴
+- 阻止 AI 客户端读取 .env、SSH 私钥等敏感文件
+- 对基础设施做只读安全审查与后量子加密就绪评估
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L38: **Does Konoha replace my AI assistant?** No. Konoha is not an AI model and not a chat app. You keep using your exis
-> L60: Konoha runs on **Linux**, **macOS**, and **Windows**. It works alongside **8 AI coding clients**:
+> L36: Konoha works alongside your AI coding assistant so it stays organized, finds project files reliably, and loads spec
+> L14:  60 canonical MCP tools
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7f49f77adffc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `aece673f4ddc` · [字段定义](../../DATASET.md)*

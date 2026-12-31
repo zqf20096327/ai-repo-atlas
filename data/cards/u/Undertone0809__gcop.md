@@ -2,9 +2,9 @@
 
 ⭐ 197 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Undertone0809/gcop) · [官网](https://gcop.zeeland.studio) · 个人维护
 
-**给开发者的 AI Git 提交信息生成与 Git 别名工具**
+**给 Git 用户的 AI 提交信息生成与工作流命令工具**
 
-Python 编写的 Git 命令行助手：通过 git c / git ac 调用用户配置的 LLM（如 openai/gpt-4o）分析已暂存的改动并生成提交信息，用户以方向键选择后提交；可从仓库提交历史学习团队风格，支持自定义提交模板与提示词。另附 20+ 个 Git 别名（git undo、git p、git pf 等）。安装方式为 pip install gcop 后执行 gcop init 注入 Git 配置，需 Python 3.8+、Git 和 LLM API key。
+以 Python 包形式安装的 Git 命令行助手，为开发者自动生成提交信息：分析暂存区改动后给出候选 commit message 供选择，并从仓库历史提交中学习团队写作风格。提供 20 多个 Git 快捷命令（git c/git ac/git undo/git p/git pf 等）与别名，通过 config.yaml 配置语言模型的 model_name 与 api_key，支持自定义提交模板与提示词。要求 Python 3.8+、Git 与 LLM API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Python 编写的 Git 命令行助手：通过 git c / git ac 调用用户配置�
 
 ## 能力要点
 
-- git c / git ac 生成 AI 提交信息并交互式选择
-- 从仓库提交历史学习团队提交风格，支持自定义模板与提示词
-- 20+ 个 Git 别名命令（undo、p、pf 等）
-- 通过 config.yaml 配置任意 provider/name 格式的模型与 API key
+- 分析改动并生成多个候选提交信息，方向键选择后提交
+- 从仓库提交历史学习，适配团队 commit 风格
+- 20+ Git 快捷命令与别名（git ac/undo/p/pf/gconfig）
+- 自定义提交模板与提示词，项目级配置
 
 ## 适用场景
 
-- 用 AI 生成符合团队风格的提交信息
-- 用简短别名替代常用 Git 操作
-- 按项目定制提交信息模板与规范
+- 不想手写 commit message 时让 AI 生成候选
+- 统一团队提交信息的格式与风格
+- 用快捷命令简化 add/commit/push 流程
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Python 编写的 Git 命令行助手：通过 git c / git ac 调用用户配置�
 ## 证据(README 行号)
 
 > L12: GCOP (Git Copilot) - Your AI-powered Git assistant that transforms messy commits into meaningful stories. It automa
-> L122:    git c
-> L141:    git ac
+> L17:  - Let AI analyze your changes and generate contextually perfect commit messages
+> L77:    model:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `2480983063d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6b6e857fc846` · [字段定义](../../DATASET.md)*

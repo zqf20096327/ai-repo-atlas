@@ -4,7 +4,7 @@
 
 **把 Android 手机变成 OpenAI 兼容的本地 LLM 推理服务器**
 
-基于 Google LiteRT-LM 运行时的 Android 应用：在手机 GPU/CPU/NPU 上运行 .litertlm 格式模型，并以 OpenAI 兼容 HTTP API 与 Anthropic Messages API 在局域网提供服务。支持从 Hugging Face 与 ModelScope 搜索下载模型、内置基准测试、请求日志、Prometheus 指标与 Home Assistant REST API。限制：仅 arm64-v8a、单模型单请求、不支持 GGUF。通过 GitHub Release 提供 APK，可从源码构建。
+基于 Google LiteRT-LM 运行时的 Android 应用（arm64-v8a，Android 10+），在手机 GPU/CPU/NPU 上运行 .litertlm 模型，并对外提供 OpenAI 与 Anthropic 兼容的 HTTP API。功能包括从 Hugging Face 与 ModelScope 搜索下载模型、内置基准测试、请求日志、Prometheus 指标、Home Assistant REST 控制、bearer token 鉴权与热保护。限制：仅支持 ARM64 设备、不支持 GGUF、聊天模型一次只处理一个请求、工具调用为实验性。提供 APK 下载并可从源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- OpenAI 与 Anthropic 兼容 API，支持流式、多模态与工具调用（实验性）
-- 支持 Google Tensor、Snapdragon、MediaTek Dimensity 部分芯片的 NPU 加速
-- Prometheus 指标与 Home Assistant REST API 远程监控与控制
-- 内置基准测试对比设备上的模型表现
+- OpenAI 与 Anthropic 兼容 API（chat/completions、messages、embeddings、音频转录等端点）
+- 支持 Google Tensor、Snapdragon、MediaTek Dimensity 部分 NPU 芯片加速
+- 应用内搜索 Hugging Face 与 ModelScope 并直接下载模型，支持导入本地 .litertlm 文件
+- Prometheus 指标、活动日志、Home Assistant REST API 远程控制
 
 ## 适用场景
 
-- 把闲置手机作为局域网内本地 LLM 服务器
-- 为 Home Assistant 提供本地语音与对话后端
-- 在手机上对比测试多个本地模型的推理表现
+- 在无网络的本地环境为手机上的应用提供 LLM 推理服务
+- 用旧手机为 Home Assistant 提供本地语音命令与对话后端
+- 为支持 OpenAI 协议的客户端（Open WebUI、Python、curl 等）提供本地 API 端点
+- 在多台手机上测试比较模型性能以选择合适模型
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L9:  Turn your Android phone into an OpenAI-compatible API LLM server — fully local, private, and open source
 > L24: **Think of it as Ollama for Android.** Pick a model, tap Start, and your phone becomes an LLM server — runs LLMs on
+> L105: |`POST`|`/v1/chat/completions`|OpenAI Chat Completions API (streaming + non-streaming)|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e85972c048da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ea70c7d833a1` · [字段定义](../../DATASET.md)*

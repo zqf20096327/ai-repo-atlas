@@ -2,9 +2,9 @@
 
 ⭐ 244 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/jaedync/crucible-strix-halo) · 个人维护
 
-**面向 AMD Strix Halo 的本地 LLM 推理引擎与 API 服务**
+**面向 AMD Strix Halo 的本地 LLM 推理引擎，提供 OpenAI/Anthropic 兼容服务**
 
-针对 AMD Ryzen AI Max+ 395 (gfx1151) 单一架构的原生 C++/HIP 与 Rust 推理引擎，以预构建发布或源码方式安装，通过 `./crucible serve` 下载并运行 Mistral、Qwen、GLM、DeepSeek 等模型，对外提供 OpenAI Chat/Responses 与 Anthropic Messages API。关键机制包括由目标模型校验的精确投机解码（MTP/DSpark/DFlash2）、带前缀共享与 SSD 溢出的统一动态 GPU KV 池、多模型网关 Kiln。限制：仅支持 Linux x86_64 与 ROCm 10.2，需 64–128 GB 内存，默认仅监听 127.0.0.1 且无 TLS。
+针对 AMD Ryzen AI Max+ 395（gfx1151）的 C++20/HIP 与 Rust 推理引擎：以 EXL3 与原生 MXFP4 插件加载模型，支持 Mistral 5 Nano、Qwen4、Qwen3.8 Flash Next、GLM-5.3、DeepSeek-V4.1 等多系列，经 OpenAI Chat/Responses 与 Anthropic Messages API 对外服务。机制上采用目标验证的投机解码（MTP/DSpark/DFlash2/DFly2）、带前缀共享与 SSD 溢出的分页 GPU KV 池，最多 16 流。需 Linux x86_64、ROCm 10.2、64–128 GB 统一内存；提供预编译安装脚本，也可从源码构建。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 支持 OpenAI Chat/Responses 与 Anthropic Messages API（含 vision、LoRA、最多 16 流）
-- 精确投机解码（MTP/DSpark/DFlash2），由目标模型校验
-- 统一动态 GPU KV 池：前缀共享、LIFO 暂停恢复、SSD 溢出、管理端点
-- Kiln 多模型网关与仪表盘
+- 提供预编译安装脚本（SHA-256 校验）与源码构建两条路径
+- 目标验证投机解码（MTP、DSpark、DFlash2、DFly2-LC）
+- 分页 GPU KV 池：前缀共享、LIFO 暂停恢复、SSD 溢出
+- OpenAI Chat/Responses 与 Anthropic Messages API，含视觉与最多 16 流
 
 ## 适用场景
 
-- 在 AMD Strix Halo 机器上本地运行大模型并经 OpenAI 兼容 API 调用
-- 为多客户端提供多模型网关服务
-- 长上下文（最高 1M）与多流并发解码场景
+- 在 AMD Strix Halo 设备上本地运行大语言模型
+- 用 OpenAI/Anthropic 兼容 API 接入本地推理服务
+- 长上下文（最高 1M ctx）与多流并发推理部署
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: Crucible is a native C++/HIP and Rust inference engine for AMD Strix Halo (`gfx1151`). Version `v0.61.0` stops tool 
-> L76: - Rust `crucible` server loads C++20 ROCm/HIP EXL3 and native MXFP4 plugins (`libcrucible_*.so`) in-process.
-> L79: - OpenAI Chat, OpenAI Responses (including Codex `namespace` tools), and Anthropic Messages APIs with vision, `--lo
+> L3: Crucible is a native C++/HIP and Rust inference engine for AMD Strix Halo (`gfx1151`).
+> L18: ## Install and serve
+> L72: - OpenAI Chat, Responses, and Anthropic Messages APIs with vision, `--lora`, and up to 16 streams.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `5f9a2b385a25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `445e542d847e` · [字段定义](../../DATASET.md)*

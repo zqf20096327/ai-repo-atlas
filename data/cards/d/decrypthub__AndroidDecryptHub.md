@@ -2,9 +2,9 @@
 
 ⭐ 302 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/decrypthub/AndroidDecryptHub) · [官网](https://decrypthub.com/) · 组织维护 · 中文 README
 
-**面向 AI Agent 的 Android 运行时分析与 MCP 工具平台**
+**面向 AI Agent 的 Android 运行时分析与逆向平台**
 
-由两部分组成：手机端通过 Zygisk 向目标 App 注入轻量 Agent，电脑端 Host Daemon 提供存储、反汇编、索引与 100 项 MCP 工具，CLI `adh` 将其接入 Claude Code、Codex、Cursor 等 AI 客户端。能力覆盖 Java/JNI/Native Hook、加密与 TLS 明文观察、内存读写、DEX 脱壳、Capstone 反汇编、perf/eBPF 硬件观察点及 VMP 静态分析与 Unicorn 仿真。要求已 root 且开启 Zygisk 的 arm64-v8a 手机，手机模块与电脑端需同版本配套升级，仅限授权与可信网络环境使用。
+由手机端与电脑端两部分组成：手机端通过 Zygisk 模块（KernelSU/Magisk 刷入，仅 arm64-v8a）注入轻量 Agent；电脑端 Host Daemon 提供存储、反汇编、索引与 100 项 MCP 工具，CLI 通过 pip 安装并经 `adh` 接入 MCP 客户端。能力覆盖加密与 TLS 明文观察、Java/JNI/Native Hook、内存读写与 DEX 脱壳、SO 重建、Capstone 反汇编、Unicorn ARM64 仿真等。README 要求仅限授权与可信局域网使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 100 项 MCP 工具，`--focused` 模式暴露 28 个高频核心工具
-- Java/`RegisterNatives`/Native `got`/`inline`/`vtable` 等多层 Hook
-- perf/eBPF uprobe 硬件观察点免 ptrace 监控，可选 QBDI 指令追踪
-- PC 侧内置 Unicorn ARM64 混合仿真与 vmp_* 静态分析工具
+- 手机 Zygisk 注入 + 电脑 Host 提供 100 项 MCP 工具
+- 支持 Java/JNI/Native Hook 与 TLS/加密 API 明文观察
+- 内置 Unicorn ARM64 仿真与 9 项 VMP 分析工具
+- 支持 `--focused` 模式暴露 28 个高频核心工具按需检索
 
 ## 适用场景
 
-- 让 AI 客户端调用 MCP 工具定位 App 中签名参数（如 X-Sign）的生成位置
-- 对目标 Android 应用做加密函数与 TLS 明文的运行时观察与证据核验
-- 对加固/VMP 保护代码进行静态反汇编与 Unicorn 仿真验证
+- 分析目标 App 中加密签名（如 X-Sign）的生成位置
+- 对加固 App 做内存脱壳与 SO 重建
+- 通过 AI Agent 对话式驱动运行时分析工作流
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `429a5518115e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2a0e9f2050a3` · [字段定义](../../DATASET.md)*

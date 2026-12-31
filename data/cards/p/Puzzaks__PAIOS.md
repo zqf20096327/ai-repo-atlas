@@ -2,9 +2,9 @@
 
 ⭐ 181 · Dart · Unlicense · 推送 2026-12-30 · [GitHub](https://github.com/Puzzaks/PAIOS) · [官网](https://puzzak.page) · 个人维护
 
-**安卓端 100% 离线运行 Gemini Nano 的私人 AI 界面**
+**Android 离线 AI 助手：Gemini Nano 与本地 GGUF 双引擎**
 
-一款 Flutter 构建的安卓应用，通过 Google AI Core/ML Kit GenAI Prompt API 在设备本地调用 Gemini Nano 进行推理，聊天、附件与提示词均留在手机上。提供多模型通道管理、思考模式、视觉输入、屏幕上下文、数字助理角色、RAG 工具链与远程 MCP 服务器接入；内置 OpenAI 兼容的局域网 HTTP 服务器（端口 11435）与自托管离线 Web UI。限制：设备端推理存在 256-token 输出上限与 25 秒生成窗口，需 Android 14+ 与 8GB+ RAM 等硬件条件。
+面向 Android 设备的本地 AI 助手应用，默认通过 Google AICore 运行 Gemini Nano，也可切换到 llama.cpp 运行本地 GGUF 模型（支持 Vulkan GPU 与实验性 NPU）。可作为系统数字助手，提供屏幕上下文、悬浮聊天气泡、M3x Mesh IPC 工具链、远程 MCP 接入，并能将手机开放为 OpenAI 兼容的局域网 API 服务器。在线功能（模型下载、云搜索等）默认关闭需手动开启。要求 Android 13+（GGUF）或 Android 14+ 8GB 内存（AICore）。通过 Google Play、GitHub Releases、F-Droid 仓库等渠道分发。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Unlicense |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 100% 设备端离线推理（Gemini Nano/Google AI Core），网络功能默认关闭
-- OpenAI 兼容局域网 API 服务器（/v1/chat/completions 等，SSE 流式）与自托管离线 Web UI
-- 数字助理角色、视觉输入与屏幕上下文读取
-- 远程 MCP 服务器接入与端上子代理流水线，6 种语言界面
+- 双引擎：Google AICore（Gemini Nano）与本地 GGUF（llama.cpp）
+- 本地 GGUF 支持 Vulkan GPU 层卸载与 KV cache 量化
+- 可开放为 OpenAI 兼容局域网 API（:11435）
+- 支持 6 种语言界面与 23 页离线文档浏览器
 
 ## 适用场景
 
-- 在无网络环境下进行私密本地 AI 对话
-- 把手机作为局域网内的本地 AI 服务器供其他客户端调用
-- 将应用设为系统数字助理并在任意应用上弹出聊天气泡
+- 在 Android 手机上 100% 离线运行大模型对话
+- 将手机设为系统数字助手并跨应用悬浮对话
+- 把手机作为局域网内 OpenAI 兼容 API 服务器
+- 在无锁定引导加载程序的设备上运行开源 GGUF 模型
 
 ## 场景标签
 
-`RAG` `聊天机器人` · 领域:对话与助手
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3:  A 100% offline, private, and powerful interface for Google's Gemini Nano
-> L33: - **100% Offline & Private by design**: Core AI inference runs 100% on-device with Gemini Nano (`Google AI Core`), 
-> L50: - **Local AI Server (OpenAI-Compatible LAN API)**:
+> L3:  A 100% offline, private, and powerful on-device AI assistant for Android
+> L31: PAIOS puts fast, private, **100% offline AI** in your pocket — with zero mandatory accounts or cloud lock-in. Run *
+> L35: - **Dual On-Device Engines — AI Core & Local GGUF (`v1.11.0`)**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `154a94afce18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8bb765448cee` · [字段定义](../../DATASET.md)*

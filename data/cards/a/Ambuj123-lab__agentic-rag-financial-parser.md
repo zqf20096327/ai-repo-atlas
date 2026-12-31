@@ -2,9 +2,9 @@
 
 ⭐ 112 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/Ambuj123-lab/agentic-rag-financial-parser) · [官网](https://agentic-rag-financial-parser.onrender.com/) · 个人维护
 
-**面向印度金融法律文档的 11 节点 Agentic RAG 问答系统**
+**面向个人用户的印度金融法律文档 Agentic RAG 问答应用**
 
-基于 LangGraph StateGraph 构建的自主 RAG 管线，解析并问答印度政府金融与法律文档（联邦预算、财政法案、税法、PF/养老金计划、RBI KYC、印度宪法等）。查询依次经过意图分类、6 路路由、双路向量检索（Jina MRL 嵌入 + Pinecone + Cohere 重排）、生成、幻觉防护与后处理等 11 个节点；含 MongoDB 会话存储、Redis 语义缓存、Langfuse 追踪。后端 FastAPI + React 19 前端，Docker 多阶段构建部署于 Render（512MB RAM 约束）。AGPL-3.0 许可。
+11 节点 LangGraph 状态机驱动的 RAG 系统，解析并查询印度政府金融与法律文档（Union Budget、税法、PF/养老金、RBI KYC、宪法等）。查询依次经过意图分类、安全拦截、模糊问题澄清、向量检索（Jina 256 维 MRL 嵌入 + Pinecone）、生成、幻觉校验等节点。提供 FastAPI 后端与 React 前端，SSE 流式输出，支持 WhatsApp 机器人接入。主分支按 Render 512MB RAM 约束精简，v2 分支加入并行检索与 Cohere 重排。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 11 节点 LangGraph 状态机：分类→路由→检索→重排→生成→幻觉防护
-- Jina MRL 256 维嵌入 + Pinecone（14,662 向量）+ Cohere 神经重排
-- Tavily 网络搜索兜底（需 HITL 用户许可）与 Gemini 工具调用获取实时行情
-- Redis 语义缓存（<100ms）+ pybreaker 熔断 + Langfuse 追踪
+- 11 节点 LangGraph 状态机：分类、路由、澄清、检索、生成、幻觉校验
+- 256 维 MRL 嵌入适配 512MB RAM 部署环境，14,662 条向量存于 Pinecone
+- LlamaParse/PyMuPDF 混合 PDF 解析，索引 20+ 印度政府法案
+- pybreaker 熔断 + Langfuse 追踪 + Redis 缓存与限流
 
 ## 适用场景
 
-- 查询印度预算、税法、养老金等政府文档获得带溯源的回答
-- 作为低内存（512MB）环境下生产级 Agentic RAG 的参考实现
-- 通过 WhatsApp 机器人进行实时金融文档问答
+- 查询印度税法、养老金、KYC 等政府文档的具体条款
+- 上传 PDF 并对其内容进行检索式问答
+- 作为 Agentic RAG 架构的部署参考实现
 
 ## 场景标签
 
-`文档问答` `RAG` `聊天机器人` · 领域:对话与助手
+`RAG` `文档问答` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L30: An **autonomous, 11-node Agentic RAG pipeline** that parses and queries complex Indian financial & legal documents 
-> L60: |**8. Generator**|LLM synthesis|Gemini 3.5 Flash Lite (primary) with `pybreaker` circuit breakers|
-> L61: |**9. HallucinationGuard**|Answer verification|LLM-as-Judge — advisory mode (appends disclaimer, doesn't block)|
+> L32: Unlike traditional RAG (retrieve → generate), this system employs an **agentic flow** where each query passes throu
+> L88:  FastAPI + Uvicorn
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `7337f5d90cff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `7a21705be630` · [字段定义](../../DATASET.md)*

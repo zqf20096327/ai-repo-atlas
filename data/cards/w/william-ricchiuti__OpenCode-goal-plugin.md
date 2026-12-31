@@ -2,9 +2,9 @@
 
 ⭐ 293 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/william-ricchiuti/OpenCode-goal-plugin) · [官网](https://www.npmjs.com/package/opencode-goal-plugin) · 个人维护
 
-**OpenCode 的 /goal 会话插件：无人值守推进目标并留证**
+**为 OpenCode 编码代理提供会话级 /goal 循环与独立完成校验的插件**
 
-为 OpenCode 提供的 /goal 命令插件：设定目标后由 agent 持续工作，直到报告完成声明、阻塞或触及设定的轮次/时间/ token /费用上限；可选开启独立校验器，以只读子会话复查完成声明。工程上采用原子写入、追加式生命周期账本与会话租约实现 fail-closed 持久化。注意：项目处于仅维护模式，OpenCode 2.2.1+ 已内置 /goal；插件在 2.2.1+ 上会接管同名命令，可通过改 commandName 并存。
+给 OpenCode（编码代理）添加 /goal 命令：给定目标后，代理每次停止即被送回继续工作，直到其报告完成并说明检查内容、报告阻塞原因，或触及轮次/时间/token/费用上限。目标状态持久化到项目 .opencode/goals/，带追加式事件日志与会话锁；可选 completionAudit 用第二个只读代理读取文件复核完成声明。仅维护模式（bug 与安全修复），OpenCode 2.2.1+ 已内置 /goal。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- fail-closed 持久化：原子写入、append-only 账本、按会话租约防多进程冲突
-- 可选独立校验器（completionAudit）：只读子会话复查完成声明，默认关闭
-- 可配置轮次、时间、token 与费用上限，支持多目标与有序序列
-- 同一核心适配 OpenCode 1 与 2，支持 Linux/macOS/Windows
+- 会话级 /goal 循环：代理停止即送回继续，支持 pause/resume/edit/sequence 等命令
+- 独立完成校验器（completionAudit）：第二个只读代理读取文件后决定是否关闭目标
+- turns/time/tokens/cost 四类上限，目标状态文件持久化并可崩溃后恢复
+- 一个核心兼容 OpenCode 1 与 2，通过 v2-bridge 翻译两代插件接口
 
 ## 适用场景
 
-- 让 OpenCode agent 无人值守完成长时间编码任务并要求给出核查证据
-- 为目标执行设置轮次/时间/成本硬上限
-- 需要独立审计 agent 完成声明的自动化流程
+- 让编码代理持续跑完修测试/迁移类任务直到达成目标
+- 多目标排队或后台/前台切换执行
+- 需要费用与 token 预算约束的无人值守代理任务
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7: A `/goal` command for OpenCode: set an objective, walk away, and the plugin keeps the agent working until it says th
-> L10: > **Maintenance only.** OpenCode ships its own `/goal` as of v2.2.1 (2026-10-29, #59437). On 2.2.1 and later, use t
-> L65: OpenCode installs npm plugins itself from your config, so there is nothing to `npm install`. Add the plugin **with 
+> L7: A plugin that adds a `/goal` command to OpenCode, a coding agent. You give it an objective. Each time the agent stop
+> L14: > **Maintenance only: bug and security fixes, no new features.** OpenCode has had its own `/goal` since v2.2.1 (202
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5b6163d37b17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `41dce5091f57` · [字段定义](../../DATASET.md)*

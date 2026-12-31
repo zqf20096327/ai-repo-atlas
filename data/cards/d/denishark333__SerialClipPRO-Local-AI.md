@@ -2,9 +2,9 @@
 
 ⭐ 127 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/denishark333/SerialClipPRO-Local-AI) · [官网](https://www.serialclip.pro/) · 个人维护
 
-**本地 AI 自动把长 VOD 切成竖版字幕短视频，供主播发布**
+**主播/创作者的本地 VOD 自动切条工具：AI 挑片段并生成竖版视频**
 
-面向主播/内容创作者的 Windows 桌面应用（FastAPI + React），读取 Twitch、YouTube、Kick 的 VOD 或本地视频，用 AI 找出亮点并渲染成 9:16 竖版剪辑，带动画字幕、AI 建议标题与发布文案。默认全部本地运行：选片用 Ollama，转录用 Whisper，渲染支持 NVIDIA/AMD/Intel 或 CPU；也可改用自有 API key（Gemini 等）、ChatGPT 账号或任意 OpenAI 兼容地址。提供播客人脸追踪取景、视频队列、手机浏览器远程操作。需 Windows 10/11 64 位，无显卡时处理明显变慢。
+Windows 桌面应用，将 Twitch、YouTube、Kick 的 VOD 及本地视频处理为竖版 9:16 短视频：AI 依评分挑选片段并给出字幕、标题、发布文案，支持播客分屏、人脸追踪取景、去静默的 Free Mode 与批量视频队列。AI 默认本地运行（Ollama + Whisper），也可换用 Gemini、ChatGPT 账号或任意 OpenAI 兼容地址；无显卡时可用无 AI 的 My segments 模式。通过安装包分发，安装器自动配置 FFmpeg、Node.js、Ollama 与 Whisper。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 本地选片（Ollama）与本地转录（Whisper），语音文本不出本机
-- 渲染支持 NVENC、AMD/AMF、QuickSync 或 CPU
-- 播客模式按人脸切换特写/分屏，Webcam 框可自动重找
-- My segments 模式无 AI，可跨最多 5 个视频拼接片段
+- 默认本地 AI：Ollama 选段 + Whisper 转写，语音文本不出本机
+- 可选 Gemini/ChatGPT/OpenAI 兼容地址作为选段 AI
+- GPU 渲染支持 NVIDIA NVENC、AMD AMF 与 Intel QuickSync
+- 手机扫码在浏览器中操作，处理仍在 PC 端完成
 
 ## 适用场景
 
-- 直播 VOD 太长没时间剪，让 AI 自动出候选竖版剪辑
-- 播客录像按说话人自动分屏/特写转竖版
-- 无外网账号订阅依赖，在本地批量跑剪辑队列
+- 直播 VOD 自动切成竖版短视频发 Shorts/Reels/TikTok
+- 播客录像按镜头与人脸自动切近景或分屏
+- 无直播的口播创作者用 Free Mode 生成带动画字幕的视频
 
 ## 场景标签
 
-`语音识别` `图像视频处理` · 领域:感知与多模态
+`AI 写作` `语音识别` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L18: Serial ClipPRO: local AI finds the best moments of your VODs and turns them into vertical clips with subtitles
 > L22: Long streams and no time to edit? Serial ClipPRO analyzes your VODs and prepares vertical clips while you are away 
-> L53: |**Local AI** (default)|Runs on your PC with Ollama. The speech text does not leave it.|
+> L55: |**Local AI** (default)|Runs on your PC with Ollama. The speech text does not leave it.|
+> L69: 2. Under **Components**, select the AI model according to the table above. The installer downloads and sets up ever
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `cab5564d82af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `9ec655a263fd` · [字段定义](../../DATASET.md)*

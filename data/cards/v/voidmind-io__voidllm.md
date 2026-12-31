@@ -2,16 +2,16 @@
 
 ⭐ 154 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/voidmind-io/voidllm) · [官网](https://voidllm.ai) · 组织维护
 
-**自托管 LLM 代理与网关：访问控制、用量追踪、PII 脱敏**
+**自托管 LLM 代理与 AI 网关：团队统一接入且不存任何提示词**
 
-用 Go 编写的自托管 LLM 代理，位于应用与各 LLM 提供商之间，提供 OpenAI 兼容接口。核心机制：零知识架构，不存储/记录任何 prompt 与响应内容，只记录元数据；内置 PII 匿名化、组织/团队/密钥四级 RBAC、速率限制与预算控制、多部署负载均衡与故障转移、MCP 网关与用量追踪。单个 Go 二进制即可运行，也提供 Docker 与 Helm 部署。采用 BSL 1.1 许可，Pro/Enterprise 功能按订阅收费，面向需要对 LLM 使用做合规治理的团队。
+部署在应用与模型提供商之间的自托管代理/网关，以单个 Go 二进制分发。应用通过 OpenAI 兼容 API 调用，网关完成密钥鉴权、org/team/user 层级 RBAC、速率与 token/成本预算、模型别名路由、多部署负载均衡与故障转移；仅记录元数据（谁调用、哪个模型、token 数、延迟），提示词与响应内容不落盘。另提供 PII 伪名化过滤器（beta）与 MCP 网关（含 WASM 沙箱内的 Code Mode）。限制：不支持 MCP SSE 传输；需要提示词日志的 hosted SaaS 场景明确不适用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 零知识代理：prompt/响应内容不落盘，仅记录元数据
-- org/team/user/key 四级 RBAC 与速率限制、token 预算
-- 多提供商路由：别名、负载均衡、自动故障转移
-- MCP 网关：外部 MCP 服务器代理、访问控制与 Code Mode（WASM 沙箱 JS 编排）
+- 零知识架构：不存储/记录任何提示词与响应内容，仅记录元数据
+- 虚拟密钥 + org/team/user/key 层级 RBAC 与速率、token/成本预算
+- 模型别名路由、4 策略负载均衡、自动故障转移与熔断
+- 内置 PII 伪名化过滤器（beta）与 MCP 网关 + Code Mode
 
 ## 适用场景
 
-- 团队统一管理多个 LLM 提供商的密钥、用量与预算
-- 合规要求不允许记录 prompt 内容的场景
-- 自托管 vLLM/Ollama 与托管提供商的统一控制面
-- 为 AI 编码代理提供 MCP 网关与工具访问控制
+- 给团队分发 LLM 访问而不外发提供商 API key
+- 切换或备份模型提供商时不改动各应用代码
+- 按 key/团队/组织追踪用量并控制预算
+- 对发送给提供商的内容做 PII 伪名化处理
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L13: **A privacy-first LLM proxy and AI gateway for teams that take control seriously.**
-> L15: VoidLLM is a self-hosted LLM proxy that sits between your applications and LLM providers - OpenAI, Anthropic, Azure
-> L25: > **Privacy-First by Design:** VoidLLM is a zero-knowledge LLM proxy - it never stores, logs, or persists any promp
+> L9: VoidLLM is a self-hosted LLM proxy and AI gateway between your applications and your providers: OpenAI, Anthropic, A
+> L31: > **Privacy-First by Design:** VoidLLM is a zero-knowledge LLM proxy - it never stores, logs, or persists any promp
+> L106: |Routing|Model aliases, load balancing (4 strategies), failover, circuit breakers|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `93531ee5fa27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9623bd0729eb` · [字段定义](../../DATASET.md)*

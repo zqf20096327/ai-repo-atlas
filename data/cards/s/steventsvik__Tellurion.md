@@ -2,9 +2,9 @@
 
 ⭐ 153 · Zig · MIT · 推送 2026-12-30 · [GitHub](https://github.com/steventsvik/Tellurion) · [官网](https://steventsvik.github.io/Tellurion/) · 个人维护
 
-**为开发者集中监视和管控多个 AI 编码代理的 macOS 终端**
+**macOS 上统一查看与管控多个编码 agent 的终端**
 
-基于 Ghostty 的 macOS 终端分支，面向同时运行多个 AI 编码代理的开发者：侧边栏实时显示各代理状态，内置代码编辑器跟随代理读写文件，每轮变更留快照可一键撤销，权限审批可通过手机应答。九个代理报告实时状态，另有常驻代理、定时任务、代理间协作、GitHub/Linear 收件箱、ARTEX 安全测试、本地模型聊天（Ollama）等功能。要求 Apple silicon 与 macOS 13+，MIT 许可，脚本安装。
+基于 Ghostty 的 macOS 原生终端，将 Claude Code、Codex 等命令行编码 agent 汇总到一个 Mission Control 界面，显示各项目里每个 agent 的当前任务与等待状态，可从侧边栏、通知或手机批准/拒绝操作。提供实时编辑器查看 agent 改动、按 git 仓库聚合的变更收件箱、GitHub/Linear 议题一键派发任务、安全测试、预算与规则限制等功能。要求 Apple silicon 与 macOS 13+，MIT 许可，无账号与遥测。
 
 ## 筛选速览
 
@@ -12,35 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `None` |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 代理实时状态：读取/编辑/思考/等待审批均可视化，支持逐轮撤销
-- 手机远程应答代理的权限请求与通知
-- 与本地 Ollama 模型聊天，ARTEX 安全测试可用本地模型
-- 常驻代理、定时任务、代理互相交接与评审循环
+- Mission Control 汇总各项目 agent 的任务、耗时与等待状态
+- 实时编辑器与代码地图展示 agent 正在读写的内容
+- 按仓库聚合变更收件箱：评论回传 agent、提交、开 PR、撤销回合
+- 支持预算上限、禁止规则、定时任务与手机端 Tailscale 访问
 
 ## 适用场景
 
-- 同时开多个 Claude Code/Codex 会话并集中监视进度
-- 在手机上审批代理的敏感操作
-- 定时或按 GitHub 事件自动启动代理任务
-- 用本地模型对自己的应用做安全测试
+- 同时在多个项目跑 Claude Code 和 Codex，统一查看进度
+- 从 GitHub/Linear 议题一键启动 agent 分支任务
+- 在本地 Mac 上对应用做安全测试并让 agent 修复
+- 离线时在本地模型上运行对话或 Codex
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L33: **Tellurion is a macOS terminal for developers who run several AI coding agents,
-> L42: Everything Ghostty does still works, and your Ghostty config works as-is. This fork tracks
-> L96:  Agent sidebar Live status for every agent in every tab
+> L1: Tellurion: the macOS terminal built for coding agents
+> L5:  Tellurion is a free macOS terminal that shows what Claude Code, Codex and your other agents are doing, live,
+> L96: They run unchanged, on your own accounts. Any other command-line tool runs too: underneath,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `1d1ac1904b4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `17f566fa1930` · [字段定义](../../DATASET.md)*

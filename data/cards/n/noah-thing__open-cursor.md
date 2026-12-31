@@ -2,9 +2,9 @@
 
 ⭐ 91 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/noah-thing/open-cursor) · [官网](https://opencursor.org) · 个人维护
 
-**开源 AI 代码编辑器，用你自己的 API key 或订阅运行**
+**用自有 API key 或本地模型运行的开源 AI 代码编辑器**
 
-基于 Code - OSS 的分支编辑器，内置 Agent（Agent/Plan/Debug/Ask 四模式与自主权限档位）、Tab 多行补全、Cmd+K 内联编辑、按 hunk/文件/全部撤销的 diff 审查与检查点恢复，代码库本地索引支持语义搜索，兼容 VS Code 扩展、主题与设置及 Cursor 项目规则。模型来源分四类：免费模型/密钥、Claude Code 等 CLI 订阅、本地模型（Ollama/LM Studio/自定义 OpenAI 兼容服务器）、API key；请求从本机直连提供方，无账号无中间服务器。macOS/Windows/Linux 提供安装脚本与安装包，也可从源码构建。
+基于 Code - OSS 的分支，内置 Agent、Tab 补全与 Cmd+K 内联编辑，界面布局沿用 Cursor 习惯，兼容 VS Code 扩展、主题与设置。特点在于模型接入方式：可指向自己的 API key、本机模型，或后台调用已登录的 Claude Code、Codex、Grok、Antigravity CLI 订阅，请求从本机直达提供商，无账号、无中间代理。提供 macOS/Windows/Linux 安装包与安装脚本，可从源码构建（需 Node 24），支持 WSL 远程连接。构建未签名，首次启动需额外放行。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 内置 Agent 四模式与自主权限档位（询问/白名单/Auto/完全访问）
-- 四种模型接入：免费模型、CLI 订阅、本地 Ollama/LM Studio、API key
-- 每次编辑生成 diff 可按 hunk/文件/全部撤销，消息即检查点可恢复
-- @ 引用文件/符号/git/lint/网页/图片，本地索引驱动语义搜索
+- Agent 四种模式（Agent/Plan/Debug/Ask）与分级自主权限、检查点恢复
+- Tab 补全支持 Codestral、Ollama 等本地 fill-in-middle 模型
+- 四种模型来源：免费模型、CLI 订阅、本地服务器、API key，密钥存于系统钥匙串
+- 本地代码库索引支持语义搜索，可配置 OpenAI/Gemini/Ollama/LM Studio/vLLM 等嵌入后端
 
 ## 适用场景
 
-- 在编辑器里用自己的 API key 或已登录的 CLI 订阅跑 coding agent
-- 用本地 Ollama 模型做 Tab 补全与代码库语义搜索
-- 从 Cursor 迁移项目，保留规则与操作习惯
-- 无中间代理服务器、请求直连模型提供方的开发环境
+- 不想通过中间服务器、用自己的 API key 或订阅使用 AI 代码编辑
+- 在本地或局域网运行模型做代码补全与 Agent 编辑
+- 迁移 Cursor 项目并复用现有 rules、skills 与 MCP 配置
+- 在 Windows 上通过 WSL 对 Linux 文件运行 Agent 与 CLI 工具
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  An AI code editor that runs on your own model, key or subscription.
 > L26: OpenCursor is a fork of Code - OSS with an agent, Tab completion and inline editing built in. It is laid out the wa
 > L28: What sets it apart is who you pay. Point it at an API key, a model running on your machine, or the Claude Code, Cod
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `b6d96f7a3928` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `df6f090ab6b2` · [字段定义](../../DATASET.md)*

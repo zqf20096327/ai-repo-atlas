@@ -2,9 +2,9 @@
 
 ⭐ 167 · Python · 推送 2026-12-29 · [GitHub](https://github.com/Coolgiserz/Awesome-Traffic-Prediction) · [官网](https://coolgiserz.github.io/Awesome-Traffic-Prediction/) · 个人维护 · 中文 README
 
-**交通预测研究资源清单：论文、数据集与教程汇总**
+**交通预测研究者用的论文与数据集知识库**
 
-面向交通预测研究者的资源聚合仓库：按年份与会议组织 2015 年以来的深度学习交通预测方法论文条目，附论文链接及部分官方/第三方代码与数据链接；另含综述、数据集、教程、工具包类资源章节。仓库还提供月度论文标题词云、高频术语图表与年度热点趋势对比等可视化，并维护中文版 README，用于跟踪领域文献与研究热点。
+面向交通预测/时序时空建模研究者的知识库清单：收录综述、里程碑论文与按年份组织的论文库，每条附任务类型、方法标签、代码实现与数据集链接；提供按缩写、作者、方法、数据集检索的论文库，以及按信号、空间单元、采样间隔比较的数据集基准矩阵，并给出复现 DCRNN 等结果的入口路径。含中英文两个版本。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按年份与会议组织交通预测论文清单，附论文/代码/数据链接
-- 收录综述、数据集、教程与工具包等资源分类
-- 提供月度词云、高频术语与年度热点趋势可视化
-- 提供中文版 README
+- 按年份组织的论文库，附任务、方法标签与官方/非官方代码链接
+- 数据集基准矩阵：按信号、空间单元与采样间隔比较来源
+- 地标论文按时间线梳理（网格模型→图学习→预训练）
 
 ## 适用场景
 
-- 入门交通预测领域时系统查找经典论文与综述
-- 为研究选题查看年度热点趋势与高频术语
-- 查找论文对应的开源实现代码与数据集
+- 入门交通预测领域，按地标论文路径系统阅读
+- 为实验挑选合适数据集并对比基准协议
+- 查找某篇模型论文的代码实现以复现结果
 
 ## 场景标签
 
@@ -37,8 +36,9 @@
 
 ## 证据(README 行号)
 
-> L8: This repository contains useful resources for traffic prediction, including popular papers, datasets, tutorials, too
-> L30: ## 0x00 Papers
+> L9: Explore traffic prediction papers, datasets, implementations and evaluation protocols.
+> L22: ## 0x00 Papers
+> L45: |Year|Paper|Task|Method Tags|Code|Note|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6301bc78e0ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e451fc1b1c9f` · [字段定义](../../DATASET.md)*

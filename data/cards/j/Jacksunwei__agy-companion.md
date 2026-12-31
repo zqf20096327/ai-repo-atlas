@@ -1,10 +1,10 @@
 # Jacksunwei/agy-companion
 
-⭐ 106 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Jacksunwei/agy-companion) · [官网](https://jacksunwei.github.io/agy-companion/) · 个人维护
+⭐ 106 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Jacksunwei/agy-companion) · [官网](https://jacksunwei.github.io/agy-companion/) · 个人维护 · 中文 README
 
-**为 Google Antigravity 接入自有模型账号的本地插件，附用量与成本跟踪**
+**为 Google Antigravity 接入自有模型账号的本地插件，含配额与成本追踪**
 
-本地 Rust 插件，向 Google Antigravity 原生模型选择器注入用户自有账号：ChatGPT Codex（浏览器 OAuth 一键登录）、OpenCode Go、Ollama Cloud、OpenRouter、Gemini API 与本地 Ollama 守护进程，并提供 /lead-worker 技能与 provider_status MCP 做配额检查、并行 Worker 派发。本地记录 token、缓存命中率与名义成本（SQLite，7d/30d），不保留 prompt/补全文本。经 npx/uvx 安装预编译二进制，单静态可执行文件，支持 macOS/Linux/Windows。
+本地 Rust 插件，将用户已有的 ChatGPT (OpenAI Codex)、Ollama Cloud、Local Ollama、OpenRouter、OpenCode Go 与 Gemini API 账号接入 Google Antigravity 原生模型选择器。提供 /lead-worker 技能与 provider_status MCP 做派发前配额检查，实时追踪上下文占用、prompt-cache 命中率、token 量与名义成本（本地 SQLite 存储 7/30 天历史）。以单一静态可执行文件分发，覆盖 macOS/Linux/Windows，凭据存于本机 0600 权限文件，不保留 prompt 与响应文本。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 将自有订阅账号注入 Antigravity 原生模型选择器，单向设计不外泄内置模型
-- /lead-worker 技能与 provider_status MCP 做实时配额检查与并行任务派发
-- 本地 SQLite 记录 token、prompt-cache 命中率与名义成本，7d/30d 分解
-- 本地 sidecar 仅绑定 127.0.0.1，凭证存 0600 文件
+- 将多类外部模型账号接入 Antigravity 原生模型选择器
+- 实时配额、token、缓存命中与名义成本追踪（本地 SQLite）
+- /lead-worker 技能支持派发前配额检查与并行 Worker 会话
+- 本地 sidecar 仅绑定 127.0.0.1，零内容留存
 
 ## 适用场景
 
-- 在 Antigravity 中直接使用已有的 ChatGPT/OpenRouter 订阅额度
-- 接入本地 Ollama 模型并追踪用量
-- 派发编码任务前先检查各 provider 剩余额度
+- 在 Antigravity 中复用已有的 ChatGPT 或 Gemini 订阅额度
+- 通过 agyc 命令行或 Web UI 选择已接入的模型
+- 派发编码任务前检查各 provider 实时配额
+- 追踪各 provider/项目/模型的 token 用量与成本
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  A lightweight, local Rust plugin that makes Google Antigravity (<code>agy</code>) go further — more models, longer 
-> L63: - **Brings subscriptions *in*, never extracts Antigravity *out*** — Routes your own accounts (ChatGPT, Ollama, Open
-> L100: 3. **Connect a provider** — Sign in with **ChatGPT** or paste an API key for **OpenCode Go**, **Ollama Cloud**, **
+> L104: - **Strictly validated Antigravity plugin** — Passes `agy plugin validate --strict` and integrates cleanly through
+> L142: 3. **Connect a provider** — Sign in with **ChatGPT** or paste an API key for **OpenCode Go**, **Ollama Cloud**, **
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `05ddd5a8d049` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `37994ab22817` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # condrdev/condr
 
-⭐ 110 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/condrdev/condr) · [官网](https://condr.dev) · 组织维护 · 中文 README
+⭐ 110 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/condrdev/condr) · [官网](https://condr.dev) · 组织维护
 
-**多编码 agent 的统一终端工作区：本地远程一个窗口管理**
+**多编码 Agent 统一窗口工作台：断线可续接**
 
-Condr 是用于同时运行多个编码 agent 并管理其终端的工作区应用。Server 后台进程承载终端与 agent 状态，断开窗口或网络后任务继续运行，可随时重连恢复；Client 为 Rust 编写的原生桌面端，一个窗口连接并管理多台 Server。支持 SSH、P2P NAT 穿透、直连三种远程方式，内嵌 git worktree 管理、agent 间任务分发与状态栏通知，并提供 iOS/Android 移动端管理应用。桌面版支持 macOS/Windows/Linux，另有 Headless Server 命令行安装。
+由 Server（后台托管终端进程与 agent 状态）与 Client（原生桌面应用）两部分构成的应用：在单窗口中并排运行 Claude Code、Codex 及任意命令行程序，支持本地与远程。提供会话保持（关窗/断网后任务继续）、SSH/P2P/直连三种远程接入、agent 状态侧边栏、git worktree 隔离、基于 Ghostty 终端核心的真终端、手机端 App 配对管理，agent 也可驱动 Condr 自建窗格并互派任务。Rust 原生实现，无 Electron。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Condr 是用于同时运行多个编码 agent 并管理其终端的工作区应�
 
 ## 能力要点
 
-- Server/Client 分离：后台常驻，断线后任务继续并可重连恢复
-- 内置 SSH、零配置 P2P NAT 穿透与直连三种远程接入方式
-- 每个 agent 独立 git worktree，自动复制忽略文件并运行 setup
-- 移动端 App 可远程查看和回复任意终端面板
+- Server/Client 架构：关闭窗口或断网后 agent 与长任务持续运行
+- SSH、Direct 与零配置 P2P（NAT 穿透）三种远程接入方式
+- 每个 agent 独立 git worktree，含 ignored 文件复制与清理
+- 基于 Ghostty libghostty-vt 的原生终端，Rust 编写无 Electron
 
 ## 适用场景
 
-- 在远程服务器上运行长时间编码任务，本地断开不中断
-- 一个窗口同时管理本地和远程的多个 agent 终端
-- 让多个 agent 分工协作并互相传递任务
+- 在一个窗口同时管理本地与远程的多个编码 agent
+- 笔记本合盖或断网后任务继续，回来接着用
+- 手机上查看 agent 进展、回复权限请求
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L18: Condr is a lightweight app built for running many agents together and managing their terminals. Run Claude Code, Co
 > L22: - **Server**: a service that stays running in the background. It hosts every terminal process and every agent's sta
-> L23: - **Client**: a fast, native desktop app. It's a view you can attach at any time, and it connects to and manages se
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8da7e1a96121` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d6726440fe01` · [字段定义](../../DATASET.md)*

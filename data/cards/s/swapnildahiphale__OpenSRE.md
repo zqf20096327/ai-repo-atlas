@@ -2,9 +2,9 @@
 
 ⭐ 193 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/swapnildahiphale/OpenSRE) · [官网](https://opensre.in) · 个人维护
 
-**自托管 AI SRE agent：自动调查生产事故并沉淀记忆**
+**自托管 AI SRE 代理：自动调查生产事故并记忆历史**
 
-开源 AI SRE 平台，自动调查生产事故、定位根因，并从每次调查中学习。核心机制包括：episodic memory 记忆过往事故与修复方案，Neo4j 知识图谱维护服务依赖与影响面（blast radius），51 个面向 Datadog、Grafana、PagerDuty、Elasticsearch、Kubernetes、AWS 等工具的技能。默认直连 Anthropic，经可选 LiteLLM 代理支持多 provider。通过 Docker Compose（make dev）启动 Postgres、Neo4j、agent 与 Web 控制台，支持 Slack 与 Teams 机器人、Entra SSO 登录。本地 dev 模式为明文 HTTP、无沙箱隔离，仅限 localhost 使用。
+OpenSRE 是一个开源 AI SRE 代理平台，自动调查生产事故、定位根因，并从每次调查中学习。核心机制包括情景记忆（记录过往事故与解决方案）、Neo4j 知识图谱（服务依赖与爆炸半径分析）以及 51 个生产技能（对接 Datadog、Grafana、PagerDuty、Kubernetes、AWS 等工具）。默认直连 Anthropic，可通过可选 LiteLLM 代理切换其他提供方；提供 Web 控制台、Slack 与 Teams 集成、Entra SSO 登录。本地开发模式为明文 HTTP 且无沙箱隔离，README 明确提示仅限 localhost 使用，对外暴露前需按安全清单加固。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 51 个生产技能覆盖 Datadog/Grafana/PagerDuty/K8s/AWS 等工具
-- Neo4j episodic memory：调查中途检索过往解决方案
-- Web 控制台、Slack 与 Teams 集成、Entra SSO
-- Claude Agent SDK 编排 root investigator 与 specialist subagents
+- 51 个生产技能对接 Datadog、Grafana、PagerDuty、Elasticsearch、Kubernetes、AWS 等
+- Neo4j 情景记忆与知识图谱：检索过往解决方案并分析服务依赖与爆炸半径
+- Web 控制台、Slack/Teams 集成与 Entra SSO 登录
+- EKS/Kind 环境下通过 otel-demo 故障注入做端到端调查测试
 
 ## 适用场景
 
-- 凌晨告警触发时自动调查生产事故、给出根因
-- 基于服务依赖图谱评估故障影响面
-- 在 Slack/Teams 中直接发起事故调查
-- 用 Kind 或 EKS 上的 otel-demo 做故障注入端到端测试
+- 生产事故自动调查与根因定位
+- 从 Slack 或 Teams 直接触发事故调查
+- 复用历史事故记忆中的处置方案
+- 在 Kubernetes 集群中做故障注入诊断演练
 
 ## 场景标签
 
- · 领域:DevOps/SRE 运维自动化
+`知识图谱` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: OpenSRE is an open-source AI SRE agent that automatically investigates production incidents, finds root causes, and
-> L62: |**51 Production Skills**|Elasticsearch, Datadog, Grafana, PagerDuty, K8s, AWS, Jenkins, Argo CD, and more|
+> L48: Requires **Docker Desktop** (or equivalent) running. `make dev` creates the external data volumes if they are missi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `58c8e9fe0913` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8bd6ace1ef2c` · [字段定义](../../DATASET.md)*

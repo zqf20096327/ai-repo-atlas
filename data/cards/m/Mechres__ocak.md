@@ -2,9 +2,9 @@
 
 ⭐ 149 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Mechres/ocak) · [官网](https://ocak.mechres.dev/) · 个人维护
 
-**本地 LLM 推理引擎与兼容服务器：消费级 GPU 上运行 GGUF 模型**
+**消费级 GPU 上从零实现的 Rust LLM 推理引擎与 API 服务器**
 
-用 Rust 从零实现的 LLM 推理引擎与 API 服务器，通过自研 Vulkan 计算内核在 GPU 上运行 GGUF 模型（可选 HIP 后端，x86-64 CPU 回退），不依赖 CUDA/ROCm/llama.cpp。提供 OpenAI 与 Anthropic 兼容 API、内置 Web UI、模型下载页、Prometheus 指标与持续批处理。原生支持 50 种模型架构（0.6B 到 95B），含推测解码与 KV 缓存量化以在 12 GB 显卡上运行大 MoE 模型并支持长上下文。提供 Linux/Windows 预编译二进制、Nix flake 与源码构建。
+用 Rust 从零编写的 GGUF 模型推理引擎与 API 服务器：通过自带 Vulkan 计算内核（130+ GLSL shader）在 GPU 上运行模型，提供可选 HIP 后端与 x86-64 CPU 回退，构建与运行不依赖 CUDA/ROCm/llama.cpp。对外提供 OpenAI 与 Anthropic 兼容 API，支持投机解码、KV 量化长上下文、MoE 专家显存预算、连续批处理、内置 Web UI 与模型下载。支持 50 种架构、0.6B 到 95B 模型，覆盖 Linux/Windows，AMD/NVIDIA/Intel 普通显卡可运行，Codex 所需的 Responses API 不支持。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自研 130+ GLSL Vulkan 计算着色器，可选 HIP 后端与 CPU 回退
-- 提供 OpenAI/Anthropic 兼容 API、工具调用、JSON 模式与 Web UI
-- 原生支持 50 种架构，含推测解码（NextN MTP、DFlash、prompt-lookup）与 KV 缓存量化
-- MoE 专家自动显存预算与溢出到主机内存，支持超显存模型
+- 自带 Vulkan 计算内核，无需 CUDA/ROCm/llama.cpp 构建或运行
+- 提供 OpenAI/Anthropic 兼容 API，含流式、工具调用、JSON 模式与 Prometheus 指标
+- 支持投机解码（MTP 草稿头、DFlash、prompt-lookup）与最长 531k KV 上下文
+- 50 种模型架构，支持图像/音频输入与语音输出
 
 ## 适用场景
 
 - 在 AMD/NVIDIA/Intel 消费级显卡上本地运行 GGUF 模型
-- 把本地模型接入 OpenAI 兼容客户端或编码 agent
-- 在 12 GB 显存显卡上运行大于显存的 MoE 模型与长上下文
+- 为 Claude Code、OpenCode 等编码 agent 接入本地模型
+- 通过 OpenAI 兼容端点给 Open WebUI 等客户端提供本地推理服务
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `36f679af695e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `dd86e79ff69b` · [字段定义](../../DATASET.md)*

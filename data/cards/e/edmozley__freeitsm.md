@@ -2,9 +2,9 @@
 
 ⭐ 156 · PHP · MIT · 推送 2026-12-30 · [GitHub](https://github.com/edmozley/freeitsm) · [官网](https://freeitsm.co.uk) · 个人维护
 
-**自托管免费 ITSM 平台：工单/资产/知识库等 32 模块，AI 功能自带**
+**自托管免费开源 ITSM 平台，内置 BYOK 的 AI 功能**
 
-基于 PHP + MySQL 的自托管 IT 服务管理平台，包含工单、资产、知识库、变更、问题、任务、CMDB、工作流、LMS 等 32 个模块及最终用户自助门户。AI 功能以自带密钥（Anthropic/OpenAI/OpenRouter/Azure OpenAI）或本地模型端点（Ollama/LM Studio/vLLM 等兼容端点）方式接入，涵盖回复清理、知识问答、表单生成、课程编写、RCA 草拟；内置 AI 调用日志、Trust Center 与 AI 透明度页面。支持 Docker 或 WAMP/XAMPP/LAMP 手动安装。
+基于 PHP + MySQL 的 32 模块 ITSM 平台，覆盖工单、资产、知识库、变更、问题、任务、CMDB、工作流、LMS 及自助服务门户，通过 Docker 或 WAMP/XAMPP/LAMP 部署，数据留在自有服务器。AI 功能采取自带密钥模式（Anthropic、OpenAI、OpenRouter、Azure OpenAI）或本地模型服务器（Ollama、LM Studio、vLLM、任何 OpenAI 兼容端点），无云端回退；提供 AI 活动审计日志（含 CSV 导出与 SIEM 可选文件）、Trust Center 审计信息页面与 AI 使用透明度提示。许可证为 MIT，无按席位收费。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 32 个集成模块：工单、资产、CMDB、工作流、LMS 等，含自助门户
-- AI 功能自带：按 BYOK 或本地模型端点接入，记录每次 AI 调用并可导出 CSV/SIEM
-- 多渠道转工单：Email、WhatsApp、Telegram、Slack、Teams、Mattermost、可嵌入网页聊天
-- MIT 许可、无按席位收费、数据保留在自有服务器
+- 32 个集成模块：工单、资产、CMDB、知识库、工作流、LMS 等
+- AI 功能自带密钥或本地模型端点（Ollama/LM Studio/vLLM），无云端回退
+- AI 活动审计日志：每次调用的模型、用户、token 与结果，CSV 导出及可选 SIEM 输出
+- MIT 许可、无按席位费用，Docker 一键部署
 
 ## 适用场景
 
-- IT 团队自托管管理工单、资产与变更流程
-- 为最终用户提供自助门户与多渠道报障入口
-- 在自有模型服务器上运行 AI 辅助功能并审计每次调用
+- 企业内部自托管 IT 服务台与工单管理
+- 用自有 LLM 密钥为工单回复、知识问答、RCA 起草提供 AI 辅助
+- 需要满足审计要求的 AI 使用记录与透明度披露
+- 无公司邮箱的员工也能使用的自助服务门户
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9d4f49be82ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `69ee09a3b918` · [字段定义](../../DATASET.md)*

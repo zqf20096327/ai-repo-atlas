@@ -2,9 +2,9 @@
 
 ⭐ 138 · Ruby · MIT · 推送 2026-12-30 · [GitHub](https://github.com/r-uby-dev/llm) · 个人维护
 
-**Ruby 系统程序员的 agent 运行时：纯标准库可运行**
+**面向系统程序员的 Ruby agentic 运行时**
 
-面向 Ruby 开发者的 LLM agent 运行时，默认仅依赖 Ruby 标准库，可选扩展 ActiveRecord/Sequel 持久化、curses 控制台界面与自定义 tracer/compactor。核心机制包括管理工具循环的 LLM::Agent（带重试与工具调用预算）、工具调用拦截（LLM::Intercept）、进程级中断（LLM.interrupt）、agent 崩溃恢复、Ractor/Thread/Fiber 等可一行切换的并发抽象，以及内置 eval 框架与 CLI。要求 Ruby4+ 与 JSON v3，通过 gem 安装。
+以 Ruby 标准库为默认依赖的 agent 运行时，提供 LLM::Agent 工具循环管理（重试与工具调用预算）、异常就地回报、中断恢复（LLM.interrupt）、文件系统记忆持久化、上下文压缩器与追踪器扩展点，以及流式输出接口。并发/并行工具执行可在 Ractor、Kernel.fork、Thread、Fiber、Async 间一行切换。内置 eval 评测框架与 CLI runner，按需加载内置工具（如 git 工具集），支持 MCP 与 A2A 工具接入，声明支持 14+ 提供商。需 Ruby4+ 与 JSON v3。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- LLM::Agent 管理工具循环，含 retry 预算与工具调用预算
-- 并发抽象一行切换：Ractor、Kernel.fork、Thread、Fiber、Async
-- 内置 eval 框架与 CLI runner，输出 text/json 报告
-- 工具调用可经 LLM::Intercept 重写或拒绝，覆盖 MCP/A2A 工具
+- 工具循环内建重试预算、工具调用预算与异常就地回报机制
+- 并发/并行工具执行可在 Ractor/Kernel.fork/Thread/Fiber/Async 间一行切换
+- 内建 eval 框架与 runner，输出文本与 JSON 报告
+- 支持 MCP、A2A 及提供商 server-side 工具，默认仅依赖 Ruby 标准库
 
 ## 适用场景
 
-- 用 Ruby 构建 agent 应用并自定义工具
-- 对 agent 编写 eval 评分测试
-- 接入远程 MCP 服务器扩展 agent 能力
-- 需要进程级中断与断电恢复的长时运行 agent
+- 用 Ruby 编写带工具循环与预算控制的 agent
+- 为 agent 编写 eval 评分并生成分析报告
+- 通过 MCP/A2A 接入远程工具服务
+- 在 Rack/Rails 应用中嵌入 agent 能力
 
 ## 场景标签
 
-`Agent 框架` `模型评测` · 领域:Agent 开发
+`模型评测` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L17: > An agentic runtime for system programmers - in Ruby.
-> L47: 14+ providers.
 > L74: The
+> L125: An eval is like a unit test but for your agent. The runtime
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9d280371c0cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `efaf1e87fb1d` · [字段定义](../../DATASET.md)*

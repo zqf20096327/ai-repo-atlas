@@ -2,9 +2,9 @@
 
 ⭐ 267 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/ahtx/kindi) · [官网](https://amirhusain.com/software/kindi/) · 个人维护
 
-**面向低端 GPU 的本地 LLM 软件推理引擎，提供 OpenAI 兼容 API**
+**低成本 GPU 上的 LLM 本地推理引擎，提供 OpenAI 兼容 API**
 
-在现有 NVIDIA/AMD/Intel Arc 显卡及纯 x86-64 CPU 上运行语言模型的推理引擎，从 1 GB 显存的 Kepler 卡到 RTX 50 系列均可运行。提供 OpenAI 兼容 API，支持工具调用、思考模式、prompt 缓存、图像输入、4-bit KV 缓存与自适应专家缓存。通过一键脚本安装，自动检测显卡并选择模型，在 localhost 启动服务；README 大量给出与 llama.cpp 的同卡对比测速表。AGPL-3.0 许可，另提供商业许可。
+Kindi 是一个软件 LLM 推理引擎，在既有 GPU（从 1 GB Quadro K420 到 RTX 50 系列、Radeon 集显）及 x86-64 CPU 上运行 Qwen、DeepSeek、Llama、Gemma 等模型。提供 OpenAI 兼容 API（端口 8093），支持工具调用、思考模式、prompt cache、图像输入、4-bit KV cache 与自适应专家缓存。Linux/Windows 通过脚本一键安装，安装器自动检测显卡并下载匹配模型；面向想在现有硬件上本地部署 LLM 的用户。吞吐数字均与 llama.cpp 在同卡同文件同上下文条件下对比给出。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OpenAI 兼容 API，支持工具调用、思考模式与 prompt 缓存
-- 支持从 1 GB 显存 Kepler 卡到 RTX 50 系列、AMD 集成显卡及无 GPU 的 x86-64 CPU
-- 4-bit KV 缓存与自适应专家缓存扩展同卡可用上下文
-- Qwen、DeepSeek、Llama、Gemma 等模型 + 图像输入（1.3 新增）
+- 提供 OpenAI 兼容 API，支持工具调用、思考模式与图像输入
+- 支持 NVIDIA、AMD（Vulkan）、Intel Arc 及无 GPU 的 x86-64 CPU 运行
+- 4-bit KV cache 与自适应专家缓存扩展低显存卡上的可用上下文
+- Linux/Windows 各提供一行命令安装脚本，自动选卡配模型
 
 ## 适用场景
 
-- 在低端或旧款 GPU 上本地运行大模型推理服务
-- 为 Open WebUI、Jan 或编码 agent 提供本地 API 后端
-- 在无 GPU 的 CPU 环境下运行量化模型
+- 在旧显卡或集显上本地运行大语言模型
+- 把 Open WebUI、Jan 或编码 agent 指向本地 OpenAI 兼容端点
+- 在 MoE 模型显存放不下时用系统内存放置专家权重
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L9: Kindi runs language models on the GPU you already have, from a 1 GB Quadro K420 to the RTX 50 series,
+> L3: # Kindi 1.3.7: the world's fastest software inference engine for low-cost GPUs
 > L11: It serves an OpenAI-compatible API with tool calls, a thinking mode, a prompt cache and, new in 1.3, image input.
 > L28: The installer finds your card, picks a model that fits, checks the download, runs `kindi verify` and starts the
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `546bcd64ac02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `029b28c05fd4` · [字段定义](../../DATASET.md)*

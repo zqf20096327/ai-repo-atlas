@@ -1,10 +1,10 @@
 # BradPerbs/acestes-agent
 
-⭐ 86 · JavaScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/BradPerbs/acestes-agent) · [官网](https://tryacestes.com) · 个人维护 · 中文 README
+⭐ 86 · JavaScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/BradPerbs/acestes-agent) · [官网](https://tryacestes.com) · 组织维护
 
-**面向开发者与运维的桌面 agent 工作台，统一管理多个编码 agent**
+**连接多种编程代理的桌面多代理工作台：统一终端、审批与协作**
 
-基于 CloudTerm 1.4.3 fork 的桌面 agent 工作台，把本机已安装并登录的编码 agent（Claude Code、Codex、Cursor 等）收拢到统一界面与审批流程中。提供 SSH/SFTP/串行终端、UI Automation 桌面操作、多 agent 并行的 Octopus 模式、经 Tailscale/LAN 的设备队列调度、Telegram/Discord/Slack/Matrix 远程通道，以及分级自治与命令审批等防护机制。运行依赖至少一个已安装的 runtime；源码构建需 Node.js 22+。
+一个运行在本地（Windows/macOS/Linux）或云端的代理桌面工作台：将已安装并登录的编程代理（Claude Code、Codex、Grok 等 15+ 运行时）收拢到统一界面与审批流下。功能包括多代理群聊协作、依赖链任务看板、并行工作台、SSH/SFTP 终端、本地记忆（MiniLM via ONNX）、桌面 UI Automation 与 Playwright 浏览器操作、语音输入（Whisper/Parakeet）、188+ 连接器与 MCP 注册表检索。支持本地 Docker 沙箱及 Spaceyard/Microsandbox/Judge0 执行后端。fair-code 许可，需至少一个已有运行时账户。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 驱动本机已装的多个编码 agent，统一审批流与多账号用量计量
-- Octopus 模式向专职 agent 并行下发提示词，后台标签页运行
-- 原生桌面 computer use（UI Automation + 视觉）与真实终端
-- 自治分级与审批卡片，密钥经 OS keychain 加密并以占位符引用
+- 多代理群聊：@提及、任务移交、依赖链任务看板与一键审批
+- 支持 15+ 运行时（Claude Code/Codex/Grok/Ollama/OpenRouter 等），多账户与用量计量
+- 原生 computer use（UI Automation）+ Playwright 浏览器自动化 + 语音交互
+- 三种可选沙箱执行后端（Spaceyard/Microsandbox/Judge0）与本地 Docker 沙箱
 
 ## 适用场景
 
-- 在一台桌面机上同时管理多个 AI 编码 agent 与账号额度
-- 通过 SSH/远程桌面让 agent 在多台设备与服务器上执行运维任务
-- 用手机经 Telegram/Discord 审批和查看 agent 的执行状态
+- 用统一界面管理我机器上已安装的多个编程代理并集中审批
+- 让多个专项代理群聊协作完成调查、修复与验证
+- 通过 Telegram/Discord/Slack 远程控制桌面代理并批准命令
+- 跨多台 PC 组成代理机群分发任务
 
 ## 场景标签
 
-`GUI 自动化` `编码 Agent` · 领域:效率与自动化
+`编码 Agent` `浏览器自动化` `GUI 自动化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L6:  An agentic desktop workspace for code, servers, computer use, and IT operations.
-> L91: Acestes drives the coding agents already installed and signed in on your machine, keeping their native tools behind
-> L106: |**Local models**|LM Studio, Ollama, vLLM, or any OpenAI-compatible server|
+> L30: - **Acestes Desktop (Free, fair-code):** Runs locally on Windows, macOS, and Linux using the AI subscriptions, API 
+> L140: Acestes drives the coding agents already installed and signed in on your machine, keeping their native tools behin
+> L157: |Ollama and local models &nbsp;&nbsp;**Local models**|LM Studio, Ollama, vLLM, or any OpenAI-compatible server|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `8ca89e1da980` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `71e0dc9edf84` · [字段定义](../../DATASET.md)*

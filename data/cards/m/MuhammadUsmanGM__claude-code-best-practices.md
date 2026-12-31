@@ -2,9 +2,9 @@
 
 ⭐ 125 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/MuhammadUsmanGM/claude-code-best-practices) · [官网](https://muhammadusmangm.github.io/claude-code-best-practices/) · 个人维护
 
-**为 Claude Code 开发者提供的最佳实践手册与配置模板集**
+**面向 Claude Code 开发者的最佳实践手册与配置模板集**
 
-面向在真实项目中使用 Claude Code 的开发者的社区手册（MIT 许可，v2.0.0）。内容覆盖：安装登录入门、CLAUDE.md 编写与 11 类技术栈模板、权限模式与调试/测试/迁移工作流、MCP 服务器搭建、多智能体与 CI 自动化、成本与性能优化、安全实践（prompt injection、插件审查）。附带可运行工具：CLAUDE.md 生成器/检查器、成本估算器、基准测试框架、插件与示例技能。无自身安装运行流程，以手册与模板集合形式使用。
+以 wiki 形式组织的社区手册，供在真实项目中使用 Claude Code 的开发者查阅：覆盖安装与认证入门、CLAUDE.md 编写指南、权限模式、调试与测试工作流、MCP 服务器配置、多 Agent 模式、成本管理等主题；按 Django/Laravel/React/Go/Rust 等技术栈提供入门套件（starter kits）、十余种 CLAUDE.md 模板，并附带 CLAUDE.md 生成器、设置审计评分脚本、成本估算器、基准测试工具与可用插件。MIT 许可，由个人维护。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 8 种技术栈 starter kit（Django/React/Go/Rust 等）与配套 slash commands
-- 11 类项目的 CLAUDE.md 模板与生成/校验工具
-- 覆盖 MCP、Hooks、多智能体、CI、企业治理等进阶用法
-- 包含成本管理、模型选择决策树与安全 playbook
+- 按 8 种技术栈提供 starter kits 与约定
+- 十余种 CLAUDE.md 模板与自定义 skill/plugin 示例
+- 附带生成器、审计评分、成本估算等 shell 工具
+- 覆盖权限模式、MCP、多 Agent 与成本优化主题
 
 ## 适用场景
 
-- 为新仓库配置 Claude Code 的 CLAUDE.md、hooks 与权限
-- 在大型项目中约束指令作用域并优化 token 成本
-- 搭建只读自动 PR 审查与 CI 管道
-- 排查 Claude Code 使用中的常见问题与反模式
+- 为新仓库挑选并套用对应技术栈的 starter kit
+- 参照指南编写和审计项目的 CLAUDE.md 配置
+- 团队制定 Claude Code 权限与安全治理规范
+- 监控和优化 Claude Code 用量与 token 成本
 
 ## 场景标签
 
-`编码 Agent` `教程课程` · 领域:编码与开发
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: A community handbook for developers using Claude Code on real projects.
 > L41: For instructions alone, browse the template collection.
-> L50: |Getting Started|Installation, authentication, first run, and basic CLI usage|
+> L130: |CLAUDE.md Generator|Interactive shell script that generates a CLAUDE.md without overwriting existing files|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ff83aa74be74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3e5827739e84` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 117 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yuzhiqiang1993/antigravity-studio) · [官网](https://yuzhiqiang1993.github.io/antigravity-studio/) · 个人维护 · 中文 README
 
-**Antigravity 本地桌面工具：账号/会话管理与外部模型接入**
+**为 Google Antigravity 四类客户端提供本地网关与 BYOK 模型接入的桌面应用**
 
-面向 Antigravity 用户（App/IDE/CLI/VS Code 扩展）的本地桌面应用，功能覆盖账号保管与隔离浏览器绑定、多账号配额追踪与自动切换、本地网关（127.0.0.1:8321）将外部模型接入原生 Antigravity 模型选择器、用量统计与日志、Composer HUD、主题商店、跨设备备份与可选端到端加密同步。提供 studioctl CLI 与 SKILL.md/MCP 供 AI 助手代为安装与诊断。本地运行，无中继服务器。提供 macOS/Windows/Linux 安装包与 10 种 UI 语言。
+本地运行的 Go 原生桌面网关，为 Antigravity App/IDE/CLI/VS Code 四类客户端提供 127.0.0.1 回环代理：将 OpenAI、Anthropic、Gemini、DeepSeek、Ollama 等 34 种预设模型接入原生模型选择器，切换模型不丢失上下文。附带 Composer HUD（配额/速度/上下文分解）、本地账户保险库（密码/TOTP/隔离浏览器配置）、可选多账户池调度、跨客户端会话搜索与用量统计。支持 Homebrew/GitHub Releases 安装，构建未经公证/签名，首次启动需手动处理系统警告。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 内置 34 个 provider 预设，将 OpenAI/Anthropic/Gemini/DeepSeek 及本地 Ollama、LM Studio、vLLM 接入原生 Antigravity
-- 本地账号保管库与按账号隔离的浏览器配置（密码、2FA、代理、指纹）
-- 多账号配额追踪与 Failover/Sticky Session/Load Balancing 自动切换
-- studioctl CLI + SKILL.md/MCP 一键安装，可交给 AI 助手完成安装与排障
+- 34 种 BYOK 模型预设 + Custom，接入 Antigravity 原生模型选择器，中途切换不丢上下文
+- 本地 Account Vault：密码、实时 TOTP、按账户隔离的浏览器配置，可选多账户池调度
+- 纯 Go + MyGo 原生 UI（无 WebView2），Composer HUD 显示路由/配额/TTFT/TPS
+- 一键安装 studioctl CLI + SKILL.md / MCP，交由 AI 助手完成安装与调试
 
 ## 适用场景
 
-- 管理多个 Google 账号并在限额时自动切换
-- 在原生 Antigravity 中使用 DeepSeek、Ollama 等自有模型且保留上下文
-- 跨设备同步账号、浏览器配置与 BYOK 路由策略
-- 把安装与排障交给 AI 编码助手代为执行
+- 在 Antigravity 中使用自有 API key 或本地 Ollama 模型
+- 跨 Gemini 与 Claude 配额做多账户自动切换与调度
+- 追踪各客户端的用量、花费与缓存命中率
+- 用 AI 编码助手代为完成安装与配置
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: A local desktop companion for Antigravity: manage account credentials & isolated browsers, plug external or local mo
-> L40: - **Plug other models into native Antigravity—without losing context**: Add OpenAI, Anthropic, Gemini, Vertex AI (d
-> L42: - **Covers all four clients**: Detects Antigravity App, Antigravity IDE, Antigravity CLI, and the VS Code extension
+> L5: **Local desktop gateway and companion for Google Antigravity — App, IDE, CLI, and VS Code.**
+> L24: - **Bring your own models into native Antigravity (BYOK)** — Plug OpenAI, Anthropic, Gemini, Vertex AI (service acc
+> L51: |**AI Control Plane**|One-click install of `studioctl` CLI + `SKILL.md` (Antigravity, Claude Code, Codex, Cursor) o
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `bcde81aa7ebb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8bbe88e3829f` · [字段定义](../../DATASET.md)*

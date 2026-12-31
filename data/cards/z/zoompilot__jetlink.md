@@ -2,15 +2,15 @@
 
 ⭐ 80 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/zoompilot/jetlink) · [官网](https://zoompilot.ai/jetlink) · 个人维护
 
-**在外接计算机上运行 openpilot 大驾驶模型的推理引擎**
+**在个人电脑/手机上运行 openpilot 大驾驶模型的推理客户端**
 
-Jetlink 通过 USB3 将一台计算机连接到 comma 3X/4，在其上运行 openpilot 的大驾驶模型，为 comma 提供推理输出；comma 端需运行支持 Jetlink 的 openpilot 分支（zoompilot main 或 StarPilot）。支持 Jetson Orin Nano、Apple silicon Mac、带 NVIDIA/AMD/Intel GPU 的 Linux PC、iPhone/iPad（TestFlight）与 Android（实验性）。状态界面按 50 ms 预算显示每帧耗时。项目声明为实验性质，链路中断时 comma 提示 TAKE CONTROL 并保持小模型接管。MIT 许可。
+Jetlink 让用户把一台通用计算机（Jetson Orin Nano、Apple silicon Mac、Linux/Windows PC、iPhone/iPad、Android 手机）通过 USB3 电缆连接到 comma 3X/4 设备，在其上运行 openpilot 大驾驶模型。comma 端需运行支持 Jetlink 的 openpilot fork（zoompilot main 或 StarPilot）。项目自述为实验性质；链路断开或延迟时 comma 提示 TAKE CONTROL 并回退到小模型保持工作。各平台提供分平台安装指南，iOS 走 TestFlight。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Jetlink 通过 USB3 将一台计算机连接到 comma 3X/4，在其上运行 ope
 
 ## 能力要点
 
-- 在 Jetson Orin Nano/Mac/Linux PC/iOS/Android 上运行 openpilot 大驾驶模型
-- comma 经 USB3 连接，Status 界面按 50 ms 帧预算显示各帧耗时
-- Get 流程下载并准备模型后与 comma 建立连接
-- 链路掉线或延迟时 comma 提示 TAKE CONTROL 并由小模型保持接管
+- 支持 Jetson Orin Nano、Mac、Linux、Windows、iOS、Android 多平台运行大驾驶模型
+- 通过 USB3 连接 comma 3X/4，按 50 ms 帧预算显示每帧状态
+- 链路异常时 comma 提示 TAKE CONTROL 并回退到小模型
+- MIT 许可，iOS/Android 版本标注为实验性
 
 ## 适用场景
 
-- 用手头带 GPU 的电脑替代 comma 内置算力来运行大驾驶模型
-- 在 iPhone 或 iPad 上通过 TestFlight 试验运行 driving model
-- 在 Jetson Orin Nano 上部署 openpilot 模型推理
+- 用 Jetson Orin Nano 或笔记本替代 comma 主机算力跑大驾驶模型
+- 在 iPhone/Android 手机上通过 USB3 连接 comma 进行推理
+- 对比不同平台上每帧相对 50 ms 预算的耗时
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `86d23e499a27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `44daef3747ea` · [字段定义](../../DATASET.md)*

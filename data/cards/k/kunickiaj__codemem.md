@@ -2,9 +2,9 @@
 
 ⭐ 87 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kunickiaj/codemem) · [官网](https://codemem.sh) · 个人维护
 
-**为 OpenCode/Claude Code 等 agent 提供跨会话持久编码记忆**
+**为 OpenCode/Claude Code 等编码 agent 提供跨会话持久记忆**
 
-codemem 为 OpenCode、Claude Code、Codex 和 Pi coding agent 提供跨会话、跨机器的持久化编码记忆：自动捕获决策、死胡同与仓库特定陷阱，并在后续提示中自动注入相关上下文。存储采用本地 SQLite，检索结合 FTS5 BM25 词法搜索与 sqlite-vec 语义搜索后合并重排；支持点对点同步共享项目记忆、内置本地 Web 查看器、OAuth 保护的远程 MCP 端点。限制：要求 Node.js 24.15+，Linux 需设置 ONNXRUNTIME_NODE_INSTALL=skip 跳过 GPU provider 下载，observer 处理使用用户配置的模型提供商可能产生费用，0.53 升级前需备份数据库。
+codemem 是面向编码 agent 的持久化记忆伴随工具，支持 OpenCode、Claude Code、Codex 与 Pi：自动捕获会话中的决策、弯路与仓库陷阱，用 FTS5 BM25 + sqlite-vec 语义检索混合重排，并在后续提示中自动注入相关上下文。记忆本地存于 SQLite；可选 P2P 同步跨机器共享；观察者处理走用户配置的模型供应商，可能产生调用费用。提供本地 Web 查看器、MCP 端点与 Claude Code 插件市场安装。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@ codemem 为 OpenCode、Claude Code、Codex 和 Pi coding agent 提供跨会话�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- BM25 词法 + sqlite-vec 语义的混合检索并合并重排
-- 自动上下文注入：记忆直接进入提示，无需手动搜索
-- OpenCode 1/2 双版本插件与 Claude Code 插件支持
-- 本地 SQLite 存储，可选点对点同步与团队共享
+- 混合检索：FTS5 BM25 词法 + sqlite-vec 语义搜索合并重排
+- 自动上下文注入，OpenCode 1/2 双代集成（2 为 beta）
+- 多 agent 共享一个项目级记忆库，含 15 个 Pi 原生记忆工具与 MCP 暴露
+- 本地 Web 查看器与 OAuth 保护的远程 MCP 自托管
 
 ## 适用场景
 
-- 新会话中让 agent 记起之前任务的决策与原因
-- 团队间共享项目编码知识与踩坑记录
-- 在多台机器间同步项目记忆
+- 让编码 agent 记住项目决策与踩坑，新会话自动回忆
+- 团队成员之间共享项目编码知识
+- 多台机器间同步项目记忆
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: codemem is persistent coding memory across sessions, machines, and teammates for OpenCode, Claude Code, Codex, and t
-> L14: - **Automatic injection for OpenCode 1 and 2** — the plugin injects context into every prompt, no manual steps; the
+> L13: - **Hybrid retrieval** — FTS5 BM25 lexical search + sqlite-vec semantic search, merged and re-ranked
+> L15: - **Claude Code plugin support** — install from the codemem marketplace source
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `789a3b8733d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `24b04979d4c3` · [字段定义](../../DATASET.md)*

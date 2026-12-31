@@ -2,9 +2,9 @@
 
 ⭐ 198 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/maplexrain/unyra) · 个人维护 · 中文 README
 
-**本地优先的 AI 探索式学习桌面应用：把问题变成可积累的学习材料**
+**本地优先的 AI 探索式学习桌面应用**
 
-基于 Electron 的本地优先学习应用：用户输入想理解的问题，由导师代理生成大纲并拆分为知识节点，四个角色代理（导师/助手/测验/设计）在同一目标下分工撰写教学文档、出题批改、制作互动课件。文档支持公式、图表与交互组件，数据以本地 YAML/JSON 文件存储；模型请求仅发送到用户配置的服务商，API key 留在本机。安装包目前面向 Windows 10/11 x64。
+Unyra 是面向学习者的桌面应用：把一个问题转成学习目标，由大纲分解为知识节点图，多角色 agent 团队（导师、出题、设计三个长期角色）生成教学文档、练习与课堂，并附引用来源。数据与文档存储在本地，模型请求仅发往用户配置的 provider。支持 Markdown/KaTeX/Mermaid 渲染、PDF/网页精读、全屏考试与本地判分、插件与 MCP/skills 扩展。提供 Windows 安装包。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 四角色代理团队：教学、调度、测验、课件制作，支持群聊与角色级独立配置
-- 目标→大纲→节点→文档结构，节点依赖成图，概念可复用
-- 本地优先：数据存为本地文件，仅模型/能力请求出站且仅允许预设与已配置地址
-- 支持 MCP 服务器与 SKILL.md 技能的代理扩展，插件本地注册页面/命令/视频源
+- 多角色 agent 协作生成课程、练习与可玩课堂，交付物附引用来源
+- 目标→大纲→知识节点图的本地文档体系，支持 .unr 打包导入导出
+- 内置多 provider 接入，每个 agent 可独立配置模型、工作流、MCP 与 skills
+- 全屏考试流程：本地判分、错题讲解、手写答题卡上传
 
 ## 适用场景
 
-- 把一个问题展开成长期学习大纲并逐节点生成教材与练习
-- 离线阅读 PDF/网页并选词解释、批注、建新节点
-- 组卷考试：本地判客观题、导师写错题解析并支持手写答题卡上传
-- 通过局域网扫码把手机图片素材直接传入当前学习目标
+- 把想弄懂的问题拆成知识图谱并逐节点学习
+- 让 AI 导师基于真实参考资料写讲义并出题判卷
+- 在本地整理管理学习文档、笔记、视频与 PDF 材料
 
 ## 场景标签
 
-`多智能体` `AI 写作` · 领域:Agent 开发
+`知识库管理` `知识图谱` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5:  **A local-first AI desktop app for exploratory learning**
-> L7:  *Turn a question you want to understand into a goal, break it into knowledge nodes with an outline, and let a team 
-> L119: - **Models**: DeepSeek is the default; built-in providers include DeepSeek, Kimi, Zhipu GLM, Alibaba Cloud Bailian
+> L29: - **AI writes directly**. Agents use the single `execute` tool to call document, node, exam, web, and other APIs in
+> L123: - **Models**: DeepSeek is the default; built-in providers include DeepSeek, Kimi, Zhipu GLM, Alibaba Cloud Bailian
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `9a8986224ec1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `262f9412e9e8` · [字段定义](../../DATASET.md)*

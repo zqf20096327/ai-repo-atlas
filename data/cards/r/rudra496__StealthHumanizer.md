@@ -2,9 +2,9 @@
 
 ⭐ 280 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/rudra496/StealthHumanizer) · [官网](https://stealthhumanizer.vercel.app/) · 个人维护
 
-**给需要改写 AI 文本的学生的开源人味化工具**
+**面向学生和写作者的 AI 文本人性化改写工具**
 
-Web 应用与 CLI：将 AI 生成的文本经 4 层流水线（LLM 重写、非 LLM 后处理、可选多模型链、最终润色）改写为更接近人类写作的文本，并提供 12 项指标的本地 AI 检测评分。支持 35 个 AI 提供商、4 种改写级别、6 种写作风格、9 种文本用途、13 种语气预设，支持 16+ 语言、PDF/DOCX 上传与批量处理。v3 起短文本默认使用自训练的 BART 模型，长文本经 Ollama 使用 gemma3:4b。托管版无需 API key，自部署需在浏览器内配置密钥。
+开源的 AI 文本改写工具：通过 4 层流水线（LLM 改写、非 LLM 后处理、多模型链、最终润色）将 AI 生成文本重写，内置 12 指标本地 AI 检测器（困惑度、突发性等）实时评分。默认托管部署按输入长度自动路由：短文本用自训练 BART 模型，长文本经 Ollama 调 gemma3:4b。以 Web 应用（Next.js）与 CLI 双形态提供，支持 35 个 AI 供应商接入、16+ 语言、PDF/DOCX 上传，本地部署需自配 API key。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Web 应用与 CLI：将 AI 生成的文本经 4 层流水线（LLM 重写、非 
 
 ## 能力要点
 
-- 4 层人味化流水线：LLM 重写 + 500+ 同义词替换等非 LLM 后处理 + 多模型链 + 润色
-- 本地 12 指标 AI 检测评分（困惑度、突发性、AI 短语密度等），含热力图与置信区间
-- 短文本用自训练 BART 模型 best-of-8 采样，长文本路由到 Ollama 的 gemma3:4b
-- 提供 CLI，支持通过本地 Claude Code / Codex 登录态免 API key 运行
+- 4 层人性化改写流水线（LLM 改写+后处理+多模型链+润色）
+- 35 个 AI 供应商接入，含 Ollama/LM Studio/vLLM 本地后端
+- 内置 12 指标本地 AI 检测评分，无需 API key
+- 提供 CLI，支持经本地 Claude Code/Codex 登录态调用
 
 ## 适用场景
 
-- 把 ChatGPT 生成的草稿改写成更自然的文风
-- 改写后在本地查看 AI 信号评分，再一键跳转外部检测器核验
-- 批量处理多篇 AI 文本并导出为 TXT/DOCX/PDF
+- 将 ChatGPT 等生成的草稿改写为更自然的行文
+- 改写后用内置检测器查看 AI 信号得分
+- 通过 CLI 在本地批量处理和检测文本
+- 长文（论文、推荐信）的低延迟免费在线改写
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ Web 应用与 CLI：将 AI 生成的文本经 4 层流水线（LLM 重写、非 
 
 ## 证据(README 行号)
 
-> L5: Transform AI-generated text into natural, human-like writing using multi-pass rewriting, style-aware processing, and
-> L87: |**35 AI Providers**|Gemini (free), Google Gemini OAuth, OpenAI, Claude, Groq (free), Mistral, Cohere, Together, Op
+> L3: **Free, open-source AI text humanizer. No login. No limits.**
 > L145: Input Text → Layer 1: LLM Rewrite → Layer 2: Post-Processing → Layer 3: Multi-Model Chain → Layer 4: Final Polish 
+> L179: Open http://localhost:3000 and add your API key in Settings. **Gemini is free** — get a key at Google AI Studio.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `e3802d39893f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `fc6f02539616` · [字段定义](../../DATASET.md)*

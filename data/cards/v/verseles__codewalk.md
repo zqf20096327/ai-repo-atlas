@@ -2,9 +2,9 @@
 
 ⭐ 195 · Dart · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/verseles/codewalk) · 个人维护
 
-**在手机/桌面/浏览器远程跟进并操控代码 Agent 的客户端**
+**多端客户端：在手机/桌面/浏览器跟进并操控编码 agent**
 
-Flutter 构建的跨平台客户端，让用户从手机、桌面或浏览器连接并操控运行在自己电脑或服务器上的编码 Agent（OpenCode、Codex、Claude Code、Antigravity）。提供会话流式时间线、命令审批、Mermaid/LaTeX 渲染、语音输入（系统/本地 tinyasr 与 Parakeet 模型/在线服务）、车用模式、提供商额度显示、Git worktree 分支会话、项目文件浏览与终端。Agent 须先在服务器上运行；Codex/Claude Code/Antigravity 经 SSH 连接需 Android 或桌面应用，浏览器无法建立 SSH 连接。
+用 Flutter 构建的跨平台（Android/Linux/macOS/Windows/Web）客户端，连接运行在用户自己电脑或服务器上的编码 agent（OpenCode、Codex、Claude Code、Antigravity）。机制：通过 SSH 或服务端口配对服务器，实时展示对话流、工具调用与命令，可从任意设备审批命令、追加提示；支持 Mermaid 图表渲染、语音听写（本地模型或在线服务）、模型配额查看、Git worktree 分支会话、文件浏览与终端。服务器端须已安装对应 CLI 并登录。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Flutter 构建的跨平台客户端，让用户从手机、桌面或浏览器连
 
 ## 能力要点
 
-- Android/Linux/macOS/Windows/Web 多平台构建，桌面应用内置更新
-- 连接 OpenCode/Codex/Claude Code/Antigravity 服务器，跨设备审批命令与继续对话
-- 本地语音识别模型 tinyasr（约 35 MB、78 种语言）与 Parakeet v3，语音不出设备
-- 显示订阅与余额类提供商额度及会话上下文占用、成本、缓存占比
+- Android/桌面/Web 三类构建，通过 QR 码或配对链接连接服务器
+- 实时会话：流式回复、命令审批、排队/插话、撤销与分叉
+- 语音输入：本地 ASR 模型（tinyasr/Parakeet v3）或 OpenAI 兼容在线服务
+- 显示模型订阅配额与余额（OpenRouter、DeepSeek 等）
 
 ## 适用场景
 
-- 在工位启动编码任务，通勤时用手机查看结果并批准命令
-- 从手机或浏览器远程操控跑在服务器上的 Claude Code 会话
-- 在无网环境用本地语音模型口述提示词
-- 在会话中查看 Agent 生成的图表、图像与代码差异
+- 在手机上跟进并审批桌面电脑上运行的编码 agent 任务
+- 浏览器直接访问自建 OpenCode 服务器
+- 开车时用语音与 agent 对话
 
 ## 场景标签
 
@@ -40,7 +39,6 @@ Flutter 构建的跨平台客户端，让用户从手机、桌面或浏览器连
 
 > L5: **A native client for OpenCode, Codex, Claude Code and Antigravity, on your phone, desktop, and browser.**
 > L11: Your computer or server runs the agents; CodeWalk lets you follow and steer them from any device. Start a task at y
-> L13: CodeWalk 2 needs **OpenCode 2.0.20 or later**, **Codex 0.166 or later**, **Claude Code 2.1.322 or later**, or **Ant
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `4077c74289bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a9ecb28ec510` · [字段定义](../../DATASET.md)*

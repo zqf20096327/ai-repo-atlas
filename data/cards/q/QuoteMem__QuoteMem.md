@@ -1,10 +1,10 @@
 # QuoteMem/QuoteMem
 
-⭐ 90 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://quotemem.github.io/QuoteMem/) · 组织维护 · 中文 README
+⭐ 90 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://quotemem.github.io/QuoteMem/) · 个人维护 · 中文 README
 
-**AI agent 的本地长期记忆 MCP 服务器：每条记忆附原文引用**
+**给 AI agent 提供本地长期记忆的 MCP 服务器，保留原文引用**
 
-以本地 MCP 服务器形式为 AI 编码工具提供跨工具共享的长期记忆库：保存记忆时校验引用原文至少匹配一次，更新时经模型复核将旧条目标记为过去并保留历史链接，遗忘操作需确认且部分遗忘保留其余内容。记忆存储在用户本机，默认发送文本前掩码敏感信息。需 Node.js 与 uv 或以桌面应用安装，默认使用阿里云模型服务的 DeepSeek 与 Qwen，亦支持 OpenAI 兼容端点与本地嵌入。
+以本地 MCP 服务器形式运行的长期记忆服务：每条记忆保存其来源消息的原文引用，更新时保留旧版本并标记为过去，遗忘操作在部分遗忘时会以 [withheld] 遮蔽原文。保存时先校验引用是否在源消息中存在，默认由模型复核近似判断且需两次判定一致才标记旧记忆。提供 npm/CLI、桌面应用（Windows/macOS）与 Python 服务三种形式，兼容任意 MCP 客户端；默认需自备阿里云 Model Studio 的 API key。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 每条记忆保存其来源原文引用并校验匹配
-- 更新保留旧版本历史，遗忘需确认且可部分遗忘
-- 以 MCP 服务器接入 Claude Code、Cursor、Codex CLI 等多种工具
-- 数据存本机，支持 ChatGPT/Claude/Telegram 导入
+- 每条记忆保留来源原文引用并校验匹配
+- 更新保留旧版本历史，遗忘可部分遮蔽原文
+- 以本地 MCP 服务器形式与多种 CLI/编辑器客户端连接
+- 提供 Windows/macOS 桌面应用，无需 Node.js 与终端
 
 ## 适用场景
 
-- 让多个 AI 编码工具共享同一份长期记忆
-- 需要记忆可溯源、可审计的 agent 工作流
-- 从 ChatGPT 或 Claude 导入历史对话建立记忆库
-- 在本地管理记忆的保存、合并与遗忘
+- 让 Claude Code、Codex、Cursor 等多个工具共享同一份本地记忆
+- 要求每条记忆可回溯到原始对话文字
+- 按时间线与人物关系可视化浏览记忆
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: With QuoteMem, Claude Code, Codex and Cursor share one memory on your
-> L99: ## Quick start
-> L194: The default preset uses DeepSeek for chat and review and Qwen for embeddings,
+> L107: Install Node.js 20.3 or later and uv first.
+> L138: QuoteMem also works with Codex CLI, Gemini CLI, Cline, goose, OpenCode,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `14f8a3d25f4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e7150536464b` · [字段定义](../../DATASET.md)*

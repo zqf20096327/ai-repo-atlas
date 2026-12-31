@@ -2,9 +2,9 @@
 
 ⭐ 82 · Cuda · 推送 2026-12-30 · [GitHub](https://github.com/seanyourhighness/L0xRE-Runtime) · [官网](https://github.com/seanyourhighness/L0xRE-Runtime/releases/latest) · 个人维护
 
-**在 NVIDIA RTX 30/40/50 GPU 上本地运行 Qwen 等模型的运行时**
+**在 NVIDIA RTX GPU 上本地运行 Qwen/Inkling 等模型并开放兼容 API**
 
-基于 llama.cpp 的本地推理运行时，提供 Windows/Linux 引导安装器，打包 CUDA 13.3 与编译器运行库，无需单独安装 CUDA Toolkit。通过 profile 选择模型与量化档位（512K/1M 上下文），内置 OpenAI 兼容服务器与 WebUI，支持 DFlash2 投机解码与按需视觉。对上游 llama.cpp main 采用带标记的薄钩子架构并例行 rebase。要求 RTX 30/40/50 系列 GPU（12 GB VRAM，或 8 GB 用 qwen4-8gb）及兼容驱动。
+面向消费级 NVIDIA RTX 30/40/50 系显卡的本地模型运行时与安装器：提供 Windows/Linux 一键安装脚本，内置多档量化模型档案（8-24 GB 显存分档）、DFlash2 推测解码、KV 前缀共享 fan-out 与按需视觉，启动 OpenAI 兼容服务器并附带内嵌 WebUI。依赖 CUDA 13.3 兼容驱动与至少 12 GB（或 8 GB 特定档案）显存；安装脚本会打包 CUDA 与编译器运行时，无需单独安装 CUDA Toolkit。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- OpenAI 兼容本地服务器与内置 WebUI（127.0.0.1:8080）
-- 512K/1M 上下文 profile 与按需视觉
-- DFlash2 投机解码与 --low-vram 显存控制
-- 基于上游 llama.cpp main 的薄钩子架构（每周 rebase）
+- Windows/Linux 安装器打包 CUDA 13.3 与编译器运行时，模型文件校验
+- OpenAI 兼容服务器（127.0.0.1:8080/v1）带内嵌 WebUI
+- KV-prefix-sharing fan-out 支持 2-50 并发槽位，共享前缀免重复预填充
+- 512K/1M 上下文档案，提供 N/150 基准与量化对比报告
 
 ## 适用场景
 
-- 在没有云服务的本地 GPU 上运行 Qwen/Inkling 模型
-- 为桌面客户端提供 OpenAI 兼容的本地 API 端点
-- 在 12 GB 显存显卡上以低显存 profile 运行长上下文对话
+- 在本地 RTX 显卡上离线运行大模型并接入自己的客户端
+- 为一个长系统提示下并行发起多路请求的场景做前缀共享加速
+- 按显存档位（8/12/16/24 GB）选择模型量化档案
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: Run **Inkling**, **Qwen4**, **Muse Glimmer 1.5**, and **Qwen3.8 27B** on your own NVIDIA RTX GPU. The guided install
-> L26: Starting in `v0.2.0`, L0xRE ships from the cleaned-up `l0xre-next` architecture built directly on upstream `llama.c
-> L54: Use an **RTX 30, 40 or 50 series GPU with at least 12 GB VRAM** (or 8 GB with `qwen4-8gb`) and a CUDA 13.3-compatib
+> L1: # L0xRE Runtime
+> L3: Run **Qwen4-35B-A3B**, **Muse Glimmer 1.5 30B**, **Inkling 2 Mini**, and **Qwen3.8 27B** locally on your NVIDIA RTX 
+> L46: Use an **RTX 30, 40 or 50 series GPU with at least 12 GB VRAM** (or 8 GB with `qwen4-8gb`) and a CUDA 13.3-compatib
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `05b5cac6eef6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8e41be341170` · [字段定义](../../DATASET.md)*

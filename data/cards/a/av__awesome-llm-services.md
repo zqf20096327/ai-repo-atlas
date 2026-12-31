@@ -2,9 +2,9 @@
 
 ⭐ 302 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/av/awesome-llm-services) · 个人维护
 
-**自托管 LLM 服务与工具的策展清单（158+ 条）**
+**158+ 个可自托管 LLM 服务的策展清单，按类别组织**
 
-面向本地/家庭实验室 AI 使用场景的开源项目目录，收录 158+ 个可自托管、容器化友好的 LLM 服务，按 Frontends、Backends 等分节组织，每个条目附相关性评分（由 star 数对数与 90 天半衰期的时效衰减合成）、维护状态检查记录与自托管说明链接，并定期做维护审查移除归档项目。本体为清单，不含自身安装或运行流程。
+收录 158+ 个开源、可自托管、适合容器化部署的 LLM 服务与工具，按前端、后端推理引擎等章节组织，覆盖聊天界面、RAG 平台、推理运行时、语音服务等。每条附 popularity 与 recency 组合的相关度评分、星数、issue 统计、最近提交日期与许可证链接，并标注功能标签（Frontend/Backend/RAG/Audio 等）。维护方声明定期复核条目，移除归档及一年以上无提交的项目，收录标准包括文档完善与面向 homelab/个人 AI 场景。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 158+ 个开源、可自托管、容器化友好的 LLM 服务
-- 按 Frontends / Backends / Satellites 等分类组织条目
-- 提供 0–100% 相关性评分（热度+时效衰减复合指标）
-- 定期维护审查：检查链接、许可与上游活跃度并移除归档项目
+- 收录 158+ 个满足开源、可自托管、可容器化标准的 LLM 服务
+- 每条含相关度评分（stars 对数 + 90 天半衰期 recency）、星数与 issue 统计
+- 按 Frontends/Backends 等章节组织并附功能标签
+- 声明定期维护复核，移除归档与一年无提交的项目
 
 ## 适用场景
 
-- 为家庭实验室挑选可自托管的 LLM 前端与推理后端
-- 按分类浏览本地 AI 生态的当前可维护项目
-- 用相关性评分快速定位活跃且受关注的项目
+- 为本地/homelab 部署 LLM 服务选型时查找候选
+- 按前端或推理后端类别浏览自托管 AI 工具生态
+- 通过评分与活跃度数据筛选仍在维护的项目
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L9: A list of **158+** LLM services, tools, and infrastructure for running AI locally. Criteria for inclusion:
-> L14: - Well-documented with setup instructions
+> L16: Relevance score ( 0–100%): a composite metric of **Popularity** (logarithm of stars) and **Recency** (exponential d
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `63194ac4ad8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `216882a3ccc6` · [字段定义](../../DATASET.md)*

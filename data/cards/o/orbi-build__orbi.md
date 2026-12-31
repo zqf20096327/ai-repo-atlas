@@ -2,15 +2,15 @@
 
 ⭐ 276 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/orbi-build/orbi) · [官网](https://orbi.build) · 组织维护 · 中文 README
 
-**自托管软件工厂：打标签的 GitHub Issue 自动变成已审查合并的 PR**
+**自托管的 GitHub Issue 自动交付流水线：打标签即得已评审合并的 PR**
 
-面向 GitHub 仓库的自动化软件交付系统：在 Issue 中写明目标与验收标准并打 `ai-ready` 标签后，系统在隔离 worktree 中实现、运行测试、开 PR，并经独立审查会话修复后合并；请求发布时运行发布门禁并生成 tag 与 release notes。GitHub Issues 是唯一状态存储，无数据库、队列或守护进程；由 systemd（Linux）或 launchd（macOS）定时器每 5 分钟触发一次 tick。依赖 Python ≥ 3.14、uv、GitHub CLI ≥ 2.99 与 Pi 提供方。Cloud 版提供 14 天试用。
+Orbi 是面向 GitHub 的软件交付系统：在 Issue 中写明目标与验收标准并标记 ai-ready 后，它在隔离 worktree 中驱动底层编码 Agent 完成规划、实现、测试，创建 PR 并经独立评审会话修复发现项，仅在 CI 通过与评审通过后合并；请求发布时执行发布门禁并生成 tag 与 release notes。以 GitHub Issues 作为唯一状态存储，无数据库、队列或守护进程，通过 systemd/launchd 定时器每 5 分钟触发一次运行；不可恢复失败将 Issue 标记为 ai-blocked 等待人工决策。AGPL-3.0 与 Sustainable Use License 双许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Issue 打 `ai-ready` 标签即触发全自动交付循环
-- 独立审查会话 + 合并门禁，CI 绿灯且审查通过才合并
-- GitHub Issues 唯一状态存储，无数据库/队列/守护进程
-- 以 `run_id` 关联日志与进度评论，完整时间线可追溯
+- ai-ready 标签触发闭环：实现→独立评审→合并门禁→合并→发布
+- GitHub Issues 为唯一状态存储，无数据库/队列/守护进程
+- 独立评审会话审查 PR，AI 不得合并或推送受保护分支
+- 提供 Claude Code 插件及 Cursor、GitHub Copilot 集成
 
 ## 适用场景
 
-- 把打标签的 bug Issue 自动变成已审查合并的 PR
-- 请求发布时自动跑发布门禁并生成 tag 与 release notes
-- 在 Claude Code / Cursor / GitHub Copilot 中集成 Orbi 插件命令
+- 将带验收标准的 GitHub Issue 自动转化为已评审合并的 PR
+- 无人值守的后台代理交付流水线，定时调度运行
+- 需要独立评审与 CI 门禁约束的自动化代码变更流程
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L15: Orbi is an open-source **software dark factory**: a software delivery system for GitHub. You define the goal and ac
-> L89:   → Pi development: plan → implement → test → verify
-> L80: - **Independent review + merge gates**: after a PR opens, an independent review session reviews it and fixes findin
+> L17: Orbi is an open-source **software dark factory**: a software delivery system for GitHub. You define the goal and ac
+> L82: - **Independent review + merge gates**: after a PR opens, an independent review session reviews it and fixes findin
+> L99: - Supports `orbi add` for dispatching work, `status` for viewing the queue, `session` for following the Pi session,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `6dff89dafd50` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f76bb4fa1632` · [字段定义](../../DATASET.md)*

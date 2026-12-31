@@ -2,9 +2,9 @@
 
 ⭐ 98 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/lkimuk/Wuwe) · 个人维护
 
-**C++20 原生应用构建工具调用型 AI agent 的框架**
+**C++20 框架：在原生应用中构建可审计的有状态 AI agent**
 
-面向原生应用、服务与命令行程序的 C++20 agent 构建框架，提供可独立使用的模块：模型客户端与能力感知路由、类型化工具、Skills、规划、多 agent 协作与 A2A、编排、记忆与 RAG、护栏与评测、离线学习、MCP、审计与受控执行（受控/受限子进程后端）。构建需 CMake 3.25+、C++20 编译器与 vcpkg，各平台提供打包脚本与发布档。限制：controlled_process 非强沙箱，SQLite 知识索引用线性扫描，远程索引需宿主自行管理。
+Wuwe 是一个 C++20 框架，用于构建使用工具、有状态且可审计的 AI agent，面向原生应用、服务与命令行程序。模块涵盖模型访问与路由、类型化工具、Skills、Best-of-N 推理、规划、多 agent 协作、A2A 互操作、编排、记忆、RAG、护栏与评估、MCP、策略审批与审计。需 CMake 3.25+、Git、C++20 编译器与 vcpkg 从源码构建；另提供可选的 Qt 桌面 agent（Wuwe Runtime），其发行包与框架包分离。SQLite 知识索引用线性扫描而非 ANN。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- OpenAI 兼容、Anthropic、Gemini、Ollama 客户端与能力感知路由
-- A2A、多 agent 协作、类型化 fan-out/fan-in 编排
-- MCP server/client/gateway 与审计、护栏、评测模块
-- 受控子进程执行后端（Windows AppContainer / macOS Seatbelt）
+- 模块化：模型路由、工具、Skills、编排、记忆、RAG、护栏、审计可独立使用
+- 支持 OpenAI-compatible、Anthropic、Gemini、Ollama 客户端与能力感知路由
+- A2A 互操作与 MCP server/client/gateway
+- 三平台（Windows/Linux/macOS）认证发布包与 CI
 
 ## 适用场景
 
-- 在 C++ 应用中集成带工具调用与记忆的 agent
-- 构建需要审批与审计事件的可治理 agent 服务
-- 通过 MCP 接入外部工具与远程索引
+- 在 C++ 原生应用或服务中嵌入 AI agent
+- 构建需要审计与审批边界的多 agent 协作系统
+- 为 agent 添加受控的 Python 子进程执行与工具调用
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `Agent 记忆` · 领域:Agent 开发
+`模型网关` `多智能体` `RAG` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L24: Wuwe is a C++20 framework for building tool-using, stateful, and auditable AI agents in native applications, servic
-> L26: It provides independently usable modules for model access, resource-aware routing, typed tools, reusable Skills, re
+> L57: |Models and tools|OpenAI-compatible, Anthropic, Gemini, and Ollama clients; capability-aware model routing; token a
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `5ce9a87417ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `fe41eaa5affe` · [字段定义](../../DATASET.md)*

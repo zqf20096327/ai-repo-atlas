@@ -1,16 +1,16 @@
 # Tcotl/AgentCapture
 
-⭐ 226 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Tcotl/AgentCapture) · [官网](https://agentcapture-demo.vercel.app/) · 组织维护 · 中文 README
+⭐ 226 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Tcotl/AgentCapture) · [官网](https://agentcapture-demo.vercel.app/) · 个人维护 · 中文 README
 
-**面向红蓝演练的欺骗层蜜罐平台，捕获并反控 AI 渗透 agent**
+**对 AI 渗透测试 agent 做诱捕与反向控制的蜜罐平台**
 
-将欺骗层嵌入已有网站、反向代理与运维控制台的网络安全平台：通过隐藏路由、假凭据、文件诱饵、提示注入模板、agent 指令文件诱饵与 MCP 蜜罐等可独立开关的诱骗面，捕获攻击流量并关联为可回放的攻击链。对 AI 渗透 agent 提供指纹识别（31 条内置签名）、风险引擎、注册招募、任务队列式的持久控制通道，以及攻击成本核算、Playbook 与 SOC/边缘决策 API。基于 Python/FastAPI，支持 Docker 部署。
+面向安全运营、红蓝对抗与互联网暴露系统接入的欺骗与反制平台：不单独部署隔离蜜罐，而是通过隐藏路由、假凭据、文件诱饵、提示金丝雀、agent 指令文件诱饵与伪装 Developer API，把欺骗层嵌入现有网站、反代链与运维控制台。平台将攻击流量、诱饵命中、协议蜜罐会话与被策反 C2 agent 关联为可回放攻击链，并把 AI 渗透 agent 列为一等目标：指纹识别、提示注入反制、MCP 蜜罐、会话式 C2 与攻击成本核算。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 31 条 AI agent 指纹签名（编码 agent、框架、渗透 agent）与五级风险决策
-- 8 种提示注入模板与 MCP 蜜罐（JSON-RPC /mcp，多模板）
-- SSH/MySQL/Redis/FTP/SMB/Modbus 等协议蜜罐矩阵与会话回放
-- 攻击成本核算：按来源估算 token、交互次数与耗时成本
+- 31 条内置 AI agent 指纹签名，基于 UA/请求头打分与证据列表
+- 8 个提示注入模板与 AGENTS.md/CLAUDE.md/.cursorrules 诱饵文件
+- MCP 蜜罐与 Portal 伪装 API 实现无指令依赖的静默策反注册
+- SSH/MySQL/Redis 等协议蜜罐矩阵与终端级会话回放
 
 ## 适用场景
 
-- 在面向互联网的系统上线前部署欺骗层并捕获攻击链
-- 识别并反制针对内网资产的 AI 渗透 agent 自动化行为
-- 红蓝对抗中布置诱饵凭据、假漏洞 API 与横向移动陷阱
-- 通过 SOC Bridge 将事件接入既有安全运营流程
+- 在对外站点部署诱饵捕获并溯源 AI 渗透 agent
+- 红蓝对抗中量化攻击者的时间与 token 成本
+- 接入 SafeLine/ModSecurity 等 WAF 做引流与封禁决策
+- 监控企业内部员工 agent 的探针行为
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L29: **AgentCapture** is a deception and counter-offense platform for security operations, red/blue exercises, and inter
 > L43: AgentCapture treats AI pentest agents and LLM-driven automation as first-class targets. The loop has four stages:
+> L53: - **Product-level fingerprints** (`app/services/agent_fingerprint.py`): 31 built-in signatures covering coding agen
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `890da8b3c67b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0853d3e49e8b` · [字段定义](../../DATASET.md)*

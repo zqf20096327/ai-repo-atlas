@@ -2,9 +2,9 @@
 
 ⭐ 118 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/changkun/wallfacer) · [官网](https://changkun.de/tools/wallfacer/) · 个人维护
 
-**给开发者一个从聊天到规格到任务的 agent 编码编排平台**
+**面向开发者的自治工程平台：聊天到规格到任务再到代码**
 
-Wallfacer 是一个自主工程平台：在聊天中讨论想法，写成规格并拆分为任务，agent 在各自的项目副本与分支上执行任务，其他 agent 审查结果，通过后被合并推送；每一步都有开关控制自动化程度。运行在本地计算机上，使用用户已有的模型账号（Claude 订阅、OpenAI API key 等），浏览器控制台中选择工作目录。需安装 Git。提供 HTTP API、定时任务与自动化。项目未到 1.0，命令、设置与 API 可能在版本间变化。
+自治工程平台：在聊天中讨论想法，写成 spec 并拆分为任务，agent 在项目独立副本与分支上执行，其他 agent 审查结果，通过后合并推送；每一步都有开关，用户控制自主程度。开源、本地运行，使用用户已有的模型账号（Claude 订阅或 OpenAI API key 等），浏览器控制台选择工作目录，wallfacer doctor 检查配置。需 Git 与模型账号；未到 1.0，命令/设置/API 可能变动。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Wallfacer 是一个自主工程平台：在聊天中讨论想法，写成规格�
 
 ## 能力要点
 
-- 聊天→规格→任务→agent 执行→agent 审查→合并的完整工作流
-- 任务在独立副本与分支上并行运行，用户文件不受影响
-- Routines 按计划启动任务，自动化执行、合并与重复
-- wallfacer doctor 命令检查环境配置
+- 聊天→spec→任务的工程流程编排，每个任务由专属 agent 在独立分支执行
+- agent 审查 agent 的结果，通过后自动合并推送，各步骤开关可控
+- 本地运行，复用已有模型账号；wallfacer doctor 自检配置
+- spec 可由 agent 拆分为相互依赖的任务，例程可定时启动任务
 
 ## 适用场景
 
-- 把一个想法写成规格并让多个 agent 并行完成拆分后的任务
-- 让另一个 agent 审查代码改动后再合并
-- 用定时任务让重复性工作自动启动与合并
+- 把想法沉淀为 spec 并拆解为可执行任务由 agent 编码
+- 多个任务并行进行且由其他 agent 审查代码
+- 用例程与自动化实现定时启动、合并、重复任务
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L13: Wallfacer is an autonomous engineering platform. Agents write code faster than anyone can read it, so it brings the
-> L15: It is open source and runs on your computer, with the accounts you already have: Claude, OpenAI, Cursor or another 
+> L15: It is open source and runs on your computer, with the accounts you already have: Latere, Claude, OpenAI, Grok Build
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `91870d4735ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e50bfc050d01` · [字段定义](../../DATASET.md)*

@@ -2,16 +2,16 @@
 
 ⭐ 268 · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/Alexey-Popov/awesome-ai-architect) · 个人维护
 
-**面向解决方案架构师的 AI 系统设计学习资源清单**
+**面向解决方案架构师的 AI 系统设计与运维知识清单**
 
-一个 awesome 类型的知识清单，按核心主题、AI 系统设计、软件工程技能、学习资源、职业发展与面试准备等板块组织条目，覆盖 RAG/agent 架构模式、向量存储、推理基础设施、可观测性、安全护栏、多租户、成本经济、架构决策记录等内容。每个条目页面采用统一结构（TL;DR、Quickstart、关键概念、真实案例、常见陷阱等），条目附来源出处。定位读者是希望掌握 AI 工程与解决方案架构结合的架构师与顾问。
+一个 awesome 类知识聚合清单，将 AI 系统的设计与运维作为解决方案架构学科组织内容：覆盖架构模式（RAG、agents、编排）、向量存储与数据库、推理基础设施与 GPU、可观测性、安全合规、分布式系统基础、缓存与限流、多租户、成本经济学等主题；另含 AI 辅助软件工程技能、学习资源、认证、职业发展与面试准备板块。主题页面采用统一格式（TL;DR、Quickstart、关键概念、陷阱、下一步），外部链接附推荐理由。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | CC0-1.0 |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按核心主题/系统设计/工程技能/职业/面试五大板块组织条目
-- 每个条目页面遵循 TL;DR→Quickstart→关键概念→真实案例的统一结构
-- 包含模型路由、多 LLM 策略、KV Cache 成本、Agent 协议等 AI 架构专题
-- 以 Mermaid 图表展示架构
+- 按架构学科组织的 AI 主题分类（模式/基础设施/安全/成本等）
+- AI 系统设计板块覆盖分布式系统、多租户、缓存、网关等系统设计主题
+- 附带职业发展、认证与面试准备资源
+- 主题页面统一格式：TL;DR、Quickstart、关键概念、陷阱、下一步
 
 ## 适用场景
 
-- 学习如何将 RAG、agent、推理服务设计进可扩展的系统架构
-- 准备 GenAI 系统设计面试与架构师认证
-- 为 AI 平台规划多租户、限流、缓存与成本核算方案
+- 准备 GenAI 系统设计面试
+- 学习 AI 系统架构模式与基础设施选型知识
+- 查找 LangChain、MCP、guardrails 等生态资料入口
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L108: This repository curates learning resources, certifications, career tips, and interview prep materials to help you 
-> L116: - **Curated resources** from official docs, reputable sources, and "awesome" lists
+> L1: # Awesome AI Architect Awesome
+> L9: ## Contents
+> L116: - Topic pages follow a consistent guide format: TL;DR, Quickstart, Key Concepts, pitfalls, and next steps.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `1968f5f82aba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `45bd6be07d40` · [字段定义](../../DATASET.md)*

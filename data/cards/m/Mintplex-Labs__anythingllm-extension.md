@@ -2,9 +2,9 @@
 
 ⭐ 251 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Mintplex-Labs/anythingllm-extension) · [官网](https://anythingllm.com) · 组织维护
 
-**连接 AnythingLLM 的浏览器伴侣扩展：与任意页面对话**
+**连接 AnythingLLM 实例的浏览器伴侣扩展**
 
-AnythingLLM 的浏览器伴侣扩展，将当前标签页内容一键作为上下文与 AnythingLLM 实例对话：可用 @ 引入多个打开的标签页，提供划词右键操作（Ask/Summarize/Explain/Rewrite/纠错）、文件与图片拖拽附件、麦克风语音输入、面板内 Agent 工具调用审批，聊天以线程形式同步保存到工作区。需运行 1.20.0 以上版本的 AnythingLLM 实例（Desktop/Docker/Cloud 均可），通过 Chrome Web Store 安装或自行构建，支持 Chrome 与 Firefox 140+。
+AnythingLLM 的浏览器伴侣扩展，提供 Chrome 与 Firefox 版本。将当前标签页一键作为对话上下文，可用 @ 引入其他打开的标签页；支持划词右键操作（Ask/Summarize/Explain/Rewrite/纠错）、文件与图片拖放、语音输入、Agent 工具调用审批、聊天线程与 AnythingLLM 工作区同步、页面发送或嵌入工作区。需运行 1.20.0 及以上版本的 AnythingLLM 实例（Desktop/Docker/Cloud），通过设置页或连接字符串配对。开发需 Node.js 18+ 与 Yarn。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ AnythingLLM 的浏览器伴侣扩展，将当前标签页内容一键作为上�
 
 ## 能力要点
 
-- 当前标签页一键作为上下文，@ 引入其他打开的标签页
-- 划词右键操作：Ask、Summarize、Explain、Rewrite、拼写语法修正
-- 面板内 Agent：审批工具调用、查看图表/文件/定时任务
-- 聊天线程同步至 AnythingLLM 工作区，可继续对话
+- 当前标签页一键作为对话上下文，@ 引入多标签页
+- 划词右键 Ask/Summarize/Explain/Rewrite 等操作
+- 面板内 Agent 工具调用审批与计划任务展示
+- 聊天线程同步至 AnythingLLM 工作区，数据仅发送到所连实例
 
 ## 适用场景
 
-- 在浏览器里针对当前网页提问、总结或改写文本
-- 把网页或选区发送/嵌入到 AnythingLLM 工作区
-- 通过语音输入和文件附件与自己的 AnythingLLM 实例对话
+- 边浏览网页边向自己的 AnythingLLM 实例提问
+- 对网页选中文本做摘要、解释或改写
+- 把网页内容发送或嵌入知识工作区
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L14: > The companion needs a running AnythingLLM instance, version **1.20.0 or newer**. Desktop, Docker, and Cloud insta
-> L18: - **Chat with any page.** The tab you're on is one click away as context.
-> L22: - **Agents in the panel.** Approve tool calls, answer clarifying questions, and see charts, files, and scheduled jo
+> L3:  AnythingLLM Browser Companion
+> L21: > The companion needs a running AnythingLLM instance, version **1.20.0 or newer**. Desktop, Docker, and Cloud insta
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `797493faa760` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `88db05b00a40` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 161 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/nums-ai/causilo) · 组织维护
 
-**表格数据分类/回归的预训练基础模型库**
+**表格数据基础模型：分类与回归预测，scikit-learn API**
 
-Nums AI 发布的表格基础模型，以 scikit-learn 风格 API 提供分类与回归估计器；fit 从带标签表格准备预处理与推理上下文，predict 用固定权重推理，首次 fit 自动下载公开 checkpoint，无需 Hugging Face 账号。支持 light 模式、max_context 大表采样及多版本切换。基于 PyTorch，代码为 Apache-2.0，模型权重另附许可说明，附 arXiv 技术报告。
+Nums AI 开发的预训练表格基础模型，支持分类与回归任务，通过 scikit-learn 风格 API 使用：fit 准备预处理与推理上下文，predict 使用固定权重输出结果，首次 fit 自动下载公开 checkpoint，无需 Hugging Face 账号。提供 light 模式、max_context 上下文采样与多版本选择。代码以 Apache-2.0 许可发布，另有配套的 causilo-explainer 包用于检查特征贡献。首次使用需下载模型 checkpoint。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Nums AI 发布的表格基础模型，以 scikit-learn 风格 API 提供分类�
 
 ## 能力要点
 
-- scikit-learn 风格 API：CausiloClassifier / CausiloRegressor，fit/predict 两步
-- 首次 fit 自动下载 checkpoint，无需 Hugging Face 账号
-- mode="light" 轻量模式与 max_context=200_000 大表采样
-- 提供特征贡献解释工具 causilo-explainer
+- scikit-learn API 的表格分类与回归（fit/predict）
+- 首次 fit 自动下载公开 checkpoint，无需 Hugging Face 账号
+- 支持 light 模式、max_context=200,000 采样与 1.0/1.5 版本切换
+- 配套 causilo-explainer 检查特征贡献与反事实对比
 
 ## 适用场景
 
-- 对表格数据做分类或回归预测
-- 在基准测试中评估表格基础模型表现
-- 分析预测的特征贡献并模拟输入变更的影响
+- 在表格数据上直接做分类或回归预测
+- 用基础模型替代逐数据集训练的传统流程
+- 检查特征贡献、分析输入变化对预测的影响
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Nums AI 发布的表格基础模型，以 scikit-learn 风格 API 提供分类�
 
 > L3:  Tabular classification and regression with a scikit-learn API.
 > L26: The first `fit` downloads the public Causilo 1.5 checkpoint for the estimator's task. No Hugging Face account is re
+> L52: `fit` prepares preprocessing and an inference context from your labeled table. `predict` uses that context with fix
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7c6f782021dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e809594cd1e2` · [字段定义](../../DATASET.md)*

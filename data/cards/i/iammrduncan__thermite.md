@@ -2,15 +2,15 @@
 
 ⭐ 130 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/iammrduncan/thermite) · [官网](https://usethermite.com) · 个人维护
 
-**在自有硬件上运行自主 agent 研究与优化的开源 harness**
+**在自有硬件上运行自主 agent 完成优化与研究的 harness**
 
-Thermite 是一个自主研究 harness，由中心 Control 平台（账本、调度器、agent 运行时、judge）与轻量硬件 runner 组成，经 NATS JetStream 通信；agent 提交改动，agent 无法触碰的评测代码负责测量、判定与晋升。提供 hill_climb/goal/research 三种 campaign 模式，统一 REST API、MCP、CLI 与 Web UI 表面，采用 Apache-2.0 Open-Core 模式（Pro/Enterprise 为商业插件）。要求 Node.js 22.19+，Linux 一键安装，runner 支持 Linux 与 macOS Apple Silicon。
+开源自研究 harness：中央 Control 平面持有账本、调度器、agent 运行时与统计判官，瘦 runner 在自有 Linux/macOS 机器上经 NATS JetStream 执行隔离的构建/测量任务。提供 hill_climb/goal/research 三种 campaign 模式，判官脚本对 agent 只读，晋升经置信区间与隐藏用例把关；同一动作注册表驱动 Web UI、REST API、MCP 与 CLI。采用 Apache-2.0 Open-Core 模式，Pro/Enterprise 插件（多用户、SSO、K8s 扩缩容等）为商业插件。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ Thermite 是一个自主研究 harness，由中心 Control 平台（账本、调
 
 ## 能力要点
 
-- 三种 campaign 模式：hill climb、goal、research，judge 在 agent 工作区外只读运行
-- 单一 CORE_ACTIONS 注册表驱动 REST/MCP/CLI/Web UI，支持 PolicyGrant 权限过滤
-- runner 硬件探测支持 CPU、CUDA（CDI 透传）、macOS Metal/MLX
-- 捆绑 thermy 研究副驾与 web/notebooks/nats/git-sync 插件
+- 三种 campaign 模式：hill climb、goal 检查门、基于存档来源的 research
+- 判官脚本与隐藏用例在 agent 工作区外只读快照，防篡改
+- REST/MCP/CLI 共享单一动作注册表，带策略过滤与权限 profile
+- Runner 支持 CPU/CUDA CDI 透传与 macOS Metal/MLX 设备探测
 
 ## 适用场景
 
-- 在自有机器上让 agent 长时间做代码优化并按统计置信度晋升改动
-- 让 agent 基于可归档来源回答技术问题并生成结构化综述
-- 通过 MCP/CLI 让外部 agent 委托管理 campaign 运行
+- 让 agent 长时间迭代优化延迟/吞吐/内存等目标指标
+- 对自有仓库跑带统计判据的自动化改进 campaign
+- 基于可验证的一手来源做技术问题研究与综合
 
 ## 场景标签
 
-`模型评测` `编码 Agent` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **Agents propose changes; code they cannot touch measures, judges, and promotes them.**
 > L5: Thermite is an open-source **autoresearch harness** for long-running engineering, optimization, and evidence-backed 
-> L119: |`packages/harness-libfx`|Built-in `HarnessPlugin` wrapping `libfx@0.0.18`: fenced PostgreSQL checkpoints, isolate
+> L67: |**Hill climb** (`hill_climb`)|Push a target metric (latency, throughput, memory, accuracy) while guard metrics hol
+> L69: |**Research** (`research`)|Answer technical questions from archived, verifiable primary sources.|SSRF-safe source f
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `37731e18a882` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f44882d0ef9f` · [字段定义](../../DATASET.md)*

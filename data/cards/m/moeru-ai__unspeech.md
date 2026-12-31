@@ -1,10 +1,10 @@
 # moeru-ai/unspeech
 
-⭐ 111 · Go · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/moeru-ai/unspeech) · 组织维护
+⭐ 111 · Go · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/moeru-ai/unspeech) · 组织维护 · 中文 README
 
-**统一多家在线 TTS 服务的 OpenAI 兼容 API 网关**
+**统一网关：用 OpenAI 兼容 API 调用多家在线 TTS 服务**
 
-unSpeech 是一个用 Go 编写的自托管服务，将 OpenAI、Azure AI Speech、Deepgram、阿里云百炼、火山引擎、ElevenLabs、Fish Audio、MiniMax 等 10 家在线语音合成服务统一为 OpenAI 兼容的 /v1/audio/speech 接口。model 参数采用 provider/model 格式指定后端，Authorization 头自动转换为目标厂商的鉴权方式（如 xi-api-key），可直接配合现有 OpenAI 客户端使用。构建需 Go 1.24+，从源码 git clone 后编译运行，默认监听 5933 端口。采用 AGPL-3.0 许可。
+以代理服务形式将多家在线 TTS 供应商封装为统一的 OpenAI 兼容接口（/v1/audio/speech），支持 OpenAI Realtime、Azure AI Speech、Deepgram、阿里云百炼、火山引擎、ElevenLabs 等服务；model 参数以 provider/model 形式路由到对应供应商，Authorization 头自动转换为各供应商的鉴权方式。面向自托管部署的开发者，使用 Go 构建，监听 5933 端口提供 HTTP 服务，采用 AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ unSpeech 是一个用 Go 编写的自托管服务，将 OpenAI、Azure AI Speech
 
 ## 能力要点
 
-- 支持 10 家在线 TTS 服务商，统一为 OpenAI 兼容 API
-- Authorization 头自动转换为厂商对应鉴权方式
-- model 参数格式 provider/model 指定后端
-- Go 编写的自托管 HTTP 服务，默认端口 5933
+- OpenAI 兼容 /v1/audio/speech 接口对接多家在线 TTS 供应商
+- Authorization 头自动转换为供应商对应的鉴权方式（如 xi-api-key）
+- 兼容 OpenAI tts-1/gpt-4o-mini-tts 等已下线模型的请求形态并转调 Realtime API
+- Go 实现，git clone 源码构建，单二进制运行
 
 ## 适用场景
 
-- 让现有 OpenAI 客户端代码无需改动即可调用多家 TTS 服务
-- 在应用中按需切换不同语音合成供应商
-- 自建统一的语音合成接入层
+- 用现有 OpenAI 客户端接入多家在线 TTS 服务
+- OpenAI TTS 模型下线后保持原有请求格式继续合成语音
+- 自托管统一的语音合成 API 网关
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ unSpeech 是一个用 Go 编写的自托管服务，将 OpenAI、Azure AI Speech
 ## 证据(README 行号)
 
 > L7: unSpeech lets you use various online TTS with OpenAI-compatible API.
-> L25: The `model` parameter should be provider + model, e.g. `openai/tts-1-hd`, `elevenlabs/eleven_multilingual_v2`.
+> L25: The `model` parameter should be provider + model, e.g. `openai/gpt-realtime-2.1-mini`, `elevenlabs/eleven_multiling
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `56146f7f8933` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `41d4aeeadb45` · [字段定义](../../DATASET.md)*

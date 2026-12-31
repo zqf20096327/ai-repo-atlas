@@ -1,10 +1,10 @@
 # asaotomo/FofaMap
 
-⭐ 791 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/asaotomo/FofaMap) · [官网](https://www.hx0.store/products/fofamap) · 组织维护 · 中文 README
+⭐ 791 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/asaotomo/FofaMap) · [官网](https://www.hx0.store/products/fofamap) · 个人维护 · 中文 README
 
-**给安全人员用的AI资产测绘工具：串联FOFA查询、验证与报告**
+**面向安全团队的证据驱动 AI 资产测绘与研判工具**
 
-FofaMap 将 FOFA 资产查询、AI Agent 反思分析、Nuclei 授权扫描与 Markdown/HTML 报告交付整合进同一命令行工作流，覆盖语法入门、字段选择、分页额度控制、CSV/JSONL/XLSX 导出与定时快照对比。普通查询仅需 FOFA API Key，无需配置模型；AI 调查需另配模型 Key。提供 31 个 MCP 工具、Skill 与 REST API 供宿主 AI 助手或程序调用，主动扫描需用户确认方案。
+将 FOFA 索引记录整理成可核对的资产台账，支持 CLI 向导、MCP、Skill 与 REST API 四种接入方式。明确表达式可直接查询无需模型；多步任务可由 AI 规划并按执行记录复核范围、页数与遗漏。交付 Markdown、HTML、Excel 报告，关闭保存/报告功能后无需模型即可生成。仅提供源码压缩包加启动脚本安装，密钥优先走系统钥匙串。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@ FofaMap 将 FOFA 资产查询、AI Agent 反思分析、Nuclei 授权扫描与 M
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 31 个 MCP 工具 + Skill + REST API 多入口接入
-- Agent 规划查询并按命中反思，输出可回看证据的资产简报
-- 内置 691 条、166 类本地指纹规则库（含核验状态标记）
-- 主动扫描需展示目标与方案并经用户确认
+- 37 个 MCP 工具，可接入现有 AI 客户端
+- AI 任务执行留痕，可核对计划、已执行策略与页数预算
+- HTML 离线报告含组织全景与资产关系图谱
+- 台账质检定位重复 ID、责任人冲突与过期证据
 
 ## 适用场景
 
-- 用一句话让 Agent 完成域名资产调查并生成简报
-- 对授权范围资产做周期盘点与快照对比
-- 在 Codex/Cursor/Claude 等宿主中通过 MCP 调用资产查询
-- 导出 CSV/XLSX 资产清单交给团队继续分析
+- 授权范围内的资产盘点与台账整理
+- 在 AI 客户端中用自然语言规划资产发现任务
+- 向团队交付可逐条核对的主机与统计报告
 
 ## 场景标签
 
@@ -38,10 +37,9 @@ FofaMap 将 FOFA 资产查询、AI Agent 反思分析、Nuclei 授权扫描与 M
 
 ## 证据(README 行号)
 
-> L12: **证据驱动的 AI 资产测绘与安全研判工具。**
-> L16: 你可以通过方向键向导快速上手，继续使用经典命令行，或通过 **MCP / Skill / REST API** 接入 AI 助手与自动化流程。**普通查询仅需 FOFA API Key，无需配置模型；主动扫描需经用户确认。**
-> L135: |一句话描述，让工具规划和写总结|本地 `-ai` Agent|需要|需要配置模型|
-> L139: |主动扫描|上述入口 + Nuclei + 精确方案审批|从 FOFA 取目标时需要|本地确定性扫描不需要|
+> L21: **FofaMap** 是一款面向安全团队的工具，专注于**证据驱动的 AI 资产测绘与安全研判**。它将网络空间搜索引擎 FOFA 的索引记录整理成可核对的资产台账。已有查询条件，可以直接用终端向导或命令行。需要拆解多步任务，可
+> L59: |交付主机与统计报告|开启保存和报告后，无需模型也能生成 Markdown、HTML 和 Excel。|
+> L104: |按自然语言规划任务或让 AI 选列|**1 AI 任务助手** 或 CLI `-ai`，在 **8 → 4** 配置模型|模型服务可能收到需求、字段说明和部分结果。可选的公开资料检索会访问外部服务，可能另行计费。|
 
 ## 星数曲线
 
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `d9fa67947442` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `20a63a4cd52a` · [字段定义](../../DATASET.md)*

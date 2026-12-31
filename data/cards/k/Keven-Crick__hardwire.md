@@ -1,10 +1,10 @@
 # Keven-Crick/hardwire
 
-⭐ 247 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Keven-Crick/hardwire) · [官网](https://kevencrick.com/p/hardwire/) · 个人维护
+⭐ 247 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Keven-Crick/hardwire) · [官网](https://kevencrick.com/p/hardwire/) · 个人维护 · 中文 README
 
-**本地 AI agent 电子制作工作台：从自有元件规划接线、写固件并烧录**
+**面向嵌入式开发者的本地 AI agent 硬件工作台**
 
-运行在本机的电子制作工作台：用户把订单、收据、表格、照片等丢入对话，agent 将元件整理进 Hardware Explorer 库存；随后按一句话需求由外部 agent 选择元件、规划 3D 接线、编写并烧录固件，可在页面内虚拟板或真实板上测试，并生成打印指南、KiCad 原理图、缺件购物清单与可 3D 打印外壳。支持 Arduino/RP2040/ESP32/STM32 等真实板与虚拟板。当前为 alpha 阶段，状态表说明已验证的范围。
+本地运行的 AI agent 硬件工作台：读取用户已有的元件清单（PDF/Excel/照片等）建立元件库，由外部 agent 规划 3D 接线、编写固件、刷写到真实或虚拟开发板（ESP32/Arduino/Pico/STM32），页面内虚拟板可模拟显示屏、传感器并测量电压电流，最后生成打印外壳与 KiCad 原理图。需自备外部 agent（Codex/Claude 等）或 API key，或本地 Ollama/LM Studio 模型；当前为 alpha 阶段。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 从 PDF/Excel/照片等文件自动建立元件库存（Hardware Explorer）
-- 虚拟 Arduino、Pico、ESP32 板在页面内运行同一固件镜像，含 Wi-Fi 模拟
-- 3D 视图显示导线电压/LED 电流并告警，逻辑分析仪读取 I2C/SPI/串口/PWM
-- 生成打印构建指南、KiCad 原理图、购物清单与自动贴合的外壳
+- 读取订单/收据/表格/照片自动建立元件库
+- 虚拟板运行与真实板相同固件镜像，支持页内 Wi-Fi 模拟
+- 3D 视图测量导线电压、LED 电流并给出过载警告
+- 支持 Codex/Claude/Antigravity/Grok Build 及 OpenAI 兼容 API
 
 ## 适用场景
 
-- 用家里已有的元件做一个小装置，如土壤湿度提醒器
-- 没有实体开发板时在虚拟板上完成原型
-- 整理抽屉里的电子元件并生成缺件清单
-- 为一板一壳的设计生成可打印外壳
+- 用手头元件从一句话生成可运行的嵌入式小项目
+- 无实体板卡时在浏览器中虚拟测试固件
+- 为自制电路自动生成打印外壳与购物清单
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **Say what you want to build. The AI agent you already use picks the parts, wires them in 3D, writes the firmware, f
-> L131: |A program you already use|Codex, Claude, Antigravity or Grok Build, with its own sign-in|
-> L168: Hardwire runs locally and connects to whatever CLI tools, API keys, or local models you configure on your own mach
+> L5: **Say what you want to build. The AI agent you already use picks the parts, wires them in 3D, writes the firmware, f
+> L129: **An agent.** One of these:
+> L133: |A program you already use|Codex, Claude, Antigravity or Grok Build, with its own sign-in|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `f2a1afd4415f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `07db6d5ff972` · [字段定义](../../DATASET.md)*

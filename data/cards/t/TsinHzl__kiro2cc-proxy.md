@@ -2,9 +2,9 @@
 
 ⭐ 375 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/TsinHzl/kiro2cc-proxy) · 个人维护 · 中文 README
 
-**把 Kiro 账号模型代理为 Anthropic/OpenAI API 的 Rust 服务**
+**把 Kiro 账号模型代理给 Claude Code 与 OpenAI 客户端的 Rust 服务**
 
-Rust 编写的代理服务，将 Anthropic Claude API 与 OpenAI 格式请求转换为 Kiro API 请求，使持有 Kiro 账号的用户可在 Claude Code、Codex CLI 等客户端中使用 Kiro 支持的模型。机制上提供 SSE 流式输出、WebSearch 工具转换、extended thinking、function calling、OAuth Token 自动刷新、多账号优先级/均衡负载均衡与重试，并带可选 Web 管理面板。国内用户需配置本地 HTTP/SOCKS5 代理。
+将 Anthropic Claude API 与 OpenAI 格式请求转换为 Kiro API 请求的 Rust 代理服务，使用户能在 Claude Code、Codex CLI 等客户端中使用 Kiro 账号上的模型。提供 SSE 流式输出、extended thinking、function calling、Token 自动刷新、多账号负载均衡与自动故障转移，并带可选的 Web 管理面板。要求持有 Kiro 账号并导出凭证；国内使用需配置本地 HTTP/SOCKS5 代理，否则 Claude 模型请求返回 INVALID_MODEL_ID。README 附免责声明，声明与 AWS/Kiro/Anthropic 官方无关。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Rust 编写的代理服务，将 Anthropic Claude API 与 OpenAI 格式请求转
 
 ## 能力要点
 
-- Anthropic API 兼容与 /v1/chat/completions、/v1/responses 端点
-- 多账号优先级/均衡负载均衡与自动故障转移
-- OAuth Token 自动刷新与账号级 HTTP/SOCKS5 代理
-- 可选 Admin Web 面板管理账号与 API Key
+- Anthropic API 与 OpenAI API 双格式兼容端点（/v1/chat/completions、/v1/responses）
+- 多账号优先级/均衡负载均衡，单请求最多重试 9 次
+- 账号级 HTTP/SOCKS5 代理配置与 OAuth Token 自动刷新
+- 可选 Admin 网页面板，支持账号管理与 API Key 创建
 
 ## 适用场景
 
-- 在 Claude Code 中使用 Kiro 账号上的模型
-- 让 OpenAI SDK 客户端和 Codex CLI 走 Kiro 模型
-- 多账号轮询分摊请求并自动切换失效账号
+- 在 Claude Code 中使用 Kiro 账号的模型额度
+- 用 Codex CLI 或任意 OpenAI SDK 客户端接入 Kiro 模型
+- 团队多账号场景下做负载均衡与故障转移
+- 通过 Web 面板集中管理 Kiro 账号与 API Key
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ Rust 编写的代理服务，将 Anthropic Claude API 与 OpenAI 格式请求转
 ## 证据(README 行号)
 
 > L3: **将 Anthropic Claude API 请求转换为 Kiro API 请求的 Rust 代理服务**
-> L28: |**🧬 OpenAI 兼容 / Codex CLI**|提供 `/v1/chat/completions` 与 `/v1/responses` 端点，可直接接入 Codex CLI 及任意 OpenAI SDK 客户端|
 > L44: kiro2cc-proxy 是一个代理服务。它把标准的 Anthropic Claude API 请求转发给 Kiro（AWS 的 AI 编程工具），让你可以用 Claude Code使用Kiro账号的模型。
+> L46: > 一句话说明白，就是：它能把登录的Kiro账号上的模型代理到claude code上进行使用。否则的话就只能在Kiro IDE或者Kiro Cli上使用。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `86327a97d017` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d63165d08d3b` · [字段定义](../../DATASET.md)*

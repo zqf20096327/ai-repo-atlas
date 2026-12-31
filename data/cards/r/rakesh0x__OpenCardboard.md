@@ -2,17 +2,17 @@
 
 ⭐ 110 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/rakesh0x/OpenCardboard) · [官网](https://rakeshisanengineer.tech/opencardboard) · 个人维护
 
-**本地优先的对话式 AI 视频剪辑桌面应用**
+**本地优先的对话剪辑 AI 视频编辑器**
 
-基于 Electron + React + ffmpeg 的开源视频剪辑器：用户导入原始素材后，通过内置聊天或任意 MCP 客户端（Claude Code、Cursor 等）以自然语言驱动剪辑——本地 whisper.cpp 转写、场景检测、静音剪除、字幕、节拍同步剪切、动效合成与导出。转写等 AI 分析在本机运行（whisper.cpp/ffmpeg/本地 ONNX），云端模型按能力可选开启。所有剪辑操作记录在 append-only 操作日志中，支持撤销/重做与崩溃恢复，另内置仅回环的本地 MCP 服务器供外部 agent 无头编辑。素材文件不离开本机。
+Electron + React + ffmpeg 桌面应用：导入原始素材后经本地转录（whisper.cpp）、场景与节拍检测，用户通过聊天描述即可驱动 30+ 类型化工具完成剪辑、卡拉OK字幕、节拍同步与动效合成，时间线以 append-only op 日志为唯一事实来源，支持精确撤销与崩溃恢复。内置本地 MCP 服务器（loopback + bearer token），外部客户端可在窗口关闭时编辑项目。云模型为可选并逐能力标注；未签名安装包需 macOS 手动放行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 本地运行的转写（whisper.cpp）、场景检测与节拍检测，云端模型按能力可选
-- 30+ 类型化工具集，内置聊天与 MCP 客户端共用同一操作日志，支持撤销与无头编辑
-- 仅回环且带 bearer token 的本地 MCP 服务器（npx cutboard-mcp 提供 stdio 桥）
-- 硬件编码导出（VideoToolbox/NVENC/QSV/AMF）与 OTIO 交接至 Resolve/Premiere/FCP
+- 本地运行转录、场景检测与节拍检测，原始素材不出机器
+- 内置聊天与任意 MCP 客户端（Claude Code、Cursor 等）驱动同一套 30+ 工具
+- 时间线 op 日志实现精确撤销、崩溃恢复与 headless 编辑
+- 导出预设 TikTok/YouTube 等，硬件编码（VideoToolbox/NVENC/QSV/AMF），支持 OTIO 交接 Resolve/Premiere/FCP
 
 ## 适用场景
 
-- 用对话描述剪辑意图，让 agent 在真实时间线上完成粗剪、字幕与节拍同步
-- 不让素材离开本机的前提下完成含转写与字幕的短视频制作
-- 通过 MCP 让 Claude Code/Cursor 等外部 agent 无头驱动剪辑项目
+- 把口播素材自动去停顿并生成逐词字幕
+- 按音乐节拍网格自动对齐剪辑点
+- 通过自己的 agent 或 Claude Code 远程驱动项目剪辑
+- 剪辑成片后以 OTIO 交给 Resolve/Premiere 精修
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+ · 领域:音视频创作工具
 
 ## 证据(README 行号)
 
-> L23: - **Local-first.** Originals stay where they are. Transcription, scene detection, and beat
-> L24:  detection run on your machine (whisper.cpp, ffmpeg, local ONNX). Cloud models are
-> L36: |**Footage understanding**|Word-level transcript (whisper.cpp), scene detection with keyframes, optional VLM scene 
+> L3: ### Chat-to-edit video editing. Local-first. Open source.
+> L30:  detection run on your machine (whisper.cpp, ffmpeg, local ONNX). Cloud models are
+> L35: - **One tool set, every interface.** The built-in chat and any MCP client (Claude Code,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `67ac5b64c36d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bcd3f05ec4ee` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 98 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/imDarshanGK/AI-dev-assistant) · [官网](https://qyverixai.onrender.com/app) · 个人维护
 
-**给开发者的代码分析工作台：检测 bug、解释代码并给出改进建议**
+**面向开发者的代码分析工作台：解释、调试、改进建议与项目级扫描**
 
-FastAPI 后端加静态 HTML 前端的代码分析工作台：粘贴代码或上传 .zip（最多 20 个文件）即可获得语言检测、逐行 bug 检测（45+ 模式覆盖 7 种语言，Python 另有 AST 深度分析）、0-100 质量评分与前后对比 diff，另提供 AI 对话、SSE 流式分析、WebSocket 多人协作、JWT 账号体系与匿名历史记录。核心分析无需账号与 API key，完全离线可用；LLM 为可选项，未配置时 /chat 回退到规则引擎。提供 VS Code 扩展与 GitHub Action PR 机器人。
+基于 FastAPI 的代码分析工作台：粘贴代码或上传 ZIP 项目，返回语言检测、英文解释、基于规则与 Python AST 的 bug 检测（带行号与修复建议）、0-100 质量评分与前后 diff。核心分析不依赖 LLM API key 即可运行；配置后 /chat 与建议可升级为 LLM 输出。另支持 WebSocket 实时协作、CycloneDX SBOM 导出、OSV 依赖漏洞审计、GitHub Action PR 机器人与 VS Code 扩展。数据库默认 SQLite，可配置 PostgreSQL。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ FastAPI 后端加静态 HTML 前端的代码分析工作台：粘贴代码或上
 
 ## 能力要点
 
-- 45+ bug 模式检测覆盖 Python/JS/TS/Java/C++，Python 含 AST 分析
-- 可选接入 OpenAI/Groq/Ollama 等 OpenAI 兼容提供商，未配置时回退规则引擎
-- WebSocket 多人实时协作与 SSE 流式分析
-- VS Code 扩展（v0.1.0）与 GitHub Action PR 分析机器人
+- 规则式 + Python AST 深度分析，无需 LLM API key 即可运行
+- 支持 OpenAI、Groq、Ollama 或任意 OpenAI 兼容 provider 接入，含降级回退
+- 项目 ZIP 分析（最多 20 文件）生成评分、依赖清单与 CycloneDX 1.5 SBOM
+- WebSocket 多人实时协作与 GitHub Action PR 评论机器人
 
 ## 适用场景
 
-- 提交代码前检查 bug 并获得带行号的修复建议
-- 对上传的整个项目 zip 生成聚合质量评分与逐文件报告
-- 团队通过共享会话实时协作编辑并评论代码
-- 在 PR 上自动评论变更代码的分析结果
+- 提交代码前检测 bug 与质量评分
+- 上传项目 ZIP 生成依赖 SBOM 与漏洞审计
+- 团队共享会话中协作审查代码
+- 在 PR 中自动分析变更文件并评论结果
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ FastAPI 后端加静态 HTML 前端的代码分析工作台：粘贴代码或上
 
 ## 证据(README 行号)
 
+> L5:  An open-source AI-powered developer assistant that detects bugs, explains code in plain English, gives actionable i
 > L42: |**Ask AI**|Chat about your specific code - answered by an LLM when configured, or a rule-based fallback when not|
-> L73: |**LLM-Ready**|Plug in OpenAI, Groq, Ollama, or any OpenAI-compatible provider via env vars - with retry/backoff an
-> L140: The app can still run without external AI providers when `LLM_ENABLED=false`. Accounts, history, favorites, and li
+> L77: |**LLM-Ready**|Plug in OpenAI, Groq, Ollama, or any OpenAI-compatible provider via env vars - with retry/backoff an
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `7fa4ac9f53ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `072fba5dcbdf` · [字段定义](../../DATASET.md)*

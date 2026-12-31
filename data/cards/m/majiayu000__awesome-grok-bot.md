@@ -2,9 +2,9 @@
 
 ⭐ 236 · JavaScript · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/majiayu000/awesome-grok-bot) · [官网](https://majiayu000.github.io/awesome-grok-bot/) · 个人维护 · 中文 README
 
-**Grok Bot 公开分享页的可检索目录：浏览、筛选、一键添加**
+**Grok Bot 公开分享页的可搜索目录与双语指南**
 
-社区维护的非官方 Grok Bot 分享页目录，索引 x.ai/bot 上的公开 live share（声明 9129 条，0 条经维护者验证）。条目按 Coding、Inbox、Research、Finance、Content 等职业类别分组，提供 catalog.json、可搜索站点与 featured 起步清单；分享以配方方式复制名称、技能、例程与工作流记忆，不复制文件、登录凭据、API key 或自定义 MCP。提供双语说明与实测案例收录。目录依赖 x.ai 平台存在，条目可达性与安全性由用户自行核验。
+面向 x.ai/bot 平台用户的社区维护目录：索引 9161 条公开 Grok Bot 分享页（live shares），按 Coding、邮件、研究、内容发布、个人事务等 8 类工作分组，提供 featured 精选货架、字段实测案例与中英双语使用指南。分享页以模板（recipe）形式复制 bot 的名称、技能、例程与工作流记忆，不含凭据与私密数据；目录标注 verified 与 untested 状态，支持在线按类别过滤搜索。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 索引 9129 条公开 Grok Bot live share，按职业类别分组
-- 可搜索站点（majiayu000.github.io）支持按 category + shelf 筛选
-- 双语（英文/中文）说明与起步清单
-- 说明 share 的配方复制机制与不复制内容边界
+- 索引 9161 条公开 Grok Bot 分享页，每日更新
+- 按 8 类工作分组浏览，附 240 个 studio doors 编排类条目
+- 中英双语内容与可搜索站点（按类别 + 货架过滤）
+- 区分 verified/untested 状态并收集社区通过/失败报告
 
 ## 适用场景
 
-- 想为 Grok Bot 添加现成技能配置时浏览目录
-- 按工作任务（记账、招聘、内容运营等）找对应的 bot 模板
-- 想了解某个分享页的真实使用案例再决定是否 Add
+- 想找一个现成的 Grok Bot 模板（如记账、求职、航班比价）直接添加使用
+- 发布自己的 Grok Bot 分享页并提交收录
+- 了解各岗位上 bot 模板的覆盖情况与字段实测反馈
 
 ## 场景标签
 
-`精选清单` `工作流自动化` · 领域:效率与自动化
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L13: > Public `x.ai/bot` shares to preview and add, with field cases from people who use them.
+> L15: Catalog snapshot · 2026-12-30 · **0 verified / 9161 listed**
 > L19: Grok Bot is an always-on AI teammate on a shared cloud computer. This bilingual catalog indexes public **live share
-> L23: ## Contents
+> L21: > Unofficial, community-maintained catalog. Not affiliated with or endorsed by xAI. Grok is a trademark of xAI.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `4a548d5b279c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `6aadebf5670b` · [字段定义](../../DATASET.md)*

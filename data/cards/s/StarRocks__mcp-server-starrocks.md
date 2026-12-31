@@ -2,9 +2,9 @@
 
 ⭐ 202 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/StarRocks/mcp-server-starrocks) · 组织维护
 
-**连接 AI 助手与 StarRocks 数据库的 MCP 服务器**
+**让 AI 助手直接执行 SQL 并探索 StarRocks 数据库的 MCP 服务器**
 
-官方 StarRocks MCP Server，在 AI 助手与 StarRocks 集群之间提供桥接：支持执行 SELECT 查询与 DDL/DML 命令、列出数据库与表、读取表结构与系统指标，并生成含列定义、行数与样例数据的表/库概览（内存缓存）。需 Python 3.11+、可访问的 StarRocks FE 服务与 uv；通过 stdio/SSE/HTTP 等 MCP 传输模式由 MCP host 启动，另可 Docker 部署，HTTP 模式可选接入多种身份认证提供方。
+StarRocks 官方 MCP 服务器，在 AI 助手与 StarRocks 数据库之间充当桥梁：提供 SELECT 查询与 DDL/DML 写入工具、库表列举与 schema 读取（starrocks:// 资源）、内部指标访问（proc://）、表/库概览及内存缓存。连接参数支持环境变量、连接 URL、macOS Keychain 与 systemd 加密凭据。运行依赖 Python 3.11+ 与可达的 StarRocks FE 集群，通常由 MCP host 经 uv 自动拉取启动，亦支持 Docker 部署与多种传输模式；SSE 模式已弃用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 read_query 与 write_query 两类 SQL 执行工具
-- starrocks:// 与 proc:// 资源路径读取 schema 与内部指标
+- 直接 SQL 执行：read_query（SELECT）与 write_query（DDL/DML）
+- starrocks:// 资源读取库表 schema，proc:// 访问内部指标
 - 表/库概览内存缓存，可按需绕过
-- 支持 stdio/sse/http/streamable-http 四种传输模式
+- 支持 stdio/SSE/HTTP/Streamable HTTP 四种传输模式与 HTTP 认证
 
 ## 适用场景
 
-- 在支持 MCP 的 AI 助手中直接查询 StarRocks 数据
-- 让 AI 探索数据库结构与表概览后再写查询
-- 企业内网部署带认证的 MCP 数据库端点
+- 让 AI 助手直接查询和探索 StarRocks 数据库
+- 通过对话获取表结构与数据概览
+- 在 MCP host 中以标准协议接入 StarRocks 集群
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: # StarRocks Official MCP Server
 > L5: The StarRocks MCP Server acts as a bridge between AI assistants and StarRocks databases. It allows for direct SQL ex
-> L56: The MCP server is typically run via an MCP host. Configuration is passed to the host, specifying how to launch the 
+> L43: You generally do **not** need to install the package manually — the MCP host launches it for you via `uv` (see Conf
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `ef1f226af6c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `81ad6d861893` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 95 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/EvgenRublev/Minimax_Studio) · [官网](https://t.me/Evgeny_Rublev) · 个人维护
 
-**Windows 本地视频生成工作室：MiniMax H3 带声视频离线生成**
+**Windows 本地视频生成工作室：离线生成带音轨的影视级视频**
 
-基于 ComfyUI 的本地 Web/Electron 工作室，围绕 MiniMax H3 模型生成带音频的电影感视频，完全离线运行。安装脚本自动部署 ComfyUI、Python、torch 与 26 个自定义节点；功能涵盖两遍式生成、参考图/视频/音频、视频续接、DLSS 放大、RIFE/FILM 补帧、面部修复与 ControlNet 运动控制，并内置 Qwen3.5 9B LLM 助手协助提示词。限定 Windows 10/11 x64 与 NVIDIA GPU（8GB+ VRAM、CUDA 12.x）。
+基于 Electron 与 ComfyUI 打包的 Windows 桌面应用，围绕 MiniMax H3 模型提供文生视频/图生视频（含音轨）、视频延长与 Refine、ControlNet 运动控制、Tile Upscale、补帧与人脸修复，并内置图片编辑器、时间线剪辑、画廊、看板与提示词 LLM 助手。安装器自动配置 ComfyUI、Python、torch 等 288 个包（约 9 GB），模型另行下载；需 NVIDIA GPU 8 GB 显存起，装后完全离线运行，数据不出本机。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 两遍式视频+音频生成（low-res → latent upscale → high-res）与 Draft 快速模式
-- 内置 LLM 助手（Qwen3.5 9B，可选 Bonsai 2 27B）协助提示词与参考图理解
-- DLSS 5 放大、RIFE/FILM 补帧、Tile Upscale、按人脸点击的面部修复
-- 视频续接：keyframe conditioning + 参考帧锚定接缝
+- 两阶段生成带音轨视频，支持文本/首尾帧/参考图视频音频输入
+- 内置 LLM 提示词助手（Qwen3.5 等本地 .gguf 模型，CPU 可选后端）
+- 48 工具的本地 MCP 服务器供外部 AI 代理操控工作室
+- 语音输入经 transcribe.cpp 在 CPU 上离线转写
 
 ## 适用场景
 
-- 在本地 NVIDIA GPU 上离线生成带声音的视频
-- 用参考图/视频控制生成风格与运动轨迹
-- 将已有视频续接延长或提升到 720p–2160p 分辨率
+- 在本机离线生成和延长带音轨的短片
+- 对生成结果做高清重绘、补帧与音轨重制
+- 用时间线剪辑与看板整理并组装成品视频
+- 通过 MCP 让 AI 代理批量驱动生成任务
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`视频生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: Локальный веб-интерфейс для генерации кинематографичных видео со звуком на базе модели **MiniMax H3**. Работает полн
-> L91: - **Генерация видео + аудио** — двухпроходная (low-res → latent upscale → high-res)
-> L154: 5. Запускает студию в **собственном окне приложения (Electron)**: без адресной строки и табов, своя иконка и имя в
+> L3: Локальная студия для создания видео и изображений со звуком на модели **MiniMax H3**:
+> L91: - **Генерация** — двухпроходная генерация видео со звуком (low-res → latent upscale →
+> L13: |**Требования**|NVIDIA GPU от 8 ГБ VRAM (рекомендуется 12+ ГБ), драйвер NVIDIA **580 или новее** (CUDA 13)|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `eae6f4d60a28` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `0cb88d206d47` · [字段定义](../../DATASET.md)*

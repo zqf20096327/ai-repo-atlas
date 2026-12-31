@@ -2,9 +2,9 @@
 
 ⭐ 151 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ecwilsonaz/mediasage) · 个人维护
 
-**自托管 Plex/Jellyfin 音乐库的 AI 歌单与专辑推荐工具**
+**自托管 Plex/Jellyfin AI 歌单生成器，只推荐你拥有的曲目**
 
-MediaSage 是一个自托管 Web 应用，结合 LLM 与用户的 Plex 或 Jellyfin 音乐库生成播放列表并推荐专辑。其机制为"先过滤"：先按流派、年代、艺人、评分等条件筛选本地库，再将候选池交给 LLM，保证每条建议均可播放。库数据同步到本地 SQLite 缓存，过滤与计数在本地完成；支持多 LLM 提供商（含本地 Ollama）、定时刷新歌单、直接推送播放到 Plex 设备。无登录机制，需置于可信网络。
+MediaSage 是一个自托管 Web 应用，读取 Plex 或 Jellyfin 音乐库，结合 LLM 生成歌单与专辑推荐。核心机制是"先过滤后生成"：AI 只能看到用户库内的曲目，因此每条建议都可直接播放。库数据同步到本地 SQLite 缓存，过滤、计数在本地完成；支持按提示词或种子歌曲生成，可定时自动刷新歌单。需要 Docker、媒体服务器凭据及至少一个 AI 提供商的 API key，本地模型支持标记为实验性。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ MediaSage 是一个自托管 Web 应用，结合 LLM 与用户的 Plex 或 Jelly
 
 ## 能力要点
 
-- Filter-First 机制：AI 仅在用户自有曲库范围内推荐，歌单不为空
-- 本地 SQLite 库缓存与增量同步（Plex），过滤/计数在本地毫秒级完成
-- 多提供商支持：Google Gemini、Anthropic Claude、OpenAI GPT、Ollama 及 OpenAI 兼容自定义 API，含成本预估显示
-- 歌单定时自动刷新，失败 3 次自动暂停
+- Filter-First 机制：AI 仅在用户库内选曲，无缺失曲目
+- 支持 Gemini/Claude/OpenAI 及 Ollama 本地模型（实验性）
+- 库同步至本地 SQLite，生成前实时显示曲目计数
+- 歌单定时刷新、Plex 设备直接播放、多 NAS 平台部署模板
 
 ## 适用场景
 
-- 为 Plex/Jellyfin 自有音乐库按心情描述生成可立即播放的歌单
-- 获得基于个人口味画像的专辑推荐（含 Discovery 模式发现未购专辑）
-- 在 NAS（Synology/Unraid/TrueNAS）上自托管运行
-- 用本地模型（Ollama）在无外部 API 成本下生成歌单
+- 用自然语言为本地音乐库生成可直接播放的歌单
+- 基于一首种子歌曲扩展发现同风格的曲目
+- 每天或每周自动刷新指定歌单
+- 在群晖/Unraid/TrueNAS 上自托管部署
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ MediaSage 是一个自托管 Web 应用，结合 LLM 与用户的 Plex 或 Jelly
 
 ## 证据(README 行号)
 
+> L7: **AI-powered playlists and album recommendations for Plex and Jellyfin—using only music you actually own.**
 > L9: MediaSage is a self-hosted web app that creates playlists and recommends albums by combining LLM intelligence with y
-> L41: **Requirements:** Docker, a Plex server with music and a Plex token (or a Jellyfin server with music and a Jellyfin
 > L124: ### Multi-Provider Support
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `68b03dc7b770` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `3fabd8a095f1` · [字段定义](../../DATASET.md)*

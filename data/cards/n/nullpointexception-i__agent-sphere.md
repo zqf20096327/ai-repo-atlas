@@ -1,10 +1,10 @@
 # nullpointexception-i/agent-sphere
 
-⭐ 81 · Java · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nullpointexception-i/agent-sphere) · [官网](https://as.buukle.top) · 个人维护 · 中文 README
+⭐ 81 · Java · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nullpointexception-i/agent-sphere) · [官网](https://as.buukle.top) · 组织维护 · 中文 README
 
-**企业级 AI Agent 托管与编排平台：配置即交付多形态应用**
+**企业级 AI Agent 托管与编排平台：配置一次，多端交付**
 
-基于 Java 21/Spring Boot 3.4 的多租户 agent 托管、应用打包与协作平台，以 agent 实例为配置单元，将 LLM、工具、浏览器、记忆与模型路由打包为可配置实例，经聊天控制台、应用场景、任务/补全 API、嵌入式 widget、Chrome 扩展与本地桌面工具交付。能力来源覆盖 MCP/Skill/CLI/builtin/本地工具，支持两级 Hub 发布安装、L2 工具审批、Supervisor 型 Super Agent 路由、IM 协作及多 provider 故障转移。运行依赖 PostgreSQL 16 与 Redis 7，前端基于 React 19，可部署于 k3s。
+基于 Java 21 / Spring Boot 3.4 的多租户 Agent 平台，将 LLM、工具、浏览器、记忆与模型路由打包为可配置的 Agent 实例。运行时提供单 Agent 循环、L2 工具审批、任务三阶段执行（执行/结构化抽取/失败重精炼）、supervisor 主导的多 Agent 协作（Super Agent 数字员工）与 ACP 云-本地连接。能力供给覆盖 MCP/Skill/CLI/内置工具，两级 Hub 供发现与安装；交付面包括聊天控制台、应用场景、嵌入式 widget、Chrome 扩展与桌面端本地工具。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 实例级配置：prompt、模型路由、运行策略、循环预算与记忆绑定
-- MCP/Skill/CLI 两级 Hub（PLATFORM/ENTERPRISE）发布、关注与安装
-- 任务三阶段执行（execute→结构化抽取→schema 失败重整）与 cron 定时自动化
-- Super Agent 由 Router+Worker 实例与渠道绑定组成，回投 IM 等渠道
+- 实例级配置：模型路由、运行策略、循环预算与记忆治理
+- MCP/Skill/CLI 能力 Hub（PLATFORM/ENTERPRISE 两级发布与安装）
+- Super Agent 路由实例 + 工作实例 + 渠道绑定的多 Agent 协作
+- 任务 API 三阶段执行、cron 周期任务与回调/轮询交付
 
 ## 适用场景
 
-- 企业配置一次 agent 并经聊天、应用场景、任务 API 多端交付
-- 通过 MCP/Skill/CLI Hub 沉淀和分发团队能力
-- 用 Super Agent 作为数字员工接入 IM 与外部渠道
-- 外部业务系统经任务/补全 API 提交阶段性任务并回调取回结果
+- 团队把已配置的 Agent 通过聊天、应用场景与任务 API 交付给业务系统
+- 通过 IM/数字员工渠道让 Super Agent 路由并执行跨渠道工作
+- 在平台/租户两级管理能力发布、权限与审计
 
 ## 场景标签
 
@@ -38,7 +37,8 @@
 
 ## 证据(README 行号)
 
-> L23: > Package LLM + tools + browser + memory + model routing into a configurable **Agent instance**, and expose it thro
+> L25: AgentSphere is a multi-tenant **agent hosting, application packaging and collaboration platform**, not a single age
+> L122: Capabilities come from MCP servers, Skills, CLI commands, builtin tools (Java SPI) and desktop local tools. MCP/Sk
 > L63: |Core value|Let teams configure an agent once and deliver it through chat, application scenes, collaboration, tasks
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `3a8012372878` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `44b68e40ec88` · [字段定义](../../DATASET.md)*

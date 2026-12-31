@@ -2,15 +2,15 @@
 
 ⭐ 239 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · [官网](fastbrowse.ai) · 组织维护
 
-**浏览器 agent 库/CLI：LLM 驱动操作页面并逐句引用出处**
+**浏览器 agent：LLM 驱动页面操作，答案逐句引用页面原文**
 
-fastbrowse 提供 CLI、Python 库、Node/Go SDK、MCP 服务器与编码 agent 技能等多种接口，让 LLM 在真实浏览器中执行用户描述的任务并返回带引用的回答。机制上：页面被索引为编号控件供 LLM 选择动作，无需维护选择器；每个回答中的声明须引用页面原文并附跳转链接；提交、支付、删除等不可逆操作由代码门控，密钥按 origin 绑定，模型只看到名称。需 uv、Python 3.13+ 与 Chrome 扩展，默认经 OpenRouter 计费，也可配本地模型免 API key 运行。
+fastbrowse 提供 CLI、Python 库、Node/Go SDK、MCP 服务器与浏览器扩展，用 LLM 在页面已有控件中按编号选择动作完成浏览器任务。机制包括页面控件索引、每条回答附带页面原文引用与跳转链接、代码层限制提交/支付/删除等不可逆动作与花费上限。需要 uv 与 Chrome 扩展，模型可接 OpenRouter 托管端点或本地 Ollama/LM Studio/vLLM，另提供 fastbrowse Cloud 托管 API。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,26 @@ fastbrowse 提供 CLI、Python 库、Node/Go SDK、MCP 服务器与编码 agent 
 
 ## 能力要点
 
-- 页面索引为编号控件，LLM 按号选动作，无选择器可维护
-- 回答中每条声明引用页面原文并附可跳转链接
-- 代码门控不可逆操作与消费限额（步数/时间/美元）
-- 支持 OpenRouter、OpenAI、Anthropic 及 Ollama、vLLM 等本地端点
+- 页面控件编号索引，LLM 只能选择页面上存在的动作
+- 回答中每条声明引用页面原文并可滚动定位
+- 代码层门控不可逆动作、密钥按 origin 输入、步数/时间/美元限额
+- CLI、Python/Node/Go SDK、MCP 服务器与 coding agent skill 多种接口
 
 ## 适用场景
 
-- 让 agent 在自己登录的 Chrome 中完成网页任务并核对引用
+- 让 agent 在我已登录的 Chrome 里完成下单、表单等网页任务
+- 抓取网页信息并要求每条结论都有页面出处
 - 用本地模型跑浏览器自动化，数据不出内网
-- 传 schema 让网页数据返回为校验过的结构化结果
-- 作为 MCP 服务器或 SDK 嵌入应用与编码 agent
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: A browser agent that picks from the controls a page has, cites the page for every claim, and keeps
-> L16: - **It acts on what the page has.** Each page is indexed into the controls it has, and an LLM is shown them by numb
-> L86: uvx fastbrowse "What is the title of the top story right now?" --start https://news.ycombinator.com/
+> L34: - **One agent, every interface.** A CLI, a Python library, Node and Go SDKs that need no Python, an MCP
+> L120: A run uses two models, and you pick each one:
+> L122: - **The LLM driver** picks actions and composes answers. `FASTBROWSE_LLM_PROVIDER` selects OpenRouter (the default
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `4e0778b48af9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `88a2549ab235` · [字段定义](../../DATASET.md)*

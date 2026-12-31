@@ -2,9 +2,9 @@
 
 ⭐ 149 · Kotlin · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Wuki60/MrCuisineVibeConnect) · [官网](https://toqueapp.org) · 个人维护
 
-**为 Lidl Monsieur Cuisine 烹饪机器人提供替代界面与多源食谱**
+**给 Monsieur Cuisine 厨师机的替代界面与配套应用**
 
-Toque 是运行在 Monsieur Cuisine Connect/Smart 机器人自身平板上的替代界面（Android APK），读取官方 Lidl 食谱、社区站 toqueapp.org 食谱以及用户自托管的 Mealie/Tandoor 服务器食谱，支持引导式烹饪与按机器人档案区分的多机管理。配套 Android 手机应用经家庭 Wi-Fi 直连控制（含安全限制），另有 Home Assistant 只读集成。安装通过 AI agent 驱动的脚本完成 root/备份/刷入，需 1–2 小时；Smart 机型处于测试阶段，官方声明与 Lidl 无关联。
+Toque 运行在 Lidl Monsieur Cuisine Connect/Smart 厨师机自带平板上，替换原厂应用，读取 Lidl 官方食谱、toqueapp.org 社区食谱及用户自建 Mealie/Tandoor 服务器食谱，提供引导式烹饪与多语言界面。配套 Android 应用 Toque Compagnon 经家庭 Wi-Fi 跟踪烹饪进度并有限控制，支持 Home Assistant 只读集成与 MQTT 状态发布。安装需 root 厨师机：可由 AI 代理按 AGENTS.md 执行 setup 脚本，或按 Windows/macOS/Linux 手动指南操作。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Toque 是运行在 Monsieur Cuisine Connect/Smart 机器人自身平板上的替
 
 ## 能力要点
 
-- 读取 Lidl 官方食谱 API、toqueapp.org 社区食谱与 Mealie/Tandoor 自托管食谱
-- AI agent 引导安装：AGENTS.md 配合 PowerShell/Shell 脚本完成备份、root、刷机与安装
-- Toque Compagnon 手机应用经局域网配对，支持只读模式与安全限制命令
-- 支持 9 种界面语言，适配 7 英寸屏与旋钮、Android 6 / 1 GB RAM 设备
+- 下载约 1700 份 Lidl 官方食谱（含每步机器参数），无需账号
+- 读取用户自建 Mealie/Tandoor 服务器的食谱并解析步骤参数
+- 配套手机应用经本地 Wi-Fi 配对，支持只读模式与 Home Assistant/MQTT 集成
+- 提供 AGENTS.md 与 setup 脚本，可由 AI 代理自动完成 root 安装流程
 
 ## 适用场景
 
-- 替换烹饪机器人的原厂界面，继续使用官方 Lidl 食谱
-- 把自托管 Mealie/Tandoor 食谱同步到机器人上引导烹饪
-- 用手机在厨房实时跟进度并有限控制机器人
-- 让 AI agent 代为完成机器人的刷机安装流程
+- 替换 Lidl 厨师机原厂界面并继续使用官方食谱
+- 把自托管 Mealie/Tandoor 食谱同步到厨师机
+- 在手机上跟踪烹饪进度并有限控制厨师机
+- 把厨师机状态接入 Home Assistant 家庭自动化
 
 ## 场景标签
 
- · 领域:智能家居/烹饪设备工具
+ · 领域:智能家居/厨房设备
 
 ## 证据(README 行号)
 
-> L6: the **Connect**, and the **Smart** in test. It runs on the robot's own tablet instead of the stock app
-> L97: The easiest way: let an AI agent that can operate your Windows PC or Mac (Claude, ChatGPT,
-> L150: - **Dark night-blue interface** designed for the robot's 7" screen and rotary knob, and smooth on its
+> L5: **Toque** is a fast, modern replacement interface for the Lidl **Monsieur Cuisine** kitchen robots:
+> L98: ## Install with an AI agent (Connect)
+> L119: Allow 1 to 2 hours. Without an agent: docs/INSTALLATION.md (Windows) or
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `879c8c7c5324` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1e3934caba00` · [字段定义](../../DATASET.md)*

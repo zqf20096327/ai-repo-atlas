@@ -2,9 +2,9 @@
 
 ⭐ 82 · C · MIT · 推送 2026-12-30 · [GitHub](https://github.com/benmaster82/Pithos) · [官网](https://benmaster82.github.io/Pithos/) · 个人维护
 
-**本地 LLM 推理引擎：C11 无依赖单执行文件，含终端聊天、API 服务器与 Agent**
+**面向个人用户的零依赖 C 语言本地 LFM2 系列模型推理引擎**
 
-用 C11 从零编写、构建期无外部库的本地推理引擎，读取 GGUF 格式的 Liquid AI LFM2/LFM2.5/LFM3 系列 GGUF 模型（Qwen3.6、Qwen4、Inkling 2 Mini、d1 为实验性支持），提供终端聊天、OpenAI 兼容 HTTP 服务器、Pandora 网页 Agent、终端 Agent 与语音（LFM3-Audio-2B 转录/翻译/合成，18 种语言）。CPU 用 AVX2/NEON 内核推理，GPU 加速可选 OpenCL/Direct3D 12/Vulkan 后端；支持专家权重从磁盘流式读取以运行大于内存的模型；提供 Xbox One/Series S 开发者模式安装包。预编译二进制覆盖 Windows x64、Linux x64/ARM64，亦可源码构建。
+用 C11 从零实现、构建期无外部库的本地推理引擎，运行 Liquid AI LFM2/LFM2.5/LFM3 架构的 GGUF 模型，另实验性支持 Qwen、Inkling 2 Mini、MiniCPM5 等。单可执行文件内含终端聊天、OpenAI 兼容 HTTP 服务器、Pandora 网页 agent、终端 agent 与语音输入输出。CPU 用 AVX2/NEON 整数内核，GPU 可选 OpenCL/D3D12/Vulkan 后端，支持超出内存的模型从磁盘流式读取专家权重。提供 Windows/Linux/macOS 预编译二进制，Xbox 开发者模式下可运行。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单执行文件集成推理引擎、OpenAI 兼容服务器、网页与终端 Agent
-- 无依赖 C11 实现，CPU AVX2/AVX/NEON 整数内核原位读取量化权重
-- 可选 OpenCL / Direct3D 12 / Vulkan GPU 后端，--gpu auto 自动选择
-- 专家流式读取（--stream-experts）使 13.5 GiB 模型可在 16 GB RAM 运行
+- C11 无依赖实现，单可执行文件含聊天、服务器、网页 agent、终端 agent 与语音
+- OpenAI 兼容 API：chat、audio 与 embeddings 端点
+- 专家权重从磁盘流式读取，可在 16 GB 内存运行 13.5 GB 模型
+- 可选 OpenCL / Direct3D 12 / Vulkan GPU 加速，并支持 Xbox 主机运行
 
 ## 适用场景
 
-- 在没有外部依赖的环境里本地运行 LFM2.5 系列 GGUF 模型
-- 局域网内提供 OpenAI 兼容的聊天与音频 API 服务
-- 让终端 Agent 在项目目录里执行 shell 命令、修复代码并运行测试
-- 在 Xbox 主机开发者模式上部署家庭网络推理服务器
+- 在普通笔记本上本地运行 LFM2.5 模型聊天
+- 局域网内自建 OpenAI 兼容 API 服务
+- 让终端 agent 读写文件、跑命令完成编码任务
+- 在 Xbox 主机上给家庭网络提供语音助手服务
 
 ## 场景标签
 
-`推理引擎` `编码 Agent` · 领域:编码与开发
+`推理引擎` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L39: Pithos is an inference engine written from scratch in C11 with **no dependencies**: no external
-> L77: - OpenAI-compatible HTTP server with prompt reuse across turns, also after a restart.
-> L83: - **Pandora**, a single-file web chat with an agent mode: web search, files, calculator and any
+> L41: Pithos is an inference engine written from scratch in C11 with **no dependencies**: no external
+> L80: - OpenAI-compatible HTTP server with prompt reuse across turns, also after a restart.
+> L133: build\pithos.exe --server                  OpenAI-compatible API + web interface
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `7a54fdd761ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `d1e148f12cac` · [字段定义](../../DATASET.md)*

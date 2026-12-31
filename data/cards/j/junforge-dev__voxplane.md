@@ -1,10 +1,10 @@
 # junforge-dev/voxplane
 
-⭐ 277 · Python · 推送 2026-12-30 · [GitHub](https://github.com/junforge-dev/voxplane) · [官网](https://junforge-dev.github.io/voxplane/) · 组织维护 · 中文 README
+⭐ 277 · Python · 推送 2026-12-30 · [GitHub](https://github.com/junforge-dev/voxplane) · [官网](https://junforge-dev.github.io/voxplane/) · 个人维护 · 中文 README
 
-**本地运行的 macOS/Windows DICOM 阅片器，浏览 CT/MR/PET 与分割**
+**本地运行的 macOS/Windows DICOM 阅片器，支持大体积 CT 序列与 AI 分割**
 
-面向医学影像阅片的桌面应用：从文件夹或 ZIP/RAR/7z 等压缩包打开大型 CT 序列，提供 2D 阅片、MPR/CPR 重建、3D 体绘制、PET/CT 融合与 SUV 测量、ROI/VOI 统计与阈值/画笔三维分割。通过 DICOMweb（QIDO/WADO）与 DIMSE（C-ECHO/C-FIND/C-MOVE）连接 PACS。可选安装 TotalSegmentator、MONAI、PyRadiomics 做器官分割、肺结节候选与影像组学。macOS 包未经公证，Windows 包未签名。
+面向影像阅片的桌面应用：从文件夹或 ZIP/RAR 等压缩包打开大型 CT 序列，支持 MPR/CPR 重建、3D 体绘制、PET/CT 融合与 SUV 测量、测量标注与三维分割。通过 DICOMweb（QIDO-RS/WADO-RS）与 DIMSE（C-ECHO/C-FIND/C-MOVE/C-STORE）对接 PACS。可选安装 TotalSegmentator、MONAI、PyRadiomics 做本地器官分割、肺结节候选与影像组学特征提取。提供 macOS 与 Windows 安装包，也可用 uv 从源码运行；Mac 包未经 Apple 公证。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 1,000 层 CT 文件夹打开 0.565 秒出首图，安装包小于 85 MB
-- DICOMweb 与 DIMSE 双通道连接 PACS
+- 拖入即阅：3,600 层 CT 序列与 1 GB ZIP 直接打开（附基准表）
+- PACS 对接：DICOMweb 与 DIMSE（C-ECHO/C-FIND/C-MOVE/C-STORE）
 - 可选本地 AI：TotalSegmentator 器官分割、MONAI 肺结节候选
-- 导出 DICOM SEG、TID 1500 SR、PDF 报告与匿名 DICOM
+- 导出 DICOM SEG、TID 1500 SR、匿名 DICOM 与 3D Slicer 格式交换
 
 ## 适用场景
 
-- 本机浏览大型 CT/MR/PET 序列并做 MPR 与 3D 重建
-- 从 PACS 查询下载影像后完成测量与标注
-- 与 3D Slicer 交换 DICOM SEG/NRRD 分割结果
-- 批量计算 VOI 体积、HU 统计并导出科研 CSV
+- 在 Mac 或 Windows 上本地查看大型 CT/MR/PET 序列并做 MPR 与 3D 重建
+- 从科室 PACS 查询下载影像后离线阅片与测量
+- 用本地 AI 分割生成器官掩膜后人工复核并批量统计体积与 HU
+- 导出 DICOM SEG/SR 或匿名 DICOM 用于科研交付
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:医疗影像/桌面工具
 
 ## 证据(README 行号)
 
-> L60: - 可选本地 AI　TotalSegmentator 进行 CT 器官分割、生成肾囊肿候选掩膜。MONAI 提供肺结节候选框与评分，供人工复核。
-> L61: - 影像组学　PyRadiomics 从 CT 与对齐的三维掩膜提取特征，可独立安装。肺结节候选框需先勾画或导入掩膜。
+> L1: # VoxPlane · DICOM 阅片器
+> L69: - 可选本地 AI　TotalSegmentator 进行 CT 器官分割、生成肾囊肿候选掩膜。MONAI 提供肺结节候选框与评分，供人工复核。
+> L70: - 影像组学　PyRadiomics 从 CT 与对齐的三维掩膜提取特征，可独立安装。肺结节候选框需先勾画或导入掩膜。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6ada2a38f291` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2d54ae937e3b` · [字段定义](../../DATASET.md)*

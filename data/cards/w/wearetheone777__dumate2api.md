@@ -2,9 +2,9 @@
 
 ⭐ 93 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/wearetheone777/dumate2api) · [官网](https://github.com/wearetheone777/dumate2api#readme) · 个人维护 · 中文 README
 
-**把百度搭子等五上游转成三协议 API 的本地网关**
+**五条上游聚合为 OpenAI/Anthropic/Google 三协议 API 的网关**
 
-以 Node 运行的 API 网关，将百度搭子（DuMate）、千问办公、TRAE Work、Qoder、WorkBuddy 五条上游通道统一转成 OpenAI / Anthropic / Google 兼容接口（含 Responses 线格式），供 Codex CLI、Claude Code、cc-switch 等客户端接入；靠模型名前缀路由到各通道，未知前缀返回 400。附带深色网页管理端，覆盖账号池、签到与积分明细、请求埋点、告警与备份；另提供 MCP stdio 与 CLI 两种不经 HTTP 的形态。桌面后端链路仅限 Windows，macOS/Linux 走网页凭证。
+Node.js 实现的 API 网关：把百度搭子（DuMate）、千问办公、TRAE Work、Qoder、WorkBuddy 五条上游通道统一转换为 OpenAI / Anthropic / Google 兼容接口（含 Responses 线格式），供 Codex CLI、Claude Code、cc-switch 等客户端调用。按模型名前缀分流，未知前缀直接返回 400。附带深色管理控制台（仪表盘、用量统计、签到积分、账号管理、告警），并提供 MCP stdio 与 CLI 两种不经 HTTP 的使用形态。桌面后端链路仅限 Windows，其他平台走网页凭证。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 五条上游通道 → OpenAI / Anthropic / Google 三协议兼容输出，含 Codex CLI 使用的 Responses 格式
-- 模型名前缀显式路由，未知前缀直接 400 不静默回落
-- 网页管理端：账号池、签到积分、请求日志、429 来源标记与告警流水
-- 提供 MCP stdio / CLI 形态，不经 HTTP 且无需 API Key 鉴权
+- 五条上游通道统一转换为 OpenAI / Anthropic / Google 三协议接口，含 Responses 线格式
+- 网关本体只用 Node 内置模块，凭证自持、无需官方客户端常驻
+- 提供 MCP stdio（默认只读、写工具按 token 白名单）与 CLI 交互 REPL
+- 深色控制台覆盖仪表盘、签到积分、倍率账本、告警事件流水与双角色账户管理
 
 ## 适用场景
 
-- 让 Codex CLI / Claude Code 通过本地网关调用百度搭子等上游账号
-- 集中管理多个上游账号的签到、积分与额度用量
-- 在局域网内为多个客户端统一签发 API Key 并审计请求日志
+- 在 Codex CLI / Claude Code 里调用百度搭子等国内上游模型
+- Docker 部署到服务器统一管理多账号凭证池
+- 通过 MCP 把上游模型挂进 Claude Desktop 等宿主
+- 需要区分上游限流与网关限流的 429 诊断
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L13: **五条上游 → 三协议网关（含 Responses）。** 把百度搭子（DuMate）、千问办公、TRAE Work、Qoder、WorkBuddy 统一转成 **OpenAI / Anthropic / Google 兼容 A
-> L120: |9080|网关（OpenAI / Anthropic / Google）|
+> L29: - **五通道前缀分流** —— 靠模型名前缀显式路由，未知前缀直接 400，不静默回落；另有 `qianfan/` 千帆原生透传（唯一支持 JSON mode 的端点）、`qwen-acp/` 千问 ACP 会话、`traeba
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `7971ee1268f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `333c506b72b4` · [字段定义](../../DATASET.md)*

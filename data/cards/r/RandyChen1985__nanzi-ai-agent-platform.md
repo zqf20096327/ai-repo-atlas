@@ -2,9 +2,9 @@
 
 ⭐ 298 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/RandyChen1985/nanzi-ai-agent-platform) · 个人维护 · 中文 README
 
-**面向企业的多智能体编排与 ChatBI 数据分析平台**
+**企业级多智能体编排与 ChatBI 数据洞察平台**
 
-基于 AgentScope 与 FastAPI 的企业级智能体平台，覆盖对话编排、Text-to-SQL 查数、RAG 知识库、五策略安全沙箱执行与 Token 审计治理。支持多 Agent 委派协作、Redis 长期记忆、MCP 双向集成与嵌入式 Chat SDK，提供用户/角色/菜单级 RBAC 与 LDAP/SSO 登录。README 未提供模型本地推理能力，模型调用依赖外部 API 端点配置。
+基于 AgentScope 与 FastAPI 构建的企业智能体平台，链路覆盖对话编排、数据与知识检索、沙箱执行、开放集成与治理审计。核心机制包括 Main 主助手智能委派子专家（串/并行 sub_agent_call）、五策略沙箱（Local/Docker/K8s/E2B/SSH）、ChatBI 的 Text-to-SQL 闭环与 SQL 自愈、RAG 知识库预检索注入、Redis 长期记忆，以及 MCP 双向集成与 RBAC/审计。声明为个人开源项目，MIT 协议，通过 Docker 镜像或 dev.sh 脚本部署，需自备数据库与 Redis。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多 Agent 智能委派与专家直选（sub_agent_call 串行/并行）
-- ChatBI Text-to-SQL 闭环：SQL 护栏、报错自愈与 sql_plan 计划推演
-- 五策略安全沙箱（Local/Docker/K8s/E2B/SSH）与浏览器自动化接管
-- 企微/钉钉/飞书/邮件/Webhook 多通道定时任务与全链路 Trace
+- 多智能体委派：Main 主助手经 sub_agent_call/batch_call 委派系统专家
+- 五策略安全沙箱与浏览器自动化会话接管
+- ChatBI Text-to-SQL 闭环：SQL 自愈、sql_plan 计划推演、黄金报表订阅
+- MCP 双向集成：出站透传用户身份，入站 OAuth2 服务台
 
 ## 适用场景
 
-- 企业自然语言直查业务数据库并生成订阅报表
-- 搭建多专家协同的内部智能助手并嵌入业务系统
-- 统一管理知识库检索、长期记忆与权限审计
+- 企业内搭建多专家协作的智能助手并接入自有业务系统
+- 让业务人员用自然语言直查数仓并订阅周期报表
+- 构建带知识库检索与长期记忆的客服/问答机器人
+- 需要 RBAC 权限与 Token 消耗审计的智能体落地场景
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `数据分析` `RAG` · 领域:Agent 开发
+`多智能体` `数据分析` `聊天机器人` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: > **企业级 AI 智能体编排与执行平台**
-> L74: * **智能委派**：未指定智能体时进入 `Main` 自主判断，需要时经 `sub_agent_call` / `sub_agent_batch_call` 委派授权专家，不设外层语义路由 LLM。
-> L27: **NanZi 智能体平台** 是专为企业级复杂场景打造的 AI 智能中枢。
+> L29: > 一句话概括：把 **对话编排 → 数据与知识检索 → 安全执行 → 开放集成 → 治理审计** 串成一条链路，细节见下方 核心能力。
+> L120: 系统底层基于 **6 阶段异步流水线 (PipelineRunner)** 驱动，遵循 **「确定入口 → 委派/分发 → 执行 → 交付」** 链路：
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `550834d498d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `55dc9dd40cbe` · [字段定义](../../DATASET.md)*

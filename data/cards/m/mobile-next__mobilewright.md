@@ -2,9 +2,9 @@
 
 ⭐ 565 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/mobile-next/mobilewright) · [官网](https://mobilewright.dev) · 组织维护
 
-**面向移动端 iOS/Android 应用与设备的自动化测试框架**
+**给 iOS/Android 应用自动化与 E2E 测试的 Playwright 式框架**
 
-以 Playwright 风格 API 统一控制 iOS 与 Android 的模拟器、仿真器和真机，提供四种使用形态：扩展 Playwright Test 的端到端测试包、shell 命令行工具、MCP 服务器和 JS/TS 脚本库。测试包提供 device/screen fixtures、自动等待定位器、重试断言与 HTML 报告；CLI 输出带元素引用的 accessibility 快照；并附带教 coding agent 编写测试与从 Appium 迁移的技能插件。本地自动化需 Node.js 22.12+，iOS 需 Xcode，Android 需 JDK 与 Android SDK，真机需开发者签名描述文件。
+统一 API 驱动 iOS 与 Android 的模拟器、仿真器与真机的移动自动化与测试框架，开发者体验参照 Playwright。提供四种使用形态：扩展 Playwright Test 的测试框架（device/screen fixtures、auto-waiting、HTML 报告）、供 shell 命令控制设备的 CLI（返回带元素引用的 accessibility 快照）、供 AI agent 调用结构化工具的 MCP 服务器，以及 JavaScript/TypeScript 脚本库。附带配套 agent skill 与迁移自 Appium 的 skill。要求 Node.js 22.12+，本地自动化需 Xcode 或 JDK 与 Android SDK。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 一套 API 覆盖 iOS/Android 模拟器、仿真器与真机
-- Playwright 风格 API：链式定位器、自动等待、重试断言
-- 面向 coding agent 的 CLI 与 MCP 服务器两种接入方式
-- 内置从 Appium 迁移测试套件的 agent 技能
+- 统一 API 控制 iOS/Android 模拟器、仿真器与真机
+- 四种形态：Test 测试框架、CLI、MCP 服务器、脚本库
+- CLI 输出带元素引用的 accessibility 快照并可生成测试代码
+- 提供 Claude Code/Cursor 插件与 Appium 迁移 skill
 
 ## 适用场景
 
-- 为 iOS 和 Android 应用编写端到端回归测试
-- 让 coding agent 通过 CLI 或 MCP 探索应用流程并生成测试
-- 在真机上自动化原生与混合应用并截屏验证
-- 把已有 Appium 测试套件逐步迁移到新框架
+- 给 iOS 和 Android 应用写可重复运行的端到端测试
+- 让编码 agent 通过 CLI 或 MCP 探索并操作真机上的应用
+- 用脚本自动化移动应用的交互与截图
+- 把已有 Appium 测试套件逐步迁移过来
 
 ## 场景标签
 
- · 领域:移动开发/测试自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: **Mobilewright is a framework for mobile automation and testing.** Control iOS and Android devices, simulators, and 
-> L265: - **iOS and Android** — automate native and hybrid apps on simulators, emulators, and real devices.
-> L197: Mobilewright MCP gives AI agents device control through the Model Context Protocol. The `@mobilewright/mcp` packag
+> L282: - **Agent workflows** — use the CLI for shell-based agents or MCP for agents that call structured tools.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f81b5df6cec8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4ea68c170fff` · [字段定义](../../DATASET.md)*

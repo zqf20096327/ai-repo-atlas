@@ -2,9 +2,9 @@
 
 ⭐ 302 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/DemonGatanjieu/Anomalous_Model_Browser) · 个人维护 · 中文 README
 
-**给 ComfyUI 用户的本地模型资产与工作流管理伴侣**
+**ComfyUI 内的零自定义节点本地素材管家与创作工作台**
 
-以 ComfyUI 扩展形式运行的纯本地伴侣工具，零自定义节点、加载时不占显存。功能包括：模型文件导入与分类归位（读取 safetensors/gguf 头部识别类型与基础模型）、按 SHA-256 哈希在 Civitai 匹配封面与触发词、通过模型指纹一键修复工作流缺失模型、按提示词等条件检索输出图库并拖回画布还原工作流。可选接入云 LLM（MCP 协议）作为协作助手，画布旁展示 AI 所做修改并支持一键撤销与隐私模式。
+以 ComfyUI 插件形式安装（Manager 一键或 git clone，零自定义节点、无需额外 Python 包），提供模型页（SHA-256 指纹认领真名/封面/触发词、版本折叠、缺失模型找回）、图库（按提示词/LoRA/seed/哈希搜索并拖回还原工作流）、提示词工坊（双语词块、调权重、Tab 接节点）、角色设定集与工作流比一比等页面。所有功能 100% 本地运行、不占显存、改动可撤销；AI 副驾驶完全可选，用户自接 Claude/Cursor 等 MCP 客户端，并提供默认只动副本、先问权限、隐私代号替换等约束机制。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 按 SHA-256 哈希匹配 Civitai，识别 25+ 新架构的离线文件头检测
-- 模型指纹机制在工作流打开前自动找回被移动/重命名的模型
-- 图库按提示词、checkpoint、LoRA、seed、模型哈希检索，拖图还原工作流
-- 可选 MCP AI 协作：改动记录于 Activity 并可一键撤销，支持隐私模式
+- 按 SHA-256 指纹认回改名/挪动模型，缺失模型列出下载
+- 全 output 文件夹搜索并拖图还原完整工作流
+- 双语词块提示词工坊与中文一句直接出图
+- 可选 MCP AI 副驾驶：默认改副本、先问权限、隐私代号
 
 ## 适用场景
 
-- 整理下载目录里散乱的模型文件并自动归入 ComfyUI 对应文件夹
-- 打开他人分享的工作流时一键补齐缺失的模型文件
-- 在大量出图中按提示词和模型检索并恢复当时的完整工作流
-- 让云端 LLM 在隐私可控的前提下协助搭建 ComfyUI 节点图
+- 整理散落的模型文件并找回打开工作流时的红框缺失模型
+- 按关键词搜回过往出图并复现当时的工作流
+- 不连线直接写一句中文出图或批量跑漫画分镜
+- 在本机用自己的 MCP 客户端指挥 ComfyUI 出图
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L4: *A 100% local companion for ComfyUI's everyday chores — zero custom nodes, zero VRAM.*
-> L30: - **Zero custom nodes.** The canvas and nodes stay 100% standard ComfyUI (or node packs you already installed), so 
-> L70: Want a cloud LLM (Claude, Cursor, Antigravity, or other MCP apps) to help wire, organize, and explore ComfyUI route
+> L71: #### 5. Connect your own AI (optional — AMB keeps the rules)
+> L159: #### 5. 接上你自己的 AI 副驾驶（完全可选，规矩由 AMB 守住）
+> L23: - **Zero custom nodes, zero lock-in.** Everything uses native ComfyUI nodes; exported PNGs and workflows open clean
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b89282be7866` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `850962bb687d` · [字段定义](../../DATASET.md)*

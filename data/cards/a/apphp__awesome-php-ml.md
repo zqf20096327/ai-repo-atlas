@@ -1,10 +1,10 @@
 # apphp/awesome-php-ml
 
-⭐ 117 · PHP · MIT · 推送 2026-12-30 · [GitHub](https://github.com/apphp/awesome-php-ml) · [官网](https://apphp.github.io/awesome-php-ml/) · 组织维护
+⭐ 117 · PHP · MIT · 推送 2026-12-30 · [GitHub](https://github.com/apphp/awesome-php-ml) · [官网](https://apphp.github.io/awesome-php-ml/) · 个人维护
 
-**PHP 开发者的机器学习与 AI 库策展清单**
+**面向 PHP 开发者的机器学习/AI/NLP/LLM 库策展清单**
 
-面向 PHP 开发者的资源清单，收录机器学习、深度学习、NLP、计算机视觉、数值计算、ONNX 推理运行时及 LLM API 客户端等类别的 PHP 库与工具。按领域分类组织，标注 🌟/🧪/⚠️ 维护状态标记，提供按任务选库的使用指南、Quick Start 的 composer 安装命令与示例配方，并列出 PHP 版本与扩展要求。自身为清单项目，不包含可运行的模型或软件。
+以 awesome-list 形式收录 PHP 生态中用于机器学习、AI、NLP、LLM 与数据科学的库和工具，按经典 ML、深度学习、NLP、计算机视觉、数学基础、核心 ML 基础设施、LLM 客户端与 AI API 等分类组织，附🌟/🧪/⚠️标记区分成熟度。面向希望在现有 PHP 应用中加入智能功能或构建 AI 系统的 PHP 开发者，提供 Quick Start、RAG/翻译/视觉等示例组合与推荐核心栈，并给出 PHP 版本、扩展与内存要求。
 
 ## 筛选速览
 
@@ -15,21 +15,22 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按 ML/深度学习/NLP/CV/数学/推理运行时/LLM API 等类别组织的策展清单
-- 提供按目标任务的选库指南与示例配方（RAG、翻译、视觉等）
-- Quick Start 给出 rubix/ml、php-ai/phpml 的 composer 安装命令
-- 条目带 🌟/🧪/⚠️ 状态标记
+- 按 ML/深度学习/NLP/视觉/LLM 等分类组织的 PHP 库清单
+- 🌟/🧪/⚠️ 标记区分生产可用、实验性与维护受限项目
+- 提供 RAG、翻译、视觉等示例"配方"与推荐核心栈
+- 给出 PHP 版本、常用扩展与内存需求说明
 
 ## 适用场景
 
-- 为 PHP 项目寻找分类、回归等传统机器学习库
-- 在 Laravel/Symfony 应用中接入 LLM API 与 RAG 流程
-- 查找从 PHP 运行 ONNX/GGUF 模型的推理方案
+- 为 PHP 项目查找分类、情感分析等经典 ML 库
+- 在 Laravel 应用中组合 LLM 客户端与向量检索构建 RAG
+- 了解 PHP 生态接入 OpenAI/Gemini/Ollama 等模型的可用客户端
+- 寻找 PHP 中运行 ONNX 模型或 llama.cpp 的推理方案
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9797128ff84c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `43f656f71ad5` · [字段定义](../../DATASET.md)*

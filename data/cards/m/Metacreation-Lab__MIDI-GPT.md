@@ -2,9 +2,9 @@
 
 ⭐ 136 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Metacreation-Lab/MIDI-GPT) · [官网](https://metacreation-lab.github.io/MIDI-GPT/) · 组织维护
 
-**多轨符号音乐生成的 GPT-2 transformer 库，支持属性可控补全**
+**多轨符号音乐生成 transformer 库：填充小节与可控生成 MIDI**
 
-面向计算机辅助多轨音乐作曲的 Python 库：基于 GPT-2 架构生成 MIDI 符号音乐，可在保留现有编排的同时填充缺失小节、从零生成新音轨，并通过音符密度、复音数、时长、调性、音域、流派等量化属性全局或按小节控制输出。提供四行代码加载 HuggingFace Hub 预训练模型（无需编译器），另含 FastAPI HTTP 服务（流式/取消/多模型）与实时 OSC 服务，并支持用 PyTorch Lightning 训练。模型权重与代码分开授权，权重为非商业研究/教育许可。
+面向计算机辅助多轨音乐创作的 transformer 模型与 Python 工具链：支持按音乐属性（音符密度、复调性、时值等）全局或逐小节控制生成，可填充已有编排中缺失的小节，或从头自回归生成新轨道。提供 pip 安装、HTTP REST 服务（流式与取消）、实时 OSC 服务器接口，以及基于 PyTorch Lightning 的训练流程。预训练权重从 HuggingFace Hub 加载，权重与代码分别授权，权重仅限非商业研究与教育用途。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 缺失小节填充与从零多轨生成，保留既有编排
-- 音符密度/复音/时长/调性/音域/流派等属性控制（全局或按小节）
-- 四种预训练模型，pip 一行安装且预编译 wheel 无需编译器
-- HTTP API 服务器（流式 SSE、取消、多模型）与实时 OSC 服务器
+- 按属性控制（note density、polyphony、key、genre 等）全局或逐小节生成
+- 支持 infill 填充缺失小节与从头自回归生成
+- 提供 HTTP REST API（流式/取消/多模型）与实时 OSC 服务器
+- 四阶段 logit 过滤流水线（top_k/top_p/mask_k/mask_p）
 
 ## 适用场景
 
-- 在已有 MIDI 编排中补全缺失小节或生成新音轨
-- 按调性、密度、流派等属性约束生成音乐素材
-- 通过 HTTP/OSC 接口把生成能力接入 DAW 或实时演出系统
+- 为已有 MIDI 编排补写缺失小节
+- 按指定属性从头生成多轨音乐片段
+- 在 DAW 或实时演出中通过 OSC 触发逐小节生成
+- 在 GigaMIDI 数据上训练自定义音乐模型
 
 ## 场景标签
 
- · 领域:音乐生成/AI 作曲
+ · 领域:音乐/生成式 AI
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `a42a65655812` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d0ca624bd74d` · [字段定义](../../DATASET.md)*

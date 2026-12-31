@@ -2,15 +2,15 @@
 
 ⭐ 227 · Cuda · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Megla123/Scream-P100) · 个人维护
 
-**在两块退役 Tesla P100 上运行九个大模型的推理引擎集**
+**在两张退役 Tesla P100 上运行九个大模型的推理引擎集**
 
-Scream P100 在两块 Tesla P100 16 GB 上提供七个推理引擎（六个从零编写），分别适配 Qwen4-35B-A3B、DeepSeek V4/V4.1 Flash、Mistral 5 Nano、Hy4.1 flash 220B 等九个大模型，输出 OpenAI 兼容 API，支持工具调用、长上下文与多路并发会话。README 给出各模型的写入/读取 tok/s 数据表、功耗设置开关、与 llama.cpp 的 KL 数值对照，并提供 build.sh/setup.sh/run.sh 与调参、基准测试脚本。README 另述在 M40、P40、P5000、K6000、Radeon MI25 上的移植。
+为 Tesla P100 16 GB 等老款 GPU 编写的七个推理引擎集合：一个为 Strata 分层引擎的 P100 移植版，六个自研引擎分别适配 Qwen4-35B-A3B、Mistral 5 Nano、Hy4.1 flash、DeepSeek V4/V4.1 Flash、Muse Glimmer 1.5、Inkling 2 Mini 等模型。提供 OpenAI 兼容 API、工具调用、长上下文（最高 1M）与最多四路并发会话；附 build.sh/setup.sh/run.sh 脚本与调优、基准测试工具，并给出各显卡上的实测速度与 KL 对照数据。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,16 @@ Scream P100 在两块 Tesla P100 16 GB 上提供七个推理引擎（六个从�
 
 ## 能力要点
 
-- 七个引擎中六个从零编写，针对 P100 的 sm_60 架构
-- OpenAI 兼容 API，支持工具调用与图片（除两个 DeepSeek 模型）
-- q4e 引擎支持最多四路并发会话，长上下文最高 1M tokens
-- 提供 tune/check.py、tune/tune.py、bench/bench.py 调参与基准脚本
+- 七个引擎覆盖 MoE 与稠密模型，含 INT4/MXFP4 等量化格式
+- OpenAI 兼容 API、工具调用与图片输入（除两个 DeepSeek 模型）
+- 上下文最高 1M token，q4e 引擎支持四路并发
+- tune/check.py、tune/tune.py、bench/bench.py 用于定位瓶颈与测速
 
 ## 适用场景
 
-- 在家用实验室用退役 Tesla P100 卡本地运行大模型
-- 对比不同模型在老显卡上的推理速度与精度
-- 在 M40/P40/P5000/K6000 等老卡上跑对应移植版本
+- 在退役 P100/P40/M40 等老显卡上本地运行大模型
+- 搭建 OpenAI 兼容的本地推理服务
+- 对特定显卡按 tune 工具调参并复现基准
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Scream P100 在两块 Tesla P100 16 GB 上提供七个推理引擎（六个从�
 
 ## 证据(README 行号)
 
-> L5: Scream P100: nine models on seven engines, on two Tesla P100 16 GB. New on GitHub: Tencent's Hy4.1 flash 220B at 47 
 > L14: API: OpenAI-compatible
-> L23: - 🧠 **Nine big models on two retired Tesla P100 16 GB (2016), on seven engines built for them.**
+> L50: - 👥 **Ready to serve:**
+> L54:  - `build.sh` / `setup.sh` / `run.sh` that set it all up. No NVLink: plain PCIe.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `826bb02af0c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a80e32e2e138` · [字段定义](../../DATASET.md)*

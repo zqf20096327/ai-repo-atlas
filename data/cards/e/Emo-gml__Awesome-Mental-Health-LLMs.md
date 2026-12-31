@@ -2,9 +2,9 @@
 
 ⭐ 147 · Vue · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Emo-gml/Awesome-Mental-Health-LLMs) · [官网](https://arxiv.org/abs/2609.25186) · 组织维护 · 中文 README
 
-**心理健康领域 LLM 论文日更策展清单（配套综述）**
+**心理健康领域 LLM 研究论文库，配套 TAFFC 综述**
 
-配套论文《From Pattern Recognizers to Personalized Companions: A Survey of Large Language Models in Mental Health》（TAFFC/ArXiv）的论文库仓库：按 Counseling、Evaluation、Depression & Anxiety、Emotional Support、Safety & Ethics、Multimodal LLMs、Suicide Risk 等主题标签组织文献条目，每条含期刊/年份、主题标签与论文链接，部分附代码链接；每日更新并按版本记录新增论文，提供中英文双语页面，接受社区通过 issue 或邮件补充文献。
+配套论文《From Pattern Recognizers to Personalized Companions: A Survey of Large Language Models in Mental Health》（TAFFC，arXiv 2609.25186）的 Awesome 论文库。按抑郁与焦虑、评估、情感支持、咨询、安全与伦理、多模态 LLM、自杀风险预测等类别组织文献条目，每条含标题、出处年份与主题标签，部分附代码链接。提供按主题、年份、作者检索的网页版，每日更新，接受 issue 投稿补充文献，并提供中英文双语版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按主题标签（咨询、评估、抑郁焦虑、情感支持、安全伦理等）组织论文条目
-- 每日更新并以版本号记录新增论文（如 v1.11 单次收录 61 篇）
-- 提供中英文双语页面与按主题/年份/作者检索入口
-- 配套 ArXiv 综述论文并给出 BibTeX 引用
+- 配套 TAFFC 综述论文（arXiv 编号 2609.25186）
+- 文献按 Depression & Anxiety、Evaluation、Emotional Support、Counseling 等类别组织
+- 每日更新，含 2026 年持续追加的更新日志
+- 提供网页版检索（按主题、年份、作者）与中英文双语页面
 
 ## 适用场景
 
-- 查找心理健康方向 LLM 研究的相关文献
-- 跟踪该领域的最新论文动态（每日更新）
-- 撰写综述或引用时获取条目的 BibTeX
+- 查找心理健康方向的 LLM 研究论文
+- 跟进情感支持对话、AI 评估与伦理等子领域的最新进展
+- 为综述写作或课题调研收集文献线索
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L28: ## 💙 From Pattern Recognizers to Personalized Companions: A Survey of Large Language Models in Mental Health
-> L46:  🆕 Update v1.16 · 4 papers — Counseling, Evaluation, Depression &amp; Anxiety · 2026-12-29
+> L3:  🌐 Paper Library &nbsp;·&nbsp;
 > L8:  Search papers by topic, year, or author. Updated daily.
+> L28: ## 💙 From Pattern Recognizers to Personalized Companions: A Survey of Large Language Models in Mental Health
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7b69e067cd9c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0697a22ee399` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # zmyybc/AlphaNet
 
-⭐ 123 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/zmyybc/AlphaNet) · 组织维护
+⭐ 123 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/zmyybc/AlphaNet) · 组织维护 · 中文 README
 
-**面向原子体系模拟的等变局域坐标架机器学习势模型**
+**面向计算材料/化学科研的局域框架等变原子间势模型与工具链**
 
-基于局域坐标架的等变神经网络原子间势，通过等变局域坐标架与可学习坐标架变换利用原子环境的局域几何结构，并以矩阵积态收缩实现多体消息传递。基于 PyTorch Lightning 提供 alpha-train/alpha-conv/alpha-eval 命令行训练、转换与评估流程，另提供 JAX 实现与 torch→flax→haiku 检查点转换脚本、ASE calculator、deepmd/extxyz 数据集转换脚本，以及覆盖材料与催化场景的多个预训练模型。在 LAMMPS 中使用需切换到 lammps 分支。
+AlphaNet 是一个局域框架等变原子间势：从原子环境构建局域坐标系，用矩阵积态收缩交换多体信息，由标量能量微分得到力与应力。仓库包含平滑标量模型、训练与导出工具（alpha-train/alpha-freeze）、ASE 与 JAX 推理，以及 LAMMPS 集成（Kokkos ML-IAP 与 fix external）。提供多组预训练权重（MPtrj、OMat24、OMC25、AQCat25）与团队自建的 Zeolite 数据集；支持单 GPU 大体系分域加速，含千万原子级基准。代码遵循 GPL v3，权重采用 CC BY 4.0 或 CC BY-NC-SA 4.0 许可。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 基于 PyTorch Lightning 的命令行训练/评估/检查点转换流程（alpha-train 等）
-- 提供 JAX 版实现与 torch→flax→haiku 检查点转换脚本
-- 发布多个预训练模型（MPtrj/OMAT24/MATPES-r2scan/AQCAT25 等）
-- 提供 ASE calculator 并支持 ZBL 势与非周期边界条件
+- 提供 MPtrj-sAlex、OMat24、OMC25、AQCat25 四组预训练权重及 alpha-download 命令
+- ASE、JAX、TorchScript 三种推理途径与 LAMMPS 集成
+- 单 GPU 分域加速引擎，基准含 10,077,696 原子硅体系
+- 自建 Zeolite 数据集并在 Figshare 发布
 
 ## 适用场景
 
-- 训练用于材料能量/力/应力预测的机器学习势
-- 在 LAMMPS 分支中部署机器学习势做原子模拟
-- 使用预训练模型对材料表面吸附与催化反应体系做推理
-- 将自训练的 torch 检查点转换为 JAX 版以加速推理
+- 训练并导出材料体系的机器学习原子间势
+- 用预训练权重预测周期晶体的能量、力与应力
+- 在 LAMMPS 中运行大规模周期体系模拟
+- 计算声子、弹性常数或热输运性质
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`科研工具` `模型训练` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L5: We present **AlphaNet**, a local frame-based equivariant model designed to tackle the challenges of achieving both a
-> L120: Our code is based on pytorch-lightning, and in this version we provide command line interaction, which makes Alpha
-> L216: - AlphaNet-MPtrj-v1: A model trained on the MpTrj dataset.
+> L7: AlphaNet is a local-frame equivariant interatomic potential. It builds a local frame from atomic environments and us
+> L9: This repository includes the smooth scalar model, training and export tools, ASE and JAX inference, and LAMMPS integ
+> L26: Use Python 3.10 or later. Install the PyTorch build suitable for your hardware. From a clean checkout, these comman
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `681b88baf32b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `fa5bbba0abff` · [字段定义](../../DATASET.md)*

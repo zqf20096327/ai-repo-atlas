@@ -2,9 +2,9 @@
 
 ⭐ 206 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/edgehero/pi-dispatch) · 组织维护
 
-**在自有基础设施上后台运行并管理多个编码 agent 的控制台**
+**让开发者在自有基础设施上批量后台运行编码代理的控制面**
 
-pi-dispatch 是一个运行 pi 编码 agent 的控制平面：用户在自己的电脑或服务器上以后台方式运行多个编码 agent，每个任务在一次性密封容器中执行，受用户设定的支出限额约束，进度通过本地 Web 控制台查看。支持按工作类型选择三种参与程度（陪伴观察、按需询问、完全后台加第二个 agent 审查），在 GitHub/GitLab 项目上默认以提议变更形式停下，由人决定是否合入。通过触发器（定时、issue 标签、评论）启动任务。免费开源，AI 费用由用户的 provider key 或订阅承担。
+pi-dispatch 是一个开源控制面，用于在用户自己的电脑或服务器上后台运行 pi 编码代理：作业在一次性密封容器中执行，按用户设定的消费上限停止，状态在单一网页控制台实时展示。提供三级参与模式（in the loop / near the loop / out of the loop），支持定时、issue 标签、评论等触发方式，第二个代理可审查变更；GitHub/GitLab 上默认停在提议变更处，由人决定是否合并。安装依赖 Docker 与 Node.js 22.19+，使用自有 AI 提供商密钥或已有订阅。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ pi-dispatch 是一个运行 pi 编码 agent 的控制平面：用户在自己的
 
 ## 能力要点
 
-- 每任务密封容器隔离、用后销毁，并受支出限额约束
-- in loop / near loop / out of loop 三档参与程度，按工作类型分别设置
-- 触发器支持定时任务、issue 标签、评论与告警启动
-- 本地 Web 控制台与 token/链接登录机制
+- 作业在一次性密封容器中运行，受用户设定的消费上限约束
+- 三级参与模式：逐步从陪同代理过渡到无人值守代理群
+- 支持定时、issue 标签、评论触发，可由第二个代理审查变更
+- 本地网页控制台，GitHub/GitLab 上默认停在人审的提议变更
 
 ## 适用场景
 
-- 让多个编码 agent 在夜间定时整理代码库
-- 给 issue 打标签自动触发修复任务并由第二个 agent 审查
-- 在自有服务器上按预算托管 agent 任务群
+- 夜间定时或 issue 打标签自动触发修复任务
+- 在自有服务器上同时管理多个后台编码代理
+- 让 AI 审查后再由人决定是否合并变更
+- 控制多代理运行的 API 消费预算
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ pi-dispatch 是一个运行 pi 编码 agent 的控制平面：用户在自己的
 
 ## 证据(README 行号)
 
+> L9: **Go from sitting next to one AI coding agent to running many in the background.**
 > L17: work: **dark engineering**. It runs the pi coding agent for you in the background, on
-> L18: your own computer or server. Agents start on their own and do the work, and a second agent can review it. Each job 
-> L20: on GitHub or GitLab, the work stops by default at a proposed change, so what ships stays a person's decision.
+> L34: **1. Have these ready.** A computer or server that stays on (on a Mac or Windows machine, jobs run only while you a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5e084252945d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `c6ba7184f7bc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 154 · Jupyter Notebook · 推送 2026-12-29 · [GitHub](https://github.com/PacktPublishing/Hands-On-Machine-Learning-with-scikit-learn-and-Scientific-Python-Toolkits) · [官网](https://www.packtpub.com/eu/data/hands-on-machine-learning-with-scikit-learn) · 组织维护
 
-**机器学习书籍配套代码库：scikit-learn 实战示例**
+**机器学习教材配套代码库：scikit-learn 监督/无监督算法实践**
 
-Packt 出版书籍《Hands-On Machine Learning with Scikit-Learn and Scientific Python Toolkits》（作者 Tarek Amr）的官方代码仓库，按章节以文件夹组织代码示例，并包含书中省略的代码（如数据可视化样式、额外格式化）。内容覆盖监督/无监督算法、贝叶斯估计、神经网络、树集成、推荐系统、聚类与异常检测，涉及 NumPy、Pandas、SpaCy、imbalanced-learn、Scikit-Surprise 等库。运行需 Python 3.x 与 Jupyter Notebook，提供 conda 环境搭建与 requirements.txt 安装步骤。
+Packt 出版的《Hands-On Machine Learning with Scikit-Learn and Scientific Python Toolkits》一书的随书代码仓库，按章节（共 13 章）以文件夹组织书中代码示例，并补充书中省略的可视化样式与格式化代码。内容覆盖监督/无监督/强化学习算法、不平衡数据、超参数调优、模型部署等。提供 conda 环境创建与 pip 安装 requirements.txt 的运行说明，并附各章节向 scikit-learn 1.5.0 迁移的注释表。附书评摘录、作者介绍与引用 BibTeX。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Packt 出版书籍《Hands-On Machine Learning with Scikit-Learn and Scientific 
 
 ## 能力要点
 
-- 按章节组织的书中代码示例，含书中省略部分
-- 覆盖监督/无监督算法、聚类与异常检测等主题
-- 涉及 NumPy、Pandas、SpaCy、imbalanced-learn、Scikit-Surprise 等配套库
-- 提供 conda 环境创建与 pip 安装依赖的步骤
+- 13 章配套代码示例，含书中省略的可视化与格式化代码
+- 提供 conda 环境创建与 requirements.txt 安装说明
+- 各章节 scikit-learn 0.22→1.5.0 迁移注释表
+- 提供研究引用用的 BibTeX 条目与免费 PDF 申领链接
 
 ## 适用场景
 
-- 随书学习 scikit-learn 机器学习算法的实现
-- 运行书中各章代码示例复现实验
-- 查阅书中省略的数据可视化与格式化代码
+- 按章节运行示例学习 scikit-learn 各类算法
+- 在新版 scikit-learn 1.5.0 下参照迁移注释复现书中代码
+- 研究工作中引用该书作为机器学习实践参考
 
 ## 场景标签
 
@@ -39,6 +39,8 @@ Packt 出版书籍《Hands-On Machine Learning with Scikit-Learn and Scientific 
 
 > L5: This is the code repository for Hands-On Machine Learning with Scikit-Learn and Scientific Python Toolkits, publishe
 > L18: In this repo, you will find the code examples used in the book. I also include here parts of the code omitted in th
+> L82: conda create -n scikitbook python=3.6
+> L84: pip install --upgrade -r requirements.txt
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `6b38b76096d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `91ed9dcfa20b` · [字段定义](../../DATASET.md)*

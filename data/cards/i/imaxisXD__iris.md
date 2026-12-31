@@ -2,9 +2,9 @@
 
 ⭐ 140 · Rust · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/imaxisXD/iris) · [官网](https://iris.imabhishek.fyi/) · 个人维护
 
-**Mac/Windows 离线本地 AI 语法检查与语气改写工具**
+**给写作者的离线本地 AI 语法检查与语气改写工具**
 
-Iris 是一款菜单栏常驻的桌面应用，通过系统无障碍功能读取当前文本框，按键后对语法、拼写做修正或按 Professional/Friendly/Shorter/Clearer 等语气改写，用户确认后替换回去。模型在本地运行（Mac 用 MLX，Windows 用 GGUF），首次从 Hugging Face 下载后可完全离线，无账号无云端。内置三档模型按设备内存推荐，支持 Hindi/Hinglish 转英语、用户自定义语气与永不修改的词汇表。仅支持英语场景，部分应用会丢失格式。
+一款 Mac 与 Windows 桌面应用，通过系统辅助功能读取当前文本框内容，用本地运行的模型做语法修正与四种内置语气改写（Professional/Friendly/Shorter/Clearer），支持自定义语气、免改词表、Hindi/Hinglish 转英文修正与 Quick Fix 快捷键。文本不离开本机、无账号无云端；模型从 Hugging Face 下载一次后可完全离线运行，Mac 基于 MLX、Windows 使用 GGUF，按内存提供三档模型并推荐适配档位。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Iris 是一款菜单栏常驻的桌面应用，通过系统无障碍功能读取
 
 ## 能力要点
 
-- 模型完全本地运行，无账号、无云端、无追踪
-- 通过无障碍功能直接作用于任意文本框，无需插件
-- 内置三档模型按设备内存自动推荐，可选存放位置
-- @提及、链接、代码等在送入模型前被摘除并还原
+- 本地模型推理，无云、无账号、下载模型后可完全离线使用
+- 通过辅助功能在任意文本框内直接检查与替换，无需插件
+- 免改词表与 @mentions/代码/链接等占位保护机制
+- 三档模型按内存适配，模型可存放到其他磁盘
 
 ## 适用场景
 
-- 写邮件和聊天时本地修正语法并保持个人语气
-- 隐私要求高的环境下离线做语气改写
-- 把 Hindi/Hinglish 写作翻译成英文并保留原文
+- 在聊天和邮件里快速修语法又不改变个人语气
+- 处理 Hindi/Hinglish 文本并翻译成英文修正
+- 隐私敏感环境下离线改写正式邮件语气
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Iris 是一款菜单栏常驻的桌面应用，通过系统无障碍功能读取
 
 ## 证据(README 行号)
 
+> L3: **Iris fixes your grammar and changes your tone right where you write: chat, email, notes, your browser.** Press its
 > L19: - **Private by design.** The model runs on your computer. Your text is never sent anywhere: no account, no cloud, n
 > L22: - **Trained for the job.** Iris's own models learned Fix and the tones from about 10,000 examples.
-> L26: - **Free and open source**, under the GNU GPLv3 license.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `2fa5bddc24ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `90c00736bcf4` · [字段定义](../../DATASET.md)*

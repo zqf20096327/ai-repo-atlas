@@ -2,9 +2,9 @@
 
 ⭐ 172 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/dnotitia/akb) · 组织维护
 
-**供 AI agent 读写组织知识的 MCP 知识库**
+**给 AI agent 提供组织知识库记忆的 MCP 服务器**
 
-AKB 是一个 PostgreSQL 原生的知识库服务，通过 Model Context Protocol 向 AI agent 提供文档、表格、文件的读写接口，以 URI 图组织资源，支持混合检索（稠密向量 + BM25，RRF 融合）、版本历史、按 vault 的权限隔离（PG ACL）与 Redis 事件外发。提供 MCP 工具集（akb_put/akb_search 等）、REST API、Web UI，以及面向 Claude Code 与 Codex 的插件。以 BSL 1.1 许可发布，可自托管，另有公开演示站点。
+AKB 是一个 PostgreSQL 原生的知识库服务，通过 MCP 协议供 agent 直接读写文档、表格与文件附件，以 URI 图组织关系，提供混合检索（dense + BM25 经 RRF 融合）、版本历史、基于 PG ACL 的 vault 级权限隔离。提供 `akb-mcp` stdio 代理兼容 Claude Code、Cursor、Windsurf 等 MCP 客户端，并附带 Claude Code/Codex 的生命周期插件注入会话记忆。许可为 BSL 1.1，可经 Docker Compose/Kubernetes 自托管，另有公开演示站点。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ AKB 是一个 PostgreSQL 原生的知识库服务，通过 Model Context Protoco
 
 ## 能力要点
 
-- 通过 MCP（HTTP 与 stdio 代理）供 agent 直接读写文档、表格、文件
-- 混合检索：dense + BM25 经 RRF 融合，单次调用返回
-- 基于 PostgreSQL ACL 的 vault 级权限隔离与版本修订历史
-- 提供 Claude Code / Codex 的 agent 插件与 Claude Code 生命周期桥
+- 混合检索 dense + BM25 经 RRF 融合，作者自报 LongMemEval-S Recall@5=98.4%
+- vault 隔离由 PostgreSQL ACL 强制执行，支持 per-user/per-org/public 权限边界
+- 文档以 Markdown + YAML frontmatter 存储，frontmatter relations 构成显式知识图
+- 提供 Claude Code 与 Codex 的 agent 插件及 MCP stdio 代理
 
 ## 适用场景
 
-- 让编码 agent 把会话笔记、决策、经验写入团队知识库并在后续会话读取
-- 为 Claude Code / Cursor 等 MCP 客户端提供带引用的文档问答
-- 自托管一个供多 agent 多用户共用的权限化组织知识库
+- 为团队 agent 提供可读写的组织文档与工程 wiki 记忆库
+- 在 Claude Code 会话中注入偏好与经验并自动写入回顾
+- 自托管带权限隔离的多租户知识库供 MCP 客户端访问
 
 ## 场景标签
 
-`知识库管理` `RAG` `文档问答` · 领域:知识与检索
+`RAG` `知识图谱` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: > **Organizational memory for AI agents.** PostgreSQL-native knowledge base served
-> L8: > graph. Drop-in alternative to Confluence / Notion for Claude Code, Cursor,
-> L93: tools (`akb_put`, `akb_search`, `akb_browse`, `akb_relations`, …) over a
+> L6: > over the **Model Context Protocol (MCP)** — agents read and write directly
+> L91: tools (`akb_put`, `akb_search`, `akb_browse`, `akb_relations`, …) over a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d12f649a4f3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2baf4afe6580` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 106 · C · MIT · 推送 2026-12-30 · [GitHub](https://github.com/wudahua/MCP_CREO_MechDog) · 组织维护 · 中文 README
 
-**让 AI 客户端经 MCP 在 Creo 中直接参数化建模的服务**
+**让 AI 客户端通过 MCP 直接在 Creo 中参数化建模**
 
-本地 stdio MCP 服务，由机械狗社区开源，将 PTC Creo 官方 C/C++ Pro/TOOLKIT 封装为 130 个公开工具，供 WorkBuddy、Claude Desktop、Cursor 等 AI 客户端以自然语言在本机 Creo 中生成带草图、尺寸、约束与特征树的 .prt/.asm 文件。能力覆盖草图、拉伸、旋转、孔、钣金、装配、工程图、放样与翼型；每次修改后自动保存并重载核对特征、尺寸与体积，内置 revision 版本保护与失败回滚。限制：仅支持 Windows x64 与 Creo 9/10/12，需自备 Creo 许可与 Toolkit SDK，Toolkit 为串行单通道不排队。
+本地 MCP 服务（stdio），将 PTC Creo 官方 C/C++ Pro/TOOLKIT 封装为 130 个公开工具，供 Claude Desktop、Cursor、WorkBuddy 等 AI 客户端以自然语言驱动本机 Creo 生成带草图、尺寸、约束与特征树的原生可编辑 .prt/.asm。每次修改自动保存并重载回读核验特征、尺寸与体积；内置 revision 版本保护、状态守卫与失败自动回滚。限 Windows x64、Python 3.12+、Creo 9/10/12 及对应 Toolkit SDK、本机 PTC 许可；Toolkit 为串行单通道，不排队不自动重试。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 封装官方 Creo Toolkit 为 130 个 MCP 工具，生成原生可编辑特征树
-- 每次建模后自动保存并从磁盘重载核对（saved_file_reloaded_and_verified）
-- 内置 revision 版本保护、入口状态守卫与失败自动回滚
-- 自带调用端建模 skill 手册，随仓库持续更新
+- 130 个公开 MCP 工具覆盖草图、实体、钣金、装配、工程图、曲面建模
+- 每步保存后从磁盘重载并核对特征、尺寸、体积与参数
+- revision 版本保护、入口状态守卫与失败自动回滚
+- 纯本地运行，不上传模型文件、不执行任意系统命令
 
 ## 适用场景
 
-- 用自然语言一句话生成参数化零件并保存校验
-- 批量修改已有模型尺寸、生成变体
-- 从草图到钣金、装配、工程图的 AI 驱动建模流程
+- 用自然语言在 Creo 里快速生成参数化零件
+- 批量修改尺寸、产出零件变体
+- AI 驱动「草图→实体/钣金→孔/圆角→装配→工程图」工作流
 - 接管已有 Creo 模型继续修改
 
 ## 场景标签
 
- · 领域:机械 CAD/AI 工具集成
+ · 领域:机械 CAD/AI 工具链
 
 ## 证据(README 行号)
 
 > L22: **MCP_CREO_MechDog** 是由 **机械狗社区** 发起并开源的本地 MCP 服务（stdio）。它把 PTC Creo 官方 C/C++ Pro/TOOLKIT 封装成标准工具（当前 130 个公开工具，完整清单
-> L56: |CAD 与 SDK|Creo Parametric 9 / 10 / 12 及**对应版本的 Toolkit C/C++ SDK**（Creo 11 / 13 也可按同样方式适配，详见 Issue #26）|
+> L24: - **适合**：参数化零件快速建模、批量改尺寸/出变体、AI 驱动的「草图 → 实体/钣金 → 孔/圆角 → 装配 → 工程图」工作流、接管已有模型继续修改。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7bd9059a5d3b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `df4d0a1ed175` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 106 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/preloop/preloop) · [官网](https://preloop.ai) · 组织维护
 
-**AI agent 控制平面：治理 agent 的工具调用、模型调用与预算**
+**AI 代理的控制平面：治理代理的工具与模型调用**
 
-位于 AI agent 与其工具、模型之间的治理服务：提供 MCP 防火墙（YAML+CEL 规则的允许/拒绝/挂起审批）、兼容 OpenAI/Anthropic/Gemini 的模型网关（token 计量与预算）、会话时间线、人工审批通道（手机/Slack/邮件等）以及由 issue、PR、webhook、定时或 CI 触发并运行 agent 的 Flows。无需 SDK 或改动 agent 代码，面向使用 Claude Code、Codex CLI、Cursor 等 MCP 客户端并需要对 agent 行为、成本和审批做集中管控的团队。Apache 2.0，可用 Docker Compose 或 Helm 自托管，也可使用 Preloop Cloud。
+介于 AI 代理与其工具、模型之间的控制平面：以 OpenAI/Anthropic/Gemini 兼容网关对模型调用做归因与预算控制，以 YAML+CEL 规则对工具调用允许、拒绝或挂起审批，审批可经手机、Slack、Teams 等渠道完成。提供会话时间线、成本核算、哈希链审计，以及由 issue/PR/webhook/CI 触发代理工作的流程（25 个预设）。无需 SDK、不改代理代码，兼容 Claude Code 等 MCP 客户端。Apache 2.0，可 Docker Compose/Helm 自托管。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- MCP 防火墙：按工具/参数设置 allow、deny、hold 审批规则
-- OpenAI/Anthropic/Gemini 兼容网关，按 agent、session、API key、flow 归因成本并设预算
-- 审批请求送达手机、手表、Slack、Teams、邮件、webhook 或 CLI
-- 25 个 flow 预设：PR 审查、issue 实现、CI 修复、SBOM 校验等
+- 兼容 OpenAI/Anthropic/Gemini 端点的模型网关，按代理/会话/API key/流程归因并设软硬预算
+- YAML+CEL 规则对任意工具调用允许、拒绝或挂起审批，覆盖 MCP 与内置工具
+- 审批请求可达手机、手表、Slack、Teams、邮件、webhook 或 CLI，超时默认拒绝
+- 流程在自有 runner 或容器中启动代理，每步受同一防火墙、审批与预算约束
 
 ## 适用场景
 
-- 团队统一查看并管控各 agent 的工具调用与模型花费
-- 对高风险命令（如部署）设置人工审批
-- 让 agent 自动处理 issue 和 PR 并接受治理规则
-- 自托管满足数据不出机的合规需求
+- 统一查看团队所有代理的调用、成本与预算
+- 对高风险命令设置人工审批流程
+- 用流程自动处理 issue 实现、PR 审查与 CI 修复
 
 ## 场景标签
 
-`模型网关` `LLM 可观测性` `工作流自动化` · 领域:Agent 开发
+`模型网关` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L12: **The open-source AI agent control plane and software factory.**
 > L14: Preloop sits between your AI agents and the tools and models they use. You see what each agent does and what it cos
-> L149: |**MCP firewall**|Allow, deny, hold for approval or require a justification on any tool call. Ordered rules in YAM
-> L150: |**AI model gateway**|OpenAI-, Anthropic- and Gemini-compatible endpoints. Allowed-model lists, token accounting, 
+> L38: No SDK and no changes to agent code. Works with Claude Code, Codex CLI, OpenCode, Cursor, Gemini CLI, Copilot CLI, 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `9cae71a2c5c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `1cdc20c1c5dd` · [字段定义](../../DATASET.md)*

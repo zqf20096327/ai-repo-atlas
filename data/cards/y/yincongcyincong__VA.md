@@ -2,44 +2,43 @@
 
 ⭐ 113 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/yincongcyincong/VA) · 个人维护 · 中文 README
 
-**给 AI agent 会话加上可对话的 3D 桌面形象，支持语音打断**
+**连接 LLM Agent 会话的本地 3D 桌面虚拟形象，支持语音交互**
 
-跨 macOS 与 Windows 的开源桌面应用，为已运行的 Codex、Claude Code 或 DeepSeek Harness 会话绑定一个悬浮 3D 形象：通过麦克风语音交互、朗读回复，并支持说话时挥手或跳舞等动作。用户可自带 VRM 模型、本地克隆音色、自定义动作与表情；Agent 可通过 CLI 或 MCP 控制形象与拍照。提供 DMG/便携 ZIP 安装包，也可用 Node.js 22.12+ 从源码运行；语音相关功能依赖系统权限与平台语音能力（如 Doubao 字幕需 macOS 26）。
+运行于 macOS 与 Windows 的开源 3D 桌面形象应用：可绑定 Codex、Claude Code 或 DeepSeek Harness 会话，在形象旁展示回复；通过麦克风语音输入并朗读回复，还可触发挥手、跳舞、自拍等动作。安装方式为 Apple Silicon 的 DMG 与 Windows x64 的 ZIP，或按指南从源码构建；支持导入 VRM 模型更换形象，通过 CLI 恢复默认形象。源代码采用 Apache 2.0 许可，模型与预览另有许可说明。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 连接已有 Codex / Claude Code / DeepSeek Harness 会话并语音对话
-- 支持语音打断与口型同步的本地 3D 形象（VRM）
-- CLI 与 MCP 工具（va_start/va_say/va_photo 等）供 Agent 控制形象
-- 本地音色克隆支持 ZipVoice、GPT-SoVITS、CosyVoice2
+- 绑定本地 Codex/Claude Code/DeepSeek Harness 会话并展示回复
+- 麦克风语音输入与回复朗读
+- 支持导入 VRM 模型更换形象，含头发/围巾摆动效果
+- 提供 CLI 与 MCP、架构文档等开发调试指南
 
 ## 适用场景
 
-- 写代码时通过语音与本地运行的 agent 会话免手交互
-- 给自己的 VRM 角色配上动作、表情和朗读
-- 让聊天机器人（AstrBot/OpenClaw）向桌面形象发消息并取回自拍
+- 给本地 AI 编码会话加一个能说话的桌面形象
+- 用语音与 Agent 对话并听回复
+- 更换自定义 VRM 形象并配置动作
 
 ## 场景标签
 
-`编码 Agent` `语音 Agent` · 领域:编码与开发
+`AI 助手` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: VA is an open-source desktop app for macOS and Windows that gives your AI agent a floating 3D avatar. Connect an exi
-> L7: Bring your own 3D model, clone a voice locally, and customize actions and expressions. Agents can control the avatar
-> L146: - Agents that support Agent Skills can load va-desktop and use the CLI or MCP.
+> L5: VA is an open-source 3D desktop avatar for macOS and Windows. Link a Codex, Claude Code, or DeepSeek Harness session
+> L25: 2. **Link a session.** Open **Settings → Agent Integration → Local Agent**. Choose your client and select **Save ag
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3c2289bf3bf3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `914a688ad2de` · [字段定义](../../DATASET.md)*

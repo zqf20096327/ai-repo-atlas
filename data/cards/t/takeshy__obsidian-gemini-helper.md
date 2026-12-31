@@ -2,9 +2,9 @@
 
 ⭐ 122 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/takeshy/obsidian-gemini-helper) · 个人维护
 
-**Obsidian 的 Gemini AI 插件：聊天、工作流自动化与 RAG**
+**给 Obsidian 用户的免费 Gemini AI 助手插件：聊天/工作流/RAG**
 
-Obsidian 插件，提供基于 Google Gemini API 的 AI 聊天、可视化节点工作流构建器（26 种节点）、跨 vault 的 RAG 检索、OKF 知识源加载与本体规则检查。支持流式响应、文件附件、斜杠命令、MCP 工具、可加密的聊天记录与 AI 修改的 diff 追踪。需要 Google Gemini API key（免费或付费），免费 key 在 RAG 同步、图像生成与可用模型上有功能限制。桌面端与移动端可用。
+面向 Obsidian 的开源插件，接入 Google Gemini 提供 AI Chat、可视化节点编辑器驱动的多步工作流自动化（26 种节点）、基于 RAG 的库内语义检索与 OKF 知识源加载。支持流式回复、附件、斜杠命令模板、可复用 Agent 技能（含外部技能仓库安装）、MCP 工具调用、本体规则检查、Gemini Live 实时语音对话与朗读。需要 Google Gemini API key（免费或付费），免费 key 有速率与 RAG 同步限制，图像生成需付费 key。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Obsidian 插件，提供基于 Google Gemini API 的 AI 聊天、可视化节点
 
 ## 能力要点
 
-- AI 聊天：流式响应、文件附件、vault 操作、斜杠命令
-- 工作流构建器：可视化节点编辑器与 26 种节点类型
-- Gemini Live 实时语音对话与朗读
-- RAG 与 OKF 知识源、本体规则检查
+- AI Chat 集成 Obsidian vault 操作，支持流式回复与斜杠命令模板
+- 可视化节点编辑器构建多步工作流（26 种节点类型）并支持 MCP 工具
+- 基于 RAG 的 vault 语义检索与 OKF 开放知识格式知识源
+- Gemini Live 实时语音对话、朗读与本体规则检查
 
 ## 适用场景
 
-- 在 Obsidian vault 内跨笔记做智能检索问答
-- 用可视化节点编辑器自动化多步骤任务
-- 通过语音与 Gemini 实时对话操作笔记
-- 用本体规则检查笔记内容并运行本地测试
+- 在 Obsidian 笔记库中直接与 Gemini 对话并引用库内笔记/PDF
+- 用可视化工作流自动化多步笔记处理任务
+- 对整个 vault 做语义搜索与知识问答
+- 通过语音实时对话执行聊天技能与工作流
 
 ## 场景标签
 
-`RAG` `知识库管理` `工作流自动化` `语音 Agent` · 领域:效率与自动化
+`工作流自动化` `AI 助手` `语音 Agent` `知识库管理` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **Free and open-source** AI assistant for Obsidian with **Chat**, **Workflow Automation**, and **RAG** powered by Go
 > L17: - **RAG** - Retrieval-Augmented Generation for intelligent search across your vault
-> L50: The AI Chat feature provides an interactive conversation interface with Google Gemini, integrated with your Obsidia
+> L30: This plugin requires a Google Gemini API key. You can choose between:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `987532ed5900` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 low · 依据 README sha `fa3f11f732ec` · [字段定义](../../DATASET.md)*

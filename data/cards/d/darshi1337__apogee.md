@@ -2,9 +2,9 @@
 
 ⭐ 166 · JavaScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/darshi1337/apogee) · [官网](https://darshi1337.github.io/apogee/) · 个人维护
 
-**本地优先的浏览器 AI 摘要扩展：网页/视频/PDF/文档隐私摘要**
+**本地优先的浏览器 AI 摘要扩展，覆盖网页/视频/PDF**
 
-离线优先的浏览器扩展，对文章、视频、PDF/DOCX 等文件和粘贴文本生成摘要与问答。默认在设备端推理：Chromium 走 WebGPU，Firefox 默认走 WebAssembly；进阶用户可接入本机 Ollama 或 llama.cpp 服务（仅限 127.0.0.1 回环）。本地生成无需账号、API key 或后端；OpenRouter/OpenCode 远程生成与云端转写需逐项单独同意。支持 YouTube/Bilibili 时间线、RSS/播客、37 语言翻译、来源句高亮定位与多格式导出。以 MITNC-1.1 源码可用许可发布，上架 Chrome 应用商店与 Firefox Add-ons。
+Apogee 是一款离线优先的浏览器扩展（Chrome 商店与 Firefox Add-ons 均可安装），对文章、视频、PDF、DOCX 及粘贴文本生成本地摘要。浏览器内推理用 WebGPU（Chromium）或 WebAssembly（默认 Firefox），也可连接本机 127.0.0.1 上的 Ollama 或 llama-server；远程生成需单独授权并使用用户自己的 OpenRouter/OpenCode 密钥。支持 37 种输出语言翻译、带句级溯源高亮、问答检索与多种格式导出；本地生成无需账号、API key 或后端，无遥测。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- WebGPU/WASM 在设备端推理，本地生成无需账号或 API key
-- 接入本机 Ollama 或 llama.cpp 服务，仅限 127.0.0.1 回环连接
-- 摘要文章、视频、PDF/DOCX 等 14 种格式并支持本地音视频转写
-- 点击摘要要点滚动定位到原文来源句；支持 37 种输出语言翻译
+- 本地默认推理：WebGPU/WebAssembly，或回环连接本机 Ollama/llama-server
+- 摘要含溯源句高亮，点击跳转到原文段落（Chromium）
+- 支持 YouTube/Bilibili 时间线、播客与 RSS/Atom 摘要、音视频本地转录
+- 37 种输出语言翻译，可选 Helsinki-NLP Opus-MT 引擎
 
 ## 适用场景
 
-- 阅读长文章或论文时生成要点摘要并溯源原文
-- 总结 YouTube/Bilibili 视频和播客并按时间戳跳转
-- 无网络或不愿上传数据的环境下本地处理敏感文档
-- 将网页/文档摘要导出为 Markdown 或 PDF 存档
+- 在浏览器中本地总结文章、PDF 和文档而不上传内容
+- 为 YouTube/Bilibili 视频生成分段时间线并跳转关键点
+- 对长文档做本地检索问答
+- 离线环境下使用已缓存模型做摘要
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`文档问答` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: A local-by-default AI summarizer in your browser for articles, videos, PDFs, DOCX files, and pasted text. It runs on
-> L53: - **Local by default**: Tokenization, inference, retrieval, and caching happen on your device.
+> L19: Apogee is an AI browser assistant for articles, videos, emails, and more. In-browser generation uses your GPU with 
+> L23: For power users, Apogee also talks straight to a local Ollama instance over `127.0.0.1`. It also talks to a `llama-
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `60b7ca459da7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `58124aa1352c` · [字段定义](../../DATASET.md)*

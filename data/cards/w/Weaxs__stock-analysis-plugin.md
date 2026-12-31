@@ -2,9 +2,9 @@
 
 ⭐ 127 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Weaxs/stock-analysis-plugin) · [官网](https://www.npmjs.com/package/stock-analysis-plugin) · 个人维护 · 中文 README
 
-**给 AI Agent 提供股票研究工具的插件：覆盖六个市场的分析、筛选与回测**
+**给 AI Agent 用的股票分析插件与 MCP Server，覆盖六个股票市场**
 
-以插件/MCP 服务形式接入 AI Agent 宿主的股票研究工具集，包含工具（描述称 83 个）与按分析方法组织的 Skills，覆盖 A 股、港股、美股、日股、韩股、台股。功能包括行情查询、财报核对、选股筛选、反向 DCF、策略回测、组合风险测算等；基础行情无需 API Key。通过 Pi Agent、Hermes、OpenClaw、DeepSeek Harness 安装，Claude Desktop、Cursor 等经 MCP 接入；另提供独立 CLI 与 dsh/Pi Roam 侧栏仪表盘。各市场数据口径不同，行情可能延迟。
+为 Pi Agent、Hermes Agent、OpenClaw、DeepSeek Harness 等 Agent 宿主以及 Claude Desktop、Cursor、WorkBuddy（经 MCP）提供股票数据与分析工具：跟踪自选股、读取财报、按市值/PE/营收增速等条件筛选股票、用 YAML 定义策略回测，另含反向 DCF、持仓穿透、组合风险等 27 个 Skills 和 83 个工具。支持 A 股、港股、美股、日股、韩股、台股，各市场数据覆盖不同且行情可能延迟；查基础行情无需 API Key，需 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 A/HK/US/JP/KR/TW 六市场的行情、财报、筛选与回测工具
-- 支持 Pi、Hermes、OpenClaw、DeepSeek Harness 及任意 MCP 客户端
-- 查基础行情无需申请 API Key
-- 提供独立 CLI：终端运行 Python 命令读取 JSON 输出
+- 支持 A 股、港股、美股、日股、韩股、台股六个市场
+- 27 个 Skills 与 83 个工具，含财报排雷、反向 DCF、持仓穿透
+- 策略回测支持从完整 YAML 示例开始，输出交易次数、最大回撤与扣费收益
+- dsh/Pi Roam 提供股票仪表盘，支持对比、估值分位与财报日历
 
 ## 适用场景
 
-- 让 AI 助手复核自选股财报变化并列出数据来源
-- 按市值、PE 等条件筛选 A 股并按营收增速排序
-- 用 RSI 等策略对个股做带费用的回测并与买入持有比较
-- 在 dsh 仪表盘跟踪自选股行情与基本面对比
+- 让 AI 助手每日复核自选股中最值得关注的变化
+- 核对财报数据并拆分事实与推断，跟踪投资逻辑是否仍成立
+- 按市值、PE、营收增速等条件筛选股票并回测策略
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9: 找出自选股里值得关注的变化，核对证据，复查当初关注一家公司的理由。支持 Pi、Hermes、OpenClaw 和 DeepSeek Harness。Claude Desktop、Cursor 和 WorkBuddy 可以通过 MCP
-> L17: |你在用|安装|详细说明|
-> L86: - 83 个工具 · 按用途查找工具名和功能说明。支持产业链成本传导与跨市场历史溢价。
+> L15: 准备好 **Python 3.10 或更高版本**，然后选你正在用的客户端。查基础行情无需申请 API Key。
+> L24: |Claude Desktop / Cursor / WorkBuddy（MCP）|`python -m pip install stock-analysis-plugin`，运行 `stock-analysis-mcp`|MCP
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `1bf409de0ddb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `ee50a6e3834a` · [字段定义](../../DATASET.md)*

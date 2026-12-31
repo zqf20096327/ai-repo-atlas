@@ -2,9 +2,9 @@
 
 ⭐ 117 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Iturainfra/qix) · [官网](https://iturainfra.github.io/qix/) · 组织维护
 
-**按 GPU 逐层自调优的大模型推理服务引擎**
+**面向 GPU 的 LLM 推理引擎，逐层自动调优并提供 OpenAI 兼容 API**
 
-面向自建 GPU 服务器的 LLM 推理运行时：启动时读取 GPU 型号与模型 checkpoint，自动选择并行布局、KV cache 容量、CUDA graph 与逐层 kernel（FlashInfer/FlashMLA/CUTLASS/DeepGEMM 及自带 CUDA/Triton kernel）。调度、分页 KV、批处理、HTTP 服务与 tokenizer 在 C++ 中运行，Python 仅执行模型 forward。提供 OpenAI 兼容 API，支持 Docker、Helm、deb/rpm、pip/uv、云镜像等多种部署通道。README 自述为早期开源版本，部分基准测试中存在正确性探测未全部通过的情况。
+qix 是一个本地大模型推理引擎：`qix-serve` 读取 GPU 与 checkpoint，自动选择并行布局、KV cache 大小、CUDA graph 与各层 kernel（来自 FlashInfer、FlashMLA、CUTLASS、DeepGEMM 及自有 CUDA/Triton kernel）。调度器、分页 KV 管理、批处理、HTTP server 与 tokenizer 运行在 C++，Python 仅执行模型 forward。支持 OpenAI chat/completions、流式、工具调用、结构化输出与 /metrics。提供 Docker、Helm、apt/dnf 包、pip/uv、安装脚本、云镜像与 Vast.ai/RunPod 等多种运行方式；要求 Linux x86_64 与 Ampere 起 NVIDIA GPU。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 一条命令探测 GPU 与 checkpoint，自动生成并行布局与 KV cache 配置，--dry-run 可仅打印方案
-- 逐层按 GPU 代际选择 kernel（Ampere 到 Blackwell Ultra）
-- OpenAI 兼容 API：chat/completions、流式、tool calls、结构化输出与 /metrics
-- 部署通道覆盖 Docker、Kubernetes/Helm、deb/rpm、pip/uv、安装脚本与云镜像
+- 无需手工调参：自动探测 GPU 与 checkpoint 并选择布局、KV 池与 kernel
+- C++ step loop（调度、分页 KV、批处理、HTTP server），Python 仅跑 forward
+- OpenAI 兼容 HTTP API，支持流式、工具调用、结构化输出与 /metrics
+- README 附带与 vLLM/SGLang 的基准测试数据与复测脚本
 
 ## 适用场景
 
-- 在自有 NVIDIA GPU 服务器上以一条命令起 LLM 服务
-- 用 OpenAI 兼容 API 接入现有客户端与 coding-agent 工作流
-- 在 Kubernetes 集群中以 Helm 部署多 GPU 模型服务
-- 按小时租用 GPU（Vast.ai/RunPod）运行推理
+- 在自有 NVIDIA GPU 服务器上部署大模型推理服务
+- 为 coding-agent 多会话负载提供高并发推理
+- 用 --dry-run 先查看 GPU 上的部署方案再启动
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `dc9615dd6855` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1e264388c21a` · [字段定义](../../DATASET.md)*

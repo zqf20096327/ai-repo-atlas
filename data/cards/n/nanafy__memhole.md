@@ -2,9 +2,9 @@
 
 ⭐ 198 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/nanafy/memhole) · [官网](https://memhole.dev) · 个人维护
 
-**为编码 agent 提供本地聊天记录记忆检索的插件**
+**给编码 agent 提供本地聊天记录搜索的插件：免手写交接笔记**
 
-memhole 把用户与各编码 agent 的历史聊天逐字保存在本机，建立句子级混合检索索引（语义+精确词），agent 通过 hooks 与 MCP 服务器在每次回复后自动索引、在对话中搜索带日期的原文。支持 Claude Code、Codex、Antigravity、Hermes、pi、opencode 及通用 MCP 客户端，提供遗忘、决策时间线、跨项目文件追踪、重复诉求提炼规则等功能，可自建同步服务器跨机器同步。运行需 Node 22+，无需账号或 API key。
+memhole 在本机逐字保存编码 agent（Claude Code、Codex 等）的对话并建立索引，任何 agent 可按语义与精确词搜索历史聊天，返回带日期的原句。安装后自动索引已有聊天并在每次回复后增量索引，页脚显示 mem ✓ 表示已保存。以 npm 全局安装或 Claude Code/Codex 插件形式分发，需 Node 22+；本地运行，无需账号或 API key。支持 MCP 接入、遗忘功能、自托管同步，并提供 LongMemEval-S 等基准的自报对比分数。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ memhole 把用户与各编码 agent 的历史聊天逐字保存在本机，建�
 
 ## 能力要点
 
-- 逐字保存聊天到本机，agent 通过 MCP 与 hooks 搜索历史对话并返回带日期原文
-- 句子级混合检索：语义+精确词，小本地模型重读 top hits 辅助排序，搜索不调用 LLM
-- 支持 Claude Code/Codex/Antigravity/Hermes/pi/opencode 及任意 MCP 客户端
-- 遗忘（带预览）、决策时间线、重复诉求提炼为规则、自建同步服务器
+- 本地逐字保存各 agent 聊天并支持语义+精确词混合搜索
+- 通过 hooks 在每次回复后增量索引，页脚显示 mem ✓ 状态
+- MCP server 接入 Cursor、Claude Desktop 等 MCP 客户端
+- 支持遗忘、按时间序追溯决策、自托管多机同步
 
 ## 适用场景
 
-- 换新聊天或切换 agent 时不用重写交接说明，直接问之前聊过什么
-- 老 bug 复发时让 agent 查上次是怎么修的
-- 长时间搁置的项目回来时问上次进行到哪一步
-- 让 agent 搜索 Obsidian 笔记和 PDF 连同聊天记录一起检索
+- 换新聊天或换 agent 时不用重写交接笔记，让 agent 自己查历史
+- 同一个 bug 再现时追问上次是怎么修的
+- 长时间中断后继续项目，问上次进展到哪里
+- 把反复重复的要求沉淀成规则/技能
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ memhole 把用户与各编码 agent 的历史聊天逐字保存在本机，建�
 ## 证据(README 行号)
 
 > L10:  memhole saves your chats on your PC word for word so any agent can search them and pull up what was actually&nbsp;
-> L53: Restart `agy` after running this. It installs the MCP server, hooks, status line, and bundled skills. If `agy` asks
-> L178:  How a search works on your PC with no LLM. You ask in plain words. memhole searches by meaning, one sentence at a
+> L31: claude plugin marketplace add nanafy/memhole
+> L69: pi mcp add memhole --exposure direct -- memhole mcp
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5b5872620014` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bbceac2bb853` · [字段定义](../../DATASET.md)*

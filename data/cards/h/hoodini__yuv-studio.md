@@ -2,15 +2,15 @@
 
 ⭐ 91 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/hoodini/yuv-studio) · [官网](https://yuv.ai) · 个人维护
 
-**浏览器视频剪辑器，AI agent 可通过 114 个 MCP 工具实时驱动**
+**浏览器视频编辑器，AI agent 可经 128 个 MCP 工具实时驱动剪辑**
 
-在浏览器本地运行的开源视频剪辑器，核心设计是把每项剪辑操作同时暴露为 REST API 与 114 个 MCP 工具，使 Claude Code、Codex、Cursor 等 agent 可实时操作时间线。功能覆盖剪切、按文本删词、静音移除、希伯来语/英语逐词高亮字幕、竖版重构、背景移除、配音、品牌套件与 MP4 导出。字幕可经 faster-whisper 本地转录或接云端 key。依赖 Node.js 22+、ffmpeg/ffprobe 与 Chrome/Edge；本机功能免费（AGPL-3.0），云托管版另行收费。
+运行于本机 127.0.0.1 的浏览器视频编辑器，提供剪切、字幕（希伯来语+英语）、配音、竖屏重排、背景移除、模板、品牌套件与 MP4 导出等剪辑功能；同一套操作同时暴露为 REST API 与 128 个 MCP 工具，Claude Code、Codex、Cursor 等 agent 可实时驱动编辑器完成剪辑并逐项撤销。字幕可在本地用 faster-whisper 转写，或填入云端 key。本机运行的编辑器与全部 MCP 工具免费，AGPL-3.0，托管版另行收费。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 114 个 MCP 工具与 REST API 暴露全部剪辑操作，agent 可实时驱动编辑器
-- 希伯来语与英语字幕：本地 faster-whisper 转录、逐词高亮、9 种样式
-- Shorts finder 与一键自动剪辑（Edit it for me）生成为可手动修改的普通项目
-- 本机运行免费、素材不上传（127.0.0.1），AGPL-3.0 无水印无导出限制
+- 128 个 MCP 工具与 REST API 覆盖与编辑器界面相同的操作
+- 本地 faster-whisper 转写生成希伯来语/英语逐词高亮字幕
+- 自动剪除静音与填充词、竖屏人脸跟随重排、本机 GPU 背景移除
+- 内置 AI 聊天可接 Claude/OpenAI/Groq 等 key 或本地 Ollama/LM Studio
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 通过 MCP 代我完成剪切、加字幕并导出
-- 把长讲座自动切成带封面和文案的 Reels/Shorts 短片
-- 本地离线给视频做希伯来语/英语逐词字幕并翻译成多语言
-- 用品牌套件和客户风格批量为多个客户产出社媒视频
+- 让 Claude Code/Codex 等 agent 按指令剪辑并导出短视频
+- 为长视频自动生成 Reels/Shorts 切片与希伯来语字幕
+- 长访谈的文字级剪辑：选中转写词句即剪切对应画面
+- 多客户品牌套件下的批量短视频制作与发布排队
 
 ## 场景标签
 
-`语音识别` `图像视频处理` · 领域:感知与多模态
+`语音识别` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L25: YUV.AI Studio makes **every edit an API call**. The same operations sit behind the editor, a REST API and 114 MCP t
+> L7: Edit in the browser on your own machine. Or tell Claude, Codex or Cursor what you want, and watch it cut, caption an
+> L25: YUV.AI Studio makes **every edit an API call**. The same operations sit behind the editor, a REST API and 128 MCP t
 > L28: - **Agent-native.** Not a chat bolted onto an editor: the editor *is* the API.
-> L88: |🔌 **MCP + REST**|114 MCP tools and a REST API over the same operations. Claude Code, Claude Desktop, Codex, Cursor
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `2c995d50d0de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `7ef4340f0a04` · [字段定义](../../DATASET.md)*

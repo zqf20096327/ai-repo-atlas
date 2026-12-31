@@ -2,9 +2,9 @@
 
 ⭐ 163 · Python · 推送 2026-12-30 · [GitHub](https://github.com/KentoNishi/awesome-all-you-need-papers) · [官网](https://kentonishi.github.io/awesome-all-you-need-papers/) · 个人维护
 
-**「All You Need」论文清单，经 arXiv API 每日更新**
+**面向研究者的机器学习论文精选清单**
 
-收录标题含 "all you need" 的论文列表，条目按标题、作者、日期以表格组织，涵盖注意力机制、强化学习、语音、视觉、图网络等多个机器学习方向。README 说明该清单通过 arXiv API 每日自动更新，并标注最后新增条目。仓库本身不包含模型或代码，仅作为论文索引供查找与浏览。
+该仓库通过 arXiv API 每日自动更新，收录标题中包含 'all you need' 的机器学习相关论文，以表格形式呈现论文标题、作者与发表日期，并标注最新添加的条目。内容从 2015 年的初始化方法论文延伸至 2021 年的多篇深度学习研究，覆盖注意力机制、强化学习、图像识别、语音处理等方向。适用对象为需要追踪该命名系列论文的科研人员与学生。机制上依赖 arXiv API 定期抓取，保持清单时效性。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@
 
 ## 能力要点
 
-- 收录标题含 "all you need" 的论文列表
-- 通过 arXiv API 每日自动更新
-- 条目以标题/作者/日期表格组织
+- 通过 arXiv API 每日自动更新论文列表
+- 以表格形式整理论文标题、作者与日期
+- 收录跨多个机器学习子领域的 'all you need' 系列论文
 
 ## 适用场景
 
-- 查找与某个研究方向相关的 "all you need" 论文
-- 跟踪 arXiv 上新出现的此类论文
+- 查找注意力机制相关的经典与衍生论文
+- 追踪机器学习领域有趣的论文命名趋势
+- 为综述写作收集相关文献线索
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L8: This repository is a list of all "all you need" papers. The list is updated daily using the arXiv API.
-> L10: ## Paper List
+> L16: |Attention Is All You Need|Ashish Vaswani et al.|2017-06-12|
 
 ## 星数曲线
 
@@ -52,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9b69e5c181c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6a2664307097` · [字段定义](../../DATASET.md)*

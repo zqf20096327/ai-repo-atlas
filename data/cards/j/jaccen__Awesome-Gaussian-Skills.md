@@ -2,9 +2,9 @@
 
 ⭐ 254 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/jaccen/Awesome-Gaussian-Skills) · [官网](https://jaccen.github.io/Awesome-Gaussian-Skills/) · 个人维护 · 中文 README
 
-**面向 AI agent 的 3DGS 研究技能包与论文目录**
+**3DGS 论文目录与 AI agent 技能集：查找、对比、规划实验**
 
-将 3D Gaussian Splatting 论文目录（1,357 条记录、26 类，含 arXiv ID 校验）封装为 18 个 AI agent 技能，覆盖论文阅读、方法对比、实验规划、训练调试、论文写作与部署等任务；提供 MCP server（默认启用 21 个工具）供 Claude Desktop、Cursor、Cline 等本地渲染环境使用，支持 Claude Code 插件、DeepSeek Harness (dsh) 插件与 OpenClaw 脚本安装；附带中文 13 章电子书与在线 Studio 预览。目录可离线校验并从 data/methods.json 重新生成。
+面向 3D Gaussian Splatting 研究者的资料与技能仓库：维护 1,418 条含 arXiv 校验 ID 的方法目录（26 类），打包成 20 个 AI skills 与含 34 个工具的 MCP server，供 Claude Code、Cursor、Cline、DeepSeek Harness、OpenClaw 等环境读取；支持论文阅读、方法对比、实验规划、训练排障与中英文写作等任务，另提供 13 章中文电子书与在线场景预览。目录可从 JSON 重建并离线校验。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 1,357 条 arXiv 校验的 3DGS 方法目录，26 个类别
-- 18 个 AI agent 技能：论文阅读、方法对比、实验规划、训练调试、写作
-- MCP server 提供 34 个工具（默认启用 21 个，13 个为 stub）
-- 支持 Claude Code 插件、dsh 插件与 OpenClaw 脚本安装
+- 1,418 条经元数据校验 arXiv ID 的方法目录，26 个类别
+- 20 个 AI skills 与 MCP server（默认启用 21 个工具，13 个为 stub）
+- 提供中文 13 章电子书《Spatial & Embodied Intelligence》
+- 目录可由 JSON 重建并支持离线一致性校验
 
 ## 适用场景
 
-- 让 agent 帮我读 3DGS 论文并选定 baseline
-- 用部署技能规划手机端实时渲染测试
-- 调试 Gaussian Splatting 训练出现的伪影
-- 读书会围绕目录整理的 10 个研究问题做研讨
+- 让 agent 读论文、对比方法并设计实验方案
+- 排查 3DGS 训练失败或渲染伪影
+- 撰写中英文论文稿件与图表示例
+- 阅读小组围绕十个研究问题检查先验工作
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L7: **Explore 1,357 records** in 26 categories　·　**Browse 18 AI skills**　·　**Open 3D Studio**
-> L24: ## Use the skills
-> L93: The 23 December 2026 catalog includes **1,250** records with distinct, metadata-checked arXiv IDs and **107** still
+> L5: **Find 3DGS papers, compare methods and plan your next experiment with AI skills.**
+> L7: **Explore 1,418 records** in 26 categories　·　**Browse 20 AI skills**　·　**Open 3D Studio**
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `47ca82397580` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1d54c77ab359` · [字段定义](../../DATASET.md)*

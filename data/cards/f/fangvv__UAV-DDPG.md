@@ -2,16 +2,16 @@
 
 ⭐ 733 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/fangvv/UAV-DDPG) · [官网](https://fangvv.github.io/UAV-DDPG/) · 组织维护 · 中文 README
 
-**UAV 辅助移动边缘计算卸载优化的 DDPG 算法论文源码**
+**无人机辅助边缘计算卸载优化的 DDPG 论文复现代码**
 
-论文《Computation Offloading Optimization for UAV-assisted Mobile Edge Computing》的配套源码：模拟无人机为用户设备提供任务卸载服务的 MEC 环境，用 DDPG 联合优化用户调度、卸载比例、无人机飞行角度与速度以最小化最大处理延迟。含环境仿真器（信道/能耗模型）、DDPG 智能体（经验回放、软目标更新）、状态归一化模块、DQN 基线及两组消融实验变体。依赖 TensorFlow 1.x，面向复现该研究的科研人员。
+论文《Computation Offloading Optimization for UAV-assisted Mobile Edge Computing: A Deep Deterministic Policy Gradient Approach》的源代码：用 DDPG 联合优化用户调度、任务卸载比例与无人机飞行角度/速度，以最小化最大处理延迟。仓库提供无人机-信道-能耗环境模拟器（UAVEnv）、带经验回放与软目标更新的 DDPG agent、状态归一化模块、DQN 基线及两个消融变体，依赖 TensorFlow 1.X/NumPy/Matplotlib，以训练脚本形式运行。作者为论文研究者，面向复现实验的研究人员。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- UAV-MEC 环境仿真器：信道模型、能耗模型、LOS/NLOS 标记
-- DDPG 智能体：经验回放、软目标更新、连续动作空间
-- 附带 DQN 基线与去探索噪声/去状态归一化两个消融变体
-- 提供状态空间、动作空间与超参数的完整文档
+- 包含环境模拟器（信道模型、能耗模型、LOS/NLOS 判定）
+- DDPG agent 带经验回放与软目标更新，附完整网络结构与超参数
+- 提供 DQN 离散动作基线与两个消融实验变体
+- 中英双语论文简介与 BibTeX 引用信息
 
 ## 适用场景
 
-- 复现论文中的 UAV 计算卸载 DDPG 实验
-- 在此基础上研究移动边缘计算卸载策略
-- 作为强化学习连续控制问题的参考实现
+- 复现论文中无人机辅助 MEC 卸载优化实验
+- 在自建 UAV 环境上运行 DDPG 强化学习训练
+- 作为 DRL 计算卸载研究的参考实现
 
 ## 场景标签
 
-`科研工具` `强化学习` · 领域:学习与行业
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L7: This is the source code for our paper: **Computation Offloading Optimization for UAV-assisted Mobile Edge Computing:
-> L25: ├── DDPG/                              # DDPG algorithm (main algorithm)
-> L132: # Install dependencies (TensorFlow 1.x required)
+> L9: This is the source code for our paper: **Computation Offloading Optimization for UAV-assisted Mobile Edge Computing:
+> L27: ├── DDPG/                              # DDPG algorithm (main algorithm)
+> L73: **Reward:** `-delay`, i.e., the negative of the maximum processing delay. The algorithm minimizes the maximum delay
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `f7e90a03932e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `67394e66b47f` · [字段定义](../../DATASET.md)*

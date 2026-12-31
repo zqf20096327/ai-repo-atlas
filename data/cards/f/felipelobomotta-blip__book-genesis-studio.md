@@ -2,9 +2,9 @@
 
 ⭐ 193 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/felipelobomotta-blip/book-genesis-studio) · [官网](https://felipelobomotta-blip.github.io/book-genesis-studio/) · 个人维护
 
-**本地书籍创作工作室：一句话点子经8阶段流程产出EPUB**
+**本地图书写作工作室：把一句话点子经 8 阶段流程写成 EPUB**
 
-基于 Python 标准库的零依赖本地 Web 工作室，配合用户已有的 AI CLI（Codex/Claude Code 等）运行 8 阶段写作流程：点子扩展、七层角色构建、章节大纲、草稿、对抗审计、受限 A/B 修订、评分与编辑包/EPUB 导出。机制包括四个盲评读者隔离评审、连续性账本、确定性 Prose X-Ray 文本遥测，全部产物以纯文件保存在用户文件夹，支持暂停/恢复。也可作为插件安装到 16 种 agent CLI，并提供 headless CLI。README 明示不承诺畅销书效果，完整无人值守运行处于 beta 阶段。
+一个纯 Python 标准库实现的本地编辑工作室，通过浏览器 UI（127.0.0.1:4173）运行 8 阶段写作流程：点子催化、人物构建、章节大纲、草稿、对抗审计、受限 A/B 修订、评分与 EPUB 导出。AI 生成依赖用户已登录的 Codex 或 Claude Code CLI，消耗其账户配额；也可作为插件安装到 16 个 agent 目标。支持 EN/PT-BR 界面，章节以 Markdown 文件保存在本地文件夹，支持暂停后从检查点恢复。
 
 ## 筛选速览
 
@@ -12,34 +12,33 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `None` |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 8 阶段写作流水线：从一句话点子到 EPUB 与编辑包导出
-- 四类盲评读者隔离评审与受限 A/B 修订（每关最多 3 轮）
-- 确定性 Prose X-Ray：纯代码测量对话比例、句式节奏与 AI 痕迹（EN/PT-BR）
-- 可作为插件安装到 16 种 agent CLI，含 4 个可移植技能
+- 8 阶段编辑流水线：从一句话点子到 EPUB 与营销物料导出
+- 盲审批评者隔离：4 类读者在隔离上下文中冷评，不见大纲与评分
+- 确定性 Prose X-Ray 遥测：纯代码测量对话比例、句式节奏与 AI 痕迹
+- 零外部依赖，纯 Python stdlib；700+ 自动化测试不调用模型
 
 ## 适用场景
 
-- 把一句话小说点子发展成完整书稿并导出 EPUB
-- 对已有草稿跑独立的盲评读者小组
-- 生成 logline、封底文案、query letter 等编辑营销包
-- 在本地用自有 agent CLI 配额写书，不经 API 代理
+- 独立作者用已有 AI CLI 账户写长篇小说并导出 EPUB
+- 需要对章节大纲与人物设定做连贯性检查的写作项目
+- 在浏览器编辑器中本地管理章节草稿、快照与版本恢复
 
 ## 场景标签
 
-`AI 写作` `编码 Agent` · 领域:编码与开发
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **Turn a one-line shower idea into an audited, EPUB-ready book — locally, on your own AI CLI.**
-> L27: Your browser opens at `http://127.0.0.1:4173` (localhost-only). Drop a one-line shower idea, optionally **Shape int
+> L11: *Zero external dependencies · Pure Python stdlib · Runs on your existing Codex / Claude Code / agent CLI · MIT lice
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `353e246a338f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e3ded9f9f51a` · [字段定义](../../DATASET.md)*

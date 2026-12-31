@@ -2,9 +2,9 @@
 
 ⭐ 252 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gowtham0992/link) · [官网](https://gowtham0992.github.io/link/) · 个人维护
 
-**为多个本地 AI agent 提供统一本地记忆层**
+**给本地 AI agent 提供共享 Markdown 记忆层的工具**
 
-Link 是面向本地 AI agent 的开源记忆层：将笔记、转录、截图等原始素材整理为可查阅的 Markdown wiki，显式记忆需用户审批后才持久化。通过 CLI、MCP、官方 skills 或本地查看器向 agent 返回带来源的紧凑上下文。记忆层本身不使用 LLM，保存、去重、矛盾检查与召回均为确定性流程；支持记忆携带规则并在工具调用前检查，提供回执查看每个会话收到的记忆。支持 Claude Code、Cursor、Codex 等多 agent 共享同一份记忆。
+Link 是一个开源的本地 agent 记忆层：多个 agent（Claude Code、Cursor、Codex 等）共享同一份本机 Markdown 记忆库，原始资料整理为可查阅的 wiki，明确的记忆请求经用户审批后才写入。记忆层本身不使用 LLM，保存、去重、召回为确定性流程；已审批的记忆可携带规则，在 agent 调用工具前进行检查，并提供会话接收清单。通过 CLI、MCP、插件与菜单栏应用交付，支持 brew/pip 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Link 是面向本地 AI agent 的开源记忆层：将笔记、转录、截图�
 
 ## 能力要点
 
-- 多 agent（Claude Code/Cursor/Codex 等 11 种）共享一份本地 Markdown 记忆
-- 审批门控写入：agent 只能提议，用户批准后才持久化
-- 记忆层无 LLM 参与写路径，保存/去重/召回为确定性流程
-- 记忆可携带规则，在 agent 工具调用前进行检查
+- 多个 agent 共享一份本地 Markdown 记忆，写入需用户审批
+- 记忆层无 LLM 参与写路径，去重与召回为确定性流程
+- 已审批规则在 agent 工具调用前检查（支持 ask/deny 等动作）
+- 提供 lnk CLI、MCP 接入与 macOS 菜单栏应用
 
 ## 适用场景
 
-- 让多个编码 agent 之间共享偏好与项目决策记忆
-- 防止 agent 在会话中执行已否决的操作（如 git push --force）
-- 将私有笔记整理为 agent 可检索的本地 wiki
+- 让多个编码 agent 跨会话记住我的偏好与项目决策
+- 在 agent 执行危险命令前强制人工审批
+- 把散落的笔记整理成可被 agent 检索的本地 wiki
 
 ## 场景标签
 
-`知识库管理` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L91: Link is an open-source memory layer for local AI agents. Raw sources become an
-> L93: memories. Agents retrieve compact, source-backed context through the CLI, MCP,
-> L109: 1. **Capture** notes, transcripts, docs, screenshots, and project context in `raw/`.
+> L106: Link is an open-source memory layer for local AI agents. Raw sources become an
+> L108: memories. Agents retrieve compact, source-backed context through the CLI, MCP,
+> L5:  Local memory for AI agents.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `16da32a4339e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a4f6acc35cfb` · [字段定义](../../DATASET.md)*

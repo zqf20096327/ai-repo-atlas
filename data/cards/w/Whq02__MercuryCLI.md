@@ -2,9 +2,9 @@
 
 ⭐ 95 · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Whq02/MercuryCLI) · [官网](https://mercury-cli.ai) · 个人维护
 
-**终端内运行的 AI 编码 agent 工具，接入多家模型提供商**
+**终端原生 AI 编码代理 harness：可自选模型供应商**
 
-在终端中运行于用户自有 git 仓库的 AI 编码 agent 环境（macOS/Linux/Windows）：读取与编辑文件、运行 shell 命令、执行测试与调试器。用户自选模型提供商与模型并配置权限，24 个 provider 家族可同时登录，支持会话管理、跨提供商协作代理、Mneme 混合 RAG 项目记忆（BGE 嵌入+BM25）、LSP/57 语言 AST/DAP 调试、无头 CLI 与 JSON-RPC 自动化。安装器会下载 Node、Python、语言服务器与调试器，git 需单独安装。
+Mercury CLI 是运行在用户自己 git 仓库中的终端原生 AI 编码代理环境，支持 macOS、Linux、Windows。代理可读写文件、执行 shell 命令、调试测试；用户自选模型供应商与模型并设定权限。内置 24 个供应商家族接入、本地模型连接（Ollama/LM Studio/vLLM/llama.cpp）、会话管理与跨供应商 crewmate 委派、混合 RAG 项目记忆、LSP/AST 编辑与 DAP 调试、无密钥 WebSearch/WebFetch、Whisper 本地语音输入。以 Apache-2.0 开源。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- 24 个 provider 家族同时登录，对话中可切换模型
-- 跨提供商协作代理在隔离 git worktree 中并行工作
-- Mneme 混合 RAG 记忆：118 MB 本地 BGE 嵌入融合 BM25
-- DAP 调试 Python/JS/TS/Go/Rust 失败测试与 57 语言 tree-sitter 重写
+- 24 个模型供应商家族接入，聊天中途切换模型
+- /localsetup 连接 Ollama、LM Studio、vLLM、llama.cpp 本地模型
+- Mneme 混合 RAG 项目记忆（BGE 嵌入 + BM25），默认关闭
+- 并行会话与跨供应商 crewmate 委派（git worktree 隔离）
 
 ## 适用场景
 
-- 在自己仓库里让 agent 读写代码、跑测试并调试失败用例
-- 用 Session Manager 并行跑多个会话并委托给协作代理
-- 通过 mercury run/runner 把提示词与多轮会话接入脚本自动化
-- 用 /localsetup 连接本地权重推理服务
+- 在自己仓库里让代理读写文件、跑命令、调试测试
+- 同时登录多家供应商并按任务切换模型
+- 本地连接 Ollama/vLLM 等权重运行代理
 
 ## 场景标签
 
-`编码 Agent` `RAG` · 领域:编码与开发
+`编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  A terminal-native environment for AI coding agents in your own git repos (macOS, Linux, Windows).
-> L37: An agent reads and edits files, runs shell commands, steps through tests and debuggers and checks the results. You 
 > L63: - **Model providers, `/llmhost` and `/localsetup`:** keep every provider signed in at once: 24 provider families (O
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3697640e9165` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5a133c1e02f2` · [字段定义](../../DATASET.md)*

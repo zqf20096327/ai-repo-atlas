@@ -2,15 +2,15 @@
 
 ⭐ 86 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/cxlinux-ai/cx-core) · [官网](https://cxlinux.ai/) · 组织维护
 
-**AI-native Linux 终端：自然语言完成 Ubuntu/Debian 系统管理**
+**面向 Ubuntu/Debian 运维人员的自然语言系统管理终端**
 
-CX Linux 提供 cx-terminal 智能终端与 CLI，让 Ubuntu/Debian 用户以自然语言执行系统管理：cx ask 生成命令预览并经 [y/N] 确认后执行，cx install/what/fix/explain 覆盖软件安装、系统查询、错误修复与概念解释，另有 apt/pip 依赖冲突预测模块。AI 支持本地模型（约 5GB，离线）、Claude API 或 Ollama 三种后端。架构上为基于 WezTerm 的 GPU 加速终端加 Rust 编写的 LLM 编排引擎与特权操作守护进程。APT 包要求 Ubuntu 24.04+/glibc 2.39，其他平台需源码构建；BSL 1.1 许可，2032 年转 Apache 2.0。
+CX Linux 提供一个基于 WezTerm 的 GPU 加速终端（二进制 cx-terminal），核心是通过自然语言完成系统管理：cx ask 将提问转为预览命令、确认后执行；另有包安装查找、系统问答、错误修复、命令解释、apt/pip 依赖冲突预测等子命令。AI 引擎为 Rust 编写的本地编排层，支持下载约 5GB 本地离线模型，也可配置 Claude API 或 Ollama 作为后备。所有 AI 建议命令默认仅预览，需 -d 加 [y/N] 确认才执行。APT 包要求 Ubuntu 24.04（glibc 2.39），Debian 12 有 CI 最小包；其他平台可源码构建（未验证）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@ CX Linux 提供 cx-terminal 智能终端与 CLI，让 Ubuntu/Debian 用户以自
 
 ## 能力要点
 
-- cx ask 自然语言生成命令，预览并确认后才执行，默认空输入视为拒绝
-- 本地模型（约 5GB）离线回答，失败时可回退 Claude API 或 Ollama
-- cx install/what/fix/explain 与依赖冲突预测模块
-- 守护进程 + Unix socket JSON-RPC 架构执行特权系统任务
+- cx ask：自然语言输入，输出预览命令，确认后才运行
+- 本地约 5GB 离线模型，支持 --local 强制本地回答
+- 子命令覆盖包安装、系统问答、错误修复、命令解释、依赖冲突预测
+- Rust 编写的 AI 编排层，前端基于 WezTerm
 
 ## 适用场景
 
-- 用自然语言在 Ubuntu 上安装软件包或查询磁盘占用
-- 让 AI 预览并确认修复系统错误的命令
-- 离线服务器上用本地模型完成日常运维问答
+- 用英语提问让终端生成并执行系统管理命令
+- 安装 CUDA 驱动等包时预览安装步骤再确认
+- 查询系统状态如磁盘占用最大的软件包
+- 离线环境下用本地模型回答系统问题
 
 ## 场景标签
 
- · 领域:系统管理/DevOps
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L44: CX Linux is an AI-native operating system that simplifies system administration through natural language. It provid
-> L76: |`cx ask`|Ask in natural language; shows the suggested commands (add `-d` to run AI suggestions after a `[y/N]` con
-> L121: - **Local-first AI**: with the downloaded model, questions are answered on your machine. Add `--local` to guarante
+> L59: **APT repo requirements:** the published `cx-terminal` package is built on Ubuntu 24.04 and requires `libc6 >= 2.39
+> L110: - **AI Engine**: Custom Rust-based LLM orchestration
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b17eb08a1465` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `02467359d01e` · [字段定义](../../DATASET.md)*

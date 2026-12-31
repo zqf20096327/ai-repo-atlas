@@ -2,9 +2,9 @@
 
 ⭐ 305 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/pasrom/meeting-transcriber) · [官网](https://meetingtranscriber.app) · 个人维护
 
-**macOS 本地会议转录工具：自动录制 Teams/Zoom/Webex 并离线转写分人**
+**macOS 菜单栏应用：本地录制并转写 Teams/Zoom/Webex 会议**
 
-macOS 菜单栏应用：检测并自动录制 Teams/Zoom/Webex 通话，在本机完成语音转写（WhisperKit/Parakeet 等）与说话人分离（FluidAudio），生成 Markdown 会议纪要。音频不上传，无需账号与入会机器人。摘要环节可选 Claude CLI、OpenAI 兼容本地模型（Ollama/LM Studio/llama.cpp）或关闭。要求 Apple Silicon 与 macOS 14.2+；浏览器/麦克风检测及 ffmpeg（MKV/WebM）为可选功能。MIT 许可，经 Homebrew Cask 或源码安装。
+面向需要会议留档又不希望音频外传的用户，自动检测 Teams、Zoom、Webex 通话并录制，在 Mac 上完成转写与说话人区分，输出 Markdown 会议纪要。转写由 WhisperKit、Parakeet 或 Cohere Transcribe 三个本地引擎完成；纪要可由本地模型、自备的 Claude CLI 或 OpenAI 兼容 API 生成，也可仅保存转写文本。录音需 Apple Silicon 与 macOS 14.2+，首次运行需下载约 1.6 GB 模型；MIT 许可，无账号无遥测。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ macOS 菜单栏应用：检测并自动录制 Teams/Zoom/Webex 通话，在本�
 
 ## 能力要点
 
-- 自动检测 Teams/Zoom/Webex 会议并录制，可选浏览器与麦克风输入检测
-- 本机转写双引擎（WhisperKit 99+ 语言 / Parakeet TDT v3 25 语言）与说话人分离（含重叠感知模式）
-- 会议纪要生成支持 Claude CLI、OpenAI 兼容 API（Ollama、LM Studio 等）或仅存转录
-- Homebrew 版提供本地 HTTP 自动化 API、Hooks、Stream Deck/快捷键控制与 Notion 导出
+- 双声道分别录制通话与麦克风音频，本地完成说话人区分（FluidAudio）
+- 三种本地转写引擎：WhisperKit（99 语言）、Parakeet、Cohere Transcribe 2.0
+- 纪要生成支持本地模型、Claude CLI 或任意 OpenAI 兼容 API，默认不发送任何文本
+- 支持文件导入、实时字幕、自定义词表、Notion 导出与本地自动化 API
 
 ## 适用场景
 
-- 法律、医疗、NDA 等场景下离线记录会议内容，音频不出本机
-- 会议后自动生成分说话人的 Markdown 纪要并可导出 Notion
-- 用本地大模型（如 Ollama 的 llama3.1）生成会议摘要
-- 对已有音频文件导入并转写为带说话人标注的文稿
+- 法律、医疗或 NDA 会议需要全程不出本的录音转写
+- 离线环境下录制会议并生成纪要（配本地模型）
+- 自动记录线上会议并区分发言人后归档 Markdown 笔记
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`语音识别` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: > **The local-first meeting transcriber for macOS.** Records Teams, Zoom, and Webex calls, transcribes them on-devic
-> L64: - **On-device transcription** — Two engines, selectable in Settings:
-> L74: - **AI meeting notes generation** — Structured Markdown via Claude Code CLI, OpenAI-compatible APIs (Ollama, LM Stu
+> L3: > **A native macOS menu bar app that records your Teams, Zoom and Webex calls and transcribes them on your Mac.** It
+> L21: Meeting Transcriber records, transcribes and tells the speakers apart on your Mac. Your audio is never uploaded, an
+> L85: - **Transcribes on your Mac** with one of three engines:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `aae4d8fe4dd2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0389391e953b` · [字段定义](../../DATASET.md)*

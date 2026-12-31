@@ -2,9 +2,9 @@
 
 ⭐ 248 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/InferMatrixLab/vllm-rlt) · 组织维护 · 中文 README
 
-**vLLM 插件：为循环 Transformer 提供循环级连续批处理推理服务**
+**基于 vLLM 的循环 Transformer 推理服务插件**
 
-作为 vLLM 插件运行的推理引擎，服务在单次前向中重复层块的语言模型。核心机制是循环深度批处理（CDB）：处于不同循环深度的请求共享批次，按循环粒度调度 Prelude/Core/Coda 操作，复用 vLLM 的服务、KV 分配与执行基础设施。支持固定深度、请求级解码深度与按 token 学习退出三种自适应计算模式。支持 Inkling、Ouro、Looped Qwen3.8、GLM-5.4 等 CUDA 平台上的检查点，提供 OpenAI 兼容接口。
+vLLM 插件形式的推理引擎，服务在单次 token 前向中重复执行同一层块的循环语言模型。核心机制为循环级连续批处理（CDB）：不同循环深度的请求共享批次，调度器按 Prelude/Core/Coda 操作粒度派发，复用 vLLM 的服务、执行基础设施、模型加载、算子与 KV 分配。面向使用循环/自适应深度模型的部署者，要求 CUDA 平台，Python 3.11–3.14，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 循环级连续批处理：不同深度的请求可混合批次
-- 原生集成 vLLM，复用其服务与 KV 分配设施
-- 支持固定深度、请求级解码深度与学习型 per-token 退出
-- 提供异步执行、循环 CUDA Graphs 与 Inkling self-speculation
+- 循环级连续批处理：不同循环深度的请求可共享批次
+- 操作感知调度与混合深度批处理（含 prefill 与 decode）
+- 自适应计算：固定深度、请求级解码深度、按 token 学习退出
+- 原生 vLLM 集成，复用其服务与执行基础设施
 
 ## 适用场景
 
-- 以 OpenAI 兼容接口部署循环 Transformer 检查点
-- 对比原生 vLLM 全深度执行与 RLT 的性能开销
-- 按请求调节解码循环数以研究算力预算对延迟与质量的影响
+- 部署循环 Transformer / 循环语言模型检查点
+- 研究可变解码深度对延迟、吞吐与质量的影响
+- 在 vLLM 生态中以 OpenAI 兼容接口服务循环模型
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ac8097f84016` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c1bf7cab6905` · [字段定义](../../DATASET.md)*

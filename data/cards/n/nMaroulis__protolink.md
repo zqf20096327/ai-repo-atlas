@@ -2,9 +2,9 @@
 
 ⭐ 85 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nMaroulis/protolink) · [官网](https://nmaroulis.github.io/protolink/) · 个人维护
 
-**A2A 优先的 Python agent 框架：构建可插拔多智能体系统**
+**A2A 优先的 Python 多智能体框架：可插拔构建自主 agent**
 
-以 A2A 协议为架构核心的轻量 Python 框架，把每个 Agent 视为带身份、能力、生命周期、工具与任务通信的独立运行时实体。所有模块可插拔：LLM、RAG 知识、MCP 工具、传输、注册表、存储、遥测、鉴权均可选可替换，基座包仅依赖 Pydantic。支持 Swarm 编排、注册表发现、HTTP/SSE/WebSocket/gRPC 传输，本地优先设计支持无网络离线运行，LLM 后端可换不需改写 agent。
+A2A-first 的 Python 框架，将每个 Agent 视为带身份、能力、生命周期、工具与任务通信的自包含运行时实体，而非围绕模型调用链组织应用。核心运行时模型（AgentCard/Task/Message/Part/Artifact）基于 A2A 0.3 构建并可与 A2A 1.0 JSON-RPC 对接。基础包仅依赖 Pydantic，LLM、RAG、MCP 工具、传输、注册表、存储、遥测等模块均可选可替换；支持 Swarm 多智能体协作与 mesh 注册发现。提供 SwarmBudget 步数预算、durable 执行恢复等有界工作流机制；本地命令执行非沙箱。
 
 ## 筛选速览
 
@@ -20,18 +20,17 @@
 
 ## 能力要点
 
-- A2A 原生运行时模型（AgentCard/Task/Message/Part/Artifact）
-- 仅 Pydantic 一个运行时依赖，集成按需安装
-- 本地优先：Ollama/llama.cpp/vLLM 等本地后端 + JSON fallback
-- Swarm 编排与注册表 agent mesh 发现机制
-- MCP 工具适配器支持 stdio/Streamable HTTP/SSE
+- 原生 A2A 运行时模型，a2a=True 可与标准 A2A 1.0 JSON-RPC 对等端通信
+- LLM-agnostic 且 local-first：JSON fallback 支持 Ollama/llama.cpp/vLLM 等本地后端
+- 基础包仅一个运行时依赖（Pydantic），所有集成按需安装
+- Swarm 五种协作策略与 agent mesh 注册发现
 
 ## 适用场景
 
-- 搭建 agent 间通过 A2A 协议直接通信的多智能体系统
-- 基于本地/自托管小模型构建代码执行 agent
-- 跨进程或跨机器部署可互相发现调用的 agent mesh
-- 为研究助手、数据处理等应用组合可插拔 agent 模块
+- 构建可通过 HTTP/gRPC 互通信的多智能体系统
+- 基于本地小模型（Ollama 等）离线运行 agent 应用
+- 为编程 agent 等应用提供命令执行、文件编辑与恢复的引擎
+- 通过注册表实现跨进程/跨机器的 agent 发现与任务委派
 
 ## 场景标签
 
@@ -41,7 +40,7 @@
 
 > L14: ProtoLink is a lightweight, **A2A**-first Python framework for building **pluggable agents** and multi-agent system
 > L18: The agent is the stable composition surface. Plug in only what that agent needs: an API or local **LLM**, applicati
-> L206: |LLMs|OpenAI, Anthropic, Gemini, Grok, DeepSeek, Hugging Face, Ollama, llama.cpp, LM Studio, vLLM, OpenAI-compatib
+> L22: The base package has one runtime dependency: Pydantic. HTTP servers, gRPC, hosted model SDKs, MCP, telemetry provid
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c8c42ee92345` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e3a59c51875e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 139 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/flamehaven01/AI-SLOP-Detector) · [官网](https://flamehaven.space/work/ai-slop-detector/) · 个人维护
 
-**检测表面完成实则有缺陷代码的本地静态分析工具**
+**检测 AI 生成空壳代码的本地静态分析器，并核验修复真实性**
 
-本地运行的静态分析 CLI：按 57 条规则扫描 Python/JS/TS/Go/Rust 代码，识别空函数、吞异常、未使用参数、todo!() 等“看似完成”的缺陷，输出 0-100 缺陷分。三步流程：查找问题、生成绑定文件 SHA-256 的 AI 工作单（含 VERIFY 问题与禁用修补约束）、用 snapshot/prove 对比修复前后判定警告是被修复还是被隐藏。不调用 API、不下载模型、扫描不联网，输出确定性可复现。提供 VS Code 扩展、MCP server 与 Claude Code 技能，不判定代码作者是否为 AI，且不自动批准任何修改。
+本地运行的静态分析工具，针对看似完成实则空壳的代码（stub、被吞错误、未使用输入、todo 宏）提供三步流程：扫描报告、生成供编码 agent 使用的工单（绑定文件 SHA-256、禁止以抑制注释消警）、用 snapshot/prove 对比修复前后并判定 FIXED_CANDIDATE 或 HOLD。覆盖 Python/JS/TS/Go/Rust 共 57 条规则，确定性输出，无 API key 与网络调用；不判断代码由人还是 AI 所写。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 57 条规则覆盖 Python(39)/JS-TS(8)/Go(6)/Rust(4)，每文件 0-100 缺陷分
-- AI 工作单绑定文件 SHA-256，禁止用抑制注释等手段隐藏警告
-- snapshot/prove 对比修复前后，区分 FIXED_CANDIDATE 与 suppressed
-- 纯本地确定性运行：无 API key、无模型下载、扫描期无网络调用
+- 57 条规则、每文件 0-100 缺陷分，本地确定性输出，无网络调用
+- AI 工单绑定文件 SHA-256，禁止抑制注释等伪装修复
+- snapshot/prove 对比修复前后，区分真修与隐藏警告
+- 终端/HTML/PDF 报告、CI 硬门禁、MCP server 与 Claude Code skill
 
 ## 适用场景
 
-- CI 门禁中拦截含空实现或吞异常的代码合入
-- 给编码 agent 下发带约束条件的修复工作单并核验结果
-- 审查 AI 生成代码中表面完成但实际为空壳的函数
+- 扫描项目找出看似完成却无实际功能的代码
+- 给编码 agent 下发带约束的修复工单并核验其修复
+- 在 CI 中设置质量门禁阻止空壳代码合入
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: Finds code that looks finished but is not, hands it to you or your coding agent,
-> L54: The tool never edits your code and never approves a change. **A person decides.**
-> L61: - **Local only**: no API key, no model download, no network call during a scan
+> L47: |**1. Find**|Reads the code without running it and reports each spot with the **file, the line, the rule and a fix*
+> L62: - **Local only**: no API key, no model download, no network call during a scan
+> L63: - **Everywhere you work**: terminal, VS Code, CI gates, pre-commit, AI agents (CLI JSON and a Claude Code skill)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `90c091b35c42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `79927c5ae359` · [字段定义](../../DATASET.md)*

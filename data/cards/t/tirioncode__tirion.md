@@ -2,15 +2,15 @@
 
 ⭐ 122 · PowerShell · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/tirioncode/tirion) · [官网](https://tirioncode.com) · 组织维护
 
-**桌面与终端通用的免费编码 agent，用自有模型省 token**
+**面向开发者的免费编码 agent，桌面与终端双形态**
 
-由 Sonar（SonarSource）开发的编码 agent，含 Tirion Desktop 与 Tirion CLI 两种形态，接入用户自有的模型服务商或本地模型。通过代码索引回答代码库问题并给出 file:line 定位，内置工具描述精简与代码导航以降低 token 消耗，会话内以 /cost saving 报告节省估算。本仓库仅承载发行版与安装器，源码在私有仓库开发，不接受 PR。产品为专有软件，目前处于 beta。
+Sonar（SonarSource）出品的 beta 版编码 agent，含 Tirion Desktop 与 Tirion CLI 两种形态，使用用户自选的模型服务商或本地模型。会话示例显示其通过代码索引检索并以 file:line 形式回答代码问题，内置工具描述与代码导航可降低 token 消耗，并给出花费/节省估算报告。本仓库仅承载发布版安装包，源码在私有仓库开发，不接受 PR；安装脚本会校验 SHA-256 与 SonarSource 签名，软件为 SonarSource 的专有软件，免费提供。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Desktop 与 CLI 双形态，使用用户自有模型服务商或本地模型
-- 基于代码索引回答问题并给出 file:line 位置，无需读取文件
-- 内置节省估算报告（/cost saving）与自更新机制
-- 安装器校验 SHA-256 与 SonarSource 签名
+- Desktop 与 CLI 两种形态，支持自选模型服务商或本地模型
+- 基于代码索引回答代码问题，给出 file:line 定位
+- 会话花费与节省估算报告（/cost saving）
+- 安装包带 SHA-256 清单与 SonarSource 签名校验
 
 ## 适用场景
 
 - 在终端或桌面用自有模型对代码库提问与修改
-- 控制编码 agent 的 token 开销并获得节省报告
-- 需要签名校验的受控环境安装编码 agent
+- 控制编码会话的 token 花费并获得节省报告
+- 对模型供应商无锁定要求的编码助手选型
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: **Tirion is a free coding agent for your desktop and terminal.**
 > L7: By Sonar, now in beta: Tirion Desktop and Tirion CLI use your own model provider, whose usual charges apply, or a lo
+> L11: Tirion Desktop, in a session named Shipping fee. A prompt is typed: Which function decides the shipping fee, and wh
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3988e3561a70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `065e310dd626` · [字段定义](../../DATASET.md)*

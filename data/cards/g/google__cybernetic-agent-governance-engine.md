@@ -2,9 +2,9 @@
 
 ⭐ 80 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/google/cybernetic-agent-governance-engine) · 组织维护
 
-**AI agent 运行时治理控制平面：拦截每次工具调用并签发可验证凭据**
+**AI Agent 动作治理运行时：策略管道裁决每次工具调用**
 
-位于 agent 与其实际可执行动作之间的运行时控制平面：所有工具调用、花费与执行动作经确定性策略管线判定 ALLOW/DENY/DEFER/REQUIRE_APPROVAL，并写入哈希链签名的防篡改凭据。以参考架构形式提供，不绑定特定 agent 框架、模型提供方或云；默认全部判定层级确定性运行、无需模型参与，LLM critic 为可选项。策略格式可直接摄入 Microsoft ACS、AAIF、OSCAL 等既有规范。部署路径为 Docker Compose 或 infra/ 下的 Terraform；finance 域标记为 production，healthcare 与 physical_ai 为 stub。
+作为运行时控制平面部署在 AI Agent 与其实际可执行动作之间：每次工具调用、支出与物理动作都经过确定性策略管道裁决（ALLOW/DENY/DEFER/REQUIRE_APPROVAL），并写入哈希链签名凭证。机制包括单次使用非对称签名路由 seal、原子预算/安全屏障（无模型参与）、可被独立工具验证的证据流、以及将既有策略规范（ACS/AAIF/OSCAL/Lula）编译为执行工件。默认全确定性、无需调用模型；finance 域为 production 成熟度，healthcare 与 physical_ai 为 stub。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 单次使用的非对称签名路由封印（routing seal）控制执行路径
-- 哈希链证据流可被独立验证工具离线核验，无需引入本仓库代码
-- 支持摄入 Microsoft ACS、Linux Foundation AAIF、NIST OSCAL 等策略格式
-- 三域插件架构：finance 为 production，healthcare/physical_ai 为 stub
+- 确定性策略管道裁决每个工具调用并生成哈希链签名凭证
+- 单次使用签名路由 seal，所有治理阶段通过后才允许执行
+- 支持导入 ACS/AAIF/OSCAL/Lula 等既有策略规范
+- 证据流可由独立验证器以穷举模型检验机器验证
 
 ## 适用场景
 
-- 为执行高风险动作的 agent 加上预算与安全硬限制
-- 对 agent 的每次工具调用留存的签名审计凭据
-- 在金融交易场景按 FTRA 注册表拦截不可逆动作
-- 将治理 trace 重放到形式模型做机器验证的一致性检查
+- 为执行高风险动作的 Agent 加预算与安全硬限制
+- 对 Agent 拒绝与放行决策做可验证的审计取证
+- 高风险动作升级人工审批并记录强制理由
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `deaceab31987` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `054b6826a7e1` · [字段定义](../../DATASET.md)*

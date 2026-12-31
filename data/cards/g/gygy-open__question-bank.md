@@ -1,10 +1,10 @@
 # gygy-open/question-bank
 
-⭐ 166 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/gygy-open/question-bank) · [官网](https://qb.gygy.me) · 组织维护 · 中文 README
+⭐ 166 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/gygy-open/question-bank) · [官网](https://qb.gygy.me) · 个人维护 · 中文 README
 
-**面向教师与教研团队的 AI 题库与组稿系统**
+**面向老师和教研组的 AI 原生开源教学软件**
 
-QuestionBank 是覆盖题库建设全流程的系统：AI 智能导入（Word/Markdown/图片/.zip，抽取后经审核入库）、多学科题库管理（母子题、知识点/标签、LaTeX 富文本）、树形知识点向量化入库并以 RAG 自动匹配、审核工作流（草稿→待审→发布→归档）、组稿工作台导出 Word/LaTeX，以及可预览改动的人工确认式 AI 助手。桌面版内置后端、前端与 SQLite，免装数据库；多人协作走 Docker Compose（MySQL + ChromaDB）。AGPL-3.0-or-later 协议，网络服务需公开修改代码。
+覆盖题库、组卷、作业、阅卷与学情分析的开源教学系统，面向老师与教研组。智能导入将 Word/PDF/图片/Markdown 由 AI 抽题或按标签解析入库；组稿工作台支持试题篮、排版与 Word/LaTeX 导出；作业流程包含扫码收卷、AI 建议分（老师确认后计分）与错题本巩固卷；AI 助手支持对话找题与稿件修改预览，并提供 MCP 接口供外部 AI 工具调用。桌面版内置 SQLite，无需数据库或 Docker；服务器版用 Docker Compose 部署 MySQL + ChromaDB。AGPL-3.0-or-later 协议。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@ QuestionBank 是覆盖题库建设全流程的系统：AI 智能导入（Word/Ma
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AI 智能导入 Word/Markdown/图片，三步流程（上传→审核→入库）
-- 知识点树形体系向量化入库，支持 RAG 自动匹配
-- AI 助手对稿件改动先预览、由用户应用或放弃
-- 桌面版内置后端与 SQLite，双击安装无需数据库或 Docker
+- 智能导入：Word/PDF/Markdown/图片 AI 抽题，或按标签解析无需 AI
+- MCP 接入：外部 AI 工具可检索题目、录题、组卷
+- 扫码收卷与 AI 建议分，老师确认后才计入成绩
+- 桌面版内置后端、前端与 SQLite，无需安装数据库或 Docker
 
 ## 适用场景
 
-- 把现有 Word 试卷批量导入并结构化入库
-- 按学科知识点组卷并导出 Word/LaTeX 稿件
-- 教研团队按学科角色分工审核发布试题
-- 局域网内多人共享同一题库
+- 把现成试卷批量导入建成结构化题库
+- 从题库组卷并布置作业、扫码收卷批改
+- 分析班级学情并为薄弱点生成巩固卷
+- 通过 MCP 让 Claude/Cursor 等工具操作题库
 
 ## 场景标签
 
-`RAG` `文档解析` · 领域:知识与检索
+`AI 助手` `文档解析` `AI 写作` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: # QuestionBank —— AI 原生的题库与组稿系统
-> L15: |智能导入|Word / Markdown / 图片，以及带本地图片的 .zip 或整个文件夹；AI 智能抽取或标签精准解析，三步流程（上传 → 审核 → 入库）。详见 智能导入|
-> L18: |知识点体系|按学科组织的树形知识点，向量化入库，支持 RAG 自动匹配|
+> L5: **QuestionBank** 是一款 AI 原生的开源免费教学软件，面向老师和教研组，覆盖题库、组卷、作业、阅卷和学情分析。支持 Windows / macOS 桌面版和服务器版，既可个人使用，也可在局域网或团队环境中协作。
+> L40: |AI 助手|对话中找题、创建稿件，对当前稿件提出修改；改动先预览，由你应用或放弃|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7df449f4b9ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ebe9802e9425` · [字段定义](../../DATASET.md)*

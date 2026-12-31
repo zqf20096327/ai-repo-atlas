@@ -2,9 +2,9 @@
 
 ⭐ 105 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/cyanheads/clinicaltrialsgov-mcp-server) · [官网](https://www.npmjs.com/package/clinicaltrialsgov-mcp-server) · 个人维护
 
-**给 AI 客户端接入 ClinicalTrials.gov 检索与患者匹配的 MCP 服务器**
+**给 MCP 客户端检索与匹配 ClinicalTrials.gov 临床试验的工具服务器**
 
-实现 MCP 协议的服务器，封装 ClinicalTrials.gov 注册库（60 万+研究）的访问，向 LLM 客户端提供 7 个工具：全文与字段级检索、按 NCT ID 取研究记录与已发布结果、字段名/取值发现、研究计数，以及按人口学特征与地理位置匹配招募中试验的患者匹配工具。无需 API key，支持 STDIO 与 Streamable HTTP 传输，提供公共托管端点，随 npm 包与 Docker 镜像分发，附带一个入门 Skill 与试验格局分析 Prompt。
+一个 MCP 服务器，提供 8 个工具、1 个资源、1 个提示与 1 个技能：检索 ClinicalTrials.gov 注册库中 60 万+ 项研究，读取研究全记录、已发布结果及上传的方案/统计分析计划/知情同意书文本，发现字段与合法取值，并按人口学与条件将患者匹配到招募中试验。支持 STDIO 与 Streamable HTTP 两种传输，无需 API key，提供公共托管实例，可通过 Claude Desktop、Codex、GitHub Copilot 一键安装，npm 包与 Docker 镜像分发。文档读取不含 OCR，扫描页不可解析。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 7 个 MCP 工具覆盖检索、记录获取、结果读取、字段发现与患者匹配
-- 支持 STDIO 与 Streamable HTTP 传输，提供公共托管服务器地址
-- 无需 API key 即可访问 ClinicalTrials.gov 数据
-- 附带 clinicaltrialsgov-guide Skill 与 analyze_trial_landscape Prompt
+- 8 个 MCP 工具覆盖搜索、记录/结果/文档读取、字段发现、计数分组与患者匹配
+- 读取上传的 PDF 方案、统计分析计划与知情同意书文本（不支持 OCR）
+- STDIO 与 Streamable HTTP 双传输，提供公共托管服务器且无需 API key
+- 附带 clinicaltrialsgov-guide 技能，补充查询语法与状态词汇
 
 ## 适用场景
 
-- 让 Claude Desktop/Codex 等客户端检索临床试验数据
-- 按患者人口学与地理条件匹配招募中的试验
-- 做临床试验格局的统计分析
+- 在支持 MCP 的 AI 客户端中检索临床试验并按状态/分期/地理位置过滤
+- 将患者画像匹配到招募中的候选试验
+- 分析临床试验格局，按赞助方、国家、年份等分组统计
+- 查阅某项研究的方案文本或已发布结果
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`科研工具` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L2:  Search ClinicalTrials.gov trials, retrieve study details and results, and match patients to candidate trials via MC
-> L3:  7 Tools • 1 Resource • 1 Prompt • 1 Skill
-> L15: Search 600K+ studies on ClinicalTrials.gov, the US National Library of Medicine's trial registry. Fetch full study 
+> L2:  Search ClinicalTrials.gov trials, retrieve study details, results, and protocol text, and match patients to candida
+> L3:  8 Tools • 1 Resource • 1 Prompt • 1 Skill
+> L11: **Public Hosted Server:** https://clinicaltrials.caseyjhand.com/mcp
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a5a87b57f7fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b543e4868b52` · [字段定义](../../DATASET.md)*

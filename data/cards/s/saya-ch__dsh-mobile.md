@@ -2,9 +2,9 @@
 
 ⭐ 1,192 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/saya-ch/dsh-mobile) · [官网](https://dsh-mobile.saya.work/) · 个人维护 · 中文 README
 
-**让手机远程使用电脑端 DeepSeek Harness 的插件与 Android App**
+**在手机上远程使用电脑端 DeepSeek Harness 的插件与 App**
 
-DeepSeek Harness 的社区插件，使手机浏览器或 Android App 通过局域网或多种远程通道（Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反向代理、iroh）连接电脑上的 DSH，同步使用会话、工作区、消息和工具。提供扫码/密钥设备配对、独立 HTTPS、私有 CA 与凭据 Keystore 存储，支持 iPhone/iPad PWA 网页推送与 `/mobile` 对话定制。正式支持 Android 10+，另有 alpha 预览 Windows 客户端；插件不修改 DeepSeek Harness 源码。
+DSH Mobile 是 DeepSeek Harness 的社区插件，让手机浏览器或 Android App 通过局域网或多种远程通道访问电脑上的 DSH，沿用同一份会话、工作区、消息与工具。通道包括 Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反向代理与 iroh 加密直连；支持扫码/链接配对、独立 HTTPS、设备信任管理与网页推送。插件不修改 DSH 源码，通过插件管理器或 npm 安装；iOS 无原生 App，以 Safari 主屏幕 PWA 方式使用。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@ DeepSeek Harness 的社区插件，使手机浏览器或 Android App 通过局�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 六种远程通道与局域网接入，含无需域名和公网端口的 iroh 加密直连
-- 扫码/链接/密钥设备配对，电脑端可分别启停与撤销授权
-- iPhone/iPad PWA 网页推送（iOS 18.4+ 主屏幕 Web App）
-- DSH 对话内 `/mobile <需求>` 定制手机端界面
+- 支持局域网及 Tailscale、cpolar、cloudflared、FRP、反向代理、iroh 等多通道连接
+- 扫码/链接/密钥配对与电脑端设备授权撤销管理
+- iPhone/iPad 以 PWA 方式使用并支持网页推送（iOS 18.4+）
+- 在 DSH 对话中以 /mobile 指令定制手机端界面
 
 ## 适用场景
 
-- 离开电脑后用手机继续查看和操作电脑上的 DSH 会话
-- 同一 Wi-Fi 下手机触屏使用电脑端工作区与工具
-- 给已配对手机配置任务完成与待输入提醒
+- 在手机上继续操作电脑端的 DeepSeek Harness 会话与工具
+- 离开电脑所在网络时经远程通道继续访问
+- 为 iPhone/iPad 添加主屏幕 Web App 并接收推送提醒
+- 多台电脑统一在 App 设备列表中管理与切换
 
 ## 场景标签
 
- · 领域:开发工具/远程访问
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L1: 用手机使用电脑中的 DeepSeek Harness
 > L47: DSH Mobile 是一个 DeepSeek Harness 插件，让手机浏览器或 Android App 通过局域网，或可选的 Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反向代理
-> L84: - **移动访问 skill**：可选文档组件向 agent 提供六种远程通道与局域网各自的配置字段、状态位置、错误码含义和管理接口，使配置和排障可在对话中完成。说明。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e497f4470bd7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f3bc515c08af` · [字段定义](../../DATASET.md)*

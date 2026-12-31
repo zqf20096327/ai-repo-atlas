@@ -1,10 +1,10 @@
 # termide/termide
 
-⭐ 204 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/termide/termide) · [官网](https://termide.github.io) · 组织维护
+⭐ 204 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/termide/termide) · [官网](https://termide.github.io) · 个人维护
 
-**给开发者的一体化终端工作台：编辑器、文件管理、git 与编码 Agent 集于单二进制**
+**给桌面与服务器用户的零配置一体化终端工作区**
 
-用 Rust 编写的零配置静态二进制 TUI 工作台，集成带 LSP 的代码编辑器、双栏文件管理器（SFTP/FTP/SMB/NFSv3）、终端、git 面板、数据库查看器、hex 编辑器、资源监控与编码 Agent。Agent 部分支持任意 OpenAI 或 Anthropic 兼容端点（含本地 llama.cpp/Ollama/vLLM），逐工具调用需许可，提示词以明文文件可读可覆盖；未配置模型时 Agent 保持关闭，其余功能照常使用。提供安装脚本、Homebrew、AUR、Nix、.deb 与 Windows 安装器。
+单一静态 Rust 二进制的 TUI 工作区，集成带 LSP 的代码编辑器、双栏文件管理器（SFTP/FTP/SMB/NFSv3）、终端、git 面板、数据库查看器、十六进制编辑器与资源监控。内置 coding agent：可接入任意 OpenAI 或 Anthropic 兼容端点，支持批准/自动模式、计划模式、子代理、MCP 服务器与 headless 脚本调用。未配置模型时 agent 保持关闭，其余功能可独立使用。支持 Linux/macOS/Windows 与 Termux，无遥测。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单静态二进制，无运行时依赖，支持 Linux/macOS/Windows/Termux
-- 编码 Agent 支持任意 OpenAI/Anthropic 兼容端点与 MCP 服务器
-- --detached 分离实例在 SSH 断开后保持工作区运行
-- 支持通过 Agent Client Protocol 在面板内运行 Claude Code、Codex、Gemini CLI
+- 一个静态二进制集成编辑器/文件管理器/终端/git/数据库查看器，无运行时依赖
+- 内置 coding agent：支持 OpenAI/Anthropic 兼容端点、MCP 服务器、子代理与 headless 模式
+- SSH 断线后用 --detached/--attach 保持并恢复工作区
+- 加密密码库（Argon2/X25519/XChaCha20-Poly1305）托管连接密码与 agent API key
 
 ## 适用场景
 
-- 在 SSH 服务器上保持编辑器、shell 与任务跨断连存活
-- 在单一 TUI 内完成代码编辑、文件传输、git 与数据库查看
-- 通过本地模型端点让编码 Agent 在不外发代码的情况下改代码
-- 在脚本与 CI 中以 --prompt/--output json 无头运行 Agent
+- 在服务器上通过 SSH 进行代码编辑、文件传输与 git 操作，断线不丢工作区
+- 用本地模型让 agent 改代码，代码不出本机
+- 用双栏面板在本地与远程主机间批量复制文件
+- 在一个 TUI 里查看 SQLite/PostgreSQL/MySQL 数据
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L9: An all-in-one terminal workspace for your workstation and your servers: code editor with LSP, dual-pane file manager
-> L76: - **Bring your own model** - Any OpenAI- or Anthropic-compatible endpoint: llama.cpp, Ollama, vLLM, omlx on your ma
 > L121: **Do I have to use the AI agent?** No. No provider or model is set by default, so the agent does nothing and sends
+> L76: - **Bring your own model** - Any OpenAI- or Anthropic-compatible endpoint: llama.cpp, Ollama, vLLM, omlx on your ma
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d15d18551490` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2621b3f1d527` · [字段定义](../../DATASET.md)*

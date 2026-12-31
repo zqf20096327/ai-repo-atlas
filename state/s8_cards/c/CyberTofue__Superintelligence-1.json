@@ -1,1 +1,81 @@
-{"fn": "CyberTofue/Superintelligence-1", "sha": "94ce55aff8c3", "source": "readme", "identity": {"one_liner": "面向数学/科学推理的 72.9M 参数开源推理语言模型", "review": "发布 72.9M 参数 decoder-only transformer（ReasoningLMForCausalLM），在 20B token 上完成预训练、SFT 与推理强化学习（SAPO/Dr. GRPO/DAPO），提供从预训练到 RL 的完整训练脚本与 lm-eval 复现流程。推理时通过系统提示控制推理深度（none/low/medium/high）。权重以 Hugging Face 格式与 GGUF 量化版发布，代码 Apache-2.0；定位为 sub-100M 规模的研究模型，非通用助手。", "highlights": ["四阶段训练管线：预训练、SFT、推理 RL、多轮 polish + 二轮 RL", "系统提示控制推理深度（none/low/medium/high）与预算奖励", "提供 lm-eval 基准复现命令与完整提示模板", "GGUF 量化权重（F16/Q8_0/Q4_K_M）可经定制 llama.cpp 分支运行"], "use_cases": ["研究小规模推理模型的训练与 RL 方法", "复现并核对 GSM8K/MATH-500 等基准分数", "在本地通过 llama.cpp 分支运行量化模型"]}, "filters": {"ai_role": "ai-native", "license_risk": "permissive", "deploy": "library", "model_dep": "local-ok", "hardware": null, "install_friction": "high", "maturity": null}, "eval": {"target_user": "科研", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["语言模型", "数学推理", "模型训练", "RL后训练", "基准评测"], "domain": "NLP/语言模型", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": ["llama.cpp"]}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "mid", "evidence": ["L7:  72.9M SOTA frontier reasoning language model.", "L77: - 72.9M parameter deep-and-thin decoder-only transformer (20 layers, d_model 512, 8Q/2KV GQA, 2048 context)", "L91: 3. **Reasoning RL**: budget-aware SAPO (Soft Adaptive Policy Optimization) + Dr. GRPO + DAPO (smooth asymmetric temperat"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-31", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "CyberTofue/Superintelligence-1",
+ "sha": "94ce55aff8c3",
+ "source": "readme",
+ "identity": {
+  "one_liner": "面向数学/科学推理的 72.9M 参数开源推理语言模型",
+  "review": "发布 72.9M 参数 decoder-only transformer（ReasoningLMForCausalLM），在 20B token 上完成预训练、SFT 与推理强化学习（SAPO/Dr. GRPO/DAPO），提供从预训练到 RL 的完整训练脚本与 lm-eval 复现流程。推理时通过系统提示控制推理深度（none/low/medium/high）。权重以 Hugging Face 格式与 GGUF 量化版发布，代码 Apache-2.0；定位为 sub-100M 规模的研究模型，非通用助手。",
+  "highlights": [
+   "四阶段训练管线：预训练、SFT、推理 RL、多轮 polish + 二轮 RL",
+   "系统提示控制推理深度（none/low/medium/high）与预算奖励",
+   "提供 lm-eval 基准复现命令与完整提示模板",
+   "GGUF 量化权重（F16/Q8_0/Q4_K_M）可经定制 llama.cpp 分支运行"
+  ],
+  "use_cases": [
+   "研究小规模推理模型的训练与 RL 方法",
+   "复现并核对 GSM8K/MATH-500 等基准分数",
+   "在本地通过 llama.cpp 分支运行量化模型"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-native",
+  "license_risk": "permissive",
+  "deploy": "library",
+  "model_dep": "local-ok",
+  "hardware": null,
+  "install_friction": "high",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "科研",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "语言模型",
+   "数学推理",
+   "模型训练",
+   "RL后训练",
+   "基准评测"
+  ],
+  "domain": "训练与推理",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "llama.cpp"
+  ],
+  "scenario_tags_v2": [
+   "model-training",
+   "reinforcement-learning"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "mid",
+  "evidence": [
+   "L7:  72.9M SOTA frontier reasoning language model.",
+   "L77: - 72.9M parameter deep-and-thin decoder-only transformer (20 layers, d_model 512, 8Q/2KV GQA, 2048 context)",
+   "L91: 3. **Reasoning RL**: budget-aware SAPO (Soft Adaptive Policy Optimization) + Dr. GRPO + DAPO (smooth asymmetric temperat"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-31",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

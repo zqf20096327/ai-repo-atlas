@@ -2,9 +2,9 @@
 
 ⭐ 166 · Scala · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/wvlet/wvlet) · [官网](https://wvlet.org/wvlet/) · 组织维护
 
-**供数据工程用的流式查询语言，可编译为多种 SQL**
+**编译为 SQL 的流式查询语言，供人类与 AI agent 编写**
 
-Wvlet 是一种 flow-style 查询语言：查询从表出发，按数据流顺序串联 where/group by/select 等算子，可在 JVM、原生二进制、Node.js 或浏览器中由内置引擎进程内运行，也可将同一查询编译为 DuckDB、Trino、Snowflake、Hive 的 SQL。提供 REPL、编译期类型检查与模块化查询。面向数据处理管道的编写者与维护者；项目为 AI 编码 agent 提供 Agent Skill、语法速查表与 llms.txt 文档，供 agent 学习其语法与 CLI。
+Wvlet 是一种流式查询语言，内置列式查询引擎：查询从表开始，按数据流顺序经过 where、group by 等操作符。引擎可在 JVM 进程内、原生二进制、Node.js 或浏览器中运行，同一查询也可编译为 DuckDB、Trino、Snowflake 和 Hive 的 SQL。提供交互式 REPL、编译期类型检查、查询模块化复用；通过 llms.txt 与 Agent Skill 向 AI 编码代理提供语法速查、SQL 映射等文档，CI 对每个示例做编译验证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Wvlet 是一种 flow-style 查询语言：查询从表出发，按数据流顺�
 
 ## 能力要点
 
-- 同一查询可编译为 DuckDB/Trino/Snowflake/Hive 四种 SQL
-- 内置列式查询引擎，运行 22 条 TPC-H 与 99 条 TPC-DS 查询
-- 编译期 schema 校验的类型安全查询与可模块化复用的查询
-- 面向 AI agent 的 Agent Skill 与 llms.txt 纯文本文档，CI 编译全部示例
+- 流式语法：按数据处理顺序编写查询，可在中途插入测试/调试操作符
+- 同一查询编译为 DuckDB、Trino、Snowflake、Hive 的 SQL
+- 内置引擎运行全部 22 条 TPC-H 与 99 条 TPC-DS 查询
+- 提供 Agent Skill 与 llms.txt 文档，供 AI 编码代理学习其语法与 CLI
 
 ## 适用场景
 
-- 以管道风格编写和维护复杂的数据处理查询
-- 跨 DuckDB/Trino/Snowflake/Hive 复用同一套查询
-- 让 AI 编码 agent 学习并生成 wvlet 语法查询
+- 以管道式语法描述数据处理管道
+- 一套查询跨多个 SQL 引擎运行
+- 让 AI 编码代理通过 Agent Skill 学会编写 Wvlet 查询
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Wvlet 是一种 flow-style 查询语言：查询从表出发，按数据流顺�
 ## 证据(README 行号)
 
 > L5: Wvlet, pronounced as weave-let, is a flow-style query language with a columnar query engine built in. Queries start 
-> L45: - **Built-in engine**: Runs all 22 TPC-H and 99 TPC-DS queries, with steady-state speed on par with DuckDB at scale
+> L53: Wvlet ships an Agent Skill that teaches coding agents its syntax, SQL mapping, tests, and CLI. CI compiles every ex
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `4e8fafb01c0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `fd180a280b3b` · [字段定义](../../DATASET.md)*

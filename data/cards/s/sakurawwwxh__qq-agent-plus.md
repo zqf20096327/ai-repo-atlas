@@ -2,9 +2,9 @@
 
 ⭐ 113 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sakurawwwxh/qq-agent-plus) · 个人维护 · 中文 README
 
-**面向 Linux 服务器的 QQ 群聊 Agent，支持分条发言与长期记忆**
+**Linux 服务器上的 QQ 群聊 Agent，提供分条发言、贴纸、语音与主动发言**
 
-连接 OneBot v11 协议端的 QQ 群聊机器人，以 Node.js 实现、SQLite 存储消息。每次触发用独立的 OpenAI Chat Completions 会话，支持分条发言、表情包收发、贴纸系统、语音转写与语音合成、图片生成、主动发言、持久化提醒、小游戏与多人游戏、插件（独立子进程沙箱）与技能包机制，长期记忆支持 FTS5 检索。提供 Docker 镜像与一键安装脚本，含控制台、加密备份、Prometheus 指标等运维能力。要求 Linux systemd 环境与兼容 OpenAI 接口的模型服务。
+面向 Linux 服务器的 QQ 群聊 Agent，通过 OneBot v11 协议端连接 QQ，每次触发使用独立的 OpenAI Chat Completions 会话生成回复。功能包括分条发言、表情包收发与贴纸系统、语音转写与语音合成、图片生成、插件系统、技能包、FTS5 长期记忆检索、持久化提醒与多人游戏主持。提供 Docker 镜像与一键安装脚本（含自动安装 Docker 与 SnowLuma 协议端），带 Web 控制台、备份加密与 Prometheus 指标。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 分条发言、表情包情绪判断与发送重试的对话链路
-- 语音转写（托管 ASR 或本机 whisper.cpp）与语音合成回复
-- 插件独立子进程隔离运行，写操作走信任模型与审计
-- 长期记忆 FTS5 检索与持久化提醒（cron/时区/免打扰）
+- 分条发言、贴纸系统与三条可关的主动发言链路
+- 语音转写支持托管 ASR 与本机 whisper.cpp 离线方案，支持 SILK 本地解码
+- 插件独立子进程运行，manifest 权限声明、写操作审计与配额
+- SQLite/WAL 消息状态机，发送失败自动重试，held 消息人工核对
 
 ## 适用场景
 
 - 在 Linux 服务器上自托管一个 QQ 群聊机器人
-- 给群机器人加语音转写、语音回复和图片生成能力
-- 用插件机制给机器人接入 B 站等第三方功能
+- 给群机器人加语音输入输出、图片生成与小游戏玩法
+- 用插件和技能包给机器人扩展第三方能力
+- 通过控制台做消息存档、备份与运维监控
 
 ## 场景标签
 
-`聊天机器人` `Agent 记忆` · 领域:Agent 开发
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `302a21cdfdcb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `58f0d907cb90` · [字段定义](../../DATASET.md)*

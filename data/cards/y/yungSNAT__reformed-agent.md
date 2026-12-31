@@ -2,9 +2,9 @@
 
 ⭐ 2,190 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yungSNAT/reformed-agent) · [官网](https://duguid.com.au/reformed-agent) · 个人维护
 
-**Hermes Agent 的 Rust 移植：免 Python/Node 的 CLI 自主 agent 运行时**
+**无 Python/Node 依赖的 Rust 版 Hermes Agent 命令行运行时**
 
-以 Rust 实现的自主 agent 运行时，基于 NousResearch/hermes-agent 移植，目标是与其功能对等。以预编译二进制形式分发，无需 Python 或 Node.js 运行时；提供命令行与聊天平台两种使用方式，附带可靠性、安全性与操作者管控机制，包括安装脚本与更新器的 SHA256 校验、cosign 签名验证与来源证明核验。支持 x86_64/aarch64/armv7/i686/riscv64 等架构，提供容器镜像与桌面应用，上游工具调用 FFmpeg、npx 等外部程序时仍需安装对应依赖。
+基于 Hermes Agent 的 Rust 移植，以命令行工具、聊天平台网关和桌面应用三种形态运行自治 agent；安装为预编译 Rust 二进制，不依赖 Python 或 Node.js，但调用外部程序的工具（如 FFmpeg、部分 MCP 服务器的 npx）仍需相应程序。目标与 NousResearch/hermes-agent 功能对齐，提供可靠性、安全与运维监督控制，发布物带 SHA256 校验、cosign 签名与构建来源证明，更新器限定仅安装本仓库签名版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 预编译二进制覆盖 Linux/macOS/Windows 多架构，含 musl 静态构建
-- 安装与自更新流程含 SHA256 校验与 cosign 签名/来源证明验证
-- 提供 Docker 容器镜像与桌面应用（MSI/DMG/AppImage）
-- 带共享网关模式，关闭窗口后 turn 可继续运行
+- Rust 二进制分发，覆盖 Linux/macOS/Windows 多架构（x86_64/aarch64/armv7/i686/riscv64）
+- 安装与自更新链路含 SHA256、cosign 签名与构建来源证明验证
+- 提供桌面应用（MSI/DMG/AppImage）与可后台驻留的共享网关
+- 提供容器镜像（多架构）与 deb/rpm 系统包
 
 ## 适用场景
 
-- 在无 Python/Node.js 环境的服务器或树莓派上运行自主 agent
-- 通过容器镜像部署无人值守的 agent 网关
-- 需要验证发行物签名与构建来源的安全敏感部署
+- 在无 Python/Node 环境的机器或单板计算机上运行 agent
+- 通过命令行或聊天平台网关托管自治 agent 任务
+- 用桌面应用启动 agent 并在关窗后保持回合继续运行
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `21788d6cfb0f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 low · 依据 README sha `297277e4954c` · [字段定义](../../DATASET.md)*

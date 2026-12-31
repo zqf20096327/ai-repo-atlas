@@ -2,9 +2,9 @@
 
 ⭐ 102 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/drscrewdriver/dsh-browser-cdp) · [官网](https://www.npmjs.com/package/dsh-browser-cdp) · 个人维护 · 中文 README
 
-**DSH 插件：让 Agent 通过 CDP 接入真实浏览器并实时可见可接管**
+**让 Agent 通过 CDP 接入真实浏览器的 DSH 插件**
 
-面向 DeepSeek Harness（DSH）的插件，以 35 个结构化 bcdp_* 工具驱动 Chrome/Edge/Brave/ego-lite/Tabbit/Lightpanda 等浏览器，支持远程目标附着与激活、实时视频/截图回传（CDP JPEG / FFmpeg H.264 双后端）、监控窗鼠标直接操作、点选元素引用进对话输入框、验证码检测与下载捕获，并提供登录态按域名导入与磁盘持久化 Profile。仅常驻 bcdp_help 入口，其余工具按活动批次解锁以减少 schema token 占用。安装方式为 dsh plugin GitHub 直装或 dshx 本地 tarball/git URL；宿主 DSH 版本窗口 >=0.1.0-rc.2 <0.4.0-0，Node ≥22。
+面向 DeepSeek Harness（DSH）宿主的浏览器插件：以 39 个 bcdp_* 结构化工具驱动 Chrome/Edge/Brave/ego-lite/Tabbit/Lightpanda 等浏览器，通过 Chrome DevTools Protocol 供 agent 操作网页。关键机制：仅 bcdp_help 常驻、其余工具按批次解锁以控制 schema 开销；内置 ego 兼容 Chromium 运行时（--no-sandbox wrapper）免额外安装；实时观察窗（SSE 推流/CDP JPEG/FFmpeg 后端）支持人工直接点击、滚动、中文输入与元素点选引用；提供按域名登录态导入与磁盘持久化 Profile。限制：依赖 DSH 宿主特定版本窗口，headless 会话无观察窗。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 35 个 bcdp_* 工具驱动浏览器，仅常驻 bcdp_help（504 字符）其余按批次解锁
-- 实时观察窗：SSE 推流 + 点击/滚动/中文输入直操，点选元素以 @"picks/*.json" 引用进输入框
-- 登录态按域名导入（兼容 Chrome 127+ App-Bound Encryption）并跨重启持久化
-- 支持 CDP 端点、本机 ego CLI、Tabbit CLI、Lightpanda 四类连接目标，有序优先级
+- 39 个 bcdp_* 工具按活动批次解锁，非浏览器会话不缴 schema token
+- 实时观察窗：SSE 推流、鼠标直操回传 CDP、元素点选引用进对话输入框
+- 内置 ego 兼容 Chromium 运行时，root/Docker/无显示器免配置运行
+- bcdp_login_import 按域名导入系统浏览器登录态，跨重启持久化
 
 ## 适用场景
 
-- 让 Agent 登录知网/谷歌学术翻页抓取文献，观察窗内全程可见并随时接管
-- Agent 填表卡在验证码时，人工在监控窗接管点击后交还
-- 让 Agent 对自家产品做 QA/冒烟测试并回看历史轨迹
-- 观察 Agent 操作 DSH 自身界面（会话/设置管理）
+- 让 agent 登录知网/谷歌学术翻页抓取文献并下载 PDF
+- agent 填表遇验证码时人工在观察窗接管后再交还
+- QA/冒烟测试：agent 在产品页面上操作并回看轨迹
+- 观察并接管 agent 对 DSH 自身界面的操作
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `89e6f501d53a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `efdc53880927` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 205 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/docling-project/docling.rs) · 组织维护
 
-**文档转 Markdown/JSON 的 Rust 实现，供 LLM 与 RAG 管线读取**
+**Rust 实现的文档解析库：为 LLM/RAG 管线转换文档**
 
-Python docling 的 Rust 移植，单个静态二进制将 PDF、Office、HTML、扫描件、音视频等文档转换为 Markdown、docling JSON 及其他输出格式。提供 CLI、Rust/Python/Node 库、wasm 浏览器版与 HTTP 服务器等多种形态；PDF 转换依赖 ONNX 模型（布局分析、OCR、TableFormer、Whisper，共不足 1 GB）。提供从 MarkItDown、Marker、MinerU 迁移的兼容 API 入口，并内置 MCP 服务器、LangChain/AutoGen 集成与 RAG 子系统。crates 各 crate 需同版本锁定升级。
+Python docling 的 Rust 移植，把 PDF、Office、HTML、扫描件、音视频等文档转换为 Markdown、docling JSON 等格式。核心机制是用单个静态二进制运行 docling 的布局分析、TableFormer 与 OCR 模型（ONNX，含 Whisper），无需 Python 与 PyTorch。提供 CLI、HTTP 服务器、MCP server，以及 Rust/Python/Node/浏览器 wasm 等多语言接口，并兼容 MarkItDown、Marker、MinerU 的 API；PDF/图片/音频转换需先下载模型（小于 1 GB）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@ Python docling 的 Rust 移植，单个静态二进制将 PDF、Office、HTML、
 
 ## 能力要点
 
-- 单一静态二进制，无 Python/PyTorch 依赖，覆盖 docling 全部输入输出格式
-- 提供 MarkItDown/Marker/MinerU 的导入替换式兼容 API
-- 多形态分发：CLI、Python/Node/Rust 库、wasm 浏览器版、HTTP 服务器、MCP 服务器
-- 支持 CUDA/TensorRT、DirectML、CoreML、WebGPU 可选加速
+- 单静态二进制运行布局分析、TableFormer、OCR、Whisper 等 ONNX 模型，无 Python/PyTorch 依赖
+- 提供 docling-serve 兼容服务器与 MCP server（docling-rs mcp）
+- 兼容 MarkItDown、Marker、MinerU 4 的 API，换 import 即可迁移
+- 多语言接入：Rust、Python、Node.js/Bun、wasm 浏览器端、C/C++/C#/Go/Java/Swift（C header）
 
 ## 适用场景
 
-- 把 PDF、Office、扫描件批量转换为 RAG 管线可用的 Markdown 与分块
-- 为 Claude Desktop/Cursor 等提供文档转换的 MCP 工具
-- 在浏览器本地（wasm）转换文档且数据不出设备
-- 替换 MarkItDown/Marker/MinerU 而保留原有 API
+- 把文档批量转换为 Markdown/JSON 喂给 RAG 管线
+- 为 Claude Desktop、Cursor 等 MCP 客户端提供文档转换工具
+- 通过 docling-serve 兼容服务器接入 Open WebUI、n8n、Dify
+- 在浏览器本地转换文档（wasm，数据不出设备）
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ Python docling 的 Rust 移植，单个静态二进制将 PDF、Office、HTML、
 ## 证据(README 行号)
 
 > L16: **docling.rs** converts documents — PDF, Office, HTML, scans, audio — into
-> L137: - **A drop-in server for docling-serve:** it works as Open WebUI's Docling
-> L142: - **AI agents (MCP):** `docling-rs mcp` gives Claude Desktop, Claude Code,
+> L17: Markdown, docling JSON and the other shapes an LLM or a RAG pipeline can
+> L26: recognition and OCR. docling has the models for that, and a Python stack to
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `b0e86b93c74e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `15fc9682fb1c` · [字段定义](../../DATASET.md)*

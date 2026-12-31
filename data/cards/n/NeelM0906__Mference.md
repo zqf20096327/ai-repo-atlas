@@ -2,9 +2,9 @@
 
 ⭐ 133 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/NeelM0906/Mference) · [官网](https://neelm0906.github.io/Mference/) · 个人维护
 
-**Mac 本地运行的私人 AI 助手：对话文件、搜索、邮件、日历与笔记**
+**在 Mac 本地运行模型的私人 AI 助手应用**
 
-面向 Apple Silicon Mac 的本地 AI 应用，通过自有 Swift + Metal 推理引擎运行本地模型（Gemma 4 12B 默认，另有 MiniCPM5、Swift-Qwen4 35B-A3B 可选）。功能覆盖文件内容问答（带来源引用）、按内容找文件、图像扫描、经 SearXNG 的可选联网搜索、日历/待办、笔记与会议转录、邮件草拟。默认模型 7.5 GB 下载，16 GB 内存起步；提供签名公证的安装包，开发者可用 SwiftPM 从源码构建。
+面向 Mac 用户的本地 AI 助手：聊天、基于文件内容问答与检索（含 CSV/TSV 行级匹配）、图片扫描、邮件草拟、日历/待办、笔记与会议转录、网页搜索（内置 SearXNG）以及 MCP 连接。自带 Swift + Metal 推理引擎，经 llama.cpp 运行 GGUF 模型；每轮对话选择一个模型，切换即卸载。要求 Apple silicon、16 GB 以上内存与 macOS 26+；提供签名公证的 dmg 下载与离线安装包，也可从源码构建。
 
 ## 筛选速览
 
@@ -16,19 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 自有 Swift + Metal 引擎，模型在 Mac 上本地运行
-- 文件内容问答与语义文件搜索，答案附带来源文件
-- 应用内捆绑 SearXNG 元搜索引擎实现可选联网检索
-- 邮件草拟、会议转录与待办/日历同步等本地集成
+- 自带 Swift + Metal 引擎，通过 llama.cpp 运行 GGUF 模型
+- 按文件内容查找与问答，答案附带引用文件
+- 内置 SearXNG 网页搜索并输出编号来源
+- 提供 Engine API 与本地 OpenAI 兼容服务器
 
 ## 适用场景
 
-- 在本机上与租约、报价单、笔记等文件对话并核对来源
-- 按图片或文档内容搜索 Mac 中的文件
+- 在本地与个人文件、笔记、邮件内容对话
+- 按语义与关键词在 Mac 上查找文件、图片与音视频内容
+- 让 AI 起草邮件回复并逐条审核后发送
+- 扫描收据并导出为电子表格字段
 
 ## 场景标签
 
@@ -38,7 +40,7 @@
 
 > L5:  Truly private AI, on your Mac.
 > L7:  Mference runs the assistant on your Mac. You choose which folders to index,
-> L29: - **Chat with your files.** Ask about what's in your files, like a lease, a
+> L122: exercise the GGUF engine the app and server share through `MferenceEngine`
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `d8289ae6d940` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `66c8be73635d` · [字段定义](../../DATASET.md)*

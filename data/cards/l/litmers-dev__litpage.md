@@ -1,10 +1,10 @@
 # litmers-dev/litpage
 
-⭐ 109 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/litmers-dev/litpage) · 组织维护 · 中文 README
+⭐ 109 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/litmers-dev/litpage) · 组织维护
 
-**自托管的一体化页面/数据库/AI 工作区**
+**自托管的页面、数据库与 AI 一体化工作区**
 
-单 Node.js 进程加单个 SQLite 文件的自托管工作区应用，提供块编辑器（41 种块类型）、带 11 种视图的数据库、实时多用户协作、细粒度权限、发布站点和 REST API/Webhook/MCP 端点。AI 功能为可选模块：用户配置自己的 OpenAI 或 Anthropic 兼容端点密钥后启用聊天、自定义 Agent、AI 块、数据库自动填充等；无密钥时其余功能照常运行。部署支持 Docker 或 pnpm 源码构建。
+以单个 Node.js 进程加单个 SQLite 文件运行的开源自托管工作区：提供 41 种块类型的块编辑器、支持 11 种视图（表格/看板/日历/时间线/图表等）的类型化数据库、WebSocket 实时多人协作、细粒度权限与团队管理。AI 功能（对话、自定义 agent、写作助手、数据库自动填充、会议纪要摘要、图像生成）为可选项，需自备 provider API key 在服务端配置；不配置 key 时其余功能照常运行。提供 REST API、webhooks 与 MCP 端点。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单进程 + 单 SQLite 文件的自托管架构，无需 Postgres/Redis
-- 块编辑器、11 种数据库视图、实时协作与字段级权限
-- 自带密钥的 AI：聊天、定时/触发式自定义 Agent、AI 块、自动填充
-- REST API、Webhook 与 MCP 端点供 AI 客户端接入
+- 单 Node.js 进程 + 单 SQLite 文件（node:sqlite 全文搜索），无需 Postgres/Redis
+- 块编辑器 41 种块类型，数据库 11 种视图、公式/关联/自动化
+- 可选 AI：自带 key 配置 openai/anthropic 兼容端点，key 不下发浏览器
+- REST API、HMAC 签名 webhooks 与 MCP 端点
 
 ## 适用场景
 
-- 自托管搭建团队 wiki 与项目数据库工作区
-- 用自己的 LLM API key 在工作区内获得问答与写作辅助
-- 通过 MCP 让本地 AI 客户端搜索和编辑页面
+- 团队自托管的知识库与项目数据库
+- 不依赖外部 SaaS 的协作文档与任务看板
+- 用自己的 LLM key 给工作区加对话与 agent 能力
 
 ## 场景标签
 
-`知识库管理` `聊天机器人` · 领域:对话与助手
+`知识库管理` `AI 写作` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L37: - **AI on your terms.** Chat, custom agents, AI blocks, autofill and meeting-note summaries run on the provider and
-> L81: - **AI** (optional): chat with workspace search, custom agents with triggers and schedules, a writing assistant, AI
 > L18: Litpage is an open-source workspace you run yourself. Write in a block editor, organize pages and teams, track work
+> L37: - **AI on your terms.** Chat, custom agents, AI blocks, autofill and meeting-note summaries run on the provider and
+> L38:  you configure. Without a key, everything else works.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d262abdcf6ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `1724250b18f8` · [字段定义](../../DATASET.md)*

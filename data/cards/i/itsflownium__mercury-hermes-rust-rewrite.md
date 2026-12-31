@@ -1,10 +1,10 @@
 # itsflownium/mercury-hermes-rust-rewrite
 
-⭐ 255 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/itsflownium/mercury-hermes-rust-rewrite) · 个人维护
+⭐ 255 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/itsflownium/mercury-hermes-rust-rewrite) · 个人维护 · 中文 README
 
-**Hermes Agent 桌面应用的 Rust 原生重写版**
+**Hermes Agent 的原生 Rust 桌面客户端，替代 Electron 版**
 
-以 Rust 重写的 Hermes Agent 桌面应用，支持 Windows/macOS/Linux，内置 Reliquary 持久记忆（项目与个人记忆分开存储）、可逐文件审阅的 /learn 技能变更审批、本地语音识别（Windows/Linux 支持唤醒词），并内嵌 Herdr 终端与会话后台网关。提供各平台安装包，可从源码构建。为社区独立项目，非 Nous Research 官方发布；README 给出与原版 Hermes Desktop 的资源占用对照表，并说明功能差异（如插件兼容范围、消息渠道捆绑情况）。
+以 Rust 重写的 Hermes Agent 桌面应用，支持 Windows、macOS、Linux，内置 Reliquary 持久记忆（项目与个人记忆分开存储）、可逐文件审查的 /learn 技能变更、本地语音识别（Windows/Linux）、后台 gateway 保持会话运行，并嵌入 Herdr 终端复用。提供安装包、deb/tar 归档与 mercury-cli 终端聊天界面；兼容 Hermes Agent Plugins v1 与 Python 插件。README 声明非官方 Nous Research 发布，且非对 Hermes 所有集成的 1:1 替代。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 原生 Rust 实现，无需 Electron 与独立 Python 后端
-- 内置 Reliquary 持久记忆，支持追溯决策来源对话
-- /learn 技能变更逐文件审阅后才生效
-- 支持流式聊天、工具审批、子代理、技能与 MCP、定时任务与 webhook
+- 内置 Reliquary 记忆，可追溯决策对应的原始对话
+- /learn 起草技能变更，逐文件审查后批准
+- Windows/Linux 内置本地语音识别，支持自定义唤醒词
+- 提供 mercury-cli 全屏终端界面与原生 gateway
 
 ## 适用场景
 
-- 在本地桌面运行 Hermes Agent 且不想安装 Electron 与 Python 后端
-- 将旧 Hermes 聊天记录导入并继续使用
-- 通过 /learn 定制个人写作规范类技能并审阅后启用
+- 在三大桌面平台运行 Hermes Agent 并持久保存项目记忆
+- 让 AI 起草技能并人工审查每一处文件变更后再启用
+- 关闭窗口后在后台继续运行聊天任务
+- 从 Hermes Desktop 迁移已有聊天记录
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: **Mercury is a native Rust desktop app and agent engine for Hermes. No Electron and no separate Python backend to in
-> L67: - **Core desktop workflows:** Streaming chats, attachments, tool approvals, subagents, skills and MCP, scheduled ro
+> L11: - **Find the conversation behind a decision.** With Reliquary built in, ask why you dropped an approach three weeks
+> L73: - **Core desktop workflows:** Streaming chats, attachments, tool approvals, subagents, skills and MCP, scheduled ro
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `52ee99cd2937` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8917003925ef` · [字段定义](../../DATASET.md)*

@@ -4,7 +4,7 @@
 
 **在 Android 手机上运行完整 OpenCode 服务器的客户端**
 
-在 Android 手机（8+，arm64）上通过 proot（免 root）解包 Ubuntu 24.04，运行 `opencode serve`，并提供触屏适配的 Compose 客户端界面。代理可编写并运行代码、构建即时预览的站点、在回复中绘制折线/柱状/饼图与 SVG 图，并可调用手机工具（通知、相机、剪贴板等，经 MCP 服务器）。支持 OpenCode 子代理并行工作、SKILL.md 技能导入、GitHub 设备码登录后 clone/commit/push/PR。OpenCode 版本固定为 1.19.4；armv7 版本仅作客户端连接电脑，不含本地服务器。
+cl0udly 在 Android 手机上通过 proot（免 root）解包 Ubuntu 24.04 并启动 opencode serve，配套触屏应用：代理可写并运行代码、构建即时可预览的网站、回复中绘制图表与图片，并可经 Shizuku 与 MCP 服务器操作手机功能。支持多代理协作、SKILL.md 技能导入、GitHub 设备码登录提交 PR。提供 Android APK 与桌面版安装包，OpenCode 版本固定为 1.19.6；32 位 Android 包不内置服务器，需连接电脑。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- proot 免 root 在手机上运行完整 OpenCode 服务器（固定 1.19.4）
-- 回复内绘制图表与 SVG，Artifacts 即时预览网页
-- 多代理团队并行 + SKILL.md 技能导入（兼容 Claude/ChatGPT 技能）
-- 通过 MCP 服务器提供通知/相机/剪贴板等手机工具
+- 手机内免 root 运行完整 OpenCode 服务器（proot + Ubuntu 24.04）
+- 回复内直接渲染折线/柱状/饼图、数学图与 SVG，网页 live preview
+- 多代理协作编排与 PhoneBridge MCP 手机工具（通知/相机/剪贴板等）
+- 兼容 Claude/ChatGPT 的 SKILL.md 技能导入与自建技能
 
 ## 适用场景
 
-- 只用手机运行 AI 编码代理，无需电脑
-- 让代理直接生成图表、页面等可即时查看的内容
-- 通过 GitHub 让代理代为提交代码和开 PR
-- 扫码连接电脑上的 OpenCode，手机与电脑共享会话
+- 只用手机完成代理编程与网站构建任务
+- 通过扫码让手机与电脑上的 OpenCode 协同工作
+- 让代理读取屏幕并操作手机上的其他应用
+- 搭建多代理分工（查找/构建/检查）的编排流程
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` `GUI 自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L19: cl0udly runs a full OpenCode server on your Android phone. It unpacks Ubuntu 24.04 in proot (no root), starts `open
-> L68: **Any model.** OpenCode Zen and Go, the free models, GitHub Copilot, a key for any provider OpenCode supports, or y
+> L16: cl0udly runs a full OpenCode server on your Android phone. It unpacks Ubuntu 24.04 in proot (no root), starts `open
+> L70: **Any model.** OpenCode Zen and Go, the free models, GitHub Copilot, a key for any provider OpenCode supports, or y
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `402f90f74239` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8237e938ad81` · [字段定义](../../DATASET.md)*

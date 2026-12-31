@@ -1,16 +1,16 @@
 # duckmartians/G-Labs-Studio
 
-⭐ 209 · 推送 2026-12-30 · [GitHub](https://github.com/duckmartians/G-Labs-Studio) · [官网](https://duckspace.net/g-labs-studio/) · 个人维护 · 中文 README
+⭐ 209 · 推送 2026-12-30 · [GitHub](https://github.com/duckmartians/G-Labs-Studio) · [官网](https://duckspace.net/g-labs-studio/) · 组织维护 · 中文 README
 
-**桌面端批量生成 AI 图片与视频的账号聚合工具**
+**面向创作者的批量 AI 图像/视频生成桌面客户端，用自有账号跑 8 平台**
 
-跨平台桌面应用，整合 Google Flow、Google Vids/Pics、GPT Image、Meta Vibes/Muse、Dreamina、Grok 等生成服务的自有账号，批量出图出视频：支持粘贴 prompt 列表或导入 .txt/Excel、并发队列管理、`@tên` 角色库保持人物一致性、节点式 Workflow 流水线、视频时间线剪辑与本地图片放大（Real-ESRGAN 等）。需登录应用账号并按 BASIC/PLUS/MAX 订阅解锁工具，单账号限一台设备。提供 Windows/macOS 安装包与应用内更新。
+一款 Windows/macOS 桌面应用，批量调用用户自己的 Google（Flow/Vids/Pics）、ChatGPT、Meta（Vibes/Muse）、Grok、Dreamina 账号生成图像与视频，应用本身不运行模型。提供队列与多线程并行、失败自动重试、Flow Agent 对话式创作、角色库、节点式 Workflow、视频剪辑与去 logo、图像放大等 19 个工具。通过 MCP 与 REST API 供 AI agent 与自动化平台推送任务。按 Basic/Plus/Max 分层，Max 解锁 MCP/REST，需 Google Chrome 与网络连接。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 一个应用接入 8 类生成服务，用用户自己的账号批量运行
-- 粘贴 prompt 列表或导入 .txt/Excel，多线程并发与队列管理
-- 角色库以 @名称 引用保持图像/视频人物一致
-- 节点式 Workflow 与 MCP & REST API 自动化接口
+- 批量生成：粘贴 prompt 列表（支持 .txt/Excel 导入），多线程并行并自动重试
+- 8 个平台账号接入：Google Flow/Vids/Pics、ChatGPT、Meta Vibes/Muse、Grok、Dreamina
+- MCP server 与本地 REST API，供 Claude Code/Codex/Cursor 与 n8n 等推送任务
+- 19 个工具：Workflow 节点画布、视频剪辑、SRT 幻灯片、去 logo、图像放大
 
 ## 适用场景
 
-- 批量给一批 prompt 生成图片或视频并自动排队下载
-- 用角色库保持系列图/视频里人物形象一致
-- 通过 Workflow 节点串联 prompt→图→视频的流水线
+- 用自己的订阅账号批量生成营销图集与短视频
+- 用角色库保持多场景角色一致性
+- 把生成任务接入 n8n/Make 自动化流水线
+- 对生成的视频做剪辑、拆分与去水印
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`工作流自动化` `视频生成` `图像生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3:  Một ứng dụng desktop để tạo hàng loạt ảnh &amp; video trên mọi nền tảng AI lớn - Google Flow (Veo 3.1, Omni Flash, 
-> L66: **Đăng nhập để bắt đầu.** Mở ứng dụng, đăng nhập bằng Google và chọn gói. Các gói (**BASIC / PLUS / MAX**) mở khóa 
-> L91: - **Mọi trình tạo lớn, trong một ứng dụng** - Google Flow (ảnh + video), Google Vids, Google Pics, GPT Image, Meta 
+> L30: Batch AI image and video app for 8 platforms (Google Flow, Vids, Pics, GPT Image, Meta Vibes, Meta Muse, Grok, Drea
+> L247: No. G-Labs Studio runs no AI models; it automates actions on the Google, ChatGPT, Meta, Grok and Dreamina accounts
+> L191: Connect an AI agent with one prompt: Claude Code, Codex or Cursor installs the MCP itself, then creates images and
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `42e7fa3521f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b4a903f83523` · [字段定义](../../DATASET.md)*

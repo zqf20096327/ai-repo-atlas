@@ -2,9 +2,9 @@
 
 ⭐ 257 · Python · 推送 2026-12-30 · [GitHub](https://github.com/awelist/awesome-prompt-engineering) · [官网](https://lnktr.net/awesome) · 个人维护
 
-**大模型提示工程资源的策展清单：指南/课程/工具/论文**
+**面向 LLM 提示工程学习者的资源/工具/论文策展清单**
 
-面向提示工程领域的资源聚合清单，按 Guides、Courses & Tutorials、Prompt Libraries、Tools、Research & Papers、Communities、Applications 等类别组织条目，覆盖 OpenAI/Anthropic 官方指南、LangChain 提示模板、PromptLayer 等管理工具与 GPT-3 论文等文献。清单本身不提供运行代码，通过 GitHub 收录条目并接受符合 CONTRIBUTING.md 规范的贡献，采用 CC0 许可。
+一个大语言模型与生成式 AI 提示工程资源的策展清单，按指南、课程教程、提示库、工具、研究论文、社区博客、应用案例等类别组织条目，收录 OpenAI/Anthropic 官方指南、LangChain 提示模板、PromptLayer 等管理与评测工具，以及 GPT-3 few-shot 等代表性论文。条目以链接加简介形式列出，接受社区按 CONTRIBUTING.md 规范提交补充，采用 CC0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按指南、课程、提示库、工具、论文等类别组织的资源清单
-- 收录 OpenAI/Anthropic/DeepLearning.AI 的官方提示工程指南
-- 覆盖提示管理、测试评估工具（PromptLayer/Promptfoo 等）
-- 接受 PR 贡献并要求遵循 CONTRIBUTING.md 规范
+- 按指南/课程/提示库/工具/论文/社区等类别组织资源条目
+- 收录 OpenAI、Anthropic、DeepLearning.AI 等提示工程指南
+- 列出 LangChain、PromptLayer、Promptfoo 等提示编排与评测工具
+- CC0 许可，接受社区按贡献规范补充条目
 
 ## 适用场景
 
-- 入门提示工程时查找课程与官方指南
-- 为 LLM 应用开发挑选提示管理与评估工具
-- 检索提示工程相关的论文与社区资源
+- 系统查找提示工程的学习课程与入门指南
+- 为提示词管理、版本控制和评测挑选工具
+- 查找 few-shot prompting 等方向的代表性论文
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: > A curated list of resources, tools, papers, and platforms for prompt engineering in large language models (LLMs) a
 > L9: ## Table of Contents
-> L70: Contributions are welcome. Please ensure your submission fully follows the requirements outlined in `CONTRIBUTING.m
+> L11: ## Guides & Introductions
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `50f5ffca7554` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6718027787c8` · [字段定义](../../DATASET.md)*

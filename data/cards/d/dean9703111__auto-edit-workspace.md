@@ -2,15 +2,15 @@
 
 ⭐ 118 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dean9703111/auto-edit-workspace) · [官网](https://deanlin.net/auto-edit-workspace/) · 个人维护 · 中文 README
 
-**给讲解视频创作者：用白话文让 AI Agent 自动剪片、上字幕、加动画**
+**给口播/教学影片创作者：用白话文指挥 AI Agent 自动剪片**
 
-一个开源的 AI 自动剪辑工作区（文件夹形式），面向「一人讲解」类影片：教学、口播、课程、产品演示。用户放入素材后，通过 Claude Code、Codex、MiniMax Code、Cursor 等 Agent 用自然语言驱动剪辑流程：剪 NG、照讲稿上字幕、加字卡与情境动画、配音效，输出 MP4 或拆成剪映素材。流程设七种停点供人工确认，提供浏览器剪辑台与构图页手工调整；规则、模板、音效对照表均为纯文本文件可复用。转档与渲染在本机进行，影片不上传；依赖 Node.js 22+、ffmpeg 等，经 setup 手册由 Agent 检测安装。
+免开源的工作区形态工具，专剪单人讲解类影片（教学、口播、课程、产品示范）。把素材放进文件夹后，通过 Claude Code、Codex、MiniMax Code、Cursor 等 AI Agent 用自然语言下达「剪干净」「做出完成影片」等指令，自动剪 NG、照讲稿上字幕、加字卡动画与音效。流程设七种停点让用户确认，提供浏览器剪辑台手动微调，规则与模板均为纯文本可复用。转档与渲染在本机完成，影片不需上传；依赖 git、Node.js 22+、ffmpeg、whisper、auto-editor、HyperFrames。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 白话文驱动剪辑：剪 NG、对字幕、加字卡动画、配音效
-- 七种停点确认机制与浏览器剪辑台/构图页手工微调
-- 五层可改（风格/字卡/模块/片型/心法），偏好写入 shared/偏好.md 复用
-- 可输出 1080p/4K MP4、字幕文件、YouTube 章节时间戳或剪映素材
+- 通过 AI Agent 用自然语言执行剪 NG、上字幕、加动画音效等剪辑任务
+- 七种停点确认机制＋浏览器剪辑台/构图台/补录台手动微调
+- 支持输出 MP4（1080p/4K、横式或直式）或拆解为剪映（CapCut）素材
+- 风格、字卡、模板等五层均为纯文本文件，可跨项目复用个人风格
 
 ## 适用场景
 
-- 常拍教学、口播、课程，想省去剪 NG 和上字幕的时间
-- 讲解视频需要大量配屏幕录像、字卡和动画
-- 剪完想拆成剪映素材继续加工
-- 横式长片想切出直式短视频
+- 常拍教学、口播、线上课程，剪 NG 和上字幕花很多时间
+- 讲解影片需大量搭配萤幕录影和字卡
+- 想把成品带去剪映（CapCut）继续剪辑
+- 用直式规格产出 Shorts、Reels、抖音短片
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L27: **auto-edit-workspace 是免費開源的 AI 自動剪輯工具，專剪「一個人講解」的影片：教學、口播、線上課程、產品示範。** 它是一個資料夾，用 AI Agent 打開就能用。準備好影片、聲音、圖片這些素材，**用
-> L29: Claude Code、ChatGPT（Codex）、MiniMax Code、Cursor 都能用。轉檔、轉字幕、render 都在你自己的電腦上做，影片不用上傳。
-> L83: 3. **說「幫我檢測環境」**：AI 照 setup/ 的手冊檢查 git、Node.js、ffmpeg、whisper、auto-editor、HyperFrames 和 10 支 Skill，先列清單問你，同意後一步一步裝好
+> L41: > **English** — An open-source AI video editing workspace for talking-head videos. Drop in your footage, voice-over
+> L84: 3. **說「幫我檢測環境」**：AI 照 setup/ 的手冊檢查 git、Node.js、ffmpeg、whisper、auto-editor、HyperFrames 和 10 支 Skill，先列清單問你，同意後一步一步裝好
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `eccbb2dd8bd8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `3e6740f3fbc2` · [字段定义](../../DATASET.md)*

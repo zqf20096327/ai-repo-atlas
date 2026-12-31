@@ -2,9 +2,9 @@
 
 ⭐ 169 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/QuantFunc/ComfyUI-QuantFunc) · [官网](https://www.quantfunc.com/) · 组织维护 · 中文 README
 
-**ComfyUI 的 C++/CUDA 扩散模型量化推理引擎插件**
+**ComfyUI 的 C++/CUDA 扩散模型推理引擎，6GB 显卡可运行**
 
-以 ComfyUI 自定义节点形式发布的原生 C++/CUDA 推理引擎，提供 INT4/INT8/A8W4/NVFP4 量化检查点加载、FastVAE/FastCLIP 加速模块、多 GPU 配置与 44 个示例工作流，覆盖 18 个模型家族（13 个扩散家族与 5 个视频超分/4K 架构）。安装需克隆到 custom_nodes 并运行 update.py 下载签名引擎；要求 NVIDIA GPU 6 GB+ VRAM、SM75–SM120、CUDA 12/13，Linux 或 Windows。Pro 4-bit 与 Multi-GPU 提供 7 天免密钥试用。
+以 ComfyUI custom_nodes 形式安装的原生 C++/CUDA 扩散推理引擎，零 Python 模型依赖，覆盖 SM75/86/89/SM120 与 CUDA 12/13。提供 45 个模型（14 个扩散家族 + 7 类超分/4K 架构）的专属 Loader 节点、INT4 v3/INT8/A8W4/NVFP4 量化格式、FastVAE/FastCLIP 加速模块、多 GPU 配置与 49 个示例工作流。引擎从 Cloudflare R2 显式下载并经签名清单与 SHA-256 校验，启动时不联网。要求 NVIDIA GPU 6GB+ 显存，Linux/Windows。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 原生 C++/CUDA 引擎，零 Python 模型依赖，支持 INT4 v3/INT8/A8W4/NVFP4 格式
-- 覆盖 18 个模型家族 40 个模型，含 13/13 FastVAE 与 12 个 FastCLIP 文本编码器架构
-- 多 GPU 配置（ulysses_sp/cfg_parallel/stage_split）与 6 GB+ 流式零 OOM
-- 离线优先：0 启动网络调用，签名清单 + SHA-256 校验交付
+- 原生 C++/CUDA 推理引擎，零 Python 模型依赖
+- 支持 45 个模型、21 个家族，含 14 个扩散生成家族与 7 类超分/4K 架构
+- INT4 v3 / INT8 / A8W4 / NVFP4 量化格式与 4-SM 统一 checkpoint
+- FastVAE/FastCLIP 加速模块、多 GPU 配置与 49 个现成工作流
 
 ## 适用场景
 
-- 在 6 GB 显存显卡上运行 MiniMax-H3 等大型扩散模型
-- 为 ComfyUI 图像/视频生成工作流加速并降低显存占用
-- 用 SeedVR2/FlashVSR 等节点做视频超分与 4K 放大
-- 多 GPU 环境下并行运行扩散模型推理
+- 低显存（6GB+）NVIDIA 显卡上运行大型扩散模型
+- 为 ComfyUI 工作流加速图像/视频生成与超分任务
+- 离线部署场景下使用签名校验的本地推理引擎
+- 多 GPU 环境下并行运行视频生成与 4K 放大
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L30: Native C++/CUDA diffusion inference engine for ComfyUI — **zero Python model dependencies**, full **SM75 / SM86 / S
-> L46: ## Install & Update
-> L77: - **Requirements & Full Guides:** NVIDIA GPU with **6 GB+ VRAM** (SM75 / SM86 / SM89 / SM120), Linux or Windows, CU
+> L76: - **AI Agent Skills (one-prompt install & safe update):** Point Claude Code / Codex / Cursor at `skills/quantfunc_i
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5c0327797b25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `23aaa89a9967` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # ackness/covel
 
-⭐ 97 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ackness/covel) · [官网](https://covel.cc/) · 个人维护
+⭐ 97 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ackness/covel) · [官网](https://covel.cc/) · 个人维护 · 中文 README
 
-**开源 AI 角色扮演游戏框架：插件化叙事与可携带世界包**
+**自托管 AI 角色扮演/RPG 工作室：AI 驱动互动故事与跑团**
 
-Covel 同时是一个可玩的 AI RPG 工作室和开源框架：内核负责调度、上下文组装、工具、持久化与渲染，玩法行为以插件形式组合（agent 运行时、确定性函数、UI 面板、事件与生命周期钩子），设定内容打包为可移植的世界包（lore、角色、规则、记忆块、场景等）。提供舞台模式（视觉小说式）与阅读模式，内置骰子检定、任务日志、物品袋、NPC 好感度等可选 RPG 机制。当前为 v0.0.59 早期访问，API、世界数据与插件清单可能随版本变化；提供 macOS/Windows 未签名桌面构建，源码与 Docker 方式需要 Node 26.13.1。
+Covel 是一个 MIT 许可的 AI RPG 工作室与模块化叙事引擎，支持视觉小说、互动小说与桌面跑团玩法。核心由 plugin/contract/step 三概念内核构成：外部规则插件运行在零网络 QuickJS WASM 沙箱中，每步提交将状态与剧情原子写入可分支的追加式故事树，支持撤销、重写、并排比较回复与分叉存档。叙事与状态结算可分配不同模型；提供 Desktop、Web、CLI 与 Docker 四种运行形态，内置四个世界与 36 个官方插件。
 
 ## 筛选速览
 
@@ -12,33 +12,35 @@ Covel 同时是一个可玩的 AI RPG 工作室和开源框架：内核负责调
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 可组合插件运行时：LLM agent 与零 token 确定性函数在同一管线中协作
-- 便携世界包通过统一 WorldData 导入协议捆绑设定、规则与媒体
-- 舞台模式全屏视觉小说呈现与阅读模式可随时切换
-- 模型槽支持 OpenAI/Anthropic/DeepSeek/Qwen，API key 自带
+- 外部插件经 SHA-256 绑定后在零网络 QuickJS WASM 沙箱执行
+- 原子 step 日志支持撤销、重写、回跳与分叉存档
+- 叙事/判定/语音/转录/插图可分配不同模型，前缀稳定提示词缓存
+- 内置英/简中/日/俄四种语言 UI，支持 Pack Studio 与 coding-agent 技能创作世界
 
 ## 适用场景
 
-- 在浏览器里玩由 AI 主持的互动故事跑团
-- 为自创世界观制作可分享的世界包
-- 开发社区插件扩展游戏机制或替换叙述者
+- 在浏览器或桌面端进行 AI 驱动的互动小说与跑团
+- 自托管整套 RPG 引擎并接入本地或云端模型
+- 用 TypeScript 插件编写自定义游戏规则与世界观
+- 为 agent 编写世界包与插件并离线校验
 
 ## 场景标签
 
- · 领域:游戏/AI 互动叙事
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L16: Covel is both a playable AI RPG studio and an open-source framework where NPC relationships, almanac lore, quests, 
-> L30: - ⚙️ **Composable plugin runtimes** — combine LLM agents, deterministic functions, UI panels, data schemas, events,
+> L3: **An MIT-licensed AI RPG studio and modular storytelling engine—built as a next-generation tavern where gameplay run
+> L15: Covel combines a tiny three-concept kernel (`plugin` · `contract` · `step`) with a full interactive studio for AI-d
+> L71: - **Bring any model, self-host anywhere** — start immediately in offline demo mode, or connect OpenAI, Anthropic, G
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b7a8529e9d73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1307d96cc52f` · [字段定义](../../DATASET.md)*

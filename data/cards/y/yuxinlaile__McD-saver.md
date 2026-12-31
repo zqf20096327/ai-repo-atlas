@@ -1,10 +1,10 @@
 # yuxinlaile/McD-saver
 
-⭐ 134 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/yuxinlaile/McD-saver) · [官网](https://yuxinlaile.github.io/McD-saver/demo.html) · 个人维护
+⭐ 134 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/yuxinlaile/McD-saver) · [官网](https://yuxinlaile.github.io/McD-saver/demo.html) · 个人维护 · 中文 README
 
-**麦当劳中国点餐省钱 Agent Skill 与 CLI，下单前算最优用券**
+**给麦当劳用户在点单前用券组合优化省钱的 Agent Skill**
 
-以「省钱」为目标的麦当劳中国点餐决策工具，提供三种用法：遵循开放标准的 SKILL.md（装进 WorkBuddy/Claude Code/Cursor/Codex）、直连官方 MCP Server 的独立 CLI（scripts/mcd.py）、免登录在线试算页。核心机制为省钱四步检查（领券→选券→无券/带券双价对比→积分评估）、券组合确定性枚举优化、美团/抖音团购券手动录入同口径比价、沉默成本体检与多单用券排程。优惠金额均取自官方 calculate-price 返回值。限制：仅限中国大陆个人非商业用途，不含自动下单与定时领券。
+以麦当劳中国官方 MCP Server 为数据源的省钱检查工具，提供三种形态：遵循 SKILL.md 开放标准的 Agent Skill（装进 WorkBuddy/Claude Code/Cursor/Codex）、直连官方 MCP 的独立 CLI（scripts/mcd.py）、纯前端免登录在线试算页。核心机制为四步省钱检查（领券→选券→双价对比→积分评估）、确定性枚举的券组合优化器、美团/抖音团购手动录入的全渠道比价、临期券用券排程。运行仅依赖 Python 3.9+ 标准库；官方 MCP 限中国大陆个人非商业用途，用户确认前不创建订单。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 官方 calculate-price 实测无券/带券双价对比，金额不虚构
+- 官方 calculate-price 实测无券/带券双价，优惠金额不虚构
 - 券组合优化器支持预算/热量/蛋白/钠四维约束
-- 美团/抖音团购券手动录入，与官方价同口径折算比价
-- 沉默成本体检：临期券扫描与多单用券排程时间轴
+- 美团/抖音团购券手动录入与官方价同口径比价
+- 临期券扫描与多单用券排程时间轴
 
 ## 适用场景
 
-- 点麦当劳前让 Agent 自动跑一遍省钱检查再确认下单
-- 把囤在美团/抖音的团购券与官方价同口径对比选便宜的买法
-- 扫描临期券并排程到未来点单，避免券过期浪费
-- 按预算和热量/蛋白/钠约束选套餐
+- 点麦当劳前跑一遍省钱检查，挑出最优用券方案
+- 把囤着的团购券和官方券放一起算哪个更划算
+- 健身控卡人群在预算和营养约束下规划点单
+- 管理临期券，避免券过期浪费
 
 ## 场景标签
 
- · 领域:生活消费/点餐决策工具
+ · 领域:生活消费/决策辅助
 
 ## 证据(README 行号)
 
 > L31: - **Agent Skill**：一份 `SKILL.md` 遵循开放标准，装进 WorkBuddy / Claude Code / Cursor / Codex 即用；
-> L32: - **独立 CLI**：`scripts/mcd.py` 直连官方 MCP Server（M-China/mcd-mcp-server 集成指南），无需任何客户端；
-> L57: - 领券前置 → 门店选券 → 无券/带券双价对比 → 积分抵扣评估
+> L55: **💰 省钱四步检查**（核心方法论，Agent 自动执行）
+> L60: **🧮 券组合优化器**（`optimizer.py`）
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `b512514d9ae9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `829aab46836b` · [字段定义](../../DATASET.md)*

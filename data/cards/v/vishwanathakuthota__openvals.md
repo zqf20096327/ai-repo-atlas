@@ -2,9 +2,9 @@
 
 ⭐ 121 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/vishwanathakuthota/openvals) · [官网](https://openvalidations.com) · 个人维护
 
-**面向开发者与企业的 LLM 评测与基准测试工具包**
+**LLM 评测与基准测试工具：开发者用同一数据集对比模型**
 
-OpenVals 是一个 Python 命令行工具包，提供模型基准测试、AI 资产扫描、agent 活动监控等功能：用同一数据集对比多个模型的准确率、延迟与决策可靠性评分（DRS），中途失败的模型被排除出计分；扫描本地项目的硬件、模型文件、MCP 配置与 RAG 管道；每秒刷新被插桩 agent 的运行状态。面向开发者、FDE、ML 工程师与研究人员。社区版许可证下商业使用需另行协议。
+OpenVals 是一个面向开发者、FDE、ML 工程师与研究人员的 Python 评测与信任平台。功能覆盖模型基准测试（同一数据集跑多模型，输出准确性、延迟与 DRS 报告）、本地 AI 资产发现（硬件、Ollama 模型、MCP 服务、RAG 管道扫描）、agent 运行监控，以及数据集校验与 RAG 评测，支持本地 HTML/CSV/JSON 报告。基准运行中途失败的模型会被排除出评分。Community Edition 许可，商业使用需另行协议。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@ OpenVals 是一个 Python 命令行工具包，提供模型基准测试、AI 资
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 同一数据集基准测试多模型，输出准确率、延迟与 DRS 报告
-- 不完整运行的模型被排除出评分
-- 扫描本地 AI 资产：Ollama 模型、模型文件、MCP 配置、RAG 管道
-- agent 活动监控，每秒刷新
+- 单命令行工具完成 AI 资产发现、agent 监控与模型基准测试
+- 内置 finance/healthcare/legal/software 领域基准数据集
+- 扫描本地项目中的硬件、Ollama 模型、MCP 服务与 RAG 管道
+- 评测报告含准确性、延迟与 Decision Reliability Score
 
 ## 适用场景
 
-- 为金融助手选型，对比多个候选模型在同一数据集上的表现
-- 盘点本机或项目中的 AI 资产与配置
-- 观察 agent 从空闲到工作状态的活动
+- 用同一数据集对比多个模型，为部署选型出报告
+- 盘点本地机器上运行的模型、MCP 服务与 RAG 配置
+- 监控已接入 agent 的运行活动状态
+- 无需模型或 API key 体验数据集校验流程
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `RAG` `LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L7: OpenVals is an enterprise-grade AI evaluation, validations and trust platform designed to help organizations measure
+> L9: Unlike traditional AI benchmarks that focus only on accuracy, OpenVals evaluates performance, trustworthiness, factu
 > L11: OpenVals is a Python toolkit for developers, FDE, ML engineers and researchers who need to compare language models 
-> L13: Use one command-line tool to **discover AI assets, watch agents work and benchmark models on the same questions**. 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9043e231e3c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a02b7fa90d78` · [字段定义](../../DATASET.md)*

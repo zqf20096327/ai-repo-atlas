@@ -2,9 +2,9 @@
 
 ⭐ 111 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/YujxZJCN/HiDesign) · 个人维护 · 中文 README
 
-**给产品团队用的 AI 原型工作台：从想法到可交互 HTML**
+**给产品团队的 AI 原型工作区：从想法到可交互 HTML 原型**
 
-面向 PM、设计师与工程师的协作原型工作区，流程分三阶段：将提示或参考截图转为可编辑的产品简报与功能清单；在嵌入式 Excalidraw 画布上多人实时绘制多屏流程；在沙箱预览中生成并直接编辑 HTML 原型，支持 DOM 级直接修改、视觉标注与版本树/视觉 diff，可导出 React/Vite/Tailwind 项目、独立 HTML、TSX 或 PDF。内置 35 个品牌设计系统并支持从 URL 提取或导入 token。AI 部分使用用户自己的云 API key 或本机已登录的 codex/claude CLI（经本地 MCP 桥接），密钥以 AES-256-GCM 加密存储；无 key 时可加载完整示例项目。
+面向 PM、设计师与工程师的共享原型工作区，分三阶段工作流：将简短提示或截图转为可编辑 Product Brief 与方向卡片；在嵌入 Excalidraw 画布上多人实时绘制多屏流程；在沙箱预览中生成并直接编辑 HTML 原型（DOM 级编辑、状态切换、视觉批注）。模型侧由用户自带 API key 或复用本机已登录的 codex/claude CLI，经内置本地 MCP 桥调用。支持设计系统抽取/导入/订阅、实时协作（WebSocket+SSE）、版本树与视觉 diff、4 级 RBAC。本地单用户模式无需数据库，团队自托管需 PostgreSQL 16 与 MinIO。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Idea→Sketch→Prototype 三阶段工作流，生成产品简报、Excalidraw 线框与 HTML 原型
-- DOM 直接编辑画布，改动写回 HTML 源码并支持撤销/重做
-- 35 个内置品牌设计系统，支持 URL 提取、token 导入与远程订阅
-- WebSocket/SSE 实时协作：CvRDT 画布同步、3-way 合并、4 级 RBAC 与版本 diff
+- 三阶段流程：Product Brief → Excalidraw 线框 → 可交互 HTML 原型
+- 画布直接编辑 DOM，导出 React/Vite 项目、离线 HTML、tsx 或 PDF
+- 35 个内置品牌设计系统，支持 URL 抽取、token 导入与远程订阅
+- 用户自带 key（OpenRouter/Anthropic/OpenAI/Gemini/DeepSeek）或本机 codex/claude CLI（本地 MCP 桥）
 
 ## 适用场景
 
-- 产品团队把粗略想法对齐成简报、线框并快速产出可交互原型
-- 设计师用自带品牌 token 生成符合品牌规范的原型页面
-- 多人实时评审原型、留评论标注并按版本分支对比视觉差异
-- 自托管一个不依赖厂商积分、可接入自有模型 key 的原型工具
+- 产品团队在共享项目中从想法对齐到多屏原型
+- 用自有设计系统和模型生成并直接改 HTML 原型
+- 多人协作评审：评论、@提及、版本树与视觉 diff
+- 自托管给团队用，含 RBAC 与分享链接
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L23: HiDesign brings PMs, designers, and engineers into one shared project: align on scope, sketch multi-screen flows, a
 > L51: Turn a short prompt or pasted reference screenshot into an editable **Product Brief**, three **Product Direction** 
+> L67: Generate interactive single-page or multi-screen HTML prototypes inside a sandboxed preview:
 > L111: Use your own keys for **OpenRouter**, **Anthropic**, **OpenAI**, **Google AI Studio (Gemini)**, or **DeepSeek** (e
 
 ## 星数曲线
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0a38c20979fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `d2778d0c4120` · [字段定义](../../DATASET.md)*

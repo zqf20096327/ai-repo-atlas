@@ -2,9 +2,9 @@
 
 ⭐ 2,658 · Python · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/sixtysevenlf/dsh-blender-plugin) · 个人维护 · 中文 README
 
-**让 AI Agent 直连 Blender 构建与导出 3D 场景的插件**
+**让 AI agent 驱动 Blender 建模/渲染/导出的 DSH 插件**
 
-该插件将 DSH（DeepSeek Harness）接入 Blender，使 Agent 能在真实 Blender 会话中构建、检查、验证并导出 3D 场景。默认 GUI 优先流程：启动 Blender、安装 addon 并连接后，Agent 可检查场景、在持久内核运行 Python、取视口或自定义视角帧并逐步迭代；无 GUI 时通过 headless 后台作业提交脚本并收集渲染帧。提供参考图测量、参数化曲面、装配审计修复、blockout 与转台视频输出、视觉验收门禁等工具，npm 安装为主，源码构建为开发者路径。
+该仓库提供 DSH（DeepSeek Harness）与 Blender 之间的连接插件：agent 可在真实 Blender 会话中检查场景、执行 Python、拍摄视口或自定义视角帧并逐步迭代；无 GUI 时通过 headless 后台作业提交脚本并回收渲染帧。核心机制包括 6 工具/36 family/239 op 的契约层、参数化曲面（相同 spec 产出相同 spec_hash）、装配审计修复与交付门控、作业队列与 profile 单写锁。要求预装 DSH、安装随包 addon（唯一支持的 agent bridge），Blender 4.2 LTS 为测试版本，5.x 尚未验证。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- GUI 优先交互：持久内核运行 Python、视口/自定义视角取帧、单步迭代
-- 无 GUI 时 headless 作业提交脚本并返回渲染帧
-- 参考图测量在无比例时返回像素单位而非虚构毫米
-- 装配审计：分类干涉/间隙/浮动件，应用安全修复并导出 GLB/FBX/OB
+- GUI 优先交互建模 + headless 后台作业双路径
+- 参考图测量、参数化曲面（spec_hash 可复现）与装配审计修复
+- 交付门控：与参考图对比、缺陷注入评测、不通过即阻止交付
+- dsh-TUI 集成：选中 chip、@ 提及场景对象、/blender 状态命令
 
 ## 适用场景
 
-- 让 Agent 在我正在查看的 Blender 会话中逐步建模并自查
-- 无 GUI 环境下批量提交渲染或长任务并收集产物
-- 装配清单校验与安全修复后导出带清单的模型文件
-- 为 Seedance 等视频模型生成转台参考视频
+- 用自然语言让 agent 在 Blender 中搭建并校验 3D 场景
+- 批量跑参数搜索和渲染作业而不占用 GUI 会话
+- 装配体干涉检查后导出带清单的 GLB/FBX/OBJ
+- 生成正交/透视参考视图和 turntable MP4 供视频模型使用
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+ · 领域:3D 建模/Agent 工具链
 
 ## 证据(README 行号)
 
-> L5: DSH × Blender connects DeepSeek Harness to Blender so an agent can build, inspect, validate, and export 3D scenes in
-> L17: - **GUI-first interactive modeling.** The agent works against the Blender session you are looking at. It can inspec
-> L34: - DSH (DeepSeek Harness) installed and working.
+> L7: DSH × Blender connects DeepSeek Harness to Blender so an agent can build, inspect, validate, and export 3D scenes in
+> L36: - DSH (DeepSeek Harness) installed and working.
+> L38: - Blender 4.2 LTS is the tested version. Blender 4.x may work; Blender 5.x is not yet validated. GUI mode requires 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `851f8211653b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b5ac44fe319d` · [字段定义](../../DATASET.md)*

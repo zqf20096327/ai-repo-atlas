@@ -2,9 +2,9 @@
 
 ⭐ 165 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nazmijavier/uistacks) · [官网](https://uistacks.dev) · 组织维护
 
-**面向 AI Agent 界面的动画 React 组件库（73 个免费组件）**
+**面向 AI agent 界面的动效 React 组件库（73 个免费组件）**
 
-React 组件库，提供针对 AI 聊天、Agent 流程、仪表盘、表单与结账界面的动画组件，TypeScript 编写，依赖 Tailwind CSS 4 与 Motion，内置明暗两套主题并支持 reduced-motion 降级。仓库内为 MIT 许可的 73 个免费组件（每组件一个 .tsx 文件），可通过复制文件、shadcn CLI 或编码 Agent 安装；组件接入 token CSS 变量体系，代码进入用户仓库可直接修改。完整库的 Pro 部分（477 组件、290 区块、49 个模板）需许可证，不在此仓库。
+UI Stacks 是一个 MIT 许可的 React 组件库，面向 AI 聊天/agent 流程、仪表盘和结账页面，基于 TypeScript、Tailwind CSS 4 与 Motion 编写，含明暗两套主题与无障碍支持。仓库提供 73 个免费组件（每组件一个 .tsx 文件），支持复制文件、shadcn CLI 安装或由编码 agent 安装；通过 shadcn registry、MCP 服务器和 agent skill 供 agent 按名查找并添加组件。Pro 版含更多组件与模板，需许可证，代码不在本仓库。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ React 组件库，提供针对 AI 聊天、Agent 流程、仪表盘、表单与�
 
 ## 能力要点
 
-- 73 个 MIT 许可免费组件，每个组件一个 .tsx 文件
-- 支持通过 shadcn CLI registry、MCP server 与 agent skill 安装
-- 组件动画在系统要求 reduced motion 时提供静态降级
-- 内置明暗主题、键盘操作与屏幕阅读器标签
+- 73 个免费组件，MIT 许可，每个组件一个 .tsx 文件
+- 提供 shadcn registry、MCP 服务器与 agent skill 三种 agent 集成方式
+- 组件动效在系统请求 reduced motion 时回退到静态版本
+- 颜色、圆角、阴影集中在 tokens.css 一组 CSS 变量中
 
 ## 适用场景
 
-- 为 AI 聊天与 Agent 界面搭建动画 UI 组件
-- 让 Claude Code/Cursor 等编码 Agent 按名称查找并安装组件
-- 用统一 token 体系维护自有 React 项目的组件样式
+- 为 AI 聊天和 agent 流程界面搭建动效组件
+- 用 shadcn CLI 或编码 agent 按名安装组件到 React 项目
+- 构建仪表盘、图表与结账表单界面
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9289e0518a1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `498f4f08e0f5` · [字段定义](../../DATASET.md)*

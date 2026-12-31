@@ -2,9 +2,9 @@
 
 ⭐ 248 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/vllm-project/afd-plugin) · 组织维护
 
-**面向 vLLM 的注意力-FFN 分离（AFD）外置插件**
+**为 vLLM 提供 Attention-FFN 分离部署的外部插件**
 
-afd-plugin 通过 vLLM 的通用插件入口点扩展 vLLM，提供插件自有的 worker 类、model runner、模型 wrapper、connector、配置校验、兼容 shim 以及面向 GPU 与 Ascend NPU 部署的硬件门控集成测试，无需修改 vLLM 源码树。使用方式为：安装对应硬件的 AFD、选择 connector 与受支持模型并按部署 recipe 操作、通过 --additional-config 传入角色与拓扑设置。README 注明项目仍处于实验阶段，需在不同硬件后端上做更大规模测试；模型、connector 与已测配置的支持范围需另行查阅支持矩阵。
+afd-plugin 是 vLLM 生态的外部插件，实现 Attention-FFN 分离（AFD）架构：提供插件自有的 worker 类、model runner、model wrapper、connector、配置校验、兼容性 shim，以及面向 GPU 与 Ascend NPU 的硬件门控集成测试。通过 vLLM 通用插件入口扩展，不修改 vLLM 源码树。使用方式为安装 AFD、选择 connector 与受支持模型后按部署配方配置，经 --additional-config 传入角色/拓扑设置。README 注明项目仍处于实验阶段，需在更多硬件后端上做大规模测试。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@ afd-plugin 通过 vLLM 的通用插件入口点扩展 vLLM，提供插件自有�
 ## 能力要点
 
 - 通过 vLLM 通用插件入口扩展，不修改 vLLM 源码树
-- 提供 worker 类、model runner、connector 与配置校验等组件
-- 支持 GPU 与 Ascend NPU 部署，含硬件门控集成测试
-- 提供 DeepSeek V4.1 Flash A5 八卡 NPU 示例 recipe
+- 提供 worker 类、model runner、connector、配置校验与兼容 shim
+- 支持 GPU 与 Ascend NPU 部署的硬件门控集成测试
+- 提供模型/connector 支持矩阵与部署配方（含 8 卡 NPU 模板）
 
 ## 适用场景
 
 - 在 vLLM 上部署 Attention 与 FFN 分离的推理架构
-- 在 Ascend NPU 或 GPU 环境运行 AFD 配置
-- 按官方 recipe 部署受支持的模型与 connector
+- 在 Ascend NPU 上按 E2E 命令部署分离式服务
+- 为分离部署选择 connector 与受支持模型并查阅支持矩阵
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ afd-plugin 通过 vLLM 的通用插件入口点扩展 vLLM，提供插件自有�
 
 ## 证据(README 行号)
 
-> L8: external plugin for **Attention-FFN Disaggregation (AFD)**. It provides
+> L7: **afd-plugin** is a vLLM
 > L17: The plugin extends vLLM through its general-plugin entry point without
+> L11: tests for GPU and Ascend NPU deployments.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `578249e0ffdc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `dee3aa40de83` · [字段定义](../../DATASET.md)*

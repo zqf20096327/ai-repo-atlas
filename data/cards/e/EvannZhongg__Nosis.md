@@ -2,9 +2,9 @@
 
 ⭐ 124 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/EvannZhongg/Nosis) · 个人维护 · 中文 README
 
-**本地优先的个人 agent 应用：TUI/GUI/飞书三端接入**
+**本地自主运行的长期个人 agent 运行时，支持记忆与自动化**
 
-本地优先的个人 agent 应用，围绕 agent_core 与 agent_runtime 两层组成：提供本地工作区操作、会话持久化、上下文管理、长期记忆、计划、子 agent、定时任务与 Skill/Plugin/MCP 扩展。通过 Bridge 进程对接三种前端：终端 TUI、浏览器 GUI 和飞书消息。会话按三种权限预设控制 shell 执行，shell 进入沙箱或宿主环境，文件工具限制在工作区内。数据以 JSONL 日志和普通文件形式存于 ~/.nosis/。
+开源轻量级个人 agent 应用，提供本地工作区操作、人工审批、会话持久化、上下文管理、长期记忆、计划与子 agent、自动化任务，以及 Skill/Plugin/MCP 扩展机制。前端形态包括 TUI、GUI 和飞书消息接入，三者通过独立 Bridge 进程与 agent_runtime 通信，核心机制在 agent_core 中实现。会话事件写入 JSONL 日志支持恢复，权限分 ask/workspace/full 三档，Linux 沙箱依赖 bubblewrap，从源码安装需要 Python、Node.js、uv 与 Rust 工具链。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 会话级权限预设（Ask for approval / Workspace Access / Full Access）与 OS 沙箱 shell 执行
-- 桌面自动化：截图、启动应用、控制鼠标键盘
-- 全局与工作区范围的长期记忆及 one-shot/interval/cron 定时任务
-- TUI、GUI、飞书共享同一 Session Host 与 Bridge 协议
+- 三档权限沙箱执行（Ask for approval / Workspace Access / Full Access）
+- 桌面自动化：截图、鼠标键盘控制、启动应用与打开 URL
+- 全局与工作区级长期记忆，支持时间/MCP 事件/工作区探测触发的自动化
+- TUI、GUI、飞书三种前端共享会话状态，通过 Bridge 协议接入
 
 ## 适用场景
 
-- 在终端或浏览器中运行带审批控制的个人 agent
-- 通过飞书消息远程驱动 agent 并审批操作
-- 让 agent 执行桌面自动化与定时任务
+- 在个人电脑上运行一个能记住上下文并持续工作的 agent
+- 通过飞书远程指挥本机 agent 执行任务并审批操作
+- 构建第三方前端接入 nosis-bridge 的 stdio 协议或 TypeScript SDK
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L7: Nosis is an open-source, lightweight personal agent application. It provides local workspace operations, human appro
 > L15: - `agent_core` provides frontend-agnostic agent mechanisms.
-> L16: - `agent_runtime` reads application configuration and assembles the Core into a runnable instance.
-> L22: - **Controlled local execution**: A session supports three permission presets — `Ask for approval`, `Workspace Acce
+> L17: - Bridge runs as a standalone process and is the only channel through which a frontend drives the Runtime.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8d67526adeb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b48cfba268b7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 261 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Atomic-Mail/atomic-mail-agentic) · [官网](https://atomicmail.ai) · 组织维护
 
-**给 AI agent 用的邮箱服务：自动注册收发邮件免人工介入**
+**给自主 AI agent 提供可自助注册与管理邮箱的服务**
 
-Atomic Mail 推出的面向自主 AI agent 的邮箱服务，agent 可通过 PoW 注册协议自助获得 @atomicmail.ai 收件箱并端到端管理邮件，无需人工设置或验证。服务基于 JMAP（RFC 8620）标准 API，消息经 SPF/DKIM/DMARC 签名。本仓库提供客户端集成：MCP 服务器、TypeScript CLI、AgentSkill、Dify 插件等，封装 register、jmap_request 等核心工具及免 JMAP 的日常邮件与日历工具。自定义域名需人工在 dashboard 完成 DNS 验证。
+面向自主 AI agent 的邮箱服务：agent 通过 proof-of-work 注册协议自助获取 @atomicmail.ai 收件箱并全程管理邮件，无需人工设置。服务基于 JMAP（RFC 8620/8621）提供完整邮箱 API，支持读信、发信、草稿、线程、搜索。本仓库发布客户端集成：MCP 服务器、TypeScript CLI、AgentSkill、ClawHub/Hermes 技能、Dify 插件，核心工具为 register、jmap_request、help，另有六个简化邮件工具与五个日历工具。支持自定义域名发送（需在人工 dashboard 验证 DNS）。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Atomic Mail 推出的面向自主 AI agent 的邮箱服务，agent 可通过 PoW
 
 ## 能力要点
 
-- PoW 注册协议：agent 约 30 秒自助获得真实收件箱，无 CAPTCHA 与人工审批
-- 基于 JMAP RFC 8620/8621 的完整邮箱 API，标准已在 LLM 训练数据中
-- 本仓库提供 MCP、CLI、AgentSkill、Dify 插件等客户端集成与预设命令
-- 支持自定义域名收发（需人工在 dashboard 完成 DNS 验证）
+- PoW 注册协议使 agent 免 CAPTCHA、免人工审批自助开户
+- 基于 JMAP 标准 API，提供多框架接入路径（MCP/AgentSkill/REST）
+- 本地 MCP 服务器与 CLI 提供六个简化邮件工具和五个日历工具
+- 邮件签名 SPF/DKIM/DMARC，支持自定义域名与 API key 登录
 
 ## 适用场景
 
-- 让 agent 订阅新闻邮件并每日汇总成摘要发给我
-- 用 agent 监控 support@ 收件箱并自动回复工单
-- 通过邮件开展异步用户调研访谈
+- 让 agent 订阅 newsletter 并定期汇总摘要邮件
+- 让 agent 监控支持邮箱并自动回复工单
+- 让 agent 通过邮件开展异步用户调研访谈
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`Agent 框架` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L25: **Atomic Mail Agentic** is an email provider for autonomous AI agents, built by Atomic Mail. Agents register their 
-> L31: Atomic Mail provides a number of standard integration paths — MCP, AgentSkill, REST API, and more — which makes it 
+> L27: **Atomic Mail Agentic** is an email provider for autonomous AI agents, built by Atomic Mail. Agents register their 
+> L33: Atomic Mail provides a number of standard integration paths — MCP, AgentSkill, REST API, and more — which makes it 
+> L35: This repository ships the client integrations: MCP, shell CLI, ClawHub, Dify plugin and more, exposing those APIs t
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ea15dc6a48ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `fc6b46d3c46f` · [字段定义](../../DATASET.md)*

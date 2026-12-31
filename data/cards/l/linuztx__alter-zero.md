@@ -2,9 +2,9 @@
 
 ⭐ 215 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/linuztx/alter-zero) · 个人维护
 
-**面向开发者的终端 AI 编码 Agent，支持多模型与本地推理**
+**给开发者的轻量终端编码 agent，兼顾安全研究与自动化**
 
-用 Rust 编写的开源终端 AI 编码 Agent，在项目目录内读取文件、编辑代码、运行命令并检查结果，另可用于安全研究、技术调查与日常自动化。模型接入支持订阅账号、API key、Ollama/LM Studio 本地服务器，以及经 providers.toml 添加的 OpenAI 兼容服务。提供权限模式、变更审阅、会话保存/恢复、子 Agent、技能、钩子与 MCP 扩展。README 附带启动时间与 CPU/内存占用对比表及复现步骤。安装方式含脚本、npm、AUR、Docker/Kali 容器与源码编译。
+Rust 编写的开源终端 AI 编码 agent，在工作目录内读取文件、编辑代码、运行命令并检查结果；主打低内存占用与持久会话，支持子 agent、skills、hooks 与 MCP 服务器扩展。通过 /login 接入订阅服务、API 提供商或本地模型服务器（Ollama、LM Studio），也可在 providers.toml 中添加任意 OpenAI 兼容后端。提供 install.sh/PowerShell 脚本、npm、AUR、源码编译及 Kali Docker 容器等多种安装方式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单二进制终端应用，支持 Linux/macOS/Windows，含持久会话与内联图片
-- 多 provider 接入：订阅登录、API key、Ollama/LM Studio 本地服务器、自定义 OpenAI 兼容服务
-- 可扩展子 Agent、技能、生命周期钩子与 MCP 服务器
-- README 附启动时间、空闲 CPU 与内存的基准测量及复现步骤
+- 单个 Rust 二进制，基准数据显示低空闲 CPU 与内存占用
+- 接入 17 种模型提供商，含 Ollama/LM Studio 本地模型
+- 支持子 agent、可复用 skills、hooks 与 MCP 服务器扩展
+- 权限模式与变更审核控制执行过程
 
 ## 适用场景
 
-- 在终端里让 Agent 定位测试失败原因并修复运行
-- 审查代码仓库中的安全漏洞并追踪到具体代码
-- 自动化编写日志汇总等日常脚本
-- 用本地模型服务器在自有机器上运行编码 Agent
+- 让 agent 定位并修复失败的测试
+- 对仓库做安全漏洞审查并溯源到代码
+- 梳理陌生项目的认证流程等机制
+- 编写日志汇总与报错标记脚本
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L37: Alter Zero is an open-source AI coding agent written in Rust, inspired by Claude Code and Codex CLI. It works direc
 > L43: |**Your choice of model**|Connect with a supported subscription or API key, run local models with Ollama or LM Stud
-> L185: |Provider|How you connect|Good to know|
+> L195: |**Ollama**|Local model: enter your server's address, which is tested before it's saved; no key required.|Run infe
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5873a26b0f51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `41888a494b69` · [字段定义](../../DATASET.md)*

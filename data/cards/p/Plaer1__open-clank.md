@@ -2,15 +2,15 @@
 
 ⭐ 265 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Plaer1/open-clank) · 个人维护
 
-**自托管工作区：聊天、笔记、文件与代码同处一地，代理可编辑文件**
+**自托管的聊天/笔记/文件/代码一体化工作区，内嵌 agent**
 
-Open Clank 是一个自托管工作区，将聊天、Journal 笔记（支持 [[页面链接]] 与反链）、文件浏览、代码编辑器与图视图（Graph）整合在同一空间，代理可修改文件并在聊天中审查变更。内置 TreeHouse 主题分类、任务/日历/时间线、Memery 记忆、多模型并排比较的 Model Comparison、本地图片编辑器（需 WebGL2/WebGPU）、Android 手机配对与 Magic Box 快速搜索。以安装包形式分发（Linux x86_64、Apple Silicon、Windows 11 x64），也可从源码构建。
+Open Clank 是一个自托管工作区，将聊天、笔记（Journal，支持 [[]] 链接与反向链接）、文件、代码编辑器与图谱视图放在同一界面：可以把日志页与它描述的源码并排打开，让 agent 修改文件后在聊天中审阅变更。内置 Learn 学习模式（讲解、练习、复习卡片）、Memery 记忆、Model Comparison 多模型对比、本地运行的图像编辑器（WebGL2/WebGPU）、Android 手机配对与多窗口管理器。Agent 使用服务器账户的系统权限，README 提示授权前阅读安全指南。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@ Open Clank 是一个自托管工作区，将聊天、Journal 笔记（支持 [[�
 
 ## 能力要点
 
-- Journal 笔记支持 [[页面名]] 链接与反链，编辑器可在代码注释内渲染 Markdown 和图片
-- Model Comparison 将同一提示跨多个模型并排比较，可隐藏身份盲选
-- 代理以服务器账户的 OS 权限操作文件，提供安全指南
-- 内置本地图片编辑器，支持图层并保存 PSD
+- Journal 笔记与源码编辑器并排，支持 [[链接]]、反向链接与图谱视图
+- agent 可编辑文件，变更可在聊天中审阅并回滚历史版本
+- Model Comparison 将同一 prompt 发给多个模型对比答案
+- 本地图像编辑器支持图层、PSD 保存与 PNG 导出（WebGL2/WebGPU）
 
 ## 适用场景
 
-- 在编辑源码的同时用相邻的 Journal 页面记录与回链
-- 让代理修改文件后在聊天中审查变更并可回滚历史版本
-- 同时向多个模型发送同一提示并排比较回答
-- 在本地管理图片图层并导出 PSD/PNG
+- 在一个界面里同时记笔记、读代码并让 agent 修改文件
+- 对同一段 prompt 对比多个模型的回答
+- 在保存的对话中针对选中片段提问或复习知识点
+- 在浏览器中编辑图片并保留图层
 
 ## 场景标签
 
-`知识库管理` `AI 助手` · 领域:对话与助手
+`知识库管理` `AI 助手` `图像视频处理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: Open Clank is a self-hosted workspace for chat, notes, files and code. Keep a journal page beside the source it desc
-> L62: 2. Open the local address printed by the launcher and create the first administrator account. In **Settings → Provi
-> L75: Open Clank is licensed under AGPL-3.0-or-later. See the acknowledgments, bundled component notices and reference cr
+> L76: 2. Open the local address printed by the launcher and create the first administrator account. In **Settings → Provi
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `254f879a26d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `7b2c9caa1a68` · [字段定义](../../DATASET.md)*

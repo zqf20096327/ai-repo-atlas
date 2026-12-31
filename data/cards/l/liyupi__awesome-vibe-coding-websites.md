@@ -2,9 +2,9 @@
 
 ⭐ 590 · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/liyupi/awesome-vibe-coding-websites) · [官网](https://vibefather.ai) · 个人维护 · 中文 README
 
-**AI 生成网站模板与提示词的开放库：给开发者的前端素材目录**
+**给用 AI 建站的开发者提供 1050+ 网站模板与提示词库**
 
-收录由 17 个 AI 模型生成的 1,050 个网站模板（2,005 个在线 demo）、161 个 UI 组件、147 个动效与 80 套 DESIGN.md 设计系统，每个条目附带构建 prompt 与设计规范，可粘贴到 Claude Code、Cursor、Codex 等 AI 编码工具复现，或经 npx shadcn 命令直接安装。提供同 prompt 多模型的并排对比与按资产类型、类别、模型浏览。内容采用 CC BY-NC 4.0 许可，面向开发者、设计师与独立开发者。
+开源的 vibe coding 资产库，收录由 17 个 AI 模型生成的 1,050 个网站模板（2,005 个在线演示）、161 个独立 UI 组件、147 个 60fps 动效和 80 套 DESIGN.md 设计系统；每个资产附原始提示词，可替换变量后粘贴进 Claude Code、Cursor、Codex 等 AI 编码工具复现，组件支持 npx shadcn 安装。按资产类型、站点类别、风格和模型浏览，并提供同提示词跨模型对照。许可为 CC BY-NC 4.0，非商业使用。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 1,050 个模板均附原始 prompt 与 DESIGN.md，可在 AI 编码工具中复现
-- 87 组同 prompt 多模型并排对比（共 40+22+35 等分项）
-- 161 个组件支持 npx shadcn@latest add 直接安装
-- 147 个 60fps 动效提供无水印 WebM/PNG 导出
+- 1,050 个网站模板与 2,005 个在线演示，按 10 个站点类别组织
+- 每个资产附带构建它的确切提示词与 DESIGN.md 设计规范
+- 87 组同一提示词由两个模型生成的并排对照
+- 161 个组件支持 npx shadcn@latest add 一条命令安装
 
 ## 适用场景
 
-- 为新项目从一个已验证过的 prompt 起步生成网站
-- 对比不同 AI 模型在同一前端 prompt 下的产出差异
-- 查找可复用的 React/Tailwind 组件与动效素材
+- 想用 AI 快速生成落地页或 SaaS 站点时找现成提示词起点
+- 对比不同模型对同一前端提示词的产出差异
+- 需要可复用的 shadcn UI 组件和动效素材
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`提示工程` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ea94f4db269b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5c18ddf64439` · [字段定义](../../DATASET.md)*

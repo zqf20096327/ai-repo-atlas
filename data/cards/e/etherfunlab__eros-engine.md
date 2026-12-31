@@ -1,10 +1,10 @@
 # etherfunlab/eros-engine
 
-⭐ 81 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/etherfunlab/eros-engine) · [官网](https://eros.etherfun.xyz) · 个人维护 · 中文 README
+⭐ 81 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/etherfunlab/eros-engine) · [官网](https://eros.etherfun.xyz) · 组织维护 · 中文 README
 
-**面向 AI 陪伴产品的 Rust 有状态引擎：持久记忆与关系状态**
+**给 AI 陪伴类产品提供记忆、关系状态与决策引擎**
 
-用 Rust 编写的 AI 陪伴引擎，分四个 crate（core/llm/store/HTTP server）：核心是双层记忆（共享层+每段关系私有层）、六维好感度模型（随交互变化并随时间衰减）、人格决策引擎（规则与掷骰决定回应方式，可选 LLM judge），并支持最多 64 人格的群聊、约会活动、语音打断通道、世界模拟等。以 HTTP API 形式运行（SSE 流式），可经 cargo add 嵌入其他 Rust 服务，或用 GHCR Docker 镜像部署；需 Postgres 16+ 与 pgvector。官方 Web 客户端闭源，需自带 UI。
+以 Rust 编写的开源引擎，面向 AI 陪伴产品的有状态核心：提供两层记忆（共享层与每段关系私有层）、六维好感度演化模型、角色决策引擎（规则加可选 LLM judge）、完整聊天路径（SSE 流式、图像理解与生成、多模型路由与回退）、支持打断的语音回合、群聊（最多 64 个角色）以及约会与生活事件系统。以三个库 crate（core/store/llm）加 HTTP 服务形式提供，服务端经 Docker 镜像分发；需 Postgres 16+ 与 pgvector，OpenRouter key 在启动时必需，官方 Web 客户端闭源需自备 UI。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 双层记忆：共享层 + 每段关系私有层，跨会话持久
-- 六维好感度模型：分级写入、时间衰减、影响语气与是否回复
-- 人格决策引擎（PDE）+ 可选 LLM judge，生成前决定回合走向
-- 完整聊天路径：SSE 流式、图像理解/生成、按任务选模、多 provider 路由
+- 两层记忆与按日期归档的剧情/日记，纪念日召回
+- 六维好感度模型带分级写入与时间衰减，影响回复与否
+- 完整聊天路径：SSE 流式、图像请求、按任务选模型与回退、调用审计
+- 支持 BYOK（终端用户自带端点与 key）与 BYOC（请求携带密封角色卡）
 
 ## 适用场景
 
-- 为陪伴/角色聊天类产品提供有状态后端核心
-- 构建需要长期记忆与关系演进的角色应用
-- 多人格群聊与世界模拟等场景的后端引擎
+- 为陪伴/角色聊天类产品提供持久记忆与关系状态后端
+- 构建日记、教练、导师等长期认识同一用户的应用
+- 自备 UI 接入 SSE 聊天与语音打断通道
 
 ## 场景标签
 
-`Agent 记忆` `Agent 框架` · 领域:Agent 开发
+`模型网关` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `02f8d7726e8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b73fddc8c572` · [字段定义](../../DATASET.md)*

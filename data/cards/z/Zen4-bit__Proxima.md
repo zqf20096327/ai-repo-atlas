@@ -2,9 +2,9 @@
 
 ⭐ 1,237 · JavaScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/Zen4-bit/Proxima) · [官网](https://www.proximamcp.in/) · 个人维护
 
-**将网页版 AI 会话接入本地 MCP 服务器的开发网关**
+**把网页版 AI 会话接入编码工具的本地 MCP 网关**
 
-本地桌面网关（127.0.0.1），把 ChatGPT、Claude、Gemini、Perplexity 的登录浏览器会话转换为标准 MCP 端点，供 Cursor、VS Code、Windsurf、Claude Desktop 等开发工具调用，无需 API key；另提供 BYOK 模式接入多家 API 与 Ollama/LM Studio 本地模型。附带 Python agent，支持自愈调试循环、CDP 浏览器控制、动态技能生成，并用四个 SQLite 库维护跨会话记忆。许可证为 Non-Commercial，Session 模式自动浏览器会话可能超出部分服务商服务条款。
+本地桌面网关（Electron），通过浏览器登录会话或 BYOK 密钥将 ChatGPT、Claude、Gemini、Perplexity 及本地模型作为统一 MCP 端点（127.0.0.1）接入 Cursor、VS Code、Windsurf、Claude Desktop。会话模式复用浏览器 cookies，无需 API key（README 提示可能超出服务商 ToS）；另带自托管 Python agent，可读写文件、运行终端与 Python、控制浏览器与桌面应用，支持分类权限控制与本地 SQLite 记忆。许可证为 Non-Commercial。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Session Routing 复用已登录浏览器会话，无需 API key
-- BYOK 模式支持 OpenAI、Anthropic、DeepSeek、Groq、OpenRouter 等多服务商
-- Python agent 具备自愈调试、CDP 浏览器控制与动态技能生成
-- 四个本地 SQLite 库提供跨会话记忆与技能管理
+- Session Routing：复用浏览器登录会话，无需 API key
+- BYOK 模式支持 OpenAI/Anthropic/Google/DeepSeek/Groq/xAI 等 11 家及 Ollama、LM Studio 本地后端
+- Python agent 提供文件、终端、浏览器、桌面控制及分类权限管理
+- 本地记忆系统：facts/lessons/skills/learned fixes/代码索引
 
 ## 适用场景
 
-- 不购买 API 订阅，让 Cursor 通过 MCP 调用网页版模型
-- 用本地 Ollama 模型为编辑器 agent 提供推理后端
-- 让 Python agent 自动修 bug 并跑通测试
-- 在开发工具中统一接入多家模型服务
+- 让 Cursor 等编辑器调用已登录的网页版模型会话
+- 统一多个 AI 订阅账号为单一本地端点
+- 通过 MCP 链接让 ChatGPT/Claude 操作本地文件与终端
 
 ## 场景标签
 
@@ -38,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7: **Run frontier LLMs directly inside Cursor, VS Code, Windsurf, or Claude Desktop using free browser login sessions o
 > L39: Proxima serves as a local development gateway that centralizes and runs all your AI models together on `127.0.0.1`.
+> L93: Proxima Agent lets **ChatGPT, Claude, Gemini or any other MCP client work on your own computer**. Turn it on in the
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `81f89f0144e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `51153e98b889` · [字段定义](../../DATASET.md)*

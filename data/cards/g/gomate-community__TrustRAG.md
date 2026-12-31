@@ -2,16 +2,16 @@
 
 ⭐ 1,288 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/gomate-community/TrustRAG) · [官网](https://gomate-community.github.io/TrustRAG) · 组织维护 · 中文 README
 
-**模块化可配置的 RAG 框架，供开发者构建检索问答应用**
+**可配置模块化 RAG 框架：检索增强问答与深度搜索**
 
-TrustRAG 是一个可配置、模块化的检索增强生成（RAG）框架，定位为可靠输入、可信输出。框架覆盖文档解析与分块（txt/docx/ppt/excel/html/pdf/md）、混合检索（BM25+向量稠密检索）、多种重排方法（BGE 重排器、pointwise/pairwise/setwise LLM 重排）与答案引用生成。组件可按配置文件与环境变量注入替换，另提供 DeepResearch 递归检索流程与 Gradio 风格 Web 应用（127.0.0.1:7860）。由中科院网络数据科学实验室 GoMate 团队开发，支持 pip 与源码安装。
+面向检索增强问答场景的 Python 框架，以高可配置与模块化为核心：文档解析支持 text/docx/ppt/excel/html/pdf/md 多格式，提供 BM25+向量混合检索、索引构建与持久化、多种重排策略（BGE、pointwise/pairwise/setwise 等 LLM 重排）、引用生成与生成器配置。2025 年起加入 Deep Search/DeepResearch 功能，通过子查询拆解、递归迭代与动作判定（answer/reflect/search/read/coding）生成研究报告。支持 pip/源码安装与 Docker 部署，配置经环境变量与 JSON 文件解析。由中科院网络数据科学与技术重点实验室 GoMate 团队完成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,25 +20,27 @@ TrustRAG 是一个可配置、模块化的检索增强生成（RAG）框架，�
 
 ## 能力要点
 
-- 模块化 RAG 流水线：解析/分块/混合检索/重排/生成可配置替换
-- 多种 LLM 重排实现：pointwise、pairwise、setwise 及 BGE 重排
-- DeepResearch 递归搜索：意图理解、预算/深度控制、五种动作类型
-- 配置驱动：config 文件+环境变量解析模型、端点与密钥
+- BM25 与稠密向量混合检索，支持索引构建、增量添加与存储加载
+- 多种 LLM 重排实现：BGE、pointwise、pairwise（allpair/bubblesort）、setwise
+- DeepResearch 递归搜索流程：子查询拆解、token/深度预算控制、动作判定
+- 配置驱动：defaults→config 文件→TRUSTRAG_ 环境变量三级解析
 
 ## 适用场景
 
-- 为自有语料搭建检索问答应用
-- 构建带引用来源的研究报告生成流程
-- 对比不同 LLM 重排策略在检索场景的效果
+- 搭建企业内部文档的检索问答应用
+- 基于 DeepSearch 生成深度研究报告
+- 自定义检索/重排/生成组件的 RAG 实验
+- 解析多格式文档并构建向量索引
 
 ## 场景标签
 
-`RAG` `文档解析` · 领域:知识与检索
+`RAG` `文档解析` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L14: TrustRAG is a configurable and modular Retrieval-Augmented Generation (RAG) framework designed to provide **reliabl
 > L16: The core design of TrustRAG lies in its **high configurability and modularity**, allowing users to flexibly adjust 
+> L169: Below is a reference configuration for a hybrid retriever `HybridRetriever`, where `HybridRetrieverConfig` is comp
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `53d9d1031f58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `139f28284b48` · [字段定义](../../DATASET.md)*

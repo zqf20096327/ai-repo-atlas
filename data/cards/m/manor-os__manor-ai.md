@@ -1,10 +1,10 @@
 # manor-os/manor-ai
 
-⭐ 138 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/manor-os/manor-ai) · [官网](https://manorai.xyz) · 组织维护
+⭐ 138 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/manor-os/manor-ai) · [官网](https://manorai.xyz) · 组织维护 · 中文 README
 
-**给团队的自托管 AI 工作区：智能体在自有文档与工具上执行任务**
+**给团队的自托管 AI 工作台：让 agent 在自有文档与工具上受治理地运行**
 
-一个自托管的 AI 工作区平台，围绕 workspace 组织人员、智能体、文档、任务、目标、工具与凭证；智能体通过工具调用循环、模型路由、技能与工作区上下文执行任务，敏感操作在触及外部系统前经过人工审批门控（HITL），并留有任务状态、证据与审计日志。技术栈含 FastAPI、Celery、PostgreSQL+pgvector、Redis、MinIO 与沙箱执行服务。模型密钥由部署方自配（BYOK），通过 Docker Compose 运行；托管云与商业部署不含在本仓库内。
+自托管的 AI 工作区平台，将聊天、文档、目标、任务、知识、报告、agent 与设置整合到一个运行时中。agent 通过工具调用循环、技能绑定与工作区上下文执行任务，敏感操作经人工审批门暂停。知识检索基于 PostgreSQL + pgvector，文件存储用 MinIO，后台任务由 Celery worker 执行。采用 BYOK 模式，模型密钥配置在用户自己的部署中；通过 Docker Compose 部署整套栈。许可为 Sustainable Use License，托管云与商业部署独立于本仓库。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 智能体工具调用循环与模型路由，任务产出状态、证据与审计日志
-- HITL 治理：审批/拒绝策略在智能体影响外部系统前暂停动作
-- BYOK 模型密钥保留在用户自己的部署内，无需托管模型代理
-- Docker Compose 一栈部署：Web UI、FastAPI API、Celery worker、PostgreSQL/pgvector、MinIO 与沙箱
+- 人工审批门（HITL）与作用域工具、审计日志组成的治理机制
+- BYOK 模型接入：密钥留在自有部署，无需托管模型代理
+- pgvector 知识检索 + MinIO 对象存储 + 沙箱隔离执行
+- FastAPI API 运行时与 React Web UI、Celery worker 构成的完整栈
 
 ## 适用场景
 
-- 团队在自有基础设施内让智能体处理文档与任务
-- 自动化流程需要人工审批门控与审计留痕
-- 将上传文档建立 pgvector 检索的工作区知识库
-- 通过 webhook/OAuth/MCP 把智能体接入既有系统
+- 团队在自有基础设施上运行 agent 处理内部文档与任务
+- 自动化流程需要敏感操作经人工审批后才执行
+- 以 CRM、多用户与 Entity 隔离方式向客户提供同实例服务
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`多智能体` `工作流自动化` `RAG` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L49: Manor AI brings the core surfaces of an AI workspace into one runtime: chat,
-> L97: |Agent runtime|Tool-calling loop, model routing, skills, workspace context, task execution, and evidence logs.|
-> L102: |Operations|Docker Compose stack, health checks, backup guidance, sandbox isolation, configuration docs, and upgra
+> L99: |Agent runtime|Tool-calling loop, model routing, skills, workspace context, task execution, and evidence logs.|
+> L100: |BYOK model access|Provider keys are configured in your deployment; Manor AI does not require a hosted model proxy
+> L139: |API runtime|FastAPI service with auth, RBAC, audit logging, OpenAPI docs, and workspace APIs.|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `abfd3df6b789` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2cbb0c19ac3b` · [字段定义](../../DATASET.md)*

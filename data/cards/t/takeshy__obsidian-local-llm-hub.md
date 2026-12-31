@@ -2,9 +2,9 @@
 
 ⭐ 104 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/takeshy/obsidian-local-llm-hub) · 个人维护
 
-**Obsidian 本地 LLM 插件：全离线聊天、RAG、MCP 与工作流自动化**
+**Obsidian 本地 LLM 插件：无云依赖的笔记 AI 中心**
 
-面向受企业安全策略限制、无法使用云端 API 的 Obsidian 用户的本地 AI 插件：以本地 LLM 服务器（Ollama/LM Studio/vLLM/AnythingLLM）为后端，提供流式聊天、Vault 笔记工具（function calling）、RAG 索引与检索、MCP 服务器接入（本地 stdio 子进程）、自然语言生成工作流与技能（plan→generate→review 流程）、可视化节点编辑器（25 种节点）、事件触发器与执行历史。聊天记录存为 Vault Markdown，加密在本地完成；无云端依赖。
+Obsidian 插件，将 LLM 对话、RAG、MCP 服务器集成与工作流自动化完全运行在本地：聊天历史存于 vault Markdown、RAG 索引为本地嵌入、LLM 请求仅发往 localhost。提供自然语言生成/修改工作流的 AI 流程（plan→generate→review）、25 类节点可视化编辑器、事件触发器，以及语音朗读、听写与 Vault 工具（function calling）读写笔记。面向安全策略禁止云端 API 的企业用户与注重隐私的 Obsidian 用户。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- AI 以自然语言生成与修改工作流/技能，含 plan-review 循环与 YAML 解析错误自动重试
-- 25 种节点类型的可视化工作流编辑器，支持事件触发与快捷键
-- Vault 工具（function calling）：读写笔记、搜索、执行 JavaScript 等 14 个函数
-- RAG 索引本地嵌入，支持 rag-sync 节点启动时自动同步
+- 工作流自动化：自然语言生成、plan→review 流程与 25 类节点可视化编辑
+- 本地 RAG 索引与 rag-sync 节点，启动时自动同步
+- Vault 工具（function calling）：read_note/create_note/search_notes 等 15 个操作
+- 语音朗读、听写发送与 speech-popup 语音对话集成
 
 ## 适用场景
 
-- 在公司环境内使用完全本地的 AI 笔记助手与聊天
-- 用自然语言把重复性笔记操作固化成自动化工作流
-- 对个人 Vault 笔记做本地检索问答（RAG）
-- 接入本地 MCP 服务器扩展插件能力
+- 在公司禁用云端 API 的环境下使用 AI 笔记自动化
+- 让本地模型通过 function calling 读写和检索 vault 笔记
+- 用事件触发器在启动时自动同步 RAG 索引
+- 通过语音与本地 LLM 进行免手操对话
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: Local LLM Hub brings the full power of Gemini Helper's workflow automation, RAG, MCP integration, and agent skills t
+> L17: |LLM requests|`localhost` only (Ollama / LM Studio / vLLM / AnythingLLM)|
 > L125: ## AI Chat
-> L157: ### Vault Tools (Function Calling)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `003114e34fa0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `a28ede1a310a` · [字段定义](../../DATASET.md)*

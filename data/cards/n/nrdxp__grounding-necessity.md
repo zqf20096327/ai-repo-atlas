@@ -2,9 +2,9 @@
 
 ⭐ 79 · Lean · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/nrdxp/grounding-necessity) · 个人维护
 
-**面向 AI 安全研究者的信息论边界 Lean 4 机器检验论文库**
+**面向 AI 安全研究者的信息论对齐形式化论文与 Lean 4 证明库**
 
-包含两篇伴随论文及其独立的 Lean 4 形式化库：第一篇《Grounding Necessity》建立
+仓库收录两篇伴随论文及其 Lean 4 机器验证库：《Grounding Necessity》建立封闭计算对未观测现实新增信息为零、外部通道增益至多 +b 位的加性守恒界；《Routing Compression》在有限容量瓶颈下建立乘性路由杠杆定律，并附 PyTorch 合成实验验证。定义全部基于有限类型，无测度论依赖，零 sorry、零自定义公理，面向 AI 对齐与形式化验证研究者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 39 个主定理、349 个声明的机器检验库（零 sorry、零自定义公理）
-- 伴随论文提供合成 PyTorch 实验验证可证伪预测
-- 定义限定于有限类型上的信息论，不依赖测度论
-- 包含审计门控的 Audit 模块对声明进行核验
+- 39+32 个头条定理、546 个经审计声明，Lean 4 机器验证
+- 零 sorry、零自定义公信，仅依赖标准公理
+- 覆盖守恒界的完整证明与可复现 PyTorch 验证实验
+- 全部定义限定在有限类型上，无测度论/ENNReal 依赖
 
 ## 适用场景
 
-- 研究闭式计算与外部信息通道的信息论边界
-- 为 AI 对齐治理论证寻找可机器检验的形式化基础
-- 查阅基于数据处理不等式的可证伪模型预测
+- 研究封闭计算与外部接地通道的信息论界限
+- 在对齐论证中引用机器验证的形式化结果
+- 复现或扩展有限信息论的 Lean 4 形式化
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9: This repository contains two companion papers and their independent, audit-gated Lean 4 libraries (built on one shar
+> L11: 1. **Paper 1 — *Grounding Necessity*:** **grounding-necessity.pdf** (Quarto source: docs/paper.qmd; Lean 4: `Ground
 > L18: This repository grew out of intuitions about alignment and "AI" systems that kept surfacing during my work on facto
-> L67: All definitions live over `[Fintype α]` and `ℝ` (no `MeasureTheory`, no `Convex`, no `ENNReal`), verified in Lean `
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a447d8071b9f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e84c69573186` · [字段定义](../../DATASET.md)*

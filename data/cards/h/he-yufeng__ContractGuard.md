@@ -1,10 +1,10 @@
 # he-yufeng/ContractGuard
 
-⭐ 156 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/he-yufeng/ContractGuard) · 个人维护 · 中文 README
+⭐ 156 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/he-yufeng/ContractGuard) · 个人维护
 
-**面向普通人的合同风险扫描 CLI：上传合同输出红旗条款**
+**上传合同即输出红旗条款与解释的 CLI AI agent**
 
-命令行形式的合同分析 agent：读取 PDF/DOCX/RTF/TXT/MD 文档，自动检测合同类型（租约、NDA、雇佣、SaaS 条款等 7 类），调用 LLM 逐条审查并将发现归类为红旗、警告、已有保护与缺失保护，生成 A+ 到 F 的公平性评分。另设确定性法条清单与 LLM 并行运行，支持 cn 与 us-ca 两个法域，逐项返回 violation/ok/unknown。输出为终端 Rich 报告，可导出 Markdown/JSON/HTML；--json 适配 CI/CD。README 声明这是教育工具而非法律建议。
+命令行工具：读取 PDF/DOCX/RTF/TXT/MD 合同文本，用 LLM 自动识别合同类型并逐条审查，将结果分为红旗、警告、保护条款、缺失保护四类，并生成 A+ 到 F 的公平性评分。同时运行确定性的法条核对清单，支持中国与美国加州两类辖区。默认走 OpenAI 兼容 API，可配置 OpenRouter、OpenAI、Ollama 本地模型等。MIT 许可，Python 3.10+，README 明确声明不构成法律意见。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- LLM 分析结果按 Pydantic 结构化输出，含公平性评分（A+ 至 F）
-- 确定性法条清单与 LLM 并行校验，支持 cn 与 us-ca 法域，缺失或无法判定时如实返回 unknown
-- 支持任意 OpenAI 兼容 API，含 Ollama 本地模型路径
-- DOCX 解析保留修订痕迹为 [deleted:]/[inserted:] 标记
+- 四类分级（红旗/警告/保护/缺失保护）加公平性评分输出
+- 确定性法条核对清单与 LLM 并行，--jurisdiction 支持 cn/us-ca
+- PDF/DOCX/RTF/TXT/MD 多格式解析，DOCX 保留修订痕迹
+- --json 输出 Pydantic 结构化结果，退出码可用于 CI/CD
 
 ## 适用场景
 
-- 签约前扫描租房合同、NDA、雇佣协议中的风险条款
-- 在 CI/CD 中用 --json 对合同做批量结构化分析
-- 用本地 Ollama 模型分析涉隐私的合同文件
+- 签租约或劳动合同前快速查看红旗条款
+- 用本地 Ollama 模型审查涉隐私合同
+- CI/CD 中对合同做结构化批量扫描
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f5a3b45ab853` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `976d5539b6cf` · [字段定义](../../DATASET.md)*

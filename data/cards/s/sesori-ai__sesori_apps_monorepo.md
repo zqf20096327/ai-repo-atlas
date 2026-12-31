@@ -2,9 +2,9 @@
 
 ⭐ 149 · Dart · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/sesori-ai/sesori_apps_monorepo) · [官网](https://sesori.com) · 组织维护
 
-**让开发者在手机上监控与应答本地 AI 编码代理的移动应用**
+**在电脑上通过一个聊天入口编排运行多个 AI 编码 agent 的工具**
 
-Sesori 由手机应用（iOS/Android）、桌面端 Bridge CLI 与中继服务器组成：Bridge 在笔记本上与各 AI 编码代理并行运行，通过 WebSocket 连接中继，手机与电脑经 X25519 密钥交换后用 XChaCha20-Poly1305 端到端加密通信，中继只路由不透明的二进制帧。用户可在手机上浏览项目与会话、回答代理提问、批准步骤、停止或重启任务、接收实时通知，并支持语音或键盘输入。代码、提示与响应保留在本机。Bridge 采用 FSL-1.1-ALv2 源码可用许可。
+Sesori 是一个 agent 编排工具：用户在一个聊天窗口发出指令，它在自己的电脑上创建并管理多个 AI agent，agent 运行于用户已安装或由 Bridge 安装的编码助手（Claude Code、Codex、OpenCode 等）。核心机制包括统一收件箱、定时任务与日历、自动 check-in 推进、PR 跟踪、MCP 服务器共享，手机与电脑经端到端加密中继通信。需要所选 AI 工具的账户或订阅；Sesori 本身免费，Bridge 与客户端协议为 source-available（FSL-1.1-ALv2）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Sesori 由手机应用（iOS/Android）、桌面端 Bridge CLI 与中继服务�
 
 ## 能力要点
 
-- 对 OpenCode、Codex CLI、Claude Code、Cursor、GitHub Copilot CLI 等 12 个编码代理的集成，多数经 ACP 协议
-- X25519 密钥交换 + XChaCha20-Poly1305 端到端加密，中继只见密文帧
-- 手机端可批准步骤、停止/重启任务并接收实时通知
-- 本地优先：代码、提示与响应保留在用户机器上
+- 一个聊天入口创建、暂停、恢复多个 agent，各含独立任务清单与技能
+- 支持 12 种编码助手接入（ACP/原生协议），可同时运行多个
+- 手机与电脑间 X25519 + XChaCha20-Poly1305 端到端加密中继
+- MCP 服务器配置一次，全部 agent 共用
 
 ## 适用场景
 
-- 离开电脑后仍能在手机上应答编码代理的提问并批准其操作
-- 长时间运行的代理任务完成时通过推送获知
-- 在手机上查看和管理多个助手的项目会话
+- 从手机查看和回复电脑上 agent 的提问与待办
+- 让多个编码 agent 同时处理不同开发任务并跟踪 PR
+- 按日程或检查结果自动运行周期性工作
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7:  Sesori is the mobile cockpit for your AI coding sessions — Claude Code, OpenAI Codex CLI, Cursor, GitHub Copilot CL
-> L92: A lightweight Bridge runs on your laptop alongside your AI coding assistant. It connects to a relay server over Web
-> L117: |Assistant|Integration|
+> L5:  A team of AI agents on your computer, run through one chat.
+> L8:  It runs on Claude Code, Codex, OpenCode and more, on your own computer. Use it from desktop, iPhone and Android.
+> L95: Sesori and its agents run on your computer, on the AI tools you choose. The Bridge connects them to your phone. The
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9afa7d22a3fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9084a5845f20` · [字段定义](../../DATASET.md)*

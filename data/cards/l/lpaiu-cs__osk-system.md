@@ -2,9 +2,9 @@
 
 ⭐ 169 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lpaiu-cs/osk-system) · 个人维护 · 中文 README
 
-**为 AI agent 提供本地 Markdown 文件形式的溯源记忆系统**
+**为 AI agent 提供本地 Markdown 记忆库，支持溯源与决策重审**
 
-以 MCP 工具形式为 AI agent 提供基于本地 Markdown 文件的记忆系统：通过 hooks 捕获对话，由后台会话（每九条回答触发一次）提炼为带来源链接的笔记，组织为 Scope/Domain/Person 三个知识空间，并用 derived-from 链接在源内容变化时标记待复核的决策。笔记兼容 Obsidian 与 Git。运行要求 Python 3.11+ 与 Git，检索默认使用本地 BM25 索引。提供 v7.2.1 安装 ZIP，并附宪法/细则/引擎规范等治理文档。
+基于 MCP 的 agent 记忆系统：通过 hooks 捕获对话位置与哈希，由后台 fork 会话每九条回答复核一次对话，蒸馏出带来源的 Markdown 笔记，存入本地 vault（兼容 Obsidian 与 Git）。笔记用 derived-from 链接决策与依据，来源变更时自动标记需重审的决策。知识组织为 Scope/Domain/Person 三个空间，治理规则（宪法/细则/引擎规范）独立存放于 _governance/。要求 Python 3.11+ 与 Git；默认 BM25 检索，可加 Ollama + bge-m3 语义检索。作者自述处于 public beta，日常仅在 Windows 11 使用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 对话经捕获—提炼—连接—召回—复核流程转为带来源的 Markdown 笔记
-- 每九条回答触发后台 fork 会话评审，部分环境支持父级 KV-cache 继承
-- 兼容 Obsidian 图谱与 Git，支持文件夹保护与变更审批/回滚
-- 默认 BM25 本地检索，可选 Ollama + bge-m3 语义检索
+- hooks 捕获 + 后台 fork 会话定期复核对话并蒸馏笔记
+- 笔记与来源以 derived-from 链接，来源变更触发决策重审标记
+- 本地 Markdown vault，兼容 Obsidian 图谱与 Git 历史
+- 按 agent 环境给出 A/B/C 分级的复核支持矩阵
 
 ## 适用场景
 
-- 让 Claude Code/Codex CLI 等 agent 跨会话保留项目决策及其依据
-- 用 Obsidian 查看 agent 积累的知识图谱
-- 多设备间通过私有 Git 远程同步 agent 记忆
+- 让 Claude Code/Codex 等 agent 跨会话保留项目决策及其原因
+- 在 Obsidian 中浏览和维护 agent 积累的项目知识图谱
+- 上游资料变动后回顾哪些旧决策需要重新评估
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L6:  A local Markdown memory for your agents. Conversations become linked notes with sources, ready for the next time yo
-> L156: OSK requires Python 3.11 or later and Git. Search uses a local BM25 index by default. You can add semantic search 
-> L143: OSK counts each conversation separately. Short chats do not add up to nine answers. A review may find nothing wort
+> L3:  osk-system — Let your sessions grow into knowledge.
+> L9:  Model Context Protocol
+> L80: 1. **Capture** — Hooks record the location and hash of each exchange. The full transcript stays in the original app
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `92b82d5ec9fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ab147a300abb` · [字段定义](../../DATASET.md)*

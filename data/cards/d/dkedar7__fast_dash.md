@@ -2,15 +2,15 @@
 
 ⭐ 130 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dkedar7/fast_dash) · [官网](https://docs.fastdash.app) · 个人维护
 
-**把 Python 函数一键变成交互式 Web 应用的框架**
+**一个装饰器把 Python 函数变为 Web 应用，支持聊天与 MCP**
 
-Fast Dash 通过装饰器读取 Python 函数签名，按类型提示与默认值自动选择 UI 组件，生成并运行 Plotly Dash 应用，无需编写前端与回调。支持 chat=True 构建流式聊天应用（不带内置 LLM 提供商）、多函数标签页、多步骤向导、级联输入与 ASCII 布局。可开启 MCP 服务器让 Claude Code、Cursor 等 agent 检查并驱动应用界面。默认后端为 Flask，可选切换 FastAPI ASGI 后端以获得 WebSocket 推送。
+Fast Dash 通过检查 Python 函数签名，按类型提示和默认值选择 UI 组件，并将函数体作为回调构建 Plotly Dash 应用。支持传 chat=True 生成流式聊天界面（不内置 LLM 提供商），可接入 chat 模型自动构建 LangChain 助手并调用 agent_toolkit 提供的工具；传 mcp_server=True 后同一端口同时提供 Web UI 与 MCP 服务器，供 MCP 客户端检查和驱动应用。提供组件覆盖表、Mosaic 布局、级联输入、多函数标签页与多步骤流水线等模式。以 pip 包分发，MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@ Fast Dash 通过装饰器读取 Python 函数签名，按类型提示与默认�
 
 ## 能力要点
 
-- @fastdash 装饰器从函数签名与类型提示自动生成 UI 组件并启动 Dash 服务
-- chat=True 支持流式聊天应用，可接受 LangGraph 图或聊天模型实例
-- mcp_server=True 使应用同时提供 web UI 与 MCP 服务器（同端口）
-- 提供类型提示→组件映射表与 Text/Upload/Graph 等内置组件
+- 函数签名与类型提示自动映射为 UI 组件（约 20 种输入/输出组件）
+- chat=True 生成流式聊天界面，不内置 LLM 提供商
+- mcp_server=True 使应用可被 Claude Code、Cursor 等 MCP 客户端驱动
+- 支持多函数标签页与多步骤流水线（steps=）
 
 ## 适用场景
 
-- 把已有的 Python 函数快速部署为可分享的 Web 应用
-- 为自己的应用挂接一个可读取并操作界面的 AI agent
-- 构建带多步骤流程的数据分析或演示工具
+- 把数据分析函数快速包装成可分享的 Web 应用
+- 为已有函数或仪表盘添加 AI 助手并让助手操作应用
+- 让 MCP 客户端以编程方式检查和驱动数据应用
 
 ## 场景标签
 
- · 领域:开发者工具/应用框架
+ · 领域:开发者工具/Web 应用框架
 
 ## 证据(README 行号)
 
 > L31: Fast Dash inspects your Python function's signature, picks UI components from the type hints and default values, an
-> L265: ## Drive your app from an AI agent (MCP)
-> L57: Pass `chat=True` and your callback becomes a streaming chat app — a composer, a
+> L269: Pass `mcp_server=True` and your app serves a web UI **and** an MCP server — built on Dash's native MCP (Dash ≥ 4.3
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e1231370391b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1a45c2a5930a` · [字段定义](../../DATASET.md)*

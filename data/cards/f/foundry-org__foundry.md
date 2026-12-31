@@ -2,9 +2,9 @@
 
 ⭐ 79 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/foundry-org/foundry) · [官网](https://arxiv.org/abs/2604.06664) · 组织维护
 
-**为 LLM 推理引擎提供 CUDA 图磁盘持久化以加速冷启动**
+**为 LLM 推理引擎提供 CUDA 图快照持久化与秒级冷启动**
 
-Foundry 通过模板化上下文物化将已捕获的 CUDA 图结构及其执行上下文持久化到磁盘：拦截 CUDA driver 调用，强制确定性内存布局并序列化 kernel 二进制，使 LOAD 时可按图拓扑模板重建状态、无需预热即可数秒内启动。面向 LLM serving 引擎用户，通过 SGLang/vLLM/TensorRT-LLM 的集成使用而非直接调用 API；SGLang 适配已进入上游，vLLM 集成为实验性，TensorRT-LLM 尚未验证。要求 Linux x86_64、CUDA 12.0+ 驱动与 torch>=2.14。
+Foundry 通过模板化上下文物化将捕获的 CUDA 图结构及其执行上下文持久化到磁盘：拦截 CUDA 驱动调用强制确定性内存布局，序列化内核二进制，加载时重建驱动侧状态，使服务引擎跳过预热在数秒内启动。以 Python 包 foundry-core 发布，通过 SGLang/vLLM 等推理引擎集成使用；SGLang 适配器已进入上游并以 sglang[foundry] 可选依赖形式提供，vLLM 集成为实验性。要求 Linux x86_64、CUDA 12.0+ 驱动与 torch>=2.14。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Foundry 通过模板化上下文物化将已捕获的 CUDA 图结构及其执行
 
 ## 能力要点
 
-- SAVE/LOAD 两阶段：序列化内存布局、模块 fatbin 与图模板归档
-- SGLang 适配进入上游（sglang[foundry] 可选依赖），无需 fork
-- 图按共享拓扑分组存储，成员仅保存 kernel 参数
-- 提供 CRIU 叠加方案进一步缩短启动时间
+- 拦截三类 CUDA 驱动调用，SAVE 序列化、LOAD 重建驱动侧状态
+- 图模板分组存储：同一拓扑共享模板，成员仅存内核参数
+- 已验证引擎集成状态表：SGLang 单卡/DP/TP/EP 全通过，vLLM 实验性
+- 提供 CRIU 搭配路径，启动到 /health 时间从约 60 秒降至约 10 秒
 
 ## 适用场景
 
-- SGLang/vLLM 服务频繁扩缩容时缩短 CUDA 图捕获预热
-- 弹性计算场景下快速拉起 LLM 推理实例
-- 需要重启后快速恢复推理服务吞吐的运维场景
+- LLM 服务实例频繁扩缩容时缩短冷启动时间
+- SGLang 部署中跳过 CUDA 图捕获预热阶段
+- 多 GPU（TP/EP）拓扑下复用已持久化的推理引擎状态
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Foundry 通过模板化上下文物化将已捕获的 CUDA 图结构及其执行
 
 ## 证据(README 行号)
 
-> L8: Foundry is a system that persists CUDA graph states through *template-based context materialization*. It materialize
 > L10: With Foundry, LLM serving engines can directly reload CUDA states from disk and skip the warmup process to start in
-> L38: Foundry ships engine integrations under `python/foundry/integration/`. Per-engine setup instructions live under `re
+> L150: Foundry is used through an inference engine, not by calling its Python API
+> L40: |Engine|Integration code|Documentation|Setup Instructions|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `fd4fd31e6f98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d4e35d8d14f2` · [字段定义](../../DATASET.md)*

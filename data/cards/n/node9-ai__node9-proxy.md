@@ -2,9 +2,9 @@
 
 ⭐ 233 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/node9-ai/node9-proxy) · [官网](https://node9.ai/) · 组织维护
 
-**给 AI coding agent 工具调用加访问控制与审计的安全网关**
+**为 AI agent 的工具调用提供访问控制与审计的安全网关**
 
-node9 以 CLI 形式插入 agent（Claude Code、Codex、Gemini CLI、Cursor、MCP 服务器等）的工具调用链：默认拦截对 ~/.ssh、~/.aws、.env 与私钥的读取，破坏性 git、无 WHERE 的 SQL、curl|bash、越权 sudo 等操作挂起等待人工批准，其余调用放行并写入审计记录。命令经 shell AST 解析防绕过；另提供 GitHub Action 扫描 PR 中的 agent 配置风险、团队级 OWASP Agentic Top 10 报告，并可作为 MCP server 运行。本地保护离线可用，无需账号。
+node9 以三种形态交付：GitHub Action 扫描 PR 中的 agent 配置风险；本机 CLI 挂在 agent 的 hook 前拦截每次工具调用（允许、阻止或等待人工批准）；团队版汇总 OWASP Agentic Top 10 报告。默认阻止读取 ~/.ssh、~/.aws、.env 与私钥，破坏性 git、无 WHERE 的 SQL、curl|bash、未授权 sudo 需人工批准；命令按 shell AST 解析而非文本匹配。支持 MCP server 形态、DLP/PII 检测、egress 白名单、容器沙箱、Python SDK。本地保护无需账户可离线运行。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ node9 以 CLI 形式插入 agent（Claude Code、Codex、Gemini CLI、Cursor、M
 
 ## 能力要点
 
-- 默认拦截凭据文件读取，命令按 shell AST 解析防文本绕过
-- 危险操作挂起，可在对话内或团队看板批准
-- GitHub Action 扫描 PR 中可被利用的 agent 配置
-- 可作 MCP server 暴露状态、审计与策略说明
+- 拦截 agent 每次工具调用：允许、阻止或等待人工批准，决定写入审计记录
+- 按 shell AST 解析命令，阻止对 ~/.ssh、~/.aws、.env 与私钥的读取
+- 支持 12 种 agent 与任意 MCP server，并可作为 MCP server 供 agent 查询状态与策略
+- GitHub Action 扫描每个 PR 中的 agent 配置风险，无需安装与账户
 
 ## 适用场景
 
-- 开发机上限制 Claude Code/Codex 能触碰的文件与命令
-- CI 中扫描 PR 是否植入危险的 agent 配置
-- 团队统一审批各成员机器上 agent 的危险操作
-- 用 posture 分数评估本机被攻陷 agent 的暴露面
+- 防止被入侵的 npm 包驱动机器上的 AI agent 窃取 SSH 密钥与云凭据
+- 团队集中审批 agent 发起的危险操作并留存记录
+- CI 中扫描仓库工作流是否可被外人劫持 agent
+- 约束 agent 对 Postgres/MongoDB/Kubernetes 等服务的操作范围
 
 ## 场景标签
 
-`网络安全` `代码审查` · 领域:编码与开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L2:  Access control for AI agents
 > L20: |**On your machine**|The `node9` CLI sits in front of every tool call your agents make: allowed, blocked, or held f
-> L163: node9 is the gate that stands there. It sits between the agent and every tool it calls, and it
+> L36: Works with **Claude Code · Codex CLI · Antigravity (agy) · GitHub Copilot CLI · Gemini CLI · Grok Build (Cursor) · 
+> L169: node9 is the gate that stands there. It sits between the agent and every tool it calls, and it
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `4937c4197d5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `2f11c5903d80` · [字段定义](../../DATASET.md)*

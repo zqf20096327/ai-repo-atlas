@@ -2,9 +2,9 @@
 
 ⭐ 131 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
 
-**本地优先的多 AI 编码代理工作台：统一终端、记忆与任务分发**
+**本地优先的多编码 Agent 工作台：一人管理多个 CLI 终端**
 
-基于 Tauri 2 + Angular 的桌面工作台，为 8 种编码代理 CLI（Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity、Kimi Code CLI、Amp CLI）各提供项目内终端，并通过 Global Work Center（Ctrl+Shift+K）跨工作区聚合等待输入/审批/失败状态。支持跨代理会话交接、本地项目记忆、本地 MCP 让一个代理操作另一个代理、GitHub Issue 到发布草稿的流转、手机经自建 relay/LAN/VPN 回连，以及配套的 Fleet 多机任务路由。不含模型订阅，需自行安装代理 CLI 与模型访问。
+基于 Tauri 2 与 Angular 22 的桌面工作台，为 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity、Kimi Code CLI、Amp CLI 等编码 Agent 各提供一个项目内终端，提供跨项目的全局工作中心、跨 Agent 项目记忆、会话交接、GitHub Issue 跟踪与手机远程队列。不包含模型订阅，需自行安装并配置 Agent CLI 与模型访问。MIT 许可，无需账号。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 支持 8 种编码代理 CLI，各占一个工作区终端
-- 本地 MCP 服务器让代理以自然语言互相下达任务
-- Global Work Center 跨项目聚合待办、审批与失败状态
-- 手机回连与 Fleet 多机任务路由、难度配额与成本台账
+- 全局 AI 工作中心（Ctrl+ShiftK）汇总各工作区待输入、审批与失败状态
+- 本地 MCP 服务器让一个 Agent 用自然语言操作另一个 Agent 的终端
+- 会话交接：在可用上下文中把对话交给另一个 CLI 与模型
+- 手机经自托管中继/可信 LAN/VPN 回连，排队非交互检查
 
 ## 适用场景
 
-- 同时用多个代理分工实现、测试与代码审查
-- 从手机查看进度、回复审批并下发检查任务
-- 把一个代理的对话连同上下文交接给另一个代理
-- 在多台机器间按模型/账户路由任务并核验提交
+- 一人同时用多个编码 Agent 分工实现、测试与代码评审
+- 在手机上查看进度、回复审批并下发指令
+- 在多个 Agent 之间保存并传递项目决策上下文
 
 ## 场景标签
 
@@ -39,7 +38,8 @@
 ## 证据(README 行号)
 
 > L25: One developer, multiple AI agents, shipping continuously from anywhere. Let Claude Code implement a change while Co
-> L97: 2. Start a new agent terminal in Termexo, or restart an existing one. Claude Code, Codex, OpenCode, Pi Agent, Grok 
+> L102: MCP connects AI to Termexo. **Ask in everyday language; no tool names or code required.** Install and sign in to t
+> L71: 1. **Download the latest stable release**. Choose Windows EXE/MSI, the Mac DMG for Apple Silicon (`aarch64`) or Int
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `523d4c4952c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `40cc4233ba81` · [字段定义](../../DATASET.md)*

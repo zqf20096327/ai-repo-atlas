@@ -2,9 +2,9 @@
 
 ⭐ 198 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/immortal71/openoncology) · [官网](https://www.oncopurpose.com/) · 个人维护
 
-**为测序实验室从肿瘤基因变异匹配排序药物证据**
+**为测序实验室与肿瘤医生匹配肿瘤用药证据的开源工具**
 
-开源的肿瘤药物证据匹配工具：输入肿瘤基因组检测结果（含 VCF），生成排序的候选药物清单与证据注释，并标注缺失信息，供肿瘤医生结合诊断与治疗史复核。定位为研究原型，结果须经肿瘤医生审查。基于 2,505 例 MSK CHORD 患者的回溯基准给出评估指标。技术栈为 Next.js、FastAPI、Celery、PostgreSQL、MinIO 与 Nextflow，通过 Docker Compose 本地运行，提供 Web 界面与 API 文档。
+输入肿瘤突变信息，列出可考虑的药物、每项药物的证据依据与缺失信息，输出须由肿瘤医生复核。面向需要肿瘤学解读支持的测序实验室，以及没有分子肿瘤委员会的医院。研究原型，尚无医院部署；基于 MSK CHORD 2,505 名患者的回顾性基准以预印本形式发布，且该评估使用独立的证据查询运行器，未评估完整应用流程。以 Docker Compose 栈本地运行，含 Web 界面与 API 文档。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 从肿瘤基因组发现生成排序药物清单与证据注释
-- 接受 VCF 等基因组文件输入
-- 内置 2,505 例 MSK CHORD 患者的回溯基准实验
-- 提供 Web 应用与 API 文档
+- 输入基因组变异（含 VCF 文件），生成候选药物与证据标注及缺失信息清单
+- 提供 2,505 例 MSK CHORD 患者的回顾性基准评估数据
+- Web 界面与 API 文档并行提供（localhost:3000 与 :8000/docs）
+- 工作流要求肿瘤医生复核报告
 
 ## 适用场景
 
-- 测序实验室为肿瘤报告获取药物解读支持
-- 无分子肿瘤委员会的医院参考证据排序结果
-- 研究人员复现回溯基准评估
+- 测序实验室为肿瘤样本的突变结果寻找用药证据支持
+- 无分子肿瘤委员会的医院辅助准备临床讨论材料
+- 复现或检查回顾性药物排序基准实验
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:生物信息学/精准肿瘤学
 
 ## 证据(README 行号)
 
-> L9: OpenOncology assembles a ranked drug shortlist and evidence annotations from tumor genomic findings. The initial foc
+> L9: OpenOncology takes a tumor's mutations and lists drugs to consider, with the evidence for each one and what is missi
 > L45: |Patients with a prediction|2,466 / 2,505 (98.4%)|
-> L79: The stack uses Next.js, FastAPI, Celery, PostgreSQL, MinIO and Nextflow. Start with the architecture guide or contr
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0334c92f43e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5e625a4bf259` · [字段定义](../../DATASET.md)*

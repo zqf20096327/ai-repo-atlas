@@ -2,9 +2,9 @@
 
 ⭐ 88 · C# · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Reisenbug/TerraBlind) · 个人维护 · 中文 README
 
-**Terraria 游戏内 AI Agent 框架：理解目标并自主行动**
+**给泰拉瑞亚玩家提供可自然语言指挥的 AI 队友模组**
 
-运行于 tModLoader 的实时游戏 Agent 项目，分三层：LLM Agent 负责查询配方与 Wiki、拆解任务为 DAG、编写 JavaScript 行为脚本并准备恢复逻辑；Jev 决策模型（TypeSafe，可切换 OpenAI Decisions）对 Boss 走位、武器选择等做类型化快速判断；游戏执行层负责感知、导航、挖掘、瞄准与逐帧控制。玩家通过聊天框 /tb 指令给出自然语言目标，宿主按游戏状态验收任务完成。提供预编译 .tmod 下载，源码可自行构建，复杂长任务的稳定性仍在迭代。
+基于 tModLoader 的泰拉瑞亚 AI Agent 框架，以 .tmod 模组分发。玩家用自然语言下达目标，LLM 主模型负责对话、规划并编写 JavaScript 策略脚本（Code as Policies），Decision 模型负责 Boss 走位等快速现场判断，游戏执行层完成感知、导航、采集与战斗。需分别配置 Codex CLI 或兼容 API 与 OpenAI Decisions/TypeSafe Jev，Decision 调用可能单独计费；复杂长任务的稳定性与失败恢复仍在迭代。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Code as Policies：LLM 编写 JavaScript 策略脚本，含任务 DAG、后台动作、事件反应与技能库
-- 慢/快双循环架构：LLM 规划与 Jev 低延迟判断驱动实时逐帧操作
-- 内置 Agent 支持本机 Codex 或 OpenAI 兼容 API 后端
-- 单人世界提供可随存档保存的 Bot 队友
+- LLM 生成 JavaScript 策略脚本，宿主按任务 DAG 依赖与验收结果调度
+- Decision 模型驱动 Boss 走位与现场判断，本地闪避代码独立运行
+- 任务 DAG、后台动作句柄、版本化技能库与失败恢复证据机制
+- 支持多 Bot 分头采矿、钓鱼、建造及模组武器教学
 
 ## 适用场景
 
-- 在 Terraria 中用自然语言下达采集、合成、Boss 战等目标让 Agent 执行
-- 研究实时环境下高层推理与低延迟决策的协作机制
-- 以游戏为环境验证 LLM 规划与任务恢复机制
+- 让 AI 队友自动采矿、钓鱼和搭建场地
+- Boss 战中用自然语言指挥 Bot 走位配合
+- 教 AI 队友使用模组武器参与战斗
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: TerraBlind 是一个以 Terraria 为载体的实时游戏 Agent 项目，运行于 tModLoader。LLM 负责规划、调查和编写行为脚本，Jev 负责快速情境判断，游戏执行层负责感知、寻路、瞄准与逐帧操作。
-> L65: |**LLM Agent**|理解目标、规划和改写策略|查询配方、物品与 Wiki；拆解任务；编写 JavaScript；准备后继和恢复脚本|
-> L118: 2. 在模组配置的“内置 Agent”中选择后端：本机 **Codex**，或支持工具调用的 **OpenAI 兼容 API**。
+> L5: 带上 AI 队友一起玩泰拉瑞亚。你可以让几个 Bot 分头采矿、钓鱼和搭平台，也可以教一个队友用模组武器，在 Boss 战中直接告诉它该往哪边走。
+> L19: **主模型**负责对话、规划和编写行动脚本。默认使用本机已安装并登录的 Codex CLI，也可改用支持工具调用的兼容 API。
+> L57: 模型思考需要时间，游戏世界每一帧都在变化。TerraBlind 探索的是：**如何让耗时的高层推理，驱动连贯、及时、能处理变化的实时行动。**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b3c60f34a272` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5b584b2d98ec` · [字段定义](../../DATASET.md)*

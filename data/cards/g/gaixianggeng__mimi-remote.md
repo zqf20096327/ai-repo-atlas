@@ -1,10 +1,10 @@
 # gaixianggeng/mimi-remote
 
-⭐ 121 · Swift · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/gaixianggeng/mimi-remote) · [官网](https://remote.code89757.com/) · 个人维护 · 中文 README
+⭐ 121 · Swift · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/gaixianggeng/mimi-remote) · [官网](https://remote.code89757.com/) · 组织维护 · 中文 README
 
-**在 iPhone/iPad 上远程控制 Codex、Claude Code 等 agent 会话**
+**用 iPhone/iPad 远程掌控本机 Codex、Claude Code 等 coding agent 会话**
 
-自托管的开源移动端 agent 会话客户端：桌面主机运行 agentd 网关，把本机 Codex、Claude Code、Antigravity、DeepSeek Harness 的会话转为 iPhone/iPad 原生界面，支持实时进度、回答提问、批准/拒绝命令、查看 diff 与多机切换。连接走局域网、Tailscale、自托管 Tailcat 或可选付费 Mimi Relay；无 Mimi 账号，会话留在本机。不运行 agent 本体，仅作为会话客户端。
+由 iOS/iPadOS 客户端与桌面 host（agentd 网关）组成：手机端实时查看 agent 的回复、工具步骤、子代理进度与 diff，回答提问、批准/拒绝命令、排队下一条提示或中断当前回合。支持 Codex、Claude Code、Antigravity、DeepSeek Harness 四种运行时及多主机切换。连接走局域网、Tailscale、自托管 Tailcat 或可选付费 Mimi Relay；无云账户，会话保存在用户自己的电脑上。要求 iOS/iPadOS 18+ 与 macOS 15+/Windows 10/11/Linux 主机。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一个应用接入四个 agent 运行时，多台电脑配对切换
-- 会话内实时回答提问、批准命令、查看 diff 与子代理进度
-- QR 码配对，LAN/Tailscale/Tailcat/Relay 多种连接方式
-- 无云端会话托管，数据留在自己电脑上
+- 一个应用接入四种 agent 运行时（Codex/Claude Code/Antigravity/DeepSeek Harness）
+- 手机端审批命令、回答提问、查看 diff 与子代理进度
+- QR 码配对，多电脑凭证管理，锁屏回合结束通知
+- 局域网/Tailscale/自托管 Tailcat 连接免费，无云账户与会话托管
 
 ## 适用场景
 
-- 离开电脑时跟进 agent 编码任务并批准命令
-- 在 iPad 上以多栏工作区管理多个项目会话
-- 跨网络回到家里的电脑继续未完成的 agent 会话
+- 离开工位时在手机上继续跟进电脑上的编码 agent 会话
+- 在手机上审批或拒绝 agent 提议执行的命令
+- 在 iPad 多栏工作区同时管理多个项目与活跃会话
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L7:  Remote control for Codex , Claude Code , Antigravity , and DeepSeek Harness from your iPhone and iPad. Your Mac, Wi
-> L17: Your agents, projects, and session history all stay on your own computer. Mimi Remote connects over a trusted local
-> L95: Mimi Remote is a session client, not a remote shell, and does not run agents on iOS. Sessions created in Codex Desk
+> L92: `agentd` on your computer authenticates the app and routes requests to the selected runtime. There is no Mimi accou
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `134ed539beb7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a1f9ba59f0a6` · [字段定义](../../DATASET.md)*

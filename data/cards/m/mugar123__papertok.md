@@ -2,9 +2,9 @@
 
 ⭐ 148 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mugar123/papertok) · [官网](https://papertok.app) · 个人维护
 
-**面向研究者的个性化论文发现流：刷feed式读论文**
+**面向研究者与学习者的个性化科学论文推荐阅读流**
 
-PaperTok 是一个可滚动浏览的个性化科学论文feed应用：用户选择学科与主题后，通过 For you 推荐流、快捷搜索（论文/作者/机构/资助项目）、相似论文与引用图谱发现文献，支持关注、点赞、阅读列表、BibTeX/RIS 导出与 Zotero 对接。在支持全文的论文上可生成三档难度（Beginner/University/Researcher）的 AI 摘要，并对选中文本请求解释；同时提供高亮笔记、周报邮件、大学图书馆访问验证。前端 React+Vite，API 运行于 Cloudflare Worker，认证与用户数据用 Firebase；论文数据来自 arXiv、OpenAlex、PubMed、OpenReview、Hugging Face 等。
+PaperTok 提供可滚动的个性化论文订阅流：用户选择学科领域与主题，系统结合兴趣、关注与阅读互动信号推荐 arXiv、OpenAlex、PubMed、OpenReview 等来源的论文。支持论文/作者/机构/资助项目搜索、引文地图、相似论文、三档阅读水平的 AI 摘要、高亮笔记、BibTeX/RIS 导出、Zotero 连接、大学图书馆访问验证与每周邮件更新。前端 React+Vite，API 跑在 Cloudflare Worker，认证与用户数据用 Firebase；本地运行需 Node 22.18+，模拟器模式另需 firebase-tools 与 Java 21+。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@ PaperTok 是一个可滚动浏览的个性化科学论文feed应用：用户选�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- For you 个性化推荐流与 Following 关注流，覆盖十四个学科
-- 三档阅读级别的 AI 全文改写与选中文本解释（标注为 AI 生成、不替代原文）
-- 引用图谱可视化与相似论文推荐，支持 BibTeX/RIS 导出与 Zotero 推送
-- 大学邮箱验证后经图书馆路径获取全文
+- 聚合 arXiv、OpenAlex、PubMed、OpenReview、Hugging Face 等来源的论文记录
+- 三档阅读水平（Beginner/University/Researcher）的全文 AI 摘要与划选解释
+- 引文地图可视化参考文献与被引论文，可导出 BibTeX/RIS
+- 大学邮箱验证后经图书馆路线获取文章访问
 
 ## 适用场景
 
-- 按兴趣刷feed式发现本领域外的相关论文
-- 为课程、读书会或论文写作整理公开分享的阅读列表
-- 用不同难度级别的 AI 摘要跨领域读懂论文
-- 通过 ORCID/关注追踪引用自己或所关注作者的新论文
+- 按兴趣刷论文流，发现检索不到的相关工作
+- 用不同深度的 AI 摘要跨学科读懂论文
+- 为课程、论文或读书小组构建可分享的阅读清单
+- 连接 Zotero 与大学图书馆简化全文获取
 
 ## 场景标签
 
@@ -40,6 +40,7 @@ PaperTok 是一个可滚动浏览的个性化科学论文feed应用：用户选�
 
 > L81: On the web, **Read article → AI summary** opens an AI adaptation of supported full text when
 > L172: PaperTok brings together records from **arXiv, OpenAlex, PubMed, OpenReview, Hugging Face**
+> L200: Requires **Node 22.18 or later**. The frontend uses React and Vite, the API runs on a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `b5f57f80ac1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b932ed1ea3be` · [字段定义](../../DATASET.md)*

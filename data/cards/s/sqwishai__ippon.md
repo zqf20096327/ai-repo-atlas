@@ -2,9 +2,9 @@
 
 ⭐ 165 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/sqwishai/ippon) · [官网](https://sqwish.ai/blog/ippon) · 组织维护
 
-**Mac 本地决策模型推理运行时：低延迟判定文本/音频/图像**
+**Mac 本地决策模型运行时：毫秒级判断文本/图像/音视频**
 
-面向 Apple silicon Mac 的本地决策模型运行时，对文本、图像、音频、视频输出判定结果（yes/no 概率、选项概率、评分），提供 CLI（ippon decide）、Python 库（ippon.Decider）与 HTTP 服务（ippon serve）三种使用方式，兼容多组决策 API 端点。通过答案缓存与批量提问为 agent 工作流服务；安装器列出各模型精度与内存适配情况，运行前展示模型许可。要求 macOS 15+ 与 Apple silicon，Python 3.11+，Apache-2.0 许可。
+面向 Apple silicon Mac 的本地推理运行时，运行决策模型：对文本、图像、音频、视频输出是/否概率、选项概率或评分，而非自由生成。设计为 Agent 后端：CLI（ippon decide）、Python SDK（Decider）、HTTP 服务（ippon serve），兼容 OpenAI 结构化输出、TypeSafe System One、Perplexity Decisions、SGLang 等 API 格式，并提供 MCP server 与 Claude Code、Codex、Cursor 等工具的启动命令。数据不出本机，无 PyTorch 与云 API。限制：仅支持 macOS 15+ 的 Apple silicon Mac；模型下载需接受创作者许可。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 同一模型服务多 agent 共享：ippon serve 后台服务与 ippon status 实时监控
-- 提供 MCP server，可接入 Claude Code、Codex、Cursor 等编码 agent
-- 多模态输入：图像、音频、视频、PDF 按模型原生方式读取
-- 本地运行，数据不出 Mac；支持 :q8 8-bit 降内存运行
+- 决策模型本地推理：是/否概率、选项概率、评分三类答案
+- HTTP 服务兼容 OpenAI 结构化输出与多个决策 API 格式
+- MCP server 与 Claude Code/Codex/Cursor 等 Agent 工具集成
+- 多模态输入含图像、音频、视频与 PDF
 
 ## 适用场景
 
-- 让编码 agent 在会话中调用本地模型做批量判定任务
-- 客服/工单文本分类、意图识别等低延迟判定
-- 对图片、音视频、PDF 做本地化内容判定
-- 通过 HTTP 服务替代云端决策 API，保持既有代码不改
+- 为本地 Agent 提供低延迟的判断类推理后端
+- 对工单、评论等文本做分类与判定
+- 本机私有处理图像、音频、视频的判断任务
 
 ## 场景标签
 
-`多模态` `推理引擎` · 领域:感知与多模态
+`推理引擎` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
+> L1: ippon, run decision models on your mac
 > L136: To share one model with every app and agent on your Mac, serve it. In a terminal, `ippon serve kettei-core` prints
-> L216: In your own Python process, `ippon.Decider` runs any model directly via `.decide()`, `.systemone()`, or `.sqwish()
 > L173: To keep it in every session, add ippon's MCP server.
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0c4aad96b643` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `32e7e5e457ea` · [字段定义](../../DATASET.md)*

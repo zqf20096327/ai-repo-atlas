@@ -2,15 +2,15 @@
 
 ⭐ 4,884 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/vinta/pangu.js) · [官网](https://chrome.google.com/webstore/detail/paphcfdffjnbcgkokihcdjliihicmbpd) · 个人维护 · 中文 README
 
-**为中英混排文本自动插入空格的 JS 库与 Chrome 扩展**
+**中英文/数字间自动加空格的 JS 库与 Chrome 扩展**
 
-提供在 CJK 与半形英文、数字、符号之间插入空格的功能，分发形态包括 Chrome 扩展、JavaScript 库（浏览器 ESM/UMD 构建与 Node.js 包）和 CLI。扩展内置 AI Spacing：对正则无法区分的歧义符号（如 +/-）调用 Chrome 内置 Prompt API，在本机运行 Gemini Nano 做语义判断，完全离线。库针对 HTML 网页与纯文本设计，README 明确指出不应用于 Markdown 文档。
+在 CJK 字符与半形英文、数字、符号之间自动插入空格的工具，提供 JavaScript 库（支持浏览器 ESM、Node.js、CLI）、Chrome 扩展及多语言移植版本（pangu.py/pangu.go 等）。Chrome 扩展附带 AI Spacing 功能：正则规则无法区分的语义歧义（如「18+」「-273.15」）交给本机运行的 Gemini Nano 判断，通过 Chrome 内置 Prompt API 离线执行。库本体专为 HTML 网页与纯文本设计，明确不适用于 Markdown。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Chrome 扩展为浏览的每个网页自动插入中英文间空格
-- AI Spacing 使用 Chrome 内置 Prompt API 在本机运行 Gemini Nano，离线执行
-- 提供 pangu/browser 的 DOM-aware 构建（spaceNode/autoSpacePage）与 Node.js、CLI 入口
-- 同一项目另有 pangu.py/go/java 等多语言实现
+- JavaScript 库支持浏览器 DOM 构建、Node.js 与 CLI 三种使用方式
+- Chrome 扩展的 AI Spacing 通过 Prompt API 在本机运行 Gemini Nano，完全离线
+- 另有 pangu.py/pangu.go 等多种官方与社区语言移植
+- 官方支持 Chrome 扩展，社区提供 Safari 扩展
 
 ## 适用场景
 
-- 给网页浏览时的中英混排内容自动加空格
-- 在 Node.js 或浏览器项目中处理纯文本排版
-- 在命令行对文本片段做盘古之白间距处理
+- 给浏览的网页自动在中英文之间加空格
+- 在 Node.js 项目中对纯文本做盘古之白排版
+- 命令行快速对一段文字加空格
 
 ## 场景标签
 
@@ -37,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L9: 如果你跟我一樣，每次看到網頁上的中文字和英文、數字、符號擠在一塊，就會坐立難安，忍不住想在它們之間加個空格。這個 Google Chrome 外掛正是你在網路世界走跳所需要的東西，它會自動替你在網頁中所有的中文字和半形的英文、數字、
 > L59: Regex rules can't distinguish semantic nuances like these, so the extension asks an LLM. It uses Chrome's built-in 
 > L65: Opinionated paranoid text spacing: automatically inserts whitespace between CJK (Chinese, Japanese, Korean) and ANS
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7254b0517817` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `7d2a71759de1` · [字段定义](../../DATASET.md)*

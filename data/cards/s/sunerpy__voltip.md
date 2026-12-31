@@ -2,9 +2,9 @@
 
 ⭐ 185 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/sunerpy/voltip) · [官网](https://voltip.firlab.app/) · 个人维护 · 中文 README
 
-**跨平台按键说话的听写工具：语音转文字并粘贴到光标处**
+**按键说话的跨平台语音听写工具，本地或云端识别**
 
-Voltip 是一款运行于 Windows、Linux、macOS 与 Android 的听写应用：按键开始说话再按键停止，语音经云端或本机模型识别为文字后粘贴到当前焦点应用，并可选由 LLM 清理文本、翻译或由助手改写选中文字。识别支持 OpenAI 兼容端点与多家云服务商，也可本机运行 Qwen3-ASR、SenseVoice 等模型；Android 端可独立使用或经端到端加密配对作为电脑的麦克风与键盘。内置 AI 清理服务于 2027 年 1 月 15 日关闭，之后需自备 AI 服务。
+面向 Windows、Linux、macOS 与 Android 的按住即说话听写应用：按键开始/结束，语音经云端服务商或本机模型识别后粘贴到当前焦点应用；可选 LLM 润色、翻译、语音问答与改写选中文本。支持词典、场景切换、最长两小时录音并导出 SRT 字幕；Android 手机可独立使用或经 QR 配对为电脑的加密麦克风与键盘。提供一键安装脚本、多种安装包与无头命令行接口。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Voltip 是一款运行于 Windows、Linux、macOS 与 Android 的听写应用：
 
 ## 能力要点
 
-- 云端或本机识别：Qwen3-ASR 0.6B/1.7B、MedASR、SenseVoice、Paraformer
-- 可选 LLM 文本清理、翻译、选中文字改写助手与场景化风格
-- 长达两小时的录音转写，可导出 SRT 字幕或纯文本
-- Android 手机经 QR 配对作端到端加密麦克风/键盘，或独立听写
+- 本地识别：Qwen3-ASR 0.6B/1.7B、SenseVoice、Paraformer（transcribe.cpp/sherpa-onnx）
+- 云端识别接入十余家服务商及任意 OpenAI 兼容端点
+- 手机经端到端加密（Opus）配对作为电脑麦克风与键盘
+- 无头 CLI：模型下载、文件转录、列出可用 GPU
 
 ## 适用场景
 
-- 在任意应用里按键说话，把语音直接转成文字粘贴
-- 无网或隐私要求场景下用本机模型离线听写
-- 录制会议或课程长录音并生成要点摘要与字幕
-- 把手机当电脑的无线麦克风和键盘使用
+- 在任意应用中按键口述文字代替打字
+- 离线环境下用本机模型识别且音频不出机
+- 录长音频并导出 SRT 字幕
+- 用手机作电脑的远程麦克风和键盘
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ Voltip 是一款运行于 Windows、Linux、macOS 与 Android 的听写应用：
 ## 证据(README 行号)
 
 > L16: Voltip is a dictation app for Windows, Linux, macOS and Android. On the computer, press a key to
-> L46: - Recognition from a cloud provider or on-device. Cloud: OpenAI, Groq, xAI Grok, Mistral AI,
-> L50:  Qwen3-ASR 0.6B / 1.7B and Google's MedASR for English medical dictation through transcribe.cpp,
+> L54: - Recognition from a cloud provider or on-device. Cloud: OpenAI, Groq, xAI Grok, Mistral AI,
+> L58:  Qwen3-ASR 0.6B / 1.7B and Google's MedASR for English medical dictation through transcribe.cpp,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `fd755834a100` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `d7732898dac3` · [字段定义](../../DATASET.md)*

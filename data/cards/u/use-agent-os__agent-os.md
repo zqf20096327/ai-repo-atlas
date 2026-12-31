@@ -2,9 +2,9 @@
 
 ⭐ 88 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/use-agent-os/agent-os) · [官网](https://useagentos.dev) · 组织维护
 
-**本地优先的加密货币交易 AI agent：链上兑换、跨桥、DCA 与止损**
+**本地优先的开源 AI 交易代理：链上换币/跨链/DCA/止损**
 
-开源、本地优先的交易 agent：持有本地加密保险库中的 EVM 钱包，通过 AgentOS DEX 在 Base 与 Robinhood Chain 上执行兑换、跨链桥、DCA 计划、价格触发与止盈止损，签名在本地完成，服务端不持有密钥。网关按订单阈值、日上限与价格冲击强制护栏，大额订单需人工批准。同时是通用 agent：内置 Pilot Router 分层选模型、20+ LLM 提供商、50+ 技能与 MCP、本地记忆、沙箱与多渠道接入。提供 macOS/Windows 安装包、uv 安装与源码构建。
+开源的加密交易代理，持有本机 EVM 钱包，通过 AgentOS DEX 在 Base 与 Robinhood Chain 上执行 swap、bridge、DCA 计划、价格触发与止盈止损；密钥存于本地加密 vault，网关按订单阈值/日上限/价格冲击等 guardrail 强制限额，大额订单需人工批准。同时是通用 agent：内置 Pilot Router 分级选模型、20+ LLM provider、50+ 技能与 MCP、本地 Markdown 记忆、沙箱隔离、多渠道入口（桌面/CLI/Telegram 等）。费用方面 swap 20 bps、bridge 5 bps，其余功能免费。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 本地加密保险库存放密钥，签名在本地完成
-- 网关强制护栏：订单阈值、日上限、价格冲击需审批
-- Pilot Router 本地小模型分层路由，支持 20+ LLM 提供商
-- MCP server 桥接，可供其他 MCP 客户端调用
+- 本地签名：密钥不出机器，DEX 返回未签名 calldata
+- 网关强制 guardrail（单笔/日上限/价格冲击），大额需人工批准
+- 20+ LLM provider 可切换，默认 OpenRouter，含本地小模型路由
+- 可作为 stdio MCP server 被其他 MCP 客户端调用
 
 ## 适用场景
 
-- 在 Base 上按自然语言指令执行链上兑换与跨链桥
-- 设置定投与止盈止损计划后无人值守执行
-- 将私钥留在本机、通过护栏限制下单金额的交易自动化
-- 作为 MCP server 接入其他本地客户端复用会话流程
+- 在 Base 链上用自然语言下单做换币与跨链
+- 设置每周定投与止盈止损计划自动执行
+- 让通用 agent 做代币调研并定时推送报告
 
 ## 场景标签
 
-`金融量化` `AI 助手` · 领域:对话与助手
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L3:  AgentOS — The AI agent that trades for you. Your machine, your keys.
 > L25: AgentOS is an open-source AI agent that holds its own EVM wallets and
 > L101: |**20+ LLM providers**|OpenRouter (default), the Bankr LLM Gateway, OpenCAP, Surplus Intelligence, OpenAI, Anthrop
-> L135: |AgentOS for Mac|macOS users|macOS 13 or newer|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1c7d021e0ca9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4a051ff043ba` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 162 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/akari-sora/synology-nas-cli) · [官网](https://gitlab.com/aa22396584/synology-nas-cli) · 个人维护 · 中文 README
 
-**给 Synology NAS 用户的勒索软件审计与修复 CLI/MCP 工具**
+**面向 AI agent 的 Synology DSM 7 审计修复 CLI 与 MCP 服务器**
 
-零依赖（仅 Python 标准库，3.8+）的 Synology DSM 7 Web API 命令行工具，兼作 stdio MCP server。核心功能是针对 2026 年 10 月 C3RB3R / .L0CK3D 勒索活动的只读审计（nas incident，覆盖 DSM 版本、漏洞包、防火墙、QuickConnect、SMB1、快照计划等约 17 项）与经 dry-run 计划确认后的分步修复（nas incident fix），另有 deep 取证采集、webhook 健康告警、contain/rescue 等事件响应命令。README 提供多语言提示词，供粘贴给 Claude Code、Cursor 等 agent 按 AGENT-RUNBOOK 执行。
+零依赖（仅标准库）的 Python CLI 与 stdio MCP 服务器，封装 Synology DSM 7 Web API：状态/健康/日志/套件/卷/Tailscale/升级查询、webhook 定时健康告警，以及针对 C3RB3R/.L0CK3D 勒索攻击活动的检查与修复。incident 命令只读审计 20 余项（DSM 公告补丁、防火墙、QuickConnect、UPnP、AutoBlock、SMB1、admin 账户、快照调度、WORM 锁、勒索痕迹、CVE-2024-10441 尝试），经 dry-run 计划确认后按序应用并回读验证。README 提供提示词模板与 AGENT-RUNBOOK.md 供 Claude Code、Codex、Cursor 等 agent 驱动执行。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 零依赖、仅标准库，可直接在 DSM 本机运行
-- 只读审计 17 项（PASS/WARN/FAIL/SKIP）并输出结构化 JSON
-- 修复按 dry-run 计划逐项应用并读回验证，含 --rotate-password/--upgrade 可选项
-- 同时是 stdio MCP server，可交由 AI agent 按 runbook 执行
+- 一条命令只读审计、一条命令 dry-run 计划后应用修复并回读验证
+- 仅 Python 标准库（3.8+），可直接在 DSM 本体运行
+- stdio MCP 服务器形式，可被工具型 AI agent 调用
+- 支持 --deep root 级只读采集与 --ransom-scan 文件扫描
 
 ## 适用场景
 
-- 检查我的 Synology NAS 是否暴露在 C3RB3R 勒索攻击面
-- 让 AI agent 按提示词自动完成审计与修复流程
-- 从终端日常管理 DSM 状态、升级与定时健康告警
-- 疑似感染后做 --deep 取证与 contain/rescue 响应
+- 排查 Synology NAS 是否暴露于 C3RB3R/.L0CK3D 勒索攻击面并加固
+- 把 NAS 审计与修复流程交给 AI agent 按 runbook 执行
+- 从终端持续管理 DSM 状态并接收 webhook 健康告警
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3d6f238fb662` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `15a07b56a1c5` · [字段定义](../../DATASET.md)*

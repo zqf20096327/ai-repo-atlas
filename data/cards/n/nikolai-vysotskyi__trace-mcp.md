@@ -2,9 +2,9 @@
 
 ⭐ 223 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nikolai-vysotskyi/trace-mcp) · [官网](https://trace-mcp.com) · 个人维护
 
-**为 AI 编码 agent 提供代码图谱索引的 MCP 服务器，降低 token 消耗**
+**给 AI 编码代理建代码图谱的 MCP 服务器，降低 token 消耗**
 
-trace-mcp 对代码库一次性构建跨语言依赖图，并通过 MCP 协议提供给 Claude Code、Cursor、Codex 等 agent，替代每轮重复读文件的检索方式；支持 81 种语言、91 个框架集成、183 个工具，同一引擎也可索引 Obsidian/Logseq 等 markdown 知识库。另提供 `oneshot` 单次模型调用生成页面并对补丁做隔离验证，可复用现有 Claude Code/Codex 登录。附 Electron 桌面应用提供 GPU 图谱浏览。代码保持本地，MIT 许可。
+trace-mcp 一次性为代码库建立框架感知的依赖图谱，通过 MCP 协议提供给 Claude Code、Cursor、Codex 等代理客户端，使代理查询预计算的结构而非反复读取文件。提供 183 个工具、覆盖 81 种语言与 91 个框架集成，支持变更影响分析、决策记忆、跨会话检索，并可将 Obsidian/Logseq 等 markdown 笔记库作为同构图谱索引。另提供 oneshot 单次模型调用生成页面并校验补丁的功能，支持 macOS/Windows 安装包与 npm 安装。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ trace-mcp 对代码库一次性构建跨语言依赖图，并通过 MCP 协议�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 框架感知的跨语言依赖图，MCP 协议对外提供 183 个工具
-- 跨会话决策记忆与历史会话搜索（FTS5）
-- oneshot 单次调用生成页面并隔离验证补丁
-- 同一图谱支持代码与 markdown 知识库（wikilink/tag/embed）
+- 框架感知代码图谱：183 个工具、81 种语言、91 个框架集成
+- 通过 MCP 服务预计算结构，README 报告 PR 审查输入 token 中位数从 13,595 降至 1,732
+- oneshot 单次模型调用生成页面，隔离环境校验补丁后应用
+- 同一引擎可索引 markdown 笔记库（Obsidian/Logseq），wikilink/标签成为图谱边
 
 ## 适用场景
 
-- 降低长会话编码 agent 的 token 开销与延迟
-- PR 审查时以预计算图谱替代全量文件读取
-- 查询改动影响面、请求链路与未测试代码
-- 让 agent 同时检索代码库和 Obsidian/Logseq 笔记
+- 让编码代理回答'改这个模型会影响什么'时减少文件读取
+- 为 PR 审查准备精简的代码上下文
+- 把架构决策记录关联到代码符号供代理检索
+- 索引 Obsidian/Logseq 笔记库供代理查询反向链接与改名影响
 
 ## 场景标签
 
@@ -38,8 +38,9 @@ trace-mcp 对代码库一次性构建跨语言依赖图，并通过 MCP 协议�
 
 ## 证据(README 行号)
 
-> L81: trace-mcp builds a framework-aware graph of your codebase **once**, then serves it through MCP so the agent reasons
-> L126: trace-mcp builds a **cross-language dependency graph** from your source code and exposes it through the Model Cont
+> L5:  WORKS WITH &nbsp;&middot;&nbsp; Claude Code &nbsp;&middot;&nbsp; Cursor &nbsp;&middot;&nbsp; Codex &nbsp;&middot;&n
+> L101: trace-mcp builds a framework-aware graph of your codebase **once**, then serves it through MCP so the agent reason
+> L76: npm install -g trace-mcp   # MCP server, no app
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `fb25c664cea3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `283bf09ad26e` · [字段定义](../../DATASET.md)*

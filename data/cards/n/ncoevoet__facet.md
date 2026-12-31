@@ -1,10 +1,10 @@
 # ncoevoet/facet
 
-⭐ 478 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ncoevoet/facet) · [官网](https://ncoevoet.github.io/facet/) · 个人维护 · 中文 README
+⭐ 478 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ncoevoet/facet) · [官网](https://ncoevoet.github.io/facet/) · 组织维护 · 中文 README
 
-**本地照片评分筛选与画廊应用：人脸识别与语义检索，无云端**
+**本地照片评分选片与图库引擎：人脸识别与语义检索，全程离线**
 
-Facet 是本地运行的照片分析与筛选引擎：对每张照片按美学质量、构图、人脸清晰度等 9 个维度评分，并通过 Web 画廊浏览、筛选和整理照片库。支持人脸识别分组、眨眼检测、连拍分组优选、感知哈希去重、自然语言语义搜索、地理地图与时间线浏览。全部计算在本机进行，无云端、无账号、无 API key；GPU 可自动检测且为可选，CPU 可运行大部分功能，编辑操作需 edition 密码。
+Facet 是运行在本机的照片分析与选片引擎：对每张照片按审美、构图、人脸清晰度等 9 个维度评分，支持 30+ 内容类别加权；提供连拍检测、闭眼标记、相似照片分组与一键自动选片，并带网页图库（过滤、语义搜索、时间线、地图、胶囊幻灯片）。人脸自动聚类管理、AI 生成标签与 VLM 评分点评。Python + FastAPI 后端配 Angular 前端，全部本地运行，无需云、账户或 API key；高级 VLM 功能可指向远程 Ollama 或 OpenAI 兼容服务器。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Facet 是本地运行的照片分析与筛选引擎：对每张照片按美学�
 
 ## 能力要点
 
-- 9 维度照片评分与 30+ 内容分类加权打分
-- 人脸识别、眨眼检测与连拍/相似照片分组优选
-- 基于嵌入的自然语言语义搜索照片
-- MCP 端点允许助手以令牌检索与整理照片库
+- 9 维度评分（审美/构图/人脸/锐度等）与 30+ 类别加权
+- 连拍、闭眼、重复检测与带 dry-run 预览的自动选片
+- 人脸识别聚类与自然语言语义搜索
+- CPU 可运行，GPU 自动检测，支持最高 24 GB VRAM 模型
 
 ## 适用场景
 
-- 从大量本地照片中筛选最佳照片并剔除连拍和近似重复
-- 自托管私人照片库，不上传云端
-- 按人物、场景或自然语言描述查找照片
-- 通过共享链接向客户交付选片与校对
+- 从大量本地照片中挑选最佳shot并剔除连拍和近重复
+- 本地人脸聚类整理图库并按人物浏览
+- 用自然语言搜索照片（如“海滩上的日落”）
+- 通过共享链接向客户交付选片并收集标注
 
 ## 场景标签
 
-`语义搜索` `人脸识别` · 领域:知识与检索
+`语义搜索` `人脸识别` `图像视频处理` `多模态` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: Facet is a local photo-analysis and culling engine. It scores each image across 9 dimensions — from aesthetic qualit
 > L27: Each photo is scored across 9 dimensions: aesthetic quality, composition, face quality, eye sharpness, technical sh
-> L147: - **No GPU?** Point VLM tagging, captions and critique at a remote **Ollama** or **OpenAI-compatible** server with
+> L56: - **Semantic search** — type a natural-language query like "sunset on the beach" and find matching photos via embed
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6741cbdec27b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ba1027d34d9f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 100 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/huggingface/huggingface-inference-toolkit) · [官网](https://ui.endpoints.huggingface.co/) · 组织维护
 
-**面向开发者、以容器形式部署 Transformers 模型的推理服务工具包**
+**为开发者提供 Transformers 系模型的容器化推理服务工具包**
 
-Hugging Face 官方的模型服务工具包：将 Transformers、Sentence Transformers、Diffusers 模型封装为容器提供推理服务，内置预处理、预测与后处理流程，可通过仓库内 handler.py 与 requirements.txt 自定义推理逻辑。支持通过 HF_MODEL_ID/HF_TASK 等环境变量从 Hub 加载模型，以 uvicorn 本地运行或构建 CPU/GPU 容器，并适配 Vertex AI 与 AWS Inferentia2 部署，在 Hugging Face Inference Endpoints 中作为默认选项使用。安装采用 git clone 源码加 pip install -e 方式，LLM 部署建议使用 Neuronx TGI。
+以容器方式部署并服务 🤗 Transformers、diffusers 与 Sentence Transformers 模型的推理服务库：内置默认的预处理、预测与后处理流程，通过 HF_MODEL_ID/HF_TASK 环境变量从 Hub 加载模型或挂载本地模型目录，以 uvicorn/Starlette 提供 HTTP API，请求/响应结构与 Inference API 一致。支持自定义 handler.py 扩展推理逻辑与额外依赖。它是 Inference Endpoints 的默认后端，另提供 Vertex AI 环境变量自动检测与 AWS Inferentia2（Neuron 编译）部署路径。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Hugging Face 官方的模型服务工具包：将 Transformers、Sentence Transf
 
 ## 能力要点
 
-- 为 Transformers、Sentence Transformers、Diffusers 提供默认预处理/预测/后处理
-- handler.py 自定义推理逻辑与依赖（requirements.txt）
-- 支持 Vertex AI 环境变量自动检测与 AWS Inferentia2 部署
-- UNLOAD_IDLE/IDLE_TIMEOUT 等 worker 空闲卸载与多进程服务配置
+- 内置 Transformers/diffusers/Sentence Transformers 的预处理、预测与后处理
+- handler.py 自定义推理与 requirements.txt 额外依赖
+- CPU/GPU/Inferentia2 容器镜像与 Vertex AI 环境变量自动检测
+- 按任务白名单校验 parameters，未知参数返回 400 并列出可选项
 
 ## 适用场景
 
-- 将 Transformers 模型以 API 服务形式部署到 CPU/GPU 容器
-- 在 Vertex AI 或 AWS Inferentia2 上部署 Hugging Face 模型
-- 需要自定义推理前后处理流程的自定义 handler 场景
+- 把 Transformers 模型打包成容器在云上提供推理 API
+- 在 Vertex AI 或 Inference Endpoints 上部署 Hugging Face 模型
+- AWS Inferentia2 实例上部署编译后的模型
+- 通过自定义 handler.py 接入非默认的推理流程
 
 ## 场景标签
 
@@ -38,6 +39,8 @@ Hugging Face 官方的模型服务工具包：将 Transformers、Sentence Transf
 ## 证据(README 行号)
 
 > L3: Hugging Face Inference Toolkit is for serving 🤗 Transformers models in containers. This library provides default pre
+> L79: The Hugging Face Inference Toolkit is also supported on Vertex AI, based on Custom container requirements for predi
+> L124: The Hugging Face Inference Toolkit provides support for deploying Hugging Face on AWS Inferentia2. To deploy a mod
 
 ## 星数曲线
 
@@ -53,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `111257a257a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0560fa5c1188` · [字段定义](../../DATASET.md)*

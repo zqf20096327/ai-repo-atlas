@@ -2,9 +2,9 @@
 
 ⭐ 691 · Python · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/muellerberndt/cadence) · [官网](https://cadence.floatingpragma.ai/) · 个人维护
 
-**面向研究者的生物启发出平衡神经网络 Python 库**
+**生物启发的持续学习平衡神经网络 Python 库**
 
-Cadence 是一个 Python 库，实现持续交互中学习的'平衡脑'：神经元相互弛豫至定点后产生动作，学习通过自由/受扰相位对比的局部可塑性完成，无反向传播；记忆先存入多头召回窗口再合并到突触权重。提供 Brain.compose 构建大脑、live 持续流学习、step 教师标签学习、grow/graft 扩展结构、imagine 私有想象等接口，可选递归观察者区域（System 2，实验性）。项目自称 alpha 研究软件；世界预测、局部修复等仍在开发中。
+Cadence 是一个 Python 库，构建在交互中持续学习的平衡网络：神经元相互传递信号直至状态收敛（settle），动作由收敛后的神经状态产生；学习通过自由相与拨动相之间的局部对比完成，不使用反向传播或冻结权重；记忆写入多头召回窗口并整合进突触权重，支持持续流式学习、奖励门控更新、可保存与续接的大脑、可生长（grow/graft）的区域组合，以及实验性的递归观察者区域（System 2）。提供 PyPI 安装与文档、Web 演示与论文，作者声明为 alpha 研究软件。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Cadence 是一个 Python 库，实现持续交互中学习的'平衡脑'：神�
 
 ## 能力要点
 
-- 无反向传播的平衡对比局部学习（equilibrium propagation）
-- 工作记忆+多头召回窗口的记忆机制，支持在线合并
-- live 持续流学习与 step 教师标签学习两种交互循环
-- 可选后端：Numba/SciPy 加速、MLX（Apple GPU）、PyTorch（NVIDIA GPU）、Pyodide/WebAssembly
+- 无反向传播的局部可塑性学习：自由相与拨动相的对比作为突触更新信号
+- 持续交互学习：live 循环按觉醒/惊讶触发学习，状态与记忆随每个时刻推进
+- 记忆与可扩展结构：recall heads 多头召回、brain.grow/graft 组合训练区域
+- 支持 Apple silicon（MLX）与 NVIDIA GPU（PyTorch）可选后端及 Numba 加速
 
 ## 适用场景
 
-- 研究在线学习与局部可塑性机制
-- 搭建在交互中持续学习的小型智能体
-- 与反向传播循环网络做学习机制对比实验
+- 在持续交互流上做在线学习与强化学习实验
+- 研究局部学习、平衡传播等非反向传播学习机制
+- 构建带工作记忆与召回的具身/交互式智能体原型
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L12: Cadence is a Python library for brains that learn during interaction. It draws on biological
-> L136: `Brain.compose(inputs=4, actions=2, modules=(64, 32, 16))` builds reciprocal
-> L201: - **The settling brain uses no backward pass through time.**
+> L40: The neurons drive each other until the state meets the settling tolerance. The brain chooses
+> L146: The learner compares local activities in a free and a nudged phase, without a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8cd02cf8505b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2d58a906dbce` · [字段定义](../../DATASET.md)*

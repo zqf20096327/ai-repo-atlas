@@ -2,9 +2,9 @@
 
 ⭐ 96 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ChrisVip001/Jeeves) · [官网](https://github.com/ChrisVip001/Jeeves/releases) · 个人维护 · 中文 README
 
-**本地优先的 Rust agent 工作台：编码、提醒与交接验证**
+**基于本地文件与工具的通用个人 agent 引擎**
 
-基于 Rust 引擎构建的本地 agent 工作台，含三类能力：Workbench 编码工作区（运行命令、展示 diff 与测试结果）、Commitments 延后跟进提醒（本地服务定时检查、重启后补齐）、Handoff 模拟器（以回执确认交接，物理操作保持禁用）。内核统一处理审批、回执与验证，同一本地历史可在终端、浏览器或桌面应用中续用。0.2.0 为源码发布，桌面应用需本地以 Node.js 与 npm 构建。
+以 Rust 编写的开源通用个人 agent：用户提供目标，模型自行决定读取、修改、验证的步骤；工作台通过单一 bash 工具调用本地命令、可信技能与 MCP 服务，记录命令回执与文件 diff，效果不确定时暂停待审。本地服务支持提醒、文件比较与重启后的跟进恢复，偏好记忆可按来源与修订管理并跨会话失效。macOS/Linux 需 Rust 1.100+、Cargo、Git、Bash 从源码构建；桌面端需 Node.js 22.12+ 本地编译。MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Rust 引擎的本地 agent 工作台，含终端/浏览器/桌面三种界面
-- 内核统一处理审批、回执与结果验证，环境定义可用动作
-- 延后跟进：设定时间复查文件，本地服务运行时检查、重启后补齐
-- macOS 提供隔离会话选项，可要求每组模型命令逐一确认
+- 单工具 bash 沙盒式工作台，可组合命令、按需读取技能、调用 MCP 服务
+- 本地服务执行跟进任务，重启后自动补齐且无需调用模型
+- 命令回执、模型回复与文件 diff 分开记录，效果不确定时暂停复审
+- 偏好记忆带来源与修订，纠正或遗忘使早前共享失效
 
 ## 适用场景
 
-- 在本地工作区让模型改代码并审阅 diff 与测试结果
-- 设置延后检查任务，由本地服务定时执行并通知
-- 在另一应用中使用桌面控制并由快捷键随时接管
+- 让 agent 在本地项目中改代码、跑测试并检查 diff
+- 设置周期性任务与提醒，重启后自动恢复跟进
+- 在受限隔离环境中托管不信任项目的执行
 
 ## 场景标签
 
-`Agent 框架` `AI 助手` `编码 Agent` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7: **Jeeves is a local agent workbench built on a Rust engine.** Watch commands run, review the patch beside the conver
-> L43: See the local guide for desktop prerequisites, ChatGPT, Copilot, Vertex AI, API keys, model selection, skills, MCP 
+> L7: **Jeeves is an open-source, general-purpose personal agent that works with your local files and tools, then follows 
+> L62: The Rust kernel connects a model to an environment and pairs each call with its result. An environment offers zero 
+> L31: On macOS or Linux, install Rust 1.100 or later, Cargo, Git and Bash. Clone this repository, then run these commands
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `96078a388ada` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d4e14a982a78` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # coordinate-lab/qifei-proposal-skill
 
-⭐ 144 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/coordinate-lab/qifei-proposal-skill) · 个人维护 · 中文 README
+⭐ 144 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/coordinate-lab/qifei-proposal-skill) · 组织维护 · 中文 README
 
-**给 AI Agent 的提案生产与演播系统：从想法到可上台演示**
+**给 AI Agent 用的商业提案生产与离线 HTML 演播系统**
 
-一套安装到 Codex/Claude Code 等 Agent 环境的 Skill 套件，管理商业提案的完整生产链：决策访谈、策略编译、母稿工作台、视觉方向校准、逐页生产、框选评审、多层质量门禁，最后可编译为单文件离线 HTML 讲解台（分层动效、双屏投屏）并导出 PPTX/PDF。通过脚本强制执行 Owner 批准、文字逐行比对、配色审美拦截等硬校验；提供从零做的完整版与基于已有 PPT/PDF 的 Lite 升维两条路线。授权为 PolyForm Noncommercial，商业使用需联系作者。
+一套安装在 AI Agent（如 Codex/Claude Code 类）上的提案生产 Skill 套件：从决策访谈、母稿工作台、视觉方向校准、逐页生产到框选评审，每道门禁由 Owner 拍板、脚本校验（批准绑定对象与截图哈希，Agent 不能自行批准）。支持从零制作（full_deck）与已有 PPT/PDF 升维（Lite 路线）三种任务规模，交付离线单文件 HTML 讲解台、可改版 HTML、增强型 PPTX 与 PDF 四种形态。默认仅限个人学习与非商业用途，商用需联系作者授权。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 四种交付物：离线双屏讲解台 HTML、可改版 HTML、增强型 PPTX、图片/动效 PPTX 与 PDF
-- 硬门禁体系：批准只认 Owner、上屏文字逐行比对、配色审美脚本拦截
-- 三层提案记忆库：Owner 偏好、方法论与项目记忆跨项目沉淀
-- Lite 路线：基于已有 .pptx/.pdf 升维，三条硬护栏防止改坏内容
+- 母稿工作台、框选设计评审与三层提案记忆库的协作闭环
+- 脚本硬门禁：上屏文字逐行比对、版面实测、配色审美审计
+- 四种交付物：离线双屏讲解台 HTML、可改版 HTML、增强型 PPTX、矢量 PDF
+- 按本机能力自动定档（codex_full/api_full/local_production/content_only），不绑定特定模型
 
 ## 适用场景
 
-- 从零做一份可上台演示的商业提案
-- 把已有丑 PPT/PDF 升维成统一视觉的提案
-- 需要离线 HTML 形式做双屏投屏演示
-- 团队交接时保留可编辑文字层的 PPTX
+- 从一个想法走完整 8 步链路产出商业提案
+- 把已有的 PPT/PDF 升维成带分层动效的离线 HTML 讲解台
+- 提案团队中 Agent 改稿、Owner 逐章确认与评论闭环协作
+- 上台演讲时用双屏投屏、双语讲稿与计时器控制节奏
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L8:  一套给 AI Agent 用的提案生产与演播系统：策略、母稿、视觉、评审、交付与离线 HTML 讲解台，每一步都有人拍板、有脚本把关。
 > L35: 大多数 PPT Skill 只优化最后一步：把已有文字塞进模板。**Proposal Skill V2 管的是整条链路**：理解资料、建立观点、写成母稿、锁定视觉语言、逐页生产、吸收评论、核对交付，以及在定稿之后把方案编译成可直接
+> L234: 不绑定特定模型或订阅。`doctor.py` 按真实可用能力自动定档，缺项明确列出补齐办法，绝不静默降级：
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `483edae703f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `461b5fe69b65` · [字段定义](../../DATASET.md)*

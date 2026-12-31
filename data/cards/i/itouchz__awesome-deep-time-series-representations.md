@@ -2,9 +2,9 @@
 
 ⭐ 215 · HTML · MIT · 推送 2026-12-28 · [GitHub](https://github.com/itouchz/awesome-deep-time-series-representations) · [官网](https://itouchz.github.io/awesome-deep-time-series-representations/) · 组织维护
 
-**时序表示学习论文策展清单，配套 ACM CSUR 综述**
+**时间序列深度表示学习论文策展清单**
 
-KAIST 团队维护的论文清单仓库，配套论文《Universal Time-Series Representation Learning: A Survey》（已被 ACM Computing Surveys 接收，arXiv 有扩展版）。内容按提议的分类法组织：相关工作综述表（覆盖时序数据挖掘、异常检测、基础模型等方向，含标题/机构/发表venue/年份）、以及按数据为中心（data-centric）等方法类别收录的研究论文表。仓库计划跟随顶会发表周期（至 NeurIPS 2026）定期更新，读者可通过 issue/PR 补充论文。面向时序深度学习研究者。
+配套 ACM Computing Surveys 综述论文《Universal Time-Series Representation Learning: A Survey》的论文集合仓库，帮助读者了解时间序列通用表示学习。内容按自提分类法组织，收录相关综述（时间序列数据挖掘、表示学习两个板块，含标题/机构/发表 venue/年份表格）与研究论文（按数据中心方法等类别，含年份/标题/venue 表格）。声明将跟随顶级会议周期更新至 NeurIPS 2026，缺失论文可通过 issue、PR 或邮件联系补充。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ KAIST 团队维护的论文清单仓库，配套论文《Universal Time-Series R
 
 ## 能力要点
 
-- 配套论文被 ACM Computing Surveys 接收，arXiv 有扩展版
-- 相关工作综述表含标题、机构、发表 venue、年份
-- 按提议分类法（如数据为中心方法）组织研究论文
-- 计划按顶会周期定期更新至 NeurIPS 2026，接受 issue/PR 补充
+- 配套 ACM CSUR 综述论文并提供 BibTeX 引用条目
+- 提出时间序列表示学习分类法（taxonomy）组织内容
+- 收录相关综述表格（Latest Update: May 2026）与研究论文列表（Latest Update: NeurIPS 2026）
+- 声明定期更新至 NeurIPS 2026，接受 issue/PR 补充
 
 ## 适用场景
 
-- 查找时序表示学习方向的论文与相关工作
-- 调研时序深度学习各分支已有的综述覆盖
-- 为写作综述或选型模型时追溯方法出处
+- 查找时间序列表示学习方向的综述与研究论文
+- 了解该领域方法分类与研究脉络
+- 按 venue 与年份检索相关文献
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L1: # Awesome Deep Time-Series Representations
 > L3: This repository is intended to help readers interested in learning universal representations of time series with dee
-> L12: **Accompanying Paper**: Universal Time-Series Representation Learning: A Survey, Extended Version on arXiv.
+> L5: Since the paper has been accepted by ACM Computing Surveys as the definitive version of record, we will update this 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `c529cc081194` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9cf2002ad89b` · [字段定义](../../DATASET.md)*

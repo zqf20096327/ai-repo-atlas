@@ -2,9 +2,9 @@
 
 ⭐ 118 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Lelu-ai/lelu) · [官网](https://lelu-ai.com/) · 组织维护
 
-**为 AI agent 工具调用提供策略拦截、人工审批与审计的安全层**
+**给 AI agent 的 MCP 工具调用加策略、人工审批与审计**
 
-Lelu 在 agent 执行动作前进行策略检查：以 hook 形式接入 Claude Code 与 Codex CLI，拦截危险 shell 命令、受保护文件读写、密钥读取和外发数据；也提供独立引擎，供自建 agent 与 MCP server 以 HTTP 调用获取 allow/deny/human_review/compute 四种决策，并产出哈希链签名的审计日志。人工审批绑定单次精确调用，支持 Slack/Teams/PagerDuty。本地运行，无账号；hook 无法看见脚本内部，README 自述其非沙箱。
+Lelu 是一个开源的 agent 工具调用防护层：以 hook 形式接入 Claude Code/Codex，拦截并按策略判定 shell 命令、文件路径与 web fetch；另提供独立引擎，对自建 agent 的任意动作做授权判定（allow/deny/human_review/compute），策略支持 YAML、OPA/Rego、Cedar 与 CEL 条件，审批绑定单次调用，审计日志带签名哈希链并可导出/流送 SIEM。npm 安装，本地运行，MIT 许可，另有托管版。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Lelu 在 agent 执行动作前进行策略检查：以 hook 形式接入 Claude 
 
 ## 能力要点
 
-- hook 形式接入 Claude Code/Codex，含 shadow 模式渐进启用
-- 独立引擎输出 allow/deny/human_review/compute 四种决策
-- 策略支持 YAML、OPA/Rego、Cedar 与 CEL 参数条件
-- 哈希链审计日志可验证、重放并导出 SIEM
+- hook + 引擎两部分可单独使用，hook 内置规则加自定义 JSON 规则
+- 引擎支持 YAML/OPA-Rego/Cedar/CEL 策略与签名哈希链审计日志
+- 人工审批绑定单次精确调用，支持多人法定人数与升级
+- 默认 shadow 模式仅记录不拦截，本机运行无需账号
 
 ## 适用场景
 
-- 阻止编码 agent 执行 rm -rf 主目录等危险命令
-- agent 读取密钥后的数据外发转人工审批
-- 为自建 agent 加授权与审计层
-- 团队通过 Slack/PagerDuty 审批高危工具调用
+- 阻止 coding agent 执行 rm -rf、读取密钥或外发敏感数据
+- 自建 agent 的关键动作接入人工审批与可验证审计
+- 安全团队对并行 agent 做统一策略与 SIEM 取证
 
 ## 场景标签
 
@@ -38,9 +37,8 @@ Lelu 在 agent 执行动作前进行策略检查：以 hook 形式接入 Claude 
 
 ## 证据(README 行号)
 
-> L6:  Lelu blocks Claude Code and Codex from deleting your home folder, and stops for you on force-pushes,
-> L82: |Rules|Built in, plus your own in a JSON file|YAML, OPA/Rego, Cedar, and conditions on arguments|
-> L93: It's one HTTP call from any language or framework. Lelu sits next to your policy engine and identity provider, not 
+> L105: It's one HTTP call from any language or framework. Lelu sits next to your policy engine and identity provider, not
+> L169: - **Policy**: YAML roles and rules, OPA/Rego, Cedar (docs/CEDAR.md), CEL `when:` conditions on arguments
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `4900a63cc8c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `befe3ad05490` · [字段定义](../../DATASET.md)*

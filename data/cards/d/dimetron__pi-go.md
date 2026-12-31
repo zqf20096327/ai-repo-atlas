@@ -2,9 +2,9 @@
 
 ⭐ 246 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dimetron/pi-go) · [官网](https://pi-go.sh) · 组织维护
 
-**终端里的 AI 编码代理：沙箱工具+子代理+LSP**
+**面向开发者的终端 AI 编码 Agent，基于 Go 与 Google ADK**
 
-基于 Google ADK Go 构建的终端编码代理，以 TUI 和 CLI 两种方式运行。接入 Anthropic、OpenAI、Gemini、Mistral、xAI、Azure、OpenRouter、OpenCode 与 Ollama 等多类 LLM 提供方；工具在项目目录内沙箱执行（os.Root 限制），集成 Go/TS/Python/Rust/Java 的 LSP，内置进程级子代理系统与 JSONL 会话持久化。通过 API key 或本地 Ollama 实例驱动，提供安装脚本、Nix flake、预编译二进制与源码构建多种安装途径，发布物附带 Sigstore 证明与 SBOM。
+pi-go 是构建在 Google ADK Go 之上的终端编码 Agent，以 CLI/TUI 形式运行。它接入多家 LLM 提供商，在 os.Root 限制的项目目录内执行读写、shell、grep、git 等沙箱工具，集成 Go/TS/Python/Rust/Java 的 LSP，提供 JSONL 会话持久化、多角色模型配置、进程式子代理系统，以及 4 层 Memory Palace 记忆（SQLite FTS5/BM25，可经 Ollama 做语义搜索）。支持 MCP 服务器、技能文件与插件市场安装，发布带 Sigstore 证明与 SBOM 供 pi verify 校验。运行需至少一个提供商 API key 或 Ollama 实例。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多提供方接入：按模型名前缀路由，API key 经环境变量或 pi setup 向导配置
-- 工具沙箱：read/write/edit/shell/grep/find/tree/git 全部限制在项目目录
-- 进程式子代理系统（explore/plan/reviewer 等六种）与 Memory Palace 四层记忆（SQLite FTS5/BM25）
-- pi verify 基于 GitHub attestations 与 Sigstore 校验运行中二进制的来源
+- 多提供商接入：Anthropic/OpenAI/Gemini/Mistral/xAI/Azure/OpenRouter/OpenCode/Ollama
+- os.Root 沙箱内执行读写、shell、grep、git 等工具，LSP 集成与自动格式化
+- 进程式子代理系统与 JSONL 会话日志（分支、压缩、恢复）
+- pi verify 基于 Sigstore 证明与 SBOM 的发布物校验
 
 ## 适用场景
 
-- 在终端里用自然语言驱动代理完成代码编辑、提交与审查
-- 接入本地 Ollama 实例离线运行编码代理
-- 通过 RPC server 与 IDE/编辑器集成
-- 给 Claude Code 兼容插件市场安装技能包并做安全审计
+- 在终端里让 Agent 沙箱内完成读写代码与 git 提交
+- 通过本地 Ollama 离线驱动编码 Agent
+- 为 IDE/编辑器经 Unix socket JSON-RPC 集成 Agent 能力
+- 审计第三方技能文件中的隐藏 Unicode 与供应链风险
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L12: A terminal-based coding agent built on Google ADK Go. It connects to multiple LLM providers, runs
+> L19: - **Multi-provider LLM** — Claude (Anthropic), GPT/O-series (OpenAI), Gemini (Google), Mistral, Grok (xAI), Azure O
 > L20: - **Sandboxed tools** — read, write, edit, shell, grep, find, tree, and git operations. All tools are restricted to
-> L24: - **Subagents** — Process-based multi-agent system with types: explore, plan, designer, reviewer, task, quick_task
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `89f49188f16c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `17c34bb2d100` · [字段定义](../../DATASET.md)*

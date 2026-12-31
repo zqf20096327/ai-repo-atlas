@@ -2,9 +2,9 @@
 
 ⭐ 237 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/runzhliu/deepseek-harness-docker) · 个人维护 · 中文 README
 
-**把 DeepSeek Harness 封装为 Docker/K8s 可部署镜像的社区项目**
+**为 DeepSeek Harness（DSH）提供 Docker/Kubernetes 社区打包部署**
 
-将官方 @deepseek-ai/dsh npm 发行物封装为可复现的 Docker 运行环境，提供 Docker Compose、Rootless Podman 与 Helm（StatefulSet+PVC）部署，附 Web UI、非 root Node.js 24 运行时与可视 Chromium/noVNC 桌面。面向需把 Agent 运行环境部署到云上、按任务创建实例的企业内部场景。镜像固定上游版本基线（0.4.0-rc.1），不修改 DSH 源码；默认仅回环发布，局域网访问需叠加 Caddy HTTPS/Basic Auth 入口，公网暴露不在支持范围。
+将官方 npm 发行物 @deepseek-ai/dsh 封装为可复现的 Docker 镜像，提供 Docker Compose、Rootless Podman 与 Helm（StatefulSet+PVC）三种部署路径，面向需要把 Agent 运行环境部署到云端、按任务创建实例的企业内部 Agent 化场景。镜像内置非 root Node.js 24 运行时、Web UI 与可视 Chromium/noVNC 桌面，支持 Headless CLI；通过回环端口 TCP 中继、Caddy LAN overlay（HTTPS+Basic Auth）处理网络安全，显式管理 DSH_HOME 数据持久化边界，不修改 DSH 源码，每日工作流跟踪上游版本。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Docker Hub / GHCR 双架构镜像，支持 Compose、Rootless Podman 与 Helm 部署
-- 非 root（UID 1000）、只读根文件系统、cap_drop ALL 等容器加固
-- DSH_HOME 与 /workspace 分离持久化，容器可重建而会话与配置保留
-- 无 Landlock 内核时提供可选 bubblewrap 沙箱后端 overlay
+- Docker Hub/GHCR 双架构（amd64/arm64）镜像，提供 Compose、Rootless Podman、Helm 部署
+- 非 root UID 1000、只读根文件系统、cap_drop ALL 等容器加固配置
+- 无 Landlock 内核时可选 bubblewrap 沙箱后端变体
+- SKILL.md 发布到腾讯云 SkillHub，供 Agent 辅助部署与排障
 
 ## 适用场景
 
-- 把 DeepSeek Harness 部署到 Kubernetes，按任务创建独立 Agent 实例
-- 在本机通过浏览器 Web UI 与容器内 Chromium 使用 Agent
-- CI/Headless 场景下以环境变量注入凭据运行自动化任务
+- 把 DSH Agent 运行环境部署到 Kubernetes 并按任务创建实例
+- 在无 Landlock 的 NAS/设备内核上用 bubblewrap 变体运行
+- 本机单用户开发环境通过 Web UI 与容器内 Chromium 交互
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发运维/容器化部署
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `15788547ce8f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bd8911b3ad79` · [字段定义](../../DATASET.md)*

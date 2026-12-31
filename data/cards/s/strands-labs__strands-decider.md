@@ -2,9 +2,9 @@
 
 ⭐ 1,406 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/strands-labs/strands-decider) · [官网](https://strandsagents.com/docs/labs/) · 组织维护
 
-**给 agent 工作流提供快速选项决策与打分的决策模型**
+**供 agent 工作流调用的小型快速决策模型**
 
-Strands Decider 是一类被称为 decision model（system one）的模型：与可生成任意文本的 LLM 不同，它在给定选项间做选择、按量表打分，每次决策附带校准置信度。模型基于 Qwen3.5 或 Gemma 4 基座，单次前向传播、无文本生成，选项来自请求本身，新增类别无需重新训练。以 pip 包提供 CLI（ask）与 HTTP 服务（serve），支持 24 GB GPU 到 CPU 多档设备，v2 模型支持 32,768-token 上下文与图像输入，可在 SageMaker、Lambda 等环境部署。
+面向用 Strands Agents SDK 构建 agent 工作流的开发者的决策模型库：在选项间选择、按量表打分、回答是否问题，每次输出带校准置信度。v2 提供 5 个基于 Gemma 4 的模型（E2B 至 31B），token readout 头使新增类别无需重训练，一次前向传播不生成文本。v1 基于 Qwen3.5/Gemma 4。通过 pip 安装，CLI 或 HTTP 服务两种使用方式，支持 CUDA/MPS/CPU/MLX 设备与图像输入。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Strands Decider 是一类被称为 decision model（system one）的模型：与
 
 ## 能力要点
 
-- 三种问题类型：choice（选项）、noul（是否）、score（量表）
-- 每个决策输出校准置信度，高置信答案约 95% 正确
-- 单次前向传播无生成，选项由请求给出，加类别不需重训
-- v2 模型支持 32,768-token 上下文与图像输入
+- 三类问题：choice/noul/score，每次决策带校准置信度
+- 一次前向传播生成答案，无文本生成
+- 选项来自请求，新增类别无需重训练
+- v2 模型读取 32,768-token 上下文并支持图像输入
 
 ## 适用场景
 
-- 为 agent 工作流中的分支决策（如工单分派给哪个团队）做快速选择
-- 对文本情绪/紧迫度等按量表打分并获取置信度
-- 本地或服务端部署后通过 HTTP 供其他服务调用决策
+- agent 工作流中快速路由请求到对应团队
+- 对文本情感/紧急度等做量表打分
+- 低置信度时转人工确认的决策兜底
 
 ## 场景标签
 
- · 领域:AI 基础设施/模型
+
 
 ## 证据(README 行号)
 
+> L11:  A small, fast decision model for agentic AI.
 > L26: Strands decider is one of a new class of **decision models**, or "system one" models. Unlike an
-> L29: and traditional classification models: it is a general-purpose classification and scoring
 > L32: agentic workflows built with the Strands Agents SDK.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `58e43d9644aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `94e0020796fd` · [字段定义](../../DATASET.md)*

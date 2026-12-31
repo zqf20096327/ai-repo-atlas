@@ -2,9 +2,9 @@
 
 ⭐ 85 · C++ · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/urakozz/intel-arc-inference-server) · 个人维护
 
-**为 Intel Arc Pro B 系列显卡提供本地 LLM 推理服务**
+**为 Intel Arc Pro B70/B65/B60/D270 GPU 提供本地 LLM 推理服务**
 
-从零编写的 LLM 推理服务器，面向 Intel Arc Pro B70/B65/B60 与 D270 显卡，使用手写 Level Zero 内核，底层不依赖 PyTorch 或 vLLM。提供 OpenAI 兼容 API 与 Anthropic Messages API，内置 MTP/DFlash 2 等投机解码 drafter、prefix 缓存、并发请求调度与 int8 prefill 后端。要求 Linux 与 xe 内核驱动，双卡需 P2P 与较新 GuC 固件；引擎不自动下载模型，需预先经 hf 命令拉取。
+从零编写的 Intel Arc 显卡 LLM 推理服务器：手写 Level Zero 内核，不依赖 PyTorch 或 vLLM，对外暴露 OpenAI 兼容 API 与 Anthropic Messages API，面向长时间编码 agent 会话。支持 MTP/DFlash 2 等 drafter 的推测解码、tensor 并行与副本模式、前缀缓存与视觉输入。模型不自动下载，需预先经 Hugging Face 缓存获取。需 Linux 及 xe 内核驱动，双卡需 P2P 与 GuC 固件更新。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 手写 Level Zero 内核，无 PyTorch/vLLM 依赖
-- 默认启用投机解码（MTP head 或 DFlash 2 drafter）
-- 提供 OpenAI 兼容 API 与 Anthropic Messages API
-- 支持 docker 镜像、离线 tarball、源码构建三种部署方式，镜像带 cosign 签名与 SBOM
+- 手写 Level Zero 内核，不含 PyTorch 或 vLLM 依赖
+- OpenAI 兼容 API 与 Anthropic Messages API（供 Claude Code 使用）
+- 支持 MTP/DFlash 2/DSpine drafter 推测解码与多卡 tensor 并行
+- 镜像带 cosign 签名、SBOM 与构建溯源
 
 ## 适用场景
 
-- 在 Arc Pro B 系列显卡上本地部署大模型推理服务
-- 为 Claude Code、opencode 等编码 agent 提供后端 API
-- 单卡或双卡环境运行长上下文对话与代码生成
+- 在 Intel Arc Pro 显卡上本地部署 Qwen/Muse Glimmer 等模型的推理服务
+- 为编码 agent（如 Claude Code、opencode）提供长会话本地后端
+- 离线环境通过 U 盘迁移镜像与模型部署推理服务
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `eb29a86bb191` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f5ccd2e776fc` · [字段定义](../../DATASET.md)*

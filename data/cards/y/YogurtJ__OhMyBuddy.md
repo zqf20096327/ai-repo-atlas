@@ -2,9 +2,9 @@
 
 ⭐ 100 · JavaScript · ISC · 推送 2026-12-30 · [GitHub](https://github.com/YogurtJ/OhMyBuddy) · [官网](https://github.com/YogurtJ/OhMyBuddy#readme) · 个人维护 · 中文 README
 
-**自托管的个人 AI 助理：跨设备访问、可记忆、可接入微信**
+**自托管私人 AI 助理+编码工作区，浏览器/手机/微信可用**
 
-一个自托管的 Web 应用，把 Pi coding agent 包装成可从任意浏览器、平板、手机或微信访问的个人 AI 助理。提供两侧能力：Buddy 个人助理（持久记忆、笔记本、可查改的记忆回执、主动消息）与 Workspace 编码工作区（线程、工具调用流、diff、子代理、定时任务）。会话使用 Pi 原生 JSONL 文件，与 Pi CLI 兼容。运行需 Node.js 22.x、bash 与 ripgrep，无需前端构建步骤或 GPU。
+OhMyBuddy 是运行在用户自己电脑上的个人 AI 助理与编码工作区，基于 Pi Coding Agent 构建，通过浏览器访问并提供移动端适配。Buddy 视图管理日常计划、长期记忆与技能；Workspace 视图在项目文件夹中执行编码任务，展示计划、工具调用与每轮文件变更。支持多 Buddy 并行、pi-subagents 子代理、cron/一次性定时任务、后台学习、MCP 扩展、图像/视频/语音模型与语音听写，另提供可选微信连接器。安装提供各平台完整安装包（内含 Node.js 与 Pi）及源码方式；数据、记忆与凭证存于本机，使用远程模型时相关消息与文件内容会发送给所选提供方。
 
 ## 筛选速览
 
@@ -12,34 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | ISC |
-| 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 基于 Pi coding agent，会话以 Pi 原生 JSONL 存储，兼容 Pi CLI
-- 持久记忆与笔记本以回执形式可见、可编辑、可撤销
-- 支持子代理并行、cron 定时任务、MCP 服务器与 Pi 扩展管理
-- 可选微信连接器，通过 QR 登录绑定 ClawBot 机器人身份
+- Buddy 与 Workspace 双视图：个人助理与项目编码任务切换
+- 记忆与设置变更以可回看的 receipt 呈现，后台学习按每日预算运行
+- 内置子代理面板与 cron/一次性定时任务，支持会话 JSONL 与 Pi CLI 兼容
+- 可选微信连接器（ClawBot iLink），支持斜杠命令控制
 
 ## 适用场景
 
-- 在自己电脑上运行一个使用自有 API key、跨会话记住我的助理
-- 在工位启动长任务后用手机或微信跟进进度
-- 用微信发消息让家里电脑上的 agent 办事并回传文件
-- 把聊天、agent、定时任务和媒体生成集中到一个工具里
+- 在浏览器或手机上使用自托管的个人 AI 助理
+- 跟进编码任务从首个工具调用到最终 diff 的全过程
+- 通过微信与 Buddy 对话或接收定时通知
+- 并行运行多个拥有独立记忆的助理
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` · 领域:编码与开发
+`AI 助手` `编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L26: OhMyBuddy is a self-hosted web app that turns the Pi coding agent into a personal AI assistant you can reach from a
-> L7: An open-source personal AI agent with a full coding-agent workspace, built on the Pi coding agent.
+> L5: **A personal AI companion and a coding workspace, hosted on your own computer.**
+> L26: OhMyBuddy is a personal AI assistant that runs on your computer. Open it in a browser and switch between two views.
+> L29: - Open a project folder in **Workspace**. Ask why you missed a budget warning at 80%. Follow the plan and tool call
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1b1a18c92b15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9d8ccc7e14eb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 259 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/api7/aisix) · [官网](https://api7.ai/ai-gateway) · 组织维护
 
-**为接入多个 LLM 提供商的开发者提供统一 OpenAI 兼容 API 的 AI 网关**
+**面向平台团队的 Rust LLM/AI agent 网关，统一代理各模型厂商**
 
-Rust 编写的开源 AI 网关，以单个二进制运行，在 OpenAI、Anthropic、Gemini/Vertex、Bedrock、Azure OpenAI、DeepSeek 等 LLM 提供商前提供统一入口。客户端使用 OpenAI 或 Anthropic 线格式，网关负责翻译并路由到上游。内置路由与故障转移（含语义路由、ensemble 模型）、限流与并发控制、护栏（关键词/PII/多家内容安全服务）、响应缓存、MCP 与 A2A agent 网关、入站认证与可观测性导出。配置通过 resources.yaml 声明式热加载或 etcd 集群共享；预算与消费上限等属于商业版 Enterprise/Cloud 功能。
+以单个二进制运行的 Rust 原生 AI 网关，在 OpenAI、Anthropic、Gemini/Vertex、Bedrock、Azure OpenAI、DeepSeek 等上游前提供统一的 OpenAI 兼容 API。功能覆盖路由与故障转移、限流、护栏、缓存、入站认证（API key/OIDC/JWT）、MCP 与 A2A 网关及可观测性导出。配置通过 resources.yaml 声明式管理，SIGHUP 热重载，或接 etcd 做多副本集群；商业控制面为独立的 Enterprise/Cloud 产品。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rust 编写的开源 AI 网关，以单个二进制运行，在 OpenAI、Anthrop
 
 ## 能力要点
 
-- 统一 OpenAI 兼容 API 接入多提供商，支持 OpenAI 与 Anthropic 两种线格式入站
-- 六种路由策略与 ensemble/语义路由，SSE 流式与工具调用支持
-- MCP 网关（/mcp）与 A2A agent 网关（/a2a），代理上游服务器与 agent
-- 声明式 resources.yaml 热加载或 etcd 多副本集群，单二进制无数据库运行
+- 五类原生适配器：openai/anthropic/bedrock/vertex/azure-openai
+- 六种路由策略与 ensemble 模型（多模型并发+judge 合成）
+- MCP 网关与 A2A agent 网关，含网关持有的凭据管理
+- 护栏支持关键词/PII/Presidio/Lakera/Bedrock Guardrails 等
 
 ## 适用场景
 
-- 为平台团队统一管理多 LLM 流量的路由、限流与鉴权
-- 在多提供商间做故障转移与成本/延迟优化路由
-- 为内部调用方代理 MCP 服务器与 A2A agent 并集中管控凭证
-- 接入企业级内容护栏（PII 脱敏、内容审核）与可观测性导出
+- 用统一的 OpenAI 兼容端点接入多个模型厂商并按策略路由
+- 为 LLM 流量集中配置限流、护栏与响应缓存
+- 在网关层代理 MCP 服务器与 A2A agent 并管控访问
+- 导出 Prometheus 指标与 OTLP 追踪做流量观测
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Rust 编写的开源 AI 网关，以单个二进制运行，在 OpenAI、Anthrop
 
 ## 证据(README 行号)
 
-> L3: ### The open-source, Rust-native AI gateway for LLMs and AI agents
 > L5: **One OpenAI-compatible API in front of every model.** Route, govern, secure, cache, and
 > L26: gateway puts a single, OpenAI-compatible API in front of every LLM provider — OpenAI,
+> L101: - **One API, every model.** Speak the OpenAI *or* Anthropic wire format in; the gateway
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7e7466ef6a97` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `880f5037dc1b` · [字段定义](../../DATASET.md)*

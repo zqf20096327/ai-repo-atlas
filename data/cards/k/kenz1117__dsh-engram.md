@@ -2,9 +2,9 @@
 
 ⭐ 93 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kenz1117/dsh-engram) · [官网](https://kenz1117.github.io/dsh-engram/) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness 编码 agent 的本地跨会话长期记忆插件**
+**DeepSeek Harness 编码 agent 的纯本地跨会话长期记忆插件**
 
-纯本地 SQLite 实现的 DeepSeek Harness 跨会话记忆插件：以「记忆宫殿」信息架构组织记忆（位置当索引、固定路线定顺序），提供 23 个窄参数 engram_* 工具覆盖保存/检索/事实链/审计/蒸馏/复习全生命周期。检索为 FTS5 关键词与本地向量（随包 WASM 嵌入引擎）RRF 融合，内置证据门（engram_assess 代码强制判定）、来源三级溯源、SM-2 间隔重复复习与提示注入防护。零外部服务、零 API Key、零 Docker，一条命令安装即用，带 Web 管理面板（中英俄三语）。
+以 dsh 插件形式提供的跨会话长期记忆库：SQLite 本地存储，提供 24 个窄参数 engram_* 工具覆盖保存/检索/事实链/审计/导出/复习全流程；混合检索用 FTS5 与本地向量（随包 WASM 嵌入引擎）RRF 融合，离线失败自动降级关键词。配套证据门（engram_assess 代码强制判定）、来源会话/轮次/seq 溯源审计、SM-2 间隔重复复习、Web 管理面板与 Obsidian/Logseq 镜像导出。一条 npm 命令安装，零外部服务、零 API Key、零 Docker。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 23 个窄参数 agent 工具覆盖记忆全生命周期
-- FTS5 + 本地向量 RRF 混合检索，嵌入引擎随包 WASM 离线运行
-- 证据门由代码强制「声称充足+有效证据+策略=answer」三条件
-- SM-2 间隔重复检索练习：只给坐标与门牌线索，不给正文
+- 24 个窄参数工具覆盖记忆全生命周期，跨会话注入画像
+- FTS5 + 本地向量 RRF 混合检索，嵌入引擎随包 WASM、离线降级关键词
+- 证据门由代码强制三条件齐备才判充足，判定入审计日志
+- SM-2 间隔重复复习：只给坐标与门牌线索、不给正文
 
 ## 适用场景
 
-- 让编码 agent 跨会话记住我的个人偏好与项目约定
-- 不需要 Docker 和数据库即可给 agent 配长期记忆
-- 审计 agent 记忆的来源会话与修改链路
-- 把历史会话回填提炼进记忆库
+- 让编码 agent 在多个会话间记住我的偏好与项目约定
+- 把历史会话逐轮回填进记忆库并按项目分库
+- 审计每条记忆的来源会话与取代链，清理过期信息
+- 导出 Markdown 镜像到 Obsidian 作为私人知识库
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5:  Local-first long-term memory for your coding agent.
-> L7: 23 个窄参数工具 · 混合检索（FTS5 + 本地向量 RRF）· 证据门 · 全链路审计 · SM-2 间隔重复复习 · 面板中英俄文。
+> L1: dsh-engram · 记忆宫殿 — DeepSeek Harness 跨会话长期记忆插件（位置当索引 · 固定路线定顺序 · 骨架长期复用 · 标记独一无二）
+> L6: 纯本地 SQLite 的跨会话长期记忆： 零外部服务 · 零 API Key · 零 Docker ，一条命令装完即用。
+> L57: |agent 工具面|**24 个窄参数工具**，覆盖保存/检索/事实链/时间线/审计/导出/蒸馏/信念/复习全生命周期|常见 1–3 个（只给检索）|常见 0–1 个|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `894287c14c05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `42dddf2b0677` · [字段定义](../../DATASET.md)*

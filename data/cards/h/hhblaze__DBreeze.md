@@ -2,9 +2,9 @@
 
 ⭐ 582 · C# · BSD-2-Clause · 推送 2026-12-30 · [GitHub](https://github.com/hhblaze/DBreeze) · 个人维护
 
-**给 .NET 开发者的嵌入式多范式 NoSQL 数据库**
+**面向 .NET 开发者的嵌入式多范式 NoSQL 数据库**
 
-面向 .NET 平台的嵌入式多范式数据库管理系统：以 Key-Value 存储为核心，集成对象数据库层、全文/部分文本搜索、多参数搜索、基于 HNSW 图的向量相似搜索与聚类，支持 ACID 事务、多线程、Liana-Trie 索引与增量备份。运行于 .NET Framework/.NET Core/.NET Standard/UWP/Xamarin/Unity 等多平台，覆盖 Linux、Windows、OS X 及移动端，自 2012 年起在作者生产环境使用，NuGet 分发。
+C# 编写的嵌入式多范式数据管理系统，提供 Key-Value 存储、对象层、全文/部分文本检索、BM25/BM25F 排序检索、多参数查询，以及基于 HNSW 的向量数据库层与相似度搜索/聚类。多线程、ACID 事务，采用 Liana-Trie 索引，支持内存表与磁盘持久化、增量备份、Raft.NET 高可用。运行于 .NET5+/Framework/Core/Standard/UWP/Xamarin/UNITY，覆盖 Linux/Windows/OS X 及 Android/iOS，通过 NuGet 分发，附 PDF/DOCX 文档与 LLM Agents 文档文件。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 嵌入式单程序集，无外部库引用，平台无关
-- ACID 事务与多线程读写、死锁消除方案
-- 集成向量数据库层/相似搜索/聚类（HNSW + TurboQuant 压缩）
-- Liana-Trie 索引免碎片整理，插入性能不随时间变化
+- 嵌入式 .NET 程序集，不依赖其他库
+- ACID 事务、多线程，含死锁解决机制
+- 集成 BM25/BM25F/Hybrid 排序文本检索
+- 基于 HNSW 图与 TurboQuant 压缩的向量层与聚类
 
 ## 适用场景
 
-- 为 .NET 桌面/移动/IoT 应用嵌入 Key-Value 持久化
-- 在应用内做文本与向量相似度搜索、聚类
-- 构建图/对象/文档等复杂数据存储层
+- 在 .NET 应用中嵌入键值/对象存储
+- 构建带全文与向量检索的本地数据层
+- 作为图/文档/文本搜索等数据存储方案的基础
+- 在移动端（Xamarin）与物联网设备上运行嵌入式数据库
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L11: DBreeze Database is a professional, open-source, multi-paradigm (embedded Key-Value store, objects, NoSql, text sea
-> L13: .NET5> / .NET Framework 3.5> / Xamarin MONO Android iOS / .NET Core 1.0> / .NET Standard 1.6> / Universal Windows P
-> L62: - Integrated Vector Database Layer / Similarity Search Engine / Clustering, based on HNSW Graphs and TurboQuant vec
+> L63: - Integrated Vector Database Layer / Similarity Search Engine / Clustering, based on HNSW Graphs and TurboQuant vec
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `793eeddba560` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `381e23109077` · [字段定义](../../DATASET.md)*

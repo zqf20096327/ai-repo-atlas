@@ -2,9 +2,9 @@
 
 ⭐ 103 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/AIPMAndy/dna-memory) · [官网](https://github.com/AIPMAndy/dna-memory/blob/main/QUICKSTART.md) · 个人维护 · 中文 README
 
-**为 Claude Code/Codex 等客户端提供共享本地长期记忆的 MCP 服务**
+**给 Claude Code/Codex 等客户端提供共享本地长期记忆的 MCP 服务**
 
-本地优先的 AI Agent 记忆 MCP 服务器：以一个 Markdown/Obsidian 目录作为长期记忆真源，SQLite 作为可删除重建的索引，Codex、Claude Code、Claude Desktop、Hermes 多个客户端通过同一 stdio MCP 服务读写，避免各工具记忆互相冲突。提供 7 个 MCP 工具（召回/获取/写入/反馈/关会话/状态/重建索引）；写入内容需经信号筛选、加权、验证等策略闸门，只保存短小可复用结论而非完整 transcript，凭证与敏感内容被拒绝写入，失效记忆通过显式 supersedes 替代。需从源码 git clone 并用 Python 运行。README 中 License 章节写 Apache-2.0，末尾又写 MIT。
+本地优先的 AI Agent 记忆 MCP 服务：以 Markdown/Obsidian 目录为长期记忆真源、SQLite 为可删除重建的索引，Codex、Claude Code、Claude Desktop、Hermes 通过同一 MCP 服务读写，避免各客户端各存一套互相冲突的记忆。记忆形成采用筛选—加权—分型—验证—召回—反馈—替代的流程，只保存短小、验证过的结论而非完整会话；凭证与疑似敏感内容拒绝写入。通过 git clone 源码安装，用 python3 运行 CLI 与 stdio MCP。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Markdown/Obsidian 目录为真源、SQLite 为可重建索引的本地存储
-- 多客户端通过同一 MCP 服务共享记忆，支持 7 个记忆工具
-- 写入前经筛选/加权/验证闸门，敏感内容拒绝写入
-- supersedes 机制显式替代失效认知，精确文本去重
+- 多客户端共享同一份 Markdown/Obsidian 长期记忆与同一 MCP 服务
+- 7 个 MCP 工具覆盖召回、写入、反馈、去重与替代（supersedes）
+- 记忆分为四组八种认知类型，只写入验证后的短小结论
+- 凭证、私钥与疑似敏感内容拒绝写入，SQLite 索引可随时重建
 
 ## 适用场景
 
-- 同时使用 Codex 和 Claude Code，希望两边共享项目偏好记忆
-- 用 Obsidian 直接查看和编辑 AI 记忆库
-- 需要召回命中与 useful/misleading 反馈来评估记忆质量
+- 同时使用 Codex 和 Claude Code 时共享项目上下文与个人偏好
+- 用 Obsidian 直接查看和编辑 AI 长期记忆目录
+- 把历史会话中有价值的结论沉淀为可复用认知
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L13: > **TL;DR｜一句话**：DNA Memory 是 AI 酋长 Andy 开源的本地优先 AI Agent 记忆 MCP 服务。适合同时使用 Codex、Claude Code、Claude Desktop、Hermes 的
+> L13: > **TL;DR｜一句话**：DNA Memory 是 AI酋长Andy 开源的本地优先 AI Agent 记忆 MCP 服务。适合同时使用 Codex、Claude Code、Claude Desktop、Hermes 的人。
+> L25: 作为可删除、可重建的索引。多个 AI 客户端通过同一个 MCP 服务召回、写入和反馈，
 > L97:           | stdio MCP
-> L159: 推荐将 dna-memory-loop 分发到各客户端。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ee918e74c259` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `33cbbaedd295` · [字段定义](../../DATASET.md)*

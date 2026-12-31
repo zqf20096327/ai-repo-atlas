@@ -2,9 +2,9 @@
 
 ⭐ 91 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Jjo37/new-acad) · 个人维护 · 中文 README
 
-**AutoCAD/Civil 3D 内置 AI 助手，自然语言操作 CAD**
+**装进 AutoCAD / Civil 3D 的内置 AI 工程助手，自然语言操作 CAD**
 
-跑在 AutoCAD / Civil 3D 进程内的工程助手插件，由三部分组成：C# 插件（TCP JSON-RPC 服务）、内嵌调色板面板 + Node relay（LLM 代理、上下文压缩、长期记忆）、274 个工具的 MCP 服务器。内置 Agent 对模型只暴露 2 个工具，由工程判断层路由到插件调用或 MCP，共 448 个 CAD 方法。覆盖图元批量操作、三维建模、曲面/路线/廊道/管网等专业域、位图描摹与知识库。仅支持 Windows 与 AutoCAD 2025-2027，需自备 LLM API Key。
+由 C3D 插件（C#，进程内执行绘图与建模 API）、面板 + relay（Node，转发自然语言与调用结果）和 MCP 服务器（274 个工具，默认暴露 35 个 canonical）三部分组成。内置独立 Agent 自带 LLM 代理、上下文压缩与长期记忆，对模型只暴露 2 个工具，由工程判断层决定任务走 TCP 通道还是 MCP。覆盖曲面、路线、廊道、管网、放坡等 Civil 3D 专业域，支持位图描摹、文件通道读取 docx/xlsx 等、用户知识库索引与决策链回放验证。仅支持 Windows 与 AutoCAD 2025-2027，需自备 LLM API Key。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 274 个 MCP 工具，任何 MCP 客户端（Claude Desktop/Cursor）可直接接入
-- 内置独立 Agent：自带 LLM 代理 + 上下文压缩 + 长期记忆，只填自己的 API Key
-- 位图→CAD 描摹与图纸尺寸标注分诊（v1.6.0）
-- 曲面/路线/廊道/放坡/管网等 Civil 3D 专业域操作与土方计算
+- 内置独立 Agent，只向模型暴露 2 个工具，456 个 CAD 方法经工程判断层调度
+- 274 个 MCP 工具可被 Claude Desktop / Cursor 等任何 MCP 客户端接入
+- 位图→CAD 描摹（色块/圆弧拟合/骨架线/描边）与图纸尺寸标注分诊
+- 用户知识库索引、结构化调用日志与 dry-run 回放验证
 
 ## 适用场景
 
-- 在面板里用自然语言指挥 Civil 3D 做廊道、曲面、放坡建模
-- 把规范/计算规则放进知识库让 AI 按项目做法出图
-- 用 Claude Desktop 或 Cursor 通过 MCP 直接操作 CAD 图纸
-- 批量修改图元属性、图层与三维实体
+- 用自然语言在 Civil 3D 里完成路线、曲面、廊道、管网建模
+- 把图片或扫描图纸描摹成 CAD 矢量线条
+- 通过 MCP 客户端远程调用 CAD 建模工具
+- 把规范与项目做法放进知识库供 AI 按需引用
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: > AutoCAD / Civil 3D 里的**内置 AI 工程助手**：自带大脑、直连 CAD，用户只需要一个自己的模型 Key
 > L15: 不是"给 AI 加一堆 CAD 工具"，而是**把一个懂 C3D 工程实践的 Agent 装进 CAD 里**。
-> L42: |`llm`（**默认**）|relay 自带 LLM 代理（OpenAI 兼容协议）。填自己的 API Key 就能跑，**不依赖任何外部平台**。安装向导里可选 DeepSeek / OpenAI / 通义 / Kimi / 
+> L52: |**Civil 3D 专业域**|**曲面**（创建、批量加点，支持任意文本格式走文件通道）；**路线**（样式、标签集、桩号查询）；**纵断面 / 图框**（样式与带集）；**装配与子装配**（含 AI 生成 SAC 部件：写
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `743ca6526780` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1c71f9506401` · [字段定义](../../DATASET.md)*

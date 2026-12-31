@@ -2,9 +2,9 @@
 
 ⭐ 205 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ausboss/ComfyUI-AusBoss) · [官网](https://registry.comfy.org/nodes/ausboss-nodes) · 个人维护
 
-**面向 ComfyUI 图像/视频工作流的节点扩展包**
+**面向 ComfyUI 的图像/视频工作流自定义节点包**
 
-作者为自己工作流编写的 ComfyUI 自定义节点集合，持续新增。功能覆盖：点击或按名称生成遮罩、拖拽手柄做裁剪/旋转/填充、修补与外绘后还原原始像素、分块放大到指定百万像素、视频时间线裁剪、文件夹批量处理、版式框、LoRA 栈及工作流书签/开关等工具。通过 ComfyUI-Manager 或命令行安装，依赖 ComfyUI 自带的 Pillow/NumPy/Torch/PyAV，模型权重不自动下载，示例工作流发布在 Civitai/Discord。
+作者为自己 ComfyUI 工作流制作的节点集合，覆盖图像与视频处理：点击或按名称生成蒙版、拖拽手柄完成裁剪/旋转/填充、局部重绘与外绘并保留原始像素、分块放大、视频时间线裁剪、文件夹批量处理、布局框、LoRA 堆叠加载器及工作流书签与开关等。通过 ComfyUI-Manager、comfy 命令行或 git clone 安装，依赖 ComfyUI 自带的 Pillow/NumPy/Torch/PyAV，模型权重不自动下载。另提供 SKILL.md 供 AI agent 学习其视频工作流。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Mask by Touch/Name：点击或文字描述生成物体遮罩
-- Stitch Inpaint：修补后未指定区域还原原始像素
-- Tiled Upscale：分块放大至目标百万像素，可选 SeedVR2/Kandinsky SR
-- 支持 AI agent 读取 SKILL.md 学习视频工作流用法
+- Mask by Touch 点击取蒙版、Mask by Name 按文本描述取蒙版与抠图
+- Stitch Inpaint 将未被要求修改的区域还原为原始像素
+- 支持 SeedVR2、Kandinsky SR 及放大模型的图像/视频 Upscale 与分块放大
+- 提供 npx skills add 安装的 agent 技能文件，供 Claude Code/Codex/Cursor 学习视频工作流
 
 ## 适用场景
 
-- 为 ComfyUI 工作流添加遮罩与修补能力
-- 图片批量放大与视频帧处理
-- 用 agent 辅助搭建和运行视频工作流
+- 为 ComfyUI 工作流添加蒙版、裁剪、局部重绘等图像编辑节点
+- 对图片和视频做放大与分块超分辨率处理
+- 批量对文件夹中勾选的图片运行同一工作流
+- 让本地 AI agent 学习并代为配置视频工作流
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L2:  ComfyUI nodes for image and video work.
-> L15: Most of them are for image and video work. ComfyUI's core nodes already cover the basics, like seeds, sizes and pro
-> L40: In **ComfyUI-Manager**, open the Custom Nodes Manager, search for **AusBoss** and install it. From the command line
+> L17: - **Mask by Touch:** click a thing on the picture and get its mask. Hover shows what a click would take, and **Fine
+> L53: The pack uses the Pillow, NumPy, Torch and PyAV that come with ComfyUI. Each example lists the models it needs on i
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `6f4a6bad641f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `95a21eee5dd4` · [字段定义](../../DATASET.md)*

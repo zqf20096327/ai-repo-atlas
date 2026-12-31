@@ -2,9 +2,9 @@
 
 ⭐ 294 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Comfy-Org/comfy-skills) · 组织维护
 
-**为 AI 编码 agent 提供生成图像/视频/音频/3D 的技能与 MCP 连接**
+**为 AI 编码 agent 提供 Comfy Cloud 图像/视频/音频/3D 生成技能与 MCP 连接**
 
-本仓库是 Comfy 官方维护的 agent 技能与插件合集，含三个 Claude Code 插件：comfy-cloud 通过托管 MCP 服务器生成图像、视频、音频、3D 并搜索模型/节点/模板；comfy-sdk 提供基于 Comfy SDK 与 Router 构建应用的指导文件；comfy-local 经 stdio MCP 驱动用户本地 ComfyUI 安装。安装走 /plugin marketplace 命令；comfy-local 依赖 uv（uvx）与 comfy-cli，comfy-mcp 按 PyPI 版本区间锁定；旧版 skills/ 平铺布局已被弃用冻结。
+该仓库托管三个 Claude Code 插件：comfy-cloud 打包托管 MCP 服务器与 Agent Skills，通过斜杠命令或自然语言触发图像、视频、音频、语音克隆、3D 生成及模型/节点/模板搜索，走 OAuth 登录 Comfy Cloud；comfy-sdk 仅提供 Comfy SDK 与 Router 的编码指导（单个 SKILL.md，无 MCP 服务器）；comfy-local 通过 uvx 启动 stdio comfy-mcp，驱动用户本机 ComfyUI 执行工作流。仓库同时是安装器与 MCP 服务器的单一来源，并给出技能编写规范：冻结稳定策略、运行时动态发现目录。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- comfy-cloud 插件捆绑托管 MCP 连接与 Agent Skills，OAuth 登录后可用
-- 12 个技能覆盖图像/视频/音频生成、语音克隆、3D 生成、背景移除、放大与模型/节点/模板搜索
-- comfy-local 通过 uvx 按需启动 comfy-mcp，驱动用户自己的 ComfyUI 安装
-- 编写规范要求技能分层：稳定方法可冻结，具体目录项运行时发现
+- comfy-cloud 插件一步打包托管 MCP 连接与 Agent Skills（12 个技能，如 generate-image/generate-video/clone-voice）
+- comfy-local 通过 comfy-mcp 驱动用户本机 ComfyUI 运行工作流
+- comfy-sdk 技能可复制到 Cursor 规则或 AGENTS.md 使用
+- 技能编写规则：稳定策略冻结、具体目录运行时通过工具发现
 
 ## 适用场景
 
-- 在 Claude Code/Cowork/chat 中用斜杠命令或自然语言生成图像与视频
-- 让 agent 基于本地 ComfyUI 工作流生成内容
-- 参照 SKILL.md 指南开发基于 Comfy SDK 的应用
+- 在 Claude Code/Cowork 中用自然语言生成和编辑图像、视频、音频
+- 用 agent 搜索 ComfyUI 模型、节点与工作流模板
+- 通过本地 MCP 让 agent 操作自己的 ComfyUI 安装
+- 基于 Comfy SDK 与 Router 构建应用时获取编码指导
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: Home of **Comfy skills and plugins for AI coding agents**. **`comfy-cloud`** is the Agent Skills and MCP connection 
-> L11: The **`comfy-cloud`** plugin bundles the Comfy Cloud MCP connection **and** Agent Skills in one step. The same plug
-> L46: It launches `comfy-mcp` on demand via `uvx`, so it needs `uv` (for `uvx`) and a `comfy-cli` at or above the minimum
+> L39: The **`comfy-local`** plugin connects Claude Code to `comfy-mcp`, the stdio MCP server that drives **your own** Com
+> L116: `comfy-cloud` is the Comfy Cloud plugin (hosted MCP connector + Agent Skills, with slash commands kept for Cowork 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `6913df62637d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `d2eff11e0f7b` · [字段定义](../../DATASET.md)*

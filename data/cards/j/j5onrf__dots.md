@@ -2,9 +2,9 @@
 
 ⭐ 122 · CSS · 推送 2026-12-28 · [GitHub](https://github.com/j5onrf/dots) · 个人维护
 
-**Hyprland 桌面 dotfiles 与本地 AI 配置的截图档案库**
+**Hyprland 桌面配置与主题截图归档，含本地 AI 集成**
 
-按时间线归档的 Hyprland/Waybar/Quickshell/Omarchy 桌面配置（dotfiles）展示仓库，收录 2024 年至今的主题截图与配色方案（Nord、Gruvbox、Catppuccin、Everforest 等），涉及 Noctalia-Shell、Caelestia-Shell、DankMaterialShell 等 Quickshell 界面。另含 local-ai 部分：Rs-Agent/RailBot Rust CLI 的本地 agent 界面主题（ChatGPT/Aistudio/Claude/Gemini 风格 JSON），及 Qwen 模型在 Zed 本地运行的截图。README 以图片展示为主，末尾声明 MIT 许可并提示需按系统自行适配。
+个人 dotfiles 展示仓库：按时间归档 Hyprland/Waybar/Quickshell/Omarchy 等桌面的主题配置与截图，覆盖 Noctalia-Shell、Caelestia-Shell、DankMaterialShell 等 shell 方案及 Matugen 配色、Rofi 主题、字体方案。其中 AI 部分：RailBot（基于 rs-agent CLI 的 Rust 独立二进制 UI，内嵌 HTML、支持 Claude/ChatGPT/Gemini/AiStudio 等主题 JSON）、Qwen 本地模型运行截图，以及本地 AI 环境集成。仓库声明需自行适配系统，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Hyprland/Waybar/Quickshell/Omarchy 多套主题的截图时间线归档
-- RailBot：基于 rs-agent 的 ~7.8 MiB Rust 单二进制本地 agent UI，UI 内嵌二进制
-- 主题以独立 JSON 文件组织，可调整颜色、圆角、字体等
-- MIT 许可，声明需自行适配系统
+- Hyprland/Waybar/Quickshell/Omarchy 配置与截图按时间归档（2024 至 2026）
+- RailBot：rs-agent CLI 基础的 Rust 独立 UI，内嵌 HTML，无 npm/CDN 依赖
+- 多个 shell 主题方案：Noctalia/Caelestia/DankMaterialShell/C-Shell
+- 含本地 Qwen 模型（35B-A3B GGUF）运行展示
 
 ## 适用场景
 
-- 寻找 Hyprland/Waybar/Quickshell 桌面主题与布局参考
-- 搭建 Omarchy 桌面时挑选 shell 与配色方案
-- 参考本地 Rust agent UI（RailBot）的轻量实现思路
+- 参考 Hyprland 桌面的主题与配置方案
+- 浏览基于 Omarchy/Quickshell 的桌面集成效果
+- 了解本地 LLM 与桌面环境的集成方式
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+ · 领域:桌面环境/Linux 桌面配置
 
 ## 证据(README 行号)
 
 > L1: # Hyprdots
-> L264: # Ai local-ai
-> L411:  - These are custom integrated. Adapt to your system. MIT license
+> L74: # Quickshell/Noctalia-Shell is the New Standard
+> L270: # Ai local-ai
+> L417:  - These are custom integrated. Adapt to your system. MIT license
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `fe879cfb754b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `f4c8340ec22d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 218 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ai-decentralized/Difflet) · 组织维护
 
-**跨加速器运行扩散 Transformer 推理的引擎：GPU/Trainium/TPU 统一 CLI、API 与服务**
+**面向多加速器的扩散 Transformer 推理运行时与推理服务**
 
-为扩散 Transformer 模型（FLUX、Qwen-Image、Wan、HunyuanVideo、LTX-2、MiniMax-H3）提供图像与视频生成推理：通过后端中立的算子接口（difflet.ops）在 NVIDIA GPU、AWS Trainium（AOT 与原生 PyTorch 两种后端）及实验性 Cloud TPU、Furiosa RNGD 上运行。提供三个入口：一次性生成的 CLI、OpenAI 兼容的常驻 HTTP 服务器（difflet serve）、镜像 diffusers 的 Python API（DiffletPipeline）。支持张量/序列/上下文/数据并行、CFG-parallel、TeaCache 加速、多形状编译与 JSONL 批处理。GPU 路径无编译步骤，Trainium 路径首跑 AOT 编译并缓存产物。
+提供统一 CLI、Python API 与 OpenAI 兼容 HTTP 服务器三个入口，在同一引擎上运行 FLUX、Qwen-Image、Wan、HunyuanVideo、LTX-2、MiniMax-H3 等文生图/文生视频模型。后端覆盖 NVIDIA CUDA、AWS Trainium（AOT 与原生 torch-neuronx）、实验性 Cloud TPU 与 Furiosa RNGD，支持 TP/SP/CP/CFG-parallel/DP 多种并行布局、内容寻址的编译产物缓存与 TeaCache 步跳过；模型代码通过 backend-neutral 的 difflet.ops 接口编写。CPU 后端仅用于数值测试与 CI，不做生成。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 同一引擎覆盖 CUDA、Trainium（AOT/neuron 原生）、TPU、Furiosa 四类后端
-- CLI、OpenAI 兼容服务器、镜像 diffusers 的 Python API 三个入口
-- TP/SP/CP/DP/CFG-parallel 多种并行布局与 JSONL 批处理
-- 内容寻址的编译产物缓存与多形状 bucket 编译
+- 一个 CLI/API/服务端覆盖 CUDA、Trainium、TPU 等多加速器后端
+- 支持 TP、SP、CP、CFG-parallel、DP 五种并行方式
+- OpenAI 兼容常驻 HTTP 服务器（/v1/chat/completions 与 Videos API）
+- JSONL 批处理与多形状编译产物（--shapes）共享单份权重
 
 ## 适用场景
 
-- 在 AWS Trainium 上以多种并行方式部署文生图/文生视频模型
-- 用 OpenAI 兼容服务器对外提供扩散模型图像视频生成
-- 对比同一模型在 GPU 与 TPU 上的推理表现
+- 在 AWS Trainium 上批量生成文生图/文生视频内容
+- 用 OpenAI 兼容接口把视频模型接入现有服务
+- 对长序列视频生成做上下文并行切分以降低显存
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L4: **Run diffusion transformers on NVIDIA GPUs, AWS Trainium and (experimentally) Cloud TPU: FLUX, Qwen-Image, Wan, Hun
 > L35: Difflet handles the full lifecycle of a diffusion model: model download, compilation where the
+> L48: Three entry points share one engine:
 > L50: - **`difflet` CLI** — `run` for one-shot generation, or `download → compile → generate` staged.
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9c27d1658fd5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `948a6543fdea` · [字段定义](../../DATASET.md)*

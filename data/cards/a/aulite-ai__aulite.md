@@ -1,10 +1,10 @@
 # aulite-ai/aulite
 
-⭐ 254 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/aulite-ai/aulite) · 个人维护
+⭐ 254 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/aulite-ai/aulite) · 组织维护
 
-**自托管 LLM 代理：审计日志+EU AI Act/GDPR 风险筛查**
+**自托管 LLM 代理：记录防篡改审计日志并标记 EU AI Act/GDPR 风险**
 
-部署在应用与 AI 服务商之间的 HTTP 代理，应用仅需修改 base URL。对每个请求与响应做关键词规则筛查（146 条规则覆盖 Annex III 全部 8 类高风险领域、11 种欧洲个人数据格式模式），并写入 SHA-256 哈希链的防篡改审计日志（SQLite），可经 /verify 端点验证完整性。生成按条款组织的 PDF 报告（Art. 12/27/72/73），带仪表盘展示风险趋势与被标记请求。可选 LLM Judge 做语义分析；支持 SSE 流式。README 声明其为工具而非法律意见，使用不等于合规。
+部署在应用与语言模型之间的自托管代理：以 OpenAI 格式转发请求，对每次请求与回答按 146 条规则检查 EU AI Act/GDPR 关注的措辞（8 个 Annex III 领域、个人数据格式），支持咨询与强制两种模式（4 分标记、7 分拒绝，可调）。每条请求写入哈希链防篡改的 SQLite 日志，可发布至 Sigstore Rekor，并生成四种对应 AI Act 义务的 PDF 报告。规则包带签名与版本记录。限制：纯规则对自由措辞与非英语覆盖有限，可选启用发送文本至 Anthropic 的 LLM judge。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- SHA-256 哈希链防篡改审计日志，/verify 端点随时验证
-- 146 条关键词规则覆盖 EU AI Act Annex III 全部 8 类领域，确定性检查开销 <5ms
-- 生成 Art. 12/27/72/73 对应的 PDF 合规报告草稿
-- 支持 OpenAI/Anthropic/Azure OpenAI 及任意 OpenAI 兼容 API，按模型名自动路由
+- 哈希链防篡改审计日志，可发布至 Sigstore Rekor 公共透明日志
+- 146 条规则覆盖全部 8 个 Annex III 领域，规则包带签名与版本记录
+- Advisory/Enforcing 两种模式，评分阈值可调，支持流式响应
+- 生成对应 AI Act Art. 12/27/72/73 义务的四种 PDF 与 JSON 报告
 
 ## 适用场景
 
-- 为受 EU AI Act 约束的高风险 AI 系统留存可验证的操作日志
-- 雇佣/信贷/保险等场景筛查请求中的合规风险措辞
-- 审计时向检查方出示可自行验证完整性的日志
+- 为 EU AI Act 高风险系统的日志留存与监控义务提供证据
+- 拦截招聘、信贷等场景中的违规请求措辞
+- 审计应用对 AI 的全部调用记录并按需擦除个人数据
 
 ## 场景标签
 
-`LLM 可观测性` `模型网关` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L21: Aulite is a transparent HTTP proxy that sits between your application and any AI provider. It screens every request
-> L116: **Provider Support**
-> L143: Self-hosted. Single Docker container. The audit log stays on your infrastructure. Requests go to the AI provider y
+> L12: Aulite is a self-hosted proxy between your application and its language models. It checks every request and answer 
+> L84: Aulite works with OpenAI, Anthropic, Azure OpenAI and everything that speaks the OpenAI format, such as Ollama, vLL
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7f44954a55e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `d898699afe19` · [字段定义](../../DATASET.md)*

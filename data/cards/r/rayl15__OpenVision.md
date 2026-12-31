@@ -2,9 +2,9 @@
 
 ⭐ 296 · Swift · MIT · 推送 2026-12-28 · [GitHub](https://github.com/rayl15/OpenVision) · 个人维护
 
-**连接 Meta Ray-Ban 眼镜与 AI 助手的开源 iOS 应用**
+**把 Meta Ray-Ban 眼镜接入多种 AI 后端的开源 iOS 应用**
 
-面向 Meta Ray-Ban 智能眼镜用户的 iOS 应用：将眼镜的拍照、视频流接入七个 AI 后端，覆盖本地 MLX 模型（Qwen/Gemma/SmolVLM2）、Apple Intelligence、OpenAI、Grok、Gemini Live、OpenClaw 与自建 Hermes 服务器。提供语音唤醒对话、实时视频问答、设备端人脸识别、会议转录与摘要、联网搜索及免手操作工具（计时器、提醒、日历）。支持完全离线路径（本地模型 + Kokoro 语音），转录与音频可全部留在手机上。需 macOS + Xcode 自行构建。
+面向 Meta Ray-Ban 智能眼镜用户的 iOS 客户端，Swift 编写（iOS 18+，MIT 许可）。提供七个 AI 后端：本地 MLX 模型（Gemma、Qwen、Bonsai、LFM3-VL 等按需下载/删除）、Apple Intelligence、OpenClaw、Gemini Live、OpenAI（含 OpenAI 兼容端点）、Grok、Hermes。支持实时语音+视频问答、端上照片识别与人脸识别（Apple Vision）、手机端会议转写与 AI 总结（含印地语/英语混合）、语音唤醒与免手操作工具（定时器、提醒、日历、笔记）。云端路径需 API 密钥或订阅登录；本地路径可完全离线运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 七个 AI 后端可选，含完全离线的 MLX 本地模型路径
-- SmolVLM2 支持设备端照片问答与无信号实时视频
-- Apple Vision 设备端人脸识别，照片不出手机
-- 会议转录在手机端完成，摘要由所选 AI 后端生成
+- 七个 AI 后端可选，本地 MLX 路径零 API 成本、可完全离线
+- 实时视频模式：Gemini Live、OpenAI Realtime API 或端上视觉模型
+- 手机端会议转写（SpeechAnalyzer）+ AI 后端总结，音频不上传
+- 端上人脸识别（Apple Vision computeDistance）与照片识别
 
 ## 适用场景
 
-- 戴眼镜旅行时实时翻译菜单、路牌
-- 做饭或动手时免手提问获得步骤指引
-- 会议记录在手机端转录并由 AI 生成行动项
-- 识别见过的人并在设备端记住姓名
+- 戴着眼镜在国外实时翻译菜单和路牌
+- 做饭或修理时免手提问获取步骤指导
+- 开会时手机记录转写并自动生成决议与行动项
+- 无网络环境下用本地模型完成语音助手与拍照识别
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` `人脸识别` · 领域:对话与助手
+`AI 助手` `语音 Agent` `语音识别` `人脸识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5:  The open-source iOS app connecting Meta Ray-Ban smart glasses to AI assistants — cloud or fully on-device.
-> L44: ### Seven AI Backends — Cloud or Fully On-Device
+> L45: - **Local (MLX)**: A **choice of on-device models** via Apple MLX — Gemma 4 E2B, Qwen 3.5 0.8B, Bonsai 2 (2B/4B), L
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `0bf16f3e5779` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `02292bb0a989` · [字段定义](../../DATASET.md)*

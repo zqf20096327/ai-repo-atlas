@@ -2,9 +2,9 @@
 
 ⭐ 1,764 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/wzc520pyfm/open-intelligent-ui) · [官网](https://open-intelligent-ui.pages.dev) · 个人维护 · 中文 README
 
-**开发者框架：LLM 基于设计文档流式生成实时 UI**
+**无组件目录的生成式 UI 框架：模型按 UI SDK 与 DESIGN.md 写页面**
 
-面向前述前端/全栈开发者的生成式 UI 框架：模型按系统提示书写 IUI 标记语言，渲染器将流式输出转为实时界面。UI SDK 提供 55 个组件的行为，DESIGN.md 设计令牌转为 CSS 变量并注入提示词；支持 React/Vue/Svelte/Solid/Web Components 五种渲染器，内置 checkMarkup/repairMessage 的输出校验与自动修复循环。运行需 Node 22+ 与 pnpm，无目录式组件注册，模型自由布局但不执行任意 HTML/JS。
+前端库与工具链：模型输出 IUI 标记语言，渲染器将流式标记转为实时界面；UI SDK 提供 55 个控件的行为，模型用布局、SVG 与 CSS 决定外观；DESIGN.md 中的设计 token 转为 CSS 变量并注入系统提示，换文件即换主题。提供 checkMarkup/repairMessage 的服务端校验与修复回路，支持 React/Vue/Svelte/Solid/Web 五种渲染器。需 Node 22+ 与 pnpm 运行 Playground，实际生成需接入 LLM API key。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 模型书写 IUI 标记，渲染器流式转为实时界面，无需组件目录
-- DESIGN.md 令牌转 CSS 变量并进系统提示，换文件即换主题
-- checkMarkup + repairMessage 服务端校验与自动修复循环
-- 同一标记输出到 React/Vue/Svelte/Solid/Web Components 五种渲染器
+- 模型生成 IUI 标记，五种框架渲染器共享同一提示与标记
+- DESIGN.md token 转 CSS 变量，随包提供 4 个设计主题
+- 服务端 checkMarkup/repairMessage 校验与修复回路
+- UI SDK 提供 55 个控件入口、367 个部件，按名懒加载
 
 ## 适用场景
 
-- 让 LLM Agent 在聊天中生成可交互的数据看板与工作台
-- 为产品接入流式生成界面并带输出校验与修复
-- 基于自定义 DESIGN.md 生成符合品牌设计的界面
+- 让 LLM agent 在产品内实时生成可交互的仪表盘与工作台界面
+- 按自有设计系统约束模型产出的界面风格
+- 构建读写型 agent 界面，通过工具调用直接读写数据
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`Agent 框架` `代码生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.
-> L9: The model writes MDX-like markup; the renderer turns that stream into a live interface. UI SDK gives the behavior of
-> L86: npm install @open-intelligent-ui/react @open-intelligent-ui/core @ui-sdk/react @ui-sdk/core
+> L11: Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.
+> L15: The model writes MDX-like markup; the renderer turns that stream into a live interface. UI SDK gives the behavior o
+> L102: Coding agents: copy `skills/integrate/SKILL.md` and read `llms.txt`. The chat model that *writes* interfaces shoul
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e743ce8c25e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6e8fc13c7f5d` · [字段定义](../../DATASET.md)*

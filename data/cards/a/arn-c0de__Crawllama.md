@@ -2,9 +2,9 @@
 
 ⭐ 108 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/arn-c0de/Crawllama) · 个人维护
 
-**本地优先的 AI 研究代理：结合网络搜索与 RAG 回答问题**
+**本地优先 AI 研究代理：本地 LLM + 网络搜索与 RAG 回答问题**
 
-本地运行的 Python AI 代理，默认通过 Ollama 进行本地 LLM 推理，可选 OpenAI/Anthropic/Groq 云端后端；将查询经自适应复杂度路由（LOW/MID/HIGH）与 6 节点 LangGraph 多跳推理，结合多提供商网络搜索（ddgs/Brave/Serper）与内嵌 ChromaDB RAG 生成回答。附带 OSINT 套件（邮箱/电话/IP/域名/社交/公司情报）、Tor 匿名模式、带 RBAC/CSRF/审计日志的 FastAPI REST 服务器、健康监控仪表盘与模型 A/B 评测（Model Arena）。提供 CLI 与 REST API 两种使用方式；非商业许可，禁止商用集成。
+基于 Python 的本地 AI agent，默认通过 Ollama 在本地运行 LLM 推理，结合多源网络搜索（ddgs/Brave/Serper）与内置 ChromaDB RAG 检索，经由自适应复杂度路由与 LangGraph 多跳推理生成回答。提供交互式 CLI 与带 RBAC/CSRF 的 FastAPI REST 服务，附带 OSINT 套件（邮箱/电话/IP/域名/社交）、Tor 匿名模式、插件系统与健康监控。要求 Git、Ollama 与 Python 3.11.5+，通过 uv 同步环境运行。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 默认 Ollama 本地推理，可选 OpenAI/Anthropic/Groq 切换
-- ChromaDB 混合检索 RAG 与多提供商网络搜索回退
-- OSINT 情报套件与 Tor 全局匿名模式（fail-closed 电路验证）
-- FastAPI 服务器含 3 层 RBAC、CSRF、Redis 限速与审计日志
+- 默认 Ollama 本地推理，可选切换 OpenAI/Anthropic/Groq 云后端
+- ChromaDB 混合检索 RAG 与 6 节点 LangGraph 多跳推理
+- OSINT 套件与 Tor 全局匿名模式（fail-closed 电路验证）
+- FastAPI 服务带 RBAC、CSRF、审计日志与 Redis 限流
 
 ## 适用场景
 
-- 在本地用 CLI 或 REST API 让代理结合搜索与 RAG 回答问题
-- 对邮箱、IP、域名、公司等信息做 OSINT 情报收集
-- 需要 Tor 匿名出口的隐私敏感联网查询
-- 通过 Model Arena 对不同模型回答做 A/B 评测
+- 本地化环境下让 AI 代理联网检索并回答问题
+- 对公开信息做合规的 OSINT 调查（邮箱/域名/IP 等）
+- 通过 REST API 将问答代理集成到自有系统
+- 在隐私敏感场景用 Tor 模式路由所有出站流量
 
 ## 场景标签
 
-`Agent 框架` `网页抓取` `RAG` `模型评测` · 领域:Agent 开发
+`RAG` `网页抓取` `科研工具` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L12: **Local-first AI research agent combining Adaptive Multi-Hop Reasoning, OSINT intelligence, ChromaDB RAG, Tor mode,
 > L20: CrawlLama runs LLM inference locally via **Ollama** by default (with optional **OpenAI**, **Anthropic**, and **Groq
+> L59: |**Adaptive & Multi-Hop Agents**|Automatic `LOW / MID / HIGH` complexity routing, explicit search-intent floor (EN+
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b35216e9f749` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f932952c5c9a` · [字段定义](../../DATASET.md)*

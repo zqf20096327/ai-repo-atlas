@@ -2,9 +2,9 @@
 
 ⭐ 254 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile) · [官网](https://anythingllm.com/mobile) · 组织维护
 
-**本地优先的手机 AI 助手：端侧模型+文档+定时任务**
+**本地优先的移动端 AI 助手，数据留在手机上**
 
-AnythingLLM 的移动端（Android），采用混合架构：手机作为 agent 宿主，模型可选端侧 GGUF 推理（llama.rn）、局域网内 LM Studio/Ollama/llama.cpp 等，或云服务商。功能含屏幕级默认助手、任意应用划词处理、后台定时任务、端侧 RAG（PDF/Word/Excel，嵌入与重排均在本地）、文档生成、记忆系统、Hugging Face 模型浏览与下载（带机型适配标记）。当前仅支持 Android，iOS 未支持；贡献需签署 CLA。
+Mintplex Labs 出品的 Android AI 助手应用，采用混合架构：手机作为 agent harness，模型可来自端侧 GGUF 推理、局域网内 LM Studio/AnythingLLM Desktop/llama.cpp 或云服务商。功能包括系统级默认助手、任意应用内划词处理、定时后台任务、端侧 RAG（PDF/Word/Excel，嵌入与重排序均在设备上）、带引用的网页搜索、文档生成、记忆系统与聊天导出。需 Google Play 下载；iOS 未支持。贡献需签署 CLA。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ AnythingLLM 的移动端（Android），采用混合架构：手机作为 agent 
 
 ## 能力要点
 
-- 端侧 GGUF 推理（llama.rn）与多模态图片对话，离线可用
-- 端侧 RAG：嵌入、向量库与重排均在手机本地完成
-- 默认助手/划词工具栏/分享入口等系统级集成
-- 支持 20+ 提供商及任意 OpenAI 兼容 API，含自动模型发现
+- 端侧 GGUF 推理（llama.rn），离线可用，含多模态图像对话
+- 端侧 RAG：嵌入、向量库与重排序全部在设备上运行
+- 可设为手机默认助手并读取屏幕内容，划词润色/总结/解释
+- 支持数十个本地与云端 provider，自动发现模型
 
 ## 适用场景
 
-- 在无网络环境下离线使用 AI 对话与文档问答
-- 把手机设为默认助手，随时对屏幕内容提问
-- 设置定时后台任务如每日新闻摘要
-- 本地读取和管理 Hugging Face 上的 GGUF 模型
+- 离线环境下在手机上私有使用 LLM 助手
+- 对手机里的 PDF/Word/Excel 做本地文档问答
+- 设置定时任务如每日新闻摘要并在锁屏收到通知
 
 ## 场景标签
 
@@ -39,7 +38,8 @@ AnythingLLM 的移动端（Android），采用混合架构：手机作为 agent 
 ## 证据(README 行号)
 
 > L28: Mobile devices, even the most cutting edge, are quite limited in models they can run before they overheat or run ou
-> L102: ### Supported Providers
+> L76: - **On-device LLM inference** - Run GGUF models locally with llama.rn (llama.cpp for React Native). Works with no s
+> L106: |On-device (GGUF via llama.rn)|Local inference, works offline|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `e7ded4a5d519` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `7ef945f9cb79` · [字段定义](../../DATASET.md)*

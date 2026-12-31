@@ -2,15 +2,15 @@
 
 ⭐ 86 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/AutomatosAI/automatos-ai) · [官网](https://automatos.app) · 组织维护
 
-**自托管的多智能体运行平台：一个助手调度一支 AI 代理团队**
+**自托管 AI 代理操作系统：一台机器运行多代理工作团队**
 
-以'AI 操作系统'形态组织的多智能体平台：用户通过 Auto 助手对话，请求被路由到带有技能、工具与知识的专业化 agent，产出报告、代码、内容等 Deliverables。本地版通过 git clone 与 docker compose 运行，Postgres+pgvector、Redis、MinIO 在栈内；模型与 Composio 工具均自带 key，600+ 模型经 provider registry 接入，支持把本机 Claude Code/Codex/Copilot CLI 会话作为 agent 运行时；含 RAG、知识图谱、Playbook、Marketplace 与语音输入。Hosted 版（2026-11 beta）与企业版在建。
+Automatos AI 以 Docker Compose 自托管形式提供多代理运行平台：用户与单一助手 Auto 对话，由其将任务分派给具备技能、工具与知识的专职代理，产出报告、代码、内容等 Deliverables。本地版 Apache-2.0，无需账号或许可密钥；模型经 OpenRouter、直连 API 密钥或 NVIDIA 托管开源模型接入（600+ 模型、7+ 提供商），应用工具经 Composio（1,500+）。支持 Workflow（YAML）、Mission、Playbook 三种编排，含 RAG 知识库与 Knowledge Graph。iPhone 应用 Automatos Go 处于 TestFlight 测试阶段；托管版 Automatos Studio 计划 2026 年 11 月开启 beta。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 一个 Auto 助手对话路由到多个专职 agent，产出 Deliverables
-- 600+ 模型跨 7+ 提供商接入，1,500+ Composio 工具（自带 key）
-- 本机 Claude Code 订阅可作为 agent 运行时（session mode）
-- 本地版 Apache-2.0 全量功能，无账号与许可证要求
+- 单聊天入口 Auto 路由至多代理，产出 Deliverables（报告/代码/内容）
+- 600+ 模型经 7+ 提供商注册表接入，1,500+ Composio 工具（自带密钥）
+- 自有 Claude Code/Codex/GitHub Copilot CLI 会话可作为会话型代理（本地版专属）
+- Workflow/Playbook/Mission 三层编排与 RAG + Knowledge Graph
 
 ## 适用场景
 
-- 在自己机器上自托管一支执行报告/内容/分析任务的 agent 团队
-- 把已有 Claude Code 订阅纳入统一管理的 agent 编排
-- 通过 Composio 让 agent 连接 1,500+ 应用并执行多步骤 Playbook
-- 用 RAG 与知识图谱管理文档并供 agent 检索使用
+- 在自己机器上运行一支 AI 代理团队处理研究与写作任务
+- 用 Workflow 与 Playbook 编排可重复的自动化流程
+- 通过 Composio 连接外部应用并经审批控制敏感操作
+- 将自己的 Claude Code 订阅接入为代理运行时
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L22: Automatos is an operating system for AI work. You talk to one assistant, **Auto**, and it hands the work to special
-> L92: |**Local edition**|Clone the repo, set three secrets, `docker compose up`. No login, one workspace, one operator; P
+> L80: |A shell|**Auto** — one chat that routes your request to the right agent, tool, Workflow or Playbook|
+> L85: |Drivers|**1,500+ tools** through Composio and **600+ models across 7+ providers** through one provider registry|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3b758e9c964a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `143355b151a6` · [字段定义](../../DATASET.md)*

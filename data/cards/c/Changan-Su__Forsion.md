@@ -2,15 +2,15 @@
 
 ⭐ 243 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Changan-Su/Forsion) · [官网](https://forsion.net) · 个人维护 · 中文 README
 
-**本地优先的个人知识库工作台，内置可操作本地文件的 AI agent**
+**本地优先的第二大脑工作台：文件在一个桌面，AI 与你协作**
 
-Forsion 是一个本地优先的第二大脑工作台：笔记、文件与项目以本地 Markdown 等纯文件形式保存，内置 agent Tangu 在回答前读取本地文件，输出可保留为组件/笔记，文件改动可逐项撤销。提供块编辑器、数据库、白板、PDF 标注、插件系统（官方插件 20+）与插件商店；支持四档审批级别、多 agent 协作、主动 agent Muse 与 AGENT.md/HUMAN.md 人机协作文件。桌面端功能最全（可操作本地文件与命令），另有 Web、Android、终端与无界面 HTTP/SSE 服务。云服务 Forsion Island 为 Beta 且不包含在本仓库。
+一款本地优先的个人知识管理桌面工作台：基于本地 Markdown 文件的块编辑器、数据库、白板与日历，内置 Tangu agent 读取用户文件后回答并产出可保留的结果；提供插件系统（官方日历亦为插件）、Tangu 沙盒试运行、四级审批与文件改动撤销、多 agent 协作、Muse 主动代理、跨端同步与 Forsion Island 云服务（独立于本仓库）。提供 macOS/Windows/Linux/Android/Web/Terminal 多端，默认本地存储，按条目选择同步。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,21 +20,20 @@ Forsion 是一个本地优先的第二大脑工作台：笔记、文件与项目
 
 ## 能力要点
 
-- Tangu agent 读取本地文件后回答，文件改动逐条列出并可撤销
-- 模型可切换：托管模型、自有 API key、OpenAI 兼容端点、本地 Ollama、订阅登录
-- 插件系统：日历本身即插件，支持 Tangu 在沙盒中代写插件
-- 跨端同步默认不上云，逐项选择同步；另有终端 CLI 与 HTTP/SSE 服务
+- Tangu agent 读取本地文件后回答，答案带可复算的交互卡片
+- 插件系统：一个包可含界面、agent 工具、agent 与 Space，Tangu 可代写插件并在沙盒试运行
+- 四级审批与逐文件/逐回合撤销，Word/Excel/PowerPoint 改动逐条写回
+- AGENT.md/HUMAN.md 等文件化的协作与记忆机制，可导入 Claude Code/Codex/Gemini CLI 记忆
 
 ## 适用场景
 
-- 在本地 Markdown 知识库中与 AI 对话处理笔记和文档
-- 通过插件扩展工作台界面与 agent 工具
-- 让 agent 自动执行计划任务并经审批后修改文件
-- 多设备（桌面/Web/Android/终端）共享同一账号与 agent
+- 在一个工作台里管理笔记、数据库、白板和日历
+- 让 agent 读取本地文件做问答、改稿和自动化任务
+- 离线或私有环境下用本地 Ollama 模型处理个人笔记
 
 ## 场景标签
 
-`知识库管理` `多智能体` · 领域:Agent 开发
+`知识库管理` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `0bc2bd149a23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b9516d791949` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 3,503 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/minitap-ai/mobile-use) · [官网](https://minitap.ai) · 组织维护
 
-**用自然语言驱动 AI agent 操作 Android/iOS 设备**
+**用自然语言操控真实 Android/iOS 设备完成任务的 AI agent**
 
-mobile-use 是一个开源 AI agent，通过自然语言指令控制 Android 或 iOS 设备执行任务，如发送消息、在应用间导航、按描述抓取并结构化应用内数据（如输出 JSON）。基于 LangChain/LangGraph 构建多 agent 系统，LLM 提供方可配置，也支持任何 OpenAI 兼容接口或本地模型。提供 Docker 快速启动（仅 Android）与源码手动安装两种方式；iOS 仅支持模拟器，物理 iOS 设备尚未支持，对游戏类应用因缺少无障碍树数据效果有限。
+开源 AI agent，通过自然语言指令控制 Android 或 iOS 设备，理解命令后与 UI 交互执行任务，如发送消息、导航应用，并可按自然语言描述从应用中抓取数据并输出结构化 JSON。基于多 agent 架构（含 LangGraph 相关主题标签），LLM 提供方可配置，支持 OpenAI 兼容接口与本地模型。README 注明对游戏类应用效果有限（无无障碍树数据）；物理 iOS 设备暂不支持，仅支持 iOS 模拟器；Docker 快速启动目前仅覆盖 Android。以 PyPI 发布并提供文档与论文。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@ mobile-use 是一个开源 AI agent，通过自然语言指令控制 Android 或
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 自然语言控制真实 Android/iOS 设备界面
-- 自然语言描述即可从任意应用抓取数据并输出结构化格式（如 JSON）
-- 支持 OpenAI、Google、xAI、OpenRouter、MiniMax、Anthropic 等 LLM 提供方，及本地/OpenAI 兼容后端
-- README 称在 AndroidWorld benchmark 达成 100% 完成率，并附研究论文引用
+- 自然语言控制 Android/iOS 设备执行任务
+- 按自然语言描述抓取应用数据并输出结构化 JSON（如 JSON）
+- LLM 提供方可配置，支持 openai-api 兼容接口与本地 LLM
+- README 称完成 AndroidWorld 基准全部任务
 
 ## 适用场景
 
-- 用一句话让手机自动完成消息发送、应用导航等任务
-- 从 App 中提取信息并按自定义 JSON 格式输出
-- 对 Android/iOS 应用进行自然语言驱动的自动化测试（QA）
-- 接入自选 LLM 提供方或本地模型运行移动自动化 agent
+- 用自然语言让手机自动完成发消息、导航应用等操作
+- 从任意 App 中提取信息并整理成结构化数据
+- 移动应用的自动化 QA 测试
 
 ## 场景标签
 
@@ -40,7 +39,7 @@ mobile-use 是一个开源 AI agent，通过自然语言指令控制 Android 或
 
 > L18: Mobile-use is a powerful, open-source AI agent that controls your Android or IOS device using natural language. It 
 > L26: - 📊 **Data Scraping**: Extract information from any app and structure it into your desired format (e.g., JSON) usin
-> L252: ## 🔎 Agentic System Overview
+> L27: - 🔧 **Extensible & Customizable**: Easily configure different LLMs to power the agents that power mobile-use. Suppo
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `0ca0d7f64e46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `69dc68824077` · [字段定义](../../DATASET.md)*

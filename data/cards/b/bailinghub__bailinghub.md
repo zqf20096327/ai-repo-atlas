@@ -2,9 +2,9 @@
 
 ⭐ 121 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/bailinghub/bailinghub) · [官网](https://www.bailinghub.com) · 组织维护 · 中文 README
 
-**让 Agent 经治理安全操作现有业务后台的开源中枢**
+**让 Agent 受治理地对话操作已有业务后台的开源自托管中枢**
 
-面向已有商城、SaaS、CRM、ERP 与内部管理系统的自托管 Agent 业务执行中枢：业务系统通过 OpenAPI/SDK/ACC 契约声明可开放的动作，中枢负责身份绑定、能力范围裁剪、白名单、风险分级、限流、审批与全程审计，业务后端仍按原有租户和角色做最终授权。提供网页聊天组件、本地智能体和 API/生态平台三种入口。服务端为 Node.js/TypeScript，需 MySQL 持久化，支持 Docker 与一键脚本部署，目前处于早期公开验证阶段。
+面向已有商城、SaaS、CRM、ERP 的 Agent 业务执行中枢：业务系统通过 OpenAPI/SDK/ACC 契约声明可开放的动作，Agent 从网页聊天、本地智能体或 Dify/n8n/MCP 等入口以自然语言触发调用；中枢负责身份绑定、能力裁剪、白名单、风险分级、限流、审批与全程审计 trace，业务系统保留最终权限裁决。不接管业务数据库、不做浏览器 RPA；服务端为 Node.js/TypeScript，需独立 MySQL 持久化。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- A2B（Agent-to-Business）执行治理：能力裁剪、签名、审批、幂等与审计留痕
-- 三种入口（网页聊天/本地智能体/Client API）共用同一套业务身份与治理规则
-- 高风险写操作先冻结调用快照进入审批，批准后只执行获批的那次请求
-- 使用 ACC（Agent Capability Contract）契约模型编译 OpenAPI/SDK 为统一工具定义
+- 能力声明契约 ACC：把 OpenAPI/SDK 编译为统一工具定义并治理调用
+- 高风险写操作先冻结调用快照进入审批，批准后仅放行一致请求
+- 三种入口（网页聊天/本地智能体/Client API）共享同一套能力与审计
+- 全程 trace 留痕，Agent Session 可撤销、任务可暂停
 
 ## 适用场景
 
-- 让用户通过对话查询订单、创建工单、发起退款等真实业务操作
-- 已有 Dify/n8n/MCP 或本地 Agent 的团队复用一套业务身份与审计
-- 退款、删除等高风险后台操作纳入审批与追溯流程
+- 给现有商城后台加一个能查订单、办退款审批的对话助手
+- 复用已有 MCP/Dify/n8n 入口接入统一的业务身份与审计
+- 让本地 Agent 在权限与审批边界内操作 CRM/ERP 数据
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: **BailingHub（百灵中枢）**是一个面向现有商城、SaaS、CRM、ERP 和内部管理系统的开源 Agent 业务执行中枢。
+> L73: 1. **业务系统声明能力**：只开放准备交给 Agent 的查询、创建、修改或申请动作。
 > L76: 4. **BailingHub 执行治理**：白名单、风险等级、限流、确认、审批和幂等规则在调用前生效。
-> L93: ACC（Agent Capability Contract） 是 A2B 场景下的开放能力声明契约，独立规范仓库位于 agent-capability/agent-capability-contract。BailingHub 使用
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `494c95ebac7d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3e1273a37abe` · [字段定义](../../DATASET.md)*

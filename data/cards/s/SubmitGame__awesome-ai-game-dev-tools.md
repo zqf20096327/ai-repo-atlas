@@ -2,9 +2,9 @@
 
 ⭐ 109 · Python · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/SubmitGame/awesome-ai-game-dev-tools) · [官网](https://submitgame.github.io/awesome-ai-game-dev-tools/) · 个人维护
 
-**AI 游戏开发工具清单：143 个活跃开源工具分类编目**
+**游戏开发与游戏解包重制领域的 AI 工具目录清单**
 
-一份每日刷新的 awesome 清单，收录用于游戏开发、反编译、改造与混搭自有游戏的 AI 工具，按标签过滤浏览于配套网站。收录标准为 GitHub 仓库 100+ 星且近一年有提交，星数取自 GitHub API，数据存于 data/tools.json。内容分为反编译与逆向、经典 decomp/recomp、agent 驱动 mod、混搭作品、AI 替换资产、Agents 与 MCP 服务器等章节，另附视频讲解与教程指南列表。
+以 awesome 清单形式收录 AI 游戏开发工具，按两大板块组织：一是对用户已拥有游戏的反编译、改模（modding）与跨游戏混合，覆盖逆向工程 MCP 工具、经典 decomp/recomp 项目、agent 驱动改模与 AI 资产替换工具；二是编程 agent 与 MCP 服务器，包含接入 Unity、Godot、Unreal、Blender 的桥接工具。收录标准为 GitHub 100+ stars 且一年内有更新，星数取自 GitHub API 并每日刷新，数据存放于 data/tools.json，另提供带标签过滤的网站。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 143 个活跃工具，星数经 GitHub API 拉取并每日刷新
-- 按反编译/逆向、agent mod、MCP 服务器等类别组织条目
-- 附配套网站支持标签过滤浏览
-- 另维护 companion 清单跟踪数百个已反编译/重编译游戏
+- 收录 143 个活跃工具（含 59 个不活跃条目），星数取自 GitHub API 并每日刷新
+- 覆盖逆向工程 MCP 工具（Ghidra/IDA/radare2 等接入）与经典 N64 decomp/recomp 资源
+- 包含接入 Unity、Godot、Unreal、Blender 的 MCP 桥接与 agent 工具
+- 配套教程、指南与视频讲解，并另维护 decomp 游戏姊妹清单
 
 ## 适用场景
 
-- 查找接入 Unity/Godot/Unreal 的 MCP 服务器与 agent 工具
-- 寻找 AI 反编译与游戏混搭的教程和工具
-- 为游戏资产寻找 AI 放大与重制工具
+- 为已有游戏寻找 AI 逆向工程或反编译工具
+- 为 Unity/Godot/Unreal 项目挑选 MCP 桥接与编程 agent
+- 查找将两款游戏混合重制的改模工具与教程
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L1: Awesome AI Game Dev Tools
 > L5: > Open-source AI tools for making games, and for **decompiling, remixing and mashing up the games you already own**.
-> L7: **143 active tools** · 59 inactive · updated 2026-12-27 · browse with tag filters on the **website** · data in `data
+> L7: **143 active tools** · 59 inactive · updated 2026-12-30 · browse with tag filters on the **website** · data in `data
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `90aa780cd577` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `dc3cd05f0687` · [字段定义](../../DATASET.md)*

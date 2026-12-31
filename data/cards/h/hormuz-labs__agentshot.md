@@ -2,9 +2,9 @@
 
 ⭐ 80 · TypeScript · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/hormuz-labs/agentshot) · [官网](https://agentshot.si) · 组织维护
 
-**对话式 AI 视频编辑器：说需求即在本地剪辑出对比版本**
+**本地运行的对话式 AI 视频剪辑器，说出改动即可出前后对比**
 
-本地优先的桌面/手机视频编辑工具，用户以导演给剪辑师提意见的方式下达指令（文字或框选画面），由 Agent 生成每次修改的前后对比版本供保留或退回。工作流程为：先用 whisper.cpp 转录、sherpa-onnx 说话人分离、YuNet/YOLOX 检测面部与物体、aubio 提取节拍，将视频转为模型可读的测量数据；语言模型读取这些数据后写编辑时间线，AgentShot 只重渲染变化部分。剪辑历史以项目内 git 仓库保存，可导出 FCPXML/Premiere XML/OpenTimelineIO。模型调用需用户自备 API key。
+开源 AI 视频编辑器：用户导入素材后用自然语言或框选画面下达指令，编辑在本地完成并逐条给出 Before/After 结果，原始素材不被改动，接受的版本保留在项目中。工作原理是先在本地测量素材（转写、说话人、镜头切点、人脸、节拍），模型读取测量数据生成剪辑时间线，时间线仍可手工修改。提供 Mac/Windows/Linux 桌面端，需在设置中配置 AI 模型（已有订阅、API key 或积分三种方式）；不能发布到 YouTube、不能生成镜头画面，手机端仍在测试。
 
 ## 筛选速览
 
@@ -12,25 +12,25 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 语音/画面/节拍本地测量后交由用户自选的 Claude、Gemini、GPT 或兼容端点决策
-- whisper.cpp 内置转录并用 DTW 重对齐词级时间戳，剪辑落在词间静音处
-- 只重编码变化帧的增量渲染，剪辑历史以内置 isomorphic-git 保存
-- 可从 Claude Code/Codex 接管编辑，并提供 MCP server 与 macOS/Linux 启动器
+- 自然语言与框选画面两种下达编辑指令的方式，每条改动附 Before/After
+- 转写、分析与渲染在本地完成，视频文件不离机，模型只收到笔记、转写、测量与帧
+- 生成的剪辑是可手工修改的时间线（剪辑、标题、声音）
+- 支持从 Claude Code 或 Codex 让 agent 编辑打开的项目，并提供 Claude Code 插件
 
 ## 适用场景
 
-- 给口播视频去掉语气词、停顿和废镜头
-- 从长视频自动裁出跟随说话人的竖屏 Shorts 并加逐词字幕
-- 描述需求生成产品演示视频并在自己的 Chrome 中录制
-- 在手机上远程给电脑端的剪辑项目下指令
+- 把口播视频里的语气词和停顿剪掉
+- 从播客中挑出片段生成带字幕的竖屏 Short
+- 按音乐节拍剪切旅行素材
+- 用文字描述生成自己网页应用的操作演示
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L88: A language model can't watch video. So before it decides anything, AgentShot turns your film into things a model ca
-> L104: 3. **It thinks, with your model.** Claude, Gemini, GPT or any OpenAI- or Anthropic-compatible endpoint, picked per
-> L27: Editing video is thousands of small decisions made with a mouse. AgentShot keeps the decisions and drops the mouse 
+> L4:  Drop in your footage and say what should change.
+> L76: A language model can't watch a video. So AgentShot measures your footage first, on your computer: every word and wh
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b489c0d965a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5201d8da939f` · [字段定义](../../DATASET.md)*

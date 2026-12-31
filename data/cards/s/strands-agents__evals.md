@@ -2,9 +2,9 @@
 
 ⭐ 296 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/strands-agents/evals) · [官网](https://strandsagents.com) · 组织维护
 
-**AI agent 与 LLM 应用的评估框架 SDK**
+**给 AI agent 与 LLM 应用做评测的 Python 框架**
 
-面向 AI agent 与 LLM 应用的评估 SDK，以 Python 包发布并附带 CLI。提供输出评估、轨迹分析、工具使用评估、MLLM-as-a-Judge 多模态评估、LLM-as-a-Judge、基于 OpenTelemetry 轨迹的分析、自动实验生成、失败检测与根因诊断、混沌故障注入、红队对抗测试与 agent 配置优化搜索等能力。安装后提供 strands-evals 命令行（8 个子命令）及本地 UI，可浏览报告、编辑用例并输出 Markdown 供编码 agent 读取，适合 CI 集成。
+Strands Evals SDK 是面向 AI agent 与 LLM 应用的评测框架，覆盖输出评测、轨迹分析、工具使用评估与多轮交互评测；内置 LLM-as-a-Judge 评估器、类型化量规（基于模型概率的一次调用判定）、OpenTelemetry 轨迹评测、故障注入的混沌测试、失败根因分析、Agent 配置优化搜索与红队对抗测试。附八个子命令的 CLI、本地浏览编辑 UI，以及供编码 agent 读取的 Markdown/JSON 输出接口。以 PyPI 包分发，优化功能需额外 extra。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 输出/轨迹/工具使用/多轮交互等多类评估，内置 LLM-as-a-Judge 与 MLLM-as-a-Judge
-- 失败检测与根因分析，给出修复建议；支持混沌测试与红队攻击策略
-- strands-evals CLI 覆盖运行、校验、报告、诊断、生成、优化等 8 个子命令
-- 本地 UI 支持 token 鉴权、报告对比及 Copy as Markdown 供 agent 读取
+- 多种评测类型：输出、轨迹、工具使用、多轮交互
+- LLM-as-a-Judge 与基于模型概率的类型化量规评分
+- 故障注入混沌测试与失败根因诊断
+- CLI 与带 token 鉴权的本地实验浏览/编辑 UI
 
 ## 适用场景
 
-- 为 agent 应用建立自动化评估并在 CI 中做门禁校验
-- 诊断 agent 会话失败原因并定位根因
-- 对 agent 做红队安全测试与韧性混沌测试
-- 搜索更优的 agent 提示词/工具/技能配置
+- 在 CI 中对 agent 实验做 schema 校验并运行评测
+- 诊断 agent 会话失败并定位根因
+- 红队对抗测试 agent 的安全表现
+- 本地浏览、比较与编辑评测实验与报告
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `LLM 可观测性` `网络安全` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L9:  A comprehensive evaluation framework for AI agents and LLM applications.
 > L31: Strands Evaluation is a powerful framework for evaluating AI agents and LLM applications. From simple output valida
-> L35: - **Multiple Evaluation Types**: Output evaluation, trajectory analysis, tool usage assessment, and interaction eva
+> L67: Installing `strands-agents-evals` also installs the `strands-evals` console script, a thin wrapper over the Python 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `36fd5dd4b9c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `224c3cd5974f` · [字段定义](../../DATASET.md)*

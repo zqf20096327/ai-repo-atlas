@@ -2,9 +2,9 @@
 
 ⭐ 92 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/yeufonic/yeufonic) · [官网](https://yeufonic.com) · 个人维护
 
-**本地运行 YuE2 模型写歌、翻唱并制作 MV 的 Web 应用**
+**本地运行 YuE2 的音乐创作 Web 界面：写歌、翻唱、训练声线**
 
-为开源音乐模型 YuE2 提供的本地 Web 界面，可从提示词生成歌曲、转录并翻唱自己的录音、制作纯音乐与音乐视频。架构分两部分：应用容器（localhost:8090）与引擎容器（ComfyUI+YuE2 节点或 yue2.cpp/GGUF），全部在单机运行，无云端和账号。支持乐谱编辑、LoRA 训练与导入、录音声线训练、人声/鼓/贝斯分轨、卡拉OK、和声、母带处理机架，并提供默认关闭的 MCP 服务器供 AI agent 调用。许可证为个人非商业用途。
+为开源音乐模型 YuE2 提供的 Web 界面，在本地 GPU 上运行，无云服务与账号。功能包括从提示词生成歌曲、翻唱录音（转写乐谱后改旋律与和弦）、乐器版、风格 LoRA 与声音的训练/导入、人声分离、母带处理机架、卡拉OK与音乐视频。引擎可选 ComfyUI（YuE2 节点）或 yue2.cpp（GGUF，面向较小 GPU）。默认关闭的 MCP 服务器允许 Claude Code 等 AI agent 以自然语言调用其功能。许可为个人非商业用途。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 两种引擎可选：ComfyUI+YuE2 节点或 yue2.cpp（GGUF，适合较小 GPU）
-- 从提示词生成乐谱计划并编辑渲染，或转录录音后改编旋律与和弦
-- 训练或导入风格 LoRA 与录音声线，做人声和声（最多 6 层）
-- 内置 MCP 服务器（默认关闭）让 Claude Code 等 agent 控制创作
+- 两种引擎可选：ComfyUI（YuE2 节点）或 yue2.cpp（GGUF）
+- 风格 LoRA 与录音声音可自行训练或导入
+- 歌词提取、和声、卡拉OK、母带机架与 stems 分离
+- 可选 MCP 服务器供 Claude Code 等 agent 调用
 
 ## 适用场景
 
-- 在自己电脑上从歌词和风格提示生成完整歌曲
-- 把录制的演唱或哼唱翻唱成新版本并导出分轨给 DAW
-- 训练自己的声线或风格 LoRA 后批量产出翻唱
-- 用无主唱伴奏轨和同步歌词做卡拉OK
+- 在自己的 PC 上从提示词或录音生成完整歌曲
+- 训练自己的声音或风格 LoRA 来制作翻唱
+- 从任意曲目分离 stems 并导出供 DAW 使用
+- 用本地模型生成配口型的音乐视频
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+`微调` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L31: A web interface for YuE2, the open music
 > L36: - **Choose your engine:** ComfyUI with the YuE2 nodes, or yue2.cpp (GGUF) for smaller GPUs.
-> L72: containers; the Windows installer runs the same two natively. No cloud and no accounts; an
+> L74: external LLM for lyrics is optional.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `14c6794a7662` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `0218bc243585` · [字段定义](../../DATASET.md)*

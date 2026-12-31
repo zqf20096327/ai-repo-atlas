@@ -2,9 +2,9 @@
 
 ⭐ 90 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/IvenKooLab/loci) · 组织维护 · 中文 README
 
-**给 AI 编码工具提供可溯源共享记忆的本地 MCP 服务器**
+**为 AI 编码工具提供可核查共享记忆：混合检索、引用问答与 MCP 接入**
 
-loci 为多个 AI 工具提供同一份本地知识库：混合检索（向量+BM25）返回带 `file > section` 引用的答案，记忆以 Markdown 文件持久化，支持 supersession 链的决策历史、基于引用/反馈台账的 memory-health 报告、按精确键存取的结构化状态，以及内置 Web 控制台和 harness 记忆发现。索引与文件留在本机，embedding/chat 请求发往所配置的 provider，可用本地端点离线运行。提供 Python 版（PyPI/源码）与 Rust 原生单二进制版（SQLite 存储，功能为子集）。
+面向多 AI 编码工具的本地记忆层：将向量检索与 BM25 融合返回带 file > section 引用的答案，记忆以 Markdown 文件存储并保留在本机。通过 MCP 服务器与 HTTP 后端让多个 MCP 客户端共享同一实例，提供 harness 记忆发现、决策更替链追踪（loci history）、引用/纠错台账驱动的记忆健康报告（loci memory-health），以及内置 Web 控制台。Python 3.11+ 运行，另有 Rust 原生构建（SQLite 单文件索引），部分 MCP 工具仍仅 Python 实现。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ loci 为多个 AI 工具提供同一份本地知识库：混合检索（向量+B
 
 ## 能力要点
 
-- 混合检索返回 file > section 引用，支持逐条声明核验（--verify）
-- MCP 工具集覆盖检索、记忆存取、结构化状态、治理与质量扫描
-- supersession frontmatter + loci history 维护决策替换链
-- Rust 原生构建：单二进制、索引为单个 SQLite 文件，支持导入/导出迁移
+- 混合检索（向量 + BM25），答案附 file > section 引用并可逐条核验
+- MCP 多客户端共享同一实例，记忆为本地 Markdown 文件
+- supersedes/effective frontmatter 与 loci history 追踪决策更替链
+- 引用台账 + 反馈驱动的 memory-health 报告与内置 Web 控制台
 
 ## 适用场景
 
-- 让多个 MCP 客户端共享同一份笔记索引与持久记忆
-- 向 AI 工具提问并核对答案引用的原文段落
-- 按引用与纠错证据清理过时或无效的记忆笔记
-- 在无 API key/无网络环境下先用 BM25 关键词检索试用
+- 让多个 AI 编码工具共享同一份本地项目决策记忆
+- 向 AI 提问时核对答案引用的原始笔记段落
+- 定期检查哪些记忆笔记被引用、被纠错或已成死重
+- 在 Obsidian 等现有编辑器工作流中保持笔记可读可索引
 
 ## 场景标签
 
-`知识库管理` `RAG` `Agent 记忆` · 领域:Agent 开发
+`RAG` `知识库管理` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L1: loci — shared memory for your AI tools
-> L22: loci combines vector search with BM25 and returns answers with `file > section` citations. Your files and index sta
 > L177: Point each MCP client at the **same `LOCI_HOME`** so they share the same config, index and memory files:
+> L42: |Carry context between AI tools|MCP tools share one instance; durable memories are Markdown files|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2b29168c4a30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `dbff41165f61` · [字段定义](../../DATASET.md)*

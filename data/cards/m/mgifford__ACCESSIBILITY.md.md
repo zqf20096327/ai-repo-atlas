@@ -2,9 +2,9 @@
 
 ⭐ 91 · CSS · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mgifford/ACCESSIBILITY.md) · [官网](https://mgifford.github.io/ACCESSIBILITY.md) · 个人维护
 
-**指导 AI 编码代理产出可访问代码的开放规范模板**
+**开源无障碍规范模板：为项目与编码 Agent 提供可访问性指令**
 
-定义一份人类与机器可读的 ACCESSIBILITY.md 文件格式（与 AGENTS.md 对齐），用于声明项目的无障碍承诺：WCAG 2.2 AA 基线与 AAA 追加目标、已知障碍披露、运营治理标签与严重性矩阵，以及基于 axe-core/Lighthouse 的 CI 自动化护栏。仓库提供模板、示例工作流、pre-commit 配置与可信来源注册表；README 明确标注项目为实验性，内容多由 AI 生成且未在真实环境充分验证。面向开源维护者与开发者。
+以 ACCESSIBILITY.md 文件形式提供的开源格式标准，与 AGENTS.md 对齐，用于声明项目的无障碍（a11y）状态：包含 WCAG 2.2 AA 基线与 AAA 追加目标、已知障碍披露、issue 标签分类、PR 合并前的 a11y 检查要求，以及接入 axe-core/Lighthouse 的 CI 工作流示例。面向项目维护者与贡献者，提供模板复制、交互式提示生成器和 Copilot coding agent 引导工作流三种采用路径；同时为 LLM 编码助手提供系统指令以约束生成代码的无障碍性。README 声明项目处于实验阶段，内容部分由 AI 生成且未经充分验证。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 提供可直接复制的 ACCESSIBILITY-template.md 模板与 CI 工作流示例
-- 为 AI 编码代理提供系统指令（AGENTS.md），约束其生成不可访问的代码模式
-- 含 axe-core/Lighthouse 的 PR 级自动化检查与 pre-commit 配置示例
-- 提供 Copilot 编码代理一键引导生成草稿的工作流
+- 人机可读的 ACCESSIBILITY.md 清单格式，与 SECURITY.md 模式对齐
+- 提供模板、CI 工作流、pre-commit 配置等可直接复制到项目的示例文件
+- AGENTS.md 为 Copilot/Cursor 等编码 Agent 提供无障碍系统指令
+- 支持 Copilot coding agent 自动分析仓库并生成草稿 PR 的引导工作流
 
 ## 适用场景
 
-- 为开源项目添加标准化的无障碍承诺声明
-- 让 Copilot/Cursor 等编码助手遵循 WCAG 规范生成代码
-- 在 CI 中自动运行无障碍检查并在严重问题时阻断构建
+- 为开源项目添加无障碍承诺声明与治理流程
+- 配置 CI 在每次 PR 上运行 axe-core 无障碍检查
+- 让 AI 编码助手遵循 WCAG 2.2 AA 基线生成代码
+- 用 Copilot agent 批量为多个仓库初始化 ACCESSIBILITY.md
 
 ## 场景标签
 
- · 领域:软件开发规范/无障碍
+ · 领域:软件开发规范/无障碍工程
 
 ## 证据(README 行号)
 
-> L3: > **The open standard for project accessibility transparency, governance, and AI-assisted inclusion.**
 > L5: Just as `SECURITY.md` defines how to handle vulnerabilities, **`ACCESSIBILITY.md`** defines the inclusive state of a
-> L85: 3. **For AI Agents:** It provides explicit "System Instructions" for LLMs (like Copilot, Cursor, or GPT-4) to ensur
+> L93: 3. **For AI Agents:** It provides explicit "System Instructions" for LLMs (like Copilot, Cursor, or GPT-4) to ensur
+> L134: This repository provides templates and guidance to help you implement `ACCESSIBILITY.md` in your own projects.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c193270d53f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ea3491dc1cef` · [字段定义](../../DATASET.md)*

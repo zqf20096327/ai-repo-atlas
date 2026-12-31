@@ -2,9 +2,9 @@
 
 ⭐ 95 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Jovancoding/Network-AI) · [官网](https://network-ai.org/) · 个人维护
 
-**给多智能体 AI 系统提供共享状态、护栏与预算的 TypeScript 编排库**
+**给多智能体系统加共享状态、护栏与预算的编排库**
 
-TypeScript/Node.js 多智能体编排器，为任意 agent 技术栈增加协调层：原子 propose→validate→commit 黑板防止并行 agent 写竞争，FSM 治理、每 agent token 上限、HMAC/Ed25519+ML-DSA-65 审计链与权限门控；GovernedModelGateway 处理模型拒绝→回退→计费链。提供 33 个框架适配器，可作为库、MCP 服务器、CLI、Claude Code 插件、Gemini CLI 扩展或 OpenClaw skill 使用，需 Node.js 20.19+。
+TypeScript/Node.js 编写的多智能体编排器，以共享黑板（propose→validate→commit 原子写入）、护栏、令牌预算、审计日志与终止开关为多智能体栈提供协调与治理。提供 33 个框架适配器（LangChain、AutoGen、CrewAI、MCP 等），可作为库、MCP 服务器、CLI、Claude Code 插件或 Gemini CLI 扩展使用。含 GovernedModelGateway 的模型拒绝处理与跨模型回退计费链，OWASP Agentic AI Top 10 各项给出对应控制与可复现验证。需 Node.js 20.19+；README 明确其防事故而非沙箱。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ TypeScript/Node.js 多智能体编排器，为任意 agent 技术栈增加协调
 
 ## 能力要点
 
-- 原子 propose→validate→commit 黑板锁，防止并行 agent 的 last-write-wins 分裂状态
-- 33 个框架适配器，覆盖 LangChain、AutoGen、CrewAI、MCP、OpenAI Agents SDK 等
-- GovernedModelGateway 处理模型拒绝检测、跨模型回退与回退积分重定价
-- 可选 ASI Strict Mode：ProofGate、BFT 共识、审计回执与密码激活的 kill switch
+- 共享黑板 propose→validate→commit 原子写入，避免并行智能体竞态
+- 33 个框架适配器，跨 LangChain/AutoGen/CrewAI/MCP 等协调
+- GovernedModelGateway 处理模型拒绝→回退→计费链并纳入预算与审计
+- OWASP Agentic AI Top 10 各项给出控制项与 verifyOwaspCoverage() 程序化验证
 
 ## 适用场景
 
-- 多个并行 agent 共享状态时防止写入竞争与分裂脑
-- 为 agent 调用设置 token/USD 预算与审计日志
-- 按 OWASP Agentic AI Top 10 逐项部署治理控制
-- 需要全局停止开关的生产 agent 集群运维
+- 多个并行智能体共享状态时防止相互覆盖写入
+- 为智能体设置令牌预算、权限门控与可审计的操作日志
+- 需要随时终止失控智能体运行的部署场景
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L40: Network-AI is a TypeScript/Node.js multi-agent orchestrator that adds coordination, guardrails, and governance to a
 > L45: - **33 adapters** — LangChain (+ streaming), AutoGen, CrewAI, OpenAI Assistants, OpenAI Responses (Assistants succe
-> L57: - A **TypeScript/Node.js library** — `import { createSwarmOrchestrator } from 'network-ai'`
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `bbe29dc018a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4be8f8bc9fb6` · [字段定义](../../DATASET.md)*

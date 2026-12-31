@@ -2,9 +2,9 @@
 
 ⭐ 143 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/SlassGear/rift-frame) · [官网](https://slassgear.com) · 个人维护 · 中文 README
 
-**给独立游戏开发者的离线像素角色动画生成工坊**
+**给独立游戏开发者的离线像素角色动画工坊**
 
-面向 Windows/Linux 的离线优先像素角色动画桌面应用：从角色参考图生成八方向行走/奔跑/独立动作，去背景、像素采样（64×64/128×128/256×256 或 HD 2D 裁切）、调色板统一、复古帧率抽帧，并导出含 Godot 元数据的 sprite sheet。核心机制是无限画布上的节点式生产流程，本地推理走 ComfyUI 或 CUDA 引擎 tela（同套权重），无 NVIDIA GPU 可填 API key 走 External H3 API。桌面端全部功能对应 rift-frame CLI，可由 AI agent 经 Skill 驱动；采用 FSL-1.1-MIT（Fair Source）许可。
+面向 Windows/Linux 的离线优先桌面像素角色动画工坊（原 H3 Character Studio），在无限画布上完成角色参考整理、八方向行走/奔跑/动作生成、去背景、真像素采样（64/128/256 或 HD 2D 裁切）、调色板统一、复古节奏抽帧，并导出含 Godot 友好元数据的 sprite sheet。生成走双本地推理引擎（ComfyUI 或原生 CUDA tela，共享同一套权重），无 NVIDIA GPU 时可用付费外部 API。桌面功能均对应 rift-frame CLI 命令，附带 Agent Skill 供 AI 编码代理驱动。许可为 FSL-1.1-MIT（source-available），动生成依赖 MiniMax H3 并受其区域与收入限制。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 双本地推理引擎（ComfyUI / 原生 CUDA tela）共用同一套本地权重，VRAM 上限可配置至 6 GB
-- RT-DETR + SDPose + FunControlNet 从参考视频提取骨骼驱动动作
-- 桌面端每个功能都有对应 CLI 命令，附带 Agent Skill 供 AI agent 驱动整条流水线
-- 离线包导入与 ModelScope/hf-mirror/Hugging Face 多源断点续传下载（SHA-256 校验）
+- 双本地推理引擎（ComfyUI / 原生 CUDA tela），共享同一套权重，VRAM 上限可配置至 6 GB
+- 参考视频动作控制（RT-DETR + SDPose + FunControlNet / Ref2VA）与 De-Smear 半速处理
+- 真像素采样、纯 NumPy 调色板量化与复古节奏抽帧，导出 Godot 友好元数据
+- 每个桌面功能对应 rift-frame CLI 命令，提供 Agent Skill 供 Claude Code/Codex 等驱动
 
 ## 适用场景
 
-- 为独立游戏批量生成角色八方向行走与动作 sprite sheet
-- 统一像素美术调色板并做复古帧率抽帧
-- 用 AI agent 通过 CLI 自动跑完从参考图到导出的流水线
-- 将 HD 2D 素材降采样为标准像素分辨率游戏资产
+- 为独立游戏批量生成八方向行走与动作的像素 sprite sheet
+- 无 GPU 时通过外部 API 完成角色动画生成
+- 离线处理示例工程、统一调色板并导出游戏资产
+- 让 AI 编码代理通过 CLI 驱动从参考图到 sprite sheet 的全流程
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b10cb20ceb3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `e162c8a5dfba` · [字段定义](../../DATASET.md)*

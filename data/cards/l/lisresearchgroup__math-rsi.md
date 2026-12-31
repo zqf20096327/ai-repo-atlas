@@ -2,15 +2,15 @@
 
 ⭐ 87 · Lean · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lisresearchgroup/math-rsi) · [官网](https://lisresearchgroup.github.io/math-rsi/) · 组织维护 · 中文 README
 
-**面向数学研究的自改进 agent 工作流：从选题到可验证证明**
+**面向数学发现与证明的自我改进 agent 工作流框架**
 
-为 Claude Code 与 Codex 提供的 Markdown 技能与验证器集合：共享的五阶段研究流程（Prepare→Route→Prove→Verify→Handoff）、六个数学领域插件（Property B、纠错码、degree–diameter 等）与按任务维护的研究 wiki。证明与证书可经 Lean 4、DRAT 等验证；研究成果通过 mathrsi-meta-evolve 维护流程回流，用于改进基础工作流与插件。需 Git、Python 3.10+、pipx 及已登录的 agent CLI。
+MathRSI 为 Claude Code 与 Codex 提供一套共享的数学研究工作流：按 Prepare→Route→Prove→Verify→Handoff 五阶段推进文献调研、路线选择、证明构建、审查与交付，配套领域插件（编码理论、度-直径、Property B 等）与每题独立的工作区记忆，验证过的结果与失败诊断回流用于改进工作流本身。证明验证支持 Lean 4 与 DRAT 证书，可通过 MCP 接入跨模型独立审查。安装依赖 Git、Python 3.10+、pipx 与已登录的 agent CLI。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 共享五阶段研究循环：Prepare → Route → Prove → Verify → Handoff
-- 六个领域插件与任务工作区（wiki、证明、证书、恢复状态）
-- 可验证证明输出：Lean 4 与 DRAT 证书
-- mathrsi-meta-evolve 维护流程将研究证据转化为工作流/插件改进
+- 五阶段研究循环（Prepare/Route/Prove/Verify/Handoff）与工作区复用机制
+- 领域插件架构，覆盖六个数学领域并附可验证证明（Lean 4、DRAT）
+- 通过 MCP 可接入 Codex 等作为跨模型独立审查者
+- 研究结果回流驱动工作流与插件的持续改进
 
 ## 适用场景
 
-- 在 Claude Code 或 Codex 中对新数学问题做文献调研与证明路线选择
-- 对候选证明或组合证书进行检查与修复
-- 将已确立的研究结果整理为可复用的方法并交付
+- 在 Claude Code 或 Codex 中开展新数学问题的文献调研与证明路线选择
+- 对候选证明或证书进行检查与修复
+- 恢复未完成的数学研究任务并复用工作区状态
 
 ## 场景标签
 
-`科研工具` `Agent 框架` · 领域:Agent 开发
+`工作流自动化` `科研工具` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `cfbb78c54b04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5592f8fcb48b` · [字段定义](../../DATASET.md)*

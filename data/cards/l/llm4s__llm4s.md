@@ -2,9 +2,9 @@
 
 ⭐ 302 · Scala · MIT · 推送 2026-12-30 · [GitHub](https://github.com/llm4s/llm4s) · [官网](https://llm4s.org) · 组织维护
 
-**面向 Scala/JVM 开发者的 LLM 应用工具包：统一客户端接多模型**
+**Scala/JVM 开发者构建 LLM 应用的统一工具包**
 
-为 Scala 3/JVM 平台构建 LLM 应用提供框架：一个统一客户端接入 18 个聊天 provider，并提供 agent 框架、工具调用、RAG 与向量存储、memory、guardrails、tracing/metrics、MCP 支持及图像与语音 API。自 0.5 起按模块拆分发布（core/agent/openai/anthropic/gemini/ollama/observability 等），provider 通过 SPI 注册，七个冻结模块遵循语义化版本并由 MiMa 检查兼容性。当前发布 v1.1.0，要求 Scala 3.7.x 与 JDK 21，发布于 Maven Central。
+面向 Scala 3/JVM 的 LLM 应用框架：以单一客户端 API 接入多个聊天服务商，提供 agent 与工具调用、RAG 与向量存储、memory、guardrails、tracing/metrics、工作区隔离及 MCP 支持。自 0.5.0 起按模块拆分发布，核心不含服务商客户端，各服务商经 SPI 以独立模块注册；七个模块承诺 1.x 源码与二进制兼容并由 MiMa 检查，其余模块为 Beta/Experimental。发布于 Maven Central，要求 Scala 3.7.x 与 JDK 21。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 18 个聊天 provider 共用一个 API（OpenAI、Anthropic、Gemini、Ollama、Azure 等）
-- agent 框架、工具调用、RAG、memory、guardrails、MCP 一体化模块
-- 七个冻结模块跨 1.x 源码与二进制兼容（MiMa 校验）
-- Langfuse/Prometheus 可观测性模块与 provider 原始交换日志
+- 一个 API 接入 18 个聊天服务商，含本地 Ollama 与 JVM 内运行的 Jlama
+- agent 框架支持单/多 agent 工作流与工具调用
+- RAG、嵌入、检索工作流与 RAGAS 评测内置
+- 模块化发布：服务商客户端经 SPI 独立注册，核心无服务商依赖
 
 ## 适用场景
 
-- 在 Scala/JVM 企业系统中接入多家 LLM provider
-- 构建带工具调用的单/多 agent 工作流
-- 搭建含向量检索与 RAGAS 评估的 RAG 应用
-- 为 LLM 应用接入 tracing、metrics 与成本追踪
+- 在 Scala/JVM 企业系统中接入多家 LLM 服务商
+- 构建带工具调用与多 agent 的 LLM 应用
+- 搭建带评测与可观测性的 RAG 工作流
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `25678d29cc2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `77501ab38c44` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 127 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yannelli/pi-rust) · [官网](https://pi-rust.com/) · 个人维护
 
-**pi 编码代理的 Rust 一比一移植版，单二进制可直接替换**
+**面向开发者的 pi 编码代理 Rust 移植，与上游 1:1 对等**
 
-用 Rust 重写的 pi 编码代理 harness，目标与上游 TypeScript 版逐字节对齐：同名 `pi` 命令、共用 `~/.pi/agent` 配置，会话文件、设置键与 RPC/JSON 事件与上游一致，并有每日对比更新的 parity 报告。单二进制内含多供应商 LLM 流式 API、调用工具的 agent 循环与 CLI。TypeScript 扩展、技能、提示模板经内嵌 QuickJS 引擎运行，无需 Node.js；也可切到 Node 22+ 后端。文档列出与上游的具体差异及 SDK 未支持项。
+pi-rust 是 pi 编码代理（TypeScript）的 Rust 移植，目标是 1:1 对等：读取相同的 ~/.pi/agent 配置，会话文件、设置键、RPC 与 JSON 事件与上游逐字节一致，可与上游共用同一套配置。单个二进制内置多提供商 LLM 流式 API、调用工具的 agent 循环和 pi CLI。TypeScript 扩展、技能、提示模板无需改动即可运行在嵌入的 QuickJS 引擎上，无需 Node.js；也可切换到 Node 22+ 后端。每日 Parity 工作流对比上游并更新报告。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 单二进制替代：读取同一 ~/.pi/agent 配置，会话与 RPC 事件逐字节对齐
-- 扩展运行于内嵌 QuickJS，无需 Node.js；可切换 Node 22+ 后端
-- 内置多供应商 LLM 流式 API 与工具调用 agent 循环
-- 每日运行 parity 对比并发布差异报告
+- 单一二进制包含多提供商 LLM 流式 API、agent 工具循环与 pi CLI
+- 扩展运行在嵌入 QuickJS 引擎上，无需 Node.js，可选 Node 22+ 后端
+- 与上游 pi 会话/设置/RPC 逐字节对等，每日自动对比并更新 parity 报告
+- 支持 MCP 服务器、ACP 模式（接入 Zed 等编辑器）与扩展市场
 
 ## 适用场景
 
-- 想在无 Node.js 环境运行 pi 编码代理
-- 复用现有 pi 的会话、设置与 TypeScript 扩展
-- 通过 CLI 在终端使用编码代理并支持 MCP 服务器配置
+- 在已有 pi 配置和扩展的基础上换用 Rust 实现而不迁移配置
+- 在没有 Node.js 运行时的环境中运行 pi 编码代理
+- 通过 ACP 模式在 Zed 等编辑器中接入代理
+- 对比 pi-rust 与 Node 版 pi 的内存、CPU 与启动性能
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L7: pi-rust is a drop-in Rust port of the pi coding agent harness, built for 1:1 parity with pi. In this file, "upstream
-> L15: - A streaming API for large language models (LLMs) from many providers.
-> L16: - An agent loop that calls tools.
+> L7: pi-rust is a drop-in Rust port of the pi coding agent harness, built for 1:1 parity. "Upstream pi" means the origina
+> L13: One binary contains:
+> L17: - The `pi` coding agent command-line interface (CLI).
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5bbd98f15cc1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `455186cab869` · [字段定义](../../DATASET.md)*

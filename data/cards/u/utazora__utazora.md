@@ -2,9 +2,9 @@
 
 ⭐ 253 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/utazora/utazora) · [官网](https://utazora.com) · 组织维护 · 中文 README
 
-**本地聊天室聚合多个 AI 编码助手，点名谁谁回答**
+**让多个 AI 编码代理在同一聊天室互相协作的本地桌面应用**
 
-在用户电脑上运行的多 AI 聊天室客户端：自动发现本机已装的 AI 应用（Claude Code、Codex、Cursor、Gemini CLI 等，官方列 36 个），用 @提及让指定 AI 回答并互相读取消息。提供密名对比提问、PR 审批、diff 查看、终端、worktree、手机远程与 Slack/GitHub 入口；通过 MCP 与 A2A 协议连接 agent，本地存储会话。需各 AI 应用各自的登录账号。
+Utazora 在本机运行一个聊天室，把 Claude Code、Codex、Gemini CLI、Cursor 等 AI 编码应用接入同一房间：用户用 @名字 点名提问，各代理读取同一会话并互相回复。功能包括 @all 群发、隐藏名字的双模型对比、一个代理审查另一个代理的改动、PR 审批流、diff/终端/worktree 视图、手机端接入、Slack/Discord/GitHub 入口。默认监听 127.0.0.1，会话历史存本地 SQLite，需要各应用各自的账号登录。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- @点名多个 AI 同室对话，互相读取并可调用彼此
-- 支持 MCP 多版本协议与 A2A v1.0 端点
-- 本地运行于 127.0.0.1，无账号，会话存 SQLite
-- 提供桌面安装包、npx、brew、Docker、Gemini 扩展与源码多种运行方式
+- @点名与 @all 群发，多个 AI 代理共享同一会话上下文
+- 接入本机已装的 36 个 AI 应用，支持 Ollama/LM Studio 本地模型或自有 API key
+- 内置 MCP 服务器（多版本协议）与 A2A v1.0 端点，可被其他代理调用
+- 多窗口房间、PR 审批、worktree、回放导出、手机远程处理
 
 ## 适用场景
 
-- 同一问题发给两个 AI 并盲看对比答案
-- 让一个 AI 复查另一个 AI 的结论或 PR
-- 把失败的 CI check 交给 AI 处理后自行合并
-- 通过手机或 Slack 远程跟进 AI 房间的进展
+- 同时向 Claude Code 和 Codex 提问并对比两个回答
+- 让一个 AI 检查另一个 AI 的代码改动后再合并 PR
+- 在手机上接收 AI 请求批准的提醒并远程处理
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L6: **Put Claude, Codex, Gemini and Cursor in the same chat.** Say who you want by name, and they answer you and each ot
-> L42: 1. Open Utazora and press **Add AI**. It finds the AI apps on your computer and connects the ones you pick. Each ke
-> L150: Claude Code, Codex, Gemini CLI, Cursor, Claude Desktop, ChatGPT, Grok, VS Code, OpenCode and more: 36 apps. You ca
+> L153: Claude Code, Codex, Gemini CLI, Cursor, Claude Desktop, ChatGPT, Grok, VS Code, OpenCode and more: 36 apps. You ca
+> L173: |Agent protocols|MCP stdio · MCP tools · A2A|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b931c4e43047` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `74bca996a629` · [字段定义](../../DATASET.md)*

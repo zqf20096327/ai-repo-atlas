@@ -2,9 +2,9 @@
 
 ⭐ 224 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/OWASP/www-project-agent-memory-guard) · [官网](https://owasp.org/projects/agent-memory-guard) · 组织维护
 
-**AI agent 记忆投毒的运行时防护库（OWASP ASI06）**
+**为 AI Agent 记忆投毒攻击提供运行时防护的 Python 库**
 
-OWASP 官方 Lab 项目，针对 ASI06 记忆与上下文投毒的运行时防御：位于 agent 与记忆存储之间，对每次写入执行检测器流水线与声明式策略，动作包括 allow/redact/quarantine/block。内置 SHA-256 完整性基线、提示注入/敏感信息泄露/尺寸异常/自我强化循环检测，并输出结构化 SecurityEvent 供 SIEM 关联。无 API key、无外部调用、本地运行。提供 LangChain 中间件及 OpenAI Agents/AutoGen/mem0/CrewAI 集成示例，附带 amg-bench 评分工具与 Colab/Codespaces 演示。
+OWASP 官方 Lab 项目，针对 ASI06（记忆与上下文投毒）的参考实现。以中间件形式置于 Agent 与其记忆存储之间，对每次写入执行检测器流水线与声明式策略：内置提示注入、密钥/PII 泄露、受保护键篡改、尺寸异常与自我强化循环检测，动作支持 allow/redact/quarantine/block。本地运行、无需 API key、无外部调用。提供 LangChain 集成包、OpenAI Agents/AutoGen/mem0/CrewAI 示例，并附带 amg-bench 基准工具为任意记忆系统评分。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ OWASP 官方 Lab 项目，针对 ASI06 记忆与上下文投毒的运行时防�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 每次记忆写入经检测器流水线与 YAML 策略执行 allow/redact/quarantine/block
-- SHA-256 基线检测不可变键篡改，支持快照回滚与 SecurityEvent 审计
-- LangChain 中间件 GuardedChatMessageHistory 及多框架适配器
-- amg-bench 对任意记忆系统按 remember/recall/context_reset 适配器评分
+- 针对记忆投毒的运行时检测，攻击在上下文重置后仍可被捕获
+- YAML 声明式策略与 SHA-256 完整性基线
+- 带 source_class 溯源、SecurityEvent 取证快照与回滚
+- amg-bench 基准可对 mem0/Letta/Zep 等任意记忆系统评分
 
 ## 适用场景
 
-- 为持久化记忆的 agent 增加记忆投毒防护
-- 按 OWASP ASI06 要求加固现有 agent 记忆栈
-- 用 amg-bench 评估 mem0/Letta/Zep 等记忆系统的抗投毒能力
+- 为生产环境 Agent 的持久记忆层加防护
+- 满足 NIST AI RMF / EU AI Act 合规映射需求
+- 用 AMSB 基准评估自家记忆栈的抗投毒能力
 
 ## 场景标签
 
@@ -37,6 +37,7 @@ OWASP 官方 Lab 项目，针对 ASI06 记忆与上下文投毒的运行时防�
 
 ## 证据(README 行号)
 
+> L9:  🏆 Official OWASP Lab Project · reference implementation for ASI06: Memory &amp; Context Poisoning
 > L83: Agent Memory Guard sits between the agent and its memory store, screening every operation through a pipeline of det
 > L149: - **Drop-in middleware** — ships with `GuardedChatMessageHistory` for LangChain; framework-agnostic `MemoryStore` 
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `7d2cc52c031f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `150e24ca5060` · [字段定义](../../DATASET.md)*

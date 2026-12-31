@@ -2,15 +2,15 @@
 
 ⭐ 1,522 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/scraed/LanPaint) · 个人维护
 
-**ComfyUI 通用的免训练局部重绘采样器节点**
+**ComfyUI 无训练 inpainting 采样器节点：按掩码局部重绘图像/视频**
 
-以 ComfyUI 自定义节点形式提供的免训练 inpainting 采样器：通过多轮迭代'思考'后再去噪的部分条件采样，让预训练扩散/整流模型无需微调即可做掩码约束的图像与视频局部重绘、外绘、局部编辑，兼容 Ideogram4、Krea2、Z-Image、Wan 2.2、Qwen Image 2.1、Flux、SD 系列等模型。提供逐帧视频掩码编辑器与 MiniMax H3 视频+音频联合重绘管线，掩码可嵌入 mp4 元数据。限制：蒸馏模型（如 Flux.dev）性能下降；视频重绘建议 40 帧以内。
+以 ComfyUI 自定义节点形式提供的 training-free inpainting 采样器，通过多轮 Langevin 迭代（"think mode"）在去噪前做部分条件采样，配合预训练扩散/整流模型实现掩码约束的局部编辑，无需微调或反向传播。升级版 LanPaint+（论文中称 SoftPaint）支持 0-1 连续软掩码作为编辑强度，覆盖图像与视频，并可将逐帧掩码与音频区间编码为嵌套 latent 做音视频联合重绘。使用方式与默认 KSampler 相同。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 免训练、免反传的部分条件采样，适配多种扩散与整流模型
-- 逐帧视频掩码编辑器，关键帧间自动插值
-- MiniMax H3 视频+音频单次联合重绘管线（AVEncode/AVDecode）
-- 掩码可导出嵌入 mp4 元数据，加载时自动恢复
+- training-free：直接兼容现有扩散/整流模型，无需微调
+- 软掩码（LanPaint+）：掩码值 0-1 连续控制重绘强度
+- 视频逐帧掩码编辑器，掩码可写入 mp4 元数据随文件分发
+- 支持视频+音频一次性 inpainting（MiniMax H3 AV pipeline）
 
 ## 适用场景
 
-- 在 ComfyUI 里对图片做掩码局部重绘或外绘
-- 对视频逐帧画掩码做局部编辑或扩展画面边界
-- 配合 MiniMax H3 同时重绘视频画面与音频区间
+- 图像局部重绘/扩图/物体替换
+- 人物一致的局部生成
+- Wan 2.2 等模型下 40 帧以内视频局部编辑
+- Z-Image 参考图的局部软强度重绘
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L111: - **Universal Compatibility** – Works instantly with almost any model (**Ideogram4, Krea2, Z-image, Z-image-base, 
-> L24: LanPaint is a training-free partial conditional sampler that enables mask-constrained inpainting and local editing 
+> L17: - Training-free image inpainting
+> L133: - **Universal Compatibility** – Works instantly with almost any model (**Ideogram4, Krea2, Z-image, Z-image-base, 
+> L149: 1. **Install ComfyUI**: Follow the official ComfyUI installation guide to set up ComfyUI on your system. Or ensure
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `bacc1e5a806a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1fd8d8b55dc6` · [字段定义](../../DATASET.md)*

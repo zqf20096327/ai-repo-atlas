@@ -2,9 +2,9 @@
 
 ⭐ 179 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/dentalpin/dentalpin) · [官网](https://www.dentalpin.com) · 组织维护
 
-**面向牙科诊所的自托管管理系统，内置对话式 AI Copilot**
+**面向牙科诊所的自托管管理软件，内置可对话执行任务的 AI Copilot**
 
-Source-available（BSL 1.1，发布四年后转 Apache 2.0）的牙科诊所管理软件，覆盖患者档案、牙位图（odontogram）、预约排班、治疗方案目录、预算/发票/收款及五角色 RBAC。内置 agentic AI 助手：调用与 UI 相同的后端工具执行多步任务（检索患者、改约、记录收款），写操作需用户确认，PHI 在发往 LLM 前做 token 化脱敏且默认开启；LLM 提供方可按部署配置。通过 Docker Compose 预构建镜像部署，支持 12 种界面语言。
+BSL 1.1（四年后转 Apache 2.0）的牙科诊所管理系统，覆盖患者档案、牙位图、预约排班、预算/发票/收款、RBAC 与报告。内置 agentic AI 助手：调用与 UI 相同的操作接口规划并执行多步任务，写操作需用户确认，每次工具调用按用户 RBAC 权限复核，PHI 在发送给 LLM 前做脱敏令牌化，LLM provider/模型/每诊所 token 预算可配置。提供 Docker 预构建镜像部署与源码开发方式，界面支持 13 种语言。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Source-available（BSL 1.1，发布四年后转 Apache 2.0）的牙科诊所管�
 
 ## 能力要点
 
-- agentic 助手执行多步任务，工具调用经 RBAC 执行点复核
-- PHI 脱敏默认开启，自由文本临床工具不进入云路径
-- 模块化插件架构，各模块向共享注册表发布 Copilot 工具
-- Docker 预构建镜像一键部署，Caddy 自动 TLS
+- agentic 助手执行真实工具链：搜患者、改约、收款、汇总报表
+- 工具调用按用户 RBAC 权限复核，写操作需中途确认
+- PHI 脱敏令牌化后才离开本机，免费文本临床工具不走上云路径
+- 模块化插件架构，每个模块向共享注册表发布 Copilot 工具
 
 ## 适用场景
 
-- 诊所用一套自托管系统管理患者、排班与账单
-- 用自然语言让 AI 助手完成改约、催款等日常操作
-- 需要多语言界面和 API 优先架构的诊所平台化扩展
+- 牙科诊所管理患者档案、预约排班与账务
+- 用自然语言让助手完成当日简报、催召回、补空档等流程
+- 自托管并按诊所配置 LLM provider 与 token 预算
 
 ## 场景标签
 
- · 领域:医疗健康/诊所管理
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L15: **Source-available (BSL 1.1) dental clinic management software, converting to Apache 2.0 four years after publicati
+> L55: DentalPin ships with a built-in **agentic AI assistant** that turns the whole clinic into something you can simply 
 > L59: This isn't a chatbot bolted on top. The Copilot is a true agent that **plans and executes multi-step tasks** by cal
-> L178: - **Role-based Access Control** — Five roles (admin, dentist, hygienist, assistant, receptionist) with granular pe
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `813a02163a7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `160595b4a51c` · [字段定义](../../DATASET.md)*

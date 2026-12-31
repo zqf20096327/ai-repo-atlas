@@ -2,9 +2,9 @@
 
 ⭐ 86 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/iamaamir/pi-bifrost) · [官网](https://iamaamir.github.io/pi-bifrost/) · 个人维护
 
-**为 Pi 编码助手按任务复杂度/价格/速度自动选择模型的扩展**
+**为 Pi 编码代理按任务复杂度/价格/速度自动选模型的智能路由扩展**
 
-Pi-Bifrost 是 Pi 的模型路由扩展：在用户发送消息前，从允许的模型列表中为每条消息选择合适的模型，按层级（tier）组织模型组，可用分类器（一次额外 AI 调用）决定层级。提供 Router SDK 供不运行 Pi 的应用调用路由引擎；支持 /bifrost 系列命令检查与控制路由、本地缓存路由决策、按配置暂停失败模型与重试。安装方式为 pi install npm 包，MIT 许可。注意隐私章节说明分类器默认开启，缓存会保存提示词的简化词条。
+Pi 的扩展包：在用户已有的 providers 与凭据之上，为每个 prompt 自动选择模型。提供两种路由模式（切换 Pi 当前模型的 Physical、按请求分发的 Auto），由分类器将任务划入 quick/general/frontier 层级，支持自定义层级与模型池、8 种按价格/上下文的选型策略、粘性路由、失败转移、分类缓存与外部分类超时回退；另含订阅额度管理（Dimout）与配置校验/预览命令。安装方式为 pi install npm 包或 GitHub 源。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Pi-Bifrost 是 Pi 的模型路由扩展：在用户发送消息前，从允许�
 
 ## 能力要点
 
-- 按任务复杂度、价格、速度或上下文长度路由每条消息
-- Router SDK 可脱离 Pi 独立使用，返回可检查的路由决策
-- 提供 configure-bifrost 技能，可用自然语言描述目标生成配置
-- 失败模型本地记录、供应商级暂停与一次性重试机制
+- 按任务复杂度、价格、速度或上下文长度自动路由 Pi 的每个 prompt
+- quick/general/frontier 任务层级与自定义模型池（review/docs/longcontext 等）
+- 8 种选型策略（cheapest/largest_context/best_value 等）与粘性路由、自动失败转移
+- Dimout 订阅额度管理与分类缓存、外部分类超时回退
 
 ## 适用场景
 
-- 在 Pi 中按消息难度自动在快/便宜与强模型间切换
-- 为其他应用接入 Bifrost 的路由引擎获取路由建议
-- 用自然语言描述工作流让 agent 生成路由配置
+- 日常开发中让简单改动走低价模型、复杂任务走高档模型
+- 按订阅额度余量自动切换到备选模型以保护 allowance
+- 用正则或自定义标准定义自己的路由层级与模型池
 
 ## 场景标签
 
-`模型网关` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: Pi-Bifrost chooses a suitable model for each message from the models you allow, so you spend less time selecting and
-> L15: Use Bifrost's routing engine without running Pi. Other applications can give Bifrost their model inventory and conf
-> L28: pi install npm:pi-bifrost
+> L11: Pi-Bifrost chooses a model for each task in Pi, using your existing providers and credentials.
+> L35: - **Auto (recommended):** Select `bifrost/auto` in `/model` dispatches per request with sticky routing and bounded 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `43ccb7f75fef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `184f86cd2299` · [字段定义](../../DATASET.md)*

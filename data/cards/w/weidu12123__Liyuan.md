@@ -2,9 +2,9 @@
 
 ⭐ 302 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/weidu12123/Liyuan) · 个人维护 · 中文 README
 
-**基于 pi 的 AI 角色扮演 Agent 应用：用编码 Agent 原语做 RP 前端**
+**以 coding agent 原语驱动的 AI 角色扮演与长篇写作工作台**
 
-以 RP Agent 为主体的角色扮演应用，把编码 Agent 原语映射为 RP 机制：角色卡即独立工作区、定向文本修订、lorebook 按需检索、故事分支回滚、叙事压缩、跨会话卡片记忆、决策卡交互。支持 Tavern/Character Card V2/V3 格式互通，数据以 JSON/Markdown 明文本地存储。需 Node.js ≥22 与 OpenAI 兼容 API key，本地脚本启动或 Docker 部署，端口默认无鉴权。
+Liyuan 将软件工程 agent 的原语（明文工作区、统一回合内核、版本回溯、按需技能、沙盒工具）移植到角色扮演与长篇创作：每张角色卡是独立明文工作区（profile/lore/story/memory 等目录），支持叙事压缩成故事摘要、状态台账追踪时间地点物品、按需 lorebook 检索、分支回滚与跨会话卡片记忆。兼容 Tavern/Character Card V2/V3 格式，数据以 JSON/Markdown 明文本地存储。需 Node.js ≥22 与 OpenAI 兼容 API key，本地或 Docker 部署，Web UI 访问 7620 端口。许可为 PolyForm Noncommercial，商用需授权。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 编码 Agent 原语映射为 RP 机制（工作区/补丁/检索/回滚/压缩）
-- 实时状态台账与角色花名册，防止设定漂移
-- 卡片级跨会话记忆与物理遗忘机制
-- 兼容 Tavern / Character Card V2 & V3 格式与 lorebook
+- 角色卡解包为明文工作区，复制文件夹即可跨机器迁移
+- 叙事压缩与按需 lorebook 检索控制上下文膨胀
+- 状态台账自动追踪剧情内时间、地点、物品与角色在场
+- 兼容 Tavern/Character Card V2 & V3 格式与聊天记录
 
 ## 适用场景
 
-- 长篇角色扮演中管理多角色设定与状态一致性
-- 复制角色卡文件夹在不同机器间迁移会话与记忆
-- 自建角色卡并使用自定义前端脚本共创剧情
+- 和 AI 角色进行长篇互动式角色扮演
+- 在同一工作区内切换角色扮演与 Agent 写作模式
+- 自建角色卡并导出为标准 V2/V3 格式分享
+- 管理多张角色卡的独立记忆与剧情分支
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `AI 写作` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: **An RP Agent built on pi, bringing coding agent superpowers to role-playing.**
-> L13: **Liyuan** (梨园) is a next-generation Role-Play Agent built on top of pi. By reimagining coding agent primitives for
-> L62: - Any OpenAI-compatible API key (e.g., DeepSeek, OpenAI, Claude via proxy, etc.)
+> L13: **Liyuan** (梨园) is an Agent-native Role-Play and Long-Form Writing platform. By reimagining coding-agent primitives
+> L63: - Any OpenAI-compatible API key (e.g., DeepSeek, OpenAI, Claude via proxy, etc.)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `92cb65c5a20c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c5d1f215dda1` · [字段定义](../../DATASET.md)*

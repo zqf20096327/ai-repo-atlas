@@ -2,9 +2,9 @@
 
 ⭐ 151 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/anhnx000/viet-nhu-nguoi) · [官网](https://github.com/anhnx000/viet-nhu-nguoi#readme) · 个人维护
 
-**让 AI 写出人味越南语文笔的 agent 技能**
+**让 AI 写出的越南语更像人写的 Claude Code/Codex/Cursor 技能**
 
-一个安装到 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 的技能包：按用户指令生成或改写越南语文本时去除模板化 AI 腔调，保留人名、数字、日期与否定词，并按称谓关系调整语气。支持直接修改 .pptx/.md 文件、将Teams/Outlook 格式文本写入剪贴板、把称谓规则写入 memory 或 CLAUDE.md。附带 Vietnamese Humanizer Benchmark（167 题）与 scan.py 检测脚本，MIT 许可。
+一个安装在 Claude Code、Codex、Cursor 等 agent 中的技能（SKILL.md），按用户指令改写或撰写越南语文本：去除模板化句式、保持称谓一致、按受众调整语气，并保留用户提供的姓名、数字、日期与否定表达。附 Vietnamese Humanizer Benchmark（217 题+18 题隔离题+73 条触发测试），可用 claude -p 或 codex exec 跑分，评分脚本仅依赖 Python 标准库。另带 scan.py 检测文本中的 AI 痕迹并按组打分。MIT 许可，仅支持本地 agent，网页版 Claude/ChatGPT 不可安装。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 针对 Claude Code/Codex/Cursor/Gemini CLI/OpenCode 的技能包，支持 plugin、git clone、npx skills add 三种安装方式
-- 保留人名、数字、日期与否定词，按称谓角色（上级/平级/下级/客户）调整语气
-- 附带 Vietnamese Humanizer Benchmark：167 道常规题、14 道隔离题、73 条触发测试
-- scan.py 脚本对 .md/.txt/.pptx 按 0-100 打分并逐行列出 AI 腔调特征
+- 改写时保留姓名、数字、日期与否定表达
+- 内置 217 题越南语人味基准，含隔离题防背题
+- scan.py 按组检测 AI 痕迹并输出 0-100 分
+- 支持 .pptx/.md/.txt 文件内直接修改与写入口吻规则到 memory/CLAUDE.md
 
 ## 适用场景
 
-- 让 AI 代写的越南语邮件、消息、周报读起来像自己写的
-- 批量修改 .pptx 幻灯片里的 AI 腔调标题与要点
-- 检测一段越南语文本中有哪些模板化表达
-- 评测不同模型写越南语的拟人程度
+- 让 AI 代写的越南语工作邮件、周报 slide 读起来像自己写的
+- 用基准测试对比各模型越南语自然度与信息保真度
+- 给不熟技术的同事一键安装技能并按指令生成文案
 
 ## 场景标签
 
@@ -38,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: Skill cho Claude Code, Codex, Cursor: nhờ AI viết tiếng Việt mà đọc lên vẫn ra giọng mình. Bỏ câu sáo, xưng hô đúng 
-> L14: Mở Claude Code, Codex, Cursor, Gemini CLI hay OpenCode trên máy tính (bản web của Claude, ChatGPT không cài được), 
+> L1: # Viết như người · Vietnamese Humanizer
+> L56: ## Cách dùng
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9a4a3967fb84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `56a813649f51` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 231 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Rana718/FyroDB) · [官网](https://fyrodb.vercel.app/) · 个人维护
 
-**Redis 协议兼容的内存 KV 数据库与 PostgreSQL 缓存代理**
+**给需要 Redis 兼容缓存与 Postgres 查询加速的开发者的内存数据库**
 
-Rust 编写的内存多模型数据库与查询加速缓存层：讲 Redis RESP2 协议，可搭配现有 Redis 客户端；采用 thread-per-core 与分片无锁哈希表、seqlock 读取和 EBR 内存回收。原生提供 HNSW 向量相似搜索、JSON 文档存储、概率草图、Redis 集群模式、RDB/AOF 持久化，并可作 PostgreSQL 协议缓存代理，按表感知失效缓存查询。关键并发不变式经 Verus 形式化验证，提供 Docker 镜像与源码构建两种启动方式。
+用 Rust 编写的内存多模型数据库与查询加速缓存，实现 Redis RESP2/RESP3 线协议，可配合现有 Redis 客户端使用。采用 thread-per-core 模型、分片无锁哈希表、seqlock 乐观读与 EBR 内存回收。除键值操作外内置 HNSW 向量检索、JSON 文档存储、概率数据结构，以及支持 PostgreSQL 线协议的缓存代理（默认关闭，需配置开启）。关键限制：仅支持其声明的命令子集，HyperLogLog 内部格式与 Redis 不互通。提供 Docker 镜像与源码构建两种部署方式，核心并发不变量使用 Verus 做形式化验证。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rust 编写的内存多模型数据库与查询加速缓存层：讲 Redis RESP2
 
 ## 能力要点
 
-- Redis RESP2 线协议兼容，支持 redis-py/ioredis/go-redis 等标准客户端
-- 原生 HNSW 向量搜索（cosine/L2/IP，SQ8 量化，AVX-512/AVX2/NEON SIMD）
-- PostgreSQL 缓存代理模式：表感知自动失效、零代码改动接入
-- thread-per-core 架构，RDB+AOF 双持久化与 16,384 槽分布式集群
+- Redis RESP2/RESP3 协议兼容，支持 redis-py/ioredis/go-redis/redis-rs 等标准客户端
+- HNSW 向量检索（cosine/L2/IP 距离，SIMD 加速，SQ8 标量量化）与 JSON 文档存储
+- PostgreSQL 线协议缓存代理，表感知缓存失效，可直接对接现有 Postgres 驱动
+- RDB 快照与 AOF 双持久化，16,384 槽位分布式集群
 
 ## 适用场景
 
-- 替代现有 Redis 实例承载缓存与 KV 负载
-- 在 PostgreSQL 前部署读写穿透缓存加速查询
-- 为应用提供向量相似搜索与 JSON 文档存储
-- 需要 Lua 脚本、事务、Stream 等命令集的缓存场景
+- 作为现有 Redis 客户端的后端替换缓存层
+- 为 PostgreSQL 数据库前置只读/读写查询缓存加速
+- 存储并检索向量做相似度搜索
+- 需要 JSON 文档与概率结构（Bloom/Cuckoo/Top-K）的内存数据场景
 
 ## 场景标签
 
@@ -38,7 +38,6 @@ Rust 编写的内存多模型数据库与查询加速缓存层：讲 Redis RESP2
 
 ## 证据(README 行号)
 
-> L22: **FyroDB** is a high-performance in-memory database and caching layer built in Rust. It speaks the Redis® RESP2 wir
 > L37: - **📄 Native JSON, Probabilistic & AI Primitives**: RFC-8259 JSON documents (`JSON.*`), Bloom/Cuckoo/CMS/Top-K sket
 > L29: - **PostgreSQL Acceleration Proxy**: An intelligent read-through/write-through caching layer that speaks the Postgr
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6135a7cafc76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `67820b281060` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 110 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mengrru/Spherse) · [官网](https://spherse.mengru.work) · 个人维护 · 中文 README
 
-**本地运行的个人 Agent 运行时：多 Agent 共享数据空间并组装应用**
+**本地优先的个人 Agent 空间：文件+多Agent+自动化+界面同文件夹**
 
-Spherse 是一个本地运行的 Agent 运行时基础设施：以本地文件夹为共享数据空间，支持多个拥有独立提示词、工具权限、Skill、MCP Server 与 Session 的 Agent 协作；Trigger 提供 Cron 定时与事件驱动的自动化；内置 HTTP Preview Server 托管 HTML 页面，页面可经 UI SDK 读写数据、创建会话与触发 Agent，形成完整 Workspace。桌面应用提供 macOS/Windows/Linux 安装包，安装后需配置一个 LLM Provider API Key 方可创建空间和 Agent。
+Spherse 把文件数据、多个拥有独立提示词/工具/权限/记忆的 Agent、Cron 与事件自动化、沙箱 HTML 界面放进同一空间文件夹，形成可运行、可导入导出、可分发的整体。网页版在浏览器内完整运行并支持自带 API Key，桌面端（macOS/Windows/Linux 安装包）提供完整本地执行环境；空间文件夹可整体分享，打开即运行。AI 访问受路径策略约束，敏感操作默认需人工确认。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@ Spherse 是一个本地运行的 Agent 运行时基础设施：以本地文件�
 
 ## 能力要点
 
-- 多 Agent 共享同一本地数据空间，各自拥有独立配置与 Session
-- Trigger 自动化：Cron 定时与自定义事件驱动，保存执行状态与日志
-- HTML + UI SDK 把 Agent 与数据组合成交互应用，Workspace 整体可分发
-- 本地优先：数据以普通文件保存，路径权限约束与危险操作需用户批准
+- 多 Agent 共享空间：独立系统提示词、工具与文件权限、长期记忆、MCP 连接
+- HTML + UI SDK 交互闭环：沙箱页面可读写空间数据并调用 Agent
+- Cron 定时与自定义事件驱动 Agent 主动运行
+- 整空间（数据+Agent+Skill+自动化+界面）可复用分发
 
 ## 适用场景
 
-- 多个角色持续维护世界观与互动叙事舞台
-- 带仪表盘、日报和自动整理流程的个人记录系统
-- 研究、摘要和归档 Agent 协作的知识工作台
-- 移动端通过 Web 客户端连接桌面运行时
+- 搭建沉浸式世界观 Playground 与角色扮演论坛
+- 生成风格统一的私人手账和生活小应用
+- 定时串联多个 Agent 主动产出定制内容
+- 打包分享完整 Agent Space 给他人运行
 
 ## 场景标签
 
-`多智能体` `AI 助手` · 领域:Agent 开发
+`多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **一个本地运行、开箱即用的个人 Agent 运行时。**
-> L15: Spherse 是一套让用户运行 Agent、管理本地数据并消费自制内容的基础设施。
+> L7: Spherse 是一个本地优先、可编程的个人空间：把你的文件、多个拥有独立性格与权限的 Agent、定时与事件自动化，以及可交互的 HTML 界面放进同一个文件夹里，随时在网页版或桌面端运行与分享。
+> L18: - **沉浸式世界观 Playground**：把脑海里的故事大纲、角色档案、地图与设定结构化落盘；指挥 AI 搭一个故事里的**校园论坛**，再配一个社区管理员 Agent 每天定时发帖，让角色在论坛里自己长出支线剧情，或者随时
+> L53: - **多 Agent 共享空间**：围绕同一空间文件协作，每个 Agent 拥有独立的系统提示词、工具与文件权限、跨会话长期记忆、Skill、MCP 连接与聊天主题。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ccd827da4958` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c58271474ce6` · [字段定义](../../DATASET.md)*

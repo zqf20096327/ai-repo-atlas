@@ -2,9 +2,9 @@
 
 ⭐ 141 · Kotlin · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/AlexanderDetkov/droid) · [官网](https://getdroid.app/) · 个人维护
 
-**替你操作 Android 应用完成任务的 AI 代理应用**
+**在你 Android 手机上代操作应用的 AI agent**
 
-运行在 Android 上的开源 AI 代理，通过独立虚拟屏幕模拟点击与输入，从而操作用户手机上的各类应用，跨应用查找信息并执行完整任务；支持并行任务、定时与重复例程、语音唤起，输出面向任务的小应用形式结果。无自有服务器，登录信息留在手机；无 root 模式依赖无线调试配对，需 Android 13+，并提供 GPL 3.0 许可与 APK 安装包。
+Droid 是一个 Android 应用，通过隐藏虚拟屏幕（virtual display）以模拟点击与输入的方式替用户操作手机上的应用，跨应用查找信息并完成任务；支持并行多任务与定时/重复例程，语音输入通过长按电源键触发。接入方式可选：OpenCode 免费模型（无需账号或 API key）、ChatGPT（Codex）、Gemini、Claude（Claude Code）。无需 root，依赖无线调试配对；请求与屏幕画面会发送给所选 AI。提供 APK 安装包，可源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 以独立屏幕模拟点击与输入，适配几乎任意应用
-- 支持并行任务与定时/重复例程
-- 多后端选择：免费 OpenCode 模型或 ChatGPT/Gemini/Claude 账号
-- 无自有服务器，代码开源，GPL 3.0
+- 隐藏虚拟屏幕上操控应用，用户可同时继续使用手机
+- 定时与重复任务例程（如每工作日 8:30 或每 2 小时）
+- 多种 AI 接入：OpenCode 免费模型 / Codex / Gemini / Claude Code
+- MobileWorld 92.3%（108/117）、KnowU-Bench 71.9%（138/192）自报成绩
 
 ## 适用场景
 
-- 让 AI 代我在多个应用间填表、办杂事
-- 设定工作日早晨自动执行的例行任务
-- 不用 root 在普通手机上运行 GUI 代理
+- 让 AI 代为在多个应用间填表、查找并完成事务
+- 设置定时例程让手机自动执行重复任务
+- 无 root 环境下实现手机界面自动化
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5:  Droid is an AI that uses your Android apps for you, on a screen of its own, while you keep using your phone. No pla
-> L17: - **Uses your apps.** It taps and types the way you do, on a screen of its own, so it works with almost any app.
-> L24: - **Your choice of AI.** Free OpenCode models with no account or API key, your ChatGPT account (Codex), your Google
+> L17: - **Uses your apps.** An AI that controls your phone on a hidden virtual screen (virtual display), tapping and typi
+> L24: - **Your choice of AI.** Free models via OpenCode with no account or API key, your ChatGPT account (Codex), your Go
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b102996a030c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3ed73409e493` · [字段定义](../../DATASET.md)*

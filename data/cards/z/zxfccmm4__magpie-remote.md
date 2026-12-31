@@ -1,10 +1,10 @@
 # zxfccmm4/magpie-remote
 
-⭐ 177 · Swift · 推送 2026-12-30 · [GitHub](https://github.com/zxfccmm4/magpie-remote) · [官网](https://github.com/zxfccmm4/magpie-remote/releases/latest) · 个人维护
+⭐ 177 · Swift · 推送 2026-12-30 · [GitHub](https://github.com/zxfccmm4/magpie-remote) · [官网](https://github.com/zxfccmm4/magpie-remote/releases/latest) · 个人维护 · 中文 README
 
-**为 magpie AI 网关打造的 iOS/iPadOS 原生管理控制中心**
+**为 magpie 网关打造的原生 iOS/iPadOS 管理控制中心**
 
-面向 yetone/magpie 开源 AI agent 网关与路由中间件的移动端客户端：在 iPhone/iPad 上完成 Provider 与多账号轮换池管理、策略分组与路由决策实时流查看、用量与消费上限、会话转录、Gateway 凭证配额、Skill/MCP 库与插件安全扫描等日常运维。纯 SwiftUI 实现，无 WebView 与第三方依赖，凭据存于系统 Keychain。使用前需自行部署并运行 magpie 服务端，通过地址与 Web Key 连接；v0.7.x 持续同步上游 magpie 的 API 变更。
+基于 SwiftUI 的原生 iOS/iPadOS 应用，用于远程管理 yetone/magpie AI 网关与路由中间件的日常运维：Provider 多账号轮换与权重、策略分组与路由决策实时流、令牌用量与消费上限、会话转录、Gateway 密钥配额、Skills/MCP 库与插件中心。零第三方依赖，凭据存系统 Keychain，需部署并运行 magpie 服务端后使用，支持 6 种界面语言。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 管理 70+ 预设 Provider、多账号轮换池与权重、served-model 探测
-- 实时路由决策流与历史路由回溯（长轮询）
-- 零第三方依赖，凭据存于系统 Keychain，原生 URLSession
-- 支持 6 种语言界面与 120Hz ProMotion 长列表
+- 管理 70+ 预设 Provider、多账号轮换池与策略分组
+- 实时路由决策流与历史路由回溯
+- 用量账本、消费上限卡与签到功能
+- Skills/MCP 库与插件中心，含安全扫描
 
 ## 适用场景
 
-- 在手机上远程管理自托管 magpie 网关的 Provider 与路由
-- 查看 AI 会话转录与 token 用量、消费上限
-- 管理 Skill、MCP server 与社区插件的安全扫描
+- 在 iPhone/iPad 上远程管理自托管 magpie 网关
+- 查看 AI 请求的路由走向与令牌用量
+- 管理 Claude Code/Codex/Gemini 等 agent 的默认模型
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L19: magpie is a powerful, elegant open-source AI agent gateway and routing middleware. Magpie Remote brings its daily o
-> L7:  A native Apple control center built for yetone/magpie
+> L91: |**🏢 Providers**|70+ preset vendors; multi-account rotation pools and weights; served-model probes; retry/no-queue/
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `231ad918c0f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ae6def4be90a` · [字段定义](../../DATASET.md)*

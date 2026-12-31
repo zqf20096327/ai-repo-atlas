@@ -2,9 +2,9 @@
 
 ⭐ 106 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/zou172866/Antigravity-agy-cmd) · 个人维护 · 中文 README
 
-**给 Antigravity 开发者的插件：测试不过不放行、按任务自动路由**
+**Antigravity 桌面端/IDE 的工程规则与自动路由插件**
 
-面向 Google Antigravity Desktop/IDE 的插件，在后台为编码 agent 提供守卫与自动路由：按改动规模决定直接执行或先出计划审批；通过 Stop 钩子让失败测试/构建阻止提前结束并自动重试（可设上限）；拦截假绿灯掩码、削弱断言、可执行桩与零编辑假完成；重复失败时切换只读诊断或 Boost 子智能体；右侧 Auto-Router 面板提供模式、档位与更新管理。提供一键安装脚本、离线 ZIP、git clone 与 npx 独立规则等安装方式。
+面向 Google Antigravity Desktop/IDE 的插件，纯 Node.js 20+ 实现，通过单一 SessionStart 钩子按任务注入内置工程指令并做多智能体路由。提供右侧 Sidecar 面板中实时切换的 6 个默认关闭的工程开关，覆盖修复前复现、防膨胀守卫、外部跨模型审查、计划批准后轻量模型执行等。更新走 Ed25519+SHA-256 签名校验并支持原子回滚；v5 移除逐工具钩子与 transcript 扫描，开关全关时无 token 开销。面向使用 Antigravity 的开发者。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Stop-hook 自动重试：测试不过阻止提前停止，可设 1–50 或无限上限
-- Anti-shortcut 完整性守卫：零额外配额拦截假绿灯、弱断言与桩代码
-- 按任务规模路由：小改动直通，≥3 文件先出计划等审批
-- 免费档保护与付费档 Boost 自动派工（DeepCoder/DeepInvestigator）
+- 单一 SessionStart 钩子，开关全关时零 token 开销
+- 6 个默认关闭的工程开关，右侧面板实时切换
+- Ed25519+SHA-256 签名校验的自更新与原子回滚
+- 外部跨模型审查支持 auto/codex/claude/orca/custom
 
 ## 适用场景
 
-- 让编码 agent 修 bug 时不被失败测试提前中断
-- 防止 agent 用 || true 或弱断言伪造测试通过
-- 大改动强制先出计划并阻止绕过只读 Plan Mode
-- 免费账号避免误触付费专属命令
+- 在 Antigravity 中按任务自动注入工程规则
+- 计划批准后派工轻量模型执行、主会话校验
+- 对计划与编辑结果做只读跨模型审查
+- 需要签名校验与回滚的安装/更新流程
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`多智能体` `编码 Agent` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: **Guardrail & auto-router plugin for Google Antigravity Desktop / IDE: never stop on failing tests · fresh-perspecti
-> L22: Use the pinned installer for **Windows, macOS or Linux on x64 or ARM64**. It selects the matching Go ZIP and verifi
-> L73: Coding agents still announce "all done" on red tests, mask failures with `|| true` or weakened assertions, skip app
+> L7: **Minimalist engineering-rule & auto-router plugin for Google Antigravity Desktop / IDE (v5 · pure Node.js 20+)**
+> L17: - **6 opt-in engineering switches**: all default-off, toggled live in the right-hand Sidecar panel (`sidecar://agy-
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `fc94969fd131` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d41be73151b1` · [字段定义](../../DATASET.md)*

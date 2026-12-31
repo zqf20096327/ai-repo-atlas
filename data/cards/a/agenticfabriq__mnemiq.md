@@ -2,9 +2,9 @@
 
 ⭐ 88 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/agenticfabriq/mnemiq) · [官网](https://www.agenticfabriq.com/mnemiq) · 组织维护
 
-**可调优、可评测的开源 text-to-SQL 引擎**
+**可调优、可评测的开源 text-to-SQL 引擎，跑在你自己的数据库上**
 
-在用户自己的数据库上回答自然语言问题的开源引擎（Apache-2.0），将问题到 SQL 之间的各阶段（模型选择、schema 检索、语义增强、拒绝阈值、行列策略）暴露为可读改的配置项。模型仅在中间阶段生成 SQL，前后由确定性层把关：只读、权限过滤、方言编译、EXPLAIN 校验，不合规即拒绝并说明原因。内置评测 harness 按返回数据而非字符串比对打分，区分正确/拒绝/错误三类结果；评分器 beacon 为独立仓库。通过 uv 运行，不依赖 Docker。
+Apache-2.0 的 text-to-SQL 引擎，在用户自有环境内对数据库回答自然语言问题。模型仅负责提出查询，外层是确定性流程：只读校验、权限过滤、方言编译、EXPLAIN 验证、行/列策略改写，未通过则给出带原因的拒绝而非似是而非的数字。管线关键环节（选哪个模型、检索多少 schema、拒绝阈值等）以设置暴露，可用 mnemiq sweep 在自有问题上测出 profile；内置评测工具按返回数据而非 SQL 字符串判分，将答对、拒绝、答错分列报告。语义增强分 Tier 0-2，定义可由人工认证。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 管道各阶段以命名 profile 配置，请求可不重启切换
-- 确定性 decider 层：只读、权限先行、EXPLAIN 校验，失败给出拒绝原因
-- 语义增强分 Tier 0-2，含代码值溯源（TTL/SKOS/OWL 或字典）
-- 评测 harness 支持自建问题集及 BIRD/Spider 基准，逐题结果可溯源
+- 模型只提查询，确定性层负责只读校验、权限、EXPLAIN 与策略改写
+- 管线各环节（模型、检索量、拒绝阈值、行列策略）以设置与 profile 暴露
+- 内置评测工具按数据结果判分，区分答对/拒绝/答错三个数字
+- 语义增强三级分档，代码取义必须有出处（数据/标准词表/人工字典）
 
 ## 适用场景
 
-- 在自有数仓上评测 text-to-SQL 方案的真实准确率并调参
-- 为数据库提供带权限控制的自然语言问答接口
-- 通过 MCP/HTTP API 向 agent 或 Open WebUI 暴露数据库问答能力
-- 按行/列策略限制模型可见与可查的数据范围
+- 让业务人员用自然语言查询公司数据库
+- 在自有 schema 上调优并量化 text-to-SQL 的准确率与拒绝率
+- 带行列级访问策略的受控数据问答部署
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L7: An open-source engine that answers natural-language questions over your database, built so that
 > L39: mnemiq is built to make both halves answerable. It is Apache-2.0, runs inside your own environment
-> L108: The evaluation harness is part of the engine, not a separate research project. It runs a question
+> L46: mnemiq separates writing SQL from deciding to run it. A model proposes a query. A deterministic
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `c204dfe0f758` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 low · 依据 README sha `43762e6e7d56` · [字段定义](../../DATASET.md)*

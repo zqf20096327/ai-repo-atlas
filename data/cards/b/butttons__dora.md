@@ -2,9 +2,9 @@
 
 ⭐ 116 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/butttons/dora) · [官网](https://dora-cli.dev) · 个人维护
 
-**帮 AI 编码代理导航代码库的图查询 CLI，替代 grep/find**
+**给 AI agent 用的零配置代码库图谱查询 CLI**
 
-用 Blood 编写的零配置代码库图与查询 CLI，发布为约 2 MB 独立二进制，内置 10 种语言的符号提取与导入解析器（TypeScript/JavaScript、Rust、Go、Python、Kotlin、Swift、Astro、SQL、Markdown 等），提供 map/ls/inspect/impact/path/health 等命令，输出 JSON 或文本，使用 `~/.cache/dora` 二进制缓存。面向 AI 编码代理提供 SKILL.md 接入指引，并支持通过 MCP over stdio 暴露 7 个工具。安装方式包括脚本安装、预编译二进制下载与源码构建（需 Blood 0.0.19+）。
+以 Blood 语言编写的代码库图谱与查询 CLI，编译为约 2 MB 的独立二进制，内置 10 种语言的导入解析器（TypeScript/JavaScript、Rust、Go、Python、Kotlin、Swift、Blood、Astro、SQL、Markdown/MDX），缓存存放于 ~/.cache/dora。提供 map/ls/inspect/impact/path/health 等子命令，输出 JSON 或简洁文本。面向 AI 编码 agent 提供使用说明（SKILL.md）与 MCP over stdio 接入方式，暴露 7 个 MCP 工具。macOS ARM64 与 Linux x64/ARM64 提供脚本安装与预编译二进制，也可从源码构建（需 Blood 0.0.28+）。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内置 10 种语言的符号提取与导入解析器
-- 以 MCP over stdio 向代理暴露 map/ls/inspect/refs/impact/path/health 工具
-- 提供 v2 命令兼容别名与 `--json` 输出
-- 独立约 2 MB 二进制，含原子磁盘缓存
+- 单一 ~2 MB 独立二进制，无需 init/index 或 per-repo 数据库
+- 10 种语言内置导入解析器与原子二进制缓存
+- 通过 SKILL.md 与 MCP over stdio 供编码 agent 调用（7 个 MCP 工具）
+- 支持 --diff/--base 基于 git 变更做影响分析
 
 ## 适用场景
 
-- 让 Claude Code 等 AI 代理快速了解代码库结构（入口、依赖、hub）
-- 分析一次改动的影响范围（impact/path）
-- 检查代码库的死代码、循环依赖与 unresolved 符号
+- 让 AI 编码 agent 快速浏览代码库结构、入口与枢纽文件
+- 查询符号定义、引用与影响范围
+- 检查代码库的循环依赖、死代码等健康问题
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L80: See SKILL.md for concise instructions to give coding agents (`~/.claude/skills/dora/SKILL.md` or equivalent).
-> L85: claude mcp add --transport stdio dora -- dora mcp
-> L88: Exposed MCP tools: `map`, `ls`, `inspect`, `refs`, `impact`, `path`, `health`.
+> L1: # dora v3
+> L82: See SKILL.md for concise instructions to give coding agents (`~/.claude/skills/dora/SKILL.md` or equivalent).
+> L87: claude mcp add --transport stdio dora -- dora mcp
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ac7111295ef1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a08c00c27ffe` · [字段定义](../../DATASET.md)*

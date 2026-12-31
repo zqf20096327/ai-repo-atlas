@@ -2,15 +2,15 @@
 
 ⭐ 220 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/rizagp/inferzero) · [官网](https://rizagp.github.io/inferzero/) · 个人维护
 
-**Intel 集成显卡上的本地 LLM C++ 推理引擎，兼容 OpenAI/Ollama API**
+**Intel 核显/Arc GPU 上运行本地 GGUF LLM 的推理引擎**
 
-用 C++ 基于 Level Zero 从零编写的 Intel 集成显卡（Xe-LPG/Xe2/Xe3）本地 LLM 推理引擎，直接加载 GGUF 文件，提供 OpenAI、Anthropic、Ollama 兼容 API 与带网页搜索、语音对话的 Web UI。支持 MoE 专家从 SSD 流式读取、MTP/DFlash2 投机解码、schema 约束工具调用、长文档分块阅读与 PDF OCR。Windows 提供免编译安装包，Linux 提供 tar 包与 Dockerfile。需 Intel Core Ultra 集显或实验性支持 Arc 独显。
+用 C++ 基于 Level Zero 编写的本地 LLM 推理引擎，面向 Core Ultra 集成显卡（Meteor/Arrow/Lunar/Panther Lake）与 Arc A/B 系列显卡。直接加载 GGUF 文件，提供兼容 OpenAI、Anthropic、Ollama 的 API 与带网页搜索、语音对话的 Web UI，可一条命令接入 Pi 编码 agent。支持 MoE 专家流式加载（模型可大于显存）、投机解码、确定性输出、PDF/图像 OCR、长文档分节阅读。Windows/Linux 提供预编译包，无需编译器与 Python。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -21,26 +21,26 @@
 ## 能力要点
 
 - 直接加载 GGUF，提供 OpenAI/Anthropic/Ollama 兼容 API 与 Web UI
-- MoE 模型专家从 SSD 流入 GPU 缓存，可运行超过显存的大模型
-- MTP 与 DFlash2 投机解码，输出与普通解码逐字一致
-- Web UI 含网页搜索、语音对话、音视频转写与 PDF OCR
+- MoE 专家从 SSD 流式载入 GPU 缓存，可运行大于显存的模型
+- MTP/DFlash2 投机解码，每步最多猜 7 个 token 且输出与普通解码一致
+- 内置 Qwen3-ASR 语音转写、Xiaomi-OCR-0 的 PDF/图像 OCR
 
 ## 适用场景
 
-- 在无独显的 Intel 笔记本上本地运行 Qwen 系列 GGUF 模型
-- 给 Pi 编码代理接入本地推理后端
-- 通过浏览器或手机远程访问本地模型并语音对话
-- 批量转写会议录音并生成摘要
+- 在 Core Ultra 笔记本或 Arc 显卡上本地运行 GGUF 格式大模型
+- 给 Pi 编码 agent 提供本地推理后端
+- 通过 Web UI 进行带网页搜索与语音对话的本地问答
+- 用手机经 Cloudflare Tunnel 远程访问家中模型服务
 
 ## 场景标签
 
-`推理引擎` `语音识别` `OCR` · 领域:感知与多模态
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: **Fast local LLMs on an Intel laptop iGPU.** A from-scratch inference engine for **Intel integrated GPUs
+> L3: **Fast local LLMs on Intel GPUs.** A from-scratch inference engine for **the integrated graphics of Core Ultra lapto
 > L5: C++ on **Level Zero**. It loads GGUF files directly, serves an **OpenAI-, Anthropic- and Ollama-compatible API with
-> L6: a web UI** (web search and voice conversation included), and plugs into the Pi coding agent with
+> L16: - **Prompts 2.7-7.4x faster than llama.cpp** (Vulkan / SYCL) on the same GGUF files and laptop, by building every
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `422376467969` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `c3e78e89e5a5` · [字段定义](../../DATASET.md)*

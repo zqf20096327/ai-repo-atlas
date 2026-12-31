@@ -2,9 +2,9 @@
 
 ⭐ 211 · Elixir · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/agentjido/jido_ai) · [官网](https://jido.run/ecosystem/jido_ai) · 组织维护
 
-**Elixir agent 的 AI 运行时层：LLM 编排与推理策略**
+**Elixir 开发者的 AI Agent 运行时层：工具调用与推理策略编排**
 
-Jido 生态的核心包，为 Elixir agent 提供 AI 运行时层：以 Elixir 模块定义工具与 agent，通过内置模型路由、重试与可观测性运行同步或异步请求。内置八种推理策略族（ReAct、CoD、CoT、AoT、ToT、GoT、TRM、Adaptive），支持请求级工具过滤与替换、流式输出与 checkpoint/resume，也提供无需 agent 进程的一次性文本生成 API。通过 Hex.pm 分发，提供 Igniter 安装器与手动依赖配置两种安装方式。README 注明 v2 在 v3 稳定版发布后维护一年。
+Jido 生态的核心包，以 Elixir 模块定义工具与 Agent，提供同步/异步请求执行，内置模型路由、重试与可观测性。支持 ReAct 工具调用循环及 CoT、ToT、GoT、TRM、Adaptive 等多种推理策略族；可通过 req_llm 抽象接入多个模型提供方。使用方式包括长期运行的 Agent 进程，或经 Jido.AI.ask/2 等门面函数直接调用模型而无需 Agent 进程。安装需配合 Jido 2.0，通过 Igniter 或 mix.exs 依赖添加。当前为 v2 RC 版本，Jido v3 起 AI 功能并入 jido 主包。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Jido 生态的核心包，为 Elixir agent 提供 AI 运行时层：以 Elixir �
 
 ## 能力要点
 
-- 八种内置推理策略族（ReAct/CoD/CoT/AoT/ToT/GoT/TRM/Adaptive）
-- 内置模型路由、重试与可观测性（telemetry 事件名稳定）
-- 请求级工具注册表过滤/替换与 request_transformer
-- 独立 ReAct 运行时支持事件流与 checkpoint/resume
+- 8 种内置推理策略族（ReAct、CoD、CoT、AoT、ToT、GoT、TRM、Adaptive）
+- 请求级工具注册表过滤与替换（allowed_tools/tools/request_transformer）
+- ReAct 运行时支持事件流、checkpoint/resume
+- Jido.AI.Observe 提供稳定遥测事件名，策略/配额插件可确定性改写请求
 
 ## 适用场景
 
-- 在 Elixir 中构建带工具调用循环的长生命周期 agent
-- 为固定任务选择并控制特定推理策略
-- 在现有 workflow/job 中直接调用 LLM 而不定义 agent 模块
+- 在 Elixir 应用中构建带工具调用循环的长期 Agent
+- 为多步推理任务选用或切换固定推理策略
+- 无需 Agent 进程时直接进行一次性文本生成与流式调用
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ Jido 生态的核心包，为 Elixir agent 提供 AI 运行时层：以 Elixir �
 ## 证据(README 行号)
 
 > L33: `jido_ai` is the AI runtime layer for Jido. You define tools and agents as Elixir modules, then run synchronous or 
-> L29: Build tool-using Elixir agents with explicit reasoning strategies and production-ready request orchestration.
+> L50: Use `jido_ai` when you need long-lived agents, tool-calling loops, or explicit reasoning strategies. You can also u
+> L148: |Tool-using agent loops|`Jido.AI.Agent`|ReAct strategy with request tracking and tool orchestration|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `afd2ca73418c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `10582cb6fbde` · [字段定义](../../DATASET.md)*

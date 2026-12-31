@@ -2,9 +2,9 @@
 
 ⭐ 103 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/UncleK/dsh-think-translate) · 个人维护 · 中文 README
 
-**将 DeepSeek Harness Web UI 的思考链/任务卡/回答翻译为 8 种语言的插件**
+**DeepSeek Harness Web UI 的思考链/任务卡/答案翻译插件**
 
-DeepSeek Harness（DSH）Web UI 的显示层翻译插件：对推理思考链、任务卡片、回答及自动审核拒绝原因做翻译展示，原文保留且译文不进入模型上下文。支持 9 种目标语言，内置 60 条 AI/编程术语表并可自定义每语言 128 条术语；通过 Ollama 或云服务翻译，按启用的顺序自动回退，失败冷却 30 秒后重试；本地模型按需加载与空闲释放。安装需完整重启 DSH Web，与官方推理翻译插件互斥。
+为 DeepSeek Harness（DSH）Web UI 提供显示层翻译的插件：将推理过程、任务卡片与答案翻译为 9 种目标语言之一，保留原文且翻译不进入模型上下文。支持多提供方按顺序自动回退、失败冷却后重试、内置与自定义术语表、代码/路径/命令保护，以及 Ollama 本地模型按需加载与空闲释放。通过 dsh plugin 命令安装，设置存于浏览器与 DSH profile，凭据由 DSH 管理。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ DeepSeek Harness（DSH）Web UI 的显示层翻译插件：对推理思考链、
 
 ## 能力要点
 
-- 推理/任务卡/回答的显示层翻译，原文保留且不进入模型上下文
-- 内置与自定义术语表，代码/路径/命令免翻译保护
-- 多 provider 回退链与 30 秒冷却重试机制
-- Ollama 本地模型按需加载、空闲自动释放（1-60 分钟或关闭）
+- 推理、任务卡、答案及自动审查拒绝原因的翻译，原文保留
+- 多提供方顺序回退与错误语言检测重试
+- 内置 60 条 AI/编程术语表，支持每语言 128 条自定义词条
+- Ollama 本地模型按需加载、空闲自动释放
 
 ## 适用场景
 
-- 非英语用户阅读 DeepSeek 推理过程的思考链与回答
-- 团队统一 AI 术语的翻译口径（术语表）
-- 用本地 Ollama 模型离线完成界面翻译
+- 非英语用户阅读 DeepSeek Harness 中的推理与回答
+- 团队统一术语的定制化翻译（术语表）
+- 断网或隐私场景下用本地 Ollama 模型完成翻译
 
 ## 场景标签
 
- · 领域:开发者工具/本地化插件
+ · 领域:开发者工具/AI 界面辅助
 
 ## 证据(README 行号)
 
 > L3:  Display-layer translation for DeepSeek Harness.
-> L4:  Read the reasoning, follow the tasks, and understand the answers. Originals are preserved; translations stay out of
 > L77: **Ollama · Google · Bing · OpenAI · Anthropic Messages API**
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `f4dc34581053` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `afeb9e161943` · [字段定义](../../DATASET.md)*

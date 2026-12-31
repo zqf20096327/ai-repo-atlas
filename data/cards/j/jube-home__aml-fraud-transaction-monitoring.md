@@ -2,15 +2,15 @@
 
 ⭐ 122 · C# · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/jube-home/aml-fraud-transaction-monitoring) · [官网](https://www.jube.io) · 组织维护
 
-**面向合规团队的开源实时反洗钱与欺诈交易监控平台**
+**反洗钱与欺诈实时交易监控平台，AI agent 代为查询操作**
 
-Jube 提供实时交易监控平台：混合检测（规则、速度与制裁名单，加监督与无监督 ML）、可解释 ML、案例管理、合规人员可编辑的规则构建器，云端原生、多租户，可部署在自有基础设施。其交互层为 agentic AI「Ask Jooby」：自然语言提问，由 150+ Joobriks agent 跨五个领域执行 700+ 平台功能，每步经平台验证且过程可追溯给监管方。单节点 Docker 评估栈可用，生产需 Jube Cluster（Docker Swarm + HAProxy/Patroni/Redis Sentinel）。许可证 AGPLv3。
+Jube 是开源的实时 AML（反洗钱）与欺诈交易监控平台，底层平台提供混合检测（规则、速度与制裁名单，叠加监督/无监督机器学习）、可解释 ML、案例管理与可由合规人员编辑的规则构建器，云原生、多租户、水平可扩展。上层以 Jooby 为入口：由 150+ 个 Joobrik agent 组成，用自然语言提问即可代为完成查询，每一步展示并被平台验证。默认通过 Docker Compose 从源码构建单节点评估环境，生产形态为 HAProxy+Patroni+Redis Sentinel 的 Swarm 集群。许可证 AGPLv3。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,25 +20,25 @@ Jube 提供实时交易监控平台：混合检测（规则、速度与制裁名
 
 ## 能力要点
 
-- 混合检测：规则/速度/制裁 + 监督与无监督 ML，实时水平可扩展
-- Ask Jooby：自然语言驱动 150+ agent，每步操作平台验证且可追溯
-- 案例管理与合规可编辑的规则构建器
-- 单节点 Docker 一键部署，生产为基于仲裁的 Docker Swarm 高可用集群
+- 混合检测：规则、速度与制裁名单 + 监督与无监督 ML，结果可解释
+- Ask Jooby：150+ agent、700+ 平台函数，自然语言操作并逐步展示
+- 案例管理与合规人员可编辑的规则构建器
+- 生产部署为基于 Docker Swarm 的高可用集群，支持在线逐节点更新
 
 ## 适用场景
 
-- 对交易流做实时反洗钱与欺诈监控并出可解释结果
-- 合规团队通过自然语言查询与操作监控平台
-- 在自有基础设施部署多租户交易监控系统并随量扩容
+- 对实时交易流做反洗钱与欺诈监控
+- 合规团队用自然语言查询并追踪监管可循的处置过程
+- 在自有基础设施上部署多租户交易监控平台
 
 ## 场景标签
 
- · 领域:金融风控/合规科技
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **Open-source agentic AI for transaction monitoring. “Just ask Jooby.”** Real-time AML and fraud monitoring, run by 
-> L17: on it, and all of it is in the open: explainable ML, hybrid detection (rules, velocity and sanctions, plus supervis
+> L11: **Ask Jooby.** No menu to learn, no query language, no ticket to raise. Type the question the way you'd ask a colle
+> L16: on it, and all of it is in the open: explainable ML, hybrid detection (rules, velocity and sanctions, plus supervis
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7438d17ed8ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `48dec714311a` · [字段定义](../../DATASET.md)*

@@ -2,35 +2,35 @@
 
 ⭐ 291 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Yuan-ManX/open-motion) · [官网](https://yuan-manx.github.io/open-motion/) · 个人维护 · 中文 README
 
-**开源 AI 原生动效编辑器：提示词生成动画，逐帧手工微调**
+**AI 原生动效与视频编辑器：用 Agent 生成并编辑动画**
 
-面向动效设计师与开发者的开源动画编辑器，覆盖动效文字、数据故事与 3D 标题。工作流为 Agent 对话生成草稿后，用户在图层、关键帧、时间线与 3D 相机层面手动微调。支持从代码片段、着色器、现有项目或成品序列起步；导出 MP4/WebM/GIF、独立 HTML，以及面向 UI 动效的 CSS/React/Framer/JSON/Lottie。基础重定时与混排无需 API key，自定义场景生成需在设置中连接模型；离线渲染需 Chrome/Chromium 与 FFmpeg。
+开源的动效图形与视频编辑器，将文字简报转为可继续编辑的分镜，每个镜头含图层、时间轴与效果；Agent 与画布操作同一项目，可单帧调整关键帧、更换结局、插入标题卡并渲染。无 API key 也可在浏览器或本地运行示例项目；开放式指令需在 API 设置中接入模型。本地运行需 Node.js 22.12+ 与 npm，视频渲染依赖 Chrome/Chromium 与 FFmpeg。支持导出 MP4/WebM/GIF、HTML、CSS/React/Framer/Lottie 及 GLB。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Agent 对话生成 20+ 图层合成，可保存/复用节奏预设
-- 3D 舞台支持相机关键帧、灯光与兼容 GLB 网格导入
-- 导出 CSS/React/Framer/JSON/Lottie 供 UI 动效落地
-- 离线审阅 HTML（含视频、音频、帧备注）与 reduced-motion 对比
+- Agent 与画布操作同一项目，支持按场景/关键帧范围下发指令
+- 无 API key 可本地编辑全部示例项目；接入模型后支持开放式指令
+- 离线审阅 HTML：带完整视频与帧注释，可回收反馈 JSON
+- 导出 MP4/WebM/GIF、独立 HTML、CSS/React/Framer/Lottie、Motion GLB
 
 ## 适用场景
 
-- 用一个提示词让 20 个圆环从中错峰展开动画
-- 把故事板重拍成带相机路径的短片并逐帧对比
-- 把代码片段转成带行号的动画场景
-- 导出 Lottie/React 在目标播放器中验证 UI 动效
+- 生成片头动画或 10 秒动态图形短片
+- 把代码片段与数据图表合成讲解视频
+- 导出接口动画为 CSS/React/Lottie 供前端使用
+- 离线发送渲染副本收集帧级审阅意见
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L4:  An open-source, AI-native motion editor for animated type, data stories and 3D titles. Draft with the Agent, then f
-> L76: You can retime **Orbit** and remix **Phase** locally **without an API key**. The editor starts in English. Use the 
-> L80: Download the source and unzip it, or clone the repository. From the project root, run `npm ci` and then `npm run de
+> L2:  An open-source, AI-native editor for motion graphics and video.
+> L3:  Ask the Agent to storyboard a film, reshoot one scene or adjust a single keyframe.
+> L113: The examples above use local controls and structured prompts. For open-ended direction, connect a provider in **AP
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `fbfd24aad442` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `190903055fa1` · [字段定义](../../DATASET.md)*

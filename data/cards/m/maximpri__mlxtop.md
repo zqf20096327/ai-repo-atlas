@@ -2,9 +2,9 @@
 
 ⭐ 173 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/maximpri/mlxtop) · 个人维护
 
-**本地 LLM 推理监控工具：定位速度慢的原因**
+**本地 LLM 推理性能监控 TUI：定位变慢原因**
 
-面向本地推理的终端监控工具，以 top 形式显示内存、分页、GPU 负载与引擎的 tokens/s，并用一行判定给出瓶颈原因。通过进程发现运行中的引擎并读取其本地 API，支持 macOS/Linux/Windows 上的 17 种引擎；对不报告实时指标的引擎提供 mlxtop proxy 透传代理统计 token 数。单二进制、无需 sudo、提示词不离开本机；另有 Advisor 视图按量化/上下文/KV cache 模拟模型是否装得下。
+一个面向本地 LLM 的终端监控工具（top 类），检测并监控 17 种推理引擎（llama.cpp、vLLM、Ollama、LM Studio、MLX-LM 等），展示 token 速率、GPU 负载、内存压力与 paging，支持按键排序瓶颈、对比两个时刻。通过代理模式测量 Ollama/LM Studio 的单请求读数；Advisor 按近期请求对比上下文长度、slot 数与 KV cache 精度的配置方案。提供 JSON 导出、Prometheus 指标与离线回放，macOS/Linux/Windows 提供安装包或脚本，无需管理员权限。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 读取 Ollama、LM Studio、llama.cpp、vLLM、MLX 等 17 种引擎的本地 API
-- 显示内存、分页、GPU 负载/功率/温度与实时 tokens/s，并给出瓶颈判定
-- mlxtop proxy 透传代理为静默引擎补齐实时速度与队列数据
-- Advisor 视图模拟量化×上下文×KV cache 在本机的可行配置
+- 检测并监控 17 种本地推理引擎的 token 速率、队列与缓存
+- 代理模式测得 Ollama/LM Studio 等引擎的逐请求读数
+- Advisor 对比上下文长度、slot 数与 KV 精度的配置方案
+- JSON 快照、stream、Prometheus 指标与录制回放导出
 
 ## 适用场景
 
-- 排查本地模型为什么变慢（内存不足、系统换页、GPU 打满）
-- 评估当前机器能否装下某模型及可调参数
-- 观察多个 agent 共享一个模型时各请求的速度
-- 检查前缀缓存/KV cache 是否命中
+- 排查本地推理为何变慢：对比 token 速率、GPU 与 swap 变化
+- 定位 agent 请求在哪一环节等待（prompt 增长、缓存、工具耗时）
+- 基准测试多个本地 OpenAI 兼容端点的配置方案
+- 通过 Prometheus 指标接入既有监控体系
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L5: The `top` for local inference. It shows memory, paging and the GPU next to
-> L191: mlxtop finds a running engine by its process and reads its local API. The
+> L3: **top for your local LLM**
+> L69: mlxtop detects local servers and monitors one at a time. Press `5` to switch
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `45cabf079517` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `443a2c4a3080` · [字段定义](../../DATASET.md)*

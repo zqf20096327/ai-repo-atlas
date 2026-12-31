@@ -2,9 +2,9 @@
 
 ⭐ 109 · Python · LGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/bretttolbert/verbecc) · [官网](http://verbe.cc) · 个人维护
 
-**六种罗曼语动词变位 Python 库，支持未知动词的 ML 预测**
+**支持6种罗曼语动词变位的Python库，ML预测未知动词变位**
 
-提供加泰罗尼亚语、西班牙语、法语、意大利语、葡萄牙语和罗马尼亚语的动词完整变位：已知动词基于 XML 变位模板做字符串变换，未知动词用机器学习（scikit-learn）预测变位模板，自称准确率 99%。覆盖简单与复合时态、地区变体（如加泰罗尼亚语 vs 瓦伦西亚语）、性数与代词屈折。2.x 版本全类型标注并返回包装对象，带 to_json/to_yaml。以 pip 包发布，另提供 Web GUI 与 HTTP API 演示，CI 测试 Python 3.10–3.14。
+verbecc 是一个 Python 库，对法语、西班牙语、加泰罗尼亚语、意大利语、葡萄牙语和罗马尼亚语动词做完整变位。已知动词基于 XML 变位模板的字符串变换生成变位表；未知动词用机器学习模型预测变位模板。输出包含简单与复合时态、性别屈折、地区变体（如加泰罗尼亚语/瓦伦西亚语）与西班牙语 voseo。提供 Web GUI 与 HTTP API 在线演示，支持 Python 3.10–3.14，在学术出版物中被引用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持六种罗曼语动词完整变位（简单+复合时态）
-- 未知动词用机器学习预测变位模板，已知动词无需 ML
-- 包含地区变体与全部性/数/代词屈折（含 voseo、usted/on）
-- 全类型标注的 Python 库，返回对象支持 to_json/to_yaml
+- 6 种罗曼语动词的完整变位（简单+复合时态、性别屈折）
+- 未知动词经机器学习预测变位模板，并返回 pred_score
+- Web GUI 与 HTTP API 在线演示
+- Python 3.10–3.14，经 GitHub Actions CI 测试
 
 ## 适用场景
 
-- 为 NLP 管线生成六种罗曼语动词的全部变位形式
-- 查询词典外新词/派生词的动词变位
-- 语言学研究与教学中批量生成变位表（含地区变体）
+- 查询某罗曼语动词在任意时态人称下的完整变位
+- 为不认识的动词预测变位模板
+- 在 NLP 或语言学应用中通过 HTTP API 获取变位结果
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: # Python library for verb conjugation in French, Spanish, Catalan, Italian, Portuguese, and Romanian, enhanced by ma
-> L37:  * Predict conjugation of unknown verbs with 99% accuracy using machine learning techniques
-> L52:  * Dependencies: `scikit-learn`, `scipy`, `numpy`, `lxml`, `pyaml`, `jsbeautifier`, `importlib_resources`
+> L60:  * Predict conjugation of unknown verbs with 99% accuracy using machine learning techniques
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `6ce12740ea37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4e9db6a03d9d` · [字段定义](../../DATASET.md)*

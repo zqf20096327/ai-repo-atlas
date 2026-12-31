@@ -2,9 +2,9 @@
 
 ⭐ 96 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/emqx/mcp-typescript-sdk) · 组织维护
 
-**TypeScript SDK：通过 MQTT 实现 MCP 协议的服务端与客户端**
+**为浏览器与 Node.js 开发者提供基于 MQTT 传输的 MCP 协议 TypeScript SDK**
 
-面向开发者的 TypeScript 库，将 Model Context Protocol（MCP）跑在 MQTT 传输层上，同时支持浏览器（WebSocket）与 Node.js（TCP）环境并自动检测。提供 McpMqttServer（注册 tool/resource、生命周期控制）与 McpMqttClient（发现服务器、调用工具、读取资源、流式资源）两类 API，遵循 MCP v2024-11-05 规范与官方 MQTT 主题结构，用 Zod 做类型校验，可访问底层 MQTT 客户端做自定义发布订阅。要求 Node.js >= 18，另有 Python/Erlang/C/ESP32 等其他语言 SDK。
+以 MQTT 作为 Model Context Protocol 传输层的 TypeScript SDK，提供 McpMqttServer 与 McpMqttClient 两类接口：服务端注册 tool/resource、管理生命周期，客户端通过 MQTT 主题自动发现服务、列举并调用工具、读取资源与流式数据。遵循 MCP 规范 v2024-11-05 与 JSON-RPC 2.0 错误码，用 Zod 做参数校验，自动检测浏览器（WebSocket）与 Node.js（TCP）环境。要求 Node.js >= 18，另提供 Python/Erlang/C 等其他语言实现入口。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- MCP over MQTT，浏览器与 Node.js 双环境自动检测
-- MCP 规范 v2024-11-05，含基于 MQTT 主题的服务器自动发现
-- McpMqttServer/McpMqttClient 类 API，支持 tool/resource 注册与流式资源
-- Zod schema 校验，可访问底层 MQTT 客户端自定义 pub/sub
+- 以 MQTT 为传输层实现 MCP，浏览器与 Node.js 双环境自动检测
+- 遵循 MCP 规范 v2024-11-05，完整支持 tools 与 resources
+- 基于 MQTT 主题的服务端自动发现机制
+- Zod schema 校验与资源流式传输
 
 ## 适用场景
 
-- 构建跨浏览器与 Node.js 的 MCP 服务器与客户端
-- 让 AI agent 通过 MQTT 调用远程工具与资源
-- 在 MQTT 基础设施上实现 MCP 服务发现与 RPC 通信
+- 在浏览器页面中通过 WebSocket 与 MCP 服务端通信控制音视频等能力
+- 用 MQTT broker 连接多个 MCP 客户端与服务端实现服务发现
+- 为嵌入式/受限网络场景搭建跨端 MCP 通信
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: A TypeScript SDK for implementing Model Context Protocol (MCP) over MQTT, supporting both browser and Node.js enviro
 > L20: - 🌐 **MQTT Transport**: Uses MQTT as the transport layer for reliable MCP communication
+> L22: - 📋 **Standards Compliant**: Follows MCP specification v2024-11-05
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `8a5d3e6758ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `eebbe8f00c32` · [字段定义](../../DATASET.md)*

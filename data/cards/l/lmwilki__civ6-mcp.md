@@ -1,10 +1,10 @@
 # lmwilki/civ6-mcp
 
-⭐ 277 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lmwilki/civ6-mcp) · [官网](https://civ6-mcp.lwilko.com) · 组织维护
+⭐ 277 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lmwilki/civ6-mcp) · [官网](https://civ6-mcp.lwilko.com) · 个人维护
 
-**让 LLM agent 通过 MCP 玩《文明 VI》的服务器**
+**让 LLM agent 通过 MCP 完整游玩《文明 VI》的服务器**
 
-MCP 服务器，通过游戏自带的 FireTuner 调试接口与运行中的《文明 VI》建立 TCP 连接，向 MCP 客户端暴露 76 个工具，覆盖单位移动、城市管理、外交、贸易、宗教、胜利追踪等完整回合流程；每回合结束生成快照报告。游戏规则由引擎强制执行，不依赖作弊接口或视觉模型。另附 benchmark harness（CivBench）用于评测 LLM 多回合策略推理，并随论文发布。需要已购 Civilization VI（Steam 版、Gathering Storm DLC）与 MCP 客户端。
+基于 FireTuner 调试协议的 MCP 服务器：通过 TCP 连接运行中的《文明 VI》，在游戏的两个 Lua VM 内生成并执行代码，读取状态、操控单位、管理城市与外交并以文本叙述返回给模型。提供 76 个覆盖完整玩法循环的工具，end_turn 输出回合前后快照，支持存档轮换、自动恢复、broker 共享调谐器连接，并附带 evals/civbench.py 基准测试环境。依赖已购《文明 VI》并启用 Tuner 设置。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MCP 服务器，通过游戏自带的 FireTuner 调试接口与运行中的《�
 
 ## 能力要点
 
-- 76 个工具覆盖完整游戏循环，经 FireTuner 协议直连游戏 Lua VM
-- end_turn 生成回合前后快照与事件叙述
-- 内置 CivBench 长周期评测 harness 与回放 Web 应用
-- 带 AGENTS.md 玩法手册供 agent 参考
+- 76 个工具覆盖单位/城市/外交/宗教/世界议会等完整玩法循环
+- 通过游戏自带规则引擎接口操作，不使用作弊、无需视觉模型
+- 内置 civbench.py 基准环境，评估 LLM 多回合战略推理
+- end_turn 生成回合快照与事件报告，支持 JSONL 回放记录
 
 ## 适用场景
 
-- 让 Claude Code/Codex/Gemini CLI 等 MCP 客户端代玩文明 VI
-- 评测 LLM 在 300+ 回合长周期任务中的策略推理能力
-- 研究工具调用于规则封闭游戏环境的 agent 设计
+- 让 Claude Code 等 MCP 客户端里的 agent 代打文明 VI 对局
+- 构建 LLM 战略推理的多回合基准评测
+- 通过回放日志复盘 agent 的整局决策过程
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ MCP 服务器，通过游戏自带的 FireTuner 调试接口与运行中的《�
 
 > L3: An MCP server that lets LLM agents play full games of Civilization VI.
 > L5: Connect any MCP-compatible client — Claude Code, Codex, Gemini CLI, or your own — to a running Civ 6 game. The agent
-> L186: ## As a benchmark
+> L228: The server maintains a persistent TCP connection to Civ 6 via the FireTuner debug protocol. It generates Lua code,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1c2ac534fdfb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `04603a54850f` · [字段定义](../../DATASET.md)*
